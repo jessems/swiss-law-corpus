@@ -5,841 +5,406 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/416"
 title: "Ordonnance du 9 juin 2006 sur l'aide à la promotion des ventes de produits agricoles (Ordonnance sur la promotion des ventes de produits agricoles, OPVA)"
 short: "OPVA"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/416/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-416-20140101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/416/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-416-20180101-fr-xml-9.xml"
+format: "akn"
 ---
 
 916.010
-Ordonnance
-sur l’aide à la promotion des ventes de produits agricoles
+
+Ordonnance <br>sur l’aide à la promotion des ventes de produits agricoles
+
 (Ordonnance sur la promotion des ventes de produits agricoles, OPVA)
-du 9 juin 2006 (Etat le 1er janvier 2014)
+
+du 9 juin 2006 (État le 1<sup>er</sup> janvier 2018)
 
 Le Conseil fédéral suisse,
-vu les art. 12, al. 4, et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
+
+vu les art. 12, al. 4, et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)[^1],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1[^2] But
 
-Art. 1
+La présente ordonnance a pour but d’augmenter les recettes commerciales de l’agriculture suisse par l’octroi d’aides financières; elle vise notamment:
 
-Projets donnant droit à une aide
+- a. à accroître la consommation de produits agricoles suisses par rapport aux produits concurrents et aux produits de substitution étrangers;
+- b. à faire basculer les préférences des consommateurs vers des produits agricoles suisses générant une création de valeur aussi grande que possible;
+- c. à maintenir et à développer les exportations de produits agricoles suisses;
+- d. à prospecter de nouveaux marchés à l’étranger et à diversifier les exportations de produits agricoles suisses;
+- e. à faire connaitre les prestations d’intérêt public fournies par l’agriculture suisse.
 
-1 Des aides financières peuvent être allouées pour soutenir la promotion des ventes
+###### Art. 1a[^3] Mesures soutenues
 
-de produits agricoles suisses pour:
-a.
+<sup>1</sup>
 
-des projets organisés à l’échelle nationale avec des marchés cibles dans le
-pays ou à l’étranger;
+Sont soutenus les projets incluant notamment les mesures suivantes:
 
-b.
+- a. la conception, la production et la diffusion de la publicité de base, des mesures de marketing direct et de la communication électronique;
+- b. les mesures prises dans le domaine des relations publiques;
+- c. la participation à des foires, des expositions, des manifestations et des activités de parrainage;
+- d. les activités de promotion des ventes dans les points de vente;
+- e. la présentation et le design d’emballages communs, à condition que ces derniers assurent l’identification de la provenance suisse;
+- f. les projets d’étude de marché et le contrôle marketing.
 
-des projets organisés à l’échelle suprarégionale avec des marchés cibles dans
-le pays et dans la zone frontalière étrangère;
+<sup>2</sup> Sont soutenus les projets communs portés par plusieurs personnes physiques ou morales. Ne sont pas soutenus les projets de particuliers.
 
-c.2 des initiatives d’exportation dans le domaine de l’analyse et de la prospection des marchés.
-2 Des aides financières sont allouées pour la communication portant sur les presta-
-
-tions fournies par l’agriculture suisse dans l’intérêt général.3
-2bisSont notamment soutenues:
-
-a.
-
-la conception, la production et les coûts médiatiques de la publicité de base,
-des mesures de marketing direct et de l’e-communication;
-
-b.
-
-les mesures prises dans le domaine des relations publiques;
-
-c.
-
-la participation à des foires, des expositions, des manifestations ou à des
-activités de parrainage;
-
-d.
-
-les activités de promotion des ventes dans les points de vente;
-
-e.
-
-la présentation et le design d’emballages communs, à condition que ces derniers assurent l’identification de la provenance suisse;
-
-f.
-
-les projets de prospection du marché et le contrôle marketing.4
-
-RO 2006 2695
-1
-RS 910.1
-2
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3951).
-3
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3951).
-
-1
-
-916.010
-
-Production agricole
-
-3 Les projets communs de plusieurs personnes physiques ou morales donnent droit à
-
-une aide. Il n’est pas accordé de soutien pour les projets de particuliers.
-Art. 2
-
-Mesures ne donnant pas droit à une aide
+###### Art. 2 Mesures ne donnant pas droit à une aide
 
 Ne donnent pas droit à une aide:
-a.5 les mesures qui touchent à la formation des prix, à la distribution ou au développement des produits;
-b.
 
-les mesures prises dans le domaine de la communication politique;
+- a.[^4] les mesures qui touchent à la formation des prix, à la distribution ou au développement des produits;
+- b. les mesures prises dans le domaine de la communication politique;
+- c.[^5] les relations publiques et la publicité relative à l’image d’organisations ou d’entreprises, ainsi que la communication interne;
+- d. la publicité faite dans le pays pour des entreprises, des sortes et des marques ou d’autres mesures susceptibles de provoquer une distorsion de la concurrence;
+- e. les mesures pouvant être financées de manière autonome;
+- f. les mesures qui s’adressent principalement à un public cible agricole dans le pays;
+- g. plusieurs mesures de même type prises par diverses organisations et pouvant aussi être réalisées en commun;
+- h. les mesures en faveur du tabac, des spiritueux et des stupéfiants définis à l’art. 1 de la loi du 3 octobre 1951 sur les stupéfiants[^6].
 
-c.6
+###### Art. 3 Produits agricoles
 
-les relations publiques et la publicité relative à l’image d’organisations ou
-d’entreprises, ainsi que la communication interne;
+<sup>1</sup>
 
-d.
+Par produits agricoles au sens de la présente ordonnance, on entend:
 
-la publicité faite dans le pays pour des entreprises, des sortes et des marques
-ou d’autres mesures susceptibles de provoquer une distorsion de la concurrence;
+- a.[^7] les denrées se prêtant à la consommation et à la transformation et provenant de la production végétale et de la garde d’animaux de rente;
+- b. les denrées issues de l’horticulture productrice;
+- c. les produits de la pêche exercée à titre professionnel et de la pisciculture;
+- d. les animaux d’élevage et de rente.
 
-e.
+<sup>2</sup> Les produits doivent satisfaire aux exigences relatives aux indications de provenance suisses visées aux art. 48, 48*a* et 48*b* de la loi du 28 août 1992 sur la protection des marques[^8] et dans l’ordonnance du 2 septembre 2015 sur l’utilisation des indications de provenance suisses pour les denrées alimentaires[^9].[^10]
 
-les mesures pouvant être financées de manière autonome;
+###### Art. 4[^11] Coûts imputables
 
-f.
+<sup>1</sup> Sont réputées imputables les dépenses effectivement occasionnées dans le cadre de l’art. 1*a*, al. 1, et nécessaires à la réalisation adéquate des mesures de promotion des ventes.
 
-les mesures qui s’adressent principalement à un public cible agricole dans le
-pays;
+<sup>2</sup> Les frais de personnel directement liés au projet, y compris les coûts des places de travail, sont imputables. Une limite peut être fixée au montant maximal imputable.
 
-g.
+<sup>3</sup> Seuls les coûts directement liés à la réalisation du projet et nécessaires à la mise en œuvre des mesures visées à l’art. 1*a*, al. 1, sont imputables.
 
-plusieurs mesures de même type prises par diverses organisations et pouvant
-aussi être réalisées en commun;
+<sup>4</sup>
 
-h.
+Les dépenses suivantes ne sont pas imputables:
 
-les mesures en faveur du tabac, des spiritueux et des stupéfiants définis à
-l’art. 1 de la loi du 3 octobre 1951 sur les stupéfiants7.
+- a. les réserves, les provisions et les amortissements;
+- b. les frais et les jetons de présence des responsables qui ne sont pas directement nécessaires à la mise en œuvre des mesures visées à l’art. 1*a*, al. 1;
+- c. les frais de recrutement de personnel, de formation et de formation continue internes ainsi que les événements à l’intention du personnel;
+- d. les cotisations.
 
-Art. 3
+###### Art. 5 Fonds propres
 
-Produits agricoles
+<sup>1</sup> Les projets doivent être financés par des fonds propres, dans une proportion suffisante.
 
-1 Par produits agricoles au sens de la présente ordonnance, on entend:
+<sup>2</sup>
 
-a.
+Ne sont notamment pas considérés comme fonds propres:
 
-les denrées issues de la production végétale et de la garde d’animaux de rente;
+- a. les recettes provenant d’activités commerciales générées par les mesures du projet;
+- b. le sponsoring sous forme de prestations en nature et de prestations de services;
+- c. les prestations de travail rétribuées par des tiers;
+- d. les aides financières et les indemnités de la Confédération.
 
-b.
+###### Art. 6[^12]
 
-les denrées issues de l’horticulture productrice;
+###### Art. 7 Identité visuelle commune
 
-c.
+<sup>1</sup> Les projets ne donnent droit à une aide que si les mesures font clairement référence à l’origine suisse des produits.[^13]
 
-les produits de la pêche exercée à titre professionnel et de la pisciculture;
+<sup>2</sup> Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^14] définit les exigences que doivent remplir les mesures de communication bénéficiant d’un soutien en ce qui concerne l’identité visuelle commune.
 
-d.
+###### Art. 8[^15] Montant des aides financières
 
-les animaux d’élevage et de rente.
+<sup>1</sup> L’aide financière s’élève au maximum à 50 % des coûts imputables.
 
-2 Les produits doivent en principe avoir été entièrement produits en Suisse au sens
+<sup>2</sup> L’OFAG fixe le montant de l’aide financière sur la base de l’attribution des fonds visée aux art. 13 et 13*a* et de l’appréciation des demandes visée à l’art. 13*b.*
 
-de la législation sur les denrées alimentaires.
+<sup>3</sup> Il peut s’écarter du taux maximal fixé à l’al. 1 pour les mesures de promotion de l’image dans le cadre de grandes manifestations internationales d’importance nationale.
 
-4
-5
-6
-7
+###### Art. 9[^16] Exigences auxquelles doivent satisfaire les projets donnant droit à une aide
 
-2
+<sup>1</sup>
 
-Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3951).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3951).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3951).
-RS 812.121
+Les mesures doivent remplir les exigences suivantes:
 
-O sur la promotion des ventes de produits agricoles
+- a. elles doivent remplir l’un des buts visés à l’art. 1, al. 1;
+- b. elles doivent être adaptées aux conditions spécifiques du marché et aux objectifs de communication;
+- c. elles doivent servir à informer des avantages particuliers des produits agricoles suisses ou de leurs méthodes de fabrication;
+- d. les fonds engagés doivent être proportionnés à la valeur ajoutée produite et aux objectifs à atteindre;
+- e. les fonds propres nécessaires doivent être disponibles;
+- f. les mesures ne doivent pas se fonder sur une publicité comparative se référant à d’autres produits agricoles suisses;
+- g. elles doivent reposer sur les objectifs de la Stratégie Qualité du secteur agroalimentaire suisse, conformément à l’art. 2, al. 3, LAgr;
+- h. les mesures et les projets partiels régionaux doivent faire partie intégrante d’un concept de communication global du porteur de projet national ou suprarégional et être coordonnés par celui-ci.
 
-Art. 4
+<sup>2</sup> Les requérants doivent disposer pour leur projet d’une stratégie à moyen et à long terme qui doit être actualisée tous les quatre ans au moins.
 
-916.010
+<sup>3</sup> Ils doivent fixer des objectifs qualitatifs et quantitatifs pour chaque année de réalisation de leur projet et de leurs projets partiels et disposer d’un concept adéquat de contrôle marketing.
 
-Coûts imputables
+<sup>4</sup> Ils doivent fixer des objectifs quant à l’impact du projet sur les groupes cibles et sur les ventes de produits agricoles suisses. Ces objectifs doivent être actualisés tous les quatre ans au moins.
 
-1 Sont réputées imputables les dépenses effectivement occasionnées dans le cadre de
+<sup>5</sup> Les requérants doivent mandater un organe de révision indépendant pour la vérification de leur comptabilité.
 
-l’art. 1, al. 2bis, et nécessaires à la réalisation adéquate des mesures de promotion des
-ventes.8
-2 Les frais de personnel directement liés au projet, y compris les coûts des places de
+# Section 2 Projets de promotion des ventes[^17]
 
-travail, sont imputables. L’Office fédéral de l’agriculture (OFAG)9 peut fixer des
-taux maximums ou des plafonds.
-3 Seuls les coûts directement liés à la réalisation du projet sont imputables.
+###### Art. 9a[^18] Projets de promotion des ventes organisés à l’échelle nationale
 
-Art. 5
+<sup>1</sup>
 
-Fonds propres
+Peuvent être soutenus les projets organisés à l’échelle nationale portant sur:
 
-1 Les projets doivent être financés par des fonds propres, dans une proportion suffi-
+- a. les produits agricoles;
+- b.
+  les thèmes suivants:
+  - 1. les produits de montagne et d’alpage visés à l’art. 14 LAgr,
+  - 2. les produits biologiques visés à l’art. 15 LAgr,
+  - 3. les produits protégés par une appellation d’origine protégée (AOP) ou par une indication géographique protégée (IGP) au sens de l’art. 16 LAgr,
+  - 4. les produits régionaux,
+  - 5. les produits issus de la production intégrée,
+  - 6. le signe de provenance commun des produits agricoles suisses,
+  - 7. les services fournis par l’agriculture dans le domaine de l’agrotourisme.
 
-sante.
-2 Ne sont notamment pas considérés comme fonds propres:
+<sup>2</sup> Un seul projet national peut être soutenu pour chaque produit agricole ou thème.
 
-a.
+###### Art. 9b[^19] Projets organisés à l’échelle nationale visant à faire connaitre les prestations d’intérêt public
 
-les recettes provenant d’activités commerciales générées par les mesures du
-projet;
+Les projets organisés à l’échelle nationale visant à faire connaitre les prestations d’intérêt public fournies par l’agriculture suisse peuvent être soutenus.
 
-b.
+###### Art. 9c[^20] Projets de promotion des ventes organisés à l’échelle suprarégionale
 
-le sponsoring sous forme de prestations en nature et de prestations de services;
+<sup>1</sup>
 
-c.
+Peuvent être soutenus les projets organisés à l’échelle suprarégionale:
 
-les prestations de travail rétribuées par des tiers;
+- a. pour la communication-marketing réalisée en commun:
+- b. pour la fourniture de prestations en faveur de projets organisés à l’échelle régionale.
 
-d.
+<sup>2</sup> Les projets organisés à l’échelle suprarégionale sont soutenus uniquement si les fonds propres, sans les contributions des cantons, représentent au moins 25 % des coûts imputables.
 
-les aides financières et les indemnités de la Confédération.
+###### Art. 9d[^21] Projets de communication complémentaires
 
-Art. 610
-Art. 7
+<sup>1</sup>
 
-Identité visuelle commune
+Des projets de communication complémentaires portant sur les projets visés aux art. 9*a* et 9*b* ainsi que sur des projets concernant plusieurs produits ou thèmes peuvent être soutenus lorsqu’ils satisfont aux conditions suivantes:
 
-1 Les projets ne donnent droit à une aide que si les mesures font clairement référence
+- a. ils sont portés par des groupements réunissant des producteurs et des transformateurs ou des négociants ainsi que, le cas échéant, des consommateurs;
+- b. ils sont organisés à l’échelle nationale;
+- c. ils s’adressent à des groupes cibles particuliers, exploitent de nouveaux canaux de distribution, reposent sur de nouvelles formes de coopération et de nouveaux partenariats, explorent de nouveaux thèmes de communication ou se distinguent par une approche de communication novatrice.
 
-à l’origine suisse des produits.11
-2 Le
+<sup>2</sup> Les projets de communication complémentaires sont soutenus pour une durée maximale de quatre ans.
 
-Département fédéral de l’économie, de la formation et de la recherche
-(DEFR)12 définit les exigences que doivent remplir les mesures de communication
-bénéficiant d’un soutien en ce qui concerne l’identité visuelle commune.
+###### Art. 9e[^22] Mises au concours pour les projets de communication portant sur des thèmes spécifiques
 
-8
-9
-10
-11
-12
+L’OFAG peut dans certains cas mettre au concours la mise en œuvre de mesures de communication portant sur des thèmes spécifiques. Ce faisant, il peut s’écarter des taux maximaux de l’aide financière visés à l’art. 8, al. 1 et 2, et des exigences visées à l’art. 9*d*.
 
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3951).
-Nouvelle expression selon le ch. I de de l’O du 23 oct. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3951). Il a été tenu compte de cette mod. dans tout le texte.
-Abrogé par le ch. I de l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3951).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3951).
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
+###### Art. 10 Exigences particulières auxquelles doivent satisfaire les mesures avec un marché cible dans le pays
 
-3
+<sup>1</sup> Les mesures dont le marché cible est la Suisse ne doivent pas servir en premier lieu à concurrencer les produits indigènes.[^23]
 
-916.010
-Art. 813
+<sup>2</sup>
 
-Production agricole
+Les mesures destinées à promouvoir les ventes de vin dans le pays ne donnent droit à une aide que si elles:
 
-Montant et type des aides financières
+- a. ne contiennent pas de scènes de consommation d’alcool;
+- b. ne s’adressent pas aux jeunes;
+- c. comprennent une référence à un des messages du programme de prévention de la Confédération «Ça débouche sur quoi?».
 
-1 L’aide financière peut s’élever au plus à 50 % des coûts imputables.
-2 L’aide financière pour les sous-projets régionaux réalisés dans le cadre de projets
+<sup>3</sup> Les prestations de services ayant un lien avec l’agriculture et fournies dans le domaine de l’agritourisme ne donnent droit à une aide que dans le cadre d’un projet unique coordonné à l’échelle nationale.
 
-organisés à l’échelle nationale ou suprarégionale s’élève au plus à 25 % des coûts
-imputables. Elle s’élève au plus à 50 % des coûts imputables lorsque:
-a.
+# Section 3 …
 
-la coordination a lieu à l’échelle nationale ou suprarégionale;
+###### Art. 11[^24]
 
-b.
+# Section 4[^25] Initiatives d’exportation
 
-le projet se fonde sur un message national ou suprarégional commun et est
-réalisé dans le cadre d’un concept national ou suprarégional;
+###### Art. 12 Exigences générales
 
-c.
+<sup>1</sup> En ce qui concerne les initiatives relatives à une analyse du marché, une aide est accordée pour les mesures visant à l’évaluation des perspectives stratégiques de succès sur les nouveaux marchés, notamment pour l’acquisition de données concernant les attentes des consommateurs, les conditions du marché, la taille des marchés, les structures de distributions et les concurrents.
 
-la majorité des régions actives dans le projet y jouent un rôle de premier
-plan.
+<sup>2</sup> En ce qui concerne les initiatives visant la prospection de nouveaux marchés, une aide est accordée pour la mise en œuvre par les filières de stratégies en matière de marques faîtières, ainsi que des stratégies d’entreprises individuelles. Les stratégies d’entreprises individuelles ne sont soutenues que si elles sont subordonnées aux objectifs stratégiques et spécifiques au marché de la filière concernée visés à l’art. 12*a*.
 
-3 L’OFAG peut s’écarter du taux maximum fixé à l’al. 1 pour les mesures de promo-
+<sup>3</sup> Les demandes d’aide financière doivent être déposées par les organisations représentatives et responsables des mesures visées à l’art. 9*a* pour chaque filière.
 
-tion de l’image dans le cadre de grandes manifestations internationales d’importance
-nationale.
-4 Les aides financières sont allouées par voie de décision.
+<sup>4</sup> L’aide financière est accordée pour un maximum de cinq ans par projet.
 
-Art. 9
+###### Art. 12a Exigences spécifiques portant sur les initiatives soutenues visant une prospection de nouveaux marchés
 
-Exigences auxquelles doivent satisfaire les mesures
-donnant droit à une aide
+<sup>1</sup> Le requérant doit établir une analyse du portefeuille de pays pour l’évaluation de l’attractivité des marchés d’exportation du point de vue des investissements dans le marketing.
 
-1 Les projets doivent remplir les exigences suivantes:
+<sup>2</sup>
 
-a.
+L’analyse du portefeuille se fonde sur:
 
-les mesures envisagées doivent avoir un effet positif sur les ventes de produits agricoles ou sur le prix à la production;
+- a. l’appréciation de l’attrait que présentent des marchés cibles pour la mise en œuvre de mesures de promotion des ventes;
+- b. l’appréciation de la compétitivité des différents produits agricoles.
 
-b.
+<sup>3</sup> Le requérant établit une stratégie spécifique pour chaque marché cible avec des objectifs correspondants.
 
-les fonds engagés doivent être proportionnés à la valeur ajoutée produite et
-aux objectifs à atteindre;
+###### Art. 12b Etudes préliminaires
 
-c.14 …
-d.
+L’OFAG[^26] peut octroyer une aide financière unique s’élevant au plus à 50 % des coûts imputables et au maximum à 20 000 francs par projet pour les études préliminaires.
 
-les fonds propres nécessaires doivent être disponibles;
+###### Art. 12c Suppression des entraves techniques au commerce
 
-e.
+L’OFAG peut accorder une aide financière unique s’élevant au plus à 50 % des coûts imputables pour des mesures visant à supprimer les entraves techniques au commerce qu’il faut prendre pour atteindre les objectifs stratégiques et spécifiques au marché de la filière selon l’art. 12*a*.
 
-les mesures ne doivent pas se fonder sur une publicité comparative se référant à d’autres produits agricoles suisses;
+# Section 5[^27] Mise en œuvre
 
-f.15 les mesures doivent reposer sur les objectifs de la Stratégie Qualité du secteur agroalimentaire suisse, conformément à l’art. 2, al. 3, LAgr.
-2 Les requérants doivent disposer d’une stratégie à moyen et à long terme qui doit
+###### Art. 13 Priorités et domaines de la promotion
 
-être actualisée au moins tous les cinq ans.16
-3 Ils doivent fixer des objectifs qualitatifs et quantitatifs pour chaque année de réali-
+<sup>1</sup>
 
-sation et disposer d’un concept adéquat de contrôle marketing.17
-13
-14
-15
-16
-17
+L’OFAG attribue dans les domaines suivants les fonds disponibles sur la base des priorités de la promotion:
 
-4
+- a. les projets organisés à l’échelle nationale portant sur des produits agricoles;
+- b. les projets organisés à l’échelle nationale portant sur les domaines thématiques visés à l’art. 9*a*, al. 1, let. b, ainsi que les projets organisés à l’échelle suprarégionale portant sur les produits régionaux visés à l’art. 9*c*;
+- c. les projets organisés à l’échelle nationale visant à faire connaitre les prestations d’intérêt public fournies par l’agriculture suisse;
+- d. les initiatives d’exportation visées à la section 4;
+- e. les projets de communication complémentaires visés à l’art. 9*d*.
 
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3951).
-Abrogée par le ch. I de l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3951).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3951).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3951).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3951).
+<sup>2</sup> Les priorités de la promotion et l’attribution des fonds dans les différents domaines font régulièrement l’objet d’un contrôle et d’une adaptation de la part de l’OFAG.
 
-O sur la promotion des ventes de produits agricoles
+###### Art. 13a Attribution des fonds
 
-916.010
+<sup>1</sup> Les fonds disponibles pour les projets visés à l’art. 9*a* sont attribués en fonction de leur attrait en matière d’investissement.
 
-4 Ils doivent mandater un service de révision indépendant pour vérifier la comptabi-
+<sup>2</sup> L’OFAG se réfère à des montants minimaux et maximaux pour attribuer les fonds aux différents projets.
 
-lité.18
+# Section 6 Procédure
 
-Section 2
+###### Art. 14[^28] Demandes de soutien conformément aux art. 9a à 9d
 
-Projets organisés à l’échelle nationale19
+<sup>1</sup> Le délai pour le dépôt des demandes de soutien conformément aux art. 9*a*à 9*d* est le 31 mai de l’année précédente.
 
-Art. 9a20
+<sup>2</sup>
 
-Principe
+Les demandes doivent comprendre les données et documents suivants:
 
-1 Les projets organisés à l’échelle nationale portant sur les produits et les groupes de
+- a. descriptif du projet;
+- b. concept de marketing;
+- c. budget;
+- d. plan de financement;
+- e. concept pour le contrôle marketing des différentes mesures et pour le contrôle de l’atteinte des objectifs d’impact définis.
 
-produits visés à l’annexe, ainsi que sur les thèmes suivants, peuvent faire l’objet
-d’un soutien:
-a.
+<sup>3</sup> Les demandes de soutien conformément à l’art. 9*d*doivent comporter une prise de position des responsables qui bénéficient déjà d’une aide financière pour un projet dans le même domaine.
 
-les produits de montagne et d’alpage visés à l’art. 14 LAgr;
+###### Art. 15[^29] Demandes pour des initiatives d’exportation
 
-b.
+<sup>1</sup> Le délai pour le dépôt des demandes pour des initiatives d’exportation est le 30 septembre de l’année précédente.[^30]
 
-les produits biologiques visés à l’art. 15 LAgr;
+<sup>2</sup>
 
-c.
+Les demandes portant sur des initiatives d’analyse du marché doivent comprendre les données et documents suivants:
 
-les produits protégés par une appellation d’origine protégée (AOP) ou par
-une indication géographique protégée (IGP) au sens de l’art. 16 LAgr;
+- a. les premières considérations stratégiques concernant la prospection de nouveaux marchés;
+- b. une description du projet;
+- c. un budget;
+- d. un plan de financement.
 
-d.
+<sup>3</sup>
 
-les produits issus de la production intégrée;
+Les demandes portant sur des initiatives de prospection du marché doivent comprendre les données et documents suivants:
 
-e.
+- a. une analyse du portefeuille des pays;
+- b. un descriptif du projet;
+- c. un *business plan* avec un horizon de planification de cinq ans;
+- d. un calcul du seuil de rentabilité;
+- e. un budget;
+- f. un plan de financement;
+- g.[^31] un concept pour le contrôle marketing des différentes mesures et pour le contrôle de l’atteinte des objectifs d’impact définis.
 
-les services fournis par l’agriculture dans le domaine de l’agritourisme.
+<sup>4</sup> Les demandes portant sur des études préliminaires doivent comprendre une description du projet, un budget et un plan de financement.
 
-2 Un seul projet national peut faire l’objet d’un soutien pour chaque produit, groupe
+###### Art 15a[^32] Appréciation des demandes
 
-de produit ou thème visé à l’al. 1.
-Art. 10
+Les demandes sont examinées notamment sur la base des critères suivants:
 
-Exigences particulières auxquelles doivent satisfaire les mesures
-avec un marché cible dans le pays
+- a. respect des exigences visées à l’art. 9 et, le cas échéant, à l’art. 9*d*;
+- b. conformité à l’un des buts visés à l’art. 1 et à la priorité correspondante de la promotion visée à l’art. 13, al. 1;
+- c. efficience des coûts et rentabilité;
+- d. qualité de la conception, mise en œuvre et contrôle d’impact du projet;
+- e. résultats obtenus au cours des années précédentes.
 
-1 Les mesures dont le marché cible est la Suisse ne doivent pas servir en premier lieu
+###### Art. 16 Décision concernant l’aide financière et fixation du montant final
 
-à concurrencer les produits indigènes.21
-2 Les mesures destinées à promouvoir les ventes de vin dans le pays ne donnent droit
+<sup>1</sup> L’OFAG décide de l’allocation des aides financières par voie de décision.[^33]
 
-à une aide que si elles:
-a.
+<sup>2</sup> L’OFAG fixe les modalités de paiement au cas par cas.
 
-ne contiennent pas de scènes de consommation d’alcool;
+<sup>3</sup> Le montant final est fixé après vérification du décompte définitif présenté par les requérants.
 
-b.
+<sup>4</sup> Les prises de position visées à l’art. 14, al. 3, ne sont pas contraignantes pour la décision de l’OFAG.[^34]
 
-ne s’adressent pas aux jeunes;
+###### Art. 17[^35] Contrôle marketing, contrôle d’impact et rapport
 
-c.
+<sup>1</sup> Les bénéficiaires d’aides financières doivent effectuer un contrôle marketing des différentes mesures. Ils présentent les résultats à l’OFAG dans le cadre d’un rapport annuel, au plus tard avant le versement final.
 
-comprennent une référence à un des messages du programme de prévention
-de la Confédération «Ça débouche sur quoi?».
+<sup>2</sup> Ils doivent contrôler l’atteinte des objectifs d’impact définis. Tous les quatre ans au moins, ils doivent présenter un rapport à l’OFAG sur l’impact du projet.
 
-3 Les prestations de services ayant un lien avec l’agriculture et fournies dans le
+# Section 7 Dispositions finales
 
-domaine de l’agritourisme ne donnent droit à une aide que dans le cadre d’un projet
-unique coordonné à l’échelle nationale.
-
-18
-19
-20
-21
-
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3951).
-Anc. avant l’art. 6.
-Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3951).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3951).
-
-5
-
-916.010
-
-Section 3
-
-Production agricole
-
-Projets organisés à l’échelle suprarégionale
-
-Art. 11
-1 Une aide peut être accordée pour des projets organisés à l’échelle suprarégionale
-
-dans les domaines de la communication-marketing réalisée en commun, de la coordination et des prestations de services fournies pour des projets organisés à l’échelle
-régionale.
-2 et 3 …22
-4 Les fonds propres, sans les contributions des cantons, doivent représenter au moins
-
-25 % des coûts imputables.
-5 …23
-
-Section 424
-
-Initiatives d’exportation
-
-Art. 12
-
-Exigences générales
-
-1 En ce qui concerne les initiatives relatives à une analyse du marché, une aide est
-
-accordée pour les mesures visant à l’évaluation des perspectives stratégiques de
-succès sur les nouveaux marchés, notamment pour l’acquisition de données concernant les attentes des consommateurs, les conditions du marché, la taille des marchés,
-les structures de distributions et les concurrents.
-2 En ce qui concerne les initiatives visant la prospection de nouveaux marchés, une
-
-aide est accordée pour la mise en œuvre par les filières de stratégies en matière de
-marques faîtières, ainsi que des stratégies d’entreprises individuelles. Les stratégies
-d’entreprises individuelles ne sont soutenues que si elles sont subordonnées aux
-objectifs stratégiques et spécifiques au marché de la filière concernée visés à
-l’art. 12a.
-3 Les demandes d’aide financière doivent être déposées par les organisations repré-
-
-sentatives et responsables des mesures visées à l’art. 9a pour chaque filière.
-4 L’aide financière est accordée pour un maximum de cinq ans par projet.
-
-Art. 12a
-
-Exigences spécifiques portant sur les initiatives soutenues
-visant une prospection de nouveaux marchés
-
-1 Le requérant doit établir une analyse du portefeuille de pays pour l’évaluation de
-
-l’attractivité des marchés d’exportation du point de vue des investissements dans le
-marketing.
-2 L’analyse du portefeuille se fonde sur:
-
-22
-23
-24
-
-6
-
-Abrogés par le ch. I de l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3951).
-Abrogé par le ch. I de l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3951).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3951).
-
-O sur la promotion des ventes de produits agricoles
-
-916.010
-
-a.
-
-l’appréciation de l’attrait que présentent des marchés cibles pour la mise en
-œuvre de mesures de promotion des ventes;
-
-b.
-
-l’appréciation de la compétitivité des différents produits agricoles.
-
-3 Le requérant établit une stratégie spécifique pour chaque marché cible avec des
-
-objectifs correspondants.
-Art. 12b
-
-Etudes préliminaires
-
-L’OFAG peut octroyer une aide financière unique s’élevant au plus à 50 % des coûts
-imputables et au maximum à 20 000 francs par projet pour les études préliminaires.
-Art. 12c
-
-Suppression des entraves techniques au commerce
-
-L’OFAG peut accorder une aide financière unique s’élevant au plus à 50 % des
-coûts imputables pour des mesures visant à supprimer les entraves techniques au
-commerce qu’il faut prendre pour atteindre les objectifs stratégiques et spécifiques
-au marché de la filière selon l’art. 12a.
-
-Section 5
-
-Principes de l’attribution des fonds
-
-Art. 1325
-
-Attribution des fonds
-
-1 Les fonds disponibles pour les projets visés à l’art. 1, al. 1, let. a et b, sont utilisés à
-
-raison de:
-a.
-
-15 % pour des mesures visées à l’art. 9a, let. a à e, ainsi que pour des projets
-suprarégionaux visés à l’art. 1, al. 1, let. b;
-
-b.
-
-5 % pour des mesures d’information sur les prestations d’intérêt public fournies par l’agriculture suisse.
-
-2 Si les demandes concernant les mesures citées à l’al. 1 dépassent les fonds dispo-
-
-nibles, l’OFAG accorde la priorité aux mesures qui génèrent une plus-value élevée
-pour l’agriculture sur le marché.
-3 Les fonds disponibles pour les produits et groupes de produits visés à l’annexe sont
-
-répartis par l’OFAG entre ces produits et groupes de produits sur la base de leur
-intérêt en matière d’investissement.
-4 Si les différentes filières mettent en œuvre des mesures communes suprasectoriel-
-
-les, celles-ci sont financées par les fonds mis à disposition pour les produits ou
-groupes de produits visés à l’annexe.
-5 L’OFAG peut attribuer les fonds non utilisés en dérogation aux al. 1 et 3.
-
-25
-
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3951).
-
-7
-
-916.010
-Art. 13a26
-
-Production agricole
-
-Analyse du portefeuille
-
-1 Afin d’évaluer l’intérêt à investir que présentent les produits ou catégories de
-
-produits, l’OFAG effectue, tous les quatre ans au moins, une analyse du portefeuille.
-2 L’analyse du portefeuille se fonde sur:
-
-a.
-
-l’appréciation de l’attrait que présentent des marchés cibles pour la mise en
-œuvre de mesures de promotion des ventes;
-
-b.
-
-l’appréciation de la compétitivité des différents produits agricoles.
-
-Section 6
-
-Procédure
-
-Art. 1427
-
-Demandes pour des projets organisés à l’échelle nationale
-ou suprarégionale
-
-Les demandes portant sur des projets organisés à l’échelle nationale ou suprarégionale doivent être présentées avant le 31 mai de l’année précédant leur réalisation. Le
-dossier doit comprendre les données suivantes:
-a.
-
-un descriptif du projet;
-
-b.
-
-un business plan;
-
-c.
-
-un budget;
-
-d.
-
-un plan de financement;
-
-e.
-
-un concept pour le contrôle marketing.
-
-Art. 1528
-
-Demandes pour des initiatives d’exportation
-
-1 Les
-
-demandes portant sur des initiatives d’exportation doivent être présentées
-avant le 30 septembre de l’année précédant leur réalisation.
-
-2 Les demandes portant sur des initiatives d’analyse du marché doivent comprendre
-
-les données et documents suivants:
-a.
-
-les premières considérations stratégiques concernant la prospection de nouveaux marchés;
-
-b.
-
-une description du projet;
-
-c.
-
-un budget;
-
-d.
-
-un plan de financement.
-
-3 Les demandes portant sur des initiatives de prospection du marché doivent com-
-
-prendre les données et documents suivants:
-26
-27
-28
-
-8
-
-Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3951).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3951).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3951).
-
-O sur la promotion des ventes de produits agricoles
-
-a.
-
-une analyse du portefeuille des pays;
-
-b.
-
-un descriptif du projet;
-
-c.
-
-un business plan avec un horizon de planification de cinq ans;
-
-d.
-
-un calcul du seuil de rentabilité;
-
-e.
-
-un budget;
-
-f.
-
-un plan de financement;
-
-g.
-
-un concept pour le contrôle marketing.
-
-916.010
-
-4 Les demandes portant sur des études préliminaires doivent comprendre une des-
-
-cription du projet, un budget et un plan de financement.
-Art. 16
-
-Décision concernant l’aide financière et fixation du montant final
-
-1 Après examen de la demande, l’OFAG alloue l’aide financière par voie de déci-
-
-sion. Les décisions portant sur les projets organisés à l’échelle nationale sont prises
-chaque année avant le 30 novembre.
-2 L’OFAG fixe les modalités de paiement au cas par cas.
-3 Le montant final est fixé après vérification du décompte définitif présenté par les
-
-requérants.
-Art. 1729
-
-Contrôle marketing et rapport
-
-Les bénéficiaires d’aides financières sont tenus d’effectuer un contrôle marketing.
-Chaque année, ils doivent présenter un rapport à l’OFAG sur les résultats des mesures, au plus tard avant le versement final.
-
-Section 7
-
-Dispositions finales
-
-Art. 18
-
-Exécution
+###### Art. 18 Exécution
 
 L’OFAG est chargé de l’exécution de la présente ordonnance.
-Art. 19
 
-Abrogation du droit en vigueur
+###### Art. 19 Abrogation du droit en vigueur
 
-L’ordonnance du 7 décembre 1998 sur l’aide à la promotion des ventes de produits
-agricoles30 est abrogée.
+L’ordonnance du 7 décembre 1998 sur l’aide à la promotion des ventes de produits agricoles[^36] est abrogée.
 
-29
-30
+###### Art. 20[^37] Dispositions transitoires
 
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3951).
-[RO 1998 3205, 2000 187 art. 22 al. 1 ch. 23, 2002 4311, 2003 5415]
+<sup>1</sup> L’ancien droit s’applique aux demandes concernant des projets organisés à l’échelon national ou suprarégional dont l’année de réalisation est 2014.
 
-9
+<sup>2</sup> Les demandes concernant les initiatives d’exportation qui requièrent une aide financière à partir de l’année 2014 doivent être déposées auprès de l’OFAG au plus tard le 31 mars 2014.
 
-916.010
-Art. 2031
+<sup>3</sup> Les demandes concernant des projets organisés à l’échelon suprarégional qui sont réalisés en 2015 doivent être déposées auprès de l’OFAG au plus tard le 30 septembre 2014.
 
-Production agricole
+###### Art. 20a[^38] Disposition transitoire relative à la modification du 18 octobre 2017
 
-Dispositions transitoires
+L’ancien droit s’applique aux demandes de soutien pour les projets réalisés en 2018.
 
-1 L’ancien
+###### Art. 21 Entrée en vigueur
 
-droit s’applique aux demandes concernant des projets organisés à
-l’échelon national ou suprarégional dont l’année de réalisation est 2014.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2007.
 
-2 Les
-
-demandes concernant les initiatives d’exportation qui requièrent une aide
-financière à partir de l’année 2014 doivent être déposées auprès de l’OFAG au plus
-tard le 31 mars 2014.
-
-3 Les demandes concernant des projets organisés à l’échelon suprarégional qui sont
-
-réalisés en 2015 doivent être déposées auprès de l’OFAG au plus tard le 30 septembre 2014.
-Art. 21
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2007.
-
-31
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3951).
-
-O sur la promotion des ventes de produits agricoles
-
-916.010
 Annexe
-(art. 6 et 13)
 
-Produits et catégories de produits au sens
-de la présente ordonnance
-a.
-
-Lait et produits laitiers;
-
-b.
-
-Fromage (dans le pays, à l’étranger);
-
-c.
-
-Viande;
-
-d.
-
-Pommes de terre;
-
-e.
-
-Céréales;
-
-f.
-
-Oléagineux;
-
-g.
-
-Légumes;
-
-h.
-
-Fruits;
-
-i.
-
-Jus de fruits;
-
-j.
-
-Denrées issues de l’horticulture productrice (fleurs coupées, plantes en pot et
-ornementales);
-
-k.
-
-Vin;
-
-l.
-
-Œufs;
-
-m. Animaux d’élevage et de rente;
-n.
-
-Poissons;
-
-o.
-
-Miel;
-
-p.
-
-Champignons.
-
-11
-
-916.010
-
-12
-
-Production agricole
+[^1]: RS 910.1
+[^2]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6115).
+[^3]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6115).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3951).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3951).
+[^6]: RS 812.121
+[^7]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6115).
+[^8]: RS 232.11
+[^9]: RS 232.112.1
+[^10]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6115).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6115).
+[^12]: Abrogé par le ch. I de l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3951).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3951).
+[^14]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^15]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6115).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6115).
+[^17]: Anciennement avant l’art. 6. Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6115).
+[^18]: Introduit par le ch. I de l’O du 23 oct. 2013 (RO 2013 3951). Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6115).
+[^19]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6115).
+[^20]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6115).
+[^21]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6115).
+[^22]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6115).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3951).
+[^24]: Abrogé par le ch. I de l’O du 18 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 6115).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3951).
+[^26]: Nouvelle désignation selon le ch. I de de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3951). Il a été tenu compte de cette mod. dans tout le texte.
+[^27]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6115).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6115).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3951).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6115).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6115).
+[^32]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6115).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6115).
+[^34]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6115).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6115).
+[^36]: [RO 1998 3205,2000 187 art. 22 al. 1 ch. 23, 2002 4311, 2003 5415]
+[^37]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3951).
+[^38]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6115).
