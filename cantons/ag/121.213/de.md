@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "121.213"
 title: "Verordnung über das Kantons- und das Gemeindebürgerrecht"
 lang: "de"
-version: "2016-04-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/121.213/versions/2216/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/121.213/versions/2518/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1726"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Kantons- und das Gemeindebürgerrecht
 
 (KBüV)
 
-Vom 16.12.2015 (Stand 01.04.2016)
+Vom 16.12.2015 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -37,17 +37,17 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden tragen den Fähigkeiten von gesuchstellenden Personen mit körperlichen, geistigen, psychischen oder anderen Beeinträchtigungen insbesondere Rechnung durch:
 
-- a) Hilfestellungen beim Sprachtest und beim Staatsbürgerlichen Test,
-- b) Dispensationen vom Sprachtest und vom Staatsbürgerlichen Test,
+- a) \* Hilfestellungen beim Staatsbürgerlichen Test,
+- b) \* Dispensationen vom Staatsbürgerlichen Test,
 - c) Hilfestellungen beim Einbürgerungsgespräch.
 
-###### § 3 Sprachliche und staatsbürgerliche Kenntnisse
+###### § 3 Staatsbürgerliche Kenntnisse \*
 
-<sup>1</sup> Zur Prüfung der sprachlichen und staatsbürgerlichen Kenntnisse verwenden die Gemeinden ausschliesslich die Tests des DVI.
+<sup>1</sup> Zur Prüfung der staatsbürgerlichen Kenntnisse verwenden die Gemeinden ausschliesslich den Test des DVI. \*
 
-<sup>2</sup> Diese Tests sind bei gesuchstellenden Personen ab vollendetem 16. Lebensjahr durchzuführen. Massgebend ist der Zeitpunkt der Gesuchseinreichung.
+<sup>2</sup> Dieser Test ist bei gesuchstellenden Personen ab vollendetem 16. Lebensjahr durchzuführen. Massgebend ist der Zeitpunkt der Gesuchseinreichung. \*
 
-<sup>3</sup> Gesuchstellende Personen mit offenkundig sehr guten Deutschkenntnissen werden vom Sprachtest befreit.
+<sup>3</sup> … \*
 
 ###### § 4 Achtung der Werte der Verfassung
 
@@ -103,7 +103,8 @@ beschliesst:
 - d) bei Arbeitnehmenden: Bestätigung der aktuellen Arbeitgeberin beziehungsweise des aktuellen Arbeitgebers,
 - e) bei Lernenden: Bestätigung des Lehrbetriebs,
 - f) bei Studierenden: Immatrikulationsbestätigung,
-- g) bei Schülerinnen und Schülern: Bestätigung der aktuellen Schule.
+- g) \* bei Schülerinnen und Schülern: Bestätigung der aktuellen Schule,
+- h) \* Kopie des Sprachdiploms oder Nachweis eines mindestens 5 Jahre dauernden Besuchs der obligatorischen Schule in Deutsch oder einer Ausbildung auf Sekundarstufe II oder Tertiärstufe in Deutsch, sofern die Muttersprache nicht Deutsch ist.
 
 <sup>2</sup> Bei Bedarf können die für die Erhebungen zuständigen kommunalen und kantonalen Stellen bei der gesuchstellenden Person oder bei Drittpersonen weitere relevante Unterlagen verlangen.
 
@@ -124,7 +125,7 @@ beschliesst:
 
 <sup>1</sup> Für die Zusicherung des Gemeindebürgerrechts sowie für ihren Bericht zuhanden des Kantons verwenden die Gemeinden die kantonalen Formulare.
 
-<sup>2</sup> Die Gemeinden reichen diese dem DVI mit den darin aufgeführten Gesuchsbeilagen sowie den zusätzlichen für die Einbürgerung relevanten eigenen Erhebungsunterlagen ein.
+<sup>2</sup> Die Gemeinden reichen diese dem DVI mit den erforderlichen Gesuchsbeilagen sowie den zusätzlichen für die Einbürgerung relevanten eigenen Erhebungsunterlagen ein. \*
 
 <sup>3</sup> Die Aktenübermittlung an das DVI erfolgt umgehend nach Rechtskraft der Zusicherung des Gemeindebürgerrechts, sobald die von der Gemeinde erhobene Gebühr bezahlt ist.
 
@@ -152,8 +153,9 @@ beschliesst:
 - d) Aufnahme in das Kantonsbürgerrecht
 - e) Entlassung aus dem Schweizer Bürgerrecht
 - f) Feststellung des Bürgerrechts
+- g) \* Nichtigerklärung von ordentlichen Einbürgerungen von Ausländerinnen und Ausländern
 
-<sup>2</sup> Für minderjährige Kinder, die in das Gesuch der Eltern einbezogen sind, werden bis zum vollendeten 10. Lebensjahr keine Gebühren erhoben. Danach beträgt die Gebühr die Hälfte der Tarife gemäss Absatz 1. Massgebend ist der Zeitpunkt des jeweiligen Entscheids.
+<sup>2</sup> Für minderjährige Kinder, die in das Gesuch der Eltern einbezogen sind, werden bis zum vollendeten 10. Lebensjahr keine Gebühren erhoben. Danach beträgt die Gebühr die Hälfte der Tarife gemäss Absatz 1. Massgebend ist der Zeitpunkt der Gesuchseinreichung. \*
 
 <sup>3</sup> Die Gemeinden können auf die Erhebung einer Gebühr gemäss Absatz 1 lit. b ganz oder teilweise verzichten.
 
@@ -288,9 +290,15 @@ beschliesst:
 
 <sup>1</sup> Nach dem 1. Januar 2014 eingereichte Gesuche um ordentliche Einbürgerung sind elektronisch, vor diesem Zeitpunkt eingereichte entsprechende Gesuche in Papierform an das DVI weiterzuleiten.
 
-<sup>2</sup> Die Gemeinden erfassen innert vier Monaten nach Inkrafttreten dieser Verordnung alle nach dem 1. Januar 2014 eingereichten hängigen und noch nicht an den Kanton weitergeleiteten Gesuche um ordentliche Einbürgerung im Informationssystem EEP.
+<sup>2</sup> … \*
 
-<sup>3</sup> Das DVI erfasst innert vier Monaten nach Inkrafttreten dieser Verordnung alle nach dem 1. Januar 2014 eingereichten und bereits an den Kanton weitergeleiteten hängigen Gesuche um ordentliche Einbürgerung, die noch nicht an den Bund weitergeleitet worden sind, im Informationssystem EEP.
+<sup>3</sup> … \*
+
+###### § 30a \* Übergangsrecht zur Änderung vom 27. September 2017
+
+<sup>1</sup> Bei vor Inkrafttreten dieser Änderung eingereichten Gesuchen sind die Sprachkenntnisse ausschliesslich anlässlich des Einbürgerungsgesprächs zu beurteilen, sofern der kantonale Test der sprachlichen Kenntnisse gemäss bisherigem Recht bis zum 30. Juni 2018 noch nicht absolviert worden ist.
+
+<sup>2</sup> Für den kantonalen Test der sprachlichen Kenntnisse kommen während der Übergangsfrist die bisherigen Bestimmungen zur Anwendung.
 
 ###### § 31 Inkrafttreten
 
@@ -315,12 +323,40 @@ Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 16.12.2015 | 01.04.2016 | Erlass | Erstfassung | 2016/1-09 |
+| 27.09.2017 | 01.01.2018 | § 2 Abs. 1, lit. a) | geändert | 2017/9-14 |
+| 27.09.2017 | 01.01.2018 | § 2 Abs. 1, lit. b) | geändert | 2017/9-14 |
+| 27.09.2017 | 01.01.2018 | § 3 | Titel geändert | 2017/9-14 |
+| 27.09.2017 | 01.01.2018 | § 3 Abs. 1 | geändert | 2017/9-14 |
+| 27.09.2017 | 01.01.2018 | § 3 Abs. 2 | geändert | 2017/9-14 |
+| 27.09.2017 | 01.01.2018 | § 3 Abs. 3 | aufgehoben | 2017/9-14 |
+| 27.09.2017 | 01.01.2018 | § 9 Abs. 1, lit. g) | geändert | 2017/9-14 |
+| 27.09.2017 | 01.01.2018 | § 9 Abs. 1, lit. h) | eingefügt | 2017/9-14 |
+| 27.09.2017 | 01.01.2018 | § 12 Abs. 2 | geändert | 2017/9-14 |
+| 27.09.2017 | 01.01.2018 | § 15 Abs. 1, lit. g) | eingefügt | 2017/9-14 |
+| 27.09.2017 | 01.01.2018 | § 15 Abs. 2 | geändert | 2017/9-14 |
+| 27.09.2017 | 01.01.2018 | § 30 Abs. 2 | aufgehoben | 2017/9-14 |
+| 27.09.2017 | 01.01.2018 | § 30 Abs. 3 | aufgehoben | 2017/9-14 |
+| 27.09.2017 | 01.01.2018 | § 30a | eingefügt | 2017/9-14 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.12.2015 | 01.04.2016 | Erstfassung | 2016/1-09 |
+| § 2 Abs. 1, lit. a) | 27.09.2017 | 01.01.2018 | geändert | 2017/9-14 |
+| § 2 Abs. 1, lit. b) | 27.09.2017 | 01.01.2018 | geändert | 2017/9-14 |
+| § 3 | 27.09.2017 | 01.01.2018 | Titel geändert | 2017/9-14 |
+| § 3 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | 2017/9-14 |
+| § 3 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | 2017/9-14 |
+| § 3 Abs. 3 | 27.09.2017 | 01.01.2018 | aufgehoben | 2017/9-14 |
+| § 9 Abs. 1, lit. g) | 27.09.2017 | 01.01.2018 | geändert | 2017/9-14 |
+| § 9 Abs. 1, lit. h) | 27.09.2017 | 01.01.2018 | eingefügt | 2017/9-14 |
+| § 12 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | 2017/9-14 |
+| § 15 Abs. 1, lit. g) | 27.09.2017 | 01.01.2018 | eingefügt | 2017/9-14 |
+| § 15 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | 2017/9-14 |
+| § 30 Abs. 2 | 27.09.2017 | 01.01.2018 | aufgehoben | 2017/9-14 |
+| § 30 Abs. 3 | 27.09.2017 | 01.01.2018 | aufgehoben | 2017/9-14 |
+| § 30a | 27.09.2017 | 01.01.2018 | eingefügt | 2017/9-14 |
 
 [^1]: SAR 121.200
 [^2]: SAR 150.700
