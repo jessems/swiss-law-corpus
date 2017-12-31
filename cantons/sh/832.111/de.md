@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.111"
 title: "Verordnung über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/71187/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/71189/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14093"
 format: "pdf"
 ---
@@ -508,7 +508,7 @@ Sie ist im Amtsblatt zu veröffentlichen 12) und in die kantonale Gesetzessammlu
 
 Schaffhauser Rechtsbuch 1997
 
-1/2017
+1/2018
 
 11
 
@@ -519,57 +519,63 @@ Verordnung über den Vollzug des Krankenversicherungsgesetzes
 Anhang
 
 Durchführung der Prämienverbilligung im
-Jahre 2017 38)
-1. Berechnungsgrundlagen, ordentliches
+Jahre 2018 38)
+1.
+
+Berechnungsgrundlagen, ordentliches
 Verfahren
+
 1 Die Richtprämien gemäss § 11 des Dekretes (Jahresprämien)
 werden für die Prämienregion 1 (Stadt Schaffhausen und Gemeinde Neuhausen am Rheinfall) wie folgt festgelegt:
-a) Personen der Jahrgänge 1991 und älter
-Fr. 4‘539
-b) Personen der Jahrgänge 1992 - 1998
-Fr. 3’735
-c) Kinder (Jahrgänge 1999 und jünger)
-Fr. 1'061
+a) Personen der Jahrgänge 1992 und älter
+Fr. 4‘702
+b) Personen der Jahrgänge 1993 - 1999
+Fr. 3’870
+c) Kinder (Jahrgänge 2000 und jünger)
+Fr. 1'102
 2 Für Personen mit Wohnsitz in der Prämienregion 2
 (übrige Gemeinden) gelten folgende Richtprämien:
-a) Personen der Jahrgänge 1991 und älter
-Fr. 4'192
-b) Personen der Jahrgänge 1992 - 1998
-Fr. 3‘411
-c) Kinder (Jahrgänge 1999 und jünger)
-Fr. 969
-3
-Zur Bestimmung des anrechenbaren Einkommens im Sinne von
-§ 12 des Dekrets wird auf die Steuerfaktoren abgestellt, die an einem von den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im Januar 2017 verfügbar
+a) Personen der Jahrgänge 1992 und älter
+Fr. 4'355
+b) Personen der Jahrgänge 1993 - 1999
+Fr. 3‘564
+c) Kinder (Jahrgänge 2000 und jünger)
+Fr. 1'010
+3 Zur Bestimmung des anrechenbaren Einkommens im Sinne von
+§ 12 des Dekrets wird auf die Steuerfaktoren abgestellt, die an einem von den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im Januar 2018 verfügbar
 sind.
 
-2. Versand Antragsformulare
-1
+2.
+
+Versand Antragsformulare
+
 Antragsformulare sind durch die AHV-Ausgleichskasse in der
 Prämienregion 1 zumindest jenen direkt besteuerten Personen zuzustellen, deren anrechenbares Einkommen im Sinne von § 12
 des Dekrets über den Vollzug des Krankenversicherungsgesetzes
 die folgenden Grenzwerte unterschreitet:
-a) Alleinstehende Jahrgang 1991 und älter
-Fr. 29'600
-b) Alleinstehende Jahrgang 1992 bis 1996
-Fr. 24'240
+a) Alleinstehende Jahrgang 1992 und älter
+Fr. 30'680
+b) Alleinstehende Jahrgang 1993 bis 1997
+Fr. 25'130
 c) Verheiratete (gemeinsam besteuert)
-Fr. 59'850
-d) Zuschlag pro Kind Jahrgang 1999 und jünger
-Fr. 7'075
-e) Zuschlag pro Kind Jahrgang 1997 / 1998
-Fr. 24'900
-2 Für die Prämienregion 2 gelten folgende Grenzwerte:
-a) Alleinstehende Jahrgang 1991 und älter
-Fr. 27'285
-b) Alleinstehende Jahrgang 1992 bis 1996
-Fr. 22'080
+Fr. 62'020
+d) Zuschlag pro Kind Jahrgang 2000 und jünger
+Fr. 7'350
+e) Zuschlag pro Kind Jahrgang 1998 / 1999
+Fr. 25'800
+2
+Für die Prämienregion 2 gelten folgende Grenzwerte:
+a) Alleinstehende Jahrgang 1992 und älter
+Fr. 28'360
+b) Alleinstehende Jahrgang 1993 bis 1997
+Fr. 23'090
 c) Verheiratete (gemeinsam besteuert)
-Fr. 55'235
-d) Zuschlag pro Kind Jahrgang 1999 und jünger
-Fr. 6'460
-e) Zuschlag pro Kind Jahrgang 1997 / 1998
-Fr. 22'740
+Fr. 57'400
+d) Zuschlag pro Kind Jahrgang 2000 und jünger
+Fr. 6'730
+e) Zuschlag pro Kind Jahrgang 1998 / 1999
+Fr. 23'760
+1
 
 12
 
@@ -577,15 +583,17 @@ Schaffhauser Rechtsbuch 1997
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
+3.
+
 832.111
 
-3. Fristen
-Für das Antragsverfahren gelten die folgenden Termine:
-a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 31. Januar 2017;
-b) ordentliche Frist zur Einreichung der Anträge: 30. April 2017;
-c) letzte Nachfrist bei wichtigen Gründen gemäss § 15 Abs. 2:
-15. Juni 2017.
+Fristen
 
+Für das Antragsverfahren gelten die folgenden Termine:
+a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 31. Januar 2018;
+b) ordentliche Frist zur Einreichung der Anträge: 30. April 2018;
+c) letzte Nachfrist bei wichtigen Gründen gemäss § 15 Abs. 2:
+15. Juni 2018.
 Fussnoten:
 1) SHR 832.110.
 3) SR 832.10.
@@ -620,10 +628,11 @@ am 1. Januar 2003 (Amtsblatt 2002, S. 2067).
 am 1. Januar 2008 (Amtsblatt 2007, S. 1929, 2008, S. 84).
 29) Fassung gemäss RRB vom 2. Dezember 2008, in Kraft getreten am
 1. Januar 2009 (Amtsblatt 2008, S. 1789).
-
+31) Fassung von Satz 2 gemäss RRB vom 2. September 2009, in Kraft
+getreten am 1. März 2010 (Amtsblatt 2009, S. 1807).
 Schaffhauser Rechtsbuch 1997
 
-1/2017
+1/2018
 
 13
 
@@ -631,8 +640,6 @@ Schaffhauser Rechtsbuch 1997
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
-31) Fassung von Satz 2 gemäss RRB vom 2. September 2009, in Kraft
-getreten am 1. März 2010 (Amtsblatt 2009, S. 1807).
 32) Fassung gemäss RRB vom 13. Dezember 2011, in Kraft getreten
 am 1. Januar 2012 (Amtsblatt 2011, S. 1736).
 33) Aufgehoben durch RRB vom 13. Dezember 2011, in Kraft getreten
@@ -645,8 +652,8 @@ am 1. Juni 2012 (Amtsblatt 2012, S. 745).
 am 1. Januar 2014 (Amtsblatt 2013, S. 1866).
 37) Aufgehoben durch RRB vom 10. Dezember 2013, in Kraft getreten
 am 1. Januar 2014 (Amtsblatt 2013, S. 1866).
-38) Fassung gemäss RRB vom 25. Oktober 2016, in Kraft getreten am
-1. Januar 2017 (Amtsblatt 2016, S. 1711).
+38) Fassung gemäss RRB vom 14. November 2017, in Kraft getreten
+am 1. Januar 2018 (Amtsblatt 2017, S. 1817).
 
 14
 
