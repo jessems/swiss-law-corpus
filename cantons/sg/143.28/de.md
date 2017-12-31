@@ -3,142 +3,75 @@ jurisdiction: "SG"
 number: "143.28"
 title: "Verordnung über die Beteiligung der Versicherten an der Ausfinanzierung der St.Galler Pensionskasse"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/84823/de"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.28/versions/2340/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17195"
-format: "pdf"
+format: "lexwork"
 ---
-
-Gesetzessammlung des Kantons St.Gallen
 
 143.28
 
-Verordnung
-über die Beteiligung der Versicherten an der Ausfinanzierung der
-St.Galler Pensionskasse
-vom 5. November 2013 (Stand 1. Januar 2015)
+Verordnung<br>über die Beteiligung der Versicherten an der Ausfinanzierung der St.Galler Pensionskasse
+
+(AusfV)
+
+vom 05.11.2013 (Stand 01.01.2018)
 
 Die Regierung des Kantons St.Gallen
+
 erlässt
-in Ausführung von Art. 23 Bst. a des Gesetzes über die St.Galler Pensionskasse
-vom 9. Juni 20131
-als Verordnung:2
-Art. 1
 
-Geltungsbereich
+in Ausführung von Art. 23 Bst. a des Gesetzes über die St.Galler Pensionskasse vom 9. Juni 2013[^1]
 
-Dieser Erlass gilt:
-a) für das bei der St.Galler Pensionskasse versicherte Staatspersonal;
-b) für die bei der St.Galler Pensionskasse versicherten Mitarbeiterinnen und Mitarbeiter der selbständigen öffentlich-rechtlichen Anstalten, der öffentlich-rechtlichen Stiftungen und der Träger der öffentlichen Volksschule.
-1
+als Verordnung:[^2]
 
-Art. 2
+###### Art. 1 Geltungsbereich
 
-Beteiligung a) im Jahr 2014
+<sup>1</sup> Dieser Erlass gilt:
 
-Die Versicherten nach Art. 1 dieses Erlasses leisten dem Kanton eine Rückerstattung von 1 Prozent ihres bei der St.Galler Pensionskasse versicherten Lohns.
-1
+- a) für das bei der St.Galler Pensionskasse versicherte Staatspersonal;
+- b) für die bei der St.Galler Pensionskasse versicherten Mitarbeiterinnen und Mitarbeiter der selbständigen öffentlich-rechtlichen Anstalten, der öffentlich-rechtlichen Stiftungen und der Träger der öffentlichen Volksschule.
 
-Die Regierung ändert durch Nachtrag diesen Erlass, wenn der definitiv feststehende Ausfinanzierungsbeitrag des Kantons nach Art. 19 des Gesetzes über die
-St.Galler Pensionskasse vom 9. Juni 20133eine Änderung erfordert.
-2
+###### Art. 2 Beteiligung a) im Jahr 2014
 
-Art. 3
-1
+<sup>1</sup> Die Versicherten nach Art. 1 dieses Erlasses leisten dem Kanton eine Rückerstattung von 1 Prozent ihres bei der St.Galler Pensionskasse versicherten Lohns.
 
-1
-2
-3
+<sup>2</sup> Die Regierung ändert durch Nachtrag diesen Erlass, wenn der definitiv feststehende Ausfinanzierungsbeitrag des Kantons nach Art. 19 des Gesetzes über die St.Galler Pensionskasse vom 9. Juni 2013[^3]eine Änderung erfordert.
 
-b) in den Jahren 2015 bis 2018
+###### Art. 3 b) in den Jahren 2015 bis 2018
 
-…*
+<sup>1</sup> …\*
 
-sGS 864.1.
-Abgekürzt AusfV. In Vollzug ab 1. Januar 2014.
-sGS 864.1.
+<sup>2</sup> Die Versicherten nach Art. 1 dieses Erlasses leisten dem Kanton in den Jahren 2015 bis 2017 eine Rückerstattung von 1 Prozent ihres bei der St.Galler Pensionskasse versicherten Lohns.\*
+
+<sup>3</sup> Die Versicherten nach Art. 1 dieses Erlasses leisten dem Kanton in den Monaten Januar und Februar des Jahres 2018 eine Rückerstattung von 0,9 Prozent ihres bei der St.Galler Pensionskasse versicherten Lohns.\*
+
+###### Art. 4 Vollzugsbeginn
+
+<sup>1</sup> Dieser Erlass wird ab 1. Januar 2014 angewendet.
 
 nGS 2014-004
 
-143.28
-Die Versicherten nach Art. 1 dieses Erlasses leisten dem Kanton in den Jahren
-2015 bis 2017 eine Rückerstattung von 1 Prozent ihres bei der St.Galler Pensionskasse versicherten Lohns.*
-2
+# \* Änderungstabelle - Nach Bestimmung
 
-Die Regierung legt durch Nachtrag zu diesem Erlass Höhe und Dauer der Beteiligung der Versicherten im Jahr 2018 fest.*
-3
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2014-004 | 05.11.2013 | 01.01.2014 |
+| Art. 3, Abs. 1 | aufgehoben | 2014-060 | 14.10.2014 | 01.01.2015 |
+| Art. 3, Abs. 2 | eingefügt | 2014-060 | 14.10.2014 | 01.01.2015 |
+| Art. 3, Abs. 3 | eingefügt | 2014-060 | 14.10.2014 | 01.01.2015 |
+| Art. 3, Abs. 3 | geändert | 2018-003 | 05.12.2017 | 01.01.2018 |
 
-Art. 4
-1
+# \* Änderungstabelle - Nach Erlassdatum
 
-2
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 05.11.2013 | 01.01.2014 | Erlass | Grunderlass | 2014-004 |
+| 14.10.2014 | 01.01.2015 | Art. 3, Abs. 1 | aufgehoben | 2014-060 |
+| 14.10.2014 | 01.01.2015 | Art. 3, Abs. 2 | eingefügt | 2014-060 |
+| 14.10.2014 | 01.01.2015 | Art. 3, Abs. 3 | eingefügt | 2014-060 |
+| 05.12.2017 | 01.01.2018 | Art. 3, Abs. 3 | geändert | 2018-003 |
 
-Vollzugsbeginn
-
-Dieser Erlass wird ab 1. Januar 2014 angewendet.
-
-143.28
-
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
-Art. 3, Abs. 1
-Art. 3, Abs. 2
-Art. 3, Abs. 3
-
-Änderungstyp
-Grunderlass
-aufgehoben
-eingefügt
-eingefügt
-
-nGS-Fundstelle
-2014-004
-2014-060
-2014-060
-2014-060
-
-Erlassdatum
-05.11.2013
-14.10.2014
-14.10.2014
-14.10.2014
-
-Vollzugsbeginn
-01.01.2014
-01.01.2015
-01.01.2015
-01.01.2015
-
-Änderungstyp
-Grunderlass
-aufgehoben
-eingefügt
-eingefügt
-
-nGS-Fundstelle
-2014-004
-2014-060
-2014-060
-2014-060
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum
-05.11.2013
-14.10.2014
-14.10.2014
-14.10.2014
-
-Vollzugsbeginn
-01.01.2014
-01.01.2015
-01.01.2015
-01.01.2015
-
-Bestimmung
-Erlass
-Art. 3, Abs. 1
-Art. 3, Abs. 2
-Art. 3, Abs. 3
-
-3
+[^1]: sGS 864.1.
+[^2]: Abgekürzt AusfV. In Vollzug ab 1. Januar 2014.
+[^3]: sGS 864.1.
