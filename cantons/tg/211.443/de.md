@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "211.443"
 title: "Verordnung des Regierungsrates über die amtliche Vermessung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.443/versions/665/show_as_json"
+version: "2018-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.443/versions/2458/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18244"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über die amtliche Vermessung
 
-vom 22.11.2011 (Stand 01.01.2012)
+vom 22.11.2011 (Stand 01.01.2018)
 
 # 1. Allgemeine Bestimmungen
 
@@ -53,6 +53,8 @@ vom 22.11.2011 (Stand 01.01.2012)
 
 <sup>2</sup> Die Gemeinden können entlang von Flur- und Waldstrassen auf das Anbringen von Grenzzeichen in Absprache mit dem Amt für Geoinformation teilweise verzichten.
 
+<sup>3</sup> Auf das Anbringen von Grenzzeichen kann verzichtet werden, wenn dadurch die Bausubstanz beschädigt oder gefährdet wird. \*
+
 ###### § 7 Gemeindegrenzen
 
 <sup>1</sup> Die Gemeindegrenzen sind entlang von natürlichen oder künstlichen Grenzen wie Bächen, Strassen und Eisenbahnlinien sowie entlang von Grundstücksgrenzen zu verlegen.
@@ -87,7 +89,7 @@ vom 22.11.2011 (Stand 01.01.2012)
 
 <sup>1</sup> Der Plan für das Grundbuch und die weiteren zum Zwecke der Grundbuchführung erstellten Auszüge aus dem Grunddatensatz unterliegen der Genehmigung des Regierungsrates.
 
-<sup>2</sup> Werden nicht rechtsrelevante Informationsebenen bearbeitet, erfolgt die Genehmigung durch das Amt für Geoinformation.
+<sup>2</sup> Werden nicht rechtsrelevante Informationsebenen bearbeitet, erfolgt die Genehmigung durch das Departement. \*
 
 <sup>3</sup> Die Genehmigung erfolgt gestützt auf den Verifikationsbericht des Amtes für Geoinformation und eine Bescheinigung der auftraggebenden Stelle über die erfolgte öffentliche Auflage des Vermessungswerkes und die Erledigung aller Rechtsmittel, die gerichtlich anhängigen Fälle ausgenommen.
 
@@ -98,6 +100,8 @@ vom 22.11.2011 (Stand 01.01.2012)
 <sup>1</sup> Das Amt für Geoinformation ist zuständige kantonale Behörde für geografische Namen, soweit die Fachgesetzgebung nichts anderes bestimmt.
 
 <sup>2</sup> Es ist insbesondere zuständig für die Festlegung der geografischen Namen der amtlichen Vermessung (Flurnamen, Ortsnamen, Geländenamen, Bodenbedeckung und Einzelobjekte).
+
+<sup>3</sup> Es verwaltet die Daten des Thurgauer Namenbuchs, publiziert diese im ThurGIS und stellt sie berechtigten Dritten zur Verfügung. Die Nachführung dieser Daten hat es mit dem Schweizerischen Idiotikon abzusprechen und zu koordinieren. \*
 
 ###### § 13 Nomenklaturkommission
 
@@ -202,27 +206,15 @@ vom 22.11.2011 (Stand 01.01.2012)
 
 <sup>1</sup> Das Amt für Geoinformation ist für die periodische Nachführung und für besondere Anpassungen von aussergewöhnlich hohem nationalem Interesse zuständig.
 
-###### § 26 Öffentliche Auflage
+###### § 26 Information der Grundeigentümerinnen und -eigentümer \*
 
-<sup>1</sup> Die öffentliche Auflage ist gemäss § 9 anzukündigen und durchzuführen.
+<sup>1</sup> Der Abschluss der periodischen Nachführung ist im Amtsblatt zu publizieren mit dem Hinweis, dass ausschliesslich nicht rechtsverbindliche Angaben zu den Liegenschaften aktualisiert worden sind. \*
 
-<sup>2</sup> Wird eine Informationsveranstaltung im Sinne von § 27 durchgeführt, kann auf die Zustellung eines Güterzettels an Grundeigentümerinnen und -eigentümer mit Wohnsitz im betroffenen Gebiet verzichtet werden.
+<sup>2</sup> … \*
 
 <sup>3</sup> Auf Verlangen ist den Grundeigentümerinnen und -eigentümern gegen Gebühr ein Planausschnitt über ihre Liegenschaften oder flächenmässig ausgeschiedene selbständige und dauernde Rechte zuzustellen.
 
-###### § 27 Informationsveranstaltung
-
-<sup>1</sup> Vor der öffentlichen Auflage kann im betroffenen Gebiet eine öffentliche Informationsveranstaltung durchgeführt werden.
-
-<sup>2</sup> Die Veranstaltung ist im kantonalen Amtsblatt und in den Publikationsorganen der Gemeinden des betroffenen Gebietes anzukündigen.
-
-<sup>3</sup> An der Veranstaltung ist insbesondere über die geplanten Änderungen und die Einsprachemöglichkeiten zu informieren.
-
-###### § 28 Einsprache
-
-<sup>1</sup> Gegen die aufgelegte Nachführung und die Angaben im Güterzettel kann innerhalb der angesetzten Frist beim Amt für Geoinformation Einsprache erhoben werden.
-
-<sup>2</sup> Im Einspracheverfahren sind die betroffenen kantonalen Fachstellen anzuhören.
+###### § 27–28 \* …
 
 ## 5.4. Unterhalt
 
@@ -241,6 +233,8 @@ vom 22.11.2011 (Stand 01.01.2012)
 ###### § 30 Aufgaben des Kantons
 
 <sup>1</sup> Dem Amt für Geoinformation obliegt der Unterhalt der Lage- und Höhenfixpunkte 2 sowie der Kantonsgrenze.
+
+<sup>2</sup> Es regelt den Unterhalt und die Dokumentation der historischen Hoheitsgrenzzeichen in Zusammenarbeit mit dem Amt für Denkmalpflege und dem Staatsarchiv. \*
 
 # 6. Weitere Bestimmungen
 
@@ -271,5 +265,14 @@ ABl. 47/2011
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 22.11.2011 | 01.01.2012 | Erstfassung | ABl. 47/2011 |
+| § 6 Abs. 3 | 12.12.2017 | 01.01.2018 | eingefügt | 50/2017 |
+| § 11 Abs. 2 | 12.12.2017 | 01.01.2018 | geändert | 50/2017 |
+| § 12 Abs. 3 | 12.12.2017 | 01.01.2018 | eingefügt | 50/2017 |
+| § 26 | 12.12.2017 | 01.01.2018 | Titel geändert | 50/2017 |
+| § 26 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | 50/2017 |
+| § 26 Abs. 2 | 12.12.2017 | 01.01.2018 | aufgehoben | 50/2017 |
+| § 27 | 12.12.2017 | 01.01.2018 | aufgehoben | 50/2017 |
+| § 28 | 12.12.2017 | 01.01.2018 | aufgehoben | 50/2017 |
+| § 30 Abs. 2 | 12.12.2017 | 01.01.2018 | eingefügt | 50/2017 |
 
 [^1]: SR 746.1
