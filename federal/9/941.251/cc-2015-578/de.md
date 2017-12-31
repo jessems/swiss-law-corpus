@@ -5,1802 +5,625 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/578"
 title: "Verordnung des EJPD vom 26. August 2015 über Messmittel für elektrische Energie und Leistung (EMmV)"
 short: "EMmV"
 lang: "de"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/578/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-578-20151001-de-pdf-a.pdf"
-format: "pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/578/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2015-578-20180101-de-xml-6.xml"
+format: "akn"
 ---
 
 941.251
-Verordnung des EJPD
-über Messmittel für elektrische Energie und Leistung
+
+Verordnung des EJPD<br>über Messmittel für elektrische Energie und Leistung
+
 (EMmV)
-vom 26. August 2015 (Stand am 1. Oktober 2015)
+
+vom 26. August 2015 (Stand am 1. Januar 2018)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
-gestützt auf die Artikel 5 Absatz 2, 8 Absatz 2, 11 Absatz 2, 16 Absatz 2,
-17 Absatz 2, 24 Absatz 3 und 33 der Messmittelverordnung
-vom 15. Februar 20061 (MessMV),
+
+gestützt auf die Artikel 5 Absatz 2, 8 Absatz 2, 11 Absatz 2, 16 Absatz 2, <br>17 Absatz 2, 24 Absatz 3 und 33 der Messmittelverordnung <br>vom 15. Februar 2006<sup>[^1]</sup> (MessMV),
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
 Diese Verordnung regelt:
-a.
 
-die Anforderungen an Elektrizitätszähler und Messwandler;
+- a. die Anforderungen an Elektrizitätszähler und Messwandler;
+- b. die Verfahren für das Inverkehrbringen dieser Messmittel;
+- c. die Verfahren zur Erhaltung der Messbeständigkeit dieser Messmittel.
 
-b.
+###### Art. 2 Geltungsbereich
 
-die Verfahren für das Inverkehrbringen dieser Messmittel;
+<sup>1</sup>
 
-c.
+Dieser Verordnung unterstehen:
 
-die Verfahren zur Erhaltung der Messbeständigkeit dieser Messmittel.
+- a. Elektrizitätszähler, die zur Bestimmung des Bezugs oder der Lieferung von Elektrizität in Privathaushalten, im Gewerbe und in der Leichtindustrie verwendet werden;
+- b.
+  folgende Messwandler mit einer höchsten Spannung für Betriebsmittel *U*<sub>m</sub> von höchstens 52 kV, die zum Vorschalten vor Elektrizitätszähler nach Buchstabe a bestimmt sind:
+  - 1. Spannungswandler,
+  - 2. Stromwandler mit einem primären Bemessungsstrom *I*<sub>pr</sub> von höchstens 5 kA.
 
-Art. 2
+<sup>2</sup>
 
-Geltungsbereich
+Nicht dieser Verordnung unterstehen Elektrizitätszähler, die von Kurzzeitkundinnen und Kurzzeitkunden verwendet werden:
 
-1 Dieser Verordnung unterstehen:
+- a. an Ladestationen für Elektrofahrzeuge;
+- b. auf Campingplätzen und in vergleichbaren Anlagen.
 
-a.
-
-Elektrizitätszähler, die zur Bestimmung des Bezugs oder der Lieferung von
-Elektrizität in Privathaushalten, im Gewerbe und in der Leichtindustrie verwendet werden;
-
-b.
-
-folgende Messwandler mit einer höchsten Spannung für Betriebsmittel Um
-von höchstens 52 kV, die zum Vorschalten vor Elektrizitätszähler nach
-Buchstabe a bestimmt sind:
-1. Spannungswandler,
-2. Stromwandler mit einem primären Bemessungsstrom Ipr von höchstens
-5 kA.
-
-2 Nicht dieser Verordnung unterstehen Elektrizitätszähler, die von Kurzzeitkundin-
-
-nen und Kurzzeitkunden verwendet werden:
-a.
-
-an Ladestationen für Elektrofahrzeuge;
-
-b.
-
-auf Campingplätzen und in vergleichbaren Anlagen.
-
-AS 2015 3085
-1
-SR 941.210
-
-1
-
-941.251
-Art. 3
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
-Begriffe
+###### Art. 3 Begriffe
 
 In dieser Verordnung bedeuten:
-a.
 
-Elektrizitätszähler: Messmittel zur kontinuierlichen Messung elektrischer
-Energie in einem Stromkreis;
+- a. *Elektrizitätszähler:* Messmittel zur kontinuierlichen Messung elektrischer Energie in einem Stromkreis;
+- b. *Wirkenergiezähler:*Elektrizitätszähler zur Bestimmung von Wirkenergie;
+- c. *Messwandler:* Messmittel zur Reduzierung von hohen Spannungs- und Stromgrössen in Messgrössen, die vom Elektrizitätszähler direkt gemessen werden können;
+- d. *Stromwandler:* Messwandler für Stromstärkemessungen;
+- e. *Spannungswandler:*Messwandler für Spannungsmessungen.
 
-b.
+# 2. Abschnitt: Elektrizitätszähler
 
-Wirkenergiezähler: Elektrizitätszähler zur Bestimmung von Wirkenergie;
+###### Art. 4 Grundlegende Anforderungen
 
-c.
+Zähler müssen die grundlegenden Anforderungen nach Anhang 1 MessMV erfüllen. Zusätzlich müssen die folgenden grundlegenden Anforderungen erfüllt sein:
 
-Messwandler: Messmittel zur Reduzierung von hohen Spannungs- und
-Stromgrössen in Messgrössen, die vom Elektrizitätszähler direkt gemessen
-werden können;
+- a. für Wirkenergiezähler: die Anforderungen nach Anhang 1 der vorliegenden Verordnung;
+- b.[^2] für andere Elektrizitätszähler als reine Wirkenergiezähler: die Anforderungen nach Anhang 2 der vorliegenden Verordnung.
 
-d.
+###### Art. 5 Verfahren für das Inverkehrbringen
 
-Stromwandler: Messwandler für Stromstärkemessungen;
+Die Konformität der Zähler mit den grundlegenden Anforderungen nach Artikel 4 wird nach Wahl der Herstellerin nach einem der folgenden Verfahren nach Anhang 2 MessMV bewertet und bescheinigt:
 
-e.
+- a. Bauartprüfung (Modul B), gefolgt von der Erklärung der Konformität mit der Bauart auf der Grundlage der Qualitätssicherung für die Produktion (Modul D);
+- b. Bauartprüfung (Modul B), gefolgt von der Erklärung der Konformität mit der Bauart auf der Grundlage einer Prüfung der Produkte (Modul F);
+- c. Konformitätserklärung auf der Grundlage einer umfassenden Qualitätssicherung, ergänzt durch eine Entwurfsprüfung (Modul H1).
 
-Spannungswandler: Messwandler für Spannungsmessungen.
+###### Art. 6 Verfahren zur Erhaltung der Messbeständigkeit
 
-2. Abschnitt: Elektrizitätszähler
-Art. 4
+<sup>1</sup>
 
-Grundlegende Anforderungen
+Zähler müssen vom Eidgenössischen Institut für Metrologie (METAS) oder von einer ermächtigten Eichstelle wie folgt nach dem Verfahren nach Anhang 7 Ziffer 1 MessMV nachgeeicht werden:
 
-Zähler müssen die grundlegenden Anforderungen nach Anhang 1 MessMV erfüllen.
-Zusätzlich müssen die folgenden grundlegenden Anforderungen erfüllt sein:
-a.
+- a. Zähler mit elektronischem Messwerk: alle 10 Jahre;
+- b. Zähler mit elektromechanischem Messwerk: alle 15 Jahre.
 
-für Wirkenergiezähler: die Anforderungen nach Anhang 1 der vorliegenden
-Verordnung;
+<sup>2</sup> Das METAS kann die Fristen nach Absatz 1 im Einzelfall verkürzen, wenn der Verdacht besteht, dass die Messbeständigkeit bereits vor Ablauf der Frist nicht mehr gegeben ist. Es kann ergänzende Prüfungen anordnen.
 
-b.
+<sup>3</sup> Zähler können auf Antrag der Verwenderin dem statistischen Prüfverfahren nach Anhang 4 unterzogen werden. Die dem statistischen Prüfverfahren unterstellten Zähler behalten ihre Eichgültigkeit, solange die Zähler der Stichprobe die Anforderungen nach Anhang 4 Buchstabe F einhalten. Vom statistischen Prüfverfahren ausgeschlossen sind Zähler, die bereits einmal dem statistischen Prüfverfahren unterstellt waren und anschliessend in das Prüfverfahren nach Absatz 1 überführt wurden.
 
-für andere Elektrizitätszähler als Wirkenergiezähler: die Anforderungen
-nach Anhang 2 der vorliegenden Verordnung.
+###### Art. 7 Genauigkeitsklassen
 
-Art. 5
+<sup>1</sup> Für die Messung des Wirkenergieverbrauchs in Privathaushalten dürfen Wirkenergiezähler der Genauigkeitsklassen A, B und C verwendet werden.
 
-Verfahren für das Inverkehrbringen
+<sup>2</sup> Für die Messung des Wirkenergieverbrauchs im Gewerbe oder in der Leichtindustrie dürfen nur Wirkenergiezähler der Genauigkeitsklassen B und C verwendet werden.
 
-Die Konformität der Zähler mit den grundlegenden Anforderungen nach Artikel 4
-wird nach Wahl der Herstellerin nach einem der folgenden Verfahren nach Anhang 2 MessMV bewertet und bescheinigt:
-a.
+# 3. Abschnitt: Messwandler
 
-Bauartprüfung (Modul B), gefolgt von der Erklärung der Konformität mit
-der Bauart auf der Grundlage der Qualitätssicherung für die Produktion
-(Modul D);
+###### Art. 8 Grundlegende Anforderungen
 
-b.
+Wandler müssen die grundlegenden Anforderungen nach Anhang 1 MessMV und nach Anhang 3 der vorliegenden Verordnung erfüllen.
 
-Bauartprüfung (Modul B), gefolgt von der Erklärung der Konformität mit
-der Bauart auf der Grundlage einer Prüfung der Produkte (Modul F);
-
-c.
-
-Konformitätserklärung auf der Grundlage einer umfassenden Qualitätssicherung, ergänzt durch eine Entwurfsprüfung (Modul H1).
-
-Art. 6
-
-Verfahren zur Erhaltung der Messbeständigkeit
-
-1 Zähler müssen vom Eidgenössischen Institut für Metrologie (METAS) oder von
-
-einer ermächtigten Eichstelle wie folgt nach dem Verfahren nach Anhang 7 Ziffer 1
-MessMV nachgeeicht werden:
-
-2
-
-Messmittel für elektrische Energie und Leistung. V des EJPD
-
-a.
-
-Zähler mit elektronischem Messwerk: alle 10 Jahre;
-
-b.
-
-Zähler mit elektromechanischem Messwerk: alle 15 Jahre.
-
-941.251
-
-2 Das METAS kann die Fristen nach Absatz 1 im Einzelfall verkürzen, wenn der
-
-Verdacht besteht, dass die Messbeständigkeit bereits vor Ablauf der Frist nicht mehr
-gegeben ist. Es kann ergänzende Prüfungen anordnen.
-3 Zähler können auf Antrag der Verwenderin dem statistischen Prüfverfahren nach
-
-Anhang 4 unterzogen werden. Die dem statistischen Prüfverfahren unterstellten
-Zähler behalten ihre Eichgültigkeit, solange die Zähler der Stichprobe die Anforderungen nach Anhang 4 Buchstabe F einhalten. Vom statistischen Prüfverfahren
-ausgeschlossen sind Zähler, die bereits einmal dem statistischen Prüfverfahren
-unterstellt waren und anschliessend in das Prüfverfahren nach Absatz 1 überführt
-wurden.
-Art. 7
-
-Genauigkeitsklassen
-
-1 Für die Messung des Wirkenergieverbrauchs in Privathaushalten dürfen Wirk-
-
-energiezähler der Genauigkeitsklassen A, B und C verwendet werden.
-2 Für die Messung des Wirkenergieverbrauchs im Gewerbe oder in der Leichtindust-
-
-rie dürfen nur Wirkenergiezähler der Genauigkeitsklassen B und C verwendet werden.
-
-3. Abschnitt: Messwandler
-Art. 8
-
-Grundlegende Anforderungen
-
-Wandler müssen die grundlegenden Anforderungen nach Anhang 1 MessMV und
-nach Anhang 3 der vorliegenden Verordnung erfüllen.
-Art. 9
-
-Verfahren für das Inverkehrbringen
+###### Art. 9 Verfahren für das Inverkehrbringen
 
 Wandler bedürfen einer ordentlichen Zulassung und einer Ersteichung nach Anhang 5 MessMV.
-Art. 10
 
-Verfahren zur Erhaltung der Messbeständigkeit
+###### Art. 10 Verfahren zur Erhaltung der Messbeständigkeit
 
-1 Wandler müssen vom METAS oder von einer ermächtigten Eichstelle wie folgt
+<sup>1</sup>
 
-nach dem Verfahren nach Anhang 7 Ziffer 1 MessMV nachgeeicht werden:
-a.
+Wandler müssen vom METAS oder von einer ermächtigten Eichstelle wie folgt nach dem Verfahren nach Anhang 7 Ziffer 1 MessMV nachgeeicht werden:
 
-induktive Wandler mit unteilbarem Kern: alle 60 Jahre;
+- a. induktive Wandler mit unteilbarem Kern: alle 60 Jahre;
+- b. andere Wandler als jene nach Buchstabe a: alle 2 Jahre.
 
-b.
+<sup>2</sup> Sofern eine Bauart dies rechtfertigt, kann das METAS für die Nacheichung der Wandler nach Absatz 1 Buchstabe b eine andere Häufigkeit festlegen.
 
-andere Wandler als jene nach Buchstabe a: alle 2 Jahre.
+# 4. Abschnitt: Pflichten der Verwenderin
 
-2 Sofern eine Bauart dies rechtfertigt, kann das METAS für die Nacheichung der
-
-Wandler nach Absatz 1 Buchstabe b eine andere Häufigkeit festlegen.
-
-3
-
-941.251
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
-4. Abschnitt: Pflichten der Verwenderin
-Art. 11
-
-Einbau, Inbetriebnahme und Unterhalt der Messmittel
+###### Art. 11 Einbau, Inbetriebnahme und Unterhalt der Messmittel
 
 Zusätzlich zur Verantwortung nach Artikel 21 Absatz 1 MessMV trägt die Verwenderin auch die Verantwortung dafür, dass:
-a.
 
-die Anweisungen der Herstellerin zum Einbau und zur Inbetriebnahme des
-Messmittels befolgt werden und die mit dem Einbau betrauten Personen die
-erforderliche Fachkompetenz besitzen;
+- a. die Anweisungen der Herstellerin zum Einbau und zur Inbetriebnahme des Messmittels befolgt werden und die mit dem Einbau betrauten Personen die erforderliche Fachkompetenz besitzen;
+- b. die Messmittel in Stand gehalten werden und die der Abnützung und Alterung unterworfenen Teile periodisch revidiert oder ersetzt werden.
 
-b.
+###### Art. 12 Messketten
 
-die Messmittel in Stand gehalten werden und die der Abnützung und Alterung unterworfenen Teile periodisch revidiert oder ersetzt werden.
+<sup>1</sup> Messketten aus Zählern und Wandlern sind grundsätzlich so zu schalten, dass die zum Betrieb der Messeinrichtung notwendige Energie nicht gemessen wird.
 
-Art. 12
+<sup>2</sup> Muss eine Messkette abweichend von Absatz 1 geschaltet werden, so darf ihr Eigenverbrauch allein zu keiner Verbrauchsanzeige führen.
 
-Messketten
+<sup>3</sup> In Messketten dürfen Verbindungsleitungen und Wandlerbelastungen insgesamt einen zusätzlichen Fehler von höchstens 20 Prozent der Fehlergrenze des Elektrizitätszählers bewirken.
 
-1 Messketten aus Zählern und Wandlern sind grundsätzlich so zu schalten, dass die
+###### Art. 13 Kontrollregister
 
-zum Betrieb der Messeinrichtung notwendige Energie nicht gemessen wird.
-2 Muss eine Messkette abweichend von Absatz 1 geschaltet werden, so darf ihr
+<sup>1</sup> Die Verwenderin führt ein Kontrollregister über die in ihrem Versorgungsbereich verwendeten Messmittel.
 
-Eigenverbrauch allein zu keiner Verbrauchsanzeige führen.
-3 In Messketten dürfen Verbindungsleitungen und Wandlerbelastungen insgesamt
+<sup>2</sup>
 
-einen zusätzlichen Fehler von höchstens 20 Prozent der Fehlergrenze des Elektrizitätszählers bewirken.
-Art. 13
+Aus dem Register muss für jedes Messmittel ersichtlich sein:
 
-Kontrollregister
+- a. welches Verfahren zur Erhaltung der Messbeständigkeit angewendet wird;
+- b. wann das Verfahren zur Erhaltung der Messbeständigkeit letztmals angewendet wurde;
+- c. wo sich das Messmittel im Einsatz befindet.
 
-1 Die Verwenderin führt ein Kontrollregister über die in ihrem Versorgungsbereich
+<sup>3</sup> Die betroffenen Energiebezügerinnen und Energiebezüger und die mit der Durchführung der nachträglichen Kontrolle betrauten Organe können jederzeit in das Register Einsicht nehmen.
 
-verwendeten Messmittel.
-2 Aus dem Register muss für jedes Messmittel ersichtlich sein:
+<sup>4</sup> Die Registereinträge müssen nach Ablauf der Gültigkeit der Eichung noch während der Zeit, in der offene Forderungen bestehen, mindestens aber während fünf Kalenderjahren, zur Verfügung stehen.
 
-a.
+# 5. Abschnitt: Schlussbestimmungen
 
-welches Verfahren zur Erhaltung der Messbeständigkeit angewendet wird;
+###### Art. 14 Aufhebung eines anderen Erlasses
 
-b.
+Die Verordnung des EJPD vom 19. März 2006[^3] über Messmittel für elektrische Energie und Leistung wird aufgehoben.
 
-wann das Verfahren zur Erhaltung der Messbeständigkeit letztmals angewendet wurde;
+###### Art. 15 Übergangsbestimmungen
 
-c.
+<sup>1</sup> Eichungen von Elektrizitätszählern, die vor dem Inkrafttreten dieser Verordnung erfolgt sind, bleiben so lange gültig, wie es das zum Zeitpunkt der Eichung geltende Recht vorsah.
 
-wo sich das Messmittel im Einsatz befindet.
+<sup>2</sup> Eichungen von Messwandlern, die vor dem Inkrafttreten dieser Verordnung erfolgt sind, bleiben bis zum 31. Dezember 2075 gültig.
 
-3 Die betroffenen Energiebezügerinnen und Energiebezüger und die mit der Durch-
+<sup>3</sup> Elektrizitätszähler und Messwandler, die vor dem 30. Oktober 2006 zugelassen wurden, können noch bis zum 29. Oktober 2016 in Verkehr gebracht und der Ersteichung nach Anhang 5 Ziffer 2 MessMV unterzogen werden. Nach dem Inverkehrbringen gelten für die Erhaltung der Messbeständigkeit die Bestimmungen dieser Verordnung; die Absätze 1 und 2 bleiben vorbehalten.
 
-führung der nachträglichen Kontrolle betrauten Organe können jederzeit in das
-Register Einsicht nehmen.
-4 Die Registereinträge müssen nach Ablauf der Gültigkeit der Eichung noch wäh-
+<sup>4</sup> Elektrizitätszähler und Messwandler, die zwischen dem 30. Oktober 2006 und dem Inkrafttreten dieser Verordnung zugelassen wurden, können noch bis zum Ablauf der Zulassung in Verkehr gebracht und der Ersteichung nach Anhang 5 Ziffer 2 MessMV unterzogen werden. Nach dem Inverkehrbringen gelten für die Erhaltung der Messbeständigkeit die Bestimmungen dieser Verordnung; die Absätze 1 und 2 bleiben vorbehalten.
 
-rend der Zeit, in der offene Forderungen bestehen, mindestens aber während fünf
-Kalenderjahren, zur Verfügung stehen.
+<sup>5</sup> Elektrizitätszähler, die über die Funktionalität der Leistungsmessung oder die Funktionalität der Lastgangbildung verfügen, dürfen bis zum 31. Dezember 2017 in Verkehr gebracht werden, auch wenn sie für diese Funktionalitäten den Vorschriften dieser Verordnung nicht entsprechen. Ab dem 1. Januar 2018 gelten für die Erhaltung der Messbeständigkeit dieser Funktionalitäten die Bestimmungen dieser Verordnung. Das Verfahren zur Erhaltung der Messbeständigkeit dieser Funktionalitäten wird erstmals zusammen mit dem ersten Verfahren zur Erhaltung der Messbeständigkeit der anderen Funktionalitäten durchgeführt, das ab dem 1. Januar 2018 ansteht.
 
-4
+<sup>6</sup>
 
-Messmittel für elektrische Energie und Leistung. V des EJPD
+Für Wirkenergiezähler entsprechen die folgenden Klassen nach bisherigem Recht den folgenden Klassen nach neuem Recht:
 
-941.251
+- a. Klasse 2, Klasse «Elektrizitätszähler» und Klasse «Messwandlerzähler» entsprechen Klasse A;
+- b. Klasse 1 und Klasse «Präzisionszähler» entsprechen Klasse B;
+- c. Klasse 0,5 S und Klasse 0,2 S entsprechen Klasse C.
 
-5. Abschnitt: Schlussbestimmungen
-Art. 14
+<sup>7</sup> Für die Blindenergiemessung entspricht die Klasse 1 nach bisherigem Recht der Klasse 2 nach neuem Recht.
 
-Aufhebung eines anderen Erlasses
+<sup>8</sup>
 
-Die Verordnung des EJPD vom 19. März 20062 über Messmittel für elektrische
-Energie und Leistung wird aufgehoben.
-Art. 15
+Für Wirkenergiezähler, die bereits vor dem Inkrafttreten dieser Verordnung dem statistischen Prüfverfahren unterstellt waren, gilt:
 
-Übergangsbestimmungen
+- a. Die Lose bleiben bestehen, auch wenn sie den Anforderungen von Anhang 4 Buchstabe B Ziffer 2 dieser Verordnung nicht entsprechen.
+- b. Bis vor der zweiten Stichprobenprüfung nach Inkrafttreten dieser Verordnung gelten noch die Prüfpunkte und Fehlergrenzen nach bisherigem Recht; ab der zweiten Stichprobenprüfung gilt diese Verordnung.
 
-1 Eichungen von Elektrizitätszählern, die vor dem Inkrafttreten dieser Verordnung
+<sup>9</sup> Die erstmalige Anmeldung von Elektrizitätszählern zum statistischen Prüfverfahren kann bis zum 31. Oktober 2015 erfolgen, wenn die Mehrheit der angemeldeten Elektrizitätszähler 2011 hergestellt wurde. Absatz 8 gilt sinngemäss.
 
-erfolgt sind, bleiben so lange gültig, wie es das zum Zeitpunkt der Eichung geltende
-Recht vorsah.
-2 Eichungen von Messwandlern, die vor dem Inkrafttreten dieser Verordnung erfolgt
-
-sind, bleiben bis zum 31. Dezember 2075 gültig.
-3 Elektrizitätszähler und Messwandler, die vor dem 30. Oktober 2006 zugelassen
-
-wurden, können noch bis zum 29. Oktober 2016 in Verkehr gebracht und der Ersteichung nach Anhang 5 Ziffer 2 MessMV unterzogen werden. Nach dem Inverkehrbringen gelten für die Erhaltung der Messbeständigkeit die Bestimmungen dieser
-Verordnung; die Absätze 1 und 2 bleiben vorbehalten.
-4 Elektrizitätszähler und Messwandler, die zwischen dem 30. Oktober 2006 und dem
-
-Inkrafttreten dieser Verordnung zugelassen wurden, können noch bis zum Ablauf
-der Zulassung in Verkehr gebracht und der Ersteichung nach Anhang 5 Ziffer 2
-MessMV unterzogen werden. Nach dem Inverkehrbringen gelten für die Erhaltung
-der Messbeständigkeit die Bestimmungen dieser Verordnung; die Absätze 1 und 2
-bleiben vorbehalten.
-5 Elektrizitätszähler,
-
-die über die Funktionalität der Leistungsmessung oder die
-Funktionalität der Lastgangbildung verfügen, dürfen bis zum 31. Dezember 2017 in
-Verkehr gebracht werden, auch wenn sie für diese Funktionalitäten den Vorschriften
-dieser Verordnung nicht entsprechen. Ab dem 1. Januar 2018 gelten für die Erhaltung der Messbeständigkeit dieser Funktionalitäten die Bestimmungen dieser Verordnung. Das Verfahren zur Erhaltung der Messbeständigkeit dieser Funktionalitäten wird erstmals zusammen mit dem ersten Verfahren zur Erhaltung der
-Messbeständigkeit der anderen Funktionalitäten durchgeführt, das ab dem 1. Januar
-2018 ansteht.
-
-6 Für Wirkenergiezähler entsprechen die folgenden Klassen nach bisherigem Recht
-
-den folgenden Klassen nach neuem Recht:
-a.
-
-Klasse 2, Klasse «Elektrizitätszähler» und Klasse «Messwandlerzähler» entsprechen Klasse A;
-
-b.
-
-Klasse 1 und Klasse «Präzisionszähler» entsprechen Klasse B;
-
-c.
-
-Klasse 0,5 S und Klasse 0,2 S entsprechen Klasse C.
-
-7 Für die Blindenergiemessung entspricht die Klasse 1 nach bisherigem Recht der
-
-Klasse 2 nach neuem Recht.
-2
-
-[AS 2006 1613, 2012 7183]
-
-5
-
-941.251
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
-8 Für Wirkenergiezähler, die bereits vor dem Inkrafttreten dieser Verordnung dem
-
-statistischen Prüfverfahren unterstellt waren, gilt:
-a.
-
-Die Lose bleiben bestehen, auch wenn sie den Anforderungen von Anhang 4
-Buchstabe B Ziffer 2 dieser Verordnung nicht entsprechen.
-
-b.
-
-Bis vor der zweiten Stichprobenprüfung nach Inkrafttreten dieser Verordnung gelten noch die Prüfpunkte und Fehlergrenzen nach bisherigem Recht;
-ab der zweiten Stichprobenprüfung gilt diese Verordnung.
-
-9 Die erstmalige Anmeldung von Elektrizitätszählern zum statistischen Prüfverfahren kann bis zum 31. Oktober 2015 erfolgen, wenn die Mehrheit der angemeldeten
-Elektrizitätszähler 2011 hergestellt wurde. Absatz 8 gilt sinngemäss.
-
-Art. 16
-
-Inkrafttreten
+###### Art. 16 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2015 in Kraft.
 
-6
-
-Messmittel für elektrische Energie und Leistung. V des EJPD
-
-941.251
 Anhang 1
+
 (Art. 4)
 
-Spezifische Anforderungen an Wirkenergiezähler
-A
+# Spezifische Anforderungen an Wirkenergiezähler
 
-Begriffsbestimmungen
+## A Begriffsbestimmungen
 
-I
+| *I* | = | an die Zählereingänge angeschlossene Messgrösse, die zu der im Stromkreis fliessenden Stromstärke proportional ist; |
+|---|---|---|
+| *I*<sub>st</sub> | = | niedrigster Wert von *I*, bei dem der Zähler bei cos *φ* = 1 (Mehrphasenbetrieb mit symmetrischer Last) eine elektrische Wirkenergie misst; |
+| *I*<sub>min</sub> | = | Wert von *I*, oberhalb dessen die Abweichung innerhalb der für die Klasse spezifizierten Fehlergrenzen liegt (Mehrphasenbetrieb mit symmetrischer Last); |
+| *I*<sub>tr</sub> | = | Wert von *I*, oberhalb dessen die Abweichung innerhalb der niedrigsten für die Klasse spezifizierten Fehlergrenzen liegt; |
+| *I*<sub>n</sub> | = | Referenzwert von *I*, für den Messwandlerzähler ausgelegt sind; |
+| *I*<sub>b</sub> | = | Referenzwert von *I*, für den direktmessende Zähler ausgelegt sind (*I*<sub>b</sub> = 10 *I*<sub>tr</sub>); |
+| *I*<sub>max</sub> | = | Höchstwert von *I*, bei dem die Abweichung innerhalb der Fehlergrenzen liegt; |
+| *U* | = | an die Zählereingänge angeschlossene Messgrösse, die zur Spannung im Stromkreis proportional ist; |
+| *U*<sub>n</sub> | = | Referenzwert von *U*; |
+| *f* | = | Frequenz der an den Zähler abgegebenen Spannung; |
+| *f*<sub>n</sub> | = | Referenzwert von *f*; |
+| *φ* | = | Phasenverschiebung zwischen *I* und *U*. |
 
-= an die Zählereingänge angeschlossene Messgrösse, die zu der im Stromkreis
-fliessenden Stromstärke proportional ist;
+## B Spezifische Anforderungen
 
-Ist
+### 1 Genauigkeitsklassen
 
-= niedrigster Wert von I, bei dem der Zähler bei cos φ = 1 (Mehrphasenbetrieb
-mit symmetrischer Last) eine elektrische Wirkenergie misst;
+- Die Herstellerin muss die Genauigkeitsklasse der Zähler angeben. Die Klassen sind wie folgt festgelegt: Klasse A, Klasse B und Klasse C.
 
-Imin = Wert von I, oberhalb dessen die Abweichung innerhalb der für die Klasse
-spezifizierten Fehlergrenzen liegt (Mehrphasenbetrieb mit symmetrischer
-Last);
-Itr
+### 2 Nennbetriebsbedingungen
 
-= Wert von I, oberhalb dessen die Abweichung innerhalb der niedrigsten für
-die Klasse spezifizierten Fehlergrenzen liegt;
-
-In
-
-= Referenzwert von I, für den Messwandlerzähler ausgelegt sind;
-
-Ib
-
-= Referenzwert von I, für den direktmessende Zähler ausgelegt sind
-(Ib = 10 Itr);
-
-Imax = Höchstwert von I, bei dem die Abweichung innerhalb der Fehlergrenzen
-liegt;
-U
-
-= an die Zählereingänge angeschlossene Messgrösse, die zur Spannung im
-Stromkreis proportional ist;
-
-Un
-
-= Referenzwert von U;
-
-f
-
-= Frequenz der an den Zähler abgegebenen Spannung;
-
-fn
-
-= Referenzwert von f;
-
-φ
-
-= Phasenverschiebung zwischen I und U.
-
-B
-1
-
-Spezifische Anforderungen
-Genauigkeitsklassen
-Die Herstellerin muss die Genauigkeitsklasse der Zähler angeben. Die Klassen sind wie folgt festgelegt: Klasse A, Klasse B und Klasse C.
-
-2
-
-Nennbetriebsbedingungen
-Die Herstellerin muss insbesondere die folgenden Nennbetriebsbedingungen
-für den Zähler angeben:
-
-2.1
-
-Anzugeben sind die für den Zähler geltenden Werte von fn, Un, In, Ist, Imin, Itr
-und Imax. In Bezug auf die für den Strom angegebenen Werte muss der Zähler die in Tabelle 1 genannten Bedingungen erfüllen.
-7
-
-941.251
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+- Die Herstellerin muss insbesondere die folgenden Nennbetriebsbedingungen für den Zähler angeben:
+- 2.1 Anzugeben sind die für den Zähler geltenden Werte von *f*<sub>n</sub>*, U*<sub>n</sub>*, I*<sub>n</sub>*, I*<sub>st</sub>*, I*<sub>min</sub>*, I*<sub>tr</sub> und *I*<sub>max</sub>. In Bezug auf die für den Strom angegebenen Werte muss der Zähler die in Tabelle 1 genannten Bedingungen erfüllen.
 
 Tabelle 1
-Klasse A
 
-Klasse B
+|  | Klasse A | Klasse B | Klasse C |
+|---|---|---|---|
+| Direkt angeschlossene Zähler |  |  |  |
+| *I*<sub>st</sub> | ≤ 0,05 *I*<sub>tr</sub> | ≤ 0,04 *I*<sub>tr</sub> | ≤ 0,04 *I*<sub>tr</sub> |
+| *I*<sub>min</sub> | ≤ 0,5 *I*<sub>tr</sub> | ≤ 0,5 *I*<sub>tr</sub> | ≤ 0,3 *I*<sub>tr</sub> |
+| *I*<sub>max</sub> | ≥ 50 *I*<sub>tr</sub> | ≥ 50 *I*<sub>tr</sub> | ≥ 50 *I*<sub>tr</sub> |
+| Als Wandler arbeitende Zähler |  |  |  |
+| *I*<sub>st</sub> | ≤ 0,06 *I*<sub>tr</sub> | ≤ 0,04 *I*<sub>tr</sub> | ≤ 0,02 *I*<sub>tr</sub> |
+| *I*<sub>min</sub> | ≤ 0,4 *I*<sub>tr</sub> | ≤ 0,2 *I*<sub>tr</sub>*** | ≤ 0,2 *I*<sub>tr</sub> |
+| *I*<sub>n</sub> | = 20 *I*<sub>tr</sub> | = 20 *I*<sub>tr</sub> | = 20 *I*<sub>tr</sub> |
+| *I*<sub>max</sub> | ≥ 1,2 *I*<sub>n</sub> | ≥ 1,2 *I*<sub>n</sub> | ≥ 1,2 *I*<sub>n</sub> |
+| * Für elektromechanische Zähler der Klasse B: *I*<sub>min</sub> ≤ 0,4 *I*<sub>tr</sub>. |  |  |  |
 
-Klasse C
+- 2.2 Ferner ist für Spannung, Frequenz und Leistungsfaktor jeweils der Bereich anzugeben, in dem der Zähler die Anforderungen an die Fehlergrenzen nach Ziffer 3 Tabelle 2 erfüllt. Diese Bereiche müssen die typischen Merkmale des von den öffentlichen Stromnetzen gelieferten Stroms berücksichtigen.
+- 2.2.1 Die Spannungs- und Frequenzbereiche müssen mindestens folgende Bedingungen erfüllen:
+- 0,9 *U*<sub>n</sub> ≤ *U* ≤ 1,1 *U*<sub>n</sub>;
+- 0,98 *f*<sub>n</sub> ≤ *f* ≤ 1,02 *f*<sub>n</sub>.
+- 2.2.2 Der Leistungsfaktor liegt innerhalb eines Bereiches von cos*φ* = 0,5 induktiv bis cos*φ* = 0,8 kapazitiv.
 
-Direkt angeschlossene Zähler
-Ist
- 0,05 Itr
-Imin
- 0,5 Itr
-Imax
- 50 Itr
+### 3 Fehlergrenzen
 
- 0,04 Itr
- 0,5 Itr
- 50 Itr
-
- 0,04 Itr
- 0,3 Itr
- 50 Itr
-
-Als Wandler arbeitende Zähler
-Ist
- 0,06 Itr
-Imin
- 0,4 Itr
-In
-= 20 Itr
-Imax
- 1,2 In
-
- 0,04 Itr
- 0,2 Itr*
-= 20 Itr
- 1,2 In
-
- 0,02 Itr
- 0,2 Itr
-= 20 Itr
- 1,2 In
-
-* Für elektromechanische Zähler der Klasse B: Imin  0,4 Itr.
-
-2.2
-
-Ferner ist für Spannung, Frequenz und Leistungsfaktor jeweils der Bereich
-anzugeben, in dem der Zähler die Anforderungen an die Fehlergrenzen nach
-Ziffer 3 Tabelle 2 erfüllt. Diese Bereiche müssen die typischen Merkmale
-des von den öffentlichen Stromnetzen gelieferten Stroms berücksichtigen.
-
-2.2.1
-
-Die Spannungs- und Frequenzbereiche müssen mindestens folgende Bedingungen erfüllen:
-0,9 Un  U  1,1 Un;
-0,98 fn  f  1,02 fn.
-
-2.2.2
-
-Der Leistungsfaktor liegt innerhalb eines Bereiches von cos φ = 0,5 induktiv
-bis cos φ = 0,8 kapazitiv.
-
-3
-
-Fehlergrenzen
-
-3.1
-
-Die Auswirkungen der verschiedenen Messgrössen und Einflussgrössen
-(a, b, c, …) werden jeweils gesondert bewertet, wobei alle übrigen Messund Einflussgrössen relativ konstant auf ihren Referenzwerten gehalten werden. Die Messabweichung, die die in Tabelle 2 angegebene Fehlergrenze
-nicht überschreiten darf, wird wie folgt berechnet:
-Messabweichung =
-
-3.2
-
-a 2  b 2  c 2  .....
-
-Wird der Zähler unter wechselndem Laststrom betrieben, so dürfen die
-prozentualen Abweichungen die in Tabelle 2 angegebenen Grenzwerte nicht
-überschreiten. Wird der Zähler in unterschiedlichen Temperaturbereichen
-eingesetzt, so gelten die jeweiligen Werte für die Fehlergrenze.
-Tabelle 2: Fehlergrenzen in Prozent unter Nennbetriebsbedingungen und bei
-definiertem Laststrom und definierter Betriebstemperatur
-
-8
-
-941.251
-
-Messmittel für elektrische Energie und Leistung. V des EJPD
+- 3.1 Die Auswirkungen der verschiedenen Messgrössen und Einflussgrössen (*a*, *b*, *c*, …) werden jeweils gesondert bewertet, wobei alle übrigen Mess- und Einflussgrössen relativ konstant auf ihren Referenzwerten gehalten werden. Die Messabweichung, die die in Tabelle 2 angegebene Fehlergrenze nicht überschreiten darf, wird wie folgt berechnet:
+- Messabweichung = <sub>[Bild]</sub>
+- 3.2 Wird der Zähler unter wechselndem Laststrom betrieben, so dürfen die prozentualen Abweichungen die in Tabelle 2 angegebenen Grenzwerte nicht überschreiten. Wird der Zähler in unterschiedlichen Temperaturbereichen eingesetzt, so gelten die jeweiligen Werte für die Fehlergrenze.
+- Tabelle 2: Fehlergrenzen in Prozent unter Nennbetriebsbedingungen und bei definiertem Laststrom und definierter Betriebstemperatur
 
 Tabelle 2
-Betriebstemperaturen
 
-Zählerklasse
-
-+5 °C bis +30 °C
-
-–10 °C bis +5 °C
-oder
-+30 °C bis +40 °C
-
-–25 °C bis +10 °C –40 °C bis –25 °C
-oder
-oder
-+40 °C bis +55 °C +55 °C bis +70 °C
-
-A
-
-A
-
-A
-
-B
-
-C
-
-B
-
-C
-
-B
-
-C
-
-A
-
-B
-
-C
-
-Einphasenzähler; Mehrphasenzähler bei symmetrischer Last
-Imin ≤ I < Itr
-
-3,5
-
-2
-
-1
-
-5
-
-2,5
-
-1,3
-
-7
-
-3,5
-
-1,7
-
-9
-
-4
-
-2
-
-Itr ≤ I < Imax
-
-3,5
-
-2
-
-0,7
-
-4,5
-
-2,5
-
-1
-
-7
-
-3,5
-
-1,3
-
-9
-
-4
-
-1,5
-
-3
-
-1,3
-
-7
-
-4
-
-1,7
-
-9
-
-4,5
-
-2
-
-Mehrphasenzähler bei einphasiger Last
-Itr ≤ I < Imax*
-
-4
-
-2,5
-
-1
-
-5
-
-* Ausnahme: Für elektromechanische Mehrphasenzähler ist der Bereich der Stromstärke bei einphasiger Last auf 5 Itr  I  Imax begrenzt.
-
-3.3
-
-Der Zähler darf weder die Fehlergrenzen ausnutzen noch eine der beteiligten
-Parteien systematisch begünstigen.
-
-4
-
-Zulässige Auswirkung von Störgrössen
-
-4.1
-
-Allgemeines
-
-4.1.1
-
-Für Zähler gelten besondere elektromagnetische Umgebungsbedingungen.
-Der Zähler muss den elektromagnetischen Umgebungsbedingungen E2 und
-den zusätzlichen Anforderungen der Ziffern 4.2 und 4.3 entsprechen.
-
-4.1.2
-
-Lang einwirkende Störgrössen dürfen die Genauigkeit des Zählers nicht über
-die Grenzwerte nach Ziffer 4.2 hinaus beeinflussen. Transiente Störgrössen
-dürfen eine zeitweilige Beeinträchtigung oder einen zeitweiligen Ausfall der
-Funktion oder der Leistungsfähigkeit bewirken; nach Abklingen der Störgrössen müssen Funktion und Leistungsfähigkeit des Zählers aber wiederhergestellt sein und die Genauigkeit darf nicht über die Grenzwerte nach Ziffer 4.3 hinaus beeinträchtigt sein.
-
-4.1.3
-
-Besteht ein vorhersehbares hohes Blitzschlagrisiko oder erfolgt die Versorgung vornehmlich über Freileitungsnetze, so ist der Zähler in Bezug auf
-seine messtechnischen Merkmale zu schützen.
-
-4.2
-
-Auswirkung lang einwirkender Störgrössen
-Tabelle 3: Grenzwerte für lang einwirkende Störgrössen
-
-9
-
-941.251
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+| Betriebstemperaturen |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | +5 °C bis +30 °C | –10 °C bis +5 °C<br>oder<br>+30 °C bis +40 °C | –25 °C bis +10 °C<br>oder<br>+40 °C bis +55 °C | –40 °C bis –25 °C<br>oder<br>+55 °C bis +70 °C |  |  |  |  |  |  |  |  |
+| Zählerklasse | A | B | C | A | B | C | A | B | C | A | B | C |
+| Einphasenzähler; Mehrphasenzähler bei symmetrischer Last |  |  |  |  |  |  |  |  |  |  |  |  |
+| *I*<sub>min</sub> ≤ *I* < *I*<sub>tr</sub> | 3,5 | 2 | 1 | 5 | 2,5 | 1,3 | 7 | 3,5 | 1,7 | 9 | 4 | 2 |
+| *I*<sub>tr</sub> ≤ *I* < *I*<sub>max</sub> | 3,5 | 2 | 0,7 | 4,5 | 2,5 | 1 | 7 | 3,5 | 1,3 | 9 | 4 | 1,5 |
+| Mehrphasenzähler bei einphasiger Last |  |  |  |  |  |  |  |  |  |  |  |  |
+| *I*<sub>tr</sub> ≤ *I* < *I*<sub>max</sub>* | 4 | 2,5 | 1 | 5 | 3 | 1,3 | 7 | 4 | 1,7 | 9 | 4,5 | 2 |
+| * Ausnahme: Für elektromechanische Mehrphasenzähler ist der Bereich der Stromstärke bei einphasiger Last auf 5 *I*<sub>tr</sub> ≤ *I* ≤ *I*<sub>max</sub> begrenzt. |  |  |  |  |  |  |  |  |  |  |  |  |
+
+- 3.3 Der Zähler darf weder die Fehlergrenzen ausnutzen noch eine der beteiligten Parteien systematisch begünstigen.
+
+### 4 Zulässige Auswirkung von Störgrössen
+
+- 4.1 Allgemeines
+- 4.1.1 Für Zähler gelten besondere elektromagnetische Umgebungsbedingungen. Der Zähler muss den elektromagnetischen Umgebungsbedingungen E2 und den zusätzlichen Anforderungen der Ziffern 4.2 und 4.3 entsprechen.
+- 4.1.2 Lang einwirkende Störgrössen dürfen die Genauigkeit des Zählers nicht über die Grenzwerte nach Ziffer 4.2 hinaus beeinflussen. Transiente Störgrössen dürfen eine zeitweilige Beeinträchtigung oder einen zeitweiligen Ausfall der Funktion oder der Leistungsfähigkeit bewirken; nach Abklingen der Störgrössen müssen Funktion und Leistungsfähigkeit des Zählers aber wiederhergestellt sein und die Genauigkeit darf nicht über die Grenzwerte nach Ziffer 4.3 hinaus beeinträchtigt sein.
+- 4.1.3 Besteht ein vorhersehbares hohes Blitzschlagrisiko oder erfolgt die Versorgung vornehmlich über Freileitungsnetze, so ist der Zähler in Bezug auf seine messtechnischen Merkmale zu schützen.
+- 4.2 Auswirkung lang einwirkender Störgrössen
+- Tabelle 3: Grenzwerte für lang einwirkende Störgrössen
 
 Tabelle 3
-Störgrösse
 
-Grenzwert in %
-für Zähler der Klasse
-A
+| Störgrösse | Grenzwert in % <br>für Zähler der Klasse |  |  |
+|---|---|---|---|
+|  | A | B | C |
+| Phasenumkehrsequenz | 1,5 | 1,5 | 0,3 |
+| Spannungsasymmetrie <br>(gilt nur für Mehrphasenzähler) | 4 | 2 | 1 |
+| Harmonische Anteile in den Stromkreisen* | 1 | 0,8 | 0,5 |
+| Gleichstrom und harmonische Anteile in den Stromkreisen* | 6 | 3 | 1,5 |
+| Schnelle transiente Impulse | 6 | 4 | 2 |
+| Magnetfelder, elektromagnetisches HF-Feld,<br>durch Funkfrequenzfelder induzierte Störgrössen<br>in Leitungen und Störfestigkeit gegenüber<br>Schwingungen | 3 | 2 | 1 |
+| * Bei elektromechanischen Zählern werden für harmonische Anteile in den Stromkreisen keine Grenzwerte festgelegt. |  |  |  |
 
-B
+- 4.3 Zulässige Auswirkung transienter elektromagnetischer Phänomene
+- 4.3.1 Während des Auftretens einer elektromagnetischen Störgrösse und unmittelbar danach darf kein zur Prüfung der Genauigkeit des Zählers bestimmter Ausgang Impulse oder Signale mit einer den Grenzwert überschreitenden Energie erzeugen.
+- 4.3.2
+  Innerhalb einer der jeweiligen Störung angemessenen Zeitspanne nach dem Auftreten einer elektromagnetischen Störgrösse:
+  - a. muss der Betrieb des Zählers innerhalb der Fehlergrenzen wiederhergestellt werden;
+  - b. muss die Durchführbarkeit sämtlicher Messfunktionen gewährleistet sein;
+  - c. muss eine Wiederherstellung aller vor dem Einwirken der Störgrösse vorhandenen Messdaten möglich sein;
+  - d. darf die Änderung der gemessenen Energie den Grenzwert nicht überschreiten; der in Kilowattstunden ausgedrückte Grenzwert beträgt: *m* × *U*<sub>n</sub> × *I*<sub>max</sub> × 10<sup>-6</sup>, wobei *m* die Zahl der Messwerke des Zählers, Volt die Einheit für *U*<sub>n</sub> und Ampere die Einheit für *I*<sub>max</sub> ist.
+- 4.3.3 Der Grenzwert für die zulässige Messabweichung bei Überstrom beträgt 1,5 Prozent.
 
-C
+### 5 Eignung
 
-Phasenumkehrsequenz
+- 5.1 Unterhalb der Nennbetriebsspannung darf die positive Abweichung des Zählers 10 Prozent nicht überschreiten.
+- 5.2 Die Anzeigeeinrichtung für die Gesamtenergie muss über eine ausreichende Zahl von Ziffernstellen verfügen, damit sichergestellt ist, dass die Anzeige des Zählers bei 4000 Stunden Volllastbetrieb (*I = I*<sub>max</sub>*, U = U*<sub>n</sub> und cos *φ* = 1) nicht auf den Ausgangswert zurückspringt; eine Rückstellung der Anzeige während des Betriebs darf nicht möglich sein.
+- 5.3 Nach einem Stromausfall im Stromkreis müssen die gemessenen Mengen elektrischer Energie über einen Zeitraum von mindestens vier Monaten ablesbar bleiben.
+- 5.4 Betrieb ohne Last
+- Liegt Spannung an, ohne dass Strom im Stromkreis fliesst, so darf der Zähler bei Spannungen zwischen 0,8 *U*<sub>n</sub> und 1,1 *U*<sub>n</sub> keine Energie messen.
+- 5.5 Anlauf
+- Der Zähler muss bei *U* = *U*<sub>n</sub> und cos *φ**= 1*<sub></sub>(Mehrphasenzähler mit symmetrischer Last) und einer Stromstärke = *I*<sub>st</sub> anlaufen und weitermessen.
 
-1,5
+### 6 Masseinheiten
 
-1,5
-
-0,3
-
-Spannungsasymmetrie
-(gilt nur für Mehrphasenzähler)
-
-4
-
-2
-
-1
-
-Harmonische Anteile in den Stromkreisen*
-
-1
-
-0,8
-
-0,5
-
-Gleichstrom und harmonische Anteile in den
-Stromkreisen*
-
-6
-
-3
-
-1,5
-
-Schnelle transiente Impulse
-
-6
-
-4
-
-2
-
-Magnetfelder, elektromagnetisches HF-Feld,
-durch Funkfrequenzfelder induzierte Störgrössen
-in Leitungen und Störfestigkeit gegenüber
-Schwingungen
-
-3
-
-2
-
-1
-
-* Bei elektromechanischen Zählern werden für harmonische Anteile in den Stromkreisen keine Grenzwerte festgelegt.
-
-4.3
-
-Zulässige Auswirkung transienter elektromagnetischer Phänomene
-
-4.3.1
-
-Während des Auftretens einer elektromagnetischen Störgrösse und unmittelbar danach darf kein zur Prüfung der Genauigkeit des Zählers bestimmter
-Ausgang Impulse oder Signale mit einer den Grenzwert überschreitenden
-Energie erzeugen.
-
-4.3.2
-
-Innerhalb einer der jeweiligen Störung angemessenen Zeitspanne nach dem
-Auftreten einer elektromagnetischen Störgrösse:
-a. muss der Betrieb des Zählers innerhalb der Fehlergrenzen wiederhergestellt werden;
-b. muss die Durchführbarkeit sämtlicher Messfunktionen gewährleistet
-sein;
-c. muss eine Wiederherstellung aller vor dem Einwirken der Störgrösse
-vorhandenen Messdaten möglich sein;
-d. darf die Änderung der gemessenen Energie den Grenzwert nicht überschreiten; der in Kilowattstunden ausgedrückte Grenzwert beträgt: m 
-Un  Imax  10-6, wobei m die Zahl der Messwerke des Zählers, Volt die
-Einheit für Un und Ampere die Einheit für Imax ist.
-
-4.3.3
-
-Der Grenzwert für die zulässige Messabweichung bei Überstrom beträgt
-1,5 Prozent.
-
-10
-
-Messmittel für elektrische Energie und Leistung. V des EJPD
-
-941.251
-
-5
-
-Eignung
-
-5.1
-
-Unterhalb der Nennbetriebsspannung darf die positive Abweichung des
-Zählers 10 Prozent nicht überschreiten.
-
-5.2
-
-Die Anzeigeeinrichtung für die Gesamtenergie muss über eine ausreichende
-Zahl von Ziffernstellen verfügen, damit sichergestellt ist, dass die Anzeige
-des Zählers bei 4000 Stunden Volllastbetrieb (I = Imax, U = Un und
-cos φ = 1) nicht auf den Ausgangswert zurückspringt; eine Rückstellung der
-Anzeige während des Betriebs darf nicht möglich sein.
-
-5.3
-
-Nach einem Stromausfall im Stromkreis müssen die gemessenen Mengen
-elektrischer Energie über einen Zeitraum von mindestens vier Monaten ablesbar bleiben.
-
-5.4
-
-Betrieb ohne Last
-Liegt Spannung an, ohne dass Strom im Stromkreis fliesst, so darf der Zähler bei Spannungen zwischen 0,8 Un und 1,1 Un keine Energie messen.
-
-5.5
-
-Anlauf
-Der Zähler muss bei U = Un und cos φ = 1 (Mehrphasenzähler mit symmetrischer Last) und einer Stromstärke = Ist anlaufen und weitermessen.
-
-6
-
-Masseinheiten
-Die Anzeige der gemessenen elektrischen Energie muss in Kilowattstunden
-oder in Megawattstunden erfolgen. Als Einheitensymbol ist «kWh» beziehungsweise «MWh» zu verwenden.
-
-11
-
-941.251
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+- Die Anzeige der gemessenen elektrischen Energie muss in Kilowattstunden oder in Megawattstunden erfolgen. Als Einheitensymbol ist «kWh» beziehungsweise «MWh» zu verwenden.
 
 Anhang 2
+
 (Art. 4)
 
-Spezifische Anforderungen an andere Elektrizitätszähler
-als Wirkenergiezähler
-A
+# Spezifische Anforderungen an andere Elektrizitätszähler als reine Wirkenergiezähler
 
-Begriffsbestimmungen
-Es gelten die Begriffsbestimmungen nach Anhang 1 Buchstabe A.
+## A Begriffsbestimmungen
 
-B
-1
+- Es gelten die Begriffsbestimmungen nach Anhang 1 Buchstabe A.
 
-Allgemeines
-Anzeige des Ergebnisses
+## B Allgemeines
 
-1.1
+### 1 Anzeige des Ergebnisses
 
-Bei Messmitteln, die fernabgelesen werden können, darf auf die Sichtanzeige nach Anhang 1 Ziffer 10.5 MessMV verzichtet werden, wenn die Voraussetzungen nach Anhang 1 Ziffer 10.6 MessMV erfüllt sind.
+- 1.1 Bei Messmitteln, die fernabgelesen werden können, darf auf die Sichtanzeige nach Anhang 1 Ziffer 10.5 MessMV verzichtet werden, wenn die Voraussetzungen nach Anhang 1 Ziffer 10.6 MessMV erfüllt sind.
+- 1.2 Wird auf die Sichtanzeige nach Anhang 1 Ziffer 10.5 MessMV verzichtet, so ist bei Differenzen das Messergebnis vor der Fernabfrage die Grundlage für den zu entrichtenden Preis.
 
-1.2
+### 2 Konformitätskennzeichen
 
-Wird auf die Sichtanzeige nach Anhang 1 Ziffer 10.5 MessMV verzichtet, so
-ist bei Differenzen das Messergebnis vor der Fernabfrage die Grundlage für
-den zu entrichtenden Preis.
+- 2.1 Anstelle des Konformitätskennzeichens nach Anhang 4 Ziffer 1.1 MessMV ist das folgende Konformitätskennzeichen mit einer Mindesthöhe von 5 mm zu verwenden:
 
-2
+[Bild]
 
-Konformitätskennzeichen
+- 2.2 Die übrigen Bestimmungen von Anhang 4 MessMV sind anwendbar.
 
-2.1
+## C Spezifische Anforderungen an die Blindenergiemessung
 
-Anstelle des Konformitätskennzeichens nach Anhang 4 Ziffer 1.1 MessMV
-ist das folgende Konformitätskennzeichen mit einer Mindesthöhe von 5 mm
-zu verwenden:
+### 1 Genauigkeitsklassen
 
-2.2
+- Die Herstellerin muss die Genauigkeitsklasse der Zähler angeben. Die Klassen für die Blindenergiemessung sind wie folgt festgelegt: Klasse 3 und Klasse 2.
 
-Die übrigen Bestimmungen von Anhang 4 MessMV sind anwendbar.
+### 2 Nennbetriebsbedingungen
 
-C
-1
+- Die Herstellerin muss insbesondere die folgenden Nennbetriebsbedingungen für den Zähler angeben:
+- 2.1 Sie muss die für den Zähler geltenden Werte von *f*<sub>n</sub>, *U*<sub>n</sub>, *I*<sub>n</sub> beziehungsweise *I*<sub>b</sub>,*I*<sub>st</sub>, *I*<sub>min</sub> und *I*<sub>max</sub> angeben. In Bezug auf die für den Strom angegebenen Werte muss der Zähler die in Tabelle 1 genannten Bedingungen erfüllen.
 
-Spezifische Anforderungen an die Blindenergiemessung
-Genauigkeitsklassen
-Die Herstellerin muss die Genauigkeitsklasse der Zähler angeben. Die
-Klassen für die Blindenergiemessung sind wie folgt festgelegt: Klasse 3 und
-Klasse 2.
-
-12
-
-941.251
-
-Messmittel für elektrische Energie und Leistung. V des EJPD
-
-2
-
-Nennbetriebsbedingungen
-Die Herstellerin muss insbesondere die folgenden Nennbetriebsbedingungen
-für den Zähler angeben:
-
-2.1
-
-Sie muss die für den Zähler geltenden Werte von fn, Un, In beziehungsweise
-Ib, Ist, Imin und Imax angeben. In Bezug auf die für den Strom angegebenen
-Werte muss der Zähler die in Tabelle 1 genannten Bedingungen erfüllen.
 Tabelle 1
-Klasse 3
 
-Klasse 2
+|  |  | Klasse 3 | Klasse 2 |
+|---|---|---|---|
+|  | Direktanschlusszähler |  |  |
+|  | *I*<sub>st</sub> | ≤ 0,01 *I*<sub>b</sub> | ≤ 0,005 *I*<sub>b</sub> |
+|  | Messwandlerzähler |  |  |
+|  | *I*<sub>st</sub> | ≤ 0,005 *I*<sub>n</sub> | ≤ 0,003 *I*<sub>n</sub> |
 
-Direktanschlusszähler
-Ist
+- 2.2 Ferner muss sie für Spannung, Frequenz und Leistungsfaktor jeweils den Bereich angeben, in dem der Zähler die Anforderungen an die Fehlergrenzen nach Ziffer 3 Tabelle 2 erfüllt. Diese Bereiche müssen die typischen Merkmale des von den öffentlichen Stromnetzen gelieferten Stroms berücksichtigen.
+- 2.2.1 Die Spannungs- und Frequenzbereiche müssen mindestens folgende Bedingungen erfüllen:
+- 0,9 *U*<sub>n</sub> ≤ *U*≤ 1,1 *U*<sub>n</sub>;
+- 0,98 *f*<sub>n</sub> ≤ *f*≤ 1,02 *f*<sub>n</sub>.
+- 2.2.2 Für die Blindenergiemessung liegt sin*φ* innerhalb eines Bereiches von sin*φ*= 1 bis sin*φ*= 0,5 induktiv und kapazitiv.
 
-≤ 0,01 Ib
+### 3 Fehlergrenzen
 
-≤ 0,005 Ib
-
-Messwandlerzähler
-Ist
-
-≤ 0,005 In
-
-≤ 0,003 In
-
-2.2
-
-Ferner muss sie für Spannung, Frequenz und Leistungsfaktor jeweils den
-Bereich angeben, in dem der Zähler die Anforderungen an die Fehlergrenzen
-nach Ziffer 3 Tabelle 2 erfüllt. Diese Bereiche müssen die typischen Merkmale des von den öffentlichen Stromnetzen gelieferten Stroms berücksichtigen.
-
-2.2.1
-
-Die Spannungs- und Frequenzbereiche müssen mindestens folgende Bedingungen erfüllen:
-0,9 Un ≤ U ≤ 1,1 Un;
-0,98 fn ≤ f ≤ 1,02 fn.
-
-2.2.2
-
-Für die Blindenergiemessung liegt sin φ innerhalb eines Bereiches von
-sin φ = 1 bis sin φ = 0,5 induktiv und kapazitiv.
-
-3
-
-Fehlergrenzen
-
-3.1
-
-Bei U = Un, f = fn, Nenntemperatur oder, falls eine solche nicht definiert ist,
-bei 23 °C und in Abwesenheit von Störgrössen dürfen die Fehlergrenzen der
-Tabelle 2 nicht überschritten werden.
-Tabelle 2: Fehlergrenzen in Prozent unter Nennbetriebsbedingungen und bei
-definiertem Laststrom und definierter Betriebstemperatur.
-
-13
-
-941.251
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+- 3.1 Bei *U = U*<sub>n</sub>, *f* = *f*<sub>n</sub>, Nenntemperatur oder, falls eine solche nicht definiert ist, bei 23 °C und in Abwesenheit von Störgrössen dürfen die Fehlergrenzen der Tabelle 2 nicht überschritten werden.
+- Tabelle 2: Fehlergrenzen in Prozent unter Nennbetriebsbedingungen und bei definiertem Laststrom und definierter Betriebstemperatur.
 
 Tabelle 2
-I
-für Direktanschlusszähler
 
-sin φ (induktiv
-oder kapazitiv)
-für Messwandlerzähler
+| *I* |  | sin *φ* (induktiv <br>oder kapazitiv) | Grenzwert in Prozent für Zähler der Klasse |  |
+|---|---|---|---|---|
+| für Direktanschlusszähler | für Messwandlerzähler |  | 3 | 2 |
+| Einphasenzähler; Mehrphasenzähler bei symmetrischer Last |  |  |  |  |
+| 0,05 *I*<sub>b</sub> ≤ *I* < 0,1 *I*<sub>b</sub> | 0,02 *I*<sub>n</sub> ≤ *I* < 0,05 *I*<sub>n</sub> | sin *φ* = 1 | 4,0 | 2,5 |
+| 0,1 *I*<sub>b</sub> ≤ *I* ≤ *I*<sub>max</sub> | 0,05 *I*<sub>n</sub> ≤ *I* ≤ *I*<sub>max</sub> | sin *φ* = 1 | 3,0 | 2,0 |
+| 0,1 *I*<sub>b</sub> ≤ *I* < 0,2 *I*<sub>b</sub> | 0,05 *I*<sub>n</sub> ≤ *I* < 0,1 *I*<sub>n</sub> | 0,5 ≤ sin *φ* < 1 | 4,0 | 2,5 |
+| 0,2 *I*<sub>b</sub> ≤ *I* ≤ *I*<sub>max</sub> | 0,1 *I*<sub>n</sub> ≤ *I* ≤ *I*<sub>max</sub> | 0,5 ≤ sin *φ* < 1 | 3,0 | 2,0 |
+| 0,2 *I*<sub>b</sub> ≤ *I* ≤ *I*<sub>max</sub> | 0,1 *I*<sub>n</sub> ≤ *I* ≤ *I*<sub>max</sub> | 0,25 ≤ sin *φ* < 0,5 | 4,0 | 2,5 |
+| Mehrphasenzähler bei einphasiger Last |  |  |  |  |
+| 0,1 *I*<sub>b</sub> ≤ *I* ≤ *I*<sub>max</sub> | 0,05 *I*<sub>n</sub> ≤ *I* ≤ *I*<sub>max</sub> | sin *φ* = 1 | 4,0 | 3,0 |
+| 0,2 *I*<sub>b</sub> ≤ *I* ≤ *I*<sub>max</sub> | 0,1 *I*<sub>n</sub> ≤ *I* ≤ *I*<sub>max</sub> | 0,5≤ sin *φ* < 1 | 4,0 | 3,0 |
 
-Grenzwert in Prozent
-für Zähler der Klasse
-3
+- 3.2 Der Zähler darf weder die Fehlergrenzen ausnutzen noch eine der beteiligten Parteien systematisch begünstigen.
 
-2
+### 4 Zulässige Auswirkungen von Störgrössen
 
-Einphasenzähler; Mehrphasenzähler bei symmetrischer Last
-0,05 Ib ≤ I < 0,1 Ib
-0,02 In ≤ I < 0,05 In
-sin φ = 1
-4,0
-0,1 Ib ≤ I ≤ Imax
-0,05 In ≤ I ≤ Imax
-sin φ = 1
-3,0
-0,1 Ib ≤ I < 0,2 Ib
-0,05 In ≤ I < 0,1 In
-0,5 ≤ sin φ < 1
-4,0
-0,2 Ib ≤ I ≤ Imax
-0,1 In ≤ I ≤ Imax
-0,5 ≤ sin φ < 1
-3,0
-0,2 Ib ≤ I ≤ Imax
-0,1 In ≤ I ≤ Imax
-0,25 ≤ sin φ < 0,5 4,0
+- 4.1 Für Zähler gelten besondere elektromagnetische Umgebungsbedingungen. Der Zähler muss den elektromagnetischen Umgebungsbedingungen E2 und den zusätzlichen Anforderungen der Ziffern 4.2 und 4.3 entsprechen.
+- 4.2 Die Genauigkeit des Zählers darf durch lang einwirkende Störgrössen nicht übermässig beeinflusst werden können.
+- 4.3 Vorübergehende Störungen dürfen eine zeitweilige Beeinträchtigung oder einen zeitweiligen Ausfall der Funktion oder der Leistungsfähigkeit bewirken. Nach Abklingen der Störgrössen müssen Funktion und Leistungsfähigkeit des Zählers aber wiederhergestellt sein und die Genauigkeit darf nicht übermässig beeinträchtigt sein.
+- 4.4 Besteht ein vorhersehbares hohes Blitzschlagrisiko oder erfolgt die Versorgung vornehmlich über Freileitungsnetze, so ist der Zähler in Bezug auf seine messtechnischen Merkmale zu schützen.
 
-2,5
-2,0
-2,5
-2,0
-2,5
+### 5 Eignung
 
-Mehrphasenzähler bei einphasiger Last
-0,1 Ib ≤ I ≤ Imax
-0,05 In ≤ I ≤ Imax
-0,2 Ib ≤ I ≤ Imax
-0,1 In ≤ I ≤ Imax
+- 5.1 Der Zähler darf nicht übermässig beeinflusst werden, wenn die Betriebsspannung von der Nennbetriebsspannung abweicht. Unterschreitet die Betriebsspannung die Nennbetriebsspannung erheblich, so darf die positive Abweichung des Zählers 10 Prozent nicht überschreiten.
+- 5.2 Die Anzeigeeinrichtung für die Gesamtenergie muss über eine ausreichende Zahl von Ziffernstellen verfügen, damit sichergestellt ist, dass die Anzeige des Zählers bei 1500 Stunden Volllastbetrieb nicht auf den Ausgangswert zurückspringt; eine Rückstellung der Anzeige während des Betriebs darf nicht möglich sein. Als Volllastbetrieb gilt *I = I*<sub>max</sub>,*U = U*<sub>n</sub> und sin*φ* = 1.
+- 5.3 Nach einem Stromausfall im Stromkreis müssen die gemessenen Mengen elektrischer Energie über einen Zeitraum von mindestens vier Monaten ablesbar bleiben.
+- 5.4 Betrieb ohne Last
+- Liegt Spannung an, ohne dass Strom im Stromkreis fliesst, so darf der Zähler bei Spannungen zwischen 0,8 *U*<sub>n</sub> und 1,1 *U*<sub>n</sub> keine Energie messen.
+- 5.5 Anlauf
+- Der Zähler muss bei *I* = *I*<sub>st</sub>, *U* = *U*<sub>n</sub> und sin*φ*= 1 anlaufen und weitermessen. Für Mehrphasenzähler gilt dies bei symmetrischer Last.
 
-3,0
-3,0
+### 6 Masseinheiten
 
-sin φ = 1
-0,5≤ sin φ < 1
+- Die Anzeige der gemessenen elektrischen Energie muss in Kilovarstunden oder in Megavarstunden erfolgen. Als Einheitensymbol ist «kvarh» beziehungsweise «Mvarh» zu verwenden.
 
-4,0
-4,0
+## D Spezifische Anforderungen an die Leistungsmessung
 
-3.2
+### 1 Ausstattung der Zähler mit der Funktionalität der Leistungsmessung
 
-Der Zähler darf weder die Fehlergrenzen ausnutzen noch eine der beteiligten
-Parteien systematisch begünstigen.
+- Zähler können mit der Funktionalität der Leistungsmessung für die Leistungsarten ausgestattet werden, für die sie auch über die Funktionalität der Energiemessung verfügen. Für die Anforderungen an die Leistungsmessung gelten die Anforderungen an die entsprechende Energiemessung nach Anhang 1 und nach Buchstabe C des vorliegenden Anhangs sinngemäss.
 
-4
+### 2 Anzeige
 
-Zulässige Auswirkungen von Störgrössen
+- Die Anzeige der gemessenen elektrischen Wirkleistung muss in Watt, Kilowatt oder Megawatt erfolgen. Als Einheitensymbol ist «W», «kW» beziehungsweise «MW» zu verwenden. Die Anzeige der gemessenen elektrischen Blindleistung muss in Var, Kilovar oder Megavar erfolgen. Als Einheitensymbol ist «var», «kvar» beziehungsweise «Mvar» zu verwenden.
 
-4.1
+## E Spezifische Anforderungen an die Lastgangbildung
 
-Für Zähler gelten besondere elektromagnetische Umgebungsbedingungen.
-Der Zähler muss den elektromagnetischen Umgebungsbedingungen E2 und
-den zusätzlichen Anforderungen der Ziffern 4.2 und 4.3 entsprechen.
+### 1 Allgemeines
 
-4.2
+- Zähler können mit der Funktionalität der Lastgangbildung für die Energie- und Leistungsarten ausgestattet werden, für die sie auch über die Funktionalität der Energie- beziehungsweise Leistungsmessung verfügen. Ein solcher Zähler bestimmt eine Reihe fortlaufend ermittelter Messwerte in lückenlos aufeinander folgenden Messperioden und speichert die Messwerte am Ende jeder Messperiode. Für die Anforderungen an die Lastgangbildung gelten die Anforderungen an die entsprechende Energiemessung nach Anhang 1 und nach Buchstabe C des vorliegenden Anhangs beziehungsweise an die entsprechende Leistungsmessung nach Buchstabe D des vorliegenden Anhangs sinngemäss. Zusätzlich sind folgende Anforderungen zu erfüllen.
 
-Die Genauigkeit des Zählers darf durch lang einwirkende Störgrössen nicht
-übermässig beeinflusst werden können.
+### 2 Uhr
 
-4.3
+- 2.1 Der Zähler benötigt eine interne Uhr zur Erzeugung der Messperiode. Die Länge der Messperiode darf nicht mehr von ihrem Sollwert abweichen, als dies nach dem Stand der Technik angemessen ist.
+- 2.2 Die Zeitstempel, mit denen die Messwerte versehen werden, müssen die Reihenfolge der Messwerte kennzeichnen. Der Zähler muss, sofern die gesetzliche Zeit der Gerätezeit zugrunde liegt, über eine Synchronisationsfunktion verfügen, mittels deren die Geräteuhr höchstens einmal pro Messperiode nachgeführt werden kann. Die Gerätezeit darf bei einer Synchronisation um höchstens 30 s verändert werden.
+- 2.3 Das Stellen der Geräteuhr muss eichtechnisch gesichert sein. Veränderungen der Gerätezeit um mehr als 30 s gelten als Stellen.
+- 2.4 Der eingestellte Wert der Messperiodendauer muss eichtechnisch gesichert sein. Liegt die gesetzliche Zeit der Gerätezeit zugrunde, so darf das Messperiodenraster nicht so verändert werden, dass Messperioden hinzugefügt oder entfernt werden.
+- 2.5 Wird die Geräteuhr mit externer Spannung betrieben, so muss sie über eine Gangreserve verfügen. Während der Gangreserve muss die Geräteuhr ohne externe Spannungsversorgung weiterlaufen. Liegt die gesetzliche Zeit der Gerätezeit zugrunde, so muss der Zähler erkennen, ob die Dauer einer Unterbrechung der externen Spannungsversorgung die garantierte Gangreserve überschritten hat. Die Überschreitung ist aufzuzeichnen.
+- 2.6 Liegt die gesetzliche Zeit der Gerätezeit zugrunde und weicht die Gerätezeit mehr ab, als dies nach dem Stand der Technik angemessen ist, so müssen die Messwerte aller betroffenen Messperioden als fehlerhaft gekennzeichnet werden, ebenso Messwerte von Messperioden, die wegen eines Synchronisierens oder Stellens der Geräteuhr übersprungen wurden. Messwerte von Messperioden, während deren die Geräteuhr gestellt wurde, sind ebenfalls als fehlerhaft zu kennzeichnen.
 
-Vorübergehende Störungen dürfen eine zeitweilige Beeinträchtigung oder
-einen zeitweiligen Ausfall der Funktion oder der Leistungsfähigkeit bewirken. Nach Abklingen der Störgrössen müssen Funktion und Leistungsfähigkeit des Zählers aber wiederhergestellt sein und die Genauigkeit darf nicht
-übermässig beeinträchtigt sein.
+### 3 Anzeige
 
-4.4
+- 3.1 Die Auflösung der Lastgangwerte muss ausreichend gross sein, um das Einhalten der Fehlergrenzen für die Energie- beziehungsweise Leistungsmessung bei *I ≥ I*<sub>n</sub> beziehungsweise *I ≥ I*<sub>b</sub> und*U = U*<sub>n</sub> während einer Messperiode feststellen zu können. Die Anzeige darf auch bei Volllastbetrieb nicht auf den Ausgangswert zurückspringen; eine Rückstellung der Anzeige während des Betriebs darf nicht möglich sein.
+- 3.2 Es muss möglich sein, die Messwerte einzelner Messperioden, die als Grundlage für den zu entrichtenden Preis dienen, anzuwählen und anzeigen zu lassen. Es muss möglich sein, grössere Abrechnungsintervalle anzuwählen und anzeigen zu lassen. Insbesondere muss es möglich sein, die Messperioden zwischen Beginn und Ende des Abrechnungsintervalls, wiederkehrende Intervalle über den Abrechnungszeitraum und Messwerte oberhalb eines Grenzwertes aufzusummieren und anzeigen zu lassen.
+- 3.3 Die Summe aller Lastgangwerte einer Messgrösse muss den Wert des Summenregisters derselben Messgrösse ergeben.
+- 3.4 Der Zähler muss die Gerätezeit anzeigen können. Liegt die gesetzliche Zeit der Gerätezeit zugrunde und ist eine Abweichung, in der Regel von ganzen Stunden wie bei der ganzjährigen Verwendung von UTC oder MEZ, der Geräteuhr von der gesetzlichen Zeit beabsichtigt, so ist diese Abweichung für Laien verständlich am Gerät oder in der Anleitung zu erklären.
 
-Besteht ein vorhersehbares hohes Blitzschlagrisiko oder erfolgt die Versorgung vornehmlich über Freileitungsnetze, so ist der Zähler in Bezug auf seine messtechnischen Merkmale zu schützen.
+## F Spezifische Anforderungen an Zähler eines intelligenten Messsystems
 
-5
+### 1 Allgemeines
 
-Eignung
+- Zähler, die als Element eines intelligenten Messsystems nach Artikel 8*a* der Stromversorgungsverordnung vom 14. März 2008[^4] verwendet werden, müssen die Anforderungen dieses Buchstabens erfüllen.
 
-5.1
+### 2 Energiemessung
 
-Der Zähler darf nicht übermässig beeinflusst werden, wenn die Betriebsspannung von der Nennbetriebsspannung abweicht. Unterschreitet die Betriebsspannung die Nennbetriebsspannung erheblich, so darf die positive
-Abweichung des Zählers 10 Prozent nicht überschreiten.
+- 2.1 Der Zähler muss über die Funktion der Wirkenergiemessung nach Anhang 1 verfügen.
+- 2.2 Der Zähler muss über die Funktion der Blindenergiemessung nach Buchstabe C dieses Anhang verfügen.
 
-14
+### 3 Lastgangbildung
 
-Messmittel für elektrische Energie und Leistung. V des EJPD
+- 3.1 Der Zähler muss über die Funktion der Lastgangbildung nach Buchstabe E dieses Anhangs für die Wirkenergiemessung und für die Blindenergiemessung verfügen.
+- 3.2 Die Lastgänge nach Ziffer 3.1 müssen mindestens über eine Messperiode von 15 Minuten Dauer gebildet werden. Zusätzlich dürfen Lastgänge mit abweichenden Messperioden gebildet werden.
+- 3.3 Die Lastgänge müssen im Zähler mindestens sechzig Tage gespeichert werden. Dies gilt auch nach einem Stromausfall.
 
-941.251
+### 4 Schnittstellen
 
-5.2
+- Der Zähler muss über mindestens zwei Schnittstellen verfügen, wobei eine Schnittstelle für die bidirektionale Kommunikation mit dem Datenbearbeitungssystem reserviert sein muss und eine andere Schnittstelle der Konsumentin oder dem Konsumenten ermöglichen muss, mindestens Messwerte im Moment ihrer Erfassung sowie die Lastgänge nach Ziffer 3 auszulesen.
 
-Die Anzeigeeinrichtung für die Gesamtenergie muss über eine ausreichende
-Zahl von Ziffernstellen verfügen, damit sichergestellt ist, dass die Anzeige
-des Zählers bei 1500 Stunden Volllastbetrieb nicht auf den Ausgangswert
-zurückspringt; eine Rückstellung der Anzeige während des Betriebs darf
-nicht möglich sein. Als Volllastbetrieb gilt I = Imax, U = Un und sin φ = 1.
+### 5 Protokollierung von Unterbrüchen der Stromversorgung
 
-5.3
-
-Nach einem Stromausfall im Stromkreis müssen die gemessenen Mengen
-elektrischer Energie über einen Zeitraum von mindestens vier Monaten ablesbar bleiben.
-
-5.4
-
-Betrieb ohne Last
-Liegt Spannung an, ohne dass Strom im Stromkreis fliesst, so darf der Zähler bei Spannungen zwischen 0,8 Un und 1,1 Un keine Energie messen.
-
-5.5
-
-Anlauf
-Der Zähler muss bei I = Ist, U = Un und sin φ = 1 anlaufen und weitermessen. Für Mehrphasenzähler gilt dies bei symmetrischer Last.
-
-6
-
-Masseinheiten
-Die Anzeige der gemessenen elektrischen Energie muss in Kilovarstunden
-oder in Megavarstunden erfolgen. Als Einheitensymbol ist «kvarh» beziehungsweise «Mvarh» zu verwenden.
-
-D
-1
-
-Spezifische Anforderungen an die Leistungsmessung
-Ausstattung der Zähler mit der Funktionalität
-der Leistungsmessung
-Zähler können mit der Funktionalität der Leistungsmessung für die Leistungsarten ausgestattet werden, für die sie auch über die Funktionalität der
-Energiemessung verfügen. Für die Anforderungen an die Leistungsmessung
-gelten die Anforderungen an die entsprechende Energiemessung nach Anhang 1 und nach Buchstabe C des vorliegenden Anhangs sinngemäss.
-
-2
-
-Anzeige
-Die Anzeige der gemessenen elektrischen Wirkleistung muss in Watt, Kilowatt oder Megawatt erfolgen. Als Einheitensymbol ist «W», «kW» beziehungsweise «MW» zu verwenden. Die Anzeige der gemessenen elektrischen
-Blindleistung muss in Var, Kilovar oder Megavar erfolgen. Als Einheitensymbol ist «var», «kvar» beziehungsweise «Mvar» zu verwenden.
-
-15
-
-941.251
-
-E
-1
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
-Spezifische Anforderungen an die Lastgangbildung
-Allgemeines
-Zähler können mit der Funktionalität der Lastgangbildung für die Energieund Leistungsarten ausgestattet werden, für die sie auch über die Funktionalität der Energie- beziehungsweise Leistungsmessung verfügen. Ein solcher
-Zähler bestimmt eine Reihe fortlaufend ermittelter Messwerte in lückenlos
-aufeinander folgenden Messperioden und speichert die Messwerte am Ende
-jeder Messperiode. Für die Anforderungen an die Lastgangbildung gelten
-die Anforderungen an die entsprechende Energiemessung nach Anhang 1
-und nach Buchstabe C des vorliegenden Anhangs beziehungsweise an die
-entsprechende Leistungsmessung nach Buchstabe D des vorliegenden Anhangs sinngemäss. Zusätzlich sind folgende Anforderungen zu erfüllen.
-
-2
-
-Uhr
-
-2.1
-
-Der Zähler benötigt eine interne Uhr zur Erzeugung der Messperiode. Die
-Länge der Messperiode darf nicht mehr von ihrem Sollwert abweichen, als
-dies nach dem Stand der Technik angemessen ist.
-
-2.2
-
-Die Zeitstempel, mit denen die Messwerte versehen werden, müssen die
-Reihenfolge der Messwerte kennzeichnen. Der Zähler muss, sofern die gesetzliche Zeit der Gerätezeit zugrunde liegt, über eine Synchronisationsfunktion verfügen, mittels deren die Geräteuhr höchstens einmal pro Messperiode nachgeführt werden kann. Die Gerätezeit darf bei einer Synchronisation
-um höchstens 30 s verändert werden.
-
-2.3
-
-Das Stellen der Geräteuhr muss eichtechnisch gesichert sein. Veränderungen
-der Gerätezeit um mehr als 30 s gelten als Stellen.
-
-2.4
-
-Der eingestellte Wert der Messperiodendauer muss eichtechnisch gesichert
-sein. Liegt die gesetzliche Zeit der Gerätezeit zugrunde, so darf das Messperiodenraster nicht so verändert werden, dass Messperioden hinzugefügt oder
-entfernt werden.
-
-2.5
-
-Wird die Geräteuhr mit externer Spannung betrieben, so muss sie über eine
-Gangreserve verfügen. Während der Gangreserve muss die Geräteuhr ohne
-externe Spannungsversorgung weiterlaufen. Liegt die gesetzliche Zeit der
-Gerätezeit zugrunde, so muss der Zähler erkennen, ob die Dauer einer Unterbrechung der externen Spannungsversorgung die garantierte Gangreserve
-überschritten hat. Die Überschreitung ist aufzuzeichnen.
-
-2.6
-
-Liegt die gesetzliche Zeit der Gerätezeit zugrunde und weicht die Gerätezeit
-mehr ab, als dies nach dem Stand der Technik angemessen ist, so müssen die
-Messwerte aller betroffenen Messperioden als fehlerhaft gekennzeichnet
-werden, ebenso Messwerte von Messperioden, die wegen eines Synchronisierens oder Stellens der Geräteuhr übersprungen wurden. Messwerte von
-Messperioden, während deren die Geräteuhr gestellt wurde, sind ebenfalls
-als fehlerhaft zu kennzeichnen.
-
-16
-
-Messmittel für elektrische Energie und Leistung. V des EJPD
-
-941.251
-
-3
-
-Anzeige
-
-3.1
-
-Die Auflösung der Lastgangwerte muss ausreichend gross sein, um das
-Einhalten der Fehlergrenzen für die Energie- beziehungsweise Leistungsmessung während einer Messperiode feststellen zu können. Die Anzeige
-darf auch bei Volllastbetrieb nicht auf den Ausgangswert zurückspringen;
-eine Rückstellung der Anzeige während des Betriebs darf nicht möglich
-sein.
-
-3.2
-
-Es muss möglich sein, die Messwerte einzelner Messperioden, die als
-Grundlage für den zu entrichtenden Preis dienen, anzuwählen und anzeigen
-zu lassen. Es muss möglich sein, grössere Abrechnungsintervalle anzuwählen und anzeigen zu lassen. Insbesondere muss es möglich sein, die Messperioden zwischen Beginn und Ende des Abrechnungsintervalls, wiederkehrende Intervalle über den Abrechnungszeitraum und Messwerte oberhalb
-eines Grenzwertes aufzusummieren und anzeigen zu lassen.
-
-3.3
-
-Die Summe aller Lastgangwerte einer Messgrösse muss den Wert des Summenregisters derselben Messgrösse ergeben.
-
-3.4
-
-Der Zähler muss die Gerätezeit anzeigen können. Liegt die gesetzliche Zeit
-der Gerätezeit zugrunde und ist eine Abweichung, in der Regel von ganzen
-Stunden wie bei der ganzjährigen Verwendung von UTC oder MEZ, der Geräteuhr von der gesetzlichen Zeit beabsichtigt, so ist diese Abweichung für
-Laien verständlich am Gerät oder in der Anleitung zu erklären.
-
-17
-
-941.251
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+- 5.1 Der Zähler muss Unterbrüche der Stromversorgung erfassen und protokollieren.
+- 5.2 Ein Unterbruch liegt vor, wenn der über eine Periode der Versorgungsspannung gebildete Effektivwert mindestens einer Aussenleiterspannung während mindestens einer Sekunde in Folge einen Schwellenwert von maximal 10 V unterschreitet.
 
 Anhang 3
+
 (Art. 8)
 
-Spezifische Anforderungen an Messwandler
-A
+# Spezifische Anforderungen an Messwandler
 
-Begriffsbestimmungen
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
+## A Begriffsbestimmungen
 
-12.
+- 1. *Höchste Spannung für Betriebsmittel U*<sub>m</sub>*:* Höchster Wert der Aussenleiterspannung (Effektivwert), für den das Betriebsmittel insbesondere im Hinblick auf seine Isolation ausgelegt ist.
+- 2. *Primärstrom I*<sub>p</sub>*:*Strom, der durch die Primärwindung eines Stromwandlers fliesst.
+- 3. *Sekundärstrom I*<sub>s</sub>*:* Strom, der durch die Sekundärwindung eines Stromwandlers fliesst, wenn ein Primärstrom durch die Primärwindung fliesst.
+- 4. *Primärer Bemessungsstrom I*<sub>pr</sub>*:* Wert des Primärstroms, auf dem das Betriebsverhalten eines Stromwandlers basiert.
+- 5. *Sekundärer Bemessungsstrom I*<sub>sr</sub>*:* Wert des Sekundärstroms, auf dem das Betriebsverhalten eines Stromwandlers basiert.
+- 6. *Primärspannung U*<sub>p</sub>*:*Spannung, die an der Primärwindung eines Spannungswandlers anliegt.
+- 7. *Sekundärspannung U*<sub>s</sub>*:* Spannung, die an der Sekundärwindung eines Spannungswandlers anliegt, wenn eine Primärspannung an der Primärwindung anliegt.
+- 8. *Primäre Bemessungsspannung U*<sub>pr</sub>*:* Wert der Primärspannung, auf dem das Betriebsverhalten eines Spannungswandlers basiert.
+- 9. *Sekundäre Bemessungsspannung U*<sub>sr</sub>*:* Wert der Sekundärspannung, auf dem das Betriebsverhalten eines Spannungswandlers basiert.
+- 10. *Übersetzung k:* Verhältnis der Primärspannung zur Sekundärspannung eines Spannungswandlers. Verhältnis des Primärstroms zum Sekundärstrom eines Stromwandlers.
+- 11. *Phasenverschiebung φ:* Phasenunterschied zwischen der Primärspannung und der Sekundärspannung eines Spannungswandlers. Phasenunterschied zwischen dem Primärstrom und dem Sekundärstrom eines Stromwandlers.
+- 12. *Bemessungsleistung S*<sub>r</sub>*:* Wert der Scheinleistung bei festgelegtem Leistungsfaktor, die ein Wandler an den Sekundärkreis bei sekundärer Bemessungsspannung oder sekundärem Bemessungsstrom und mit angeschlossener Bürde abgeben soll.
+- 13. *Bemessungsfrequenz f*<sub>R</sub>*:* Wert der Frequenz, der den Anforderungen des vorliegenden Anhangs zugrunde liegt.
 
-13.
+## B Spezifische Anforderungen
 
-18
+### 1 Genauigkeitsklassen
 
-Höchste Spannung für Betriebsmittel Um: Höchster Wert der Aussenleiterspannung (Effektivwert), für den das Betriebsmittel insbesondere im
-Hinblick auf seine Isolation ausgelegt ist.
-Primärstrom Ip: Strom, der durch die Primärwindung eines Stromwandlers fliesst.
-Sekundärstrom Is: Strom, der durch die Sekundärwindung eines Stromwandlers fliesst, wenn ein Primärstrom durch die Primärwindung
-fliesst.
-Primärer Bemessungsstrom Ipr: Wert des Primärstroms, auf dem das
-Betriebsverhalten eines Stromwandlers basiert.
-Sekundärer Bemessungsstrom Isr: Wert des Sekundärstroms, auf dem
-das Betriebsverhalten eines Stromwandlers basiert.
-Primärspannung Up: Spannung, die an der Primärwindung eines Spannungswandlers anliegt.
-Sekundärspannung Us: Spannung, die an der Sekundärwindung eines
-Spannungswandlers anliegt, wenn eine Primärspannung an der Primärwindung anliegt.
-Primäre Bemessungsspannung Upr: Wert der Primärspannung, auf dem
-das Betriebsverhalten eines Spannungswandlers basiert.
-Sekundäre Bemessungsspannung Usr: Wert der Sekundärspannung, auf
-dem das Betriebsverhalten eines Spannungswandlers basiert.
-Übersetzung k: Verhältnis der Primärspannung zur Sekundärspannung
-eines Spannungswandlers. Verhältnis des Primärstroms zum Sekundärstrom eines Stromwandlers.
-Phasenverschiebung φ: Phasenunterschied zwischen der Primärspannung und der Sekundärspannung eines Spannungswandlers. Phasenunterschied zwischen dem Primärstrom und dem Sekundärstrom eines
-Stromwandlers.
-Bemessungsleistung Sr: Wert der Scheinleistung bei festgelegtem Leistungsfaktor, die ein Wandler an den Sekundärkreis bei sekundärer Bemessungsspannung oder sekundärem Bemessungsstrom und mit angeschlossener Bürde abgeben soll.
-Bemessungsfrequenz fR: Wert der Frequenz, der den Anforderungen des
-vorliegenden Anhangs zugrunde liegt.
+- 1.1 Folgende Genauigkeitsklassen werden für Stromwandler festgelegt:
+- 0,5 0,5 S 0,2 0,2 S 0,1
+- 1.2 Folgende Genauigkeitsklassen werden für Spannungswandler festgelegt:
+- 0,5 0,2 0,1
+- 1.3 Die Herstellerin muss die Genauigkeitsklasse angeben. Sind am Wandler mehrere Messwicklungen vorhanden, so ist für jede Messwicklung die entsprechende Klasse und die genaue Zuordnung zu den Anschlüssen anzugeben. Wandler dürfen über zusätzliche Messwicklungen verfügen, die den Anforderungen dieser Verordnung nicht genügen, sofern klar erkennbar ist, dass diese zusätzlichen Messwicklungen nicht zum Vorschalten vor Elektrizitätszähler nach Artikel 2 Absatz 1 Buchstabe a bestimmt sind.
 
-941.251
+### 2 Betriebsbedingungen für Stromwandler
 
-Messmittel für elektrische Energie und Leistung. V des EJPD
+- 2.1 Die Herstellerin muss die Nennbedingungen angeben, für die der Wandler dimensioniert ist. Insbesondere müssen die primären und sekundären Bemessungsströme (*I*<sub>pr</sub>, *I*<sub>sr</sub>), die Bemessungsleistung (*S*<sub>r</sub>), die Bemessungsfrequenz (*f*<sub>R</sub>) und die Genauigkeitsklasse ersichtlich sein oder durch einen einzigen Rechenschritt in einer der vier Grundrechenarten ermittelt werden können. Der festgelegte Leistungsfaktor muss leicht ermittelt werden können.
+- 2.2 Die Herstellerin muss die Betriebsbedingungen angeben, unter denen Stromwandler die Fehlergrenzen nach Ziffer 4 einhalten müssen.
+- 2.3
+  Für die Primärstromstärke *I*<sub>p</sub> ist der Betriebsbereich der Stromwandler wie folgt begrenzt:
+  - a. Stromwandler der Klassen 0,5, 0,2 und 0,1: durch den Mindestwert *I*<sub>min</sub> von höchstens 5 % *I*<sub>pr</sub> und durch den Höchstwert *I*<sub>max</sub> von mindestens 120 % *I*<sub>pr</sub>, wobei *I*<sub>max</sub> jedoch 6 kA nicht übersteigen darf;
+  - b. Stromwandler der Klassen 0,5 S und 0,2 S: durch den Mindestwert *I*<sub>min</sub> von höchstens 1 % *I*<sub>pr</sub> und durch den Höchstwert *I*<sub>max</sub> von mindestens 120 % *I*<sub>pr</sub>, wobei *I*<sub>max</sub> jedoch 6 kA nicht übersteigen darf.
+- 2.4 Für die Ausgangsleistung ist der Betriebsbereich der Stromwandler begrenzt durch den Mindestwert von höchstens 25 % *S*<sub>r</sub> oder 1 VA, sofern 25 % *S*<sub>r</sub> kleiner als 1 VA ist, und durch den Maximalwert von mindestens 100 % *S*<sub>r</sub>.
 
-B
-1
-1.1
+### 3 Betriebsbedingungen für Spannungswandler
 
-Spezifische Anforderungen
-Genauigkeitsklassen
-Folgende Genauigkeitsklassen werden für Stromwandler festgelegt:
-0,5
+- 3.1 Die Herstellerin muss die Nennbedingungen angeben, für die der Wandler dimensioniert ist. Insbesondere müssen die primären und sekundären Bemessungsspannungen (*U*<sub>pr</sub>, *U*<sub>sr</sub>), die Bemessungsleistung (*S*<sub>r</sub>), die Bemessungsfrequenz (*f*<sub>R</sub>) und die Genauigkeitsklasse ersichtlich sein oder durch einen einzigen Rechenschritt in einer der vier Grundrechenarten ermittelt werden können. Der festgelegte Leistungsfaktor muss leicht ermittelt werden können.
+- 3.2 Die Herstellerin muss die Betriebsbedingungen angeben, innerhalb deren Spannungswandler die Fehlergrenzen nach Ziffer 4 einhalten müssen.
+- 3.3 Für die Primärspannung *U*<sub>p</sub> ist der Betriebsbereich der Spannungswandler begrenzt durch den Mindestwert *U*<sub>min</sub> von höchstens 80 % *U*<sub>pr</sub> und durch den Höchstwert*U*<sub>max</sub> von mindestens 120 % *U*<sub>pr</sub>, der jedoch *U*<sub>m</sub> nicht übersteigen darf.
+- 3.4 Für die Ausgangsleistung ist der Betriebsbereich der Spannungswandler begrenzt durch den Mindestwert von höchstens 25 % *S*<sub>r</sub> und durch den Maximalwert von mindestens 100 % *S*<sub>r</sub>.
 
-1.2
+### 4 Fehlergrenzen
 
-0,5 S
+- 4.1 Stromwandler müssen entsprechend ihrer Genauigkeitsklasse die Fehlergrenzen der Tabellen 1 und 2 einhalten.
 
-0,2
-
-0,2 S
-
-0,1
-
-Folgende Genauigkeitsklassen werden für Spannungswandler festgelegt:
-0,5
-
-0,2
-
-0,1
-
-1.3
-
-Die Herstellerin muss die Genauigkeitsklasse angeben. Sind am Wandler
-mehrere Messwicklungen vorhanden, so ist für jede Messwicklung die entsprechende Klasse und die genaue Zuordnung zu den Anschlüssen anzugeben. Wandler dürfen über zusätzliche Messwicklungen verfügen, die den
-Anforderungen dieser Verordnung nicht genügen, sofern klar erkennbar ist,
-dass diese zusätzlichen Messwicklungen nicht zum Vorschalten vor Elektrizitätszähler nach Artikel 2 Absatz 1 Buchstabe a bestimmt sind.
-
-2
-
-Betriebsbedingungen für Stromwandler
-
-2.1
-
-Die Herstellerin muss die Nennbedingungen angeben, für die der Wandler
-dimensioniert ist. Insbesondere müssen die primären und sekundären Bemessungsströme (Ipr, Isr), die Bemessungsleistung (Sr), die Bemessungsfrequenz (fR) und die Genauigkeitsklasse ersichtlich sein oder durch einen einzigen Rechenschritt in einer der vier Grundrechenarten ermittelt werden
-können. Der festgelegte Leistungsfaktor muss leicht ermittelt werden können.
-
-2.2
-
-Die Herstellerin muss die Betriebsbedingungen angeben, unter denen
-Stromwandler die Fehlergrenzen nach Ziffer 4 einhalten müssen.
-
-2.3
-
-Für die Primärstromstärke Ip ist der Betriebsbereich der Stromwandler wie
-folgt begrenzt:
-a. Stromwandler der Klassen 0,5, 0,2 und 0,1: durch den Mindestwert Imin
-von höchstens 5 % Ipr und durch den Höchstwert Imax von mindestens
-120 % Ipr, wobei Imax jedoch 6 kA nicht übersteigen darf;
-b. Stromwandler der Klassen 0,5 S und 0,2 S: durch den Mindestwert Imin
-von höchstens 1 % Ipr und durch den Höchstwert Imax von mindestens
-120 % Ipr, wobei Imax jedoch 6 kA nicht übersteigen darf.
-
-2.4
-
-Für die Ausgangsleistung ist der Betriebsbereich der Stromwandler begrenzt
-durch den Mindestwert von höchstens 25 % Sr oder 1 VA, sofern 25 % Sr
-kleiner als 1 VA ist, und durch den Maximalwert von mindestens 100 % Sr.
-
-3
-
-Betriebsbedingungen für Spannungswandler
-
-3.1
-
-Die Herstellerin muss die Nennbedingungen angeben, für die der Wandler
-dimensioniert ist. Insbesondere müssen die primären und sekundären Bemessungsspannungen (Upr, Usr), die Bemessungsleistung (Sr), die Bemes19
-
-941.251
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
-sungsfrequenz (fR) und die Genauigkeitsklasse ersichtlich sein oder durch
-einen einzigen Rechenschritt in einer der vier Grundrechenarten ermittelt
-werden können. Der festgelegte Leistungsfaktor muss leicht ermittelt werden
-können.
-3.2
-
-Die Herstellerin muss die Betriebsbedingungen angeben, innerhalb deren
-Spannungswandler die Fehlergrenzen nach Ziffer 4 einhalten müssen.
-
-3.3
-
-Für die Primärspannung Up ist der Betriebsbereich der Spannungswandler
-begrenzt durch den Mindestwert Umin von höchstens 80 % Upr und durch
-den Höchstwert Umax von mindestens 120 % Upr, der jedoch Um nicht übersteigen darf.
-
-3.4
-
-Für die Ausgangsleistung ist der Betriebsbereich der Spannungswandler
-begrenzt durch den Mindestwert von höchstens 25 % Sr und durch den Maximalwert von mindestens 100 % Sr.
-
-4
-
-Fehlergrenzen
-
-4.1
-
-Stromwandler müssen entsprechend ihrer Genauigkeitsklasse die Fehlergrenzen der Tabellen 1 und 2 einhalten.
 Tabelle 1
 
-Primärstrom Ip
-
-Imin ≤ Ip < 5 % Ipr
-5 % Ipr ≤ Ip < 20 % Ipr
-20 % Ipr ≤ Ip ≤ Imax
-
-Fehlergrenzen für die Übersetzung k
-in Prozent
-
-Fehlergrenzen für die Phasenverschiebung φ in Minuten
-
-Klasse
-
-Klasse
-
-0,5 S
-
-0,2 S
-
-0,5 S
-
-0,2 S
-
-1,5
-0,75
-0,5
-
-0,75
-0,35
-0,2
-
-90
-45
-30
-
-30
-15
-10
+| Primärstrom *I*p | Fehlergrenzen für die Übersetzung *k* in Prozent |  | Fehlergrenzen für die Phasenverschiebung *φ* in Minuten |  |
+|---|---|---|---|---|
+|  | Klasse |  | Klasse |  |
+|  | 0,5 S | 0,2 S | 0,5 S | 0,2 S |
+| *I*<sub>min</sub> ≤ *I*<sub>p</sub> < 5 % *I*<sub>pr</sub> | 1,5 | 0,75 | 90 | 30 |
+| 5 % *I*<sub>pr</sub> ≤ *I*<sub>p</sub> < 20 % *I*<sub>pr</sub> | 0,75 | 0,35 | 45 | 15 |
+| 20 % *I*<sub>pr</sub> ≤ *I*<sub>p</sub> ≤ *I*<sub>max</sub> | 0,5 | 0,2 | 30 | 10 |
 
 Tabelle 2
-Primärstrom Ip
 
-Imin ≤ Ip < 20 % Ipr
-20 % Ipr ≤ Ip < 100 % Ipr
-100 % Ipr ≤ Ip ≤ Imax
+| Primärstrom *I*p | Fehlergrenzen für die Übersetzung *k* in Prozent |  |  | Fehlergrenzen für die Phasenverschiebung *φ* in Minuten |  |  |
+|---|---|---|---|---|---|---|
+|  | Klasse |  |  | Klasse |  |  |
+|  | 0,5 | 0,2 | 0,1 | 0,5 | 0,2 | 0,1 |
+| *I*<sub>min</sub> ≤ *I*<sub>p</sub> < 20 % *I*<sub>pr</sub> | 1,5 | 0,75 | 0,4 | 90 | 30 | 15 |
+| 20 % *I*<sub>pr</sub> ≤ *I*<sub>p</sub> < 100 % *I*<sub>pr</sub> | 0,75 | 0,35 | 0,2 | 45 | 15 | 8 |
+| 100 % *I*<sub>pr</sub> ≤ *I*<sub>p</sub> ≤ *I*<sub>max</sub> | 0,5 | 0,2 | 0,1 | 30 | 10 | 5 |
 
-4.2
-
-20
-
-Fehlergrenzen für die Übersetzung k in Prozent
-
-Fehlergrenzen für die Phasenverschiebung φ in Minuten
-
-Klasse
-
-Klasse
-
-0,5
-
-0,2
-
-0,1
-
-0,5
-
-0,2
-
-0,1
-
-1,5
-0,75
-0,5
-
-0,75
-0,35
-0,2
-
-0,4
-0,2
-0,1
-
-90
-45
-30
-
-30
-15
-10
-
-15
-8
-5
-
-Spannungswandler müssen entsprechend ihrer Genauigkeitsklasse die Fehlergrenzen der Tabelle 3 einhalten.
-
-941.251
-
-Messmittel für elektrische Energie und Leistung. V des EJPD
+- 4.2 Spannungswandler müssen entsprechend ihrer Genauigkeitsklasse die Fehlergrenzen der Tabelle 3 einhalten.
 
 Tabelle 3
-Spannungsbereich
 
-Umin ≤ Up ≤ Umax
+| Spannungsbereich | Fehlergrenzen für die Übersetzung *k* in Prozent |  |  | Fehlergrenzen für die Phasenverschiebung *φ*in Minuten |  |  |
+|---|---|---|---|---|---|---|
+|  | Klasse |  |  | Klasse |  |  |
+|  | 0,5 | 0,2 | 0,1 | 0,5 | 0,2 | 0,1 |
+| *U*<sub>min</sub> ≤ *U*<sub>p</sub> ≤ *U*<sub>max</sub> | 0,5 | 0,2 | 0,1 | 20 | 10 | 5 |
 
-Fehlergrenzen für die Übersetzung k in Prozent
+### 5 Zulässige Auswirkung von Störgrössen
 
-Fehlergrenzen für die Phasenverschiebung φ in Minuten
+- 5.1 Die Genauigkeit des Wandlers darf durch lang einwirkende Störgrössen nicht mehr, als dies nach dem Stand der Technik angemessen ist, beeinflusst werden können.
+- 5.2 Vorübergehende Störungen dürfen eine zeitweilige Beeinträchtigung oder einen zeitweiligen Ausfall der Funktion oder der Leistungsfähigkeit bewirken. Nach Abklingen der Störgrössen müssen Funktion und Leistungsfähigkeit des Wandlers aber wiederhergestellt sein und die Genauigkeit darf nicht mehr, als dies nach dem Stand der Technik angemessen ist, beeinträchtigt sein.
 
-Klasse
+### 6 Eignung
 
-Klasse
+- Wandler müssen so konstruiert sein, dass sie einem Zähler, der den Anforderungen dieser Verordnung genügt und rechtmässig in Verkehr gebracht wurde oder dessen rechtmässiges Inverkehrbringen unmittelbar bevorsteht, vorgeschaltet werden können.
 
-0,5
+### 7 Bezeichnung
 
-0,2
-
-0,1
-
-0,5
-
-0,2
-
-0,1
-
-0,5
-
-0,2
-
-0,1
-
-20
-
-10
-
-5
-
-5
-
-Zulässige Auswirkung von Störgrössen
-
-5.1
-
-Die Genauigkeit des Wandlers darf durch lang einwirkende Störgrössen
-nicht mehr, als dies nach dem Stand der Technik angemessen ist, beeinflusst
-werden können.
-
-5.2
-
-Vorübergehende Störungen dürfen eine zeitweilige Beeinträchtigung oder
-einen zeitweiligen Ausfall der Funktion oder der Leistungsfähigkeit bewirken. Nach Abklingen der Störgrössen müssen Funktion und Leistungsfähigkeit des Wandlers aber wiederhergestellt sein und die Genauigkeit darf nicht
-mehr, als dies nach dem Stand der Technik angemessen ist, beeinträchtigt
-sein.
-
-6
-
-Eignung
-Wandler müssen so konstruiert sein, dass sie einem Zähler, der den Anforderungen dieser Verordnung genügt und rechtmässig in Verkehr gebracht wurde oder dessen rechtmässiges Inverkehrbringen unmittelbar bevorsteht, vorgeschaltet werden können.
-
-7
-
-Bezeichnung
-
-7.1
-
-Auf Wandlern sind alle zur Identifizierung und Charakterisierung des
-Messwandlers erforderlichen Angaben klar, unauslöschlich, eindeutig und
-nicht übertragbar anzubringen.
-
-7.2
-
-Die Anschlüsse des Wandlers sind dauerhaft und unverwechselbar zu bezeichnen.
-
-21
-
-941.251
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+- 7.1 Auf Wandlern sind alle zur Identifizierung und Charakterisierung des Messwandlers erforderlichen Angaben klar, unauslöschlich, eindeutig und nicht übertragbar anzubringen.
+- 7.2 Die Anschlüsse des Wandlers sind dauerhaft und unverwechselbar zu bezeichnen.
 
 Anhang 4
+
 (Art. 6 Abs. 3)
 
-Statistisches Prüfverfahren für Elektrizitätszähler
-A
+# Statistisches Prüfverfahren für Elektrizitätszähler
 
-B
+## A Begriffsbestimmungen
 
-Begriffsbestimmungen
-1.
+- 1. *Los:* Die Menge einheitlicher Zähler, die dem statistischen Prüfverfahren unterstellt sind.
+- 2. *Stichprobe:* Die Untermenge eines Loses, die für eine Stichprobenprüfung ausgewählt wird.
 
-Los: Die Menge einheitlicher Zähler, die dem statistischen Prüfverfahren unterstellt sind.
+## B Anforderungen an ein Los
 
-2.
+- Zähler werden nach den folgenden Kriterien zu einem Los zusammengestellt:
+- 1 Ein Los darf höchstens 5000 Zähler umfassen.
+- 2 Ein Los darf nur Zähler der gleichen Bauart mit derselben Genauigkeitsklasse und denselben Betriebsbereichen aus höchstens zwei aufeinander folgenden Herstellungsjahren enthalten. Zähler aus zwei Herstellungsjahren in einem Los sind nur dann gestattet, wenn die Anzahl der in einem der beiden Jahre hergestellten Zähler des Loses höchstens 1000 beträgt.
+- 3 Kombinationen von unterschiedlichen Zählern innerhalb eines Loses sind nicht erlaubt. Erlaubt sind geringfügige Unterschiede, die das Resultat der Prüfung einer Stichprobe nicht beeinflussen können.
+- 4 Ein Los darf Zähler verschiedener Verwenderinnen enthalten. Alle Verwenderinnen in einem Los sind solidarisch vom Ergebnis der Stichprobenprüfung und allfälligen Massnahmen betroffen. Insbesondere Verpflichtungen nach Buchstabe D Ziffer 5 können nur mit Zustimmung aller Verwenderinnen eingegangen werden.
+- 5 Das METAS erlässt Weisungen über administrative Einzelheiten insbesondere zu Losanmeldung, Losbenennung, Losverwaltung und Losmutationen sowie zur Durchführung der Stichprobenprüfungen und zur Meldung der Prüfergebnisse.
 
-Stichprobe: Die Untermenge eines Loses, die für eine Stichprobenprüfung ausgewählt wird.
+## C Vorbereitung der Stichprobenprüfung
 
-Anforderungen an ein Los
-Zähler werden nach den folgenden Kriterien zu einem Los zusammengestellt:
+- 1 Will die Verwenderin neue Zähler zum statistischen Prüfverfahren anmelden, so muss sie dies bis zum 30. Juni des vierten Jahres nach der Herstellung der Mehrheit der angemeldeten Zähler tun. Die erste Stichprobenprüfung erfolgt im fünften Jahr nach der Herstellung der Mehrheit der im Los enthaltenen Zähler. Die Stichprobenprüfungen werden anschliessend alle fünf Jahre durchgeführt.
+- 2 Die Lose werden vom METAS oder von einer ermächtigten Eichstelle betreut. Das METAS oder die ermächtigte Eichstelle zieht die Stichproben in der zweiten Hälfte des Jahres vor der Stichprobenprüfung aufgrund der Loslisten. Wird das Los von einer ermächtigten Eichstelle betreut, so reicht diese die Losliste beim METAS ein. Zur Ziehung der Stichproben ist ein vom METAS genehmigtes Verfahren anzuwenden. Gezogen werden zwei Stichproben zu je 46 Zählern, von denen je 6 als Reservezähler dienen. Die Reservezähler dürfen nur in den Ausnahmefällen nach Buchstabe E Ziffern 2 und 3 geprüft werden.
+- 3 Die Verwenderin hat die erste Stichprobe innerhalb von vier Monaten nach Bekanntgabe der Stichprobenziehung bereitzustellen. Die zweite Stichprobe ist, sofern dies nach Buchstabe D Ziffer 3 erforderlich ist, innerhalb von zwei Monaten nach Bekanntgabe der Ergebnisse der Prüfung der ersten Stichprobe bereitzustellen. Entscheidet die Verwenderin, die zweite Stichprobe unabhängig von den Ergebnissen der Prüfung der ersten Stichprobe bereitzustellen, so hat sie die beiden Stichproben innerhalb von sechs Monaten nach Bekanntgabe der Stichprobenziehung bereitzustellen.
 
-1
+## D Anforderungen an die Stichprobe
 
-Ein Los darf höchstens 5000 Zähler umfassen.
+- 1 In einem ersten Schritt prüft das METAS oder eine ermächtigte Eichstelle die 40 Zähler der ersten Stichprobe. Die Anforderungen an die Stichprobe gelten als erfüllt, wenn höchstens ein Zähler die Anforderungen der Anhänge 1 und 2 nicht erfüllt.
+- 2 Haben mehr als vier Zähler der ersten Stichprobe die Anforderungen der Anhänge 1 und 2 nicht erfüllt, so müssen alle Zähler des Loses nach Buchstabe F Ziffer 2 ausser Betrieb genommen werden.
+- 3 Haben zwei, drei oder vier Zähler der ersten Stichprobe die Anforderungen nicht erfüllt, so werden zusätzlich die 40 Zähler der zweiten Stichprobe geprüft. Haben mehr als vier Zähler in beiden Stichproben zusammen die Anforderungen der Anhänge 1 und 2 nicht erfüllt, so müssen alle Zähler des Loses nach Buchstabe F Ziffer 2 ausser Betrieb genommen werden.
+- 4 Das METAS kann weitergehende Prüfungen und Abklärungen anordnen, falls Abweichungen vom normalen Verhalten der Zähler vermutet werden, insbesondere falls für einzelne Bauarten, Baujahre oder Lose zu vermuten ist, dass Stichprobenzähler nicht repräsentativ für alle im Einsatz stehenden Zähler des betreffenden Loses sind. Es kann einzelne Bauarten, Baujahre oder Lose vom statistischen Prüfverfahren ausschliessen.
+- 5 Auf die Durchführung von Prüfungen nach den Ziffern 1 und 3 kann verzichtet werden, wenn die Verwenderin sich innerhalb der Fristen für die Bereitstellung der Zähler nach Buchstabe C Ziffer 3 verpflichtet, alle Zähler des betreffenden Loses nach Buchstabe F Ziffer 2 ausser Betrieb zu nehmen.
 
-2
+## E Durchführung der Stichprobenprüfung
 
-Ein Los darf nur Zähler der gleichen Bauart mit derselben Genauigkeitsklasse und denselben Betriebsbereichen aus höchstens zwei aufeinander folgenden Herstellungsjahren enthalten. Zähler aus zwei Herstellungsjahren in
-einem Los sind nur dann gestattet, wenn die Anzahl der in einem der beiden
-Jahre hergestellten Zähler des Loses höchstens 1000 beträgt.
+- 1 Die Stichprobenzähler werden in plombiertem Zustand geprüft.
+- 2 Offensichtlich beschädigte Zähler brauchen nicht geprüft zu werden. Sie sind jedoch unter Angabe der Beschädigungsart dem METAS zu melden. Das METAS kann die Heranziehung von Reservezählern gestatten.
+- Als offensichtlich gelten nur Schäden, die ohne Hilfsmittel und ohne Demontage von Teilen für Laien erkennbar sind, wie Beschädigungen durch Brand, Wasserschaden, dauerhafter Ausfall der Elektronik und Fehler, die vom Zähler für einen Laien ohne Kenntnis der Bedienungsanleitung erkennbar angezeigt werden.
+- 3 Ist ein Zähler nicht auffindbar oder nicht demontierbar, so muss die Verwenderin ihn der ermächtigten Eichstelle unter Angabe der Installationsadresse des Zählers melden. Wird das betreffende Los vom METAS betreut, so ist der Zähler dem METAS zu melden.
+- Das METAS legt im Einzelfall fest, wie ein nicht auffindbarer oder nicht demontierbarer Zähler bei der Bewertung nach Buchstabe D Ziffern 1–3 berücksichtigt wird. Es kann die Heranziehung von Reservezählern gestatten.
+- 4 Die Prüfungen sind bis spätestens Ende Oktober des Prüfjahres abzuschliessen. Wird das Los von einer ermächtigten Eichstelle betreut, so übermittelt diese dem METAS die Prüfergebnisse sofort nach der Durchführung der Stichprobenprüfung.
+- 5 Das METAS entscheidet innerhalb von zwei Monaten nach Erhalt der Prüfergebnisse über das weitere Vorgehen. Bis zur Freigabe des Loses durch das METAS dürfen an keinem Stichprobenzähler Eingriffe vorgenommen werden und darf die Plombierung der Stichprobenzähler nicht gebrochen werden. Die Zähler stehen in dieser Zeit zur Verfügung des METAS. Das METAS kann weitere Abklärungen durch eine ermächtigte Eichstelle anordnen oder selber durchführen.
+- 6 Erfüllt die Stichprobe die Anforderungen, so gibt das METAS das Los frei, ausser wenn allfällige weitergehende Prüfungen und Abklärungen nach Buchstabe D Ziffer 4 ergeben haben, dass die Bauart der Zähler, die im Los vertretenen Baujahre oder das Los vom statistischen Prüfverfahren ausgeschlossen werden muss. Die Freigabe erfolgt schriftlich.
+- 7 Stichprobenzähler, die die Anforderungen nicht erfüllen, müssen repariert oder ausser Betrieb genommen werden.
+- 8 Die Verwenderin darf Zähler aus bestehenden Losen nur mit Bewilligung des METAS und nach einem vom METAS genehmigtem Zeitplan revidieren.
 
-3
+## F Gültigkeit der Eichung
 
-Kombinationen von unterschiedlichen Zählern innerhalb eines Loses sind
-nicht erlaubt. Erlaubt sind geringfügige Unterschiede, die das Resultat der
-Prüfung einer Stichprobe nicht beeinflussen können.
+- 1 Gibt das METAS das Los nach Buchstabe E Ziffer 6 frei, so gelten die Zähler des freigegebenen Loses für weitere fünf Jahre als geeicht, sofern sie dem statistischen Prüfverfahren unterstellt bleiben.
+- 2 Erfüllt die Stichprobe die Anforderungen nicht oder wird nach Buchstabe D Ziffer 5 auf Prüfungen und Abklärungen verzichtet, so müssen alle Zähler des betreffenden Loses bis spätestens zum Ende des Jahres, das auf das Prüfjahr folgt, ausser Betrieb genommen werden.
+- 3 Das erneute Inverkehrbringen solcher Zähler erfordert eine Eichung nach Anhang 7 Ziffer 1 MessMV.
+- 4 Für Zähler, die trotz Verlängerung der Eichgültigkeit nach Ziffer 1 durch andere Zähler ersetzt werden sollen oder deren Lose aufgehoben werden, kann das METAS auf Antrag der Verwenderin entscheiden, dass diese während höchstens weiteren fünf Jahren als geeicht gelten. Diese Zähler dürfen anschliessend nicht mehr in das statistische Prüfverfahren aufgenommen werden.
 
-4
+## G Gleichwertige Verfahren
 
-Ein Los darf Zähler verschiedener Verwenderinnen enthalten. Alle Verwenderinnen in einem Los sind solidarisch vom Ergebnis der Stichprobenprüfung und allfälligen Massnahmen betroffen. Insbesondere Verpflichtungen
-nach Buchstabe D Ziffer 5 können nur mit Zustimmung aller Verwenderinnen eingegangen werden.
+- Das METAS kann im Einzelfall andere, statistisch mindestens gleichwertige Prüfverfahren anordnen oder bewilligen.
 
-5
-
-Das METAS erlässt Weisungen über administrative Einzelheiten insbesondere zu Losanmeldung, Losbenennung, Losverwaltung und Losmutationen
-sowie zur Durchführung der Stichprobenprüfungen und zur Meldung der
-Prüfergebnisse.
-
-C
-
-Vorbereitung der Stichprobenprüfung
-
-1
-
-Will die Verwenderin neue Zähler zum statistischen Prüfverfahren anmelden, so muss sie dies bis zum 30. Juni des vierten Jahres nach der Herstellung der Mehrheit der angemeldeten Zähler tun. Die erste Stichprobenprüfung erfolgt im fünften Jahr nach der Herstellung der Mehrheit der im Los
-enthaltenen Zähler. Die Stichprobenprüfungen werden anschliessend alle
-fünf Jahre durchgeführt.
-
-22
-
-Messmittel für elektrische Energie und Leistung. V des EJPD
-
-941.251
-
-2
-
-Die Lose werden vom METAS oder von einer ermächtigten Eichstelle
-betreut. Das METAS oder die ermächtigte Eichstelle zieht die Stichproben
-in der zweiten Hälfte des Jahres vor der Stichprobenprüfung aufgrund der
-Loslisten. Wird das Los von einer ermächtigten Eichstelle betreut, so reicht
-diese die Losliste beim METAS ein. Zur Ziehung der Stichproben ist ein
-vom METAS genehmigtes Verfahren anzuwenden. Gezogen werden zwei
-Stichproben zu je 46 Zählern, von denen je 6 als Reservezähler dienen. Die
-Reservezähler dürfen nur in den Ausnahmefällen nach Buchstabe E Ziffern
-2 und 3 geprüft werden.
-
-3
-
-Die Verwenderin hat die erste Stichprobe innerhalb von vier Monaten nach
-Bekanntgabe der Stichprobenziehung bereitzustellen. Die zweite Stichprobe
-ist, sofern dies nach Buchstabe D Ziffer 3 erforderlich ist, innerhalb von
-zwei Monaten nach Bekanntgabe der Ergebnisse der Prüfung der ersten
-Stichprobe bereitzustellen. Entscheidet die Verwenderin, die zweite Stichprobe unabhängig von den Ergebnissen der Prüfung der ersten Stichprobe
-bereitzustellen, so hat sie die beiden Stichproben innerhalb von sechs Monaten nach Bekanntgabe der Stichprobenziehung bereitzustellen.
-
-D
-
-Anforderungen an die Stichprobe
-
-1
-
-In einem ersten Schritt prüft das METAS oder eine ermächtigte Eichstelle
-die 40 Zähler der ersten Stichprobe. Die Anforderungen an die Stichprobe
-gelten als erfüllt, wenn höchstens ein Zähler die Anforderungen der Anhänge 1 und 2 nicht erfüllt.
-
-2
-
-Haben mehr als vier Zähler der ersten Stichprobe die Anforderungen der
-Anhänge 1 und 2 nicht erfüllt, so müssen alle Zähler des Loses nach Buchstabe F Ziffer 2 ausser Betrieb genommen werden.
-
-3
-
-Haben zwei, drei oder vier Zähler der ersten Stichprobe die Anforderungen
-nicht erfüllt, so werden zusätzlich die 40 Zähler der zweiten Stichprobe geprüft. Haben mehr als vier Zähler in beiden Stichproben zusammen die Anforderungen der Anhänge 1 und 2 nicht erfüllt, so müssen alle Zähler des
-Loses nach Buchstabe F Ziffer 2 ausser Betrieb genommen werden.
-
-4
-
-Das METAS kann weitergehende Prüfungen und Abklärungen anordnen,
-falls Abweichungen vom normalen Verhalten der Zähler vermutet werden,
-insbesondere falls für einzelne Bauarten, Baujahre oder Lose zu vermuten
-ist, dass Stichprobenzähler nicht repräsentativ für alle im Einsatz stehenden
-Zähler des betreffenden Loses sind. Es kann einzelne Bauarten, Baujahre
-oder Lose vom statistischen Prüfverfahren ausschliessen.
-
-5
-
-Auf die Durchführung von Prüfungen nach den Ziffern 1 und 3 kann verzichtet werden, wenn die Verwenderin sich innerhalb der Fristen für die Bereitstellung der Zähler nach Buchstabe C Ziffer 3 verpflichtet, alle Zähler
-des betreffenden Loses nach Buchstabe F Ziffer 2 ausser Betrieb zu nehmen.
-
-23
-
-941.251
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
-E
-
-Durchführung der Stichprobenprüfung
-
-1
-
-Die Stichprobenzähler werden in plombiertem Zustand geprüft.
-
-2
-
-Offensichtlich beschädigte Zähler brauchen nicht geprüft zu werden. Sie
-sind jedoch unter Angabe der Beschädigungsart dem METAS zu melden.
-Das METAS kann die Heranziehung von Reservezählern gestatten.
-Als offensichtlich gelten nur Schäden, die ohne Hilfsmittel und ohne Demontage von Teilen für Laien erkennbar sind, wie Beschädigungen durch
-Brand, Wasserschaden, dauerhafter Ausfall der Elektronik und Fehler, die
-vom Zähler für einen Laien ohne Kenntnis der Bedienungsanleitung erkennbar angezeigt werden.
-
-3
-
-Ist ein Zähler nicht auffindbar oder nicht demontierbar, so muss die Verwenderin ihn der ermächtigten Eichstelle unter Angabe der Installationsadresse des Zählers melden. Wird das betreffende Los vom METAS betreut,
-so ist der Zähler dem METAS zu melden.
-Das METAS legt im Einzelfall fest, wie ein nicht auffindbarer oder nicht
-demontierbarer Zähler bei der Bewertung nach Buchstabe D Ziffern 1–3 berücksichtigt wird. Es kann die Heranziehung von Reservezählern gestatten.
-
-4
-
-Die Prüfungen sind bis spätestens Ende Oktober des Prüfjahres abzuschliessen. Wird das Los von einer ermächtigten Eichstelle betreut, so übermittelt
-diese dem METAS die Prüfergebnisse sofort nach der Durchführung der
-Stichprobenprüfung.
-
-5
-
-Das METAS entscheidet innerhalb von zwei Monaten nach Erhalt der Prüfergebnisse über das weitere Vorgehen. Bis zur Freigabe des Loses durch
-das METAS dürfen an keinem Stichprobenzähler Eingriffe vorgenommen
-werden und darf die Plombierung der Stichprobenzähler nicht gebrochen
-werden. Die Zähler stehen in dieser Zeit zur Verfügung des METAS. Das
-METAS kann weitere Abklärungen durch eine ermächtigte Eichstelle anordnen oder selber durchführen.
-
-6
-
-Erfüllt die Stichprobe die Anforderungen, so gibt das METAS das Los frei,
-ausser wenn allfällige weitergehende Prüfungen und Abklärungen nach
-Buchstabe D Ziffer 4 ergeben haben, dass die Bauart der Zähler, die im Los
-vertretenen Baujahre oder das Los vom statistischen Prüfverfahren ausgeschlossen werden muss. Die Freigabe erfolgt schriftlich.
-
-7
-
-Stichprobenzähler, die die Anforderungen nicht erfüllen, müssen repariert
-oder ausser Betrieb genommen werden.
-
-8
-
-Die Verwenderin darf Zähler aus bestehenden Losen nur mit Bewilligung
-des METAS und nach einem vom METAS genehmigtem Zeitplan revidieren.
-
-24
-
-Messmittel für elektrische Energie und Leistung. V des EJPD
-
-941.251
-
-F
-
-Gültigkeit der Eichung
-
-1
-
-Gibt das METAS das Los nach Buchstabe E Ziffer 6 frei, so gelten die
-Zähler des freigegebenen Loses für weitere fünf Jahre als geeicht, sofern sie
-dem statistischen Prüfverfahren unterstellt bleiben.
-
-2
-
-Erfüllt die Stichprobe die Anforderungen nicht oder wird nach Buchstabe D
-Ziffer 5 auf Prüfungen und Abklärungen verzichtet, so müssen alle Zähler
-des betreffenden Loses bis spätestens zum Ende des Jahres, das auf das Prüfjahr folgt, ausser Betrieb genommen werden.
-
-3
-
-Das erneute Inverkehrbringen solcher Zähler erfordert eine Eichung nach
-Anhang 7 Ziffer 1 MessMV.
-
-4
-
-Für Zähler, die trotz Verlängerung der Eichgültigkeit nach Ziffer 1 durch
-andere Zähler ersetzt werden sollen oder deren Lose aufgehoben werden,
-kann das METAS auf Antrag der Verwenderin entscheiden, dass diese während höchstens weiteren fünf Jahren als geeicht gelten. Diese Zähler dürfen
-anschliessend nicht mehr in das statistische Prüfverfahren aufgenommen
-werden.
-
-G
-
-Gleichwertige Verfahren
-Das METAS kann im Einzelfall andere, statistisch mindestens gleichwertige
-Prüfverfahren anordnen oder bewilligen.
-
-25
-
-941.251
-
-26
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+[^1]: SR 941.210
+[^2]: Fassung gemäss Ziff. I der V des EJPD vom 31. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7183).
+[^3]: [AS 2006 1613, 2012 7183]
+[^4]: SR 734.71
