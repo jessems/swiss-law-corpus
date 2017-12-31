@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "831.1"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/831.1-059.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/831.1-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22666"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -105,23 +105,23 @@ Wird der Staat aufgrund der Art. 70 AHVG oder 66 IVG ersatzpflichtig, steht ihm 
 
 ###### § 14 Erlass von Beiträgen
 
-<sup>1</sup> Der Gemeinderat der Wohnsitzgemeinde bezeichnet die Behörde, welche gemäss Art. 11 Abs. 2 AHVG vor dem Erlass von Beiträgen einer versicherten Person anzuhören ist.
+<sup>1</sup> Der Gemeindevorstand[^5] der Wohnsitzgemeinde bezeichnet die Behörde, welche gemäss Art. 11 Abs. 2 AHVG vor dem Erlass von Beiträgen einer versicherten Person anzuhören ist.
 
 <sup>2</sup> Die erlassenen Versicherungsbeiträge sind von der Wohnsitzgemeinde aufzubringen.
 
-###### § 15[^5]
+###### § 15[^6]
 
-###### § 16[^6]
+###### § 16[^7]
 
 # III. Schlussbestimmungen
 
 ###### § 17 Änderung bisherigen Rechts
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^7]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^8]
 
 ###### § 18 Aufhebung bisherigen Rechts
 
-Die nachstehenden Gesetze werden aufgehoben: . . .[^7]
+Die nachstehenden Gesetze werden aufgehoben: . . .[^8]
 
 ###### § 19 Übergangsbestimmungen
 
@@ -131,7 +131,7 @@ Der Regierungsrat erlässt Übergangsbestimmungen, damit die Sozialversicherungs
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Es tritt am 1. Januar 1995 in Kraft. § 19 wird vom Regierungsrat vorzeitig in Kraft gesetzt[^8].
+<sup>2</sup> Es tritt am 1. Januar 1995 in Kraft. § 19 wird vom Regierungsrat vorzeitig in Kraft gesetzt[^9].
 
 # Übergangsbestimmungen zur Änderung vom 8. Januar 2007
 
@@ -143,7 +143,8 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^2]: OS 52, 657.
 [^3]: SR 831.1.
 [^4]: SR 831.2.
-[^5]: Aufgehoben durch G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
-[^6]: Aufgehoben durch G vom 1. Oktober 2007 (OS 62, 573; ABl 2007, 895). In Kraft seit 1. Januar 2008.
-[^7]: Text siehe OS 52, 657.
-[^8]: In Kraft seit 15. April 1994 (OS 52, 662).
+[^5]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
+[^6]: Aufgehoben durch G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
+[^7]: Aufgehoben durch G vom 1. Oktober 2007 (OS 62, 573; ABl 2007, 895). In Kraft seit 1. Januar 2008.
+[^8]: Text siehe OS 52, 657.
+[^9]: In Kraft seit 15. April 1994 (OS 52, 662).
