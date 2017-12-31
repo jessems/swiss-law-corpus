@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "740.100"
 title: "Gesetz über die Geoinformation im Kanton Aargau"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/5924/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/5925/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1557"
 format: "pdf"
 ---
@@ -14,12 +14,11 @@ format: "pdf"
 Gesetz
 über die Geoinformation im Kanton Aargau (Kantonales
 Geoinformationsgesetz, KGeoIG)
-Vom 24. Mai 2011 (Stand 1. August 2013)
+Vom 24. Mai 2011 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons Aargau,
-gestützt auf die §§ 47 Abs. 2 und 78 Abs. 1 der Kantonsverfassung sowie Art. 46
-des Bundesgesetzes über Geoinformation (Geoinformationsgesetz, GeoIG) vom
-5. Oktober 2007 1),
+gestützt auf die §§ 47 Abs. 2 und 78 Abs. 1 der Kantonsverfassung sowie Art. 46 des
+Bundesgesetzes über Geoinformation (Geoinformationsgesetz, GeoIG) vom 5. Oktober 2007 1),
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -34,14 +33,18 @@ das Erheben, Nachführen und Verwalten der Geobasisdaten des kantonalen
 Rechts.
 § 2
 Geltungsbereich
+1
 Dieses Gesetz findet Anwendung auf das Erheben, Nachführen und Verwalten von
 Geodaten durch die Behörden des Kantons und die Gemeinden sowie durch Dritte in
 deren Auftrag.
 2
 Auf die Geodaten der Gemeinden findet es Anwendung, wenn die Daten mit den
 Behörden des Kantons ausgetauscht werden.
+§ 3
+Begriffe
 1
-
+Für dieses Gesetz und seine Ausführungsbestimmungen gelten die Begriffe des
+Bundesrechts.
 1)
 
 SR 510.62
@@ -52,15 +55,12 @@ AGS 2011/6-8
 1
 
 740.100
-§ 3
-Begriffe
-1
-Für dieses Gesetz und seine Ausführungsbestimmungen gelten die Begriffe des
-Bundesrechts.
 2
+
 In Ergänzung zu diesen Begriffen sind Geobasisdaten des
 a)
-kantonalen Rechts: Geodaten, die auf einem rechtsetzenden Erlass des Kantons beruhen,
+kantonalen Rechts: Geodaten, die auf einem rechtsetzenden Erlass des
+Kantons beruhen,
 b)
 kommunalen Rechts: Geodaten, die auf einem Reglement einer Gemeinde
 oder eines Gemeindeverbands oder auf einem Gemeindevertrag beruhen.
@@ -80,10 +80,11 @@ Auf das Bearbeiten von kantonalen Geodaten, die einer bestimmten oder bestimmbar
 § 5
 Geobasisdaten
 1
-Der Regierungsrat legt durch Verordnung die Geobasisdaten des kantonalen
-Rechts fest.
+Der Regierungsrat legt durch Verordnung die Geobasisdaten des kantonalen Rechts
+fest.
 § 6
 Übrige Geodaten
+1
 Die Behörden des Kantons können Geodaten ohne Grundlage in einem rechtsetzenden Erlass erheben, nachführen und verwalten:
 a)
 zeitlich befristet als Grundlagendaten oder als Ergebnis eines Projekts,
@@ -94,15 +95,6 @@ c)
 als Hilfsdaten zur Unterstützung der Erfüllung kantonaler Aufgaben.
 2
 Die Departemente und die Staatskanzlei führen Verzeichnisse der Geodatensätze.
-1
-
-1)
-
-2
-
-SAR 150.700
-
-740.100
 § 7
 Qualitative und technische Anforderungen
 1
@@ -110,23 +102,32 @@ Der Regierungsrat regelt die qualitativen und technischen Anforderungen an Geoba
 2
 Er strebt dabei eine Harmonisierung mit den Geobasisdaten des Bundesrechts an
 und übernimmt soweit möglich und sinnvoll die Regelungen des Bundesrechts.
+1)
+
+2
+
+SAR 150.700
+
+740.100
 3
+
 Diese qualitativen und technischen Anforderungen gelten grundsätzlich auch für
-die übrigen Geodaten gemäss § 6. Der Regierungsrat kann abweichende Vorschriften durch Verordnung erlassen.
+die übrigen Geodaten gemäss § 6. Der Regierungsrat kann abweichende Vorschriften
+durch Verordnung erlassen.
 § 8
 Verfügbarkeit
+1
 Die zuständigen Stellen gewährleisten die nachhaltige Verfügbarkeit der Geobasisdaten.
 2
 Die Geobasisdaten des Bundesrechts und des kantonalen Rechts können mit Daten
 des kantonalen Objektregistersystems und des Grundbuchs verknüpft werden, wenn
-dies der Erfüllung der Aufgaben des Kantons oder der Gemeinden dient. Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+dies der Erfüllung der Aufgaben des Kantons oder der Gemeinden dient. Der Regie rungsrat regelt die Einzelheiten durch Verordnung.
 3
 Der Regierungsrat regelt für die Geobasisdaten des kantonalen Rechts durch Verordnung:
 a)
 Art und Weise der Archivierung,
 b)
 Art und Periodizität der Historisierung.
-1
 
 2.3. Zugang und Nutzung
 § 9
@@ -150,24 +151,25 @@ das Anbringen von Quellenangaben und Warnhinweisen.
 4
 Er kann besondere Regelungen betreffend den Austausch von Geodaten unter Behörden von Bund, Kantonen und Gemeinden erlassen.
 
-3
-
-740.100
 2.4. Organisation
 § 10
 AGIS
 1
 Der Kanton betreibt ein Aargauisches Geografisches Informationssystem (AGIS).
+
+3
+
+740.100
 § 11
 Erheben, Nachführen, Verwalten
+1
 Für das Erheben, Nachführen und Verwalten der Geobasisdaten des kantonalen
 Rechts sind die Fachstellen des Kantons und die Gemeinden zuständig.
 2
 Der Regierungsrat bezeichnet die zuständigen Stellen durch Verordnung.
-1
-
 § 12
 Unterstützung bei der Erhebung und Nachführung
+1
 Die an Grund und Boden berechtigten Personen sind verpflichtet, die im Auftrag
 des Kantons handelnden Amtspersonen und beauftragte Dritte beim Erheben und
 Nachführen von Geobasisdaten zu unterstützen. Insbesondere müssen sie diesen
@@ -184,31 +186,23 @@ der Polizei in Anspruch nehmen.
 3
 Wer das Erheben und Nachführen von Geobasisdaten widerrechtlich behindert,
 trägt den entstehenden Mehraufwand.
-1
-
 § 13
 Datenpool
+1
 Der Regierungsrat kann mit Dritten einen Datenpool für Geodaten im Kanton Aargau schaffen oder den Kanton einem solchen Datenpool anschliessen. Er regelt in
 diesem Fall die Aufgaben des AGIS im Datenpool durch Verordnung.
-
-1
 
 2.5. Gebühren
 § 14
 Grundsatz und Tarif
 1
-Für den Zugang zu den Geobasisdaten des Bundes und des Kantons und zu den
-übrigen Geodaten, für deren Nutzung sowie für die Nutzung der Geodienste werden
+Für den Zugang zu den Geobasisdaten des Bundes und des Kantons und zu den übrigen Geodaten, für deren Nutzung sowie für die Nutzung der Geodienste werden
 Gebühren erhoben.
 2
 Die Gebühr entspricht höchstens den Grenzkosten zuzüglich einem angemessenen
 Anteil an die Kosten der Infrastruktur.
 3
 Der Grosse Rat erlässt den Gebührentarif.
-
-4
-
-740.100
 § 15
 Gebührenfreiheit
 1
@@ -218,11 +212,14 @@ Suchdiensten,
 b)
 Darstellungs- und Download-Diensten für Produkte, die für Vollzugsaufgaben
 der kantonalen Verwaltung erstellt wurden.
+4
+
+740.100
 2
+
 Der Grosse Rat kann die Gebührenfreiheit vorsehen
 a)
-für den Datenaustausch unter Behörden des Kantons und den Gemeinden
-sowie mit Dritten in deren Auftrag,
+für den Datenaustausch unter Behörden des Kantons und den Gemeinden sowie mit Dritten in deren Auftrag,
 b)
 für den Datenaustausch zwischen dem Kanton und den Gemeinden einerseits
 und den zuständigen Behörden anderer Kantone und des Bundes andererseits,
@@ -232,15 +229,14 @@ wenn der voraussichtliche Aufwand für die Gebührenerhebung den Ertrag
 
 3. Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
 § 16
-Organisation
+Organisation 1) *
 1
 Der Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen wird durch eine
 zentrale Stelle der kantonalen Verwaltung geführt.
 2
 Für die Abgabe beglaubigter Auszüge bestehen dezentrale Stellen.
 3
-Der Regierungsrat regelt die Einzelheiten der Organisation durch Verordnung,
-namentlich
+Der Regierungsrat regelt die Einzelheiten der Organisation durch Verordnung, namentlich
 a)
 die Zuständigkeit zur Katasterführung,
 b)
@@ -250,7 +246,7 @@ das Aufnahmeverfahren,
 d)
 die nachträgliche Beglaubigung.
 § 17
-Inhalt
+Inhalt 2) *
 1
 Der Regierungsrat bezeichnet durch Verordnung die
 a)
@@ -259,11 +255,18 @@ sind,
 b)
 Informationen über Änderungen von öffentlich-rechtlichen Eigentumsbeschränkungen, die mit dem Inhalt des Katasters verknüpft werden.
 § 18
-Programmvereinbarung
+Programmvereinbarung 3) *
+1
 Der Regierungsrat ist im Rahmen der beschlossenen Budgetmittel und Verpflichtungskredite sowie der beschlossenen Ziele endgültig zuständig für den Abschluss
 von Programmvereinbarungen mit dem Bund betreffend den Kataster der öffentlichrechtlichen Eigentumsbeschränkungen. *
 
-1
+1)
+2)
+3)
+
+Inkrafttreten: 1. Januar 2018
+Inkrafttreten: 1. Januar 2018
+Inkrafttreten: 1. Januar 2018
 
 5
 
@@ -300,7 +303,8 @@ die Aufgaben und Zuständigkeiten,
 b)
 die Verfügungsbefugnis,
 c)
-die Verwaltung der Geobasisdaten, deren Austausch mit dem Vermessungsamt und die Datenabgabe,
+die Verwaltung der Geobasisdaten, deren Austausch mit dem Vermessungsamt
+und die Datenabgabe,
 d)
 die Ausstellung von beglaubigten Auszügen,
 e)
@@ -316,6 +320,7 @@ i)
 den zwingenden Inhalt des öffentlich-rechtlichen Vertrags.
 § 21
 Kosten
+1
 Der Kanton trägt die Kosten der amtlichen Vermessung, wenn diese nicht durch
 Beiträge des Bundes gedeckt sind und das kantonale Recht keine Beteiligung Dritter
 vorsieht.
@@ -323,16 +328,12 @@ vorsieht.
 Grundeigentümerinnen und Grundeigentümer werden an den Kosten der amtlichen
 Vermessung angemessen beteiligt, wenn sie die Arbeiten verursachen oder daraus
 einen Nutzen ziehen.
-1
-
 6
 
 740.100
 3
 
-Der Kanton erhebt auf den Kosten gemäss Absatz 2 von den Grundeigentümerinnen und Grundeigentümern eine Abgabe von höchstens 10 % als Beitrag an die
-übrigen Aufwendungen der amtlichen Vermessung, insbesondere an die Erneuerung,
-Erhaltung und periodische Nachführung.
+Der Kanton erhebt auf den Kosten gemäss Absatz 2 von den Grundeigentümerin nen und Grundeigentümern eine Abgabe von höchstens 10 % als Beitrag an die übrigen Aufwendungen der amtlichen Vermessung, insbesondere an die Erneuerung, Erhaltung und periodische Nachführung.
 4
 Der Regierungsrat regelt die Einzelheiten durch Verordnung, namentlich
 a)
@@ -343,41 +344,37 @@ c)
 den Prozentsatz der Abgabe gemäss Absatz 3.
 § 22
 Auflageverfahren
+1
 Das zuständige Departement nimmt die öffentliche Auflage vor und erledigt die
 Einsprachen.
 2
 Das Verwaltungsgericht ist zuständig für Beschwerden gegen Einspracheentscheide.
 3
-Vorbehältlich der Vorgaben des Bundesrechts zur amtlichen Vermessung findet
-auf das Verfahren das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1) Anwendung.
-1
-
+Vorbehältlich der Vorgaben des Bundesrechts zur amtlichen Vermessung findet auf
+das Verfahren das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1) Anwendung.
 § 23
 Vollzug
+1
 Der Regierungsrat regelt die Einzelheiten des Vollzugs der amtlichen Vermessung
 durch Verordnung.
-
-1
-
 § 24
 Programmvereinbarung
+1
 Der Regierungsrat ist im Rahmen der beschlossenen Budgetmittel und Verpflichtungskredite sowie der beschlossenen Ziele endgültig zuständig für den Abschluss
 von Programmvereinbarungen mit dem Bund betreffend die amtliche Vermessung. *
-
-1
 
 5. Geografische Namen
 § 25
 Organisation
 1
 Der Regierungsrat setzt eine Nomenklaturkommission bestehend aus Fachpersonen
-der Namensforschung, der Sprachwissenschaften und der amtlichen Vermessung
-ein.
+der Namensforschung, der Sprachwissenschaften und der amtlichen Vermessung ein.
 2
 Das zuständige Departement ist die nach kantonalem Recht zuständige Stelle gemäss Verordnung über die geografischen Namen (GeoNV) vom 21. Mai 2008 2).
 3
 Das zuständige Departement vertritt den Kanton in Beschwerdeverfahren nach
 GeoNV.
+
 1)
 2)
 
@@ -414,6 +411,7 @@ Die Kosten des Verfahrens für eine nachträgliche Einwilligung, der Vernichtung
 oder der Einziehung werden der Person auferlegt, welche die Geodaten widerrechtlich genutzt hat.
 § 28
 Verwaltungsstrafe
+1
 Mit Busse bis zu Fr. 50'000.– wird bestraft, wer
 a)
 sich oder Dritten widerrechtlich Zugang zu Geobasisdaten des kantonalen
@@ -430,13 +428,10 @@ Die Verfolgungsverjährung beträgt fünf Jahre.
 3
 Im Übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen
 Strafgesetzbuchs vom 21. Dezember 1937 1) Anwendung.
-1
-
 § 29
 Strafverfolgung
 1
-Für die Untersuchung und Beurteilung der Übertretungen gemäss § 28 sind die
-ordentlichen Strafverfolgungsbehörden zuständig.
+Für die Untersuchung und Beurteilung der Übertretungen gemäss § 28 sind die ordentlichen Strafverfolgungsbehörden zuständig.
 2
 Die zuständigen Fachstellen haben im Strafverfahren die Rechte einer Partei.
 
@@ -451,8 +446,8 @@ SR 311.0
 § 30
 Übergangsbestimmungen
 1
-Die Zuteilung der Nachführungskreise der amtlichen Vermessung im Verfahren
-der öffentlichen Ausschreibung erfolgt erstmals auf den 1. Januar 2017 oder auf den
+Die Zuteilung der Nachführungskreise der amtlichen Vermessung im Verfahren der
+öffentlichen Ausschreibung erfolgt erstmals auf den 1. Januar 2017 oder auf den
 Zeitpunkt einer vorzeitig entstehenden Vakanz.
 2
 Die Nachführungsgeometerinnen und Nachführungsgeometer, die beim Inkrafttreten dieses Gesetzes im Amt sind, üben dieses Amt bis zum Zeitpunkt gemäss Absatz
@@ -461,15 +456,17 @@ Die Nachführungsgeometerinnen und Nachführungsgeometer, die beim Inkrafttreten
 Der Regierungsrat regelt den Übergang zu den neuen qualitativen und technischen
 Anforderungen für Geobasisdaten des kantonalen Rechts gemäss § 7.
 4
-Für die Anpassung an die qualitativen und technischen Anforderungen für Geobasisdaten des kantonalen Rechts gemäss § 7 können den Gemeinden einmalige Kostenzuschüsse gewährt werden. Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+Für die Anpassung an die qualitativen und technischen Anforderungen für Geobasisdaten des kantonalen Rechts gemäss § 7 können den Gemeinden einmalige
+Kostenzuschüsse gewährt werden. Der Regierungsrat regelt die Einzelheiten durch
+Verordnung.
 § 31
 Publikation und Inkrafttreten
+1
 Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist beziehungsweise
 nach Annahme durch das Volk in der Gesetzessammlung zu publizieren.
 2
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. Er kann das Gesetz
 zeitlich gestaffelt in Kraft setzen.
-1
 
 Aarau, 24. Mai 2011
 
@@ -494,45 +491,75 @@ RRB vom 16. November 2011
 Beschluss
 05.06.2012
 05.06.2012
+13.09.2017
+13.09.2017
+13.09.2017
 
 10
 
 Inkrafttreten
 01.08.2013
 01.08.2013
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 § 18 Abs. 1
 § 24 Abs. 1
+§ 16
+§ 17
+§ 18
 
 Änderung
 geändert
 geändert
+Titel geändert
+Titel geändert
+Titel geändert
 
 AGS Fundstelle
 AGS 2013/1-9
 AGS 2013/1-9
+AGS 2017/9-13
+AGS 2017/9-13
+AGS 2017/9-13
 
 740.100
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 16
+§ 17
+§ 18
 § 18 Abs. 1
 § 24 Abs. 1
 
 Beschluss
+13.09.2017
+13.09.2017
+13.09.2017
 05.06.2012
 05.06.2012
 
 Inkrafttreten
+01.01.2018
+01.01.2018
+01.01.2018
 01.08.2013
 01.08.2013
 
 Änderung
+Titel geändert
+Titel geändert
+Titel geändert
 geändert
 geändert
 
 AGS Fundstelle
+AGS 2017/9-13
+AGS 2017/9-13
+AGS 2017/9-13
 AGS 2013/1-9
 AGS 2013/1-9
 
