@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.411.3"
 title: "Règlement sur l'épuration systématique des servitudes au registre foncier"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/57797/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/225910/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10938"
 format: "pdf"
 ---
@@ -15,12 +15,11 @@ juillet
 1959
 
 Règlement
-sur l'épuration systématique des servitudes
-au registre foncier
+sur l'épuration systématique des servitudes au registre
+foncier
 
 Etat au
-er
-1 août 2013
+1er janvier 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 52 du titre final du code civil suisse1);
@@ -38,15 +37,15 @@ présent règlement a pour but d'éliminer du registre foncier les servitudes
 devenues manifestement inutiles et les inscriptions de servitudes ayant perdu
 toute valeur juridique.
 
-Mise en oeuvre
+Mise en œuvre
 
-Art. 2 L'épuration systématique des servitudes est mise en œuvre par district
-ou par commune, sur arrêté spécial du Conseil d'Etat.
+Art. 23) L'épuration systématique des servitudes est mise en œuvre par
+commune, sur arrêté spécial du Conseil d'Etat.
 
 Organes
 d'exécution
 
-Art. 33) 1L'exécution des mesures d'épuration systématique des servitudes est
+Art. 34) 1L'exécution des mesures d'épuration systématique des servitudes est
 confiée à un fonctionnaire ad hoc institué substitut extraordinaire du
 conservateur du registre foncier (art. 7, al. 3, du règlement sur le registre
 foncier, du 25 septembre 1911) et assisté du personnel nécessaire.
@@ -59,35 +58,30 @@ conférées au conservateur du registre foncier par les articles 743, 744, 969 e
 situation des immeubles.
 Surveillance
 
-Art. 44) Le Département du développement territorial et de l'environnement
+Art. 45) Le Département du développement territorial et de l'environnement
 (ci-après: le département) exerce par le service de la géomatique et du registre
 foncier une surveillance générale sur les fonctionnaires chargés de l'épuration
 systématique des servitudes.
 
 RLN II 799
-1)
-RS 210
-2)
-RSN 211.1
-3)
-o
-Teneur selon A du 22 décembre 1993 (FO 1993 N 101)
-4)
-Teneur selon A du 5 mars 2008 (FO 2008 N° 16). La désignation du département a été
+1) RS 210
+2) RSN 211.1
+3) Teneur selon L du 21 février 2047 (FO 2017 N° 16) avec effet au 1 er janvier 2018
+4) Teneur selon A du 22 décembre 1993 (FO 1993 N o 101)
+5) Teneur selon A du 5 mars 2008 (FO 2008 N° 16). La désignation du département a été
 adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
 départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
-er
-1 août 2013.
+1er août 2013.
 
 1
 
 215.411.3
 Recours
 
-Art. 55) 1Les actes du substitut extraordinaire du conservateur du registre
+Art. 56) 1Les actes du substitut extraordinaire du conservateur du registre
 foncier peuvent faire l'objet d'un recours au département dans les conditions
 prévues aux articles 102 à 104 de l'ordonnance fédérale sur le registre foncier,
-du 22 février 19106).
+du 22 février 19107).
 2
 
 La compétence que la loi attribue au juge civil est réservée.
@@ -138,7 +132,7 @@ Recherche du
 consentement de
 l'ayant droit
 
-Art. 107) Lorsque le substitut extraordinaire constate qu'une servitude est
+Art. 108) Lorsque le substitut extraordinaire constate qu'une servitude est
 manifestement inutile (art. 736, 743, 744 du code civil), il se met en rapport,
 verbalement ou par écrit, avec le bénéficiaire de la servitude et s'emploie à
 obtenir son consentement à la radiation de l'inscription. Il soumet à la signature
@@ -150,18 +144,15 @@ Art. 11 Lorsque l'ayant droit a donné son consentement écrit, le substitut
 extraordinaire fait radier l'inscription, par le conservateur compétent, au fonds
 dominant, et au fonds servant, et il informe de la radiation le propriétaire grevé.
 
-5)
 6)
 7)
+8)
 
 2
 
-o
-
-Teneur selon A du 22 décembre 1993 (FO 1993 N 101)
+Teneur selon A du 22 décembre 1993 (FO 1993 No 101)
 RS 211.452.1
-o
-Teneur selon A du 22 décembre 1993 (FO 1993 N 101)
+Teneur selon A du 22 décembre 1993 (FO 1993 No 101)
 
 215.411.3
 Mesures en
@@ -169,7 +160,7 @@ l'absence du
 consentement de
 l'ayant droit
 
-Art. 128) Si l'ayant droit refuse de consentir à la radiation, ou s'il ne peut pas
+Art. 129) Si l'ayant droit refuse de consentir à la radiation, ou s'il ne peut pas
 être atteint, le substitut extraordinaire se met en relation avec le propriétaire du
 fonds servant et lui expose le cas en l'invitant:
 a) à signer une requête tendant à la radiation de la servitude, s'il s'agit d'un
@@ -221,7 +212,7 @@ Radiation à la
 requête du
 propriétaire
 
-Art. 179) Lorsqu'une servitude a perdu toute valeur juridique, le propriétaire
+Art. 1710) Lorsqu'une servitude a perdu toute valeur juridique, le propriétaire
 grevé peut en requérir la radiation. Le substitut sollicite alors l'accord du
 bénéficiaire. Si celui-ci le refuse et que le substitut a la certitude que la
 servitude a perdu toute valeur juridique, il requiert le conservateur de procéder
@@ -229,7 +220,7 @@ servitude a perdu toute valeur juridique, il requiert le conservateur de procéd
 
 Radiation d'office
 
-Art. 1810) 1Le conservateur peut aussi procéder d'office à la radiation d'une
+Art. 1811) 1Le conservateur peut aussi procéder d'office à la radiation d'une
 servitude s'il a la conviction qu'elle a perdu toute valeur juridique. Il entend
 également les intéressés au préalable.
 2
@@ -237,17 +228,12 @@ servitude s'il a la conviction qu'elle a perdu toute valeur juridique. Il entend
 Si une inscription est échue quant à sa durée le conservateur est dispensé
 d'entendre les intéressés.
 
-8)
-
-o
-
-Teneur selon A du 22 décembre 1993 (FO 1993 N 101)
-o
-Teneur selon A du 22 décembre 1993 (FO 1993 N 101)
-10)
-o
-Teneur selon A du 22 décembre 1993 (FO 1993 N 101)
 9)
+
+Teneur selon A du 22 décembre 1993 (FO 1993 No 101)
+Teneur selon A du 22 décembre 1993 (FO 1993 No 101)
+11) Teneur selon A du 22 décembre 1993 (FO 1993 N o 101)
+10)
 
 3
 
@@ -260,12 +246,12 @@ du code civil.
 Compétence du
 juge
 
-Art. 1911) L'article 134a du règlement sur le registre foncier est applicable.
-Art. 2012)
+Art. 1912) L'article 134a du règlement sur le registre foncier est applicable.
+Art. 2013)
 
 CHAPITRE 5
 Procédure d'office suivant l'article 976, alinéa 3, CCS
-Art. 21 et 2213)
+Art. 21 et 2214)
 
 CHAPITRE 6
 Procédure judiciaire suivant l'article 736 CCS
@@ -291,7 +277,7 @@ systématique des servitudes.
 Commission
 d'arbitrage
 
-Art. 2514) 1La commission d'arbitrage en matière d'épuration systématique
+Art. 2515) 1La commission d'arbitrage en matière d'épuration systématique
 des servitudes se compose de trois membres et de trois suppléants, nommés
 par le Conseil d'Etat et désignés dans l'arrêté spécial prévu à l'article 2.
 2
@@ -305,46 +291,23 @@ La commission se constitue librement.
 
 Renvoi au CPC
 
-Art. 2615) Les dispositions du code de procédure civile (CPC), du 19
+Art. 2616) Les dispositions du code de procédure civile (CPC), du 19
 décembre 2008, relatives à l'arbitrage sont applicables.
-Art. 27 à 2916)
-
-11)
-
-o
-
-Teneur selon A du 22 décembre 1993 (FO 1993 N 101)
-o
-Abrogés par A du 22 décembre 1993 (FO 1993 N 101)
-13)
-o
-Abrogé par A du 22 décembre 1993 (FO 1993 N 101)
-14)
-Teneur selon A du 5 décembre 1969 et A du 22 décembre 2010 (FO 2010 N° 51) avec effet
-er
-au 1 janvier 2011
-15)
-er
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-16)
-er
-Abrogés par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+Art. 27 à 2917)
 12)
+
+Teneur selon A du 22 décembre 1993 (FO 1993 No 101)
+Abrogé par A du 22 décembre 1993 (FO 1993 No 101)
+14) Abrogés par A du 22 décembre 1993 (FO 1993 No 101)
+15) Teneur selon A du 5 décembre 1969 et A du 22 décembre 2010 (FO 2010 N° 51) avec effet
+au 1er janvier 2011
+16) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+17) Abrogés par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+13)
 
 4
 
 215.411.3
-Art. 28 1Le jugement de la commission d'arbitrage est rendu, déposé et
-notifié conformément aux articles 485 à 487 du code de procédure civile 17). Le
-greffe compétent est celui du district dans lequel est situé le fonds servant.
-2
-
-Le substitut extraordinaire est avisé du dépôt du jugement et peut demander
-qu'une copie de la décision lui soit remise.
-Art. 29 Sauf clause contraire du compromis d'arbitrage, la commission statue
-en instance unique, sous la seule réserve du pourvoi en cassation et de la
-demande en révision dans les limites des articles 488 et 489 du code de
-procédure civile18).
 Radiation ensuite
 d'arbitrage
 
@@ -387,12 +350,6 @@ Art. 33 Le présent règlement entrera en vigueur après avoir obtenu la
 sanction du Conseil fédéral. Il sera inséré au Recueil de la législation
 neuchâteloise.
 Règlement approuvé par le Conseil fédéral le 17 août 1959.
-
-17)
-18)
-
-RSN 251.1; actuellement L du 30 septembre 1991 et L du 5 octobre 1970 (RSN 252.1)
-RSN 251.1; actuellement L du 30 septembre 1991 et L du 5 octobre 1970 (RSN 252.1)
 
 5
 
