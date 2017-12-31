@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.11"
 title: "Gesetz über die Verantwortlichkeit der Gemeinwesen, Behördemitglieder und Beamten"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.11/versions/762/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.11/versions/1714/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20790"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Verantwortlichkeit der Gemeinwesen, Behördemitglieder und B
 
 (Verantwortlichkeitsgesetz)
 
-Vom 1. Februar 1979 (Stand 1. Januar 2011)
+Vom 1. Februar 1979 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -131,11 +131,11 @@ beschliesst:
 
 ###### § 18 \* Zuständigkeit
 
-<sup>1</sup> Kantonsgericht und Obergericht entscheiden unter Vorbehalt von Abs. 2 über Ansprüche Geschädigter gegen den Staat sowie über Ansprüche des Staates im Sinne der §§ 12 und 13 gegen Beamte und Richter des Verwaltungsgerichts.
+<sup>1</sup> Kantonsgericht und Obergericht entscheiden unter Vorbehalt von Abs. 2 über Ansprüche Geschädigter gegen den Staat sowie über Ansprüche des Staates im Sinne der §§ 12 und 13 gegen Beamte und Richter des Verwaltungsgerichts.[^2] \*
 
-<sup>2</sup> Das Verwaltungsgericht entscheidet über Ansprüche Geschädigter gegen den Staat, die aus Amtshandlungen der Staatsanwaltschaft, des Strafgerichts, des Kantons- oder des Obergerichts abgeleitet werden. Es beurteilt unter Vorbehalt von Abs. 1 auch die Ansprüche des Staates gegen Beamte im Sinne der §§ 12 und 13 sowie Rückgriffsansprüche im Sinne von § 10.
+<sup>2</sup> Das Verwaltungsgericht entscheidet über Ansprüche Geschädigter gegen den Staat, die aus Amtshandlungen der Staatsanwaltschaft, des Strafgerichts, des Kantons- oder des Obergerichts abgeleitet werden. Es beurteilt unter Vorbehalt von Abs. 1 auch die Ansprüche des Staates gegen Beamte im Sinne der §§ 12 und 13 sowie Rückgriffsansprüche im Sinne von § 10.[^3] \*
 
-<sup>3</sup> Das Verfahren richtet sich nach der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008[^2]. \*
+<sup>3</sup> Das Verfahren richtet sich nach der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008[^4]. \*
 
 ###### § 19 Verfahren: Grundsatz
 
@@ -156,7 +156,7 @@ beschliesst:
 
 ###### § 21 \* Klage
 
-<sup>1</sup> Die Klage kann ohne vorgängiges Schlichtungsverfahren beim Kantonsgericht erhoben werden, wenn der zuständige Gemeinderat oder die Sicherheitsdirektion zum Anspruch innert sechs Monaten seit seiner schriftlichen Geltendmachung nicht oder ablehnend Stellung genommen hat.
+<sup>1</sup> Die Klage kann ohne vorgängiges Schlichtungsverfahren beim Kantonsgericht erhoben werden, wenn der zuständige Gemeinderat oder die Sicherheitsdirektion zum Anspruch innert sechs Monaten seit seiner schriftlichen Geltendmachung nicht oder ablehnend Stellung genommen hat.[^5] \*
 
 ###### § 22 Fristenstillstand
 
@@ -166,13 +166,13 @@ beschliesst:
 
 ###### § 23 Obligationenrecht
 
-<sup>1</sup> Soweit dieser Titel keine eigene Regelung trifft, sind die Bestimmungen des Schweizerischen Obligationenrechts[^3] ergänzend anzuwenden.
+<sup>1</sup> Soweit dieser Titel keine eigene Regelung trifft, sind die Bestimmungen des Schweizerischen Obligationenrechts[^6] ergänzend anzuwenden.
 
 # 4. Die strafrechtliche Verantwortlichkeit
 
 ###### § 24 Anwendbares Recht
 
-<sup>1</sup> Für die Strafverfolgung von Beamten sind die Vorschriften des Straf- und Strafprozessrechts[^4] massgebend.
+<sup>1</sup> Für die Strafverfolgung von Beamten sind die Vorschriften des Straf- und Strafprozessrechts[^7] massgebend.
 
 # 5. Die disziplinarische Verantwortlichkeit \*
 
@@ -180,11 +180,11 @@ beschliesst:
 
 ###### § 32 Änderung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz über die Verantwortlichkeit der öffentlichen Behörden und Beamten und deren Abberufung vom 29. Dezember 1931[^5] und alle diesem Gesetz widersprechenden Vorschriften, insbesondere die §§ 87 bis 91 des Dienstreglementes für das Polizeikorps des Kantons Zug vom 3. März 1943[^6], aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz über die Verantwortlichkeit der öffentlichen Behörden und Beamten und deren Abberufung vom 29. Dezember 1931[^8] und alle diesem Gesetz widersprechenden Vorschriften, insbesondere die §§ 87 bis 91 des Dienstreglementes für das Polizeikorps des Kantons Zug vom 3. März 1943[^9], aufgehoben.
 
 ###### § 33 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt nach Genehmigung von § 18 Abs. 3 durch die Bundesversammlung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft.[^7]
+<sup>1</sup> Dieses Gesetz tritt nach Genehmigung von § 18 Abs. 3 durch die Bundesversammlung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft.[^10]
 
 ###### § 34 Keine Rückwirkung
 
@@ -192,7 +192,7 @@ beschliesst:
 
 ###### § 35 Volksabstimmung
 
-<sup>1</sup> Dieses Gesetz unterliegt dem fakultativen Referendum gemäss § 34 der Kantonsverfassung[^8].
+<sup>1</sup> Dieses Gesetz unterliegt dem fakultativen Referendum gemäss § 34 der Kantonsverfassung[^11].
 
 GS 21, 451
 
@@ -209,6 +209,9 @@ GS 21, 451
 | 28.08.2008 | 01.01.2009 | § 18 | totalrevidiert | GS 29, 933 |
 | 26.08.2010 | 01.01.2011 | § 18 Abs. 3 | geändert | GS 30, 619 |
 | 26.08.2010 | 01.01.2011 | § 21 | totalrevidiert | GS 30, 619 |
+| 28.11.2017 | 01.01.2018 | § 18 Abs. 1 | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 18 Abs. 2 | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 21 Abs. 1 | geändert | GS 2017/075 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -219,16 +222,22 @@ GS 21, 451
 | § 5 Abs. 4 | 25.03.1999 | 30.10.1999 | aufgehoben | GS 26, 467 |
 | § 16 | 28.08.2008 | 01.01.2009 | totalrevidiert | GS 29, 933 |
 | § 18 | 28.08.2008 | 01.01.2009 | totalrevidiert | GS 29, 933 |
+| § 18 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
+| § 18 Abs. 2 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 18 Abs. 3 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 619 |
 | § 20 Abs. 2, b) | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 21 | 26.08.2010 | 01.01.2011 | totalrevidiert | GS 30, 619 |
+| § 21 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | Titel 5. | 01.09.1994 | 01.01.1995 | aufgehoben | GS 24, 535 |
 
 [^1]: BGS 111.1
-[^2]: SR 272
-[^3]: SR 220
-[^4]: SR 311.0 und SR 312.0
-[^5]: GS 13, 3
-[^6]: BGS 512.3
-[^7]: In Kraft seit 1. Jan. 1981 (RRB betr. Inkraftsetzung der neuen Verantwortlichkeitsgesetzgebung vom 12. Dez. 1980 – GS 21, 563).
-[^8]: BGS 111.1
+[^2]: Delegation an die Sicherheitsdirektion für die Vertretung des Kantons Zug in Zivilverfahren (§ 8 Abs. 1 Ziff. 2 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^3]: Delegation an die Sicherheitsdirektion für die Vertretung des Kantons Zug in Zivilverfahren (§ 8 Abs. 1 Ziff. 2 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^4]: SR 272
+[^5]: Delegation an die Sicherheitsdirektion für die Vertretung des Kantons Zug in Zivilverfahren (§ 8 Abs. 1 Ziff. 2 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^6]: SR 220
+[^7]: SR 311.0 und SR 312.0
+[^8]: GS 13, 3
+[^9]: BGS 512.3
+[^10]: In Kraft seit 1. Jan. 1981 (RRB betr. Inkraftsetzung der neuen Verantwortlichkeitsgesetzgebung vom 12. Dez. 1980 – GS 21, 563).
+[^11]: BGS 111.1
