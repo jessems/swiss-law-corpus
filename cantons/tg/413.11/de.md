@@ -3,19 +3,19 @@ jurisdiction: "TG"
 number: "413.11"
 title: "Gesetz über die Berufsbildung und die Mittelschulen (Sekundarstufe II)"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/413.11/versions/989/show_as_json"
+version: "2018-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/413.11/versions/2642/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18250"
 format: "lexwork"
 ---
 
 413.11
 
-Gesetz über die Berufsbildung und die Mittelschulen
+Gesetz über die Berufsbildung und die Mittelschulen (Sekundarstufe II)
 
-(Sekundarstufe II)
+(GBM)
 
-vom 29.08.2007 (Stand 01.01.2009)
+vom 29.08.2007 (Stand 01.01.2018)
 
 # 1. Allgemeine Bestimmungen
 
@@ -34,6 +34,8 @@ vom 29.08.2007 (Stand 01.01.2009)
 ###### § 3 Personen mit besonderen Bedürfnissen
 
 <sup>1</sup> Der Kanton fördert die Ausbildung Jugendlicher mit besonderen Bedürfnissen, insbesondere bei Behinderungen oder besonderen Begabungen.
+
+<sup>2</sup> Für leistungsschwache Jugendliche mit Wohnsitz im Kanton Thurgau kann der Kanton ein niederschwelliges Ausbildungsangebot im ersten Arbeitsmarkt vorsehen. Der Regierungsrat regelt die Einzelheiten. \*
 
 ###### § 4 Weiter- und Nachholbildung
 
@@ -127,17 +129,21 @@ vom 29.08.2007 (Stand 01.01.2009)
 
 <sup>1</sup> Der Rektor oder die Rektorin leitet die Schule und zieht hierfür die übrigen Mitglieder der Schulleitung bei.
 
-<sup>2</sup> Die Lehrpersonen einer Schule bilden den Konvent. Dieser hat das Recht, sich zu Erlassen und Anordnungen, von denen die eigene Schule besonders betroffen ist, vernehmen zu lassen und hierzu Anträge zu stellen.
+<sup>2</sup> Die Lehrpersonen und die Schulleitung einer Schule bilden den Konvent. Dieser hat das Recht, sich zu Erlassen und Anordnungen, von denen die eigene Schule besonders betroffen ist, vernehmen zu lassen und hierzu Anträge zu stellen. \*
 
 <sup>3</sup> Die Schülerschaft kann eine Schülerorganisation bilden. Diese ist berechtigt, an der Gestaltung des Schullebens mitzuwirken und in Angelegenheiten der Schülerschaft Stellung zu beziehen. Ihre Satzungen sind von der Schulleitung zu genehmigen.
 
-###### § 18 Berufsschulkommissionen
+###### § 18 Berufsfachschulkommissionen \*
 
-<sup>1</sup> Der Regierungsrat setzt Berufsschulkommissionen ein.
+<sup>1</sup> Der Regierungsrat setzt Berufsfachschulkommissionen ein. \*
 
-<sup>2</sup> Die Berufsschulkommissionen setzen sich in der Regel aus den von den Berufsorganisationen vorgeschlagenen Arbeitgeber- und Arbeitnehmervertretern sowie Vertretern des zuständigen Amtes zusammen.
+<sup>2</sup> Sie setzen sich in der Regel aus den von den Organisationen der Arbeitswelt vorgeschlagenen Arbeitgeber- und Arbeitnehmervertretern sowie Vertretern des Amtes zusammen. \*
 
-<sup>3</sup> Die Berufsschulkommissionen betreuen und beaufsichtigen die einzelnen Berufsfachschulen. Sie geben sich eine Geschäftsordnung und erlassen Reglemente über den Schulbetrieb und die Benützung der Schulhäuser. Die Geschäftsordnung und die Reglemente sind vom Regierungsrat zu genehmigen.
+<sup>3</sup> Sie beraten und unterstützen die einzelnen Berufsfachschulen. Sie fördern den Informationsfluss zwischen der Arbeitswelt und den jeweiligen Berufsfachschulen und stellen den Bezug zur Wirtschaft sicher. \*
+
+<sup>4</sup> Sie beaufsichtigen die einzelnen Berufsfachschulen, erstatten dem Amt Bericht und haben dabei Antragsrecht. Die Aufsicht umfasst insbesondere die Überprüfung der Umsetzung der Rechtsvorgaben, der Umsetzung und Wirkung der Qualitätsentwicklung und -sicherung sowie des Schulklimas. \*
+
+<sup>5</sup> Sie geben sich eine Geschäftsordnung, die insbesondere auch die Aufsichtstätigkeit regelt. Die Geschäftsordnung ist vom Regierungsrat zu genehmigen. \*
 
 ## 2.3. Prüfungen und Zusammenarbeit
 
@@ -157,7 +163,7 @@ vom 29.08.2007 (Stand 01.01.2009)
 
 ###### § 21 Berufsbildungskommission
 
-<sup>1</sup> Der Regierungsrat setzt zur Beratung des Departementes eine Berufsbildungskommission ein.
+<sup>1</sup> Der Regierungsrat setzt zur Beratung des Departementes eine Berufsbildungskommission ein und bestimmt das Präsidium. \*
 
 # 3. Mittelschulen
 
@@ -261,7 +267,7 @@ vom 29.08.2007 (Stand 01.01.2009)
 
 <sup>2</sup> Nach erfolgloser letzter Warnung (Ultimatum) kann die endgültige Wegweisung angeordnet werden, bei Lehrverhältnissen jedoch erst nach Auflösung des Vertrages oder nach erfolgtem Widerruf der Genehmigung.
 
-<sup>3</sup> Es können Bussen von bis zu 200 Franken erhoben werden. Bussen und andere Massnahmen können verbunden werden.
+<sup>3</sup> Es können Bussen von bis zu Fr. 200 erhoben werden. Bussen und andere Massnahmen können verbunden werden.
 
 <sup>4</sup> Der Regierungsrat regelt das Verfahren und die Bussenerhebung.
 
@@ -297,12 +303,12 @@ vom 29.08.2007 (Stand 01.01.2009)
 
 <sup>2</sup> Er zahlt die Kosten für Kurse, Schulen oder Angebote gemäss den eingegangenen Vereinbarungen.
 
-<sup>3</sup> Er leistet Beiträge an
+<sup>3</sup> Er leistet Beiträge an:
 
-- 1. überbetriebliche Kurse;
-- 2. Kurse für Berufsbildner und -bildnerinnen;
-- 3. Weiter- und Nachholbildung;
-- 4. das Schulgeld für die berufliche Grundbildung in Lehrwerkstätten.
+- 1. überbetriebliche Kurse
+- 2. Kurse für Berufsbildner und -bildnerinnen
+- 3. Weiter- und Nachholbildung
+- 4. das Schulgeld für die berufliche Grundbildung in Lehrwerkstätten
 
 <sup>4</sup> An weitere Bildungsangebote, die der Kanton nicht selber anbietet und deren Besuch für Thurgauer Interessenten und Interessentinnen unentbehrlich ist, kann er Beiträge leisten.
 
@@ -318,7 +324,7 @@ vom 29.08.2007 (Stand 01.01.2009)
 
 <sup>3</sup> Entscheide des Departementes über Aufnahme, Beförderung und Noten sind endgültig. \*
 
-<sup>4</sup> Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege[^2].
+<sup>4</sup> Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege (VRG)[^2].
 
 # 5. Schlussbestimmungen
 
@@ -330,13 +336,11 @@ vom 29.08.2007 (Stand 01.01.2009)
 
 <sup>1</sup> Der Regierungsrat regelt den Übergang vom bisherigen zum neuen Recht.
 
-###### § 47 ...[^3]
-
-###### § 48 ...[^4]
+###### § 47–48 …
 
 ###### § 49 Inkraftsetzung
 
-<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat festzusetzenden Zeitpunkt in Kraft[^5].
+<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat festzusetzenden Zeitpunkt in Kraft[^3].
 
 36/2007
 
@@ -345,10 +349,17 @@ vom 29.08.2007 (Stand 01.01.2009)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 29.08.2007 | 01.01.2008 | Erstfassung | 36/2007 |
+| § 3 Abs. 2 | 01.03.2017 | 01.01.2018 | eingefügt | 10/2017 |
+| § 17 Abs. 2 | 01.03.2017 | 01.01.2018 | geändert | 10/2017 |
+| § 18 | 01.03.2017 | 01.01.2018 | Titel geändert | 10/2017 |
+| § 18 Abs. 1 | 01.03.2017 | 01.01.2018 | geändert | 10/2017 |
+| § 18 Abs. 2 | 01.03.2017 | 01.01.2018 | geändert | 10/2017 |
+| § 18 Abs. 3 | 01.03.2017 | 01.01.2018 | geändert | 10/2017 |
+| § 18 Abs. 4 | 01.03.2017 | 01.01.2018 | eingefügt | 10/2017 |
+| § 18 Abs. 5 | 01.03.2017 | 01.01.2018 | eingefügt | 10/2017 |
+| § 21 Abs. 1 | 01.03.2017 | 01.01.2018 | geändert | 10/2017 |
 | § 44 Abs. 3 | 10.09.2008 | 01.01.2009 | geändert | 38/2008 |
 
 [^1]: SR 412.10
-[^2]: 170.1
-[^3]: Änderung bisherigen Rechtes, ABl. 2007, Seite 1890.
-[^4]: Aufhebung bisherigen Rechtes, ABl. 2007, Seite 1890.
-[^5]: In Kraft gesetzt auf den 1. Januar 2008.
+[^2]: RB 170.1
+[^3]: In Kraft gesetzt auf den 1. Januar 2008.
