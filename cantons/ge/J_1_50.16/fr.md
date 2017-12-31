@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.16"
 title: "Contrat-type de travail avec salaires minimaux impératifs des esthéticiennes"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/179110/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/190596/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31767"
 format: "pdf"
 ---
@@ -16,25 +16,19 @@ impératifs des esthéticiennes(1)
 J 1 50.16
 
 Tableau historique
-du 18 décembre 2012 (a)
-(Entrée en vigueur : 1 er janvier 2013)
-
-Etat au 1 er janvier 2017
+du 18 décembre 2012(a)
+(Entrée en vigueur : 1er janvier 2013)
 
 LA CHAMBRE DES RELATIONS COLLECTIVES DE TRAVAIL,
-vu les articles 359 à 360f du code des obligations (CO), 1, alinéa 1, lettre c, de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999;
-vu les observations écrites des partenaires sociaux;
-vu le souci de la Chambre des relations collectives de travail de conférer au contrat-type de travail des esthéticiennes une plus grande utilité;
-attendu que l’indice des prix à la consommation, en moyenne annuelle 2012, est de -0,5%,
-édicte le présent contrat-type de travail :
+vu les articles 359 à 360f du code des obligations (CO), 1, alinéa 1, lettre c, de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999,
+édicte le présent contrat-type : (2)
 
 Chapitre I Dispositions générales
 Art. 1 Champ d'application
 1 Sont considérés comme travailleuses et travailleurs du secteur de l'esthétique, au sens du présent contrat-type, les esthéticiennes et/ou les prothésistes ongulaires exerçant dans
 des instituts de beauté,des salons de coiffure ou toute autre entreprise.(1)
 2 Le mot « esthéticiennes » s’applique aux travailleurs des deux sexes.
-3 Le présent contrat-type ne s’applique pas aux travailleurs du secteur de l’esthétique soumis à une convention collective de travail étendue au secteur d’activité, si elle s’avère plus
-favorable.(1)
+3 Le présent contrat-type ne s'applique pas aux travailleurs du secteur de l'esthétique soumis à une convention collective de travail étendue. (2)
 Art. 2 Dérogations
 1 Les dispositions auxquelles il ne peut être dérogé que par écrit en défaveur du travailleur sont imprimées en italiques.
 2 Sont réservées les dispositions impératives du droit fédéral et cantonal.
@@ -56,20 +50,37 @@ renoncé à toute prétention.
 
 Chapitre III Obligations de l’employeur
 Art. 6 Salaires (art. 322 et 360a CO)
-1 Le salaire minimum est de 3 518 F par mois, même si le travailleur n’est ni au bénéfice d’une formation professionnelle ni d'une expérience utile au poste. (1)
+1 Les salaires minimaux sont les suivants :
+fr./mois
+a) Employée qualifiée avec CFC ou titre équivalent
+
+4 094 fr.
+
+b) Employée au bénéfice de 4 ans d'expérience professionnelle dans la branche
+
+3 827 fr.
+
+c) Employée qui n'est ni au bénéfice d'une formation professionnelle, ni d'une expérience utile au poste
+
+3 560 fr. (2)
+
 2 Le salaire minimum prévu à l'alinéa 1 a un caractère impératif au sens de l'article 360a CO pour une durée de travail hebdomadaire de 40 heures.
 3 En cas de travail à temps partiel, le salaire minimum est calculé prorata temporis.
-4 Le caractère impératif du salaire minimum est prorogé jusqu’au 31 décembre 2017. (1)
+4 Le caractère impératif des salaires minimaux est valable pour une durée de 3 ans, soit jusqu’au 31 décembre 2020. (2)
+Art. 6bis(2) Registre des heures
+1 L’employeur tient un registre des heures de travail et des jours de repos effectifs. Le travailleur peut s’informer en tout temps sur ses heures de travail, jours de repos, jours fériés et
+vacances qui lui restent à prendre.
+2 Si l'employeur faillit à son obligation de tenir un registre, l'enregistrement de la durée du travail faite par le collaborateur vaut moyen de preuve en cas de litige.
 Art. 7 Maladie (art. 324a CO)
 1 Le travailleur est assuré pour la perte de gain en cas de maladie. La couverture est de 80% du salaire pendant 720 jours dans une période de 900 jours. Les primes sont payées
 paritairement chaque mois, sauf accord écrit mettant la totalité des primes à la charge de l’employeur.
 2 En l’absence d’assurance, lorsque les rapports de travail ont duré plus de 3 mois ou ont été conclus pour plus de 3 mois, l’employeur verse au travailleur le salaire pour un temps
 limité s’il est empêché de travailler pour un motif visé à l’article 324a, alinéas 1 et 3, CO, selon le barème ci-après :
 a) 3 semaines au cours de la première année de service chez le même employeur;
-b) 1 mois, après 1 an de service chez le même employeur;
-c) 2 mois, après 2 ans de service chez le même employeur;
-d) 3 mois, après 5 ans de service chez le même employeur;
-e) 4 mois, après 10 ans de service chez le même employeur.
+b) 1 mois, dès 1 an de service chez le même employeur; (2)
+c) 2 mois, dès 2 ans de service chez le même employeur; (2)
+d) 3 mois, dès 5 ans de service chez le même employeur; (2)
+e) 4 mois, dès 10 ans de service chez le même employeur. (2)
 3 L’employeur veille à ce que son personnel soit assuré pour les frais médicaux et pharmaceutiques; il n’est pas responsable du défaut d’assurance.
 Art. 8 Accidents (art. 324b CO)
 1 L’employeur assure son personnel contre les accidents professionnels et, si le travailleur est occupé au moins 8 heures par semaine, contre les accidents non professionnels; la
@@ -79,6 +90,7 @@ Art. 9 Protection de la personnalité (art. 328 CO)
 1 L’employeur doit occuper le travailleur conformément à sa formation et à ses aptitudes.
 2 Il s’interdit tout acte de discrimination.
 Art. 10 Jours fériés
+
 1 Les travailleurs ont droit aux jours fériés suivants :
 a) 1er Janvier;
 b) Vendredi-Saint;
@@ -92,7 +104,6 @@ i) 31 Décembre.
 2 Les jours fériés n’entraînent aucune réduction du salaire des travailleurs payés au mois.
 3 Le 1 er Août n’entraîne aucune réduction de salaire pour les travailleurs payés à l’heure.
 Art. 11 Absences justifiées (art. 329, al. 3, CO)
-
 1 En plus des jours fériés, l’employeur accorde au travailleur, sans réduction du salaire :
 a) 3 jours de congé en cas de mariage du travailleur ou d’enregistrement de partenariat;
 b) 3 jours de congé lors de la naissance d’un enfant;
@@ -136,11 +147,10 @@ Certifié conforme
 Le président de la Chambre :
 Laurent MOUTINOT
 Annexe(1)
-Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à l'adresse suivante :http://www.ge.ch/legislation
+Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à l'adresse suivante :
+http://www.ge.ch/legislation/rsg/f/rsg_j1_50p16.html
 Le salaire horaire minimum brut, sans les suppléments pour vacances et jours fériés payés, s’obtient en divisant le salaire mensuel minimum brut par les 173,33 heures travaillées par
-mois correspondant à un horaire hebdomadaire de 40 heures (3 518 F/mois : 173,33 heures = 20,30 F/heure).
-Des informations complémentaires sont disponibles sur le site Internet de l'office cantonal de l'inspection et des relations du travail (OCIRT) à l'adresse suivante : http://www.ge.ch/ocirt/
-(suivre le lien « Contrats-types de travail »).
+mois correspondant à un horaire hebdomadaire de 40 heures (ex. employé non qualifié : 3 560 francs/mois : 173,33 heures = 20,55 francs/heure). (2)
 
 RSG
 
@@ -161,11 +171,16 @@ CTT avec salaires minimaux impératifs des esthéticiennes
 01.01.2013
 
 03.12.2015
+19.01.2018
 
 01.01.2016
+01.01.2018
 
 a. contrat-type édicté par la Chambre des relations collectives de travail a.
 b. ad 10/1g : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
 Modifications :
 1. n.t. : intitulé du CTT, 1/1, 1/3, 6/1, 6/4, annexe
+2. n. : 6bis;
+n.t. : préambule, 1/3, 6/1, 6/4, 7/2b, 7/2c, 7/2d, 7/2e, annexe (paragraphe 2);
+a. : annexe (paragraphe 3)
