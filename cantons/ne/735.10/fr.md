@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "735.10"
 title: "Loi sur les routes et voies publiques"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/53576/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/53578/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10082"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les routes et voies publiques (LRVP)
 
 Etat au
 er
-1 janvier 2017
+1 janvier 2018
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 décrète:
@@ -373,8 +373,8 @@ pas bénéficier de subventions.
 La valeur des terrains nécessaires aux ouvrages n'est pas prise en
 considération.
 Art. 3624) Les communes et les intéressés sont tenus d'entretenir en bon état
-les sentiers d'un intérêt général qui traversent leur district. En cas de
-négligence de leur part, le département y pourvoira à leurs frais.
+les sentiers d'un intérêt général qui traversent leur territoire ou leur bien-fonds.
+En cas de négligence de leur part, le département y pourvoira à leurs frais.
 Art. 37 Lorsque la direction d'une route cantonale est changée par suite de
 construction nouvelle, et que la route abandonnée est également en tout ou en
 partie indispensable aux besoins de la contrée, elle ne peut être cancellée et
@@ -408,7 +408,8 @@ s'il a lieu.
 
 Teneur selon L du 5 octobre 1988 (RLN XIV 20)
 Teneur selon L du 20 mars 1972 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
-mai 2005
+er
+mai 2005 et modifié par L du 21 février 2017 (FO 2017 N° 16) avec effet au 1 janvier 2018
 25)
 Teneur selon L du 9 mars 1954
 26)
