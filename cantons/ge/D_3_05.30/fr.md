@@ -1,29 +1,29 @@
 ---
 jurisdiction: "GE"
 number: "D 3 05.30"
-title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l'année 2017 par les communes du canton de Genève à l'exception de la commune de Carouge"
+title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l'année 2018 par les communes du canton de Genève à l'exception de la commune de Carouge"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/171309/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/171311/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31022"
 format: "pdf"
 ---
 
-Arrêté approuvant le nombre de centimes
-additionnels à percevoir pour l’année 2017 par les
+Arrêté approuvant le nombre des centimes
+additionnels à percevoir pour l’année 2018 par les
 communes du canton de Genève
-(ArCA-2017)
+(ArCA-2018)
 
 D 3 05.30
 
 Tableau historique
-du 22 février 2017
-(Entrée en vigueur : 1 er janvier 2017)
+du 21 février 2018
+(Entrée en vigueur : 1 er janvier 2018)
 
 Le CONSEIL D’ÉTAT,
-vu l’article 95 de la loi sur l’administration des communes, du 13 avril 1984,
+vu l’article 113 de la loi sur l’administration des communes, du 13 avril 1984,
 arrête :
-Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant comme suit le taux des centimes additionnels pour l’année 2017, sont
+Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant comme suit le taux des centimes additionnels pour l’année 2018, sont
 approuvées :
 Communes
 
@@ -77,10 +77,7 @@ Chancy
 
 51
 
-Chêne-Bougeries
-
-34
-
+Chêne-Bougeries 34
 Chêne-Bourg
 
 46
@@ -93,13 +90,10 @@ Collex-Bossy
 
 46
 
-Collonge-Bellerive
-
-30
-
+Collonge-Bellerive 29
 Cologny
 
-31
+29
 
 Confignon
 
@@ -161,10 +155,7 @@ Plan-les-Ouates
 
 36
 
-Pregny-Chambésy
-
-32
-
+Pregny-Chambésy 32
 Presinge
 
 41
@@ -217,16 +208,16 @@ Date d'adoption Entrée en vigueur
 
 D 3 05.30
 
-ACE approuvant le nombre de centimes additionnels à percevoir pour l’année 2017 par les communes
-du canton de Genève
+ACE approuvant le nombre des centimes additionnels à percevoir pour l’année 2018 par les
+communes du canton de Genève
 
-22.02.2017
+21.02.2018
 
-01.01.2017
+01.01.2018
 
-26.07.2017
+19.09.2018
 
-01.01.2017
+01.01.2018
 
 Modification et arrêté ultérieur :
 1. Ville de Genève
