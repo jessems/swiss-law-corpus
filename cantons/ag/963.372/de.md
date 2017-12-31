@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "963.372"
 title: "Normalarbeitsvertrag über das Arbeitsverhältnis in der Landwirtschaft"
 lang: "de"
-version: "2007-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/963.372/versions/1402/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/963.372/versions/2540/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/808"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Normalarbeitsvertrag über das Arbeitsverhältnis in der Landwirtschaft
 
-Vom 24.11.2004 (Stand 01.01.2007)
+Vom 24.11.2004 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf Art. 359 des Schweizerischen Obligationenrechts vom 30. März 1911[^1] sowie § 10 Abs. 1 des Einführungsgesetzes zum Schweizerischen Obligationenrecht (EG OR) vom 27. Dezember 1911[^2],
+gestützt auf Art. 359 des Schweizerischen Obligationenrechts vom 30. März 1911[^1] sowie § 94 Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. Juni 2017[^2], \*
 
 erlässt folgenden Normalarbeitsvertrag:
 
@@ -229,17 +229,19 @@ Dr. Grünenfelder
 | 24.11.2004 | 01.01.2005 | Erlass | Erstfassung | 2004 S. 342 |
 | 13.09.2006 | 01.01.2007 | § 8 Abs. 1, lit. a) | geändert | 2006 S. 180 |
 | 13.09.2006 | 01.01.2007 | § 8 Abs. 1, lit. d) | geändert | 2006 S. 180 |
+| 27.09.2017 | 01.01.2018 | Ingress | geändert | 2017/9-15 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.11.2004 | 01.01.2005 | Erstfassung | 2004 S. 342 |
+| Ingress | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
 | § 8 Abs. 1, lit. a) | 13.09.2006 | 01.01.2007 | geändert | 2006 S. 180 |
 | § 8 Abs. 1, lit. d) | 13.09.2006 | 01.01.2007 | geändert | 2006 S. 180 |
 
 [^1]: SR 220
-[^2]: SAR 210.200
+[^2]: SAR 210.300
 [^3]: Art. 11 der Verordnung über die Alters- und Hinterlassenenversicherung (AHVV) vom 31. Oktober 1947 (SR 831.101)
 [^4]: Art. 11 der Verordnung über die Alters- und Hinterlassenenversicherung (AHVV) vom 31. Oktober 1947 (SR 831.101)
 [^5]: Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946 (SR 831.10)
