@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "281"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2012-06-20"
-source: "https://www.lexfind.ch/tolv/123480/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/123482/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22220"
 format: "pdf"
 ---
@@ -39,9 +39,10 @@ Gemeinden
 a. den Sitz und die Bezeichnung des Betreibungsamtes,
 b. wer die Rechte und Pflichten wahrnimmt, die nach Gesetz der
 Gemeinde oder einem Gemeindeorgan zukommen.
-2 Zuständig für den Vertragsabschluss sind die Gemeinderäte. Vorbehalten bleiben § 7 Abs. 2 und 3. Der Vertrag bedarf der Genehmigung des Regierungsrates.
+2 Zuständig für den Vertragsabschluss sind die Gemeindevorstände19.
+Vorbehalten bleiben § 7 Abs. 2 und 3. Der Vertrag bedarf der Genehmigung des Regierungsrates.
 
-1. 1. 16 - 91
+1. 1. 18 - 99
 
 1
 
@@ -68,16 +69,15 @@ Gebühren
 Gemeindekasse.
 
 Aufsicht des
-Gemeinderates
+Gemeindevorstands19
 
-§ 6.14 1 Der Gemeinderat beaufsichtigt das Betreibungsamt in
-organisatorischer und personeller Hinsicht, soweit die Aufsicht nicht
-in die Zuständigkeit der Aufsichtsbehörden nach § 17 fällt.
+§ 6.14 1 Der Gemeindevorstand19 beaufsichtigt das Betreibungsamt in organisatorischer und personeller Hinsicht, soweit die Aufsicht
+nicht in die Zuständigkeit der Aufsichtsbehörden nach § 17 fällt.
 2 Er kann soweit in die Geschäftsführung des Betreibungsamtes
 Einsicht nehmen, als es für die Organisation des Amtes, die Abrechnung der vom Amt erhobenen Gebühren und die Festsetzung der
 Löhne erforderlich ist.
-3 Die Aufsichtsbehörden nach § 17 und der Gemeinderat informieren sich gegenseitig über Wahrnehmungen, die für die Aufsichtstätigkeit der anderen Behörde von Bedeutung sein können, namentlich
-über getroffene Massnahmen.
+3 Die Aufsichtsbehörden nach § 17 und der Gemeindevorstand19
+informieren sich gegenseitig über Wahrnehmungen, die für die Aufsichtstätigkeit der anderen Behörde von Bedeutung sein können, namentlich über getroffene Massnahmen.
 
 C. Betreibungsbeamtinnen und Betreibungsbeamte
 Wahlorgan
@@ -86,18 +86,16 @@ Wahlorgan
 des Betreibungsbeamten richtet sich nach dem Gesetz über die politischen Rechte4.
 2 Umfasst ein Betreibungskreis mehrere Gemeinden, bestimmt sich
 das Wahlorgan wie folgt:
-a. Sehen alle Gemeinden die Wahl oder Ernennung durch den
-Gemeinderat vor, ist der Gemeinderat der Sitzgemeinde Wahlorgan. Der Vertrag regelt, ob die Betreibungsbeamtin oder der
-Betreibungsbeamte gewählt oder ernannt wird.
+a. Sehen alle Gemeinden die Wahl oder Ernennung durch den Gemeindevorstand19 vor, ist der Gemeindevorstand19 der Sitzgemeinde
+Wahlorgan. Der Vertrag regelt, ob die Betreibungsbeamtin oder
+der Betreibungsbeamte gewählt oder ernannt wird.
 b. In den übrigen Fällen erfolgt die Wahl durch die Gesamtheit der
 Stimmberechtigten des Betreibungskreises an der Urne.
 3 Die Bezeichnung eines anderen Wahlorgans bedarf der Zustimmung der Mehrheit der Stimmenden im Betreibungskreis.
 
 Stellvertretung
 
-§ 8.14 Der Gemeinderat ernennt nach vorgängiger Anhörung der
-Betreibungsbeamtin oder des Betreibungsbeamten die ordentliche
-und die ausserordentliche Stellvertretung.
+§ 8.14 Der Gemeindevorstand19 ernennt nach vorgängiger Anhörung der Betreibungsbeamtin oder des Betreibungsbeamten die ordentliche und die ausserordentliche Stellvertretung.
 2
 
 EG SchKG
@@ -107,9 +105,9 @@ EG SchKG
 § 9.13 1 Als Betreibungsbeamtin oder Betreibungsbeamter oder Wählbarkeitsals ordentliche Stellvertretung kann nur gewählt oder ernannt werden, voraussetzung
 wer über einen Wahlfähigkeitsausweis verfügt.
 2 Das Obergericht kann geeigneten Bewerberinnen und Bewerbern im Hinblick auf die Amtsausübung einen befristeten provisorischen Wahlfähigkeitsausweis ausstellen.
-§ 10.14 Der Gemeinderat regelt die Arbeitsverhältnisse der Betrei- Arbeitsbungsbeamtin oder des Betreibungsbeamten und der weiteren Mit- verhältnis
-arbeitenden des Betreibungsamtes. Diese Personen unterstehen dem
-Personalrecht der Gemeinde und werden von ihr entlöhnt.
+§ 10.14 Der Gemeindevorstand19 regelt die Arbeitsverhältnisse der ArbeitsBetreibungsbeamtin oder des Betreibungsbeamten und der weiteren verhältnis
+Mitarbeitenden des Betreibungsamtes. Diese Personen unterstehen
+dem Personalrecht der Gemeinde und werden von ihr entlöhnt.
 
 D. Wahlfähigkeitsausweis und Fähigkeitsprüfung
 § 11.12 1 Das Obergericht erteilt den Wahlfähigkeitsausweis Be- Erteilung
@@ -137,7 +135,7 @@ beamten angemessen vertreten sind.
 2 Die Prüfungskommission entscheidet über die Zulassung zur
 Fähigkeitsprüfung und nimmt die Prüfung ab.
 
-1. 1. 16 - 91
+1. 1. 18 - 99
 
 3
 
@@ -231,7 +229,7 @@ c.14 die Organisation und Geschäftsführung der Betreibungsämter.
 § 25.14 Das Einführungsgesetz zum Bundesgesetz über Schuld- Aufhebung bisherigen Rechts
 betreibung und Konkurs vom 27. Mai 1913 wird aufgehoben.
 
-1. 1. 16 - 91
+1. 1. 18 - 99
 
 5
 
@@ -297,7 +295,11 @@ In Kraft seit 1. Januar 2011.
 17 Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
 18 Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde
 Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
-1. 1. 16 - 91
+19 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
+20 Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
+21 Die Gemeinde Hirzel wurde nach dem Zusammenschluss mit der Gemeinde
+Horgen auf 1. Januar 2018 aus der Liste entfernt.
+1. 1. 18 - 99
 
 7
 
@@ -320,9 +322,9 @@ Bezirk Affoltern
 – Bonstetten, Hedingen, Stallikon, Wettswil a. A.
 – Aeugst a. A., Hausen a. A., Kappel a. A., Knonau, Maschwanden,
 Mettmenstetten und Rifferswil
-Bezirk Horgen
+Bezirk Horgen21
 – Adliswil, Langnau a. A.
-– Hirzel, Horgen, Oberrieden
+– Horgen, Oberrieden
 – Hütten, Richterswil, Schönenberg, Wädenswil
 – Kilchberg, Rüschlikon, Thalwil
 Bezirk Meilen
@@ -350,11 +352,11 @@ Bezirk Pfäffikon17, 18
 – Fehraltorf, Hittnau, Pfäffikon, Russikon, Weisslingen
 – Illnau-Effretikon, Lindau
 – Bauma, Wila, Wildberg
-Bezirk Winterthur16
+Bezirk Winterthur16, 20
 – Dägerlen, Dättlikon, Dinhard, Hettlingen, Neftenbach, Pfungen,
 Seuzach
-– Altikon, Elgg, Ellikon a. d. Th., Elsau, Hagenbuch, Hofstetten,
-Rickenbach, Schlatt, Wiesendangen
+– Altikon, Elgg, Ellikon a. d. Th., Elsau, Hagenbuch, Rickenbach,
+Schlatt, Wiesendangen
 – Stadtkreis Oberwinterthur
 – Stadtkreise Wülflingen und Veltheim
 – Stadtkreise Winterthur-Stadt, Mattenbach, Seen und Töss sowie
@@ -373,7 +375,7 @@ Bezirk Bülach
 – Kloten
 – Opfikon
 
-1. 1. 16 - 91
+1. 1. 18 - 99
 
 9
 
