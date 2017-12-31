@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "700.1"
 title: "Verordnung des Regierungsrates zum Planungs- und Baugesetz und zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe"
 lang: "de"
-version: "2016-11-05"
-source: "https://www.lexfind.ch/tolv/92065/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/92066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18438"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des Regierungsrates zum Planungs- und
 Baugesetz und zur Interkantonalen Vereinbarung über die
 Harmonisierung der Baubegriffe
-vom 18. September 2012 (Stand 5. November 2016)
+vom 18. September 2012 (Stand 1. Januar 2018)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -431,8 +431,8 @@ Gewässerabstand
 2 Der Abstand gegenüber Flüssen, Bächen, Kanälen und Weihern wird ab Oberkante
 der Böschung gemessen beziehungsweise ab Hochwasserlinie, wenn diese über der
 Oberkante der Böschung liegt. Bei Flüssen mit Hinterdämmen wird ab wasserseitiger Oberkante des Hochwasserdammes gemessen.
-3 Als Flüsse im Sinne des Planungs- und Baugesetzes gelten diejenigen gemäss § 2
-des Gesetzes über den Wasserbau3).
+3 Als Flüsse im Sinne des Planungs- und Baugesetzes gelten diejenigen gemäss § 4
+des Gesetzes über den Wasserbau und den Schutz vor gravitativen Naturgefahren 3). *
 4 Bäche im Sinne des Planungs- und Baugesetzes sind ober- oder unterirdische
 Fliessgewässer, die eine mittlere Sohlenbreite oder einen Durchmesser von mindestens 0.50 m aufweisen. Das Departement bezeichnet diese.
 5 Der Abstand gegenüber nicht unter Absatz 4 fallenden ober- oder unterirdischen
@@ -523,8 +523,8 @@ Stundung nicht unterbrochen.
 3 Der Zinsfuss und das Bezugsminimum richten sich sinngemäss nach § 191 des Gesetzes über die Staats- und Gemeindesteuern 1).
 § 50
 Kosten, Zuweisung
-1 Zur Deckung der Kosten für die Veranlagung steht der Steuerverwaltung eine Pauschale von Fr. 700.– pro Fall zu, welche von den vereinnahmten Mehrwertabgaben
-in Abzug gebracht wird.
+1 Zur Deckung der Kosten für die Veranlagung steht der Steuerverwaltung eine
+Pauschale von Fr. 700.– pro Fall zu, welche von den vereinnahmten Mehrwertabga ben in Abzug gebracht wird.
 2 Die Steuerverwaltung veranlasst nach Abzug der Pauschalen gemäss Absatz 1
 durch quartalsweise Abrechnung die Zuweisung der Mehrwertabgaben je hälftig an
 die Spezialfinanzierungskonten von Gemeinde und Kanton.
@@ -724,6 +724,7 @@ Erlass
 § 38 Abs. 1
 § 38 Abs. 2
 § 38 Abs. 3
+§ 44 Abs. 3
 § 44a
 § 45a
 § 50a
@@ -751,6 +752,7 @@ Beschluss
 01.11.2016
 01.11.2016
 01.11.2016
+12.12.2017
 22.04.2014
 22.04.2014
 22.04.2014
@@ -776,6 +778,7 @@ Inkrafttreten
 05.11.2016
 05.11.2016
 05.11.2016
+01.01.2018
 01.05.2014
 01.05.2014
 01.05.2014
@@ -795,6 +798,7 @@ geändert
 aufgehoben
 eingefügt
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -826,6 +830,7 @@ Amtsblatt
 44/2016
 44/2016
 44/2016
+50/2017
 17/2014
 17/2014
 17/2014
