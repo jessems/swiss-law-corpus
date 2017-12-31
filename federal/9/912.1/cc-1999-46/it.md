@@ -4,236 +4,120 @@ sr: "912.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/46"
 title: "Ordinanza del 7 dicembre 1998 concernente il catasto della produzione agricola e la delimitazione di zone (Ordinanza sulle zone agricole)"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/46/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-46-20080101-it-pdf-a.pdf"
-format: "pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/46/20180101/it/xml/fedlex-data-admin-ch-eli-cc-1999-46-20180101-it-xml-2.xml"
+format: "akn"
 ---
 
-Ordinanza
-concernente il catasto della produzione agricola
-e la delimitazione di zone
-
 912.1
+
+Ordinanza<br>concernente il catasto della produzione agricola<br>e la delimitazione di zone
 
 (Ordinanza sulle zone agricole)
-del 7 dicembre 1998 (Stato 1° gennaio 2008)
+
+del 7 dicembre 1998 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
-visti gli articoli 4 capoverso 3 e 177 capoverso 1 della legge federale del 29 aprile
-19981 sull’agricoltura,
+
+visti gli articoli 4 capoverso 3 e 177 capoverso 1 della legge federale del 29 aprile 1998[^1] sull’agricoltura,
+
 ordina:
-Art. 12 Regioni e zone
-1 Nel catasto della produzione agricola la superficie utilizzata per l’agricoltura è
 
-suddivisa in regioni e zone.
-2 La regione d’estivazione comprende la superficie tradizionalmente utilizzata per
+###### Art. 1[^2] Regioni e zone
 
-l’economia alpestre.
-3 La regione di montagna comprende:
+<sup>1</sup> Nel catasto della produzione agricola la superficie utilizzata per l’agricoltura è suddivisa in regioni e zone.
 
-a.
+<sup>2</sup> La regione d’estivazione comprende la superficie tradizionalmente utilizzata per l’economia alpestre.
 
-la zona di montagna IV;
+<sup>3</sup>
 
-b.
+La regione di montagna comprende:
 
-la zona di montagna III;
+- a. la zona di montagna IV;
+- b. la zona di montagna III;
+- c. la zona di montagna II;
+- d. la zona di montagna I.
 
-c.
+<sup>4</sup>
 
-la zona di montagna II;
+La regione di pianura comprende:
 
-d.
+- a. la zona collinare;
+- b. la zona di pianura.
 
-la zona di montagna I.
+<sup>5</sup> La regione di montagna e collinare comprende le zone di montagna da I a IV e la zona collinare.
 
-4 La regione di pianura comprende:
+###### Art. 2 Criteri per la delimitazione delle zone nelle regioni di montagna e di pianura
 
-a.
+<sup>1</sup>
 
-la zona collinare;
+Per la delimitazione e la suddivisione della regione di montagna occorre tenere conto, in ordine decrescente, dei seguenti criteri:
 
-b.
+- a. le condizioni climatiche, segnatamente la durata del periodo di vegetazione;
+- b. le vie di comunicazione, segnatamente i collegamenti con il paese e il centro più vicini; e
+- c. la configurazione del terreno, segnatamente la quota di zone declive e di zone in forte pendenza.[^3]
 
-la zona di pianura.
+<sup>2</sup> Per la delimitazione della zona collinare occorre tenere conto dei criteri del capoverso 1; particolare importanza è data alla configurazione del terreno.[^4]
 
-5 La regione di montagna e collinare comprende le zone di montagna da I a IV e la
+<sup>3</sup> La zona di pianura comprende la superficie utilizzata per l’agricoltura che non è attribuita a una delle altre zone.[^5]
 
-zona collinare.
-Art. 2
+<sup>4</sup> Le superfici situate all’estero sono assegnate alla zona in cui si trova la maggior parte delle superfici in Svizzera di un’azienda.
 
-Criteri per la delimitazione delle zone nelle regioni di montagna
-e di pianura
+<sup>5</sup> Per le misure che richiedono una classificazione delle aziende per regione di pianura o di montagna, le aziende sono attribuite alla regione in cui si trova la parte principale della superficie agricola utile.
 
-1 Per la delimitazione e la suddivisione della regione di montagna occorre tenere
+<sup>6</sup> Le aziende senza superficie agricola utile sono assegnate alla zona in cui si trova il centro aziendale.[^6]
 
-conto, in ordine decrescente, dei seguenti criteri:
-a.
+###### Art. 3[^7] Delimitazione della regione d’estivazione
 
-le condizioni climatiche, segnatamente la durata del periodo di vegetazione;
+<sup>1</sup> La delimitazione della regione d’estivazione si fonda sui pascoli d’estivazione e i prati da sfalcio il cui raccolto serve al foraggiamento degli animali durante l’estivazione, nonché sui pascoli comunitari.
 
-RU 1999 404
-1
-RS 910.1
-2
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6185).
+<sup>2</sup> I limiti della regione d’estivazione sono determinati in base al modo di sfruttamento prima del 1999 e tenendo conto del modo di sfruttamento tradizionale.
 
-1
+###### Art. 4 Determinazione dei limiti
 
-912.1
+<sup>1</sup> L’Ufficio federale dell’agricoltura (UFAG) determina i limiti. Il Cantone sul cui territorio passa il limite in questione dev’essere consultato.[^8]
 
-Agricoltura
+<sup>2</sup> L’UFAG[^9] traccia i limiti in modo da semplificare il più possibile l’applicazione della legislazione.
 
-b.
+<sup>3</sup> Per la delimitazione della regione d’estivazione in base all’articolo 3, l’Ufficio federale si avvale del catasto alpestre e della delimitazione stabilita dai Cantoni.
 
-le vie di comunicazione, segnatamente i collegamenti con il paese e il centro
-più vicini; e
+###### Art. 5[^10] Rappresentazione e applicazione delle zone e regioni agricole
 
-c.
+<sup>1</sup> L’UFAG riporta le zone e regioni agricole su carte topografiche digitali e rappresenta le carte delle zone e regioni agricole nel geoportale della Confederazione map.geo.admin.ch. Tali carte costituiscono il catasto della produzione agricola.
 
-la configurazione del terreno, segnatamente la quota di zone declive e di
-zone in forte pendenza.3
+<sup>2</sup> In caso di modifiche dei limiti delle zone e regioni agricole, l’UFAG ne dà comunicazione ai servizi interessati in forma elettronica. I servizi cantonali competenti acquisiscono immediatamente la raccolta di geodati di base delle zone e regioni agricole dalla piattaforma per la geoinformazione della Confederazione data.geo. admin.ch e la riprendono nei sistemi d’informazione geografica del Cantone per i quali le zone e regioni agricole sono rilevanti. Tengono aggiornata la raccolta di geodati di base anche nei geoportali pubblici purché vi siano rappresentate le zone e regioni agricole.
 
-2 Per la delimitazione della zona collinare occorre tenere conto dei criteri del capo-
+###### Art. 6 Modifica dei limiti delle zone
 
-verso 1; particolare importanza è data alla configurazione del terreno.4
-3 La zona di pianura comprende la superficie utilizzata per l’agricoltura che non è
+<sup>1</sup> Autonomamente o su domanda del gestore, l’UFAG può modificare le zone della regione di montagna e di quella di pianura tenendo conto dei criteri enunciati nell’articolo 2. Il Cantone sul cui territorio passa il limite in questione dev’essere consultato.
 
-attribuita a una delle altre zone.5
-4 Le superfici situate all’estero sono assegnate alla zona in cui si trova la maggior
+<sup>2</sup> Autonomamente o su domanda del gestore, l’UFAG può modificare i limiti della regione d’estivazione tenendo conto dei criteri enunciati negli articoli 3 e 4. L’UFAG entra in materia su una domanda di esclusione dalla regione di estivazione soltanto se la superficie in questione non è stata utilizzata come pascolo d’estivazione né come pascolo comunitario nel periodo 1990–1998. Le domande dei gestori devono essere inoltrate presso il Cantone; questo le trasmette all’UFAG con un parere motivato.[^11]
 
-parte delle superfici in Svizzera di un’azienda.
-5 Per
+<sup>3</sup> L’UFAG pubblica la decisione relativa a una modifica dei limiti delle zone e delle regioni su un Foglio ufficiale del Cantone sul cui territorio passa il limite in questione.[^12]
 
-le misure che richiedono una classificazione delle aziende per regione di
-pianura o di montagna, le aziende sono attribuite alla regione in cui si trova la parte
-principale della superficie agricola utile.
+<sup>4</sup>
 
-6 Le aziende senza superficie agricola utile sono assegnate alla zona in cui si trova il
+Queste decisioni sono conservate:
 
-centro aziendale.6
-Art. 37
+- a. dall’UFAG per tutta la Svizzera;
+- b. dai servizi designati dai Cantoni per il territorio cantonale.
 
-Delimitazione della regione d’estivazione
+###### Art. 7[^13]
 
-1 La delimitazione della regione d’estivazione si fonda sui pascoli d’estivazione e i
-
-prati da sfalcio il cui raccolto serve al foraggiamento degli animali durante l’estivazione, nonché sui pascoli comunitari.
-2 I limiti della regione d’estivazione sono determinati in base al modo di sfruttamen-
-
-to prima del 1999 e tenendo conto del modo di sfruttamento tradizionale.
-Art. 4
-
-Determinazione dei limiti
-
-1 L’Ufficio federale dell’agricoltura (Ufficio federale) determina i limiti. Il Cantone
-
-sul cui territorio passa il limite in questione dev’essere consultato.
-2 L’Ufficio federale traccia i limiti in modo da semplificare il più possibile l’appli-
-
-cazione della legislazione.
-3 Per la delimitazione della regione d’estivazione in base all’articolo 3, l’Ufficio
-
-federale si avvale del catasto alpestre e della delimitazione stabilita dai Cantoni.
-
-3
-4
-5
-6
-7
-
-2
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6185).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6185).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6185).
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4881).
-Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1379).
-
-Catasto della produzione agricola e delimitazione di zone
-
-Art. 5
-
-912.1
-
-Rappresentazione dei limiti delle zone e delle regioni
-
-1 L’Ufficio
-
-federale rappresenta i limiti delle zone e delle regioni, sotto forma
-elettronica e cartacea, su carte topografiche. Tali carte costituiscono il catasto della
-produzione agricola.
-
-2 L’Ufficio federale informa i servizi interessati.
-3 Le carte sono conservate:
-
-a.
-
-dall’Ufficio federale per tutta la Svizzera;
-
-b.
-
-dei servizi designati dai Cantoni per il territorio cantonale;
-
-c.
-
-dai Comuni per il territorio comunale.
-
-Art. 6
-
-Modifica dei limiti delle zone
-
-1 Autonomamente o su domanda del gestore, l’Ufficio federale può modificare le
-
-zone della regione di montagna e di quella di pianura tenendo conto dei criteri enunciati nell’articolo 2. Il Cantone sul cui territorio passa il limite in questione
-dev’essere consultato.
-2 Autonomamente o su domanda del gestore, l’Ufficio federale può modificare i
-
-limiti della regione d’estivazione tenendo conto dei criteri enunciati negli articoli 3
-e 4. L’Ufficio federale entra in materia su una domanda di esclusione dalla regione
-di estivazione soltanto se la superficie in questione non è stata utilizzata come pascolo d’estivazione né come pascolo comunitario nel periodo 1990–1998. Le domande
-dei gestori devono essere inoltrate presso il Cantone; questo le trasmette all’Ufficio
-federale con un parere motivato.8
-3 L’Ufficio federale pubblica la decisione relativa a una modifica dei limiti delle
-
-zone e delle regioni su un Foglio ufficiale del Cantone sul cui territorio passa il
-limite in questione.9
-4 Queste decisioni sono conservate:
-
-a.
-
-dall’Ufficio federale per tutta la Svizzera;
-
-b.
-
-dai servizi designati dai Cantoni per il territorio cantonale.
-
-Art. 710
-Art. 8
-
-Entrata in vigore
+###### Art. 8 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-8
-9
-10
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6185).
-Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1379).
-Abrogato dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4881).
-
-3
-
-912.1
-
-4
-
-Agricoltura
+[^1]: RS 910.1
+[^2]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6185).
+[^3]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6185).
+[^4]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6185).
+[^5]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6185).
+[^6]: Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4881).
+[^7]: Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1379).
+[^8]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6095).
+[^9]: Nuova espr. giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6095). Di detta mod. é tenuto conto in tutto il presente testo.
+[^10]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6095).
+[^11]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6185).
+[^12]: Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1379).
+[^13]: Abrogato dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4881).
