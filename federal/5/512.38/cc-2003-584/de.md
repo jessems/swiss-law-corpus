@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/584"
 title: "Verordnung vom 29. Oktober 2003 über den Militärsport"
 short: "VATT"
 lang: "de"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-584-20131001-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-584-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,13 @@ Verordnung
 
 512.38
 
-vom 29. Oktober 2003 (Stand am 1. Oktober 2013)
+vom 29. Oktober 2003 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 30 Absatz 1 des Sportförderungsgesetzes vom 17. Juni 20112
-und auf die Artikel 62 Absatz 3 und 150 Absatz 1 des Militärgesetzes vom
-3. Februar 19953,4
+gestützt auf die Artikel 16 Absatz 2 Buchstabe c und 30 Absatz 1
+des Sportförderungsgesetzes vom 17. Juni 20112
+und auf die Artikel 41 Absatz 3, 51 Absatz 4, 62 Absatz 3 und 150 Absatz 1
+des Militärgesetzes vom 3. Februar 19953,4
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -62,8 +63,8 @@ SR 415.0
 3
 SR 510.10
 4
-Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
-(AS 2013 2761).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7493).
 5
 Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
 (AS 2013 2761).
@@ -78,7 +79,7 @@ Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
 
 512.38
 
-Ausbildung
+Militärische Ausbildung
 
 2. Kapitel: Ausserdienstliche Kurs- und Wettkampftätigkeit
 1. Abschnitt:
@@ -146,9 +147,9 @@ Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
 Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
 (AS 2013 2761).
 
-Ausserdienstliche Tätigkeit der Truppe
-
 512.38
+
+Militärsport. V
 
 3 Die Gruppe Verteidigung bezeichnet den Delegationschef und wählt die schweizerischen Delegierten sowie die Vertreterinnen und Vertreter in den verschiedenen
 Komitees und Kommissionen.
@@ -171,9 +172,9 @@ a.
 
 Patrouille des Glaciers (PDG);
 
-b.
+b.14
 
-…14
+…
 
 c.
 
@@ -225,7 +226,7 @@ Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
 512.38
 Art. 12
 
-Ausbildung
+Militärische Ausbildung
 
 Organisationskosten
 
@@ -290,9 +291,9 @@ Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
 Aufgehoben durch Ziff. I der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013
 (AS 2013 2761).
 
-Ausserdienstliche Tätigkeit der Truppe
-
 512.38
+
+Militärsport. V
 
 5. Abschnitt: Freiwillige Gebirgskurse
 Art. 17
@@ -356,7 +357,7 @@ Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
 
 512.38
 
-Ausbildung
+Militärische Ausbildung
 
 7. Abschnitt:
 Personal für die Organisation der Kurse und Wettkämpfe
@@ -409,7 +410,6 @@ der Armee, die ihre Ausbildungsdienstpflicht noch nicht erfüllt
 haben, werden die besoldeten Tage an die Ausbildungsdienstpflicht angerechnet,
 soweit sie diese nicht im Rahmen von freiwilligen Diensten leisten.
 
-4 Keinen Anspruch auf Sold haben:
 25
 26
 27
@@ -423,7 +423,11 @@ Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
 Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
 (AS 2013 2761).
 
-Ausserdienstliche Tätigkeit der Truppe
+512.38
+
+Militärsport. V
+
+4 Keinen Anspruch auf Sold haben:
 
 a.
 
@@ -434,8 +438,6 @@ b.
 übrige Teilnehmerinnen und Teilnehmer.
 
 Art. 24
-
-512.38
 
 Armeematerial
 
@@ -485,7 +487,6 @@ jeweiligen nationalen Sportverbände.
 2 Die Gruppe Verteidigung entscheidet auf Antrag der jeweiligen nationalen Sport-
 
 verbände über die Selektion der Sportsoldaten und der CISM-Soldaten.
-
 28
 29
 
@@ -497,15 +498,17 @@ Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
 
 512.38
 
-Ausbildung
+Militärische Ausbildung
 
 Art. 27b
 
 Militärdienste
 
 1 Sportsoldaten können die Spitzensport-Rekrutenschule absolvieren.
-2 Sportsoldaten und CISM-Soldaten können jährlich:
+2 Sportsoldaten und CISM-Soldaten sowie Angehörige der Armee, die als deren
 
+Trainer, Trainerinnen, Betreuer, Betreuerinnen, Funktionäre oder Funktionärinnen
+eingesetzt werden, können jährlich:30
 a.
 
 höchstens 30 Tage besoldeten Militärdienst im Rahmen von Fortbildungsdiensten der Truppe mit Anrechnung an die Ausbildungsdienstpflicht für den
@@ -519,12 +522,11 @@ die Ausbildungsdienstpflicht leisten.
 3 Auf Sportsoldaten und CISM-Soldaten, die als Zeitmilitär angestellt sind, sind die
 
 Absätze 1 und 2 nicht anwendbar.
-4 Angehörige
+4 Angehörige der Armee, die im Stab Kompetenzzentrum Sport der Armee oder im
 
-der Armee, die als Trainerinnen und Trainer, Betreuerinnen und
-Betreuer oder Funktionärinnen und Funktionäre für Sportsoldaten oder CISMSoldaten eingesetzt werden, können nach Erfüllung der Ausbildungsdienstpflicht
-längstens bis zum Ende des Jahres, in dem sie das 65. Altersjahr vollenden, jährlich
-höchstens 100 Tage besoldeten Militärdienst leisten.
+Fachstab Sport eingeteilt sind, können zur tageweisen Leistung der Wiederholungskurse aufgeboten werden.31
+5 Der Militärdienst wird waffenlos geleistet.32
+
 Art. 27c
 
 Training und Wettkämpfe
@@ -540,8 +542,70 @@ b.
 
 CISM-Soldaten Trainingskurse für CISM-Wettkämpfe sowie die CISMWettkämpfe absolvieren.
 
+Art. 27d33
+
+Zuteilung oder Zuweisung
+
+1 Auf Gesuch hin können der Armee Personen als Trainer, Trainerinnen, Betreuer,
+
+Betreuerinnen, Funktionäre oder Funktionärinnen von Sportsoldaten oder CISMSoldaten zugeteilt oder zugewiesen werden, wenn sie:
+
+30
+31
+32
+33
+
+8
+
+a.
+
+über eine entsprechende, von ihrem nationalen Sportverband vorgegebene
+Ausbildung verfügen;
+
+b.
+
+von ihrem nationalen Sportverband anerkannt und langfristig für diese Funktion vorgesehen sind.
+
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7493).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7493).
+Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7493).
+Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7493).
+
+512.38
+
+Militärsport. V
+
+2 Nach Absatz 1 zugeteilte und zugewiesene Personen:
+
+a.
+
+leisten den Militärdienst waffenlos;
+
+b.
+
+absolvieren eine minimale militärische Grundausbildung;
+
+c.
+
+werden am Ende dieser Ausbildung zum Soldaten befördert, sofern sie nicht
+bereits einen schweizerischen militärischen Grad tragen;
+
+d.
+
+können nicht für die Übernahme eines höheren Grades vorgeschlagen und
+befördert, jedoch bei Bedarf zum Fachoffizier oder zur Fachoffizierin ernannt werden;
+
+e.
+
+können längstens bis zum Ende des Jahres, in dem sie das 65. Altersjahr
+vollenden, jährlich höchstens 100 Tage besoldeten Militärdienst leisten.
+
 3. Kapitel: Schlussbestimmungen
-Art. 2830
+Art. 2834
 Art. 29
 
 Vollzug
@@ -549,11 +613,6 @@ Vollzug
 1 Die Gruppe Verteidigung vollzieht diese Verordnung und erlässt die nötigen Wei-
 
 sungen. Sie legt insbesondere die Einzelheiten fest über:
-
-30
-
-8
-
 a.
 
 die Trainingskurs- und Wettkampftätigkeit von Kadern sowie Wettkämpferinnen und Wettkämpfern in den verschiedenen Disziplinen des CISM;
@@ -563,28 +622,22 @@ b.
 die Einladung von ausländischen Armeedelegationen und die Abrechnung
 der anrechenbaren Kosten;
 
-Aufgehoben durch Ziff. II 38 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
-1. Jan. 2007 (AS 2006 4705).
-
-Ausserdienstliche Tätigkeit der Truppe
-
-512.38
-
 c.
 
-die Teilnahme an Meisterschaften ausländischer Armeen, die Selektion,
-Abkommandierung und die Abrechnung der anrechenbaren Kosten;
+die Teilnahme an Meisterschaften ausländischer Armeen, die Selektion, Abkommandierung und die Abrechnung der anrechenbaren Kosten;
 
 d.
 
 die Organisation und Teilnahme an Militärwettkämpfen an kantonalen
 Schützenfesten;
 
-e.
-
-…31
-
+e.35 …
 2 Sie bezeichnet eine zentrale Stelle, die verantwortlich ist für:
+
+34
+
+35
+36
 
 a.
 
@@ -593,17 +646,30 @@ die Steuerung des Bedarfs an ausserdienstlichen Kurs- und Wettkampftätigkeiten 
 b.
 
 die Einhaltung der Vorschriften über die Besoldung und die Anrechnung an
-die Ausbildungsdienstpflicht von ausserdienstlichen Kurs- und Wettkampftätigkeiten der Truppe.32
+die Ausbildungsdienstpflicht von ausserdienstlichen Kurs- und Wettkampftätigkeiten der Truppe.36
+
+Aufgehoben durch Ziff. II 38 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4705).
+Aufgehoben durch Ziff. I der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013
+(AS 2013 2761).
+Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 2761).
+
+9
+
+512.38
+
+Militärische Ausbildung
 
 3 Sie erstattet dem Chef der Armee jährlich Bericht über die ausserdienstlichen
 
 Kurs- und Wettkampftätigkeiten der Truppe und beurteilt darin deren weiteren
-Bedarf und Nutzen für die Armee.33
+Bedarf und Nutzen für die Armee.37
 Art. 30
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 28. Februar 199634 über die ausserdienstliche Tätigkeit der
+Die Verordnung vom 28. Februar 199638 über die ausserdienstliche Tätigkeit der
 Truppe wird aufgehoben.
 Art. 31
 
@@ -611,23 +677,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-31
-32
-33
-34
-
-Aufgehoben durch Ziff. I der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013
-(AS 2013 2761).
-Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
-(AS 2013 2761).
-Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
-(AS 2013 2761).
-[AS 1996 1026, 1999 1295]
-
-9
-
-512.38
+37
+38
 
 10
 
-Ausbildung
+Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 2761).
+[AS 1996 1026, 1999 1295]
