@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059"
 title: "Militärstrafprozess vom 23. März 1979 (MStP)"
 short: "MStP"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Militärstrafprozess
 322.1
 
 (MStP)
-vom 23. März 1979 (Stand am 1. Januar 2017)
+vom 23. März 1979 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 20 der Bundesverfassung1,2
@@ -33,19 +33,16 @@ Die Unabhängigkeit der Militärjustiz ist gewährleistet.
 Zweites Kapitel: Militärjustiz
 Art. 2
 
-Einteilung von Offizieren
+Einteilung in die Militärjustiz4
 
-1 Als Justizoffiziere können Offiziere eingeteilt werden, die ein juristisches Studium
+1 Als Justizoffiziere können Angehörige der Armee eingeteilt werden, die ein juristi-
 
-mit einem Lizentiat oder Master einer schweizerischen Hochschule abgeschlossen
-haben oder über ein kantonales Anwaltspatent verfügen.4
-2 Ausnahmsweise können auch andere Offiziere eingeteilt werden, wenn sie über
+sches Studium mit einem Lizentiat oder Master einer schweizerischen Hochschule
+abgeschlossen haben oder über ein kantonales Anwaltspatent verfügen.5
+2 Für Aufgaben, die kein juristisches Fachwissen verlangen, können auch andere
 
-hinreichende juristische Kenntnisse verfügen und eine entsprechende zivile Tätigkeit
-ausüben.
-3 Die Justizoffiziere müssen als Truppenoffiziere gedient haben und in der Regel
-
-mindestens den Grad eines Oberleutnants bekleiden.
+Angehörige der Armee in die Militärjustiz eingeteilt werden.6
+3 …7
 4 Der Bundesrat bezeichnet Grad und Funktion der Justizoffiziere.
 5 Er teilt der Militärjustiz die erforderlichen Justizoffiziere zu.
 
@@ -60,9 +57,17 @@ Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kra
 3
 BBl 1977 II 1
 4
-Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
-des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
-BBl 2007 8353).
+Fassung gemäss Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
+5
+Fassung gemäss Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
+6
+Fassung gemäss Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
+7
+Aufgehoben durch Anhang Ziff. 4 des BG vom 18. März 2016, mit Wirkung seit
+1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
 
 1
 
@@ -70,19 +75,14 @@ BBl 2007 8353).
 
 Militärstrafrechtspflege
 
-Art. 35
-
-Einteilung von Unteroffizieren und Soldaten
-
-Unteroffiziere …6 und Soldaten können, wenn sie im Übrigen die Voraussetzungen
-von Artikel 2 Absatz 1 oder 2 erfüllen, der Militärjustiz als Gerichtsschreiber zugeteilt werden.
+Art. 38
 Art. 4
 
 Funktionen
 
-1 Die Einteilung bei der Militärjustiz ist Voraussetzung zur Bekleidung der folgen-
+1 Die Einteilung als Justizoffizier bei der Militärjustiz ist Voraussetzung zur Beklei-
 
-den Funktionen:
+dung der folgenden Funktionen:9
 a.
 
 in der Regel des Oberauditors;
@@ -97,7 +97,7 @@ des Präsidenten des Militärkassationsgerichts;
 
 d.
 
-der Präsidenten der Militärappellationsgerichte und der Militärgerichte7;
+der Präsidenten der Militärappellationsgerichte und der Militärgerichte10;
 
 e.
 
@@ -111,17 +111,63 @@ g.
 
 der Gerichtsschreiber.
 
-2 Der
-
-Oberauditor teilt den Gerichten die Auditoren, Untersuchungsrichter und
-Gerichtsschreiber zu und sorgt für die Stellvertretungen.
-
+2 …11
 3 Eine Anzahl von Justizoffizieren steht zur Verfügung des Bundesrates oder des
 
 Oberauditors.
 
-Drittes Kapitel: Gerichte
-Erster Abschnitt: Militärgerichte
+Drittes Kapitel: Strafbehörden12
+Erster Abschnitt:13 Strafverfolgungsbehörden
+Art. 4a
+
+Untersuchungsrichter
+
+1 Der Untersuchungsrichter leitet die vorläufige Beweisaufnahme und die Vorunter-
+
+suchung.
+2 Die Führung der Untersuchung erfolgt ohne Einmischung der militärischen Vorge-
+
+setzten des Beschuldigten oder Verdächtigen.
+Art. 4b
+
+Auditor
+
+Der Auditor erlässt die Einstellungsverfügung oder das Strafmandat; gegebenenfalls
+erhebt er Anklage und vertritt die Anklage vor Gericht.
+8
+9
+10
+11
+12
+13
+
+2
+
+Aufgehoben durch Anhang Ziff. 4 des BG vom 18. März 2016, mit Wirkung seit
+1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+Fassung gemäss Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
+Ausdruck gemäss Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
+(AS 2004 921; BBl 2002 7859). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Aufgehoben durch Anhang Ziff. 4 des BG vom 18. März 2016, mit Wirkung seit
+1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+Eingefügt durch Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
+Eingefügt durch Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
+
+Militärstrafprozess
+
+Art. 4c
+
+322.1
+
+Zahl und Organisation
+
+Der Bundesrat bestimmt die Zahl der Untersuchungsrichter und der Auditoren sowie
+ihre Organisation unter Berücksichtigung der Sprachgemeinschaften.
+
+1a. Abschnitt: Militärgerichte14
 Art. 5
 
 Sachliche Zuständigkeit
@@ -131,29 +177,13 @@ Art. 6
 
 Zahl der Gerichte; Sprachen
 
-1 Der Bundesrat bestimmt die Zahl der Militärgerichte und ihrer Abteilungen.
+1 Der Bundesrat bestimmt die Zahl der Militärgerichte und allenfalls ihrer Abteilun-
+
+gen unter Berücksichtigung der Sprachgemeinschaften.15
 2 Er regelt ihre Zuständigkeit. Vorbehalten bleibt Artikel 31.
-3 Bei der Bestellung der Gerichte sind die Sprachen der Truppenkörper und Forma-
-
-tionen, für die sie zuständig sind, zu berücksichtigen.8
-5
-6
-7
-
-2
-
-Fassung gemäss Anhang Ziff. 2 des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
-(AS 2003 3957; BBl 2002 858).
-Ausdruck aufgehoben durch Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
-(AS 2004 921; BBl 2002 7859). Diese Änd. ist im ganzen Erlass berücksichtigt.
-Ausdruck gemäss Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
-(AS 2004 921; BBl 2002 7859). Diese Änd. ist im ganzen Erlass berücksichtigt.
-
-Militärstrafprozess
+3 …16
 
 Art. 7
-
-322.1
 
 Wahl der Richter
 
@@ -162,9 +192,9 @@ Wahl der Richter
 dauer von vier Jahren gewählt.
 2 Als
 
-Richter und Ersatzrichter werden Angehörige der Armee oder des Grenzwachtkorps gewählt.9
+Richter und Ersatzrichter werden Angehörige der Armee oder des Grenzwachtkorps gewählt.17
 
-3 Angehörige der Armee behalten im Übrigen ihre militärische Stellung bei.10
+3 Angehörige der Armee behalten im Übrigen ihre militärische Stellung bei.18
 
 Art. 8
 
@@ -174,44 +204,19 @@ Zusammensetzung
 
 der den Grad eines Obersten oder Oberstleutnants bekleidet, sowie aus vier Richtern
 und einem Gerichtsschreiber.
-2 Als Richter amten zwei Offiziere und zwei Unteroffiziere … oder Soldaten.
-3 Ein Auditor vertritt die Anklage.
 
-Zweiter Abschnitt: Militärappellationsgerichte
-Art. 9
+14
+15
+16
+17
 
-Sachliche Zuständigkeit
+18
 
-Die Militärappellationsgerichte behandeln Appellationen gegen Urteile und Entscheide der Militärgerichte (Art. 172).
-Art. 10
-
-Zahl der Gerichte; Sprachen
-
-1 Der Bundesrat bestimmt die Zahl der Militärappellationsgerichte und allenfalls
-
-ihrer Abteilungen unter Berücksichtigung der Sprachen.
-2 Er regelt ihre Zuständigkeit.
-
-Art. 11
-
-Wahl der Richter, fachliche Voraussetzungen
-
-1 Die Präsidenten, die Richter und Ersatzrichter werden vom Bundesrat für eine
-
-Amtsdauer von vier Jahren gewählt.
-2 Als
-
-Richter und Ersatzrichter werden Angehörige der Armee oder des Grenzwachtkorps gewählt. Sie müssen in der Regel ein juristisches Studium mit einem
-
-8
-
-9
-
-10
-
-Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
-des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
-BBl 2007 8353).
+Ursprünglich: Erster Abschnitt.
+Fassung gemäss Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
+Aufgehoben durch Anhang Ziff. 4 des BG vom 18. März 2016, mit Wirkung seit
+1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
 Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
 des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
 BBl 2007 8353).
@@ -225,9 +230,40 @@ BBl 2007 8353).
 
 Militärstrafrechtspflege
 
+2 Als Richter amten zwei Offiziere sowie zwei Unteroffiziere oder Angehörige der
+
+Mannschaft.19
+3 …20
+
+Zweiter Abschnitt: Militärappellationsgerichte
+Art. 9
+
+Sachliche Zuständigkeit
+
+Die Militärappellationsgerichte behandeln Appellationen gegen Urteile und Entscheide der Militärgerichte (Art. 172).
+Art. 10
+
+Zahl der Gerichte; Sprachen
+
+1 Der Bundesrat bestimmt die Zahl der Militärappellationsgerichte und allenfalls
+
+ihrer Abteilungen unter Berücksichtigung der Sprachgemeinschaften.21
+2 Er regelt ihre Zuständigkeit.
+
+Art. 11
+
+Wahl der Richter, fachliche Voraussetzungen
+
+1 Die Präsidenten, die Richter und Ersatzrichter werden vom Bundesrat für eine
+
+Amtsdauer von vier Jahren gewählt.
+2 Als
+
+Richter und Ersatzrichter werden Angehörige der Armee oder des Grenzwachtkorps gewählt. Sie müssen in der Regel ein juristisches Studium mit einem
 Lizentiat oder Master einer schweizerischen Hochschule abgeschlossen haben oder
-über ein kantonales Anwaltspatent verfügen.11
-3 Angehörige der Armee behalten im Übrigen ihre militärische Stellung bei.12
+über ein kantonales Anwaltspatent verfügen.22
+
+3 Angehörige der Armee behalten im Übrigen ihre militärische Stellung bei.23
 
 Art. 12
 
@@ -237,14 +273,41 @@ Zusammensetzung
 
 Präsidenten, der den Grad eines Obersten oder Oberstleutnants bekleidet, sowie aus
 vier Richtern und einem Gerichtsschreiber.
-2 Als Richter amten zwei Offiziere und zwei Unteroffiziere … oder Soldaten.
-3 Ein Auditor des Militärgerichts, welches in der Sache geurteilt hat, vertritt die
 
-Anklage.
+19
+20
+21
+22
+
+23
+
+4
+
+Fassung gemäss Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
+Aufgehoben durch Anhang Ziff. 4 des BG vom 18. März 2016, mit Wirkung seit
+1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+Fassung gemäss Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
+Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
+des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
+BBl 2007 8353).
+Eingefügt durch Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision des
+AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
+BBl 2007 8353).
+
+Militärstrafprozess
+
+322.1
+
+2 Als Richter amten zwei Offiziere sowie zwei Unteroffiziere oder Angehörige der
+
+Mannschaft.24
+3 …25
 4 Für Disziplinargerichtsbeschwerden nach Artikel 209 Absatz 1 des Militärstraf-
 
-gesetzes vom 13. Juni 192713 (MStG) bildet das Militärappellationsgericht einen
-Ausschuss, bestehend aus dessen Präsidenten, einem Offizier und einem Unteroffizier oder Soldaten.14
+gesetzes vom 13. Juni 192726 (MStG) bildet das Militärappellationsgericht einen
+Ausschuss, bestehend aus dessen Präsidenten, einem Offizier sowie einem Unteroffizier oder einem Angehörigen der Mannschaft.27
 
 Dritter Abschnitt: Militärkassationsgericht
 Art. 13
@@ -263,36 +326,9 @@ für eine Amtsdauer von vier Jahren gewählt.
 2 Als
 
 Richter und Ersatzrichter werden Angehörige der Armee oder des Grenzwachtkorps gewählt. Sie müssen ein juristisches Studium mit einem Lizentiat oder
-Master einer schweizerischen Hochschule abgeschlossen haben oder über ein kantonales Anwaltspatent verfügen. Auch Justizoffiziere können zu Richtern oder Ersatzrichtern gewählt werden.15
+Master einer schweizerischen Hochschule abgeschlossen haben oder über ein kantonales Anwaltspatent verfügen. Auch Justizoffiziere können zu Richtern oder Ersatzrichtern gewählt werden.28
 
-11
-
-12
-
-13
-14
-15
-
-4
-
-Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
-des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
-BBl 2007 8353).
-Eingefügt durch Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision des
-AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
-BBl 2007 8353).
-SR 321.0
-Fassung gemäss Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
-(AS 2004 921; BBl 2002 7859).
-Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
-des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
-BBl 2007 8353).
-
-Militärstrafprozess
-
-322.1
-
-3 Angehörige der Armee behalten im Übrigen ihre militärische Stellung bei.16
+3 Angehörige der Armee behalten im Übrigen ihre militärische Stellung bei.29
 
 Art. 15
 
@@ -301,9 +337,40 @@ Zusammensetzung
 1 Das Militärkassationsgericht wird gebildet aus dem Präsidenten, der den Grad eines
 
 Obersten bekleidet, sowie aus vier Richtern und einem Gerichtsschreiber.
-2 Als Richter amten zwei Offiziere und zwei Unteroffiziere … oder Soldaten. Dem
+2 Als Richter amten zwei Offiziere sowie zwei Unteroffiziere oder Angehörige der
 
-Militärkassationsgericht gehören ferner vier Ersatzrichter an, von denen zwei Offiziere und zwei Unteroffiziere … oder Soldaten sind.
+Mannschaft. Dem Militärkassationsgericht gehören ferner vier Ersatzrichter an, von
+
+24
+25
+26
+27
+28
+
+29
+
+Fassung gemäss Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
+Aufgehoben durch Anhang Ziff. 4 des BG vom 18. März 2016, mit Wirkung seit
+1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+SR 321.0
+Fassung gemäss Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
+Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
+des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
+BBl 2007 8353).
+Eingefügt durch Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision des
+AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
+BBl 2007 8353).
+
+5
+
+322.1
+
+Militärstrafrechtspflege
+
+denen zwei Offiziere und zwei Unteroffiziere oder Angehörige der Mannschaft
+sind.30
 3 Der Präsident ernennt aus dem Kreis der ordentlichen Richter einen Offizier als
 
 seinen Stellvertreter; dieser entscheidet anstelle des Präsidenten insbesondere über:
@@ -325,9 +392,9 @@ verdeckte Ermittlung;
 
 e.
 
-Massnahmen zum Schutz der Verfahrensbeteiligten.17
+Massnahmen zum Schutz der Verfahrensbeteiligten.31
 
-Art. 15a18
+Art. 15a32
 
 Eid und Gelübde
 
@@ -341,9 +408,10 @@ Funktion
 
 1 Der Oberauditor ist für die Verwaltung der Militärjustiz unter Aufsicht des Eid-
 
-genössischen Departements für Verteidigung, Bevölkerungsschutz und Sport19
+genössischen Departements für Verteidigung, Bevölkerungsschutz und Sport33
 zuständig.
 2 Er überwacht die Tätigkeit der Auditoren und Untersuchungsrichter.
+3 Er teilt den Gerichten die Gerichtsschreiber zu.34
 
 Art. 17
 
@@ -352,41 +420,46 @@ Wahl; Grad
 1 Der Oberauditor und sein Stellvertreter werden vom Bundesrat für eine Amtsdauer
 
 von vier Jahren gewählt.
-16
+2 Der Oberauditor bekleidet den Grad eines Brigadiers, sein Stellvertreter den Grad
 
-17
-18
-19
+eines Obersten oder Oberstleutnants.35
 
-Eingefügt durch Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision des
-AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
-BBl 2007 8353).
+30
+31
+32
+33
+34
+35
+
+6
+
+Fassung gemäss Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
 Fassung gemäss Anhang 1 Ziff. II 12 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
 seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 Eingefügt durch Anhang Ziff. II 6 des BG vom 13. Dez. 2002 über die
 Bundesversammlung, in Kraft seit 1. Dez. 2003 (AS 2003 3543; BBl 2001 3467 5428).
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
 ganzen Erlass berücksichtigt.
+Eingefügt durch Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
+Fassung gemäss Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
 
-5
+Militärstrafprozess
 
 322.1
-
-Militärstrafrechtspflege
-
-2 Der Oberauditor bekleidet den Grad eines Brigadiers, sein Stellvertreter den Grad
-
-eines Obersten oder Oberstleutnants, wenn sie die Voraussetzungen hiezu erfüllen.
 
 Fünftes Kapitel: Rechtshilfe
 Art. 18
 
 Grundsätze
 
-1 Die Militärgerichte sind zur gegenseitigen Rechtshilfe verpflichtet.
-2 Ebenso haben die Militärgerichte und die zivilen Gerichts- und Verwaltungsbehör-
+1 Die militärischen Strafbehörden sind zur gegenseitigen Rechtshilfe verpflichtet.36
+2 Ebenso haben die militärischen Strafbehörden und die zivilen Gerichts-, Straf- und
 
-den von Bundes und Kantonen sich gegenseitig Rechtshilfe zu leisten.
+Verwaltungsbehörden von Bund und Kantonen sich gegenseitig Rechtshilfe zu
+leisten.37
 3 Die Organe der militärischen und der zivilen Polizei sind gegenüber der Militär-
 
 justiz und den Truppenkommandanten, soweit diesen Befugnisse nach den Artikeln
@@ -405,7 +478,7 @@ Zulässigkeit der Rechtshilfe
 
 Die Rechtshilfe soll nur in Anspruch genommen werden, wenn die ersuchende Strafbehörde für die Amtshandlung nicht zuständig ist oder sie nur unter erheblichen
 Schwierigkeiten vornehmen könnte.
-Art. 2120
+Art. 2138
 
 Streitigkeiten
 
@@ -417,29 +490,34 @@ Vorsorgliche Amtshandlungen militärischer Strafbehörden
 Militärische Strafbehörden dürfen vorsorgliche Amtshandlungen gegenüber Personen, die zivilen Gerichtsbarkeit unterstehen, ohne Bewilligung der zuständigen
 Strafbehörde nur in dringenden Fällen vornehmen. Dieser ist von der Amtshandlung
 Kenntnis zu geben.
-
-20
-
-6
-
-Fassung gemäss Anhang Ziff. 12 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
-1. April 2004 (AS 2003 2133; BBl 2001 4202).
-
-Militärstrafprozess
-
 Art. 23
-
-322.1
 
 Vorsorgliche Amtshandlungen ziviler Strafbehörden
 
 Zivile Strafbehörden dürfen vorsorgliche Amtshandlungen gegenüber Personen, die
 der militärischen Gerichtsbarkeit unterstehen, ohne Bewilligung des zuständigen
+36
+37
+38
+
+Fassung gemäss Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
+Fassung gemäss Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
+Fassung gemäss Anhang Ziff. 12 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
+1. April 2004 (AS 2003 2133; BBl 2001 4202).
+
+7
+
+322.1
+
+Militärstrafrechtspflege
+
 Truppenkommandanten nur in dringenden Fällen vornehmen. Diesem ist von der
 Amtshandlung Kenntnis zu geben.
 Art. 24
 
-Vorladungen ziviler Gerichte an Angehörigen der Armee21
+Vorladungen ziviler Gerichte an Angehörigen der Armee39
 
 1 Werden Angehörige der Armee von zivilen Gerichten vorgeladen, so erteilt der
 
@@ -450,7 +528,7 @@ Interessen entgegenstehen.
 tigen.
 3 Vorbehalten bleibt das zivile Verfahren gegen Dienstpflichtige im Dienst (Art. 222
 
-MStG22).
+MStG40).
 Art. 25
 
 Unentgeltlichkeit
@@ -461,106 +539,70 @@ besondern Auslagen.
 Zweiter Titel: Verfahren
 Erstes Kapitel: Allgemeine Bestimmungen
 Erster Abschnitt: Gerichtsstand
-Art. 2623
+Art. 2641
 
-Einteilung
+Grundsatz
 
-1 Angehörige der Armee, die in einer Formation eingeteilt oder einer Formation
+1 Die Zuständigkeit der Strafbehörden richtet sich nach der Sprache des Beschul-
 
-zugeteilt sind, unterstehen der Gerichtsbarkeit des für diese Formation zuständigen
-Militärgerichts.
-2 Der Bundesrat bezeichnet das zuständige Militärgericht.
+digten oder Verdächtigen. Ist diese Sprache weder Deutsch noch Französisch noch
+Italienisch, so bezeichnet der Oberauditor die zuständige Strafbehörde.
+2 Ist der Täter unbekannt, so bestimmt sich die Zuständigkeit der Strafbehörden nach
 
-Art. 2724
+dem Ort der Begehung.
+3 Ist der Ort der Begehung nicht bekannt oder unbestimmt, so bezeichnet der Ober-
 
-Schulen, Lehrgänge und Kurse
+auditor die zuständige Strafbehörde.
+Art. 27–2942
 
-1 Für Angehörige der Armee, die in Schulen, Lehrgängen oder Kursen ausserhalb
+39
+40
+41
+42
 
-von Formationen Dienst leisten, bestimmt sich die Zuständigkeit des Militärgerichts
-nach dem Standort des Kommandos.
-
-21
-22
-23
-24
+8
 
 Ausdruck gemäss Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
 (AS 2004 921; BBl 2002 7859). Diese Änd. ist im ganzen Erlass berücksichtigt.
 SR 321.0
-Fassung gemäss Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
-(AS 2004 921; BBl 2002 7859).
-Fassung gemäss Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
-(AS 2004 921; BBl 2002 7859).
-
-7
-
-322.1
-
-Militärstrafrechtspflege
-
-2 Der
-
-Bundesrat kann die Zuständigkeit aus sprachlichen Gründen abweichend
-ordnen.
-Art. 28
-
-Ort der Begehung
-
-In allen anderen Fällen ist der Gerichtsstand bei dem Gericht begründet, in dessen
-Kreis die strafbare Handlung begangen wurde. Ist der Ort der Begehung nicht bekannt oder unbestimmt, so bezeichnet der Oberauditor das zuständige Gericht.
-Art. 29
-
-Subsidiäre Gerichtsstände
-
-1 Wurde die strafbare Handlung im Ausland begangen und ist der Gerichtsstand der
-
-Einteilung nicht gegeben, so ist das Gericht zuständig, in dessen Kreis der Beschuldigte zur Zeit der Einleitung des Verfahrens seinen Wohnsitz hat.
-2 Hatte der Beschuldigte in diesem Zeitpunkt keinen Wohnsitz in der Schweiz, so ist
-
-das Gericht seines letzten schweizerischen Wohnsitzes, und, wenn er niemals in der
-Schweiz gewohnt hat, das Gericht des Kreises zuständig, in dem er festgenommen
-wurde.
-3 Lässt sich der Gerichtsstand nach diesen Regeln nicht ermitteln, so bestimmt der
-
-Oberauditor das zuständige Gericht.
-Art. 30
-
-Gerichtsstand bei mehreren strafbaren Handlungen
-und bei Mittäterschaft
-
-1 Fallen mehrere strafbare Handlungen einer Person in die Zuständigkeit verschiede-
-
-ner Gerichte, so ist der Gerichtsstand bei dem für die schwerste Tat zuständigen
-Gericht begründet. Sind mehrere dieser Handlungen als gleich schwer zu betrachten,
-so ist das Gericht zuständig, bei dem die Voruntersuchung zuerst eingeleitet wurde.
-2 Bei Mittäterschaft ist das Gericht zuständig, bei dem die Voruntersuchung zuerst
-
-eingeleitet wurde.
-3 Für Anstifter und Gehilfen ist das Gericht des Täters zuständig.
-
-Art. 31
-
-Besonderer Gerichtsstand
-
-Der Oberauditor kann aus sprachlichen oder andern Gründen ausnahmsweise ein
-anderes als das zuständige Militärgericht mit der Beurteilung eines Straffalles beauftragen.
-Art. 32
-
-Streitiger Gerichtsstand
-
-1 Ist der Gerichtsstand zwischen Militärgerichten streitig, so entscheidet das Militär-
-
-kassationsgericht endgültig.
-2 Vor Abschluss der Voruntersuchung entscheidet das Eidgenössische Departement
-
-für Verteidigung, Bevölkerungsschutz und Sport, wenn die Zuständigkeit des Gerichts, aber nicht die Militärgerichtsbarkeit bestritten ist.
-
-8
+Fassung gemäss Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
+Aufgehoben durch Anhang Ziff. 4 des BG vom 18. März 2016, mit Wirkung seit
+1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
 
 Militärstrafprozess
 
+Art. 3043
+
 322.1
+
+Gerichtsstand bei mehreren strafbaren Handlungen und
+bei Mittäterschaft
+
+1 Fallen mehrere strafbare Handlungen einer Person in die Zuständigkeit verschiede-
+
+ner Strafbehörden, so ist der Gerichtsstand bei der für die schwerste Tat zuständigen
+Strafbehörde begründet. Sind mehrere dieser Handlungen als gleich schwer zu
+betrachten, so ist die Strafbehörde zuständig, bei der die Voruntersuchung zuerst
+eingeleitet wurde.
+2 Bei Mittäterschaft ist die Strafbehörde zuständig, bei der die Voruntersuchung
+
+zuerst eingeleitet wurde.
+3 Für Anstifter und Gehilfen ist die Strafbehörde des Täters zuständig.
+
+Art. 3144
+
+Besonderer Gerichtsstand
+
+Der Oberauditor kann beim Vorliegen besonderer Gründe ausnahmsweise eine
+andere als die zuständige Strafbehörde mit der Verfolgung und Beurteilung eines
+Straffalles beauftragen.
+Art. 3245
+
+Streitiger Gerichtsstand
+
+Ist der Gerichtsstand zwischen militärischen Strafbehörden streitig, so entscheidet
+der Oberauditor endgültig.
 
 Zweiter Abschnitt: Ausstand von Gerichtspersonen
 Art. 33
@@ -573,14 +615,38 @@ a.
 
 in der Sache ein persönliches Interesse hat;
 
-b.25 mit einer Partei durch Ehe oder eingetragene Partnerschaft verbunden ist oder mit ihr eine faktische Lebensgemeinschaft führt;
-bbis.26 mit einer Partei in gerader Linie oder bis zum dritten Grade in der Seitenlinie verwandt oder verschwägert ist;
+b.46 mit einer Partei durch Ehe oder eingetragene Partnerschaft verbunden ist oder mit ihr eine faktische Lebensgemeinschaft führt;
+bbis.47 mit einer Partei in gerader Linie oder bis zum dritten Grade in der Seitenlinie verwandt oder verschwägert ist;
+
+43
+44
+45
+46
+47
+
+Fassung gemäss Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
+Fassung gemäss Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
+Fassung gemäss Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
+Fassung gemäss Anhang Ziff. 23 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+Eingefügt durch Anhang Ziff. 23 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+
+9
+
+322.1
+
+Militärstrafrechtspflege
+
 c.
 
 in der Sache schon als Mitglied einer administrativen oder richterlichen Behörde, als Justizbeamter, als Rechtsberater, Bevollmächtigter oder Anwalt einer Partei, als Sachverständiger oder Zeuge gehandelt hat;
 
-d.27 mit dem Anwalt einer Partei durch Ehe oder eingetragene Partnerschaft verbunden ist oder eine faktische Lebensgemeinschaft führt;
-dbis.28 mit dem Anwalt einer Partei in gerader Linie oder bis zum zweiten Grade
+d.48 mit dem Anwalt einer Partei durch Ehe oder eingetragene Partnerschaft verbunden ist oder eine faktische Lebensgemeinschaft führt;
+dbis.49 mit dem Anwalt einer Partei in gerader Linie oder bis zum zweiten Grade
 in der Seitenlinie verwandt oder verschwägert ist.
 Art. 34
 
@@ -606,27 +672,7 @@ so hat sie diesen dem Gericht möglichst frühzeitig, jedoch spätestens nach Er
 der Hauptverhandlung anzuzeigen. Bei Ablehnung (Art. 34) hat sie zu erklären, ob
 sie selbst ihren Ausstand verlange oder die Ablehnung den Parteien anheim stelle.
 Die Parteien erhalten eine kurze Frist, um die Ablehnung geltend zu machen.
-
-25
-26
-27
-28
-
-Fassung gemäss Anhang Ziff. 23 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-Eingefügt durch Anhang Ziff. 23 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-Fassung gemäss Anhang Ziff. 23 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-Eingefügt durch Anhang Ziff. 23 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-
-9
-
-322.1
 Art. 36
-
-Militärstrafrechtspflege
 
 Ausstandsbegehren
 
@@ -642,7 +688,22 @@ weiteres Beweisverfahren findet nicht statt.
 
 ein Ausstandsbegehren verspätet einreicht, kann verpflichtet werden, die
 dadurch verursachten Kosten zu tragen.
+
+48
+49
+
+10
+
+Fassung gemäss Anhang Ziff. 23 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+Eingefügt durch Anhang Ziff. 23 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+
+Militärstrafprozess
+
 Art. 37
+
+322.1
 
 Entscheid
 
@@ -684,14 +745,7 @@ Niederschrift einer Aussage an, wenn ihrem Wortlaut besondere Bedeutung zukommt.
 3 Das Protokoll der Hauptverhandlung wird vom Präsidenten und vom Gerichts-
 
 schreiber unterzeichnet. Im Übrigen gilt Artikel 38.
-
-10
-
-Militärstrafprozess
-
 Art. 40
-
-322.1
 
 Augenschein und Hausdurchsuchung
 
@@ -704,7 +758,13 @@ sind, wenn nötig, beizufügen.
 2 Die Protokolle werden von dem unterzeichnet, der die Massnahme durchgeführt
 
 hat.
+
+11
+
+322.1
 Art. 41
+
+Militärstrafrechtspflege
 
 Beschlagnahme und Verwahrung
 
@@ -728,7 +788,7 @@ Rechtsmittelinstanz und die Rechtsmittelfrist nennen.
 
 2 Entscheide und deren Vollzug sind in den Akten festzuhalten.
 
-Art. 4329
+Art. 4350
 
 Verwaltung der Akten
 
@@ -749,18 +809,7 @@ Rückgabe von Belegen
 
 Zu den Akten genommene Belege werden dem Berechtigten in der Regel erst nach
 rechtskräftiger Erledigung der Strafsache gegen Empfangsschein zurückgegeben.
-29
-
-Fassung gemäss Ziff. V 1 des BG vom 24. März 2000 über die Schaffung und die
-Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
-1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
-
-11
-
-322.1
 Art. 45
-
-Militärstrafrechtspflege
 
 Akteneinsicht
 
@@ -769,6 +818,18 @@ Akteneinsicht
 einer rechtskräftig erledigten Strafsache einsehen. Privatpersonen kann nur Einsicht
 gewährt werden, wenn sie ein schutzwürdiges Interesse glaubhaft machen und diesem keine höhern Interessen entgegenstehen.
 2 Der Oberauditor entscheidet über die Gewährung der Einsicht und deren Umfang.
+
+50
+
+12
+
+Fassung gemäss Ziff. V 1 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
+
+Militärstrafprozess
+
+322.1
 
 Fünfter Abschnitt: Fristen
 Art. 46
@@ -809,9 +870,6 @@ schriftlich unter Angabe der Beweismittel einzureichen. Die versäumte Rechtshan
 4 Gegen den ablehnenden Entscheid kann innert zehn Tagen von der schriftlichen
 
 Mitteilung an Beschwerde geführt werden:
-
-12
-
 a.
 
 gegen Entscheide des Untersuchungsrichters beim Präsidenten des Militärgerichts;
@@ -825,10 +883,6 @@ c.
 gegen Entscheide des Militärappellationsgerichts oder seines Präsidenten
 beim Militärkassationsgericht.
 
-Militärstrafprozess
-
-322.1
-
 Sechster Abschnitt: Öffentlichkeit und Sitzungspolizei
 Art. 48
 
@@ -839,10 +893,16 @@ Art. 48
 tungen und Abstimmungen.
 2 Das Gericht kann die Öffentlichkeit ausschliessen, soweit eine Gefährdung der
 
-Landesverteidigung, der Staatssicherheit, der öffentlichen Ordnung oder der Sittlichkeit zu befürchten ist oder das Interesse eines Beteiligten es erfordert. Es schliesst
+Landesverteidigung, der Staatssicherheit, der öffentlichen Ordnung oder der Sittlich13
+
+322.1
+
+Militärstrafrechtspflege
+
+keit zu befürchten ist oder das Interesse eines Beteiligten es erfordert. Es schliesst
 die Öffentlichkeit von den Verhandlungen aus, wenn überwiegende Interessen des
-Opfers dies erfordern.30 Das Opfer einer Straftat gegen die sexuelle Integrität kann
-verlangen, dass das Gericht die Öffentlichkeit von den Verhandlungen ausschliesst.31
+Opfers dies erfordern.51 Das Opfer einer Straftat gegen die sexuelle Integrität kann
+verlangen, dass das Gericht die Öffentlichkeit von den Verhandlungen ausschliesst.52
 3 Das Urteil wird öffentlich verkündet.
 4 Bild- und Tonaufnahmen im Gerichtssaal sind verboten. Das Gericht kann Aus-
 
@@ -858,10 +918,10 @@ Schluss der Sitzung in polizeilichen Gewahrsam nehmen lassen.
 2 Das Gericht kann denjenigen, der sich in der Sitzung ungebührlich verhält oder
 
 Anordnungen des Präsidenten missachtet, mit einer Ordnungsbusse bis zu
-500 Franken bestrafen.32 Dies schliesst eine Verfolgung für Straftaten nicht aus.
+500 Franken bestrafen.53 Dies schliesst eine Verfolgung für Straftaten nicht aus.
 3 Dem Untersuchungsrichter stehen die gleichen Befugnisse zu. Er kann eine Ord-
 
-nungsbusse bis zu 200 Franken verhängen.33
+nungsbusse bis zu 200 Franken verhängen.54
 Art. 50
 
 Sitzungslokal; Vollzugsorgan
@@ -873,11 +933,23 @@ vom Bund ersetzt.
 2 Die am Sitzungsort zuständige Polizeibehörde stellt auf Ersuchen des Präsidenten
 
 des Gerichts die nötigen Organe für den Vollzug seiner Anordnungen zur Verfügung, insbesondere für die Vorführung von Angeklagten und für die Aufrechterhaltung von Ruhe und Ordnung.
-30
-31
-32
 
-33
+Siebenter Abschnitt: Einvernahme des Beschuldigten; freies Geleit
+Art. 51
+
+Vorladung
+
+1 Der Beschuldigte wird zur Einvernahme in der Regel schriftlich vorgeladen. Er ist
+
+auf die gesetzlichen Folgen des Ausbleibens aufmerksam zu machen.
+
+51
+52
+53
+
+54
+
+14
 
 Fassung zweiter Satz gemäss Anhang 1 Ziff. II 12 der Strafprozessordnung vom
 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
@@ -890,23 +962,13 @@ Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revisi
 des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
 BBl 2007 8353).
 
-13
+Militärstrafprozess
 
 322.1
 
-Militärstrafrechtspflege
-
-Siebenter Abschnitt: Einvernahme des Beschuldigten; freies Geleit
-Art. 51
-
-Vorladung
-
-1 Der Beschuldigte wird zur Einvernahme in der Regel schriftlich vorgeladen. Er ist
-
-auf die gesetzlichen Folgen des Ausbleibens aufmerksam zu machen.
 2 Die Vorladung wird durch die Schweizerische Post, durch einen Angehörigen der
 
-Armee oder nötigenfalls durch Vermittlung einer zivilen Behörde zugestellt.34
+Armee oder nötigenfalls durch Vermittlung einer zivilen Behörde zugestellt.55
 3 Leistet der Beschuldigte der Vorladung keine Folge, so kann er vorgeführt werden.
 
 Der Vorführungsbefehl ist in der Regel schriftlich zu erteilen.
@@ -952,21 +1014,21 @@ oder die auferlegten Bedingungen nicht erfüllt hat.
 
 en Geleits aufmerksam zu machen.
 
-34
-
-14
+55
 
 Fassung gemäss Anhang Ziff. 9 des Postorganisationsgesetzes vom 30. April 1997,
 in Kraft seit 1. Jan. 1998 (AS 1997 2465; BBl 1996 III 1306).
 
-Militärstrafprozess
+15
 
 322.1
 
+Militärstrafrechtspflege
+
 Achter Abschnitt:
 Anhaltung; Vorläufige Festnahme; Untersuchungs- und
-Sicherheitshaft35
-Art. 5436
+Sicherheitshaft56
+Art. 5457
 
 Allgemeines Anhaltungsrecht
 
@@ -988,7 +1050,7 @@ die zur Verhaftung ausgeschrieben ist.
 
 übergeben. Nach Durchführung der nötigen Abklärungen ist sie sofort zu entlassen,
 sofern nicht die Voraussetzungen der vorläufigen Festnahme erfüllt sind.
-Art. 54a37
+Art. 54a58
 
 Polizeiliche Anhaltung
 
@@ -1009,7 +1071,7 @@ Fahrzeuge und Behältnisse öffnen.
 4 Zivile und militärische Polizeiorgane können Angehörige der Armee zur Mitwir-
 
 kung bei der Anhaltung einer auf frischer Tat ertappten Person auffordern.
-Art. 5538
+Art. 5559
 
 Vorläufige Festnahme
 
@@ -1018,11 +1080,12 @@ Vorläufige Festnahme
 Person vorläufig festnehmen, wenn sich auf Grund der Ermittlungen und nach der
 Befragung ergibt, dass die Voraussetzungen der Untersuchungshaft nach Artikel 56
 vorliegen.
+56
+57
+58
+59
 
-35
-36
-37
-38
+16
 
 Fassung gemäss Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
 (AS 2004 921; BBl 2002 7859).
@@ -1033,11 +1096,9 @@ Eingefügt durch Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
 Fassung gemäss Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
 (AS 2004 921; BBl 2002 7859).
 
-15
+Militärstrafprozess
 
 322.1
-
-Militärstrafrechtspflege
 
 2 Über jede Festnahme ist unverzüglich ein Protokoll aufzunehmen. Das Protokoll
 
@@ -1048,7 +1109,7 @@ richtigen oder benachrichtigen zu lassen und einen Rechtsbeistand über die vorl
 4 Für die Entschädigung für unzulässige vorläufige Festnahme gilt Artikel 117 Ab-
 
 satz 3 sinngemäss.
-Art. 55a39
+Art. 55a60
 
 Dauer der vorläufigen Festnahme
 
@@ -1067,8 +1128,8 @@ Untersuchungs- und Sicherheitshaft
 
 Gegen den Beschuldigten, gegen den die Voruntersuchung angeordnet wurde, darf
 ein Haftbefehl nur erlassen werden, wenn er eines Verbrechens oder Vergehens
-dringend verdächtig ist und Grund zur Annahme besteht:40
-a.41 dass er sich der Strafverfolgung oder der zu erwartenden Sanktion durch
+dringend verdächtig ist und Grund zur Annahme besteht:61
+a.62 dass er sich der Strafverfolgung oder der zu erwartenden Sanktion durch
 Flucht entziehen würde;
 b.
 
@@ -1084,15 +1145,13 @@ dass er, in Freiheit belassen, seine strafbare Tätigkeit fortsetzen würde.
 der Sicherheitshaft sowie über eine Flucht des Beschuldigten orientiert, es sei denn,
 es habe ausdrücklich darauf verzichtet. Die Orientierung über die Aufhebung der
 Haft kann unterbleiben, wenn der Beschuldigte dadurch einer ernsthaften Gefahr
-ausgesetzt würde.42
-39
-40
+ausgesetzt würde.63
+60
+61
 
-41
+62
 
-42
-
-16
+63
 
 Eingefügt durch Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
 (AS 2004 921; BBl 2002 7859).
@@ -1105,11 +1164,12 @@ seit 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975).
 Eingefügt durch Ziff. I 4 des BG vom 26. Sept. 2014 über das Informationsrecht des
 Opfers, in Kraft seit 1. Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
 
-Militärstrafprozess
-
-Art. 57
+17
 
 322.1
+Art. 57
+
+Militärstrafrechtspflege
 
 Haftbefehl
 
@@ -1173,12 +1233,13 @@ Sicherheitshaft nach der Verurteilung
 Wird gegen ein Urteil ein Rechtsmittel eingereicht, so entscheidet über die Anordnung oder Fortdauer der Sicherheitshaft der Präsident des Gerichts, welches das
 Urteil gefällt hat. Sind die Akten an die Rechtsmittelinstanz weitergeleitet, so entscheidet deren Präsident.
 
-17
+18
 
-322.1
+Militärstrafprozess
+
 Art. 61
 
-Militärstrafrechtspflege
+322.1
 
 Freiheitsbeschränkung
 
@@ -1204,8 +1265,8 @@ verwahren oder in anderer Weise sicherzustellen.
 2 Gegenstände und Unterlagen aus dem Verkehr einer Person mit ihrem Anwalt
 
 dürfen nicht beschlagnahmt werden, sofern dieser nach dem Anwaltsgesetz vom
-23. Juni 200043 zur Vertretung vor schweizerischen Gerichten berechtigt ist und im
-gleichen Sachzusammenhang nicht selber beschuldigt ist.44
+23. Juni 200064 zur Vertretung vor schweizerischen Gerichten berechtigt ist und im
+gleichen Sachzusammenhang nicht selber beschuldigt ist.65
 Art. 64
 
 Herausgabe von beschlagnahmten Gegenständen
@@ -1213,7 +1274,7 @@ und Vermögenswerten
 
 Wer einen mit Beschlag belegten Gegenstand oder Vermögenswert in seinem Gewahrsam hat, ist verpflichtet, diesen auf Verlangen herauszugeben. Verweigert er die
 Herausgabe, so wird er dazu gezwungen.
-Art. 6545
+Art. 6566
 
 Körperliche Untersuchung, Blutprobe, Abklärung
 des Geisteszustandes
@@ -1225,12 +1286,10 @@ digten oder Verdächtigen und die Entnahme einer Blutprobe durch einen Arzt ange
 
 aus wichtigen Gründen angeordnet werden.
 
-43
-44
+64
+65
 
-45
-
-18
+66
 
 SR 935.61
 Eingefügt durch Ziff. I 8 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013
@@ -1238,9 +1297,11 @@ Eingefügt durch Ziff. I 8 des BG vom 28. Sept. 2012 über die Anpassung von ver
 Gemäss Ziff. IV 2 des BG vom 23. März 1979 über den Schutz der persönlichen Geheimsphäre (AS 1979 1170; BBl 1976 I 529 II 1569) erhielten die ursprünglichen Art. 66–70
 die Nummern 65–69.
 
-Militärstrafprozess
+19
 
 322.1
+
+Militärstrafrechtspflege
 
 3 Zur Abklärung seines Geisteszustandes kann der Beschuldigte in eine geeignete
 
@@ -1261,7 +1322,7 @@ befinden.
 werden.
 4 Der Inhaber der Räume oder Gegenstände wird zur Durchsuchung beigezogen. Ist
 
-er abwesend, so ist bei Angehörigen der Armee ein Dienstkamerad, bei Zivilpersonen ein erwachsener Angehöriger oder Hausgenosse beizuziehen.46
+er abwesend, so ist bei Angehörigen der Armee ein Dienstkamerad, bei Zivilpersonen ein erwachsener Angehöriger oder Hausgenosse beizuziehen.67
 5 Findet die Durchsuchung bei einer Zivilperson statt, so ist wenn möglich eine
 
 Amtsperson der Gemeinde oder des Kantons beizuziehen.
@@ -1281,7 +1342,7 @@ solche darunter befinden, die für die Untersuchung von Bedeutung sind.
 heit zu geben, sich vor der Durchsuchung über ihren Inhalt auszusprechen. Erhebt er
 gegen die Durchsuchung Einspruch, so werden sie versiegelt und verwahrt. In diesem Falle entscheidet über die Zulässigkeit der Durchsuchung bis zur Hauptverhandlung der Präsident des zuständigen Militärgerichts, im Hauptverfahren das
 Gericht. Der Entscheid ist endgültig.
-Art. 6847
+Art. 6868
 
 Rückgabe oder Verwertung von beschlagnahmten Gegenständen
 und Vermögenswerten
@@ -1289,9 +1350,11 @@ und Vermögenswerten
 1 Beschlagnahmte Gegenstände und Vermögenswerte sind, sobald sie für das Straf-
 
 verfahren nicht mehr benötigt werden und sofern sie nicht der Einziehung unterliegen, dem Berechtigten zurückzugeben.
-46
+67
 
-47
+68
+
+20
 
 Fassung des zweiten Satzes gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen
 infolge der Revision des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009
@@ -1299,13 +1362,11 @@ infolge der Revision des AT MStG und weitere Anpassungen), in Kraft seit 1. Mär
 Fassung gemäss Anhang Ziff. 1 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979).
 
-19
+Militärstrafprozess
 
 322.1
 
-Militärstrafrechtspflege
-
-2 Die nach den Artikeln 51, 51a und 52 des MStG48 eingezogenen Gegenstände und
+2 Die nach den Artikeln 51, 51a und 52 des MStG69 eingezogenen Gegenstände und
 
 Vermögenswerte, die aufzubewahren, zu verwerten oder unbrauchbar zu machen
 sind, liefert der Richter nach rechtskräftiger Erledigung des Falles der zuständigen
@@ -1325,7 +1386,7 @@ Autopsie, Exhumierung
 Aus zwingenden Gründen können die Autopsie, der Aufschub der Bestattung, die
 Ausgrabung des Leichnams oder die Öffnung der Aschenurne angeordnet werden.
 
-Zehnter Abschnitt:49 Überwachung des Post- und Fernmeldeverkehrs
+Zehnter Abschnitt:70 Überwachung des Post- und Fernmeldeverkehrs
 Art. 70
 
 Voraussetzungen
@@ -1347,19 +1408,19 @@ die bisherigen Untersuchungshandlungen erfolglos geblieben sind oder die
 Ermittlungen sonst aussichtslos wären oder unverhältnismässig erschwert
 würden.
 
-2 Die Überwachung kann zur Verfolgung der in den folgenden Artikeln des MStG50
+2 Die Überwachung kann zur Verfolgung der in den folgenden Artikeln des MStG71
 
 aufgeführten Straftaten angeordnet werden: Artikel 86, 86a, 103 Ziffer 1, 106 Absätze 1 und 2, 108–114a, 115, 116, 121, 130–132, 134 Absatz 3, 135 Absätze 1, 2 und
 4, 137a, 137b, 141, 142, 151a–151d, 155, 156, 160 Absätze 1 und 2, 161 Ziffer 1,
-162, 164–169, 169a Ziffer 1, 170 Absatz 1, 171b, 172 und 177.51
+162, 164–169, 169a Ziffer 1, 170 Absatz 1, 171b, 172 und 177.72
+3 Wird die Beurteilung einer der zivilen Gerichtsbarkeit unterstehenden Straftat der
 
-48
-49
+militärischen Gerichtsbarkeit übertragen, so kann die Überwachung des Post- und
+69
+70
 
-50
-51
-
-20
+71
+72
 
 SR 321.0
 Eingefügt durch Ziff. IV 3 des BG vom 23. März 1979 über den Schutz der persönlichen
@@ -1371,14 +1432,13 @@ Fassung gemäss Anhang 2 Ziff. 4 des BB vom 18. Dez. 2015 über die Genehmigung 
 die Umsetzung des Internationalen Übereinkommens zum Schutz aller Personen vor dem
 Verschwindenlassen, in Kraft seit 1. Jan. 2017 (AS 2016 4687; BBl 2014 453).
 
-Militärstrafprozess
+21
 
 322.1
 
-3 Wird die Beurteilung einer der zivilen Gerichtsbarkeit unterstehenden Straftat der
+Militärstrafrechtspflege
 
-militärischen Gerichtsbarkeit übertragen, so kann die Überwachung des Post- und
-Fernmeldeverkehrs auch zur Verfolgung der in Artikel 269 Absatz 2 der Strafprozessordnung vom 5. Oktober 200752 (StPO) aufgeführten Straftaten angeordnet
+Fernmeldeverkehrs auch zur Verfolgung der in Artikel 269 Absatz 2 der Strafprozessordnung vom 5. Oktober 200773 (StPO) aufgeführten Straftaten angeordnet
 werden.
 Art. 70a
 
@@ -1433,17 +1493,18 @@ durch den Präsidenten des Militärkassationsgerichts.
 Fernmeldeanschluss wechselt, so kann der Präsident des Militärkassationsgerichts
 ausnahmsweise die Überwachung aller identifizierten Anschlüsse bewilligen, über
 welche die zu überwachende Person ihren Fernmeldeverkehr abwickelt, ohne dass
-52
+jedes Mal eine Genehmigung im Einzelfall nötig ist (Rahmenbewilligung). Der
+
+73
+
+22
 
 SR 312.0
 
-21
+Militärstrafprozess
 
 322.1
 
-Militärstrafrechtspflege
-
-jedes Mal eine Genehmigung im Einzelfall nötig ist (Rahmenbewilligung). Der
 Untersuchungsrichter unterbreitet dem Präsidenten des Militärkassationsgerichts
 monatlich und nach Abschluss der Überwachung einen Bericht zur Genehmigung.
 3 Erfordert die Überwachung eines Anschlusses im Rahmen einer Rahmenbewilli-
@@ -1503,13 +1564,11 @@ der Akten oder weitere Abklärungen verlangen.
 3 Der Präsident des Militärkassationsgerichts eröffnet den Entscheid unverzüglich
 
 dem Untersuchungsrichter sowie dem Dienst für die Überwachung des Post- und
-Fernmeldeverkehrs nach Artikel 2 des Bundesgesetzes vom 6. Oktober 200053
+Fernmeldeverkehrs nach Artikel 2 des Bundesgesetzes vom 6. Oktober 200074
 betreffend die Überwachung des Post- und Fernmeldeverkehrs.
 4 Die Genehmigung äussert sich ausdrücklich darüber, ob:
 
-53
-
-22
+74
 
 a.
 
@@ -1521,9 +1580,11 @@ Direktschaltungen zulässig sind.
 
 SR 780.1
 
-Militärstrafprozess
+23
 
 322.1
+
+Militärstrafrechtspflege
 
 5 Der Präsident des Militärkassationsgerichts erteilt die Genehmigung für höchstens
 
@@ -1586,11 +1647,11 @@ beschuldigt wird, können verwendet werden, wenn die Voraussetzungen für eine
 
 die Überwachung an und leitet das Genehmigungsverfahren ein.
 
-23
+24
+
+Militärstrafprozess
 
 322.1
-
-Militärstrafrechtspflege
 
 4 Aufzeichnungen, die nicht als Zufallsfunde verwendet werden dürfen, sind von den
 
@@ -1628,9 +1689,9 @@ Personen, deren Fernmeldeanschluss oder Postadresse überwacht wurde oder die de
 zehn Tagen nach der Mitteilung beim Militärkassationsgericht Beschwerde wegen
 fehlender Rechtsmässigkeit oder Unverhältnismässigkeit führen.
 
-Zehnter a Abschnitt:54
+Zehnter a Abschnitt:75
 Überwachung mit technischen Überwachungsgeräten
-Art. 7155
+Art. 7176
 
 Überwachung mit technischen Überwachungsgeräten
 
@@ -1641,16 +1702,15 @@ führten Straftaten technische Überwachungsgeräte einsetzen.
 
 Handlung der militärischen Gerichtsbarkeit übertragen, so kann die Überwachung
 mit technischen Überwachungsgeräten auch zur Verfolgung der in Artikel 269
-Absatz 2 StPO56 aufgeführten Straftaten angeordnet werden.
+Absatz 2 StPO77 aufgeführten Straftaten angeordnet werden.
 3 Der Einsatz bedarf der Genehmigung durch den Präsidenten des Militärkassations-
 
 gerichts.
-54
-55
 
-56
+75
+76
 
-24
+77
 
 Eingefügt durch Anhang 1 Ziff. II 12 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
 seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
@@ -1660,11 +1720,13 @@ Ziff. II 12 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011
 (AS 2010 1881; BBl 2006 1085).
 SR 312.0
 
-Militärstrafprozess
-
-Art. 71a57
+25
 
 322.1
+
+Militärstrafrechtspflege
+
+Art. 71a78
 
 Zweck des Einsatzes
 
@@ -1682,7 +1744,7 @@ c.
 
 den Standort von Personen oder Sachen festzustellen.
 
-Art. 71b58
+Art. 71b79
 
 Voraussetzung und Durchführung
 
@@ -1708,17 +1770,19 @@ der in Artikel 75 Buchstabe b genannten Berufsgruppe angehört.
 3 Im Übrigen richtet sich der Einsatz technischer Überwachungsgeräte nach den
 
 Artikeln 70–70j.
-Art. 71c59
+Art. 71c80
 
 Beschwerde
 
 Beschuldigte Personen und Personen, deren Räumlichkeiten oder Fahrzeuge überwacht wurden, können innert zehn Tagen nach der Mitteilung beim Militärkassationsgericht Beschwerde wegen fehlender Rechtmässigkeit oder Unverhältnismässigkeit führen.
-Art. 7260
+Art. 7281
 
-57
-58
-59
-60
+78
+79
+80
+81
+
+26
 
 Eingefügt durch Anhang 1 Ziff. II 12 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
 seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
@@ -1730,16 +1794,14 @@ Eingefügt durch Ziff. IV 3 des BG vom 23. März 1979 über den Schutz der pers�
 Geheimsphäre (AS 1979 1170; BBl 1976 I 529 II 1569). Aufgehoben durch Anhang
 Ziff. 3 des BG vom 6. Okt. 2000 betreffend die Überwachung des Post- und Fernmeldeverkehrs, mit Wirkung seit 1. Jan. 2002 (AS 2001 3096; BBl 1998 4241).
 
-25
+Militärstrafprozess
 
 322.1
 
-Militärstrafrechtspflege
+Art. 72a82
 
-Art. 72a61
-
-Zehnter b Abschnitt:62 Verdeckte Ermittlung
-Art. 7363
+Zehnter b Abschnitt:83 Verdeckte Ermittlung
+Art. 7384
 
 Begriff
 
@@ -1773,21 +1835,19 @@ würden.
 
 Handlung der militärischen Gerichtsbarkeit übertragen, so kann die Überwachung
 mit technischen Überwachungsgeräten auch zur Verfolgung der in Artikel 286
-Absatz 2 StPO64 aufgeführten Straftaten angeordnet werden.
+Absatz 2 StPO85 aufgeführten Straftaten angeordnet werden.
 Art. 73b
 
 Anforderungen an die eingesetzten Personen
 
 1 Als verdeckte Ermittlerinnen oder Ermittler können eingesetzt werden:
 
-61
+82
 
-62
-63
+83
+84
 
-64
-
-26
+85
 
 a.
 
@@ -1810,9 +1870,11 @@ vom 14. Dez. 2012 über die verdeckte Ermittlung und Fahndung, in Kraft seit 1. 
 (AS 2013 1051; BBl 2012 5591 5609).
 SR 312.0
 
-Militärstrafprozess
+27
 
 322.1
+
+Militärstrafrechtspflege
 
 2 Als Führungspersonen dürfen nur Angehörige eines Polizeikorps eingesetzt wer-
 
@@ -1824,11 +1886,11 @@ Art. 73c
 
 Legende und Zusicherung der Anonymität
 
-1 Die Polizei stattet verdeckte Ermittlerinnen oder Ermittler mit einer Legende aus.65
+1 Die Polizei stattet verdeckte Ermittlerinnen oder Ermittler mit einer Legende aus.86
 2 Der Untersuchungsrichter kann verdeckten Ermittlerinnen oder Ermittlern zusi-
 
 chern, dass ihre wahre Identität auch dann nicht preisgegeben wird, wenn sie in
-einem Gerichtsverfahren als Auskunftspersonen oder Zeuginnen oder Zeugen auftreten.66
+einem Gerichtsverfahren als Auskunftspersonen oder Zeuginnen oder Zeugen auftreten.87
 3 Begehen
 
 verdeckte Ermittlerinnen oder Ermittler während ihres Einsatzes eine
@@ -1877,20 +1939,19 @@ Personen einzusetzen, die über keine polizeiliche Ausbildung verfügen.
 
 mehrmals um jeweils sechs Monate verlängert werden. Ist eine Verlängerung notwendig, so stellt der Untersuchungsrichter vor Ablauf der bewilligten Dauer einen
 begründeten Verlängerungsantrag.
+86
+87
 
-65
-66
+28
 
 Fassung gemäss Ziff. II des BG vom 14. Dez. 2012 über die verdeckte Ermittlung und
 Fahndung, in Kraft seit 1. Mai 2013 (AS 2013 1051; BBl 2012 5591 5609).
 Fassung gemäss Ziff. II des BG vom 14. Dez. 2012 über die verdeckte Ermittlung und
 Fahndung, in Kraft seit 1. Mai 2013 (AS 2013 1051; BBl 2012 5591 5609).
 
-27
+Militärstrafprozess
 
 322.1
-
-Militärstrafrechtspflege
 
 6 Wird die Genehmigung nicht erteilt oder wurde keine Genehmigung eingeholt, so
 
@@ -1956,12 +2017,11 @@ ordneter Bedeutung sein.
 
 erforderlich, dürfen sie zur Anbahnung des Hauptgeschäftes Probekäufe
 tätigen oder ihre wirtschaftliche Leistungsfähigkeit dokumentieren.
-
-28
-
-Militärstrafprozess
+29
 
 322.1
+
+Militärstrafrechtspflege
 
 4 Überschreitet eine verdeckte Ermittlerin oder ein verdeckter Ermittler das Mass der
 zulässigen Einwirkung, so ist dies bei der Zumessung der Strafe für die beeinflusste
@@ -1973,7 +2033,7 @@ Einsatz bei der Verfolgung von Delikten gegen
 das Betäubungsmittelgesetz
 
 Verdeckte Ermittlerinnen und Ermittler sind nicht nach den Artikeln 19 sowie 20–22
-des Betäubungsmittelgesetzes vom 3. Oktober 195167 strafbar, soweit sie im Rahmen
+des Betäubungsmittelgesetzes vom 3. Oktober 195188 strafbar, soweit sie im Rahmen
 einer genehmigten verdeckten Ermittlung handeln.
 Art. 73j
 
@@ -2026,17 +2086,17 @@ den Fällen nach Absatz 1 Buchstaben a und c die Beendigung des Einsatzes mit.
 3 Bei der Beendigung ist darauf zu achten, dass weder die verdeckte Ermittlerin oder
 
 der verdeckte Ermittler noch in die Ermittlung einbezogene Dritte einer abwendbaren Gefahr ausgesetzt werden.
-67
+88
+
+30
 
 SR 812.121
 
-29
-
-322.1
-
-Militärstrafrechtspflege
+Militärstrafprozess
 
 Art. 73m
+
+322.1
 
 Mitteilung
 
@@ -2062,7 +2122,7 @@ Beschwerde
 Personen, gegen die verdeckt ermittelt wurde, können innert zehn Tagen nach der
 Mitteilung beim Militärkassationsgericht Beschwerde wegen fehlender Rechtmässigkeit oder Unverhältnismässigkeit führen.
 
-Zehnter c Abschnitt:68 Verdeckte Fahndung
+Zehnter c Abschnitt:89 Verdeckte Fahndung
 Art. 73o
 
 Begriff
@@ -2093,18 +2153,18 @@ die bisherigen Ermittlungs- oder Untersuchungshandlungen erfolglos geblieben sin
 
 bedarf ihre Fortsetzung der Genehmigung durch den Untersuchungsrichter.
 
-68
-
-30
+89
 
 Eingefügt durch Ziff. II des BG vom 14. Dez. 2012 über die verdeckte Ermittlung und
 Fahndung, in Kraft seit 1. Mai 2013 (AS 2013 1051; BBl 2012 5591 5609).
 
-Militärstrafprozess
-
-Art. 73q
+31
 
 322.1
+
+Militärstrafrechtspflege
+
+Art. 73q
 
 Anforderungen an die eingesetzten Personen und Durchführung
 
@@ -2144,8 +2204,8 @@ verdeckte Fahnder keiner abwendbaren Gefahr ausgesetzt wird.
 
 kel 73m Absatz 1 und 73n sinngemäss.
 
-Elfter Abschnitt69: Zeugen und Auskunftspersonen70
-Art. 7471
+Elfter Abschnitt90: Zeugen und Auskunftspersonen91
+Art. 7492
 
 Zeugnispflicht
 
@@ -2156,10 +2216,12 @@ Zeugnisverweigerung
 
 Das Zeugnis können verweigern:
 
-69
+90
 
-70
-71
+91
+92
+
+32
 
 Gemäss Ziff. IV 4–5 des BG vom 23. März 1979 über den Schutz der persönlichen
 Geheimsphäre (AS 1979 1170; BBl 1976 I 529 II 1569) erhielten die ursprünglichen
@@ -2169,21 +2231,19 @@ Fassung gemäss Anhang 1 Ziff. II 12 der Strafprozessordnung vom 5. Okt. 2007, i
 seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 Gemäss Ziff. IV 4–5 des BG vom 23. März 1979 über den Schutz der persönlichen Geheimsphäre (AS 1979 1170; BBl 1976 I 529 II 1569) erhielten die ursprünglichen Abschnitte 10–14 die Nrn. 11-15 und die ursprünglichen Art. 71–218 die Nrn. 74–221.
 
-31
+Militärstrafprozess
 
 322.1
 
-Militärstrafrechtspflege
-
-a.72 Ehegatten, auch wenn die Ehe geschieden ist, eingetragene Partnerinnen oder
+a.93 Ehegatten, auch wenn die Ehe geschieden ist, eingetragene Partnerinnen oder
 Partner, auch wenn die eingetragene Partnerschaft aufgelöst ist, sowie Personen, mit denen der Beschuldigte oder Verdächtige eine faktische Lebensgemeinschaft führt;
-abis.73 Verwandte und Verschwägerte in gerader Linie von Beschuldigten oder
+abis.94 Verwandte und Verschwägerte in gerader Linie von Beschuldigten oder
 Verdächtigen, deren Geschwister, Schwäger und Schwägerinnen, Pflegeund Stiefkinder, Pflege- und Stiefeltern sowie Stiefgeschwister;
-b.74 Geistliche, Anwälte, Notare, Ärzte, Zahnärzte, Chiropraktoren, Apotheker,
+b.95 Geistliche, Anwälte, Notare, Ärzte, Zahnärzte, Chiropraktoren, Apotheker,
 Hebammen, Psychologen sowie deren berufliche Hilfspersonen über Geheimnisse, die ihnen aufgrund ihres Berufs anvertraut worden sind oder die
 sie bei ihrer Berufstätigkeit wahrgenommen haben; soweit sie vom Berechtigten von der Geheimhaltung entbunden werden, haben sie auszusagen,
 wenn nicht das Interesse an der Geheimhaltung überwiegt;
-c.75 Personen, die nach glaubwürdiger Angabe sich selbst oder einen unter Buchstabe a oder abis genannten Angehörigen der Gefahr einer strafrechtlichen
+c.96 Personen, die nach glaubwürdiger Angabe sich selbst oder einen unter Buchstabe a oder abis genannten Angehörigen der Gefahr einer strafrechtlichen
 Verfolgung oder eines schweren Nachteils, insbesondere für Ehre und Vermögen, aussetzen würden; Personen, denen nach den Artikeln 98b–98d die
 Wahrung ihrer Anonymität zugesichert worden ist, können ihre Aussage
 nicht unter Hinweis auf die Gefahr, identifiziert zu werden, verweigern.
@@ -2204,19 +2264,17 @@ Dienst- und Amtsgeheimnis
 
 1 Soll ein Zeuge über Tatsachen aussagen, die unter das Dienstgeheimnis (Art. 77
 
-MStG76) fallen, so hat der Richter vorerst bei der zuständigen Dienststelle die Befreiung von dieser Pflicht zu erwirken.
+MStG97) fallen, so hat der Richter vorerst bei der zuständigen Dienststelle die Befreiung von dieser Pflicht zu erwirken.
 2 Ein Beamter darf nur mit Zustimmung seiner vorgesetzten Behörde über ein Amts-
 
-geheimnis (Art. 320 StGB77) als Zeuge einvernommen oder zur Herausgabe von
+geheimnis (Art. 320 StGB98) als Zeuge einvernommen oder zur Herausgabe von
 Amtsakten angehalten werden. Im Übrigen gelten das eidgenössische und das kantonale Verwaltungsrecht.
-72
-73
-74
-75
-76
-77
-
-32
+93
+94
+95
+96
+97
+98
 
 Fassung gemäss Anhang Ziff. 23 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
 seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
@@ -2229,11 +2287,12 @@ seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 SR 321.0
 SR 311.0
 
-Militärstrafprozess
-
-Art. 78
+33
 
 322.1
+Art. 78
+
+Militärstrafrechtspflege
 
 Vorladung
 
@@ -2281,29 +2340,28 @@ Widerrechtliche Zeugnisverweigerung
 
 1 Verweigert ein Zeuge ohne gesetzlichen Grund die Aussage oder entzieht er sich
 
-der Zeugnispflicht, so kann er mit Ordnungsbusse bis zu 500 Franken bestraft werden. Bei andauernder Weigerung ist ihm unter Hinweis auf Artikel 292 StGB78 die
-Bestrafung wegen Ungehorsams gegen eine amtliche Verfügung mit Busse anzudrohen.79
+der Zeugnispflicht, so kann er mit Ordnungsbusse bis zu 500 Franken bestraft werden. Bei andauernder Weigerung ist ihm unter Hinweis auf Artikel 292 StGB99 die
+Bestrafung wegen Ungehorsams gegen eine amtliche Verfügung mit Busse anzudrohen.100
 2 Bleibt der Zeuge trotz Androhung bei seiner Weigerung, so wird er bei der zivilen
 
 Strafbehörde verzeigt.
 3 Der Zeuge trägt die durch seine Weigerung verursachten Kosten.
 4 Entschädigungsbegehren Dritter bleiben vorbehalten.
+99
+100
 
-78
-79
+34
 
 SR 311.0
 Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
 des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
 BBl 2007 8353).
 
-33
-
-322.1
-
-Militärstrafrechtspflege
+Militärstrafprozess
 
 Art. 83
+
+322.1
 
 Entschädigung
 
@@ -2335,33 +2393,32 @@ auch für die Auskunftsperson.
 
 schriften des Bundesrates entschädigt werden.
 
-Elfter a Abschnitt:80 Opfer und ihre Angehörigen
-Art. 84a81
+Elfter a Abschnitt:101 Opfer und ihre Angehörigen
+Art. 84a102
 
 Grundsatz
 
-1 Die Hilfe an Opfer von Straftaten, auch von solchen, die nach dem MStG82 zu
+1 Die Hilfe an Opfer von Straftaten, auch von solchen, die nach dem MStG103 zu
 
-beurteilen sind, richtet sich nach dem Opferhilfegesetz vom 23. März 200783 (OHG),
-soweit nicht die besonderen Verfahrensbestimmungen dieses Gesetzes zur Anwendung kommen.
+beurteilen sind, richtet sich nach dem Opferhilfegesetz vom 23. März 2007104
+(OHG), soweit nicht die besonderen Verfahrensbestimmungen dieses Gesetzes zur
+Anwendung kommen.
 2 Dieser Abschnitt findet auf Angehörige des Opfers im Sinne von Artikel 1 Ab-
 
 satz 2 des OHG, denen zivilrechtliche Ansprüche gegenüber dem Täter oder der
 Täterin zustehen, sinngemäss Anwendung.
 Art. 84b
 
-Information des Opfers und Meldung84
+Information des Opfers und Meldung105
 
 1 Die Behörde informiert das Opfer bei der ersten Gelegenheit über:
 
-80
+101
 
-81
-82
-83
-84
-
-34
+102
+103
+104
+105
 
 Ursprünglich Abschnitt 11bis. Eingefügt durch Anhang Ziff. 2 des Opferhilfegesetzes vom
 23. März 2007 (AS 2008 1607; BBl 2005 7165), mit Ausnahme von Art. 84a eingefügt
@@ -2375,9 +2432,11 @@ SR 312.5
 Fassung gemäss Ziff. I 4 des BG vom 26. Sept. 2014 über das Informationsrecht des
 Opfers, in Kraft seit 1. Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
 
-Militärstrafprozess
+35
 
 322.1
+
+Militärstrafrechtspflege
 
 a.
 
@@ -2391,7 +2450,7 @@ c.
 
 die Frist für die Einreichung von Gesuchen um Entschädigung und Genugtuung;
 
-d.85 das Recht nach Artikel 92a StGB, zu verlangen, über Entscheide und Tatsachen zum Straf- und Massnahmenvollzug der verurteilten Person informiert zu werden.
+d.106 das Recht nach Artikel 92a StGB, zu verlangen, über Entscheide und Tatsachen zum Straf- und Massnahmenvollzug der verurteilten Person informiert zu werden.
 2 Sie übermittelt Name und Adresse des Opfers einer Beratungsstelle, sofern es
 
 damit einverstanden ist.
@@ -2415,14 +2474,13 @@ notwendig ist oder das Opfer zustimmt.
 wenn das Opfer dies verlangt. In diesem Fall tragen sie dem Anspruch der beschuldigten Person auf rechtliches Gehör in anderer Weise Rechnung. Eine Gegenüberstellung kann angeordnet werden, wenn der Anspruch der beschuldigten Person auf
 rechtliches Gehör nicht auf andere Weise gewährleistet werden kann oder wenn ein
 überwiegendes Interesse der Strafverfolgung sie zwingend erfordert.
-Art. 84d86
+Art. 84d107
 
 Opfer von Straftaten gegen die sexuelle Integrität
 
 Das Opfer von Straftaten gegen die sexuelle Integrität kann verlangen, dass:
 
-85
-86
+106
 
 a.
 
@@ -2439,16 +2497,16 @@ Geschlechts erfolgt, wenn dies ohne ungebührliche Verzögerung des Verfahrens m
 
 Eingefügt durch Ziff. I 4 des BG vom 26. Sept. 2014 über das Informationsrecht des
 Opfers, in Kraft seit 1. Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
-Fassung gemäss Anhang Ziff. II 10 des Strafbehördenorganisationsgesetzes vom
+107 Fassung gemäss Anhang Ziff. II 10 des Strafbehördenorganisationsgesetzes vom
 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 
-35
+36
 
-322.1
-
-Militärstrafrechtspflege
+Militärstrafprozess
 
 d.
+
+322.1
 
 eine Gegenüberstellung gegen seinen Willen nur angeordnet wird, wenn der
 Anspruch der beschuldigten Person auf rechtliches Gehör nicht auf andere
@@ -2496,7 +2554,7 @@ Zivilansprüche
 
 1 Soweit der Bund für erlittenen Schaden gestützt auf Artikel 135 des Militärgesetzes
 
-vom 3. Februar 199587 nicht haftet, kann das Opfer zivilrechtliche Ansprüche nach
+vom 3. Februar 1995108 nicht haftet, kann das Opfer zivilrechtliche Ansprüche nach
 Artikel 163 vor den Militärgerichten geltend machen. Es übt in diesem Umfang
 Parteirechte aus.
 2 Ist das Opfer nicht legitimiert, zivilrechtliche Ansprüche nach Absatz 1 vor den
@@ -2513,15 +2571,16 @@ Besondere Massnahmen zum Schutz von Kindern
 
 nahme oder Gegenüberstellung weniger als 18 Jahre alt ist.
 2 Die erste Einvernahme des Kindes hat so rasch als möglich stattzufinden.
-87
 
-36
+108
 
 SR 510.10
 
-Militärstrafprozess
+37
 
 322.1
+
+Militärstrafrechtspflege
 
 3 Die Behörde kann die Vertrauensperson vom Verfahren ausschliessen, wenn diese
 
@@ -2591,11 +2650,11 @@ Sachverständige
 Untersuchungsrichter oder das Gericht Sachverständige beiziehen. Ihre Aufgabe ist
 zu umschreiben.
 
-37
+38
+
+Militärstrafprozess
 
 322.1
-
-Militärstrafrechtspflege
 
 2 Den Sachverständigen ist Einsicht in die Akten zu gewähren und das Recht einzu-
 
@@ -2604,7 +2663,8 @@ Art. 86
 
 Schweigepflicht
 
-Die Sachverständigen unterstehen dem Amtsgeheimnis nach Artikel 320 des StGB88.
+Die Sachverständigen unterstehen dem Amtsgeheimnis nach Artikel 320 des
+StGB109.
 Art. 87
 
 Ernennung
@@ -2647,18 +2707,16 @@ Art. 92
 Neue Begutachtung
 
 Ist ein Gutachten mangelhaft oder besteht zwischen mehreren Gutachten ein Widerspruch, so kann der Richter eine Ergänzung des Gutachtens oder eine neue Begutachtung durch die gleichen oder andere Sachverständige anordnen.
-
-88
-
-38
+109
 
 SR 311.0
 
-Militärstrafprozess
-
-Art. 93
+39
 
 322.1
+Art. 93
+
+Militärstrafrechtspflege
 
 Entschädigung
 
@@ -2695,7 +2753,7 @@ Art. 96
 Schweigepflicht
 
 Dolmetscher und Übersetzer unterstehen dem Amtsgeheimnis nach Artikel 320 des
-StGB89.
+StGB110.
 Art. 97
 
 Straffolgen bei falscher Übersetzung
@@ -2708,18 +2766,18 @@ Ausstand
 Für Dolmetscher und Übersetzer gelten sinngemäss die Bestimmungen über den
 Ausstand von Gerichtspersonen.
 
-89
+110
+
+40
 
 SR 311.0
 
-39
+Militärstrafprozess
 
 322.1
 
-Militärstrafrechtspflege
-
-Vierzehnter a Abschnitt:90 Schutz von Verfahrensbeteiligten
-Art. 98a91
+Vierzehnter a Abschnitt:111 Schutz von Verfahrensbeteiligten
+Art. 98a112
 
 Grundsatz
 
@@ -2733,9 +2791,9 @@ Zusicherung der Anonymitätswahrung
 1. Voraussetzungen
 
 Zeugen oder Auskunftspersonen kann auf Gesuch hin oder von Amtes wegen gegenüber Personen, die ihnen Schaden zufügen könnten, die Anonymitätswahrung zugesichert werden, wenn:
-a.92 Gegenstand des Verfahrens Straftaten sind, die mit mehr als fünf Jahren
+a.113 Gegenstand des Verfahrens Straftaten sind, die mit mehr als fünf Jahren
 Freiheitsstrafe bedroht sind; und
-b.93 glaubhaft erscheint, dass sie durch die Aussage sich selbst oder Angehörige
+b.114 glaubhaft erscheint, dass sie durch die Aussage sich selbst oder Angehörige
 nach Artikel 75 Buchstabe a oder abis der ernsthaften Gefahr aussetzen würden, in den strafrechtlich geschützten Rechtsgütern schwer beeinträchtigt zu
 werden.
 Art. 98c
@@ -2756,27 +2814,23 @@ im Verfahren nicht verwendet werden; die entsprechenden Protokolle werden aus
 den Strafakten entfernt, bis zum rechtskräftigen Abschluss des Verfahrens separat
 unter Verschluss gehalten und danach vernichtet. Eine Einvernahme durch das
 
-90
-91
-92
-
-93
-
-40
+111
 
 Eingefügt durch Ziff. I des BG vom 19. Dez. 2003, in Kraft seit 1. Juni 2004
 (AS 2004 2691; BBl 2003 767).
-Fassung gemäss Anhang Ziff. 23 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+112 Fassung gemäss Anhang Ziff. 23 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
 seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
+113 Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
 des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
 BBl 2007 8353).
-Fassung gemäss Anhang Ziff. 23 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+114 Fassung gemäss Anhang Ziff. 23 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
 seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 
-Militärstrafprozess
+41
 
 322.1
+
+Militärstrafrechtspflege
 
 Gericht unter Zusicherung der Anonymitätswahrung ist vor der Erteilung der Genehmigung nicht zulässig.
 4 Ist die Genehmigung durch den Präsidenten des Militärkassationsgerichts erteilt, so
@@ -2839,11 +2893,11 @@ Personen zu verhindern.
 Unterstützungs- oder Schutzmassnahmen zu Gunsten der einzuvernehmenden Person können angeordnet werden, soweit sie keine Beschränkung der
 Parteirechte nach sich ziehen.
 
-41
+42
+
+Militärstrafprozess
 
 322.1
-
-Militärstrafrechtspflege
 
 Fünfzehnter Abschnitt: Verteidiger
 Art. 99
@@ -2852,12 +2906,12 @@ Zulassung; Verpflichtung
 
 1 Als Verteidiger können Schweizerbürger auftreten, die über ein kantonales An-
 
-waltspatent verfügen und im Anwaltsregister eingetragen sind.94
+waltspatent verfügen und im Anwaltsregister eingetragen sind.115
 2 Jeder Angehörige der Armee, der einem Truppenkörper oder einer Formation, für
 
 die das Gericht zuständig ist, angehört und der über ein kantonales Anwaltspatent
 verfügt und im Anwaltsregister eingetragen ist, ist verpflichtet, auf Anordnung des
-Präsidenten des Gerichts die amtliche Verteidigung zu übernehmen.95
+Präsidenten des Gerichts die amtliche Verteidigung zu übernehmen.116
 3 Die Militärgerichte erstellen jährlich eine Liste der amtlichen Verteidiger.
 4 In Strafverfahren, in denen der Sachverhalt mit Rücksicht auf die Landesverteidi-
 
@@ -2885,24 +2939,22 @@ und der übrigen befragten Personen werden in einem Protokoll festgehalten.
 
 der Voruntersuchung zuständig ist, muss ohne Verzug Bericht erstattet werden.
 
-94
-
-95
-
-42
+115
 
 Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
 des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
 BBl 2007 8353).
-Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
+116 Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
 des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
 BBl 2007 8353).
 
-Militärstrafprozess
-
-Art. 101
+43
 
 322.1
+
+Militärstrafrechtspflege
+
+Art. 101
 
 Zuständigkeit für die Anordnung der vorläufigen Beweisaufnahme
 und der Voruntersuchung
@@ -2920,7 +2972,7 @@ b.
 in Truppendiensten:
 1. im Bataillonsverband: der Bataillonskommandant,
 2. bei kleineren, selbständig im Dienst befindlichen Formationen: der betreffende Kommandant,
-3. in den übrigen Fällen: der Kommandant der Truppe oder des Stabes.96
+3. in den übrigen Fällen: der Kommandant der Truppe oder des Stabes.117
 
 2 Ordnet der Kommandant nach der vom Untersuchungsrichter durchgeführten vor-
 
@@ -2949,7 +3001,7 @@ Ungewissheit darüber besteht, ob eine strafbare Handlung disziplinarisch oder m
 2 Bei Tötung oder erheblicher Verletzung von Militär- oder Zivilpersonen sowie bei
 
 schweren Sachschäden ist eine vorläufige Beweisaufnahme auch dann anzuordnen,
-wenn keine strafbare Handlung vorliegt.97
+wenn keine strafbare Handlung vorliegt.118
 Art. 103
 
 Voraussetzungen und Zweck der Voruntersuchung
@@ -2961,21 +3013,20 @@ Erledigung ausser Betracht, so ist die Voruntersuchung anzuordnen.
 
 liegt. Es sind alle Umstände der Tat abzuklären, die für das richterliche Urteil oder
 für die Einstellung des Verfahrens von Bedeutung sein können.
-96
-97
+117
 
 Fassung gemäss Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
 (AS 2004 921; BBl 2002 7859).
-Fassung gemäss Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
+118 Fassung gemäss Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
 (AS 2004 921; BBl 2002 7859).
 
-43
+44
 
-322.1
-
-Militärstrafrechtspflege
+Militärstrafprozess
 
 Art. 104
+
+322.1
 
 Verfahren bei der vorläufigen Beweisaufnahme
 
@@ -2998,12 +3049,12 @@ c.
 
 dem Verfahren keine weitere Folge zu geben.
 
-3 Dem Opfer im Sinne von Artikel 1 Absatz 1 des OHG98 ist vor dem Abschluss der
+3 Dem Opfer im Sinne von Artikel 1 Absatz 1 des OHG119 ist vor dem Abschluss der
 
 vorläufigen Beweisaufnahme Gelegenheit zu geben, die gerichtliche Beurteilung zu
 verlangen. Verlangt das Opfer die gerichtliche Beurteilung, so beantragt der Untersuchungsrichter die Anordnung der Voruntersuchung. Wird sein Antrag abgelehnt,
 so unterbreitet er die Akten dem Oberauditor zum Entscheid gemäss Artikel 101
-Absatz 2.99
+Absatz 2.120
 Art. 105
 
 Untersuchungsbefehl
@@ -3019,37 +3070,8 @@ tige oder Beschuldigte genau zu bezeichnen.
 3 Besteht Zweifel über die Zuständigkeit, so trifft der Untersuchungsrichter nur die
 
 dringenden Massnahmen und leitet die Akten an den Oberauditor weiter.
-Art. 106
-
-Zuständigkeit des Untersuchungsrichters
-
-1 Die Untersuchung wird von einem Untersuchungsrichter des zuständigen Militär-
-
-gerichts geleitet. Das Protokoll wird vom Gerichtsschreiber, ausnahmsweise von
-einer anderen Person geführt.
-2 Wenn es die Verhältnisse erfordern, kann der Oberauditor einen andern Unter-
-
-suchungsrichter mit der Durchführung der Untersuchung beauftragen.
-Art. 107
-
-Unabhängigkeit des Untersuchungsrichters
-
-Der Untersuchungsrichter führt die Untersuchung ohne Einmischung der militärischen Vorgesetzten des Verdächtigen oder Beschuldigten.
-
-98
-99
-
-44
-
-SR 312.5
-Eingefügt durch Anhang Ziff. 2 des Opferhilfegesetzes vom 23. März 2007
-(AS 2008 1607; BBl 2005 7165). Fassung gemäss Anhang 1 Ziff. II 12 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-
-Militärstrafprozess
-
+Art. 106 und 107121
 Art. 108
-
-322.1
 
 Durchführung des Verfahrens
 
@@ -3060,7 +3082,22 @@ durchgeführt.
 3 Der Verdächtige oder Beschuldigte kann zur Befragung von Zeugen und Sachver-
 
 ständigen beigezogen werden.
+
+119
+120
+
+SR 312.5
+Eingefügt durch Anhang Ziff. 2 des Opferhilfegesetzes vom 23. März 2007
+(AS 2008 1607; BBl 2005 7165). Fassung gemäss Anhang 1 Ziff. II 12 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+121 Aufgehoben durch Anhang Ziff. 4 des BG vom 18. März 2016, mit Wirkung seit
+1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+
+45
+
+322.1
 Art. 109
+
+Militärstrafrechtspflege
 
 Beizug des Verteidigers
 
@@ -3094,7 +3131,7 @@ Ausdehnung der Voruntersuchung
 Der Untersuchungsrichter dehnt nötigenfalls die Voruntersuchung von Amtes wegen
 auf Personen und strafbare Handlungen aus, die im Untersuchungsbefehl nicht
 genannt sind. Der Ausdehnungsentscheid ist den Betroffenen zu eröffnen.
-Art. 112100
+Art. 112122
 
 Abschluss der Voruntersuchung
 
@@ -3102,25 +3139,27 @@ Nach Abschluss der Voruntersuchung übermittelt der Untersuchungsrichter die
 Akten dem Auditor zur Anklageerhebung, zur Einstellung des Verfahrens oder zum
 Erlass eines Strafmandates. Dem Beschuldigten und dem Geschädigten ist vom
 Abschluss der Voruntersuchung Kenntnis zu geben.
-
-100
-
-Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-
-45
-
-322.1
-
-Militärstrafrechtspflege
-
-Art. 113101
+Art. 113123
 
 Ergänzung der Voruntersuchung
 
 Der Auditor, der Beschuldigte sowie der Geschädigte können innert einer vom
 Untersuchungsrichter zu bestimmenden Frist Ergänzung der Voruntersuchung verlangen.
+
+122
+
+Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
+123 Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
+
+46
+
+Militärstrafprozess
+
 Art. 114
+
+322.1
 
 Anklage; Strafmandat
 
@@ -3128,7 +3167,7 @@ Anklage; Strafmandat
 
 Vergehen, so erhebt der Auditor ohne Verzug Anklage. Er übermittelt die Akten mit
 der Anklageschrift dem Präsidenten des Militärgerichts und stellt dem Angeklagten
-und dem Geschädigten ein Doppel zu.102
+und dem Geschädigten ein Doppel zu.124
 2 Erachtet der Auditor die Voraussetzungen dafür als erfüllt, so erlässt er ein Straf-
 
 mandat nach Artikel 119.
@@ -3157,42 +3196,18 @@ e.
 
 allfällige Ausschliessungs- oder Ablehnungsbegehren des Auditors.
 
-Art. 116103
+Art. 116125
 
 Einstellung des Verfahrens und Disziplinarstrafe
 
 1 Ist die Sache nicht weiter zu verfolgen, so stellt der Auditor das Verfahren ein.
-2 Nimmt der Auditor einen im MStG104 vorgesehenen leichten Fall einer Straftat an
+2 Nimmt der Auditor einen im MStG126 vorgesehenen leichten Fall einer Straftat an
 oder wertet er die Tat als blossen Disziplinarfehler, so stellt er das Verfahren ein und
-verhängt eine Disziplinarstrafe.105
+verhängt eine Disziplinarstrafe.127
 3 Der Auditor kann alle Disziplinarstrafen aussprechen. Für die Angehörigen des
 
 Grenzwachtkorps bleibt Artikel 183 Absatz 2 des MStG vorbehalten; gegebenenfalls
 wird die Angelegenheit an die zuständige Stelle zwecks Eröffnung eines Disziplinarverfahrens überwiesen.
-
-101
-102
-103
-104
-105
-
-46
-
-Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-Fassung gemäss Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
-(AS 2004 921; BBl 2002 7859).
-SR 321.0
-Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
-des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
-BBl 2007 8353).
-
-Militärstrafprozess
-
-322.1
-
 4 Die
 
 Einstellungsverfügung ist dem Beschuldigten, dem Geschädigten und dem
@@ -3205,6 +3220,23 @@ a.
 
 der Aufenthaltsort des Adressaten unbekannt ist und trotz zumutbarer Nachforschungen nicht ermittelt werden kann;
 
+124
+
+Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
+125 Fassung gemäss Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
+(AS 2004 921; BBl 2002 7859).
+126 SR 321.0
+127 Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
+des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
+BBl 2007 8353).
+
+47
+
+322.1
+
+Militärstrafrechtspflege
+
 b.
 
 eine Zustellung unmöglich ist oder mit ausserordentlichen Umtrieben verbunden wäre;
@@ -3212,7 +3244,7 @@ eine Zustellung unmöglich ist oder mit ausserordentlichen Umtrieben verbunden w
 c.
 
 der Adressat oder sein Rechtsbeistand mit Wohnsitz oder gewöhnlichem
-Aufenthaltsort im Ausland kein Zustellungsdomizil in der Schweiz bezeichnet hat.106
+Aufenthaltsort im Ausland kein Zustellungsdomizil in der Schweiz bezeichnet hat.128
 
 5 Nach Eintritt der Rechtskraft der Einstellungsverfügung übermittelt der Auditor die
 Akten dem Oberauditorat zur Aufbewahrung. Dieses sorgt für den Vollzug der
@@ -3224,7 +3256,7 @@ Kosten und Entschädigung
 
 1 Die Kosten der eingestellten Untersuchung trägt der Bund. Der Auditor kann dem
 
-disziplinarisch Bestraften reduzierte Kosten der Untersuchung auferlegen.107
+disziplinarisch Bestraften reduzierte Kosten der Untersuchung auferlegen.129
 2 Die Kosten können dem Beschuldigten ganz oder teilweise auferlegt werden, wenn
 
 er die Untersuchung durch verwerfliches Verhalten verursacht oder erschwert hat.
@@ -3248,35 +3280,43 @@ eine angemessene Entschädigung für Anwaltskosten.
 aufzunehmen.
 Art. 118
 
-Rekurs und Disziplinargerichtsbeschwerde108
+Rekurs und Disziplinargerichtsbeschwerde130
 
 1 Gegen Einstellungs- und Entschädigungsverfügungen können der Beschuldigte, der
 
 Geschädigte und der Oberauditor Rekurs an das Militärgericht erheben. Die Artikel
 197 und 199 gelten sinngemäss.
-106
+2 Ebenso können das Opfer und seine Angehörigen im Sinne von Artikel 1 Absätze 1
+
+und 2 des OHG131 gegen die Einstellung des Verfahrens Rekurs erheben, soweit sie
+eigene Zivilansprüche gegenüber dem Täter oder der Täterin geltend machen.132
+
+128
+129
+130
+131
+132
+
+48
 
 Eingefügt durch Anhang Ziff. 3 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
 (AS 2015 3977; BBl 2013 7057).
-107 Satz eingefügt durch Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
+Satz eingefügt durch Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
 (AS 2004 921; BBl 2002 7859).
-108 Fassung gemäss Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
+Fassung gemäss Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
 (AS 2004 921; BBl 2002 7859).
+SR 312.5
+Fassung gemäss Anhang Ziff. II 10 des Strafbehördenorganisationsgesetzes vom
+19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 
-47
+Militärstrafprozess
 
 322.1
 
-Militärstrafrechtspflege
-
-2 Ebenso können das Opfer und seine Angehörigen im Sinne von Artikel 1 Absätze 1
-
-und 2 des OHG109 gegen die Einstellung des Verfahrens Rekurs erheben, soweit sie
-eigene Zivilansprüche gegenüber dem Täter oder der Täterin geltend machen.110
 3 Gegen eine vom Auditor verhängte Disziplinarstrafe kann der Bestrafte Diszipli-
 
-nargerichtsbeschwerde nach den Artikeln 209–213 des MStG111 an den Ausschuss
-des zuständigen Militärappellationsgerichts erheben.112
+nargerichtsbeschwerde nach den Artikeln 209–213 des MStG133 an den Ausschuss
+des zuständigen Militärappellationsgerichts erheben.134
 
 Zweiter Abschnitt: Strafmandatverfahren
 Art. 119
@@ -3290,8 +3330,7 @@ a. er eine der folgenden Strafen für angemessen hält:
 eine Freiheitsstrafe von höchstens 30 Tagen,
 2.
 eine Geldstrafe von höchstens 30 Tagessätzen,
-3.
-eine gemeinnützige Arbeit von höchstens 120 Stunden,
+3.135 …
 4.
 eine Busse von höchstens 5000 Franken,
 5.
@@ -3299,40 +3338,36 @@ eine Verbindung der Strafen nach den Ziffern 1–4; und
 b.
 
 der Beschuldigte den Sachverhalt eingestanden hat oder dieser anderweitig
-ausreichend geklärt ist.113
+ausreichend geklärt ist.136
 
 1bis Er kann im Strafmandatverfahren auch einen Entscheid über einen Widerruf im
-Sinne von Artikel 40 MStG114 treffen, wenn die bedingte oder teilbedingte Strafe,
-zusammen mit der neuen Strafe, nicht höher als die in Absatz 1 Buchstabe a festgehaltenen Strafmassgrenzen ist.115
+Sinne von Artikel 40 MStG137 treffen, wenn die bedingte oder teilbedingte Strafe,
+zusammen mit der neuen Strafe, nicht höher als die in Absatz 1 Buchstabe a festgehaltenen Strafmassgrenzen ist.138
 2 Das Strafmandatverfahren findet nicht statt:
 
 a.
 
 bei Ehrverletzungen;
 
-b.116 wenn, unter Vorbehalt von Absatz 1bis, über einen Widerruf (Art. 40 MStG)
-oder über eine Rückversetzung (Art. 89 StGB117) zu entscheiden ist;
-109
-110
-111
-112
-113
+b.139 wenn, unter Vorbehalt von Absatz 1bis, über einen Widerruf (Art. 40 MStG)
+oder über eine Rückversetzung (Art. 89 StGB140) zu entscheiden ist;
 
-114
-115
+133
+134
+135
+136
 
-116
+137
+138
 
-117
+139
 
-48
+140
 
-SR 312.5
-Fassung gemäss Anhang Ziff. II 10 des Strafbehördenorganisationsgesetzes vom
-19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 SR 321.0
 Eingefügt durch Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
 (AS 2004 921; BBl 2002 7859).
+Aufgehoben durch Anhang Ziff. 4 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), mit Wirkung seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
 Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
 des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
 BBl 2007 8353).
@@ -3345,13 +3380,15 @@ des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
 BBl 2007 8353).
 SR 311.0
 
-Militärstrafprozess
+49
 
 322.1
 
-c.118 bei unbekanntem Aufenthalt des Beschuldigten oder wenn dieser keine Zustelladresse in der Schweiz hat;
-d.119 wenn bestrittene zivilrechtliche Ansprüche zu beurteilen sind;
-e.120 wenn eine Degradation (Art. 35 MStG), ein Ausschluss aus der Armee
+Militärstrafrechtspflege
+
+c.141 bei unbekanntem Aufenthalt des Beschuldigten oder wenn dieser keine Zustelladresse in der Schweiz hat;
+d.142 wenn bestrittene zivilrechtliche Ansprüche zu beurteilen sind;
+e.143 wenn eine Degradation (Art. 35 MStG), ein Ausschluss aus der Armee
 (Art. 48 und 49 MStG) oder eine Massnahme nach Artikel 47, 50 oder 50b
 MStG als angezeigt erscheint oder eine Landesverweisung (Art. 49a oder
 49abis MStG) in Aussicht steht.
@@ -3384,7 +3421,7 @@ f.
 
 die Strafverfügung;
 
-fbis.121 den Entscheid über den Widerruf (Art. 119 Abs. 1bis) und eine kurze Begründung;
+fbis.144 den Entscheid über den Widerruf (Art. 119 Abs. 1bis) und eine kurze Begründung;
 g.
 
 den Entscheid über Kosten und Entschädigung (Art. 151) sowie über anerkannte zivilrechtliche Ansprüche des Geschädigten;
@@ -3405,34 +3442,35 @@ Eröffnung
 Das Strafmandat wird dem Bestraften, dem Geschädigten und dem Oberauditor
 schriftlich eröffnet. Kann es dem Bestraften nicht zugestellt werden, so findet das
 ordentliche Verfahren statt.
-118
+141
 
 Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
 des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
 BBl 2007 8353).
-119 Eingefügt durch Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+142 Eingefügt durch Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
 1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-120 Eingefügt durch Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
+143 Eingefügt durch Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
 des AT MStG und weitere Anpassungen) (AS 2009 701; BBl 2007 8353). Fassung gemäss
 Anhang Ziff. 7 des BG vom 20. März 2015 (Umsetzung von Art. 121 Abs. 3–6 BV über
 die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft seit 1. Okt. 2016
 (AS 2016 2329; BBl 2013 5975).
-121 Eingefügt durch Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
+144 Eingefügt durch Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
 des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
 BBl 2007 8353).
 
-49
+50
 
-322.1
+Militärstrafprozess
+
 Art. 122
 
-Militärstrafrechtspflege
+322.1
 
 Einsprache
 
 1 Innert zehn Tagen nach der Eröffnung können der Bestrafte und der Oberauditor
 
-gegen das Strafmandat beim Auditor schriftlich Einsprache erheben. Der Geschädigte kann Einsprache erheben, wenn das Strafmandat seine zivilrechtlichen Ansprüche betrifft oder sich auf deren Beurteilung auswirken kann.122
+gegen das Strafmandat beim Auditor schriftlich Einsprache erheben. Der Geschädigte kann Einsprache erheben, wenn das Strafmandat seine zivilrechtlichen Ansprüche betrifft oder sich auf deren Beurteilung auswirken kann.145
 2 Wird rechtzeitig Einsprache erhoben, so findet das ordentliche Verfahren statt. Das
 
 Strafmandat ersetzt die Anklageschrift.
@@ -3472,25 +3510,25 @@ Tage vor der Hauptverhandlung vorzuladen.
 2 In der Vorladung sind die Namen der Richter und des Gerichtsschreibers aufzufüh-
 
 ren.
-Art. 125a123
+Art. 125a146
 
 Öffentliche Bekanntmachung
 
 1 Die Zustellung der Vorladung erfolgt durch Veröffentlichung in dem durch den
 
 Bund oder den Kanton bezeichneten Amtsblatt, wenn:
-122
+145
 
 Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
 1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-123 Eingefügt durch Anhang Ziff. 3 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+146 Eingefügt durch Anhang Ziff. 3 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
 (AS 2015 3977; BBl 2013 7057).
 
-50
-
-Militärstrafprozess
+51
 
 322.1
+
+Militärstrafrechtspflege
 
 a.
 
@@ -3554,11 +3592,11 @@ Vorgezogene Beweisaufnahmen
 Zeugen oder Sachverständigen, voraussichtlich nicht erhoben werden oder ist es
 zweckmässig, vor der Hauptverhandlung einen richterlichen Augenschein vor-
 
-51
+52
+
+Militärstrafprozess
 
 322.1
-
-Militärstrafrechtspflege
 
 zunehmen, so führt der Präsident des Militärgerichts diese Beweisaufnahme selbst
 durch oder lässt sie durch einen oder mehrere Richter vornehmen.
@@ -3614,13 +3652,12 @@ Muss die Verhandlung wegen nicht entschuldigten Ausbleibens des Verteidigers
 oder eines Sachverständigen verschoben werden, so kann ihm das Gericht die
 dadurch verursachten Kosten auferlegen.
 
-52
-
-Militärstrafprozess
-
-Art. 134
+53
 
 322.1
+Art. 134
+
+Militärstrafrechtspflege
 
 Eröffnung der Hauptverhandlung
 
@@ -3648,9 +3685,9 @@ Durchführung der Verhandlung betreffen.
 
 2 Das Gericht lehnt von Amtes wegen seine Zuständigkeit ab, wenn der Straffall
 
-nicht der Militärgerichtsbarkeit unterliegt. Die nach Artikel 223 des MStG124 vom
+nicht der Militärgerichtsbarkeit unterliegt. Die nach Artikel 223 des MStG147 vom
 Bundesstrafgericht getroffenen Entscheidungen sind für das Gericht und die Parteien
-verbindlich.125
+verbindlich.148
 Art. 137
 
 Befragung des Angeklagten
@@ -3679,20 +3716,20 @@ Fragen zur Abklärung des Sachverhalts stellen lassen.
 
 werden.
 
-124
-125
+147
+148
+
+54
 
 SR 321.0
 Fassung gemäss Anhang Ziff. 12 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
 1. April 2004 (AS 2003 2133; BBl 2001 4202).
 
-53
-
-322.1
-
-Militärstrafrechtspflege
+Militärstrafprozess
 
 Art. 139
+
+322.1
 
 Widersprüche: Gedächtnislücken
 
@@ -3754,13 +3791,12 @@ für neue Beweisaufnahmen, für die Neuerstellung oder Ergänzung der Anklagesch
 
 die Parteien nicht ausdrücklich darauf verzichten.
 
-54
-
-Militärstrafprozess
-
-Art. 144
+55
 
 322.1
+Art. 144
+
+Militärstrafrechtspflege
 
 Parteivorträge
 
@@ -3788,7 +3824,7 @@ in der Hauptverhandlung gewonnenen Überzeugung.
 2 Das Urteil wird mit einfacher Stimmenmehrheit gefällt. Dies gilt auch für Zwi-
 
 schenentscheide.
-3 …126
+3 …149
 
 Art. 147
 
@@ -3812,28 +3848,28 @@ Art. 149
 
 Leichter Fall eines Verbrechens oder Vergehens
 
-1 Nimmt das Gericht einen im MStG127 vorgesehenen leichten Fall einer Straftat an
+1 Nimmt das Gericht einen im MStG150 vorgesehenen leichten Fall einer Straftat an
 
 oder wertet es die Tat als blossen Disziplinarfehler, so spricht es den Angeklagten
 
-126
+149
 
 Aufgehoben durch Ziff. II des BG vom 20. März 1992, mit Wirkung seit 1. Sept. 1992
 (AS 1992 1679; BBl 1991 II 1462, IV 184).
-127 SR 321.0
+150 SR 321.0
 
-55
+56
+
+Militärstrafprozess
 
 322.1
 
-Militärstrafrechtspflege
-
-frei und verhängt eine Disziplinarstrafe128. Das Gericht kann dem disziplinarisch
-Bestraften reduzierte Kosten der Untersuchung und der Hauptverhandlung auferlegen.129
+frei und verhängt eine Disziplinarstrafe151. Das Gericht kann dem disziplinarisch
+Bestraften reduzierte Kosten der Untersuchung und der Hauptverhandlung auferlegen.152
 2 Das Gericht kann alle Disziplinarstrafen aussprechen. Für die Angehörigen des
 
 Grenzwachtkorps bleibt Artikel 183 Absatz 2 des MStG vorbehalten; gegebenenfalls
-wird die Angelegenheit an die zuständige Stelle zwecks Eröffnung eines Disziplinarverfahrens überwiesen.130
+wird die Angelegenheit an die zuständige Stelle zwecks Eröffnung eines Disziplinarverfahrens überwiesen.153
 3 Hat das Gericht den Angeklagten verurteilt, disziplinarisch bestraft oder freigespro-
 
 chen, so darf über ihn wegen der gleichen Tat keine Disziplinarstrafe mehr verhängt
@@ -3855,9 +3891,9 @@ auferlegt. Aus besondern Gründen kann ihm das Gericht die Kosten ganz oder teil
 3 Dem Freigesprochenen können die Kosten ganz oder teilweise auferlegt werden,
 
 wenn er das Verfahren durch verwerfliches Verhalten verursacht oder erschwert hat.
-4 Die Vergütungen an Richter, Justizoffiziere, Unteroffiziere und Soldaten, Dolmet-
+4 Die Vergütungen an Richter, Angehörige der Militärjustiz, Dolmetscher und Über-
 
-scher und Übersetzer trägt der Bund.
+setzer trägt der Bund.154
 5 Das Gericht entscheidet über Entschädigungsbegehren nach den Regeln von Arti-
 
 kel 117 Absatz 3.
@@ -3868,26 +3904,29 @@ Mündliche Urteilseröffnung
 1 Der Präsident des Militärgerichts eröffnet den Parteien das Urteil in öffentlicher
 
 Sitzung durch Verlesen des Urteilsspruchs und Mitteilung der wesentlichen Entscheidungsgründe.
-2 Von der Mitteilung der Entscheidungsgründe wird soweit abgesehen, als diese mit
 
-Rücksicht auf die Landesverteidigung oder Staatssicherheit geheim gehalten werden
-müssen.
-128
+151
 
 Fassung erster Satzgemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der
 Revision des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009
 (AS 2009 701; BBl 2007 8353).
-129 Zweiter Satz eingefügt durch Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
+152 Zweiter Satz eingefügt durch Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
 (AS 2004 921; BBl 2002 7859).
-130 Fassung gemäss Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
+153 Fassung gemäss Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
 (AS 2004 921; BBl 2002 7859).
+154 Fassung gemäss Anhang Ziff. 4 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
 
-56
-
-Militärstrafprozess
+57
 
 322.1
 
+Militärstrafrechtspflege
+
+2 Von der Mitteilung der Entscheidungsgründe wird soweit abgesehen, als diese mit
+
+Rücksicht auf die Landesverteidigung oder Staatssicherheit geheim gehalten werden
+müssen.
 3 Der Präsident unterrichtet die Parteien über die möglichen Rechtsmittel.
 
 Art. 153
@@ -3937,7 +3976,14 @@ Urteil.
 
 den Urteilsspruch oder auf den erheblichen Inhalt der Begründung haben, werden
 von Amtes wegen berichtigt.
+
+58
+
+Militärstrafprozess
+
 Art. 154
+
+322.1
 
 Zustellung von Urteilsausfertigungen
 
@@ -3946,13 +3992,6 @@ Zustellung von Urteilsausfertigungen
 teilten oder Freigesprochenen, dem Geschädigten, dem Auditor, dem Oberauditor
 und dem Vollzugskanton sowie den vom Bundesrat zu bezeichnenden Empfängern
 zugestellt.
-
-57
-
-322.1
-
-Militärstrafrechtspflege
-
 2 Urteilsausfertigungen,
 
 die mit Rücksicht auf die Landesverteidigung oder die
@@ -3960,11 +3999,11 @@ Staatssicherheit geheim zu haltende Tatsachen enthalten, werden lediglich dem Ei
 Oberauditor zugestellt. Dem Auditor und dem Verteidiger werden auf Gesuch hin
 eine Urteilsausfertigung zur Einsichtnahme überlassen. Der Verurteilte und der
 Geschädigte erhalten auf Gesuch hin Einsicht in die Urteilsausfertigung, der Geschädigte jedoch nur so weit, als das Urteil seine zivilrechtlichen Ansprüche betrifft oder
-sich auf deren Beurteilung auswirken kann.131
+sich auf deren Beurteilung auswirken kann.155
 
 3 Für die öffentliche Bekanntmachung des Urteils gilt Artikel 125a. Es wird nur das
 
-Dispositiv veröffentlicht.132
+Dispositiv veröffentlicht.156
 
 Fünfter Abschnitt: Verfahren gegen Abwesende und Wiederaufnahme
 Art. 155
@@ -3989,29 +4028,29 @@ Begehren um Aufhebung des Abwesenheitsurteils; Wirkung
 
 ihm das Abwesenheitsurteil mit Begründung durch die Polizei oder den Untersuchungsrichter ausgehändigt. Der Verurteilte kann innert zehn Tagen die Aufhebung des Abwesenheitsurteils verlangen. Das Begehren kann ohne Begründung
 schriftlich oder mündlich zu Protokoll gestellt werden. Es ist zulässig, sofern die
-Strafe noch nicht verjährt ist. In diesem Fall kann der Präsident des Militärgerichtes133 die Ergänzung der Voruntersuchung durch den Untersuchungsrichter anordnen. Dieser überweist anschliessend die Akten dem Auditor.
+Strafe noch nicht verjährt ist. In diesem Fall kann der Präsident des Militärgerich-
+
+155
+
+Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
+156 Eingefügt durch Anhang Ziff. 3 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
+
+59
+
+322.1
+
+Militärstrafrechtspflege
+
+tes157 die Ergänzung der Voruntersuchung durch den Untersuchungsrichter anordnen. Dieser überweist anschliessend die Akten dem Auditor.
 2 Das Gesuch um Aufhebung hemmt den Vollzug des Abwesenheitsurteils, wenn der
 
 Präsident des Militärgerichts nichts anderes verfügt.
 3 Nach Aufhebung des Abwesenheitsurteils durch das Gericht findet die Neubeurtei-
 
 lung im ordentlichen Verfahren statt.
-131
-
-Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-132 Eingefügt durch Anhang Ziff. 3 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
-(AS 2015 3977; BBl 2013 7057).
-133 Ausdruck gemäss Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
-(AS 2004 921; BBl 2002 7859). Diese Änd. ist im ganzen Erlass berücksichtigt.
-
-58
-
-Militärstrafprozess
-
 Art. 157
-
-322.1
 
 Verzicht auf Aufhebung des Abwesenheitsurteils
 
@@ -4053,7 +4092,18 @@ heitsurteils und keine Neubeurteilung im ordentlichen Verfahren statt.
 ten Gründen oder die Durchführung des Verfahrens nach Artikel 156 bei Einreise in
 die Schweiz.
 
-Sechster Abschnitt: Verfahren bei Widerruf oder Rückversetzung134
+157
+
+60
+
+Ausdruck gemäss Ziff. III des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
+(AS 2004 921; BBl 2002 7859). Diese Änd. ist im ganzen Erlass berücksichtigt.
+
+Militärstrafprozess
+
+322.1
+
+Sechster Abschnitt: Verfahren bei Widerruf oder Rückversetzung158
 Art. 159
 
 Hauptverhandlung
@@ -4061,41 +4111,24 @@ Hauptverhandlung
 1 Hat
 
 das Militärgericht oder das Militärappellationsgericht über einen Widerruf
-(Art. 40 MStG135) oder eine Rückversetzung (Art. 89 StGB136) zu entscheiden, so ist
-eine Hauptverhandlung durchzuführen. Artikel 119 Absatz 1bis bleibt vorbehalten.137
+(Art. 40 MStG159) oder eine Rückversetzung (Art. 89 StGB160) zu entscheiden, so ist
+eine Hauptverhandlung durchzuführen. Artikel 119 Absatz 1bis bleibt vorbehalten.161
 2 Der Verurteilte ist anzuhören, der Auditor und der Verteidiger stellen und begrün-
 
 den ihre Anträge. Der Verurteilte hat das letzte Wort.
-134
-
-Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
-des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
-BBl 2007 8353).
-135 SR 321.0
-136 SR 311.0
-137 Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
-des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
-BBl 2007 8353).
-
-59
-
-322.1
-
-Militärstrafrechtspflege
-
 3 Die Bestimmungen über die Hauptverhandlung und das Urteil (Art. 130ff.) gelten
 
 sinngemäss.
 
-Siebenter Abschnitt:138 …
+Siebenter Abschnitt:162 …
 Art. 160–162
 
 Achter Abschnitt: Zivilrechtliche Ansprüche
-Art. 163139
+Art. 163163
 
 Grundsatz
 
-Der Geschädigte kann zivilrechtliche Ansprüche aus einer unter das MStG140 fallenden strafbaren Handlung gegen den Angeklagten vor den Militärgerichten geltend
+Der Geschädigte kann zivilrechtliche Ansprüche aus einer unter das MStG164 fallenden strafbaren Handlung gegen den Angeklagten vor den Militärgerichten geltend
 machen. Er übt in diesem Umfang Parteirechte aus.
 Art. 164
 
@@ -4106,7 +4139,40 @@ Verfahren
 zum Beginn der Hauptverhandlung geltend gemacht werden. Der Geschädigte ist
 berechtigt, Anträge zur Feststellung und Bemessung seiner Ansprüche zu stellen. Er
 kann Einsicht in die Akten nehmen, soweit diese für die Ausübung seiner Rechte von
-Bedeutung sind.141
+Bedeutung sind.165
+158
+
+159
+160
+161
+
+162
+163
+164
+165
+
+Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
+des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
+BBl 2007 8353).
+SR 321.0
+SR 311.0
+Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
+des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
+BBl 2007 8353).
+Aufgehoben durch Ziff. III des BG vom 3. Okt. 2003, mit Wirkung seit 1. März 2004
+(AS 2004 921; BBl 2002 7859).
+Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
+SR 321.0
+Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
+
+61
+
+322.1
+
+Militärstrafrechtspflege
+
 2 Hat der Geschädigte vor der Hauptverhandlung einen zivilrechtlichen Anspruch
 
 geltend gemacht, so ist er zu dieser vorzuladen. Das Erscheinen ist ihm freigestellt.
@@ -4115,37 +4181,12 @@ geltend gemacht, so ist er zu dieser vorzuladen. Das Erscheinen ist ihm freigest
 Stellung und Begründung seiner Anträge.
 4 Das Militärgericht kann vorerst nur im Strafpunkt urteilen und die zivilrechtlichen
 
-Ansprüche später behandeln.142
+Ansprüche später behandeln.166
 5 Würde die vollständige Beurteilung der zivilrechtlichen Ansprüche einen unver-
 
 hältnismässigen Aufwand erfordern, so kann das Militärgericht die Ansprüche nur
-dem Grundsatz nach entscheiden und den Geschädigten im übrigen an das Zivilgericht verweisen. Ansprüche von geringer Höhe beurteilt es jedoch nach Möglichkeit vollständig.143
-138
-139
-140
-141
-142
-143
-
-60
-
-Aufgehoben durch Ziff. III des BG vom 3. Okt. 2003, mit Wirkung seit 1. März 2004
-(AS 2004 921; BBl 2002 7859).
-Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-SR 321.0
-Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-Eingefügt durch Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-Eingefügt durch Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-
-Militärstrafprozess
-
+dem Grundsatz nach entscheiden und den Geschädigten im übrigen an das Zivilgericht verweisen. Ansprüche von geringer Höhe beurteilt es jedoch nach Möglichkeit vollständig.167
 Art. 165
-
-322.1
 
 Zulässigkeit der Beurteilung
 
@@ -4169,6 +4210,9 @@ Art. 167
 Zuständigkeit
 
 Es entscheiden endgültig:
+
+166
+
 a.
 
 der Präsident des zuständigen Militärgerichtes über Beschwerden gegen
@@ -4187,7 +4231,18 @@ d.
 
 der Präsident des Militärkassationsgerichts über Beschwerden gegen Verfügungen der Präsidenten der Militärappellationsgerichte;
 
+Eingefügt durch Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
+167 Eingefügt durch Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
+
+62
+
+Militärstrafprozess
+
 Art. 168
+
+322.1
 
 Einreichung; Frist
 
@@ -4205,13 +4260,7 @@ Aufschiebende Wirkung
 
 Die Beschwerde hat nur aufschiebende Wirkung, wenn es die Beschwerdebehörde
 anordnet.
-
-61
-
-322.1
 Art. 170
-
-Militärstrafrechtspflege
 
 Beschwerdeentscheid
 
@@ -4236,7 +4285,7 @@ Abwesenheitsurteile.
 Kosten und Entschädigung angefochten, so ist einzig der Rekurs zulässig.
 3 Die Appellation ist ferner zulässig gegen Entscheide der Militärgerichte über einen
 
-Widerruf (Art. 40 MStG144) oder eine Rückversetzung (Art. 89 StGB145).146
+Widerruf (Art. 40 MStG168) oder eine Rückversetzung (Art. 89 StGB169).170
 Art. 173
 
 Legitimation; aufschiebende Wirkung
@@ -4244,9 +4293,25 @@ Legitimation; aufschiebende Wirkung
 1 Die Appellation kann vom Angeklagten oder seinem Verteidiger sowie vom Audi-
 
 tor eingereicht werden. Der Auditor kann auch zugunsten des Angeklagten appellieren.
+168
+169
+170
+
+SR 321.0
+SR 311.0
+Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
+des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
+BBl 2007 8353).
+
+63
+
+322.1
+
+Militärstrafrechtspflege
+
 1bis Der Geschädigte kann appellieren, wenn er sich bereits vorher am Verfahren
 beteiligt hat und soweit das Urteil sich auf die Beurteilung seiner zivilrechtlichen
-Ansprüche auswirken kann.147
+Ansprüche auswirken kann.171
 2 Die Appellation hemmt den Vollzug des Urteils.
 
 Art. 174
@@ -4257,26 +4322,7 @@ Einreichung, Frist
 
 beim Militärgericht schriftlich oder mündlich zu erklären. Sie kann auf einen Teil
 des Urteils beschränkt werden.
-
-144
-145
-146
-
-SR 321.0
-SR 311.0
-Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
-des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
-BBl 2007 8353).
-147 Eingefügt durch Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-
-62
-
-Militärstrafprozess
-
-322.1
-
-2 Das Gericht gibt den Parteien von der Appellationserklärung Kenntnis.148
+2 Das Gericht gibt den Parteien von der Appellationserklärung Kenntnis.172
 
 Art. 175
 
@@ -4287,7 +4333,7 @@ Rückzug
 lich zu Protokoll zurückgezogen werden.
 2 Zieht der Angeklagte oder der Geschädigte die Appellation zurück, so trägt er in
 
-der Regel die aus seinem Rechtsmittel erwachsenen Kosten.149
+der Regel die aus seinem Rechtsmittel erwachsenen Kosten.173
 3 Die Abschreibung wird vom Präsidenten des Gerichts verfügt, bei dem sich die
 
 Akten befinden.
@@ -4311,36 +4357,34 @@ Vorbereitung der Hauptverhandlung
 Der Präsident des Militärappellationsgerichts bereitet die Hauptverhandlung vor und
 setzt den Parteien eine angemessene Frist für Ablehnungsbegehren und Beweisanträge. Nach Ablauf der Frist lässt er die Akten bei den Richtern zirkulieren. Im
 übrigen gelten die Artikel 124129 sinngemäss.
+
+171
+
+Eingefügt durch Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
+172 Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
+173 Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
+
+64
+
+Militärstrafprozess
+
 Art. 179
 
-Ausbleiben des Angeklagten oder des Geschädigten150
+322.1
+
+Ausbleiben des Angeklagten oder des Geschädigten174
 
 1 Kann dem Angeklagten oder dem Geschädigten die Vorladung zur Hauptverhand-
 
 lung nicht zugestellt werden oder bleibt er, ohne vom Erscheinen dispensiert zu sein,
 trotz ordnungsgemässer Vorladung aus, so ist seine Appellation eine Stunde nach
-dem Verhandlungstermin verwirkt.151
+dem Verhandlungstermin verwirkt.175
 2 Die Verwirkung wird widerrufen, wenn der Säumige glaubhaft macht, dass er
 
 unverschuldet der Vorladung keine Folge leisten konnte.
-
-148
-
-Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-149 Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-150 Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-151 Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-
-63
-
-322.1
-
-Militärstrafrechtspflege
-
 3 Das Gesuch um Aufhebung der Säumnisfolgen ist innert zehn Tagen nach Emp-
 
 fang der Mitteilung über die Verwirkung der Appellation beim Militärappellationsgericht einzureichen.
@@ -4365,7 +4409,7 @@ unterbrechen oder verschieben.
 2 Bei den Parteivorträgen hat der Appellant das erste Wort. Haben mehrere Parteien
 
 appelliert, so spricht zuerst der Auditor und zuletzt der Angeklagte. Jeder Partei steht
-das Recht eines zweiten Vortrages zu. Der Angeklagte hat das letzte Wort.152
+das Recht eines zweiten Vortrages zu. Der Angeklagte hat das letzte Wort.176
 3 Im übrigen gelten für die Hauptverhandlung vor dem Militärappellationsgericht
 
 sinngemäss die Artikel 130, 132–134, 135 Absatz 1, 136–142, 145–147, 148 Absatz
@@ -4380,6 +4424,21 @@ licher und rechtlicher Hinsicht frei. Es ist an die Anträge der Parteien nicht 
 2 Das Urteil darf nicht zuungunsten des Angeklagten abgeändert werden, wenn er
 
 allein oder insoweit der Auditor ausdrücklich zu seinen Gunsten appelliert hat.
+174
+
+Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
+175 Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
+176 Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
+
+65
+
+322.1
+
+Militärstrafrechtspflege
+
 Art. 183
 
 Kosten; Entschädigung
@@ -4391,23 +4450,10 @@ Bund die Kosten des Appellationsverfahrens. In den andern Fällen trifft das Mil
 
 nen Entschädigung für Anwaltskosten des Angeklagten, sofern dieser nicht amtlich
 verteidigt ist. Hat allein der Geschädigte appelliert, so kann er verpflichtet werden,
-der Gerichtskasse Ersatz zu leisten.153
-152
-
-Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-153 Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-
-64
-
-Militärstrafprozess
-
-322.1
-
+der Gerichtskasse Ersatz zu leisten.177
 2bis Heisst das Gericht die Appellation des Geschädigten ganz oder teilweise gut, so
 kann es ihm eine Entschädigung für die Anwaltskosten zusprechen, sofern er nicht
-unentgeltlich verbeiständet ist. Der Verurteilte kann verpflichtet werden, der Gerichtskasse Ersatz zu leisten.154
+unentgeltlich verbeiständet ist. Der Verurteilte kann verpflichtet werden, der Gerichtskasse Ersatz zu leisten.178
 3 Über weitere Entschädigungsbegehren entscheidet das Gericht nach den Regeln des
 
 Artikels 117 Absatz 3.
@@ -4423,8 +4469,8 @@ a.
 
 gegen Urteile und Unzuständigkeitsentscheide der Militärappellationsgerichte;
 
-b.155 gegen Entscheide der Militärappellationsgerichte über einen Widerruf
-(Art. 40 MStG156) sowie über eine Rückversetzung (Art. 89 StGB157);
+b.179 gegen Entscheide der Militärappellationsgerichte über einen Widerruf
+(Art. 40 MStG180) sowie über eine Rückversetzung (Art. 89 StGB181);
 c.
 
 gegen Abwesenheitsurteile der Militärgerichte .
@@ -4437,6 +4483,15 @@ Kassationsgründe
 
 1 Die Kassation ist auszusprechen, wenn
 
+177
+178
+179
+
+180
+181
+
+66
+
 a.
 
 das Gericht nicht vorschriftsgemäss besetzt war;
@@ -4444,6 +4499,20 @@ das Gericht nicht vorschriftsgemäss besetzt war;
 b.
 
 das Gericht seine Zuständigkeit zu Unrecht bejaht oder verneint hat;
+
+Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
+Eingefügt durch Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
+Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
+des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
+BBl 2007 8353).
+SR 321.0
+SR 311.0
+
+Militärstrafprozess
+
+322.1
 
 c.
 
@@ -4465,23 +4534,7 @@ wesentliche tatsächliche Feststellungen des Urteils dem Ergebnis der Beweisverf
 2 Aus den in den Buchstaben a und c genannten Gründen kann die Kassation nur
 
 begehrt werden, wenn die Partei während der Hauptverhandlung einen entsprechenden Antrag gestellt oder den Mangel gerügt hat.
-
-154
-
-Eingefügt durch Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-155 Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
-des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
-BBl 2007 8353).
-156 SR 321.0
-157 SR 311.0
-
-65
-
-322.1
 Art. 186
-
-Militärstrafrechtspflege
 
 Legitimation; Fristen
 
@@ -4489,7 +4542,7 @@ Legitimation; Fristen
 
 langt werden. Hat der Auditor auf die Kassationsbeschwerde verzichtet, so steht dieses Recht dem Oberauditor zu.
 1bis Der Geschädigte kann Kassationsbeschwerde erheben, wenn er sich bereits vorher am Verfahren beteiligt hat und soweit das Urteil sich auf die Beurteilung seiner
-zivilrechtlichen Ansprüche auswirken kann.158
+zivilrechtlichen Ansprüche auswirken kann.182
 2 Die Kassationsbeschwerde ist innert fünf Tagen nach der mündlichen Eröffnung
 
 des Urteils schriftlich beim Gericht anzumelden, das geurteilt hat.
@@ -4514,7 +4567,18 @@ des Militärkassationsgerichts.
 4 Anmeldung und Rückzug der Kassationsbeschwerde sind dem Oberauditor zu mel-
 
 den.
+
+182
+
+Eingefügt durch Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
+
+67
+
+322.1
 Art. 188
+
+Militärstrafrechtspflege
 
 Vorbereitung der Verhandlung
 
@@ -4531,18 +4595,6 @@ Schriftenwechsel angeordnet werden.
 3 Stützt sich die Kassation auf Artikel 185 Absatz 1 Buchstaben a, b oder c, so wer-
 
 den lediglich die in der Kassationsbeschwerde aufgeführten Tatsachen berücksichtigt.
-
-158
-
-66
-
-Eingefügt durch Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-
-Militärstrafprozess
-
-322.1
-
 4 Bei Kassationsbeschwerden, die sich auf Artikel 185 Absatz 1 Buchstabe d, e oder
 
 f stützen, ist das Militärkassationsgericht nicht an die Begründung der Kassationsbeschwerde gebunden.
@@ -4575,12 +4627,24 @@ tionsgerichts zugrunde zu legen.
 2 Das Gericht darf nicht zuungunsten des Angeklagten entscheiden, wenn dieser die
 
 Kassationsbeschwerde allein oder soweit sie der Auditor oder der Oberauditor ausdrücklich zu seinen Gunsten eingereicht hat.
-Art. 193159
+Art. 193183
 
 Kosten; Entschädigung
 
 Für Kosten und Entschädigung gilt sinngemäss Artikel 183.
+
+183
+
+68
+
+Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
+
+Militärstrafprozess
+
 Art. 194
+
+322.1
 
 Eröffnung und Zustellung des Urteils
 
@@ -4589,19 +4653,8 @@ Eröffnung und Zustellung des Urteils
 ist ihnen freigestellt.
 2 Für die Zustellung des begründeten Urteils gilt Artikel 154.
 
-159
-
-Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-
-67
-
-322.1
-
-Militärstrafrechtspflege
-
 Vierter Abschnitt: Rekurs
-Art. 195160 Zulässigkeit
+Art. 195184 Zulässigkeit
 Gegen Entscheide der Militär- und der Militärappellationsgerichte kann, sofern die
 Appellation oder die Kassationsbeschwerde nicht zulässig ist, Rekurs an das Militärkassationsgericht erhoben werden, namentlich in folgenden Fällen:
 a.
@@ -4628,13 +4681,13 @@ f.
 
 Anordnung von Haft im Anschluss an die Urteilseröffnung.
 
-Art. 196161
+Art. 196185
 
 Legitimation
 
 Der Rekurs kann vom Angeklagten, seinem Verteidiger und vom Auditor erhoben
 werden. Der Geschädigte kann in den Fällen von Artikel 195 Buchstaben d, e, f und
-g162 Rekurs erheben.
+g186 Rekurs erheben.
 Art. 197
 
 Frist; Verfahren
@@ -4649,29 +4702,28 @@ nach Artikel 195 Buchstaben e und f an den Entscheid über die Bestrafung gebund
 3 Eine mündliche Parteiverhandlung findet nicht statt. Hingegen kann ein weiterer
 
 Schriftenwechsel angeordnet werden.
+184
+
+Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
+des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
+BBl 2007 8353).
+185 Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
+186 Dieser Bst. ist heute aufgehoben.
+
+69
+
+322.1
+
+Militärstrafrechtspflege
+
 Art. 198
 
 Entscheid
 
 Wird der Rekurs gutgeheissen, kann das Militärkassationsgericht den Fall zu neuer
 Entscheidung an die Vorinstanz zurückweisen oder in der Sache selber entscheiden.
-
-160
-
-Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
-des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
-BBl 2007 8353).
-161 Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-162 Dieser Bst. ist heute aufgehoben.
-
-68
-
-Militärstrafprozess
-
-Art. 199163
-
-322.1
+Art. 199187
 
 Kosten; Entschädigung
 
@@ -4709,14 +4761,29 @@ e.
 eine Verletzung der Ausstandsvorschriften vorliegt, die früher nicht geltend
 gemacht werden konnte;
 
-f.164 der Europäische Gerichtshof für Menschenrechte oder das Ministerkomitee
-des Europarates eine Individualbeschwerde wegen Verletzung der Konvention vom 4. November 1950165 zum Schutze der Menschenrechte und Grundfreiheiten und deren Protokolle gutheisst und eine Wiedergutmachung nur
+f.188 der Europäische Gerichtshof für Menschenrechte oder das Ministerkomitee
+des Europarates eine Individualbeschwerde wegen Verletzung der Konvention vom 4. November 1950189 zum Schutze der Menschenrechte und Grundfreiheiten und deren Protokolle gutheisst und eine Wiedergutmachung nur
 durch eine Revision möglich ist; in diesem Fall muss das Revisionsgesuch,
 nach Zustellung des Entscheides der europäischen Behörden durch das Bundesamt für Justiz, innert 90 Tagen eingereicht werden.
 2 Nach Ablauf der Verjährungsfrist ist die Revision zuungunsten des Beurteilten
 
 ausgeschlossen.
+
+187
+
+Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
+188 Eingefügt durch Anhang Ziff. 16 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
+(AS 1992 288 337 Art. 2 Abs. 1 Bst. i; BBl 1991 II 465).
+189 SR 0.101
+
+70
+
+Militärstrafprozess
+
 Art. 201
+
+322.1
 
 Zivilrechtliche Ansprüche
 
@@ -4725,20 +4792,6 @@ Zivilrechtliche Ansprüche
 a.
 
 aus den in Artikel 200 Buchstaben b–e genannten Gründen;
-
-163
-
-Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-164 Eingefügt durch Anhang Ziff. 16 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992
-(AS 1992 288 337 Art. 2 Abs. 1 Bst. i; BBl 1991 II 465).
-165 SR 0.101
-
-69
-
-322.1
-
-Militärstrafrechtspflege
 
 b.
 
@@ -4758,13 +4811,13 @@ a.
 
 der Auditor;
 
-b.166 der Verurteilte, nach seinem Tod seine Verwandten und Verschwägerten in
+b.190 der Verurteilte, nach seinem Tod seine Verwandten und Verschwägerten in
 auf- oder absteigender Linie, seine Geschwister sowie der Ehegatte, die eingetragene Partnerin oder der eingetragene Partner;
 c.
 
 der gesetzliche Vertreter des Verurteilten;
 
-d.167 der Geschädigte, wenn er sich bereits vorher am Verfahren beteiligt hat und
+d.191 der Geschädigte, wenn er sich bereits vorher am Verfahren beteiligt hat und
 soweit der Entscheid seine Zivilforderungen betrifft oder sich auf deren Beurteilung auswirken kann.
 Art. 203
 
@@ -4773,7 +4826,7 @@ Gesuch; aufschiebende Wirkung
 1 Das Revisionsgesuch ist dem Militärkassationsgericht schriftlich einzureichen.
 2 Im Gesuch sind die Gründe und die Beweismittel anzugeben.
 3 Das Gesuch hemmt den Vollzug des Urteils nur, wenn der Präsident es verfügt.
-4 …168
+4 …192
 
 Art. 204
 
@@ -4782,30 +4835,29 @@ Amtliche Verteidigung
 Erscheint das Revisionsgesuch nicht zum vorneherein als aussichtslos, so kann der
 Präsident des Militärkassationsgerichts zur Ergänzung des Gesuches und für das
 weitere Verfahren einen amtlichen Verteidiger bestellen.
+
+190
+
+Fassung gemäss Anhang Ziff. 23 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+191 Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
+1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
+192 Aufgehoben durch Ziff. II des BG vom 20. März 1992, mit Wirkung seit 1. Sept. 1992
+(AS 1992 1679; BBl 1991 II 1462, IV 184).
+
+71
+
+322.1
 Art. 205
+
+Militärstrafrechtspflege
 
 Weitere Abklärungen
 
 Hält der Präsident des Militärkassationsgerichts weitere Abklärungen für notwendig,
 so nimmt er diese selbst vor oder lässt sie durch ein Mitglied des Gerichts oder den
 Untersuchungsrichter vornehmen.
-
-166
-
-Fassung gemäss Anhang Ziff. 23 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-167 Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
-1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-168 Aufgehoben durch Ziff. II des BG vom 20. März 1992, mit Wirkung seit 1. Sept. 1992
-(AS 1992 1679; BBl 1991 II 1462, IV 184).
-
-70
-
-Militärstrafprozess
-
 Art. 206
-
-322.1
 
 Rechtskraft des angefochtenen Urteils
 
@@ -4851,41 +4903,35 @@ Rechtskraft
 
 Ein Urteil wird rechtskräftig, wenn die Frist zur Einreichung der Appellation oder
 der Kassationsbeschwerde unbenützt verstrichen ist oder das Begehren zurückgezogen oder abgewiesen wurde.
-Art. 211169
+
+72
+
+Militärstrafprozess
+
+Art. 211193
+
+322.1
 
 Vollzugskanton
 
 1 Als Vollzugskanton ist der Kanton zu bezeichnen, in dem die verurteilte Person
 
 ihren Wohnsitz hat.
-
-169
-
-Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
-des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
-BBl 2007 8353).
-
-71
-
-322.1
-
-Militärstrafrechtspflege
-
 2 Der Bundesrat bestimmt den Vollzugskanton für Personen, die keinen Wohnsitz in
-der Schweiz haben.
 
-Art. 212170
+der Schweiz haben.
+Art. 212194
 
 Vollzug der Strafen und Massnahmen
 
-1 Der Vollzugskanton vollzieht die Freiheitsstrafe, die Geldstrafe, die Busse, die
+1 Der Vollzugskanton vollzieht die Freiheitsstrafe, die Geldstrafe, die Busse und die
 
-gemeinnützige Arbeit und die Massnahmen. Vorbehalten bleibt der militärische
-Vollzug der Freiheitsstrafe nach Artikel 34b MStG171.
+Massnahmen.195 Vorbehalten bleibt der militärische Vollzug der Freiheitsstrafe nach
+Artikel 34b MStG196.
 2 Der Ertrag der Geldstrafen und der Bussen sowie der Einziehung geht an den
 
 einziehenden Kanton. Vorbehalten bleibt Artikel 53 MStG.
-Art. 213172
+Art. 213197
 Art. 214
 
 Einzug von Gerichtskosten
@@ -4893,37 +4939,33 @@ Einzug von Gerichtskosten
 Sind dem Verurteilten Kosten auferlegt worden, so werden sie nach den Vorschriften
 über die Vollstreckung der Zivilurteile eingezogen. Eine Umwandlung in Haft findet
 nicht statt.
-Art. 215173
+Art. 215198
 
 Vollzugskosten; Rückgriffsrecht
 
 1 Die Kantone tragen die Kosten des Vollzugs von Strafen und Massnahmen.
 2 Gegen den Betroffenen steht dem Kanton für die Kosten des Vollzugs von Mass-
 
-nahmen nach den Artikeln 56–65 StGB174 ein Rückgriffsrecht zu.175
+nahmen nach den Artikeln 56–65 StGB199 ein Rückgriffsrecht zu.200
 
-Fünftes Kapitel: Strafverfahren gegen Ausländer
-Art. 216
+193
 
-Genfer Abkommen
+194
 
-Für Strafverfahren, die in Kriegszeiten gegen Ausländer durchgeführt werden, bleiben die vom vorliegenden Gesetz abweichenden Bestimmungen der Genfer Abkommen über den Schutz der Kriegsopfer 176 vorbehalten.
-
-170
-
-171
-172
-173
-174
-175
-
-176
-
-72
+195
+196
+197
+198
+199
+200
 
 Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
 des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
 BBl 2007 8353).
+Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
+des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
+BBl 2007 8353).
+Fassung gemäss Anhang Ziff. 4 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
 SR 321.0
 Aufgehoben durch Ziff. II des BG vom 20. März 1992, mit Wirkung seit 1. Sept. 1992
 (AS 1992 1679; BBl 1991 II 1462, IV 184).
@@ -4933,13 +4975,20 @@ SR 311.0
 Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
 des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
 BBl 2007 8353).
-SR 0.518.12, 0.518.221, 0.518.23, 0.518.42, 0.518.51
 
-Militärstrafprozess
-
-Art. 217
+73
 
 322.1
+
+Militärstrafrechtspflege
+
+Fünftes Kapitel: Strafverfahren gegen Ausländer
+Art. 216
+
+Genfer Abkommen
+
+Für Strafverfahren, die in Kriegszeiten gegen Ausländer durchgeführt werden, bleiben die vom vorliegenden Gesetz abweichenden Bestimmungen der Genfer Abkommen über den Schutz der Kriegsopfer 201 vorbehalten.
+Art. 217
 
 Abweichung von Strafmindestmassen
 
@@ -4955,7 +5004,7 @@ Art. 219
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 28. Juni 1889 177 über die Militärstrafgerichtsordnung wird
+Das Bundesgesetz vom 28. Juni 1889 202 über die Militärstrafgerichtsordnung wird
 aufgehoben.
 Art. 220
 
@@ -4978,342 +5027,297 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 1980178
+Datum des Inkrafttretens: 1. Januar 1980203
 
-177
-178
+201
+202
+203
 
+74
+
+SR 0.518.12, 0.518.221, 0.518.23, 0.518.42, 0.518.51
 (BS 3 456. AS 1951 437 Ziff. II, 1968 212 Ziff. III]
 BRB vom 11. Juli 1979
-
-73
-
-322.1
-
-Militärstrafrechtspflege
-
-Inhaltsverzeichnis
-
-Erster Titel: Gerichtsordnung
-Erstes Kapitel: Grundsatz
-Unabhängigkeit .............................................................................. Art. 1
-
-Zweites Kapitel: Militärjustiz
-Einteilung von Offizieren .............................................................. Art. 2
-Einteilung von Unteroffizieren und Soldaten ................................ Art. 3
-Funktionen ..................................................................................... Art. 4
-
-Drittes Kapitel: Gerichte
-Erster Abschnitt: Militärgerichte
-Sachliche Zuständigkeit ................................................................. Art. 5
-Zahl der Gerichte; Sprachen .......................................................... Art. 6
-Wahl der Richter ............................................................................ Art. 7
-Zusammensetzung ......................................................................... Art. 8
-
-Zweiter Abschnitt: Militärappellationsgerichte
-Sachliche Zuständigkeit ................................................................. Art. 9
-Zahl der Gerichte; Sprachen ........................................................ Art. 10
-Wahl der Richter, fachliche Voraussetzungen............................. Art. 11
-Zusammensetzung ....................................................................... Art. 12
-
-Dritter Abschnitt: Militärkassationsgericht
-Sachliche Zuständigkeit ............................................................... Art. 13
-Wahl der Richter; fachliche Voraussetzungen ............................ Art. 14
-Zusammensetzung ....................................................................... Art. 15
-Eid und Gelübde ........................................................................ Art. 15a
-
-Viertes Kapitel: Oberauditor
-Funktion ....................................................................................... Art. 16
-Wahl; Grad................................................................................... Art. 17
-
-Fünftes Kapitel: Rechtshilfe
-Grundsätze ................................................................................... Art. 18
-Kenntnisgabe von Strafakten ....................................................... Art. 19
-Zulässigkeit der Rechtshilfe ........................................................ Art. 20
-Streitigkeiten ................................................................................ Art. 21
-Vorsorgliche Amtshandlungen militärischer Strafbehörden ....... Art. 22
-Vorsorgliche Amtshandlungen ziviler Strafbehörden ................. Art. 23
-74
 
 Militärstrafprozess
 
 322.1
 
-Vorladungen ziviler Gerichte an Angehörigen der Armee...........Art. 24
-Unentgeltlichkeit ..........................................................................Art. 25
+Inhaltsverzeichnis
 
-Zweiter Titel: Verfahren
-Erstes Kapitel: Allgemeine Bestimmungen
-Erster Abschnitt: Gerichtsstand
-Einteilung .....................................................................................Art. 26
-Schulen, Lehrgänge und Kurse.....................................................Art. 27
-Ort der Begehung .........................................................................Art. 28
-Subsidiäre Gerichtsstände ............................................................Art. 29
-Gerichtsstand bei mehreren strafbaren Handlungen und bei
-Mittäterschaft ................................................................................Art. 30
-Besonderer Gerichtsstand .............................................................Art. 31
-Streitiger Gerichtsstand ................................................................Art. 32
+Erster Titel: Gerichtsordnung
+Erstes Kapitel: Grundsatz
+Unabhängigkeit...............................................................................Art. 1
 
-Zweiter Abschnitt: Ausstand von Gerichtspersonen
-Ausschliessung .............................................................................Art. 33
-Ablehnung ....................................................................................Art. 34
-Anzeigepflicht ..............................................................................Art. 35
-Ausstandsbegehren .......................................................................Art. 36
-Entscheid ......................................................................................Art. 37
+Zweites Kapitel: Militärjustiz
+Einteilung in die Militärjustiz .........................................................Art. 2
+Aufgehoben .....................................................................................Art. 3
+Funktionen ......................................................................................Art. 4
 
-Dritter Abschnitt: Protokolle
-Inhalt und Form ............................................................................Art. 38
-Hauptverhandlung ........................................................................Art. 39
-Augenschein und Hausdurchsuchung...........................................Art. 40
-Beschlagnahme und Verwahrung .................................................Art. 41
+Drittes Kapitel: Strafbehörden
+Erster Abschnitt: Strafverfolgungsbehörden
+Untersuchungsrichter ....................................................................Art. 4a
+Auditor ..........................................................................................Art. 4b
+Zahl und Organisation .................................................................. Art. 4c
 
-Vierter Abschnitt: Entscheide und Akten
-Entscheide.....................................................................................Art. 42
-Verwaltung der Akten ..................................................................Art. 43
-Rückgabe von Belegen .................................................................Art. 44
-Akteneinsicht ................................................................................Art. 45
+1a. Abschnitt: Militärgerichte
+Sachliche Zuständigkeit..................................................................Art. 5
+Zahl der Gerichte; Sprachen ...........................................................Art. 6
+Wahl der Richter.............................................................................Art. 7
+Zusammensetzung ..........................................................................Art. 8
 
-Fünfter Abschnitt: Fristen
-Berechnung, Wahrung und Erstreckung.......................................Art. 46
-Wiederherstellung.........................................................................Art. 47
+Zweiter Abschnitt: Militärappellationsgerichte
+Sachliche Zuständigkeit..................................................................Art. 9
+Zahl der Gerichte; Sprachen .........................................................Art. 10
+Wahl der Richter, fachliche Voraussetzungen .............................Art. 11
+Zusammensetzung ........................................................................Art. 12
 
-Sechster Abschnitt: Öffentlichkeit und Sitzungspolizei
-Öffentlichkeit ................................................................................Art. 48
-Sitzungspolizei .............................................................................Art. 49
-Sitzungslokal; Vollzugsorgan .......................................................Art. 50
+Dritter Abschnitt: Militärkassationsgericht
+Sachliche Zuständigkeit................................................................Art. 13
+Wahl der Richter; fachliche Voraussetzungen .............................Art. 14
+Zusammensetzung ........................................................................Art. 15
+Eid und Gelübde .........................................................................Art. 15a
+
+Viertes Kapitel: Oberauditor
+Funktion ........................................................................................Art. 16
+Wahl; Grad ...................................................................................Art. 17
+
+Fünftes Kapitel: Rechtshilfe
+Grundsätze ....................................................................................Art. 18
+Kenntnisgabe von Strafakten ........................................................Art. 19
 75
 
 322.1
 
 Militärstrafrechtspflege
 
-Siebenter Abschnitt:
-Einvernahme des Beschuldigten; freies Geleit
-Vorladung .................................................................................... Art. 51
-Durchführung ............................................................................... Art. 52
-Freies Geleit ................................................................................. Art. 53
+Zulässigkeit der Rechtshilfe ........................................................ Art. 20
+Streitigkeiten ................................................................................ Art. 21
+Vorsorgliche Amtshandlungen militärischer Strafbehörden ....... Art. 22
+Vorsorgliche Amtshandlungen ziviler Strafbehörden ................. Art. 23
+Vorladungen ziviler Gerichte an Angehörigen der Armee .......... Art. 24
+Unentgeltlichkeit.......................................................................... Art. 25
 
-Achter Abschnitt: Anhaltung; Vorläufige Festnahme;
-Untersuchungs- und Sicherheitshaft
-Allgemeines Anhaltungsrecht ...................................................... Art. 54
-Polizeiliche Anhaltung............................................................... Art. 54a
-Vorläufige Festnahme .................................................................. Art. 55
-Dauer der vorläufigen Festnahme .............................................. Art. 55a
-Untersuchungs- und Sicherheitshaft ............................................ Art. 56
-Haftbefehl .................................................................................... Art. 57
-Fahndung ..................................................................................... Art. 58
-Erste Einvernahme; Haftdauer ..................................................... Art. 59
-Sicherheitshaft nach der Verurteilung ......................................... Art. 60
-Freiheitsbeschränkung ................................................................. Art. 61
+Zweiter Titel: Verfahren
+Erstes Kapitel: Allgemeine Bestimmungen
+Erster Abschnitt: Gerichtsstand
+Grundsatz ..................................................................................... Art. 26
+Aufgehoben ............................................................................ Art. 27–29
+Gerichtsstand bei mehreren strafbaren Handlungen und
+bei Mittäterschaft ......................................................................... Art. 30
+Besonderer Gerichtsstand ............................................................ Art. 31
+Streitiger Gerichtsstand ............................................................... Art. 32
 
-Neunter Abschnitt: Untersuchungsmassnahmen
-Anordnung ................................................................................... Art. 62
-Beschlagnahme ............................................................................ Art. 63
-Herausgabe von beschlagnahmten Gegenständen und
-Vermögenswerten ........................................................................ Art. 64
-Körperliche Untersuchung, Blutprobe, Abklärung des
-Geisteszustandes .......................................................................... Art. 65
-Durchsuchung von Wohnungen und Personen ............................ Art. 66
-Privat- oder Berufsgeheimnis ...................................................... Art. 67
-Rückgabe oder Verwertung von beschlagnahmten
-Gegenständen und Vermögenswerten ......................................... Art. 68
-Autopsie, Exhumierung ............................................................... Art. 69
+Zweiter Abschnitt: Ausstand von Gerichtspersonen
+Ausschliessung ............................................................................ Art. 33
+Ablehnung.................................................................................... Art. 34
+Anzeigepflicht.............................................................................. Art. 35
+Ausstandsbegehren ...................................................................... Art. 36
+Entscheid...................................................................................... Art. 37
 
-Zehnter Abschnitt:
-Überwachung des Post- und Fernmeldeverkehrs
-Voraussetzungen .......................................................................... Art. 70
-Gegenstand der Überwachung ................................................... Art. 70a
-Schutz von Berufsgeheimnissen ................................................ Art. 70b
-Genehmigungspflicht und Rahmenbewilligung .........................Art. 70c
-Verkehrs- und Rechnungsdaten, Teilnehmeridentifikation ....... Art. 70d
-Genehmigungsverfahren .............................................................Art. 70e
-Beendigung der Überwachung ................................................... Art. 70f
+Dritter Abschnitt: Protokolle
+Inhalt und Form ........................................................................... Art. 38
+Hauptverhandlung........................................................................ Art. 39
+Augenschein und Hausdurchsuchung .......................................... Art. 40
+Beschlagnahme und Verwahrung ................................................ Art. 41
+
+Vierter Abschnitt: Entscheide und Akten
+Entscheide .................................................................................... Art. 42
+Verwaltung der Akten.................................................................. Art. 43
+Rückgabe von Belegen ................................................................ Art. 44
+Akteneinsicht ............................................................................... Art. 45
+
+Fünfter Abschnitt: Fristen
+Berechnung, Wahrung und Erstreckung ...................................... Art. 46
+Wiederherstellung ........................................................................ Art. 47
+
 76
 
 Militärstrafprozess
 
 322.1
 
-Nicht benötigte Ergebnisse aus genehmigten
-Überwachungen ..........................................................................Art. 70g
-Verwertbarkeit von Ergebnissen aus nicht genehmigten
-Überwachungen ..........................................................................Art. 70h
-Zufallsfunde ................................................................................ Art. 70i
-Mitteilung ................................................................................... Art. 70j
-Beschwerde................................................................................. Art. 70k
+Sechster Abschnitt: Öffentlichkeit und Sitzungspolizei
+Öffentlichkeit ................................................................................Art. 48
+Sitzungspolizei .............................................................................Art. 49
+Sitzungslokal; Vollzugsorgan .......................................................Art. 50
 
-Zehnter a Abschnitt: Überwachung mit technischen
-Überwachungsgeräten
-Überwachung mit technischen Überwachungsgeräten .................Art. 71
-Zweck des Einsatzes ...................................................................Art. 71a
-Voraussetzung und Durchführung ..............................................Art. 71b
-Beschwerde................................................................................. Art. 71c
-Aufgehoben ...................................................................................Art. 72
-Aufgehoben .................................................................................Art. 72a
+Siebenter Abschnitt:
+Einvernahme des Beschuldigten; freies Geleit
+Vorladung .....................................................................................Art. 51
+Durchführung ...............................................................................Art. 52
+Freies Geleit..................................................................................Art. 53
 
-Zehnter b Abschnitt: Verdeckte Ermittlung
-Begriff...........................................................................................Art. 73
-Voraussetzungen.........................................................................Art. 73a
-Anforderungen an die eingesetzten Personen.............................Art. 73b
-Legende und Zusicherung der Anonymität ................................ Art. 73c
-Genehmigungsverfahren.............................................................Art. 73d
-Instruktion vor dem Einsatz........................................................ Art. 73e
-Führungsperson .......................................................................... Art. 73f
-Pflichten der verdeckten Ermittlerinnen und Ermittler ..............Art. 73g
-Mass der zulässigen Einwirkung ................................................Art. 73h
-Einsatz bei der Verfolgung von Delikten gegen das
-Betäubungsmittelgesetz .............................................................. Art. 73i
-Vorzeigegeld............................................................................... Art. 73j
-Zufallsfunde ................................................................................ Art. 73k
-Beendigung des Einsatzes .......................................................... Art. 73l
-Mitteilung .................................................................................. Art. 73m
-Beschwerde.................................................................................Art. 73n
+Achter Abschnitt: Anhaltung; Vorläufige Festnahme;
+Untersuchungs- und Sicherheitshaft
+Allgemeines Anhaltungsrecht ......................................................Art. 54
+Polizeiliche Anhaltung ...............................................................Art. 54a
+Vorläufige Festnahme ..................................................................Art. 55
+Dauer der vorläufigen Festnahme...............................................Art. 55a
+Untersuchungs- und Sicherheitshaft .............................................Art. 56
+Haftbefehl .....................................................................................Art. 57
+Fahndung ......................................................................................Art. 58
+Erste Einvernahme; Haftdauer .....................................................Art. 59
+Sicherheitshaft nach der Verurteilung ..........................................Art. 60
+Freiheitsbeschränkung ..................................................................Art. 61
 
-Zehnter c Abschnitt: Verdeckte Fahndung
-Begriff.........................................................................................Art. 73o
-Voraussetzungen.........................................................................Art. 73p
-Anforderungen an die eingesetzten Personen und
-Durchführung .............................................................................Art. 73q
-Beendigung und Mitteilung ........................................................ Art. 73r
+Neunter Abschnitt: Untersuchungsmassnahmen
+Anordnung ....................................................................................Art. 62
+Beschlagnahme .............................................................................Art. 63
+Herausgabe von beschlagnahmten Gegenständen und
+Vermögenswerten .........................................................................Art. 64
+Körperliche Untersuchung, Blutprobe, Abklärung des
+Geisteszustandes ...........................................................................Art. 65
+Durchsuchung von Wohnungen und Personen.............................Art. 66
+Privat- oder Berufsgeheimnis .......................................................Art. 67
+Rückgabe oder Verwertung von beschlagnahmten
+Gegenständen und Vermögenswerten ..........................................Art. 68
+Autopsie, Exhumierung ................................................................Art. 69
 
+Zehnter Abschnitt:
+Überwachung des Post- und Fernmeldeverkehrs
+Voraussetzungen...........................................................................Art. 70
+Gegenstand der Überwachung ....................................................Art. 70a
+Schutz von Berufsgeheimnissen .................................................Art. 70b
 77
 
 322.1
 
 Militärstrafrechtspflege
 
-Elfter Abschnitt: Zeugen und Auskunftspersonen
-Zeugnispflicht .............................................................................. Art. 74
-Zeugnisverweigerung .................................................................. Art. 75
-Hinweis auf Zeugnisverweigerungsrecht .................................... Art. 76
-Dienst- und Amtsgeheimnis ........................................................ Art. 77
-Vorladung .................................................................................... Art. 78
-Einvernahme ................................................................................ Art. 79
-Persönliche Verhältnisse .............................................................. Art. 80
-Ausbleiben von Zeugen ............................................................... Art. 81
-Widerrechtliche Zeugnisverweigerung ........................................ Art. 82
-Entschädigung.............................................................................. Art. 83
-Auskunftsperson .......................................................................... Art. 84
+Genehmigungspflicht und Rahmenbewilligung .........................Art. 70c
+Verkehrs- und Rechnungsdaten, Teilnehmeridentifikation ....... Art. 70d
+Genehmigungsverfahren .............................................................Art. 70e
+Beendigung der Überwachung ................................................... Art. 70f
+Nicht benötigte Ergebnisse aus genehmigten
+Überwachungen ......................................................................... Art. 70g
+Verwertbarkeit von Ergebnissen aus nicht genehmigten
+Überwachungen ......................................................................... Art. 70h
+Zufallsfunde ................................................................................ Art. 70i
+Mitteilung ................................................................................... Art. 70j
+Beschwerde .................................................................................Art. 70k
 
-Elfter a Abschnitt: Opfer und ihre Angehörigen
-Grundsatz ................................................................................... Art. 84a
-Information des Opfers und Meldung........................................ Art. 84b
-Persönlichkeitsschutz des Opfers ...............................................Art. 84c
-Opfer von Straftaten gegen die sexuelle Integrität .................... Art. 84d
-Beistand und Aussageverweigerung ...........................................Art. 84e
-Verfahrensrechte ......................................................................... Art. 84f
-Zivilansprüche ........................................................................... Art. 84g
-Besondere Massnahmen zum Schutz von Kindern ................... Art. 84h
-Einstellung des Strafverfahrens .................................................. Art. 84i
+Zehnter a Abschnitt: Überwachung mit technischen
+Überwachungsgeräten
+Überwachung mit technischen Überwachungsgeräten ................ Art. 71
+Zweck des Einsatzes .................................................................. Art. 71a
+Voraussetzung und Durchführung ............................................. Art. 71b
+Beschwerde .................................................................................Art. 71c
+Aufgehoben ............................................................. Art. 72 und Art. 72a
 
-Zwölfter Abschnitt: Sachverständige
-Sachverständige ........................................................................... Art. 85
-Schweigepflicht ........................................................................... Art. 86
-Ernennung .................................................................................... Art. 87
-Ausstand ...................................................................................... Art. 88
-Pflicht zur Annahme des Auftrages ............................................. Art. 89
-Pflichtwidriges Verhalten ............................................................ Art. 90
-Abgabe des Gutachtens................................................................ Art. 91
-Neue Begutachtung ...................................................................... Art. 92
-Entschädigung.............................................................................. Art. 93
+Zehnter b Abschnitt: Verdeckte Ermittlung
+Begriff .......................................................................................... Art. 73
+Voraussetzungen ........................................................................ Art. 73a
+Anforderungen an die eingesetzten Personen ............................ Art. 73b
+Legende und Zusicherung der Anonymität ................................Art. 73c
+Genehmigungsverfahren ............................................................ Art. 73d
+Instruktion vor dem Einsatz ........................................................Art. 73e
+Führungsperson........................................................................... Art. 73f
+Pflichten der verdeckten Ermittlerinnen und Ermittler ............. Art. 73g
+Mass der zulässigen Einwirkung ............................................... Art. 73h
+Einsatz bei der Verfolgung von Delikten gegen das
+Betäubungsmittelgesetz .............................................................. Art. 73i
+Vorzeigegeld ............................................................................... Art. 73j
+Zufallsfunde ................................................................................Art. 73k
+Beendigung des Einsatzes........................................................... Art. 73l
+Mitteilung ................................................................................. Art. 73m
+Beschwerde ................................................................................ Art. 73n
 
-Dreizehnter Abschnitt: Augenschein
-..................................................................................................... Art. 94
-
-Vierzehnter Abschnitt: Dolmetscher und Übersetzer
-Beizug .......................................................................................... Art. 95
-Schweigepflicht ........................................................................... Art. 96
+Zehnter c Abschnitt: Verdeckte Fahndung
+Begriff ........................................................................................ Art. 73o
+Voraussetzungen ........................................................................ Art. 73p
 78
 
 Militärstrafprozess
 
 322.1
 
-Straffolgen bei falscher Übersetzung ...........................................Art. 97
-Ausstand .......................................................................................Art. 98
+Anforderungen an die eingesetzten Personen und
+Durchführung .............................................................................Art. 73q
+Beendigung und Mitteilung ........................................................ Art. 73r
 
-Vierzehnter a Abschnitt:
-Schutz von Verfahrensbeteiligten
-Grundsatz ....................................................................................Art. 98a
-Zusicherung der Anonymitätswahrung 1. Voraussetzungen ......Art. 98b
-2. Verfahren ................................................................................ Art. 98c
-3. Massnahmen ...........................................................................Art. 98d
+Elfter Abschnitt: Zeugen und Auskunftspersonen
+Zeugnispflicht ...............................................................................Art. 74
+Zeugnisverweigerung ...................................................................Art. 75
+Hinweis auf Zeugnisverweigerungsrecht .....................................Art. 76
+Dienst- und Amtsgeheimnis .........................................................Art. 77
+Vorladung .....................................................................................Art. 78
+Einvernahme .................................................................................Art. 79
+Persönliche Verhältnisse ..............................................................Art. 80
+Ausbleiben von Zeugen ................................................................Art. 81
+Widerrechtliche Zeugnisverweigerung ........................................Art. 82
+Entschädigung ..............................................................................Art. 83
+Auskunftsperson ...........................................................................Art. 84
 
-Fünfzehnter Abschnitt: Verteidiger
-Zulassung; Verpflichtung .............................................................Art. 99
+Elfter a Abschnitt: Opfer und ihre Angehörigen
+Grundsatz ....................................................................................Art. 84a
+Information des Opfers und Meldung ........................................Art. 84b
+Persönlichkeitsschutz des Opfers ............................................... Art. 84c
+Opfer von Straftaten gegen die sexuelle Integrität .....................Art. 84d
+Beistand und Aussageverweigerung........................................... Art. 84e
+Verfahrensrechte......................................................................... Art. 84f
+Zivilansprüche ............................................................................Art. 84g
+Besondere Massnahmen zum Schutz von Kindern ....................Art. 84h
+Einstellung des Strafverfahrens .................................................. Art. 84i
 
-Zweites Kapitel: Verfahrensablauf
-Erster Abschnitt: Einleitung des Verfahrens
-Massnahmen der Truppe ............................................................Art. 100
-Zuständigkeit für die Anordnung der vorläufigen
-Beweisaufnahme und der Voruntersuchung ...............................Art. 101
-Voraussetzungen und Zweck der vorläufigen
-Beweisaufnahme.........................................................................Art. 102
-Voraussetzungen und Zweck der Voruntersuchung ...................Art. 103
-Verfahren bei der vorläufigen Beweisaufnahme ........................Art. 104
-Untersuchungsbefehl ..................................................................Art. 105
-Zuständigkeit des Untersuchungsrichters ...................................Art. 106
-Unabhängigkeit des Untersuchungsrichters ...............................Art. 107
-Durchführung des Verfahrens ....................................................Art. 108
-Beizug des Verteidigers ..............................................................Art. 109
-Rechte des Verteidigers ..............................................................Art. 110
-Ausdehnung der Voruntersuchung .............................................Art. 111
-Abschluss der Voruntersuchung .................................................Art. 112
-Ergänzung der Voruntersuchung ................................................Art. 113
-Anklage; Strafmandat .................................................................Art. 114
-Anklageschrift ............................................................................Art. 115
-Einstellung des Verfahrens und Disziplinarstrafe ......................Art. 116
-Kosten und Entschädigung .........................................................Art. 117
-Rekurs und Disziplinargerichtsbeschwerde ...............................Art. 118
+Zwölfter Abschnitt: Sachverständige
+Sachverständige ............................................................................Art. 85
+Schweigepflicht ............................................................................Art. 86
+Ernennung.....................................................................................Art. 87
+Ausstand .......................................................................................Art. 88
+Pflicht zur Annahme des Auftrages ..............................................Art. 89
+Pflichtwidriges Verhalten .............................................................Art. 90
+Abgabe des Gutachtens ................................................................Art. 91
+Neue Begutachtung ......................................................................Art. 92
+Entschädigung ..............................................................................Art. 93
 
-Zweiter Abschnitt: Strafmandatverfahren
-Voraussetzungen.........................................................................Art. 119
-Form und Inhalt ..........................................................................Art. 120
-Eröffnung ....................................................................................Art. 121
+Dreizehnter Abschnitt: Augenschein
+......................................................................................................Art. 94
+
 79
 
 322.1
 
 Militärstrafrechtspflege
 
-Einsprache.................................................................................. Art. 122
-Rechtskraft, Rückzug der Einsprache ........................................ Art. 123
+Vierzehnter Abschnitt: Dolmetscher und Übersetzer
+Beizug .......................................................................................... Art. 95
+Schweigepflicht ........................................................................... Art. 96
+Straffolgen bei falscher Übersetzung........................................... Art. 97
+Ausstand ...................................................................................... Art. 98
 
-Dritter Abschnitt: Vorbereitung der Hauptverhandlung
-Ansetzung der Hauptverhandlung ............................................. Art. 124
-Vorladung des Angeklagten ...................................................... Art. 125
-Öffentliche Bekanntmachung .................................................. Art. 125a
-Ersatzrichter ............................................................................... Art. 126
-Verteidigung .............................................................................. Art. 127
-Anordnung von Beweisaufnahmen............................................ Art. 128
-Vorgezogene Beweisaufnahmen ............................................... Art. 129
+Vierzehnter a Abschnitt:
+Schutz von Verfahrensbeteiligten
+Grundsatz ................................................................................... Art. 98a
+Zusicherung der Anonymitätswahrung 1. Voraussetzungen ..... Art. 98b
+2. Verfahren ................................................................................Art. 98c
+3. Massnahmen .......................................................................... Art. 98d
 
-Vierter Abschnitt: Hauptverhandlung und Urteil
-Teilnahme .................................................................................. Art. 130
-Ausbleiben des Angeklagten ..................................................... Art. 131
-Ausbleiben eines Zeugen ........................................................... Art. 132
-Ausbleiben des Verteidigers oder eines Sachverständigen ....... Art. 133
-Eröffnung der Hauptverhandlung .............................................. Art. 134
-Feststellung der Personalien; Verlesen der Anklageschrift ....... Art. 135
-Erledigung von Einsprachen; Unzuständigkeit des Gerichts..... Art. 136
-Befragung des Angeklagten ....................................................... Art. 137
-Vorlage von Beweisstücken: Einvernahme von Zeugen ........... Art. 138
-Widersprüche: Gedächtnislücken .............................................. Art. 139
-Befragung von Sachverständigen .............................................. Art. 140
-Verlesen von Beweisurkunden .................................................. Art. 141
-Neue Beweisanträge .................................................................. Art. 142
-Unterbrechung oder Verschiebung der Hauptverhandlung ....... Art. 143
-Parteivorträge ............................................................................. Art. 144
-Urteil .......................................................................................... Art. 145
-Urteilsfällung ............................................................................. Art. 146
-Gegenstand des Urteils .............................................................. Art. 147
-Änderung des rechtlichen Gesichtspunkts ................................. Art. 148
-Leichter Fall eines Verbrechens oder Vergehens ...................... Art. 149
-Sicherheitshaft ........................................................................... Art. 150
-Kosten und Entschädigung ........................................................ Art. 151
-Mündliche Urteilseröffnung ...................................................... Art. 152
-Form und Inhalt des Urteils ....................................................... Art. 153
-Zustellung von Urteilsausfertigungen........................................ Art. 154
+Fünfzehnter Abschnitt: Verteidiger
+Zulassung; Verpflichtung ............................................................ Art. 99
+
+Zweites Kapitel: Verfahrensablauf
+Erster Abschnitt: Einleitung des Verfahrens
+Massnahmen der Truppe............................................................ Art. 100
+Zuständigkeit für die Anordnung der vorläufigen
+Beweisaufnahme und der Voruntersuchung .............................. Art. 101
+Voraussetzungen und Zweck der vorläufigen
+Beweisaufnahme ........................................................................ Art. 102
+Voraussetzungen und Zweck der Voruntersuchung .................. Art. 103
+Verfahren bei der vorläufigen Beweisaufnahme ....................... Art. 104
+Untersuchungsbefehl ................................................................. Art. 105
+Aufgehoben .................................................................. Art. 106 und 107
+Durchführung des Verfahrens.................................................... Art. 108
+Beizug des Verteidigers ............................................................. Art. 109
+Rechte des Verteidigers ............................................................. Art. 110
+Ausdehnung der Voruntersuchung ............................................ Art. 111
+Abschluss der Voruntersuchung ................................................ Art. 112
+Ergänzung der Voruntersuchung ............................................... Art. 113
+Anklage; Strafmandat ................................................................ Art. 114
+Anklageschrift............................................................................ Art. 115
+Einstellung des Verfahrens und Disziplinarstrafe ..................... Art. 116
+Kosten und Entschädigung ........................................................ Art. 117
+Rekurs und Disziplinargerichtsbeschwerde ............................... Art. 118
 
 80
 
@@ -5321,115 +5325,160 @@ Militärstrafprozess
 
 322.1
 
-Fünfter Abschnitt:
-Verfahren gegen Abwesende und Wiederaufnahme
-Besondere Vorschriften für die Hauptverhandlung und das
-Urteil ...........................................................................................Art. 155
-Begehren um Aufhebung des Abwesenheitsurteils;
-Wirkung ......................................................................................Art. 156
-Verzicht auf Aufhebung des Abwesenheitsurteils......................Art. 157
-Dispensation im Abwesenheitsverfahren ...................................Art. 158
+Zweiter Abschnitt: Strafmandatverfahren
+Voraussetzungen.........................................................................Art. 119
+Form und Inhalt ..........................................................................Art. 120
+Eröffnung ....................................................................................Art. 121
+Einsprache ..................................................................................Art. 122
+Rechtskraft, Rückzug der Einsprache.........................................Art. 123
 
-Sechster Abschnitt:
-Verfahren bei Widerruf oder Rückversetzung
-Hauptverhandlung ......................................................................Art. 159
+Dritter Abschnitt: Vorbereitung der Hauptverhandlung
+Ansetzung der Hauptverhandlung ..............................................Art. 124
+Vorladung des Angeklagten .......................................................Art. 125
+Öffentliche Bekanntmachung ...................................................Art. 125a
+Ersatzrichter ................................................................................Art. 126
+Verteidigung ...............................................................................Art. 127
+Anordnung von Beweisaufnahmen ............................................Art. 128
+Vorgezogene Beweisaufnahmen ................................................Art. 129
 
-Siebenter Abschnitt: …
-Aufgehoben .........................................................................Art. 160–162
-
-Achter Abschnitt: Zivilrechtliche Ansprüche
-Grundsatz ....................................................................................Art. 163
-Verfahren ....................................................................................Art. 164
-Zulässigkeit der Beurteilung.......................................................Art. 165
-
-Drittes Kapitel: Rechtsmittel
-Erster Abschnitt: Beschwerde
-Zulässigkeit.................................................................................Art. 166
-Zuständigkeit ..............................................................................Art. 167
-Einreichung; Frist .......................................................................Art. 168
-Aufschiebende Wirkung .............................................................Art. 169
-Beschwerdeentscheid .................................................................Art. 170
-Kosten .........................................................................................Art. 171
-
-Zweiter Abschnitt: Appellation
-Zulässigkeit.................................................................................Art. 172
-Legitimation; aufschiebende Wirkung .......................................Art. 173
-Einreichung, Frist .......................................................................Art. 174
-Rückzug ......................................................................................Art. 175
-Übermittlung der Akten ..............................................................Art. 176
-Einhaltung der Frist; Verspätung................................................Art. 177
-Vorbereitung der Hauptverhandlung ..........................................Art. 178
-Ausbleiben des Angeklagten oder des Geschädigten .................Art. 179
-Vorführung des Angeklagten; Abwesenheitsverfahren..............Art. 180
-Hauptverhandlung ......................................................................Art. 181
-Entscheidungsbefugnis ...............................................................Art. 182
+Vierter Abschnitt: Hauptverhandlung und Urteil
+Teilnahme ...................................................................................Art. 130
+Ausbleiben des Angeklagten ......................................................Art. 131
+Ausbleiben eines Zeugen ............................................................Art. 132
+Ausbleiben des Verteidigers oder eines Sachverständigen ........Art. 133
+Eröffnung der Hauptverhandlung ...............................................Art. 134
+Feststellung der Personalien; Verlesen der Anklageschrift ........Art. 135
+Erledigung von Einsprachen; Unzuständigkeit des Gerichts .....Art. 136
+Befragung des Angeklagten .......................................................Art. 137
+Vorlage von Beweisstücken: Einvernahme von Zeugen ............Art. 138
+Widersprüche: Gedächtnislücken ...............................................Art. 139
+Befragung von Sachverständigen ...............................................Art. 140
+Verlesen von Beweisurkunden ...................................................Art. 141
+Neue Beweisanträge ...................................................................Art. 142
+Unterbrechung oder Verschiebung der Hauptverhandlung ........Art. 143
+Parteivorträge .............................................................................Art. 144
+Urteil ...........................................................................................Art. 145
+Urteilsfällung ..............................................................................Art. 146
+Gegenstand des Urteils ...............................................................Art. 147
+Änderung des rechtlichen Gesichtspunkts..................................Art. 148
+Leichter Fall eines Verbrechens oder Vergehens .......................Art. 149
+Sicherheitshaft ............................................................................Art. 150
+Kosten und Entschädigung .........................................................Art. 151
+Mündliche Urteilseröffnung .......................................................Art. 152
 81
 
 322.1
 
 Militärstrafrechtspflege
 
-Kosten; Entschädigung .............................................................. Art. 183
+Form und Inhalt des Urteils ....................................................... Art. 153
+Zustellung von Urteilsausfertigungen........................................ Art. 154
 
-Dritter Abschnitt: Kassation
-Zulässigkeit ................................................................................ Art. 184
-Kassationsgründe ....................................................................... Art. 185
-Legitimation; Fristen ................................................................. Art. 186
-Schriftenwechsel; Wirkung ....................................................... Art. 187
-Vorbereitung der Verhandlung .................................................. Art. 188
-Weiterer Schriftenwechsel; Entscheidungsbefugnis.................. Art. 189
-Beurteilung ................................................................................ Art. 190
-Rückweisung.............................................................................. Art. 191
-Neubeurteilung .......................................................................... Art. 192
-Kosten; Entschädigung .............................................................. Art. 193
-Eröffnung und Zustellung des Urteils........................................ Art. 194
+Fünfter Abschnitt:
+Verfahren gegen Abwesende und Wiederaufnahme
+Besondere Vorschriften für die Hauptverhandlung und das
+Urteil .......................................................................................... Art. 155
+Begehren um Aufhebung des Abwesenheitsurteils;
+Wirkung ..................................................................................... Art. 156
+Verzicht auf Aufhebung des Abwesenheitsurteils ..................... Art. 157
+Dispensation im Abwesenheitsverfahren .................................. Art. 158
 
-Vierter Abschnitt: Rekurs
-Zulässigkeit ................................................................................ Art. 195
-Legitimation ............................................................................... Art. 196
-Frist; Verfahren .......................................................................... Art. 197
-Entscheid.................................................................................... Art. 198
-Kosten; Entschädigung .............................................................. Art. 199
+Sechster Abschnitt:
+Verfahren bei Widerruf oder Rückversetzung
+Hauptverhandlung...................................................................... Art. 159
 
-Fünfter Abschnitt: Revision
-Revisionsgründe ........................................................................ Art. 200
-Zivilrechtliche Ansprüche ......................................................... Art. 201
-Legitimation ............................................................................... Art. 202
-Gesuch; aufschiebende Wirkung ............................................... Art. 203
-Amtliche Verteidigung .............................................................. Art. 204
-Weitere Abklärungen ................................................................. Art. 205
-Rechtskraft des angefochtenen Urteils ...................................... Art. 206
-Entscheid; Kosten ...................................................................... Art. 207
-Neubeurteilung .......................................................................... Art. 208
-Wiedereinsetzung ...................................................................... Art. 209
+Siebenter Abschnitt: …
+Aufgehoben ........................................................................ Art. 160–162
 
-Viertes Kapitel: Strafvollzug
-Rechtskraft ................................................................................. Art. 210
-Vollzugskanton .......................................................................... Art. 211
-Vollzug der Strafen und Massnahmen ....................................... Art. 212
-Aufgehoben ................................................................................ Art. 213
-Einzug von Gerichtskosten ........................................................ Art. 214
-Vollzugskosten; Rückgriffsrecht ............................................... Art. 215
+Achter Abschnitt: Zivilrechtliche Ansprüche
+Grundsatz ................................................................................... Art. 163
+Verfahren ................................................................................... Art. 164
+Zulässigkeit der Beurteilung ...................................................... Art. 165
+
+Drittes Kapitel: Rechtsmittel
+Erster Abschnitt: Beschwerde
+Zulässigkeit ................................................................................ Art. 166
+Zuständigkeit ............................................................................. Art. 167
+Einreichung; Frist ...................................................................... Art. 168
+Aufschiebende Wirkung ............................................................ Art. 169
+Beschwerdeentscheid ................................................................. Art. 170
+Kosten ........................................................................................ Art. 171
+
+Zweiter Abschnitt: Appellation
+Zulässigkeit ................................................................................ Art. 172
+Legitimation; aufschiebende Wirkung ...................................... Art. 173
+Einreichung, Frist ...................................................................... Art. 174
+Rückzug ..................................................................................... Art. 175
+Übermittlung der Akten ............................................................. Art. 176
+Einhaltung der Frist; Verspätung ............................................... Art. 177
+Vorbereitung der Hauptverhandlung ......................................... Art. 178
+Ausbleiben des Angeklagten oder des Geschädigten ................ Art. 179
+
 82
 
 Militärstrafprozess
 
 322.1
 
-Fünftes Kapitel: Strafverfahren gegen Ausländer
-Genfer Abkommen .....................................................................Art. 216
-Abweichung von Strafmindestmassen .......................................Art. 217
+Vorführung des Angeklagten; Abwesenheitsverfahren..............Art. 180
+Hauptverhandlung ......................................................................Art. 181
+Entscheidungsbefugnis ...............................................................Art. 182
+Kosten; Entschädigung ...............................................................Art. 183
 
-Dritter Titel: Schlussbestimmungen
-Vollzug .......................................................................................Art. 218
-Aufhebung bisherigen Rechts.....................................................Art. 219
-Übergangsrecht ...........................................................................Art. 220
-Referendum und Inkrafttreten ....................................................Art. 221
+Dritter Abschnitt: Kassation
+Zulässigkeit.................................................................................Art. 184
+Kassationsgründe ........................................................................Art. 185
+Legitimation; Fristen ..................................................................Art. 186
+Schriftenwechsel; Wirkung ........................................................Art. 187
+Vorbereitung der Verhandlung ...................................................Art. 188
+Weiterer Schriftenwechsel; Entscheidungsbefugnis ..................Art. 189
+Beurteilung .................................................................................Art. 190
+Rückweisung ..............................................................................Art. 191
+Neubeurteilung ...........................................................................Art. 192
+Kosten; Entschädigung ...............................................................Art. 193
+Eröffnung und Zustellung des Urteils ........................................Art. 194
 
+Vierter Abschnitt: Rekurs
+Zulässigkeit.................................................................................Art. 195
+Legitimation ...............................................................................Art. 196
+Frist; Verfahren ..........................................................................Art. 197
+Entscheid ....................................................................................Art. 198
+Kosten; Entschädigung ...............................................................Art. 199
+
+Fünfter Abschnitt: Revision
+Revisionsgründe .........................................................................Art. 200
+Zivilrechtliche Ansprüche ..........................................................Art. 201
+Legitimation ...............................................................................Art. 202
+Gesuch; aufschiebende Wirkung ................................................Art. 203
+Amtliche Verteidigung ...............................................................Art. 204
+Weitere Abklärungen..................................................................Art. 205
+Rechtskraft des angefochtenen Urteils .......................................Art. 206
+Entscheid; Kosten .......................................................................Art. 207
+Neubeurteilung ...........................................................................Art. 208
+Wiedereinsetzung .......................................................................Art. 209
+
+Viertes Kapitel: Strafvollzug
+Rechtskraft ..................................................................................Art. 210
+Vollzugskanton ...........................................................................Art. 211
+Vollzug der Strafen und Massnahmen .......................................Art. 212
 83
 
 322.1
 
-84
-
 Militärstrafrechtspflege
+
+Aufgehoben ................................................................................ Art. 213
+Einzug von Gerichtskosten ........................................................ Art. 214
+Vollzugskosten; Rückgriffsrecht ............................................... Art. 215
+
+Fünftes Kapitel: Strafverfahren gegen Ausländer
+Genfer Abkommen .................................................................... Art. 216
+Abweichung von Strafmindestmassen ....................................... Art. 217
+
+Dritter Titel: Schlussbestimmungen
+Vollzug ...................................................................................... Art. 218
+Aufhebung bisherigen Rechts .................................................... Art. 219
+Übergangsrecht .......................................................................... Art. 220
+Referendum und Inkrafttreten.................................................... Art. 221
+
+84
