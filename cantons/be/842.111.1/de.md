@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.1"
 title: "Kantonale Krankenversicherungsverordnung"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/103279/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/103288/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19920"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 842.111.1
 
 Kantonale Krankenversicherungsverordnung (KKVV)
-vom 25.10.2000 (Stand 01.07.2016)
+vom 25.10.2000 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Bern
 gestützt auf das Gesetz vom 6. Juni 2000 betreffend die Einführung der Bundesgesetze über die Kranken-, Unfall- und die Militärversicherung (EG
@@ -237,7 +237,7 @@ Art. 10 *
 Höhe der Prämienverbilligung:
 1. Grundsätze *
 1
-Die Prämie kann höchstens bis zu ihrem vollen Umfang verbilligt werden.
+Die Prämie wird höchstens bis zu ihrem effektiven Umfang verbilligt. *
 2
 
 Für den Zeitraum vom 1. Januar bis zum 30. Juni des Jahres richtet sich die
@@ -293,25 +293,25 @@ a unter 9000 Franken * 221 *
 b zwischen 9001 und
 17'000 Franken *
 
-173 *
+147 *
 
-154 *
+132 *
 
-143 *
+123 *
 
-c zwischen 17'001 und 126 *
+c zwischen 17'001 und 107 *
 25'000 Franken *
 
-112 *
+96 *
 
-104 *
+89 *
 
-d zwischen 25'001 und 78 *
+d zwischen 25'001 und 67 *
 35'000 Franken *
 
-69 *
+60 *
 
-65 *
+56 *
 
 2
 
@@ -331,11 +331,11 @@ CHF
 zwischen 35'001 und
 38'000 Franken
 
-35
+30 *
 
-33
+28 *
 
-39
+33.50 *
 
 Art. 10b * 3. Junge Erwachsene, die nicht zur Familie ihrer Eltern zählen *
 1
@@ -361,18 +361,18 @@ a unter 9000 Franken * 206 *
 b zwischen 9001 und
 17'000 Franken *
 
-162 *
+138 *
 
-144 *
+124 *
 
-134 *
+116 *
 
-c zwischen 17'001 und 118 *
+c zwischen 17'001 und 100 *
 25'000 Franken *
 
-104 *
+90 *
 
-97 *
+84 *
 
 7
 
@@ -389,12 +389,12 @@ CHF
 Prämienregion 3: in
 CHF
 
-d zwischen 25'001 und 73 *
+d zwischen 25'001 und 63 *
 35'000 Franken *
 
-65 *
+56 *
 
-60 *
+52 *
 
 2
 
@@ -419,11 +419,11 @@ CHF
 
 Betrag
 
-37
+31.50 *
 
-33
+28 *
 
-30
+26 *
 
 3
 
@@ -487,23 +487,23 @@ Abs. 2)
 Durchschnittsprämie des jeweiligen Wohnsitzstaates)
 a unter 9000 Franken *
 
-46,4 Prozent *
+43,5 Prozent *
 
 b zwischen 9001 und 17'000 Franken *
 
-36,4 Prozent *
+29,5 Prozent *
 
 c zwischen 17'001 und 25'000 Franken *
 
-26,4 Prozent *
+21,5 Prozent *
 
 d zwischen 25'001 und 35'000 Franken *
 
-16,4 Prozent *
+13,5 Prozent *
 
 2
 
-Sie erhalten 8,2 Prozent der Durchschnittsprämie des jeweiligen Wohnsitzstaates verbilligt, wenn *
+Sie erhalten 6,7 Prozent der Durchschnittsprämie des jeweiligen Wohnsitzstaates verbilligt, wenn *
 a
 b
 
@@ -549,19 +549,19 @@ Abs. 2)
 Durchschnittsprämie des jeweiligen Wohnsitzstaates)
 a unter 9000 Franken *
 
-46,4 Prozent *
+43,5 Prozent *
 
 b zwischen 9001 und 17'000 Franken *
 
-36,4 Prozent *
+29,5 Prozent *
 
 c zwischen 17'001 und 25'000 Franken *
 
-26,4 Prozent *
+21,5 Prozent *
 
 d zwischen 25'001 und 35'000 Franken *
 
-16,4 Prozent *
+13,5 Prozent *
 
 2
 
@@ -571,7 +571,7 @@ d zwischen 25'001 und 35'000 Franken *
 
 Junge Erwachsene, die nach Artikel 5 nicht zur Familie ihrer Eltern zählen,
 ihren Wohnsitz im Ausland haben und in der Schweiz versicherungspflichtig
-sind, erhalten monatlich 8,2 Prozent der Durchschnittsprämie des jeweiligen
+sind, erhalten monatlich 6,7 Prozent der Durchschnittsprämie des jeweiligen
 Wohnsitzstaates verbilligt, wenn *
 a
 
@@ -604,18 +604,16 @@ ihr massgebendes Familieneinkommen 35'000 Franken nicht übersteigt.
 
 Art. 11 *
 
-Personen, die Sozialhilfeleistungen, Zuschüsse nach Dekret oder
-Unterstützungen im Rahmen der Jugendstrafrechtspflege beziehen *
+Personen, die Sozialhilfeleistungen oder Unterstützungen im Rahmen der Jugendstrafrechtspflege beziehen *
 1
-Personen, die im Kanton Bern Sozialhilfeleistungen, Zuschüsse nach dem
-Dekret vom 16. Februar 1971 über Zuschüsse für minderbemittelte Personen
-(Zuschussdekret, ZuD1)) oder Unterstützungen im Rahmen der Jugendstrafrechtspflege beziehen, erhalten die höchste Stufe der ordentlichen Prämienverbilligung ihrer Alterskategorie (Art. 4) und der Region entsprechend ihrer aktuellen Wohnsitzgemeinde. *
+Personen, die im Kanton Bern Sozialhilfeleistungen oder Unterstützungen im
+Rahmen der Jugendstrafrechtspflege beziehen, erhalten die höchste Stufe der
+ordentlichen Prämienverbilligung ihrer Alterskategorie (Art. 4) und der Region
+entsprechend ihrer aktuellen Wohnsitzgemeinde. *
 2
 
-Junge Erwachsene, die im Kanton Bern Sozialhilfeleistungen, Zuschüsse
-nach Dekret oder Unterstützungen im Rahmen der Jugendstrafrechtspflege beziehen, erhalten 50 Prozent der Prämie verbilligt. Massgebende Prämie ist die
-durchschnittliche Vorjahresprämie für junge Erwachsene der 20 günstigsten
-Krankenversicherer der Region entsprechend ihrer aktuellen Wohnsitzgemeinde. *
+Junge Erwachsene, die im Kanton Bern Sozialhilfeleistungen oder Unterstützungen im Rahmen der Jugendstrafrechtspflege beziehen, erhalten 50 Prozent
+der Prämie verbilligt. Massgebende Prämie ist die durchschnittliche Vorjahresprämie für junge Erwachsene der 20 günstigsten Krankenversicherer der Region entsprechend ihrer aktuellen Wohnsitzgemeinde. *
 3
 
 …*
@@ -625,19 +623,15 @@ Personen, die Ergänzungsleistungen beziehen *
 1
 Empfängerinnen und Empfängern von Ergänzungsleistungen zur AHV und
 zur IV erhalten die höchste Stufe der ordentlichen Prämienverbilligung der jeweiligen Region und Alterskategorie entsprechend ihrer aktuellen Wohnsitzgemeinde. *
+2
 
-1)
-
-BSG 866.1
+Junge Erwachsene, die Ergänzungsleistungen beziehen, erhalten 50 Prozent
+der Prämie verbilligt. Massgebende Prämie ist die durchschnittliche Vorjahresprämie für junge Erwachsene der 20 günstigsten Krankenversicherer der Region entsprechend ihrer aktuellen Wohnsitzgemeinde. *
 
 11
 
 842.111.1
 
-2
-
-Junge Erwachsene, die Ergänzungsleistungen beziehen, erhalten 50 Prozent
-der Prämie verbilligt. Massgebende Prämie ist die durchschnittliche Vorjahresprämie für junge Erwachsene der 20 günstigsten Krankenversicherer der Region entsprechend ihrer aktuellen Wohnsitzgemeinde. *
 3
 
 Erhält eine anspruchsberechtigte Person rückwirkend Ergänzungsleistungen,
@@ -651,6 +645,10 @@ mit den Ergänzungsleistungen verrechnet. *
 
 Die Prämienverbilligung wird in die Ergänzungsleistung eingerechnet. *
 
+6
+
+Personen nach Absatz 1 oder 2 wird im Todesmonat die Verbilligung für den
+ganzen Monat gewährt. *
 Art. 13
 Feststellen des Anspruchs
 1
@@ -669,6 +667,7 @@ e*
 f*
 g*
 h*
+i*
 
 1)
 
@@ -689,6 +688,7 @@ Personen, deren zivilrechtlicher Wohnsitz am 1. Januar im Kanton Bern
 lag, deren steuerrechtlicher Wohnsitz aber in einem anderen Kanton liegt;
 Personen, die ihren Wohnsitz am 1. Januar in den Kanton Bern verlegt
 haben;
+Erwachsene, die im Jahr ein Einkommen nach Artikel 6 Absatz 4 von weniger als 14'000 Franken erzielen und nach Artikel 5 nicht eine Familie bilden;
 
 SR 0.142.112.681
 
@@ -696,10 +696,9 @@ SR 0.142.112.681
 
 12
 
-i*
+k*
 
-Erwachsene, die im Jahr ein Einkommen nach Artikel 6 Absatz 4 von weniger als 14'000 Franken erzielen und nach Artikel 5 nicht eine Familie bilden;
-k * Personen, die zum Zeitpunkt ihres Wegzugs aus dem Kanton Bern Leistungen der Sozialhilfe oder Ergänzungsleistungen bezogen haben;
+Personen, die zum Zeitpunkt ihres Wegzugs aus dem Kanton Bern Leistungen der Sozialhilfe oder Ergänzungsleistungen bezogen haben;
 l * Personen mit einem Bruttovermögen von mehr als 750'000 Franken.
 3
 …*
@@ -740,18 +739,16 @@ Prozent von den bisherigen abweichen.
 2
 Der Anspruch auf Prämienverbilligung ändert sich oder beginnt
 a
+b
 
 bei geänderten familiären Verhältnissen (Abs. 1 Bst. a) ab Eintritt des Ereignisses, frühestens aber ab 1. Januar des Jahres, in dem Antrag gestellt
 worden ist,
+bei geänderten Einkommensverhältnissen (Abs. 1 Bst. b) ab dem Zeitpunkt der Einkommensveränderung, frühestens aber ab 1. Januar des
+Jahres, in dem Antrag gestellt worden ist.
 
 13
 
 842.111.1
-
-b
-
-bei geänderten Einkommensverhältnissen (Abs. 1 Bst. b) ab dem Zeitpunkt der Einkommensveränderung, frühestens aber ab 1. Januar des
-Jahres, in dem Antrag gestellt worden ist.
 
 Art. 17 *
 Einstellen der Prämienverbilligung
@@ -768,6 +765,13 @@ dahinfallen oder sich reduzieren wird,
 …
 die versicherungspflichtige Person trotz Aufforderung des ASV nicht nachweist, dass sie eine obligatorische Krankenpflegeversicherung abgeschlossen hat.
 
+Art. 17a * Ausrichten der Prämienverbilligung
+1
+Die Prämienverbilligung wird dem Krankenversicherer ausgerichtet.
+2
+
+Bei Personen, die Sozialhilfeleistungen beziehen, wird sie an die zuständige
+Stelle der Gemeinde überwiesen. Bei Personen, die Unterstützungen im Rahmen der Jugendstrafrechtspflege beziehen, wird sie an die zuständige Dienststelle der Jugendanwaltschaft überwiesen. Die zuständige Stelle der Gemeinde und die zuständige Dienststelle der Jugendanwaltschaft richten die Prämienverbilligung direkt dem Krankenversicherer aus.
 Art. 18 *
 
 …
@@ -788,18 +792,20 @@ Leistungen der Sozialhilfe oder Ergänzungsleistungen zur AHV oder IV bezieht.
 Eine wirtschaftliche Härte kann insbesondere vorliegen, wenn zum Zeitpunkt
 des Erlasses der Rückforderungsverfügung die betroffene Person
 a
+b
 
 einen Anspruch auf Prämienverbilligungen hätte, wenn sie einen Antrag
 auf Prämienverbilligung gestellt hätte oder
-b
 einen Anspruch auf Prämienverbilligungen hätte, sie aber darauf verzichtet hat.
-4
-Hat die betroffene Person zum Zeitpunkt des Erlasses der Rückforderungsverfügung keinen Anspruch auf Prämienverbilligung, ist auf den Teil der Rückforderung zu verzichten, der dazu führen würde, dass sie in die Kategorie der
-Anspruchsberechtigten fallen würde.
 
 842.111.1
 
 14
+
+4
+
+Hat die betroffene Person zum Zeitpunkt des Erlasses der Rückforderungsverfügung keinen Anspruch auf Prämienverbilligung, ist auf den Teil der Rückforderung zu verzichten, der dazu führen würde, dass sie in die Kategorie der
+Anspruchsberechtigten fallen würde.
 
 4 Zusammenarbeit mit Dritten
 Art. 19 *
@@ -831,15 +837,15 @@ Art. 19b * 3. Weisungen
 1
 Das ASV kann den zuständigen Stellen der Gemeinden bezüglich der Durchführung der Versicherungspflicht und der Verbilligung von Prämien in der obligatorischen Krankenpflegeversicherung Weisungen erteilen. Diese können insbesondere Bestimmungen über das Meldeverfahren nach Artikel 19 und über
 die Aufgaben nach Artikel 19a Absatz 2 enthalten. *
-Art. 20
-Kantonale Steuerverwaltung
-1
-Die kantonale Steuerverwaltung stellt dem ASV für den Vollzug der Versicherungspflicht die folgenden Daten aller im Kanton steuerpflichtigen natürlichen Personen in einem Abrufverfahren zur Verfügung:
 
 15
 
 842.111.1
 
+Art. 20
+Kantonale Steuerverwaltung
+1
+Die kantonale Steuerverwaltung stellt dem ASV für den Vollzug der Versicherungspflicht die folgenden Daten aller im Kanton steuerpflichtigen natürlichen Personen in einem Abrufverfahren zur Verfügung:
 Name, Vorname, Adresse, Geburtsdatum, kantonale Identifikationsnummer,
 AHV-Nummer, Zivilstand, Datum des Zuzugs in bzw. des Wegzugs aus dem
 Kanton, Haushaltsstruktur sowie Angaben über Kinder, die ausserhalb des
@@ -853,10 +859,9 @@ Ausgleichskasse des Kantons Bern (AKB)
 1
 Die Ausgleichskasse des Kantons Bern (AKB) stellt dem ASV für den Vollzug
 der Verbilligung von Prämien in der obligatorischen Krankenpflegeversicherung
-kostenlos die folgenden Daten der Bezügerinnen und Bezüger von Leistungen
-der AHV oder der IV zur Verfügung: Name, Vorname, Adresse, Zivilstand, AHVNummer, Angaben darüber, ab wann eine Person Leistungen der AHV bezieht,
-Beginn und das Ende der Anspruchsberechtigung auf Ergänzungsleistungen
-zur AHV und zur IV. *
+kostenlos die folgenden Daten der Empfängerinnen und Empfänger von Ergänzungsleistungen zur AHV und zur IV zur Verfügung: Name, Vorname, Adresse,
+Zivilstand, AHV-Nummer, den Beginn und das Ende der Anspruchsberechtigung auf Ergänzungsleistungen zur AHV und zur IV sowie den Betrag, um den
+die Prämie zu verbilligen ist. *
 2
 
 Die AKB kann ihre Zweigstellen ermächtigen, diese Daten dem ASV zur Verfügung zu stellen. *
@@ -877,22 +882,22 @@ Sie sind verpflichtet, dem ASV im Rahmen des Datenaustauschs nach Artikel
 65 Absatz 2 KVG folgende Daten mitzuteilen: *
 a
 b
-c
-d
-e
 
 die Daten nach Artikel 105g KVV,
 die monatliche Tarifprämie,
-die Information, ob das Versicherungsverhältnis eine Unfalldeckung beinhaltet,
-den Beginn des Versicherungsverhältnisses und
-das Ende des Versicherungsverhältnisses, falls es beendet worden ist.
 
 842.111.1
 
 16
 
-4
+c
 
+die Information, ob das Versicherungsverhältnis eine Unfalldeckung beinhaltet,
+d
+den Beginn des Versicherungsverhältnisses und
+e
+das Ende des Versicherungsverhältnisses, falls es beendet worden ist.
+4
 Sie teilen die Daten nach Absatz 3 von all ihren Versicherten dem ASV auf
 Anfrage mit. *
 5
@@ -928,39 +933,24 @@ Schutz der Persönlichkeit
 1
 Zum Schutz der Persönlichkeitsrechte der Betroffenen unterhält das ASV ein
 Datenschutzmanagementsystem. *
-2
-
-Eine unabhängige Kontrollstelle prüft periodisch die Umsetzung dieses Systems und erstattet der JGK über die erfolgten Kontrollen Bericht.
-3
-
 1)
 
-…*
 SR 281.1
 
 17
 
 842.111.1
 
-Art. 24
-Datenvernichtung *
-1
-Folgende Daten über eine Person werden spätestens sechs Jahre nach der
-Ermittlung des Prämienverbilligungsanspruchs vernichtet: *
-a*
-
-die von der kantonalen Steuerverwaltung zur Verfügung gestellten Steuerdaten,
-b * der Prämienverbilligungsantrag,
-c * die Berechnung des Prämienverbilligungsanspruchs,
-d * die Höhe des Prämienverbilligungsanspruchs,
-e * die Art der Ausrichtung der Prämienverbilligung.
 2
-Die Daten darüber, ob der Prämienverbilligungsanspruch einer oder eines
-jungen Erwachsenen dauerhaft unabhängig von ihren oder seinen Eltern beurteilt wird, werden spätestens nach dem Erreichen ihres oder seines 28. Altersjahres gelöscht. *
+
+Eine unabhängige Kontrollstelle prüft periodisch die Umsetzung dieses Systems und erstattet der JGK über die erfolgten Kontrollen Bericht.
 3
 
-Die Daten werden am Ende des Kalenderjahres vernichtet, in dem die Frist
-nach Absatz 1 und 2 abgelaufen ist. *
+…*
+
+Art. 24 *
+
+…*
 
 6 Übergangsbestimmung und Schlussbestimmungen
 Art. 25
@@ -977,22 +967,13 @@ Zur Ermittlung des anrechenbaren Einkommens wird im Jahr 2002 vom reinen Einkomm
 Steuerperiode 2001 ausgegangen. Liegt diese nicht vor, kann auf die
 rechtskräftige oder die provisorische Steuerveranlagung 1999/2000 abgestellt
 werden. *
-
-1)
-
-BSG 842.114
-
-842.111.1
-
-18
-
 4
 
 Veränderungen, die sich aus dem Systemwechsel von der zweijährigen Vergangenheitsbemessung zur einjährigen Gegenwartsbemessung ergeben, insbesondere ausserordentliche Aufwände und Erträge, werden nicht berücksichtigt.
 Art. 26
 Änderung eines Erlasses
 1
-Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung1) (Gebührenverordnung; GebV) wird wie folgt geändert:
+Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung2) (Gebührenverordnung; GebV) wird wie folgt geändert:
 Art. 27
 Inkrafttreten
 1
@@ -1000,7 +981,16 @@ Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2001 in
 Kraft.
 2
 
+1)
+2)
+
 Der Artikel 6 tritt erst am 1. Januar 2002 in Kraft.
+BSG 842.114
+BSG 154.21
+
+842.111.1
+
+18
 
 T1 Übergangsbestimmungen der Änderung vom 14.09.2011 *
 Art. T1-1 *
@@ -1018,10 +1008,6 @@ wenn die Versicherten zur Zeit der Entstehung der Schuld im Kanton Bern
 wohnhaft waren. *
 
 Bern, 25. Oktober 2000
-
-1)
-
-BSG 154.21
 
 Im Namen des Regierungsrates
 Die Präsidentin: Andres
@@ -1437,8 +1423,8 @@ Titel geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 geändert
 Titel geändert
 
@@ -2832,10 +2818,22 @@ Inkrafttreten
 30.03.2016
 30.03.2016
 30.03.2016
+16.08.2017
+16.08.2017
 
 01.07.2016
 01.07.2016
 01.07.2016
+01.01.2018
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
 
 Element
 Art. 10g Abs. 1,
@@ -2856,6 +2854,22 @@ Durchschnittsprämie des jeweiligen Wohnsitzstaates)"
 Art. 10g Abs. 2a
 Art. 10g Abs. 3, c
 Art. 10g Abs. 4, c
+Art. 10 Abs. 1
+Art. 10a Abs. 1,
+Tabelle, "b zwischen 9001 und
+17'000 Franken" /
+"Prämienregion 1:
+in CHF"
+Art. 10a Abs. 1,
+Tabelle, "b zwischen 9001 und
+17'000 Franken" /
+"Prämienregion 2:
+in CHF"
+Art. 10a Abs. 1,
+Tabelle, "b zwischen 9001 und
+17'000 Franken" /
+"Prämienregion 3:
+in CHF"
 
 Änderung
 geändert
@@ -2874,14 +2888,507 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
 
 16-029
 16-029
 16-029
+17-039
+17-039
+
+geändert
+
+17-039
+
+geändert
+
+17-039
 
 31
 
 842.111.1
+
+Beschluss
+16.08.2017
+
+Inkrafttreten
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+Element
+Art. 10a Abs. 1,
+Tabelle, "c zwischen 17'001 und
+25'000 Franken" /
+"Prämienregion 1:
+in CHF"
+Art. 10a Abs. 1,
+Tabelle, "c zwischen 17'001 und
+25'000 Franken" /
+"Prämienregion 2:
+in CHF"
+Art. 10a Abs. 1,
+Tabelle, "c zwischen 17'001 und
+25'000 Franken" /
+"Prämienregion 3:
+in CHF"
+Art. 10a Abs. 1,
+Tabelle, "d zwischen 25'001 und
+35'000 Franken" /
+"Prämienregion 1:
+in CHF"
+Art. 10a Abs. 1,
+Tabelle, "d zwischen 25'001 und
+35'000 Franken" /
+"Prämienregion 2:
+in CHF"
+Art. 10a Abs. 1,
+Tabelle, "d zwischen 25'001 und
+35'000 Franken" /
+"Prämienregion 3:
+in CHF"
+Art. 10a Abs. 2,
+Tabelle, "zwischen 35'001 und
+38'000 Franken" /
+"Prämienregion 1:
+in CHF"
+Art. 10a Abs. 2,
+Tabelle, "zwischen 35'001 und
+38'000 Franken" /
+"Prämienregion 2:
+in CHF"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+17-039
+
+geändert
+
+17-039
+
+geändert
+
+17-039
+
+geändert
+
+17-039
+
+geändert
+
+17-039
+
+geändert
+
+17-039
+
+geändert
+
+17-039
+
+geändert
+
+17-039
+
+842.111.1
+
+32
+
+Beschluss
+16.08.2017
+
+Inkrafttreten
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+Element
+Art. 10a Abs. 2,
+Tabelle, "zwischen 35'001 und
+38'000 Franken" /
+"Prämienregion 3:
+in CHF"
+Art. 10b Abs. 1,
+Tabelle, "b zwischen 9001 und
+17'000 Franken" /
+"Prämienregion 1:
+in CHF"
+Art. 10b Abs. 1,
+Tabelle, "b zwischen 9001 und
+17'000 Franken" /
+"Prämienregion 2:
+in CHF"
+Art. 10b Abs. 1,
+Tabelle, "b zwischen 9001 und
+17'000 Franken" /
+"Prämienregion 3:
+in CHF"
+Art. 10b Abs. 1,
+Tabelle, "c zwischen 17'001 und
+25'000 Franken" /
+"Prämienregion 1:
+in CHF"
+Art. 10b Abs. 1,
+Tabelle, "c zwischen 17'001 und
+25'000 Franken" /
+"Prämienregion 2:
+in CHF"
+Art. 10b Abs. 1,
+Tabelle, "c zwischen 17'001 und
+25'000 Franken" /
+"Prämienregion 3:
+in CHF"
+Art. 10b Abs. 1,
+Tabelle, "d zwischen 25'001 und
+35'000 Franken" /
+"Prämienregion 1:
+in CHF"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+17-039
+
+geändert
+
+17-039
+
+geändert
+
+17-039
+
+geändert
+
+17-039
+
+geändert
+
+17-039
+
+geändert
+
+17-039
+
+geändert
+
+17-039
+
+geändert
+
+17-039
+
+33
+
+842.111.1
+
+Beschluss
+16.08.2017
+
+Inkrafttreten
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+Element
+Art. 10b Abs. 1,
+Tabelle, "d zwischen 25'001 und
+35'000 Franken" /
+"Prämienregion 2:
+in CHF"
+Art. 10b Abs. 1,
+Tabelle, "d zwischen 25'001 und
+35'000 Franken" /
+"Prämienregion 3:
+in CHF"
+Art. 10b Abs. 2a,
+Tabelle, "Betrag" /
+"Prämienregion 1:
+in CHF"
+Art. 10b Abs. 2a,
+Tabelle, "Betrag" /
+"Prämienregion 2:
+in CHF"
+Art. 10b Abs. 2a,
+Tabelle, "Betrag" /
+"Prämienregion 3:
+in CHF"
+Art. 10e Abs. 1,
+Tabelle, "a unter
+9000 Franken" /
+"Höhe der Prämienverbilligung
+(Anteil an der
+Durchschnittsprämie des jeweiligen Wohnsitzstaates)"
+Art. 10e Abs. 1,
+Tabelle, "b zwischen 9001 und
+17'000 Franken" /
+"Höhe der Prämienverbilligung
+(Anteil an der
+Durchschnittsprämie des jeweiligen Wohnsitzstaates)"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+17-039
+
+geändert
+
+17-039
+
+geändert
+
+17-039
+
+geändert
+
+17-039
+
+geändert
+
+17-039
+
+geändert
+
+17-039
+
+geändert
+
+17-039
+
+842.111.1
+
+34
+
+Beschluss
+16.08.2017
+
+Inkrafttreten
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+16.08.2017
+
+01.01.2018
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+Element
+Art. 10e Abs. 1,
+Tabelle, "c zwischen 17'001 und
+25'000 Franken" /
+"Höhe der Prämienverbilligung
+(Anteil an der
+Durchschnittsprämie des jeweiligen Wohnsitzstaates)"
+Art. 10e Abs. 1,
+Tabelle, "d zwischen 25'001 und
+35'000 Franken" /
+"Höhe der Prämienverbilligung
+(Anteil an der
+Durchschnittsprämie des jeweiligen Wohnsitzstaates)"
+Art. 10e Abs. 2
+Art. 10g Abs. 1,
+Tabelle, "a unter
+9000 Franken" /
+"Höhe der Prämienverbilligung
+(Anteil an der
+Durchschnittsprämie des jeweiligen Wohnsitzstaates)"
+Art. 10g Abs. 1,
+Tabelle, "b zwischen 9001 und
+17'000 Franken" /
+"Höhe der Prämienverbilligung
+(Anteil an der
+Durchschnittsprämie des jeweiligen Wohnsitzstaates)"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+17-039
+
+geändert
+
+17-039
+
+geändert
+geändert
+
+17-039
+17-039
+
+geändert
+
+17-039
+
+35
+
+842.111.1
+
+Beschluss
+16.08.2017
+
+Inkrafttreten
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+Element
+Art. 10g Abs. 1,
+Tabelle, "c zwischen 17'001 und
+25'000 Franken" /
+"Höhe der Prämienverbilligung
+(Anteil an der
+Durchschnittsprämie des jeweiligen Wohnsitzstaates)"
+Art. 10g Abs. 1,
+Tabelle, "d zwischen 25'001 und
+35'000 Franken" /
+"Höhe der Prämienverbilligung
+(Anteil an der
+Durchschnittsprämie des jeweiligen Wohnsitzstaates)"
+Art. 10g Abs. 2a
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 12 Abs. 6
+Art. 17a
+Art. 21 Abs. 1
+Art. 24
+
+Änderung
+geändert
+
+BAG-Fundstelle
+17-039
+
+geändert
+
+17-039
+
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+
+17-039
+17-039
+17-039
+17-039
+17-039
+17-039
+17-039
+17-039
+
+842.111.1
+
+36
 
 Änderungstabelle - nach Artikel
 Element
@@ -3104,7 +3611,7 @@ BAG-Fundstelle
 11-106
 11-106
 
-842.111.1
+37
 Element
 Art. 9 Abs. 2, a
 Art. 9 Abs. 2, a
@@ -3113,6 +3620,7 @@ Art. 9 Abs. 2, e
 Art. 10
 Art. 10
 Art. 10
+Art. 10 Abs. 1
 Art. 10 Abs. 2
 Art. 10 Abs. 3
 Art. 10 Abs. 4
@@ -3150,7 +3658,7 @@ Tabelle, "b zwischen 9001 und
 "Prämienregion 1:
 in CHF"
 
-32
+842.111.1
 Beschluss
 24.10.2001
 23.10.2002
@@ -3159,6 +3667,7 @@ Beschluss
 30.08.2006
 24.06.2009
 14.09.2011
+16.08.2017
 17.10.2007
 29.10.2003
 29.10.2003
@@ -3179,6 +3688,7 @@ Inkrafttreten
 01.01.2007
 01.01.2010
 01.01.2012
+01.01.2018
 01.01.2008
 01.01.2004
 01.01.2004
@@ -3203,6 +3713,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
 eingefügt
@@ -3219,6 +3730,7 @@ BAG-Fundstelle
 06-92
 09-72
 11-106
+17-039
 07-106
 03-105
 03-105
@@ -3271,12 +3783,27 @@ geändert
 
 16-029
 
-33
+842.111.1
 Element
 Art. 10a Abs. 1,
 Tabelle, "b zwischen 9001 und
 17'000 Franken" /
+"Prämienregion 1:
+in CHF"
+Art. 10a Abs. 1,
+Tabelle, "b zwischen 9001 und
+17'000 Franken" /
 "Prämienregion 2:
+in CHF"
+Art. 10a Abs. 1,
+Tabelle, "b zwischen 9001 und
+17'000 Franken" /
+"Prämienregion 2:
+in CHF"
+Art. 10a Abs. 1,
+Tabelle, "b zwischen 9001 und
+17'000 Franken" /
+"Prämienregion 3:
 in CHF"
 Art. 10a Abs. 1,
 Tabelle, "b zwischen 9001 und
@@ -3294,7 +3821,94 @@ in CHF"
 Art. 10a Abs. 1,
 Tabelle, "c zwischen 17'001 und
 25'000 Franken" /
+"Prämienregion 1:
+in CHF"
+
+38
+Beschluss
+16.08.2017
+
+Inkrafttreten
+01.01.2018
+
+Änderung
+geändert
+
+BAG-Fundstelle
+17-039
+
+30.03.2016
+
+01.07.2016
+
+geändert
+
+16-029
+
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-039
+
+30.03.2016
+
+01.07.2016
+
+geändert
+
+16-029
+
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-039
+
+30.03.2016
+
+01.07.2016
+
+umbenannt
+
+16-029
+
+30.03.2016
+
+01.07.2016
+
+geändert
+
+16-029
+
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-039
+
+39
+Element
+Art. 10a Abs. 1,
+Tabelle, "c zwischen 17'001 und
+25'000 Franken" /
 "Prämienregion 2:
+in CHF"
+Art. 10a Abs. 1,
+Tabelle, "c zwischen 17'001 und
+25'000 Franken" /
+"Prämienregion 2:
+in CHF"
+Art. 10a Abs. 1,
+Tabelle, "c zwischen 17'001 und
+25'000 Franken" /
+"Prämienregion 3:
 in CHF"
 Art. 10a Abs. 1,
 Tabelle, "c zwischen 17'001 und
@@ -3307,6 +3921,11 @@ Tabelle, "d zwischen 25'001 und
 Art. 10a Abs. 1,
 Tabelle, "d zwischen 25'001 und
 35'000 Franken"
+Art. 10a Abs. 1,
+Tabelle, "d zwischen 25'001 und
+35'000 Franken" /
+"Prämienregion 1:
+in CHF"
 Art. 10a Abs. 1,
 Tabelle, "d zwischen 25'001 und
 35'000 Franken" /
@@ -3326,21 +3945,13 @@ geändert
 BAG-Fundstelle
 16-029
 
-30.03.2016
+16.08.2017
 
-01.07.2016
+01.01.2018
 
 geändert
 
-16-029
-
-30.03.2016
-
-01.07.2016
-
-umbenannt
-
-16-029
+17-039
 
 30.03.2016
 
@@ -3350,21 +3961,13 @@ geändert
 
 16-029
 
-30.03.2016
+16.08.2017
 
-01.07.2016
-
-geändert
-
-16-029
-
-30.03.2016
-
-01.07.2016
+01.01.2018
 
 geändert
 
-16-029
+17-039
 
 02.04.2014
 
@@ -3390,6 +3993,14 @@ geändert
 
 16-029
 
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-039
+
 842.111.1
 Element
 Art. 10a Abs. 1,
@@ -3400,13 +4011,126 @@ in CHF"
 Art. 10a Abs. 1,
 Tabelle, "d zwischen 25'001 und
 35'000 Franken" /
+"Prämienregion 2:
+in CHF"
+Art. 10a Abs. 1,
+Tabelle, "d zwischen 25'001 und
+35'000 Franken" /
+"Prämienregion 3:
+in CHF"
+Art. 10a Abs. 1,
+Tabelle, "d zwischen 25'001 und
+35'000 Franken" /
 "Prämienregion 3:
 in CHF"
 Art. 10a Abs. 2
+Art. 10a Abs. 2,
+Tabelle, "zwischen 35'001 und
+38'000 Franken" /
+"Prämienregion 1:
+in CHF"
+Art. 10a Abs. 2,
+Tabelle, "zwischen 35'001 und
+38'000 Franken" /
+"Prämienregion 2:
+in CHF"
+Art. 10a Abs. 2,
+Tabelle, "zwischen 35'001 und
+38'000 Franken" /
+"Prämienregion 3:
+in CHF"
 Art. 10b
 Art. 10b
 Art. 10b
 Art. 10b
+
+40
+Beschluss
+30.03.2016
+
+Inkrafttreten
+01.07.2016
+
+Änderung
+geändert
+
+BAG-Fundstelle
+16-029
+
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-039
+
+30.03.2016
+
+01.07.2016
+
+geändert
+
+16-029
+
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-039
+
+30.03.2016
+16.08.2017
+
+01.07.2016
+01.01.2018
+
+eingefügt
+geändert
+
+16-029
+17-039
+
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-039
+
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-039
+
+24.06.2009
+14.09.2011
+14.09.2011
+12.09.2012
+
+01.01.2010
+01.01.2012
+01.01.2012
+01.01.2013
+
+eingefügt
+geändert
+Titel geändert
+geändert
+
+09-72
+11-106
+11-106
+12-70
+
+41
+Element
 Art. 10b Abs. 1
 Art. 10b Abs. 1,
 Tabelle, "a unter
@@ -3434,57 +4158,36 @@ Tabelle, "b zwischen 9001 und
 17'000 Franken" /
 "Prämienregion 1:
 in CHF"
+Art. 10b Abs. 1,
+Tabelle, "b zwischen 9001 und
+17'000 Franken" /
+"Prämienregion 1:
+in CHF"
+Art. 10b Abs. 1,
+Tabelle, "b zwischen 9001 und
+17'000 Franken" /
+"Prämienregion 2:
+in CHF"
+Art. 10b Abs. 1,
+Tabelle, "b zwischen 9001 und
+17'000 Franken" /
+"Prämienregion 2:
+in CHF"
 
-34
+842.111.1
 Beschluss
+30.10.2013
 30.03.2016
 
 Inkrafttreten
+01.01.2014
 01.07.2016
 
 Änderung
 geändert
-
-BAG-Fundstelle
-16-029
-
-30.03.2016
-
-01.07.2016
-
-geändert
-
-16-029
-
-30.03.2016
-24.06.2009
-14.09.2011
-14.09.2011
-12.09.2012
-30.10.2013
-30.03.2016
-
-01.07.2016
-01.01.2010
-01.01.2012
-01.01.2012
-01.01.2013
-01.01.2014
-01.07.2016
-
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
 umbenannt
 
-16-029
-09-72
-11-106
-11-106
-12-70
+BAG-Fundstelle
 13-96
 16-029
 
@@ -3528,12 +4231,36 @@ geändert
 
 16-029
 
-35
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-039
+
+30.03.2016
+
+01.07.2016
+
+geändert
+
+16-029
+
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-039
+
+842.111.1
 Element
 Art. 10b Abs. 1,
 Tabelle, "b zwischen 9001 und
 17'000 Franken" /
-"Prämienregion 2:
+"Prämienregion 3:
 in CHF"
 Art. 10b Abs. 1,
 Tabelle, "b zwischen 9001 und
@@ -3551,6 +4278,16 @@ in CHF"
 Art. 10b Abs. 1,
 Tabelle, "c zwischen 17'001 und
 25'000 Franken" /
+"Prämienregion 1:
+in CHF"
+Art. 10b Abs. 1,
+Tabelle, "c zwischen 17'001 und
+25'000 Franken" /
+"Prämienregion 2:
+in CHF"
+Art. 10b Abs. 1,
+Tabelle, "c zwischen 17'001 und
+25'000 Franken" /
 "Prämienregion 2:
 in CHF"
 Art. 10b Abs. 1,
@@ -3558,19 +4295,8 @@ Tabelle, "c zwischen 17'001 und
 25'000 Franken" /
 "Prämienregion 3:
 in CHF"
-Art. 10b Abs. 1,
-Tabelle, "d zwischen 25'001 und
-35'000 Franken"
-Art. 10b Abs. 1,
-Tabelle, "d zwischen 25'001 und
-35'000 Franken"
-Art. 10b Abs. 1,
-Tabelle, "d zwischen 25'001 und
-35'000 Franken" /
-"Prämienregion 1:
-in CHF"
 
-842.111.1
+42
 Beschluss
 30.03.2016
 
@@ -3583,13 +4309,13 @@ geändert
 BAG-Fundstelle
 16-029
 
-30.03.2016
+16.08.2017
 
-01.07.2016
+01.01.2018
 
 geändert
 
-16-029
+17-039
 
 30.03.2016
 
@@ -3607,6 +4333,14 @@ geändert
 
 16-029
 
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-039
+
 30.03.2016
 
 01.07.2016
@@ -3615,6 +4349,14 @@ geändert
 
 16-029
 
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-039
+
 30.03.2016
 
 01.07.2016
@@ -3622,6 +4364,58 @@ geändert
 geändert
 
 16-029
+
+43
+Element
+Art. 10b Abs. 1,
+Tabelle, "c zwischen 17'001 und
+25'000 Franken" /
+"Prämienregion 3:
+in CHF"
+Art. 10b Abs. 1,
+Tabelle, "d zwischen 25'001 und
+35'000 Franken"
+Art. 10b Abs. 1,
+Tabelle, "d zwischen 25'001 und
+35'000 Franken"
+Art. 10b Abs. 1,
+Tabelle, "d zwischen 25'001 und
+35'000 Franken" /
+"Prämienregion 1:
+in CHF"
+Art. 10b Abs. 1,
+Tabelle, "d zwischen 25'001 und
+35'000 Franken" /
+"Prämienregion 1:
+in CHF"
+Art. 10b Abs. 1,
+Tabelle, "d zwischen 25'001 und
+35'000 Franken" /
+"Prämienregion 2:
+in CHF"
+Art. 10b Abs. 1,
+Tabelle, "d zwischen 25'001 und
+35'000 Franken" /
+"Prämienregion 2:
+in CHF"
+Art. 10b Abs. 1,
+Tabelle, "d zwischen 25'001 und
+35'000 Franken" /
+"Prämienregion 3:
+in CHF"
+
+842.111.1
+Beschluss
+16.08.2017
+
+Inkrafttreten
+01.01.2018
+
+Änderung
+geändert
+
+BAG-Fundstelle
+17-039
 
 02.04.2014
 
@@ -3647,13 +4441,40 @@ geändert
 
 16-029
 
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-039
+
+30.03.2016
+
+01.07.2016
+
+geändert
+
+16-029
+
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-039
+
+30.03.2016
+
+01.07.2016
+
+geändert
+
+16-029
+
 842.111.1
 Element
-Art. 10b Abs. 1,
-Tabelle, "d zwischen 25'001 und
-35'000 Franken" /
-"Prämienregion 2:
-in CHF"
 Art. 10b Abs. 1,
 Tabelle, "d zwischen 25'001 und
 35'000 Franken" /
@@ -3661,6 +4482,18 @@ Tabelle, "d zwischen 25'001 und
 in CHF"
 Art. 10b Abs. 2
 Art. 10b Abs. 2a
+Art. 10b Abs. 2a,
+Tabelle, "Betrag" /
+"Prämienregion 1:
+in CHF"
+Art. 10b Abs. 2a,
+Tabelle, "Betrag" /
+"Prämienregion 2:
+in CHF"
+Art. 10b Abs. 2a,
+Tabelle, "Betrag" /
+"Prämienregion 3:
+in CHF"
 Art. 10b Abs. 3, c
 Art. 10b Abs. 3, c
 Art. 10b Abs. 3, c
@@ -3687,34 +4520,52 @@ Art. 10d Abs. 2
 Art. 10d Abs. 2a
 Art. 10d Abs. 3
 Art. 10e
-Art. 10e
-Art. 10e
-Art. 10e
-Art. 10e
 
-36
+44
 Beschluss
-30.03.2016
+16.08.2017
 
 Inkrafttreten
-01.07.2016
+01.01.2018
 
 Änderung
 geändert
 
 BAG-Fundstelle
-16-029
-
-30.03.2016
-
-01.07.2016
-
-geändert
-
-16-029
+17-039
 
 30.10.2013
 30.03.2016
+16.08.2017
+
+01.01.2014
+01.07.2016
+01.01.2018
+
+aufgehoben
+eingefügt
+geändert
+
+13-96
+16-029
+17-039
+
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-039
+
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-039
+
 30.10.2013
 02.04.2014
 30.03.2016
@@ -3741,13 +4592,7 @@ geändert
 30.03.2016
 14.09.2011
 24.06.2009
-14.09.2011
-14.09.2011
-12.09.2012
-30.10.2013
 
-01.01.2014
-01.07.2016
 01.01.2014
 01.07.2014
 01.07.2016
@@ -3774,13 +4619,7 @@ geändert
 01.07.2016
 01.01.2012
 01.01.2010
-01.01.2012
-01.01.2012
-01.01.2013
-01.01.2014
 
-aufgehoben
-eingefügt
 geändert
 geändert
 geändert
@@ -3807,13 +4646,7 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
-geändert
-Titel geändert
-geändert
-geändert
 
-13-96
-16-029
 13-96
 14-38
 16-029
@@ -3840,13 +4673,13 @@ geändert
 16-029
 11-106
 09-72
-11-106
-11-106
-12-70
-13-96
 
-37
+45
 Element
+Art. 10e
+Art. 10e
+Art. 10e
+Art. 10e
 Art. 10e Abs. 1,
 Tabelle, "a unter
 9000 Franken"
@@ -3857,8 +4690,84 @@ Tabelle, "a unter
 (Anteil an der
 Durchschnittsprämie des jeweiligen Wohnsitzstaates)"
 Art. 10e Abs. 1,
+Tabelle, "a unter
+9000 Franken" /
+"Höhe der Prämienverbilligung
+(Anteil an der
+Durchschnittsprämie des jeweiligen Wohnsitzstaates)"
+Art. 10e Abs. 1,
 Tabelle, "b zwischen 9001 und
 17'000 Franken"
+Art. 10e Abs. 1,
+Tabelle, "b zwischen 9001 und
+17'000 Franken" /
+"Höhe der Prämienverbilligung
+(Anteil an der
+Durchschnittsprämie des jeweiligen Wohnsitzstaates)"
+
+842.111.1
+Beschluss
+14.09.2011
+14.09.2011
+12.09.2012
+30.10.2013
+30.03.2016
+
+Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2013
+01.01.2014
+01.07.2016
+
+Änderung
+Titel geändert
+geändert
+geändert
+geändert
+umbenannt
+
+BAG-Fundstelle
+11-106
+11-106
+12-70
+13-96
+16-029
+
+30.03.2016
+
+01.07.2016
+
+geändert
+
+16-029
+
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-039
+
+30.03.2016
+
+01.07.2016
+
+umbenannt
+
+16-029
+
+30.03.2016
+
+01.07.2016
+
+geändert
+
+16-029
+
+842.111.1
+Element
 Art. 10e Abs. 1,
 Tabelle, "b zwischen 9001 und
 17'000 Franken" /
@@ -3875,29 +4784,30 @@ Tabelle, "c zwischen 17'001 und
 (Anteil an der
 Durchschnittsprämie des jeweiligen Wohnsitzstaates)"
 Art. 10e Abs. 1,
+Tabelle, "c zwischen 17'001 und
+25'000 Franken" /
+"Höhe der Prämienverbilligung
+(Anteil an der
+Durchschnittsprämie des jeweiligen Wohnsitzstaates)"
+Art. 10e Abs. 1,
+Tabelle, "d zwischen 25'001 und
+35'000 Franken"
+Art. 10e Abs. 1,
 Tabelle, "d zwischen 25'001 und
 35'000 Franken"
 
-842.111.1
+46
 Beschluss
-30.03.2016
+16.08.2017
 
 Inkrafttreten
-01.07.2016
+01.01.2018
 
 Änderung
-umbenannt
+geändert
 
 BAG-Fundstelle
-16-029
-
-30.03.2016
-
-01.07.2016
-
-geändert
-
-16-029
+17-039
 
 30.03.2016
 
@@ -3915,21 +4825,13 @@ geändert
 
 16-029
 
-30.03.2016
+16.08.2017
 
-01.07.2016
-
-umbenannt
-
-16-029
-
-30.03.2016
-
-01.07.2016
+01.01.2018
 
 geändert
 
-16-029
+17-039
 
 02.04.2014
 
@@ -3939,17 +4841,29 @@ umbenannt
 
 14-38
 
-842.111.1
+30.03.2016
+
+01.07.2016
+
+umbenannt
+
+16-029
+
+47
 Element
-Art. 10e Abs. 1,
-Tabelle, "d zwischen 25'001 und
-35'000 Franken"
 Art. 10e Abs. 1,
 Tabelle, "d zwischen 25'001 und
 35'000 Franken" /
 "Höhe der Prämienverbilligung
 (Anteil an der
 Durchschnittsprämie des jeweiligen Wohnsitzstaates)"
+Art. 10e Abs. 1,
+Tabelle, "d zwischen 25'001 und
+35'000 Franken" /
+"Höhe der Prämienverbilligung
+(Anteil an der
+Durchschnittsprämie des jeweiligen Wohnsitzstaates)"
+Art. 10e Abs. 2
 Art. 10e Abs. 2
 Art. 10f
 Art. 10f
@@ -3969,11 +4883,8 @@ Tabelle, "a unter
 "Höhe der Prämienverbilligung
 (Anteil an der
 Durchschnittsprämie des jeweiligen Wohnsitzstaates)"
-Art. 10g Abs. 1,
-Tabelle, "b zwischen 9001 und
-17'000 Franken"
 
-38
+842.111.1
 Beschluss
 30.03.2016
 
@@ -3981,20 +4892,21 @@ Inkrafttreten
 01.07.2016
 
 Änderung
-umbenannt
+geändert
 
 BAG-Fundstelle
 16-029
 
-30.03.2016
+16.08.2017
 
-01.07.2016
+01.01.2018
 
 geändert
 
-16-029
+17-039
 
 30.03.2016
+16.08.2017
 14.09.2011
 12.09.2012
 30.10.2013
@@ -4007,6 +4919,7 @@ geändert
 30.03.2016
 
 01.07.2016
+01.01.2018
 01.01.2012
 01.01.2013
 01.01.2014
@@ -4019,6 +4932,7 @@ geändert
 01.07.2016
 
 eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -4031,6 +4945,7 @@ geändert
 umbenannt
 
 16-029
+17-039
 11-106
 12-70
 13-96
@@ -4050,16 +4965,23 @@ geändert
 
 16-029
 
-30.03.2016
-
-01.07.2016
-
-umbenannt
-
-16-029
-
-39
+842.111.1
 Element
+Art. 10g Abs. 1,
+Tabelle, "a unter
+9000 Franken" /
+"Höhe der Prämienverbilligung
+(Anteil an der
+Durchschnittsprämie des jeweiligen Wohnsitzstaates)"
+Art. 10g Abs. 1,
+Tabelle, "b zwischen 9001 und
+17'000 Franken"
+Art. 10g Abs. 1,
+Tabelle, "b zwischen 9001 und
+17'000 Franken" /
+"Höhe der Prämienverbilligung
+(Anteil an der
+Durchschnittsprämie des jeweiligen Wohnsitzstaates)"
 Art. 10g Abs. 1,
 Tabelle, "b zwischen 9001 und
 17'000 Franken" /
@@ -4069,6 +4991,60 @@ Durchschnittsprämie des jeweiligen Wohnsitzstaates)"
 Art. 10g Abs. 1,
 Tabelle, "c zwischen 17'001 und
 25'000 Franken"
+
+48
+Beschluss
+16.08.2017
+
+Inkrafttreten
+01.01.2018
+
+Änderung
+geändert
+
+BAG-Fundstelle
+17-039
+
+30.03.2016
+
+01.07.2016
+
+umbenannt
+
+16-029
+
+30.03.2016
+
+01.07.2016
+
+geändert
+
+16-029
+
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-039
+
+30.03.2016
+
+01.07.2016
+
+umbenannt
+
+16-029
+
+49
+Element
+Art. 10g Abs. 1,
+Tabelle, "c zwischen 17'001 und
+25'000 Franken" /
+"Höhe der Prämienverbilligung
+(Anteil an der
+Durchschnittsprämie des jeweiligen Wohnsitzstaates)"
 Art. 10g Abs. 1,
 Tabelle, "c zwischen 17'001 und
 25'000 Franken" /
@@ -4084,6 +5060,12 @@ Tabelle, "d zwischen 25'001 und
 Art. 10g Abs. 1,
 Tabelle, "d zwischen 25'001 und
 35'000 Franken"
+Art. 10g Abs. 1,
+Tabelle, "d zwischen 25'001 und
+35'000 Franken" /
+"Höhe der Prämienverbilligung
+(Anteil an der
+Durchschnittsprämie des jeweiligen Wohnsitzstaates)"
 
 842.111.1
 Beschluss
@@ -4098,21 +5080,13 @@ geändert
 BAG-Fundstelle
 16-029
 
-30.03.2016
+16.08.2017
 
-01.07.2016
-
-umbenannt
-
-16-029
-
-30.03.2016
-
-01.07.2016
+01.01.2018
 
 geändert
 
-16-029
+17-039
 
 30.10.2013
 
@@ -4135,6 +5109,14 @@ umbenannt
 01.07.2016
 
 umbenannt
+
+16-029
+
+30.03.2016
+
+01.07.2016
+
+geändert
 
 16-029
 
@@ -4148,15 +5130,19 @@ Tabelle, "d zwischen 25'001 und
 Durchschnittsprämie des jeweiligen Wohnsitzstaates)"
 Art. 10g Abs. 2
 Art. 10g Abs. 2a
+Art. 10g Abs. 2a
 Art. 10g Abs. 3, c
 Art. 10g Abs. 3, c
 Art. 10g Abs. 3, c
 Art. 10g Abs. 4, c
 Art. 10g Abs. 4, c
 Art. 10g Abs. 4, c
+Art. 11
 Art. 11
 Art. 11
 Art. 11 Abs. 1
+Art. 11 Abs. 1
+Art. 11 Abs. 2
 Art. 11 Abs. 2
 Art. 11 Abs. 3
 Art. 11 Abs. 3
@@ -4168,6 +5154,7 @@ Art. 12 Abs. 3
 Art. 12 Abs. 3
 Art. 12 Abs. 4
 Art. 12 Abs. 5
+Art. 12 Abs. 6
 Art. 13 Abs. 1
 Art. 13 Abs. 2
 Art. 13 Abs. 2
@@ -4176,27 +5163,23 @@ Art. 13 Abs. 2, e
 Art. 13 Abs. 2, f
 Art. 13 Abs. 2, g
 Art. 13 Abs. 2, h
-Art. 13 Abs. 2, i
-Art. 13 Abs. 2, k
-Art. 13 Abs. 2, l
-Art. 13 Abs. 3
-Art. 13 Abs. 4
 
-40
+50
 Beschluss
-30.03.2016
+16.08.2017
 
 Inkrafttreten
-01.07.2016
+01.01.2018
 
 Änderung
 geändert
 
 BAG-Fundstelle
-16-029
+17-039
 
 30.10.2013
 30.03.2016
+16.08.2017
 30.10.2013
 02.04.2014
 30.03.2016
@@ -4205,8 +5188,11 @@ BAG-Fundstelle
 30.03.2016
 17.10.2007
 14.09.2011
+16.08.2017
 14.09.2011
+16.08.2017
 14.09.2011
+16.08.2017
 24.06.2009
 14.09.2011
 14.09.2011
@@ -4217,6 +5203,7 @@ BAG-Fundstelle
 14.09.2011
 30.10.2013
 16.09.2015
+16.08.2017
 14.09.2011
 29.10.2003
 30.08.2006
@@ -4225,14 +5212,10 @@ BAG-Fundstelle
 17.10.2007
 17.10.2007
 24.06.2009
-14.09.2011
-14.09.2011
-14.09.2011
-30.08.2006
-14.09.2011
 
 01.01.2014
 01.07.2016
+01.01.2018
 01.01.2014
 01.07.2014
 01.07.2016
@@ -4241,8 +5224,11 @@ BAG-Fundstelle
 01.07.2016
 01.01.2008
 01.01.2012
+01.01.2018
 01.01.2012
+01.01.2018
 01.01.2012
+01.01.2018
 01.01.2010
 01.01.2012
 01.01.2012
@@ -4253,6 +5239,7 @@ BAG-Fundstelle
 01.01.2012
 01.01.2014
 01.01.2016
+01.01.2018
 01.01.2012
 01.01.2004
 01.01.2007
@@ -4261,11 +5248,6 @@ BAG-Fundstelle
 01.01.2008
 01.01.2008
 01.01.2010
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2007
-01.01.2012
 
 aufgehoben
 eingefügt
@@ -4276,10 +5258,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+Titel geändert
 Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 Titel geändert
 geändert
@@ -4289,6 +5275,7 @@ eingefügt
 geändert
 aufgehoben
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -4297,14 +5284,10 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
 
 13-96
 16-029
+17-039
 13-96
 14-38
 16-029
@@ -4313,8 +5296,11 @@ geändert
 16-029
 07-106
 11-106
+17-039
 11-106
+17-039
 11-106
+17-039
 09-72
 11-106
 11-106
@@ -4325,6 +5311,7 @@ geändert
 11-106
 13-96
 15-70
+17-039
 11-106
 03-105
 06-92
@@ -4333,14 +5320,14 @@ geändert
 07-106
 07-106
 09-72
-11-106
-11-106
-11-106
-06-92
-11-106
 
-41
+51
 Element
+Art. 13 Abs. 2, i
+Art. 13 Abs. 2, k
+Art. 13 Abs. 2, l
+Art. 13 Abs. 3
+Art. 13 Abs. 4
 Art. 13 Abs. 4, a
 Art. 13 Abs. 4, a
 Art. 13 Abs. 4, b
@@ -4357,6 +5344,7 @@ Art. 17 Abs. 1
 Art. 17 Abs. 1, a
 Art. 17 Abs. 1, b
 Art. 17 Abs. 1, c
+Art. 17a
 Art. 18
 Art. 18
 Art. 18
@@ -4380,15 +5368,14 @@ Art. 19b
 Art. 19b Abs. 1
 Art. 20 Abs. 1
 Art. 20 Abs. 2
-Art. 21 Abs. 1
-Art. 21 Abs. 2
-Art. 22
-Art. 22 Abs. 1
-Art. 22 Abs. 2
-Art. 22 Abs. 3
 
 842.111.1
 Beschluss
+14.09.2011
+14.09.2011
+14.09.2011
+30.08.2006
+14.09.2011
 30.08.2006
 14.09.2011
 14.09.2011
@@ -4405,6 +5392,7 @@ Beschluss
 30.08.2006
 16.09.2015
 26.10.2011
+16.08.2017
 30.08.2006
 17.10.2007
 14.09.2011
@@ -4428,14 +5416,13 @@ Beschluss
 26.10.2011
 26.10.2011
 26.10.2011
-26.10.2011
-26.10.2011
-12.09.2012
-26.10.2011
-26.10.2011
-26.10.2011
 
 Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2007
+01.01.2012
 01.01.2007
 01.01.2012
 01.01.2012
@@ -4452,6 +5439,7 @@ Inkrafttreten
 01.01.2007
 01.01.2016
 01.01.2012
+01.01.2018
 01.01.2007
 01.01.2008
 01.01.2012
@@ -4475,14 +5463,13 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2013
-01.01.2012
-01.01.2012
-01.01.2012
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -4499,6 +5486,7 @@ geändert
 geändert
 aufgehoben
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -4519,17 +5507,16 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
 geändert
 geändert
 geändert
 
 BAG-Fundstelle
+11-106
+11-106
+11-106
+06-92
+11-106
 06-92
 11-106
 11-106
@@ -4546,6 +5533,7 @@ BAG-Fundstelle
 06-92
 15-70
 11-129
+17-039
 06-92
 07-106
 11-106
@@ -4569,15 +5557,16 @@ BAG-Fundstelle
 11-129
 11-129
 11-129
-11-129
-11-129
-12-70
-11-129
-11-129
-11-129
 
 842.111.1
 Element
+Art. 21 Abs. 1
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 22
+Art. 22 Abs. 1
+Art. 22 Abs. 2
+Art. 22 Abs. 3
 Art. 22 Abs. 3
 Art. 22 Abs. 4
 Art. 22 Abs. 4
@@ -4589,6 +5578,7 @@ Art. 22c
 Art. 23 Abs. 1
 Art. 23 Abs. 1
 Art. 23 Abs. 3
+Art. 24
 Art. 24
 Art. 24 Abs. 1
 Art. 24 Abs. 1, a
@@ -4604,8 +5594,15 @@ Art. T1-1
 Art. T1-1 Abs. 2
 Art. T1-1 Abs. 3
 
-42
+52
 Beschluss
+26.10.2011
+16.08.2017
+26.10.2011
+12.09.2012
+26.10.2011
+26.10.2011
+26.10.2011
 12.09.2012
 14.09.2011
 26.10.2011
@@ -4618,6 +5615,7 @@ Beschluss
 26.10.2011
 30.08.2006
 16.09.2015
+16.08.2017
 16.09.2015
 16.09.2015
 16.09.2015
@@ -4633,6 +5631,13 @@ Beschluss
 26.10.2011
 
 Inkrafttreten
+01.01.2012
+01.01.2018
+01.01.2012
+01.01.2013
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2013
 01.01.2012
 01.01.2012
@@ -4645,6 +5650,7 @@ Inkrafttreten
 01.01.2012
 01.01.2007
 01.01.2016
+01.01.2018
 01.01.2016
 01.01.2016
 01.01.2016
@@ -4663,6 +5669,13 @@ Inkrafttreten
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -4672,6 +5685,7 @@ geändert
 geändert
 aufgehoben
 Titel geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -4687,6 +5701,13 @@ geändert
 geändert
 
 BAG-Fundstelle
+11-129
+17-039
+11-129
+12-70
+11-129
+11-129
+11-129
 12-70
 11-106
 11-129
@@ -4699,6 +5720,7 @@ BAG-Fundstelle
 11-129
 06-92
 15-70
+17-039
 15-70
 15-70
 15-70
