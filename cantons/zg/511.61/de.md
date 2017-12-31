@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "511.61"
 title: "Vereinbarung über die interkantonalen Polizeieinsätze"
 lang: "de"
-version: "2006-11-09"
-source: "https://www.lexfind.ch/tolv/114765/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/243269/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21084"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Vereinbarung über die interkantonalen Polizeieinsätze
 (IKAPOL)
-Vom 6. April 2006 (Stand 9. November 2006)
+Vom 6. April 2006 (Stand 1. Januar 2018)
 
 Die Regierungen der Kantone schliessen,1)
 in Ausführung von Artikel 57 der Bundesverfassung2),
@@ -37,7 +37,8 @@ Definition
 1
 Ein IKAPOL-Einsatz im Sinne dieser Vereinbarung liegt vor, wenn ein
 Kanton ein Ereignis oder einen Anlass polizeilich trotz Unterstützung durch
-Nachbarkantone, durch Konkordatspartner oder bilateral durch einzelne andere Polizeikorps nicht bewältigen kann und deshalb auf zusätzliche Polizeikräfte angewiesen ist.
+Nachbarkantone, durch Konkordatspartner oder bilateral durch einzelne
+andere Polizeikorps nicht bewältigen kann und deshalb auf zusätzliche Polizeikräfte angewiesen ist.
 
 1)
 2)
@@ -72,7 +73,8 @@ g) Der Einsatzkanton ist dafür besorgt, dass die einzelnen Polizeikräfte
 ungefähr gleich lang im Einsatz stehen.
 h) Bevor ein IKAPOL-Einsatz beantragt wird, hat der Standortkanton bei
 planbaren Ereignissen mit dem Auftraggeber bzw. dem Veranstalter
-die finanzielle Abgeltung verbindlich über ein Kostendach, eine Pauschale oder gemäss den effektiven Aufwendungen zu regeln.
+die finanzielle Abgeltung verbindlich über ein Kostendach, eine
+Pauschale oder gemäss den effektiven Aufwendungen zu regeln.
 i)
 Bei IKAPOL-Einsätzen zugunsten privater Anlässe werden die Ansätze gemäss dem Gebührentarif des die Einsatzkräfte entsendenden
 Kantons verrechnet, ausser der Bund erklärt den Anlass zu einem ausserordentlichen Ereignis.
@@ -132,8 +134,7 @@ Art. 7
 AG OP
 1
 Die AG OP ist beratendes, antragstellendes, koordinierendes und unterstützendes Organ für die Bewältigung von Grossereignissen. Sie hat weder
-Weisungsrecht noch operative Führungsverantwortung. Sie hat insbesondere
-die folgenden ereignisbezogenen Aufgaben:
+Weisungsrecht noch operative Führungsverantwortung. Sie hat insbesondere die folgenden ereignisbezogenen Aufgaben:
 a) Lagebeurteilung aus operativer Sicht
 b) Definition der erforderlichen personellen und materiellen Mittel
 c) Koordination der Bereitstellung dieser Mittel
@@ -198,9 +199,13 @@ Abläufe
 Sobald ein planbares oder unvorhergesehenes Grossereignis bekannt wird,
 orientiert der in erster Linie betroffene Kanton den Präsidenten der KKPKS,
 unter dessen Leitung die AG OP zusammentritt. Die Kantone regeln selber,
-wer innerhalb des Kantons und wann mit dem Antrag für einen IKAPOL-Einsatz an das Konkordat gelangt.
+wer innerhalb des Kantons und wann mit dem Antrag für einen IKAPOLEinsatz an das Konkordat gelangt.3) *
 2
 Das Konkordat prüft den Antrag und beurteilt den beantragten Kräfteeinsatz. Kommt es dabei zum Schluss, dass die Kräfte innerhalb des Konkordats selber und trotz bilateraler Unterstützung durch andere Korps nicht ausreichen, stellt es Antrag an die AG OP.
+3)
+
+Delegation an die Sicherheitsdirektion für Anträge für einen IKAPOL-Einsatz an das Kon kordat (§ 8 Abs. 1 Ziff. 3 der Delegationsverordnung (DelV) vom 28. November 2017,
+BGS 153.3).
 
 5
 
@@ -233,7 +238,7 @@ Bei IKAPOL-Einsätzen zugunsten privater Anlässe werden die Ansätze
 gemäss dem Gebührentarif des die Einsatzkräfte entsendenden Kantons verrechnet.
 2
 Für die vom Bund als ausserordentliches Ereignis gestützt auf Art. 4 der
-BWIS-Abgeltungsverordnung deklarierten Anlässe gelten die IKAPOL-Ansätze.
+BWIS-Abgeltungsverordnung deklarierten Anlässe gelten die IKAPOLAnsätze.
 Art. 12
 Territorialprinzip
 1
@@ -277,12 +282,12 @@ Die Kündigung eines Kantons beendet die Vereinbarung.
 Art. 17
 Aufhebung der geltenden Verwaltungsvereinbarung
 1
-Mit Inkrafttreten dieser Vereinbarung wird die geltende Verwaltungsvereinbarung vom 5. April 1979 über die Kosten interkantonaler Polizeieinsätze gemäss Artikel 16 der Bundesverfassung1) aufgehoben.
+Mit Inkrafttreten dieser Vereinbarung wird die geltende Verwaltungsvereinbarung vom 5. April 1979 über die Kosten interkantonaler Polizeieinsätze gemäss Artikel 16 der Bundesverfassung4) aufgehoben.
 
 Bern, 14. März 2006
 Beschluss des RR’s des Kantons Zug vom 27. Juni 2006.
 
-1)
+4)
 
 AS 1 1
 
@@ -293,37 +298,47 @@ AS 1 1
 Änderungstabelle - Nach Beschluss
 Beschluss
 06.04.2006
+28.11.2017
 
 8
 
 Inkrafttreten
 09.11.2006
+01.01.2018
 
 Element
 Erlass
+Art. 9 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 28, 929
+GS 2017/075
 
 511.61
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 9 Abs. 1
 
 Beschluss
 06.04.2006
+28.11.2017
 
 Inkrafttreten
 09.11.2006
+01.01.2018
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 28, 929
+GS 2017/075
 
 9
