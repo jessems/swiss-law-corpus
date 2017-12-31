@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "862.11"
 title: "Vollzugsbestimmungen für die Gebäudeversicherung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/123438/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/123441/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22212"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Bauten gelten nicht als Gebäude.
 wie Gebäude aufweisen und als Dauereinrichtung erstellt sind, wie Objekte
 gedeckte Brücken, offene Bassins, Klärbecken und Aussichtstürme.
 
-1. 1. 04 - 43
+1. 1. 18 - 99
 
 1
 
@@ -140,7 +140,7 @@ gewähren sowie bei Neu- und Umbauten die aktuellen Baupläne und
 die Baukostenabrechnung zur Verfügung zu stellen.5
 2 Seine Abwesenheit hindert die Vornahme der Schätzung nicht.
 
-1. 1. 04 - 43
+1. 1. 18 - 99
 
 3
 
@@ -226,10 +226,9 @@ zungsergebnisses auf dem Abschätzungsbericht.
 
 Abschätzungsergebnis
 
-§ 27.5 Der Versicherte, die Gemeinden und die Grundbuch- und Ermittlung des
-Vermessungsämter sind verpflichtet, der Gebäudeversicherung, den Verkehrswertes
-Schätzern sowie der Rekurskommission auf Anfrage hin die zur Ermittlung des Verkehrswertes erforderlichen Angaben unentgeltlich zu
-liefern.
+§ 27.7 Der Versicherte, die Gemeinden, die Grundbuchämter und Ermittlung des
+die Nachführungsstellen der amtlichen Vermessung sind verpflichtet, Verkehrswertes
+der Gebäudeversicherung, den Schätzern sowie der Rekurskommission auf Anfrage hin die zur Ermittlung des Verkehrswertes erforderlichen Angaben unentgeltlich zu liefern.
 § 28.5 1 Erfolgt eine veränderte Wiederherstellung, wird die Ab- Pauschale
 Abschätzung
 schätzung pauschal festgelegt.
@@ -248,7 +247,7 @@ Der Selbstbehalt bei Elementarschäden beträgt Fr. 500 Selbstbehalt
 pro Gebäude und Ereignis.
 2 Der Selbstbehalt bei Erdbebenschäden beträgt 10% der Versicherungssumme, mindestens Fr. 50 000.
 
-1. 1. 04 - 43
+1. 1. 18 - 99
 
 5
 
@@ -332,8 +331,10 @@ Kraft seit 1. Januar 2004.
 Kraft seit 1. Januar 2004.
 6 Aufgehoben durch B des Verwaltungsrates vom 24. Juni 2003 (OS 58, 233). In
 Kraft seit 1. Januar 2004.
+7 Fassung gemäss RRB vom 29. Juni 2016 (OS 72, 323; ABl 2016-07-15). In Kraft
+seit 1. Januar 2018.
 2
 
-1. 1. 04 - 43
+1. 1. 18 - 99
 
 7
