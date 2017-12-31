@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384"
 title: "Verordnung vom 24. November 1993 zum Bundesgesetz über die Fischerei (VBGF)"
 short: "VBGF"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20170501-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Bundesgesetz über die Fischerei
 923.01
 
 (VBGF)
-vom 24. November 1993 (Stand am 1. Mai 2017)
+vom 24. November 1993 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 Absätze 1 und 2, 5 Absatz 1, 6 Absatz 3 und 21 Absatz 1
@@ -534,8 +534,8 @@ enthält, verpflichten, zur Umsetzung der Planung verschiedene Varianten von San
 
 nicht definitiv festgelegt werden konnten, hört die Behörde das Bundesamt an, bevor
 sie über das Sanierungsprojekt entscheidet. Das Bundesamt prüft im Hinblick auf das
-Gesuch nach Artikel 17d Absatz 1 der Energieverordnung vom 7. Dezember 199838
-(EnV), ob die Anforderungen nach Anhang 1.7 Ziffer 2 EnV erfüllt sind.
+Gesuch nach Artikel 30 Absatz 1 der Energieverordnung vom 1. November 201738
+(EnV), ob die Kriterien nach Anhang 3 Ziffer 2 EnV erfüllt sind.39
 3 Die
 
 Inhaber von Wasserkraftwerken prüfen nach Anordnung der Behörde die
@@ -547,12 +547,15 @@ zum 31. Dezember 2030 getroffen werden.
 
 37
 38
+39
 
 8
 
 Eingefügt durch Anhang Ziff. 3 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011
 (AS 2011 1955).
 SR 730.01
+Fassung des zweiten Satzes gemäss Anhang 7 Ziff. II 3 der Energieverordnung vom
+1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6889).
 
 Bundesgesetz über die Fischerei. V
 
@@ -585,7 +588,7 @@ Berufs- und Angelfischerei.
 
 teilen sie dem Bundesamt die Ergebnisse ihrer Erhebungen über die
 Zusammensetzung der Fisch- und Krebsbestände sowie ihrer Massnahmen nach
-Artikel 9a mit.39
+Artikel 9a mit.40
 Art. 11
 
 Erhebungen über Fisch- und Krebsbestände
@@ -621,15 +624,15 @@ die Organisation der Auswertung.
 
 cherheit und Veterinärwesen Richtlinien über Markierungsmethoden, die nicht der
 Bewilligungspflicht nach Artikel 18 des Tierschutzgesetzes vom 16. Dezember
-200540 unterstehen.41
+200541 unterstehen.42
 3 Elektrofanggeräte,
 
 die für die Erhebungen eingesetzt werden, dürfen nur mit
 Gleich- oder Impulsstrom betrieben werden.
 
-39
 40
 41
+42
 
 Fassung gemäss Anhang 5 Ziff. 18 der Freisetzungsverordnung vom 10. Sept. 2008,
 in Kraft seit 1. Okt. 2008 (AS 2008 4377).
@@ -643,7 +646,7 @@ Fassung gemäss Ziff. III der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 
 Fischerei
 
-Art. 1242
+Art. 1243
 
 Finanzhilfen
 
@@ -697,7 +700,7 @@ soweit ein Verursacher die Kosten zu tragen hat.
 Informationen betreffend die Art des Projekts, die beabsichtigte Wirkung, die veranschlagten Gesamtkosten, die Kostenverteilung und den Ausführungszeitpunkt eingereicht werden. Bei Gesuchen von Dritten ist überdies eine Stellungnahme der kantonalen Fischereifachstelle beizulegen.
 5 Das Bundesamt gewährt die Finanzhilfen.
 
-4. Abschnitt:43 Internationale Gewässer
+4. Abschnitt:44 Internationale Gewässer
 Art. 13
 
 Vertretung der Schweiz in internationalen Organen
@@ -706,13 +709,13 @@ Vertretung der Schweiz in internationalen Organen
 
 Fischerei in den schweizerischen Grenzgewässern nach Artikel 25 des Gesetzes
 (Fischereiabkommen) vorsehen, wie folgt vertreten:
-a. Genfersee44:
+a. Genfersee45:
 in der Beratenden Kommission durch eine vom Bund und je eine von den
 Kantonen Waadt, Wallis und Genf ernannte Person;
-42
-
 43
+
 44
+45
 
 10
 
@@ -735,29 +738,19 @@ e.
 
 f.
 
-45
-
-46
-
-47
-48
-49
-
-50
-
 923.01
 
-Doubs45:
+Doubs46:
 in der Gemischten Kommission durch eine vom Bund und je eine von den
 Kantonen Neuenburg und Jura ernannte Person;
-Bodensee-Obersee46:
+Bodensee-Obersee47:
 in der Internationalen Bevollmächtigtenkonferenz durch eine vom Bund und
 je eine von den Kantonen St. Gallen und Thurgau ernannte Person;
-Untersee und Seerhein47:
+Untersee und Seerhein48:
 1. durch eine vom Bund ernannte Person,
 2. in der Fischereikommission durch eine vom Kanton Thurgau ernannte,
 für die kantonale Fischereiaufsicht zuständige Person sowie durch die
-weiteren Personen nach § 33 des Vertrages48;
+weiteren Personen nach § 33 des Vertrages;
 Hochrhein49:
 1. durch eine vom Bund ernannte Person,
 2. in der Fischereikommission für den Hochrhein durch eine vom Bund
@@ -771,13 +764,24 @@ Langensee, Luganersee und Tresa50:
 Bund ernannte Person und zwei vom Kanton Tessin ernannte Personen,
 2. in der Unterkommission durch die Personen, welche die den Bund vertretende Person ernennt.
 
+2 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
+
+tion51 (Departement) ernennt die den Bund vertretende Person und teilt die Ernen46
+
+47
+
+48
+49
+
+50
+
+51
+
 Abk. vom 29. Juli 1991 zwischen dem Schweizerischen Bundesrat und der Regierung der
 Französischen Republik über die Ausübung der Fischerei und den Schutz des aquatischen
 Lebensraumes im Grenzabschnitt des Doubs (SR 0.923.22).
 Übereink. vom 5. Juli 1893 zwischen dem Schweizerischen Bundesrat und den
 Regierungen von Baden, Bayern, Liechtenstein, Österreich-Ungarn und Württemberg betreffend die Anwendung gleichartiger Bestimmungen für die Fischerei im Bodensee (Bregenzer Übereinkunft, SR 0.923.31).
-Vertrag vom 2. Nov. 1977 zwischen der Schweizerischen Eidgenossenschaft und dem
-Land Baden-Württemberg über die Fischerei im Untersee und Seerhein (SR 0.923.411).
 Vertrag vom 2. Nov. 1977 zwischen der Schweizerischen Eidgenossenschaft und dem
 Land Baden-Württemberg über die Fischerei im Untersee und Seerhein (SR 0.923.411).
 Übereink. vom 18. Mai 1887 zwischen der Schweiz, Baden und Elsass-Lothringen über
@@ -791,6 +795,8 @@ den Niederlanden betreffend Regelung der Lachsfischerei im Stromgebiet des Rhein
 Abk. vom 19. März 1986 zwischen der Schweizerischen Eidgenossenschaft und der
 Italienischen Republik über die Fischerei in den schweizerisch-italienischen Gewässern
 (SR 0.923.51).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
 
 11
 
@@ -798,9 +804,7 @@ Italienischen Republik über die Fischerei in den schweizerisch-italienischen Ge
 
 Fischerei
 
-2 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
-
-tion51 (Departement) ernennt die den Bund vertretende Person und teilt die Ernennung den Vertragsparteien mit. Die den Bund vertretende Person teilt den Vertragsparteien die von den Kantonen ernannten Personen mit.
+nung den Vertragsparteien mit. Die den Bund vertretende Person teilt den Vertragsparteien die von den Kantonen ernannten Personen mit.
 3 Die den Bund vertretende Person ist verhandlungsbevollmächtigt und leitet die
 
 schweizerische Delegation.
@@ -838,13 +842,10 @@ Anwendung von Bundesrecht
 Das Gesetz und diese Verordnung sind anwendbar, soweit sie den Fischereiabkommen und ihren Ausführungsbestimmungen nicht widersprechen.
 Art. 1652
 
-51
 52
 
 12
 
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
 Aufgehoben durch Ziff. II 22 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. März 2000
 (AS 2000 703).
 
@@ -973,8 +974,8 @@ Ursprünglich Art. 13.
 [AS 1976 1988]
 [AS 1976 2558]
 [AS 1977 1974, 1980 1010]
-Aufgehoben gemäss Anhang 5 Ziff. 18 der Freisetzungsverordnung vom 10. Sept. 2008,
-mit Wirkung seit 1. Okt. 2008 (AS 2008 4377).
+Aufgehoben durch Anhang 5 Ziff. 18 der Freisetzungsverordnung vom 10. Sept. 2008, mit
+Wirkung seit 1. Okt. 2008 (AS 2008 4377).
 Ursprünglich Art. 14.
 
 923.01
@@ -1458,7 +1459,7 @@ Fischzucht- und Fischhälterungsanlagen; Gewässer, in denen Zander
 bereits vorkommen und nicht zu
 unerwünschten Auswirkungen auf die
 Tier- und Pflanzenwelt führen
-Cyprinus carpio (Zuchtformen)Fischzucht- und Fischhälterungsanlagen; kleine künstliche stehende
+Cyprinus carpio (Zuchtformen) Fischzucht- und Fischhälterungsanlagen; kleine künstliche stehende
 Gewässer
 Carassius carassius
 Fischzucht- und Fischhälterungsanlagen; kleine künstliche stehende
