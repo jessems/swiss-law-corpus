@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "832.111"
 title: "Ordonnance sur le financement des soins"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/50939/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/50940/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9631"
 format: "pdf"
 ---
@@ -23,8 +23,7 @@ arrête :
 Champ
 d'application
 
-Article premier
-La présente ordonnance constitue la réglementation
+Article premier La présente ordonnance constitue la réglementation
 générale d'exécution de la loi sur le financement des soins.
 
 Terminologie
@@ -35,13 +34,12 @@ personnes s'appliquent indifféremment aux femmes et aux hommes.
 Allègements,
 exonération
 
-Art. 32) 1 Les bénéficiaires de prestations de soins ambulatoires dispensés au
-sein d’appartements protégés ou de structures d’accueil de jour ou de nuit
-(centres de jour, lit d’accueil de nuit et lits d’accueil temporaire) sont exonérés
-de la participation personnelle des usagers.
-2 Sont également exonérés de la participation personnelle les bénéficiaires de
+Art. 32) 1 Les bénéficiaires de prestations de soins ambulatoires dispensés
+au sein d’appartements protégés ou de centres de jour sont exonérés de la
+participation personnelle des usagers.4)
+2 Sont également exonérés de la participation personnelle les bénéficiaires
 
-prestations de soins ambulatoires de moins de 18 ans révolus.
+de prestations de soins ambulatoires de moins de 18 ans révolus.
 Montants
 reconnus
 
@@ -64,7 +62,8 @@ d'intérêt général
 pour soins
 ambulatoires
 
-Art. 6 1 Le contrat de prestations règle les relations entre l'Etat et l'institution.
+Art. 6 1 Le contrat de prestations règle les relations entre l'Etat et
+l'institution.
 2 Le Gouvernement définit les prestations d'intérêt général dans les contrats
 
 de prestations conclus avec les fournisseurs de soins ambulatoires reconnus
@@ -78,8 +77,8 @@ Fournisseurs de
 soins aigus et de
 transition
 
-Art. 7 1 Les fournisseurs de prestations de soins ambulatoires sont habilités à
-dispenser des soins aigus et de transition.
+Art. 7 1 Les fournisseurs de prestations de soins ambulatoires sont habilités
+à dispenser des soins aigus et de transition.
 2 Le Gouvernement peut dresser une liste limitant les établissements offrant
 
 des soins aigus et de transition. Le cas échéant, cette liste est établie ou
@@ -87,7 +86,7 @@ modifiée au plus tard le 30 juin pour l'année suivante.
 Entrée en
 vigueur
 
-Art. 8 La présente ordonnance entre en vigueur le 1 er janvier 2011.
+Art. 8 La présente ordonnance entre en vigueur le 1er janvier 2011.
 Delémont, le 7 décembre 2010
 
 AU NOM DU GOUVERNEMENT DE LA
@@ -100,11 +99,15 @@ Le chancelier : Sigismond Jacquod
 
 3)
 
+4)
+
 RSJU 832.11
 Nouvelle teneur selon le ch. I de l’ordonnance du 21 juin 2016, en vigueur depuis le
 1er janvier 2017
 Nouvelle dénomination selon l’article 19, lettre a, du décret d’organisation du
 Gouvernement et de l’administration cantonale du 25 octobre 1990, en vigueur depuis le
 1er août 2011
+Nouvelle teneur selon le ch. I de l’ordonnance du 19 décembre 2017, en vigueur depuis
+le 1er janvier 2018
 
 2
