@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.1"
 title: "Polizeiorganisationsgesetz"
 lang: "de"
-version: "2013-03-01"
-source: "https://zh.odat.ch/cc/551.1-080.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/551.1-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23258"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -34,9 +34,11 @@ Der Kanton verfügt über eine Kantonspolizei. Ihr Kommando untersteht der zust�
 
 <sup>1</sup> Die Gemeinden können eine eigene kommunale Polizei schaffen, sich dafür zusammenschliessen oder mit anderen Gemeinden zusammenarbeiten, die über eine eigene Polizei verfügen.
 
-<sup>2</sup> Nimmt eine Gemeinde ihre polizeilichen Aufgaben nicht oder nicht umfassend wahr, erfüllt die Kantonspolizei an ihrer Stelle jene kommunalen polizeilichen Aufgaben, für die es einer polizeilichen Ausbildung bedarf. Die Gemeinden zahlen der Kantonspolizei dafür eine Entschädigung gemäss § 31.
+<sup>2</sup> Der Gemeindevorstand ist für die Ortspolizei zuständig. Die Gemeinde regelt ihr Polizeirecht in einem Gemeindeerlass.[^4]
 
-<sup>3</sup> Die Gemeinden können im Rahmen ihrer polizeilichen Aufgaben mit der zuständigen Direktion eine Vereinbarung über die von der Kantonspolizei zu erbringenden Leistungen abschliessen. Die Entschädigung für diese Leistungen darf nicht tiefer sein als die Entschädigung gemäss § 31 Abs. 1 und 2.
+<sup>3</sup> Nimmt eine Gemeinde ihre polizeilichen Aufgaben nicht oder nicht umfassend wahr, erfüllt die Kantonspolizei an ihrer Stelle jene kommunalen polizeilichen Aufgaben, für die es einer polizeilichen Ausbildung bedarf. Die Gemeinden zahlen der Kantonspolizei dafür eine Entschädigung gemäss § 31.
+
+<sup>4</sup> Die Gemeinden können im Rahmen ihrer polizeilichen Aufgaben mit der zuständigen Direktion eine Vereinbarung über die von der Kantonspolizei zu erbringenden Leistungen abschliessen. Die Entschädigung für diese Leistungen darf nicht tiefer sein als die Entschädigung gemäss § 31 Abs. 1 und 2.
 
 ###### § 4 Angehörige der Polizei
 
@@ -50,7 +52,7 @@ Der Kanton verfügt über eine Kantonspolizei. Ihr Kommando untersteht der zust�
 
 <sup>2</sup> Polizeiliche Zwangsmassnahmen und strafprozessuale Ermittlungshandlungen bleiben den Angehörigen der Polizei vorbehalten. Transport und Betreuung von bereits arretierten Personen können durch Hilfskräfte und beauftragte Dritte erfolgen.
 
-###### § 6[^4]
+###### § 6[^5]
 
 # II. Polizeiliche Aufgaben
 
@@ -60,7 +62,7 @@ Die Polizei sorgt mit präventiven und repressiven Massnahmen sowie durch sichtb
 
 ###### § 8 Kriminalpolizeiliche Aufgaben
 
-<sup>1</sup> Die kriminalpolizeilichen Aufgaben umfassen die Verhinderung strafbarer Handlungen, die Feststellung von Straftaten und deren Aufklärung nach Massgabe der StPO[^5].[^6]
+<sup>1</sup> Die kriminalpolizeilichen Aufgaben umfassen die Verhinderung strafbarer Handlungen, die Feststellung von Straftaten und deren Aufklärung nach Massgabe der StPO[^6].[^7]
 
 <sup>2</sup> Diese Aufgaben werden unterteilt in Grundversorgung und Einsatz der Spezialdienste.
 
@@ -122,7 +124,7 @@ Die verkehrspolizeilichen Aufgaben umfassen:
 - b. Schutz besonders gefährdeter eidgenössischer und kantonaler Magistratspersonen,
 - c. Schutz eidgenössischer sowie kantonaler Behörden und Einrichtungen,
 - d. Schutz gefährdeter Personen im Auftrag des Bundes,
-- e. Anordnung der Überwachung des Fernmeldeverkehrs gemäss Art. 3 Abs. 1 des Bundesgesetzes vom 6. Oktober 2000 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF)[^7].[^8]
+- e. Anordnung der Überwachung des Fernmeldeverkehrs gemäss Art. 3 Abs. 1 des Bundesgesetzes vom 6. Oktober 2000 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF)[^8].[^9]
 
 ###### § 15 Verkehrspolizeiliche Aufgaben
 
@@ -154,9 +156,9 @@ Die Gemeindepolizei nimmt die sicherheitspolizeilichen Aufgaben wahr, soweit sie
 - d. Verkehrsregelung bei Veranstaltungen,
 - e. Verkehrsunterricht an der Volksschule und am Kindergarten.
 
-<sup>2</sup> Vorbehalten bleiben §§ 170 und 172 GOG[^9].[^10]
+<sup>2</sup> Vorbehalten bleiben §§ 170 und 172 GOG[^10].[^11]
 
-###### § 18a[^11] b. Verkehrsunterricht
+###### § 18a[^12] b. Verkehrsunterricht
 
 <sup>1</sup> Die gemäss § 2 zuständige Direktion legt die Grundsätze für die Aus- und Weiterbildung der Instruktorinnen und Instruktoren des Verkehrsunterrichts fest.
 
@@ -186,7 +188,7 @@ Gemeinden, die über eine eigene Gemeindepolizei verfügen, können mittels Vere
 - a. Bearbeiten von Antragsdelikten mit Ausnahme schwer wiegender Fälle,
 - b. Bearbeiten überschaubarer und untergeordneter Offizialdelikte.
 
-<sup>3</sup> Mittels Vereinbarung[^12] zwischen dem Regierungsrat und der Stadt Winterthur können der Stadtpolizei Winterthur weitere kriminalpolizeiliche Aufgaben im Rahmen der Grundversorgung übertragen werden.
+<sup>3</sup> Mittels Vereinbarung[^13] zwischen dem Regierungsrat und der Stadt Winterthur können der Stadtpolizei Winterthur weitere kriminalpolizeiliche Aufgaben im Rahmen der Grundversorgung übertragen werden.
 
 <sup>4</sup> Sobald die polizeilichen Erhebungen ergeben, dass ein Fall nach § 13 Abs. 2 vorliegt, ist das Verfahren umgehend an den zuständigen Spezialdienst der Kantonspolizei abzutreten.
 
@@ -201,7 +203,7 @@ Die Stadtpolizeien Zürich und Winterthur nehmen neben den Aufgaben nach § 17 f
 
 <sup>1</sup> Die Stadtpolizeien Zürich und Winterthur nehmen die verkehrspolizeilichen Aufgaben wahr, ausgenommen die Aufgaben gemäss § 15 Abs. 1.
 
-<sup>2</sup> Vorbehalten bleiben die kantonalen Signalisationsvorschriften[^13].
+<sup>2</sup> Vorbehalten bleiben die kantonalen Signalisationsvorschriften[^14].
 
 # IV. Zusammenarbeit
 
@@ -223,7 +225,7 @@ Die Kantonspolizei und die kommunalen Polizeien unterstützen sich gegenseitig b
 
 <sup>3</sup> Die Kantonspolizei öffnet Stellen in Aufgabenbereichen, die in die ausschliessliche Kompetenz der Kantonspolizei fallen, auch geeigneten Mitarbeiterinnen und Mitarbeitern aus kommunalen Polizeikorps.
 
-###### § 26a[^14] Zürcher Polizeischule
+###### § 26a[^15] Zürcher Polizeischule
 
 <sup>1</sup> Der Kanton betreibt in partnerschaftlicher Zusammenarbeit mit der Stadt Zürich die Zürcher Polizeischule. Die Schule vermittelt die Grundausbildung zur Erlangung des eidgenössischen Fachausweises für Polizistinnen und Polizisten.
 
@@ -243,7 +245,7 @@ Die Kantonspolizei und die kommunalen Polizeien unterstützen sich gegenseitig b
 
 <sup>2</sup> Bei Einsätzen in den Städten Zürich und Winterthur wird das Kommando über die städtischen Kräfte in der Regel bei der Stadtpolizei belassen.
 
-<sup>3</sup> Über Polizeieinsätze, an denen Kantonspolizei und kommunale Polizeien beteiligt sind, informiert die Kantonspolizei. Abweichende Absprachen bleiben vorbehalten.[^15]
+<sup>3</sup> Über Polizeieinsätze, an denen Kantonspolizei und kommunale Polizeien beteiligt sind, informiert die Kantonspolizei. Abweichende Absprachen bleiben vorbehalten.[^16]
 
 ###### § 28 Grossereignisse
 
@@ -271,19 +273,19 @@ Die Kantonspolizei und die kommunalen Polizeien unterstützen sich gegenseitig b
 
 <sup>2</sup> Der Regierungsrat legt die Entschädigungsgrundsätze und den Entschädigungsumfang fest. Er berücksichtigt dabei namentlich die Aufwendungen der Kantonspolizei und die Kosten der Gemeinden, die ihre Aufgaben selber wahrnehmen.
 
-<sup>3</sup> Vorbehalten bleibt die Entschädigung aufgrund einer Leistungsvereinbarung gemäss § 3 Abs. 3.
+<sup>3</sup> Vorbehalten bleibt die Entschädigung aufgrund einer Leistungsvereinbarung gemäss § 3 Abs. 4.[^17]
 
 ###### § 32 Kosten bei ausserkantonalen Einsätzen
 
 Der Regierungsrat regelt die Kostentragung bei ausserkantonalen Einsätzen. Er berücksichtigt dabei namentlich Art und Ausmass des Einsatzes sowie die Aufwendungen der Beteiligten.
 
-§§ 33 und 34 a.[^16]
+§§ 33 und 34 a.19
 
-# VI. Schluss- und Übergangsbestimmungen[^6]
+# VI. Schluss- und Übergangsbestimmungen[^7]
 
 ###### § 35 Ausführungsbestimmungen
 
-<sup>1</sup> Der Regierungsrat erlässt die zur Ausführung dieses Gesetzes erforderlichen Bestimmungen. Diese regeln insbesondere:[^6]
+<sup>1</sup> Der Regierungsrat erlässt die zur Ausführung dieses Gesetzes erforderlichen Bestimmungen. Diese regeln insbesondere:[^7]
 
 - a. die kriminalpolizeilichen Aufgaben der Stadtpolizei Zürich und der Stadtpolizei Winterthur im Rahmen der Grundversorgung sowie die Aufgaben der kantonalen Spezialdienste,
 - b. Voraussetzungen und Höhe der von den Gemeinden an die Kantonspolizei zu leistenden Entschädigung,
@@ -298,7 +300,7 @@ Das Gesetz betreffend das Kantonspolizeikorps vom 27. Juni 1897 wird aufgehoben.
 
 ###### § 37 Änderung geltenden Rechts
 
-Das Gerichtsverfassungsgesetz vom 13. Juni 1976, in der Fassung vom 27. Januar 2003, wird wie folgt geändert: . . .[^17]
+Das Gerichtsverfassungsgesetz vom 13. Juni 1976, in der Fassung vom 27. Januar 2003, wird wie folgt geändert: . . .[^18]
 
 ###### § 38 Übergangsbestimmung
 
@@ -307,19 +309,21 @@ An Stelle der Übernahme der ärztlichen Behandlungskosten durch den Staat wird 
 [^1]: Fassung gemäss Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006, 856). In Kraft seit 1. Juli 2009.
 [^2]: OS 60, 463. Inkrafttreten: 1. Januar 2006 (OS 60, 472).
 [^3]: ABl 2003, 263.
-[^4]: Aufgehoben durch Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006, 856). In Kraft seit 1. Juli 2009.
-[^5]: SR 312.0.
-[^6]: Fassung gemäss Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012, 655). In Kraft seit 1. März 2013.
-[^7]: SR 780.1.
-[^8]: Eingefügt durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 584; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^9]: LS 211.1.
-[^10]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 584; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^11]: Eingefügt durch G vom 30. November 2010 (OS 65, 869; ABl 2008, 1408). In Kraft seit 1. Januar 2011.
-[^12]: LS 551.151.
-[^13]: LS 741.2.
-[^14]: Eingefügt durch G vom 28. März 2011 (OS 67, 102; ABl 2010, 74). In Kraft seit 1. April 2012.
-[^15]: Eingefügt durch Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012, 655). In Kraft seit 1. März 2013.
-[^16]: Aufgehoben durch Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012, 655). In Kraft seit 1. März 2013.
-[^17]: Text siehe OS 60, 471 (heute aufgehoben).
-[^18]: LS 552.1.
-[^19]: SR 514.54.
+[^4]: Eingefügt durch Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
+[^5]: Aufgehoben durch Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006, 856). In Kraft seit 1. Juli 2009.
+[^6]: SR 312.0.
+[^7]: Fassung gemäss Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012, 655). In Kraft seit 1. März 2013.
+[^8]: SR 780.1.
+[^9]: Eingefügt durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 584; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^10]: LS 211.1.
+[^11]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 584; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^12]: Eingefügt durch G vom 30. November 2010 (OS 65, 869; ABl 2008, 1408). In Kraft seit 1. Januar 2011.
+[^13]: LS 551.151.
+[^14]: LS 741.2.
+[^15]: Eingefügt durch G vom 28. März 2011 (OS 67, 102; ABl 2010, 74). In Kraft seit 1. April 2012.
+[^16]: Eingefügt durch Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012, 655). In Kraft seit 1. März 2013.
+[^17]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
+[^18]: Text siehe OS 60, 471 (heute aufgehoben).
+[^19]: LS 552.1.
+[^20]: SR 514.54.
+[^21]: Aufgehoben durch Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012, 655). In Kraft seit 1. März 2013.
