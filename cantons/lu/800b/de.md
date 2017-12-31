@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800b"
 title: "Verordnung zum Spitalgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/800b/versions/2628/show_as_json"
+version: "2018-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/800b/versions/3217/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11631"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Verordnung<br>zum Spitalgesetz
 
-vom 22.11.2011 (Stand 01.01.2016)
+vom 22.11.2011 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 6 Absatz 4, 6c Absätze 2 und 3, 17 Absatz 4 und 29a Absatz 3 des Spitalgesetzes vom 11. September 2006[^1],
+gestützt auf die §§ 6 Absatz 4, 6c Absätze 2 und 3, 6d Absatz 2, 17 Absatz 4 und 29a Absatz 3 des Spitalgesetzes vom 11. September 2006[^1],
 
-auf Antrag des Gesundheits- und Sozialdepartementes,
+auf Antrag des Gesundheits- und Sozialdepartementes, \*
 
 beschliesst:
 
@@ -100,6 +100,14 @@ beschliesst:
 
 <sup>3</sup> Die Dienststelle Gesundheit und Sport sorgt für die Publikation der Referenztarife.
 
+## 2.3 Abgeltung der gemeinwirtschaftlichen Leistungen \*
+
+###### § 12a \* Beteiligung der Einwohnergemeinden
+
+<sup>1</sup> Zu den sozialpsychiatrischen Leistungen im Sinne von § 6d Absatz 2 des Spitalgesetzes gehören insbesondere die Beratung von Patientinnen und Patienten und Angehörigen sowie die Unterstützung bei der Arbeits- und Wohnungssuche oder bei der Geltendmachung von sozialversicherungsrechtlichen Ansprüchen. Diese Leistungen müssen im Zusammenhang mit einer Behandlung in einem Ambulatorium oder einer Tagesklinik erbracht werden.
+
+<sup>2</sup> Die Beteiligung der Einwohnergemeinden an den Kosten der Leistungen gemäss Absatz 1 beträgt pro Einwohner und Einwohnerin pauschal Fr. 2.50. Massgebend ist die mittlere Wohnbevölkerung gemäss der Verordnung über die Bevölkerungsstatistik vom 22. November 2011[^8] jenes Jahres, für das die Beteiligung zu leisten ist.
+
 # 3 Kantonale Spitäler
 
 ## 3.1 Spitalräte
@@ -151,9 +159,9 @@ Die Höhe der Grundentschädigung wird im Wahlakt festgelegt.
 
 ###### § 17 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Verordnung über die Spitalräte vom 29. Juni 2007[^8] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Spitalräte vom 29. Juni 2007[^9] wird aufgehoben.
 
-###### § 18 Änderung eines Erlasses[^9]
+###### § 18 Änderung eines Erlasses[^10]
 
 ###### § 19 Inkrafttreten
 
@@ -166,6 +174,9 @@ G 2011 340
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 22.11.2011 | 01.01.2012 | Erstfassung | G 2011 340 |
+| Ingress | 09.01.2018 | 01.01.2018 | geändert | G 2018-007 |
+| Titel 2.3 | 09.01.2018 | 01.01.2018 | eingefügt | G 2018-007 |
+| § 12a | 09.01.2018 | 01.01.2018 | eingefügt | G 2018-007 |
 | § 15 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | G 2015 371 |
 | § 15 Abs. 1, a. | 15.12.2015 | 01.01.2016 | eingefügt | G 2015 371 |
 | § 15 Abs. 1, b. | 15.12.2015 | 01.01.2016 | eingefügt | G 2015 371 |
@@ -188,6 +199,9 @@ G 2011 340
 | 15.12.2015 | 01.01.2016 | § 15 Abs. 2, a. | eingefügt | G 2015 371 |
 | 15.12.2015 | 01.01.2016 | § 15 Abs. 2, b. | eingefügt | G 2015 371 |
 | 15.12.2015 | 01.01.2016 | § 15 Abs. 2, c. | eingefügt | G 2015 371 |
+| 09.01.2018 | 01.01.2018 | Ingress | geändert | G 2018-007 |
+| 09.01.2018 | 01.01.2018 | Titel 2.3 | eingefügt | G 2018-007 |
+| 09.01.2018 | 01.01.2018 | § 12a | eingefügt | G 2018-007 |
 
 [^1]: SRL Nr. 800a
 [^2]: Gemäss Änderung der SRL Nr. 37 vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369), wurde in den §§ 1, 6 und 12 die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt.
@@ -196,5 +210,6 @@ G 2011 340
 [^5]: SRL Nr. 40
 [^6]: SRL Nr. 73a
 [^7]: SRL Nr. 51
-[^8]: G 2007 219 (SRL Nr. 800b)
-[^9]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
+[^8]: SRL Nr. 28d
+[^9]: G 2007 219 (SRL Nr. 800b)
+[^10]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
