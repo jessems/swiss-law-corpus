@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "331.12"
 title: "Verordnung über den Justizvollzug"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/79851/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/79852/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16115"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 331.12
 Verordnung über den Justizvollzug
 (Justizvollzugsverordnung; JUVV)
-Vom 24. März 2014 (Stand 1. Juni 2017)
+Vom 24. März 2014 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 79 Absatz 2 der Verfassung des Kantons Solothurn (KV)
@@ -284,57 +284,16 @@ sich nach dem übergeordneten Recht.
 Wer eine Freiheitsstrafe in einer besonderen Vollzugsform vollziehen lassen will, hat ein schriftliches und begründetes Gesuch einzureichen.
 3
 Eine besondere Vollzugsform kann von Amtes wegen angeordnet werden.
-§ 16
+§ 16*
 
-Elektronisch überwachter Vollzug von Freiheitsstrafen ausserhalb
-der Vollzugseinrichtung (Electronic Monitoring, EM)
-1
-Auf Gesuch hin kann einer verurteilten Person die Verbüssung einer Freiheitsstrafe in der Form des Electronic Monitoring (EM) bewilligt werden.
-2
-EM kann zur Anwendung gelangen:
-a)
-bei kurzen Freiheitsstrafen von mindestens 20 Tagen bis zu höchstens einem Jahr;
-b)
-bei langen Freiheitsstrafen am Ende der Strafe oder anstelle des
-Arbeitsexternats für die Dauer von mindestens einem Monat bis zu
-höchstens einem Jahr.
-3
-Für die Erteilung der Bewilligung zum Vollzug einer Freiheitsstrafe in der
-Form des EM ist die vom Gericht ausgesprochene Freiheitsstrafe massgebend. Beim Vollzug mehrerer Freiheitsstrafen wird auf die Gesamtdauer
-abgestellt. Bei teilbedingten Freiheitsstrafen ist der unbedingt zu vollziehende Teil massgebend.
-§ 17
-Voraussetzungen und Bewilligungserteilung
-1
-Die Bewilligung zum Vollzug einer Freiheitsstrafe in der Form des EM
-setzt voraus, dass
-a)
-die verurteilte Person nicht als flucht- oder gemeingefährlich gilt;
-b)
-die verurteilte Person ihr Einverständnis zu dieser Vollzugsform
-schriftlich erklärt hat;
-5
+…
 
-331.12
-c)
-d)
-e)
-f)
-g)
-h)
+§ 17*
 
-die verurteilte Person sich bereit erklärt, die Vollzugsbedingungen
-einzuhalten;
-die verurteilte Person über eine Wohnung verfügt und bereit ist, die
-zuständigen Mitarbeitenden des AJUV während der Dauer des
-Vollzugs ohne Voranmeldung in die Wohnung einzulassen;
-die Wohnung der verurteilten Person über die erforderliche technische Infrastruktur verfügt;
-das schriftliche Einverständnis der mit der verurteilten Person in derselben Wohnung lebenden erwachsenen Personen vorliegt;
-die verurteilte Person eine geregelte Arbeit, Beschäftigung oder
-Ausbildung im Umfang von mindestens 20 Stunden pro Woche nachweist;
-keine beruflichen, familiären oder anderen persönlichen Gründe gegen diese Vollzugsform sprechen.
+…
 
 § 18
-Vollzug des EM
+Vollzug des Electronic Monitoring (EM)*
 1
 Der Abteilung Bewährungshilfe obliegen insbesondere folgende Aufgaben:
 a)
@@ -347,6 +306,10 @@ besonderen Erziehungs- oder Schulungsprogrammen;
 c)
 sie informiert die Vollzugsbehörde über Verstösse gegen die
 Vollzugsbedingungen.
+
+5
+
+331.12
 § 19
 Meldepflicht der verurteilten Person
 1
@@ -369,9 +332,6 @@ Bewährungshilfe den Abbruch des EM anordnen.
 Versicherung bei EM
 1
 Der Versicherungsschutz ist Sache der verurteilten Person.
-6
-
-331.12
 § 22
 Aufschub und Unterbrechung des Vollzugs
 1
@@ -405,7 +365,11 @@ Besondere Sicherungsmassnahmen
 Gefesselte oder in einem Sicherheitsraum untergebrachte Gefangene sind
 angemessen zu beobachten, zu überwachen und zu betreuen. Bei Bedarf
 ist medizinisches Personal beizuziehen.
+6
+
+331.12
 2
+
 Für die Beobachtung dürfen Anlagen zur visuellen Überwachung eingesetzt werden. Die Aufzeichnung wird protokolliert.
 § 26
 Zwangsbehandlung
@@ -429,15 +393,7 @@ Massnahmen-indizierte Zwangsmedikation
 1
 Die massnahmen-indizierte Zwangsmedikation bei Gefangenen richtet
 sich nach der diagnostizierten Krankheit.
-1)
-
-BGS 331.11.
-
-7
-
-331.12
 2
-
 Massgebend für die Diagnose der psychischen Krankheit sind die anerkannten Klassifikationssysteme ICD (International Classification of Diseases) und DSM (Diagnostic and Statistical Manual of Mental Disorders).
 3
 Es dürfen nur Medikationen durchgeführt werden, die nach den anerkannten Regeln der medizinischen und pharmazeutischen Wissenschaften
@@ -460,6 +416,13 @@ werden soll.
 1
 Die Migrationsbehörde übermittelt den Justizvollzugsbehörden unaufgefordert die Entscheide, die im Zusammenhang mit dem Vollzug einer strafrechtlichen Landesverweisung gefällt werden, sowie die Entscheide betreffend Wegweisung von Ausländerinnen und Ausländern, sofern der Vollzug
 der Wegweisung mit dem Justizvollzug koordiniert werden muss.
+1)
+
+BGS 331.11.
+
+7
+
+331.12
 § 30
 Information der Sozialversicherungen
 1
@@ -474,12 +437,7 @@ sowie die Entscheide über die bedingte oder definitive Entlassung von Auslände
 Die Justizvollzugsbehörden setzen die Migrationsbehörde über den Beginn von Freiheitsentzügen von Ausländerinnen und Ausländern sowie
 frühzeitig über deren voraussichtliche Beendigung in Kenntnis.
 
-8
-
 7. Kosten des Justizvollzugs
-
-331.12
-
 § 31
 Kostenübernahme durch den Staat
 1
@@ -510,6 +468,10 @@ die verurteilte Person während des Vollzugs ein Einkommen, hat sie zudem
 einen Beitrag von höchstens 22.50 Franken pro Vollzugstag zu bezahlen.
 3
 Bei der Festlegung des Beitrags nach Absatz 1 und 2 werden die finanziellen Verhältnisse der verurteilten Person berücksichtigt.
+
+8
+
+331.12
 RRB Nr. 2014/587 vom 24. März 2014.
 Die Einspruchsfrist ist am 23. Mai 2014 unbenutzt abgelaufen.
 Die Verordnung unterliegt der Genehmigung des Bundes.
@@ -529,8 +491,7 @@ Beschluss
 21.03.2017
 21.03.2017
 21.03.2017
-
-10
+21.03.2017
 
 Inkrafttreten
 01.06.2017
@@ -538,8 +499,9 @@ Inkrafttreten
 01.06.2017
 01.06.2017
 01.06.2017
-01.06.2017
-01.06.2017
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 § 3 Abs. 1, f)
@@ -547,8 +509,20 @@ Element
 § 4 Abs. 1, j)
 § 4 Abs. 1, k)
 § 10bis
+§ 16
+§ 17
+§ 18
+
+21.03.2017
+21.03.2017
+
+01.06.2017
+01.06.2017
+
 § 29bis
 § 30bis
+
+10
 
 Änderung
 geändert
@@ -556,10 +530,17 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
 eingefügt
 eingefügt
 
 GS Fundstelle
+GS 2017, 11
+GS 2017, 11
+GS 2017, 11
 GS 2017, 11
 GS 2017, 11
 GS 2017, 11
@@ -576,10 +557,12 @@ Element
 § 4 Abs. 1, j)
 § 4 Abs. 1, k)
 § 10bis
-§ 29bis
-§ 30bis
+§ 16
+§ 17
+§ 18
 
 Beschluss
+21.03.2017
 21.03.2017
 21.03.2017
 21.03.2017
@@ -594,6 +577,16 @@ Inkrafttreten
 01.06.2017
 01.06.2017
 01.06.2017
+01.01.2018
+01.01.2018
+01.01.2018
+
+§ 29bis
+§ 30bis
+
+21.03.2017
+21.03.2017
+
 01.06.2017
 01.06.2017
 
@@ -603,10 +596,17 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
 eingefügt
 eingefügt
 
 GS Fundstelle
+GS 2017, 11
+GS 2017, 11
+GS 2017, 11
 GS 2017, 11
 GS 2017, 11
 GS 2017, 11
