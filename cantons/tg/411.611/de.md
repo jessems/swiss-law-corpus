@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.611"
 title: "Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Schulgemeinden"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/88132/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/88136/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17853"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des Regierungsrates zum Gesetz über
 Beitragsleistungen an die Schulgemeinden
 (Beitragsverordnung)
-vom 28. September 2010 (Stand 1. Januar 2017)
+vom 28. September 2010 (Stand 1. Januar 2018)
 
 1. Beiträge an den Besoldungsaufwand
 1.1. Besoldungspauschale
@@ -65,7 +65,7 @@ festgelegten Satz zur Deckung der Besoldungsnebenkosten. *
 
 § 4
 Besoldungspauschale
-1 Für die Berechnung der Besoldungspauschale wird die durchschnittliche Lehrerbesoldung pro Lektion mit dem Lektionenfaktor und der Anzahl von 40 Unterrichtswochen multipliziert und die Besoldung der Schulleitung hinzugerechnet.
+1 Für die Berechnung der Besoldungspauschale wird die durchschnittliche Lehrerbesoldung pro Lektion mit dem Lektionenfaktor und der Anzahl von 39.2 Unterrichtswochen multipliziert und die Besoldung der Schulleitung hinzugerechnet. *
 
 1.2. Zusätzliche Beiträge
 § 5
@@ -239,6 +239,7 @@ Erlass
 § 2 Abs. 2, 2.
 § 2 Abs. 2, 3.
 § 3 Abs. 3
+§ 4 Abs. 1
 §5
 § 5 Abs. 1
 § 6 Abs. 1, 1.
@@ -277,6 +278,7 @@ Beschluss
 06.12.2016
 12.08.2014
 18.12.2012
+12.12.2017
 28.05.2013
 28.05.2013
 12.08.2014
@@ -313,6 +315,7 @@ Inkrafttreten
 01.01.2017
 01.01.2015
 01.01.2013
+01.01.2018
 01.01.2014
 01.01.2014
 01.01.2015
@@ -342,6 +345,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -385,6 +389,7 @@ ABl. 39/2010
 49/2016
 33/2014
 51/2012
+50/2017
 22/2013
 22/2013
 33/2014
