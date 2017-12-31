@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211"
 title: "Gesetz über die Einführung des Zivilgesetzbuches"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/11000/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/11002/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2911"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 
 Gesetz
 über die Einführung des Zivilgesetzbuches (EG ZGB)
-Vom 16. November 2006 (Stand 1. Oktober 2017)
+Vom 16. November 2006 (Stand 1. Januar 2018)
 Der Landrat des Kantons Basel-Landschaft,
-gestützt auf Artikel 52 Schlusstitel des Schweizerischen Zivilgesetzbuches vom
-10. Dezember 19071) und des Bundesgesetzes vom 18. Juni 2004 2) über die
+gestützt auf Art. 52 Schlusstitel des Schweizerischen Zivilgesetzbuches vom
+10. Dezember 19071) und des Bundesgesetzes vom 18. Juni 20042) über die
 eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz) und § 63 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19843),
 beschliesst:4)
@@ -1627,8 +1627,8 @@ die Erbschafts- und Schenkungssteuern gemäss § 23 des Gesetzes vom
 7. Januar 19802) über die Erbschafts- und die Schenkungssteuer;
 d.
 die Beurkundungs- und Grundbuchgebühren für Grundstückgeschäfte sowie die Vermessungskosten für Kanton und Gemeinden;
-e. * die Versicherungsprämien, die Brandschutzabgaben und die Schätzungskosten der Gebäude- und Grundstückversicherung gemäss § 38 des Gesetzes vom 12. Januar 19813) über die Versicherung von Gebäuden und
-Grundstücken (Sachversicherungsgesetz);
+e. * die Versicherungsprämien, die Präventions- und Interventionsbeiträge sowie die Schätzungskosten der Gebäude- und Grundstückversicherung gemäss § 38 des Gesetzes vom 12. Januar 19813) über die Versicherung
+von Gebäuden und Grundstücken (Sachversicherungsgesetz);
 f.
 für Kosten, Beiträge und Gebühren zugunsten des Kantons und der
 Gemeinden sowie für Kosten im Zusammenhang mit Ersatzvornahmen
@@ -3616,6 +3616,26 @@ Inhalt geändert
 
 GS 2016.040
 
+12.01.2017
+
+01.01.2018
+
+§ 148 Abs. 1, lit. e.
+
+geändert
+
+GS 2017.043
+
+12.01.2017
+
+01.01.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.043
+
 15.06.2017
 
 01.10.2017
@@ -4769,6 +4789,16 @@ geändert
 
 GS 37.347
 
+§ 148 Abs. 1, lit. e.
+
+12.01.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.043
+
 § 148 Abs. 1, lit. i.
 
 24.01.2008
@@ -4919,16 +4949,6 @@ geändert
 
 GS 37.893
 
-§ 171 Abs. 1
-
-15.06.2017
-
-01.10.2017
-
-geändert
-
-GS 2017.040
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0153
@@ -4945,6 +4965,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 171 Abs. 1
+
+15.06.2017
+
+01.10.2017
+
+geändert
+
+GS 2017.040
 
 § 173 Abs. 1
 
@@ -5012,11 +5042,10 @@ Anhang 1
 
 01.01.2015
 
-Name und Inhalt geän-
+Name und Inhalt geändert
 
 GS 2014.045
 
-dert
 Anhang 1
 
 16.06.2016
@@ -5026,6 +5055,16 @@ Anhang 1
 Inhalt geändert
 
 GS 2016.040
+
+Anhang 1
+
+12.01.2017
+
+01.01.2018
+
+Inhalt geändert
+
+GS 2017.043
 
 Anhang 1
 
@@ -5082,9 +5121,9 @@ LRV 2017-005 (ÖREB-Kataster)
 
 12.01.2017
 
-$$$
+2017.043
 
-$$$
+01.01.2018
 
 LRV 2015-434 (BEPG)
 
