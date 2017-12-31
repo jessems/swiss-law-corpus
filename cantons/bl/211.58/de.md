@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.58"
 title: "Kantonale Verordnung über Geoinformation"
 lang: "de"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/10840/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/208219/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2883"
 format: "pdf"
 ---
@@ -14,11 +14,12 @@ format: "pdf"
 211.58
 
 Kantonale Verordnung über Geoinformation * (KGeoIV)
-Vom 17. Juni 2008 (Stand 1. Oktober 2016)
+Vom 17. Juni 2008 (Stand 1. Januar 2018)
+
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Kantonsverfassung vom 17. Mai 19841) und
-§ 176 Absatz 5 des Gesetzes vom 16. November 2006 2) über die Einführung
-des Zivilgesetzbuches (EG ZGB),
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) und § 176 Abs. 5 des Gesetzes vom 16. November 20062) über
+die Einführung des Zivilgesetzbuches (EG ZGB),
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -45,8 +46,8 @@ Sie sorgen für einen einfachen gegenseitigen Zugang zu den Geobasisdaten
 und Geoinformationen und verständigen sich insbesondere auf gemeinsame
 Datenschnittstellen. Sie vernetzen ihre Geodienste.
 
-1) GS 29.276, SGS 100
-2) GS 36.153, SGS 211
+1) SGS 100
+2) SGS 211
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -82,7 +83,7 @@ g.
 «Geodienste»: vernetzbare Anwendungen, welche die Nutzung von elektronischen Dienstleistungen im Bereich der Geodaten vereinfachen und
 Geodaten in strukturierter Form zugänglich machen;
 h.
-«Geoinformationssystem» (GIS): rechnergestütztes Informationssystem,
+«Geoinformationssystem» (GIS): rechnergestütztes Informationssystem
 mit dem Geodaten erfasst, redigiert, gespeichert, modelliert, analysiert
 und in grafischer und beschreibender Art dargestellt werden können;
 i.
@@ -101,42 +102,50 @@ Die Qualität von Geodaten misst sich an den Kriterien Vollständigkeit, logisch
 
 GS 36.0694
 
-3
-
 211.58
 
+3
 2 Organisation
 § 5
 Organe des GIS Basel-Landschaft
 1
 Organe des GIS Basel-Landschaft sind:
-a.
-die GIS-Kommission;
+a. * …
+a.bis * die Fachgruppe GIS;
 b.
 die GIS-Fachstelle;
 c.
 die GIS-Koordinationsgruppe Gemeinden-Kanton.
-§ 6
-GIS-Kommission
+§ 6*
+
+…
+
+§ 6a *
+Fachgruppe GIS
 1
-Die GIS-Kommission besteht aus 5 bis 7 Mitgliedern, die vom Regierungsrat
-gewählt werden. Sie setzt sich zusammen aus Mitarbeiterinnen und Mitarbeitern der massgeblich am GIS beteiligten Direktionen. Das Amt für Geoinformation stellt die Vorsitzende oder den Vorsitzenden. *
-2
-Die GIS-Kommission
+Die Fachgruppe GIS behandelt direktionsübergreifende und strategische
+Aspekte des kantonalen Geoinformationssystems (GIS) und der kantonalen
+Geodateninfrastruktur. Sie:
 a.
-berät den Regierungsrat in allen grundsätzlichen und strategischen Fragen, welche Geoinformationen und die damit verbundenen Tätigkeiten
-betreffen;
-b.
-stellt über die zuständige Direktion dem Regierungsrat Antrag;
-c.
 sorgt für eine geordnete Entwicklung der Geoinformationssysteme in der
 kantonalen Verwaltung;
+b.
+koordiniert direktionsübergreifende GIS-Projekte;
+c.
+behandelt grundsätzliche und strategische Fragen, welche Geoinformationen und die damit verbundenen Tätigkeiten betreffen;
 d.
-koordiniert direktionsübergreifende GIS-Projekte.
+pflegt den Austausch von Informationen und Wissen.
+2
+Die Fachgruppe GIS setzt sich zusammen aus:
+a.
+dem Leiter oder der Leiterin der GIS-Fachstelle (Vorsitz);
+b.
+je 1–2 Mitarbeitenden der Direktionen, die durch die Direktionen bestimmt
+werden.
 § 7
 GIS-Fachstelle
 1
-Die GIS-Fachstelle
+Die GIS-Fachstelle:
 a.
 plant und koordiniert den Auf- und Ausbau des kantonalen GIS;
 b.
@@ -153,9 +162,6 @@ und der Nachbarkantone;
 f.
 vertreibt Geobasisdaten und daraus abgeleitete Produkte an staatliche
 und private Stellen;
-g.
-berät und unterstützt die Direktionen und Dienststellen bei der Erarbeitung von Geodatenmodellen, bei Projekten, Beschaffungen und Schulungen im Geoinformationsbereich;
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0694
@@ -164,11 +170,14 @@ GS 36.0694
 
 211.58
 
-h.
+g.
 
+berät und unterstützt die Direktionen und Dienststellen bei der Erarbeitung von Geodatenmodellen, bei Projekten, Beschaffungen und Schulungen im Geoinformationsbereich;
 informiert regelmässig und angemessen die Nutzerinnen und Nutzer des
 GIS über Neuigkeiten und schafft die Voraussetzungen für deren Erfahrungsaustausch innerhalb der Verwaltung;
 pflegt Kontakte zu Dritten, insbesondere zum Bund, Kantonen, Gemeinden, Fach- und Benutzergruppen sowie Herstellerfirmen von Software.
+
+h.
 
 i.
 
@@ -176,10 +185,13 @@ i.
 GIS-Koordinationsgruppe Gemeinden-Kanton
 1
 Die GIS-Koordinationsgruppe Gemeinden-Kanton setzt sich paritätisch aus
-Vertretern der Gemeinden und Mitgliedern der GIS-Kommission zusammen.
-Sie umfasst 6 bis 10 Mitglieder.
+Vertretern der Gemeinden und der kantonalen Verwaltung zusammen. Sie umfasst 6–10 Mitglieder. *
 2
-Der Regierungsrat wählt die Mitglieder, wobei den Gemeinden für ihre Vertretung ein Vorschlagsrecht zusteht.
+Der Regierungsrat wählt die Mitglieder, wobei er für die Vertretung der
+Gemeinden an deren Wahlvorschläge gebunden ist. *
+2bis
+Der Leiter oder die Leiterin des Amtes für Geoinformation sowie der Leiter
+oder die Leiterin der GIS-Fachstelle sind von Amtes wegen Mitglieder der GISKoordinationsgruppe Gemeinden-Kanton. *
 3
 Die GIS-Koordinationsgruppe Gemeinden-Kanton berät alle Fragen, die sich
 aus der Zusammenarbeit zwischen Gemeinden und Kanton im Bereich GIS ergeben.
@@ -218,8 +230,9 @@ GS 36.0694
 § 11
 Zuständigkeit
 1
-Die zuständigen Stellen für das Erheben, Nachführen und Verwalten der Geobasisdaten ergeben sich aus der Gesetzgebung. Fehlen entsprechende Vorschriften, so liegt die Verantwortlichkeit bei derjenigen Stelle, der die Aufsicht
-über den Sachbereich obliegt, auf den sich die Geobasisdaten beziehen.
+Die zuständigen Stellen für das Erheben, Nachführen und Verwalten der
+Geobasisdaten ergeben sich aus der Gesetzgebung. Fehlen entsprechende
+Vorschriften, so liegt die Verantwortlichkeit bei derjenigen Stelle, der die Aufsicht über den Sachbereich obliegt, auf den sich die Geobasisdaten beziehen.
 2
 Im Anhang zu dieser Verordnung sind die zuständigen Stellen abgebildet.
 § 12
@@ -317,8 +330,9 @@ Geometadaten
 1
 Zu den Geobasisdaten des Kantons und der Gemeinden müssen Geometadaten geführt werden.
 2
-Zuständig für die Erhebung und Nachführung der Geometadaten ist die Stelle,
-die für die Erhebung und Nachführung der entsprechenden Geobasisdaten zuständig ist. Die GIS-Fachstelle sorgt für die Verwaltung, Publizierung und Vernetzung der Geometadaten.
+Zuständig für die Erhebung und Nachführung der Geometadaten ist die Stelle, die für die Erhebung und Nachführung der entsprechenden Geobasisdaten
+zuständig ist. Die GIS-Fachstelle sorgt für die Verwaltung, Publizierung und
+Vernetzung der Geometadaten.
 3
 Für die Geometadaten ist das Metadatenmodell GM03 gemäss Schweizer
 Norm SN 612050 verbindlich. Die GIS-Fachstelle legt die zwingend zu erfassenden Attribute fest. Vorbehalten bleiben abweichende Vorschriften des Bundes.
@@ -383,7 +397,8 @@ gewährt.
 § 22
 Zugang der kantonalen und kommunalen Behörden
 1
-Die Geobasisdaten sind in der Regel für alle kantonalen und kommunalen Behörden frei zugänglich.
+Die Geobasisdaten sind in der Regel für alle kantonalen und kommunalen
+Behörden frei zugänglich.
 2
 Für Geobasisdaten, der Zugangsberechtigungsstufe B und C, ist der Zugang
 auf Mitarbeiterinnen und Mitarbeiter zu beschränken, welche diese zur Erfüllung ihres gesetzlichen Auftrages benötigen.
@@ -418,8 +433,8 @@ GS 36.0694
 
 b.
 
-Suchdienst für die Recherche nach Geobasisdaten auf der Grundlage von
-Geometadaten;
+Suchdienst für die Recherche nach Geobasisdaten auf der Grundlage
+von Geometadaten;
 c.
 «Download-Dienst» für den Bezug von Geobasisdaten im Abrufverfahren;
 d.
@@ -478,9 +493,9 @@ Bei der Weitergabe der Geobasisdaten gehen alle Verpflichtungen der Datenbezugss
 3
 Geobasisdaten dürfen nur mit der Angabe der Quelle weitergegeben werden.
 § 30
-Datenschutz bei den Nutzer und Nutzerinnen
+Datenschutz bei den Nutzerinnen und Nutzer
 1
-Die Nutzer und Nutzerinnen sind für die Einhaltung der Vorschriften des Datenschutzes verantwortlich.
+Die Nutzerinnen und Nutzer sind für die Einhaltung der Vorschriften des Datenschutzes verantwortlich.
 § 31
 Einschränkungen
 1
@@ -501,11 +516,12 @@ Das Amt für Geoinformation trägt vollumfänglich die Kosten der Basisinfrastru
 Zur Basisinfrastruktur zählen die kantonale Geodatenbank, die Gebäudedatenbank, das kantonale Geoportal, die grundlegenden Geodienste und
 Geoapplikationen einschliesslich ihrer technischen Infrastruktur.
 3
-Das Amt für Geoinformation trägt die Lizenzgebühren für die Nutzung von Georeferenzdaten von Dritten, die von verwaltungsweitem Interesse sind. *
+Das Amt für Geoinformation trägt die Lizenzgebühren für die Nutzung von
+Georeferenzdaten von Dritten, die von verwaltungsweitem Interesse sind. *
 § 33
 Kostenträger für GIS Desktop-Systeme und Fachapplikationen
 1
-Innerhalb der kantonalen Verwaltung gehen die Beschaffungskosten der Lizenzen der GIS Desktop-Systeme, die von der GIS-Kommission als Standard
+Innerhalb der kantonalen Verwaltung gehen die Beschaffungskosten der Lizenzen der GIS-Desktop-Systeme, die von der Fachgruppe GIS als Standard
 definiert werden, sowie deren jährliche Wartungskosten, zulasten des Amtes
 für Geoinformation. *
 2
@@ -523,15 +539,14 @@ GS 36.0694
 § 34
 Aufhebung bisherigen Rechts
 1
-Die Verordnung vom 16. August 20051) über die Einsicht in Geodaten des
+Die Verordnung vom 16. August 2005 1) über die Einsicht in Geodaten des
 Kantons mit Internet wird aufgehoben.
 § 35
-In-Kraft-Treten
+Inkrafttreten
 1
 Diese Verordnung tritt am 1. Juli 2008 in Kraft.
-6 Anhang I - Katalog der Geobasisdaten nach Bundesrecht
 
-1) GS 35.631, SGS 211.58
+1) GS 35.631
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -576,9 +591,159 @@ GS 37.3
 
 01.04.2010
 
+§ 6 Abs. 1
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 6 Abs. 1
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 6 Abs. 1
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 6 Abs. 1
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 6 Abs. 1
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
 § 19 Abs. 3
 
 eingefügt
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 19 Abs. 3
+
+eingefügt
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 19 Abs. 3
+
+eingefügt
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 19 Abs. 3
+
+eingefügt
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 19 Abs. 3
+
+eingefügt
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 19 Abs. 3
+
+eingefügt
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 27 Abs. 2
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 27 Abs. 2
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 27 Abs. 2
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 27 Abs. 2
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 27 Abs. 2
+
+geändert
 
 GS 37.3
 
@@ -606,6 +771,106 @@ GS 37.3
 
 01.04.2010
 
+§ 28
+
+totalrevidiert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 28
+
+totalrevidiert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 28
+
+totalrevidiert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 28
+
+totalrevidiert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 28
+
+totalrevidiert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 32 Abs. 1
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 32 Abs. 1
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 32 Abs. 1
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 32 Abs. 1
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 32 Abs. 1
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
 § 32 Abs. 1
 
 geändert
@@ -617,6 +882,123 @@ GS 37.3
 01.04.2010
 
 § 32 Abs. 3
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 32 Abs. 3
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 32 Abs. 3
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 32 Abs. 3
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 32 Abs. 3
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 32 Abs. 3
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 33 Abs. 1
+
+geändert
+
+GS 37.3
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0694
+
+211.58
+
+13
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+12.01.2010
+
+01.04.2010
+
+§ 33 Abs. 1
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 33 Abs. 1
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 33 Abs. 1
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 33 Abs. 1
 
 geändert
 
@@ -692,13 +1074,103 @@ eingefügt
 
 GS 2016.043
 
+06.06.2017
+
+01.01.2018
+
+§ 5 Abs. 1, lit. a.
+
+aufgehoben
+
+GS 2017.032
+
+06.06.2017
+
+01.01.2018
+
+§ 5 Abs. 1, lit. a.bis
+
+eingefügt
+
+GS 2017.032
+
+06.06.2017
+
+01.01.2018
+
+§6
+
+aufgehoben
+
+GS 2017.032
+
+06.06.2017
+
+01.01.2018
+
+§ 6a
+
+eingefügt
+
+GS 2017.032
+
+06.06.2017
+
+01.01.2018
+
+§ 8 Abs. 1
+
+geändert
+
+GS 2017.032
+
+06.06.2017
+
+01.01.2018
+
+§ 8 Abs. 2
+
+geändert
+
+GS 2017.032
+
+06.06.2017
+
+01.01.2018
+
+§ 8 Abs. 2bis
+
+eingefügt
+
+GS 2017.032
+
+06.06.2017
+
+01.01.2018
+
+§ 33 Abs. 1
+
+geändert
+
+GS 2017.032
+
+12.12.2017
+
+01.01.2018
+
+Anhang 2
+
+Inhalt geändert
+
+GS 2017.074
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0694
 
 211.58
 
-13
+14
 
 Änderungstabelle - Nach Artikel
 Element
@@ -751,6 +1223,36 @@ eingefügt
 
 GS 2016.043
 
+§ 5 Abs. 1, lit. a.
+
+06.06.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.032
+
+§ 5 Abs. 1, lit. a.bis
+
+06.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.032
+
+§6
+
+06.06.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.032
+
 § 6 Abs. 1
 
 12.01.2010
@@ -760,6 +1262,96 @@ GS 2016.043
 geändert
 
 GS 37.3
+
+§ 6 Abs. 1
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 6 Abs. 1
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 6 Abs. 1
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 6 Abs. 1
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 6 Abs. 1
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 6a
+
+06.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.032
+
+§ 8 Abs. 1
+
+06.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.032
+
+§ 8 Abs. 2
+
+06.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.032
+
+§ 8 Abs. 2bis
+
+06.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.032
 
 § 15a
 
@@ -778,6 +1370,106 @@ GS 2016.043
 01.04.2010
 
 eingefügt
+
+GS 37.3
+
+§ 19 Abs. 3
+
+12.01.2010
+
+01.04.2010
+
+eingefügt
+
+GS 37.3
+
+§ 19 Abs. 3
+
+12.01.2010
+
+01.04.2010
+
+eingefügt
+
+GS 37.3
+
+§ 19 Abs. 3
+
+12.01.2010
+
+01.04.2010
+
+eingefügt
+
+GS 37.3
+
+§ 19 Abs. 3
+
+12.01.2010
+
+01.04.2010
+
+eingefügt
+
+GS 37.3
+
+§ 19 Abs. 3
+
+12.01.2010
+
+01.04.2010
+
+eingefügt
+
+GS 37.3
+
+§ 27 Abs. 2
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 27 Abs. 2
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 27 Abs. 2
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 27 Abs. 2
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 27 Abs. 2
+
+12.01.2010
+
+01.04.2010
+
+geändert
 
 GS 37.3
 
@@ -801,7 +1493,174 @@ totalrevidiert
 
 GS 37.3
 
+§ 28
+
+12.01.2010
+
+01.04.2010
+
+totalrevidiert
+
+GS 37.3
+
+§ 28
+
+12.01.2010
+
+01.04.2010
+
+totalrevidiert
+
+GS 37.3
+
+§ 28
+
+12.01.2010
+
+01.04.2010
+
+totalrevidiert
+
+GS 37.3
+
+§ 28
+
+12.01.2010
+
+01.04.2010
+
+totalrevidiert
+
+GS 37.3
+
+§ 28
+
+12.01.2010
+
+01.04.2010
+
+totalrevidiert
+
+GS 37.3
+
 § 32 Abs. 1
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 32 Abs. 1
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0694
+
+211.58
+
+15
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 32 Abs. 1
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 32 Abs. 1
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 32 Abs. 1
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 32 Abs. 1
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 32 Abs. 3
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 32 Abs. 3
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 32 Abs. 3
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 32 Abs. 3
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 32 Abs. 3
 
 12.01.2010
 
@@ -831,6 +1690,66 @@ geändert
 
 GS 37.3
 
+§ 33 Abs. 1
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 33 Abs. 1
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 33 Abs. 1
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 33 Abs. 1
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 33 Abs. 1
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 33 Abs. 1
+
+06.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.032
+
 Anhang 1
 
 03.05.2016
@@ -850,6 +1769,16 @@ Anhang 2
 Inhalt geändert
 
 GS 2016.012
+
+Anhang 2
+
+12.12.2017
+
+01.01.2018
+
+Inhalt geändert
+
+GS 2017.074
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2570,10 +3499,10 @@ Katalog der Geobasisdaten BL nach Bundesrecht
 Seite 8
 
 Anhang II - Katalog der Geobasisdaten nach kantonalem Recht
+ID
+
 Bezeichnung
 (GeoIG Art. 3)
-
-ID
 
 Rechtsgrundlagen
 (GeoIG Art. 3)
@@ -2881,13 +3810,11 @@ ARP
 
 A
 
-22-BL Baulinienpläne kantonal (kantonale Nutzungsplanung)
+22-BL Kantonale Baulinien
 
 SGS 400 § 12 Abs. 2 lit. b-d
 
 TBA
-
-A
 
 23-BL Kommunaler Richtplan
 
@@ -2909,15 +3836,13 @@ Gemeinden
 
 A
 
-25-BL Baulinienpläne kommunal (kommunale Nutzungsplanung)
+25-BL Kommunale Baulinien
 
 SGS 400 §§ 35, 49
 
 [ARP]
 
 Gemeinden
-
-A
 
 26-BL Sondernutzungspläne (Quartierpläne)
 
@@ -2927,6 +3852,13 @@ SGS 400 §§ 37-47
 
 Gemeinden
 
+•
+
+•
+
+A
+
+A
 A
 
 SGS 400 § 124, 126
