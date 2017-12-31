@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 155.200"
 title: "Reglement über die Organisation der Vorstadtgesellschaften Grossbasels"
 lang: "de"
-version: "1990-07-01"
-source: "https://www.lexfind.ch/tolv/22219/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/22223/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5069"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ BaB 155.200
 
 Reglement über die Organisation der Vorstadtgesellschaften
 Grossbasels (Vorstadtordnung)
-Vom 20. Februar 1990 (Stand 1. Juli 1990)
+Vom 20. Februar 1990 (Stand 1. Januar 2018)
 Der Bürgerrat der Stadt Basel,
 gestützt auf § 5 des Ausscheidungsvertrages vom 6. Juni 1876 1),
 § 21 Abs. 1 lit. c des Gemeindegesetzes vom 17. Oktober 1984 2) und
@@ -24,7 +24,7 @@ Stadt Basel vom 22. Oktober 1985 3),
 erlässt folgendes Reglement über die Organisation der Vorstadtgesellschaften Grossbasels (Vorstadtordnung):
 
 I. Zweck und Bestand der Vorstadtgesellschaften
-§ 1.
+§ 1
 
 Zweck
 
@@ -32,7 +32,7 @@ Als Zeugen des wirtschaftlich-politischen Werdens und der Stadtentwicklung Basel
 das Gedeihen des städtischen Gemeinwesens, insbesondere ihres Vorstadtbezirkes, gerichteten Tätigkeiten, und sie pflegen die Geselligkeit.
 1
 
-§ 2.
+§ 2
 
 Bestand
 
@@ -46,19 +46,21 @@ werden.
 1
 
 II. Vorstand
-§ 3.
+§ 3
 
 Bestand
 
-Jede Vorstadtgesellschaft hat einen Vorstand. Dieser besteht aus sieben Mitgliedern.
+Jede Vorstadtgesellschaft hat einen Vorstand. Dieser besteht aus sieben bis zehn Mitgliedern. 4)
 1
 
 BaB 172.200.
 SG 170.100.
-3)
 BaB 111.100.
+4)
+Fassung vom 24. Oktober 2017, in Kraft seit 1. Januar 2018 (KB 25.11.2017)
 1)
 2)
+3)
 
 1
 
@@ -72,7 +74,7 @@ Pflichten sind in einer Ergänzung der Vorstadtordnung gemäss § 12 zu
 regeln.
 2
 
-§ 4.
+§ 4
 
 Wahl
 
@@ -87,12 +89,15 @@ b)
 wenn keine im inneren Vorstadtbezirk wohnhafte, geeignete
 Person zur Verfügung steht, seinen Wohnsitz im betreffenden
 äusseren Vorstadtbezirk hat.
+2bis
+Eine Vorstadtgesellschaft kann durch Beschluss des Vorstands
+Frauen den Männern gleichstellen. In diesem Fall gelten die in diesem
+Reglement umschriebenen Rechte und Pflichten auch für Frauen. 5)
 3
 Mindestens zweijähriger Grundbesitz im inneren bzw. äusseren Vorstadtbezirk kann dem Wohnsitz daselbst gleichgesetzt werden, wenn
 dieser von persönlicher und wirtschaftlicher Bedeutung ist und der
-Grundeigentümer im Kanton Basel-Stadt wohnt; dasselbe gilt, bei
-Wohnsitz im Kanton Basel-Stadt, für einen, eine Verbundenheit mit
-dem Vorstadtbezirk schaffenden, beruflichen Mittelpunkt.
+Grundeigentümer im Kanton Basel-Stadt oder Basel-Landschaft
+wohnt; dasselbe gilt für einen, eine Verbundenheit mit dem Vorstadtbezirk schaffenden, beruflichen Mittelpunkt. 6)
 4
 Jedoch dürfen Verwandte und Verschwägerte in auf- und absteigender Linie und Brüder nicht gleichzeitig Mitglieder des Vorstandes
 sein.
@@ -101,11 +106,12 @@ Ein Vorstandsmitglied, für das die vorstehenden Wahlvoraussetzungen nicht mehr 
 Amtsperiode aus dem Vorstand ausscheiden.
 1
 
-§ 5.
+§ 5
 
 Amtsdauer
 
 Die Amtsdauer der Vorstandsmitglieder beträgt sechs Jahre.
+2
 Alle drei Jahre finden Erneuerungswahlen statt für die im Austritt
 befindlichen vier bzw. drei Vorstandsmitglieder. Die Wahlvorschläge
 sind dem Bürgerrat jeweils bis spätestens Ende März einzureichen.
@@ -114,9 +120,8 @@ Ersatzwahlen haben mindestens stattzufinden, wenn der Vorstand
 nur noch fünf Mitglieder zählt; bei Ersatzwahlen tritt der Gewählte in
 die Amtsdauer seines Vorgängers ein.
 1
-2
 
-§ 6.
+§ 6
 
 Konstituierung des Vorstandes
 
@@ -128,25 +133,30 @@ umschreibt deren Pflichten.
 Diese Wahlen sind dem Bürgerrat innert zehn Tagen zu melden.
 1
 
-§ 7.
+5)
+6)
+
+2
+
+Eingefügt am 24. Oktober 2017, in Kraft seit 1. Januar 2018 (KB 25.11.2017)
+Fassung vom 24. Oktober 2017, in Kraft seit 1. Januar 2018 (KB 25.11.2017)
+
+Vorstadtordnung: Reglement
+
+§ 7
+
+BaB 155.200
 
 Aufgabenverteilung zwischen Meister und Statthalter
 
 Der Meister führt den Vorsitz im Vorstand und leitet die Geschäfte
 der Vorstadtgesellschaft.
-1
-
 2
-
-Vorstadtordnung: Reglement
-
-BaB 155.200
-
 Der Statthalter erfüllt bei Verhinderung des Meisters oder bei dessen
 Ausscheiden bis zur Ersatzwahl dessen Aufgaben.
-2
+1
 
-§ 8.
+§ 8
 
 Aufgaben des Gesamtvorstandes
 
@@ -160,7 +170,7 @@ Anstalten handelt, bildet der Vorstadtbezirk die Grenze der Wirksamkeit.
 1
 2
 
-§ 9.
+§ 9
 
 Vorstandssitzungen
 
@@ -180,7 +190,7 @@ wer im ersten oder zweiten Wahlgang das absolute Mehr erreicht; im
 dritten Wahlgang entscheidet das relative Mehr, bei Stimmengleichheit das Los.
 1
 
-§ 10.
+§ 10
 
 Rücktritt eines Vorstandsmitgliedes
 
@@ -191,7 +201,7 @@ anzuzeigen.
 1
 
 III. Aufsicht durch den Bürgerrat
-§ 11.
+§ 11
 
 Vermögensverwaltung
 
@@ -217,7 +227,7 @@ Kunst- und Wertgegenständen unterliegen der Genehmigung durch
 den Bürgerrat.
 2
 
-§ 12.
+§ 12
 
 Ergänzung der Vorstadtordnung
 
@@ -230,7 +240,7 @@ dieser Genehmigung in Kraft.
 Die Genehmigung darf nur wegen Rechtswidrigkeit oder offensichtlicher Unangemessenheit verweigert werden.
 1
 
-§ 13.
+§ 13
 
 Rekurs an den Bürgerrat
 
@@ -243,7 +253,7 @@ des Kantons Basel-Stadt (Organisationsgesetz).
 1
 
 IV. Einführungsbestimmungen
-§ 14.
+§ 14
 Dieses Reglement wird am 1. Juli 1990 wirksam.
 Mit dem Wirksamwerden dieses Reglements ist der Beschluss des
 Weitern Bürgerrates betreffend Organisation der Vorstadt-Gesellschaften Gross-Basels vom 3. Juli 1883 aufgehoben.
@@ -269,39 +279,41 @@ folgende Einzugsgebiete:
 a) Innerer Vorstadtbezirk
 Vorstadtgesellschaft zur Mägd (St. Johanns-Vorstadt)
 Klingentalfähre – Petersgraben – Petersplatz (Seite Wildt’sches Haus) –
-Bernoullistrasse (gerade Hausnummern) – Mittlere Strasse (gerade Hausnummern) – Maiengasse (gerade Hausnummern) – Missionsstrasse (gerade
-Hausnummern; ungerade: «Krähe») – St. Johanns-Ring – Rhein – St. Johanns-Rheinweg.
+Bernoullistrasse – Mittlere Strasse – Maiengasse – Missionsstrasse – St.
+Johanns-Ring – Rhein – St. Johanns-Rheinweg.
 Vorstadtgesellschaft zur Krähe (Spalenvorstadt)
-Holbeinplatz – Leimenstrasse (gerade Hausnummern; ungerade: «3 Eidgenossen») – Steinenring – Spalenring – Missionsstrasse (ungerade Hausnummern; gerade: «Mägd») – Maiengasse (ungerade Hausnummern; gerade: «Mägd») – Bernoullistrasse (Seite Universitätsbibliothek) – Petersplatz
-(Seite Mikrobiologische Anstalt und Kollegiengebäude) – Petersgraben –
-Holbeinplatz.
+Holbeinplatz – Leimenstrasse – Steinenring – Spalenring – Missionsstrasse
+– Maiengasse – Bernoullistrasse (Seite Universitätsbibliothek) – Petersplatz (Seite Mikrobiologische Anstalt und Kollegiengebäude) – Petersgraben – Holbeinplatz.
 Vorstadtgesellschaft zu den drei Eidgenossen (Steinenvorstadt)
-Bankverein – Elisabethenstrasse (Seite Elisabethenkirche; ungerade Hausnummern: «Rupf») – Elisabethenanlage (ungerade Hausnummern) – Bahnhof – Centralbahnstrasse – Viaduktstrasse – Leimenstrasse (ungerade
-Hausnummern; gerade: «Krähe») –Holbeinplatz – Steinengraben – Leonhardsgraben – Kohlenberg – Steinenberg.
+Bankverein – Elisabethenstrasse – Elisabethenanlage – Bahnhof – Centralbahnstrasse – Viaduktstrasse – Leimenstrasse –Holbeinplatz – Steinengraben – Leonhardsgraben – Kohlenberg – Steinenberg.
 Vorstadtgesellschaft zum Rupf (Aeschenvorstadt)
-Bankverein – St. Alban-Graben – Dufourstrasse (Seite Kunstmuseum;
-ungerade Hausnummern: «Dolder») – St. Alban-Anlage (gerade Hausnummern; ungerade: «Hoher Dolder») – Hardstrasse (gerade Hausnummern) – St. Alban-Ring – Grosspeterstrasse – Nauenstrasse – Centralbahnstrasse – Centralbahnplatz – Elisabethen-Anlage – Elisabethenstrasse
-(ungerade Hausnummern; gerade: «3 Eidgenossen») – Bankverein.
+Bankverein – St. Alban-Graben – Dufourstrasse – St. Alban-Anlage –
+Hardstrasse – St. Alban-Ring – Grosspeterstrasse – Nauenstrasse –
+Centralbahnstrasse – Centralbahnplatz – Elisabethen-Anlage – Elisabethenstrasse – Bankverein.
 Vorstadtgesellschaft zum Hohen Dolder (St. Alban-Vorstadt)
 Wettsteinbrückenkopf – St. Alban-Rheinweg – Letziturm-Stadtmauer – St.
-Alban-Tor – St. Alban-Anlage (ungerade Hausnummern; gerade: «Rupf») –
-Dufourstrasse (ungerade Hausnummern; gerade: «Rupf»).
+Alban-Tor – St. Alban-Anlage – Dufourstrasse.
+
+b) Äusserer Vorstadtbezirk
+Vorstadtgesellschaft zur Mägd (St. Johanns-Vorstadt)
+Burgfelderstrasse (bis zur Landesgrenze) -Friedrich Miescher-Strasse –
+Schlachthofstrasse – Kohlestrasse – Elsässer-Rheinweg – St. JohannsRheinweg.
+Vorstadtgesellschaft zur Krähe (Spalenvorstadt)
+Arnold Böcklin-Strasse – Neubadstrasse – Neuweilerstrasse – Steinbühlallee – Im Langen Loh – Wasgenring (bis zur Kantonsgrenze) – Hegenheimerstrassse -Theodor Herzl-Strasse - Burgfelderstrasse.
 
 BaB 155.200 Anhang
 
 Basel: Bürgergemeinde
 
-b) Äusserer Vorstadtbezirk
-Vorstadtgesellschaft zur Mägd (St. Johanns-Vorstadt)
-Burgfelderstrasse (gerade Hausnummern; ungerade: «Krähe») – Luzernerring – Voltastrasse – Elsässer-Rheinweg.
-Vorstadtgesellschaft zur Krähe (Spalenvorstadt)
-Arnold Böcklin-Strasse (gerade Hausnummern; ungerade: «3 Eidgenossen») – Neubadstrasse (gerade Hausnummern; ungerade: «3 Eidgenossen»)
-– Laupenring – Morgartenring –Wasgenring – Luzernerring – Burgfelderstrasse (ungerade Hausnummern; gerade: «Mägd»).
 Vorstadtgesellschaft zu den drei Eidgenossen (Steinenvorstadt)
-Margarethenstrasse (gerade Hausnummern; ungerade: «Rupf») – Dorenbachviadukt – Holeestrasse – Laupenring – Neubadstrasse (ungerade Hausnummern; gerade: «Krähe») – Arnold Böcklin-Strasse (ungerade Hausnummern; gerade: «Krähe»).
+Margarethenstrasse – Dorenbachviadukt – Holeestrasse – Neuweilerstrasse
+(bis zur Kantonsgrenze) – Neubadstrasse – Arnold Böcklin-Strasse – Steinenring – Viaduktstrasse .
 Vorstadtgesellschaft zum Rupf (Aeschenvorstadt)
-Adlerstrasse (gerade Hausnummern; ungerade: «Dolder») – Zeughausstrasse – St. Jakobs-Strasse – Brüglingerstrasse – Leimgrubenweg – Gundeldingerstrasse – Margarethenstrasse (ungerade Hausnummern; gerade: «3 Eidgenossen») – Bahnhof.
+Margarethenstrasse – Gundeldingerstrasse – Unterer Batterieweg –
+Schäublinstrasse – Friedrich Oser-Strasse – Arbedostrasse – Oscar FreyStrasse – Predigerhofstrasse – Giornicostrasse (südlich bis zur Kantonsgrenze) – Wien-Strasse – Münchensteinerstrasse – Brüglingerstrasse – St.
+Jakobstrasse.
 Vorstadtgesellschaft zum Hohen Dolder (St. Alban-Vorstadt)
-St. Alban-Rheinweg – Baldeggerstrasse – der Bahnlinie/Autobahn entlang
-– Singerweg – Adlerstrasse (ungerade Hausnummern; gerade: «Rupf») –
-Hardstrasse (ungerade Hausnummern; gerade: «Rupf»).
+St. Alban-Rheinweg – Birskopfweglein – Birsstrasse – St. Jakob-Strasse –
+Zeughaustrasse - Adlerstrasse – Hardstrasse.
+c) Anwohner von Grenzstrassen können einer der beiden angrenzenden
+Vorstadtgesellschaften beitreten.
