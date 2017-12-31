@@ -1,95 +1,115 @@
 ---
 jurisdiction: "BS"
 number: "650.410"
-title: "Vollziehungsverordnung zum Gesetz betreffend die Erhebung einer Gasttaxe"
+title: "Verordnung zum Gesetz betreffend die Erhebung einer Gasttaxe"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/17315/de"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/650.410/versions/4321/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3988"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gasttaxe: Vollziehungsverordnung
-
 650.410
 
-Vollziehungsverordnung zum Gesetz betreffend die Erhebung
-einer Gasttaxe 1)
-Vom 22. November 1994 (Stand 1. Januar 2011)
+Verordnung zum Gesetz betreffend die Erhebung einer Gasttaxe
+
+(Gasttaxenverordnung)
+
+Vom 12. Dezember 2017 (Stand 1. Januar 2018)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-in Ausführung des Gesetzes betreffend die Erhebung einer Gasttaxe vom 9. April 1942 2),
-erlässt nachstehende Vollziehungsverordnung:
 
-§ 1
+gestützt auf § 17 des Gesetzes betreffend die Erhebung einer Gasttaxe vom 18. Oktober 2017[^1], unter Verweis auf seine Erläuterungen P171872,
 
-Organisation
+beschliesst:
 
-Der Bezug der Gasttaxe und die Kontrolle über die erhebepflichtigen Betriebe werden dem Departement für Wirtschaft, Soziales und
-Umwelt übertragen.
-1
+###### § 1 Zuständigkeiten
 
-§ 2
+<sup>1</sup> Das Departement für Wirtschaft, Soziales und Umwelt ist für den Vollzug des Gesetzes betreffend die Erhebung einer Gasttaxe zuständig, soweit der Regierungsrat nicht einzelne Aufgaben des Vollzugs gemäss § 9 Abs. 2 des Gesetzes an einen Dritten übertragen hat.
 
-Erhebungspflicht
+<sup>2</sup> Zuständige Behörde ist das Amt für Wirtschaft und Arbeit.
 
-Erhebungspflichtig sind sämtliche im Kanton Basel-Stadt gelegenen
-Hotels, Fremdenpensionen, Logier- und Appartementshäuser, sonstigen Beherbergungsstätten und die Jugendherberge, die gewerbsmässig oder gelegentlich gegen Entgelt Personen beherbergen.
-2
-Über sämtliche Übernachtungen ist wahrheitsgetreu Buch zu führen.
-3
-Die Erhebungspflichtigen haben bis zum 6. Tage jeden Monats die im
-vergangenen Monat erfolgten Beherbergungen getrennt nach taxpflichtigen und taxfreien Übernachtungen dem Departement für
-Wirtschaft, Soziales und Umwelt zu melden. 3)
-1
+###### § 2 Höhe der Gasttaxe
 
-§ 3 4)
+<sup>1</sup> Die Höhe der Gasttaxe beträgt Fr. 4.
 
-Anpassung an die Teuerung
+###### § 3 Verwendung der Gasttaxenerträge
 
-Der Regierungsrat kann die Gasttaxe entsprechend dem Basler Index der Konsumentenpreise der Teuerung anpassen.
-1
+<sup>1</sup> Pro gasttaxenpflichtige Übernachtung geht ein Betrag, dessen Höhe der Regierungsrat bestimmt, an den Tarifverbund Nordwestschweiz (TNW) zur Finanzierung der Nutzung des öffentlichen Verkehrs durch die Gäste.
 
-§ 4
+<sup>2</sup> Über die weitere Verwendung der Gasttaxenerträge entscheidet das Departement nach Deckung seiner Vollzugskosten in Höhe von 1.5% der Gasttaxenerträge (brutto).
 
-Reinertrag
+<sup>3</sup> Das Departement kann mit Dritten im Sinne von § 2 Abs. 2 des Gesetzes eine Vereinbarung abschliessen.
 
-Die Verteilung des Reinertrages der Gasttaxe ist vom Regierungsrat
-auf Antrag des Departements für Wirtschaft, Soziales und Umwelt
-festzusetzen.
-1
+###### § 4 Verteilung der Gästepässe an die Beherbergungsbetriebe
 
-Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 67 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende Verordnung an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 1; 2 Abs. 3;
-4; 5 Abs. 1).
-2)
-SG 650.400.
-3)
-§ 2 Abs. 3 beigefügt durch RRB vom 3. 8. 2004 (wirksam seit 8. 8. 2004).
-4)
-§ 3 in der Fassung des RRB vom 1. 6. 2010 (wirksam seit 1. 1. 2011).
-1)
+<sup>1</sup> Die Verteilung der Gästepässe erfolgt durch das Amt für Wirtschaft und Arbeit, durch einen gemäss § 9 Abs. 2 des Gesetzes mit dem Vollzug beauftragten Dritten oder mittels eines von diesem betriebenen elektronischen Ausgabesystems.
 
-1
+<sup>2</sup> Näheres regelt das Departement.
 
-650.410
-§ 5
+###### § 5 Pflichtige Beherbergungsbetriebe
 
-Spezielle Steuern und Abgaben
+<sup>1</sup> Pflichtig gemäss § 6 Abs. 1 des Gesetzes sind die Betreiberinnen und Betreiber von Beherbergungsbetrieben, die gewerbsmässig beziehungsweise mindestens fünf Tage pro Kalenderjahr gegen Entgelt Personen beherbergen.
 
-Strafbestimmungen
+###### § 6 Meldepflicht
 
-Die Ordnungsbusse gemäss § 5 des Gesetzes wird vom Departement
-für Wirtschaft, Soziales und Umwelt ausgesprochen und ist an dieses
-Departement abzuliefern. 5)
-2
-Die Bestimmungen des Schweizerischen Strafgesetzbuches werden
-vorbehalten.
-1
+<sup>1</sup> Die Betreiberinnen und Betreiber beziehungsweise deren gemäss § 6 Abs. 4 des Gesetzes beauftragten Vermittlerinnen und Vermittler haben bis zum Sechsten des Folgemonats die im vergangenen Monat erfolgten Übernachtungen zu melden.
 
-Diese Verordnung ist zu publizieren; sie wird am 1. Januar 1995 wirksam und ersetzt die Vollziehungsverordnung zum Gesetz betreffend
-die Erhebung einer Gasttaxe vom 19. Mai 1942.
+<sup>2</sup> Das Departement wird ermächtigt, das aktuelle Meldeformular durch ein elektronisches Meldesystem zu ersetzen.
 
-5)
+<sup>3</sup> Näheres regelt das Departement.
 
-2
+###### § 7 Rechnungsstellung
 
-§ 5 Abs. 1 in der Fassung des RRB vom 3. 8. 2004 (wirksam seit 8. 8. 2004).
+<sup>1</sup> Nach Eingang der Meldung stellt das Amt für Wirtschaft und Arbeit den Beherbergungsbetrieben oder ihren Vermittlerinnen und Vermittlern die Gasttaxe in Rechnung.
+
+###### § 8 Fälligkeit, Verzugszins, Mahngebühren
+
+<sup>1</sup> Die Zahlungsfrist beträgt 30 Tage nach Zustellung der Rechnung.
+
+<sup>2</sup> Nach dieser Frist sind die säumigen Beherbergungsbetriebe oder ihre Vermittlerinnen und Vermittler zu mahnen.
+
+<sup>3</sup> Nach Ablauf der Mahnfrist wird ein Verzugszins in Höhe von 5% erhoben.
+
+<sup>4</sup> Für nicht rechtzeitig bezahlte Rechnungen können Mahngebühren und Umtriebsgebühren für Inkassomassnahmen erhoben werden. Diese betragen:
+
+- a) Mahngebühren ab zweiter Mahnung: Fr. 40;
+- b) Umtriebsgebühr für Inkassomassnahmen: Fr. 50.
+
+<sup>5</sup> Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
+
+###### § 9 Abweichende Vereinbarungen mit Vermittlerinnen und Vermittlern
+
+<sup>1</sup> Das Amt für Wirtschaft und Arbeit kann mit Vermittlerinnen und Vermittlern vertraglich von § 6 bis § 8 abweichende Regelungen vereinbaren.
+
+###### § 10 Daten- und Aktenaufbewahrungspflicht
+
+<sup>1</sup> Die Beherbergungsbetriebe und die Vermittlerinnen und Vermittler haben alle im Zusammenhang mit der Gasttaxengesetzgebung zu führenden Daten und Akten mindestens zehn Jahre lang aufzubewahren.
+
+###### § 11 Verjährung
+
+<sup>1</sup> Die Verjährung richtet sich nach den Bestimmungen des Gesetzes über die direkten Steuern (Steuergesetz) vom 12. April 2000.
+
+###### § 12 Rechtsmittel
+
+<sup>1</sup> Gegen die Gasttaxenrechnung und die Veranlagung kann beim Departement nach den Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz, OG) vom 22. April 1976 Rekurs erhoben werden.
+
+*Schlussbestimmung*
+
+Diese Verordnung ist zu publizieren; sie tritt am 1. Januar 2018 in Kraft. Auf den gleichen Zeitpunkt wird die Vollziehungsverordnung zum Gesetz betreffend die Erhebung einer Gasttaxe vom 22. November 1994 aufgehoben.
+
+KB 16.12.2017
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 12.12.2017 | 01.01.2018 | Erlass | Erstfassung | KB 16.12.2017 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 12.12.2017 | 01.01.2018 | Erstfassung | KB 16.12.2017 |
+
+[^1]: SG 650.400.
