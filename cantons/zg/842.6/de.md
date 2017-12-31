@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "842.6"
 title: "Gesetz betreffend individuelle Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/105333/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/243179/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20130"
 format: "pdf"
 ---
@@ -16,13 +16,13 @@ Kanton Zug
 Gesetz
 betreffend individuelle Prämienverbilligung in der
 Krankenpflegeversicherung
-Vom 15. Dezember 1994 (Stand 1. Oktober 2013)
+Vom 15. Dezember 1994 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf den Bundesbeschluss über befristete Massnahmen gegen die
 Entsolidarisierung in der Krankenversicherung vom 13. Dezember 19911)
 und die Verordnung über Beiträge an die Kantone zur Verbilligung der Prämien in der Krankenversicherung vom 31. August 19922) sowie auf
-§ 41 Bst. b der Kantonsverfassung3),
+§ 41 Abs. 1 Bst. b der Kantonsverfassung3), *
 beschliesst:
 
 1. Zweck und Organisation
@@ -39,7 +39,8 @@ Die Gesundheitsdirektion überwacht den Vollzug dieses Gesetzes. *
 Der Ausgleichskasse des Kantons Zug wird die Durchführung der individuellen Prämienverbilligung übertragen.
 3
 Der Gemeinderat bezeichnet eine Stelle, welche unter Aufsicht und nach
-Weisung der Ausgleichskasse alle jene Aufgaben wahrnimmt, die den Einwohnergemeinden in diesem Gesetz übertragen sind. *
+Weisung der Ausgleichskasse alle jene Aufgaben wahrnimmt, die den
+Einwohnergemeinden in diesem Gesetz übertragen sind. *
 
 1)
 2)
@@ -72,7 +73,7 @@ Anspruch auf Prämienverbilligung haben
 a) Personen mit steuerrechtlichem Wohnsitz im Kanton Zug,
 b) Personen, die über eine Aufenthaltsbewilligung im Kanton Zug verfügen, die mindestens drei Monate gültig ist und für die das Bundesrecht
 eine Anspruchsberechtigung vorschreibt,
-c) * Personen im Sinne von Art. 65a KVG1). Diese Personen müssen einem
+c) * Personen im Sinne von Art. 65a KVG4). Diese Personen müssen einem
 vom Bund anerkannten Krankenversicherer angeschlossen und diesem
 gegenüber prämienpflichtig sein.
 2
@@ -87,7 +88,7 @@ Massgebende Prämien
 Für die Berechnung des Anspruchs auf Prämienverbilligung sind Richtprämien massgebend, die der Regierungsrat pro Kalenderjahr festlegt. Dabei
 orientiert er sich an den Prämien für die gesetzliche Krankenpflegeversicherung.
 
-1)
+4)
 
 2
 
@@ -97,8 +98,9 @@ SR 832.10
 § 6
 Berechnung des Anspruchs im Allgemeinen
 1
-Die massgebenden Prämien werden verbilligt, soweit sie einen vom Regierungsrat festgelegten Prozentsatz des massgebenden Einkommens übersteigen. Das massgebende Einkommen entspricht der Summe aus dem Reineinkommen und 10 % des Reinvermögens, wobei allfällig abgezogene Beiträge
-an die gebundene Selbstvorsorge (Säule 3a) hinzugerechnet, ein Kinderabzug von 8 500 Franken pro Kind dagegen abgezogen wird. *
+Die massgebenden Prämien werden verbilligt, soweit sie einen vom Regierungsrat festgelegten Prozentsatz des massgebenden Einkommens übersteigen. Der Regierungsrat bestimmt durch Verordnung die Elemente des
+massgebenden Einkommens unter Berücksichtigung eines Kinderabzugs
+von 8500 Franken pro Kind sowie eines Vermögenszuschlags. *
 2
 Massgebend für die Berechnung der Prämienverbilligung sind die Steuerfaktoren der rechtskräftigen Veranlagung der vorletzten Steuerperiode beziehungsweise der letzten Steuerperiode für neu zugezogene Personen. *
 3
@@ -114,7 +116,7 @@ Die anspruchsberechtigte Person im Kanton Zug und ihre Familienangehörigen im A
 2
 Die Berechnung des Gesamtanspruchs erfolgt grundsätzlich nach den allgemeinen Vorschriften dieses Gesetzes. Für die Anrechnung der Prämien
 der Familienangehörigen und für die Ermittlung der Einkommen und Vermögen von Personen im Ausland gelten sinngemäss die Bestimmungen der
-Prämienverbilligung des Bundes für Personen im Ausland 1). Wird das effektive Vermögen nicht nachgewiesen, kann ermessensweise ein hypothetisches Vermögen zugrunde gelegt werden.
+Prämienverbilligung des Bundes für Personen im Ausland 5). Wird das effektive Vermögen nicht nachgewiesen, kann ermessensweise ein hypothetisches Vermögen zugrunde gelegt werden.
 3
 Die Auszahlung erfolgt an die anspruchsberechtigte Person in der
 Schweiz.
@@ -127,7 +129,8 @@ gemäss § 6 Abs. 2, wird auf begründetes Gesuch hin darauf abgestellt. Nach
 Vorliegen der rechtskräftigen Steuerveranlagung erfolgt die definitive Abrechnung.
 2
 Veränderungen der persönlichen, familiären und wirtschaftlichen Verhältnisse im Durchführungsjahr werden erst im Folgejahr berücksichtigt.
-1)
+
+5)
 
 SR 832.112.5
 
@@ -145,34 +148,34 @@ Personen, welche Ergänzungsleistungen zur AHV/IV erhalten, werden die
 massgebenden Prämien während dem Bezug der Ergänzungsleistungen voll
 vergütet. *
 3
-Personen, welche wirtschaftliche Sozialhilfe gemäss §§ 19 und 20 des Gesetzes über die Sozialhilfe im Kanton Zug vom 16. Dezember 19821) beziehen, haben Anspruch auf Prämienverbilligung, soweit die Einwohner- oder
+Personen, welche wirtschaftliche Sozialhilfe gemäss §§ 19 und 20 des Gesetzes über die Sozialhilfe im Kanton Zug vom 16. Dezember 19826) beziehen, haben Anspruch auf Prämienverbilligung, soweit die Einwohner- oder
 Bürgergemeinden ausstehende oder laufende Prämien im Durchführungsjahr bezahlen müssen, höchstens jedoch bis zur massgebenden Prämie. *
 4
-Frauen, welche Mutterschaftsbeiträge gemäss dem Gesetz über die Ausrichtung kantonaler Mutterschaftsbeiträge2) erhalten, werden die massgebenden Prämien während dem Bezug der Beiträge voll vergütet. *
+Frauen, welche Mutterschaftsbeiträge gemäss dem Gesetz über die Ausrichtung kantonaler Mutterschaftsbeiträge7) erhalten, werden die massgebenden Prämien während dem Bezug der Beiträge voll vergütet. *
 § 7bis *
 Kinder und junge Erwachsene in Ausbildung
 1
 Junge Erwachsene in Ausbildung haben zusammen mit ihren Eltern einen
 Gesamtanspruch auf Prämienverbilligung, sofern für sie in der massgebenden Steuerveranlagung ein Kinderabzug gewährt wird. *
 2
-Steht mehreren Personen ein Gesamtanspruch zu, so wird für Kinder und
-junge Erwachsene in Ausbildung mindestens die Hälfte der für sie massgebenden Prämie verbilligt. Beträgt der gemäss § 6 berechnete Gesamtanspruch weniger als dieser Mindestanspruch, so wird der Mindestanspruch
-vergütet.
+Steht mehreren Personen ein nicht reduzierter Gesamtanspruch zu, so wird
+für Kinder und junge Erwachsene in Ausbildung mindestens die Hälfte der
+für sie massgebenden Prämie verbilligt. Beträgt der gemäss § 6 berechnete
+Gesamtanspruch weniger als dieser Mindestanspruch, so wird der Mindestanspruch vergütet. *
 3
-Steht einer oder einem jungen Erwachsenen in Ausbildung ein selbstständiger Anspruch auf Prämienverbilligung zu, so wird mindestens die Hälfte
-der massgebenden Prämie vergütet.
+Steht einer oder einem jungen Erwachsenen in Ausbildung ein nicht reduzierter, selbstständiger Anspruch auf Prämienverbilligung zu, so wird mindestens die Hälfte der massgebenden Prämie vergütet. *
 § 7ter *
 Anwendung des kantonalen Steuergesetzes
 1
 Folgende Rechtsbegriffe dieses Gesetzes richten sich nach dem kantonalen
-Steuergesetz3):
-a) das Reineinkommen gemäss § 6 Abs. 1,
-b) das Reinvermögen gemäss § 6 Abs. 1,
-c) Beiträge an die gebundene Selbstvorsorge (Säule 3a) gemäss
-§ 6 Abs .1,
-1)
-2)
-3)
+Steuergesetz8):
+a) * …
+b) * …
+c) * …
+d) der Kinderabzug gemäss § 6 Abs. 1 und § 7bis Abs. 1,
+6)
+7)
+8)
 
 4
 
@@ -181,11 +184,9 @@ BGS 826.25
 BGS 632.1
 
 842.6
-d)
 e)
 f)
 
-der Kinderabzug gemäss § 6 Abs. 1 und § 7bis Abs. 1,
 Steuerperioden gemäss § 6 Abs. 2 und § 6ter Abs. 1,
 Ausbildung gemäss § 7bis.
 
@@ -202,10 +203,7 @@ die Prämienverbilligung erforderlichen Ausweise über die Prämien der gesetzli
 Auskunfts- und Schweigepflicht
 1
 Personen, die Anspruch auf Prämienverbilligung erheben, ihre gesetzlichen oder bevollmächtigten Vertreter sowie die Krankenversicherer haben
-den zuständigen Organen die nötigen Auskünfte wahrheitsgetreu zu erteilen,
-nötigenfalls zu belegen und eingetretene Änderungen mitzuteilen. Soweit
-erforderlich, haben sie Behörden und Institutionen zur Auskunfterteilung zu
-ermächtigen.
+den zuständigen Organen die nötigen Auskünfte wahrheitsgetreu zu erteilen, nötigenfalls zu belegen und eingetretene Änderungen mitzuteilen. Soweit erforderlich, haben sie Behörden und Institutionen zur Auskunfterteilung zu ermächtigen.
 2
 Die Verwaltungs- und Rechtspflegeorgane des Kantons und der Gemeinden, die Versicherer sowie Stellen oder Personen, die anspruchsberechtigte
 Personen unterstützen, haben den Organen der Prämienverbilligung kostenlos die erforderlichen Auskünfte zu erteilen und die nötigen Unterlagen einzureichen.
@@ -220,15 +218,14 @@ Bescheinigung
 1
 Personen, welche aufgrund der massgebenden Steuerwerte mutmasslich
 Anspruch auf Prämienverbilligung haben, stellt die Ausgleichskasse zu Beginn eines Jahres eine Bescheinigung zu.
-
+2
+Die zuständigen Gemeindestellen für Krankenversicherung erhalten die
+Liste der an ihre Gemeindeeinwohner ausgestellten Bescheinigungen.
 5
 
 842.6
-2
-
-Die zuständigen Gemeindestellen für Krankenversicherung erhalten die
-Liste der an ihre Gemeindeeinwohner ausgestellten Bescheinigungen.
 3
+
 Versicherte, die keine Bescheinigung erhalten haben und Anspruch auf
 Prämienverbilligung erheben, können bei der Gemeindestelle bis spätestens
 30. April des Jahres ein Gesuch stellen. *
@@ -240,7 +237,7 @@ Bescheinigung zusammen mit dem Versicherungsnachweis bis 30. April bei
 jener Gemeinde ein, wo sie am 1. Januar des Jahres Wohnsitz hatten. *
 1bis
 Für Personen, die auf der Liste nach Art. 64a Abs. 7 KVG verzeichnet
-sind, kann die zuständige Gemeinde1) das Gesuch stellvertretend einreichen. *
+sind, kann die zuständige Gemeinde9) das Gesuch stellvertretend einreichen. *
 2
 Die Frist zur Gesuchstellung kann im Einzelfall durch die zuständige
 Gemeindestelle aus wichtigen Gründen bis 30. Juni des Jahres, für welches
@@ -263,8 +260,11 @@ Gesuchsteller nicht innert angesetzter Frist eingereicht, so ist der Anspruch
 verwirkt.
 2
 Die Ausgleichskasse hat bei Fristansetzung ausdrücklich auf die bei Ablauf der Nachfrist eintretende Verwirkung des Anspruchs hinzuweisen.
-
-1)
+§ 14
+Entscheid
+1
+Über den Anspruch auf Prämienverbilligung entscheidet die Ausgleichskasse mit beschwerdefähiger Verfügung.
+9)
 
 6
 
@@ -272,19 +272,15 @@ Die Ausgleichskasse hat bei Fristansetzung ausdrücklich auf die bei Ablauf der 
 842.1)
 
 842.6
-§ 14
-Entscheid
-1
-Über den Anspruch auf Prämienverbilligung entscheidet die Ausgleichskasse mit beschwerdefähiger Verfügung.
 2
+
 Bei Gutheissung des Gesuchs teilt sie den anspruchsberechtigten Personen
 die Höhe der Prämienbeiträge sowie die Auszahlungsart mit und zeigt
 gleichzeitig den Krankenversicherern, der zuständigen Gemeindestelle sowie allfälligen Dritten, welche die Rückerstattung von bevorschussten Prämien beansprucht haben, die bevorstehende Auszahlung an.
 § 15
 Auszahlung durch die Ausgleichskasse
 1
-Die Ausgleichskasse zahlt die Prämienbeiträge nach Rechtskraft der Verfügungen den zuständigen Versicherern zur Verbilligung der Prämien gemäss
-§ 16 dieses Gesetzes aus.
+Die Ausgleichskasse zahlt die Prämienbeiträge nach Rechtskraft der Verfügungen den zuständigen Versicherern zur Verbilligung der Prämien gemäss § 16 dieses Gesetzes aus.
 2
 In besonderen Fällen kann die Auszahlung an die versicherten Personen
 direkt oder an Dritte, welche die Prämien bevorschusst haben, erfolgen.
@@ -296,11 +292,10 @@ Abzug von der Prämienrechnung
 Die Versicherer bringen die Prämienbeiträge von den Prämien des laufenden Jahres in Abzug.
 2
 Die Versicherer weisen die Prämienverbilligung gegenüber den anspruchsberechtigten versicherten Personen im Einzelfall aus. Sie haben der Ausgleichskasse über die Verwendung der Prämienbeiträge Rechenschaft abzulegen. Diese kann besondere Kontrollen anordnen.
-§ 17
-Subrogation
-1
-Soweit im Rahmen der Sozialhilfe Krankenkassenprämien bezahlt werden,
-geht der Anspruch auf Prämienverbilligung auf das zuständige Gemeinwesen über.
+§ 17 *
+
+…
+
 § 18
 Rückerstattungspflicht
 1
@@ -310,19 +305,18 @@ Ausgleichskasse macht die Rückforderung geltend.
 Der Rückforderungsanspruch verjährt ein Jahr ab dem Tag, an dem die
 Ausgleichskasse Kenntnis von der Unrechtmässigkeit hat, verwirkt jedoch
 spätestens fünf Jahre nach Auszahlung der Prämienbeiträge.
+3
+Wird die Rückforderung aus einer strafbaren Handlung hergeleitet, für
+welche das Strafrecht eine längere Verjährung festsetzt, so ist diese Frist
+auch für die Verwirkung der Rückforderung massgebend.
 
 7
 
 842.6
-3
-
-Wird die Rückforderung aus einer strafbaren Handlung hergeleitet, für
-welche das Strafrecht eine längere Verjährung festsetzt, so ist diese Frist
-auch für die Verwirkung der Rückforderung massgebend.
 § 19
 Strafbestimmung
 1
-Zuwiderhandlungen gegen dieses Gesetz sind gemäss Übertretungsstrafgesetz1) strafbar. *
+Zuwiderhandlungen gegen dieses Gesetz sind gemäss Übertretungsstrafgesetz10) strafbar. *
 
 4. Rechtspflege
 § 20
@@ -340,10 +334,10 @@ und begründet Beschwerde geführt werden.
 Aufhebung bisherigen Rechts
 1
 Mit diesem Gesetz werden die §§ 18 und 19 des Einführungsgesetzes zum
-Bundesgesetz über die Kranken- und Unfallversicherung vom 19. November 19702) aufgehoben.
+Bundesgesetz über die Kranken- und Unfallversicherung vom 19. November 197011) aufgehoben.
 § 22
 
-Änderung bisherigen Rechts3)
+Änderung bisherigen Rechts12)
 
 § 23
 Inkrafttreten und Vollzug
@@ -351,15 +345,15 @@ Inkrafttreten und Vollzug
 Dieses Gesetz tritt unter dem Vorbehalt des Referendums gemäss § 34 der
 Kantonsverfassung am 1. Januar 1995 in Kraft.
 
-1)
-2)
-3)
-
-8
+10)
 
 BGS 312.1
 GS 20, 125
+12)
 GS 15, 469; die Änderung ist mit dem StG vom 25. Mai 2000 obsolet.
+11)
+
+8
 
 842.6
 
@@ -389,6 +383,14 @@ Beschluss
 27.10.2011
 27.10.2011
 23.05.2013
+31.08.2017
+31.08.2017
+31.08.2017
+31.08.2017
+31.08.2017
+31.08.2017
+31.08.2017
+31.08.2017
 
 Inkrafttreten
 01.01.1995
@@ -415,6 +417,14 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.10.2013
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -441,6 +451,14 @@ Erlass
 § 9 Abs. 4
 § 11 Abs. 1bis
 § 19 Abs. 1
+Ingress
+§ 6 Abs. 1
+§ 7bis Abs. 2
+§ 7bis Abs. 3
+§ 7ter Abs. 1, a)
+§ 7ter Abs. 1, b)
+§ 7ter Abs. 1, c)
+§ 17
 
 Änderung
 Erstfassung
@@ -467,6 +485,14 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 GS Fundstelle
 GS 25, 31
@@ -493,6 +519,14 @@ GS 29, 996
 GS 31, 389
 GS 31, 389
 GS 2013/052
+GS 2017/065
+GS 2017/065
+GS 2017/065
+GS 2017/065
+GS 2017/065
+GS 2017/065
+GS 2017/065
+GS 2017/065
 
 9
 
@@ -501,6 +535,7 @@ GS 2013/052
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
 § 2 Abs. 1
 § 2 Abs. 3
 § 3 Abs. 1
@@ -508,6 +543,7 @@ Erlass
 § 3 Abs. 3
 §4
 § 4 Abs. 1, c)
+§ 6 Abs. 1
 § 6 Abs. 1
 § 6 Abs. 2
 § 6 Abs. 3
@@ -518,17 +554,24 @@ Erlass
 § 7 Abs. 4
 § 7bis
 § 7bis Abs. 1
+§ 7bis Abs. 2
+§ 7bis Abs. 3
 § 7ter
+§ 7ter Abs. 1, a)
+§ 7ter Abs. 1, b)
+§ 7ter Abs. 1, c)
 § 9 Abs. 4
 § 10 Abs. 3
 § 11 Abs. 1
 § 11 Abs. 1bis
+§ 17
 § 19 Abs. 1
 
 10
 
 Beschluss
 15.12.1994
+31.08.2017
 22.12.1998
 30.08.2007
 30.08.2007
@@ -537,6 +580,7 @@ Beschluss
 25.04.2002
 27.03.2004
 29.05.2008
+31.08.2017
 30.11.2006
 30.11.2006
 25.04.2002
@@ -546,15 +590,22 @@ Beschluss
 30.11.2006
 30.11.2006
 29.05.2008
+31.08.2017
+31.08.2017
 30.11.2006
+31.08.2017
+31.08.2017
+31.08.2017
 27.10.2011
 27.05.2004
 27.05.2004
 27.10.2011
+31.08.2017
 23.05.2013
 
 Inkrafttreten
 01.01.1995
+01.01.2018
 01.01.1999
 01.01.2008
 01.01.2008
@@ -563,6 +614,7 @@ Inkrafttreten
 01.06.2002
 01.01.2005
 01.01.2009
+01.01.2018
 01.01.2007
 01.01.2007
 01.06.2002
@@ -572,11 +624,17 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2009
+01.01.2018
+01.01.2018
 01.01.2007
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2012
 01.01.2005
 01.01.2005
 01.01.2012
+01.01.2018
 01.10.2013
 
 Änderung
@@ -585,12 +643,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 unbekannt
 unbekannt
 geändert
 geändert
 geändert
+geändert
 unbekannt
 unbekannt
 geändert
@@ -598,15 +658,22 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 geändert
 geändert
 eingefügt
+aufgehoben
 geändert
 
 GS Fundstelle
 GS 25, 31
+GS 2017/065
 GS 26, 191
 GS 29, 380
 GS 29, 380
@@ -615,6 +682,7 @@ GS 29, 380
 GS 27, 409
 GS 28, 191
 GS 29, 996
+GS 2017/065
 GS 29, 55
 GS 29, 55
 GS 27, 409
@@ -624,9 +692,15 @@ GS 29, 55
 GS 29, 55
 GS 29, 55
 GS 29, 996
+GS 2017/065
+GS 2017/065
 GS 29, 55
+GS 2017/065
+GS 2017/065
+GS 2017/065
 GS 31, 389
 GS 28, 191
 GS 28, 191
 GS 31, 389
+GS 2017/065
 GS 2013/052
