@@ -3,356 +3,1397 @@ jurisdiction: "AI"
 number: "172.111"
 title: "Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/4438/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/4445/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1250"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-1
+Kanton Appenzell Innerrhoden
 
 172.111
 
-Standeskommissionsbeschluss
-über die Departemente,
-Amtsstellen und Kommissionen (StKB Dep)
-vom 3. April 20011
-
+Standeskommissionsbeschluss über die
+Departemente, Amtsstellen und
+Kommissionen *
+(StKB Dep)
+vom 3. April 2001 (Stand 1. Januar 2018)
 Die Standeskommission des Kantons Appenzell I. Rh.,
-gestützt auf Art. 10 der Verordnung über die Departemente (DepV) vom 26. März
-2001 und Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat 1872,2
+gestützt auf Art. 10 der Verordnung über die Departemente (DepV) vom
+26. März 2001 und Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat 1872, *
 beschliesst:
-Art. 13
+Art. 1
+Mit diesem Beschluss wird in Ausführung der Verordnung über die Departemente und deren Hauptaufgaben vom 26. März 2001 die Organisation der
+Departemente, ihrer Amtsstellen und Kommissionen festgelegt.
 1
 
-Mit diesem Beschluss wird in Ausführung der Verordnung über die Departemente
-und deren Hauptaufgaben vom 26. März 2001 die Organisation der Departemente,
-ihrer Amtsstellen und Kommissionen festgelegt.
+Ausserdem werden darin nebst den in der Verordnung über die Departemente und deren Hauptaufgaben übertragenen Hauptaufgaben den Departementen weitere Aufgaben zugeschieden.
 2
 
-Ausserdem werden darin nebst den in der Verordnung über die Departemente und
-deren Hauptaufgaben übertragenen Hauptaufgaben den Departementen weitere
-Aufgaben zugeschieden.
+Soweit nicht durch Gesetz, Verordnung oder Standeskommissionsbeschluss bereits erfolgt, weist der Departementsvorsteher 1) Aufgaben des Departementes den Amtsstellen und Kommissionen zu.
 3
 
-Soweit nicht durch Gesetz, Verordnung oder Standeskommissionsbeschluss bereits erfolgt, weist der Departementsvorsteher* Aufgaben des Departementes den
-Amtsstellen und Kommissionen zu.
+Jedes Departement bezeichnet einen Departementssekretär, welcher für
+den Verkehr mit der Standeskommission sowie mit den anderen Departementen und den ihnen unterstellten Amtsstellen zuständig ist.
 4
 
-Jedes Departement bezeichnet einen Departementssekretär, welcher für den Verkehr mit der Standeskommission sowie mit den anderen Departementen und den
-ihnen unterstellten Amtsstellen zuständig ist.
+Legt die Standeskommission für eine von ihr gewählte Kommission oder
+ein Kommissionsmitglied nichts anderes fest, beginnt die Amtstätigkeit für
+neu gewählte Kommissionsmitglieder am 1. Juni, und es besteht keine
+Amtsperiode. Rücktritte sind spätestens 40 Tage im Voraus auf Ende Mai
+einzureichen. *
 5
 
-Legt die Standeskommission für eine von ihr gewählte Kommission oder ein Kommissionsmitglied nichts anderes fest, beginnt die Amtstätigkeit für neu gewählte
-Kommissionsmitglieder am 1. Juni, und es besteht keine Amtsperiode. Rücktritte
-sind spätestens 40 Tage im Voraus auf Ende Mai einzureichen.
+1)
 
-1 Mit Revisionen vom 9. Oktober 2001, 24. Juni, 1. Juli 2003, 13. August 2007, 3. Mai 2011, 15. Mai
-2012, 29. Januar 2013, 18. August 2014, 1. Dezember 2015 und 20. Dezember 2016.
-2 Titel und Ingress abgeändert durch StKB vom 1. Juli 2003. Ingress abgeändert durch StKB vom
-18. August 2014.
-3 Eingefügt (Abs. 5) durch StKB vom 15. Mai 2012 (Inkrafttreten: 1. Juni 2012).
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+1
+* vgl. Änderungstabelle am Schluss des Erlasses
 
 172.111
 
-2
+Kanton Appenzell Innerrhoden
 
-Art. 1a1
-Als öffentliche Schalter gelten die Schalter folgender Amtsstellen: Kantonspolizei,
-Verwaltungspolizei, Zivilstandsamt, Strassenverkehrsamt, Handelsregisteramt und
-Betreibungsamt.
-Art. 22
+Art. 1a *
+
+…
+
+Art. 2
+
 Bau- und Umweltdepartement
+
 1
 
-Amtsstellen:
-– Departementssekretariat
-– Amt für Raumentwicklung
-– Landesbauamt
-– Amt für Umwelt
-– Jagd- und Fischereiverwaltung
-– Amt für Hochbau und Energie
+Amtsstellen: *
+
+a)
+b)
+c)
+d)
+e)
+f) *
 2
 
-Kommissionen:
-– Nomenklaturkommission
-– Fachkommission Heimatschutz
-– Kontaktgremium Umwelt- und Gewässerschutz
-– Jagdkommission
-– Jagdprüfungskommission
-– Wildschadenkommission
-– Hegekommission
-– Fischereiprüfungskommission
+Kommissionen: *
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
 3
+
+Departementssekretariat
+Amt für Raumentwicklung
+Landesbauamt
+Amt für Umwelt
+Jagd- und Fischereiverwaltung
+Amt für Hochbau und Energie
+Nomenklaturkommission
+Fachkommission Heimatschutz
+Kontaktgremium Umwelt- und Gewässerschutz
+Jagdkommission
+Jagdprüfungskommission
+Wildschadenkommission
+Hegekommission
+Fischereiprüfungskommission
 
 Weitere Aufgaben:
-– Kontrolle der nicht eidgenössisch konzessionierten Seilbahnen und Skilifte
-Art. 33
-Erziehungsdepartement
+
+a)
+b) *
+
+Kontrolle der nicht eidgenössisch konzessionierten Seilbahnen und
+Skilifte
+Öffentliches Beschaffungswesen
+
+Art. 3 *
 1
 
-Amtsstellen:
-– Departementssekretariat
-– Schulamt
-– Amt für Pädagogisch-therapeutische Dienste
-– Amt für Mittel- und Hochschulen
-– Amt für Berufsbildung und Berufsberatung
-1 Eingefügt durch StKB vom 20. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
-2 Abgeändert (Abs. 1) durch StKB vom 24. Juni 2003. Abgeändert (Abs. 1 und 2) durch StKB vom
-3. Mai 2011. Abgeändert (Abs. 2) durch StKB vom 29. Januar 2013 (Inkrafttreten: 25. März 2013).
-Abgeändert (Abs. 1, Lemma 6) durch StKB vom 20. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
-3 Ergänzt (Abs. 1) durch StKB vom 9. Oktober 2001 und 13. August 2007. Abgeändert durch StKB
-vom 3. Mai 2011. Abgeändert (Abs. 1) durch StKB vom 18. August 2014.
+Erziehungsdepartement *
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-3
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+2
 
-–
-–
-–
-–
+Erziehungsdepartement
 
-172.111
-
+Departementssekretariat
+Schulamt
+Amt für Pädagogisch-therapeutische Dienste
+Amt für Mittel- und Hochschulen
+Amt für Berufsbildung und Berufsberatung
 Kulturamt
 Sportamt
 Gymnasium
-Kastenvogtei
 
+Kanton Appenzell Innerrhoden
+i)
 2
 
-Kommissionen:
-– Landesschulkommission
-– Herausgabekommission "Innerrhoder Schriften"
-– Kommission für Erwachsenenbildung
-– Sportkommission
-– Maturitätskommission
-– Stiftungsrat "Pro Innerrhoden"
-– Stiftungsrat "Innerrhoder Kunststiftung"
-– Kinder- und Jugendkommission
-– Fachkommission Denkmalpflege
+Kastenvogtei
+Kommissionen: *
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
 3
 
+Landesschulkommission
+Herausgabekommission "Innerrhoder Schriften"
+Kommission für Erwachsenenbildung
+Sportkommission
+Maturitätskommission
+Stiftungsrat "Innerrhoder Kunststiftung"
+Kinder- und Jugendkommission
+Fachkommission Denkmalpflege
+
 Weitere Aufgaben:
-– Freizeitgestaltung
-– Erwachsenenbildung
+
+a)
+b)
 4
+
+Freizeitgestaltung
+Erwachsenenbildung
+
 Administrativ zugewiesen:
-– Museum Appenzell
-Art. 41
-Finanzdepartement
+
+a)
+
+Museum Appenzell
+
+Art. 4 *
 1
 
-Amtsstellen:
-– Departementssekretariat
-– Landesbuchhaltung
-– Finanzcontrolling
-– Amt für Informatik
-– Schatzungsamt
-– Steuerverwaltung
-– Personalamt
-2
+Departementssekretariat
+Landesbuchhaltung
+Finanzcontrolling
+Amt für Informatik
+Schatzungsamt
+Steuerverwaltung
+Personalamt
 
 Kommissionen:
-– Grundstückschatzungskommission
-a) für landwirtschaftliche Grundstücke
-b) für nichtlandwirtschaftliche Grundstücke
-– Informatikstrategiekommission
+
+a)
+
+b)
 3
 
-Weitere Aufgaben:
-– Geschäftsleitung Versicherungskasse Appenzell Innerrhoden
+Finanzdepartement
 
-1 Abgeändert durch StKB vom 3. Mai 2011. Abgeändert (Abs. 3, Lemma 1) durch StKB vom 18. August 2014.
+Amtsstellen:
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+2
 
 172.111
 
-4
-
-Art. 51
-Gesundheits- und Sozialdepartement
-1
-
-Amtsstellen:
-– Departementssekretariat
-– Gesundheitsamt
-– Interkantonales Labor (extern)
-– Kantonsarzt
-– Sozialamt
-– Kindes- und Erwachsenenschutzbehörde
-2
-
-Kommissionen:
-– Aufsichtsbehörde der Ausgleichskasse
-– Asylkommission
-– Bürgerheimkommission
-– Heimkommission Torfnest
-– Spitalrat
-– Kommission für Gesundheitsförderung
-3
+Grundstückschatzungskommission:
+1.
+für landwirtschaftliche Grundstücke
+2.
+für nichtlandwirtschaftliche Grundstücke
+Informatikstrategiekommission
 
 Weitere Aufgaben:
-– Verbindungsstelle IVSE
-– Koordinationsstelle gemäss AHVG
-4
 
-Administrativ zugeordnet:
-– Spital und Pflegeheim
-5
+a) *
 
-Verbindungsdepartement für
-– Ausgleichskassen
-– Lungenliga Appenzell I.Rh.
-Art. 62
-Justiz-, Polizei- und Militärdepartement
+Geschäftsleitung Versicherungskasse Appenzell Innerrhoden
+
+3
+
+172.111
+Art. 5 *
 1
 
-Amtsstellen:
-– Departementssekretariat
-– Strassenverkehrsamt
-– Kantonspolizei
-– Verwaltungspolizei
-– Amt für Ausländerfragen
-– Kreiskommando
-1 Abgeändert durch StKB vom 3. Mai 2011. Abgeändert (Abs. 1, 3 und 5) durch StKB vom 18. August
-2014. Abgeändert (Abs. 1, Lemma 6) und aufgehoben (Abs. 5, Lemma 2) durch StKB vom
-1. Dezember 2015 (Inkrafttreten: 1. Januar 2016).
-2 Aufgehoben (Abs. 2) durch StKB vom 1. Juli 2003. Abgeändert durch StKB vom 3. Mai 2011. Abgeändert (Abs. 2) und eingefügt (Abs. 4) durch StKB vom 29. Januar 2013 (Inkrafttreten: 25. März
-2013). Abgeändert (Abs. 1, Lemma 9) durch StKB vom 18. August 2014.
+Verbindungsstelle IVSE
+Koordinationsstelle gemäss AHVG
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Administrativ zugeordnet:
+
+a) *
 5
 
-–
-–
-–
-–
-–
-–
+Aufsichtsbehörde der Ausgleichskasse
+Asylkommission
+…
+Heimkommission Torfnest
+Verwaltungsrat des Gesundheitszentrums Appenzell
+Kommission für Gesundheitsförderung
 
+Weitere Aufgaben: *
+
+a)
+b)
+4
+
+Departementssekretariat
+Gesundheitsamt
+Interkantonales Labor (extern)
+Kantonsarzt
+Sozialamt
+Kindes- und Erwachsenenschutzbehörde
+
+Kommissionen:
+
+a)
+b)
+c) *
+d)
+e) *
+f)
+3
+
+Gesundheitszentrum Appenzell
+
+Verbindungsdepartement für: *
+
+a)
+b) *
+
+Ausgleichskassen
+Lungenliga Appenzell I.Rh.
+
+Art. 6 *
+1
+
+Justiz-, Polizei- und Militärdepartement
+
+Amtsstellen:
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+4
+
+Gesundheits- und Sozialdepartement
+
+Amtsstellen: *
+
+a)
+b)
+c)
+d)
+e)
+f) *
+2
+
+Kanton Appenzell Innerrhoden
+
+Departementssekretariat
+Strassenverkehrsamt
+Kantonspolizei
+Verwaltungspolizei
+Amt für Ausländerfragen
+Kreiskommando
 Zivilstandsamt
 Amt für Zivilschutz
+
+Kanton Appenzell Innerrhoden
+i) *
+j)
+k)
+l)
+2
+
+Signalisationskommission
+Kantonale Schiesskommission
+Verkehrserziehungskommission
+Beratungskommission Strafanzeigen
+Kantonaler Führungsstab
+Feuerwehrkommission
+
+Verbindungsdepartement für:
+
+a)
+b)
+4
+
 Eichamt
 Gerichtskanzlei
 Jugendanwaltschaft
 Staatsanwaltschaft
 
-2
+Kommissionen: *
 
-Kommissionen:
-– Signalisationskommission
-– Kantonale Schiesskommission
-– Verkehrserziehungskommission
-– Beratungskommission Strafanzeigen
-– Kantonaler Führungsstab
-– Feuerwehrkommission
+a)
+b)
+c)
+d)
+e)
+f)
 3
 
-Verbindungsdepartement für
-– Datenschutzbeauftragten
-– Gerichte
-4
+Datenschutzbeauftragten
+Gerichte
 
-Weitere Aufgaben:
-– Feuerschutzwesen
-Art. 71
-Land- und Forstwirtschaftsdepartement
+Weitere Aufgaben: *
+
+a)
+b) *
+
+Feuerschutzwesen
+Anlauf- und Abklärungsstelle für Einbürgerungen
+
+Art. 7 *
 1
 
+Land- und Forstwirtschaftsdepartement
+
 Amtsstellen:
-– Departementssekretariat
-– Landeshauptmannamt
-– Landwirtschaftsamt
-– Vermessungsamt
-– Oberforstamt
-– Meliorationsamt
-– Veterinäramt (extern)
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
 2
 
+172.111
+
+Departementssekretariat
+Landeshauptmannamt
+Landwirtschaftsamt
+Vermessungsamt
+Oberforstamt
+Meliorationsamt
+Veterinäramt (extern)
+
 Kommissionen:
-– Aufsichtskommission für die landwirtschaftliche Berufsbildung
-– Bodenrechtskommission
-– Landwirtschaftskommission
-– Kommission für Hilfen und Beiträge
-– Fondskommission für die Unterstützung der Wasserversorgungen
+
+a)
+b)
+c)
+d)
+e)
+
+Aufsichtskommission für die landwirtschaftliche Berufsbildung
+Bodenrechtskommission
+Landwirtschaftskommission
+Kommission für Hilfen und Beiträge
+Fondskommission für die Unterstützung der Wasserversorgungen
+
+5
+
+172.111
 3
 
 Weitere Aufgaben:
-– Landwasserversorgung
-– Wildkirchli-Stiftung
-– Naturschutz
-1 Abgeändert (Abs. 1) durch StKB vom 3. Mai 2011.
 
-172.111
+a)
+b)
+c)
+d)
+e)
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Landwasserversorgung
+Wildkirchli-Stiftung
+Naturschutz
+Bieneninspektorat
+Sanierung der Wohnverhältnisse im Berggebiet
 
-172.111
+Art. 8 *
+1
 
-–
-–
+Departementssekretariat
+Amt für Wirtschaft
+Handelsregisteramt
+Stiftungsaufsicht
+Amt für öffentlichen Verkehr
+Arbeitsamt
+Betreibungs- und Konkursamt
+Erbschaftsamt
+Grundbuchamt
+
+Kommissionen:
+
+a)
+b)
+c)
+d)
+e)
+f)
+
+Wirtschaftsförderungskommission
+Einigungsstelle
+Grenzkommission
+Schlichtungsstelle Gleichstellung von Frau und Mann
+Tripartite Kommission
+Erbschaftsbehörden
+
+Art. 9 *
+1
+
+Ratskanzlei
+
+Amtsstellen: *
+
+a)
+b)
+c)
+d)
+e)
+f)
 
 6
 
-Bieneninspektorat
-Sanierung der Wohnverhältnisse im Berggebiet
-Art. 81
 Volkswirtschaftsdepartement
 
-1
-
 Das Volkswirtschaftsdepartement wird in folgende Amtsstellen gegliedert:
-– Departementssekretariat
-– Amt für Wirtschaft
-– Handelsregisteramt
-– Stiftungsaufsicht
-– Amt für öffentlichen Verkehr
-– Arbeitsamt
-– Betreibungs- und Konkursamt
-– Erbschaftsamt
-– Grundbuchamt
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
 2
 
+Kanton Appenzell Innerrhoden
+
+Sekretariat
+Rechtsdienst
+Weibeldienst und Materialzentrale
+Kommunikationsstelle
+Landesarchiv
+Kantonsbibliothek
+
+Kanton Appenzell Innerrhoden
+2
+
+172.111
+
 Kommissionen:
-– Wirtschaftsförderungskommission
-– Einigungsstelle
-– Grenzkommission
-– Schlichtungsstelle Gleichstellung von Frau und Mann
-– Tripartite Kommission
-– Erbschaftsbehörden
-Art. 92
-Ratskanzlei
+
+a)
+b)
+c) *
+
+Schlichtungsstelle für Mietverhältnisse
+Stiftungsrat "Landammann Dr. Albert Broger"
+Stiftungsrat "Pro Innerrhoden"
+
+Art. 10 *
+Dieser Beschluss tritt nach Annahme durch die Standeskommission in
+Kraft.
 1
 
-Amtsstellen:
-– Sekretariat
-– Rechtsdienst
-– Weibeldienst und Materialzentrale
-– Kommunikationsstelle
-– Landesarchiv
-– Kantonsbibliothek
-2
-
-Kommissionen:
-– Schlichtungsstelle für Mietverhältnisse
-– Stiftungsrat "Landammann Dr. Albert Broger"
-
-1 Abgeändert (Abs. 1) durch StKB vom 3. Mai 2011.
-2 Abgeändert (Abs. 1) durch StKB vom 3. Mai 2011. Abgeändert (Abs. 1) durch StKB vom 18. August
-2014.
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 7
 
 172.111
 
-Art. 101
-Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
+Kanton Appenzell Innerrhoden
 
-1 Abgeändert durch StKB vom 1. Juli 2003.
+Änderungstabelle – Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+03.04.2001
+
+03.04.2001
+
+Erlass
+
+Erstfassung
+
+-
+
+09.10.2001
+
+09.10.2001
+
+Art. 3
+
+geändert
+
+-
+
+24.06.2003
+
+24.06.2003
+
+Art. 2 Abs. 1
+
+geändert
+
+-
+
+01.07.2003
+
+01.07.2003
+
+Erlasstitel
+
+geändert
+
+-
+
+01.07.2003
+
+01.07.2003
+
+Ingress
+
+geändert
+
+-
+
+01.07.2003
+
+01.07.2003
+
+Art. 6
+
+geändert
+
+-
+
+01.07.2003
+
+01.07.2003
+
+Art. 10
+
+geändert
+
+-
+
+13.08.2007
+
+13.08.2007
+
+Art. 3
+
+geändert
+
+-
+
+03.05.2011
+
+03.05.2011
+
+Art. 2 Abs. 1
+
+geändert
+
+-
+
+03.05.2011
+
+03.05.2011
+
+Art. 2 Abs. 2
+
+geändert
+
+-
+
+03.05.2011
+
+03.05.2011
+
+Art. 3
+
+geändert
+
+-
+
+03.05.2011
+
+03.05.2011
+
+Art. 4
+
+geändert
+
+-
+
+03.05.2011
+
+03.05.2011
+
+Art. 5
+
+geändert
+
+-
+
+03.05.2011
+
+03.05.2011
+
+Art. 6
+
+geändert
+
+-
+
+03.05.2011
+
+03.05.2011
+
+Art. 7
+
+geändert
+
+-
+
+03.05.2011
+
+03.05.2011
+
+Art. 8
+
+geändert
+
+-
+
+03.05.2011
+
+03.05.2011
+
+Art. 9
+
+geändert
+
+-
+
+15.05.2012
+
+01.06.2012
+
+Art. 1 Abs. 5
+
+eingefügt
+
+-
+
+29.01.2013
+
+25.03.2013
+
+Art. 2 Abs. 2
+
+geändert
+
+-
+
+29.01.2013
+
+25.03.2013
+
+Art. 6 Abs. 2
+
+geändert
+
+-
+
+29.01.2013
+
+25.03.2013
+
+Art. 6 Abs. 4
+
+eingefügt
+
+-
+
+18.08.2014
+
+18.08.2014
+
+Ingress
+
+geändert
+
+-
+
+18.08.2014
+
+18.08.2014
+
+Art. 3 Abs. 1
+
+geändert
+
+-
+
+18.08.2014
+
+18.08.2014
+
+Art. 4 Abs. 3, a)
+
+geändert
+
+-
+
+18.08.2014
+
+18.08.2014
+
+Art. 5 Abs. 1
+
+geändert
+
+-
+
+18.08.2014
+
+18.08.2014
+
+Art. 5 Abs. 3
+
+geändert
+
+-
+
+18.08.2014
+
+18.08.2014
+
+Art. 5 Abs. 5
+
+geändert
+
+-
+
+18.08.2014
+
+18.08.2014
+
+Art. 6 Abs. 1, i)
+
+geändert
+
+-
+
+18.08.2014
+
+18.08.2014
+
+Art. 9 Abs. 1
+
+geändert
+
+-
+
+01.12.2015
+
+01.01.2016
+
+Art. 5 Abs. 1, f)
+
+geändert
+
+-
+
+01.12.2015
+
+01.01.2016
+
+Art. 5 Abs. 5, b)
+
+geändert
+
+-
+
+8
+
+172.111
+
+Kanton Appenzell Innerrhoden
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+20.12.2016
+
+01.01.2017
+
+Art. 1a
+
+eingefügt
+
+-
+
+20.12.2016
+
+01.01.2017
+
+Art. 2 Abs. 1, f)
+
+geändert
+
+-
+
+05.12.2017
+
+01.01.2018
+
+Art. 1a
+
+aufgehoben
+
+-
+
+05.12.2017
+
+01.01.2018
+
+Art. 2 Abs. 3, b)
+
+eingefügt
+
+-
+
+05.12.2017
+
+01.01.2018
+
+Art. 3 Abs. 2
+
+geändert
+
+-
+
+05.12.2017
+
+01.01.2018
+
+Art. 6 Abs. 4, b)
+
+eingefügt
+
+-
+
+05.12.2017
+
+01.01.2018
+
+Art. 9 Abs. 2, c)
+
+eingefügt
+
+-
+
+05.12.2017
+
+01.01.2018
+
+Art. 5 Abs. 2, c)
+
+aufgehoben
+
+--
+
+05.12.2017
+
+01.01.2018
+
+Art. 5 Abs. 2, e)
+
+geändert
+
+--
+
+05.12.2017
+
+01.01.2018
+
+Art. 5 Abs. 4, a)
+
+geändert
+
+--
+
+9
+
+172.111
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Erlass
+
+03.04.2001
+
+03.04.2001
+
+Erstfassung
+
+-
+
+Erlasstitel
+
+01.07.2003
+
+01.07.2003
+
+geändert
+
+-
+
+Ingress
+
+01.07.2003
+
+01.07.2003
+
+geändert
+
+-
+
+Ingress
+
+18.08.2014
+
+18.08.2014
+
+geändert
+
+-
+
+Art. 1 Abs. 5
+
+15.05.2012
+
+01.06.2012
+
+eingefügt
+
+-
+
+Art. 1a
+
+20.12.2016
+
+01.01.2017
+
+eingefügt
+
+-
+
+Art. 1a
+
+05.12.2017
+
+01.01.2018
+
+aufgehoben
+
+-
+
+Art. 2 Abs. 1
+
+24.06.2003
+
+24.06.2003
+
+geändert
+
+-
+
+Art. 2 Abs. 1
+
+03.05.2011
+
+03.05.2011
+
+geändert
+
+-
+
+Art. 2 Abs. 1, f)
+
+20.12.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 2 Abs. 2
+
+03.05.2011
+
+03.05.2011
+
+geändert
+
+-
+
+Art. 2 Abs. 2
+
+29.01.2013
+
+25.03.2013
+
+geändert
+
+-
+
+Art. 2 Abs. 3, b)
+
+05.12.2017
+
+01.01.2018
+
+eingefügt
+
+-
+
+Art. 3
+
+09.10.2001
+
+09.10.2001
+
+geändert
+
+-
+
+Art. 3
+
+13.08.2007
+
+13.08.2007
+
+geändert
+
+-
+
+Art. 3
+
+03.05.2011
+
+03.05.2011
+
+geändert
+
+-
+
+Art. 3 Abs. 1
+
+18.08.2014
+
+18.08.2014
+
+geändert
+
+-
+
+Art. 3 Abs. 2
+
+05.12.2017
+
+01.01.2018
+
+geändert
+
+-
+
+Art. 4
+
+03.05.2011
+
+03.05.2011
+
+geändert
+
+-
+
+Art. 4 Abs. 3, a)
+
+18.08.2014
+
+18.08.2014
+
+geändert
+
+-
+
+Art. 5
+
+03.05.2011
+
+03.05.2011
+
+geändert
+
+-
+
+Art. 5 Abs. 1
+
+18.08.2014
+
+18.08.2014
+
+geändert
+
+-
+
+Art. 5 Abs. 1, f)
+
+01.12.2015
+
+01.01.2016
+
+geändert
+
+-
+
+Art. 5 Abs. 2, c)
+
+05.12.2017
+
+01.01.2018
+
+aufgehoben
+
+--
+
+Art. 5 Abs. 2, e)
+
+05.12.2017
+
+01.01.2018
+
+geändert
+
+--
+
+Art. 5 Abs. 3
+
+18.08.2014
+
+18.08.2014
+
+geändert
+
+-
+
+Art. 5 Abs. 4, a)
+
+05.12.2017
+
+01.01.2018
+
+geändert
+
+--
+
+Art. 5 Abs. 5
+
+18.08.2014
+
+18.08.2014
+
+geändert
+
+-
+
+Art. 5 Abs. 5, b)
+
+01.12.2015
+
+01.01.2016
+
+geändert
+
+-
+
+Art. 6
+
+01.07.2003
+
+01.07.2003
+
+geändert
+
+-
+
+Art. 6
+
+03.05.2011
+
+03.05.2011
+
+geändert
+
+-
+
+10
+
+172.111
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Art. 6 Abs. 1, i)
+
+18.08.2014
+
+18.08.2014
+
+geändert
+
+-
+
+Art. 6 Abs. 2
+
+29.01.2013
+
+25.03.2013
+
+geändert
+
+-
+
+Art. 6 Abs. 4
+
+29.01.2013
+
+25.03.2013
+
+eingefügt
+
+-
+
+Art. 6 Abs. 4, b)
+
+05.12.2017
+
+01.01.2018
+
+eingefügt
+
+-
+
+Art. 7
+
+03.05.2011
+
+03.05.2011
+
+geändert
+
+-
+
+Art. 8
+
+03.05.2011
+
+03.05.2011
+
+geändert
+
+-
+
+Art. 9
+
+03.05.2011
+
+03.05.2011
+
+geändert
+
+-
+
+Art. 9 Abs. 1
+
+18.08.2014
+
+18.08.2014
+
+geändert
+
+-
+
+Art. 9 Abs. 2, c)
+
+05.12.2017
+
+01.01.2018
+
+eingefügt
+
+-
+
+Art. 10
+
+01.07.2003
+
+01.07.2003
+
+geändert
+
+-
+
+11
