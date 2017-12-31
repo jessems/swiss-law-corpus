@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/653"
 title: "Bundesgesetz vom 26. September 2014 über Schweizer Personen und Institutionen im Ausland (Auslandschweizergesetz, ASG)"
 short: "ASG"
 lang: "de"
-version: "2015-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/653/20151101/de/xml/fedlex-data-admin-ch-eli-cc-2015-653-20151101-de-xml-1.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/653/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2015-653-20180101-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz<br>über Schweizer Personen und Institutionen<br>im Ausland
 
 (Auslandschweizergesetz, ASG)
 
-vom 26. September 2014 (Stand am 1. November 2015)
+vom 26. September 2014 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 40, 54 Absatz 1 und 69 Absatz 2 der <br>Bundesverfassung (BV)[^1],<br>nach Einsicht in den Bericht der Staatspolitischen Kommission des Ständerates<br>vom 27. Januar 2014[^2],<br>und in die Stellungnahme des Bundesrates vom 7. März 2014[^3],
+gestützt auf die Artikel 40, 54 Absatz 1 und 69 Absatz 2 der <br>Bundesverfassung (BV)[^1], <br>nach Einsicht in den Bericht der Staatspolitischen Kommission des Ständerates<br>vom 27. Januar 2014[^2], <br>und in die Stellungnahme des Bundesrates vom 7. März 2014[^3],
 
 beschliesst:
 
@@ -53,7 +53,7 @@ Mit diesem Gesetz will der Bund:
 In diesem Gesetz bedeuten:
 
 - a. *Auslandschweizerinnen und Auslandschweizer:* Schweizerinnen und Schweizer, die in der Schweiz keinen Wohnsitz haben und im Auslandschweizerregister eingetragen sind;
-- b. *Auslandschweizerregister:* das Informationssystem «Vernetzte Verwaltung der Auslandschweizerinnen und -schweizer (VERA)» des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) sowie die Papierakten;
+- b. *Auslandschweizerregister:* das Informationssystem «Vernetzte Verwaltung der Auslandschweizerinnen und -schweizer (E-VERA[^4])» des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) sowie die Papierakten;
 - c. *Empfangsstaat:* ausländischer Staat, in dem eine Vertretung etabliert oder anerkannt ist oder sich die betreffende Person aufhält;
 - d. *Vertretung:* eine diplomatische Mission, ein konsularischer Posten oder jede andere Vertretung der Schweiz im Ausland, die konsularische Aufgaben wahrnehmen kann.
 
@@ -169,7 +169,7 @@ Als vom Stimmrecht ausgeschlossene Entmündigte im Sinne von Artikel 136 Absatz 
 
 <sup>3</sup> Die Stimmabgabe kann persönlich oder brieflich oder, sofern die Voraussetzungen erfüllt sind, elektronisch erfolgen.
 
-<sup>4</sup> Der Bundesrat fördert im Einvernehmen mit interessierten Kantonen und Gemeinden die Durchführung von Versuchen zur elektronischen Stimmabgabe für Auslandschweizerinnen und -schweizer nach Artikel 8*a* des Bundesgesetzes vom 17. Dezember 1976[^4] über die politischen Rechte.
+<sup>4</sup> Der Bundesrat fördert im Einvernehmen mit interessierten Kantonen und Gemeinden die Durchführung von Versuchen zur elektronischen Stimmabgabe für Auslandschweizerinnen und -schweizer nach Artikel 8*a* des Bundesgesetzes vom 17. Dezember 1976[^5] über die politischen Rechte.
 
 ###### Art. 19 Eintrag und Streichung im Stimmregister
 
@@ -382,7 +382,7 @@ Der Bund kann eine Hilfeleistung namentlich dann verweigern oder begrenzen, wenn
 
 ###### Art. 44 Verantwortlichkeit des Bundes
 
-<sup>1</sup> Die Verantwortlichkeit des Bundes richtet sich unter Vorbehalt von Absatz 2 nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^5].
+<sup>1</sup> Die Verantwortlichkeit des Bundes richtet sich unter Vorbehalt von Absatz 2 nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^6].
 
 <sup>2</sup>
 
@@ -456,13 +456,13 @@ Der Bund kann in Not geratenen natürlichen Personen, die sich vorübergehend im
 
 ###### Art. 51 Aus- und Rückwanderungsberatung
 
-<sup>1</sup> Das EDA unterhält einen Aus- und Rückwanderungs-Beratungsdienst insbesondere nach Artikel 25 Absatz 1 des Arbeitsvermittlungsgesetzes vom 6. Oktober 1989[^6].
+<sup>1</sup> Das EDA unterhält einen Aus- und Rückwanderungs-Beratungsdienst insbesondere nach Artikel 25 Absatz 1 des Arbeitsvermittlungsgesetzes vom 6. Oktober 1989[^7].
 
 <sup>2</sup> Der Beratungsdienst informiert schweizerische Rückwanderer aus dem Ausland über Einreise und Lebensbedingungen.
 
 ###### Art. 52 Seeschifffahrtsangelegenheiten
 
-Die Vertretungen erbringen konsularische Dienstleistungen in Seeschifffahrtsangelegenheiten nach den Artikeln 43, 56, 57, 59, 65, 82, 119 und 120 des Seeschifffahrtsgesetzes vom 23. September 1953[^7].
+Die Vertretungen erbringen konsularische Dienstleistungen in Seeschifffahrtsangelegenheiten nach den Artikeln 43, 56, 57, 59, 65, 82, 119 und 120 des Seeschifffahrtsgesetzes vom 23. September 1953[^8].
 
 ### 2. Abschnitt: Konsularische Dienstleistungen in der Zuständigkeit<br>anderer Departemente
 
@@ -472,19 +472,19 @@ Die Vertretungen erbringen konsularische Dienstleistungen in Seeschifffahrtsange
 
 <sup>2</sup> Die Vertretungen nehmen Aufgaben, die das Schweizer Zivilstandswesen im Ausland betreffen, wahr. Zu diesem Zwecke arbeiten sie mit dem BJ zusammen und nehmen die Änderungen im Auslandschweizerregister vor.
 
-###### Art. 54[^8] Bürgerrecht
+###### Art. 54 Bürgerrecht
 
-<sup>1</sup> Das EDA unterstützt das Bundesamt für Migration (BFM) in Bürgerrechtsfragen.
+<sup>1</sup> Das EDA unterstützt das Staatssekretariat für Migration[^9] in Bürgerrechtsfragen.
 
-<sup>2</sup> Die Vertretungen wirken insbesondere mit bei Abklärungen im Ausland von Sachverhalten nach den Artikeln 10, 21, 23 und 28 des Bürgerrechtsgesetzes vom 29. September 1952[^9].
+<sup>2</sup> Die Vertretungen wirken insbesondere mit bei Abklärungen im Ausland von Sachverhalten nach den Artikeln 7, 21 Absätze 2 und 4, 26 und 27 des Bürgerrechtsgesetzes vom 20. Juni 2014[^10].[^11]
 
 ###### Art. 55 Ausweisschriften
 
-Das EDA unterstützt das Bundesamt für Polizei bei der Ausstellung, beim Entzug und beim Verlust von Ausweisen im Ausland nach den Artikeln 4–6, 7 und 8 des Ausweisgesetzes vom 22. Juni 2001[^10].
+Das EDA unterstützt das Bundesamt für Polizei bei der Ausstellung, beim Entzug und beim Verlust von Ausweisen im Ausland nach den Artikeln 4–6, 7 und 8 des Ausweisgesetzes vom 22. Juni 2001[^12].
 
 ###### Art. 56 Militärisches Meldewesen
 
-<sup>1</sup> Der Militärdienst von Auslandschweizerinnen und -schweizern und von Schweizerinnen und Schweizern mit mehrfacher Staatsangehörigkeit richtet sich nach den Artikeln 4, 5 und 27 Absatz 2 des Militärgesetzes vom 3. Februar 1995[^11].
+<sup>1</sup> Der Militärdienst von Auslandschweizerinnen und -schweizern und von Schweizerinnen und Schweizern mit mehrfacher Staatsangehörigkeit richtet sich nach den Artikeln 4, 5 und 27 Absatz 2 des Militärgesetzes vom 3. Februar 1995[^13].
 
 <sup>2</sup>
 
@@ -499,8 +499,8 @@ Die Vertretungen erbringen in militärischen Angelegenheiten namentlich die folg
 
 Das EDA unterstützt die Schweizerische Ausgleichskasse und die IV-Stelle für Versicherte im Ausland bei der Durchführung der freiwilligen Versicherung im Ausland nach:
 
-- a. Artikel 2 (Freiwillige Versicherung) des Bundesgesetzes vom 20. Dezember 1946[^12] über die Alters- und Hinterlassenenversicherung;
-- b. Artikel 1*b*(Die versicherten Personen) des Bundesgesetzes vom 19. Juni 1959[^13] über die Invalidenversicherung.
+- a. Artikel 2 (Freiwillige Versicherung) des Bundesgesetzes vom 20. Dezember 1946[^14] über die Alters- und Hinterlassenenversicherung;
+- b. Artikel 1*b*(Die versicherten Personen) des Bundesgesetzes vom 19. Juni 1959[^15] über die Invalidenversicherung.
 
 # 4. Titel: Finanzierung, Gebühren und Kostenersatz
 
@@ -515,7 +515,7 @@ Die Bundesversammlung bewilligt für eine mehrjährige Beitragsperiode mit einfa
 
 ###### Art. 59 Gebühren
 
-Der Bundesrat erlässt im Sinne von Artikel 46*a* Absätze 2–4 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^14] Bestimmungen über die Erhebung angemessener Gebühren für Verfügungen, Dienstleistungen und andere amtliche Verrichtungen nach diesem Gesetz.
+Der Bundesrat erlässt im Sinne von Artikel 46*a* Absätze 2–4 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^16] Bestimmungen über die Erhebung angemessener Gebühren für Verfügungen, Dienstleistungen und andere amtliche Verrichtungen nach diesem Gesetz.
 
 ###### Art. 60 Kostenersatz
 
@@ -555,7 +555,7 @@ Das Beschwerdeverfahren richtet sich nach den allgemeinen Bestimmungen über die
 
 ###### Art. 65 Statistik
 
-Der Bundesrat kann die für dieses Gesetz notwendigen statistischen Erhebungen anordnen und die Daten vom Bundesamt für Statistik oder vom EDA nach Artikel 4 des Bundesgesetzes vom 24. März 2000[^15] über die Bearbeitung von Personendaten im Eidgenössischen Departement für auswärtige Angelegenheiten, nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^16] und nach Artikel 15 Absatz 1 des Registerharmonisierungsgesetzes vom 23. Juni 2006[^17] auswerten lassen.
+Der Bundesrat kann die für dieses Gesetz notwendigen statistischen Erhebungen anordnen und die Daten vom Bundesamt für Statistik oder vom EDA nach Artikel 4 des Bundesgesetzes vom 24. März 2000[^17] über die Bearbeitung von Personendaten im Eidgenössischen Departement für auswärtige Angelegenheiten, nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^18] und nach Artikel 15 Absatz 1 des Registerharmonisierungsgesetzes vom 23. Juni 2006[^19] auswerten lassen.
 
 ###### Art. 66 Aufhebung und Änderung anderer Erlasse
 
@@ -567,11 +567,9 @@ Nach bisherigem Recht gewährte Leistungen des Bundes werden auch nach Inkrafttr
 
 ###### Art. 68 Koordination mit dem Bürgerrechtsgesetz vom 20. Juni 2014
 
-Unabhängig davon, ob das Bürgerrechtsgesetz vom 20. Juni 2014[^18] oder das vorliegende Gesetz zuerst in Kraft tritt, lautet mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Artikel 54 Absatz 2 des vorliegenden Gesetzes wie folgt:
+Unabhängig davon, ob das Bürgerrechtsgesetz vom 20. Juni 2014[^20] oder das vorliegende Gesetz zuerst in Kraft tritt, lautet mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Artikel 54 Absatz 2 des vorliegenden Gesetzes wie folgt:
 
-Art. 54 Abs. 2
-
-<sup>2</sup> Die Vertretungen wirken insbesondere mit bei Abklärungen im Ausland von Sachverhalten nach den Artikeln 7, 21 Absätze 2 und 4, 26 und 27 des Bürgerrechtsgesetzes vom 20. Juni 2014[^19].
+… <sup>[^21]</sup>
 
 ###### Art. 69 Referendum und Inkrafttreten
 
@@ -579,7 +577,7 @@ Art. 54 Abs. 2
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten: 1. November 2015[^20]
+Inkrafttreten: 1. November 2015[^22]
 
 Anhang
 
@@ -591,43 +589,45 @@ I
 
 Folgende Erlasse werden aufgehoben:
 
-- a. Bundesgesetz vom 19. Dezember 1975[^21] über die politischen Rechte der Auslandschweizer;
-- b. Bundesgesetz vom 21. März 1973[^22] über Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland;
-- c. Bundesbeschluss vom 22. Juni 1962[^23] über die Gewährung einer Ausfallgarantie an die Genossenschaft «Solidaritätsfonds der Auslandschweizer»;
+- a. Bundesgesetz vom 19. Dezember 1975[^23] über die politischen Rechte der Auslandschweizer;
+- b. Bundesgesetz vom 21. März 1973[^24] über Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland;
+- c. Bundesbeschluss vom 22. Juni 1962[^25] über die Gewährung einer Ausfallgarantie an die Genossenschaft «Solidaritätsfonds der Auslandschweizer»;
 
 II
 
-Die Änderung vom 17. Juni 2011[^24] des Bundesgesetzes vom 19. Dezember 1975[^25] über die politischen Rechte der Auslandschweizer (Vereinfachung der Erneuerung der Anmeldung) ist gegenstandslos.
+Die Änderung vom 17. Juni 2011[^26] des Bundesgesetzes vom 19. Dezember 1975[^27] über die politischen Rechte der Auslandschweizer (Vereinfachung der Erneuerung der Anmeldung) ist gegenstandslos.
 
 III
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^26]
+…[^28]
 
 [^1]: SR 101
 [^2]: BBl 2014 1915
 [^3]: BBl 2014 2617
-[^4]: SR 161.1
-[^5]: SR 170.32
-[^6]: SR 823.11
-[^7]: SR 747.30
-[^8]: Siehe auch Art. 68 hiernach.
-[^9]: SR 141.0
-[^10]: SR 143.1
-[^11]: SR 510.10
-[^12]: SR 831.10
-[^13]: SR 831.20
-[^14]: SR 172.010
-[^15]: SR 235.2
-[^16]: SR 431.01
-[^17]: SR 431.02
-[^18]: SR …; BBl 2014 5133
-[^19]: SR …; BBl 2014 5133
-[^20]: BRB vom 7. Okt. 2015
-[^21]: [AS 1976 1805, 1991 2388, 2002 3193, 2007 4637 Ziff. I 2, 2009 5685 Ziff. I 1, 2011 725 Anhang Ziff. 4]
-[^22]: [AS 1973 1976, 2000 1915 Anhang Ziff. 2, 2008 3437 Ziff. II 48, 2009 5685 Ziff. I 2, 2011 725 Anhang Ziff. 34, 2014 3789 Ziff. I 5]
-[^23]: [AS 1962 1185]
-[^24]: BBl 2011 4839
-[^25]: AS 1976 1805
-[^26]: Die Änderungen können unter AS 2015 3857 konsultiert werden.
+[^4]: Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Sept. 2016 angepasst.
+[^5]: SR 161.1
+[^6]: SR 170.32
+[^7]: SR 823.11
+[^8]: SR 747.30
+[^9]: Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Sept. 2016 angepasst.
+[^10]: SR 141.0
+[^11]: Siehe Art. 68 hiernach.
+[^12]: SR 143.1
+[^13]: SR 510.10
+[^14]: SR 831.10
+[^15]: SR 831.20
+[^16]: SR 172.010
+[^17]: SR 235.2
+[^18]: SR 431.01
+[^19]: SR 431.02
+[^20]: SR 141.0. In Kraft seit 1. Jan. 2018.
+[^21]: Text eingefügt hiervor.
+[^22]: BRB vom 7. Okt. 2015
+[^23]: [AS 1976 1805, 1991 2388, 2002 3193, 2007 4637 Ziff. I 2, 2009 5685 Ziff. I 1, 2011 725 Anhang Ziff. 4]
+[^24]: [AS 1973 1976, 2000 1915 Anhang Ziff. 2, 2008 3437 Ziff. II 48, 2009 5685 Ziff. I 2, 2011 725 Anhang Ziff. 34, 2014 3789 Ziff. I 5]
+[^25]: [AS 1962 1185]
+[^26]: BBl 2011 4839
+[^27]: AS 1976 1805
+[^28]: Die Änderungen können unter AS 2015 3857 konsultiert werden.

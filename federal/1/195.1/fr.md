@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/653"
 title: "Loi fédérale du 26 septembre 2014 sur les personnes et les institutions suisses à l'étranger (Loi sur les Suisses de l'étranger, LSEtr)"
 short: "LSEtr"
 lang: "fr"
-version: "2015-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/653/20151101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-653-20151101-fr-xml-2.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/653/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-653-20180101-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Loi fédérale<br>sur les personnes et les institutions suisses à l’étranger
 
 (Loi sur les Suisses de l’étranger, LSEtr)
 
-du 26 septembre 2014 (État le 1<sup>er</sup> novembre 2015)
+du 26 septembre 2014 (État le 1<sup>er</sup> janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 40, 54, al. 1, et 69, al. 2, de la Constitution (Cst)[^1],<br>vu le rapport de la Commission des institutions politiques du Conseil des Etats<br>du 27 janvier 2014[^2],<br>vu l’avis du Conseil fédéral du 7 mars 2014[^3],
+vu les art. 40, 54, al. 1, et 69, al. 2, de la Constitution (Cst)[^1], <br>vu le rapport de la Commission des institutions politiques du Conseil des Etats du 27 janvier 2014[^2], <br>vu l’avis du Conseil fédéral du 7 mars 2014[^3],
 
 arrête:
 
@@ -53,7 +53,7 @@ Par la présente loi, la Confédération entend:
 Au sens de la présente loi, on entend par:
 
 - a. *Suisses de l’étranger:* les ressortissants suisses qui n’ont pas de domicile en Suisse et sont inscrits au registre des Suisses de l’étranger;
-- b. *registre des Suisses de l’étranger:* le système d’information «Administration en réseau des Suisses de l’étranger (VERA)» du Département fédéral des affaires étrangères (DFAE) et les documents papier;
+- b. *registre des Suisses de l’étranger:* le système d’information «Administration en réseau des Suisses de l’étranger (E-VERA[^4])» du Département fédéral des affaires étrangères (DFAE) et les documents papier;
 - c. *Etat de résidence:* tout Etat étranger où une représentation est établie ou reconnue, ou dans lequel la personne concernée séjourne;
 - d. *représentation:* les missions diplomatiques, les postes consulaires, ainsi que les autres représentations de la Suisse à l’étranger qui peuvent assumer des tâches consulaires.
 
@@ -165,11 +165,11 @@ Les interdits exclus du droit de vote au sens de l’art. 136, al. 1, Cst. sont 
 
 <sup>1</sup> Les Suisses de l’étranger exercent leur droit de vote dans leur dernière commune de domicile.
 
-<sup>2</sup> Les Suisses de l’étranger qui n’ont pas de commune de domicile exercent leur droit de vote dans leur commune d’origine.[^4] S’ils ont plusieurs communes d’origine, ils l’exercent dans la commune d’origine qu’ils ont choisie au moment de l’annonce visée à l’art. 12.
+<sup>2</sup> Les Suisses de l’étranger qui n’ont pas de commune de domicile exercent leur droit de vote dans leur commune d’origine.[^5] S’ils ont plusieurs communes d’origine, ils l’exercent dans la commune d’origine qu’ils ont choisie au moment de l’annonce visée à l’art. 12.
 
 <sup>3</sup> Les Suisses de l’étranger exercent leurs droits politiques en personne, par correspondance, ou encore par voie électronique, pour autant que les conditions nécessaires soient remplies.
 
-<sup>4</sup> Le Conseil fédéral favorise, en accord avec les cantons et les communes intéressés, la mise en pratique de l’expérimentation du vote électronique pour les Suisses de l’étranger, conformément à l’art. 8*a* de la loi fédérale du 17 décembre 1976 sur les droits politiques[^5].
+<sup>4</sup> Le Conseil fédéral favorise, en accord avec les cantons et les communes intéressés, la mise en pratique de l’expérimentation du vote électronique pour les Suisses de l’étranger, conformément à l’art. 8*a* de la loi fédérale du 17 décembre 1976 sur les droits politiques[^6].
 
 ###### Art. 19 Inscription au registre des électeurs et radiation
 
@@ -382,7 +382,7 @@ La Confédération peut refuser ou limiter une prestation d’aide notamment dan
 
 ###### Art. 44 Responsabilité de la Confédération
 
-<sup>1</sup> La responsabilité de la Confédération est réglée par la loi du 14 mars 1958 sur la responsabilité[^6], sous réserve de l’al. 2.
+<sup>1</sup> La responsabilité de la Confédération est réglée par la loi du 14 mars 1958 sur la responsabilité[^7], sous réserve de l’al. 2.
 
 <sup>2</sup>
 
@@ -456,13 +456,13 @@ La Confédération peut accorder des prêts sans intérêts, moyennant engagemen
 
 ###### Art. 51 Conseils en matière d’émigration et d’immigration
 
-<sup>1</sup> Le DFAE assure un service d’information et de conseil en particulier au sens de l’art. 25, al. 1, de la loi fédérale du 6 octobre 1989 sur le service de l’emploi et la location de services[^7].
+<sup>1</sup> Le DFAE assure un service d’information et de conseil en particulier au sens de l’art. 25, al. 1, de la loi fédérale du 6 octobre 1989 sur le service de l’emploi et la location de services[^8].
 
 <sup>2</sup> Le service d’information et de conseil renseigne les émigrés suisses rentrant au pays sur les prescriptions d’entrée et les conditions d’existence.
 
 ###### Art. 52 Navigation maritime
 
-Les représentations fournissent des prestations consulaires ayant trait à la navigation maritime, conformément aux art. 43, 56, 57, 59, 65, 82, 119 et 120 de la loi fédérale du 23 septembre 1953 sur la navigation maritime sous pavillon suisse[^8].
+Les représentations fournissent des prestations consulaires ayant trait à la navigation maritime, conformément aux art. 43, 56, 57, 59, 65, 82, 119 et 120 de la loi fédérale du 23 septembre 1953 sur la navigation maritime sous pavillon suisse[^9].
 
 ### Section 2 Prestations consulaires relevant de la compétence d’autres départements
 
@@ -474,17 +474,17 @@ Les représentations fournissent des prestations consulaires ayant trait à la n
 
 ###### Art. 54 Nationalité
 
-<sup>1</sup> Le DFAE soutient l’Office fédéral des migrations (ODM) pour les questions de nationalité.
+<sup>1</sup> Le DFAE soutient le Secrétariat d’Etat aux migrations[^10] pour les questions de nationalité.
 
-<sup>2</sup> Les représentations apportent en particulier leur concours aux investigations qui doivent être menées à l’étranger au titre des art. 10, 21, 23 et 28 de la loi du 29 septembre 1952 sur la nationalité[^9].
+<sup>2</sup> Les représentations apportent en particulier leur concours aux investigations qui doivent être menées à l’étranger au titre des art. 7, 21, al. 2 et 4, 26 et 27 de la loi du 20 juin 2014 sur la nationalité suisse[^11].[^12]
 
 ###### Art. 55 Documents d’identité
 
-Le DFAE soutient l’Office fédéral de la police pour l’établissement, le retrait et la perte de documents d’identité à l’étranger selon les art. 4 à 6, 7 et 8 de la loi du 22 juin 2001 sur les documents d’identité[^10].
+Le DFAE soutient l’Office fédéral de la police pour l’établissement, le retrait et la perte de documents d’identité à l’étranger selon les art. 4 à 6, 7 et 8 de la loi du 22 juin 2001 sur les documents d’identité[^13].
 
 ###### Art. 56 Communications en matière militaire
 
-<sup>1</sup> Le service militaire pour les Suisses de l’étranger et les Suisses possédant plusieurs nationalités est régi par les art. 4, 5 et 27, al. 2, de la loi du 3 février 1995 sur l’armée[^11].
+<sup>1</sup> Le service militaire pour les Suisses de l’étranger et les Suisses possédant plusieurs nationalités est régi par les art. 4, 5 et 27, al. 2, de la loi du 3 février 1995 sur l’armée[^14].
 
 <sup>2</sup>
 
@@ -499,8 +499,8 @@ Les représentations en matière militaire fournissent notamment les prestations
 
 Le DFAE soutient la Caisse suisse de compensation et l’office AI pour les assurés à l’étranger dans la mise en œuvre de l’assurance facultative à l’étranger selon:
 
-- a. l’art. 2 (Assurance facultative) de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^12];
-- b. l’art. 1*b* (Les personnes assurées) de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité[^13].
+- a. l’art. 2 (Assurance facultative) de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^15];
+- b. l’art. 1*b* (Les personnes assurées) de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité[^16].
 
 # Titre 4 Financement, émoluments et remboursement des frais occasionnés
 
@@ -515,7 +515,7 @@ L’Assemblée fédérale approuve par voie d’arrêté simple un plafond de d�
 
 ###### Art. 59 Emoluments
 
-Le Conseil fédéral édicte, conformément à l’art. 46*a*, al. 2 à 4, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^14], des dispositions prévoyant la perception d’émoluments appropriés pour les décisions, les prestations et autres actes officiels au sens de la présente loi.
+Le Conseil fédéral édicte, conformément à l’art. 46*a*, al. 2 à 4, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^17], des dispositions prévoyant la perception d’émoluments appropriés pour les décisions, les prestations et autres actes officiels au sens de la présente loi.
 
 ###### Art. 60 Remboursement des frais occasionnés
 
@@ -555,7 +555,7 @@ Les voies de droit sont régies par les dispositions générales de la procédur
 
 ###### Art. 65 Statistique
 
-Le Conseil fédéral peut ordonner les relevés statistiques que requiert la présente loi et confier l’exploitation des données recueillies à l’Office fédéral de la statistique ou au DFAE conformément à l’art. 4 de la loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères[^15], à la loi du 9 octobre 1992 sur la statistique fédérale[^16] et à l’art. 15, al. 1, de la loi du 23 juin 2006 sur l’harmonisation de registres[^17].
+Le Conseil fédéral peut ordonner les relevés statistiques que requiert la présente loi et confier l’exploitation des données recueillies à l’Office fédéral de la statistique ou au DFAE conformément à l’art. 4 de la loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères[^18], à la loi du 9 octobre 1992 sur la statistique fédérale[^19] et à l’art. 15, al. 1, de la loi du 23 juin 2006 sur l’harmonisation de registres[^20].
 
 ###### Art. 66 Abrogation et modification d’autres actes
 
@@ -565,13 +565,11 @@ L’abrogation et la modification d’autres actes sont réglées en annexe.
 
 Les prestations allouées par la Confédération en vertu de l’ancien droit seront encore versées après l’entrée en vigueur de la présente loi.
 
-###### Art. 68 Coordination avec la loi du 20 juin 2014 sur la nationalité
+###### Art. 68 Coordination avec la loi du 20 juin 2014 sur la nationalité suisse
 
-Quel que soit l’ordre dans lequel la loi du 20 juin 2014 sur la nationalité[^18] et la présente loi entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois ou à leur entrée en vigueur simultanée, l’art. 54, al. 2, de la présente loi a la teneur suivante:
+Quel que soit l’ordre dans lequel la loi du 20 juin 2014 sur la nationalité suisse[^21] et la présente loi entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois ou à leur entrée en vigueur simultanée, l’art. 54, al. 2, de la présente loi a la teneur suivante:
 
-Art. 54, al. 2
-
-<sup>2</sup> Les représentations apportent en particulier leur concours aux investigations qui doivent être menées à l’étranger au titre des art. 7, 21, al. 2 et 4, 26 et 27 de la loi du 20 juin 2014 sur la nationalité[^19].
+…[^22]
 
 ###### Art. 69 Référendum et entrée en vigueur
 
@@ -579,7 +577,7 @@ Art. 54, al. 2
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> novembre 2015[^20]
+Date de l’entrée en vigueur: 1<sup>er</sup> novembre 2015[^23]
 
 Annexe
 
@@ -591,43 +589,46 @@ I
 
 Sont abrogés:
 
-- a. la loi fédérale du 19 décembre 1975 sur les droits politiques des Suisses de l’étranger[^21];
-- b. la loi fédérale du 21 mars 1973 sur l’aide sociale et les prêts alloués aux ressortissants suisses à l’étranger[^22];
-- c. l’arrêté fédéral du 22 juin 1962 concernant l’octroi d’une garantie à la société coopérative «Fonds de solidarité des Suisses de l’étranger»[^23].
+- a. la loi fédérale du 19 décembre 1975 sur les droits politiques des Suisses de l’étranger[^24];
+- b. la loi fédérale du 21 mars 1973 sur l’aide sociale et les prêts alloués aux ressortissants suisses à l’étranger[^25];
+- c. l’arrêté fédéral du 22 juin 1962 concernant l’octroi d’une garantie à la société coopérative «Fonds de solidarité des Suisses de l’étranger»[^26].
 
 II
 
-La modification du 17 juin 2011[^24] de la loi fédérale du 19 décembre 1975 sur les droits politiques des Suisses de l’étranger[^25] (Simplification du renouvellement de l’inscription au registre des électeurs) est devenue sans objet.
+La modification du 17 juin 2011[^27] de la loi fédérale du 19 décembre 1975 sur les droits politiques des Suisses de l’étranger[^28] (Simplification du renouvellement de l’inscription au registre des électeurs) est devenue sans objet.
 
 III
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^26]
+…[^29]
 
 [^1]: RS 101
 [^2]: FF 2014 1851
 [^3]: FF 2014 2541
-[^4]: Rectifiée par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^5]: RS 161.1
-[^6]: RS 170.32
-[^7]: RS 823.11
-[^8]: RS 747.30
-[^9]: RS 141.0
-[^10]: RS 143.1
-[^11]: RS 510.10
-[^12]: RS 831.10
-[^13]: RS 831.20
-[^14]: RS 172.010
-[^15]: RS 235.2
-[^16]: RS 431.01
-[^17]: RS 431.02
-[^18]: RS 141.0; FF 2014 5001
-[^19]: RS 141.0; FF 2014 5001
-[^20]: ACF du 7 oct. 2015.
-[^21]: [RO 1976 1805, 1991 2388, 2002 3193, 2007 4637 ch. I 2, 2009 5685 ch. I 1, 2011 725 annexe ch. 4]
-[^22]: [RO 1973 1976, 1995 1126 ch. II 7, 2000 1915 annexe ch. 2, 2008 3437 ch. II 48, 2009 5685 ch. I 2, 2014 3789 ch. I 5]
-[^23]: [RO 1962 1227]
-[^24]: FF 2011 4487
-[^25]: RO 1976 1805
-[^26]: Les mod. peuvent être consultées au RO 2015 3857.
+[^4]: La désignation a été adaptée au 1er sept. 2016 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^5]: Rectifiée par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^6]: RS 161.1
+[^7]: RS 170.32
+[^8]: RS 823.11
+[^9]: RS 747.30
+[^10]: La désignation de l’unité administrative a été adaptée avec effet au 1er janv. 2015 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
+[^11]: RS 141.0
+[^12]: Voir art. 68 ci-après.
+[^13]: RS 143.1
+[^14]: RS 510.10
+[^15]: RS 831.10
+[^16]: RS 831.20
+[^17]: RS 172.010
+[^18]: RS 235.2
+[^19]: RS 431.01
+[^20]: RS 431.02
+[^21]: RS 141.0. En vigueur depuis le 1er janv. 2018
+[^22]: Texte inséré ci-devant
+[^23]: ACF du 7 oct. 2015.
+[^24]: [RO 1976 1805, 1991 2388, 2002 3193, 2007 4637 ch. I 2, 2009 5685 ch. I 1, 2011 725 annexe ch. 4]
+[^25]: [RO 1973 1976, 1995 1126 ch. II 7, 2000 1915 annexe ch. 2, 2008 3437 ch. II 48, 2009 5685 ch. I 2, 2014 3789 ch. I 5]
+[^26]: [RO 1962 1227]
+[^27]: FF 2011 4487
+[^28]: RO 1976 1805
+[^29]: Les mod. peuvent être consultées au RO 2015 3857.
