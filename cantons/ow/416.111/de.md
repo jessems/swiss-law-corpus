@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "416.111"
 title: "Ausführungsbestimmungen über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2014-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/416.111/versions/632/show_as_json"
+version: "2018-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/416.111/versions/1238/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12871"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Berufsbildung und die Weiterbildung
 
-vom 27.03.2007 (Stand 01.01.2014)
+vom 27.03.2007 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -404,7 +404,7 @@ beschliesst:
 
 ###### Art. 49 Kostentragung im Qualifikationsverfahren
 
-<sup>1</sup> In der Regel verzichtet der Kanton auf die Weiterverrechnung der Kosten für Prüfungsmaterial und für Prüfungsräume an die Lehrbetriebe. In begründeten Fällen, insbesondere bei hohen Beträgen, kann das Amt für Berufsbildung von diesem Grundsatz abweichen. \*
+<sup>1</sup> Die Kosten für Prüfungsmaterial und für Prüfungsräume werden an die Lehrbetriebe weiterverrechnet. In begründeten Fällen kann das Amt für Berufsbildung von diesem Grundsatz abweichen. \*
 
 <sup>2</sup> Die Entschädigung der Kommission für Qualifikationsverfahren und der Prüfungsexperten beträgt Fr. 40.– pro Stunde. Die Spesenentschädigung richtet sich nach den Bestimmungen für die kantonale Verwaltung. \*
 
@@ -451,7 +451,8 @@ geändert durch
 - Nachtrag vom 17. März 2009, in Kraft seit 1. Januar 2010 (OGS 2009, 16),
 - die Ausführungsbestimmungen über die Kantonsschule (Organisationsstatut) vom 20. Juni 2011, in Kraft seit 1. August 2011 (OGS 2011, 35),
 - die AB zur V betreffend die Einführung des Kindes- und Erwachsenenschutzrechts vom 26. Juni 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 48),
-- Nachtrag vom 26. März 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 22)
+- Nachtrag vom 26. März 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 22),
+- Nachtrag vom 12. September 2017, in Kraft seit 1. Januar 2018 (OGS 2017, 46)
 
 OGS 2007, 15
 
@@ -472,6 +473,7 @@ OGS 2007, 15
 | 26.03.2013 | 01.01.2014 | Art. 9a | eingefügt | OGS 2013, 22 |
 | 26.03.2013 | 01.01.2014 | Art. 46 Abs. 1, f. | geändert | OGS 2013, 22 |
 | 26.03.2013 | 01.01.2014 | Art. 46 Abs. 1, g. | eingefügt | OGS 2013, 22 |
+| 12.09.2017 | 01.01.2018 | Art. 49 Abs. 1 | geändert | OGS 2017, 46 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -489,6 +491,7 @@ OGS 2007, 15
 | Art. 46 Abs. 1, f. | 26.03.2013 | 01.01.2014 | geändert | OGS 2013, 22 |
 | Art. 46 Abs. 1, g. | 26.03.2013 | 01.01.2014 | eingefügt | OGS 2013, 22 |
 | Art. 49 Abs. 1 | 19.08.2008 | 01.08.2008 | geändert | OGS 2008, 64 |
+| Art. 49 Abs. 1 | 12.09.2017 | 01.01.2018 | geändert | OGS 2017, 46 |
 | Art. 49 Abs. 2 | 17.03.2009 | 01.01.2010 | geändert | OGS 2009, 16 |
 
 [^1]: SR 412.10
