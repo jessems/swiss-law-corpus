@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.311"
 title: "Verordnung über die wirkungsorientierte Steuerung von Aufgaben und Finanzen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/6213/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/6216/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1641"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die wirkungsorientierte Steuerung von Aufgaben und
 Finanzen (VAF)
-Vom 5. Dezember 2012 (Stand 1. Januar 2017)
+Vom 5. Dezember 2012 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 36 Abs. 2, 42 Abs. 2, 44 und 45 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 1), die
@@ -178,16 +178,16 @@ Vorgaben für die Führung der Kosten- und Leistungsrechnung inklusive Berechnun
 c)
 Liquiditätsbewirtschaftung und die Vornahme des Zahlungsverkehrs mit den
 Finanzinstituten,
-d)
-Herausgabe von Handbüchern zur Rechnungslegung und zum Rechnungswesen inklusive der Überwachung deren Anwendung,
 
 4
 
 612.311
+d)
 e)
 f)
 g)
 
+Herausgabe von Handbüchern zur Rechnungslegung und zum Rechnungswesen inklusive der Überwachung deren Anwendung,
 Koordination und Unterstützung der zuständigen Instanzen in den Bereichen
 Rechnungslegung und Rechnungswesen,
 Eröffnung von Post- und Bankkonten der Bilanz sowie Verfügung über diese
@@ -239,16 +239,15 @@ Bei der Spezialfinanzierung Strassenrechnung werden Vergaben und Ausgaben
 Die bei Vergaben und Ausgaben abzuschliessenden Verträge werden von den für
 die Vergabe beziehungsweise die Ausgabe zuständigen Stellen unterzeichnet. Die
 Verträge sind von mindestens zwei Personen zu unterschreiben. *
-§ 14
-Anweisungen
-1
-Eine Anweisung stellt den Auftrag für eine Buchung zu Lasten oder zu Gunsten
-eines Kontos der Erfolgsrechnung, der Investitionsrechnung oder der Bilanz dar.
+
 5
 
 612.311
+§ 14
+Anweisungen
+Eine Anweisung stellt den Auftrag für eine Buchung zu Lasten oder zu Gunsten
+eines Kontos der Erfolgsrechnung, der Investitionsrechnung oder der Bilanz dar.
 2
-
 Mit dem Visum für die materielle Prüfung wird die Richtigkeit der Buchung bestätigt bezüglich:
 a)
 Lieferung der Güter und Erbringung der Dienstleistungen,
@@ -273,6 +272,7 @@ Liegen alle drei Visen vor, löst die gemäss § 10 Abs. 1 bezeichnete zentrale 
 die Anweisung aus.
 7
 Die zuständigen Instanzen bestimmen die Anweisungsberechtigten.
+1
 
 3. Steuerung
 § 15
@@ -636,6 +636,7 @@ Anhang 02
 22.06.2016
 02.11.2016
 17.05.2017
+17.01.2018
 
 01.01.2015
 01.01.2015
@@ -650,6 +651,7 @@ Anhang 02
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
 
 Anhang 03
 Anhang 03
@@ -661,6 +663,7 @@ Anhang 03
 Anhang 03
 Anhang 01
 Anhang 02
+Anhang 03
 Anhang 03
 Anhang 03
 Anhang 03
@@ -684,6 +687,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2014/1-2
@@ -701,6 +705,7 @@ AGS 2016/6-4
 AGS 2016/6-4
 AGS 2016/7-39
 AGS 2017/5-31
+AGS 2018/1-11
 
 612.311
 
@@ -742,6 +747,7 @@ Anhang 03
 Anhang 03
 Anhang 03
 Anhang 03
+Anhang 03
 
 22.06.2016
 02.07.2014
@@ -750,6 +756,7 @@ Anhang 03
 22.06.2016
 02.11.2016
 17.05.2017
+17.01.2018
 
 01.01.2017
 01.01.2015
@@ -758,6 +765,7 @@ Anhang 03
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
 
 Änderung
 Titel geändert
@@ -769,6 +777,7 @@ geändert
 Inhalt geändert
 Name und Inhalt
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -793,6 +802,7 @@ AGS 2015/6-11
 AGS 2016/6-4
 AGS 2016/7-39
 AGS 2017/5-31
+AGS 2018/1-11
 
 15
 
@@ -1073,7 +1083,7 @@ Abteilung Wald
 2
 
 612.311
-Anhang 2 1 (Stand 1. Januar 2017)
+Anhang 2 1 (Stand 1. Januar 2018)
 Kontenrahmen für Bilanz, Erfolgs- und Investitionsrechnung
 (§ 2 Abs. 1 VAF)
 
@@ -1176,8 +1186,6 @@ Finanzaufwand
 Reserven
 350 Einlagen in Spezialfinanzierungen im Fremdkapital
 351 Einlagen in Spezialfinanzierungen im Eigenkapital
-352 Einlagen in Rücklagen im Eigenkapital
-353 Einlagen in Reserven im Eigenkapital
 36 Transferaufwand
 360 Ertragsanteile an Dritte
 361 Entschädigungen an Gemeinwesen
@@ -1252,8 +1260,6 @@ Entnahmen aus Spezialfinanzierungen, Rücklagen und
 Reserven
 450 Entnahmen aus Spezialfinanzierungen im Fremdkapital
 451 Entnahmen aus Spezialfinanzierungen im Eigenkapital
-452 Entnahmen aus Rücklagen im Eigenkapital
-453 Entnahmen aus Reserven im Eigenkapital
 
 612.311
 46
@@ -1379,8 +1385,11 @@ Rechnung
 7
 
 612.311
-Anhang 3 1 (Stand 1. Januar 2017)
+Anhang 3 1 (Stand 1. Januar 2018)
 Liste der intern verrechneten Leistungen (§ 3 Abs. 2 VAF)
+
+1
+
 Leistungsbezüger
 
 Leistungserbringer Leistung
@@ -1402,55 +1411,34 @@ Tiefbau
 Benützung Staatswagen
 
 DVI;
-Generalsekretariat
-
-BKS;
-Volksschule
-
-Gemeindebeiträge Massnahmen gegen häusliche Gewalt
+AWA Amtsleitung
 
 DVI;
-Generalsekretariat
-
-DGS;
-Sozialdienst
-
-Gemeindebeiträge Massnahmen gegen häusliche Gewalt
+Verrechnung Dienstleistungen
+AWA Vollzug
+Arbeitslosenversicherungsgesetz
+(AVIG)
 
 DVI;
-Generalsekretariat
-
-DGS;
-Gesundheit
-
-Gemeindebeiträge Massnahmen gegen häusliche Gewalt
+AWA Vollzug
+Arbeitslosenversicherungsgesetz
+(AVIG)
 
 DVI;
 AWA Amtsleitung
 
 DVI;
-Verrechnung Dienstleistungen
-Vollzug Arbeitslosenversicherungsgesetz (AVIG)
-
-DVI;
-DVI;
-AWA Amtsleitung
-Vollzug Arbeitslosenversicherungsgesetz (AVIG)
-
-1
-
-Verrechnung Dienstleistungen
-
-DVI;
-Öffentliche
+AWA Öffentliche
 Arbeitslosenkasse
 
 DVI;
 Verrechnung Dienstleistungen
-Vollzug Arbeitslosenversicherungsgesetz (AVIG)
+AWA Vollzug
+Arbeitslosenversicherungsgesetz
+(AVIG)
 
 DVI;
-Öffentliche
+AWA Öffentliche
 Arbeitslosenkasse
 
 DVI;
@@ -1462,7 +1450,20 @@ Gewerbeaufsicht
 
 DVI;
 Verrechnung Dienstleistungen
-Vollzug Arbeitslosenversicherungsgesetz (AVIG)
+AWA Vollzug
+Arbeitslosenversicherungsgesetz
+(AVIG)
+
+DVI;
+AWA Industrie- und
+Gewerbeaufsicht
+
+DVI;
+AWA Amtsleitung
+
+Verrechnung Dienstleistungen
+
+Verrechnung Dienstleistungen
 
 Verrechnung Dienstleistungen
 
@@ -1477,31 +1478,44 @@ Leistungsbezüger
 Leistungserbringer Leistung
 
 DVI;
-AWA Industrie- und
-Gewerbeaufsicht
-
-DVI;
-AWA Amtsleitung
-
-Verrechnung Dienstleistungen
-
-DVI;
-AWA Industrie- und
-Gewerbeaufsicht
-
-DGS;
-Verbraucherschutz
-
-Verrechnung Lohnleistung
-
-DVI;
 Amt für Migration
 und Integration
 
 DGS;
 Sozialdienst
 
-Case Management Integration
+DVI;
+Amt für Migration
+und Integration
+
+BKS;
+Integrationskurs
+Grundkompetenzen 1
+Berufsbildung und
+Mittelschulen; Kant.
+Schule für
+Berufsbildung (KSB)
+
+DVI;
+AWA Amt für
+Wirtschaft und
+Arbeit
+
+DFR;
+Informatik Aargau
+
+Netzwerk KOMKA, Telefoninfrastruktur, Fernzugriffe
+
+DVI;
+AWA Amt für
+Wirtschaft und
+Arbeit
+
+DFR;
+Immobilien Aargau
+
+Raumaufwand im Bereich der
+Umsetzung des Arbeitslosenversicherungsgesetz
 
 DVI;
 Strassenverkehrsamt
@@ -1544,30 +1558,20 @@ BKS;
 Berufsbildung und
 Mittelschulen
 
-DFR;
-Immobilien Aargau
+DVI;
+Amt für Migration
+und Integration
 
-Verwaltung und Bewirtschaftung Sportanlage Telli
+Arbeitsintegrationsprogramme
 
 BKS;
 Berufsbildung und
 Mittelschulen
 
-BKS;
-Volksschule
+DFR;
+Immobilien Aargau
 
-Kostenanteil Case
-Management Lehrpersonen
-
-BKS;
-Kultur
-
-BVU;
-Landschaft und
-Gewässer
-
-Liegenschaftsunterhalt
-Naturama
+Verwaltung und Bewirtschaftung Sportanlage Telli
 
 BKS;
 Sonderschulung,
@@ -1578,6 +1582,15 @@ Statistik Aargau
 
 Spezialauswertungen sozialmedizinische Institutionen
 (SOMED)
+
+2
+
+Case Management Integration
+
+612.311
+Leistungsbezüger
+
+Leistungserbringer Leistung
 
 DFR;
 Immobilien Aargau
@@ -1590,12 +1603,24 @@ Verrechnung Bewirtschaftung
 Parkanlage Kantonsschule
 Wettingen
 
-2
+DFR;
+Immobilien Aargau
 
-612.311
-Leistungsbezüger
+BVU;
+Tiefbau
 
-Leistungserbringer Leistung
+Verrechnung Dienstleistungen
+Landerwerb
+
+DFR;
+Immobilien Aargau
+
+BVU;
+Tiefbau
+
+Miet- und Pachtzinsertrag
+Liegenschaften
+Kantonsstrassen
 
 DFR;
 Finanzen
@@ -1686,19 +1711,34 @@ Personen
 DGS;
 Sozialdienst
 
+BVU;
+Verkehrsinfrastruktur
+
+Nutzung A-3 Werkhof Frick;
+Mietzins und Nebenkosten
+
+DGS;
+Sozialdienst
+
 DGS;
 Asylwesen
 
 Verrechnung öffentliche Sozialhilfe (OSH) an anerkannte
 Flüchtlinge (Ausweis B)
+3
+
+612.311
+Leistungsbezüger
+
+Leistungserbringer Leistung
 
 DGS;
 Sozialdienst
 
 DVI;
-AWA Amtsleitung
-
-Kostenanteil iiz aargau
+AWA Vollzug
+Arbeitslosenversicherungsgesetz
+(AVIG)
 
 DGS;
 Sozialdienst
@@ -1708,6 +1748,23 @@ Verrechnung Nebenkosten
 Raummiete
 Militär und
 Bevölkerungsschutz
+
+DGS;
+Sozialdienst
+
+DGS;
+Sozialdienst
+
+Durchführungskosten
+Teilpooling Sozialhilfe
+
+DGS;
+Sozialdienst
+
+DGS;
+Sozialdienst
+
+Verrechnung Gemeinkostenaufwand an Swisslos-Fonds
 
 DGS;
 Gesundheit
@@ -1734,12 +1791,6 @@ Generalsekretariat
 
 Verrechnung IT-Kosten
 Clearingstelle
-3
-
-612.311
-Leistungsbezüger
-
-Leistungserbringer Leistung
 
 DGS;
 Gesundheit
@@ -1767,9 +1818,18 @@ Kantonspolizei
 Militär und
 Bevölkerungsschutz
 
+Kostenanteil iiz aargau
+
 Kantonale Notrufzentrale
 (KNZ)
 
+DGS;
+DGS;
+Verwaltungsentschädigung
+Militär und
+Militär und
+Spezialfinanzierung
+Bevölkerungsschutz Bevölkerungsschutz Zivilschutz Schutzraumbauten
 DGS;
 DVI;
 Kantonspolizei
@@ -1787,6 +1847,13 @@ Bevölkerungsschutz
 Verrechnung Zinsertrag
 Ersatzbeiträge ZivilschutzSchutzraumbauten
 
+4
+
+612.311
+Leistungsbezüger
+
+Leistungserbringer Leistung
+
 DGS;
 DVI;
 Kantonspolizei
@@ -1799,6 +1866,26 @@ BVU;
 Landschaft und
 Gewässer
 
+BVU;
+Tiefbau
+
+Verrechnung Dienstleistungen
+Landerwerb
+
+BVU;
+Landschaft und
+Gewässer
+
+BKS;
+Kultur
+
+Liegenschaftsunterhalt
+Naturama
+
+BVU;
+Landschaft und
+Gewässer
+
 DFR;
 Landwirtschaft
 Aargau
@@ -1806,6 +1893,24 @@ Aargau
 Bewirtschaftungsverträge,
 Auszahlung durch
 Landwirtschaft Aargau
+
+BVU;
+Raumentwicklung
+
+BVU;
+Raumentwicklung
+
+Verrechnung Projektstelle
+Mehrwertabgabe
+
+BVU;
+Raumentwicklung
+
+DFR;
+Steueramt
+
+Verrechnung Projektstelle
+Mehrwertabgabe
 
 BVU;
 Tiefbau
@@ -1836,15 +1941,6 @@ BVU;
 Tiefbau
 
 DFR;
-Generalsekretariat
-
-Anteilmässiger Abschreibungsaufwand Projekt
-RESAP
-
-BVU;
-Tiefbau
-
-DFR;
 Finanzen
 
 Verrechnung Dienstleistungen
@@ -1857,13 +1953,6 @@ Finanzen
 
 Verrechnung
 Versicherungsprämien
-
-4
-
-612.311
-Leistungsbezüger
-
-Leistungserbringer Leistung
 
 BVU;
 Tiefbau
@@ -1880,7 +1969,7 @@ Tiefbau
 DFR;
 Immobilien Aargau
 
-Verwaltung und Bewirtschaftung von Strassenliegenschaften
+Verwaltung und Bewirtschaftung von Strassenliegenschaften sowie Bauherrenvertretung
 
 BVU;
 Tiefbau
@@ -1890,6 +1979,13 @@ Immobilien Aargau
 
 Miete Verwaltungsgebäude
 Buchenhof
+
+5
+
+612.311
+Leistungsbezüger
+
+Leistungserbringer Leistung
 
 BVU;
 Tiefbau
@@ -1930,10 +2026,39 @@ projektbezogene Planungsaufwendungen
 BVU;
 Tiefbau
 
+BVU;
+Verkehr
+
+Ein Viertel der Kantonsanteile
+am Ertrag LSVA z. G. Spezialfinanzierung öV-Infrastruktur
+
+BVU;
+Tiefbau
+
 Finanzkontrolle
 
 Verrechnung
 Revisionstätigkeit
+
+BVU;
+Verkehr
+
+BVU;
+Tiefbau
+
+Pauschalabgeltung aus
+Spezialfinanzierung öVInfrastruktur für Unterhalt
+Busspuren und Haltestellen
+sowie Investitionen Haltestellen Kantonsstrassen
+
+BVU;
+Verkehr
+
+BVU;
+Verkehr
+
+Einlage aus allgemeinen
+Staatsmitteln z. G. Spezialfinanzierung öV-Infrastruktur
 
 BVU;
 Umwelt
@@ -1942,6 +2067,16 @@ DVI;
 Kantonspolizei
 
 Verrechnung PolycomBetriebskosten/Geräte
+
+GKA;
+Obergericht,
+Bezirksgerichte
+
+DFR;
+Informatik Aargau
+
+Netzwerk KOMKA
+Leitungskosten
 
 GKA;
 Obergericht,
@@ -1963,6 +2098,13 @@ Organisation
 Annullationsgebühren
 Kursbesuche P+O
 
+6
+
+612.311
+Leistungsbezüger
+
+Leistungserbringer Leistung
+
 Zuständige
 Instanzen gemäss
 § 1 VAF
@@ -1973,4 +2115,4 @@ Informatik Aargau
 Annullationsgebühren
 Kursbesuche IT AG
 
-5
+7
