@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800b"
 title: "Verordnung zum Spitalgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/61558/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/61559/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11631"
 format: "pdf"
 ---
@@ -12,12 +12,12 @@ format: "pdf"
 Nr. 800b
 Verordnung
 zum Spitalgesetz
-vom 22. November 2011 (Stand 1. Januar 2016)
+vom 22. November 2011 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 6 Absatz 4, 6c Absätze 2 und 3, 17 Absatz 4 und 29a Absatz 3 des
-Spitalgesetzes vom 11. September 20061,
-auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 6 Absatz 4, 6c Absätze 2 und 3, 6d Absatz 2, 17 Absatz 4 und
+29a Absatz 3 des Spitalgesetzes vom 11. September 20061,
+auf Antrag des Gesundheits- und Sozialdepartementes, *
 beschliesst:
 
 1 Behörden
@@ -187,6 +187,20 @@ jeweils der höhere Tarif massgebend.
 
 Die Dienststelle Gesundheit und Sport sorgt für die Publikation der Referenztarife.
 
+2.3 Abgeltung der gemeinwirtschaftlichen Leistungen *
+§ 12a *
+
+Beteiligung der Einwohnergemeinden
+Zu den sozialpsychiatrischen Leistungen im Sinne von § 6d Absatz 2 des Spitalgesetzes gehören insbesondere die Beratung von Patientinnen und Patienten und Angehörigen
+sowie die Unterstützung bei der Arbeits- und Wohnungssuche oder bei der Geltendmachung von sozialversicherungsrechtlichen Ansprüchen. Diese Leistungen müssen im Zusammenhang mit einer Behandlung in einem Ambulatorium oder einer Tagesklinik erbracht werden.
+1
+
+2
+
+Die Beteiligung der Einwohnergemeinden an den Kosten der Leistungen gemäss Absatz 1 beträgt pro Einwohner und Einwohnerin pauschal Fr. 2.50. Massgebend ist die
+mittlere Wohnbevölkerung gemäss der Verordnung über die Bevölkerungsstatistik vom
+22. November 20118 jenes Jahres, für das die Beteiligung zu leisten ist.
+
 3 Kantonale Spitäler
 3.1 Spitalräte
 § 13
@@ -205,8 +219,16 @@ Spitalrat vorzeitig abberufen.
 § 14
 1
 
+8
+
 Amtsdauer
 Die Amtsdauer beträgt zwei Jahre. Die Wiederwahl ist möglich.
+
+SRL Nr. 28d
+
+Nr. 800b
+
+5
 
 2
 
@@ -228,11 +250,8 @@ Die Höhe der Grundentschädigung wird im Wahlakt festgelegt.
 Den Mitgliedern des Spitalrates werden zusätzlich ausgerichtet: *
 a. * ein Sitzungsgeld von 600 Franken für Sitzungen des Spitalrates;
 b. * eine Entschädigung von 100 bis 200 Franken pro Stunde für Sitzungen der Ausschüsse oder für Zusatzleistungen;
-c. * eine Entschädigung der Spesen nach Aufwand oder maximal 150 Franken als Pauschale pro Tag.
-
-Nr. 800b
-
-5
+c. * eine Entschädigung der Spesen nach Aufwand oder maximal 150 Franken als
+Pauschale pro Tag.
 
 3.2 Investitionsplanung
 § 16
@@ -254,23 +273,27 @@ b.
 Amortisationszahlungen und Darlehensrückzahlungen sowie Kreditaufnahmen
 oder Darlehenserhöhungen pro Unternehmen und Jahr.
 
+6
+
+Nr. 800b
+
 4 Schlussbestimmungen
 § 17
 1
 
 Aufhebung eines Erlasses
 
-Die Verordnung über die Spitalräte vom 29. Juni 20078 wird aufgehoben.
+Die Verordnung über die Spitalräte vom 29. Juni 20079 wird aufgehoben.
 
 § 18
 
-Änderung eines Erlasses9
+Änderung eines Erlasses10
 
 § 19
 1
 
-8
 9
+10
 
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 2012 in Kraft. Sie ist zu veröffentlichen.
@@ -279,13 +302,16 @@ G 2007 219 (SRL Nr. 800b)
 Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
 betreffend Fremdänderungen aus dem Erlass entfernt.
 
-6
-
 Nr. 800b
+
+7
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Ingress
+Titel 2.3
+§ 12a
 § 15 Abs. 1
 § 15 Abs. 1, a.
 § 15 Abs. 1, b.
@@ -297,6 +323,9 @@ Erlass
 
 Beschlussdatum
 22.11.2011
+09.01.2018
+09.01.2018
+09.01.2018
 15.12.2015
 15.12.2015
 15.12.2015
@@ -308,6 +337,9 @@ Beschlussdatum
 
 Inkrafttreten
 01.01.2012
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2016
 01.01.2016
 01.01.2016
@@ -322,6 +354,9 @@ Erstfassung
 geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -330,6 +365,9 @@ eingefügt
 
 Fundstelle G
 G 2011 340
+G 2018-007
+G 2018-007
+G 2018-007
 G 2015 371
 G 2015 371
 G 2015 371
@@ -338,10 +376,10 @@ G 2015 371
 G 2015 371
 G 2015 371
 G 2015 371
+
+8
 
 Nr. 800b
-
-7
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -354,6 +392,9 @@ Beschlussdatum
 15.12.2015
 15.12.2015
 15.12.2015
+09.01.2018
+09.01.2018
+09.01.2018
 
 Inkrafttreten
 01.01.2012
@@ -365,6 +406,9 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -376,6 +420,9 @@ Erlass
 § 15 Abs. 2, a.
 § 15 Abs. 2, b.
 § 15 Abs. 2, c.
+Ingress
+Titel 2.3
+§ 12a
 
 Änderung
 Erstfassung
@@ -385,6 +432,9 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 
@@ -398,3 +448,6 @@ G 2015 371
 G 2015 371
 G 2015 371
 G 2015 371
+G 2018-007
+G 2018-007
+G 2018-007
