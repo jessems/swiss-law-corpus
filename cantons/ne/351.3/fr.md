@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "351.3"
 title: "Arrêté sur l'exécution du travail d'intérêt général"
 lang: "fr"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/55816/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/226054/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10514"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Arrêté
 sur l'exécution du travail d'intérêt général
 
 Etat au
-er
-1 mars 2011
+1er janvier 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le code pénal (CP), du 21 décembre 19371);
@@ -65,20 +64,13 @@ Le travail d'intérêt général doit être accompli sur une période fixée de 
 cas par l'autorité d'application, mais qui ne doit pas dépasser:
 a) un an, lorsqu'il est relatif à une contravention;
 b) deux ans, lorsqu'il est relatif à un délit.
-o
 
-FO 2007 N 26
-1)
-er
-Teneur selon A du 9 mars 2011 (FO 2011 N° 10) avec effet rétroactif au 1 mars 2011; RS
+FO 2007 No 26
+1) Teneur selon A du 9 mars 2011 (FO 2011 N° 10) avec effet rétroactif au 1 er mars 2011; RS
 311.0
-2)
-er
-Teneur selon A du 9 mars 2011 (FO 2011 N° 10) avec effet rétroactif au 1 mars 2011; RSN
+2) Teneur selon A du 9 mars 2011 (FO 2011 N° 10) avec effet rétroactif au 1er mars 2011; RSN
 351.0
-3)
-er
-Teneur selon A du 9 mars 2011 (FO 2011 N° 10) avec effet rétroactif au 1 mars 2011
+3) Teneur selon A du 9 mars 2011 (FO 2011 N° 10) avec effet rétroactif au 1 er mars 2011
 
 1
 
@@ -303,14 +295,13 @@ CHAPITRE 6
 Dispositions transitoires et finales
 Abrogation
 
-Art. 24 1Le présent arrêté remplace l'arrêté concernant l'exécution des peines
-sous forme de travail d'intérêt général, du 2 juillet 19977).
+Art. 247) 1Le présent arrêté remplace l'arrêté concernant l'exécution des
+peines sous forme de travail d'intérêt général, du 2 juillet 19978).
 2
 
-Toutefois, l'arrêté concernant l'exécution des peines sous forme de travail
-d'intérêt général, du 2 juillet 1997, demeure en vigueur tant et aussi longtemps
-que des peines prononcées avant le 1er janvier 2007 peuvent être exécutées
-sous forme de travail d'intérêt général.
+Le présent arrêté demeure en vigueur tant et aussi longtemps que des peines
+prononcées avant le 1er janvier 2018 peuvent être exécutées sous forme de
+travail d'intérêt général.
 Entrée en vigueur
 
 Art. 25
@@ -327,7 +318,11 @@ neuchâteloise.
 6)
 7)
 
+8)
+
 4
 
 RS 311.0
+Teneur selon A du 19 septembre 2018 (FO 2018 N° 38) avec effet rétroactif au 1er janvier
+2018
 FO 1997 N° 51
