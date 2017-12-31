@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.100"
 title: "Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/180632/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/180642/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32079"
 format: "pdf"
 ---
@@ -16,13 +16,13 @@ Lohngesetz
 Gesetz betreffend Einreihung und Entlöhnung der
 Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt
 (Lohngesetz)
-Vom 18. Januar 1995 (Stand 1. Januar 2017)
+Vom 18. Januar 1995 (Stand 1. Januar 2018)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag des Regierungsrates,
 beschliesst:
 
 1. Abschnitt
-§ 1.
+§ 1
 
 Geltungsbereich
 
@@ -39,7 +39,7 @@ die Lohnansätze nach einheitlichen Gesichtspunkten.
 1
 
 2. Abschnitt
-§ 2.
+§ 2
 
 Einreihungsplan und Richtpositionen
 
@@ -70,7 +70,7 @@ In einer Verordnung umschreibt der Regierungsrat die einzelnen
 Richtpositionen.
 3
 
-§ 3.
+§ 3
 
 Klassen
 
@@ -84,7 +84,7 @@ auf die aktuelle Marktkonformität und unterbreitet allfällig dem
 Grossen Rat Anträge auf Anpassung der Lohnkurve.
 1
 
-§ 4.
+§ 4
 
 Stufen und Anlaufstufen
 
@@ -94,7 +94,7 @@ Der Stufenverlauf ist im Anhang 2 festgelegt. Er bildet Gesetzesbestandteil.
 1
 
 3. Abschnitt
-§ 5.
+§ 5
 
 Einreihung der Stellen nach den Grundsätzen der
 Arbeitsbewertung
@@ -103,7 +103,7 @@ Die Einreihung der Stellen erfolgt nach den Grundsätzen der
 Arbeitsbewertung durch ihre Zuordnung auf die Richtpositionen, unter Berücksichtigung der Organisationsstruktur sowie aufgrund abteilungsübergreifender Quervergleiche.
 1
 
-§ 6.
+§ 6
 
 Einreihungskompetenz
 
@@ -117,7 +117,7 @@ Besteht zwischen dem Departement, der Direktion und dem Personalamt über die Ei
 Das Verfahren regelt der Regierungsrat in einer Verordnung.
 1
 
-§ 7.
+§ 7
 
 Neueinreihung
 
@@ -148,7 +148,7 @@ Für den Weiterzug des Entscheides des Regierungsrates ist das Verwaltungsrechts
 2
 3
 
-§ 8.
+§ 8
 
 Stufenfestsetzung und Einstell-Lohn
 
@@ -164,7 +164,7 @@ Kompetenzen und Verfahren regelt der Regierungsrat in einer Verordnung.
 2
 
 4. Abschnitt
-§ 9. 6)
+§ 9 6)
 
 Ausserordentliche Einreihung und Einstufung ad personam
 
@@ -189,7 +189,7 @@ Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
 3
 
 164.100
-§ 10.
+§ 10
 
 Staatspersonal: Lohn und Entschädigungen
 
@@ -204,7 +204,7 @@ Leistung ist von der zuständigen Behörde auf der Basis eines Beurteilungssyste
 Der Regierungsrat regelt die Einzelheiten in einer Verordnung. 8)
 1
 
-§ 11.
+§ 11
 
 Anerkennungsprämie
 
@@ -213,7 +213,7 @@ Für hervorragende Leistungen kann der Regierungsrat an Mitarbeiterinnen und Mit
 Der Regierungsrat erlässt in einer Verordnung die notwendigen Bestimmungen.
 1
 
-§ 12.
+§ 12
 
 Übernahme neuer Aufgaben 9)
 
@@ -224,7 +224,7 @@ Zulagen, die ihren Grund in Besonderheiten der alten Stelle haben,
 bleiben nur dann bestehen, wenn die neue Stelle die gleichen Besonderheiten ebenfalls aufweist.
 1
 
-§ 13.
+§ 13
 
 Überzeitarbeit und Stellvertretung
 
@@ -232,7 +232,7 @@ Die Zulagen für Überzeit und Stellvertretung richten sich nach den
 Bestimmungen des Beamtengesetzes und weiterer einschlägiger Gesetze samt den dazugehörigen Verordnungen.
 1
 
-§ 14.
+§ 14
 
 Von der Norm abweichende Einteilung der Arbeitszeit
 
@@ -262,7 +262,7 @@ Ratschlag Nr. 08.0299.01).
 
 Lohngesetz
 
-§ 15. 11)
+§ 15 11)
 
 Arbeitsmarktzulage
 
@@ -274,17 +274,18 @@ durchschnittlichen Bruttolohnes der zutreffenden Lohnklasse betragen.
 Entsprechende Beschlüsse des Regierungsrates werden der Finanzkommission zur Kenntnis gebracht.
 1
 
-§ 15a. 12)
+§ 15a 12)
 
 Weitere Zulagen
 
 Weitere Zulagen werden vom Regierungsrat nur unter der Voraussetzung gewährt, dass sie mit den Erkenntnissen und Ergebnissen der
-Arbeitsbewertung nicht in Widerspruch stehen. Diese Zulagen werden unter Berücksichtigung der Teuerungsentwicklung periodisch angepasst.
+Arbeitsbewertung nicht in Widerspruch stehen. Diese Zulagen werden unter Berücksichtigung der Teuerungsentwicklung periodisch
+angepasst.
 2
 Der Regierungsrat erlässt in einer Verordnung die notwendigen Bestimmungen.
 1
 
-§ 16. 13)
+§ 16 13)
 
 Kinderzulagen
 
@@ -292,7 +293,7 @@ Der Anspruch auf Familienzulagen richtet sich nach dem kantonalen
 Einführungsgesetz zum Bundesgesetz über die Familienzulagen.
 1
 
-§ 17.
+§ 17
 
 Unterhaltszulage
 
@@ -332,7 +333,7 @@ In einer Verordnung erlässt der Regierungsrat die erforderlichen Bestimmungen. 
 die Höhe der Unterhaltszulagen. Er kann weitere Anspruchsvoraussetzungen und Anspruchsgrundlagen festlegen. 16)
 3
 
-§ 18.
+§ 18
 
 Dienstwohnung
 
@@ -341,7 +342,7 @@ Mitarbeiterinnen und Mitarbeiter, die eine Dienstwohnung bewohnen, haben hiefür
 In einer Verordnung erlässt der Regierungsrat die erforderlichen Bestimmungen.
 1
 
-§ 19.
+§ 19
 
 Unterkunft und Verpflegung
 
@@ -352,7 +353,7 @@ allfällige Familienangehörige sowie Mitbewohnerinnen und Mitbewohner zu entric
 In einer Verordnung erlässt der Regierungsrat die erforderlichen Bestimmungen.
 1
 
-§ 20.
+§ 20
 
 Nebeneinkünfte
 
@@ -370,7 +371,7 @@ Nach Anhören der Begutachtungskommission der Paritätischen
 Kommission für Personalangelegenheiten kann der Regierungsrat abweichende Regelungen treffen.
 1
 
-§ 21.
+§ 21
 
 Auszahlung des Lohnes
 
@@ -391,7 +392,7 @@ Beginnt oder endet das Dienstverhältnis während des Kalenderjahres, so wird de
 
 Lohngesetz
 
-§ 21a. 17)
+§ 21a 17)
 
 Ferienlohn
 
@@ -401,7 +402,7 @@ Arbeitszeit, sofern diese regelmässig ausgerichtet werden.
 Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
 1
 
-§ 22.
+§ 22
 
 Anpassung an die Teuerung
 
@@ -410,7 +411,7 @@ Die im Anhang 1 zum Lohngesetz bestimmten Ansätze werden jeweils auf den 1. Jan
 Die Anpassung der Ansätze gemäss Abs. 1 erfolgt degressiv ausgehend von 100% in Lohnklasse 1 bis 8, bis auf 65% in Lohnklasse 28.
 1
 
-§ 23.
+§ 23
 
 Dienstaltersgeschenke
 
@@ -424,7 +425,7 @@ und die Einschränkung des Anspruchs in besonderen Fällen. Er kann
 die Ausrichtung des Dienstaltersgeschenks in Form von Geld vorsehen. 19)
 1
 
-§ 24.
+§ 24
 
 Weiterzahlung des Lohnes im Todesfall
 
@@ -454,7 +455,7 @@ Eingefügt am 9. März 2016, wirksam seit 1. Januar 2017 (KB 12.03.2016)
 Staatspersonal: Lohn und Entschädigungen
 
 4a. Abschnitt: Personalvorsorge 21)
-§ 24a. 22)
+§ 24a 22)
 
 Versicherter Jahreslohn 23)
 
@@ -473,7 +474,7 @@ Maximum der Lohnklasse 28 übersteigende Betrag wird nicht berücksichtigt. 28)
 … 29)
 1
 
-§ 24b. 30)
+§ 24b 30)
 
 Primat, Leistungsplan und Beiträge
 
@@ -569,7 +570,7 @@ von 0% auf 100% ansteigend abgefedert. Liegt der Deckungsgrad
 über dem massgebenden Deckungsgrad gemäss § 8 PKG, leistet der
 Arbeitgeber eine entsprechende Einmaleinlage, um diese Abfederung
 zu finanzieren.
-§ 24c. 31)
+§ 24c 31)
 
 Magistratspersonen
 
@@ -577,7 +578,7 @@ Magistratspersonen sind die vom Volk gewählten Mitglieder des Regierungsrates s
 Gerichtspräsidenten.
 1
 
-§ 24d. 32)
+§ 24d 32)
 
 Ruhegehalt für Magistratspersonen
 
@@ -619,7 +620,7 @@ Magistratspersonen mit einem Ruhegehalt auf der Basis eines Beschäftigungsgrade
 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 2
 
-§ 24e. 33)
+§ 24e 33)
 
 Versicherung der Magistratspersonen bei der Pensionskasse des Kantons Basel-Stadt
 
@@ -636,7 +637,7 @@ a)
 für das Alterssparen dem gemäss § 24d Abs. 6 allfällig gekürzten Ruhegehalt;
 b)
 für das Risiko Tod und Invalidität dem gemäss § 24a zum
-Zeitpunkt des Ausscheidens aus dem Amt berechneten versicherten Lohnes.
+Zeitpunkt des Ausscheidens aus dem Amt berechneten versicherten Lohn.
 1
 
 33)
@@ -658,7 +659,7 @@ Basis der Abrechnung gemäss § 24d Abs. 6 in einem Betrag vom
 Kanton geleistet und als Einmaleinlage gutgeschrieben.
 4
 
-§ 24f. 34)
+§ 24f 34)
 
 Übergangsbestimmung für ehemalige Magistratspersonen
 
@@ -670,7 +671,7 @@ Ruhegehalt haben.
 Bei Vorbezug der Austrittsleistung für Wohneigentum bzw. bei Übertragung der Austrittsleistung infolge Scheidung entfällt die Garantie.
 1
 
-§ 25.
+§ 25
 
 Ausführungsbestimmungen
 
@@ -683,11 +684,11 @@ Behandlung von Einzelfragen zu ermächtigen.
 
 5. Abschnitt : Übergangsordnung, Abänderung anderer Gesetze,
 Schlussbestimmungen
-§ 26. 36)
+§ 26 36)
 
 Beamtenstellung
 
-§ 27. 37)
+§ 27 37)
 
 Befristete Sanierungsmassnahmen: Änderung der Teuerungsausgleichsregelung 38)
 
@@ -722,22 +723,22 @@ Staatspersonal: Lohn und Entschädigungen
 
 … 40)
 
-§ 27a. 41)
+§ 27a 41)
 
 Befristete Sanierungsmassnahmen: Änderung der Teuerungsausgleichsregelung und einmaliger Verzicht auf den
 Stufenaufstieg
 
-§ 27b. 42)
-§ 27c. 43)
+§ 27b 42)
+§ 27c 43)
 
 Aufhebung der Sistierung der Teuerungsausgleichsregelung
 
-§ 28. 44)
+§ 28 44)
 
 Versicherung der Lohnerhöhung
 
-§ 29. 45)
-§ 30.
+§ 29 45)
+§ 30
 
 Zulagen
 
@@ -748,7 +749,7 @@ aufgrund anderer gesetzlicher Bestimmungen gewährt werden, sind
 vom Regierungsrat, gestützt auf § 15 dieses Gesetzes, neu zu beschliessen.
 1
 
-§ 31.
+§ 31
 
 Dienstaltersgeschenk
 
@@ -788,11 +789,11 @@ Alle Ansprüche aus dieser Bestimmung enden am 31. Dezember
 2021. 47)
 3
 
-§ 32.
+§ 32
 
 Änderung anderer Gesetze 48)
 
-§ 33.
+§ 33
 
 Aufhebung bisherigen Rechts
 
@@ -805,7 +806,7 @@ Gesetz betreffend die Einreihung und Entlöhnung der Mitarbeiter des Kantons Bas
 Gesetz betreffend die Gewährung eines 13. Monatslohnes an
 die Mitarbeiter der öffentlichen Verwaltung des Kantons Basel-Stadt vom 28. September 1972.
 
-§ 34.
+§ 34
 
 Rechtskraft und Wirksamkeit
 
@@ -830,8 +831,8 @@ Anhang 1
 164.100
 
 Anhang 11)
-Lohntabelle gültig ab 1. Januar 2017
-(Jahreslohn, inklusive 13. Monatslohn, Werte gerundet auf Fr. –.25)
+Lohntabelle gültig ab 1. Januar 2018
+Jahreslohn, inklusive 13. Monatslohn, Werte gerundet auf Fr. –.25.
 Lohnklasse
 
 1)
@@ -998,7 +999,7 @@ Fr.
 
 118'534.00
 
-170.690.00
+170'690.00
 
 20
 
@@ -1068,12 +1069,12 @@ Fr.
 
 199'988.75
 
-227’262.75
+227'262.75
 
-327’255.50
+327'255.50
 
 Anhang 1: Lohnansätze um real 0,5% erhöht gemäss GRB vom 12. 12. 2001
-(wirksam seit 1. 1. 2002). Tabelle in der Fassung des RRB vom 13. 12. 2016.
+(wirksam seit 1. 1. 2002). Tabelle in der Fassung des RRB vom 12. 12. 2017.
 1
 
 Lohngesetz
