@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)"
 short: "OFPr"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20170101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la formation professionnelle
 412.101
 
 (OFPr)
-du 19 novembre 2003 (Etat le 1er janvier 2017)
+du 19 novembre 2003 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 65, al. 1, de la loi du 13 décembre 2002 sur la formation professionnelle
@@ -376,11 +376,10 @@ du 13 mars 1964 sur le travail5 doivent avoir été approuvées par le Secrétar
 Ces dernières prennent en compte la formation à la pratique professionnelle et la
 formation scolaire.
 5 …6
-6 Les prescriptions sur la formation en radioprotection, visant l’acquisition des
-qualifications techniques ou de la qualité d’expert conformément à l’ordonnance du
-22 juin 1994 sur la radioprotection7 doivent être approuvées par l’Office fédéral de
-la santé publique (OFSP).8
+6 Les prescriptions sur les formations reconnues en radioprotection, conformément à
 
+l’ordonnance du 26 avril 2017 sur la radioprotection7 doivent être approuvées par
+l’Office fédéral de la santé publique.8
 Art. 13
 
 Demande d’édiction d’une ordonnance sur la formation
@@ -414,8 +413,9 @@ RS 822.11
 Abrogé par l’art. 82 ch. 3 de l’O du 23 mai 2012 sur l’encouragement du sport, avec effet
 au 1er oct. 2012 (RO 2012 3967).
 RS 814.501
-Introduit par le ch. II 1 de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5651).
+Introduit par le ch. II 1 de l’O du 24 oct. 2007 (RO 2007 5651). Nouvelle teneur selon le
+ch. 1 de l’annexe 11 à l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le
+1er janv. 2018 (RO 2017 4261).
 
 Formation professionnelle. O
 
@@ -701,6 +701,18 @@ Ecoles supérieures
 Les écoles supérieures sont régies par une ordonnance du Département fédéral de
 l’économie, de la formation et de la recherche (DEFR)11 réglant les filières des
 écoles supérieures.
+Art. 28a12
+
+Commission fédérale des écoles supérieures
+
+1 Il est institué la Commission fédérale des écoles supérieures.
+2 Elle réunit des représentants des organisations de branche, des prestataires de
+
+formation, des cantons et de la Confédération.
+3 Le secrétariat de la commission est assuré par le SEFRI.
+4 La commission conseille le SEFRI dans l’examen des demandes de reconnaissance
+
+des filières de formation et des études postdiplômes dans les écoles supérieures.
 
 Chapitre 4
 
@@ -714,7 +726,7 @@ ou dans une ou plusieurs régions linguistiques, la coordination, la qualité et
 2 Les structures et les offres de la formation professionnelle financées par les pou-
 
 voirs publics sont, si possible, mises au service des mesures relatives au marché du
-travail instituées par la loi du 25 juin 1982 sur l’assurance-chômage12.
+travail instituées par la loi du 25 juin 1982 sur l’assurance-chômage13.
 
 Chapitre 5
 
@@ -727,6 +739,11 @@ Conditions relatives aux procédures de qualification
 
 1 Les procédures de qualification doivent répondre aux exigences suivantes:
 
+11
+
+12
+13
+
 a.
 
 se fonder sur les objectifs en matière de qualification définis dans les prescriptions sur la formation correspondantes;
@@ -735,9 +752,22 @@ b.
 
 permettre d’évaluer et de pondérer équitablement les éléments oraux, écrits
 et pratiques en tenant compte des particularités du domaine de qualification
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dans tout le texte.
+Introduit par le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 5147).
+RS 837.0
+
+11
+
+412.101
+
+Formation professionnelle
+
 correspondant et prendre en considération les notes obtenues à l’école et
 dans la pratique;
-
 c.
 
 utiliser des méthodes adéquates et adaptées aux groupes cibles pour vérifier
@@ -746,22 +776,7 @@ les qualifications à évaluer.
 2 La vérification d’une qualification en vue de l’octroi d’un certificat ou d’un titre se
 
 fait au moyen de procédures d’examen globales et finales ou de procédures équivalentes.
-
-11
-
-12
-
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
-RS 837.0
-
-11
-
-412.101
 Art. 31
-
-Formation professionnelle
 
 Autres procédures de qualification
 (art. 33 LFPr)
@@ -806,7 +821,14 @@ résultant des points d’appréciation fixés par les prescriptions sur la form
 3 Les
 
 prescriptions sur la formation peuvent prévoir d’autres systèmes d’appréciation.
+
+12
+
+Formation professionnelle. O
+
 Art. 35
+
+412.101
 
 Examens finaux sanctionnant la formation professionnelle initiale
 (art. 17 LFPr)
@@ -814,13 +836,6 @@ Examens finaux sanctionnant la formation professionnelle initiale
 1 L’autorité cantonale engage des experts qui font passer les examens finaux de la
 
 formation professionnelle initiale. Les organisations compétentes du monde du travail ont un droit de proposition.
-
-12
-
-Formation professionnelle. O
-
-412.101
-
 2 Les experts aux examens consignent par écrit les résultats obtenus par les candidats
 
 ainsi que les observations qu’ils ont faites au cours de la procédure de qualification,
@@ -850,7 +865,7 @@ sionnel fédéral supérieur se prononce par voie de décision sur l’admission
 choisir la langue officielle dans laquelle ils souhaitent que leur brevet ou leur diplôme soit établi.
 3 Les brevets et les diplômes sont signés par le président de l’organe compétent pour
 
-la procédure de qualification et par le directeur du SEFRI.
+la procédure de qualification et par un membre de la direction du SEFRI.14
 Art. 37
 
 Registre
@@ -859,6 +874,9 @@ Registre
 1 Le registre des brevets fédéraux et des diplômes fédéraux du SEFRI comprend les
 
 données suivantes:
+
+14
+
 a.
 
 le nom et les prénoms du titulaire;
@@ -878,6 +896,14 @@ son domicile au moment de l’examen;
 e.
 
 l’année de l’examen.
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 5147).
+
+13
+
+412.101
+
+Formation professionnelle
 
 2 Le SEFRI peut rendre publiques, d’une manière appropriée, les données mention-
 
@@ -886,25 +912,27 @@ nées à l’al. 1, let. a, d et e, ainsi que l’année de naissance du titulai
 
 cerné. Celui-ci peut le refuser ou le retirer après coup sans avoir à en donner la
 raison.
-
-13
-
-412.101
 Art. 38
 
-Formation professionnelle
+Liste des titres et professions
+(art. 19, al. 2, let. e, 28, al. 2, et 29, al. 3, LFPr)15
 
-Titres
-(art. 19, al. 2, let. e, 28, al. 2, et 29, al. 3, LFPr)
+1 Le SEFRI publie sous forme électronique une liste16:
 
-1 Le SEFRI tient la liste des titres protégés, dans les différentes langues nationales. Il
+a.
 
-peut également y ajouter les titres en anglais lorsque ceux-ci sont sans équivoque à
-l’échelle internationale.
+des titres protégés de la formation professionnelle initiale et de la formation
+professionnelle supérieure, dans les trois langues officielles de la Confédération; il peut également y ajouter les titres en anglais lorsque ceux-ci sont
+sans équivoque à l’échelle internationale;
+
+b.
+
+des partenaires de la formation professionnelle en lien avec les titres protégés.17
+
 2 Sur demande du titulaire, le SEFRI fournit à ce dernier un document décrivant en
 
 anglais le contenu de la formation ou de la qualification spécifique qu’il a acquise.
-…13
+…18
 Art. 39
 
 Participation aux frais
@@ -925,6 +953,25 @@ l’accord du SEFRI si ces procédures ne sont pas organisées par les cantons.
 des examens professionnels fédéraux supérieurs ne doivent pas dépasser la totalité
 des coûts incombant aux organes responsables, calculés sur une moyenne de six ans,
 compte tenu de la constitution d’une réserve appropriée.
+
+15
+16
+17
+18
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 5147).
+www.bvz.admin.ch > FR
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 5147).
+Phrase abrogée par le ch. 2 de l’annexe à l’O du 16 juin 2006 sur les émoluments de
+l’OFTT, avec effet au 1er août 2006 (RO 2006 2639).
+
+Formation professionnelle. O
+
+412.101
 
 Chapitre 6
 Section 1
@@ -952,17 +999,6 @@ pour les formateurs qui ont suivi un cours de 40 heures, par une attestation.
 2 Les personnes qui, au début de leur activité, ne répondent pas aux exigences mini-
 
 males doivent acquérir la qualification correspondante dans un délai de cinq ans.
-13
-
-14
-
-Phrase abrogée par le ch. 2 de l’annexe à l’O du 16 juin 2006 sur les émoluments de
-l’OFTT, avec effet au 1er août 2006 (RO 2006 2639).
-
-Formation professionnelle. O
-
-412.101
-
 3 En accord avec les prestataires de la formation correspondante, l’autorité cantonale
 
 statue sur l’équivalence des qualifications professionnelles des responsables de la
@@ -999,6 +1035,12 @@ Formation continue
 La formation continue des responsables de la formation professionnelle fait l’objet
 des mesures de développement de la qualité visées à l’art. 8 LFPr.
 
+15
+
+412.101
+
+Formation professionnelle
+
 Section 2
 Exigences minimales à remplir par les formateurs et les enseignants de
 la formation professionnelle
@@ -1027,12 +1069,7 @@ de formation.
 
 heures de formation visées à l’al. 1, let. c, peuvent être remplacées par
 40 heures de cours. Celles-ci sont validées par une attestation.
-15
-
-412.101
 Art. 45
-
-Formation professionnelle
 
 Autres formateurs
 (art. 45 LFPr)
@@ -1078,6 +1115,12 @@ disposer d’une expérience en entreprise de six mois.
 2 Pour être autorisé à enseigner les branches spécifiques à la profession, l’enseignant
 
 doit avoir:
+16
+
+Formation professionnelle. O
+
+412.101
+
 a.
 
 un titre correspondant de la formation professionnelle supérieure ou du
@@ -1092,9 +1135,6 @@ une formation à la pédagogie professionnelle de:
 3 Pour enseigner la culture générale, le sport ou des branches qui demandent des
 
 études du niveau d’une haute école, l’enseignant doit:
-
-16
-
 a.
 
 être autorisé à enseigner à l’école obligatoire et avoir suivi en plus une formation complémentaire pour enseigner la culture générale ou le sport selon
@@ -1105,14 +1145,10 @@ b.
 être autorisé à enseigner au gymnase et avoir suivi en plus une formation à la
 pédagogie professionnelle de 300 heures de formation; ou
 
-Formation professionnelle. O
-
 c.
 
-412.101
-
 avoir fait des études du niveau d’une haute école dans le domaine correspondant et avoir suivi en plus une formation à la pédagogie professionnelle
-de 1800 heures de formation.14
+de 1800 heures de formation.19
 
 Art. 47
 
@@ -1142,7 +1178,7 @@ Contenus
 La formation à la pédagogie professionnelle des responsables de la formation professionnelle prend pour base le contexte du lieu d’apprentissage et de la place de
 travail. Elle comprend les aspects suivants:
 
-14
+19
 
 a.
 
@@ -1152,6 +1188,15 @@ b.
 
 les personnes en formation: la socialisation professionnelle des jeunes et des
 adultes dans le cadre de l’entreprise, de l’école et de la société;
+
+Nouvelle teneur selon l’art. 82 ch. 3 de l’O du 23 mai 2012 sur l’encouragement du sport,
+en vigueur depuis le 1er oct. 2012 (RO 2012 3967).
+
+17
+
+412.101
+
+Formation professionnelle
 
 c.
 
@@ -1173,15 +1218,7 @@ f.
 les rapports avec les personnes en formation et la collaboration avec leurs
 représentants légaux et les autorités, ainsi qu’avec les entreprises formatrices, l’école professionnelle et les autres lieux de formation;
 
-Nouvelle teneur selon l’art. 82 ch. 3 de l’O du 23 mai 2012 sur l’encouragement du sport,
-en vigueur depuis le 1er oct. 2012 (RO 2012 3967).
-
-17
-
-412.101
 g.
-
-Formation professionnelle
 
 les thèmes d’intérêt général tels que la culture du travail, les questions
 d’éthique, les questions de genre, la santé, le multiculturalisme, le développement durable, la sécurité sur le lieu de travail.
@@ -1211,6 +1248,12 @@ Le SEFRI veille, en collaboration avec les cantons et les organisations du monde
 travail compétentes pour la procédure de qualification, à ce que des cours soient
 proposés aux experts aux examens et il se charge de les convoquer à ces cours.
 
+18
+
+Formation professionnelle. O
+
+412.101
+
 Section 5
 Reconnaissance fédérale des diplômes et attestations de cours
 Art. 51
@@ -1235,9 +1278,6 @@ aux formateurs en entreprise, proposées à l’échelle nationale.
 2 La demande de reconnaissance sera accompagnée de documents qui renseignent
 
 sur:
-
-18
-
 a.
 
 l’offre de prestations;
@@ -1254,14 +1294,10 @@ d.
 
 le développement de la qualité.
 
-Formation professionnelle. O
-
 Art. 52
 
-412.101
-
-Conditions de reconnaissance des diplômes et des attestations de
-cours
+Conditions de reconnaissance des diplômes et des attestations
+de cours
 (art. 45 et 46 LFPr)
 
 Les diplômes et les attestations de cours sont reconnus:
@@ -1284,10 +1320,21 @@ Composition et organisation
 
 1 Le Conseil fédéral institue une Commission fédérale pour les responsables de la
 
-formation professionnelle (commission).15
+formation professionnelle (commission).20
 2 La commission est composée de neuf à onze membres. Les membres représentent
 
-la Confédération, les cantons, les organisations du monde du travail et les institutions de formation. Les cantons peuvent proposer trois membres. Les régions linguistiques et les deux sexes sont représentés d’une manière appropriée.
+la Confédération, les cantons, les organisations du monde du travail et les institu20
+
+Nouvelle teneur selon le ch. I 6.3 de l’O du 9 nov. 2007 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+
+19
+
+412.101
+
+Formation professionnelle
+
+tions de formation. Les cantons peuvent proposer trois membres. Les régions linguistiques et les deux sexes sont représentés d’une manière appropriée.
 3 La commission se constitue elle-même.
 4 Le secrétariat de la commission est assuré par le SEFRI.
 
@@ -1311,17 +1358,6 @@ reconnus par la Confédération.
 2 Elle peut émettre des recommandations sur les questions relatives aux responsables
 
 de la formation professionnelle et présenter d’autres propositions.
-
-15
-
-Nouvelle teneur selon le ch. I 6.3 de l’O du 9 nov. 2007 (Réexamen des commissions
-extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
-
-19
-
-412.101
-
-Formation professionnelle
 
 Chapitre 7
 
@@ -1355,6 +1391,8 @@ de carrière est dispensée par une haute école ou par une institution reconnue
 SEFRI.
 2 La formation spécialisée comprend:
 
+20
+
 a.
 
 600 heures de formation pour les étudiants diplômés d’une haute école et
@@ -1364,9 +1402,11 @@ b.
 
 des stages en entreprise d’une durée totale de douze semaines.
 
-3 Sont habilitées à enseigner dans le domaine de l’orientation professionnelle, uni-
+Formation professionnelle. O
 
-versitaire et de carrière les personnes qui sont titulaires d’un diplôme d’une haute
+412.101
+
+3 Sont habilitées à enseigner dans le domaine de l’orientation professionnelle, universitaire et de carrière les personnes qui sont titulaires d’un diplôme d’une haute
 école ou d’un diplôme d’une institution reconnue par la Confédération et d’une
 attestation prouvant qu’elles ont des compétences méthodologiques et didactiques.
 4 Le SEFRI se prononce au cas par cas sur l’équivalence d’autres diplômes.
@@ -1379,9 +1419,6 @@ Contenu de la formation
 1 La formation spécialisée en matière d’orientation professionnelle, universitaire et
 
 de carrière comprend les aspects suivants:
-
-20
-
 a.
 
 l’être humain en tant qu’individu: psychologie du développement, de
@@ -1396,10 +1433,6 @@ c.
 l’être humain et le travail: système de formation, choix professionnels et
 choix des études, connaissance des professions, psychologie du travail et
 marché du travail;
-
-Formation professionnelle. O
-
-412.101
 
 d.
 
@@ -1426,6 +1459,12 @@ cadre de son offre de formation.
 
 l’institution de formation et sont autorisées à porter le titre de «conseiller diplômé
 d’orientation professionnelle, universitaire et de carrière».
+
+21
+
+412.101
+
+Formation professionnelle
 
 Chapitre 8
 Participation de la Confédération aux coûts de la formation
@@ -1465,18 +1504,12 @@ assurer la formation professionnelle.
 2 Ces coûts sont ventilés selon les dépenses relatives aux tâches visées à l’art. 53,
 
 al. 2, LFPr. Les coûts de la formation initiale en école doivent être présentés séparément.
-21
-
-412.101
-
-Formation professionnelle
-
 3 Le SEFRI peut prévoir d’autres critères de ventilation dans des directives.
 
 Art. 61
 
 Répartition de la part de la Confédération
-(art. 52, al. 2, LFPr)
+(art. 52 LFPr)21
 
 La part de la Confédération est répartie comme suit:
 a.
@@ -1487,15 +1520,26 @@ b.
 
 subventions au sens des art. 54 et 55 LFPr;
 
-c.
-
-subventions au sens de l’art. 56 LFPr;
-
+c.22 subventions au sens des art. 56 et 56a LFPr;
 d.
+
+21
+22
+
+22
 
 forfaits au sens de l’art. 53 LFPr.
 
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 5147).
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 5147).
+
+Formation professionnelle. O
+
 Section 2
+
+412.101
 
 Forfaits
 (art. 53 LFPr)
@@ -1521,42 +1565,47 @@ quatre années précédentes sert de base de calcul.
 
 formation continue à des fins professionnelle, le forfait qui lui est versé est réduit en
 conséquence.
-4 …16
+4 …23
 5 Le SEFRI verse les forfaits en deux tranches par année.
 
 Section 3
-
-Autres subventions fédérales
-
+Subventions en faveur de projets de développement de la formation
+professionnelle et de la qualité et en faveur de prestations particulières
+d’intérêt public24
 Art. 63
 
-Subventions en faveur du développement de la formation
-professionnelle
-(art. 4 et 54 LFPr)
+Subventions en faveur de projets de développement de la formation
+professionnelle et de la qualité
+(art. 4 et 54 LFPr)25
 
 1 Les subventions fédérales en faveur de projets de développement de la formation
 
 professionnelle, visées à l’art. 54 LFPr, couvrent au maximum 60 % des coûts. En
 cas d’exceptions fondées, elles peuvent atteindre jusqu’à 80 % des coûts.
-16
-
-22
-
-Abrogé par le ch. I 1 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec
-effet au 1er janv. 2007 (RO 2007 5823).
-
-Formation professionnelle. O
-
-412.101
-
 2 Elles sont accordées comme suit:
 
 a.
 
+23
+24
+25
+
 pour les études et les projets pilotes: selon leur capacité de mesurer la faisabilité et l’efficacité de nouvelles mesures de formation dans la pratique ou à
 mettre en œuvre une réforme;
 
+Abrogé par le ch. I 1 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec
+effet au 1er janv. 2007 (RO 2007 5823).
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 5147).
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 5147).
+
+23
+
+412.101
 b.
+
+Formation professionnelle
 
 pour la mise en place de nouvelles structures porteuses: selon leur capacité
 de rassembler divers partenaires en un organe responsable autonome pour de
@@ -1577,7 +1626,7 @@ fondées, elles peuvent atteindre jusqu’à 80 % des coûts.
 1bis Sont également considérés comme prestations particulières d’intérêt public les
 mesures et les projets du domaine de la coopération internationale en matière de
 formation professionnelle qui contribuent au renforcement du système suisse de
-formation professionnelle.17
+formation professionnelle.26
 2 Elles sont accordées en fonction:
 
 a.
@@ -1595,7 +1644,12 @@ de l’urgence de la mesure envisagée.
 3 Elles sont octroyées pour une période de cinq ans au maximum. Une prolongation
 
 est possible.
-Art. 6518
+
+Section 4
+Subventions relatives à l’organisation des examens professionnels
+fédéraux et des examens professionnels fédéraux supérieurs ainsi
+qu’aux filières des écoles supérieures27
+Art. 6528
 
 Subventions relatives à l’organisation des examens professionnels
 fédéraux et des examens professionnels fédéraux supérieurs
@@ -1609,20 +1663,24 @@ maximum 60 % des coûts.
 
 motivée, aux examens particulièrement onéreux pour des raisons professionnelles.
 
-17
-18
+26
+27
+28
+
+24
 
 Introduit par le ch. I de l’O du 25 sept. 2015, en vigueur depuis le 1er janv. 2016
 (RO 2015 3807).
+Introduit par le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 5147).
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6473).
 
-23
+Formation professionnelle. O
+
+Art. 65a29
 
 412.101
-Art. 65a19
-
-Formation professionnelle
 
 Subventions relatives aux filières des écoles supérieures
 (art. 56 LFPr)
@@ -1641,10 +1699,14 @@ b.
 
 si ces filières ne bénéficient pas de subventions cantonales.
 
-Art. 66
+Section 5
 
 Procédure d’octroi des subventions
-(art. 57 LFPr)
+(art. 57 LFPr)30
+
+Art. 66
+
+…31
 
 1 Le SEFRI édicte des directives régissant la présentation des demandes, la budgéti-
 
@@ -1676,9 +1738,9 @@ l’évaluation des mesures prises.
 
 d’octroyer une subvention:
 
-19
-
-24
+29
+30
+31
 
 a.
 
@@ -1695,28 +1757,371 @@ l’information relative aux résultats du projet et la diffusion de cette derni
 
 Introduit par le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6473).
+Introduit par le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 5147).
+Abrogé par le ch. I de l’O du 15 sept. 2017, avec effet au 1er janv. 2018 (RO 2017 5147).
+
+25
+
+412.101
+
+Formation professionnelle
+
+Section 6
+Subventions aux personnes ayant suivi des cours préparatoires
+(art. 56a et 56b LFPr)32
+
+Art. 66a
+
+Demandes de subventions et moments de leur dépôt
+
+1 Les
+
+personnes ayant suivi des cours préparatoires à un examen professionnel
+fédéral ou un examen professionnel fédéral supérieur peuvent déposer une demande
+de subvention fédérale auprès du SEFRI.
+
+2 La demande est généralement déposée après l’examen professionnel fédéral ou
+
+l’examen professionnel fédéral supérieur.
+3 Si les conditions définies à l’art. 66e sont remplies, il est possible de demander le
+
+versement de subventions partielles déjà avant l’examen professionnel fédéral ou
+l’examen professionnel fédéral supérieur.
+Art. 66b
+
+Demande après l’examen professionnel fédéral ou l’examen
+professionnel fédéral supérieur
+
+La demande de subventions après l’examen professionnel fédéral ou l’examen
+professionnel fédéral supérieur comprend:
+a.
+
+des données personnelles relatives au requérant;
+
+b.
+
+les factures établies par le prestataire du cours préparatoire portant sur les
+frais de cours à payer par le participant;
+
+c.
+
+l’attestation établie par le prestataire du cours préparatoire relative aux frais
+de cours pris en considération payés par le participant;
+
+d.
+
+la décision concernant la réussite ou l’échec à l’examen professionnel fédéral ou à l’examen professionnel fédéral supérieur qui a été passé.
+
+Art. 66c
+
+Conditions d’octroi de subventions aux personnes ayant passé
+l’examen professionnel fédéral ou l’examen professionnel fédéral
+supérieur
+
+1 Le SEFRI octroie des subventions si:
+
+32
+
+26
+
+a.
+
+la personne ayant passé l’examen a son domicile fiscal en Suisse au moment
+de la notification de la décision concernant la réussite ou l’échec à l’examen
+professionnel fédéral ou à l’examen professionnel fédéral supérieur;
+
+b.
+
+le cours préparatoire suivi:
+1. était répertorié dans la liste des cours préparatoires visée à l’art. 66g
+l’année où le cours a commencé,
+2. n’a pas commencé plus de sept ans avant la notification de la décision
+concernant la réussite ou l’échec à l’examen professionnel fédéral ou à
+l’examen professionnel fédéral supérieur;
+
+Introduite par le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 5147).
 
 Formation professionnelle. O
 
 412.101
 
-Section 4
-Réduction et adaptation du montant des subventions fédérales
-(art. 58 LFPr)
+c.
+
+le montant total des frais de cours pris en considération dépasse 1000 francs;
+
+d.
+
+une attestation établie par le prestataire du cours préparatoire relative aux
+frais de cours pris en considération payés par le participant est produite et
+que celle-ci n’ait pas déjà été fournie à l’appui d’une autre demande;
+
+e.
+
+un examen professionnel fédéral ou un examen professionnel fédéral supérieur a été passé;
+
+f.
+
+la demande est déposée dans les deux ans après la notification de la décision
+concernant la réussite ou l’échec à l’examen professionnel fédéral ou à
+l’examen professionnel fédéral supérieur.
+
+2 Le SEFRI verse la subvention uniquement à la personne ayant suivi le cours prépa-
+
+ratoire.
+Art. 66d
+
+Demande de subventions partielles avant l’examen professionnel
+fédéral ou l’examen professionnel supérieur fédéral
+
+1 La demande de subventions partielles avant l’examen professionnel fédéral ou
+
+l’examen professionnel fédéral supérieur comprend:
+a.
+
+des données personnelles relatives au requérant;
+
+b.
+
+une déclaration écrite par laquelle le requérant s’engage vis-à-vis du SEFRI:
+1. à passer l’examen professionnel fédéral ou l’examen professionnel
+fédéral supérieur visé, et
+2. à produire, au plus tard dans les cinq ans après la première demande, la
+décision concernant la réussite ou l’échec à l’examen professionnel
+fédéral ou à l’examen professionnel fédéral supérieur;
+
+c.
+
+les factures établies par le prestataire du cours préparatoire portant sur les
+frais de cours à payer par le participant;
+
+d.
+
+l’attestation établie par le prestataire du cours préparatoire relative aux frais
+de cours pris en considération payés par le participant;
+
+e.
+
+la preuve que le requérant devait payer moins de 88 francs d’impôt fédéral
+direct en vertu de la dernière taxation fiscale entrée en force.
+
+2 Une même personne peut déposer plusieurs demandes de subventions partielles.
+Les éventuelles subventions résiduelles peuvent être demandées après réception de
+la décision concernant la réussite ou l’échec à l’examen professionnel fédéral ou à
+l’examen professionnel fédéral supérieur qui a été passé.
+
+Art. 66e
+
+Conditions d’octroi de subventions partielles, décompte et demande
+de remboursement
+
+1 Le SEFRI octroie des subventions partielles si:
+
+a.
+
+le requérant a son domicile fiscal en Suisse au moment où il dépose la
+demande de subventions;
+
+b.
+
+un engagement au sens de l’art. 66d, al. 1, let. b, a été remis;
+
+27
+
+412.101
+
+Formation professionnelle
+
+c.
+
+le cours préparatoire suivi:
+1. était répertorié dans la liste des cours préparatoires visée à l’art. 66g
+l’année où le cours a commencé, et
+2. n’a pas commencé plus de deux ans avant le dépôt de la demande;
+
+d.
+
+le montant des frais de cours pris en considération dépasse 3500 francs par
+demande;
+
+e.
+
+une attestation établie par le prestataire du cours préparatoire relative aux
+frais de cours pris en considération payés par le participant est produite et
+que celle-ci n’ait pas déjà été fournie à l’appui d’une autre demande;
+
+f.
+
+le requérant devait payer moins de 88 francs d’impôt fédéral direct en vertu
+de la dernière taxation fiscale entrée en force.
+
+2 Le SEFRI établit, après réception de la décision concernant la réussite ou l’échec à
+
+l’examen professionnel fédéral ou à l’examen professionnel fédéral supérieur ainsi
+que des autres attestations éventuelles, un décompte final et verse sur demande les
+éventuelles subventions résiduelles jusqu’à concurrence de la limite supérieure.
+3 Il verse la subvention uniquement à la personne ayant suivi le cours préparatoire.
+4 Si aucune décision concernant la réussite ou l’échec à l’examen professionnel
+
+fédéral ou à l’examen professionnel fédéral supérieur n’est produite dans le délai
+défini à l’art. 66d, al. 1, let. b, ch. 2, le montant versé doit être remboursé. Les dispositions de la loi du 5 octobre 1990 sur les subventions33 s’appliquent.
+Art. 66f
+
+Taux des subventions, limite supérieure et frais de cours pris
+en considération
+
+1 Le taux des subventions est de 50 % des frais de cours pris en considération pour
+
+les demandes visées aux art. 66b et 66d.
+2 La limite supérieure des frais de cours pris en considération, par personne ayant
+
+droit à des subventions et par diplôme ou brevet, est fixée à:
+a.
+
+19 000 francs pour les examens professionnels fédéraux;
+
+b.
+
+21 000 francs pour les examens professionnels fédéraux supérieurs.
+
+3 Seule la partie des frais de cours servant directement à la transmission de connais-
+
+sances pour l’examen professionnel fédéral ou l’examen professionnel fédéral supérieur est prise en considération. Ne sont notamment pas pris en considération les
+frais de déplacement, de repas et de nuitée.
+4 Les frais de cours réduits du fait d’une contribution au titre de l’accord intercanto-
+
+nal du 22 mars 2012 sur les contributions dans le domaine des écoles supérieures
+(AES)34 ne sont pas pris en considération.
+
+33
+34
+
+28
+
+RS 616.1
+www.cdip.ch > Domaines d’activités > Accords de financement > Ecoles supérieures
+
+Formation professionnelle. O
+
+Art. 66g
+
+412.101
+
+Liste des cours préparatoires
+
+1 Le SEFRI tient une liste des cours préparatoires. La liste fait partie intégrante de
+
+l’ordonnance et est publiée sous la forme d’un renvoi au sens de l’art. 5, al. 1, let. c,
+de la loi du 18 juin 2004 sur les publications officielles35. La liste est accessible sous
+forme électronique36. Le SEFRI la met à jour tous les ans.
+2 Les prestataires qui souhaitent voir figurer leurs cours sur la liste des cours prépa-
+
+ratoires doivent:
+a.
+
+avoir leur siège en Suisse, et
+
+b.
+
+offrir la garantie de répondre aux obligations imposées (art. 66i).
+
+3 Ils s’annoncent au SEFRI en produisant les indications et les preuves demandées.
+4 Le SEFRI intègre un cours dans la liste si ce dernier remplit les conditions sui-
+
+vantes:
+a.
+
+il a lieu en Suisse;
+
+b.
+
+par son contenu, il prépare directement à un examen professionnel fédéral ou
+à un examen professionnel fédéral supérieur. Il couvre complètement ou partiellement les compétences requises à cet effet.
+
+5 Dans des cas exceptionnels dûment motivés, notamment si aucun cours correspon-
+
+dant n’est proposé en Suisse, il est possible d’inscrire dans la liste un cours qui n’a
+pas lieu en Suisse ou qui est proposé par un prestataire qui n’a pas son siège en
+Suisse.
+6 Un cours inscrit dans la liste doit être confirmé tous les ans par le prestataire pour
+
+figurer dans la liste l’année suivante.
+Art. 66h
+
+Contrôles par sondage
+
+Le SEFRI vérifie les renseignements des prestataires de cours visés à l’art. 66g, al. 2
+et 4, ainsi qu’à l’art. 66i, al. 1, en procédant par sondage.
+Art. 66i
+
+Obligations des prestataires de cours et sanctions
+
+1 Le prestataire de cours délivre au participant une attestation conformément au
+
+formulaire du SEFRI. Cette attestation contient une présentation correcte:
+a.
+
+des frais de cours complets;
+
+b.
+
+des frais de cours pris en considération;
+
+c.
+
+des frais de cours pris en considération payés par le participant au cours.
+
+2 Il coopère lors de la réalisation de contrôles par sondage.
+3 Si un prestataire de cours donne de faux renseignements, n’utilise pas le formulaire
+
+visé à l’al. 1, ne suit pas des directives ou ne livre pas dans le délai fixé les pièces
+
+35
+36
+
+RS 170.512
+www.sbfi.admin.ch/fps-financement
+
+29
+
+412.101
+
+Formation professionnelle
+
+justificatives demandées dans le cadre de contrôles par sondage, le SEFRI peut
+retirer de la liste le cours en question ou l’offre de cours complète du prestataire.
+4 Si un prestataire de cours donne intentionnellement des renseignements non con-
+
+formes à la vérité, le SEFRI peut en outre suspendre le prestataire pendant un an de
+toute inscription dans la liste.
+Art. 66j
+
+Délégation de tâches
+(art. 56b et 67 LFPr)
+
+1 Le SEFRI peut déléguer des tâches visées dans la présente section à des organisa-
+
+tions du monde du travail.
+2 La délégation des tâches se fait au moyen d’une convention de prestations.
+
+Section 7
+Réduction d’une subvention fédérale ou refus d’en allouer de nouvelles
+(art. 58 LFPr)37
 
 Art. 67
 La réduction d’une subvention fédérale ou le refus d’en allouer de nouvelles au sens
 de l’art. 58 LFPr sont décidés en fonction de la gravité de la violation des obligations par le bénéficiaire de la subvention. La réduction ne peut pas dépasser un tiers
 du montant de la subvention.
 
-Section 5
+Section 8
 
-Fonds en faveur de la formation professionnelle
+Fonds en faveur de la formation professionnelle38
 
 Art. 68
 
-Demande de déclaration de force obligatoire20
-(art. 60 LFPr)
+Demande de déclaration de force obligatoire
+(art. 60 LFPr)39
 
 1 Les demandes visant à déclarer obligatoire la cotisation à un fonds en faveur de la
 
@@ -1735,8 +2140,23 @@ entreprises de la branche de la région.
 2 La demande sera présentée par écrit au SEFRI et contiendra les données suivantes:
 
 a.
+37
+38
+39
+
+30
 
 les mesures à encourager;
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 5147).
+Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 5147).
+Introduit par le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 6005).
+
+Formation professionnelle. O
+
+412.101
 
 b.
 
@@ -1760,21 +2180,9 @@ formation professionnelle.
 al. 4, let. b, LFPr, si elle propose elle-même une offre portant essentiellement sur la
 formation et la formation continue dans la branche ou si elle participe à une telle
 offre.
-4 à 7 …21
+4 à 7 …40
 
-20
-21
-
-Introduit par le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 6005).
-Abrogés par le ch. I de l’O du 3 déc. 2010, avec effet au 1er janv. 2011 (RO 2010 6005).
-
-25
-
-412.101
-Art. 68a22
-
-Formation professionnelle
+Art. 68a41
 
 Perception des cotisations
 (art. 60 LFPr)
@@ -1796,8 +2204,8 @@ demande de l’entreprise ou lorsque celle-ci ne les verse pas.
 4 Une décision de cotisations exécutoires est assimilée à un jugement exécutoire au
 
 sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la
-faillite23.
-Art. 68b24
+faillite42.
+Art. 68b43
 
 Examen de l’utilisation des ressources, comptabilité et révision
 (art. 60 LFPr)
@@ -1806,50 +2214,42 @@ Examen de l’utilisation des ressources, comptabilité et révision
 2 La tenue de la comptabilité du fonds en faveur de la formation professionnelle
 
 déclaré obligatoire par le Conseil fédéral est réglée par les dispositions des art. 957 à
-964 du code des obligations25.
+964 du code des obligations44.
 3 Les comptes du fonds déclaré obligatoire par le Conseil fédéral font l’objet d’une
 
 révision annuelle par des organes neutres. Les rapports de révision doivent être
 remis au SEFRI pour information.
+40
+41
+42
+43
+44
 
-Chapitre 9
-
-Reconnaissance des diplômes étrangers26
-
-Art. 6927
-
-Entrée en matière
-(art. 68 LFPr)
-
-Sur demande, le SEFRI ou des tiers (selon l’art. 67 LFPr) comparent un diplôme
-étranger avec le diplôme de la formation professionnelle suisse correspondant lorsque:
-22
-23
-24
-25
-26
-
-27
-
-26
-
+Abrogés par le ch. I de l’O du 3 déc. 2010, avec effet au 1er janv. 2011 (RO 2010 6005).
 Introduit par le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 6005).
 RS 281.1
 Introduit par le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011.
 Les al. 5 à 7 de l’art. 68, avant révision, deviennent les al. 1 à 3 du présent art.
 RS 220
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 12 nov. 2014 relative à la L sur
-l’encouragement et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015
-(RO 2014 4137).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 12 nov. 2014 relative à la L sur
-l’encouragement et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015
-(RO 2014 4137).
 
-Formation professionnelle. O
+31
 
 412.101
 
+Formation professionnelle
+
+Chapitre 9
+
+Reconnaissance des diplômes étrangers45
+
+Art. 6946
+
+Entrée en matière
+(art. 68 LFPr)
+
+Sur demande, le SEFRI ou des tiers (selon l’art. 67 LFPr) comparent un diplôme
+étranger avec le diplôme de la formation professionnelle suisse correspondant lorsque:
 a.
 
 le titre étranger repose sur des dispositions de droit public ou des dispositions administratives et a été délivré par l’autorité ou institution compétente
@@ -1861,7 +2261,7 @@ le titulaire du titre étranger justifie de connaissances linguistiques dans l�
 des langues officielles de la Confédération, lorsque ces connaissances sont
 nécessaires pour l’exercice de la profession en Suisse.
 
-Art. 69a28
+Art. 69a47
 
 Professions réglementées
 (art. 68 LFPr)
@@ -1894,9 +2294,31 @@ mesures destinées à compenser les différences entre la formation suisse et la
 d’aptitude ou de stage d’adaptation. Si la compensation des différences entre la
 formation suisse et la formation étrangère reviendrait à suivre une partie significative du cursus suisse, des mesures de compensation n’entrent pas en ligne de
 compte.
+45
+
+46
+
+47
+
+32
+
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 12 nov. 2014 relative à la L sur
+l’encouragement et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015
+(RO 2014 4137).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 12 nov. 2014 relative à la L sur
+l’encouragement et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015
+(RO 2014 4137).
+Introduit par le ch. 2 de l’annexe à l’O du 12 nov. 2014 relative à la L sur
+l’encouragement et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015
+(RO 2014 4137).
+
+Formation professionnelle. O
+
+412.101
+
 3 Les frais des mesures de compensation sont facturés aux participants.
 
-Art. 69b29
+Art. 69b48
 
 Professions non réglementées
 (art. 68 LFPr)
@@ -1909,25 +2331,8 @@ d’une attestation de niveau.
 2 Si toutes les conditions visées à l’art. 69a, al. 1, sont remplies, le SEFRI ou des
 
 tiers reconnaissent le diplôme étranger.
-28
-
-29
-
-Introduit par le ch. 2 de l’annexe à l’O du 12 nov. 2014 relative à la L sur
-l’encouragement et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015
-(RO 2014 4137).
-Introduit par le ch. 2 de l’annexe à l’O du 12 nov. 2014 relative à la L sur
-l’encouragement et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015
-(RO 2014 4137).
-
-27
-
-412.101
-
-Formation professionnelle
-
-Art. 69c30
-Art. 7031
+Art. 69c49
+Art. 7050
 
 Chapitre 10 Dispositions finales
 Section 1
@@ -1943,23 +2348,48 @@ compétence ne soit réglée autrement.
 2 Il est l’autorité de contact pour la reconnaissance réciproque des diplômes dans le
 
 cadre de l’exécution:
+
+48
+
+49
+
+50
+51
+52
+
 a.
 
 de l’Accord du 21 juin 1999 entre la Confédération suisse d’une part, et la
-Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes32;
+Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes51;
 
 b.
 
 de la Convention du 4 janvier 1960 instituant l’Association européenne de
-Libre-Echange (AELE)33.
+Libre-Echange (AELE)52.
 
-Art. 71a34
+Introduit par le ch. 2 de l’annexe à l’O du 12 nov. 2014 relative à la L sur
+l’encouragement et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015
+(RO 2014 4137).
+Anciennement art. 69a. Introduit par le ch. II de l’O du 14 sept. 2005 (RO 2005 4645).
+Abrogé par le ch. 2 de l’annexe à l’O du 21 déc. 2016, avec effet au 1er janv. 2017
+(RO 2016 5113).
+Abrogé par le ch. 2 de l’annexe à l’O du 12 nov. 2014 relative à la L sur l’encouragement
+et la coordination des hautes écoles, avec effet au 1er janv. 2015 (RO 2014 4137).
+RS 0.142.112.681
+RS 0.632.31
+
+33
+
+412.101
+Art. 71a53
+
+Formation professionnelle
 
 Emoluments perçus par le SEFRI
 
 Les émoluments perçus pour les décisions rendues en première instance et pour les
 prestations fournies dans le domaine du SEFRI sont régis par l’ordonnance du
-16 juin 2006 sur les émoluments du SEFRI35.
+16 juin 2006 sur les émoluments du SEFRI54.
 Art. 72
 
 Droit d’accès et obligation de fournir des renseignements
@@ -1971,33 +2401,7 @@ professionnelle. Ils peuvent demander des renseignements et consulter les docume
 2 Le SEFRI peut demander des informations et des renseignements aux cantons et
 
 directement aux tiers chargés de l’exécution.
-
-30
-
-31
-32
-33
-34
-35
-
-28
-
-Anciennement art. 69a. Introduit par le ch. II de l’O du 14 sept. 2005 (RO 2005 4645).
-Abrogé par le ch. 2 de l’annexe à l’O du 21 déc. 2016, avec effet au 1er janv. 2017
-(RO 2016 5113).
-Abrogé par le ch. 2 de l’annexe à l’O du 12 nov. 2014 relative à la L sur l’encouragement
-et la coordination des hautes écoles, avec effet au 1er janv. 2015 (RO 2014 4137).
-RS 0.142.112.681
-RS 0.632.31
-Introduit par le ch. 2 de l’annexe à l’O du 16 juin 2006 sur les émoluments du SEFRI, en
-vigueur depuis le 1er août 2006 (RO 2006 2639).
-RS 412.109.3
-
-Formation professionnelle. O
-
 Art. 73
-
-412.101
 
 Retrait de titres et de certificats
 (art. 63 LFPr)
@@ -2018,7 +2422,7 @@ Art. 74
 1 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 2 L’abrogation des règlements d’apprentissage promulgués par le DEFR en vertu de
 
-l’art. 12 de la loi du 19 avril 1978 sur la formation professionnelle36 incombe au
+l’art. 12 de la loi du 19 avril 1978 sur la formation professionnelle55 incombe au
 SEFRI.
 
 Section 3
@@ -2033,6 +2437,24 @@ Diplômes de la formation professionnelle régis par le droit cantonal
 1 Les titres sanctionnant des formations professionnelles et obtenus sur la base du
 
 droit cantonal sont considérés comme des titres fédéraux au moment de l’entrée en
+53
+54
+55
+
+34
+
+Introduit par le ch. 2 de l’annexe à l’O du 16 juin 2006 sur les émoluments du SEFRI, en
+vigueur depuis le 1er août 2006 (RO 2006 2639).
+RS 412.109.3
+[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4,
+1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1,
+1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe
+ch. I 1]
+
+Formation professionnelle. O
+
+412.101
+
 vigueur de la présente ordonnance pour autant qu’ils aient fait l’objet d’un accord
 intercantonal.
 2 L’équivalence des titres visés à l’al. 1 avec les titres régis par les nouvelles régle-
@@ -2049,20 +2471,6 @@ vigueur des ordonnances sur la formation.
 chargée de la reconnaissance des filières de formation et des conversions des titres,
 ainsi que de la reconnaissance des diplômes et des certificats étrangers, jusqu’à
 l’entrée en vigueur des prescriptions fédérales sur la formation correspondantes.
-
-36
-
-[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4,
-1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1,
-1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe
-ch. I 1]
-
-29
-
-412.101
-
-Formation professionnelle
-
 Art. 76
 
 Responsables de la formation professionnelle qui ne relèvent pas du
@@ -2071,7 +2479,7 @@ champ d’application de l’ancien droit
 
 1 Les formateurs qui n’entrent pas dans le champ d’application de la loi fédérale du
 
-19 avril 1978 sur la formation professionnelle37 mais qui ont encadré pendant au
+19 avril 1978 sur la formation professionnelle56 mais qui ont encadré pendant au
 moins cinq ans des personnes en formation sont réputés qualifiés au sens des art. 44
 et 45.
 2 La Commission fédérale pour les responsables de la formation professionnelle
@@ -2094,7 +2502,20 @@ et décide des éventuelles qualifications complémentaires.
 4 Les qualifications complémentaires doivent être acquises dans un délai de cinq ans
 
 après la date de la décision du SEFRI.
-Art. 76a38
+
+56
+
+[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4,
+1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1,
+1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe
+ch. I 1]
+
+35
+
+412.101
+Art. 76a57
+
+Formation professionnelle
 
 Diplômes habilitant à enseigner le sport
 
@@ -2115,35 +2536,14 @@ ordonnance à partir de la cinquième année qui suit l’entrée en vigueur de 
 réglementations suivantes sont applicables:
 a.
 
-37
-
-38
-
-30
-
 les tâches visées à l’art. 53, al. 2, LFPr pour lesquelles la Confédération a
 alloué des subventions en vertu d’une des bases légales citées ci-après continuent à être subventionnées selon ces bases légales:
-[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4,
-1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1,
-1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe
-ch. I 1]
-Introduit par l’art. 82 ch. 3 de l’O du 23 mai 2012 sur l’encouragement du sport, en
-vigueur depuis le 1er oct. 2012 (RO 2012 3967).
+1. la loi fédérale du 19 avril 1978 sur la formation professionnelle58;
+2. la loi fédérale du 29 avril 1998 sur l’agriculture59;
+3. la loi fédérale du 4 octobre 1991 sur les forêts60;
+4. la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social61.
 
-Formation professionnelle. O
-
-1.
-2.
-3.
-4.
 b.
-
-412.101
-
-la loi fédérale du 19 avril 1978 sur la formation professionnelle39;
-la loi fédérale du 29 avril 1998 sur l’agriculture40;
-la loi fédérale du 4 octobre 1991 sur les forêts41;
-la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social42.
 
 les autres tâches visées à l’art. 53, al. 2, LFPr sont encouragées par la Confédération dans la limite des moyens financiers disponibles, conformément à
 l’art. 53, al. 1, LFPr.
@@ -2163,6 +2563,29 @@ vigueur de la LFPr, seront évaluées selon l’ancien droit.
 projet, est présenté, des subventions ne sont octroyées en vertu de l’ancien droit que
 si le projet de construction est présenté au plus tard dans un délai de quatre ans à
 compter de la date d’entrée en vigueur de la LFPr.
+57
+58
+
+59
+60
+61
+
+36
+
+Introduit par l’art. 82 ch. 3 de l’O du 23 mai 2012 sur l’encouragement du sport, en
+vigueur depuis le 1er oct. 2012 (RO 2012 3967).
+[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4,
+1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1,
+1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe
+ch. I 1]
+RS 910.1
+RS 921.0
+[RO 1992 1973. RO 2003 4557 annexe ch. I 2]
+
+Formation professionnelle. O
+
+412.101
+
 3 Si une subvention a été allouée pour un projet de construction, le décompte final
 
 pour le projet réalisé doit être présenté au plus tard dans un délai de dix ans à compter de la date d’entrée en vigueur de la LFPr. Si le décompte final est présenté après
@@ -2176,6 +2599,19 @@ allouées au maximum pendant quatre ans après l’entrée en vigueur de la LFPr
 5 Le crédit de paiement pour les constructions et les loyers est pris en compte dans le
 
 plafond des dépenses fixé à l’art. 59, al. 1, let. a, de la LFPr.
+Art. 78a62
+
+Dispositions transitoires relatives à la modification du
+15 septembre 2017
+
+1 Les subventions visées aux art. 66c et 66e peuvent être demandées pour les cours
+
+préparatoires à un examen professionnel fédéral ou un examen professionnel fédéral
+supérieur pour autant que ces cours aient commencé après le 1er janvier 2017.
+2 Le SEFRI veille à ce que les dispositions de la section 6 du chapitre 8 (art. 66a à
+66i) soient soumises à une évaluation d’efficacité trois ans après l’entrée en vigueur
+de la modification du 15 septembre 2017 et qu’un rapport soit rendu au Conseil
+fédéral.
 
 Section 4
 
@@ -2183,21 +2619,13 @@ Entrée en vigueur
 
 Art. 79
 La présente ordonnance entre en vigueur le 1er janvier 2004.
-39
 
-40
-41
-42
+62
 
-[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4,
-1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1,
-1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe
-ch. I 1]
-RS 910.1
-RS 921.0
-[RO 1992 1973. RO 2003 4557 annexe ch. I 2]
+Introduit par le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 5147).
 
-31
+37
 
 412.101
 
@@ -2208,16 +2636,16 @@ Annexe
 
 Abrogation et modification du droit en vigueur
 I
-L’ordonnance du 7 novembre 1979 sur la formation professionnelle (OFPr)43 est
+L’ordonnance du 7 novembre 1979 sur la formation professionnelle (OFPr)63 est
 abrogée.
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…44
+…64
 
-43
-44
+63
+64
 
-32
+38
 
 [RO 1979 1712, 1985 670 ch. I 1, 1993 7, 1998 1822 art. 26, 2001 979 ch. II]
 Les mod. peuvent être consultées au RO 2003 5047.
