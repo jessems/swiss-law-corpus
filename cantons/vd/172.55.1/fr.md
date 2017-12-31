@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/103767/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/103781/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "pdf"
 ---
 
-Adopté le 08.01.2001, entrée en vigueur le 01.01.2001 - Etat au 01.05.2017 (en vigueur)
+Adopté le 08.01.2001, entrée en vigueur le 01.01.2001 - Etat au 01.01.2018 (en vigueur)
 
 RÈGLEMENT
 fixant les émoluments en matière administrative
@@ -326,6 +326,9 @@ al. 3 LProMin et art. 25 RLProMin)
 Fr. 200.-
 
 172.55.1
+
+R. émoluments en matière administrative
+
 cinématographique (avec visionnage du film)
 11. Dérogation à l'âge d'admission à une représentation
 cinématographique dans le cadre scolaire,
@@ -346,30 +349,27 @@ une
 représentation
 cinématographique
 
-R. émoluments en matière administrative
-
-Administration : procédure et émoluments
-
 Chapitre III
 
 Département des institutions et de la sécurité32
 
-Art. 3 1, 2, 10, 20, 26, 32
+Art. 3 1, 2, 10, 20, 26, 32, 37
 1
 
 Le Département des institutions et de la sécurité perçoit les émoluments suivants :
 A. Décisions du Conseil d'Etat
 1. Autorisation d'acquérir des immeubles ou des droits réels immobiliersFr. 65.- à Fr. 1500.accordés à des personnes morales étrangères au canton ou à des
 fondations ayant leur siège hors du canton
-B. Décisions, déclarations et autorisations délivrées par le département
+B. Décisions, déclarations et autorisations délivrées par le
+département
 1. Suspension ou révocation d'un arrêté d'expulsion
 Fr. 35.- à Fr. 190.2. Sauf-conduit délivré à une personne expulsée
-Fr. 20.- à Fr. 150.3. Démarches en vue de libération des liens d'allégeance à l'égard d'un paysFr. 40.- à Fr. 230.étranger
+Fr. 20.- à Fr. 150.3. Démarches en vue de libération des liens d'allégeance à l'égard d'unFr. 40.- à Fr. 230.pays étranger
 4. Attestation de nationalité
 Fr. 20.- à Fr. 50.5. Prononcé d'adoption
 Fr. 75.- à Fr. 750.6. Autorisation de changer de nom
 Fr. 150.- à Fr. 3000.7. Autorisation de changer de prénom
-Fr. 75.- à Fr. 1500.8. Rectification d'actes de l'état civil lorsque l'erreur n'est pas imputable àFr. 40.- à Fr. 950.l'officier de l'état civil
+Fr. 75.- à Fr. 1500.8. Rectification d'actes de l'état civil lorsque l'erreur n'est pas imputableFr. 40.- à Fr. 950.à l'officier de l'état civil
 9. Décision en matière d'état civil, en cas de procédure ou sur recoursFr. 65.- à Fr. 450.(art. 19 et 20 Ord. féd. du 1er juin 1953 A)
 10. Photocopie d'acte d'état civil
 Fr. 10.- à Fr. 35.11. Règlement de succession ou d'affaires particulières à l'étranger,Fr. 35.- à Fr. 150.plus 0,5 % du capital perçu par l'intermédiaire du département
@@ -377,132 +377,93 @@ Fr. 10.- à Fr. 35.11. Règlement de succession ou d'affaires particulières à 
 13. Recherches de personnes disparues (en sus des déboursés)
 Fr. 15.- à Fr. 65.14. Opérations de contrôle des habitants effectuées par la gendarmerie
 (art. 23 LCH C)
-a)
-enregistrement d'une déclaration d'arrivée ou de départ
-- Suisse
-Selon
+a) enregistrement d'une déclaration d'arrivée ou de départ
+- Suisse Selon
 règlement
 communal
 - étranger
-Fr. 6.b)
-délivrance d'une attestation d'établissement ou de séjour
-Fr. 12.c)
-renseignements au public
-Fr. 6.- à Fr. 20.15. ...
+Fr. 6.b) délivrance d'une attestation d'établissement ou de séjour
+Fr. 12.c) renseignements au public
+Fr. 6.à Fr. 20.15. ...
 16. ...
 17. ...
 18. ...
 19. Légalisation :
-a)
-actes de naissance, de mariage, de décès, de moeurs, de
-Fr. 15.domicile et de certificat médical
-b)
-autres pièces
+a) actes de naissance, de mariage, de décès, de moeurs, de domicile
+Fr. 15.et de certificat médical
+
+Administration : procédure et émoluments
+
+b) autres pièces
 Fr. 25.20. ...
 21. ...
 22. ...
 23. ...
 24. Presse :
-a)
-attestation pour inscription d'un journal ou périodique (loiFr. 25.- à Fr. 65.sur la presse D)
-b)
-modification de l'inscription
-Fr. 20.25. Naturalisation ordinaire
-a)
-Dossier individuel
-Fr. 350.b)
-Dossier de famille (couple avec ou sans enfant, un parent
-Fr. 450.avec un enfant ou plus)
-26. Naturalisation facilitée cantonale (art. 22, 25 et 53 LDCV E)
-a)
-Dossier individuel
-Fr. 200.b)
-Dossier de famille (couple avec ou sans enfant, un parent
-Fr. 300.-
-
-172.55.1
-
-172.55.1
-
-R. émoluments en matière administrative
-
-avec un enfant ou plus)
-27. Naturalisation de Confédérés
-a)
-Dossier individuel
-Fr. 100.- à Fr. 300.b)
-Dossier de famille (couple avec ou sans enfant, un parentFr. 200.- à Fr. 400.avec un enfant ou plus)
-28. Réintégration vaudoise, libération, acquisition et/ou perte d'une
-bourgeoisie sauf celle par effet de la loi
-a)
-Dossier individuel
-Fr. 100.- à Fr. 200.b)
-Dossier de famille (couple avec ou sans enfant, un parentFr. 200.- à Fr. 400.avec un enfant ou plus)
-29. Reprise de la procédure interrompue par le candidat pendant un an au
-Fr. 100.moins
-30. Dédoublement d'un dossier en cours de procédure
-Fr. 100.31. Attestation
-Fr. 25.- à Fr. 50.32. Examen des cas douteux de droit de cité (art. 47 de la loi sur le droit deFr. 105.- à Fr. 635.cité vaudois )
-33. Etablissement de déclaration relative aux données personnelles
-Fr. 25.- à Fr. 50.34. Décision statuant sur les plans d'aménagement du territoire et sur les
+a) attestation pour inscription d'un journal ou périodique (loi sur laFr. 25.- à Fr. 65.presse D)
+b) modification de l'inscription
+Fr. 20.25. ...
+26. ...
+27. ...
+28. ...
+29. ...
+30. ...
+31. ...
+32. ...
+33. ...
+34. Décision statuant sur les plans d'aménagement du territoire et sur les
 autres documents de référence d'aménagement du territoire
 Notification des décisions communales statuant sur les oppositionsFr. 250.- à Fr. 1500.dirigées contre les décisions du législatif communal selon les frais
 effectifs
 35. En matière de surveillance des fondations :
-a)
-Emolument annuel de surveillance (en fonction du total duFr. 330.- à Fr. 5500.bilan)
-b)
-Mise sous surveillance, approbation et modifications deFr. 330.- à Fr. 5500.statuts, transfert de siège, transfert de surveillance, y
-compris examen de projet de règlement
-c)
-Examen de règlements, de modification de règlements, deFr. 330.- à Fr. 5500.contrats, de conventions, approbation de règlement de
-liquidation partielle
-d)
-Liquidation totale (y compris examen du plan deFr. 330.- à Fr. 5500.répartition), dissolution, fusion, transfert de patrimoine (en
-fonction des fonds libres transférés ou concernés)
-e)
-Inscription, modification ou radiation d'une mention auFr. 330.- à Fr. 1000.registre de la prévoyance professionnelle
-f)
-Mesures propres à éliminer les insuffisances constatées etFr. 1'000.-à Fr. 4000.les frais qui lui sont liés
-g)
-Décisions diverses, décisions sur plainte
-Fr. 330.- à Fr. 5500.h)
-Demande de délai pour la remise des états financiersFr. 50.- à Fr. 500.annuels, rapports de l'organe de révision, rapports
-d'activité ou d'autres documents
-i)
-Dispense de l'obligation de désigner un organe de révision Fr. 500.- à Fr. 1000.j)
-Frais de rappel concernant les états financiers annuels,Fr. 300.- à Fr. 500.rapports de l'organe de révision, rapports d'activité ou
-d'autres documents
-k)
-Sommation concernant la remise des états financiersFr. 500.- à Fr. 1000.annuels, rapports de l'organe de révision, rapports
-d'activité ou d'autres documents (avec commination
-d'amende)
-l)
-Condamnation au versement d'amendes en cas deFr. 330.- à Fr. 4000.non-présentation des états financiers annuels, rapports de
-l'organe de révision, rapport d'activité ou d'autres
+a) Emolument annuel de surveillance (en fonction du total du bilan) Fr. 330.- à Fr. 5500.b) Mise sous surveillance, approbation et modifications de statuts,Fr. 330.- à Fr. 5500.transfert de siège, transfert de surveillance, y compris examen de
+projet de règlement
+c) Examen de règlements, de modification de règlements, deFr. 330.- à Fr. 5500.contrats, de conventions, approbation de règlement de liquidation
+partielle
+d) Liquidation totale (y compris examen du plan de répartition),Fr. 330.- à Fr. 5500.dissolution, fusion, transfert de patrimoine (en fonction des fonds
+libres transférés ou concernés)
+e) Inscription, modification ou radiation d'une mention au registre deFr. 330.- à Fr. 1000.la prévoyance professionnelle
+f) Mesures propres à éliminer les insuffisances constatées et les fraisFr. 1'000.- à Fr. 4000.qui lui sont liés
+g) Décisions diverses, décisions sur plainte
+Fr. 330.- à Fr. 5500.h) Demande de délai pour la remise des états financiers annuels,Fr. 50.- à Fr. 500.rapports de l'organe de révision, rapports d'activité ou d'autres
 documents
-m)
-Travaux administratifs (selon le temps requis)
+i) Dispense de l'obligation de désigner un organe de révision
+Fr. 500.- à Fr. 1000.j) Frais de rappel concernant les états financiers annuels, rapports deFr. 300.- à Fr. 500.l'organe de révision, rapports d'activité ou d'autres documents
+k) Sommation concernant la remise des états financiers annuels,Fr. 500.- à Fr. 1000.rapports de l'organe de révision, rapports d'activité ou d'autres
+documents (avec commination d'amende)
+l) Condamnation au versement d'amendes en cas de non-présentationFr. 330.- à Fr. 4000.des états financiers annuels, rapports de l'organe de révision,
+rapport d'activité ou d'autres documents
+m) Travaux administratifs (selon le temps requis)
 Fr. 100.- à Fr. 350.-/H
-n)
-Autres mesures relevant du droit de la surveillance (selonFr. 100.- à Fr. 350.-/H
-le temps requis)
-o)
-Frais liés à des demandes de renseignements, de liste deFr. 50.- à Fr. 500.-
+n) Autres mesures relevant du droit de la surveillance (selon le tempsFr. 100.- à Fr. 350.-/H
+requis)
+o) Frais liés à des demandes de renseignements, de liste deFr. 50.- à Fr. 500.fondations ou de copies de pièces
+36. Formules officielles agréées en matière de droit du bail à loyer :
+Fr. 200.37. Examen préalable des dossiers comprenant des logements destinés àFr. 100.- à Fr. 500.la reconnaissance d'utilité publique au sens de l'article 27 de la loi
 
 172.55.1
+
+172.55.1
+
+R. émoluments en matière administrative
+
+du 10 mai 2016 sur la préservation et la promotion du parc locatif
+(LPPPL)
+38. Reconnaissance d'utilité publique des logements (art. 27 LPPPL)
+Fr. 100.- à Fr. 500.39. Décisions administrtives liées au volet "préservation" de la LPPPL :
+a) Autorisation de travaux, ou de changement d'affectation
+Fr. 70.- à Fr. 1800.en procédure simplifiée ou d'aliénation d'appartement
+loués (art. 5 LPPPL)
+b) Dispense
+d'autorisation
+(procédure
+simplifiée
+Fr. 50.- à Fr. 280.art. 11 LPPPL) ou avis de principe de l'autorité
+cantonale
 
 Administration : procédure et émoluments
 
-fondations ou de copies de pièces
-36. Formules officielles agréées en matière de droit du bail à loyer :
-
-Fr. 200.-
-
-172.55.1
 Chapitre IV
-
-R. émoluments en matière administrative
 
 Département de la santé et de l'action sociale
 
@@ -564,8 +525,9 @@ c) ...
 d) nouvelle pharmacie (pour 5 ans)
 Fr. 200.-
 
-Administration : procédure et émoluments
+172.55.1
 
+172.55.1
 e) pharmacie, renouvellement ou changement de
 Fr. 150.pharmacien responsable (pour 5 ans)
 f) ...
@@ -624,18 +586,20 @@ Fr. 60.journée
 11. Autorisation de pratiquer la procréation médicalement
 Fr. 565.-
 
-172.55.1
-
-172.55.1
-assistée
-12. Autre autorisation ou inspection prévue par la législationFr. 200.à Fr. 1000.cantonale ou fédérale
-13. Autorisation liée à la mise en place d'un dispositifFr. 0.- à Fr. 3000.sanitaire lors de manifestations
-
 R. émoluments en matière administrative
 
 Administration : procédure et émoluments
 
+assistée
+12. Autre autorisation ou inspection prévue par la législationFr. 200.à Fr. 1000.cantonale ou fédérale
+13. Autorisation liée à la mise en place d'un dispositifFr. 0.- à Fr. 3000.sanitaire lors de manifestations
+
+172.55.1
+
+172.55.1
 Chapitre V
+
+R. émoluments en matière administrative
 
 Département de l'économie et du sport33
 
@@ -692,11 +656,9 @@ Fr. 50.32. Autorisation de commerce et de détention professionnelle d'animauxFr
 33. Autorisation pour détention d'animaux sauvages par des particuliers
 Fr. 50.-à Fr. 300.34. a) Autorisation pour exhibition ou exposition d'animaux dans des locauxFr. 50.-à Fr. 500.-
 
-172.55.1
+Administration : procédure et émoluments
 
 172.55.1
-
-R. émoluments en matière administrative
 
 publics (magasins, vitrines, etc.) ou sur la voie publique (épizooties et
 protection des animaux)
@@ -724,9 +686,10 @@ Pour toute demande relative à l'octroi d'autorisations visant à l'engagement d
 allant jusqu'au double des montants maximaux indiqués aux chiffres 11 à 23b ci-dessus peut être prélevé lorsque le service
 compétent se heurte à des difficultés particulières.
 
-Administration : procédure et émoluments
-
+172.55.1
 Chapitre VI
+
+R. émoluments en matière administrative
 
 Département des infrastructures
 
@@ -798,9 +761,7 @@ Fr. 2500.-
 
 172.55.1
 
-172.55.1
-
-R. émoluments en matière administrative
+Administration : procédure et émoluments
 
 l'adaptation des réservoirs et conduites
 17. Déplacements pour visions locales, inspectionsFr. 120.- par heure et
@@ -864,11 +825,10 @@ Pour toute décision sur recours prise par le Conseil d'Etat il est mis à la ch
 2
 L'article 13 ci-dessous est réservé.
 
-Administration : procédure et émoluments
-
+172.55.1
 Chapitre IX
 
-172.55.1
+R. émoluments en matière administrative
 
 Dispositions communes à tous les départements
 
@@ -934,9 +894,9 @@ l'émolument ou il sera délivré une quittance dont le double restera attaché 
 2
 Les estampilles et les carnets de quittances seront fournis par la Centrale d'achats de l'Etat de Vaud.
 
-172.55.1
+Administration : procédure et émoluments
 
-R. émoluments en matière administrative
+172.55.1
 
 3
 
@@ -958,7 +918,7 @@ Art. 18
 Les départements sont chargés de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2001.
 
 en vigueur
-Etat au 01.05.2017
+Etat au 01.01.2018
 
 Tableau des modifications ( RE-Adm )
 
@@ -1994,6 +1954,53 @@ Art.
 Alinéa(s)
 1 ch.8, ch.9,
 ch.9bis
+
+172.55.1-37
+Art.
+3
+
+En vigueur le
+
+modif. en
+bloc le 21.03.2018
+
+Alinéa(s)
+En vigueur le
+1 ch.25-ch.33
+
+172.55.1-38
+
+modif. en
+bloc le 03.10.2018
+
+Etat
+Modification
+
+(RA/FAO 06.04.2018)
+
+historique
+
+ev le 01.01.2018
+
+Etat
+Abrogation
+
+(RA/FAO 12.10.2018)
+
+(RA/FAO 06.04.2018)
+
+historique
+
+ev le 01.11.2018
+
+(RA/FAO 12.10.2018)
+Actes liés
+
+Art.
+3
+
+Alinéa(s)
+1
 
 En vigueur le
 
