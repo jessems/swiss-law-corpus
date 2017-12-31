@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "216.1"
 title: "Einführungsgesetz zum Schweizerischen Obligationenrecht"
 lang: "de"
-version: "2013-10-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/216.1/versions/1227/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/216.1/versions/1721/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20604"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Obligationenrecht
 
 (EG OR)
 
-Vom 28. August 2003 (Stand 1. Oktober 2013)
+Vom 28. August 2003 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -44,31 +44,31 @@ beschliesst:
 - a) kann bei gegebenem öffentlichen Interesse des Kantons oder mehrerer Gemeinden den Auflagenvollzug einer Schenkung verlangen oder eine Direktion damit beauftragen (Art. 246 Abs. 2 OR);
 - b) ist bei Rahmenmietverträgen zuständig für deren Allgemeinverbindlicherklärung und deren Aufhebung, sofern sich deren Geltungsbereich auf das Kantonsgebiet oder auf einen Teil dessen beschränkt (Art. 7 und Art. 14 BG über die Rahmenmietverträge und deren Allgemeinverbindlicherklärung[^6]);
 - c) ist zuständig für den Erlass oder für die Aufhebung der Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen (Art. 356 ff. OR), sofern sich deren Geltungsbereich auf das Kantonsgebiet oder auf einen Teil dessen beschränkt (Art. 20 BG über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen[^7]);
-- d) erlässt Normalarbeitsverträge (Art. 359 ff. OR);
+- d) \* erlässt Normalarbeitsverträge (Art. 359 ff. OR);[^8]
 - e) anerkennt eine Pfrundanstalt und genehmigt die für den Verpfründungsvertrag aufgestellten Bedingungen (Art. 522 Abs. 2 OR) und die Hausordnungen der Pfrundanstalten (Art. 524 Abs. 3 OR).
 
 ###### § 6 Direktionen
 
 <sup>1</sup> Die vom Regierungsrat bezeichnete Direktion
 
-- a) führt das Verfahren gemäss dem Bundesgesetz über die Rahmenmietverträge und deren Allgemeinverbindlicherklärung[^8] durch;
-- b) führt das Verfahren und die Massnahmen gemäss dem Bundesgesetz über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen[^9] durch;
-- c) \* erteilt Bewilligungen für die Gewährung und Vermittlung von Konsumkrediten für die private Nutzung (Art. 39 und 40 KKG[^10]);
-- d) erteilt Bewilligungen für den Handel mit Sprengmitteln und pyrotechnischen Gegenständen und überwacht deren Verkehr (Art. 10 ff. BG über explosionsgefährliche Stoffe[^11]);
-- e) vollzieht das Bundesgesetz über das Gewerbe der Reisenden[^12].
+- a) führt das Verfahren gemäss dem Bundesgesetz über die Rahmenmietverträge und deren Allgemeinverbindlicherklärung[^9] durch;
+- b) führt das Verfahren und die Massnahmen gemäss dem Bundesgesetz über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen[^10] durch;
+- c) \* erteilt Bewilligungen für die Gewährung und Vermittlung von Konsumkrediten für die private Nutzung (Art. 39 und 40 KKG[^11]);
+- d) erteilt Bewilligungen für den Handel mit Sprengmitteln und pyrotechnischen Gegenständen und überwacht deren Verkehr (Art. 10 ff. BG über explosionsgefährliche Stoffe[^12]);
+- e) vollzieht das Bundesgesetz über das Gewerbe der Reisenden[^13].
 
 ###### § 7 Ämter
 
 <sup>1</sup> Das Amt für Wirtschaft und Arbeit
 
 - a) erteilt Bewilligungen für die berufsmässige Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen im Ausland und führt die Aufsicht über die Vermittlungstätigkeit (Art. 406 c Abs. 1 OR);
-- b) ist zuständig für den Vollzug des Bundesgesetzes über die Heimarbeit[^13];
+- b) ist zuständig für den Vollzug des Bundesgesetzes über die Heimarbeit[^14];
 - c) erteilt die im Schweizerischen Handelsamtsblatt zu veröffentlichende Bewilligung zur Ausgabe von Warenpapieren an Lagerhaltende (Art. 482 OR);
 - d) büsst Lagerhaltende, die Warenpapiere ausstellen, ohne die gesetzliche Bewilligung zu besitzen (Art. 1155 OR).
 
-<sup>2</sup> Das Handelsregisteramt führt das Handelsregister für das ganze Kantonsgebiet (Art. 1 Abs. 1 und 2 HregV[^14]) und ist zuständig zur Ausfällung von Ordnungsbussen (Art. 2 HregV[^15]).
+<sup>2</sup> Das Handelsregisteramt führt das Handelsregister für das ganze Kantonsgebiet (Art. 1 Abs. 1 und 2 HregV[^15]) und ist zuständig zur Ausfällung von Ordnungsbussen (Art. 2 HregV[^16]).
 
-<sup>3</sup> Die Kantonstierärztin bzw. der Kantonstierarzt leitet das Vorverfahren bei der Gewährleistung im Viehhandel (Art. 5 VO betreffend das Verfahren bei der Gewährleistung im Viehhandel[^16]). \*
+<sup>3</sup> Die Kantonstierärztin bzw. der Kantonstierarzt leitet das Vorverfahren bei der Gewährleistung im Viehhandel (Art. 5 VO betreffend das Verfahren bei der Gewährleistung im Viehhandel[^17]). \*
 
 ###### § 8 Gemeinderat
 
@@ -182,7 +182,7 @@ beschliesst:
 
 ###### § 20 Strafbestimmung
 
-<sup>1</sup> Verstösse gegen die Vorschriften dieses Gesetzes werden gemäss Übertretungsstrafgesetz[^17] bestraft. Vorbehalten bleibt die Androhung von Bestrafung wegen Ungehorsams gemäss Art. 292 StGB[^18]. \*
+<sup>1</sup> Verstösse gegen die Vorschriften dieses Gesetzes werden gemäss Übertretungsstrafgesetz[^18] bestraft. Vorbehalten bleibt die Androhung von Bestrafung wegen Ungehorsams gemäss Art. 292 StGB[^19]. \*
 
 # 5. Schluss- und Übergangsbestimmungen
 
@@ -190,16 +190,16 @@ beschliesst:
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse aufgehoben, insbesondere:
 
-- a) das Gesetz betreffend die Einführung des Schweizerischen Obligationenrechts für den Kanton Zug vom 30. Juni 1938[^19];
-- b) Gesetz über den Markt- und Hausierverkehr sowie über den Gewerbebetrieb im Kanton Zug vom 22. August 1901[^20];
+- a) das Gesetz betreffend die Einführung des Schweizerischen Obligationenrechts für den Kanton Zug vom 30. Juni 1938[^20];
+- b) Gesetz über den Markt- und Hausierverkehr sowie über den Gewerbebetrieb im Kanton Zug vom 22. August 1901[^21];
 
-<sup>2</sup> Der Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen (Verwaltungsgebührentarif) vom 11.März 1974[^21] wird wie folgt geändert:[^22]
+<sup>2</sup> Der Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen (Verwaltungsgebührentarif) vom 11.März 1974[^22] wird wie folgt geändert:[^23]
 
-<sup>3</sup> Das Gesetz über die öffentliche Beurkundung und die Beglaubigung in Zivilsachen vom 3. Juni 1946[^23] wird wie folgt geändert:[^24]
+<sup>3</sup> Das Gesetz über die öffentliche Beurkundung und die Beglaubigung in Zivilsachen vom 3. Juni 1946[^24] wird wie folgt geändert:[^25]
 
 ###### § 22 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung[^25]. Es tritt am 1. Januar 2004 in Kraft.
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung[^26]. Es tritt am 1. Januar 2004 in Kraft.
 
 GS 27, 837
 
@@ -225,6 +225,7 @@ GS 27, 837
 | 26.08.2010 | 01.01.2011 | § 10d | eingefügt | GS 30, 619 |
 | 26.08.2010 | 01.01.2011 | § 10e | eingefügt | GS 30, 619 |
 | 23.05.2013 | 01.10.2013 | § 20 Abs. 1 | geändert | GS 2013/052 |
+| 28.11.2017 | 01.01.2018 | § 5 Abs. 2, d) | geändert | GS 2017/075 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -235,6 +236,7 @@ GS 27, 837
 | § 2 | 26.08.2010 | 01.01.2011 | aufgehoben | GS 30, 619 |
 | § 3 | 26.08.2010 | 01.01.2011 | aufgehoben | GS 30, 619 |
 | § 4 | 26.08.2010 | 01.01.2011 | aufgehoben | GS 30, 619 |
+| § 5 Abs. 2, d) | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 6 Abs. 1, c) | 30.11.2006 | 01.01.2008 | geändert | GS 29, 67 |
 | § 7 Abs. 3 | 11.11.2008 | 01.01.2009 | geändert | GS 29, 959 |
 | § 9 | 26.08.2010 | 01.01.2011 | aufgehoben | GS 30, 619 |
@@ -256,21 +258,22 @@ GS 27, 837
 [^5]: BGS 161.1
 [^6]: SR 221.213.15
 [^7]: SR 221.215.311
-[^8]: SR 221.213.15
-[^9]: SR 221.215.311
-[^10]: SR 221.214.1
-[^11]: SR 941.41
-[^12]: SR 943.1
-[^13]: SR 822.31
-[^14]: SR 221.411
+[^8]: Delegation an die Volkswirtschaftsdirektion für die Änderung von Normalarbeitsverträgen Landwirtschaft und Privathaushalt (§ 6 Abs. 1 Ziff. 2 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^9]: SR 221.213.15
+[^10]: SR 221.215.311
+[^11]: SR 221.214.1
+[^12]: SR 941.41
+[^13]: SR 943.1
+[^14]: SR 822.31
 [^15]: SR 221.411
-[^16]: SR 221.211.22
-[^17]: BGS 312.1
-[^18]: SR 311.0
-[^19]: GS 13, 577 (BGS 216.1)
-[^20]: GS 9, 23 (BGS 942.23)
-[^21]: GS 20, 403 (BGS 641.1)
-[^22]: Die Änderungen sind im Verwaltungsgebührentarif publiziert.
-[^23]: GS 15, 387 (BGS 223.1)
-[^24]: Die Änderung ist im Beurkundungsgesetz publiziert.
-[^25]: BGS 111.1
+[^16]: SR 221.411
+[^17]: SR 221.211.22
+[^18]: BGS 312.1
+[^19]: SR 311.0
+[^20]: GS 13, 577 (BGS 216.1)
+[^21]: GS 9, 23 (BGS 942.23)
+[^22]: GS 20, 403 (BGS 641.1)
+[^23]: Die Änderungen sind im Verwaltungsgebührentarif publiziert.
+[^24]: GS 15, 387 (BGS 223.1)
+[^25]: Die Änderung ist im Beurkundungsgesetz publiziert.
+[^26]: BGS 111.1
