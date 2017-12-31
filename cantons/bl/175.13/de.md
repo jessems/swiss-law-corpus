@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "175.13"
 title: "Verordnung über Abschluss und Vollzug privatrechtlicher Verträge"
 lang: "de"
-version: "2016-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/175.13/versions/2020/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/175.13/versions/2024/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3791"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über Abschluss und Vollzug privatrechtlicher Verträge
 
-Vom 17.06.2008 (Stand 01.07.2016)
+Vom 17.06.2008 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft
 
@@ -70,9 +70,11 @@ beschliesst:
 
 <sup>6</sup> Bei Unsicherheiten sind Vertragsentwürfe durch die zuständige Rechtsabteilung überprüfen zu lassen. Die Direktionen bzw. die Geschäftsleitung des Kantonsgerichts können bestimmen, dass in weiteren Fällen oder generell Vertragsentwürfe durch die zuständige Rechtsabteilung zu überprüfen sind.
 
-###### § 4 Budgetkonformität
+###### § 4 Finanzhaushaltsrechtliche Konformität \*
 
-<sup>1</sup> Der Vertragsabschluss setzt voraus, dass der Finanzbedarf über einen rechtskräftigen Verpflichtungskredit oder einen rechtskräftigen Voranschlagskredit vollständig abgedeckt ist.
+<sup>1</sup> Der Vertragsabschluss setzt voraus, dass für die mit dem Vertrag verbundene Ausgabe eine Rechtsgrundlage, ein Budgetkredit und eine Ausgabenbewilligung bestehen. \*
+
+<sup>2</sup> Bei Ausgaben in den Zuständigkeiten der Direktionen und der Landeskanzlei kann die Ausgabenbewilligung mittels Unterzeichnung des Vertrags erfolgen. \*
 
 ###### § 5 Vertragsinhalt
 
@@ -197,6 +199,9 @@ GS 36.0704
 | 28.06.2016 | 01.07.2016 | § 9 Abs. 1 | geändert | GS 2016.027 |
 | 28.06.2016 | 01.07.2016 | § 9 Abs. 3 | geändert | GS 2016.027 |
 | 28.06.2016 | 01.07.2016 | § 9 Abs. 4 | geändert | GS 2016.027 |
+| 14.11.2017 | 01.01.2018 | § 4 | Titel geändert | GS 2017.064 |
+| 14.11.2017 | 01.01.2018 | § 4 Abs. 1 | geändert | GS 2017.064 |
+| 14.11.2017 | 01.01.2018 | § 4 Abs. 2 | eingefügt | GS 2017.064 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -218,6 +223,9 @@ GS 36.0704
 | § 3 Abs. 2, Bst. e. | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.027 |
 | § 3 Abs. 3 | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
 | § 3 Abs. 4 | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
+| § 4 | 14.11.2017 | 01.01.2018 | Titel geändert | GS 2017.064 |
+| § 4 Abs. 1 | 14.11.2017 | 01.01.2018 | geändert | GS 2017.064 |
+| § 4 Abs. 2 | 14.11.2017 | 01.01.2018 | eingefügt | GS 2017.064 |
 | § 5 Abs. 1, Bst. k. | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
 | § 6 Abs. 3 | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.027 |
 | § 8 Abs. 2 | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
