@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "862.1"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/125890/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/125894/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22539"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ vorgesehenen Zwecke verwendet werden.
 § 3 a.7 Die Anstalt wird nach wirtschaftlichen Grundsätzen selbst- Geschäftsführung
 tragend, jedoch nicht gewinnorientiert geführt.
 
-1. 7. 11 - 73
+1. 1. 18 - 99
 
 1
 
@@ -92,14 +92,15 @@ b. Zuständigkeit
 7. der Erlass von Bestimmungen über das Personalwesen im Rahmen
 des Personalgesetzes sowie von Bestimmungen über das Haushaltswesen,
 8. die Festlegung der Anlagerichtlinien und der Vermögensverwaltung,
-9. die Verabschiedung des Voranschlags zur Kenntnisgabe an den
-Regierungsrat,
+
 2
 
 Gesetz über die Gebäudeversicherung (GebVG)
 
 862.1
 
+9. die Verabschiedung des Voranschlags zur Kenntnisgabe an den
+Regierungsrat,
 10. die Verabschiedung des Geschäftsberichts und der Jahresrechnung
 zuhanden des Kantonsrates,
 11. der Abschluss von Verträgen über Zusammenschlüsse sowie Beteiligungen, Rückversicherungen und Schadenpools,
@@ -119,33 +120,33 @@ Anstaltsorganen unabhängige Kontrollstelle.
 unter Anlehnung an die Bestimmungen des Obligationenrechts über
 besonders ausgewiesene Revisoren.
 § 9 a.7 1 Die Anstalt erhält von den Gemeinden, den Grundbuch- Weitergabe
-und Vermessungsämtern sowie den kantonalen Amtsstellen diejenigen von Daten
-Personen-, Eigentums-, Grundstücks- und Vermessungsdaten, welche
-sie für die Erfüllung ihrer gesetzlichen Aufgaben benötigt.
-2 Die Anstalt teilt den Gemeinden, den Grundbuch- und Vermessungsämtern sowie den kantonalen Amtsstellen diejenigen Daten mit,
-welche diese für die Erfüllung ihrer gesetzlichen Aufgaben benötigen.
+ämtern und Nachführungsstellen der amtlichen Vermessung15 sowie von Daten
+den kantonalen Amtsstellen diejenigen Personen-, Eigentums-, Grundstücks- und Vermessungsdaten, welche sie für die Erfüllung ihrer gesetzlichen Aufgaben benötigt.
+2 Die Anstalt teilt den Gemeinden, den Grundbuchämtern und
+Nachführungsstellen der amtlichen Vermessung15 sowie den kantonalen Amtsstellen diejenigen Daten mit, welche diese für die Erfüllung
+ihrer gesetzlichen Aufgaben benötigen.
 
 III. Versicherungspflicht
 § 10. Sämtliche Gebäude im Kanton sind bei der Anstalt zu ver- Obligatorische
 Versicherung
 sichern.
-§ 11. Nicht versichert werden
-Nichtaufnahme
-die
-Gebäude, deren Versicherungswert den in den Vollzugsvorschrif- in
-Versicherung
-ten festgesetzten Minimalbetrag nicht erreicht,
-2. Gebäude, die nicht als Dauereinrichtungen erstellt wurden, wie
-Baubaracken, Festhütten, Marktbuden.
-1.8
 
-1. 7. 11 - 73
+1. 1. 18 - 99
 
 3
 
 862.1
+Nichtaufnahme
+in die
+Versicherung
 
 Gesetz über die Gebäudeversicherung (GebVG)
+
+§ 11. Nicht versichert werden
+Gebäude, deren Versicherungswert den in den Vollzugsvorschriften festgesetzten Minimalbetrag nicht erreicht,
+2. Gebäude, die nicht als Dauereinrichtungen erstellt wurden, wie
+Baubaracken, Festhütten, Marktbuden.
+1.8
 
 Ausschluss
 von der
@@ -193,20 +194,18 @@ Versicherung
 § 17. 1 Versicherungspflicht und Versicherung erlöschen bei Totalschaden oder bei Abbruch des Gebäudes.
 2 Das Erlöschen der Versicherung wegen Ausschlusses bleibt vorbehalten.
 
-IV. Versicherte Schäden
-Feuerschäden
-
-§ 18. 1 Die Gebäude sind versichert gegen Schäden, die entstanden sind durch:
-1. Feuer, Rauch oder Hitze,
-2. elektrische Energie,
-3. Blitzschlag mit oder ohne Zündung,
-
 4
 
 Gesetz über die Gebäudeversicherung (GebVG)
 
 862.1
 
+IV. Versicherte Schäden
+§ 18. 1 Die Gebäude sind versichert gegen Schäden, die entstan- Feuerschäden
+den sind durch:
+1. Feuer, Rauch oder Hitze,
+2. elektrische Energie,
+3. Blitzschlag mit oder ohne Zündung,
 4. Explosion und Sprengung, bei letzterer nur, soweit von einem Dritten ein Ersatz nicht erhältlich ist,
 5. abstürzende Luftfahrzeuge und andere Flugkörper oder Luftfracht, soweit von einem Dritten ein Ersatz nicht erhältlich ist.
 2 Nicht versichert sind Sengschäden, die nicht auf ein versichertes
@@ -231,21 +230,23 @@ schlechten Baugrundes, unfachgemässer oder unsolider Bauausführung oder Abdich
 Medvedev-Sponheuer-Karnik (1964) erreicht.
 2 Diese Schäden werden ausschliesslich aus einem besonderen
 Fonds der Anstalt gedeckt.8
+
+1. 1. 18 - 99
+
+5
+
+862.1
+
+Gesetz über die Gebäudeversicherung (GebVG)
+
 3 Zur Äufnung des Fonds wird von den Versicherten jährlich ein
 Zuschlag zur ordentlichen Prämie von 0,05‰ der Versicherungssumme
 erhoben.
 4 Erreicht der Fonds die Höhe von 0,6‰ des Versicherungskapitals,
 wird die Äufnung eingestellt.
 
-1. 7. 11 - 73
-
-5
-
-862.1
 Schäden infolge
 ausserordentlicher Ereignisse
-
-Gesetz über die Gebäudeversicherung (GebVG)
 
 § 22. Nicht versichert sind Schäden an Gebäuden, die unmittelbar oder mittelbar durch Veränderung der Atomkernstruktur, Überschallknall, Massnahmen oder Übungen des Militärs oder von Zivilschutzorganisationen, Neutralitätsverletzungen, bürgerkriegsähnliche
 oder kriegerische Ereignisse verursacht werden.
@@ -290,20 +291,15 @@ Teilschaden
 
 § 26. Hat sich der Wert eines Gebäudes nach der Schätzung infolge Teilabbruchs oder Teilschadens erheblich vermindert, so werden
 die Versicherungswerte entsprechend herabgesetzt.
-
-c. Bei Änderung
-der Baukosten
-
-§ 27. Ändern sich die Baukosten erheblich, passt die Anstalt die
-Versicherungswerte ohne neue Schätzung für alle Gebäude dem neuen
-Stand der Baukosten an.
-
 6
 
 Gesetz über die Gebäudeversicherung (GebVG)
 
 862.1
 
+§ 27. Ändern sich die Baukosten erheblich, passt die Anstalt die c. Bei Änderung
+Versicherungswerte ohne neue Schätzung für alle Gebäude dem neuen der Baukosten
+Stand der Baukosten an.
 § 28. 1 Bei in Ausführung begriffenen Bauten gelten die veran- d. Bei in
 Ausführung
 schlagten Baukosten als Versicherungswert.
@@ -321,9 +317,9 @@ Bauten
 genommen.
 § 30. Die Kreisschätzer erstellen über die Schätzung ein Proto- Schätzungsprotokoll
 koll.
-§ 31.10 Die Anstalt eröffnet dem Versicherten das Ergebnis der Mitteilung
-Schätzung schriftlich und teilt es dem Gemeinderat und dem Grund- des Schätzungsergebnisses
-buchamt schriftlich mit.
+§ 31.15 Die Anstalt eröffnet dem Versicherten das Ergebnis der Mitteilung
+Schätzung schriftlich und teilt es der Gemeinde und dem Grundbuch- des Schätzungsergebnisses
+amt schriftlich oder in elektronischer Form mit.
 § 32. 1 Der Eigentümer trägt die Kosten von Neu- und Einzel- Schätzungskosten
 schätzungen.
 2 Revisionsschätzungen und Schätzungen, die von der Anstalt veranlasst werden, sind kostenlos.
@@ -342,14 +338,8 @@ sichert.
 rungen an bestehenden Bauten sind entsprechend dem Baufortschritt steigendem
 Wert
 versichert.
-§ 38. 1 Der Versicherte hat der Anstalt alle Gefahrerhöhungen, Pflichten des
-die für das Versicherungsverhältnis von Bedeutung sein können, innert Versicherten
-a. GefahrMonatsfrist zu melden.
-erhöhung und
-2 Hat der Versicherte die Meldung unterlassen, fordert die Anstalt
--verminderung
-die ihr entgangenen Prämien nach. Erfolgte die Unterlassung grobfahrlässig, kann die Anstalt die Schadenvergütung kürzen oder ablehnen.
-1. 7. 11 - 73
+
+1. 1. 18 - 99
 
 7
 
@@ -357,6 +347,16 @@ die ihr entgangenen Prämien nach. Erfolgte die Unterlassung grobfahrlässig, ka
 
 Gesetz über die Gebäudeversicherung (GebVG)
 
+Pflichten des
+Versicherten
+a. Gefahrerhöhung und
+-verminderung
+
+§ 38. 1 Der Versicherte hat der Anstalt alle Gefahrerhöhungen,
+die für das Versicherungsverhältnis von Bedeutung sein können, innert
+Monatsfrist zu melden.
+2 Hat der Versicherte die Meldung unterlassen, fordert die Anstalt
+die ihr entgangenen Prämien nach. Erfolgte die Unterlassung grobfahrlässig, kann die Anstalt die Schadenvergütung kürzen oder ablehnen.
 3 Bei Gefahrverminderung sind die Prämien auf den Zeitpunkt zu
 berichtigen, in dem der Eigentümer der Anstalt die Änderung schriftlich mitgeteilt hat.
 
@@ -390,19 +390,19 @@ Prämienbemessung
 § 42. 1 Die Prämien sind so anzusetzen, dass die Einnahmen ausreichen, um die Schäden zu vergüten, den Reservefonds angemessen
 zu äufnen, die gesetzlichen Beiträge an die Kosten des Feuerlösch- und
 Feuerwehrwesens zu leisten und die Verwaltungskosten zu decken.
-2 Bei gutem Geschäftsgang können Prämienrückerstattungen erfolgen; diese werden in der Regel mit der Prämie für das Folgejahr verrechnet.7
 
-Brandschutzabgabe
-
-§ 42 a.7 1 Die Gebäudeeigentümer entrichten nebst der Versicherungsprämie eine zweckgebundene Abgabe zur Finanzierung der staatlichen Brandschutzaufgaben.
-2 Die Abgabe beträgt höchstens zehn Rappen je tausend Franken
-Versicherungssumme des Gebäudes.
 8
 
 Gesetz über die Gebäudeversicherung (GebVG)
 
 862.1
 
+2 Bei gutem Geschäftsgang können Prämienrückerstattungen erfolgen; diese werden in der Regel mit der Prämie für das Folgejahr verrechnet.7
+
+§ 42 a.7 1 Die Gebäudeeigentümer entrichten nebst der Versiche- Brandschutzrungsprämie eine zweckgebundene Abgabe zur Finanzierung der staat- abgabe
+lichen Brandschutzaufgaben.
+2 Die Abgabe beträgt höchstens zehn Rappen je tausend Franken
+Versicherungssumme des Gebäudes.
 § 43.8 Die Anstalt setzt die einheitliche Grundprämie fest. Es Einheitsprämie
 können Selbstbehalte vorgesehen und die Prämien entsprechend er- a. Grundprämie
 mässigt werden.
@@ -425,17 +425,7 @@ des Versicherungskapitals erreicht hat.
 Versicherungskapitals übersteigt. Dabei werden die mittlere Jahresschadenbelastung, die Entwicklung im Elementarschadenbereich und
 der bisherige Prämienverlauf berücksichtigt.
 
-VII. Ermittlung des Schadens
-§ 48. 1 Der Eigentümer ist verpflichtet, den Eintritt eines Schaden- Schadenereignisses im Bezirk Zürich der Anstalt und in den übrigen Bezirken meldung
-dem Statthalteramt unverzüglich zu melden.
-2 Wird der Schaden schuldhaft später als 20 Tage nach dem Schadenereignis gemeldet, kann die Anstalt die Entschädigung kürzen.
-3 Der Entschädigungsanspruch erlischt in jedem Fall, wenn der
-Schaden nicht innert eines Jahres seit dem Schadenereignis gemeldet
-wird.
-§ 49. 1 Der Eigentümer ist verpflichtet, nach Eintritt eines Scha- Rettungspflicht
-denfalls alle zumutbaren Massnahmen zu treffen, um den Schaden
-möglichst klein zu halten.
-1. 7. 11 - 73
+1. 1. 18 - 99
 
 9
 
@@ -443,6 +433,20 @@ möglichst klein zu halten.
 
 Gesetz über die Gebäudeversicherung (GebVG)
 
+VII. Ermittlung des Schadens
+Schadenmeldung
+
+§ 48. 1 Der Eigentümer ist verpflichtet, den Eintritt eines Schadenereignisses im Bezirk Zürich der Anstalt und in den übrigen Bezirken
+dem Statthalteramt unverzüglich zu melden.
+2 Wird der Schaden schuldhaft später als 20 Tage nach dem Schadenereignis gemeldet, kann die Anstalt die Entschädigung kürzen.
+3 Der Entschädigungsanspruch erlischt in jedem Fall, wenn der
+Schaden nicht innert eines Jahres seit dem Schadenereignis gemeldet
+wird.
+
+Rettungspflicht
+
+§ 49. 1 Der Eigentümer ist verpflichtet, nach Eintritt eines Schadenfalls alle zumutbaren Massnahmen zu treffen, um den Schaden
+möglichst klein zu halten.
 2 Unterlässt er dies, ist die Anstalt berechtigt, die Entschädigung
 um den Betrag zu kürzen, um den sie sich bei Erfüllung dieser Pflicht
 vermindert hätte.
@@ -478,30 +482,23 @@ b. Teilschäden
 c. Proportionalregel
 
 § 53. Bei Total- und Teilschäden ist der Schaden nach dem Verhältnis des tatsächlichen Versicherungswertes des beschädigten Gebäudeteils zur Versicherungssumme des ganzen Gebäudes zu ermitteln.
-
-Schätzungsorgane
-
-§ 54. 1 Kleinere Schäden werden von einem Kreisschätzer, mittlere Schäden von einem Kreisschätzer und dem Statthalter und grosse
-Schäden von der Schätzungskommission abgeschätzt, die aus dem
-Statthalter als Obmann und zwei Kreisschätzern besteht.
-2 . . .11
-
-Abschätzungsbericht
-
-§ 55. Über die Schadenabschätzung erstellen die Schätzungsorgane einen Bericht.
-
-Eröffnung der
-Abschätzung
-
-§ 56.10 1 Die Schätzungsorgane geben dem Versicherten vom Abschätzungsergebnis Kenntnis.
-2 Die Anstalt eröffnet dem Versicherten schriftlich, in welchem
-Umfang sie das Abschätzungsergebnis anerkennt.
 10
 
 Gesetz über die Gebäudeversicherung (GebVG)
 
 862.1
 
+§ 54. 1 Kleinere Schäden werden von einem Kreisschätzer, mitt- Schätzungslere Schäden von einem Kreisschätzer und dem Statthalter und grosse organe
+Schäden von der Schätzungskommission abgeschätzt, die aus dem
+Statthalter als Obmann und zwei Kreisschätzern besteht.
+2 . . .11
+§ 55. Über die Schadenabschätzung erstellen die Schätzungs- Abschätzungsbericht
+organe einen Bericht.
+§ 56.10 1 Die Schätzungsorgane geben dem Versicherten vom Ab- Eröffnung der
+Abschätzung
+schätzungsergebnis Kenntnis.
+2 Die Anstalt eröffnet dem Versicherten schriftlich, in welchem
+Umfang sie das Abschätzungsergebnis anerkennt.
 § 57. Die Schadenabschätzungen sind in der Regel kostenlos.
 
 Abschätzungskosten
@@ -519,33 +516,38 @@ Anstalt den ermittelten Schaden am Tage des Schadenereignisses entsprechend dem 
 § 60. Bei Wiederherstellung eines total zerstörten Gebäudes ver- Totalschäden
 gütet die Anstalt den Versicherungswert des Gebäudes.
 a. Wiederherstellung
-1
 
-§ 61.
-Ist ein total zerstörtes Gebäude innert zwei Jahren, seit b. NichtwiederEintritt des Schadens, nicht ungefähr am gleichen Standort und mit herstellung
+§ 61. 1 Ist ein total zerstörtes Gebäude innert zwei Jahren, seit b. NichtwiederEintritt des Schadens, nicht ungefähr am gleichen Standort und mit herstellung
 derselben Zweckbestimmung mindestens im Rohbau wiederhergestellt worden, so wird nur der Verkehrswert vergütet, sofern dieser
 niedriger ist als der Versicherungswert.
 2 Wird die Wiederherstellung aus öffentlich-rechtlichen Gründen
 verzögert, beginnt die Wiederherstellungsfrist erst nach deren Wegfall
 zu laufen.
-3 In begründeten Fällen kann die Anstalt die Wiederherstellungsfrist um höchstens zwei Jahre verlängern.
-§ 62. Wird das Gebäude teilweise wiederhergestellt, bemisst sich c. Teilweise
-Wiederdie Vergütung für den nicht wiederhergestellten Teil nach § 61.
-herstellung
 
-§ 63. 1 Bei Teilschäden gelten die Vorschriften über Totalschäden Teilschäden
-sinngemäss.
-2 Bei Teilschäden gilt ein Gebäude als wiederhergestellt, wenn alle
-Schäden behoben sind.
-3 Für Schäden, die nur mit unverhältnismässig hohen Kosten behoben werden können, wie beispielsweise Risse oder blosse Schönheitsfehler, kann eine angemessene Minderwertentschädigung ausgerichtet
-werden.
-1. 7. 11 - 73
+1. 1. 18 - 99
 
 11
 
 862.1
 
 Gesetz über die Gebäudeversicherung (GebVG)
+
+3 In begründeten Fällen kann die Anstalt die Wiederherstellungsfrist um höchstens zwei Jahre verlängern.
+
+c. Teilweise
+Wiederherstellung
+
+§ 62. Wird das Gebäude teilweise wiederhergestellt, bemisst sich
+die Vergütung für den nicht wiederhergestellten Teil nach § 61.
+
+Teilschäden
+
+§ 63. 1 Bei Teilschäden gelten die Vorschriften über Totalschäden
+sinngemäss.
+2 Bei Teilschäden gilt ein Gebäude als wiederhergestellt, wenn alle
+Schäden behoben sind.
+3 Für Schäden, die nur mit unverhältnismässig hohen Kosten behoben werden können, wie beispielsweise Risse oder blosse Schönheitsfehler, kann eine angemessene Minderwertentschädigung ausgerichtet
+werden.
 
 Wiederaufbauverbot
 
@@ -576,36 +578,33 @@ Gebäude betreffen, ausgenommen bei Abbruchobjekten. Bei Totalschäden dürfen f
 Stützen,
 3. die Schäden an Gebäuden, Bäumen und Einfriedungen, die bei der
 Schadenbekämpfung entstanden sind,
-4. den allfälligen Ertragsausfall bei Abbruchobjekten vom Schadeneintritt bis zum Zeitpunkt des vorgesehenen Abbruchs, sofern auf
-die Instandstellung des Gebäudes verzichtet wird, längstens jedoch
-während zwei Jahren.
-§ 67. Geringfügige Schäden werden nicht vergütet.
 
-Bagatellschäden
-Selbstbehalt
-
-§ 68. Bei Elementar- und Erdbebenschäden hat der Versicherte
-einen Teil des Schadens selbst zu tragen.
-
-Verweigerung
-der
-Entschädigung
-
-§ 69. Hat der Versicherte den Schaden vorsätzlich herbeigeführt,
-entfällt ihm gegenüber die Entschädigungspflicht der Anstalt.
-
-Kürzung der
-Entschädigung
-
-§ 70. Die Entschädigung wird nach dem Verschulden des Versicherten gekürzt, wenn
-1. der Versicherte den Schaden grobfahrlässig verursacht oder die zur
-Schadenverhütung erforderlichen Massnahmen grobfahrlässig unterlassen hat,
 12
 
 Gesetz über die Gebäudeversicherung (GebVG)
 
 862.1
 
+4. den allfälligen Ertragsausfall bei Abbruchobjekten vom Schadeneintritt bis zum Zeitpunkt des vorgesehenen Abbruchs, sofern auf
+die Instandstellung des Gebäudes verzichtet wird, längstens jedoch
+während zwei Jahren.
+§ 67. Geringfügige Schäden werden nicht vergütet.
+
+Bagatellschäden
+
+§ 68. Bei Elementar- und Erdbebenschäden hat der Versicherte Selbstbehalt
+einen Teil des Schadens selbst zu tragen.
+§ 69. Hat der Versicherte den Schaden vorsätzlich herbeigeführt, Verweigerung
+der
+entfällt ihm gegenüber die Entschädigungspflicht der Anstalt.
+
+Entschädigung
+
+§ 70. Die Entschädigung wird nach dem Verschulden des Ver- Kürzung der
+Entschädigung
+sicherten gekürzt, wenn
+1. der Versicherte den Schaden grobfahrlässig verursacht oder die zur
+Schadenverhütung erforderlichen Massnahmen grobfahrlässig unterlassen hat,
 2. eine Person, die mit dem Versicherten in Hausgemeinschaft lebt
 oder für deren Handlungen er haftbar ist, den Schaden vorsätzlich
 oder grobfahrlässig verursacht hat, sofern sich der Versicherte bei
@@ -624,22 +623,8 @@ lässig verursacht worden, gehen die Schadenersatzansprüche des Versicherten au
 Anstalt ist nach den Bestimmungen des Obligationsrechts zum Rückgriff auf den Verantwortlichen berechtigt.
 2 Der Versicherte ist für jede Handlung verantwortlich, durch die er
 dieses Recht der Anstalt schuldhaft schmälert.
-§ 73. 1 Werden nachträglich Tatsachen bekannt, welche die Ver- Rückforderung
-weigerung oder Kürzung der Entschädigung begründet hätten, so
-kann die Anstalt eine entsprechende Rückforderung geltend machen.
-2 Der Rückforderungsanspruch erlischt ein Jahr nach Bekanntwerden dieser Tatsachen, in jedem Fall aber mit Ablauf von zehn Jahren
-nach der Schadenersatzleistung.
-§ 74. Im Strafverfahren gegen den Verursacher des Schadens hat Rechtsstellung
-der Anstalt im
-die Anstalt die Stellung eines Geschädigten.
-Strafverfahren
-gegen den
-Schadenverursacher
 
-IX. Rechtsschutz
-§ 75.13
-
-1. 7. 11 - 73
+1. 1. 18 - 99
 
 13
 
@@ -647,6 +632,24 @@ IX. Rechtsschutz
 
 Gesetz über die Gebäudeversicherung (GebVG)
 
+Rückforderung
+
+§ 73. 1 Werden nachträglich Tatsachen bekannt, welche die Verweigerung oder Kürzung der Entschädigung begründet hätten, so
+kann die Anstalt eine entsprechende Rückforderung geltend machen.
+2 Der Rückforderungsanspruch erlischt ein Jahr nach Bekanntwerden dieser Tatsachen, in jedem Fall aber mit Ablauf von zehn Jahren
+nach der Schadenersatzleistung.
+
+Rechtsstellung
+der Anstalt im
+Strafverfahren
+gegen den
+Schadenverursacher
+
+§ 74. Im Strafverfahren gegen den Verursacher des Schadens hat
+die Anstalt die Stellung eines Geschädigten.
+
+IX. Rechtsschutz
+§ 75.13
 Versicherungsbereich
 
 § 76.12 Gegen Anordnungen der Anstalt im Versicherungsbereich
@@ -684,12 +687,15 @@ Rechts
 § 46 wie folgt geändert:
 § 194 lit. a. Zugunsten der Gebäudeversicherungsanstalt für die
 Versicherungsprämien (§ 46 Abs. 3 des Gesetzes über die Gebäudeversicherung).
+14
 
-Verhältnis
-zum bisherigen
+Gesetz über die Gebäudeversicherung (GebVG)
+
+862.1
+
+§ 82. 1 Die aufgrund des bisherigen Gesetzes ermittelten Zeit- Verhältnis
+werte gelten bis zu einer Umrechnung der Schätzungsprotokolle auf zum bisherigen
 Recht
-
-§ 82. 1 Die aufgrund des bisherigen Gesetzes ermittelten Zeitwerte gelten bis zu einer Umrechnung der Schätzungsprotokolle auf
 die Neuwerte.
 2 Die bisherige Abgrenzung zwischen Gebäude und Fahrhabe
 bleibt bis zu einer Neuschätzung des Gebäudes bestehen.
@@ -698,13 +704,6 @@ sind, werden nach dem bisherigen Recht erledigt.
 4 Solange der Erdbebenfonds die Höhe von 10 Mio. Franken nicht
 erreicht hat, werden allfällige Erdbebenschäden bis zu diesem Betrag
 aus der Betriebsrechnung bezahlt.
-
-14
-
-Gesetz über die Gebäudeversicherung (GebVG)
-
-862.1
-
 § 83. 1 Dieses Gesetz tritt, sofern die Stimmberechtigten es anneh- Inkrafttreten
 men, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses
 über die Erwahrung auf den vom Regierungsrat zu bestimmenden
@@ -728,7 +727,19 @@ LS 175.2.
 2000 (OS 55, 338).
 10 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
-11 Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+2
+
+1. 1. 18 - 99
+
+15
+
+862.1
+
+11
+
+Gesetz über die Gebäudeversicherung (GebVG)
+
+Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
 12 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2011.
@@ -736,8 +747,6 @@ LS 175.2.
 1. Juli 2011.
 14 Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und
 der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Juli 2011.
-2
+15 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
 
-1. 7. 11 - 73
-
-15
+16
