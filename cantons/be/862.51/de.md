@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "862.51"
 title: "Verordnung über die Betreuung und Pflege von Personen in Heimen und privaten Haushalten"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/101922/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/101924/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19810"
 format: "pdf"
 ---
@@ -16,10 +16,11 @@ format: "pdf"
 Verordnung
 über die Betreuung und Pflege von Personen in Heimen und privaten
 Haushalten (Heimverordnung; HEV)
-vom 18.09.1996 (Stand 01.01.2017)
+vom 18.09.1996 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 65 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG1)),
+gestützt auf Artikel 65 des Gesetzes vom 11. Juni 2001 über die öffentliche
+Sozialhilfe (Sozialhilfegesetz, SHG1)),
 auf Antrag der Gesundheits- und Fürsorgedirektion, *
 beschliesst:
 
@@ -34,20 +35,21 @@ Art. 2
 Begriffe
 1. Heim
 1
-Als Heim gilt jede privat- oder öffentlichrechtliche stationäre Einrichtung oder
-Abteilung einer solchen, in der den aufgenommenen Personen Unterkunft, Verpflegung, Betreuung und Pflege gewährt wird.
-2
+Als Heim gilt jede stationäre Einrichtung oder Abteilung einer solchen, die für
+die aufgenommenen Personen neben Unterkunft und Verpflegung mindestens
+eines der folgenden stationären Leistungsangebote haben: *
+a*
 
-Die Bestimmungen über Heime sind, unabhängig von der Zahl der aufgenommenen Personen, auch anwendbar auf Wohngemeinschaften von betreuungsund pflegebedürftigen Personen, sofern die Wohnung durch eine Trägerschaft
-zur Verfügung gestellt wird, welche die Verantwortung für den Betrieb der
-Wohngemeinschaft übernimmt.
-Art. 3
-2. Privater Haushalt
-1
-Als privater Haushalt gilt der Haushalt einer Familie, familienähnlichen Wohngemeinschaft oder einer Einzelperson.
+Betreuung von Kindern und Jugendlichen mit behinderungsbedingtem
+oder sonstigem besonderen Betreuungsbedarf,
+b * Betreuung erwachsener Personen mit behinderungsbedingtem Bedarf,
+c * Betreuung erwachsener Personen mit sucht- oder psychosozialbedingtem
+Bedarf,
+d * Pflege von Personen mit Pflegebedarf.
 2
-
-Private Haushalte, die mehr als drei Personen zur Betreuung und Pflege aufnehmen, unterstehen den Bestimmungen über Heime.
+Die Bestimmungen über Heime sind, unabhängig von der Zahl der aufgenommenen Personen, auch anwendbar auf Wohngemeinschaften von Personen,
+die mindestens ein Leistungsangebot nach Absatz 1 benötigen, sofern die
+Wohnung durch eine Trägerschaft zur Verfügung gestellt wird, welche die Verantwortung für den Betrieb der Wohngemeinschaft übernimmt. *
 1)
 
 BSG 860.1
@@ -58,6 +60,13 @@ BSG 860.1
 
 2
 
+Art. 3
+2. Privater Haushalt
+1
+Als privater Haushalt gilt der Haushalt einer Familie, familienähnlichen Wohngemeinschaft oder einer Einzelperson.
+2
+
+Private Haushalte, die mehr als drei Personen zur Betreuung und Pflege aufnehmen, unterstehen den Bestimmungen über Heime.
 Art. 4 *
 Ausnahmen
 1
@@ -83,8 +92,8 @@ eingetragener Partnerschaft oder familienähnlicher Gemeinschaft.
 Art. 5
 Bewilligungspflicht
 1
-Wer ein Heim für betreuungs- und pflegebedürftige Personen führen will oder
-solche Personen in einen privaten Haushalt aufnimmt, bedarf einer Bewilligung.
+Wer ein Heim nach Artikel 2 Absatz 1 führen will oder Personen, die mindestens ein Leistungsangebot nach Artikel 2 Absatz 1 benötigen, in einen privaten
+Haushalt aufnimmt, bedarf einer Bewilligung. *
 Art. 6
 Bewilligungsbehörden
 1
@@ -99,14 +108,14 @@ der Leitbehörde im Sinne des Koordinationsgesetzes Stellung zu den baulichen Vo
 3
 
 Die Prüfung der übrigen Erfordernisse für die Erteilung einer Betriebsbewilligung erfolgt im ordentlichen Verfahren durch die Bewilligungsbehörde. *
-4
-
-Die Bewilligungsbehörde kann Dritte mit der Abklärung der Bewilligungsvoraussetzungen beauftragen. *
 
 3
 
 862.51
 
+4
+
+Die Bewilligungsbehörde kann Dritte mit der Abklärung der Bewilligungsvoraussetzungen beauftragen. *
 5
 
 Die Bewilligungsbehörde sorgt gegebenenfalls für eine Koordination des Bewilligungsverfahrens mit dem Verfahren zur Zulassung als Leistungserbringer
@@ -151,7 +160,6 @@ Heimleiter oder eine andere gleichwertige Ausbildung vorausgesetzt. *
 Wenn es die Grösse und das Dienstleistungsangebot des Heimes oder die
 spezifische Betreuungs- und Pflegebedürftigkeit der aufzunehmenden Personen erfordern, kann die Bewilligungsbehörde eine zusätzliche Weiter- oder
 Spezialausbildung verlangen.
-
 1)
 2)
 
@@ -761,6 +769,7 @@ Beschluss
 26.10.2016
 26.10.2016
 26.10.2016
+08.11.2017
 
 Inkrafttreten
 01.01.1997
@@ -804,6 +813,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
 
 Element
 Erlass
@@ -847,6 +857,7 @@ Art. 34 Abs. 3
 Art. 4 Abs. 1, e
 Titel T2
 Art. T2-1
+Art. 2 Abs. 1
 
 Änderung
 Erstfassung
@@ -890,6 +901,7 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+geändert
 
 BAG-Fundstelle
 96-71
@@ -933,17 +945,67 @@ BAG-Fundstelle
 16-070
 16-070
 16-070
+17-056
 
 862.51
+Beschluss
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
 
 16
+Inkrafttreten
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+Element
+Art. 2 Abs. 1, a
+Art. 2 Abs. 1, b
+Art. 2 Abs. 1, c
+Art. 2 Abs. 1, d
+Art. 2 Abs. 2
+Art. 5 Abs. 1
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+
+BAG-Fundstelle
+17-056
+17-056
+17-056
+17-056
+17-056
+17-056
+
+17
+
+862.51
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Ingress
+Art. 2 Abs. 1
+Art. 2 Abs. 1, a
+Art. 2 Abs. 1, b
+Art. 2 Abs. 1, c
+Art. 2 Abs. 1, d
+Art. 2 Abs. 2
 Art. 4
 Art. 4 Abs. 1, e
+Art. 5 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 2
 Art. 6 Abs. 3
@@ -975,18 +1037,19 @@ Art. 36
 Art. 38
 Art. 39
 Art. 40 Abs. 1
-Art. 42
-Art. 45
-Titel T1
-Art. T1-1
-Titel T2
-Art. T2-1
 
 Beschluss
 18.09.1996
 24.10.2001
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
 26.10.2005
 26.10.2016
+08.11.2017
 24.10.2001
 24.01.2001
 24.01.2001
@@ -1018,18 +1081,19 @@ Beschluss
 24.10.2001
 24.01.2001
 24.10.2001
-24.10.2001
-26.04.2006
-24.10.2001
-24.10.2001
-26.10.2016
-26.10.2016
 
 Inkrafttreten
 01.01.1997
 01.01.2002
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2006
 01.01.2017
+01.01.2018
 01.01.2002
 01.02.2001
 01.02.2001
@@ -1061,17 +1125,17 @@ Inkrafttreten
 01.01.2002
 01.02.2001
 01.01.2002
-01.01.2002
-01.01.2007
-01.01.2002
-01.01.2002
-01.01.2017
-01.01.2017
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1081,6 +1145,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -1104,18 +1169,19 @@ aufgehoben
 aufgehoben
 geändert
 geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 BAG-Fundstelle
 96-71
 01-78
+17-056
+17-056
+17-056
+17-056
+17-056
+17-056
 05-122
 16-070
+17-056
 01-78
 01-15
 01-15
@@ -1147,13 +1213,45 @@ BAG-Fundstelle
 01-78
 01-15
 01-78
+
+862.51
+Element
+Art. 42
+Art. 45
+Titel T1
+Art. T1-1
+Titel T2
+Art. T2-1
+
+18
+Beschluss
+24.10.2001
+26.04.2006
+24.10.2001
+24.10.2001
+26.10.2016
+26.10.2016
+
+Inkrafttreten
+01.01.2002
+01.01.2007
+01.01.2002
+01.01.2002
+01.01.2017
+01.01.2017
+
+Änderung
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
 01-78
 06-56
 01-78
 01-78
 16-070
 16-070
-
-17
-
-862.51
