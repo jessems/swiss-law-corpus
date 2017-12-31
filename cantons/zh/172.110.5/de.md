@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.5"
 title: "Organisationsverordnung der Gesundheitsdirektion"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/133669/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/133671/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23844"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ c. Ämter:
 3. Kantonales Labor (KLZ),
 4. Veterinäramt (VETA).
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 1
 
@@ -138,7 +138,7 @@ nicht beeinträchtigt wird,
 b. die Abgeltung die vollen Kosten deckt.
 2 Vorbehalten bleiben §§ 13 Abs. 1 lit. c und 14 Abs. 1 lit. e.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 3
 
@@ -218,15 +218,17 @@ Geschäftsfelds, der Abteilung, des Betriebs oder des Amtes. In den
 übrigen Fällen unterzeichnet sie bzw. er allein.
 3 Bei Gegenständen mit erheblicher politischer Bedeutung ist immer rechtzeitig Rücksprache mit der Direktionsvorsteherin oder dem
 Direktionsvorsteher zu nehmen.
-§ 15. 1 Unter Vorbehalt von § 14 sind die Leiterinnen und Leiter b. Im Zuständigder Geschäftsfelder, der Abteilungen sowie der Betriebe und Ämter keitsbereich der
-und die oder der Personalbeauftragte bzw. bei deren Abwesenheit deren Verwaltungseinheiten
-Stellvertreterinnen und Stellvertreter für die in ihren Zuständigkeitsbereich fallenden Geschäfte unterschriftsberechtigt. Im Kantonsärztlichen und im Kantonszahnärztlichen Dienst sowie in den Betrieben
-und Ämtern erfolgt die Unterzeichnung in deren Namen. In den übrigen Fällen erfolgt die Unterzeichnung im Namen der Direktion.
-2 Die Leiterinnen und Leiter regeln die Unterschriftsberechtigung
+§ 15.11 1 Unter Vorbehalt von § 14 sind die Leiterinnen und Leiter b. Im Zuständigder Geschäftsfelder, der Abteilungen sowie der Betriebe und Ämter keitsbereich der
+und die oder der Personalbeauftragte bzw. bei deren Abwesenheit Verwaltungseinheiten
+deren Stellvertreterinnen und Stellvertreter für die in ihren Zuständigkeitsbereich fallenden Geschäfte unterschriftsberechtigt.
+2 Im Kantonsärztlichen und im Kantonszahnärztlichen Dienst, in
+der Abteilung Gesundheitsberufe und Bewilligungen (Kernaufgaben
+Bewilligungswesen und Aufsicht) sowie in den Betrieben und Ämtern
+erfolgt die Unterzeichnung in deren Namen. In den übrigen Fällen erfolgt die Unterzeichnung im Namen der Direktion.
+3 Die Leiterinnen und Leiter regeln die Unterschriftsberechtigung
 im Geschäftsfeld, im Betrieb oder im Amt schriftlich.
-3 Verträge bedürfen der Doppelunterschrift.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 5
 
@@ -234,9 +236,13 @@ im Geschäftsfeld, im Betrieb oder im Amt schriftlich.
 
 Organisationsverordnung der Gesundheitsdirektion
 
-4 Sind administrativ angegliederte Einheiten gemäss den Bestimmungen des eidgenössischen oder kantonalen Rechts oder ihren Organisationsreglementen zum Erlass von Beschlüssen oder Verfügungen
+4
+
+Verträge bedürfen der Doppelunterschrift.
+Sind administrativ angegliederte Einheiten gemäss den Bestimmungen des eidgenössischen oder kantonalen Rechts oder ihren Organisationsreglementen zum Erlass von Beschlüssen oder Verfügungen
 berechtigt, so unterzeichnet die Präsidentin oder der Präsident gemeinsam mit einem anderen Mitglied. Vorbehalten bleiben abweichende
 Spezialbestimmungen oder Regelungen im Organisationsreglement.
+5
 
 Ausgabenkompetenz
 
@@ -274,8 +280,7 @@ Organisationsverordnung der Gesundheitsdirektion
 2 Ohne ausdrückliche Delegation im Einzelfall äussern sich die Leiterinnen und Leiter der Verwaltungseinheiten sowie die Präsidentinnen und Präsidenten der administrativ angegliederten Einheiten gegenüber Medien zu reinen Fachfragen im jeweiligen Zuständigkeitsbereich.
 Die Delegation an Mitarbeitende der Verwaltungseinheit ist zulässig.
 Gleiches gilt für die Kantonszahnärztin oder den Kantonszahnarzt, das
-Institut für Sozial- und Präventivmedizin und die Beratungsstelle für
-präventive Zahnmedizin.
+Institut für Epidemiologie, Biostatistik und Prävention (EBPI) der Universität Zürich11 und die Beratungsstelle für präventive Zahnmedizin.
 3 Die Kommunikation mit dem Kantonsrat und den politischen
 Parteien erfolgt grundsätzlich über die Direktionsvorsteherin oder den
 Direktionsvorsteher bzw. in ihrem oder seinem Auftrag. Soweit es sich
@@ -307,7 +312,7 @@ Inkrafttreten: 1. November 2011.
 3 LS 170.4.
 2
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 7
 
@@ -326,19 +331,108 @@ Kraft seit 1. Mai 2014.
 Kraft seit 1. Januar 2016.
 9 Aufgehoben durch Vfg. vom 14. Dezember 2015 (OS 71, 59; ABl 2015-12-18).
 In Kraft seit 1. Januar 2016.
+10 Eingefügt durch Vfg. vom 24. Oktober 2017 (OS 72, 570; ABl 2017-11-10). In
+Kraft seit 1. Januar 2018.
+11 Fassung gemäss Vfg. vom 24. Oktober 2017 (OS 72, 570; ABl 2017-11-10). In
+Kraft seit 1. Januar 2018.
 5
 
 8
 
-172.110.5
+1. 1. 18 - 99
 
-Anhang 1: Organigramm (§ 2)7, 8
+
+
+Prävention
+(PRÄV)
+
+Finanzierung
+(FI)
+
+Personal
+(HR)
+
+Kommunikation
+(KOM)
+
+(PE)
+
+Veterinäramt
+(VETA)
+
+Kantonsapotheke
+(KAZ)
+
+Kantonale
+Heilmittelkontrolle
+(KHZ)
+
+Kantonales Labor
+(KLZ)
+
+Controlling & Logistik
+(CL)
+
+Kantonszahnärztl. Dienst
+(KZD)
+
+Rechtsmittel
+(RM)
+
+Gesundheitsberufe
+& Bewilligungen
+(GEB)
+
+Datenanalyse
+(DA)
+
+Projekte & Entwicklung
+
+(POL)
+
+Recht
+(RA)
+
+Dienstleistung
+(DL)
+
+Kantonsärztl. Dienst
+(KAD)
+
+Medizin
+(MED)
+
+Versorgungsplanung
+(VP)
+
+Gesundheitsversorgung
+(GV)
+
+Geschäftsleitung
+(GL)
+
+Direktionsvorsteher
+(DV)
 
 Gesundheitsdirektion
 
+Politik & Aufsicht
+
+Generalsekretariat
+(GS)
+
+Integrierte Psychiatrie
+Winterthur (ipw)
+
+Psychiatrische
+Universitätsklinik
+(PUK)
+
+Anhang 1: Organigramm (§ 2)11
+
 Organisationsverordnung der Gesundheitsdirektion
 
-1. 4. 16 - 92
+172.110.5
 
 9
 
@@ -355,8 +449,8 @@ Geschäftsfeld/Amt
 
 Tierschutzkommission
 Tierversuchskommission
-Schätzungskommission8 nach § 8 Abs. 4 des Kantonalen
-Tierseuchengesetzes vom 24. September 20126
+Schadenskommission nach § 8 Abs. 4 des Kantonalen
+Tierseuchengesetzes vom 24. September 201211
 Kommission HIV und andere übertragbare Krankheiten8
 Kantonale Ethikkommission
 Fachkommission nichtärztliche Psychotherapie
@@ -374,6 +468,11 @@ und Zahnprothetiker
 BK MTTB
 Pflegedienstkommission
 KoSal-Kommission
+Regionale Psychiatriekommissionen (RPK)10
+– RPK Nord
+– RPK Zürich
+– RPK Horgen-Affoltern
+– RPK Zürcher Oberland
 
 Dienstleistung
 
@@ -386,6 +485,7 @@ Medizin
 Medizin
 Medizin
 Medizin
+Gesundheitsversorgung
 
 Organisationsverordnung der Gesundheitsdirektion
 
@@ -429,7 +529,7 @@ Kommunikation
 –
 –
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 Beratung und Unterstützung der Direktionsvorsteherin / des Direktionsvorstehers in
 fachlicher/politischer Hinsicht
@@ -518,32 +618,33 @@ Kantonsärztlicher Dienst
 
 –
 –
-–
-–
 
 Übertragbare Krankheiten inkl. Impfwesen
-Bewilligungswesen Personen/Institutionen
-Aufsicht
 Besondere und ausserordentliche Lagen
 
 Gesundheitsberufe
+und Bewilligungen
 
+–
+–
 –
 –
 
 Tätigkeitsbereich der Berufe
-Bedarfsübersicht der Berufe
+Bewilligungswesen Personen/Institutionen
+Aufsicht
+Sicherung beruflicher Nachwuchs
 
 Prävention
 
 –
 
 Prävention und Gesundheitsförderung
-(delegiert an ISPMZ)
+(delegiert an EBPI)
 
 –
 
-Medizin
+Medizin11
 
 12
 
@@ -600,7 +701,7 @@ Registratur
 Informatik
 Infrastruktur
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 13
 
@@ -683,7 +784,7 @@ Veterinäramt
 
 –
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 172.110.5
 
