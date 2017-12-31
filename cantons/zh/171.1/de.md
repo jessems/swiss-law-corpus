@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2017-04-01"
-source: "https://zh.odat.ch/cc/171.1-096.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/171.1-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22118"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -81,9 +81,9 @@ Der Kantonsrat wird nach den Bestimmungen des Gesetzes über die politischen Rec
 
 <sup>2</sup> Die Einladung zu den Sitzungen richtet sich auch an den Regierungsrat.
 
-###### § 7[^7] Einladung, Zustellungen
+###### § 7 Einladung, Zustellungen
 
-<sup>1</sup> Die Einladung wird den Mitgliedern unter Angabe der Verhandlungsgegenstände mindestens vier Tage vor der Sitzung zugestellt. Im Amtsblatt erscheinen die Geschäfte, deren Behandlung in Aussicht steht.
+¹ Die Einladung wird den Mitgliedern unter Angabe der Verhandlungsgegenstände mindestens vier Tage vor der Sitzung zugestellt und im Internet veröffentlicht.[^7]
 
 <sup>2</sup> Kann diese Frist für ein Geschäft nicht eingehalten werden, ist dessen Behandlung auf eine spätere Sitzung zu verschieben, wenn 30 Mitglieder einen entsprechenden Antrag unterstützen.
 
@@ -715,7 +715,11 @@ Der Geschäftsleitung obliegt die Planung der Ratsgeschäfte. Sie berücksichtig
 
 <sup>3</sup> Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG[^46] gelten sinngemäss.
 
-###### § 45[^43]
+###### § 45[^43][^47] Berichtigungen
+
+¹ Werden nach der Schlussabstimmung über einen Beschluss oder Erlass Fehler im Sinne von § 16 des Publikationsgesetzes vom 30. November 2015[^48] festgestellt, beschliesst die Geschäftsleitung des Kantonsrates eine Berichtigung.
+
+<sup>2</sup> Die Berichtigung wird dort veröffentlicht, wo der fehlerhafte Text veröffentlicht worden ist. Ist der fehlerhafte Text ausschliesslich oder auch in der OS veröffentlicht worden, wird die Berichtigung nur dort veröffentlicht.
 
 ###### § 46[^6] Parlamentsdienste
 
@@ -811,7 +815,7 @@ Das Personal der Parlamentsdienste untersteht dem Personalrecht der kantonalen V
 - c. Ermächtigungsgesuche gemäss § 38,
 - d. weitere, ihr zugewiesene Berichte und Geschäfte.
 
-<sup>3</sup> Sie prüft die Richterkandidaturen der für das gesamte Kantonsgebiet zuständigen Gerichte gemäss Art. 75 Abs. 1 KV[^24].[^47]
+<sup>3</sup> Sie prüft die Richterkandidaturen der für das gesamte Kantonsgebiet zuständigen Gerichte gemäss Art. 75 Abs. 1 KV[^24].[^49]
 
 ###### § 49d[^5] d. Aufsichtskommissionen über die selbstständigen Anstalten
 
@@ -825,7 +829,7 @@ Geschäftsleitung und ständige Kommissionen können zu Gegenständen ihres Aufg
 
 Jede ständige Kommission verfügt über ein eigenes Budget. Dessen Höhe richtet sich nach den Aufgaben der Kommission und wird auf deren Antrag von der Geschäftsleitung festgelegt.
 
-§§ 49 g–i.[^48]
+§§ 49 g–i.[^50]
 
 ###### § 50[^5] Spezialkommissionen
 
@@ -841,11 +845,11 @@ Jede ständige Kommission verfügt über ein eigenes Budget. Dessen Höhe richte
 
 Gelangt eine Kommission zu wichtigen Bemerkungen oder Anträgen, hat sie vor dem Abschluss ihrer Beratungen der zuständigen Behörde die Möglichkeit zur Stellungnahme zu bieten.
 
-###### § 52[^49] Vertretung des Regierungsrates
+###### § 52[^51] Vertretung des Regierungsrates
 
 <sup>1</sup> Der Regierungsrat hat das Recht, seine Vorlagen in den Kommissionen durch ein Mitglied vertreten zu lassen.
 
-<sup>2</sup> Die Mitglieder des Regierungsrates können dafür auch Angestellte der Verwaltung und sachverständige Dritte zur Mitwirkung heranziehen.23
+<sup>2</sup> Die Mitglieder des Regierungsrates können dafür auch Angestellte der Verwaltung und sachverständige Dritte zur Mitwirkung heranziehen.[^6]
 
 ###### § 53 Öffentlichkeit
 
@@ -889,7 +893,7 @@ Die Kommissionen behandeln die ihnen zugewiesenen Vorlagen des Regierungsrates o
 
 ###### § 58 Änderung bisherigen Rechts
 
-Das Gesetz über die Haftung des Staates und der Gemeinden sowie ihrer Behörden und Beamten (Haftungsgesetz) vom 14. September 1969[^39] wird wie folgt geändert: . . .[^50]
+Das Gesetz über die Haftung des Staates und der Gemeinden sowie ihrer Behörden und Beamten (Haftungsgesetz) vom 14. September 1969[^39] wird wie folgt geändert: . . .[^52]
 
 ###### § 59 Aufhebung bisherigen Rechts
 
@@ -903,7 +907,7 @@ Vor Inkrafttreten dieses Gesetzes eingereichte parlamentarische Vorstösse werde
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Kantonsrat bestimmt den Zeitpunkt des Inkrafttretens[^51].
+<sup>2</sup> Der Kantonsrat bestimmt den Zeitpunkt des Inkrafttretens[^53].
 
 # Übergangsbestimmung zur Änderung vom 23. April 2012
 
@@ -917,7 +921,7 @@ Hat der Kantonsrat vor Inkrafttreten dieser Gesetzesänderung eine Vorlage besch
 [^4]: LS 161.
 [^5]: Fassung gemäss G vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
 [^6]: Fassung gemäss G vom 29. November 1998 (OS 55, 77). In Kraft seit 31. Mai 1999 (OS 55, 179).
-[^7]: Fassung gemäss G vom 27. September 1998 (OS 54, 793). In Kraft seit 1. Januar 1999 (OS 54, 904).
+[^7]: Fassung gemäss Publikationsgesetz vom 30. November 2015 (OS 72, 527; ABl 2014-11-07). In Kraft seit 1. Januar 2018.
 [^8]: Fassung gemäss G vom 29. Oktober 2001 (OS 57, 134). In Kraft seit 30. April 2002 (OS 57, 186).
 [^9]: LS 171.13.
 [^10]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 570; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
@@ -957,19 +961,21 @@ Hat der Kantonsrat vor Inkrafttreten dieser Gesetzesänderung eine Vorlage besch
 [^44]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^45]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
 [^46]: LS 611.
-[^47]: Eingefügt durch G vom 17. Januar 2011 (OS 66, 325; ABl 2010, 2348). In Kraft seit 1. Mai 2011.
-[^48]: Aufgehoben durch G vom 29. November 1998 (OS 55, 77). In Kraft seit 31. Mai 1999 (OS 55, 179).
-[^49]: Fassung gemäss G vom 8. Dezember 1991 (OS 52, 56). In Kraft seit 25. Juli 1992 (OS 52, 159).
-[^50]: Text siehe OS 48, 158.
-[^51]: In Kraft seit 1. Oktober 1981 (OS 48, 181).
-[^52]: LS 170.5.
-[^53]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. Oktober 2007.
-[^54]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. Oktober 2007.
-[^55]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. November 2007 (OS 62, 420).
-[^56]: Obsolet.
-[^57]: Fassung gemäss G vom 26. November 2007 (OS 63, 71; ABl 2006, 749). In Kraft seit 1. April 2008.
-[^58]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
-[^59]: Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
-[^60]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Januar 2012.
-[^61]: Fassung gemäss G über den verstärkten Einbezug des Kantonsrates im Bereich der interkantonalen und internationalen Zusammenarbeit vom 10. September 2012 (OS 68, 103; ABl 2011, 1270). In Kraft seit 1. April 2013.
-[^62]: Aufgehoben durch G vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
+[^47]: Eingefügt durch Publikationsgesetz vom 30. November 2015 (OS 72, 527; ABl 2014-11-07). In Kraft seit 1. Januar 2018.
+[^48]: LS 170.5.
+[^49]: Eingefügt durch G vom 17. Januar 2011 (OS 66, 325; ABl 2010, 2348). In Kraft seit 1. Mai 2011.
+[^50]: Aufgehoben durch G vom 29. November 1998 (OS 55, 77). In Kraft seit 31. Mai 1999 (OS 55, 179).
+[^51]: Fassung gemäss G vom 8. Dezember 1991 (OS 52, 56). In Kraft seit 25. Juli 1992 (OS 52, 159).
+[^52]: Text siehe OS 48, 158.
+[^53]: In Kraft seit 1. Oktober 1981 (OS 48, 181).
+[^54]: Fassung gemäss G vom 27. September 1998 (OS 54, 793). In Kraft seit 1. Januar 1999 (OS 54, 904).
+[^55]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. Oktober 2007.
+[^56]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. Oktober 2007.
+[^57]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. November 2007 (OS 62, 420).
+[^58]: Obsolet.
+[^59]: Fassung gemäss G vom 26. November 2007 (OS 63, 71; ABl 2006, 749). In Kraft seit 1. April 2008.
+[^60]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+[^61]: Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
+[^62]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Januar 2012.
+[^63]: Fassung gemäss G über den verstärkten Einbezug des Kantonsrates im Bereich der interkantonalen und internationalen Zusammenarbeit vom 10. September 2012 (OS 68, 103; ABl 2011, 1270). In Kraft seit 1. April 2013.
+[^64]: Aufgehoben durch G vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
