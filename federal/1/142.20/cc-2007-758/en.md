@@ -4,8 +4,8 @@ sr: "142.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG)"
 lang: "en"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20170101-en-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20180101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,7 @@ provided for information purposes only and has no legal force.
 Federal Act
 on Foreign Nationals
 (Foreign Nationals Act, FNA)1
-of 16 December 2005 (Status as of 1 January 2017)
-
-Please note: this translation does not yet include the amendments of 1.1.2018
-Please note: this translation does not yet include the amendments of 29.9.2019
+of 16 December 2005 (Status as of 1 January 2018)
 
 The Federal Assembly of the Swiss Confederation,
 on the basis of Article 121 paragraph 1 of the Federal Constitution2,
@@ -43,6 +40,7 @@ Scope of application
 1 This Act applies to foreign nationals, provided no other provisions of the federal
 
 law or international treaties concluded by Switzerland apply.
+
 2 For citizens of member states of the European Community (EC), their family
 
 members, and employees posted to Switzerland by employers resident or with their
@@ -53,11 +51,11 @@ more advantageous provisions.
 3 For citizens of member states of the European Free Trade Association (EFTA),
 
 their family members, and employees posted to Switzerland by employers resident
+or with their registered office in these states, this Act applies only to the extent that
 AS 2007 5437
 1
-Amended by No I of the Federal Act of 18 June 2010 (Simplified Admission for Foreign
-Nationals with University Degrees), in force since 1 Jan. 2011 (AS 2010 5957;
-BBl 2010 427 445).
+Amended by No I of the FA of 18 June 2010 (Simplified Admission for Foreign Nationals with University Degrees), in force since 1 Jan. 2011 (AS 2010 5957; BBl 2010 427
+445).
 2
 SR 101
 3
@@ -71,7 +69,6 @@ SR 0.142.112.681
 
 Migration
 
-or with their registered office in these states, this Act applies only to the extent that
 the Agreement amending the Convention establishing the European Free Trade
 Association from 21 June 20015 does not contain any different provisions or that this
 Act provides for more advantageous provisions.
@@ -93,6 +90,7 @@ Admission
 the economy as a whole; the chances of lasting integration in the Swiss employment
 market as well as in the social environment are crucial. Switzerland’s cultural and
 scientific needs shall be appropriately taken account of.
+
 2 Foreign nationals shall also be admitted if international law obligations, humanitar-
 
 ian grounds or the unity of the family so requires.
@@ -111,9 +109,11 @@ tolerance.
 
 land for the longer term to participate in the economic, social and cultural life of the
 society.
+
 3 Integration requires willingness on the part of the foreign nationals and openness
 
 on the part of the Swiss population.
+
 4 Foreign nationals are required to familiarise themselves with the social conditions
 
 and way of life in Switzerland and in particular to learn a national language.
@@ -127,11 +127,12 @@ and way of life in Switzerland and in particular to learn a national language.
 
 SR 0.632.31; the Protocol of 21 June 2001, which is an integral part of the Agreement
 applies to relations between Switzerland and Liechtenstein.
-Inserted by Art. 127 below (AS 2008 5405 Art. 2 let. a). Amended by No I of the Federal
-Act of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008 (AS 2008 5407 5405 Art. 2 let. c;
+Inserted by Art. 127 below (AS 2008 5405 Art. 2 let. a). Amended by No I of the FA of
+13 June 2008 (Amendments in implementation of the Schengen and Dublin Association
+Agreements), in force since 12 Dec. 2008 (AS 2008 5407 5405 Art. 2 let. c;
 BBl 2007 7937).
-Inserted by No 1 of the Federal Act of 13 June 2008 (Amendments in implementation of
-the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
+Inserted by No 1 of the FA of 13 June 2008 (Amendments in implementation of the
+Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
 (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
 
 Foreign Nationals Act
@@ -165,7 +166,6 @@ d.8 must not be subject to a measure banning them from entry or an order for
 expulsion from Switzerland under Article 66a or 66abis of the Swiss Criminal Code (SCC)9 or Article 49a or 49abis of the Military Criminal Code of 13
 June 192710 (MCC).
 2 They must provide a guarantee that they will leave Switzerland if only a temporary
-
 period of stay is planned.
 3 …11
 4 The Federal Council shall determine the recognised identity documents for cross-
@@ -186,7 +186,6 @@ form on behalf of the State Secretariat for Migration (SEM)13 or the Federal Dep
 offices of the FDFA may also issue decisions on behalf of the FDFA.14
 
 8
-
 9
 10
 11
@@ -195,8 +194,8 @@ offices of the FDFA may also issue decisions on behalf of the FDFA.14
 
 14
 
-Amended by Annex No I of the Federal Act of 20 March 2015 (Implementation of Art.
-121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+Amended by No IV 3 of the FA of 19 June 2015 (Amendment to the Law of Criminal
+Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
 SR 311.0
 SR 321.0
 Repealed by Art. 127 below, with effect from 12 Dec. 2008 (AS 2008 5405 Art. 2 let. a).
@@ -204,8 +203,8 @@ Amended by Art. 127 below, in force since 12 Dec. 2008 (AS 2008 5405 Art. 2 let.
 The name of this administrative unit was amended by Art. 16 para. 3 of the Publications
 Ordinance of 17 Nov. 2004 (AS 2004 4937), in force since 1 Jan. 2015. This amendment
 has been made throughout the text.
-Amended by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
+Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to
+Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
 (AS 2015 3023; BBl 2013 2561).
 
 3
@@ -215,18 +214,22 @@ to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
 Migration
 
 2bis A written objection may be filed against this decision with the relevant authority
+
 (SEM or FDFA) within 30 days. Article 63 of the Federal Act of 20 December
 196815 on Administrative Procedure applies mutatis mutandis.16
 3 To cover any residence, supervision and return costs, a formal obligation limited in
-
 time, the deposit of a surety bond or other types of guarantee may be required.17
+
 Art. 718
 
 Crossing the border and border controls
 
 1 Entry and exit are governed by the Schengen Association Agreements.
-2 The Federal Council regulates possible checks on persons at the border in accordance with these Agreements. If entry is refused, the authority responsible for the
+2 The Federal Council regulates possible checks on persons at the border in accord-
+
+ance with these Agreements. If entry is refused, the authority responsible for the
 border control shall issue a removal order in accordance with Article 64.19
+
 3 If checks at the Swiss border are temporarily reintroduced in accordance with
 
 Articles 24, 25 or 26 of the Schengen Borders Code20 and entry is refused, the
@@ -240,8 +243,8 @@ Authorities responsible for border controls
 
 1 The cantons carry out checks on persons on their sovereign territory.
 2 The Federal Council regulates the federal checks on persons carried out in the
-
 border zone in consultation with the border cantons.
+
 15
 16
 
@@ -258,25 +261,26 @@ border zone in consultation with the border cantons.
 4
 
 SR 172.021
-Inserted by Art. 2 No 1 of the Federal Decree of 11 Dec. 2009 (Approval and Implementation of the Exchange of Notes relating to the Visa Information System) (AS 2010 2063;
-BBl 2009 4245). ). Amended by No I of the Federal Act of 20 June 2014 (Violations of
-the Duty of Care and to Report by Air Carriers, Information Systems), in force since
-1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 (Approval and Implementation of the
+Exchange of Notes relating to the Visa Information System) (AS 2010 2063; BBl 2009
+4245). Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and
+to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015
+3023; BBl 2013 2561).
 Amended by Art. 127 below, in force since 12 Dec. 2008 (AS 2008 5405 Art. 2 let. a).
 Amended by Art. 127 below, in force since 12 Dec. 2008 (AS 2008 5405 Art. 2 let. a).
-Amended by Art. 2 No 1 of the Federal Decree of 18 June 2010 on the Adoption of the
-EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since
-1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
+Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive
+on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011
+(AS 2010 5925; BBl 2009 8881).
 Regulation (EC) No 562/2006 of the European Parliament and of the Council of
 15 March 2006 establishing a Community Code on the rules governing the movement of
 persons across borders (Schengen Borders Code), OJ. L 105 of 13.4.2006, p. 1; last
 amended by Regulation (EU) No 1051/2013, OJ. L 295 of 6.11.2013, p. 1.
-Inserted by Art. 2 of the Federal Decree of 13 June 2008 on the Approval and the Implementation of the Exchange of Notes between Switzerland and the European Community
-on the Acceptance of the Schengen Borders Code (AS 2008 5629 5405 Art. 2 let. b).
-Amended by Annex to the Federal Decree of 26 Sept. 2014 (Adoption of Regulation (EU)
-No 1051/2013 in order to provide for common rules on the temporary reintroduction of
-border control at internal borders in exceptional circumstances), in force since
-1 March 2015 (AS 2015 535; BBl 2014 3373).
+Inserted by Art. 2 of the FD of 13 June 2008 on the Approval and the Implementation of
+the Exchange of Notes between Switzerland and the European Community on the Acceptance of the Schengen Borders Code (AS 2008 5629 5405 Art. 2 let. b). Amended by
+Annex to the FD of 26 Sept. 2014 (Adoption of Regulation (EU) No 1051/2013 in order
+to provide for common rules on the temporary reintroduction of border control at internal
+borders in exceptional circumstances), in force since 1 March 2015 (AS 2015 535; BBl
+2014 3373).
 Repealed by Art. 127 below, with effect from 12 Dec. 2008 (AS 2008 5405 Art. 2 let. a).
 
 Foreign Nationals Act
@@ -308,9 +312,11 @@ Permit requirement for period of stay with gainful employment
 
 the period of stay. They must apply to the competent authority at the planned place
 of employment for this permit.
+
 2 Gainful employment is any salaried or self-employed activity that is normally
 
 carried out for payment, irrespective of whether payment is made.
+
 3 In the case of salaried employment, the application for a permit must be submitted
 
 by the employer.
@@ -328,6 +334,7 @@ they begin employment.
 2 Foreign nationals must register with the competent authority at the new place of
 
 residence if they move to another commune or to another canton.
+
 3 The Federal Council shall determine the time limits for registration.
 
 Art. 13
@@ -339,7 +346,6 @@ Permit and registration procedures
 tion. The Federal Council shall determine the exceptions and the recognised identity
 documents.
 2 The competent authority may require an extract from the register of convictions in
-
 the applicant's country of origin or native country as well as further documents that
 are necessary for the procedure.
 3 Registration may only be carried out if all the documents indicated by the compe-
@@ -440,9 +446,9 @@ permits (Art. 32 and 33) for work purposes. It shall consult the cantons and the
 social partners beforehand.
 2 It may define quotas for the Confederation and the cantons.
 3 The SEM may, within the federal quota limits, grant first-time short stay and
-
 residence permits or increase the cantonal quotas. In doing so, it shall take account
 of the needs of the cantons and overall economic interests.
+
 Art. 21
 
 Precedence
@@ -482,12 +488,14 @@ Personal requirements
 1 Short stay and residence permits for work purposes may only be granted to manag-
 
 ers, specialists and other qualified workers.
+
 2 In deciding whether to grant residence permits, the professional qualifications of
 
 applicants and their professional and social adaptability, language skills and age
 must also indicate that there is a prospect of lasting integration in the Swiss job
 market and the social environment.
 3 By way of derogation from paragraphs 1 and 2, the following applicants may be
+
 admitted:
 
 23
@@ -500,8 +508,8 @@ b.
 
 recognised persons from the world of science, culture and sport;
 
-Inserted by No I of the Federal Act of 18 June 2010 (Simplified Admission for Foreign
-Nationals with University Degrees), in force since 1 Jan. 2011 (AS 2010 5957;
+Inserted by No I of the FA of 18 June 2010 (Simplified Admission for Foreign Nationals
+with University Degrees), in force since 1 Jan. 2011 (AS 2010 5957;
 BBl 2010 427 445).
 
 7
@@ -555,6 +563,7 @@ Admission for cross-border services
 1 Foreign nationals may only be admitted to provide a temporary cross-border ser-
 
 vice if their activity is in the general interests of the economy.
+
 2 The requirements of Articles 20, 22 and 23 apply mutatis mutandis.
 
 Section 2
@@ -584,8 +593,7 @@ c.
 
 the required financial means are available; and
 
-Amended by No I of the Federal Act of 18 June 2010 (Simplified Admission for Foreign
-Nationals with University Degrees), in force since 1 Jan. 2011 (AS 2010 5957;
+Amended by No I of the FA of 18 June 2010 (Simplified Admission for Foreign Nationals with University Degrees), in force since 1 Jan. 2011 (AS 2010 5957;
 BBl 2010 427 445).
 
 Foreign Nationals Act
@@ -657,13 +665,12 @@ beings and of persons who are cooperating with the prosecution authorities
 
 27
 
-Amended by No I of the Federal Act of 18 June 2010 (Simplified Admission for Foreign
-Nationals with University Degrees), in force since 1 Jan. 2011 (AS 2010 5957;
+Amended by No I of the FA of 18 June 2010 (Simplified Admission for Foreign Nationals with University Degrees), in force since 1 Jan. 2011 (AS 2010 5957;
 BBl 2010 427 445).
-Inserted by No I of the Federal Act of 18 June 2010 (Simplified Admission for Foreign
-Nationals with University Degrees), in force since 1 Jan. 2011 (AS 2010 5957;
+Inserted by No I of the FA of 18 June 2010 (Simplified Admission for Foreign Nationals
+with University Degrees), in force since 1 Jan. 2011 (AS 2010 5957;
 BBl 2010 427 445).
-Amended by Annex No 1 of the Federal Act of 23 Dec. 2011 on Extra-Procedural Witness Protection, in force since 1 Jan. 2013 (AS 2012 6715; BBl 2011 1).
+Amended by Annex No 1 of the FA of 23 Dec. 2011 on Extra-Procedural Witness Protection, in force since 1 Jan. 2013 (AS 2012 6715; BBl 2011 1).
 
 9
 
@@ -700,7 +707,9 @@ of asylum seekers (Art. 43 of the Asylum Act of 26 June 199830, AsylA),
 temporarily admitted persons (Art. 85) and persons in need of protection
 (Art. 75 AsylA).
 
-2 The Federal Council shall establish the general conditions and regulate the procedure.
+2 The Federal Council shall establish the general conditions and regulate the proce-
+
+dure.
 
 Section 4
 
@@ -710,27 +719,26 @@ Art. 31
 1 Anyone recognised as stateless by Switzerland has the right to a residence permit
 
 in the canton in which they are lawfully residing.
+
 2 If the stateless person satisfies the criteria in Article 83 paragraph 7, the provisions
-
 on temporarily admitted persons of Article 83 paragraph 8 apply.
-3 Stateless persons with the right to a residence permit, who have lawfully resided in
-
-Switzerland for a minimum of five years, are entitled to a permanent residence
-permit.
+3 …31
 
 28
 29
 
 30
+31
 
 10
 
-Amended by Annex No 1 of the Federal Act of 20 June 2014 on Continuing Education
-and Training, in force since 1 Jan. 2017 (AS 2016 689; BBl 2013 3729).
-Repealed by No I of the Federal Act of 18 June 2010 (Simplified Admission for Foreign
-Nationals with University Degrees), with effect from 1 Jan. 2011 (AS 2010 5957;
+Amended by Annex No 1 of the FA of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017 (AS 2016 689; BBl 2013 3729).
+Repealed by No I of the FA of 18 June 2010 (Simplified Admission for Foreign Nationals
+with University Degrees), with effect from 1 Jan. 2011 (AS 2010 5957;
 BBl 2010 427 445).
 SR 142.31
+Repealed by Annex No 1 of the FA of 25 Sept. 2015, with effect from 1 Jan. 2018
+(AS 2016 3101, 2017 6171; BBl 2014 7991).
 
 Foreign Nationals Act
 
@@ -746,6 +754,7 @@ Short stay permit
 
 1 The short stay permit is granted for limited periods of stay of up to one year.
 2 It is granted for a specific purpose of stay and may be made subject to additional
+
 conditions.
 3 It may be extended by up to two years. A change of job is only possible for good
 
@@ -759,10 +768,12 @@ Residence permit
 
 1 The residence permit is granted for periods of stay with of more than a year.
 2 It is granted for a specific purpose of stay and may be made subject to additional
-conditions.
-3 It is subject to a time limit and may be extended, provided there are no grounds for
-revocation in terms of Article 62.
 
+conditions.
+
+3 It is subject to a time limit and may be extended, provided there are no grounds for
+
+revocation in terms of Article 62 paragraph 132.
 Art. 34
 
 Permanent residence permit
@@ -770,6 +781,7 @@ Permanent residence permit
 1 The permanent residence permit is granted for an unlimited duration and without
 
 conditions.
+
 2 Foreign nationals may be granted a permanent residence permit if:
 
 a.
@@ -780,47 +792,50 @@ without interruption for the last five years; and
 
 b.
 
-there are no grounds for revocation in terms of Article 62.
+there are no grounds for revocation in terms of Article 62 paragraph 1.
 
 3 The permanent residence permit may be granted after a shorter qualifying period if
 
 there is good cause.
+
 4 It may be granted to successfully integrated persons, in particular if the persons
 
 concerned have good knowledge of a national language after an uninterrupted period
 of stay on the basis of a residence permit for the last five years.
 5 Temporary periods of stay, in particular for education or training (Art. 27), do not
-
 count towards the uninterrupted period of stay in the last five years in accordance
 with paragraphs 2 letter a and 4. Periods of stay for education or training (Art. 27)
-are included if the person concerned, after their completion, held a permanent residence permit for an uninterrupted period of two years.31
 
-31
+32
 
-Amended by No I of the Federal Act of 18 June 2010 (Simplified Admission for Foreign
-Nationals with University Degrees), in force since 1 Jan. 2011 (AS 2010 5957;
-BBl 2010 427 445).
+Wording amended by No IV 3 of the FA of 19 June 2015 (Amendment to the Law of
+Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721). This
+amendment has been made throughout the text.
 
 11
 
 142.20
-Art. 35
 
 Migration
+
+are included if the person concerned, after their completion, held a permanent residence permit for an uninterrupted period of two years.33
+Art. 35
 
 Cross-border commuter permit
 
 1 The cross-border commuter permit is granted for employment in a border zone
 
 (Art. 25).
+
 2 Persons with a cross-border commuter permit must return to their place of resi-
 
 dence abroad at least once a week; the cross-border commuter permit may be made
 subject to additional conditions.
+
 3 It is subject to a time limit and may be extended.
 4 After an uninterrupted period of employment of five years, the holder has the right
-to extend a cross-border commuter permit, provided there are no grounds for revocation in terms of Article 62.
 
+to extend a cross-border commuter permit, provided there are no grounds for revocation in terms of Article 62 paragraph 1.
 Art. 36
 
 Place of residence
@@ -837,11 +852,12 @@ their place of residence to another canton must apply for the appropriate permit
 the new canton beforehand.
 2 Persons with a residence permit are entitled to move to another canton provided
 
-they are not unemployed and there are no grounds for revocation in terms of Article
-62.
+they are not unemployed and there are no grounds for revocation in terms of Article 62 paragraph 1.
+
 3 Persons with a permanent residence permit are entitled to move to another canton,
 
 provided there are no grounds for revocation in terms of Article 63.
+
 4 No permit is required for a temporary stay in another canton.
 
 Art. 38
@@ -857,20 +873,26 @@ Articles 22 and 23 are fulfilled.
 
 to engage in salaried employment may work anywhere in Switzerland. They require
 no additional authorisation to change jobs.
-3 Persons with a residence permit may be authorised to become self-employed if the
 
-requirements of Article 19 letters a and b are fulfilled.
-4 Persons with a permanent residence permit may be self-employed or engage in
-
-salaried employment anywhere in Switzerland.
+33
 
 12
 
+Amended by No I of the FA of 18 June 2010 (Simplified Admission for Foreign Nationals with University Degrees), in force since 1 Jan. 2011 (AS 2010 5957;
+BBl 2010 427 445).
+
 Foreign Nationals Act
 
-Art. 39
-
 142.20
+
+3 Persons with a residence permit may be authorised to become self-employed if the
+
+requirements of Article 19 letters a and b are fulfilled.
+
+4 Persons with a permanent residence permit may be self-employed or engage in
+salaried employment anywhere in Switzerland.
+
+Art. 39
 
 Employment of cross-border commuters
 
@@ -881,6 +903,7 @@ of another canton, they must apply for a permit from the new canton beforehand.
 After working for an uninterrupted period of five years, cross border commuters are
 entitled to change cantons.
 2 Persons with a cross-border commuter permit may be authorised to change jobs if
+
 the requirements in terms of Articles 21 and 22 are fulfilled. After working for an
 uninterrupted period of five years, cross border commuters are entitled to change
 cantons.
@@ -896,6 +919,7 @@ employment market
 
 Confederation remains responsible for quotas (Art. 20) as well as for derogations
 from the admission requirements (Art. 30) and for the approval procedure (Art. 99).
+
 2 If a foreign national is not entitled to work, the competent cantonal authority is
 
 required to issue a preliminary decision based on the employment market in order to
@@ -911,26 +935,17 @@ Identity cards
 2 Temporarily admitted persons (Art. 83) an identity card that indicates their legal
 
 status.
-3 Identity cards for persons with a permanent residence permit are issued for five
 
+3 Identity cards for persons with a permanent residence permit are issued for five
 years for control purposes.
 4 The identity card may carry a data chip. This contains the portrait photograph and
 
-fingerprints of the holder and the data contained in the machine-readable zone.32
-5 The Federal Council specifies which persons are issued with an identity card with a
+fingerprints of the holder and the data contained in the machine-readable zone.34
+34
 
-data chip and which data must be stored on the chip.33
-
-32
-
-33
-
-Amended by Art. 2 No I of the Federal Decree of 18 June 2010 (Development of the
-Schengen Acquis and Introduction of Biometric Data into Foreign National Identity
-Cards), in force since 24 Jan. 2011 (AS 2011 175; BBl 2010 51).
-Inserted by Art. 2 No I of the Federal Decree of 18 June 2010 (Development of the
-Schengen Acquis and Introduction of Biometric Data into Foreign National Identity
-Cards), in force since 24 Jan. 2011 (AS 2011 175; BBl 2010 51).
+Amended by Art. 2 No I of the FD of 18 June 2010 (Development of the Schengen
+Acquis and Introduction of Biometric Data into Foreign National Identity Cards), in force
+since 24 Jan. 2011 (AS 2011 175; BBl 2010 51).
 
 13
 
@@ -938,22 +953,25 @@ Cards), in force since 24 Jan. 2011 (AS 2011 175; BBl 2010 51).
 
 Migration
 
+5 The Federal Council specifies which persons are issued with an identity card with a
+data chip and which data must be stored on the chip.35
 6 The SEM specifies the form and the content of identity cards. It may delegate the
 
-production of identity cards wholly or partly to third parties.34
-Art. 41a35
+production of identity cards wholly or partly to third parties.36
+Art. 41a37
 
 Security and reading of the data chip
 
 1 The data chip must be protected against counterfeiting and its unauthorised read-
 
 ing. The Federal Council shall determine the technical requirements.
-2 The Federal Council is authorised to enter into agreements with the states bound by
 
+2 The Federal Council is authorised to enter into agreements with the states bound by
 any of the Schengen Association Agreements and with other states on the reading of
 the fingerprints stored on the data chip, provided the states concerned guarantee a
 level of data protection equivalent to that in Switzerland.
-Art. 41b36
+
+Art. 41b38
 
 Office issuing biometric identity cards
 
@@ -982,20 +1000,13 @@ they have sufficient financial resources.
 agement body, executive managers and other persons who have or could have a
 significant influence on the undertaking or production of foreign national identity
 cards must be of good reputation. Security screening in accordance with Article 6 of
-the Ordinance of 19 December 200137 on Personnel Security Screening may be
+the Ordinance of 19 December 200139 on Personnel Security Screening may be
 carried out.
+
 3 The SEM may at any time request the documents necessary to verify compliance
 
 with the requirements listed in paragraphs 1 and 2. If the issuing office is part of a
 corporate group, the requirements apply to the entire group.
-4 The provisions of paragraphs 1–3 apply to service providers and suppliers if the
-
-products or services provided are essential for the production of the identify cards.
-5 The Federal Council shall specify the additional requirements to be met by the
-
-issuing office, general contractors, service providers and suppliers.
-
-34
 
 35
 
@@ -1003,20 +1014,35 @@ issuing office, general contractors, service providers and suppliers.
 
 37
 
+38
+
+39
+
 14
 
-Inserted by Art. 2 No I of the Federal Decree of 18 June 2010 (Development of the
-Schengen Acquis and Introduction of Biometric Data into Foreign National Identity
-Cards), in force since 24 Jan. 2011 (AS 2011 175; BBl 2010 51).
-Inserted by Art. 2 No I of the Federal Decree of 18 June 2010 (Development of the
-Schengen Acquis and Introduction of Biometric Data into Foreign National Identity
-Cards), in force since 24 Jan. 2011 (AS 2011 175; BBl 2010 51).
-Inserted by Art. 2 No I of the Federal Decree of 18 June 2010 (Development of the
-Schengen Acquis and Introduction of Biometric Data into Foreign National Identity
-Cards), in force since 24 Jan. 2011 (AS 2011 175; BBl 2010 51).
+Inserted by Art. 2 No I of the FD of 18 June 2010 (Development of the Schengen Acquis
+and Introduction of Biometric Data into Foreign National Identity Cards), in force since
+24 Jan. 2011 (AS 2011 175; BBl 2010 51).
+Inserted by Art. 2 No I of the FD of 18 June 2010 (Development of the Schengen Acquis
+and Introduction of Biometric Data into Foreign National Identity Cards), in force since
+24 Jan. 2011 (AS 2011 175; BBl 2010 51).
+Inserted by Art. 2 No I of the FD of 18 June 2010 (Development of the Schengen Acquis
+and Introduction of Biometric Data into Foreign National Identity Cards), in force since
+24 Jan. 2011 (AS 2011 175; BBl 2010 51).
+Inserted by Art. 2 No I of the FD of 18 June 2010 (Development of the Schengen Acquis
+and Introduction of Biometric Data into Foreign National Identity Cards), in force since
+24 Jan. 2011 (AS 2011 175; BBl 2010 51).
 SR 120.4
 
 Foreign Nationals Act
+
+142.20
+
+4 The provisions of paragraphs 1–3 apply to service providers and suppliers if the
+products or services provided are essential for the production of the identify cards.
+5 The Federal Council shall specify the additional requirements to be met by the
+
+issuing office, general contractors, service providers and suppliers.
 
 Chapter 7
 
@@ -1026,16 +1052,14 @@ Art. 42
 
 Family members of Swiss nationals
 
-142.20
-
 1 The foreign spouse and unmarried children under 18 of a Swiss national who live
 
 with the Swiss national are entitled to be granted a residence permit and to have their
 residence permit extended.
 2 Foreign family members of Swiss nationals are entitled are entitled to be granted a
+
 residence permit and to have their residence permit extended if they are in the possession of a permanent residence permit from a country with which an agreement on
 the free movement of persons has been concluded. Family members are:
-
 a.
 
 the spouse and the relatives in the descending line who are under 21 or who
@@ -1081,6 +1105,12 @@ c.
 
 they do not depend on social assistance.
 
+15
+
+142.20
+
+Migration
+
 Art. 45
 
 Spouses and children of persons with a short stay permit
@@ -1099,19 +1129,13 @@ c.
 
 they do not depend on social assistance.
 
-15
-
-142.20
-
-Migration
-
-Art. 45a38
+Art. 45a40
 
 Annulment of marriage
 
 If, on assessing the reunification of spouses in accordance with Articles 42–45, the
 competent authorities have reason to believe that there are grounds under Article
-105 numbers 5 or 6 of the Civil Code39 (CC) for the marriage to be annulled, they
+105 numbers 5 or 6 of the Civil Code41 (CC) for the marriage to be annulled, they
 shall report this to the competent authority under Article 106 CC. The request for the
 reunification of spouses is suspended until this authority makes its decision. If the
 authority raises an action for annulment, the request is suspended until a legally
@@ -1128,9 +1152,11 @@ Time limit for family reunification
 1 The right to family reunification must be exercised within five years. Children over
 
 twelve must be reunified with their family within twelve months.
+
 2 The foregoing time limits do not apply to family reunification in terms of Article
 
 42 paragraph 2.
+
 3 The time limits for family members of:
 
 a.
@@ -1145,19 +1171,27 @@ foreign nationals begin with the granting of a residence or permanent residence 
 
 family reasons therefor. If necessary, children over 14 shall be consulted on family
 reunification.
+
+40
+41
+
+16
+
+Inserted by No I 1 of the FA of 15 June 2012 on Measures against Forced Marriages, in
+force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
+SR 210
+
+Foreign Nationals Act
+
 Art. 48
+
+142.20
 
 Children fostered with a view to adoption
 
 1 Foster children are entitled to receive a residence permit and to have their resi-
 
 dence permit extended if:
-
-38
-39
-
-16
-
 a.
 
 their adoption is planned in Switzerland;
@@ -1169,13 +1203,6 @@ the requirements under civil law for the adoption of foster children are fulfill
 c.
 
 their entry for the purpose the adoption was lawful.
-
-Inserted by No I 1 of the Federal Act of 15 June 2012 on Measures against Forced Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
-SR 210
-
-Foreign Nationals Act
-
-142.20
 
 2 If the adoption falls through, the foster children are entitled to an extension of their
 
@@ -1206,7 +1233,8 @@ important personal reasons make an extended residency in Switzerland necessary.
 
 if a spouse has been the victim of marital violence or did not marry of his or her own
 free will and social reintegration in the country of origin appears to be seriously
-prejudiced.40
+prejudiced.42
+
 3 The time limit for being granted a permanent residence permit is governed by
 
 Article 34.
@@ -1218,7 +1246,8 @@ Expiry of the right to family reunification
 
 a.
 
-they are exercised in abuse of the law, in particular to circumvent the regulations of this Act and of its implementing provisions on admission and residence;
+they are exercised unlawfully, in particular to circumvent the regulations of
+this Act and of its implementing provisions on admission and residence;
 
 b.
 
@@ -1226,29 +1255,31 @@ there are grounds for revocation in terms of Article 63.
 
 2 The rights in terms of Articles 43, 48 and 50 expire if:
 
-a.
+42
 
-they are exercised in abuse of the law, in particular to circumvent the regulations of this Act and of its implementing provisions on admission and residency;
-
-b.
-
-there are grounds for revocation in terms of Article 62.
-
-Art. 52
-
-Registered partnership
-
-The provisions of this Chapter on foreign spouses apply mutatis mutandis to registered partnerships of same-sex couples.
-40
-
-Amended by No I 1 of the Federal Act of 15 June 2012 on Measures against Forced
-Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
+Amended by No I 1 of the FA of 15 June 2012 on Measures against Forced Marriages, in
+force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
 
 17
 
 142.20
 
 Migration
+
+a.
+
+they are exercised unlawfully, in particular to circumvent the regulations of
+this Act and of its implementing provisions on admission and residency;
+
+b.
+
+there are grounds for revocation in terms of Article 62 paragraph 1.
+
+Art. 52
+
+Registered partnership
+
+The provisions of this Chapter on foreign spouses apply mutatis mutandis to registered partnerships of same-sex couples.
 
 Chapter 8
 
@@ -1267,9 +1298,7 @@ the participation of the foreign population in public life.
 3 They shall in particular encourage language acquisition, professional advancement,
 
 access to health care and efforts that facilitate co-existence and mutual understanding between the Swiss and the foreign population.
-4 They shall take account of the special concerns related to the integration of wom-
-
-en, children and young people.
+4 They shall take account of the special concerns related to the integration of women, children and young people.
 5 In the case of integration, the authorities of the Confederation, cantons and com-
 
 munes, the social partners, the non-governmental organisations and the expatriate’
@@ -1283,11 +1312,12 @@ Consideration of integration in the case of decisions
 a language course or an integration course. This also applies to the granting of
 permits for family reunification (Art. 43–45). The obligation to take a course may be
 stipulated in an integration agreement.
+
 2 The authorities shall take the degree of integration into consideration when grant-
 
 ing permanent residence permits (Art. 34 para. 4) and when exercising their discretionary powers, in particular in the case of removal and expulsion as well as of bans
 on entry (Art. 96).
-Art. 5541
+Art. 5543
 
 Financial contributions
 
@@ -1295,31 +1325,30 @@ Financial contributions
 
 accordance with paragraphs 2 and 3. These contributions supplement the payments
 made by the cantons to promote integration. It shall in particular subsidise projects
+43
+
+18
+
+Amended by Annex No I of the FA of 14 Dec. 2012, in force since 1 Jan. 2014 (AS 2013
+4375 5357; BBl 2010 4455, 2011 7325).
+
+Foreign Nationals Act
+
+142.20
+
 that support the acquisition of a national language. Contributions are normally only
 granted if the cantons, communes or third parties share the costs appropriately.
 2 The
 
 contributions for temporarily admitted persons, recognised refugees and
 vulnerable persons with residence permits whose social assistance costs are reimbursed to the cantons by the Confederation under Article 87 of this Act and Articles
-88 and 89 of the AsylA42 shall be granted to the cantons as flat-rate payments for
+88 and 89 of the AsylA44 shall be granted to the cantons as flat-rate payments for
 integration or funding for cantonal integration programmes. They may be made
-
-41
-42
-
-18
-
-Amended by Annex No I of the Federal Act of 14 Dec. 2012, in force since 1 Jan. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-SR 142.31
-
-Foreign Nationals Act
-
-142.20
-
 dependent on the achievement of socio-political goals and be restricted to specific
 groups.
-3 The other contributions shall be granted for funding cantonal integration programmes and programmes and projects of national importance that help to promote
+3 The other contributions shall be granted for funding cantonal integration pro-
+
+grammes and programmes and projects of national importance that help to promote
 the integration of foreign nationals irrespective of their status. The coordination and
 conduct of programme and project activities may be delegated to third parties.
 4 The Federal Council shall fix the level of the federal contributions under para-
@@ -1351,27 +1380,20 @@ ing foreign nationals, in particular in the fields of unemployment insurance, vo
 2 It shall ensure the exchange of information and experiences with the cantons.
 3 The cantons shall designate a contact office for integration matters for the SEM.
 
-Art. 5843
+Art. 5845
 
-Federal Commission on Migration44
+Federal Commission on Migration46
 
 1 The Federal Council shall appoint an advisory commission consisting of foreign
 
 nationals as well as Swiss nationals.
-2 The Commission shall deal with social, economic, cultural, political, demographic
-
-and legal issues that arise from the entry, residence and return of all foreign nationals, including asylum seekers.
-3 It shall work with the competent authorities of the Confederation, the cantons and
-
-the communes and with non-governmental organisations involved in migration
-matters; these include the cantonal and communal commissions for foreign nationals
-involved in integration. It shall participate in the international exchange of views and
-experiences.
-43
 44
+45
+46
 
-Amended by Annex No I of the Federal Act of 14 Dec. 2012, in force since 1 Jan. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+SR 142.31
+Amended by Annex No I of the FA of 14 Dec. 2012, in force since 1 Jan. 2014 (AS 2013
+4375 5357; BBl 2010 4455, 2011 7325).
 The name of this administrative body was modified on 1 Jan. 2016 pursuant to Art. 16
 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937).
 
@@ -1381,29 +1403,41 @@ para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937).
 
 Migration
 
-4 The Commission may be consulted on questions of principle relating to the promotion of integration. It is entitled to request financial contributions from the SEM for
+2 The Commission shall deal with social, economic, cultural, political, demographic
+
+and legal issues that arise from the entry, residence and return of all foreign nationals, including asylum seekers.
+3 It shall work with the competent authorities of the Confederation, the cantons and
+
+the communes and with non-governmental organisations involved in migration
+matters; these include the cantonal and communal commissions for foreign nationals
+involved in integration. It shall participate in the international exchange of views and
+experiences.
+4 The Commission may be consulted on questions of principle relating to the promo-
+
+tion of integration. It is entitled to request financial contributions from the SEM for
 conducting integration projects of national importance.
 5 The Federal Council may assign additional tasks to the Commission.
 
 Chapter 9
 
-Travel Documents45
+Travel Documents47
 
 Art. 59
 1 The SEM may issue travel documents for foreign nationals without identification
 
 documents.
+
 2 Foreign nationals are entitled to travel documents if:
 
 a.
 
 they meet refugee status in accordance with the Agreement of 28 July
-195146 on the Legal Status of Refugees;
+195148 on the Legal Status of Refugees;
 
 b.
 
 they are recognised as stateless persons by Switzerland in accordance with
-the Treaty of 28 September 195447 on the Legal Status of Stateless Persons;
+the Treaty of 28 September 195449 on the Legal Status of Stateless Persons;
 
 c.
 
@@ -1411,55 +1445,45 @@ they do not have identification documents but hold a permanent residence
 permit.
 
 3 Any person who has seriously or repeatedly violated or represents a threat to public
-
 security and order in Switzerland or abroad, or who represents a threat to Switzerland’s internal or external security, or who is subject to a legally enforceable order
-for expulsion from Switzerland under Article 66a or 66abis SCC48 or Article 49a or
-49abis MCC49 does not have a right to travel documents.50
-4 The recording of biometric data and the passing on of identity data to the issuing
-authority may be delegated entirely or in part to third parties. Article 6a of the
-Federal Identity Documents Act of 22 June 200151 applies mutatis mutandis.52
-5 Travel documents for foreign nationals may be furnished with a data chip. The data
+for expulsion from Switzerland under Article 66a or 66abis SCC50 or Article 49a or
+49abis MCC51 does not have a right to travel documents.52
 
-chip may contain a digitalised facial image and the fingerprints of the holder. Other
-identity data in accordance with Article 111 paragraph 2 letters a, c and e may be
-45
-
-46
 47
+
 48
 49
 50
-
 51
 52
 
 20
 
-Expression in accordance with No I of the Federal Act of 20 June 2014 (Violations of the
-Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct.
-2015 (AS 2015 3023; BBl 2013 2561). This amendment has been made throughout the
-text.
+Expression in accordance with No I of the FA of 20 June 2014 (Violations of the Duty of
+Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS
+2015 3023; BBl 2013 2561). This amendment has been made throughout the text.
 SR 0.142.30
 SR 0.142.40
 SR 311.0
 SR 321.0
-Amended by Annex No I of the Federal Act of 20 March 2015 (Implementation of Art.
-121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-SR 143.1
-Amended by Art. 2 No 2 of the Federal Decree of 13 June 2008 on the Approval and
-Implementation of the Exchange of Notes between Switzerland and the EU on Biometric
-Passports and Travel Documents, in force since 1 Oct. 2011 (AS 2009 5521, 2011 4033;
-BBl 2007 5159).
+Amended by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para.
+3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
 
 Foreign Nationals Act
 
 142.20
 
-stored on the chip. Article 2a of the Federal Identity Documents Act of 22 June 2001
-applies mutatis mutandis.53
-6 The Federal Council shall determine the types of travel documents for foreign
+4 The recording of biometric data and the passing on of identity data to the issuing
+authority may be delegated entirely or in part to third parties. Article 6a of the
+Federal Identity Documents Act of 22 June 200153 applies mutatis mutandis.54
+5 Travel documents for foreign nationals may be furnished with a data chip. The data
 
-nationals that will be furnished with a data chip and what data is to be stored thereon.54
+chip may contain a digitalised facial image and the fingerprints of the holder. Other
+identity data in accordance with Article 111 paragraph 2 letters a, c and e may be
+stored on the chip. Article 2a of the Federal Identity Documents Act of 22 June 2001
+applies mutatis mutandis.55
+6 The Federal Council shall determine the types of travel documents for foreign
+nationals that will be furnished with a data chip and what data is to be stored thereon.56
 
 Chapter 10 End of the Period of Stay
 Section 1
@@ -1468,6 +1492,7 @@ Art. 60
 1 The Confederation may facilitate the independent and proper exit of foreign na-
 
 tionals by providing return and reintegration assistance.
+
 2 The following persons may claim return and reintegration assistance:
 
 a.
@@ -1485,39 +1510,32 @@ persons covered by Article 30 paragraph 1 letters d and e.
 
 a.
 
-return counselling in accordance with Article 93 paragraph 1 letter a
-AsylA55;
-
-abis. access to projects in Switzerland aiming to preserve the ability to return in
-accordance with Article 93 paragraph 1 letter b AsylA;
-
 53
-
 54
 
 55
+
 56
 
-b.
+57
 
-participation in projects in the native country, county of origin or third country that facilitate return and reintegration in accordance with Article 93 paragraph 1 letter c AsylA;
+return counselling in accordance with Article 93 paragraph 1 letter a
+AsylA57;
 
-c.
-
-financial support in individual cases to facilitate integration or to provide
-medical care in the native country, county of origin or third country in accordance with Article 93 paragraph 1 letter d AsylA.56
-
-Inserted by Art. 2 No 2 of the Federal Decree of 13 June 2008 on the Approval and
-Implementation of the Exchange of Notes between Switzerland and the EU on Biometric
-Passports and Travel Documents, in force since 1 Oct. 2011 (AS 2009 5521, 2011 4033;
-BBl 2007 5159).
-Inserted by Art. 2 No 2 of the Federal Decree of 13 June 2008 on the Approval and
-Implementation of the Exchange of Notes between Switzerland and the EU on Biometric
-Passports and Travel Documents, in force since 1 Oct. 2011 (AS 2009 5521, 2011 4033;
-BBl 2007 5159).
+SR 143.1
+Amended by Art. 2 No 2 of the FD of 13 June 2008 on the Approval and Implementation
+of the Exchange of Notes between Switzerland and the EU on Biometric Passports and
+Travel Documents, in force since 1 Oct. 2011 (AS 2009 5521, 2011 4033; BBl 2007
+5159).
+Inserted by Art. 2 No 2 of the FD of 13 June 2008 on the Approval and Implementation of
+the Exchange of Notes between Switzerland and the EU on Biometric Passports and
+Travel Documents, in force since 1 Oct. 2011 (AS 2009 5521, 2011 4033; BBl 2007
+5159).
+Inserted by Art. 2 No 2 of the FD of 13 June 2008 on the Approval and Implementation of
+the Exchange of Notes between Switzerland and the EU on Biometric Passports and
+Travel Documents, in force since 1 Oct. 2011 (AS 2009 5521, 2011 4033; BBl 2007
+5159).
 SR 142.31
-Amended by No IV 2 of the Federal Act of 16 Dec. 2005, in force since 1 Jan. 2008
-(AS 2006 4745, 2007 5573; BBl 2002 3709).
 
 21
 
@@ -1525,8 +1543,20 @@ Amended by No IV 2 of the Federal Act of 16 Dec. 2005, in force since 1 Jan. 200
 
 Migration
 
-4 The Federal Council shall regulate the requirements and the procedure regarding
+abis. access to projects in Switzerland aiming to preserve the ability to return in
+accordance with Article 93 paragraph 1 letter b AsylA;
+b.
 
+participation in projects in the native country, country of origin or third
+country that facilitate return and reintegration in accordance with Article 93
+paragraph 1 letter c AsylA;
+
+c.
+
+financial support in individual cases to facilitate integration or to provide
+medical care in the native country, country of origin or third country in accordance with Article 93 paragraph 1 letter d AsylA.58
+
+4 The Federal Council shall regulate the requirements and the procedure regarding
 the payment and accounting of the contributions.
 
 Section 2
@@ -1555,16 +1585,42 @@ d.
 
 on expulsion in terms of Article 68;
 
-e.57 on the holder becoming subject to a legally enforceable order for expulsion
-from Switzerland under Article 66a SCC58 or Article 49a MCC59;
-f.60 on the enforcement of an order for expulsion from Switzerland under Article
+e.59 on the holder becoming subject to a legally enforceable order for expulsion
+from Switzerland under Article 66a SCC60 or Article 49a MCC61;
+f.62 on the enforcement of an order for expulsion from Switzerland under Article
 66abis SCC or 49abis MCC.
 2 If a foreign national leaves Switzerland without giving notice of departure, a short
 
 stay permit expires after three months, and a residence or permanent residence
 permit after six months. On request, a permanent residence permit may remain valid
 for a further four years.
-Art. 62
+
+58
+59
+
+60
+61
+62
+
+22
+
+Amended by No IV 2 of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 3709).
+Inserted by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–
+6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences
+(AS 2016 2329; BBl 2013 5975). Amended by No IV 3 of the FA of 19 June 2015
+(Amendment to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016
+1249; BBl 2012 4721).
+SR 311.0
+SR 321.0
+Inserted by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–
+6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+
+Foreign Nationals Act
+
+Art. 6263
+
+142.20
 
 Revocation of permits and other rulings
 
@@ -1576,36 +1632,14 @@ a.
 or their representative in the permit procedure makes false statements or
 conceals material facts;
 
-b.61 has been given a long custodial sentence or has been made subject to a criminal measure in terms of Articles 59–61 or 64 of the Criminal Code62;
+b.
+
+has been given a long custodial sentence or has been made subject to a criminal measure in terms of Articles 59–61 or 64 of the SCC64;
+
 c.
-
-57
-
-58
-59
-60
-
-61
-
-62
-
-22
 
 has seriously or repeatedly violated or represents a threat to public security
 and order in Switzerland or abroad or represents a threat to internal or external security;
-Inserted by Annex No I of the Federal Act of 20 March 2015 (Implementation of Art. 121
-para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain
-offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-SR 311.0
-SR 321.0
-Inserted by Annex No I of the Federal Act of 20 March 2015 (Implementation of Art. 121
-para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain
-offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-Amended by Annex No I of the Federal Act of 20 March 2015 (Implementation of Art.
-121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-SR 311.0
-
-Foreign Nationals Act
 
 d.
 
@@ -1613,24 +1647,21 @@ fails to fulfil an obligation linked to the decision;
 
 e.
 
-or a person they must care for is dependent on social assistance.
+a person they must care for is dependent on social assistance;
 
-142.20
-
+f.65 has attempted to obtain Swiss citizenship unlawfully or his or her Swiss citizenship has been revoked based on a legally binding ruling issued in connection with a declaration of nullity under Article 36 of the Swiss Citizenship
+Act of 20 June 201466.
 2 Revocation is not permitted if justified solely by conviction for an offence for
 
 which a sentence or measure has been imposed, where the court has refrained from
-imposing an order for expulsion from Switzerland.63
+imposing an order for expulsion from Switzerland.
 Art. 63
 
 Revocation of the permanent residence permit
 
 1 The permanent residence permit may be revoked only if:
 
-a.
-
-the requirements of Article 62 letter a or b64 are fulfilled;
-
+a.67 the requirements of Article 62 paragraph 1 letter a or b are fulfilled;
 b.
 
 the foreign national has seriously violated or represents a threat to public security and order in Switzerland or abroad or represents a threat to internal or
@@ -1639,35 +1670,57 @@ external security;
 c.
 
 the foreign national or a person they must care for is dependent permanently
-and to a large extent on social assistance.
+and to a large extent on social assistance;
 
+d.68 the foreign national has attempted to obtain Swiss citizenship unlawfully or
+his or her Swiss citizenship has been revoked based on a legally binding ruling issued in connection with a declaration of nullity under Article 36 of the
+Swiss Citizenship Act of 20 June 201469;
+63
+64
+65
+66
+67
+68
+69
+
+Amended by No IV 3 of the FA of 19 June 2015 (Amendment to the Law of Criminal
+Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+SR 311.0
+Inserted by Annex No II 1 of the Swiss Citizenship Act of 20 June 2014, in force since 1
+Jan. 2018 (AS 2016 2561; BBl 2011 2825).
+SR 141.0
+Amended by No IV 3 of the FA of 19 June 2015 (Amendment to the Law of Criminal
+Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+Inserted by Annex No II 1 of the Swiss Citizenship Act of 20 June 2014, in force since 1
+Jan. 2018 (AS 2016 2561; BBl 2011 2825).
+SR 141.0
+
+23
+
+142.20
+
+Migration
+
+e.70 the foreign national has been issued with an order for expulsion.
 2 The permanent residence permit of foreign nationals who have resided in Switzer-
 
 land in a law-abiding manner for an uninterrupted period of more than 15 years may
-be revoked only on the grounds set out in paragraph 1 letter b and Article 62 letter
-b65.
+be revoked only on the grounds set out in paragraph 1 letter b and Article 62 paragraph 1 letter b.71
+
 3 Revocation is not permitted if justified solely by conviction for an offence for
 
 which a sentence or measure has been imposed, where the court has refrained from
-imposing an order for expulsion from Switzerland.66
+imposing an order for expulsion from Switzerland.72
 
 Section 3
 
 Procedures to Remove and Keep People Away
 
-Art. 6467
+Art. 6473
 
 Removal order
 
 1 The competent authorities shall issue an ordinary removal order if:
-
-63
-
-64
-65
-66
-
-67
 
 a.
 
@@ -1676,38 +1729,21 @@ a foreign national does not possess a required permit;
 b.
 
 a foreign national does not fulfil or no longer fulfils the entry requirements
-(Art. 5).
+(Art. 5);
 
 c.
 
 a foreign national is refused a permit, or the permit is revoked or not extended following a permitted period of stay.
-Inserted by Annex No I of the Federal Act of 20 March 2015 (Implementation of Art. 121
-para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain
-offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-Now: Art. 62 para. 1 let. a or b.
-Now: Art. 62 para. 1 let. b.
-Inserted by Annex No I of the Federal Act of 20 March 2015 (Implementation of Art. 121
-para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain
-offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-Amended by Art. 2 No 1 of the Federal Decree of 18 June 2010 on the Adoption of the
-EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since
-1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-
-23
-
-142.20
-
-Migration
 
 2 Where foreign nationals who are illegally resident in Switzerland hold a valid
 
-residence document for another State that is bound by one of the SchengenAssociation Agreements68 (a Schengen State), they must be requested without any
+residence document for another State that is bound by one of the SchengenAssociation Agreements74 (a Schengen State), they must be requested without any
 formal procedure to proceed immediately to that State. If they fail to comply with
 this request, an order in accordance with paragraph 1 must be issued. If immediate
 departure is required on grounds of public security and order or internal or external
 security, an order must be issued without a prior request to leave.
-3 An appeal against orders under paragraph 1 letters a and b must be filed within five
 
+3 An appeal against orders under paragraph 1 letters a and b must be filed within five
 working days of notification of the order. The appeal does not have suspensive
 effect. The appeal authority shall decide within ten days on whether suspensive
 effect will apply.
@@ -1715,71 +1751,105 @@ effect will apply.
 
 any unaccompanied minor foreign national to safeguard the minor's interests during
 the removal proceedings.
+70
+71
+72
+
+73
+
+74
+
+24
+
+Originally let. d. Amended by Annex No 1 of the FA of 19 June 2015 (Amendment to the
+Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+Amended by No IV 3 of the FA of 19 June 2015 (Amendment to the Law of Criminal
+Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+Inserted by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–
+6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive
+on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011
+(AS 2010 5925; BBl 2009 8881).
+These Agreements are listed in Annex No 1.
+
+Foreign Nationals Act
+
+142.20
+
 5 The Federal Council shall determine the role, responsibilities and duties of the
 
-representative mentioned in paragraph 4.69
-Art. 64a70
+representative mentioned in paragraph 4.75
+Art. 64a76
 
 Removal under the Dublin Association Agreements
 
 1 If a different state that is bound by one of the Dublin Association Agreements
 
-(para. 4) is responsible for conducting an asylum procedure on the basis of Regulation (EC) No. 604/201371 (Dublin State), the SEM shall issue a removal order
-against a person who is residing illegally in Switzerland.72
+(para. 4) is responsible for conducting an asylum procedure on the basis of Regulation (EC) No. 604/201377 (Dublin State), the SEM shall issue a removal order
+against a person who is residing illegally in Switzerland.78
 2 An appeal must be filed within five working days of notification of the order. The
 
 appeal does not have suspensive effect. The foreign national may apply for the order
 to be suspended within the deadline for filing the appeal. The Federal Administrative
 Court shall decide on the matter within five days of receipt of the application. If the
 removal order is not suspended within this period, it may be enforced.
-
-68
-69
-
-70
-
-71
-
-72
-
-24
-
-These Agreements are listed in Annex No 1.
-Inserted by Annex No I 1 of the Federal Decree of 26 Sept. 2014 (Adoption of R[EU]
-No 604/2013 establishing the criteria and mechanisms for determining the Member State
-responsible for examining an application for international protection), in force since
-1 July 2015 (AS 2015 1841; BBl 2014 2675).
-Inserted by No 1 of the Federal Act of 13 June 2008 (Amendments in implementation of
-the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
-(AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937). Amended by Art. 2 No 1 of the Federal Decree of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal
-Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925;
-BBl 2009 8881).
-Council Regulation (EC) No 604/2013 of 26 June 2013 establishing the criteria and
-mechanisms for determining the Member State responsible for examining an asylum application lodged in one of the Member States by a third-country national; (new version),
-Amended by OJ L 180 of 29.6.2013, p. 31.
-Amended by Annex No I 1 of the Federal Decree of 26 Sept. 2014 (Adoption of R[EU]
-No 604/2013 establishing the criteria and mechanisms for determining the Member State
-responsible for examining an application for international protection), in force since
-1 July 2015 (AS 2015 1841; BBl 2014 2675).
-
-Foreign Nationals Act
-
-142.20
-
 3 The canton of residence of the foreign national concerned is responsible for the
-
 enforcement of the removal order and, if necessary, for the payment and funding of
 social and emergency assistance.
-3bis In the case of unaccompanied minors, Article 64 paragraph 4 applies.73
+3bis In the case of unaccompanied minors, Article 64 paragraph 4 applies.79
 4 The Dublin Association Agreements are listed in Annex 1 no. 2.
 
-Art. 64b74
+Art. 64b80
 
 Removal order on standard form
 
 Where a person has entered Switzerland illegally, they are notified of the removal
 order by means of a standard form.
-Art. 64c75
+
+75
+
+76
+
+77
+
+78
+
+79
+
+80
+
+Inserted by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013
+establishing the criteria and mechanisms for determining the Member State responsible
+for examining an application for international protection), in force since 1 July 2015 (AS
+2015 1841; BBl 2014 2675).
+Inserted by No 1 of the FA of 13 June 2008 (Amendments in implementation of the
+Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
+(AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937). Amended by Art. 2 No 1 of the FD of
+18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants
+(Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925;
+BBl 2009 8881).
+Council Regulation (EC) No 604/2013 of 26 June 2013 establishing the criteria and
+mechanisms for determining the Member State responsible for examining an asylum application lodged in one of the Member States by a third-country national; (new version),
+Amended by OJ L 180 of 29.6.2013, p. 31.
+Amended by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013
+establishing the criteria and mechanisms for determining the Member State responsible
+for examining an application for international protection), in force since 1 July 2015 (AS
+2015 1841; BBl 2014 2675).
+Inserted by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013
+establishing the criteria and mechanisms for determining the Member State responsible
+for examining an application for international protection), in force since 1 July 2015 (AS
+2015 1841; BBl 2014 2675).
+Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on
+the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS
+2010 5925; BBl 2009 8881).
+
+25
+
+142.20
+
+Migration
+
+Art. 64c81
 
 Removal without formal procedure
 
@@ -1792,12 +1862,12 @@ they are being readmitted by Belgium, Germany, Estonia, France, Italy, Latvia, L
 Sweden, Slovakia, Slovenia, Spain or Hungary on the basis of a readmission
 agreement;
 
-b.76 they have been refused entry previously in accordance with Article 13 of the
-Schengen Borders Code77.
+b.82 they have been refused entry previously in accordance with Article 1383 of
+the Schengen Borders Code84.
 2 If requested immediately by the person concerned, an order shall be issued on a
 
 standard form (Art. 64b).
-Art. 64d78
+Art. 64d85
 
 Departure deadline and immediate enforcement
 
@@ -1806,45 +1876,24 @@ Departure deadline and immediate enforcement
 and thirty days must be set. A longer period must be set or the departure deadline
 extended if special circumstances such as the family situation, health problems or a
 long period of stay so require.
-73
-
-74
-
-75
-
-76
-
-77
-78
-
-Inserted by Annex No I 1 of the Federal Decree of 26 Sept. 2014 (Adoption of R[EU]
-No 604/2013 establishing the criteria and mechanisms for determining the Member State
-responsible for examining an application for international protection), in force since
-1 July 2015 (AS 2015 1841; BBl 2014 2675).
-Inserted by Art. 2 No 1 of the Federal Decree of 18 June 2010 on the Adoption of the
-EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since
-1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-Inserted by Art. 2 No 1 of the Federal Decree of 18 June 2010 on the Adoption of the
-EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since
-1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-Amended by Annex to the Federal Decree of 26 Sept. 2014 (Adoption of Regulation (EU)
-No 1051/2013 in order to provide for common rules on the temporary reintroduction of
-border control at internal borders in exceptional circumstances), in force since
-1 March 2015 (AS 2015 535; BBl 2014 3373).
-See footnote to Art. 7 para. 3.
-Inserted by Art. 2 No 1 of the Federal Decree of 18 June 2010 on the Adoption of the
-EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since
-1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-
-25
-
-142.20
-
-Migration
-
 2 The removal order must be enforced immediately or a departure deadline of less
 
 than seven days may be set where:
+
+81
+
+82
+
+83
+
+84
+85
+
+86
+87
+
+26
+
 a.
 
 the person concerned represents a threat to public security and order or represents a threat to internal or external security;
@@ -1865,14 +1914,33 @@ the person concerned is being readmitted by a State under Article 64c paragraph 
 
 e.
 
-the person concerned was previously refused entry in accordance with Article 13 of the Schengen Borders Code79 (Art. 64c para. 1 let. b);
+the person concerned was previously refused entry in accordance with Article 1386 of the Schengen Borders Code87 (Art. 64c para. 1 let. b);
+Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on
+the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS
+2010 5925; BBl 2009 8881).
+Amended by Annex to the FD of 26 Sept. 2014 (Adoption of Regulation (EU) No
+1051/2013 in order to provide for common rules on the temporary reintroduction of border control at internal borders in exceptional circumstances), in force since 1 March 2015
+(AS 2015 535; BBl 2014 3373).
+Now: Art. 14. (Regulation [EU] 2016/399 of the European Parliament and of the Council
+of 9 March 2016 on a Union Code on the rules governing the movement of persons across
+borders [Schengen Borders Code] OJ L 77 of 23.3.2016, p. 1).
+See footnote to Art. 7 para. 3.
+Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on
+the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS
+2010 5925; BBl 2009 8881).
+See footnote to Art. 64c para. 1 let. b.
+OJ L 105 of 13.4. 2006, p. 23.
+
+Foreign Nationals Act
 
 f.
+
+142.20
 
 the person concerned is being removed under the Dublin Association
 Agreements (Art. 64a).
 
-Art. 64e80
+Art. 64e88
 
 Obligations on giving notice of a removal order
 
@@ -1889,7 +1957,7 @@ c.
 
 to hand in travel documents.
 
-Art. 64f81
+Art. 64f89
 
 Translation of the removal order
 
@@ -1900,46 +1968,55 @@ which he or she may be assumed to understand.
 2 If notice is given of the removal order by means of a standard form under Article
 
 64b, no translation is made. The person concerned shall be provided with an information sheet with an explanation of the removal order.
-
-79
-80
-
-81
-
-26
-
-OJ L 105 of 13.4. 2006, p. 23.
-Inserted by Art. 2 No 1 of the Federal Decree of 18 June 2010 on the Adoption of the
-EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since
-1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-Inserted by Art. 2 No 1 of the Federal Decree of 18 June 2010 on the Adoption of the
-EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since
-1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-
-Foreign Nationals Act
-
-Art. 6582
-
-142.20
+Art. 6590
 
 Refusal of entry and removal at the airport
 
 1 If entry is refused at the border control at the airport, the foreign national must
 
 leave Switzerland immediately.
+
 2 The SEM shall issue a reasoned and appealable decision within 48 hours on a form
 
-in accordance with Annex V Part B of the Schengen Borders Code83. Any appeal
-must be filed within 48 hours of notification of the decision. It does not have suspensive effect. The appellate authority shall decide on the appeal within 72 hours.84
-3 Persons subject to a removal order are permitted to remain in the airport interna-
-
-tional transit zone for a maximum of 15 days in order to prepare for their onward
+in accordance with Annex V Part B of the Schengen Borders Code91. Any appeal
+must be filed within 48 hours of notification of the decision. It does not have suspensive effect. The appellate authority shall decide on the appeal within 72 hours.92
+3 Persons subject to a removal order are permitted to remain in the airport international transit zone for a maximum of 15 days in order to prepare for their onward
 journey, provided deportation (Article 69) or detention pending deportation or
 coercive detention (Art. 76, 77 and 78) is not ordered. The provisions on temporary
+
+88
+
+89
+
+90
+
+91
+92
+
+Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on
+the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS
+2010 5925; BBl 2009 8881).
+Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on
+the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS
+2010 5925; BBl 2009 8881).
+Amended by Art. 2 of the FD of 13 June 2008 on the Approval and the Implementation of
+the Exchange of Notes between Switzerland and the European Community on the Acceptance of the Schengen Borders Code, in force since 12 Dec. 2008 (AS 2008 5629 5405
+Art. 2 let. b; BBl 2007 7937).
+See footnote to Art. 7 para. 3
+Amended by Annex to the FD of 26 Sept. 2014 (Adoption of Regulation (EU) No
+1051/2013 in order to provide for common rules on the temporary reintroduction of border control at internal borders in exceptional circumstances), in force since 1 March 2015
+(AS 2015 535; BBl 2014 3373).
+
+27
+
+142.20
+
+Migration
+
 admission (Article 83) and on the filing of an asylum application (Article 22
-AsylA85) are reserved.86
-Art. 6687
-Art. 6788
+AsylA93) are reserved.94
+Art. 6695
+Art. 6796
 
 Ban on entry
 
@@ -1955,51 +2032,11 @@ b.
 
 the person does not leave by the deadline set.
 
-2 It89 may order a ban on entry against foreign nationals who:
+2 It97 may order a ban on entry against foreign nationals who:
 
 a.
-82
-
-83
-84
-
-85
-86
-
-87
-
-88
-
-89
 
 have violated or represent a threat to public security and order in Switzerland or abroad;
-Amended by Art. 2 of the Federal Decree of 13 June 2008 on the Approval and the
-Implementation of the Exchange of Notes between Switzerland and the European Community on the Acceptance of the Schengen Borders Code, in force since 12 Dec. 2008
-(AS 2008 5629 5405 Art. 2 let. b; BBl 2007 7937).
-See footnote to Art. 7 para. 3
-Amended by Annex to the Federal Decree of 26 Sept. 2014 (Adoption of Regulation (EU)
-No 1051/2013 in order to provide for common rules on the temporary reintroduction of
-border control at internal borders in exceptional circumstances), in force since
-1 March 2015 (AS 2015 535; BBl 2014 3373).
-SR 142.31
-Amended by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
-Repealed by Art. 2 No 1 of the Federal Decree of 18 June 2010 on the Adoption of the
-EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), with effect
-from 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-Amended by Art. 2 No 1 of the Federal Decree of 18 June 2010 on the Adoption of the
-EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since
-1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-Expression in accordance with No I 1 para. 1 of the Federal Act of 15 June 2012 on
-Measures against Forced Marriages, in force since 1 July 2013 (AS 2013 1035;
-BBl 2011 2185).
-
-27
-
-142.20
-
-Migration
 
 b.
 
@@ -2015,7 +2052,6 @@ deportation or have been placed in coercive detention (Art. 75–78).
 ordered for a longer period if the person concerned represents a serious risk to public
 security or order.
 4 The Federal Office of Police (fedpol) may order a ban on the entry of any foreign
-
 national in order to safeguard Switzerland’s internal or external security; it shall
 consult the Federal Intelligence Service (FIS) beforehand. fedpol may order a ban on
 entry for a period of more than five years or in serious cases for an unlimited period.
@@ -2025,22 +2061,52 @@ imposing a ban on entry on humanitarian grounds or for other good cause or revok
 the ban permanently or temporarily. In reaching its decision, the authority must in
 particular consider whether grounds for issuing the ban on entry and the need to
 protect public security and order and to safeguard Switzerland’s internal or external
+
+93
+94
+
+95
+
+96
+
+97
+
+28
+
+SR 142.31
+Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to
+Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
+Repealed by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive
+on the Return of Illegal Immigrants (Directive 2008/115/EC), with effect from 1 Jan.
+2011 (AS 2010 5925; BBl 2009 8881).
+Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive
+on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011
+(AS 2010 5925; BBl 2009 8881).
+Expression in accordance with No I 1 para. 1 of the FA of 15 June 2012 on Measures
+against Forced Marriages, in force since 1 July 2013 (AS 2013 1035;
+BBl 2011 2185).
+
+Foreign Nationals Act
+
+142.20
+
 security outweigh the private interests of the person concerned in not being subject
-to the ban.90
+to the ban.98
 Art. 68
 
 Expulsion
 
 1 fedpol may order the expulsion of a foreign national in order to safeguard the
 
-internal or the external security of Switzerland; it shall consult the FIS beforehand.91
+internal or the external security of Switzerland; it shall consult the FIS beforehand.99
 2 In cases of expulsion, an appropriate departure deadline must be set.
+
 3 An expulsion order shall be combined with a limited or unlimited ban on entry.
 
 The authority issuing the order may temporarily revoke the ban on entry for good
 cause.
 4 If the person concerned has seriously or repeatedly violated or represents a threat
-
 to public security and order or represents a threat to internal or external security,
 expulsion may be enforced immediately.
 
@@ -2054,12 +2120,6 @@ Ordering deportation
 
 1 The competent cantonal authority shall deport foreign nationals if:
 
-90
-
-91
-
-28
-
 a.
 
 they fail to comply with the departure deadline;
@@ -2068,31 +2128,45 @@ b.
 
 if their removal or expulsion may be enforced immediately;
 
-Amended by Annex No I of the Federal Act of 20 March 2015 (Implementation of Art.
-121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-Amended by No I 2 of the Ordinance of 12 Dec. 2008 on the Amendment of Statutory
-Provisions due to the Transfer of the Intelligence Units of the Service for Analysis and
-Prevention to the DDPS, in force since 1 Jan. 2009 (AS 2008 6261).
-
-Foreign Nationals Act
-
 c.
-
-142.20
 
 they are being held in detention in accordance with Articles 76 and 77 and a
 legally binding expulsion or removal order has been issued.
 
 2 In the case of foreign nationals who are able to travel lawfully to more than one
+
 state, the competent authority may deport them to the country of their choice.
+
 3 The competent authority may postpone deportation for an appropriate period if
+
 special circumstances such as the ill-health of the person concerned or a lack of
 transport so require. The competent authority shall confirm the postponement of
-deportation to the person concerned in writing.92
+deportation to the person concerned in writing.100
+
 4 The competent authority shall ensure before the deportation of unaccompanied
 
-foreign minors that he or she will be returned in the State of return to a family member, a nominated guardian or reception facilities that guarantee the protection of the
-child.93
+foreign minors that he or she will be returned in the State of return to a family mem-
+
+98
+
+Amended by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para.
+3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+99
+Amended by No I 2 of the Ordinance of 12 Dec. 2008 on the Amendment of Statutory
+Provisions due to the Transfer of the Intelligence Units of the Service for Analysis and
+Prevention to the DDPS, in force since 1 Jan. 2009 (AS 2008 6261).
+100 Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on
+the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS
+2010 5925; BBl 2009 8881).
+
+29
+
+142.20
+
+Migration
+
+ber, a nominated guardian or reception facilities that guarantee the protection of the
+child.101
 Art. 70
 
 Search
@@ -2104,24 +2178,15 @@ searched in order to seize travel and identity documents. The search may be cond
 2 If the court of first instance has issued a decision, the judicial authority may order a
 
 search of a dwelling or of other premises if it is suspected that a person subject to a
-removal or expulsion order may be hiding there, or that travel and identity documents required for the procedure and enforcement are hidden there.94.
+removal or expulsion order may be hiding there, or that travel and identity documents required for the procedure and enforcement are hidden there.102.
+
 Art. 71
 
 Federal support for the implementation authorities
 
 The Federal Department of Justice and Police shall support the cantons responsible
-for implementing the removal or the expulsion of foreign nationals or the enforcement of an order for expulsion from Switzerland under Article 66a or 66abis SCC95
-or Article 49a or 49abis MCC96, in particular by:97
-
-92
-
-93
-
-94
-95
-96
-97
-
+for implementing the removal or the expulsion of foreign nationals or the enforcement of an order for expulsion from Switzerland under Article 66a or 66abis SCC103
+or Article 49a or 49abis MCC104, in particular by:105
 a.
 
 assisting in obtaining travel documents;
@@ -2130,37 +2195,77 @@ b.
 
 making travel arrangements;
 
-Inserted by Art. 2 No 1 of the Federal Decree of 18 June 2010 on the Adoption of the
-EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since
-1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-Inserted by Art. 2 No 1 of the Federal Decree of 18 June 2010 on the Adoption of the
-EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since
-1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-Amended by Annex No 1 of the Federal Act of 14 Dec. 2012, in force since 1 Feb. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-SR 311.0
-SR 321.0
-Amended by Annex No I of the Federal Act of 20 March 2015 (Implementation of Art.
-121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-
-29
-
-142.20
-
-Migration
-
-c.98 ensuring cooperation between the cantons concerned and the FDFA.
-Art. 71a99
+c.106 ensuring cooperation between the cantons concerned and the FDFA.
+Art. 71a107
 
 Supervision of deportation procedures
 
 1 The Federal Council shall regulate the procedure and the responsibilities for super-
 
 vising deportation procedures.
+
 2 It may delegate tasks relating to the supervision of deportation procedures to third
 
 parties.
-Art. 72100
+
+101
+
+102
+103
+104
+105
+
+106
+
+107
+
+30
+
+Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on
+the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS
+2010 5925; BBl 2009 8881).
+Amended by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013
+4375 5357; BBl 2010 4455, 2011 7325).
+SR 311.0
+SR 321.0
+Amended by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para.
+3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to
+Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
+Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on
+the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS
+2010 5925; BBl 2009 8881).
+
+Foreign Nationals Act
+
+Art. 71b108
+
+142.20
+
+Disclosure of medical data for the assessment of fitness to travel
+
+1 The attending medical professional shall on request disclose the medical data
+
+required to assess the fitness to travel of persons subject to a legally binding removal
+or expulsion order to the following authorities insofar as these authorities require the
+data to fulfil their statutory duties:
+a.
+
+the cantonal authorities responsible for removal or expulsion;
+
+b.
+
+employees of the SEM who are responsible for the centralised organisation
+and coordination of the compulsory execution of removal and expulsion orders;
+
+c.
+
+the medical professionals responsible on behalf of the SEM for medical supervision on execution of removal and expulsion orders at the time of departure.
+
+2 The Federal Council regulates the retention and deletion of the data.
+
+Art. 72109
 
 Section 5
 
@@ -2183,7 +2288,6 @@ to determine their identity or nationality, as far as their personal cooperation
 is required.
 
 2 The person may be detained only for the duration of the required cooperation or
-
 questioning and the required transport if necessary, and for a maximum of three
 days.
 3 If a person is detained, they must:
@@ -2200,30 +2304,26 @@ be permitted to contact the persons guarding them if they require help.
 
 given the opportunity beforehand to attend to or have someone else attend to urgent
 personal matters.
-5 On request, the competent judicial authority must review the legality of the detention.
+5 On request, the competent judicial authority must review the legality of the deten-
+
+tion.
+108
+
+Inserted by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 Jan. 2018
+(AS 2016 3101, 2017 6171; BBl 2014 7991).
+109 Repealed by No IV 2 of the FA of 16 Dec. 2005, with effect from 1 Jan. 2008 (AS 2006
+4745, 2007 5573; BBl 2002 3709).
+
+31
+
+142.20
+
+Migration
+
 6 The duration of detention shall not be deducted from the duration of any detention
 
 pending deportation, in preparation for departure, or coercive detention.
-
-98
-
-Amended by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
-99
-Inserted by Art. 2 No 1 of the Federal Decree of 18 June 2010 on the Adoption of the
-EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since
-1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-100 Repealed by No IV 2 of the Federal Act of 16 Dec. 2005, with effect from 1 Jan. 2008
-(AS 2006 4745, 2007 5573; BBl 2002 3709).
-
-30
-
-Foreign Nationals Act
-
 Art. 74
-
-142.20
 
 Restriction and exclusion orders
 
@@ -2236,17 +2336,16 @@ they do not hold a short stay, residence or permanent residence permit and
 they disrupt or represent a threat to public security and order; this measure
 serves in particular to combat illegal drug trafficking; or
 
-b.101 they are subject to a legally binding expulsion or removal order and specific
+b.110 they are subject to a legally binding expulsion or removal order and specific
 indications lead to the belief that the person concerned will not leave before
 the departure deadline or has failed to observe the departure deadline.
-c.102 deportation has been postponed (Art. 69 para. 3).
+c.111 deportation has been postponed (Art. 69 para. 3).
 2 These measures shall be ordered by the authority of the Canton that is responsible
-
 for the implementation of removal or expulsion. In the case of persons staying in
-reception and processing centres103 or in special centres under Article 26 paragraph
-1bis AsylA104, the canton where the centre is located is responsible. The prohibition
+reception and processing centres112 or in special centres under Article 26 paragraph
+1bis AsylA113, the canton where the centre is located is responsible. The prohibition
 to enter a specific area may also be issued by the authority of the canton where this
-area is located.105
+area is located.114
 3 Appeals may be lodged with a cantonal judicial authority against the ordering of
 
 these measures. The appeal has no suspensive effect.
@@ -2257,48 +2356,45 @@ Detention in preparation for departure
 1 To facilitate the conduct of removal proceedings or criminal proceedings in which
 
 the potential penalty includes an order for expulsion from Switzerland under Article
-66a or 66abis SCC106 or Article 49a or 49abis MCC107, the competent cantonal authority may detain a person who does not hold a short stay, residence or permanent
-residence permit, during the preparation of the decision on residence status for a maximum of six months if they:108
+66a or 66abis SCC115 or Article 49a or 49abis MCC116, the competent cantonal authority may detain a person who does not hold a short stay, residence or permanent
 
-101
+110
 
-102
+111
 
-103
+112
 
-104
-105
+113
+114
 
-106
-107
-108
+115
+116
 
-Amended by Art. 2 No 1 of the Federal Decree of 18 June 2010 on the Adoption of the
-EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since
-1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-Inserted by Art. 2 No 1 of the Federal Decree of 18 June 2010 on the Adoption of the
-EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since
-1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
+32
+
+Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive
+on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011
+(AS 2010 5925; BBl 2009 8881).
+Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on
+the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS
+2010 5925; BBl 2009 8881).
 The name of this administrative unit was amended by Art. 20 para. 2 of the Publications
 Ordinance of 7 Oct. 2015, in force since 1 Feb. 2014 (AS 2015 3989). This amendment
 has been made throughout the text.
 SR 142.31
-Amended by No II of the Federal Act of 28 Sept. 2012 (Emergency Amendment to the
-Asylum Act), in force from 29 Sept. 2012 to 28 Sept. 2015 (AS 2012 5359;
-BBl 2010 4455, 2011 7325) and extended until 28 Sept. 2019 by No II of the Federal Act
-of 26 Sept. 2014 (AS 2015 2047; BBl 2014 2087).
+Amended by No II of the FA of 28 Sept. 2012 (Emergency Amendment to the Asylum
+Act), in force from 29 Sept. 2012 to 28 Sept. 2015 (AS 2012 5359; BBl 2010 4455, 2011
+7325) and extended until 28 Sept. 2019 by No II of the FA of 26 Sept. 2014 (AS 2015
+2047; BBl 2014 2087).
 SR 311.0
 SR 321.0
-Amended by Annex No I of the Federal Act of 20 March 2015 (Implementation of Art.
-121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
 
-31
+Foreign Nationals Act
 
 142.20
 
-Migration
-
-a.109 refuse during asylum proceedings, removal proceedings or or criminal proceedings in which the potential penalty includes an order for expulsion from
+residence permit, during the preparation of the decision on residence status for a maximum of six months if they:117
+a.118 refuse during asylum proceedings, removal proceedings or or criminal proceedings in which the potential penalty includes an order for expulsion from
 Switzerland under Article 66a or 66abis SCC or Article 49a or 49abis MCC
 to disclose their identity, submit several applications for asylum using various identities or repeatedly fail to comply with a summons without sufficient
 reason or ignore other instructions issued by the authorities in the asylum
@@ -2340,37 +2436,36 @@ h.
 
 have been convicted of a felony.
 
-1bis ...110
+1bis ...119
 2 The competent authority shall decide on the residence status of the person held in
 
 detention without delay.
+
+117
+
+Amended by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para.
+3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+118 Amended by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para.
+3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+119 Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on
+the Return of Illegal Immigrants (Directive 2008/115/EC)
+(AS 2010 5925; BBl 2009 8881). Repealed by Annex No I 1 of the FD of 26 Sept. 2014
+(Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), with effect from 1 July 2015 (AS 2015 1841; BBl 2014 2675)
+
+33
+
+142.20
 Art. 76
+
+Migration
 
 Detention pending deportation
 
 1 If the court of first instance has issued an expulsion or removal order or an order
 
-for expulsion from Switzerland under Article 66a or 66abis SCC111 or Article 49a or
-
-109
-
-Amended by Annex No I of the Federal Act of 20 March 2015 (Implementation of Art.
-121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-110 Inserted by Art. 2 No 1 of the Federal Decree of 18 June 2010 on the Adoption of the
-EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC)
-(AS 2010 5925; BBl 2009 8881). Repealed by Annex No I 1 of the Federal Decree of
-26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms
-for determining the Member State responsible for examining an application for international protection), with effect from 1 July 2015 (AS 2015 1841; BBl 2014 2675)
-111 SR 311.0
-
-32
-
-Foreign Nationals Act
-
-142.20
-
-49abis MCC112, the competent authority may ensure the enforcement of the decision
-by:113
+for expulsion from Switzerland under Article 66a or 66abis SCC120 or Article 49a or
+49abis MCC121, the competent authority may ensure the enforcement of the decision
+by:122
 a.
 
 leaving the person concerned in detention if, based on Article 75, they are already in detention;
@@ -2378,78 +2473,74 @@ leaving the person concerned in detention if, based on Article 75, they are alre
 b.
 
 detaining the person concerned if:
-1.114 there are grounds for doing so in terms of Article 75 paragraph 1 letters
+1.123 there are grounds for doing so in terms of Article 75 paragraph 1 letters
 a, b, c, f, g or h,
-2.115 …
+2.124 …
 3. specific indications lead to the belief that they are seeking to evade deportation, in particular because they fail to comply with the obligation
 to cooperate in accordance with Article 90 of this Act as well as Article
 8 paragraph 1 letter a or paragraph 4 AsylA,
 4. their previous conduct leads to the conclusion that they will refuse to
 comply with official instructions,
-5.116 the decision to remove the person concerned is issued in a reception
+5.125 the decision to remove the person concerned is issued in a reception
 centre or in a special centre under Article 26 paragraph 1bis AsylA and
 enforcement of the removal is imminent.
-6.117 …
+6.126 …
 
-1bis The detention order in Dublin cases is governed by Article 76a.118
-2 Detention in terms of paragraph 1 letter b number 5 may last a maximum of 30
+1bis The detention order in Dublin cases is governed by Article 76a.127
 
-days.119
-112
-113
+120
+121
+122
 
-114
+123
 
-115
-116
+124
+125
 
-117
+126
 
-118
+127
 
-119
+34
 
+SR 311.0
 SR 321.0
-Amended by Annex No I of the Federal Act of 20 March 2015 (Implementation of Art.
-121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-Amended by Annex No I 1 of the Federal Decree of 26 Sept. 2014 (Adoption of R[EU]
-No 604/2013 establishing the criteria and mechanisms for determining the Member State
-responsible for examining an application for international protection), in force since
-1 July 2015 (AS 2015 1841; BBl 2014 2675).
-Repealed by Annex No 1 of the Federal Act of 14 Dec. 2012, with effect from 1 Feb.
-2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-Amended by Annex No I 1 of the Federal Decree of 26 Sept. 2014 (Adoption of R[EU]
-No 604/2013 establishing the criteria and mechanisms for determining the Member State
-responsible for examining an application for international protection), in force since
-1 July 2015 (AS 2015 1841; BBl 2014 2675).
-Inserted by Art. 2 No 1 of the Federal Decree of 18 June 2010 on the Adoption of the
-EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC)
-(AS 2010 5925; BBl 2009 8881). Repealed by Annex No I 1 of the Federal Decree of
-26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms
-for determining the Member State responsible for examining an application for international protection), with effect from 1 July 2015 (AS 2015 1841; BBl 2014 2675).
-Inserted by Annex No I 1 of the Federal Decree of 26 Sept. 2014 (Adoption of R[EU]
-No 604/2013 establishing the criteria and mechanisms for determining the Member State
-responsible for examining an application for international protection), in force since
-1 July 2015 (AS 2015 1841; BBl 2014 2675).
-Amended by Annex No I 1 of the Federal Decree of 26 Sept. 2014 (Adoption of R[EU]
-No 604/2013 establishing the criteria and mechanisms for determining the Member State
-responsible for examining an application for international protection), in force since
-1 July 2015 (AS 2015 1841; BBl 2014 2675).
+Amended by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para.
+3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+Amended by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013
+establishing the criteria and mechanisms for determining the Member State responsible
+for examining an application for international protection), in force since 1 July 2015 (AS
+2015 1841; BBl 2014 2675).
+Repealed by Annex No 1 of the FA of 14 Dec. 2012, with effect from 1 Feb. 2014 (AS
+2013 4375 5357; BBl 2010 4455, 2011 7325).
+Amended by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013
+establishing the criteria and mechanisms for determining the Member State responsible
+for examining an application for international protection), in force since 1 July 2015 (AS
+2015 1841; BBl 2014 2675).
+Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on
+the Return of Illegal Immigrants (Directive 2008/115/EC)
+(AS 2010 5925; BBl 2009 8881). Repealed by Annex No I 1 of the FD of 26 Sept. 2014
+(Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), with effect from 1 July 2015 (AS 2015 1841; BBl 2014 2675).
+Inserted by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013
+establishing the criteria and mechanisms for determining the Member State responsible
+for examining an application for international protection), in force since 1 July 2015 (AS
+2015 1841; BBl 2014 2675).
 
-33
+Foreign Nationals Act
 
 142.20
 
-Migration
+2 Detention in terms of paragraph 1 letter b number 5 may last a maximum of 30
+
+days.128
 
 3 The days in detention count towards the maximum duration in terms of Article
-
-79.120
+79.129
 4 The required arrangements for the enforcement of the removal, expulsion or the
 
 order for expulsion from Switzerland under Article 66a or 66abis SCC or Article 49a
-or 49abis MCC must be taken without delay.121
-Art. 76a122
+or 49abis MCC must be taken without delay.130
+Art. 76a131
 
 Detention under the Dublin procedure
 
@@ -2467,29 +2558,29 @@ detention is proportional; and
 
 c.
 
-less coercive alternative measures cannot be applied effectively (Art. 28 para. 2 der Regulation [EU] No 604/2013123).
+less coercive alternative measures cannot be applied effectively (Art. 28 para. 2 der Regulation [EU] No 604/2013132).
 
 2 The following specific indications suggest that the person concerned intends to
 
 evade removal:
 
-120
+128
 
-121
+129
 
-122
+130
 
-123
-124
+131
 
-34
+132
+133
 
 a.
 
 The person concerned disregards official orders in the asylum or removal
 proceedings, in particular by refusing to disclose their identity, thus failing
 to comply with their duty to cooperate under Article 8 paragraph 1 letter a
-AsylA124 or by repeatedly failing to comply with a summons without sufficient excuse.
+AsylA133 or by repeatedly failing to comply with a summons without sufficient excuse.
 
 b.
 
@@ -2505,6 +2596,29 @@ d.
 They leave the area that they are allocated to or enter an area from which
 they are excluded under Article 74.
 
+Amended by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013
+establishing the criteria and mechanisms for determining the Member State responsible
+for examining an application for international protection), in force since 1 July 2015 (AS
+2015 1841; BBl 2014 2675).
+Amended by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013
+establishing the criteria and mechanisms for determining the Member State responsible
+for examining an application for international protection), in force since 1 July 2015 (AS
+2015 1841; BBl 2014 2675).
+Amended by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para.
+3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+Inserted by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013
+establishing the criteria and mechanisms for determining the Member State responsible
+for examining an application for international protection), in force since 1 July 2015 (AS
+2015 1841; BBl 2014 2675).
+See footnote to Art. 64a para. 1.
+SR 142.31
+
+35
+
+142.20
+
+Migration
+
 e.
 
 They enter Swiss territory despite a ban on entry and cannot be removed
@@ -2514,22 +2628,6 @@ f.
 
 They stay unlawfully in Switzerland and submit an application for asylum
 with the obvious intention of avoiding the imminent enforcement of removal.
-Amended by Annex No I 1 of the Federal Decree of 26 Sept. 2014 (Adoption of R[EU]
-No 604/2013 establishing the criteria and mechanisms for determining the Member State
-responsible for examining an application for international protection), in force since
-1 July 2015 (AS 2015 1841; BBl 2014 2675).
-Amended by Annex No I of the Federal Act of 20 March 2015 (Implementation of Art.
-121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-Inserted by Annex No I 1 of the Federal Decree of 26 Sept. 2014 (Adoption of R[EU]
-No 604/2013 establishing the criteria and mechanisms for determining the Member State
-responsible for examining an application for international protection), in force since
-1 July 2015 (AS 2015 1841; BBl 2014 2675).
-See footnote to Art. 64a para. 1.
-SR 142.31
-
-Foreign Nationals Act
-
-142.20
 
 g.
 
@@ -2558,7 +2656,7 @@ giving notice of the decision;
 b.
 
 five weeks during proceedings under Article 5 of Regulation (EC)
-No 1560/2003125;
+No 1560/2003134;
 
 c.
 
@@ -2577,7 +2675,20 @@ period of detention may be extended with the consent of a judicial authority if 
 person concerned remains unprepared to modify their conduct. The maximum duration of this period of detention is three months.
 5 The days in detention count towards the maximum duration in terms of Article 79.
 
+134
+
+36
+
+Commission Regulation (EC) No 1560/2003 of 2 Sept. 2003 laying down detailed rules
+for the application of Council Regulation (EC) No 343/2003 establishing the criteria and
+mechanisms for determining the Member State responsible for examining an asylum application lodged in one of the Member States by a third-country national, OJ L 222 of
+5.9.2003, p. 3.
+
+Foreign Nationals Act
+
 Art. 77
+
+142.20
 
 Detention pending deportation due to lack of cooperation in
 obtaining travel documents
@@ -2585,9 +2696,6 @@ obtaining travel documents
 1 The competent cantonal authority may detain a person to ensure the enforcement
 
 of their removal or expulsion if:
-
-125
-
 a.
 
 an enforceable decision has been made;
@@ -2599,16 +2707,6 @@ they have not left Switzerland by the appointed deadline; and
 c.
 
 the cantonal authority has had to obtain travel documents for this person.
-Commission Regulation (EC) No 1560/2003 of 2 Sept. 2003 laying down detailed rules
-for the application of Council Regulation (EC) No 343/2003 establishing the criteria and
-mechanisms for determining the Member State responsible for examining an asylum application lodged in one of the Member States by a third-country national, OJ L 222 of
-5.9.2003, p. 3.
-
-35
-
-142.20
-
-Migration
 
 2 Detention may last a maximum of 60 days.
 3 The required arrangements for the enforcement of the removal or expulsion must
@@ -2620,30 +2718,48 @@ Coercive detention
 
 1 If a person does not fulfil their obligation to leave Switzerland by the appointed
 
-deadline and if the legally enforceable removal or expulsion order or legally enforceable order for expulsion from Switzerland under Article 66a or 66abis SCC126
-or Article 49a or 49abis MCC127 cannot be enforced due to their personal conduct,
+deadline and if the legally enforceable removal or expulsion order or legally enforceable order for expulsion from Switzerland under Article 66a or 66abis SCC135
+or Article 49a or 49abis MCC136 cannot be enforced due to their personal conduct,
 they may be detained to ensure the obligation to leave Switzerland is complied with,
-provided it is not permitted to order detention pending deportation and a more lenient measure would lead to the goal.128
+provided it is not permitted to order detention pending deportation and a more lenient measure would lead to the goal.137
 2 Detention may be ordered for one month. It may, however, be extended by two
 
 months with consent of the cantonal judicial authority if the person concerned remains unwilling to change their conduct and leave the country. Article 79 remains
-reserved.129
+reserved.138
 3 Detention and its extension are ordered by the authorities of the canton which is
 
 responsible for enforcing the removal or expulsion order. If the person concerned is
 already in detention based on Articles 75, 76 or 77, they may be left in detention if
-the requirements of paragraph 1 are fulfilled.130
+the requirements of paragraph 1 are fulfilled.139
 4 The first-time detention order must be reviewed at the latest after 96 hours by a
-
 judicial authority on the basis of an oral hearing. At the request of the detainee, the
 extension of detention must be reviewed by the judicial authority within eight working days on the basis of an oral hearing. The power of review is governed by Article
 80 paragraphs 2 and 4.
+
+135
+136
+137
+
+SR 311.0
+SR 321.0
+Amended by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para.
+3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+138 Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive
+on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011
+(AS 2010 5925; BBl 2009 8881).
+139 Amended by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013
+establishing the criteria and mechanisms for determining the Member State responsible
+for examining an application for international protection), in force since 1 July 2015 (AS
+2015 1841; BBl 2014 2675).
+
+37
+
+142.20
+
+Migration
+
 5 The conditions of detention are governed by Article 81.
 6 The detention order is revoked if:
-
-126
-127
-128
 
 a.
 
@@ -2659,29 +2775,11 @@ c.
 
 detention pending deportation is ordered;
 
-SR 311.0
-SR 321.0
-Amended by Annex No I of the Federal Act of 20 March 2015 (Implementation of Art.
-121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-129 Amended by Art. 2 No 1 of the Federal Decree of 18 June 2010 on the Adoption of the
-EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since
-1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-130 Amended by Annex No I 1 of the Federal Decree of 26 Sept. 2014 (Adoption of R[EU]
-No 604/2013 establishing the criteria and mechanisms for determining the Member State
-responsible for examining an application for international protection), in force since
-1 July 2015 (AS 2015 1841; BBl 2014 2675).
-
-36
-
-Foreign Nationals Act
-
 d.
-
-142.20
 
 a request for release from detention is granted.
 
-Art. 79131
+Art. 79140
 
 Maximum term of detention
 
@@ -2689,6 +2787,7 @@ Maximum term of detention
 
 ance with Articles 75–77 and coercive detention in accordance with Article 78 must
 not together exceed the maximum term of detention of six months.
+
 2 The maximum term of detention may be extended with the consent of the cantonal
 
 judicial authority for a specific period, but in no case for more than twelve months
@@ -2710,50 +2809,42 @@ Detention order and detention review
 1 Detention shall be ordered by the authorities of the canton responsible for enforc-
 
 ing the removal or expulsion order. In the case of persons staying in reception and
-processing centres or in special centres under Article 26 paragraph 1bis AsylA132, the
+processing centres or in special centres under Article 26 paragraph 1bis AsylA141, the
 canton where the centre is located is responsible for ordering detention in preparation for departure. In cases covered by Article 76 paragraph 1 letter b number 5,
-detention shall be ordered by the SEM.133
+detention shall be ordered by the SEM.142
 2 The legality and the appropriateness of detention must be reviewed at the latest
 
 within 96 hours by a judicial authority on the basis of an oral hearing. If detention
 pending deportation has been ordered in accordance with Article 77, the detention
-review procedure shall be carried out in writing.134
+review procedure shall be carried out in writing.143
+
+140
+
+Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive
+on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011
+(AS 2010 5925; BBl 2009 8881).
+141 SR 142.31
+142 Amended by No II of the FA of 28 Sept. 2012 (Emergency Amendments to the Asylum
+Act), in force from 29 Sept. 2012 to 28 Sept. 2015 (AS 2012 5359;
+BBl 2010 4455, 2011 7325) and extended until 28 Sept. 2019 by No II of the FA of 26
+Sept. 2014 (AS 2015 2047; BBl 2014 2087).
+143 Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive
+on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011
+(AS 2010 5925; BBl 2009 8881).
+
+38
+
+Foreign Nationals Act
+
+142.20
+
 2bis In the case of detention under Article 76 paragraph 1 letter b number 6, the
+
 legality and the appropriateness of detention shall at the request of the detainee be
 revised by a judicial authority in a written procedure. This review may be requested
 at any time. In the case of detention under Article 76 paragraph 1 letter b number 5,
 jurisdiction and the procedure for the detention review are governed by Articles 105
-paragraph 1, 108, 109 and 111 AsylA.135
-131
-
-132
-133
-
-134
-
-135
-
-Amended by Art. 2 No 1 of the Federal Decree of 18 June 2010 on the Adoption of the
-EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since
-1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-SR 142.31
-Amended by No II of the Federal Act of 28 Sept. 2012 (Emergency Amendments to the
-Asylum Act), in force from 29 Sept. 2012 to 28 Sept. 2015 (AS 2012 5359;
-BBl 2010 4455, 2011 7325) and extended until 28 Sept. 2019 by No II of the Federal Act
-of 26 Sept. 2014 (AS 2015 2047; BBl 2014 2087).
-Amended by Art. 2 No 1 of the Federal Decree of 18 June 2010 on the Adoption of the
-EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since
-1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-Inserted by Art. 2 No 1 of the Federal Decree of 18 June 2010 on the Adoption of the EC
-Removal Directive (Directive 2008/115/EC) (AS 2010 5925; BBl 2009 8881). Amended
-by Annex No I 1 of the Federal Decree of 26 Sept. 2014 (Adoption of R[EU]
-No 604/2013 establishing the criteria and mechanisms for determining the Member State
-
-37
-
-142.20
-
-Migration
+paragraph 1, 108, 109 and 111 AsylA.144
 
 3 The judicial authority may dispense with an oral hearing if deportation is anticipat-
 
@@ -2761,11 +2852,10 @@ ed within eight days of the detention order and the person concerned has express
 their consent in writing. If deportation cannot be carried out by this deadline, an oral
 hearing must be scheduled at the latest twelve days after the detention order.
 4 When reviewing the decision to issue, extend or revoke a detention order, the
-
 judicial authority shall also take account of the detainee’s family circumstances and
 the circumstances behind the enforcement of detention. In no event may any detention order in preparation for departure, detention pending deportation or coercive
 detention be issued in respect of children or young people who have not yet attained
-the age of 15.136
+the age of 15.145
 5 The detainee may submit a request for release from detention one month after the
 
 detention review. The judicial authority must issue a decision on the request on the
@@ -2787,7 +2877,7 @@ c.
 
 the detainee becomes subject to a custodial sentence or measure.
 
-Art. 80a137
+Art. 80a146
 
 Detention order and detention review under the Dublin procedure
 
@@ -2796,10 +2886,28 @@ Detention order and detention review under the Dublin procedure
 76a:
 a.
 
-in the case of persons accommodated during during the Dublin procedure in
-a reception and processing centre or a special centre under Article 26 paragraph 1bis AsylA138: the SEM;
+in the case of persons accommodated during the Dublin procedure in a reception and processing centre or a special centre under Article 26 paragraph
+1bis AsylA147: the SEM;
 
+144
+
+Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Removal
+Directive (Directive 2008/115/EC) (AS 2010 5925; BBl 2009 8881). Amended by Annex
+No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), in force since 1 July 2015 (AS 2015 1841; BBl
+2014 2675).
+145 Second sentence amended by No I of the FA of 26 Sept. 2014, in force since 1 March
+2015 (AS 2015 533; BBl 2014 3373).
+146 Inserted by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013
+establishing the criteria and mechanisms for determining the Member State responsible
+for examining an application for international protection), in force since 1 July 2015 (AS
+2015 1841; BBl 2014 2675).
+
+39
+
+142.20
 b.
+
+Migration
 
 in the case of persons that have been allocated to a canton or resident in a
 canton who have not submitted an asylum application (Art. 64a): the canton
@@ -2809,36 +2917,26 @@ concerned.
 
 appropriateness of detention and the related responsibility is governed by Articles
 105, 108, 109 and 111 AsylA.
-
-responsible for examining an application for international protection), in force since
-1 July 2015 (AS 2015 1841; BBl 2014 2675).
-136 Second sentence amended by No I of the Federal Act of 26 Sept. 2014, in force since
-1 March 2015 (AS 2015 533; BBl 2014 3373).
-137 Inserted by Annex No I 1 of the Federal Decree of 26 Sept. 2014 (Adoption of R[EU]
-No 604/2013 establishing the criteria and mechanisms for determining the Member State
-responsible for examining an application for international protection), in force since
-1 July 2015 (AS 2015 1841; BBl 2014 2675).
-138 SR 142.31
-
-38
-
-Foreign Nationals Act
-
-142.20
-
 3 If the canton orders the detention, the legality and appropriateness of detention
 
 shall be reviewed at the request of the detainee by a judicial authority in a written
 procedure. This review may be requested at any time.
-4 The detainee may apply for release from detention at any time. The judicial authority must decide on the application within eight working days in a written procedure.
+
+4 The detainee may apply for release from detention at any time. The judicial author-
+
+ity must decide on the application within eight working days in a written procedure.
+
 5 The detention of children and young persons under 15 years of age is not permit-
 
 ted.
+
 6 In the case of a detention order in respect of an unaccompanied minor seeking
 
 asylum, the representative under Article 64a paragraph 3bis of this Act or under
 Article 17 paragraph 3 AsylA will be informed in advance.
 7 The detention order shall be revoked if:
+
+c.
 
 a.
 
@@ -2848,16 +2946,13 @@ proves to be unenforceable for legal or practical reasons;
 b.
 
 a request for release from detention is granted;
-
-c.
-
 the detainee becomes subject to a custodial sentence or measure.
 
 8 When reviewing the decision to issue, extend or revoke a detention order, the
 
 judicial authority shall also take account of the detainee’s family circumstances and
 the circumstances behind the enforcement of detention.
-Art. 81139
+Art. 81148
 
 Conditions of detention
 
@@ -2865,41 +2960,43 @@ Conditions of detention
 
 notified. Detainees may communicate with their legal representatives as well as with
 their family members and consular authorities both verbally and in writing.
+
 2 Detention shall take place on appropriate premises. Accommodation with persons
+
 in pre-trial detention or who are serving a sentence must be avoided if possible and
-may only be ordered as a temporary measure and to overcome shortages of accommodation in administrative detention.140
+may only be ordered as a temporary measure and to overcome shortages of accommodation in administrative detention.149
+
+147
+148
+
+SR 142.31
+Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive
+on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011
+(AS 2010 5925; BBl 2009 8881).
+149 Amended by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013
+4375 5357; BBl 2010 4455, 2011 7325).
+
+40
+
+Foreign Nationals Act
+
+142.20
+
 3 The needs of vulnerable persons, unaccompanied minors and families with minor
 
-children must be taken into account in the detention arrangements.141
+children must be taken into account in the detention arrangements.150
 4 The detention arrangements are otherwise governed by:
 
 a.
 
-Article 16 paragraph 3 and 17 of Directive 2008/115/EC142 for returns to a
+Article 16 paragraph 3 and 17 of Directive 2008/115/EC151 for returns to a
 third country;
 
-139
-
-Amended by Art. 2 No 1 of the Federal Decree of 18 June 2010 on the Adoption of the
-EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since
-1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-140 Amended by Annex No 1 of the Federal Act of 14 Dec. 2012, in force since 1 Feb. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-141 Amended by Annex No I 1 of the Federal Decree of 26 Sept. 2014 (Adoption of R[EU]
-No 604/2013 establishing the criteria and mechanisms for determining the Member State
-responsible for examining an application for international protection), in force since
-1 July 2015 (AS 2015 1841; BBl 2014 2675).
-
-39
-
-142.20
 b.
 
-Migration
+Article 28 paragraph 4 der Regulation (EU) No 604/2013152 for Dublin transfers.153
 
-Article 28 paragraph 4 der Regulation (EU) No 604/2013143 for Dublin transfers.144
-
-Art. 82145
+Art. 82154
 
 Funding by the Confederation
 
@@ -2909,13 +3006,25 @@ ment of cantonal detention centres that are used exclusively for detaining perso
 preparation for departure or pending deportation, or placing persons in coercive
 detention or for short-term detention and which are of a certain size. The calculation
 of contributions and the procedure are governed mutatis mutandis by Sections 2 and
-6 of the Federal Act of 5 October 1984146 on Federal Subsidies for the Execution of
+6 of the Federal Act of 5 October 1984155 on Federal Subsidies for the Execution of
 Sentences and Measures.
 2 The Confederation shall contribute to the cantons’ operating costs for detaining
 
 persons in preparation for departure or pending deportation, or placing persons in
 coercive detention by making a flat-rate daily payment. The flat-rate payment shall
 be made in the case of:
+
+150
+
+151
+
+152
+153
+
+154
+155
+156
+
 a.
 
 asylum seekers;
@@ -2931,7 +3040,29 @@ foreign nationals whose detention has been ordered by the SEM in connection with
 
 d.
 
-refugees who are expelled in accordance with Article 65 AsylA147.
+refugees who are expelled in accordance with Article 65 AsylA156.
+
+Amended by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013
+establishing the criteria and mechanisms for determining the Member State responsible
+for examining an application for international protection), in force since 1 July 2015 (AS
+2015 1841; BBl 2014 2675).
+Directive 2008/115/EC of the European Parliament and of the Council of 16 Dec. 2008 on
+common standards and procedures in Member States for returning illegally staying thirdcountry nationals, Amended by OJ L 348 of 24.12.2008, p. 98.
+See footnote to Art. 64a para. 1.
+Inserted by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013
+establishing the criteria and mechanisms for determining the Member State responsible
+for examining an application for international protection), in force since 1 July 2015 (AS
+2015 1841; BBl 2014 2675).
+Amended by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013
+4375 5357; BBl 2010 4455, 2011 7325).
+SR 341
+SR 142.31
+
+41
+
+142.20
+
+Migration
 
 Chapter 11 Temporary Admission
 Art. 83
@@ -2941,41 +3072,16 @@ Order for temporary admission
 1 If the enforcement of removal or expulsion is not possible, not permitted or not
 
 reasonable, the SEM shall order temporary admission.
+
 2 Enforcement is not possible if the foreign national is unable to travel or be brought
 
 either to their native country or to their country of origin or a third country.
-
-142
-
-143
-144
-
-145
-146
-147
-
-40
-
-Directive 2008/115/EC of the European Parliament and of the Council of 16 Dec. 2008 on
-common standards and procedures in Member States for returning illegally staying thirdcountry nationals, Amended by OJ L 348 of 24.12.2008, p. 98.
-See footnote to Art. 64a para. 1.
-Inserted by Annex No I 1 of the Federal Decree of 26 Sept. 2014 (Adoption of R[EU]
-No 604/2013 establishing the criteria and mechanisms for determining the Member State
-responsible for examining an application for international protection), in force since
-1 July 2015 (AS 2015 1841; BBl 2014 2675).
-Amended by Annex No 1 of the Federal Act of 14 Dec. 2012, in force since 1 Feb. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-SR 341
-SR 142.31
-
-Foreign Nationals Act
-
-142.20
 
 3 Enforcement is not permitted if Switzerland’s obligations under international law
 
 prevent the foreign national from making an onward journey to their native country,
 to their country of origin or to a third country.
+
 4 Enforcement may be unreasonable for foreign nationals if they are specifically
 
 endangered by situations such as war, civil war, general violence and medical emergency in their native country or country of origin.
@@ -2983,14 +3089,14 @@ endangered by situations such as war, civil war, general violence and medical em
 
 of these countries to which return is reasonable. If foreign nationals being removed
 or expelled come from one of these countries or from a member state of the EU or
-EFTA, enforcement of removal or expulsion is reasonable.148
-5bis The Federal Council shall periodically review the decision under paragraph 5.149
+EFTA, enforcement of removal or expulsion is reasonable.157
+5bis The Federal Council shall periodically review the decision under paragraph 5.158
 6 Temporary admission may be requested by the cantonal authorities.
 7 Temporary admission shall not be ordered in terms of paragraphs 2 and 4 if the
 
 person removed or expelled:
-a.150 has been sentenced to a long-term custodial sentence in Switzerland or
-abroad or has been made subject to a criminal law measure in terms of Article 59–61 or 64 of the Criminal Code151;
+a.159 has been sentenced to a long-term custodial sentence in Switzerland or
+abroad or has been made subject to a criminal law measure in terms of Article 59–61 or 64 of the SCC160;
 b.
 
 has seriously or repeatedly violated or represented a threat to public security
@@ -3003,44 +3109,39 @@ has made their removal or expulsion impossible due to their own conduct.
 
 8 Refugees for whom there are reasons for refusing asylum in accordance with
 
-Articles 53 and 54 AsylA152 shall be granted temporary admission.
-9 Temporary admission shall not be granted or shall expire if an order for expulsion
+Articles 53 and 54 AsylA161 shall be granted temporary admission.
 
-from Switzerland under Article 66a or 66abis SCC or Article 49a or 49abis MCC153
-becomes legally enforceable.154
+157
 
-148
+158
 
-149
+159
 
-150
+160
+161
 
-151
-152
-153
-154
+42
 
-Amended by Annex No 1 of the Federal Act of 14 Dec. 2012, in force since 1 Feb. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325). See also the transitional provision to
-this amendment at the end of the text.
-Inserted by Annex No 1 of the Federal Act of 14 Dec. 2012, in force since 1 Feb. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325). See also the transitional provision to
-this amendment at the end of the text.
-Amended by Annex No I of the Federal Act of 20 March 2015 (Implementation of Art.
-121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+Amended by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013
+4375 5357; BBl 2010 4455, 2011 7325). See also the transitional provision to this
+amendment at the end of the text.
+Inserted by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013
+4375 5357; BBl 2010 4455, 2011 7325). See also the transitional provision to this
+amendment at the end of the text.
+Amended by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para.
+3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
 SR 311.0
 SR 142.31
-SR 321.0
-Inserted by Annex No I of the Federal Act of 20 March 2015 (Implementation of Art. 121
-para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain
-offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
 
-41
+Foreign Nationals Act
 
 142.20
-Art. 84
 
-Migration
+9 Temporary admission shall not be granted or shall expire if an order for expulsion
+from Switzerland under Article 66a or 66abis SCC or Article 49a or 49abis MCC162
+becomes legally enforceable.163
+
+Art. 84
 
 Termination of temporary admission
 
@@ -3048,16 +3149,14 @@ Termination of temporary admission
 
 are still met.
 2 The SEM shall revoke temporary admission and order the enforcement of removal
-
 or expulsion if the requirements no longer met.
 3 At the request of the cantonal authorities, fedpol or the FIS, the SEM may revoke
 
 temporary admission due to the unreasonableness or impossibility of enforcement
 (Art. 83 paras 2 and 4) and order the enforcement of removal if there are grounds in
-terms of Article 83 paragraph 7.155
+terms of Article 83 paragraph 7.164
 4 Temporary admission expires in the event of definitive departure, an unauthorised
-
-stay abroad of more than two months, or on the granting of a residence permit.156
+stay abroad of more than two months, or on the granting of a residence permit.165
 5 Applications for a residence permit made by temporarily admitted foreign nation-
 
 als who have resided in Switzerland for more than five years are closely examined
@@ -3071,9 +3170,11 @@ Regulation of temporary admission
 
 canton of residence for a maximum of twelve months for control purposes and is
 extended subject to the reservation of Article 84.
-2 For the allocation of temporarily admitted persons, Article 27 AsylA157 applies
+
+2 For the allocation of temporarily admitted persons, Article 27 AsylA166 applies
 
 mutatis mutandis.
+
 3 Temporarily admitted persons must submit their application to move to another
 
 canton to the SEM. The SEM shall make a final decision subject to the reservation
@@ -3083,34 +3184,34 @@ of paragraph 4 on the change of canton after hearing the cantons concerned.
 violates the principle of family unity.
 5 Temporarily admitted persons are free to choose their place of residence within
 
-their current canton or the canton to which they are allocated. The cantonal authorities may allocate a place or residence or accommodation to temporarily admitted
-persons who are not recognised as refugees, and who are in receipt of social assistance.158
-6 The cantonal authorities may grant temporarily admitted persons a work permit
+their current canton or the canton to which they are allocated. The cantonal authori162
+163
 
-irrespective of the job market and economic situation.
-
-155
-
-Amended by No I 2 of the Ordinance of 12 Dec. 2008 on the Amendment of Statutory
+SR 321.0
+Inserted by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–
+6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+164 Amended by No I 2 of the Ordinance of 12 Dec. 2008 on the Amendment of Statutory
 Provisions due to the Transfer of the Intelligence Units of the Service for Analysis and
 Prevention to the DDPS, in force since 1 Jan. 2009 (AS 2008 6261).
-156 Amended by Annex No 1 of the Federal Act of 14 Dec. 2012, in force since 1 Feb. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-157 SR 142.31
-158 Second sentence inserted by Annex No 1 of the Federal Act of 14 Dec. 2012, in force
-since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+165 Amended by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013
+4375 5357; BBl 2010 4455, 2011 7325).
+166 SR 142.31
 
-42
-
-Foreign Nationals Act
+43
 
 142.20
 
+Migration
+
+ties may allocate a place or residence or accommodation to temporarily admitted
+persons who are not recognised as refugees, and who are in receipt of social assistance.167
+6 The cantonal authorities may grant temporarily admitted persons a work permit
+irrespective of the job market and economic situation.
 7 Spouses and unmarried children under 18 years of temporarily admitted persons
+
 and temporarily admitted refugees may be reunited with the temporarily admitted
 persons or refugees at the earliest three years after the order for temporary admission
 and included in that order if:
-
 a.
 
 they live with the temporarily admitted persons or refugees;
@@ -3126,11 +3227,11 @@ the family does not depend on social assistance.
 8 If, on assessing the reunification of spouses in accordance with Articles 42–45, the
 
 SEM has reason to believe that there are grounds under Article 105 numbers 5 or 6
-of the Civil Code159 (CC) for the marriage to be annulled, they shall report this to
+of the Civil Code168 (CC) for the marriage to be annulled, they shall report this to
 the competent authority under Article 106 CC. The request for the reunification of
 spouses is suspended until this authority makes its decision. If the authority raises an
 action for annulment, the request is suspended until a legally binding judgment has
-been issued.160
+been issued.169
 Art. 86
 
 Social assistance and health insurance
@@ -3138,74 +3239,118 @@ Social assistance and health insurance
 1 The cantons shall regulate the terms and the payment of social assistance and
 
 emergency aid for temporarily admitted persons. The provisions of Articles 80a–84
-AsylA161 for asylum seekers apply. In the case of temporarily admitted persons in
+AsylA170 for asylum seekers apply. In the case of temporarily admitted persons in
 particular, support shall if possible be provided in the form of benefits in kind. The
 level of support is less than that offered to persons resident in Switzerland. The same
 provisions for social assistance standards apply to temporarily admitted refugees and
 to refugees subject to a legally enforceable order for expulsion from Switzerland
-under Article 66a or 66abis SCC162 or Article 49a or 49abis MCC163as apply to
-refugees who have been granted asylum in Switzerland.164
-2 In relation to compulsory health insurance for temporarily admitted persons, the
+under Article 66a or 66abis SCC171 or Article 49a or 49abis MCC172as apply to
+refugees who have been granted asylum in Switzerland.173
 
+2 In relation to compulsory health insurance for temporarily admitted persons, the
 corresponding provisions for asylum seekers in accordance with the AsylA and the
-Federal Act of 18 March 1994165 on Health Insurance apply.
+Federal Act of 18 March 1994174 on Health Insurance apply.
+
+167
+168
+169
+170
+171
+172
+173
+174
+
+44
+
+Second sentence inserted by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb.
+2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+SR 210
+Inserted by No I 1 of the FA of 15 June 2012 on Measures against Forced Marriages, in
+force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
+SR 142.31
+SR 311.0
+SR 321.0
+Amended by No IV 1 of the FA of 25 Sept. 2015, in force since 1 Oct. 2016
+(AS 2016 3101; BBl 2014 7991).
+SR 832.10
+
+Foreign Nationals Act
+
 Art. 87
+
+142.20
 
 Federal subsidies
 
 1 The Confederation pays the cantons:
 
-a.166 a flat-rate payment for every temporarily admitted person in accordance with
-Articles 88 paragraphs 1 and 2 and 89 AsylA167;
-159
-160
-161
-162
-163
-164
-165
-166
-167
+a.175 a flat-rate payment for every temporarily admitted person in accordance with
+Articles 88 paragraphs 1 and 2 and 89 AsylA176;
+b.177 a flat-rate payment in accordance with Articles 88 paragraph 3 and 89 AsylA
+for every temporarily admitted refugee and every stateless person in accordance with Article 31 paragraph 2;
+c.178 the flat-rate payment in accordance with Article 88 paragraph 4 AsylA for
+persons whose preliminary admission has been revoked in a legally binding
+decision, unless this payment was made previously;
+d.179 a flat-rate payment in accordance with Articles 88 paragraph 3 and 89 AsylA
+for every stateless person in accordance with Article 31 paragraph 1.
+2 The assumption of departure costs and payment of return assistance are governed
 
-SR 210
-Inserted by No I 1 of the Federal Act of 15 June 2012 on Measures against Forced Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
+by Articles 92 and 93 AsylA.
+
+3 Flat-rate payments in terms of paragraph 1 letters a and b are made for a maximum
+
+of seven years after entry.180
+
+4 Flat-rate payments in terms of paragraph 1 letter d are made for a maximum of five
+
+years after recognition of statelessness.181
+Art. 88182
+
+Special charge on assets
+
+1 Temporarily admitted persons shall be subject to the obligation to pay the special
+
+charge on assets in accordance with Article 86 AsylA183. The provisions of the 2nd
+section of Chapter 5, Chapter 10 and Article 112a of the AsylA apply.
+
+2 The obligation to pay the special charge applies for a maximum of ten years from
+
+the date of entry.
+
+175
+176
+177
+178
+179
+180
+181
+182
+183
+
+Amended by Annex No I of the FA of 14 Dec. 2012, in force since 1 Jan. 2014 (AS 2013
+4375 5357; BBl 2010 4455, 2011 7325).
 SR 142.31
-SR 311.0
-SR 321.0
-Amended by No IV 1 of the Federal Act of 25 Sept. 2015, in force since 1 Oct. 2016
-(AS 2016 3101; BBl 2014 7991).
-SR 832.10
-Amended by Annex No I of the Federal Act of 14 Dec. 2012, in force since 1 Jan. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Amended by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 Jan. 2018
+(AS 2016 3101, 2017 6171; BBl 2014 7991).
+Inserted by No IV 2 of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
+2007 5573; BBl 2002 3709).
+Inserted by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 Jan. 2018
+(AS 2016 3101, 2017 6171; BBl 2014 7991).
+Amended by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 Jan. 2018
+(AS 2016 3101, 2017 6171; BBl 2014 7991).
+Inserted by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 Jan. 2018
+(AS 2016 3101, 2017 6171; BBl 2014 7991).
+Amended by No. I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2018
+(AS 2017 6521; BBl 2016 2821, 2013 2397).
 SR 142.31
 
-43
+45
 
 142.20
-b.
 
 Migration
 
-a flat-rate payment in accordance with Articles 88 paragraph 3 and 89 AsylA
-for every temporarily admitted refugee;
-
-c.168 the flat-rate payment in accordance with Article 88 paragraph 4 AsylA for
-persons whose preliminary admission has been revoked in a legally binding
-decision, unless this payment was made previously.
-2 The assumption of departure costs and payment of return assistance are governed
-by Articles 92 and 93 AsylA.
-3 Flat-rate payments in terms of paragraph 1 are made for seven years after entry at
-the most.
-
-Art. 88169
-
-Obligation to perform special tasks
-
-Temporarily admitted persons shall be subject to the obligation to pay the special
-charge as well as the confiscation of assets in accordance with Articles 86 and 87
-AsylA170. The provisions of the 2nd section of Chapter 5 as well as Chapter 10 of the
-AsylA apply.
-Art. 88a171
+Art. 88a184
 
 Registered partnerships
 
@@ -3229,23 +3374,8 @@ obliged to cooperate in determining the relevant circumstances necessary to appl
 this Act. They must in particular:
 a.
 
-168
-
 provide accurate and complete information about circumstances, which are
 essential for the regulation of the period of stay;
-
-Inserted by No IV 2 of the Federal Act of 16 Dec. 2005, in force since 1 Jan. 2008
-(AS 2006 4745, 2007 5573; BBl 2002 3709).
-169 Amended by No IV 2 of the Federal Act of 16 Dec. 2005, in force since 1 Jan. 2008
-(AS 2006 4745, 2007 5573; BBl 2002 3709).
-170 SR 142.31
-171 Inserted by No I 1 of the Federal Act of 15 June 2012 on Measures against Forced Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
-
-44
-
-Foreign Nationals Act
-
-142.20
 
 b.
 
@@ -3264,18 +3394,30 @@ Duty of care of employers and of recipients of services
 1 Before a foreign national begins employment, an employer must inspect their
 
 identity card or check with the competent authorities to ascertain that the said foreign national is entitled to work in Switzerland.
+
 2 Any person who obtains a cross-border service must inspect the identity card of the
 
 person providing the service or check with the competent authorities to ascertain that
 this person is entitled to work in Switzerland.
 
+184
+
+46
+
+Inserted by No I 1 of the FA of 15 June 2012 on Measures against Forced Marriages, in
+force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
+
+Foreign Nationals Act
+
 Section 2
 
-Obligations of Carriers172
+Obligations of Carriers185
 
-Art. 92173
+Art. 92186
 
 Duty of care
+
+142.20
 
 1 Air carriers transporting persons must take all reasonable measures to ensure that
 
@@ -3284,14 +3426,14 @@ residence documents to enter the Schengen area or to travel through internationa
 transit zones of the airports.
 2 The Federal Council shall regulate the extent of the duty of care.
 
-Art. 93174
+Art. 93187
 
 Obligation to provide assistance and to cover costs
 
 1 The air carrier is obliged at the request of the competent federal or cantonal author-
 
 ities to provide immediate assistance to any passengers that it is carrying who are
-denied entry to the Schengen area.175
+denied entry to the Schengen area.188
 2 The obligation to provide assistance covers:
 
 a.
@@ -3304,28 +3446,9 @@ b.
 
 the uncovered costs of the required attendance as well as the customary subsistence and care costs until departure from or entry into Switzerland.
 
-172
-
-Amended by No I of the Federal Act of 13 June 2008 (Amendments in implementation of
-the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
-(AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
-173 Amended by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
-174 Amended by Art. 127 below, in force since 12 Dec. 2008 (AS 2008 5405 Art. 2 let. a).
-175 Amended by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
-
-45
-
-142.20
-
-Migration
-
 3 If the air carrier is unable to provide evidence that it has fulfilled its duty of care, it
+must additionally bear:189
 
-must additionally bear:176
 a.
 
 the uncovered subsistence and care costs that have been covered by the Confederation or the canton for a period of stay of up to six months, including
@@ -3341,13 +3464,46 @@ the deportation costs.
 
 4 Paragraph 3 does not apply if the person being transported has been granted entry
 
-to Switzerland in terms of Article 22 AsylA177. The Federal Council may provide for
+to Switzerland in terms of Article 22 AsylA190. The Federal Council may provide for
+
+185
+
+186
+
+187
+188
+
+189
+
+190
+
+Amended by No I of the FA of 13 June 2008 (Amendments in implementation of the
+Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
+(AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
+Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to
+Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
+Amended by Art. 127 below, in force since 12 Dec. 2008 (AS 2008 5405 Art. 2 let. a).
+Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to
+Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
+Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to
+Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
+SR 142.31
+
+47
+
+142.20
+
+Migration
+
 further exceptions, in particular for exceptional circumstances such as war or natural
-disasters.178
+disasters.191
 5 The Federal Council may stipulate a flat-rate charge based on the expected costs.
 6 It may request security for the payment of costs.
 
-Art. 94179
+Art. 94192
 
 Cooperation with the authorities
 
@@ -3373,35 +3529,37 @@ under Article 93.
 or the agreement may provide that any amount that an air carrier must pay under
 Article 122a paragraph 1 be reduced by up to a half.
 
-176
-
-Amended by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
-177 SR 142.31
-178 Amended by No I of the Federal Act of 13 June 2008 (Amendments in implementation of
-the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
-(AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
-179 Amended by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
-
-46
-
-Foreign Nationals Act
-
-Art. 95180
-
-142.20
+Art. 95193
 
 Other carriers
 
 The Federal Council may make other commercial carriers subject to Articles 92–94,
 122a and 122c if Swiss national borders become a Schengen external border. In
 doing so, it shall take account of the requirements of Article 26 of the Convention of
-19 June 1990181 implementing the Schengen Agreement (Schengen Convention).
+19 June 1990194 implementing the Schengen Agreement (Schengen Convention).
 
-Section 3:182 Obligations of Airport Operators
+191
+
+Amended by No I of the FA of 13 June 2008 (Amendments in implementation of the
+Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
+(AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
+192 Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to
+Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
+193 Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to
+Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
+194 Convention of 19 June 1990 implementing the Schengen Agreement of 14 June 1985
+between the Governments of the States of the Benelux Economic Union, the Federal Republic of Germany and the French Republic on the gradual abolition of checks at their
+common borders, OJ. L 239 of 22.9.2000, p. 19.
+
+48
+
+Foreign Nationals Act
+
+142.20
+
+Section 3:195 Obligations of Airport Operators
 Art. 95a
 
 Provision of accommodation by airport operators
@@ -3423,36 +3581,17 @@ foreign nationals.
 concerned may be issued with a warning on pain of this penalty.
 Art. 97
 
-Administrative assistance and disclosure of personal data183
+Administrative assistance and disclosure of personal data196
 
 1 The authorities entrusted with the implementation of this Act shall support each
+
 other in the fulfilment of their tasks. They shall provide the required information and
 on request allow the inspection of official files.
+
 2 Other authorities of the Confederation, the cantons and the communes are obliged
 
 to disclose data and information required for the implementation of this Act at the
 request of the authorities mentioned in paragraph 1.
-
-180
-
-Amended by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
-181 Convention of 19 June 1990 implementing the Schengen Agreement of 14 June 1985
-between the Governments of the States of the Benelux Economic Union, the Federal Republic of Germany and the French Republic on the gradual abolition of checks at their
-common borders, OJ. L 239 of 22.9.2000, S. 19.
-182 Inserted by Annex No 1 of the Federal Act of 14 Dec. 2012, in force since 1 Feb. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325). See also the transitional provisions to
-this Amendment at the end of this text.
-183 For data in connection with illegal employment, Arts. 11 and 12 of the Federal Act of
-17 June 2005 on Illegal Employment (SR 822.41) apply.
-
-47
-
-142.20
-
-Migration
-
 3 The Federal Council shall determine what data must be reported to the authorities
 
 mentioned in paragraph 1 in the case of:
@@ -3473,7 +3612,24 @@ d.
 
 a claim for social assistance.
 
-e.184 a claim for unemployment benefit.
+e.197 a claim for unemployment benefit.
+
+195
+
+Inserted by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013
+4375 5357; BBl 2010 4455, 2011 7325). See also the transitional provisions to this
+Amendment at the end of this text.
+196 For data in connection with illegal employment, Arts. 11 and 12 of the FA of 17 June
+2005 on Illegal Employment (SR 822.41) apply.
+197 Inserted by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Jan. 2014 (AS 2013
+4375; BBl 2010 4455, 2011 7325).
+
+49
+
+142.20
+
+Migration
+
 Art. 98
 
 Allocation of tasks
@@ -3481,14 +3637,16 @@ Allocation of tasks
 1 The SEM is responsible for all tasks that are not expressly reserved to other federal
 
 authorities or the cantonal authorities.
+
 2 The Federal Council shall regulate the entry and exit, admission as well as residen-
 
 cy of the persons benefiting from privileges, immunities and facilities in accordance
-with Article 2 paragraph 2 of the Host State Act of 22 June 2007185.186
-3 The cantons shall designate the authorities who are responsible for the tasks that
+with Article 2 paragraph 2 of the Host State Act of 22 June 2007198.199
 
+3 The cantons shall designate the authorities who are responsible for the tasks that
 have been entrusted to them.
-Art. 98a187
+
+Art. 98a200
 
 Use of police control and restraint techniques and police measures
 by the enforcement authorities
@@ -3496,24 +3654,14 @@ by the enforcement authorities
 The persons entrusted with the enforcement of this Act may use police control and
 restraint techniques and police measures in order to fulfil their duties, provided it is
 justified by the legal interests to be protected. The Use of Force Act of 20 March
-2008188 applies.
-Art. 98b189
+2008201 applies.
+Art. 98b202
 
 Delegation of duties to third parties in the visa procedure
 
 1 The FDFA in consultation with the SEM may authorise third parties to carry out
 
 the following tasks in relation to the visa procedure:
-
-184
-185
-186
-187
-188
-189
-
-48
-
 a.
 
 arrangement of appointments with a view to granting a visa;
@@ -3521,19 +3669,6 @@ arrangement of appointments with a view to granting a visa;
 b.
 
 receiving documents (visa application form, passport, supporting documents);
-
-Inserted by Annex No 1 of the Federal Act of 14 Dec. 2012, in force since 1 Jan. 2014
-(AS 2013 4375; BBl 2010 4455, 2011 7325).
-SR 192.12
-Amended by Art. 35 of the Host State Act of 22 June 2007, in force since 1 Jan. 2008
-(AS 2007 6637; BBl 2006 8017).
-Inserted by Annex No 2 of the Use of Force Act of 20 March 2008, in force since
-1 Jan. 2009(AS 2008 5463; BBl 2006 2489).
-SR 364
-Inserted by Art. 2 No 1 of the Federal Decree of 11 Dec. 2009 (Approval and Implementation of the Exchanges of Notes relating to the Visa Information System), in force since
-1 Jan. 2011 (AS 2010 2063 5761; BBl 2009 4245).
-
-Foreign Nationals Act
 
 c.
 
@@ -3547,25 +3682,43 @@ e.
 
 returning passports to their holders at the end of the procedure.
 
-142.20
-
 2 The FDFA and the SEM shall ensure that the third parties to whom duties are
 
 delegated comply with the regulations on data protection and security.
-3 The Federal Council shall determine the conditions under which third parties may
 
+3 The Federal Council shall determine the conditions under which third parties may
 be delegated duties in accordance with paragraph 1.
+
 Art. 99
 
 Approval procedure
 
 The Federal Council shall determine the cases in which short stay, residence and
 permanent residence permits as well as cantonal preliminary labour market decisions
+198
+199
+
+SR 192.12
+Amended by Art. 35 of the Host State Act of 22 June 2007, in force since 1 Jan. 2008
+(AS 2007 6637; BBl 2006 8017).
+200 Inserted by Annex No 2 of the Use of Force Act of 20 March 2008, in force since
+1 Jan. 2009(AS 2008 5463; BBl 2006 2489).
+201 SR 364
+202 Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 (Approval and Implementation of the
+Exchanges of Notes relating to the Visa Information System), in force since 1 Jan. 2011
+(AS 2010 2063 5761; BBl 2009 4245).
+
+50
+
+Foreign Nationals Act
+
+142.20
+
 shall be submitted to the SEM for approval. The SEM may refuse to approve or
 restrict the cantonal decision.
 Art. 100
 
-International agreements190
+International agreements203
 
 1 The Federal Council shall encourage bilateral and multilateral migration partner-
 
@@ -3573,7 +3726,7 @@ ships with other states. It may conclude agreements to improve cooperation in th
 field of migration as well as to reduce illegal migration and its negative consequences.
 2 The Federal Council may conclude agreements with foreign states or international
 
-organisations on:191
+organisations on:204
 a.
 
 the requirement to obtain a visa and the conduct of border controls;
@@ -3609,69 +3762,55 @@ h.
 
 the legal status of persons in accordance with Article 98 paragraph 2.
 
-190
+3 In the case of readmission and transit agreements, it may in terms of its responsi-
 
-Amended by No I of the Federal Act of 13 June 2008 (Amendments in implementation of
-the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
+bilities grant or withhold services and advantages. In doing so, it shall take account
+of obligations under international law as well as the all the relations Switzerland has
+with the affected state.205
+4 The responsible departments may enter into agreements with foreign authorities or
+international organisations on the technical implementation of agreements in accordance with paragraph 2.206
+5 Until the conclusion of a readmission agreement within the meaning of paragraph
+
+2 letter b, the Federal Department of Justice and Police may enter into agreements
+203
+
+Amended by No I of the FA of 13 June 2008 (Amendments in implementation of the
+Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
 (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
-191 Amended by No I of the Federal Act of 13 June 2008 (Amendments in implementation of
-the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
+204 Amended by No I of the FA of 13 June 2008 (Amendments in implementation of the
+Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
+(AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
+205 Amended by No I of the FA of 13 June 2008 (Amendments in implementation of the
+Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
+(AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
+206 Amended by No I of the FA of 13 June 2008 (Amendments in implementation of the
+Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
 (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
 
-49
+51
 
 142.20
 
 Migration
 
-3 In the case of readmission and transit agreements, it may in terms of its responsi-
-
-bilities grant or withhold services and advantages. In doing so, it shall take account
-of obligations under international law as well as the all the relations Switzerland has
-with the affected state.192
-4 The responsible departments may enter into agreements with foreign authorities or
-
-international organisations on the technical implementation of agreements in accordance with paragraph 2.193
-5 Until the conclusion of a readmission agreement within the meaning of paragraph
-
-2 letter b, the Federal Department of Justice and Police may enter into agreements
 with the competent foreign authorities and in consultation with the Federal Department of Foreign Affairs in which organisational issues connected with the return of
-foreign nationals to their native countries and with return assistance and reintegration are regulated.194
-Art. 100a195
+foreign nationals to their native countries and with return assistance and reintegration are regulated.207
+Art. 100a208
 
 Use of documentation advisers
 
 1 In order to combat illegal migration, use may be made of documentation advisers.
 2 Documentation advisers shall in particular provide support in checking documents
-
 to the authorities responsible for border controls, air carriers and foreign representations. They shall act only in an advisory capacity and shall not exercise any sovereign function.
-3 The Federal Council may enter into agreements on the use of documentation
+3 The Federal Council may
 
 advisers with foreign States.
 
-192
-
-Amended by No I of the Federal Act of 13 June 2008 (Amendments in implementation of
-the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
-(AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
-193 Amended by No I of the Federal Act of 13 June 2008 (Amendments in implementation of
-the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
-(AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
-194 Inserted by No 1 of the Federal Act of 13 June 2008 (Amendments in implementation of
-the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
-(AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
-195 Inserted by No I of the Federal Act of 18 June 2010 (Automated Border Controls, Documentation Advisers, MIDES Information System), in force since 1 Jan. 2011
-(AS 2010 5755; BBl 2009 8881).
-
-50
-
-Foreign Nationals Act
-
-142.20
+enter into agreements on the use of documentation
 
 Chapter 14
-Data Protection, Data Processing and Information Systems196
-Art. 101197
+Data Protection, Data Processing and Information Systems209
+Art. 101210
 
 Data processing
 
@@ -3682,18 +3821,52 @@ insofar as they need this data to fulfil their statutory duties.
 Art. 102
 
 Data collection for the purpose of identification and determining
-age198
+age211
 
 1 The competent authorities may order the collection of biometric data in order to
 
 determine the identity of a foreign national when verifying entry requirements and in
 procedures concerning foreign nationals.
-1bis If there are indications that an alleged foreign minor has reached the age of
-majority, the competent authorities may arrange an expert report on that person's
-age.199
-2 The Federal Council shall determine which biometric data is collected in accordance with paragraph 1, and shall regulate the access to this data.200
+207
 
-Art. 102a201
+208
+
+209
+
+210
+
+211
+
+52
+
+Inserted by No 1 of the FA of 13 June 2008 (Amendments in implementation of the
+Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
+(AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
+Inserted by No I of the FA of 18 June 2010 (Automated Border Controls, Documentation
+Advisers, MIDES Information System), in force since 1 Jan. 2011
+(AS 2010 5755; BBl 2009 8881).
+Amended by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation
+of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 11 Oct.
+2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
+Amended by No I 1 of the Ordinance of the Federal Assembly of 20 Dec. 2006 on the
+Adaptation of Legislation to the Provisions of the Federal Supreme Court Act and the
+Federal Administrative Court Act, in force since 1 Jan. 2008 (AS 2006 5599,
+BBl 2006 7759).
+Amended by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013
+4375 5357; BBl 2010 4455, 2011 7325).
+
+Foreign Nationals Act
+
+142.20
+
+1bis If there are indications that an alleged foreign minor has reached the age of
+
+majority, the competent authorities may arrange an expert report on that person's
+age.212
+2 The Federal Council shall determine which biometric data is collected in accord-
+
+ance with paragraph 1, and shall regulate the access to this data.213
+Art. 102a214
 
 Biometric data for identity cards
 
@@ -3701,45 +3874,12 @@ Biometric data for identity cards
 
 issue of the foreign national identity cards.
 2 The biometric data required for the issue of an identity card shall be updated every
-
 five years. The Federal Council may specify a shorter period for the updating of data
 if this is required due to changes in the facial features of the person concerned.
 3 The cantonal migration authorities may use the saved and stored data to renew
 
 identity cards.
-196
-
-197
-
-198
-199
-200
-201
-
-Amended by Art. 2 No 1 of the Federal Decree of 11 Dec. 2009 on the Approval and
-Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in
-force since 11 Oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
-Amended by No I 1 of the Ordinance of the Federal Assembly of 20 Dec. 2006 on the
-Adaptation of Legislation to the Provisions of the Federal Supreme Court Act and the
-Federal Administrative Court Act, in force since 1 Jan. 2008 (AS 2006 5599,
-BBl 2006 7759).
-Amended by Annex No 1 of the Federal Act of 14 Dec. 2012, in force since 1 Feb. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-Inserted by Annex No 1 of the Federal Act of 14 Dec. 2012, in force since 1 Feb. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-Amended by Annex No 1 of the Federal Act of 14 Dec. 2012, in force since 1 Feb. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-Inserted by Art. 2 No I of the Federal Decree of 18 June 2010 (Development of the
-Schengen Acquis and Introduction of Biometric Data into Foreign National Identity
-Cards), in force since 24 Jan. 2011 (AS 2011 175; BBl 2010 51).
-
-51
-
-142.20
-
-Migration
-
-Art. 102b202
+Art. 102b215
 
 Verifying the identity of the identity card holder
 
@@ -3769,52 +3909,57 @@ Monitoring of arrivals at the airport
 1 The arrival of flight passengers may be monitored using technical identification
 
 procedures. The authorities responsible for border controls (Art. 7 and 9) shall use
-the collected data:203
+the collected data:216
 a.
+
+212
+213
+214
+
+215
+
+216
 
 to determine the air carrier involved and the place of departure of foreign
 nationals who do not fulfil the entry requirements;
+Inserted by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013
+4375 5357; BBl 2010 4455, 2011 7325).
+Amended by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013
+4375 5357; BBl 2010 4455, 2011 7325).
+Inserted by Art. 2 No I of the FD of 18 June 2010 (Development of the Schengen Acquis
+and Introduction of Biometric Data into Foreign National Identity Cards), in force since
+24 Jan. 2011 (AS 2011 175; BBl 2010 51).
+Inserted by Art. 2 No I of the FD of 18 June 2010 (Development of the Schengen Acquis
+and Introduction of Biometric Data into Foreign National Identity Cards), in force since
+24 Jan. 2011 (AS 2011 175; BBl 2010 51).
+Second sentence amended in accordance with Art. 127 below, in force since 12 Dec. 2008
+(AS 2008 5405 Art. 2 let. a).
 
+53
+
+142.20
 b.
+
+Migration
 
 to check all incoming persons against the data stored in the search systems.
 
 2 The competent authorities shall notify the FIS if they discover a specific threat to
 
-internal or the external security during this monitoring. They may forward the corresponding data with the report.204
+internal or the external security during this monitoring. They may forward the corresponding data with the report.217
 3 The collected data must be erased within 30 days. If it is required for pending
 
 criminal, asylum proceedings or proceedings under the law on foreign nationals, the
 Federal Council may provide for specific data to be stored for a longer period.
+
 4 The Confederation may pay the cantons where the international airports are located
 
 contributions to the costs of supervision in accordance with paragraph 1.
 5 The
 
 Federal Council shall regulate the specifications that a facial recognition
-system must satisfy, as well as the details of the monitoring procedure and the passing on of information to the FIS.205
-
-202
-
-Inserted by Art. 2 No I of the Federal Decree of 18 June 2010 (Development of the
-Schengen Acquis and Introduction of Biometric Data into Foreign National Identity
-Cards), in force since 24 Jan. 2011 (AS 2011 175; BBl 2010 51).
-203 Second sentence amended in accordance with Art. 127 below, in force since 12 Dec. 2008
-(AS 2008 5405 Art. 2 let. a).
-204 Amended by No I 2 of the Ordinance of 12 Dec. 2008 on the Amendment of Statutory
-Provisions due to the Transfer of the Intelligence Units of the Service for Analysis and
-Prevention to the DDPS, in force since 1 Jan. 2009 (AS 2008 6261).
-205 Amended by No I 2 of the Ordinance of 12 Dec. 2008 on the Amendment of Statutory
-Provisions due to the Transfer of the Intelligence Units of the Service for Analysis and
-Prevention to the DDPS, in force since 1 Jan. 2009 (AS 2008 6261).
-
-52
-
-Foreign Nationals Act
-
-Art. 103a206
-
-142.20
+system must satisfy, as well as the details of the monitoring procedure and the passing on of information to the FIS.218
+Art. 103a219
 
 Automated border controls at airports
 
@@ -3822,6 +3967,7 @@ Automated border controls at airports
 
 ed border control procedure. This has the aim of simplifying checks on participants
 when they enter and leave the Schengen area.
+
 2 Exclusively entitled to participate in the automated border control procedure are
 
 persons who:
@@ -3831,28 +3977,56 @@ hold Swiss citizenship; or
 
 b.
 
-may claim such rights under the Agreement of 21 June 1999207 between the
+may claim such rights under the Agreement of 21 June 1999220 between the
 Swiss Confederation, of the one part, and the European Community and its
 Member States, of the other, on the free movement of persons or under the
-Convention of 4 January 1960208 establishing the European Free Trade Association.
+Convention of 4 January 1960221 establishing the European Free Trade Association.
 
 3 Participation requires a biometric passport or a participation card on which bio-
 
 metric data is stored. In order to issue the participation card, the authorities responsible for border controls may record biometric data.
+
 4 On crossing the border, the data held in the biometric passport or on the participa-
 
 tion card may be compared with the data in the computerised police search system
 (RIPOL) and the Schengen Information System (SIS).
-5 The authorities responsible for border controls shall operate an information system
 
-for the processing of personal data relating to those persons who require a participation card for the automated border control procedure. The information system shall
+5 The authorities responsible for border controls shall operate an information system
+for the processing of personal data relating to those persons who require a participa217
+
+218
+
+219
+
+220
+221
+
+54
+
+Amended by No I 2 of the Ordinance of 12 Dec. 2008 on the Amendment of Statutory
+Provisions due to the Transfer of the Intelligence Units of the Service for Analysis and
+Prevention to the DDPS, in force since 1 Jan. 2009 (AS 2008 6261).
+Amended by No I 2 of the Ordinance of 12 Dec. 2008 on the Amendment of Statutory
+Provisions due to the Transfer of the Intelligence Units of the Service for Analysis and
+Prevention to the DDPS, in force since 1 Jan. 2009 (AS 2008 6261).
+Inserted by No I of the FA of 18 June 2010 (Automated Border Controls, Documentation
+Advisers, MIDES Information System), in force since 1 Jan. 2011
+(AS 2010 5755; BBl 2009 8881).
+SR 0.142.112.681
+SR 0.632.31
+
+Foreign Nationals Act
+
+142.20
+
+tion card for the automated border control procedure. The information system shall
 not contain any biometric data. The persons concerned shall be informed in advance
 of the purpose of the data processing and the categories of data recipient.
 6 The Federal Council shall regulate the registration procedure, the requirements for
 
 participation in the automated border control procedure, the organisation and operation of the information system and the list of personal data to be processed in the
 information system.
-Art. 103b209
+Art. 103b222
 
 Information system on refusals of entry
 
@@ -3865,22 +4039,6 @@ entry to the Schengen area:
 a.
 
 surname, first name, sex, date of birth, nationality;
-
-206
-
-Inserted by No I of the Federal Act of 18 June 2010 (Automated Border Controls, Documentation Advisers, MIDES Information System), in force since 1 Jan. 2011
-(AS 2010 5755; BBl 2009 8881).
-207 SR 0.142.112.681
-208 SR 0.632.31
-209 Inserted by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
-
-53
-
-142.20
-
-Migration
 
 b.
 
@@ -3897,7 +4055,7 @@ connection with the person concerned.
 
 3 The data recorded in the system shall be anonymised after two years.
 
-Art. 104210
+Art. 104223
 
 Air carriers' duty to provide data
 
@@ -3907,7 +4065,6 @@ order to improve border controls and to combat unlawful entry into the
 Schengen area and transit through the international transit zones of the airports more
 effectively, the SEM may require air carriers to provide personal data on the passengers it is carrying and data on the flight to the SEM or to the authority responsible
 for the border controls. The data must be transmitted immediately after departure.
-
 2 The order to provide data must contain:
 
 a.
@@ -3928,6 +4085,21 @@ a.
 
 biographical data (surname, first name(s), sex, date of birth, nationality) of
 the persons being carried;
+
+222
+
+Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report
+by Air Carriers, Information Systems), in force since 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
+223 Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to
+Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
+
+55
+
+142.20
+
+Migration
 
 b.
 
@@ -3956,29 +4128,16 @@ g.
 
 planned date and time of departure and arrival.
 
-3 The air carriers shall inform the persons concerned in accordance with Article 18a
+4 The air carriers shall inform the persons concerned in accordance with Article 18a
 
-of the Federal Act of 19 June 1992211 on Data Protection.
+of the Federal Act of 19 June 1992224 on Data Protection.
+
 5 Orders imposing or lifting the duty to provide data are made as general rulings and
-
 are published in the Federal Gazette. Appeals against such rulings do not have
 suspensive effect.
 6 Air carriers may retain the data in accordance with paragraph 3 solely for eviden-
 
 tiary purposes. They must erase the data:
-210
-
-Amended by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
-211 SR 235.1
-
-54
-
-Foreign Nationals Act
-
-142.20
-
 a.
 
 when it is established that the SEM will not open proceedings for a violation
@@ -3988,7 +4147,7 @@ b.
 
 on the day after the ruling in application of Article 122b takes full legal effect.
 
-Art. 104a212
+Art. 104a225
 
 Passenger information system
 
@@ -3998,10 +4157,12 @@ improve border controls and to combat unlawful entry into the Schengen area and
 transit through the international transit zones of the airports more effectively. The
 API System shall contain the data in accordance with Article 104 paragraph 3 and
 the results of the comparisons in accordance with paragraph 4.
+
 2 In order to check whether air carriers are fulfilling their duty to provide data, and
 
 to enforce penalties under Article 122b, the SEM may obtain data in accordance
 with Article 104 paragraph 3 from the API System by means of a retrieval process.
+
 3 In
 
 order to improve border controls and to combat unlawful entry into the
@@ -4009,9 +4170,21 @@ Schengen area and transit through the international transit zones of the airport
 effectively, the authorities responsible for checks on persons at the Schengen external borders may obtain data in accordance with Article 104 paragraph 3 from the
 API System by means of a retrieval process.
 
-4 The data in accordance with Article 104 paragraph 3 letters a and b shall be auto-
+224
+225
 
-matically and systematically compared with the data from RIPOL, the SIS, the
+56
+
+SR 235.1
+Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report
+by Air Carriers, Information Systems), in force since 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
+
+Foreign Nationals Act
+
+142.20
+
+4 The data in accordance with Article 104 paragraph 3 letters a and b shall be automatically and systematically compared with the data from RIPOL, the SIS, the
 Central Migration Information System (ZEMIS) and the Interpol database for stolen
 and lost documents (ASF-SLTD).
 5 The data in accordance with Article 104 paragraph 3 and the results of the compar-
@@ -4031,20 +4204,7 @@ on the day after the ruling in proceedings of this type takes full legal effect.
 6 The data may be retained in anonymised form for statistical purposes beyond the
 
 deadlines set out in paragraph 5.
-
-212
-
-Inserted by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
-
-55
-
-142.20
-
-Migration
-
-Art. 104b213
+Art. 104b226
 
 Access to passenger data in individual cases
 
@@ -4083,9 +4243,20 @@ guarantee a level of data protection equivalent to that in Switzerland.
 
 a.
 
+226
+
 biographical data (surname, first name, alias, date of birth, place of birth,
 sex, nationality, last address in the native country or country of origin) of the
 foreign national and, if necessary, of the next of kin;
+Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report
+by Air Carriers, Information Systems), in force since 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
+
+57
+
+142.20
+
+Migration
 
 b.
 
@@ -4122,18 +4293,6 @@ Disclosure of personal data to the native country or country of origin
 
 For the implementation of removals or expulsions to the native country or country of
 origin, the authority responsible for organising the departure may only disclose the
-213
-
-56
-
-Inserted by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
-
-Foreign Nationals Act
-
-142.20
-
 following data to foreign authorities if this does not put the foreign national or the
 next of kin at risk:
 a.
@@ -4175,6 +4334,9 @@ required personal data to states that do not provide a level of data protection 
 2 For the purpose of the readmission of its citizens, the following data may be dis-
 
 closed to another contracting state:
+
+58
+
 a.
 
 biographical data (surname, first name, alias, date of birth, place of birth,
@@ -4188,6 +4350,10 @@ information about the passport or other identity cards;
 c.
 
 biometric data;
+
+Foreign Nationals Act
+
+142.20
 
 d.
 
@@ -4206,21 +4372,11 @@ g.
 
 information on criminal proceedings, insofar as this is required in specific
 cases to process readmission and to safeguard public security and order in
-the native country and provided the person is not endangered as a result; Article 2 of the Federal Act of 20 March 1981214 on International Mutual Assistance in Criminal Matters applies mutatis mutandis.
+the native country and provided the person is not endangered as a result; Article 2 of the Federal Act of 20 March 1981227 on International Mutual Assistance in Criminal Matters applies mutatis mutandis.
 
 3 For the purpose of the transit of members of third countries, the following data
 
 may be disclosed to the other contracting state:
-214
-
-SR 351.1
-
-57
-
-142.20
-
-Migration
-
 a.
 
 data in accordance with paragraph 2;
@@ -4236,36 +4392,46 @@ information on the regulation of the period of stay and the visas granted.
 4 Purpose limitation, any security measures and the competent authorities must be
 
 defined in the readmission or transit agreement.
-Art. 108-109215
-Art. 109a216
+Art. 108–109228
+Art. 109a229
 
 Consultation of data in the Central Visa Information System
 
 1 The Central Visa Information System (C-VIS) contains the visa data from all the
 
-states to which Regulation (EC) No. 767/2008217 applies.
+states to which Regulation (EC) No. 767/2008230 applies.
+
 2 The following authorities may consult C-VIS data online:
 
-a.218 the SEM, Swiss representations abroad and missions, the cantonal migration
+a.231 the SEM, Swiss representations abroad and missions, the cantonal migration
 authorities responsible for the visa and the communal authorities to which
 the cantons have delegated these responsibilities, the State Secretariat and
 the Directorate of Political Affairs of the FDFA, the Border Guard and the
 border posts of the cantonal police authorities: in the course of the visa procedure;
-b.219 the SEM: to determine the state responsible for assessing an asylum application under Regulation (EC) No. 604/2013220, and in the course of assessing
+
+227
+228
+229
+
+SR 351.1
+See Art. 126 para. 6 below.
+Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation
+of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 11 Oct.
+2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
+230 Regulation (EC) No 767/2008 of the European Parliament and of the Council of 9 July
+2008 concerning the Visa Information System (VIS) and the exchange of data between
+Member States on short-stay visas (VIS Regulation), OJ. L 218 of 13.8.2008, p. 60.
+231 Amended by No I of the FA of 26 Sept. 2014, in force since 1 March 2015
+(AS 2015 533; BBl 2014 3373).
+
+59
+
+142.20
+
+Migration
+
+b.232 the SEM: to determine the state responsible for assessing an asylum application under Regulation (EC) No. 604/2013233, and in the course of assessing
 an asylum application if Switzerland is responsible for its processing;
-
-215
-216
-
-217
-
-218
-219
-
-220
-
-58
-
 c.
 
 the Border Guard and the cantonal police authorities responsible for checks
@@ -4277,28 +4443,9 @@ d.
 the Border Guard and the cantonal police authorities that conduct checks on
 persons: to identify persons who do not or who no longer fulfil the requirements for entry into Swiss sovereign territory or for a stay in Switzerland.
 
-See Art. 126 para. 6 below.
-Inserted by Art. 2 No 1 of the Federal Decree of 11 Dec. 2009 on the Approval and
-Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in
-force since 11 Oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
-Regulation (EC) No 767/2008 of the European Parliament and of the Council of 9 July
-2008 concerning the Visa Information System (VIS) and the exchange of data between
-Member States on short-stay visas (VIS Regulation), OJ. L 218 of 13.8.2008, p. 60.
-Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 March 2015
-(AS 2015 533; BBl 2014 3373).
-Amended by Annex No I 1 of the Federal Decree of 26 Sept. 2014 (Adoption of R[EU]
-No 604/2013 establishing the criteria and mechanisms for determining the Member State
-responsible for examining an application for international protection), in force since
-1 July 2015 (AS 2015 1841; BBl 2014 2675).
-See footnote to Art. 64a para. 1.
-
-Foreign Nationals Act
-
-142.20
-
 3 The following authorities may request specific C-VIS data from the central access
 
-point under paragraph 4 in application of Decision 2008/633/JI221 in order to prevent
+point under paragraph 4 in application of Decision 2008/633/JI234 in order to prevent
 detect or investigate terrorist offences or other serious criminal offences:
 a.
 
@@ -4320,7 +4467,7 @@ the cities of Zurich, Winterthur, Lausanne, Chiasso and Lugano.
 4 The central access point in accordance with Article 3 paragraph 3 of Decision
 
 2008/633/JI is the fedpol operations centre.
-Art. 109b222
+Art. 109b235
 
 National visa system
 
@@ -4328,10 +4475,11 @@ National visa system
 
 of visa applications and the issue of visas granted by Switzerland. In particular, it
 contains the data transmitted via the national interface (N-VIS) to the C-VIS.
-2 Das national visa system contains the following categories of data on visa appli-
+2 Das national visa system contains the following categories of data on visa applicants:
 
-cants:
 a.
+
+232
 
 alphanumerical data on the applicant and on the visa that has been applied
 for, granted, denied, cancelled, revoked or extended;
@@ -4342,64 +4490,61 @@ the applicants' photographs and fingerprints;
 
 c.
 
-the links between certain visa applications.
+the links between certain visa applications;
 
-d.223 the data from RIPOL and from the ASF-SLTD to which the visa authorities
-have access;
-e.224 the data from SIS to which the visa authorities have access, provided an alert
-has been issued under Chapter 4 of Regulation (EC) No 1987/2006225 and
-the requirements of Article 32 paragraph 1 of this EC Regulation have been
-met.
-221
-
-222
-
-223
-
-224
-
-225
-
-Council Decision 2008/633/JI of 23 June 2008 concerning access for consultation of the
+Amended by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013
+establishing the criteria and mechanisms for determining the Member State responsible
+for examining an application for international protection), in force since 1 July 2015 (AS
+2015 1841; BBl 2014 2675).
+233 See footnote to Art. 64a para. 1.
+234 Council Decision 2008/633/JI of 23 June 2008 concerning access for consultation of the
 Visa Information System (VIS) by designated authorities of Member States and by Europol for the purposes of the prevention, detection and investigation of terrorist offences
 and of other serious criminal offences, OJ. L 218 of 13.8.2008, p. 129.
-Inserted by Art. 2 No 1 of the Federal Decree of 11 Dec. 2009 on the Approval and
-Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in
-force since 20 Jan. 2014 (AS 2010 2063, 2014 1; BBl 2009 4245).
-Inserted by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
-Inserted by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
-Regulation (EC) No 1987/2006 of the European Parliament and of the Council of
-20 December 2006 on the establishment, operation and use of the second generation
-Schengen Information System (SIS II), amended by OJ. L 381 of 28.12.2006, p. 4.
+235 Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation
+of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 20 Jan.
+2014 (AS 2010 2063, 2014 1; BBl 2009 4245).
 
-59
+60
+
+Foreign Nationals Act
 
 142.20
 
-Migration
-
+d.236 the data from RIPOL and from the ASF-SLTD to which the visa authorities
+have access;
+e.237 the data from SIS to which the visa authorities have access, provided an alert
+has been issued under Chapter 4 of Regulation (EC) No 1987/2006238 and
+the requirements of Article 32 paragraph 1 of this EC Regulation have been
+met.
 2bis The national visa system also contains a subsystem with the files on the visa
-applicants in electronic form.226
+applicants in electronic form.239
 3 The SEM, Swiss representations abroad and missions, cantonal migration authori-
 
 ties responsible for visas and the communal authorities to which the cantons have
 delegated these responsibilities, the State Secretariat and the Directorate of Political
 Affairs of the FDFA and the Border Guard and the border posts of the cantonal
 police authorities that issue exceptional visas may enter, modify and delete data in
-the national visa system in order to fulfil their duties under the visa procedure.227
+the national visa system in order to fulfil their duties under the visa procedure.240
 They must enter and process the data transmitted to the C-VIS in accordance with
-Regulation (EC) No 767/2008228.
-Art. 109c229
+Regulation (EC) No 767/2008241.
+Art. 109c242
 
 Consultation of the national visa system
 
 The SEM may grant the following authorities online access to the data in the national visa system:
 
-226
+236
+
+237
+
+238
+
+239
+
+240
+241
+
+242
 
 a.
 
@@ -4414,6 +4559,31 @@ c.
 
 the State Secretariat and the Directorate of Political Affairs of the FDFA: to
 verify visa applications for which the FDFA is responsible;
+Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report
+by Air Carriers, Information Systems), in force since 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
+Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report
+by Air Carriers, Information Systems), in force since 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
+Regulation (EC) No 1987/2006 of the European Parliament and of the Council of
+20 December 2006 on the establishment, operation and use of the second generation
+Schengen Information System (SIS II), amended by OJ. L 381 of 28.12.2006, p. 4.
+Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report
+by Air Carriers, Information Systems), in force since 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
+Amended by No I of the FA of 26 Sept. 2014, in force since 1 March 2015
+(AS 2015 533; BBl 2014 3373).
+Regulation (EC) No 767/2008 of the European Parliament and the Council of 9 July 2008
+concerning the Visa Information System (VIS) and the exchange of data between Member States on short-stay visas (VIS Regulation), OJ. L 218 of 13.8.2008, p. 60.
+Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation
+of the Exchanges of Notes between Switzerland the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 20 Jan.
+2014 (AS 2010 2063, 2011 4449, 2014 1; BBl 2009 4245).
+
+61
+
+142.20
+
+Migration
 
 d.
 
@@ -4431,31 +4601,10 @@ den competent federal authorities in the field of internal security, internation
 intelligence, security and criminal police duties, extradition proceedings, administrative and mutual legal assistance, law enforcement and
 the enforcement of penalties on behalf of others, combating money
 laundering, drug trafficking and organised crime, checking identity
-documents, tracing missing persons and checking entries in the com-
-
-Inserted by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
-227 Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 March 2015
-(AS 2015 533; BBl 2014 3373).
-228 Regulation (EC) No 767/2008 of the European Parliament and the Council of 9 July 2008
-concerning the Visa Information System (VIS) and the exchange of data between Member States on short-stay visas (VIS Regulation), OJ. L 218 of 13.8.2008, p. 60.
-229 Inserted by Art. 2 No 1 of the Federal Decree of 11 Dec. 2009 on the Approval and
-Implementation of the Exchanges of Notes between Switzerland the the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in
-force since 20 Jan. 2014 (AS 2010 2063, 2011 4449, 2014 1; BBl 2009 4245).
-
-60
-
-Foreign Nationals Act
-
-2.
-
-142.20
-
-puterised police search system under the Federal Act of 13 June 2008230
+documents, tracing missing persons and checking entries in the computerised police search system under the Federal Act of 13 June 2008243
 on the Federal Police Information Systems,
-in order to check measures banning entry in order to safeguard Switzerland's internal and external security under the Federal Act of 21 March
-1997231 on Measures to Safeguard Internal Security;
+2. in order to check measures banning entry in order to safeguard Switzerland's internal and external security under the Federal Act of 21 March
+1997244 on Measures to Safeguard Internal Security;
 
 g.
 
@@ -4465,18 +4614,42 @@ appeals;
 h.
 
 the civil register offices and their supervisory authorities: to identify persons
-in connection with changes in civil status, to prepare for a marriage ceremony or the registration of a same-sex partnership, and to prevent circumvention of the law on foreign nationals in accordance with Article 97a paragraph 1 of the Civil Code232 and Article 6 paragraph 2 of the Same-Sex
-Partnership Act of 18 June 2004233.
+in connection with changes in civil status, to prepare for a marriage ceremony or the registration of a same-sex partnership, and to prevent circumvention of the law on foreign nationals in accordance with Article 97a paragraph 1 of the Civil Code245 and Article 6 paragraph 2 of the Same-Sex
+Partnership Act of 18 June 2004246.
 
-Art. 109d234
+Art. 109d247
 
 Exchange of information with EU member states to which
 Regulation (EC) No. 767/2008 not yet applies
 
-Member states of the European Union to which Regulation (EC) No. 767/2008235
+Member states of the European Union to which Regulation (EC) No. 767/2008248
 not yet applies may send their requests for information to the authorities under
 Article 109a paragraph 3.
-Art. 109e236
+
+243
+244
+245
+246
+247
+
+SR 361
+SR 120
+SR 210
+SR 211.231
+Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation
+of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 11 Oct.
+2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
+248 Regulation (EC) No 767/2008 of the European Parliament and of the Council of 9 July
+2008 concerning the Visa Information System (VIS) and the exchange of data between
+Member States on short-stay visas (VIS Regulation), OJ. L 218 of 13.8.2008, p. 60.
+
+62
+
+Foreign Nationals Act
+
+Art. 109e249
+
+142.20
 
 Implementing provisions for the C-VIS
 
@@ -4503,32 +4676,6 @@ f.
 
 the storage of the data and procedure for its deletion;
 
-230
-231
-232
-233
-234
-
-SR 361
-SR 120
-SR 210
-SR 211.231
-Inserted by Art. 2 No 1 of the Federal Decree of 11 Dec. 2009 on the Approval and
-Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in
-force since 11 Oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
-235 Regulation (EC) No 767/2008 of the European Parliament and of the Council of 9 July
-2008 concerning the Visa Information System (VIS) and the exchange of data between
-Member States on short-stay visas (VIS Regulation), OJ. L 218 of 13.8.2008, p. 60.
-236 Inserted by Art. 2 No 1 of the Federal Decree of 11 Dec. 2009 on the Approval and
-Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in
-force since 11 Oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
-
-61
-
-142.20
-
-Migration
-
 g.
 
 the modalities with regard to data security;
@@ -4545,7 +4692,7 @@ j.
 
 the list of offences under Article 109a paragraph 3.
 
-Art. 110237
+Art. 110250
 
 Personal file and documentation system
 
@@ -4559,10 +4706,34 @@ Information systems for travel documents
 1 The SEM shall maintain an information system for the issue of Swiss travel docu-
 
 ments and return visas to foreign nationals (the ISR) in accordance with Article
-59.238
+59.251
 2 The ISR shall contain the following data:
 
-a.239 the surname, first name, sex, date of birth, place of birth, nationality, address, height, facial image, name and first name of parents, surnames of parents at birth, signature, file number and personal number;
+a.252 the surname, first name, sex, date of birth, place of birth, nationality, address, height, facial image, name and first name of parents, surnames of parents at birth, signature, file number and personal number;
+249
+
+Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation
+of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 11 Oct.
+2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
+250 Amended by No I 1 of the Ordinance of the Federal Assembly of 20 Dec. 2006 on the
+Adaptation of Legislation to the Provisions of the Federal Supreme Court Act and the
+Federal Administrative Court Act, in force since 1 Jan. 2008 (AS 2006 5599,
+BBl 2006 7759).
+251 Amended by Art. 2 No 2 of the FD of 13 June 2008 on the Approval and Implementation
+of the Exchange of Notes between Switzerland and the EU on Biometric Passports and
+Travel Documents, in force since 1 Oct. 2011 (AS 2009 5521, 2011 4033; BBl 2007
+5159).
+252 Amended by Art. 2 No 2 of the FD of 13 June 2008 on the Approval and Implementation
+of the Exchange of Notes between Switzerland and the EU on Biometric Passports and
+Travel Documents, in force since 1 Oct. 2011 (AS 2009 5521, 2011 4033; BBl 2007
+5159).
+
+63
+
+142.20
+
+Migration
+
 b.
 
 information on the application, such as the date of receipt of application and
@@ -4589,35 +4760,15 @@ information on lost travel documents.
 3 To check whether an alert has been issued in respect of the applicant due to a
 
 felony or a misdemeanour, the RIPOL computerised search system automatically
-conducts a search.240
-237
-
-Amended by No I 1 of the Ordinance of the Federal Assembly of 20 Dec. 2006 on the
-Adaptation of Legislation to the Provisions of the Federal Supreme Court Act and the
-Federal Administrative Court Act, in force since 1 Jan. 2008 (AS 2006 5599,
-BBl 2006 7759).
-238 Amended by Art. 2 No 2 of the Federal Decree of 13 June 2008 on the Approval and
-Implementation of the Exchange of Notes between Switzerland and the EU on Biometric
-Passports and Travel Documents, in force since 1 Oct. 2011 (AS 2009 5521, 2011 4033;
-BBl 2007 5159).
-239 Amended by Art. 2 No 2 of the Federal Decree of 13 June 2008 on the Approval and
-Implementation of the Exchange of Notes between Switzerland and the EU on Biometric
-Passports and Travel Documents, in force since 1 Oct. 2011 (AS 2009 5521, 2011 4033;
-BBl 2007 5159).
-
-62
-
-Foreign Nationals Act
-
-142.20
+conducts a search.253
 
 4 The data collected in accordance with paragraph 2 shall be processed by employ-
 
-ees of the SEM who deal with issuing Swiss travel documents and return visas.241
+ees of the SEM who deal with issuing Swiss travel documents and return visas.254
 5 The SEM may make the data that it has collected in accordance with paragraph 2
 
 accessible to the following authorities or offices through a retrieval process, insofar
-as they need the data for the fulfilment of their duties:242
+as they need the data for the fulfilment of their duties:255
 a.
 
 the office responsible for issuing travel documents;
@@ -4632,12 +4783,43 @@ c.
 the police stations designated by the cantons to carry out checks on persons
 and to record reports of lost travel documents.
 
-d.243 the authorities or agencies appointed by the cantons to accept applications
+d.256 the authorities or agencies appointed by the cantons to accept applications
 for the issue of travel documents;
-e.244 the authorities or agencies appointed by the cantons to take portrait photographs or fingerprints
+e.257 the authorities or agencies appointed by the cantons to take portrait photographs or fingerprints
 6 The Federal Council shall issue the implementing provisions.
 
-Chapter 14bis 245
+253
+254
+
+255
+
+256
+
+257
+
+64
+
+Amended by Annex 1 No 2 of the FA of 13 June 2008 on the Federal Police Information
+Systems, in force since 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
+Amended by Art. 2 No 2 of the FD of 13 June 2008 on the Approval and Implementation
+of the Exchange of Notes between Switzerland and the EU on Biometric Passports and
+Travel Documents, in force since 1 Oct. 2011 (AS 2009 5521, 2011 4033; BBl 2007
+5159).
+Amended by No I 1 of the FA of 18 June 2010 on the amendment of provisions on the
+recording of data in relation to migration, in force since 24 Jan. 2011 (AS 2011 95; BBl
+2010 51).
+Inserted by No I 1 of the FA of 18 June 2010 on the amendment of provisions on the
+recording of data in relation to migration, in force since 24 Jan. 2011 (AS 2011 95; BBl
+2010 51).
+Inserted by No I 1 of the FA of 18 June 2010 on the amendment of provisions on the
+recording of data in relation to migration, in force since 24 Jan. 2011 (AS 2011 95; BBl
+2010 51).
+
+Foreign Nationals Act
+
+142.20
+
+Chapter 14bis 258
 Data Protection under the Schengen Association Agreement
 Art. 111a
 
@@ -4654,39 +4836,6 @@ Data processing
 1 The SEM is the central authority for consultations in connection with visa applica-
 
 tions under the Schengen Association Agreements.
-240
-241
-
-242
-
-243
-
-244
-
-245
-
-Amended by Annex 1 No 2 of the Federal Act of 13 June 2008 on the Federal Police
-Information Systems, in force since 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
-Amended by Art. 2 No 2 of the Federal Decree of 13 June 2008 on the Approval and
-Implementation of the Exchange of Notes between Switzerland and the EU on Biometric
-Passports and Travel Documents, in force since 1 Oct. 2011 (AS 2009 5521, 2011 4033;
-BBl 2007 5159).
-Amended by No I 1 of the Federal Act of 18 June 2010 on the amendment of provisions
-on the recording of data in relation to migration, in force since 24 Jan. 2011 (AS 2011 95;
-BBl 2010 51).
-Inserted by No I 1 of the Federal Act of 18 June 2010 on the amendment of provisions on
-the recording of data in relation to migration, in force since 24 Jan. 2011 (AS 2011 95;
-BBl 2010 51).
-Inserted by No I 1 of the Federal Act of 18 June 2010 on the amendment of provisions on
-the recording of data in relation to migration, in force since 24 Jan. 2011 (AS 2011 95;
-BBl 2010 51).
-Inserted by Art. 127 below, in force since 12 Dec. 2008 (AS 2008 5405 Art. 2 let. a).
-
-63
-
-142.20
-
-Migration
 
 2 In this capacity, it may use automated procedures to disclose and retrieve in partic-
 
@@ -4724,13 +4873,28 @@ Art. 111c
 
 Exchange of data
 
-1 The border control authorities and the transport companies may exchange the
+1 The border control authorities and the transport companies may
 
+exchange the
 personal data required in terms of the duty of care under Article 92 and the obligation to provide assistance under Article 93.
 2 For this purpose, they may in particular disclose and retrieve the personal data in
 
 accordance with Article 111b paragraph 2 letters b–d.
-3 Articles 111a, 111d and 111f apply mutatis mutandis.246
+
+3 Articles 111a, 111d and 111f apply mutatis mutandis.259
+
+258
+259
+
+Inserted by Art. 127 below, in force since 12 Dec. 2008 (AS 2008 5405 Art. 2 let. a).
+Amended by No 1 of the FA of 19 March 2010 on the Implementation of Framework
+Decision 2008/977/JHA on the protection of personal data processed in the framework of
+
+65
+
+142.20
+
+Migration
 
 Art. 111d
 
@@ -4739,14 +4903,10 @@ Disclosure of data to third countries
 1 Personal data may only be disclosed to third countries if they guarantee an ade-
 
 quate standard of data protection.
+
 2 If a third country fails to guarantee an adequate standard of data protection, per-
 
 sonal data may disclosed to this country in individual cases if:
-
-246
-
-64
-
 a.
 
 the person concerned gives their unequivocal consent; if the personal data or
@@ -4756,16 +4916,7 @@ b.
 
 the disclosure is required to protect the life or physical integrity of the person concerned; or
 
-Amended by No 1 of the Federal Act of 19 March 2010 on the Implementation of
-Framework Decision 2008/977/JHA on the protection of personal data processed in the
-framework of police and judicial cooperation in criminal matters, in force since
-1 Dec. 2010 (AS 2010 3387 3418; BBl 2009 6749).
-
-Foreign Nationals Act
-
 c.
-
-142.20
 
 the disclosure is required to safeguard overriding public interests or to establish, exercise or enforce legal rights in court.
 
@@ -4773,6 +4924,7 @@ the disclosure is required to safeguard overriding public interests or to establ
 
 closed if in specific cases adequate guarantees ensure appropriate protection of the
 person concerned.
+
 4 The Federal Council shall determine the extent of the guarantees required and the
 
 modalities for providing the guarantees.
@@ -4789,41 +4941,40 @@ international organisations;
 
 c.
 
-private entities.247
+private entities.260
 
-Art. 111e248
+Art. 111e261
 Art. 111f
 
 Right to information
 
 The right to information is governed by the federal or cantonal data protection
-provisions249. The proprietor of the data collection shall also furnish information on
+provisions262. The proprietor of the data collection shall also furnish information on
 the details available on the origin of the data.
-Art. 111g and 111h250
-
-247
-
-Inserted by Annex No 2 of the Federal Decree of 26 Sept. 2014 (Adoption of R [EU]
-No 603/2013 on the Establishment of Eurodac and the amendment to R [EU]
-No 1077/2011 on the Establishment of the IT Agency), in force since 20 July 2015
+police and judicial cooperation in criminal matters, in force since 1 Dec. 2010 (AS 2010
+3387 3418; BBl 2009 6749).
+260 Inserted by Annex No 2 of the FD of 26 Sept. 2014 (Adoption of R [EU] No 603/2013 on
+the Establishment of Eurodac and the amendment to R [EU] No 1077/2011 on the Establishment of the IT Agency), in force since 20 July 2015
 (AS 2015 2323; BBl 2014 2675).
-248 Repealed by No 1 of the Federal Act of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, with effect from 1 Dec. 2010
-(AS 2010 3387 3418; BBl 2009 6749).
-249 Amended by No 1 of the Federal Act of 19 March 2010 on the Implementation of
-Framework Decision 2008/977/JHA on the protection of personal data processed in the
-framework of police and judicial cooperation in criminal matters, in force since
-1 Dec. 2010 (AS 2010 3387 3418; BBl 2009 6749).
-250 Repealed by No 1 of the Federal Act of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, with effect from 1 Dec. 2010
-(AS 2010 3387 3418; BBl 2009 6749).
+261 Repealed by No 1 of the FA of 19 March 2010 on the Implementation of Framework
+Decision 2008/977/JHA on the protection of personal data processed in the framework of
+police and judicial cooperation in criminal matters, with effect from 1 Dec. 2010 (AS
+2010 3387 3418; BBl 2009 6749).
+262 Amended by No 1 of the FA of 19 March 2010 on the Implementation of Framework
+Decision 2008/977/JHA on the protection of personal data processed in the framework of
+police and judicial cooperation in criminal matters, in force since 1 Dec. 2010 (AS 2010
+3387 3418; BBl 2009 6749).
 
-65
+66
+
+Foreign Nationals Act
 
 142.20
 
-Migration
+Art. 111g and 111h263
 
-Chapter 14ter 251 Eurodac
-Art. 111i252
+Chapter 14ter 264 Eurodac
+Art. 111i265
 1 The border posts and the police authorities in the cantons and communes shall
 
 immediately obtain a full set of fingerprints from any foreign national who is over
@@ -4865,32 +5016,37 @@ be taken, the fingerprints must be transmitted to the Central Unit within 48 hou
 fingerprints of acceptable quality being taken. If it is impossible to take fingerprints
 due to the state of health of the person concerned or due to public health measures,
 the fingerprints must be transmitted to the Central Unit within 48 hours of the impediment ceasing to apply.
+
+263
+
+Repealed by No 1 of the FA of 19 March 2010 on the Implementation of Framework
+Decision 2008/977/JHA on the protection of personal data processed in the framework of
+police and judicial cooperation in criminal matters, with effect from 1 Dec. 2010 (AS
+2010 3387 3418; BBl 2009 6749).
+264 Inserted by Art. 127 below, in force since 12 Dec. 2008 (AS 2008 5405 Art. 2 let. a).
+265 Amended by Annex No 2 of the FD of 26 Sept. 2014 (Adoption of R [EU] No 603/2013
+on the Establishment of Eurodac and the amendment to R [EU] No 1077/2011 on the Establishment of the IT Agency), in force since 20 July 2015
+(AS 2015 2323; BBl 2014 2675).
+
+67
+
+142.20
+
+Migration
+
 5 If the transmission of data is prevented by serious technical problems, an additional
 
 period of 48 hours shall be allowed in order to take the measures required to ensure
 that the system operates correctly again.
+
 6 The border posts and the immigration and police authorities in the cantons and
 
 communes may obtain a full set of fingerprints from any foreign national who is
 over the age of 14 and who is residing illegally in Switzerland in order to establish
 whether they have already made an application for asylum in another state that is
 bound by any of the Dublin Association Agreements.
-251
-252
+7 The data obtained in accordance with paragraphs 1, 2 and 6 shall be transmitted to
 
-66
-
-Inserted by Art. 127 below, in force since 12 Dec. 2008 (AS 2008 5405 Art. 2 let. a).
-Amended by Annex No 2 of the Federal Decree of 26 Sept. 2014 (Adoption of R [EU]
-No 603/2013 on the Establishment of Eurodac and the amendment to R [EU]
-No 1077/2011 on the Establishment of the IT Agency), in force since 20 July 2015
-(AS 2015 2323; BBl 2014 2675).
-
-Foreign Nationals Act
-
-142.20
-
-7 The data obtained in accordance with paragraphs 1,2 and 6 shall be transmitted to
 the SEM for passing on to the Central Unit.
 8 The data transmitted in accordance with paragraphs 1 and 2 shall be stored by the
 
@@ -4910,23 +5066,39 @@ c.
 
 has been granted citizenship of a state that is bound by any of the Dublin Association Agreements.
 
-9 Articles 102b–102g AsylA253 apply to the procedures under paragraphs 1–8.
+9 Articles 102b–102g AsylA266 apply to the procedures under paragraphs 1–8.
 
 Chapter 15 Legal Remedies
 Art. 112
 
-…254
+…267
 
 1 The procedure of the federal authorities is governed by the general provisions of
-
 the administration of federal justice.
 2 The provisions on time limits do not apply to the procedures in accordance with
 
 Articles 65 and 76 paragraph 1 letter b number 5.
-Art. 113 and 114255
+Art. 113 and 114268
+
+266
+267
+
+SR 142.31
+Repealed by No I 1 of the Ordinance of the Federal Assembly of 20 Dec. 2006 on the
+Adaptation of Legislation to the Provisions of the Federal Supreme Court Act and the
+Federal Administrative Court Act, with effect from 1 Jan. 2008 (AS 2006 5599,
+BBl 2006 7759).
+268 Repealed by No 1 1 Ordinance of the Federal Assembly of 20 Dec. 2006 on the Adaptation
+of Legislation to the Provisions of the Federal Supreme Court Act and the Federal Administrative Court Act, with effect from 1 Jan. 2008 (AS 2006 5599, BBl 2006 7759).
+
+68
+
+Foreign Nationals Act
+
+142.20
 
 Chapter 16 Criminal Provisions and Administrative Penalties
-Section 1256 Criminal Provisions
+Section 1269 Criminal Provisions
 Art. 115
 
 Unlawful entry, exit, and period of stay and work without a permit
@@ -4937,26 +5109,7 @@ a.
 
 violates the entry regulations contained in Article 5;
 
-253
-254
-
-SR 142.31
-Repealed by No I 1 of the Ordinance of the Federal Assembly of 20 Dec. 2006 on the
-Adaptation of Legislation to the Provisions of the Federal Supreme Court Act and the
-Federal Administrative Court Act, with effect from 1 Jan. 2008 (AS 2006 5599,
-BBl 2006 7759).
-255 Repealed by No 1 1 Ordinance of the Federal Assembly of 20 Dec. 2006 on the Adaptation
-of Legislation to the Provisions of the Federal Supreme Court Act and the Federal Administrative Court Act, with effect from 1 Jan. 2008 (AS 2006 5599, BBl 2006 7759).
-256 Inserted by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
-
-67
-
-142.20
 b.
-
-Migration
 
 stays unlawfully in Switzerland, in particular after the expiry of a period of
 stay for which a permit was granted or which does not require a permit;
@@ -4968,19 +5121,19 @@ works without authorisation;
 d.
 
 fails to enter or leave the country through an authorised border crossing
-point (Art. 7).
+point (Art. 7),
 
 is liable on conviction to a custodial sentence not exceeding one year or to a monetary penalty.
 2 The same penalty applies if, after leaving Switzerland or the international transit
 
 zone of the airports, the foreign national enters or makes preparations to enter the
 sovereign territory of another state in violation of the entry provisions applicable
-there.257
+there.270
 3 If the offence is committed through negligence, the penalty is a fine.
 4 Prosecution, committal to court or the imposition of penalties may be dispensed
+
 with for foreign nationals who have unlawfully entered or left the country, provided
 they are immediately deported.
-
 Art. 116
 
 Encouraging unlawful entry, exit or an unlawful period of stay
@@ -4992,7 +5145,7 @@ a.
 in Switzerland or abroad, facilitates the unlawful entry or departure or the
 unlawful period of stay in Switzerland of a foreign national or assists a foreign national to prepare for the same;
 
-abis.258 from within Switzerland facilitates the unlawful entry or departure or the
+abis.271 from within Switzerland facilitates the unlawful entry or departure or the
 unlawful period of stay in a Schengen State of a foreign national or assists a
 foreign national to prepare for the same;
 b.
@@ -5000,29 +5153,30 @@ b.
 finds foreign nationals employment in Switzerland without the required
 permit;
 
-c.259 facilitates the entry of a foreign national who has left Switzerland or the international transit zone of the airports into the sovereign territory of another
+269
+
+Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report
+by Air Carriers, Information Systems), in force since 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
+270 Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to
+Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
+271 Inserted by No I of the FA of 18 June 2010 (Automated Border Controls, Documentation
+Advisers, MIDES Information System), in force since 1 Jan. 2011
+(AS 2010 5755; BBl 2009 8881).
+
+69
+
+142.20
+
+Migration
+
+c.272 facilitates the entry of a foreign national who has left Switzerland or the international transit zone of the airports into the sovereign territory of another
 state in violation of the entry provisions applicable there or assists that foreign national in preparing for such entry.
 2 In minor cases, a fine may be imposed.
 3 The penalty is a custodial sentence not exceeding five years or a monetary penalty
 
 and the custodial sentence must be combined with a fine if the offender:
-257
-
-Amended by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
-258 Inserted by No I of the Federal Act of 18 June 2010 (Automated Border Controls, Documentation Advisers, MIDES Information System), in force since 1 Jan. 2011
-(AS 2010 5755; BBl 2009 8881).
-259 Amended by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
-
-68
-
-Foreign Nationals Act
-
-142.20
-
 a.
 
 acts intentionally for their own or another's unlawful financial gain; or
@@ -5042,6 +5196,7 @@ Switzerland for which the service provider has no permit is liable on conviction
 custodial sentence not exceeding one year or to a monetary penalty. In serious cases,
 the penalty is a custodial sentence not exceeding three years or a monetary penalty.
 The custodial sentence must be combined with a monetary penalty.
+
 2 Any person who has a legally binding conviction under paragraph 1 and again
 
 commits offences under paragraph 1 within five years is liable on conviction to a
@@ -5049,7 +5204,7 @@ custodial sentence not exceeding three years or a monetary penalty. The custodia
 sentence must be combined with a monetary penalty.
 3 If the offence is committed through negligence, the penalty is a fine not exceeding
 
-20,000 francs.260
+20,000 francs.273
 Art. 118
 
 Fraudulent conduct towards the authorities
@@ -5060,11 +5215,25 @@ Act by providing false information or withholding essential information and ther
 fraudulently secures the grant of a permit for themselves or another or prevents the
 withdrawal of a permit is liable on conviction to a custodial sentence not exceeding
 three years or to a monetary penalty.
-2 Any person who, with the intention of circumventing the regulations on the admis-
 
-sion and stay of foreign nationals, marries a foreign national or arranges, encourages
+2 Any person who, with the intention of circumventing the regulations on the admission and stay of foreign nationals, marries a foreign national or arranges, encourages
 or facilitates such a marriage is liable on conviction to a custodial sentence not
 exceeding three years or to a monetary penalty.
+
+272
+
+Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to
+Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
+273 Inserted by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013
+4375 5357; BBl 2010 4455, 2011 7325).
+
+70
+
+Foreign Nationals Act
+
+142.20
+
 3 The penalty is a custodial sentence not exceeding five years or a monetary penalty
 
 and the custodial sentence must be combined with a monetary penalty if the offender:
@@ -5084,20 +5253,10 @@ Failure to comply with restriction or exclusion orders
 
 liable on conviction to a custodial sentence not exceeding three years or a monetary
 penalty.
-260
-
-Inserted by Annex No 1 of the Federal Act of 14 Dec. 2012, in force since 1 Feb. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-
-69
-
-142.20
-
-Migration
 
 2 Prosecution, the committal to court or penalties may be dispensed with if the
-
 person concerned:
+
 a.
 
 can be deported immediately;
@@ -5132,106 +5291,12 @@ fails to comply with the conditions of the permit (Art. 32, 33 and 35);
 
 e.
 
-fails to comply with the obligation to cooperate in obtaining identity documents (Art. 90 let. c).
+fails to comply with the obligation to cooperate in obtaining identity documents (Art. 90 let. c),
 
 is liable on conviction to a fine.
 2 In the case of offences against the implementing provisions of this Act, the Federal
 
 Council may provide for fines not exceeding 5000 francs.
-Art. 120a–120c261
-Art. 120d262
-
-Improper processing of personal data in the C-VIS
-
-Any person who processes personal data in the C-VIS for purposes other than those
-specified in Article 109a shall be liable to a fine.
-
-261
-
-Inserted by No I of the Federal Act of 13 June 2008 (Amendments in implementation of
-the Schengen and Dublin Association Agreements) (AS 2008 5407; BBl 2007 7937). Repealed by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and to
-Report by Air Carriers, Information Systems), with effect from 1 Oct. 2015 (AS 2015
-3023; BBl 2013 2561).
-262 Inserted by No I of the Federal Act of 13 June 2008 (Amendments in implementation of
-the Schengen and Dublin Association Agreements) (AS 2008 5407 5405 Art. 2 let. c;
-BBl 2007 7937). Amended by Art. 2 No 1 of the Federal Decree of 11 Dec. 2009 on the
-Approval and Implementation of the Exchange of Notes between Switzerland and the EU
-on the Adoption of the Regulation and Decision concerning the Visa Information System
-(VIS), in force since 11 Oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
-
-70
-
-Foreign Nationals Act
-
-Art. 120e263
-
-142.20
-
-Prosecution
-
-1 The prosecution and trial of offences under Articles 115–120 and 120d is the
-
-responsibility of the cantons. If an offence has been committed in more than one
-canton, then the canton that initiates the prosecution has jurisdiction.
-2 …264
-
-Section 2
-
-Administrative Penalties265
-
-Art. 121266
-
-Seizure and confiscation of documents
-
-1 Forged and falsified travel documents and identity papers, and genuine travel
-
-documents and identity papers where there is specific evidence that they are being
-used unlawfully may, as directed by of the SEM, be forfeited to authorities or offices
-or seized for return to their rightful owners.
-2 The forfeiture or return under paragraph 1 is also possible if there is specific evi-
-
-dence that genuine travel documents and identity papers are intended for persons
-who are staying unlawfully in Switzerland.
-3 Identity papers under paragraph 1 include identity cards and other documents that
-
-indicate the identity of a foreign national.
-Art. 122
-
-Misconduct by employers267
-
-1 If an employer repeatedly violates the provisions of this Act, the competent author-
-
-ity may refuse or only partially authorise the employer’s requests for the admission
-of foreign employees who are not entitled to be granted a permit.
-2 The competent authority may also issue a warning that penalties may be imposed.
-3 An employer who has employed or sought to employ foreign employees who are
-
-not entitled to work shall assume any uncovered costs incurred by the community
-for subsistence, any accident or illness, and the return journey of the persons concerned.
-
-263
-
-264
-
-265
-
-266
-267
-
-Inserted by Art. 2 No 1 of the Federal Decree of 11 Dec. 2009 on the Approval and
-Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in
-force since 11 Oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
-Repealed by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), with effect from 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
-Inserted by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
-Amended by Annex No 1 of the Federal Act of 14 Dec. 2012, in force since 1 Feb. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-Amended by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
 
 71
 
@@ -5239,7 +5304,100 @@ to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
 
 Migration
 
-Art. 122a268
+Art. 120a–120c274
+Art. 120d275
+
+Improper processing of personal data in the C-VIS
+
+Any person who processes personal data in the C-VIS for purposes other than those
+specified in Article 109a shall be liable to a fine.
+Art. 120e276
+
+Prosecution
+
+1 The prosecution and trial of offences under Articles 115–120 and 120d is the
+
+responsibility of the cantons. If an offence has been committed in more than one
+canton, then the canton that initiates the prosecution has jurisdiction.
+
+2 …277
+
+Section 2
+
+Administrative Penalties278
+
+Art. 121279
+
+Seizure and confiscation of documents
+
+1 Forged and falsified travel documents and identity
+
+papers, and genuine travel
+documents and identity papers where there is specific evidence that they are being
+used unlawfully may, as directed by of the SEM, be forfeited to authorities or offices
+or seized for return to their rightful owners.
+
+2 The forfeiture or return under paragraph 1 is also possible if there is specific evi-
+
+dence that genuine travel documents and identity papers are intended for persons
+who are staying unlawfully in Switzerland.
+
+274
+
+275
+
+276
+
+277
+
+278
+
+279
+
+72
+
+Inserted by No I of the FA of 13 June 2008 (Amendments in implementation of the
+Schengen and Dublin Association Agreements) (AS 2008 5407; BBl 2007 7937). Repealed by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report
+by Air Carriers, Information Systems), with effect from 1 Oct. 2015 (AS 2015 3023; BBl
+2013 2561).
+Inserted by No I of the FA of 13 June 2008 (Amendments in implementation of the
+Schengen and Dublin Association Agreements) (AS 2008 5407 5405 Art. 2 let. c;
+BBl 2007 7937). Amended by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and
+Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in
+force since 11 Oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
+Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation
+of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 11 Oct.
+2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
+Repealed by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to
+Report by Air Carriers, Information Systems), with effect from 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
+Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report
+by Air Carriers, Information Systems), in force since 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
+Amended by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013
+4375 5357; BBl 2010 4455, 2011 7325).
+
+Foreign Nationals Act
+
+142.20
+
+3 Identity papers under paragraph 1 include identity cards and other documents that
+
+indicate the identity of a foreign national.
+Art. 122
+
+Misconduct by employers280
+
+1 If an employer repeatedly violates the provisions of this Act, the competent author-
+
+ity may refuse or only partially authorise the employer’s requests for the admission
+of foreign employees who are not entitled to be granted a permit.
+2 The competent authority may also issue a warning that penalties may be imposed.
+3 An employer who has employed or sought to employ foreign employees who are
+not entitled to work shall assume any uncovered costs incurred by the community
+for subsistence, any accident or illness, and the return journey of the persons concerned.
+
+Art. 122a281
 
 Violations of the duty of care by air carriers
 
@@ -5248,8 +5406,8 @@ Violations of the duty of care by air carriers
 required to pay 4000 francs for each person carried who is not in possession of the
 required travel documents, visa or residence documents. In serious cases, the penalty
 is 16 000 francs per person. In minor cases, proceedings may be waived.
-2 A violation of the duty of care is presumed if the air carrier carries persons who are
 
+2 A violation of the duty of care is presumed if the air carrier carries persons who are
 not in possession of the travel documents, visas, or residence documents required for
 entry to the Schengen area or for transit through the international transit zones of the
 airports and who are refused entry.
@@ -5273,10 +5431,25 @@ b.
 the air carrier provides credible evidence that it was coerced into carrying a
 person.
 
+280
+
+Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to
+Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
+281 Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report
+by Air Carriers, Information Systems), in force since 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
+
+73
+
+142.20
+
+Migration
+
 4 The Federal Council may provide for exemptions from the penalty under paragraph
 
 1, in particular in situations of war or natural disaster.
-Art. 122b269
+Art. 122b282
 
 Violations by air carriers of the duty to provide data
 
@@ -5288,22 +5461,7 @@ flight. In minor cases, proceedings may be waived.
 
 the data in accordance with Article 104 paragraph 3 on time, or if the data provided
 is incomplete or inaccurate.
-3 There is no violation of the duty to provide data where the air carrier proves that
-
-268
-
-Inserted by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
-269 Inserted by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
-
-72
-
-Foreign Nationals Act
-
-142.20
+3 There is no violation of the duty to provide data where the air carrier proves that:
 
 a.
 
@@ -5314,7 +5472,7 @@ b.
 it took all the organisational measures that can reasonably be required to
 prevent any violation of the duty to provide data.
 
-Art. 122c270
+Art. 122c283
 
 Common provisions on penalties for air carriers
 
@@ -5326,7 +5484,10 @@ provide data was violated in Switzerland or abroad.
 122a and 122b.
 3 Proceedings are governed by the Administrative Procedure Act of 20 December
 
-1968271. They must be opened:
+1968284. They must be opened:
+
+282
+
 a.
 
 in cases of a violation of the duty of care: two years at the latest after the refusal of entry in question;
@@ -5337,14 +5498,30 @@ in cases of a violation of the duty to provide data: two years at the latest aft
 the date on which the data should have been provided in accordance with
 Article 104 paragraph 1.
 
+Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report
+by Air Carriers, Information Systems), in force since 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
+283 Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report
+by Air Carriers, Information Systems), in force since 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
+284 SR 172.021
+
+74
+
+Foreign Nationals Act
+
+142.20
+
 Chapter 17 Fees
 Art. 123
 1 A fee may be charged for rulings and official acts in accordance with this Act.
+
 Cash outlays in connection with procedures in accordance with this Act may be
 billed separately.
 2 The Federal Council shall determine the fees of the Confederation as well as the
 
 limits for the cantonal fees.
+
 3 Claims for money made under this Act may be made without any formal proce-
 
 dure. The person concerned may request that a decision be issued.
@@ -5357,19 +5534,7 @@ Supervision and implementation
 1 The Federal Council shall supervise the implementation of this Act.
 2 The cantons shall issue the required provisions for the implementation of this Act.
 
-270
-
-Inserted by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
-271 SR 172.021
-
-73
-
-142.20
 Art. 125
-
-Migration
 
 Repeal and amendment of current legislation
 
@@ -5382,7 +5547,6 @@ Transitional provisions
 
 previous legislation remains applicable to requests that were filed before
 commencement of this Act.
-
 2 The procedure is governed by the new legislation.
 3 The time limits in terms of Article 47 paragraph 1 begin with the commencement
 
@@ -5393,18 +5557,26 @@ mencement of this Act provided they are not as severe for the offenders.
 5 Article 107 applies only to readmission and transit agreements concluded after
 
 1 March 1999.
-6 On the commencement of the Federal Act of 20 June 2003272 on the Information
-
+6 On the commencement of the Federal Act of 20 June 2003285 on the Information
 System for Foreign Nationals and Asylum Matters, Articles 108 and 109 shall be
 repealed.
-Art. 126a273
+
+285
+
+SR 142.51
+
+75
+
+142.20
+Art. 126a286
+
+Migration
 
 Transitional provisions to the Amendment of 16 December 2005 to
-the AsylA274
+the AsylA287
 
 1 If there is a reason to issue an intermediate or final account in accordance with
-
-Article 87 of the AsylA in the version of 26 June 1998275, before the commencement
+Article 87 of the AsylA in the version of 26 June 1998288, before the commencement
 the amendment of 16 December 2005 of the AsylA, the intermediate or final account
 and the netting of the account are effected in accordance with the previous legislation.
 2 The Federal Council shall regulate the accounting procedure as well as the extent
@@ -5422,24 +5594,9 @@ Amendment of 16 December 2005 to the AsylA.
 4 Subject to the paragraphs 5–7, the new legislation applies to persons who were
 
 temporarily admitted at the time of the commencement of the Amendment of
-
-272
-273
-
-SR 142.51
-Inserted by No IV 2 of the Federal Act of 16 Dec. 2005, in force since 1 Jan. 2008
-(AS 2006 4745, 2007 5573; BBl 2002 3709).
-274 SR 142.31
-275 AS 1999 2262
-
-74
-
-Foreign Nationals Act
-
-142.20
-
 16 December 2005 to the AsylA as well as of this Act. If temporary admission was
 ordered on the basis of Article 44 paragraph 3 of the AsylA, it continues to apply.
+
 5 For persons who were admitted at the time of the commencement of the Amend-
 
 ment of 16 December 2005, the Confederation shall pay the cantons flat-rate payments in accordance with Articles 88 paragraphs 1 and 2 and 89 of the AsylA for the
@@ -5451,21 +5608,34 @@ facilitating professional integration. The Federal Council shall determine the
 amount.
 6 The current legislation applies to procedures in accordance with Article 20 para-
 
-graph 1 letter b of the Federal Act of 26 March 1931 on the Residence and Permanent Settlement of Foreign Nationals (ANAG) in its version of 19 December 2003276
+graph 1 letter b of the Federal Act of 26 March 1931 on the Residence and Permanent Settlement of Foreign Nationals (ANAG) in its version of 19 December 2003289
 that are pending at the time of the commencement of the Amendment of
 16 December 2005 to the AsylA.
-7 If temporary admission was revoked in a legally binding decision before the com-
-
-mencement of the Amendment of 16 December 2005 to the AsylA, the Confederation shall pay the cantons a one-time flat-rate payment of 15 000 francs, provided
+7 If temporary admission was revoked in a legally binding decision before the commencement of the Amendment of 16 December 2005 to the AsylA, the Confederation shall pay the cantons a one-time flat-rate payment of 15 000 francs, provided
 the persons concerned have not yet left Switzerland.
-Art. 126b277
+
+286
+
+Inserted by No IV 2 of the FA of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 3709).
+287 SR 142.31
+288 AS 1999 2262
+289 AS 2004 1633
+
+76
+
+Foreign Nationals Act
+
+Art. 126b290
+
+142.20
 
 Transitional provision to the Amendment of 11 December 2009
 
 Until the national visa system comes into force, Articles 109c and 120d are worded
 as follows:
-…278
-Art. 126c279
+…291
+Art. 126c292
 
 Transitional provision to the Amendment of 20 June 2014
 
@@ -5478,119 +5648,121 @@ Coordination with the Schengen Association Agreements
 
 With the commencement the Schengen Association Agreements, this Act shall be
 amended as follows:
-…280
-276
-277
-
-AS 2004 1633
-Inserted by Art. 2 No 1 of the Federal Decree of 11 Dec. 2009 on the Approval and
-Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in
-force since 11 Oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
-278 The amendments may be consulted under AS 2011 4449.
-279 Inserted by No I of the Federal Act of 20 June 2014 (Violations of the Duty of Care and
-to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015
-(AS 2015 3023; BBl 2013 2561).
-
-75
-
-142.20
+…293
 Art. 128
-
-Migration
 
 Referendum and commencement
 
 1 This Act is subject to an optional referendum.
 2 The Federal Council shall determine the commencement date.
 
-Commencement date: 1 January 2008281
-Articles 92–95, and 127: 12 December 2008282
+Commencement date:294 1 January 2008
+Articles 92–95, and 127:295 12 December 2008
 
-Transitional Provision to the Amendment of 14 December 2012283
+Transitional Provision to the Amendment of 14 December 2012296
 1 Subject to paragraph 2 below, the new law applies to proceedings that are pending
 
 at the time that the Amendment of 14 December 2012 to this act comes into force.
 2 Article 83 paragraphs 5 and 5bis of this Act does not apply to proceedings that are
-
 pending at the time that the Amendment of 14 December 2012 to this act comes into
 force.
-3 Airport operators are responsible for making accommodation at the airport in
 
-accordance with Article 95a available within two years of the Amendment of
-14 December 2012 to this Act coming into force.
+290
 
-280
-281
-282
-283
+291
+292
 
-76
+293
+294
+295
+296
 
+Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation
+of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 11 Oct.
+2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
+The amendments may be consulted under AS 2011 4449.
+Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report
+by Air Carriers, Information Systems), in force since 1 Oct. 2015
+(AS 2015 3023; BBl 2013 2561).
 Text inserted above.
 Federal Council Decree of 24 Oct. 2007 (AS 2007 5489)
 Art. 2 let. a of the Ordinance of 26 Nov. 2008 (AS 2008 5405 Art. 2 let. a)
 AS 2013 4375; BBl 2010 4455, 2011 7325
 
+77
+
+142.20
+
+Migration
+
+3 Airport operators are responsible for making accommodation at the airport in
+
+accordance with Article 95a available within two years of the Amendment of
+14 December 2012 to this Act coming into force.
+
+78
+
 Foreign Nationals Act
 
 142.20
-Annex 1284
+Annex 1297
 (Art. 2 para. 4 and 64a para. 4)
 
 1. Schengen Association Agreements
 The Schengen Association Agreements comprise:
 
-284
+297
 
-285
-286
-287
-288
-289
+298
+299
+300
+301
+302
 
 a.
 
-the Agreement of 26 October 2004285 between the Swiss Confederation, the
+the Agreement of 26 October 2004298 between the Swiss Confederation, the
 European Union and the European Community on the association of that
 State with the implementation, application and development of the Schengen
 Acquis (SAA);
 
 b.
 
-the Agreement of 26 October 2004286 in the form of an exchange of letters
+the Agreement of 26 October 2004299 in the form of an exchange of letters
 between the Council of the European Union and the Swiss Confederation on
 the Committees that assist the European Commission in the exercise of its
 executive powers;
 
 c.
 
-the Agreement of 17 December 2004287 between the Swiss Confederation,
+the Agreement of 17 December 2004300 between the Swiss Confederation,
 the Republic of Iceland and the Kingdom of Norway on the Implementation,
 Application and Development of the Schengen Acquis and on the Criteria
 and Procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway;
 
 d.
 
-the Agreement of 28 April 2005288 between the Swiss Confederation and the
+the Agreement of 28 April 2005301 between the Swiss Confederation and the
 Kingdom of Denmark on the implementation, application and development
 of those parts of the Schengen Acquis that are based on the provisions of Title IV of the Treaty establishing the European Community;
 
 e.
 
-the Protocol of 28 February 2008289 between the Swiss Confederation, the
+the Protocol of 28 February 2008302 between the Swiss Confederation, the
 European Union, the European Community and the Principality of Liechtenstein on the accession of the Principality of Liechtenstein to the Agreement
 between the Swiss Confederation, the European Union and the European
 Community on the association of the Swiss Confederation with the implementation, application and development of the Schengen Acquis.
 
-Inserted by No III para. 1 of the Federal Act of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
-(AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
+Inserted by No III para. 1 of the FA of 13 June 2008 (Amendments in implementation of
+the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008 (AS 2008
+5407 5405 Art. 2 let. c; BBl 2007 7937).
 SR 0.360.268.1
 SR 0.360.268.10
 SR 0.360.598.1
 SR 0.360.314.1
 SR 0.360.514.1; not yet published.
 
-77
+79
 
 142.20
 
@@ -5599,22 +5771,22 @@ Migration
 2. Dublin Association Agreements
 The Dublin Association Agreements comprise:
 
-290
-291
-292
-293
+303
+304
+305
+306
 
-78
+80
 
 a.
 
-the Agreement of 26 October 2004290 between the Swiss Confederation and
+the Agreement of 26 October 2004303 between the Swiss Confederation and
 the European Community on the criteria and procedure for determining the
 State responsible for examining an application for asylum lodged in a member state or in Switzerland (DAA);
 
 b.
 
-the Agreement of 17 December 2004291 between the Swiss Confederation,
+the Agreement of 17 December 2004304 between the Swiss Confederation,
 the Republic of Iceland and the Kingdom of Norway on the implementation,
 application and development of the Schengen Acquis and on the criteria and
 procedure for determining the State responsible for examining an application
@@ -5622,13 +5794,13 @@ for asylum lodged in Switzerland, Iceland or Norway;
 
 c.
 
-the Protocol of 28 February 2008292 between the Swiss Confederation, the
+the Protocol of 28 February 2008305 between the Swiss Confederation, the
 European Community and the Principality of Liechtenstein to the Agreement
 between the Swiss Confederation and the European Community on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in a member state or in Switzerland;
 
 d.
 
-the Protocol of 28 February 2008293 between the Swiss Confederation, the
+the Protocol of 28 February 2008306 between the Swiss Confederation, the
 European Community and the Principality of Liechtenstein on the accession
 of the Principality of Liechtenstein to the Agreement between the Swiss
 Confederation and the European Community on the criteria and procedure
@@ -5637,24 +5809,24 @@ for determining the State responsible for examining an application for asylum lo
 SR 0.142.392.68
 SR 0.360.598.1
 SR 0.142.393.141
-SR 0.142.395.141; not yet published.
+SR 0.142.395.141
 
 Foreign Nationals Act
 
 142.20
-Annex 2294
+Annex 2307
 (Art. 125)
 
 Repeal and Amendment of Current Legislation
 I
-The Federal Act of 26 March 1931295 on the Residence and Permanent Settlement of
+The Federal Act of 26 March 1931308 on the Residence and Permanent Settlement of
 Foreign Nationals is repealed.
 II
 The following federal acts are amended as follows:
-…296
+…309
 
-294
-295
+307
+308
 
 Originally Annex.
 [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 para. 2, 1991 362
@@ -5662,12 +5834,12 @@ No II 11 1034 No III, 1995 146, 1999 1111 2262 Annex No 1, 2000 1891 No IV 2,
 2002 685 No I 1 701 No I 1 3988 Annex No 3, 2003 4557 Annex No II 2, 2004 1633
 No I 1 4655 No I 1, 2005 5685 Annex No 2, 2006 979 Art. 2 No 1 1931 Art. 18
 No 1 2197 Annex No 3 3459 Annex No 1 4745, 2007 359 Annex No 1]
-296 The amendments may be consulted under AS 2007 5437.
+309 The amendments may be consulted under AS 2007 5437.
 
-79
+81
 
 142.20
 
-80
+82
 
 Migration
