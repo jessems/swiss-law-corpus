@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Bundesgesetz vom 29. April 1998 über die Landwirtschaft (Landwirtschaftsgesetz, LwG)"
 short: "LwG"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20170501-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 910.1
 
 (Landwirtschaftsgesetz, LwG)
-vom 29. April 1998 (Stand am 1. Mai 2017)
+vom 29. April 1998 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 45, 46 Absatz 1, 102–104, 120, 123 und 147
@@ -1056,7 +1056,7 @@ Förderung der Landwirtschaft im Allgemeinen
 
 2 Ein Standardvertrag im Sinne dieses Artikels ist ein Vertrag, der eine minimale
 
-Vertrags- und Vertragsverländerungsdauer von einem Jahr sowie mindestens Regelungen über die Mengen, die Preise und die Zahlungsmodalitäten enthält.
+Vertrags- und Vertragsverlängerungsdauer von einem Jahr sowie mindestens Regelungen über die Mengen, die Preise und die Zahlungsmodalitäten enthält.
 3 Der Bundesrat kann den Standardvertrag auf Begehren einer Branchenorganisation
 
 auf allen Stufen des Kaufes und des Verkaufes von Rohmilch allgemeinverbindlich
@@ -2554,11 +2554,9 @@ Programmvereinbarungen ein.
 grammvereinbarungen unterstützt werden, richtet sich nach kantonalem Recht.
 Art. 98138
 
-Bereitstellung der Mittel
+Finanzierung
 
-Die Bundesversammlung setzt jeweils mit dem Voranschlag den Höchstbetrag fest,
-bis zu dem im Voranschlagsjahr Beiträge nach Artikel 93 Absatz 1 zugesichert
-werden dürfen.
+Die Bundesversammlung bewilligt mit einfachem Bundesbeschluss einen mehrjährigen Verpflichtungskredit für die Zusicherung von Beiträgen nach Artikel 93 Absatz 1.
 
 134
 135
@@ -2578,8 +2576,7 @@ Fassung gemäss Ziff. I des BG vom 22. März 2013, in Kraft seit 1. Jan. 2014
 Eingefügt durch Ziff. II 29 des BG vom 6. Okt. 2006 über die Neugestaltung des
 Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft
 seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6095; BBl 2006 6337).
+Fassung gemäss Ziff. I 15 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
 
 Landwirtschaftsgesetz
 

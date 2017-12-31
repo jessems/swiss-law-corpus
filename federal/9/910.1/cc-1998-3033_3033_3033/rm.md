@@ -4,8 +4,8 @@ sr: "910.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Bundesgesetz vom 29. April 1998 über die Landwirtschaft (Landwirtschaftsgesetz, LwG)"
 lang: "rm"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20170501/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20170501-rm-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20180101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20180101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nag
 Lescha federala
 davart l’agricultura
 (Lescha d’agricultura, LAgr)
-dals 29 d’avrigl 1998 (versiun dal 1. da matg 2017)
+dals 29 d’avrigl 1998 (versiun dal 1. da schaner 2018)
 
 L’Assamblea federala da la Confederaziun svizra,
 sa basond sin ils artitgels 45, 46 alinea 1, 102–104, 120, 123 e 147 da la
@@ -2683,11 +2683,10 @@ program.
 ziuns da cunvegnas da program sa drizza tenor il dretg chantunal.
 Art. 98138
 
-Meds disponibels
+Finanziaziun
 
-En il preventiv fixescha l’Assamblea federala mintgamai l’import maximal, fin al
-qual dastgan vegnir concedidas contribuziuns tenor l’artitgel 93 alinea 1 durant l’onn
-dal preventiv.
+Cun in conclus federal simpel permetta l’Assamblea federala in credit d’impegn da
+plirs onns per la garanzia da contribuziuns tenor l’artitgel 93 alinea 1.
 
 2. secziun
 
@@ -2717,8 +2716,7 @@ Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da s
 (AS 2013 3463 3863; BBl 2012 2075).
 137 Integrà tras la cifra II 29 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils
 chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
-138 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
-(AS 2007 6095; BBl 2006 6337).
+138 Versiun tenor la cifra I 15 da la LF dals 17 da mars 2017 davart il program da stabilisaziun 2017–2019, en vigur dapi il 1. da schan. 2018 (AS 2017 5205; BBl 2016 4691).
 139 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
@@ -2950,8 +2948,9 @@ Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da s
 
 Promoziun da l’agricultura en general
 
-b.152 edifizis, installaziuns e maschinas ch’ils producents construeschan u cumpran cuminaivlamain per raziunalisar lur manaschis, per facilitar l’elavuraziun, il deposit e la commerzialisaziun da products da la regiun u per
-producir energia or da biomassa;
+b.152 edifizis, installaziuns e maschinas ch’ils producents construeschan u cumpran cuminaivlamain per raziunalisar lur manaschis, per facilitar l’elavuraziun,
+il deposit e la commerzialisaziun da products da la regiun u per producir
+energia or da biomassa;
 c.153 constituir organisaziuns purilas d’agid a sasez en il sectur da la producziun
 confurma al martgà e da l’administraziun dal manaschi;
 d.154 projects per il svilup regiunal e per la promoziun da products indigens e
@@ -3060,8 +3059,8 @@ Custs d’administraziun
 Ils chantuns surpiglian ils custs d’administraziun.
 
 6. titel
-Perscrutaziun e cussegliaziun, promoziun da la cultivaziun da plantas e
-da l’allevament d’animals sco er resursas geneticas160
+Perscrutaziun e cussegliaziun, promoziun da la cultivaziun da plantas
+e da l’allevament d’animals sco er resursas geneticas160
 1. chapitel161 Princip
 Art. 113
 1 Tras l’elavuraziun ed il transfer da savida sustegna la Confederaziun l’agricultura
@@ -3607,10 +3606,9 @@ e.
 scumandar la cultivaziun da plantas ospitantas ch’èn suttapostas fermamain
 a la contaminaziun cun quests organissems nuschaivels spezialmain privlus.
 
-3 Il
+3 Il Cussegl federal procura ch’il material vegetal ch’è destinà per l’export ademple-
 
-Cussegl federal procura ch’il material vegetal ch’è destinà per l’export
-adempleschia las pretensiuns internaziunalas.
+schia las pretensiuns internaziunalas.
 Art. 153
 
 Mesiras da cumbat
@@ -5060,8 +5058,8 @@ Il Cussegl federal guarda ch’ils purtaders da l’organisaziun cuminaivla na r
 
 68
 
-Integrà tras la cifra I da la LF dals 22 da zer. 2007 (AS 2007 6095; BBl 2006 6337). Abolì
-tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+Integrà tras la cifra I da la LF dals 22 da zer. 2007 (AS 2007 6095; BBl 2006 6337).
+Abolì tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 Integrà tras la cifra III da la LF dals 24 da mars 2000 davart l’aboliziun da la LF davart il
 graun, en vigur dapi il 1. da fan. 2001 (AS 2001 1539; BBl 1999 9261).
@@ -5250,8 +5248,7 @@ a las meglieraziuns daventadas necessarias pervia d’eveniments da la natira;
 
 f.
 
-la Lescha federala dals 23 da mars 1962282 davart credits agriculs
-d’investiziun ed agids a manaschis agriculs;
+la Lescha federala dals 23 da mars 1962282 davart credits agriculs d’investiziun ed agids a manaschis agriculs;
 
 g.
 
