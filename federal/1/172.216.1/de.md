@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/344"
 title: "Organisationsverordnung vom 14. Juni 1999 für das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (OV-WBF)"
 short: "OV-WBF"
 lang: "de"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20150201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20150201-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ für Wirtschaft, Bildung und Forschung
 172.216.1
 
 (OV–WBF)1
-vom 14. Juni 1999 (Stand am 1. Februar 2015)
+vom 14. Juni 1999 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 55 des Regierungs- und
@@ -49,8 +49,7 @@ Weltwirtschaft übernimmt.
 
 b.
 
-Bildung, Forschung und Innovation: Es fördert einen entwicklungs-, leistungs- und wettbewerbsfähigen, international vernetzten Bildungs-, Forschungs- und Innovationsraum und leistet dadurch einen Beitrag zur
-Stärkung des Standortes Schweiz.
+Bildung, Forschung und Innovation: Es fördert einen entwicklungs-, leistungs- und wettbewerbsfähigen, international vernetzten Bildungs-, Forschungs- und Innovationsraum und leistet dadurch einen Beitrag zur Stärkung des Standortes Schweiz.
 
 AS 1999 2179
 1
@@ -124,8 +123,7 @@ als Mitglied des Bundesrates und Chef oder Chefin des Departements.
 
 b.
 
-Es ist betraut mit Strategie, Planung, Controlling und Koordination auf
-Departementsstufe.
+Es ist betraut mit Strategie, Planung, Controlling und Koordination auf Departementsstufe.
 
 c.
 
@@ -141,17 +139,15 @@ d.5 Es steuert Personal, Finanzen, Logistik, Informatik und Übersetzungswesen
 auf Departementsstufe und betreibt ein SAP-Dienstleistungszentrum.
 e.
 
-Es besorgt die Rechtsetzung, Rechtsanwendung und Rechtsberatung auf
-Departementsstufe.
+Es besorgt die Rechtsetzung, Rechtsanwendung und Rechtsberatung auf Departementsstufe.
 
 f.6
 
 Es nimmt innerhalb des Departements die Eignerinteressen gegenüber dem
-ETH-Bereich (Art. 15a–c), dem Eidgenössischen Hochschulinstitut für
+ETH-Bereich (Art. 15a–c), der Schweizerischen Agentur für Innovationsförderung (Innosuisse, Art. 15d), dem Eidgenössischen Hochschulinstitut für
 Berufsbildung (Art. 15e), der Schweizerischen Exportrisikoversicherung
 (Art. 15f), der SIFEM AG (Swiss Investment Fund for Emerging Markets,
-Art. 15i) und der Identitas AG (Aktiengesellschaft zur Führung der Tierverkehrsdatenbank) wahr. Das Departement regelt die Zusammenarbeit der
-dafür im Generalsekretariat bestimmten Stelle mit den Fachämtern.
+Art. 15i) und der Identitas AG (Aktiengesellschaft zur Führung der Tierverkehrsdatenbank) wahr. Das Departement regelt die Zusammenarbeit der dafür im Generalsekretariat bestimmten Stelle mit den Fachämtern.
 
 2 Dem Generalsekretariat unterstellt sind das Büro für Konsumentenfragen (Art. 12)
 
@@ -176,6 +172,7 @@ Angelegenheiten (EDA), der Entwicklungspolitik und Ostzusammenarbeit.
 
 5
 6
+
 7
 
 a.
@@ -190,11 +187,11 @@ Es pflegt die Wettbewerbsordnung im Rahmen einer entsprechend zielorientierten O
 c.
 
 Es steigert die Attraktivität des Wirtschaftsstandortes Schweiz.
-
 Fassung gemäss Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3175).
-Eingefügt durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
-Kraft seit 1. Jan. 2013 (AS 2012 3631).
+Eingefügt durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente)
+(AS 2012 3631). Fassung gemäss Anhang Ziff. 2 der V vom 15. Nov. 2017, in Kraft seit
+1. Jan. 2018 (AS 2017 6607).
 Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3175).
 
@@ -228,8 +225,7 @@ Es gestaltet das öffentliche Arbeitnehmerschutzrecht sowie die Rahmenbedingunge
 
 i.
 
-Es unterstützt die Eingliederung oder Wiedereingliederung von Stellensuchenden in den Arbeitsprozess und gewährleistet ein angemessenes
-Ersatzeinkommen für Arbeitslose.
+Es unterstützt die Eingliederung oder Wiedereingliederung von Stellensuchenden in den Arbeitsprozess und gewährleistet ein angemessenes Ersatzeinkommen für Arbeitslose.
 
 j.
 
@@ -243,8 +239,7 @@ l.9
 
 Es erleichtert die Verabschiedung und die Umsetzung von Massnahmen zur
 Reduktion der administrativen Belastung und der Regulierungskosten der
-kleinen und mittleren Unternehmen (KMU) und zur Sicherstellung einer
-kohärenten KMU-Politik des Bundes.
+kleinen und mittleren Unternehmen (KMU) und zur Sicherstellung einer kohärenten KMU-Politik des Bundes.
 
 2bis Das SECO gibt periodische Publikationen über die allgemeine Wirtschaftspolitik
 und die Konjunkturtendenzen heraus.10
@@ -379,10 +374,8 @@ für den Agrarsektor.
 
 a.
 
-Es setzt sich im binnen- und aussenwirtschaftlichen Bereich für eine multifunktionale Landwirtschaft ein, die einen wesentlichen Beitrag leistet zur
-sicheren Versorgung der Bevölkerung mit Nahrungsmitteln, zur Erhaltung
-der natürlichen Lebensgrundlagen, zur Pflege der Kulturlandschaft und zur
-dezentralen Besiedlung des Landes.
+Es setzt sich im binnen- und aussenwirtschaftlichen Bereich für eine multifunktionale Landwirtschaft ein, die einen wesentlichen Beitrag leistet zur sicheren Versorgung der Bevölkerung mit Nahrungsmitteln, zur Erhaltung der
+natürlichen Lebensgrundlagen, zur Pflege der Kulturlandschaft und zur dezentralen Besiedlung des Landes.
 
 b.
 
@@ -443,9 +436,7 @@ Ziele:
 a.
 
 Es mindert die Risiken von Störungen der Versorgung mit lebenswichtigen
-Gütern und Dienstleistungen durch eine angepasste Bereitschaft und eine
-jederzeit einsatzbereite Organisation der Wirtschaft, des Bundes und der
-Kantone.
+Gütern und Dienstleistungen durch eine angepasste Bereitschaft und eine jederzeit einsatzbereite Organisation der Wirtschaft, des Bundes und der Kantone.
 
 b.
 
@@ -474,14 +465,12 @@ Artikel 109 der Bundesverfassung22.23
 2 Das BWO verfolgt insbesondere folgende Ziele:
 
 21
-
 22
 23
 
 a.
 
-Es fördert die Wohnraumbeschaffung für benachteiligte Gruppen, den
-genossenschaftlichen Wohnungsbau, die Erhaltung der bestehenden Wohnbausubstanz und das Wohneigentum.
+Es fördert die Wohnraumbeschaffung für benachteiligte Gruppen, den genossenschaftlichen Wohnungsbau, die Erhaltung der bestehenden Wohnbausubstanz und das Wohneigentum.
 
 b.
 
@@ -492,9 +481,8 @@ c.
 
 Es sorgt für die Verhinderung missbräuchlicher Forderungen aus dem Mietverhältnis und für den Ausgleich der unterschiedlichen Interessen von Vermietern und Mietern.
 
-Art. 53 des Landesversorgungsgesetzes vom 8. Okt. 1982 (SR 531).
-V vom 6. Juli 1983 über Organisation und Aufgaben der wirtschaftlichen
-Landesversorgung (SR 531.11).
+Landesversorgungsgesetz vom 17. Juni 2016 (SR 531).
+V vom 10. Mai 2017 über die wirtschaftliche Landesversorgung (SR 531.11).
 SR 101
 Fassung gemäss Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
 Kraft seit 1. Jan. 2013 (AS 2012 3631).
@@ -522,10 +510,9 @@ der Preise, die nicht das Ergebnis wirksamen Wettbewerbs sind.
 2 Ziele der Preisüberwachungen sind die Verhinderung und Beseitigung von miss-
 
 bräuchlichen Preisen sowie die Schaffung von Transparenz.
-3 Organisation
+3 Organisation und Aufgaben der Preisüberwachung werden durch besondere Erlas-
 
-und Aufgaben der Preisüberwachung werden durch besondere
-Erlasse25 geregelt.
+se25 geregelt.
 Art. 12
 
 Das Büro für Konsumentenfragen
@@ -678,35 +665,38 @@ Eidgenössische Materialprüfungs- und Forschungsanstalt (EMPA);
 
 d.
 
-Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und
-Gewässerschutz (EAWAG).
+Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und Gewässerschutz (EAWAG).
 
 Art. 15d40
 
-Kommission für Technologie und Innovation
+Schweizerische Agentur für Innovationsförderung
 
-1 Die Kommission für Technologie und Innovation (KTI) und ihre Geschäftsstelle
+1 Die Innosuisse ist das Förderorgan des Bundes für die wissenschaftsbasierte Inno-
 
-sind das Kompetenzzentrum des Bundes für Innovationsförderung sowie Wissensund Technologietransfer.
-2 Organisation und Aufgaben der KTI sind im Forschungsgesetz vom 7. Oktober
+vation in allen Disziplinen, die an Hochschulforschungsstätten nach Artikel 4 Buchstabe c des Bundesgesetzes vom 14. Dezember 201241 über die Förderung der Forschung und der Innovation (FIFG) vertreten sind.
+2 Organisation und Aufgaben der Innosuisse sind im Innosuisse-Gesetz vom 17. Juni
 
-198341 geregelt.
-Art. 15e42
+201642 geregelt.
+Art. 15e43
 
 Eidgenössisches Hochschulinstitut für Berufsbildung
 
 1 Das EHB ist das Kompetenzzentrum des Bundes für Lehre und Forschung in der
 
 Berufspädagogik, der Berufsbildung und der Berufsentwicklung.
+2 Organisation und Aufgaben des Hochschulinstituts werden durch die EHB-Ver-
 
+ordnung vom 14. September 200544 geregelt.
 36
 37
 38
 39
 40
-41
 
+41
 42
+43
+44
 
 10
 
@@ -716,43 +706,39 @@ SR 414.110
 Eingefügt durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
 Kraft seit 1. Jan. 2013 (AS 2012 3631).
 SR 414.110
-Ursprünglich 15a. Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft
-seit 1. Jan. 2011 (AS 2010 3175).
-[AS 1984 28, 1992 1027 Art. 19, 1993 901 Anhang Ziff. 4 2080 Anhang Ziff. 9, 1996 99,
-2000 1858, 2003 4265, 2004 4261, 2006 2197 Anhang Ziff. 39, 2008 433, 2010 651,
-2011 4497 Ziff. I 1, 2012 3655 Ziff. I 13, 2013 2639. AS 2013 4425 Art. 57 Abs. 1].
-Siehe heute: das BG über die Förderung der Forschung und der Innovation vom 14. Dez.
-2012 (SR 420.1).
+Ursprünglich 15a. Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010
+(AS 2010 3175). Fassung gemäss Anhang Ziff. 2 der V vom 15. Nov. 2017, in Kraft seit
+1. Jan. 2018 (AS 2017 6607).
+SR 420.1
+SR 420.2
 Ursprünglich 15a, dann 15b. Eingefügt durch Anhang Ziff. 1 der EHB-Verordnung vom
 14. Sept. 2005, in Kraft seit 1. Jan. 2007 (AS 2005 4607).
+SR 412.106.1
 
 Organisationsverordnung für das
 Eidgenössische Departement für Wirtschaft, Bildung und Forschung
 
+Art. 15f45
+
 172.216.1
-
-2 Organisation und Aufgaben des Hochschulinstituts werden durch die EHB-Ver-
-
-ordnung vom 14. September 200543 geregelt.
-Art. 15f44
 
 Die Schweizerische Exportrisikoversicherung
 
 Organisation und Aufgaben der Schweizerischen Exportrisikoversicherung (SERV)
-sind im Exportrisikoversicherungsgesetz vom 16. Dezember 200545 geregelt.
-Art. 15g46
+sind im Exportrisikoversicherungsgesetz vom 16. Dezember 200546 geregelt.
+Art. 15g47
 
 Schweiz Tourismus
 
 Organisation und Aufgaben von Schweiz Tourismus (ST) sind im Bundesgesetz
-vom 21. Dezember 195547 über Schweiz Tourismus geregelt.
-Art. 15h48
+vom 21. Dezember 195548 über Schweiz Tourismus geregelt.
+Art. 15h49
 
 Schweizerische Gesellschaft für Hotelkredit
 
 Organisation und Aufgaben der Schweizerischen Gesellschaft für Hotelkredit (SGH)
-sind im Bundesgesetz vom 20. Juni 200349 über die Förderung der Beherbergungswirtschaft geregelt.
-Art. 15i50
+sind im Bundesgesetz vom 20. Juni 200350 über die Förderung der Beherbergungswirtschaft geregelt.
+Art. 15i51
 
 SIFEM AG
 
@@ -763,7 +749,7 @@ zugunsten von KMU in Entwicklungs- und Schwellenländern.
 2 Aufgaben
 
 und Organisation der SIFEM AG sind in der Verordnung vom
-12. Dezember 197751 über die internationale Entwicklungszusammenarbeit und
+12. Dezember 197752 über die internationale Entwicklungszusammenarbeit und
 humanitäre Hilfe geregelt.
 
 4. Kapitel: Schlussbestimmungen
@@ -772,18 +758,17 @@ Art. 16
 Geschäftsordnung
 
 Das Departement erlässt eine Geschäftsordnung im Sinne von Artikel 29 RVOV.
-43
-44
 
 45
+
 46
 47
 48
 49
 50
 51
+52
 
-SR 412.106.1
 Ursprünglich 15b, dann 15c. Eingefügt durch Art. 30 Ziff. 1 der V vom 25. Okt. 2006
 über die Schweizerische Exportrisikoversicherung, in Kraft seit 1. Jan. 2007
 (AS 2006 4403).
@@ -811,15 +796,15 @@ Aufhebung und Änderung bisherigen Rechts
 
 a.
 
-der Bundesratsbeschluss vom 15. Januar 194652 über die Organisation des
+der Bundesratsbeschluss vom 15. Januar 194653 über die Organisation des
 Bundesamtes für Industrie, Gewerbe und Arbeit;
 
 b.
 
-die Verordnung vom 1. Juli 199253 über das Institut für Viruskrankheiten
+die Verordnung vom 1. Juli 199254 über das Institut für Viruskrankheiten
 und Immunprophylaxe.
 
-2–4 …54
+2–4 …55
 
 Art. 18
 
@@ -827,9 +812,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
-52
 53
 54
+55
 
 12
 
