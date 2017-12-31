@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/103630/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/103635/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 portant introduction de la loi fédérale sur les prestations
 complémentaires à l'AVS et à l'AI (Oi LPC)
-du 16.09.2009 (état au 01.01.2017)
+du 16.09.2009 (état au 01.01.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 2, alinéa 2, 10, alinéa 2, 14 et 21 de la loi fédérale du 6 octobre
@@ -104,28 +104,30 @@ Art. 3 *
 des hôpitaux et établissements médico-sociaux
 du canton de Berne
 1
-Pour les personnes séjournant en permanence ou pour une longue durée
-dans un foyer ou dans un hôpital figurant sur la liste des hôpitaux et établissements médico-sociaux du canton de Berne (art. 2, lit. a), les montants journaliers maximaux reconnus au titre de dépenses sont les suivants: *
+Pour les personnes occupant en permanence ou pour une longue durée une
+place de la liste des hôpitaux et établissements médico-sociaux du canton de
+Berne (art. 2, al. 1, lit. a), les montants journaliers maximaux reconnus au titre
+de dépenses sont les suivants: *
 a * Degré de soins 0:
-CHF 161.55
+CHF 161.40
 b * Degré de soins 1:
-CHF 163.20
+CHF 163.15
 c * Degré de soins 2:
-CHF 175.50
+CHF 175.65
 d * Degré de soins 3 à 12:
-CHF 183.15
+CHF 183.00
 2
 Les soins requis sont attribués au moyen du système d’évaluation BESA (Bewohnerinnen-Einstufungs- und Abrechnungssystem [Système de classification
 en degrés de soins et de décompte des prestations concernant les résidants])
 ou RAI/RUG (Resident Assessment Instrument/ Resource Utilization Group).
 3
 
-Pour les personnes séjournant en permanence ou pour une longue durée
-dans un foyer ou dans un hôpital figurant sur la liste des hôpitaux et établissements médico-sociaux du canton de Berne, le degré de soins dans le cadre du
-système BESA est attribué au moyen du catalogue des prestations de 2010. La
-version du logiciel doit être au moins la version 4.0. Le degré de soins dans le
-cadre du système RAI/RUG est attribué au moyen de la version RAI/RUG 2.0
-(indice suisse, Berne 2015). *
+Pour les personnes occupant en permanence ou pour une longue durée une
+place de la liste des hôpitaux et établissements médico-sociaux du canton de
+Berne, le degré de soins dans le cadre du système BESA est attribué au
+moyen du catalogue des prestations de 2010. La version du logiciel doit être au
+moins la version 4.0. Le degré de soins dans le cadre du système RAI/RUG est
+attribué au moyen de la version RAI/RUG 2.0 (indice suisse, Berne 2015). *
 4
 
 Le résultat de l’examen des soins requis permet, au moyen du tableau de
@@ -133,39 +135,46 @@ l’annexe 1, de fixer le degré de soins selon le système central. Celui-ci es
 5
 
 Les informations nécessaires au calcul des prestations complémentaires pour
-les personnes séjournant en permanence ou pour une longue durée dans un
-foyer ou dans un hôpital figurant sur la liste des hôpitaux et établissements médico-sociaux du canton de Berne doivent être transcrites sur une attestation de
-tarif reconnue par la Caisse de compensation du canton de Berne (CCB). Elles
-doivent être confirmées sur l’attestation de tarif par un membre du corps médical ainsi que par la direction du foyer ou de l’hôpital.
+les personnes occupant en permanence ou pour une longue durée une place
+de la liste des hôpitaux et établissements médico-sociaux du canton de Berne
+doivent être transcrites sur une attestation de tarif reconnue par la Caisse de
+compensation du canton de Berne (CCB). Elles doivent être confirmées sur
+l’attestation de tarif par un membre du corps médical ainsi que par la direction
+du foyer ou de l’hôpital. *
+Art. 3a *
+
+3. Foyers et hôpitaux figurant sur la liste des hôpitaux et établissements médico-sociaux d’un autre canton
+1
+Les frais de séjour imputables maximaux pour les personnes occupant en
+permanence ou pour une longue durée une place de la liste des hôpitaux et
+établissements médico-sociaux d’un autre canton (art. 2, al. 1, lit. a) sont régis
+par l’article 3, alinéa 1. *
 
 841.311
 
 4
 
-Art. 3a *
-
-3. Foyers et hôpitaux figurant sur la liste des hôpitaux et établissements médico-sociaux d’un autre canton
-1
-Les frais de séjour imputables maximaux pour les personnes séjournant en
-permanence ou pour une longue durée dans un foyer ou dans un hôpital figurant sur la liste des hôpitaux et établissements médico-sociaux d’un autre canton (art. 2, lit. a) sont régis par l’article 3, alinéa 1.
 2
 
-Pour les personnes séjournant en permanence ou pour une longue durée
-dans un foyer ou dans un hôpital figurant sur la liste des hôpitaux et établissements médico-sociaux d’un autre canton, les soins requis et le degré de soins
-sont attribués en vertu de l’article 3, alinéas 2 et 4.
+Pour les personnes occupant en permanence ou pour une longue durée une
+place de la liste des hôpitaux et établissements médico-sociaux d’un autre canton, les soins requis et le degré de soins sont attribués en vertu de l’article 3,
+alinéas 2 et 4. *
 3
 
 Les informations nécessaires au calcul des prestations complémentaires pour
-les personnes séjournant en permanence ou pour une longue durée dans un
-foyer ou dans un hôpital figurant sur la liste des hôpitaux et établissements médico-sociaux d’un autre canton doivent être transcrites sur une attestation de
-tarif reconnue par ce dernier. Elles doivent être confirmées sur l’attestation de
-tarif par les personnes que le canton en question aura désignées.
+les personnes occupant en permanence ou pour une longue durée une place
+de la liste des hôpitaux et établissements médico-sociaux d’un autre canton
+doivent être transcrites sur une attestation de tarif reconnue par ce dernier.
+Elles doivent être confirmées sur l’attestation de tarif par les personnes que le
+canton en question aura désignées. *
 Art. 4 *
 4. Foyers et hôpitaux au sens de l’article 2, lettre b
 1
-Les personnes séjournant en permanence ou pour une longue durée dans un
-foyer ou un hôpital au sens de l’article 2, lettre b se voient accorder un montant
-maximal journalier de 135 francs.
+Les personnes qui, en permanence ou pour une longue durée, occupent une
+place de la liste des hôpitaux et établissements médico-sociaux dans un foyer
+ou un hôpital, au sens de l’article 2, alinéa 1 lettre b, chiffre 1 ou séjournent
+dans un foyer ou un hôpital au sens de l’article 2, alinéa 1 lettre b, chiffre 2 se
+voient accorder un montant maximal journalier de 135 francs. *
 2
 
 Les informations nécessaires au calcul des prestations complémentaires
@@ -179,9 +188,10 @@ maximal journalier de 135 francs.
 Art. 6
 Dépenses personnelles
 1
-Pour les personnes séjournant en permanence ou pour une longue durée
-dans un foyer ou un hôpital au sens des articles 3, 4 ou 5, la somme mensuelle
-de 367 francs est reconnue au titre de dépenses personnelles.
+Pour les personnes qui, en permanence ou pour une longue durée, occupent
+une place de la liste des hôpitaux et établissements médico-sociaux ou séjournent dans un foyer ou un hôpital au sens de l’article 2, alinéa 1, lettre b,
+chiffre 2 ou article 2, alinéa 1, lettre c, la somme mensuelle de 367 francs est
+reconnue au titre de dépenses personnelles. *
 
 5
 
@@ -216,17 +226,15 @@ Art. 10
 3. Obtention d’une allocation pour impotent
 1
 En cas d’augmentation du montant remboursable au sens de l’article 14, alinéa 4 LPC ou de l’article 19b OPC AVS/AI, l’allocation pour impotent de l’AI ou
-de l’assurance-accidents est déduite des frais, dûment établis, au sens des articles 15, 16 et 18. Le remboursement ne peut toutefois pas être inférieur au
-montant selon l’article 14, alinéa 3, lettre a LPC.
+de l’assurance-accidents et la contribution d’assistance de l’AVS ou de l’AI sont
+déduites des frais, dûment établis, au sens des articles 15, 16 et 18. Le rem boursement ne peut toutefois pas être inférieur au montant selon l’article 14,
+alinéa 3, lettre a LPC. *
 2
 
-Dans la mesure où l’assurance-maladie a pris en compte l’allocation pour impotent de l’AI ou de l’assurance-accidents pour fixer le montant des frais de
-soins à domicile qu’elle est tenue de rembourser, l’allocation pour impotent
-n’est pas déduite des frais considérés.
-3
-
-Dans le cas visé à l’article 14, alinéa 5 LPC, les alinéas1 et 2 sont applicables
-par analogie.
+Dans la mesure où l’assurance-maladie a pris en compte l’allocation pour impotent de l’AI ou de l’assurance-accidents ou la contribution d’assistance de
+l’AVS ou de l’AI pour fixer le montant des frais de soins à domicile qu’elle est
+tenue de rembourser, l’allocation pour impotent n’est pas déduite des frais
+considérés. *
 1)
 
 RS 831.301
@@ -235,6 +243,10 @@ RS 831.301
 
 6
 
+3
+
+Dans le cas visé à l’article 14, alinéa 5 LPC, les alinéas1 et 2 sont applicables
+par analogie.
 Art. 11
 Lieu de l’origine des frais
 1
@@ -670,16 +682,15 @@ La CCB examine la proposition de l’agence AVS et notifie sa décision par écr
 2
 
 La CCB vire en principe les prestations complémentaires sur un compte bancaire ou postal. Dans certains cas, elle peut
-a
+a*
 
-charger la poste ou l’agence AVS de les verser en espèces et assortir le
-versement de charges;
+charger l’agence AVS de les verser en espèces et assortir le versement
+de charges;
 b
 rembourser directement au fournisseur les frais de maladie et d’invalidité
 facturés qui n’ont pas encore été acquittés.
 3
-Si les circonstances le justifient, les prestations complémentaires peuvent
-également être versées en espèces à la demande de la personne bénéficiaire.
+…*
 Art. 33
 Compensation
 1
@@ -704,27 +715,26 @@ Lors de la conclusion de la convention de remboursement, les conditions suivante
 a
 b
 c
+d
 1)
 
 le montant du remboursement est calculé au pro rata du temps écoulé;
 le montant à rembourser est exigible au 31 janvier 2011;
 un intérêt moratoire au sens de l’alinéa 4 est dû pour les remboursements
 effectués après le 1er février 2011;
+le remboursement doit être effectué jusqu’à la fin 2020 au plus tard.
 RSB 842.111.1
 
 15
 
 841.311
 
-d
+4
 
-le remboursement doit être effectué jusqu’à la fin 2020 au plus tard.
 Le montant de l’intérêt moratoire est fixé pour 2011 en fonction du taux hypo thécaire de référence fourni par l’Office fédéral du logement. Pour les années
 suivantes, le montant de l’intérêt moratoire est fixé selon le taux hypothécaire
 de référence du mois de mars de l’année précédente, augmenté d’un supplément. En 2012, le supplément s’élève à 0,25 pour cent puis s’accroît pour chacune des années suivantes de 0,25 pour cent. A partir de 2017, le supplément
 n’augmente plus.
-4
-
 Art. 33b * Caducité de l’obligation de rembourser sous condition
 1
 L’obligation de rembourser imposée lors de l’octroi d’une subvention d’investissement pour les cas où le foyer ou l'hôpital ferait l’objet d’une aliénation totale ou partielle, changerait d’affectation ou verrait son exploitation suspendue
@@ -1066,6 +1076,23 @@ Décision
 19.10.2016
 19.10.2016
 19.10.2016
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
 
 841.311
 Entrée en vigueur
@@ -1082,6 +1109,23 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Elément
 
@@ -1102,6 +1146,23 @@ Art. 16 al. 8
 Art. 17 al. 2
 Art. 17 al. 3
 Art. 17 al. 8
+Art. 3 al. 1
+Art. 3 al. 3
+Art. 3 al. 5
+Art. 3a al. 1
+Art. 3a al. 2
+Art. 3a al. 3
+Art. 4 al. 1
+Art. 6 al. 1
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 32 al. 2, a
+Art. 32 al. 3
+Art. 3 al. 1
+Art. 3 al. 1, a
+Art. 3 al. 1, b
+Art. 3 al. 1, c
+Art. 3 al. 1, d
 
 introduit
 modifié
@@ -1111,6 +1172,23 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
 modifié
 modifié
 modifié
@@ -1130,6 +1208,23 @@ modifié
 16-064
 16-064
 16-064
+17-055
+17-055
+17-055
+17-055
+17-055
+17-055
+17-055
+17-055
+17-055
+17-055
+17-055
+17-055
+17-067
+17-067
+17-067
+17-067
+17-067
 
 841.311
 
@@ -1146,41 +1241,41 @@ Art. 2 al. 1, c
 Art. 3
 Art. 3
 Art. 3 al. 1
+Art. 3 al. 1
+Art. 3 al. 1
+Art. 3 al. 1, a
 Art. 3 al. 1, a
 Art. 3 al. 1, a
 Art. 3 al. 1, b
 Art. 3 al. 1, b
+Art. 3 al. 1, b
 Art. 3 al. 1, c
 Art. 3 al. 1, c
+Art. 3 al. 1, c
+Art. 3 al. 1, d
 Art. 3 al. 1, d
 Art. 3 al. 1, d
 Art. 3 al. 3
+Art. 3 al. 3
+Art. 3 al. 5
 Art. 3a
+Art. 3a al. 1
+Art. 3a al. 2
+Art. 3a al. 3
 Art. 4
 Art. 4
+Art. 4 al. 1
 Art. 5
 Art. 5
+Art. 6 al. 1
+Art. 10 al. 1
+Art. 10 al. 2
 Art. 14
 Art. 14 al. 3
 Art. 16
 Art. 16 al. 2, b
 Art. 16 al. 2, b
 Art. 16 al. 2, b
-Art. 16 al. 3
-Art. 16 al. 3
-Art. 16 al. 3
-Art. 16 al. 4
-Art. 16 al. 5
-Art. 16 al. 5
-Art. 16 al. 5
-Art. 16 al. 6
-Art. 16 al. 8
-Art. 16 al. 8
-Art. 17
-Art. 17 al. 2
-Art. 17 al. 2
-Art. 17 al. 3
-Art. 17 al. 3
 
 16.09.2009
 26.10.2011
@@ -1188,39 +1283,39 @@ Art. 17 al. 3
 11.11.2009
 26.10.2011
 17.09.2014
+08.11.2017
+13.12.2017
 16.09.2015
 19.10.2016
+13.12.2017
 16.09.2015
 19.10.2016
+13.12.2017
 16.09.2015
 19.10.2016
+13.12.2017
 16.09.2015
 19.10.2016
+13.12.2017
 17.09.2014
+08.11.2017
+08.11.2017
 26.10.2011
+08.11.2017
+08.11.2017
+08.11.2017
 11.08.2010
 26.10.2011
+08.11.2017
 11.08.2010
 26.10.2011
+08.11.2017
+08.11.2017
+08.11.2017
 04.12.2013
 04.12.2013
 17.10.2012
 12.03.2014
-16.09.2015
-19.10.2016
-12.03.2014
-16.09.2015
-19.10.2016
-19.10.2016
-12.03.2014
-16.09.2015
-19.10.2016
-12.03.2014
-12.03.2014
-19.10.2016
-12.03.2014
-16.09.2015
-19.10.2016
 16.09.2015
 19.10.2016
 
@@ -1231,39 +1326,39 @@ Entrée en vigueur
 01.01.2001
 01.01.2012
 01.01.2015
+01.01.2018
+01.01.2018
 01.01.2016
 01.01.2017
+01.01.2018
 01.01.2016
 01.01.2017
+01.01.2018
 01.01.2016
 01.01.2017
+01.01.2018
 01.01.2016
 01.01.2017
+01.01.2018
 01.01.2015
+01.01.2018
+01.01.2018
 01.01.2012
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2011
 01.01.2012
+01.01.2018
 01.01.2011
 01.01.2012
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2014
 01.01.2014
 01.01.2013
 01.04.2014
-01.01.2016
-01.01.2017
-01.04.2014
-01.01.2016
-01.01.2017
-01.01.2017
-01.04.2014
-01.01.2016
-01.01.2017
-01.04.2014
-01.04.2014
-01.01.2017
-01.04.2014
-01.01.2016
-01.01.2017
 01.01.2016
 01.01.2017
 
@@ -1286,17 +1381,6 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
-titre modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -1307,6 +1391,17 @@ modifié
 modifié
 introduit
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -1319,39 +1414,39 @@ modifié
 09-141
 11-127
 14-84
+17-055
+17-067
 15-78
 16-064
+17-067
 15-78
 16-064
+17-067
 15-78
 16-064
+17-067
 15-78
 16-064
+17-067
 14-84
+17-055
+17-055
 11-127
+17-055
+17-055
+17-055
 10-63
 11-127
+17-055
 10-63
 11-127
+17-055
+17-055
+17-055
 14-9
 14-9
 12-87
 14-35
-15-78
-16-064
-14-35
-15-78
-16-064
-16-064
-14-35
-15-78
-16-064
-14-35
-14-35
-16-064
-14-35
-15-78
-16-064
 15-78
 16-064
 
@@ -1363,9 +1458,26 @@ Elément
 
 Décision
 
+Art. 16 al. 3
+Art. 16 al. 3
+Art. 16 al. 3
+Art. 16 al. 4
+Art. 16 al. 5
+Art. 16 al. 5
+Art. 16 al. 5
+Art. 16 al. 6
+Art. 16 al. 8
+Art. 16 al. 8
+Art. 17
+Art. 17 al. 2
+Art. 17 al. 2
+Art. 17 al. 3
+Art. 17 al. 3
 Art. 17 al. 4
 Art. 17 al. 6
 Art. 17 al. 8
+Art. 32 al. 2, a
+Art. 32 al. 3
 Titre 3a
 Art. 33a
 Art. 33b
@@ -1377,9 +1489,26 @@ Titre T2
 Art. T2-1
 Annexe 1
 
+12.03.2014
+16.09.2015
+19.10.2016
+19.10.2016
+12.03.2014
+16.09.2015
+19.10.2016
+12.03.2014
+12.03.2014
+19.10.2016
+12.03.2014
+16.09.2015
+19.10.2016
+16.09.2015
+19.10.2016
 26.03.2014
 16.09.2015
 19.10.2016
+08.11.2017
+08.11.2017
 11.08.2010
 11.08.2010
 11.08.2010
@@ -1392,9 +1521,26 @@ Annexe 1
 17.09.2014
 
 Entrée en vigueur
+01.04.2014
+01.01.2016
+01.01.2017
+01.01.2017
+01.04.2014
+01.01.2016
+01.01.2017
+01.04.2014
+01.04.2014
+01.01.2017
+01.04.2014
+01.01.2016
+01.01.2017
+01.01.2016
+01.01.2017
 28.04.2014
 01.01.2016
 01.01.2017
+01.01.2018
+01.01.2018
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1411,8 +1557,25 @@ Modification
 Référence ROB
 
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
 introduit
 introduit
 introduit
@@ -1424,9 +1587,26 @@ introduit
 introduit
 Contenu modifié
 
+14-35
+15-78
+16-064
+16-064
+14-35
+15-78
+16-064
+14-35
+14-35
+16-064
+14-35
+15-78
+16-064
+15-78
+16-064
 14-36
 15-78
 16-064
+17-055
+17-055
 10-63
 10-63
 10-63
