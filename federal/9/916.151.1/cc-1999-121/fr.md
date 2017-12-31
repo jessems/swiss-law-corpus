@@ -4,25 +4,24 @@ sr: "916.151.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/121"
 title: "Ordonnance du DEFR du 7 décembre 1998 sur le matériel de multiplication des espèces de grandes cultures, de cultures fourragères et de cultures maraîchères (Ordonnance du DEFR sur le matériel de multiplication des grandes cultures et cultures fourragères)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/121/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-121-20130101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/121/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-121-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance du DEFR
-sur les semences et les plants des espèces
-de grandes cultures, de cultures fourragères
-et de cultures maraîchères1
+sur les semences et les plants des espèces de
+grandes cultures, de cultures fourragères et
+de cultures maraîchères1
 
 916.151.1
 
 (Ordonnance du DEFR sur les semences et plants)
-du 7 décembre 1998 (Etat le 1er janvier 2013)
+du 7 décembre 1998 (Etat le 1er janvier 2018)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)2,
-vu les art. 4, 10, al. 3, 11, al. 2, 12, al. 2 et 3, 13, 14, al. 2 et 5, 15, al. 3 et 4,
-16, al. 2, 17, al. 2 et 6, et 21, al. 1, de l’ordonnance du 7 décembre 1998 sur les
-semences3,4
+vu les art. 4, 10, al. 3, 11, al. 2, 12, al. 2 et 3, 13, 14, al. 2 et 5, 15, al. 3 et 4, 16, al. 2,
+17, al. 2 et 6, et 21, al. 1, de l’ordonnance du 7 décembre 1998 sur les semences3,4
 arrête:
 
 Chapitre 1
@@ -61,7 +60,7 @@ Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depui
 1er juil. 2010 (RO 2010 2763).
 2
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 3
 RS 916.151
@@ -79,7 +78,7 @@ Nouvelle teneur selon le ch. I de l’O du DEFR du 22 déc. 1999, en vigueur dep
 
 916.151.1
 
-Agriculture
+Production agricole
 
 c.
 
@@ -152,7 +151,7 @@ Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depui
 Introduit par le ch. I de l’O du DEFR du 22 déc. 1999, en vigueur depuis le 1er fév. 2000
 (RO 2000 513).
 
-Semences et plants
+O du DEFR sur les semences et plants
 
 916.151.1
 
@@ -174,13 +173,13 @@ l’«association variétale» (composant femelle).16
 14 Par pollinisateur(s) on entend le composant pollinisant de l’«association variétale»
 (composant mâle).17
 15 Par variété expérimentale, on entend, à l’exception des variétés génétiquement
-modifiées, une variété pour laquelle une demande d’enregistrement dans le catalogue des variétés visé à l’art. 13 ou dans un catalogue des variétés d’un Etat membre
-de l’Union européenne a été déposée.18
+modifiées, une variété pour laquelle une demande d’enregistrement dans le catalogue des variétés visé à l’art. 13 ou dans un catalogue des variétés d’un Etat
+membre de l’Union européenne a été déposée.18
 
 Art. 3
 
-Semences de pré-base de céréales, de plantes oléagineuses
-et à fibres, de plantes fourragères et de betteraves19
+Semences de pré-base de céréales, de plantes oléagineuses et à
+fibres, de plantes fourragères et de betteraves19
 
 Par semences de pré-base, on entend les semences de multiplication:
 
@@ -227,16 +226,18 @@ Nouvelle teneur selon le ch. I de l’O du DEFR du 22 déc. 1999, en vigueur dep
 3
 
 916.151.1
+
+Production agricole
+
 d.
-
-Art. 4
-
-Agriculture
 
 produites et certifiées au sens large (s.l.) selon les règles de la présente
 ordonnance.
-Semences de base de céréales, de plantes oléagineuses et à fibres,
-de plantes fourragères, de betteraves et de légumes20
+
+Art. 4
+
+Semences de base de céréales, de plantes oléagineuses et à fibres, de
+plantes fourragères, de betteraves et de légumes20
 
 1 Par semences de base, on entend les semences de multiplication:
 
@@ -264,8 +265,7 @@ produites et certifiées (s.l.) selon les règles de la présente ordonnance.
 2 Les semences de base sont destinées à:
 
 a.22 la production de semences des catégories «semences certifiées», «semences
-certifiées de la première reproduction» ou «semences certifiées de la
-deuxième reproduction» pour l’avoine, l’orge, l’alpiste, le seigle, le blé,
+certifiées de la première reproduction» ou «semences certifiées de la deuxième reproduction» pour l’avoine, l’orge, l’alpiste, le seigle, le blé,
 l’épeautre et le triticale autres que leurs hybrides respectifs, ainsi que pour le
 soja, le lin, le chanvre monoïque, les lupins, le pois protéagineux, les vesces
 et les luzernes;
@@ -302,7 +302,7 @@ Nouvelle teneur selon le ch. I de l’O du DEFR du 22 déc. 1999, en vigueur dep
 Nouvelle teneur selon le ch. I de l’O du DEFR du 22 déc. 1999, en vigueur depuis le
 1er fév. 2000 (RO 2000 513).
 
-Semences et plants
+O du DEFR sur les semences et plants
 
 916.151.1
 
@@ -327,9 +327,10 @@ Art. 5
 Semences certifiées de céréales, de plantes oléagineuses et à fibres,
 de plantes fourragères, de betteraves et de légumes27
 
-1 Par semences certifiées d’alpiste à l’exception de ses hybrides, de seigle, de sorg-
+1 Par
 
-ho, de sorgho du Soudan, de maïs, de colza, de navette, de moutarde brune, de
+semences certifiées d’alpiste à l’exception de ses hybrides, de seigle, de
+sorgho, de sorgho du Soudan, de maïs, de colza, de navette, de moutarde brune, de
 chanvre dioïque, de tournesol, de moutarde blanche, de betteraves et de légumes,
 d’hybrides d’avoine, d’orge, de blé, d’épeautre et de variétés à pollinisation directe
 de triticale, ainsi que des genres et des espèces de plantes fourragères exceptés les
@@ -382,7 +383,7 @@ Nouvelle teneur selon le ch. I de l’O du DEFR du 22 déc. 1999, en vigueur dep
 
 916.151.1
 
-Agriculture
+Production agricole
 
 a.
 
@@ -428,8 +429,8 @@ produites et certifiées (s.l.) selon les règles de la présente ordonnance.
 
 Art. 6
 
-Semences commerciales de plantes oléagineuses et à fibres
-et de plantes fourragères33
+Semences commerciales de plantes oléagineuses et à fibres et de
+plantes fourragères33
 
 Par semences commerciales, on entend les semences:
 a.
@@ -462,8 +463,8 @@ qui présentent une authenticité et une pureté variétales suffisantes;
 
 Nouvelle teneur selon le ch. I de l’O du DEFR du 22 déc. 1999, en vigueur depuis le
 1er fév. 2000 (RO 2000 513).
-Abrogé par le ch. I de l’O du DEFR du 2 mai 2005, avec effet au 10 mai 2005 (RO 2005
-1945).
+Abrogé par le ch. I de l’O du DEFR du 2 mai 2005, avec effet au 10 mai 2005
+(RO 2005 1945).
 Nouvelle teneur selon le ch. I de l’O du DEFR du 22 déc. 1999, en vigueur depuis le
 1er fév. 2000 (RO 2000 513).
 Introduit par le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le 1er juil. 2010
@@ -471,7 +472,7 @@ Introduit par le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le 1er
 
 916.151.1
 
-Semences et plants
+O du DEFR sur les semences et plants
 
 b.
 
@@ -578,7 +579,7 @@ S
 
 916.151.1
 
-Agriculture
+Production agricole
 
 b.
 
@@ -668,7 +669,7 @@ Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depui
 Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le
 1er juil. 2010 (RO 2010 2763).
 
-Semences et plants
+O du DEFR sur les semences et plants
 
 916.151.1
 
@@ -693,19 +694,19 @@ Art. 1139
 
 Petits emballages
 
-1 Par
+1 Par petits emballages CE A de plantes fourragères, on entend les emballages con-
 
-petits emballages CE A de plantes fourragères, on entend les emballages
-contenant un mélange de semences qui ne sont pas destinées à être utilisées en tant
-que plantes fourragères, à concurrence d’un poids net de 2 kg à l’exclusion des
-pesticides granulés, des substances d’enrobage ou d’autres additifs solides éventuellement utilisés.40
-
+tenant un mélange de semences qui ne sont pas destinées à être utilisées en tant que
+plantes fourragères, à concurrence d’un poids net de 2 kg à l’exclusion des pesticides granulés, des substances d’enrobage ou d’autres additifs solides éventuellement utilisés.40
 1bis Par petits emballages CE B de plantes fourragères, on entend les emballages
-contenant des semences de base, des semences certifiées, des semences commerciales ou, pour autant qu’il ne s’agisse pas de petits emballages CE A, un mélange de
-semences, à concurrence d’un poids net de 10 kg à l’exclusion des pesticides granulés, des substances d’enrobage ou d’autres additifs solides éventuellement utilisés.41
+contenant des semences de base, des semences certifiées, des semences commerciales ou, pour autant qu’il ne s’agisse pas de petits emballages CE A, un mélange
+de semences, à concurrence d’un poids net de 10 kg à l’exclusion des pesticides
+granulés, des substances d’enrobage ou d’autres additifs solides éventuellement
+utilisés.41
 2 Par petits emballages CE de betteraves, on entend les emballages contenant les
 
 semences certifiées suivantes:
+a.
 
 37
 38
@@ -713,34 +714,32 @@ semences certifiées suivantes:
 40
 41
 
-a.
-
 semences monogermes ou de précision: à concurrence d’un nombre de
 100 000 glomérules ou graines, ou à concurrence d’un poids net de 2,5 kg à
 l’exclusion, notamment, des pesticides granulés, des substances d’enrobage
 ou d’autres additifs solides;
 
-b.
-
-semences autres que des semences monogermes ou de précision: à concurrence d’un poids net de 10 kg à l’exclusion, notamment, des pesticides granulés, des substances d’enrobage ou d’autres additifs solides.
-
 Nouvelle teneur selon le ch. I de l’O du DEFR du 22 déc. 1999, en vigueur depuis le
 1er fév. 2000 (RO 2000 513).
 Nouvelle teneur selon le ch. I de l’O du DEFR du 22 déc. 1999, en vigueur depuis le
 1er fév. 2000 (RO 2000 513).
 Nouvelle teneur selon le ch. I de l’O du DEFR du 22 déc. 1999, en vigueur depuis le
 1er fév. 2000 (RO 2000 513).
-Nouvelle teneur selon le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le 10
-mai 2005 (RO 2005 1945).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le
+10 mai 2005 (RO 2005 1945).
 Introduit par le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le 10 mai 2005
 (RO 2005 1945).
 
 9
 
 916.151.1
-Art. 12
+b.
 
-Agriculture
+Production agricole
+
+semences autres que des semences monogermes ou de précision: à concurrence d’un poids net de 10 kg à l’exclusion, notamment, des pesticides granulés, des substances d’enrobage ou d’autres additifs solides.
+
+Art. 12
 
 Lots de plants et matériel initial de pommes de terre
 
@@ -788,24 +787,24 @@ de l’OCDE si elle a été qualifiée comme telle au moins par l’un de ces pa
 variétés sont inscrites dans une rubrique particulière du catalogue (liste B).
 2 Il n’est pas nécessaire d’effectuer l’examen prévu à l’art. 17:
 
-a.
-
 42
 
 10
+
+Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le
+1er juil. 2010 (RO 2010 2763).
+
+O du DEFR sur les semences et plants
+
+916.151.1
+
+a.
 
 pour l’enregistrement de variétés de graminées, si l’obtenteur déclare que la
 semence de sa variété n’est pas destinée à être utilisée en tant que plante
 fourragère;
 
-Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le
-1er juil. 2010 (RO 2010 2763).
-
-Semences et plants
-
 b.
-
-916.151.1
 
 pour l’enregistrement de variétés (lignées inbred, hybrides), dont la semence
 est destinée uniquement à être utilisée comme composant dans la production
@@ -858,23 +857,15 @@ Dénomination variétale
 l’al. 2.
 2 Il existe un obstacle à l’attribution d’une dénomination variétale, notamment:
 
+a.
 43
 44
 45
 46
 
-a.
-
 lorsque le droit antérieur d’un tiers s’oppose à son utilisation;
-
-b.
-
-lorsque la dénomination variétale peut se révéler difficile à reconnaître ou à
-reproduire, notamment lorsqu’elle se compose exclusivement de chiffres ou
-contient des déterminants, des exposants ou des symboles;
-
-Introduite par le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le
-1er juil. 2010 (RO 2010 2763).
+Introduite par le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le 1er juil. 2010
+(RO 2010 2763).
 Introduit par le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le 10 mai 2005
 (RO 2005 1945).
 Introduite par le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le 10 mai 2005
@@ -886,7 +877,13 @@ Introduit par le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le 10 m
 
 916.151.1
 
-Agriculture
+Production agricole
+
+b.
+
+lorsque la dénomination variétale peut se révéler difficile à reconnaître ou à
+reproduire, notamment lorsqu’elle se compose exclusivement de chiffres ou
+contient des déterminants, des exposants ou des symboles;
 
 c.
 
@@ -945,17 +942,20 @@ le service étranger accepte que les résultats soient utilisés pour l’enregi
 3 Sur demande de l’obtenteur ou de son représentant, l’office assure la confidentia-
 
 lité des résultats de l’examen et de la description des composants généalogiques.
+
+12
+
+O du DEFR sur les semences et plants
+
 Art. 19
+
+916.151.1
 
 Procédure d’opposition
 
 En cas de refus d’une demande d’enregistrement ou de l’enregistrement d’une
 variété au catalogue, l’obtenteur ou son représentant peut déposer une opposition
 auprès de l’office dans les 30 jours qui suivent la notification du refus.
-
-12
-
-Semences et plants
 
 Section 4
 
@@ -964,8 +964,6 @@ Production, certification et conditionnement
 Art. 20
 
 Généralités
-
-916.151.1
 
 Ne peuvent être produits et certifiés (s.l.) que les semences et les plants:
 a.47 d’une variété enregistrée dans le catalogue des variétés selon l’art. 13 ou
@@ -980,9 +978,12 @@ c.
 
 produits par un producteur agréé;
 
-d.49 provenant de parcelles de multiplication officiellement visitées ou qui ont
+d.49
+
+provenant de parcelles de multiplication officiellement visitées ou qui ont
 été visitées sous contrôle officiel et qui satisfont aux exigences mentionnées
 à l’annexe 3;
+
 e.
 
 conditionnés par un établissement multiplicateur agréé ou, dans le cas des
@@ -1005,10 +1006,29 @@ un numéro à chaque producteur.
 
 a.
 
+47
+48
+
+49
+
 de conclure un contrat de multiplication avec un établissement multiplicateur
 agréé;
 
+Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le
+1er juil. 2010 (RO 2010 2763).
+Catalogue commun des variétés des espèces agricoles, 28e édition intégrale, dans la
+version selon JOCE C 302 A du 12.12.2009, p. 1, modifié en dernier lieu par le 2e complément à la 28e édition intégrale, JOCE C 72 A du 20.3.2010. Catalogue commun des
+variétés des espèces de légumes, 28e édition intégrale, dans la version selon JOCE C 248
+A du 16.10.2009, p. 1, modifié en dernier lieu par le 2e complément à la 28e édition intégrale, JOCE C 55 A du 05.03.2010.
+Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le
+1er juil. 2010 (RO 2010 2763).
+
+13
+
+916.151.1
 b.
+
+Production agricole
 
 de mettre tout en œuvre pour assurer la pureté variétale des cultures de semences ou de plants et pour en améliorer l’état sanitaire et cultural.
 
@@ -1016,29 +1036,7 @@ de mettre tout en œuvre pour assurer la pureté variétale des cultures de seme
 
 tacitement d’année en année tant que les conditions sont remplies et la qualité des
 semences ou des plants demeure satisfaisante.
-
-47
-48
-
-49
-
-Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le
-1er juil. 2010 (RO 2010 2763).
-Catalogue commun des variétés des espèces agricoles, 28e édition intégrale, dans
-la version selon JOCE C 302 A du 12.12.2009, p. 1, modifié en dernier lieu par
-le 2e complément à la 28e édition intégrale, JOCE C 72 A du 20.3.2010. Catalogue
-commun des variétés des espèces de légumes, 28e édition intégrale, dans la version selon
-JOCE C 248 A du 16.10.2009, p. 1, modifié en dernier lieu par le 2e complément
-à la 28e édition intégrale, JOCE C 55 A du 05.03.2010.
-Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le
-1er juil. 2010 (RO 2010 2763).
-
-13
-
-916.151.1
 Art. 22
-
-Agriculture
 
 Agrément des établissements multiplicateurs
 
@@ -1094,8 +1092,7 @@ disposent d’un personnel administratif et technique qualifié;
 
 b.
 
-disposent de l’équipement permettant le conditionnement des semences
-conformément aux exigences de la présente ordonnance;
+disposent de l’équipement permettant le conditionnement des semences conformément aux exigences de la présente ordonnance;
 
 c.
 
@@ -1106,15 +1103,23 @@ remplissent les obligations définies à l’al. 3.
 l’agrément.
 3 Les établissements conditionneurs sont tenus:
 
+a.
+
 50
 51
 
 14
 
-a.
-
 de prendre toutes les dispositions nécessaires pour garantir l’authenticité et
 la pureté des semences conditionnées;
+Introduite par le ch. I de l’O du DEFR du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1489).
+Introduit par le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le 10 mai 2005
+(RO 2005 1945).
+
+O du DEFR sur les semences et plants
+
+916.151.1
 
 b.
 
@@ -1126,16 +1131,8 @@ c.
 
 de procéder à la refermeture officielle des emballages de semences sous le
 contrôle de l’office.
-Introduite par le ch. I de l’O du DEFR du 8 mars 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1489).
-Introduit par le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le 10 mai 2005
-(RO 2005 1945).
-
-Semences et plants
 
 Art. 2352
-
-916.151.1
 
 Parcelles de multiplication et visite officielle des cultures
 
@@ -1178,6 +1175,21 @@ fixées dans l’annexe 4 pour la catégorie concernée.
 2 Les échantillons officiels sont prélevés et envoyés au laboratoire de l’office, sitôt le
 triage d’un lot terminé, par une personne agréée. L’établissement multiplicateur conserve pendant au moins une année un double de chaque échantillon officiel. Le poids
 des lots et des échantillons est défini dans l’annexe 4.
+
+52
+53
+
+Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le
+1er juil. 2010 (RO 2010 2763).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le
+1er juil. 2010 (RO 2010 2763).
+
+15
+
+916.151.1
+
+Production agricole
+
 3 Les lots refusés peuvent être présentés une nouvelle fois à la certification (s.l.)
 
 après un conditionnement complémentaire (séchage, retriage, etc.). A cet effet, un
@@ -1186,23 +1198,6 @@ nouvel échantillon officiel est prélevé.
 5 L’office peut, sur la base des résultats de l’analyse d’un échantillon, certifier
 
 provisoirement un lot de semences non triées et autoriser sa mise en circulation
-52
-53
-54
-
-Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le
-1er juil. 2010 (RO 2010 2763).
-Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le
-1er juil. 2010 (RO 2010 2763).
-Abrogé par le ch. I de l’O du DEFR du 7 juin 2010, avec effet au 1er juil. 2010
-(RO 2010 2763).
-
-15
-
-916.151.1
-
-Agriculture
-
 jusqu’au premier destinataire. Les établissements multiplicateurs sont tenus, sur
 demande de l’office, de mettre à sa disposition une liste mentionnant le nom et
 l’adresse du premier destinataire. Un échantillon officiel est prélevé et envoyé au
@@ -1238,7 +1233,31 @@ peut exiger que le numéro de l’étiquette soit préimprimé sous son contrôl
 4 Les étiquettes officielles sont distribuées sous le contrôle de l’office et sous la res-
 
 ponsabilité des établissements multiplicateurs.
+
+54
+55
+56
+57
+58
+
+16
+
+Abrogé par le ch. I de l’O du DEFR du 7 juin 2010, avec effet au 1er juil. 2010
+(RO 2010 2763).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le
+10 mai 2005 (RO 2005 1945).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le
+10 mai 2005 (RO 2005 1945).
+Introduit par le ch. I de l’O du DEFR du 2 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5179)
+Nouvelle teneur selon le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le
+10 mai 2005 (RO 2005 1945).
+
+O du DEFR sur les semences et plants
+
 Art. 26
+
+916.151.1
 
 Agrément des personnes
 
@@ -1252,27 +1271,6 @@ l’office.
 3 Les personnes agréées sont tenues de suivre les cours de perfectionnement donnés
 
 par l’office et, dans l’exercice de leur fonction, les instructions de ce dernier.
-
-55
-56
-57
-58
-
-16
-
-Nouvelle teneur selon le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis
-le 10 mai 2005 (RO 2005 1945).
-Nouvelle teneur selon le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis
-le 10 mai 2005 (RO 2005 1945).
-Introduit par le ch. I de l’O du DEFR du 2 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5179)
-Nouvelle teneur selon le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis
-le 10 mai 2005 (RO 2005 1945).
-
-Semences et plants
-
-916.151.1
-
 4 Les personnes effectuant les tâches visées à l’art. 23 ne doivent pas être intéressées
 
 financièrement au résultat des contrôles.59
@@ -1313,20 +1311,10 @@ reconnu équivalent.
 4 En cas de difficultés passagères d’approvisionnement général, l’office peut auto-
 
 riser la mise en circulation de semences ou de plants de secours ne correspondant
-pas aux exigences de l’art. 20. L’office décide dans chaque cas les exigences auxquelles doivent satisfaire les semences ou les plants de secours.
-5 L’office peut autoriser, à des fins de recherches et d’essais, la mise en circulation
-
-de petites quantités de semences et de plants ne répondant pas aux exigences de
-l’art. 20.63
-6 Lorsque la qualité phytosanitaire des semences et des plants l’exige, l’office peut
-
-ordonner que les semences ou les plants mis en circulation soient traités au moyen
-
 59
 60
 61
 62
-63
 
 Introduit par le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le 10 mai 2005
 (RO 2005 1945).
@@ -1335,15 +1323,21 @@ Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depui
 1er juil. 2010 (RO 2010 2763).
 Introduit par le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le 1er juil. 2010
 (RO 2010 2763).
-Nouvelle teneur selon le ch. I de l’O du DEFR du 2 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5179)
 
 17
 
 916.151.1
 
-Agriculture
+Production agricole
 
+pas aux exigences de l’art. 20. L’office décide dans chaque cas les exigences auxquelles doivent satisfaire les semences ou les plants de secours.
+5 L’office peut autoriser, à des fins de recherches et d’essais, la mise en circulation
+
+de petites quantités de semences et de plants ne répondant pas aux exigences de
+l’art. 20.63
+6 Lorsque la qualité phytosanitaire des semences et des plants l’exige, l’office peut
+
+ordonner que les semences ou les plants mis en circulation soient traités au moyen
 d’un procédé efficace contre les maladies et ravageurs transmis par les semences ou
 les plants.
 7 En dérogation aux dispositions de l’art. 20, l’office peut autoriser la mise en circu-
@@ -1387,7 +1381,28 @@ de secours et les semences décertifiées;
 
 g.65 bleue avec une ligne diagonale verte pour les semences certifiées d’une association variétale;
 h.66 orange pour les semences d’une variété expérimentale visée à l’art. 30.
+
+63
+64
+65
+66
+
+18
+
+Nouvelle teneur selon le ch. I de l’O du DEFR du 2 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5179)
+Introduit par le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le 10 mai 2005
+(RO 2005 1945).
+Introduite par le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le 10 mai 2005
+(RO 2005 1945).
+Introduite par le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le 1er juil. 2010
+(RO 2010 2763).
+
+O du DEFR sur les semences et plants
+
 Art. 2967
+
+916.151.1
 
 Variétés de niche
 
@@ -1401,27 +1416,6 @@ l’art. 28 et portant la mention «Variété de niche autorisée, semences non 
 
 protection de l’être humain, de l’animal et de l’environnement et fixer des charges à
 cet effet.
-
-64
-65
-66
-67
-
-18
-
-Introduit par le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le 10 mai 2005
-(RO 2005 1945).
-Introduite par le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le 10 mai 2005
-(RO 2005 1945).
-Introduite par le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le 1er juil. 2010
-(RO 2010 2763).
-Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le
-1er juil. 2010 (RO 2010 2763).
-
-Semences et plants
-
-916.151.1
-
 3 Il peut déterminer la quantité maximale de semences mises en circulation par
 
 variété de niche. Il détermine si un échantillon de référence doit être fourni.
@@ -1463,6 +1457,7 @@ Lors de la mise en circulation de semences importées de pays non-membres de l�
 en quantités supérieures à 2 kg, l’importateur doit conserver pendant au moins trois
 ans et mettre à la disposition de l’office, sur demande, les indications suivantes:
 
+67
 68
 69
 
@@ -1473,6 +1468,19 @@ l’espèce;
 b.
 
 la variété;
+
+Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le
+1er juil. 2010 (RO 2010 2763).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le
+1er juil. 2010 (RO 2010 2763).
+Introduit par le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le 10 mai 2005
+(RO 2005 1945).
+
+19
+
+916.151.1
+
+Production agricole
 
 c.
 
@@ -1497,17 +1505,6 @@ la quantité de semences;
 h.
 
 le numéro du lot.
-
-Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le
-1er juil. 2010 (RO 2010 2763).
-Introduit par le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le 10 mai 2005
-(RO 2005 1945).
-
-19
-
-916.151.1
-
-Agriculture
 
 Chapitre 2
 Section 1
@@ -1560,7 +1557,14 @@ ont eu lieu dans des conditions agronomiques et climatiques reconnues comparable
 
 qu’une des caractéristiques observées de la variété atteint la valeur éliminatoire fixée
 à l’annexe 2.
+
+20
+
+O du DEFR sur les semences et plants
+
 Art. 33
+
+916.151.1
 
 Reconnaissance d’un réseau d’essai pour l’examen préliminaire
 
@@ -1574,12 +1578,6 @@ variété installée dans le réseau et de garantir en tout temps à l’office 
 réseau.
 3 Les examens préliminaires durent au minimum une année.
 4 Le réseau d’essai est reconnu si:
-
-20
-
-Semences et plants
-
-916.151.1
 
 a.
 
@@ -1625,15 +1623,18 @@ Mise en circulation
 
 En dérogation à l’art. 27, al. 1, l’office peut autoriser la mise en circulation localement, de petites quantités de semences traitées non conformes aux exigences requises à l’annexe 4, à la condition que les emballages soient munis d’étiquettes spéciales portant la mention «semences décertifiées» et indiquent la valeur de la rubrique
 non conforme.
+
+21
+
+916.151.1
 Art. 35a70
+
+Production agricole
 
 Mélanges de semences
 
 Les semences de différentes variétés d’une espèce de céréales ou les semences de
 différentes espèces de céréales peuvent être mises en circulation en tant que mélange, pour autant que:
-
-70
-
 a.
 
 les différentes composantes du mélange répondent, avant d’être mélangées,
@@ -1647,15 +1648,6 @@ c.
 
 le mélange soit conditionné par un établissement conditionneur agréé par
 l’office.
-
-Introduit par le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le 10 mai 2005
-(RO 2005 1945).
-
-21
-
-916.151.1
-
-Agriculture
 
 Section 2
 
@@ -1687,6 +1679,11 @@ Art. 37
 Etablissements multiplicateurs
 
 Les établissements multiplicateurs sont tenus:
+
+70
+
+22
+
 a.
 
 de déclarer à l’office, selon ses instructions, les lots de multiplication distribués aux producteurs agréés;
@@ -1701,19 +1698,28 @@ c.
 d’effectuer des contrôles culturaux à la demande et sous la surveillance de
 l’office.
 
+Introduit par le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le 10 mai 2005
+(RO 2005 1945).
+
+O du DEFR sur les semences et plants
+
 Art. 38
+
+916.151.1
 
 Production, admission des parcelles et emballages
 
-1 Les lots produits directement à partir de plants importés sont désignés de la maniè-
+1 Les lots produits directement à partir de plants importés sont désignés de la ma-
 
-re suivante pour autant que les exigences des annexes 3 et 4 soient remplies:
+nière suivante pour autant que les exigences des annexes 3 et 4 soient remplies:
 Plants importés:
+
+Lots produits:
+
 Classe S
 Classe SE
 Classe E
 
-Lots produits:
 Classe SE1
 Classe SE2
 Classe A.71
@@ -1723,17 +1729,6 @@ Classe A.71
 correspondent à celles de l’une des classes définies à l’art. 8, l’office peut décider
 selon les cas que la classe qui peut être produite soit désignée par la classe inférieure
 correspondante.
-71
-
-22
-
-Nouvelle teneur selon le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le 10
-mai 2005 (RO 2005 1945).
-
-Semences et plants
-
-916.151.1
-
 3 L’office décide dans chaque cas les exigences spécifiques applicables à la produc-
 
 tion de matériel initial.
@@ -1776,6 +1771,21 @@ une personne agréée.
 5 Un lot ne remplissant pas les conditions fixées aux ch. 1 et 2.1 de l’annexe 4, chap.
 
 B peut être contrôlé une nouvelle fois après un triage complémentaire.
+
+71
+72
+
+Nouvelle teneur selon le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le
+10 mai 2005 (RO 2005 1945).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le
+1er juil. 2010 (RO 2010 2763).
+
+23
+
+916.151.1
+
+Production agricole
+
 6 Un lot de plants qui ne satisfait pas aux conditions fixées pour la classe annoncée,
 
 peut être certifié dans une classe inférieure si les conditions requises pour cette
@@ -1803,20 +1813,6 @@ Mise en circulation
 1 L’office peut établir l’équivalence des classes de plants produits à l’étranger par
 
 rapport aux classes définies aux art. 7 à 9.
-72
-73
-
-Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le
-1er juil. 2010 (RO 2010 2763).
-Introduit par le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le 10 mai 2005
-(RO 2005 1945).
-
-23
-
-916.151.1
-
-Agriculture
-
 2 La mise en circulation de plants traités avec un produit inhibant la germination est
 
 interdite.
@@ -1853,7 +1849,24 @@ féverole, le pois protéagineux et les lupins.
 
 qu’une des caractéristiques observées de la variété atteint la valeur éliminatoire fixée
 à l’annexe 2.
+73
+74
+75
+
+24
+
+Introduit par le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le 10 mai 2005
+(RO 2005 1945).
+Anciennement avant art. 41. Nouvelle teneur selon le ch. I de l’O du DEFR du
+22 déc. 1999, en vigueur depuis le 1er fév. 2000 (RO 2000 513).
+Introduit par le ch. I de l’O du DEFR du 22 déc. 1999, en vigueur depuis le 1er fév. 2000
+(RO 2000 513).
+
+O du DEFR sur les semences et plants
+
 Art. 40b76
+
+916.151.1
 
 Examens préliminaires
 
@@ -1871,27 +1884,8 @@ Production de semences certifiées
 
 a.
 
-74
-75
-76
-77
-
-24
-
 de déclarer à l’office les lots de semences retenus pour la multiplication et de
 lui fournir un échantillon représentatif pour les contrôles culturaux;
-Anciennement avant art. 41. Nouvelle teneur selon le ch. I de l’O du DEFR du
-22 déc. 1999, en vigueur depuis le 1er fév. 2000 (RO 2000 513).
-Introduit par le ch. I de l’O du DEFR du 22 déc. 1999, en vigueur depuis le 1er fév. 2000
-(RO 2000 513).
-Introduit par le ch. I de l’O du DEFR du 22 déc. 1999, en vigueur depuis le 1er fév. 2000
-(RO 2000 513).
-Abrogé par le ch. I de l’O du DEFR du 8 mars 2002, avec effet au 1er juin 2002
-(RO 2002 1489).
-
-Semences et plants
-
-916.151.1
 
 b.
 
@@ -1933,6 +1927,23 @@ conserve pendant au moins une année un double de chaque échantillon officiel. 
 poids des lots et des échantillons est fixé à l’annexe 4.
 3 …78
 
+76
+77
+78
+
+Introduit par le ch. I de l’O du DEFR du 22 déc. 1999, en vigueur depuis le 1er fév. 2000
+(RO 2000 513).
+Abrogé par le ch. I de l’O du DEFR du 8 mars 2002, avec effet au 1er juin 2002
+(RO 2002 1489).
+Abrogé par le ch. I de l’O du DEFR du 7 juin 2010, avec effet au 1er juil. 2010
+(RO 2010 2763).
+
+25
+
+916.151.1
+
+Production agricole
+
 Art. 4379
 Art. 44
 
@@ -1941,32 +1952,15 @@ Conditionnement en petits emballages
 1 Seuls les établissements conditionneurs agréés sont autorisés à conditionner des
 
 semences de plantes fourragères en petits emballages.
-2 Les semences de plantes fourragères peuvent être conditionnées en petits emballa-
+2 Les semences de plantes fourragères peuvent être conditionnées en petits embal-
 
-ges CE A ou CE B. Cette opération est soumise aux prescriptions de l’art. 25,
+lages CE A ou CE B. Cette opération est soumise aux prescriptions de l’art. 25,
 l’étiquette officielle étant remplacée par une étiquette du fournisseur conforme aux
 prescriptions de l’annexe 5.80
 3 Les petits emballages sont pourvus d’un numéro d’ordre attribué par l’office. Ce
 
 numéro peut être apposé sur l’étiquette du fournisseur.
-
-78
-79
-80
-
-Abrogé par le ch. I de l’O du DEFR du 7 juin 2010, avec effet au 1er juil. 2010
-(RO 2010 2763).
-Abrogé par le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le 10 mai 2005
-(RO 2005 1945).
-Nouvelle teneur selon le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis
-le 10 mai 2005 (RO 2005 1945).
-
-25
-
-916.151.1
 Art. 45
-
-Agriculture
 
 Mise en circulation
 
@@ -1993,6 +1987,32 @@ Sinapis alba L.
 Trigonella foenum-graecum L.
 Vicia faba L. (partim)
 Vicia pannonica Crantz.84
+79
+80
+81
+82
+83
+84
+
+26
+
+Abrogé par le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le 10 mai 2005
+(RO 2005 1945).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le
+10 mai 2005 (RO 2005 1945).
+Abrogé par le ch. I de l’O du DEFR du 8 mars 2002, avec effet au 1er juin 2002
+(RO 2002 1489).
+Introduit par le ch. I de l’O du DEFR du 22 déc. 1999 (RO 2000 513). Abrogé par le ch. I
+de l’O du DEFR du 8 mars 2002, avec effet au 1er juin 2002 (RO 2002 1489).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le
+1er juil. 2010 (RO 2010 2763).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 22 déc. 1999, en vigueur depuis le
+1er fév. 2000 (RO 2000 513).
+
+O du DEFR sur les semences et plants
+
+916.151.1
+
 3 L’office peut autoriser, dans un but d’utilisation et de conservation des ressources
 
 phytogénétiques, la mise en circulation d’écotypes d’espèces qui ne sont pas citées à
@@ -2007,31 +2027,7 @@ réservée aux établissements multiplicateurs agréés décrits à l’art. 22.
 6 La première mise en circulation de mélanges de semences et de petits emballages
 
 de plantes fourragères produits en Suisse est réservée aux établissements conditionneurs agréés visés à l’art. 22a.85
-
-81
-82
-83
-84
-85
-
-26
-
-Abrogé par le ch. I de l’O du DEFR du 8 mars 2002, avec effet au 1er juin 2002
-(RO 2002 1489).
-Introduit par le ch. I de l’O du DEFR du 22 déc. 1999 (RO 2000 513). Abrogé par le ch. I
-de l’O du DEFR du 8 mars 2002, avec effet au 1er juin 2002 (RO 2002 1489).
-Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le
-1er juil. 2010 (RO 2010 2763).
-Nouvelle teneur selon le ch. I de l’O du DEFR du 22 déc. 1999, en vigueur depuis le
-1er fév. 2000 (RO 2000 513).
-Nouvelle teneur selon le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis
-le 10 mai 2005 (RO 2005 1945).
-
-Semences et plants
-
 Art. 46
-
-916.151.1
 
 Mélanges de semences
 
@@ -2058,6 +2054,12 @@ l’office;
 f.89 le mélange soit homogène.
 2 En dérogation à l’al. 1, let. b:
 
+85
+86
+87
+88
+89
+
 a.
 
 les mélanges de semences de plantes fourragères désignés comme mélanges
@@ -2067,40 +2069,32 @@ que celles citées à l’annexe 1;
 b.
 
 les mélanges de semences destinés à des utilisations autres qu’à des fins
-d’affouragement (comme l’installation de jachères florales, de prairies fleuries et l’engazonnement de pistes de ski) et désignés comme tels peuvent
-contenir des semences d’autres espèces que celles citées à l’annexe 1.
+d’affouragement (comme l’installation de jachères florales, de prairies fleu-
 
-c.90 les mélanges de semences destinés à des utilisations particulières peuvent,
-avec l’autorisation de l’office, contenir des semences d’autres espèces que
-celles citées à l’annexe 1;
-d.91 les mélanges de semences peuvent, avec l’autorisation de l’office, contenir
-des semences des variétés visées à l’art. 29.
-
-86
-87
-88
-89
-90
-91
-
+Nouvelle teneur selon le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le
+10 mai 2005 (RO 2005 1945).
 Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le
 1er juil. 2010 (RO 2010 2763).
-Nouvelle teneur selon le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis
-le 10 mai 2005 (RO 2005 1945).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le
+10 mai 2005 (RO 2005 1945).
 Introduite par le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le 10 mai 2005
 (RO 2005 1945).
 Introduite par le ch. I de l’O du DEFR du 2 mai 2005, en vigueur depuis le 10 mai 2005
 (RO 2005 1945).
-Introduite par le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le 1er juil. 2010
-(RO 2010 2763).
-Introduite par le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le 1er juil. 2010
-(RO 2010 2763).
 
 27
 
 916.151.1
 
-Agriculture
+Production agricole
+
+ries et l’engazonnement de pistes de ski) et désignés comme tels peuvent
+contenir des semences d’autres espèces que celles citées à l’annexe 1.
+c.90 les mélanges de semences destinés à des utilisations particulières peuvent,
+avec l’autorisation de l’office, contenir des semences d’autres espèces que
+celles citées à l’annexe 1;
+d.91 les mélanges de semences peuvent, avec l’autorisation de l’office, contenir
+des semences des variétés visées à l’art. 29.
 
 Section 492
 
@@ -2120,6 +2114,7 @@ comparables aux conditions suisses par l’office.
 la variété ne remplit pas, de toute évidence, les exigences fixées à l’annexe 2.
 Art. 4893
 Art. 49
+Abrogé
 
 Chapitre 3
 
@@ -2134,6 +2129,29 @@ Exécution
 dispositions d’exécution nécessaires.
 2 …94
 
+90
+91
+92
+93
+94
+
+28
+
+Introduite par le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le 1er juil. 2010
+(RO 2010 2763).
+Introduite par le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le 1er juil. 2010
+(RO 2010 2763).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 22 déc. 1999, en vigueur depuis le
+1er fév. 2000 (RO 2000 513).
+Abrogé par le ch. I de l’O du DEFR du 8 mars 2002, avec effet au 1er juin 2002
+(RO 2002 1489).
+Introduit par le ch. I de l’O du DEFR du 8 mars 2002 (RO 2002 1489). Abrogé par le ch. I
+de l’O du DEFR du 7 juin 2010, avec effet au 1er juil. 2010 (RO 2010 2763).
+
+O du DEFR sur les semences et plants
+
+916.151.1
+
 Art. 50a95
 Art. 5196
 
@@ -2141,30 +2159,6 @@ Dispositions transitoires de la modification du 7 juin 2010
 
 Les semences de légumes figurant à l’annexe 1 produites avant le 31 décembre 2010
 peuvent être mises en circulation selon l’ancien droit jusqu’au 31 décembre 2012.
-
-92
-93
-94
-95
-96
-
-28
-
-Nouvelle teneur selon le ch. I de l’O du DEFR du 22 déc. 1999, en vigueur depuis le
-1er fév. 2000 (RO 2000 513).
-Abrogé par le ch. I de l’O du DEFR du 8 mars 2002, avec effet au 1er juin 2002
-(RO 2002 1489).
-Introduit par le ch. I de l’O du DEFR du 8 mars 2002 (RO 2002 1489). Abrogé par le ch. I
-de l’O du DEFR du 7 juin 2010, avec effet au 1er juil. 2010 (RO 2010 2763).
-Introduit par le ch. I de l’O du DEFR du 22 déc. 1999 (RO 2000 513). Abrogé par le ch. I
-de l’O du DEFR du 7 juin 2010, avec effet au 1er juil. 2010 (RO 2010 2763).
-Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le
-1er juil. 2010 (RO 2010 2763).
-
-Semences et plants
-
-916.151.1
-
 Art. 51a97
 Art. 51b98
 Art. 51c99
@@ -2174,10 +2168,16 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
+95
+96
 97
 98
 99
 
+Introduit par le ch. I de l’O du DEFR du 22 déc. 1999 (RO 2000 513). Abrogé par le ch. I
+de l’O du DEFR du 7 juin 2010, avec effet au 1er juil. 2010 (RO 2010 2763).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 7 juin 2010, en vigueur depuis le
+1er juil. 2010 (RO 2010 2763).
 Introduit par le ch. I de l’O du DEFR du 22 déc. 1999 (RO 2000 513). Abrogé par le ch. I
 de l’O du DEFR du 7 juin 2010, avec effet au 1er juil. 2010 (RO 2010 2763).
 Introduit par le ch. I de l’O du DEFR du 8 mars 2002 (RO 2002 1489). Abrogé par le ch. I
@@ -2189,19 +2189,17 @@ de l’O du DEFR du 7 juin 2010, avec effet au 1er juil. 2010 (RO 2010 2763).
 
 916.151.1
 
-Agriculture
+Production agricole
 
 Annexe 1100
 (art. 1, 13, 46)
 
 Liste des genres et des espèces
-Chapitre A:
+Chapitre A
 Genres et espèces pour lesquels un catalogue des variétés
 peut être édicté
 1
-
 Céréales
-
 Avena nuda L.
 Avena sativa L.
 Avena strigasa Schreb.
@@ -2216,6 +2214,28 @@ Triticum durum Desf.
 Triticum spelta L.
 X Triticosecale Wittm. ex.A. Camus
 
+Zea mays L. (partim)
+Sorghum bicolor (L.) Moench x Sorghum
+sudanense (Piper) Stapf
+
+2
+
+Pommes de terre
+
+3
+3.1
+
+Plantes fourragères
+Graminées
+
+Agrostis canina L.
+Agrostis capillaris L. (= A. tenuis Sibth.)
+Agrostis gigantea Roth
+Agrostis stolonifera L.
+100
+
+30
+
 avoine nue
 avoine commune, avoine
 avoine maigre
@@ -2228,40 +2248,28 @@ sorgho du Soudan
 blé tendre
 blé dur
 épeautre
-hybrides résultant du croisement d’une espèce appartenant au genre Triticum avec
-une espèce appartenant au
-genre Secale
-Zea mays L. (partim)
+hybrides résultant du croisement
+d’une espèce appartenant au genre
+Triticum avec une espèce appartenant
+au genre Secale
 maïs
-Sorghum bicolor (L.) Moench x Sorghum sudanense Hybrides résultant du croi(Piper) Stapf
-sement entre Sorghum bicolor et Sorghum sudanense.
+Hybrides résultant du croisement
+entre Sorghum bicolor et Sorghum
+sudanense.
 
-2
+agrostide des chiens ou agrostide
+canine
+agrostide ténue ou agrostide capillaire
+agrostide blanche
+agrostide stolonifère
 
-100
+Mise à jour selon le ch. II des O du DEFR du 22 déc. 1999 (RO 2000 513), du 2 mai 2005
+(RO 2005 1945) et du 7 juin 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2763).
 
-30
+916.151.1
 
-Pommes de terre
+O du DEFR sur les semences et plants
 
-Mise à jour selon le ch. II des O du DEFR du 22 déc. 1999 (RO 2000 513), du
-2 mai 2005 (RO 2005 1945) et du 7 juin 2010, en vigueur depuis le 1er juil. 2010
-(RO 2010 2763).
-
-Semences et plants
-
-3
-
-Plantes fourragères
-
-3.1
-
-Graminées
-
-Agrostis canina L.
-Agrostis capillaris L. (= A. tenuis Sibth.)
-Agrostis gigantea Roth
-Agrostis stolonifera L.
 Alopecurus pratensis L.
 Arrhenatherum elatius (L.)
 P. Beauv. ex J. Presl et C. Presl
@@ -2291,14 +2299,8 @@ Trisetum flavescens (L.) P.Beauv.
 x Festulolium braunii (K. Richt.) A. Camus
 x Festulolium Asch et Graebn.
 
-916.151.1
+3.2
 
-agrostide des chiens ou
-agrostide canine
-agrostide ténue ou agrostide
-capillaire
-agrostide blanche
-agrostide stolonifère
 vulpin des prés
 fromental
 brome cathartique
@@ -2311,13 +2313,11 @@ fétuque ovine
 fétuque des prés
 fétuque rouge
 fétuque durette
-ray-grass d’Italie et raygrass
-Westerworld
+ray-grass d’Italie et raygrass Westerworld
 ray-grass anglais
 ray-grass hybride
 herbe de Harding
-fléole bulbeuse ou fléole de
-Bertoloni
+fléole bulbeuse ou fléole de Bertoloni
 fléole bulbeuse
 fléole des prés
 pâturin annuel
@@ -2327,15 +2327,10 @@ pâturin des prés
 pâturin commun
 avoine jaunâtre
 festulolium
-hybrides résultant du croisement d’une espèce appartenant au genre Festuca avec
-une espèce appartenant au
-genre Lolium
-
-31
-
-916.151.1
-
-3.2
+hybrides résultant du croisement
+d’une espèce appartenant au genre
+Festuca avec une espèce appartenant
+au genre Lolium
 
 Légumineuses
 
@@ -2352,40 +2347,11 @@ Pisum sativum L. (partim)
 Trifolium alexandrinum L.
 Trifolium hybridum L.
 Trifolium incarnatum L.
-Trifolium pratense L.
-Trifolium repens L.
-Trifolium resupinatum L.
-Trigonella foenum-graecum L.
-Vicia faba L. (partim)
-Vicia pannonica Crantz
-Vicia sativa L.
-Vicia villosa Roth
-3.3
-
-chou navet, rutabaga
-chou fourrager
-phacélie
-radis oléifère
-
-Plantes oléagineuses et à fibres
-
-Brassica juncea (L.) Czernj.
-Brassica napus L. (partim)
-Brassica nigra (L.) W.D.J. Koch
-Brassica rapa L. var. silvestris (Lam.) Briggs
-Cannabis sativa L.
-Carthamus tinctorius L.
-Carum carvi L.
-Glycine max. (L.) Merr.
-Helianthus annuus L.
-Linum usitatissimum L.
-32
 
 sainfoin d’Espagne
 lotier corniculé
 lupin blanc
-lupin bleu, lupin à feuilles
-étroites
+lupin bleu, lupin à feuilles étroites
 lupin jaune
 minette
 luzerne
@@ -2395,45 +2361,72 @@ pois fourrager, pois protéagineux
 trèfle d´Alexandrie
 trèfle hybride
 trèfle incarnat
+31
+
+916.151.1
+Trifolium pratense L.
+Trifolium repens L.
+Trifolium resupinatum L.
+Trigonella foenum-graecum L.
+Vicia faba L. (partim)
+Vicia pannonica Crantz
+Vicia sativa L.
+Vicia villosa Roth
+
+3.3
+
 trèfle violet
 trèfle blanc
 trèfle de Perse
 fenugrec
 féverole
-vesce de Pannonie ou vesce
-de Hongrie
+vesce de Pannonie ou vesce de Hongrie
 vesce commune
 vesce velue
 
 Autres espèces de plantes fourragères
 
-Brassica napus L. var. napobrassica (L.) Rchb.
-Brassica oleracea L. convar.acephala (DC) Alef var.
-medullosa Thell + var. viridis L.
+Brassica napus L. var. napobrassica (L.)
+Rchb.
+Brassica oleracea L. convar.acephala (DC)
+Alef var. medullosa Thell + var. viridis L.
 Phacelia tanacetifolia Benth.
 Raphanus sativus L. var. oleiformis Pers.
 
 4
 
-Agriculture
+Production agricole
 
+chou navet, rutabaga
+chou fourrager
+phacélie
+radis oléifère
+
+Plantes oléagineuses et à fibres
+
+Brassica juncea (L.) Czernj.
 moutarde brune
+Brassica napus L. (partim)
 colza
+Brassica nigra (L.) W.D.J. Koch
 moutarde noire
-navette
+Brassica rapa L. var. silvestris (Lam.) Briggs navette
+Cannabis sativa L.
 chanvre
+Carthamus tinctorius L.
 carthame
+Carum carvi L.
 cumin
+Glycine max. (L.) Merr.
 soja
+Helianthus annuus L.
 tournesol
+Linum usitatissimum L.
 lin textile, lin oléagineux
-
-916.151.1
-
-Semences et plants
-
 Papaver somniferum L.
+pavot somnifère
 Sinapis alba L.
+moutarde blanche
 
 5
 
@@ -2443,12 +2436,6 @@ Beta vulgaris L.
 
 6
 
-pavot somnifère
-moutarde blanche
-
-betterave sucrière, betterave
-fourragère
-
 Légumes
 
 Allium cepa L.
@@ -2456,6 +2443,20 @@ Allium cepa L.
 – Groupe aggregatum
 Allium fistulosum L.
 Allium porrum L.
+32
+
+betterave sucrière, betterave
+fourragère
+
+oignon, échalion
+échalote
+ciboule, oignon d’hiver
+poireau
+
+O du DEFR sur les semences et plants
+
+916.151.1
+
 Allium sativum L.
 Allium schoenoprasum L.
 Anthriscus cerefolium (L.) Hoffm.
@@ -2464,62 +2465,52 @@ Asparagus officinalis L.
 Beta vulgaris L.
 Brassica oleracea L.
 
-Brassica rapa L.
-Capsicum annuum L.
-Cichorium endivia L.
-Cichorium intybus L.
-Citrullus lanatus (Thunb.) Matsum. et Nakai
-Cucumis melo L.
-Cucumis sativus L.
-Cucurbita maxima Duchesne
-Cucurbita pepo L.
-Cynara cardunculus L.
-Daucus carota L.
-Foeniculum vulgare Mill.
-Lactuca sativa L.
-Lycopersicon esculentum Mill.
-Petroselinum crispum (Mill.) Nyman ex A. W. Hill
-Phaseolus coccineus L.
-Phaseolus vulgaris L.
-
-oignon, échalion
-échalote
-ciboule, oignon d’hiver
-poireau
 ail
 ciboulette
 cerfeuil
 céleri, céleri-rave
 asperge
 betterave, côte de bette, bette
-chou frisé, chou-fleur, chou
-brocoli, chou de Bruxelles,
-chou de Milan, chou blanc ou
-chou cabus, chou rouge,
-chou-rave
+chou frisé, chou-fleur, chou brocoli,
+chou de Bruxelles, chou de Milan,
+chou blanc ou chou cabus, chou
+rouge, chou-rave
+Brassica rapa L.
 chou de Chine, navet
+Capsicum annuum L.
 poivron
+Cichorium endivia L.
 chicorée frisée, scarole
-chicorée witloof, chicorée à
-larges feuilles ou chicorée
-italienne, chicorée industrielle
-pastèque
+Cichorium intybus L.
+chicorée witloof, chicorée à larges
+feuilles ou chicorée italienne, chicorée
+industrielle
+Citrullus lanatus (Thunb.) Matsum. et Nakai pastèque
+Cucumis melo L.
 melon
+Cucumis sativus L.
 concombre, cornichon
+Cucurbita maxima Duchesne
 potiron
+Cucurbita pepo L.
 courgette
+Cynara cardunculus L.
 artichaut, cardon
+Daucus carota L.
 carotte
+Foeniculum vulgare Mill.
 fenouil
+Lactuca sativa L.
 laitue
+Lycopersicon esculentum Mill.
 tomate
+Petroselinum crispum (Mill.) Nyman ex
 persil
+A. W. Hill
+Phaseolus coccineus L.
 haricot d’Espagne
+Phaseolus vulgaris L.
 haricot nain, haricot à rames
-
-33
-
-916.151.1
 Pisum sativum L. (partim)
 Raphanus sativus L.
 Rheum rhabarbarum L.
@@ -2530,12 +2521,7 @@ Valerianella locusta (L.) Laterr.
 Vicia faba L. (partim)
 Zea mays L. (partim)
 
-34
-
-Agriculture
-
-pois ridé, pois rond,
-mange-tout
+pois ridé, pois rond, mange-tout
 radis, radis noir
 rhubarbe
 scorsonère
@@ -2545,25 +2531,23 @@ mâche
 fève
 maïs doux, maïs à éclater
 
+33
+
 916.151.1
 
-Semences et plants
+Production agricole
 
 Annexe 2101
 (art. 14, 32, 36, 49)
 
 Exigences déterminant la valeur culturale et d’utilisation
-Chapitre A:
+Chapitre A
 Exigences déterminant la valeur culturale et d’utilisation
 pour les céréales
 1
-
 Généralités
-
 1.1
-
 Exigences déterminant la valeur culturale et d’utilisation
-
 La valeur culturale et d’utilisation est jugée satisfaisante si:
 a.
 
@@ -2615,16 +2599,17 @@ pour les essais préliminaires.
 
 101
 
-Mise à jour selon le ch. II des O du DEFR du 22 déc. 1999 (RO 2000 513), du
-2 mai 2005 (RO 2005 1945), du 2 nov. 2006 (RO 2006 5179) et du 7 juin 2010,
-en vigueur depuis le 1er juil. 2010 (RO 2010 2763).
+34
 
-35
+Mise à jour selon le ch. II des O du DEFR du 22 déc. 1999 (RO 2000 513), du 2 mai 2005
+(RO 2005 1945), du 2 nov. 2006 (RO 2006 5179) et du 7 juin 2010, en vigueur depuis le
+1er juil. 2010 (RO 2010 2763).
 
-916.151.1
+O du DEFR sur les semences et plants
+
 1.4
 
-Agriculture
+916.151.1
 
 Calcul de la valeur globale d’une variété
 
@@ -2634,10 +2619,8 @@ catalogue des variétés.
 La valeur globale d’une variété déterminante pour l’enregistrement dans le catalogue
 des variétés est calculée sur la base de la moyenne des résultats des deux années
 d’essais officiels.
-1.4.1
 
-Avoine, orge, seigle, blé, épeautre et triticale
-
+1.4.1 Avoine, orge, seigle, blé, épeautre et triticale
 La valeur globale d’une variété correspond au rendement relatif (rendement de la
 variété testée exprimé en pour-cent du rendement de la moyenne des variétés standard) corrigé en fonction des bonus ou malus obtenus.
 Un bonus est ajouté au rendement relatif si la variété présente une différence par
@@ -2646,13 +2629,12 @@ caractéristique retenue. La valeur des bonus est déterminée par espèce.
 Un malus est soustrait du rendement relatif si la variété présente une différence par
 rapport à la moyenne des standards ou si elle dépasse certaines valeurs limites. Les
 différences nécessaires et les valeurs limites sont définies pour chaque caractéristique retenue. La valeur des malus est déterminée par espèce.
-1.4.2
 
-Maïs
-
+1.4.2 Maïs
 La valeur globale est calculée en fonction d’un indice total. Les formules de calcul
 de l’indice total ainsi que les caractéristiques retenues pour ces calculs sont fixés
 sous le ch. 2.7 du présent chapitre.
+
 1.5
 
 Valeurs globales minimales pour l’enregistrement au catalogue
@@ -2666,8 +2648,6 @@ Blé:
 Epeautre:
 Triticale:
 Maïs:
-
-36
 
 de très bonne qualité boulangère
 de bonne qualité boulangère:
@@ -2688,13 +2668,16 @@ de qualité biscuitière:
 > 103
 
 L’indice total doit atteindre au minimum la valeur de 0 pour
-l’enregistrement d’une variété de maïs au catalogue des variétés.
+l’enregistrement d’une variété de maïs au catalogue des
+variétés.
+
+35
 
 916.151.1
 
-Semences et plants
-
 1.6
+
+Production agricole
 
 Qualité technologique des blés (blé tendre)
 
@@ -2787,65 +2770,39 @@ x10-4J
 
 1
 
-mm
-mm
+2
 
 Unité Brabender
 
-2
-
-Caractéristiques observées, valeurs éliminatoires,
-valeurs des bonus et malus, calcul de l’indice total
+Caractéristiques observées, valeurs éliminatoires, valeurs des
+bonus et malus, calcul de l’indice total
 
 Abréviations:
-abs
-MS
-PCE
-PHL
-PMG
+abs = valeurs absolues
+MS = matière sèche
+PCE = poids de 100 épillets
+PHL = poids à l’hectolitre
+PMG = poids de 1000 grains
+PV = piétin-verse
+rdt = rendement
+rel. = relatif
+S. nodorum = Septoria nodorum
+std = par rapport à la valeur des standards
 
-=
-=
-=
-=
-=
+36
 
-valeurs absolues
-matière sèche
-poids de 100 épillets
-poids à l’hectolitre
-poids de 1000 grains
-
-PV
-=
-rdt
-=
-rel.
-=
-S. nodorum =
-std
-=
-
-piétin-verse
-rendement
-relatif
-Septoria nodorum
-par rapport à la valeur
-des standards
-
-37
+mm
+mm
 
 916.151.1
 
-2.1
+O du DEFR sur les semences et plants
 
-Agriculture
+2.1
 
 Avoine
 
 Caractéristiques observées
-
-Valeurs éliminatoires
 
 unité
 
@@ -2857,7 +2814,7 @@ Verse
 note (1–9)
 Précocité
 épiaison
-std  jours
+std ± jours
 PHL
 kg
 Oidium
@@ -2865,25 +2822,32 @@ note (1–9)
 Protéine
 pour-cent
 
+Valeurs éliminatoires
+
+Différences nécessaires pour
+l’obtention d’un bonus ou d’un
+malus par rapport à la moyenne
+des standards
+
 valeurs retenues
 lors des essais
 préliminaires
 
-2.2
+bonus (+1)
 
-malus
-(–1)
+malus (–1)
 
+< –5 (rdt std)
 > 5 (abs)
 
  2 (std)
 > 5 (std)
 
- –1
- –2
+≤ –1
+≤ –2
 
  +1
- +3
+≥ +3
 
 < 48 (abs)
 > 6 (abs)
@@ -2893,17 +2857,36 @@ malus
  6 (abs)
 < 9 (abs)
 
- +1
- –1
+≥ +1
+≤ –1
 
- –2
+≤ –2
  +1
 
 > 3 (std)
 
- –2
+≤ –2
 
  +2
+
+Caractéristiques principales
+note (1–9)
+Hivernage (avoine
+d’automne)
+Autres observations
+Hauteur plante
+PMG
+Couleur du grain
+Fibre brute
+Rendement en vert:
+– Rdt en semis pur
+– Rdt en mélange
+
+2.2
+
+valeurs retenues
+lors des essais
+d’homologation
 
 cm
 g
@@ -2915,49 +2898,33 @@ Orge
 
 Caractéristiques observées
 
-Valeurs éliminatoires
-
 unité
 
 Caractéristiques principales
-en dt/ha
 Rdt en grain
+en dt/ha
 (15% H2O)
 Verse
 note (1–9)
 Précocité
 épiaison
-std  jours
+std ± jours
 PHL (6 rangs)
 kg
 kg
 PHL (2 rangs)
 Oïdium
 note (1–9)
-
-38
-
-bonus
-(+1)
-
-< –5 (rdt std)
-
-Caractéristiques principales
-Hivernage (avoine
+Helminthosporiose
 note (1–9)
-d’automne)
-Autres observations
-Hauteur plante
-PMG
-Couleur du grain
-Fibre brute
-Rendement en vert:
-– Rdt en semis pur
-– Rdt en mélange
+note (1–9)
+Rhynchosporiose
+Protéine (6 rangs)
+pour-cent
+Protéine (2 rangs)
+pour-cent
 
-valeurs retenues
-lors des essais
-d’homologation
+Valeurs éliminatoires
 
 Différences nécessaires pour
 l’obtention d’un bonus ou d’un
@@ -2968,19 +2935,13 @@ valeurs retenues
 lors des essais
 préliminaires
 
+bonus (+1)
+
+malus (–1)
+
 valeurs retenues
 lors des essais
 d’homologation
-
-Différences nécessaires pour
-l’obtention d’un bonus ou d’un
-malus par rapport à la moyenne
-des standards
-bonus
-(+1)
-
-malus
-(–1)
 
 < –5 (rdt std)
 > 5 (abs)
@@ -2988,42 +2949,56 @@ malus
 > 2 (std)
 > 5 (std)
 
- –1
- –2
+≤ –1
+≤ –2
 
- +1
- +3
+≥ +1
+≥ +3
 
 < 63 (abs)
 < 64 (abs)
 > 6 (abs)
+> 6 (abs)
+> 6 (abs)
+< 9 (abs)
+< 9 (abs)
 
 < 63 (abs)
 < 64 (abs)
  6 (abs)
+ 6 (abs)
+ 6 (abs)
+< 9 (abs)
+< 9 (abs)
 
  +1
  +1
- –1
+≤ –1
+≤ –1
+≤ –1
 
- –2
- –2
+≤ –2
+≤ –2
  +1
+ +1
+ +1
+
+37
 
 916.151.1
 
-Semences et plants
+Production agricole
 
 Caractéristiques observées
 
-Helminthosporiose
-Rhynchosporiose
-Protéine (6 rangs)
-Protéine (2 rangs)
+unité
 
 Valeurs éliminatoires
 
-unité
+Différences nécessaires pour
+l’obtention d’un bonus ou d’un
+malus par rapport à la moyenne
+des standards
 
 valeurs retenues
 lors des essais
@@ -3033,79 +3008,135 @@ valeurs retenues
 lors des essais
 d’homologation
 
-bonus
-(+1)
+bonus (+1)
 
-malus
-(–1)
-
-note (1–9)
-note (1–9)
-pour-cent
-pour-cent
-
->
->
-<
-<
-
- 6 (abs)
- 6 (abs)
-
- –1
- –1
-
- +1
- +1
+malus (–1)
 
 > 2 (std)
 > 2 (std)
 
- –2
- –2
+≤ –2
+≤ –2
 
  +1,5
  +2
 
-6 (abs)
-6 (abs)
-9 (abs)
-9 (abs)
-
 Caractéristiques circonstancielles
 Etat sanitaire général* note (1–9)
-Hivernage
 note (1–9)
+Hivernage
 (orge d’automne)
 Autres observations
 Hauteur plante
 PMG
 Virus
 Fibres brutes
-*
+
+cm
+g
+g/MS
+
+* S’il n’est pas possible de noter l’helminthosporiose, la rhynchosporiose et l’oidium séparément, cette caractéristique devient caractéristique principale.
 
 2.3
+
+Seigle
+
+Caractéristiques observées
+
+unité
+
+Caractéristiques principales
+en dt/ha
+Rdt en grain
+(15% H2O)
+Verse
+note (1–9)
+Précocité
+épiaison
+std ± jours
+PHL
+kg
+Rouille brune
+note (1–9)
+note (1–9)
+Hivernage
+Amylogramme
+unité
+Autres observations
+Hauteur plante
+PMG
+Ergot (Claviceps
+purpurea)
+
+38
+
+cm
+g
+épis attaqués
+par are
+
+Valeurs éliminatoires
 
 Différences nécessaires pour
 l’obtention d’un bonus ou d’un
 malus par rapport à la moyenne
 des standards
 
-< 9 (abs)
-< 9 (abs)
+valeurs retenues
+lors des essais
+préliminaires
 
-cm
-g
-g/MS
+bonus (+1)
 
-S’il n’est pas possible de noter l’helminthosporiose, la rhynchosporiose et l’oidium
-séparément, cette caractéristique devient caractéristique principale.
+malus (–1)
 
-Seigle
+valeurs retenues
+lors des essais
+d’homologation
+
+< –5 (rdt std)
+> –7 (abs)
+
+>
+>
+
+2 (std)
+5 (std)
+
+≤ –1
+≤ –2
+
+ +1
+ +3
+
+< 69 (abs)
+> 6 (abs)
+
+< 69 (abs)
+
+6 (abs)
+>
+2 (std)
+< –100 (std)
+
+ +1
+≤ –1
+≤ –2
+
+≤ –2
+ +1
+ +2
+
+916.151.1
+
+O du DEFR sur les semences et plants
+
+2.4
+
+Blé (blé tendre)
 
 Caractéristiques observées
-
-Valeurs éliminatoires
 
 unité
 
@@ -3117,105 +3148,7 @@ Verse
 note (1–9)
 Précocité
 épiaison
-std  jours
-PHL
-kg
-Rouille brune
-note (1–9)
-note (1–9)
-Hivernage
-unité
-Amylogramme
-Autres observations
-Hauteur plante
-PMG
-Ergot (Claviceps
-purpurea)
-
-valeurs retenues
-lors des essais
-préliminaires
-
-Différences nécessaires pour
-l’obtention d’un bonus ou d’un
-malus par rapport à la moyenne
-des standards
-
-valeurs retenues
-lors des essais
-d’homologation
-
-bonus
-(+1)
-
-malus
-(–1)
-
-2 (std)
-5 (std)
-
- –1
- –2
-
- +1
- +3
-
-69 (abs)
-6 (abs)
->
-2 (std)
-< –100 (std)
-
- +1
- –1
- –2
-
- –2
- +1
- +2
-
-< –5 (rdt std)
-> –7 (abs)
-
->
->
-
-< 69 (abs)
-> 6 (abs)
-
-
-
-<
-
-cm
-g
-épis attaqués
-par are
-
-39
-
-916.151.1
-2.4
-
-Agriculture
-
-Blé (blé tendre)
-
-Caractéristiques observées
-
-Valeurs éliminatoires
-
-unité
-
-Caractéristiques principales
-en dt/ha
-Rdt en grain
-(15 % H2O)
-Verse
-note (1–9)
-Précocité
-épiaison
-std  jours
+std ± jours
 PHL
 kg
 Oidium
@@ -3243,8 +3176,8 @@ pour-cent
 Caractéristiques circonstancielles
 Germination sur pied1 note (1–9)
 note (1–9)
-Hivernage (blés
-d’automne)
+Hivernage
+(blés d’automne)
 note (1-9)
 Rouille noire
 (blés de printemps)
@@ -3255,6 +3188,8 @@ Hauteur plante
 PMG
 Alternativité
 PV
+
+Valeurs éliminatoires
 
 Différences nécessaires pour
 l’obtention d’un bonus ou d’un
@@ -3269,16 +3204,23 @@ valeurs retenues
 lors des essais
 d’homologation
 
-bonus
-(+1,5)
+bonus (+1,5)
+
+malus (–1,5)
 
 > 5 (abs)
 
 >
 >
 
- – 1 (std)  + 1 (std)
- – 2 (std)  + 3 (std)
+2 (std)
+5 (std)
+
+≤ – 1 (std)
+≤ – 2 (std)
+
+ + 1 (std)
+ + 3 (std)
 
 < 72 (abs)
 > 6 (abs)
@@ -3286,22 +3228,50 @@ bonus
 > 6 (abs)
 
 < 72 (abs)
- + 1 (std)  – 2 (std)
- 6 (abs)  3 (abs)  4,5 (abs)
- 6 (abs)  3 (abs)  4,5 (abs)
- 6 (abs)  3 (abs)  4,5 (abs)
-> 25 (std) et  – 15 (std)  + 15 (std)
+ 6 (abs)
+ 6 (abs)
+ 6 (abs)
+> 25 (std) et
 > 125 (abs)
-> 40 (std) et  – 10 (std)  + 20 (std)
+> 40 (std) et
 > 125 (abs)
 > 25 (std)
- – 15 (std)  + 15 (sdt)
 > 7 (abs)
-< 4 (abs)
-> 6 (abs)
 < 20 (abs)
 < 10 (abs)
 impanifiable
+
+ + 1 (std)
+≤ 3 (abs)
+≤ 3 (abs)
+≤ 3 (abs)
+≤ – 15 (std)
+
+≤ – 2 (std)
+≥ 4,5 (abs)
+ 4,5 (abs)
+ 4,5 (abs)
+ + 15 (std)
+
+>
+>
+
+6 (abs)
+2 (std)
+
+≤ – 2 (std)
+≤ – 2 (std)
+
+≥ + 2 (std)
+≥ + 2 (std)
+
+>
+
+7 (abs)
+
+≤ – 2 (std)
+
+≥ + 3 (std)
 
 > 8 (abs)
 < 20 (abs)
@@ -3310,23 +3280,10 @@ impanifiable
 
 > 7 (abs)
 
-2 (std)
-5 (std)
-
->
->
-
-6 (abs)
-2 (std)
-
- – 2 (std)  + 2 (std)
- – 2 (std)  + 2 (std)
-
->
-
-7 (abs)
-
- – 2 (std)  + 3 (std)
+≤ – 10 (std) ≥ + 20 (std)
+≤ – 15 (std) ≥ + 15 (sdt)
+< 4 (abs)
+> 6 (abs)
 
 > 7 (abs)
 
@@ -3336,39 +3293,32 @@ note
 note (1–9)
 
 Remarques:
-1
-caractéristiques non retenues pour les blés fourragers
-2
-caractéristique non retenue pour les blés à biscuits
+1 caractéristiques non retenues pour les blés fourragers
+2 caractéristique non retenue pour les blés à biscuits
 
-40
-
-malus
-(–1,5)
+39
 
 916.151.1
 
-Semences et plants
-
 2.5
+
+Production agricole
 
 Epeautre
 
 Caractéristiques observées
 
-Valeurs éliminatoires
-
 unité
 
 Caractéristiques principales
-en dt/ha
 Rdt en grain
-(15 % H2O)
+en dt/ha
+(15% H2O)
 Verse
 note (1–9)
 Précocité
 épiaison
-std  jours
+std ± jours
 PHL
 kg
 g
@@ -3409,23 +3359,28 @@ cm
 Autres observations
 Hauteur plante
 
-valeurs retenues
-lors des essais
-préliminaires
+40
 
-valeurs retenues
-lors des essais
-d’homologation
+cm
+
+Valeurs éliminatoires
 
 Différences nécessaires pour
 l’obtention d’un bonus ou d’un
 malus par rapport à la moyenne
 des standards
-bonus
-(+1)
 
-malus
-(–1)
+valeurs retenues
+lors des essais
+préliminaires
+
+bonus (+1)
+
+malus (–1)
+
+valeurs retenues
+lors des essais
+d’homologation
 
 < –5 (rdt std)
 > 6 (abs)
@@ -3433,51 +3388,67 @@ malus
 > 2 (std)
 > 5 (std)
 
- –1
- –2
+≤ –1
+≤ –2
 
- +1
- +3
-
-< 36 (abs)
-< 8 (abs)
+≥ +1
+≥ +3
 
 < 36 (abs)
 < 8 (abs)
 
- +1
+< 36 (abs)
+< 8 (abs)
 
- –2
+≥ +1
+
+≤ –2
 
 > 6 (abs)
 > 6 (abs)
 > 6 (abs)
 
- 6 (abs)
- 5 (abs)
- 6 (abs)
+≥ 6 (abs)
+≥ 5 (abs)
+≥ 6 (abs)
+> 25 (std) et
+> 125 (abs)
+> 25 (std)
+> 7 (abs)
+> 3 (std)
+> 2 (std)
+> 2 (std) ou
+≥ 5 (abs)
+< 20 (abs)
+> 45 (abs)
+< 14 (abs) et
+≤ -3 (std)
 
-–1
- –1
- –1
- –15
+≤–1
+≤ –1
+≤ –1
+≤ –15
 
- +1
- +1
- +1
- +15
+≥ +1
+≥ +1
+≥ +1
+≥ +15
 
- –15
+≤ –15
+< 4 (abs)
 
- +15
+≥ +15
+> 6 (abs)
 
-1
+≥1
 
-1
+≤1
 
- –2
+> 2 (std)
 
- +2
+≤ –2
+
+≥ +2
 
 > 8 (abs)
 
@@ -3487,50 +3458,27 @@ malus
 
 > 7 (abs)
 
-> 25 (std) et
-> 125 (abs)
-> 25 (std)
-> 7 (abs)
-> 3 (std)
-> 2 (std)
-> 2 (std) ou
- 5 (abs)
-< 20 (abs)
-> 45 (abs)
-< 14 (abs) et
- -3 (std)
-> 2 (std)
-
-< 4 (abs)
-
-> 6 (abs)
-
-cm
-
-41
-
 916.151.1
-2.6
 
-Agriculture
+O du DEFR sur les semences et plants
+
+2.6
 
 Triticale
 
 Caractéristiques observées
 
-Valeurs éliminatoires
-
 unité
 
 Caractéristiques principales
-en dt/ha
 Rdt en grain
-(15 % H2O)
+en dt/ha
+(15% H2O)
 Verse
 note (1–9)
 Précocité
 épiaison
-std  jours
+std ± jours
 Protéine
 pour-cent
 PHL
@@ -3553,37 +3501,82 @@ Hivernage (triticale note (1–9)
 d’automne)
 Oïdium
 note (1–9)
-Septoria nodorum
 note (1–9)
+Septoria nodorum
 Autres observations
 Hauteur plante
 PMG
 PV
 Fusariose sur épi
 
-valeurs retenues
-lors des essais
-préliminaires
-
-valeurs retenues
-lors des essais
-d’homologation
+Valeurs éliminatoires
 
 Différences nécessaires pour
 l’obtention d’un bonus ou d’un
 malus par rapport à la moyenne
 des standards
-bonus
-(+1)
 
-malus
-(–1)
+valeurs retenues
+lors des essais
+préliminaires
 
- –1
- –2
+bonus (+1)
 
- +1
- +3
+malus (–1)
+
+≤ –1
+≤ –2
+
+≥ +1
+≥ +3
+
+≥ +1 (std)
+≥ +1
+≤ –1
+≤ –1
+≤ –15
+
+≤ –1 (std)
+≤ –2
+≥ +1
+≥ +1
+≥ +15
+
+≤ –15
+< +4 (abs)
+
+≥ +15
+> +6 (abs)
+
+> 7 (abs)
+> 3 (std)
+
+≤ –2
+≤ –2
+
+≥ +2
+≥ +2
+
+> 3 (abs)
+
+≤ –1 (abs)
+
+≥ +4,5 (abs)
+
+Maïs grains
+
+Maïs silo
+
+x
+x
+x
+
+x
+x
+
+valeurs retenues
+lors des essais
+d’homologation
 
 < – 5(rdt std)
 > 5 (abs)
@@ -3596,62 +3589,17 @@ malus
 > 6 (abs)
 
 < 62 (abs)
- 5 (abs)
- 6 (abs)
+≥ 5 (abs)
+≥ 6 (abs)
 > 25 (std) et
 > 125 (abs)
 > 25 (std)
 > 7 (abs)
 
- +1 (std)
- +1
- –1
- –1
- –15
-
- –1 (std)
- –2
- +1
- +1
- +15
-
- –15
-< +4 (abs)
-
- +15
-
-> 7 (abs)
-> 3 (std)
-
- –2
- –2
-
- +2
- +2
-
-> 3 (abs)
-
- –1 (abs)
-
- +4,5 (abs)
-
-Maïs grains
-
-Maïs silo
-
-x
-x
-x
-
-x
-x
-
 > 8 (abs)
 
 > 3 (abs)
 > 7 (abs)
-
-> +6 (abs)
 
 cm
 g
@@ -3659,36 +3607,55 @@ note (1–9)
 note (1–9)
 
 2.7
-
 Maïs
-
-2.7.1
-
-Caractéristiques observées dans le maïs
-
+2.7.1 Caractéristiques observées dans le maïs
 Caractéristiques principales
 Nombre de plantes présentes
 Vigueur au départ (note)
 Rendement en grains (15% H20)
 Rendement en matière sèche (MS) de la plante entière
 Teneur en matière sèche des grains à la récolte
-
-42
-
-x
-x
-
-916.151.1
-
-Semences et plants
-
-Maïs grains
-
 Teneur en matière sèche de la plante entière à la récolte
 Teneur en matière organique digestible (MOD) (g/kg MS)
 
+x
+x
+x
+x
+
+41
+
+916.151.1
+
+Production agricole
+
+Maïs grains
+
 Maïs silo
 
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
 x
 x
 
@@ -3698,33 +3665,6 @@ Verse racinaire à la récolte
 Verse parasitaire à la récolte
 Attaque de charbon
 Attaque de fusariose
-
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-
 Autres observations
 Ancrage des racines (note au test de poussée)
 Hauteur des plantes
@@ -3737,7 +3677,6 @@ Attaque de ravageurs (pyrale, mouche de Frit)
 Maladies du feuillage (rouille, helminthosporiose)
 Date de la floraison des organes femelles
 Teneur en amidon
-2.7.2
 
 x
 x
@@ -3747,37 +3686,33 @@ x
 x
 x
 
-Calcul de l’indice total du maïs grains
-
+2.7.2 Calcul de l’indice total du maïs grains
 Caractéristiques retenues pour le calcul des
 indices
 
 Résultat Valeur
 Facteur de Formule de calcul des indices
-moyenne pondérade la
-des deux tion
-variété
-en examen meilleures
+de la
+moyenne pondéravariété en des deux tion
+examen meilleures
 variétés
 standard
 
 Indice rendement (A)
+rendement en dt/ha de grains à
+15% H20
+
 a1
 
 a2
 
 1,0
 
- (a1  a2)  100  1,0=A
-a2
-
 b1
 
 b2
 
 2,5
-
-(b1 – b2) x 2,5 = B
 
 verse racinaire en végétation (%) c1
 verse racinaire à la récolte (%) c3
@@ -3791,32 +3726,39 @@ c6
 0,75
 0,75
 
-rendement en dt/ha de grains à
-15% H20
+{
+
+(a1  a 2 ) x 100
+} x 1,0  A
+a2
+
 Indice précocité (B)
-teneur en matière sèche
-des grains à la récolte (%)
+teneur en matière sèche des
+grains à la récolte (%)
+
+(b1 – b2) x 2,5 = B
+
 Indice résistance à la verse (C)
+
+42
 
 (c2 – c1) x 0,25
 + (c4 – c3) x 0,75
 + (c6 – c5) x 0,75
-= C
-43
+=C
 
 916.151.1
+
+O du DEFR sur les semences et plants
 
 Caractéristiques retenues pour le calcul des
 indices
 
-Agriculture
-
 Résultat Valeur
 Facteur de Formule de calcul des indices
-moyenne pondérade la
-des deux tion
-variété
-en examen meilleures
+de la
+moyenne pondéravariété en des deux tion
+examen meilleures
 variétés
 standard
 
@@ -3841,7 +3783,7 @@ e2
 
 (d2 – d1) x 0,25
 + (d4 – d3) x 0,25
-= D
+=D
 
 Indice vigueur au départ (E)
 vigueur au départ (note*)
@@ -3849,14 +3791,9 @@ vigueur au départ (note*)
 (e2 – e1) x 0,5 = E
 
 Indice total du maïs grains = A + B + C + D + E
-*
+* note 1 = très bonne, note 9 = très mauvaise
 
-note 1 = très bonne, note 9 = très mauvaise
-
-2.7.3
-
-Calcul de l’indice total du maïs silo
-
+2.7.3 Calcul de l’indice total du maïs silo
 Caractéristiques retenues pour le calcul des
 indices
 
@@ -3872,13 +3809,21 @@ Facteur de Formule de calcul des indices
 pondération
 
 a1
-a3
 
 a2
-a4
 
 0,5
+
+(a1 – a2) x 0,5
+
+a3
+
+a4
+
 0,4
+
++ (a3 – a4) x 0,4
+=A
 
 b1
 
@@ -3898,19 +3843,26 @@ c6
 0,75
 0,75
 
+d1
+
 d2
 
 0,25
 
+(d2 – d1) x 0,25 = D
+
+e1
+
+e2
+
+0,5
+
+(e2 – e1) x 0,5 = E
+
 Indice rendement (A)
-rendement en matière sèche
-de la plante entière (dt/ha)
+rendement en matière sèche de
+la plante entière (dt/ha)
 teneur en MOD (g/kg MS)
-
-(a1 – a2) x 0,5
-+ (a3 – a4) x 0,4
-= A
-
 Indice précocité (B)
 teneur en matière sèche de la
 plante entière (%)
@@ -3921,27 +3873,26 @@ Indice réstance à la verse (C)
 (c2 – c1) x 0,25
 + (c4 – c3) x 0,75
 + (c6 – c5) x 0,75
-= C
+=C
 
 Indice charbon (D)
 attaque de charbon (%)
+Indice vigueur au départ (E)
+vigueur au départ (note*)
 
-44
-
-d1
-
-(d2 – d1) x 0,25 = D
+Indice total du maïs silo = A + B + C + D + E
+43
 
 916.151.1
-
-Semences et plants
 
 Caractéristiques retenues pour le calcul des
 indices
 
+Production agricole
+
 Résultat de Valeur
-moyenne
 la variété
+moyenne
 en examen des deux
 meilleures
 variétés
@@ -3950,33 +3901,14 @@ standard
 Facteur de Formule de calcul des indices
 pondération
 
-e1
+* note 1 = très bonne, note 9 = très mauvaise
 
-0,5
-
-Indice vigueur au départ (E)
-vigueur au départ (note*)
-
-e2
-
-(e2 – e1) x 0,5 = E
-
-Indice total du maïs silo = A + B + C + D + E
-*
-
-note 1 = très bonne, note 9 = très mauvaise
-
-Chapitre B:
+Chapitre B
 Exigences déterminant la valeur culturale et d’utilisation
 pour les pommes de terre
 1
-
 Généralités
-
-1. 1
-
-Valeurs éliminatoires
-
+1. 1 Valeurs éliminatoires
 Des valeurs éliminatoires distinctes sont déterminées pour certaines caractéristiques
 citées au ch. 4 du présent chapitre:
 A.
@@ -3990,9 +3922,6 @@ pour l’évaluation de l’examen officiel de la valeur culturale et d’utilis
 en vue de l’enregistrement des variétés dans le catalogue.
 
 1.2
-
-Calcul de la valeur globale
-
 A.
 
 Une valeur spécifique est calculée pour chaque caractéristique retenue, en
@@ -4008,16 +3937,14 @@ B.
 
 La valeur globale de la variété correspond à la somme des valeurs spécifiques définies à la lettre A.
 
-45
-
-916.151.1
-
 1.3
-
-Caractéristiques observées
-
 A.
 
+44
+
+Calcul de la valeur globale
+
+Caractéristiques observées
 Les caractéristiques déterminantes pour le calcul de la valeur globale sont
 définies au ch. 4 du présent chapitre.
 1. Pour les caractéristiques exprimées en pour-cent ou en indice le résultat
@@ -4025,12 +3952,13 @@ des observations est converti en notes de 1 à 9 selon les valeurs logarithmique
 2. La note relative aux caractéristiques complémentaires est attribuée sur
 la base de l’observation des caractéristiques suivantes: les crevasses, les
 repousses, les excroissances, les viroses légères, l’ombilic vitreux,
+
+916.151.1
+
+O du DEFR sur les semences et plants
+
 l’infection de l’ombilic, la sensibilité au verdissement, la chair spongieuse, vitreuse ou tendre, la coloration des trachéides.
-
 B.
-
-Lors de l’examen de la valeur culturale et d’utilisation, sont également observés: la forme des tubercules, la profondeur des yeux, la régularité des tubercules, la couleur de la chair et de la peau, la longueur des stolons, le
-nombre de tubercules par plantes, le type culinaire, la maturité; ces caractéristiques ne sont pas retenues pour le calcul de la valeur globale.
 
 2
 
@@ -4051,12 +3979,13 @@ Les valeurs globales minimales sont fixées comme suit:
 
 3
 
-46
+4
 
-Agriculture
+Lors de l’examen de la valeur culturale et d’utilisation, sont également observés: la forme des tubercules, la profondeur des yeux, la régularité des tubercules, la couleur de la chair et de la peau, la longueur des stolons, le
+nombre de tubercules par plantes, le type culinaire, la maturité; ces caractéristiques ne sont pas retenues pour le calcul de la valeur globale.
 
-Conditions requises pour l’enregistrement d’une variété
-dans le catalogue national
+Conditions requises pour l’enregistrement d’une variété dans le
+catalogue national
 A.
 
 Une variété est enregistrée dans le catalogue national si:
@@ -4069,14 +3998,8 @@ Les valeurs globales minimales sont fixées comme suit:
 1. 105 pour les variétés destinées à la transformation industrielle;
 2. 120 pour les variétés de consommation.
 
-916.151.1
-
-Semences et plants
-
-4
-
-Valeurs éliminatoires et formule de calcul de la valeur
-spécifique par caractéristique retenue
+Valeurs éliminatoires et formule de calcul de la valeur spécifique
+par caractéristique retenue
 
 Caractéristiques
 
@@ -4115,8 +4038,23 @@ b–a
 1.5
 1.5
 
-Développement et maladies
-de type parasitaire au champ
+Valeur éliminatoire
+
+45
+
+916.151.1
+
+Caractéristiques
+
+Production agricole
+
+Formule
+
+Examen préliminaire
+Coefficient
+
+Développement et maladies de type
+parasitaire au champ
 Régularité à la levée (note)
 Mildiou sur feuillage (note)
 Viroses
@@ -4124,47 +4062,58 @@ Viroses
 – PLRV (%)
 Erwinia (%)
 Pourriture à la récolte (% du poids)
-
-c–a
-c–a
-c–a
-c–a
-c–a
-c–a
-
-1.0
-3.0
-1.0
-1.0
-1.0
-1.0
-
-1.0
-3.0
-1.0
-1.0
-1.0
-1.0
-
 Maladies de type parasitaire après
 conservation (% et indice)
 Mildiou sur tubercule
 Pourriture autre que mildiou
 Mop top ou rattel
 PVYNTN
-– pustule
 Rhizoctone
+– pustule
 – déformant
 Gale
 – commune
 – poudreuse
 – argentée
+Défauts de la chair
+Tache de rouille (% et indice)
+Tache grise (% et indice)
+Cœur creux et cœur noir (% et
+indice)
+Tache plombée (note)
+Noircissement après cuisson
+([note + indice + % indice >30]/3)
+
+Valeur éliminatoire
+
+c–a
+c–a
+
+1.0
+3.0
+
+1.0
+3.0
 
 c–a
 c–a
 c–a
 c–a
-c–a
+
+1.0
+1.0
+1.0
+1.0
+
+> 6.0
+
+1.0
+1.0
+1.0
+1.0
+
+> 6.0
+
 c–a
 c–a
 c–a
@@ -4174,11 +4123,16 @@ c–a
 1.0
 1.0
 1.0
-0.1
+
+> 5.0
+> 5.0
+> 6.0
+> 3.0
+
 1.0
-0.5
 1.0
-0.25
+1.0
+1.0
 
 > 5.0
 > 5.0
@@ -4187,7 +4141,44 @@ c–a
 
 c–a
 c–a
+
+0.1
+1.0
+
+> 5.0
+
+0.1
+1.0
+
+> 5.0
+
 c–a
+c–a
+c–a
+
+0.5
+1.0
+0.25
+
+> 5.0
+
+0.5
+1.0
+0.25
+
+> 5.0
+
+c–a
+c–a
+c–a
+
+1.0
+1.0
+1.0
+
+> 5.0
+> 6.0
+> 5.0
 
 1.0
 1.0
@@ -4203,15 +4194,6 @@ c–a
 0.0
 1.0
 
-Défauts de la chair
-Tache de rouille (% et indice)
-Tache grise (% et indice)
-Cœur creux et cœur noir (% et
-indice)
-Tache plombée (note)
-Noircissement après cuisson
-([note + indice + % indice >30]/3)
-
 Aptitudes à la transformation
 Amidon (%)
 – pour la fabrication de chips
@@ -4224,105 +4206,53 @@ Note pour les variétés destinées à la
 fabrication de frites:
 – aptitude à la fabrication de chips a–d
 – aptitude à la fabrication de frites a–d
-
-> 6.0
-
-> 5.0
-> 5.0
-
-Valeur éliminatoire
-
-> 6.0
-
-1.0
-1.0
-1.0
-1.0
-0.1
-1.0
-0.5
-1.0
-0.25
-
-> 5.0
-> 5.0
-> 6.0
-> 3.0
-
-1.0
-1.0
-1.0
-
-> 5.0
-> 6.0
-> 5.0
-
-> 5.0
-> 5.0
-
-1.0
-1.0
-
-< 15
-<13; > 17
-
-< 15
-<13; > 17
-
-10.0
-0.5
-
-10.0
-0.5
-
-0.5
-10.0
-
-0.5
-10.0
-
-47
-
-916.151.1
-
-Caractéristiques
-
-Agriculture
-
-Formule
-
-Examen préliminaire
-Coefficient
-
-Caractéristiques complémentaires
+Caractéristiques complémentaires c–a
 (Note)
 
-c–a
-
-1.0
+46
 
 Examen officiel
 
 Valeur élimi- Coefficient
 natoire
 
-Valeur éliminatoire
-
+1.0
 1.0
 
-Chapitre C:
+< 15
+<13; > 17
+
+< 15
+<13; > 17
+
+10.0
+0.5
+
+10.0
+0.5
+
+0.5
+10.0
+1.0
+
+0.5
+10.0
+1.0
+
+O du DEFR sur les semences et plants
+
+916.151.1
+
+Chapitre C
 Exigences déterminant la valeur culturale et d’utilisation pour
 les plantes fourragères
 1
-
 Généralités
-
 1.1
-
 Procédure d’examen
-
 Un examen préliminaire n’est réalisé que pour la féverole, le pois protéagineux et le
 lupin.
+
 1.2
 a.
 
@@ -4360,68 +4290,59 @@ b.
 
 pour les essais officiels.
 
-1.3.1
-
-Graminées, légumineuses et autres espèces
-
+1.3.1 Graminées, légumineuses et autres espèces
 La valeur éliminatoire retenue lors des essais officiels pour chaque caractéristique
 importante observée est fixée à –1,5 point par rapport à la moyenne des résultats des
 variétés standards.
-
-48
-
-Semences et plants
-
-916.151.1
-
 Pour le trèfle blanc, la teneur en acide cyanhydrique est éliminatoire lorsque celle-ci
 est supérieure à celle de la variété de référence désignée par l’office.
-1.3.2
 
-Féverole, pois protéagineux et lupin
-
+1.3.2 Féverole, pois protéagineux et lupin
 Les valeurs éliminatoires retenues lors des essais préliminaires sont fixées au tableau
 2 du présent chapitre.
+
 1.4
 
 Valeur globale
 
 La valeur globale est le résultat de l’examen préliminaire et de l’examen officiel.
-Elle doit être plus élevée que la valeur globale minimale pour que la demande d’enregistrement soit acceptée ou que la variété soit enregistrée dans le catalogue des
+Elle doit être plus élevée que la valeur globale minimale pour que la demande d’en47
+
+916.151.1
+
+Production agricole
+
+registrement soit acceptée ou que la variété soit enregistrée dans le catalogue des
 variétés.
 La valeur globale est calculée sur la base des moyennes des résultats des essais.
-1.4.1
 
-Graminées, légumineuses et autres espèces
-
+1.4.1 Graminées, légumineuses et autres espèces
 La valeur globale est calculée pour chaque espèce selon la formule suivante:
 X =
-Y =
-Z =
 
 (somme des notes pour les caractéristiques observées selon la priorité A) x 2
+
+Y =
+
 (somme des notes pour les caractéristiques observées selon la priorité B)
+
+Z =
+
 nombre de notes
 
 La valeur globale de la variété est calculée selon la formule: (X + Y)/Z
-1.4.2
 
-Féverole, pois protéagineux et lupin
-
+1.4.2 Féverole, pois protéagineux et lupin
 La valeur globale d’une variété correspond au rendement relatif corrigé en fonction
 des bonus et malus obtenus. Le rendement relatif correspond au rendement de la
 variété testée exprimé en % de la moyenne des rendements des variétés standard.
 Les bonus et malus constituent des corrections sous forme de points ajoutés ou
 déduits, calculés sur la base de la différence par rapport à la valeur moyenne des
 résultats des variétés standard.
+
 1.5
-
 Caractéristiques observées et notation
-
-1.5.1
-
-Graminées, légumineuses et autres espèces à petites graines
-
+1.5.1 Graminées, légumineuses et autres espèces à petites graines
 a.
 
 Les caractéristiques observées retenues pour le calcul de la valeur globale
@@ -4436,12 +4357,7 @@ moins bonne.
 c.
 
 L’attribution des notes s’effectue sur la base des systèmes de notation suivants:
-
-49
-
-916.151.1
-
-Agriculture
+Note
 
 1. Selon analyse statistique:
 Valeur par rapport à la moyenne de l’essai
@@ -4451,7 +4367,8 @@ Différence positive:
 Egale à la moyenne des standards:
 Différence négative:
 
-Note
+ppds = plus petite différence significative
+48
 
 > ppds (p = 0,01)
 > ppds (p = 0,05)
@@ -4474,17 +4391,17 @@ Note
 8
 9
 
-ppds = plus petite différence significative
+916.151.1
+
+O du DEFR sur les semences et plants
+
 2. Selon notation:
 Force de concurrence
 Note Vigueur à la levée
 (100- part en %)
 Faculté de repousse
-1
-Résistance aux maladies de la variété/10 = indice de
+Résistance aux maladies1 de la variété/10 = indice de
 concurrence
-
-1.5.2
 
 1
 2
@@ -4495,6 +4412,7 @@ concurrence
 7
 8
 9
+1
 
 très bon
 très bon à bon
@@ -4506,53 +4424,47 @@ faible
 faible à très faible
 très faible
 
-1
-
-notation selon les symptômes de maladies
-
 Constitution de
 la feuille
+
+(100 – 90 %) = 10/10 = 1 très fine
+(100 – 80 %) = 20/10 = 2
+3
+4
+5
+6
+7
+8
+(100 – 10 %) = 90/10 = 9 très grossière
 
 Persistance
 Lacunes en % de la
 couverture du sol
 
-(100 – 90 %) = 10/10 = 1 très fine
-0 bis 10
-(100 – 80 %) = 20/10 = 2
+0 à 10
 20
-3
 30
-4
 40
-5
 50
-6
 60
-7
 70
-8
 80
-(100 – 10 %) = 90/10 = 9 très grossière 90 bis 100
+90 à 100
 
-Féverole, pois protéagineux et lupin
+notation selon les symptômes de maladies
 
+1.5.2 Féverole, pois protéagineux et lupin
 Les caractéristiques observées retenues pour le calcul de la valeur globale ainsi que
 les bonus et malus sont fixées au tableau 2 du présent chapitre.
 
 2
-
-Conditions relatives aux demandes d’enregistrement et
-à l’enregistrement d’une variété dans le catalogue
-
 2.1
 
+Conditions relatives aux demandes d’enregistrement et à
+l’enregistrement d’une variété dans le catalogue
 Graminées, légumineuses à petites graines et autres espèces
 
 La variété est enregistrée dans le catalogue des variétés si:
-
-50
-
 a.
 
 pour chaque caractéristique observée la valeur éliminatoire n’est pas atteinte;
@@ -4562,19 +4474,13 @@ b.
 
 sa valeur globale est au moins de 0,2 point meilleure à la moyenne des valeurs globales des variétés standard.
 
-Semences et plants
-
-916.151.1
-
 2.2
 
 Féverole, pois protéagineux et lupin
 
 2.2.1
 
-La demande d’enregistrement est acceptée si les résultats
-de l’examen préliminaire ou du dossier d’admission au catalogue
-d’un pays étranger montrent que:
+La demande d’enregistrement est acceptée si les résultats de l’examen préliminaire ou du dossier d’admission au catalogue d’un pays étranger montrent que:
 
 a.
 
@@ -4598,11 +4504,11 @@ si la valeur globale minimale de 103 est atteinte ou si la valeur globale de la
 variété testée est supérieure de 5 points à la valeur globale de la moins bonne
 des variétés standard.
 
-51
+49
 
 916.151.1
 
-Agriculture
+Production agricole
 
 Tableau 1
 Espèce
@@ -4613,21 +4519,10 @@ Vitesse Impres- Force de Persisd’instal- sion
 concur- tance
 lation
 générale rence
-Faculté
-de
+Faculté de
 repousse
 
 Résistance aux /à la
-Sclérotiniose/
-conditions
-hivernales
-
-Maladies Pourri- Verticil- Anthracfoliaires/ ture des liose/
-nose
-rouilles neiges/ flétrissecondiment
-tions
-bactérien
-hivernales
 
 1!
 
@@ -4657,32 +4552,32 @@ Trèfle d´Alexandrie A
 Trèfle de Perse
 A
 Dactyle aggloméré B
-A
 Fétuque des prés
+A
 Fétuque élevée
 B
+A
 Fétuque rouge
-A
-A
 Fétuque ovine
+A
 Ray-grass Wester- A
 wold
 Ray-grass d’Italie A
 Ray-grass hybride A
 Ray-grass anglais A
-A
 Pâturin des prés
+A
 Fléole des prés
 A
-Vulpin des prés
 A
+Vulpin des prés
 Bromes fourragers A
 Fromental
 B
+B
 Avoine jaunâtre
-B
-B
 Agrostides
+B
 
 B
 B
@@ -4804,7 +4699,16 @@ B
 B
 B
 
-52
+50
+
+Scléro- Maladies Pourri- Verticil- Anthractiniose/ foliaires/ ture des liose/
+nose
+condirouilles neiges/ flétrissetions
+ment
+condihivernales
+tions
+bactérien
+hivernales
 
 B
 B
@@ -4822,31 +4726,10 @@ B
 Digestibilité
 (MOD)
 
-Teneur
-en
+Teneur en Constitution
 matière
 sèche
-
-Constitution
 Tige
-
-1!
-
-1!
-
-2?
-
-2?
-
-1!
-
-A
-
-A
-A
-
-B
-
 Feuille
 
 Résistance à
@@ -4859,7 +4742,7 @@ altitude
 Acide
 cyanhydrique
 
-2!
+1!
 
 2?
 
@@ -4870,6 +4753,23 @@ cyanhydrique
 B
 
 B
+
+2?
+
+2?
+
+1!
+
+A
+
+A
+A
+
+B
+
+1!
+
+2!
 
 A
 
@@ -4936,18 +4836,9 @@ A
 
 916.151.1
 
-Semences et plants
+O du DEFR sur les semences et plants
 
 Espèce
-
-A =
-B =
-1 =
-2 =
-! =
-? =
-
-53
 
 Rendement
 
@@ -4955,21 +4846,10 @@ Vitesse Impres- Force de Persisd’instal- sion
 concur- tance
 lation
 générale rence
-Faculté
-de
+Faculté de
 repousse
 
 Résistance aux /à la
-Sclérotiniose/
-conditions
-hivernales
-
-Maladies Pourri- Verticil- Anthracfoliaires/ ture des liose/
-nose
-rouilles neiges/ flétrissecondiment
-tions
-bactérien
-hivernales
 
 1!
 
@@ -4977,20 +4857,30 @@ hivernales
 
 2?
 
+2!
+
+2!
+
+2!
+
+A = Priorité A: caractéristiques importantes
+B = Priorité B: caractéristiques secondaires
+1 = selon analyse de variance
+2 = selon notation
+! = observation obligatoire
+? = observation pour autant que les conditions le permettent
+
+51
+
+Scléro- Maladies Pourri- Verticil- Anthractiniose/ foliaires/ ture des liose/
+nose
+condirouilles neiges/ flétrissetions
+ment
+condihivernales
+bactérien
+tions
+hivernales
 2?
-
-2!
-
-2!
-
-2!
-
-Priorité A: caractéristiques importantes
-Priorité B: caractéristiques secondaires
-selon analyse de variance
-selon notation
-observation obligatoire
-observation pour autant que les conditions le permettent
 
 2?
 
@@ -5001,14 +4891,10 @@ observation pour autant que les conditions le permettent
 Digestibilité
 (MOD)
 
-Teneur
-en
+Teneur en Constitution
 matière
 sèche
-
-Constitution
 Tige
-
 Feuille
 
 Résistance à
@@ -5025,22 +4911,21 @@ cyanhydrique
 
 1!
 
-1!
-
-2!
-
 2?
 
 2!
 
 !
 
+1!
+
+2!
+
 916.151.1
 
-Agriculture
+Production agricole
 
 Tableau 2
-
 Féverole, pois protéagineux et lupin
 Propriétés
 
@@ -5051,7 +4936,7 @@ Unité
 Caractéristiques principales
 Rendement en grains
 (a/b)*100
-(13 % H2O)
+(13% H2O)
 Poids de 1000 grains:
 – Pois protéagineux et
 b–a
@@ -5063,21 +4948,19 @@ Teneur en protéines
 
 
 
-Maturité (hauteur
-des plantes au moment
-de la récolte)
-Etat sanitaire
-Hivernage des pois
-protéagineux d’automne
-(diminution du nombre
-de plantes)
-
 b
 
 
 
 
-%
+b–a
+Maturité (hauteur des
+plantes au moment de la
+récolte)
+Etat sanitaire
+b–a
+Hivernage des pois protéa- b–a
+gineux d’automne (diminution du nombre de plantes)
 
 Valeurs éliminatoires
 
@@ -5110,22 +4993,11 @@ Malus (–1)
 –30
 –2
 
-g
-g
-%
-
-< –10
-
-b–a
-
 cm
 
 +5
 
 –5
-
-b–a
-b–a
 
 Note
 %
@@ -5135,6 +5007,13 @@ Note
 
 –1
 –10
+
+%
+g
+g
+%
+
+< –10
 
 Caractéristiques secondaires
 Substances inhibitrices des féveroles: bonus de 10 points pour les variétés exemptes de tanin
@@ -5146,37 +5025,38 @@ Chapitre D
 Exigences déterminant la valeur culturale et d’utilisation pour les
 plantes oléagineuses et à fibres
 1
-
 Généralités
-
 L’examen porte sur les cultures oléagineuses de colza d’automne et de printemps, de
 tournesol et de lin, sur les cultures de soja, sur les cultures d’engrais verts de moutarde brune, de moutarde blanche et de navette, ainsi que sur les cultures de chanvre.
-1.1
-a.
 
-54
+1.1
+
+52
 
 Caractéristiques observées
+
+a.
+
 Caractéristiques principales:
 Elles sont observées lors des examens préliminaires et des examens officiels.
-
-Semences et plants
-
-916.151.1
 
 b.
 
 Caractéristiques circonstancielles:
 Elles sont observées pour autant que les conditions le permettent.
 
+O du DEFR sur les semences et plants
+
 c.
+
+1.2
+
+916.151.1
 
 Autres observations:
 Ce sont des informations descriptives complémentaires et l’observation de
 problèmes particuliers. Ces caractéristiques ne sont pas systématiquement
 retenues pour l’examen de la variété.
-
-1.2
 
 Valeurs éliminatoires
 
@@ -5193,6 +5073,7 @@ b.
 pour les examens officiels.
 
 Elles figurent dans les tableaux 1, 2, 3 et 4 du présent chapitre.
+
 1.3
 
 Valeur globale
@@ -5200,6 +5081,7 @@ Valeur globale
 La valeur globale d’une variété est le résultat de l’examen officiel.
 La valeur globale est calculée selon les formules figurant dans les tableaux 1, 2, 3 et
 4 du présent chapitre, en prenant la moyenne des résultats des deux années d’examens officiels.
+
 1.4
 
 Caractéristiques observées et notation
@@ -5208,14 +5090,12 @@ Les caractéristiques observées retenues pour le calcul de la valeur globale so
 fixées dans les tableaux 1, 2, 3 et 4 du présent chapitre.
 
 2
-
-Conditions relatives aux demandes d’enregistrement et
-à l’enregistrement d’une variété dans le catalogue
-
 2.1
 
-La demande d’enregistrement est acceptée si les résultats
-des examens préliminaires ou du dossier d’admission au catalogue
+Conditions relatives aux demandes d’enregistrement et à
+l’enregistrement d’une variété dans le catalogue
+La demande d’enregistrement est acceptée si les résultats des
+examens préliminaires ou du dossier d’admission au catalogue
 d’un pays étranger montrent:
 
 a.
@@ -5240,11 +5120,11 @@ si la valeur globale de 103 est atteinte ou si la valeur globale de la variété
 testée est supérieure de 5 points à la valeur de la moins bonne des variétés
 standard possédant des caractères agronomiques comparables.
 
-55
+53
 
 916.151.1
 
-Agriculture
+Production agricole
 
 Tableau 1
 Colza d’automne, colza de printemps, tournesol et lin oléagineux
@@ -5265,15 +5145,14 @@ b–a
 a–b
 
 Caractéristiques circonstancielles
+b–a
 Verse précoce (D)
+Tolérance à Sclerotinia sclerob–a
+tiorum (E)
 b–a
-b–a
-Tolérance à Sclerotinia
-sclerotiorum (E)
 Tolérance à Phoma lingam (F)
-b–a
-b–a
 Etat sanitaire à la récolte (G)2
+b–a
 Autres caractéristiques
 Précocité à la floraison
 Vigueur fin automne3
@@ -5333,19 +5212,16 @@ b: moyenne des résultats des variétés standard
 Valeur globale du colza d’automne = A + B + C + D + E + F
 Valeur globale du colza de printemps = A + B + C + D
 Valeur globale du tournesol et du lin oléagineux = A + B + C + D + G
-1
-Concerne uniquement le colza
-2
-Concerne uniquement le tournesol et le lin oléagineux
-3
-Concerne uniquement les cultures hivernantes
+1 Concerne uniquement le colza
+2 Concerne uniquement le tournesol et le lin oléagineux
+3 Concerne uniquement les cultures hivernantes
 Note: 1 = très bien, 3 = bien, 5 = suffisant, 7 = mauvais, 9 = très mauvais
 
-56
+54
 
 916.151.1
 
-Semences et plants
+O du DEFR sur les semences et plants
 
 Tableau 2
 Soja
@@ -5406,11 +5282,8 @@ calculées)
 
 cm
 
-a:
-b:
-
-rendement relatif de la variété en examen
-= rendement relatif de référence calculé selon b = mx + c où
+a: rendement relatif de la variété en examen
+b: = rendement relatif de référence calculé selon b = mx + c où
 m = rendement par degré jour supplémentaire (calculé sur la base des variétés standard)
 x = nombre de degrés jour de végétation de la variété en examen
 c = constante (calculée sur la base des variétés standard)
@@ -5420,15 +5293,23 @@ Résultats arrondis à l’unité
 Note: 1 = très bien, 3 = bien, 5 = suffisant, 7 = mauvais, 9 = très mauvais
 Valeur globale = rendement en grains + point(s) de bonification
 
-57
+55
 
 916.151.1
 
-Agriculture
+Production agricole
 
 Tableau 3
 Moutarde brune, moutarde blanche et navette
 Caractéristiques
+
+Caractéristiques principales
+Couverture du sol à la fin de la
+période de végétation (A)
+Résistance à l’hivernage
+(variétés hivernantes) (B)
+Sensibilité à l’hivernage
+(variétés non hivernantes) (B)
 
 Calcul
 
@@ -5438,25 +5319,24 @@ Valeurs éliminatoires
 Examens
 préliminaires
 
-Examens officiels
+Examens
+officiels
 
 < –3
 
 < –3
 
-Caractéristiques principales
-Couverture du sol à la fin de la b–a
-période de végétation (A)
-Résistance à l’hivernage
 b–a
-(variétés hivernantes) (B)
+
+note (1–9)
+
 b–a
-Sensibilité à l’hivernage
-(variétés non hivernantes) (B)
 
 note (1–9)
 
 < –3
+
+b–a
 
 note (1–9)
 
@@ -5483,18 +5363,16 @@ note (1–9)
 
 b–a
 
-note (1–9)
-
 a: résultat de la variété en examen
 b: moyenne des résultats des variétés standard
 Valeur globale = 100 + A + B + C + D
 Note: 1 = très bien, 3 = bien, 5 = suffisant, 7 = mauvais, 9 = très mauvais
 
-58
+56
 
 916.151.1
 
-Semences et plants
+O du DEFR sur les semences et plants
 
 Tableau 4
 Chanvre
@@ -5523,25 +5401,16 @@ note (1–9)
 Note: 1 = très bien, 3 = bien, 5 = suffisant, 7 = mauvais, 9 = très mauvais
 CBD = Cannabidiol
 
-59
-
-916.151.1
-
-Agriculture
-
 Chapitre E
-Exigences déterminant la valeur culturale et d’utilisation pour
-la betterave sucrière et la betterave fourragère
+Exigences déterminant la valeur culturale et d’utilisation pour la
+betterave sucrière et la betterave fourragère
 1
-
 Généralités
-
 1.1
-
 Procédure d’examen
-
 L’examen porte sur les betteraves sucrières tolérantes ou sensibles à la rhizomanie
 ainsi que sur les betteraves fourragères.
+
 1.2
 
 Caractéristiques observées
@@ -5570,6 +5439,7 @@ Valeurs éliminatoires
 Pour qu’une demande d’enregistrement ou que l’enregistrement d’une variété dans
 le catalogue soit accepté, le résultat de l’observation d’une caractéristique ne doit
 pas atteindre la valeur éliminatoire correspondante.
+
 1.4
 
 Valeur globale
@@ -5578,7 +5448,14 @@ La valeur globale est le résultat de l’examen officiel d’une variété.
 La valeur globale est calculée selon les formules figurant dans les tableaux 1 et 2 du
 présent chapitre, en prenant la moyenne des résultats des deux années d’examens
 officiels.
+
+57
+
+916.151.1
+
 1.5
+
+Production agricole
 
 Caractéristiques observées et notation
 
@@ -5586,15 +5463,7 @@ Les caractéristiques observées retenues pour le calcul de la valeur globale ai
 les bonifications sont fixées dans les tableaux 1 et 2 du présent chapitre.
 
 2
-
-Conditions relatives aux demandes d’enregistrement et
-à l’enregistrement d’une variété dans le catalogue
-
 2.1
-
-La demande d’enregistrement est acceptée si les résultats des examens
-réalisés à l’étranger montrent:
-
 a.
 
 que, pour chaque caractéristique, la valeur éliminatoire n’est pas atteinte, et
@@ -5603,13 +5472,14 @@ b.
 
 que, la valeur globale minimale de 100 est atteinte.
 
-60
-
-Semences et plants
-
 2.2
 
-916.151.1
+58
+
+Conditions relatives aux demandes d’enregistrement et à
+l’enregistrement d’une variété dans le catalogue
+La demande d’enregistrement est acceptée si les résultats des
+examens réalisés à l’étranger montrent:
 
 Une variété est enregistrée dans le catalogue des variétés:
 
@@ -5624,24 +5494,14 @@ si la valeur globale de 103 est atteinte ou si la valeur globale de la variété
 testée est supérieure de 5 points à la valeur globale de la moins bonne des
 variétés standard possédant des caractères agronomiques comparables.
 
-61
-
 916.151.1
 
-Agriculture
+O du DEFR sur les semences et plants
 
 Tableau 1
 Betteraves
 A. Betteraves sucrières
 Caractéristiques
-
-Calcul
-
-Unité
-
-Valeurs élimina- Bonification
-toires
-Examens officiels 1pt par niveau d’écart
 
 Caractéristiques principales
 Rendement en sucre raffiné
@@ -5650,6 +5510,8 @@ Teneur en sucre
 Perte raffinage
 Tare terre
 Levée
+
+Calcul
 
 (a/b)*100
 a–b
@@ -5674,14 +5536,24 @@ Na
 Am-N
 Autre caractère agronomique
 (par caractère observé)
-a:
-b:
 
 a–b
 a–b
 a–b
 a–b
 b–a
+
+Unité
+
+Valeurs
+éliminatoires
+
+Bonification
+
+Examens
+préliminaires
+
+1pt par niveau d’écart
 
 %1
 %1
@@ -5704,23 +5576,6 @@ note (1–9)
 >1%
 >5%
 
-%2
-%2
-%2
-%2
-note (1-9)
-
-résultat de la variété en examen
-moyenne des résultats des variétés standard
-1
-Résultats arrondis à l’unité
-2
-Résultats arrondis au dixième
-Note: 1 = très bien, 3 = bien, 5 = suffisant, 7 = mauvais, 9 = très mauvais
-Valeur globale = rendement en sucre raffiné + point(s) de bonification
-
-62
-
 1%
 0.5 %
 –0.5 %
@@ -5729,9 +5584,24 @@ Valeur globale = rendement en sucre raffiné + point(s) de bonification
 1
 1
 
+%2
+%2
+%2
+%2
+note (1-9)
+
+a: résultat de la variété en examen
+b: moyenne des résultats des variétés standard
+1 Résultats arrondis à l’unité
+2 Résultats arrondis au dixième
+Note: 1 = très bien, 3 = bien, 5 = suffisant, 7 = mauvais, 9 = très mauvais
+Valeur globale = rendement en sucre raffiné + point(s) de bonification
+
+59
+
 916.151.1
 
-Semences et plants
+Production agricole
 
 Tableau 2
 B. Betteraves fourragères
@@ -5754,15 +5624,13 @@ b–a
 Récoltabilité (forme des racines) b–a
 Autres caractéristiques
 Teneur en sucre
+a–b
+a–b
 Montée à graines
 Double levée
-Autre caractère agronomique
-(par caractère observé)
-
-a–b
-a–b
 a–
-b–a
+Autre caractère agronomique (par b–a
+caractère observé)
 
 Unité
 
@@ -5780,19 +5648,12 @@ bonus
 Examens
 officiels
 
-bonus
-(+ 1)
+bonus (+ 1)
 
 < 95 %
 
 note (1–9)
 note (1–9)
-
-1%
-1%
-1
-1
-
 %
 %
 %
@@ -5804,11 +5665,16 @@ Résultats arrondis à l’unité
 Note: 1 = très bien, 3 = bien, 5 = suffisant, 7 = mauvais, 9 = très mauvais
 Valeur globale = rendement en matière sèche + point(s) de bonification
 
-63
+60
+
+1%
+1%
+1
+1
 
 916.151.1
 
-Agriculture
+O du DEFR sur les semences et plants
 
 Annexe 3102
 (art. 3 à 5, 7 à 10, 23 et 38)
@@ -5819,9 +5685,7 @@ Chapitre A
 Visite des cultures et exigences auxquelles doivent satisfaire les cultures
 de semences de céréales
 1
-
 Nombre et dates des visites
-
 Les cultures doivent se trouver dans un état de développement propre à permettre un
 examen correct.
 Hybrides et lignées inbred de maïs
@@ -5842,8 +5706,6 @@ Appréciation et tolérances
 Les critères suivants sont appréciés:
 
 102
-
-64
 
 –
 
@@ -5868,16 +5730,18 @@ adventices,
 –
 
 maladies transmissibles par les semences.
-Mise à jour selon le ch. II des O du DEFR du 22 déc. 1999 (RO 2000 513), du
-2 mai 2005 (RO 2005 1945), du 2 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5179) et du 7 juin 2010, en vigueur depuis le 1er juil. 2010
-(RO 2010 2763).
+
+Mise à jour selon le ch. II des O du DEFR du 22 déc. 1999 (RO 2000 513), du 2 mai 2005
+(RO 2005 1945), du 2 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5179) et
+du 7 juin 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2763).
+
+61
 
 916.151.1
 
-Semences et plants
-
 2.1
+
+Production agricole
 
 Etat général
 
@@ -5927,47 +5791,42 @@ La proportion de plantes non conformes à la variété ne doit pas dépasser les
 pourcentages suivants:
 Pour-cent
 
-1.
-
-2.
-
-production de semences
-de base:
-production de semences
-certifiées:
+1. production de semences de base:
 
 lignée inbred
-
-0,1
-
 hybride simple
 variété à pollinisation libre
-composants de variétés
-hybrides
-– lignée inbred
-– hybride simple
-– variété à pollinisation libre
 
 0,1
+0,1
 0,5
+
+2. production de semences certifiées: composants de variétés
+hybrides
+– lignée inbred
 0,2
+– hybride simple
 0,2
-1,0
-
-65
-
-916.151.1
-
-Agriculture
-
+– variété à pollinisation libre 1,0
 b.
+
+62
 
 Pour la production d’hybrides, les normes suivantes doivent être respectées
 pendant la période de fécondation:
-1. Les plantes du composant mâle sont disponibles en quantité suffisante
+
+916.151.1
+
+O du DEFR sur les semences et plants
+
+1.
+2.
+3.
+
+Les plantes du composant mâle sont disponibles en quantité suffisante
 et émettent assez de pollen pendant la période où les plantes du composant femelle présentent des stigmates réceptifs (synchronisation).
-2. En cas de besoin, on procède à l’écimage.
-3. Lorsque 5 % ou davantage de plantes du composant femelle présentent
+En cas de besoin, on procède à l’écimage.
+Lorsque 5 % ou davantage de plantes du composant femelle présentent
 des stigmates réceptifs, le pourcentage de plantes de ce composant qui
 émettent du pollen ne doit pas dépasser
 – 1 % lors d’une visite
@@ -5991,9 +5850,6 @@ pas les caractères typiques de la variété ne doit pas dépasser 0,1 %; la pro
 de la variété ne doit pas dépasser 0,2 %.
 
 Hybrides de seigle et seigle à pollinisation libre
-
-66
-
 a.
 
 Le nombre de plantes non conformes à la variété ne doit pas dépasser:
@@ -6016,10 +5872,6 @@ composant femelle mâle-stérile avec un composant mâle qui restaure la fertili
 spécifique à la variété et ne doit pas dépasser la proportion indiquée par
 l’obtenteur.
 
-916.151.1
-
-Semences et plants
-
 Triticale
 Les variétés autogames de triticale doivent présenter la pureté variétale minimale
 suivante:
@@ -6028,10 +5880,21 @@ Catégorie
 Pureté variétale minimale (en %)
 
 semences de base
+
+99,7
+63
+
+916.151.1
+
+Production agricole
+
+Catégorie
+
+Pureté variétale minimale (en %)
+
 semences certifiées, première reproduction
 semences certifiées, deuxième reproduction
 
-99,7
 99,0
 98,0
 
@@ -6077,13 +5940,6 @@ Distances d’isolement
 
 Les distances d’isolement entre la culture et les sources voisines de pollen pouvant
 entraîner une fécondation indésirable sont les suivantes:
-
-67
-
-916.151.1
-
-Agriculture
-
 Culture
 
 Distance minimale (en m)
@@ -6102,6 +5958,16 @@ semences de base de seigle hybride
 semences certifiées de seigle hybride
 
 500
+
+64
+
+916.151.1
+
+O du DEFR sur les semences et plants
+
+Culture
+
+Distance minimale (en m)
 
 seigle (variétés à pollinisation libre)
 – pour la production de semences de base
@@ -6129,6 +5995,7 @@ hybride, la protection est renforcée par le composant mâle pollinisateur const
 un manteau de protection. Ce manteau doit être supprimé après la floraison.
 Pour l’avoine, l’orge, l’épeautre et le blé tendre, les parcelles voisines réservées à la
 culture de variétés différentes doivent être nettement séparées.
+
 2.4
 
 Espèces de céréales étrangères
@@ -6153,19 +6020,21 @@ nuisibles ou parce que leurs semences se distinguent mal de celles de l’espèc
 Gaillet, ravenelle, vesces
 Le nombre de plantes ne doit pas dépasser 20 par 100 m2 pour chaque espèce.
 Dans certaines circonstances (conditions météorologiques particulières, particularités régionales, méthodes d’exploitation spéciales), la valeur ci-dessus peut être dépassée au maximum de 100 %.
-68
-
-Semences et plants
-
-916.151.1
-
 Folle avoine
 Des cultures d’avoine présentant de la folle avoine ne sont pas acceptées (tolérance
 = 0). Les cultures d’avoine ayant subi une épuration de plantes de folle avoine ne
 sont pas non plus acceptées.
+
+65
+
+916.151.1
+
+Production agricole
+
 Pour les autres espèces, le nombre de panicules de folle avoine présents dans une
 culture ne doit pas dépasser 5 par 10 000 m2 (=1 ha).
 Les cultures présentant de la folle avoine ne peuvent pas être acceptées pour la production de semences de multiplication.
+
 2.6
 
 Maladies transmissibles par les semences
@@ -6200,17 +6069,10 @@ Précédents culturaux
 Sur la surface de multiplication les précédents culturaux ne doivent pas être incompatibles avec la production de semences pour la culture en question. La surface doit
 être suffisamment exempte de végétaux résultant de la culture précédente.
 
-69
-
-916.151.1
-
-Agriculture
-
 Chapitre B
 Exigences auxquelles doivent satisfaire les cultures de plants
 de pommes de terre
 1
-
 Conditions applicables au champ de production
 1.1 Le champ de production doit être exempt de:
 a. Globodera rostochiensis (Wollweber): nématode doré;
@@ -6219,6 +6081,13 @@ c. Ditylenchus destructor Thorne: Maladie vermiculaire de la pomme de
 terre.
 1.2 Les distances d’isolation suivantes doivent être respectées par rapport à un
 voisinage indésirable:
+
+66
+
+916.151.1
+
+O du DEFR sur les semences et plants
+
 Culture inscrite pour
 la production de
 
@@ -6255,9 +6124,7 @@ de plantes virosées1
 50 m
 
 Une culture voisine de pomme de terre n’est pas considérée comme un voisinage
-indésirable si elle est issue d’un lot père de même classe que le lot père de la
-culture à visiter et si elle satisfait aux mêmes normes d’épuration que la culture à
-visiter sur toute la surface comprise dans les limites fixées ci-dessus.
+indésirable si elle est issue d’un lot père de même classe que le lot père de la culture à visiter et si elle satisfait aux mêmes normes d’épuration que la culture à visiter sur toute la surface comprise dans les limites fixées ci-dessus.
 
 1.3 Dans les champs de production de plants de même classe, une distance correspondant à une ligne de plantation d’au moins 60 cm doit être maintenue
 libre entre les variétés. La même distance doit être maintenue entre cultures
@@ -6274,7 +6141,7 @@ Nombre de visites officielles
 
 Le nombre de visites officielles de culture est de:
 
-70
+3
 
 a.
 
@@ -6283,12 +6150,6 @@ a.
 b.
 
 2, pour les cultures destinées à la production de plants de base et certifiés.
-
-916.151.1
-
-Semences et plants
-
-3
 
 Défanage
 
@@ -6304,9 +6165,19 @@ a. Synchytrium endobioticum (Schilbersky) Percival: galle verruqueuse ou
 galle noire;
 b. Clavibacter michiganensis spp. sepedonicus (Spieck. et Kotth.) Skapt.
 et Burkh: bactériose annulaire;
-c. Pseudomonas solanacearum (Smith) Smith: pourriture brune;
-d. mycoplasme du Stolbur: stolbur;
-e. tomato spotted wilt virus: maladie bronzée.
+67
+
+916.151.1
+c.
+d.
+e.
+
+Production agricole
+
+Pseudomonas solanacearum (Smith) Smith: pourriture brune;
+mycoplasme du Stolbur: stolbur;
+tomato spotted wilt virus: maladie bronzée.
+
 4.2 Lors des visites officielles de la culture, les valeurs de tolérance et la note de
 l’état général de la culture ci-dessous ne doivent pas être dépassées:
 Catégorie
@@ -6341,14 +6212,24 @@ SE3
 E
 A
 
+Plantes (en %) atteintes de
 Viroses1 Mildiou
 
-Plantes non Plantes éli- Etat géné-ral
-minées lors de la
-conjambe noire formes3 (en de l’épura- culture4
-tion (en %) (Note)
-et flétrisse- %)
+Plantes
+non conjambe noire formes3
+et flétrisse- (en %)
 ment2
+
+Plantes
+éliminées
+lors de
+l’épuration
+(en %)
+
+Etat général
+de la
+culture4
+(Note)
 
 0
 0
@@ -6374,7 +6255,19 @@ ment2
 0,1
 1
 
-Plantes (en %) atteintes de
+1
+1
+1
+1
+2
+3
+
+5
+5
+5
+5
+5
+5
 
 0
 0
@@ -6400,27 +6293,12 @@ Plantes (en %) atteintes de
 0,02
 0,04
 
-1
-1
-1
-1
-2
-3
-
-5
-5
-5
-5
-5
-5
-
 Sont observés les symptômes des viroses reconnaissables
-Sont considérées comme jambe noire et flétrissement, les maladies bactériennes
-et fongiques (Erwinia spp., Verticillium spp.)
+Sont considérées comme jambe noire et flétrissement, les maladies bactériennes et
+fongiques (Erwinia spp., Verticillium spp.)
 Sont considérées comme plantes non conformes, les plantes de la culture qui ne
 correspondent pas au type variétal et les repousses
-Sont considérés pour l’attribution de cette note la présence d’adventices et le
-développement de la culture (régularité)
+Sont considérés pour l’attribution de cette note la présence d’adventices et le développement de la culture (régularité)
 Les cultures sont notées selon l’échelle suivante:
 1 = très bien
 3 = bien
@@ -6428,20 +6306,15 @@ Les cultures sont notées selon l’échelle suivante:
 7 = mauvais
 9 = très mauvais
 
-71
-
-916.151.1
-
-Agriculture
-
 4.3 Les cultures peuvent être refusées quand il n’est pas possible de détecter
 avec certitude les plantes malades, en raison, par exemple, d’une végétation
-trop luxuriante (fumure azotée organique ou minérale trop élevée), de la grêle, du gel ou de déformations foliaires provoquées par des herbicides ou par
-d’autres traitements chimiques.
+trop luxuriante (fumure azotée organique ou minérale trop élevée), de la
+grêle, du gel ou de déformations foliaires provoquées par des herbicides ou
+par d’autres traitements chimiques.
 
-72
+68
 
-Semences et plants
+O du DEFR sur les semences et plants
 
 916.151.1
 
@@ -6449,9 +6322,7 @@ Chapitre C
 Visite des cultures et exigences auxquelles doivent satisfaire les cultures
 de semences de plantes fourragères
 1
-
 Précédents culturaux
-
 Sur la surface de multiplication les précédents culturaux ne doivent pas être incompatibles avec la production de semences pour la culture en question. La surface doit
 être suffisamment exempte de végétaux résultant de la culture précédente.
 Le nombre minimum d’années sans culture de la même espèce doit être respecté
@@ -6508,13 +6379,7 @@ e.
 
 les maladies transmissibles par les semences.
 
-73
-
-916.151.1
-
 4.1
-
-Agriculture
 
 Etat général
 
@@ -6524,6 +6389,13 @@ Les cultures sont notées selon l’échelle suivante:
 5 = suffisant
 7 = mauvais
 9 = très mauvais
+
+69
+
+916.151.1
+
+Production agricole
+
 Si une note est moins bonne que 5, la parcelle n’est pas admise.
 Les cultures destinées à la production de semences doivent être saines et normalement développées. La présence d’un ou plusieurs des défauts énumérés ci-après peut
 affecter l’appréciation d’autres caractéristiques (p. ex. pureté variétale).
@@ -6554,18 +6426,16 @@ Les cultures doivent être suffisamment authentiques et pures. Les cultures qui 
 correspondent pas à la variété déclarée sont refusées.
 Sont considérées comme impuretés toutes les plantes de la même espèce qui ne correspondent pas au type variétal.
 Nombre maximal de plantes non conformes
+Espèce
+
 Nombre maximal de plantes non conformes par are
 (100 m2)
 Parcelles de production de:
-Espèce
-
 Semences de pré-base et
 de base
 
 Semences certifiées de
 la première reproduction
-
-Lolium et Festulolium spp.
 
 2
 
@@ -6578,6 +6448,8 @@ Poa pratensis
 
 60
 40
+
+Lolium et Festulolium spp.
 
 Graminées (excepté Lolium,
 x Festulolium et Poa spp.)
@@ -6593,25 +6465,19 @@ Vicia spp.)
 
 10
 
-74
-
-916.151.1
-
-Semences et plants
-
 Pureté variétale
 Espèce
 
-Pureté variétale minimale (en %)
-
 Pisum, Vicia spp.1
 Brassica spp.1, Poa pratensis2
-1
-2
 
+70
+
+Pureté variétale minimale (en %)
 Semences de
 Semences certifiées
-pré-base et de base de la première reproduction
+pré-base et de base de la première
+reproduction
 
 Semences certifiées
 de la deuxième
@@ -6625,91 +6491,101 @@ reproduction
 99
 98
 
+916.151.1
+
+O du DEFR sur les semences et plants
+
+Espèce
+
+Pureté variétale minimale (en %)
+Semences de
+Semences certifiées
+pré-base et de base de la première
+reproduction
+
+1
+2
+
+Semences certifiées
+de la deuxième
+reproduction
+
 ne concerne que les espèces de Pisum, Vicia et Brassica spp. mentionnées à l’annexe 1,
 ch. 3.2 et 3.3
 variétés classées en tant que variétés apomictiques monoclonales.
 
 Plantes de repousse
-Nombre maximal de plantes génératives portant des épis par m2
 Espèce
 
-Semences de pré-base et
-de base
-
-Semences certifiées de
-la première reproduction
+Nombre maximal de plantes génératives portant des épis par m2
 
 Légumineuses
 Graminées
 
-0
-0
-
-10
-10
-
 4.3
+
+Semences de pré-base et
+de base
+
+Semences certifiées de la
+première reproduction
+
+0
+0
+
+10
+10
 
 Distances d’isolement
 
-4.3.1
-
-Les distances d’isolement entre la culture et les sources voisines de pollen
+4.3.1 Les distances d’isolement entre la culture et les sources voisines de pollen
 pouvant entraîner une fécondation indésirable sont les suivantes:
-
 Espèce
 
 Parcelles de production de:
-Semences de pré-base et de base
+Semences de pré-base et
+de base
+parcelles plus
+petites que 2 ha
+
+Toutes les espèces (excepté 200 m
+Brassica, Phacelia, Pisum,
+Vicia et Poa pratensis,
+variétés apomictiques monoclonales)
+Brassica et Phacelia spp.
 
 Semences certifiées de la première
 reproduction
 
 parcelles plus
-petites que 2 ha
+parcelles plus
+grandes que 2 ha petites que 2 ha
 
 parcelles plus
 grandes que 2 ha
-
-parcelles plus
-petites que 2 ha
-
-parcelles plus
-grandes que 2 ha
-
-100 m
 
 100 m
 
 50 m
 
-Toutes les espèces
-200 m
-(excepté Brassica, Phacelia, Pisum, Vicia et Poa
-pratensis, variétés apomictiques monoclonales)
-Brassica et Phacelia spp.
-
 400 m
+
+100 m
 
 200 m
 
 Lorsqu’il existe une protection suffisante contre toute pollinisation étrangère indésirable (p. ex. forêt, haie ou floraison asynchrone), ces distances peuvent ne pas être
 respectées.
+4.3.2 Les cultures de production de semences des espèces autogames (Pisum
+sativum, Vicia faba) ou des variétés de Poa pratensis enregistrées comme apomictiques monoclonales doivent être nettement séparées de toute autre culture.
 
-75
+71
 
 916.151.1
 
-Agriculture
-
-4.3.2
-
-Les cultures de production de semences des espèces autogames (Pisum
-sativum, Vicia faba) ou des variétés de Poa pratensis enregistrées comme
-apomictiques monoclonales doivent être nettement séparées de toute autre
-culture.
-
 4.4
+
+Production agricole
 
 Autres espèces indésirables
 
@@ -6732,10 +6608,9 @@ Trifolium, Medicago,
 Meliotus et Lotus spp. (*)
 Cuscuta spp. (cuscute du 0
 trèfle)
-Rumex obtusifolius,
-10 par ha
-Rumex crispus (rumex
-à larges feuilles)
+Rumex obtusifolius, Ru- 10 par ha
+mex crispus (rumex à
+larges feuilles)
 
 20 par are
 
@@ -6752,24 +6627,21 @@ Graminées
 
 autres graminées (**)
 4 par are
-Rumex obtusifolius,
-10 par ha
-Rumex crispus (rumex
-à larges feuilles)
+Rumex obtusifolius, Ru- 10 par ha
+mex crispus (rumex à
+larges feuilles)
 Alopecurus myosuroides 4 par are
 et Bromus spp.
 
 20 par are
 20 par ha
 
-autres Pisum,Vicia spp.
-et Raphanus spp.
+autres Pisum,Vicia spp. et 4 par are
+Raphanus spp.
 
 20 par are
 
 Pisum et Vicia spp.
-
-4 par are
 
 0
 20 par ha
@@ -6787,12 +6659,12 @@ Maladies transmissibles par les semences
 Maladies
 
 Proportion maximale de plantes attaquées
-Semences de pré-base et de base Semences certifiées de la
-première reproduction
+Semences de pré-base et de
+base
 
 Pisum spp.
 
-76
+72
 
 viroses
 fusariose (Fusarium
@@ -6801,10 +6673,13 @@ oxysporum )
 5%
 0%
 
+Semences certifiées de la
+première reproduction
+
 10 %
 0%
 
-Semences et plants
+O du DEFR sur les semences et plants
 
 916.151.1
 
@@ -6812,9 +6687,7 @@ Chapitre D
 Visite des cultures et exigences auxquelles doivent satisfaire les cultures
 de semences de plantes oléagineuses et à fibres
 1
-
 Précédents culturaux
-
 La surface de multiplication ne peut avoir de précédent cultural incompatible avec la
 production de semences pour la culture en question (espèce, variété). Elle doit être
 suffisamment exempte de végétaux résultant de la culture précédente.
@@ -6866,15 +6739,14 @@ Les cultures sont notées selon l’échelle suivante:
 7 = mauvais
 9 = très mauvais
 Si une note est inférieure à 5, la parcelle n’est pas admise.
-
-77
+Les cultures destinées à la production de semences doivent être saines et normalement développées. La présence d’un ou de plusieurs des défauts énumérés ci-après
+peut affecter l’appréciation d’autres caractéristiques (p. ex. pureté variétale).
+73
 
 916.151.1
 
-Agriculture
+Production agricole
 
-Les cultures destinées à la production de semences doivent être saines et normalement développées. La présence d’un ou de plusieurs des défauts énumérés ci-après
-peut affecter l’appréciation d’autres caractéristiques (p. ex. pureté variétale).
 L’attribution de la note tient compte de la possibilité d’apprécier correctement la
 culture et des soins apportés à la culture. La culture est notée en fonction des critères
 suivants:
@@ -6908,12 +6780,25 @@ Sont réputées impures toutes les plantes de la même espèce qui ne correspond
 au type variétal.
 Les cultures de Brassica juncea, Brassica nigra, Cannabis sativa, Carthamus tinctorius, Carum carvi et d’hybrides d’Helianthus annuus et de Brassica napus doivent
 remplir les conditions suivantes:
-Brassica juncea, Brassica nigra, Cannabis sativa, Carthamus tinctorius et
-Carum carvi, à l’exception des hybrides
+Brassica juncea, Brassica nigra, Cannabis sativa, Carthamus tinctorius et Carum
+carvi, à l’exception des hybrides
 Le nombre de plantes de l’espèce en question qui sont reconnaissables comme
 manifestement non conformes à la variété ne peut dépasser:
-– 1 par 30 m2 pour la production de semences de base,
-– 1 par 10 m2 pour la production de semences certifiées.
+
+74
+
+–
+
+1 par 30 m2 pour la production de semences de base,
+
+–
+
+1 par 10 m2 pour la production de semences certifiées.
+
+O du DEFR sur les semences et plants
+
+916.151.1
+
 Hybrides de Helianthus annuus
 Le pourcentage de plantes qui sont reconnaissables comme manifestement non
 conformes à la lignée inbred ou au composant ne peut dépasser:
@@ -6922,26 +6807,17 @@ conformes à la lignée inbred ou au composant ne peut dépasser:
 a. pour la production de semences de base:
 1. lignées inbred
 2. hybrides simples
-– parent mâle, plantes qui ont émis le pollen quand 2 % ou plus
-des plantes femelles présentent des fleurs réceptives
+– parent mâle, plantes qui ont émis le pollen quand 2 % ou plus des
+plantes femelles présentent des fleurs réceptives
 – parent femelle
-78
+b. pour la production de semences certifiées:
+– composant mâle, plantes qui ont émis le pollen quand 5 % ou plus des
+plantes femelles présentent des fleurs réceptives
+– composant femelle
 
 0,2
 0,2
 0,5
-
-Semences et plants
-
-916.151.1
-
-%
-
-b. pour la production de semences certifiées:
-– composant mâle, plantes qui ont émis le pollen quand 5 % ou plus
-des plantes femelles présentent des fleurs réceptives
-– composant femelle
-
 0,5
 1,0
 
@@ -6959,9 +6835,8 @@ peut dépasser 0,5 %;
 c.
 
 pour la production de semences de base, le pourcentage total de plantes du
-composant femelle qui sont reconnaissables comme manifestement non
-conformes au composant et qui ont émis ou émettent du pollen ne peut
-dépasser 0,5 %;
+composant femelle qui sont reconnaissables comme manifestement non conformes au composant et qui ont émis ou émettent du pollen ne peut dépasser
+0,5 %;
 
 d.
 
@@ -6985,51 +6860,61 @@ a. pour la production de semences de base:
 
 b. pour la production de semences certifiées:
 – composant mâle
-– composant femelle
 
 0,3
-1,0
 
 0,1
+
+75
+
+916.151.1
+
+Production agricole
+
+%
+
+– composant femelle
+
+1,0
 
 La stérilité mâle doit être d’au moins 99 % pour la production de semences de base
 et de 98 % pour la production de semences certifiées. Le taux de stérilité mâle est
 estimé par l’examen des fleurs (absence d’anthères fertiles).
+
 3.3
 
 Distances d’isolement
 
 La culture doit respecter les distances suivantes à des sources voisines de pollen qui
 peuvent provoquer une pollinisation étrangère indésirable:
-79
-
-916.151.1
-
-Agriculture
-
 Culture
 
 Distance minimale
 
-Brassica spp. autre que Brassica napus; Cannabis sativa autre
-que le chanvre monoïque; Carthamus tinctorius; Carum carvi;
-Sinapis alba:
+Brassica spp. autre que Brassica napus; Cannabis sativa autre que le
+chanvre monoïque; Carthamus tinctorius; Carum carvi; Sinapis
+alba:
 – pour la production de semences de base
-– pour la production de semences certifiées
-
 400 m
+– pour la production de semences certifiées
 200 m
-
 Brassica napus:
 – pour la production de semences de base de variétés autres
 qu’hybrides
 – pour la production de semences de base d’hybrides
-– pour la production de semences certifiées de variétés
-autres qu’hybrides
+– pour la production de semences certifiées de variétés autres
+qu’hybrides
 – pour la production de semences certifiées d’hybrides
+
+300 m
+
 Cannabis sativa, chanvre monoïque:
 – pour la production de semences de base
 – pour la production de semences certifiées
+
+5000 m
+1000 m
+
 Helianthus annuus:
 – pour la production de semences de base d’hybrides
 – pour la production de semences de base de variétés autres
@@ -7039,15 +6924,14 @@ qu’hybrides
 200 m
 500 m
 100 m
-300 m
-5000 m
-1000 m
+
 1500 m
 750 m
 500 m
 
 Ces distances peuvent ne pas être observées lorsqu’il existe une protection suffisante
 contre toute pollinisation étrangère indésirable.
+
 3.4
 
 Maladies transmissibles par les semences
@@ -7056,6 +6940,12 @@ La présence d’organismes nuisibles réduisant la valeur d’utilisation des s
 doit être aussi faible que possible. Dans le cas de Glycine max., sont notamment
 visés Pseudomonas syringae pv. glycinea, Diaporthe phaseolorum var. caulivora et
 var. sojae, Phialophora gregata et Phytophthora megasperma f. sp. glycinea.
+
+76
+
+O du DEFR sur les semences et plants
+
+916.151.1
 
 Chapitre E
 Visite des cultures et exigences auxquelles doivent satisfaire les cultures
@@ -7068,12 +6958,6 @@ La culture possède suffisamment d’identité et de pureté variétales.
 
 Pour les semences de base, il est procédé à au moins une inspection officielle sur pied. Pour les semences certifiées, il est procédé à au moins une inspection sur pied contrôlée officiellement par sondages sur au moins 20 % des
 cultures de chaque espèce.
-
-80
-
-916.151.1
-
-Semences et plants
 
 3.
 
@@ -7090,24 +6974,40 @@ A.
 
 Beta vulgaris
 1. par rapport à toute source pollinique du genre Beta non
-2.
+incluse ci-dessous
+2. par rapport à des sources de pollen de variétés de la même
 
-3.
+1000 m
 
-B.
+sous-espèce appartenant à un groupe différent de variétés:
+
+– pour les semences de base
+– pour les semences certifiées
+3. par rapport à des sources de pollen de variétés de la même
 
 1000 m
 600 m
-600 m
-300 m
 
-de provoquer une détérioration sérieuse dans les variétés
-des espèces de Brassica:
+sous-espèce appartenant au même groupe de variétés:
+
+B.
+
+– pour les semences de base
+600 m
+– pour les semences certifiées
+300 m
+Les groupes de variétés visés aux n° 2 et 3 sont établis selon la procédure visée à l’art. 46, al. 2.
+Espèces de Brassica
+1. par rapport à des sources de pollen étranger susceptible de
+provoquer une détérioration sérieuse dans les variétés des espèces de Brassica:
 – pour les semences de base
 – pour les semences certifiées
-par rapport à d’autres sources de pollen étranger susceptible de se croiser avec des variétés des espèces de Brassica:
+2. par rapport à d’autres sources de pollen étranger susceptible de
+se croiser avec des variétés des espèces de Brassica:
 – pour les semences de base
 – pour les semences certifiées
+
+C.
 
 1000 m
 600 m
@@ -7120,46 +7020,30 @@ Chicorée industrielle
 1000 m
 
 espèces
-par rapport à d’autres variétés de chicorée industrielle:
+2. par rapport à d’autres variétés de chicorée industrielle:
 – pour les semences de base
 – pour les semences certifiées
 
 600 m
 300 m
 
-2.
+77
+
+916.151.1
+
 D.
 
-1000 m
-
-Les groupes de variétés visés aux n° 2 et 3 sont établis selon la procédure visée à l’art. 46, al. 2.
-Espèces de Brassica
-1. par rapport à des sources de pollen étranger susceptible
-
-2.
-
-C.
-
-incluse ci-dessous
-par rapport à des sources de pollen de variétés de la même
-sous-espèce appartenant à un groupe différent de variétés:
-– pour les semences de base
-– pour les semences certifiées
-par rapport à des sources de pollen de variétés de la même
-sous-espèce appartenant au même groupe de variétés:
-– pour les semences de base
-– pour les semences certifiées
+Production agricole
 
 Autres espèces
 1. par rapport à des sources de pollen étranger susceptible de
-
-2.
-
-provoquer une détérioration sérieuse dans les variétés
-d’autres espèces résultant de la pollinisation croisée:
+provoquer une détérioration sérieuse dans les variétés d’autres
+espèces résultant de la pollinisation croisée:
 – pour les semences de base
 – pour les semences certifiées
-par rapport à d’autres sources de pollen étranger susceptible de se croiser avec des variétés d’autres espèces résultant de la pollinisation croisée:
+2. par rapport à d’autres sources de pollen étranger susceptible de
+se croiser avec des variétés d’autres espèces résultant de la
+pollinisation croisée:
 – pour les semences de base
 – pour les semences certifiées
 
@@ -7169,23 +7053,17 @@ par rapport à d’autres sources de pollen étranger susceptible de se croiser 
 300 m
 100 m
 
-81
-
-916.151.1
-
-Agriculture
-
 Ces distances peuvent ne pas être observées lorsqu’il existe une protection suffisante contre toute pollinisation étrangère indésirable.
 5.
 
-82
+78
 
 La présence de maladies et d’organismes nuisibles, réduisant la valeur
 d’utilisation des semences, n’est tolérée que dans la limite la plus faible possible.
 
 916.151.1
 
-Semences et plants
+O du DEFR sur les semences et plants
 
 Annexe 4103
 (art. 3 à 10, 20, 24, 29, 35, 38, 39 et 42)
@@ -7196,26 +7074,9 @@ Chapitre A
 Echantillonnage, poids des lots et exigences auxquelles doivent
 satisfaire les semences de céréales
 1
-
 Poids des lots et des échantillons
-
 Les poids des lots et des échantillons figurent dans le tableau ci-dessous. Une tolérance de 5 % est admise pour le poids maximum des lots.
 Espèce
-
-avoine, orge, blé tendre, blé dur, épeautre,
-seigle, triticale
-alpiste
-riz
-Sorgho du Soudan
-Sorghum bicolor et Sorghum bicolor x
-Sorhum sudanense
-maïs, semences de base des lignées inbred
-maïs, semences de base (excepté les
-lignées inbred) et semences certifiées
-mélanges de variétés et d’espèces
-autres qu’alpiste et Sorghum spp.
-
-103
 
 Poids maximal Poids minimal Poids minimal des
 des lots
@@ -7227,34 +7088,46 @@ l’analyse de dénombrement des graines
 (g)
 (g)
 
+avoine, orge, blé tendre, blé dur, épeautre,
+seigle, triticale
+alpiste
+riz
+Sorgho du Soudan
+Sorghum bicolor et Sorghum bicolor x Sorhum sudanense
+maïs, semences de base des lignées inbred
+maïs, semences de base (excepté les lignées
+inbred) et semences certifiées
+mélanges de variétés et d’espèces autres
+qu’alpiste et Sorghum spp.
+
 30
-10
-30
-10
 
 1000
+
+500
+
+10
+30
+10
+30
+
 400
 500
 1000
+1000
 
-500
 200
 500
 900
-
-30
-40
-
-1000
-250
-
 900
-250
 
 40
+40
 
+250
 1000
 
+250
 1000
 
 30
@@ -7263,33 +7136,27 @@ l’analyse de dénombrement des graines
 
 500
 
-Mise à jour selon le ch. II des O du DEFR du 22 déc. 1999 (RO 2000 513), du
-2 mai 2005 (RO 2005 1945) et du 7 juin 2010, en vigueur depuis le 1er juil. 2010 (RO
-2010 2763).
-
-83
-
-Ordonnance du DFE sur les semences et plants
-
-RO 2010
-
 2
-
-Exigences auxquelles doivent satisfaire les semences
-
 2.1
 
+Exigences auxquelles doivent satisfaire les semences
 Identité (authenticité) et pureté variétales
 En ce qui concerne l’identité et la pureté variétales, les semences doivent
 satisfaire aux exigences de l’annexe 3. D’une manière générale, l’examen est
 effectué dans le cadre d’une visite (inspection) des cultures.
 Les semences certifiées d’hybrides du seigle ne seront reconnues que lorsqu’un réexamen officiel aura constaté que les semences de base utilisées satisfont aux exigences en matière d’identité et de pureté variétales et de stérilité mâle des porte-graines.
 
-84
+103
+
+Mise à jour selon le ch. II des O du DEFR du 22 déc. 1999 (RO 2000 513), du 2 mai 2005
+(RO 2005 1945), du 7 juin 2010 (RO 2010 2763) et le ch. I de l’O du DEFR du
+18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6419).
+
+79
 
 916.151.1
 
-Semences et plants
+Agriculture
 
 2.2
 
@@ -7299,8 +7166,8 @@ Espèce et catégorie
 
 Faculté Pureté (en Teneur en eau
 (en %)9
-germinati- %)1
-ve
+germina- %)1
+tive
 (en %)
 
 Nombre maximal de graines d’autres espèces par 500 g3
@@ -7374,23 +7241,7 @@ semences certifiées
 98
 98
 
-15
-15
-
-4
-10
-
-Sorghum spp.
-
 80
-
-98
-
-14
-
-0
-
-85
 
 espèces
 Avena fatua,
@@ -7426,6 +7277,11 @@ spp.
 1
 3
 5
+15
+15
+
+4
+10
 
 1
 3
@@ -7447,19 +7303,29 @@ spp.
 
 916.151.1
 
-Agriculture
+Semences et plants
 
 Espèce et catégorie
 
 Faculté Pureté (en Teneur en eau
-germinati- %)1
 (en %)9
-ve
+germina- %)1
+tive
 (en %)
 
 Nombre maximal de graines d’autres espèces par 500 g3
 
 au total
+
+Sorghum spp.
+
+80
+
+98
+
+14
+
+0
 
 triticale
 semences de base
@@ -7488,17 +7354,6 @@ maïs
 0
 
 1
-2
-3
-4
-5
-6
-7
-8
-
-9
-
-86
 
 grains rouges autres
 d’Oryza
@@ -7537,30 +7392,31 @@ spp.
 3
 
 Dans le cas des échantillons non triés, la pureté n’est pas analysée.
-…
-Dans le cas des échantillons non triés, la tolérance est de 30 semences de R. raphanistrum, A. githago, G. aparine ou Vicia spp. au total.
-Pour l’alpiste, le nombre maximal de graines d’autres espèces se réfère à un poids des échantillons de 200 g.
-La tolérance est de 4 sclérotes ou fragments dans le seigle hybride. La présence de 5 sclérotes ou fragments de sclérotes dans un échantillon du poids prescrit
-est considérée comme étant conforme aux normes lorsqu’un deuxième échantillon du même poids ne contient pas plus de 4 sclérotes ou fragments de sclérotes.
-Dans le cas des échantillons non triés, la faculté germinative minimale est de 95 %.
-Un grain d’Avena fatua, d’A. sterilis, d’A. ludoviciana ou de Lolium temulentum dans un échantillon du poids fixé n’est pas considéré comme une impureté si
-un second échantillon du même poids est exempt de graines de ces espèces.
-Une deuxième graine n’est pas considérée comme une impureté si un second échantillon du même poids est exempt de graines d’autres espèces de céréales.
-Pour les variétés de l’espèce Avena sativa, reconnues officiellement comme étant du type «avoine aux grains nus», et pour les variétés de l’espèce Hordeum
+2 …
+3 Dans le cas des échantillons non triés, la tolérance est de 30 semences de R. raphanistrum, A. githago, G. aparine ou Vicia spp. au total. Pour l’alpiste, le nombre
+maximal de graines d’autres espèces se réfère à un poids des échantillons de 200 g.
+4 La tolérance est de 4 sclérotes ou fragments dans le seigle hybride. La présence de 5 sclérotes ou fragments de sclérotes dans un échantillon du poids prescrit est
+considérée comme étant conforme aux normes lorsqu’un deuxième échantillon du même poids ne contient pas plus de 4 sclérotes ou fragments de sclérotes.
+5 Dans le cas des échantillons non triés, la faculté germinative minimale est de 95 %.
+6 Un grain d’Avena fatua, d’A. sterilis, d’A. ludoviciana ou de Lolium temulentum dans un échantillon du poids fixé n’est pas considéré comme une impureté si un
+second échantillon du même poids est exempt de graines de ces espèces.
+7 Une deuxième graine n’est pas considérée comme une impureté si un second échantillon du même poids est exempt de graines d’autres espèces de céréales.
+8 Pour les variétés de l’espèce Avena sativa, reconnues officiellement comme étant du type «avoine aux grains nus», et pour les variétés de l’espèce Hordeum
 vulgare, reconnues officiellement comme étant du type «orge aux grains nus», la faculté germinative minimale est de 75 % des graines pures. C’est pourquoi
 l’étiquette officielle porte l’indication «faculté germinative minimale de 75 %».
-Le taux d’humidité est examiné seulement si l’on soupçonne, lors du prélèvement d’échantillons ou de l’analyse des caractéristiques, que la limite autorisée a
-été dépassée.
+9 Le taux d’humidité est examiné seulement si l’on soupçonne, lors du prélèvement d’échantillons ou de l’analyse des caractéristiques, que la limite autorisée a été
+dépassée.
 
-Semences et plants
+81
 
 916.151.1
 
-Chapitre B
-Conditions auxquelles doivent satisfaire les lots de plants
-de pommes de terre
-1
+Agriculture
 
+Chapitre B
+Exigences auxquelles doivent satisfaire les lots de plants de pommes
+de terre
+1
 Normes de calibrage
 1.1 Le calibre minimum des plants doit être tel qu’ils ne puissent passer au travers d’une maille carrée de:
 a. 25 mm de côté;
@@ -7582,25 +7438,27 @@ b. pourriture sèche ou pourriture humide, dans la mesure où 1 % du poids
 elles ne sont pas causées par Synchytrium endobioticum,
 Clavibacter michiganense spp. sepedonicus ou
 Pseudomonas solanacearum.
-c. défauts externes (p. ex: tubercules difformes ou blessés) 3 % du poids
-d. gale commune: tubercules atteints sur une surface supé- 5 % du poids
-rieure à un tiers
+c. défauts externes (p. ex: tubercules difformes ou blessés)
+3 % du poids
+d. gale commune: tubercules atteints sur une surface
+5 % du poids
+supérieure à un tiers
 e. tolérance totale pour les lettres b à d
 6 % du poids
-f. les lots de plants de pré-base et de base ne doivent pas contenir plus de
-1 pour cent en poids de terre et de substances étrangères et plus de
-0,5 % en poids de tubercules infectés par la pourriture sèche ou humide.
+f. les lots de plants de pré-base et de base ne doivent pas contenir plus de 1
+pour cent en poids de terre et de substances étrangères et plus de 0,5 % en
+poids de tubercules infectés par la pourriture sèche ou humide.
 2.2 Les plants de pommes de terre sont exempts de Globodera rostochiensis,
 Synchytrium endobioticum, Clavibacter michiganense spp. sepedonicus et
 Pseudomonas solanacearum.
+2.3 Lors du contrôle en laboratoire de l’échantillon officiel, les valeurs de tolérance suivantes ne doivent pas être dépassées:
 
-87
+82
 
 916.151.1
 
-Agriculture
+Semences et plants
 
-2.3 Lors du contrôle en laboratoire de l’échantillon officiel, les valeurs de tolérance suivantes ne doivent pas être dépassées:
 Catégorie
 
 Matériel initial
@@ -7618,8 +7476,6 @@ Certifié
 2
 3
 4
-
-88
 
 Classe
 
@@ -7650,9 +7506,9 @@ Erwinia spp.
 0
 0,5
 0,5
-1
-1
-1
+1,1
+1,1
+1,1
 21, 3
 10
 
@@ -7661,7 +7517,7 @@ Erwinia spp.
 0
 0
 0,5
-12
+1,12
 32
 32
 32
@@ -7673,11 +7529,10 @@ Erwinia spp.
 0
 0
 
-Dont au maximum 1 pour cent de virus Y (PVY)
+Dont au maximum 1 % de virus Y (PVY)
 Analyse seulement en cas de nécessité
-La tolérance maximale pour les viroses graves et légères est de 4 %
-Pour les plants de classe F0, F1, F2, F3 et F4, les contrôles portent sur les viroses
-suivantes:
+La tolérance maximale pour les viroses graves et légères est de 4 %.
+Pour les plants de classe F0, F1, F2, F3 et F4, les contrôles portent sur les viroses suivantes:
 – virus de l’enroulement de la pomme de terre (PLRV)
 – virus A de la pomme de terre (PVA)
 – virus M de la pomme de terre (PVM)
@@ -7685,20 +7540,16 @@ suivantes:
 – virus X de la pomme de terre (PVX)
 – virus Y de la pomme de terre (PVY)
 
-916.151.1
-
-Semences et plants
-
 Chapitre C
 Echantillonnage, poids des lots et exigences auxquelles doivent
 satisfaire les semences des plantes fourragères
 1
-
 Poids des lots et des échantillons
-
 Les poids des lots et des échantillons figurent dans le tableau ci-dessous.
 Une tolérance de 5 % est admise pour le poids maximum des lots.
 Espèce
+
+1
 
 Poids maximal
 d’un lot
@@ -7714,12 +7565,9 @@ un lot
 
 Poids minimal des
 échantillons pour
-l’analyse de
-dénombrement des
+l’analyse de dénombrement des
 graines étrangères
 (g)
-
-1
 
 2
 
@@ -7734,6 +7582,61 @@ Agrostis stolonifera
 Agrostis capillaris
 Alopecurus pratensis
 Arrhenatherum elatius
+
+10
+10
+10
+10
+10
+10
+
+50
+50
+50
+50
+100
+200
+
+5
+5
+5
+5
+30
+80
+83
+
+916.151.1
+
+Espèce
+
+Agriculture
+
+Poids maximal
+d’un lot
+
+Poids minimal
+d’un échantillon
+à prélever sur
+un lot
+
+(t)
+
+(g)
+
+Poids minimal des
+échantillons pour
+l’analyse de dénombrement des
+graines étrangères
+(g)
+
+1
+
+2
+
+3
+
+4
+
 Bromus catharticus
 Bromus sitchensis
 Cynodon dactylon
@@ -7781,19 +7684,7 @@ Trisetum flavescens
 10
 10
 10
-10
-10
-10
-10
-10
-10
 
-50
-50
-50
-50
-100
-200
 200
 200
 50
@@ -7818,12 +7709,6 @@ Trisetum flavescens
 50
 50
 
-5
-5
-5
-5
-30
-80
 200
 200
 5
@@ -7848,41 +7733,6 @@ Trisetum flavescens
 5
 5
 
-89
-
-916.151.1
-
-Agriculture
-
-Espèce
-
-Poids maximal
-d’un lot
-
-Poids minimal
-d’un échantillon
-à prélever sur
-un lot
-
-(t)
-
-(g)
-
-Poids minimal des
-échantillons pour
-l’analyse de
-dénombrement des
-graines étrangères
-(g)
-
-1
-
-2
-
-3
-
-4
-
 10
 10
 10
@@ -7900,12 +7750,6 @@ graines étrangères
 10
 10
 10
-10
-10
-25
-20
-25
-20
 
 1000
 400
@@ -7924,12 +7768,6 @@ graines étrangères
 500
 300
 200
-200
-500
-1000
-1000
-1000
-1000
 
 300
 120
@@ -7948,6 +7786,80 @@ graines étrangères
 80
 50
 20
+
+Fabacées (légumineuses)
+Hedysarum coronarium -fruit
+Hedysarum coronarium -semences
+Lotus corniculatus
+Lupinus albus
+Lupinus angustifolius
+Lupinus luteus
+Medicago lupulina
+Medicago sativa
+Medicago x varia
+Onobrychis viciifolia -fruit
+Onobrychis viciifolia -semences
+Pisum sativum
+Trifolium alexandrinum
+Trifolium hybridum
+Trifolium incarnatum
+Trifolium pratense
+Trifolium repens
+84
+
+916.151.1
+
+Semences et plants
+
+Espèce
+
+Poids maximal
+d’un lot
+
+Poids minimal
+d’un échantillon
+à prélever sur
+un lot
+
+(t)
+
+(g)
+
+Poids minimal des
+échantillons pour
+l’analyse de dénombrement des
+graines étrangères
+(g)
+
+1
+
+2
+
+3
+
+4
+
+Trifolium resupinatum
+Trigonella foenum-graecum
+Vicia faba
+Vicia pannonica
+Vicia sativa
+Vicia villosa
+
+10
+10
+25
+20
+25
+20
+
+200
+500
+1000
+1000
+1000
+1000
+
 20
 450
 1000
@@ -7970,53 +7882,23 @@ graines étrangères
 40
 300
 
-Fabacées (légumineuses)
-Hedysarum coronarium -fruit
-Hedysarum coronarium -semences
-Lotus corniculatus
-Lupinus albus
-Lupinus angustifolius
-Lupinus luteus
-Medicago lupulina
-Medicago sativa
-Medicago x varia
-Onobrychis viciifolia -fruit
-Onobrychis viciifolia -semences
-Pisum sativum
-Trifolium alexandrinum
-Trifolium hybridum
-Trifolium incarnatum
-Trifolium pratense
-Trifolium repens
-Trifolium resupinatum
-Trigonella foenum-graecum
-Vicia faba
-Vicia pannonica
-Vicia sativa
-Vicia villosa
 Autres espèces
 Brassica napus var.napobrassica
 Brassica oleracea convar. acephala
 Phacelia tanacetifolia
 Raphanus sativus var. oleiformis
 
-90
-
-Semences et plants
-
 2
 
-916.151.1
-
-Délais de réception des échantillons officiels des semences
-de multiplication
+Délais de réception des échantillons officiels des semences de
+multiplication
 
 Les échantillons de semences de multiplication doivent être livrés au service compétent avant le 15 septembre.
 Les échantillons prélevés dans les lots de multiplication importés doivent être livrés
 munis d’une étiquette officielle ou accompagnés du certificat établi par le service de
 certification du pays d’origine.
 
-91
+85
 
 916.151.1
 
@@ -8050,38 +7932,34 @@ Bromus sitchensis
 Cynodon dactylon
 Dactylis glomerata
 Festuca arundinacea
+Festuca filiformis
+Festuca ovina
+Festuca pratensis
 
-92
+86
 
-Faculté
-germinative
-(en %)
-
-Teneur
+Faculté Teneur
 Pureté
 Teneur
-maximale variétale en eau
-de semen- spécifique (en %)
-ces dures (en %)
+germina- maximale variétale en eau
+tive
+de
+spécifique (en %)
+(en %)
+semences (en %)
+dures
 (en %)
 
 Nombre maximal de graines d’autres espèces dans un échantillon
 en % du poids 3*
 
-Nombre maximal de graines Légende*
-d’autres espèces dans un
-* = voir coméchantillon selon ch. 1,
-mentaires sous
-légende
-colonne 4
-«semences
+Nombre maximal de
+graines d’autres espèces
+dans un échantillon selon
+ch. 1, colonne 4
 (Total par colonne)
-certifiées de la
-première reproduction»
 
 1*
-
-2*
 
 total
 
@@ -8114,6 +7992,9 @@ spp.
 2.0
 1.5
 1.5
+2.0
+2.0
+1.5
 
 1.0
 1.0
@@ -8126,6 +8007,9 @@ spp.
 1.0
 1.0
 1.0
+1.0
+1.0
+1.0
 
 0
 0
@@ -8138,7 +8022,13 @@ spp.
 0
 0
 0
+0
+0
+0
 
+0
+0
+0
 0
 0
 0
@@ -8162,6 +8052,11 @@ spp.
 70
 80
 80
+75
+75
+80
+
+2*
 
 90
 90
@@ -8173,6 +8068,9 @@ spp.
 97
 90
 90
+95
+85
+85
 95
 
 13
@@ -8186,6 +8084,9 @@ spp.
 13
 13
 13
+13
+13
+13
 
 0.3
 0.3
@@ -8198,7 +8099,13 @@ spp.
 0.3
 0.3
 0.5
+0.5
+0.5
+0.5
 
+0.3
+0.3
+0.3
 0.3
 0.3
 0.3
@@ -8222,6 +8129,16 @@ spp.
 2
 5
 5
+5
+5
+5
+
+Légende*
+* = voir commentaires sous
+légende
+«semences
+certifiées de la
+première reproduction»
 
 12
 12
@@ -8234,6 +8151,9 @@ spp.
 12
 12
 12
+12
+12
+12
 
 916.151.1
 
@@ -8241,35 +8161,28 @@ Semences et plants
 
 Espèce
 
-Faculté
-germinative
-(en %)
-
-Teneur
+Faculté Teneur
 Pureté
 Teneur
-maximale variétale en eau
-de semen- spécifique (en %)
-ces dures (en %)
+germina- maximale variétale en eau
+tive
+de
+spécifique (en %)
+(en %)
+semences (en %)
+dures
 (en %)
 
 Nombre maximal de graines d’autres espèces dans un échantillon
 en % du poids 3*
 
-Nombre maximal de graines Légende*
-d’autres espèces dans un
-* = voir coméchantillon selon ch. 1,
-mentaires sous
-colonne 4
-légende
+Nombre maximal de
+graines d’autres espèces
+dans un échantillon selon
+ch. 1, colonne 4
 (Total par colonne)
-«semences
-certifiées de la
-première reproduction»
 
 1*
-
-2*
 
 total
 
@@ -8306,13 +8219,7 @@ spp.
 0
 0
 0
-0
-0
-0
 
-0
-0
-0
 0
 0
 0
@@ -8339,18 +8246,12 @@ spp.
 5
 5
 5
-5
-5
-5
 2
 2
 2
 2
 2
 
-12
-12
-12
 12
 12
 12
@@ -8370,7 +8271,17 @@ spp.
 0
 0
 0
+0
+0
+0
+0
+0
 
+0
+0
+0
+0
+0
 0
 0
 0
@@ -8378,14 +8289,21 @@ spp.
 5
 10
 5
+5
+5
+10
+10
+10
 
 12
 7,13,14
 8,15,16
+8,15,16
+8,15,16
+13,14
+13,14
+13,14
 
-Festuca filiformis
-Festuca ovina
-Festuca pratensis
 Festuca rubra
 Festuca trachyphylla
 x Festulolium
@@ -8402,9 +8320,6 @@ Poa pratensis
 Poa trivialis
 Trisetum flavescens
 
-75
-75
-80
 75
 75
 75
@@ -8425,20 +8340,34 @@ Fabaceae (Leguminosae)
 Hedysarum coronarium
 Lotus corniculatus
 Lupinus albus
+Lupinus angustifolius
+Lupinus luteus
+Medicago lupulina
+Medicago sativa
+Medicago x varia
 
 75
 75
 80
+75
+80
+80
+80
+80
 
-93
+87
+
+2*
 
 30
 40
 20
+20
+20
+20
+40
+40
 
-85
-85
-95
 90
 85
 96
@@ -8470,13 +8399,7 @@ Lupinus albus
 13
 13
 13
-13
-13
-13
 
-2.0
-2.0
-1.5
 1.5
 2.0
 1.5
@@ -8508,14 +8431,21 @@ Lupinus albus
 1.0
 1.0
 1.0
-1.0
-1.0
-1.0
 
 95
 95
 98
+98
+98
+97
+97
+97
 
+11
+11
+11
+11
+11
 11
 11
 11
@@ -8523,10 +8453,20 @@ Lupinus albus
 2.5
 1.8
 0.5
+0.5
+0.5
+1.5
+1.5
+1.5
 
 1.0
 1.0
 0.3
+0.3
+0.3
+1.0
+1.0
+1.0
 
 0.5
 0.5
@@ -8534,9 +8474,6 @@ Lupinus albus
 0.5
 0.5
 0.5
-0.5
-0.5
-0.5
 0.3
 0.3
 0.3
@@ -8568,6 +8505,15 @@ Lupinus albus
 0.3
 0.3
 0.3
+0.3
+0.3
+
+Légende*
+* = voir commentaires sous
+légende
+«semences
+certifiées de la
+première reproduction»
 
 916.151.1
 
@@ -8575,61 +8521,6 @@ Agriculture
 
 Espèce
 
-Faculté
-germinative
-(en %)
-
-Teneur
-Pureté
-Teneur
-maximale variétale en eau
-de semen- spécifique (en %)
-ces dures (en %)
-(en %)
-
-Nombre maximal de graines d’autres espèces dans un échantillon
-en % du poids 3*
-
-Nombre maximal de graines Légende*
-* = voir comd’autres espèces dans un
-mentaires sous
-échantillon selon ch. 1,
-légende
-colonne 4
-«semences
-(Total par colonne)
-certifiées de la
-première reproduction»
-
-1*
-
-2*
-
-total
-
-une
-Agropyron Alopecurus Melilotus Raphanus Sinapis
-seule repens
-myosuspp.
-raphanis- arvensis
-espèce
-roides
-trum
-
-Avena
-fatua
-4*
-
-Cuscuta Rumex
-spp.
-spp.
-5*
-
-Lupinus angustifolius
-Lupinus luteus
-Medicago lupulina
-Medicago sativa
-Medicago x varia
 Onobrychis viciifolia
 Pisum sativum
 Trifolium alexandrinum
@@ -8643,270 +8534,37 @@ Vicia faba
 Vicia pannonica
 Vicia sativa
 Vicia villosa
-
-75
-80
-80
-80
-80
-75
-80
-80
-80
-75
-80
-80
-80
-80
-80
-85
-85
-85
-
-20
-20
-20
-40
-40
-20
-
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-
-5
-5
-10
-10
-10
-5
-5
-10
-10
-10
-10
-10
-10
-5
-5
-5
-5
-5
-
-8,15,16
-8,15,16
-13,14
-13,14
-13,14
-
 Autres espèces
 Brassica napus
 var.napobrassica
+Brassica oleracea convar.
+acephala
+Phacelia tanacetifolia
+Raphanus sativus var.
+oleiformis
 
-80
+88
 
-0
-
-0
-
-5
-
-12
-
-94
-
-20
-20
-20
-20
-40
-20
-5
-20
-20
-20
-
-98
-98
-97
-97
-97
-95
-98
-97
-97
-97
-97
-97
-97
-95
-98
-98
-98
-98
-
-11
-11
-11
-11
-11
-11
-15
-11
-11
-11
-11
-11
-11
-11
-15
-15
-15
-15
-
-0.5
-0.5
-1.5
-1.5
-1.5
-2.5
-0.5
-1.5
-1.5
-1.5
-1.5
-1.5
-1.5
-1.0
-0.5
-1.0
-1.0
-1.0
-
-0.3
-0.3
-1.0
-1.0
-1.0
-1.0
-0.3
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-0.5
-0.3
-0.5
-0.5
-0.5
-
-98
-
-11
-
-1.0
-
-0.5
-
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-
-0.3
-
-13,14
-13,14
-13,14
-13,14
-13,14
-13,14
-8
-8
-8
-
-916.151.1
-
-Semences et plants
-
-Espèce
-
-Faculté
-germinative
-(en %)
-
-Teneur
+Faculté Teneur
 Pureté
 Teneur
-maximale variétale en eau
-de semen- spécifique (en %)
-ces dures (en %)
+germina- maximale variétale en eau
+tive
+de
+spécifique (en %)
+(en %)
+semences (en %)
+dures
 (en %)
 
 Nombre maximal de graines d’autres espèces dans un échantillon
 en % du poids 3*
 
-Nombre maximal de graines Légende*
-d’autres espèces dans un
-* = voir coméchantillon selon ch. 1,
-mentaires sous
-colonne 4
-légende
+Nombre maximal de
+graines d’autres espèces
+dans un échantillon selon
+ch. 1, colonne 4
 (Total par colonne)
-«semences
-certifiées de la
-première reproduction»
 
 1*
 
@@ -8932,15 +8590,147 @@ spp.
 spp.
 5*
 
-Brassica oleracea convar.
 75
-acephala
-Phacelia tanacetifolia
 80
-Raphanus sativus var. oleifor- 80
-mis
+80
+80
+75
+80
+80
+80
+80
+80
+85
+85
+85
+
+20
+
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+5
+5
+10
+10
+10
+10
+10
+10
+5
+5
+5
+5
+5
+
+8
+8
+8
 
 95
+98
+97
+97
+97
+97
+97
+97
+95
+98
+98
+98
+98
+
+11
+15
+11
+11
+11
+11
+11
+11
+11
+15
+15
+15
+15
+
+2.5
+0.5
+1.5
+1.5
+1.5
+1.5
+1.5
+1.5
+1.0
+0.5
+1.0
+1.0
+1.0
+
+1.0
+0.3
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+0.5
+0.3
+0.5
+0.5
+0.5
+
+80
+
+98
+
+11
+
+1.0
+
+0.5
+
+0.3
+
+0.3
+
+0
+
+0
+
+5
+
+12
+
+75
 
 98
 
@@ -8959,6 +8749,11 @@ mis
 0
 
 10
+
+12
+
+80
+80
 
 96
 97
@@ -8984,12 +8779,50 @@ mis
 
 5
 
+20
+20
+20
+20
+40
+20
+5
+20
+20
+20
+
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+
+Légende*
+* = voir commentaires sous
+légende
+«semences
+certifiées de la
+première reproduction»
+
+13,14
+13,14
+13,14
+13,14
+13,14
+13,14
+
 12
-12
+
+Semences et plants
 
 916.151.1
-
-Agriculture
 
 Légende des normes relatives aux semences certifiées de la première reproduction
 1 Toutes les graines fraîches et saines non germées après prétraitement sont considérées
@@ -9032,11 +8865,11 @@ celles de lupin amer ne dépasse pas 2,5 %.
 17 Le taux d’humidité est examiné seulement si l’on soupçonne, lors du prélèvement
 d’échantillons ou de l’analyse des caractéristiques, que la limite autorisée a été dépassée.
 
-96
+89
 
 916.151.1
 
-Semences et plants
+Agriculture
 
 3.3
 
@@ -9064,8 +8897,9 @@ Festuca trachyphylla
 x Festulolium
 Lolium multiflorum
 Lolium perenne
+Lolium x boucheanum
 
-97
+90
 
 Faculté
 germinative
@@ -9099,6 +8933,7 @@ de semences dures
 75
 75
 80
+75
 
 Pureté
 Teneur en
@@ -9125,7 +8960,9 @@ spécifique (en %)
 96
 96
 96
+96
 
+13
 13
 13
 13
@@ -9174,15 +9011,19 @@ poids
 0.3
 0.3
 0.3
+0.3
 
 une seule
 espèce
 
-Rumex spp.Agropyron Alopecurus Melilotus Avena
+Rumex
+spp.
+5*
+
+Agropyron Alopecurus Melilotus Avena
 repens
 myosuspp.
 fatua
-5*
 roides
 4*
 
@@ -9208,6 +9049,7 @@ spp.
 20
 20
 20
+20
 
 1
 1
@@ -9228,6 +9070,28 @@ spp.
 2
 2
 2
+2
+
+1
+1
+1
+1
+5
+5
+5
+5
+1
+5
+5
+5
+5
+5
+5
+5
+5
+5
+5
+5
 
 0
 0
@@ -9264,30 +9128,12 @@ spp.
 0
 0
 0
-
-0
-0
 0
 
-1
-1
-1
-1
-5
-5
-5
-5
-1
-5
-5
-5
-5
-5
-5
-5
-5
-5
-5
+0
+0
+0
+0
 
 1
 1
@@ -9298,6 +9144,7 @@ spp.
 5
 5
 1
+5
 5
 5
 5
@@ -9331,10 +9178,11 @@ base»
 6
 6
 6
+6
 
 916.151.1
 
-Agriculture
+Semences et plants
 
 Espèce
 
@@ -9351,7 +9199,6 @@ de semences dures
 
 2*
 
-Lolium x boucheanum
 Phalaris aquatica
 Phleum bertolonii
 Phleum pratense
@@ -9362,7 +9209,6 @@ Poa pratensis
 Poa trivialis
 Trisetum flavescens
 
-75
 75
 80
 80
@@ -9387,6 +9233,7 @@ Pisum sativum
 Trifolium alexandrinum
 Trifolium hybridum
 Trifolium incarnatum
+Trifolium pratense
 
 75
 75
@@ -9401,8 +9248,9 @@ Trifolium incarnatum
 80
 80
 75
+80
 
-98
+91
 
 30
 40
@@ -9412,6 +9260,7 @@ Trifolium incarnatum
 20
 40
 40
+20
 20
 20
 20
@@ -9434,17 +9283,54 @@ poids
 une seule
 espèce
 
-Rumex spp.Agropyron Alopecurus Melilotus Avena
+Rumex
+spp.
+5*
+
+Agropyron Alopecurus Melilotus Avena
 repens
 myosuspp.
 fatua
-5*
 roides
 4*
 
 Cuscuta
 spp.
 
+5
+1
+1
+1
+1
+1
+1
+1
+1
+
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+0
+0
+0
+0
 0
 0
 0
@@ -9466,36 +9352,11 @@ spp.
 0
 0
 0
-
-0
-0
-0
-0
-0
-0
-0
-0
-0
 0
 0
 0
 0
 
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-
-96
 96
 96
 96
@@ -9515,9 +9376,7 @@ spp.
 13
 13
 13
-13
 
-0.3
 0.3
 0.3
 0.3
@@ -9537,9 +9396,7 @@ spp.
 20
 20
 20
-20
 
-2
 2
 2
 2
@@ -9560,6 +9417,7 @@ spp.
 97
 95
 98
+97
 97
 97
 97
@@ -9577,6 +9435,7 @@ spp.
 11
 11
 11
+11
 
 0.3
 0.3
@@ -9591,7 +9450,9 @@ spp.
 0.3
 0.3
 0.3
+0.3
 
+20
 20
 20
 20
@@ -9619,9 +9480,9 @@ spp.
 3
 3
 3
+5
 
 5
-5
 1
 1
 1
@@ -9630,17 +9491,7 @@ spp.
 1
 1
 1
-
-5
-5
-1
-1
-1
-1
-1
-1
-1
-1
+0
 0
 0
 0
@@ -9661,8 +9512,6 @@ légende
 «semences de
 prébase et de
 base»
-
-6
 
 7
 7
@@ -9681,14 +9530,14 @@ base»
 9,12
 9,12
 9,12
+9,12
 
 916.151.1
 
-Semences et plants
+Agriculture
 
 Espèce
 
-Trifolium pratense
 Trifolium repens
 Trifolium resupinatum
 Trigonella foenum-graecum
@@ -9701,9 +9550,10 @@ Brassica napus var. napobrassica
 Brassica oleracea convar.
 acephala
 Phacelia tanacetifolia
-Raphanus sativus var. oleiformis
+Raphanus sativus var.
+oleiformis
 
-99
+92
 
 Faculté
 germinative
@@ -9722,12 +9572,10 @@ de semences dures
 80
 80
 80
-80
 85
 85
 85
 
-20
 40
 20
 
@@ -9748,36 +9596,10 @@ poids
 une seule
 espèce
 
-Rumex spp.Agropyron Alopecurus Melilotus Avena
-repens
-myosuspp.
-fatua
-5*
-roides
-4*
-
-Cuscuta
+Rumex
 spp.
+5*
 
-0
-0
-0
-0
-0
-0
-0
-0
-
-0
-0
-0
-0
-0
-0
-0
-0
-
-97
 97
 97
 95
@@ -9789,13 +9611,11 @@ spp.
 11
 11
 11
-11
 15
 15
 15
 15
 
-0.3
 0.3
 0.3
 0.3
@@ -9811,9 +9631,7 @@ spp.
 20
 20
 20
-20
 
-5
 5
 3
 2
@@ -9832,12 +9650,6 @@ spp.
 
 20
 
-2
-
-0
-
-0
-
 75
 
 98
@@ -9845,14 +9657,6 @@ spp.
 11
 
 0.3
-
-20
-
-3
-
-0
-
-0
 
 80
 80
@@ -9866,23 +9670,18 @@ spp.
 0.3
 0.3
 
-20
-20
-
-2
-
-0
-0
-
-0
-0
-
 5
 20
 20
 20
 
-0
+Agropyron Alopecurus Melilotus Avena
+repens
+myosuspp.
+fatua
+roides
+4*
+
 0
 0
 0
@@ -9898,13 +9697,56 @@ légende
 prébase et de
 base»
 
-9,12
+Cuscuta
+spp.
+
+0
+0
+0
+0
+0
+0
+0
+
+0
+0
+0
+0
+0
+0
+0
+
+2
+
+0
+
+0
+
+20
+
+3
+
+0
+
+0
+
+20
+20
+
+2
+
+0
+0
+
+0
+0
+
 9, 12
 9,12
 
-916.151.1
+Semences et plants
 
-Agriculture
+916.151.1
 
 Légende des normes relatives aux semences de prébase et de base
 1 Toutes les graines fraîches et saines non germées après prétraitement sont considérées
@@ -9936,11 +9778,11 @@ double du poids prescrit.
 14 Le taux d’humidité est examiné seulement si l’on soupçonne, lors du prélèvement
 d’échantillons ou de l’analyse des caractéristiques, que la limite autorisée a été dépassée.
 
-100
+93
 
 916.151.1
 
-Semences et plants
+Agriculture
 
 3.4
 
@@ -9957,8 +9799,7 @@ Faculté
 germinative
 (en %)
 
-Teneur
-Pureté
+Teneur Pureté
 Teneur
 maximale variétale en eau
 de
@@ -9967,8 +9808,10 @@ semences (en %)
 dures (en
 %)
 
-Nombre maximal de graines d’autres espèces dans un échantillon en % du Nombre maximal de graines
-poids 3*)
+Nombre maximal de graines d’autres espèces dans un échantillon en
+% du poids 3*)
+
+Nombre maximal de graines
 d’autres espèces dans un
 échantillon selon ch. 1,
 colonne 4 (Total par colonne)
@@ -9983,9 +9826,9 @@ une seule Agropyron AlopecurusMelilotus Raphanus Sinapis
 espèce
 repens
 myosu- spp.
-raphanis- arvensis
+raphaarvensis
 roides
-trum
+nistrum
 
 Avena
 fatua 4*)
@@ -10038,8 +9881,8 @@ spp.
 75
 
 Fabaceae (Leguminosae)
-75
 Hedysarum coronarium
+75
 Onobrychis viciifolia
 75
 Trigonella foenum-graecum 80
@@ -10048,7 +9891,7 @@ Vicia faba
 85
 Vicia pannonica
 
-101
+94
 
 30
 20
@@ -10117,9 +9960,9 @@ commerciales»
 11
 11
 
-916.151.1
+Semences et plants
 
-Agriculture
+916.151.1
 
 Légende des normes relatives aux semences commerciales
 1 Toutes les graines fraîches et saines non germées après prétraitement sont considérées
@@ -10132,7 +9975,9 @@ comme des plantules normales.
 5 Tous les Rumex spp. autres que Rumex acetosella et Rumex maritimus sont pris en
 compte.
 6 Une teneur maximale totale de 3 % en poids de semences d’autres espèces de Poa
-n’est pas considérée comme une impureté. Pour Poa annua, une teneur maximale totale de 10 % en poids de semences d’autres espèces de Poa n’est pas considérée comme une impureté.
+n’est pas considérée comme une impureté. Pour Poa annua, une teneur maximale totale de
+10 % en poids de semences d’autres espèces de Poa n’est pas considérée
+comme une impureté.
 7 Une teneur maximale totale de deux graines d’Avena fatua, Avena ludoviciana et Avena sterilis dans un échantillon du poids fixé n’est pas considérée comme une impureté
 si un second échantillon du même poids est exempt de graines de ces espèces.
 8 La présence d’une graine de Cuscuta spp. dans un échantillon du poids fixé n’est pas
@@ -10147,19 +9992,17 @@ poids prescrit est exempt de graines de Cuscuta spp.
 Vicia pannonica et Vicia vilosa ou d’espèces cultivées apparentées à une autre espèce
 correspondante n’est pas considérée comme une impureté.
 
-102
+95
 
 916.151.1
 
-Semences et plants
+Agriculture
 
 Chapitre D
 Echantillonnage, poids des lots et exigences auxquelles doivent
 satisfaire les semences des plantes oléagineuses et à fibres
 1
-
 Poids des lots et des échantillons
-
 Les poids des lots et des échantillons figurent dans le tableau ci-dessous. Une tolérance de 5% est admise pour le poids maximum des lots.
 Espèce
 
@@ -10171,7 +10014,8 @@ Poids minimal des
 (g)
 
 Poids minimal des échantillons
-pour l’analyse de dénombrement des graines étrangères
+pour l’analyse de dénombrement
+des graines étrangères
 (g)
 
 1
@@ -10261,6 +10105,8 @@ Glycine max.
 3
 4
 
+96
+
 Semences certifiées de Semences certifiées
 la première reproduc- de la deuxième
 tion
@@ -10273,19 +10119,17 @@ semences commerciales
 98
 99
 
-98
-97,5
-
 excepté ses hybrides
 excepté les variétés destinées exclusivement à l’affouragement
 variétés destinées exclusivement à l’affouragement
 excepté ses variétés hybrides, composants compris.
 
-103
+98
+97,5
+
+Semences et plants
 
 916.151.1
-
-Agriculture
 
 La pureté minimale variétale est contrôlée principalement lors de la visite des cultures effectuées selon les exigences visées à l’annexe 3.
 Dans le cas des hybrides de Brassica napus, produits avec le composant mâle stérile,
@@ -10324,18 +10168,18 @@ prélevés officiellement. Des méthodes biochimiques appropriées peuvent
 Faculté germinative, teneur en humidité, pureté spécifique et teneur en
 graines d’autres espèces végétales:
 
-104
+97
 
 916.151.1
 
-Semences et plants
+Agriculture
 
 Semences de base et semences certifiées
 Espèce et catégorie
 
-Faculté ger- Teneur
-minative
-en eau
+Faculté
+Teneur
+germinative en eau
 minimale
 (en %)
 (% des graines pures)
@@ -10352,17 +10196,14 @@ d’autres espèces de
 plantes
 
 Avena fatua, Cuscuta spp. Raphanus
-Avena ludoviraphanisciana, Avena
-trum
+Avena ludoviraphaciana, Avena
+nistrum
 sterilis
 
-Rumex spp. Alopecurus
+Rumex spp. Alopecurus Lolium
+myosuroides remotum
 autre que
-myoRumex ace- suroides
-tosella
-
-Lolium
-remotum
+Rumex acetosella
 
 Conditions
 quant au nombre
@@ -10385,13 +10226,10 @@ d’Orobanche
 
 9
 
-11
-
 12
 
 Brassica spp:
-– semences de base
-85
+– semences de base 85
 – semences certifiées 85
 
 11
@@ -10424,21 +10262,29 @@ Cannabis sativa
 
 10
 
+Carthamus tinctorius
+
+75
+
+1
+
 98
 
 –
 
 30 (b) 0
 
-Carthamus tinctorius
-
-75
+0 (c)
 
 98
 
 –
 
 5
+
+0 (c)
+
+0
 
 Carum carvi
 
@@ -10505,27 +10351,23 @@ Papaver somniferum
 
 0 (c) (d)
 
-1
+98
 
-105
-
-0
-
-0 (c)
-0 (c)
 10
 
 10
+
+11
 
 916.151.1
 
-Agriculture
+Semences et plants
 
 Espèce et catégorie
 
-Faculté ger- Teneur
-minative
-en eau
+Faculté
+Teneur
+germinative en eau
 minimale
 (en %)
 (% des graines pures)
@@ -10542,17 +10384,14 @@ d’autres espèces de
 plantes
 
 Avena fatua, Cuscuta spp. Raphanus
-Avena ludoviraphanisciana, Avena
-trum
+Avena ludoviraphaciana, Avena
+nistrum
 sterilis
 
-Rumex spp. Alopecurus
+Rumex spp. Alopecurus Lolium
+myosuroides remotum
 autre que
-myoRumex ace- suroides
-tosella
-
-Lolium
-remotum
+Rumex acetosella
 
 Conditions
 quant au nombre
@@ -10575,13 +10414,10 @@ d’Orobanche
 
 9
 
-11
-
 12
 
 Sinapis alba:
-– semences de base
-85
+– semences de base 85
 – semences certifiées 85
 
 11
@@ -10627,13 +10463,15 @@ Glycine max.
 
 Ces normes sont également applicables aux semences commerciales
 
-106
+99
 
 10
 
+11
+
 916.151.1
 
-Semences et plants
+Agriculture
 
 Légende des normes relatives aux semences de base et aux semences certifiées
 a. La teneur maximale en semences visée à la colonne 5 couvre aussi les espèces visées
@@ -10654,9 +10492,9 @@ d’échantillons ou de l’analyse des caractéristiques, que la limite autoris
 3
 
 La présence d’organismes nuisibles réduisant la valeur
-d’utilisation des semences doit être aussi faible que possible.
-Les semences répondent notamment aux normes ou aux
-conditions suivantes:
+d’utilisation des semences doit être aussi faible que possible. Les
+semences répondent notamment aux normes ou aux conditions
+suivantes:
 Organismes nuisibles
 Pourcentage maximal de graines contaminées
 
@@ -10664,12 +10502,14 @@ Espèce
 
 Botrytis spp.
 
-Alternaria spp., Ascochyta lini- Sclerotinia sclerotiorum
-cola (syn. Phoma linicola),
+Alternaria spp., Ascochyta
+linicola (syn. Phoma linicola),
+Colletotrichum lini,
+Fusarium spp.
+
+Sclerotinia sclerotiorum
 (nombre maximal de
-Colletotrichum
 sclérotes ou de fragments
-lini, Fusarium spp.
 de sclérotes dans un
 échantillon du poids prévu
 au ch. 1, colonne 4)
@@ -10680,14 +10520,14 @@ au ch. 1, colonne 4)
 
 3
 
+4
+
 Brassica napus
 Brassica rapa
 Cannabis sativa
 Helianthus annuus
 Linum usitatissimum
 Sinapis alba
-
-4
 
 10 (b)
 5 (b)
@@ -10704,11 +10544,11 @@ a. Dans le lin textile, le pourcentage maximal de graines contaminées par Ascoc
 b. Le dénombrement de sclérotes ou de fragments de sclérotes de Sclerotinia sclerotiorum n’est pas obligatoire, sauf s’il y a doute quant au respect des conditions fixées
 dans la colonne 4.
 
-107
+100
+
+Semences et plants
 
 916.151.1
-
-Agriculture
 
 Normes particulières ou autres conditions applicables à Glycine max.
 1.
@@ -10723,25 +10563,24 @@ pour contrôler si les normes et les conditions ci-dessus ont été respectées.
 
 2.
 
-En ce qui concerne Diaporthe phaseolorum, la proportion maximale de graines contaminées ne dépassera pas 15 %.
+En ce qui concerne Diaporthe phaseolorum, la proportion maximale de
+graines contaminées ne dépassera pas 15 %.
 
 3.
 
 Le pourcentage de la matière inerte, telle que définie selon les méthodes internationales d’essai actuelles, ne dépassera pas 0,3 % du poids.
 
-108
+101
 
 916.151.1
 
-Semences et plants
+Agriculture
 
 Chapitre E
 Echantillonnage, poids des lots et exigences auxquelles doivent
 satisfaire les semences de betteraves
 1
-
 Poids des lots et des échantillons
-
 Les poids des lots et des échantillons figurent dans le tableau ci-dessous. Une tolérance de 5% est admise pour le poids maximum des lots.
 Espèce
 
@@ -10814,28 +10653,27 @@ en eau
 Betteraves fourragères
 – Semences plurigermes de variétés
 73
-dont la proportion de diploïdes
-dépasse 85 %, semences monogermes,
+dont la proportion de diploïdes dépasse 85 %, semences monogermes,
 semences de précision
 – autres semences
 68
 1
 
-A l’exclusion, notamment, des pesticides granulés, des substances d’enrobage,
-ou d’autres additifs solides.
+A l’exclusion, notamment, des pesticides granulés, des substances d’enrobage, ou d’autres
+additifs solides.
 
 Le pourcentage des semences d’autres plantes ne dépasse pas 0,3 % du poids.
 
-109
+102
 
-916.151.1
+Semences et plants
 
 3
 
-Agriculture
+916.151.1
 
-Autres conditions applicables aux semences monogermes et
-aux semences de précision
+Autres conditions applicables aux semences monogermes et aux
+semences de précision
 a.
 
 Semences monogermes:
@@ -10871,37 +10709,32 @@ Chapitre F
 Echantillonnage, poids des lots et exigences auxquelles doivent
 satisfaire les semences des légumes
 1
-
 Poids des lots et des échantillons
-
 1.
-
 Poids maximal d’un lot de semences
-a.
-b.
-c.
-
-Semences de Phaseolus occineus, Phaseolus vulgaris,
+a. Semences de Phaseolus occineus, Phaseolus vulgaris,
 Pisum sativum et Vicia faba
-Semences de dimension supérieure ou égale à celle des
+b. Semences de dimension supérieure ou égale à celle des
 grains de blé, autres que Phaseolus occineus, Phaseolus
 vulgaris, Pisum sativum et Vicia faba
-semences de dimension inférieure à celle des grains
-de blé
-
-Le poids maximal d’un lot ne peut être dépassé de plus de 5 %.
-2.
-110
-
-Poids minimal d’un échantillon
+c. semences de dimension inférieure à celle des grains de
+blé
 
 30 tonnes
 20 tonnes
 10 tonnes
 
-Semences et plants
+Le poids maximal d’un lot ne peut être dépassé de plus de 5 %.
+
+103
 
 916.151.1
+
+2.
+
+Agriculture
+
+Poids minimal d’un échantillon
 
 Espèce
 
@@ -10920,8 +10753,8 @@ Beta vulgaris
 Brassica oleracea
 Brassica rapa
 Capsicum annuum
-Cichorium intybus (partim) chicorée witloof (endive),
-chicorée à larges feuilles (chicorée italienne)
+Cichorium intybus (partim) chicorée witloof (endive), chicorée à larges
+feuilles (chicorée italienne)
 Cichorium intybus (partim) (chicorée industrielle)
 Cichorium endivia
 Citrullus lanatus
@@ -10985,15 +10818,15 @@ Zea mays
 1000
 1000
 
-Pour les variétés hybrides F-1 des espèces précitées, le poids minimal de l’échantillon
-peut être réduit jusqu’à un quart du poids fixé. Toutefois, l’échantillon doit au moins
-avoir un poids de 5 g et comprendre au moins 400 graines.
+Pour les variétés hybrides F-1 des espèces précitées, le poids minimal de l’échantillon peut être
+réduit jusqu’à un quart du poids fixé. Toutefois, l’échantillon doit au moins avoir un poids de
+5 g et comprendre au moins 400 graines.
 
-111
+104
 
 916.151.1
 
-Agriculture
+Semences et plants
 
 2
 
@@ -11012,9 +10845,6 @@ d’utilisation des semences n’est tolérée que dans la limite la plus faible
 
 Les semences répondent, en outre, aux conditions suivantes:
 a) Normes
-
-112
-
 Espèce
 
 Pureté
@@ -11027,10 +10857,12 @@ maximale
 en graines
 d’autres
 espèces de
-plantes (%
-du poids)
+plantes
+(% du poids)
 
-Faculté germinative minimale
+Faculté
+germinative
+minimale
 (% des semences
 pures ou des
 glomérules)
@@ -11065,7 +10897,7 @@ Beta vulgaris (Cheltenham beet)
 0,5
 0,5
 
-Beta vulgaris (autre que Cheltenham beet)97
+Beta vulgaris (autre que Cheltenham beet) 97
 
 0,5
 
@@ -11105,6 +10937,8 @@ Foeniculum vulgare
 96
 Lactuca sativa
 95
+Lycopersicon esculentum
+97
 
 1
 1
@@ -11144,6 +10978,7 @@ Lactuca sativa
 1
 1
 0,5
+0,5
 
 65
 75
@@ -11155,10 +10990,12 @@ Lactuca sativa
 65
 70
 75
+75
+105
 
 916.151.1
 
-Semences et plants
+Agriculture
 
 Espèce
 
@@ -11172,15 +11009,16 @@ maximale
 en graines
 d’autres
 espèces de
-plantes (%
-du poids)
+plantes
+(% du poids)
 
-Faculté germinative minimale
+Faculté
+germinative
+minimale
 (% des semences
 pures ou des
 glomérules)
 
-Lycopersicon esculentum
 Petroselinum crispum
 Phaseolus coccineus
 Phaseolus vulgaris
@@ -11195,7 +11033,6 @@ Vicia faba
 Zea mays
 
 97
-97
 98
 98
 98
@@ -11208,7 +11045,6 @@ Zea mays
 98
 98
 
-0,5
 1
 0,1
 0,1
@@ -11222,7 +11058,6 @@ Zea mays
 0,1
 0,1
 
-75
 65
 80
 75
@@ -11236,11 +11071,13 @@ Zea mays
 80
 85
 
-Dans le cas de certaines variétés de Zea mays (maïs doux‚ types super sweet),
-la faculté germinative minimale requise est réduite à 80 % des semences pures.
+Dans le cas de certaines variétés de Zea mays (maïs doux‚ types super sweet), la
+faculté germinative minimale requise est réduite à 80 % des semences pures.
 L’étiquette porte la mention «Faculté germinative minimale 80 %».
 
 b)
+
+106
 
 Exigences supplémentaires
 i) Les semences de légumineuses ne doivent pas être contaminées
@@ -11253,18 +11090,18 @@ Bruchus rufimanus Boh.
 ii) Les semences ne doivent pas être contaminées par des Acarina
 vivants.
 
-113
-
 916.151.1
 
-Agriculture
+Semences et plants
 
 Annexe 5104
 (art. 15, 28, 30, 44 et 45)
 
 Etiquetage
-Chapitre A
-Etiquetage des semences de céréales
+Chapitre A Etiquetage des semences de céréales
+
+104
+
 1.
 
 La taille minimale de l’étiquette est de 110 mm x 67 mm.
@@ -11299,28 +11136,24 @@ b. pour les mélanges de semences:
 1. le mélange (espèces et variétés),
 2. le service et pays de certification («CH» ou «Suisse»),
 3. le numéro de référence du lot,
+4. le mois et l’année de la fermeture exprimés par la mention: «fermé
+le … (mois et année)»,
 
-104
+Mise à jour selon le ch. II des O du DEFR du 22 déc. 1999 (RO 2000 513), du 2 mai 2005
+(RO 2005 1945) et du 7 juin 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2763).
 
-114
-
-Mise à jour selon le ch. II des O du DEFR du 22 déc. 1999 (RO 2000 513), du
-2 mai 2005 (RO 2005 1945) et du 7 juin 2010, en vigueur depuis le 1er juil. 2010
-(RO 2010 2763).
+107
 
 916.151.1
 
-Semences et plants
+Agriculture
 
-4.
 5.
 6.
 7.
 8.
 9.
 
-le mois et l’année de la fermeture exprimés par la mention: «fermé
-le … (mois et année)»,
 l’espèce, la variété, la catégorie, le pays de production et la proportion de chacun des composants en pour-cent du poids,
 le numéro de l’étiquette,
 le poids net ou brut (y compris l’indication) ou nombre de graines,
@@ -11328,8 +11161,7 @@ la nature de l’additif et sa proportion en cas d’utilisation de pesticides g
 pour les semences en report, les mots «réanalysée … (mois et année)» peuvent être indiqués. Une étiquette auto-collante officielle,
 collée par-dessus l’étiquette d’origine, peut être utilisée. Cette étiquette doit mentionner la date du prélèvement de l’échantillon.
 
-Chapitre B
-Etiquetage des plants de pommes de terre
+Chapitre B Etiquetage des plants de pommes de terre
 A. Indications prescrites
 L’étiquette doit comporter les indications suivantes:
 1.
@@ -11375,75 +11207,83 @@ le calibre;
 B. Dimensions
 La taille minimale de l’étiquette est de 110 mm  67 mm.
 
-115
-
-916.151.1
-
-Agriculture
-
-Chapitre C
-Etiquetage des semences de plantes fourragères
+Chapitre C Etiquetage des semences de plantes fourragères
 1.
-
 Etiquettes officielles
-
 1.1
-
 Indications prescrites
-
 a.
+
+108
 
 Pour les semences de pré-base, les semences de base et les semences certifiées:
 1. le numéro de l’étiquette
-2. l’inscription «Règles et normes CE»
-3. le service et le pays de certification
-4. le numéro de référence du lot
-5. le mois et l’année de la fermeture exprimés par la mention: «fermé …»
+
+Semences et plants
+
+2.
+3.
+4.
+5.
+
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+
+14.
+15.
+
+b.
+
+916.151.1
+
+l’inscription «Règles et normes CE»
+le service et le pays de certification
+le numéro de référence du lot
+le mois et l’année de la fermeture exprimés par la mention: «fermé …»
 (mois et année)
 ou
 le mois et l’année du dernier prélèvement officiel d’échantillons en vue
 de la certification exprimés par la mention «échantillonné …» (mois et
 année).
-6. l’espèce (dénomination latine)
-7. la dénomination de la variété
-8. la catégorie
-9. le pays de production
-10. le poids net ou brut (y compris la remarque correspondante) ou le nombre déclaré de graines pures
-11. la nature et la proportion de l’additif en cas d’utilisation de pesticides
+l’espèce (dénomination latine)
+la dénomination de la variété
+la catégorie
+le pays de production
+le poids net ou brut (y compris la remarque correspondante) ou le nombre déclaré de graines pures
+la nature et la proportion de l’additif en cas d’utilisation de pesticides
 granulés, de substances d’enrobage ou d’autres additifs solides
-12. pour les semences certifiées de la deuxième reproduction et des reproductions suivantes à partir de semences de base: le nombre de générations à partir des semences de base
-13. pour les semences en report, les mots «réanalysée … (mois et année)»
+pour les semences certifiées de la deuxième reproduction et des reproductions suivantes à partir de semences de base: le nombre de générations à partir des semences de base
+pour les semences en report, les mots «réanalysée … (mois et année)»
 peuvent être indiqués. Une étiquette auto-collante officielle, collée pardessus l’étiquette d’origine, peut être utilisée Cette étiquette doit mentionner la date du prélèvement de l’échantillon
-14. pour les semences de pré-base: le nombre de générations précédant les
+pour les semences de pré-base: le nombre de générations précédant les
 semences de la catégorie «semences certifiées» ou «semences certifiées
 de la première génération»
-15. pour les semences de variétés de graminées n’ayant pas subi un examen
+pour les semences de variétés de graminées n’ayant pas subi un examen
 de la valeur culturale et d’utilisation selon l’art. 15, al. 2, let. a:
 l’expression «non destinées à être utilisées en tant que plantes fourragères».
-
-b.
 
 Pour les semences commerciales:
 1. le numéro de l’étiquette
 2. l’inscription «Règles et normes CE»
+3. «Semences commerciales (non certifiées pour la variété)»
+4. le service et le pays de certification
+5. le numéro de référence du lot
+6. le mois et l’année de la fermeture exprimés par la mention: fermé …
+(mois et année)
+ou
 
-116
-
-Semences et plants
+109
 
 916.151.1
 
-3.
-4.
-5.
-6.
+Agriculture
 
-«Semences commerciales (non certifiées pour la variété)»
-le service et le pays de certification
-le numéro de référence du lot
-le mois et l’année de la fermeture exprimés par la mention: fermé …
-(mois et année)
-ou
 le mois et l’année du dernier prélèvement officiel d’échantillons en vue
 de l’admission en tant que semences commerciales, exprimés par la
 mention: «échantillonné … (mois et année)»
@@ -11473,17 +11313,12 @@ granulés, de substances d’enrobage ou d’autres additifs solides
 et année)» peuvent être indiqués. Une étiquette auto-collante officielle,
 collée par-dessus l’étiquette d’origine, peut être utilisée. Cette étiquette
 doit mentionner la date du prélèvement de l’échantillon.
+
 Dimensions minimales
 
 110 mm  67 mm
 
-117
-
-916.151.1
-
 2.
-
-Agriculture
 
 Etiquettes du fournisseur ou inscription sur l’emballage
 (petit emballage CE)
@@ -11491,12 +11326,23 @@ Etiquettes du fournisseur ou inscription sur l’emballage
 Indications prescrites
 a.
 
+110
+
 pour les semences certifiées:
 1. «Petit emballage CE B»
 2. le nom et l’adresse du fournisseur responsable du marquage ou la marque d’identification
-3. le numéro d’ordre attribué officiellement
-4. le service ayant attribué le numéro d’ordre
-5. le numéro de référence pour autant que le numéro d’ordre officiel ne
+
+Semences et plants
+
+916.151.1
+
+3.
+4.
+5.
+
+le numéro d’ordre attribué officiellement
+le service ayant attribué le numéro d’ordre
+le numéro de référence pour autant que le numéro d’ordre officiel ne
 permette pas d’identifier le lot certifié
 6. l’espèce, indiquée au moins en latin
 7. la variété, indiquée au moins en latin
@@ -11508,7 +11354,6 @@ pures et le poids total
 11. pour les semences de variétés de graminées n’ayant pas subi un examen
 de la valeur culturale et d’utilisation selon l’art. 15, al. 2, let. a:
 l’expression: «non destinées à être utilisées en tant que plantes fourragères»
-
 b.
 
 pour les semences commerciales:
@@ -11525,13 +11370,7 @@ permette pas d’identifier le lot contrôlé
 de l’additif ainsi que du rapport approximatif entre le poids de graines
 pures et le poids total.
 
-118
-
-Semences et plants
-
 c.
-
-916.151.1
 
 Pour les mélanges de semences:
 1. «Petit emballage CE A» ou «Petit emballage CE B»
@@ -11543,23 +11382,37 @@ son sigle
 – le numéro de référence pour autant que le numéro d’ordre officiel
 ne permette pas d’identifier les lots utilisés
 4. Pour les petits emballages CE A:
+111
+
+916.151.1
+
+5.
+6.
+7.
+8.
+
+9.
+
+Agriculture
+
 – le numéro de référence permettant d’identifier les lots utilisés
 – le pays
-5. …
-6. «Mélange de semences destiné à … (utilisation)»
-7. le poids net ou brut ou le nombre de graines pures
-8. en cas d’indication du poids et d’emploi de pesticides granulés, de substances d’enrobage ou d’autres additifs solides, l’indication de la nature
+…
+«Mélange de semences destiné à … (utilisation)»
+le poids net ou brut ou le nombre de graines pures
+en cas d’indication du poids et d’emploi de pesticides granulés, de substances d’enrobage ou d’autres additifs solides, l’indication de la nature
 de l’additif ainsi que du rapport approximatif entre le poids de graines
 pures et le poids total
-9. la proportion en poids des différents constituants indiqués selon les espèces et, le cas échéant, selon les variétés indiquées ou la mention de la
+la proportion en poids des différents constituants indiqués selon les espèces et, le cas échéant, selon les variétés indiquées ou la mention de la
 dénomination du mélange si la proportion en poids peut être communiquée à l’acheteur sur sa demande et si elle est déposée officiellement.
 
 Chapitre D
 Etiquetage des semences de plantes oléagineuses et à fibres
 1
-
 Indications prescrites
 a.
+
+112
 
 Pour les semences de base et les semences certifiées:
 1. le numéro de l’étiquette
@@ -11574,12 +11427,6 @@ de la certification, exprimés par la mention «échantillonné …» (mois et
 année)
 6. l’espèce (dénomination latine)
 7. la dénomination de la variété
-119
-
-916.151.1
-
-Agriculture
-
 8. la catégorie
 9. le pays de production
 10. le poids net ou brut (y compris la remarque correspondante) ou le nombre de graines
@@ -11590,11 +11437,17 @@ granulés, de substances d’enrobage ou d’autres additifs solides
 inbred à laquelle appartiennent les semences ont été homologués
 aux termes de la présente ordonnance:
 la dénomination des composants sous laquelle ils ont été homologués, avec ou sans indication de la variété, accompagnée, dans le
+
+Semences et plants
+
+916.151.1
+
 cas des hybrides ou des lignées inbred destinés uniquement à être
 utilisés comme composants dans la production de variétés, du mot
 «composants»
 – pour les autres semences de base:
-la dénomination des composants auxquel appartiennent les semences de base, qui peut être indiquée sous forme de code, accompagnée de l’indication de la variété, avec ou sans référence à sa fonction (mâle ou femelle), et accompagnée du mot «composants»
+la dénomination des composants auxquel appartiennent les semences de base, qui peut être indiquée sous forme de code, accompagnée de l’indication de la variété, avec ou sans référence à
+sa fonction (mâle ou femelle), et accompagnée du mot «composants»
 – pour les semences certifiées:
 la dénomination de la variété à laquelle appartiennent les semences, accompagnée du mot «hybride»
 13. pour les semences en report, les mots «réanalysée … (mois et année)»
@@ -11608,22 +11461,13 @@ et que les pourcentages en poids des différents composants doivent être
 demande, et a été enregistré officiellement.
 b.
 
-120
-
 Pour les semences commerciales:
 1. le numéro de l’étiquette
 2. l’inscription «Règles et normes CE»
 3. «Semences commerciales (non certifiées pour la variété)»
 4. le service et le pays de certification
 5. le numéro de référence du lot
-
-Semences et plants
-
-916.151.1
-
-6.
-
-le mois et l’année de la fermeture, exprimés par la mention: «fermé …»
+6. le mois et l’année de la fermeture, exprimés par la mention: «fermé …»
 (mois et année)
 ou
 le mois et l’année du dernier prélèvement officiel d’échantillons en vue
@@ -11635,7 +11479,13 @@ mention: «échantillonné … » (mois et année)
 10. la nature et la proportion de l’additif en cas d’utilisation de pesticides
 granulés, de substances d’enrobage ou d’autres additifs solides
 11. pour les semences en report, les mots «réanalysé … » (mois et année)
-peuvent compléter le texte de l’étiquette; ces indications peuvent figurer sur une vignette adhésive officielle apposée sur l’étiquette; cette vignette doit mentionner la date du prélèvement de l’échantillon analysé
+peuvent compléter le texte de l’étiquette; ces indications peuvent figu113
+
+916.151.1
+
+Agriculture
+
+rer sur une vignette adhésive officielle apposée sur l’étiquette; cette vignette doit mentionner la date du prélèvement de l’échantillon analysé
 pour la recertification.
 
 2
@@ -11643,16 +11493,11 @@ pour la recertification.
 Dimensions minimales
 110 mm x 67 mm
 
-Chapitre E
-Etiquetage pour les semences de betteraves
+Chapitre E Etiquetage pour les semences de betteraves
 1
-
 Etiquettes officielles
-
 1.1
-
 Indications prescrites
-
 1.
 
 le numéro de l’étiquette
@@ -11692,11 +11537,6 @@ la catégorie
 9.
 
 le pays de production
-121
-
-916.151.1
-
-Agriculture
 
 10. le poids net ou brut ou le nombre de glomérules ou de graines pures (y compris les remarques correspondantes)
 11. la nature et la proportion de l’additif en cas d’utilisation de pesticides granulés, de substances d’enrobage ou d’autres additifs solides
@@ -11705,15 +11545,22 @@ Agriculture
 14. pour les semences en report, les mots «réanalysée … (mois et année)» peuvent être indiqués. Une étiquette auto-collante officielle, collée par-dessus
 l’étiquette d’origine, peut être utilisée. Cette étiquette doit mentionner la
 date du prélèvement de l’échantillon.
+
 1.2
 
 Dimensions minimales
 110 mm x 67 mm
 
+114
+
+Semences et plants
+
 2
 
-Etiquettes du fournisseur ou inscription sur l’emballage
-(petit emballage CE)
+916.151.1
+
+Etiquettes du fournisseur ou inscription sur l’emballage (petit
+emballage CE)
 Indications prescrites
 1.
 
@@ -11757,30 +11604,39 @@ le poids net ou brut ou le nombre de glomérules ou de graines pures (y compris 
 11. pour les semences monogermes: mention «semences monogermes»
 12. pour les semences de précision: mention «semences de précision».
 
-122
-
-Semences et plants
-
-916.151.1
-
-Chapitre F
-Etiquetage des semences de légumes
-A. Etiquette officielle pour les semences de base et les semences
+Chapitre F Etiquetage des semences de légumes
+A.
+Etiquette officielle pour les semences de base et les semences
 certifiées
 I.
-
 Indications prescrites
-1. «Règles et normes CE»,
-2. service de certification et État membre, ou leur sigle distinctif,
-3. mois et année de la fermeture exprimés par la mention: «fermé … (mois
+1.
+2.
+3.
+
+4.
+5.
+
+6.
+7.
+
+«Règles et normes CE»,
+service de certification et État membre, ou leur sigle distinctif,
+mois et année de la fermeture exprimés par la mention: «fermé … (mois
 et année)», ou mois et année du dernier prélèvement officiel d’échantillons en vue de la certification, exprimés par la mention «échantillonné … (mois et année)»,
-4. numéro de référence du lot,
-5. espèce, indiquée au moins en caractères latins, sous sa dénomination
+numéro de référence du lot,
+espèce, indiquée au moins en caractères latins, sous sa dénomination
 botanique, qui peut figurer sous forme abrégée et sans les noms des
 auteurs, ou sous sa dénomination usuelle dans le pays, ou sous ces deux
 dénominations,
-6. variété, indiquée au moins en caractères latins,
-7. catégorie,
+variété, indiquée au moins en caractères latins,
+catégorie,
+115
+
+916.151.1
+
+Agriculture
+
 8. pays de production,
 9. poids net ou brut déclaré, ou nombre déclaré de graines pures,
 10. en cas d’indication du poids et d’emploi de pesticides granulés, de substances d’enrobage ou d’autres additifs solides, indication de la nature de
@@ -11801,43 +11657,59 @@ la dénomination de la variété à laquelle appartiennent les semences, accompa
 12. dans le cas où la germination au moins a été réanalysée, les mots
 «réanalysée … (mois et année)» peuvent être indiqués.
 
-123
-
-916.151.1
 II.
-
-Agriculture
 
 Dimensions minimales de l’étiquette
 110 × 67 mm
 
-B. Etiquette du fournisseur ou inscription sur l’emballage
-pour les semences standard
+B.
 I.
 
+Etiquette du fournisseur ou inscription sur l’emballage pour les
+semences standard
 Indications prescrites
-1. «Règles et normes CE»,
-2. nom et adresse du responsable de l’apposition des étiquettes ou sa marque d’identification,
-3. campagne de la fermeture ou du dernier examen de la faculté germinative; la fin de cette campagne peut être indiquée,
-4. espèce, indiquée au moins en caractères latins,
-5. variété, indiquée au moins en caractères latins,
-6. catégorie,
-7. numéro de référence donné par le responsable de l’apposition des étiquettes,
-8. poids net ou brut déclaré, ou nombre déclaré de graines pures,
-9. en cas d’indication du poids et d’emploi de pesticides granulés, de substances d’enrobage ou d’autres additifs solides, indication de la nature de
-l’additif et du rapport approximatif entre le poids de graines pures et le
-poids total.
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
 
-II.
+116
 
-Dimensions minimales de l’étiquette
-110 × 67 mm
-
-124
+«Règles et normes CE»,
+nom et adresse du responsable de l’apposition des étiquettes ou sa
+marque d’identification,
+campagne de la fermeture ou du dernier examen de la faculté germinative; la fin de cette campagne peut être indiquée,
+espèce, indiquée au moins en caractères latins,
+variété, indiquée au moins en caractères latins,
+catégorie,
+numéro de référence donné par le responsable de l’apposition des étiquettes,
+poids net ou brut déclaré, ou nombre déclaré de graines pures,
 
 Semences et plants
 
+9.
+
+II.
+
 916.151.1
+
+en cas d’indication du poids et d’emploi de pesticides granulés, de substances d’enrobage ou d’autres additifs solides, indication de la nature de
+l’additif et du rapport approximatif entre le poids de graines pures et le
+poids total.
+
+Dimensions minimales de l’étiquette
+110 × 67 mm
+
+117
+
+916.151.1
+
+Agriculture
+
 Annexe 6
 (art. 40)
 
@@ -11853,17 +11725,17 @@ variétés étrangères ne dépasse pas 0,2.
 2
 
 Viroses
-2.1 Dans la descendance directe des plants certifiés, le pourcentage en nombre
+
+2.1
+
+Dans la descendance directe des plants certifiés, le pourcentage en nombre
 de plantes présentant des symptômes de viroses graves ou légères ne dépasse
 pas 10. Il n’est pas tenu compte des mosaïques légères, c’est-à-dire des simples décolorations sans déformation du feuillage.
-2.2 Dans l’appréciation visées au point 1 d’une variété atteinte d’une virose
+
+2.2
+
+Dans l’appréciation visées au point 1 d’une variété atteinte d’une virose
 chronique, il n’est pas tenu compte des symptômes légers causés par le virus
 considéré.
 
-125
-
-916.151.1
-
-126
-
-Agriculture
+118
