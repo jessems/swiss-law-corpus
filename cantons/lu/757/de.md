@@ -1,44 +1,39 @@
 ---
 jurisdiction: "LU"
 number: "757"
-title: "Grossratsbeschluss über die Einreihung der Kantonsstrassen"
+title: "Kantonsratsbeschluss über die Einreihung der Kantonsstrassen"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/59687/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/59688/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11293"
 format: "pdf"
 ---
 
 Nr. 757
-Grossratsbeschluss
+Kantonsratsbeschluss
 über die Einreihung der Kantonsstrassen
-vom 8. September 1998 (Stand 1. Januar 1999)
+vom 30. Oktober 2017 (Stand 1. Januar 2018)
 
-Der Grosse Rat des Kantons Luzern,
+Der Kantonsrat des Kantons Luzern,
 gestützt auf § 10 Absatz 1a des Strassengesetzes vom 21. März 1995 1,
-nach Einsicht in die Botschaft des Regierungsrates vom 7. April 1998 2,
+nach Einsicht in die Botschaft des Regierungsrates vom 23. Mai 2017 2,
 beschliesst:
 
-§ 1
+Ziff. 1
 1
 
-Die im Anhang dieses Grossratsbeschlusses aufgeführten Strassen werden in die Kategorie der Kantonsstrassen eingereiht.
-
-§ 2
-1
+Die im Anhang dieses Kantonsratsbeschlusses aufgeführten Strassen werden in die Kategorie der Kantonsstrassen eingereiht.
 
 1
 2
 
 *
 
-Der Grossratsbeschluss tritt am 1. Januar 1999 in Kraft. Er ist zu veröffentlichen.
-
 SRL Nr. 755
-Erscheint in den Verhandlungen des Grossen Rates 1998.
+B 84-2017
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
-K 1998 2226 | G 1998 310
+G 2017-098
 
 2
 
@@ -49,16 +44,16 @@ Element
 Erlass
 
 Beschlussdatum
-08.09.1998
+30.10.2017
 
 Inkrafttreten
-01.01.1999
+01.01.2018
 
 Änderung
 Erstfassung
 
 Fundstelle G
-K 1998 2226 | G 1998 310
+G 2017-098
 
 Nr. 757
 
@@ -66,10 +61,10 @@ Nr. 757
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
-08.09.1998
+30.10.2017
 
 Inkrafttreten
-01.01.1999
+01.01.2018
 
 Element
 Erlass
@@ -78,1856 +73,1775 @@ Erlass
 Erstfassung
 
 Fundstelle G
-K 1998 2226 | G 1998 310
-
-Nr. 757-A1
+G 2017-098
 
 1
+
+Nr. 757-A1
 Anhang 1
-(Stand 01.01.1999)
+(Stand 01.01.2018)
 
 Verzeichnis der Kantonsstrassen
-
 Länge m
 
 K2
 
-Luzern - Meggen
+K 2a
 
-(T 2)
-
+Luzern–Meggen
 Luzern:
 
-Pilatusplatz - Seebrücke - Haldenstrasse Grenze Meggen
+Pilatusplatz – Seebrücke – Haldenstrasse –
+Grenze Meggen
 
-5410
+5370
 
 Meggen:
 
-Grenze Luzern - Kantonsgrenze Schwyz
+Grenze Luzern – Kantonsgrenze Schwyz
 
-3880
-
-K 2a
+3872
 
 Meierskappel
 Meierskappel:
 
-Strassenunterführung bei Fenn
-
-80
-
 K 2b
-
-Greppen - Weggis - Vitznau
-
-(A 2b)
-
-Greppen:
-
-Kantonsgrenze Schwyz (Eichholteren) Grenze Weggis (Langizil)
-
-2040
-
-Weggis:
-
-Grenze Greppen (Langizil) Grenze Vitznau (Hinter Lützelau)
-
-6130
-
-Vitznau:
-
-Grenze Weggis (Hinter Lützelau) Kantonsgrenze Schwyz (Ober Nas)
-
-4030
 
 K4
 
-Luzern - Kriens - Malters - Blattenbrücke
-
-(T 2)
-
-Luzern:
-
-Pilatusplatz - Obergrundstrasse Grenze Kriens
-
-1170
-
-Kriens:
-
-Grenze Luzern - Kupferhammer Grenze Littau (Ränggloch)
-
-5510
-
-Littau:
-
-Grenze Kriens (Ränggloch) Grenze Malters (Rängglochbrücke)
-
-1160
-
-Malters:
-
-Grenze Littau (Rängglochbrücke) - Blatten Anschluss an K 10 (Blattenbrücke)
-
-2230
-
-2
 K 4b
 
-Nr. 757-A1
-Kriens (Eichwilstrasse)
-Kriens:
+Strassenunterführung bei Fenn
 
-Abzweigung ab K 4 (Grosshof) Anschluss an Arsenalstrasse
+6
 
-390
+Greppen–Weggis–Vitznau
+Greppen:
 
-K 10
+Kantonsgrenze Schwyz (Eichholteren) –
+Grenze Weggis (Langizil)
 
-Littau - Wolhusen - Schüpfheim - Escholzmatt - Wiggen
+2030
 
-(T 10)
+Weggis:
 
-Littau:
+Grenze Greppen (Langizil) –
+Grenze Vitznau (Hinter Lützelau)
 
-Abzweigung ab K 13 (Zollhaus) Grenze Malters (Torenberg)
+6096
+
+Vitznau:
+
+Grenze Weggis (Hinter Lützelau) –
+Kantonsgrenze Schwyz (Ober Nas)
 
 4000
 
+Luzern–Kriens–Malters–Blattenbrücke
+Luzern:
+
+Pilatusplatz – Obergrundstrasse –
+Grenze Kriens
+
+1020
+
+Kriens:
+
+Grenze Luzern – Chupferhammer –
+Grenze Luzern (Ränggloch)
+inkl. K 4z Gegenrichtung beim Grosshof
+Abzweigung ab K 4
+
+4956
+
+bei Eichwilstrasse –
+Anschluss an K 4 Obergrundstrasse
+
+370
+
+Luzern:
+
+Grenze Kriens (Ränggloch) –
+Grenze Malters (Rängglochbrücke)
+
+1142
+
 Malters:
 
-Grenze Littau (Torenberg) Grenze Ruswil (Muffenhus)
+Grenze Luzern (Rängglochbrücke) –
+Blatten – Anschluss an K 10 (Blattenbrücke)
 
-9100
+2226
+
+Kriens (Eichwilstrasse)
+Kriens:
+
+Abzweigung ab K 4 (Grosshof) –
+Anschluss an Arsenalstrasse
+
+392
+
+Nr. 757-A1
+
+2
+
+Länge m
+
+K 10
+
+K 11
+
+Luzern–Wolhusen–Schüpfheim–Escholzmatt-Marbach–Wiggen
+Luzern:
+
+Abzweigung ab K 13 (obere Zollhausbrücke) –
+Grenze Malters (Torenberg)
+
+3873
+
+Malters:
+
+Grenze Luzern (Torenberg) –
+Grenze Ruswil (Muffehus)
+
+9112
 
 Ruswil:
 
-Grenze Malters (Muffenhus) Grenze Wolhusen (Hackenrüti)
+Grenze Malters (Muffehus) –
+Grenze Wolhusen (Hackenrüti)
 
-4370
+4359
 
 Wolhusen:
 
-Grenze Ruswil (Hackenrüti) Grenze Werthenstein (Marktbrücke)
+Grenze Ruswil (Hackenrüti) –
+Grenze Werthenstein (Marktbrücke)
 
-1460
+1453
 
 Werthenstein:
 
-Grenze Wolhusen (Marktbrücke) Grenze Entlebuch (Schwanderholz)
+Grenze Wolhusen (Marktbrücke) –
+Grenze Entlebuch (Schwanderholz)
 
-3710
+3654
 
 Entlebuch:
 
-Grenze Werthenstein (Schwanderholz) Grenze Hasle (Farbbrücke)
+Grenze Werthenstein (Schwanderholz) –
+Grenze Hasle (Farbbrücke)
 
-6000
+5757
 
 Hasle:
 
-Grenze Entlebuch (Farbbrücke) Grenze Schüpfheim (Zinggenbrügg)
+Grenze Entlebuch (Farbbrücke) –
+Grenze Schüpfheim (Zinggebrügg)
+
+2476
 
 Schüpfheim:
 
-Grenze Hasle (Zinggenbrügg) - Grenze
-Escholzmatt (Gräbi)
+Grenze Hasle (Zinggebrügg) –
+Grenze Escholzmatt-Marbach (Gärbi)
 
-5870
+5862
 
-Escholzmatt:
+Escholzmatt-Marbach: Grenze Schüpfheim (Gärbi) –
+Kantonsgrenze Bern (Kröschenbrunnen)
 
-Grenze Schüpfheim (Gräbi) - Grenze
-Marbach (Ilfisbrücke - Längmatten)
+10415
 
-9260
+Escholzmatt-Marbach: Kantonsgrenze Bern (Kröschenbrunnen) –
+Kantonsgrenze Bern (Dürrebach)
 
-Marbach:
+935
 
-Grenze Escholzmatt (Ilfisbrücke Längmatten) Kantonsgrenze Bern (Kröschenbrunnen)
-
-1160
-
-Escholzmatt:
-
-Kantonsgrenze Bern (Kröschenbrunnen) Kantonsgrenze Bern (Dürrenbach)
-
-980
-
-2470
-
-Nr. 757-A1
-K 11
-
-3
-
-Wolhusen - Willisau - Dagmersellen
+Wolhusen–Willisau–Dagmersellen
 Wolhusen:
 
-Abzweigung ab K 10 (Rössliplatz) Grenze Menznau (Unterschlächten)
+Abzweigung ab K 10 (Kreisel Rössli) –
+Grenze Menznau (Underschlächte)
 
-1440
+1439
 
 Menznau:
 
-Grenze Wolhusen (Unterschlächten) Grenze Willisau-Land (Marchstein)
+Grenze Wolhusen (Underschlächte) –
+Grenze Willisau (Ober Marchstei)
 
-4250
+4241
 
-Willisau-Land:
+Willisau:
 
-Grenze Menznau (Marchstein) Grenze Willisau-Stadt (Ischlagmatt)
+Grenze Menznau (Ober Marchstei) –
+Grenze Alberswil (Wydemüli)
 
-2900
-
-Willisau-Stadt:
-
-Grenze Willisau-Land (Ischlagmatt)
-Grenze Willisau-Land (DIWISA)
-
-910
-
-Willisau-Land:
-
-Grenze Willisau-Stadt (DIWISA)
-Grenze Willisau-Stadt (Bahnhofstrasse)
-
-350
-
-Willisau-Stadt:
-
-Grenze Willisau-Land (Bahnhofstrasse)
-Grenze Willisau-Land (Grundmatt)
-
-800
-
-Willisau-Land:
-
-Grenze Willisau-Stadt (Grundmatt) Grenze Willisau-Stadt (Stöckerhüsli)
-
-1100
-
-Willisau-Stadt:
-
-Grenze Willisau-Land (Stöckerhüsli)
-Grenze Alberswil (Widenmühle)
-
-260
+5906
 
 Alberswil:
 
-Grenze Willisau-Stadt (Widenmühle) Grenze Schötz (Eiholz)
+Grenze Willisau (Wydemüli) –
+Grenze Ettiswil (Wydehüsli)
 
-2830
+394
+
+Ettiswil:
+
+Grenze Alberswil (Wydehüsli) –
+Grenze Alberswil (Wydenacher)
+
+245
+
+Alberswil:
+
+Grenze Ettiswil (Wydenacher) –
+Grenze Schötz (Mattehof)
+
+2132
 
 Schötz:
 
-Grenze Alberswil (Eiholz) Grenze Egolzwil (Brun)
+Grenze Alberswil (Mattehof) –
+Grenze Egolzwil (Under Wellbrig)
 
-2990
+2987
+
+3
+
+Nr. 757-A1
+
+Länge m
 
 Egolzwil:
 
-Grenze Schötz (Brun) Grenze Nebikon (Brun)
+Grenze Schötz (Under Wellbrig) –
+Grenze Nebikon (Fröscherematte)
 
 380
 
 Nebikon:
 
-Grenze Egolzwil (Brun) Grenze Altishofen (Adler)
+Grenze Egolzwil (Fröscherematte) –
+Grenze Altishofen (Kreisel Nebikon Nord)
 
-1050
+1099
 
 Altishofen:
 
-Grenze Nebikon (Adler) Grenze Dagmersellen (Gäuerhof)
+Grenze Nebikon (Kreisel Nebikon Nord) –
+Grenze Dagmersellen (Gäuerhof)
 
-1440
+1426
 
 Dagmersellen:
 
-Grenze Altishofen (Gäuerhof) Anschluss an K 13 (Rössli Pkt. 481)
+Grenze Altishofen (Gäuerhof) –
+Anschluss an K 13 (Kreisel Rössli)
 
-1170
+1180
 
-4
-K 11a
+K 11a Willisau–Gettnau
+Willisau:
 
-K 11c
+Abzweigung ab K 11 (Kreisel Wydenmatt) –
+Grenze Alberswil (Chlistalden)
 
-Nr. 757-A1
-Willisau - Gettnau
-Willisau-Land:
-
-Abzweigung ab K 11 (Widenmatt) Grenze Willisau-Stadt (Stalden)
-
-640
-
-Willisau-Stadt:
-
-Grenze Willisau-Land (Stalden) Grenze Alberswil (Chlistalden)
-
-230
+774
 
 Alberswil:
 
-Grenze Willisau-Stadt (Chlistalden) Grenze Gettnau
+Grenze Willisau (Chlistalden) –
+Grenze Gettnau
 
-380
+262
 
 Gettnau:
 
-Grenze Alberswil - Anschluss an K 18
-(Gross-Stalden)
+Grenze Alberswil –
+Anschluss an K 18 (Kreisel Stalde)
 
-840
+945
 
-Abzweigung ab K 11 (Pkt. 482) Abzweigung Schloss
+Abzweigung ab K 11 (Kreisel Altishofen) –
+Abzweigung Schloss
 
-1050
+1032
 
-Altishofen
+K 11c Altishofen
 Altishofen:
-
 K 12
 
-Emmen - Ruswil - Ettiswil - Alberswil (Rottalstrasse)
+Emmen – Ruswil – Ettiswil – Alberswil (Rottalstrasse)
 Emmen:
 
-Abzweigung ab K 13 (Lorenkreuzung) Grenze Littau (Silberlingen)
+Abzweigung ab K 13 (Lorenkreuzung) –
+Grenze Luzern (Silberlinge)
 
-1270
+1263
 
-Littau:
+Luzern:
 
-Grenze Emmen (Silberlingen) Grenze Neuenkirch (Stächenrain)
+Grenze Emmen (Silberlinge) –
+Grenze Neuenkirch (Stächenrain)
 
-970
+965
 
 Neuenkirch:
 
-Grenze Littau (Stächenrain) Grenze Ruswil (Ragen)
+Grenze Luzern (Stächenrain) –
+Grenze Ruswil (Raage)
 
-2130
+2121
 
 Ruswil:
 
-Grenze Neuenkirch (Ragen) Grenze Buttisholz (Stalten)
+Grenze Neuenkirch (Raage) –
+Grenze Buttisholz (Stalte)
 
-9040
+9037
 
 Buttisholz:
 
-Grenze Ruswil (Stalten) Grenze Grosswangen (Wacht)
+Grenze Ruswil (Stalte) –
+Grenze Grosswangen (Wacht)
 
 3060
 
 Grosswangen:
 
-Grenze Buttisholz (Wacht) Grenze Ettiswil (Bruwald)
+Grenze Buttisholz (Wacht) –
+Grenze Ettiswil (Bruwald)
 
-3940
+3939
 
 Ettiswil:
 
-Grenze Grosswangen (Bruwald) - K 12 Grenze Alberswil (EW)
+Grenze Grosswangen (Bruwald) –
+Grenze Alberswil (Bruggmatt)
 
-2180
+2165
 
-Nr. 757-A1
 Alberswil:
 
-5
-Grenze Ettiswil (EW) Anschluss an K 11 (Alberswil Pkt. 522)
+Grenze Ettiswil (Bruggmatt) –
+Anschluss an K 11 (Alberswil Pkt. 522)
 
-330
+328
+
+Nr. 757-A1
+
+4
+
+Länge m
 
 K 13
 
-Littau - Emmenbrücke - Sursee - Dagmersellen - Reiden
-
-(T 4)
-
+Luzern–Emmenbrücke–Sursee–Dagmersellen–Reiden–Wikon
 Luzern:
 
-Pilatusplatz - Hirschengraben Kasernenplatz - Baselstrasse - Grenze Littau
-(Grenzweg)
+Pilatusplatz – Hirschengraben –
+3192
+Kasernenplatz – Militär-/Gütschstrasse –
+Grenze Emmen (Reussbühlbrücke)
+inkl. K 13b Abzweigung ab K 13 –
+282
+Hallwilerweg – Anschluss K 13/K 4 (Pilatusplatz)
+inkl. K 13z Abzweigung ab K 13 –
+182
+Baselstrasse – Anschluss K 13 (Kasernenplatz)
 
-1550
+Emmen, Luzern:
 
-Littau:
-
-Grenze Luzern (Grenzweg) Grenze Emmen (Zollhausbrücke)
-
-1580
+inkl. K 13c Seetalplatz Abzweigung ab K 13 –
+obere Zollhausbrücke – Anschluss K 13
+(Reussbühlbrücke)
+inkl. K 13d Seetalplatz Abzweigung K 13c
+(Zollhaus) – Anschluss an K 16
 
 Emmen:
 
-Grenze Littau (Zollhausbrücke) Grenze Neuenkirch (Geisselermoos)
+678
+331
 
-6170
+Grenze Luzern (Reussbühlbrücke) –
+Grenze Neuenkirch (Geisselermoos)
+inkl. K 13e Sprengi Abzweigung ab K 13 –
+Anschluss an K 13 (Neuenkirchstrasse)
+
+5798
 
 Neuenkirch:
 
-Grenze Emmen (Geisselermoos) Grenze Nottwil (Eggerswil)
+Grenze Emmen (Geisselermoos) –
+Grenze Nottwil (Neuhus)
 
-5920
+5934
 
 Nottwil:
 
-Grenze Neuenkirch (Eggerswil) Grenze Oberkirch (St. Margreten)
+Grenze Neuenkirch (Neuhus) –
+Grenze Oberkirch (St. Margrete)
 
-4150
+4155
 
 Oberkirch:
 
-Grenze Nottwil (St. Margreten) Grenze Sursee (Hasenwartweg)
+Grenze Nottwil (St. Margrete) –
+Grenze Sursee (Hasenwartweg)
 
-3480
+3482
 
 Sursee:
 
-Grenze Oberkirch (Hasenwartweg) Grenze Knutwil (Surseerwald)
+Grenze Oberkirch (Hasenwartweg) –
+Grenze Knutwil (Sursiwald)
 
-1910
+1907
 
 Knutwil:
 
-Grenze Sursee (Surseerwald) Grenze Buchs (Pkt. 543)
+Grenze Sursee (Sursiwald) –
+Grenze Dagmersellen (Pkt. 543)
 
-3880
-
-Buchs:
-
-Grenze Knutwil (Pkt. 543) Grenze Uffikon (Chlistein)
-
-1990
-
-Uffikon:
-
-Grenze Buchs (Chlistein) Grenze Dagmersellen (Längmatten)
-
-1780
+3872
 
 Dagmersellen:
 
-Grenze Uffikon (Längmatten) Grenze Langnau (An der Wigeren)
+Grenze Knutwil (Pkt. 543) –
+Grenze Reiden (A der Wigere)
 
-4010
+7782
 
 Reiden:
 
-Grenze Langnau - Grenze Wikon
+Grenze Dagmersellen (A der Wigere) –
+Grenze Wikon
 
-2740
+2735
 
 Wikon:
 
-Grenze Reiden - Kantonsgrenze Aargau
+Grenze Reiden – Kantonsgrenze Aargau
 
-2480
+2483
 
-6
-K 13a
+Abzweigung ab K 13 (Kreisel Mülifeld) –
+Abzweigung Sumpf (Kapelle Buchs)
+
+879
+
+90
+
+K 13a Dagmersellen
+Dagmersellen:
+
+5
 
 Nr. 757-A1
-Buchs
-Buchs:
+
+Länge m
 
 K 14
 
 K 15
 
-Abzweigung ab K 13 Abzweigung Sumpf (Kapelle)
-
-860
-
-Sursee - Triengen (Suhrentalstrasse)
+Sursee – Triengen (Suhrentalstrasse)
 Sursee:
 
-Abzweigung ab K 18 (Kreuzung
-Schlottermilch) - Grenze Schenkon
-(Schwizermatt)
+Abzweigung ab K 18 (Kreisel Schlottermilch) –
+Grenze Schenkon (Schwizermatt)
 
-790
+788
 
 Schenkon:
 
-Grenze Sursee (Schwizermatt) Grenze Geuensee (Zollhus)
+Grenze Sursee (Schwizermatt) –
+Grenze Geuensee (Zollhus)
 
 960
 
 Geuensee:
 
-Grenze Schenkon (Zollhus) Grenze Büron (Schlehrüti)
+Grenze Schenkon (Zollhus) –
+Grenze Büron (Schlehrüti)
 
-1840
+1833
 
 Büron:
 
-Grenze Geuensee (Schlehrüti) Grenze Triengen (Triengerächer)
+Grenze Geuensee (Schlehrüti) –
+Grenze Triengen (Triengerächer)
 
-2230
+2252
 
 Triengen:
 
-Grenze Büron (Triengerächer) Kantonsgrenze Aargau
+Grenze Büron (Triengerächer) –
+Kantonsgrenze Aargau
 
-4030
+4020
 
-Emmen - Hildisrieden - Beromünster - Gunzwil
+Emmen–Hildisrieden–Beromünster
 Emmen:
 
-Abzweigung ab K 13 (Sprengi) Grenze Rothenburg (Rotbachbrücke)
+Abzweigung ab K 13 (Sprengi) –
+Grenze Rothenburg (Rotbachbrücke)
 
-1170
+1213
 
 Rothenburg:
 
-Grenze Emmen (Rotbachbrücke) Grenze Rain (Sandblattenwald)
+Grenze Emmen (Rotbachbrücke) –
+Grenze Rain (Sandblattewald)
 
-4190
+4185
 
 Rain:
 
-Grenze Rothenburg (Sandblattenwald) Grenze Hildisrieden (Hapferen)
+Grenze Rothenburg (Sandblattewald) –
+Grenze Hildisrieden (Hapfere)
 
-1290
+1300
 
 Hildisrieden:
 
-Grenze Rain (Hapferen) Grenze Neudorf (Länzenhof)
+Grenze Rain (Hapfere) –
+Grenze Beromünster (Länzehof)
 
-3160
-
-Neudorf:
-
-Grenze Hildisrieden (Länzenhof) Grenze Beromünster (Moos)
-
-4530
+3159
 
 Beromünster:
 
-Grenze Neudorf (Moos) Grenze Gunzwil (Pkt. 645)
+Grenze Hildisrieden (Länzehof) –
+Kantonsgrenze Aargau (Zollhus)
 
-2500
+9033
 
-Nr. 757-A1
-Gunzwil:
-K 16
+Rothenburg:
 
-K 16a
+Abzweigung ab K 15 (Kreisel Bärtiswil) –
+Grenze Emmen (Gibel)
 
-7
-Grenze Beromünster (Pkt. 645) Kantonsgrenze Aargau (Zollhus)
+2238
 
-2030
-
-Emmen - Hochdorf - Aesch (Seetalstrasse)
 Emmen:
 
-Abzweigung ab K 13 (Seetalplatz) Grenze Eschenbach (Waldibrücke)
+Grenze Rothenburg (Gibel) –
+Anschluss an K 13 (Lore)
 
-6280
+350
+
+K 15a Rothenburg–Emmen
+
+K 16
+
+Emmen – Hochdorf – Aesch (Seetalstrasse)
+Emmen:
 
 Eschenbach:
 
-Grenze Emmen (Waldibrücke) Grenze Ballwil (Balm)
+Abzweigung ab K 13 (Seetalplatz) –
+Grenze Eschenbach (Waldibrugg)
+inkl. K 16z Abzweigung ab K 16 –
+Einmündung K 16 (Seetalstrasse Zufahrt
+Einkaufszentren)
 
-4210
+5914
+
+Grenze Emmen (Waldibrugg) –
+Grenze Ballwil (Balm)
+
+4212
+
+510
+
+Nr. 757-A1
+
+6
+
+Länge m
 
 Ballwil:
 
-Grenze Eschenbach (Balm) Grenze Hohenrain (Weierhus)
+Grenze Eschenbach (Balm) –
+Grenze Hohenrain (Weierhus)
 
-1600
+1599
 
 Hohenrain:
 
-Grenze Ballwil (Weierhus) Grenze Hochdorf (Wirtlenwald)
+Grenze Ballwil (Weierhus) –
+Grenze Hochdorf (Wirtlenwald)
 
-450
+466
 
 Hochdorf:
 
-Grenze Hohenrain (Wirtlenwald) Grenze Hohenrain (Gölpi)
+Grenze Hohenrain (Wirtlenwald) –
+Grenze Hohenrain (Gölpi)
 
-4700
+4707
 
 Hohenrain:
 
-Grenze Hochdorf (Gölpi) Grenze Gelfingen (Pkt. 478)
+Grenze Hochdorf (Gölpi) –
+Grenze Hitzkirch (Pkt. 478)
 
-640
-
-Gelfingen:
-
-Grenze Hohenrain (Pkt. 478) Grenze Hitzkirch (Schliessbach)
-
-2720
+606
 
 Hitzkirch:
 
-Grenze Gelfingen (Schliessbach) Grenze Altwis
+Grenze Hohenrain (Pkt. 478) – Grenze Altwis
 
-1460
+4171
 
 Altwis:
 
-Grenze Hitzkirch - Grenze Aesch (Moos)
+Grenze Hitzkirch – Grenze Aesch (Moos)
 
 1840
 
 Aesch:
 
-Grenze Altwis (Moos) Kantonsgrenze Aargau (Pkt. 492)
+Grenze Altwis (Moos) –
+Kantonsgrenze Aargau (Pkt. 492)
 
-3000
+2994
 
-Gelfingen:
-
-Abzweigung ab K 16 (Gelfingen Pkt. 473) Grenze Hitzkirch (Schliessbach)
-
-560
-
-Hitzkirch:
-
-Grenze Gelfingen (Schliessbach) Grenze Ermensee (Station Hitzkirch)
-
-900
-
-Gelfingen - Mosen
-
-8
+K 16a Hitzkirch–Ermensee–Beromünster
 
 K 17
 
-K 17a
+Hitzkirch:
 
-K 18
+Abzweigung ab K 16 (Kreisel Gelfingen) –
+Grenze Ermensee (Station Hitzkirch)
 
-Nr. 757-A1
+1455
+
 Ermensee:
 
-Grenze Hitzkirch (Station Hitzkirch) Grenze Mosen (Ribächer)
+Grenze Hitzkirch (Station Hitzkirch) –
+Grenze Hitzkirch (Ribächer)
 
-2240
+2222
 
-Mosen:
+Hitzkirch:
 
-Grenze Ermensee (Ribächer) Grenze Schwarzenbach (Pkt. 467)
+Grenze Ermensee (Ribächer) –
+Grenze Beromünster (Pkt. 467)
 
-1470
-
-Schwarzenbach:
-
-Grenze Mosen (Pkt. 467) Kantonsgrenze Aargau (Rüteli)
-
-480
-
-Luzern - Ebikon - Root - Honau
-Luzern:
-
-Abzweigung ab K 2 (Luzernerhof) - Alpenund Löwenstrasse - Zürichstrasse Schlossberg - Maihofstrasse Grenze Ebikon (Maihof)
-
-1960
-
-Ebikon:
-
-Grenze Luzern (Maihof) Grenze Dierikon (Unter Filderen)
-
-4540
-
-Dierikon:
-
-Grenze Ebikon (Unter Filderen) Grenze Root (Feldhof)
-
-1370
-
-Root:
-
-Grenze Dierikon (Feldhof) Grenze Gisikon (Station)
-
-2770
-
-Gisikon:
-
-Grenze Root (Station) - Grenze Honau
-
-1100
-
-Honau:
-
-Grenze Gisikon Kantonsgrenze Zug (Pkt. 437)
-
-1190
-
-Gisikon - Chörbligen (Dietwil AG)
-Gisikon:
-
-Abzweigung ab K 17 (Neuhaus) Grenze Inwil (Reussbrücke)
-
-120
-
-Inwil:
-
-Grenze Gisikon (Reussbrücke) Kantonsgrenze Aargau (Unter-Chörbligen)
-
-1890
-
-Ufhusen - Gettnau - Ettiswil - Sursee - Beromünster
-Ufhusen:
-
-Kantonsgrenze Bern (Äschwald Pkt. 631) Grenze Zell (Pkt. 617)
-
-1360
-
-Nr. 757-A1
-
-K 19
-
-9
-
-Zell:
-
-Grenze Ufhusen (Pkt. 617) Grenze Gettnau (Chratzeren)
-
-5010
-
-Gettnau:
-
-Grenze Zell (Chratzeren) Grenze Alberswil (Ziegelei)
-
-2990
-
-Alberswil:
-
-Grenze Gettnau (Ziegelei) Grenze Ettiswil (Kreisel Burgrain)
-
-1320
-
-Ettiswil:
-
-Grenze Alberswil (Kreisel Burgrain) Ettiswil (Pkt. 517) - Grenze Kottwil
-(Chrüzacher)
-
-2610
-
-Kottwil:
-
-Grenze Ettiswil (Chrützacher) Grenze Mauensee (Hagimoos)
-
-2350
-
-Mauensee:
-
-Grenze Kottwil (Hagimoos) Grenze Oberkirch (Breiten)
-
-2190
-
-Oberkirch:
-
-Grenze Mauensee (Breiten) Grenze Sursee (Kotten)
-
-1080
-
-Sursee:
-
-Grenze Oberkirch (Kotten) K 13 (Kottenkreuzung) Grenze Schenkon (Maria-Zell)
-
-2520
-
-Schenkon:
-
-Grenze Sursee (Maria-Zell) Grenze Gunzwil (Tann)
-
-2460
-
-Gunzwil:
-
-Grenze Schenkon (Tann) - K 53 (Pkt. 698) Grenze Beromünster (Pkt. 675)
-
-4050
+1488
 
 Beromünster:
 
-Grenze Gunzwil (Pkt. 675) Anschluss an K 15 (Hotel Ochsen)
+Grenze Hitzkirch (Pkt. 467) –
+Kantonsgrenze Aargau (Rüteli)
 
-470
+477
 
-Horw - Hergiswil (NW)
+Luzern–Ebikon–Root–Honau
+Luzern:
+
+Abzweigung ab K 2 (Luzernerhof) –
+1692
+Löwenstrasse – Zürichstrasse – Schlossberg –
+Maihofstrasse – Grenze Ebikon (Maihof)
+inkl. K 17z Abzweigung ab K 17
+311
+(Zürichstrasse) – Alpenstrasse – Anschluss an K 2
+
+Ebikon:
+
+Grenze Luzern (Maihof) –
+Grenze Dierikon (Under Fildere)
+
+4539
+
+Dierikon:
+
+Grenze Ebikon (Under Fildere) –
+Grenze Root (Feldhof)
+
+1371
+
+Root:
+
+Grenze Dierikon (Feldhof) –
+Grenze Gisikon (Bahnhof)
+
+2764
+
+Gisikon:
+
+Grenze Root (Bahnhof) – Grenze Honau
+
+1099
+
+Honau:
+
+Grenze Gisikon – Kantonsgrenze Zug (Pkt. 437) 1191
+
+7
+
+Nr. 757-A1
+
+Länge m
+
+K 17a Gisikon – Chörbligen (Dietwil AG)
+Gisikon:
+
+Abzweigung ab K 17 (Pkt. 418) –
+Grenze Inwil (Reussbrücke)
+
+119
+
+Inwil:
+
+Grenze Gisikon (Reussbrücke) –
+Kantonsgrenze Aargau (Chörbligen)
+
+1935
+
+K 17b Udligenswil–Dierikon–Root
+Udligenswil:
+
+Abzweigung ab K 30 (Pkt. 548) –
+Grenze Dierikon (Götzental)
+
+1352
+
+Dierikon:
+
+Grenze Udligenswil (Götzental) –
+Grenze Root (Charenbach)
+
+1648
+
+Root:
+
+Grenze Dierikon (Charenbach) –
+Anschluss an K 17 (Kreisel Längenbold)
+
+294
+
+Ebikon:
+
+Abzweigung ab K 17 (Hofmatt) –
+Grenze Buchrain
+
+718
+
+Buchrain:
+
+Grenze Ebikon – Kreisel Rütiweid
+
+604
+
+K 17c Ebikon–Buchrain
+
+K 18
+
+Ufhusen–Gettnau–Ettiswil–Sursee–Beromünster
+Ufhusen:
+
+Kantonsgrenze Bern (Äschwald Pkt. 631) –
+Grenze Zell (Pkt. 617)
+
+1392
+
+Zell:
+
+Grenze Ufhusen (Pkt. 617) –
+Grenze Gettnau (Chratzere)
+
+5024
+
+Gettnau:
+
+Grenze Zell (Chratzere) –
+Grenze Alberswil (Ziegelei)
+
+2986
+
+Alberswil:
+
+Grenze Gettnau (Ziegelei) –
+Grenze Ettiswil (Kreisel Burgrain)
+
+1321
+
+Ettiswil:
+
+Grenze Alberswil (Kreisel Burgrain) –
+Anschluss K 12 (Kreisel Süd)
+Abzweigung ab K 12 (Pkt. 517, Kreisel Nord) –
+Grenze Mauensee (Hagimoos)
+
+4847
+
+Mauensee:
+
+Grenze Ettiswil (Hagimoos) –
+Grenze Oberkirch (Breite)
+
+2143
+
+Oberkirch:
+
+Grenze Mauensee (Breite) –
+Grenze Sursee (Chotte)
+
+1116
+
+Nr. 757-A1
+
+8
+
+Länge m
+
+K 19
+
+Sursee:
+
+Grenze Oberkirch (Chotte) – K 13
+(Kreisel Chotten) –
+Grenze Schenkon (Maria-Zell)
+
+2506
+
+Schenkon:
+
+Grenze Sursee (Maria-Zell) –
+Grenze Beromünster (Tann)
+
+2450
+
+Beromünster:
+
+Grenze Schenkon (Tann) –
+Anschluss an K 15 (Fläcke)
+
+4652
+
+Luzern – Hergiswil (NW)
+Luzern:
+
+Abzweigung ab K 32 (Kreisel Waldegg) –
+Grenze Kriens (Unterführung zb)
+
+223
+
+Kriens:
+
+Grenze Luzern (Unterführung zb) –
+Grenze Horw (Steinibach)
+
+1765
+
 Horw:
 
-Anschluss an K 32 (Ennethorw
-Scheidhaldenbach) - Kantonsgrenze
-Nidwalden
+Grenze Kriens (Steinibach) –
+Kantonsgrenze Nidwalden
 
-1040
+2207
 
-10
+K 19a Horw – Anschluss A 2 Schlund
+
 K 30
 
 K 31
 
-K 31a
+Horw:
 
-Nr. 757-A1
-Luzern - Adligenswil - Udligenswil - Meierskappel
+Abzweigung ab Kreisel Merkur –
+Grenze Kriens (Schlimbach)
+
+551
+
+Kriens:
+
+Grenze Horw (Schlimbach) –
+Anschluss an K 19 (Kreisel Schlund)
+
+529
+
+Luzern–Adligenswil–Udligenswil–Meierskappel
 Luzern:
 
-Abzweigung ab K 2 (Brüelstrasse) Schädrütistrasse - Grenze Adligenswil
+Abzweigung ab K 2 (Kreisel Verkehrshaus) –
+Schädrütistrasse –
+Grenze Adligenswil (Schädrüti)
 
-1410
+1400
 
 Adligenswil:
 
-Grenze Luzern (Schädrüti) Grenze Udligenswil (Ried)
+Grenze Luzern (Schädrüti) –
+Grenze Udligenswil (Ried)
 
-4070
+4057
 
 Udligenswil:
 
-Grenze Adligenswil (Ried) Grenze Meierskappel (Robmatt)
+Grenze Adligenswil (Ried) –
+Grenze Meierskappel (Hinder Robmatt)
 
-3960
+3965
 
 Meierskappel:
 
-Grenze Udligenswil (Robmatt) Meierskappel (Pkt. 497) - Kantonsgrenze
-Zug (Späck)
+Grenze Udligenswil (Hinder Robmatt) –
+Meierskappel (Pkt. 497) –
+Kantonsgrenze Zug (Späck)
 
-3570
+3561
 
-Sedel - Ibach - Seetalplatz
+Sedel–Ibach–Seetalplatz
 Luzern:
 
-Abzweigung ab K 17 (Schlossberg) Sedelstrasse - Grenze Ebikon (Pkt. 422)
+Abzweigung ab K 17 (Schlossberg) –
+Sedelstrasse – Grenze Ebikon (Pkt. 422)
+inkl. 31b Kreisel Rosenberg – Friedentalstrasse
+– Anschluss an K 17 (Schlossberg)
 
-1190
+1145
+184
 
-Ebikon:
-
-Grenze Luzern (Pkt. 422) Grenze Luzern (457)
-
-1130
-
-Luzern:
-
-Grenze Ebikon (Pkt. 457) Grenze Littau (Reuss)
-
-600
-
-Littau:
-
-Grenze Luzern (Reuss) Grenze Emmen (Kleine Emme)
-
-120
-
-Emmen:
-
-Grenze Littau (Kleine Emme) Anschluss an K 13 (Seetalplatz)
-
-370
-
-Ebikon:
-
-Abzweigung ab K 31 (Sedel) Grenze Emmen (Reuss)
-
-500
-
-Emmen:
-
-Grenze Ebikon (Reuss) Anschluss an K 16 (Emmen)
-
-430
-
-Sedel - Emmen
+9
 
 Nr. 757-A1
-K 32
 
-K 32a
+Länge m
 
-Luzern - Ennethorw
+Ebikon:
+
+Grenze Luzern (Pkt. 422) –
+Grenze Luzern (Pkt. 458)
+
+1107
+
 Luzern:
 
-Abzweigung ab K 4 (Eichhof) Horwerstrasse - Grenze Horw (Blindenheim)
+Grenze Ebikon (Pkt. 458) –
+Grenze Emmen (Kl. Emme)
 
-1520
+527
 
-Horw:
+Emmen:
 
-Grenze Luzern (Blindenheim) Anschluss an K 19 (Ennethorw
-Scheidhaldenbach)
+Grenze Luzern (Kl. Emme) –
+Anschluss an K 13 (Seetalplatz)
 
-2640
+197
 
-Abzweigung ab K 2 (Bahnhofplatz) Zentralstrasse - Bundesplatz - Bundesstrasse Anschluss an K 4 (Paulusplatz)
+Ebikon:
 
-1110
+Abzweigung ab K 31 (Sedel) –
+Grenze Emmen (Reuss)
+
+517
+
+Emmen:
+
+Grenze Ebikon (Reuss) – Anschluss an K 16
+
+436
+
+Abzweigung ab K 4 (Eichhof) –
+Horwerstrasse – Anschluss an K 19
+(Kreisel Waldegg)
+
+1439
+
+Abzweigung ab K 2 (Bahnhofplatz) –
+Zentralstrasse – Bundesplatz – Bundesstrasse –
+Anschluss an K 4 (Paulusplatz)
+inkl. K 32z Gegenrichtung Bundesplatz
+
+1057
+
+K 31a Sedel–Emmen
+
+K 32
 
 Luzern
 Luzern:
 
+K 32a Luzern
+Luzern:
+
 K 33
 
-K 33a
+198
 
-K 33b
-
-11
-
-Blatten - Malters - Langnauerbrücke
+Blatten–Malters–Langnauerbrücke
 Malters:
 
-Abzweigung ab K 4 (Blatten) Grenze Werthenstein (Rümligbrücke)
+Abzweigung ab K 4 (Kreisel Blatten) –
+Grenze Werthenstein (Rümligbrücke)
 
-5480
+5496
 
 Werthenstein:
 
-Grenze Malters (Rümligbrücke) Grenze Ruswil (Langnauerbrücke)
+Grenze Malters (Rümligbrücke) –
+Grenze Ruswil (Langnauerbrücke)
 
-2380
+2378
 
 Ruswil:
 
-Grenze Werthenstein (Langnauerbrücke) Anschluss an K 10
+Grenze Werthenstein (Langnauerbrücke) –
+Anschluss an K 10
 
-120
+113
 
+Abzweigung ab K 13 (Kreisel Kreuzstutz) –
+Bernstrasse – Anschluss an K 4 (Horüti)
+
+3825
+
+K 33a Luzern
 Luzern:
 
-Abzweigung ab K 13 (Kreuzstutz) Bernstrasse - Grenze Littau (Rönnimoos)
-
-720
-
-Littau:
-
-Grenze Luzern (Rönnimoos) - Hohrüti Anschluss an K 4 (Pkt. 544)
-
-3020
-
-Luzern - Littau
-
-Malters - Schwarzenberg
+K 33b Malters–Schwarzenberg
 Malters:
 
-Abzweigung ab K 33 (Kreuz) Grenze Schwarzenberg (Schlatt)
+Abzweigung ab K 33 (Schwarzenbergstrasse) –
+Grenze Schwarzenberg (Schlatt)
 
-3550
+3562
 
 Schwarzenberg:
 
-Grenze Malters (Schlatt) Schwarzenberg (Pkt. 831, Gasthaus Rössli)
+Grenze Malters (Schlatt) –
+Schwarzenberg (Pkt. 831)
 
-1490
+1462
 
-12
+Nr. 757-A1
+
+10
+
+Länge m
+
 K 34
 
+Wolhusen–Ruswil
+Wolhusen:
+
+Abzweigung ab K 10 (Bahnhof) –
+Grenze Ruswil (Walferdingen)
+
+657
+
+Ruswil:
+
+Grenze Wolhusen (Walferdingen) –
+Anschluss an K 12 (Ruswil)
+
+4370
+
+Abzweigung ab K 34 (Leinstrasse) –
+Einmündung K 12
+
+855
+
+K 34a Ruswil
+Ruswil
 K 35
 
 K 36
 
-K 37
-
-Nr. 757-A1
-Wolhusen - Ruswil
-Wolhusen:
-
-Abzweigung ab K 10 (Bahnhof) Grenze Ruswil (Wolferdingen)
-
-650
-
-Ruswil:
-
-Grenze Wolhusen (Wolferdingen) Anschluss an K 12 (Ruswil)
-
-4370
-
-Rossei - Doppleschwand - Romoos
+Rossei–Doppleschwand–Romoos
 Werthenstein:
 
-Abzweigung ab K 10 (Rossei) Grenze Entlebuch (Chappelboden)
-
-850
-
-Entlebuch:
-
-Grenze Werthenstein (Chappelboden) Grenze Doppleschwand (Chappelbodenbrücke)
-
-430
-
-Doppleschwand:
-
-Grenze Entlebuch (Chappelbodenbrücke) Grenze Romoos (Widigbrücke)
-
-4010
-
-Romoos:
-
-Grenze Doppleschwand (Widigbrücke) Romoos (Pkt. 791, Gemeindehaus)
-
-1250
-
-Schüpfheim - Flühli - Sörenberg
-Schüpfheim:
-
-Abzweigung ab K 10 (Landbrügg) Grenze Escholzmatt (Lammschlucht)
-
-2370
-
-Escholzmatt:
-
-Grenze Schüpfheim (Lammschlucht) Grenze Flühli (Tännli)
-
-930
-
-Flühli:
-
-Grenze Escholzmatt (Tännli) Sörenberg (Kirche Pkt. 1159) Kantonsgrenze Obwalden
-
-15190
-
-Escholzmatt:
-
-Abzweigung ab K 10 (Wiggen) Grenze Marbach (Hilferenbrücke)
-
-2200
-
-Marbach:
-
-Grenze Escholzmatt (Hilferenbrücke) Kantonsgrenze Bern (Wald)
-
-5510
-
-Wiggen - Marbach
-
-Nr. 757-A1
-K 40
-
-K 41
-
-K 41a
-
-K 42
-
-13
-
-Willisau - Hergiswil
-Willisau-Stadt:
-
-Abzweigung ab K 11 (Unteres Tor) Grenze Willisau-Land (Bürgerheim)
-
-1200
-
-Willisau-Land:
-
-Grenze Willisau-Stadt (Bürgerheim) Grenze Hergiswil (Stockmatt)
-
-2520
-
-Hergiswil:
-
-Grenze Willisau-Land (Stockmatt) Hergiswil (Pkt. 647, Gasthaus Kreuz)
-
-1650
-
-Zell:
-
-Abzweigung ab K 18 (Hüswil) Grenze Ufhusen (Ruefswil)
-
-1780
-
-Ufhusen:
-
-Grenze Zell (Ruefswil) Grenze Luthern (Eimatt)
-
-1380
-
-Luthern:
-
-Grenze Ufhusen (Eimatt) Luthern (Pkt. 778.4, Gemeindehaus)
-
-5230
-
-Zell:
-
-Abzweigung ab K 18 (Hüswil) Grenze Ufhusen (Bifig)
-
-920
-
-Ufhusen:
-
-Grenze Zell (Bifig) - Ufhusen (Pkt. 713)
-
-1120
-
-Hüswil - Luthern
-
-Hüswil - Ufhusen
-
-Zell - Grossdietwil - Altbüron - St. Urban
-Zell:
-
-Abzweigung ab K 18 (Sonne) Grenze Fischbach (Wis)
+Abzweigung ab K 10 (Rossei) –
+Grenze Entlebuch (Chappelbode)
 
 1050
 
+Entlebuch:
+
+Grenze Werthenstein (Chappelbode) –
+Grenze Doppleschwand (Chappelbodenbrücke)
+
+419
+
+Doppleschwand:
+
+Grenze Entlebuch (Chappelbodenbrücke) –
+Grenze Romoos (Widigbrücke)
+
+3992
+
+Romoos:
+
+Grenze Doppleschwand (Widigbrücke) –
+Romoos (Gemeindehaus)
+
+1397
+
+Schüpfheim – Flühli – Grenze Kanton Obwalden
+Schüpfheim:
+
+Abzweigung ab K 10 (Landbrügg) –
+Grenze Escholzmatt-Marbach (Lammschlucht)
+
+Escholzmatt-Marbach: Grenze Schüpfheim (Lammschlucht) –
+Grenze Flühli (Tendli)
+Flühli:
+K 37
+
+Grenze Escholzmatt-Marbach (Tendli) –
+Sörenberg – Kantonsgrenze Obwalden
+
+917
+15149
+
+Wiggen–Escholzmatt-Marbach
+Escholzmatt-Marbach: Abzweigung ab K 10 (Wiggen) –
+Kantonsgrenze Bern (Wald)
+
+K 40
+
+2366
+
+7718
+
+Willisau–Hergiswil
+Willisau:
+
+Abzweigung ab K 11 (Kreisel Grundmatt) –
+Grenze Hergiswil (Stockmatt)
+
+4327
+
+Hergiswil:
+
+Grenze Willisau (Stockmatt) –
+Hergiswil (Pkt. 647)
+
+1649
+
+11
+
+Nr. 757-A1
+
+Länge m
+
+K 41
+
+Hüswil–Luthern
+Zell:
+
+Abzweigung ab K 18 (Hüswil) –
+Grenze Ufhusen (Ruefswil)
+
+1766
+
+Ufhusen:
+
+Grenze Zell (Ruefswil) –
+Grenze Luthern (Eimatt)
+
+1358
+
+Luthern:
+
+Grenze Ufhusen (Eimatt) –
+Luthern (Gemeindehaus)
+
+5253
+
+Zell:
+
+Abzweigung ab K 18 (Hüswil) –
+Grenze Ufhusen (Bifig)
+
+914
+
+Ufhusen:
+
+Grenze Zell (Bifig) – Ufhusen (Pkt. 713)
+
+1107
+
+K 41a Hüswil–Ufhusen
+
+K 42
+
+Zell–Grossdietwil–Altbüron–St. Urban
+Zell:
+
+Abzweigung ab K 18 (Kreisel Sonne) –
+Grenze Fischbach (Wis)
+
+1040
+
 Fischbach:
 
-Grenze Zell (Wis) Grenze Grossdietwil (Reiferswil)
+Grenze Zell (Wis) –
+Grenze Grossdietwil (Reiferswil)
 
-2680
+2654
 
 Grossdietwil:
 
-Grenze Fischbach (Reiferswil) Grenze Altbüron (Ängelger)
+Grenze Fischbach (Reiferswil) –
+Grenze Altbüron (Ängelger)
 
-2100
+2097
 
 Altbüron:
 
-Grenze Grossdietwil (Ängelger) Grenze Pfaffnau (Ludligen)
+Grenze Grossdietwil (Ängelger) –
+Grenze Pfaffnau (Ludlige)
 
-3120
+3153
 
-14
-
-Nr. 757-A1
 Pfaffnau:
 
-K 42a
+Grenze Altbüron (Ludlige) –
+Kantonsgrenze Bern (St. Urban)
 
-K 43b
+4236
 
+K 42a Altbüron – Kantonsgrenze Bern
+Altbüron:
+K 43
+
+Abzweigung ab K 42 (Pkt. 541) –
+Kantonsgrenze Bern (Pkt. 538)
+
+182
+
+Schötz–Feld–Ebersecken
+Schötz:
+
+Abzweigung ab K 11 (Pkt. 504) –
+Grenze Ebersecken (Gläng Pkt. 508)
+
+2596
+
+Ebersecken:
+
+Grenze Schötz (Gläng Pkt. 508) –
+Ebersecken (Pkt. 548,
+Abzweigung Richenthalerstrasse)
+
+2330
+
+Nr. 757-A1
+
+12
+
+Länge m
+
+K 43b Schötz
+Schötz:
 K 44
 
 K 45
 
-4230
+2250
 
-Altbüron - Kantonsgrenze Bern
-Altbüron:
-
-K 43
-
-Grenze Altbüron (Ludligen) Kantonsgrenze Bern (St. Urban)
-
-Abzweigung ab K 42 (Kreuz) Kantonsgrenze Bern (Pkt. 538)
-
-180
-
-Schötz - Feld - Ebersecken
-Schötz:
-
-Abzweigung ab K 11 (St. Mauritz) Grenze Ebersecken (Gläng Pkt. 508)
-
-2600
-
-Ebersecken:
-
-Grenze Schötz (Gläng Pkt. 508) Ebersecken (Pkt. 548, Abzweigung
-Richenthalerstrasse)
-
-2290
-
-Schötz:
-
-Abzweigung ab K 43 (Feld) Grenze Ohmstal (Waldmatt)
-
-1250
-
-Ohmstal:
-
-Grenze Schötz (Waldmatt) Ohmstal (Pkt. 628)
-
-930
-
+Nebikon–Wauwil–Mauensee–Knutwil
 Nebikon:
 
-Abzweigung ab K 11 (Wiggernbrücke) Grenze Egolzwil (Büelen)
+Abzweigung ab K 11
+(Kreisel Nebikon Nord) –
+Grenze Egolzwil (Büele)
 
-1430
+1417
 
 Egolzwil:
 
-Grenze Nebikon (Büelen) Grenze Wauwil (Pkt. 517)
+Grenze Nebikon (Büele) –
+Grenze Wauwil (Pkt. 517)
 
-2220
+2196
 
 Wauwil:
 
-Grenze Egolzwil (Pkt. 517) Wauwil (Einmündung Bahnhofstrasse)
+Grenze Egolzwil (Pkt. 517) –
+Grenze Mauensee (Stärnmatt)
 
-700
+1779
 
-Schötz - Ohmstal
+Mauensee:
 
-Nebikon - Wauwil
+Grenze Wauwil (Stärnmatt) –
+Grenze Knutwil (Stieremoos)
 
-Reiden - Langnau - Richenthal
+2390
+
+Knutwil:
+
+Grenze Mauensee (Stieremoos) –
+Anschluss an K 13 (St. Erhard)
+
+577
+
+Abzweigung ab K 13 – Richenthal (Pkt. 506)
+
+4045
+
+Reiden
 Reiden:
 
-Abzweigung ab K 13 Grenze Langnau (Wiggerbrücke)
-
-620
-
-Langnau:
-
-Grenze Reiden (Wiggerbrücke) Grenze Richenthal (Lupfen)
-
-2590
-
-Nr. 757-A1
-Richenthal:
 K 46
 
-K 46a
+Abzweigung ab K 43 (Kreisel Feld) –
+Ohmstal (Pkt. 628)
+
+Reiden–Pfaffnau–St. Urban
+Reiden:
+
+Abzweigung ab K 13 (Kreisel Sonne) –
+Kantonsgrenze Aargau (Grod)
+
+1765
+
+Pfaffnau:
+
+Kantonsgrenze Aargau (Under Tampech) –
+Grenze Roggliswil (Pkt. 549)
+
+3605
+
+Roggliswil:
+
+Grenze Pfaffnau (Pkt. 549) –
+Grenze Pfaffnau (Pkt. 493)
+
+1985
+
+Pfaffnau:
+
+Grenze Roggliswil (Pkt. 493)
+Anschluss an K 42 (Weierhof)
+
+1743
+
+Pfaffnau:
+
+Abzweigung ab K 46 (Steiacher Pkt. 523) –
+Grenze Roggliswil (Bächleten)
+
+509
+
+Roggliswil:
+
+Grenze Pfaffnau (Bächleten) – Roggliswil
+(Kirche, Abzweigung Winkel)
+
+961
+
+K 46a Pfaffnau–Roggliswil
+
+13
+
+Nr. 757-A1
+
+Länge m
 
 K 47
 
-15
-Grenze Langnau (Lupfen) Richenthal (Pkt. 506)
+K 48
 
-860
-
-Reiden - Pfaffnau - St. Urban
-Reiden:
-
-Abzweigung ab K 13 Grenze Langnau (Altacherbrücke)
-
-630
-
-Langnau:
-
-Grenze Reiden (Altacherbrücke) Kantonsgrenze Aargau (Grod)
-
-1140
-
-Pfaffnau:
-
-Kantonsgrenze Aargau (Unt. Tannbach) Grenze Roggliswil (Pkt. 549)
-
-3580
-
-Roggliswil:
-
-Grenze Pfaffnau (Pkt. 549) Grenze Pfaffnau (Muesbach)
-
-1930
-
-Pfaffnau:
-
-Grenze Roggliswil (Muesbach)
-Anschluss an K 42 (Weierhof)
-
-1850
-
-Pfaffnau - Roggliswil
-Pfaffnau:
-
-Abzweigung ab K 46 (Steinacher Pkt. 523) Grenze Roggliswil (Bächleten)
-
-500
-
-Roggliswil:
-
-Grenze Pfaffnau (Bächleten) Roggliswil (Pkt. 558)
-
-960
-
-Buttisholz - Oberkirch
+Buttisholz–Oberkirch
 Buttisholz:
 
-Abzweigung ab K 12 (Gugleren) Grenze Nottwil (Gattwil)
+Abzweigung ab K 12 (Kreisel Guglern) –
+Grenze Nottwil (Gattwil)
 
-3310
+3311
 
 Nottwil:
 
-Grenze Buttisholz (Gattwil) Grenze Oberkirch (Ifliken)
+Grenze Buttisholz (Gattwil) –
+Grenze Oberkirch (Iflikon)
 
-1830
+1769
 
 Oberkirch:
 
-Grenze Nottwil (Ifliken) - K 13 Oberkirch (Kirche)
+Grenze Nottwil (Iflikon) – Länggass (K 13) –
+Oberkirch (Kirche)
 
-1970
+2015
 
-16
-K 48
-
-K 49a
-
-Nr. 757-A1
-Neuenkirch - Sempach - Eich - Schenkon
+Neuenkirch–Sempach–Eich–Schenkon
 Neuenkirch:
 
-Abzweigung ab K 13 (Pkt. 520) Grenze Sempach (Seesatz)
+Abzweigung ab K 13 (Kreisel Lippenrüti) –
+Kreisel Gottsmänige – Grenze Sempach
 
-910
+1301
 
 Sempach:
 
-Grenze Neuenkirch (Seesatz) Grenze Eich (Wilibach)
+Grenze Neuenkirch – Kreisel Obermühle –
+Grenze Eich (Wilibach)
 
-4680
+4787
 
 Eich:
 
-Grenze Sempach (Wilibach) Grenze Schenkon (Wisen)
+Grenze Sempach (Wilibach) –
+Grenze Schenkon
 
-3020
+3018
 
 Schenkon:
 
-Grenze Eich (Wisen) Anschluss an K 14 (Zollhus)
+Grenze Eich – Anschluss an K 14
+(Kreisel Zollhus)
 
-3670
+3658
 
-Abzweigung ab K 13 (Hofacher) Knutwil (Pkt. 554)
+Abzweigung ab K 13 (Hofacher) –
+Knutwil (Pkt. 554)
 
-820
+800
 
-Knutwil
-Knutwil:
-
-K 49b
-
-K 50
-
-Büron - Schlierbach
 Büron:
 
-Abzweigung ab K 14 Grenze Schlierbach (Chrüzächer)
+Abzweigung ab K 14 (Kreisel Zentrum) –
+Grenze Schlierbach (Chrüzächer)
 
-2010
+1983
 
 Schlierbach:
 
-Grenze Büron (Chrüzächer) Schlierbach (Pkt. 700)
+Grenze Büron (Chrüzächer) – Schlierbach
+(Pkt. 700)
 
-570
+583
 
-Triengen - Kulmerau
+Abzweigung ab K 14 (Oberdorf) –
+Kulmerau (Pkt. 622)
+
+2830
+
+Abzweigung ab K 52 – Wilihof (Pkt. 515)
+
+1471
+
+Abzweigung ab K 14 – Winikon
+(Abzweigung Richtung Kirche)
+
+2592
+
+K 49a Knutwil
+Knutwil:
+K 49b Büron–Schlierbach
+
+K 50
+
+Triengen
 Triengen:
 
-Abzweigung ab K 14 (Restaurant Rössli) Grenze Kulmerau
-Grenze Triengen Kulmerau (Pkt. 622)
-
-1760
-
-Triengen:
-
-Abzweigung ab K 14 (Bürstenfabrik) Grenze Wilihof (Bruggacher)
-
-950
-
-Wilihof:
-
-Grenze Triengen (Bruggacher) Wilihof (Pkt. 515)
-
-570
-
-Kulmerau:
 K 51
 
-1120
+Triengen
+Triengen:
 
-Triengen - Wilihof
+K 52
+
+Triengen
+Triengen:
 
 Nr. 757-A1
-K 52
+
+14
+
+Länge m
 
 K 55
 
 K 56
 
-K 56a
-
-17
-
-Triengen - Winikon
-Triengen:
-
-Abzweigung ab K 14 Grenze Winikon (Eichwald)
-
-1320
-
-Winikon:
-
-Grenze Triengen (Eichwald) Winikon (Abzweigung Richtung Kirche)
-
-1270
-
-Sempach - Eschenbach
+Sempach–Eschenbach
 Sempach:
+Abzweigung ab K 48 (Kreisel Rainerstrasse) –
+Grenze Neuenkirch (Mättewil)
 
-Abzweigung ab K 48 (Schibler) Grenze Neuenkirch (Mättiwil)
-
-1610
+1608
 
 Neuenkirch:
 
-Grenze Sempach (Mättiwil) Grenze Rain (Sonnhalden)
+Grenze Sempach (Mättewil) –
+Grenze Rain (Sonnhalde)
 
-1260
+1069
 
 Rain:
 
-Grenze Neuenkirch (Sonnhalden) Grenze Eschenbach (Sagen)
+Grenze Neuenkirch (Sonnhalde) –
+Grenze Eschenbach (Sage)
 
-4110
+4293
 
 Eschenbach:
 
-Grenze Rain (Sagen) Anschluss an K 16 (Kloster)
+Grenze Rain (Sage) – Anschluss an K 16
+(Kloster)
 
-3070
+3069
 
-Sempach - Hildisrieden - Hochdorf
+Sempach–Hildisrieden–Hochdorf
 Sempach:
 
-Abzweigung ab K 48 (bei N2-Anschluss) Grenze Hildisrieden (Widercheer)
+Abzweigung ab K 48 (Kreisel Obermühle) –
+Grenze Hildisrieden (Widercheer)
 
-1990
+1982
 
 Hildisrieden:
 
-Grenze Sempach (Widercheer) Grenze Römerswil (Traselingen Pkt. 675)
+Grenze Sempach (Widercheer) –
+Grenze Römerswil (Traselinge Pkt. 675)
 
-2750
+2754
 
 Römerswil:
 
-Grenze Hildisrieden (Traselingen Pkt. 675) Grenze Hochdorf (Ziegelhus)
+Grenze Hildisrieden (Traselinge Pkt. 675) –
+Grenze Hochdorf (Ziegelhus)
 
-3500
+3491
 
 Hochdorf:
 
-Grenze Römerswil (Ziegelhus) Anschluss an K 16 (Restaurant Hirschen)
+Grenze Römerswil (Ziegelhus) –
+Anschluss an K 16 (Kreisel Braui)
 
-700
+774
 
-Traselingen - Römerswil - Herlisberg
+K 56a Traselingen–Römerswil
 Römerswil:
 
-Abzweigung ab K 56 (Traselingen Pkt. 675) Grenze Herlisberg (Mülibach)
+Abzweigung ab K 56 (Traselingen Pkt. 675) –
+Herlisberg (Pkt. 737)
 
-3710
+5338
 
-Herlisberg:
-
-Grenze Römerswil (Mülibach) Herlisberg (Pkt. 737)
-
-1630
-
-18
-K 56b
+K 56b Römerswil – Hitzkirch (Nunwil, Retschwil)
 
 K 57
 
-K 57a
-
-K 58
-
-Nr. 757-A1
-Huwil - Nunwil - Retschwil
 Römerswil:
 
-Abzweigung ab K 56 (Huwil Pkt. 475) Grenze Retschwil (Hinterfeld)
+Abzweigung ab K 56 (Huwil Pkt. 475) –
+Grenze Hitzkirch (Hinderfeldacher)
 
-3640
+3634
 
-Retschwil:
+Hitzkirch:
 
-Grenze Römerswil - Retschwil (Pkt. 482)
+Grenze Römerswil (Hinderfeldacher) –
+Retschwil (Pkt. 482)
 
-170
+187
 
-Beromünster - Rickenbach
+Beromünster–Rickenbach
 Beromünster:
 
-Abzweigung ab K 18 (Stalderain) Grenze Gunzwil (Linden)
+Abzweigung ab K 18 (Stift) –
+Grenze Rickenbach (Joderfeld)
 
-560
-
-Gunzwil:
-
-Grenze Beromünster (Linden) Grenze Rickenbach (Joderfeld)
-
-2200
+2625
 
 Rickenbach:
 
-Grenze Gunzwil (Joderfeld) Rickenbach (Abzweigung Richtung Niederwil)
+Grenze Beromünster (Joderfeld) –
+Rickenbach (Abzweigung Menzikerstrasse)
 
 590
 
-Rickenbach - Niederwil - Pfeffikon
-Rickenbach:
-
-Abzweigung ab K 57 (Rickenbach) Kantonsgrenze Aargau (Niederwil)
-
-1560
-
-Pfeffikon:
-
-Kantonsgrenze Aargau (Miserihübel) Pfeffikon (Kirche Pkt. 542)
-
-970
-
-Schwarzenbach - Mosen - Aesch
-Gunzwil:
-
-Abzweigung ab K 15 (Käserei Pkt. 616) Grenze Schwarzenbach (Pkt. 656)
-
-720
-
-Schwarzenbach:
-
-Grenze Gunzwil (Pkt. 656) Grenze Mosen (Moserwald)
-
-2870
-
-Mosen:
-
-Grenze Schwarzenbach (Moserwald) Grenze Aesch (ARA Pkt. 452.4)
-
-2070
-
-Aesch:
-
-Grenze Mosen (ARA Pkt. 452.4) Anschluss an K 16 (Aesch)
-
-1360
+15
 
 Nr. 757-A1
+
+Länge m
+
+K 57a Rickenbach–Niederwil–Pfeffikon
+
+K 58
+
 K 60
 
 K 61
 
+Rickenbach:
+
+Abzweigung ab K 57 (Menzikerstrasse) –
+Kantonsgrenze Aargau (Niederwil)
+
+1551
+
+Rickenbach:
+
+Kantonsgrenze Aargau (Miserihübel) –
+Pfeffikon (Kirche Pkt. 542)
+
+1038
+
+Beromünster–Hitzkirch–Aesch
+Beromünster:
+
+Abzweigung ab K 15 (Käserei Pkt. 616) –
+Grenze Hitzkirch (Moserwald)
+
+3535
+
+Hitzkirch:
+
+Grenze Beromünster (Moserwald) –
+Grenze Aesch (Altwiserbach)
+
+2093
+
+Aesch:
+
+Grenze Hitzkirch (Altwiserbach) –
+Anschluss an K 16 (Aesch)
+
+1371
+
+Hochdorf:
+
+Abzweigung ab K 16 (Hochdorf) –
+Grenze Hohenrain
+
+606
+
+Hohenrain:
+
+Grenze Hochdorf – Hohenrain (Pkt. 573)
+
+1843
+
+Hochdorf–Hohenrain
+
+Hohenrain
+Hohenrain:
+
 K 62
+
+Hitzkirch
+Hitzkirch:
 
 K 63
 
-K 64
+Abzweigung ab K 16 (Kreisel Gelfingen) –
+Sulz Abzweigung nach Hämikon
 
-19
+2342
 
-Hochdorf - Hohenrain
-Hochdorf:
+Abzweigung ab K 16 – Hämikon –
+Müswangen – Kantonsgrenze Aargau (Schlatt)
 
-Abzweigung ab K 16 (Hochdorf) Grenze Hohenrain
+6236
 
-610
-
-Hohenrain:
-
-Grenze Hochdorf - Hohenrain (Pkt. 573)
-
-1800
-
-Hohenrain:
-
-Abzweigung ab K 16 (Pkt. 474) Grenze Lieli (Pkt. 603)
-
-2320
-
-Lieli:
-
-Grenze Hohenrain (Pkt. 603) - Lieli (Pkt. 650)
-
-630
-
-Gelfingen:
-
-Abzweigung ab K 16 - Grenze Sulz (Chapf)
-
-1400
-
-Sulz:
-
-Grenze Gelfingen (Chapf) Abzweigung nach Hämikon
-
-950
-
-Baldegg - Lieli
-
-Gelfingen - Sulz
-
-Hitzkirch - Hämikon - Müswangen
+Hitzkirch
 Hitzkirch:
 
-Abzweigung ab K 16 Grenze Hämikon (Stockmatt)
+K 64
 
-2050
+Abzweigung ab K 16 (Pkt. 474) – Lieli (Pkt. 650) 2926
 
-Hämikon:
-
-Grenze Hitzkirch (Stockmatt) Grenze Müswangen (Feld)
-
-1550
-
-Müswangen:
-
-Grenze Hämikon (Feld) Grenze Hämikon (Allmend)
-
-1260
-
-Hämikon:
-
-Grenze Müswangen (Allmend) Grenze Müswangen (Schlatt)
-
-1110
-
-Müswangen:
-
-Grenze Hämikon (Schlatt) Kantonsgrenze Aargau
-
-270
-
-Abzweigung ab K 16 Grenze Schongau (Halden)
-
-880
-
-Aesch - Schongau
+Aesch–Schongau
 Aesch:
 
-20
+Abzweigung ab K 16 – Grenze Schongau (Halde) 931
+
+Schongau:
+
+Grenze Aesch (Halde) – Schongau
+(Mettmenschongau Pkt. 716)
+
+2192
 
 Nr. 757-A1
-Schongau:
+
+16
+
+Länge m
 
 K 65
 
-K 65a
+Dierikon–Buchrain–Inwil–Eschenbach
+Dierikon:
 
-Grenze Aesch (Halden) Schongau (Mettmenschongau Pkt. 716)
+Abzweigung ab K 17 (Under Fildere) –
+Grenze Buchrain (Ron)
 
-2170
-
-Ebikon - Inwil - Eschenbach
-Ebikon:
-
-Abzweigung ab K 17 (Hofmatt) Grenze Buchrain
-
-720
+314
 
 Buchrain:
 
-Grenze Ebikon Grenze Eschenbach (Rotbach)
+Grenze Dierikon (Ron) –
+Grenze Eschenbach (Rotbach)
 
-2690
+2150
 
 Eschenbach:
 
-Grenze Buchrain (Rotbach) Grenze Inwil (Winkelbach)
+Grenze Buchrain (Rotbach) –
+Grenze Inwil (Winkelbach)
 
-600
+594
 
 Inwil:
 
-Grenze Eschenbach (Winkelbach) Grenze Eschenbach (Fellhölzli)
+Grenze Eschenbach (Winkelbach) –
+Grenze Eschenbach (Fellhölzli)
 
-1070
+1057
 
 Eschenbach:
 
-Grenze Inwil (Fellhölzli) Anschluss an K 16 (Landhus)
+Grenze Inwil (Fellhölzli) –
+Anschluss an K 16 (Kreisel Rothli)
 
-940
+946
 
-Mettlen - Inwil - Gisikon
+K 65a Mettlen–Inwil–Gisikon
 Eschenbach:
 
-Abzweigung ab K 16 (Mettlen Pkt. 431) Grenze Inwil (Mettlen)
+Abzweigung ab K 16 (Mettlen Pkt. 431) –
+Grenze Inwil (Mettle)
+
+1034
 
 Inwil:
 
-Grenze Eschenbach (Mettlen) Anschluss an K 17a (Pkt. 412)
+Grenze Eschenbach (Mettle) –
+Anschluss an K 17a (Herzighus)
 
-Total Kantonsstrassennetz *
-* Strassenstrecken gemäss Angaben Vermessungsamt/GIS-Koordinationsstelle
+4383
 
-1040
-4400
-508 160
+Buchrain:
 
-Nr. 757-A1
+Abzweigung ab K 65 – Grenze Root
 
-21
+1334
 
-Das Verzeichnis der Kantonsstrassen ändert nach dem Ausbau der A2 im Raum
-Horw sowie nach dem Ausbau der Umfahrung Willisau wie folgt:
-Nach Ausbau A2 und dem Bau von verkehrsberuhigenden Massnahmen im Zentrum von Horw (Wegscheide [inkl.] bis Merkur [exkl.]):
-Länge m
-K 19
+Root:
 
-K 19a
+Grenze Buchrain –
+Einmündung Farnrainstrasse
 
-K 32
+160
 
-Luzern - Hergiswil (NW)
-Luzern:
+K 65c Buchrain–Root
 
-Abzweigung ab K 32 (Kreisel Allmend inkl.) Grenze Kriens (SBB-Linie)
+Total Kantonsstrassennetz
 
-220
-
-Kriens:
-
-Grenze Luzern (SBB-Linie) Kreisel Schlund (inkl.) Grenze Horw (Steinibach)
-
-1760
-
-Horw:
-
-Grenze Kriens (Steinibach) Kantonsgrenze Nidwalden
-
-2220
-
-Horw - Anschluss A2 Schlund
-Horw:
-
-Abzweigung ab Kreisel Merkur (inkl.) Grenze Kriens (Schlimbach)
-
-Kriens:
-
-Grenze Horw (Schlimbach)
-Anschluss an K 19 (Kreisel Schlund exkl.)
-
-530
-
-Luzern - Ennethorw
-Luzern:
-
-Abzweigung ab K 4 (Eichhof) Horwerstrasse Anschluss an K 19 (Kreisel Allmend exkl.)
-
-Nach Ausbau Umfahrung Willisau:
-K 11
-
-550
-
-Wolhusen - Willisau - Dagmersellen
-Wolhusen:
-
-Abzweigung ab K 10 (Rössliplatz) Grenze Menznau (Unterschlächten)
-
-1430
-
-Länge m
-1440
-
-22
-
-K 40
-
-Nr. 757-A1
-Menznau:
-
-Grenze Wolhusen (Unterschlächten) Grenze Willisau-Land (Marchstein)
-
-4250
-
-Willisau-Land:
-
-Grenze Menznau (Marchstein) Grenze Willisau-Stadt (Ischlagmatt)
-
-2900
-
-Willisau-Stadt:
-
-Grenze Willisau-Land (Ischlagmatt)
-Grenze Willisau-Land (Steinmatt)
-
-950
-
-Willisau-Land:
-
-Grenze Willisau-Stadt (Steinmatt)
-Grenze Willisau-Stadt (Stöckerhüsli)
-
-1750
-
-Willisau-Stadt:
-
-Grenze Willisau-Land (Stöckerhüsli)
-Grenze Alberswil (Widenmühle)
-
-260
-
-Alberswil:
-
-Grenze Willisau-Stadt (Widenmühle) Grenze Schötz (Eiholz)
-
-2830
-
-Schötz:
-
-Grenze Alberswil (Eiholz) Grenze Egolzwil (Brun)
-
-2990
-
-Egolzwil:
-
-Grenze Schötz (Brun) Grenze Nebikon (Brun)
-
-380
-
-Nebikon:
-
-Grenze Egolzwil (Brun) Grenze Altishofen (Adler)
-
-1050
-
-Altishofen:
-
-Grenze Nebikon (Adler) Grenze Dagmersellen (Gäuerhof)
-
-1440
-
-Dagmersellen:
-
-Grenze Altishofen (Gäuerhof) Anschluss an K 13 (Rössli Pkt. 481)
-
-1170
-
-Willisau - Hergiswil
-Willisau-Land:
-
-Abzweigung ab K 11 (Kreisel Ettiswilerstrasse) Grenze Willisau-Stadt (Grundmatt)
-
-210
-
-Willisau-Stadt:
-
-Grenze Willisau-Land (Grundmatt) Ettiswilerstrasse - Adlermatte Grenze Willisau-Land (Bürgerheim)
-
-1630
-
-Nr. 757-A1
-
-23
-
-Willisau-Land:
-
-Grenze Willisau-Stadt (Bürgerheim) Grenze Hergiswil (Stockmatt)
-
-2520
-
-Hergiswil:
-
-Grenze Willisau-Land (Stockmatt) Hergiswil (Pkt. 647, Gasthaus Kreuz)
-
-1650
-
-Total Kantonsstrassennetz nach dem
-Ausbau der A2 im Raum Horw
-sowie nach dem Ausbau der Umfahrung Willisau
-
-509 790
+523 387
