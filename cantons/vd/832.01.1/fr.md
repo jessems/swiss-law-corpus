@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "832.01.1"
 title: "RÈGLEMENT concernant la loi du 25 juin 1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2016-12-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/cd30df1f-b95f-40d9-bc24-8a0f1a876235/html"
+version: "2018-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/027defc3-1e44-4172-b433-3e8c72de0a72/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19046"
 format: "portal-html"
 ---
@@ -220,7 +220,7 @@ C1 est la première limite intermédiaire de revenu déterminant,
 
 A1 est la seconde limite intermédiaire de revenu déterminant,
 
-P est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C1 et inférieur ou égal à A1,
+P1 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C1 et inférieur ou égal à A1,
 
 B1 est la limite supérieure de revenu déterminant, à partir de laquelle l'assuré ne bénéficie plus de subside,
 
@@ -250,7 +250,7 @@ A2 est la seconde limite intermédiaire de revenu déterminant,
 
 R est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est inférieur ou égal à C2,
 
-P est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C2 et inférieur ou égal à A2,
+P2 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C2 et inférieur ou égal à A2,
 
 D2 est le subside maximum,
 
@@ -278,7 +278,7 @@ C3 est la première limite intermédiaire de revenu déterminant,
 
 A3 est la seconde limite intermédiaire de revenu déterminant,
 
-P est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C3 et inférieur ou égal à A3,
+P3 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C3 et inférieur ou égal à A3,
 
 G3 est le subside minimum,
 
@@ -308,7 +308,7 @@ C4 est la première limite intermédiaire de revenu déterminant,
 
 A4 est la seconde limite intermédiaire de revenu déterminant,
 
-P est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C4 et inférieur ou égal à A4,
+P4 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C4 et inférieur ou égal à A4,
 
 B4 est la limite supérieure de revenu déterminant, à partir de laquelle l'assuré ne bénéficie plus de subside,
 
@@ -338,7 +338,7 @@ A5 est la seconde limite intermédiaire de revenu déterminant,
 
 R est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est inférieur ou égal à C5,
 
-P est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C5 et inférieur ou égal à A5,
+P5 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C5 et inférieur ou égal à A5,
 
 D5 est le subside maximum,
 
@@ -366,7 +366,7 @@ C6 est la première limite intermédiaire de revenu déterminant,
 
 A6 est la seconde limite intermédiaire de revenu déterminant,
 
-P est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C6 et inférieur ou égal à A6,
+P6 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C6 et inférieur ou égal à A6,
 
 B6 est la limite supérieure de revenu déterminant, à partir de laquelle l'assuré ne bénéficie plus de subside,
 
@@ -392,13 +392,45 @@ C7 est la première limite intermédiaire de revenu déterminant,
 
 A7 est la seconde limite intermédiaire de revenu déterminant,
 
-P est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C7 et inférieur ou égal à A7,
+P7 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C7 et inférieur ou égal à A7,
 
 G7 est le subside minimum,
 
 B7 est la limite supérieure de revenu déterminant, à partir de laquelle l'assuré ne bénéficie plus de subside,
 
 Q est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à A7 et inférieur ou égal à B7,
+
+RD est le revenu déterminant applicable à l'unité économique de référence à laquelle appartient le requérant.
+
+Pour les adultes âgés de 26 ans et plus vivant en famille (couples sans enfant) :
+
+Si le revenu déterminant est égal à Fr 0.-, le subside est maximum et vaut D8,
+
+Si le revenu déterminant est inférieur ou égal à C8, le subside est déterminé par la formule 12 ci-après,
+
+Si le revenu déterminant est supérieur à C8 et inférieur ou égal à A8, le subside est déterminé par la formule 13 ci-après,
+
+Si le revenu déterminant est supérieur à A8 et inférieur ou égal à B8, le subside est minimum et vaut E8,
+
+Si le revenu déterminant est supérieur à B8, aucun subside n'est accordé,
+
+Paramètres :
+
+E8 est le subside minimum,
+
+F8 est le subside lorsque le revenu déterminant est égal à C8,
+
+C8 est la première limite intermédiaire de revenu déterminant,
+
+A8 est la seconde limite intermédiaire de revenu déterminant,
+
+R est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est inférieur ou égal à C8,
+
+P8 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C8 et inférieur ou égal à A8,
+
+D8 est le subside maximum,
+
+B8 est la limite supérieure du revenu déterminant, à partir de laquelle l'assuré ne bénéficie plus de subside,
 
 RD est le revenu déterminant applicable à l'unité économique de référence à laquelle appartient le requérant.
 
@@ -429,11 +461,19 @@ RD est le revenu déterminant applicable à l'unité économique de référence 
 
 ###### Art. 24 …[^39]
 
+###### Art. 24a Demande de subside (art. 15 loi)[^40]
+
+<sup>1</sup> La demande de subside peut être valablement déposée par voie électronique.
+
+<sup>2</sup> Le portail Internet prévu à cet effet permet de déposer une demande de subside en ligne. L'authentification est assurée par le dépôt d'une copie d'un document d'identité suisse, respectivement d'un titre de séjour pour étranger valable au moment du dépôt de la demande.
+
+<sup>3</sup> Le questionnaire présent sur le portail permet de différencier les demandes qui sont éligibles à une demande électronique de celles qui doivent se faire par un autre biais, notamment au guichet d'une agence d'assurances sociales.
+
 ## Chapitre III Octroi des subsides
 
-###### Art. 25 Naissance du droit au subside et décision d'octroi (art. 15 et 21 loi)[^40]
+###### Art. 25 Naissance du droit au subside et décision d'octroi (art. 15 et 21 loi)[^41]
 
-<sup>1</sup> Le droit au subside prend naissance le premier jour du mois suivant celui où la demande de subside est déposée, sous réserve de l'alinéa 1bis. Lorsque le requérant établit avoir été empêché sans sa faute de déposer plus tôt sa demande, il peut être accordé exceptionnellement un subside avec effet rétroactif, mais au plus tôt dès le début de la période de subside en cours.
+<sup>1</sup> Le droit au subside prend naissance le premier jour du mois suivant celui où la demande de subside est déposée, sous réserve de l'alinéa 1bis. Lorsque le requérant établit avoir été empêché sans sa faute de déposer plus tôt sa demande, ou lorsqu'il dépose sa demande à la suite d'une information périodique au sens de l'article 10 de la loi, il peut être accordé exceptionnellement un subside avec effet rétroactif, mais au plus tôt dès le début de la période de subside en cours.
 
 <sup>1bis</sup> Lorsqu'une personne devient bénéficiaire de l'une des catégories particulières de subside au sens de l'article 18, alinéas 1, lettre b et 2 de la loi[^12] , le droit au subside prend naissance le premier jour du mois au cours duquel la modification de la condition de l'assuré donnant droit au subside est survenue.
 
@@ -443,7 +483,7 @@ RD est le revenu déterminant applicable à l'unité économique de référence 
 
 <sup>4</sup> Le requérant en provenance d'un autre canton au cours de l'année ne peut bénéficier d'un subside pour l'année considérée, à moins qu'il bénéficie de prestations complémentaires à l'AVS/AI ou du revenu d'insertion.
 
-###### Art. 25a Modification en cours d'année (art. 21a loi)[^41]
+###### Art. 25a Modification en cours d'année (art. 21a loi)[^42]
 
 <sup>1</sup> Toute modification du droit au subside entraînant une augmentation du montant de ce dernier prend effet le premier jour du mois suivant celui où le requérant en a fait la demande, sous réserve de l'alinéa 1bis.
 
@@ -451,7 +491,7 @@ RD est le revenu déterminant applicable à l'unité économique de référence 
 
 <sup>2</sup> Toute modification entraînant une réduction du montant du subside prend effet le premier jour du mois qui suit le nouvel état de fait modifiant le droit au subside.
 
-###### Art. 26 Fin du droit au subside[^42]
+###### Art. 26 Fin du droit au subside[^43]
 
 <sup>1</sup> Le droit au subside prend fin le dernier jour du mois au cours duquel les conditions d'octroi cessent d'être remplies.
 
@@ -459,11 +499,11 @@ RD est le revenu déterminant applicable à l'unité économique de référence 
 
 <sup>3</sup> L'assuré qui transfère son domicile dans un autre canton, et qui répond aux conditions d'octroi de la présente législation, conserve son droit au subside jusqu'à la fin de l'année civile, à moins qu'il ne soit aussi bénéficiaire de prestations complémentaires à l'AVS/AI ou de l'aide sociale dans son nouveau canton de domicile. Dans tous les cas, le montant du subside ne dépassera pas la prime effective de l'assuré.
 
-###### Art. 27 Renouvellement du subside (art. 22 loi)[^43]
+###### Art. 27 Renouvellement du subside (art. 22 loi)[^44]
 
 <sup>1</sup> Si, à la fin de la période de subside, il apparaît que les conditions d'octroi pour la période suivante sont réalisées, l'assuré reçoit d'office une décision pour la nouvelle période. Dans le cas où il ne dispose pas de tous les éléments permettant l'établissement d'une telle décision, l'OVAM invite préalablement l'assuré à lui fournir les renseignements utiles.
 
-###### Art. 28 Montant de la prime subsidiable (art. 16 loi)[^44]
+###### Art. 28 Montant de la prime subsidiable (art. 16 loi)[^45]
 
 <sup>1</sup> A réception du prononcé d'octroi d'un subside, l'assureur communique sans retard à l'OVAM le montant de la prime subsidiable, ainsi que toute modification ultérieure de celle-ci. En outre, il communique également toute modification d'éléments figurant sur la décision de l'OVAM.
 
@@ -471,11 +511,11 @@ RD est le revenu déterminant applicable à l'unité économique de référence 
 
 <sup>3</sup> Les taxes fédérales redistribuées à la population par l'intermédiaire des assureurs ne sont pas déduites de la prime subsidiable communiquée à l'OVAM.
 
-###### Art. 29 Facturation de la part de prime restant à la charge de l'assuré (art. 17, al. 4 loi)[^45]
+###### Art. 29 Facturation de la part de prime restant à la charge de l'assuré (art. 17, al. 4 loi)[^46]
 
 <sup>1</sup> Après déduction du subside, l'assureur facture sans délai à son assuré la part de prime restant à sa charge.
 
-###### Art. 30 Versement du subside (art. 20 loi)[^46]
+###### Art. 30 Versement du subside (art. 20 loi)[^47]
 
 <sup>1</sup> L'OVAM adresse à chaque assureur le bordereau des subsides pour l'exercice écoulé.
 
@@ -485,15 +525,15 @@ RD est le revenu déterminant applicable à l'unité économique de référence 
 
 <sup>4</sup> Sur demande, les assureurs peuvent obtenir des acomptes trimestriels en cours d'année.
 
-## Chapitre IV Non-paiement des primes et des participations aux coûts[^47]
+## Chapitre IV Non-paiement des primes et des participations aux coûts[^48]
 
-###### Art. 31 Procédure en cas de non-paiement des primes et des participations aux coûts arriérées (art. 23 et 23a loi)[^48] – a) rappel et sommation
+###### Art. 31 Procédure en cas de non-paiement des primes et des participations aux coûts arriérées (art. 23 et 23a loi)[^49] – a) rappel et sommation
 
 <sup>1</sup> Lorsque l'assuré n'a pas payé des primes ou des participations aux coûts échues, l'assureur lui adresse un rappel. A défaut de paiement à son échéance, l'assureur adresse à l'assuré une sommation et l'invite à prendre contact avec l'agence d'assurances sociales de sa région de domicile afin de déposer si nécessaire une demande de subside.
 
 <sup>2</sup> …
 
-###### Art. 32 b) poursuite[^49]
+###### Art. 32 b) poursuite[^50]
 
 <sup>1</sup> A défaut de paiement à l'échéance de la sommation, l'assureur doit engager des poursuites, sauf à l'égard des personnes annoncées par l'OVAM au titre de l'article 23a, alinéa 1bis, de la loi.
 
@@ -501,9 +541,9 @@ RD est le revenu déterminant applicable à l'unité économique de référence 
 
 <sup>3</sup> En principe, l'assureur regroupe ses poursuites au titre de l'assurance obligatoire des soins à l'égard d'un même assuré de sorte de ne pas requérir plus de quatre poursuites par année civile.
 
-###### Art. 32a c) actes de défaut de biens et titres équivalents[^50]
+###### Art. 32a c) actes de défaut de biens et titres équivalents[^51]
 
-<sup>1</sup> La créance de l'assureur est établie par l'acte de défaut de biens (art. 149 et 265 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite, LP[^51] ) délivré par les organes compétents vaudois au sens de la législation sur l'exécution forcée ou par un autre titre considéré comme équivalent à un acte de défaut de biens.
+<sup>1</sup> La créance de l'assureur est établie par l'acte de défaut de biens (art. 149 et 265 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite, LP[^52] ) délivré par les organes compétents vaudois au sens de la législation sur l'exécution forcée ou par un autre titre considéré comme équivalent à un acte de défaut de biens.
 
 <sup>2</sup> Sont considérés comme titres équivalents à un acte de défaut de biens :
 
@@ -513,20 +553,20 @@ RD est le revenu déterminant applicable à l'unité économique de référence 
 
 <sup>3</sup> Sont assimilées à un acte de défaut de biens conformément à l'article 105i OAMal[^11] , les décisions octroyant des prestations financières, sous réserve du remboursement d'aides ponctuelles, en application :
 
-- a. de la loi du 2 décembre 2003 sur l'action sociale vaudoise (LASV)[^52] ;
+- a. de la loi du 2 décembre 2003 sur l'action sociale vaudoise (LASV)[^53] ;
 - b. de la loi fédérale du 6 octobre 2006 sur les prestations fédérales complémentaires à l'AVS et à l'AI (LPC).
 
 <sup>4</sup> L'assureur doit poursuivre séparément les créances liées à l'assurance obligatoire des soins de celles relevant d'une autre assurance.
 
 <sup>5</sup> Lorsque l'assureur constate que la créance faisant l'objet d'un acte de défaut de biens ou établie par un titre équivalent au sens de l'alinéa 2 est opposable à un autre débiteur solvable, il doit engager des poursuites à l'égard de ce dernier.
 
-###### Art. 32b d) rapport trimestriel[^53]
+###### Art. 32b d) rapport trimestriel[^54]
 
 <sup>1</sup> L'assureur renseigne l'OVAM par courrier chaque fin de trimestre (31.03., 30.06., 30.09., 31.12.) sur l'évolution globale du contentieux depuis le début de l'année considérée. Simultanément, l'assureur transmet par voie électronique les fichiers informatiques correspondants selon un format défini par l'office.
 
 <sup>2</sup> …
 
-###### Art. 32c e) décompte final[^54]
+###### Art. 32c e) décompte final[^55]
 
 <sup>1</sup> L'assureur fournit à l'OVAM, jusqu'au 31 mars, le décompte final des créances attestées par des actes de défaut de biens ou des titres équivalents établis l'année précédente, à l'aide de fichiers informatiques selon un format défini par l'office.
 
@@ -538,19 +578,27 @@ RD est le revenu déterminant applicable à l'unité économique de référence 
 - b. de subsides rétroactifs accordés pour une période couverte par une créance prise en charge par l'OVAM dans un décompte final antérieur ;
 - c. d'affiliations annulées pour lesquelles des créances ont été prises en charge par l'OVAM.
 
-###### Art. 32d f) contrôles[^55]
+###### Art. 32d f) contrôles[^56]
 
 <sup>1</sup> L'organe de révision externe de l'assureur, au sens de l'article 86 OAMal[^11] , exerce en principe la fonction d'organe de contrôle au sens de l'article 64a, alinéa 3, LAMal[^4] . Afin de garantir la bonne et fidèle exécution de cette tâche, l'OVAM peut désigner une autre instance comme organe de contrôle.
 
 <sup>2</sup> L'OVAM peut effectuer des contrôles des décomptes de contentieux de l'assureur, directement dans les locaux de ce dernier. Le contrôle se fait en principe par pointage. L'assureur est tenu de collaborer en fournissant à l'OVAM tous les documents et informations nécessaires au contrôle.
 
-###### Art. 32e g) devoir de renseigner des assureurs (art. 3 loi)[^56]
+###### Art. 32e g) devoir de renseigner des assureurs (art. 3 loi)[^57]
 
 <sup>1</sup> Dans le cadre de la procédure en cas de non-paiement des primes et des participations aux coûts arriérées prévue aux articles 31 et 32a à 32f, les assureurs sont tenus de renseigner l'OVAM et de mettre gratuitement à disposition de celui-ci tout justificatif utile.
 
 <sup>2</sup> En l'absence de directives fédérales pour l'échange de données (art. 105h OAMal), l'OVAM fixe par voie de directive les modalités techniques et organisationnelles en matière d'échange de données entre lui et les assureurs.
 
-###### Art. 33 …[^57]
+###### Art. 33 …[^58]
+
+###### Art. 33a Prise en charge des créances dues par les bénéficiaires du revenu d'insertion (art. 23a loi)[^59]
+
+<sup>1</sup> L'OVAM transmet aux autorités d'application de la LASV un décompte trimestriel (situation au 31.03., 30.06., 30.09., 31.12) des créances dues par des bénéficiaires du revenu d'insertion au sens de l'article 23a, alinéa 1ter de la loi.
+
+<sup>2</sup> Le délai de paiement est de 30 jours à compter de la réception du décompte.
+
+<sup>3</sup> Les créances dues qui concernent une période d'assurance antérieure à l'entrée du bénéficiaire dans le régime du revenu d'insertion font partie du décompte au sens de l'alinéa 1.
 
 # Titre III Dispositions finales
 
@@ -596,28 +644,30 @@ RD est le revenu déterminant applicable à l'unité économique de référence 
 [^32]: Historique: Modif. 4 du 18.04.2007 (Modification Al. 1; entrée en vigueur au 01.01.2007)
 [^33]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 [^34]: Historique: Modif. 6 du 01.05.2013 (Modification Al. 1; entrée en vigueur au 01.01.2012)
-[^35]: Historique: Modif. 1 du 10.09.2001 (Modification Art. 21; entrée en vigueur au 01.01.2002) / Modif. 2 du 20.09.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 6 du 01.05.2013 (Modification Al. 1; entrée en vigueur au 01.01.2012) / Modif. 7 du 01.05.2013 (Modification Art. 21; entrée en vigueur au 01.01.2013) / Modif. 8 du 24.09.2014 (Modification Al. 1; entrée en vigueur au 01.01.2015) / Modif. 10 du 09.05.2018 (Modification Al. 1a Tiret 5,1b Tiret 6,1c Tiret 5,1d Tiret 5,1e Tiret 6,1f Tiret 5,1g Tiret 5; entrée en vigueur au 01.01.2018; Introduction Al. 1 h; entrée en vigueur au 01.01.2018; Introduction Art. 24a; entrée en vigueur au 01.01.2018; Introduction Art. 33a; entrée en vigueur au 01.01.2018) / Modif. 11 du 10.10.2018 (Modification Al. 1, f-h; entrée en vigueur au 01.01.2019)
+[^35]: Historique: Modif. 1 du 10.09.2001 (Modification Art. 21; entrée en vigueur au 01.01.2002) / Modif. 2 du 20.09.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 6 du 01.05.2013 (Modification Al. 1; entrée en vigueur au 01.01.2012) / Modif. 7 du 01.05.2013 (Modification Art. 21; entrée en vigueur au 01.01.2013) / Modif. 8 du 24.09.2014 (Modification Al. 1; entrée en vigueur au 01.01.2015) / Modif. 10 du 09.05.2018 (Modification Al. 1a Tiret 5,1b Tiret 6,1c Tiret 5,1d Tiret 5,1e Tiret 6,1f Tiret 5,1g Tiret 5; entrée en vigueur au 01.01.2018; Introduction Al. 1 h; entrée en vigueur au 01.01.2018) / Modif. 11 du 10.10.2018 (Modification Al. 1, f-h; entrée en vigueur au 01.01.2019)
 [^36]: Historique: Modif. 1 du 10.09.2001 (Modification Al. 2; entrée en vigueur au 01.01.2002) / Modif. 4 du 18.04.2007 (Modification Al. 2 b; entrée en vigueur au 01.01.2007) / Modif. 5 du 30.05.2012 (Modification Art. 23; entrée en vigueur au 01.01.2013) / Modif. 6 du 01.05.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2012) / Modif. 13 du 07.10.2026 (Introduction Art. 17, Al. 2-3; entrée en vigueur au 01.01.2027; Introduction Art. 21a; entrée en vigueur au 01.01.2027; Introduction Art. 21b; entrée en vigueur au 01.01.2027; Introduction Art. 21c; entrée en vigueur au 01.01.2027; Introduction Art. 21d; entrée en vigueur au 01.01.2027; Introduction Art. 22a; entrée en vigueur au 01.01.2027; Abrogation tArt; entrée en vigueur au 01.01.2027; Abrogation Al. 1-3; entrée en vigueur au 01.01.2027; Introduction Art. 24b; entrée en vigueur au 01.01.2027; Introduction Art. 25a, Al. 3; entrée en vigueur au 01.01.2027; Introduction Art. 25b; entrée en vigueur au 01.01.2027; Introduction Art. 33c; entrée en vigueur au 01.01.2027)
 [^37]: Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la coordination de l’octroi des prestations sociales et d’aide à la formation et au logement cantonales vaudoises (BLV 850.03.1)
 [^38]: Historique: Modif. 1 du 10.09.2001 (Introduction Art. 23a; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Modification Art. 23a; entrée en vigueur au 01.01.2012)
 [^39]: Historique: Modif. 2 du 20.09.2006 (Abrogation Art. 24; entrée en vigueur au 01.01.2007)
-[^40]: Historique: Modif. 6 du 01.05.2013 (Modification Al. t,1; entrée en vigueur au 01.01.2012; Introduction Al. 3-4; entrée en vigueur au 01.01.2012) / Modif. 9 du 28.09.2016 (Modification Al. 1; entrée en vigueur au 01.12.2016; Introduction Al. 1bis; entrée en vigueur au 01.12.2016; Abrogation Al. 2; entrée en vigueur au 01.12.2016) / Modif. 10 du 09.05.2018 (Introduction Art. 21, Al. 1 h; entrée en vigueur au 01.01.2018; Introduction Art. 24a; entrée en vigueur au 01.01.2018; Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 33a; entrée en vigueur au 01.01.2018) / Modif. 12 du 01.10.2025 (Modification Al. 1,1bis; entrée en vigueur au 01.11.2025; Introduction Art. 28, Al. 4; entrée en vigueur au 01.11.2025; Introduction Art. 33b; entrée en vigueur au 01.11.2025) / Modif. 13 du 07.10.2026 (Introduction Art. 17, Al. 2-3; entrée en vigueur au 01.01.2027; Introduction Art. 21a; entrée en vigueur au 01.01.2027; Introduction Art. 21b; entrée en vigueur au 01.01.2027; Introduction Art. 21c; entrée en vigueur au 01.01.2027; Introduction Art. 21d; entrée en vigueur au 01.01.2027; Introduction Art. 22a; entrée en vigueur au 01.01.2027; Introduction Art. 24b; entrée en vigueur au 01.01.2027; Modification tArt; entrée en vigueur au 01.01.2027; Modification Al. 1,4; entrée en vigueur au 01.01.2027; Introduction Art. 25a, Al. 3; entrée en vigueur au 01.01.2027; Introduction Art. 25b; entrée en vigueur au 01.01.2027; Introduction Art. 33c; entrée en vigueur au 01.01.2027)
-[^41]: Historique: Modif. 6 du 01.05.2013 (Introduction Art. 25a; entrée en vigueur au 01.01.2012) / Modif. 9 du 28.09.2016 (Modification Al. 1; entrée en vigueur au 01.12.2016; Introduction Al. 1bis; entrée en vigueur au 01.12.2016) / Modif. 13 du 07.10.2026 (Introduction Art. 17, Al. 2-3; entrée en vigueur au 01.01.2027; Introduction Art. 21a; entrée en vigueur au 01.01.2027; Introduction Art. 21b; entrée en vigueur au 01.01.2027; Introduction Art. 21c; entrée en vigueur au 01.01.2027; Introduction Art. 21d; entrée en vigueur au 01.01.2027; Introduction Art. 22a; entrée en vigueur au 01.01.2027; Introduction Art. 24b; entrée en vigueur au 01.01.2027; Modification tArt; entrée en vigueur au 01.01.2027; Modification Al. 1-2; entrée en vigueur au 01.01.2027; Introduction Al. 3; entrée en vigueur au 01.01.2027; Introduction Art. 25b; entrée en vigueur au 01.01.2027; Introduction Art. 33c; entrée en vigueur au 01.01.2027)
-[^42]: Historique: Modif. 6 du 01.05.2013 (Modification Al. 1-3; entrée en vigueur au 01.01.2012) / Modif. 13 du 07.10.2026 (Introduction Art. 17, Al. 2-3; entrée en vigueur au 01.01.2027; Introduction Art. 21a; entrée en vigueur au 01.01.2027; Introduction Art. 21b; entrée en vigueur au 01.01.2027; Introduction Art. 21c; entrée en vigueur au 01.01.2027; Introduction Art. 21d; entrée en vigueur au 01.01.2027; Introduction Art. 22a; entrée en vigueur au 01.01.2027; Introduction Art. 24b; entrée en vigueur au 01.01.2027; Introduction Art. 25a, Al. 3; entrée en vigueur au 01.01.2027; Introduction Art. 25b; entrée en vigueur au 01.01.2027; Modification Al. 1; entrée en vigueur au 01.01.2027; Introduction Art. 33c; entrée en vigueur au 01.01.2027)
-[^43]: Historique: Modif. 6 du 01.05.2013 (Modification Al. 1; entrée en vigueur au 01.01.2012)
-[^44]: Historique: Modif. 1 du 10.09.2001 (Modification Al. 1; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2012; Introduction Al. 3; entrée en vigueur au 01.01.2012) / Modif. 12 du 01.10.2025 (Modification Al. 1,3; entrée en vigueur au 01.11.2025; Introduction Al. 4; entrée en vigueur au 01.11.2025; Introduction Art. 33b; entrée en vigueur au 01.11.2025)
-[^45]: Historique: Modif. 6 du 01.05.2013 (Modification Al. 1; entrée en vigueur au 01.01.2012)
+[^40]: Historique: Modif. 10 du 09.05.2018 (Introduction Art. 24a; entrée en vigueur au 01.01.2018)
+[^41]: Historique: Modif. 6 du 01.05.2013 (Modification Al. t,1; entrée en vigueur au 01.01.2012; Introduction Al. 3-4; entrée en vigueur au 01.01.2012) / Modif. 9 du 28.09.2016 (Modification Al. 1; entrée en vigueur au 01.12.2016; Introduction Al. 1bis; entrée en vigueur au 01.12.2016; Abrogation Al. 2; entrée en vigueur au 01.12.2016) / Modif. 10 du 09.05.2018 (Modification Al. 1; entrée en vigueur au 01.01.2018) / Modif. 12 du 01.10.2025 (Modification Al. 1,1bis; entrée en vigueur au 01.11.2025; Introduction Art. 28, Al. 4; entrée en vigueur au 01.11.2025; Introduction Art. 33b; entrée en vigueur au 01.11.2025) / Modif. 13 du 07.10.2026 (Introduction Art. 17, Al. 2-3; entrée en vigueur au 01.01.2027; Introduction Art. 21a; entrée en vigueur au 01.01.2027; Introduction Art. 21b; entrée en vigueur au 01.01.2027; Introduction Art. 21c; entrée en vigueur au 01.01.2027; Introduction Art. 21d; entrée en vigueur au 01.01.2027; Introduction Art. 22a; entrée en vigueur au 01.01.2027; Introduction Art. 24b; entrée en vigueur au 01.01.2027; Modification tArt; entrée en vigueur au 01.01.2027; Modification Al. 1,4; entrée en vigueur au 01.01.2027; Introduction Art. 25a, Al. 3; entrée en vigueur au 01.01.2027; Introduction Art. 25b; entrée en vigueur au 01.01.2027; Introduction Art. 33c; entrée en vigueur au 01.01.2027)
+[^42]: Historique: Modif. 6 du 01.05.2013 (Introduction Art. 25a; entrée en vigueur au 01.01.2012) / Modif. 9 du 28.09.2016 (Modification Al. 1; entrée en vigueur au 01.12.2016; Introduction Al. 1bis; entrée en vigueur au 01.12.2016) / Modif. 13 du 07.10.2026 (Introduction Art. 17, Al. 2-3; entrée en vigueur au 01.01.2027; Introduction Art. 21a; entrée en vigueur au 01.01.2027; Introduction Art. 21b; entrée en vigueur au 01.01.2027; Introduction Art. 21c; entrée en vigueur au 01.01.2027; Introduction Art. 21d; entrée en vigueur au 01.01.2027; Introduction Art. 22a; entrée en vigueur au 01.01.2027; Introduction Art. 24b; entrée en vigueur au 01.01.2027; Modification tArt; entrée en vigueur au 01.01.2027; Modification Al. 1-2; entrée en vigueur au 01.01.2027; Introduction Al. 3; entrée en vigueur au 01.01.2027; Introduction Art. 25b; entrée en vigueur au 01.01.2027; Introduction Art. 33c; entrée en vigueur au 01.01.2027)
+[^43]: Historique: Modif. 6 du 01.05.2013 (Modification Al. 1-3; entrée en vigueur au 01.01.2012) / Modif. 13 du 07.10.2026 (Introduction Art. 17, Al. 2-3; entrée en vigueur au 01.01.2027; Introduction Art. 21a; entrée en vigueur au 01.01.2027; Introduction Art. 21b; entrée en vigueur au 01.01.2027; Introduction Art. 21c; entrée en vigueur au 01.01.2027; Introduction Art. 21d; entrée en vigueur au 01.01.2027; Introduction Art. 22a; entrée en vigueur au 01.01.2027; Introduction Art. 24b; entrée en vigueur au 01.01.2027; Introduction Art. 25a, Al. 3; entrée en vigueur au 01.01.2027; Introduction Art. 25b; entrée en vigueur au 01.01.2027; Modification Al. 1; entrée en vigueur au 01.01.2027; Introduction Art. 33c; entrée en vigueur au 01.01.2027)
+[^44]: Historique: Modif. 6 du 01.05.2013 (Modification Al. 1; entrée en vigueur au 01.01.2012)
+[^45]: Historique: Modif. 1 du 10.09.2001 (Modification Al. 1; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2012; Introduction Al. 3; entrée en vigueur au 01.01.2012) / Modif. 12 du 01.10.2025 (Modification Al. 1,3; entrée en vigueur au 01.11.2025; Introduction Al. 4; entrée en vigueur au 01.11.2025; Introduction Art. 33b; entrée en vigueur au 01.11.2025)
 [^46]: Historique: Modif. 6 du 01.05.2013 (Modification Al. 1; entrée en vigueur au 01.01.2012)
-[^47]: Historique: Modif. 6 du 01.05.2013 (Modification ; entrée en vigueur au 01.01.2012)
-[^48]: Historique: Modif. 1 du 10.09.2001 (Modification Al. 2; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Modification Al. t,1; entrée en vigueur au 01.01.2012; Abrogation Al. 2; entrée en vigueur au 01.01.2012)
-[^49]: Historique: Modif. 6 du 01.05.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2012; Introduction Al. 3; entrée en vigueur au 01.01.2012)
-[^50]: Historique: Modif. 1 du 10.09.2001 (Introduction Art. 32a; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Modification Al. 1; entrée en vigueur au 01.01.2012; Introduction Al. 2-5; entrée en vigueur au 01.01.2012)
-[^51]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^52]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
-[^53]: Historique: Modif. 1 du 10.09.2001 (Introduction Art. 32b; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Modification Al. 1; entrée en vigueur au 01.01.2012; Abrogation Al. 2; entrée en vigueur au 01.01.2012)
-[^54]: Historique: Modif. 1 du 10.09.2001 (Introduction Art. 32c; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2012; Introduction Al. 3; entrée en vigueur au 01.01.2012)
-[^55]: Historique: Modif. 1 du 10.09.2001 (Introduction Art. 32d; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Modification Al. 1; entrée en vigueur au 01.01.2012; Introduction Al. 2; entrée en vigueur au 01.01.2012)
-[^56]: Historique: Modif. 6 du 01.05.2013 (Introduction Art. 32e; entrée en vigueur au 01.01.2012)
-[^57]: Historique: Modif. 1 du 10.09.2001 (Modification Al. 2; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Abrogation Art. 33; entrée en vigueur au 01.01.2012)
-[^58]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^59]: Voir l'organigramme de l'Etat de Vaud
+[^47]: Historique: Modif. 6 du 01.05.2013 (Modification Al. 1; entrée en vigueur au 01.01.2012)
+[^48]: Historique: Modif. 6 du 01.05.2013 (Modification ; entrée en vigueur au 01.01.2012)
+[^49]: Historique: Modif. 1 du 10.09.2001 (Modification Al. 2; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Modification Al. t,1; entrée en vigueur au 01.01.2012; Abrogation Al. 2; entrée en vigueur au 01.01.2012)
+[^50]: Historique: Modif. 6 du 01.05.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2012; Introduction Al. 3; entrée en vigueur au 01.01.2012)
+[^51]: Historique: Modif. 1 du 10.09.2001 (Introduction Art. 32a; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Modification Al. 1; entrée en vigueur au 01.01.2012; Introduction Al. 2-5; entrée en vigueur au 01.01.2012)
+[^52]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^53]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+[^54]: Historique: Modif. 1 du 10.09.2001 (Introduction Art. 32b; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Modification Al. 1; entrée en vigueur au 01.01.2012; Abrogation Al. 2; entrée en vigueur au 01.01.2012)
+[^55]: Historique: Modif. 1 du 10.09.2001 (Introduction Art. 32c; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2012; Introduction Al. 3; entrée en vigueur au 01.01.2012)
+[^56]: Historique: Modif. 1 du 10.09.2001 (Introduction Art. 32d; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Modification Al. 1; entrée en vigueur au 01.01.2012; Introduction Al. 2; entrée en vigueur au 01.01.2012)
+[^57]: Historique: Modif. 6 du 01.05.2013 (Introduction Art. 32e; entrée en vigueur au 01.01.2012)
+[^58]: Historique: Modif. 1 du 10.09.2001 (Modification Al. 2; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Abrogation Art. 33; entrée en vigueur au 01.01.2012)
+[^59]: Historique: Modif. 10 du 09.05.2018 (Introduction Art. 33a; entrée en vigueur au 01.01.2018)
+[^60]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^61]: Voir l'organigramme de l'Etat de Vaud
