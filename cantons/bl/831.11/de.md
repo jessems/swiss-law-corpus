@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "831.11"
 title: "Verordnung zum Einführungsgesetz über die Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2017-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/831.11/versions/1639/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/831.11/versions/2052/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3499"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Einführungsgesetz über die Alters-, Hinterlassenen- und Inva
 
 (EG AHVG/IVG-BL)
 
-Vom 20.12.1994 (Stand 01.01.2017)
+Vom 20.12.1994 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 \* Aufsichtskommission
 
-<sup>1</sup> Die Aufsichtskommission besteht aus 5 Mitgliedern. Der Vorsteher oder die Vorsteherin der zuständigen Direktion gehört ihr von Amtes wegen an und führt den Vorsitz. Die übrigen 4 MitgIieder werden für 4 Jahre gewähIt. Die Mitglieder der Geschäftsleitung nehmen an den Sitzungen mit beratender Stimme teil.
+<sup>1</sup> Die Aufsichtskommission besteht aus 5 Mitgliedern. Der Regierungsrat wählt die vorsitzende Person und die übrigen 4 Mitglieder für eine Amtsdauer von 4 Jahren. Die Mitglieder der Geschäftsleitung nehmen an den Sitzungen mit beratender Stimme teil. \*
 
 <sup>2</sup> Die Aufsichtskommission erlässt das Geschäftsreglement der Sozialversicherungsanstalt. Sie ist zuständig für Anstellung und Entlassung der Mitglieder der Geschäftsleitung.
 
@@ -210,6 +210,7 @@ GS 31.888
 | 25.10.2016 | 01.01.2017 | § 7 Abs. 2 | aufgehoben | GS 2016.055 |
 | 25.10.2016 | 01.01.2017 | § 7 Abs. 3 | aufgehoben | GS 2016.055 |
 | 25.10.2016 | 01.01.2017 | § 7c Abs. 1 | geändert | GS 2016.055 |
+| 12.12.2017 | 01.01.2018 | § 1 Abs. 1 | geändert | GS 2017.078 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -217,6 +218,7 @@ GS 31.888
 |---|---|---|---|---|
 | Erlass | 20.12.1994 | 01.01.1995 | Erstfassung | GS 31.888 |
 | § 1 | 20.04.2004 | 01.05.2004 | totalrevidiert | GS 35.91 |
+| § 1 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | GS 2017.078 |
 | § 2 Abs. 2 | 20.04.2004 | 01.05.2004 | geändert | GS 35.91 |
 | § 3 Abs. 1, Bst. g. | 20.04.2004 | 01.05.2004 | aufgehoben | GS 35.91 |
 | § 3 Abs. 1, Bst. h. | 20.04.2004 | 01.05.2004 | geändert | GS 35.91 |
