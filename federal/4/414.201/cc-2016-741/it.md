@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/741"
 title: "Ordinanza del 23 novembre 2016 concernente la legge sulla promozione e sul coordinamento del settore universitario svizzero (O-LPSU)"
 short: "O-LPSU"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-741-20170101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-741-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente la legge sulla promozione e sul coordinamento
 del settore universitario svizzero
 (O-LPSU)
-del 23 novembre 2016 (Stato 1° gennaio 2017)
+del 23 novembre 2016 (Stato 1° gennaio 2020)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 30 settembre 20111 sulla promozione e sul coordinamento
@@ -257,7 +257,8 @@ Ripartizione dei sussidi versati per la ricerca nelle università
 1 Per la ripartizione dei sussidi versati per la ricerca nelle università sono determi-
 
 nanti i fondi che le università ricevono dal Fondo nazionale svizzero (FNS),
-nell’ambito di progetti dell’Unione europea (UE), dalla Commissione per la tecnologia e l’innovazione (CTI) e da terzi, pubblici o privati.
+nell’ambito di progetti dell’Unione europea (UE), dalla Agenzia svizzera per la
+promozione dell’innovazione (Innosuisse)2 e da terzi, pubblici o privati.
 2 Il 30 per cento destinato alla ricerca secondo l’articolo 7 capoverso 2 lettera b è
 
 ripartito tra le università come segue:
@@ -268,12 +269,18 @@ dell’UE;
 
 b.
 
-per l’otto per cento, proporzionalmente ai fondi dei progetti della CTI e ad
-altri fondi pubblici o privati.
+per l’otto per cento, proporzionalmente ai fondi dei progetti di Innosuisse3 e
+ad altri fondi pubblici o privati.
 
 3 Il 22 per cento concesso alle università in base all’acquisizione di fondi del FNS e
 
 nell’ambito di progetti dell’UE è ripartito come segue:
+
+2
+3
+
+4
+
 a.
 
 per l’11 per cento secondo i fondi per la ricerca; la somma dei fondi per progetti di un’università viene divisa per il totale dei fondi per progetti di tutte
@@ -295,18 +302,22 @@ scientifico (equivalenti a tempo pieno), l’importo da assegnare è suddiviso
 tra gli aventi diritto sulla base dei valori calcolati; è determinante la durata
 contrattuale di ogni progetto.
 
-4 La parte concessa alle università sulla base dell’acquisizione di fondi per progetti
-della CTI o di altri fondi di terzi pubblici o privati, è calcolata sulla base della somma dei fondi per progetti della CTI e di altri terzi, pubblici o privati, di
-un’università. Questa somma viene divisa per il totale dei fondi per progetti della
-
-4
+Nuova espr. giusta il n. 3 dell’all. all’O del 15 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6607).
+Nuova espr. giusta il n. 3 dell’all. all’O del 15 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6607). Di detta mod. é tenuto conto in tutto il presente testo.
 
 L sulla promozione e sul coordinamento del settore universitario svizzero. O
 
 414.201
 
-CTI e di altri terzi, pubblici e privati, di tutte le università. L’importo da assegnare è
-suddiviso tra gli aventi diritto sulla base dei valori calcolati.
+4 La parte concessa alle università sulla base dell’acquisizione di fondi per progetti
+di Innosuisse o di altri fondi di terzi pubblici o privati, è calcolata sulla base della
+somma dei fondi per progetti di Innosuisse e di altri terzi, pubblici o privati, di
+un’università. Questa somma viene divisa per il totale dei fondi per progetti di
+Innosuisse e di altri terzi, pubblici e privati, di tutte le università. L’importo da
+assegnare è suddiviso tra gli aventi diritto sulla base dei valori calcolati.
+
 Art. 11
 
 Ripartizione dei sussidi versati per la ricerca nelle scuole
@@ -317,9 +328,10 @@ ripartito tra le scuole universitarie professionali come segue:
 a.
 
 per il 7,5 per cento secondo i fondi per la ricerca; sono determinanti i fondi
-che le scuole universitarie ricevono dal FNS, dalla CTI, nell’ambito di progetti dell’UE e da terzi, pubblici o privati; il sussidio è accordato alla scuola
-universitaria professionale in funzione della sua quota nell’ammontare totale
-dei fondi apportati da terzi;
+che le scuole universitarie ricevono dal FNS, da Innosuisse, nell’ambito di
+progetti dell’UE e da terzi, pubblici o privati; il sussidio è accordato alla
+scuola universitaria professionale in funzione della sua quota
+nell’ammontare totale dei fondi apportati da terzi;
 
 b.
 
@@ -354,23 +366,20 @@ Determinazione dei sussidi fissi
 
 per i quali il Consiglio federale ha riconosciuto l’istituto come avente diritto ai
 sussidi.
-2 Per il rimanente i sussidi fissi sono determinati in base all’ordinanza del Consiglio
-
-delle scuole universitarie del 25 febbraio 20162 sulla concessione di sussidi fissi a
-istituti accademici.
-
-2
-
-RS 414.205.5
 
 5
 
 414.201
-Art. 14
 
 Scuola universitaria
 
+2 Per il rimanente i sussidi fissi sono determinati in base all’ordinanza del Consiglio
+
+delle scuole universitarie del 25 febbraio 20164 sulla concessione di sussidi fissi a
+istituti accademici.
 Convenzione sulle prestazioni
+
+Art. 14
 
 1 Se il Consiglio federale ha stabilito che a un istituto siano versati sussidi fissi, la
 
@@ -395,7 +404,8 @@ anni.
 
 2 Le scuole universitarie, gli altri istituti accademici, l’Ufficio federale di statistica, il
 
-FNS e la CTI inviano alla SEFRI i dati necessari per il calcolo dei sussidi di base.
+FNS e Innosuisse inviano alla SEFRI i dati necessari per il calcolo dei sussidi di
+base.
 3 La SEFRI disciplina con le istituzioni di cui al capoverso 2 in quale forma ed entro
 
 quali termini devono essere inviati i dati.
@@ -416,6 +426,10 @@ Versamento dei sussidi
 1 I sussidi di base sono versati per l’anno di sussidio in corso.
 2 Sono versati in tre rate:
 
+4
+
+6
+
 a.
 
 il 40 per cento all’inizio dell’anno, calcolato secondo i sussidi di base
@@ -426,26 +440,33 @@ b.
 il 40 per cento a metà dell’anno, calcolato secondo i sussidi di base
 dell’anno precedente;
 
+RS 414.205.5
+
+L sulla promozione e sul coordinamento del settore universitario svizzero. O
+
 c.
+
+414.201
 
 l’importo residuo, calcolato secondo i sussidi di base dell’anno in corso, dopo il passaggio in giudicato della decisione sulla ripartizione dei sussidi di
 base.
 
 3 Se non sono più concessi sussidi e a un Cantone non è stato versato un sussidio ai
 
-sensi dell’articolo 14 della legge dell’8 ottobre 19993 sull’aiuto alle università e
-3
-
-6
-
-RU 2000 948
-
-L sulla promozione e sul coordinamento del settore universitario svizzero. O
-
-414.201
-
+sensi dell’articolo 14 della legge dell’8 ottobre 19995 sull’aiuto alle università e
 delle relative disposizioni esecutive, tale Cantone riceverà un ultimo sussidio al
 netto del rincaro secondo le prescrizioni menzionate.
+
+Sezione 4:6
+Adeguamento dei sussidi di base in caso di scostamento dalle previsioni
+sul rincaro
+Art. 17a
+1 Se il rincaro effettivo si scosta dal rincaro previsto dal Consiglio delle scuole
+
+universitarie per il calcolo dell’importo globale dei costi di riferimento, nell’elaborazione del preventivo possono essere adeguati i sussidi di base.
+2 Possono essere considerati gli scostamenti degli anni passati del periodo di finan-
+
+ziamento in corso.
 
 Capitolo 4: Sussidi per gli investimenti edili
 Sezione 1: Diritto ai sussidi
@@ -463,6 +484,10 @@ Investimenti edili che danno diritto ai sussidi
 1 Danno diritto ai sussidi le spese per l’acquisto, la costruzione o la trasformazione
 
 di edifici, compreso l’arredamento, destinate ai seguenti settori:
+
+5
+6
+
 a.
 
 insegnamento;
@@ -476,7 +501,15 @@ c.
 amministrazione delle scuole universitarie, purché gli edifici siano destinati
 direttamente ai compiti amministrativi dei servizi generali di una scuola universitaria o di un altro istituto accademico;
 
+RU 2000 948
+Introdotta dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2020 (RU 2018 4913).
+
+7
+
+414.201
 d.
+
+Scuola universitaria
 
 comunicazione diretta con il pubblico e trasferimento del sapere oppure soggiorno, vitto, vita sociale o attività sportive e sociali dei membri delle scuole
 universitarie.
@@ -513,12 +546,7 @@ c.
 gli introiti regolari netti o i redditi commerciali, da capitalizzare, provenienti
 dall’investimento realizzato.
 
-7
-
-414.201
 Art. 21
-
-Scuola universitaria
 
 Cliniche universitarie
 (art. 54 cpv. 1 LPSU)
@@ -541,6 +569,9 @@ Art. 23
 Spese che non danno diritto ai sussidi
 
 Non danno diritto ai sussidi:
+
+8
+
 a.
 
 le spese per i partenariati pubblico-privati con la partecipazione di un partner
@@ -553,6 +584,10 @@ le spese per spazi da utilizzare per formazioni continue;
 c.
 
 le spese per spazi da utilizzare per prestazioni a favore di terzi;
+
+L sulla promozione e sul coordinamento del settore universitario svizzero. O
+
+414.201
 
 d.
 
@@ -584,14 +619,7 @@ Stima immobiliare
 
 In caso di acquisto le spese che danno diritto ai sussidi sono calcolate in base a una
 stima immobiliare eseguita da un perito indipendente.
-
-8
-
-L sulla promozione e sul coordinamento del settore universitario svizzero. O
-
 Art. 25
-
-414.201
 
 Forfait per unità di superficie
 (art. 57 cpv. 2 LPSU)
@@ -626,9 +654,16 @@ Stato dei costi determinante
 1 Per quanto riguarda le spese che danno diritto ai sussidi, è determinante lo stato dei
 
 costi al momento dell’assegnazione del sussidio.
+
+9
+
+414.201
+
+Scuola universitaria
+
 2 Per determinare lo stato dei costi si applica l’indice svizzero dei prezzi della co-
 
-struzione4 valido al momento dell’assegnazione del sussidio.
+struzione7 valido al momento dell’assegnazione del sussidio.
 Art. 28
 
 Aliquota di sussidio
@@ -649,18 +684,6 @@ domanda alla SEFRI.
 2 Per quanto riguarda le scuole universitarie con più enti responsabili, questi ultimi
 
 designano un servizio di coordinamento che presenta la domanda e garantisce il loro
-
-4
-
-Per conoscere l’indice attuale dei prezzi (IVA inclusa) delle costruzioni consultare il sito
-dell’Ufficio federale di statistica www.bfs.admin.ch > Temi > Prezzi > Prezzi delle costruzioni > Indicatori.
-
-9
-
-414.201
-
-Scuola universitaria
-
 coordinamento nel quadro della procedura. Il nome del servizio di coordinamento
 deve essere comunicato alla SEFRI.
 Art. 30
@@ -680,6 +703,11 @@ Art. 31
 Parere del Consiglio delle scuole universitarie
 
 La SEFRI sottopone per parere al Consiglio delle scuole universitarie:
+
+7
+
+10
+
 a.
 
 in fase di progetto di massima, tutti i progetti di costruzione il cui importo
@@ -687,10 +715,16 @@ totale è pari o superiore a dieci milioni di franchi; questi progetti sono sott
 
 b.
 
-tutti i progetti per i quali possono sorgere problemi di coordinamento a
-livello nazionale o regionale.
+tutti i progetti per i quali possono sorgere problemi di coordinamento a livello nazionale o regionale.
+
+Per conoscere l’indice attuale dei prezzi (IVA inclusa) delle costruzioni consultare il sito
+dell’Ufficio federale di statistica www.bfs.admin.ch > Temi > Prezzi > Prezzi delle costruzioni > Indicatori.
+
+L sulla promozione e sul coordinamento del settore universitario svizzero. O
 
 Art. 32
+
+414.201
 
 Assegnazione dei sussidi
 (art. 58 LPSU)
@@ -737,12 +771,6 @@ gli è stato assegnato con decisione definitiva oppure se la SEFRI l’ha autori
 2 La SEFRI può autorizzare l’inizio dei lavori prima che sia emanata la decisione di
 
 assegnazione dei sussidi se il richiedente dovesse subire un pregiudizio importante
-10
-
-L sulla promozione e sul coordinamento del settore universitario svizzero. O
-
-414.201
-
 dovendo attendere il risultato dell’esame della sua domanda. L’autorizzazione non
 dà diritto a sussidi.
 3 Se il richiedente inizia a costruire senza che sia stata presa una decisione di assegnazione dei sussidi o sia stata rilasciata un’autorizzazione, non gli sono concessi
@@ -771,8 +799,14 @@ altre costruzioni, 25 anni.
 3 In caso di alienazione di un edificio, la SEFRI deve essere informata immediata-
 
 mente per iscritto.
-4 Se la destinazione o la durata dell’utilizzo non è rispettata o se l’edificio è alienato
 
+11
+
+414.201
+
+Scuola universitaria
+
+4 Se la destinazione o la durata dell’utilizzo non è rispettata o se l’edificio è alienato
 prima del termine, i sussidi per gli investimenti edili sono adeguati e devono essere
 restituiti in proporzione.
 
@@ -801,13 +835,7 @@ cento dell’importo assegnato in base all’avanzamento dei lavori.
 eseguito in più tappe o composto da più edifici distinti, gli importi parziali possono
 essere versati definitivamente per le singole tappe o per i singoli edifici dopo
 l’esecuzione dei controlli.
-
-11
-
-414.201
 Art. 37
-
-Scuola universitaria
 
 Pagamenti finali in caso di forfait per unità di superficie
 
@@ -834,7 +862,14 @@ indicizzato.
 3 In caso di assegnazione dei sussidi in base al conteggio finale, la SEFRI verifica il
 
 conteggio finale.
+
+12
+
+L sulla promozione e sul coordinamento del settore universitario svizzero. O
+
 Art. 39
+
+414.201
 
 Scadenza e versamento dei sussidi per gli investimenti edili
 
@@ -865,12 +900,6 @@ Spese che danno diritto ai sussidi
 (art. 54 LPSU)
 
 1 Hanno diritto ai sussidi gli affitti netti:
-
-12
-
-L sulla promozione e sul coordinamento del settore universitario svizzero. O
-
-414.201
 
 a.
 
@@ -915,6 +944,12 @@ b.
 se viene istituito un nuovo rapporto di locazione, dall’inizio della locazione
 stabilito nel contratto e dall’utilizzo secondo l’articolo 40 capoverso 2.
 
+13
+
+414.201
+
+Scuola universitaria
+
 2 Se la domanda viene presentata dopo il 30 giugno, il diritto ai sussidi inizia a
 
 partire dall’anno civile successivo.
@@ -932,7 +967,7 @@ della compensazione del rincaro, in base al metodo del forfait per unità di sup
 Il forfait è calcolato in base agli importi fissi per metro quadrato, moltiplicati per le
 superfici che danno diritto ai sussidi.
 2 All’evoluzione dei tassi d’interesse si applica il tasso di riferimento dell’Ufficio
-federale delle abitazioni5.
+federale delle abitazioni8.
 
 Art. 45
 
@@ -941,16 +976,6 @@ Aliquota di sussidio
 
 L’aliquota di sussidio ammonta al massimo al 30 per cento delle spese che danno
 diritto al sussidio.
-5
-
-Per conoscere il tasso di riferimento attuale consultare il sito www.bwo.admin.ch > Temi
-> Diritto di locazione > Tasso di riferimento.
-
-13
-
-414.201
-
-Scuola universitaria
 
 Sezione 3: Procedura e pagamenti
 Art. 46
@@ -981,7 +1006,18 @@ eventuali condizioni e oneri.
 
 3 La superficie computabile è ridefinita ogni anno.
 
+8
+
+14
+
+Per conoscere il tasso di riferimento attuale consultare il sito www.bwo.admin.ch > Temi
+> Diritto di locazione > Tasso di riferimento.
+
+L sulla promozione e sul coordinamento del settore universitario svizzero. O
+
 Art. 48
+
+414.201
 
 Invio del conteggio delle spese locative e pagamento
 
@@ -1009,13 +1045,6 @@ SEFRI.
 coordinamento, di sviluppo o amministrativi che vanno a beneficio di altri partecipanti, la SEFRI può ridurre o condonare la prestazione propria che tale partecipante
 deve fornire. In questo caso la prestazione propria di cui al capoverso 1 si riduce
 dell’importo corrispondente.
-
-14
-
-L sulla promozione e sul coordinamento del settore universitario svizzero. O
-
-414.201
-
 3 Le prestazioni proprie possono essere fornite sotto forma di prestazioni in denaro o
 
 in natura. Almeno la metà della prestazione propria dell’intero progetto deve essere
@@ -1045,7 +1074,12 @@ b.
 i costi per il materiale come apparecchi e impianti, mezzi d’esercizio, costi
 dei locali presi in affitto e le spese per riunioni e viaggi.
 
+15
+
+414.201
 Art. 51
+
+Scuola universitaria
 
 Convenzione sulle prestazioni
 (art. 61 cpv. 2 LPSU)
@@ -1099,11 +1133,6 @@ e del controlling.
 4 Dopo la conclusione di un progetto o di un periodo di sussidio la SEFRI effettua
 
 una valutazione finale dell’efficacia dei fondi federali impiegati. I rapporti di valutazione sono pubblicati.
-15
-
-414.201
-
-Scuola universitaria
 
 Capitolo 7: Sussidi per infrastrutture comuni
 Art. 52
@@ -1113,6 +1142,9 @@ Principio
 
 Le infrastrutture comuni delle scuole universitarie e degli altri istituti accademici
 possono ricevere sussidi se:
+
+16
+
 a.
 
 adempiono compiti di importanza nazionale a favore della maggioranza delle scuole universitarie e degli altri istituti accademici;
@@ -1131,7 +1163,11 @@ d.
 sono sostenute almeno al 50 per cento dai Cantoni, dalle scuole universitarie
 o da altri istituti accademici.
 
+L sulla promozione e sul coordinamento del settore universitario svizzero. O
+
 Art. 53
+
+414.201
 
 Procedura di presentazione della domanda e decisione
 (art. 47 cpv. 3 LPSU)
@@ -1159,8 +1195,7 @@ i compiti e l’organizzazione;
 
 e.
 
-le spese necessarie all’adempimento dei compiti e le prestazioni federali
-attese.
+le spese necessarie all’adempimento dei compiti e le prestazioni federali attese.
 
 3 La SEFRI decide in merito ai sussidi in base ai crediti disponibili.
 4 La SEFRI sottopone dapprima la domanda al Consiglio delle scuole universitarie
@@ -1181,10 +1216,6 @@ dell’infrastruttura.
 
 3 La convenzione sulle prestazioni contiene in particolare:
 
-16
-
-L sulla promozione e sul coordinamento del settore universitario svizzero. O
-
 a.
 
 i compiti dell’infrastruttura;
@@ -1192,8 +1223,6 @@ i compiti dell’infrastruttura;
 b.
 
 una panoramica delle spese necessarie all’adempimento dei compiti;
-
-414.201
 
 c.
 
@@ -1215,6 +1244,12 @@ eventuali condizioni e oneri.
 4 Prima della fine del periodo ERI la SEFRI effettua una valutazione dell’efficacia
 
 dei sussidi federali.
+
+17
+
+414.201
+
+Scuola universitaria
 
 Capitolo 8:
 Riconoscimento di titoli esteri per l’esercizio di una professione
@@ -1269,12 +1304,6 @@ d.
 nel settore delle scuole universitarie professionali il ciclo di formazione estero e la formazione precedente comprendono qualifiche pratiche o può essere
 dimostrata un’esperienza professionale nel settore.
 
-17
-
-414.201
-
-Scuola universitaria
-
 2 Se le condizioni di cui al capoverso 1 non sono tutte soddisfatte, la SEFRI o i terzi
 adottano, se necessario in collaborazione con esperti, provvedimenti atti a compensare le differenze tra il titolo estero e il titolo svizzero (provvedimenti di compensazione), in particolare sotto forma di un esame di idoneità o di un ciclo di formazione
 di adeguamento. Qualora la compensazione dovesse comportare lo svolgimento di
@@ -1283,40 +1312,27 @@ escluso.
 3 Se le condizioni di cui al capoverso 1 lettera a o b non sono soddisfatte, la SEFRI o
 
 i terzi possono equiparare il titolo estero con un titolo svizzero conformemente alla
-legge del 13 dicembre 20026 sulla formazione professionale anche se l’esercizio
+legge del 13 dicembre 20029 sulla formazione professionale anche se l’esercizio
 della professione in Svizzera dovesse risultarne limitato.
-4 I costi dei provvedimenti di compensazione sono a carico dei candidati.
-
-Art. 577
-
-Capitolo 9:
-Disposizioni particolari per il settore delle scuole universitarie
-professionali
-Sezione 1:
-Ammissione sperimentale a condizioni particolari agli studi delle
-scuole universitarie professionali
-Art. 58
-(art. 73 cpv. 2 lett. b LPSU)
-1 Per far fronte alla carenza di personale qualificato nei campi della matematica,
-
-dell’informatica, delle scienze naturali e della tecnica (settore MINT), il DEFR può
-autorizzare in via sperimentale l’accesso a determinati cicli di studio delle scuole
-universitarie professionali con pratica integrata anche in assenza di un’esperienza
-lavorativa di un anno.
-2 Tale sperimentazione è limitata nel tempo.
-
-6
-7
+9
 
 18
 
 RS 412.10
-Abrogato dal n. 3 dell'allegato all'O del 21 dec. 2016, in vigore dal 1o gen. 2017
-(RU 2016 5113).
 
 L sulla promozione e sul coordinamento del settore universitario svizzero. O
 
 414.201
+
+4 I costi dei provvedimenti di compensazione sono a carico dei candidati.
+
+Art. 5710
+
+Capitolo 9:
+Disposizioni particolari per il settore delle scuole universitarie
+professionali
+Sezione 1: ...
+Art. 58
 
 Sezione 2:
 Titoli delle scuole universitarie professionali conseguiti secondo il
@@ -1339,6 +1355,9 @@ conclusi entro sei anni dall’entrata in vigore della LPSU.
 2 Nel caso dei diplomi di cui al capoverso 1, le scuole universitarie professionali
 
 possono rilasciare i seguenti titoli protetti:
+
+10
+
 a.
 
 «Bachelor of Science [nome della SUP] in [designazione del ciclo di studio]
@@ -1365,13 +1384,19 @@ e.
 
 «Master of Advanced Studies [nome della SUP] in [designazione
 dell’indirizzo]» (abbreviazione: MAS [nome della SUP]);
+Abrogato dal n. 3 dell’allegato all’O del 21 dec. 2016, con effetto dal 1o gen. 2017
+(RU 2016 5113).
 
+19
+
+414.201
 f.
-
-«Executive Master of Business Administration [nome della SUP]» (abbreviazione: EMBA [nome della SUP]).
 
 Art. 60
 
+Scuola universitaria
+
+«Executive Master of Business Administration [nome della SUP]» (abbreviazione: EMBA [nome della SUP]).
 Procedura di trasformazione delle scuole specializzate superiori in
 scuole universitarie professionali e di ottenimento retroattivo di titoli
 (art. 78 cpv. 2 LPSU)
@@ -1383,13 +1408,7 @@ riori riconosciute in scuole universitarie professionali.
 
 secondo il diritto anteriore. In particolare, definisce le condizioni e la procedura per
 l’ottenimento retroattivo del titolo di una scuola universitaria professionale.
-
-19
-
-414.201
 Art. 61
-
-Scuola universitaria
 
 Diritto di avvalersi del titolo di una scuola universitaria
 professionale conseguito secondo il diritto anteriore
@@ -1464,8 +1483,14 @@ specialista in radiologia medico-tecnica diplomata SUP / specialista in radiolog
 2 Chi ha conseguito un diploma di scuola universitaria professionale secondo il
 
 diritto anteriore ai sensi del capoverso 3 in lavoro sociale, musica, teatro e altre arti,
+20
+
+L sulla promozione e sul coordinamento del settore universitario svizzero. O
+
+414.201
+
 psicologia applicata e linguistica applicata può avvalersi del rispettivo titolo protetto
-in virtù della decisione del 25 ottobre 20018 del Consiglio delle scuole universitarie
+in virtù della decisione del 25 ottobre 200111 del Consiglio delle scuole universitarie
 professionali (allegata al regolamento della Conferenza dei direttori cantonali della
 pubblica educazione [CDPE] del 10 giugno 1999 concernente il riconoscimento dei
 diplomi cantonali delle scuole universitarie professionali).
@@ -1474,27 +1499,15 @@ diplomi cantonali delle scuole universitarie professionali).
 diplomi di scuola universitaria professionale conseguiti secondo il diritto
 anteriore si intendono, ai sensi del presente articolo, i diplomi conseguiti secondo il
 diritto vigente:
-
-8
-
-20
-
-www.sefri.admin.ch > Temi > Scuole universitarie > Scuole universitarie professionali >
-Studi > Cicli di studio bachelor.
-
-L sulla promozione e sul coordinamento del settore universitario svizzero. O
-
-414.201
-
 a.
 
-prima dell’entrata in vigore della modifica del 14 settembre 20059
+prima dell’entrata in vigore della modifica del 14 settembre 200512
 dell’ordinanza dell’11 settembre 1996 sulle scuole universitarie professionali; oppure
 
 b.
 
 in virtù della disposizione transitoria A della modifica del 17 dicembre
-200410 della legge del 6 ottobre 1995 sulle scuole universitarie professionali.
+200413 della legge del 6 ottobre 1995 sulle scuole universitarie professionali.
 
 4 Al titolo protetto può essere aggiunta la menzione «diplomata/diplomato». Il titolo
 
@@ -1528,24 +1541,25 @@ approfondimento in [designazione dell’indirizzo di approfondimento]» (abbrevi
 
 capoverso 1 ai diplomi SUP conseguiti secondo il diritto anteriore.
 
-Capitolo 10: Emolumenti
-Art. 63
-La SEFRI riscuote emolumenti per decisioni e prestazioni secondo la LPSU e la
-presente ordinanza conformemente all’ordinanza del 16 giugno 200611 sugli emolumenti SEFRI.
-
-9
-10
 11
+12
+13
 
+www.sefri.admin.ch > Temi > Scuole universitarie > Scuole universitarie professionali >
+Studi > Cicli di studio bachelor.
 RU 2005 4645
 RU 2005 4635
-RS 412.109.3
 
 21
 
 414.201
 
 Scuola universitaria
+
+Capitolo 10: Emolumenti
+Art. 63
+La SEFRI riscuote emolumenti per decisioni e prestazioni secondo la LPSU e la
+presente ordinanza conformemente all’ordinanza del 16 giugno 200614 sugli emolumenti SEFRI.
 
 Capitolo 11: Disposizioni finali
 Sezione 1:
@@ -1558,9 +1572,9 @@ relative ai sussidi per gli investimenti edili e per le spese locative.
 
 Sezione 2: Abrogazione e modifica di altri atti normativi
 Art. 65
-1 L’ordinanza del 12 novembre 201412 concernente la legge sulla promozione e sul
+1 L’ordinanza del 12 novembre 201415 concernente la legge sulla promozione e sul
 coordinamento del settore universitario svizzero è abrogata.
-2 ...13
+2 …16
 
 Sezione 3: Disposizioni transitorie
 Art. 66
@@ -1571,11 +1585,29 @@ accademici già esistenti
 
 1 Le domande di diritto ai sussidi delle scuole universitarie e degli altri istituti acca-
 
-demici che hanno già diritto ai sussidi secondo la legge dell’8 ottobre 199914
-sull’aiuto alle università o la legge del 6 ottobre 199515 sulle scuole universitarie
+demici che hanno già diritto ai sussidi secondo la legge dell’8 ottobre 199917
+sull’aiuto alle università o la legge del 6 ottobre 199518 sulle scuole universitarie
 professionali sono esaminate nell’ambito di una procedura semplificata. Per queste
 domande occorre fornire le informazioni di cui all’articolo 4 capoverso 1 lettere a
 e b.
+14
+15
+16
+17
+18
+
+22
+
+RS 412.109.3
+RU 2014 4137
+La mod. può essere consultata alla RU 2016 4569.
+RU 2000 948, 2003 187, 2004 2013, 2007 5779, 2008 307 3437, 2011 5871, 2012 3655
+RU 1996 2588, 2002 953, 2005 4635, 2006 2197, 2012 3655
+
+L sulla promozione e sul coordinamento del settore universitario svizzero. O
+
+414.201
+
 2 L’articolo 75 capoverso 2 LPSU si applica anche alle scuole universitarie e agli
 
 altri istituti accademici che hanno ottenuto l’accreditamento istituzionale sotto
@@ -1587,23 +1619,7 @@ Calcolo dei sussidi di coesione
 
 1 Alle scuole universitarie che, in almeno uno degli anni compresi tra il 2017 e il
 
-2019, subiscono una perdita superiore al cinque per cento rispetto all’anno di riferi12
-13
-14
-15
-
-22
-
-RU 2014 4137
-La mod. può essere consultata alla RU 2016 4569.
-RU 2000 948, 2003 187, 2004 2013, 2007 5779, 2008 307 3437, 2011 5871, 2012 3655
-RU 1996 2588, 2002 953, 2005 4635, 2006 2197, 2012 3655
-
-L sulla promozione e sul coordinamento del settore universitario svizzero. O
-
-414.201
-
-mento per quanto concerne i sussidi di base sono concessi sussidi di coesione; il
+2019, subiscono una perdita superiore al cinque per cento rispetto all’anno di riferimento per quanto concerne i sussidi di base sono concessi sussidi di coesione; il
 diritto ai sussidi di coesione decade tuttavia se, nel 2019, la scuola universitaria non
 subisce perdite superiori al cinque per cento. I sussidi di coesione sono concessi fino
 alla fine del 2024, tuttavia soltanto finché le perdite rispetto all’anno di riferimento
@@ -1658,17 +1674,13 @@ secondo il diritto anteriore
 
 all’accreditamento istituzionale secondo la LPSU, le scuole universitarie
 professionali private alle quali è stata rilasciata un’autorizzazione per la gestione di
-una scuola universitaria professionale in virtù della legge del 6 ottobre 199516 sulle
+una scuola universitaria professionale in virtù della legge del 6 ottobre 199519 sulle
 scuole universitarie professionali restano soggette alla vigilanza del Consiglio federale.
 2 La SEFRI esamina i rapporti annuali delle scuole universitarie professionali private
 
 richiesti dal Consiglio federale e ordina le misure necessarie per garantire un buon
 funzionamento degli studi.
-3 In caso di mancato adempimento delle condizioni per l’autorizzazione il Consiglio
-
-federale può limitare, vincolare a oneri o revocare l’autorizzazione.
-
-16
+19
 
 RU 1996 2588, 2002 953, 2005 4635, 2006 2197, 2012 3655
 
@@ -1676,11 +1688,15 @@ RU 1996 2588, 2002 953, 2005 4635, 2006 2197, 2012 3655
 
 414.201
 
+Scuola universitaria
+
+3 In caso di mancato adempimento delle condizioni per l’autorizzazione il Consiglio
+
+federale può limitare, vincolare a oneri o revocare l’autorizzazione.
+
 Sezione 4: Entrata in vigore e durata di validità
 Art. 69
 1 La presente ordinanza entra in vigore il 1° gennaio 2017.
 2 L’articolo 58 ha effetto sino al 31 dicembre 2019.
 
 24
-
-Scuola universitaria
