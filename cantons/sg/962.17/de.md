@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "962.17"
 title: "Verordnung über die Bewährungshilfe"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/70786/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/238151/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14018"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Bewährungshilfe
-vom 25. Mai 1993 (Stand 30. Oktober 2007)
+vom 25. Mai 1993 (Stand 1. Januar 2018)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
@@ -79,9 +79,11 @@ Allgemein
 Die Bewährungshilfe St.Gallen:
 a) übt die vom Richter oder der Vollzugsbehörde angeordnete Bewährungshilfe
 aus. Sie leistet und vermittelt die dafür erforderliche Sozial- und Fachhilfe;
-b) überwacht die Einhaltung der ambulanten Behandlungen und der Weisungen,
-wenn sich der Verurteilte in Freiheit befindet;
-c) sorgt auf Ansuchen des Betroffenen oder der zuständigen Behörde für die soziale Betreuung der erwachsenen Insassen der Gefängnisse;
+abis)* sorgt für die Eignungsabklärung, die Erstellung des Vollzugsplans, die
+psychosoziale Begleitung und die technische Kontrolle beim Vollzug von Freiheitsstrafen in Form der elektronischen Überwachung;
+b) überwacht die Einhaltung der ambulanten Behandlungen und der Weisungen, wenn sich der Verurteilte in Freiheit befindet;
+c) sorgt auf Ansuchen des Betroffenen oder der zuständigen Behörde für die
+soziale Betreuung der erwachsenen Insassen der Gefängnisse;
 d) sorgt auf Ansuchen der weggewiesenen Person für die Erstberatung nach
 häuslicher Gewalt;
 e) führt bei Bedarf spezielle Trainingskurse durch.
@@ -96,7 +98,7 @@ Art. 5*
 Bewährungshilfe
 a) allgemein
 
-Die Bewährungshilfe richtet sich nach dem Schweizerischen Strafgesetzbuch. 4
+Die Bewährungshilfe richtet sich nach dem Schweizerischen Strafgesetzbuch.4
 
 Eigenständigkeit und Eigenverantwortung des Verurteilten sowie die Eingliederung in die Gesellschaft werden gezielt gefördert. Die Bewährungshilfe St.Gallen
 hilft insbesondere bei der Suche von Unterkunft und Arbeit sowie bei der Regulierung und Sanierung der finanziellen Verhältnisse. Sie stimmt die Entlassungsvorbereitung mit den Einrichtungen des Straf- und Massnahmenvollzugs ab.
@@ -105,6 +107,14 @@ hilft insbesondere bei der Suche von Unterkunft und Arbeit sowie bei der Regulie
 Die Betreuung kann nach Ablauf der Probezeit ausnahmsweise fortgesetzt werden, wenn der Verurteilte es wünscht und der Amtsleiter zustimmt.
 3
 
+4
+
+2
+
+Art. 44 Abs. 2, Art. 46 Abs. 4, Art. 62 Abs. 3 und 4, Art. 62a Abs. 5 und 6, Art. 63a Abs. 4,
+Art. 64a Abs. 1, 2 und 4, Art. 87 Abs. 2, Art. 89 Abs. 2 und 3, Art. 93 und Art. 95 des Schwei zerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
+
+962.17
 Art. 6*
 
 b) Bericht5
@@ -116,17 +126,6 @@ ihr persönliches Umfeld und den Verlauf der Betreuung sowie über die konkreten
 Möglichkeiten der Betreuung und Unterstützung.
 1
 
-4
-5
-
-2
-
-Art. 44 Abs. 2, Art. 46 Abs. 4, Art. 62 Abs. 3 und 4, Art. 62a Abs. 5 und 6, Art. 63a Abs. 4,
-Art. 64a Abs. 1, 2 und 4, Art. 87 Abs. 2, Art. 89 Abs. 2 und 3, Art. 93 und Art. 95 des Schwei zerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
-Art. 93 Abs. 3 und Art. 95 Abs. 1 des Schweizerischen Strafgesetzbuches vom 21. Dezember
-1937, SR 311.0.
-
-962.17
 Art. 7*
 
 c) Aufenthaltsnachforschung und Zuführung
@@ -166,25 +165,32 @@ c) Bewährungshilfe oder Weisungen nicht durchführbar oder nicht mehr erforderl
 
 Sie berichtet dem Amt für Justizvollzug über den Verlauf der ambulanten Behandlung und macht Mitteilung, wenn der Verurteilte die Behandlungsvereinbarung trotz Mahnung nicht einhält. Sie stellt Antrag auf Aufhebung der Behandlung, wenn:
 1. diese erfolgreich abgeschlossen werden kann;
-2. deren Fortführung als aussichtslos oder für Dritte als gefährlich erscheint;
-3. diese die gesetzliche Höchstdauer erreicht.
 2
 
-Art. 9
-
-Betreuung im Untersuchungsverfahren
-
-Mitarbeiter und freiwilliger Helfer können einen Inhaftierten nach Absprache mit
-dem Untersuchungsrichter besuchen.
-1
-
+5
 6
 
+Art. 93 Abs. 3 und Art. 95 Abs. 1 des Schweizerischen Strafgesetzbuches vom 21. Dezember
+1937, SR 311.0.
 Art. 95 Abs. 3 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
 
 3
 
 962.17
+2.
+3.
+
+deren Fortführung als aussichtslos oder für Dritte als gefährlich erscheint;
+diese die gesetzliche Höchstdauer erreicht.
+
+Art. 9
+
+Betreuung im Untersuchungsverfahren
+
+Mitarbeiter und freiwilliger Helfer können einen Inhaftierten nach Absprache
+mit dem Untersuchungsrichter besuchen.
+1
+
 Art. 10*
 
 Beiträge
@@ -230,6 +236,7 @@ Ingress
 Art. 1
 Art. 2
 Art. 4
+Art. 4, Abs. 1, abis)
 Art. 5
 Art. 6
 Art. 7
@@ -243,6 +250,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -256,6 +264,7 @@ nGS-Fundstelle
 42–101
 42–101
 42–34
+2018-029
 42–34
 42–34
 42–34
@@ -269,6 +278,7 @@ Erlassdatum
 30.10.2007
 30.10.2007
 12.12.2006
+06.02.2018
 12.12.2006
 12.12.2006
 12.12.2006
@@ -282,6 +292,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2018
 keine Angabe
 keine Angabe
 keine Angabe
@@ -301,6 +312,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 nGS-Fundstelle
 42–146
@@ -314,6 +326,7 @@ nGS-Fundstelle
 42–101
 42–101
 42–101
+2018-029
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -328,6 +341,7 @@ Erlassdatum
 30.10.2007
 30.10.2007
 30.10.2007
+06.02.2018
 
 Vollzugsbeginn
 01.07.1993
@@ -341,6 +355,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2018
 
 Bestimmung
 Erlass
@@ -354,5 +369,6 @@ Art. 10
 Art. 1
 Art. 2
 Art. 8bis
+Art. 4, Abs. 1, abis)
 
 5
