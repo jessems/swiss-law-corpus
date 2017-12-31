@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "311"
 title: "Finanzkontrollgesetz Basel-Landschaft"
 lang: "de"
-version: "2015-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/311/versions/1795/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/311/versions/1972/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3811"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Finanzkontrollgesetz Basel-Landschaft
 
-Vom 10.12.2008 (Stand 01.04.2014)
+Vom 10.12.2008 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -63,7 +63,7 @@ beschliesst[^2]
 
 <sup>1</sup> Das Personalrecht des Kantons findet auf die Vorsteherin oder den Vorsteher sowie das Personal der Finanzkontrolle Anwendung. Vorbehalten bleiben die Bestimmungen dieses Gesetzes oder Spezialbestimmungen in anderen Gesetzen.
 
-<sup>2</sup> Die Vorsteherin oder der Vorsteher der Finanzkontrolle ist im Rahmen des Voranschlags für alle Personalgeschäfte der Finanzkontrolle zuständig, insbesondere für Einstellungen, Beförderungen und Entlassungen.
+<sup>2</sup> Der Vorsteher oder die Vorsteherin ist im Rahmen des vom Landrat beschlossenen Budgetkredits für alle Personalgeschäfte der Finanzkontrolle zuständig, insbesondere für Einstellungen, Beförderungen und Entlassungen. \*
 
 <sup>3</sup> Personalgeschäfte betreffend die stellvertretende Vorsteherin oder den stellvertretenden Vorsteher, welche Anstellung, Kündigung oder wesentliche Änderungen des Arbeitsvertrags beinhalten, müssen vom Begleitausschuss genehmigt werden.
 
@@ -77,13 +77,24 @@ beschliesst[^2]
 
 <sup>1</sup> Für die Haushaltführung der Finanzkontrolle gilt die Finanzhaushaltgesetzgebung, soweit dieses Gesetz keine besonderen Vorschriften enthält.
 
-<sup>2</sup> Über die vom Landrat bewilligten Kredite verfügt die Finanzkontrolle in eigener Kompetenz.
+<sup>2</sup> Der Vorsteher oder die Vorsteherin: \*
 
-###### § 8 Voranschlag
+- a. \* verfügt in eigener Kompetenz über die vom Landrat beschlossenen Budgetkredite;
+- b. \* beschliesst in eigener Kompetenz über Kreditüberschreitungen und Kreditübertragungen;
+- c. \* bewilligt in eigener Kompetenz die Ausgaben, für die nicht der Landrat zuständig ist;
+- d. \* sorgt für ein zweckmässiges Controlling.
 
-<sup>1</sup> Der Voranschlagsentwurf und Nachtragskreditbegehren der Finanzkontrolle werden dem Landrat unverändert unterbreitet.
+<sup>3</sup> Nachtragskreditbegehren der Finanzkontrolle werden dem Landrat unverändert unterbreitet. \*
 
-<sup>2</sup> Regierungsrat und Begleitausschuss können sie zuhanden des Landrates kommentieren.
+<sup>4</sup> Der Regierungsrat kann dem Landrat Antrag auf Änderung der Nachtragkreditbegehren der Finanzkontrolle stellen. \*
+
+###### § 8 Aufgaben- und Finanzplan \*
+
+<sup>1</sup> Die Finanzkontrolle erstellt ihren eigenen Aufgaben- und Finanzplan. \*
+
+<sup>2</sup> Der Regierungsrat übernimmt den Aufgaben- und Finanzplan der Finanzkontrolle unverändert in denjenigen des Kantons. \*
+
+<sup>3</sup> Er kann dem Landrat Antrag auf Änderung des Aufgaben- und Finanzplans der Finanzkontrolle stellen. \*
 
 ###### § 9 Rechnungsstellung von Leistungen
 
@@ -286,7 +297,7 @@ GS 36.1117
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2711)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2715)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -296,15 +307,41 @@ GS 36.1117
 | 11.12.2013 | 01.04.2014 | § 12 Abs. 4 | eingefügt | GS 2014.024 |
 | 11.12.2013 | 01.04.2014 | § 12 Abs. 5 | eingefügt | GS 2014.024 |
 | 11.12.2013 | 01.04.2014 | § 12a | eingefügt | GS 2014.024 |
+| 01.06.2017 | 01.01.2018 | § 5 Abs. 2 | geändert | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 7 Abs. 2 | geändert | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 7 Abs. 2, Bst. a. | eingefügt | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 7 Abs. 2, Bst. b. | eingefügt | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 7 Abs. 2, Bst. c. | eingefügt | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 7 Abs. 2, Bst. d. | eingefügt | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 7 Abs. 3 | eingefügt | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 7 Abs. 4 | eingefügt | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 8 | Titel geändert | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 8 Abs. 1 | geändert | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 8 Abs. 2 | geändert | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 8 Abs. 3 | eingefügt | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.063 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 10.12.2008 | 01.07.2009 | Erstfassung | GS 36.1117 |
+| § 5 Abs. 2 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.063 |
+| § 7 Abs. 2 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.063 |
+| § 7 Abs. 2, Bst. a. | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.063 |
+| § 7 Abs. 2, Bst. b. | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.063 |
+| § 7 Abs. 2, Bst. c. | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.063 |
+| § 7 Abs. 2, Bst. d. | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.063 |
+| § 7 Abs. 3 | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.063 |
+| § 7 Abs. 4 | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.063 |
+| § 8 | 01.06.2017 | 01.01.2018 | Titel geändert | GS 2017.063 |
+| § 8 Abs. 1 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.063 |
+| § 8 Abs. 2 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.063 |
+| § 8 Abs. 3 | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.063 |
 | § 12 Abs. 4 | 11.12.2013 | 01.04.2014 | eingefügt | GS 2014.024 |
 | § 12 Abs. 5 | 11.12.2013 | 01.04.2014 | eingefügt | GS 2014.024 |
 | § 12a | 11.12.2013 | 01.04.2014 | eingefügt | GS 2014.024 |
+| Anhang 1 | 01.06.2017 | 01.01.2018 | Inhalt geändert | GS 2017.063 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 12. Februar 2009.
