@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Verordnung vom 21. Mai 2003 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (EntsV)"
 short: "EntsV"
 lang: "de"
-version: "2014-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20141101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20141101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die in die Schweiz entsandten Arbeitnehmerinnen
 und Arbeitnehmer
 (EntsV)
-vom 21. Mai 2003 (Stand am 1. November 2014)
+vom 21. Mai 2003 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat
 gestützt auf die Artikel 2, 4, 6, 7, 9, 14 und 15 des Bundesgesetzes
@@ -715,21 +715,21 @@ ten Kommission des Bundes.
 
 Arbeitnehmerverbände vertreten, sechs die Arbeitgeberverbände, drei den Bund und
 drei die Kantone.23
-3 Die Vertretung des Bundes setzt sich zusammen aus einer Person des Bundesamtes
+3 Die Vertretung des Bundes setzt sich zusammen aus einer Person des Staatssekre-
 
-für Migration und zwei Personen der Direktion für Arbeit des SECO.24
-4 Die tripartite Kommission des Bundes wird von einem Mitglied der Direktion für
+tariates für Migration24 und zwei Personen der Direktion für Arbeit des SECO.25
 
-Arbeit des SECO geleitet. Die Direktion für Arbeit führt auch das Sekretariat. Im
-Übrigen konstituiert sich die Kommission selbst. Sie erlässt ein Reglement, das die
-Details ihrer Organisation und namentlich ihre Kompetenzen sowie diejenigen der
 23
 24
+
+25
 
 10
 
 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5655).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst.
 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5655).
 
@@ -737,11 +737,16 @@ In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer. V
 
 823.201
 
-Subkommissionen, der Mitglieder und des Präsidiums festhält. Das Reglement muss
-vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF)25
-genehmigt werden.26
+4 Die tripartite Kommission des Bundes wird von einem Mitglied der Direktion für
 
-4. Abschnitt:27 Inspektorinnen und Inspektoren
+Arbeit des SECO geleitet. Die Direktion für Arbeit führt auch das Sekretariat. Im
+Übrigen konstituiert sich die Kommission selbst. Sie erlässt ein Reglement, das die
+Details ihrer Organisation und namentlich ihre Kompetenzen sowie diejenigen der
+Subkommissionen, der Mitglieder und des Präsidiums festhält. Das Reglement muss
+vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF)26
+genehmigt werden.27
+
+4. Abschnitt:28 Inspektorinnen und Inspektoren
 Art. 16a
 
 Umfang der Inspektionstätigkeit
@@ -774,7 +779,7 @@ f.
 
 die mit dem Ziel eines gemeinsamen Vollzuges des Gesetzes bestehende
 Zusammenarbeit zwischen dem Kanton und den Sozialpartnern sowie
-Arbeitsmarktbeobachtungstätigkeiten nach Artikel 360b Absatz 3 OR28;
+Arbeitsmarktbeobachtungstätigkeiten nach Artikel 360b Absatz 3 OR29;
 
 g.
 
@@ -789,11 +794,11 @@ Leistungsvereinbarung
 nach Artikel 7a Absatz 3 des Gesetzes abgeschlossen.
 2 In der Leistungsvereinbarung müssen insbesondere festgelegt werden:
 
-25
-
 26
+
 27
 28
+29
 
 a.
 
@@ -802,6 +807,20 @@ der Umfang der Inspektionstätigkeit;
 b.
 
 die Finanzierung durch den Bund;
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5655).
+Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
+(AS 2006 965).
+SR 220
+
+11
+
+823.201
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 c.
 
@@ -814,20 +833,8 @@ die Rahmenbedingungen für die Vollzugsorgane;
 e.
 
 die Berichterstattungspflicht;
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5655).
-Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
-(AS 2006 965).
-SR 220
 
-11
-
-823.201
 f.
-
-Arbeitsmarkt und Arbeitsbeschaffung
 
 die Dauer der Vereinbarung und die Kündigung.
 
@@ -888,22 +895,18 @@ Sozialversicherungen. Er übernimmt die Ausrüstungs- und Infrastrukturkosten ni
 
 Behörden und den Sozialpartnern festgelegt wurde.
 
-5. Abschnitt:29 Anzahl Kontrollen
-Art. 16e
-Die mit dem Vollzug von Gesamtarbeitsverträgen betrauten paritätischen Organe
-und die mit der Inspektionstätigkeit nach Artikel 7a des Gesetzes beauftragten
-tripartiten Kommissionen müssen insgesamt 27 000 Kontrollen pro Jahr durchführen. Die Anzahl der zu entschädigenden Kontrollen wird in den Leistungsvereinbarungen nach Artikel 9 Absatz 3 dieser Verordnung und Artikel 7a Absatz 3
-des Gesetzes festgelegt.
-29
-
 12
-
-Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5655).
 
 In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer. V
 
 823.201
+
+5. Abschnitt:30 Anzahl Kontrollen
+Art. 16e31
+Die mit dem Vollzug von Gesamtarbeitsverträgen betrauten paritätischen Organe
+und die mit der Inspektionstätigkeit nach Artikel 7a des Gesetzes beauftragten
+tripartiten Kommissionen müssen insgesamt 35 000 Kontrollen pro Jahr durchführen. Die Anzahl der zu entschädigenden Kontrollen wird in den Leistungsvereinbarungen nach Artikel 9 Absatz 3 dieser Verordnung und Artikel 7a Absatz 3 des
+Gesetzes festgelegt.
 
 4. Kapitel: Zuständige Bundesbehörden
 Art. 17
@@ -913,8 +916,8 @@ ist die Direktion für Arbeit des SECO.
 2 Die zuständige Bundesbehörde zur Behandlung von Streitfällen, die sich aus dem
 
 Vollzug durch die tripartite Kommission im Sinne von Artikel 360b Absatz 5 des
-OR30 ergeben, ist das WBF.31
-Art. 17a32
+OR32 ergeben, ist das WBF.33
+Art. 17a34
 
 Liste der sanktionierten Arbeitgeber
 
@@ -934,28 +937,22 @@ das vorübergehende Verbot, ihre Dienste in der Schweiz anzubieten.
 
 Liste gelöscht.
 
-5. Kapitel: Schlussbestimmungen
-1. Abschnitt: Änderung bisherigen Rechts
-Art. 18
-…33
-
-2. Abschnitt: Inkrafttreten
-Art. 19
-1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Juni 2003 in Kraft.
-2 Die Artikel 1–9 sowie 17 und 18 treten am 1. Juni 2004 in Kraft.
-
 30
 31
-
 32
 33
 
+34
+
+Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5655).
+Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5015).
 SR 220
 Fassung gemäss Ziff. II 86 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
 (AS 2006 4705).
 Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
 (AS 2006 965).
-Die Änderungen können unter AS 2003 1380 konsultiert werden.
 
 13
 
@@ -963,12 +960,35 @@ Die Änderungen können unter AS 2003 1380 konsultiert werden.
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
-Anhang34
-…
+5. Kapitel: Schlussbestimmungen
+1. Abschnitt: Änderung bisherigen Rechts
+Art. 18
+…35
 
-34
+2. Abschnitt: Inkrafttreten
+Art. 19
+1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Juni 2003 in Kraft.
+2 Die Artikel 1–9 sowie 17 und 18 treten am 1. Juni 2004 in Kraft.
+
+35
 
 14
 
-Aufgehoben durch Anhang 3 Ziff. 11 der V vom 12. April 2006 über das Zentrale
-Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
+Die Änderungen können unter AS 2003 1380 konsultiert werden.
+
+In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer. V
+
+823.201
+Anhang36
+
+36
+
+Aufgehoben durch Anhang 3 Ziff. 11 der V vom 12. April 2006 über das Zentrale Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
+
+15
+
+823.201
+
+16
+
+Arbeitsmarkt und Arbeitsbeschaffung

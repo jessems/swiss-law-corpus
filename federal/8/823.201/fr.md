@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Ordonnance du 21 mai 2003 sur les travailleurs détachés en Suisse (Odét)"
 short: "Odét"
 lang: "fr"
-version: "2014-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20141101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20141101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur les travailleurs détachés en Suisse
 823.201
 
 (Odét)
-du 21 mai 2003 (Etat le 1er novembre 2014)
+du 21 mai 2003 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
-vu les art. 2, 4, 6, 7, 9, 14 et 15 de la loi fédérale du 8 octobre 1999
-sur les travailleurs détachés1 (loi),
+vu les art. 2, 4, 6, 7, 9, 14 et 15 de la loi fédérale du 8 octobre 1999 sur les
+travailleurs détachés1 (loi),
 arrête:
 
 Chapitre 1
@@ -72,6 +72,15 @@ h.
 
 le salaire en cas de demeure de l’employeur conformément à l’art. 324 CO.
 
+Art. 2
+
+Durée du travail et du repos
+
+Par durée du travail et du repos au sens de l’art. 2, al. 1, let. b, de la loi, on entend:
+a.
+
+la durée normale du travail et la répartition du temps de travail;
+
 RO 2003 1380
 1
 RS 823.20
@@ -81,18 +90,9 @@ RS 220
 1
 
 823.201
-Art. 2
+b.
 
 Marché du travail et possibilité de travail
-
-Durée du travail et du repos
-
-Par durée du travail et du repos au sens de l’art. 2, al. 1, let. b, de la loi, on entend:
-a.
-
-la durée normale du travail et la répartition du temps de travail;
-
-b.
 
 les heures supplémentaires, le travail en équipe, le travail de nuit, le travail
 du dimanche et des jours fériés;
@@ -173,8 +173,6 @@ construction proprement dite
 
 montage et démontage d’éléments préfabriqués
 
-Travailleurs détachés en Suisse. O
-
 5.
 
 aménagement ou équipement
@@ -186,6 +184,8 @@ transformation
 7.
 
 rénovation
+
+Travailleurs détachés en Suisse. O
 
 8.
 
@@ -241,10 +241,7 @@ f.5
 
 de l’industrie du sexe;
 
-g.6
-
-de l’aménagement ou de l’entretien paysager.
-
+g.6 de l’aménagement ou de l’entretien paysager.
 3 Exceptionnellement et dans les cas d’urgence tels que le dépannage, un accident,
 
 une catastrophe naturelle ou un autre événement non prévisible, le travail pourra
@@ -253,10 +250,16 @@ plus tôt le jour de l’annonce.
 4 L’annonce doit être faite au moyen d’un formulaire officiel. Elle porte en particu-
 
 lier sur:
+a.
+
 3
 4
 5
 6
+
+les nom, prénoms, nationalité, sexe et date de naissance des travailleurs
+détachés en Suisse ainsi que leur numéro d’enregistrement aux assurances
+sociales de l’Etat dans lequel l’employeur a son siège;
 
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avr. 2006
 (RO 2006 965).
@@ -269,13 +272,8 @@ Introduite par le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov.
 3
 
 823.201
-a.
 
 Marché du travail et possibilité de travail
-
-les nom, prénoms, nationalité, sexe et date de naissance des travailleurs
-détachés en Suisse ainsi que leur numéro d’enregistrement aux assurances
-sociales de l’Etat dans lequel l’employeur a son siège;
 
 abis.7 le salaire horaire brut versé par l’employeur pour la prestation de services
 fournie en Suisse;
@@ -294,8 +292,7 @@ l’endroit exact où les travailleurs seront occupés;
 
 e.
 
-les nom, prénoms et adresse en Suisse ou à l’étranger de la personne de
-contact qui doit être désignée par l’employeur.
+les nom, prénoms et adresse en Suisse ou à l’étranger de la personne de contact qui doit être désignée par l’employeur.
 
 5 Pour
 
@@ -341,8 +338,8 @@ Introduite par le ch. I de l’O du 16 avr. 2013, en vigueur depuis le 15 mai 20
 (RO 2013 1259).
 [RO 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 ch. 3, 2003 1380
 art. 18 ch. 1, 2004 1569 ch. II 3 4813 annexe ch. 4, 2005 1321. RO 2006 1945 art. 23].
-Voir actuellement O du 12 avr. 2006 sur le système d’information central sur la
-migration (RS 142.513).
+Voir actuellement O du 12 avr. 2006 sur le système d’information central sur la migration
+(RS 142.513).
 RS 142.513
 Introduit par le ch. 11 de l’annexe 3 à l’O du 12 avr. 2006 sur le système d’information
 central sur la migration, en vigueur depuis le 29 mai 2006 (RO 2006 1945).
@@ -431,8 +428,7 @@ obligatoire applicable à la mission en Suisse;
 
 b.
 
-une déclaration signée par le sous-traitant, selon laquelle il garantit les
-conditions minimales de salaire, complétée par les éléments suivants:
+une déclaration signée par le sous-traitant, selon laquelle il garantit les conditions minimales de salaire, complétée par les éléments suivants:
 1. la liste des travailleurs prévus pour exécuter les travaux ou la liste du
 personnel régulier employé en Suisse,
 2. l’indication de l’affectation à la classe de salaire, des salaires minimaux
@@ -546,8 +542,8 @@ l’exécution de la CCT, le contrôle des prises d’emploi soumises à l’obl
 14
 15
 
-Anciennement art. 8a. Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis
-le 1er avr. 2006 (RO 2006 965).
+Anciennement art. 8a. Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le
+1er avr. 2006 (RO 2006 965).
 Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avr. 2006
 (RO 2006 965).
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avr. 2006
@@ -745,36 +741,38 @@ la commission tripartite fédérale.
 
 représentants des associations de travailleurs, de six représentants des associations
 d’employeurs ainsi que de trois représentants de la Confédération et de trois représentants des cantons.23
-3 La représentation de la Confédération est composée d’une personne de l’Office
+3 La représentation de la Confédération est composée d’une personne du Secrétariat
 
-fédéral des migrations et de deux personnes de la Direction du travail du SECO.24
+d’Etat aux migrations24 et de deux personnes de la Direction du travail du SECO.25
 4 La commission tripartite fédérale est placée sous la présidence d’un membre de la
 
 Direction du travail du SECO La Direction en assure aussi le secrétariat. La commission se constitue elle-même. Elle édicte un règlement qui fixe les modalités de
 son organisation et notamment ses compétences, celles des sous-commissions, des
-membres et de la présidence. Elle soumet son règlement à l’approbation du Département fédéral de l’économie, de la formation et de la recherche (DEFR)25.26
-
+membres et de la présidence. Elle soumet son règlement à l’approbation du Département fédéral de l’économie, de la formation et de la recherche (DEFR)26.27
 23
 24
 25
-
 26
+
+27
 
 10
 
 Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5655).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5655).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5655).
 
 Travailleurs détachés en Suisse. O
 
-Section 427
+Section 428
 
 Inspecteurs
 
@@ -809,7 +807,7 @@ relations transfrontalières;
 f.
 
 collaboration mise en place entre le canton et les partenaires sociaux dans le
-but de procéder à l’exécution commune de la loi et à l’observation du marché du travail au sens de l’art. 360b, al. 3, CO28;
+but de procéder à l’exécution commune de la loi et à l’observation du marché du travail au sens de l’art. 360b, al. 3, CO29;
 
 g.
 
@@ -857,8 +855,8 @@ Tâches de l’inspection
 
 Les activités de l’inspection portent sur les tâches suivantes:
 
-27
 28
+29
 
 a.
 
@@ -920,14 +918,14 @@ ne sont en revanche pas pris en compte.
 
 et les partenaires sociaux a été fixée.
 
-Section 529
+Section 530
 
 Nombre de contrôles
 
-Art. 16e
+Art. 16e31
 Les organes paritaires chargés de l’exécution d’une convention collective de travail
 et les commissions tripartites chargées des tâches d’inspection prévues à l’art. 7a de
-la loi doivent effectuer au total 27 000 contrôles par an. Le nombre des contrôles à
+la loi doivent effectuer au total 35 000 contrôles par an. Le nombre des contrôles à
 indemniser est fixé dans les accords de prestations conclus conformément à l’art. 9,
 al. 3, de la présente ordonnance et à l’art. 7a, al. 3, de la loi.
 
@@ -939,13 +937,15 @@ Art. 17
 1 L’autorité fédérale compétente au sens des art. 9, al. 3, et 14 de la loi est la Direc-
 
 tion du travail du Secrétariat d’Etat à l’économie.
-
-29
+30
+31
 
 12
 
 Introduite par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5655).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er oct. 2017
+(RO 2017 5015).
 
 Travailleurs détachés en Suisse. O
 
@@ -953,9 +953,9 @@ Travailleurs détachés en Suisse. O
 
 2 L’autorité fédérale compétente pour connaître des litiges découlant de l’exécution
 
-de contrôles par la commission tripartite au sens de l’art. 360b, al. 5, CO30 est le
-DEFR.31
-Art. 17a32
+de contrôles par la commission tripartite au sens de l’art. 360b, al. 5, CO32 est le
+DEFR.33
+Art. 17a34
 
 Liste des employeurs sanctionnés
 
@@ -978,7 +978,7 @@ Section 1
 Dispositions finales
 Modification du droit en vigueur
 
-Art. 1833
+Art. 1835
 
 Section 2
 
@@ -988,11 +988,11 @@ Art. 19
 1 La présente ordonnance entre en vigueur, sous réserve de l’al. 2, le 1er juin 2003.
 2 Les art. 1 à 9, 17 et 18 entrent en vigueur le 1er juin 2004.
 
-30
-31
-
 32
 33
+
+34
+35
 
 RS 220
 Nouvelle teneur selon le ch. II 86 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la
@@ -1008,9 +1008,9 @@ Les mod. peuvent être consultées au RO 2003 1380.
 
 Marché du travail et possibilité de travail
 
-Annexe34
+Annexe36
 
-34
+36
 
 14
 
