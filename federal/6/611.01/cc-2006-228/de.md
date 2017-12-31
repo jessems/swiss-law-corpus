@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/228"
 title: "Finanzhaushaltverordnung vom 5. April 2006 (FHV)"
 short: "FHV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20160101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Finanzhaushaltverordnung
 611.01
 
 (FHV)
-vom 5. April 2006 (Stand am 1. Januar 2016)
+vom 5. April 2006 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Finanzhaushaltgesetz vom 7. Oktober 20051 (FHG),2
@@ -91,20 +91,14 @@ Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. Mai 2011
 Finanzhaushalt
 
 a.6 …
-b.
-
-die Eidgenössische Alkoholverwaltung;
-
-c.7
-
-den Bahninfrastrukturfonds;
-
-d.8 den Infrastrukturfonds.
-Art. 39
+b.7 …
+c.8 den Bahninfrastrukturfonds;
+d.9 den Fonds für die Nationalstrassen und den Agglomerationsverkehr.
+Art. 310
 
 2. Kapitel: Gesamtsteuerung des Bundeshaushalts
 1. Abschnitt: Finanzplanung und Zahlungsrahmen
-Art. 410
+Art. 411
 
 Gegenstand und Ziele der Finanzplanung
 (Art. 19 FHG)
@@ -132,11 +126,12 @@ aufgrund einer Prioritätenordnung zeigen, wie die staatlichen Aufgaben finanzie
 
 6
 7
-
 8
-9
 
+9
 10
+
+11
 
 2
 
@@ -149,17 +144,15 @@ b.
 der von der Bundesversammlung angenommenen, noch nicht rechtskräftigen
 Erlasse;
 
-c.
-
-der vom Erstrat angenommenen Erlassentwürfe;
-
 Aufgehoben durch Art. 39 Ziff. 2 der V vom 5. Dez. 2014 über das Finanz- und
 Rechnungswesen des ETH-Bereichs, mit Wirkung seit 1. Jan. 2015 (AS 2014 4579).
+Aufgehoben durch Anhang 2 Ziff. II 6 der Alkoholverordnung vom 15. Sept. 2017, mit
+Wirkung seit 1. Jan. 2018 (AS 2017 5161).
 Fassung gemäss Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell
 und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016
 (AS 2015 4019).
-Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6455).
+Eingefügt durch Ziff. I der V vom 5. Dez. 2008 (AS 2008 6455). Fassung gemäss Ziff. I
+der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6747).
 Aufgehoben durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), mit Wirkung seit 1. Jan. 2016
 (AS 2015 4019).
 Fassung gemäss Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell
@@ -169,6 +162,10 @@ und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016
 Finanzhaushaltverordnung
 
 611.01
+
+c.
+
+der vom Erstrat angenommenen Erlassentwürfe;
 
 d.
 
@@ -181,7 +178,7 @@ der vom Bundesrat zuhanden der Bundesversammlung verabschiedeten Botschaften.
 4 Vernehmlassungsvorlagen sind in der Finanzplanung nur zu berücksichtigen, wenn
 
 sich ihre finanzielle Tragweite abschätzen lässt.
-Art. 511
+Art. 512
 
 Legislaturfinanzplan
 (Art. 19 FHG)
@@ -221,15 +218,15 @@ zu den Reformen der Legislaturplanung und zu deren finanziellen Konsequenzen.
 über die Legislaturperiode hinaus und werden aufgrund der langfristigen Entwicklung der Finanzen aller drei Staatsebenen sowie der Sozialversicherungen erarbeitet.
 4 Die Bundeskanzlei und die Eidgenössische Finanzverwaltung (Finanzverwaltung)
 
-sorgen gemeinsam für die sachliche und zeitliche Verknüpfung der Legislaturplanung mit dem Legislaturfinanzplan (Art. 146 Abs. 4 ParlG12).
+sorgen gemeinsam für die sachliche und zeitliche Verknüpfung der Legislaturplanung mit dem Legislaturfinanzplan (Art. 146 Abs. 4 ParlG13).
 5 Der Bundesrat unterbreitet der Bundesversammlung mehrjährige und periodisch
 
 wiederkehrende Finanzbeschlüsse von erheblicher Tragweite in der Regel innerhalb
 von sechs Monaten nach der Verabschiedung der Botschaft über die Legislaturplanung.
 
-11
-
 12
+
+13
 
 Fassung gemäss Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell
 und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016
@@ -242,7 +239,7 @@ SR 171.10
 
 Finanzhaushalt
 
-Art. 613
+Art. 614
 
 Integrierter Aufgaben- und Finanzplan
 (Art. 19 FHG)
@@ -266,7 +263,7 @@ die Globalbudgets, die Leistungsgruppen und die Einzelkredite (Art. 27a–
 
 2 Der Bundesrat erlässt Weisungen zu den Artikeln 4–6.
 
-Art. 7 und 814
+Art. 7 und 815
 Art. 9
 
 Zahlungsrahmen
@@ -299,9 +296,9 @@ Verpflichtungen einzugehen.
 3 Der Gesamtkredit fasst mehrere, von der Bundesversammlung einzeln spezifizierte
 Verpflichtungskredite zusammen.
 
-13
-
 14
+
+15
 
 4
 
@@ -320,7 +317,7 @@ ausdrücklich erteilte Befugnis, innerhalb eines Gesamtkredites einen Verpflicht
 5 Der Rahmenkredit ist ein Verpflichtungskredit mit delegierter Spezifikationsbefugnis, bei dem der Bundesrat oder die Verwaltungseinheit im Rahmen des von
 der Bundesversammlung allgemein umschriebenen Zwecks bis zum bewilligten
 Kreditbetrag einzelne Verpflichtungskredite ausscheiden kann.
-6 …15
+6 …16
 
 Art. 11
 
@@ -369,7 +366,7 @@ Bewilligung und Verfahren
 Bundesbeschluss oder zusammen mit dem Voranschlag oder seinen Nachträgen
 bewilligt.
 
-15
+16
 
 Aufgehoben durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), mit Wirkung seit 1. Jan. 2016
 (AS 2015 4019).
@@ -382,7 +379,7 @@ Finanzhaushalt
 
 2 Begehren um Verpflichtungskredite für Grundstücke und Bauten richten sich nach
 
-der Verordnung der Bundesversammlung vom 18. Juni 200416 über die Verpflichtungskreditbegehren für Grundstücke und Bauten.
+der Verordnung der Bundesversammlung vom 18. Juni 200417 über die Verpflichtungskreditbegehren für Grundstücke und Bauten.
 3 Fehlen
 
 Bestimmungen in Spezialerlassen, so entscheidet die Finanzverwaltung
@@ -409,7 +406,7 @@ Verpflichtungskontrolle
 1 Die
 
 Verwaltungseinheit muss in der Kontrolle über die Beanspruchung eines
-Verpflichtungskredites ausweisen:17
+Verpflichtungskredites ausweisen:18
 a.
 
 den Kreditsaldo;
@@ -418,10 +415,7 @@ b.
 
 den Stand der eingegangenen, aber noch nicht abgerechneten Verpflichtungen und ihre voraussichtlichen Fälligkeiten;
 
-c.
-
-den Gesamtbetrag der geleisteten Zahlungen;
-
+c.19 die angefallenen Aufwände und Investitionsausgaben;
 d.
 
 die für die Vollendung des Vorhabens noch erforderlichen Verpflichtungen.
@@ -441,11 +435,11 @@ Zusatzkredite
 
 beantragen, soweit sie nicht durch die Teuerung oder Wechselkursschwankungen
 bedingt sind.
-2 Sie werden in der Regel nach dem gleichen Verfahren wie der ursprüngliche Ver-
 
-pflichtungskredit bewilligt.
-16
 17
+18
+
+19
 
 6
 
@@ -453,12 +447,17 @@ SR 611.051
 Fassung gemäss Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell
 und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016
 (AS 2015 4019).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6747).
 
 Finanzhaushaltverordnung
 
 611.01
 
-Art. 1718
+2 Sie werden in der Regel nach dem gleichen Verfahren wie der ursprüngliche Ver-
+
+pflichtungskredit bewilligt.
+Art. 1720
 
 3. Abschnitt: Voranschlag und Nachträge
 Art. 18
@@ -483,7 +482,7 @@ den finanzpolitischen Vorgaben der Bundesversammlung Rechnung tragen.
 3 Die Finanzverwaltung erlässt zusammen mit dem Eidgenössischen Personalamt
 
 (EPA) und dem Informatiksteuerungsorgan des Bundes (ISB) technische Weisungen
-für das Eingabeverfahren.19
+für das Eingabeverfahren.21
 Art. 19
 
 Grundsätze
@@ -506,15 +505,11 @@ c.
 
 Jährlichkeit: Das Voranschlagsjahr entspricht dem Kalenderjahr. Nicht beanspruchte Kredite verfallen am Ende des Voranschlagsjahres.
 
-d.20 Spezifikation: Ein Kredit darf nur für den bei der Bewilligung festgelegten
+d.22 Spezifikation: Ein Kredit darf nur für den bei der Bewilligung festgelegten
 Zweck verwendet werden (Art. 57 Abs. 2 FHG).
-2 Sind mehrere Verwaltungseinheiten an der Finanzierung eines Vorhabens beteiligt,
-
-so ist eine Verwaltungseinheit zu bezeichnen, die die Federführung hat. Diese muss
-das Gesamtbudget offenlegen.
-18
-19
 20
+21
+22
 
 Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. Mai 2011
 (AS 2011 1387).
@@ -530,10 +525,14 @@ und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016
 
 Finanzhaushalt
 
+2 Sind mehrere Verwaltungseinheiten an der Finanzierung eines Vorhabens beteiligt,
+
+so ist eine Verwaltungseinheit zu bezeichnen, die die Federführung hat. Diese muss
+das Gesamtbudget offenlegen.
 3 Über die Gliederung der Kredite im Botschaftsentwurf entscheidet die Finanzver-
 
-waltung nach Rücksprache mit dem zuständigen Departement.21
-4 Die Grundsätze für die Rechnungslegung (Art. 54) gelten sinngemäss.22
+waltung nach Rücksprache mit dem zuständigen Departement.23
+4 Die Grundsätze für die Rechnungslegung (Art. 54) gelten sinngemäss.24
 
 Art. 20
 
@@ -543,14 +542,14 @@ Begriffe
 1 Der Voranschlagskredit ermächtigt die Verwaltungseinheit, für den angegebenen
 
 Zweck und innerhalb des bewilligten Betrags während des Voranschlagsjahres
-Ausgaben zu tätigen und nicht finanzierungswirksame Aufwände zu belasten.23
+Ausgaben zu tätigen und nicht finanzierungswirksame Aufwände zu belasten.25
 2 Der Nachtragskredit ist ein in Ergänzung des Voranschlags nachträglich bewilligter Voranschlagskredit.
 3 Der Sammelkredit ist ein Voranschlagskredit mit allgemein umschriebener Zweckbestimmung; er wird namentlich beantragt für die Abwicklung einer Vielzahl von
 Verpflichtungen, für die zentrale Materialbeschaffung durch Einkaufsstellen oder
-zur Erleichterung der Kreditbewirtschaftung.24
+zur Erleichterung der Kreditbewirtschaftung.26
 4 Mit der Kreditabtretung weist der Bundesrat oder eine von ihm bezeichnete Stelle
 
-Kreditbeträge aus einem Sammelkredit einzelnen Verwaltungseinheiten zu.25
+Kreditbeträge aus einem Sammelkredit einzelnen Verwaltungseinheiten zu.27
 5 Die Kreditverschiebung ist die dem Bundesrat mit den Beschlüssen über den Vor-
 
 anschlag und seine Nachträge ausdrücklich erteilte Befugnis, einen Voranschlagskredit zulasten eines anderen zu erhöhen.
@@ -559,11 +558,7 @@ anschlag und seine Nachträge ausdrücklich erteilte Befugnis, einen Voranschlag
 tragskredites über den von der Bundesversammlung bewilligten Betrag hinaus.
 7 Mit der Kreditübertragung überträgt der Bundesrat nicht vollständig beanspruchte,
 
-von der Bundesversammlung bereits bewilligte Voranschlagskredite auf das Folgejahr.26
-
-21
-
-22
+von der Bundesversammlung bereits bewilligte Voranschlagskredite auf das Folgejahr.28
 
 23
 
@@ -572,6 +567,10 @@ von der Bundesversammlung bereits bewilligte Voranschlagskredite auf das Folgeja
 25
 
 26
+
+27
+
+28
 
 8
 
@@ -624,7 +623,7 @@ Sie halten den zu erwartenden Gesamtaufwand und die zu erwartenden gesamten Inve
 
 2 Die Eingaben zu den Globalbudgets und zu den Einzelkrediten enthalten ausser-
 
-dem die Informationen nach den Artikeln 27b und 27d.27
+dem die Informationen nach den Artikeln 27b und 27d.29
 Art. 22
 
 Prüfung der Eingaben
@@ -633,7 +632,7 @@ Prüfung der Eingaben
 1 Die Finanzverwaltung, das ISB und das EPA prüfen, ob bei den Eingaben der
 
 Verwaltungseinheiten die Grundsätze nach Artikel 12 Absatz 4 FHG sowie die
-Weisungen und Anforderungen nach den Artikeln 18 und 21 eingehalten sind.28
+Weisungen und Anforderungen nach den Artikeln 18 und 21 eingehalten sind.30
 2 Sie
 
 bereinigen Differenzen mit den Verwaltungseinheiten unter Einbezug der
@@ -659,9 +658,9 @@ Nachtragskredite
 1 Der Bundesrat unterbreitet der Bundesversammlung die Nachtragskreditbegehren
 
 in der Sommersession (Nachtrag I) oder in der Wintersession (Nachtrag II).
-27
+29
 
-28
+30
 
 Eingefügt durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell
 und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016
@@ -678,8 +677,8 @@ Finanzhaushalt
 2 Dringliche Aufwände und dringliche Investitionsausgaben werden vom Bundesrat
 
 unter Vorbehalt von Artikel 34 Absatz 3 FHG mit vorgängiger Zustimmung der
-Finanzdelegation als Vorschuss bewilligt.29
-Art. 2530
+Finanzdelegation als Vorschuss bewilligt.31
+Art. 2532
 
 Dringlichkeit
 (Art. 34 FHG)
@@ -698,7 +697,7 @@ Botschaften zu den Nachträgen I und II beschlossen.
 2 Der Bundesrat übernimmt Anträge der Bundesversammlung, der eidgenössischen
 
 Gerichte, der Finanzkontrolle, der Bundesanwaltschaft und der Aufsichtsbehörde
-über die Bundesanwaltschaft auf Übertragung der mit ihren Voranschlägen bewilligen Kredite unverändert.31
+über die Bundesanwaltschaft auf Übertragung der mit ihren Voranschlägen bewilligen Kredite unverändert.33
 3 Übersteigt ein allfälliger Mehrbedarf den im Vorjahr nicht beanspruchten Kredit-
 
 rest, so ist ein Nachtragskredit für den ganzen Betrag zu beantragen.
@@ -719,9 +718,9 @@ unverzüglich einen Nachtragskredit, eine Kreditübertragung oder eine Kreditüb
 
 Berechnungsgrundlagen (Preis, Menge, Wechselkurs usw.) darzulegen. Es ist nachzuweisen, warum:
 
-29
-30
 31
+32
+33
 
 10
 
@@ -751,7 +750,7 @@ Finanzhaushaltverordnung
 
 3 Wird im Begehren ein Vorschuss beansprucht, so ist die Dringlichkeit eingehend
 
-nachzuweisen.32
+nachzuweisen.34
 4 Im Rahmen des Rechnungsabschlusses haben die Verwaltungseinheiten zu be-
 
 gründen:
@@ -762,11 +761,11 @@ a.
 b.
 
 Kreditüberschreitungen für nicht budgetierte Aufwände nach Artikel 35
-Buchstabe b FHG.33
+Buchstabe b FHG.35
 
 5 Die Begehren sind bei der Finanzverwaltung einzureichen.
 
-4. Abschnitt:34 Aufwände und Investitionen der Verwaltung
+4. Abschnitt:36 Aufwände und Investitionen der Verwaltung
 Art. 27a
 
 Globalbudgets
@@ -802,10 +801,10 @@ Leistungsgruppen
 
 Für jede Leistungsgruppe werden festgelegt:
 
-32
-33
-
 34
+35
+
+36
 
 a.
 
@@ -815,9 +814,6 @@ b.
 
 die Anteile am Globalbudget;
 
-c.
-
-die Ziele und in der Regel die Messgrössen und die Sollwerte;
 Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. Mai 2011
 (AS 2011 1387).
 Fassung gemäss Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell
@@ -830,9 +826,14 @@ und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016
 11
 
 611.01
-d.
 
 Finanzhaushalt
+
+c.
+
+die Ziele und in der Regel die Messgrössen und die Sollwerte;
+
+d.
 
 weitere Informationen, insbesondere Kennzahlen und Indikatoren.
 
@@ -912,11 +913,11 @@ b.
 
 die Erreichung der Leistungs- und Wirkungsziele;
 
+Finanzhaushaltverordnung
+
 c.
 
 die Anzahl Vollzeitstellen;
-
-Finanzhaushaltverordnung
 
 d.
 
@@ -1130,7 +1131,7 @@ Rücksprache mit den Departementen die erforderlichen Weisungen.
 
 für die Einführung, den Einsatz und die Überwachung des Kontrollsystems in ihrem
 Zuständigkeitsbereich.
-Art. 3735
+Art. 3737
 
 Unterschriftenregelung bei Rechnungsbelegen
 (Art. 39 FHG)
@@ -1157,16 +1158,16 @@ c.
 
 bei einer Rechnung mit einem Gesamtbetrag unter 500 Franken;
 
-d.36 für die Genehmigung einer Spesenabrechnung.
+d.38 für die Genehmigung einer Spesenabrechnung.
 2bis Die Verwaltungseinheiten prüfen monatlich anhand eines Journalauszugs den
-Gesamtbetrag der für jede Mitarbeiterin und jeden Mitarbeiter genehmigten Spesenabrechnungen auf seine Plausibilität.37
+Gesamtbetrag der für jede Mitarbeiterin und jeden Mitarbeiter genehmigten Spesenabrechnungen auf seine Plausibilität.39
 3 Die Finanzverwaltung erlässt im Einvernehmen mit der Finanzkontrolle Weisun-
 
 gen zu den Toleranzgrenzen nach Absatz 2 Buchstabe a Ziffer 3.
 
-35
-36
 37
+38
+39
 
 16
 
@@ -1195,7 +1196,7 @@ in den systemgestützten Abgleich zwischen Bestellung und Rechnung einbezogen wi
 5 Wer die Rechnungsbelege unterzeichnet, bestätigt damit deren formelle und mate-
 
 rielle Richtigkeit.
-Art. 37a38
+Art. 37a40
 
 Unterschriftenregelung bei der Freigabe von Zahlungsanweisungen
 und bei Vergütungen im verwaltungsinternen Verkehr
@@ -1214,7 +1215,7 @@ Genehmigung der Rechnungsbelege durch den Leistungsbezüger.
 4 Die Kompetenz zur Freigabe von Zahlungsanweisungen kann an ein Dienstleis-
 
 tungszentrum der Bundesverwaltung delegiert werden.
-Art. 37b39
+Art. 37b41
 
 Elektronische Genehmigung und Freigabe im
 verwaltungsinternen Verkehr
@@ -1245,8 +1246,8 @@ Direktoren und Direktorinnen der Verwaltungseinheiten bestimmen, wer
 zuständig ist:
 a.
 
-38
-39
+40
+41
 
 zur Erfassung und zur Unterzeichnung von Belegen;
 Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
@@ -1346,7 +1347,7 @@ kommerziellen Charakter haben.
 
 in der Regel eine marktorientierte Miete verrechnet.
 
-5. Abschnitt:40 Bearbeitung von Personendaten
+5. Abschnitt:42 Bearbeitung von Personendaten
 Art. 42
 
 Ermächtigung und Zweck
@@ -1357,7 +1358,7 @@ Personendaten auf Papier und in einem oder mehreren Informationssystemen für di
 Abwicklung der Supportprozesse Finanzen und Logistik in der Bundesverwaltung.
 2 Die Bearbeitung von Personendaten dient der Erfüllung der Aufgaben nach dieser
 
-Verordnung und nach der Verordnung vom 24. Oktober 201241 über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung sowie der Verordnung vom 5. Dezember 200842 über das Immobilienmanagement und die Logistik
+Verordnung und nach der Verordnung vom 24. Oktober 201243 über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung sowie der Verordnung vom 5. Dezember 200844 über das Immobilienmanagement und die Logistik
 des Bundes, insbesondere:
 a.
 
@@ -1392,10 +1393,10 @@ Datenkategorien
 Aufgabenerfüllung können folgende Personendaten von Angestellten der
 Bundesverwaltung und von Dritten bearbeitet werden:
 
-40
-
-41
 42
+
+43
+44
 
 a.
 
@@ -1442,7 +1443,7 @@ Angaben zur Aufbereitung und Ausgabe von Bundesdaten.
 
 2 Die Personendaten der Angestellten der Bundesverwaltung nach Absatz 1 können
 
-aus dem Personalinformationssystem des Bundes bezogen werden.
+aus dem Informationssystem Personaldatenmanagement bezogen werden.45
 Art. 44
 
 Bearbeitende Verwaltungseinheiten
@@ -1486,15 +1487,20 @@ Bekanntgabe
 1 Die Bekanntgabe der Personendaten nach Artikel 43 erfolgt so weit, als dies für die
 
 Abwicklung des Zahlungsverkehrs und des Inkassos nach dieser Verordnung notwendig ist.
-2 Im Übrigen gelten für die Bekanntgabe der Daten der Angestellten der Bundesverwaltung an andere Informationssysteme die Voraussetzungen von Artikel 11 der
+2 Im Übrigen gelten für die Bekanntgabe der Daten der Angestellten der Bundesverwaltung an andere Informationssysteme die Voraussetzungen von Artikel 34 der
+45
 
 20
+
+Fassung gemäss Anhang 8 Ziff. II 5 der V vom 22. Nov. 2017 über den Schutz von
+Personendaten des Bundespersonals, in Kraft seit 1. Jan. 2018 (AS 2017 7271).
 
 Finanzhaushaltverordnung
 
 611.01
 
-Verordnung vom 26. Oktober 201143 über den Schutz von Personendaten des Bundespersonals.
+Verordnung vom 22. November 201746 über den Schutz von Personendaten des
+Bundespersonals.47
 Art. 48
 Aufgehoben
 
@@ -1547,7 +1553,8 @@ Zuständigkeitsbereich nach den Weisungen des Bundesrates.
 haftpflichtrechtlichen Folgen seiner Tätigkeit grundsätzlich selbst.
 3 Die Finanzverwaltung erlässt Weisungen über:
 
-43
+46
+47
 
 a.
 
@@ -1563,6 +1570,8 @@ die freiwillige Ersatzleistung für Sachschäden, die Bundesbedienstete im
 Zusammenhang mit ihrer dienstlichen Tätigkeit erleiden;
 
 SR 172.220.111.4
+Fassung gemäss Anhang 8 Ziff. II 5 der V vom 22. Nov. 2017 über den Schutz von
+Personendaten des Bundespersonals, in Kraft seit 1. Jan. 2018 (AS 2017 7271).
 
 21
 
@@ -1570,7 +1579,7 @@ SR 172.220.111.4
 
 Finanzhaushalt
 
-d.44 die finanzielle Erledigung von Personen-, Sach- und Vermögensschäden.
+d.48 die finanzielle Erledigung von Personen-, Sach- und Vermögensschäden.
 4 Sie koordiniert die Berichterstattung gegenüber dem Bundesrat.
 
 Art. 51
@@ -1594,7 +1603,7 @@ Leasing
 eine wirtschaftliche Mittelverwendung erforderlich ist.
 2 Die Finanzverwaltung regelt die Einzelheiten in Weisungen.
 
-Art. 52a45
+Art. 52a49
 
 Zusammenarbeit mit Privaten («Public Private Partnership»)
 (Art. 39 und 57 FHG)
@@ -1607,7 +1616,7 @@ privaten Partnern.
 
 4. Kapitel: Rechnungslegung
 1. Abschnitt: Standards und Grundsätze
-Art. 5346
+Art. 5350
 
 Standards
 (Art. 10 und 48 FHG)
@@ -1618,10 +1627,10 @@ Standards (IPSAS).
 2 Abweichungen von den IPSAS werden im Anhang 2 geregelt und im Anhang zur
 
 Jahresrechnung begründet.
-44
+48
 
-45
-46
+49
+50
 
 22
 
@@ -1678,7 +1687,7 @@ oder Passivierungsgrenze nicht erreicht wird. Soweit sich die Grenzbeträge nich
 Gesetz oder Verordnung ergeben, werden sie von der Finanzverwaltung festgelegt.
 3 Die Finanzverwaltung erlässt Weisungen zu den Voraussetzungen, unter denen
 
-ausnahmsweise eine Sammelpassivierung zulässig ist.47
+ausnahmsweise eine Sammelpassivierung zulässig ist.51
 4 Sammelaktivierungen sind zulässig:
 
 a.
@@ -1695,15 +1704,15 @@ für Standardmobiliar;
 
 d.
 
-für Informatikhardware.48
+für Informatikhardware.52
 
-5 Die Finanzverwaltung erlässt Weisungen zu den Sammelaktivierungen.49
+5 Die Finanzverwaltung erlässt Weisungen zu den Sammelaktivierungen.53
 
-47
+51
 
-48
+52
 
-49
+53
 
 Fassung gemäss Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell
 und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016
@@ -1726,7 +1735,7 @@ Art. 56
 Aktivierungs- und Passivierungsgrenzen
 (Art. 49 FHG)
 
-1 Investitionsausgaben sind ab folgenden Werten je Objekt zu aktivieren:50
+1 Investitionsausgaben sind ab folgenden Werten je Objekt zu aktivieren:54
 
 a.
 
@@ -1747,11 +1756,11 @@ a.
 
 im verwaltungseigenen Bereich: ab einem Betrag von 100 000 Franken;
 
-b.51
+b.55
 
 im Subventionsbereich: ab einem Betrag von 1 Million Franken im Einvernehmen mit der Finanzverwaltung;
 
-c.52 im Bereich der Fiskaleinnahmen: ab einem Betrag von 1 Million Franken.
+c.56 im Bereich der Fiskaleinnahmen: ab einem Betrag von 1 Million Franken.
 Art. 57
 
 Bewertungsgrundsätze
@@ -1771,18 +1780,18 @@ b.
 
 die massgebenden Bewertungsgrössen, insbesondere die betriebliche Nutzungsdauer.
 
-Art. 5853
+Art. 5857
 
 Namhafte Beteiligungen
 (Art. 50 Abs. 2 Bst. b FHG)
 
 Als namhaft gelten Beteiligungen, die:
 
-50
+54
 
-51
-52
-53
+55
+56
+57
 
 24
 
@@ -1846,7 +1855,7 @@ Offenlegung
 Die Finanzverwaltung legt fest, wie die Informationen, die im Anhang der Jahresrechnung offenzulegen sind, erhoben und aufbereitet werden.
 
 3. Abschnitt: Besondere Finanzierungsarten
-Art. 6154
+Art. 6158
 
 Spezialfonds
 (Art. 52 FHG)
@@ -1857,7 +1866,7 @@ Verwaltungseinheit die Art oder den Zeitpunkt der Mittelverwendung beeinflussen
 kann.
 2 In den anderen Fällen erfolgt die Bilanzierung unter dem Fremdkapital.
 
-Art. 6255
+Art. 6259
 
 Spezialfinanzierungen
 (Art. 53 FHG)
@@ -1866,9 +1875,9 @@ Spezialfinanzierungen
 
 zuständige Verwaltungseinheit die Art oder den Zeitpunkt der Mittelverwendung
 beeinflussen kann.
-54
+58
 
-55
+59
 
 Fassung gemäss Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell
 und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016
@@ -1885,7 +1894,7 @@ Finanzhaushalt
 
 2 In den anderen Fällen erfolgt die Bilanzierung unter dem Fremdkapital.
 
-Art. 6356
+Art. 6360
 Art. 64
 
 Zuwendungen
@@ -1914,26 +1923,26 @@ Stellen übertragen.
 
 entscheidet die zur Annahme zuständige Stelle über die Verwendung der Mittel.
 
-4. Abschnitt:57 Konsolidierte Rechnung
-Art. 64a58
+4. Abschnitt:61 Konsolidierte Rechnung
+Art. 64a62
 
 Ausnahmen von der Konsolidierung
 (Art. 55 Abs. 2 Bst. a FHG)
 
 Die Pensionskasse des Bundes PUBLICA und die Gesellschaft Schweiz Tourismus
 werden von der konsolidierten Rechnungsdarstellung ausgenommen.
-Art. 64abis 59
+Art. 64abis 63
 
 Einbezug in die Konsolidierung
 (Art. 55 Abs. 2 Bst. b FHG)
 
 In die Vollkonsolidierung einbezogen werden:
 
-56
+60
 
-57
-58
-59
+61
+62
+63
 
 26
 
@@ -1964,32 +1973,18 @@ Art. 64b
 Rechnungslegungsgrundsätze
 (Art. 55 Abs. 3 FHG)
 
-1 Die Rechnungslegung der konsolidierten Rechnung richtet sich nach den IPSAS.
-2 Abweichungen von den IPSAS werden im Anhang 3 geregelt und im Anhang der
-
-konsolidierten Rechnung begründet.
-Art. 64c60
+Die Grundsätze nach Artikel 54 sowie die Bestimmungen über die Bilanzierung und
+Bewertung (Art. 55–60) gelten für die konsolidierte Rechnung sinngemäss.
+Art. 64c64
 
 Rechnungslegungsstandards
 (Art. 55 Abs. 3 FHG)
 
-1 Die Rechnungslegung der konsolidierten Rechnung richtet sich nach den Inter-
+1 Die Rechnungslegung der konsolidierten Rechnung richtet sich nach den IPSAS.
+2 Abweichungen von den IPSAS werden im Anhang 3 geregelt und im Anhang der
 
-national Public Sector Accounting Standards (IPSAS).
-2 Im Anhang 3 werden geregelt:
-
-a.
-
-die Abweichungen von den IPSAS;
-
-b.
-
-ergänzende Standards, soweit die IPSAS keine Regelung enthalten.
-
-3 Abweichungen und Ergänzungen nach Absatz 2 werden im Anhang der konsoli-
-
-dierten Rechnung begründet.
-Art. 64d61
+konsolidierten Rechnung begründet.
+Art. 64d65
 
 Berichterstattung
 (Art. 55 FHG)
@@ -2016,9 +2011,13 @@ wickelt. Diese kann Ausnahmen bewilligen.
 unterzeichnet werden. Verwaltungseinheiten mit einer Ausnahmebewilligung der
 Finanzverwaltung unterzeichnen ihre Zahlungsaufträge mit Doppelunterschrift; bei
 den Auslandvertretungen kann die Finanzverwaltung ausnahmsweise die Bewilligung zur Einzelunterschrift erteilen.
-60
+3 Die
 
-61
+Verwaltungseinheiten sind gehalten, ihren Zahlungsverpflichtungen fristgerecht nachzukommen.
+
+64
+
+65
 
 Fassung gemäss Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell
 und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016
@@ -2033,10 +2032,7 @@ und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016
 
 Finanzhaushalt
 
-3 Die
-
-Verwaltungseinheiten sind gehalten, ihren Zahlungsverpflichtungen fristgerecht nachzukommen.
-Art. 65a62
+Art. 65a66
 
 Elektronische Genehmigung und Freigabe von Zahlungen an
 verwaltungsexterne Empfänger
@@ -2078,7 +2074,7 @@ Art. 67
 Zahlungsfristen und Mahnungen
 (Art. 57 FHG)
 
-Zahlungsfristen und Mahnungen richten sich nach Artikel 12 Absätze 2–4 der Allgemeinen Gebührenverordnung vom 8. September 200463.
+Zahlungsfristen und Mahnungen richten sich nach Artikel 12 Absätze 2–4 der Allgemeinen Gebührenverordnung vom 8. September 200467.
 Art. 68
 
 Zentrale Inkassostelle
@@ -2087,9 +2083,11 @@ Zentrale Inkassostelle
 1 Die Finanzverwaltung führt die zentrale Inkassostelle zur Eintreibung von Forde-
 
 rungen auf dem Rechtsweg und zur Verwertung von Verlustscheinen. Sie kann
+andere Verwaltungseinheiten ermächtigen, diese Aufgaben in ihrem Bereich wahrzunehmen.
+2 Die eidgenössischen Gerichte besorgen das Inkasso in ihrem Bereich selbstständig.
 
-62
-63
+66
+67
 
 28
 
@@ -2101,8 +2099,6 @@ Finanzhaushaltverordnung
 
 611.01
 
-andere Verwaltungseinheiten ermächtigen, diese Aufgaben in ihrem Bereich wahrzunehmen.
-2 Die eidgenössischen Gerichte besorgen das Inkasso in ihrem Bereich selbstständig.
 3 Nach ergebnisloser Mahnung beauftragen die Verwaltungseinheiten unter Beilage
 
 aller Unterlagen die zentrale Inkassostelle mit dem Eintreiben der Forderung.
@@ -2135,7 +2131,7 @@ Geldbeschaffung und Verzinsung
 haben beim Bund, soweit sie nicht in Gesetzen, Verordnungen oder Verträgen
 festgelegt sind. Sie berücksichtigt dabei die Marktverhältnisse sowie die Art und die
 Dauer der Guthaben.
-Art. 70a64
+Art. 70a68
 
 Fremdwährungsrisiken
 (Art. 60 FHG)
@@ -2144,9 +2140,6 @@ Fremdwährungsrisiken
 
 geleistet werden, so sichert die Finanzverwaltung in der Regel das Währungsrisiko
 ab, wenn:
-
-64
-
 a.
 
 die Zahlungen insgesamt den Gegenwert von 50 Millionen Franken überschreiten;
@@ -2160,6 +2153,12 @@ c.
 
 die Höhe der jährlichen Zahlungen im Voraus feststeht oder geplant werden
 kann.
+
+2 Erreichen die Zahlungen einen Betrag zwischen 20 und 50 Millionen Franken, so
+
+entscheidet die zuständige Verwaltungseinheit nach Rücksprache mit der Finanzverwaltung im Einzelfall nach dem Grundsatz der Wirtschaftlichkeit über die Absicherung.
+68
+
 Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6455).
 
@@ -2169,9 +2168,6 @@ Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
 
 Finanzhaushalt
 
-2 Erreichen die Zahlungen einen Betrag zwischen 20 und 50 Millionen Franken, so
-
-entscheidet die zuständige Verwaltungseinheit nach Rücksprache mit der Finanzverwaltung im Einzelfall nach dem Grundsatz der Wirtschaftlichkeit über die Absicherung.
 3 Die Absicherung ist in der Regel unmittelbar nach der Bewilligung des Verpflich-
 
 tungskredites durch die Bundesversammlung vorzunehmen.
@@ -2192,7 +2188,7 @@ glaubhaft gemacht werden.
 3 Titel müssen jedoch innerhalb von 20 Jahren, Zinscoupons innerhalb von 10 Jah-
 
 ren nach Eintritt der Fälligkeit eingelöst werden.
-Art. 7265
+Art. 7269
 
 Geschäftstätigkeit der Sparkasse Bundespersonal
 (Art. 60a Abs. 1 FHG)
@@ -2214,16 +2210,18 @@ die Grundsätze der Kostentragung.
 
 2 Die Finanzverwaltung legt die allgemeinen Geschäftsbedingungen fest.
 
-Art. 72a66
+Art. 72a70
 
 Kontoberechtigte
 (Art. 60a Abs. 3 FHG)
 
 1 Die SKB kann Konten führen für:
 
-65
+69
 
-66
+70
+
+71
 
 30
 
@@ -2235,25 +2233,26 @@ b.
 
 Angestellte der Bundesanwaltschaft und des Sekretariats der Aufsichtsbehörde über die Bundesanwaltschaft;
 
+c.
+
+Magistratspersonen des Bundes nach dem Bundesgesetz vom 6. Oktober
+198971 über Besoldung und berufliche Vorsorge der Magistratspersonen;
+
+d.
+
+weitere Personen, die dem Bund nahestehen;
+
 Fassung gemäss Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell
 und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016
 (AS 2015 4019).
 Eingefügt durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell
 und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016
 (AS 2015 4019).
+SR 172.121
 
 Finanzhaushaltverordnung
 
 611.01
-
-c.
-
-Magistratspersonen des Bundes nach dem Bundesgesetz vom 6. Oktober
-198967 über Besoldung und berufliche Vorsorge der Magistratspersonen;
-
-d.
-
-weitere Personen, die dem Bund nahestehen;
 
 e.
 
@@ -2284,11 +2283,31 @@ langfristig beurlaubte Personen;
 
 e.
 
-befristet angestellte Personen.
+befristet angestellte Personen;
+
+f.72
+
+Personen, die ihren Wohnsitz im Ausland haben.
+
+2bis Personen nach Absatz 2 Buchstaben d und f bleiben zur Kontobeziehung mit der
+
+SKB berechtigt, wenn sie nach öffentlichem Recht angestellt sind und:
+a.
+
+vom Bund im Ausland eingesetzt sind;
+
+b.
+
+für einen Einsatz in internationalen Organisationen beurlaubt sind; oder
+
+c.
+
+beurlaubt sind, um als Begleitperson einer Person nach Buchstabe a oder b
+ins Ausland zu folgen.73
 
 3 Das Finanzdepartement führt den Kreis der Kontoberechtigten näher aus.
 
-Art. 72b68
+Art. 72b74
 
 Auflösung der Kontobeziehung
 (Art. 60b FHG)
@@ -2302,32 +2321,22 @@ traglichen Verpflichtungen gegenüber der SKB nicht einhält.
 3 Kann die Kontobeziehung nicht aufgelöst werden, so geht die SKB nach Artikel
 
 60b Absatz 4 FHG vor.
-Art. 72c69
+Art. 72c75
 
 Revisionsstelle der SKB
 
 Die Eidgenössische Finanzkontrolle amtet als externe Revisionsstelle.
-Art. 72d70
 
-Datenschutz in der SKB
-(Art. 60c Abs. 6 FHG)
+72
+73
+74
 
-1 Die
+75
 
-SKB bearbeitet in Papierform und in einem Informationssystem folgende
-Daten ihrer Kundinnen und Kunden:
-
-67
-68
-
-69
-
-70
-
-SR 172.121
-Eingefügt durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell
-und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016
-(AS 2015 4019).
+Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6747).
+Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6747).
 Eingefügt durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell
 und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016
 (AS 2015 4019).
@@ -2341,6 +2350,15 @@ und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016
 
 Finanzhaushalt
 
+Art. 72d76
+
+Datenschutz in der SKB
+(Art. 60c Abs. 6 FHG)
+
+1 Die
+
+SKB bearbeitet in Papierform und in einem Informationssystem folgende
+Daten ihrer Kundinnen und Kunden:
 a.
 
 Personalien;
@@ -2396,6 +2414,18 @@ lich in Forderungen nach Absatz 1 angelegt werden.
 nahmt. Sie dürfen von den Verwaltungseinheiten nicht zur Deckung von Aufwand
 oder Investitionsausgaben herangezogen werden.
 
+76
+
+32
+
+Eingefügt durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell
+und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016
+(AS 2015 4019).
+
+Finanzhaushaltverordnung
+
+611.01
+
 6. Kapitel: Schlussbestimmungen
 Art. 75
 
@@ -2406,16 +2436,13 @@ Vollzug
 
 a.
 
-32
-
 zum Eingabeverfahren für den Voranschlag (Art. 18 Abs. 3);
 
-Finanzhaushaltverordnung
+abis.77 zur
 
-611.01
-
-abis.71 zur Steuerung und Berichterstattung im verwaltungseigenen Bereich
+Steuerung und Berichterstattung im verwaltungseigenen Bereich
 (Art. 27i);
+
 b.
 
 zur Ausgestaltung des Finanz- und Rechnungswesens der Verwaltungseinheiten (Art. 32 Abs. 2);
@@ -2432,7 +2459,7 @@ e.
 
 zum internen Kontrollsystem (Art. 36 Abs. 2);
 
-f.72
+f.78
 
 zu den Toleranzgrenzen und zu den technischen Anforderungen für die
 elektronische Genehmigung und Freigabe (Art. 37 Abs. 3, 37b und 65a);
@@ -2441,7 +2468,7 @@ g.
 
 zu den Vergütungen zwischen Verwaltungseinheiten (Art. 41);
 
-h.73 …
+h.79 …
 i.
 
 über die formellen Anforderungen an die Bestellung und Verwaltung der Sicherstellungen (Art. 49);
@@ -2450,7 +2477,7 @@ j.
 
 zur Risikotragung und Schadenerledigung (Art. 50 Abs. 3);
 
-k.74 zum Abschluss von Leasingverträgen (Art. 52 Abs. 2) und zur Zusammenarbeit mit Privaten (Art. 52a Abs. 2);
+k.80 zum Abschluss von Leasingverträgen (Art. 52 Abs. 2) und zur Zusammenarbeit mit Privaten (Art. 52a Abs. 2);
 l.
 
 zur Zulässigkeit von Sammelaktivierungen und -passivierungen (Art. 55
@@ -2465,24 +2492,14 @@ o.
 
 zur Offenlegung im Anhang der Jahresrechnung (Art. 60);
 
-obis.75 zur Berichterstattung über die konsolidierte Rechnung (Art. 64d);
+obis.81 zur Berichterstattung über die konsolidierte Rechnung (Art. 64d);
+77
 
-71
+78
+79
 
-72
-73
-
-74
-75
-76
-
-p.
-
-zum Inkasso und zur Zwangsvollstreckung (Art. 67–69);
-
-q.76
-
-zur Absicherung von Fremdwährungsrisiken (Art. 70a).
+80
+81
 
 Eingefügt durch Ziff. I der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell
 und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016
@@ -2495,65 +2512,64 @@ Fassung gemäss Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6455).
 Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6455).
-Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6455).
 
 33
 
 611.01
-Art. 76
+p.
 
 Finanzhaushalt
 
+zum Inkasso und zur Zwangsvollstreckung (Art. 67–69);
+
+q.82 zur Absicherung von Fremdwährungsrisiken (Art. 70a).
+Art. 76
+
 Aufhebung bisherigen Rechts
 
-Die Finanzhaushaltverordnung vom 11. Juni 199077 wird aufgehoben.
+Die Finanzhaushaltverordnung vom 11. Juni 199083 wird aufgehoben.
 Art. 77
 
 Änderung bisherigen Rechts
 
-…78
-Art. 78
+…84
+Art. 7885
 
-Übergangsbestimmung
+Übergangsbestimmung zur Änderung vom 22. November 2017
 
-Die Finanzhaushaltverordnung vom 11. Juni 199079 bleibt anwendbar auf:
-a.
-
-den Vollzug des letzten vor Inkrafttreten des Finanzhaushaltgesetzes vom
-7. Oktober 2005 beschlossenen Voranschlags einschliesslich seiner Nachträge;
-
-b.
-
-das Entwerfen, die Unterbreitung und die Abnahme der dazugehörenden
-Staatsrechnung.
-
+Die SKB löst Kontobeziehungen von Kontoinhaberinnen und Kontoinhabern, die
+keinen Wohnsitz in der Schweiz haben (Art. 72a Abs. 2 Bst. f), innerhalb eines
+Jahres nach Inkrafttreten dieser Änderung auf. Kann die SKB eine Kontobeziehung
+nicht auflösen, so erbringt sie spätestens ein Jahr nach Inkrafttreten dieser Änderung
+keine Dienstleistungen mehr. Sie kann das Konto zinslos stellen.
 Art. 79
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2006 in Kraft.
 
-77
+82
+83
 
-78
-79
+84
+85
 
 34
 
+Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6455).
 [AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043,
 1999 1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537,
 2004 4471 Art. 15]
 Die Änderung kann unter AS 2006 1295 konsultiert werden.
-[AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043,
-1999 1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537,
-2004 4471 Art. 15]
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6747).
 
 611.01
 
 Finanzhaushaltverordnung
 
-Anhang 180
+Anhang 186
 (Art. 33)
 
 Kontenrahmen des Bundes (Artengliederung)
@@ -2664,7 +2680,7 @@ Aktive Rechnungsabgrenzung
 Langfristige Finanzanlagen
 Forderungen gegenüber zweckgebundenen Fonds im Fremdkapital
 
-80
+86
 
 35
 
@@ -2819,7 +2835,7 @@ Ausserordentlicher Ertrag
 
 Finanzhaushaltverordnung
 
-Anhang 281
+Anhang 287
 (Art. 53 Abs. 2)
 
 Abweichungen der Bundesrechnung von den IPSAS
@@ -2827,13 +2843,25 @@ Nr.
 
 IPSAS
 
+Nr.
+
+Abweichung
+
 1
 
 Grundsatz der Periodengerechtig- 1
 keit (Accrual Accounting).
 
-Das Entgelt des Bundes für die
-Erhebung des EU-Steuerrückbehalts wird nach dem CashPrinzip verbucht.
+17
+
+Aktivierungsvoraussetzung: Wirtschaftlicher Nutzen bzw. wirtschaftliches Nutzenpotenzial für
+die öffentliche Aufgabenerbringung (Service Potential).
+
+17
+
+Rüstungsmaterial: Es werden nur
+Hauptsysteme aus den Rüstungsprogrammen aktiviert. Übriges
+aktivierungsfähiges Rüstungsmaterial wird nicht bilanziert.
 
 18
 
@@ -2857,18 +2885,17 @@ zurechenbare Gegenleistung.
 23.1 Die Erträge aus der direkten
 Bundessteuer werden zum Zeitpunkt der Ablieferung der Bundesanteile durch die Kantone
 verbucht (Cash Accounting).
+
+Das Entgelt des Bundes für die
+Erhebung des EU-Steuerrückbehalts wird nach dem CashPrinzip verbucht.
+
 23.2 Die Erträge aus der Mehrwertsteuer und der Schwerverkehrsabgabe
 (LSVA) werden mit einer Verzögerung von einem Quartal verbucht.
 
-81
+87
 
-Nr.
-
-Abweichung
-
-Fassung gemäss Ziff. II der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell
-und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016
-(AS 2015 4019).
+Fassung gemäss Ziff. II der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6747).
 
 37
 
@@ -2876,7 +2903,7 @@ und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016
 
 Finanzhaushalt
 
-Anhang 382
+Anhang 388
 (Art. 64c Abs. 2)
 
 Abweichungen der Konsolidierten Rechnung Bund
@@ -2885,35 +2912,45 @@ Nr.
 
 IPSAS
 
+Nr.
+
+Abweichung
+
 1
 
 Grundsatz der Periodengerechtig- 1
 keit (Accrual Accounting).
+
+Das Entgelt des Bundes für die
+Erhebung des EU-Steuerrückbehalts wird nach dem Cash-Prinzip
+verbucht.
+
+17
+
+Aktivierungsvoraussetzung: Wirtschaftlicher Nutzen bzw. wirtschaftliches Nutzenpotenzial für
+die öffentliche Aufgabenerbringung (Service Potential).
+
+17
+
+Rüstungsmaterial: Es werden nur
+Hauptsysteme aus den Rüstungsprogrammen aktiviert. Übriges
+aktivierungsfähiges Rüstungsmaterial wird nicht bilanziert.
 
 23
 
 Erträge aus Transaktionen ohne
 zurechenbare Gegenleistung.
 
-82
-
-38
-
-Nr.
-
-Abweichung
-
-Das Entgelt des Bundes für die
-Erhebung des EU-Steuerrückbehalts wird nach dem Cash-Prinzip
-verbucht.
-
 23.1 Die Erträge aus der direkten
 Bundessteuer werden zum Zeitpunkt der Ablieferung der Bundesanteile durch die Kantone
 verbucht (Cash Accounting).
 23.2 Die Erträge aus der Mehrwertsteuer und der Schwerverkehrsabgabe
-(LSVA) werden mit einer Verzögerung von einem Quartal verbucht.
+(LSVA) werden mit einer Verzögerung von einem Quartal
+verbucht.
 
-Eingefügt durch Ziff. II Abs. 2 der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6455).Fassung gemäss Ziff. II der V vom 14. Okt. 2015 (Optimierung Neues
-Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1.
-Jan. 2016 (AS 2015 4019).
+88
+
+38
+
+Eingefügt durch Ziff. II Abs. 2 der V vom 5. Dez. 2008 (AS 2008 6455). Fassung gemäss
+Ziff. II der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6747).
