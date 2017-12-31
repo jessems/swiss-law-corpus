@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/762"
 title: "Verordnung vom 24. Oktober 2007 über die Integration von Ausländerinnen und Ausländern (VIntA)"
 short: "VIntA"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/762/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-762-20140101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/762/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-762-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Ausländern
 142.205
 
 (VIntA)
-vom 24. Oktober 2007 (Stand am 1. Januar 2014)
+vom 24. Oktober 2007 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 55 Absatz 3, 58 Absatz 5 und 87 Absatz 1 Buchstabe a
@@ -39,14 +39,14 @@ Ausländer sowie deren Beitrag zur Integration fest;
 
 b.
 
-regelt die Aufgaben des Bundesamtes für Migration (BFM) im Bereich der
-Integration und die Aufgaben und die Organisation der Eidgenössischen
-Kommission für Migrationsfragen (Kommission);
+regelt die Aufgaben des Staatssekretariates für Migration (SEM)3 im Bereich
+der Integration und die Aufgaben und die Organisation der Eidgenössischen
+Migrationskommission4 (Kommission);
 
 c.
 
 regelt die Zusammenarbeit der Bundesstellen bei der Integrationsförderung
-sowie die Zusammenarbeit zwischen dem BFM und den kantonalen Ansprechstellen für Integrationsfragen;
+sowie die Zusammenarbeit zwischen dem SEM und den kantonalen Ansprechstellen für Integrationsfragen;
 
 d.
 
@@ -60,12 +60,19 @@ Grundsätze und Ziele
 1 Ziel der Integration ist die chancengleiche Teilhabe der Ausländerinnen und Aus-
 
 länder an der schweizerischen Gesellschaft.
-
 AS 2007 5551
 1
 SR 142.20
 2
 SR 142.31
+3
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015
+angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+4
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2016
+angepasst.
 
 1
 
@@ -78,20 +85,21 @@ Migration
 len und kommunalen Behörden zusammen mit den nichtstaatlichen Organisationen,
 einschliesslich der Sozialpartner und der Ausländerorganisationen, wahrzunehmen
 haben.
-3 Sie hat in erster Linie über die Regelstrukturen zu erfolgen, namentlich über die
 
+3 Sie hat in erster Linie über die Regelstrukturen zu erfolgen, namentlich über die
 Schule, die Berufsbildung, die Arbeitswelt sowie die Institutionen der sozialen
 Sicherheit und des Gesundheitswesens. Den besonderen Anliegen von Frauen,
 Kindern und Jugendlichen ist Rechnung zu tragen. Spezifische Massnahmen für
 Ausländerinnen und Ausländer sind nur im Sinne einer ergänzenden Unterstützung
 anzubieten.
+
 Art. 3
 
 Berücksichtigung der Integration bei Entscheiden
 (Art. 54 Abs. 2 und 34 Abs. 4 AuG)
 
 Bei der Ausübung des Ermessens durch die Behörden, namentlich bei der vorzeitigen Erteilung der Niederlassungsbewilligung nach Artikel 62 der Verordnung
-vom 24. Oktober 20073 über Zulassung, Aufenthalt und Erwerbstätigkeit, wird der
+vom 24. Oktober 20075 über Zulassung, Aufenthalt und Erwerbstätigkeit, wird der
 Grad der Integration der Ausländerinnen und der Ausländer berücksichtigt. Bei
 Familien ist der Integrationsgrad der Familienangehörigen zu beachten.
 
@@ -126,11 +134,12 @@ Integrationsvereinbarung
 1 Bei der Erteilung oder Verlängerung der Aufenthalts- oder Kurzaufenthaltsbewilli-
 
 gung können die zuständigen Behörden mit Ausländerinnen und Ausländern Integrationsvereinbarungen abschliessen.
+
 2 Die Integrationsvereinbarung hält nach Prüfung des Einzelfalles die Ziele, die
 
 vereinbarten Massnahmen sowie die möglichen Folgen im Falle einer Nichterfüllung
 fest.
-3
+5
 
 2
 
@@ -141,8 +150,8 @@ Integration von Ausländerinnen und Ausländern. V
 142.205
 
 3 Ziel der Integrationsvereinbarung ist insbesondere die Förderung des Erwerbs der
-
 am Wohnort gesprochenen Landessprache sowie von Kenntnissen über:
+
 a.
 
 die gesellschaftlichen Verhältnisse und Lebensbedingungen in der Schweiz;
@@ -164,15 +173,15 @@ Verpflichtung zur Teilnahme an Integrationsmassnahmen
 
 und vorläufig aufgenommene Personen, die Sozialhilfe beziehen,
 können zur Teilnahme an Integrationsmassnahmen wie Ausbildungs- oder Beschäftigungsprogrammen verpflichtet werden.
-
 2 Kommen sie dieser Verpflichtung ohne entschuldbaren Grund nicht nach, können
 
 die Sozialhilfeleistungen nach kantonalem Recht oder nach Artikel 83 Absatz 1
 Buchstabe d AsylG gekürzt werden.
-3 Die erfolgreiche Teilnahme an einem Ausbildungs- oder Beschäftigungsprogramm
 
+3 Die erfolgreiche Teilnahme an einem Ausbildungs- oder Beschäftigungsprogramm
 wird bei der Prüfung eines Gesuchs um Erteilung einer Aufenthaltsbewilligung nach
 Artikel 84 Absatz 5 AuG mitberücksichtigt.
+
 Art. 7
 
 Betreuungs- oder Lehrtätigkeit
@@ -201,11 +210,12 @@ ihnen betreuten Ausländerinnen und Ausländern zu vermitteln.
 
 stellung nicht erfüllt, kann die Bewilligung ausnahmsweise erteilt werden, wenn sich
 die betroffenen Personen in einer Integrationsvereinbarung nach Artikel 5 verpflichten, diese bis zur Verlängerung der Bewilligung zu erfüllen.
+
 3 Die Bewilligung wird verweigert oder nicht verlängert, wenn ein Widerrufsgrund
 
-nach Artikel 62 AuG in Verbindung mit Artikel 80 der Verordnung vom 24. Oktober 20074 über Zulassung, Aufenthalt und Erwerbstätigkeit vorliegt.
+nach Artikel 62 AuG in Verbindung mit Artikel 80 der Verordnung vom 24. Oktober 20076 über Zulassung, Aufenthalt und Erwerbstätigkeit vorliegt.
 
-4
+6
 
 SR 142.201
 
@@ -221,10 +231,10 @@ Art. 8
 Koordination und Informationsaustausch
 (Art. 57 Abs. 1 und 2 AuG)
 
-1 Das BFM koordiniert die Massnahmen des Bundes im Bereich der Integration. Die
+1 Das SEM koordiniert die Massnahmen des Bundes im Bereich der Integration. Die
 
-zuständigen Bundesbehörden ziehen das BFM bei der Planung von integrationsrelevanten Massnahmen bei.
-2 Das BFM und die Kantone schliessen beim Informations- und Erfahrungsaustausch
+zuständigen Bundesbehörden ziehen das SEM bei der Planung von integrationsrelevanten Massnahmen bei.
+2 Das SEM und die Kantone schliessen beim Informations- und Erfahrungsaustausch
 
 die Gemeinden in geeigneter Weise ein.
 Art. 9
@@ -233,15 +243,16 @@ Kantonale Ansprechstelle für Integrationsfragen und innerkantonale
 Koordination
 (Art. 57 Abs. 3 AuG)
 
-1 Das BFM und die kantonalen Ansprechstellen für Integrationsfragen unterstützen
+1 Das SEM und die kantonalen Ansprechstellen für Integrationsfragen unterstützen
 
 sich gegenseitig bei der Erfüllung ihrer Aufgaben. Sie führen einen regelmässigen
 Meinungs- und Erfahrungsaustausch durch.
-2 Die kantonalen Ansprechstellen für Integrationsfragen informieren das BFM über:
+
+2 Die kantonalen Ansprechstellen für Integrationsfragen informieren das SEM über:
 
 a.
 
-die Verwendung der vom BFM ausgerichteten finanziellen Beiträge sowie
+die Verwendung der vom SEM ausgerichteten finanziellen Beiträge sowie
 über die ergriffenen Massnahmen und deren Wirksamkeit;
 
 b.
@@ -253,9 +264,8 @@ c.
 
 die kantonale Praxis hinsichtlich der Berücksichtigung des Integrationsgrades bei ausländerrechtlichen Entscheiden.
 
-3 Die zuständigen Stellen in den Kantonen verständigen sich über die Integrations-
+3 Die zuständigen Stellen in den Kantonen verständigen sich über die Integrationsmassnahmen und stellen die innerkantonale Koordination sicher.
 
-massnahmen und stellen die innerkantonale Koordination sicher.
 Art. 10
 
 Information
@@ -266,16 +276,17 @@ Information
 die Rechtsordnung und die Folgen bei Nichtbeachtung, über die grundlegenden
 Normen und Regeln, die im Interesse einer gleichberechtigten Teilhabe am gesellschaftlichen, wirtschaftlichen und kulturellen Leben zu beachten sind, sowie über
 die Bedeutung von Sprachkenntnissen, Ausbildung und Arbeit.
+
 2 Sie informieren die Öffentlichkeit über die Migrationspolitik, die besondere Situa-
 
 tion der Ausländerinnen und Ausländer und die Ziele der Integration.
+
 3 Die zuständigen Behörden weisen Ausländerinnen und Ausländer auf bestehende
 
 integrationsfördernde Angebote einschliesslich der Berufs- und Laufbahnberatung
 hin.
-4 Ausländerinnen
 
-und Ausländer, die im Rahmen einer Integrationsvereinbarung
+4 Ausländerinnen und Ausländer, die im Rahmen einer Integrationsvereinbarung
 zum Besuch eines Sprach- oder Integrationskurses verpflichtet sind, werden von den
 zuständigen Behörden auf geeignete Kursangebote aufmerksam gemacht.
 
@@ -286,18 +297,18 @@ Integration von Ausländerinnen und Ausländern. V
 142.205
 
 4. Kapitel: Finanzielle Beiträge zur Förderung der Integration
-1. Abschnitt: Allgemeine Bestimmungen5
-Art. 116
+1. Abschnitt: Allgemeine Bestimmungen7
+Art. 118
 
 Beitragsgewährung
 
-Das BFM gewährt im Rahmen der bewilligten Kredite finanzielle Beiträge nach
+Das SEM gewährt im Rahmen der bewilligten Kredite finanzielle Beiträge nach
 Artikel 55 Absätze 2 und 3 AuG. Die Höhe der Beiträge richtet sich nach Artikel 17b und 18.
-Art. 127
+Art. 129
 Art. 13
 
 Förderungsbereiche
-(Art. 55 Abs. 3 und 5 AuG) 8
+(Art. 55 Abs. 3 und 5 AuG) 10
 
 1 Finanzielle Beiträge können insbesondere gewährt werden, um:
 
@@ -323,20 +334,21 @@ von nationaler Bedeutung zu fördern und die den Erfahrungsaustausch zwischen de
 2 Das Eidgenössische Justiz- und Polizeidepartement (Departement) kann weitere
 
 Förderungsbereiche festlegen.
-Art. 149
+Art. 1411
+
 Art. 15
 
 Einreichung und Prüfung der Gesuche
 
-1 Gesuche um finanzielle Beiträge (Art. 11) sind in der Regel beim BFM einzurei-
+1 Gesuche um finanzielle Beiträge (Art. 11) sind in der Regel beim SEM einzurei-
 
 chen.
 
-5
-6
 7
 8
 9
+10
+11
 
 Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 5351).
@@ -355,30 +367,27 @@ Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 1. Jan. 2014
 
 Migration
 
-2 und 3 …10
-4 Das BFM erlässt Weisungen über die Modalitäten des Gesuchsverfahrens.
+2 und 3 …12
+4 Das SEM erlässt Weisungen über die Modalitäten des Gesuchsverfahrens.
 
-Art. 1611
+Art. 1613
 Art. 17
 
 Entscheid und Modalitäten der Auszahlung
 
-Über die Gewährung von finanziellen Beiträgen entscheidet das BFM im Rahmen
+Über die Gewährung von finanziellen Beiträgen entscheidet das SEM im Rahmen
 der bewilligten Kredite; es erlässt Weisungen über die Modalitäten der Auszahlung.
 
-1a. Abschnitt:12 Kantonale Integrationsprogramme
+1a. Abschnitt:14 Kantonale Integrationsprogramme
 Art. 17a
 
 Kantonale Integrationsprogramme
 (Art. 55 Abs. 2 und 3 AuG)
 
-1 Mit kantonalen Integrationsprogrammen werden die vom Bund und von den Kan-
-
-tonen vereinbarten strategischen Ziele der Integrationsförderung umgesetzt.
-2 Das BFM gewährt die finanziellen Beiträge für die Umsetzung von kantonalen
-
+1 Mit kantonalen Integrationsprogrammen werden die vom Bund und von den Kantonen vereinbarten strategischen Ziele der Integrationsförderung umgesetzt.
+2 Das SEM gewährt die finanziellen Beiträge für die Umsetzung von kantonalen
 Integrationsprogrammen auf der Grundlage einer Programmvereinbarung gemäss
-Artikel 20a des Subventionsgesetzes vom 5. Oktober 199013. Ausnahmsweise
+Artikel 20a des Subventionsgesetzes vom 5. Oktober 199015. Ausnahmsweise
 können die finanziellen Beiträge auch in Leistungsvereinbarungen vorgesehen oder
 durch Verfügung gewährt werden.
 3 Die Programmvereinbarung beinhaltet insbesondere die strategischen Programm-
@@ -387,10 +396,12 @@ ziele, die Beitragsleistung des Bundes, sowie Indikatoren für die Messung der Z
 4 Die Gemeinden sind an der Ausgestaltung der kantonalen Integrationsprogramme
 
 angemessen zu beteiligen.
+
 5 Die Kantone entscheiden im Rahmen ihrer Integrationsprogramme über die Ge-
 
 währung finanzieller Beiträge an einzelne Projekte.
-6 Das BFM arbeitet mit den Kantonen bei der Umsetzung des Programms eng zu-
+
+6 Das SEM arbeitet mit den Kantonen bei der Umsetzung des Programms eng zu-
 
 sammen.
 Art. 17b
@@ -400,10 +411,11 @@ Verteilung und Höhe der Beiträge
 1 Das EJPD legt nach Anhörung der Kantone die Verteilung der finanziellen Bei-
 
 träge nach Artikel 55 Absatz 3 AuG zugunsten der kantonalen Integrationsprogramme fest.
-10
-11
+
 12
 13
+14
+15
 
 6
 
@@ -422,6 +434,7 @@ Integration von Ausländerinnen und Ausländern. V
 2 Die jeweiligen Aufwendungen der Kantone für die kantonalen Integrationspro-
 
 gramme nach Artikel 55 Absatz 3 AuG entsprechen mindestens der Höhe des Bundesbeitrags.
+
 3 Der Bundesbeitrag nach Artikel 55 Absatz 2 AuG an die kantonalen Integrations-
 
 programme richtet sich nach Artikel 18.
@@ -436,7 +449,6 @@ der spezifischen Integrationsförderung in den Kantonen ausserhalb des Regelstru
 
 können namentlich zur Anschubfinanzierung im Rahmen der
 kantonalen Integrationsprogramme auch Beiträge an Massnahmen des Regelstrukturangebots gewährt werden.
-
 3 Nicht anrechenbar sind allgemeine Verwaltungsaufgaben, namentlich die Koor-
 
 dinationsaufgaben der kantonalen Ansprechstellen für Integrationsfragen nach
@@ -445,34 +457,34 @@ Art. 17d
 
 Berichterstattung und Kontrolle
 
-1 Die Kantone erstatten dem BFM jährlich Bericht über die Verwendung der finan-
+1 Die Kantone erstatten dem SEM jährlich Bericht über die Verwendung der finanzi-
 
-ziellen Beiträge.
+ellen Beiträge.
 2 Die Berichterstattung beinhaltet namentlich den Fortschritt bei der Erreichung der
 
 strategischen Zielsetzungen des kantonalen Integrationsprogramms anhand der
 vereinbarten Indikatoren oder erbrachten Leistungen.
 3 Die Finanzaufsicht richtet sich nach den Bestimmungen des Subventionsgesetzes
 
-vom 5. Oktober 199014.
+vom 5. Oktober 199016.
 
-1b. Abschnitt:15 Programme und Projekte von nationaler Bedeutung
+1b. Abschnitt:17 Programme und Projekte von nationaler Bedeutung
 Art. 17e
 
 Programme und Projekte
 
-1 Das BFM gewährt finanzielle Beiträge für Programme und Projekte oder wissen-
+1 Das SEM gewährt finanzielle Beiträge für Programme und Projekte oder wissen-
 
 schaftliche Untersuchungen von nationaler Bedeutung.
-2 Das BFM kann die Durchführung und Koordination der Projekttätigkeiten nach
+2 Das SEM kann die Durchführung und Koordination der Projekttätigkeiten nach
 
 Absatz 1 Dritten übertragen.
-3 Die Kommission kann auf der Grundlage einer Vereinbarung mit dem BFM Pro-
+3 Die Kommission kann auf der Grundlage einer Vereinbarung mit dem SEM Pro-
 
 gramme und Projekte oder wissenschaftliche Untersuchungen von nationaler Bedeutung durchführen und koordinieren.
 
-14
-15
+16
+17
 
 SR 616.1
 Eingefügt durch Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Jan. 2014
@@ -484,7 +496,7 @@ Eingefügt durch Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Jan. 2014
 
 Migration
 
-2. Abschnitt:16
+2. Abschnitt:18
 Finanzielle Beiträge für die Integration von vorläufig aufgenommenen
 Personen, anerkannten Flüchtlingen und Schutzbedürftigen
 mit Aufenthaltsbewilligung
@@ -499,19 +511,17 @@ ten Flüchtling und pro schutzbedürftige Person mit Aufenthaltsbewilligung eine
 einmalige Integrationspauschale von 6000 Franken. Diese ist zweckgebunden und
 bedarfsgerecht einzusetzen und dient namentlich der Förderung der beruflichen
 Integration und des Erwerbs einer Landessprache.
-2 Die Pauschale nach Absatz 1 basiert auf dem Stand des Landesindexes der Kon-
 
-sumentenpreise vom 31. Oktober 2007. Das BFM passt diese Pauschale jeweils
+2 Die Pauschale nach Absatz 1 basiert auf dem Stand des Landesindexes der Konsumentenpreise vom 31. Oktober 2007. Das SEM passt diese Pauschale jeweils
 Ende des Jahres für das folgende Kalenderjahr an diesen Index an.
-3 Das BFM kann die Pauschale nach Absatz 1 auf der Grundlage einer Programm-
+3 Das SEM kann die Pauschale nach Absatz 1 auf der Grundlage einer Programm-
 
-vereinbarung zugunsten der kantonalen Integrationsprogramme entrichten. Massgebend für die Festsetzung des jährlichen Beitrages ist der Durchschnittswert der
-Anzahl Personen nach Absatz 1, die dem Kanton während der vorangehenden Periode zugewiesen wurde. Der errechnete Betrag wird mit einer Zulage von 10 Prozent
-erhöht.
-4 Das BFM fordert nach Ablauf der Programmperiode nicht verwendete Mittel von
-
-den Kantonen zurück.
-5 Sollte kein kantonales Integrationsprogramm vereinbart werden, richtet das BFM
+vereinbarung zugunsten der kantonalen Integrationsprogramme entrichten. Der
+Bund richtet den Kantonen die Pauschale gestützt auf die Zahl der effektiven Entscheide betreffend Personen nach Absatz 1 zweimal jährlich aus; massgebend sind
+die Zahlen aus der Datenbank Finanzierung Asyl (Finasi) mit Stichdatum 1. Juni und
+1. Dezember.19
+4 …20
+5 Sollte kein kantonales Integrationsprogramm vereinbart werden, richtet das SEM
 
 die Pauschale nach Absatz 1 an die kantonalen Ansprechstellen für Integrationsfragen (Art. 9) aus. Sie sorgen dafür, dass die Förderungsmassnahmen mit den Projekten und Programmen nach den Artikeln 17a und 17e koordiniert werden.
 6 Die Kantone können die Integrationspauschale auch für Integrationsmassnahmen
@@ -519,22 +529,56 @@ die Pauschale nach Absatz 1 an die kantonalen Ansprechstellen für Integrationsf
 zugunsten von vorläufig aufgenommenen Personen, anerkannten Flüchtlingen und
 schutzbedürftigen Personen mit Aufenthaltsbewilligung einsetzen, welche im Rahmen der Regelstrukturen der kantonalen Sozialhilfe umgesetzt werden und als
 Unterstützungen im Sinne von Artikel 3 des Zuständigkeitsgesetzes vom 24. Juni
-197717 gelten.
-Art. 19
-Aufgehoben
+197721 gelten.
 
-16
-17
+18
+19
+20
+21
 
 8
 
 Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 5351).
+Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6543).
+Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 6543).
 SR 851.1
 
 Integration von Ausländerinnen und Ausländern. V
 
+Art. 1922
+
 142.205
+
+Rückerstattung finanzieller Beiträge des Bundes
+
+1 Der Bund fordert Beiträge nach Artikel 55 Absatz 2 und 3 AuG von einem Kanton
+
+zurück, wenn:
+a.
+
+der Kanton die Umsetzung der vereinbarten Leistungs- und Wirkungsziele
+nicht oder nur mangelhaft erfüllt;
+
+b.
+
+keine Nachbesserung möglich ist; und
+
+c.
+
+der Kanton nicht nachweist, dass ihn dafür keinerlei Verschulden trifft.
+
+2 Erfüllt der Kanton die Leistungs- und Wirkungsziele auch innerhalb der vereinbar-
+
+ten Nachfrist nicht und kann er nicht nachweisen, dass ihn hierfür kein Verschulden
+trifft, so erstattet er dem Bund die Beiträge nach Artikel 55 Absatz 2 und 3 AuG
+zurück.
+
+3 Hat der Kanton die vereinbarten Ziele erreicht und verbleiben Beiträge, so setzt er
+
+diese innerhalb von zwei Jahren nach Abschluss des kantonalen Integrationsprogramms zweckgebunden ein. Nach Ablauf dieser Frist verbleibende Beiträge erstattet der Kanton dem Bund zurück.
 
 5. Kapitel: Kommission
 Art. 20
@@ -559,7 +603,18 @@ Stellungnahmen und Empfehlungen
 
 Der Bundesrat und die Departemente können bei der Kommission Stellungnahmen
 und Empfehlungen zu Migrationsfragen einholen. Sie entscheiden über deren Veröffentlichung.
+
+22
+
+Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6543).
+
+9
+
+142.205
 Art. 23
+
+Migration
 
 Vermittlung
 
@@ -586,20 +641,16 @@ wobei eine angemessene Vertretung von Ausländerinnen und Ausländern berücksic
 2 Das Präsidium ist aus einer Präsidentin oder einem Präsidenten sowie zwei Vize-
 
 präsidentinnen oder Vizepräsidenten zusammengesetzt.
-3 Die Kommission ist administrativ dem BFM zugeordnet.
+
+3 Die Kommission ist administrativ dem SEM zugeordnet.
 4 Im Übrigen organisiert sich die Kommission selbst.
 
-9
-
-142.205
 Art. 27
 
-Migration
-
-Verhältnis zum BFM
+Verhältnis zum SEM
 (Art. 58 Abs. 4 AuG)
 
-1 Das BFM nimmt mit beratender Stimme an den Sitzungen der Kommission teil.
+1 Das SEM nimmt mit beratender Stimme an den Sitzungen der Kommission teil.
 2 Es stellt der Kommission ein unabhängiges Sekretariat zur Verfügung.
 
 6. Kapitel: Schlussbestimmungen
@@ -607,21 +658,34 @@ Art. 28
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 13. September 200018 über die Integration von Ausländerinnen
+Die Verordnung vom 13. September 200023 über die Integration von Ausländerinnen
 und Ausländern wird aufgehoben.
 Art. 29
 
 Übergangsbestimmung
 
-Das BFM kann im Jahr 2008 finanzielle Beiträge im Rahmen der bewilligten Kredite nach Artikel 55 AuG gewähren, um die erfolgreiche Weiterführung von einzelnen, bereits bisher unterstützten Projekten zu gewährleisten.
+Das SEM kann im Jahr 2008 finanzielle Beiträge im Rahmen der bewilligten Kredite nach Artikel 55 AuG gewähren, um die erfolgreiche Weiterführung von einzelnen, bereits bisher unterstützten Projekten zu gewährleisten.
+
+23
+
+10
+
+[AS 2000 2281, 2005 4769]
+
+Integration von Ausländerinnen und Ausländern. V
+
 Art. 30
+
+142.205
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-18
+11
 
-10
+142.205
 
-[AS 2000 2281, 2005 4769]
+12
+
+Migration

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/762"
 title: "Ordinanza del 24 ottobre 2007 sull'integrazione degli stranieri (OIntS)"
 short: "OIntS"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/762/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-762-20140101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/762/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-762-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’integrazione degli stranieri
 142.205
 
 (OIntS)
-del 24 ottobre 2007 (Stato 1° gennaio 2014)
+del 24 ottobre 2007 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 55 capoverso 3, 58 capoverso 5 e 87 capoverso 1 lettera a della
@@ -37,13 +37,11 @@ loro contributo all’integrazione;
 
 b.
 
-definisce i compiti dell’Ufficio federale della migrazione (UFM) nel settore
-dell’integrazione, nonché i compiti e la struttura della Commissione federale
-della migrazione (Commissione);
+definisce i compiti della Segreteria di Stato della migrazione (SEM)3 nel settore dell’integrazione, nonché i compiti e la struttura della Commissione federale della migrazione (Commissione);
 
 c.
 
-disciplina la cooperazione tra i servizi federali nella promozione dell’integrazione, nonché la cooperazione tra l’UFM e i servizi dei Cantoni che fungono da interlocutori per le questioni inerenti all’integrazione;
+disciplina la cooperazione tra i servizi federali nella promozione dell’integrazione, nonché la cooperazione tra la SEM e i servizi dei Cantoni che fungono da interlocutori per le questioni inerenti all’integrazione;
 
 d.
 
@@ -54,22 +52,21 @@ Art. 2
 Principi e obiettivi
 (art. 4 e 53 LStr)
 
-1 L’obiettivo dell’integrazione è di garantire agli stranieri pari opportunità di parte-
-
-cipazione alla società svizzera.
+1 L’obiettivo dell’integrazione è di garantire agli stranieri pari opportunità di partecipazione alla società svizzera.
 2 L’integrazione è un compito trasversale svolto dalle autorità federali, cantonali e
 
 comunali assieme alle organizzazioni non governative, comprese le parti sociali e le
 associazioni degli stranieri.
-3 L’integrazione avviene in primo luogo mediante le strutture ordinarie quali segna-
 
-tamente la scuola, la formazione professionale, il mondo del lavoro e le strutture
-della sicurezza sociale e della sanità pubblica. È tenuto conto delle esigenze speciali
 RU 2007 5551
 1
 RS 142.20
 2
 RS 142.31
+3
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
+dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
 
 1
 
@@ -77,6 +74,10 @@ RS 142.31
 
 Migrazione
 
+3 L’integrazione avviene in primo luogo mediante le strutture ordinarie quali segna-
+
+tamente la scuola, la formazione professionale, il mondo del lavoro e le strutture
+della sicurezza sociale e della sanità pubblica. È tenuto conto delle esigenze speciali
 di donne, bambini e giovani. Misure specifiche per stranieri sono adottate solo a
 titolo di sostegno complementare.
 Art. 3
@@ -86,7 +87,7 @@ Considerazione del grado d’integrazione
 
 Nelle decisioni discrezionali delle autorità, in particolare nell’ambito del rilascio
 anticipato del permesso di domicilio in virtù dell’articolo 62 dell’ordinanza del
-24 ottobre 20073 sull’ammissione, il soggiorno e l’attività lucrativa, si tiene conto
+24 ottobre 20074 sull’ammissione, il soggiorno e l’attività lucrativa, si tiene conto
 del grado d’integrazione degli stranieri. Per le famiglie si tiene conto del grado
 d’integrazione dei membri della famiglia.
 
@@ -123,15 +124,17 @@ Accordo d’integrazione
 
 soggiorno di breve durata, le autorità competenti possono stipulare con gli stranieri
 un accordo d’integrazione.
+
 2 In seguito alla valutazione del singolo caso, l’accordo d’integrazione stabilisce gli
 
 obiettivi, le misure concordate e le possibili conseguenze in caso di inadempimento.
+
 3 L’obiettivo dell’accordo d’integrazione è in particolare di promuovere l’apprendi-
 
 mento della lingua nazionale parlata nel luogo di residenza, nonché l’acquisizione di
 conoscenze circa:
 
-3
+4
 
 2
 
@@ -143,18 +146,17 @@ b.
 
 l’ordinamento giuridico svizzero;
 
-c.
-
-le norme e regole fondamentali il cui rispetto costituisce un presupposto
-indispensabile per la convivenza pacifica.
-
 RS 142.201
 
 Integrazione degli stranieri. O
 
-Art. 6
+c.
 
 142.205
+
+le norme e regole fondamentali il cui rispetto costituisce un presupposto indispensabile per la convivenza pacifica.
+
+Art. 6
 
 Obbligo di partecipare a misure d’integrazione
 
@@ -162,7 +164,6 @@ Obbligo di partecipare a misure d’integrazione
 
 rifugiati e le persone ammesse provvisoriamente che beneficiano dell’aiuto
 sociale possono essere obbligati a partecipare a misure d’integrazione quali i programmi di formazione e d’occupazione.
-
 2 Se non adempiono tale obbligo senza che vi siano motivi validi, le prestazioni di
 
 aiuto sociale possono essere ridotte in virtù del diritto cantonale o dell’articolo 83
@@ -200,23 +201,13 @@ conoscenze agli stranieri cui offrono consulenza.
 sono adempiute, il permesso può essere rilasciato eccezionalmente se la persona in
 questione s’impegna, nel quadro di un accordo d’integrazione secondo l’articolo 5,
 ad adempierle entro la data della proroga del permesso.
+
 3 Il permesso è negato o non è prorogato se sussiste un motivo di revoca ai sensi
 
 dell’articolo 62 LStr in combinato disposto con l’articolo 80 dell’ordinanza del
-24 ottobre 20074 sull’ammissione, il soggiorno e l’attività lucrativa.
+24 ottobre 20075 sull’ammissione, il soggiorno e l’attività lucrativa.
 
-Capitolo 3: Compiti della Confederazione e dei Cantoni
-Art. 8
-
-Coordinamento e scambio d’informazioni
-(art. 57 cpv. 1 e 2 LStr)
-
-1 L’UFM coordina le misure della Confederazione nel settore dell’integrazione. Le
-
-autorità federali competenti coinvolgono l’UFM nella pianificazione di misure
-rilevanti per l’integrazione.
-
-4
+5
 
 RS 142.201
 
@@ -226,26 +217,37 @@ RS 142.201
 
 Migrazione
 
-2 L’UFM
+Capitolo 3: Compiti della Confederazione e dei Cantoni
+Art. 8
 
-e i Cantoni coinvolgono in modo adeguato i Comuni nello scambio
+Coordinamento e scambio d’informazioni
+(art. 57 cpv. 1 e 2 LStr)
+
+1 La SEM coordina le misure della Confederazione nel settore dell’integrazione. Le
+
+autorità federali competenti coinvolgono la SEM nella pianificazione di misure
+rilevanti per l’integrazione.
+
+2 La SEM e i Cantoni coinvolgono in modo adeguato i Comuni nello scambio
 d’informazioni e di esperienze.
+
 Art. 9
 
 Interlocutori cantonali per le questioni inerenti all’integrazione e
 coordinamento intracantonale
 (art. 57 cpv. 3 LStr)
 
-1 L’UFM e i servizi che fungono da interlocutori cantonali per le questioni inerenti
+1 La SEM e i servizi che fungono da interlocutori cantonali per le questioni inerenti
 
 all’integrazione si sostengono reciprocamente nell’adempimento dei loro compiti. Si
 scambiano regolarmente opinioni ed esperienze.
+
 2 I servizi che fungono da interlocutori cantonali per le questioni inerenti all’inte-
 
-grazione informano l’UFM circa:
+grazione informano la SEM circa:
 a.
 
-l’utilizzazione dei contributi finanziari versati dall’UFM, nonché le misure
+l’utilizzazione dei contributi finanziari versati dalla SEM, nonché le misure
 adottate e la loro efficacia;
 
 b.
@@ -270,12 +272,15 @@ Informazione
 
 giuridico e sulle conseguenze in caso di inosservanza, sulle norme e regole fondamentali per partecipare con pari opportunità alla vita sociale, economica e culturale,
 nonché sull’importanza delle conoscenze linguistiche, della formazione e del lavoro.
+
 2 Informano il pubblico sulla politica in materia di migrazione, sulla situazione
 
 particolare degli stranieri e sugli obiettivi dell’integrazione.
+
 3 Le autorità competenti informano gli stranieri sulle offerte esistenti volte a pro-
 
 muovere l’integrazione, compreso l’orientamento professionale e nella carriera.
+
 4 Le autorità competenti segnalano le offerte di corsi pertinenti agli stranieri che nel
 
 quadro di un accordo d’integrazione hanno l’obbligo di frequentare un corso di
@@ -288,20 +293,19 @@ Integrazione degli stranieri. O
 142.205
 
 Capitolo 4: Contributi finanziari per promuovere l’integrazione
-Sezione 1: Disposizioni generali5
-Art. 116
+Sezione 1: Disposizioni generali6
+Art. 117
 
 Concessione dei contributi
 
-Nel quadro dei crediti stanziati, l’UFM concede contributi finanziari secondo
+Nel quadro dei crediti stanziati, la SEM concede contributi finanziari secondo
 l’articolo 55 capoversi 2 e 3 LStr. Gli importi dei contributi finanziari sono retti
 dagli articoli 17b e 18.
-Art. 127
+Art. 128
 Art. 13
 
 Settori da promuovere
-
-(art. 55 cpv. 3 e 5 LStr) 8
+(art. 55 cpv. 3 e 5 LStr) 9
 
 1 I contributi finanziari possono essere concessi in particolare per:
 
@@ -322,27 +326,26 @@ in particolare alla scuola, alla formazione professionale, al mercato del lavoro
 d.
 
 sostenere progetti modello che servono segnatamente a promuovere le innovazioni di interesse nazionale e che garantiscono lo scambio di esperienze
-tra i servizi competenti per le questioni inerenti all’integrazione, nonché
-terzi.
+tra i servizi competenti per le questioni inerenti all’integrazione, nonché terzi.
 
 2 Il Dipartimento federale di giustizia e polizia (Dipartimento) può definire altri
-
 settori da promuovere.
-Art. 149
+
+Art. 1410
 Art. 15
 
 Presentazione ed esame delle domande
 
-1 Le domande per i contributi finanziari (art. 11) sono presentate di regola all’UFM.
-2 e 3 ... 10
-4 L’UFM emana istruzioni concernenti le modalità della procedura di domanda.
+1 Le domande per i contributi finanziari (art. 11) sono presentate di regola alla SEM.
+2 e 3 ... 11
+4 La SEM emana istruzioni concernenti le modalità della procedura di domanda.
 
-5
 6
 7
 8
 9
 10
+11
 
 Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° gen. 2014
 (RU 2013 5351).
@@ -360,14 +363,14 @@ Abrogati dal n. I dell’O del 13 dic. 2013, con effetto dal 1° gen. 2014 (RU 2
 
 Migrazione
 
-Art. 1611
+Art. 1612
 Art. 17
 
 Decisione e modalità del versamento
 
-L’UFM decide della concessione di contributi finanziari nei limiti dei crediti stanziati; emana istruzioni concernenti le modalità del versamento.
+La SEM decide della concessione di contributi finanziari nei limiti dei crediti stanziati; emana istruzioni concernenti le modalità del versamento.
 
-Sezione 1a:12 Programmi cantonali d’integrazione
+Sezione 1a:13 Programmi cantonali d’integrazione
 Art. 17a
 
 Programmi cantonali d’integrazione
@@ -376,20 +379,25 @@ Programmi cantonali d’integrazione
 1 Gli obiettivi strategici della promozione dell’integrazione convenuti da Confedera-
 
 zione e Cantoni sono realizzati grazie a programmi cantonali d’integrazione.
-2 L’UFM concede i contributi finanziari per l’attuazione dei programmi cantonali
+
+2 La SEM concede i contributi finanziari per l’attuazione dei programmi cantonali
 
 d’integrazione sulla base di un accordo di programma secondo l’articolo 20a della
-legge del 5 ottobre 199013 sui sussidi. In via eccezionale, i contributi finanziari
+legge del 5 ottobre 199014 sui sussidi. In via eccezionale, i contributi finanziari
 possono essere concessi anche sulla base di convenzioni o mediante decisione.
 3 L’accordo di programma fissa in particolare la prestazione della Confederazione,
 
 gli obiettivi strategici del programma e gli indicatori per misurare il raggiungimento
 degli obiettivi. È rinnovato al più tardi dopo quattro anni.
-4 I Comuni vanno coinvolti adeguatamente nell’elaborazione dei programmi cantonali d’integrazione.
+4 I Comuni vanno coinvolti adeguatamente nell’elaborazione dei programmi canto-
+
+nali d’integrazione.
+
 5 I Cantoni decidono nel quadro dei loro programmi d’integrazione circa la conces-
 
 sione di contributi finanziari a singoli progetti.
-6 L’UFM collabora strettamente con i Cantoni all’attuazione del programma.
+
+6 La SEM collabora strettamente con i Cantoni all’attuazione del programma.
 
 Art. 17b
 
@@ -403,13 +411,14 @@ d’integrazione.
 
 l’articolo 55 capoverso 3 LStr corrispondono almeno all’importo del contributo
 federale.
+
 3 Il contributo federale ai programmi cantonali d’integrazione secondo l’articolo 55
 
 capoverso 2 LStr è retto dall’articolo 18.
 
-11
 12
 13
+14
 
 6
 
@@ -428,6 +437,7 @@ Spese sussidiabili
 1 I contributi finanziari ai programmi cantonali d’integrazione sono concessi per la
 
 realizzazione nei Cantoni di misure di promozione specifica dell’integrazione esulanti dall’offerta delle strutture ordinarie.
+
 2 Possono essere concessi eccezionalmente, quale finanziamento iniziale nell’ambito
 
 dei programmi cantonali d’integrazione, anche contributi a misure rientranti
@@ -440,33 +450,34 @@ Art. 17d
 
 Rapporto e controllo
 
-1 I Cantoni riferiscono annualmente all’UFM in merito all’utilizzo dei contributi
+1 I Cantoni riferiscono annualmente alla SEM in merito all’utilizzo dei contributi
 
 finanziari.
+
 2 I rapporti riferiscono segnatamente in merito ai progressi nel raggiungimento degli
 
 obiettivi strategici dei programmi cantonali d’integrazione, sulla base degli indicatori convenuti o delle prestazioni fornite.
-3 La vigilanza finanziaria è retta dalle disposizioni della legge del 5 ottobre 199014
+3 La vigilanza finanziaria è retta dalle disposizioni della legge del 5 ottobre 199015
 
 sui sussidi.
 
-Sezione 1b:15 Programmi e progetti d’importanza nazionale
+Sezione 1b:16 Programmi e progetti d’importanza nazionale
 Art. 17e
 
 Programmi e progetti
 
-1 L’UFM concede contributi finanziari a programmi e progetti o indagini scientifi-
+1 La SEM concede contributi finanziari a programmi e progetti o indagini scientifi-
 
 che d’importanza nazionale.
-2 L’UFM può delegare a terzi l’esecuzione e il coordinamento delle attività di pro-
 
-getto di cui al capoverso 1.
-3 Sulla base di una convenzione con l’UFM, la Commissione può svolgere e coordi-
+2 La SEM può delegare a terzi l’esecuzione e il coordinamento delle attività di
 
-nare programmi e progetti o indagini scientifiche d’importanza nazionale.
+progetto di cui al capoverso 1.
 
-14
+3 Sulla base di una convenzione con la SEM, la Commissione può svolgere e coordinare programmi e progetti o indagini scientifiche d’importanza nazionale.
+
 15
+16
 
 RS 616.1
 Introdotta dal n. I dell’O del 13 dic. 2013, in vigore dal 1° gen. 2014 (RU 2013 5351).
@@ -477,10 +488,10 @@ Introdotta dal n. I dell’O del 13 dic. 2013, in vigore dal 1° gen. 2014 (RU 2
 
 Migrazione
 
-Sezione 2:16
+Sezione 2:17
 Contributi finanziari per l’integrazione di persone ammesse
-provvisoriamente, di rifugiati riconosciuti e di persone bisognose
-di protezione titolari di un permesso di dimora
+provvisoriamente, di rifugiati riconosciuti e di persone bisognose di
+protezione titolari di un permesso di dimora
 Art. 18
 
 Somma forfettaria a favore dell’integrazione
@@ -492,48 +503,78 @@ per ogni persona ammessa provvisoriamente, per ogni rifugiato riconosciuto e per
 ogni persona bisognosa di protezione titolare di un permesso di dimora. Tale somma
 è vincolata allo scopo previsto e commisurata ai bisogni e serve segnatamente a
 promuovere l’integrazione professionale e l’apprendimento di una lingua nazionale.
+
 2 La somma forfettaria di cui al capoverso 1 si basa sull’indice nazionale dei prezzi
 
-al consumo al 31 ottobre 2007. Alla fine di ogni anno l’UFM adatta a tale indice la
+al consumo al 31 ottobre 2007. Alla fine di ogni anno la SEM adatta a tale indice la
 somma per l’anno civile seguente.
-3 L’UFM può concedere la somma forfettaria di cui al capoverso 1 sulla base di un
+3 La SEM può concedere la somma forfettaria di cui al capoverso 1 sulla base di un
 
-accordo di programma a favore dei programmi cantonali d’integrazione. Il suo
-importo annuo è definito fondandosi sulla media del numero di persone di cui al
-capoverso 1 effettivamente assegnate ai Cantoni durante il periodo precedente.
-All’importo così calcolato è aggiunto un supplemento del 10 per cento.
-4 Al termine del periodo di programma, l’UFM esige il rimborso dei mezzi non
+accordo di programma a favore dei programmi cantonali d’integrazione. La Confederazione versa ai Cantoni due volte l’anno la somma forfettaria in funzione del
+numero di decisioni effettive concernenti le persone di cui al capoverso 1; il suo
+importo è definito fondandosi sulle cifre della banca dati finanziamento asilo (Finasi) con data di riferimento al 1° giugno e al 1° dicembre.18
+4 ... 19
+5 Qualora non sia convenuto alcun programma d’integrazione, la SEM versa la
 
-utilizzati.
-5 Qualora
-
-non sia convenuto alcun programma d’integrazione, l’UFM versa la
 somma forfettaria di cui al capoverso 1 ai servizi cantonali che fungono da interlocutori per le questioni inerenti all’integrazione (art. 9). Essi vegliano a che le misure di
-promozione siano coordinate con i progetti e i programmi di cui agli articoli 17a
-e 17e.
-
+promozione siano coordinate con i progetti e i programmi di cui agli articoli 17a e
+17e.
 6 I Cantoni possono impiegare la somma forfettaria a favore dell’integrazione anche
 
 per far beneficiare le persone ammesse provvisoriamente, i rifugiati riconosciuti e le
 persone bisognose di protezione titolari di un permesso di dimora delle misure
 integrative in atto nelle strutture ordinarie dell’aiuto sociale cantonale e considerate
 alla stregua di prestazioni assistenziali secondo l’articolo 3 della legge federale del
-24 giugno 197717 sull’assistenza.
-Art. 19
-Abrogato
+24 giugno 197720 sull’assistenza.
 
-16
 17
+18
+19
+20
 
 8
 
 Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° gen. 2014
 (RU 2013 5351).
+Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6543).
+Abrogato dal n. I dell’O del 15 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6543).
 RS 851.1
 
 Integrazione degli stranieri. O
 
+Art. 1921
+
 142.205
+
+Rimborso di contributi finanziari della Confederazione
+
+1 La Confederazione esige dal Cantone il rimborso dei contributi di cui all’arti-
+
+colo 55 capoversi 2 e 3 LStr se:
+a.
+
+il Cantone non adempie gli obiettivi convenuti in materia di prestazioni e di
+efficacia o li adempie solo parzialmente;
+
+b.
+
+non sono possibili ulteriori miglioramenti; e
+
+c.
+
+il Cantone non dimostra di essere esente da colpa.
+
+2 Se non adempie gli obiettivi in materia di prestazioni e di efficacia entro il termine
+
+supplementare convenuto e non è in grado di dimostrare di essere esente da colpa, il
+Cantone rimborsa alla Confederazione i contributi di cui all’articolo 55 capoversi 2 e
+3 LStr.
+
+3 Se ha raggiunto gli obiettivi convenuti e rimangono dei contributi, il Cantone li
+
+impiega per lo scopo previsto entro due anni dalla conclusione del programma
+cantonale d’integrazione. Decorso tale termine, il Cantone restituisce alla Confederazione i rimanenti contributi.
 
 Capitolo 5: Commissione
 Art. 20
@@ -543,8 +584,7 @@ Campo d’attività
 
 1 La Commissione si occupa delle questioni derivanti dalla presenza degli stranieri
 
-in Svizzera, compresi i richiedenti l’asilo, i rifugiati riconosciuti e le persone
-ammesse provvisoriamente.
+in Svizzera, compresi i richiedenti l’asilo, i rifugiati riconosciuti e le persone ammesse provvisoriamente.
 2 Essa coordina le proprie attività con quelle di altre Commissioni federali.
 
 Art. 21
@@ -558,7 +598,18 @@ Parere e raccomandazioni
 
 Il Consiglio federale e i dipartimenti possono chiedere il parere e le raccomandazioni della Commissione su questioni inerenti alla migrazione. Essi decidono della loro
 pubblicazione.
+
+21
+
+Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6543).
+
+9
+
+142.205
 Art. 23
+
+Migrazione
 
 Mediazione
 
@@ -582,21 +633,17 @@ Organizzazione
 1 La Commissione è composta di 30 membri nominati dal Consiglio federale, tenen-
 
 do conto di un numero adeguato di membri di cittadinanza straniera.
+
 2 La presidenza è composta di un presidente e due vicepresidenti.
-3 La Commissione è aggregata amministrativamente all’UFM.
+3 La Commissione è aggregata amministrativamente alla SEM.
 4 Per il rimanente, la Commissione si organizza autonomamente.
 
-9
-
-142.205
 Art. 27
 
-Migrazione
-
-Relazione con l’UFM
+Relazione con la SEM
 (art. 58 cpv. 4 LStr)
 
-1 L’UFM partecipa alle sedute della Commissione con voto consultivo.
+1 La SEM partecipa alle sedute della Commissione con voto consultivo.
 2 Esso mette a disposizione della Commissione una segreteria indipendente.
 
 Capitolo 6: Disposizioni finali
@@ -604,12 +651,12 @@ Art. 28
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 13 settembre 200018 sull’integrazione degli stranieri è abrogata.
+L’ordinanza del 13 settembre 200022 sull’integrazione degli stranieri è abrogata.
 Art. 29
 
 Disposizione transitoria
 
-Nel 2008 l’UFM può concedere contributi finanziari nel quadro dei crediti stanziati
+Nel 2008 la SEM può concedere contributi finanziari nel quadro dei crediti stanziati
 in virtù dell’articolo 55 LStr, onde garantire il buon proseguimento di progetti già
 sostenuti sinora.
 Art. 30
@@ -618,7 +665,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-18
+22
 
 10
 
