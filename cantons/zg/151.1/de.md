@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "151.1"
 title: "Kantonsratsbeschluss über die Geschäftsordnung des Regierungsrats"
 lang: "de"
-version: "2013-12-21"
-source: "https://bgs.zg.ch/api/de/texts_of_law/151.1/versions/2931/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/151.1/versions/2933/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20901"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonsratsbeschluss über die Geschäftsordnung des Regierungsrats
 
 (GO RR)
 
-Vom 26. September 2013 (Stand 21. Dezember 2013)
+Vom 26. September 2013 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -177,7 +177,7 @@ beschliesst:
 
 ###### § 20 Gutachten
 
-<sup>1</sup> Verwaltungsexterne Gutachten bedürfen der Zustimmung des Regierungsrats.
+<sup>1</sup> Verwaltungsexterne Gutachten bedürfen der Zustimmung des Regierungsrats.[^4] \*
 
 ###### § 21 Wechsel der Direktionen
 
@@ -226,13 +226,16 @@ GS 2013/079
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 26.09.2013 | 21.12.2013 | Erlass | Erstfassung | GS 2013/079 |
+| 28.11.2017 | 01.01.2018 | § 20 Abs. 1 | geändert | GS 2017/075 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.09.2013 | 21.12.2013 | Erstfassung | GS 2013/079 |
+| § 20 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 
 [^1]: BGS 111.1
 [^2]: BGS 141.1
 [^3]: BGS 141.1
+[^4]: Delegation an die Direktionen und die Staatskanzlei für die Einholung von verwaltungsexternen Gutachten bis zum Betrag von Fr. 500'000.– (§ 3 Abs. 1 Ziff. 1 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
