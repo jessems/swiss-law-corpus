@@ -3,280 +3,205 @@ jurisdiction: "TG"
 number: "141.11"
 title: "Verordnung des Regierungsrates zum Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/88153/de"
+version: "2018-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/141.11/versions/2439/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17856"
-format: "pdf"
+format: "lexwork"
 ---
 
 141.11
 
-Verordnung des Regierungsrates zum Gesetz über das
-Kantons- und Gemeindebürgerrecht
-vom 8. Dezember 1992 (Stand 1. Januar 2013)
+Verordnung des Regierungsrates zum Gesetz über das Kantons- und Gemeindebürgerrecht
 
-1. Allgemeine Bestimmungen
-§ 1
-Zuständigkeit
-1 Kantonale Behörde im Sinne des Bundesgesetzes über Erwerb und Verlust des
-Schweizer Bürgerrechts vom 29. September 1952 1) ist das Departement für Justiz
-und Sicherheit, soweit nicht im kantonalen Recht etwas anderes bestimmt ist.
-§ 2
-Anhörung der Gemeinden
-1 Vor Entscheidungen einer Bundesinstanz, zu welchen das Bundesrecht die Mitwirkung einer kantonalen Behörde vorsieht, sowie zu den Entscheidungen kantonaler
-Instanzen in Bürgerrechtsangelegenheiten werden die Behörden der betroffenen
-Gemeinden angehört.
-§ 3
-Hinweispflicht der Gemeinden
-1 Bewirbt sich ein Kantonsbürger um ein zweites oder weiteres thurgauisches
-Gemeindebürgerrecht, weist ihn die Behörde der neuen Heimatgemeinde hin auf den
-Verlust bisheriger Gemeindebürgerrechte sowie auf die Beibehaltungsmöglichkeit.
+(KBüV)
 
-2. Erwerb des Bürgerrechts
-2.1. Gemeindebürgerrecht
-§ 4
-Gesuchseinreichung
-1 Das Gesuch um Erteilung des Gemeindebürgerrechts ist der Gemeindebehörde des
-Wohnortes einzureichen.
+vom 22.05.2018 (Stand 01.01.2018)
 
-1)
+# 1. Allgemeine Bestimmung
 
-SR 141.0
+###### § 1 Zuständigkeit
 
-* Änderungstabelle am Schluss des Erlasses
+<sup>1</sup> Zuständiges Departement im Sinne des Gesetzes ist das Departement für Justiz und Sicherheit.
 
-1
+<sup>2</sup> Zuständiges kantonales Amt im Sinne des Gesetzes ist das Amt für Handelsregister und Zivilstandswesen.
 
-141.11
+# 2. Erwerb des Bürgerrechtes
 
-RRV Kantons- und Gemeindebürgerrecht (KBüV)
+## 2.1. Integrationskriterien und weitere Voraussetzungen
 
-Dem Gesuch sind folgende Unterlagen beizulegen: *
-1.
-von Schweizer Bürgern:
-1.1.
-Auszug aus dem schweizerischen Personenstandsregister (Infostar),
-nicht älter als sechs Monate;
-1.2.
-Wohnsitzbescheinigungen für die gesetzlich vorgeschriebenen Fristen;
-1.3.
-Lebenslauf;
-1.4.
-Erklärung über Beibehaltung oder Verzicht bisheriger Kantons- und
-Gemeindebürgerrechte.
-2.
-von Ausländern:
-2.1.
-Auszug aus dem schweizerischen Personenstandsregister (Infostar),
-nicht älter als sechs Monate;
-2.2.
-Wohnsitzbescheinigungen für die gesetzlich vorgeschriebenen Fristen;
-2.3.
-Auszug aus dem Betreibungsregister;
-2.4.
-Lebenslauf;
-2.5.
-Arbeitsbestätigung;
-2.6.
-Auszug aus dem Steuerregister über Einkommen und Vermögen.
-3 Bei Bedarf können weitere Unterlagen zur Feststellung des für die Einbürgerung
-massgebenden Sachverhalts eingefordert werden. *
-2
+###### § 2 Geordnete persönliche und finanzielle Verhältnisse
 
-§ 5
-Prüfung des Gesuches
-1 Die Gemeinde klärt ab, ob die gesetzlichen Voraussetzungen zur Einbürgerung erfüllt sind.
-2 Die Eignung zur Aufnahme in das Gemeindebürgerrecht ist in einer Weise zu prüfen, welche eine zuverlässige Beurteilung der Lebensverhältnisse des Bewerbers erlaubt.
-§ 6
-Antrag auf Ablehnung
-1 Beschliesst die Gemeindebehörde, die Ablehnung des Gesuches zu beantragen, teilt
-sie dies dem Bewerber unter Angabe der Gründe mit.
-2 Das Gesuch ist in diesem Falle dem zur Einbürgerung zuständigen Gemeindeorgan
-nur zu unterbreiten, wenn der Bewerber dies ausdrücklich verlangt.
-§ 7
-Ablehnung
-1 Lehnt das zuständige Organ das Gesuch ab, so ist dies dem Bewerber schriftlich
-mitzuteilen.
-§ 8
-Einbürgerung eines Kantonsbürgers
-1 Hat die Gemeinde einen Bewerber eingebürgert, welcher das Kantonsbürgerrecht
-bereits besitzt, wird das neue Gemeindebürgerrecht mit dem Beschluss des zuständigen Gemeindeorgans wirksam.
+<sup>1</sup> Geordnete persönliche und finanzielle Verhältnisse liegen vor, wenn die Gesuchstellerin oder der Gesuchsteller die öffentliche Sicherheit und Ordnung beachtet und die öffentlich-rechtlichen und privatrechtlichen Verpflichtungen erfüllt sowie die Betreibungsregisterauszüge für den Zeitraum von fünf Jahren vor Einreichen des Gesuchs bis zum Abschluss des Einbürgerungsverfahrens keine offenen Betreibungen oder Verlustscheine aufweisen.
 
-2
+<sup>2</sup> Geordnete finanzielle Verhältnisse liegen insbesondere nicht vor, wenn Steuer-, Krankenkassen- oder Bussenausstände bestehen oder wenn familienrechtliche Unterhalts- und Unterstützungspflichten nicht erfüllt werden.
 
-RRV Kantons- und Gemeindebürgerrecht (KBüV)
+###### § 3 Deutschkenntnisse
 
-141.11
+<sup>1</sup> Die Gesuchstellerin oder der Gesuchsteller muss Kenntnisse in der deutschen Sprache gemäss § 6 Abs. 2 des Gesetzes nachweisen.
 
-Die Gemeindebehörde teilt einen solchen Beschluss unter Angabe der Personalien
-aller eingebürgerten Personen mit:
-1.
-den Zivilstandsämtern der bisherigen und der neuen Heimatgemeinden;
-2.
-dem Zivilstandsamt eines allfälligen neuen Wohnortes;
-3.
-der Militärbehörde des Wohnsitzkantons, wenn Personen im stellungs- oder
-wehrpflichtigen Alter betroffen sind.
-2
+<sup>2</sup> Die Deutschkenntnisse gelten als offenkundig, wenn die Gesuchstellerin oder der Gesuchsteller:
 
-§ 9
-Übrige Einbürgerungen
-1 Hat die Gemeinde einen Bewerber ins Gemeindebürgerrecht aufgenommen, welcher noch nicht Kantonsbürger ist, händigt ihm die Gemeindebehörde die gemäss
-§ 4 eingereichten Akten mit einem Protokollauszug über den Aufnahmebeschluss
-aus und fordert ihn auf, unter Beilage dieser Schriftstücke um die Erteilung des
-Kantonsbürgerrechts nachzusuchen.
+- 1. Deutsch als Muttersprache spricht und schreibt;
+- 2. während mindestens fünf Jahren die obligatorische Schule in deutscher Sprache besucht hat;
+- 3. eine Ausbildung auf Sekundarstufe II oder Tertiärstufe in deutscher Sprache abgeschlossen hat; oder
+- 4. über einen Sprachnachweis verfügt, der die gemäss kantonalem Recht geforderten Deutschkenntnisse bescheinigt und der sich auf einen Sprachtest abstützt, der den allgemein anerkannten Qualitätsstandards für Sprachtestverfahren entspricht.
 
-2.2. Kantonsbürgerrecht
-§ 10
-Prüfung des Gesuches
-1 Das Departement für Justiz und Sicherheit prüft, ob die formellen und materiellen
-Voraussetzungen zur Erteilung des Kantonsbürgerrechts erfüllt sind und trifft nötigenfalls zusätzliche Abklärungen.
-§ 11
-Antrag auf Ablehnung
-1 Kann das Departement oder der Regierungsrat ein Gesuch nicht mit Antrag auf
-Aufnahme weiterleiten, wird dies dem Bewerber mit Begründung mitgeteilt. Der
-Bewerber kann das Gesuch zurückziehen.
-§ 12 *
-Mitteilung des Beschlusses
-1 Die Aufnahme in das Kantonsbürgerrecht wird dem Bewerber durch das Amt für
-Handelsregister und Zivilstandswesen mitgeteilt.
-2 Die Verweigerung des Kantonsbürgerrechts wird dem Bewerber durch das Büro
-des Grossen Rates mitgeteilt.
+###### § 4 Teilnahme am Wirtschaftsleben oder am Erwerb von Bildung
 
-3
+<sup>1</sup> Die Gesuchstellerin oder der Gesuchsteller nimmt am Wirtschaftsleben teil, wenn sie oder er die Lebenshaltungskosten und Unterhaltsverpflichtungen im Zeitpunkt der Gesuchstellung und der Einbürgerung deckt durch Einkommen, Vermögen oder Leistungen Dritter, auf die ein Rechtsanspruch besteht.
 
-141.11
+<sup>2</sup> Die Gesuchstellerin oder der Gesuchsteller nimmt am Erwerb von Bildung teil, wenn sie oder er im Zeitpunkt der Gesuchstellung oder der Einbürgerung in Aus- oder Weiterbildung ist.
 
-RRV Kantons- und Gemeindebürgerrecht (KBüV)
+<sup>3</sup> Wer in den fünf Jahren unmittelbar vor der Gesuchstellung oder während des Einbürgerungsverfahrens Sozialhilfe bezieht, erfüllt nicht das Erfordernis der Teilnahme am Wirtschaftsleben oder des Erwerbs von Bildung, ausser die bezogene Sozialhilfe wird vollständig zurückerstattet.
 
-2.3. Gebühren *
-§ 13 *
-Grundsatz
-1 Der Kanton erhebt für die Erteilung des Kantonsbürgerrechts Gebühren nach Massgabe von Artikel 38 Absatz 1 des Bundesgesetzes über Erwerb und Verlust des
-Schweizer Bürgerrechts1).
-2 Barauslagen werden separat in Rechnung gestellt.
-§ 14 *
-Gebührenhöhe
-1 Die Gebühren betragen für: *
-1.
-Schweizer Bürger pro Person
-Fr. 300.–
-2.
-Ausländer bis zum vollendeten 18. Altersjahr pro Person
-Fr. 400.–
-3.
-Ausländer nach dem vollendeten 18. Altersjahr pro Person
-Fr. 800.–
-2 Wird das Gesuch vor Erteilung der eidgenössischen Einbürgerungsbewilligung zurückgezogen oder abgeschrieben, beträgt die Gebühr Fr. 300.– pro Person. In besonderen Fällen kann die Gebühr angemessen erhöht werden. *
-3 Für minderjährige Kinder, die mit einem Elternteil eingebürgert werden, und für
-die Verleihung des Ehrenbürgerrechts werden keine Gebühren erhoben. *
-§ 15 *
-Bezug der Gebühren
-1 Die Gebühren werden bei Einreichung des Gesuches in Rechnung gestellt.
-2 Werden die Gebühren trotz Hinweis auf die Säumnisfolgen nicht geleistet, wird das
-Gesuch abgeschrieben.
-§ 16 *
+###### § 5 Kenntnisse der örtlichen, kantonalen und schweizerischen Lebensverhältnisse
 
-…
+<sup>1</sup> Die Gesuchstellerin oder der Gesuchsteller ist mit den örtlichen, kantonalen und schweizerischen Lebensverhältnissen vertraut, wenn sie oder er namentlich:
 
-§ 17 *
+- 1. über Grundkenntnisse der geografischen, historischen, politischen und gesellschaftlichen Verhältnisse in der Gemeinde und im Kanton sowie in der Schweiz verfügt;
+- 2. am sozialen und kulturellen Leben der Gesellschaft in der Gemeinde und im Kanton sowie in der Schweiz teilnimmt; und
+- 3. Kontakte zu Schweizerinnen und Schweizern pflegt.
 
-…
+## 2.2 Verfahren
 
-3. Schlussbestimmungen
-§ 18
+### 2.2.1. Erteilung des Gemeindebürgerrechtes an Schweizerinnen und Schweizer
 
-...2)
+###### § 6 Schweizerinnen und Schweizer ohne Kantonsbürgerrecht
 
-§ 19
-Inkrafttreten
-1 Das Gesetz vom 14. August 1991 über das Kantons- und Gemeindebürgerrecht sowie diese Verordnung treten auf den 1. Januar 1993 in Kraft.
-1)
-2)
+<sup>1</sup> Das Einbürgerungsgesuch von Schweizerinnen und Schweizern, die das Thurgauer Kantonsbürgerrecht noch nicht besitzen, ist bei der Politischen Gemeinde einzureichen.
 
-4
+<sup>2</sup> Für jede vom Gesuch erfasste Person sind folgende Unterlagen beizulegen:
 
-SR 141.0
-Aufhebung bisherigen Rechtes, ABl. 1992, Seite 2102.
+- 1. Auszug aus dem schweizerischen Personenstandsregister (Infostar), der nicht älter als sechs Monate ist;
+- 2. Lebenslauf;
+- 3. Arbeitsbestätigung oder Nachweis der selbständigen Arbeitstätigkeit;
+- 4. Privatauszug aus dem Schweizerischen Strafregister für Personen, die das 18. Altersjahr vollendet haben;
+- 5. Auszug aus dem Betreibungsregister für Personen, die das 16. Altersjahr vollendet haben;
+- 6. Bescheinigung der Steuerbehörde über die aktuellen Steuerfaktoren.
 
-141.11
+<sup>3</sup> Bei Bedarf können weitere Unterlagen zur Feststellung des für die Einbürgerung massgebenden Sachverhalts eingefordert werden.
 
-RRV Kantons- und Gemeindebürgerrecht (KBüV)
+###### § 7 Schweizerinnen und Schweizer mit Kantonsbürgerrecht
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-§ 4 Abs. 2
-§ 4 Abs. 3
-§ 12
-Titel 2.3.
-§ 13
-§ 14
-§ 14 Abs. 1
-§ 14 Abs. 2
-§ 14 Abs. 3
-§ 15
-§ 16
-§ 17
+<sup>1</sup> Das Einbürgerungsgesuch von Schweizerinnen und Schweizern, die das Thurgauer Kantonsbürgerrecht bereits besitzen, ist bei der Politischen Gemeinde einzureichen.
 
-Beschluss
-08.12.1992
-22.11.2011
-22.11.2011
-22.11.2011
-13.12.2005
-13.12.2005
-13.12.2005
-22.11.2011
-22.11.2011
-04.12.2012
-13.12.2005
-13.12.2005
-13.12.2005
+<sup>2</sup> Im Übrigen findet § 6 Anwendung.
 
-Inkrafttreten
-01.01.1993
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2012
-01.01.2012
-01.01.2013
-01.01.2006
-01.01.2006
-01.01.2006
+### 2.2.2. Erteilung des Gemeindebürgerrechtes an Ausländerinnen und Ausländer
 
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
+###### § 8 Einbürgerungsgesuch
 
-Amtsblatt
-keine Angabe
-47/2011
-47/2011
-47/2011
-50/2005
-50/2005
-50/2005
-47/2011
-47/2011
-49/2012
-50/2005
-50/2005
-50/2005
+<sup>1</sup> Das Einbürgerungsgesuch von Ausländerinnen und Ausländern ist beim Amt für Handelsregister und Zivilstandswesen einzureichen.
 
-5
+<sup>2</sup> Für jede vom Gesuch erfasste Person sind folgende Unterlagen beizulegen:
+
+- 1. Auszug aus dem schweizerischen Personenstandsregister (Infostar), der nicht älter als sechs Monate ist;
+- 2. Kopie des Ausländerausweises und des Passes oder Personalausweises;
+- 3. Wohnsitzbestätigung für die gesetzlich vorgeschriebenen Fristen des ausserkantonalen Einwohneramtes, sofern kein Aufenthalt im Kanton Thurgau von insgesamt zehn Jahren vorliegt;
+- 4. Lebenslauf;
+- 5. Arbeitsbestätigung oder Kopie des aktuellen Schulzeugnisses oder des Lehrvertrages der Arbeitgeberin oder des Arbeitgebers;
+- 6. Nachweis der selbständigen Arbeitstätigkeit;
+- 7. Sprachnachweis, sofern erforderlich;
+- 8. Unterzeichnetes Formular der Erklärung betreffend Beachten der öffentlichen Sicherheit und Ordnung, für Personen ab dem 16. Altersjahr;
+- 9. Auszug aus dem Betreibungsregister für Personen, die das 16. Altersjahr vollendet haben;
+- 10. Bescheinigung der Steuerbehörde über die aktuellen Steuerfaktoren, bei minderjährigen Kindern Auszug der Eltern;
+- 11. Bescheinigung der Sozialbehörde über den allfälligen Bezug von Sozialhilfe in den vergangenen fünf Jahren.
+
+<sup>3</sup> Bei Bedarf können weitere Unterlagen zur Feststellung des für die Einbürgerung massgebenden Sachverhalts eingefordert werden.
+
+### 2.2.3. Anderer Erwerb des Bürgerrechtes
+
+###### § 9 Ehrenbürgerrecht
+
+<sup>1</sup> Soll einer Person das Bürgerrecht ehrenhalber verliehen werden, macht die Politische Gemeinde die Erhebungen, die für die Beurteilung der Einbürgerungsvoraussetzungen nötig sind und entscheidet über die Verleihung des Ehrenbürgerrechtes.
+
+### 2.2.4. Einbürgerungsbeschluss
+
+###### § 10 Schweizerinnen und Schweizer mit Kantonsbürgerrecht
+
+<sup>1</sup> Die Einbürgerung einer Gesuchstellerin oder eines Gesuchstellers, die oder der bereits das Kantonsbürgerrecht besitzt, wird mit dem Beschluss der zuständigen Gemeindebehörde wirksam.
+
+<sup>2</sup> Die Politische Gemeinde teilt den Beschluss unter Angabe der Personalien der eingebürgerten Personen dem Amt für Handelsregister und Zivilstandswesen mit.
+
+###### § 11 Schweizerinnen und Schweizer ohne Kantonsbürgerrecht und Ausländerinnen und Ausländer
+
+<sup>1</sup> Die Politische Gemeinde leitet den Einbürgerungsbeschluss von Schweizerinnen und Schweizern ohne Kantonsbürgerrecht und von Ausländerinnen und Ausländern mit den dazugehörigen Gesuchsunterlagen an das Amt für Handelsregister und Zivilstandswesen weiter.
+
+###### § 12 Rückzug oder Ablehnung des Einbürgerungsgesuches
+
+<sup>1</sup> Die Politische Gemeinde teilt den Rückzug oder die rechtskräftige Abweisung des Einbürgerungsgesuches einer Ausländerin oder eines Ausländers dem Amt für Handelsregister und Zivilstandswesen unter Beilage der Gesuchsunterlagen mit.
+
+### 2.2.5. Erteilung des Kantonsbürgerrechtes
+
+###### § 13 Antrag auf Ablehnung eines Gesuches
+
+<sup>1</sup> Kann das Departement für Justiz und Sicherheit ein Gesuch nicht mit Antrag auf Erteilung des Kantonsbürgerrechtes an den Grossen Rat weiterleiten, wird dies der Gesuchstellerin oder dem Gesuchsteller mit Begründung mitgeteilt. Die Gesuchstellerin oder der Gesuchsteller kann das Gesuch zurückziehen.
+
+###### § 14 Mitteilung des Beschlusses
+
+<sup>1</sup> Die Aufnahme in das Kantonsbürgerrecht wird der Gesuchstellerin oder dem Gesuchsteller durch das Amt für Handelsregister und Zivilstandswesen mitgeteilt.
+
+<sup>2</sup> Die Verweigerung des Kantonsbürgerrechts wird der Gesuchstellerin oder dem Gesuchsteller durch das Büro des Grossen Rates mitgeteilt.
+
+# 3. Entlassung aus dem Bürgerrecht
+
+###### § 15 Entlassung aus dem Schweizer Bürgerrecht
+
+<sup>1</sup> Das Gesuch um Entlassung aus dem Schweizer Bürgerrecht ist beim Amt für Handelsregister und Zivilstandswesen einzureichen.
+
+<sup>2</sup> Für jede vom Gesuch erfasste Person sind folgende Unterlagen beizulegen:
+
+- 1. Kopie der Identitätskarte oder des Passes;
+- 2. Wohnsitzbestätigung;
+- 3. Nachweis über den Besitz oder die Zusicherung einer anderen Staatsangehörigkeit.
+
+###### § 16 Entlassung aus dem Kantons- oder Gemeindebürgerrecht
+
+<sup>1</sup> Das Gesuch um Entlassung aus dem Kantons- oder Gemeindebürgerrecht ist beim Amt für Handelsregister und Zivilstandswesen einzureichen.
+
+<sup>2</sup> Für jede vom Gesuch erfasste Person sind folgende Unterlagen beizulegen:
+
+- 1. Kopie der Identitätskarte oder des Passes;
+- 2. Wohnsitzbestätigung, bei Wohnsitz in einem anderen Kanton.
+
+###### § 17 Wirkung
+
+<sup>1</sup> Die Entlassung aus dem Schweizer Bürgerrecht hat den Verlust des Kantons- und Gemeindebürgerrechts zur Folge.
+
+<sup>2</sup> Die Entlassung aus dem Kantonsbürgerrecht hat den Verlust des Gemeindebürgerrechts zur Folge.
+
+# 4. Kantonale Gebühren
+
+###### § 18 Grundsatz
+
+<sup>1</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Verordnung des Grossen Rates über die Gebühren der kantonalen Verwaltungsbehörden[^1].
+
+###### § 19 Gebührensätze
+
+<sup>1</sup> Der Kanton erhebt die folgenden Gebühren:
+
+- 1. für die Erteilung des Kantonsbürgerrechts an:
+  -  Schweizerin oder Schweizer pro Person
+  -  Ausländerin oder Ausländer bis zum vollendeten 18. Altersjahr pro Person
+  -  Ausländerin oder Ausländer nach dem vollendeten 18. Altersjahr pro Person
+- 2. für Entscheide über die Entlassung aus dem Kantons- oder Gemeindebürgerrecht sowie aus dem Schweizer Bürgerrecht
+
+<sup>2</sup> Wird das Gesuch vor Erteilung der Einbürgerungsbewilligung des Bundes zurückgezogen oder abgeschrieben, beträgt die Gebühr Fr. 300 pro Person. In besonderen Fällen kann die Gebühr angemessen erhöht werden.
+
+<sup>3</sup> Für minderjährige Kinder, die mit einem Elternteil eingebürgert werden, und für die Verleihung des Ehrenbürgerrechts werden keine Gebühren erhoben.
+
+###### § 20 Bezug der Gebühren
+
+<sup>1</sup> Die Gebühren werden bei Einreichung des Gesuches in Rechnung gestellt.
+
+<sup>2</sup> Werden die Gebühren trotz Hinweis auf die Säumnisfolgen nicht geleistet, wird das Gesuch abgeschrieben.
+
+21/2018
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 22.05.2018 | 01.01.2018 | Erstfassung | 21/2018 |
+
+[^1]: RB 631.1
