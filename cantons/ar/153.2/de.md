@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "153.2"
 title: "Gesetz über die Gebühren der Gemeinden"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/8372/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/8373/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2307"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Gebühren der Gemeinden
 (Gebührentarif für die Gemeinden)
-vom 26. Februar 2001 (Stand 1. Januar 2013)
+vom 26. Februar 2001 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 1)
@@ -149,7 +149,7 @@ Fr. 100.– bis 700.–
 Die öffentlichen Urkundspersonen erheben für ihre Amtshandlungen die folgenden Gebühren. Die Gebühren für Beurkundungen im Zusammenhang mit dem Grundbuch sind in Ziffer 8 geregelt.
 Für übrige Dienstleistungen im Zusammenhang mit einer Beurkundung erheben die öffentlichen Urkundspersonen nach Art. 2
 Abs. 1 lit. a und b des Beurkundungsgesetzes eine Gebühr von
-Fr. 150.- je Stunde Zeitaufwand.*
+Fr. 150.- je Stunde Zeitaufwand. *
 5.1 Errichtung einer Stiftung oder Abänderung einer
 solchen (Art. 81 ZGB): 1‰ des Stiftungskapitals
 im Rahmen von
@@ -222,7 +222,7 @@ Fr. 50.– bis 200.–
 Fr. 50.– bis 500.–
 7.4 Testamentseröffnungsprotokoll
 Fr. 50.– bis 200.–
-7.5* Aufstellung des öffentlichen Inventars, des Teilungsvertrages, Vorarbeiten, Besprechungen und Liquidationsarbeiten:
+7.5 * Aufstellung des öffentlichen Inventars, des Teilungsvertrages, Vorarbeiten, Besprechungen und Liquidationsarbeiten:
 Je Stunde Zeitaufwand
 Fr. 150.–
 4
@@ -255,11 +255,10 @@ Grundbuches erfolgen gebührenfrei.
 Ausserrhodische Gesetzessammlung
 
 8.1 Eigentum:
-a)
-
-Eigentumsübergang zufolge Kauf, Tausch, Schenkung, freiwilliger Versteigerung, Ausübung Kaufs-,
-Rückkaufs- und Vorkaufsrecht, Sacheinlagen und übernahmen, Aufteilung und Fusion von Gesellschaften, Ein- und Austritt bei Personengesellschaften etc.: 1‰ des Handänderungswertes im
-Rahmen von
+a) * Eigentumsübergang zufolge Kauf, Tausch, Schenkung, freiwilliger Versteigerung, Ausübung Kaufs-,
+Rückkaufs- und Vorkaufsrecht, Sacheinlagen und
+-übernahmen, Ein- und Austritt bei Personengesellschaften etc.: 1‰ des Handänderungswertes
+im Rahmen von
 Fr. 200.– bis 4 000.–
 b) Eigentumsübergang zufolge Vermächtnis, Erbgang, Erbteilung, Erbvorbezug, Urteils- oder
 Zwangsvollstreckung: 1/2‰
@@ -279,16 +278,49 @@ e) Begründung von Stockwerk- und Miteigentum, inkl.
 Eröffnung neuer Grundstücke, Vornahme von
 Vormerkungen und Anmerkungen sowie Anpassung der Grundpfandrechte
 Fr. 500.– bis 8 000.–
+f) * Eigentumsänderungen bei Umstrukturierungen
+nach dem Bundesgesetz über Fusion, Spaltung,
+1)
+Umwandlung und Vermögensübertragung
+oder entsprechende Eigentumsänderungen nach
+öffentlichem Recht pro Grundstück
+bis fünf Grundstücke
+Fr. 200.–
+jedes weitere Grundstück
+Fr. 100.–
+mindestens aber
+Fr. 500.–
 8.2 Grundpfandrechte:
 Die nachfolgenden Ansätze gelten immer je Pfandrecht.
 Zuschlag pro weiteres Grundstück je Pfandrecht
 Fr. 20.–
 Vertragsabfassung durch das Grundbuchamt
 Fr. 100.– bis 200.–
-a) Errichtung oder Erhöhung:
+
+1)
+
+6
+
+Fusionsgesetz (FusG; SR 221.301)
+
+Ausserrhodische Gesetzessammlung
+
+153.2
+
+a) * Errichtung oder Erhöhung:
 1‰ der Pfandsumme im Rahmen von
 Fr. 100.– bis 2 000.–
-b) Reduktion
+Der Wert gleichzeitig zu löschender oder zu reduzierender
+Pfandrechte auf demselben Grundstück ist von der
+Pfandsumme abzuziehen.
+bis
+a )* Pfandeinsetzung
+0,5 ‰ vom Wert des einzusetzenden
+Pfandes, im Rahmen von
+Fr. 50.– bis Fr 1 000.–
+b) * Reduktion (sofern nicht gleichzeitig eine
+Erhöhung oder Errichtung auf demselben
+Grundstück erfolgt, siehe lit. a)
 Fr. 100.–
 c)
 Rang- und/oder Vorgangsänderung
@@ -299,28 +331,17 @@ Fr. 100.–
 Zusätzliche Pfandsumme: Gemäss lit. a
 e) Umwandlung
 Fr. 100.–
-
-6
-
-Ausserrhodische Gesetzessammlung
-
-153.2
-
-f)
-
-8.3
-
-8.4
-
-8.5
-
-8.6
-
-8.7
-
-Übrige Änderungen, Nachführungen, Gläubigerregister-Einschreibungen
-Fr. 20.– bis 100.–
-Dienstbarkeiten und Grundlasten:
+f) * Eintragungen ohne Grundbuchwirkung
+(Art. 103 GBV); Eintragung Gläubiger,
+Nutzniessung und Pfändung beim
+Registerschuldbrief (Art. 104 GBV);
+Bemerkung der vertretungsberechtigten
+Person (Art. 105 GBV); Bemerkung von
+Nebenvereinbarungen und Abzahlungen,
+pro Tatbestand
+Fr. 50.–
+g) * Übrige Änderungen und Nachführungen Fr. 50.– bis Fr. 100.–
+8.3 Dienstbarkeiten und Grundlasten:
 a) Errichtung aufgrund eines vorbereiteten
 Vertrages
 Fr. 50.– bis 400.–
@@ -329,11 +350,18 @@ Fr. 200.– bis 4 000.–
 c)
 Änderung eines bestehenden Eintrages
 Fr. 100.– bis 500.–
-Vormerkungen:
+8.4 Vormerkungen:
 a) Persönliche Rechte
 Vertragsabfassung durch das
 Grundbuchamt
 Fr. 100.– bis 2 000.–
+
+7
+
+153.2
+
+Ausserrhodische Gesetzessammlung
+
 Vorbereitete Verträge
 Fr. 50.– bis 400.–
 b) Verfügungsbeschränkungen
@@ -341,7 +369,7 @@ Fr. 50.–
 c)
 Vorläufige Eintragungen
 Fr. 50.– bis 400.–
-Anmerkungen:
+8.5 Anmerkungen:
 a) Öffentlich-rechtliche Eigentumsbeschränkungen
 sowie Verfügungsbeschränkungen
 Fr. 50.–
@@ -352,34 +380,40 @@ Fr. 100.–
 c)
 Übrige Anmerkungen
 Fr. 50.– bis 400.–
-Übrige grundbuchamtliche Handlungen:
+8.6 Übrige grundbuchamtliche Handlungen:
 a) Abweisung einer Anmeldung
 Fr. 200.– bis 1 000.–
 b) Grundbuchauszug je Grundstück
 Fr. 40.– bis 200.–
+bis
+b )* Elektronische Zugriffe im Abrufverfahren:
+Grundbuchauszug Basis
+Fr. 10.–
+Grundbuchauszug Erweitert
+Fr. 20.–
 c)
 Dienstbarkeitsauszug je Dienstbarkeit
 Fr. 20.– bis 200.–
 d) Vorvertrag
 Fr. 200.– bis 2 000.–
-e) Miteintragung: Gesamtgebühr gemäss Ziff. 8.1 bis
-8.5 und Aufteilung auf die beteiligten Grundbuchämter im Verhältnis der Wertanteile
-f)* Übrige Dienstleistungen im Zusammenhang mit
+e) * Miteintragung: Gesamtgebühr gemäss Ziff. 8.1 bis
+8.5 und Aufteilung auf die beteiligten Grundbuchämter im Verhältnis der Wertanteile, wobei jedem
+Grundbuchamt mindestens die Minimalgebühr gemäss diesem Gesetz zusteht.
+f) * Übrige Dienstleistungen im Zusammenhang mit
 dem Grundbuch: Je Stunde Zeitaufwand
 Fr. 150.–
-Löschungen:
+g) * Der Regierungsrat regelt die Gebühren für den
+elektronischen Geschäftsverkehr. Er kann Pauschalen vorsehen.
+8.7 Löschungen:
 Alle Löschungen erfolgen gebührenfrei.
-
-7
-
-153.2
-
-Ausserrhodische Gesetzessammlung
-
 9. Steigerungen
 9.1 Liegenschaftsversteigerungen:
 a) Entschädigung der Kommission Fr. 100.– bis 600.–
-b) Aufstellung der Steigerungsbedingungen:
+8
+
+Ausserrhodische Gesetzessammlung
+
+Aufstellung der Steigerungsbedingungen:
 Je Seite
 (Grundbucheintrag vgl. Ziffer 8)
 9.2 Fahrnisversteigerungen:
@@ -391,6 +425,10 @@ c)
 Aufstellung der Steigerungsbedingungen:
 Je Seite
 9.3 Ausschreibung: Je Zeitung
+
+153.2
+
+b)
 
 Fr. 50.–
 
@@ -418,18 +456,12 @@ Je Seite
 11.2 Abschriften: Je Seite
 11.3 Fotokopien ohne Legalisation
 
-8
+III. Schlussbestimmungen
+Art. 13
 
 Fr. 10.–
 Fr. 10.–
 Fr. 1.–
-
-153.2
-
-Ausserrhodische Gesetzessammlung
-
-III. Schlussbestimmungen
-Art. 13
 
 (3.)
 
@@ -439,7 +471,13 @@ Anpassung
 
 Der Regierungsrat ist ermächtigt, die Gebührenansätze (Art. 10–12) der
 Teuerung anzupassen.
+
+9
+
+153.2
 Art. 14
+
+Ausserrhodische Gesetzessammlung
 
 Aufgehobenes Recht
 
@@ -457,15 +495,15 @@ Referendum und Inkrafttreten
 
 Dieses Gesetz untersteht dem fakultativen Referendum.
 
-2)
-
 2
 
 Der Regierungsrat bestimmt das Inkrafttreten.
 
-3)
-
 1)
+
+2)
+
+3)
 
 bGS 153.2 (Lf. Nr. 367)
 Die Referendumsfrist ist am 1. Mai 2001 unbenützt abgelaufen (RRB vom 8. Mai
@@ -474,11 +512,11 @@ Die Referendumsfrist ist am 1. Mai 2001 unbenützt abgelaufen (RRB vom 8. Mai
 1. Juli 2001 (RRB vom 8. Mai 2001)
 2)
 
-9
-
-153.2
+10
 
 Ausserrhodische Gesetzessammlung
+
+153.2
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -492,6 +530,19 @@ Beschluss
 09.09.2002
 09.09.2002
 26.10.2009
+26.10.2009
+26.10.2009
+20.02.2012
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
 
 Inkrafttreten
 01.01.2003
@@ -504,6 +555,19 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.02.2010
+01.02.2010
+01.02.2010
+01.01.2013
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Art. 1
@@ -516,26 +580,19 @@ Art. 7
 Art. 8
 Art. 9
 Art. 12, Ziff. 5
-
-26.10.2009
-
-01.02.2010
-
-Art. 12, Ziff. 7.5 geändert
-
-26.10.2009
-
-01.02.2010
-
-20.02.2012
-
-01.01.2013
-
-Art. 12, Ziff.
-8.6, lit. f
+Art. 12, Ziff. 7.5
+Art. 12, Ziff. 8.6, lit. f
 Art. 12, Ziff. 4
-
-10
+Art. 12, Ziff. 8.1, lit. a
+Art. 12, Ziff. 8.1, lit. f
+Art. 12, Ziff. 8.2, lit. a
+Art. 12, Ziff. 8.2, lit. abis
+Art. 12, Ziff. 8.2, lit. b
+Art. 12, Ziff. 8.2, lit. f
+Art. 12, Ziff. 8.2, lit. g
+Art. 12, Ziff. 8.6, lit. bbis
+Art. 12, Ziff. 8.6, lit. e
+Art. 12, Ziff. 8.6, lit. g
 
 Änderung
 aufgehoben
@@ -548,9 +605,19 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
-
+geändert
 geändert
 aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
 
 Lf. Nr. / Abl.
 786
@@ -562,18 +629,26 @@ Lf. Nr. / Abl.
 786
 786
 786
-1141 / Abl.
-2009, S. 1428
-1141 / Abl.
-2009, S. 1428
-1141 / Abl.
-2009, S. 1428
-1206 / Abl.
-2012, S. 246
+1141 / 2009, S. 1428
+1141 / 2009, S. 1428
+1141 / 2009, S. 1428
+1206 / 2012, S. 246
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
 
-Ausserrhodische Gesetzessammlung
+11
 
 153.2
+
+Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
@@ -587,6 +662,22 @@ Art. 7
 Art. 8
 Art. 9
 Art. 12, Ziff. 4
+Art. 12, Ziff. 5
+Art. 12, Ziff. 7.5
+Art. 12, Ziff. 8.1, lit. a
+Art. 12, Ziff. 8.1, lit. f
+Art. 12, Ziff. 8.2, lit. a
+bis
+Art. 12, Ziff. 8.2, lit. a
+Art. 12, Ziff. 8.2, lit. b
+Art. 12, Ziff. 8.2, lit. f
+Art. 12, Ziff. 8.2, lit. g
+Art. 12, Ziff. 8.6, lit. bbis
+Art. 12, Ziff. 8.6, lit. e
+Art. 12, Ziff. 8.6, lit. f
+Art. 12, Ziff. 8.6, lit. g
+
+12
 
 Beschluss
 09.09.2002
@@ -599,6 +690,19 @@ Beschluss
 09.09.2002
 09.09.2002
 20.02.2012
+26.10.2009
+26.10.2009
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+26.10.2009
+20.03.2017
 
 Inkrafttreten
 01.01.2003
@@ -611,6 +715,19 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.01.2013
+01.02.2010
+01.02.2010
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.02.2010
+01.01.2018
 
 Änderung
 aufgehoben
@@ -623,29 +740,19 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-
-Art. 12, Ziff. 5
-
-26.10.2009
-
-01.02.2010
-
 geändert
-
-Art. 12, Ziff. 7.5 26.10.2009
-
-01.02.2010
-
 geändert
-
-Art. 12, Ziff.
-8.6, lit. f
-
-01.02.2010
-
 geändert
-
-26.10.2009
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
 
 Lf. Nr. / Abl.
 786
@@ -657,13 +764,17 @@ Lf. Nr. / Abl.
 786
 786
 786
-1206 / Abl.
-2012, S. 246
-1141 / Abl.
-2009, S. 1428
-1141 / Abl.
-2009, S. 1428
-1141 / Abl.
-2009, S. 1428
-
-11
+1206 / 2012, S. 246
+1141 / 2009, S. 1428
+1141 / 2009, S. 1428
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1141 / 2009, S. 1428
+1334 / 2017, S. 325
