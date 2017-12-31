@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "817.116"
 title: "Verordnung über die Spitalliste"
 lang: "de"
-version: "2016-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/817.116/versions/4552/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/817.116/versions/4662/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16445"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung über die Spitalliste
 
 (SpiVO)
 
-Vom 27.09.2011 (Stand 01.08.2016)
+Vom 27.09.2011 (Stand 01.01.2018)
 
 Der Regierungsrat von Solothurn
 
-gestützt auf Artikel 79 Absatz 2 der Kantonsverfassung (KV) vom 6. Juni 1986[^1] und § 3<sup>bis</sup> des Spitalgesetzes (SpiG) vom 12. Mai 2004[^2]
+gestützt auf Artikel 79 Absatz 2 der Kantonsverfassung (KV) vom 6. Juni 1986[^1] und § 3<sup>bis</sup> des Spitalgesetzes (SpiG) vom 12. Mai 2004[^2]\*
 
 beschliesst:
 
@@ -84,11 +84,30 @@ beschliesst:
 
 ###### § 9 Aus- und Weiterbildung
 
-<sup>1</sup> Die Beteiligung an der Aus- und Weiterbildung der Berufe im Gesundheitswesen wird unter Berücksichtigung der Betriebsgrösse und des medizinischen Angebots des Spitals sowie im Verhältnis zum Bedarf festgelegt.
+<sup>1</sup> …\*
 
-<sup>2</sup> Die Beteiligung kann in Form eigener Aus- und Weiterbildungsplätze, in einem Ausbildungsverbund oder durch finanzielle Abgeltung erfolgen.
+<sup>2</sup> Die Beteiligung kann in Form eigener Aus- und Weiterbildungsplätze, in einem Ausbildungsverbund, bei welchem sich die Aus- und Weiterbildungsplätze im Kanton Solothurn befinden, oder durch Einkauf bei einem anderen Betrieb im Kanton Solothurn erfolgen.\*
 
 <sup>3</sup> Bei der Festlegung des Bedarfs können die Empfehlungen der Berufsverbände berücksichtigt werden.
+
+<sup>4</sup> Aufwendungen im Zusammenhang mit bundesrechtlich geregelten Ausbildungsverpflichtungen können berücksichtigt werden.\*
+
+###### § 9<sup>bis</sup>\* Vollzug und Vollstreckung der Aus- und Weiterbildung
+
+<sup>1</sup> Der Vollzug und die damit verbundene Verfügungskompetenz zur Festlegung und Überprüfung der Aus- und Weiterbildungsverpflichtung werden an die Stiftung OdA Gesundheit und Soziales im Kanton Solothurn (SOdAS) delegiert.
+
+<sup>2</sup> Das Reglement der SOdAS über die Ausbildungsverpflichtung für nicht-universitäre Gesundheitsberufe im Kanton Solothurn wird in der Fassung vom 24. August 2017 für verbindlich erklärt.
+
+###### § 9<sup>ter</sup>\* Mitwirkungspflicht und Datenbearbeitung bei der Aus- und Weiterbildung
+
+<sup>1</sup> Die auf der Spitalliste aufgeführten Spitäler mit innerkantonalem Standort sind verpflichtet, der SOdAS die für den Vollzug der Aus- und Weiterbildungsverpflichtung notwendigen Daten unentgeltlich zur Verfügung zu stellen. Sie haben insbesondere die Vollzeitstellen sowie die Anzahl geleisteter Ausbildungswochen pro Beruf zu melden.
+
+<sup>2</sup> Bei Nichterfüllen der Mitwirkungspflicht trotz Mahnung wird eine Berechnung nach pflichtgemässem Ermessen vorgenommen.
+
+<sup>3</sup> Die SOdAS und das Departement können zur Überprüfung der Angaben der Betriebe insbesondere folgende Daten unentgeltlich beziehen:
+
+- a) von den Spitälern die Stellenpläne inklusive Ausbildungsstellen bzw. -wochen und die anonymisierten Belege über Praktikumszuteilungen von Lernenden bzw. Studierenden ausserkantonaler Bildungsinstitutionen;
+- b) vom Berufsbildungszentrum pro Betrieb die Anzahl Lernender der Sekundarstufe II und die Anzahl Studierender der Tertiärstufe.
 
 ###### § 10 Rechnungslegung und Rechnungskontrolle
 
@@ -149,12 +168,19 @@ GS 2011, 47
 | 09.05.2016 | 01.08.2016 | § 5 Abs. 2, b) | eingefügt | GS 2016, 12 |
 | 09.05.2016 | 01.08.2016 | § 5 Abs. 3 | aufgehoben | GS 2016, 12 |
 | 09.05.2016 | 01.08.2016 | § 5 Abs. 4 | aufgehoben | GS 2016, 12 |
+| 19.09.2017 | 01.01.2018 | Ingress | geändert | GS 2017, 43 |
+| 19.09.2017 | 01.01.2018 | § 9 Abs. 1 | aufgehoben | GS 2017, 43 |
+| 19.09.2017 | 01.01.2018 | § 9 Abs. 2 | geändert | GS 2017, 43 |
+| 19.09.2017 | 01.01.2018 | § 9 Abs. 4 | eingefügt | GS 2017, 43 |
+| 19.09.2017 | 01.01.2018 | § 9<sup>bis</sup> | eingefügt | GS 2017, 43 |
+| 19.09.2017 | 01.01.2018 | § 9<sup>ter</sup> | eingefügt | GS 2017, 43 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.09.2011 | 01.01.2012 | Erstfassung | GS 2011, 47 |
+| Ingress | 19.09.2017 | 01.01.2018 | geändert | GS 2017, 43 |
 | § 4 | 09.05.2016 | 01.08.2016 | Sachüberschrift geändert | GS 2016, 12 |
 | § 4 Abs. 2 | 09.05.2016 | 01.08.2016 | eingefügt | GS 2016, 12 |
 | § 4 Abs. 3 | 09.05.2016 | 01.08.2016 | eingefügt | GS 2016, 12 |
@@ -164,6 +190,11 @@ GS 2011, 47
 | § 5 Abs. 2, b) | 09.05.2016 | 01.08.2016 | eingefügt | GS 2016, 12 |
 | § 5 Abs. 3 | 09.05.2016 | 01.08.2016 | aufgehoben | GS 2016, 12 |
 | § 5 Abs. 4 | 09.05.2016 | 01.08.2016 | aufgehoben | GS 2016, 12 |
+| § 9 Abs. 1 | 19.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 43 |
+| § 9 Abs. 2 | 19.09.2017 | 01.01.2018 | geändert | GS 2017, 43 |
+| § 9 Abs. 4 | 19.09.2017 | 01.01.2018 | eingefügt | GS 2017, 43 |
+| § 9<sup>bis</sup> | 19.09.2017 | 01.01.2018 | eingefügt | GS 2017, 43 |
+| § 9<sup>ter</sup> | 19.09.2017 | 01.01.2018 | eingefügt | GS 2017, 43 |
 
 [^1]: BGS 111.1.
 [^2]: BGS 817.11.
