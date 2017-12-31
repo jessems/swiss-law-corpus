@@ -4,8 +4,8 @@ sr: "812.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/1952/241_241_245"
 title: "Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG)"
 lang: "en"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20170501/en/pdf-a/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20170501-en-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20180101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 Federal Act
 on Narcotics and Psychotropic Substances
 (Narcotics Act, NarcA)1
-of 3 October 1951 (Status as of 1 May 2017)
+of 3 October 1951 (Status as of 1 January 2018)
 
 The Federal Assembly of the Swiss Confederation,
 on the basis of Articles 118 and 123 of the Federal Constitution2,3
@@ -50,37 +50,36 @@ d.
 
 protect public order, safety and security the risks posed by narcotics and psychotropic substances;
 
-e.
-
-combat criminal acts closely connected with narcotics and psychotropic substances.
-
 AS 1952 241
 1
-Title amended by No I of the Federal Act of 24 March 1995, in force since 1 July 1996
+Title amended by No I of the FA of 24 March 1995, in force since 1 July 1996
 (AS 1996 1677; BBl 1994 III 1273).
 2
 SR 101
 3
-Amended by No 7 of the Federal Act of 19 March 2010 on the implementation of Council
-Framework Decision 2008/977/JI on the protection of personal data processed in the
-framework of police and judicial cooperation in criminal matters, in force since
-1 Dec. 2010 (AS 2010 3387; BBl 2009 6749).
+Amended by No 7 of the FA of 19 March 2010 on the implementation of Council Framework Decision 2008/977/JI on the protection of personal data processed in the framework
+of police and judicial cooperation in criminal matters, in force since 1 Dec. 2010
+(AS 2010 3387; BBl 2009 6749).
 4
 BBl 1951 I 829
 5
 Structure of enactment and the numbering of the introductory articles and sections in
-accordance with No I of the Federal Act of 20 March 1975, in force since 1 Aug. 1975
+accordance with No I of the FA of 20 March 1975, in force since 1 Aug. 1975
 (AS 1975 1220; BBl 1973 I 1348).
 6
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
 
 1
 
 812.121
-Art. 1a7
+e.
 
 Therapeutic Products
+
+combat criminal acts closely connected with narcotics and psychotropic substances.
+
+Art. 1a7
 
 Four-pillar policy
 
@@ -150,21 +149,21 @@ e.
 precursors means substances that do not cause dependence, but which may
 be transformed into narcotics or psychotropic substances;
 
-f.
-
-auxiliary chemicals means substances that assist in the production of narcotics and psychotropic substances.
-
-Inserted by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Inserted by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
 SR 812.21
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
 
 812.121
 
 Narcotics. Act
+
+f.
+
+auxiliary chemicals means substances that assist in the production of narcotics and psychotropic substances.
 
 Art. 2a11
 
@@ -207,23 +206,23 @@ Art. 3a18
 17
 18
 
-Inserted by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Inserted by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Inserted by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Amended by No I of the Federal Act of 20 March 1975, in force since 1 Aug. 1975
+Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Amended by No I of the FA of 20 March 1975, in force since 1 Aug. 1975
 (AS 1975 1220; BBl 1973 I 1348).
-Inserted by No I of the Federal Act of 18 Dec. 1968 (AS 1970 9; BBl 1968 I 737). Repealed by No I of the Federal Act of 20 March 2008, with effect from 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Inserted by No I of the Federal Act of 24 March 1995, in force since 1 July 1996
-(AS 1996 1677; BBl 1994 III 1273).
-Inserted by No I of the Federal Act of 24 March 1995 (AS 1996 1677; BBl 1994 III 1273).
-Repealed by No I of the Federal Act of 20 March 2008, with effect from 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+Inserted by No I of the FA of 18 Dec. 1968 (AS 1970 9; BBl 1968 I 737). Repealed by
+No I of the FA of 20 March 2008, with effect from 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Inserted by No I of the FA of 24 March 1995, in force since 1 July 1996 (AS 1996 1677;
+BBl 1994 III 1273).
+Inserted by No I of the FA of 24 March 1995 (AS 1996 1677; BBl 1994 III 1273). Repealed by No I of the FA of 20 March 2008, with effect from 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
 
 3
 
@@ -291,10 +290,10 @@ supervision has breached Article 19a are not obliged to file a criminal complain
 
 4
 
-Inserted by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
 SR 311.0
-Revised by the Drafting Committee on 20 Feb. 2013, published on 4 April 2013
+Corrected by the Drafting Committee on 20 Feb. 2013, published on 4 April 2013
 (AS 2013 973).
 
 812.121
@@ -441,10 +440,18 @@ Promotion of research
 
 The Confederation may in terms of the Federal Research Act of 7 October 198324
 support scientific research in the following fields in particular:
-
 24
 
 6
+
+[AS 1984 28, 1992 1027 Art. 19, 1993 901 Annex No 4 2080 Annex No 9, 1996 99, 2000
+1858, 2003 4265, 2004 4261, 2006 2197 Annex No 39, 2008 433, 2010 651, 2011 4497
+No I 1, 2012 3655 No I 13, 2013 2639. AS 2013 4425 Art. 57 Abs. 1]. See now the FA of
+14 Dec. 2012 on the Promotion of Research and Innovation (SR 420.1).
+
+812.121
+
+Narcotics. Act
 
 a.
 
@@ -453,12 +460,6 @@ the mode of action of substances that induce addiction;
 b.
 
 the causes and effects of disorders associated with addiction;
-
-SR 420.1
-
-812.121
-
-Narcotics. Act
 
 c.
 
@@ -509,24 +510,21 @@ Import, export and transit27
 Agency.28 This shall be granted in accordance with the international agreement. An
 export licence may also be granted even if it is not required under this Act and the
 international agreements but requested by the country of destination.29
-1bis The Federal Council may issue special provisions on the import or export of
-narcotics by travellers suffering from medical conditions. The Agency may process
-sensitive personal data connected with the import or export of narcotics by travellers
 25
 26
 27
 28
 29
 
-Inserted by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Inserted by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Amended by No I of the Federal Act of 20 March 1975, in force since 1 Aug. 1975
+Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Amended by No I of the FA of 20 March 1975, in force since 1 Aug. 1975
 (AS 1975 1220; BBl 1973 I 1348).
 
 7
@@ -535,6 +533,9 @@ Amended by No I of the Federal Act of 20 March 1975, in force since 1 Aug. 1975
 
 Therapeutic Products
 
+1bis The Federal Council may issue special provisions on the import or export of
+narcotics by travellers suffering from medical conditions. The Agency may process
+sensitive personal data connected with the import or export of narcotics by travellers
 suffering from medical conditions, provided this is required by international agreements.30
 2 The supervision of the transit of narcotics shall be carried out by the Customs
 Administration in consultation with the Agency.
@@ -591,27 +592,27 @@ b.
 
 diacetylmorphine and its salts;
 
-c.
-
-hallucinogens such as lysergide (LSD 25);
-
 Inserted by Art. 3 No 9 of the Federal Decree of 17 Dec. 2004 on the Adoption and
 Implementation of the Bilateral Agreements between Switzerland and the EU on the Association to Schengen and Dublin, in force since 12 Dec. 2008 (AS 2008 447 5405
 Art. 1 let. f; BBl 2004 5965).
-Inserted by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Inserted by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
 
 Narcotics. Act
 
+c.
+
 812.121
+
+hallucinogens such as lysergide (LSD 25);
 
 d.36 narcotics containing an effective concentration of cannabinoids.37
 2 …38
@@ -650,28 +651,28 @@ substances mentioned in the paragraphs 1 and 3 are used in control measures.43
 
 43
 
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Amended by No I of the Federal Act of 20 March 1975, in force since 1 Aug. 1975
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Amended by No I of the FA of 20 March 1975, in force since 1 Aug. 1975
 (AS 1975 1220; BBl 1973 I 1348).
-Repealed by No I of the Federal Act of 20 March 1975, with effect from 1 Aug 1975
+Repealed by No I of the FA of 20 March 1975, with effect from 1 Aug 1975
 (AS 1975 1220; BBl 1973 I 1348).
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011
 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011
 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 Inserted by No I of the Federal Decree on the Medical Prescription of Heroin of
-9 Oct. 1998 (AS 1998 2293; BBl 1998 1607). Amended by No I of the Federal Act of
+9 Oct. 1998 (AS 1998 2293; BBl 1998 1607). Amended by No I of the FA of
 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573
 8645).
 Inserted by No I of the Federal Decree on the Medical Prescription of Heroin of
-9 Oct. 1998 (AS 1998 2293; BBl 1998 1607). Amended by No I of the Federal Act of
-20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573
-8645).
+9 Oct. 1998 (AS 1998 2293; BBl 1998 1607). Amended by No I of the FA of
+20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559;
+BBl 2006 8573 8645).
 Inserted by No I of the Federal Decree on the Medical Prescription of Heroin of
-9 Oct. 1998 (AS 1998 2293; BBl 1998 1607). Amended by No I of the Federal Act of
-20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573
-8645).
+9 Oct. 1998 (AS 1998 2293; BBl 1998 1607). Amended by No I of the FA of
+20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559;
+BBl 2006 8573 8645).
 
 9
 
@@ -687,18 +688,19 @@ Medical Professionals
 
 Art. 9
 1 Medical professionals as defined in the therapeutic products legislation45, who
-practise their profession on a self-employed basis in accordance with the Medical
-Professions Act of 23 June 200646, and managers of public or hospital pharmacies
-may acquire, store, use and dispense narcotics without licences. Cantonal provisions
-on direct dispensing by physicians and veterinary surgeons are reserved.47
+carry out their professional activities independently in accordance with the Medical
+Professions Act of 23 June 200646 either as a private business or in the service of the
+cantons or communes and who have the relevant cantonal authorisation, and managers of public or hospital pharmacies may acquire, store, use and dispense narcotics
+without licences; the foregoing does not apply to exceptional licences under Article
+8. Cantonal provisions on direct dispensing by physicians, dentists and veterinary
+surgeons are reserved.47
 2 Authorisation under paragraph 1 is also granted to medical professionals and stu-
 
 dents of medical professions at university level who are authorised by the relevant
 cantonal authority to represent a medical professional in a medical profession at
 university level.48
 2a …49
-3 The Federal Council shall regulate the authorisation of the medical professionals
-who do not practise their profession on a self-employed basis.50
+3 …50
 4 The cantons may limit the authorisation granted to dentists to specific narcotics.
 5 The conditions that apply to foreign sanatoriums in Switzerland shall be regulated
 
@@ -707,9 +709,7 @@ Art. 10
 1 Self-employed physicians and veterinary surgeons as defined in the Medical Pro-
 
 fessions Act of 23 June 200651 are authorised to prescribe narcotics.52
-2 Foreign physicians and veterinary surgeons entitled to practise their professions in
 
-the Swiss border areas under international agreements may use and prescribe the
 44
 
 45
@@ -725,28 +725,31 @@ the Swiss border areas under international agreements may use and prescribe the
 10
 
 Inserted by No I of the Federal Decree on the Medical Prescription of Heroin of
-9 Oct. 1998 (AS 1998 2293; BBl 1998 1607). Repealed by No I of the Federal Act of
-20 March 2008, with effect from 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573
-8645).
+9 Oct. 1998 (AS 1998 2293; BBl 1998 1607). Repealed by No I of the FA of
+20 March 2008, with effect from 1 July 2011 (AS 2009 2623, 2011 2559;
+BBl 2006 8573 8645).
 Medicinal Products Licensing Ordinance of 17 Oct. 2001 (SR 812.212.1)
 SR 811.11
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Inserted by No I of the Federal Act of 18 Dec. 1968 (AS 1970 9 13; BBl 1968 I 737).
-Repealed by No I of the Federal Act of 20 March 2008, with effect from 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+Amended by No II 1 of the FA of 20 March 2015, in force since 1 Jan. 2018
+(AS 2015 5081, 2017 2703; BBl 2013 6205).
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Inserted by No I of the FA of 18 Dec. 1968 (AS 1970 9 13; BBl 1968 I 737). Repealed by
+No I of the FA of 20 March 2008, with effect from 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Repealed by No II 1 of the FA of 20 March 2015, with effect from 1 Jan. 2018
+(AS 2015 5081, 2017 2703; BBl 2013 6205).
 SR 811.11
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
 
 Narcotics. Act
 
 812.121
 
+2 Foreign physicians and veterinary surgeons entitled to practise their professions in
+
+the Swiss border areas under international agreements may use and prescribe the
 narcotics required for doing so; the related prescriptions must be executed by a
 pharmacy in the relevant border area.
 3 The Federal Council shall determine the additional requirements under which a
@@ -782,13 +785,13 @@ In pharmacies, narcotics may only be dispensed to the public on the basis of a p
 56
 57
 
-Inserted by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
 Term: Medicinal Products Licensing Ordinance of 17 Oct. 2001 (SR 812.212.1)
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
 SR 311.0
 
 11
@@ -830,13 +833,13 @@ a limited period or permanently where special circumstances so require.
 
 12
 
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Inserted by No I of the Federal Act of 20 March 1975, in force since 1 Aug. 1975
-(AS 1975 1220; BBl 1973 I 1348).
-Inserted by No I of the Federal Act of 18 Dec. 1968 (AS 1970 9; BBl 1968 I 737).
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Inserted by No I of the FA of 20 March 1975, in force since 1 Aug. 1975 (AS 1975 1220;
+BBl 1973 I 1348).
+Inserted by No I of the FA of 18 Dec. 1968 (AS 1970 9; BBl 1968 I 737). Amended by
+No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559;
+BBl 2006 8573 8645).
 
 812.121
 
@@ -868,7 +871,7 @@ the end of each year on their dealing with narcotics and the stocks that they ho
 
 also report to the Agency annually on the extent the area under cultivation and the
 type and quantity of narcotics obtained, produced and processed.69
-4 The persons entitled under Article 9 to acquire, use or dispense narcotics or the
+4 The persons authorised under Article 9 to acquire, use or dispense narcotics or the
 
 persons responsible for them under Article 14 paragraph 1 must justify the use of the
 narcotics.
@@ -884,23 +887,23 @@ narcotics.
 68
 69
 
-Repealed by No I of the Federal Act of 20 March 2008, with effect from 1 July 2011
+Repealed by No I of the FA of 20 March 2008, with effect from 1 July 2011
 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Repealed by No I of the Federal Act of 20 March 2008, with effect from 1 July 2011
+Repealed by No I of the FA of 20 March 2008, with effect from 1 July 2011
 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Inserted by No I of the Federal Act of 20 March 1975 (AS 1975 1220; BBl 1973 I 1348).
-Repealed by No I of the Federal Act of 20 March 2008, with effect from 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+Inserted by No I of the FA of 20 March 1975 (AS 1975 1220; BBl 1973 I 1348). Repealed
+by No I of the FA of 20 March 2008, with effect from 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
 Term: Medicinal Products Licensing Ordinance of 17 Oct. 2001 (SR 812.212.1)
-Amended by No I of the Federal Act of 18 Dec. 1968, in force since 1. Jan. 1970
-(AS 1970 9 13; BBl 1968 I 737).
+Amended by No I of the FA of 18 Dec. 1968, in force since 1 Jan. 1970 (AS 1970 9 13;
+BBl 1968 I 737).
 Revised by the Federal Assembly Drafting Committee (art. 33 ParlPA; AS 1974 1051).
 Amended by Annex No II 3 of the Therapeutic Products Act of 15 Dec. 2000, in force
-since 1. Jan. 2002 (AS 2001 2790; BBl 1999 3453).
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+since 1 Jan. 2002 (AS 2001 2790; BBl 1999 3453).
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
 
 13
 
@@ -942,10 +945,10 @@ data between federal bodies.
 
 14
 
-Inserted by No I of the Federal Act of 18 Dec. 1968, in force since 1. Jan. 1970
-(AS 1970 9 13; BBl 1968 I 737).
-Amended by No I of the Federal Act of 18 Dec. 1968, in force since 1. Jan. 1970
-(AS 1970 9 13; BBl 1968 I 737).
+Inserted by No I of the FA of 18 Dec. 1968, in force since 1 Jan. 1970 (AS 1970 9 13;
+BBl 1968 I 737).
+Amended by No I of the FA of 18 Dec. 1968, in force since 1 Jan. 1970 (AS 1970 9 13;
+BBl 1968 I 737).
 SR 311.0
 Inserted by Art. 3 No 9 of the Federal Decree of 17 Dec. 2004 on the Adoption and
 Implementation of the Bilateral Agreements between Switzerland and the EU on the Association to Schengen and Dublin, in force since 12 Dec. 2008 (AS 2008 447 5405 Art. 1
@@ -1025,22 +1028,19 @@ is liable to a custodial sentence not exceeding three years or to a monetary pen
 78
 79
 
-Repealed by No 7 of the Federal Act of 19 March 2010 on the implementation of Council
-Framework Decision 2008/977/JI on the protection of personal data processed in the
-framework of police and judicial cooperation in criminal matters, with effect from
-1 Dec. 2010 (AS 2010 3387; BBl 2009 6749).
-Amended by No 7 of the Federal Act of 19 March 2010 on the implementation of Council
-Framework Decision 2008/977/JI on the protection of personal data processed in the
-framework of police and judicial cooperation in criminal matters, in force since
-1 Dec. 2010 (AS 2010 3387; BBl 2009 6749).
-Repealed by No 7 of the Federal Act of 19 March 2010 on the implementation of Council
-Framework Decision 2008/977/JI on the protection of personal data processed in the
-framework of police and judicial cooperation in criminal matters, with effect from
-1 Dec. 2010 (AS 2010 3387; BBl 2009 6749).
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Oct. 2013
-(AS 2013 1451; BBl 2011 8195 8221).
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+Repealed by No 7 of the FA of 19 March 2010 on the implementation of Council Framework Decision 2008/977/JI on the protection of personal data processed in the framework
+of police and judicial cooperation in criminal matters, with effect from 1 Dec. 2010 (AS
+2010 3387; BBl 2009 6749).
+Amended by No 7 of the FA of 19 March 2010 on the implementation of Council Framework Decision 2008/977/JI on the protection of personal data processed in the framework
+of police and judicial cooperation in criminal matters, in force since 1 Dec. 2010 (AS
+2010 3387; BBl 2009 6749).
+Repealed by No 7 of the FA of 19 March 2010 on the implementation of Council Framework Decision 2008/977/JI on the protection of personal data processed in the framework
+of police and judicial cooperation in criminal matters, with effect from 1 Dec. 2010 (AS
+2010 3387; BBl 2009 6749).
+Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Oct. 2013 (AS 2013 1451;
+BBl 2011 8195 8221).
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
 
 15
 
@@ -1103,12 +1103,12 @@ official caution may be issued.
 16
 
 SR 311.0
-Inserted by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Inserted by No I of the Federal Act of 20 March 1975, in force since 1 Aug. 1975
-(AS 1975 1220; BBl 1973 I 1348).
-Term in accordance with Annex No 3 of the Federal Act of 13 Dec. 2002, in force since
-1. Jan. 2007 (AS 2006 3459; BBl 1999 1979). This amendment has been made throughout
+Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Inserted by No I of the FA of 20 March 1975, in force since 1 Aug. 1975 (AS 1975 1220;
+BBl 1973 I 1348).
+Term in accordance with Annex No 3 of the FA of 13 Dec. 2002, in force since
+1 Jan. 2007 (AS 2006 3459; BBl 1999 1979). This amendment has been made throughout
 the text.
 
 Narcotics. Act
@@ -1168,15 +1168,14 @@ is liable to a custodial sentence not exceeding three years or to monetary penal
 89
 
 SR 311.0. Now Art. 60 and 63.
-Inserted by No I of the Federal Act of 20 March 1975 (AS 1975 1220; BBl 1973 I 1348).
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Oct. 2013
-(AS 2013 1451; BBl 2011 8195 8221).
-Inserted by No I of the Federal Act of 20 March 1975, in force since 1 Aug. 1975
-(AS 1975 1220; BBl 1973 I 1348).
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+Inserted by No I of the FA of 20 March 1975 (AS 1975 1220; BBl 1973 I 1348). Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Oct. 2013 (AS 2013 1451;
+BBl 2011 8195 8221).
+Inserted by No I of the FA of 20 March 1975, in force since 1 Aug. 1975 (AS 1975 1220;
+BBl 1973 I 1348).
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
 Term: Medicinal Products Licensing Ordinance of 17 Oct. 2001 (SR 812.212.1)
 
 17
@@ -1210,7 +1209,7 @@ Art. 2291
 Any person who wilfully or negligently:
 a.
 
-fails to fulfil his or her duties of care as a person licensed to deal with narcotics;
+fails to fulfil his or her duties of care as a person authorised to deal with narcotics;
 
 b.
 
@@ -1241,14 +1240,14 @@ offence, even if he or she does not disclose his or her identity and function.93
 
 18
 
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Amended by No I of the Federal Act of 20 March 1975, in force since 1 Aug. 1975
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Amended by No I of the FA of 20 March 1975, in force since 1 Aug. 1975
 (AS 1975 1220; BBl 1973 I 1348).
-Amended by Art. 24 No 2 of the Federal Act of 20 June 2003 on Covert Investigations, in
-force since 1. Jan. 2005 (AS 2004 1409; BBl 1998 4241).
+Amended by Art. 24 No 2 of the FA of 20 June 2003 on Covert Investigations, in force
+since 1 Jan. 2005 (AS 2004 1409; BBl 1998 4241).
 
 Narcotics. Act
 
@@ -1290,18 +1289,18 @@ apply.
 104
 105
 
-Amended by No I of the Federal Act of 20 March 1975, in force since 1 Aug. 1975
+Amended by No I of the FA of 20 March 1975, in force since 1 Aug. 1975
 (AS 1975 1220; BBl 1973 I 1348).
 SR 312.0
 Second sentence amended by Annex 1 No II 27 of the Criminal Procedure Code of
-5 Oct. 2007, in force since 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-Inserted by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Repealed by No I of the Federal Act of 20 March 1975, with effect from 1 Aug. 1975
+5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Repealed by No I of the FA of 20 March 1975, with effect from 1 Aug. 1975
 (AS 1975 1220; BBl 1973 1348).
 SR 311.0
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
 SR 311.0
 SR 817.0
 Amended by Annex No II 4 of the Foodstuffs Act of 20 June 2014, in force since
@@ -1349,30 +1348,6 @@ procedure by fixed penalty.
 account.
 4 When the fixed penalty is imposed, the cannabis product shall be confiscated.
 
-106
-107
-108
-109
-110
-111
-
-20
-
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Oct. 2013
-(AS 2013 1451; BBl 2011 8195 8221).
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-SR 313.0
-Inserted by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-SR 313.0
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Oct. 2013
-(AS 2013 1451; BBl 2011 8195 8221).
-
-812.121
-
-Narcotics. Act
-
 Art. 28c112
 
 Exceptions
@@ -1380,6 +1355,35 @@ Exceptions
 The fixed penalty procedure is not permitted:
 a.113 if in addition to consuming cannabis, the offender commits other offences
 against this Act or other acts at the same time;
+106
+107
+108
+109
+110
+111
+112
+113
+
+20
+
+Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Oct. 2013 (AS 2013 1451;
+BBl 2011 8195 8221).
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+SR 313.0
+Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+SR 313.0
+Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Oct. 2013 (AS 2013 1451;
+BBl 2011 8195 8221).
+Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Oct. 2013 (AS 2013 1451;
+BBl 2011 8195 8221).
+Revised by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA; SR 171.10).
+
+812.121
+
+Narcotics. Act
+
 b.
 
 in the case of offences that were not witnessed by a police officer from a
@@ -1415,12 +1419,6 @@ Forms
 
 1 The receipt for the fixed penalty contains the following details as a minimum:
 
-112
-113
-114
-115
-116
-
 a.
 
 the surname, first name(s) and address of the offender;
@@ -1444,22 +1442,6 @@ the amount of the fixed penalty;
 f.
 
 a description of the cannabis product confiscated;
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Oct. 2013
-(AS 2013 1451; BBl 2011 8195 8221).
-Revised by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA;
-SR 171.10).
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Oct. 2013
-(AS 2013 1451; BBl 2011 8195 8221).
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Oct. 2013
-(AS 2013 1451; BBl 2011 8195 8221).
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Oct. 2013
-(AS 2013 1451; BBl 2011 8195 8221).
-
-21
-
-812.121
-
-Therapeutic Products
 
 g.
 
@@ -1478,6 +1460,21 @@ the surname, first name(s), date of birth, place of origin and place of residenc
 b.
 
 the date on which the notice was issued;
+
+114
+
+Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Oct. 2013 (AS 2013 1451;
+BBl 2011 8195 8221).
+115 Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Oct. 2013 (AS 2013 1451;
+BBl 2011 8195 8221).
+116 Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Oct. 2013 (AS 2013 1451;
+BBl 2011 8195 8221).
+
+21
+
+812.121
+
+Therapeutic Products
 
 c.
 
@@ -1537,31 +1534,34 @@ Refusal of the fixed penalty procedure
 1 The police authorities are required to inform the offender that he or she may refuse
 
 to comply with the fixed penalty procedure.
+2 If the offender refuses the procedure, the ordinary criminal law and the procedural
+
+provisions of the Criminal Procedure Code122 apply.
+
 117
 118
 119
 120
 121
+122
 
 22
 
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Oct. 2013
-(AS 2013 1451; BBl 2011 8195 8221).
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Oct. 2013
-(AS 2013 1451; BBl 2011 8195 8221).
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Oct. 2013
-(AS 2013 1451; BBl 2011 8195 8221).
+Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Oct. 2013 (AS 2013 1451;
+BBl 2011 8195 8221).
+Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Oct. 2013 (AS 2013 1451;
+BBl 2011 8195 8221).
+Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Oct. 2013 (AS 2013 1451;
+BBl 2011 8195 8221).
 Revised by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA; SR 171.10).
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Oct. 2013
-(AS 2013 1451; BBl 2011 8195 8221).
+Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Oct. 2013 (AS 2013 1451;
+BBl 2011 8195 8221).
+SR 312.0
 
 812.121
 
 Narcotics. Act
 
-2 If the offender refuses the procedure, the ordinary criminal law and the procedural
-
-provisions of the Criminal Procedure Code122 apply.
 Art. 28k123
 
 Fixed penalties and ordinary procedure
@@ -1599,16 +1599,17 @@ Federal Assembly on the results and shall submit proposals for further action.
 and coordination office.
 4 The Agency shall submit reports in accordance with the international agreements.
 
-122
-123
+Art. 29b
+1 In relation to combating unauthorised dealing in narcotics, the Federal Office of
 
-SR 312.0
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Oct. 2013
-(AS 2013 1451; BBl 2011 8195 8221).
-124 Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Oct. 2013
-(AS 2013 1451; BBl 2011 8195 8221).
-125 Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+Police acts as a national analysis, coordination and investigation agency in accord123
+
+Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Oct. 2013 (AS 2013 1451;
+BBl 2011 8195 8221).
+124 Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Oct. 2013 (AS 2013 1451;
+BBl 2011 8195 8221).
+125 Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
 
 23
 
@@ -1616,10 +1617,7 @@ Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Oct. 2013
 
 Therapeutic Products
 
-Art. 29b
-1 In relation to combating unauthorised dealing in narcotics, the Federal Office of
-
-Police acts as a national analysis, coordination and investigation agency in accordance with the Federal Act of 7 October 1994126 on the Central Offices of the Federal
+ance with the Federal Act of 7 October 1994126 on the Central Offices of the Federal
 Criminal Police.
 2 It has the following tasks:
 
@@ -1668,6 +1666,7 @@ data. It shall work with the cantons and the international organisations.
 3 The Confederation may delegate to third parties specific tasks of research, infor-
 
 mation and coordination and of monitoring the problems of addiction under paragraphs 1 and 2.
+
 126
 127
 
@@ -1712,7 +1711,7 @@ controls (Art. 16–18);
 
 e.
 
-prosecution (Art. 28) and for revoking the licence to deal in narcotics (Art.
+prosecution (Art. 28) and for revoking authorisation to deal in narcotics (Art.
 12);
 
 f.
@@ -1781,13 +1780,13 @@ Commencement Date: 1 June 1952135
 
 26
 
-Amended by No I of the Federal Act of 20 March 2008, in force since 1 July 2011
+Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623,
+2011 2559; BBl 2006 8573 8645).
+Repealed by No I of the FA of 20 March 2008, with effect from 1 July 2011
 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Repealed by No I of the Federal Act of 20 March 2008, with effect from 1 July 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Repealed by No I of the Federal Act of 20 March 1975, with effect from 1 Aug. 1975
+Repealed by No I of the FA of 20 March 1975, with effect from 1 Aug. 1975
 (AS 1975 1220; BBl 1973 I 1348).
-Repealed by No I of the Federal Act of 20 March 2008, with effect from 1 July 2011
+Repealed by No I of the FA of 20 March 2008, with effect from 1 July 2011
 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 [BS 4 434]
 Federal Council Decree of 4 March 1952
