@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/122234/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/122238/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 betreffend die Einführung des Schweizerischen Zivilgesetzbuches * (EG
 ZGB)
-vom 28.05.1911 (Stand 01.04.2017)
+vom 28.05.1911 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Bern,
 in Vollziehung des Artikels 52 des Schlusstitels des schweizerischen Zivilgesetzbuches1),
@@ -61,7 +61,8 @@ a
 
 1)
 
-Art. 84 ZGB: Aufsicht über die ihrer Bestimmung nach der Gemeinde angehörenden Stiftungen;
+Art. 84 ZGB: Aufsicht über die ihrer Bestimmung nach der Gemeinde
+angehörenden Stiftungen;
 
 SR 210
 * Änderungstabellen am Schluss des Erlasses
@@ -764,7 +765,8 @@ Er führt die Aufsicht über die Durchführung des Inventars und entscheidet unt
 Art. 65
 2.2 Inventaraufnahme
 1
-Der Massaverwalter hat sich die Erbschaft vom Beamten, der die Siegel angelegt hat, übergeben zu lassen und unter Mitwirkung eines Notars, der auf
+Der Massaverwalter hat sich die Erbschaft vom Beamten, der die Siegel
+angelegt hat, übergeben zu lassen und unter Mitwirkung eines Notars, der auf
 den unverbindlichen Vorschlag der Erben durch den Regierungsstatthalter bezeichnet wird, binnen 60 Tagen das Inventar gemäss den gesetzlichen Vorschriften zustande zu bringen.
 2
 
@@ -1324,7 +1326,8 @@ d
 e
 
 f
-g
+g*
+h*
 
 der auf die Grundstücke und Wasserkräfte entfallenden Vermögenssteuer
 der zwei letzten zur Zeit der Konkurseröffnung oder des Verwertungsbegehrens abgelaufenen Steuerjahre und des laufenden Jahres an den der
@@ -1338,7 +1341,10 @@ der zwei letzten zur Zeit der Konkurseröffnung oder des Verwertungsbegehrens ve
 und Boden,
 der Rückforderung von Strukturverbesserungsbeiträgen nach dem Kantonalen Landwirtschaftsgesetz vom 16. Juni 1997 (KLwG) 2),
 der Rückforderung von Beiträgen oder Darlehen nach dem Gesetz vom 7.
-Februar 1978 über die Verbesserung des Wohnungsangebotes 3).
+Februar 1978 über die Verbesserung des Wohnungsangebotes 3),
+seiner Forderungen, die ihm aus der Untersuchung, Überwachung und
+Sanierung eines belasteten Standorts gegenüber den Eigentümerinnen
+und Eigentümern des betroffenen Grundstücks entstehen.
 
 Art. 109a * 3.2 Zu Gunsten der Gemeinden
 1
@@ -1346,8 +1352,6 @@ Zu Gunsten der Gemeinden besteht ohne Eintragung in das Grundbuch ein
 gesetzliches Grundpfandrecht zur Sicherung
 a
 
-b
-c
 1)
 2)
 3)
@@ -1355,8 +1359,6 @@ c
 der auf die Grundstücke und Wasserkräfte entfallenden Vermögenssteuer
 der zwei letzten zur Zeit der Konkurseröffnung oder des Verwertungsbegehrens abgelaufenen Steuerjahre und des laufenden Jahres an den der
 Steuer unterworfenen Grundstücken und Wasserkräften,
-der Grundstückgewinnsteuer am veräusserten Grundstück,
-der Liegenschaftssteuer an der betreffenden Liegenschaft,
 Aufgehoben durch BAG 03–108
 BSG 910.1
 BSG 854.1
@@ -1365,8 +1367,12 @@ BSG 854.1
 
 26
 
+b
+c
 d
 
+der Grundstückgewinnsteuer am veräusserten Grundstück,
+der Liegenschaftssteuer an der betreffenden Liegenschaft,
 der Beiträge der Grundeigentümerinnen und Grundeigentümer an die
 Kosten von Erschliessungsanlagen nach Artikel 115 des Baugesetzes
 vom 9. Juni 1985 (BauG)1) und nach dem vom Grossen Rat gestützt auf
@@ -2956,8 +2962,8 @@ geändert
 geändert
 geändert
 geändert
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -2969,8 +2975,8 @@ geändert
 eingefügt
 geändert
 Titel geändert
-geändert
 Titel geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -3217,8 +3223,8 @@ eingefügt
 geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 
 BAG-Fundstelle
 95-64
@@ -3424,8 +3430,8 @@ geändert
 geändert
 eingefügt
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 geändert
 Titel geändert
 eingefügt
@@ -3689,8 +3695,8 @@ eingefügt
 eingefügt
 Titel geändert
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 geändert
 eingefügt
 
@@ -4135,8 +4141,8 @@ aufgehoben
 aufgehoben
 geändert
 geändert
-geändert
 Titel geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -4153,8 +4159,8 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 eingefügt
 eingefügt
@@ -4453,6 +4459,9 @@ BAG-Fundstelle
 12-47
 
 211.1
+
+50
+
 Beschluss
 01.02.2012
 01.02.2012
@@ -4462,7 +4471,6 @@ Beschluss
 17.03.2014
 09.06.2016
 
-50
 Inkrafttreten
 01.01.2013
 01.01.2013
@@ -4471,6 +4479,12 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.04.2017
+
+22.03.2017
+22.03.2017
+
+01.01.2018
+01.01.2018
 
 Element
 Art. 53
@@ -4481,6 +4495,8 @@ Art. 9 Abs. 1
 Art. 20a Abs. 2, a
 Art. 109a Abs. 1,
 d1
+Art. 109 Abs. 1, g
+Art. 109 Abs. 1, h
 
 Änderung
 aufgehoben
@@ -4499,6 +4515,12 @@ BAG-Fundstelle
 14-70
 14-70
 17-008
+
+geändert
+eingefügt
+
+17-049
+17-049
 
 51
 
@@ -4909,8 +4931,8 @@ eingefügt
 Titel geändert
 eingefügt
 geändert
-geändert
 Titel geändert
+geändert
 eingefügt
 geändert
 Titel geändert
@@ -5951,12 +5973,12 @@ Art. 109
 Art. 109
 Art. 109
 Art. 109
+Art. 109 Abs. 1, g
+Art. 109 Abs. 1, h
 Art. 109a
 Art. 109a Abs. 1,
 d1
 Art. 109b
-Art. 109c
-Art. 109d
 
 211.1
 Beschluss
@@ -5999,6 +6021,8 @@ Beschluss
 11.06.2001
 16.06.2011
 16.06.2011
+22.03.2017
+22.03.2017
 16.06.2011
 09.06.2016
 
@@ -6042,6 +6066,8 @@ Inkrafttreten
 01.01.2002
 01.01.2012
 01.01.2012
+01.01.2018
+01.01.2018
 01.01.2012
 01.04.2017
 
@@ -6085,6 +6111,8 @@ Titel geändert
 geändert
 geändert
 Titel geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -6128,27 +6156,23 @@ BAG-Fundstelle
 01-84
 11-116
 11-116
+17-049
+17-049
 11-116
 17-008
 
 16.06.2011
-16.06.2011
-16.06.2011
 
-01.01.2012
-01.01.2012
 01.01.2012
 
 eingefügt
-eingefügt
-eingefügt
 
-11-116
-11-116
 11-116
 
 211.1
 Element
+Art. 109c
+Art. 109d
 Art. 109e
 Art. 110
 Art. 110 Abs. 1
@@ -6192,11 +6216,11 @@ Art. 124 Abs. 1
 Art. 124 Abs. 1
 Art. 124 Abs. 1
 Art. 124 Abs. 1
-Art. 124 Abs. 2
-Art. 124 Abs. 2
 
 58
 Beschluss
+16.06.2011
+16.06.2011
 16.06.2011
 16.06.2011
 21.06.1995
@@ -6240,10 +6264,10 @@ Beschluss
 20.11.2002
 10.04.2008
 11.06.2009
-14.03.1995
-10.04.2008
 
 Inkrafttreten
+01.01.2012
+01.01.2012
 01.01.2012
 01.01.2012
 01.01.1996
@@ -6287,11 +6311,11 @@ Inkrafttreten
 01.08.2003
 01.01.2009
 01.01.2010
-01.01.1997
-01.01.2009
 
 Änderung
 eingefügt
+eingefügt
+eingefügt
 Titel geändert
 geändert
 geändert
@@ -6334,10 +6358,10 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-eingefügt
 
 BAG-Fundstelle
+11-116
+11-116
 11-116
 11-116
 95-109
@@ -6381,11 +6405,11 @@ BAG-Fundstelle
 03-44
 08-109
 09-148 | 10-5
-95-64
-08-109
 
 59
 Element
+Art. 124 Abs. 2
+Art. 124 Abs. 2
 Art. 124 Abs. 2
 Art. 124 Abs. 3
 Art. 124 Abs. 3
@@ -6429,11 +6453,11 @@ Art. 139
 Art. 139
 Art. 139
 Art. 139 Abs. 1
-Art. 139 Abs. 1
-Art. 139 Abs. 1
 
 211.1
 Beschluss
+14.03.1995
+10.04.2008
 11.06.2009
 07.06.1970
 14.03.1995
@@ -6477,10 +6501,10 @@ Beschluss
 22.11.1989
 10.04.2008
 14.03.1995
-28.03.2006
-21.09.2007
 
 Inkrafttreten
+01.01.1997
+01.01.2009
 01.01.2010
 01.01.1971
 01.01.1997
@@ -6524,10 +6548,10 @@ Inkrafttreten
 01.01.1991
 01.01.2009
 01.01.1997
-01.09.2007
-01.12.2007
 
 Änderung
+aufgehoben
+eingefügt
 geändert
 eingefügt
 aufgehoben
@@ -6570,11 +6594,11 @@ aufgehoben
 geändert
 Titel geändert
 Titel geändert
-geändert
-geändert
 geändert
 
 BAG-Fundstelle
+95-64
+08-109
 09-148 | 10-5
 1970 d 207 | f 218
 95-64
@@ -6618,11 +6642,11 @@ BAG-Fundstelle
 1990 d 38 | f 40
 08-109
 95-64
-08-134 | 07-73
-07-101
 
 211.1
 Element
+Art. 139 Abs. 1
+Art. 139 Abs. 1
 Art. 139 Abs. 2
 Art. 139 Abs. 2
 Art. 139 Abs. 2
@@ -6666,11 +6690,11 @@ Art. 156
 Art. 158
 Art. 158
 Art. 159
-Art. 162 Abs. 3
-Art. 167 Abs. 3
 
 60
 Beschluss
+28.03.2006
+21.09.2007
 14.03.1995
 28.03.2006
 21.09.2007
@@ -6714,10 +6738,10 @@ Beschluss
 14.03.1995
 11.06.2009
 14.03.1995
-28.03.2006
-07.06.1970
 
 Inkrafttreten
+01.09.2007
+01.12.2007
 01.01.1997
 01.09.2007
 01.12.2007
@@ -6761,8 +6785,6 @@ Inkrafttreten
 01.01.1997
 01.01.2010
 01.01.1997
-01.01.2010
-01.01.1971
 
 Änderung
 geändert
@@ -6779,6 +6801,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 eingefügt
@@ -6808,10 +6832,10 @@ aufgehoben
 geändert
 aufgehoben
 aufgehoben
-geändert
-geändert
 
 BAG-Fundstelle
+08-134 | 07-73
+07-101
 95-64
 08-134 | 07-73
 07-101
@@ -6855,11 +6879,11 @@ BAG-Fundstelle
 95-64
 09-148 | 10-5
 95-64
-08-134 | 09-90
-1970 d 207 | f 218
 
 61
 Element
+Art. 162 Abs. 3
+Art. 167 Abs. 3
 Art. 167 Abs. 3
 Art. 170
 Art. 170
@@ -6871,6 +6895,8 @@ Art. 177 Abs. 2
 
 211.1
 Beschluss
+28.03.2006
+07.06.1970
 10.11.1993
 14.03.1995
 28.03.2006
@@ -6881,6 +6907,8 @@ Beschluss
 21.06.1978
 
 Inkrafttreten
+01.01.2010
+01.01.1971
 01.01.1994
 01.01.1997
 01.01.2010
@@ -6894,6 +6922,8 @@ Inkrafttreten
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 Titel geändert
 geändert
@@ -6901,6 +6931,8 @@ aufgehoben
 geändert
 
 BAG-Fundstelle
+08-134 | 09-90
+1970 d 207 | f 218
 1993 d 696 | f 714
 95-64
 08-134 | 09-90
