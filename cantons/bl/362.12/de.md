@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.12"
 title: "Verordnung über die Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/9577/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/9579/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2669"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Prämienverbilligung in der
 Krankenpflegeversicherung
 (Prämienverbilligungsverordnung, PVV)
-Vom 12. November 2002 (Stand 1. Januar 2017)
+Vom 12. November 2002 (Stand 1. Januar 2018)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf die §§ 2 Absatz 1, 8 Absatz 4, 8a Absatz 2, 9 Absatz 5 Buchstabe b, 11 Absatz 3, 13 Absatz 2 sowie 15 Absatz 1 des Einführungsgesetzes
 vom 25. März 19961) zum Bundesgesetz über die Krankenversicherung (EG
@@ -242,12 +242,23 @@ GS 34.0694
 
 Einkommensuntergrenzen für günstige wirtschaftliche Verhältnisse
 1
-Personen, die ein Gesuch nach § 14a stellen, haben Anspruch auf Prämienverbilligung, wenn das massgebende Jahreseinkommen ihrer Eltern höchstens
-um den Faktor 2,75 grösser ist als die anspruchsabschliessende Obergrenze
-des massgebenden Jahreseinkommens der jeweiligen Berechnungseinheit gemäss Dekret über die Einkommensobergrenzen und über den Prozentanteil in
-der Prämienverbilligung1).
+Personen, die ein Gesuch nach § 14a stellen, haben Anspruch auf Prämienverbilligung, wenn das gemäss § 14b ermittelte massgebende Jahreseinkommen ihrer Eltern höchstens um den Faktor 2,75 grösser ist als die anspruchsabschliessende Obergrenze des massgebenden Jahreseinkommens der jeweiligen Berechnungseinheit gemäss Dekret vom 21. September 2006 1) über die
+Einkommensobergrenzen und über den Prozentanteil in der Prämienverbilligung. Vorbehalten bleibt Absatz 1bis. *
+1bis
+Bei Berechnungseinheiten ohne minderjährige Kinder erhöht sich die Einkommensgrenze gemäss Absatz 1 um einen pauschalen Unterhaltszuschlag
+für junge erwachsene Personen, für welche die Eltern Unterhaltsbeiträge leisten und für welche eine Ausbildungszulage nach dem Bundesgesetz vom 24.
+März 20062) über die Familienzulagen ausgerichtet wird. Der Unterhaltszuschlag beträgt: *
+a.
+bei einer jungen erwachsenen Person
+CHF 21‘000;
+b.
+bei 2 jungen erwachsenen Personen
+CHF 37‘000;
+c.
+pro weitere junge erwachsene Person
+zusätzlich jeweils CHF 11‘000.
 2
-Leben die Eltern der gesuchstellenden Person nicht miteinander in ungetrennter Ehe, besteht Anspruch auf Prämienverbilligung, wenn das massgebende Jahreseinkommen beider Elternteile je einzeln die Grenze nach Absatz 1 nicht überschreitet.
+Leben die Eltern der gesuchstellenden Person nicht miteinander in ungetrennter Ehe, besteht Anspruch auf Prämienverbilligung, wenn das massgebende Jahreseinkommen beider Elternteile je einzeln die Grenze nach Absatz 1 oder nach Absatz 1bis nicht überschreitet. Haben beide Elternteile Anspruch auf einen Unterhaltszuschlag gemäss Absatz 1bis, wird dieser demjenigen Elternteil zugerechnet, der überwiegend für den Unterhalt der jungen erwachsenen Person aufkommt. *
 § 15 *
 
 …
@@ -266,9 +277,22 @@ Sie haben im Kalenderjahr, das dem Krankenpflegeversicherungsbeginn
 folgt, erstmals Anspruch auf Prämienverbilligung.
 3
 Der Anspruch erlischt unterjährig auf den Zeitpunkt hin, in dem die Kranken pflegeversicherungsvoraussetzungen nicht mehr erfüllt sind.
-4
+
+1) GS 35.1060, SGS 362.1
+2) SR 836.2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0694
+
+362.12
+
+7
+
 Das massgebende Jahreseinkommen für das Anspruchsjahr entspricht 80%
 des der Kaufkraft im Wohnland angepassten Bruttoeinkommens des vorangehenden Jahres. Im 1. Anspruchsjahr wird das im Jahr des Beginns der Krankenpflegeversicherung erzielte Bruttoeinkommen auf 1 Jahr umgerechnet.
+4
+
 § 17
 Weitere anspruchsberechtigte Personen
 1
@@ -280,20 +304,9 @@ wird für das Anspruchsjahr anhand der rechtskräftigen Steuerveranlagung für
 das Vorjahr ermittelt.
 3
 Die Berechnungseinheit wird analog zu § 9 Absatz 4 EG KVG, jedoch basierend auf den Verhältnissen des Vorjahres bestimmt.
-1) GS 35.1060, SGS 362.1
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0694
-
-362.12
-
-7
-
+4
 Die Auszahlung der Prämienverbilligung ist bis zum Vorliegen rechtskräftiger
 Steuerdaten sistiert.
-4
-
 § 18
 Personen in veränderten Verhältnissen (§ 9a Abs. 1 EG KVG)
 1
@@ -322,6 +335,13 @@ Die Berechnung und Auszahlung der Prämienverbilligung erfolgen gemäss
 
 …
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0694
+
+362.12
+
+8
 § 18b *
 
 …
@@ -335,15 +355,7 @@ Personen, die nicht im Quellensteuerregister erfasst sind oder nach Absatz 1
 kein Gesuchs- oder Antragsformular erhalten haben und im Kanton wohnen
 oder sich aufhalten, können der Ausgleichskasse bis zum 31. Dezember des
 Anspruchsjahres schriftlich ein Gesuch um Prämienverbilligung stellen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0694
-
-362.12
-
-8
-
+3
 Sie haben im dem Zuzugsjahr folgenden Kalenderjahr erstmals Anspruch auf
 Prämienverbilligung.
 4
@@ -352,7 +364,6 @@ des Bruttoeinkommens des Vor-Vorjahres. Im 1. Anspruchsjahr wird das im
 Zuzugsjahr erzielte Bruttoeinkommen auf 1 Jahr umgerechnet.
 5
 Die Berechnungseinheit wird analog zu § 9 Absatz 4 EG KVG1) bestimmt.
-3
 
 5 Schlussbestimmungen
 § 19
@@ -374,21 +385,43 @@ der Verfügung schriftlich und begründet der Ausgleichskasse einzureichen.
 3
 Das Einspracheverfahren ist parteientschädigungs- und kostenlos. Für das
 Verfahren gilt im Weiteren das Verwaltungsverfahrensgesetz 2).
+
+1) GS 32.474, SGS 362
+2) GS 29.677, SGS 175
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0694
+
+362.12
+
+9
+
 § 20
 Aufhebung bisherigen Rechts
 1
 Es werden aufgehoben:
 a.
-die Verordnung vom 3. Oktober 1995 3) über den Vollzug der Prämienverbilligung in der Krankenversicherung (Verordnung I zur Prämienverbilligung),
+die Verordnung vom 3. Oktober 1995 1) über den Vollzug der Prämienverbilligung in der Krankenversicherung (Verordnung I zur Prämienverbilligung),
 b.
-die Verordnung vom 3. Oktober 1995 4) über die Zuständigkeiten beim
+die Verordnung vom 3. Oktober 1995 2) über die Zuständigkeiten beim
 Vollzug der Prämienverbilligung in der Krankenversicherung (Verordnung
 II zur Prämienverbilligung),
 c.
-die Verordnung vom 24. September 1996 5) über den Zahlungsverzug von
+die Verordnung vom 24. September 1996 3) über den Zahlungsverzug von
 Krankenversicherten,
 d.
-die Verordnung vom 7. November 2000 6) über die Richtprämie für die Prämienverbilligung in der Krankenpflegeversicherung,
+die Verordnung vom 7. November 2000 4) über die Richtprämie für die Prämienverbilligung in der Krankenpflegeversicherung,
+e.
+die Verordnung vom 17. Oktober 20005) über die Prämienverbilligung in
+der Krankenversicherung im Jahre 2002,
+f.
+der Regierungsratsbeschluss Nr. 1634 vom 16. Oktober 2001 6) über die
+Anpassung der Krankenversicherungsprämienverbilligung für 2002.
+§ 21
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
 1)
 2)
@@ -397,37 +430,12 @@ die Verordnung vom 7. November 2000 6) über die Richtprämie für die Prämienv
 5)
 6)
 
-GS 32.474, SGS 362
-GS 29.677, SGS 175
 GS 32.257, SGS 362.12
 GS 32.263, SGS 362.13
 GS 32.564, SGS 362.14
 GS 33.1405, SGS 362.15
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0694
-
-9
-
-362.12
-
-e.
-
-die Verordnung vom 17. Oktober 20001) über die Prämienverbilligung in
-der Krankenversicherung im Jahre 2002,
-der Regierungsratsbeschluss Nr. 1634 vom 16. Oktober 2001 2) über die
-Anpassung der Krankenversicherungsprämienverbilligung für 2002.
-
-f.
-
-§ 21
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2003 in Kraft.
-
-1) GS 33.1361, SGS 362.16
-2) Nicht publiziert.
+GS 33.1361, SGS 362.16
+Nicht publiziert.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -995,6 +1003,36 @@ eingefügt
 
 GS 2016.030
 
+19.09.2017
+
+01.01.2018
+
+§ 14c Abs. 1
+
+geändert
+
+GS 2017.049
+
+19.09.2017
+
+01.01.2018
+
+§ 14c Abs. 1bis
+
+eingefügt
+
+GS 2017.049
+
+19.09.2017
+
+01.01.2018
+
+§ 14c Abs. 2
+
+geändert
+
+GS 2017.049
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0694
@@ -1420,6 +1458,36 @@ Publiziert mit
 eingefügt
 
 GS 2014.101
+
+§ 14c Abs. 1
+
+19.09.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.049
+
+§ 14c Abs. 1bis
+
+19.09.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.049
+
+§ 14c Abs. 2
+
+19.09.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.049
 
 § 15
 
