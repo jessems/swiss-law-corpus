@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.11"
 title: "Dienstordnung der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2015-10-01"
-source: "https://www.lexfind.ch/tolv/12842/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/192285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3172"
 format: "pdf"
 ---
@@ -15,9 +15,12 @@ format: "pdf"
 
 Dienstordnung
 der Finanz- und Kirchendirektion
-Vom 21. Dezember 1999 (Stand 1. Oktober 2015)
+Vom 21. Dezember 1999 (Stand 1. Januar 2018)
+
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 6 des Dekrets vom 6. Juni 19831) zum Verwaltungsorganisationsgesetz,
+gestützt auf § 20 Abs. 4 und § 24 des Gesetzes vom 28. September 20171)
+über die Organisation des Regierungsrats und der Verwaltung des Kantons
+Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz BaselLandschaft, RVOG BL), *
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -42,9 +45,7 @@ Beratung der kantonalen Verwaltung in Organisationsfragen,
 Steuerung und Koordination des Versicherungswesen,
 7.
 Verwaltung der Handschin-Stiftung,
-*
-8.
-Zentrale Bewirtschaftung von Verlustscheinen;
+8. * Zentrale Bewirtschaftung von Verlustscheinen;
 b. * Steuerung des Vollzugs der Krankenkassenprämienverbilligung;
 c.
 im Bereich des Personalwesens:
@@ -56,8 +57,7 @@ d.
 im Bereich der Gleichstellung von Frau und Mann:
 1.
 Erarbeitung der Grundsätze für die Gleichstellungspolitik,
-2. * Beratung und Unterstützung der Direktionen, der Gerichte und Dritten beim Vollzug,
-1) SGS 140.1, GS 28.448
+1) SGS 140
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -66,8 +66,8 @@ GS 33.0996
 142.11
 
 2
-3. *
-4. *
+2. *
+
 e. *
 
 f.
@@ -84,8 +84,9 @@ l. *
 m. *
 n. *
 
-Koordination und Monitoring,
-Entwicklung von Programmen und Massnahmen zur Förderung der
+Beratung und Unterstützung der Direktionen, der Gerichte und Dritten beim Vollzug,
+3. * Koordination und Monitoring,
+4. * Entwicklung von Programmen und Massnahmen zur Förderung der
 Gleichstellung durch Dritte;
 im Bereich der Informatik:
 1.
@@ -137,8 +138,6 @@ Koordination und Unterstützung der Medienpolitik;
 im Bereich der Beteiligungen:
 1.
 Steuerung und Koordination des Beteiligungsportfolio,
-2.
-Beratung und Unterstützung des Regierungsrates und der Fachdirektionen;
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -147,10 +146,12 @@ GS 33.0996
 142.11
 
 3
+2.
 o. *
 
 p. *
 
+Beratung und Unterstützung des Regierungsrates und der Fachdirektionen;
 im Bereich des Sammlungs- und Lotteriewesens sowie der Spielautomaten:
 Bewilligungen, Aufsicht und Vollzug.
 im Bereich des Registerwesens:
@@ -162,23 +163,21 @@ Betrieb des kantonalen Personenregisters.
 § 2
 Gliederung
 1
-Die Direktion umfasst folgende Dienststellen:
-a. * Generalsekretariat,
-b.
-Finanzverwaltung,
-c.
-Steuerverwaltung,
-d.
-Personalamt,
-e. * ...
-f.
-Statistisches Amt,
-g. * Kantonales Sozialamt,
-h. * Zentrale Informatik.
+Die Gliederung der Direktion in Dienststellen richtet sich nach § 9 der Verordnung vom 19. Dezember 20171) zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft. *
+a. * …
+b. * …
+c. * …
+d. * …
+e. * …
+f. * …
+g. * …
+h. * …
 2
 Die Direktion umfasst folgende Fachstellen: *
 a. * Unter dem Namen «Gleichstellung für Frauen und Männer Kanton BaselLandschaft» die Fachstelle für Gleichstellung von Frau und Mann;
-b. * ...
+*
+b.
+...
 3
 ... *
 4
@@ -198,10 +197,7 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher führt die Direktion mit
 Hilfe von Leistungsaufträgen.
 2
 Sie bzw. er kann Pflichtenhefte für die Dienstellenleiterinnen und Dienststellenleiter erlassen und den Aufgabenkreis der Dienststellen umschreiben.
-3
-Die Dienststellenleiterinnen und Dienststellenleiter können Pflichtenhefte für
-die Leiterinnen und Leiter der Einheiten erlassen und den Aufgabenkreis der
-Einheiten umschreiben. Pflichtenhefte und Umschreibungen des Aufgabenkreises bedürfen der Genehmigung der Direktion.
+1) SGS 140.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -211,10 +207,14 @@ GS 33.0996
 
 142.11
 
+3
+
+Die Dienststellenleiterinnen und Dienststellenleiter können Pflichtenhefte für
+die Leiterinnen und Leiter der Einheiten erlassen und den Aufgabenkreis der
+Einheiten umschreiben. Pflichtenhefte und Umschreibungen des Aufgabenkreises bedürfen der Genehmigung der Direktion.
+4
 Die Stellvertretung der Direktionsvorsteherin oder des Direktionsvorstehers in
 Verwaltungsbelangen wird von der Generalsekretärin oder dem Generalsekretär wahrgenommen. *
-4
-
 § 4
 Verfügungskompetenz
 1
@@ -234,7 +234,7 @@ Die Direktionsvorsteherin bzw. der Direktionsvorsteher regelt die Kompetenzen be
 § 6
 Anstellungsbehörden *
 1
-Anstellungsbehörden gemäss § 2 Absatz 4 der Verordnung vom 19. Dezember 20001) zum Personalgesetz sind: *
+Anstellungsbehörden gemäss § 2 Abs. 4 der Verordnung vom 19. Dezember 20001) zum Personalgesetz sind: *
 a.
 für die Mitarbeitenden der 2. Führungsstufe: die Generalsekretärin oder
 der Generalsekretär und die Dienststellenleiterin oder der Dienststellenleiter;
@@ -244,17 +244,10 @@ oder der Direktionsvorsteher und die Generalsekretärin oder der Generalsekretä
 c.
 für die übrigen Mitarbeitenden: die Generalsekretärin oder der Generalsekretär und die Dienststellenleiterin oder der Dienststellenleiter oder eine
 von ihr bzw. ihm bestimmte Person der 2. Führungsstufe der Dienststelle;
-*
-d.
-für die Mitarbeitenden an integrativen Arbeitsplätzen: die Dienstellenleiterin oder der Dienststellenleiter des Personalamtes und die Leiterin oder
+d. * für die Mitarbeitenden an integrativen Arbeitsplätzen: die Dienstellenleiterin oder der Dienststellenleiter des Personalamtes und die Leiterin oder
 der Leiter des Aufgabenbereichs integrative Arbeitsplätze;
-e.
-für Personen mit Lehrverträgen: die Leiterin oder der Leiter und eine Mitarbeiterin oder ein Mitarbeiter des Aufgabenbereichs Berufsbildung im
-Generalsekretariat;
-f.
-für die Personen mit Praktikumsverträgen gilt Regelung gemäss Buchstaben b und c.
 
-1) GS 33.1471, SGS 150.11
+1) SGS 150.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -264,11 +257,17 @@ GS 33.0996
 
 142.11
 
+e.
+
+für Personen mit Lehrverträgen: die Leiterin oder der Leiter und eine Mitarbeiterin oder ein Mitarbeiter des Aufgabenbereichs Berufsbildung im
+Generalsekretariat;
+f.
+für die Personen mit Praktikumsverträgen gilt Regelung gemäss Buchstaben b und c.
+2
 Zur 2. Führungsstufe gehören diejenigen Mitarbeitenden, die direkt einer Person unterstellt sind, deren Anstellungsbehörde der Regierungsrat ist. *
 3
 Anstellungsverträge werden in der Regel zuerst durch die Mitarbeiterin oder
 den Mitarbeiter unterzeichnet.
-2
 
 2 Organisation der Dienststellen
 § 7*
@@ -277,9 +276,7 @@ Generalsekretariat
 Das Generalsekretariat ist in folgende Einheiten gegliedert:
 a.
 Stabsaufgaben,
-*
-b.
-…
+b. * …
 c. * …
 d.
 HR-Beratung,
@@ -288,7 +285,7 @@ Stabsstelle Gemeinden.
 § 7a *
 Fachstelle für Gleichstellung von Frau und Mann
 1
-Die Fachstelle für Gleichstellung von Frau und Mann ist dem Generalsekretariat administrativ unterstellt. *
+Die Fachstelle für Gleichstellung von Frau und Mann ist dem Generalsekreta riat administrativ unterstellt. *
 2
 Die Aufgaben der Fachstelle richten sich nach dem Einführungsgesetz vom
 27. November 19971) zum Gleichstellungsgesetz (EG GlG) sowie nach den dazugehörigen Verordnungen. *
@@ -304,9 +301,21 @@ a.
 Zentrales Finanz- und Rechnungswesen,
 b.
 Finanzplanung und Controlling,
-c. * Finanz- und Volkswirtschaft.
+*
+c.
+Finanz- und Volkswirtschaft.
 2
 Die Finanzverwaltung übt die Funktionen der Koordinationsstelle Beteiligungen aus. *
+1) SGS 108
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0996
+
+6
+
+142.11
+
 § 9
 Steuerverwaltung
 1
@@ -315,21 +324,13 @@ a.
 Natürliche Personen 1:
 1.
 Selbständigerwerbende I,
-1) GS 33.0091, SGS 108
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0996
-
-142.11
-
-6
-
 2.
 Selbständigerwerbende II,
 3.
 Unselbständigerwerbende,
-4. * Unselbständigerwerbende/Selbständigerwerbende;
+*
+4.
+Unselbständigerwerbende/Selbständigerwerbende;
 b. * Natürliche Personen 2 (inkl. Verrechnungssteuer);
 c.
 Gemeinden und Einsprachen (inkl. Nach- und Strafsteuern);
@@ -359,8 +360,7 @@ Erlasswesen;
 i.
 Quellensteuer.
 2
-Der Geschäftsleitung sind ein Stab der Geschäftsleitung und der Rechtsdienst
-als Stabsstellen unterstellt. *
+Der Geschäftsleitung sind ein Stab der Geschäftsleitung und der Rechtsdienst als Stabsstellen unterstellt. *
 3
 ... *
 § 10 *
@@ -381,17 +381,16 @@ f.
 Personalrecht,
 g.
 Personalsysteme.
-§ 11 *
-
-…
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0996
 
-7
-
 142.11
+
+7
+§ 11 *
+
+…
 
 § 12 *
 Statistisches Amt
@@ -443,15 +442,6 @@ Infrastructure Management,
 e.
 Customer Services.
 
-3 Schlussbestimmungen
-§ 14
-Änderung bisherigen Rechts
-1
-Die Verordnung vom 17. Januar 1989 1) über die verfahrensleitenden Instanzen im Beschwerdeverfahren wird wie folgt geändert: ... 2)
-
-1) GS 30.6, SGS 175.15
-2) GS 33.1001
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0996
@@ -460,16 +450,23 @@ GS 33.0996
 
 142.11
 
+3 Schlussbestimmungen
+§ 14
+Änderung bisherigen Rechts
+1
+Die Verordnung vom 17. Januar 1989 1) über die verfahrensleitenden Instanzen im Beschwerdeverfahren wird wie folgt geändert: ... 2)
 § 15
 Aufhebung bisherigen Rechts
 1
-Die Dienstordnung vom 23. Oktober 19843) der Finanz- und Kirchendirektion
+Die Dienstordnung vom 23. Oktober 1984 3) der Finanz- und Kirchendirektion
 wird aufgehoben.
 § 16
 Inkrafttreten
 1
 Dieses Dienstordnung tritt am 1. Januar 2000 in Kraft.
 
+1) GS 30.6, SGS 175.15
+2) GS 33.1001
 3) GS 28.718, SGS 142.11
 
 * Änderungstabellen am Schluss des Erlasses
@@ -1128,6 +1125,106 @@ eingefügt
 
 GS 2015.055
 
+19.12.2017
+
+01.01.2018
+
+Ingress
+
+geändert
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1
+
+geändert
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. a.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. b.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. c.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. d.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. e.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. f.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. g.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. h.
+
+aufgehoben
+
+GS 2017.086
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0996
@@ -1156,6 +1253,16 @@ Erlass
 Erstfassung
 
 GS 33.0996
+
+Ingress
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.086
 
 § 1 Abs. 1, lit. a.
 
@@ -1307,6 +1414,16 @@ eingefügt
 
 GS 37.969
 
+§ 2 Abs. 1
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.086
+
 § 2 Abs. 1, lit. a.
 
 20.08.2002
@@ -1317,6 +1434,46 @@ geändert
 
 GS 34.587
 
+§ 2 Abs. 1, lit. a.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 2 Abs. 1, lit. b.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 2 Abs. 1, lit. c.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 2 Abs. 1, lit. d.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
 § 2 Abs. 1, lit. e.
 
 20.08.2002
@@ -1326,6 +1483,26 @@ GS 34.587
 aufgehoben
 
 GS 34.587
+
+§ 2 Abs. 1, lit. e.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 2 Abs. 1, lit. f.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
 
 § 2 Abs. 1, lit. g.
 
@@ -1347,6 +1524,16 @@ geändert
 
 GS 2015.055
 
+§ 2 Abs. 1, lit. g.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
 § 2 Abs. 1, lit. h.
 
 15.09.2015
@@ -1356,6 +1543,16 @@ GS 2015.055
 eingefügt
 
 GS 2015.055
+
+§ 2 Abs. 1, lit. h.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
 
 § 2 Abs. 2
 
@@ -1426,6 +1623,23 @@ GS 34.313
 totalrevidiert
 
 GS 37.238
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0996
+
+142.11
+
+12
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 §6
 
@@ -1526,23 +1740,6 @@ GS 2014.125
 eingefügt
 
 GS 2014.125
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0996
-
-142.11
-
-12
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 7a Abs. 3
 
