@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
 title: "Schweizerische Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)"
 short: "ZPO"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-262-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-262-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ Schweizerische Zivilprozessordnung
 272
 
 (Zivilprozessordnung, ZPO)
-vom 19. Dezember 2008 (Stand am 1. Januar 2017)
+vom 19. Dezember 2008 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 122 Absatz 1 der Bundesverfassung1, nach Einsicht in die
-Botschaft des Bundesrates vom 28. Juni 20062,
+gestützt auf Artikel 122 Absatz 1 der Bundesverfassung1,
+nach Einsicht in die Botschaft des Bundesrates vom 28. Juni 20062,
 beschliesst:
 
 1. Teil: Allgemeine Bestimmungen
@@ -119,7 +119,7 @@ Klagen gegen den Bund;
 
 g.
 
-die Einsetzung eines Sonderprüfers nach Artikel 697b des Obligationenrechts6 (OR);
+die Einsetzung eines Sonderprüfers nach Artikel 697b des Obligationenrechts (OR)6;
 
 h.7 Streitigkeiten nach dem Kollektivanlagengesetz vom 23. Juni 20068, nach
 dem Börsengesetz vom 24. März 19959 und nach dem Finanzmarktinfrastrukturgesetz vom 19. Juni 201510;
@@ -188,7 +188,6 @@ die Parteien im schweizerischen Handelsregister oder in einem vergleichbaren aus
 nur die beklagte Partei im schweizerischen Handelsregister oder in einem
 vergleichbaren ausländischen Register eingetragen, sind aber die übrigen Voraussetzungen erfüllt, so hat die klagende Partei die Wahl zwischen dem Handelsgericht
 und dem ordentlichen Gericht.
-
 4 Die Kantone können das Handelsgericht ausserdem zuständig erklären für:
 
 a.
@@ -242,6 +241,7 @@ Zwingende Zuständigkeit
 1 Ein Gerichtsstand ist nur dann zwingend, wenn es das Gesetz ausdrücklich vor-
 
 schreibt.
+
 2 Von einem zwingenden Gerichtsstand können die Parteien nicht abweichen.
 
 Art. 10
@@ -268,7 +268,7 @@ d.
 
 für Klagen gegen einen Kanton: ein Gericht am Kantonshauptort.
 
-2 Der Wohnsitz bestimmt sich nach dem Zivilgesetzbuch16 (ZGB). Artikel 24 ZGB
+2 Der Wohnsitz bestimmt sich nach dem Zivilgesetzbuch (ZGB)16. Artikel 24 ZGB
 
 ist nicht anwendbar.
 Art. 11
@@ -421,6 +421,7 @@ Eherechtliche Gesuche und Klagen
 1 Für eherechtliche Gesuche und Klagen sowie für Gesuche um Anordnung vor-
 
 sorglicher Massnahmen ist das Gericht am Wohnsitz einer Partei zwingend zuständig.
+
 2 Für Gesuche der Aufsichtsbehörde in Betreibungssachen auf Anordnung der Gü-
 
 tertrennung ist das Gericht am Wohnsitz der Schuldnerin oder des Schuldners zwingend zuständig.
@@ -467,18 +468,16 @@ Parteien zwingend zuständig.
 4. Abschnitt: Erbrecht
 Art. 28
 1 Für erbrechtliche Klagen sowie für Klagen auf güterrechtliche Auseinandersetzung
-
 beim Tod eines Ehegatten, einer eingetragenen Partnerin oder eines eingetragenen
 Partners ist das Gericht am letzten Wohnsitz der Erblasserin oder des Erblassers
 zuständig.
 2 Für Massnahmen im Zusammenhang mit dem Erbgang ist die Behörde am letzten
+
 Wohnsitz der Erblasserin oder des Erblassers zwingend zuständig. Ist der Tod nicht
 am Wohnsitz eingetreten, so macht die Behörde des Sterbeortes derjenigen des
 Wohnortes Mitteilung und trifft die nötigen Massnahmen, um die Vermögenswerte
 am Sterbeort zu sichern.
-3 Selbstständige
-
-Klagen auf erbrechtliche Zuweisung eines landwirtschaftlichen
+3 Selbstständige Klagen auf erbrechtliche Zuweisung eines landwirtschaftlichen
 Gewerbes oder Grundstückes können auch am Ort der gelegenen Sache erhoben
 werden.
 
@@ -509,10 +508,8 @@ Klagen auf Errichtung gesetzlicher Pfandrechte.
 Zivilrechtspflege
 
 2 Andere Klagen, die sich auf Rechte an Grundstücken beziehen, können auch beim
-
 Gericht am Wohnsitz oder Sitz der beklagten Partei erhoben werden.
 3 Bezieht sich eine Klage auf mehrere Grundstücke oder ist das Grundstück in
-
 mehreren Kreisen in das Grundbuch aufgenommen worden, so ist das Gericht an
 dem Ort zuständig, an dem das flächenmässig grösste Grundstück oder der flächenmässig grösste Teil des Grundstücks liegt.
 4 Für
@@ -528,6 +525,7 @@ Bewegliche Sachen
 
 Forderungen, die durch Fahrnispfand gesichert sind, betreffen, ist das Gericht am
 Wohnsitz oder Sitz der beklagten Partei oder am Ort der gelegenen Sache zuständig.
+
 2 Für Angelegenheiten der freiwilligen Gerichtsbarkeit ist das Gericht am Wohnsitz
 
 oder Sitz der gesuchstellenden Partei oder am Ort der gelegenen Sache zwingend
@@ -579,11 +577,12 @@ Arbeitsrecht
 1 Für arbeitsrechtliche Klagen ist das Gericht am Wohnsitz oder Sitz der beklagten
 
 Partei oder an dem Ort, an dem die Arbeitnehmerin oder der Arbeitnehmer gewöhnlich die Arbeit verrichtet, zuständig.
-2 Für Klagen einer stellensuchenden Person sowie einer Arbeitnehmerin oder eines
 
+2 Für Klagen einer stellensuchenden Person sowie einer Arbeitnehmerin oder eines
 Arbeitnehmers, die sich auf das Arbeitsvermittlungsgesetz vom 6. Oktober 198919
 stützen, ist zusätzlich das Gericht am Ort der Geschäftsniederlassung der vermittelnden oder verleihenden Person, mit welcher der Vertrag abgeschlossen wurde,
 zuständig.
+
 Art. 35
 
 Verzicht auf die gesetzlichen Gerichtsstände
@@ -632,9 +631,11 @@ Motorfahrzeug- und Fahrradunfälle
 1 Für Klagen aus Motorfahrzeug- und Fahrradunfällen ist das Gericht am Wohnsitz
 
 oder Sitz der beklagten Partei oder am Unfallort zuständig.
+
 2 Für Klagen gegen das nationale Versicherungsbüro (Art. 74 des Strassenverkehrs-
 
 gesetzes vom 19. Dez. 195820; SVG) oder gegen den nationalen Garantiefonds
+
 19
 20
 
@@ -761,10 +762,10 @@ mit einer Partei oder ihrer Vertretung, befangen sein könnte.
 
 2 Kein Ausstandsgrund für sich allein ist insbesondere die Mitwirkung:
 
+a.
+
 24
 25
-
-a.
 
 beim Entscheid über die unentgeltliche Rechtspflege;
 
@@ -823,9 +824,11 @@ Folgen der Verletzung der Ausstandsvorschriften
 
 gewirkt hat, sind aufzuheben und zu wiederholen, sofern dies eine Partei innert
 zehn Tagen verlangt, nachdem sie vom Ausstandsgrund Kenntnis erhalten hat.
+
 2 Nicht wiederholbare Beweismassnahmen darf das entscheidende Gericht berück-
 
 sichtigen.
+
 3 Wird der Ausstandsgrund erst nach Abschluss des Verfahrens entdeckt, so gelten
 
 die Bestimmungen über die Revision.
@@ -843,6 +846,7 @@ Rechtliches Gehör
 
 1 Die Parteien haben Anspruch auf rechtliches Gehör.
 2 Insbesondere können sie die Akten einsehen und Kopien anfertigen lassen, soweit
+
 keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
 
 12
@@ -858,6 +862,7 @@ Art. 54
 1 Verhandlungen und eine allfällige mündliche Eröffnung des Urteils sind öffentlich.
 
 Die Entscheide werden der Öffentlichkeit zugänglich gemacht.
+
 2 Das kantonale Recht bestimmt, ob die Urteilsberatung öffentlich ist.
 3 Die Öffentlichkeit kann ganz oder teilweise ausgeschlossen werden, wenn es das
 
@@ -893,7 +898,6 @@ Dispositions- und Offizialgrundsatz
 
 verlangt, und nicht weniger, als die Gegenpartei anerkannt hat.
 2 Vorbehalten bleiben gesetzliche Bestimmungen, nach denen das Gericht nicht an
-
 die Parteianträge gebunden ist.
 
 2. Kapitel: Prozessvoraussetzungen
@@ -904,6 +908,7 @@ Grundsatz
 1 Das Gericht tritt auf eine Klage oder auf ein Gesuch ein, sofern die Prozessvoraus-
 
 setzungen erfüllt sind.
+
 2 Prozessvoraussetzungen sind insbesondere:
 
 a.
@@ -1110,7 +1115,6 @@ Notwendige Streitgenossenschaft
 mehrere Personen an einem Rechtsverhältnis beteiligt, über das nur mit
 Wirkung für alle entschieden werden kann, so müssen sie gemeinsam klagen oder
 beklagt werden.
-
 2 Rechtzeitige
 
 Prozesshandlungen eines Streitgenossen wirken auch für säumige
@@ -1177,6 +1181,7 @@ Gesuch
 1 Das Interventionsgesuch enthält den Grund der Intervention und die Bezeichnung
 
 der Partei, zu deren Unterstützung interveniert wird.
+
 2 Das Gericht entscheidet über das Gesuch nach Anhörung der Parteien. Der Ent-
 
 scheid ist mit Beschwerde anfechtbar.
@@ -1188,9 +1193,8 @@ Rechte der intervenierenden Person
 
 handlungen vornehmen, die nach dem Stand des Verfahrens zulässig sind, insbesondere alle Angriffs- und Verteidigungsmittel geltend machen und auch Rechtsmittel
 ergreifen.
-2 Stehen die Prozesshandlungen der intervenierenden Person mit jenen der Haupt-
+2 Stehen die Prozesshandlungen der intervenierenden Person mit jenen der Hauptpartei im Widerspruch, so sind sie im Prozess unbeachtlich.
 
-partei im Widerspruch, so sind sie im Prozess unbeachtlich.
 Art. 77
 
 Wirkungen der Intervention
@@ -1277,7 +1281,6 @@ Verfahren
 Replik im Hauptprozess zu beantragen. Die Rechtsbegehren, welche die streitverkündende Partei gegen die streitberufene Person zu stellen gedenkt, sind zu nennen
 und kurz zu begründen.
 2 Das Gericht gibt der Gegenpartei sowie der streitberufenen Person Gelegenheit zur
-
 Stellungnahme.
 3 Wird die Streitverkündungsklage zugelassen, so bestimmt das Gericht Zeitpunkt
 
@@ -1289,12 +1292,14 @@ Art. 83
 1 Wird das Streitobjekt während des Prozesses veräussert, so kann die Erwerberin
 
 oder der Erwerber an Stelle der veräussernden Partei in den Prozess eintreten.
+
 2 Die eintretende Partei haftet für die gesamten Prozesskosten. Für die bis zum
 
 Parteiwechsel aufgelaufenen Prozesskosten haftet die ausscheidende Partei solidarisch mit.
 3 In begründeten Fällen hat die eintretende Partei auf Verlangen der Gegenpartei für
 
 die Vollstreckung des Entscheides Sicherheit zu leisten.
+
 4 Ohne Veräusserung des Streitobjekts ist ein Parteiwechsel nur mit Zustimmung der
 
 Gegenpartei zulässig; besondere gesetzliche Bestimmungen über die Rechtsnachfolge bleiben vorbehalten.
@@ -1307,6 +1312,7 @@ Leistungsklage
 1 Mit der Leistungsklage verlangt die klagende Partei die Verurteilung der beklagten
 
 Partei zu einem bestimmten Tun, Unterlassen oder Dulden.
+
 2 Wird die Bezahlung eines Geldbetrages verlangt, so ist dieser zu beziffern.
 
 Art. 85
@@ -1318,6 +1324,7 @@ Unbezifferte Forderungsklage
 Beginn des Prozesses zu beziffern, so kann sie eine unbezifferte Forderungsklage
 erheben. Sie muss jedoch einen Mindestwert angeben, der als vorläufiger Streitwert
 gilt.
+
 2 Die Forderung ist zu beziffern, sobald die klagende Partei nach Abschluss des
 
 Beweisverfahrens oder nach Auskunftserteilung durch die beklagte Partei dazu in
@@ -1399,9 +1406,9 @@ Zivilprozessordnung
 272
 
 2 Lautet das Rechtsbegehren nicht auf eine bestimmte Geldsumme, so setzt das
-
 Gericht den Streitwert fest, sofern sich die Parteien darüber nicht einigen oder ihre
 Angaben offensichtlich unrichtig sind.
+
 Art. 92
 
 Wiederkehrende Nutzungen und Leistungen
@@ -1414,12 +1421,11 @@ Art. 93
 
 Streitgenossenschaft und Klagenhäufung
 
-1 Bei einfacher Streitgenossenschaft und Klagenhäufung werden die geltend ge-
+1 Bei einfacher Streitgenossenschaft
 
-machten Ansprüche zusammengerechnet, sofern sie sich nicht gegenseitig ausschliessen.
-2 Bei einfacher Streitgenossenschaft bleibt die Verfahrensart trotz Zusammenrech-
+und Klagenhäufung werden die geltend gemachten Ansprüche zusammengerechnet, sofern sie sich nicht gegenseitig ausschliessen.
+2 Bei einfacher Streitgenossenschaft bleibt die Verfahrensart trotz Zusammenrechnung des Streitwerts erhalten.
 
-nung des Streitwerts erhalten.
 Art. 94
 
 Widerklage
@@ -1554,6 +1560,7 @@ Art und Höhe der Sicherheit
 1 Die Sicherheit kann in bar oder durch Garantie einer in der Schweiz niedergelasse-
 
 nen Bank oder eines zum Geschäftsbetrieb in der Schweiz zugelassenen Versicherungsunternehmens geleistet werden.
+
 2 Das Gericht kann die zu leistende Sicherheit nachträglich erhöhen, herabsetzen
 
 oder aufheben.
@@ -1579,9 +1586,11 @@ Vorschuss für Beweiserhebungen
 1 Jede Partei hat die Auslagen des Gerichts vorzuschiessen, die durch von ihr bean-
 
 tragte Beweiserhebungen veranlasst werden.
+
 2 Beantragen die Parteien dasselbe Beweismittel, so hat jede Partei die Hälfte vorzu-
 
 schiessen.
+
 3 Leistet eine Partei ihren Vorschuss nicht, so kann die andere die Kosten vorschies-
 
 sen; andernfalls unterbleibt die Beweiserhebung. Vorbehalten bleiben Streitigkeiten,
@@ -1602,10 +1611,7 @@ Entscheid über die Prozesskosten
 
 einem Zwischenentscheid (Art. 237) können die bis zu diesem Zeitpunkt
 entstandenen Prozesskosten verteilt werden.
-
-3 Über die Prozesskosten vorsorglicher Massnahmen kann zusammen mit der Haupt-
-
-sache entschieden werden.
+3 Über die Prozesskosten vorsorglicher Massnahmen kann zusammen mit der Hauptsache entschieden werden.
 4 In einem Rückweisungsentscheid kann die obere Instanz die Verteilung der Pro-
 
 zesskosten des Rechtsmittelverfahrens der Vorinstanz überlassen.
@@ -1634,6 +1640,7 @@ Zivilrechtspflege
 2 Hat keine Partei vollständig obsiegt, so werden die Prozesskosten nach dem Aus-
 
 gang des Verfahrens verteilt.
+
 3 Sind am Prozess mehrere Personen als Haupt- oder Nebenparteien beteiligt, so
 
 bestimmt das Gericht ihren Anteil an den Prozesskosten. Es kann auf solidarische
@@ -1674,8 +1681,8 @@ wenn andere besondere Umstände vorliegen, die eine Verteilung nach dem
 Ausgang des Verfahrens als unbillig erscheinen lassen.
 
 2 Das Gericht kann Gerichtskosten, die weder eine Partei noch Dritte veranlasst
-
 haben, aus Billigkeitsgründen dem Kanton auferlegen.
+
 Art. 108
 
 Unnötige Prozesskosten
@@ -1717,7 +1724,9 @@ Zivilprozessordnung
 272
 
 2 Die kostenpflichtige Partei hat der anderen Partei die geleisteten Vorschüsse zu
+
 ersetzen sowie die zugesprochene Parteientschädigung zu bezahlen.
+
 3 Vorbehalten bleiben die Bestimmungen über die unentgeltliche Rechtspflege.
 
 Art. 112
@@ -1726,9 +1735,10 @@ Stundung, Erlass, Verjährung und Verzinsung der Gerichtskosten
 
 1 Gerichtskosten
 
+werden.
+
 können gestundet oder bei dauernder Mittellosigkeit erlassen
 
-werden.
 2 Die Forderungen verjähren zehn Jahre nach Abschluss des Verfahrens.
 3 Der Verzugszins beträgt 5 Prozent.
 
@@ -1891,14 +1901,10 @@ Gesuch und Verfahren
 
 Gesuch um unentgeltliche Rechtspflege kann vor oder nach Eintritt der
 Rechtshängigkeit gestellt werden.
-
-2 Die
-
-gesuchstellende Person hat ihre Einkommens- und Vermögensverhältnisse
+2 Die gesuchstellende Person hat ihre Einkommens- und Vermögensverhältnisse
 darzulegen und sich zur Sache sowie über ihre Beweismittel zu äussern. Sie kann die
 Person der gewünschten Rechtsbeiständin oder des gewünschten Rechtsbeistands im
 Gesuch bezeichnen.
-
 3 Das Gericht entscheidet über das Gesuch im summarischen Verfahren. Die Gegen-
 
 partei kann angehört werden. Sie ist immer anzuhören, wenn die unentgeltliche
@@ -1906,6 +1912,7 @@ Rechtspflege die Leistung der Sicherheit für die Parteientschädigung umfassen 
 4 Die unentgeltliche Rechtspflege kann ausnahmsweise rückwirkend bewilligt wer-
 
 den.
+
 5 Im Rechtsmittelverfahren ist die unentgeltliche Rechtspflege neu zu beantragen.
 6 Ausser bei Bös- oder Mutwilligkeit werden im Verfahren um die unentgeltliche
 
@@ -1947,6 +1954,7 @@ d.
 die unentgeltlich prozessführende Partei hat der Gegenpartei die Parteientschädigung zu bezahlen.
 
 2 Obsiegt die unentgeltlich prozessführende Partei und ist die Parteientschädigung
+
 bei der Gegenpartei nicht oder voraussichtlich nicht einbringlich, so wird die unentgeltliche Rechtsbeiständin oder der unentgeltliche Rechtsbeistand vom Kanton
 angemessen entschädigt. Mit der Zahlung geht der Anspruch auf den Kanton über.
 
@@ -1963,6 +1971,7 @@ Nachzahlung
 1 Eine Partei, der die unentgeltliche Rechtspflege gewährt wurde, ist zur Nachzah-
 
 lung verpflichtet, sobald sie dazu in der Lage ist.
+
 2 Der Anspruch des Kantons verjährt zehn Jahre nach Abschluss des Verfahrens.
 
 9. Titel: Prozessleitung, prozessuales Handeln und Fristen
@@ -1974,10 +1983,10 @@ Grundsätze
 1 Das Gericht leitet den Prozess. Es erlässt die notwendigen prozessleitenden Verfü-
 
 gungen zur zügigen Vorbereitung und Durchführung des Verfahrens.
-2 Die Prozessleitung kann an eines der Gerichtsmitglieder delegiert werden.
-3 Das Gericht kann jederzeit versuchen, eine Einigung zwischen den Parteien her-
 
-beizuführen.
+2 Die Prozessleitung kann an eines der Gerichtsmitglieder delegiert werden.
+3 Das Gericht kann jederzeit versuchen, eine Einigung zwischen den Parteien herbeizuführen.
+
 Art. 125
 
 Vereinfachung des Prozesses
@@ -2007,6 +2016,7 @@ Sistierung des Verfahrens
 
 langt. Das Verfahren kann namentlich sistiert werden, wenn der Entscheid vom
 Ausgang eines anderen Verfahrens abhängig ist.
+
 2 Die Sistierung ist mit Beschwerde anfechtbar.
 
 Art. 127
@@ -2035,6 +2045,7 @@ Verfahrensdisziplin und mutwillige Prozessführung
 wird mit einem Verweis oder einer Ordnungsbusse bis zu 1000 Franken bestraft.
 Das Gericht kann zudem den Ausschluss von der Verhandlung anordnen.
 2 Das Gericht kann zur Durchsetzung seiner Anordnungen die Polizei beiziehen.
+
 3 Bei bös- oder mutwilliger Prozessführung können die Parteien und ihre Vertre-
 
 tungen mit einer Ordnungsbusse bis zu 2000 Franken und bei Wiederholung bis zu
@@ -2054,10 +2065,10 @@ Form
 1 Eingaben sind dem Gericht in Papierform oder elektronisch einzureichen. Sie sind
 
 zu unterzeichnen.
-2 Bei elektronischer Einreichung muss die Eingabe mit einer qualifizierten elektro-
 
-nischen Signatur gemäss Bundesgesetz vom 18. März 201641 über die elektronische
+2 Bei elektronischer Einreichung muss die Eingabe mit einer qualifizierten elektronischen Signatur gemäss Bundesgesetz vom 18. März 201641 über die elektronische
 Signatur versehen werden. Der Bundesrat regelt:
+
 a.
 
 das Format der Eingabe und ihrer Beilagen;
@@ -2098,9 +2109,11 @@ Mangelhafte, querulatorische und rechtsmissbräuchliche Eingaben
 1 Mängel wie fehlende Unterschrift und fehlende Vollmacht sind innert einer ge-
 
 richtlichen Nachfrist zu verbessern. Andernfalls gilt die Eingabe als nicht erfolgt.
+
 2 Gleiches gilt für unleserliche, ungebührliche, unverständliche oder weitschweifige
 
 Eingaben.
+
 3 Querulatorische und rechtsmissbräuchliche Eingaben werden ohne Weiteres zu-
 
 rückgeschickt.
@@ -2164,10 +2177,9 @@ Art. 136
 Zuzustellende Urkunden
 
 Das Gericht stellt den betroffenen Personen insbesondere zu:
+a.
 
 30
-
-a.
 
 Vorladungen;
 
@@ -2196,7 +2208,6 @@ Form
 
 Zustellung von Vorladungen, Verfügungen und Entscheiden erfolgt durch
 eingeschriebene Postsendung oder auf andere Weise gegen Empfangsbestätigung.
-
 2 Sie ist erfolgt, wenn die Sendung von der Adressatin oder vom Adressaten oder
 
 von einer angestellten oder im gleichen Haushalt lebenden, mindestens 16 Jahre
@@ -2296,10 +2307,12 @@ Beginn und Berechnung
 1 Fristen, die durch eine Mitteilung oder den Eintritt eines Ereignisses ausgelöst
 
 werden, beginnen am folgenden Tag zu laufen.
+
 2 Berechnet sich eine Frist nach Monaten, so endet sie im letzten Monat an dem Tag,
 
 der dieselbe Zahl trägt wie der Tag, an dem die Frist zu laufen begann. Fehlt der
 entsprechende Tag, so endet die Frist am letzten Tag des Monats.
+
 3 Fällt der letzte Tag einer Frist auf einen Samstag, einen Sonntag oder einen am
 
 Gerichtsort vom Bundesrecht oder vom kantonalen Recht anerkannten Feiertag, so
@@ -2314,9 +2327,15 @@ zu dessen Handen der Schweizerischen Post oder einer schweizerischen diplomatisc
 2 Bei elektronischer Einreichung ist für die Wahrung einer Frist der Zeitpunkt mass-
 
 gebend, in dem die Quittung ausgestellt wird, die bestätigt, dass alle Schritte abgeschlossen sind, die auf der Seite der Partei für die Übermittlung notwendig sind.44
+
 3 Die Frist für eine Zahlung an das Gericht ist eingehalten, wenn der Betrag spätestens am letzten Tag der Frist zugunsten des Gerichts der Schweizerischen Post
 übergeben oder einem Post- oder Bankkonto in der Schweiz belastet worden ist.
 
+Art. 144
+
+Erstreckung
+
+1 Gesetzliche Fristen können nicht erstreckt werden.
 44
 
 32
@@ -2326,13 +2345,8 @@ Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4651; BBl 2014 1001).
 
 Zivilprozessordnung
 
-Art. 144
-
 272
 
-Erstreckung
-
-1 Gesetzliche Fristen können nicht erstreckt werden.
 2 Gerichtliche Fristen können aus zureichenden Gründen erstreckt werden, wenn das
 
 Gericht vor Fristablauf darum ersucht wird.
@@ -2366,8 +2380,8 @@ das summarische Verfahren.
 
 3 Die Parteien sind auf die Ausnahmen nach Absatz 2 hinzuweisen.
 4 Vorbehalten bleiben die Bestimmungen des SchKG45 über die Betreibungsferien
-und den Rechtsstillstand.
 
+und den Rechtsstillstand.
 Art. 146
 
 Wirkungen des Stillstandes
@@ -2387,9 +2401,11 @@ Säumnis und Säumnisfolgen
 1 Eine Partei ist säumig, wenn sie eine Prozesshandlung nicht fristgerecht vornimmt
 
 oder zu einem Termin nicht erscheint.
+
 2 Das Verfahren wird ohne die versäumte Handlung weitergeführt, sofern das Gesetz
 
 nichts anderes bestimmt.
+
 3 Das Gericht weist die Parteien auf die Säumnisfolgen hin.
 
 Art. 148
@@ -2400,6 +2416,8 @@ Wiederherstellung
 
 zu einem Termin erneut vorladen, wenn die Partei glaubhaft macht, dass sie kein
 oder nur ein leichtes Verschulden trifft.
+2 Das Gesuch ist innert zehn Tagen seit Wegfall des Säumnisgrundes einzureichen.
+
 45
 
 SR 281.1
@@ -2410,7 +2428,6 @@ SR 281.1
 
 Zivilrechtspflege
 
-2 Das Gesuch ist innert zehn Tagen seit Wegfall des Säumnisgrundes einzureichen.
 3 Ist ein Entscheid eröffnet worden, so kann die Wiederherstellung nur innerhalb von
 
 sechs Monaten seit Eintritt der Rechtskraft verlangt werden.
@@ -2443,6 +2460,7 @@ Recht auf Beweis
 1 Jede Partei hat das Recht, dass das Gericht die von ihr form- und fristgerecht
 
 angebotenen tauglichen Beweismittel abnimmt.
+
 2 Rechtswidrig beschaffte Beweismittel werden nur berücksichtigt, wenn das Inte-
 
 resse an der Wahrheitsfindung überwiegt.
@@ -2453,6 +2471,7 @@ Beweiserhebung von Amtes wegen
 1 Das Gericht erhebt von Amtes wegen Beweis, wenn der Sachverhalt von Amtes
 
 wegen festzustellen ist.
+
 2 Es kann von Amtes wegen Beweis erheben, wenn an der Richtigkeit einer nicht
 
 streitigen Tatsache erhebliche Zweifel bestehen.
@@ -2478,9 +2497,11 @@ Beweisabnahme
 1 Die Beweisabnahme kann an eines oder mehrere der Gerichtsmitglieder delegiert
 
 werden.
+
 2 Aus wichtigen Gründen kann eine Partei die Beweisabnahme durch das urteilende
 
 Gericht verlangen.
+
 3 Die Parteien haben das Recht, an der Beweisabnahme teilzunehmen.
 
 Art. 156
@@ -2588,11 +2609,10 @@ würde;
 
 b.
 
-sich wegen Verletzung eines Geheimnisses nach Artikel 321 des Strafgesetzbuchs49 (StGB) strafbar machen würde; ausgenommen sind die Revisorinnen und Revisoren; Artikel 166 Absatz 1 Buchstabe b dritter Teilsatz gilt
+sich wegen Verletzung eines Geheimnisses nach Artikel 321 des Strafgesetzbuchs (StGB)49 strafbar machen würde; ausgenommen sind die Revisorinnen und Revisoren; Artikel 166 Absatz 1 Buchstabe b dritter Teilsatz gilt
 sinngemäss.
 
 2 Die Trägerinnen und Träger anderer gesetzlich geschützter Geheimnisse können
-
 die Mitwirkung verweigern, wenn sie glaubhaft machen, dass das Geheimhaltungsinteresse das Interesse an der Wahrheitsfindung überwiegt.
 
 47
@@ -2699,7 +2719,6 @@ Veröffentlichung von Informationen im redaktionellen Teil eines periodisch
 erscheinenden Mediums befasst.
 
 2 Die Trägerinnen und Träger anderer gesetzlich geschützter Geheimnisse können
-
 die Mitwirkung verweigern, wenn sie glaubhaft machen, dass das Geheimhaltungsinteresse das Interesse an der Wahrheitsfindung überwiegt.
 3 Vorbehalten bleiben die besonderen Bestimmungen des Sozialversicherungsrechts
 
@@ -2727,9 +2746,7 @@ d.
 
 die Prozesskosten auferlegen, die durch die Verweigerung verursacht worden sind.
 
-2 Säumnis der dritten Person hat die gleichen Folgen wie deren unberechtigte Ver-
-
-weigerung der Mitwirkung.
+2 Säumnis der dritten Person hat die gleichen Folgen wie deren unberechtigte Verweigerung der Mitwirkung.
 3 Die dritte Person kann die gerichtliche Anordnung mit Beschwerde anfechten.
 
 3. Kapitel: Beweismittel
@@ -2789,6 +2806,7 @@ Vorladung
 
 1 Zeuginnen und Zeugen werden vom Gericht vorgeladen.
 2 Das Gericht kann den Parteien gestatten, Zeuginnen oder Zeugen ohne Vorladung
+
 mitzubringen.
 3 Die Befragung kann am Aufenthaltsort der Zeugin oder des Zeugen erfolgen. Die
 
@@ -2802,11 +2820,11 @@ Form der Einvernahme
 Vollendung des 14. Altersjahres wird die Zeugin oder der Zeuge zudem auf die
 strafrechtlichen Folgen des falschen Zeugnisses (Art. 307 StGB55) hingewiesen.
 2 Das Gericht befragt jede Zeugin und jeden Zeugen einzeln und in Abwesenheit der
-
 andern; vorbehalten bleibt die Konfrontation.
 3 Das Zeugnis ist frei abzulegen; das Gericht kann die Benützung schriftlicher Un-
 
 terlagen zulassen.
+
 4 Das Gericht schliesst Zeuginnen und Zeugen von der übrigen Verhandlung aus,
 
 solange sie nicht aus dem Zeugenstand entlassen sind.
@@ -2864,9 +2882,7 @@ Protokoll
 Zeugin oder dem Zeugen vorgelesen oder zum Lesen vorgelegt und von der Zeugin
 oder dem Zeugen unterzeichnet. Zu Protokoll genommen werden auch abgelehnte
 Ergänzungsfragen der Parteien, wenn dies eine Partei verlangt.56
-2 Die Aussagen können zusätzlich auf Tonband, auf Video oder mit anderen geeig-
-
-neten technischen Hilfsmitteln aufgezeichnet werden.
+2 Die Aussagen können zusätzlich auf Tonband, auf Video oder mit anderen geeigneten technischen Hilfsmitteln aufgezeichnet werden.
 3 Werden die Aussagen während einer Verhandlung mit technischen Hilfsmitteln
 
 nach Absatz 2 aufgezeichnet, so kann das Gericht oder das einvernehmende Gerichtsmitglied darauf verzichten, der Zeugin oder dem Zeugen das Protokoll vorzulesen oder zum Lesen vorzulegen und von der Zeugin oder dem Zeugen unterzeichnen zu lassen. Die Aufzeichnungen werden zu den Akten genommen und
@@ -2971,14 +2987,15 @@ Rechte und Pflichten der sachverständigen Person
 1 Die sachverständige Person ist zur Wahrheit verpflichtet und hat ihr Gutachten
 
 fristgerecht abzuliefern.
+
 2 Das Gericht weist sie auf die Strafbarkeit eines falschen Gutachtens nach Arti-
 
 kel 307 StGB58 und der Verletzung des Amtsgeheimnisses nach Artikel 320 StGB
 sowie auf die Folgen von Säumnis und mangelhafter Auftragserfüllung hin.
-3 Die
 
-sachverständige Person hat Anspruch auf Entschädigung. Der gerichtliche
+3 Die sachverständige Person hat Anspruch auf Entschädigung. Der gerichtliche
 Entscheid über die Entschädigung ist mit Beschwerde anfechtbar.
+
 Art. 185
 
 Auftrag
@@ -2986,12 +3003,14 @@ Auftrag
 1 Das Gericht instruiert die sachverständige Person und stellt ihr die abzuklärenden
 
 Fragen schriftlich oder mündlich in der Verhandlung.
+
 2 Es gibt den Parteien Gelegenheit, sich zur Fragestellung zu äussern und Ände-
 
 rungs- oder Ergänzungsanträge zu stellen.
-3 Es stellt der sachverständigen Person die notwendigen Akten zur Verfügung und
 
+3 Es stellt der sachverständigen Person die notwendigen Akten zur Verfügung und
 bestimmt eine Frist für die Erstattung des Gutachtens.
+
 Art. 186
 
 Abklärungen der sachverständigen Person
@@ -2999,6 +3018,7 @@ Abklärungen der sachverständigen Person
 1 Die sachverständige Person kann mit Zustimmung des Gerichts eigene Abklärun-
 
 gen vornehmen. Sie hat sie im Gutachten offenzulegen.
+
 2 Das Gericht kann auf Antrag einer Partei oder von Amtes wegen die Abklärungen
 
 nach den Regeln des Beweisverfahrens nochmals vornehmen.
@@ -3015,11 +3035,18 @@ ein mündliches Gutachten ist sinngemäss nach Artikel 176 Protokoll zu
 
 führen.
 3 Sind mehrere sachverständige Personen beauftragt, so erstattet jede von ihnen ein
+
 Gutachten, sofern das Gericht nichts anderes anordnet.
 4 Das Gericht gibt den Parteien Gelegenheit, eine Erläuterung des Gutachtens oder
 
 Ergänzungsfragen zu beantragen.
+Art. 188
 
+Säumnis und Mängel
+
+1 Erstattet die sachverständige Person das Gutachten nicht fristgemäss, so kann das
+
+Gericht den Auftrag widerrufen und eine andere sachverständige Person beauftragen.
 58
 
 42
@@ -3028,15 +3055,8 @@ SR 311.0
 
 Zivilprozessordnung
 
-Art. 188
-
 272
 
-Säumnis und Mängel
-
-1 Erstattet die sachverständige Person das Gutachten nicht fristgemäss, so kann das
-
-Gericht den Auftrag widerrufen und eine andere sachverständige Person beauftragen.
 2 Das Gericht kann ein unvollständiges, unklares oder nicht gehörig begründetes
 
 Gutachten auf Antrag einer Partei oder von Amtes wegen ergänzen und erläutern
@@ -3049,11 +3069,9 @@ Schiedsgutachten
 
 einzuholen.
 2 Für die Form der Vereinbarung gilt Artikel 17 Absatz 2.
-
-3 Das
-
-Schiedsgutachten bindet das Gericht hinsichtlich der darin festgestellten
+3 Das Schiedsgutachten bindet das Gericht hinsichtlich der darin festgestellten
 Tatsachen, wenn:
+
 a.
 
 die Parteien über das Rechtsverhältnis frei verfügen können;
@@ -3082,15 +3100,7 @@ Parteibefragung
 1 Das Gericht kann eine oder beide Parteien zu den rechtserheblichen Tatsachen
 
 befragen.
-2 Die Parteien werden vor der Befragung zur Wahrheit ermahnt und darauf hinge-
-
-wiesen, dass sie mit einer Ordnungsbusse bis zu 2000 Franken und im Wiederholungsfall bis zu 5000 Franken bestraft werden können, wenn sie mutwillig leugnen.
-
-43
-
-272
-
-Zivilrechtspflege
+2 Die Parteien werden vor der Befragung zur Wahrheit ermahnt und darauf hingewiesen, dass sie mit einer Ordnungsbusse bis zu 2000 Franken und im Wiederholungsfall bis zu 5000 Franken bestraft werden können, wenn sie mutwillig leugnen.
 
 Art. 192
 
@@ -3099,9 +3109,21 @@ Beweisaussage
 1 Das Gericht kann eine oder beide Parteien von Amtes wegen zur Beweisaussage
 
 unter Strafdrohung verpflichten.
+
 2 Die Parteien werden vor der Beweisaussage zur Wahrheit ermahnt und auf die
 
 Straffolgen einer Falschaussage hingewiesen (Art. 306 StGB59).
+
+59
+
+SR 311.0
+
+43
+
+272
+
+Zivilrechtspflege
+
 Art. 193
 
 Protokoll
@@ -3130,9 +3152,11 @@ Rechtshilfe
 1 Das Gericht kann um Rechtshilfe ersuchen. Das Rechtshilfegesuch kann in der
 
 Amtssprache des ersuchenden oder des ersuchten Gerichts abgefasst werden.
+
 2 Das ersuchte Gericht informiert das ersuchende Gericht und die Parteien über Ort
 
 und Zeit der Prozesshandlung.
+
 3 Das ersuchte Gericht kann für seine Auslagen Ersatz verlangen.
 
 2. Teil: Besondere Bestimmungen
@@ -3143,24 +3167,16 @@ Art. 197
 Grundsatz
 
 Dem Entscheidverfahren geht ein Schlichtungsversuch vor einer Schlichtungsbehörde voraus.
-59
-60
-
-44
-
-SR 311.0
-Die örtlich zuständige schweizerische Justizbehörde für Rechtshilfeersuchen kann über
-folgende Internetseite ermittelt werden: www.elorge.admin.ch
-
-Zivilprozessordnung
-
 Art. 198
-
-272
 
 Ausnahmen
 
 Das Schlichtungsverfahren entfällt:
+
+60
+
+44
+
 a.
 
 im summarischen Verfahren;
@@ -3169,6 +3185,13 @@ b.
 
 bei Klagen über den Personenstand;
 
+Die örtlich zuständige schweizerische Justizbehörde für Rechtshilfeersuchen kann über
+folgende Internetseite ermittelt werden: www.elorge.admin.ch
+
+Zivilprozessordnung
+
+272
+
 bbis.61 bei Klagen über den Unterhalt des Kindes und weitere Kinderbelange,
 wenn vor der Klage ein Elternteil die Kindesschutzbehörde angerufen hat
 (Art. 298b und 298d ZGB62);
@@ -3176,13 +3199,14 @@ c.
 
 im Scheidungsverfahren;
 
-d.
+d.63
 
-im Verfahren zur Auflösung der eingetragenen Partnerschaft;
+im Verfahren zur Auflösung und zur Ungültigerklärung der eingetragenen
+Partnerschaft;
 
 e.
 
-bei folgenden Klagen aus dem SchKG63:
+bei folgenden Klagen aus dem SchKG64:
 1. Aberkennungsklage (Art. 83 Abs. 2 SchKG),
 2. Feststellungsklage (Art. 85a SchKG),
 3. Widerspruchsklage (Art. 106–109 SchKG),
@@ -3214,20 +3238,19 @@ Verzicht auf das Schlichtungsverfahren
 
 vermögensrechtlichen Streitigkeiten mit einem Streitwert von mindestens
 100 000 Franken können die Parteien gemeinsam auf die Durchführung des Schlichtungsverfahrens verzichten.
-
 2 Die
 
-klagende Partei kann einseitig auf das Schlichtungsverfahren verzichten,
-
 wenn:
+a.
 
 61
 62
 63
+
 64
+65
 
-a.
-
+klagende Partei kann einseitig auf das Schlichtungsverfahren verzichten,
 die beklagte Partei Sitz oder Wohnsitz im Ausland hat;
 
 b.
@@ -3236,11 +3259,14 @@ der Aufenthaltsort der beklagten Partei unbekannt ist;
 
 c.
 
-in Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 199564.
+in Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 199565.
 
 Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft
 seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 SR 210
+Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im
+Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643;
+BBl 2014 8669).
 SR 281.1
 SR 151.1
 
@@ -3257,10 +3283,11 @@ Paritätische Schlichtungsbehörden
 1 Bei Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen besteht
 
 die Schlichtungsbehörde aus einer vorsitzenden Person und einer paritätischen Vertretung.
-2 Bei Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 199565 besteht
+
+2 Bei Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 199566 besteht
+
 die Schlichtungsbehörde aus einer vorsitzenden Person und einer paritätischen
 Vertretung der Arbeitgeber- und Arbeitnehmerseite und des öffentlichen und privaten Bereichs; die Geschlechter müssen paritätisch vertreten sein.
-
 Art. 201
 
 Aufgaben der Schlichtungsbehörde
@@ -3272,9 +3299,7 @@ versöhnen. Dient es der Beilegung des Streites, so können in einen Vergleich a
 ausserhalb des Verfahrens liegende Streitfragen zwischen den Parteien einbezogen
 werden.
 
-2 In
-
-den Angelegenheiten nach Artikel 200 ist die Schlichtungsbehörde auch
+2 In den Angelegenheiten nach Artikel 200 ist die Schlichtungsbehörde auch
 Rechtsberatungsstelle.
 
 2. Kapitel: Schlichtungsverfahren
@@ -3286,6 +3311,7 @@ Einleitung
 
 Formen nach Artikel 130 eingereicht oder mündlich bei der Schlichtungsbehörde zu
 Protokoll gegeben werden.
+
 2 Im Schlichtungsgesuch sind die Gegenpartei, das Rechtsbegehren und der Streit-
 
 gegenstand zu bezeichnen.
@@ -3302,13 +3328,14 @@ Verhandlung
 1 Die Verhandlung hat innert zwei Monaten seit Eingang des Gesuchs oder nach
 
 Abschluss des Schriftenwechsels stattzufinden.
+
 2 Die Schlichtungsbehörde lässt sich allfällige Urkunden vorlegen und kann einen
 
 Augenschein durchführen. Soweit ein Urteilsvorschlag nach Artikel 210 oder ein
 Entscheid nach Artikel 212 in Frage kommt, kann sie auch die übrigen Beweismittel
 abnehmen, wenn dies das Verfahren nicht wesentlich verzögert.
 
-65
+66
 
 46
 
@@ -3322,6 +3349,7 @@ Zivilprozessordnung
 
 kann die Schlichtungsbehörde die Öffentlichkeit ganz oder teilweise zulassen, wenn
 ein öffentliches Interesse besteht.
+
 4 Mit Zustimmung der Parteien kann die Schlichtungsbehörde weitere Verhandlun-
 
 gen durchführen. Das Verfahren ist spätestens nach zwölf Monaten abzuschliessen.
@@ -3333,6 +3361,7 @@ Persönliches Erscheinen
 2 Sie können sich von einer Rechtsbeiständin, einem Rechtsbeistand oder einer Ver-
 
 trauensperson begleiten lassen.
+
 3 Nicht persönlich erscheinen muss und sich vertreten lassen kann, wer:
 
 a.
@@ -3457,7 +3486,6 @@ Eröffnung berechtigt die Klagebewilligung während dreier Monate zur
 Einreichung der Klage beim Gericht.
 
 4 In Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus
-
 landwirtschaftlicher Pacht beträgt die Klagefrist 30 Tage. Vorbehalten bleiben
 weitere besondere gesetzliche und gerichtliche Klagefristen.
 
@@ -3470,11 +3498,11 @@ Urteilsvorschlag
 
 a.
 
-66
+67
 
 48
 
-Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 199566;
+Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 199567;
 
 SR 151.1
 
@@ -3522,6 +3550,7 @@ in den übrigen Fällen: der klagenden Partei.
 
 nicht rechtzeitig eingereicht, so gilt der Urteilsvorschlag als anerkannt und er hat die
 Wirkungen eines rechtskräftigen Entscheides.
+
 4 Die Parteien sind im Urteilsvorschlag auf die Wirkungen nach den Absätzen 1–3
 
 hinzuweisen.
@@ -3542,12 +3571,13 @@ Mediation statt Schlichtungsverfahren
 1 Auf Antrag sämtlicher Parteien tritt eine Mediation an die Stelle des Schlichtungs-
 
 verfahrens.
-2 Der Antrag ist im Schlichtungsgesuch oder an der Schlichtungsverhandlung zu
 
+2 Der Antrag ist im Schlichtungsgesuch oder an der Schlichtungsverhandlung zu
 stellen.
 3 Teilt eine Partei der Schlichtungsbehörde das Scheitern der Mediation mit, so wird
 
 die Klagebewilligung ausgestellt.
+
 49
 
 272
@@ -3575,9 +3605,11 @@ Verhältnis zum gerichtlichen Verfahren
 1 Die Mediation ist von der Schlichtungsbehörde und vom Gericht unabhängig und
 
 vertraulich.
+
 2 Die Aussagen der Parteien dürfen im gerichtlichen Verfahren nicht verwendet
 
 werden.
+
 Art. 217
 
 Genehmigung einer Vereinbarung
@@ -3592,7 +3624,7 @@ Kosten der Mediation
 1 Die Parteien tragen die Kosten der Mediation.
 2 In kindesrechtlichen Angelegenheiten haben die Parteien Anspruch auf eine unent-
 
-geltliche Mediation, wenn:67
+geltliche Mediation, wenn:68
 a.
 
 ihnen die erforderlichen Mittel fehlen; und
@@ -3608,7 +3640,7 @@ das Gericht die Durchführung einer Mediation empfiehlt.
 Art. 219
 Die Bestimmungen dieses Titels gelten für das ordentliche Verfahren sowie sinngemäss für sämtliche anderen Verfahren, soweit das Gesetz nichts anderes bestimmt.
 
-67
+68
 
 50
 
@@ -3723,6 +3755,7 @@ beurteilen ist.
 
 so hat dieses beide Klagen dem Gericht mit der höheren sachlichen Zuständigkeit zu
 überweisen.
+
 3 Wird Widerklage erhoben, so setzt das Gericht der klagenden Partei eine Frist zur
 
 schriftlichen Antwort. Widerklage auf Widerklage ist unzulässig.
@@ -3740,6 +3773,7 @@ Instruktionsverhandlung
 2 Die Instruktionsverhandlung dient der freien Erörterung des Streitgegenstandes,
 
 der Ergänzung des Sachverhaltes, dem Versuch einer Einigung und der Vorbereitung der Hauptverhandlung.
+
 3 Das Gericht kann Beweise abnehmen.
 
 Art. 227
@@ -3751,7 +3785,8 @@ Klageänderung
 gleichen Verfahrensart zu beurteilen ist und:
 a.
 
-mit dem bisherigen Anspruch in einem sachlichen Zusammenhang steht; oder
+mit dem bisherigen Anspruch in einem sachlichen Zusammenhang steht;
+oder
 
 b.
 
@@ -3772,6 +3807,7 @@ Erste Parteivorträge
 1 Nach der Eröffnung der Hauptverhandlung stellen die Parteien ihre Anträge und
 
 begründen sie.
+
 2 Das Gericht gibt ihnen Gelegenheit zu Replik und Duplik.
 
 52
@@ -3788,10 +3824,7 @@ Neue Tatsachen und Beweismittel
 
 der Hauptverhandlung werden neue Tatsachen und Beweismittel nur noch
 berücksichtigt, wenn sie ohne Verzug vorgebracht werden und:
-a.
-
-erst nach Abschluss des Schriftenwechsels oder nach der letzten Instruktionsverhandlung entstanden oder gefunden worden sind (echte Noven); oder
-
+a.69 erst nach Abschluss des Schriftenwechsels oder nach der letzten Instruktionsverhandlung entstanden sind (echte Noven); oder
 b.
 
 bereits vor Abschluss des Schriftenwechsels oder vor der letzten Instruktionsverhandlung vorhanden waren, aber trotz zumutbarer Sorgfalt nicht
@@ -3800,6 +3833,7 @@ vorher vorgebracht werden konnten (unechte Noven).
 2 Hat weder ein zweiter Schriftenwechsel noch eine Instruktionsverhandlung statt-
 
 gefunden, so können neue Tatsachen und Beweismittel zu Beginn der Hauptverhandlung unbeschränkt vorgebracht werden.
+
 3 Hat das Gericht den Sachverhalt von Amtes wegen abzuklären, so berücksichtigt
 
 es neue Tatsachen und Beweismittel bis zur Urteilsberatung.
@@ -3813,10 +3847,7 @@ a.
 
 die Voraussetzungen nach Artikel 227 Absatz 1 gegeben sind; und
 
-b.
-
-sie zudem auf neuen Tatsachen und Beweismitteln beruht.
-
+b.70 sie auf neuen Tatsachen oder Beweismitteln beruht.
 2 Artikel 227 Absätze 2 und 3 ist anwendbar.
 
 Art. 231
@@ -3841,13 +3872,16 @@ Art. 233
 Verzicht auf die Hauptverhandlung
 
 Die Parteien können gemeinsam auf die Durchführung der Hauptverhandlung verzichten.
-Art. 234
+69
 
-Säumnis an der Hauptverhandlung
+70
 
-1 Bei Säumnis einer Partei berücksichtigt das Gericht die Eingaben, die nach Mass-
-
-gabe dieses Gesetzes eingereicht worden sind. Im Übrigen kann es seinem Entscheid
+Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im
+Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643;
+BBl 2014 8669).
+Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im
+Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643;
+BBl 2014 8669).
 
 53
 
@@ -3855,8 +3889,16 @@ gabe dieses Gesetzes eingereicht worden sind. Im Übrigen kann es seinem Entsche
 
 Zivilrechtspflege
 
+Art. 234
+
+Säumnis an der Hauptverhandlung
+
+1 Bei Säumnis einer Partei berücksichtigt das Gericht die Eingaben, die nach Mass-
+
+gabe dieses Gesetzes eingereicht worden sind. Im Übrigen kann es seinem Entscheid
 unter Vorbehalt von Artikel 153 die Akten sowie die Vorbringen der anwesenden
 Partei zu Grunde legen.
+
 2 Bei Säumnis beider Parteien wird das Verfahren als gegenstandslos abgeschrieben.
 
 Die Gerichtskosten werden den Parteien je zur Hälfte auferlegt.
@@ -3893,6 +3935,7 @@ die Unterschrift der protokollführenden Person.
 
 lieren, soweit sie nicht in den Schriftsätzen der Parteien enthalten sind. Sie können
 zusätzlich auf Tonband, auf Video oder mit anderen geeigneten technischen Hilfsmitteln aufgezeichnet werden.
+
 3 Über Gesuche um Protokollberichtigung entscheidet das Gericht.
 
 5. Kapitel: Entscheid
@@ -3903,30 +3946,29 @@ Endentscheid
 1 Ist das Verfahren spruchreif, so wird es durch Sach- oder Nichteintretensentscheid
 
 beendet.
+
 2 Das Gericht urteilt durch Mehrheitsentscheid.
 3 Auf Antrag der obsiegenden Partei ordnet es Vollstreckungsmassnahmen an.
 
 Art. 237
+1 Das
 
 Zwischenentscheid
 
-1 Das
-
 Gericht kann einen Zwischenentscheid treffen, wenn durch abweichende
 oberinstanzliche Beurteilung sofort ein Endentscheid herbeigeführt und so ein bedeutender Zeit- oder Kostenaufwand gespart werden kann.
-
-2 Der
-
-Zwischenentscheid ist selbstständig anzufechten; eine spätere Anfechtung
-zusammen mit dem Endentscheid ist ausgeschlossen.
 
 54
 
 Zivilprozessordnung
 
-Art. 238
-
 272
+
+2 Der
+
+Zwischenentscheid ist selbstständig anzufechten; eine spätere Anfechtung
+zusammen mit dem Endentscheid ist ausgeschlossen.
+Art. 238
 
 Inhalt
 
@@ -3985,16 +4027,25 @@ schriftliche Begründung ist nachzuliefern, wenn eine Partei dies innert
 zehn Tagen seit der Eröffnung des Entscheides verlangt. Wird keine Begründung
 verlangt, so gilt dies als Verzicht auf die Anfechtung des Entscheides mit Berufung
 oder Beschwerde.
-
 3 Vorbehalten bleiben die Bestimmungen des Bundesgerichtsgesetzes vom 17. Juni
 
-200568 über die Eröffnung von Entscheiden, die an das Bundesgericht weitergezogen werden können.
+200571 über die Eröffnung von Entscheiden, die an das Bundesgericht weitergezogen werden können.
 Art. 240
 
 Mitteilung und Veröffentlichung des Entscheides
 
 Sieht das Gesetz es vor oder dient es der Vollstreckung, so wird der Entscheid
 Behörden und betroffenen Dritten mitgeteilt oder veröffentlicht.
+
+71
+
+SR 173.110
+
+55
+
+272
+
+Zivilrechtspflege
 
 6. Kapitel: Beendigung des Verfahrens ohne Entscheid
 Art. 241
@@ -4005,19 +4056,10 @@ Vergleich, Klageanerkennung, Klagerückzug
 
 zu Protokoll gegeben, so haben die Parteien das Protokoll zu unterzeichnen.
 
-68
-
-SR 173.110
-
-55
-
-272
-
-Zivilrechtspflege
-
 2 Ein Vergleich, eine Klageanerkennung oder ein Klagerückzug hat die Wirkung
 
 eines rechtskräftigen Entscheides.
+
 3 Das Gericht schreibt das Verfahren ab.
 
 Art. 242
@@ -4035,16 +4077,15 @@ Geltungsbereich
 
 vereinfachte Verfahren gilt für vermögensrechtliche Streitigkeiten bis zu
 einem Streitwert von 30 000 Franken.
-
 2 Es gilt ohne Rücksicht auf den Streitwert für Streitigkeiten:
 
 a.
 
-nach dem Gleichstellungsgesetz vom 24. März 199569;
+nach dem Gleichstellungsgesetz vom 24. März 199572;
 
 b.
 
-wegen Gewalt, Drohung oder Nachstellungen nach Artikel 28b ZGB70;
+wegen Gewalt, Drohung oder Nachstellungen nach Artikel 28b ZGB73;
 
 c.
 
@@ -4055,35 +4096,45 @@ oder die Erstreckung des Miet- oder Pachtverhältnisses betroffen ist;
 d.
 
 zur Durchsetzung des Auskunftsrechts nach dem Bundesgesetz vom 19. Juni
-199271 über den Datenschutz;
+199274 über den Datenschutz;
 
 e.
 
-nach dem Mitwirkungsgesetz vom 17. Dezember 199372;
+nach dem Mitwirkungsgesetz vom 17. Dezember 199375;
 
 f.
 
-aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 199473 über die Krankenversicherung.
+aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 199476 über die Krankenversicherung.
 
 3 Es findet keine Anwendung in Streitigkeiten vor der einzigen kantonalen Instanz
 
 nach den Artikeln 5 und 8 und vor dem Handelsgericht nach Artikel 6.
+
+72
+73
+74
+75
+76
+
+56
+
+SR 151.1
+SR 210
+SR 235.1
+SR 822.14
+SR 832.10
+
+Zivilprozessordnung
+
 Art. 244
+
+272
 
 Vereinfachte Klage
 
 1 Die Klage kann in den Formen nach Artikel 130 eingereicht oder mündlich bei
 
 Gericht zu Protokoll gegeben werden. Sie enthält:
-
-69
-70
-71
-72
-73
-
-56
-
 a.
 
 die Bezeichnung der Parteien;
@@ -4095,13 +4146,6 @@ das Rechtsbegehren;
 c.
 
 die Bezeichnung des Streitgegenstandes;
-SR 151.1
-SR 210
-SR 235.1
-SR 822.14
-SR 832.10
-
-Zivilprozessordnung
 
 d.
 
@@ -4110,8 +4154,6 @@ wenn nötig die Angabe des Streitwertes;
 e.
 
 das Datum und die Unterschrift.
-
-272
 
 2 Eine Begründung der Klage ist nicht erforderlich.
 3 Als Beilagen sind einzureichen:
@@ -4135,6 +4177,7 @@ Vorladung zur Verhandlung und Stellungnahme
 1 Enthält die Klage keine Begründung, so stellt das Gericht sie der beklagten Partei
 
 zu und lädt die Parteien zugleich zur Verhandlung vor.
+
 2 Enthält die Klage eine Begründung, so setzt das Gericht der beklagten Partei
 
 zunächst eine Frist zur schriftlichen Stellungnahme.
@@ -4145,6 +4188,7 @@ Prozessleitende Verfügungen
 1 Das Gericht trifft die notwendigen Verfügungen, damit die Streitsache möglichst
 
 am ersten Termin erledigt werden kann.
+
 2 Erfordern es die Verhältnisse, so kann das Gericht einen Schriftenwechsel anord-
 
 nen und Instruktionsverhandlungen durchführen.
@@ -4167,6 +4211,12 @@ bis zu einem Streitwert von 30 000 Franken:
 1. in den übrigen Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus landwirtschaftlicher Pacht,
 2. in den übrigen arbeitsrechtlichen Streitigkeiten.
 
+57
+
+272
+
+Zivilrechtspflege
+
 5. Titel: Summarisches Verfahren
 1. Kapitel: Geltungsbereich
 Art. 248
@@ -4177,11 +4227,6 @@ Das summarische Verfahren ist anwendbar:
 a.
 
 in den vom Gesetz bestimmten Fällen;
-57
-
-272
-
-Zivilrechtspflege
 
 b.
 
@@ -4204,16 +4249,17 @@ Art. 249
 Zivilgesetzbuch
 
 Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
-a.74 Personenrecht:
+a.77 Personenrecht:
 1. Fristansetzung zur Genehmigung von Rechtsgeschäften einer minderjährigen Person oder einer Person unter umfassender Beistandschaft
-(Art. 19a ZGB),
+(Art. 19a ZGB78),
 2. Anspruch auf Gegendarstellung (Art. 28l ZGB),
 3. Verschollenerklärung (Art. 35–38 ZGB),
 4. Bereinigung einer Eintragung im Zivilstandsregister (Art. 42 ZGB);
-b.75 …
+b.79 …
 
-74
-75
+77
+78
+79
 
 58
 
@@ -4235,16 +4281,10 @@ Sache bei Miteigentum (Art. 647 Abs. 2 Ziff. 1 ZGB),
 Ersitzung (Art. 662 ZGB),
 3. Aufhebung der Einsprache gegen die Verfügungen über ein Stockwerk
 (Art. 712c Abs. 3 ZGB),
-4. Ernennung und Abberufung des Verwalters bei Stockwerkeigentum
-(Art. 712q und 712r ZGB),
-5. vorläufige Eintragung gesetzlicher Grundpfandrechte (Art. 712i, 779d,
-779k und 837–839 ZGB),
-6. Fristansetzung zur Sicherstellung bei Nutzniessung und Entzug des Besitzes (Art. 760 und 762 ZGB),
-7. Anordnung der Schuldenliquidation des Nutzniessungsvermögens
-(Art. 766 ZGB),
 
 Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739;
 BBl 2006 7221; AS 2011 725; BBl 2006 7001).
+SR 210
 Aufgehoben durch Anhang 2 Ziff. 3, mit Wirkung seit 1. Jan. 2013 (AS 2010 1739;
 BBl 2006 7221; AS 2011 725; BBl 2006 7001).
 
@@ -4252,13 +4292,20 @@ Zivilprozessordnung
 
 272
 
-8.
+4.
 
-Massnahmen zu Gunsten des Pfandgläubigers zur Sicherung des
+Ernennung und Abberufung des Verwalters bei Stockwerkeigentum
+(Art. 712q und 712r ZGB),
+5. vorläufige Eintragung gesetzlicher Grundpfandrechte (Art. 712i, 779d,
+779k und 837–839 ZGB),
+6. Fristansetzung zur Sicherstellung bei Nutzniessung und Entzug des Besitzes (Art. 760 und 762 ZGB),
+7. Anordnung der Schuldenliquidation des Nutzniessungsvermögens
+(Art. 766 ZGB),
+8. Massnahmen zu Gunsten des Pfandgläubigers zur Sicherung des
 Grundpfands (Art. 808 Abs. 1 und 2 sowie Art. 809–811 ZGB),
-9.76 Anordnung über die Stellvertretung bei Schuldbrief (Art. 850 Abs. 3
+9.80 Anordnung über die Stellvertretung bei Schuldbrief (Art. 850 Abs. 3
 ZGB),
-10.77 Kraftloserklärung von Schuldbrief (Art. 856 und 865 ZGB),
+10.81 Kraftloserklärung von Schuldbrief (Art. 856 und 865 ZGB),
 11. Vormerkung von Verfügungsbeschränkungen und vorläufigen Eintragungen im Streitfall (Art. 960 Abs. 1 Ziff. 1, 961 Abs. 1 Ziff. 1 und 966
 Abs. 2 ZGB).
 Art. 250
@@ -4267,22 +4314,22 @@ Obligationenrecht
 
 Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
 
-76
-77
-78
-79
+80
+81
+82
+83
 
 a.
 
 Allgemeiner Teil:
 1. gerichtliche Hinterlegung einer erloschenen Vollmacht (Art. 36 Abs. 1
-OR78),
+OR82),
 2. Ansetzung einer angemessenen Frist zur Sicherstellung (Art. 83 Abs. 2
 OR),
 3. Hinterlegung und Verkauf der geschuldeten Sache bei Gläubigerverzug
 (Art. 92 Abs. 2 und 93 Abs. 2 OR),
 4. Ermächtigung zur Ersatzvornahme (Art. 98 OR),
-5. Ansetzung einer Frist zur Vertragserfüllung (Art. 107 Abs. 179 OR),
+5. Ansetzung einer Frist zur Vertragserfüllung (Art. 107 Abs. 183 OR),
 6. Hinterlegung eines streitigen Betrages (Art. 168 Abs. 1 OR);
 
 b.
@@ -4294,12 +4341,6 @@ und 322c Abs. 2 OR),
 (Art. 337a OR),
 3. Ansetzung einer Frist bei vertragswidriger Ausführung eines Werkes
 (Art. 366 Abs. 2 OR),
-4. Bezeichnung einer sachverständigen Person zur Prüfung eines Werkes
-(Art. 367 OR),
-5. Ansetzung einer Frist zur Herstellung der neuen Auflage eines literarischen oder künstlerischen Werkes (Art. 383 Abs. 3 OR),
-6. Herausgabe der beim Sequester hinterlegten Sache (Art. 480 OR),
-7. Beurteilung der Pfanddeckung bei Solidarbürgschaft (Art. 496 Abs. 2
-OR),
 
 Fassung gemäss Ziff. II 3 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere
 Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
@@ -4314,17 +4355,28 @@ Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 1
 
 Zivilrechtspflege
 
+4.
+5.
+6.
+7.
 8.
 9.
+c.
 
-80
+84
+
+85
 
 60
 
+Bezeichnung einer sachverständigen Person zur Prüfung eines Werkes
+(Art. 367 OR),
+Ansetzung einer Frist zur Herstellung der neuen Auflage eines literarischen oder künstlerischen Werkes (Art. 383 Abs. 3 OR),
+Herausgabe der beim Sequester hinterlegten Sache (Art. 480 OR),
+Beurteilung der Pfanddeckung bei Solidarbürgschaft (Art. 496 Abs. 2
+OR),
 Einstellung der Betreibung gegen den Bürgen bei Leistung von Realsicherheit (Art. 501 Abs. 2 OR),
 Sicherstellung durch den Hauptschuldner und Befreiung von der Bürgschaft (Art. 506 OR);
-
-c.
 
 Gesellschaftsrecht:
 1. vorläufiger Entzug der Vertretungsbefugnis (Art. 565 Abs. 2, 603 und
@@ -4338,42 +4390,43 @@ von Grundstücken (Art. 585 Abs. 3 und 619 OR),
 5. Bezeichnung der sachverständigen Person zur Prüfung der Gewinn- und
 Verlustrechnung und der Bilanz der Kommanditgesellschaft (Art. 600
 Abs. 3 OR),
-6. Ansetzung einer Frist bei ungenügender Anzahl von Mitgliedern oder
-bei Fehlen von notwendigen Organen (Art. 731b, 819 und 908 OR),
-7. Anordnung der Auskunftserteilung an Aktionäre und Gläubiger einer
+6.84 Ansetzung einer Frist bei ungenügender Anzahl von Mitgliedern oder
+bei Fehlen von notwendigen Organen (Art. 731b, 819, 908 und 941a
+OR),
+7.85 Anordnung der Auskunftserteilung an Aktionäre und Gläubiger einer
 Aktiengesellschaft, an Mitglieder einer Gesellschaft mit beschränkter
-Haftung und an Genossenschafter (Art. 697 Abs. 4, 697h Abs. 280, 802
-Abs. 4 und 857 Abs. 3 OR),
+Haftung und an Genossenschafter (Art. 697 Abs. 4, 802 Abs. 4, 857
+Abs. 3 und 958e OR),
 8. Sonderprüfung bei der Aktiengesellschaft (Art. 697a–697g OR),
 9. Einberufung der Generalversammlung einer Aktiengesellschaft oder einer
 Genossenschaft, Traktandierung eines Verhandlungsgegenstandes und
 Einberufung der Gesellschafterversammlung einer Gesellschaft mit beschränkter Haftung (Art. 699 Abs. 4, 805 Abs. 5 Ziff. 2 und 881 Abs. 3
 OR),
+
+Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im
+Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643;
+BBl 2014 8669).
+Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im
+Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643;
+BBl 2014 8669).
+
+Zivilprozessordnung
+
+272
+
 10. Bezeichnung einer Vertretung der Gesellschaft oder der Genossenschaft
 bei Anfechtung von Generalversammlungsbeschlüssen durch die Verwaltung (Art. 706a Abs. 2, 808c und 891 Abs. 1 OR),
 11. Ernennung und Abberufung der Revisionsstelle (Art. 731b OR),
 12. Hinterlegung von Forderungsbeiträgen bei der Liquidation (Art. 744,
 770, 826 Abs. 2 und 913 OR),
-13. Abberufung der Verwaltung und Kontrollstelle der Genossenschaft
-(Art. 890 Abs. 2 OR);
-
+13.86Abberufung der Verwaltung und der Revisionsstelle der Genossenschaft (Art. 890 Abs. 2 OR);
 d.
 
-Wertpapierrecht
+Wertpapierrecht:
 1. Kraftloserklärung von Wertpapieren (Art. 981 OR),
 2. Verbot der Bezahlung eines Wechsels und Hinterlegung des Wechselbetrages (Art. 1072 OR),
-
-Dieser Art. ist aufgehoben. Siehe heute: Art. 958e Abs. 2 OR.
-
-Zivilprozessordnung
-
-3.
-4.
-
-272
-
-Erlöschen einer Vollmacht, welche die Gläubigerversammlung bei Anleihensobligationen einer Vertretung erteilt hat (Art. 1162 Abs. 4 OR),
-Einberufung einer Gläubigerversammlung auf Gesuch der Anleihensgläubiger (Art. 1165 Abs. 3 und 4 OR).
+3. Erlöschen einer Vollmacht, welche die Gläubigerversammlung bei Anleihensobligationen einer Vertretung erteilt hat (Art. 1162 Abs. 4 OR),
+4. Einberufung einer Gläubigerversammlung auf Gesuch der Anleihensgläubiger (Art. 1165 Abs. 3 und 4 OR).
 
 Art. 251
 
@@ -4388,7 +4441,7 @@ Entscheide, die vom Rechtsöffnungs-, Konkurs-, Arrest- und Nachlassgericht getr
 b.
 
 Bewilligung des nachträglichen Rechtsvorschlages (Art. 77 Abs. 3
-SchKG81) und des Rechtsvorschlages in der Wechselbetreibung (Art. 181
+SchKG87) und des Rechtsvorschlages in der Wechselbetreibung (Art. 181
 SchKG);
 
 c.
@@ -4412,6 +4465,22 @@ Gesuch
 2 Das Gesuch ist in den Formen nach Artikel 130 zu stellen; in einfachen oder drin-
 
 genden Fällen kann es mündlich beim Gericht zu Protokoll gegeben werden.
+
+86
+
+87
+
+Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im
+Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643;
+BBl 2014 8669).
+SR 281.1
+
+61
+
+272
+
+Zivilrechtspflege
+
 Art. 253
 
 Stellungnahme
@@ -4425,8 +4494,6 @@ Beweismittel
 1 Beweis ist durch Urkunden zu erbringen.
 2 Andere Beweismittel sind nur zulässig, wenn:
 
-81
-
 a.
 
 sie das Verfahren nicht wesentlich verzögern;
@@ -4438,14 +4505,6 @@ es der Verfahrenszweck erfordert; oder
 c.
 
 das Gericht den Sachverhalt von Amtes wegen festzustellen hat.
-
-SR 281.1
-
-61
-
-272
-
-Zivilrechtspflege
 
 Art. 255
 
@@ -4490,6 +4549,12 @@ grundsatz unterliegt.
 
 such nicht ein.
 
+62
+
+Zivilprozessordnung
+
+272
+
 4. Kapitel: Gerichtliches Verbot
 Art. 258
 
@@ -4507,14 +4572,7 @@ Art. 259
 Bekanntmachung
 
 Das Verbot ist öffentlich bekannt zu machen und auf dem Grundstück an gut sichtbarer Stelle anzubringen.
-
-62
-
-Zivilprozessordnung
-
 Art. 260
-
-272
 
 Einsprache
 
@@ -4522,9 +4580,7 @@ Einsprache
 
 machung und Anbringung auf dem Grundstück beim Gericht Einsprache zu erheben.
 Die Einsprache bedarf keiner Begründung.
-2 Die Einsprache macht das Verbot gegenüber der einsprechenden Person unwirk-
-
-sam. Zur Durchsetzung des Verbotes ist beim Gericht Klage einzureichen.
+2 Die Einsprache macht das Verbot gegenüber der einsprechenden Person unwirksam. Zur Durchsetzung des Verbotes ist beim Gericht Klage einzureichen.
 
 5. Kapitel: Vorsorgliche Massnahmen und Schutzschrift
 1. Abschnitt: Vorsorgliche Massnahmen
@@ -4545,8 +4601,9 @@ b.
 ihr aus der Verletzung ein nicht leicht wieder gutzumachender Nachteil
 droht.
 
-2 Leistet die Gegenpartei angemessene Sicherheit, so kann das Gericht von vorsorglichen Massnahmen absehen.
+2 Leistet die Gegenpartei angemessene Sicherheit, so kann das Gericht von vorsorg-
 
+lichen Massnahmen absehen.
 Art. 262
 
 Inhalt
@@ -4560,6 +4617,11 @@ ein Verbot;
 b.
 
 eine Anordnung zur Beseitigung eines rechtswidrigen Zustands;
+63
+
+272
+
+Zivilrechtspflege
 
 c.
 
@@ -4588,17 +4650,13 @@ Sicherheitsleistung und Schadenersatz
 1 Ist ein Schaden für die Gegenpartei zu befürchten, so kann das Gericht die Anord-
 
 nung vorsorglicher Massnahmen von der Leistung einer Sicherheit durch die gesuchstellende Partei abhängig machen.
-63
-
-272
-
-Zivilrechtspflege
 
 2 Die gesuchstellende Partei haftet für den aus einer ungerechtfertigten vorsorglichen
 
 Massnahme erwachsenen Schaden. Beweist sie jedoch, dass sie ihr Gesuch in guten
 Treuen gestellt hat, so kann das Gericht die Ersatzpflicht herabsetzen oder gänzlich
 von ihr entbinden.
+
 3 Eine geleistete Sicherheit ist freizugeben, wenn feststeht, dass keine Schaden-
 
 ersatzklage erhoben wird; bei Ungewissheit setzt das Gericht eine Frist zur Klage.
@@ -4616,14 +4674,17 @@ anordnen.
 
 unverzüglich stattzufinden hat, oder setzt der Gegenpartei eine Frist zur schriftlichen
 Stellungnahme. Nach Anhörung der Gegenpartei entscheidet das Gericht unverzüglich über das Gesuch.
-3 Das Gericht kann die gesuchstellende Partei von Amtes wegen zu einer vorgän-
 
-gigen Sicherheitsleistung verpflichten.
+3 Das Gericht kann die gesuchstellende Partei von Amtes wegen zu einer vorgängigen Sicherheitsleistung verpflichten.
+
 Art. 266
 
 Massnahmen gegen Medien
 
 Gegen periodisch erscheinende Medien darf das Gericht eine vorsorgliche Massnahme nur anordnen, wenn:
+
+64
+
 a.
 
 die drohende Rechtsverletzung der gesuchstellenden Partei einen besonders
@@ -4637,7 +4698,11 @@ c.
 
 die Massnahme nicht unverhältnismässig erscheint.
 
+Zivilprozessordnung
+
 Art. 267
+
+272
 
 Vollstreckung
 
@@ -4650,44 +4715,58 @@ Art. 268
 1 Haben sich die Umstände geändert oder erweisen sich vorsorgliche Massnahmen
 
 nachträglich als ungerechtfertigt, so können sie geändert oder aufgehoben werden.
+
 2 Mit Rechtskraft des Entscheides in der Hauptsache fallen die Massnahmen von
 
 Gesetzes wegen dahin. Das Gericht kann die Weitergeltung anordnen, wenn es der
 Vollstreckung dient oder das Gesetz dies vorsieht.
-
-64
-
-Zivilprozessordnung
-
 Art. 269
-
-272
 
 Vorbehalt
 
 Vorbehalten bleiben die Bestimmungen:
 a.
 
-des SchKG82 über sichernde Massnahmen bei der Vollstreckung von Geldforderungen;
+des SchKG88 über sichernde Massnahmen bei der Vollstreckung von Geldforderungen;
 
 b.
 
-des ZGB83 über die erbrechtlichen Sicherungsmassregeln;
+des ZGB89 über die erbrechtlichen Sicherungsmassregeln;
 
 c.
 
-des Patentgesetzes vom 25. Juni 195484 über die Klage auf Lizenzerteilung.
+des Patentgesetzes vom 25. Juni 195490 über die Klage auf Lizenzerteilung.
 
 2. Abschnitt: Schutzschrift
 Art. 270
 1 Wer Grund zur Annahme hat, dass gegen ihn ohne vorgängige Anhörung die
 
-Anordnung einer superprovisorischen Massnahme, eines Arrests nach den Artikeln 271–281 SchKG85 oder einer anderen Massnahme beantragt wird, kann seinen
-Standpunkt vorsorglich in einer Schutzschrift darlegen.86
+Anordnung einer superprovisorischen Massnahme, eines Arrests nach den Artikeln 271–281 SchKG91 oder einer anderen Massnahme beantragt wird, kann seinen
+Standpunkt vorsorglich in einer Schutzschrift darlegen.92
+
 2 Die Schutzschrift wird der Gegenpartei nur mitgeteilt, wenn diese das entspre-
 
 chende Verfahren einleitet.
 3 Die Schutzschrift ist sechs Monate nach Einreichung nicht mehr zu beachten.
+
+88
+89
+90
+91
+92
+
+SR 281.1
+SR 210
+SR 232.14
+SR 281.1
+Fassung gemäss Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung
+des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+
+65
+
+272
+
+Zivilrechtspflege
 
 6. Titel: Besondere eherechtliche Verfahren
 1. Kapitel: Angelegenheiten des summarischen Verfahrens
@@ -4697,17 +4776,9 @@ Geltungsbereich
 
 Das summarische Verfahren ist unter Vorbehalt der Artikel 272 und 273 anwendbar
 für Massnahmen zum Schutz der ehelichen Gemeinschaft, insbesondere für:
-
-82
-83
-84
-85
-86
-87
-
 a.
 
-die Massnahmen nach den Artikeln 172–179 ZGB87;
+die Massnahmen nach den Artikeln 172–179 ZGB93;
 
 b.
 
@@ -4722,20 +4793,6 @@ Familie (Art. 169 Abs. 2 ZGB);
 d.
 
 die Auskunftspflicht der Ehegatten über Einkommen, Vermögen und Schulden (Art. 170 Abs. 2 ZGB);
-
-SR 281.1
-SR 210
-SR 232.14
-SR 281.1
-Fassung gemäss Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung
-des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-SR 210
-
-65
-
-272
-
-Zivilrechtspflege
 
 e.
 
@@ -4777,7 +4834,18 @@ ist.
 2 Die Parteien müssen persönlich erscheinen, sofern das Gericht sie nicht wegen
 
 Krankheit, Alter oder anderen wichtigen Gründen dispensiert.
+
 3 Das Gericht versucht, zwischen den Parteien eine Einigung herbeizuführen.
+
+93
+
+66
+
+SR 210
+
+Zivilprozessordnung
+
+272
 
 2. Kapitel: Scheidungsverfahren
 1. Abschnitt: Allgemeine Bestimmungen
@@ -4798,15 +4866,10 @@ Vorsorgliche Massnahmen
 1 Das Gericht trifft die nötigen vorsorglichen Massnahmen. Die Bestimmungen über
 
 die Massnahmen zum Schutz der ehelichen Gemeinschaft sind sinngemäss anwendbar.
-66
-
-Zivilprozessordnung
-
-272
-
 2 Massnahmen, die das Eheschutzgericht angeordnet hat, dauern weiter. Für die
 
 Aufhebung oder die Änderung ist das Scheidungsgericht zuständig.
+
 3 Das Gericht kann vorsorgliche Massnahmen auch dann anordnen, wenn die Ehe
 
 aufgelöst ist, das Verfahren über die Scheidungsfolgen aber andauert.
@@ -4817,6 +4880,7 @@ Feststellung des Sachverhalts
 1 Für die güterrechtliche Auseinandersetzung und den nachehelichen Unterhalt gilt
 
 der Verhandlungsgrundsatz.
+
 2 Stellt das Gericht fest, dass für die Beurteilung von vermögensrechtlichen Schei-
 
 dungsfolgen notwendige Urkunden fehlen, so fordert es die Parteien auf, diese
@@ -4840,29 +4904,6 @@ unangemessen ist; vorbehalten bleiben die Bestimmungen über die berufliche Vors
 2 Die Vereinbarung ist erst rechtsgültig, wenn das Gericht sie genehmigt hat. Sie ist
 
 in das Dispositiv des Entscheids aufzunehmen.
-Art. 280
-
-Vereinbarung über die berufliche Vorsorge
-
-1 Das Gericht genehmigt eine Vereinbarung über den Ausgleich der Ansprüche aus
-
-der beruflichen Vorsorge, wenn:88
-a.89 die Ehegatten sich über den Ausgleich und dessen Durchführung geeinigt
-haben;
-b.90 die Ehegatten eine Bestätigung der beteiligten Einrichtungen der beruflichen
-Vorsorge über die Durchführbarkeit der getroffenen Regelung und die Höhe
-der Guthaben oder der Renten vorlegen; und
-
-88
-89
-90
-
-Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei
-Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei
-Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei
-Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
 
 67
 
@@ -4870,6 +4911,19 @@ Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
 
 Zivilrechtspflege
 
+Art. 280
+
+Vereinbarung über die berufliche Vorsorge
+
+1 Das Gericht genehmigt eine Vereinbarung über den Ausgleich der Ansprüche aus
+
+der beruflichen Vorsorge, wenn:94
+
+a.95 die Ehegatten sich über den Ausgleich und dessen Durchführung geeinigt
+haben;
+b.96 die Ehegatten eine Bestätigung der beteiligten Einrichtungen der beruflichen
+Vorsorge über die Durchführbarkeit der getroffenen Regelung und die Höhe
+der Guthaben oder der Renten vorlegen; und
 c.
 
 das Gericht sich davon überzeugt hat, dass die Vereinbarung dem Gesetz
@@ -4881,25 +4935,52 @@ Gericht teilt den beteiligten Einrichtungen den rechtskräftigen Entscheid
 bezüglich der sie betreffenden Punkte unter Einschluss der nötigen Angaben für die
 Überweisung des vereinbarten Betrages mit. Der Entscheid ist für die Einrichtungen
 verbindlich.
-
 3 Weichen die Ehegatten in einer Vereinbarung von der hälftigen Teilung ab oder
 
 verzichten sie darin auf den Vorsorgeausgleich, so prüft das Gericht von Amtes
-wegen, ob eine angemessene Alters- und Invalidenvorsorge gewährleistet bleibt.91
+wegen, ob eine angemessene Alters- und Invalidenvorsorge gewährleistet bleibt.97
 Art. 281
 
-Fehlende Einigung über den Vorsorgeausgleich92
+Fehlende Einigung über den Vorsorgeausgleich98
 
 1 Kommt keine Vereinbarung zustande, stehen jedoch die massgeblichen Guthaben
-
-und Renten fest, so entscheidet das Gericht nach den Vorschriften des ZGB93 und
-des Freizügigkeitsgesetzes vom 17. Dezember 199394 (FZG) über das Teilungsverhältnis (Art. 122–124e ZGB in Verbindung mit den Art. 22–22f FZG), legt den zu
-überweisenden Betrag fest und holt bei den beteiligten Einrichtungen der beruflichen Vorsorge unter Ansetzung einer Frist die Bestätigung über die Durchführbarkeit der in Aussicht genommenen Regelung ein.95
+und Renten fest, so entscheidet das Gericht nach den Vorschriften des ZGB99 und
+des Freizügigkeitsgesetzes vom 17. Dezember 1993100 (FZG) über das Teilungsverhältnis (Art. 122–124e ZGB in Verbindung mit den Art. 22–22f FZG), legt den zu
+überweisenden Betrag fest und holt bei den beteiligten Einrichtungen der beruflichen Vorsorge unter Ansetzung einer Frist die Bestätigung über die Durchführbarkeit der in Aussicht genommenen Regelung ein.101
 2 Artikel 280 Absatz 2 gilt sinngemäss.
 3 In den übrigen Fällen, in denen keine Vereinbarung zustande kommt, überweist
+das Gericht bei Rechtskraft des Entscheides über das Teilungsverhältnis die Streit-
 
-das Gericht bei Rechtskraft des Entscheides über das Teilungsverhältnis die Streitsache von Amtes wegen dem nach dem FZG zuständigen Gericht und teilt diesem
-insbesondere mit:96
+94
+
+Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei
+Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+95
+Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei
+Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+96
+Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei
+Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+97
+Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei
+Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+98
+Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei
+Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+99
+SR 210
+100 SR 831.42
+101 Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei
+Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+
+68
+
+Zivilprozessordnung
+
+272
+
+sache von Amtes wegen dem nach dem FZG zuständigen Gericht und teilt diesem
+insbesondere mit:102
 a.
 
 den Entscheid über das Teilungsverhältnis;
@@ -4908,40 +4989,9 @@ b.
 
 das Datum der Eheschliessung und das Datum der Ehescheidung;
 
-c.97 die Einrichtungen der beruflichen Vorsorge, bei denen den Ehegatten voraussichtlich Guthaben zustehen, und die Höhe dieser Guthaben;
-d.98 die Einrichtungen der beruflichen Vorsorge, die den Ehegatten Renten ausrichten, die Höhe dieser Renten und die zugesprochenen Rentenanteile.
-
-91
-92
-93
-94
-95
-96
-97
-98
-
-68
-
-Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei
-Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei
-Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-SR 210
-SR 831.42
-Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei
-Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei
-Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei
-Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei
-Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-
-Zivilprozessordnung
-
+c.103 die Einrichtungen der beruflichen Vorsorge, bei denen den Ehegatten voraussichtlich Guthaben zustehen, und die Höhe dieser Guthaben;
+d.104 die Einrichtungen der beruflichen Vorsorge, die den Ehegatten Renten ausrichten, die Höhe dieser Renten und die zugesprochenen Rentenanteile.
 Art. 282
-
-272
 
 Unterhaltsbeiträge
 
@@ -4979,34 +5029,19 @@ Einheit des Entscheids
 
 rates Verfahren verwiesen werden.
 3 Der Ausgleich von Ansprüchen aus der beruflichen Vorsorge kann gesamthaft in
-
 ein separates Verfahren verwiesen werden, wenn Vorsorgeansprüche im Ausland
 betroffen sind und über deren Ausgleich eine Entscheidung im betreffenden Staat
 erwirkt werden kann. Das Gericht kann das separate Verfahren aussetzen, bis die
-ausländische Entscheidung vorliegt; es kann bereits das Teilungsverhältnis festlegen.99
-Art. 284
+ausländische Entscheidung vorliegt; es kann bereits das Teilungsverhältnis festlegen.105
+102
 
-Änderung rechtskräftig entschiedener Scheidungsfolgen
-
-1 Die
-
-Voraussetzungen und die sachliche Zuständigkeit für eine Änderung des
-Entscheids richten sich nach den Artikeln 124e Absatz 2, 129 und 134 ZGB100.101
-
-2 Nicht streitige Änderungen können die Parteien in einfacher Schriftlichkeit verein-
-
-baren; vorbehalten bleiben die Bestimmungen des ZGB betreffend Kinderbelange
-(Art. 134 Abs. 3 ZGB).
-3 Für streitige Änderungsverfahren gelten die Vorschriften über die Scheidungsklage
-
-sinngemäss.
-
-99
-
-Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei
+Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei
 Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-100 SR 210
-101 Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei
+103 Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei
+Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+104 Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei
+Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+105 Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei
 Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
 
 69
@@ -5014,6 +5049,23 @@ Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
 272
 
 Zivilrechtspflege
+
+Art. 284
+
+Änderung rechtskräftig entschiedener Scheidungsfolgen
+
+1 Die
+
+Voraussetzungen und die sachliche Zuständigkeit für eine Änderung des
+Entscheids richten sich nach den Artikeln 124e Absatz 2, 129 und 134 ZGB106.107
+2 Nicht streitige Änderungen können die Parteien in einfacher Schriftlichkeit verein-
+
+baren; vorbehalten bleiben die Bestimmungen des ZGB betreffend Kinderbelange
+(Art. 134 Abs. 3 ZGB).
+
+3 Für streitige Änderungsverfahren gelten die Vorschriften über die Scheidungsklage
+
+sinngemäss.
 
 2. Abschnitt: Scheidung auf gemeinsames Begehren
 Art. 285
@@ -5053,48 +5105,50 @@ Eingabe bei Teileinigung
 1 In der Eingabe haben die Ehegatten zu beantragen, dass das Gericht die Schei-
 
 dungsfolgen beurteilt, über die sie sich nicht einig sind.
-2 Jeder Ehegatte kann begründete Anträge zu den streitigen Scheidungsfolgen stel-
 
-len.
+2 Jeder Ehegatte kann begründete Anträge zu den streitigen Scheidungsfolgen stellen.
 3 Im Übrigen gilt Artikel 285 sinngemäss.
 
-Art. 287102
+Art. 287108
 
 Anhörung der Parteien
 
 Ist die Eingabe vollständig, so lädt das Gericht die Parteien zur Anhörung vor. Diese
-richtet sich nach den Bestimmungen des ZGB103.
+richtet sich nach den Bestimmungen des ZGB109.
+
+106
+107
+
+SR 210
+Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei
+Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+108 Fassung gemäss Ziff. II des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren
+auf gemeinsames Begehren), in Kraft seit 1. Jan. 2011 (AS 2010 281 1861;
+BBl 2008 1959 1975).
+109 SR 210
+
+70
+
+Zivilprozessordnung
+
 Art. 288
+
+272
 
 Fortsetzung des Verfahrens und Entscheid
 
 1 Sind die Voraussetzungen für eine Scheidung auf gemeinsames Begehren erfüllt,
 
 so spricht das Gericht die Scheidung aus und genehmigt die Vereinbarung.
+
 2 Sind Scheidungsfolgen streitig geblieben, so wird das Verfahren in Bezug auf
 
-diese kontradiktorisch fortgesetzt.104 Das Gericht kann die Parteirollen verteilen.
-
-102
-
-Fassung gemäss Ziff. II des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren
-auf gemeinsames Begehren), in Kraft seit 1. Jan. 2011 (AS 2010 281 1861;
-BBl 2008 1959 1975).
-103 SR 210
-104 Fassung gemäss Ziff. II des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren
-auf gemeinsames Begehren), in Kraft seit 1. Jan. 2011 (AS 2010 281 1861;
-BBl 2008 1959 1975).
-
-70
-
-Zivilprozessordnung
-
-272
+diese kontradiktorisch fortgesetzt.110 Das Gericht kann die Parteirollen verteilen.
 
 3 Sind die Voraussetzungen für eine Scheidung auf gemeinsames Begehren nicht
 
 erfüllt, so weist das Gericht das gemeinsame Scheidungsbegehren ab und setzt
-gleichzeitig jedem Ehegatten eine Frist zur Einreichung einer Scheidungsklage.105
+gleichzeitig jedem Ehegatten eine Frist zur Einreichung einer Scheidungsklage.111
 Das Verfahren bleibt während dieser Frist rechtshängig und allfällige vorsorgliche
 Massnahmen gelten weiter.
 Art. 289
@@ -5118,7 +5172,7 @@ Namen und Adressen der Ehegatten sowie die Bezeichnung allfälliger Vertreterinn
 b.
 
 das Rechtsbegehren, die Ehe sei zu scheiden sowie die Bezeichnung des
-Scheidungsgrunds (Art. 114 oder 115 ZGB106);
+Scheidungsgrunds (Art. 114 oder 115 ZGB112);
 
 c.
 
@@ -5143,19 +5197,15 @@ Einigungsverhandlung
 1 Das Gericht lädt die Ehegatten zu einer Verhandlung vor und klärt ab, ob der
 
 Scheidungsgrund gegeben ist.
-2 Steht der Scheidungsgrund fest, so versucht das Gericht zwischen den Ehegatten
-
-eine Einigung über die Scheidungsfolgen herbeizuführen.
-3 Steht der Scheidungsgrund nicht fest oder kommt keine Einigung zustande, so setzt
-
-das Gericht der klagenden Partei Frist, eine schriftliche Klagebegründung nachzureichen. Bei Nichteinhalten der Frist wird die Klage als gegenstandslos abgeschrieben.
-
-105
+110
 
 Fassung gemäss Ziff. II des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren
 auf gemeinsames Begehren), in Kraft seit 1. Jan. 2011 (AS 2010 281 1861;
 BBl 2008 1959 1975).
-106 SR 210
+111 Fassung gemäss Ziff. II des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren
+auf gemeinsames Begehren), in Kraft seit 1. Jan. 2011 (AS 2010 281 1861;
+BBl 2008 1959 1975).
+112 SR 210
 
 71
 
@@ -5163,6 +5213,13 @@ BBl 2008 1959 1975).
 
 Zivilrechtspflege
 
+2 Steht der Scheidungsgrund fest, so versucht das Gericht zwischen den Ehegatten
+
+eine Einigung über die Scheidungsfolgen herbeizuführen.
+
+3 Steht der Scheidungsgrund nicht fest oder kommt keine Einigung zustande, so setzt
+
+das Gericht der klagenden Partei Frist, eine schriftliche Klagebegründung nachzureichen. Bei Nichteinhalten der Frist wird die Klage als gegenstandslos abgeschrieben.
 Art. 292
 
 Wechsel zur Scheidung auf gemeinsames Begehren
@@ -5192,6 +5249,7 @@ Art. 294
 1 Das Verfahren bei Eheungültigkeits- und Ehetrennungsklagen richtet sich sinnge-
 
 mäss nach den Vorschriften über die Scheidungsklage.
+
 2 Eine Trennungsklage kann bis zum Beginn der Urteilsberatung in eine Schei-
 
 dungsklage umgewandelt werden.
@@ -5208,25 +5266,27 @@ Art. 296
 Untersuchungs- und Offizialgrundsatz
 
 1 Das Gericht erforscht den Sachverhalt von Amtes wegen.
+
+72
+
+Zivilprozessordnung
+
+272
+
 2 Zur Aufklärung der Abstammung haben Parteien und Dritte an Untersuchungen
 
 mitzuwirken, die nötig und ohne Gefahr für die Gesundheit sind. Die Bestimmungen
 über die Verweigerungsrechte der Parteien und von Dritten sind nicht anwendbar.
 3 Das Gericht entscheidet ohne Bindung an die Parteianträge.
 
-72
-
-Zivilprozessordnung
-
 Art. 297
-
-272
 
 Anhörung der Eltern und Mediation
 
 1 Sind Anordnungen über ein Kind zu treffen, so hört das Gericht die Eltern persön-
 
 lich an.
+
 2 Das Gericht kann die Eltern zu einem Mediationsversuch auffordern.
 
 Art. 298
@@ -5237,9 +5297,8 @@ Anhörung des Kindes
 
 neter Weise persönlich angehört, sofern sein Alter oder andere wichtige Gründe
 nicht dagegen sprechen.
-2 Im Protokoll der Anhörung werden nur die für den Entscheid wesentlichen Ergeb-
 
-nisse festgehalten. Die Eltern und die Beiständin oder der Beistand werden über
+2 Im Protokoll der Anhörung werden nur die für den Entscheid wesentlichen Ergebnisse festgehalten. Die Eltern und die Beiständin oder der Beistand werden über
 diese Ergebnisse informiert.
 3 Das urteilsfähige Kind kann die Verweigerung der Anhörung mit Beschwerde
 
@@ -5254,29 +5313,25 @@ Beiständin oder Beistand eine in fürsorgerischen und rechtlichen Fragen erfahr
 Person.
 2 Es prüft die Anordnung der Vertretung insbesondere, wenn:
 
-a.107 die Eltern unterschiedliche Anträge stellen bezüglich:
+a.113 die Eltern unterschiedliche Anträge stellen bezüglich:
 1. der Zuteilung der elterlichen Sorge,
 2. der Zuteilung der Obhut,
 3. wichtiger Fragen des persönlichen Verkehrs,
 4. der Aufteilung der Betreuung,
 5. des Unterhaltsbeitrages;
-b.108 die Kindesschutzbehörde oder ein Elternteil eine Vertretung beantragen;
+b.114 die Kindesschutzbehörde oder ein Elternteil eine Vertretung beantragen;
 c.
 
 es aufgrund der Anhörung der Eltern oder des Kindes oder aus anderen
-Gründen:109
-1.110 erhebliche Zweifel an der Angemessenheit der gemeinsamen Anträge
-der Eltern bezüglich der Fragen nach Buchstabe a hat, oder
+Gründen:115
 
-107
+113
 
 Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft
 seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-108 Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739;
+114 Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739;
 BBl 2006 7221; AS 2011 725; BBl 2006 7001).
-109 Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft
-seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-110 Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft
+115 Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft
 seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 
 73
@@ -5285,14 +5340,13 @@ seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 
 Zivilrechtspflege
 
-2.
-
-den Erlass von Kindesschutzmassnahmen erwägt.
-
+1.116 erhebliche Zweifel an der Angemessenheit der gemeinsamen Anträge
+der Eltern bezüglich der Fragen nach Buchstabe a hat, oder
+2. den Erlass von Kindesschutzmassnahmen erwägt.
 3 Stellt das urteilsfähige Kind Antrag auf eine Vertretung, so ist diese anzuordnen.
 
 Das Kind kann die Nichtanordnung mit Beschwerde anfechten.
-Art. 300111
+Art. 300117
 
 Kompetenzen der Vertretung
 
@@ -5335,21 +5389,35 @@ b.
 
 dem Kind, welches das 14. Altersjahr vollendet hat;
 
-c.112 gegebenenfalls der Beiständin oder dem Beistand, soweit es um eine der folgenden Fragen geht:
+c.118 gegebenenfalls der Beiständin oder dem Beistand, soweit es um eine der folgenden Fragen geht:
 1. die Zuteilung der elterlichen Sorge,
 2. die Zuteilung der Obhut,
 3. wichtige Fragen des persönlichen Verkehrs,
 4. die Aufteilung der Betreuung,
 5. den Unterhaltsbeitrag,
 6. die Kindesschutzmassnahmen.
-Art. 301a113
+Art. 301a119
 
 Unterhaltsbeiträge
 
 Werden im Unterhaltsvertrag oder im Entscheid Unterhaltsbeiträge festgelegt, so ist
 darin anzugeben:
+116
 
-111
+Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft
+seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+117 Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft
+seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+118 Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft
+seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+119 Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft
+seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+
+74
+
+Zivilprozessordnung
+
+272
 
 a.
 
@@ -5360,19 +5428,6 @@ b.
 
 welcher Betrag für jedes Kind bestimmt ist;
 
-Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft
-seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-112 Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft
-seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-113 Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft
-seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-
-74
-
-Zivilprozessordnung
-
-272
-
 c.
 
 welcher Betrag zur Deckung des gebührenden Unterhalts jedes Kindes fehlt;
@@ -5382,23 +5437,23 @@ d.
 ob und in welchem Ausmass die Unterhaltsbeiträge den Veränderungen der
 Lebenskosten angepasst werden.
 
-2. Kapitel: Summarisches Verfahren: Geltungsbereich114
+2. Kapitel: Summarisches Verfahren: Geltungsbereich120
 Art. 302
 
-…115
+…121
 
 1 Das summarische Verfahren ist insbesondere anwendbar für:
 
 a.
 
-Entscheide nach dem Haager Übereinkommen vom 25. Oktober 1980116
+Entscheide nach dem Haager Übereinkommen vom 25. Oktober 1980122
 über die zivilrechtlichen Aspekte internationaler Kindesentführung und nach
-dem Europäischen Übereinkommen vom 20. Mai 1980117 über die Anerkennung und Vollstreckung von Entscheidungen über das Sorgerecht für Kinder
+dem Europäischen Übereinkommen vom 20. Mai 1980123 über die Anerkennung und Vollstreckung von Entscheidungen über das Sorgerecht für Kinder
 und die Wiederherstellung des Sorgerechts;
 
 b.
 
-die Leistung eines besonderen Beitrags bei nicht vorgesehenen ausserordentlichen Bedürfnissen des Kindes (Art. 286 Abs. 3 ZGB118);
+die Leistung eines besonderen Beitrags bei nicht vorgesehenen ausserordentlichen Bedürfnissen des Kindes (Art. 286 Abs. 3 ZGB124);
 
 c.
 
@@ -5406,10 +5461,12 @@ die Anweisung an die Schuldner und die Sicherstellung des Kinderunterhalts
 ausserhalb eines Prozesses über die Unterhaltspflicht der Eltern (Art. 291
 und 292 ZGB).
 
-2 Die Bestimmungen des Bundesgesetzes vom 21. Dezember 2007119 über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern
+2 Die Bestimmungen des Bundesgesetzes vom 21. Dezember 2007125 über internati-
+
+onale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern
 und Erwachsenen sind vorbehalten.
 
-3. Kapitel: Unterhalts- und Vaterschaftsklage120
+3. Kapitel: Unterhalts- und Vaterschaftsklage126
 Art. 303
 
 Vorsorgliche Massnahmen
@@ -5418,17 +5475,13 @@ Vorsorgliche Massnahmen
 
 messene Beiträge an den Unterhalt des Kindes zu hinterlegen oder vorläufig zu
 zahlen.
-2 Ist die Unterhaltsklage zusammen mit der Vaterschaftsklage eingereicht worden,
-
-so hat der Beklagte auf Gesuch der klagenden Partei:
-
-114
-115
-116
-117
-118
-119
 120
+121
+122
+123
+124
+125
+126
 
 Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft
 seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
@@ -5447,6 +5500,9 @@ seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 
 Zivilrechtspflege
 
+2 Ist die Unterhaltsklage zusammen mit der Vaterschaftsklage eingereicht worden,
+
+so hat der Beklagte auf Gesuch der klagenden Partei:
 a.
 
 die Entbindungskosten und angemessene Beiträge an den Unterhalt von
@@ -5465,7 +5521,8 @@ Zuständigkeit
 
 träge und die Rückerstattung vorläufiger Zahlungen entscheidet das für die Beurteilung der Klage zuständige Gericht.
 2 Im Fall einer Unterhaltsklage entscheidet das Gericht auch über die elterliche
-Sorge sowie die weiteren Kinderbelange.121
+
+Sorge sowie die weiteren Kinderbelange.127
 
 8. Titel: Verfahren bei eingetragener Partnerschaft
 1. Kapitel: Angelegenheiten des summarischen Verfahrens
@@ -5473,14 +5530,14 @@ Art. 305
 
 Geltungsbereich
 
-Das summarische Verfahren ist anwendbar für:
+Das summarische Verfahren ist insbesondere anwendbar für:128
 
-121
+127
 
 a.
 
 die Festsetzung von Geldbeiträgen an den Unterhalt und Anweisung an die
-Schuldnerin oder den Schuldner (Art. 13 Abs. 2 und 3 des Partnerschaftsgesetzes vom 18. Juni 2004122, PartG);
+Schuldnerin oder den Schuldner (Art. 13 Abs. 2 und 3 des Partnerschaftsgesetzes vom 18. Juni 2004129, PartG);
 
 b.
 
@@ -5506,6 +5563,19 @@ f.
 die Verpflichtung einer Partnerin oder eines Partners zur Mitwirkung bei der
 Aufnahme eines Inventars (Art. 20 Abs. 1 PartG);
 
+Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft
+seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+128 Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im
+Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643;
+BBl 2014 8669).
+129 SR 211.231
+
+76
+
+Zivilprozessordnung
+
+272
+
 g.
 
 die Beschränkung der Verfügungsbefugnis einer Partnerin oder eines Partners über bestimmte Vermögenswerte (Art. 22 Abs. 1 PartG);
@@ -5515,17 +5585,7 @@ h.
 die Einräumung von Fristen zur Begleichung von Schulden zwischen den
 Partnerinnen oder Partnern (Art. 23 Abs. 1 PartG).
 
-Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft
-seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-122 SR 211.231
-
-76
-
-Zivilprozessordnung
-
 Art. 306
-
-272
 
 Verfahren
 
@@ -5536,6 +5596,12 @@ Auflösung und Ungültigkeit der eingetragenen Partnerschaft
 Art. 307
 Für das Verfahren zur Auflösung und zur Ungültigerklärung der eingetragenen
 Partnerschaft gelten die Bestimmungen über das Scheidungsverfahren sinngemäss.
+
+3. Kapitel:130
+Kinderbelange in Verfahren bei eingetragener Partnerschaft
+Art. 307a
+Hat eine Person das minderjährige Kind ihrer eingetragenen Partnerin oder ihres
+eingetragenen Partners adoptiert, so gelten die Artikel 295–302 sinngemäss.
 
 9. Titel: Rechtsmittel
 1. Kapitel: Berufung
@@ -5558,33 +5624,11 @@ erstinstanzliche Entscheide über vorsorgliche Massnahmen.
 
 Streitwert der zuletzt aufrechterhaltenen Rechtsbegehren mindestens 10 000 Franken
 beträgt.
-Art. 309
 
-Ausnahmen
+130
 
-Die Berufung ist unzulässig:
-
-123
-124
-
-a.
-
-gegen Entscheide des Vollstreckungsgerichts;
-
-b.
-
-in den folgenden Angelegenheiten des SchKG123:
-1. Aufhebung des Rechtsstillstandes (Art. 57d SchKG),
-2. Bewilligung des nachträglichen Rechtsvorschlages (Art. 77 SchKG),
-3. Rechtsöffnung (Art. 80–84 SchKG),
-4. Aufhebung oder Einstellung der Betreibung (Art. 85 SchKG),
-5. Bewilligung des Rechtsvorschlages in der Wechselbetreibung (Art. 185
-SchKG),
-6.124 Arrest (Art. 272 und 278 SchKG),
-
-SR 281.1
-Fassung gemäss Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung
-des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+Eingefügt durch Anhang Ziff. 2 des BG vom 17. Juni 2016 (Adoption), in Kraft seit
+1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 
 77
 
@@ -5592,8 +5636,28 @@ des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777)
 
 Zivilrechtspflege
 
-7.125 Entscheide, die nach SchKG in die Zuständigkeit des Konkurs- oder
+Art. 309
+
+Ausnahmen
+
+Die Berufung ist unzulässig:
+a.
+
+gegen Entscheide des Vollstreckungsgerichts;
+
+b.
+
+in den folgenden Angelegenheiten des SchKG131:
+1. Aufhebung des Rechtsstillstandes (Art. 57d SchKG),
+2. Bewilligung des nachträglichen Rechtsvorschlages (Art. 77 SchKG),
+3. Rechtsöffnung (Art. 80–84 SchKG),
+4. Aufhebung oder Einstellung der Betreibung (Art. 85 SchKG),
+5. Bewilligung des Rechtsvorschlages in der Wechselbetreibung (Art. 185
+SchKG),
+6.132 Arrest (Art. 272 und 278 SchKG),
+7.133 Entscheide, die nach SchKG in die Zuständigkeit des Konkurs- oder
 des Nachlassgerichts fallen.
+
 Art. 310
 
 Berufungsgründe
@@ -5627,10 +5691,24 @@ Berufungsantwort
 Rechtsmittelinstanz stellt die Berufung der Gegenpartei zur schriftlichen
 Stellungnahme zu, es sei denn, die Berufung sei offensichtlich unzulässig oder
 offensichtlich unbegründet.
-
 2 Die Frist für die Berufungsantwort beträgt 30 Tage.
 
+131
+132
+
+SR 281.1
+Fassung gemäss Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung
+des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+133 Eingefügt durch Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung
+des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+
+78
+
+Zivilprozessordnung
+
 Art. 313
+
+272
 
 Anschlussberufung
 
@@ -5657,17 +5735,6 @@ Summarisches Verfahren
 
 zur Einreichung der Berufung und zur Berufungsantwort je zehn Tage.
 2 Die Anschlussberufung ist unzulässig.
-
-125
-
-78
-
-Eingefügt durch Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung
-des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-
-Zivilprozessordnung
-
-272
 
 3. Abschnitt: Wirkungen und Verfahren der Berufung
 Art. 315
@@ -5704,6 +5771,7 @@ Verfahren vor der Rechtsmittelinstanz
 1 Die Rechtsmittelinstanz kann eine Verhandlung durchführen oder aufgrund der
 
 Akten entscheiden.
+
 2 Sie kann einen zweiten Schriftenwechsel anordnen.
 3 Sie kann Beweise abnehmen.
 
@@ -5716,6 +5784,11 @@ Neue Tatsachen, neue Beweismittel und Klageänderung
 a.
 
 ohne Verzug vorgebracht werden; und
+79
+
+272
+
+Zivilrechtspflege
 
 b.
 
@@ -5728,10 +5801,7 @@ a.
 
 die Voraussetzungen nach Artikel 227 Absatz 1 gegeben sind; und
 
-b.
-
-sie zudem auf neuen Tatsachen und Beweismitteln beruht.
-
+b.134 sie auf neuen Tatsachen oder Beweismitteln beruht.
 Art. 318
 
 Entscheid
@@ -5750,20 +5820,12 @@ c.
 
 die Sache an die erste Instanz zurückweisen, wenn:
 1. ein wesentlicher Teil der Klage nicht beurteilt wurde, oder
-
-79
-
-272
-
-Zivilrechtspflege
-
-2.
-
-der Sachverhalt in wesentlichen Teilen zu vervollständigen ist.
+2. der Sachverhalt in wesentlichen Teilen zu vervollständigen ist.
 
 2 Die Rechtsmittelinstanz eröffnet ihren Entscheid mit einer schriftlichen Begrün-
 
 dung.
+
 3 Trifft die Rechtsmittelinstanz einen neuen Entscheid, so entscheidet sie auch über
 
 die Prozesskosten des erstinstanzlichen Verfahrens.
@@ -5794,6 +5856,11 @@ Art. 320
 Beschwerdegründe
 
 Mit der Beschwerde kann geltend gemacht werden:
+
+134
+
+80
+
 a.
 
 unrichtige Rechtsanwendung;
@@ -5802,17 +5869,25 @@ b.
 
 offensichtlich unrichtige Feststellung des Sachverhaltes.
 
+Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im
+Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643;
+BBl 2014 8669).
+
+Zivilprozessordnung
+
 Art. 321
+
+272
 
 Einreichen der Beschwerde
 
 1 Die Beschwerde ist bei der Rechtsmittelinstanz innert 30 Tagen seit der Zustellung
 
 des begründeten Entscheides oder seit der nachträglichen Zustellung der Entscheidbegründung (Art. 239) schriftlich und begründet einzureichen.
+
 2 Wird ein im summarischen Verfahren ergangener Entscheid oder eine prozessleitende Verfügung angefochten, so beträgt die Beschwerdefrist zehn Tage, sofern
 das Gesetz nichts anderes bestimmt.
 3 Der angefochtene Entscheid oder die angefochtene prozessleitende Verfügung ist
-
 beizulegen, soweit die Partei sie in Händen hat.
 4 Gegen Rechtsverzögerung kann jederzeit Beschwerde eingereicht werden.
 
@@ -5826,13 +5901,7 @@ Stellungnahme zu, es sei denn, die Beschwerde sei offensichtlich unzulässig ode
 offensichtlich unbegründet.
 2 Für die Beschwerdeantwort gilt die gleiche Frist wie für die Beschwerde.
 
-80
-
-Zivilprozessordnung
-
 Art. 323
-
-272
 
 Anschlussbeschwerde
 
@@ -5869,6 +5938,12 @@ Verfahren und Entscheid
 2 Sie kann aufgrund der Akten entscheiden.
 3 Soweit sie die Beschwerde gutheisst:
 
+81
+
+272
+
+Zivilrechtspflege
+
 a.
 
 hebt sie den Entscheid oder die prozessleitende Verfügung auf und weist die
@@ -5882,34 +5957,21 @@ entscheidet sie neu, wenn die Sache spruchreif ist.
 
 die Beschwerde wegen Rechtsverzögerung gutgeheissen, so kann die
 Rechtsmittelinstanz der Vorinstanz eine Frist zur Behandlung der Sache setzen.
-
 5 Die Rechtsmittelinstanz eröffnet ihren Entscheid mit einer schriftlichen Begrün-
 
 dung.
-Art. 327a126
+
+Art. 327a135
 
 Vollstreckbarerklärung nach Lugano-Übereinkommen
 
 1 Richtet sich die Beschwerde gegen einen Entscheid des Vollstreckungsgerichts
 
-nach den Artikeln 38–52 des Übereinkommens vom 30. Oktober 2007127 über die
+nach den Artikeln 38–52 des Übereinkommens vom 30. Oktober 2007136 über die
 gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen (Lugano-Übereinkommen), so prüft die
 Rechtsmittelinstanz die im Lugano-Übereinkommen vorgesehenen Verweigerungsgründe mit voller Kognition.
-126
 
-Eingefügt durch Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung
-des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-127 SR 0.275.12
-
-81
-
-272
-
-Zivilrechtspflege
-
-2 Die Beschwerde hat aufschiebende Wirkung. Sichernde Massnahmen, insbeson-
-
-dere der Arrest nach Artikel 271 Absatz 1 Ziffer 6 SchKG128, sind vorbehalten.
+2 Die Beschwerde hat aufschiebende Wirkung. Sichernde Massnahmen, insbesondere der Arrest nach Artikel 271 Absatz 1 Ziffer 6 SchKG137, sind vorbehalten.
 3 Die Frist für die Beschwerde gegen die Vollstreckbarerklärung richtet sich nach
 
 Artikel 43 Absatz 5 des Lugano-Übereinkommens.
@@ -5922,6 +5984,9 @@ Revisionsgründe
 1 Eine Partei kann beim Gericht, welches als letzte Instanz in der Sache entschieden
 
 hat, die Revision des rechtskräftigen Entscheids verlangen, wenn:
+
+135
+
 a.
 
 sie nachträglich erhebliche Tatsachen erfährt oder entscheidende Beweismittel findet, die sie im früheren Verfahren nicht beibringen konnte; ausgeschlossen sind Tatsachen und Beweismittel, die erst nach dem Entscheid
@@ -5937,9 +6002,20 @@ c.
 geltend gemacht wird, dass die Klageanerkennung, der Klagerückzug oder
 der gerichtliche Vergleich unwirksam ist.
 
+Eingefügt durch Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung
+des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+136 SR 0.275.12
+137 SR 281.1
+
+82
+
+Zivilprozessordnung
+
+272
+
 2 Die Revision wegen Verletzung der Europäischen Menschenrechtskonvention vom
 
-4. November 1950129 (EMRK) kann verlangt werden, wenn:
+4. November 1950138 (EMRK) kann verlangt werden, wenn:
 a.
 
 der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil festgestellt hat, dass die EMRK oder die Protokolle dazu verletzt worden
@@ -5960,24 +6036,12 @@ Revisionsgesuch und Revisionsfristen
 1 Das Revisionsgesuch ist innert 90 Tagen seit Entdeckung des Revisionsgrundes
 
 schriftlich und begründet einzureichen.
+
 2 Nach Ablauf von zehn Jahren seit Eintritt der Rechtskraft des Entscheids kann die
 
 Revision nicht mehr verlangt werden, ausser im Falle von Artikel 328 Absatz 1
 Buchstabe b.
-
-128
-129
-
-82
-
-SR 281.1
-SR 0.101
-
-Zivilprozessordnung
-
 Art. 330
-
-272
 
 Stellungnahme der Gegenpartei
 
@@ -6005,8 +6069,19 @@ Neuer Entscheid in der Sache
 1 Heisst das Gericht das Revisionsgesuch gut, so hebt es seinen früheren Entscheid
 
 auf und entscheidet neu.
+
 2 Im neuen Entscheid entscheidet es auch über die Kosten des früheren Verfahrens.
 3 Es eröffnet seinen Entscheid mit einer schriftlichen Begründung.
+
+138
+
+SR 0.101
+
+83
+
+272
+
+Zivilrechtspflege
 
 4. Kapitel: Erläuterung und Berichtigung
 Art. 334
@@ -6014,12 +6089,14 @@ Art. 334
 
 Begründung im Widerspruch, so nimmt das Gericht auf Gesuch einer Partei oder
 von Amtes wegen eine Erläuterung oder Berichtigung des Entscheids vor. Im Gesuch sind die beanstandeten Stellen und die gewünschten Änderungen anzugeben.
+
 2 Die Artikel 330 und 331 gelten sinngemäss. Bei der Berichtigung von Schreib-
 
 oder Rechnungsfehlern kann das Gericht auf eine Stellungnahme der Parteien verzichten.
 3 Ein Entscheid über das Erläuterungs- oder Berichtigungsgesuch ist mit Beschwer-
 
 de anfechtbar.
+
 4 Der erläuterte oder berichtigte Entscheid wird den Parteien eröffnet.
 
 10. Titel: Vollstreckung
@@ -6029,20 +6106,13 @@ Art. 335
 Geltungsbereich
 
 1 Die Entscheide werden nach den Bestimmungen dieses Kapitels vollstreckt.
-
-83
-
-272
-
-Zivilrechtspflege
-
 2 Lautet der Entscheid auf eine Geldzahlung oder eine Sicherheitsleistung, so wird er
 
-nach den Bestimmungen des SchKG130 vollstreckt.
+nach den Bestimmungen des SchKG139 vollstreckt.
 3 Die Anerkennung, Vollstreckbarerklärung und Vollstreckung ausländischer Ent-
 
 scheide richten sich nach diesem Kapitel, soweit weder ein Staatsvertrag noch das
-IPRG131 etwas anderes bestimmen.
+IPRG140 etwas anderes bestimmen.
 Art. 336
 
 Vollstreckbarkeit
@@ -6070,9 +6140,20 @@ Direkte Vollstreckung
 1 Hat bereits das urteilende Gericht konkrete Vollstreckungsmassnahmen angeordnet
 
 (Art. 236 Abs. 3), so kann der Entscheid direkt vollstreckt werden.
-2 Die unterlegene Partei kann beim Vollstreckungsgericht um Einstellung der Voll-
+139
+140
 
-streckung ersuchen; Artikel 341 gilt sinngemäss.
+84
+
+SR 281.1
+SR 291
+
+Zivilprozessordnung
+
+272
+
+2 Die unterlegene Partei kann beim Vollstreckungsgericht um Einstellung der Vollstreckung ersuchen; Artikel 341 gilt sinngemäss.
+
 Art. 338
 
 Vollstreckungsgesuch
@@ -6080,6 +6161,7 @@ Vollstreckungsgesuch
 1 Kann nicht direkt vollstreckt werden, so ist beim Vollstreckungsgericht ein Voll-
 
 streckungsgesuch einzureichen.
+
 2 Die gesuchstellende Partei hat die Voraussetzungen der Vollstreckbarkeit darzule-
 
 gen und die erforderlichen Urkunden beizulegen.
@@ -6104,19 +6186,7 @@ am Ort, wo der zu vollstreckende Entscheid gefällt worden ist.
 
 2 Das Gericht entscheidet im summarischen Verfahren.
 
-130
-131
-
-84
-
-SR 281.1
-SR 291
-
-Zivilprozessordnung
-
-Art. 340132
-
-272
+Art. 340141
 
 Sichernde Massnahmen
 
@@ -6129,11 +6199,10 @@ der unterlegenen Partei
 
 1 Das Vollstreckungsgericht prüft die Vollstreckbarkeit von Amtes wegen.
 2 Es setzt der unterlegenen Partei eine kurze Frist zur Stellungnahme.
-3 Materiell kann die unterlegene Partei einwenden, dass seit Eröffnung des Ent-
-
-scheids Tatsachen eingetreten sind, welche der Vollstreckung entgegenstehen, wie
+3 Materiell kann die unterlegene Partei einwenden, dass seit Eröffnung des Entscheids Tatsachen eingetreten sind, welche der Vollstreckung entgegenstehen, wie
 insbesondere Tilgung, Stundung, Verjährung oder Verwirkung der geschuldeten
 Leistung. Tilgung und Stundung sind mit Urkunden zu beweisen.
+
 Art. 342
 
 Vollstreckung einer bedingten oder von einer Gegenleistung
@@ -6143,6 +6212,18 @@ Der Entscheid über eine bedingte oder eine von einer Gegenleistung abhängige
 Leistung kann erst vollstreckt werden, wenn das Vollstreckungsgericht festgestellt
 hat, dass die Bedingung eingetreten ist oder die Gegenleistung gehörig angeboten,
 erbracht oder sichergestellt worden ist.
+
+141
+
+Fassung gemäss Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung
+des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+
+85
+
+272
+
+Zivilrechtspflege
+
 Art. 343
 
 Verpflichtung zu einem Tun, Unterlassen oder Dulden
@@ -6150,10 +6231,10 @@ Verpflichtung zu einem Tun, Unterlassen oder Dulden
 1 Lautet der Entscheid auf eine Verpflichtung zu einem Tun, Unterlassen oder Dul-
 
 den, so kann das Vollstreckungsgericht anordnen:
+
+eine Strafdrohung nach Artikel 292 StGB142;
+
 a.
-
-eine Strafdrohung nach Artikel 292 StGB133;
-
 b.
 
 eine Ordnungsbusse bis zu 5000 Franken;
@@ -6183,18 +6264,6 @@ Abgabe einer Willenserklärung
 1 Lautet der Entscheid auf Abgabe einer Willenserklärung, so wird die Erklärung
 
 durch den vollstreckbaren Entscheid ersetzt.
-132
-
-Fassung gemäss Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung
-des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-133 SR 311.0
-
-85
-
-272
-
-Zivilrechtspflege
-
 2 Betrifft die Erklärung ein öffentliches Register wie das Grundbuch und das Han-
 
 delsregister, so erteilt das urteilende Gericht der registerführenden Person die nötigen Anweisungen.
@@ -6221,6 +6290,16 @@ Rechtsmittel Dritter
 
 Dritte, die von einem Vollstreckungsentscheid in ihren Rechten betroffen sind,
 können den Entscheid mit Beschwerde anfechten.
+
+142
+
+86
+
+SR 311.0
+
+Zivilprozessordnung
+
+272
 
 2. Kapitel: Vollstreckung öffentlicher Urkunden
 Art. 347
@@ -6250,15 +6329,9 @@ Art. 348
 Ausnahmen
 
 Nicht direkt vollstreckbar sind Urkunden über Leistungen:
-
-134
-135
-
-86
-
 a.
 
-nach dem Gleichstellungsgesetz vom 24. März 1995134;
+nach dem Gleichstellungsgesetz vom 24. März 1995143;
 
 b.
 
@@ -6266,19 +6339,12 @@ aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus landwirtschaftlich
 
 c.
 
-nach dem Mitwirkungsgesetz vom 17. Dezember 1993135;
-
-SR 151.1
-SR 822.14
-
-Zivilprozessordnung
-
-272
+nach dem Mitwirkungsgesetz vom 17. Dezember 1993144;
 
 d.
 
 aus dem Arbeitsverhältnis und nach dem Arbeitsvermittlungsgesetz vom
-6. Oktober 1989136;
+6. Oktober 1989145;
 
 e.
 
@@ -6288,7 +6354,7 @@ Art. 349
 
 Urkunde über eine Geldleistung
 
-Die vollstreckbare Urkunde über eine Geldleistung gilt als definitiver Rechtsöffnungstitel nach den Artikeln 80 und 81 SchKG137.
+Die vollstreckbare Urkunde über eine Geldleistung gilt als definitiver Rechtsöffnungstitel nach den Artikeln 80 und 81 SchKG146.
 Art. 350
 
 Urkunde über eine andere Leistung
@@ -6301,6 +6367,23 @@ berechtigte Partei erhält eine Kopie der Zustellung.
 2 Nach unbenütztem Ablauf der Erfüllungsfrist kann die berechtigte Partei beim
 
 Vollstreckungsgericht ein Vollstreckungsgesuch stellen.
+
+143
+144
+145
+146
+
+SR 151.1
+SR 822.14
+SR 823.11
+SR 281.1
+
+87
+
+272
+
+Zivilrechtspflege
+
 Art. 351
 
 Verfahren vor dem Vollstreckungsgericht
@@ -6308,6 +6391,7 @@ Verfahren vor dem Vollstreckungsgericht
 1 Die verpflichtete Partei kann Einwendungen gegen die Leistungspflicht nur geltend
 
 machen, sofern sie sofort beweisbar sind.
+
 2 Ist die Abgabe einer Willenserklärung geschuldet, so wird die Erklärung durch den
 
 Entscheid des Vollstreckungsgerichts ersetzt. Dieses trifft die erforderlichen Anweisungen nach Artikel 344 Absatz 2.
@@ -6326,22 +6410,8 @@ Geltungsbereich
 
 1 Die Bestimmungen dieses Teils gelten für Verfahren vor Schiedsgerichten mit Sitz
 
-in der Schweiz, sofern nicht die Bestimmungen des zwölften Kapitels des IPRG138
+in der Schweiz, sofern nicht die Bestimmungen des zwölften Kapitels des IPRG147
 anwendbar sind.
-
-136
-137
-138
-
-SR 823.11
-SR 281.1
-SR 291
-
-87
-
-272
-
-Zivilrechtspflege
 
 2 Die Parteien können die Geltung dieses Teils durch eine ausdrückliche Erklärung
 
@@ -6361,13 +6431,23 @@ Sitz des Schiedsgerichtes
 1 Der Sitz des Schiedsgerichtes wird von den Parteien oder von der durch sie beauf-
 
 tragten Stelle bestimmt. Erfolgt keine Sitzbestimmung, so bestimmt das Schiedsgericht seinen Sitz selbst.
-2 Bestimmen weder die Parteien noch die von ihnen beauftragte Stelle noch das
 
+2 Bestimmen weder die Parteien noch die von ihnen beauftragte Stelle noch das
 Schiedsgericht den Sitz, so ist dieser am Ort des staatlichen Gerichtes, das bei Fehlen einer Schiedsvereinbarung zur Beurteilung der Sache zuständig wäre.
 3 Sind mehrere staatliche Gerichte zuständig, so hat das Schiedsgericht seinen Sitz
 
 am Ort des staatlichen Gerichtes, das als erstes in Anwendung von Artikel 356
 angerufen wird.
+147
+
+88
+
+SR 291
+
+Zivilprozessordnung
+
+272
+
 4 Haben die Parteien nichts anderes vereinbart, so kann das Schiedsgericht auch an
 
 jedem andern Ort verhandeln, Beweise abnehmen und beraten.
@@ -6389,9 +6469,6 @@ die Entgegennahme des Schiedsspruchs zur Hinterlegung und die Bescheinigung der 
 2 Ein vom Sitzkanton bezeichnetes anderes oder anders zusammengesetztes Gericht
 
 ist als einzige Instanz zuständig für:
-
-88
-
 a.
 
 die Ernennung, Ablehnung, Abberufung und Ersetzung der Schiedsrichterinnen und Schiedsrichter;
@@ -6404,10 +6481,6 @@ c.
 
 die Unterstützung des Schiedsgerichts bei den Verfahrenshandlungen.
 
-Zivilprozessordnung
-
-272
-
 2. Titel: Schiedsvereinbarung
 Art. 357
 
@@ -6416,6 +6489,7 @@ Schiedsvereinbarung
 1 Die Schiedsvereinbarung kann sich sowohl auf bestehende als auch auf künftige
 
 Streitigkeiten aus einem bestimmten Rechtsverhältnis beziehen.
+
 2 Gegen die Schiedsvereinbarung kann nicht eingewendet werden, der Hauptvertrag
 
 sei ungültig.
@@ -6435,8 +6509,13 @@ richtige Konstituierung des Schiedsgerichts vor dem Schiedsgericht bestritten, s
 entscheidet dieses darüber mit Zwischenentscheid oder im Entscheid über die
 Hauptsache.
 2 Die Einrede der Unzuständigkeit des Schiedsgerichts muss vor der Einlassung auf
-
 die Hauptsache erhoben werden.
+
+89
+
+272
+
+Zivilrechtspflege
 
 3. Titel: Bestellung des Schiedsgerichts
 Art. 360
@@ -6446,6 +6525,7 @@ Anzahl der Mitglieder
 1 Die Parteien können frei vereinbaren, aus wie vielen Mitgliedern das Schieds-
 
 gericht besteht. Haben sie nichts vereinbart, so besteht es aus drei Mitgliedern.
+
 2 Haben die Parteien eine gerade Zahl vereinbart, so ist anzunehmen, dass eine
 
 zusätzliche Person als Präsidentin oder Präsident zu bestimmen ist.
@@ -6456,22 +6536,16 @@ Ernennung durch die Parteien
 1 Die Mitglieder des Schiedsgerichts werden nach der Vereinbarung der Parteien
 
 ernannt.
+
 2 Bei Fehlen einer Vereinbarung ernennt jede Partei die gleiche Anzahl Mitglieder;
 
 diese wählen einstimmig eine Präsidentin oder einen Präsidenten.
-3 Wird eine Schiedsrichterin oder ein Schiedsrichter der Stellung nach bezeichnet, so
 
+3 Wird eine Schiedsrichterin oder ein Schiedsrichter der Stellung nach bezeichnet, so
 gilt als ernannt, wer diese Stellung bei Abgabe der Annahmeerklärung bekleidet.
 4 In den Angelegenheiten aus Miete und Pacht von Wohnräumen können die Par-
 
 teien einzig die Schlichtungsbehörde als Schiedsgericht einsetzen.
-
-89
-
-272
-
-Zivilrechtspflege
-
 Art. 362
 
 Ernennung durch das staatliche Gericht
@@ -6512,14 +6586,20 @@ Offenlegungspflicht
 Umständen unverzüglich offenzulegen, die berechtigte Zweifel an ihrer Unabhängigkeit oder Unparteilichkeit wecken können.
 2 Diese Pflicht bleibt während des ganzen Verfahrens bestehen.
 
+90
+
+Zivilprozessordnung
+
 Art. 364
+
+272
 
 Annahme des Amtes
 
 1 Die Schiedsrichterinnen und Schiedsrichter bestätigen die Annahme des Amtes.
 2 Das Schiedsgericht ist erst konstituiert, wenn alle Mitglieder die Annahme des
-
 Amtes erklärt haben.
+
 Art. 365
 
 Sekretariat
@@ -6534,16 +6614,10 @@ Amtsdauer
 1 In der Schiedsvereinbarung oder in einer späteren Vereinbarung können die Par-
 
 teien die Amtsdauer des Schiedsgerichts befristen.
+
 2 Die Amtsdauer, innert der das Schiedsgericht den Schiedsspruch zu fällen hat,
 
 kann verlängert werden:
-
-90
-
-Zivilprozessordnung
-
-272
-
 a.
 
 durch Vereinbarung der Parteien;
@@ -6575,10 +6649,10 @@ c.
 berechtigte Zweifel an seiner Unabhängigkeit oder Unparteilichkeit bestehen.
 
 2 Eine Partei kann ein Mitglied, das sie ernannt hat oder an dessen Ernennung sie
-
 mitgewirkt hat, nur aus Gründen ablehnen, von denen sie erst nach der Ernennung
 Kenntnis erhalten hat. Der Ablehnungsgrund ist dem Schiedsgericht und der anderen
 Partei unverzüglich mitzuteilen.
+
 Art. 368
 
 Ablehnung des Schiedsgerichts
@@ -6588,6 +6662,13 @@ Ablehnung des Schiedsgerichts
 wiegenden Einfluss auf die Ernennung der Mitglieder ausgeübt hat. Die Ablehnung
 ist dem Schiedsgericht und der anderen Partei unverzüglich mitzuteilen.
 2 Das neue Schiedsgericht wird im Verfahren nach den Artikeln 361 und 362 bestellt.
+
+91
+
+272
+
+Zivilrechtspflege
+
 3 Die Parteien sind berechtigt, Mitglieder des abgelehnten Schiedsgerichts wiederum
 
 als Schiedsrichterinnen und Schiedsrichter zu ernennen.
@@ -6597,7 +6678,6 @@ Ablehnungsverfahren
 
 1 Die Parteien können das Ablehnungsverfahren frei vereinbaren.
 2 Haben sie nichts vereinbart, so ist das Ablehnungsgesuch schriftlich und begründet
-
 innert 30 Tagen seit Kenntnis des Ablehnungsgrundes an das abgelehnte Mitglied zu
 richten und den übrigen Mitgliedern mitzuteilen.
 3 Bestreitet das abgelehnte Mitglied die Ablehnung, so kann die gesuchstellende
@@ -6605,15 +6685,11 @@ richten und den übrigen Mitgliedern mitzuteilen.
 Partei innert 30 Tagen einen Entscheid von der von den Parteien bezeichneten Stelle
 oder, wenn keine solche bezeichnet wurde, von dem nach Artikel 356 Absatz 2
 zuständigen staatlichen Gericht verlangen.
+
 4 Haben die Parteien nichts anderes vereinbart, so kann das Schiedsgericht während
 
 des Ablehnungsverfahrens das Verfahren ohne Ausschluss der abgelehnten Personen
 bis und mit Schiedsspruch weiterführen.
-91
-
-272
-
-Zivilrechtspflege
 
 5 Der Entscheid über die Ablehnung kann nur zusammen mit dem ersten Schieds-
 
@@ -6626,7 +6702,6 @@ Abberufung
 
 Mitglied des Schiedsgerichts kann durch schriftliche Vereinbarung der
 Parteien abberufen werden.
-
 2 Ist ein Mitglied des Schiedsgerichts ausser Stande, seine Aufgabe innert nützlicher
 
 Frist oder mit der gehörigen Sorgfalt zu erfüllen, so kann auf Antrag einer Partei die
@@ -6650,10 +6725,14 @@ eines Mitglieds des Schiedsgerichts dahin.
 
 denen das ersetzte Mitglied mitgewirkt hat, zu wiederholen sind, so entscheidet das
 neu konstituierte Schiedsgericht.
-4 Während
-
-der Dauer des Ersetzungsverfahrens steht die Frist, innert der das
+4 Während der Dauer des Ersetzungsverfahrens steht die Frist, innert der das
 Schiedsgericht seinen Schiedsspruch zu fällen hat, nicht still.
+
+92
+
+Zivilprozessordnung
+
+272
 
 5. Titel: Das Schiedsverfahren
 Art. 372
@@ -6678,14 +6757,7 @@ bei einem staatlichen Gericht und einem Schiedsgericht Klagen über
 denselben Streitgegenstand zwischen denselben Parteien rechtshängig gemacht, setzt
 das zuletzt angerufene Gericht das Verfahren aus, bis das zuerst angerufene Gericht
 über seine Zuständigkeit entschieden hat.
-
-92
-
-Zivilprozessordnung
-
 Art. 373
-
-272
 
 Allgemeine Verfahrensregeln
 
@@ -6706,10 +6778,12 @@ einem Verfahrensrecht ihrer Wahl unterstellen.
 2 Haben die Parteien das Verfahren nicht geregelt, so wird dieses vom Schieds-
 
 gericht festgelegt.
+
 3 Die Präsidentin oder der Präsident des Schiedsgerichts kann über einzelne Verfah-
 
 rensfragen allein entscheiden, wenn eine entsprechende Ermächtigung der Parteien
 oder der andern Mitglieder des Schiedsgerichts vorliegt.
+
 4 Das Schiedsgericht muss die Gleichbehandlung der Parteien und ihren Anspruch
 
 auf rechtliches Gehör gewährleisten und ein kontradiktorisches Verfahren durchführen.
@@ -6730,10 +6804,17 @@ sich die betroffene Person einer vom Schiedsgericht angeordneten
 Massnahme nicht freiwillig, so trifft das staatliche Gericht auf Antrag des Schiedsgerichts oder einer Partei die erforderlichen Anordnungen; stellt eine Partei den
 Antrag, so muss die Zustimmung des Schiedsgerichts eingeholt werden.
 
+93
+
+272
+
+Zivilrechtspflege
+
 3 Ist ein Schaden für die andere Partei zu befürchten, so kann das Schiedsgericht
 
 oder das staatliche Gericht die Anordnung vorsorglicher Massnahmen von der
 Leistung einer Sicherheit abhängig machen.
+
 4 Die gesuchstellende Partei haftet für den aus einer ungerechtfertigten vorsorglichen
 
 Massnahme erwachsenen Schaden. Beweist sie jedoch, dass sie ihr Gesuch in guten
@@ -6748,13 +6829,6 @@ Art. 375
 Beweisabnahme und Mitwirkung des staatlichen Gerichts
 
 1 Das Schiedsgericht nimmt die Beweise selber ab.
-
-93
-
-272
-
-Zivilrechtspflege
-
 2 Ist
 
 für die Beweisabnahme oder für die Vornahme sonstiger Handlungen des
@@ -6762,10 +6836,9 @@ Schiedsgerichts staatliche Rechtshilfe erforderlich, so kann das Schiedsgericht 
 nach Artikel 356 Absatz 2 zuständige staatliche Gericht um Mitwirkung ersuchen.
 Mit Zustimmung des Schiedsgerichts kann dies auch eine Partei tun.
 
-3 Die
-
-Mitglieder des Schiedsgerichts können an den Verfahrenshandlungen des
+3 Die Mitglieder des Schiedsgerichts können an den Verfahrenshandlungen des
 staatlichen Gerichts teilnehmen und Fragen stellen.
+
 Art. 376
 
 Streitgenossenschaft, Klagenhäufung und Beteiligung Dritter
@@ -6784,10 +6857,10 @@ Zusammenhang stehen.
 2 Sachlich zusammenhängende Ansprüche zwischen den gleichen Parteien können
 
 im gleichen Schiedsverfahren beurteilt werden, wenn sie Gegenstand übereinstimmender Schiedsvereinbarungen der Parteien sind.
-3 Die Intervention einer dritten Person und der Beitritt einer durch Klage streitberu-
 
-fenen Person setzen eine Schiedsvereinbarung zwischen der dritten Person und den
+3 Die Intervention einer dritten Person und der Beitritt einer durch Klage streitberufenen Person setzen eine Schiedsvereinbarung zwischen der dritten Person und den
 Streitparteien voraus und bedürfen der Zustimmung des Schiedsgerichts.
+
 Art. 377
 
 Verrechnung und Widerklage
@@ -6800,7 +6873,14 @@ oder eine Gerichtsstandsvereinbarung besteht.
 2 Eine Widerklage ist zulässig, wenn sie eine Streitsache betrifft, die unter eine
 
 übereinstimmende Schiedsvereinbarung der Parteien fällt.
+
+94
+
+Zivilprozessordnung
+
 Art. 378
+
+272
 
 Kostenvorschuss
 
@@ -6809,23 +6889,18 @@ Kostenvorschuss
 verlangen und die Durchführung des Verfahrens von dessen Leistung abhängig
 machen. Soweit die Parteien nichts anderes vereinbart haben, bestimmt es die Höhe
 des Vorschusses jeder Partei.
-2 Leistet eine Partei den von ihr verlangten Vorschuss nicht, so kann die andere
 
+2 Leistet eine Partei den von ihr verlangten Vorschuss nicht, so kann die andere
 Partei die gesamten Kosten vorschiessen oder auf das Schiedsverfahren verzichten.
 Verzichtet sie auf das Schiedsverfahren, so kann sie für diese Streitsache ein neues
 Schiedsverfahren einleiten oder Klage vor dem staatlichen Gericht erheben.
+
 Art. 379
 
 Sicherstellung der Parteientschädigung
 
 Erscheint die klagende Partei zahlungsunfähig, so kann das Schiedsgericht auf
 Antrag der beklagten Partei verfügen, dass deren mutmassliche Parteientschädigung
-94
-
-Zivilprozessordnung
-
-272
-
 innert bestimmter Frist sicherzustellen ist. Für die beklagte Partei gilt Artikel 378
 Absatz 2 sinngemäss.
 Art. 380
@@ -6859,16 +6934,25 @@ Beratung und Abstimmung
 1 Bei den Beratungen und Abstimmungen haben alle Mitglieder des Schiedsgerichts
 
 mitzuwirken.
+
 2 Verweigert ein Mitglied die Teilnahme an einer Beratung oder an einer Abstim-
 
 mung, so können die übrigen Mitglieder ohne es beraten und entscheiden, sofern die
 Parteien nichts anderes vereinbart haben.
+
 3 Das Schiedsgericht fällt den Schiedsspruch mit der Mehrheit der Stimmen seiner
 
 Mitglieder, es sei denn, die Parteien hätten etwas anderes vereinbart.
 4 Ergibt sich keine Stimmenmehrheit, so fällt die Präsidentin oder der Präsident den
 
 Schiedsspruch.
+
+95
+
+272
+
+Zivilrechtspflege
+
 Art. 383
 
 Zwischen- und Teilschiedssprüche
@@ -6895,12 +6979,6 @@ die Bezeichnung der Parteien und ihrer Vertretung;
 d.
 
 die Rechtsbegehren der Parteien oder, bei Fehlen von Anträgen, eine Umschreibung der Streitfrage;
-
-95
-
-272
-
-Zivilrechtspflege
 
 e.
 
@@ -6931,9 +7009,11 @@ Zustellung und Hinterlegung
 2 Jede Partei kann auf ihre Kosten beim nach Artikel 356 Absatz 1 zuständigen
 
 staatlichen Gericht ein Exemplar des Schiedsspruches hinterlegen.
+
 3 Auf Antrag einer Partei stellt dieses Gericht eine Vollstreckbarkeitsbescheinigung
 
 aus.
+
 Art. 387
 
 Wirkungen des Schiedsspruches
@@ -6948,7 +7028,13 @@ Berichtigung, Erläuterung und Ergänzung des Schiedsspruchs
 
 a.
 
+96
+
 Redaktions- und Rechnungsfehler im Schiedsspruch berichtigt;
+
+Zivilprozessordnung
+
+272
 
 b.
 
@@ -6959,20 +7045,12 @@ c.
 einen ergänzenden Schiedsspruch über Ansprüche fällt, die im Schiedsverfahren zwar geltend gemacht, im Schiedsspruch aber nicht behandelt worden
 sind.
 
-2 Der Antrag ist innert 30 Tagen seit Entdecken des Fehlers oder der erläuterungs-
-
-und ergänzungsbedürftigen Teile des Schiedsspruches zu stellen, spätestens aber
+2 Der Antrag ist innert 30 Tagen seit Entdecken des Fehlers oder der erläuterungsund ergänzungsbedürftigen Teile des Schiedsspruches zu stellen, spätestens aber
 innert eines Jahres seit Zustellung des Schiedsspruches.
 3 Der Antrag hemmt die Rechtsmittelfristen nicht. Wird eine Partei durch den Aus-
 
 gang dieses Verfahrens beschwert, so läuft für sie bezüglich dieses Punktes die
 Rechtsmittelfrist von neuem.
-
-96
-
-Zivilprozessordnung
-
-272
 
 7. Titel: Rechtsmittel
 1. Kapitel: Beschwerde
@@ -6981,10 +7059,8 @@ Art. 389
 Beschwerde an das Bundesgericht
 
 1 Der Schiedsspruch unterliegt der Beschwerde an das Bundesgericht.
-2 Für
-
-das Verfahren gelten die Bestimmungen des Bundesgerichtsgesetzes vom
-17. Juni 2005139, soweit dieses Kapitel nichts anderes bestimmt.
+2 Für das Verfahren gelten die Bestimmungen des Bundesgerichtsgesetzes vom
+17. Juni 2005148, soweit dieses Kapitel nichts anderes bestimmt.
 
 Art. 390
 
@@ -7007,6 +7083,9 @@ Art. 392
 Anfechtbare Schiedssprüche
 
 Anfechtbar ist:
+
+148
+
 a.
 
 jeder Teil- oder Endschiedsspruch;
@@ -7015,14 +7094,19 @@ b.
 
 ein Zwischenschiedsspruch aus den in Artikel 393 Buchstaben a und b genannten Gründen.
 
+SR 173.110
+
+97
+
+272
+
+Zivilrechtspflege
+
 Art. 393
 
 Beschwerdegründe
 
 Ein Schiedsspruch kann nur angefochten werden, wenn:
-
-139
-
 a.
 
 die Einzelschiedsrichterin oder der Einzelschiedsrichter vorschriftswidrig
@@ -7041,14 +7125,6 @@ d.
 
 der Grundsatz der Gleichbehandlung der Parteien oder der Grundsatz des
 rechtlichen Gehörs verletzt wurde;
-
-SR 173.110
-
-97
-
-272
-
-Zivilrechtspflege
 
 e.
 
@@ -7078,9 +7154,11 @@ auf.
 2 Wird der Schiedsspruch aufgehoben, so entscheidet das Schiedsgericht nach Mass-
 
 gabe der Erwägungen im Rückweisungsentscheid neu.
+
 3 Die Aufhebung kann auf einzelne Teile des Schiedsspruches beschränkt werden,
 
 sofern die andern nicht davon abhängen.
+
 4 Wird
 
 der Schiedsspruch wegen offensichtlich zu hoher Entschädigungen und
@@ -7097,6 +7175,10 @@ die Revision eines Schiedsspruchs verlangen, wenn:
 
 98
 
+Zivilprozessordnung
+
+272
+
 a.
 
 sie nachträglich erhebliche Tatsachen erfährt oder entscheidende Beweismittel findet, die sie im früheren Verfahren nicht beibringen konnte; ausgeschlossen sind Tatsachen und Beweismittel, die erst nach dem Schiedsspruch entstanden sind;
@@ -7111,11 +7193,7 @@ c.
 geltend gemacht wird, dass die Klageanerkennung, der Klagerückzug oder
 der schiedsgerichtliche Vergleich unwirksam ist.
 
-Zivilprozessordnung
-
-272
-
-2 Die Revision wegen Verletzung der EMRK140 kann verlangt werden, wenn:
+2 Die Revision wegen Verletzung der EMRK149 kann verlangt werden, wenn:
 
 a.
 
@@ -7154,6 +7232,16 @@ Rückweisung an das Schiedsgericht
 weist die Sache zur Neubeurteilung an das Schiedsgericht zurück.
 2 Ist das Schiedsgericht nicht mehr vollständig, so ist Artikel 371 anwendbar.
 
+149
+
+SR 0.101
+
+99
+
+272
+
+Zivilrechtspflege
+
 4. Teil: Schlussbestimmungen
 1. Titel: Vollzug
 Art. 400
@@ -7164,20 +7252,10 @@ Grundsätze
 2 Er stellt für Gerichtsurkunden und Parteieingaben Formulare zur Verfügung. Die
 
 Formulare für die Parteieingaben sind so zu gestalten, dass sie auch von einer rechtsunkundigen Partei ausgefüllt werden können.
+
 3 Er kann den Erlass administrativer und technischer Vorschriften dem Bundesamt
 
 für Justiz übertragen.
-
-140
-
-SR 0.101
-
-99
-
-272
-
-Zivilrechtspflege
-
 Art. 401
 
 Pilotprojekte
@@ -7201,7 +7279,7 @@ Die Koordination von Bestimmungen anderer Erlasse mit diesem Gesetz wird in
 Anhang 2 geregelt.
 
 3. Titel: Übergangsbestimmungen
-1. Kapitel: Übergangsbestimmungen vom 19. Dezember 2008141
+1. Kapitel: Übergangsbestimmungen vom 19. Dezember 2008150
 Art. 404
 
 Weitergelten des bisherigen Rechts
@@ -7209,16 +7287,30 @@ Weitergelten des bisherigen Rechts
 1 Für Verfahren, die bei Inkrafttreten dieses Gesetzes rechtshängig sind, gilt das
 
 bisherige Verfahrensrecht bis zum Abschluss vor der betroffenen Instanz.
+
 2 Die örtliche Zuständigkeit bestimmt sich nach dem neuen Recht. Eine bestehende
 
 Zuständigkeit nach dem alten Recht bleibt erhalten.
+
+150
+
+100
+
+Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in
+Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719).
+
+Zivilprozessordnung
+
 Art. 405
+
+272
 
 Rechtsmittel
 
 1 Für die Rechtsmittel gilt das Recht, das bei der Eröffnung des Entscheides in Kraft
 
 ist.
+
 2 Für die Revision von Entscheiden, die unter dem bisherigen Recht eröffnet worden
 
 sind, gilt das neue Recht.
@@ -7228,58 +7320,45 @@ Gerichtsstandsvereinbarung
 
 Die Gültigkeit einer Gerichtsstandsvereinbarung bestimmt sich nach dem Recht, das
 zur Zeit ihres Abschlusses gegolten hat.
-
-141
-
-100
-
-Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in
-Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719).
-
-Zivilprozessordnung
-
 Art. 407
-
-272
 
 Schiedsgerichtsbarkeit
 
 1 Die Gültigkeit von Schiedsvereinbarungen, die vor Inkrafttreten dieses Gesetzes
 
 geschlossen wurden, beurteilt sich nach dem für sie günstigeren Recht.
+
 2 Für Schiedsverfahren, die bei Inkrafttreten dieses Gesetzes rechtshängig sind, gilt
 
 das bisherige Recht. Die Parteien können jedoch die Anwendung des neuen Rechts
 vereinbaren.
+
 3 Für die Rechtsmittel gilt das Recht, das bei der Eröffnung des Schiedsspruches in
 
 Kraft ist.
+
 4 Für Verfahren vor den nach Artikel 356 zuständigen staatlichen Gerichten, die bei
 
 Inkrafttreten dieses Gesetzes rechtshängig sind, gilt das bisherige Recht.
 
-2. Kapitel:142
+2. Kapitel:151
 Übergangsbestimmung zur Änderung vom 28. September 2012
 Art. 407a
 In Verfahren, die bei Inkrafttreten der Änderung vom 28. September 2012 dieses
 Gesetzes rechtshängig sind, gilt für Verfahrenshandlungen ab dem Zeitpunkt des
 Inkrafttretens das neue Recht.
 
-3. Kapitel:143 Übergangsbestimmung zur Änderung vom 19. Juni 2015
+3. Kapitel:152 Übergangsbestimmung zur Änderung vom 20. März 2015
 Art. 407b
-1 In Scheidungsverfahren, die beim Inkrafttreten der Änderung vom 19. Juni 2015
+1 Für Verfahren, die bei Inkrafttreten der Änderung vom 20. März 2015 rechtshängig
 
-rechtshängig sind, gilt das neue Recht.
-2 Neue Rechtsbegehren, die durch den Wandel des anwendbaren Rechts veranlasst
+sind, gilt das neue Recht.
 
-werden, sind zulässig; nicht angefochtene Teile des Urteils bleiben verbindlich,
-sofern sie sachlich nicht derart eng mit noch zu beurteilenden Rechtsbegehren zusammenhängen, dass sinnvollerweise eine Gesamtbeurteilung stattfinden muss.
-
-142
+151
 
 Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in
 Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719).
-143 Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft
+152 Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft
 seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 
 101
@@ -7288,7 +7367,11 @@ seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 
 Zivilrechtspflege
 
-4. Kapitel:144 Übergangsbestimmung zur Änderung vom 19. Juni 2015
+2 Neue Rechtsbegehren, die durch den Wechsel des anwendbaren Rechts veranlasst
+werden, sind zulässig; nicht angefochtene Teile eines Entscheids bleiben verbindlich, sofern sie sachlich nicht derart eng mit noch zu beurteilenden Rechtsbegehren
+zusammenhängen, dass sinnvollerweise eine Gesamtbeurteilung stattfinden muss.
+
+4. Kapitel:153 Übergangsbestimmung zur Änderung vom 19. Juni 2015
 Art. 407c
 1 In Scheidungsverfahren, die beim Inkrafttreten der Änderung vom 19. Juni 2015
 
@@ -7303,13 +7386,13 @@ Art. 408
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttreten: 1. Januar 2011145
+Datum des Inkrafttreten: 1. Januar 2011154
 
-144
+153
 
 Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei
 Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-145 BRB vom 31. März 2010
+154 BRB vom 31. März 2010
 
 102
 
@@ -7322,17 +7405,17 @@ Anhang 1
 
 Aufhebung und Änderung bisherigen Rechts
 I. Aufhebung bisherigen Rechts
-Das Gerichtsstandsgesetz vom 24. März 2000146 wird aufgehoben.
+Das Gerichtsstandsgesetz vom 24. März 2000155 wird aufgehoben.
 
 II. Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…147
+…156
 
-146
+155
 
 [AS 2000 2355, 2004 2617 Anhang Ziff. 3, 2005 5685 Anhang Ziff. 14, 2006 5379
 Anhang Ziff. II 2]
-147 Die Änderungen können unter AS 2010 1739 konsultiert werden.
+156 Die Änderungen können unter AS 2010 1739 konsultiert werden.
 
 103
 
@@ -7346,7 +7429,7 @@ Anhang 2
 Koordinationsbestimmungen
 1. Koordination der Zivilprozessordnung mit dem neuen
 Kernenergiehaftpflichtgesetz
-Unabhängig davon, ob das Kernenergiehaftpflichtgesetz vom 13. Juni 2008148
+Unabhängig davon, ob das Kernenergiehaftpflichtgesetz vom 13. Juni 2008157
 (neues KHG) oder die Zivilprozessordnung vom 19. Dezember 2008 (ZPO) zuerst in
 Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei
 gleichzeitigem Inkrafttreten die ZPO wie folgt geändert:
@@ -7356,7 +7439,7 @@ Art. 5 Abs. 1 Bst. e
 zuständig ist für:
 e.
 
-Streitigkeiten nach dem Kernenergiehaftpflichtgesetz vom 13. Juni 2008149;
+Streitigkeiten nach dem Kernenergiehaftpflichtgesetz vom 13. Juni 2008158;
 
 Art. 38a
 
@@ -7365,21 +7448,24 @@ Nuklearschäden
 1 Für Klagen aus nuklearen Ereignissen ist zwingend das Gericht des Kantons zu-
 
 ständig, auf dessen Gebiet das Ereignis eingetreten ist.
+
 2 Kann dieser Kanton nicht mit Sicherheit bestimmt werden, so ist zwingend das
+
 Gericht des Kantons zuständig, in welchem die Kernanlage des haftpflichtigen
 Inhabers gelegen ist.
 3 Bestehen nach diesen Regeln mehrere Gerichtsstände, so ist zwingend das Gericht
+
 des Kantons zuständig, der die engste Verbindung zum Ereignis aufweist und am
 meisten von seinen Auswirkungen betroffen ist.
 
 2. Koordination von Ziffer 19 des Anhangs 1 mit dem neuen KHG
-Unabhängig davon, ob das neue KHG150 oder die ZPO zuerst in Kraft tritt, wird mit
+Unabhängig davon, ob das neue KHG159 oder die ZPO zuerst in Kraft tritt, wird mit
 Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Ziffer 19 des Anhangs 1 der ZPO gegenstandslos und das neue KHG wird
 gemäss Ziffer 20 des Anhangs 1 der ZPO geändert.
 
-148
-149
-150
+157
+158
+159
 
 104
 
@@ -7393,12 +7479,12 @@ Zivilprozessordnung
 
 3. Koordination mit der Änderung vom 19. Dezember 2008 des ZGB
 (Erwachsenenschutz, Personenrecht und Kindesrecht)
-Unabhängig davon, ob die Änderung vom 19. Dezember 2008151 des ZGB (Erwachsenenschutz, Personenrecht und Kindesrecht) oder die ZPO zuerst in Kraft tritt,
+Unabhängig davon, ob die Änderung vom 19. Dezember 2008160 des ZGB (Erwachsenenschutz, Personenrecht und Kindesrecht) oder die ZPO zuerst in Kraft tritt,
 wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten die ZPO wie folgt geändert:
-…152
+…161
 
-151
-152
+160
+161
 
 SR 210
 Die Änderungen können unter AS 2010 1739 konsultiert werden.
@@ -7413,91 +7499,91 @@ Inhaltsverzeichnis
 
 1. Teil: Allgemeine Bestimmungen
 1. Titel: Gegenstand und Geltungsbereich
-Gegenstand .................................................................................... Art. 1
-Internationale Verhältnisse ............................................................ Art. 2
-Organisation der Gerichte und der Schlichtungsbehörden ............ Art. 3
+Gegenstand ....................................................................................Art. 1
+Internationale Verhältnisse ............................................................Art. 2
+Organisation der Gerichte und der Schlichtungsbehörden .............Art. 3
 
 2. Titel: Zuständigkeit der Gerichte und Ausstand
 1. Kapitel: Sachliche und funktionelle Zuständigkeit
-Grundsätze ..................................................................................... Art. 4
-Einzige kantonale Instanz .............................................................. Art. 5
-Handelsgericht ............................................................................... Art. 6
+Grundsätze .....................................................................................Art. 4
+Einzige kantonale Instanz ..............................................................Art. 5
+Handelsgericht ...............................................................................Art. 6
 Gericht bei Streitigkeiten aus Zusatzversicherungen zur
-sozialen Krankenversicherung ....................................................... Art. 7
-Direkte Klage beim oberen Gericht ............................................... Art. 8
+sozialen Krankenversicherung .......................................................Art. 7
+Direkte Klage beim oberen Gericht ...............................................Art. 8
 
 2. Kapitel: Örtliche Zuständigkeit
 1. Abschnitt: Allgemeine Bestimmungen
-Zwingende Zuständigkeit .............................................................. Art. 9
-Wohnsitz und Sitz ........................................................................ Art. 10
-Aufenthaltsort .............................................................................. Art. 11
-Niederlassung .............................................................................. Art. 12
-Vorsorgliche Massnahmen .......................................................... Art. 13
-Widerklage ................................................................................... Art. 14
-Streitgenossenschaft und Klagenhäufung .................................... Art. 15
-Streitverkündungsklage ............................................................... Art. 16
-Gerichtsstandsvereinbarung ......................................................... Art. 17
-Einlassung .................................................................................... Art. 18
-Freiwillige Gerichtsbarkeit .......................................................... Art. 19
+Zwingende Zuständigkeit ..............................................................Art. 9
+Wohnsitz und Sitz ........................................................................Art. 10
+Aufenthaltsort ..............................................................................Art. 11
+Niederlassung ..............................................................................Art. 12
+Vorsorgliche Massnahmen ..........................................................Art. 13
+Widerklage ..................................................................................Art. 14
+Streitgenossenschaft und Klagenhäufung ....................................Art. 15
+Streitverkündungsklage ...............................................................Art. 16
+Gerichtsstandsvereinbarung .........................................................Art. 17
+Einlassung....................................................................................Art. 18
+Freiwillige Gerichtsbarkeit ..........................................................Art. 19
 
 2. Abschnitt: Personenrecht
-Persönlichkeits- und Datenschutz ................................................ Art. 20
-Todes- und Verschollenerklärung................................................ Art. 21
-Bereinigung des Zivilstandsregisters ........................................... Art. 22
+Persönlichkeits- und Datenschutz ................................................Art. 20
+Todes- und Verschollenerklärung ................................................Art. 21
+Bereinigung des Zivilstandsregisters ...........................................Art. 22
 
 3. Abschnitt: Familienrecht
-Eherechtliche Gesuche und Klagen ............................................. Art. 23
-Gesuche und Klagen bei eingetragener Partnerschaft ................. Art. 24
-Feststellung und Anfechtung des Kindesverhältnisses ................ Art. 25
-Unterhalts- und Unterstützungsklagen ........................................ Art. 26
+Eherechtliche Gesuche und Klagen .............................................Art. 23
+Gesuche und Klagen bei eingetragener Partnerschaft ..................Art. 24
+Feststellung und Anfechtung des Kindesverhältnisses ................Art. 25
+Unterhalts- und Unterstützungsklagen .........................................Art. 26
 106
 
 Zivilprozessordnung
 
 272
 
-Ansprüche der unverheirateten Mutter .........................................Art. 27
+Ansprüche der unverheirateten Mutter........................................ Art. 27
 
 4. Abschnitt: Erbrecht
-......................................................................................................Art. 28
+.................................................................................................... Art. 28
 
 5. Abschnitt: Sachenrecht
-Grundstücke ..................................................................................Art. 29
-Bewegliche Sachen .......................................................................Art. 30
+Grundstücke ................................................................................ Art. 29
+Bewegliche Sachen ..................................................................... Art. 30
 
 6. Abschnitt: Klagen aus Vertrag
-Grundsatz ......................................................................................Art. 31
-Konsumentenvertrag.....................................................................Art. 32
-Miete und Pacht unbeweglicher Sachen .......................................Art. 33
-Arbeitsrecht ..................................................................................Art. 34
-Verzicht auf die gesetzlichen Gerichtsstände ...............................Art. 35
+Grundsatz .................................................................................... Art. 31
+Konsumentenvertrag ................................................................... Art. 32
+Miete und Pacht unbeweglicher Sachen ..................................... Art. 33
+Arbeitsrecht ................................................................................ Art. 34
+Verzicht auf die gesetzlichen Gerichtsstände.............................. Art. 35
 
 7. Abschnitt: Klagen aus unerlaubter Handlung
-Grundsatz ......................................................................................Art. 36
+Grundsatz .................................................................................... Art. 36
 Schadenersatz bei ungerechtfertigten vorsorglichen
-Massnahmen .................................................................................Art. 37
-Motorfahrzeug- und Fahrradunfälle .............................................Art. 38
-Adhäsionsklage.............................................................................Art. 39
+Massnahmen ............................................................................... Art. 37
+Motorfahrzeug- und Fahrradunfälle ............................................ Art. 38
+Adhäsionsklage ........................................................................... Art. 39
 
 8. Abschnitt: Handelsrecht
-Gesellschaftsrecht .........................................................................Art. 40
-Aufgehoben ...................................................................................Art. 41
+Gesellschaftsrecht ....................................................................... Art. 40
+Aufgehoben ................................................................................. Art. 41
 Fusionen, Spaltungen, Umwandlungen und
-Vermögensübertragungen.............................................................Art. 42
+Vermögensübertragungen ........................................................... Art. 42
 Kraftloserklärung von Wertpapieren und
-Versicherungspolicen; Zahlungsverbot ........................................Art. 43
-Anleihensobligationen ..................................................................Art. 44
-Kollektivanlagen...........................................................................Art. 45
+Versicherungspolicen; Zahlungsverbot ....................................... Art. 43
+Anleihensobligationen ................................................................ Art. 44
+Kollektivanlagen ......................................................................... Art. 45
 
 9. Abschnitt: Schuldbetreibungs- und Konkursrecht
-......................................................................................................Art. 46
+.................................................................................................... Art. 46
 
 3. Kapitel: Ausstand
-Ausstandsgründe...........................................................................Art. 47
-Mitteilungspflicht .........................................................................Art. 48
-Ausstandsgesuch...........................................................................Art. 49
-Entscheid ......................................................................................Art. 50
-Folgen der Verletzung der Ausstandsvorschriften .......................Art. 51
+Ausstandsgründe ......................................................................... Art. 47
+Mitteilungspflicht ....................................................................... Art. 48
+Ausstandsgesuch ......................................................................... Art. 49
+Entscheid .................................................................................... Art. 50
+Folgen der Verletzung der Ausstandsvorschriften ...................... Art. 51
 
 107
 
@@ -7508,44 +7594,44 @@ Zivilrechtspflege
 3. Titel: Verfahrensgrundsätze und
 Prozessvoraussetzungen
 1. Kapitel: Verfahrensgrundsätze
-Handeln nach Treu und Glauben ................................................. Art. 52
-Rechtliches Gehör ........................................................................ Art. 53
-Öffentlichkeit des Verfahrens ...................................................... Art. 54
-Verhandlungs- und Untersuchungsgrundsatz .............................. Art. 55
-Gerichtliche Fragepflicht ............................................................. Art. 56
-Rechtsanwendung von Amtes wegen .......................................... Art. 57
-Dispositions- und Offizialgrundsatz ............................................ Art. 58
+Handeln nach Treu und Glauben .................................................Art. 52
+Rechtliches Gehör........................................................................Art. 53
+Öffentlichkeit des Verfahrens ......................................................Art. 54
+Verhandlungs- und Untersuchungsgrundsatz ..............................Art. 55
+Gerichtliche Fragepflicht .............................................................Art. 56
+Rechtsanwendung von Amtes wegen ..........................................Art. 57
+Dispositions- und Offizialgrundsatz ............................................Art. 58
 
 2. Kapitel: Prozessvoraussetzungen
-Grundsatz ..................................................................................... Art. 59
-Prüfung der Prozessvoraussetzungen .......................................... Art. 60
-Schiedsvereinbarung .................................................................... Art. 61
+Grundsatz.....................................................................................Art. 59
+Prüfung der Prozessvoraussetzungen ...........................................Art. 60
+Schiedsvereinbarung ....................................................................Art. 61
 
 4. Titel: Rechtshängigkeit und Folgen des
 Klagerückzugs
-Beginn der Rechtshängigkeit ....................................................... Art. 62
+Beginn der Rechtshängigkeit .......................................................Art. 62
 Rechtshängigkeit bei fehlender Zuständigkeit und falscher
-Verfahrensart ............................................................................... Art. 63
-Wirkungen der Rechtshängigkeit ................................................ Art. 64
-Folgen des Klagerückzugs ........................................................... Art. 65
+Verfahrensart ...............................................................................Art. 63
+Wirkungen der Rechtshängigkeit .................................................Art. 64
+Folgen des Klagerückzugs ...........................................................Art. 65
 
 5. Titel: Die Parteien und die Beteiligung Dritter
 1. Kapitel: Partei- und Prozessfähigkeit
-Parteifähigkeit .............................................................................. Art. 66
-Prozessfähigkeit ........................................................................... Art. 67
+Parteifähigkeit..............................................................................Art. 66
+Prozessfähigkeit ...........................................................................Art. 67
 
 2. Kapitel: Parteivertretung
-Vertragliche Vertretung ............................................................... Art. 68
-Unvermögen der Partei ................................................................ Art. 69
+Vertragliche Vertretung ...............................................................Art. 68
+Unvermögen der Partei ................................................................Art. 69
 
 3. Kapitel: Streitgenossenschaft
-Notwendige Streitgenossenschaft ................................................ Art. 70
-Einfache Streitgenossenschaft ..................................................... Art. 71
-Gemeinsame Vertretung .............................................................. Art. 72
+Notwendige Streitgenossenschaft ................................................Art. 70
+Einfache Streitgenossenschaft .....................................................Art. 71
+Gemeinsame Vertretung ..............................................................Art. 72
 
 4. Kapitel: Intervention
 1. Abschnitt: Hauptintervention
-..................................................................................................... Art. 73
+.....................................................................................................Art. 73
 108
 
 Zivilprozessordnung
@@ -7553,46 +7639,46 @@ Zivilprozessordnung
 272
 
 2. Abschnitt: Nebenintervention
-Grundsatz ......................................................................................Art. 74
-Gesuch ..........................................................................................Art. 75
-Rechte der intervenierenden Person .............................................Art. 76
-Wirkungen der Intervention..........................................................Art. 77
+Grundsatz .................................................................................... Art. 74
+Gesuch ........................................................................................ Art. 75
+Rechte der intervenierenden Person ............................................ Art. 76
+Wirkungen der Intervention ........................................................ Art. 77
 
 5. Kapitel: Streitverkündung
 1. Abschnitt: Einfache Streitverkündung
-Grundsätze ....................................................................................Art. 78
-Stellung der streitberufenen Person ..............................................Art. 79
-Wirkungen der Streitverkündung .................................................Art. 80
+Grundsätze .................................................................................. Art. 78
+Stellung der streitberufenen Person ............................................ Art. 79
+Wirkungen der Streitverkündung ................................................ Art. 80
 
 2. Abschnitt: Streitverkündungsklage
-Grundsätze ....................................................................................Art. 81
-Verfahren ......................................................................................Art. 82
+Grundsätze .................................................................................. Art. 81
+Verfahren .................................................................................... Art. 82
 
 6. Kapitel: Parteiwechsel
-......................................................................................................Art. 83
+.................................................................................................... Art. 83
 
 6. Titel: Klagen
-Leistungsklage ..............................................................................Art. 84
-Unbezifferte Forderungsklage ......................................................Art. 85
-Teilklage .......................................................................................Art. 86
-Gestaltungsklage...........................................................................Art. 87
-Feststellungsklage.........................................................................Art. 88
-Verbandsklage ..............................................................................Art. 89
-Klagenhäufung .............................................................................Art. 90
+Leistungsklage ............................................................................ Art. 84
+Unbezifferte Forderungsklage .................................................... Art. 85
+Teilklage ..................................................................................... Art. 86
+Gestaltungsklage ......................................................................... Art. 87
+Feststellungsklage ....................................................................... Art. 88
+Verbandsklage ............................................................................ Art. 89
+Klagenhäufung............................................................................ Art. 90
 
 7. Titel: Streitwert
-Grundsatz ......................................................................................Art. 91
-Wiederkehrende Nutzungen und Leistungen ...............................Art. 92
-Streitgenossenschaft und Klagenhäufung.....................................Art. 93
-Widerklage ...................................................................................Art. 94
+Grundsatz .................................................................................... Art. 91
+Wiederkehrende Nutzungen und Leistungen .............................. Art. 92
+Streitgenossenschaft und Klagenhäufung ................................... Art. 93
+Widerklage.................................................................................. Art. 94
 
 8. Titel: Prozesskosten und unentgeltliche
 Rechtspflege
 1. Kapitel: Prozesskosten
-Begriffe .........................................................................................Art. 95
-Tarife ............................................................................................Art. 96
-Aufklärung über die Prozesskosten ..............................................Art. 97
-Kostenvorschuss ...........................................................................Art. 98
+Begriffe ....................................................................................... Art. 95
+Tarife .......................................................................................... Art. 96
+Aufklärung über die Prozesskosten............................................. Art. 97
+Kostenvorschuss ......................................................................... Art. 98
 
 109
 
@@ -7600,47 +7686,47 @@ Kostenvorschuss ................................................................
 
 Zivilrechtspflege
 
-Sicherheit für die Parteientschädigung ........................................ Art. 99
-Art und Höhe der Sicherheit ...................................................... Art. 100
-Leistung des Vorschusses und der Sicherheit ............................ Art. 101
-Vorschuss für Beweiserhebungen.............................................. Art. 102
-Rechtsmittel ............................................................................... Art. 103
+Sicherheit für die Parteientschädigung ........................................Art. 99
+Art und Höhe der Sicherheit ......................................................Art. 100
+Leistung des Vorschusses und der Sicherheit ............................Art. 101
+Vorschuss für Beweiserhebungen ..............................................Art. 102
+Rechtsmittel ...............................................................................Art. 103
 
 2. Kapitel: Verteilung und Liquidation der Prozesskosten
-Entscheid über die Prozesskosten .............................................. Art. 104
-Festsetzung und Verteilung der Prozesskosten.......................... Art. 105
-Verteilungsgrundsätze ............................................................... Art. 106
-Verteilung nach Ermessen ......................................................... Art. 107
-Unnötige Prozesskosten ............................................................. Art. 108
-Verteilung bei Vergleich............................................................ Art. 109
-Rechtsmittel ............................................................................... Art. 110
-Liquidation der Prozesskosten ................................................... Art. 111
+Entscheid über die Prozesskosten ..............................................Art. 104
+Festsetzung und Verteilung der Prozesskosten ..........................Art. 105
+Verteilungsgrundsätze ...............................................................Art. 106
+Verteilung nach Ermessen .........................................................Art. 107
+Unnötige Prozesskosten .............................................................Art. 108
+Verteilung bei Vergleich............................................................Art. 109
+Rechtsmittel ...............................................................................Art. 110
+Liquidation der Prozesskosten ...................................................Art. 111
 Stundung, Erlass, Verjährung und Verzinsung der
-Gerichtskosten ........................................................................... Art. 112
+Gerichtskosten ...........................................................................Art. 112
 
 3. Kapitel: Besondere Kostenregelungen
-Schlichtungsverfahren ............................................................... Art. 113
-Entscheidverfahren .................................................................... Art. 114
-Kostentragungspflicht ................................................................ Art. 115
-Kostenbefreiung nach kantonalem Recht .................................. Art. 116
+Schlichtungsverfahren ...............................................................Art. 113
+Entscheidverfahren ....................................................................Art. 114
+Kostentragungspflicht ................................................................Art. 115
+Kostenbefreiung nach kantonalem Recht ..................................Art. 116
 
 4. Kapitel: Unentgeltliche Rechtspflege
-Anspruch .................................................................................... Art. 117
-Umfang ...................................................................................... Art. 118
-Gesuch und Verfahren ............................................................... Art. 119
-Entzug der unentgeltlichen Rechtspflege .................................. Art. 120
-Rechtsmittel ............................................................................... Art. 121
-Liquidation der Prozesskosten ................................................... Art. 122
-Nachzahlung .............................................................................. Art. 123
+Anspruch ...................................................................................Art. 117
+Umfang ......................................................................................Art. 118
+Gesuch und Verfahren ...............................................................Art. 119
+Entzug der unentgeltlichen Rechtspflege ...................................Art. 120
+Rechtsmittel ...............................................................................Art. 121
+Liquidation der Prozesskosten ...................................................Art. 122
+Nachzahlung ..............................................................................Art. 123
 
 9. Titel: Prozessleitung, prozessuales Handeln und
 Fristen
 1. Kapitel: Prozessleitung
-Grundsätze ................................................................................. Art. 124
-Vereinfachung des Prozesses ..................................................... Art. 125
-Sistierung des Verfahrens .......................................................... Art. 126
-Überweisung bei zusammenhängenden Verfahren ................... Art. 127
-Verfahrensdisziplin und mutwillige Prozessführung................. Art. 128
+Grundsätze .................................................................................Art. 124
+Vereinfachung des Prozesses .....................................................Art. 125
+Sistierung des Verfahrens ..........................................................Art. 126
+Überweisung bei zusammenhängenden Verfahren ....................Art. 127
+Verfahrensdisziplin und mutwillige Prozessführung .................Art. 128
 110
 
 Zivilprozessordnung
@@ -7649,93 +7735,93 @@ Zivilprozessordnung
 
 2. Kapitel: Formen des prozessualen Handelns
 1. Abschnitt: Verfahrenssprache
-....................................................................................................Art. 129
+.................................................................................................. Art. 129
 
 2. Abschnitt: Eingaben der Parteien
-Form ...........................................................................................Art. 130
-Anzahl.........................................................................................Art. 131
+Form ......................................................................................... Art. 130
+Anzahl....................................................................................... Art. 131
 Mangelhafte, querulatorische und rechtsmissbräuchliche
-Eingaben .....................................................................................Art. 132
+Eingaben ................................................................................... Art. 132
 
 3. Abschnitt: Gerichtliche Vorladung
-Inhalt ...........................................................................................Art. 133
-Zeitpunkt.....................................................................................Art. 134
-Verschiebung des Erscheinungstermins .....................................Art. 135
+Inhalt ......................................................................................... Art. 133
+Zeitpunkt................................................................................... Art. 134
+Verschiebung des Erscheinungstermins .................................... Art. 135
 
 4. Abschnitt: Gerichtliche Zustellung
-Zuzustellende Urkunden .............................................................Art. 136
-Bei Vertretung ............................................................................Art. 137
-Form ...........................................................................................Art. 138
-Elektronische Zustellung ............................................................Art. 139
-Zustellungsdomizil .....................................................................Art. 140
-Öffentliche Bekanntmachung .....................................................Art. 141
+Zuzustellende Urkunden ........................................................... Art. 136
+Bei Vertretung .......................................................................... Art. 137
+Form ......................................................................................... Art. 138
+Elektronische Zustellung .......................................................... Art. 139
+Zustellungsdomizil ................................................................... Art. 140
+Öffentliche Bekanntmachung ................................................... Art. 141
 
 3. Kapitel: Fristen, Säumnis und Wiederherstellung
 1. Abschnitt: Fristen
-Beginn und Berechnung .............................................................Art. 142
-Einhaltung...................................................................................Art. 143
-Erstreckung .................................................................................Art. 144
-Stillstand der Fristen ...................................................................Art. 145
-Wirkungen des Stillstandes ........................................................Art. 146
+Beginn und Berechnung............................................................ Art. 142
+Einhaltung................................................................................. Art. 143
+Erstreckung ............................................................................... Art. 144
+Stillstand der Fristen ................................................................. Art. 145
+Wirkungen des Stillstandes ....................................................... Art. 146
 
 2. Abschnitt: Säumnis und Wiederherstellung
-Säumnis und Säumnisfolgen ......................................................Art. 147
-Wiederherstellung.......................................................................Art. 148
-Verfahren der Wiederherstellung ...............................................Art. 149
+Säumnis und Säumnisfolgen ..................................................... Art. 147
+Wiederherstellung ..................................................................... Art. 148
+Verfahren der Wiederherstellung .............................................. Art. 149
 
 10. Titel: Beweis
 1. Kapitel: Allgemeine Bestimmungen
-Beweisgegenstand ......................................................................Art. 150
-Bekannte Tatsachen ....................................................................Art. 151
-Recht auf Beweis ........................................................................Art. 152
-Beweiserhebung von Amtes wegen............................................Art. 153
+Beweisgegenstand..................................................................... Art. 150
+Bekannte Tatsachen .................................................................. Art. 151
+Recht auf Beweis ...................................................................... Art. 152
+Beweiserhebung von Amtes wegen .......................................... Art. 153
 111
 
 272
 
 Zivilrechtspflege
 
-Beweisverfügung ....................................................................... Art. 154
-Beweisabnahme ......................................................................... Art. 155
-Wahrung schutzwürdiger Interessen.......................................... Art. 156
-Freie Beweiswürdigung ............................................................. Art. 157
-Vorsorgliche Beweisführung ..................................................... Art. 158
-Organe einer juristischen Person ............................................... Art. 159
+Beweisverfügung .......................................................................Art. 154
+Beweisabnahme .........................................................................Art. 155
+Wahrung schutzwürdiger Interessen ..........................................Art. 156
+Freie Beweiswürdigung .............................................................Art. 157
+Vorsorgliche Beweisführung .....................................................Art. 158
+Organe einer juristischen Person ...............................................Art. 159
 
 2. Kapitel: Mitwirkungspflicht und Verweigerungsrecht
 1. Abschnitt: Allgemeine Bestimmungen
-Mitwirkungspflicht .................................................................... Art. 160
-Aufklärung ................................................................................. Art. 161
-Berechtigte Verweigerung der Mitwirkung ............................... Art. 162
+Mitwirkungspflicht ....................................................................Art. 160
+Aufklärung.................................................................................Art. 161
+Berechtigte Verweigerung der Mitwirkung ...............................Art. 162
 
 2. Abschnitt: Verweigerungsrecht der Parteien
-Verweigerungsrecht ................................................................... Art. 163
-Unberechtigte Verweigerung ..................................................... Art. 164
+Verweigerungsrecht ...................................................................Art. 163
+Unberechtigte Verweigerung .....................................................Art. 164
 
 3. Abschnitt: Verweigerungsrecht Dritter
-Umfassendes Verweigerungsrecht............................................. Art. 165
-Beschränktes Verweigerungsrecht............................................. Art. 166
-Unberechtigte Verweigerung ..................................................... Art. 167
+Umfassendes Verweigerungsrecht .............................................Art. 165
+Beschränktes Verweigerungsrecht .............................................Art. 166
+Unberechtigte Verweigerung .....................................................Art. 167
 
 3. Kapitel: Beweismittel
 1. Abschnitt: Zulässige Beweismittel
-................................................................................................... Art. 168
+...................................................................................................Art. 168
 
 2. Abschnitt: Zeugnis
-Gegenstand ................................................................................ Art. 169
-Vorladung .................................................................................. Art. 170
-Form der Einvernahme .............................................................. Art. 171
-Inhalt der Einvernahme.............................................................. Art. 172
-Ergänzungsfragen ...................................................................... Art. 173
-Konfrontation ............................................................................. Art. 174
-Zeugnis einer sachverständigen Person ..................................... Art. 175
-Protokoll .................................................................................... Art. 176
+Gegenstand ................................................................................Art. 169
+Vorladung ..................................................................................Art. 170
+Form der Einvernahme ..............................................................Art. 171
+Inhalt der Einvernahme..............................................................Art. 172
+Ergänzungsfragen ......................................................................Art. 173
+Konfrontation ............................................................................Art. 174
+Zeugnis einer sachverständigen Person .....................................Art. 175
+Protokoll ....................................................................................Art. 176
 
 3. Abschnitt: Urkunde
-Begriff ........................................................................................ Art. 177
-Echtheit ...................................................................................... Art. 178
-Beweiskraft öffentlicher Register und Urkunden ...................... Art. 179
-Einreichung ................................................................................ Art. 180
+Begriff .......................................................................................Art. 177
+Echtheit ......................................................................................Art. 178
+Beweiskraft öffentlicher Register und Urkunden.......................Art. 179
+Einreichung................................................................................Art. 180
 
 112
 
@@ -7744,235 +7830,236 @@ Zivilprozessordnung
 272
 
 4. Abschnitt: Augenschein
-Durchführung .............................................................................Art. 181
-Protokoll .....................................................................................Art. 182
+Durchführung............................................................................ Art. 181
+Protokoll ................................................................................... Art. 182
 
 5. Abschnitt: Gutachten
-Grundsätze ..................................................................................Art. 183
-Rechte und Pflichten der sachverständigen Person ....................Art. 184
-Auftrag ........................................................................................Art. 185
-Abklärungen der sachverständigen Person .................................Art. 186
-Erstattung des Gutachtens ..........................................................Art. 187
-Säumnis und Mängel ..................................................................Art. 188
-Schiedsgutachten ........................................................................Art. 189
+Grundsätze ................................................................................ Art. 183
+Rechte und Pflichten der sachverständigen Person ................... Art. 184
+Auftrag ...................................................................................... Art. 185
+Abklärungen der sachverständigen Person ............................... Art. 186
+Erstattung des Gutachtens ......................................................... Art. 187
+Säumnis und Mängel ................................................................ Art. 188
+Schiedsgutachten ...................................................................... Art. 189
 
 6. Abschnitt: Schriftliche Auskunft
-....................................................................................................Art. 190
+.................................................................................................. Art. 190
 
 7. Abschnitt: Parteibefragung und Beweisaussage
-Parteibefragung...........................................................................Art. 191
-Beweisaussage ............................................................................Art. 192
-Protokoll .....................................................................................Art. 193
+Parteibefragung ......................................................................... Art. 191
+Beweisaussage .......................................................................... Art. 192
+Protokoll ................................................................................... Art. 193
 
 11. Titel: Rechtshilfe zwischen schweizerischen
 Gerichten
-Grundsatz ....................................................................................Art. 194
-Direkte Prozesshandlungen in einem andern Kanton .................Art. 195
-Rechtshilfe ..................................................................................Art. 196
+Grundsatz .................................................................................. Art. 194
+Direkte Prozesshandlungen in einem andern Kanton................ Art. 195
+Rechtshilfe ................................................................................ Art. 196
 
 2. Teil: Besondere Bestimmungen
 1. Titel: Schlichtungsversuch
 1. Kapitel: Geltungsbereich und Schlichtungsbehörde
-Grundsatz ....................................................................................Art. 197
-Ausnahmen .................................................................................Art. 198
-Verzicht auf das Schlichtungsverfahren .....................................Art. 199
-Paritätische Schlichtungsbehörden .............................................Art. 200
-Aufgaben der Schlichtungsbehörde ............................................Art. 201
+Grundsatz .................................................................................. Art. 197
+Ausnahmen ............................................................................... Art. 198
+Verzicht auf das Schlichtungsverfahren.................................... Art. 199
+Paritätische Schlichtungsbehörden ........................................... Art. 200
+Aufgaben der Schlichtungsbehörde .......................................... Art. 201
 
 2. Kapitel: Schlichtungsverfahren
-Einleitung ...................................................................................Art. 202
-Verhandlung ...............................................................................Art. 203
-Persönliches Erscheinen .............................................................Art. 204
-Vertraulichkeit des Verfahrens ...................................................Art. 205
+Einleitung ................................................................................. Art. 202
+Verhandlung ............................................................................. Art. 203
+Persönliches Erscheinen ........................................................... Art. 204
+Vertraulichkeit des Verfahrens ................................................. Art. 205
 113
 
 272
 
 Zivilrechtspflege
 
-Säumnis...................................................................................... Art. 206
-Kosten des Schlichtungsverfahrens ........................................... Art. 207
+Säumnis .....................................................................................Art. 206
+Kosten des Schlichtungsverfahrens ...........................................Art. 207
 
 3. Kapitel: Einigung und Klagebewilligung
-Einigung der Parteien ................................................................ Art. 208
-Klagebewilligung ....................................................................... Art. 209
+Einigung der Parteien ................................................................Art. 208
+Klagebewilligung.......................................................................Art. 209
 
 4. Kapitel: Urteilsvorschlag und Entscheid
-Urteilsvorschlag ......................................................................... Art. 210
-Wirkungen ................................................................................. Art. 211
-Entscheid.................................................................................... Art. 212
+Urteilsvorschlag .........................................................................Art. 210
+Wirkungen .................................................................................Art. 211
+Entscheid ...................................................................................Art. 212
 
 2. Titel: Mediation
-Mediation statt Schlichtungsverfahren ...................................... Art. 213
-Mediation im Entscheidverfahren.............................................. Art. 214
-Organisation und Durchführung der Mediation ........................ Art. 215
-Verhältnis zum gerichtlichen Verfahren .................................... Art. 216
-Genehmigung einer Vereinbarung ............................................. Art. 217
-Kosten der Mediation ................................................................ Art. 218
+Mediation statt Schlichtungsverfahren.......................................Art. 213
+Mediation im Entscheidverfahren ..............................................Art. 214
+Organisation und Durchführung der Mediation .........................Art. 215
+Verhältnis zum gerichtlichen Verfahren ....................................Art. 216
+Genehmigung einer Vereinbarung .............................................Art. 217
+Kosten der Mediation ................................................................Art. 218
 
 3. Titel: Ordentliches Verfahren
 1. Kapitel: Geltungsbereich
-................................................................................................... Art. 219
+...................................................................................................Art. 219
 
 2. Kapitel: Schriftenwechsel und Vorbereitung der
 Hauptverhandlung
-Einleitung ................................................................................... Art. 220
-Klage .......................................................................................... Art. 221
-Klageantwort.............................................................................. Art. 222
-Versäumte Klageantwort ........................................................... Art. 223
-Widerklage ................................................................................. Art. 224
-Zweiter Schriftenwechsel .......................................................... Art. 225
-Instruktionsverhandlung ............................................................ Art. 226
-Klageänderung ........................................................................... Art. 227
+Einleitung ..................................................................................Art. 220
+Klage .........................................................................................Art. 221
+Klageantwort .............................................................................Art. 222
+Versäumte Klageantwort ...........................................................Art. 223
+Widerklage ................................................................................Art. 224
+Zweiter Schriftenwechsel ..........................................................Art. 225
+Instruktionsverhandlung ............................................................Art. 226
+Klageänderung ...........................................................................Art. 227
 
 3. Kapitel: Hauptverhandlung
-Erste Parteivorträge ................................................................... Art. 228
-Neue Tatsachen und Beweismittel............................................. Art. 229
-Klageänderung ........................................................................... Art. 230
-Beweisabnahme ......................................................................... Art. 231
-Schlussvorträge .......................................................................... Art. 232
-Verzicht auf die Hauptverhandlung ........................................... Art. 233
+Erste Parteivorträge ...................................................................Art. 228
+Neue Tatsachen und Beweismittel .............................................Art. 229
+Klageänderung ...........................................................................Art. 230
+Beweisabnahme .........................................................................Art. 231
+Schlussvorträge..........................................................................Art. 232
+Verzicht auf die Hauptverhandlung ...........................................Art. 233
 114
 
 Zivilprozessordnung
 
 272
 
-Säumnis an der Hauptverhandlung .............................................Art. 234
+Säumnis an der Hauptverhandlung ........................................... Art. 234
 
 4. Kapitel: Protokoll
-....................................................................................................Art. 235
+.................................................................................................. Art. 235
 
 5. Kapitel: Entscheid
-Endentscheid...............................................................................Art. 236
-Zwischenentscheid .....................................................................Art. 237
-Inhalt ...........................................................................................Art. 238
-Eröffnung und Begründung ........................................................Art. 239
-Mitteilung und Veröffentlichung des Entscheides .....................Art. 240
+Endentscheid ............................................................................. Art. 236
+Zwischenentscheid .................................................................... Art. 237
+Inhalt ......................................................................................... Art. 238
+Eröffnung und Begründung ...................................................... Art. 239
+Mitteilung und Veröffentlichung des Entscheides .................... Art. 240
 
 6. Kapitel: Beendigung des Verfahrens ohne Entscheid
-Vergleich, Klageanerkennung, Klagerückzug ............................Art. 241
-Gegenstandslosigkeit aus anderen Gründen ...............................Art. 242
+Vergleich, Klageanerkennung, Klagerückzug .......................... Art. 241
+Gegenstandslosigkeit aus anderen Gründen.............................. Art. 242
 
 4. Titel: Vereinfachtes Verfahren
-Geltungsbereich ..........................................................................Art. 243
-Vereinfachte Klage .....................................................................Art. 244
-Vorladung zur Verhandlung und Stellungnahme .......................Art. 245
-Prozessleitende Verfügungen .....................................................Art. 246
-Feststellung des Sachverhaltes ...................................................Art. 247
+Geltungsbereich ........................................................................ Art. 243
+Vereinfachte Klage ................................................................... Art. 244
+Vorladung zur Verhandlung und Stellungnahme ...................... Art. 245
+Prozessleitende Verfügungen.................................................... Art. 246
+Feststellung des Sachverhaltes .................................................. Art. 247
 
 5. Titel: Summarisches Verfahren
 1. Kapitel: Geltungsbereich
-Grundsatz ....................................................................................Art. 248
-Zivilgesetzbuch...........................................................................Art. 249
-Obligationenrecht .......................................................................Art. 250
+Grundsatz .................................................................................. Art. 248
+Zivilgesetzbuch ......................................................................... Art. 249
+Obligationenrecht ..................................................................... Art. 250
 Bundesgesetz vom 11. April 1889 über Schuldbetreibung
-und Konkurs ...............................................................................Art. 251
+und Konkurs ............................................................................. Art. 251
 
 2. Kapitel: Verfahren und Entscheid
-Gesuch ........................................................................................Art. 252
-Stellungnahme ............................................................................Art. 253
-Beweismittel ...............................................................................Art. 254
-Untersuchungsgrundsatz.............................................................Art. 255
-Entscheid ....................................................................................Art. 256
+Gesuch ...................................................................................... Art. 252
+Stellungnahme .......................................................................... Art. 253
+Beweismittel ............................................................................. Art. 254
+Untersuchungsgrundsatz ........................................................... Art. 255
+Entscheid .................................................................................. Art. 256
 
 3. Kapitel: Rechtsschutz in klaren Fällen
-....................................................................................................Art. 257
+.................................................................................................. Art. 257
 
 4. Kapitel: Gerichtliches Verbot
-Grundsatz ....................................................................................Art. 258
+Grundsatz .................................................................................. Art. 258
+
 115
 
 272
 
 Zivilrechtspflege
 
-Bekanntmachung ....................................................................... Art. 259
-Einsprache.................................................................................. Art. 260
+Bekanntmachung .......................................................................Art. 259
+Einsprache .................................................................................Art. 260
 
 5. Kapitel: Vorsorgliche Massnahmen und Schutzschrift
 1. Abschnitt: Vorsorgliche Massnahmen
-Grundsatz ................................................................................... Art. 261
-Inhalt .......................................................................................... Art. 262
-Massnahmen vor Rechtshängigkeit ........................................... Art. 263
-Sicherheitsleistung und Schadenersatz ...................................... Art. 264
-Superprovisorische Massnahmen .............................................. Art. 265
-Massnahmen gegen Medien ...................................................... Art. 266
-Vollstreckung ............................................................................. Art. 267
-Änderung und Aufhebung ......................................................... Art. 268
-Vorbehalt ................................................................................... Art. 269
+Grundsatz...................................................................................Art. 261
+Inhalt..........................................................................................Art. 262
+Massnahmen vor Rechtshängigkeit ...........................................Art. 263
+Sicherheitsleistung und Schadenersatz ......................................Art. 264
+Superprovisorische Massnahmen...............................................Art. 265
+Massnahmen gegen Medien.......................................................Art. 266
+Vollstreckung ............................................................................Art. 267
+Änderung und Aufhebung .........................................................Art. 268
+Vorbehalt ...................................................................................Art. 269
 
 2. Abschnitt: Schutzschrift
-................................................................................................... Art. 270
+...................................................................................................Art. 270
 
 6. Titel: Besondere eherechtliche Verfahren
 1. Kapitel: Angelegenheiten des summarischen
 Verfahrens
-Geltungsbereich ......................................................................... Art. 271
-Untersuchungsgrundsatz ............................................................ Art. 272
-Verfahren ................................................................................... Art. 273
+Geltungsbereich .........................................................................Art. 271
+Untersuchungsgrundsatz ............................................................Art. 272
+Verfahren ...................................................................................Art. 273
 
 2. Kapitel: Scheidungsverfahren
 1. Abschnitt: Allgemeine Bestimmungen
-Einleitung ................................................................................... Art. 274
-Aufhebung des gemeinsamen Haushalts ................................... Art. 275
-Vorsorgliche Massnahmen ........................................................ Art. 276
-Feststellung des Sachverhalts .................................................... Art. 277
-Persönliches Erscheinen ............................................................ Art. 278
-Genehmigung der Vereinbarung................................................ Art. 279
-Vereinbarung über die berufliche Vorsorge .............................. Art. 280
-Fehlende Einigung über den Vorsorgeausgleich ....................... Art. 281
-Unterhaltsbeiträge ...................................................................... Art. 282
-Einheit des Entscheids ............................................................... Art. 283
-Änderung rechtskräftig entschiedener Scheidungsfolgen ......... Art. 284
+Einleitung ..................................................................................Art. 274
+Aufhebung des gemeinsamen Haushalts....................................Art. 275
+Vorsorgliche Massnahmen ........................................................Art. 276
+Feststellung des Sachverhalts ....................................................Art. 277
+Persönliches Erscheinen ............................................................Art. 278
+Genehmigung der Vereinbarung ................................................Art. 279
+Vereinbarung über die berufliche Vorsorge ...............................Art. 280
+Fehlende Einigung über den Vorsorgeausgleich........................Art. 281
+Unterhaltsbeiträge ......................................................................Art. 282
+Einheit des Entscheids ...............................................................Art. 283
+Änderung rechtskräftig entschiedener Scheidungsfolgen ..........Art. 284
 
 2. Abschnitt: Scheidung auf gemeinsames Begehren
-Eingabe bei umfassender Einigung ........................................... Art. 285
+Eingabe bei umfassender Einigung ............................................Art. 285
 116
 
 Zivilprozessordnung
 
 272
 
-Eingabe bei Teileinigung ............................................................Art. 286
-Anhörung der Parteien ................................................................Art. 287
-Fortsetzung des Verfahrens und Entscheid ................................Art. 288
-Rechtsmittel ................................................................................Art. 289
+Eingabe bei Teileinigung .......................................................... Art. 286
+Anhörung der Parteien .............................................................. Art. 287
+Fortsetzung des Verfahrens und Entscheid ............................... Art. 288
+Rechtsmittel .............................................................................. Art. 289
 
 3. Abschnitt: Scheidungsklage
-Einreichung der Klage ................................................................Art. 290
-Einigungsverhandlung ................................................................Art. 291
-Wechsel zur Scheidung auf gemeinsames Begehren .................Art. 292
-Klageänderung ............................................................................Art. 293
+Einreichung der Klage .............................................................. Art. 290
+Einigungsverhandlung .............................................................. Art. 291
+Wechsel zur Scheidung auf gemeinsames Begehren ................ Art. 292
+Klageänderung .......................................................................... Art. 293
 
 4. Abschnitt: Eheungültigkeits- und
 Ehetrennungsklagen
-....................................................................................................Art. 294
+.................................................................................................. Art. 294
 
 7. Titel: Kinderbelange in familienrechtlichen
 Angelegenheiten
 1. Kapitel: Allgemeine Bestimmungen
-Grundsatz ....................................................................................Art. 295
-Untersuchungs- und Offizialgrundsatz .......................................Art. 296
-Anhörung der Eltern und Mediation...........................................Art. 297
-Anhörung des Kindes .................................................................Art. 298
-Anordnung einer Vertretung des Kindes ....................................Art. 299
-Kompetenzen der Vertretung .....................................................Art. 300
-Eröffnung des Entscheides .........................................................Art. 301
-Unterhaltsbeiträge.....................................................................Art. 301a
+Grundsatz .................................................................................. Art. 295
+Untersuchungs- und Offizialgrundsatz ..................................... Art. 296
+Anhörung der Eltern und Mediation ......................................... Art. 297
+Anhörung des Kindes ............................................................... Art. 298
+Anordnung einer Vertretung des Kindes................................... Art. 299
+Kompetenzen der Vertretung .................................................... Art. 300
+Eröffnung des Entscheides........................................................ Art. 301
+Unterhaltsbeiträge ................................................................... Art. 301a
 
 2. Kapitel: Summarisches Verfahren: Geltungsbereich
-....................................................................................................Art. 302
+.................................................................................................. Art. 302
 
 3. Kapitel: Unterhalts- und Vaterschaftsklage
-Vorsorgliche Massnahmen .........................................................Art. 303
-Zuständigkeit ..............................................................................Art. 304
+Vorsorgliche Massnahmen ....................................................... Art. 303
+Zuständigkeit ............................................................................ Art. 304
 
 8. Titel: Verfahren bei eingetragener Partnerschaft
 1. Kapitel: Angelegenheiten des summarischen
 Verfahrens
-Geltungsbereich ..........................................................................Art. 305
-Verfahren ....................................................................................Art. 306
+Geltungsbereich ........................................................................ Art. 305
+Verfahren .................................................................................. Art. 306
 
 117
 
@@ -7982,45 +8069,44 @@ Zivilrechtspflege
 
 2. Kapitel: Auflösung und Ungültigkeit der eingetragenen
 Partnerschaft
-................................................................................................... Art. 307
+...................................................................................................Art. 307
+
+3. Kapitel: Kinderbelange in Verfahren bei eingetragener
+Partnerschaft
+.................................................................................................Art. 307a
 
 9. Titel: Rechtsmittel
 1. Kapitel: Berufung
 1. Abschnitt: Anfechtbare Entscheide und
 Berufungsgründe
-Anfechtbare Entscheide ............................................................. Art. 308
-Ausnahmen ................................................................................ Art. 309
-Berufungsgründe........................................................................ Art. 310
+Anfechtbare Entscheide .............................................................Art. 308
+Ausnahmen ................................................................................Art. 309
+Berufungsgründe .......................................................................Art. 310
 
 2. Abschnitt: Berufung, Berufungsantwort und
 Anschlussberufung
-Einreichen der Berufung ............................................................ Art. 311
-Berufungsantwort ...................................................................... Art. 312
-Anschlussberufung .................................................................... Art. 313
-Summarisches Verfahren ........................................................... Art. 314
+Einreichen der Berufung ............................................................Art. 311
+Berufungsantwort ......................................................................Art. 312
+Anschlussberufung ....................................................................Art. 313
+Summarisches Verfahren ...........................................................Art. 314
 
 3. Abschnitt: Wirkungen und Verfahren der Berufung
-Aufschiebende Wirkung ............................................................ Art. 315
-Verfahren vor der Rechtsmittelinstanz ...................................... Art. 316
-Neue Tatsachen, neue Beweismittel und Klageänderung.......... Art. 317
-Entscheid.................................................................................... Art. 318
+Aufschiebende Wirkung ............................................................Art. 315
+Verfahren vor der Rechtsmittelinstanz ......................................Art. 316
+Neue Tatsachen, neue Beweismittel und Klageänderung ..........Art. 317
+Entscheid ...................................................................................Art. 318
 
 2. Kapitel: Beschwerde
-Anfechtungsobjekt ..................................................................... Art. 319
-Beschwerdegründe ..................................................................... Art. 320
-Einreichen der Beschwerde ....................................................... Art. 321
-Beschwerdeantwort.................................................................... Art. 322
-Anschlussbeschwerde ................................................................ Art. 323
-Stellungnahme der Vorinstanz ................................................... Art. 324
-Aufschiebende Wirkung ............................................................ Art. 325
-Neue Anträge, neue Tatsachen und neue Beweismittel............. Art. 326
-Verfahren und Entscheid ........................................................... Art. 327
+Anfechtungsobjekt .....................................................................Art. 319
+Beschwerdegründe.....................................................................Art. 320
+Einreichen der Beschwerde .......................................................Art. 321
+Beschwerdeantwort ...................................................................Art. 322
+Anschlussbeschwerde ................................................................Art. 323
+Stellungnahme der Vorinstanz ...................................................Art. 324
+Aufschiebende Wirkung ............................................................Art. 325
+Neue Anträge, neue Tatsachen und neue Beweismittel .............Art. 326
+Verfahren und Entscheid ...........................................................Art. 327
 Vollstreckbarerklärung nach Lugano-Übereinkommen ...........Art. 327a
-
-3. Kapitel: Revision
-Revisionsgründe ........................................................................ Art. 328
-Revisionsgesuch und Revisionsfristen ...................................... Art. 329
-Stellungnahme der Gegenpartei ................................................. Art. 330
 
 118
 
@@ -8028,139 +8114,138 @@ Zivilprozessordnung
 
 272
 
-Aufschiebende Wirkung .............................................................Art. 331
-Entscheid über das Revisionsgesuch ..........................................Art. 332
-Neuer Entscheid in der Sache .....................................................Art. 333
+3. Kapitel: Revision
+Revisionsgründe ....................................................................... Art. 328
+Revisionsgesuch und Revisionsfristen ...................................... Art. 329
+Stellungnahme der Gegenpartei ................................................ Art. 330
+Aufschiebende Wirkung ........................................................... Art. 331
+Entscheid über das Revisionsgesuch......................................... Art. 332
+Neuer Entscheid in der Sache ................................................... Art. 333
 
 4. Kapitel: Erläuterung und Berichtigung
-....................................................................................................Art. 334
+.................................................................................................. Art. 334
 
 10. Titel: Vollstreckung
 1. Kapitel: Vollstreckung von Entscheiden
-Geltungsbereich ..........................................................................Art. 335
-Vollstreckbarkeit ........................................................................Art. 336
-Direkte Vollstreckung ................................................................Art. 337
-Vollstreckungsgesuch .................................................................Art. 338
-Zuständigkeit und Verfahren ......................................................Art. 339
-Sichernde Massnahmen ..............................................................Art. 340
+Geltungsbereich ........................................................................ Art. 335
+Vollstreckbarkeit....................................................................... Art. 336
+Direkte Vollstreckung ............................................................... Art. 337
+Vollstreckungsgesuch ............................................................... Art. 338
+Zuständigkeit und Verfahren .................................................... Art. 339
+Sichernde Massnahmen ............................................................ Art. 340
 Prüfung der Vollstreckbarkeit und Stellungnahme der
-unterlegenen Partei .....................................................................Art. 341
+unterlegenen Partei ................................................................... Art. 341
 Vollstreckung einer bedingten oder von einer
-Gegenleistung abhängigen Leistung...........................................Art. 342
-Verpflichtung zu einem Tun, Unterlassen oder Dulden .............Art. 343
-Abgabe einer Willenserklärung ..................................................Art. 344
-Schadenersatz und Umwandlung in Geld...................................Art. 345
-Rechtsmittel Dritter ....................................................................Art. 346
+Gegenleistung abhängigen Leistung ......................................... Art. 342
+Verpflichtung zu einem Tun, Unterlassen oder Dulden ............ Art. 343
+Abgabe einer Willenserklärung ................................................ Art. 344
+Schadenersatz und Umwandlung in Geld ................................. Art. 345
+Rechtsmittel Dritter .................................................................. Art. 346
 
 2. Kapitel: Vollstreckung öffentlicher Urkunden
-Vollstreckbarkeit ........................................................................Art. 347
-Ausnahmen .................................................................................Art. 348
-Urkunde über eine Geldleistung .................................................Art. 349
-Urkunde über eine andere Leistung ............................................Art. 350
-Verfahren vor dem Vollstreckungsgericht .................................Art. 351
-Gerichtliche Beurteilung ............................................................Art. 352
+Vollstreckbarkeit....................................................................... Art. 347
+Ausnahmen ............................................................................... Art. 348
+Urkunde über eine Geldleistung ............................................... Art. 349
+Urkunde über eine andere Leistung .......................................... Art. 350
+Verfahren vor dem Vollstreckungsgericht ................................ Art. 351
+Gerichtliche Beurteilung ........................................................... Art. 352
 
 3. Teil: Schiedsgerichtsbarkeit
 1. Titel: Allgemeine Bestimmungen
-Geltungsbereich ..........................................................................Art. 353
-Schiedsfähigkeit .........................................................................Art. 354
-Sitz des Schiedsgerichtes ............................................................Art. 355
-Zuständige staatliche Gerichte ...................................................Art. 356
-
-2. Titel: Schiedsvereinbarung
-Schiedsvereinbarung...................................................................Art. 357
+Geltungsbereich ........................................................................ Art. 353
+Schiedsfähigkeit........................................................................ Art. 354
 119
 
 272
 
 Zivilrechtspflege
 
-Form ........................................................................................... Art. 358
-Bestreitung der Zuständigkeit des Schiedsgerichts ................... Art. 359
+Sitz des Schiedsgerichtes ...........................................................Art. 355
+Zuständige staatliche Gerichte ...................................................Art. 356
+
+2. Titel: Schiedsvereinbarung
+Schiedsvereinbarung ..................................................................Art. 357
+Form ..........................................................................................Art. 358
+Bestreitung der Zuständigkeit des Schiedsgerichts ....................Art. 359
 
 3. Titel: Bestellung des Schiedsgerichts
-Anzahl der Mitglieder ................................................................ Art. 360
-Ernennung durch die Parteien .................................................... Art. 361
-Ernennung durch das staatliche Gericht .................................... Art. 362
-Offenlegungspflicht ................................................................... Art. 363
-Annahme des Amtes .................................................................. Art. 364
-Sekretariat .................................................................................. Art. 365
-Amtsdauer .................................................................................. Art. 366
+Anzahl der Mitglieder ................................................................Art. 360
+Ernennung durch die Parteien ....................................................Art. 361
+Ernennung durch das staatliche Gericht.....................................Art. 362
+Offenlegungspflicht ...................................................................Art. 363
+Annahme des Amtes ..................................................................Art. 364
+Sekretariat ..................................................................................Art. 365
+Amtsdauer..................................................................................Art. 366
 
 4. Titel: Ablehnung, Abberufung und Ersetzung der
 Mitglieder des Schiedsgerichts
-Ablehnung eines Mitgliedes ...................................................... Art. 367
-Ablehnung des Schiedsgerichts ................................................. Art. 368
-Ablehnungsverfahren ................................................................. Art. 369
-Abberufung ................................................................................ Art. 370
-Ersetzung eines Mitglieds des Schiedsgerichts ......................... Art. 371
+Ablehnung eines Mitgliedes ......................................................Art. 367
+Ablehnung des Schiedsgerichts .................................................Art. 368
+Ablehnungsverfahren.................................................................Art. 369
+Abberufung ................................................................................Art. 370
+Ersetzung eines Mitglieds des Schiedsgerichts ..........................Art. 371
 
 5. Titel: Das Schiedsverfahren
-Rechtshängigkeit........................................................................ Art. 372
-Allgemeine Verfahrensregeln .................................................... Art. 373
-Vorsorgliche Massnahmen, Sicherheit und Schadenersatz ....... Art. 374
-Beweisabnahme und Mitwirkung des staatlichen Gerichts ....... Art. 375
+Rechtshängigkeit .......................................................................Art. 372
+Allgemeine Verfahrensregeln ....................................................Art. 373
+Vorsorgliche Massnahmen, Sicherheit und Schadenersatz ........Art. 374
+Beweisabnahme und Mitwirkung des staatlichen Gerichts ........Art. 375
 Streitgenossenschaft, Klagenhäufung und Beteiligung
-Dritter ......................................................................................... Art. 376
-Verrechnung und Widerklage .................................................... Art. 377
-Kostenvorschuss ........................................................................ Art. 378
-Sicherstellung der Parteientschädigung ..................................... Art. 379
-Unentgeltliche Rechtspflege ...................................................... Art. 380
+Dritter ........................................................................................Art. 376
+Verrechnung und Widerklage ....................................................Art. 377
+Kostenvorschuss ........................................................................Art. 378
+Sicherstellung der Parteientschädigung .....................................Art. 379
+Unentgeltliche Rechtspflege ......................................................Art. 380
 
 6. Titel: Schiedsspruch
-Anwendbares Recht ................................................................... Art. 381
-Beratung und Abstimmung ........................................................ Art. 382
-Zwischen- und Teilschiedssprüche ............................................ Art. 383
-Inhalt des Schiedsspruches ........................................................ Art. 384
-Einigung der Parteien ................................................................ Art. 385
-Zustellung und Hinterlegung ..................................................... Art. 386
-Wirkungen des Schiedsspruches................................................ Art. 387
-
+Anwendbares Recht ...................................................................Art. 381
+Beratung und Abstimmung ........................................................Art. 382
+Zwischen- und Teilschiedssprüche ............................................Art. 383
 120
 
 Zivilprozessordnung
 
 272
 
+Inhalt des Schiedsspruches ....................................................... Art. 384
+Einigung der Parteien................................................................ Art. 385
+Zustellung und Hinterlegung .................................................... Art. 386
+Wirkungen des Schiedsspruches ............................................... Art. 387
 Berichtigung, Erläuterung und Ergänzung des
-Schiedsspruchs ...........................................................................Art. 388
+Schiedsspruchs.......................................................................... Art. 388
 
 7. Titel: Rechtsmittel
 1. Kapitel: Beschwerde
-Beschwerde an das Bundesgericht .............................................Art. 389
-Beschwerde an das kantonale Gericht ........................................Art. 390
-Subsidiarität ................................................................................Art. 391
-Anfechtbare Schiedssprüche.......................................................Art. 392
-Beschwerdegründe .....................................................................Art. 393
-Rückweisung zur Berichtigung oder Ergänzung ........................Art. 394
-Entscheid ....................................................................................Art. 395
+Beschwerde an das Bundesgericht ............................................ Art. 389
+Beschwerde an das kantonale Gericht....................................... Art. 390
+Subsidiarität .............................................................................. Art. 391
+Anfechtbare Schiedssprüche ..................................................... Art. 392
+Beschwerdegründe .................................................................... Art. 393
+Rückweisung zur Berichtigung oder Ergänzung ....................... Art. 394
+Entscheid .................................................................................. Art. 395
 
 2. Kapitel: Revision
-Revisionsgründe .........................................................................Art. 396
-Fristen .........................................................................................Art. 397
-Verfahren ....................................................................................Art. 398
-Rückweisung an das Schiedsgericht ...........................................Art. 399
+Revisionsgründe ....................................................................... Art. 396
+Fristen ....................................................................................... Art. 397
+Verfahren .................................................................................. Art. 398
+Rückweisung an das Schiedsgericht ......................................... Art. 399
 
 4. Teil: Schlussbestimmungen
 1. Titel: Vollzug
-Grundsätze ..................................................................................Art. 400
-Pilotprojekte ...............................................................................Art. 401
+Grundsätze ................................................................................ Art. 400
+Pilotprojekte.............................................................................. Art. 401
 
 2. Titel: Anpassung von Gesetzen
-Aufhebung und Änderung bisherigen Rechts.............................Art. 402
-Koordinationsbestimmungen ......................................................Art. 403
+Aufhebung und Änderung bisherigen Rechts ........................... Art. 402
+Koordinationsbestimmungen .................................................... Art. 403
 
 3. Titel: Übergangsbestimmungen
 1. Kapitel: Übergangsbestimmungen vom
 19. Dezember 2008
-Weitergelten des bisherigen Rechts............................................Art. 404
-Rechtsmittel ................................................................................Art. 405
-Gerichtsstandsvereinbarung .......................................................Art. 406
-Schiedsgerichtsbarkeit ................................................................Art. 407
-
-2. Kapitel: Übergangsbestimmung zur Änderung vom
-28. September 2012
-..................................................................................................Art. 407a
+Weitergelten des bisherigen Rechts .......................................... Art. 404
+Rechtsmittel .............................................................................. Art. 405
+Gerichtsstandsvereinbarung ...................................................... Art. 406
+Schiedsgerichtsbarkeit .............................................................. Art. 407
 
 121
 
@@ -8168,15 +8253,19 @@ Schiedsgerichtsbarkeit .........................................................
 
 Zivilrechtspflege
 
+2. Kapitel: Übergangsbestimmung zur Änderung vom
+28. September 2012
+.................................................................................................Art. 407a
+
 3. Kapitel: Übergangsbestimmung zur Änderung vom
-19. Juni 2015
-................................................................................................. Art. 407b
+20. März 2015
+.................................................................................................Art. 407b
 
 4. Kapitel: Übergangsbestimmung zur Änderung vom
 19. Juni 2015
-..................................................................................................Art. 407c
+................................................................................................. Art. 407c
 
 4. Titel: Referendum und Inkrafttreten
-................................................................................................... Art. 408
+...................................................................................................Art. 408
 
 122
