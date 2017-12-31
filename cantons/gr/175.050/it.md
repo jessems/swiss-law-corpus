@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "175.050"
 title: "Gemeindegesetz des Kantons Graubünden"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/49592/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/49599/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9354"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 175.050
 
 Legge sui comuni del Cantone dei Grigioni
-del 28 aprile 1974 (stato 1 gennaio 2016)
+del 28 aprile 1974 (stato 1 gennaio 2018)
 
 accettata dal Popolo il 28 aprile 19741)
 
@@ -1116,10 +1116,9 @@ Art. 89 *
 1
 Se due o più comuni politici si aggregano, anche i comuni patriziali devono aggregarsi in modo da sovrapporsi. *
 2
-La cittadinanza si orienta al comune politico. *
-3
-Se nel corso di un'aggregazione dei comuni politici i comuni patriziali si sciolgono,
-il patrimonio patriziale può essere trasferito a consorzi patriziali. *
+La cittadinanza si orienta al comune politico. Le persone con attinenza dei comuni
+in via di aggregazione acquisiscono l'attinenza del nuovo comune politico. *
+
 1)
 
 Cfr. gli art. 26 sgg. dell'ordinanza del Gran Consiglio sulla misurazione catastale e la terminazione, CSC 217.250
@@ -1127,6 +1126,14 @@ Cfr. gli art. 26 sgg. dell'ordinanza del Gran Consiglio sulla misurazione catast
 21
 
 175.050
+2bis
+
+Entro tre anni dall'entrata in vigore dell'aggregazione, esse possono richiedere,
+dietro pagamento di un emolumento, che nel registro dello stato civile, a destra della
+nuova attinenza, venga iscritto tra parentesi il nome del precedente comune di attinenza quale indicazione dell'origine. *
+3
+Se nel corso di un'aggregazione dei comuni politici i comuni patriziali si sciolgono,
+il patrimonio patriziale può essere trasferito a consorzi patriziali. *
 Art. 90 *
 
 …
@@ -1171,18 +1178,16 @@ I comuni interessati devono essere sentiti preventivamente.
 3
 La decisione del Gran Consiglio è definitiva. *
 
+22
+
+175.050
 10. Vigilanza *
 Art. 95 *
 I. Principio
 1
 Il Governo esercita ai sensi della Costituzione cantonale la vigilanza sui comuni e
 sugli organi della collaborazione intercomunale, nonché sulle regioni. *
-
-22
-
-175.050
 2
-
 Le decisioni del Governo ai sensi di questo capoverso sono definitive, fatta salve le
 decisioni ai sensi dell'articolo 100 capoverso 1. *
 Art. 96
@@ -1226,12 +1231,6 @@ i principi della gestione finanziaria e della presentazione dei conti vengono di
 2
 I comuni che pianificano uscite uniche o ricorrenti oppure rinunce a entrate che po trebbero portare l'indebitamento a valori critici devono notificarle previamente
 all'organo di vigilanza.
-Art. 97b *
-c) Vigilanza finanziaria particolare
-1
-A seconda dell'esito di un accertamento della situazione finanziaria, il Governo può
-assoggettare un comune, un comune patriziale, una regione o una corporazione di
-comuni a una vigilanza finanziaria particolare.
 1)
 
 Cfr. specialmente gli art. 42 e 77 della presente legge
@@ -1239,8 +1238,13 @@ Cfr. specialmente gli art. 42 e 77 della presente legge
 23
 
 175.050
+Art. 97b *
+c) Vigilanza finanziaria particolare
+1
+A seconda dell'esito di un accertamento della situazione finanziaria, il Governo può
+assoggettare un comune, un comune patriziale, una regione o una corporazione di
+comuni a una vigilanza finanziaria particolare.
 2
-
 L'assoggettamento avviene in tre livelli di intervento diversi:
 a)
 consulenza e assistenza;
@@ -1285,11 +1289,6 @@ dei disposti penali previsti dall'articolo 292 CP2).
 2
 Nei casi di grave violazione dei doveri d'ufficio o di reiterato rifiuto di dare seguito
 a ingiunzioni delle autorità cantonali di vigilanza spetta al Governo il diritto di de cretare, nei confronti di membri di autorità comunali, la destituzione dalla carica.
-Art. 101
-III. Aiuto per la esecutorietà di atti
-1
-Se necessario e su loro richiesta, il Cantone presta ai comuni il proprio aiuto per
-atti esecutori.
 1)
 2)
 
@@ -1299,8 +1298,12 @@ CSC 730.200
 RS 311.0
 
 175.050
+Art. 101
+III. Aiuto per la esecutorietà di atti
+1
+Se necessario e su loro richiesta, il Cantone presta ai comuni il proprio aiuto per
+atti esecutori.
 2
-
 In particolare possono essere messi a disposizione dei comuni gli organi cantonali
 di polizia. *
 
@@ -1337,9 +1340,6 @@ III. Disposizioni transitorie relative alla revisione parziale del
 1
 I circoli devono disciplinare nello statuto la composizione del consiglio di circolo
 entro due anni dall'entrata in vigore della presente legge.
-Art. 103b * IV. Corporazioni patriziali *
-1
-Le corporazioni patriziali esistenti sottostanno alle disposizioni dell'articolo 82.
 
 2)
 3)
@@ -1356,6 +1356,9 @@ RC 1962, 186; (per la LEDP vedi CSC 150.100)
 25
 
 175.050
+Art. 103b * IV. Corporazioni patriziali *
+1
+Le corporazioni patriziali esistenti sottostanno alle disposizioni dell'articolo 82.
 Art. 103c *
 
 V. Disposizioni transitorie relative alla revisione parziale del 23 aprile 2014 concernenti le corporazioni regionali
@@ -1387,16 +1390,15 @@ Art. 103f *
 4. Istituti archivistici
 1
 Gli ultimi organi delle corporazioni regionali sono responsabili per un'archiviazione e una consegna ordinate.
-Art. 103g * 5. Strumenti di lavoro, mobilio e fondi
-1
-Le corporazioni regionali cedono senza dovere indennizzo alcuno alla regione gli
-strumenti di lavoro necessari disponibili al momento del trasferimento e di cui la regione ha bisogno, il mobilio necessario, nonché i fondi necessari e i diritti reali limitati. L'iscrizione nel registro fondiario avviene senza la riscossione di tasse su notificazione da parte della regione.
 
 26
 
 175.050
+Art. 103g * 5. Strumenti di lavoro, mobilio e fondi
+1
+Le corporazioni regionali cedono senza dovere indennizzo alcuno alla regione gli
+strumenti di lavoro necessari disponibili al momento del trasferimento e di cui la regione ha bisogno, il mobilio necessario, nonché i fondi necessari e i diritti reali limitati. L'iscrizione nel registro fondiario avviene senza la riscossione di tasse su notificazione da parte della regione.
 2
-
 Se la corporazione regionale e la regione non giungono a un'intesa per quanto riguarda l'attribuzione di fondi e di diritti reali limitati, decide il Governo in via defi nitiva.
 Art. 103h * 6. Regione
 1
@@ -1407,8 +1409,13 @@ Lo statuto va emanato a norma dell'articolo 62e.
 3
 Lo statuto va inoltrato per approvazione al Governo al più tardi un mese prima
 dell'entrata in vigore della suddivisione del Cantone in regioni.
+Art. 103i *
+VI. Attinenza in caso di aggregazioni di comuni
+1
+Entro tre anni dall'entrata in vigore della presente legge, le persone con attinenza di
+comuni aggregatisi in precedenza possono chiedere, dietro pagamento di un emolumento, che la loro attinenza comunale venga iscritta nel registro dello stato civile secondo il nuovo diritto.
 Art. 104
-VI. Entrata in vigore *
+VII. Entrata in vigore *
 1
 Il Governo stabilisce la data dell'entrata in vigore. 1)
 
@@ -2315,6 +2322,10 @@ Decisione
 13.01.2015
 13.01.2015
 13.01.2015
+13.06.2017
+13.06.2017
+13.06.2017
+13.06.2017
 
 Entrata in vigore
 01.01.2016
@@ -2344,6 +2355,10 @@ Entrata in vigore
 01.02.2015
 01.02.2015
 01.01.2016
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Elemento
 Art. 62'
@@ -2373,6 +2388,10 @@ Art. 103f
 Art. 103g
 Art. 103h
 Art. 104
+Art. 89 cpv. 2
+Art. 89 cpv. 2bis
+Art. 103i
+Art. 104
 
 Cambiamento
 introduzione
@@ -2399,6 +2418,10 @@ introduzione
 introduzione
 introduzione
 introduzione
+introduzione
+introduzione
+modifica titolo
+modifica
 introduzione
 introduzione
 modifica titolo
@@ -2431,6 +2454,10 @@ Rimando AGS
 2015-005
 2015-005
 2015-005
+2017-045
+2017-045
+2017-045
+2017-045
 
 31
 
@@ -3069,6 +3096,8 @@ Art. 88
 Art. 89
 Art. 89 cpv. 1
 Art. 89 cpv. 2
+Art. 89 cpv. 2
+Art. 89 cpv. 2bis
 Art. 89 cpv. 3
 Art. 90
 Art. 90
@@ -3081,8 +3110,6 @@ Art. 93 cpv. 4
 Art. 94
 Art. 94 cpv. 3
 Titolo 10.
-Art. 95
-Art. 95 cpv. 1
 
 34
 
@@ -3139,6 +3166,8 @@ Decisione
 26.11.2000
 14.02.2012
 14.02.2012
+13.06.2017
+13.06.2017
 14.02.2012
 07.12.2005
 13.01.2015
@@ -3151,8 +3180,6 @@ Decisione
 07.12.2005
 31.08.2006
 07.12.2005
-07.12.2005
-13.01.2015
 
 Entrata in vigore
 01.01.2016
@@ -3207,6 +3234,8 @@ Entrata in vigore
 01.01.2001
 01.07.2012
 01.07.2012
+01.01.2018
+01.01.2018
 01.07.2012
 01.07.2006
 01.01.2016
@@ -3219,8 +3248,6 @@ Entrata in vigore
 01.07.2006
 01.01.2007
 01.07.2006
-01.07.2006
-01.01.2016
 
 Cambiamento
 introduzione
@@ -3275,6 +3302,8 @@ revisione totale
 revisione totale
 modifica
 modifica
+modifica
+introduzione
 introduzione
 revisione totale
 abrogazione
@@ -3286,8 +3315,6 @@ revisione totale
 introduzione
 revisione totale
 introduzione
-modifica
-revisione totale
 modifica
 
 Rimando AGS
@@ -3308,14 +3335,18 @@ Rimando AGS
 2006, 3310
 2006, 3310
 2006, 3310
+2017-045
+2017-045
 2015-005
 2006, 3310
 2006, 3310
 2006, 3310
-2015-005
+-
 
 175.050
 Elemento
+Art. 95
+Art. 95 cpv. 1
 Art. 95 cpv. 2
 Art. 96 cpv. 1
 Art. 96 cpv. 2
@@ -3341,10 +3372,14 @@ Art. 103e
 Art. 103f
 Art. 103g
 Art. 103h
+Art. 103i
+Art. 104
 Art. 104
 Art. 104
 
 Decisione
+07.12.2005
+13.01.2015
 31.08.2006
 07.12.2005
 26.11.2000
@@ -3370,10 +3405,14 @@ Decisione
 13.01.2015
 13.01.2015
 13.01.2015
+13.06.2017
 31.08.2006
 13.01.2015
+13.06.2017
 
 Entrata in vigore
+01.07.2006
+01.01.2016
 01.01.2007
 01.07.2006
 01.01.2001
@@ -3399,10 +3438,14 @@ Entrata in vigore
 01.02.2015
 01.02.2015
 01.02.2015
+01.01.2018
 01.01.2007
 01.01.2016
+01.01.2018
 
 Cambiamento
+revisione totale
+modifica
 introduzione
 modifica
 abrogazione
@@ -3428,10 +3471,13 @@ introduzione
 introduzione
 introduzione
 introduzione
+introduzione
+modifica titolo
 modifica titolo
 modifica titolo
 
 Rimando AGS
+2015-005
 2006, 3310
 2014-031
 2014-031
@@ -3445,7 +3491,9 @@ Rimando AGS
 2015-005
 2015-005
 2015-005
+2017-045
 2006, 3311
 2015-005
+2017-045
 
 35
