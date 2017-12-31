@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/177277/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/177278/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -291,49 +291,49 @@ verser à d’autres communes, où ils réalisent un revenu ou ont de la fortune
 total des impôts personnes physiques qu’elle a encaissé au cours du dernier exercice connu, et pour autant que le taux de ses centimes additionnels ait été supérieur au taux moyen
 pondéré des centimes de toutes les communes.
 2 Le taux de la part privilégiée est augmenté de 10% si cet excédent a été supérieur à 25% dudit total.
-Art. 11C(241) Taux de la part privilégiée
-La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2017 :
+Art. 11C(243) Taux de la part privilégiée
+La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2018 :
 1. Aire-la-Ville
 
 80% 24. Gy
 
-75%
+80%
 
 2. Anières
 
 20% 25. Hermance
 
-61%
+57%
 
 3. Avully
 
 80% 26. Jussy
 
-64%
+59%
 
 4. Avusy
 
 80% 27. Laconnex
 
-69%
+75%
 
 5. Bardonnex
 
-78% 28. Lancy
+80% 28. Lancy
 
-58%
+60%
 
 6. Bellevue
 
-35% 29. Meinier
+38% 29. Meinier
 
-71%
+66%
 
 7. Bernex
 
 80% 30. Meyrin
 
-41%
+39%
 
 8. Carouge
 
@@ -343,9 +343,9 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 9. Cartigny
 
-75% 32. Perly-Certoux
+70% 32. Perly-Certoux
 
-57%
+59%
 
 10. Céligny
 
@@ -355,45 +355,45 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 11. Chancy
 
-80% 34. Pregny-Chambésy 28%
+80% 34. Pregny-Chambésy 29%
 
 12. Chêne-Bougeries 26% 35. Presinge
 
-37%
+32%
 
 13. Chêne-Bourg
 
-78% 36. Puplinge
+76% 36. Puplinge
 
-77%
+73%
 
 14. Choulex
 
-48% 37. Russin
+55% 37. Russin
 
-53%
+48%
 
 15. Collex-Bossy
 
 80% 38. Satigny
 
-28%
+27%
 
 16. Collonge-Bellerive 20% 39. Soral
 
-80%
+75%
 
 17. Cologny
 
 20% 40. Thônex
 
-62%
+60%
 
 18. Confignon
 
 80% 41. Troinex
 
-58%
+53%
 
 19. Corsier
 
@@ -405,24 +405,24 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 80% 43. Vernier
 
-78%
+79%
 
 21. Genève
 
 28% 44. Versoix
 
-78%
+75%
 
 22. Genthod
 
 20% 45. Veyrier
 
-49%
+47%
 
-23. Grand-Saconnex 46%
+23. Grand-Saconnex 41%
 
-Art. 12(241) Péréquation centimes additionnels 2017
-Le nombre de centimes additionnels à percevoir en 2017 au profit du fonds de péréquation financière intercommunale est de 43,5. Une part, égale à 20% de l'impôt cantonal sur le
+Art. 12(243) Péréquation centimes additionnels 2018
+Le nombre de centimes additionnels à percevoir en 2018 au profit du fonds de péréquation financière intercommunale est de 43,5. Une part, égale à 20% de l'impôt cantonal sur le
 bénéfice et le capital des personnes morales, leur sert de base d'application.
 
 Chapitre II(26) Taxe professionnelle communale
@@ -441,13 +441,13 @@ Chiffre des affaires
 3,6(240)
 
 3. Agences de voyages
-a) s/commissions
+a) s/commissions et honoraires
 
-1,9(227)
+1,9
 
-b) s/chiffre d’affaires
+b) s/vente de voyages
 
-0,1(227)
+0,2(244)
 
 4. (213)
 5. (235)
@@ -455,7 +455,7 @@ b) s/chiffre d’affaires
 7. Appareils et fournitures médicales
 8. Architectes et géomètres
 
-1,0(227)
+1,2(244)
 2,9(235)
 
 9. (235)
@@ -477,10 +477,12 @@ b) s/primes brutes d’assurance et autres produits
 c) (221)
 12. Véhicules
 a) exploitation de garages, importation et distribution, accessoires, équipements électriques et pièces détachées
-b) parkings
 
 0,2
-6,0(235)
+
+b) parkings
+
+5,0(244)
 
 13. (221)
 14. Avocats, huissiers, notaires et conseillers juridiques
@@ -516,15 +518,9 @@ b) s/commissions et autres produits
 24. (213)
 25. (213)
 26. (124)
-27. Bureaux de placement
-a) de personnel fixe et temporaire
+27. Bureaux de placement de personnel fixe et temporaire
 
-0,7(207)
-
-b) (207)
-c) gain sur transfert de personnes physiques
-
-5,5(197)
+0,7(244)
 
 28. (235)
 29. Cafés, restaurants
@@ -559,14 +555,12 @@ c) ambulances
 37. Chauffage et climatisation
 38. Chaussures, maroquinerie, sellerie (réparation et vente)
 39. Chenils, pensions pour animaux, zoos
+40. Laboratoires d'analyse, instituts de radiologie
 
 0,8(235)
 1,9(235)
 0,6(235)
-
-40. Laboratoires d'analyse, instituts de radiologie
-
-1,9(240)
+2,5(244)
 
 41. (124)
 42. Cinémas
@@ -576,11 +570,11 @@ c) ambulances
 46. Comptables et fiduciaires
 47. Commissaires-priseurs
 
-2,1(227)
+1,1(244)
 2,1(235)
 0,1(235)
 0,3(235)
-1,8(227)
+0,9(244)
 6,0(235)
 
 48. (108)
@@ -613,20 +607,22 @@ c) ambulances
 60. (108)
 61. Ecoles privées
 62. Editions, livres, journaux (fabrication et vente)
-63. Electricité
-a) installation et détail, appareils électroménagers
 
 0,9(235)
 1,0(240)
-0,7(221)
+
+63. Electricité
+a) installation et détail, appareils électroménagers
+
+0,6
 
 b) fabrication et gros
 
-1,7(213)
+1,6
 
 c) centrales de production
 
-1,7(183)
+1,7(244)
 
 64. Entrepreneurs : entreprise générale, génie civil, maçonnerie, carrelage, gypserie-peinture
 65. Entreprises de sécurité
@@ -637,22 +633,26 @@ c) centrales de production
 66. Produits alimentaires
 a) vente au détail
 
-0,2(227)
+0,4
 
 b) vente en gros
 
-0,6(221)
+0,6(244)
 
 67. (221)
 68. Ferblanterie, installations sanitaires et couvreurs
 a) détail et installation
+
+0,8
+
 b) gros
+
+1,7(235)
+
 69. Films (producteurs et distributeurs)
 70. Fleuristes (fleurs naturelles et artificielles)
 71. Fourrures
 
-0,8
-1,7(235)
 0,7(235)
 0,4(221)
 0,3(240)
@@ -678,7 +678,7 @@ b) fabrication et gros
 
 1,0(240)
 1,7(221)
-0,4(227)
+0,8(244)
 1,3(240)
 
 82. (213)
@@ -773,11 +773,11 @@ b) fabrication et gros
 124. Photographes et vidéastes
 125. Pierres précieuses, pierres artificielles et industrielles (en gros)
 126. (225)
-127. (213)
 
 1,2(238)
 0,8(238)
 
+127. (213)
 128. Pompes funèbres
 
 0,8(238)
@@ -792,16 +792,24 @@ b) fabrication et gros
 133. (133)
 134. Professions paramédicales
 a) physiothérapeutes
-b) autres
-135. Psychologues et professions assimilées
-136. Publicité
-a) agences de publicité, communication et conception
-b) entreprises de publicité et d’affichage s/chiffres d’affaires
 
 3,4
+
+b) autres
+
 1,1(242)
+
+135. Psychologues et professions assimilées
+
 4,0(242)
+
+136. Publicité
+a) agences de publicité, communication et conception
+
 0,7(232)
+
+b) entreprises de publicité et d’affichage s/chiffres d’affaires
+
 1,0(232)
 
 c) (225)
@@ -820,6 +828,7 @@ c) (225)
 et autres services
 144. Achats et ventes à l’étranger
 145. Sables et graviers (en gros)
+
 146. Salons de coiffure, instituts de beauté et de bien-être
 147. Serrureries et constructions métalliques
 148. Sociétés d’exploitation de brevets ou de licences (s/royalties encaissées)
@@ -827,6 +836,7 @@ et autres services
 1,5(238)
 0,3(242)
 1,7(232)
+
 0,3(238)
 0,8(232)
 3,0(232)
@@ -868,15 +878,15 @@ b) société de base
 163. Transports internationaux, transitaires et déclarants en douane
 164. Travaux du bois (menuiserie, charpenterie, ébénisterie)
 165. Treillages et clôtures
+166. (108)
+167. (114)
+168. (213)
 
 0,8(232)
 1,0(232)
 0,7(238)
 0,4(242)
 
-166. (108)
-167. (114)
-168. (213)
 169. Vitrerie, stores et encadrements
 
 0,7(242)
@@ -884,7 +894,6 @@ b) société de base
 2 Sur la part du chiffre des affaires constituée par des commissions, le coefficient est uniformément de 4,5‰ sous réserve d’un taux différent fixé pour un groupe professionnel
 particulier.(108)
 3 Le coefficient applicable aux gains réalisés par un contribuable sur des opérations immobilières est de 5,5‰. (108)
-
 4 Sauf disposition contraire, le coefficient applicable est le même pour tous les stades d’activité d’un même groupe professionnel. Lorsqu’une fabrique vend au détail une partie de sa
 production, cette part est taxée au taux des ventes au détail si un tel taux est prévu.(108)
 5 Par ventes en gros, il faut entendre les ventes de marchandises à une entreprise en vue de leur transformation ou de leur revente. (108)
@@ -953,11 +962,11 @@ Art. 29(228) Commune déterminante pour la perception des centimes additionnels
 Est déterminante pour la perception des centimes additionnels communaux la commune de domicile du détenteur au moment de la taxation.
 Art. 29A(228) Calcul de l’impôt et remboursement du trop perçu
 1 Si la date du début de la détention du chien coïncide avec le premier jour d'un trimestre, l’impôt est dû dès ce trimestre; sinon, il est dû dès le trimestre suivant.
+
 2 Le remboursement de l'impôt perçu en trop en cas de fin de détention ou de départ du détenteur hors du canton est effectué sur demande et présentation des justificatifs requis.
 
 Chapitre IIA(95) Impôt sur les cycles et véhicules assimilés
 Art. 29B Rétrocession aux communes(242)
-
 Les communes autorisées à délivrer les signes distinctifs avec permis pour cyclomoteurs reçoivent à titre de rétrocession une somme de 3 F prélevée sur l’impôt perçu à l’occasion de
 la délivrance du signe distinctif.
 
@@ -1028,10 +1037,10 @@ Art. 43(193) Non-paiement de l’impôt
 Art. 44(218)
 Art. 45(218) Modification du bateau
 Tout changement apporté à un bateau de nature à entraîner une modification de l’impôt doit être signalé, sans délai, à la direction générale des véhicules (236).
+
 Art. 45A(218)
 
 Chapitre IV(125)
-
 [Art. 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57] (125)
 
 Chapitre V Taxe sur les compagnies d’assurance contre l’incendie
@@ -1641,6 +1650,8 @@ a. : 12A/1 (n° : 103)
 241. n.t. : 11C, 12
 242. n. : 13A (note), 29B (note);
 n.t. : 12A/1 (n° : 86, 93, 100, 101, 111, 112, 113, 134, 135, 140, 144, 151, 155, 156, 157, 159, 165, 169)
+243. n.t. : 11C, 12
+244. n.t. : 12A/1 (n° : 3, 7, 12, 27, 40, 42, 46, 63, 66, 80)
 
 15.02.2014 15.02.2014
 03.12.2014 01.01.2015
@@ -1654,3 +1665,5 @@ n.t. : 12A/1 (n° : 86, 93, 100, 101, 111, 112, 113, 134, 135, 140, 144, 151, 15
 16.12.2015 01.01.2016
 02.11.2016 01.01.2017
 21.12.2016 01.01.2017
+15.11.2017 01.01.2018
+20.12.2017 01.01.2018
