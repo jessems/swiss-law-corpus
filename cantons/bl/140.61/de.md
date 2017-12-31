@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.61"
 title: "Verordnung über das Übersetzungswesen"
 lang: "de"
-version: "2013-06-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.61/versions/2074/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.61/versions/2094/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3889"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über das Übersetzungswesen
 
-Vom 07.05.2013 (Stand 01.06.2013)
+Vom 07.05.2013 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und § 4 Absatz 1 des Gesetzes vom 6. Juni 1983[^2] über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz),
+gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] sowie gestützt auf § 24 des Gesetzes vom 28. September 2017[^2] über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), \*
 
 beschliesst:
 
@@ -257,15 +257,17 @@ GS 38.0117
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 07.05.2013 | 01.06.2013 | Erlass | Erstfassung | GS 38.0117 |
+| 19.12.2017 | 01.01.2018 | Ingress | geändert | GS 2017.086 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 07.05.2013 | 01.06.2013 | Erstfassung | GS 38.0117 |
+| Ingress | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
 
 [^1]: GS 29.276, SGS 100
-[^2]: GS 28.436, SGS 140
+[^2]: GS 2017.083, SGS 140
 [^3]: GS 38.81, SGS 153.18
 [^4]: SR 220
 [^5]: SR 311.0
