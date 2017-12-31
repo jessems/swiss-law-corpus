@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.112"
 title: "Verordnung über die Berufsbildung"
 lang: "de"
-version: "2017-05-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/416.112/versions/4584/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/416.112/versions/4667/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15710"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Berufsbildung
 
 (VBB)
 
-Vom 11.11.2008 (Stand 01.05.2017)
+Vom 11.11.2008 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -160,7 +160,7 @@ beschliesst:
 
 - a) die Gewerblich-Industrielle Berufsfachschule Solothurn;
 - b) die Gewerblich-Industrielle Berufsfachschule Grenchen;
-- c) die Kaufmännische Berufsfachschule Solothurn-Grenchen;
+- c)\* die Kaufmännische Berufsfachschule Solothurn;
 - d) das Zeitzentrum (Uhrmacherschule) Grenchen;
 - e) das Erwachsenenbildungszentrum Solothurn-Grenchen.
 - f)\* …
@@ -170,7 +170,8 @@ beschliesst:
 - a) die Gewerblich-Industrielle Berufsfachschule Olten;
 - b) die Kaufmännische Berufsfachschule Olten;
 - c) das Erwachsenenbildungszentrum Olten;
-- d)\* das Bildungszentrum Gesundheit und Soziales BZ-GS, bestehend aus der Berufsfachschule und der höheren Fachschule.
+- d)\* die Gesundheitlich-soziale Berufsfachschule Olten;
+- e)\* die Höhere Fachschule Pflege Olten.
 
 <sup>5</sup> …\*
 
@@ -340,9 +341,9 @@ beschliesst:
 
 <sup>2</sup> Die Begleitung umfasst alle Lernorte und auch das Umfeld der Lernenden, soweit es mit der Ausbildung zusammenhängt.
 
-###### § 31<sup>bis</sup>\* Lehrplan für den Berufsmaturitätsunterricht
+###### § 31<sup>bis</sup>\* Lehrpläne\*
 
-<sup>1</sup> Das Departement erlässt den Lehrplan. Der Inhalt richtet sich nach dem Rahmenlehrplan des Bundes.
+<sup>1</sup> Das Departement erlässt die Lehrpläne für den allgemeinbildenden Unterricht, für den Sport und für den Berufsmaturitätsunterricht. Die Inhalte richten sich nach den entsprechenden Rahmenlehrplänen des Bundes.\*
 
 # 5. Überbetriebliche Kurse
 
@@ -444,11 +445,23 @@ beschliesst:
 
 - a) dient der Information und Beratung Jugendlicher und Erwachsener sowie beteiligter Dritter (Erziehungsberechtigte, Lehrpersonen) im Zusammenhang mit der Wahl des Berufes, der Ausbildung, der Laufbahn und der Weiterbildung;
 - b) unterstützt die Lehrpersonen der Sekundarstufe I und II im Berufs- und Studienwahlunterricht der Lernenden;
-- c) hilft Jugendlichen und Erwachsenen bei der Zusammenstellung von Lernleistungen und Kompetenznachweisen.
+- c)\* hilft Jugendlichen und Erwachsenen bei der Zusammenstellung von Lernleistungen und Kompetenznachweisen;
+- d)\* führt die Fachstelle Case Management Berufsbildung (Fachstelle CM BB).
 
 <sup>2</sup> Sie arbeitet mit den Betrieben, den Organisationen der Arbeitswelt und Bildungsinstitutionen aller Stufen zusammen.
 
 <sup>3</sup> Sie stimmt das Leistungsangebot mit den Massnahmen der Arbeitsmarktbehörden sowie mit anderen Institutionen im Bereich der beruflichen Integration ab.
+
+###### § 45<sup>bis</sup>\* Fachstelle CM BB
+
+<sup>1</sup> Die Fachstelle CM BB unterstützt Jugendliche und junge Erwachsene, deren berufliche Integration gefährdet ist oder die keine Anschlusslösung haben, insbesondere mit folgenden Massnahmen:
+
+- a) Beratung und Begleitung;
+- b) Vernetzung mit Hilfsangeboten.
+
+<sup>2</sup> Sie sorgt über institutionelle Grenzen hinweg für ein planmässiges und koordiniertes Vorgehen mit dem Ziel, einen Abschluss auf der Sekundarstufe II herbeizuführen.
+
+<sup>3</sup> Das Angebot der Fachstelle CM BB richtet sich an Jugendliche ab dem zweiten Sekundarschuljahr und an Erwachsene bis zum 25. Altersjahr.
 
 ###### § 46 Beratungs- und Informationszentren (§ 42 GBB)
 
@@ -469,6 +482,8 @@ beschliesst:
 <sup>2</sup> Kosten für besondere Abklärungen, die im Einverständnis mit dem oder der Ratsuchenden beziehungsweise den Erziehungsberechtigten vorgenommen werden, können ganz oder teilweise in Rechnung gestellt werden.
 
 <sup>3</sup> Einzelberatungen von Erwachsenen mit abgeschlossener beruflicher Grundbildung sowie weiterführende Dienstleistungen für Dritte sind kostenpflichtig.
+
+<sup>4</sup> Die Beratungen der Fachstelle CM BB sind kostenlos.\*
 
 # 10. Kommissionen
 
@@ -518,7 +533,7 @@ beschliesst:
 
 <sup>2</sup> Die Beiträge des Kantons an die Kosten der überbetrieblichen Kurse werden mit einem anteiligen Bundesbeitrag von 50 Prozent aus den Mitteln der Pauschale des Bundes entlastet.
 
-<sup>3</sup> Das Amt wird ermächtigt, in begründeten Fällen höhere Beträge auszurichten, insbesondere wenn die empfohlenen Pauschalbeiträge geringere Beiträge als bisher ergeben.
+<sup>3</sup> …\*
 
 <sup>4</sup> Werden Lernenden die grundlegenden Fertigkeiten gemäss § 24 des Gesetzes über die Berufsbildung vom 3. September 2008[^3] betriebsintern vermittelt, wird dem Betrieb die entsprechende Pauschale für den überbetrieblichen Kurs vergütet.
 
@@ -612,6 +627,16 @@ GS 103, 136
 | 05.03.2013 | 01.01.2014 | § 24<sup>ter</sup> | eingefügt | GS 2013, 8 |
 | 05.03.2013 | 01.01.2014 | § 31<sup>bis</sup> | eingefügt | GS 2013, 8 |
 | 21.02.2017 | 01.05.2017 | § 1<sup>bis</sup> | eingefügt | GS 2017, 3 |
+| 26.09.2017 | 01.01.2018 | § 16 Abs. 3, c) | geändert | GS 2017, 47 |
+| 26.09.2017 | 01.01.2018 | § 16 Abs. 4, d) | geändert | GS 2017, 47 |
+| 26.09.2017 | 01.01.2018 | § 16 Abs. 4, e) | eingefügt | GS 2017, 47 |
+| 26.09.2017 | 01.01.2018 | § 31<sup>bis</sup> | Sachüberschrift geändert | GS 2017, 47 |
+| 26.09.2017 | 01.01.2018 | § 31<sup>bis</sup> Abs. 1 | geändert | GS 2017, 47 |
+| 26.09.2017 | 01.01.2018 | § 45 Abs. 1, c) | geändert | GS 2017, 47 |
+| 26.09.2017 | 01.01.2018 | § 45 Abs. 1, d) | eingefügt | GS 2017, 47 |
+| 26.09.2017 | 01.01.2018 | § 45<sup>bis</sup> | eingefügt | GS 2017, 47 |
+| 26.09.2017 | 01.01.2018 | § 48 Abs. 4 | eingefügt | GS 2017, 47 |
+| 26.09.2017 | 01.01.2018 | § 56 Abs. 3 | aufgehoben | GS 2017, 47 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -619,19 +644,29 @@ GS 103, 136
 |---|---|---|---|---|
 | Erlass | 11.11.2008 | 01.01.2009 | Erstfassung | GS 103, 136 |
 | § 1<sup>bis</sup> | 21.02.2017 | 01.05.2017 | eingefügt | GS 2017, 3 |
+| § 16 Abs. 3, c) | 26.09.2017 | 01.01.2018 | geändert | GS 2017, 47 |
 | § 16 Abs. 3, f) | 03.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 54 |
 | § 16 Abs. 4, d) | 29.01.2013 | 01.08.2013 | eingefügt | GS 2013, 3 |
+| § 16 Abs. 4, d) | 26.09.2017 | 01.01.2018 | geändert | GS 2017, 47 |
+| § 16 Abs. 4, e) | 26.09.2017 | 01.01.2018 | eingefügt | GS 2017, 47 |
 | § 16 Abs. 5 | 29.01.2013 | 01.08.2013 | aufgehoben | GS 2013, 3 |
 | § 22 Abs. 1, b) | 29.01.2013 | 01.08.2013 | geändert | GS 2013, 3 |
 | § 22 Abs. 1, c) | 29.01.2013 | 01.08.2013 | eingefügt | GS 2013, 3 |
 | § 24<sup>bis</sup> | 05.03.2013 | 01.01.2014 | eingefügt | GS 2013, 8 |
 | § 24<sup>ter</sup> | 05.03.2013 | 01.01.2014 | eingefügt | GS 2013, 8 |
 | § 31<sup>bis</sup> | 05.03.2013 | 01.01.2014 | eingefügt | GS 2013, 8 |
+| § 31<sup>bis</sup> | 26.09.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 47 |
+| § 31<sup>bis</sup> Abs. 1 | 26.09.2017 | 01.01.2018 | geändert | GS 2017, 47 |
+| § 45 Abs. 1, c) | 26.09.2017 | 01.01.2018 | geändert | GS 2017, 47 |
+| § 45 Abs. 1, d) | 26.09.2017 | 01.01.2018 | eingefügt | GS 2017, 47 |
+| § 45<sup>bis</sup> | 26.09.2017 | 01.01.2018 | eingefügt | GS 2017, 47 |
 | § 47 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
+| § 48 Abs. 4 | 26.09.2017 | 01.01.2018 | eingefügt | GS 2017, 47 |
 | § 53 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
 | § 54 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
 | § 54 Abs. 2 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
 | § 55 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
+| § 56 Abs. 3 | 26.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 47 |
 | § 57 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
 | § 57 Abs. 2 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
 | § 58 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
