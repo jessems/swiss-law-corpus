@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.14"
 title: "Verordnung betreffend Pflichtenheft des Planungs- und Strategieausschusses"
 lang: "de"
-version: "2016-06-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.14/versions/2070/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.14/versions/2088/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3836"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>betreffend Pflichtenheft des Planungs- und Strategieausschusses
 
-Vom 21.12.2010 (Stand 01.06.2016)
+Vom 21.12.2010 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 38 des Verwaltungsorganisationsgesetzes vom 6. Juni 1983[^1],
+gestützt auf § 24 des Gesetzes vom 28. September 2017[^1] über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), \*
 
 beschliesst:
 
@@ -101,12 +101,14 @@ GS 37.0348
 | 24.05.2016 | 01.06.2016 | § 2 Abs. 1, Bst. e. | geändert | GS 2016.013 |
 | 24.05.2016 | 01.06.2016 | § 2 Abs. 1, Bst. f. | geändert | GS 2016.013 |
 | 24.05.2016 | 01.06.2016 | § 2 Abs. 1, Bst. g. | eingefügt | GS 2016.013 |
+| 19.12.2017 | 01.01.2018 | Ingress | geändert | GS 2017.086 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 21.12.2010 | 01.01.2011 | Erstfassung | GS 37.0348 |
+| Ingress | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
 | § 2 Abs. 1, Bst. e. | 24.05.2016 | 01.06.2016 | geändert | GS 2016.013 |
 | § 2 Abs. 1, Bst. f. | 18.06.2013 | 01.07.2013 | eingefügt | GS 38.190 |
 | § 2 Abs. 1, Bst. f. | 24.05.2016 | 01.06.2016 | geändert | GS 2016.013 |
@@ -116,4 +118,4 @@ GS 37.0348
 | § 4 | 18.06.2013 | 01.07.2013 | totalrevidiert | GS 38.190 |
 | § 7 | 18.06.2013 | 01.07.2013 | totalrevidiert | GS 38.190 |
 
-[^1]: GS 28.436, SGS 140
+[^1]: GS 2017.083, SGS 140
