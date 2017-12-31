@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.211"
 title: "Verordnung über die Organisation und die Aufgaben der Staatskanzlei"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/127763/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/127766/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22778"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Staatskanzlei
 (Organisationsverordnung STA, OrV STA)
-vom 18.10.1995 (Stand 01.01.2017)
+vom 18.10.1995 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, 25, 34 und 50 Buchstabe b des Gesetzes vom 20. Juni
@@ -80,7 +80,9 @@ Aufgaben erfüllen können (Art. 95 Abs. 1 des Gesetzes vom 4. Juni 2013
 Artikel 133 der Geschäftsordnung des Grossen Rates vom 4. Juni 2013
 (GO)5);
 n * sie erfüllt Aufgaben im Bereich des Wappenwesens und ist für den Vollzug
-der eidgenössischen Wappenschutzgesetzgebung zuständig.
+der eidgenössischen Wappenschutzgesetzgebung zuständig;
+o * sie vertritt den Kanton Bern im Verein "Polit-Forum Bern" und unterstützt
+diesen bei der Erarbeitung einer langfristig tragfähigen Organisation.
 
 2 Gliederung
 Art. 2
@@ -103,15 +105,12 @@ unterstellt. *
 3
 
 Die Stabsabteilung und die Ämter gliedern sich nach Bedarf in weitere Organisationseinheiten. *
-Art. 3 *
 
 3)
 2)
 3)
 4)
 5)
-
-…
 
 Die Buchstaben h bis k entsprechen den bisherigen Buchstaben g bis i
 Die Buchstaben h bis k entsprechen den bisherigen Buchstaben g bis i
@@ -122,6 +121,10 @@ BSG 151.211
 3
 
 152.211
+
+Art. 3 *
+
+…
 
 Art. 4
 Stiftung Archiv des ehemaligen Fürstbistums Basel
@@ -164,17 +167,17 @@ Die Fachstelle nimmt mit beratender Stimme an den Sitzungen der Fachkommission t
 
 Die Fachkommission konstituiert sich selbst.
 
+152.211
+
+4
+
 Art. 6a *
 3. Gleichstellungsnetzwerk "Réseau égalité Berne francophone"
 1
 Der Regierungsrat ernennt die sieben bis dreizehn Mitglieder des Gleichstellungsnetzwerks "Réseau égalité Berne francophone" (Gleichstellungsnetzwerk)
 auf Antrag der Staatskanzlei. Der Bernjurassische Rat und der Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel werden
 vorgängig angehört.
-
-152.211
 2
-
-4
 
 Dem Gleichstellungsnetzwerk gehören an:
 
@@ -214,24 +217,27 @@ ist. *
 
 Sie oder er erlässt eine Geschäftsordnung und regelt die Organisation der
 Staatskanzlei im Einzelnen, insbesondere
-a * die Gliederung der Stabsabteilung und der Ämter,
-b * die Zuweisung der einzelnen Aufgaben an die Organisationseinheiten,
-c * die Vertretungsbefugnisse und Unterschriftenberechtigung,
-d * die Stellvertretung,
-e * die Zusammenarbeit der Stabsabteilung und der Ämter,
-f * die interne und externe Information,
-g* …
-3
-Sie oder er führt die ihr oder ihm direkt unterstellten Organisationseinheiten
-grundsätzlich mit Leistungsvereinbarungen gemäss Artikel 22 OrG 1). *
-1)
+a*
+b*
+c*
+d*
+e*
 
-BSG 152.01
+die Gliederung der Stabsabteilung und der Ämter,
+die Zuweisung der einzelnen Aufgaben an die Organisationseinheiten,
+die Vertretungsbefugnisse und Unterschriftenberechtigung,
+die Stellvertretung,
+die Zusammenarbeit der Stabsabteilung und der Ämter,
 
 5
 
 152.211
 
+f * die interne und externe Information,
+g* …
+3
+Sie oder er führt die ihr oder ihm direkt unterstellten Organisationseinheiten
+grundsätzlich mit Leistungsvereinbarungen gemäss Artikel 22 OrG 1). *
 4
 
 Sie oder er erlässt die Stellenbeschreibungen aller ihr oder ihm direkt unterstellten Mitarbeiterinnen und Mitarbeiter und genehmigt die Reglemente der ihr
@@ -280,17 +286,16 @@ Staatsschreiberin oder den Staatsschreiber.
 
 Sie beraten und unterstützen die Staatsschreiberin oder den Staatsschreiber
 bei der Erfüllung ihrer bzw. seiner Aufgaben. *
-3
-
-Sie stehen je einem Amt vor.1)
-
 1)
 
-Entspricht dem bisherigen Absatz 2
+BSG 152.01
 
 152.211
+3
 
 6
+
+Sie stehen je einem Amt vor.2)
 
 Art. 10
 
@@ -319,9 +324,8 @@ d*
 e*
 f*
 g*
-h*
 
-1)
+2)
 2)
 
 unterstützt die Staatsschreiberin oder den Staatsschreiber bei der rechtlichen Beurteilung der Regierungsgeschäfte;
@@ -333,25 +337,26 @@ weiteren wichtigen Belangen;
 betreut die Vor- und Nachbereitung der Sitzungen des Regierungsrates;
 …
 koordiniert die Tätigkeit der Ämter und legt für alle Geschäfte, die mehrere
-Ämter betreffen, die Federführung nach Rücksprache mit der Staatsschreiberin oder dem Staatsschreiber fest;1)
-behandelt alle Geschäfte, für die kein Amt innerhalb der Staatskanzlei zuständig ist, oder weist sie nach Rücksprache mit der Staatsschreiberin
-oder dem Staatsschreiber einem Amt zu;2)
+Ämter betreffen, die Federführung nach Rücksprache mit der Staatsschreiberin oder dem Staatsschreiber fest;2)
 
-Die Buchstaben f bis l entsprechen den bisherigen Buchstaben d bis i
+Entspricht dem bisherigen Absatz 2
 Die Buchstaben f bis l entsprechen den bisherigen Buchstaben d bis i
 
 7
 
 152.211
 
-i
+h*
 
+behandelt alle Geschäfte, für die kein Amt innerhalb der Staatskanzlei zuständig ist, oder weist sie nach Rücksprache mit der Staatsschreiberin
+oder dem Staatsschreiber einem Amt zu;1)
 sorgt zusammen mit den zuständigen Ämtern für die Bearbeitung aller
 Fragen, die für die Staatskanzlei von grundsätzlicher Bedeutung sind; 2)
 sorgt unter Beizug der Ämter dafür, dass die Antworten auf parlamentarische Vorstösse fristgerecht vorbereitet werden, und überwacht den
 Vollzug überwiesener Motionen und Postulate;3)
 betreut unter Beizug der Ämter das Mitberichts- und Vernehmlassungsverfahren.4)
 
+i
 k
 l*
 
@@ -386,28 +391,31 @@ m * sorgt für die Umsetzung der Gestaltungsrichtlinien und für das Erscheinung
 n * besorgt die Rathausverwaltung und stellt die Weibeldienste sicher;
 o * stellt die Aufsicht über die Amtsblätter sicher;
 p * führt die Kanzlei und beglaubigt amtliche und notarielle Unterschriften.
-Art. 12 *
-Amt für Sprachen- und Rechtsdienste (ASR)
-1
-Das Amt für Sprachen- und Rechtsdienste
-a
+1)
 2)
 3)
 4)
 
-ist zuständig für Fragen der Zweisprachigkeit des Kantons;
+Die Buchstaben f bis l entsprechen den bisherigen Buchstaben d bis i
 Die Buchstaben f bis l entsprechen den bisherigen Buchstaben d bis i
 Die Buchstaben f bis l entsprechen den bisherigen Buchstaben d bis i
 Die Buchstaben f bis l entsprechen den bisherigen Buchstaben d bis i
 
 152.211
-b
 
 8
 
+Art. 12 *
+Amt für Sprachen- und Rechtsdienste (ASR)
+1
+Das Amt für Sprachen- und Rechtsdienste
+a
+b
+
+ist zuständig für Fragen der Zweisprachigkeit des Kantons;
 betreut die Zusammenarbeit der Kantonsverwaltung mit den durch das
 Gesetz vom 13. September 2004 über das Sonderstatut des Berner Juras
-und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel (Sonderstatutsgesetz, SStG4)) eingesetzten Organen und
+und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel (Sonderstatutsgesetz, SStG1)) eingesetzten Organen und
 führt die Generalsekretariate des Bernjurassischen Rats und des Rats für
 französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks
 Biel;
@@ -441,7 +449,7 @@ Der Dienst für begleitende Rechtsetzung, jurassische Angelegenheiten und
 Zweisprachigkeit erfüllt seine Aufgaben fachlich selbständig und unabhängig,
 soweit diese den Bereich der begleitenden Rechtsetzung betreffen. *
 
-4)
+1)
 
 BSG 102.1
 
@@ -1174,6 +1182,8 @@ Beschluss
 08.06.2016
 09.11.2016
 09.11.2016
+20.09.2017
+20.09.2017
 
 16
 Inkrafttreten
@@ -1213,6 +1223,8 @@ Inkrafttreten
 01.08.2016
 01.01.2017
 01.01.2017
+01.01.2018
+01.01.2018
 
 Element
 Art. 16 Abs. 1, b
@@ -1251,6 +1263,8 @@ Art. 10a
 Art. 15 Abs. 4
 Art. 1 Abs. 2, m
 Art. 1 Abs. 2, n
+Art. 1 Abs. 2, n
+Art. 1 Abs. 2, o
 
 Änderung
 geändert
@@ -1287,6 +1301,8 @@ geändert
 eingefügt
 Titel geändert
 geändert
+geändert
+eingefügt
 geändert
 eingefügt
 
@@ -1327,6 +1343,8 @@ BAG-Fundstelle
 16-041
 16-074
 16-074
+17-045
+17-045
 
 17
 
@@ -1343,6 +1361,8 @@ Art. 1 Abs. 2, l
 Art. 1 Abs. 2, m
 Art. 1 Abs. 2, m
 Art. 1 Abs. 2, n
+Art. 1 Abs. 2, n
+Art. 1 Abs. 2, o
 Art. 2
 Art. 2
 Art. 2 Abs. 1
@@ -1374,8 +1394,6 @@ Art. 7 Abs. 2, e
 Art. 7 Abs. 2, f
 Art. 7 Abs. 2, g
 Art. 7 Abs. 3
-Art. 7 Abs. 4
-Art. 8 Abs. 1, g
 
 Beschluss
 18.10.1995
@@ -1387,6 +1405,8 @@ Beschluss
 19.02.2014
 09.11.2016
 09.11.2016
+20.09.2017
+20.09.2017
 19.02.2014
 20.01.2016
 19.02.2014
@@ -1418,8 +1438,6 @@ Beschluss
 19.02.2014
 19.02.2014
 19.02.2014
-19.02.2014
-19.02.2014
 
 Inkrafttreten
 01.01.1996
@@ -1431,6 +1449,8 @@ Inkrafttreten
 01.06.2014
 01.01.2017
 01.01.2017
+01.01.2018
+01.01.2018
 01.03.2014
 01.03.2016
 01.03.2014
@@ -1462,8 +1482,6 @@ Inkrafttreten
 01.03.2014
 01.03.2014
 01.03.2014
-01.03.2014
-01.06.2014
 
 Änderung
 Erstfassung
@@ -1475,6 +1493,8 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
 Titel geändert
 Titel geändert
 geändert
@@ -1506,8 +1526,6 @@ geändert
 geändert
 aufgehoben
 geändert
-geändert
-aufgehoben
 
 BAG-Fundstelle
 95-83
@@ -1519,6 +1537,8 @@ BAG-Fundstelle
 14-28
 16-074
 16-074
+17-045
+17-045
 14-28
 16-007
 14-28
@@ -1550,11 +1570,11 @@ BAG-Fundstelle
 14-28
 14-28
 14-28
-14-28
-14-28
 
 152.211
 Element
+Art. 7 Abs. 4
+Art. 8 Abs. 1, g
 Art. 8 Abs. 1, i
 Art. 8 Abs. 1, k
 Art. 8 Abs. 1, n
@@ -1598,11 +1618,11 @@ Art. 12
 Art. 12 Abs. 1, d
 Art. 12 Abs. 1, e
 Art. 12 Abs. 1, l
-Art. 12 Abs. 1, m
-Art. 12 Abs. 1, n
 
 18
 Beschluss
+19.02.2014
+19.02.2014
 19.02.2014
 19.02.2014
 19.02.2014
@@ -1646,10 +1666,10 @@ Beschluss
 19.02.2014
 19.02.2014
 19.02.2014
-19.02.2014
-19.02.2014
 
 Inkrafttreten
+01.03.2014
+01.06.2014
 01.06.2014
 01.06.2014
 01.06.2014
@@ -1693,10 +1713,10 @@ Inkrafttreten
 01.06.2014
 01.06.2014
 01.03.2014
-01.03.2014
-01.03.2014
 
 Änderung
+geändert
+aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
@@ -1736,14 +1756,14 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-geändert
-geändert
 geändert
 geändert
 geändert
 geändert
 
 BAG-Fundstelle
+14-28
+14-28
 14-28
 14-28
 14-28
@@ -1787,11 +1807,11 @@ BAG-Fundstelle
 14-28
 14-28
 14-28
-14-28
-14-28
 
 19
 Element
+Art. 12 Abs. 1, m
+Art. 12 Abs. 1, n
 Art. 12 Abs. 1, o
 Art. 12 Abs. 1, p
 Art. 12 Abs. 2
@@ -1834,6 +1854,8 @@ Beschluss
 19.02.2014
 19.02.2014
 19.02.2014
+19.02.2014
+19.02.2014
 02.07.2008
 02.07.2008
 03.11.2004
@@ -1872,6 +1894,8 @@ Inkrafttreten
 01.03.2014
 01.03.2014
 01.03.2014
+01.03.2014
+01.03.2014
 01.08.2008
 01.08.2008
 01.01.2005
@@ -1907,6 +1931,8 @@ Inkrafttreten
 01.03.2016
 
 Änderung
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1945,6 +1971,8 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+14-28
+14-28
 14-28
 14-28
 14-28
