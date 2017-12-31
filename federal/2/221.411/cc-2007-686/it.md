@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/686"
 title: "Ordinanza del 17 ottobre 2007 sul registro di commercio (ORC)"
 short: "ORC"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/686/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-686-20170101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/686/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-686-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul registro di commercio
 221.411
 
 (ORC)
-del 17 ottobre 2007 (Stato 1° gennaio 2017)
+del 17 ottobre 2007 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 929, 929a, 931 capoverso 2bis, 936, 936a, capoverso 3, 938a
@@ -250,9 +250,10 @@ c.
 
 il numero dell’iscrizione nel registro giornaliero;
 
-d.
+d.7
 
-la data e il numero della pubblicazione di questa iscrizione nel Foglio ufficiale svizzero di commercio;
+il numero di comunicazione nonché la data e il numero della pubblicazione
+di questa iscrizione nel Foglio ufficiale svizzero di commercio;
 
 e.
 
@@ -281,13 +282,15 @@ Pubblicità del registro principale
 Le iscrizioni nel registro principale, le notificazioni e i documenti giustificativi sono
 pubblici. Le iscrizioni nel registro giornaliero sono pubbliche non appena sono state
 approvate dall’UFRC. La corrispondenza in relazione all’iscrizione non è pubblica.
-
 6
+7
 
 4
 
 Nuovo testo giusta il n. 3 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione
 delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+Nuovo testo giusta il n. III dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7319).
 
 Registro di commercio. O
 
@@ -314,7 +317,7 @@ copie delle notificazioni e dei documenti giustificativi.
 estratto può essere rilasciato prima della pubblicazione dell’iscrizione nel
 Foglio ufficiale svizzero di commercio soltanto se tale iscrizione è già stata approvata dall’UFRC.
 
-3 ...7
+3 ...8
 4 La consultazione e il rilascio di estratti, di copie delle notificazioni e dei documenti
 
 giustificativi e di attestazioni sono soggetti a emolumento. Sono invece gratuiti se gli
@@ -342,15 +345,15 @@ richiamati elettronicamente.
 
 L’UFRC emana una pertinente direttiva.
 
-Capitolo 5:8
+Capitolo 5:9
 Autenticazioni da parte dell’ufficio del registro di commercio
 Art. 12a
 1 L’ufficio del registro di commercio è autorizzato ad allestire copie cartacee autenticate di notificazioni, documenti giustificativi e altri documenti in forma cartacea o
 elettronica.
 2 È inoltre autorizzato ad allestire copie elettroniche autenticate di:
 
-7
 8
+9
 
 Abrogato dal n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, con effetto dal
 1° gen. 2012 (RU 2011 4659).
@@ -375,7 +378,7 @@ firme autografe su carta.
 3 Le copie elettroniche devono essere provviste di una firma elettronica qualificata
 
 con marca temporale elettronica qualificata ai sensi dell’articolo 2 lettere e e j della
-legge del 18 marzo 20169 sulla firma elettronica (FiEle).10
+legge del 18 marzo 201610 sulla firma elettronica (FiEle).11
 4 Sulle copie autenticate deve essere indicato:
 
 a.
@@ -391,13 +394,13 @@ c.
 che la firma elettronica qualificata è valida, nel caso in cui il documento era
 stato originariamente presentato in forma elettronica.
 
-Capitolo 6:11 Comunicazione elettronica
+Capitolo 6:12 Comunicazione elettronica
 Art. 12b
 
 Ammissibilità degli atti scritti elettronici e diritto applicabile
 
 Se non disposto diversamente dalla presente ordinanza, alla comunicazione elettronica per il registro di commercio si applicano le disposizioni degli articoli 130
-capoverso 2 e 143 capoverso 2 del Codice di procedura civile12 (CPC) e dell’ordinanza del 18 giugno 201013 sulla comunicazione per via elettronica nell’ambito di
+capoverso 2 e 143 capoverso 2 del Codice di procedura civile13 (CPC) e dell’ordinanza del 18 giugno 201014 sulla comunicazione per via elettronica nell’ambito di
 procedimenti civili e penali nonché di procedure d’esecuzione e fallimento.
 Art. 12c
 
@@ -406,7 +409,7 @@ Trasmissione
 1 Gli atti scritti elettronici possono essere fatti pervenire agli uffici del registro di
 
 commercio mediate piattaforme di trasmissione come previsto dagli articoli 2 e 4
-dell’ordinanza del 18 giugno 201014 sulla comunicazione per via elettronica
+dell’ordinanza del 18 giugno 201015 sulla comunicazione per via elettronica
 nell’ambito di procedimenti civili e penali nonché di procedure di esecuzione e
 fallimento oppure mediante le pagine Internet della Confederazione o dei Cantoni,
 se queste ultime:
@@ -414,9 +417,8 @@ a.
 
 garantiscono la riservatezza (criptaggio) dei dati; e
 
-b.15 rilasciano una ricevuta munita di sigillo elettronico regolamentato e di una
-marca temporale elettronica ai sensi dell’articolo 2 lettere d e i FiEle16.
-9
+b.16 rilasciano una ricevuta munita di sigillo elettronico regolamentato e di una
+marca temporale elettronica ai sensi dell’articolo 2 lettere d e i FiEle17.
 10
 11
 12
@@ -424,6 +426,7 @@ marca temporale elettronica ai sensi dell’articolo 2 lettere d e i FiEle16.
 14
 15
 16
+17
 
 6
 
@@ -452,8 +455,8 @@ Certificati qualificati
 
 1 I certificati qualificati contenenti uno pseudonimo non possono essere utilizzati né
 
-per gli atti scritti né per le notificazioni degli uffici del registro di commercio.17
-2 I certificati qualificati utilizzati dagli uffici del registro di commercio per le autenticazioni e per le comunicazioni elettroniche devono contenere i seguenti elementi:18
+per gli atti scritti né per le notificazioni degli uffici del registro di commercio.18
+2 I certificati qualificati utilizzati dagli uffici del registro di commercio per le autenticazioni e per le comunicazioni elettroniche devono contenere i seguenti elementi:19
 
 a.
 
@@ -476,7 +479,7 @@ Estratti elettronici
 Le disposizioni di questo capitolo si applicano per analogia alla consegna di estratti
 elettronici autenticati dal registro giornaliero o dal registro principale.
 
-Capitolo 7:19 Registro centrale e Zefix
+Capitolo 7:20 Registro centrale e Zefix
 Art. 13
 
 Registro centrale
@@ -496,9 +499,9 @@ Indice centrale delle ditte (Zefix)
 
 dura elettronica di richiamo nella banca dati Internet Zefix è gratuita. I dati richiamati elettronicamente non esplicano effetti giuridici.
 
-17
 18
 19
+20
 
 Nuovo testo giusta il n. II 4 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in
 vigore dal 1° gen. 2017 (RU 2016 4667).
@@ -553,7 +556,7 @@ la notificazione e i documenti giustificativi richiesti sono consegnati
 all’ufficio del registro di commercio o, all’indirizzo di questo, alla Posta
 Svizzera l’ultimo giorno del termine previsto; o
 
-b.20 è stato confermato al mittente che la notificazione elettronica e i documenti
+b.21 è stato confermato al mittente che la notificazione elettronica e i documenti
 giustificativi in forma elettronica necessari sono stati ricevuti al più tardi
 l’ultimo giorno del termine previsto.
 
@@ -565,7 +568,7 @@ Contenuto, forma e lingua
 1 La notificazione identifica chiaramente l’ente giuridico e indica i fatti da iscrivere
 
 o rinvia ai documenti giustificativi menzionati singolarmente.
-20
+21
 
 8
 
@@ -579,7 +582,7 @@ Registro di commercio. O
 2 La notificazione può essere presentata in forma scritta o elettronica.
 3 Le notificazioni elettroniche devono essere conformi alle disposizioni degli arti-
 
-coli 12b – 12d.21
+coli 12b – 12d.22
 4 Le notificazioni devono essere allestite in una lingua ufficiale del Cantone nel
 
 quale è effettuata l’iscrizione.
@@ -640,7 +643,7 @@ a.
 cancellazione dei membri degli organi e dei poteri di rappresentanza (art.
 938b CO);
 
-b.22 modifica dei dati personali conformemente all’articolo 119 capoverso 1 lettere a–f;
+b.23 modifica dei dati personali conformemente all’articolo 119 capoverso 1 lettere a–f;
 c.
 
 cancellazione del domicilio legale conformemente all’articolo 117 capoverso 3.
@@ -648,8 +651,8 @@ cancellazione del domicilio legale conformemente all’articolo 117 capoverso 3.
 3 Qualora gli eredi siano tenuti a notificare un’iscrizione, gli esecutori testamentari o
 
 i liquidatori dell’eredità possono procedere alla notificazione in loro vece.
-21
 22
+23
 
 Nuovo testo giusta il n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
@@ -678,8 +681,8 @@ firma, l’ufficio del registro di commercio può chiedere una nuova autenticazi
 del registro di commercio, devono attestare la loro identità mediante passaporto o
 carta d’identità validi.
 4 Le notificazioni elettroniche devono essere munite di una firma elettronica qualificata con marca temporale elettronica qualificata ai sensi dell’articolo 2 lettere e e j
-FiEle23. Fatto salvo l’articolo 21, non devono essere depositate le firme autografe
-delle persone che sottoscrivono la notificazione.24
+FiEle24. Fatto salvo l’articolo 21, non devono essere depositate le firme autografe
+delle persone che sottoscrivono la notificazione.25
 5 Se per motivi cogenti non è possibile firmare una notificazione in modo conforme
 
 alla legge e se non sono adempiute le condizioni per la procedura d’ufficio di cui
@@ -693,7 +696,7 @@ Iscrizione fondata su una sentenza o una decisione
 
 trasmette all’ufficio del registro di commercio la pertinente sentenza o decisione. La
 sentenza o la decisione può essere trasmessa soltanto dopo che è diventata esecutiva.
-È fatto salvo l’articolo 176 capoverso 1 della legge federale dell’11 aprile 188925
+È fatto salvo l’articolo 176 capoverso 1 della legge federale dell’11 aprile 188926
 sulla esecuzione e sul fallimento (LEF).
 2 L’ufficio del registro di commercio procede senza indugio all’iscrizione.
 3 Se il dispositivo della sentenza o della decisione contiene disposizioni poco chiare
@@ -702,9 +705,9 @@ o incomplete riguardanti i fatti da iscrivere, l’ufficio del registro di comme
 chiede all’autorità competente di fornire chiarimenti scritti.
 4 È fatta salva l’approvazione dell’iscrizione da parte dell’UFRC.
 
-23
 24
 25
+26
 
 10
 
@@ -729,7 +732,7 @@ forma elettronica.
 2 I documenti giustificativi devono essere firmati in modo conforme alla legge. I
 
 documenti giustificativi in forma elettronica devono essere provvisti di una firma
-elettronica qualificata con marca temporale elettronica qualificata ai sensi dell’articolo 2 lettere e e j FiEle26.27
+elettronica qualificata con marca temporale elettronica qualificata ai sensi dell’articolo 2 lettere e e j FiEle27.28
 3 Se i documenti giustificativi sono prodotti in una lingua che non è la lingua ufficia-
 
 le del Cantone, l’ufficio del registro di commercio può esigere una traduzione purché sia necessario per l’esame o la consultazione da parte di terzi. Se necessario può
@@ -753,7 +756,7 @@ consegnando la propria firma autografa come documento giustificativo
 all’ufficio del registro di commercio:
 1. su carta, autenticata da un pubblico ufficiale,
 2. digitalizzata e autenticata da un pubblico ufficiale, o
-3. digitalizzata e attestata dalla persona stessa.28
+3. digitalizzata e attestata dalla persona stessa.29
 
 2 Se firma presso l’ufficio del registro di commercio, deve comprovare la sua identi-
 
@@ -762,13 +765,13 @@ legalizza la firma dietro pagamento di un emolumento.
 3 Per attestare essa stessa la firma digitalizzata, la persona autorizzata a firmare vi
 
 appone una dichiarazione in cui riconosce la firma come sua e una firma elettronica
-qualificata con marca temporale elettronica qualificata ai sensi dell’articolo 2 lettere e e j FiEle29.30
+qualificata con marca temporale elettronica qualificata ai sensi dell’articolo 2 lettere e e j FiEle30.31
 
-26
 27
 28
 29
 30
+31
 
 RS 943.03
 Nuovo testo giusta il n. II 4 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in
@@ -863,7 +866,7 @@ Registro di commercio. O
 2 L’esistenza di un ente giuridico che non è iscritto nel registro di commercio svizzero è documentata mediante un estratto attuale autenticato del registro di commercio
 estero o mediante un documento equivalente.
 
-Art. 24a31
+Art. 24a32
 
 Identificazione di persone fisiche
 
@@ -887,7 +890,7 @@ essere verificata anche sulla base della carta di soggiorno svizzera in corso di
 registro di commercio conformemente agli articoli 10 – 12 e sono archiviati con la
 corrispondenza. Possono essere distrutte non appena l’iscrizione della persona fisica
 nel registro giornaliero è giuridicamente efficace.
-Art. 24b32
+Art. 24b33
 
 Dati per l’identificazione
 
@@ -924,8 +927,8 @@ il tipo, il numero e lo Stato di emissione del documento di identità.
 
 2 Nel registro di commercio sono inoltre iscritti i seguenti dati:
 
-31
 32
+33
 
 a.
 
@@ -1068,22 +1071,18 @@ dell’UFRC.
 15
 
 221.411
-Art. 35
+Art. 3534
 
 Disposizioni di complemento e d’applicazione del CO
 
 Pubblicazione
 
-1 Le iscrizioni sono pubblicate nel Foglio ufficiale svizzero di commercio entro due
+1 Le iscrizioni sono pubblicate in forma elettronica nel Foglio ufficiale svizzero di
 
-giorni feriali dalla loro trasmissione da parte dell’UFRC.
-2 Gli uffici cantonali del registro di commercio dispongono di un accesso gratuito
+commercio.
+2 L’UFRC assegna a ogni iscrizione un numero di comunicazione e stabilisce la data
 
-all’edizione elettronica del Foglio ufficiale svizzero di commercio a cui, su richiesta,
-possono inoltre abbonarsi gratuitamente.
-3 Dopo la pubblicazione nel Foglio ufficiale svizzero di commercio i Cantoni posso-
-
-no pubblicare le iscrizioni effettuate nel registro giornaliero anche in altre pubblicazioni ufficiali. Non possono tuttavia riscuotere emolumenti per tali pubblicazioni.
+di pubblicazione.
 
 Titolo 3: Disposizioni speciali in materia di iscrizioni
 Capitolo 1: Ditta individuale
@@ -1124,23 +1123,18 @@ Contenuto dell’iscrizione
 L’iscrizione nel registro di commercio delle ditte individuali contiene le indicazioni
 seguenti:
 
-33
+34
+35
 
 16
 
 a.
 
-la ditta e il numero d’identificazione delle imprese33;
+la ditta e il numero d’identificazione delle imprese35;
 
 b.
 
 la sede e il domicilio legale;
-
-Nuova espr. giusta il n. 3 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione
-delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533). Di detta mod. é tenuto conto
-in tutto il presente testo.
-
-Registro di commercio. O
 
 c.
 
@@ -1149,6 +1143,14 @@ la forma giuridica;
 d.
 
 lo scopo;
+
+Nuovo testo giusta il n. III dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7319).
+Nuova espr. giusta il n. 3 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione
+delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533). Di detta mod. é tenuto conto
+in tutto il presente testo.
+
+Registro di commercio. O
 
 e.
 
@@ -1170,14 +1172,14 @@ giuridico, il titolare di una ditta individuale deve notificare la cancellazione
 ditta individuale.
 2 Se il titolare di una ditta individuale è deceduto, uno degli eredi deve notificare,
 
-per l’iscrizione, la cancellazione.34
+per l’iscrizione, la cancellazione.36
 3 Oltre alla cancellazione, nel registro di commercio deve essere iscritto anche il
 
 motivo della cancellazione.
 4 Se nei casi di cui ai capoversi 1 e 2 l’attività aziendale prosegue e sono soddisfatte
 
 le condizioni di cui all’articolo 36 capoverso 1, il nuovo titolare è obbligato a notificare l’impresa. A quest’ultima è assegnato un nuovo numero di identificazione delle
-imprese.35
+imprese.37
 
 Capitolo 2: Società in nome collettivo o in accomandita
 Art. 40
@@ -1201,8 +1203,8 @@ Contenuto dell’iscrizione
 
 indicazioni seguenti:
 
-34
-35
+36
+37
 
 a.
 
@@ -1223,6 +1225,15 @@ la data d’inizio della società;
 e.
 
 lo scopo;
+
+f.
+
+i soci;
+
+g.
+
+le persone autorizzate a rappresentare.
+
 Nuovo testo giusta il n. 3 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione
 delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
 Introdotto dal n. 3 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle
@@ -1233,14 +1244,6 @@ imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
 221.411
 
 Disposizioni di complemento e d’applicazione del CO
-
-f.
-
-i soci;
-
-g.
-
-le persone autorizzate a rappresentare.
 
 2 L’iscrizione nel registro di commercio delle società in accomandita contiene le
 
@@ -2866,7 +2869,7 @@ se lo statuto è stato modificato, la sua nuova data;
 
 e.
 
-la ditta modificata, in quanto debba essere adeguata (art. 947 cpv. 4 CO36).
+la ditta modificata, in quanto debba essere adeguata (art. 947 cpv. 4 CO38).
 
 Art. 70
 
@@ -2874,7 +2877,7 @@ Applicazione delle disposizioni concernenti la società anonima
 
 Ove dalla legge e dall’ordinanza non risulti diversamente, si applicano le prescrizioni della presente ordinanza concernenti la società anonima.
 
-36
+38
 
 36
 
@@ -3120,7 +3123,7 @@ c.
 
 lo statuto modificato;
 
-d.37 la relazione sull’aumento del capitale firmata da un gerente;
+d.39 la relazione sull’aumento del capitale firmata da un gerente;
 e.
 
 in caso di conferimenti in denaro, un’attestazione in cui figuri presso quale
@@ -3138,7 +3141,7 @@ applica per analogia l’articolo 46 capoverso 3.
 
 capoverso 4.
 
-37
+39
 
 Nuovo testo giusta il n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
@@ -3853,7 +3856,7 @@ i.
 nel caso di una responsabilità personale o di un obbligo di effettuare versamenti suppletivi dei membri dell’associazione, un rinvio allo statuto per i
 dettagli;
 
-j.38 ...
+j.40 ...
 k.
 
 i membri della direzione;
@@ -3888,13 +3891,13 @@ b.
 una prova concernente la designazione dei membri dell’organo superiore
 della fondazione e delle persone autorizzate a rappresentare;
 
-c.39 eventualmente, il verbale dell’organo superiore della fondazione relativo alla
+c.41 eventualmente, il verbale dell’organo superiore della fondazione relativo alla
 designazione dell’ufficio di revisione o la decisione dell’autorità di vigilanza
 secondo cui la fondazione è esonerata dall’obbligo di designare un ufficio di
 revisione;
 
-38
-39
+40
+41
 
 48
 
@@ -3917,7 +3920,7 @@ Registro di commercio. O
 
 221.411
 
-f.40 se la fondazione è dedita alla previdenza professionale, la decisione
+f.42 se la fondazione è dedita alla previdenza professionale, la decisione
 dell’autorità di vigilanza relativa all’assunzione della vigilanza.
 2 Le indicazioni che già figurano nell’atto di fondazione o nella disposizione a causa
 
@@ -3945,7 +3948,7 @@ d.
 
 la forma giuridica;
 
-e.41 una delle date seguenti:
+e.43 una delle date seguenti:
 1. la data dell’atto di fondazione,
 2. la data della disposizione a causa di morte,
 3.
@@ -3961,7 +3964,7 @@ g.
 
 in caso di una riserva di modifica dello scopo a favore del fondatore, un rinvio allo statuto per i dettagli;
 
-h.42 ...
+h.44 ...
 i.
 
 i membri dell’organo superiore della fondazione;
@@ -3982,9 +3985,9 @@ dell’autorità di vigilanza;
 m. se la fondazione effettua una revisione ordinaria o una revisione limitata,
 l’ufficio di revisione;
 
-40
-41
 42
+43
+44
 
 Introdotta dall’art. 24 dell’O del 10 e 22 giu. 2011 concernente la vigilanza nella previdenza professionale, in vigore dal 1° gen. 2012 (RU 2011 3425).
 Nuovo testo giusta il n. II 2 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
@@ -3998,7 +4001,7 @@ Abrogata dal n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, c
 
 Disposizioni di complemento e d’applicazione del CO
 
-n.43 se la fondazione è dedita alla previdenza professionale, l’autorità di vigilanza di cui all’articolo 61 della legge federale del 25 giugno 198244 sulla
+n.45 se la fondazione è dedita alla previdenza professionale, l’autorità di vigilanza di cui all’articolo 61 della legge federale del 25 giugno 198246 sulla
 previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 2 Le iscrizioni nel registro di commercio di fondazioni ecclesiastiche e di fondazioni
 
@@ -4054,8 +4057,8 @@ la constatazione della conclusione della liquidazione.
 ma si applicano per analogia alla soppressione e alla cancellazione della fondazione
 per quanto l’autorità competente abbia ordinato una liquidazione.
 
-43
-44
+45
+46
 
 50
 
@@ -4135,20 +4138,20 @@ k.
 
 le persone autorizzate a rappresentare;
 
-l.45
+l.47
 
 il fatto che l’audit è effettuato conformemente alle disposizioni della
-LICol46;
+LICol48;
 
-m.47 la società di audit abilitata.
+m.49 la società di audit abilitata.
 Art. 100
 
 Scioglimento e cancellazione
 
 Allo scioglimento e alla cancellazione si applica per analogia l’articolo 42.
-45
-46
 47
+48
+49
 
 Nuovo testo giusta il n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
@@ -4218,8 +4221,8 @@ l.
 
 le persone autorizzate a rappresentare;
 
-m.48 il fatto che l’audit è effettuato conformemente alle disposizioni della LICol;
-n. 49 la società di audit abilitata;
+m.50 il fatto che l’audit è effettuato conformemente alle disposizioni della LICol;
+n. 51 la società di audit abilitata;
 o.
 
 l’organo di pubblicazione legale e gli altri organi di pubblicazione;
@@ -4233,8 +4236,8 @@ prevista dallo statuto.
 
 anonima.
 
-48
-49
+50
+51
 
 52
 
@@ -4254,7 +4257,7 @@ Notificazione e documenti giustificativi
 
 1 Con la notificazione per l’iscrizione di una società di investimento a capitale
 
-variabile occorre fornire all’ufficio del registro di commercio i documenti giustificativi seguenti:50
+variabile occorre fornire all’ufficio del registro di commercio i documenti giustificativi seguenti:52
 a.
 
 l’atto costitutivo autentico;
@@ -4268,7 +4271,7 @@ c.
 una prova che i membri del consiglio d’amministrazione hanno accettato la
 loro elezione;
 
-d.51 una prova che la società di audit prevista dalla legge ha accettato la sua elezione;
+d.53 una prova che la società di audit prevista dalla legge ha accettato la sua elezione;
 e.
 
 il verbale della seduta costitutiva del consiglio d’amministrazione con
@@ -4304,11 +4307,11 @@ d.
 il fatto che i membri del consiglio d’amministrazione sono stati eletti e i loro
 dati personali;
 
-e.52 il fatto che la società di audit è stata eletta e i suoi dati personali;
+e.54 il fatto che la società di audit è stata eletta e i suoi dati personali;
 
-50
-51
 52
+53
+54
 
 f.
 
@@ -4388,8 +4391,8 @@ l.
 
 le persone autorizzate a rappresentare;
 
-m.53 il fatto che l’audit è effettuato conformemente alle disposizioni della LICol;
-n.54 la società di audit abilitata;
+m.55 il fatto che l’audit è effettuato conformemente alle disposizioni della LICol;
+n.56 la società di audit abilitata;
 o.
 
 l’organo di pubblicazione legale e gli altri organi di pubblicazione;
@@ -4413,8 +4416,8 @@ Notificazione e documenti giustificativi
 1 Con la notificazione per l’iscrizione di un istituto di diritto pubblico occorre fornire
 
 all’ufficio del registro di commercio i documenti giustificativi seguenti:
-53
-54
+55
+56
 
 54
 
@@ -4711,20 +4714,20 @@ Disposizioni concernenti l’iscrizione applicabili a tutte le forme
 giuridiche
 Capitolo 1:
 Numero d’identificazione delle imprese, forma giuridica, sede, scopo,
-dati personali e riferimento alle iscrizioni precedenti55
+dati personali e riferimento alle iscrizioni precedenti57
 Art. 116
 
 Numero d’identificazione delle imprese
 
 1 Se l’ente giuridico non ne dispone ancora, il numero d’identificazione delle impre-
 
-se gli è assegnato al più tardi al momento dell’iscrizione nel registro giornaliero.56
+se gli è assegnato al più tardi al momento dell’iscrizione nel registro giornaliero.58
 2 Il numero d’identificazione delle imprese permette di identificare un ente giuridico
 
 in modo permanente. Tale numero è immutabile.
 
-55
-56
+57
+58
 
 58
 
@@ -4754,7 +4757,7 @@ registro di commercio su richiesta del titolare;
 c.
 
 una ditta individuale cancellata è iscritta d’ufficio nel registro di commercio
-nell’ambito di una procedura (art. 152).57
+nell’ambito di una procedura (art. 152).59
 
 4 In caso di fusione mediante incorporazione, l’ente giuridico assuntore conserva il
 
@@ -4767,7 +4770,7 @@ ro d’identificazione delle imprese. Gli altri enti giuridici che partecipano a
 
 individuale conformemente all’articolo 579 CO, il numero d’identificazione delle
 imprese rimane invariato.
-Art. 116a58
+Art. 116a60
 
 Indicazione della forma giuridica nella ditta
 
@@ -4792,8 +4795,8 @@ di sede di quest’ultimo.
 facoltà di far iscrivere nel registro di commercio della sua sede altri indirizzi situati
 in Svizzera.
 
-57
-58
+59
+60
 
 Nuovo testo giusta il n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
@@ -4836,28 +4839,28 @@ b.
 
 almeno un nome scritto per esteso o, sempreché sia necessario all’identificazione della persona, tutti i nomi;
 
-c.59 su richiesta, nomi usuali, vezzeggiativi o nomi d’arte;
-d.60 il Comune politico del luogo d’origine o, per i cittadini stranieri, la cittadinanza;
-e.61 il Comune politico del domicilio o, in caso di domicilio all’estero, la località
+c.61 su richiesta, nomi usuali, vezzeggiativi o nomi d’arte;
+d.62 il Comune politico del luogo d’origine o, per i cittadini stranieri, la cittadinanza;
+e.63 il Comune politico del domicilio o, in caso di domicilio all’estero, la località
 e lo Stato.
-f.62 i titoli accademici svizzeri ed esteri equivalenti, se documentati;
-g.63 la funzione che la persona riveste in seno all’ente giuridico;
-h.64 il tipo di diritto di firma o l’indicazione che la persona non è autorizzata a
+f.64 i titoli accademici svizzeri ed esteri equivalenti, se documentati;
+g.65 la funzione che la persona riveste in seno all’ente giuridico;
+h.66 il tipo di diritto di firma o l’indicazione che la persona non è autorizzata a
 firmare.
 2 La grafia del cognome, del cognome prima del matrimonio e dei nomi rispetta
 
 quella che figura sul documento di identità usato per la rilevazione dei dati personali
-(art. 24b). È ammesso unicamente l’uso dei caratteri latini.65
+(art. 24b). È ammesso unicamente l’uso dei caratteri latini.67
 3 Se un ente giuridico è iscritto presso un altro ente giuridico in qualità di titolare di
 una funzione, tale iscrizione deve contenere le indicazioni seguenti:
 
-59
-60
 61
 62
 63
 64
 65
+66
+67
 
 60
 
@@ -4901,7 +4904,7 @@ Art. 120
 Organi superiori di direzione o di amministrazione
 
 Le ditte individuali, le società commerciali, le persone giuridiche, nonché gli istituti
-di diritto pubblico non possono essere iscritti nel registro di commercio come membri dell’organo superiore di direzione o di amministrazione o come persone autorizzate a firmare. Sono fatti salvi l’articolo 98 LICol66 nonché l’iscrizione di liquidatori, revisori, amministratori di fallimenti o commissari.
+di diritto pubblico non possono essere iscritti nel registro di commercio come membri dell’organo superiore di direzione o di amministrazione o come persone autorizzate a firmare. Sono fatti salvi l’articolo 98 LICol68 nonché l’iscrizione di liquidatori, revisori, amministratori di fallimenti o commissari.
 Art. 121
 
 Ufficio di revisione
@@ -4909,17 +4912,14 @@ Ufficio di revisione
 Ove debba essere iscritto un ufficio di revisione, si tralascia di iscrivere se si tratta di
 un’impresa di revisione sotto sorveglianza statale, di un perito revisore abilitato o di
 un revisore abilitato.
-Art. 12267
+Art. 12269
 
 Riferimento all’iscrizione precedente
 
 Ogni iscrizione nel registro giornaliero contiene un riferimento alla pubblicazione
 nel Foglio ufficiale svizzero di commercio dell’ultima iscrizione concernente l’ente
 giuridico interessato. È necessario menzionare:
-a.
-
-il numero dell’edizione;
-
+a.70 la data e il numero dell’edizione;
 b.
 
 il numero di comunicazione della pubblicazione elettronica.
@@ -4938,15 +4938,16 @@ nuova sede.
 
 all’ufficio del registro di commercio i documenti giustificativi seguenti:
 a.
-
-66
-67
+68
+69
+70
 
 lo statuto autenticato valido presso la sede precedente;
-
 RS 951.31
 Nuovo testo giusta il n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
+Nuovo testo giusta il n. III dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7319).
 
 61
 
@@ -5041,7 +5042,7 @@ Trasferimento in Svizzera della sede di un ente giuridico estero
 Art. 126
 1 Se un ente giuridico estero si sottopone al diritto svizzero conformemente alle
 
-prescrizioni della legge federale del 18 dicembre 198768 sul diritto internazionale
+prescrizioni della legge federale del 18 dicembre 198771 sul diritto internazionale
 privato (LDIP) mediante un trasferimento della sede, per l’iscrizione nel registro di
 commercio si applicano le disposizioni sull’iscrizione di un nuovo ente giuridico.
 2 Oltre ai documenti giustificativi necessari per l’iscrizione di un nuovo ente giuridi-
@@ -5052,7 +5053,7 @@ a.
 
 una prova dell’esistenza legale dell’ente giuridico all’estero;
 
-b.69 una prova dell’ammissibilità del trasferimento di sede transfrontaliero secondo il diritto estero o l’autorizzazione del Dipartimento federale di giustizia e polizia conformemente al capoverso 4;
+b.72 una prova dell’ammissibilità del trasferimento di sede transfrontaliero secondo il diritto estero o l’autorizzazione del Dipartimento federale di giustizia e polizia conformemente al capoverso 4;
 c.
 
 una prova che l’adattamento a una forma societaria del diritto svizzero è
@@ -5089,8 +5090,8 @@ trasferisse la sua sede in Svizzera.
 
 memente all’articolo 161 capoverso 2 LDIP, la pertinente decisione deve essere
 inoltrata all’ufficio del registro di commercio come documento giustificativo.
-68
-69
+71
+72
 
 RS 291
 Nuovo testo giusta il n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
@@ -5107,7 +5108,7 @@ Trasferimento all’estero della sede di un ente giuridico svizzero
 Art. 127
 1 Se un ente giuridico svizzero trasferisce la sua sede all’estero conformemente alle
 
-prescrizioni della LDIP70, oltre ai documenti giustificativi necessari per la cancellazione dell’ente giuridico, le persone che notificano l’iscrizione devono fornire
+prescrizioni della LDIP73, oltre ai documenti giustificativi necessari per la cancellazione dell’ente giuridico, le persone che notificano l’iscrizione devono fornire
 all’ufficio del registro di commercio i documenti giustificativi seguenti:
 a.
 
@@ -5118,7 +5119,7 @@ b.
 la relazione di un perito revisore abilitato attestante che i creditori hanno ottenuto garanzie, sono stati soddisfatti conformemente all’articolo 46 LFus o
 acconsentono alla cancellazione;
 
-c.71 la decisione dell’organo competente con la quale l’ente giuridico si sottopone al diritto estero conformemente alle norme della LDIP.
+c.74 la decisione dell’organo competente con la quale l’ente giuridico si sottopone al diritto estero conformemente alle norme della LDIP.
 2 Se è notificato il trasferimento della sede di un ente giuridico svizzero all’estero,
 l’ufficio del registro di commercio lo comunica alle autorità fiscali federali e cantonali. È possibile procedere alla cancellazione soltanto dopo che queste autorità
 hanno dato il loro consenso.
@@ -5155,8 +5156,8 @@ Momento della notificazione
 
 Gli enti giuridici possono notificare fusioni, scissioni e trasferimenti di patrimonio
 per l’iscrizione nel registro di commercio soltanto dopo aver ottenuto le approvazioni delle altre autorità previste dalla legge. Questo si applica in particolare nel caso di
-70
-71
+73
+74
 
 64
 
@@ -5169,9 +5170,9 @@ Registro di commercio. O
 221.411
 
 ristrutturazioni che adempiono i requisiti di una concentrazione il cui annuncio è
-obbligatorio ai sensi dell’articolo 9 della legge del 6 ottobre 199572 sui cartelli o che
+obbligatorio ai sensi dell’articolo 9 della legge del 6 ottobre 199575 sui cartelli o che
 necessitano di un’autorizzazione da parte dell’autorità di vigilanza conformemente
-agli articoli 3 e 5 della legge federale del 17 dicembre 200473 sulla sorveglianza
+agli articoli 3 e 5 della legge federale del 17 dicembre 200476 sulla sorveglianza
 delle imprese di assicurazione.
 Art. 129
 
@@ -5216,8 +5217,8 @@ Documenti giustificativi
 
 devono fornire i documenti giustificativi seguenti:
 
-72
-73
+75
+76
 
 a.
 
@@ -5764,11 +5765,11 @@ Fusione
 1 Con
 
 la notificazione per l’iscrizione di una fusione con una società svizzera
-(art. 163a LDIP74), oltre ai documenti giustificativi di cui all’articolo 131, occorre
+(art. 163a LDIP77), oltre ai documenti giustificativi di cui all’articolo 131, occorre
 fornire all’ufficio del registro di commercio i documenti giustificativi seguenti:
 
-74
-75
+77
+78
 
 72
 
@@ -5776,7 +5777,7 @@ a.
 
 una prova dell’esistenza legale all’estero dell’ente giuridico trasferente;
 
-b.75
+b.78
 
 una prova dell’ammissibilità della fusione transfrontaliera secondo il diritto
 estero;
@@ -5801,7 +5802,7 @@ a.
 
 la prova dell’esistenza legale dell’ente giuridico assuntore all’estero;
 
-b.76
+b.79
 
 una prova dell’ammissibilità della fusione transfrontaliera secondo il diritto
 estero;
@@ -5810,7 +5811,7 @@ c.
 
 il rapporto, la prova e l’attestazione di cui all’articolo 164 LDIP;
 
-d.77 l’approvazione delle autorità fiscali federali e cantonali della cancellazione
+d.80 l’approvazione delle autorità fiscali federali e cantonali della cancellazione
 dell’ente giuridico dal registro di commercio.
 3 Il contenuto dell’iscrizione è regolato dall’articolo 132. L’iscrizione menziona
 inoltre che si tratta di una fusione transfrontaliera secondo la LDIP.
@@ -5842,8 +5843,8 @@ notifica al registro di commercio la procura per l’iscrizione.
 2 L’iscrizione contiene:
 
 a.
-76
-77
+79
+80
 
 i dati personali del mandante;
 Nuovo testo giusta il n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
@@ -5865,7 +5866,7 @@ c.
 
 il tipo di autorizzazione a firmare;
 
-d.78
+d.81
 
 il numero d’identificazione delle imprese attribuito alla procura non commerciale.
 
@@ -5929,11 +5930,11 @@ d.
 
 i dati personali del capo dell’indivisione;
 
-e.79 il numero d’identificazione delle imprese attribuito all’indivisione.
+e.82 il numero d’identificazione delle imprese attribuito all’indivisione.
 4 La notificazione della cancellazione spetta al capo dell’indivisione.
 
-78
-79
+81
+82
 
 74
 
@@ -5986,12 +5987,12 @@ mediante lettera raccomandata all’indirizzo dell’impresa soggetta a iscrizio
 
 b.
 
-secondo le disposizioni sulla comunicazione elettronica.80
+secondo le disposizioni sulla comunicazione elettronica.83
 
 3bis Se l’ufficio del registro di commercio non può raggiungere le persone obbligate
 
 alla notificazione o l’ente giuridico, pubblica la diffida nel Foglio ufficiale svizzero
-di commercio.81
+di commercio.84
 4 In caso di ditte individuali, un’attestazione dell’autorità fiscale secondo cui la cifra
 
 d’affari annuale determinante per l’obbligo di iscrizione non è raggiunta è sufficiente per comprovare che l’iscrizione non è necessaria.
@@ -5999,8 +6000,8 @@ d’affari annuale determinante per l’obbligo di iscrizione non è raggiunta �
 
 decisone circa:
 
-80
-81
+83
+84
 
 a.
 
@@ -6031,7 +6032,7 @@ se del caso, l’ammenda di cui all’articolo 943 CO.
 
 Se ha avviato la procedura su istanza di terzi, l’ufficio del registro di commercio
 comunica loro la sua decisione concernente l’obbligo di iscrizione.
-Art. 15382
+Art. 15385
 
 In caso di domicilio legale cancellato
 
@@ -6058,7 +6059,7 @@ b.
 
 secondo le disposizioni sulla comunicazione elettronica.
 
-Art. 153a83
+Art. 153a86
 
 In caso di comunicazione da parte di terzi della presunta assenza di
 un domicilio legale
@@ -6072,8 +6073,8 @@ luogo di sede o di confermare la validità del domicilio legale iscritto. La dif
 menziona le prescrizioni determinanti e le conseguenze giuridiche in caso di violazione di tale obbligo.
 2 La diffida è fatta:
 
-82
-83
+85
+86
 
 76
 
@@ -6101,7 +6102,7 @@ Registro di commercio. O
 l’ufficio del registro di commercio pubblica la diffida nel Foglio ufficiale svizzero di
 commercio. La diffida menziona le prescrizioni determinanti e le conseguenze
 giuridiche in caso di violazione di tale obbligo.
-Art. 153b84
+Art. 153b87
 
 Decisione dell’ufficio del registro di commercio
 
@@ -6149,15 +6150,15 @@ in Svizzera.
 
 una società di persone, le condizioni legali sono ripristinate mediante la notificazione per l’iscrizione del nuovo domicilio legale conformemente alla legge, l’ufficio
 del registro di commercio può revocare lo scioglimento.
-Art. 153c85
+Art. 153c88
 
 Assenza del domicilio legale per fondazioni e forme giuridiche ai
 sensi della LICol
 
 Gli articoli 153–153b non si applicano alle fondazioni sottoposte alla vigilanza di un
 ente pubblico, alle società in accomandita per investimenti collettivi di capitale, alle
-società di investimento a capitale fisso, alle società di investimento a capitale varia84
-85
+società di investimento a capitale fisso, alle società di investimento a capitale varia87
+88
 
 Introdotto dal n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
@@ -6183,7 +6184,7 @@ sede all’estero presenta lacune nell’organizzazione imperativamente prescrit
 legge, l’ufficio del registro di commercio intima all’organo superiore di direzione o
 di amministrazione dell’ente giuridico di conformarsi alla legge e di notificare la
 pertinente iscrizione entro 30 giorni. Menziona le prescrizioni determinanti e le
-conseguenze giuridiche in caso di violazione di tale obbligo.86
+conseguenze giuridiche in caso di violazione di tale obbligo.89
 2 Tale comunicazione è fatta:
 
 a.
@@ -6193,9 +6194,9 @@ della persona giuridica o della succursale; o
 
 b.
 
-secondo le disposizioni sulla comunicazione elettronica.87
+secondo le disposizioni sulla comunicazione elettronica.90
 
-2bis Se la società di persone, la persona giuridica o la succursale non sono raggiungibili, l’ufficio del registro di commercio pubblica la diffida nel Foglio ufficiale svizzero di commercio.88
+2bis Se la società di persone, la persona giuridica o la succursale non sono raggiungibili, l’ufficio del registro di commercio pubblica la diffida nel Foglio ufficiale svizzero di commercio.91
 3 Se la situazione legale non è ripristinata entro il termine fissato, l’ufficio del regi-
 
 stro di commercio chiede al tribunale o all’autorità di vigilanza di prendere le misure
@@ -6205,21 +6206,21 @@ non sono addossate all’ufficio del registro di commercio.
 
 Art. 155
 
-In caso di enti giuridici senza attività economica e senza attivo89
+In caso di enti giuridici senza attività economica e senza attivo92
 
 1 Se un ente giuridico non esercita più alcuna attività economica e non ha più attivi
 
 realizzabili, l’ufficio del registro di commercio intima all’organo superiore di direzione o di amministrazione dell’ente giuridico di notificare entro 30 giorni la cancellazione o di comunicare di voler mantenere l’iscrizione. L’ufficio del registro di
 commercio menziona le prescrizioni determinanti e le conseguenze giuridiche in
-caso di violazione di tale obbligo.90
+caso di violazione di tale obbligo.93
 1bis La diffida è fatta:
 
 a.
-86
-87
-88
 89
 90
+91
+92
+93
 
 78
 
@@ -6241,7 +6242,7 @@ b.
 
 221.411
 
-secondo le disposizioni sulla comunicazione elettronica.91
+secondo le disposizioni sulla comunicazione elettronica.94
 
 2 Se entro questo termine non è inviata alcuna comunicazione o non sono fatti valere
 
@@ -6279,7 +6280,7 @@ vengano effettuate le iscrizioni, le modifiche e le cancellazioni necessarie.
 
 Cantoni, dei distretti e dei Comuni di comunicare loro gratuitamente e per scritto
 informazioni concernenti imprese soggette a iscrizione e fatti che potrebbero motivare un obbligo di iscrizione, di modifica o di cancellazione. Detti tribunali e autorità devono inoltre collaborare all’accertamento dell’identità delle persone fisiche
-conformemente agli articoli 24a e 24b.92
+conformemente agli articoli 24a e 24b.95
 3 L’informazione delle autorità fiscali si limita alle indicazioni seguenti:
 
 a.
@@ -6293,8 +6294,8 @@ delle ditte individuali.
 
 4 Gli uffici del registro di commercio invitano almeno ogni tre anni le autorità dei
 Comuni o dei distretti a comunicare loro le nuove imprese sorte o le modifiche di
-91
-92
+94
+95
 
 Introdotto dal n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
@@ -6431,7 +6432,7 @@ l’aggiunta della menzione «in liquidazione».
 
 5 Un ente giuridico è cancellato d’ufficio se:
 
-a.93 in caso di sospensione della procedura fallimentare per mancanza di attivo,
+a.96 in caso di sospensione della procedura fallimentare per mancanza di attivo,
 non è stata fatta alcuna opposizione motivata entro tre mesi dalla pubblicazione dell’iscrizione ai sensi del capoverso 3 o, nel caso di una ditta individuale, è cessato l’esercizio dell’azienda;
 b.
 
@@ -6473,10 +6474,10 @@ se il giudice del concordato ha ordinato che determinati atti possono essere
 compiuti validamente soltanto con il concorso del commissario o ha autorizzato il commissario a proseguire l’attività aziendale in luogo del debitore, un
 rinvio a tale fatto.
 
-4 ...94
+4 ...97
 
-93
-94
+96
+97
 
 Nuovo testo giusta il n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
@@ -6493,7 +6494,7 @@ Concordato con abbandono dell’attivo
 
 1 Il tribunale comunica all’ufficio del registro di commercio l’omologazione di un
 
-concordato con abbandono dell’attivo (art. 308 LEF95) e trasmette i documenti
+concordato con abbandono dell’attivo (art. 308 LEF98) e trasmette i documenti
 giustificativi seguenti:
 a.
 
@@ -6561,7 +6562,7 @@ stro. Trasmette una copia della decisione all’ufficio del registro di commerci
 5 Se presentano opposizione contro un’iscrizione già riportata nel registro giornalie-
 
 ro, i terzi sono rinviati davanti al tribunale.
-95
+98
 
 82
 
@@ -6696,19 +6697,16 @@ conservarli insieme con i documenti giustificativi di quest’ultimo.
 6 Notificazioni, documenti giustificativi o altri documenti in forma cartacea possono
 
 essere digitalizzati dall’ufficio del registro di commercio ai fini dell’archiviazione e
-autenticati conformemente all’articolo 12a capoverso 2 lettera a. I documenti cartacei rilegati possono essere sciolti ai fini della digitalizzazione. Fatte salve le disposizioni contrarie del diritto cantonale, gli originali cartacei possono essere distrutti.96
+autenticati conformemente all’articolo 12a capoverso 2 lettera a. I documenti cartacei rilegati possono essere sciolti ai fini della digitalizzazione. Fatte salve le disposizioni contrarie del diritto cantonale, gli originali cartacei possono essere distrutti.99
 Art. 167
 
 Consegna di atti in forma cartacea
 
 1 La consegna degli originali in forma cartacea di atti degli uffici cantonali del
 
-registro di commercio può essere richiesta per scritto dalle autorità seguenti:97
+registro di commercio può essere richiesta per scritto dalle autorità seguenti:100
 
-96
-97
-
-84
+99
 
 a.
 
@@ -6721,10 +6719,13 @@ il giudice dell’istruzione;
 c.
 
 il ministero pubblico;
+
 Introdotto dal n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
-Nuovo testo giusta il n. 2 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari,
+100 Nuovo testo giusta il n. 2 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari,
 in vigore dal 1° gen. 2015 (RU 2014 4295).
+
+84
 
 Registro di commercio. O
 
@@ -6742,7 +6743,7 @@ l’autorità federale di vigilanza sulle banche e sui mercati finanziari;
 
 221.411
 
-g.98 l’Autorità federale di sorveglianza dei revisori.
+g.101 l’Autorità federale di sorveglianza dei revisori.
 2 L’autorità conferma la ricezione degli atti. Gli originali sono restituiti al più tardi al
 
 termine della procedura per la quale sono stati utilizzati.
@@ -6789,7 +6790,7 @@ d.
 
 sistemi elettronici:
 
-98
+101
 
 a.
 
@@ -6827,7 +6828,7 @@ Disposizioni di complemento e d’applicazione del CO
 3 L’UFRC può regolare mediante una direttiva la procedura dello scambio dei dati e
 
 la forma, il contenuto e la struttura dei dati trasmessi. L’UFRC può inoltre stabilire
-la forma, il contenuto e la struttura dei dati resi disponibili a terzi.99
+la forma, il contenuto e la struttura dei dati resi disponibili a terzi.102
 
 Titolo 8: Disposizioni finali
 Capitolo 1: Ufficio di revisione
@@ -6851,11 +6852,11 @@ sorveglianza dei revisori.
 Capitolo 2: Direttive, circolari e comunicazioni
 Art. 171
 Tutte le direttive, circolari e comunicazioni del Dipartimento federale di giustizia e
-polizia e dell’UFRC emanate in base all’ordinanza del 7 giugno 1937100 sul registro
+polizia e dell’UFRC emanate in base all’ordinanza del 7 giugno 1937103 sul registro
 di commercio sono abrogate, eccettuate:
-a. e b. ...101
+a. e b. ...104
 
-99
+102
 
 c.
 
@@ -6875,8 +6876,8 @@ commercio concernente l’iscrizione dei servizi pubblici di controllo delle fin
 
 Nuovo testo giusta il n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
-100 [RU 53 577]
-101 Abrogate dal n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, con effetto dal
+103 [RU 53 577]
+104 Abrogate dal n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, con effetto dal
 1° gen. 2012 (RU 2011 4659).
 
 86
@@ -6913,7 +6914,7 @@ Rinuncia a una revisione limitata
 La rinuncia a una revisione limitata conformemente all’articolo 62 della presente
 ordinanza può essere iscritta nel registro di commercio soltanto se un membro del
 consiglio d’amministrazione conferma per scritto che l’ufficio di revisione ha controllato il conto annuale dell’ultimo esercizio prima dell’entrata in vigore del nuovo
-diritto (art. 7 delle disp. trans. della mod. del 16 dic. 2005102 del Codice delle obbligazioni, diritto della società a garanzia limitata e adeguamento del diritto della
+diritto (art. 7 delle disp. trans. della mod. del 16 dic. 2005105 del Codice delle obbligazioni, diritto della società a garanzia limitata e adeguamento del diritto della
 società anonima, della società cooperativa, del registro di commercio e delle ditte
 commerciali).
 Art. 175
@@ -6922,11 +6923,11 @@ Notificazione e documenti giustificativi in forma elettronica
 
 Gli uffici del registro di commercio devono essere in grado di accettare le notificazioni e i documenti giustificativi in forma elettronica al più tardi cinque anni dopo
 l’entrata in vigore della presente ordinanza.
-Art. 175a103
+Art. 175a106
 Al più tardi dal 1° gennaio 2013, gli uffici del registro di commercio devono iscrivere i dati necessari all’identificazione delle persone fisiche secondo l’articolo 24b.
 
-102
-103
+105
+106
 
 RU 2007 4791
 Introdotto dal n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
@@ -6941,7 +6942,7 @@ Disposizioni di complemento e d’applicazione del CO
 
 Diritto delle ditte commerciali
 
-Se, fondandosi sull’articolo 2 capoverso 4 delle disposizioni transitorie della modifica del Codice delle obbligazioni del 16 dicembre 2005104 (diritto della società a
+Se, fondandosi sull’articolo 2 capoverso 4 delle disposizioni transitorie della modifica del Codice delle obbligazioni del 16 dicembre 2005107 (diritto della società a
 garanzia limitata nonché adeguamento del diritto della società anonima, della società
 cooperativa, del registro di commercio e delle ditte commerciali), l’ufficio cantonale
 del registro di commercio completa d’ufficio la ditta di una società anonima o di una
@@ -6963,14 +6964,14 @@ Indice alfabetico delle ditte secondo il diritto previgente
 
 È concesso il diritto di consultare l’indice alfabetico delle ditte conformemente
 all’articolo 14 dell’ordinanza sul registro di commercio nel testo del 6 maggio
-1970105.
+1970108.
 Art. 179
 
 Documenti concernenti i revisori particolarmente qualificati
 
 La menzione, iscritta nel registro di commercio, dei documenti che attestano i requisiti professionali dei revisori particolarmente qualificati ai sensi dell’articolo 86a
 capoverso 2 dell’ordinanza sul registro di commercio nella versione del 9 giugno
-1992106, è cancellata d’ufficio dal registro principale un anno dopo l’entrata in
+1992109, è cancellata d’ufficio dal registro principale un anno dopo l’entrata in
 vigore della presente ordinanza. L’approvazione dell’UFRC e la pubblicazione nel
 Foglio ufficiale svizzero di commercio non sono necessarie. I documenti sono
 conservati fino al 1° gennaio 2018.
@@ -6981,9 +6982,9 @@ Procedure relative alle iscrizioni d’ufficio
 Le procedure relative alle iscrizioni d’ufficio, avviate prima dell’entrata in vigore
 della presente ordinanza, sono rette dal diritto previgente.
 
-104
-105
-106
+107
+108
+109
 
 88
 
@@ -7002,14 +7003,14 @@ Rimedi giuridici del diritto cantonale
 I Cantoni adeguano i propri rimedi giuridici contro le decisioni dell’ufficio del
 registro di commercio alle disposizioni dell’articolo 165 entro due anni dall’entrata
 in vigore della presente ordinanza.
-Art. 181a107
+Art. 181a110
 
 Disposizioni transitorie della modifica dell’11 novembre 2015
 relative all’art. 52 cpv. 2 CC nella versione del 12 dicembre 2014
 
 1 Le fondazioni ecclesiastiche che al momento dell’entrata in vigore della modifica
 
-del 12 dicembre 2014108 del Codice civile109 (art. 52 cpv. 2) non sono iscritte nel
+del 12 dicembre 2014111 del Codice civile112 (art. 52 cpv. 2) non sono iscritte nel
 registro di commercio vengono iscritte anche se non è disponibile né un atto di
 fondazione né un estratto autenticato della disposizione a causa di morte.
 2 In tal caso l’organo superiore della fondazione deve constatare l’esistenza della
@@ -7053,12 +7054,12 @@ Capitolo 5: Entrata in vigore
 Art. 182
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-107
+110
 
 Introdotto dal n. II 2 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore
 dal 1° gen. 2016 (RU 2015 4819).
-108 RU 2015 1389
-109 RS 210
+111 RU 2015 1389
+112 RS 210
 
 89
 
@@ -7066,24 +7067,24 @@ dal 1° gen. 2016 (RU 2015 4819).
 
 Disposizioni di complemento e d’applicazione del CO
 
-Allegato 1110
+Allegato 1113
 (art. 172)
 
 Abrogazione e modifica del diritto vigente
 I.
-L’ordinanza del 7 giugno 1937111 sul registro di commercio è abrogata.
+L’ordinanza del 7 giugno 1937114 sul registro di commercio è abrogata.
 II.
 Le ordinanze qui di seguito sono modificate come segue:
-…112
+…115
 
-110
-111
+113
+114
 
 Originario all.
 [RU 53 593, 1970 733, 1971 1844, 1982 558, 1989 2380, 1992 1213, 1996 2243 n. I 36,
 1997 2230, 2004 433 all. n. 4 2669 4937 all. n. II 1, 2005 4557, 2006 4705 n. II 22 5787
 all. 3 n. II 1]
-112 Le mod. possono essere consultate alla RU 2007 4851.
+115 Le mod. possono essere consultate alla RU 2007 4851.
 
 90
 
@@ -7091,7 +7092,7 @@ all. 3 n. II 1]
 
 Registro di commercio. O
 
-Allegato 2113
+Allegato 2116
 (art. 116a)
 
 Lista delle abbreviazioni delle forme giuridiche ammesse
@@ -7187,7 +7188,7 @@ Societad collettiva
 
 SCl
 
-113
+116
 
 Introdotto dal n. II dell’O del 18 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1663).
 
