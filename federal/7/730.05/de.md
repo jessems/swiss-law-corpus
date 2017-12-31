@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/762"
 title: "Verordnung vom 22. November 2006 über Gebühren und Aufsichtsabgaben im Energiebereich (GebV-En)"
 short: "GebV-En"
 lang: "de"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20150601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-762-20150601-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-762-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,18 +14,20 @@ format: "pdf"
 Verordnung
 über Gebühren und Aufsichtsabgaben im Energiebereich
 (GebV-En)1
-vom 22. November 2006 (Stand am 1. Juni 2015)
+vom 22. November 2006 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 28 des Stauanlagengesetzes vom 1. Oktober 20102 (StAG),
 auf Artikel 52a des Wasserrechtsgesetzes vom 22. Dezember 19163,
-auf Artikel 24 des Energiegesetzes vom 26. Juni 19984,
+auf Artikel 61 des Energiegesetzes vom 30. September 20164 (EnG),
 auf Artikel 83 des Kernenergiegesetzes vom 21. März 20035,
-auf Artikel 21 Absatz 5 und 28 des Stromversorgungsgesetzes vom 23. März 20076
+auf die Artikel 21 Absatz 5 und 28 des Stromversorgungsgesetzes
+vom 23. März 20076,
 auf Artikel 52 Absatz 2 Ziffer 4 des Rohrleitungsgesetzes vom 4. Oktober 19637,
-auf Artikel 42 des Strahlenschutzgesetzes vom 22. März 19918 und
-auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
-vom 21. März 19979,10
+auf Artikel 55 des Gewässerschutzgesetzes vom 24. Januar 19918,
+auf Artikel 42 des Strahlenschutzgesetzes vom 22. März 19919
+und auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
+vom 21. März 199710,11
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -38,16 +40,22 @@ Gegenstand
 für Aufsichtstätigkeiten:
 a.
 
-des Bundesamtes für Energie (Bundesamt) und
+des Bundesamts für Energie (BFE);
 
-b.11 der im Bereich Energie mit dem Vollzug betrauten Organisationen und Personen des öffentlichen und privaten Rechts (andere Vollzugsorgane).
+b.
+
+der im Bereich Energie mit dem Vollzug betrauten Organisationen und Personen des öffentlichen und privaten Rechts (andere Vollzugsorgane); und
+
+c.
+
+der Vollzugsstelle.12
 
 AS 2006 4889
 1
 Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
 (SR 734.71).
 2
-SR 721.10
+SR 721.101
 3
 SR 721.80
 4
@@ -59,15 +67,17 @@ SR 734.7
 7
 SR 746.1
 8
-SR 814.50
+SR 814.20
 9
-SR 172.010
+SR 814.50
 10
-Fassung gemäss Anhang Ziff. II der Stauanlagenverordnung vom 17. Okt. 2012, in Kraft
-seit 1. Jan. 2013 (AS 2012 5995).
+SR 172.010
 11
-Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in
-Kraft seit 1. April 2008 (AS 2008 1223).
+Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7101).
+12
+Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7101).
 
 1
 
@@ -77,18 +87,22 @@ Energie im Allgemeinen
 
 2 Sie regelt ferner die Aufsichtsabgaben im Bereich Kernenergie und Stromversor-
 
-gung.12
+gung.13
 3 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
 
-mungen der Allgemeinen Gebührenverordnung vom 8. September 200413.
-4 Vorbehalten bleiben die Artikel 23–25 der Energieverordnung vom 7. Dezember
+mungen der Allgemeinen Gebührenverordnung vom 8. September 200414.
+4 …15
 
-199814.15
-Art. 2
+Art. 216
 
 Verzicht auf Gebühren
 
-Keine Gebühren werden erhoben für die Gewährung von Bundesbeiträgen.
+1 Keine Gebühren werden erhoben für die Verfahren zur Gewährung von Bundes-
+
+beiträgen.
+2 Von Absatz 1 ausgenommen sind die Verfahren für die Erteilung von Geothermie-
+
+Erkundungsbeiträgen und Geothermie-Garantien.
 Art. 3
 
 Gebührenbemessung
@@ -97,13 +111,31 @@ Gebührenbemessung
 2 Für Dienstleistungen und Verfügungen ohne Gebührenansatz werden die Gebühren
 
 nach Zeitaufwand berechnet. Die Gebühr beträgt je nach Funktionsstufe des ausführenden Personals 75–250 Franken pro Stunde.
+Art. 3a17
+
+Auslagen
+
+Zu den Auslagen gehören auch Übernachtungs- und Verpflegungskosten, die dem
+BFE in Ausübung seiner Aufgaben anfallen.
 Art. 4
 
 Gebührenermässigung und Gebührenerlass
 
-1 Das Bundesamt und andere Vollzugsorgane können die Gebühren herabsetzen oder
+1 Das BFE18 und andere Vollzugsorgane können die Gebühren herabsetzen oder
 
-erlassen für:16
+erlassen für:19
+
+13
+14
+15
+
+16
+17
+18
+19
+
+2
+
 a.
 
 die Aufsicht über Stauanlagen, soweit diese der Gefahrenabwehr dienen;
@@ -116,10 +148,28 @@ c.
 
 die Förderung der internationalen oder regionalen Zusammenarbeit beim
 Austausch von Informationen.
+Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in
+Kraft seit 1. April 2008 (AS 2008 1223).
+SR 172.041.1
+Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
+(AS 2008 1223). Aufgehoben durch Ziff. I der V vom 1. Nov. 2017, mit Wirkung ab
+1. Jan. 2018 (AS 2017 7101).
+Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7101).
+Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7101).
+Ausdruck gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7101). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in
+Kraft seit 1. April 2008 (AS 2008 1223).
+
+Gebühren und Aufsichtsabgaben im Energiebereich. V
+
+730.05
 
 2 Sie können die Gebühren aus anderen wichtigen Gründen herabsetzen oder erlas-
 
-sen.17
+sen.20
 Art. 5
 
 Gebührenzuschläge
@@ -129,34 +179,10 @@ Gebührenzuschläge
 werden, für:
 a.
 
-12
-13
-14
-15
-16
-17
-
-2
-
 Verfügungen oder Dienstleistungen, die auf Ersuchen hin dringlich erlassen
 oder verrichtet werden oder die ungewöhnlich hohen Aufwand verursachen;
 
-Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in
-Kraft seit 1. April 2008 (AS 2008 1223).
-SR 172.041.1
-SR 730.01
-Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in
-Kraft seit 1. April 2008 (AS 2008 1223).
-Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in
-Kraft seit 1. April 2008 (AS 2008 1223).
-Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in
-Kraft seit 1. April 2008 (AS 2008 1223).
-
-Gebühren und Aufsichtsabgaben im Energiebereich. V
-
 b.
-
-730.05
 
 an Sonn- und Feiertagen sowie während der Nacht geleistete Arbeitsstunden.
 
@@ -165,48 +191,42 @@ an Sonn- und Feiertagen sowie während der Nacht geleistete Arbeitsstunden.
 lagen ein Verwaltungszuschlag von 20 Prozent der ordentlichen Gebühr in Rechnung gestellt werden.
 3 Gebührenzuschläge sind zu begründen und gesondert auszuweisen.
 
-Art. 5a18
+Art. 5a21
 
 Akontozahlungen
 
-Für Verfahren, die sich über mehr als ein Jahr erstrecken, kann das Bundesamt
-entsprechend seinem Aufwand jährliche Akontozahlungen an die Gebühren in
-Rechnung stellen.
-Art. 619
+Für Verfahren, die sich über mehr als ein Jahr erstrecken, kann das BFE entsprechend seinem Aufwand jährliche Akontozahlungen an die Gebühren in Rechnung
+stellen.
+Art. 622
 
 Gebührenerhebung durch ein anderes Vollzugsorgan
 
-1 Sind andere Vollzugsorgane als das Bundesamt mit dem Vollzug betraut, so stellen
+1 Sind andere Vollzugsorgane als das BFE mit dem Vollzug betraut, so stellen diese
 
-diese die Gebühren selbst in Rechnung, verfügen bei Streitigkeiten über die Rechnung und besorgen das Inkasso.
-2 Das Bundesamt kann bei der Übertragung einer Vollzugsaufgabe bestimmen, dass
+die Gebühren selbst in Rechnung, verfügen bei Streitigkeiten über die Rechnung und
+besorgen das Inkasso.
+2 Das BFE kann bei der Übertragung einer Vollzugsaufgabe bestimmen, dass es die
 
-es die Gebühren selber in Rechnung stellt, insbesondere wenn das andere Vollzugsorgan zur Erhebung der Gebühr nicht in der Lage ist.
-3 Betraut das Bundesamt andere Vollzugsorgane mit dem Vollzug, vereinbaren diese
+Gebühren selber in Rechnung stellt, insbesondere wenn das andere Vollzugsorgan
+zur Erhebung der Gebühr nicht in der Lage ist.
+3 Betraut das BFE andere Vollzugsorgane mit dem Vollzug, vereinbaren diese zwei
 
-zwei Parteien, welche Anteile der Gebührenerträge das andere Vollzugsorgan zur
-Deckung des eigenen Aufwands verwenden kann.
-Art. 720
+Parteien, welche Anteile der Gebührenerträge das andere Vollzugsorgan zur Deckung des eigenen Aufwands verwenden kann.
+Art. 723
 
 Erhebung von Aufsichtsgebühren und Aufsichtsabgaben
 
-1 Das Bundesamt oder ein anderes Vollzugsorgan können vom Gebührenpflichtigen
+1 Das BFE oder ein anderes Vollzugsorgan können vom Gebührenpflichtigen die
 
-die Aufsichtsgebühren und vom Abgabepflichtigen die Aufsichtsabgaben vierteljährlich erheben.
-2 Die definitive Abrechnung erfolgt jeweils mit der vierten Teilrechnung.
-
-Art. 8
-
-Anpassung an die Teuerung
-
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) kann die Gebührenansätze und die Gebührenrahmen jeweils auf den
-nächstfolgenden Jahresanfang an die Erhöhung des Landesindexes der Konsumentenpreise anpassen, sofern die Erhöhung seit Inkrafttreten dieser Verordnung oder
-seit der letzten Anpassung 5 Prozent oder mehr beträgt.
-
-18
-19
+Aufsichtsgebühren und vom Abgabepflichtigen die Aufsichtsabgaben vierteljährlich
+erheben.
 20
+21
+22
+23
 
+Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in
+Kraft seit 1. April 2008 (AS 2008 1223).
 Eingefügt durch Ziff. I der V vom 3. Febr. 2010, in Kraft seit 1. März 2010
 (AS 2010 665).
 Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in
@@ -220,12 +240,22 @@ Kraft seit 1. April 2008 (AS 2008 1223).
 
 Energie im Allgemeinen
 
+2 Die definitive Abrechnung erfolgt jeweils mit der vierten Teilrechnung.
+
+Art. 8
+
+Anpassung an die Teuerung
+
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) kann die Gebührenansätze und die Gebührenrahmen jeweils auf den
+nächstfolgenden Jahresanfang an die Erhöhung des Landesindexes der Konsumentenpreise anpassen, sofern die Erhöhung seit Inkrafttreten dieser Verordnung oder
+seit der letzten Anpassung 5 Prozent oder mehr beträgt.
+
 2. Abschnitt: Besondere Bestimmungen
 Art. 9
 
 Gebühren im Bereich Wasserkraftnutzung
 
-1 Das Bundesamt erhebt Gebühren namentlich für:
+1 Das BFE erhebt Gebühren namentlich für:
 
 a.
 
@@ -236,11 +266,8 @@ b.
 
 Verfügungen über den Entzug oder die Verwirkung solcher Konzessionen;
 
-c.
-
-Bewilligungen, Verfügungen sowie Dienstleistungen auf der Grundlage des
-Wasserrechtsgesetzes;
-
+c.24 Bewilligungen, Verfügungen sowie Dienstleistungen auf der Grundlage des
+Wasserrechtsgesetzes und des Gewässerschutzgesetzes;
 d.
 
 das Begutachten von Projekten;
@@ -273,21 +300,35 @@ e.
 
 der Überwachungs- und Wehrreglemente;
 
-f.21 der Dossiers zur Notfallplanung.
+f.25
+
+der Dossiers zur Notfallplanung.
+
 3 Bei internationalen Werken bleiben anderslautende staatsvertragliche Vereinba-
 
-rungen vorbehalten.22
-Art. 9a23
+rungen vorbehalten.26
+24
+25
+26
+
+4
+
+Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7101).
+Eingefügt durch Ziff. I der V vom 3. Febr. 2010, in Kraft seit 1. März 2010
+(AS 2010 665).
+Fassung gemäss Ziff. I der V vom 3. Febr. 2010, in Kraft seit 1. März 2010
+(AS 2010 665).
+
+Gebühren und Aufsichtsabgaben im Energiebereich. V
+
+Art. 9a27
+
+730.05
 
 Aufsichtsabgabe im Bereich Stauanlagen
 
 1 Für die Aufsichtsabgabe nach Artikel 28 StAG anrechenbar sind die Kosten für:
-
-21
-22
-23
-
-4
 
 a.
 
@@ -302,18 +343,7 @@ c.
 
 die Aus- und Weiterbildung von externen Personen im Bereich der Stauanlagensicherheit;
 
-Eingefügt durch Ziff. I der V vom 3. Febr. 2010, in Kraft seit 1. März 2010
-(AS 2010 665).
-Fassung gemäss Ziff. I der V vom 3. Febr. 2010, in Kraft seit 1. März 2010
-(AS 2010 665).
-Eingefügt durch Anhang Ziff. II der Stauanlagenverordnung vom 17. Okt. 2012, in Kraft
-seit 1. Jan. 2013 (AS 2012 5995).
-
-Gebühren und Aufsichtsabgaben im Energiebereich. V
-
 d.
-
-730.05
 
 die Mitwirkung in nationalen und internationalen Kommissionen und Organisationen.
 
@@ -329,11 +359,13 @@ beträgt jedoch höchstens:
 Franken
 
 für Stauräume mit einem Speicherinhalt von weniger als 1 Mio. m3
+
+2 000
+
 für Stauräume mit einem Speicherinhalt ab 1 Mio. m3, jedoch
 weniger als 5 Mio. m3
 für Stauräume mit einem Speicherinhalt von 5 Mio. m3 oder mehr
 
-2 000
 4 000
 13 000
 
@@ -342,18 +374,22 @@ für Stauräume mit einem Speicherinhalt von 5 Mio. m3 oder mehr
 Aufsichtsabgabe wird für Stauanlagen erhoben, die ausschliesslich der
 Abwehr von Naturgefahren dienen.
 
-5 Das Bundesamt kann die Abgabe aus anderen wichtigen Gründen herabsetzen oder
+5 Das BFE kann die Abgabe aus anderen wichtigen Gründen herabsetzen oder erlas-
 
-erlassen.
+sen.
 6 Bei internationalen Werken ist bei der Berechnung der Aufsichtsabgabe lediglich
 
 der dem schweizerischen Anteil an der Wasserkraft entsprechende Anteil des Stauvolumens zu berücksichtigen. Anderslautende staatsvertragliche Vereinbarungen
 bleiben vorbehalten.
-Art. 10
+Art. 1028
 
 Gebühren im Bereich allgemeine Energie
 
-Das Bundesamt erhebt Gebühren namentlich für:
+1 Das BFE erhebt Gebühren namentlich für:
+
+27
+28
+
 a.
 
 Bewilligungen;
@@ -366,15 +402,26 @@ c.
 
 Verfügungen von Massnahmen im Zusammenhang mit der nachträglichen
 Kontrolle von Anlagen und Geräten.
+Eingefügt durch Anhang Ziff. II der Stauanlagenverordnung vom 17. Okt. 2012, in Kraft
+seit 1. Jan. 2013 (AS 2012 5995).
+Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7101).
 
-Art. 1124
+5
+
+730.05
+
+Energie im Allgemeinen
+
+2 Das BFE und die Vollzugsstelle können Gebühren erheben für Auskünfte nach
+
+Artikel 99 Absatz 1 der Energieförderungsverordnung vom 1. November 201729, die
+umfangreiche Abklärungen erfordern.
+Art. 1130
 
 Gebühren im Bereich Kernenergie
 
-Das Bundesamt erhebt Gebühren namentlich für:
-
-24
-
+Das BFE erhebt Gebühren namentlich für:
 a.
 
 Rahmen-, Bau- und Betriebsbewilligungen;
@@ -391,15 +438,6 @@ d.
 
 Vorabklärungen;
 
-Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5737).
-
-5
-
-730.05
-
-Energie im Allgemeinen
-
 e.
 
 das Begutachten von Vorhaben;
@@ -413,14 +451,17 @@ g.
 
 Tätigkeiten im Zusammenhang mit der Kernmaterialkontrolle;
 
-h.25 Aufsichtstätigkeiten betreffend den Stilllegungs- und den Entsorgungsfonds.
-Art. 1226
+h.31
+
+Aufsichtstätigkeiten betreffend den Stilllegungs- und den Entsorgungsfonds.
+
+Art. 1232
 
 Aufsichtsabgaben im Bereich Kernenergie
 
-1 Die durch Gebühren nach Artikel 11 nicht gedeckten Kosten des Bundesamtes
+1 Die durch Gebühren nach Artikel 11 nicht gedeckten Kosten des BFE werden
 
-werden durch eine Aufsichtsabgabe gedeckt.
+durch eine Aufsichtsabgabe gedeckt.
 2 Zu diesen Kosten gehören namentlich:
 
 a.
@@ -438,19 +479,33 @@ Art. 13
 
 Gebühren im Bereich Elektrizität
 
-Das Bundesamt erhebt Gebühren namentlich für die Erteilung von Plangenehmigungen.
-Art. 13a27
+Das BFE erhebt Gebühren namentlich für die Erteilung von Plangenehmigungen.
 
-Gebühren im Bereich Stromversorgung und Energieproduktion
-
-Das Bundesamt und die Elektrizitätskommission (ElCom) erheben Gebühren namentlich für Verfügungen und Entscheide im Zusammenhang mit:
-
-25
-26
-27
+29
+30
+31
+32
 
 6
 
+SR 730.03
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5737).
+Eingefügt durch Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
+(AS 2015 1427).
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5737).
+
+Gebühren und Aufsichtsabgaben im Energiebereich. V
+
+Art. 13a33
+
+730.05
+
+Gebühren im Bereich Stromversorgung und Energieproduktion
+
+Das BFE und die Elektrizitätskommission (ElCom) erheben Gebühren namentlich
+für Verfügungen und Entscheide im Zusammenhang mit:
 a.
 
 der Stromversorgung;
@@ -463,24 +518,13 @@ c.
 
 den Zuschlägen auf die Übertragungskosten der Hochspannungsnetze.
 
-Eingefügt durch Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1427).
-Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5737).
-Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
-(AS 2008 1223). Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit
-1. Jan. 2009 (AS 2008 5739).
-
-Gebühren und Aufsichtsabgaben im Energiebereich. V
-
-Art. 13b28
-
-730.05
+Art. 13b34
 
 Aufsichtsabgabe im Bereich Stromversorgung
 
-Das Bundesamt und die ElCom erheben die Aufsichtsabgabe für die Zusammenarbeit mit ausländischen Behörden. Die Aufsichtsabgabe umfasst namentlich die
-Kosten für die:
+Das BFE und die ElCom erheben die Aufsichtsabgabe für die Zusammenarbeit mit
+ausländischen Behörden. Die Aufsichtsabgabe umfasst namentlich die Kosten für
+die:
 a.
 
 Teilnahme am Forum der europäischen Regulatoren;
@@ -493,17 +537,32 @@ c.
 
 Kontakte mit der Gruppe der europäischen Elektrizitäts- und Gas-Regulatoren (ERGEG), einzelnen Regulatoren und der Europäischen Kommission betreffend internationalen Aufgaben wie Sicherheitsstandards, Engpassverfahren und Transitkostenabgeltung.
 
-Art. 13c29
+Art. 13c35
 
 Gebühren im Bereich Zielvereinbarungen
 
-Die vom Bundesamt nach Artikel 3oocties Absatz 1 Buchstaben a und c der Energieverordnung vom 7. Dezember 199830 beauftragten privaten Organisationen erheben
-für ihre Dienstleistungen Gebühren.
+Die vom BFE nach den Artikeln 49 Absatz 1 Buchstaben a und c und 51 Absatz 4
+der Energieverordnung vom 1. November 201736 beauftragten Dritten erheben
+Gebühren für:
+a.
+
+die Erarbeitung des Vorschlags für eine Zielvereinbarung mit den Unternehmen;
+
+b.
+
+die Unterstützung der Unternehmen beim Erstellen der jährlichen Berichterstattung über die Umsetzung der Zielvereinbarung.
+
 Art. 14
 
 Gebühren im Bereich Rohrleitungen
 
-1 Das Bundesamt erhebt Gebühren namentlich für:
+1 Das BFE erhebt Gebühren namentlich für:
+
+33
+
+34
+35
+36
 
 a.
 
@@ -516,23 +575,28 @@ Betriebsbewilligungen;
 c.
 
 Entscheide im Zusammenhang mit Bauvorhaben Dritter;
+Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
+(AS 2008 1223). Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit
+1. Jan. 2009 (AS 2008 5739).
+Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in
+Kraft seit 1. April 2008 (AS 2008 1223).
+Eingefügt durch Ziff. III 1 der V vom 7. März 2014 (AS 2014 611). Fassung gemäss
+Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7101).
+SR 730.01
 
-d.31
+7
 
-Entscheide im Zusammenhang mit der Transportpflicht für Dritte.
+730.05
 
+Energie im Allgemeinen
+
+d.37 Entscheide im Zusammenhang mit der Transportpflicht für Dritte.
 2 Das Eidgenössische Rohrleitungsinspektorat erhebt Gebühren namentlich für:
-
-28
-29
-30
-31
-32
 
 a.
 
 die technische Bauaufsicht gemäss Artikel 18 der Rohrleitungsverordnung
-vom 2. Februar 200032 (RLV);
+vom 2. Februar 200038 (RLV);
 
 b.
 
@@ -542,29 +606,69 @@ c.
 
 die Mitwirkung an Plangenehmigungsverfahren.
 
-Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in
-Kraft seit 1. April 2008 (AS 2008 1223).
-Eingefügt durch Ziff. III 1 der V vom 7. März 2014, in Kraft seit 1. April 2014
-(AS 2014 611).
-SR 730.01
-Eingefügt durch Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1427).
-SR 746.11
+Art. 14a39
 
-7
+Gebühren im Bereich Geothermie
 
-730.05
+1 Das BFE kann eine Gebühr von maximal 25 000 Franken erheben für die Bearbei-
 
-Energie im Allgemeinen
+tung eines Antrags auf Leistung:
+a.
+
+eines Geothermie-Erkundungsbeitrags für die Prospektion (Art. 33 Abs. 1
+EnG);
+
+b.
+
+eines Geothermie-Erkundungsbeitrags für die Exploration (Art. 33 Abs. 1
+EnG);
+
+c.
+
+eines Beitrags für die direkte Nutzung der Geothermie (Art. 34 Abs. 2 CO2Gesetz vom 23. Dezember 201140).
+
+2 Es kann eine Gebühr von maximal 50 000 Franken erheben für die Bearbeitung
+
+eines Antrags auf Leistung einer Geothermie-Garantie (Art. 33 Abs. 2 EnG).
+Art. 14b41
+
+Gebührenerhebung durch die Vollzugsstelle
+
+Die Vollzugsstelle erhebt für ihre Kosten im Vollzug des Herkunftsnachweiswesens
+Gebühren nach Aufwand.
 
 3. Abschnitt: Schlussbestimmungen
 Art. 15
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 30. September 198533 über die Gebühren auf dem Gebiet der
+Die Verordnung vom 30. September 198542 über die Gebühren auf dem Gebiet der
 Kernenergie wird aufgehoben.
+
+37
+38
+39
+40
+41
+42
+
+8
+
+Eingefügt durch Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
+(AS 2015 1427).
+SR 746.11
+Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7101).
+SR 641.71
+Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7101).
+[AS 1985 1477, 1993 2598, 1995 4959, 1997 2128 2779 Ziff. II 43, 1999 15]
+
+Gebühren und Aufsichtsabgaben im Energiebereich. V
+
 Art. 16
+
+730.05
 
 Änderung bisherigen Rechts
 
@@ -575,17 +679,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-33
-
-8
-
-[AS 1985 1477, 1993 2598, 1995 4959, 1997 2128 2779 Ziff. II 43, 1999 15]
+9
 
 730.05
 
-Gebühren und Aufsichtsabgaben im Energiebereich. V
+Energie im Allgemeinen
 
-Anhang 134
+Anhang 143
 (Art. 3 Abs. 1)
 
 Gebührenansätze
@@ -595,11 +695,13 @@ Bauprojekten für Stauanlagen bemessen sich nach Zeitaufwand. Die jährliche Auf
 Franken
 
 für Stauräume mit einem Speicherinhalt von weniger als 1 Mio. m3
+
+7 000
+
 für Stauräume mit einem Speicherinhalt ab 1 Mio. m3, jedoch
 weniger als 5 Mio. m3
 für Stauräume mit einem Speicherinhalt von 5 Mio. m3 oder mehr
 
-7 000
 10 000
 17 000
 
@@ -608,18 +710,14 @@ für Stauräume mit einem Speicherinhalt von 5 Mio. m3 oder mehr
 Die Gebühr beträgt:
 Franken
 
-a.
-
-b.
-
-für eine Plangenehmigung
+a. für eine Plangenehmigung
 Grundtaxe:
 Zusätzlich pro Leitungskilometer:
 
 1000–8000
 800
 
-für die Betriebsaufsicht jährlich
+b. für die Betriebsaufsicht jährlich
 Grundtaxe:
 Zusätzlich pro Leitungskilometer:
 
@@ -630,26 +728,106 @@ Die Aufwendungen des Eidgenössischen Rohrleitungsinspektorats sind in diesen
 Ansätzen nicht enthalten und werden zusätzlich erhoben. Bemessungsgrundlage sind
 die in der Privatwirtschaft üblichen Ansätze für gleichwertige Arbeiten.
 
-34
+43
+
+10
 
 Bereinigt gemäss Ziff. I der V vom 12. Nov. 2008 (AS 2008 5739) und vom
 3. Febr. 2010, in Kraft seit 1. März 2010 (AS 2010 665).
 
-9
+Gebühren und Aufsichtsabgaben im Energiebereich. V
+
+730.05
+Anhang 2
+(Art. 16)
+
+Änderung bisherigen Rechts
+…44
+
+44
+
+Die Änderungen können unter AS 2006 4889 konsultiert werden.
+
+11
 
 730.05
 
 Energie im Allgemeinen
 
-Anhang 2
-(Art. 16)
+Anhang 345
+(Art. 14b)
 
-Änderung bisherigen Rechts
+Gebührenrahmen im Bereich des Herkunftsnachweiswesens
+Gebühr in Franken
 
-…35
+Einheit
 
-35
+Grundgebühr für eine Stromproduktionsanlage
+(je nach Anlagetyp)
 
-10
+max. 200
 
-Die Änderungen können unter AS 2006 4889 konsultiert werden.
+pro Jahr
+
+Grundgebühr für ein Benutzerkonto
+(je nach Kontotyp)
+
+max. 200
+
+pro Jahr
+
+Erfassung der produzierten Elektrizitätsmenge
+(je nach Anlagetyp)
+
+max. 0.03
+
+pro MWh
+
+max. 0.03
+
+pro MWh
+
+Weitergabe von Herkunftsnachweisen im Inland
+
+max. 0.03
+
+pro MWh
+
+Import und Export von Herkunftsnachweisen
+
+max. 0.03
+
+pro MWh
+
+Erstellung von Daueraufträgen
+
+max. 200
+
+pro Geschäftsfall
+
+Entwertung von Herkunftsnachweisen
+
+max. 0.03
+
+pro MWh
+
+Erstellung einer Entwertungsbestätigung
+
+max. 100
+
+pro Geschäftsfall
+
+1. Registrierung und Erfassung
+
+2. Transaktionen
+Ausstellung von Herkunftsnachweisen
+(je nach Anlagentyp)
+
+3. Entwertung
+
+45
+
+12
+
+Eingefügt durch Ziff. II der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7101).
