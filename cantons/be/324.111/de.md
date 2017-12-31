@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "324.111"
 title: "Verordnung über die Ordnungsbussen"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/119577/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/119583/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21670"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Ordnungsbussen (Kantonale Ordnungsbussenverordnung,
 KOBV)
-vom 18.09.2002 (Stand 01.05.2017)
+vom 18.09.2002 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 4 des eidgenössischen Ordnungsbussengesetzes vom 24.
@@ -384,10 +384,11 @@ Abfallbewirtschaftung
 
 13
 
-Hinauswerfen von Gegenstän- 100 *
+Hinauswerfen von Gegenstän- 200 *
 den aus dem Fahrzeug (Art. 60
-Abs. 6 der Verkehrsregelverordnung vom 13. November
-1962 [VRV]2))
+Abs. 6 der eidgenössischen
+Verkehrsregelnverordnung vom
+13. November 1962 [VRV]2)) *
 
 14
 
@@ -397,7 +398,7 @@ ausserhalb von Abfallanlagen
 oder Sammelstellen (Art. 37
 Abs. 1 Bst. a des Gesetzes
 vom 18. Juni 2003 über die Abfälle, Abfallgesetz [AbfG]3), Art.
-10 und 15 Hundegesetz):
+10 und 15 Hundegesetz): *
 
 *
 
@@ -405,24 +406,24 @@ vom 18. Juni 2003 über die Abfälle, Abfallgesetz [AbfG]3), Art.
 
 Hundekot
 
-80
+150 *
 
 14.2
 
 Inhalt eines Aschenbechers
 
-80
+150 *
 
 14.3
 
 Einzelne Kleinabfälle wie Dosen, Flaschen, Papier, Verpackungen, Zigarettenstummel,
 Kaugummi, Essensreste
 
-40
+80 *
 
 14.4
 
-Kleinabfälle wie Dosen, Fla80
+Kleinabfälle wie Dosen, Fla120 *
 schen, Papier, Verpackungen,
 Zigarettenstummel, Kaugummi,
 Essensreste bis zu einer Menge von fünf Litern
@@ -451,15 +452,15 @@ CHF
 
 a ab fünf bis 17 Liter
 
-100
+150 *
 
 b ab 17 bis 35 Liter
 
-150
+200 *
 
 c ab 35 bis 60 Liter
 
-220
+250 *
 
 d ab 60 bis 110 Liter
 
@@ -936,6 +937,14 @@ Inkrafttreten
 
 01.05.2017
 
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
 Element
 Art. A1-1 Abs. 2,
 Tabelle, "" / "Gesetz über das
@@ -969,6 +978,12 @@ Tabelle, "16a" /
 Art. A1-1 Abs. 6,
 Tabelle, "20" /
 "Jagd und Wildtierschutz"
+Art. A1-1 Abs. 5,
+Tabelle, "13" /
+"Abfallbewirtschaftung"
+Art. A1-1 Abs. 5,
+Tabelle, "13" /
+"CHF"
 
 Änderung
 geändert
@@ -1018,9 +1033,112 @@ geändert
 
 16-049
 
+geändert
+
+17-050
+
+geändert
+
+17-050
+
 324.111
 
 14
+
+Beschluss
+16.08.2017
+
+Inkrafttreten
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+16.08.2017
+
+01.01.2018
+
+Element
+Art. A1-1 Abs. 5,
+Tabelle, "14" /
+"Abfallbewirtschaftung"
+Art. A1-1 Abs. 5,
+Tabelle, "14.1" /
+"CHF"
+Art. A1-1 Abs. 5,
+Tabelle, "14.2" /
+"CHF"
+Art. A1-1 Abs. 5,
+Tabelle, "14.3" /
+"CHF"
+Art. A1-1 Abs. 5,
+Tabelle, "14.4" /
+"CHF"
+Art. A1-1 Abs. 5,
+Tabelle, "" / "CHF"
+Art. A1-1 Abs. 5,
+Tabelle, "" / "CHF"
+Art. A1-1 Abs. 5,
+Tabelle, "" / "CHF"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+17-050
+
+geändert
+
+17-050
+
+geändert
+
+17-050
+
+geändert
+
+17-050
+
+geändert
+
+17-050
+
+geändert
+
+17-050
+
+geändert
+
+17-050
+
+geändert
+
+17-050
+
+15
+
+324.111
 
 Änderungstabelle - nach Artikel
 Element
@@ -1162,7 +1280,7 @@ geändert
 
 12-92
 
-15
+324.111
 Element
 Art. A1-1 Abs. 3,
 Tabelle, "9" /
@@ -1174,34 +1292,41 @@ Art. A1-1 Abs. 3,
 Tabelle, ""
 Art. A1-1 Abs. 5,
 Tabelle, "13" /
+"Abfallbewirtschaftung"
+Art. A1-1 Abs. 5,
+Tabelle, "13" /
+"CHF"
+Art. A1-1 Abs. 5,
+Tabelle, "13" /
 "CHF"
 Art. A1-1 Abs. 5,
 Tabelle, "14" /
+"Abfallbewirtschaftung"
+Art. A1-1 Abs. 5,
+Tabelle, "14" /
 "CHF"
+Art. A1-1 Abs. 5,
+Tabelle, "14.1" /
+"CHF"
+Art. A1-1 Abs. 5,
+Tabelle, "14.2" /
+"CHF"
+Art. A1-1 Abs. 5,
+Tabelle, "14.3" /
+"CHF"
+Art. A1-1 Abs. 5,
+Tabelle, "14.4" /
+"CHF"
+Art. A1-1 Abs. 5,
+Tabelle, "" / "CHF"
+Art. A1-1 Abs. 5,
+Tabelle, "" / "CHF"
+Art. A1-1 Abs. 5,
+Tabelle, "" / "CHF"
 Art. A1-1 Abs. 6,
 Tabelle, "16a"
-Art. A1-1 Abs. 6,
-Tabelle, "16a" /
-"Jagd und Wildtierschutz"
-Art. A1-1 Abs. 6,
-Tabelle, "20" /
-"Jagd und Wildtierschutz"
-Art. A1-1 Abs. 6,
-Tabelle, "25" /
-"CHF"
-Art. A1-1 Abs. 6,
-Tabelle, "26" /
-"CHF"
-Art. A1-1 Abs. 6,
-Tabelle, "27" /
-"CHF"
-Art. A1-1 Abs. 7
-Art. A1-1 Abs. 7,
-Tabelle, "31"
-Art. A1-1 Abs. 7,
-Tabelle, "32"
 
-324.111
+16
 Beschluss
 19.09.2012
 
@@ -1230,6 +1355,14 @@ aufgehoben
 
 06-64
 
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-050
+
 11.02.2004
 
 01.06.2004
@@ -1237,6 +1370,22 @@ aufgehoben
 geändert
 
 04-21
+
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-050
+
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-050
 
 19.09.2012
 
@@ -1246,6 +1395,62 @@ geändert
 
 12-92
 
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-050
+
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-050
+
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-050
+
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-050
+
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-050
+
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-050
+
+16.08.2017
+
+01.01.2018
+
+geändert
+
+17-050
+
 13.04.2011
 
 01.04.2012
@@ -1254,12 +1459,40 @@ eingefügt
 
 11-46
 
+17
+Element
+Art. A1-1 Abs. 6,
+Tabelle, "16a" /
+"Jagd und Wildtierschutz"
+Art. A1-1 Abs. 6,
+Tabelle, "20" /
+"Jagd und Wildtierschutz"
+Art. A1-1 Abs. 6,
+Tabelle, "25" /
+"CHF"
+Art. A1-1 Abs. 6,
+Tabelle, "26" /
+"CHF"
+Art. A1-1 Abs. 6,
+Tabelle, "27" /
+"CHF"
+Art. A1-1 Abs. 7
+Art. A1-1 Abs. 7,
+Tabelle, "31"
+Art. A1-1 Abs. 7,
+Tabelle, "32"
+
+324.111
+Beschluss
 29.06.2016
 
+Inkrafttreten
 01.05.2017
 
+Änderung
 geändert
 
+BAG-Fundstelle
 16-049
 
 29.06.2016
