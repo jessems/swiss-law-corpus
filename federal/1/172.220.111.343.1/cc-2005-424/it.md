@@ -4,8 +4,8 @@ sr: "172.220.111.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/424"
 title: "Ordinanza del DDPS del 21 giugno 2005 sulla valutazione delle funzioni particolari nel DDPS (Ordinanza sulla valutazione delle funzioni nel DDPS)"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20170101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DDPS
 sulla valutazione delle funzioni particolari nel DDPS
 (Ordinanza sulla valutazione delle funzioni nel DDPS)
-del 21 giugno 2005 (Stato 1° gennaio 2017)
+del 21 giugno 2005 (Stato 1° gennaio 2018)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport (DDPS);
@@ -163,8 +163,8 @@ quadri e scuole specializzate oppure in qualità di ufficiali di professione del
 5
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del DDPS del 7 dic. 2015 (RU 2015 5043).
-Aggiornato dal n. II dell’O del DDPS dell’8 lug. 2016, in vigore dal 1° gen. 2017
-(RU 2016 2835).
+Aggiornato dai n. II delle O del DDPS dell’8 lug. 2016 (RU 2016 2835) e del 30 nov. 2017,
+in vigore dal 1° gen. 2018 (RU 2017 7269).
 
 3
 
@@ -577,8 +577,8 @@ Suff prof spec in possesso di un attestato federale di capacità e di
 un’istruzione di polizia e che sono impiegati in qualità di suff PM,
 spec log ops o spec trans ops nel CFS o in funzioni equipollenti.
 Aspiranti sottufficiali di professione specialisti in possesso di un
-diploma universitario durante l’istruzione di base di membro
-del DEE 10.
+diploma universitario durante l’istruzione di base di membro del DEE
+10.
 2.18
 
 Sottufficiale di professione specialista
@@ -689,10 +689,18 @@ stipendio
 
 Pilota militare di professione
 
+13
+
+Candidati piloti militari di professione durante l’esame d’idoneità
+aeronautica nella scuola per piloti delle Forze aeree.
+3.1a
+
+Pilota militare di professione
+
 15
 
-Aspiranti piloti militari di professione durante la formazione di base
-quale pilota militare di professione (pil mil prof).
+Aspiranti piloti militari di professione durante la formazione
+di base quale pilota militare di professione.
 3.2
 
 Pilota militare di professione
@@ -740,7 +748,21 @@ responsabilità specialistiche e competenze ampliate e che sono
 impiegati in qualità di C del Corpo degli aviatori di professione delle
 Forze aeree (C CAP FA), C della difesa aerea, C della ricognizione
 aerea, C del trasporto aereo (C TA) oppure in funzioni equipollenti.
+
+11
+
+172.220.111.343.1
+
+Numero
+
 3.7
+
+Consiglio federale e Amministrazione federale
+
+Funzione, criteri di valutazione
+
+Classe di
+stipendio
 
 Pilota militare di professione
 
@@ -751,20 +773,6 @@ responsabilità specialistiche, competenze ampliate e un ampio settore
 di condotta e che sono impiegati in qualità di cdt della Scuola per
 piloti delle Forze aeree, C Air Traffic Management (C ATM),
 C Pianificazione-progetti-prove (C PPP) oppure in funzioni equipollenti.
-
-11
-
-172.220.111.343.1
-
-Consiglio federale e Amministrazione federale
-
-Numero
-
-Funzione, criteri di valutazione
-
-Classe di
-stipendio
-
 3.8
 
 Operatore di bordo di professione
@@ -813,16 +821,30 @@ Funzione, criteri di valutazione
 Classe di
 stipendio
 
-4.1
-
 Ufficiale a contratto temporaneo
 
 13
 
+4.1
+
 Ufficiali a contratto temporaneo che hanno concluso con successo
 l’istruzione a caposez e che sono impiegati in qualità di sost cdt U,
 caposez o uff subalterno in seno a stati maggiori.
+
+12
+
+O sulla valutazione delle funzioni nel DDPS
+
+Numero
+
 4.2
+
+172.220.111.343.1
+
+Funzione, criteri di valutazione
+
+Classe di
+stipendio
 
 Ufficiale a contratto temporaneo
 
@@ -834,25 +856,12 @@ maggiori.
 4.3
 
 Ufficiale a contratto temporaneo
-Ufficiali a contratto temporaneo che hanno concluso con successo
-l’istruzione a cdt U e che sono impiegati in quanto tali.
-
-12
 
 16
 
-O sulla valutazione delle funzioni nel DDPS
-
-Numero
-
+Ufficiali a contratto temporaneo che hanno concluso con successo
+l’istruzione a cdt U e che sono impiegati in quanto tali.
 4.4
-
-172.220.111.343.1
-
-Funzione, criteri di valutazione
-
-Classe di
-stipendio
 
 Ufficiale a contratto temporaneo
 
@@ -902,6 +911,12 @@ Soldati a contratto temporaneo che hanno concluso con successo
 l’istruzione a soldato (soldato [sdt], appuntato [app] o appuntato capo
 [app capo]) e che sono impiegati in diverse funzioni di soldato.
 
+13
+
+172.220.111.343.1
+
+Consiglio federale e Amministrazione federale
+
 5
 
 Scuola guida militare
@@ -921,12 +936,6 @@ Maestro/maestra di guida
 
 Maestri di guida titolari di una licenza federale per maestro conducente e di un’autorizzazione per maestri conducenti e che sono
 impiegati a tempo pieno in qualità di maestri di guida.
-
-13
-
-172.220.111.343.1
-
-Consiglio federale e Amministrazione federale
 
 6
 
@@ -970,15 +979,20 @@ Centro medico regionale o un’infermeria.
 6.4
 
 Responsabile del Servizio cure dell’esercito
-
-25
-
 Titolare di un Bachelor of Science in cure infermieristiche o di un
 diploma di infermiere/infermiera SSS con esperienza professionale e
 di condotta pluriennale, al quale compete la responsabilità globale
 della concezione, dell’organizzazione e dell’istruzione di un servizio
 cure stazionario e dell’assistenza ambulatoriale dei pazienti in seno
 all’esercito.
+
+14
+
+25
+
+O sulla valutazione delle funzioni nel DDPS
+
+172.220.111.343.1
 
 7
 
@@ -991,11 +1005,11 @@ Funzione, criteri di valutazione
 Classe di
 stipendio
 
-7.1
-
 Custode di piazza di tiro
 
 8
+
+7.1
 
 Collaboratori appositamente formati impiegati in una piazza di tiro
 per l’esercizio degli impianti, che eseguono lavori di manutenzione e
@@ -1009,21 +1023,7 @@ Capo di piazza di tiro
 C piazza di tiro nelle piazze d’armi (pz armi) con impianti tecnici
 semplici e prescrizioni semplici concernenti la piazza di tiro, ai quali è
 assegnato personale ausiliario.
-
-14
-
-O sulla valutazione delle funzioni nel DDPS
-
-Numero
-
 7.3
-
-172.220.111.343.1
-
-Funzione, criteri di valutazione
-
-Classe di
-stipendio
 
 Capo di piazza di tiro
 
