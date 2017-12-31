@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "661.710"
 title: "Dekret über Gebühren für Amtshandlungen der Gemeinden"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/2877/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/237510/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/920"
 format: "pdf"
 ---
@@ -14,11 +14,12 @@ format: "pdf"
 Dekret
 über Gebühren für Amtshandlungen der Gemeinden *
 (Gemeindegebührendekret, GGebD)
-Vom 28. Oktober 1975 (Stand 1. Januar 2013)
+Vom 28. Oktober 1975 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons Aargau,
-gestützt auf die §§ 21 Abs. 2 und 76a des Einführungsgesetzes zum Schweizerischen
-Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911 1) sowie § 41 Abs. 1 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung
+gestützt auf § 82 Abs. 1 lit. f der Kantonsverfassung, § 3 des Einführungsgesetzes
+zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. Juni 2017 1) sowie § 41
+Abs. 1 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung
 (EG StPO) vom 16. März 2010 2), *
 beschliesst:
 
@@ -29,10 +30,9 @@ Die in diesem Dekret festgelegten Gebühren fallen in die Einwohnerkasse, wenn
 die Gemeinden Besoldungen festsetzen, die der Arbeitslast und der Verantwortung
 des Personals angemessen sind.
 § 2
+1
 Für die Anwesenheit bei Steigerungen, Augenscheinen und Hausdurchsuchungen
 sind die Gemeinden berechtigt, Entschädigungen von Fr. 20.– pro Stunde in Rechnung zu stellen. *
-1
-
 § 2a *
 1
 Für die Inventarisation von Erbschaften sind die Gemeinden berechtigt, Entschädigungen von Fr. 60.– pro Stunde in Rechnung zu stellen.
@@ -40,11 +40,11 @@ Für die Inventarisation von Erbschaften sind die Gemeinden berechtigt, Entschä
 1)
 2)
 
-SAR 210.100
+SAR 210.300
 SAR 251.200
 
 * Änderungstabellen am Schluss des Erlasses
-AGS Bd. 9 S. 221
+Bd. 9 S. 221
 
 1
 
@@ -67,15 +67,12 @@ Aufwand in Rechnung zu stellen.
 …
 
 § 6*
-…*
-
 1
-
+…*
 § 7
+1
 Für die Sicherung des Nachlasses wird eine Gebühr von 0,5 ‰ des Reinvermögens, mindestens aber Fr. 60.–, maximal Fr. 500.– bezogen, sofern dieses mehr als
 Fr. 10'000.– beträgt. *
-1
-
 § 8*
 1
 Die Gebühren in Straffällen betragen Fr. 50.– bis Fr. 500.–.
@@ -135,8 +132,7 @@ d) * …
 8bis. Gebührenermässigung oder -erlass *
 § 16a *
 1
-Die Gebühren dieses Dekretes können aus wichtigen Gründen, namentlich bei
-Bedürftigkeit, ermässigt oder erlassen werden.
+Die Gebühren dieses Dekretes können aus wichtigen Gründen, namentlich bei Bedürftigkeit, ermässigt oder erlassen werden.
 1)
 
 SR 281.35
@@ -147,8 +143,7 @@ SR 281.35
 9. Rechtsmittel
 § 17 *
 1
-Die von den Gemeinden festgesetzten Gebühren können mit Beschwerde beim
-Regierungsrat angefochten werden.
+Die von den Gemeinden festgesetzten Gebühren können mit Beschwerde beim Regierungsrat angefochten werden.
 
 10. Schlussbestimmungen
 § 18
@@ -212,6 +207,7 @@ Beschluss
 03.05.2011
 06.12.2011
 06.12.2011
+27.06.2017
 
 Inkrafttreten
 01.02.1989
@@ -248,6 +244,7 @@ Inkrafttreten
 01.07.2011
 01.01.2013
 01.01.2013
+01.01.2018
 
 Element
 §5
@@ -284,6 +281,7 @@ Ingress
 § 14 Abs. 2
 § 3 Abs. 1
 § 6 Abs. 1
+Ingress
 
 Änderung
 aufgehoben
@@ -320,42 +318,44 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 
 AGS Fundstelle
-AGS Bd. 12 S. 733
-AGS Bd. 12 S. 733
-AGS Bd. 12 S. 733
-AGS Bd. 12 S. 733
-AGS Bd. 12 S. 733
-AGS Bd. 14 S. 508
-AGS 1997 S. 374
-AGS 1999 S. 374
-AGS 1999 S. 374
-AGS 1999 S. 374
-AGS 1999 S. 374
-AGS 1999 S. 374
-AGS 1999 S. 374
-AGS 1999 S. 374
-AGS 2002 S. 398
-AGS 2005 S. 113
-AGS 2008 S. 395
-AGS 2009 S. 60
-AGS 2009 S. 501
-AGS 2009 S. 501
-AGS 2011/3-25
-AGS 2011/3-25
-AGS 2011/3-25
-AGS 2011/3-25
-AGS 2011/3-25
-AGS 2011/3-25
-AGS 2011/3-25
-AGS 2011/3-25
-AGS 2011/3-25
-AGS 2011/3-25
-AGS 2011/3-25
-AGS 2011/3-25
-AGS 2012/6-4
-AGS 2012/6-4
+Bd. 12 S. 733
+Bd. 12 S. 733
+Bd. 12 S. 733
+Bd. 12 S. 733
+Bd. 12 S. 733
+Bd. 14 S. 508
+1997 S. 374
+1999 S. 374
+1999 S. 374
+1999 S. 374
+1999 S. 374
+1999 S. 374
+1999 S. 374
+1999 S. 374
+2002 S. 398
+2005 S. 113
+2008 S. 395
+2009 S. 60
+2009 S. 501
+2009 S. 501
+2011/3-25
+2011/3-25
+2011/3-25
+2011/3-25
+2011/3-25
+2011/3-25
+2011/3-25
+2011/3-25
+2011/3-25
+2011/3-25
+2011/3-25
+2011/3-25
+2012/6-04
+2012/6-04
+2017/9-11
 
 5
 
@@ -364,6 +364,7 @@ AGS 2012/6-4
 Änderungstabelle - Nach Paragraph
 Element
 Erlasstitel
+Ingress
 Ingress
 Ingress
 §1
@@ -404,6 +405,7 @@ Beschluss
 16.11.1999
 24.11.2009
 03.05.2011
+27.06.2017
 16.11.1999
 03.05.2011
 03.05.2011
@@ -440,6 +442,7 @@ Inkrafttreten
 01.01.2000
 01.01.2010
 01.07.2011
+01.01.2018
 01.01.2000
 01.07.2011
 01.07.2011
@@ -476,6 +479,7 @@ Inkrafttreten
 geändert
 geändert
 geändert
+geändert
 totalrevidiert
 geändert
 eingefügt
@@ -509,37 +513,38 @@ eingefügt
 totalrevidiert
 
 AGS Fundstelle
-AGS 1999 S. 374
-AGS 2009 S. 501
-AGS 2011/3-25
-AGS 1999 S. 374
-AGS 2011/3-25
-AGS 2011/3-25
-AGS 2012/6-4
-AGS 2002 S. 398
-AGS Bd. 12 S. 733
-AGS Bd. 12 S. 733
-AGS 2012/6-4
-AGS 2011/3-25
-AGS 2009 S. 501
-AGS 1997 S. 374
-AGS Bd. 12 S. 733
-AGS Bd. 14 S. 508
-AGS 2011/3-25
-AGS 1999 S. 374
-AGS 2011/3-25
-AGS Bd. 12 S. 733
-AGS 2005 S. 113
-AGS 1999 S. 374
-AGS Bd. 12 S. 733
-AGS 2011/3-25
-AGS 2011/3-25
-AGS 2011/3-25
-AGS 2011/3-25
-AGS 2011/3-25
-AGS 2011/3-25
-AGS 2009 S. 60
-AGS 1999 S. 374
-AGS 1999 S. 374
-AGS 1999 S. 374
-AGS 2008 S. 395
+1999 S. 374
+2009 S. 501
+2011/3-25
+2017/9-11
+1999 S. 374
+2011/3-25
+2011/3-25
+2012/6-04
+2002 S. 398
+Bd. 12 S. 733
+Bd. 12 S. 733
+2012/6-04
+2011/3-25
+2009 S. 501
+1997 S. 374
+Bd. 12 S. 733
+Bd. 14 S. 508
+2011/3-25
+1999 S. 374
+2011/3-25
+Bd. 12 S. 733
+2005 S. 113
+1999 S. 374
+Bd. 12 S. 733
+2011/3-25
+2011/3-25
+2011/3-25
+2011/3-25
+2011/3-25
+2011/3-25
+2009 S. 60
+1999 S. 374
+1999 S. 374
+1999 S. 374
+2008 S. 395
