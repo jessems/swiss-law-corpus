@@ -4,16 +4,16 @@ sr: "412.101.221.93"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/46"
 title: "Ordonnance du SEFRI du 6 décembre 2012 sur la formation professionnelle initiale de technologue de fonderie avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/46/20130201/fr/xml/fedlex-data-admin-ch-eli-cc-2013-46-20130201-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/46/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-46-20180101-fr-xml-2.xml"
 format: "akn"
 ---
 
 412.101.221.93
 
-Ordonnance du SEFRI**<sup>[^1]</sup>** <br>sur la formation professionnelle initiale <br>Technologue de fonderie <br>avec certificat fédéral de capacité (CFC)
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de technologue de fonderie avec certificat fédéral de capacité (CFC)**[^1]***
 
-du 6 décembre 2012 (Etat le 1<sup>er</sup> février 2013)
+du 6 décembre 2012 (Etat le 1<sup>er</sup> janvier 2018)
 
 | 41211 | Technologue de fonderie CFC Gusstechnologin EFZ/Gusstechnologe EFZ Tecnologa di fonderia AFC/Tecnologo di fonderia AFC |
 |---|---|
@@ -24,11 +24,11 @@ du 6 décembre 2012 (Etat le 1<sup>er</sup> février 2013)
 | 41216 | Moules perdus profil B |
 | 41217 | Moules perdus profil E |
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), <br>en accord avec le Secrétariat d'Etat à l'économie,
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation <br>professionnelle (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection <br>des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:
+arrête:*[^5]*
 
 # Section 1 Objet, orientations et durée
 
@@ -91,22 +91,19 @@ La formation comprend les compétences opérationnelles ci-après relatives aux 
   - 1. assurer la sécurité au travail et la protection de la santé (a, b, c),
   - 2. assurer la protection de l’environnement (a, b, c).
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5
+###### Art. 5[^6]
 
-<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup>
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux suivants:
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
-- a. au service et à l’entretien d’installations telles que machines, dispositifs de mise en marche, outils et engins de transport et au maniement d’appareils qui comportent un risque élevé d’accident;
-- b. au service et à l’entretien de récipients sous pression dont le contenu est nocif ou présente des risques d’incendie ou d’explosion.
-
-<sup>4</sup> Cette dérogation présuppose une formation, un encadrement ainsi qu’une surveillance étendus et adaptés au risque élevé pour la santé (art. 1, let. a à l, de l’ordonnance du DEFR[^5] du 4 décembre 2007 sur les travaux dangereux pour les jeunes[^6]), qui sont définis dans les objectifs évaluateurs du plan de formation en matière de sécurité au travail et de protection de la santé.
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
 # Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
@@ -179,9 +176,9 @@ L’enseignement de la culture générale est régi par l’ordonnance du SEFRI 
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
-###### Art. 10 Exigences minimales posées aux formateurs
+###### Art. 10 Exigences posées aux formateurs[^8]
 
-Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, let. a et b, OFPr, sont remplies par:
+Les personnes ci-après remplissent les exigences posées aux formateurs:[^9]
 
 - a. les technologues de fonderie CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
 - b. les technologues de fonderie qualifiés justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
@@ -190,36 +187,41 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 - e. les personnes titulaires d’un diplôme correspondant d’une haute école spécialisée et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
 - f. les personnes titulaires d’un diplôme correspondant d’une haute école universitaire et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation.
 
-###### Art. 11 Nombre maximal de personnes en formation
+###### Art. 11[^10] Nombre maximal de personnes en formation
 
-<sup>1</sup>
+<sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
-Une personne peut être formée dans une entreprise si:
+<sup>2</sup> Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 100 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 60 %.
 
-- a. un formateur qualifié à cette fin est occupé à 100 %, ou
-- b. deux formateurs qualifiés à cette fin sont occupés chacun au moins à 60 %.
+<sup>3</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité, d’une attestation fédérale de formation professionnelle ou d’une qualification équivalente dans le domaine de la personne en formation.
 
-<sup>2</sup> Lorsqu’une personne entre dans sa dernière année de formation professionnelle initiale, une seconde personne peut commencer sa formation.
-
-<sup>3</sup> Une autre personne peut être formée pour chaque professionnel occupé à 100 % ou pour chaque groupe de deux professionnels occupés chacun au moins à 60 % dans l’entreprise.
-
-<sup>4</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité dans le domaine de la personne en formation ou d’une qualification équivalente.
+<sup>4</sup> Dans les entreprises qui ne sont autorisées à former qu’une seule personne, une seconde personne peut commencer sa formation si la première entame sa dernière année de formation professionnelle initiale.
 
 <sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-# Section 7 Dossier de formation et dossier des prestations
+# Section 7 Dossier de formation, rapport de stage, rapport de formation et dossier des prestations[^11]
 
-###### Art. 12 Entreprise formatrice
+###### Art. 12 Dossier de formation et rapport de stage[^12]
 
 <sup>1</sup> La personne en formation constitue un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants accomplis ainsi que les compétences et l’expérience acquises dans l’entreprise.
 
 <sup>2</sup> Une fois par semestre, le formateur contrôle et signe le dossier de formation. Il en discute avec la personne en formation au moins une fois par semestre.
 
-<sup>3</sup> Le formateur établit à la fin de chaque semestre un rapport attestant le niveau atteint par la personne en formation.
+<sup>3</sup> …[^13]
 
 <sup>4</sup> A la fin du stage, l’entreprise de stage établit un rapport de stage.
 
-###### Art. 13 Formation scolaire et formation initiale en école
+###### Art. 12a[^14] Rapport de formation
+
+<sup>1</sup> A la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. A cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
+
+<sup>2</sup> Le formateur et la personne en formation conviennent si nécessaire de mesures permettant d’atteindre les objectifs de la formation et fixent des délais en conséquence. Ils consignent par écrit les décisions et les mesures prises.
+
+<sup>3</sup> A l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le prochain rapport de formation.
+
+<sup>4</sup> Si les objectifs ne sont pas atteints malgré les mesures prises ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
+
+###### Art. 13 Dossier des prestations fournies pendant la formation scolaire et dans la formation initiale en école[^15]
 
 Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
 
@@ -241,7 +243,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
 
-###### Art. 16 Etendue et organisation de la procédure de qualification <br>avec examen final
+###### Art. 16 Etendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
@@ -249,7 +251,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique individuel (TPI) d’une durée de 24 à 80 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^16].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -264,7 +266,12 @@ La procédure de qualification avec examen final est réussie si:
 
 <sup>2</sup> La note globale correspond à la moyenne, arrondie à la première décimale, des notes pondérées des domaines de qualification de l’examen final ainsi que de la note d’expérience pondérée.
 
-<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels.
+<sup>3</sup>
+
+La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes ci-après:
+
+- a. la moyenne, arrondie à une note entière ou à une demi-note, des 8 notes semestrielles du domaine d’enseignement «mécanique»;
+- b. la moyenne, arrondie à une note entière ou à une demi-note, des 8 notes semestrielles du domaine d’enseignement «technique de coulée».[^17]
 
 <sup>4</sup>
 
@@ -351,17 +358,33 @@ Sont abrogés:
 
 <sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2018 l’examen de fin d’apprentissage de technologue de fonderie verront leurs prestations appréciées selon l’ancien droit.
 
+###### Art. 23a[^18] Dispositions transitoires relatives à la modification du 12 octobre 2017
+
+<sup>1</sup> Les personnes qui ont commencé leur formation en tant que technologue de fonderie CFC avant l’entrée en vigueur de la modification du 12 octobre 2017 l’achèvent selon l’ancien droit, au plus tard toutefois d’ici au 31 décembre 2022.
+
+<sup>2</sup> Les candidats qui répètent jusqu’au 31 décembre 2024 la procédure de qualification avec examen final de technologue de fonderie CFC verront leurs prestations appréciées selon l’ancien droit. Sur demande écrite, leurs prestations seront appréciées selon le nouveau droit.
+
 ###### Art. 24 Entrée en vigueur
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> février 2013.
 
 <sup>2</sup> Les dispositions relatives aux procédures de qualification, au certificat et au titre (art. 14 à 20) entrent en vigueur le 1<sup>er</sup> janvier 2017.
 
-[^1]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
 [^4]: RS 822.115
-[^5]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^6]: RS 822.115.2
+[^5]: Nouvelle teneur selon le ch. I 141 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^6]: Nouvelle teneur selon le ch. II 141 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: RS 412.101.241
-[^8]: RS 412.101.241
+[^8]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 12 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5819).
+[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 12 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5819).
+[^10]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 12 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5819).
+[^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 12 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5819).
+[^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 12 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5819).
+[^13]: Abrogé par le ch. I de l’O du SEFRI du 12 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 5819).
+[^14]: Introduit par le ch. I de l’O du SEFRI du 12 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5819).
+[^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 12 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5819).
+[^16]: RS 412.101.241
+[^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 12 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5819).
+[^18]: Introduit par le ch. I de l’O du SEFRI du 12 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5819).
