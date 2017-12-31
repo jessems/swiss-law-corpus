@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.170"
 title: "Dekret über die Zivilstandskreise"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/529/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/193664/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/118"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 
 Dekret
 über die Zivilstandskreise
-Vom 4. November 2003 (Stand 1. Januar 2014)
+Vom 4. November 2003 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons Aargau,
-gestützt auf § 27 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
-(EG ZGB) vom 27. März 1911 1),
+gestützt auf § 7 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
+(EG ZGB) vom 27. Juni 2017 1), *
 beschliesst:
 § 1
 1
@@ -40,10 +40,10 @@ i.V. MEIER
 
 1)
 
-SAR 210.100
+SAR 210.300
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2003 S. 315
+2003 S. 315
 
 1
 
@@ -52,38 +52,48 @@ AGS 2003 S. 315
 Änderungstabelle - Nach Beschluss
 Beschluss
 20.08.2013
+27.06.2017
 
 2
 
 Inkrafttreten
 01.01.2014
+01.01.2018
 
 Element
 Anhang 1
+Ingress
 
 Änderung
 Inhalt geändert
+geändert
 
 AGS Fundstelle
-AGS 2013/7-7
+2013/7-07
+2017/9-11
 
 210.170
 
 Änderungstabelle - Nach Paragraph
 Element
+Ingress
 Anhang 1
 
 Beschluss
+27.06.2017
 20.08.2013
 
 Inkrafttreten
+01.01.2018
 01.01.2014
 
 Änderung
+geändert
 Inhalt geändert
 
 AGS Fundstelle
-AGS 2013/7-7
+2017/9-11
+2013/7-07
 
 3
 
