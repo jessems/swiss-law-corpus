@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/51"
 title: "Bundesgesetz vom 24. März 2006 über die Familienzulagen und Finanzhilfen an Familienorganisationen (Familienzulagengesetz, FamZG)"
 short: "FamZG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20130101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 836.2
 
 (Familienzulagengesetz, FamZG)
-vom 24. März 2006 (Stand am 1. Januar 2013)
+vom 24. März 2006 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 116 Absätze 2 und 4 der Bundesverfassung1,
@@ -46,6 +46,11 @@ Arten von Familienzulagen; Kompetenzen der Kantone
 
 1 Die Familienzulagen nach diesem Gesetz umfassen:
 
+a.
+
+die Kinderzulage: sie wird ab dem Geburtsmonat des Kindes bis zum Ende
+des Monats ausgerichtet, in dem das Kind das 16. Altersjahr vollendet; ist
+
 AS 2008 131
 1
 SR 101
@@ -66,12 +71,7 @@ SR 830.1
 
 Familienzulagen
 
-a.
-
-die Kinderzulage: sie wird ab dem Geburtsmonat des Kindes bis zum Ende
-des Monats ausgerichtet, in dem das Kind das 16. Altersjahr vollendet; ist
 das Kind erwerbsunfähig (Art. 7 ATSG7), so wird die Zulage bis zum vollendeten 20. Altersjahr ausgerichtet;
-
 b.
 
 die Ausbildungszulage: sie wird ab dem Ende des Monats, in dem das Kind
@@ -90,7 +90,7 @@ Familienzulagen im Sinne dieses Gesetzes.
 tens 23 Wochen Schwangerschaft geboren wurde. Der Bundesrat kann weitere
 Voraussetzungen festlegen. Die Adoptionszulage wird für jedes minderjährige Kind
 ausgerichtet, das zur späteren Adoption aufgenommen wird. Keinen Anspruch gibt
-die Adoption des Kindes der Ehefrau oder des Ehemannes.
+die Adoption eines Kindes nach Artikel 264c des Zivilgesetzbuches8.9
 Art. 4
 
 Anspruchsberechtigung für Kinder
@@ -99,7 +99,7 @@ Anspruchsberechtigung für Kinder
 
 a.
 
-Kinder, zu denen ein Kindesverhältnis im Sinne des Zivilgesetzbuches8 besteht;
+Kinder, zu denen ein Kindesverhältnis im Sinne des Zivilgesetzbuches10 besteht;
 
 b.
 
@@ -125,21 +125,27 @@ Höhe der Familienzulagen; Anpassung der Ansätze
 
 1 Die Kinderzulage beträgt mindestens 200 Franken pro Monat.
 2 Die Ausbildungszulage beträgt mindestens 250 Franken pro Monat.
-3 Der Bundesrat passt die Mindestansätze auf den gleichen Zeitpunkt wie die Renten
 
-der Alters- und Hinterlassenenversicherung (AHV) der Teuerung an, sofern der
 7
 8
+9
+10
 
 2
 
 SR 830.1
 SR 210
+Fassung des vierten Satzes gemäss Anhang Ziff. 4 des BG vom 17. Juni 2016 (Adoption),
+in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+SR 210
+
+Familienzulagengesetz
 
 836.2
 
-Bundesgesetz
+3 Der Bundesrat passt die Mindestansätze auf den gleichen Zeitpunkt wie die Renten
 
+der Alters- und Hinterlassenenversicherung (AHV) der Teuerung an, sofern der
 Landesindex der Konsumentenpreise seit der letzten Festsetzung der Ansätze um
 mindestens 5 Punkte gestiegen ist.
 Art. 6
@@ -173,8 +179,8 @@ d.
 der Person, auf welche die Familienzulagenordnung im Wohnsitzkanton des
 Kindes anwendbar ist;
 
-e.9 der Person mit dem höheren AHV-pflichtigen Einkommen aus unselbstständiger Erwerbstätigkeit;
-f.10 der Person mit dem höheren AHV-pflichtigen Einkommen aus selbstständiger Erwerbstätigkeit.
+e.11 der Person mit dem höheren AHV-pflichtigen Einkommen aus unselbstständiger Erwerbstätigkeit;
+f.12 der Person mit dem höheren AHV-pflichtigen Einkommen aus selbstständiger Erwerbstätigkeit.
 2 Richten
 
 sich die Familienzulagenansprüche der erst- und der zweitanspruchsberechtigten Person nach den Familienzulagenordnungen von zwei verschiedenen
@@ -193,10 +199,8 @@ Auszahlung an Dritte
 
 1 Werden die Familienzulagen nicht für die Bedürfnisse einer Person verwendet, für
 
-die sie bestimmt sind, so kann diese Person oder ihr gesetzlicher Vertreter verlan-
-
-9
-10
+die sie bestimmt sind, so kann diese Person oder ihr gesetzlicher Vertreter verlan11
+12
 
 Fassung gemäss Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013
 (AS 2011 3973 4949; BBl 2009 5991 6009).
@@ -209,7 +213,7 @@ Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013
 
 Familienzulagen
 
-gen, dass ihr die Familienzulagen in Abweichung von Artikel 20 Absatz 1 ATSG11
+gen, dass ihr die Familienzulagen in Abweichung von Artikel 20 Absatz 1 ATSG13
 auch ohne Fürsorgeabhängigkeit ausgerichtet werden.
 2 Auf begründetes Gesuch hin kann die Ausbildungszulage in Abweichung von Arti-
 
@@ -221,7 +225,7 @@ Ausschluss der Zwangsvollstreckung
 Die Familienzulagen sind der Zwangsvollstreckung entzogen.
 
 3. Kapitel: Familienzulagenordnungen
-1. Abschnitt: Erwerbstätige in nichtlandwirtschaftlichen Berufen12
+1. Abschnitt: Erwerbstätige in nichtlandwirtschaftlichen Berufen14
 Art. 11
 
 Unterstellung
@@ -231,13 +235,13 @@ Unterstellung
 a.
 
 die Arbeitgeber, die nach Artikel 12 des Bundesgesetzes vom 20. Dezember
-194613 über die Alters- und Hinterlassenenversicherung (AHVG) beitragspflichtig sind; und
+194615 über die Alters- und Hinterlassenenversicherung (AHVG) beitragspflichtig sind; und
 
 b.
 
 die Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber nach Artikel 6 AHVG;
 
-c.14 die Personen, die als Selbstständigerwerbende obligatorisch in der AHV versichert sind.
+c.16 die Personen, die als Selbstständigerwerbende obligatorisch in der AHV versichert sind.
 2 Als Arbeitnehmerin oder Arbeitnehmer gilt, wer nach der Bundesgesetzgebung
 
 über die AHV als solche oder als solcher betrachtet wird.
@@ -249,17 +253,17 @@ Anwendbare Familienzulagenordnung
 
 ausgleichskasse in dem Kanton anzuschliessen, dessen Familienzulagenordnung auf
 sie anwendbar ist. Für die Selbstständigerwerbenden gelten für die Kassenzugehörigkeit nach Artikel 17 Absatz 2 Buchstabe b die gleichen Regeln wie für die
-Arbeitgeber.15
+Arbeitgeber.17
 2 Arbeitgeber und Selbstständigerwerbende unterstehen der Familienzulagenordnung
 
 des Kantons, in dem das Unternehmen seinen rechtlichen Sitz hat, oder, wenn ein
 solcher fehlt, ihres Wohnsitzkantons. Zweigniederlassungen von Arbeitgebern unter-
 
-11
-12
 13
 14
 15
+16
+17
 
 4
 
@@ -272,12 +276,12 @@ Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013
 Fassung gemäss Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013
 (AS 2011 3973 4949; BBl 2009 5991 6009).
 
+Familienzulagengesetz
+
 836.2
 
-Bundesgesetz
-
 stehen der Familienzulagenordnung des Kantons, in dem sie sich befinden. Die
-Kantone können abweichende Regelungen vereinbaren.16
+Kantone können abweichende Regelungen vereinbaren.18
 3 Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber unterstehen der Familienzulagenordnung im Kanton, in dem sie für die AHV erfasst sind.
 
 Art. 13
@@ -298,7 +302,7 @@ Erlöschen des Lohnanspruchs.
 2bis Die als Selbstständigerwerbende in der AHV obligatorisch versicherten Personen
 
 haben Anspruch auf Familienzulagen. Die Leistungen richten sich nach der Familienzulagenordnung des Kantons gemäss Artikel 12 Absatz 2. Der Bundesrat regelt
-die Einzelheiten betreffend Entstehen und Erlöschen des Anspruchs.17
+die Einzelheiten betreffend Entstehen und Erlöschen des Anspruchs.19
 3 Es werden nur ganze Zulagen ausgerichtet. Anspruch auf Zulagen hat, wer auf
 
 einem jährlichen Erwerbseinkommen, das mindestens dem halben jährlichen Betrag
@@ -309,7 +313,7 @@ a.
 
 den Anspruch auf Familienzulagen und die Koordination mit anderen Leistungen bei Arbeitsunfähigkeit und Arbeitsverhinderung;
 
-b.18 das Verfahren und die Zuständigkeit der Familienausgleichskassen für Personen, die mehrere Arbeitgeber haben, und für Personen, die gleichzeitig
+b.20 das Verfahren und die Zuständigkeit der Familienausgleichskassen für Personen, die mehrere Arbeitgeber haben, und für Personen, die gleichzeitig
 selbstständig und unselbstständig erwerbstätig sind.
 Art. 14
 
@@ -318,9 +322,9 @@ Zugelassene Familienausgleichskassen
 Durchführungsorgane sind:
 a.
 
-16
-17
 18
+19
+20
 
 die von den Kantonen anerkannten beruflichen und zwischenberuflichen
 Familienausgleichskassen;
@@ -384,11 +388,11 @@ kosten.
 Kantone bestimmen, ob innerhalb einer Familienausgleichskasse auf den
 AHV-pflichtigen Einkommen der Arbeitnehmerinnen und Arbeitnehmer und auf
 denjenigen der Selbstständigerwerbenden der gleiche Beitragssatz erhoben werden
-muss.19
+muss.21
 
 4 Die Beiträge der Selbstständigerwerbenden werden nur auf dem Teil des Einkom-
 
-mens erhoben, der dem in der obligatorischen Unfallversicherung höchstens versicherten Verdienst entspricht.20
+mens erhoben, der dem in der obligatorischen Unfallversicherung höchstens versicherten Verdienst entspricht.22
 Art. 17
 
 Kompetenzen der Kantone
@@ -403,8 +407,8 @@ behalt dieses Gesetzes und in Ergänzung dazu sowie unter Berücksichtigung der
 Organisationsstrukturen und des Verfahrens für die AHV erlassen die Kantone die
 erforderlichen Bestimmungen. Sie regeln insbesondere:
 
-19
-20
+21
+22
 
 6
 
@@ -421,9 +425,9 @@ Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013
 Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013
 (AS 2011 3973 4949; BBl 2009 5991 6009).
 
-836.2
+Familienzulagengesetz
 
-Bundesgesetz
+836.2
 
 c.
 
@@ -469,7 +473,7 @@ Armee und des Familienschutzes.
 2. Abschnitt: Erwerbstätige in der Landwirtschaft
 Art. 18
 Die landwirtschaftlichen Arbeitnehmerinnen und Arbeitnehmer sowie die selbständigerwerbenden Landwirtinnen und Landwirte haben Anspruch auf Familienzulagen
-nach dem Bundesgesetz vom 20. Juni 195221 über die Familienzulagen in der Landwirtschaft.
+nach dem Bundesgesetz vom 20. Juni 195223 über die Familienzulagen in der Landwirtschaft.
 
 3. Abschnitt: Nichterwerbstätige
 Art. 19
@@ -481,11 +485,11 @@ Anspruch auf Familienzulagen
 werbstätige Personen erfasst sind, gelten als Nichterwerbstätige. Sie haben Anspruch
 auf Familienzulagen nach den Artikeln 3 und 5. Artikel 7 Absatz 2 ist nicht anwendbar. Zuständig ist der Wohnsitzkanton.
 1bis Die Personen, die als Arbeitnehmerinnen oder Arbeitnehmer oder als Selbstständigerwerbende in der AHV obligatorisch versichert sind und das Mindesteinkommen
-nach Artikel 13 Absatz 3 nicht erreichen, gelten ebenfalls als Nichterwerbstätige.22
+nach Artikel 13 Absatz 3 nicht erreichen, gelten ebenfalls als Nichterwerbstätige.24
 2 Der Anspruch auf Familienzulagen ist an die Voraussetzung geknüpft, dass das
 
-steuerbare Einkommen den anderthalbfachen Betrag einer maximalen vollen Alters21
-22
+steuerbare Einkommen den anderthalbfachen Betrag einer maximalen vollen Alters23
+24
 
 SR 836.1
 Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Jan. 2013
@@ -506,7 +510,7 @@ Finanzierung
 2 Die Kantone können vorsehen, dass Nichterwerbstätige einen in Prozenten ihrer
 
 AHV-Beiträge zu berechnenden Beitrag leisten müssen, sofern diese Beiträge den
-Mindestbeitrag nach Artikel 10 AHVG23 übersteigen.
+Mindestbeitrag nach Artikel 10 AHVG25 übersteigen.
 Art. 21
 
 Kompetenzen der Kantone
@@ -515,7 +519,7 @@ Unter Vorbehalt dieses Gesetzes und in Ergänzung dazu erlassen die Kantone die
 erforderlichen Bestimmungen betreffend die übrigen Voraussetzungen für den
 Bezug von Familienzulagen, die Organisation und die Finanzierung.
 
-3a. Kapitel:24 Familienzulagenregister
+3a. Kapitel:26 Familienzulagenregister
 Art. 21a
 
 Zweck
@@ -556,8 +560,8 @@ Meldepflicht
 
 Die folgenden Stellen melden der Zentralen Ausgleichsstelle unverzüglich die für
 die Führung des Familienzulagenregisters notwendigen Daten:
-23
-24
+25
+26
 
 8
 
@@ -565,9 +569,9 @@ SR 831.10
 Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010
 (AS 2010 4491; BBl 2009 6101).
 
-836.2
+Familienzulagengesetz
 
-Bundesgesetz
+836.2
 
 a.
 
@@ -575,14 +579,14 @@ die Familienausgleichskassen nach Artikel 14;
 
 b.
 
-die Arbeitslosenkassen nach den Artikeln 77 und 78 des Arbeitslosenversicherungsgesetzes vom 25. Juni 198225;
+die Arbeitslosenkassen nach den Artikeln 77 und 78 des Arbeitslosenversicherungsgesetzes vom 25. Juni 198227;
 
 c.
 
 die AHV-Ausgleichskassen für die Erfüllung ihrer Aufgaben nach Artikel 13
-des Bundesgesetzes vom 20. Juni 195226 über die Familienzulagen in der
+des Bundesgesetzes vom 20. Juni 195228 über die Familienzulagen in der
 Landwirtschaft und nach Artikel 60 Absatz 1 des Bundesgesetzes vom
-19. Juni 195927 über die Invalidenversicherung;
+19. Juni 195929 über die Invalidenversicherung;
 
 d.
 
@@ -621,21 +625,21 @@ Art. 22
 Besonderheiten der Rechtspflege
 
 Über Beschwerden gegen Entscheide der Familienausgleichskassen entscheidet in
-Abweichung von Artikel 58 Absätze 1 und 2 ATSG28 das Versicherungsgericht des
+Abweichung von Artikel 58 Absätze 1 und 2 ATSG30 das Versicherungsgericht des
 Kantons, dessen Familienzulagenordnung anwendbar ist.
 Art. 23
 
 Strafbestimmungen
 
-Die Artikel 87–91 AHVG29 sind anwendbar auf Personen, die in einer in diesen
+Die Artikel 87–91 AHVG31 sind anwendbar auf Personen, die in einer in diesen
 Bestimmungen umschriebenen Weise die Vorschriften des vorliegenden Gesetzes
 verletzen.
 
-25
-26
 27
 28
 29
+30
+31
 
 SR 837.0
 SR 836.1
@@ -651,18 +655,18 @@ Familienzulagen
 
 5. Kapitel: Verhältnis zum europäischen Recht
 Art. 24
-1 Für die in Artikel 2 der Verordnung Nr. 1408/7130 bezeichneten Personen und in
+1 Für die in Artikel 2 der Verordnung Nr. 1408/7132 bezeichneten Personen und in
 Bezug auf die in Artikel 4 dieser Verordnung vorgesehenen Leistungen, soweit sie
 im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
 
-a.31 das Abkommen vom 21. Juni 199932 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
-Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung der Protokolle vom 26. Oktober 200433 und vom
-27. Mai 200834 über die Ausdehnung des Freizügigkeitsabkommens auf
+a.33 das Abkommen vom 21. Juni 199934 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
+Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung der Protokolle vom 26. Oktober 200435 und vom
+27. Mai 200836 über die Ausdehnung des Freizügigkeitsabkommens auf
 die neuen EG-Mitgliedstaaten, sein Anhang II und die Verordnungen
-Nr. 1408/71 und Nr. 574/7235 in ihrer angepassten Fassung;
+Nr. 1408/71 und Nr. 574/7237 in ihrer angepassten Fassung;
 b.
 
-das Übereinkommen vom 4. Januar 196036 zur Errichtung der Europäischen
+das Übereinkommen vom 4. Januar 196038 zur Errichtung der Europäischen
 Freihandelsassoziation in der Fassung des Abkommens vom 21. Juni 2001
 zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu Anhang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer angepassten Fassung.
 
@@ -671,16 +675,16 @@ zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu Anhang K sowie 
 päischen Gemeinschaft» verwenden, sind darunter die Staaten zu verstehen, für die
 das in Absatz 1 Buchstabe a genannte Abkommen gilt.
 
-30
-
-31
-
 32
+
 33
+
 34
 35
-
 36
+37
+
+38
 
 10
 
@@ -698,9 +702,9 @@ Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit a
 Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.11) bzw. des revidierten EFTA-Übereinkommens.
 SR 0.632.31
 
-836.2
+Familienzulagengesetz
 
-Bundesgesetz
+836.2
 
 6. Kapitel: Schlussbestimmungen
 Art. 25
@@ -708,10 +712,10 @@ Art. 25
 Anwendbarkeit der AHV-Gesetzgebung
 
 Die Bestimmungen der AHV-Gesetzgebung mit ihren allfälligen Abweichungen
-vom ATSG37 gelten sinngemäss für:
+vom ATSG39 gelten sinngemäss für:
 a.
 
-das Bearbeiten von Personendaten (Art. 49a AHVG38);
+das Bearbeiten von Personendaten (Art. 49a AHVG40);
 
 b.
 
@@ -729,11 +733,10 @@ e.
 
 die Höhe der Verzugs- und Vergütungszinsen;
 
-f.39
-
-die Versichertennummer (Art. 50c AHVG);
-
-g.40 die systematische Verwendung der Versichertennummer (Art. 50d AHVG).
+ebis.41 die Herabsetzung und den Erlass von Beiträgen (Art. 11 AHVG);
+eter.42 den Bezug der Beiträge (Art. 14–16 AHVG);
+f.43 die Versichertennummer (Art. 50c AHVG);
+g.44 die systematische Verwendung der Versichertennummer (Art. 50d AHVG).
 Art. 26
 
 Vorschriften der Kantone
@@ -754,25 +757,25 @@ Ausführungsbestimmungen
 1 Der Bundesrat wird mit dem Vollzug beauftragt. Er erlässt die für eine einheitliche
 
 Anwendung nötigen Ausführungsbestimmungen.
-2 Er kann zur Wahrnehmung seiner Aufsichtsfunktion nach Artikel 76 ATSG41 das
+2 Er kann zur Wahrnehmung seiner Aufsichtsfunktion nach Artikel 76 ATSG45 das
 
 Bundesamt für Sozialversicherung beauftragen, den mit der Durchführung dieses
 Gesetzes betrauten Stellen Weisungen zu erteilen und einheitliche Statistiken zu
 erstellen.
-Art. 28
-
-Änderung bisherigen Rechts
-
-Die Änderung bisherigen Rechts wird im Anhang geregelt.
-
-37
-38
 39
 40
 41
+42
+43
+44
+45
 
 SR 830.1
 SR 831.10
+Eingefügt durch Ziff. II 2 des BG vom 17. März 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5521; BBl 2016 157).
+Eingefügt durch Ziff. II 2 des BG vom 17. März 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5521; BBl 2016 157).
 Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010
 (AS 2010 4491; BBl 2009 6101).
 Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010
@@ -782,9 +785,14 @@ SR 830.1
 11
 
 836.2
-Art. 28a42
+Art. 28
 
 Familienzulagen
+
+Änderung bisherigen Rechts
+
+Die Änderung bisherigen Rechts wird im Anhang geregelt.
+Art. 28a46
 
 Übergangsbestimmungen zur Änderung vom 18. Juni 2010
 
@@ -795,7 +803,7 @@ haben.
 2 Der Bundesrat bestimmt die Einzelheiten der erstmaligen Datenlieferung an die
 
 Zentrale Ausgleichsstelle.
-Art. 28b43
+Art. 28b47
 
 Übergangsbestimmung zur Änderung vom 18. März 2011
 
@@ -811,12 +819,12 @@ Referendum und Inkrafttreten
 
 nützten Ablauf der Referendumsfrist oder am ersten Tag des vierten Monats nach
 Annahme des Gesetzes in der Volksabstimmung in Kraft.
-Datum des Inkrafttretens: 1. Januar 200944
+Datum des Inkrafttretens: 1. Januar 200948
 Art. 17 und 26: 1. März 2007
 
-42
-43
-44
+46
+47
+48
 
 12
 
@@ -826,7 +834,7 @@ Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Sept. 2011
 (AS 2011 3973; BBl 2009 5991 6009).
 BRB vom 31. Okt. 2007
 
-Bundesgesetz
+Familienzulagengesetz
 
 836.2
 Anhang
@@ -834,9 +842,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…45
+…49
 
-45
+49
 
 Die Änderungen können unter AS 2008 131 konsultiert werden.
 
