@@ -4,19 +4,19 @@ sr: "412.101.221.78"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/851"
 title: "Ordonnance du SEFRI du 4 novembre 2011 sur la formation professionnelle initiale de monteuse frigoriste/monteur frigoriste avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/851/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-851-20130101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/851/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-851-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance du SEFRI1
+Ordonnance du SEFRI
 sur la formation professionnelle initiale
-Monteuse frigoriste/Monteur frigoriste
+de monteuse frigoriste/monteur frigoriste
 avec certificat fédéral de capacité (CFC)*
 
 412.101.221.78
 
-du 4 novembre 2011 (Etat le 1er janvier 2013)
+du 4 novembre 2011 (Etat le 1er janvier 2018)
 
 47803
 
@@ -25,15 +25,13 @@ Kältesystem-Monteurin EFZ/Kältesystem-Monteur EFZ
 Installatrice di sistemi di refrigerazione AFC/
 Installatore di sistemi di refrigerazione AFC
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
-en accord avec le Secrétariat d’Etat à l’économie,
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation
-professionnelle (LFPr)2,
-vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation
-professionnelle (OFPr)3,
-vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la
-protection des jeunes travailleurs (OLT 5)4,
-arrête:
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle1,
+vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle
+(OFPr)2,
+vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes
+travailleurs (OLT 5)3,
+arrête:4
 
 Section 1
 
@@ -66,16 +64,16 @@ ils se distinguent par leurs compétences techniques et leur autonomie. Ils
 travaillent avec soin et garantissent ainsi un niveau de qualité élevé;
 
 RO 2011 6121
-1
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
-2
+1
 RS 412.10
-3
+2
 RS 412.101
-4
+3
 RS 822.115
+4
+Nouvelle teneur selon le ch. I 128 de l’O du SEFRI du 24 nov. 2017 concernant la mod.
+d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 
 1
 
@@ -143,29 +141,35 @@ Compétences opérationnelles
 
 La formation comprend les compétences opérationnelles ci-après dans les domaines
 de compétences opérationnelles suivants:
-a.
 
 2
+
+a.
 
 Montage de la tuyauterie et des composants:
 1. planifier l’organisation de son travail et les processus personnels de travail,
 2. appliquer les techniques de fabrication et de travail,
 3. monter des conduites et des composants;
 
-Formation professionnelle initiale de monteuse frigoriste/
-monteur frigoriste avec CFC. O du SEFRI
-
-412.101.221.78
-
 b.
 
 Montage, entretien et élimination des systèmes de production de froid:
-1. comprendre le fonctionnement des systèmes de production de froid,
-2. installer et mettre en service des systèmes de production de froid,
-3. entretenir et réparer les systèmes de production de froid,
-4. éliminer les systèmes de production de froid;
 
+Formation professionnelle initiale
+monteuse/monteur frigoriste avec CFC. O du SEFRI
+
+1.
+2.
+3.
+4.
 c.
+
+412.101.221.78
+
+comprendre le fonctionnement des systèmes de production de froid,
+installer et mettre en service des systèmes de production de froid,
+entretenir et réparer les systèmes de production de froid,
+éliminer les systèmes de production de froid;
 
 Sécurité au travail, protection de la santé et de l’environnement, préservation
 de la valeur et maintenance:
@@ -176,37 +180,35 @@ de la valeur et maintenance:
 Section 3
 Sécurité au travail, protection de la santé et protection
 de l’environnement
-Art. 5
+Art. 55
 1 Dès le début de la formation, les prestataires de la formation remettent et expli-
 
 quent aux personnes en formation les directives et les recommandations en matière
-de sécurité au travail, de protection de la santé et de protection de l’environnement.
+de sécurité au travail, de protection de la santé et de protection de l’environnement,
+en particulier celles relatives à la communication des dangers (symboles de danger,
+pictogrammes, signes d’interdiction) dans ces trois domaines.
 2 Les directives et les recommandations précitées font partie intégrante de la forma-
 
 tion dispensée dans tous les lieux de formation et elles sont prises en considération
 dans les procédures de qualification.
-3 En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en
+3 Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de
+formation, des connaissances en matière de développement durable, notamment en
+ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
+4 En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4,
 
-formation, en fonction de leur niveau de connaissance, aux travaux suivants:
-–
+al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur
+niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+5 La dérogation visée à l’al. 4 présuppose que les personnes en formation soient
 
-travaux comportant des risques importants d’incendie, d’explosion, d’accident, de maladie ou d’empoisonnement.
-
-4 Cette dérogation présuppose une formation, un encadrement ainsi qu’une surveil-
-
-lance étendus et adaptés aux risques élevés, qui sont définis dans les objectifs évaluateurs du plan de formation en matière de sécurité au travail et de protection de la
+formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces
+dispositions particulières sont définies dans l’annexe du plan de formation à titre de
+mesures d’accompagnement en matière de sécurité au travail et de protection de la
 santé.
 
-Section 4
-Parts assumées par les différents lieux de formation et langue
-d’enseignement
-Art. 6
+5
 
-Parts assumées par les différents lieux de formation
-
-1 La formation à la pratique professionnelle s’étend sur toute la durée de la forma-
-
-tion professionnelle initiale, en moyenne à raison de 4 jours par semaine.
+Nouvelle teneur selon le ch. II 128 de l’O du SEFRI du 24 nov. 2017 concernant la mod.
+d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 
 3
 
@@ -214,6 +216,16 @@ tion professionnelle initiale, en moyenne à raison de 4 jours par semaine.
 
 Formation professionnelle
 
+Section 4
+Parts assumées par les différents lieux de formation et
+langue d’enseignement
+Art. 6
+
+Parts assumées par les différents lieux de formation
+
+1 La formation à la pratique professionnelle s’étend sur toute la durée de la forma-
+
+tion professionnelle initiale, en moyenne à raison de 4 jours par semaine.
 2 L’enseignement
 
 obligatoire dispensé à l’école professionnelle comprend 1440
@@ -275,7 +287,14 @@ il établit un rapport direct entre ces compétences et les procédures de quali
 
 a.
 
+4
+
 la structure curriculaire de la formation professionnelle initiale;
+
+Formation professionnelle initiale
+monteuse/monteur frigoriste avec CFC. O du SEFRI
+
+412.101.221.78
 
 b.
 
@@ -291,21 +310,13 @@ protection de la santé et de protection de l’environnement.
 
 œuvre de la formation professionnelle initiale avec indication des titres, des dates et
 des organes de diffusion.
-
-4
-
-Formation professionnelle initiale de monteuse frigoriste/
-monteur frigoriste avec CFC. O du SEFRI
-
 Art. 9
-
-412.101.221.78
 
 Culture générale
 
 L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du
 27 avril 2006 concernant les conditions minimales relatives à la culture générale
-dans la formation professionnelle initiale5.
+dans la formation professionnelle initiale6.
 
 Section 6
 Exigences posées aux prestataires de la formation initiale en entreprise
@@ -350,6 +361,15 @@ Art. 11
 Nombre maximal de personnes en formation
 
 1 Une personne peut être formée dans une entreprise si:
+6
+
+RS 412.101.241
+
+5
+
+412.101.221.78
+
+Formation professionnelle
 
 a.
 
@@ -366,16 +386,6 @@ initiale, une seconde personne peut commencer sa formation.
 
 pour chaque groupe de deux professionnels occupés chacun au moins à 60 % dans
 l’entreprise.
-5
-
-RS 412.101.241
-
-5
-
-412.101.221.78
-
-Formation professionnelle
-
 4 Sont réputés professionnels les titulaires d’un certificat fédéral de capacité dans le
 
 domaine de la personne en formation ou d’une qualification équivalente.
@@ -419,6 +429,9 @@ Admission
 
 Est admise aux procédures de qualification la personne qui a suivi la formation
 professionnelle initiale:
+
+6
+
 a.
 
 conformément à la présente ordonnance;
@@ -431,27 +444,28 @@ c.
 
 dans un autre cadre que celui d’une filière de formation réglementée et qui:
 1. a acquis l’expérience nécessaire visée à l’art. 32 OFPr,
-2. a effectué 3 ans au minimum de cette expérience professionnelle dans
-le domaine d’activité des monteurs frigoristes CFC,
-3. rend crédible son aptitude à satisfaire aux exigences de l’examen final
-(art. 16).
+
+Formation professionnelle initiale
+monteuse/monteur frigoriste avec CFC. O du SEFRI
+
+2.
+3.
 
 Art. 15
 
+412.101.221.78
+
+a effectué 3 ans au minimum de cette expérience professionnelle dans
+le domaine d’activité des monteurs frigoristes CFC,
+rend crédible son aptitude à satisfaire aux exigences de l’examen final
+(art. 16).
 Objet des procédures de qualification
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
-6
-
-Formation professionnelle initiale de monteuse frigoriste/
-monteur frigoriste avec CFC. O du SEFRI
-
 Art. 16
 
-412.101.221.78
-
-Etendue et organisation de la procédure de qualification
-avec examen final
+Etendue et organisation de la procédure de qualification avec
+examen final
 
 1 La procédure de qualification avec examen final porte sur les domaines de qualifi-
 
@@ -482,7 +496,7 @@ d.
 
 culture générale. Ce domaine de qualification est régi par l’ordonnance du
 SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la
-culture générale dans la formation professionnelle initiale6.
+culture générale dans la formation professionnelle initiale7.
 
 2 Dans chaque domaine de qualification, deux experts aux examens au moins éva-
 
@@ -495,7 +509,17 @@ Conditions de réussite, calcul et pondération des notes
 
 a.
 
+7
+
 la note de l’examen partiel est supérieure ou égale à 4;
+
+RS 412.101.241
+
+7
+
+412.101.221.78
+
+Formation professionnelle
 
 b.
 
@@ -514,17 +538,6 @@ d’expérience pondérée.
 
 une demi-note, des notes de l’enseignement des connaissances professionnelles
 figurant dans les bulletins semestriels.
-
-6
-
-RS 412.101.241
-
-7
-
-412.101.221.78
-
-Formation professionnelle
-
 4 Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
 
 a.
@@ -569,6 +582,8 @@ tion professionnelle initiale réglementée et subi l’examen final régi par l
 ordonnance, il n’y a pas de note d’expérience.
 2 Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
 
+8
+
 a.
 
 examen partiel: 25 %;
@@ -585,7 +600,12 @@ d.
 
 culture générale: 20 %.
 
+Formation professionnelle initiale
+monteuse/monteur frigoriste avec CFC. O du SEFRI
+
 Section 9
+
+412.101.221.78
 
 Certificat et titre
 
@@ -599,9 +619,6 @@ frigoriste CFC»/«monteur frigoriste CFC».
 3 Si le CFC a été obtenu par le biais de la procédure de qualification avec examen
 
 final, le bulletin de notes mentionne:
-
-8
-
 a.
 
 la note globale;
@@ -610,11 +627,6 @@ b.
 
 les notes de chaque domaine de qualification de l’examen final et, sous
 réserve de l’art. 19, al. 1, la note d’expérience.
-
-Formation professionnelle initiale de monteuse frigoriste/
-monteur frigoriste avec CFC. O du SEFRI
-
-412.101.221.78
 
 Section 10
 Commission suisse pour le développement professionnel et la qualité
@@ -653,6 +665,12 @@ b.
 proposer au SEFRI toute modification de la présente ordonnance induite par
 des développements constatés, pour autant que ceux-ci touchent aux dispositions de la présente ordonnance, notamment à celles concernant les compétences opérationnelles décrites à l’art. 4.
 
+9
+
+412.101.221.78
+
+Formation professionnelle
+
 Section 11
 
 Dispositions finales
@@ -666,29 +684,17 @@ Abrogation du droit en vigueur
 a.
 
 le règlement du 12 novembre 2003 concernant l’apprentissage et l’examen
-de fin d’apprentissage de monteur-frigoriste/monteuse-frigoriste7;
+de fin d’apprentissage de monteur-frigoriste/monteuse-frigoriste8;
 
 b.
 
 le programme d’enseignement professionnel du 12 novembre 2003 pour les
-monteurs-frigoristes/monteuses-frigoristes8.
+monteurs-frigoristes/monteuses-frigoristes9.
 
 2 L’approbation
 
 du règlement du 23 octobre 2003 concernant les cours d’introduction pour les monteurs-frigoristes/monteuses-frigoristes est révoquée.
-
-7
-8
-
-FF 2004 455
-FF 2004 455
-
-9
-
-412.101.221.78
 Art. 23
-
-Formation professionnelle
 
 Dispositions transitoires
 
@@ -709,4 +715,10 @@ Entrée en vigueur
 (art. 14 à 20) entrent en vigueur le 1er janvier 2016.
 3 Les dispositions relatives à l’examen partiel entrent en vigueur le 1er janvier 2014.
 
+8
+9
+
 10
+
+FF 2004 455
+FF 2004 455

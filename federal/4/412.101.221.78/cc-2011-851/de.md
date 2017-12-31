@@ -4,17 +4,17 @@ sr: "412.101.221.78"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/851"
 title: "Verordnung des SBFI vom 4. November 2011 über die berufliche Grundbildung Kältesystem-Monteurin/Kältesystem-Monteur mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/851/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-851-20130101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/851/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-851-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 412.101.221.78
-Verordnung des SBFI1
+Verordnung des SBFI
 über die berufliche Grundbildung
 Kältesystem-Monteurin/Kältesystem-Monteur
 mit eidgenössischem Fähigkeitszeugnis (EFZ)
-vom 4. November 2011 (Stand am 1. Januar 2013)
+vom 4. November 2011 (Stand am 1. Januar 2018)
 
 47803
 
@@ -24,12 +24,11 @@ Installatrice di sistemi di refrigerazione AFC/
 Installatore di sistemi di refrigerazione AFC
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
-im Einvernehmen mit dem Staatssekretariat für Wirtschaft,
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20022 (BBG)
-und auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20033 (BBV)
-und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung vom 28. September
-20074 (ArGV 5),
-verordnet:
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021,
+auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20032 (BBV)
+und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung
+vom 28. September 20073 (ArGV 5),
+verordnet:4
 
 1. Abschnitt: Gegenstand, Schwerpunkte und Dauer
 Art. 1
@@ -59,14 +58,15 @@ sicher.
 
 AS 2011 6121
 1
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-2
 SR 412.10
-3
+2
 SR 412.101
-4
+3
 SR 822.115
+4
+Fassung gemäss Ziff. I 128 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
 1
 
@@ -130,29 +130,33 @@ Art. 4
 Handlungskompetenzen
 
 Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachstehenden Handlungskompetenzen:
-a.
 
 2
+
+a.
 
 Fertigen von Rohrleitungen und Montieren von Komponenten:
 1. persönliche Arbeitsprozesse und -organisation planen,
 2. Fertigungs- und Arbeitstechniken anwenden,
 3. Rohrleitungen und Komponenten montieren;
 
-Berufliche Grundbildung Kältesystem-Monteurin/
-Kältesystem-Monteur mit EFZ. V des SBFI
-
-412.101.221.78
-
 b.
 
 Aufbauen, Warten und Entsorgen von Kältesystemen:
 1. Kältesysteme verstehen,
 2. Kältesysteme montieren und in Betrieb setzen,
-3. Kältesysteme instandhalten und instandsetzen,
-4. Kältesysteme entsorgen;
 
+Berufliche Grundbildung Kältesystem-Monteurin/
+Kältesystem-Monteur mit EFZ. V des SBFI
+
+3.
+4.
 c.
+
+412.101.221.78
+
+Kältesysteme instandhalten und instandsetzen,
+Kältesysteme entsorgen;
 
 Sicherstellen der Arbeitssicherheit, des Gesundheitsschutzes, des Umweltschutzes, der Werterhaltung und der Instandhaltung:
 1. Arbeitssicherheit und Gesundheitsschutz sicherstellen,
@@ -160,24 +164,27 @@ Sicherstellen der Arbeitssicherheit, des Gesundheitsschutzes, des Umweltschutzes
 3. Werterhaltung und Instandhaltung sicherstellen.
 
 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
-Art. 5
+Art. 55
 1 Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bil-
 
 dung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz
-und zum Umweltschutz ab und erklären sie ihnen.
+und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie
+ihnen.
 2 Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in
 
 den Qualifikationsverfahren berücksichtigt.
-3 In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entspre-
+3 Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung,
 
-chend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden:
-–
+insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und
+wirtschaftlichen Interessen, vermittelt.
+4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach
 
-Arbeiten, bei denen eine erhebliche Brand-, Explosions-, Unfall-, Erkrankungs- oder Vergiftungsgefahr besteht.
+Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen
+werden.
+5 Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entspre-
 
-4 Voraussetzung ist eine den erhöhten Gefährdungen angepasste verstärkte Ausbil-
-
-dung, Anleitung und Überwachung; diese werden in Leistungszielen zu Arbeitssicherheit und Gesundheitsschutz im Bildungsplan festgelegt.
+chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden;
+diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 Art. 6
@@ -187,6 +194,19 @@ Anteile der Lernorte
 1 Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen
 
 Grundbildung im Durchschnitt an 4 Tagen pro Woche.
+
+5
+
+Fassung gemäss Ziff. II 128 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
+
+3
+
+412.101.221.78
+
+Berufsbildung
+
 2 Die schulische Bildung im obligatorischen Unterricht erfolgt in 1440 Lektionen.
 
 Davon entfallen auf den Sportunterricht 160 Lektionen.
@@ -195,12 +215,7 @@ Davon entfallen auf den Sportunterricht 160 Lektionen.
 überbetrieblichen Kurse umfassen insgesamt mindestens 24 und höchstens
 30 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden
 keine überbetrieblichen Kurse mehr statt.
-3
-
-412.101.221.78
 Art. 7
-
-Berufsbildung
 
 Unterrichtssprache
 
@@ -258,24 +273,21 @@ die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz u
 4 Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruf-
 
 lichen Grundbildung mit Titel, Datum und Bezugsquelle.
-Art. 9
-
-Allgemeinbildung
-
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April
-20065 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen
-Grundbildung.
-
-5
 
 4
-
-SR 412.101.241
 
 Berufliche Grundbildung Kältesystem-Monteurin/
 Kältesystem-Monteur mit EFZ. V des SBFI
 
+Art. 9
+
 412.101.221.78
+
+Allgemeinbildung
+
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April
+20066 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen
+Grundbildung.
 
 6. Abschnitt:
 Anforderungen an die Anbieter der betrieblich organisierten
@@ -334,8 +346,18 @@ zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizier
 2 Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so
 
 kann eine weitere lernende Person ihre Bildung beginnen.
-3 Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von
 
+6
+
+SR 412.101.241
+
+5
+
+412.101.221.78
+
+Berufsbildung
+
+3 Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von
 2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im
 Betrieb ausgebildet werden.
 4 Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössi-
@@ -344,12 +366,6 @@ sches Fähigkeitszeugnis oder eine gleichwertige Qualifikation verfügt.
 5 In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren
 
 Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
-
-5
-
-412.101.221.78
-
-Berufsbildung
 
 7. Abschnitt: Lern- und Leistungsdokumentation
 Art. 12
@@ -383,6 +399,9 @@ Zulassung
 
 Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung
 erworben hat:
+
+6
+
 a.
 
 nach den Bestimmungen dieser Verordnung;
@@ -398,24 +417,23 @@ ausserhalb eines geregelten Bildungsganges und:
 2. von dieser beruflichen Erfahrung mindestens 3 Jahre im Bereich der
 Kältesystem-Monteurin EFZ/des Kältesystem-Monteurs EFZ erworben
 hat,
-3. glaubhaft macht, den Anforderungen der Abschlussprüfung (Artikel 16)
-gewachsen zu sein.
-
-Art. 15
-
-Gegenstand der Qualifikationsverfahren
-
-In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
-nach Artikel 4 erworben worden sind.
-
-6
 
 Berufliche Grundbildung Kältesystem-Monteurin/
 Kältesystem-Monteur mit EFZ. V des SBFI
 
-Art. 16
+3.
+
+Art. 15
 
 412.101.221.78
+
+glaubhaft macht, den Anforderungen der Abschlussprüfung (Artikel 16)
+gewachsen zu sein.
+Gegenstand der Qualifikationsverfahren
+
+In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
+nach Artikel 4 erworben worden sind.
+Art. 16
 
 Umfang und Durchführung des Qualifikationsverfahrens
 mit Abschlussprüfung
@@ -445,7 +463,7 @@ eine mündliche Prüfung durchgeführt, so dauert diese höchstens
 
 d.
 
-Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 20066 über die Mindestvorschriften für die
+Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 20067 über die Mindestvorschriften für die
 Allgemeinbildung in der beruflichen Grundbildung.
 
 2 In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen
@@ -456,6 +474,8 @@ Art. 17
 Bestehen, Notenberechnung, Notengewichtung
 
 1 Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
+
+7
 
 a.
 
@@ -469,17 +489,6 @@ bewertet wird; und
 c.
 
 die Gesamtnote 4 oder höher erreicht wird.
-
-2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten
-
-Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der
-gewichteten Erfahrungsnote.
-3 Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der
-
-Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
-
-6
-
 SR 412.101.241
 
 7
@@ -488,6 +497,13 @@ SR 412.101.241
 
 Berufsbildung
 
+2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten
+
+Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der
+gewichteten Erfahrungsnote.
+3 Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der
+
+Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
 4 Für
 
 die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt
@@ -554,9 +570,6 @@ Allgemeinbildung: 20 %.
 9. Abschnitt: Ausweise und Titel
 Art. 20
 1 Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis EFZ.
-2 Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Kältesystem-
-
-Monteurin EFZ» oder «Kältesystem-Monteur EFZ» zu führen.
 
 8
 
@@ -565,6 +578,9 @@ Kältesystem-Monteur mit EFZ. V des SBFI
 
 412.101.221.78
 
+2 Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Kältesystem-
+
+Monteurin EFZ» oder «Kältesystem-Monteur EFZ» zu führen.
 3 Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
 
 erworben worden, so wird im Notenausweis aufgeführt:
@@ -611,12 +627,6 @@ b.
 Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen die Regelungen dieser Verordnung, namentlich die
 Handlungskompetenzen nach Artikel 4, betreffen.
 
-9
-
-412.101.221.78
-
-Berufsbildung
-
 11. Abschnitt: Schlussbestimmungen
 Art. 22
 
@@ -624,13 +634,19 @@ Aufhebung bisherigen Rechts
 
 1 Es werden aufgehoben:
 
+9
+
+412.101.221.78
+
+Berufsbildung
+
 a.
 
-das Reglement vom 12. November 20037 über die Ausbildung und die Lehrabschlussprüfung des Kältemonteurs/der Kältemonteurin;
+das Reglement vom 12. November 20038 über die Ausbildung und die Lehrabschlussprüfung des Kältemonteurs/der Kältemonteurin;
 
 b.
 
-der Lehrplan vom 12. November 20038 für den beruflichen Unterricht des
+der Lehrplan vom 12. November 20039 für den beruflichen Unterricht des
 Kältemonteurs/der Kältemonteurin.
 
 2 Die Genehmigung des Reglements vom 23. Oktober 2003 über die Einführungskurse für Kältemonteur/Kältemonteurin wird widerrufen.
@@ -657,8 +673,8 @@ Inkrafttreten
 treten am 1. Januar 2016 in Kraft.
 3 Die Bestimmungen über die Teilprüfung treten am 1. Januar 2014 in Kraft.
 
-7
 8
+9
 
 10
 
