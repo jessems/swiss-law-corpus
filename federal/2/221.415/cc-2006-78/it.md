@@ -4,8 +4,8 @@ sr: "221.415"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/78"
 title: "Ordinanza del 15 febbraio 2006 sul Foglio ufficiale svizzero di commercio (Ordinanza FUSC, OFUSC)"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/78/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-78-20170101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/78/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-78-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul Foglio ufficiale svizzero di commercio
 221.415
 
 (Ordinanza FUSC)
-del 15 febbraio 2006 (Stato 1° gennaio 2017)
+del 15 febbraio 2006 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visto l’articolo 931 capoversi 2bis e 3 del Codice delle obbligazioni (CO)1,
@@ -103,14 +103,12 @@ Sezione 3: Editore
 Art. 5
 Il FUSC è pubblicato dalla Segreteria di Stato dell’economia (SECO)4.
 
-Sezione 4: Modalità di pubblicazione e versione facente fede
+Sezione 4: Modalità di pubblicazione e pubblicazione5
 Art. 6
 
 Frequenza di pubblicazione
 
-1 Il FUSC è pubblicato dal lunedì al venerdì e reca la data della pubblicazione elet-
-
-tronica.5
+1 Il FUSC è pubblicato dal lunedì al venerdì e reca la data di pubblicazione.6
 2 Il FUSC non è pubblicato nei giorni festivi generali. Sono considerati giorni festivi
 
 generali il Capodanno, il 2 gennaio, il Venerdì Santo, il lunedì di Pasqua, l’Ascensione, il lunedì di Pentecoste, il 1° agosto, il Natale e il 26 dicembre.
@@ -129,6 +127,7 @@ no) in cui pervengono al FUSC.
 4
 
 5
+6
 
 2
 
@@ -136,29 +135,30 @@ Abrogato dal n. I dell’O del 12 ago. 2015, con effetto dal 1° set. 2015 (RU 2
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è
 tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 26 gen. 2011, in vigore dal 1° mar. 2011
-(RU 2011 529).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7319).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7319).
 
 221.415
 
 O FUSC
 
-Art. 8
+Art. 87
 
-Forma e data della pubblicazione
+Forma di pubblicazione
 
-1 Il FUSC è pubblicato in forma elettronica e in forma cartacea. La pubblicazione
-
-elettronica precede la pubblicazione cartacea.6
+1 Il FUSC è pubblicato in forma elettronica.
 2 L’editore munisce i dati del FUSC di una firma o di un sigillo elettronici ai sensi
 
-dell’articolo 2 lettera c, d o e della legge del 18 marzo 20167 sulla firma elettronica
-(FiEle).8
-Art. 9
+dell’articolo 2 lettera c, d o e della legge del 18 marzo 20168 sulla firma elettronica
+(FiEle).
+Art. 99
 
-Versione facente fede
+Consultazione
 
-Fa fede la versione elettronica.
+Il FUSC può essere consultato nelle sedi di cui all’articolo 18 della legge del
+18 giugno 200410 sulle pubblicazioni ufficiali.
 
 Sezione 5:
 Trasmissione delle comunicazioni per la pubblicazione nel FUSC
@@ -171,7 +171,7 @@ elettronica. A tale scopo la SECO mette a disposizione formulari interattivi.
 tono periodicamente un grande volume di dati.
 3 Le comunicazioni possono essere trasmesse in altra forma elettronica, se non sono
 
-disponibili formulari interattivi o interfacce dirette.9
+disponibili formulari interattivi o interfacce dirette.11
 
 Sezione 6: Forme della pubblicazione elettronica
 Art. 11
@@ -187,16 +187,18 @@ massimo per un anno.
 
 rubriche e comunicazioni.
 
-6
 7
 8
 9
+10
+11
 
-Nuovo testo giusta il n. I dell’O del 26 gen. 2011, in vigore dal 1° mar. 2011
-(RU 2011 529).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7319).
 RS 943.03
-Nuovo testo giusta il n. II 5 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in
-vigore dal 1° gen. 2017 (RU 2016 4667).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7319).
+RS 170.512
 Nuovo testo giusta il n. I dell’O del 26 gen. 2011, in vigore dal 1° mar. 2011
 (RU 2011 529).
 
@@ -208,11 +210,11 @@ Disposizioni di complemento e d’applicazione del CO
 
 4 Le comunicazioni che non sono più consultabili nell’archivio online sono accessi-
 
-bili presso la Biblioteca nazionale svizzera10.11
+bili presso la Biblioteca nazionale svizzera12.13
 Art. 12
 
-Abbonamenti per l’ottenimento dei dati del FUSC
-in forma elettronica
+Abbonamenti per l’ottenimento dei dati del FUSC in forma
+elettronica
 
 1 La SECO offre abbonamenti per l’ottenimento dei dati del FUSC elaborati in
 
@@ -220,7 +222,7 @@ forma elettronica e strutturata.
 2 Permette di scegliere le rubriche comprese nell’abbonamento come pure la fre-
 
 quenza e il formato dei dati.
-3 ...12
+3 ...14
 
 Art. 13
 
@@ -229,7 +231,7 @@ Condizioni per l’utilizzo dei dati
 1 Per l’utilizzo in forma elettronica dei dati di cui all’articolo 12 si applicano le
 
 condizioni seguenti:
-a.13 ...
+a.15 ...
 b.
 
 il contenuto dei dati non deve essere modificato;
@@ -245,19 +247,19 @@ devono essere pubblicate anche le indicazioni apportate dalla SECO concernenti l
 
 2 Per l’utilizzo di dati che non sono muniti di una firma o di un sigillo elettronici ai
 
-sensi dell’articolo 2 lettera c, d o e FiEle14 si applicano inoltre le condizioni seguenti:15
-a.16 i dati devono essere accompagnati dall’indicazione seguente: «La presente
+sensi dell’articolo 2 lettera c, d o e FiEle16 si applicano inoltre le condizioni seguenti:17
+a.18 i dati devono essere accompagnati dall’indicazione seguente: «La presente
 non è una pubblicazione ufficiale. Fanno fede soltanto i dati del FUSC che la
 SECO ha munito di una firma o di un sigillo elettronici»;
 b.
 
-10
-11
 12
 13
 14
 15
 16
+17
+18
 
 4
 
@@ -278,24 +280,16 @@ vigore dal 1° gen. 2017 (RU 2016 4667).
 O FUSC
 
 Sezione 7: Emolumenti
-Art. 14
+Art. 1419
 
 Obbligo di versare emolumenti
 
-1 È tenuto a versare un emolumento chiunque:
+1 È tenuto a versare un emolumento chiunque trasmetta alla SECO comunicazioni la
 
-a.17 trasmette comunicazioni la cui pubblicazione è prescritta dalla legge o
-annunci delle imprese;
-b.
+cui pubblicazione è prescritta dalla legge, annunci delle imprese o annunci e inserzioni.
+2 Le unità dell’Amministrazione federale centrale non versano emolumenti per le
 
-riceve in abbonamento la versione cartacea del FUSC;
-
-c.
-
-riceve in abbonamento dati elaborati in forma elettronica.
-
-2 Le unità dell’amministrazione federale centrale non versano nessun emolumento.
-
+comunicazioni effettuate per conto proprio.
 Art. 15
 
 Emolumento per la pubblicazione
@@ -303,39 +297,30 @@ Emolumento per la pubblicazione
 1 Gli emolumenti per la pubblicazione sono calcolati in base alle tariffe dell’allegato.
 2 Salvo disposizione contraria della presente ordinanza, si applicano le disposizioni
 
-dell’ordinanza generale dell’8 settembre 200418 sugli emolumenti.
-Art. 16
-
-Emolumenti per gli abbonamenti
-
-1 Gli emolumenti per gli abbonamenti alla versione cartacea o elettronica del FUSC
-
-sono stabiliti conformemente all’ordinanza del 23 novembre 200519 sugli emolumenti per le pubblicazioni.
-2 Le unità dell’amministrazione federale decentralizzata, le autorità intercantonali, i
-
-Cantoni e i Comuni beneficiano di un abbonamento gratuito al FUSC.
+dell’ordinanza generale dell’8 settembre 200420 sugli emolumenti.
+Art. 1621
 
 Sezione 8: Disposizioni finali
 Art. 17
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 giugno 193720 sul Foglio ufficiale svizzero di commercio è abrogata.
+L’ordinanza del 7 giugno 193722 sul Foglio ufficiale svizzero di commercio è abrogata.
 Art. 18
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2006.
 
-17
-18
 19
 20
+21
+22
 
-Nuovo testo giusta il n. I dell’O del 12 ago. 2015, in vigore dal 1° set. 2015
-(RU 2015 2745).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7319).
 RS 172.041.1
-[RU 2005 5433. RU 2014 4329 art. 8]. Vedi ora l’O del 19 nov. 2014 (RS 172.041.11).
+Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7319).
 [CS 2 712; RU 2000 187 art. 21 n. II]
 
 5
@@ -344,7 +329,7 @@ RS 172.041.1
 
 Disposizioni di complemento e d’applicazione del CO
 
-Allegato21
+Allegato23
 (art. 15)
 
 Emolumenti per la pubblicazione
@@ -393,7 +378,7 @@ capoverso 2 pagano importi forfetari ridotti.
 
 Iscrizioni provenienti dal registro di commercio
 
-Gli emolumenti per la pubblicazione nel FUSC delle iscrizioni nel registro di commercio sono calcolati conformemente all’ordinanza del 3 dicembre 195422 sulle
+Gli emolumenti per la pubblicazione nel FUSC delle iscrizioni nel registro di commercio sono calcolati conformemente all’ordinanza del 3 dicembre 195424 sulle
 tasse in materia di registro di commercio.
 
 2
@@ -402,8 +387,8 @@ Bilanci ai sensi dell’articolo 2
 
 Gli emolumenti per la pubblicazione di bilanci ammontano a 100 franchi per bilancio e versione linguistica.
 
-21
-22
+23
+24
 
 6
 
