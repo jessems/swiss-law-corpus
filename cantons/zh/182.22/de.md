@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.22"
 title: "Reglement über die Neuwahl von Pfarrern"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/124859/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/124863/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22403"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ Stellvertreter des Diözesanbischofs die Verhandlungen für die Besetzung der Pf
 Generalvikar in Verbindung, um die Nachfolgeregelung zu bespre- der Nachfolgeregelung
 chen. Dabei äussert sie allfällige Wünsche.
 
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 1
 
@@ -133,7 +133,7 @@ vorzeitige Entlassung ist dem Synodalrat anzuzeigen.
 § 15. Wird ein gewählter Pfarrer oder Pfarreibeauftragter gestützt Abberufung
 auf den CIC vor Ablauf seiner Amtszeit abberufen, ist dies dem Synodalrat ebenfalls anzuzeigen. Dieser hat ihn aus dem öffentlich-rechtlichen Anstellungsverhältnis zu entlassen.
 
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 3
 
@@ -142,31 +142,12 @@ auf den CIC vor Ablauf seiner Amtszeit abberufen, ist dies dem Synodalrat ebenfa
 Reglement über die Neuwahl von Pfarrern
 
 III. Rechtsschutz
-Rekursgrund
-und Anfechtungsobjekt
+Rekurs in
+Stimmrechtssachen
 
-§ 16. 1 Mit Stimmrechtsrekurs kann die Verletzung der politischen
-Rechte oder von Vorschriften über ihre Ausübung gerügt werden.
-2 Anfechtbar sind alle Handlungen und Unterlassungen von Organen der Körperschaft oder der Kirchgemeinden.
-3 Wird beanstandet, im Rahmen einer Kirchgemeindeversammlung
-seien Vorschriften über die politischen Rechte oder ihre Ausübung
-verletzt worden, so kann nur eine Person, die an der Versammlung teilgenommen hat, und dort die Verletzung gerügt hat, Stimmrechtsrekurs
-erheben.
-
-Legitimation
-
-§ 17. Zum Rekurs berechtigt sind die Stimmberechtigten des betreffenden Wahl- oder Abstimmungskreises und die Kandidierenden.
-
-Rechtsmittelzug
-
-§ 18. Für Rekurse gegen Wahlen und Abstimmungen in der
-Kirchgemeinde ist die Rekurskommission der Römisch-katholischen
-Körperschaft des Kantons Zürich zuständig.
-
-Rekursfrist
-
-§ 19. 1 Die Rekursfrist beträgt fünf Tage.
-2 Der Fristenlauf beginnt am Tag nach der amtlichen Veröffentlichung des Wahlergebnisses.
+§ 16.6 Der Rekurs in Stimmrechtssachen richtet sich nach dem
+5. Teil des Kirchgemeindereglements5 (Aufsicht und Rechtsschutz).
+§§ 17–19.7
 
 Mitteilung an
 den Synodalrat
@@ -193,6 +174,11 @@ OS 68, 373.
 Inkrafttreten: 1. Januar 2014.
 3 LS 161.
 4 LS 182.10.
+5 LS 182.60.
+6 Fassung gemäss B vom 29. Juni 2017 (OS 72, 480; ABl 2017-07-21). In Kraft
+seit 1. Januar 2018.
+7 Aufgehoben durch B vom 29. Juni 2017 (OS 72, 480; ABl 2017-07-21). In Kraft
+seit 1. Januar 2018.
 2
 
 4
