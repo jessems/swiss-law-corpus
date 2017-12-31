@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "314.2"
 title: "Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung"
 lang: "fr"
-version: "2014-06-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/314.2/versions/1700/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/314.2/versions/2348/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19465"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application de la loi fédérale sur la procédure pénale applicable a
 
 (LAPPMin)
 
-du 12.11.2009 (état 01.06.2014)
+du 12.11.2009 (état 01.01.2018)
 
 Le Grand Conseil du canton du Valais
 
@@ -62,7 +62,7 @@ ordonne:[^1]
 <sup>1</sup> Le juge des mineurs est en outre compétent pour ordonner:
 
 - a) les mesures de contraintes qui peuvent être ordonnées par le ministère public aux termes du code de procédure pénale suisse;
-- b) la détention provisoire, conformément aux dispositions y afférentes de la loi fédérale sur la procédure pénale applicable aux mineurs. A cet effet, il dispose des établissements appropriés, notamment de la section de détention préventive de Pramont ou, si les conditions sont remplies, de l'établissement concordataire prévu à cet effet;
+- b) \* la détention provisoire, conformément aux dispositions y afférentes de la loi fédérale sur la procédure pénale applicable aux mineurs. A cet effet, il dispose des établissements appropriés, notamment de la section de détention préventive de Pramont, établissement de droit public dirigé par le service dont relève l'application des peines et mesures ou, si les conditions sont remplies, de l'établissement concordataire prévu à cet effet;
 - c) à titre provisionnel, les mesures de protection prévues aux articles 12 à 15 de la loi fédérale régissant la condition pénale des mineurs;
 - d) l'observation au sens de l'article 9 de la loi fédérale régissant la condition pénale des mineurs.
 
@@ -212,12 +212,14 @@ RCV BO/Abl. 49/2009, 26/2010
 | 15.11.2013 | 01.06.2014 | Art. 11 | révisé totalement | BO/Abl. 51/2013, 14/2014 |
 | 15.11.2013 | 01.06.2014 | Titre T1 | introduit | BO/Abl. 51/2013, 14/2014 |
 | 15.11.2013 | 01.06.2014 | Art. T1-1 | introduit | BO/Abl. 51/2013, 14/2014 |
+| 12.05.2016 | 01.01.2018 | Art. 4 al. 1, b) | modifié | BO/Abl. 24/2016, 40/2017 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 12.11.2009 | 01.01.2011 | première version | BO/Abl. 49/2009, 26/2010 |
+| Art. 4 al. 1, b) | 12.05.2016 | 01.01.2018 | modifié | BO/Abl. 24/2016, 40/2017 |
 | Art. 11 | 15.11.2013 | 01.06.2014 | révisé totalement | BO/Abl. 51/2013, 14/2014 |
 | Titre T1 | 15.11.2013 | 01.06.2014 | introduit | BO/Abl. 51/2013, 14/2014 |
 | Art. T1-1 | 15.11.2013 | 01.06.2014 | introduit | BO/Abl. 51/2013, 14/2014 |

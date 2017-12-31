@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "314.2"
 title: "Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2014-06-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/314.2/versions/1700/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/314.2/versions/2348/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19465"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung
 
 (EGJStPO)
 
-vom 12.11.2009 (Stand 01.06.2014)
+vom 12.11.2009 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -62,7 +62,7 @@ verordnet:
 <sup>1</sup> Der Jugendrichter ist zudem zuständig für die Anordnung:
 
 - a) der Zwangsmassnahmen, die nach Schweizerischer Strafprozessordnung von der Staatsanwaltschaft angeordnet werden können;
-- b) der Untersuchungshaft gemäss den einschlägigen Bestimmungen der Schweizerischen Jugendstrafprozessordnung; dazu verfügt er über geeignete Einrichtungen, namentlich über die Abteilung für Untersuchungshaft in Pramont oder, insoweit die Voraussetzungen erfüllt sind, über die zu diesem Zwecke geschaffene Konkordatseinrichtung;
+- b) \* der Untersuchungshaft gemäss den einschlägigen Bestimmungen der Schweizerischen Jugendstrafprozessordnung; dazu verfügt er über geeignete Einrichtungen, namentlich über die Abteilung für Untersuchungshaft in Pramont, die von der Dienststelle, die für Straf- und Massnahmenvollzug zuständig ist, als öffentlich-rechtliche Anstalt geleitet wird, oder, insoweit die Voraussetzungen erfüllt sind, über die hierzu geschaffene Konkordatseinrichtung;
 - c) der vorsorglichen Schutzmassnahmen gemäss den Artikeln 12 bis 15 des Bundesgesetzes über das Jugendstrafrecht;
 - d) der Beobachtung gemäss Artikel 9 des Bundesgesetzes über das Jugendstrafrecht.
 
@@ -212,12 +212,14 @@ CSW BO/Abl. 49/2009, 26/2010
 | 15.11.2013 | 01.06.2014 | Art. 11 | totalrevidiert | BO/Abl. 51/2013, 14/2014 |
 | 15.11.2013 | 01.06.2014 | Titel T1 | eingefügt | BO/Abl. 51/2013, 14/2014 |
 | 15.11.2013 | 01.06.2014 | Art. T1-1 | eingefügt | BO/Abl. 51/2013, 14/2014 |
+| 12.05.2016 | 01.01.2018 | Art. 4 Abs. 1, b) | geändert | BO/Abl. 24/2016, 40/2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 12.11.2009 | 01.01.2011 | Erstfassung | BO/Abl. 49/2009, 26/2010 |
+| Art. 4 Abs. 1, b) | 12.05.2016 | 01.01.2018 | geändert | BO/Abl. 24/2016, 40/2017 |
 | Art. 11 | 15.11.2013 | 01.06.2014 | totalrevidiert | BO/Abl. 51/2013, 14/2014 |
 | Titel T1 | 15.11.2013 | 01.06.2014 | eingefügt | BO/Abl. 51/2013, 14/2014 |
 | Art. T1-1 | 15.11.2013 | 01.06.2014 | eingefügt | BO/Abl. 51/2013, 14/2014 |
