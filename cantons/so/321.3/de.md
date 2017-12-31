@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "321.3"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2017-10-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/4634/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/4650/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16434"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerisch
 
 (EG StPO)
 
-Vom 10.03.2010 (Stand 01.10.2017)
+Vom 10.03.2010 (Stand 01.01.2018)
 
 Der Kantonsrat von Solothurn
 
@@ -222,9 +222,9 @@ beschliesst:
 
 ## 1.11. Vollstreckung der Strafentscheide
 
-###### § 27 Freiheitsstrafen, gemeinnützige Arbeit und Massnahmen (Art. 439 StPO)
+###### § 27 Freiheitsstrafen und Massnahmen (Art. 439 StPO)\*
 
-<sup>1</sup> Für den Vollzug von Freiheitsstrafen, von gemeinnütziger Arbeit und von Massnahmen ist bei Erwachsenen das Departement des Innern zuständig.
+<sup>1</sup> Für den Vollzug von Freiheitsstrafen und von Massnahmen ist bei Erwachsenen das Departement des Innern zuständig.\*
 
 <sup>2</sup> Der Vollzug richtet sich nach dem Justizvollzugsgesetz[^14].\*
 
@@ -309,7 +309,7 @@ beschliesst:
 
 ###### § 38 Begnadigungsbehörde
 
-<sup>1</sup> Durch Begnadigung können alle durch rechtskräftiges Urteil auferlegten Strafen sowie Berufs- und Fahrverbote ganz oder teilweise erlassen oder Strafen in mildere Strafarten umgewandelt werden.
+<sup>1</sup> Durch Begnadigung können alle durch rechtskräftiges Urteil auferlegten Strafen ganz oder teilweise erlassen oder Strafen in mildere Strafarten umgewandelt werden.\*
 
 <sup>2</sup> Das Recht der Begnadigung steht zu:
 
@@ -392,6 +392,9 @@ GS 105, 51
 | 17.05.2017 | 01.10.2017 | § 3 Abs. 1, d) | geändert | GS 2017, 26 |
 | 17.05.2017 | 01.10.2017 | § 3 Abs. 1, e) | eingefügt | GS 2017, 26 |
 | 17.05.2017 | 01.10.2017 | § 9 Abs. 1<sup>quinquies</sup> | eingefügt | GS 2017, 26 |
+| 05.07.2017 | 01.01.2018 | § 27 | Sachüberschrift geändert | GS 2017, 36 |
+| 05.07.2017 | 01.01.2018 | § 27 Abs. 1 | geändert | GS 2017, 36 |
+| 05.07.2017 | 01.01.2018 | § 38 Abs. 1 | geändert | GS 2017, 36 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -417,9 +420,12 @@ GS 105, 51
 | § 21 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 24 Abs. 3 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
 | § 24 Abs. 4 | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
+| § 27 | 05.07.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 36 |
+| § 27 Abs. 1 | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 36 |
 | § 27 Abs. 2 | 13.11.2013 | 01.07.2014 | geändert | GS 2013, 49 |
 | § 31 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 35<sup>bis</sup> | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
+| § 38 Abs. 1 | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 36 |
 
 [^1]: SR 312.0.
 [^2]: BGS 111.1.
