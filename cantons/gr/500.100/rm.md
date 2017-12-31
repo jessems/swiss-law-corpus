@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.100"
 title: "Verordnung über die Gebühren im Gesundheitsbereich"
 lang: "rm"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/45774/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/45779/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8541"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.100
 
 Ordinaziun davart las taxas per il sectur da sanadad
-dals 12-04-2011 (versiun dals 01-04-2017)
+dals 12-04-2011 (versiun dals 01-01-2018)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1) e sin l'art. 75 al. 3 da la
 lescha davart la giurisdicziun administrativa 2), *
@@ -152,10 +152,10 @@ b)
 15 francs davent dal segund bloc per consegna;
 c)
 25 francs per repeter la consegna d'in bloc.
-Art. 6
-Fatgs da sepultura
-1
-Per conceder permissiuns per exhumar baras vegn incassada ina taxa da 300 francs.
+Art. 6 *
+
+…
+
 Art. 7
 Experiments clinics
 1
@@ -168,6 +168,7 @@ sustegnids d'in sponsur pon las taxas vegnir reducidas u relaschadas.
 3
 La taxa che sto vegnir pajada per l'expertisa etica-medicinala sa drizza tenor il
 reglament da la cumissiun chantunala d'etica da Turitg 1). *
+
 1)
 
 www.kek.zh.ch/Internet/gesundheitsdirektion/kek/de/rechtliche_grundlagen.html
@@ -263,6 +264,7 @@ Conclus
 21-03-2017
 21-03-2017
 21-03-2017
+20-06-2017
 
 Entrada en vigur
 01-05-2011
@@ -303,6 +305,7 @@ Entrada en vigur
 01-04-2017
 01-04-2017
 01-04-2017
+01-01-2018
 
 Element
 relasch
@@ -343,6 +346,7 @@ Art. 8 al. 1, d)
 Art. 8 al. 1, e)
 Art. 8 al. 1, f)
 Art. 8 al. 1, g)
+Art. 6
 
 Modificaziun
 emprima versiun
@@ -383,6 +387,7 @@ integraziun
 integraziun
 integraziun
 integraziun
+aboliziun
 
 Publicaziun en la CUL
 2016-012
@@ -404,6 +409,7 @@ Publicaziun en la CUL
 2017-013
 2017-013
 2017-013
+2017-024
 
 5
 
@@ -438,6 +444,7 @@ Art. 4 al. 3
 Art. 5 al. 1
 Art. 5 al. 2
 Art. 5 al. 3
+Art. 6
 Art. 7 al. 3
 Art. 8
 Art. 8 al. 1
@@ -480,6 +487,7 @@ Conclus
 01-07-2014
 01-07-2014
 01-07-2014
+20-06-2017
 21-03-2017
 21-03-2017
 21-03-2017
@@ -520,6 +528,7 @@ Entrada en vigur
 01-08-2014
 01-08-2014
 01-08-2014
+01-01-2018
 01-04-2017
 01-04-2017
 01-04-2017
@@ -560,6 +569,7 @@ integraziun
 midada
 midada
 integraziun
+aboliziun
 integraziun
 midada dal titel
 midada
@@ -582,6 +592,7 @@ Publicaziun en la CUL
 2017-013
 2017-013
 2017-013
+2017-024
 2017-013
 2017-013
 2017-013

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.100"
 title: "Verordnung über die Gebühren im Gesundheitsbereich"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/45774/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/45779/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8541"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.100
 
 Verordnung über die Gebühren im Gesundheitsbereich
-Vom 12. April 2011 (Stand 1. April 2017)
+Vom 12. April 2011 (Stand 1. Januar 2018)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und Art. 75 Abs. 3 des Verwaltungsrechtspflegegesetzes 2) *
 von der Regierung erlassen am 12. April 2011
@@ -133,10 +133,10 @@ b)
 15 Franken ab dem zweiten Block pro Zustellung;
 c)
 25 Franken bei Wiederholung der Zustellung eines Blocks.
-Art. 6
-Bestattungswesen
-1
-Für das Erteilen von Bewilligungen zur Exhumierung von Leichen wird eine Gebühr von 300 Franken erhoben.
+Art. 6 *
+
+…
+
 Art. 7
 Klinische Versuche
 1
@@ -149,7 +149,11 @@ Sponsor unterstützt werden, können die Gebühren herabgesetzt oder erlassen we
 3
 Die für die ethisch-medizinische Begutachtung zu entrichtende Gebühr bestimmt
 sich nach dem Reglement der Kantonalen Ethikkommission Zürich 1). *
-
+Art. 8
+Anpassung von Bewilligungen *
+1
+Für die Anpassung bestehender Bewilligungen wird in folgenden Fällen eine Gebühr von 80 bis 300 Franken erhoben: *
+a) * Übernahme durch eine neue Trägerschaft oder Institution;
 1)
 
 www.kek.zh.ch/Internet/gesundheitsdirektion/kek/de/rechtliche_grundlagen.html
@@ -157,15 +161,15 @@ www.kek.zh.ch/Internet/gesundheitsdirektion/kek/de/rechtliche_grundlagen.html
 3
 
 500.100
-Art. 8
-Anpassung von Bewilligungen *
-1
-Für die Anpassung bestehender Bewilligungen wird in folgenden Fällen eine Gebühr von 80 bis 300 Franken erhoben: *
-a) * Übernahme durch eine neue Trägerschaft oder Institution;
-b) * Namensänderung der Trägerschaft oder Institution;
-c) * Änderung der Trägerschaft oder Institution;
-d) * neue Inhaberin beziehungsweise neuer Inhaber;
-e) * Namensänderung der Bewilligungsinhaberin beziehungsweise des Bewilligungsinhabers;
+b) *
+c) *
+d) *
+e) *
+
+Namensänderung der Trägerschaft oder Institution;
+Änderung der Trägerschaft oder Institution;
+neue Inhaberin beziehungsweise neuer Inhaber;
+Namensänderung der Bewilligungsinhaberin beziehungsweise des Bewilligungsinhabers;
 f) * Wechsel der verantwortlichen oder leitenden Person oder der Konsiliarapothekerin beziehungsweise des Konsiliarapothekers;
 g) * neuer Standort oder Adressänderung.
 Art. 9
@@ -177,10 +181,10 @@ Generalklausel
 1
 Für die in den Artikeln 1 bis 9 dieser Verordnung nicht namentlich aufgeführten
 Bewilligungen, für Verfügungen, für Kontrollen sowie für andere Tätigkeiten und
-Abklärungen richten sich die Verfahrenskosten nach dem Gesetz über die Verwaltungsrechtspflege1).
+Abklärungen richten sich die Verfahrenskosten nach dem Gesetz über die Verwaltungsrechtspflege2).
 Art. 11 *
 
-Änderung von Erlassen2)
+Änderung von Erlassen3)
 
 Art. 12
 Inkrafttreten, Aufhebung bisherigen Rechts
@@ -188,11 +192,11 @@ Inkrafttreten, Aufhebung bisherigen Rechts
 Diese Verordnung tritt am 1. Mai 2011 in Kraft.
 2
 Die Verordnung über die Gebühren im Gesundheitsbereich vom 1. Dezember
-19983) wird aufgehoben.
+19984) wird aufgehoben.
 
-1)
 2)
 3)
+4)
 
 4
 
@@ -242,6 +246,7 @@ Beschluss
 21.03.2017
 21.03.2017
 21.03.2017
+20.06.2017
 
 Inkrafttreten
 01.05.2011
@@ -282,6 +287,7 @@ Inkrafttreten
 01.04.2017
 01.04.2017
 01.04.2017
+01.01.2018
 
 Element
 Erlass
@@ -322,6 +328,7 @@ Art. 8 Abs. 1, d)
 Art. 8 Abs. 1, e)
 Art. 8 Abs. 1, f)
 Art. 8 Abs. 1, g)
+Art. 6
 
 Änderung
 Erstfassung
@@ -362,6 +369,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
 
 AGS Fundstelle
 2016-012
@@ -383,6 +391,7 @@ AGS Fundstelle
 2017-013
 2017-013
 2017-013
+2017-024
 
 5
 
@@ -417,6 +426,7 @@ Art. 4 Abs. 3
 Art. 5 Abs. 1
 Art. 5 Abs. 2
 Art. 5 Abs. 3
+Art. 6
 Art. 7 Abs. 3
 Art. 8
 Art. 8 Abs. 1
@@ -459,6 +469,7 @@ Beschluss
 01.07.2014
 01.07.2014
 01.07.2014
+20.06.2017
 21.03.2017
 21.03.2017
 21.03.2017
@@ -499,6 +510,7 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.01.2018
 01.04.2017
 01.04.2017
 01.04.2017
@@ -539,6 +551,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+aufgehoben
 eingefügt
 Titel geändert
 geändert
@@ -561,6 +574,7 @@ AGS Fundstelle
 2017-013
 2017-013
 2017-013
+2017-024
 2017-013
 2017-013
 2017-013
