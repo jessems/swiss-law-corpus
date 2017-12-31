@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.72"
 title: "Verordnung zum Gesetz über das Halten von Hunden"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/80147/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/237843/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16193"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 614.72
 Verordnung zum Gesetz über das Halten
 von Hunden (Hundeverordnung)
-Vom 6. März 2007 (Stand 1. August 2007)
+Vom 6. März 2007 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf das Gesetz über das Halten von Hunden vom 7. November
@@ -90,7 +90,7 @@ Hunde gemäss Absatz 1, die ohne Bewilligung gehalten werden, werden
 durch den Veterinärdienst bis zum Vorliegen eines Entscheides auf Kosten
 des Halters oder der Halterin vorsorglich entzogen.
 3
-Erfüllt der Halter oder die Halterin die Voraussetzungen gemäss § 4 Absatz 3 des Gesetzes über das Halten von Hunden vom 7. November 20061)
+Erfüllt der Halter oder die Halterin die Voraussetzungen gemäss § 4 Absatz 3 des Gesetzes über das Halten von Hunden vom 7. November 2006 1)
 nicht, wird durch den Veterinärdienst
 a)
 die Bewilligung verweigert oder entzogen und
@@ -104,8 +104,8 @@ Leinenpflicht
 Generelle Leinenpflicht herrscht
 a)
 für alle Hunde
-1.
-im Wald in den Monaten Mai und Juni;
+1.*
+im Wald vom 1. April bis 31. Juli;
 2.
 im von den zuständigen Stellen entsprechend bezeichneten
 öffentlichen Raum;
@@ -158,7 +158,8 @@ Hund, für den die Bewilligung zum Halten ausgestellt werden soll, erbracht werd
 § 7
 Aufhebung bzw. Änderung bisherigen Rechts
 1
-Mit dem Inkrafttreten dieser Verordnung treten alle damit in Widerspruch stehenden Vorschriften ausser Kraft. Insbesondere wird die Vollzugsverordnung zum Gesetz über das Halten von Hunden vom 27. September 19831) aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung treten alle damit in Widerspruch stehenden Vorschriften ausser Kraft. Insbesondere wird die
+Vollzugsverordnung zum Gesetz über das Halten von Hunden vom 27. September 19831) aufgehoben.
 2
 Die Änderungen wurden im entsprechenden Erlass nachgeführt.
 § 8
@@ -173,7 +174,47 @@ Publiziert im Amtsblatt vom 6. Juli 2007.
 1)
 2)
 
-BGS.614.72.
+BGS 614.72.
 BGS 614.71.
 
 3
+
+614.72
+* Änderungstabelle - Nach Beschluss
+Beschluss
+26.09.2017
+
+4
+
+Inkrafttreten
+01.01.2018
+
+Element
+§ 4 Abs. 1, a),
+1.
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 2017, 46
+
+614.72
+* Änderungstabelle - Nach Artikel
+Element
+§ 4 Abs. 1, a),
+1.
+
+Beschluss
+26.09.2017
+
+Inkrafttreten
+01.01.2018
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 2017, 46
+
+5
