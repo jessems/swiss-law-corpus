@@ -4,27 +4,26 @@ sr: "412.101.221.80"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/56"
 title: "Verordnung des SBFI vom 16. Dezember 2011 über die berufliche Grundbildung Boden-Parkettlegerin/Boden-Parkettleger mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/56/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2012-56-20130101-de-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/56/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2012-56-20180101-de-xml-2.xml"
 format: "akn"
 ---
 
 412.101.221.80
 
-Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Boden-Parkettlegerin/Boden-Parkettleger <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
+Verordnung des SBFI<br>über die berufliche Grundbildung <br>Boden-Parkettlegerin/Boden-Parkettleger <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 16. Dezember 2011 (Stand am 1. Januar 2013)
+vom 16. Dezember 2011 (Stand am 1. Januar 2018)
 
 | 51706 | Boden-Parkettlegerin EFZ/Boden-Parkettleger EFZ Poseuse de sol – parquet CFC/Poseur de sol – parquet CFC Posatrice di pavimenti – parquet AFC/ Posatore di pavimenti – parquet AFC |
 |---|---|
-| 51707 | textile und elastische Beläge |
-| 51708 | Parkett |
+| 51707 51708 | textile und elastische Beläge Parkett |
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG) und auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1],<br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-verordnet:
+verordnet:*[^4]*
 
 # 1. Abschnitt: Gegenstand, Fachrichtungen und Dauer
 
@@ -83,11 +82,17 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 5
+###### Art. 5[^5]
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
 <sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
+
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
+
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 # 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 
@@ -134,7 +139,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 9 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
@@ -215,7 +220,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 - a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 20 bis 24 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 2 bis 3 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 30 Minuten.
 - c. Arbeitsaufträge analysieren und Planunterlagen erstellen, im Umfang von 2 bis 3 Stunden. Dieser Qualifikationsbereich wird fachrichtungsspezifisch gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich geprüft.
-- d. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^5] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- d. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -317,8 +322,8 @@ Die Kommission hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 3. August 2001[^6] über die Ausbildung und die Lehrabschlussprüfung des Bodenlegers (textile und elastische Beläge)/der Bodenlegerin (textile und elastische Beläge) und des Bodenlegers (Parkett)/der Bodenlegerin (Parkett);
-- b. der Lehrplan vom 3. August 2001[^7] für den beruflichen Unterricht des Bodenlegers (textile und elastische Beläge)/der Bodenlegerin (textile und elastische Beläge) und des Bodenlegers (Parkett)/der Bodenlegerin (Parkett).
+- a. das Reglement vom 3. August 2001[^8] über die Ausbildung und die Lehrabschlussprüfung des Bodenlegers (textile und elastische Beläge)/der Bodenlegerin (textile und elastische Beläge) und des Bodenlegers (Parkett)/der Bodenlegerin (Parkett);
+- b. der Lehrplan vom 3. August 2001[^9] für den beruflichen Unterricht des Bodenlegers (textile und elastische Beläge)/der Bodenlegerin (textile und elastische Beläge) und des Bodenlegers (Parkett)/der Bodenlegerin (Parkett).
 
 <sup>2</sup> Die Genehmigung des Reglements vom 10. September 2003 über die Einführungskurse für Bodenleger (textile und elastische Beläge)/Bodenlegerin (textile und elastische Beläge) und für Bodenleger (Parkett)/Bodenlegerin (Parkett) wird widerrufen.
 
@@ -334,10 +339,12 @@ Es werden aufgehoben:
 
 <sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 15–21) treten am 1. Januar 2015 in Kraft.
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: SR 412.101.241
-[^5]: SR 412.101.241
-[^6]: BBl 2001 4952
-[^7]: BBl 2001 4952
+[^1]: SR 412.10
+[^2]: SR 412.101
+[^3]: SR 822.115
+[^4]: Fassung gemäss Ziff. I 130 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 130 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: SR 412.101.241
+[^7]: SR 412.101.241
+[^8]: BBl 2001 4952
+[^9]: BBl 2001 4952
