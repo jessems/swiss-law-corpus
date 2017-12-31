@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "132.1"
 title: "Gesetz über den Kantonsrat"
 lang: "de"
-version: "2015-03-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/132.1/versions/925/show_as_json"
+version: "2018-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/132.1/versions/1652/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13595"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Gesetz<br>über den Kantonsrat
 
-(Kantonsratsgesetz)
+(Kantonsratsgesetz, KRG)
 
-vom 21.04.2005 (Stand 01.03.2015)
+vom 21.04.2005 (Stand 01.01.2018)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -298,12 +298,12 @@ beschliesst:
 
 <sup>1</sup> Die Rechtspflegekommission, unter Vorbehalt besonderer gesetzlicher Regelungen:
 
-- a. \* übt die Oberaufsicht über die Rechtspflege (Gerichtsbehörden, Strafuntersuchungsbehörden, Steuerrekurskommission, Betreibungs- und Konkursamt, Schlichtungsbehörde) und den Datenschutz, eingeschlossen Budget und Rechnung, aus;
-- b. \* berät die Anträge zur Wahl der Staatsanwaltschaft und der Steuerrekurskommission vor und bereitet die Wahl der Gerichtspräsidien vor;
+- a. \* übt die Oberaufsicht über die Rechtspflege (Gerichtsbehörden, Strafuntersuchungsbehörden, Steuerrekurskommission, Betreibungs- und Konkursamt, Schlichtungsbehörde), die kantonale Einbürgerungskommission und den Datenschutz, eingeschlossen Budget und Rechnung, aus;
+- b. \* berät die Anträge zur Wahl der kantonalen Einbürgerungskommission, der Staatsanwaltschaft und der Steuerrekurskommission vor und bereitet die Wahl der Gerichtspräsidien vor;
 - c. berät die Erlasse der Gerichtsorganisation und der Rechtspflege vor;
 - d. berät vor oder entscheidet über Begnadigungsgesuche;
 - e. berät vor oder beantwortet Petitionen;
-- f. berät Einbürgerungsgesuche vor;
+- f. \* …
 - g. berät Erläuterungen (authentische Interpretationen) der Kantonsverfassung und Gesetzgebung vor;
 - h. stellt Antrag für die Wahlerwahrung bei Vorliegen von Wahlbeschwerden;
 - i. behandelt Beschwerden, soweit der Kantonsrat in der Gesetzgebung als Beschwerdeinstanz bezeichnet wird, sowie Aufsichtsbeschwerden gegen den Regierungsrat, das Obergericht und das Verwaltungsgericht oder deren Mitglieder;
@@ -653,7 +653,8 @@ geändert durch:
 - Art. 105 des Finanzhaushaltsgesetzes vom 11. März 2010, in Kraft seit 1. Januar 2012 (OGS 2010, 13 und 20),
 - Nachtrag vom 15. März 2012, in Kraft seit 1. Juli 2012 (OGS 2012, 15 und 27),
 - das Gesetz über die Anpassungen aufgrund der Evaluation der Justizreform vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 52 und 2015, 3),
-- Gesetz über die Anpassungen im Anschluss an die Evaluation der Justizreform (Rechtspflegebehörden) vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 54 und 2015, 6)
+- Gesetz über die Anpassungen im Anschluss an die Evaluation der Justizreform (Rechtspflegebehörden) vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 54 und 2015, 6),
+- Nachtrag zum Bürgerrechtsgesetz vom 31. Mai 2017 (OGS 2017, 32), Botschaft und Vorlage des Regierungsrats vom 10. Januar 2017, Kantonsratssitzungen vom 24. März und 31. Mai 2017 (22.17.01), Berichtigung (Referendumsfrist) vom 14. Juni 2017 (OGS 2017, 37), in Kraft seit 1. Januar 2018
 
 OGS 2005, 27
 
@@ -686,6 +687,9 @@ OGS 2005, 27
 | 04.12.2014 | 01.03.2015 | Art. 30 Abs. 1, a. | geändert | OGS 2014, 54 |
 | 04.12.2014 | 01.03.2015 | Art. 30 Abs. 1, b. | geändert | OGS 2014, 54 |
 | 04.12.2014 | 01.03.2015 | Art. 61 Abs. 2 | geändert | OGS 2014, 54 |
+| 31.05.2017 | 01.01.2018 | Art. 30 Abs. 1, a. | geändert | OGS 2017, 32 |
+| 31.05.2017 | 01.01.2018 | Art. 30 Abs. 1, b. | geändert | OGS 2017, 32 |
+| 31.05.2017 | 01.01.2018 | Art. 30 Abs. 1, f. | aufgehoben | OGS 2017, 32 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -703,9 +707,12 @@ OGS 2005, 27
 | Art. 30 Abs. 1, a. | 25.01.2008 | 01.11.2008 | geändert | OGS 2008, 14 |
 | Art. 30 Abs. 1, a. | 11.03.2010 | 01.01.2012 | geändert | OGS 2010, 13 |
 | Art. 30 Abs. 1, a. | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 54 |
+| Art. 30 Abs. 1, a. | 31.05.2017 | 01.01.2018 | geändert | OGS 2017, 32 |
 | Art. 30 Abs. 1, b. | 11.03.2010 | 01.05.2010 | geändert | OGS 2010, 15 |
 | Art. 30 Abs. 1, b. | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
 | Art. 30 Abs. 1, b. | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 54 |
+| Art. 30 Abs. 1, b. | 31.05.2017 | 01.01.2018 | geändert | OGS 2017, 32 |
+| Art. 30 Abs. 1, f. | 31.05.2017 | 01.01.2018 | aufgehoben | OGS 2017, 32 |
 | Art. 49 Abs. 1 | 26.06.2009 | 01.07.2009 | geändert | OGS 2009, 34 |
 | Art. 50 | 26.06.2009 | 01.07.2009 | totalrevidiert | OGS 2009, 34 |
 | Art. 51 | 26.06.2009 | 01.07.2009 | totalrevidiert | OGS 2009, 34 |
