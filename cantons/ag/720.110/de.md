@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "720.110"
 title: "Grossratsverordnung über die Einführung des Grundbuches"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/720.110/versions/1359/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/720.110/versions/2513/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/830"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Grossratsverordnung über die Einführung des Grundbuches
 
-Vom 05.07.1911 (Stand 01.01.2011)
+Vom 05.07.1911 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
-in Ausführung der §§ 154 – 159 des Einführungsgesetzes vom 27. März 1911 zum Schweizerischen Zivilgesetzbuch[^1],
+in Ausführung der §§ 108–113 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 27. Juni 2017[^1], \*
 
 beschliesst:
 
@@ -350,16 +350,18 @@ Bd. 1 S. 641
 | 05.07.1911 | 05.07.1911 | Erlass | Erstfassung | Bd. 1 S. 641 |
 | 23.03.2010 | 01.01.2011 | § 25 Abs. 1 | aufgehoben | 2010/5-08 |
 | 23.03.2010 | 01.01.2011 | § 28 Abs. 3 | aufgehoben | 2010/5-08 |
+| 27.06.2017 | 01.01.2018 | Ingress | geändert | 2017/9-11 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.07.1911 | 05.07.1911 | Erstfassung | Bd. 1 S. 641 |
+| Ingress | 27.06.2017 | 01.01.2018 | geändert | 2017/9-11 |
 | § 25 Abs. 1 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-08 |
 | § 28 Abs. 3 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-08 |
 
-[^1]: SAR 210.100
+[^1]: SAR 210.300
 [^2]: SR 210
 [^3]: Dahingefallen auf Grund der Verordnung über die Zuweisung der bisherigen richterlichen Funktionen der Flurkommissionen an den Zivilrichter vom 23. November 1981, in Kraft seit 1. Januar 1982 (AGS Bd. 10 S. 596).
 [^4]: Aufgehoben; heute gelten das Gesetz über die Grundbuchabgaben vom 7. Mai 1980, in Kraft seit 1. Januar 1981 (SAR 725.100), sowie das Dekret über die Grundbuchgebühren vom 7. Mai 1980, in Kraft seit 1. Januar 1981 (SAR 725.110).
