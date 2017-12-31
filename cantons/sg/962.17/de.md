@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "962.17"
 title: "Verordnung über die Bewährungshilfe"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/962.17/versions/1090/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/962.17/versions/2371/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14018"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Bewährungshilfe
 
-vom 25.05.1993 (Stand 30.10.2007)
+vom 25.05.1993 (Stand 01.01.2018)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -48,6 +48,7 @@ als Verordnung:[^3]
 <sup>1</sup> Die Bewährungshilfe St.Gallen:
 
 - a) übt die vom Richter oder der Vollzugsbehörde angeordnete Bewährungshilfe aus. Sie leistet und vermittelt die dafür erforderliche Sozial- und Fachhilfe;
+- a<sup>bis</sup>)\* sorgt für die Eignungsabklärung, die Erstellung des Vollzugsplans, die psychosoziale Begleitung und die technische Kontrolle beim Vollzug von Freiheitsstrafen in Form der elektronischen Überwachung;
 - b) überwacht die Einhaltung der ambulanten Behandlungen und der Weisungen, wenn sich der Verurteilte in Freiheit befindet;
 - c) sorgt auf Ansuchen des Betroffenen oder der zuständigen Behörde für die soziale Betreuung der erwachsenen Insassen der Gefängnisse;
 - d) sorgt auf Ansuchen der weggewiesenen Person für die Erstberatung nach häuslicher Gewalt;
@@ -131,6 +132,7 @@ nGS 42–146
 | Art. 1 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 2 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 4 | geändert | 42–34 | 12.12.2006 | *keine Angabe* |
+| Art. 4, Abs. 1, a<sup>bis</sup>) | eingefügt | 2018-029 | 06.02.2018 | 01.01.2018 |
 | Art. 5 | geändert | 42–34 | 12.12.2006 | *keine Angabe* |
 | Art. 6 | geändert | 42–34 | 12.12.2006 | *keine Angabe* |
 | Art. 7 | geändert | 42–34 | 12.12.2006 | *keine Angabe* |
@@ -153,6 +155,7 @@ nGS 42–146
 | 30.10.2007 | *keine Angabe* | Art. 1 | geändert | 42–101 |
 | 30.10.2007 | *keine Angabe* | Art. 2 | geändert | 42–101 |
 | 30.10.2007 | *keine Angabe* | Art. 8<sup>bis</sup> | geändert | 42–101 |
+| 06.02.2018 | 01.01.2018 | Art. 4, Abs. 1, a<sup>bis</sup>) | eingefügt | 2018-029 |
 
 [^1]: Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
 [^2]: sGS 962.1.
