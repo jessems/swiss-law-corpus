@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.1"
 title: "Gesetz über die Akten der gerichtlichen Polizei"
 lang: "fr"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/312.1/versions/1439/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/312.1/versions/2645/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19245"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>concernant les dossiers de police judiciaire
 
 (LDPolJ)
 
-du 28.06.1984 (état 01.01.2017)
+du 28.06.1984 (état 01.01.2018)
 
 Le Grand Conseil du canton du Valais
 
@@ -152,11 +152,11 @@ décrète:
 
 <sup>2</sup> Sous la responsabilité du commandant de la police cantonale, des renseignements peuvent être communiqués:
 
-- a) \* au chef du service administratif et juridique du département dont relève la sécurité dans la mesure nécessaire à l'exécution des peines et mesures, à la mise en oeuvre de la probation et à l'instruction des recours en grâce;
+- a) \* au chef du service de l'application des peines et mesures dans la mesure nécessaire à l'exécution des peines et mesures, à la mise en oeuvre de la probation et à l'instruction des recours en grâce;
 - b) \* au chef du service cantonal en charge de la police des étrangers en exécution des prescriptions légales fédérales;
 - c) \* au chef du service cantonal en charge des naturalisations et en exécution des prescriptions légales fédérales;
 - d) \* au chef du service cantonal en charge de la circulation routière dans le cadre de l'admission des personnes à la circulation routière;
-- e) au directeur des établissements pénitentiaires dans le cadre de l'exécution des peines et mesures;
+- e) \* …
 - f) au directeur de la caisse cantonale de compensation en exécution des prescriptions légales fédérales;
 - g) \* au chef du service cantonal en charge des affaires militaires en exécution des prescriptions légales fédérales;
 - h) \* au chef du service du personnel pour l'engagement de candidats à certaines fonctions publiques à déterminer par le règlement et aux conditions fixées par celui-ci;
@@ -321,6 +321,8 @@ RCV RO/AGS 1984 f 23, 205 | d 23, 217
 | 12.03.2015 | 01.01.2016 | Art. 17 al. 2 | modifié | BO/Abl. 14/2015, 40/2015 |
 | 12.06.2015 | 01.01.2016 | Art. 17 al. 1 | modifié | BO/Abl. 14/2015, 40/2015 |
 | 18.12.2015 | 01.01.2017 | Art. 10 al. 2, j) | introduit | BO/Abl. 4/2016, 39/2016 |
+| 12.05.2016 | 01.01.2018 | Art. 10 al. 2, a) | modifié | BO/Abl. 24/2016, 40/2017 |
+| 12.05.2016 | 01.01.2018 | Art. 10 al. 2, e) | abrogé | BO/Abl. 24/2016, 40/2017 |
 
 # Tableau des modifications par disposition
 
@@ -341,9 +343,11 @@ RCV RO/AGS 1984 f 23, 205 | d 23, 217
 | Art. 10 al. 1, g) | 09.10.2003 | 01.02.2004 | introduit | BO/Abl. 43/2003, 5/2004 |
 | Art. 10 al. 2, a) | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 28/2000, 51/2000 |
 | Art. 10 al. 2, a) | 11.02.2009 | 01.01.2011 | modifié | BO/Abl. 13/2009, 26/2010 |
+| Art. 10 al. 2, a) | 12.05.2016 | 01.01.2018 | modifié | BO/Abl. 24/2016, 40/2017 |
 | Art. 10 al. 2, b) | 11.02.2009 | 01.01.2011 | modifié | BO/Abl. 13/2009, 26/2010 |
 | Art. 10 al. 2, c) | 11.02.2009 | 01.01.2011 | modifié | BO/Abl. 13/2009, 26/2010 |
 | Art. 10 al. 2, d) | 11.02.2009 | 01.01.2011 | modifié | BO/Abl. 13/2009, 26/2010 |
+| Art. 10 al. 2, e) | 12.05.2016 | 01.01.2018 | abrogé | BO/Abl. 24/2016, 40/2017 |
 | Art. 10 al. 2, g) | 11.02.2009 | 01.01.2011 | modifié | BO/Abl. 13/2009, 26/2010 |
 | Art. 10 al. 2, h) | 11.02.2009 | 01.01.2011 | modifié | BO/Abl. 13/2009, 26/2010 |
 | Art. 10 al. 2, i) | 11.02.2009 | 01.01.2011 | modifié | BO/Abl. 13/2009, 26/2010 |
