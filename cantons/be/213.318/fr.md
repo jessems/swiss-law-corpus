@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.318"
 title: "Verordnung über die Zusammenarbeit der kommunalen Dienste mit den Kindes- und Erwachsenenschutzbehörden und die Abgeltung der den Gemeinden anfallenden Aufwendungen"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/133356/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/133358/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23764"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordonnance
 sur la collaboration des services communaux avec les autorités de
 protection de l'enfant et de l'adulte et l'indemnisation des communes
 (OCInd)
-du 19.09.2012 (état au 01.01.2017)
+du 19.09.2012 (état au 01.01.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 22, alinéa 4, 35, alinéa 4 et 75 de la loi du 1 er février 2012 sur la
@@ -163,30 +163,30 @@ Le canton indemnise les communes au moyen de forfaits par cas. Les forfaits
 suivants sont versés: *
 a*
 
-2646 francs par personne et par année pour chaque mandat attribué par
+2940 francs par personne et par année pour chaque mandat attribué par
 l’APEA dans le domaine de la protection de l’enfant (art. 3, al. 1, lit. a, c, g,
 h et i);
-b * 1053 francs par personne et par année pour chaque mandat attribué par
+b * 1170 francs par personne et par année pour chaque mandat attribué par
 l’APEA dans le domaine de la protection de l’adulte (art. 3, al. 1, lit. a, d, e,
 f et g);
-c * 3105 francs par année pour la gestion de la curatelle ou de la tutelle d'une
+c * 3450 francs par année pour la gestion de la curatelle ou de la tutelle d'une
 personne mineure (art. 3, al. 1, lit. b);
-d * 2862 francs par année pour la gestion de la curatelle d’une personne
+d * 3180 francs par année pour la gestion de la curatelle d’une personne
 adulte (art. 3, al. 1, lit. b);
-e * 648 francs par année par enfant placé relevant de la compétence du service communal, pour autant que celui-ci accomplisse des tâches prévues
+e * 720 francs par année par enfant placé relevant de la compétence du service communal, pour autant que celui-ci accomplisse des tâches prévues
 à l’article 3, alinéa 1, lettre k ou l;
-f * 432 francs par année pour chaque offre d’accueil familial à la journée surveillée (art. 3, al. 1, lit. m);
-g * 648 francs par année pour la collaboration avec une organisation d’accueil familial de jour accomplissant sur mandat du service communal la
+f * 480 francs par année pour chaque offre d’accueil familial à la journée surveillée (art. 3, al. 1, lit. m);
+g * 720 francs par année pour la collaboration avec une organisation d’accueil familial de jour accomplissant sur mandat du service communal la
 tâche prévue à l’article 3, alinéa 1, lettre m;
-h * 324 francs pour des conseils prodigués à des parents non mariés lors
+h * 360 francs pour des conseils prodigués à des parents non mariés lors
 d'une consultation unique en application de l’article 3, alinéa 1, lettre n;
-i * 600 francs pour la nomination d'un curateur privé ou d'une curatrice privée se voyant attribuer un mandat sur proposition du service communal
+i * 666 francs pour la nomination d'un curateur privé ou d'une curatrice privée se voyant attribuer un mandat sur proposition du service communal
 (forfait unique de recrutement);
-k * 600 francs par année pour chaque curateur privé ou curatrice privée, pour
+k * 666 francs par année pour chaque curateur privé ou curatrice privée, pour
 autant que le service social soit intervenu au moins deux fois pour lui pro diguer des conseils ou lui offrir d’autres prestations de suivi;
-l * 300 francs, si le service communal s’est chargé de la tenue de la comptabilité à la demande du curateur privé ou de la curatrice privée (art. 6, al.
+l * 333 francs, si le service communal s’est chargé de la tenue de la comptabilité à la demande du curateur privé ou de la curatrice privée (art. 6, al.
 2);
-m * 567 francs pour l'accomplissement des tâches prévues à l'article 3, alinéa
+m * 630 francs pour l'accomplissement des tâches prévues à l'article 3, alinéa
 1, lettre o.
 
 5
@@ -318,13 +318,10 @@ Les communes bourgeoises indemnisent les communes pour les dépenses
 engendrées par les tâches qu’elles leur confient.
 2
 
-L’indemnité est calculée selon le travail fourni. Le tarif horaire est de
+L’indemnité est calculée en application de l’article 7. *
 
-a
-
-80 francs pour les tâches accomplies par les assistants sociaux et assistantes sociales,
-b
-65 francs pour les tâches accomplies par le personnel administratif.
+a* …
+b* …
 3
 Les montants sont facturés à l’APEA bourgeoisiale.
 
@@ -364,13 +361,25 @@ Art. T1-1 * Fixation du montant de l'indemnisation pour 2017
 Pour calculer le montant à verser en 2017 conformément à l'article 8, alinéa
 2, l'OM se fonde sur les frais de traitement qui, en vertu de la présente ordonnance, étaient à la charge de la JCE en 2016.
 
+T2 Dispositions transitoires de la modification du 18.10.2017 *
+Art. T2-1 * Péréquation financière et compensation des charges
+1
+Le montant du transfert de charges entre le canton et les communes, de
+l’ordre de 5,9 millions de francs, résultant de l’augmentation des forfaits par cas
+selon l’article 7, alinéa 1 est imputé à la compensation des charges à compter
+de l’entrée en vigueur de la présente modification, conformément à l’article 29b
+de la loi du 27 novembre 2000 sur la péréquation financière et la compensation
+des charges (LPFC)3).
+
 Berne, le 19 septembre 2012
 
 1)
 2)
+3)
 
 RSB 860.111
 ROB 11–132
+RSB 631.1
 
 Au nom du Conseil-exécutif,
 le président: Rickenbacher
@@ -607,6 +616,23 @@ Décision
 19.10.2016
 19.10.2016
 19.10.2016
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
 
 10
 Entrée en vigueur
@@ -616,6 +642,23 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Elément
 
@@ -629,10 +672,44 @@ Art. 13 al. 3
 Art. 14
 Titre T1
 Art. T1-1
+Art. 7 al. 1, a
+Art. 7 al. 1, b
+Art. 7 al. 1, c
+Art. 7 al. 1, d
+Art. 7 al. 1, e
+Art. 7 al. 1, f
+Art. 7 al. 1, g
+Art. 7 al. 1, h
+Art. 7 al. 1, i
+Art. 7 al. 1, k
+Art. 7 al. 1, l
+Art. 7 al. 1, m
+Art. 17 al. 2
+Art. 17 al. 2, a
+Art. 17 al. 2, b
+Titre T2
+Art. T2-1
 
 modifié
 modifié
 modifié
+abrogé
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
 abrogé
 introduit
 introduit
@@ -643,6 +720,23 @@ introduit
 16-062
 16-062
 16-062
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
 
 11
 
@@ -663,16 +757,28 @@ Art. 3 al. 1, o
 Art. 7
 Art. 7 al. 1
 Art. 7 al. 1, a
+Art. 7 al. 1, a
+Art. 7 al. 1, b
 Art. 7 al. 1, b
 Art. 7 al. 1, c
+Art. 7 al. 1, c
+Art. 7 al. 1, d
 Art. 7 al. 1, d
 Art. 7 al. 1, e
+Art. 7 al. 1, e
+Art. 7 al. 1, f
 Art. 7 al. 1, f
 Art. 7 al. 1, g
+Art. 7 al. 1, g
+Art. 7 al. 1, h
 Art. 7 al. 1, h
 Art. 7 al. 1, i
+Art. 7 al. 1, i
+Art. 7 al. 1, k
 Art. 7 al. 1, k
 Art. 7 al. 1, l
+Art. 7 al. 1, l
+Art. 7 al. 1, m
 Art. 7 al. 1, m
 Art. 7 al. 2
 Art. 7 al. 3
@@ -682,18 +788,6 @@ Art. 8
 Art. 8 al. 1
 Art. 8 al. 2
 Art. 8 al. 3
-Art. 8 al. 4
-Art. 9
-Art. 9 al. 1
-Art. 9 al. 2
-Art. 9 al. 3
-Art. 10
-Art. 10 al. 1
-Art. 10 al. 2
-Art. 10 al. 3
-Art. 11
-Art. 12
-Art. 13
 
 19.09.2012
 19.10.2016
@@ -705,29 +799,29 @@ Art. 13
 19.10.2016
 19.10.2016
 19.10.2016
+18.10.2017
 19.10.2016
+18.10.2017
 19.10.2016
+18.10.2017
 19.10.2016
+18.10.2017
 19.10.2016
+18.10.2017
 19.10.2016
+18.10.2017
 19.10.2016
+18.10.2017
 19.10.2016
+18.10.2017
 19.10.2016
+18.10.2017
 19.10.2016
+18.10.2017
 19.10.2016
+18.10.2017
 19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
+18.10.2017
 19.10.2016
 19.10.2016
 19.10.2016
@@ -748,29 +842,29 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
 01.01.2017
+01.01.2018
 01.01.2017
+01.01.2018
 01.01.2017
+01.01.2018
 01.01.2017
+01.01.2018
 01.01.2017
+01.01.2018
 01.01.2017
+01.01.2018
 01.01.2017
+01.01.2018
 01.01.2017
+01.01.2018
 01.01.2017
+01.01.2018
 01.01.2017
+01.01.2018
 01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
+01.01.2018
 01.01.2017
 01.01.2017
 01.01.2017
@@ -797,14 +891,26 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
+modifié
 introduit
+modifié
 introduit
+modifié
 introduit
+modifié
 introduit
+modifié
 introduit
+modifié
 introduit
+modifié
 introduit
+modifié
 introduit
 introduit
 introduit
@@ -813,18 +919,6 @@ titre modifié
 modifié
 modifié
 introduit
-introduit
-titre modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-titre modifié
 
 12-78
 16-062
@@ -836,29 +930,29 @@ titre modifié
 16-062
 16-062
 16-062
+17-051
 16-062
+17-051
 16-062
+17-051
 16-062
+17-051
 16-062
+17-051
 16-062
+17-051
 16-062
+17-051
 16-062
+17-051
 16-062
+17-051
 16-062
+17-051
 16-062
+17-051
 16-062
-16-062
-16-062
-16-062
-16-062
-16-062
-16-062
-16-062
-16-062
-16-062
-16-062
-16-062
-16-062
+17-051
 16-062
 16-062
 16-062
@@ -876,12 +970,29 @@ Elément
 
 Décision
 
+Art. 8 al. 4
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 9 al. 3
+Art. 10
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 11
+Art. 12
+Art. 13
 Art. 13 al. 1
 Art. 13 al. 2
 Art. 13 al. 3
 Art. 14
+Art. 17 al. 2
+Art. 17 al. 2, a
+Art. 17 al. 2, b
 Titre T1
 Art. T1-1
+Titre T2
+Art. T2-1
 
 19.10.2016
 19.10.2016
@@ -889,6 +1000,23 @@ Art. T1-1
 19.10.2016
 19.10.2016
 19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+18.10.2017
+18.10.2017
+18.10.2017
+19.10.2016
+19.10.2016
+18.10.2017
+18.10.2017
 
 Entrée en vigueur
 01.01.2017
@@ -897,15 +1025,49 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2017
+01.01.2017
+01.01.2018
+01.01.2018
 
 Modification
 
 Référence ROB
 
+introduit
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+titre modifié
 modifié
 modifié
 modifié
 abrogé
+modifié
+abrogé
+abrogé
+introduit
+introduit
 introduit
 introduit
 
@@ -915,3 +1077,20 @@ introduit
 16-062
 16-062
 16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+17-051
+17-051
+17-051
+16-062
+16-062
+17-051
+17-051
