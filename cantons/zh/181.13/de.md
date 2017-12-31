@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.13"
 title: "Finanzverordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/181.13-071.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/181.13-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22033"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,7 +16,7 @@ Finanzverordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich
 
 Die Kirchensynode,
 
-nach Einsichtnahme in Antrag und Bericht des Kirchenrates vom 9. September 2009 und der vorberatenden Kommission der Kirchensynode vom 16. Dezember 2009,
+nach Einsichtnahme in den Antrag und Bericht des Kirchenrates vom 9. September 2009 und der vorberatenden Kommission der Kirchensynode vom 16. Dezember 2009,
 
 beschliesst:
 
@@ -24,14 +24,15 @@ beschliesst:
 
 ###### § 1 Gegenstand
 
-Diese Verordnung regelt:
+Diese Verordnung regelt:[^2]
 
 - a. die Grundsätze der Haushaltführung der Kirchgemeinden und der Landeskirche,
 - b. das Controlling und die Berichterstattung der Kirchgemeinden und der Landeskirche,
 - c. die Haushaltkontrolle und die Finanzaufsicht über die Kirchgemeinden,
 - d. die Finanzen der Kirchgemeinden und der Landeskirche,
 - e. den Finanzausgleich,
-- f. die Baubeiträge an die Kirchgemeinden.
+- f. die Beiträge der Landeskirche,
+- g. die Grundlagen betreffend Bau und Bewirtschaftung von Liegenschaften der Kirchgemeinden und der Landeskirche.
 
 ###### § 2 Kirchgemeindeverbände
 
@@ -59,12 +60,12 @@ Kirchgemeindeverbände, die über einen einheitlichen Steuerfuss und einen zentr
 
 <sup>1</sup> Jede Ausgabe der Kirchgemeinden und der Landeskirche bedarf einer Rechtsgrundlage.
 
-<sup>2</sup> Die Rechtsgrundlage kann bestehen in:
+<sup>2</sup> Die Rechtsgrundlage kann bestehen in:[^2]
 
 - a. einem Rechtssatz,
-- b. einem Entscheid der Stimmberechtigten an der Urne, der Kirchgemeindeversammlung oder der Kirchensynode,
+- b. einem Entscheid der Stimmberechtigten an der Urne, der Kirchgemeindeversammlung, des Kirchgemeindeparlaments oder der Kirchensynode,
 - c. einem Beschluss der Kirchenpflege oder des Kirchenrates,
-- d. einem rechtskräftigen Entscheid einer richterlichen Instanz.
+- d. einem rechtskräftigen Rechtsmittelentscheid.
 
 ###### § 6 Haushaltgleichgewicht
 
@@ -78,21 +79,27 @@ Kirchgemeindeverbände, die über einen einheitlichen Steuerfuss und einen zentr
 
 <sup>2</sup> Sie erstellen ihr Budget nach anerkannten Grundsätzen. Sie beachten insbesondere die Grundsätze der Jährlichkeit, Klarheit und Vollständigkeit.
 
-###### § 8 Rechnungslegung
+###### § 8[^2] Rechnungslegung
 
-<sup>1</sup> Die Kirchgemeinden und die Landeskirche folgen in der Rechnungslegung anerkannten Grundsätzen. Der Kirchenrat bezeichnet in der Vollzugsverordnung das anzuwendende Regelwerk und weist Abweichungen davon aus.
+<sup>1</sup> Die Kirchgemeinden und die Landeskirche folgen in der Rechnungslegung den Grundsätzen der Verständlichkeit, der Wesentlichkeit, der Zuverlässigkeit, der Vergleichbarkeit, der Vollständigkeit, der Fortführung und der Bruttoverbuchung.
 
-<sup>2</sup> Die Rechnungslegung folgt den Grundsätzen der Verständlichkeit, der Wesentlichkeit, der Zuverlässigkeit, der Vergleichbarkeit, der Vollständigkeit, der Fortführung und der Bruttoverbuchung. Sie gibt die tatsächliche Vermögens-, Finanz- und Ertragslage wieder.
+<sup>2</sup> Die Rechnung gibt die tatsächliche Vermögens-, Finanz- und Ertragslage wieder. Alle Aufwendungen und Erträge werden in der Periode ihrer Verursachung erfasst.
 
-<sup>3</sup> Alle Aufwendungen und Erträge werden in der Periode ihrer Verursachung erfasst.
+<sup>3</sup> Der Kirchenrat bezeichnet in der Vollzugsverordnung[^3] das anzuwendende Regelwerk
+
+- a. für die Rechnungslegung der Kirchgemeinden,
+- b. für die Rechnungslegung der Zentralkasse,
+- c. für die Gesamtrechnung gemäss § 22.
 
 ###### § 9 Vermögensverwaltung – a. Grundsatz
 
-Die Kirchgemeinden und die Landeskirche verwalten ihr Vermögen langfristig im Blick auf die Erfüllung ihres Auftrags gemäss Kirchenordnung[^2].
+Die Kirchgemeinden und die Landeskirche verwalten ihr Vermögen langfristig im Blick auf die Erfüllung ihres Auftrags gemäss Kirchenordnung[^4].
 
 ###### § 10 b. Verwaltungsvermögen
 
-Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar der Erfüllung kirchlicher Aufgaben dienen.
+<sup>1</sup> Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar der Erfüllung kirchlicher Aufgaben dienen.
+
+<sup>2</sup> Wird das Verwaltungsvermögen vorübergehend nicht für die Erfüllung kirchlicher Aufgaben benötigt, so ist es nach Möglichkeit im Rahmen seiner Zweckbestimmung so zu nutzen, dass sich Erträge erzielen lassen.[^5]
 
 ###### § 11 c. Finanzvermögen
 
@@ -100,13 +107,13 @@ Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar der Erfü
 
 <sup>2</sup> Das Finanzvermögen ist so anzulegen, dass ein Substanzverlust weitgehend ausgeschlossen werden kann.
 
-<sup>3</sup> Der Kirchenrat erlässt Empfehlungen zur Bewirtschaftung des Finanzvermögens. Er berücksichtigt dabei ethische und ökologische Gesichtspunkte. Er achtet auf die Ausgewogenheit von Ertragsmöglichkeiten und Anlagerisiken.
+<sup>3</sup> Das Finanzvermögen ist so zu bewirtschaften, dass sich langfristig Erträge erzielen lassen. Dabei sind soziale, ökonomische und ökologische Gesichtspunkte sowie die Ausgewogenheit von Ertragsmöglichkeiten und Anlagerisiken zu beachten.[^2]
 
 ###### § 12 Verbot der Zweckbindung von Steuern
 
 <sup>1</sup> Die Zuweisung von vorbestimmten festen Anteilen der Kirchensteuern zur Deckung von vorbestimmten einzelnen Ausgaben ist ausgeschlossen.
 
-<sup>2</sup> Vorbehalten bleibt die negative Zweckbindung der Erträge der Kirchensteuern der juristischen Personen gemäss § 25 Abs. 2 des Kirchengesetzes[^3].
+<sup>2</sup> Vorbehalten bleibt die negative Zweckbindung der Erträge der Kirchensteuern der juristischen Personen gemäss § 25 Abs. 2 des Kirchengesetzes[^6].
 
 ###### § 13 Verursacherprinzip
 
@@ -148,13 +155,13 @@ Personen, die besondere Aufwendungen oder Ausgaben verursachen, tragen in der Re
 
 <sup>1</sup> Die Jahresberichte der Kirchgemeinden und der Landeskirche geben Rechenschaft über wichtige Ereignisse und Entwicklungen in den kirchlichen Handlungsfeldern im Berichtsjahr. Sie erstatten Bericht über die Geschäftstätigkeit der Kirchenpflege beziehungsweise des Kirchenrates.
 
-<sup>2</sup> Die Kirchenpflege unterbreitet der Kirchgemeindeversammlung den Jahresbericht der Kirchgemeinde bis Ende Juni des auf das Berichtsjahr folgenden Jahres zur Kenntnisnahme.
+<sup>2</sup> Die Kirchenpflege unterbreitet der Kirchgemeindeversammlung oder dem Kirchgemeindeparlament den Jahresbericht der Kirchgemeinde bis Ende Juni des auf das Berichtsjahr folgenden Jahres zur Kenntnisnahme.[^2]
 
 <sup>3</sup> Der Kirchenrat legt den Jahresbericht der Landeskirche bis Ende September des auf das Berichtsjahr folgenden Jahres der Kirchensynode zur Genehmigung vor.
 
 ###### § 18 Tätigkeitsprogramm – a. Gliederung
 
-<sup>1</sup> Das Tätigkeitsprogramm gemäss § 19 Abs. 3 des Kirchengesetzes[^3] umfasst die Bereiche Bildung, Soziales, Kultur, weitere Tätigkeiten.
+<sup>1</sup> Das Tätigkeitsprogramm gemäss § 19 Abs. 3 des Kirchengesetzes[^6] umfasst die Bereiche Bildung, Soziales, Kultur, weitere Tätigkeiten.
 
 <sup>2</sup> Der Kirchenrat kann die Bereiche unterteilen, sofern die bereichsweise Zusammenfassung der Tätigkeiten gewahrt bleibt. Dies gilt namentlich für die Seelsorge in Institutionen.
 
@@ -173,13 +180,13 @@ Personen, die besondere Aufwendungen oder Ausgaben verursachen, tragen in der Re
 
 ###### § 20 c. Berichterstattung
 
-<sup>1</sup> Die Berichterstattung gemäss § 22 Abs. 1 des Kirchengesetzes[^3] über die Verwendung der Kostenbeiträge des Kantons und über die Wirksamkeit des durchgeführten Tätigkeitsprogramms folgt dessen Gliederung. Sie gibt insbesondere Auskunft über allfällige Abweichungen zwischen beabsichtigter Wirkung und tatsächlichen Auswirkungen der erfassten Tätigkeiten.
+<sup>1</sup> Die Berichterstattung gemäss § 22 Abs. 1 des Kirchengesetzes[^6] über die Verwendung der Kostenbeiträge des Kantons und über die Wirksamkeit des durchgeführten Tätigkeitsprogramms folgt dessen Gliederung. Sie gibt insbesondere Auskunft über allfällige Abweichungen zwischen beabsichtigter Wirkung und tatsächlichen Auswirkungen der erfassten Tätigkeiten.
 
 <sup>2</sup> Der Jahresbericht der Landeskirche nimmt Bezug auf das Tätigkeitsprogramm der laufenden Beitragsperiode und dessen Umsetzung.
 
 ###### § 21 d. Zuständigkeit
 
-<sup>1</sup> Der Kirchenrat bezeichnet die Tätigkeiten der Kirchgemeinden und der Landeskirche mit Bedeutung für die ganze Gesellschaft im Sinn von § 19 Abs. 2 des Kirchengesetzes[^3].
+<sup>1</sup> Der Kirchenrat bezeichnet die Tätigkeiten der Kirchgemeinden und der Landeskirche mit Bedeutung für die ganze Gesellschaft im Sinn von § 19 Abs. 2 des Kirchengesetzes[^6].
 
 <sup>2</sup> Er erstellt das Tätigkeitsprogramm auf die Dauer von sechs Jahren und besorgt die Berichterstattung über die Verwendung der Kostenbeiträge des Kantons. Er reicht sie der zuständigen Direktion des Regierungsrates ein.
 
@@ -189,13 +196,11 @@ Personen, die besondere Aufwendungen oder Ausgaben verursachen, tragen in der Re
 
 <sup>1</sup> Die Gesamtrechnung fasst die wesentlichen Teile der Rechnungen der Kirchgemeinden und der Landeskirche zusammen.
 
-<sup>2</sup> Sie bildet die Grundlage für den Nachweis, dass gemäss § 25 Abs. 2 des Kirchengesetzes[^3] die Erträge der Kirchensteuern der juristischen Personen nicht für kultische Zwecke verwendet werden.
+<sup>2</sup> Sie dient dem Nachweis, dass gemäss § 25 Abs. 2 des Kirchengesetzes[^6] die Erträge der Kirchensteuern der juristischen Personen nicht für kultische Zwecke verwendet werden.[^2]
 
-###### § 23 b. Inhalt
+###### § 23[^2] b. Inhalt
 
-<sup>1</sup> Die Gesamtrechnung fasst die Aufwendungen und Erträge der Kirchgemeinden und der Landeskirche unter Weglassung der Beiträge der Kirchgemeinden an die Zentralkasse, der Leistungen aus dem Finanzausgleichsfonds und der Baubeiträge pauschal zusammen.
-
-<sup>2</sup> Sie gliedert sich nach der Rechnung der Landeskirche.
+Die Gesamtrechnung fasst die Aufwendungen und Erträge der Kirchgemeinden und der Landeskirche unter Weglassung der Beiträge der Kirchgemeinden an die Zentralkasse, der Leistungen aus dem Finanzausgleich und der Beiträge der Landeskirche an die Kirchgemeinden pauschal zusammen.
 
 ###### § 24 c. Zuständigkeit
 
@@ -205,7 +210,7 @@ Personen, die besondere Aufwendungen oder Ausgaben verursachen, tragen in der Re
 
 ###### § 25 Negative Zweckbindung – a. Grundsatz
 
-Die Erträge der Kirchensteuern der juristischen Personen unterliegen gemäss § 25 Abs. 2 des Kirchengesetzes[^3] der negativen Zweckbindung. Sie dürfen nicht für kultische Zwecke verwendet werden.
+Die Erträge der Kirchensteuern der juristischen Personen unterliegen gemäss § 25 Abs. 2 des Kirchengesetzes[^6] der negativen Zweckbindung. Sie dürfen nicht für kultische Zwecke verwendet werden.
 
 ###### § 26 b. Nachweis
 
@@ -233,82 +238,83 @@ Die Kirchgemeinden erheben jährlich bei den Gemeindesteuerämtern die Erträge 
 
 <sup>1</sup> Der Kirchenrat regelt in der Vollzugsverordnung, welche Unterlagen die Kirchgemeinden dem Kirchenrat neben der Jahresrechnung einzureichen haben für
 
-- a. die Erstellung des Tätigkeitsprogramms gemäss § 19 Abs. 3 des Kirchengesetzes[^3],
-- b. die Berichterstattung gemäss § 22 Abs. 1 und § 25 Abs. 2 des Kirchengesetzes[^3].
+- a. die Erstellung des Tätigkeitsprogramms gemäss § 19 Abs. 3 des Kirchengesetzes[^6],
+- b. die Berichterstattung gemäss § 22 Abs. 1 und § 25 Abs. 2 des Kirchengesetzes[^6].
 
 <sup>2</sup> Er bestimmt in der Vollzugsverordnung den Zeitpunkt der Einreichung dieser Unterlagen.
 
 # 4. Abschnitt: Finanzen der Kirchgemeinden
 
-###### § 30 Anwendbares Recht
+###### § 30[^2] Anwendbares Recht
 
-<sup>1</sup> Soweit die Kirchenordnung[^2], diese Verordnung und die Vollzugsbestimmungen des Kirchenrates keine Regelung enthalten, ist das kantonale Recht auf die Kirchgemeinden subsidiär anwendbar.
+Soweit die Kirchenordnung[^4], diese Verordnung und die Vollzugsverordnung[^3] nichts anderes bestimmen, sind das Gemeindegesetz[^7]
 
-<sup>2</sup> Das Handbuch des Rechnungswesens der zürcherischen Gemeinden bildet die Grundlage für die Rechnungslegung der Kirchgemeinden. Vorbehalten bleiben abweichende Regelungen des Kirchenrates.
+und die Gemeindeverordnung[^8] auf die Kirchgemeinden subsidiär anwendbar.
 
 ###### § 31 Steuerfuss
 
 <sup>1</sup> Die Kirchgemeinden legen den Steuerfuss so fest, dass sie bei einem wirtschaftlichen Mitteleinsatz mittelfristig eine ausgeglichene Rechnung erzielen.
 
-<sup>2</sup> Der Steuerfuss kann in halben Prozenten festgelegt werden.
+<sup>2</sup> Ein Aufwandüberschuss darf nur so weit budgetiert werden, als er durch das zweckfreie Eigenkapital gedeckt ist.[^2]
 
 ###### § 32 Finanzierung
 
 <sup>1</sup> Die Kirchgemeinden finanzieren ihre Ausgaben durch:
 
 - a. die Erträge der Kirchensteuer,
-- b. Leistungen aus dem Finanzausgleichsfonds,
-- c. Baubeiträge und projektgebundene Beiträge der Landeskirche,
+- b. [^2] Leistungen aus dem Finanzausgleich,
+- c. [^2] Beiträge der Landeskirche,
 - d. Erträge des Finanzvermögens,
 - e. Schenkungen, Vermächtnisse und andere Zuwendungen sowie Erlöse.
 
-<sup>2</sup> Die Finanzierung der Kirchgemeinden durch Mittel gemäss Abs. 1 lit. e muss mit den Interessen und dem Auftrag der Kirchgemeinden und der Landeskirche gemäss Kirchenordnung[^2] vereinbar sein. Der Kirchenrat entscheidet im Zweifelsfall über die Zulässigkeit einer Finanzierung.
+<sup>2</sup> Die Finanzierung der Kirchgemeinden durch Mittel gemäss Abs. 1 lit. e muss mit den Interessen und dem Auftrag der Kirchgemeinden und der Landeskirche gemäss Kirchenordnung[^4] vereinbar sein. Der Kirchenrat entscheidet im Zweifelsfall über die Zulässigkeit einer Finanzierung.
 
 <sup>3</sup> Erfolgen Schenkungen, Vermächtnisse und andere Zuwendungen ohne Zweckbindung, so kann der Kirchenrat den Kirchgemeinden eine solche im Einzelfall bewilligen. Die Vollzugsverordnung regelt die Einzelheiten.
 
-###### § 33 Kontenplan
+###### § 33[^2] Gliederung des Haushalts
 
-Die Kirchgemeinden verwenden den vom Kirchenrat festgelegten Kontenplan. Sie beachten entsprechende Weisungen des Kirchenrates.
+<sup>1</sup> Die Kirchgemeinden gliedern Budget und Jahresrechnung im Rahmen von § 16 Abs. 1 nach Aufgaben (funktionale Gliederung) und nach einem einheitlichen Kontenrahmen.
 
-###### § 34 Rückstellungen
+<sup>2</sup> Der Kirchenrat legt die funktionale Gliederung und den Kontenrahmen fest. Er berücksichtigt dabei die Anforderungen der Finanzstatistik und stellt die Vergleichbarkeit und Transparenz sicher.
 
-<sup>1</sup> Die Kirchgemeinden können für die Beiträge an die Zentralkasse und an den Finanzausgleichsfonds Rückstellungen bilden.
+###### § 34[^2] Abschreibungen
 
-<sup>2</sup> Der Kirchenrat regelt die Voraussetzungen, die Begrenzung und das Verfahren in der Vollzugsverordnung.
+Der Kirchenrat kann die Abschreibung des Verwaltungsvermögens in der Vollzugsverordnung[^3] abweichend vom Gemeindegesetz[^7] und von der Gemeindeverordnung[^8] regeln.
 
-###### § 35 Haushaltkontrolle
+###### § 35[^2] Haushaltkontrolle
 
-<sup>1</sup> Die Rechnungsprüfungskommission der Kirchgemeinde erfüllt die Aufgaben gemäss Art. 169 der Kirchenordnung[^2].
+<sup>1</sup> Die Rechnungsprüfungskommission nimmt die ihr gemäss Kirchenordnung[^4], Gemeindegesetz[^7] und Kirchgemeindeordnung zugewiesenen Aufgaben wahr. Sie prüft nach finanzpolitischen Gesichtspunkten insbesondere:
 
-<sup>2</sup> Sie besorgt die Prüfung des Finanzhaushalts und des Rechnungswesens der Kirchgemeinde nach finanzpolitischen und finanztechnischen Gesichtspunkten.
+- a. den Finanzhaushalt und das Rechnungswesen der Kirchgemeinde,
+- b. Anträge der Kirchenpflege an die Stimmberechtigten in der Kirchgemeindeversammlung und an der Urne oder an das Kirchgemeindeparlament mit finanziellen Auswirkungen.
 
-<sup>3</sup> Die Kirchgemeinden können eine unabhängige Prüfstelle für die finanztechnische Prüfung einsetzen. Für das Verfahren sind die Bestimmungen der Verordnung über den Gemeindehaushalt[^4] subsidiär anwendbar. Können sich die zuständigen Behörden und Organe nicht einigen, entscheidet die Bezirkskirchenpflege.
+<sup>2</sup> Auf die finanztechnische Prüfung des Finanzhaushalts und des Rechnungswesens der Kirchgemeinden sind die Bestimmungen des Gemeindegesetzes[^7] und der Gemeindeverordnung[^8] subsidiär anwendbar.
 
-<sup>4</sup> Kirchgemeindeverbände gemäss § 2 dieser Verordnung übertragen die finanztechnische Prüfung des Finanzhaushalts und des Rechnungswesens des Verbands einer geeigneten externen Prüfstelle.
+<sup>3</sup> Kirchgemeindeverbände gemäss § 2 übertragen die finanztechnische Prüfung des Finanzhaushalts und des Rechnungswesens des Verbands einer externen Prüfstelle.
 
-<sup>5</sup> Der Kirchenrat kann die finanztechnische Prüfung des Finanzhaushalts und des Rechnungswesens der Kirchgemeinden einer geeigneten externen Prüfstelle übertragen oder selber vornehmen.
+<sup>4</sup> Der Kirchenrat kann die finanztechnische Prüfung des Finanzhaushalts und des Rechnungswesens der Kirchgemeinden einer externen Prüfstelle übertragen.
 
-###### § 36 Aufsicht – a. Bezirkskirchenpflege
+###### § 36[^2] Aufsicht – a. Bezirkskirchenpflege
 
-<sup>1</sup> Die Bezirkskirchenpflegen überwachen im Rahmen ihrer Aufsichtstätigkeit den Finanzhaushalt und das Rechnungswesen der Kirchgemeinden im Bezirk. Sie können diese Aufgabe in Zusammenarbeit mit der vom Kirchenrat gemäss § 38 Abs. 1 dieser Verordnung bezeichneten Stelle wahrnehmen.
+<sup>1</sup> Die Bezirkskirchenpflegen überwachen im Rahmen ihrer Aufsichtstätigkeit den Finanzhaushalt und das Rechnungswesen der Kirchgemeinden im Bezirk. Sie können diese Aufgabe in Zusammenarbeit mit der vom Kirchenrat gemäss § 38 Abs. 1 bezeichneten Stelle wahrnehmen.
 
-<sup>2</sup> Die Kirchgemeinden reichen der Bezirkskirchenpflege zusammen mit der Jahresrechnung die Anträge der Rechnungsprüfungskommission und die diesbezüglichen Beschlüsse der Kirchgemeindeversammlung ein.
+<sup>2</sup> Die Kirchgemeinden reichen der Bezirkskirchenpflege zusammen mit der Jahresrechnung die Anträge der Rechnungsprüfungskommission und die diesbezüglichen Beschlüsse der Kirchgemeindeversammlung oder des Kirchgemeindeparlaments ein.
 
 ###### § 37 b. Kirchenrat
 
-<sup>1</sup> Der Kirchenrat übt gemäss Art. 220 Abs. 2 lit. m der Kirchenordnung[^2] die Oberaufsicht über den Finanzhaushalt und das Rechnungswesen der Kirchgemeinden aus.
+<sup>1</sup> Der Kirchenrat übt gemäss Art. 220 Abs. 2 lit. m der Kirchenordnung[^4] die Oberaufsicht über den Finanzhaushalt und das Rechnungswesen der Kirchgemeinden aus.
 
-<sup>2</sup> Er legt in der Vollzugsverordnung fest, welche Unterlagen die Kirchgemeinden dem Kirchenrat für die Ausübung der Oberaufsicht einzureichen haben.
+<sup>2</sup> Er legt in einer Verordnung fest, welche Unterlagen die Kirchgemeinden dem Kirchenrat für die Ausübung der Oberaufsicht einzureichen haben.[^2]
 
-###### § 38 c. Ausübung
+###### § 38[^2] c. Ausübung
 
-<sup>1</sup> Der Kirchenrat bezeichnet eine Stelle, welche die Bezirkskirchenpflegen bei der Wahrnehmung der Aufgaben gemäss § 36 Abs. 1 dieser Verordnung unterstützt.
+<sup>1</sup> Der Kirchenrat bezeichnet eine Stelle, welche die Bezirkskirchenpflegen bei der Wahrnehmung der Aufgaben gemäss § 36 Abs. 1 unterstützt.
 
-<sup>2</sup> Die Aufsicht über den Finanzhaushalt und das Rechnungswesen der Kirchgemeinden erfolgt anhand der von den Kirchgemeinden eingereichten Unterlagen und periodischer Stichproben.
+<sup>2</sup> Die Aufsicht über den Finanzhaushalt und das Rechnungswesen der Kirchgemeinden erfolgt anhand der von den Kirchgemeinden eingereichten Unterlagen.
 
 <sup>3</sup> Der Kirchenrat kann weiter gehende Prüfungen durch die Bezirkskirchenpflege anordnen oder selber vornehmen.
 
-<sup>4</sup> Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung.
+<sup>4</sup> Der Kirchenrat regelt die Einzelheiten in einer Verordnung.
 
 # 5. Abschnitt: Finanzen der Landeskirche
 
@@ -318,45 +324,48 @@ Die Kirchgemeinden verwenden den vom Kirchenrat festgelegten Kontenplan. Sie bea
 
 <sup>1</sup> Die Landeskirche hat eine Zentralkasse.
 
-<sup>2</sup> Der Landeskirche stehen zur Erfüllung ihrer Aufgaben die Mittel der Zentralkasse und der Fonds der Landeskirche zur Verfügung.
+<sup>2</sup> Der Landeskirche stehen zur Erfüllung ihrer Aufgaben die Mittel der Zentralkasse und der Fonds im Eigenkapital der Landeskirche zur Verfügung.[^2]
 
-###### § 40 Zweck
+###### § 40[^2] Zweck
 
 <sup>1</sup> Zweck der Zentralkasse ist
 
-- a. die Finanzierung der Dienste, Institutionen und Aufgaben der Landeskirche gemäss Kirchenordnung[^2],
+- a. die Finanzierung der Dienste, Institutionen und Aufgaben der Landeskirche gemäss Kirchenordnung[^4],
 - b. die Ausrichtung von Entschädigungen an die Mitglieder der Behörden und Organe der Landeskirche,
 - c. die Finanzierung von Aufgaben der Behörden und Organe der kirchlichen Bezirke,
 - d. die Entlöhnung der Pfarrerinnen und Pfarrer sowie der Angestellten der Landeskirche in den Gesamtkirchlichen Diensten,
-- e. die Ausrichtung von Baubeiträgen und projektgebundenen Beiträgen an die Kirchgemeinden,
+- e. die Ausrichtung von Beiträgen an die Kirchgemeinden,
 - f. die Finanzierung von Aufgaben und die Ausrichtung von Beiträgen an Werke, die im Zusammenhang mit dem Auftrag der Landeskirche stehen.
 
-<sup>2</sup> Für die Fonds der Landeskirche gelten die festgelegten Zweckbestimmungen.
+<sup>2</sup> Für die Fonds der Landeskirche gelten:
+
+- a. bei Fonds im Eigenkapital die vom zuständigen Organ festgelegten Zweckbestimmungen,
+- b. bei Fonds im Fremdkapital die den Stifterinnen und Stiftern zugesicherten oder von diesen festgelegten Zweckbestimmungen.
 
 ###### § 41 Einnahmen
 
 Die Ausgaben der Zentralkasse werden finanziert durch:
 
 - a. Beiträge der Kirchgemeinden,
-- b. Kostenbeiträge gemäss § 19 des Kirchengesetzes[^3] sowie Beiträge des Kantons auf anderer rechtlicher Grundlage,
+- b. Kostenbeiträge gemäss § 19 des Kirchengesetzes[^6] sowie Beiträge des Kantons auf anderer rechtlicher Grundlage,
 - c. Erträge des Finanzvermögens,
-- d. Schenkungen, Vermächtnisse und andere Zuwendungen an die Landeskirche sowie Erlöse.
+- d. [^2] Schenkungen, Vermächtnisse und andere zweckfreie Zuwendungen an die Landeskirche sowie Erlöse.
 
 ###### § 42 Beiträge der Kirchgemeinden – a. Grundsatz
 
 <sup>1</sup> Die Kirchgemeinden entrichten zur Deckung des Ausgabenüberschusses der Landeskirche jährliche Beiträge an die Zentralkasse.
 
-<sup>2</sup> Die Kirchensynode legt den Beitragssatz im Rahmen von Art. 240 Abs. 3 der Kirchenordnung[^2] fest.
+<sup>2</sup> Die Kirchensynode legt den Beitragssatz im Rahmen von Art. 240 Abs. 3 der Kirchenordnung[^4] fest.
 
 ###### § 43 b. Berechnung
 
-<sup>1</sup> Zur Ermittlung des Beitrags einer Kirchgemeinde an die Zentralkasse wird der Netto-Kirchensteuerertrag der Kirchgemeinde durch deren Steuerfuss dividiert und mit dem Beitragssatz gemäss § 42 Abs. 2 dieser Verordnung multipliziert.
+<sup>1</sup> Zur Ermittlung des Beitrags einer Kirchgemeinde an die Zentralkasse wird der Netto-Kirchensteuerertrag der Kirchgemeinde durch deren Steuerfuss dividiert und mit dem Beitragssatz gemäss § 42 Abs. 2 multipliziert.[^2]
 
 <sup>2</sup> Der Beitrag berechnet sich aufgrund der Steuererträge und des Steuerfusses des zurückliegenden Rechnungsjahres.
 
 <sup>3</sup> Der Beitragssatz beträgt höchstens 3,5.
 
-<sup>4</sup> Die Summe der jährlichen Beiträge an die Zentralkasse gemäss § 42 Abs. 1 dieser Verordnung und an den Finanzausgleichsfonds gemäss § 73 Abs. 1 dieser Verordnung darf 37% der Netto-Kirchensteuererträge, welche die Kirchgemeinden im Vorjahr der Beitragsfestsetzung erzielen, nicht übersteigen.
+<sup>4</sup> Die Summe der jährlichen Beiträge an die Zentralkasse gemäss § 42 Abs. 1 und an den Finanzausgleich gemäss § 73 Abs. 1 darf 37% der Netto-Kirchensteuererträge, welche die Kirchgemeinden im Vorjahr der Beitragsfestsetzung erzielen, nicht übersteigen.
 
 ###### § 44 c. Vollzug
 
@@ -370,11 +379,11 @@ Der Kirchenrat regelt in der Vollzugsverordnung:
 
 <sup>1</sup> Der Kirchenrat kann bis zum Betrag von 300 000 Franken im Einzelfall Darlehen aufnehmen. Über Darlehen, die diesen Betrag übersteigen, entscheidet die Kirchensynode.
 
-<sup>2</sup> Der Kirchenrat kann den Fonds der Landeskirche aus der Zentralkasse Darlehen gewähren.
+<sup>2</sup> ...[^9]
 
 ###### § 46 Grundstücke
 
-Der Kirchenrat kann im Rahmen seiner Ausgabenbefugnisse gemäss Art. 221 Abs. 1 der Kirchenordnung[^2]
+Der Kirchenrat kann im Rahmen seiner Ausgabenbefugnisse gemäss Art. 221 Abs. 1 der Kirchenordnung[^4]
 
 Grundstücke erwerben oder veräussern.
 
@@ -390,7 +399,7 @@ Grundstücke erwerben oder veräussern.
 
 ###### § 48 Grundsatz
 
-<sup>1</sup> Der Kirchenrat verwaltet die Zentralkasse und die Fonds der Landeskirche nach Massgabe dieser Verordnung.
+<sup>1</sup> Der Kirchenrat verwaltet die Zentralkasse und die Fonds im Eigenkapital der Landeskirche nach Massgabe dieser Verordnung, der Vollzugsverordnung[^3] und des gemäss § 8 Abs. 3 lit. b anwendbaren Regelwerks.[^2]
 
 <sup>2</sup> Er achtet bei der Vermögensanlage auf eine ausreichende Liquidität der Zentralkasse.
 
@@ -402,52 +411,60 @@ Grundstücke erwerben oder veräussern.
 
 <sup>3</sup> Liegt am 1. Januar kein Budget vor, so ist der Kirchenrat ermächtigt, die für die ordentliche und wirtschaftliche Aufgabenerfüllung unerlässlichen Ausgaben zu tätigen.
 
-###### § 50 b. Nachtragskredit
+###### § 49a[^5] b. Budgetkredit
 
-Der Kirchenrat beantragt der Kirchensynode einen Nachtragskredit, wenn ein Budgetkredit nicht ausreicht und der Nachtragskredit die Ausgabenbefugnisse des Kirchenrates gemäss Art. 221 Abs. 1 der Kirchenordnung[^2] überschreitet.
+<sup>1</sup> Der Budgetkredit ermächtigt den Kirchenrat, die Zentralkasse der Landeskirche für ein bestimmtes Vorhaben bis zum festgelegten Betrag zu belasten.
 
-###### § 51 c. Kreditüberschreitung
+<sup>2</sup> Budgetkredite werden mit der Festsetzung des Budgets bewilligt.
 
-<sup>1</sup> Der Kirchenrat kann eine Kreditüberschreitung bewilligen:
+###### § 50 c. Nachtragskredit
+
+Der Kirchenrat beantragt der Kirchensynode einen Nachtragskredit, wenn ein Budgetkredit nicht ausreicht und der Nachtragskredit die Ausgabenbefugnisse des Kirchenrates gemäss Art. 221 Abs. 1 der Kirchenordnung[^4] überschreitet.
+
+###### § 51 d. Kreditüberschreitung
+
+<sup>1</sup> Der Kirchenrat kann eine Kreditüberschreitung bewilligen:[^2]
 
 - a. bei dringlichen Vorhaben, wenn der Aufschub für die Landeskirche nachteilige Folgen hätte,
 - b. wenn das übergeordnete Recht eine Ausgabe vorschreibt,
-- c. gestützt auf einen rechtskräftigen Entscheid eines Gerichts,
-- d. für Abschreibungen sowie Wertberichtigungen.
+- c. gestützt auf einen rechtskräftigen Rechtsmittelentscheid,
+- d. für Wertberichtigungen.
 
 <sup>2</sup> Die vom Kirchenrat bewilligten Kreditüberschreitungen werden der Kirchensynode in geeigneter Form zur Kenntnis gebracht.
 
-###### § 52 d. Kreditübertragung
+###### § 52 e. Kreditübertragung
 
 <sup>1</sup> Kann ein Vorhaben innerhalb der Rechnungsperiode nicht abgeschlossen werden, so können die im Budget dafür eingestellten, noch nicht beanspruchten Mittel auf die neue Rechnung übertragen werden. Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung.
 
 <sup>2</sup> Übertragene Kredite dürfen nur für das ursprünglich vorgesehene Vorhaben verwendet werden. Wird dieses mit anderen Mitteln finanziert oder nicht weiterverfolgt, verfällt die Kreditübertragung.
 
-###### § 53 Fonds
+###### § 53[^2] Fonds
 
 <sup>1</sup> Die Fonds der Landeskirche sind zweckgebundene Mittel zur Finanzierung bestimmter kirchlicher Aufgaben.
 
-<sup>2</sup> Der Kirchenrat verwaltet die Fonds der Landeskirche gemäss den bestehenden Zweckbestimmungen. Er weist die Fonds der Landeskirche in der Jahresrechnung gesondert aus.
+<sup>2</sup> Der Kirchenrat verwaltet die Fonds der Landeskirche gemäss den bestehenden Zweckbestimmungen. Er weist sie in der Jahresrechnung aus.
 
 <sup>3</sup> Soweit diese Verordnung nichts anderes bestimmt, können Vermögen und Verpflichtungen der Fonds der Landeskirche verzinst werden. Der Kirchenrat entscheidet über die Verzinsung.
-
-<sup>4</sup> Darlehen aus Fonds der Landeskirche dürfen die Hälfte des Fondsvermögens nicht übersteigen. Der Kirchenrat entscheidet über die Verzinsung und Rückzahlung dieser Darlehen.
 
 ## C. Ausgaben
 
 ###### § 54 Grundsatz
 
-<sup>1</sup> Die Ausgabenbefugnisse von Kirchensynode und Kirchenrat richten sich nach der Kirchenordnung[^2] und dieser Verordnung.
+<sup>1</sup> Die Ausgabenbefugnisse von Kirchensynode und Kirchenrat richten sich nach der Kirchenordnung[^4] und dieser Verordnung.
 
 <sup>2</sup> Der Kirchenrat regelt in der Vollzugsverordnung insbesondere die Umschreibung der Ausgaben und die Berechnung der massgebenden Ausgabenhöhe.
 
-###### § 55 Neue und gebundene Ausgaben
+###### § 55[^2] Gebundene und neue Ausgaben
 
-<sup>1</sup> Eine Ausgabe gilt als neu, wenn hinsichtlich ihrer Höhe, des Zeitpunkts ihrer Vornahme oder anderer wesentlicher Umstände eine verhältnismässig grosse Handlungsfreiheit besteht.
+<sup>1</sup> Ausgaben gelten als gebunden, wenn der Kirchenrat durch einen Rechtssatz, durch einen Rechtsmittelentscheid, durch den Entscheid einer Aufsichtsbehörde oder durch frühere Beschlüsse der zuständigen Behörden und Organe zu ihrer Vornahme verpflichtet ist und ihm sachlich, zeitlich und örtlich kein erheblicher Entscheidungsspielraum bleibt.
 
-<sup>2</sup> Ausgaben gelten als gebunden, wenn der Kirchenrat durch übergeordnetes Recht, durch Gerichtsentscheide, durch Beschlüsse der zuständigen Organe und durch frühere Beschlüsse zu ihrer Vornahme verpflichtet ist und ihm sachlich, zeitlich und örtlich kein erheblicher Entscheidungsspielraum bleibt.
+<sup>2</sup> Im Übrigen gelten Ausgaben als neu.
 
-<sup>3</sup> Neue und gebundene Ausgaben für das gleiche Vorhaben werden getrennt bewilligt.
+<sup>3</sup> Neue Ausgaben setzen einen Verpflichtungskredit und einen Budgetkredit voraus.
+
+<sup>4</sup> Gebundene Ausgaben setzen einen Beschluss des Kirchenrates und, soweit die Ausgabe voraussehbar ist, einen Budgetkredit voraus.
+
+<sup>5</sup> Neue und gebundene Ausgaben für das gleiche Vorhaben werden getrennt bewilligt.
 
 ###### § 56 Verpflichtungskredit – a. Begriff
 
@@ -482,7 +499,7 @@ Der Verpflichtungskredit ist die Ermächtigung, für ein bestimmtes Vorhaben und
 
 Wird ein bewilligter Verpflichtungskredit nicht beansprucht, entscheidet über seine Kürzung oder Aufhebung
 
-- a. die Kirchensynode auf Antrag des Kirchenrates, sofern der Betrag der Herabsetzung die Grenze des fakultativen Referendums gemäss Art. 205 Abs. 1 lit. c der Kirchenordnung[^2] übersteigt,
+- a. die Kirchensynode auf Antrag des Kirchenrates, sofern der Betrag der Herabsetzung die Grenze des fakultativen Referendums gemäss Art. 205 Abs. 1 lit. c der Kirchenordnung[^4] übersteigt,
 - b. der Kirchenrat in den übrigen Fällen.
 
 ###### § 61 f. Verwendung und Abrechnung
@@ -497,45 +514,33 @@ Wird ein bewilligter Verpflichtungskredit nicht beansprucht, entscheidet über s
 
 ###### § 62 Elemente
 
-<sup>1</sup> Die Jahresrechnung umfasst:
-
-- a. die Bilanz,
-- b. die Erfolgsrechnung,
-- c. den Eigenkapitalnachweis,
-- d. die Geldflussrechnung unter Einschluss der Investitionsrechnung.
+<sup>1</sup> Die Jahresrechnung umfasst die vom gemäss § 8 Abs. 3 lit. b anwendbaren Regelwerk vorgeschriebenen Bestandteile.[^2]
 
 <sup>2</sup> Die Vermögenswerte werden gegliedert in Finanz- und Verwaltungsvermögen.
 
-###### § 63 Grundsätze – a. Bilanzierung
+###### § 63[^2] Grundsätze – a. Bilanzierung
 
-<sup>1</sup> Vermögensteile werden aktiviert, wenn
+Die Bilanzierung erfolgt nach den Vorschriften des gemäss § 8 Abs. 3 lit. b anwendbaren Regelwerks.
 
-- a. ihre Nutzung zur Erfüllung von Aufgaben der Landeskirche vorgesehen ist oder sie einen künftigen wirtschaftlichen Nutzen hervorbringen und
-- b. ihr Wert verlässlich ermittelt werden kann.
+###### § 64[^2] b. Bewertung
 
-<sup>2</sup> Verpflichtungen werden passiviert, wenn ihr Ursprung in einem Ereignis der Vergangenheit liegt, ein Mittelabfluss zur Erfüllung sicher oder wahrscheinlich ist und dessen Höhe zuverlässig ermittelt werden kann.
+<sup>1</sup> Positionen des Verwaltungsvermögens und des Finanzvermögens werden nach den Vorschriften des gemäss § 8 Abs. 3 lit. b anwendbaren Regelwerks bewertet.
 
-###### § 64 b. Bewertung
+<sup>2</sup> Vermögenswerte sind zum Verkehrswert an Dritte zu veräussern. Bei überwiegendem kirchlichem Interesse kann ein niedrigerer Wert festgelegt werden.
 
-<sup>1</sup> Positionen des Finanzvermögens werden zum Anschaffungswert bilanziert. Der Verkehrswert ist massgebend, wenn er tiefer ist als der Anschaffungswert.
-
-<sup>2</sup> Positionen des Verwaltungsvermögens werden zum Anschaffungswert abzüglich der Abschreibungen bilanziert.
-
-<sup>3</sup> Vermögenswerte sind zum Verkehrswert an Dritte zu veräussern. Bei überwiegendem kirchlichem Interesse kann ein niedrigerer Wert festgelegt werden.
-
-###### § 65 c. Abschreibungen und Wertminderungen
+###### § 65[^2] c. Abschreibungen und Wertminderungen
 
 <sup>1</sup> Die Entwertung des Verwaltungsvermögens wird durch dessen planmässige Abschreibung über die angenommene Nutzungsdauer berücksichtigt.
 
-<sup>2</sup> Der Kirchenrat regelt in der Vollzugsverordnung die angenommenen Nutzungsdauern und die Abschreibungsmethoden. Er überprüft diese periodisch.
+<sup>2</sup> Der Kirchenrat regelt in der Vollzugsverordnung für jede Anlagekategorie die angenommene Nutzungsdauer und die Aktivierungsgrenze.
 
-<sup>3</sup> Ist auf einer Position des Verwaltungsvermögens eine dauernde Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
+<sup>3</sup> Wertminderungen auf Positionen des Verwaltungsvermögens werden nach den Vorschriften des gemäss § 8 Abs. 3 lit. b anwendbaren Regelwerks berichtigt.
 
 ###### § 66 Prüfung
 
 <sup>1</sup> Der Kirchenrat lässt die Jahresrechnungen der Zentralkasse und der Fonds der Landeskirche durch eine fachkundige und unabhängige Revisionsstelle prüfen. Er verabschiedet die geprüften Jahresrechnungen zuhanden der Kirchensynode.
 
-<sup>2</sup> Die Rechnungsprüfungskommission der Kirchensynode erhält den Revisionsbericht vorgängig zur Rechnungsabnahme der Kirchensynode zugestellt.
+<sup>2</sup> Die Finanzkommission der Kirchensynode erhält den Revisionsbericht vorgängig zur Rechnungsabnahme der Kirchensynode zugestellt.[^2]
 
 ## E. Liegenschaften
 
@@ -547,33 +552,27 @@ Der Kirchenrat sorgt für den Unterhalt und die Verwaltung der im Eigentum der L
 
 ## A. Grundlagen
 
-###### § 68 Grundsatz
+###### § 68[^2] Grundsatz
 
-<sup>1</sup> Kirchgemeinden mit überdurchschnittlicher Steuerkraft leisten Beiträge an den Finanzausgleichsfonds.
+<sup>1</sup> Kirchgemeinden mit überdurchschnittlicher Steuerkraft leisten im Rahmen der Steuerkraftabschöpfung Beiträge an den Finanzausgleich.
 
-<sup>2</sup> Leistungen aus dem Finanzausgleichsfonds können an Kirchgemeinden mit ungenügender finanzieller Leistungsfähigkeit ausgerichtet werden.
+<sup>2</sup> Leistungen aus dem Finanzausgleich können an Kirchgemeinden mit ungenügender finanzieller Leistungsfähigkeit ausgerichtet werden.
 
-###### § 69 Finanzausgleichsfonds
+<sup>3</sup> Der Kirchenrat erhebt die Beiträge bei den Kirchgemeinden, verwaltet den Finanzausgleich und bewilligt Leistungen aus diesem.
 
-<sup>1</sup> Die Landeskirche führt einen Finanzausgleichsfonds.
+###### § 69[^9]
 
-<sup>2</sup> Der Finanzausgleichsfonds wird durch die Beiträge der Kirchgemeinden im Rahmen der Steuerkraftabschöpfung gespeist.
-
-<sup>3</sup> Der Kirchenrat erhebt die Beiträge bei den Kirchgemeinden, verwaltet den Finanzausgleichsfonds und bewilligt Leistungen aus diesem.
-
-<sup>4</sup> Der Finanzausgleichsfonds wird nicht verzinst.
-
-###### § 70 Termine
+###### § 70[^2] Termine
 
 <sup>1</sup> Der Kirchenrat regelt in der Vollzugsverordnung insbesondere
 
-- a. den Zeitpunkt der Bekanntgabe der Höhe des Beitrags der Kirchgemeinden an den Finanzausgleichsfonds,
-- b. die Fälligkeit der Beiträge an den Finanzausgleichsfonds,
-- c. den Zeitpunkt, an dem Gesuche um Leistungen aus dem Finanzausgleichsfonds dem Kirchenrat spätestens einzureichen sind,
+- a. den Zeitpunkt der Bekanntgabe der Höhe des Beitrags der Kirchgemeinden an den Finanzausgleich,
+- b. die Fälligkeit der Beiträge an den Finanzausgleich,
+- c. den Zeitpunkt, an dem Gesuche um Leistungen aus dem Finanzausgleich dem Kirchenrat spätestens einzureichen sind,
 - d. den Zeitpunkt des Entscheids über hängige Gesuche,
-- e. den Zeitpunkt der Auszahlung der Leistungen aus dem Finanzausgleichsfonds.
+- e. den Zeitpunkt der Auszahlung der Leistungen aus dem Finanzausgleich.
 
-<sup>2</sup> Fällige Beiträge an den Finanzausgleichsfonds sind binnen zehn Tagen nach Eintritt der Fälligkeit zu überweisen. Im Säumnisfall kann ein vom Kirchenrat festgelegter Verzugszins erhoben werden.
+<sup>2</sup> Fällige Beiträge an den Finanzausgleich sind binnen zehn Tagen nach Eintritt der Fälligkeit zu überweisen. Im Säumnisfall kann ein vom Kirchenrat festgelegter Verzugszins erhoben werden.
 
 ## B. Steuerkraftabschöpfung
 
@@ -583,175 +582,223 @@ Der Kirchenrat sorgt für den Unterhalt und die Verwaltung der im Eigentum der L
 
 <sup>2</sup> Die Steuerkraftabschöpfung schöpft einen Teil der Differenz zwischen der Steuerkraft pro Mitglied einer Kirchgemeinde und dem kantonalen Mittel der Kirchgemeinden ab.
 
-###### § 72 Berechnung – a. Steuerkraft
+###### § 72[^2] Berechnung – a. Steuerkraft
 
-Zur Berechnung der Steuerkraft pro Mitglied einer Kirchgemeinde wird deren Netto-Kirchensteuerertrag gemäss § 44 lit. a dieser Verordnung durch deren Steuerfuss und dieses Ergebnis durch die Zahl der Mitglieder der Kirchgemeinde dividiert.
+Zur Berechnung der Steuerkraft pro Mitglied einer Kirchgemeinde wird deren Netto-Kirchensteuerertrag gemäss § 44 lit. a durch deren Steuerfuss und dieses Ergebnis durch die Zahl der Mitglieder der Kirchgemeinde dividiert.
 
 ###### § 73 b. Abschöpfungsbetrag
 
 <sup>1</sup> Der Betrag der Steuerkraftabschöpfung einer Kirchgemeinde ergibt sich aus der Differenz zwischen ihrer Steuerkraft pro Mitglied und dem kantonalen Mittel der Kirchgemeinden, multipliziert je mit dem Steuerkraftabschöpfungssatz und der Anzahl der Kirchgemeindemitglieder.
 
-<sup>2</sup> Der Kirchenrat legt den Steuerkraftabschöpfungssatz unter Vorbehalt der Genehmigung des Budgets der Landeskirche durch die Kirchensynode so fest, dass der Finanzausgleichsfonds ausgeglichen ist.
+<sup>2</sup> Der Kirchenrat legt den Steuerkraftabschöpfungssatz so fest, dass die Beiträge an den und die Leistungen aus dem Finanzausgleich ausgeglichen sind.[^2]
 
-###### § 74 Kürzung
+###### § 74[^2] Kürzung
 
-<sup>1</sup> Kirchgemeinden, die zur Finanzierung des Beitrags an den Finanzausgleichsfonds einen Steuerfuss erheben müssen, der mehr als einen Prozentpunkt über dem gewogenen kantonalen Mittel der Kirchensteuerfüsse liegt, können den Kirchenrat um eine angemessene Kürzung ihres Beitrags ersuchen.
+<sup>1</sup> Kirchgemeinden, die zur Finanzierung des Beitrags an den Finanzausgleich einen Steuerfuss erheben müssen, der mehr als einen Prozentpunkt über dem gewogenen kantonalen Mittel der Kirchensteuerfüsse liegt, können den Kirchenrat um eine angemessene Kürzung ihres Beitrags ersuchen.
 
-<sup>2</sup> Sie haben glaubhaft zu machen, dass ihr Budget und der sich daraus ergebende Steuerfuss § 4 dieser Verordnung entsprechen. Sie legen ihrem Gesuch die erforderlichen Unterlagen bei, mindestens aber die Jahresrechnung und das Budget. Der Kirchenrat kann weitere Nachweise verlangen.
+<sup>2</sup> Sie haben glaubhaft zu machen, dass ihr Budget und der sich daraus ergebende Steuerfuss § 4 entsprechen. Sie legen ihrem Gesuch die erforderlichen Unterlagen bei, mindestens aber die Jahresrechnung und das Budget. Der Kirchenrat kann weitere Nachweise verlangen.
 
-<sup>3</sup> Auf eine Kürzung des Beitrags an den Finanzausgleichsfonds besteht kein Anspruch. Der Kirchenrat berücksichtigt bei seinem Entscheid insbesondere die finanzielle Situation der gesuchstellenden Kirchgemeinde, des Finanzausgleichsfonds und der Landeskirche.
+<sup>3</sup> Auf eine Kürzung des Beitrags an den Finanzausgleich besteht kein Anspruch. Der Kirchenrat berücksichtigt bei seinem Entscheid insbesondere die finanzielle Situation der gesuchstellenden Kirchgemeinde, des Finanzausgleichs und der Landeskirche.
 
-## C. Leistungen aus dem Finanzausgleichsfonds
+## C. Leistungen aus dem Finanzausgleich[^2]
 
-###### § 75 Bezugsberechtigung
+###### § 75[^2] Bezugsberechtigung
 
-<sup>1</sup> Kirchgemeinden, die einen Steuerfuss benötigen, der drei oder mehr Prozentpunkte über dem gewogenen kantonalen Mittel der Kirchensteuerfüsse liegt, können beim Kirchenrat Leistungen aus dem Finanzausgleichfonds beantragen.
+<sup>1</sup> Kirchgemeinden, die einen Steuerfuss benötigen, der drei oder mehr Prozentpunkte über dem gewogenen kantonalen Mittel der Kirchensteuerfüsse liegt, können beim Kirchenrat Leistungen aus dem Finanzausgleich beantragen.
 
-<sup>2</sup> Sie können Ausgaben, die durch die Leistungen aus dem Finanzausgleichsfonds nicht gedeckt werden, durch einen Steuerfuss finanzieren, der mehr als drei Prozentpunkte über dem gewogenen kantonalen Mittel der Kirchensteuerfüsse liegt.
+<sup>2</sup> Sie können Ausgaben, die durch die Leistungen aus dem Finanzausgleich nicht gedeckt werden, durch einen Steuerfuss finanzieren, der mehr als drei Prozentpunkte über dem gewogenen kantonalen Mittel der Kirchensteuerfüsse liegt.
 
-<sup>3</sup> Das gewogene kantonale Mittel der Kirchensteuerfüsse des laufenden Jahres ist massgebend für die Leistungen aus dem Finanzausgleichsfonds im kommenden Jahr.
+<sup>3</sup> Das gewogene kantonale Mittel der Kirchensteuerfüsse des laufenden Jahres ist massgebend für die Leistungen aus dem Finanzausgleich im kommenden Jahr.
 
 <sup>4</sup> Der Kirchenrat regelt in der Vollzugsverordnung die Berechnung des gewogenen kantonalen Mittels der Kirchensteuerfüsse.
 
-###### § 76 Gesuch
+###### § 76[^2] Gesuch
 
-Die Kirchgemeinden legen ihrem Gesuch um Leistungen aus dem Finanzausgleichsfonds die erforderlichen Unterlagen bei, mindestens aber die Jahresrechnung und das Budget. Der Kirchenrat kann weitere Unterlagen und Nachweise verlangen.
+Die Kirchgemeinden legen ihrem Gesuch um Leistungen aus dem Finanzausgleich die erforderlichen Unterlagen bei, mindestens aber die Jahresrechnung und das Budget. Der Kirchenrat kann weitere Unterlagen und Nachweise verlangen.
 
-###### § 77 Bemessung
+###### § 77[^2] Bemessung
 
-<sup>1</sup> Der Kirchenrat prüft aufgrund der Rechnung des zurückliegenden Rechnungsjahres und des Budgets für das kommende Jahr die budgetierten Erträge und Aufwendungen und legt für jede Kirchgemeinde die Leistungen aus dem Finanzausgleichsfonds für das kommende Jahr fest. Er berücksichtigt dabei vergleichsweise entsprechende Kennzahlen anderer Kirchgemeinden und das Eigenkapital der gesuchstellenden Kirchgemeinde.
+<sup>1</sup> Der Kirchenrat prüft aufgrund der Rechnung des zurückliegenden Rechnungsjahres und des Budgets für das kommende Jahr die budgetierten Erträge und Aufwendungen und legt für jede Kirchgemeinde die Leistungen aus dem Finanzausgleich für das kommende Jahr fest. Er berücksichtigt dabei vergleichsweise entsprechende Kennzahlen anderer Kirchgemeinden und das Eigenkapital der gesuchstellenden Kirchgemeinde.
 
-<sup>2</sup> Kirchgemeinden, die bereits Leistungen aus dem Finanzausgleichsfonds beziehen oder die durch die Schaffung neuer Stellen, durch Bauvorhaben oder durch Inangriffnahme ähnlicher Vorhaben finanzausgleichsberechtigt würden, haben die Zustimmung des Kirchenrates zu solchen Vorhaben vor dem Kreditantrag an die Kirchgemeindeversammlung einzuholen.
+<sup>2</sup> Kirchgemeinden, die bereits Leistungen aus dem Finanzausgleich beziehen oder die durch die Schaffung neuer Stellen, durch Bauvorhaben oder durch Inangriffnahme ähnlicher Vorhaben finanzausgleichsberechtigt würden, haben die Zustimmung des Kirchenrates zu solchen Vorhaben vor dem Kreditantrag an die Kirchgemeindeversammlung oder das Kirchgemeindeparlament einzuholen.
 
-<sup>3</sup> Keine Leistungen aus dem Finanzausgleichsfonds werden ausgerichtet für
+<sup>3</sup> Keine Leistungen aus dem Finanzausgleich werden ausgerichtet für
 
 - a. Einlagen in Spezialfinanzierungen,
-- b. zusätzliche Abschreibungen,
-- c. ausserordentliche Aufwendungen, für die keine Zustimmung des Kirchenrates vorliegt,
-- d. Aufwendungen, die anderweitig finanziert werden können.
+- b. ausserordentliche Aufwendungen, für die keine Zustimmung des Kirchenrates vorliegt,
+- c. Aufwendungen, die anderweitig finanziert werden können.
 
-###### § 78 Rückerstattung
+###### § 78[^2] Rückerstattung
 
-<sup>1</sup> Zeigt sich aufgrund der Jahresrechnung, dass eine Kirchgemeinde die Leistungen aus dem Finanzausgleichsfonds nicht oder nur teilweise ausgeschöpft hat, so verpflichtet der Kirchenrat diese, den nicht beanspruchten Betrag an den Finanzausgleichsfonds zurückzuerstatten.
+<sup>1</sup> Zeigt sich aufgrund der Jahresrechnung, dass eine Kirchgemeinde die Leistungen aus dem Finanzausgleich nicht oder nur teilweise ausgeschöpft hat, so verpflichtet der Kirchenrat diese, den nicht beanspruchten Betrag an den Finanzausgleich zurückzuerstatten.
 
-<sup>2</sup> Der Kirchenrat kann den zurückzuerstattenden Betrag mit künftigen Leistungen aus dem Finanzausgleichsfonds verrechnen. In ausserordentlichen Fällen kann er zwecks Verbesserung der finanziellen Lage der Kirchgemeinde auf eine Rückerstattung verzichten.
+<sup>2</sup> Der Kirchenrat kann den zurückzuerstattenden Betrag mit künftigen Leistungen aus dem Finanzausgleich verrechnen. In ausserordentlichen Fällen kann er zwecks Verbesserung der finanziellen Lage der Kirchgemeinde auf eine Rückerstattung verzichten.
 
-<sup>3</sup> Der Kirchenrat regelt die Einzelheiten der Rückerstattung in der Vollzugsverordnung.
-
-# 7. Abschnitt: Baubeiträge
+# 7. Abschnitt: Beiträge der Landeskirche[^2]
 
 ## A. Grundlagen
 
-###### § 79 Grundsatz
+###### § 79[^2] Begriffe – a. Beiträge
 
-<sup>1</sup> Der Kirchenrat berücksichtigt im Rahmen der Richtlinien gemäss Art. 243 Abs. 3 der Kirchenordnung[^2] für die Bewirtschaftung kirchlicher Liegenschaften und zum Raumbedarf der Kirchgemeinden insbesondere kirchlich-kulturelle Werte, Gesichtspunkte der Nachhaltigkeit und zukünftige Bedürfnisse.
+<sup>1</sup> Beiträge der Landeskirche sind zweckgebundene geldwerte Leistungen für die Erfüllung von Aufgaben im landeskirchlichen Interesse.
 
-<sup>2</sup> Er erhebt periodisch den Raum- und Unterhaltsbedarf der Kirchgemeinden.
+<sup>2</sup> Sie werden als Kostenanteile oder Subventionen ausgerichtet. Sie sind nicht oder nur bedingt rückforderbar.
 
-<sup>3</sup> Er bezeichnet eine Fachstelle, die auf Ersuchen
+###### § 80[^2] b. Kostenanteile
 
-- a. Bauvorhaben der Kirchgemeinden begutachtet und begleitet,
-- b. Kirchgemeinden bei der Bewirtschaftung ihrer Liegenschaften unterstützt.
+<sup>1</sup> Kostenanteile sind Beiträge der Landeskirche, auf die ein Erlass einen Anspruch einräumt und deren Höhe sich aus einem Erlass ergibt.
 
-###### § 80 Zweck
+<sup>2</sup> Kostenanteile sind gebundene Ausgaben.
 
-<sup>1</sup> Der Kirchenrat kann den Kirchgemeinden auf Ersuchen zur Erhaltung für das kirchliche Gemeindeleben wichtiger sowie wertvoller historischer und kultureller Bauten Baubeiträge ausrichten.
+###### § 81[^2] c. Subventionen
 
-<sup>2</sup> Beitragsberechtigte Bauten sind Kirchen, Kirchgemeindehäuser, Pfarrhäuser und Pfarrwohnungen.
+<sup>1</sup> Subventionen sind Beiträge der Landeskirche zur Unterstützung oder Erhaltung von Leistungen im landeskirchlichen Interesse, auf die kein gesetzlicher Anspruch besteht.
 
-###### § 81 Baubeitragsfonds
+<sup>2</sup> Subventionen gelten als gebundene Ausgaben, wenn
 
-<sup>1</sup> Die Landeskirche führt einen Baubeitragsfonds.
+- a. der Subventionszweck und der Höchstsatz durch einen Erlass festgelegt sind,
+- b. sie aus einem in einem Erlass vorgesehenen Rahmenkredit geleistet werden,
+- c. ein Erlass die Bewilligung durch einen Budgetkredit vorsieht und Zusicherung, Abwicklung sowie Auszahlung im gleichen Rechnungsjahr erfolgen.
 
-<sup>2</sup> Der Baubeitragsfonds wird aus den Beiträgen der Kirchgemeinden an die Zentralkasse gespeist.
+###### § 82[^2] Bemessung
 
-<sup>3</sup> Der Kirchenrat verwaltet den Baubeitragsfonds und bewilligt Leistungen aus diesem.
+<sup>1</sup> Beiträge der Landeskirche werden höchstens im Rahmen der bewilligten Kredite nach der finanziellen Leistungsfähigkeit der Beitragsbezügerinnen und -bezüger sowie nach dem Ausmass des landeskirchlichen Interesses ausgerichtet.
 
-<sup>4</sup> Der Baubeitragsfonds wird nicht verzinst.
+<sup>2</sup> Aufwendungen der Beitragsbezügerinnen und -bezüger werden bei der Beitragsbemessung angerechnet, soweit sie nachhaltig sowie für die wirksame, wirtschaftliche und sparsame Aufgabenerfüllung erforderlich sind und den Aufwand der Landeskirche für gleichartige Leistungen nicht übersteigen.
 
-###### § 82 Kreditrahmen
+<sup>3</sup> An Investitionen wird in der Regel ein fester Betrag ausgerichtet.
 
-<sup>1</sup> Die Kirchensynode bewilligt im Rahmen des Budgets jährlich einen Rahmenkredit für Baubeiträge.
+###### § 83[^2] Wiederkehrende Beiträge
 
-<sup>2</sup> Baubeiträge werden höchstens im Umfang des von der Kirchensynode bewilligten Rahmenkredits ausgerichtet.
+<sup>1</sup> Jährlich wiederkehrende Beiträge der Landeskirche werden längstens während dreier Jahre ausgerichtet.
 
-<sup>3</sup> Beitragsgesuche werden zurückgestellt, wenn der Rahmenkredit ausgeschöpft ist.
+<sup>2</sup> Werden Beiträge gemäss Abs. 1 während mehr als drei Jahren ausgerichtet, so werden sie im Budget der Landeskirche gesondert ausgewiesen.
 
-###### § 83 Verfall und Rückforderung
+###### § 84[^2] Verfahren – a. Gesuch
 
-<sup>1</sup> Ein Baubeitrag verfällt, wenn das betreffende Bauvorhaben nicht binnen zweier Jahre, vom Tag der Beitragsbewilligung an gerechnet, begonnen wird.
+<sup>1</sup> Die Ausrichtung von Beiträgen der Landeskirche setzt voraus, dass ein schriftliches Gesuch mit den erforderlichen Unterlagen vorliegt.
 
-<sup>2</sup> Der Kirchenrat verweigert, kürzt oder fordert einen Baubeitrag zurück, wenn dieser nicht seinem Zweck entsprechend verwendet wird oder die Kirchgemeinde Bedingungen oder Auflagen nicht erfüllt.
+<sup>2</sup> Bei befristeter Beitragsberechtigung ist mit dem Gesuch um Verlängerung die Zweckmässigkeit der weiteren Beitragsberechtigung nachzuweisen.
 
-<sup>3</sup> Auf die Rückforderung von Baubeiträgen sind die Bestimmungen des Staatsbeitragsgesetzes[^5] subsidiär anwendbar.
+###### § 85[^2] b. Entscheid
 
-###### § 84 Auskunftspflicht
+<sup>1</sup> Der Entscheid über die Ausrichtung eines Beitrags der Landeskirche hält insbesondere fest:
 
-Kirchgemeinden, die einen Beitrag aus dem Baubeitragsfonds zugesprochen erhalten haben, stellen dem Kirchenrat auf dessen Ersuchen alle für die Überprüfung der Verwendung des Beitrags sowie der Einhaltung von mit diesem verbundenen Auflagen und Bedingungen notwendigen Unterlagen zur Verfügung und erteilen die erforderlichen Auskünfte.
+- a. die Rechtsgrundlage,
+- b. die Berechnungsgrundlagen, die Berechnung, den Höchstbetrag und die Geltungsdauer,
+- c. Bedingungen und Auflagen, namentlich zur bestimmungsgemässen Verwendung des Beitrags und zur Dauer einer Zweckbindung,
+- d. einen entsprechenden Vorbehalt, soweit die Kreditbewilligung noch aussteht.
 
-## B. Verfahren
+<sup>2</sup> Die Ausrichtung eines Beitrags der Landeskirche kann insbesondere davon abhängig gemacht werden, dass
 
-###### § 85 Gesuch
+- a. Gewähr hinsichtlich der Erfüllung von Auflagen und Bedingungen gemäss Abs. 1 lit. c besteht,
+- b. zumutbare Eigenleistungen erbracht werden,
+- c. Beiträge Dritter von den Beitragsbezügerinnen und -bezügern vollumfänglich geltend gemacht werden,
+- d. Kirchgemeinden miteinander zusammenarbeiten, wenn die Erfüllung einer Aufgabe durch mehrere Kirchgemeinden wirksamer oder wirtschaftlicher ist.
 
-<sup>1</sup> Kirchgemeinden, die um einen Beitrag aus dem Baubeitragsfonds ersuchen, unterbreiten Bauvorhaben rechtzeitig vor Baubeginn dem Kirchenrat zur Projektgenehmigung und Beitragszusicherung.
+###### § 86[^2] c. Kürzung und Verweigerung
 
-<sup>2</sup> Das Gesuch umfasst insbesondere Baubeschrieb, Pläne, Kostenvoranschlag, Finanzierungsplan, Kreditbeschluss der Kirchgemeinde und Zeitplan.
+<sup>1</sup> Beiträge der Landeskirche werden gekürzt oder verweigert, wenn
 
-###### § 86 Beitragsberechtigte Kosten
+- a. Auflagen und Bedingungen gemäss § 85 Abs. 1 lit. c und die Voraussetzungen gemäss § 85 Abs. 2 nicht, nicht mehr oder nicht vollständig erfüllt sind,
+- b. sie die Aufwendungen übersteigen.
 
-<sup>1</sup> Der Kirchenrat legt unter Berücksichtigung der Richtlinien gemäss Art. 243 Abs. 3 der Kirchenordnung[^2] für die Bewirtschaftung kirchlicher Liegenschaften und zum Raumbedarf der Kirchgemeinden sowie anhand des Kostenvoranschlags die beitragsberechtigten Kosten fest. Aufwendungen werden angerechnet, soweit sie für die wirksame, wirtschaftliche und sparsame Verwirklichung des Bauvorhabens erforderlich sind.
+<sup>2</sup> Beiträge der Landeskirche werden gekürzt, wenn Beitragsbezügerinnen und -bezüger vor dem Entscheid der zuständigen Stelle ohne deren Ermächtigung finanzielle Verpflichtungen eingegangen sind.
 
-<sup>2</sup> Beitragsberechtigt sind:
+###### § 86a[^5] d. Auszahlung
 
-- a. der Erwerb des Baugrundstücks oder einer Liegenschaft,
-- b. Bauarbeiten einschliesslich Erschliessung und einfache Umgebungsarbeiten,
-- c. gesetzliche Abgaben sowie Bau- und Kapitalzinsen,
-- d. eine zweckentsprechende Einrichtung,
-- e. bei Kirchen und Kirchgemeindehäusern eine massvolle künstlerische Ausschmückung.
+<sup>1</sup> Beiträge der Landeskirche werden ausbezahlt, sobald die Berechnungsgrundlagen vorliegen sowie die Auflagen und Bedingungen gemäss § 85 Abs. 1 lit. c und die Voraussetzungen gemäss § 85 Abs. 2 erfüllt sind. Der Kirchenrat kann für die Auszahlung einen anderen Zeitpunkt festlegen.
 
-<sup>3</sup> Soweit der Erwerb von Grundeigentum beitragsberechtigt ist, werden die tatsächlichen Aufwendungen angerechnet, höchstens aber der Verkehrswert.
+<sup>2</sup> Beiträge der Landeskirche, welche die vom Kirchenrat festgelegten Mindestbeträge nicht erreichen, werden nicht ausbezahlt.
 
-<sup>4</sup> Nicht beitragsberechtigt sind Bauland, Bauteile und Einrichtungen, die ein übliches Mass überschreiten.
+<sup>3</sup> Der Kirchenrat regelt in der Vollzugsverordnung die Teilzahlung von Beiträgen der Landeskirche.
 
-###### § 87 Bedingungen
+###### § 87[^2] Sicherung des Beitragszwecks – a. Zweckbindung
 
-<sup>1</sup> Baubeiträge werden ausgerichtet, wenn
+<sup>1</sup> Die Beiträge der Landeskirche sind ihrem Zweck entsprechend sowie unter Einhaltung der Bedingungen und Auflagen gemäss § 85 Abs. 1 lit. c zu verwenden.
 
-- a. das Bauvorhaben dem Kirchenrat spätestens im Zeitpunkt einer ersten Projektierung angemeldet wird,
-- b. dem Kirchenrat rechtzeitig ein Gesuch um Projektgenehmigung und Beitragszusicherung mit den notwendigen Unterlagen eingereicht wird,
-- c. die Projektgenehmigung und die Beitragszusicherung des Kirchenrates bei Baubeginn vorliegen,
-- d. die beitragsberechtigten Kosten gemäss § 86 dieser Verordnung den vom Kirchenrat in der Vollzugsverordnung festgelegten Betrag erreichen oder übersteigen.
+<sup>2</sup> Die Zweckbindung gemäss § 85 Abs. 1 lit. c dauert längstens 20 Jahre seit der Auszahlung gemäss § 86 a Abs. 1.
 
-<sup>2</sup> Arbeiten, die zur Abwendung drohenden Schadens sofort ausgeführt werden müssen, sind spätestens bei Erteilung des betreffenden Auftrags dem Kirchenrat zu melden. Das Gesuch um Projektgenehmigung und Beitragszusicherung einschliesslich der weiteren Unterlagen gemäss § 85 Abs. 2 dieser Verordnung sind so bald als möglich nachzuliefern.
+###### § 87a[^5] b. Befreiung
 
-<sup>3</sup> Nachträgliche Änderungen des vom Kirchenrat genehmigten Bauvorhabens und Mehrkosten, die 10% der veranschlagten Kosten übersteigen oder auf nachträglich hinzugekommenen Mehrarbeiten beruhen, sind dem Kirchenrat unverzüglich zu melden und zu begründen.
+Der Kirchenrat kann, wenn die Auflagen und Bedingungen gemäss § 85 Abs. 1 lit. c nicht mehr erfüllt sind oder andere wichtige Gründe vorliegen, Zweckänderungen bewilligen oder von einzelnen Auflagen und Bedingungen befreien. Vorbehalten bleibt die Rückforderung ausgerichteter Beiträge.
 
-<sup>4</sup> Baubeiträge können an die Bedingung geknüpft werden, dass bei umfangreicheren Bauten einzelne, für die Kirchgemeinde besonders wichtige Teile zuerst ausgeführt werden.
+###### § 87b[^5] c. Widerruf, Rückforderung, Verjährung
 
-###### § 88 Bemessung
+Die Bestimmungen des Staatsbeitragsgesetzes[^10] sind subsidiär anwendbar auf
 
-<sup>1</sup> Die Baubeiträge betragen bei:
+- a. den Widerruf und die Rückforderung von Beiträgen der Landeskirche, ausgenommen die Rückforderung von Entschuldungsbeiträgen gemäss § 88 b,
+- b. die Verjährung von Ansprüchen auf Beiträge der Landeskirche und auf Rückforderungen.
 
-- a. Kirchen:
-  - 1. Steuerfuss bis 13%: 10% der beitragsberechtigten Kosten,
-  - 2. Steuerfuss über 13%: 20% der beitragsberechtigten Kosten,
-- b. Kirchgemeindehäusern, Pfarrhäusern und Pfarrwohnungen:
-  - 1. Steuerfuss bis 13%: 5% der beitragsberechtigten Kosten,
-  - 2. Steuerfuss über 13%: 15% der beitragsberechtigten Kosten.
+## B. Beiträge an Gemeindezusammenschlüsse[^5]
 
-<sup>2</sup> Der Kirchenrat kann Kirchgemeinden, die Leistungen aus dem Finanzausgleichsfonds beziehen, in besonderen Fällen einen höheren Baubeitrag bewilligen.
+###### § 88[^2] Voraussetzungen
 
-###### § 89 Auszahlung
+Der Zusammenschluss von Kirchgemeinden kann mit Beiträgen unterstützt werden, wenn dadurch eine zweckmässig abgegrenzte Kirchgemeinde entsteht sowie die Interessen der übrigen Kirchgemeinden und der Landeskirche berücksichtigt werden.
 
-Der Kirchenrat regelt die Auszahlung der Baubeiträge in der Vollzugsverordnung.
+###### § 88a[^5] Beiträge an die Projektkosten
 
-# 8. Abschnitt: Schluss- und Übergangsbestimmungen
+Kirchgemeinden kann zur Vorbereitung des Zusammenschlusses ein Beitrag an die Projektkosten ausgerichtet werden.
+
+###### § 88b[^5] Entschuldungsbeitrag
+
+<sup>1</sup> Um gemäss § 6 die Rechnung einer zusammengeschlossenen Kirchgemeinde auszugleichen, kann dieser für am Zusammenschluss beteiligte Kirchgemeinden ein Entschuldungsbeitrag ausgerichtet werden.
+
+<sup>2</sup> Beiträge gemäss Abs. 1 können zurückgefordert werden, wenn die zusammengeschlossene Kirchgemeinde zu neuem Vermögen kommt, namentlich durch die Veräusserung von Liegenschaften. Der Anspruch auf Rückforderung verjährt mit Ablauf von zehn Jahren seit der Auszahlung des Beitrags.
+
+###### § 88c[^5] Ergänzende Bestimmungen
+
+Der Kirchenrat regelt für die Beiträge gemäss §§ 88 a und 88 b Abs. 1 sowie für die Rückzahlung der Beiträge gemäss § 88 b Abs. 2 die Voraussetzungen, die Höhe des Betrags, die anrechenbaren Kosten und das Verfahren in der Vollzugsverordnung.
+
+# 8. Abschnitt: Liegenschaften der Kirchgemeinden und der Landeskirche[^5]
+
+###### § 89[^2] Grundsatz
+
+<sup>1</sup> Die Kirchgemeinden und die Landeskirche berücksichtigen beim Bau, Unterhalt und bei der Nutzung der kirchlichen Liegenschaften insbesondere kirchlich-kulturelle Werte, Gesichtspunkte der Nachhaltigkeit und den ausgewiesenen zukünftigen Bedarf.
+
+<sup>2</sup> Der Kirchenrat erhebt periodisch den Raum- und Unterhaltsbedarf der Kirchgemeinden.
+
+<sup>3</sup> Er kann Fachleute bezeichnen, die auf Ersuchen von Kirchgemeinden
+
+- a. deren Bauvorhaben begutachten und begleiten,
+- b. diese bei der Bewirtschaftung ihrer Liegenschaften unterstützen.
+
+###### § 89a[^5] Immobilienstrategie
+
+<sup>1</sup> Kirchgemeinden, die im Rahmen von Renovationen sowie Um- und Neubauten von kirchlichen Liegenschaften bezogen auf ihre finanziellen Möglichkeiten erhebliche bauliche Investitionen tätigen, legen eine Immobilienstrategie fest.
+
+<sup>2</sup> Aufgabe der Immobilienstrategie ist es insbesondere,
+
+- a. räumliche Möglichkeiten aufzuzeigen, die in der Kirchgemeinde, in den betreffenden politischen Gemeinden und Schulgemeinden sowie in den Nachbargemeinden vorhanden oder geplant sind,
+- b. Bauvorhaben im regionalen Kontext zu beleuchten,
+- c. die sozialverantwortlich und lebensweltlich ausgerichtete Nutzung der kirchlichen Liegenschaften unter Berücksichtigung von möglichen Nutzungs- und Ertragsverbesserungen darzustellen,
+- d. den zu erwartenden Aufwand für den künftigen Unterhalt der kirchlichen Liegenschaften aufzuzeigen.
+
+###### § 89b[^5] Multifunktionalität
+
+Die Kirchgemeinden planen bei Um- und Neubauten Räume in kirchlichen Liegenschaften so, dass sie für verschiedene Zwecke genutzt und mit verhältnismässigem Aufwand anderen Zwecken zugeführt werden können.
+
+###### § 89c[^5] Ökologisches und ökonomisches Bauen
+
+<sup>1</sup> Die Kirchgemeinden und die Landeskirche tragen eine besondere Verantwortung gegenüber der Umwelt sowie für den schonungsvollen und sparsamen Umgang mit den zur Verfügung stehenden Ressourcen.
+
+<sup>2</sup> Sie berücksichtigen bei Renovationen, bei Um- und Neubauten sowie beim Unterhalt und Betrieb von kirchlichen Liegenschaften ökologische und ökonomische Gesichtspunkte.
+
+<sup>3</sup> Sie wenden bei der Auswahl von Materialien und hinsichtlich des Energie- und weiteren Ressourcenverbrauchs die anerkannten Standards an.
+
+###### § 89d[^5] Denkmalpflege
+
+<sup>1</sup> Renovationen und Umbauten von kirchlichen Liegenschaften tragen dem historischen und kulturellen Wert sowie den Möglichkeiten einer zeitgemässen Nutzung der betreffenden Liegenschaft Rechnung.
+
+<sup>2</sup> Die Kirchgemeinden ziehen bei Renovationen und Umbauten von historisch und kulturell wertvollen kirchlichen Liegenschaften die vom Kirchenrat bezeichnete Stelle bei. Der Kirchenrat regelt deren Auftrag.
+
+# 9. Abschnitt: Schluss- und Übergangsbestimmungen[^2]
 
 ###### § 90 Vollzug
 
 <sup>1</sup> Der Kirchenrat sorgt für den rechtsgleichen und einheitlichen Vollzug der Finanzverordnung. Er unterstützt darin die Kirchenpflegen und die Vorstände von Kirchgemeindeverbänden.
 
-<sup>2</sup> Er erlässt die Vollzugsbestimmungen gemäss der Kirchenordnung[^2] und dieser Verordnung.
+<sup>2</sup> Er erlässt die Vollzugsbestimmungen gemäss der Kirchenordnung[^4] und dieser Verordnung.
 
 ###### § 91 Aufhebung bisherigen Rechts
 
@@ -761,17 +808,31 @@ Der Kirchenrat regelt die Auszahlung der Baubeiträge in der Vollzugsverordnung.
 
 ###### § 92 Übergangsbestimmungen
 
-<sup>1</sup> Diese Verordnung ist auf die im Zeitpunkt ihres Inkrafttretens hängigen Gesuche um Leistungen aus dem Finanzausgleichsfonds oder um einen Baubeitrag anwendbar.
+<sup>1</sup> Diese Verordnung ist auf die im Zeitpunkt ihres Inkrafttretens hängigen Gesuche um Leistungen aus dem Finanzausgleich oder um einen Baubeitrag anwendbar.[^2]
 
 <sup>2</sup> Der Kirchenrat erlässt die weiteren Übergangsbestimmungen.
 
 ###### § 93 Inkrafttreten
 
-Der Kirchenrat bestimmt den Zeitpunkt des Inkrafttretens[^6] dieser Verordnung.
+Der Kirchenrat bestimmt den Zeitpunkt des Inkrafttretens[^11] dieser Verordnung.
+
+# Übergangsbestimmungen zur Änderung vom 2. Mai 2017
+
+(OS 72, 578)
+
+- I. Kirchgemeinden, die ihren Steuerfuss in halben Prozenten festgelegt haben, setzen diesen auf Beginn des Jahres, das dem Jahr des Inkrafttretens der Teilrevision der Finanzverordnung vom 2. Mai 2017 folgt, in ganzen Prozenten fest.
+- II. §§ 31 Abs. 2 und 33 sind erstmals auf das Budget anwendbar, das dem Jahr des Inkrafttretens der Teilrevision der Finanzverordnung vom 2. Mai 2017 folgt.
+- III. Beiträge an Gemeindezusammenschlüsse gemäss §§ 88–88 c werden nicht rückwirkend ausgerichtet.
+- IV. Der Anspruch von Kirchgemeinden auf im Zeitpunkt des Inkrafttretens der Teilrevision der Finanzverordnung vom 2. Mai 2017 vom Kirchenrat zugesicherte Baubeiträge bleibt bestehen. §§ 83, 84, 86 und 87 der Finanzverordnung in der Fassung vom 19. Januar 2010 bleiben auf solche Baubeiträge anwendbar.
 
 [^1]: OS 65, 634.
-[^2]: LS 181.10.
-[^3]: LS 180.1.
-[^4]: LS 133.1.
-[^5]: LS 132.2.
-[^6]: Inkrafttreten: 1. Januar 2011.
+[^2]: Fassung gemäss B vom 2. Mai 2017 (OS 72, 578; ABl 2017-05-12). In Kraft seit 1. Januar 2018 (ABl 2017-10-13).
+[^3]: LS 181.131.
+[^4]: LS 181.10.
+[^5]: Eingefügt durch B vom 2. Mai 2017 (OS 72, 578; ABl 2017-05-12). In Kraft seit 1. Januar 2018 (ABl 2017-10-13).
+[^6]: LS 180.1.
+[^7]: LS 131.1.
+[^8]: LS 131.11.
+[^9]: Aufgehoben durch B vom 2. Mai 2017 (OS 72, 578; ABl 2017-05-12). In Kraft seit 1. Januar 2018 (ABl 2017-10-13).
+[^10]: LS 132.2.
+[^11]: Inkrafttreten: 1. Januar 2011.
