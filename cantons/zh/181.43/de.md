@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.43"
 title: "Verordnung über die Aufsicht und die Visitation in den Kirchgemeinden"
 lang: "de"
-version: "2011-07-01"
-source: "https://zh.odat.ch/cc/181.43-073.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/181.43-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23047"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -240,15 +240,13 @@ Die Bezirkskirchenpflege kann zur Beratung aktueller Fragen des Bezirks die Kirc
 
 <sup>4</sup> Übernimmt der Kirchenrat gemäss Abs. 3 die Aufsicht und die Visitation, so informiert er möglichst bald die beteiligten Personen, Behörden und Organe sowie die Bezirkskirchenpflege und die Dekanin oder den Dekan.
 
-###### § 25 Finanzhaushalt und Rechnungswesen
+###### § 25[^7] Finanzhaushalt und Rechnungswesen
 
 <sup>1</sup> Die Aufsicht des Kirchenrates über den Finanzhaushalt und das Rechnungswesen der Kirchgemeinden richtet sich nach der Finanzverordnung[^6].
 
-<sup>2</sup> Der Kirchenrat nimmt Stichproben im Sinn von § 38 Abs. 2 der Finanzverordnung mindestens alle vier Jahre vor. Er kann damit die Bezirkskirchenpflegen beauftragen.
+<sup>2</sup> Der Kirchenrat trifft gegenüber Kirchgemeinden, die durch die Art der Haushalts- und Rechnungsführung ihre Zahlungsfähigkeit gefährden, die notwendigen Massnahmen.
 
-<sup>3</sup> Der Kirchenrat trifft gegenüber Kirchgemeinden, die durch die Art der Haushalts- und Rechnungsführung ihre Zahlungsfähigkeit gefährden, die notwendigen Massnahmen.
-
-<sup>4</sup> Er kann bei unmittelbar drohender oder eingetretener Zahlungsunfähigkeit einer Kirchgemeinde
+<sup>3</sup> Er kann bei unmittelbar drohender oder eingetretener Zahlungsunfähigkeit einer Kirchgemeinde
 
 - a. diese durch allgemeine oder besondere Anweisungen zur Steigerung der Erträge oder Verminderung der Aufwendungen veranlassen und sich zu diesem Zweck die Genehmigung des Budgets und von Ausgabenbeschlüssen vorbehalten,
 - b. unter Vorbehalt der Zuständigkeit der Kirchensynode Bürgschaften gewähren und der Kirchgemeinde die zur Sicherung der Landeskirche oder der Geldgeber notwendigen Auflagen machen.
@@ -289,3 +287,4 @@ Diese Verordnung tritt am 1. Juli 2011 in Kraft.
 [^4]: LS 175.2.
 [^5]: LS 170.1.
 [^6]: LS 181.13.
+[^7]: Fassung gemäss B des Kirchenrates vom 4. Oktober 2017 (OS 72, 603; ABl 2017-10-13). In Kraft seit 1. Januar 2018.
