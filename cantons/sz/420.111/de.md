@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "420.111"
 title: "Energieverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/84882/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/84884/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17204"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Energieverordnung
 (Vom 16. Februar 2010)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 2 des kantonalen Energiegesetzes vom 16. September 2009,2
+gestützt auf § 2 des kantonalen Energiegesetzes vom 16. September 2009, 2
 
 beschliesst:
 
@@ -40,7 +40,6 @@ II. Allgemeine Bestimmungen
 
 Geltungsbereich
 
-1
 Soweit diese Verordnung nichts anderes bestimmt, gilt sie für:
 a) Neubauten, welche beheizt, belüftet, gekühlt oder befeuchtet werden;
 b) Umbauten und Umnutzungen von bestehenden Bauten, welche beheizt,
@@ -52,19 +51,20 @@ wenn diese Massnahmen baurechtlich nicht bewilligungspflichtig sind.
 2
 Anbauten und neubauartige Umbauten, wie Auskernungen und dergleichen,
 gelten als Neubauten.
+1
 
 §3
 
 Ausnahmen
 
-1
 Das Minergie-Zertifikat ersetzt im Baubewilligungsverfahren den Energienachweis.
 2
 Umbauten und Umnutzungen, welche Baukosten von weniger als
 Fr. 250 000.-- verursachen, sind vom Nachweis der energetischen Anforderungen befreit. Diese Summe wird der Entwicklung des Zürcher Baukostenindexes
 (Stand April 2009) angepasst.
+1
 
-SRSZ 1.2.2017
+SRSZ 1.2.2018
 
 1
 
@@ -94,13 +94,13 @@ e) von der Umnutzung betroffen: Ein Bauteil gilt als „von der Umnutzung betrof
 
 Stand der Technik
 
-1
 Die nach dieser Verordnung geforderten Massnahmen sind nach dem Stand der
 Technik zu planen und auszuführen.
 2
 Soweit Gesetz und Verordnung nichts anderes bestimmen, gelten als Stand der
 Technik die Anforderungen und Rechenmethoden der Normen, Richtlinien und
 Empfehlungen der Fachorganisationen gemäss Anhang 1.
+1
 
 III. Anforderungen an den Wärme- und Kälteschutz von Gebäuden
 §7
@@ -116,11 +116,11 @@ Die Einzelanforderungen an die Wärmedämmung der einzelnen Teile der Gebäudeh�
 2
 
 420.111
-3
 Die Systemanforderung in Form eines spezifischen Heizwärmebedarfs richtet
 sich nach Anhang 4.
 4
 Beim Systemnachweis sind die Klimadaten der Klimastationen Zürich MeteoSchweiz oder Luzern zu verwenden.
+3
 
 §8
 
@@ -180,9 +180,11 @@ höchstens 0.15 W/m2K einhalten.
 Gewächshäuser und beheizte Traglufthallen
 
 Für gewerbliche und landwirtschaftliche Gewächshäuser, in denen für die
-Aufzucht, Produktion oder Vermarktung von Pflanzen vorgegebene Wachstumsbedingungen aufrecht erhalten werden müssen, gelten die Anforderungen ge1
+Aufzucht, Produktion oder Vermarktung von Pflanzen vorgegebene Wachstumsbedingungen aufrecht erhalten werden müssen, gelten die Anforderungen ge-
 
-SRSZ 1.2.2017
+1
+
+SRSZ 1.2.2018
 
 3
 
@@ -196,7 +198,6 @@ Für beheizte Traglufthallen gelten die Anforderungen gemäss Empfehlung EN-8
 Befreiungen und Erleichterungen
 a) winterlicher Wärmeschutz
 
-1
 Die Gemeindebehörde kann bei den Anforderungen an den winterlichen Wärmeschutz ganzer Gebäude oder einzelner Gebäudeteile Erleichterungen bewilligen für:
 a) Bauten, die auf weniger als 10°C aktiv beheizt werden, ausgenommen Kühlräume;
 b) Kühlräume, die nicht auf unter 8°C aktiv gekühlt werden;
@@ -206,6 +207,7 @@ Umnutzungen werden von den Anforderungen an die Gebäudehülle gemäss § 7
 befreit, wenn damit keine Erhöhung oder Absenkung der Raumlufttemperaturen
 verbunden ist und somit keine höhere Temperaturdifferenz bei der thermischen
 Gebäudehülle entsteht.
+1
 
 § 15
 
@@ -265,7 +267,6 @@ ist.
 
 b) Wärmedämmung
 
-1
 Folgende neue oder im Rahmen eines Umbaus neu erstellte Installationen
 inklusive Armaturen und Pumpen sind durchgehend mindestens mit den Dämmstärken gemäss Anhang 8 gegen Wärmeverluste zu dämmen:
 a) Verteilleitungen der Heizung in unbeheizten Räumen und im Freien;
@@ -279,6 +280,7 @@ Bei erdverlegten Leitungen dürfen die UR-Werte gemäss Anhang 9 nicht überschr
 3
 Beim Ersatz des Wärmeerzeugers sind frei zugängliche Leitungen den Anforderungen gemäss Absatz 1 anzupassen, soweit es die örtlichen Platzverhältnisse
 zulassen.
+1
 
 § 20
 
@@ -298,7 +300,7 @@ Abwärmenutzung
 
 Im Gebäude anfallende Abwärme, insbesondere jene aus Kälteerzeugung sowie
 aus gewerblichen und industriellen Prozessen, ist zu nutzen, soweit dies technisch, betrieblich und wirtschaftlich tragbar ist.
-SRSZ 1.2.2017
+SRSZ 1.2.2018
 
 5
 
@@ -307,6 +309,7 @@ SRSZ 1.2.2017
 
 Lüftungstechnische Anlagen
 
+1
 Lüftungstechnische Anlagen mit Aussenluft und Fortluft sind mit einer Wärmerückgewinnung auszurüsten, welche einen Temperatur-Änderungsgrad nach dem
 Stand der Technik aufweist.
 2
@@ -342,7 +345,6 @@ Energieverbrauchsrechnung nachgewiesen wird, dass:
 a) kein erhöhter Energieverbrauch auftritt;
 b) mit weniger als 1000 Betriebsstunden pro Jahr zu rechnen ist; oder
 c) sie wegen einzelner räumlicher Hindernisse nicht vermeidbar sind.
-1
 
 § 23
 
@@ -385,7 +387,6 @@ Bauten, für welche nach dem 1. Februar 2001 die Baubewilligung erteilt worden i
 
 b) Abrechnung
 
-1
 Die Kosten für den Wärmeverbrauch (Heizenergie und Warmwasser) sind in
 Bauten und Gebäudegruppen, für die eine Ausrüstungspflicht besteht, zum
 überwiegenden Teil anhand des gemessenen Verbrauchs der einzelnen Nutzeinheiten abzurechnen.
@@ -399,6 +400,7 @@ Für die Verteilung der Kosten sind die im Abrechnungsmodell des Bundesamtes fü
 4
 Bei Flächenheizungen ist für den Bauteil zwischen der Wärmeabgabe und der
 angrenzenden Nutzeinheit ein U-Wert von maximal 0,7 W/m2K einzuhalten.
+1
 
 § 27
 
@@ -429,19 +431,20 @@ Grundsatz
 
 Auf Förderbeiträge nach dieser Verordnung besteht kein Rechtsanspruch.
 Es werden nur solange Förderbeiträge bezahlt, wie Mittel aus der Teilzweckbindung der CO2-Abgabe dem Kanton zur Verfügung stehen.
+
 1
 2
 
-SRSZ 1.2.2017
+SRSZ 1.2.2018
 
 7
 
 420.111
-3
 Die Förderbedingungen basieren auf dem harmonisierten Fördermodell (HFM
 2015) der Kantone.
 4
 Öffentliche Bauten von Bund und Kanton sind nicht förderbeitragsberechtigt.
+3
 
 § 31 4
 
@@ -464,14 +467,15 @@ Der Regierungsrat kann die Gesuchsprüfung Dritten übertragen.
 § 32 5
 
 Beitragsberechtigung
-a) Gebäudehülle
+a) Gebäudehülle und erneuerbare Energien
 
-1
-Beitragsberechtigt sind die Wärmedämmung von Fassade, Dach, Wand und
-Boden gegen Erdreich (HFM 2015, M-01) gemäss Anhang 11.
+Beitragsberechtigt sind Sanierungen mit Einzelmassnahmen (HFM 2015,
+M-01 bis M-08) sowie umfassende Gesamtsanierungen ohne Etappierung
+(HFM 2015, M-12) gemäss Anhang 11.
 2
-Der Aktionsbonus wird nach Massgabe der zur Verfügung stehenden Mittel aus
-der Teilzweckbindung der CO2-Abgabe ausbezahlt.
+Für Sanierungen mit Einzelmassnahmen (HFM 2015, M-02 bis M-08) stehen
+höchstens 15% der jährlichen Mittel zur Verfügung.
+1
 
 § 33 6
 
@@ -479,6 +483,7 @@ b) Energieberatung
 
 Der Kanton fördert die energetische Gebäudeanalyse (Vor-Ort-Energieberatung)
 mit einem Pauschalbeitrag gemäss Anhang 12.
+
 § 34 7
 
 Beitragsbedingungen
@@ -486,28 +491,30 @@ Beitragsbedingungen
 Förderberechtigt sind Gebäude, welche vor dem 1. Januar 2000 rechtskräftig
 bewilligt worden sind.
 2
-Kleinstprojekte mit einem resultierenden Förderbeitrag unter Fr. 3 000.-werden nicht gefördert. Ausgenommen sind Energieberatungen.
+Kleinstprojekte mit einem resultierenden Förderbeitrag unter Fr. 3000.-- werden nicht gefördert. Ausgenommen sind Energieberatungen und Beiträge an
+Luft/Wasser-Wärmepumpen.
 3
 Vermieter sind zur Weitergabe der durch die Förderbeiträge erzielten Reduktion
 der Liegenschaftskosten infolge Ermässigung der Investitionskosten an die Mieterschaft verpflichtet.
 1
+
+8
+
+420.111
 
 VI. Schlussbestimmungen
 § 35
 
 Private Kontrolle
 
-1
 Für den Beizug von Privaten zur Kontrolle der baulichen Anforderungen an eine
 sparsame und rationelle Energienutzung gilt die Interkantonale Vereinbarung
-
-8
-
-420.111
 vom 16. Februar 2010 über den Vollzug der privaten Kontrolle im Energiebereich.
 2
 Das Baudepartement bestellt die Vertretung des Kantons in der Steuerungskommission und nimmt alle innerkantonalen Aufgaben im Zusammenhang mit
 dieser Vereinbarung wahr.
+1
+
 § 36
 
 Übergangsbestimmung
@@ -523,11 +530,11 @@ Anlagen vom 1. April 2003 8 wird aufgehoben.
 
 Inkrafttreten
 
-1
 Diese Verordnung wird mit den Anhängen im Amtsblatt veröffentlicht und in
 die Gesetzsammlung aufgenommen.
 2
 Sie tritt am 1. April 2010 in Kraft. 9
+1
 
 Anhang 1
 
@@ -538,10 +545,8 @@ SIA-Norm 380/1
 SIA-Norm 382/1
 SIA-Norm 384/1
 SIA-Norm 384.201
-SIA-Merkblatt 2024
-SIA-Merkblatt 2028
 
-SRSZ 1.2.2017
+SRSZ 1.2.2018
 
 Wärme- und Feuchteschutz im
 Hochbau
@@ -550,22 +555,28 @@ Lüftungs- und Klimaanlagen – Allgemeine Grundlagen und Anforderungen
 Heizungsanlagen in Gebäuden –
 Grundlagen und Anforderungen
 Heizungsanlagen in Gebäuden –
-Verfahren zur Berechnung der NormHeizlast
-Standard-Nutzungsbedingungen für
-Energie- und Gebäudetechnik
-Klimadaten für Bauphysik, Energieund Gebäudetechnik
 
 Ausgabe 1999
 Ausgabe 2009
 Ausgabe 2007
 Ausgabe 2009
 Ausgabe 2003
-Ausgabe 2007
-Ausgabe 2009
 
 9
 
 420.111
+
+SIA-Merkblatt 2024
+SIA-Merkblatt 2028
+
+Verfahren zur Berechnung der NormHeizlast
+Standard-Nutzungsbedingungen für
+Energie- und Gebäudetechnik
+Klimadaten für Bauphysik, Energieund Gebäudetechnik
+
+Ausgabe 2007
+Ausgabe 2009
+
 Anhang 2
 
 U-Wert-Grenzwerte bei Neubauten gemäss § 7 Abs. 3
@@ -661,15 +672,6 @@ durch Wände, Böden oder Decken
 
 0,20
 
-Typ 3: Unterbrechung der Wärmedämmschicht an
-horizontalen oder vertikalen Gebäudekanten
-
-0,20
-
-Typ 5: Fensteranschlag
-
-0,10
-
 opake Bauteile
 Dach, Decke,
 Wand, Boden
@@ -680,8 +682,20 @@ und Türen
 Fenster mit vorgelagerten
 Heizkörpern
 Tore (Türen grösser als
-6 m2 )
+6 m2)
 Storenkasten
+
+10
+
+420.111
+Typ 3: Unterbrechung der Wärmedämmschicht an
+horizontalen oder vertikalen Gebäudekanten
+
+0,20
+
+Typ 5: Fensteranschlag
+
+0,10
 
 Punktbezogener Wärmedurchgangskoeffizient χ
 
@@ -692,9 +706,6 @@ Punktuelle Durchdringung der Wärmedämmung
 
 0,30
 
-10
-
-420.111
 Anhang 3
 
 U-Wert-Grenzwerte bei Umbauten und Umnutzungen gemäss § 7 Abs. 3
@@ -702,10 +713,8 @@ Grenzwerte Uli in W/(m2K)
 Bauteil gegen Bauteil
 
 Aussenklima oder
-weniger als 2 m im
+unbeheizte Räuweniger als 2 m im me oder mehr als
 Erdreich
-
-unbeheizte Räume oder mehr als
 2 m im Erdreich
 
 opake Bauteile
@@ -751,23 +760,33 @@ Anhang 4
 Grenzwerte für den Heizwärmebedarf von Neubauten, Umbauten und Umnutzungen gemäss § 7 Abs. 4
 Grenzwerte für
 Neubauten
+Gebäudekategorie
+I
+II
+
+Wohnen MFH
+Wohnen EFH
+
+SRSZ 1.2.2018
+
+Qh,li0
+MJ/m2
+55
+65
+
+∆Qh,li
+MJ/m2
+65
+65
 
 Grenzwerte für Umbauten und
 Umnutzungen
-
-Qh,li0
-∆Qh,li
 Qh,li_Umbauten/Umnutzungen
-MJ/m2 MJ/m2
 MJ/m2
-I
-Wohnen MFH
-55
-65
-II
-Wohnen EFH
-65
-65
+
+11
+
+420.111
 III
 Verwaltung
 65
@@ -809,13 +828,6 @@ Hallenbäder
 70
 90
 Grenzwerte für den Heizwärmebedarf pro Jahr (bei 8,5°C Jahresmitteltemperatur)
-Gebäudekategorie
-
-SRSZ 1.2.2017
-
-11
-
-420.111
 Der Systemnachweis für Umbauten oder Umnutzungen hat alle Räume zu
 umfassen, die Bauteile aufweisen, die vom Umbau oder von der Umnutzung betroffen werden. Die vom Umbau oder der Umnutzung nicht betroffenen Räume
 können ebenfalls in den Systemnachweis einbezogen werden. Der Heizwärmebedarf darf dabei den in früher erteilten Baubewilligungen, direkt oder
@@ -840,7 +852,12 @@ Fenster ≤ 1,0 W/m2K.
 - U-Wert opake Bauteile gegen aussen ≤ 0,15 W/m2K und U-Wert
 Fenster ≤ 1,0 W/m2K;
 - Komfortlüftung mit Zuluft, Abluft und Wärmerückgewinnung.
-3) Verbesserte Wärmedämmung der Gebäudehülle, Solaranlage:
+12
+
+420.111
+3)
+
+Verbesserte Wärmedämmung der Gebäudehülle, Solaranlage:
 - U-Wert opake Bauteile gegen aussen ≤ 0,15 W/m2K und U-Wert
 Fenster ≤ 1,0 W/m2K;
 - Sonnenkollektoren für Wassererwärmung mindestens 2% der EBF;
@@ -851,13 +868,7 @@ selektiv beschichteten Absorbern.
 - Sonnenkollektoren für Wassererwärmung mindestens 2% der EBF;
 als Mass der Sonnenkollektorfläche gilt die Fläche von verglasten,
 selektiv beschichteten Absorbern.
-
-12
-
-420.111
-5)
-
-Automatische Holzfeuerung:
+5) Automatische Holzfeuerung:
 - Automatische Holzfeuerung für Heizung und Wassererwärmung
 ganzjährig (z.B. Pelletheizung).
 6) Wärmepumpe mit Erdsonde oder Wasser:
@@ -884,6 +895,13 @@ aus ARA oder Abwärme aus Industrie; für Heizung und Wassererwärmung ganzjähr
 - Wärmekraftkopplungsanlage mit einem elektrischen Wirkungsgrad
 von mindestens 30% für mindestens 70% des Wärmebedarfs für
 Heizung und Warmwasser.
+
+SRSZ 1.2.2018
+
+13
+
+420.111
+
 Anhang 7
 
 Dämmstärken bei Wassererwärmern sowie Warmwasser- und Wärmespeicher
@@ -908,12 +926,6 @@ Dämmstärke bei
 
 Mannlochdeckel und Heizregisterflansche sind mit derselben Dämmdicke zu
 versehen wie der Speicherbehälter selbst.
-
-SRSZ 1.2.2017
-
-13
-
-420.111
 Anhang 8
 
 Dämmstärken bei Verteilleitungen der Heizung sowie bei Warmwasserleitungen
@@ -969,13 +981,13 @@ Durchmesser
 3/4’’
 1’’
 5/4’’ 1,5’’ 2’’
+Für starre Rohre [W/mK]
+
+14
 
 65
 80
 2,5’’ 3’’
-
-Für starre Rohre [W/mK]
-0,14 0,17 0,18 0,21 0,22 0,25 0,27
 
 100
 4’’
@@ -992,6 +1004,9 @@ Für starre Rohre [W/mK]
 200
 8’’
 
+420.111
+0,14 0,17 0,18 0,21 0,22 0,25 0,27
+
 0,28 0,31 0,34 0,36 0,37
 
 Für flexible Rohre sowie Doppelrohre [W/mK]
@@ -1002,8 +1017,6 @@ Dämmstärken bei Luftkanälen, Rohren und Geräten von Lüftungs- und Klimaanla
 Temperaturdifferenz in K im Auslegungsfall
 Dämmstärke in mm
 bei λ > 0,03 W/mK bis λ ≤ 0,05 W/mK
-
-14
 
 5
 
@@ -1017,41 +1030,38 @@ bei λ > 0,03 W/mK bis λ ≤ 0,05 W/mK
 
 100
 
-420.111
 Anhang 11 10
 
-Förderbeiträge an Gebäudesanierung mit Einzelmassnahmen gemäss § 32
-Wärmedämmung Fassade, Dach, Wand und Boden gegen Erdreich (HFM 2015,
-M-01)
-Fr. 40.--/m2 wärmegedämmtes Bauteil
-Fr. 20.--/m2 Aktionsbonus pro wärmegedämmtes Bauteil
-Es gelten folgende Förderbeitragsbedingungen:
--
-
-Förderberechtigt sind nur bereits im Ausgangszustand beheizte Gebäudeteile. Neue Auf‐ und Anbauten sowie Aufstockungen sind nicht
-förderberechtigt;
-Grenze für den U‐Wert geförderter Bauteile: U ≤ 0,20 W/m2K (Ausnahme bei Wand, Boden mehr als 2 m im Erdreich: U ≤ 0,25 W/m2K);
-U‐Wert‐Verbesserung
-geförderter
-Bauteile
-muss
-mindestens
-0,07 W/m2K betragen;
-Für „geschützte“ Bauten oder Bauteile können gegen Nachweis, dass
-die geforderten U‐Werte nicht realisierbar sind, Erleichterungen gewährt werden;
-GEAK Plus ab Fr. 10 000.-- Förderbeitrag pro Antrag.
-
+Förderbeiträge an Gebäude- und Gebäudetechniksanierungen mit Einzelmassnahmen sowie umfassende Gesamtsanierungen ohne Etappierung gemäss § 32
+Die Förderbeiträge entsprechen den Minimalfördersätzen gemäss HFM 2015.
+M-01: Wärmedämmung Fassade, Dach, Wand und Boden gegen Erdreich
+M-02: Stückholzfeuerung, Pelletfeuerung mit Tagesbehälter
+M-03: Automatische Holzfeuerung bis 70 kWFL Feuerwärmeleistung
+M-04: Automatische Holzfeuerung über 70 kWFL Feuerwärmeleistung
+M-05: Luft/Wasser-Wärmepumpe
+M-06: Sole/Wasser-, Wasser/Wasser-Wärmepumpe
+M-07: Anschluss an ein Wärmenetz
+M-08: Solarkollektoranlage
+M-12: Umfassende Gesamtsanierung mit Minergie-Zertifikat (ohne Etappierung)
 Anhang 12 11
 
 Förderbeitrag Energieberatung gemäss § 33
 Beitrag an die Energieberatung mit Bericht und Begehung vor Ort
-für alle Gebäudekategorien
+SRSZ 1.2.2018
 
-Fr. 300.--
+15
+
+420.111
+
+für Gebäudekategorie EFH
+für alle anderen Gebäudekategorien
 
 1
-GS 22-94 mit Änderung vom 7. Dezember 2010 (GS 22-128) und vom 20. Dezember 2016
-(GS 24-94).
+
+Fr. 800.-Fr. 1100.--
+
+GS 22-94 mit Änderung vom 7. Dezember 2010 (GS 22-128), vom 20. Dezember 2016 (GS
+24-94) und vom 12. Dezember 2017 (GS 25-14).
 2
 SRSZ 420.100.
 3
@@ -1060,21 +1070,20 @@ Abs. 2, 3 und 4 in der Fassung vom und Abs. 5 aufgehoben am 20. Dezember 2016.
 Überschrift, Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 20. Dezember 2016,
 bisheriger Abs. 3 wird zu Abs. 4.
 5
-Fassung vom 20. Dezember 2016.
+Überschrift, Abs. 1 und 2 in der Fassung vom 12. Dezember 2017.
 6
 Fassung vom 20. Dezember 2016.
 7
-Fassung vom 20. Dezember 2016.
+Abs. 1 und 3 in der Fassung vom 20. Dezember 2016; Abs. 2 in der Fassung vom 12. Dezember 2017.
 8
 SRSZ 420.111.
 9
-Abl 2010 443; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2720) und
-vom 20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3011) in Kraft getreten.
+Abl 2010 443; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2720), vom
+20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3011) und vom 12. Dezember 2017 am 1.
+Januar 2018 (Abl 2017 2852) in Kraft getreten.
 10
-Fassung vom 20. Dezember 2016.
+Fassung vom 12. Dezember 2017.
 11
-Fassung vom 20. Dezember 2016.
+Fassung vom 12. Dezember 2017.
 
-SRSZ 1.2.2017
-
-15
+16
