@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/81"
 title: "Ordonnance du 26 janvier 2011 sur le numéro d'identification des entreprises (OIDE)"
 short: "OIDE"
 lang: "fr"
-version: "2015-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20151201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-81-20151201-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-81-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur le numéro d’identification des entreprises
 431.031
 
 (OIDE)
-du 26 janvier 2011 (Etat le 1er décembre 2015)
+du 26 janvier 2011 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
-vu la loi fédérale du 18 juin 2010 sur le numéro d’identification des
-entreprises (LIDE)1,
+vu la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises
+(LIDE)1,
 arrête:
 
 Section 1
@@ -163,10 +163,10 @@ Attribution de l’IDE
 (art. 4, al. 1, LIDE)
 
 1 L’OFS attribue l’IDE sans délai à la nouvelle entité IDE.
-2 L’OFS ou un service IDE désigné par lui communiquent par écrit à l’entité IDE
+2 L’OFS ou un service IDE désigné par lui communique à l’entité IDE l’IDE qui lui
 
-l’IDE qui lui a été attribué et l’informent de la signification de ce dernier et des
-droits et devoirs qui y sont attachés.
+a été attribué et l’informe de la signification de ce dernier et des droits et devoirs qui
+y sont attachés.8
 Art. 7
 
 Continuité de l’IDE
@@ -215,9 +215,11 @@ c.
 «IVA» en italien.
 
 3 L’ajout IDE est postposé à l’IDE.
-4 La gestion de l’ajout IDE dans les fichiers de données des services IDE est facul-
 
-tative.
+8
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6651).
 
 3
 
@@ -225,9 +227,78 @@ tative.
 
 Statistique
 
+4 La gestion de l’ajout IDE dans les fichiers de données des services IDE est facul-
+
+tative.
 5 L’utilisation de l’ajout IDE par les entités IDE est facultative, sous réserve de
 
 dispositions légales spécifiques.
+
+Section 2a9 Numéro d’identification international unique
+Art. 8a
+
+Structure du numéro d’identification international unique
+(art. 2, let. d, LIDE)
+
+Le numéro d’identification international unique (Legal Entity Identifier, LEI) contient 20 caractères et se compose comme suit:
+a.
+
+le préfixe de quatre caractères attribué de façon unique à chaque unité opérationnelle locale;
+
+b.
+
+deux caractères de réserve;
+
+c.
+
+la partie alphanumérique de 12 caractères qui identifie les unités selon
+l’art. 3, al. 1, let. g, LIDE de manière univoque;
+
+d.
+
+deux chiffres de contrôle.
+
+Art. 8b
+
+Attribution et communication
+(art. 10a et 10b LIDE)
+
+1 L’OFS attribue le LEI à la demande d’une entité IDE.
+2 Il communique le LEI attribué:
+
+a.
+
+à l’entité IDE;
+
+b.
+
+à la Global Legal Entity Identifier Foundation (GLEIF).
+
+Art. 8c
+
+Coûts
+(art. 10c LIDE)
+
+1 L’OFS calcule annuellement le montant facturé pour l’attribution et le renouvelle-
+
+ment d’un LEI en fonction de la cotisation annuelle qu’il doit à la GLEIF, du
+nombre de demandes d’attribution et de renouvellement d’un LEI et des frais de
+gestion nécessaires au fonctionnement du système.
+2 La somme des montants annuellement perçus par l’OFS, hors taxe sur la valeur
+
+ajoutée, pour l’attribution et le renouvellement des LEI doit être équivalente à la
+somme du montant de la cotisation annuelle due à la GLEIF et des frais nécessaires
+au fonctionnement du système de l’OFS.
+3 L’OFS publie les tarifs sur son site internet.
+
+9
+
+4
+
+Introduite par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6651).
+
+Numéro d’identification des entreprises. O
 
 Section 3
 
@@ -236,8 +307,10 @@ Registre IDE
 Art. 9
 
 Caractères additionnels et caractères système du registre IDE
-(art. 6, al. 2, let. b et c, LIDE)
 
+431.031
+
+(art. 6, al. 2, let. b et c, LIDE)
 1 Les caractères additionnels suivants sont gérés dans le registre IDE:
 
 a.
@@ -253,15 +326,12 @@ c.
 
 catégorie d’entité IDE;
 
-d.8
-
-numéros d’identification suivants:
+d.10 numéros d’identification suivants:
 1. Authorised Economic Operator (AEO),
 2. Data Universal Numbering System (numéro D-U-N-S),
 3. Global Location Number (GLN),
 4. Numéro d’entreprise selon le registre des entreprises de la Principauté
 du Liechtenstein;
-
 e.
 
 adresse de l’entité IDE différente de l’adresse du siège;
@@ -298,9 +368,7 @@ services IDE qui ont communiqué les données de l’entité IDE;
 m. IDE valable en cas de suppression d’un doublon.
 2 Les caractères système suivants sont gérés dans le registre IDE:
 
-8
-
-4
+10
 
 a.
 
@@ -319,13 +387,6 @@ d.
 service IDE qui a annoncé la dernière modification de données de l’entité
 IDE;
 
-Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014
-(RO 2014 3675).
-
-Numéro d’identification des entreprises. O
-
-431.031
-
 e.
 
 date de la radiation du registre IDE;
@@ -337,6 +398,15 @@ service IDE qui a annoncé la radiation d’une entité IDE;
 g.
 
 blocage de l’accès aux données IDE;
+
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014
+(RO 2014 3675).
+
+5
+
+431.031
+
+Statistique
 
 h.
 
@@ -411,18 +481,19 @@ pour la gestion du registre.
 3 Les services IDE indiquent à l’OFS au moins le nom, la raison de commerce ou la
 
 dénomination et l’adresse de l’entité administrative.
-
-5
-
-431.031
 Art. 13
-
-Statistique
 
 Transformation d’une entité administrative en entité IDE
 (art. 4, al. 1, LIDE)
 
 1 Une entité administrative peut être transformée en une entité IDE.
+
+6
+
+Numéro d’identification des entreprises. O
+
+431.031
+
 2 Un IDE formé du préfixe «CHE» et de la partie numérique du numéro administra-
 
 tif utilisé jusque-là lui est alors attribué.
@@ -475,20 +546,19 @@ de leurs données au registre cantonal du commerce compétent.
 4 Les entités administratives peuvent demander au service IDE qui gère leurs don-
 
 nées dans son registre des renseignements sur ces dernières et requérir leur rectification.
-
-6
-
-Numéro d’identification des entreprises. O
-
 Art. 18
-
-431.031
 
 Droit de consultation des entités IDE
 
 1 Les entités IDE peuvent accéder à leurs propres données IDE ainsi qu’aux carac-
 
 tères clés des entités IDE au sens de l’art. 11, al. 3, LIDE.
+7
+
+431.031
+
+Statistique
+
 2 Elles peuvent accéder à leurs propres données IDE via un accès Internet sécurisé.
 
 Art. 19
@@ -500,7 +570,7 @@ Droit de consultation des services IDE
 de toutes les entités IDE.
 2 Le service IDE de la Principauté du Liechtenstein ne peut accéder qu’aux données
 
-des entités IDE établies sur son territoire.9
+des entités IDE établies sur son territoire.11
 Art. 20
 
 Communication de l’IDE dans le cadre de requêtes par lots
@@ -524,7 +594,7 @@ dans le cadre de requêtes par lots.
 5 Un émolument est perçu auprès des particuliers qui font une requête par lots. Il est
 
 fixé conformément à l’art. 1, let. h, de l’ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités
-administratives de la Confédération10.
+administratives de la Confédération12.
 Art. 21
 
 Protection des données
@@ -538,19 +608,21 @@ qu’aux fins prévues par la loi.
 sultation de données.
 3 Il veille au respect des dispositions sur la protection des données.
 4 Les données sont transmises conformément aux prescriptions techniques et organisationnelles de la Confédération.
-9
-10
+
+11
+12
+
+8
 
 Introduit par le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014
 (RO 2014 3675).
 RS 431.09
 
-7
+Numéro d’identification des entreprises. O
 
-431.031
 Art. 22
 
-Statistique
+431.031
 
 Conservation des données des entités IDE et des entités
 administratives radiées
@@ -628,13 +700,12 @@ Le service de coordination cantonal au sens de l’art. 18 LIDE assume des tâch
 d’information, de coordination et de planification et informe l’OFS de l’état de
 l’introduction.
 
-8
-
-Numéro d’identification des entreprises. O
-
-Art. 26
+9
 
 431.031
+Art. 26
+
+Statistique
 
 Dispositions transitoires relatives à la modification du numéro du
 registre du commerce
@@ -657,21 +728,26 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 2011.
 
-9
+10
+
+Numéro d’identification des entreprises. O
 
 431.031
-
-Statistique
-
 Annexe
 (art. 23)
 
 Modification du droit en vigueur
 Les actes mentionnés ci-après sont modifiés comme suit:
-…11
+…13
+
+13
+
+Les mod. peuvent être consultées au RO 2011 533.
 
 11
 
-10
+431.031
 
-Les mod. peuvent être consultées au RO 2011 533.
+12
+
+Statistique
