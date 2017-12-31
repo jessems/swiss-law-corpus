@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "831.301"
 title: "Ordonnance sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/49343/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/49344/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9306"
 format: "pdf"
 ---
@@ -406,19 +406,7 @@ transport
 Art. 22 1 Les frais de transport dûment établis sont remboursés s'ils ont été
 occasionnés en Suisse et résultent d'une urgence ou d'un transfert
 indispensable.
-2 Sont également pris en compte les frais de transport dûment établis jusqu'au
-
-lieu de traitement médical le plus proche. Sont remboursés les frais
-correspondant aux tarifs des transports publics pour le trajet le plus direct. Si
-le handicap contraint la personne assurée à recourir à un autre moyen de
-transport, les frais correspondants sont remboursés.
-3 Les structures de jour au sens de l'article 21 de la présente ordonnance sont
-
-assimilées aux lieux de traitement médical au sens de l'alinéa 2.
-
-7
-
-831.301
+2 et 3…14)
 
 SECTION 3 : Moyens auxiliaires et appareils auxiliaires
 Droit
@@ -429,6 +417,11 @@ auxiliaires et d'appareils auxiliaires (appareils de traitement ou de soins)
 énumérés dans l'annexe II ou à l'obtention de ceux-ci à titre de prêt. Les
 moyens auxiliaires et les appareils auxiliaires désignés dans cette annexe par
 un astérisque (*) ne sont remis qu'à titre de prêt.11)
+
+7
+
+831.301
+
 2 Les bénéficiaires de prestations complémentaires ont en outre droit à un
 
 remboursement équivalant au tiers de la contribution fournie par l'AVS en
@@ -466,10 +459,6 @@ ou d'un service d'ergothérapie.
 
 invalidité attestera que l'assuré en a besoin et qu'il s'agit d'un modèle simple
 et adéquat.
-
-8
-
-831.301
 3 Les frais de ces examens et expertises sont réputés frais au sens de l'article
 
 14, alinéa 1, lettre f, LPC3).
@@ -482,6 +471,11 @@ dépôts de l'AI
 Art. 25 1 Si le moyen auxiliaire ou l'appareil auxiliaire à remettre à titre de prêt
 est disponible dans un dépôt de l'AI, l'assuré ne peut prétendre à l'obtention
 d'un appareil neuf.
+
+8
+
+831.301
+
 2
 
 La reprise, l'entreposage et la réutilisation des moyens et appareils
@@ -518,17 +512,14 @@ Le chancelier : Sigismond Jacquod
 Approuvée par le Département fédéral de l'intérieur le 10 janvier 2011
 La modification du 21 octobre 2014 a été approuvée par le Département
 fédéral de l'intérieur le 3 décembre 2014
-
-9
-
-831.301
 La modification du 17 novembre 2015 a été approuvée par le Département
 fédéral de l'intérieur le 11 janvier 2016
-
 La modification du 22 novembre 2016 a été approuvée par le Département
 fédéral de l'intérieur le 21 décembre 2016
+La modification du 28 novembre 2017 a été approuvée par le Département
+fédéral de l'intérieur le 20 décembre 2017
 
-10
+9
 
 831.301
 
@@ -601,7 +592,7 @@ l’écriture en voix ou sans un contacteur particulier pour guider la souris.
 
 Tourneurs de page
 
-11
+10
 
 831.301
 5.03.*
@@ -670,6 +661,12 @@ le 1er janvier 2016
 elle se trouve dans le Journal officiel 2015, n°44, p. 936-945
 13) Introduit par le ch. I de l'ordonnance du 22 novembre 2016, en vigueur depuis le
 1er janvier 2017
+14) Abrogés par le ch. I de l'ordonnance du 28 novembre 2017, en vigueur depuis le
+1er janvier 2018
 2)
+
+11
+
+831.301
 
 12
