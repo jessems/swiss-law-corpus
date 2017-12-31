@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/241_241_245"
 title: "Loi fédérale du 3 octobre 1951 sur les stupéfiants et les substances psychotropes (Loi sur les stupéfiants, LStup)"
 short: "LStup"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20170501-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les stupéfiants et les substances psychotropes
 812.121
 
 (Loi sur les stupéfiants, LStup)1
-du 3 octobre 1951 (Etat le 1er mai 2017)
+du 3 octobre 1951 (Etat le 1er janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 118 et 123 de la Constitution2,3
@@ -509,14 +509,18 @@ produits thérapeutiques (institut). L’art. 8 est réservé.28
 2 Le Conseil fédéral arrête les modalités de ces autorisations, ainsi que les conditions
 
 qui régissent leur octroi, leur durée, leur retrait et leur extinction.
-
 24
+
 25
 26
 27
 28
 
-RS 420.1
+[RO 1984 28, 1992 1027 art. 19, 1993 901 annexe ch. 4 2080 annexe ch. 9, 1996 99,
+2000 1858, 2003 4265, 2004 4261, 2006 2197 annexe ch. 39, 2008 433, 2010 651,
+2011 4497 ch. I 1, 2012 3655 ch. I 13, 2013 2639. RO 2013 4425 art. 57 al. 1]. Voir
+actuellement la LF du 14 déc. 2012 sur l’encouragement de la recherche et de l’innovation
+(RS 420.1).
 Nouvelle expression selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le
 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le
@@ -694,20 +698,20 @@ Section 2
 Professions médicales
 
 Art. 9
-1 Les professionnels de la santé visés par la législation relative aux produits théra-
+1 Les professionnels de la santé au sens de la législation sur les produits thérapeu-
 
-peutiques46 qui exercent leur profession sous leur propre responsabilité au sens de la
-loi du 23 juin 2006 sur les professions médicales47 et les gérants de pharmacies
-d’officine et de pharmacies d’hôpital peuvent sans autorisation se procurer, détenir,
-utiliser et remettre des stupéfiants dans le cadre de la loi sur les produits thérapeutiques. Les dispositions cantonales réglant la remise directe de stupéfiants par les
-médecins et les médecins-vétérinaires sont réservées.48
+tiques46 qui exercent leur profession à titre d’activité économique privée, sous leur
+propre responsabilité professionnelle, selon la loi du 23 juin 2006 sur les professions
+médicales47, ou qui exercent leur profession au service de cantons ou de communes
+sous leur propre responsabilité professionnelle et qui sont titulaires d’une autorisation cantonale correspondante, ainsi que les dirigeants responsables d’une pharmacie
+publique ou d’une pharmacie d’hôpital peuvent se procurer, détenir, utiliser et
+remettre des stupéfiants sans autorisation, sous réserve des autorisations exceptionnelles visées à l’art. 8. Les dispositions cantonales réglant la remise directe par les
+médecins, les médecins-dentistes et les médecins-vétérinaires sont réservées.48
 2 La compétence visée à l’al. 1 s’étend aux professionnels de la santé et aux étudiants
 des professions médicales universitaires qui sont autorisés par l’autorité cantonale à
 remplacer un professionnel de la santé dans une profession médicale universitaire.49
 2a …50
-3 Les droits des professionnels qui n’exercent pas leur profession sous leur propre
-
-responsabilité sont réglés par le Conseil fédéral.51
+3 …51
 4 Les cantons peuvent limiter les droits des médecins-dentistes à certains stupéfiants.
 5 D’entente avec l’institut, les cantons fixent les normes applicables aux établisse-
 
@@ -733,17 +737,17 @@ en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211)
 Introduit par le ch. I de l’AF du 9 oct. 1998 sur la prescription médicale d’héroïne
 (RO 1998 2293; FF 1998 1321). Abrogé par le ch. I de la LF du 20 mars 2008, avec effet
 au 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-O du 17 oct. 2001 sur les autorisations dans le domaine des médicaments (RS 812.212.1)
+O du 17 oct. 2001 sur les autorisations dans le domaine des médicaments (RS 812.212.1).
 RS 811.11
-Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le
-1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+Nouvelle teneur selon le ch. II 1 de la LF du 20 mars 2015, en vigueur depuis le
+1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
 Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le
 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
 Introduit par le ch. I de la LF du 18 déc. 1968 (RO 1970 9; FF 1968 I 784). Abrogé par le
 ch. I de la LF du 20 mars 2008, avec effet au 1er juil. 2011 (RO 2009 2623, 2011 2559;
 FF 2006 8141 8211).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le
-1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+Abrogé par le ch. II 1 de la LF du 20 mars 2015, avec effet au 1er janv. 2018
+(RO 2015 5081, 2017 2703; FF 2013 5583).
 
 L sur les stupéfiants
 
@@ -948,13 +952,12 @@ trafic des stupéfiants sont astreints au secret, sans limite de temps, au sens 
 l’art. 320 du code pénal suisse74.
 
 Chapitre 3a75
-Traitement de données dans le cadre des accords d’association
-à Schengen
+Traitement de données dans le cadre des accords
+d’association à Schengen
 Art. 18a
 
 Communication de données personnelles à un Etat lié par un des
-accords
-d’association à Schengen
+accords d’association à Schengen
 
 La communication de données personnelles à des autorités compétentes des Etats liés
 par un des accords d’association à Schengen76 est assimilée à une communication
