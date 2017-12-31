@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "350.111"
 title: "Reglement zum Sachversicherungsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/9712/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/9713/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2720"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 1
 
 Reglement zum Sachversicherungsgesetz
-Vom 26. Oktober 1988 (Stand 1. Januar 2011)
+Vom 26. Oktober 1988 (Stand 1. Januar 2018)
 Die Verwaltungskommission der Basellandschaftlichen Gebäudeversicherung
 (BGV),
 gestützt auf § 6 Absatz 3 Buchstabe g und gbis des Sachversicherungsgesetzes
@@ -150,29 +150,26 @@ Gebäude, die ausschliesslich zu Wohnzwecken dienen, werden nicht höher
 als in Gebäudeklasse 2 eingestuft.
 § 8*
 
-Prämien und Brandschutzabgaben für die Gebäudeversicherung
+Prämien und Präventions- und Interventionsbeiträge für die
+Gebäudeversicherung *
 1
-Die Sätze der Grundprämien für die Gebäudeklassen und für die Brandschutzabgaben werden durch die Verwaltungskommission jeweils Ende Jahr
-für das folgende Geschäftsjahr festgelegt.
+Die Sätze der Grundprämien für die Gebäudeklassen und für die Präventionsund Interventionsbeiträge werden durch die Verwaltungskommission jeweils
+Ende Jahr für das folgende Geschäftsjahr festgelegt. *
 2
-Die Sätze für die Gebäudeversicherungsprämien und Brandschutzabgaben
-gelten auch für die gebäudeähnlichen Objekte.
+Die Sätze für die Gebäudeversicherungsprämien und Präventions- und Interventionsbeiträge gelten auch für die gebäudeähnlichen Objekte. *
 3
 Für jedes Objekt wird ein Mindestbetrag für die Gebäudeversicherungsprämie
-von CHF 8.65 und die Brandschutzabgabe von CHF 3.35 pro Jahr erhoben.
+von CHF 8.65 und den Präventions- und Interventionsbeitrag von CHF 3.35 pro
+Jahr erhoben. *
 4
 Für Teilrechnungen werden Beträge unter CHF 10 nicht erhoben. Guthaben
-für Gebäudeversicherungsprämien und Brandschutzabgaben mit einer Summe
-unter CHF 10 werden nicht zurückerstattet.
+für Gebäudeversicherungsprämien und Präventions- und Interventionsbeiträge
+mit einer Summe unter CHF 10 werden nicht zurückerstattet. *
 5
 Bei Handänderung im Laufe des Jahres werden keine Verrechnungen von
-Gebäudeversicherungsprämien und Brandschutzabgaben vorgenommen.
-§ 9
-Prämien für die Grundstückversicherung
-1
-Die Grundtaxe je Eigentümer und Rechnung sowie der Flächenbeitrag pro
-angebrochene 10 Aren Grundbesitz werden durch die Verwaltungskommission
-jeweils Ende Jahr für das folgende Geschäftsjahr festgesetzt. *
+Gebäudeversicherungsprämien und Präventions- und Interventionsbeiträgen
+vorgenommen. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.723
@@ -181,19 +178,26 @@ GS 29.723
 
 350.111
 
+§ 9
+Prämien für die Grundstückversicherung
+1
+Die Grundtaxe pro Grundstück sowie der Flächenbeitrag pro angebrochene
+10 Aren pro Grundstück werden durch die Verwaltungskommission jeweils
+Ende Jahr für das folgende Geschäftsjahr festgesetzt. Für Eigentümer mit
+mehreren Grundstücken werden die Grundtaxen bis 6 Grundstücken voll verrechnet, für weitere Grundstücke können die Grundtaxen in Form eines Rabattes teilweise oder ganz erlassen werden. *
+2
 Für die Berechnung des Flächenbeitrages ist das amtliche Flächenverzeichnis massgebend.
 3
 Bei Handänderungen im Laufe des Jahres werden keine Prämienverrechnungen vorgenommen.
-2
-
 § 10 *
 Zuschläge
 1
 Für Gebäude und Grundstücke, die einer erhöhten Schadengefahr ausgesetzt
-sind, die technische Mängel aufweisen oder bei welchen mit erhöhten Instandstellungskosten zu rechnen ist, werden Zuschläge zu den Prämien und Brand schutzabgaben erhoben.
+sind, die technische Mängel aufweisen oder bei welchen mit erhöhten Instandstellungskosten zu rechnen ist, werden Zuschläge zu den Prämien und Präventions- und Interventionsbeiträgen erhoben. *
 2
-Die Zuschläge zu den Prämien und Brandschutzabgaben werden in einem
-besonderen Tarif festgehalten und nach folgenden Kriterien abgestuft:
+Die Zuschläge zu den Prämien und Präventions- und Interventionsbeiträgen
+werden in einem besonderen Tarif festgehalten und nach folgenden Kriterien
+abgestuft: *
 a.
 nach der Grösse und Grossräumigkeit des Gebäudes,
 b.
@@ -205,20 +209,29 @@ nach dem statistisch festgestellten Schadenverlauf,
 e.
 nach dem möglichen Schadenausmass.
 3
-Die Zuschläge zu den Prämien und Brandschutzabgaben für Gebäude und
-Grundstücke sind zu ermässigen, wenn wirksame schadenverhütende Massnahmen getroffen worden sind.
+Die Zuschläge zu den Prämien und Präventions- und Interventionsbeiträgen
+für Gebäude und Grundstücke sind zu ermässigen, wenn wirksame schadenverhütende Massnahmen getroffen worden sind. *
 4
-Die Zuschläge zu den Prämien und Brandschutzabgaben können erhöht werden, wenn die schadenverhütenden Massnahmen ungenügend sind.
+Die Zuschläge zu den Prämien und Präventions- und Interventionsbeiträgen
+können erhöht werden, wenn die schadenverhütenden Massnahmen ungenügend sind. *
 § 11 *
 
 Beginn der Zahlung für Gebäudeversicherungsprämien und
-Brandschutzabgaben
+Präventions- und Interventionsbeiträge *
 1
-Für die Versicherung während der Bauzeit gelten die Sätze für die Gebäudeversicherungsprämien und Brandschutzabgaben für den Wert des vollendeten
-Gebäudes. Sie werden rückwirkend ab Baubeginn erhoben.
+Für die Versicherung während der Bauzeit gelten die Sätze für die Gebäudeversicherungsprämien und Präventions- und Interventionsbeiträge für den Wert
+des vollendeten Gebäudes. Sie werden rückwirkend ab Baubeginn erhoben. *
 2
-Die BGV kann Teilzahlungen für Gebäudeversicherungsprämien und Brandschutzabgaben verlangen. Diese werden nach Abschluss des Bauvorhabens
-mit der definitiven Gebäudeversicherungsprämie und Brandschutzabgabe verrechnet.
+Die BGV kann Teilzahlungen für Gebäudeversicherungsprämien und Präventions- und Interventionsbeiträge verlangen. Diese werden nach Abschluss des
+Bauvorhabens mit der definitiven Gebäudeversicherungsprämie und dem definitiven Präventions- und Interventionsbeitrag verrechnet. *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.723
+
+350.111
+
+5
+
 § 12
 Schadenschätzungsverfahren
 1
@@ -230,19 +243,11 @@ Der geschädigte Eigentümer ist zur Schadenschätzung einzuladen. Er kann
 sich vertreten lassen.
 3
 Das Ergebnis der Schadenschätzung ist dem Eigentümer schriftlich mitzuteilen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.723
-
-5
-
-350.111
-
 § 13 *
 Selbstbehalt bei Grundstückschäden
 1
-Bei Grundstückschäden beträgt der Selbstbehalt CHF 600 des ermittelten
-Schadens.
+Bei Grundstückschäden beträgt der Selbstbehalt pro Grundstück und Ereignis
+CHF 600 des ermittelten Schadens. *
 § 14
 Fälligkeit der Entschädigung
 1
@@ -269,17 +274,29 @@ Wohnzwecken dienen, nicht höher als in Gebäudeklasse 2 eingestuft.
 2
 Die übrigen Gebäude werden den Bestimmungen dieses Reglementes angepasst, wenn eine Nach- oder Revisionsschätzung durchgeführt wird.
 § 17
+
 Aufhebung bisherigen Rechts
-1
-Das Reglement vom 23. November 19812) zum Sachversicherungsgesetz
+
+1) GS 27.690, SGS 350
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.723
+
+6
+
+350.111
+
+Das Reglement vom 23. November 19811) zum Sachversicherungsgesetz
 wird aufgehoben.
+1
+
 § 18
 Inkrafttreten
 1
 Dieses Reglement tritt am 1. Januar 1989 in Kraft.
 
-1) GS 27.690, SGS 350
-2) GS 27.815
+1) GS 27.815
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -287,7 +304,7 @@ GS 29.723
 
 350.111
 
-6
+7
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -440,13 +457,163 @@ totalrevidiert
 
 GS 37.455
 
+20.09.2017
+
+01.01.2018
+
+§8
+
+Titel geändert
+
+GS 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§ 8 Abs. 1
+
+geändert
+
+GS 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§ 8 Abs. 2
+
+geändert
+
+GS 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§ 8 Abs. 3
+
+geändert
+
+GS 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§ 8 Abs. 4
+
+geändert
+
+GS 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§ 8 Abs. 5
+
+geändert
+
+GS 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§ 10 Abs. 2
+
+geändert
+
+GS 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§ 10 Abs. 3
+
+geändert
+
+GS 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§ 10 Abs. 4
+
+geändert
+
+GS 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§ 11
+
+Titel geändert
+
+GS 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§ 11 Abs. 1
+
+geändert
+
+GS 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§ 11 Abs. 2
+
+geändert
+
+GS 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§ 13 Abs. 1
+
+geändert
+
+GS 2017.090
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.723
 
 350.111
 
-7
+8
 
 Änderungstabelle - Nach Artikel
 Element
@@ -549,6 +716,66 @@ totalrevidiert
 
 GS 37.455
 
+§8
+
+20.09.2017
+
+01.01.2018
+
+Titel geändert
+
+GS 2017.090
+
+§ 8 Abs. 1
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.090
+
+§ 8 Abs. 2
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.090
+
+§ 8 Abs. 3
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.090
+
+§ 8 Abs. 4
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.090
+
+§ 8 Abs. 5
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.090
+
 § 9 Abs. 1
 
 08.02.2011
@@ -558,6 +785,16 @@ GS 37.455
 geändert
 
 GS 37.455
+
+§ 9 Abs. 1
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.090
 
 § 10
 
@@ -569,6 +806,46 @@ totalrevidiert
 
 GS 37.455
 
+§ 10 Abs. 1
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.090
+
+§ 10 Abs. 2
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.090
+
+§ 10 Abs. 3
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.090
+
+§ 10 Abs. 4
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.090
+
 § 11
 
 08.02.2011
@@ -579,6 +856,36 @@ totalrevidiert
 
 GS 37.455
 
+§ 11
+
+20.09.2017
+
+01.01.2018
+
+Titel geändert
+
+GS 2017.090
+
+§ 11 Abs. 1
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.090
+
+§ 11 Abs. 2
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.090
+
 § 13
 
 28.11.2001
@@ -588,6 +895,16 @@ GS 37.455
 totalrevidiert
 
 GS 34.343
+
+§ 13 Abs. 1
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.090
 
 § 16
 
