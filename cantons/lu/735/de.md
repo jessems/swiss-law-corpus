@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "735"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/60186/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/60190/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11384"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 735
 Planungs- und Baugesetz
 (PBG)
-vom 7. März 1989 (Stand 1. März 2017)
+vom 7. März 1989 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 12. August 1986 1,
@@ -139,13 +139,23 @@ Zu den eingegangenen Meinungsäusserungen nehmen die Behörden Stellung. Die bes
 
 2.2 Richtplanung
 § 7
-1
 
 Kantonaler Richtplan
-Der Regierungsrat erlässt den kantonalen Richtplan.
-
-Dieser bedarf der Genehmigung des Kantonsrates4 in Form eines Kantonsratsbeschlusses5.
+Der Kantonsrat erlässt als Teil des kantonalen Richtplans die behördenverbindlichen
+raumordnungspolitischen Zielsetzungen. Dazu zählen insbesondere: *
+a. * die Positionierung des Kantons innerhalb der Schweiz,
+b. * die Raumstrukturen (Räume, Achsen, Zentren),
+c. * die Verteilung der erwarteten Bevölkerungs- und Beschäftigtenentwicklung auf
+die Raumstrukturen,
+d. * die Entwicklungsziele und -strategien bezüglich Siedlung, Wirtschaft, Verkehr,
+Landschaft, Versorgung, insbesondere mit Energie, und Entsorgung.
 2
+Der Regierungsrat erlässt die übrigen Inhalte des kantonalen Richtplans. Der Kantonsrat nimmt davon Kenntnis. *
+1
+
+3
+
+Ändert der Kantonsrat die ihm vom Regierungsrat im Entwurf vorgelegten raumordnungspolitischen Zielsetzungen, passt der Regierungsrat die übrigen Inhalte des kantonalen Richtplans soweit erforderlich an. *
 
 § 8*
 
@@ -163,6 +173,10 @@ Plan zusammengefasst werden, soweit dies zweckmässig ist.
 Die regionalen Teilrichtpläne bedürfen der Genehmigung des Regierungsrates. Die
 betroffenen Gemeinden sind vorher anzuhören.
 
+4
+
+Nr. 735
+
 § 9*
 
 Kommunale Richtpläne
@@ -174,19 +188,6 @@ Erschliessungsrichtplan.
 
 Die Gemeinden stimmen ihre Richtpläne aufeinander und auf die übergeordneten Planungen und Konzepte ab. Sie können ihre Richtpläne sowie Richtpläne verschiedenen
 Inhalts zu einem Plan zusammenfassen, soweit dies zweckmässig ist.
-4
-
-5
-
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in
-den §§ 7 und 14 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die
-Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
-
-4
-
-Nr. 735
-
 3
 
 Die kommunalen Richtpläne bedürfen der Genehmigung des Regierungsrates, soweit
@@ -239,6 +240,10 @@ Genehmigung bedürfen, erlangen sie diese Wirkung erst mit der Genehmigung.
 
 Die Richtpläne beschränken das Grundeigentum nicht.
 
+Nr. 735
+
+5
+
 § 12 *
 
 Vorprüfung der Richtpläne
@@ -251,12 +256,9 @@ Bau-, Umwelt- und Wirtschaftsdepartement zur Vorprüfung einzureichen. *
 Dieses bestimmt, ob und inwieweit ein kommunaler Richtplan der Genehmigung des
 Regierungsrates bedarf.
 
-Nr. 735
-
 § 13
 1
 
-5
 Verfahren für die Richtpläne
 
 ... *
@@ -264,7 +266,7 @@ Verfahren für die Richtpläne
 2
 
 Die Entwürfe der regionalen und kommunalen Richtpläne sind während 30 Tagen, der
-Entwurf des kantonalen Richtplans während 60 Tagen aufzulegen. Die Auflage ist öffentlich bekannt zu machen. *
+Entwurf des kantonalen Richtplans während 60 Tagen, bei nur geringfügigen Anpassungen nach § 14 Absatz 4 während 30 Tagen aufzulegen. Die Auflage ist öffentlich bekannt zu machen. *
 3
 
 Personen, Organisationen und Behörden der betroffenen Gebiete können sich zu den
@@ -290,11 +292,15 @@ Das Verfahren für die Anpassung der Richtpläne richtet sich nach § 13.
 
 4
 
-Der Regierungsrat kann den kantonalen Richtplan ohne Genehmigung des Kantonsrates geringfügig anpassen.
+Der Regierungsrat kann in allen Teilen des kantonalen Richtplans geringfügige Anpassungen selber vornehmen. *
 5
 
 Bei regionalen Richtplänen nimmt der Vorstand des regionalen Entwicklungsträgers,
 bei kommunalen Richtplänen die zuständige Stelle der Gemeinde geringfügige Anpassungen oder solche aufgrund übergeordneter Planungen vor. Eine Genehmigung des Regierungsrates ist nicht erforderlich. *
+
+6
+
+Nr. 735
 
 2.3 Nutzungsplanung
 2.3.1 Gemeinsame Bestimmungen
@@ -313,10 +319,6 @@ der Gestaltungsplan.
 2
 Sie sind für jedermann verbindlich.
 1
-
-6
-
-Nr. 735
 
 § 16 *
 
@@ -350,10 +352,9 @@ c.
 genehmigt Zonenpläne, Bau- und Zonenreglemente und Bebauungspläne.
 
 § 17a *
+§ 18
 
 …
-
-§ 18
 
 Anordnungen des Regierungsrates
 Verlangt es das öffentliche Interesse, kann der Regierungsrat eine Gemeinde nach ihrer
@@ -361,14 +362,18 @@ Anhörung verpflichten, ihren Zonenplan mit dem Bau- und Zonenreglement, Bebauun
 den regionalen Teilrichtplänen anzupassen. *
 1
 
+Nr. 735
+
+7
+
 2
 
 Kommt eine Gemeinde dieser Verpflichtung innert gesetzter Frist nicht nach, trifft der
 Regierungsrat an ihrer Stelle und auf ihre Kosten die erforderlichen Massnahmen.
+Falls notwendig kommt sinngemäss das Verfahren nach § 33b zur Anwendung. *
 3
 
-Die Verwaltungsgerichtsbeschwerde gegen die Anordnungen des Regierungsrates ist
-ausgeschlossen. *
+…*
 
 § 19
 
@@ -381,10 +386,6 @@ von § 20 Absatz 2 einzureichen. *
 2
 
 Gestaltungspläne können der Gemeinde zu einer Vorprüfung unterbreitet werden. *
-
-Nr. 735
-
-7
 
 § 20
 
@@ -431,21 +432,17 @@ Die Pläne und Reglemente sind in dem für ihren Erlass vorgeschriebenen Verfahr
 Änderung des Zonenplans, des Bau- und Zonenreglements oder von Bebauungsplänen
 auch im Verfahren nach den §§ 61–64 Absätze 1–4 aufgehoben werden. *
 
-2.3.2 Nutzungsziffern *
-§ 23 *
-
-Zweck und Anwendungsbereich6
-Zur Bestimmung der zulässigen maximalen und minimalen Nutzung in den Bauzonen
-können im Bau- und Zonenreglement Überbauungsziffern und Grünflächenziffern festgelegt werden.
-1
-
-6
-
-Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
-
 8
 
 Nr. 735
+
+2.3.2 Nutzungsziffern *
+§ 23 *
+
+Zweck und Anwendungsbereich4
+1
+Zur Bestimmung der zulässigen maximalen und minimalen Nutzung in den Bauzonen
+können im Bau- und Zonenreglement Überbauungsziffern und Grünflächenziffern festgelegt werden.
 
 § 24
 1
@@ -456,13 +453,14 @@ Nr. 735
 
 …*
 
-7
+5
 
 § 25 *
 
-Überbauungsziffer8
-1
+Überbauungsziffer6
 Die Überbauungsziffer ist das Verhältnis der anrechenbaren Gebäudefläche zur anrechenbaren Grundstücksfläche.
+1
+
 2
 
 Sie kann für Zonen, Nutzungen und Gebäude sowie innerhalb einer Zone differenziert
@@ -474,10 +472,9 @@ nach Gesamthöhen festgelegt werden.
 
 § 27 *
 
-Grünflächenziffer9
-Die Grünflächenziffer ist das Verhältnis der anrechenbaren Grünfläche zur anrechenbaren Grundstücksfläche.
+Grünflächenziffer7
 1
-
+Die Grünflächenziffer ist das Verhältnis der anrechenbaren Grünfläche zur anrechenbaren Grundstücksfläche.
 2
 
 Sie kann je nach Zone unterschiedlich festgelegt werden.
@@ -485,7 +482,7 @@ Sie kann je nach Zone unterschiedlich festgelegt werden.
 § 28
 1
 
-10
+8
 
 …*
 
@@ -495,6 +492,22 @@ Berechnungsweise
 Der Regierungsrat regelt das Nähere zur Berechnungsweise der Überbauungs- und der
 Grünflächenziffer in der Verordnung.
 1
+
+4
+5
+6
+7
+8
+
+Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
+Der Regierungsrat setzt die Aufhebung gemeindeweise in Kraft (vgl. Anhang 1).
+Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
+Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
+Der Regierungsrat setzt die Aufhebung gemeindeweise in Kraft (vgl. Anhang 1).
+
+Nr. 735
+
+9
 
 2.3.3 Baulinien und Baubereich *
 § 30 *
@@ -507,21 +520,6 @@ und geplanter Anlagen und Flächen sowie der baulichen Gestaltung.
 2
 
 Der Baubereich umfasst den bebaubaren Bereich, der abweichend von Abstandsvorschriften und Baulinien in einem Nutzungsplan festgelegt wird.
-
-7
-8
-9
-10
-
-Der Regierungsrat setzt die Aufhebung gemeindeweise in Kraft (vgl. Anhang 1).
-Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
-Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
-Der Regierungsrat setzt die Aufhebung gemeindeweise in Kraft (vgl. Anhang 1).
-
-Nr. 735
-
-9
-
 3
 
 Für Bauten und Anlagen über und unter dem Erdboden, für einzelne Gebäudeteile oder
@@ -549,7 +547,7 @@ ausdrücklich vorgesehen wird.
 Verfahren
 Sind Baulinien oder Baubereiche Bestandteil eines Nutzungsplanes, werden sie in dem
 für diesen Plan massgebenden Verfahren festgelegt, geändert oder aufgehoben. In den
-übrigen Fällen gelten sinngemäss die Vorschriften des Strassengesetzes 11 über das Verfahren bei Baulinienplänen (§§ 65 und 66).
+übrigen Fällen gelten sinngemäss die Vorschriften des Strassengesetzes 9 über das Verfahren bei Baulinienplänen (§§ 65 und 66).
 1
 
 2
@@ -565,6 +563,14 @@ Kantonsstrassen, Gewässern und Wäldern sind vom Regierungsrat zu genehmigen.
 
 …
 
+9
+
+SRL Nr. 755. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+10
+
+Nr. 735
+
 2.3.4 Kantonaler Nutzungsplan *
 § 33a *
 
@@ -577,14 +583,6 @@ Interesse liegender Bauten und Anlagen, die nicht nur von kommunalem Interesse s
 
 Der Standort, der voraussichtliche Umfang und der Zweck der im kantonalen Nutzungsplan vorgesehenen Nutzung müssen im kantonalen Richtplan als Festsetzung enthalten sein. Andernfalls ist der Richtplan im Verfahren nach § 13 vorgängig anzupassen,
 wobei die Frist für das öffentliche Auflageverfahren 30 Tage beträgt.
-
-11
-
-SRL Nr. 755. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-10
-
-Nr. 735
 
 § 33b *
 
@@ -620,6 +618,10 @@ alle weiteren in der gleichen Sache erforderlichen Bewilligungen und Verfügunge
 6
 Für die Eröffnung des Entscheids gilt sinngemäss § 196 Absatz 3.
 
+Nr. 735
+
+11
+
 2.3.5 Zonenplan, Bau- und Zonenreglement
 2.3.5.1 Allgemeine Bestimmungen *
 
@@ -641,18 +643,14 @@ Schutzzonen aus.
 2
 
 Bei der Zonenabgrenzung berücksichtigen sie insbesondere die Anliegen der Landwirtschaft und des Gewerbes sowie die Interessen an der Erhaltung, Erneuerung und Erweiterung bestehender Betriebe. Der Regierungsrat regelt das Nähere in der Verordnung.
-
-Nr. 735
-
-11
-
 3
 
-Die Bauzonen können unterteilt werden in Kern- oder Dorfzonen, Wohnzonen, Arbeitszonen, Weilerzonen, Zonen für öffentliche Zwecke, Zonen für Sport- und Freizeitanlagen, Grünzonen, Deponiezonen, Abbauzonen und Verkehrszonen.
+Die Bauzonen können unterteilt werden in Kern- oder Dorfzonen, Wohnzonen, Arbeitszonen, Zonen für öffentliche Zwecke, Zonen für Sport- und Freizeitanlagen, Grünzonen
+und Verkehrszonen. *
 4
 
 Die Nichtbauzonen können unterteilt werden in Landwirtschaftszonen, Reservezonen,
-Übrige Gebiete, Gefahrenzonen und Freihaltezonen.
+Übrige Gebiete, Gefahrenzonen, Freihaltezonen, Weilerzonen, Deponiezonen und Abbauzonen. *
 5
 
 Die Gemeinden können weitere Bau- und Nichtbauzonen vorsehen. Sie können auch
@@ -679,7 +677,13 @@ Gesamt-, Fassaden- und Traufhöhe, Gebäudelänge und -breite,
 Gestaltung der Bauten und Dächer, Dachneigung und Dachaufbauten,
 4.
 Bauweise (offen, geschlossen, verdichtet usw.),
+
+12
+
+Nr. 735
+
 5.
+
 besondere Nutzungsbeschränkungen (Verbot von Einkaufszentren in bestimmten
 Zonen, Differenzierung der Nutzung nach Gebäuden oder Geschossen usw.),
 6.
@@ -701,22 +705,13 @@ und über Ersatzabgaben nach dem Strassengesetz,
 Lebensräumen von Tieren und Pflanzen, Erhaltung und Schaffung von Aussichtspunkten,
 14. Höhe von Hochhäusern, soweit dies nicht in einem Bebauungsplan geregelt wird,
 15. Nebenräume, Energie-, Entsorgungs-, Kompostier- und Hundeversäuberungsanlagen,
-
-12
-
-Nr. 735
-
-16.
-17.
-18.
-19.
-20.
-
-Lager- und Ablagerungsplätze, Terrainveränderungen, Mauern und Einfriedungen,
-Baukontrollen und Bezugsbereitschaft neuer Wohnungen,
-Beschränkungen für die Erstellung von Zweitwohnungen,
-preisgünstigen Wohnungsbau,
-autoarmes oder autofreies Wohnen.
+16. Lager- und Ablagerungsplätze, Terrainveränderungen, Mauern und Einfriedungen,
+17. Baukontrollen und Bezugsbereitschaft neuer Wohnungen,
+18. Beschränkungen für die Erstellung von Zweitwohnungen,
+19. * preisgünstigen oder gemeinnützigen Wohnungsbau,
+20. autoarmes oder autofreies Wohnen.
+3
+Die Gemeinden können im Bau- und Zonenreglement vorsehen, dass Ein- oder Umzonungen bei Vorliegen eines öffentlichen Interesses an Bedingungen oder Auflagen geknüpft werden oder dass dabei eine Frist zur Überbauung festgelegt und bei unbenütztem Fristablauf die Zonenzuweisung entschädigungslos wieder geändert wird. *
 
 § 37
 
@@ -736,6 +731,11 @@ Zweck des Bau- und Zonenreglementes nicht zuwiderlaufen. Die öffentlichen und p
 3
 
 Im Bau- und Zonenreglement können bei einzelnen Bestimmungen weitere Ausnahmemöglichkeiten vorgesehen werden.
+
+Nr. 735
+
+13
+
 4
 
 Nachbarliegenschaften dürfen durch eine Ausnahmebewilligung nur unwesentlich
@@ -755,7 +755,7 @@ Baugebieten und die Folgen der nicht zeitgerechten Realisierung.
 3
 
 Kommt keine vertragliche Einigung zustande, kann die Gemeinde, wenn das öffentliche Interesse es rechtfertigt, nach acht Jahren seit Inkrafttreten der Gesetzesänderung
-vom 17. Juni 201312 oder seit Rechtskraft späterer Einzonungen ein Kaufrecht zum Verkehrswert ausüben. Über die Höhe des Verkehrswertes entscheidet im Streitfall die
+vom 17. Juni 201310 oder seit Rechtskraft späterer Einzonungen ein Kaufrecht zum Verkehrswert ausüben. Über die Höhe des Verkehrswertes entscheidet im Streitfall die
 Schätzungskommission. Die Gemeinde räumt den Grundeigentümern vorgängig mit
 Entscheid eine Frist von mindestens zwei Jahren zur bestimmungsgemässen Nutzung
 der Bauzone ein.
@@ -766,14 +766,7 @@ Auf diesem Weg erworbenes Land ist so bald als möglich, in der Regel in einem a
 
 Erweist sich die Bauzone nicht mehr als recht- oder zweckmässig, kann die Gemeinde
 anstelle der Ausübung des Kaufrechts gemäss Absatz 3 das Verfahren für eine Auszonung in die Wege leiten.
-12
-
-K 2013 1885 und G 2013 490, in Kraft seit 1. Januar 2014.
-
-Nr. 735
 6
-
-13
 
 Der Regierungsrat kann Ausführungsvorschriften erlassen.
 
@@ -802,6 +795,19 @@ im Rahmen von Gestaltungsplänen ist nicht gestattet.
 4
 
 Sie legt für bestimmte Gebiete eine bauliche Mindestnutzung für Neu- und Ersatzbauten fest.
+10
+
+K 2013 1885 und G 2013 490, in Kraft seit 1. Januar 2014.
+
+14
+
+Nr. 735
+
+5
+
+Sie hebt privatrechtliche Baubeschränkungen, die der Siedlungsentwicklung nach innen entgegenstehen, im Verfahren nach Enteignungsgesetz 11 auf. Der Regierungsrat
+kann in diesen Fällen das Enteignungsrecht auch Dritten erteilen. Die Höhe der Entschädigung wird im Streitfall von der Schätzungskommission festgesetzt. Die Gemeinde
+kann den interessierten Grundeigentümern die Kosten der Aufhebung der Baubeschränkungen nach Massgabe des ihnen erwachsenden Vorteils ganz oder teilweise überbinden. *
 
 § 40 *
 
@@ -839,10 +845,6 @@ Orts- oder Quartierkerne einzufügen.
 Wohnzone
 Die Wohnzone dient in erster Linie dem Wohnen.
 
-14
-
-Nr. 735
-
 2
 
 Zulässig sind Bauten, Anlagen und Nutzungen
@@ -853,9 +855,14 @@ für Dienstleistungs- und Gewerbebetriebe, sofern sich diese baulich und mit ihr
 Auswirkungen in die Wohnumgebung einfügen. Massgebend sind dabei die durch
 den Charakter und die Qualität des Wohnquartiers bestimmten örtlichen Verhältnisse.
 3
-Die Gemeinde kann Zonen für preisgünstigen Wohnungsbau ausscheiden, in denen
-eine gegenüber der zonengemässen Nutzung höhere Überbauungsziffer gewährt werden
-kann. *
+Die Gemeinde kann Zonen für preisgünstigen oder gemeinnützigen Wohnungsbau ausscheiden, in denen eine gegenüber der zonengemässen Nutzung höhere Überbauungsziffer gewährt werden kann. *
+11
+
+SRL Nr. 730
+
+Nr. 735
+
+15
 
 § 46 *
 
@@ -876,18 +883,7 @@ Wohnungen dürfen nur für Betriebsinhaber und für betrieblich an den Standort 
 
 § 47 *
 
-Weilerzone
-Die Weilerzone dient der Erhaltung und massvollen Entwicklung ländlicher Kleinsiedlungen. Sie darf nur für die durch die regionalen Entwicklungsträger als gemischt oder
-nicht landwirtschaftlich eingestuften Kleinsiedlungen festgelegt werden. *
-1
-
-2
-
-Zulässig sind Bauten, Anlagen und Nutzungen
-a.
-für die Land- und die Forstwirtschaft und
-b.
-für die im Bau- und Zonenreglement genau umschriebenen nicht land- und forstwirtschaftlichen Zwecke.
+…
 
 § 48 *
 
@@ -900,11 +896,6 @@ Die Zone für öffentliche Zwecke dient der Erfüllung vorhandener und vorausseh
 
 Zulässig sind Bauten, Anlagen und Nutzungen, die überwiegend zur Erfüllung öffentlicher Aufgaben benötigt werden und die das Bau- und Zonenreglement für die betreffende Zone konkret vorsieht. Bestehende zonenfremde Bauten und Anlagen dürfen belassen
 und unterhalten werden, bis sie oder der Boden für die Aufgaben im öffentlichen Interesse beansprucht werden.
-
-Nr. 735
-
-15
-
 3
 
 Die Gemeinde bezeichnet im Zonenplan jene Flächen speziell, für die sie das Enteignungsrecht mit der Genehmigung des Zonenplans erhalten will.
@@ -931,7 +922,14 @@ Grünzone
 Die Grünzone dient *
 a.
 der Erhaltung und Schaffung von Freiflächen im Baugebiet,
+1
+
+16
+
+Nr. 735
+
 b.
+
 der Gliederung grösserer zusammenhängender Baugebiete, insbesondere zur Trennung von Wohn- und Arbeitsgebieten sowie von Quartieren und Gemeinden, oder
 c.
 der Freihaltung von Bach-, Fluss- und Seeufern sowie Waldrändern im Siedlungsgebiet oder
@@ -940,31 +938,13 @@ der Sicherung von Grund- und Quellwasserschutzzonen im Siedlungsgebiet.
 2
 Zulässig sind Bauten, Anlagen und Nutzungen, die dem Zonenzweck entsprechen und
 die das Bau- und Zonenreglement für die betreffende Zone konkret vorsieht.
-1
-
 3
 
 Die Gemeinde bezeichnet im Zonenplan jene Flächen speziell, für die sie das Enteignungsrecht mit der Genehmigung des Zonenplans erhalten will.
 
 § 51 *
 
-Deponiezone, Abbauzone
-Die Deponiezone dient dem Ablagern von Abfällen. Die Abbauzone dient dem Abbau
-von Erden (Stein, Kies, Lehm, Sand und dergleichen).
-1
-
-2
-
-Zulässig sind Bauten, Anlagen und Nutzungen, die für die Ablagerung und die Wiederaufbereitung von Abfällen, den Abbau und die Aufbereitung von Erden oder die Rekultivierung und die Nachnutzung des Geländes erforderlich sind und die das Bau- und Zonenreglement für die betreffende Zone konkret vorsieht. Die Nachnutzung für die in die
-Deponie- oder in die Abbauzone einbezogene Fläche ist im Bau- und Zonenreglement,
-in einem kommunalen Richtplan oder in anderer geeigneter Weise aufzuzeigen.
-3
-
-Spätestens nach Abschluss der Deponie oder der Rekultivierung ist die betroffene Fläche im Zonenplanverfahren jener Zone zuzuteilen, die sich für die Nachnutzung eignet.
-
-16
-
-Nr. 735
+…
 
 § 52 *
 1
@@ -1006,7 +986,12 @@ Gebiete, in denen Speziallandwirtschaftszonen nicht gestattet sind,
 b.
 die Anforderungen an Erschliessungsanlagen, welche infolge der Ausscheidung
 von Speziallandwirtschaftszonen neu zu erstellen oder auszubauen sind,
+
+Nr. 735
 c.
+
+17
+
 die Überwälzung von Infrastrukturkosten, welche infolge der Ausscheidung von
 Speziallandwirtschaftszonen zusätzlich anfallen.
 
@@ -1017,18 +1002,15 @@ Speziallandwirtschaftszonen zusätzlich anfallen.
 § 55 *
 1
 2
-3
 
 Reservezone
 Die Reservezone umfasst Land, dessen Nutzung noch nicht bestimmt ist.
 In dieser Zone gelten die Bestimmungen der Landwirtschaftszone.
 
+3
+
 Bei ausgewiesenem Bedarf kann in der Reservezone langfristig die Bauzone erweitert
 werden.
-
-Nr. 735
-
-17
 
 § 56 *
 
@@ -1075,9 +1057,44 @@ die das Bau- und Zonenreglement für die betreffende Zone konkret vorsieht.
 
 Die Gemeinde bezeichnet im Zonenplan jene Flächen speziell, für die sie das Enteignungsrecht mit der Genehmigung des Zonenplans erhalten will.
 
+18
+
 § 59 *
 
+Nr. 735
 …
+
+§ 59a *
+
+Weilerzone
+Die Weilerzone dient der Erhaltung traditionell entstandener ländlicher Kleinsiedlungen. Sie darf nur für die durch die regionalen Entwicklungsträger als gemischt oder
+nicht landwirtschaftlich eingestuften Kleinsiedlungen festgelegt werden.
+1
+
+2
+
+Zulässig sind Bauten, Anlagen und Nutzungen
+a.
+für die Land- und die Forstwirtschaft und
+b.
+für die im Bau- und Zonenreglement genau umschriebenen nicht land- und forstwirtschaftlichen Zwecke, wobei nur untergeordnete bauliche Massnahmen (An-,
+Klein- und Umbauten, Nutzungsänderungen) und Ersatzneubauten zulässig sind.
+
+§ 59b *
+
+Deponiezone, Abbauzone
+Die Deponiezone dient dem Ablagern von Abfällen. Die Abbauzone dient dem Abbau
+von Erden (Stein, Kies, Lehm, Sand und dergleichen).
+1
+
+2
+
+Zulässig sind Bauten, Anlagen und Nutzungen, die für die Ablagerung und die Wiederaufbereitung von Abfällen, den Abbau und die Aufbereitung von Erden oder die Rekultivierung und die Nachnutzung des Geländes erforderlich sind und die das Bau- und Zonenreglement für die betreffende Zone konkret vorsieht. Die Nachnutzung für die in die
+Deponie- oder in die Abbauzone einbezogene Fläche ist im Bau- und Zonenreglement,
+in einem kommunalen Richtplan oder in anderer geeigneter Weise aufzuzeigen.
+3
+
+Spätestens nach Abschluss der Deponie oder der Rekultivierung ist die betroffene Fläche im Zonenplanverfahren jener Zone zuzuteilen, die sich für die Nachnutzung eignet.
 
 2.3.5.4 Schutzzonen
 
@@ -1089,13 +1106,7 @@ a.
 Bächen, Flüssen, Seen und ihren Ufern,
 b.
 besonders schönen sowie naturkundlich oder kulturgeschichtlich wertvollen Landschaften,
-
-18
-
-Nr. 735
-
 c.
-
 bedeutenden Ortsbildern, geschichtlichen Stätten sowie Natur- und Kulturdenkmälern,
 d.
 Lebensräumen für schutzwürdige Tiere und Pflanzen.
@@ -1106,6 +1117,10 @@ Gemeinde legt insbesondere die erforderlichen Bau- und Nutzungsbeschränkungen f
 3
 
 Die Gemeinde bezeichnet im Zonenplan jene Flächen speziell, für die sie das Enteignungsrecht mit der Genehmigung des Zonenplans erhalten will.
+
+Nr. 735
+
+19
 
 2.3.5.5 Ortsplanungsverfahren
 
@@ -1148,10 +1163,6 @@ Kann die Einsprache nicht gütlich erledigt werden, teilt die Gemeinde dem Einsp
 mit, warum den Stimmberechtigten oder dem Gemeindeparlament beantragt werde, die
 Einsprache abzuweisen oder darauf nicht einzutreten. *
 
-Nr. 735
-
-19
-
 § 63 *
 
 Beschlussfassung
@@ -1173,6 +1184,10 @@ seit dem Tag der Beschlussfassung mit dem Rechtsmittelhinweis mit. *
 Die Beschlüsse der Stimmberechtigten oder des Gemeindeparlamentes können innert
 20 Tagen seit dem Tag der Beschlussfassung mit Verwaltungsbeschwerde beim Regierungsrat angefochten werden.
 
+20
+
+Nr. 735
+
 § 64 *
 
 Genehmigung, Rechtswirkung
@@ -1189,7 +1204,7 @@ sinngemäss § 196 Absatz 3.
 3
 
 Der Entscheid des Regierungsrates kann mit Verwaltungsgerichtsbeschwerde beim
-Kantonsgericht13 angefochten werden, soweit der Regierungsrat über die Beschwerden
+Kantonsgericht12 angefochten werden, soweit der Regierungsrat über die Beschwerden
 befindet oder Anordnungen trifft, an deren Änderung oder Aufhebung ein schutzwürdiges Interesse besteht.
 4
 
@@ -1205,16 +1220,8 @@ kann in diesen Fällen das Enteignungsrecht auch Dritten erteilen.
 § 64a *
 1
 
-13
-
 Kosten
 Die Gemeinde trägt die Kosten für das Ortsplanungsverfahren.
-Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
-2013 (G 2012 189), wurde in den §§ 64, 71, 79, 172 und 206 die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-
-20
-
-Nr. 735
 
 2
 
@@ -1224,6 +1231,15 @@ Vorhabens, kann die Gemeinde die Kosten teilweise oder ganz den interessierten G
 
 Einigen sich die Grundeigentümer nicht über die Verteilung der Kosten, überbindet die
 Gemeinde diese im Perimeterverfahren.
+
+12
+
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
+2013 (G 2012 189), wurde in den §§ 64, 71, 79, 172 und 206 die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+
+Nr. 735
+
+21
 
 2.3.6 Sondernutzungspläne *
 2.3.6.1 Allgemeine Bestimmungen *
@@ -1264,11 +1280,6 @@ Kosten teilweise oder ganz überbinden.
 2
 
 Die Grundeigentümer tragen die Kosten für die Ausarbeitung und den Erlass eines Gestaltungsplanes nach Massgabe der ihnen erwachsenden Vor- und Nachteile. Wo erhebliche öffentliche Interessen an einem Gestaltungsplan bestehen, kann die Gemeinde Beiträge leisten.
-
-Nr. 735
-
-21
-
 3
 
 Einigen sich die Grundeigentümer nicht über die Verteilung der Kosten, überbindet die
@@ -1277,6 +1288,10 @@ Gemeinde diese im Perimeterverfahren.
 § 67 *
 
 …
+
+22
+
+Nr. 735
 
 2.3.6.2 Bebauungsplan *
 
@@ -1318,10 +1333,6 @@ Die Gemeinwesen und die Körperschaften, die öffentliche Zwecke erfüllen, sind
 
 …
 
-22
-
-Nr. 735
-
 § 74 *
 
 Erlass
@@ -1332,6 +1343,11 @@ Es ist Sache der Grundeigentümer, Gestaltungspläne aufzustellen, zu ändern un
 
 Bei Uneinigkeit der beteiligten Grundeigentümer kann die Gemeinde auf begründetes
 Gesuch eines oder mehrerer Beteiligter den Gestaltungsplan aufstellen, ändern oder aufheben.
+
+Nr. 735
+
+23
+
 3
 
 Wo eine Gestaltungsplanpflicht im Sinn von § 75 Absatz 1 festgelegt ist, kann die
@@ -1346,13 +1362,13 @@ Soweit es öffentliche Interessen sonst erfordern, kann die Gemeinde von den Gru
 
 Verhältnis zur Bau- und Zonenordnung und zum Bebauungsplan
 Die Gemeinde kann im Zonen- oder im Bebauungsplan Gebiete mit Gestaltungsplanpflicht festlegen. Im Bau- und Zonenreglement oder in den Vorschriften zum Bebauungsplan sind für diese Gebiete ergänzende Vorschriften namentlich zum Inhalt und zu
-den Zielen von Gestaltungsplänen sowie zum Ausmass und zu den Kriterien für Abweichungen von der Bau- und Zonenordnung und vom Bebauungsplan zu erlassen. Die maximal zulässige Abweichung ist bei der Gesamthöhe auf 3 m und bei der Überbauungsziffer auf 20 Prozent begrenzt. 14 *
+den Zielen von Gestaltungsplänen sowie zum Ausmass und zu den Kriterien für Abweichungen von der Bau- und Zonenordnung und vom Bebauungsplan zu erlassen. Die maximal zulässige Abweichung ist bei der Gesamthöhe auf 3 m und bei der Überbauungsziffer auf 20 Prozent begrenzt. 13 *
 1
 
 2
 
 Im Übrigen kann der Gestaltungsplan von der Bau- und Zonenordnung oder vom Bebauungsplan abweichen, sofern die im Bau- und Zonenreglement dafür festgelegte Mindestfläche erreicht wird und der Zonencharakter gewahrt bleibt. Die maximal zulässige
-Abweichung ist bei der Gesamthöhe und bei der Überbauungsziffer auf zehn Prozent begrenzt.15 *
+Abweichung ist bei der Gesamthöhe und bei der Überbauungsziffer auf zehn Prozent begrenzt.14 *
 3
 
 Die Gemeinde kann die Abweichungen nach Absatz 2 gewähren, wenn
@@ -1365,25 +1381,23 @@ c.
 grössere zusammenhängende Grünflächen und eine qualitätsvolle Umgebungsgestaltung vorgesehen sind sowie abseits des Verkehrs gelegene, qualitativ hochstehende Spielplätze und andere Freizeitanlagen erstellt werden,
 d.
 ein qualitativ hochstehendes Konzept der Erschliessungsanlagen vorliegt,
-14
-15
-
-Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
-Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
-
-Nr. 735
-
-23
-
 e.
-
 besondere Massnahmen zum sparsamen Umgang mit Energie und zur Verwendung von erneuerbaren Energieträgern getroffen werden.
 4
-Sie kann im Bau- und Zonenreglement zur Gewährung von Abweichungen weitere Anforderungen (Qualität, gemeinnütziger Wohnungsbau usw.) vorsehen.
+Sie kann im Bau- und Zonenreglement zur Gewährung von Abweichungen weitere Anforderungen (Qualität, preisgünstiger oder gemeinnütziger Wohnungsbau usw.) vorsehen. *
 
 § 76 *
+13
+14
 
 …
+
+Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
+Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
+
+24
+
+Nr. 735
 
 § 77 *
 
@@ -1432,10 +1446,6 @@ Geltungsdauer
 Wird mit den Bauarbeiten nicht innert fünf Jahren seit dem Inkrafttreten des Gestaltungsplanes begonnen, erlischt der Gestaltungsplan.
 1
 
-24
-
-Nr. 735
-
 2
 
 Die Gemeinde kann die Geltungsdauer des Gestaltungsplanes um zwei Jahre erstrecken. Sie kann die Geltungsdauer ein zweites Mal um zwei Jahre verlängern, wenn ausserordentliche Umstände dies rechtfertigen. *
@@ -1446,6 +1456,10 @@ Die Gemeinde kann die Geltungsdauer des Gestaltungsplanes um zwei Jahre erstreck
 
 Zweck
 Die Planungszonen dienen der Sicherstellung der Nutzungsplanung.
+
+Nr. 735
+
+25
 
 2
 
@@ -1490,11 +1504,6 @@ Hinweis auf die Einsprachemöglichkeit während der Auflagefrist bekannt zu gebe
 
 Die Einsprachen sind während der Auflagefrist mit einem Antrag und dessen Begründung schriftlich bei der in der öffentlichen Bekanntmachung und in der Bekanntgabe an
 die Grundeigentümer angegebenen Behörde einzureichen. Sie haben keine aufschiebende Wirkung.
-
-Nr. 735
-
-25
-
 4
 
 Die Verwaltungsgerichtsbeschwerde gegen den Einspracheentscheid der zur Bestimmung der Planungszone zuständigen Behörde hat keine aufschiebende Wirkung.
@@ -1510,6 +1519,10 @@ mit ihrer öffentlichen Auflage wirksam.
 
 Neue Nutzungspläne und neue Bau- und Nutzungsvorschriften gelten ab dem Zeitpunkt ihrer öffentlichen Auflage als Planungszone. Gleichzeitig verlieren die Pläne und
 Vorschriften gemäss Absatz 1 ihre Wirkung.
+
+26
+
+Nr. 735
 
 3 Landumlegung und Grenzregulierung
 3.1 Landumlegung
@@ -1555,10 +1568,6 @@ Sie soll so weit als möglich mit einem Planungs- oder Bewilligungsverfahren koo
 
 …
 
-26
-
-Nr. 735
-
 § 90 *
 
 Einleitung
@@ -1576,6 +1585,11 @@ Im Entscheid ist der Zweck der Landumlegung anzugeben und das Landumlegungsgebie
 
 Der Entscheid ist öffentlich bekannt zu machen und den beteiligten Grundeigentümern
 mitzuteilen.
+
+Nr. 735
+
+27
+
 5
 
 Zur Sicherstellung der Landumlegung kann eine Planungszone erlassen werden. Die
@@ -1595,7 +1609,7 @@ Eigentum zuzuweisen, soweit sie nicht dem Gemeinwesen abzutreten sind.
 
 2
 
-Die Abtretung von Flächen oder Rechten zu öffentlichen Zwecken ist nach den Vorschriften des Enteignungsgesetzes 16 zu entschädigen, wenn keine gütliche Einigung erzielt werden kann.
+Die Abtretung von Flächen oder Rechten zu öffentlichen Zwecken ist nach den Vorschriften des Enteignungsgesetzes 15 zu entschädigen, wenn keine gütliche Einigung erzielt werden kann.
 
 § 93 *
 
@@ -1615,17 +1629,11 @@ Reicht der Anteil eines Grundeigentümers an der Verteilungsmasse zur Bildung ei
 überbaubaren Grundstückes nicht aus, ist eine entsprechende Geldentschädigung zu entrichten.
 
 § 94 *
-16
 
 …
 
-SRL Nr. 730. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-Nr. 735
-
 § 95 *
 
-27
 …
 
 § 96 *
@@ -1634,6 +1642,14 @@ Vorprüfung
 Vor der öffentlichen Auflage des Landumlegungsplanes ist beim Bau-, Umwelt- und
 Wirtschaftsdepartement ein Vorprüfungsverfahren im Sinn von § 19 Absatz 1 durchzuführen.
 1
+
+15
+
+SRL Nr. 730. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+28
+
+Nr. 735
 
 § 97 *
 
@@ -1681,19 +1697,19 @@ auf eine Vorprüfung verzichtet werden kann,
 b.
 bei schriftlicher Zustimmung aller Betroffenen auf die öffentliche Bekanntmachung des Entscheids zur Einleitung des Landumlegungsverfahrens verzichtet
 werden kann,
-1
-
-28
 c.
-d.
-e.
-
-Nr. 735
 bei schriftlicher Zustimmung aller Betroffenen auf die öffentliche Bekanntmachung und die öffentliche Auflage des Landumlegungsplanes verzichtet werden
 kann,
+d.
 der Landumlegungsentscheid keiner Genehmigung des Regierungsrates bedarf,
+e.
 der Entscheid der Gemeinde für das Inkrafttreten der neuen Rechtsverhältnisse
 massgebend ist.
+1
+
+Nr. 735
+
+29
 
 § 100
 1
@@ -1741,25 +1757,244 @@ Die Gemeinde gibt den Betroffenen Gelegenheit, sich zur vorgesehenen Grenzberein
 Die Gemeinde legt die neuen Grenzen, die allfällig zu leistenden Entschädigungen und
 die Verteilung der Kosten fest.
 
+30
+
 Nr. 735
 
-29
-
-4 Übernahmepflicht, Entschädigungen und Beiträge
-4.1 Übernahmepflicht
+4 Planungsvorteile und -nachteile und Beiträge *
+4.1 Planungsvorteile *
 § 105
 
-Pflicht zur Übernahme von Grundstücken
-Die Pflicht zur Übernahme von Baugrundstücken, die durch Baulinien zerschnitten
-werden, regelt sich nach den Vorschriften des Strassengesetzes.
+Abgabepflicht *
+Grundeigentümer, deren Land durch eine Änderung der Bau- und Zonenordnung
+oder den Erlass oder die Änderung eines Bebauungsplanes (Planänderung) einen Mehrwert erfährt, haben eine Mehrwertabgabe zu entrichten. Alle Rechtsnachfolger haften solidarisch für die im Zeitpunkt des Liegenschaftserwerbs noch ausstehenden Mehrwertabgaben. *
+1
+
+Gemeinwesen im Sinn von § 5 des Gesetzes über die Grundstückgewinnsteuer 16 sind
+von der Abgabe befreit. *
+2
+
+3
+
+Sofern ein Mehrwert von mehr als 100 000 Franken anfällt, wird eine Mehrwertabgabe
+erhoben: *
+a.
+bei der neuen und dauerhaften Zuweisung von Land in eine Bauzone (Einzonung),
+b.
+bei der Umzonung von Land von einer Bauzone in eine andere Bauzonenart (Umzonung) in Gebieten mit Bebauungs- oder Gestaltungsplanpflicht,
+c.
+bei der Anpassung von Nutzungsvorschriften (Aufzonung) in Gebieten mit Bebauungs- oder Gestaltungsplanpflicht,
+d.
+beim Erlass oder bei der Änderung eines Bebauungsplanes.
+4
+Einzonungen von weniger als 300 m² sind von der Abgabe befreit. *
+5
+
+Parzellierungen zur Umgehung der Abgabepflicht bleiben unbeachtlich. *
+
+§ 105a *
+
+Vertraglicher Mehrwertausgleich
+Die Gemeinde kann bei Um- und Aufzonungen in Gebieten mit Bebauungs- oder Gestaltungsplanpflicht sowie bei Erlass oder Änderung eines Bebauungsplanes anstelle der
+Veranlagung einer Mehrwertabgabe mit den Grundeigentümern einen verwaltungsrechtlichen Vertrag abschliessen.
 1
 
 2
 
-Die Übernahmepflicht obliegt der Gemeinde, welche die Baulinien festgelegt hat. Bei
-Baulinien entlang Strassen bleiben die Bestimmungen des Strassengesetzes vorbehalten.
+Solche Verträge regeln Rechte und Pflichten der Grundeigentümer und des zuständigen
+Gemeinwesens im Zusammenhang mit der Verwirklichung eines Bauvorhabens. Gegenstand solcher Verträge können insbesondere sein:
+a.
+die Beteiligung an der Infrastruktur, insbesondere an der Förderung des öffentlichen Verkehrs und der Zugänglichkeit seiner Haltestellen,
+b.
+die Beteiligung an der Gestaltung des öffentlichen Raums, insbesondere an der
+Erstellung und Gestaltung von Parks, Plätzen und anderen öffentlich zugänglichen
+Freiräumen, Grünanlagen und Erholungseinrichtungen,
+c.
+die Beteiligung an öffentlichen Einrichtungen und Anlagen von kommunaler Bedeutung für Soziales, Gesundheit, Bildung und erneuerbare Energien,
+16
 
-4.2 Entschädigungen
+SRL Nr. 647
+
+Nr. 735
+
+31
+
+d.
+
+der Abtausch oder die Abtretung von Grundstücken oder Grundstücksteilen, die
+Einräumung von Bau- oder Nutzungsrechten für Bauten und Anlagen im öffentlichen Interesse,
+e.
+die Schaffung von preisgünstigem oder gemeinnützigem Wohnraum,
+f.
+die Verpflichtung zur Überbauung innert einer bestimmten Frist,
+g.
+die Vereinbarung eines Kaufrechts zugunsten des Gemeinwesens im Fall der
+Nichtüberbauung,
+h.
+die Verteilung der Planungskosten, die Finanzierung von Machbarkeitsstudien,
+Studienaufträgen und Wettbewerben.
+3
+Sind die Grundeigentümer mit einer vertraglichen Lösung nicht einverstanden, können
+sie die Veranlagung der Mehrwertabgabe verlangen.
+
+§ 105b *
+
+Höhe und Bemessung der Mehrwertabgabe
+Die Höhe der Mehrwertabgabe beträgt bei Einzonungen, bei Um- und Aufzonungen in
+Gebieten mit Bebauungs- oder Gestaltungsplanpflicht sowie bei Erlass oder Änderung
+eines Bebauungsplanes 20 Prozent des Mehrwerts.
+1
+
+2
+
+Der Mehrwert entspricht der Differenz zwischen dem Verkehrswert des Landes mit und
+ohne Planänderung. Er ist mit anerkannten Methoden zu bestimmen.
+3
+
+Der bei einer Einzonung errechnete Mehrwert ist um den Betrag zu kürzen, der innert
+zwei Jahren seit Rechtskraft der Einzonung zur Beschaffung einer landwirtschaftlichen
+Ersatzbaute zur Selbstbewirtschaftung im Sinn von Artikel 5 Absatz 1 quater des Bundesgesetzes über die Raumplanung verwendet wird. Die Dauer des Baubewilligungs- und eines allfälligen Beschwerdeverfahrens oder eines Zivilverfahrens ist nicht mitzurechnen.
+
+§ 105c *
+
+Fälligkeit der Mehrwertabgabe und Rückerstattung
+Bei Einzonungen wird die Mehrwertabgabe fällig
+a.
+bei der Überbauung des Grundstücks nach Rechtskraft der Baubewilligung,
+b.
+beim Verkauf des Grundstücks mit dem Eintritt der neuen Rechtslage.
+2
+Bei Um- und Aufzonungen in Gebieten mit Bebauungs- oder Gestaltungsplanpflicht
+sowie bei Erlass oder Änderung eines Bebauungsplanes wird die Mehrwertabgabe fällig
+a.
+bei Neubauten oder erheblichen Änderungen an bestehenden Bauten nach
+Rechtskraft der Baubewilligung,
+b.
+beim Verkauf des Grundstücks mit dem Eintritt der neuen Rechtslage.
+3
+Bei teilweiser Überbauung eines eingezonten Grundstücks und – auch wenn nur ein
+Teil der neu insgesamt zulässigen Nutzung realisiert wird – bei Um- und Aufzonungen
+in Gebieten mit Bebauungs- oder Gestaltungsplanpflicht sowie bei Erlass oder Änderung eines Bebauungsplanes wird die gesamte Mehrwertabgabe fällig.
+1
+
+4
+
+Es besteht kein Anspruch auf Rückerstattung der Mehrwertabgabe bei einer späteren
+Nutzungsplanänderung.
+
+32
+
+Nr. 735
+
+§ 105d *
+
+Verteilung und Verwendung der Erträge
+Die Erträge aus der Mehrwertabgabe für Einzonungen werden einem vom Kanton verwalteten Fonds zugewiesen. Die Fondsmittel sind in erster Linie zur Finanzierung von
+Entschädigungen zur Reduktion überdimensionierter Bauzonen (Rückzonungen), inklusive Verfahrenskosten und Zinskosten bei Vorfinanzierung durch die Gemeinde, zu verwenden. Die überschüssigen Mittel sind hälftig für weitere kantonale Massnahmen der
+Raumplanung nach Artikel 3 des Raumplanungsgesetzes und für die Rückverteilung an
+die Gemeinden nach einem vom Regierungsrat festzusetzenden Schlüssel zu verwenden.
+1
+
+2
+
+Einigen sich Kanton, Gemeinde und betroffene Grundeigentümer bei kompensatorischen Auszonungen gütlich über die dafür zu leistende Entschädigung, kann der als
+Mehrwertabgabe für die gleichzeitige Einzonung geschuldete Betrag ganz oder teilweise
+dafür eingesetzt werden.
+3
+
+Der Ertrag aus der Mehrwertabgabe für Um- und Aufzonungen in Gebieten mit Bebauungs- oder Gestaltungsplanpflicht sowie für den Erlass oder die Änderung eines Bebauungsplanes fällt der Standortgemeinde zu und ist für weitere Massnahmen der Raumplanung nach Artikel 3 des Raumplanungsgesetzes, insbesondere für Massnahmen zur inneren Verdichtung, für Aufwertungen des öffentlichen Raums und von Natur und Landschaft sowie für die Förderung der Siedlungsqualität und des preisgünstigen oder
+gemeinnützigen Wohnungsbaus zu verwenden.
+4
+
+Der Mittelbedarf für die Aufgaben nach Absatz 1 ist periodisch zu überprüfen. Die Mittelaufteilung ist anzupassen, wenn für die Äufnung von Mitteln zur Finanzierung der
+Entschädigungen nach Absatz 1 kein Bedarf mehr besteht. Nicht für Entschädigungen
+benötigte Fondsmittel werden an die Gemeinden rückverteilt.
+5
+
+Die Aufwendungen des Kantons für die Verwaltung des Fonds werden diesem vorab
+belastet.
+
+§ 105e *
+
+Verfahren
+Die Gemeinde veranlagt die Mehrwertabgabe nach Rechtskraft der Planänderung, welche einen Mehrwert des Grundstücks zur Folge hat. Die Gemeinde kann die Veranlagung aufschieben, wenn zur Überbauung eines Gebiets zusätzlich der Erlass eines Bebauungs- oder Gestaltungsplanes erforderlich ist.
+1
+
+2
+
+Gegen die Veranlagung kann bei der Veranlagungsbehörde innert 30 Tagen nach Zustellung der Verfügung schriftlich Einsprache erhoben werden. Die Bestimmungen von
+§ 154 des Steuergesetzes17 gelten sinngemäss. Gegen die Einspracheentscheide der Veranlagungsbehörde ist innert 30 Tagen seit Zustellung die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht steht auch die Ermessenskontrolle zu.
+
+17
+
+SRL Nr. 620
+
+Nr. 735
+
+33
+
+3
+
+Wird die verfügte Mehrwertabgabe fällig, stellt die Gemeinde den Betrag in Rechnung.
+Bei der Fälligkeit infolge Überbauung des Grundstücks nach § 105c Absätze 1a und 2a
+kann die Gemeinde eine Zahlungsfrist von maximal 12 Monaten gewähren. Ist der Eintritt der Fälligkeit strittig, kann der Grundeigentümer innert 30 Tagen seit Zustellung der
+Rechnung einen mit Verwaltungsgerichtsbeschwerde anfechtbaren Entscheid zur Fälligkeit verlangen. Der Abgabebetrag ist nach Ablauf von 30 Tagen seit Rechnungstellung
+nach einem vom Regierungsrat festzusetzenden Zinssatz zu verzinsen. Eine Verwaltungsgerichtsbeschwerde hemmt den Zinsenlauf nicht.
+4
+
+Soweit in diesem Gesetz nichts anderes geregelt wird, gelten für die Veranlagung und
+den Bestand der Forderung sinngemäss die §§ 25, 27 Absätze 2 und 3, 28 Absätze 2 und
+3, 32 Absatz 3, 33 Absätze 1 und 2 sowie 34 des Gesetzes über die Grundstückgewinnsteuer18.
+5
+
+Der Gemeinde steht bei Einzonungen fünf Prozent des Abgabebetrags als pauschale
+Entschädigung für ihren Veranlagungs- und Bezugsaufwand zu.
+6
+
+Dem Kanton steht ein Einsichtsrecht in die kommunalen Akten der Veranlagungsverfahren für Einzonungen zu. Dem Bau-, Umwelt- und Wirtschaftsdepartement steht die
+Einsprache gegen Veranlagungsverfügungen und die Verwaltungsgerichtsbeschwerde
+gegen Einspracheentscheide der Gemeinde zu.
+7
+
+Der Status des Grundstücks bezüglich Mehrwertabgabe ist öffentlich.
+
+§ 105f *
+
+Gesetzliches Pfandrecht
+Zur Sicherung der Forderungen und Verzugszinsen aus der Erhebung der Mehrwertabgabe besteht zugunsten des Kantons und der Gemeinden je ein den übrigen Pfandrechten
+im Rang vorgehendes gesetzliches Pfandrecht, und zwar für die Dauer von zwei Jahren
+seit Fälligkeit. Unter Vorbehalt von Artikel 836 Absatz 2 des Schweizerischen Zivilgesetzbuches19 (ZGB) ist kein Eintrag im Grundbuch erforderlich.
+1
+
+§ 105g *
+
+Verhältnis zum Steuerrecht
+Mehrwertabgaben sind anrechenbare Aufwendungen bei der Grundstückgewinnsteuer
+und geschäftsmässig begründeter Aufwand bei den ordentlichen Steuern.
+1
+
+2
+
+Das gilt auch für einen vertraglich festgelegten Mehrwertausgleich bis höchstens 30
+Prozent des Mehrwerts der Planänderung.
+
+§ 105h *
+1
+
+18
+19
+
+Ergänzendes Recht
+Der Regierungsrat regelt das Nähere in der Verordnung.
+
+SRL Nr. 647
+SR 210
+
+34
+
+Nr. 735
+
+4.2 Planungsnachteile *
 § 106
 
 Grundsatz
@@ -1793,10 +2028,6 @@ Versorgungsunternehmen zu, die im Einverständnis des zuständigen Gemeinwesens 
 Aufgabe im öffentlichen Interesse erfüllen.
 1
 
-30
-
-Nr. 735
-
 2
 
 Beitragspflichtig sind auch interessierte Eigentümer von Anlagen jeder Art wie Geleise, Leitungen, Kanäle, Seilbahnen und dergleichen, soweit diese nicht bereits als Bestandteil eines Grundstücks erfasst werden.
@@ -1813,6 +2044,10 @@ Nachteile, die den Grundstücken aus dem Werk entstehen, zu bemessen.
 Die Summe der Beiträge der Interessierten darf zusammen mit dem Gemeindeanteil
 und allfälligen Leistungen von Bund, Kanton usw. die Gesamtkosten nicht übersteigen.
 
+Nr. 735
+
+35
+
 § 111 *
 
 Pfandrecht
@@ -1827,7 +2062,7 @@ Dauer von zwei Jahren je seit Fälligkeit.
 
 Ergänzendes Recht
 
-Der Regierungsrat regelt das Nähere mit Verordnung17.18
+Der Regierungsrat regelt das Nähere mit Verordnung20.21
 
 5 Bauvorschriften
 5.1 Allgemeine Bestimmungen
@@ -1836,23 +2071,10 @@ Der Regierungsrat regelt das Nähere mit Verordnung17.18
 Baubegriffe und Messweisen
 Der Kanton regelt abschliessend die Anwendbarkeit der Baubegriffe und Messweisen
 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe vom
-22. September 200519. *
+22. September 200522. *
 1
 
-17
-
-18
-19
-
-Verordnung über Grundeigentümer-Beiträge an öffentliche Werke (Perimeterverordnung) vom
-16. Oktober 1969 (SRL Nr. 732).
-Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
-SRL Nr. 737
-
-Nr. 735
 2
-
-31
 
 Für die folgenden Baubegriffe und Messweisen gilt:
 a.
@@ -1870,7 +2092,23 @@ d.
 Anbauten sind mit einem anderen Gebäude zusammengebaut, überschreiten eine
 Gesamthöhe von 4,5 m und eine anrechenbare Gebäudefläche von 50 m² nicht
 und enthalten nur Nebennutzflächen.
+
+20
+
+21
+22
+
+Verordnung über Grundeigentümer-Beiträge an öffentliche Werke (Perimeterverordnung) vom
+16. Oktober 1969 (SRL Nr. 732).
+Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
+SRL Nr. 737
+
+36
+
+Nr. 735
+
 e.
+
 Die Fassadenflucht ist die Mantelfläche, gebildet aus den lotrechten Geraden
 durch die äussersten Punkte des Baukörpers über dem massgebenden Terrain. Vorspringende und unbedeutend rückspringende Gebäudeteile werden nicht berücksichtigt.
 f.
@@ -1898,10 +2136,6 @@ wenn die Nutzbarkeit eines Geschosses durch die Balkenlage bestimmt wird.
 3
 Der Regierungsrat regelt das Nähere zu den Baubegriffen und Messweisen in der Verordnung.
 
-32
-
-Nr. 735
-
 § 113
 
 Benützung öffentlichen Grundes
@@ -1922,6 +2156,11 @@ Erfordert es das öffentliche Interesse, können Kanton und Gemeinden sowie Unte
 unentgeltlich Zeichen und Einrichtungen wie Strassentafeln, Verkehrssignale, Hinweistafeln für Verteilnetze, Vorrichtungen für Fahrleitungen und Beleuchtungen, Hydranten
 usw. anbringen lassen. Dabei haben sie die Wünsche der betroffenen Grundeigentümer
 für Art und Standort der Anbringung soweit als möglich zu berücksichtigen.
+
+Nr. 735
+
+37
+
 2
 
 Die Kosten für Erstellen, Unterhalt, Verlegen und Entfernen dieser Anlagen und für die
@@ -1942,7 +2181,7 @@ zu berücksichtigen hat.
 
 2
 
-Ihr Entscheid kann mit Verwaltungsbeschwerde beim Regierungsrat angefochten werden. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen.
+Ihr Entscheid kann mit Verwaltungsbeschwerde beim Regierungsrat angefochten werden. *
 
 § 116
 
@@ -1950,10 +2189,6 @@ Reklameverordnung
 Der Regierungsrat erlässt für das ganze Gebiet des Kantons eine Reklameverordnung.
 Die Verordnung regelt das Anbringen und die Gestaltung von Reklamen im Freien.
 1
-
-Nr. 735
-
-33
 
 2
 
@@ -1978,6 +2213,10 @@ ganz oder teilweise der Gemeinde übertragen. *
 
 Grundsatz
 Für die Erschliessung der Grundstücke gelten die bundesrechtlichen Vorschriften.
+
+38
+
+Nr. 735
 
 § 117a *
 
@@ -2006,19 +2245,14 @@ a.
 selber vorzunehmen; dazu können sie die Übertragung des den Gemeinden zustehenden Enteignungsrechts verlangen,
 b.
 durch eine unverzinsliche Bevorschussung der anfallenden Kosten zu erwirken.
-1
-
-34
-
-Nr. 735
-
 2
-
 Die Gemeinde entscheidet über die Privaterschliessung oder die Bevorschussung nach
 Absatz 1 und bestimmt den Zeitpunkt und die Modalitäten der Rückerstattung der durch
 die interessierten Grundeigentümer erbrachten finanziellen Vorleistungen. Hat die
 Gemeinde Erschliessungsleistungen zu erbringen, entscheidet die zuständige Stelle der
 Gemeinde gestützt auf einen Kreditbeschluss nach Massgabe des kommunalen Rechts.
+1
+
 3
 
 Der Regierungsrat regelt das Nähere in der Verordnung.
@@ -2041,6 +2275,10 @@ Ausfahrten, Ausgänge und Garagenvorplätze
 Ausfahrten und Ausgänge auf Strassen und Plätze sind so anzulegen, dass die Verkehrsteilnehmer nicht behindert oder gefährdet werden.
 1
 
+Nr. 735
+
+39
+
 2
 
 Die Garagenvorplätze müssen so gross sein, dass die Fahrzeuge vor der Garage abgestellt werden können, ohne das Trottoir oder die Fahrbahn in Anspruch zu nehmen. Die
@@ -2059,18 +2297,10 @@ einen kurzfristigen, schadlosen Stau bewirken.
 5.3.1 Grenzabstand
 § 120 *
 
-Messweise20
+Messweise23
 Der Grenzabstand ist die Entfernung zwischen der projizierten Fassadenlinie und der
 Parzellengrenze.
 1
-
-20
-
-Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
-
-Nr. 735
-
-35
 
 2
 
@@ -2101,13 +2331,25 @@ Vorspringende und unbedeutend rückspringende Gebäudeteile bleiben bei der Bere
 
 …*
 
-21
+24
 
 § 122 *
 
-Ordentlicher Grenzabstand22
+Ordentlicher Grenzabstand25
 Für Bauten gelten abhängig von der zulässigen Gesamthöhe gemäss Bau- und Zonenordnung, Bebauungsplan und Gestaltungsplan folgende minimale ordentliche Grenzabstände:
 1
+
+23
+24
+25
+
+Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
+Der Regierungsrat setzt die Aufhebung gemeindeweise in Kraft (vgl. Anhang 1).
+Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
+
+40
+
+Nr. 735
 
 zulässige Gesamthöhe
 
@@ -2143,29 +2385,17 @@ Der Regierungsrat regelt das Nähere in der Verordnung.
 
 …*
 
-21
-22
-23
-
-23
-
-Der Regierungsrat setzt die Aufhebung gemeindeweise in Kraft (vgl. Anhang 1).
-Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
-Der Regierungsrat setzt die Aufhebung gemeindeweise in Kraft (vgl. Anhang 1).
-
-36
-
-Nr. 735
+26
 
 § 124 *
 1
 
-Grenzabstand bei Kleinbauten und Anbauten24
+Grenzabstand bei Kleinbauten und Anbauten27
 Bei Kleinbauten und Anbauten beträgt der minimale Grenzabstand 3 m.
 
 § 125 *
 
-Grenzabstand bei Unterniveaubauten und unterirdischen Bauten25
+Grenzabstand bei Unterniveaubauten und unterirdischen Bauten28
 Unterniveaubauten sind Gebäude, die mit Ausnahme der Erschliessung sowie der Geländer und Brüstungen höchstens 1 m über das massgebende respektive über das tiefer
 gelegte Terrain hinausragen. Ihr minimaler Grenzabstand beträgt 2 m.
 1
@@ -2176,10 +2406,22 @@ Unterirdische Bauten sind Gebäude, die mit Ausnahme der Erschliessung sowie der
 Geländer und Brüstungen vollständig unter dem massgebenden respektive unter dem
 tiefer gelegten Terrain liegen. Sie dürfen an die Grenze gebaut werden.
 
+26
+27
+28
+
+Der Regierungsrat setzt die Aufhebung gemeindeweise in Kraft (vgl. Anhang 1).
+Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
+Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
+
+Nr. 735
+
+41
+
 § 126 *
 
 Grenzabstand bei Mauern, Einfriedungen, Böschungen und
-Gewächsen26
+Gewächsen29
 1
 Stützmauern, freistehende Mauern und Einfriedungen, die nicht mehr als 1,5 m über
 das massgebende Terrain hinausragen, dürfen an die Grenze gestellt werden. Übersteigen sie dieses Mass, sind sie um das Doppelte ihrer Mehrhöhe, höchstens aber 4 m, von
@@ -2189,7 +2431,7 @@ der Grenze zurückzusetzen.
 Für Böschungen und Aufschüttungen sind diese Bestimmungen sinngemäss anzuwenden.
 3
 
-Der Grenzabstand bei Gewächsen richtet sich nach den Vorschriften des Einführungsgesetzes zum Zivilgesetzbuch 27.
+Der Grenzabstand bei Gewächsen richtet sich nach den Vorschriften des Einführungsgesetzes zum Zivilgesetzbuch 30.
 
 § 127 *
 
@@ -2209,20 +2451,6 @@ die Grenze gebaut, beträgt der seitliche Abstand, gemessen ab der Fassade bezie
 Gebäude mindestens 3,5 m von der Grenze und 7 m vom Nachbargebäude.
 1
 
-24
-25
-26
-27
-
-Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
-Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
-Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
-SRL Nr. 200
-
-Nr. 735
-
-37
-
 2
 
 Wo die geschlossene Bauweise oder der Grenzbau zulässig ist, können sich die Nachbarn gegenseitig das Recht und die Pflicht zum Zusammenbau einräumen. Ein solches
@@ -2236,12 +2464,22 @@ auf oder an der Grenze steht, keine Fenster oder Türen angebracht oder später 
 
 Dachüberlagerungen, Verbindungen nur in den Dachrändern, Weiterführung einer einzigen Hauswand und dergleichen gelten nicht als Zusammenbau.
 
+29
+30
+
+Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
+SRL Nr. 200
+
+42
+
+Nr. 735
+
 5.3.2 Gebäudeabstand
 § 130 *
 
-Messweise28
-Der Gebäudeabstand ist die Entfernung zwischen den projizierten Fassadenlinien zweier Gebäude.
+Messweise31
 1
+Der Gebäudeabstand ist die Entfernung zwischen den projizierten Fassadenlinien zweier Gebäude.
 
 § 131 *
 1
@@ -2254,23 +2492,14 @@ Der minimale Gebäudeabstand entspricht der Summe der gesetzlichen Grenzabständ
 Bei Bauten auf dem gleichen Grundstück ist der minimale Gebäudeabstand so zu bemessen, wie wenn eine Grenze zwischen ihnen wäre.
 
 § 132 *
-
-Besondere Gebäudeabstände29
 1
+
+Besondere Gebäudeabstände32
 Bei Kleinbauten beträgt der minimale Gebäudeabstand 4 m.
+
 2
 
 Bauten, die eine Gesamthöhe von 3 m und eine Grundfläche von 10 m² nicht überschreiten und nur Nebennutzflächen enthalten, haben in der Regel keinen Gebäudeabstand einzuhalten.
-
-28
-29
-
-Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
-Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
-
-38
-
-Nr. 735
 
 5.3.3 Ausnahmen bei Grenz- und Gebäudeabständen
 § 133 *
@@ -2299,7 +2528,20 @@ h.
 für Lärmschutzeinrichtungen,
 i.
 für zeitlich befristete Bauten, wobei von den Nachbargrundstücken die ordentlichen Abstände einzuhalten sind,
+1
+
+31
+32
+
+Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
+Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
+
+Nr. 735
+
+43
+
 j.
+
 zur Schaffung harmonischer Übergänge zwischen Bauzonen, wenn die zulässige
 Gesamthöhe deutlich unterschritten wird,
 k.
@@ -2311,8 +2553,6 @@ wenn sich benachbarte Grundeigentümer im Rahmen einer öffentlich beurkundeten 
 2
 Eine Ausnahmebewilligung darf nur erteilt werden, wenn die öffentlichen Interessen
 und schutzwürdige private Interessen nicht wesentlich beeinträchtigt werden.
-1
-
 3
 
 Soll in den Fällen von Absatz 1a–l ein Grenzabstand von weniger als 2 m bewilligt
@@ -2326,10 +2566,6 @@ Der Regierungsrat regelt das Nähere in der Verordnung.
 Einrichtungen im öffentlichen Interesse
 Abweichend von den Abstandsvorschriften dürfen auf öffentlichem Grund Einrichtungen wie Brunnen, Schutzdächer, Verteilerkästen, Billettautomaten und Lärmschutzeinrichtungen erstellt und Pflanzungen vorgenommen werden, soweit das öffentliche Interesse es erfordert. Dabei ist auf die Umgebung und die Interessen benachbarter Grundeigentümer gebührend Rücksicht zu nehmen.
 1
-
-Nr. 735
-
-39
 
 5.3.4 Andere Abstände
 § 134a *
@@ -2356,6 +2592,11 @@ hat der Abstand der Baulinie zum Waldrand in der Regel mindestens 20 m zu betrag
 2
 
 Wo keine Baulinien bestehen, haben neue Bauten und Anlagen mindestens einen Abstand von 20 m zum Waldrand einzuhalten.
+
+44
+
+Nr. 735
+
 3
 
 Über die Bewilligung von Ausnahmen bis minimal 15 m Waldabstand für Wohn- und
@@ -2374,17 +2615,9 @@ Für die Haftung gelten die bundesrechtlichen Vorschriften.
 § 137 *
 1
 
-30
-
 Gewässerabstand
 
-Der Gewässerabstand richtet sich nach den Bestimmungen des Wasserbaugesetzes 30.
-
-SRL Nr. 760
-
-40
-
-Nr. 735
+Der Gewässerabstand richtet sich nach den Bestimmungen des Wasserbaugesetzes 33.
 
 5.4 Höhenmasse *
 § 138
@@ -2408,15 +2641,28 @@ Nr. 735
 
 …*
 
-31
+34
 
 § 139 *
 
-Berechnung32
+Berechnung35
 1
 Die Gesamthöhe ist der grösste Höhenunterschied zwischen den höchsten Punkten der
 Dachkonstruktion und den lotrecht darunter liegenden Punkten auf dem massgebenden
 Terrain. Die Gemeinde legt die Gesamthöhen fest.
+
+33
+34
+35
+
+SRL Nr. 760
+Der Regierungsrat setzt die Aufhebung gemeindeweise in Kraft (vgl. Anhang 1).
+Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
+
+Nr. 735
+
+45
+
 2
 
 Der Regierungsrat legt das zulässige Mass für den die Gesamthöhe übersteigenden Bereich zwischen den höchsten Punkten der Dachkonstruktion und der Oberkante der
@@ -2440,16 +2686,6 @@ Die Traufhöhe ist der ausgemittelte Höhenunterschied zwischen Fassadenlinie un
 Bei gestaffelten Baukörpern wird die zulässige Gesamt-, Fassaden- und Traufhöhe für
 jeden der versetzten Gebäudeteile separat berechnet.
 
-31
-32
-
-Der Regierungsrat setzt die Aufhebung gemeindeweise in Kraft (vgl. Anhang 1).
-Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
-
-Nr. 735
-
-41
-
 5.5 Schutz des Orts- und Landschaftsbildes sowie der
 Kulturdenkmäler *
 § 140
@@ -2466,14 +2702,17 @@ Wo es nach den örtlichen Verhältnissen zweckmässig ist, sind Bauten und Anlag
 begrünen.
 
 § 140a *
+§ 141
 
 …
-
-§ 141
 
 Gebäude- und Grundstückunterhalt
 Bauten und Anlagen und ihre Umgebung sind zur Wahrung eines schutzwürdigen Ortsund Landschaftsbildes in gutem Zustand zu erhalten.
 1
+
+46
+
+Nr. 735
 
 § 142 *
 
@@ -2482,7 +2721,7 @@ archäologischer Fundstellen
 1
 Bei Veränderungen an Gebäuden oder Gebäudeteilen von geschichtlicher, kunstgeschichtlicher oder besonderer architektonischer Bedeutung, insbesondere an solchen, die
 im Bauinventar gemäss dem Gesetz über den Schutz der Kulturdenkmäler vom 8. März
-196033 eingetragen sind, ist der Bausubstanz, dem Charakter, der Gestalt und der optischen Wirkung dieser Bauten Rechnung zu tragen. Das gilt auch für Neubauten und Änderungen an bestehenden Bauten in der Umgebung solcher Bauwerke.
+196036 eingetragen sind, ist der Bausubstanz, dem Charakter, der Gestalt und der optischen Wirkung dieser Bauten Rechnung zu tragen. Das gilt auch für Neubauten und Änderungen an bestehenden Bauten in der Umgebung solcher Bauwerke.
 2
 
 In historischen Ortskernen sind Neubauten und bauliche Veränderungen im Massstab,
@@ -2500,20 +2739,13 @@ Dienststelle zu bewilligen. Die Bewilligung ist gebührenfrei.
 
 Im Übrigen richtet sich der Schutz bedeutender Gebäude und Anlagen sowie historischer Ortskerne nach dem Gesetz über den Schutz der Kulturdenkmäler vom 8. März
 1960. Diesem Schutz stehen die Anliegen des energieeffizienten Bauens und der Nutzung erneuerbarer Energien als gleichwertige öffentliche Interessen gegenüber. *
-33
-
-SRL Nr. 595. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-42
-
-Nr. 735
 
 § 143 *
 
 Antennen und vergleichbare Anlagen
 Die Zulässigkeit von Aussenantennen und vergleichbaren Anlagen für den Empfang
 von Radio- und Fernsehprogrammen richtet sich nach Artikel 53 des Bundesgesetzes
-über Radio und Fernsehen vom 21. Juni 199134.
+über Radio und Fernsehen vom 21. Juni 199137.
 1
 
 2
@@ -2523,7 +2755,7 @@ Natur- und Kunstdenkmäler das Interesse an den mit den Anlagen empfangbaren Inf
 3
 
 Im Weiteren sind die umweltrechtlichen Erlasse, insbesondere die Verordnung über den
-Schutz vor nichtionisierender Strahlung vom 23. Dezember 199935, zu beachten.
+Schutz vor nichtionisierender Strahlung vom 23. Dezember 199938, zu beachten.
 
 § 144 *
 
@@ -2533,13 +2765,25 @@ Schutz vor nichtionisierender Strahlung vom 23. Dezember 199935, zu beachten.
 
 …
 
+36
+37
+38
+
+SRL Nr. 595. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SR 784.40
+SR 814.710
+
+Nr. 735
+
+47
+
 5.6 Sicherheit
 § 145
 
 Allgemeines
 Alle Bauten und Anlagen müssen in Konstruktion und Material die für ihren Zweck
 notwendige Festigkeit und Feuersicherheit aufweisen. Sie sind so zu erstellen und zu unterhalten, dass weder Menschen noch Sachen gefährdet werden. Insbesondere haben sie
-genügende Sicherheit für ihre Bewohner und Benützer zu bieten. Der Regierungsrat erlässt in der Vollzugsverordnung die notwendigen Vorschriften. 36
+genügende Sicherheit für ihre Bewohner und Benützer zu bieten. Der Regierungsrat erlässt in der Vollzugsverordnung die notwendigen Vorschriften. 39
 1
 
 2
@@ -2555,20 +2799,6 @@ Rutsch oder Steinschlag ausgehen. *
 Bei Bau-, Unterhalts- und Abbrucharbeiten sind bauseits alle Sicherungsmassnahmen
 zu treffen, die zum Schutz der Nachbarschaft und der Verkehrsteilnehmer erforderlich
 sind.
-
-34
-35
-36
-
-SR 784.40
-SR 814.710
-Die Erfordernisse der Feuersicherheit sind im Gesetz über den Feuerschutz (SRL Nr. 740) und in den
-dazu erlassenen Verordnungen festgelegt.
-
-Nr. 735
-
-43
-
 5
 
 Die Gemeinde verhält die Grundeigentümer zur Vornahme der gemäss den Absätzen 1–
@@ -2596,9 +2826,23 @@ Nähere in der Verordnung. *
 
 Brandmauern
 
-Die Pflicht zur Erstellung von Brandmauern ist im Gesetz über den Feuerschutz 37 und
-in der Vollzugsverordnung38 geregelt.
+Die Pflicht zur Erstellung von Brandmauern ist im Gesetz über den Feuerschutz 40 und
+in der Vollzugsverordnung41 geregelt.
 1
+
+39
+
+40
+41
+
+Die Erfordernisse der Feuersicherheit sind im Gesetz über den Feuerschutz (SRL Nr. 740) und in den
+dazu erlassenen Verordnungen festgelegt.
+SRL Nr. 740
+SRL Nr. 740a
+
+48
+
+Nr. 735
 
 2
 
@@ -2627,27 +2871,25 @@ oder Teile von solchen in geeigneter Weise behandelt werden. *
 5
 
 Über Streitigkeiten um die zivilrechtlichen Vorschriften der Absätze 2 und 3 entscheidet der Zivilrichter.
-37
-38
-
-SRL Nr. 740
-SRL Nr. 740a
-
-44
-
-Nr. 735
 
 § 148 *
+§ 149 *
 
 …
 
-§ 149 *
-
 Seilbahnen und Skilifte
-Die Errichtung, die Änderung und der Betrieb von nicht eidgenössisch konzessionspflichtigen Seilbahnen und Skiliften bedarf einer Bewilligung der zuständigen Dienststelle nach den Bestimmungen des interkantonalen Konkordats über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte vom 15. Oktober 195139. Ist überdies
+Die Errichtung, die Änderung und der Betrieb von nicht eidgenössisch konzessionspflichtigen Seilbahnen und Skiliften bedarf einer Bewilligung der zuständigen Dienststelle nach den Bestimmungen des interkantonalen Konkordats über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte vom 15. Oktober 195142. Ist überdies
 eine Baubewilligung im Sinn von § 196 erforderlich, finden die Vorschriften zum Baubewilligungsverfahren, insbesondere zur Verfahrenskoordination, Anwendung
 (§§ 188 ff.).
 1
+
+42
+
+SRL Nr. 786
+
+Nr. 735
+
+49
 
 5.7 Schutz der Gesundheit
 5.7.1 Allgemeine Bestimmungen *
@@ -2685,14 +2927,6 @@ Räume, die zum Aufenthalt von Menschen bestimmt sind, müssen genügend belicht
 und lüftbar sein.
 1
 
-39
-
-SRL Nr. 786
-
-Nr. 735
-
-45
-
 2
 
 Wohn- und Schlafräume müssen mit Fenstern versehen sein, die unmittelbar ins Freie
@@ -2700,7 +2934,7 @@ führen und geöffnet werden können. Ausgenommen sind Fenster, die sich gegen W
 betragen.
 3
 
-Für den Einbau von Klima- und Lüftungsanlagen gelten die Bestimmungen des Energiegesetzes40.
+Für den Einbau von Klima- und Lüftungsanlagen gelten die Bestimmungen des Energiegesetzes43.
 4
 
 …*
@@ -2711,6 +2945,14 @@ Raummasse
 Die zum Aufenthalt von Menschen bestimmten Räume müssen ihrer Zweckbestimmung entsprechend genügend gross sein.
 1
 
+43
+
+SRL Nr. 773
+
+50
+
+Nr. 735
+
 2
 
 Wohn- und Schlafräume haben eine Bodenfläche von mindestens 10 m² und eine lichte
@@ -2719,6 +2961,18 @@ mindestens bei der Hälfte des Zimmers eingehalten werden. *
 3
 
 ... *
+
+§ 154a *
+
+Aussengeschoss- und Umgebungsflächen
+Für Wohngebäude mit sechs und mehr Wohnungen sind in angemessenem Umfang
+qualitativ hochstehende, der Wohn- und Aufenthaltsqualität dienende Aussengeschossund Umgebungsflächen zu erstellen.
+1
+
+2
+
+Die Gemeinde kann Ausnahmen bewilligen, wenn die Erstellung dieser Flächen aufgrund der örtlichen Verhältnisse nicht möglich oder zweckmässig ist oder die Wohn- und
+Aufenthaltsqualität anderweitig sichergestellt wird.
 
 § 155
 
@@ -2751,18 +3005,9 @@ und benützbar sein.
 Bei der Erneuerung, Änderung und Erweiterung sind bestehende öffentlich zugängliche Bauten und Anlagen den Bedürfnissen der Behinderten anzupassen.
 3
 
-Bei der Errichtung, Erneuerung, Änderung und Erweiterung von Wohngebäuden mit
-zusammen mindestens sechs Wohnungen und von Gebäuden mit mehr als 25
-Arbeitsplätzen sind die Bedürfnisse der Behinderten angemessen zu berücksichtigen.
-
-40
-
-SRL Nr. 773
-
-46
-
-Nr. 735
-
+Bei der Errichtung, Erneuerung, Änderung und Erweiterung von Wohngebäuden
+mit jeweils mindestens sechs Wohnungen und von Gebäuden mit jeweils mehr als 25
+Arbeitsplätzen sind die Bedürfnisse der Behinderten angemessen zu berücksichtigen. *
 4
 
 Auf Vorkehren für Behinderte darf nur verzichtet werden, wenn dadurch wesentliche
@@ -2770,6 +3015,10 @@ betriebliche Nachteile oder unverhältnismässige Mehrkosten entstehen oder ande
 5
 
 Der Regierungsrat erlässt Detailvorschriften über die baulichen Massnahmen für Behinderte in der Verordnung.
+
+Nr. 735
+
+51
 
 5.7.2 Spielplätze und Freizeitanlagen *
 § 158
@@ -2814,22 +3063,21 @@ entschieden. *
 Der Erlös der Ersatzabgaben ist zur Erstellung und zum Unterhalt von öffentlichen
 Spielplätzen und andern Freizeitanlagen zu verwenden.
 
-Nr. 735
-
-47
-
 5.7.3 Immissionsschutz *
 § 160 *
+§ 161
 
 …
-
-§ 161
 
 Vermeidung übermässiger Immissionen
 Bei den Bauarbeiten sind alle zumutbaren, dem Stand der Technik entsprechenden
 Massnahmen zu treffen, um übermässige Einwirkungen auf die Nachbarschaft durch
 Lärm, Staub, Erschütterungen usw. zu vermeiden.
 1
+
+52
+
+Nr. 735
 
 2
 
@@ -2865,13 +3113,10 @@ Ausnützung der Energie
 Gesamtüberbauungen und Einzelbauten sind so zu erstellen, dass sie mit möglichst geringem Aufwand an Energie wirtschaftlich genutzt werden können und die Umweltbelastung möglichst klein gehalten wird.
 1
 
-48
-
-Nr. 735
-
 2
 
-Bei der Planung von Gesamtüberbauungen und Einzelbauten ist der Einfluss von Besonnung, Wind, Höhenlage, Nutzung, Form der Bauten usw. auf den Wärmehaushalt angemessen zu berücksichtigen.
+Bei der Planung von Gesamtüberbauungen und Einzelbauten ist der Einfluss von Besonnung, Wind, Höhenlage, Nutzung, Form der Bauten usw. auf den Wärmehaushalt
+angemessen zu berücksichtigen.
 
 § 164
 
@@ -2879,6 +3124,10 @@ Isolation gegen Wärmeverlust
 Neubauten müssen die vorgeschriebenen Mindestanforderungen an die Wärmeisolation
 erfüllen.
 1
+
+Nr. 735
+
+53
 
 2
 
@@ -2918,17 +3167,17 @@ Die Festlegung und die Erhöhung der Wärmebezugspreise privater Fernheizwerke b
 5.9 Hochhäuser
 § 166 *
 1
+2
 
-Hochhäuser sind Bauten mit einer Gesamthöhe von mehr als 25 m.
+Hochhäuser sind Bauten mit einer Gesamthöhe von mehr als 30 m. *
+
+Sie dürfen nur an ortsplanerisch geeigneten Orten und nur aufgrund eines Bebauungsoder Gestaltungsplanes erstellt werden. Bei industriellen Bauten mit einer Gesamthöhe
+bis 40 m kann ausnahmsweise auf einen solchen Plan verzichtet werden. Für Hochhäuser mit einer Gesamthöhe von mehr als 40 m ist immer ein Bebauungsplan erforderlich. *
+
+54
 
 Nr. 735
 
-49
-
-2
-
-Sie dürfen nur an ortsplanerisch geeigneten Orten und nur aufgrund eines Bebauungsoder Gestaltungsplanes erstellt werden. Bei industriellen Bauten mit einer Gesamthöhe
-bis 35 m kann ausnahmsweise auf einen solchen Plan verzichtet werden. Für Hochhäuser mit einer Gesamthöhe von mehr als 35 m ist immer ein Bebauungsplan erforderlich.
 3
 
 Die Baubewilligung für ein Hochhaus ist an folgende erhöhte Anforderungen gebunden:
@@ -2974,10 +3223,6 @@ Für Einkaufszentren mit einer Nettofläche über 1500 m² und für Fachmarktzen
 einer Nettofläche über 3000 m² ist ein Gestaltungsplan erforderlich. *
 1
 
-50
-
-Nr. 735
-
 2
 
 Für Einkaufszentren mit einer Nettofläche über 6000 m² und für Fachmarktzentren mit
@@ -2989,9 +3234,15 @@ Der Gestaltungs- oder der Bebauungsplan hat insbesondere
 a.
 ein Einkaufs- oder ein Fachmarktzentrum mit der maximal zulässigen Nettofläche
 vorzusehen,
+
+Nr. 735
+
+55
+
 b.
-die Nutzung des Zentrums aufzuzeigen,
 c.
+
+die Nutzung des Zentrums aufzuzeigen,
 die bestehenden sowie die mit Blick auf den Standort, die Grösse, die Gestaltung
 und das Einzugsgebiet des Zentrums neu zu erstellenden oder zu ändernden
 Erschliessungsanlagen anzuführen,
@@ -3032,10 +3283,6 @@ Auf den Erlass eines Bebauungs- oder eines Gestaltungsplanes kann verzichtet wer
 wenn die Erfüllung der Anforderungen gemäss den §§ 170 und 171 aufgrund der geltenden Vorschriften oder eines anderen Nutzungsplanes sichergestellt ist.
 1
 
-Nr. 735
-
-51
-
 2
 
 Der Verzichtsentscheid ist durch die für den Erlass des Planes zuständige Instanz zu
@@ -3044,6 +3291,11 @@ treffen. Der Entscheid, auf einen Bebauungsplan zu verzichten, kann mit Verwaltu
 
 Der Entscheid, auf einen Bebauungsplan zu verzichten, bedarf der Genehmigung des
 Regierungsrates. Dieser entscheidet mit der Genehmigung über allfällige Verwaltungsbeschwerden.
+
+56
+
+Nr. 735
+
 4
 
 Der Entscheid des Regierungsrates kann mit Verwaltungsgerichtsbeschwerde beim
@@ -3090,10 +3342,6 @@ Verordnung.
 
 …
 
-52
-
-Nr. 735
-
 § 176 *
 
 …
@@ -3105,6 +3353,10 @@ Die Gemeinde kann das Abstellen von Fahrzeugen des fahrenden Volkes an den von i
 erlaubten Standorten und mit Zustimmung der Grundeigentümer während mehr als 30
 Tagen ohne Baubewilligung gestatten.
 1
+
+Nr. 735
+
+57
 
 5.12 Bestandesgarantie und Bauvorhaben ausserhalb der
 Bauzonen *
@@ -3139,7 +3391,7 @@ b.
 Zweckänderungen ohne bauliche Massnahmen (Art. 24a Bundesgesetz über die
 Raumplanung),
 c.
-nichtlandwirtschaftlichen Nebenbetrieben (Art. 24b Bundesgesetz über die Raumplanung, Art. 40 Raumplanungsverordnung41),
+nichtlandwirtschaftlichen Nebenbetrieben (Art. 24b Bundesgesetz über die Raumplanung, Art. 40 Raumplanungsverordnung44),
 d.
 bestehenden zonenwidrigen Bauten und Anlagen (Art. 24c Bundesgesetz über die
 Raumplanung, Art. 41 und 42 Raumplanungsverordnung),
@@ -3148,14 +3400,6 @@ zonenfremden gewerblichen Bauten und Anlagen (Art. 37a Bundesgesetz über die
 Raumplanung, Art. 43 Raumplanungsverordnung),
 f.
 weiteren dort vorgesehenen Fällen.
-
-41
-
-SR 700.1. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-
-Nr. 735
-
-53
 
 § 181 *
 
@@ -3171,6 +3415,14 @@ b. * hobbymässiger Tierhaltung (Art. 24d Abs. 1 bis Bundesgesetz über die Raum
 c.
 schützenswerten Bauten und Anlagen (Art. 24d Abs. 2 Bundesgesetz über die
 Raumplanung),
+44
+
+SR 700.1. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+
+58
+
+Nr. 735
+
 d.
 Bauten in Streusiedlungsgebieten (Art. 39 Abs. 1 Raumplanungsverordnung),
 e.
@@ -3213,23 +3465,22 @@ gewöhnlichen Lauf der Dinge kein Interesse der Öffentlichkeit oder der Nachbar
 Der Regierungsrat bestimmt in der Verordnung jene Bauten und Anlagen und jene Änderungen derselben, die
 a.
 in einem vereinfachten Verfahren nach § 198 bewilligt werden können,
-
-54
 b.
-
-Nr. 735
 in der Regel keiner Baubewilligung bedürfen.
 
 § 185 *
+§ 186
 
 …
-
-§ 186
 
 Bauplatzinstallationen
 Die für die Erstellung und die Änderung von Bauten und Anlagen auf dem Baugrundstück erforderlichen Bauplatzinstallationen, wie Krane, Baracken, Wasser-, Strom- und
 Telefonanschlüsse, Toilettenanlagen und dergleichen, gelten mit der Erteilung der Baubewilligung als bewilligt.
 1
+
+Nr. 735
+
+59
 
 § 187 *
 
@@ -3273,10 +3524,6 @@ Sicherung von Auflagen verfügt werden.
 
 …
 
-Nr. 735
-
-55
-
 § 191 *
 
 Baugespann und Profile
@@ -3288,6 +3535,10 @@ Anlage ersichtlich ist. Dabei sind die Oberkante des Erdgeschossbodens und die O
 2
 
 Das Baugespann darf bis zur rechtskräftigen Erledigung des Baubewilligungs- und eines allfälligen Beschwerdeverfahrens nicht beseitigt werden. Die Gemeinde oder, während des Beschwerdeverfahrens, die Beschwerdeinstanz können die vorzeitige Beseitigung des Baugespanns verfügen, wenn der Stand des Verfahrens es erlaubt. *
+
+60
+
+Nr. 735
 
 § 192 *
 
@@ -3325,10 +3576,6 @@ Ist der Regierungsrat Leitbehörde, erlässt er mit seinem Entscheid zugleich al
 Ist das Baubewilligungsverfahren das Leitverfahren, bestimmt der Regierungsrat in der
 Verordnung jene kantonale Behörde, welche in einem Entscheid die in der gleichen Sache erforderlichen Bewilligungen und Verfügungen aller kantonalen Behörden erlässt.
 
-56
-
-Nr. 735
-
 § 193 *
 
 Bekanntmachung und Auflage
@@ -3347,6 +3594,10 @@ Den Anstössern ist die öffentliche Auflage des Baugesuchs mit dem Hinweis auf 
 Einsprachemöglichkeit während der Auflagefrist bekannt zu geben. Als Anstösser gelten
 jene Eigentümer, deren Grundstücke an das Baugrundstück grenzen und von einer geplanten Baute oder Anlage nicht weiter als 25 m entfernt sind. Bei gemeinschaftlichem
 Eigentum kann die Bekanntgabe an die Verwaltung erfolgen.
+
+Nr. 735
+
+61
 
 § 194
 
@@ -3378,10 +3629,6 @@ Ist die Baubewilligung mit weiteren Bewilligungen und Verfügungen zu koordinier
 sorgt die Leitbehörde für widerspruchsfreie Entscheide und die inhaltliche Abstimmung
 allfälliger Auflagen und Bedingungen in der Baubewilligung und in den übrigen Entscheiden.
 
-Nr. 735
-
-57
-
 § 196 *
 
 Entscheid und Eröffnung
@@ -3400,6 +3647,11 @@ Der Entscheid über das Baugesuch und die Einsprachen werden der Bauherrschaft, 
 Grundeigentümern und den Einsprechern schriftlich durch Zustellung des Entscheids eröffnet. Sind neben der Baubewilligung weitere Bewilligungen und Verfügungen in der
 gleichen Sache erforderlich, eröffnet die Leitbehörde alle Entscheide nach Möglichkeit
 gemeinsam und gleichzeitig. *
+
+62
+
+Nr. 735
+
 4
 
 Zusammen mit den Entscheiden ist der Bauherrschaft ein Satz der mit dem Genehmigungsvermerk versehenen Pläne zu übermitteln.
@@ -3435,18 +3687,11 @@ das Bauprojekt nicht auszustecken ist,
 c.
 das Baugesuch weder öffentlich bekannt zu machen noch öffentlich aufzulegen
 ist,
-1
-
-58
-
-Nr. 735
-
-d. *
-
-das Baugesuch den betroffenen Grundeigentümern, die dem Bauvorhaben nicht
+d. * das Baugesuch den betroffenen Grundeigentümern, die dem Bauvorhaben nicht
 durch Unterschrift zugestimmt haben, mit dem Hinweis bekannt zu geben ist, dass
 sie innert 10 Tagen Einsprache erheben können.
-e.* …
+e. * …
+1
 
 § 198a *
 
@@ -3456,16 +3701,19 @@ oder Zweckänderung von Bauten und Anlagen Fristen und deren Wirkungen fest.
 1
 
 § 199 *
+§ 200
 
 …
-
-§ 200
 
 Baubeginn
 Vor dem unbenützten Ablauf der Beschwerdefrist oder vor der rechtskräftigen Erledigung eines ordentlichen Rechtsmittels und vor der Leistung einer allfälligen Sicherheit
 nach § 204 darf mit den Bauarbeiten nicht begonnen werden. Die zuständige Behörde
 kann dem Bauherrn in begründeten Fällen und auf sein Risiko den vorzeitigen Baubeginn bewilligen. *
 1
+
+Nr. 735
+
+63
 
 2
 
@@ -3492,10 +3740,6 @@ Ablauf der Frist gemäss Absatz 1a zu stellen.
 Planänderungen
 Für die Ausführung der Bauten und Anlagen sind die genehmigten Pläne verbindlich.
 
-Nr. 735
-
-59
-
 2
 
 Für jede Abweichung von den genehmigten Plänen ist das Baubewilligungsverfahren
@@ -3514,7 +3758,7 @@ dem Genehmigungsvermerk versehen sind.
 
 § 203 *
 
-Meldepflicht, Baukontrolle
+Meldepflicht, Bauaufsicht und -kontrolle *
 Zur Erleichterung der Baukontrolle sind der Gemeinde folgende Baustadien schriftlich
 anzuzeigen:
 a.
@@ -3526,17 +3770,26 @@ c.
 die Fertigstellung der Kanalisationsanlagen (vor dem Eindecken der Gräben),
 d.
 die Vollendung der Bauten und Anlagen vor dem Bezug.
-2
-In der Baubewilligung kann vorgeschrieben werden, dass die Erfüllung der darin enthaltenen Auflagen zu melden ist.
 1
 
+64
+
+Nr. 735
+
+2
+
+In der Baubewilligung kann vorgeschrieben werden, dass die Erfüllung der darin enthaltenen Auflagen zu melden ist.
 3
 
 Die Gemeinde hat innert drei Arbeitstagen seit Empfang der Anzeige die Übereinstimmung der Baute oder Anlage mit der Baubewilligung und mit den genehmigten Plänen
-und Unterlagen zu kontrollieren. Die amtlichen Stellen dürfen zur Ausübung ihrer Funktion das Baugrundstück und die benachbarten Grundstücke jederzeit betreten.
+und Unterlagen zu kontrollieren. *
 4
 
 Die Gemeinde kann verlangen, dass die Muster der Fassaden- und Dachgestaltung eingereicht werden.
+5
+
+Die amtlichen Stellen dürfen zur Ausübung ihrer Funktion das Baugrundstück und die
+benachbarten Grundstücke jederzeit betreten. Sie können nach Vorankündigung Flugaufnahmen von Grundstücken erstellen lassen. *
 
 § 204
 
@@ -3549,14 +3802,7 @@ würden oder als der Wert des gesicherten Interesses einzuschätzen ist.
 2
 
 Zur Sicherung von Auflagen können Eigentumsbeschränkungen verfügt werden. Handelt es sich dabei um Eigentumsbeschränkungen gemäss Artikel 962 Absatz 1 des
-Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB) 42, so muss die Baubewilligungsbehörde diese im Grundbuchblatt des Baugrundstücks auf Kosten des Bauherrn anmerken lassen. *
-42
-
-SR 210. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen..
-
-60
-
-Nr. 735
+Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB) 45, so muss die Baubewilligungsbehörde diese im Grundbuchblatt des Baugrundstücks auf Kosten des Bauherrn anmerken lassen. *
 
 § 205
 
@@ -3569,8 +3815,20 @@ Grundeigentümer und für die Bauausführung verantwortliche Personen haben für
 
 Rechtsmittel
 Alle in Anwendung des Bundesgesetzes über die Raumplanung und dieses Gesetzes erlassenen Entscheide und Beschlüsse können innert 20 Tagen, Zwischenentscheide innert
-10 Tagen mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht 43 angefochten werden, soweit dieses Gesetz nichts anderes bestimmt.
+10 Tagen mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht 46 angefochten werden, soweit dieses Gesetz nichts anderes bestimmt.
 1
+
+45
+46
+
+SR 210. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen..
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 19. Mai 2012, in Kraft seit dem 1. Juni
+2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt (in
+K 2013 1805 und G 2013 490 irrtümlich unterlassen).
+
+Nr. 735
+
+65
 
 § 207 *
 
@@ -3600,21 +3858,10 @@ Wird vor dem Erlass eines Entscheids oder Beschlusses, der in Anwendung des Bund
 durchgeführt, kann nur Beschwerde erheben,
 a.
 wer sich am Einspracheverfahren als Partei beteiligt hat oder
-1
-
-43
-
-Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 19. Mai 2012, in Kraft seit dem 1. Juni
-2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt (in
-K 2013 1805 und G 2013 490 irrtümlich unterlassen).
-
-Nr. 735
 b.
-
-61
-
 wer durch den Entscheid oder Beschluss nachträglich in seinen schutzwürdigen
 Interessen betroffen ist.
+1
 
 8 Aufsicht, Vollzug, Strafen
 § 208
@@ -3623,9 +3870,19 @@ Aufsicht
 Der Regierungsrat übt die Aufsicht über die Anwendung der Bau- und Nutzungsvorschriften aus. Er überwacht insbesondere die Erfüllung der Aufgaben, die den Gemeinden obliegen. *
 1
 
+1bis
+
+Der Regierungsrat beaufsichtigt den Vollzug des Bundesgesetzes über Zweitwohnungen47. *
 2
 
 Er sorgt für die Koordination der Verfahren bei den kantonalen Instanzen, die für Bauvorhaben eine Bewilligung erteilen müssen.
+47
+
+SR 702
+
+66
+
+Nr. 735
 
 § 209
 
@@ -3634,7 +3891,7 @@ Wer einer gestützt auf das Bundesgesetz über die Raumplanung und dieses Gesetz
 auf seine Kosten den rechtswidrigen Zustand zu beseitigen.
 1
 
-Die Gemeinde hat nach den Vorschriften des Verwaltungsrechtspflegegesetzes 44 für die
+Die Gemeinde hat nach den Vorschriften des Verwaltungsrechtspflegegesetzes 48 für die
 Wiederherstellung des gesetzmässigen Zustandes zu sorgen. *
 2
 
@@ -3651,27 +3908,14 @@ Wird mit den Bauarbeiten unberechtigterweise begonnen oder entspricht die Ausfü
 
 2
 
-Mit dem Erlass der Verfügung ist Busse gemäss Artikel 292 des Schweizerischen Strafgesetzbuches45 anzudrohen. *
+Mit dem Erlass der Verfügung ist Busse gemäss Artikel 292 des Schweizerischen Strafgesetzbuches49 anzudrohen. *
 3
 
-Baueinstellungsverfügungen können innert 10 Tagen mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht46 angefochten werden. Sie sind vorläufig vollstreckbar. *
+Baueinstellungsverfügungen können innert 10 Tagen mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht50 angefochten werden. Sie sind vorläufig vollstreckbar. *
 4
 
 Die Gemeinde kann zur Vollstreckung nötigenfalls die Hilfe der Polizei in Anspruch
 nehmen. *
-44
-45
-46
-
-SRL Nr. 40
-SR 311.0
-Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 19. Mai 2012, in Kraft seit dem 1. Juni
-2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt (in
-K 2013 1805 und G 2013 490 irrtümlich unterlassen).
-
-62
-
-Nr. 735
 
 § 211 *
 
@@ -3684,6 +3928,20 @@ so müssen sie im Grundbuch angemerkt werden.
 2
 
 Die zuständige Behörde oder Dienststelle lässt die öffentlich-rechtlichen Eigentumsbeschränkungen aufheben und im Grundbuch löschen, wenn die Voraussetzungen dahingefallen sind.
+
+48
+49
+50
+
+SRL Nr. 40
+SR 311.0
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 19. Mai 2012, in Kraft seit dem 1. Juni
+2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt (in
+K 2013 1805 und G 2013 490 irrtümlich unterlassen).
+
+Nr. 735
+
+67
 
 § 212 *
 
@@ -3700,7 +3958,7 @@ oder auf wessen Einsprache nicht eingetreten wird, trägt die dadurch verursacht
 3
 
 Der Regierungsrat regelt nach den Grundsätzen der Gebührenbemessung in den §§ 7–
-11 des Gebührengesetzes47 mit Verordnung unter anderem
+11 des Gebührengesetzes51 mit Verordnung unter anderem
 a. * die Gebühren für Vorprüfungen, Vorabklärungen, Stellungnahmen und Auskünfte
 in Bau- und Planungssachen,
 b.
@@ -3714,14 +3972,6 @@ Die Gebühren gemäss den Unterabsätzen a und b hat zu bezahlen, wer die entspr
 
 Die Gemeinden erlassen für die Bemessung der Gebühren, die für die Erfüllung ihrer
 planungs- und baurechtlichen Aufgaben zu erheben sind, eine Gebührenordnung.
-
-47
-
-SRL Nr. 680
-
-Nr. 735
-
-63
 
 § 213 *
 
@@ -3749,7 +3999,14 @@ Jedermann ist berechtigt, Übertretungen gemäss § 213 den Strafverfolgungsbeh�
 anzuzeigen.
 1
 
+51
+
+SRL Nr. 680
+
+68
 2
+
+Nr. 735
 
 ... *
 
@@ -3783,17 +4040,13 @@ anzuzeigen.
 
 …
 
-64
-
-Nr. 735
-
 9.2 Aufhebung bisherigen Rechts
 § 222
 
 Kantonales Recht
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 a.
-das Baugesetz des Kantons Luzern vom 15. September 197048,
+das Baugesetz des Kantons Luzern vom 15. September 197052,
 b. * …
 c. * …
 2
@@ -3808,6 +4061,14 @@ diesem Gesetz widersprechen. Bestimmungen in Bau- und Zonenreglementen der
 Gemeinden, welche einen Bonus für Dach- oder Attikageschosse vorsehen, werden aufgehoben. *
 1
 
+52
+
+G XVII 646 (SRL Nr. 735)
+
+Nr. 735
+
+69
+
 2
 
 Im Gebiet der Stadt Luzern bleiben die vom Regierungsrat vor der Genehmigung des
@@ -3818,12 +4079,30 @@ Zonenplans genehmigten Bebauungspläne in Kraft, soweit sie dem Zonenplan nicht 
 
 Anpassung des kommunalen Rechts an die Änderung vom 17. Juni 2013
 Die Zonenpläne und die Bau- und Zonenreglemente sind bis spätestens Ende 2023 den
-neuen Bestimmungen der Änderung vom 17. Juni 201349 anzupassen.
+neuen Bestimmungen der Änderung vom 17. Juni 201353 anzupassen.
 1
+
+2
+
+Zum Zeitpunkt der öffentlichen Auflage der Zonenpläne und Bau- und Zonenreglemente gemäss Absatz 1 nicht oder nur teilweise realisierte Bebauungs- und Gestaltungspläne können bis spätestens Ende 2023 noch nach den weiter geltenden älteren Bestimmungen gemäss Anhang 1 fertiggestellt werden. Diese Regelung gilt nicht für die von
+der Gemeinde in der Bau- und Zonenordnung speziell bezeichneten Bebauungs- und Gestaltungspläne. *
 
 § 225 *
 
 …
+
+§ 225a *
+
+Übergangsbestimmung der Änderung vom 19. Juni 2017
+Die §§ 105–105g über den Ausgleich von Planungsvorteilen sind anwendbar, wenn die
+zu einem Mehrwert führende Beschlussfassung der Stimmberechtigten oder des
+Gemeindeparlaments nach dem Inkrafttreten der Änderung vom 19. Juni 2017 erfolgt.
+1
+
+2
+
+Ein Anspruch auf Rückerstattung von Entschädigungszahlungen aus dem Fonds gemäss § 105d Absatz 1 besteht für alle Rückzonungen, die sich auf Artikel 15 Absatz 2
+der Änderung des Raumplanungsgesetzes vom 15. Juni 2012 stützen.
 
 § 226
 
@@ -3832,24 +4111,25 @@ Die bei Inkrafttreten dieses Gesetzes vom Gemeinderat noch nicht entschiedenen G
 die hängigen Verwaltungsgerichtsbeschwerden nach dem bisherigen Recht zu entscheiden.
 1
 
-48
-49
-
-G XVII 646 (SRL Nr. 735)
-K 2013 1885 und G 2013 490
-
-Nr. 735
-
-65
-
 § 227
 
 Inkrafttreten
-Das Gesetz tritt am 1. Januar 1990 in Kraft. Es unterliegt dem fakultativen Referendum50.
+Das Gesetz tritt am 1. Januar 1990 in Kraft. Es unterliegt dem fakultativen Referendum54.
 1
 
+53
+54
+
+K 2013 1885 und G 2013 490
+Das Planungs- und Baugesetz wurde am 11. März 1989 im Kantonsblatt veröffentlicht (K 1989 376).
+Die Referendumsfrist lief am 10. Mai 1989 unbenützt ab.
+
+70
+
+Nr. 735
+
 Anhang 1: Weiter geltende ältere Bestimmungen
-des PBG51
+des PBG55
 § A1-23
 
 Zweck und Andwendungsbereich der Bauziffern
@@ -3887,28 +4167,24 @@ Der Versiegelungsanteil ist die Verhältniszahl zwischen den versiegelten Fläch
 der Grundstücksfläche.
 1
 
-50
-
-51
-
-Das Planungs- und Baugesetz wurde am 11. März 1989 im Kantonsblatt veröffentlicht (K 1989 376).
-Die Referendumsfrist lief am 10. Mai 1989 unbenützt ab.
-Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) [SRL Nr. 737] bei und passte auf dieses Datum hin das Planungs- und
-Baugesetze (PBG) an diese Vereinbarung an. Gemäss Teil III der Änderung des PBG vom 17. Juni
-2013 (G 2013 490) gelten für die Gemeinden die im Folgenden aufgeführten älteren Bestimmungen
-des PBG, Stand 1. Juni 2013, bis zur gemeindeweisen Inkraftsetzung der neuen Bestimmungen durch
-den Regierungsrat weiter. Der Regierungsrat bezeichnet die Gemeinden, in denen die neuen Bestimmungen gelten, in einem separaten Beschluss (vgl. SRL Nr. 736a). Der Regierungsrat erlässt den Beschluss mit der Bezeichnung der ersten Gemeinde, in der die neuen Bestimmungen gelten.
-
-66
-
-Nr. 735
-
 § A1-75
 
 Verhältnis zu Nutzungsplänen und zum Bau- und Zonenreglement
 Der Gestaltungsplan kann vom Zonenplan, vom Bau- und Zonenreglement oder vom
 Bebauungsplan abweichen, sofern wegen der besonderen Verhältnisse eine eigene Regelung sinnvoll erscheint und der Zonencharakter gewahrt bleibt. Im Bau- und Zonenreglement ist die für solche Abweichungen erforderliche Mindestfläche für Gestaltungspläne festzulegen.
 1
+
+55
+
+Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) [SRL Nr. 737] bei und passte auf dieses Datum hin das Planungs- und
+Baugesetze (PBG) an diese Vereinbarung an. Gemäss Teil III der Änderung des PBG vom 17. Juni
+2013 (G 2013 490) gelten für die Gemeinden die im Folgenden aufgeführten älteren Bestimmungen
+des PBG, Stand 1. Juni 2013, bis zur gemeindeweisen Inkraftsetzung der neuen Bestimmungen durch
+den Regierungsrat weiter. Der Regierungsrat bezeichnet die Gemeinden, in denen die neuen Bestimmungen gelten, in einem separaten Beschluss (vgl. SRL Nr. 736a). Der Regierungsrat erlässt den Beschluss mit der Bezeichnung der ersten Gemeinde, in der die neuen Bestimmungen gelten.
+
+Nr. 735
+
+71
 
 2
 
@@ -3958,11 +4234,6 @@ verkleidet sind, gelten als Weichbauten.
 
 Bauten, deren Umfassungswände brennbar, aber nach aussen mit nicht brennbarem
 Material verkleidet sind, gelten als Massivbauten.
-
-Nr. 735
-
-67
-
 6
 
 Scheunen gelten als Weichbauten, auch wenn sie bis auf Stallhöhe gemauert oder nach
@@ -3974,6 +4245,10 @@ Ordentlicher Grenzabstand
 Der Grenzabstand beträgt die Hälfte der Fassadenhöhe, mindestens jedoch 4 m bei
 Massivbauten und 6 m bei Weichbauten.
 1
+
+72
+
+Nr. 735
 
 2
 
@@ -3993,7 +4268,9 @@ Oberkante Brüstung beziehungsweise Geländer zu messen.
 Bei Fassaden von mehr als 20 m Länge erhöht sich der Abstand zur gegenüberliegenden Grenze um einen Viertel der Mehrlänge bis auf höchstens 10 m. Bei Bauten mit drei
 und mehr Vollgeschossen werden eingeschossige Anbauten von nicht mehr als 3,5 m
 Fassadenhöhe, 4,5 m Firsthöhe und 10 m Länge für die Berechnung der Fassadenlänge
-nicht berücksichtigt. Dies gilt bei Bauten mit weniger als drei Vollgeschossen nur für angebaute Untergeschosse. Bei schräg zur Grenze verlaufenden Fassaden sind die im 10m-Bereich liegenden Fassadenabschnitte massgebend.
+nicht berücksichtigt. Dies gilt bei Bauten mit weniger als drei Vollgeschossen nur für
+angebaute Untergeschosse. Bei schräg zur Grenze verlaufenden Fassaden sind die im
+10-m-Bereich liegenden Fassadenabschnitte massgebend.
 6
 
 In Kern-, Dorf- und Arbeitszonen, in Gebieten mit geschlossener Bauweise und zur Erhaltung architektonisch und historisch wertvoller Ortsteile können im Bau- und Zonenreglement oder in einem Bebauungsplan unter Wahrung der Gesichtspunkte der Gesundheit, des Feuerschutzes und des Schutzes des Orts- und Landschaftsbildes kleinere
@@ -4010,10 +4287,6 @@ Im Bereich der ein- und zweigeschossigen Wohnzonen kann der minimale Grenzabstan
 Die Gemeinde holt vor ihrem Entscheid die Stellungnahme der Gebäudeversicherung
 ein.
 
-68
-
-Nr. 735
-
 § A1-124
 
 Grenzabstand bei Kleinbauten
@@ -4028,6 +4301,10 @@ Bei Unterniveaubauten, die um nicht mehr als 1 m über das gewachsene Terrain hi
 Bestimmung kann durch eine öffentlich beurkundete Vereinbarung geändert werden.
 Eine solche Vereinbarung ist von der Gemeinde zu genehmigen.
 1
+
+Nr. 735
+
+73
 
 2
 
@@ -4072,10 +4349,6 @@ Freistehende Kleinbauten von nicht mehr als 3,5 m Fassadenhöhe, 4,5 m Firsthöh
 45 m² Grundfläche haben bei Fassaden von nicht mehr als 10 m Länge einen Gebäudeabstand von 4 m, gemessen ab äusserstem Gebäudeteil, einzuhalten, sofern damit keine erhöhte Gefahr verbunden ist.
 1
 
-Nr. 735
-
-69
-
 2
 
 Für freistehende Kleinbauten mit nicht mehr als 3 m Firsthöhe, 4 m Fassadenlänge und
@@ -4096,6 +4369,10 @@ Bei der Berechnung der Anzahl Vollgeschosse ist das Untergeschoss dann mitzurech
 gewachsenen oder tiefer gelegten Terrain hinausragt. Weitere Untergeschosse dürfen
 nicht sichtbar sein. Ausgenommen sind die Zu- und Wegfahrten von Einstellhallen.
 1
+
+74
+
+Nr. 735
 
 2
 
@@ -4138,11 +4415,7 @@ tiefer gelegten Terrain bis zum höchsten Punkt des Daches gemessen.
 5
 
 Die Traufhöhe wird in ihrer Mitte ab dem ausgemittelten gewachsenen oder tiefer gelegten Terrain bis zur Unterkante des Dachgesimses gemessen.
-
-70
 6
-
-Nr. 735
 
 Die Gebäudehöhe kann auch mit Metermassen umschrieben werden.
 
@@ -4156,7 +4429,7 @@ Absatz 2 durch eine andere Regelung ersetzt werden.
 
 Nr. 735
 
-71
+75
 
 Änderungstabelle - nach Paragraf
 Element
@@ -4170,6 +4443,13 @@ Titel 1
 §4
 §5
 §6
+§ 7 Abs. 1
+§ 7 Abs. 1, a.
+§ 7 Abs. 1, b.
+§ 7 Abs. 1, c.
+§ 7 Abs. 1, d.
+§ 7 Abs. 2
+§ 7 Abs. 3
 §8
 §9
 § 10
@@ -4179,7 +4459,9 @@ Titel 1
 § 12 Abs. 1
 § 13 Abs. 1
 § 13 Abs. 2
+§ 13 Abs. 2
 § 13 Abs. 4
+§ 14 Abs. 4
 § 14 Abs. 5
 § 15 Abs. 1
 § 16
@@ -4188,6 +4470,8 @@ Titel 1
 § 17 Abs. 1, b.
 § 17a
 § 18 Abs. 1
+§ 18 Abs. 2
+§ 18 Abs. 3
 § 18 Abs. 3
 § 19 Abs. 1
 § 19 Abs. 2
@@ -4209,17 +4493,6 @@ Titel 2.3.2
 § 29
 Titel 2.3.3
 § 30
-§ 31
-§ 32
-§ 33
-Titel 2.3.4
-§ 33a
-§ 33b
-§ 33b Abs. 1
-Titel 2.3.5.1
-§ 34
-§ 35
-§ 36
 
 Beschlussdatum
 07.03.1989
@@ -4232,6 +4505,13 @@ Beschlussdatum
 19.01.2004
 08.05.2001
 17.06.2013
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
 17.06.2013
 17.06.2013
 17.06.2013
@@ -4241,7 +4521,9 @@ Beschlussdatum
 17.06.2013
 17.06.2013
 17.06.2013
+19.06.2017
 08.05.2001
+19.06.2017
 17.06.2013
 08.05.2001
 08.05.2001
@@ -4250,7 +4532,9 @@ Beschlussdatum
 17.06.2013
 08.05.2001
 17.06.2013
+19.06.2017
 08.05.2001
+19.06.2017
 17.06.2013
 19.03.2007
 08.05.2001
@@ -4271,17 +4555,6 @@ Beschlussdatum
 17.06.2013
 17.06.2013
 17.06.2013
-17.06.2013
-17.06.2013
-08.05.2001
-08.05.2001
-08.05.2001
-08.05.2001
-17.06.2013
-08.05.2001
-17.06.2013
-17.06.2013
-17.06.2013
 
 Inkrafttreten
 01.01.1990
@@ -4294,6 +4567,13 @@ Inkrafttreten
 01.04.2004
 01.01.2002
 01.01.2014
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2014
 01.01.2014
 01.01.2014
@@ -4303,7 +4583,9 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2018
 01.01.2002
+01.01.2018
 01.01.2014
 01.01.2002
 01.01.2002
@@ -4312,7 +4594,9 @@ Inkrafttreten
 01.01.2014
 01.01.2002
 01.01.2014
+01.01.2018
 01.01.2002
+01.01.2018
 01.01.2014
 01.01.2008
 01.01.2002
@@ -4333,17 +4617,6 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2014
-01.01.2002
-01.01.2014
-01.01.2014
-01.01.2014
 
 Änderung
 Erstfassung
@@ -4357,6 +4630,13 @@ geändert
 aufgehoben
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -4365,14 +4645,6 @@ geändert
 geändert
 aufgehoben
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
 geändert
 eingefügt
 geändert
@@ -4381,28 +4653,29 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 aufgehoben
 aufgehoben
 geändert
-aufgehoben
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
 eingefügt
-eingefügt
-eingefügt
+aufgehoben
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -4418,6 +4691,13 @@ G 2013 490
 G 2004 103
 G 2001 201
 G 2013 490
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
 G 2013 490
 G 2013 490
 G 2013 490
@@ -4427,7 +4707,9 @@ G 2001 201
 G 2013 490
 G 2013 490
 G 2013 490
+G 2017-104
 G 2001 201
+G 2017-104
 G 2013 490
 G 2001 201
 G 2001 201
@@ -4436,7 +4718,9 @@ G 2013 490
 G 2013 490
 G 2001 201
 G 2013 490
+G 2017-104
 G 2001 201
+G 2017-104
 G 2013 490
 G 2007 108
 G 2001 201
@@ -4457,25 +4741,30 @@ G 2013 490
 G 2013 490
 G 2013 490
 G 2013 490
-G 2013 490
-G 2013 490
-G 2001 201
-G 2001 201
-G 2001 201
-G 2001 201
-G 2013 490
-G 2001 201
-G 2013 490
-G 2013 490
-G 2013 490
 
-72
+76
 Element
+§ 31
+§ 32
+§ 33
+Titel 2.3.4
+§ 33a
+§ 33b
+§ 33b Abs. 1
+Titel 2.3.5.1
+§ 34
+§ 35
+§ 35 Abs. 3
+§ 35 Abs. 4
+§ 36
+§ 36 Abs. 2, 19.
+§ 36 Abs. 3
 § 37 Abs. 1
 § 37 Abs. 2
 § 38
 § 38a
 § 39
+§ 39 Abs. 5
 § 40
 § 41
 § 42
@@ -4484,13 +4773,16 @@ Titel 2.3.5.2
 § 44
 § 45
 § 45 Abs. 3
+§ 45 Abs. 3
 § 46
+§ 47
 § 47
 § 47 Abs. 1
 § 48
 § 49
 § 50
 § 50 Abs. 1
+§ 51
 § 51
 § 52
 § 53
@@ -4503,6 +4795,8 @@ Titel 2.3.5.2
 § 56 Abs. 3
 § 58
 § 59
+§ 59a
+§ 59b
 § 60
 § 61
 § 61 Abs. 1
@@ -4515,6 +4809,278 @@ Titel 2.3.5.2
 § 63 Abs. 2
 § 64
 § 64 Abs. 1
+
+Nr. 735
+Beschlussdatum
+17.06.2013
+17.06.2013
+08.05.2001
+08.05.2001
+08.05.2001
+08.05.2001
+17.06.2013
+08.05.2001
+17.06.2013
+17.06.2013
+19.06.2017
+19.06.2017
+17.06.2013
+19.06.2017
+19.06.2017
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+19.06.2017
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+08.05.2001
+08.05.2001
+08.05.2001
+17.06.2013
+19.06.2017
+08.05.2001
+08.05.2001
+19.06.2017
+17.06.2013
+08.05.2001
+08.05.2001
+08.05.2001
+17.06.2013
+08.05.2001
+19.06.2017
+17.06.2013
+08.05.2001
+08.05.2001
+17.06.2013
+08.05.2001
+17.06.2013
+08.05.2001
+17.06.2013
+17.06.2013
+08.05.2001
+08.05.2001
+19.06.2017
+19.06.2017
+08.05.2001
+08.05.2001
+17.06.2013
+17.06.2013
+19.03.2007
+08.05.2001
+19.03.2007
+19.03.2007
+08.05.2001
+19.03.2007
+08.05.2001
+19.03.2007
+
+Inkrafttreten
+01.01.2014
+01.01.2014
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2014
+01.01.2002
+01.01.2014
+01.01.2014
+01.01.2018
+01.01.2018
+01.01.2014
+01.01.2018
+01.01.2018
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2018
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2014
+01.01.2018
+01.01.2002
+01.01.2002
+01.01.2018
+01.01.2014
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2014
+01.01.2002
+01.01.2018
+01.01.2014
+01.01.2002
+01.01.2002
+01.01.2014
+01.01.2002
+01.01.2014
+01.01.2002
+01.01.2014
+01.01.2014
+01.01.2002
+01.01.2002
+01.01.2018
+01.01.2018
+01.01.2002
+01.01.2002
+01.01.2014
+01.01.2014
+01.01.2008
+01.01.2002
+01.01.2008
+01.01.2008
+01.01.2002
+01.01.2008
+01.01.2002
+01.01.2008
+
+Änderung
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Fundstelle G
+G 2013 490
+G 2013 490
+G 2001 201
+G 2001 201
+G 2001 201
+G 2001 201
+G 2013 490
+G 2001 201
+G 2013 490
+G 2013 490
+G 2017-104
+G 2017-104
+G 2013 490
+G 2017-104
+G 2017-104
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2017-104
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2001 201
+G 2001 201
+G 2001 201
+G 2013 490
+G 2017-104
+G 2001 201
+G 2001 201
+G 2017-104
+G 2013 490
+G 2001 201
+G 2001 201
+G 2001 201
+G 2013 490
+G 2001 201
+G 2017-104
+G 2013 490
+G 2001 201
+G 2001 201
+G 2013 490
+G 2001 201
+G 2013 490
+G 2001 201
+G 2013 490
+G 2013 490
+G 2001 201
+G 2001 201
+G 2017-104
+G 2017-104
+G 2001 201
+G 2001 201
+G 2013 490
+G 2013 490
+G 2007 108
+G 2001 201
+G 2007 108
+G 2007 108
+G 2001 201
+G 2007 108
+G 2001 201
+G 2007 108
+
+Nr. 735
+Element
 § 64a
 Titel 2.3.6
 Titel 2.3.6.1
@@ -4533,281 +5099,10 @@ Titel 2.3.6.3
 § 74
 § 75 Abs. 1
 § 75 Abs. 2
+§ 75 Abs. 4
 § 76
 § 77
 § 78
-
-Nr. 735
-Beschlussdatum
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-08.05.2001
-08.05.2001
-08.05.2001
-17.06.2013
-08.05.2001
-08.05.2001
-17.06.2013
-08.05.2001
-08.05.2001
-08.05.2001
-17.06.2013
-08.05.2001
-17.06.2013
-08.05.2001
-08.05.2001
-17.06.2013
-08.05.2001
-17.06.2013
-08.05.2001
-17.06.2013
-17.06.2013
-08.05.2001
-08.05.2001
-08.05.2001
-08.05.2001
-17.06.2013
-17.06.2013
-19.03.2007
-08.05.2001
-19.03.2007
-19.03.2007
-08.05.2001
-19.03.2007
-08.05.2001
-19.03.2007
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-08.05.2001
-08.05.2001
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-
-Inkrafttreten
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2014
-01.01.2002
-01.01.2002
-01.01.2014
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2014
-01.01.2002
-01.01.2014
-01.01.2002
-01.01.2002
-01.01.2014
-01.01.2002
-01.01.2014
-01.01.2002
-01.01.2014
-01.01.2014
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2014
-01.01.2014
-01.01.2008
-01.01.2002
-01.01.2008
-01.01.2008
-01.01.2002
-01.01.2008
-01.01.2002
-01.01.2008
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2002
-01.01.2002
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-
-Änderung
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-
-Fundstelle G
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2001 201
-G 2001 201
-G 2001 201
-G 2013 490
-G 2001 201
-G 2001 201
-G 2013 490
-G 2001 201
-G 2001 201
-G 2001 201
-G 2013 490
-G 2001 201
-G 2013 490
-G 2001 201
-G 2001 201
-G 2013 490
-G 2001 201
-G 2013 490
-G 2001 201
-G 2013 490
-G 2013 490
-G 2001 201
-G 2001 201
-G 2001 201
-G 2001 201
-G 2013 490
-G 2013 490
-G 2007 108
-G 2001 201
-G 2007 108
-G 2007 108
-G 2001 201
-G 2007 108
-G 2001 201
-G 2007 108
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2001 201
-G 2001 201
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-
-Nr. 735
-Element
 § 79
 § 80 Abs. 2
 § 82 Abs. 1
@@ -4834,10 +5129,300 @@ Element
 § 102
 § 103 Abs. 2
 § 104
+Titel 4
+Titel 4.1
+§ 105
+§ 105 Abs. 1
+§ 105 Abs. 2
+§ 105 Abs. 3
+§ 105 Abs. 4
+§ 105 Abs. 5
+§ 105a
+§ 105b
+§ 105c
+§ 105d
+§ 105e
+§ 105f
+§ 105g
+§ 105h
+Titel 4.2
+
+77
+Beschlussdatum
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+08.05.2001
+08.05.2001
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+19.06.2017
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+19.03.2007
+19.03.2007
+08.05.2001
+08.05.2001
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+19.03.2007
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+
+Inkrafttreten
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2002
+01.01.2002
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2018
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2008
+01.01.2008
+01.01.2002
+01.01.2002
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2008
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+Änderung
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+Fundstelle G
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2001 201
+G 2001 201
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2017-104
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2007 108
+G 2007 108
+G 2001 201
+G 2001 201
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2007 108
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+
+78
+Element
 § 111
 § 112a
 § 112a Abs. 1
 § 115
+§ 115 Abs. 2
 § 116 Abs. 5
 § 117a
 § 117b
@@ -4873,278 +5458,6 @@ Element
 § 137
 Titel 5.4
 § 138 Abs. 1
-
-73
-Beschlussdatum
-17.06.2013
-19.03.2007
-19.03.2007
-08.05.2001
-08.05.2001
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-19.03.2007
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-20.11.2000
-17.06.2013
-17.06.2013
-19.03.2007
-19.03.2007
-17.06.2013
-17.06.2013
-19.03.2007
-19.03.2007
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-19.03.2007
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-19.03.2007
-19.03.2007
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-08.05.2001
-19.01.2004
-17.06.2013
-19.01.2004
-17.06.2013
-17.06.2013
-
-Inkrafttreten
-01.01.2014
-01.01.2008
-01.01.2008
-01.01.2002
-01.01.2002
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2008
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2002
-01.01.2014
-01.01.2014
-01.01.2008
-01.01.2008
-01.01.2014
-01.01.2014
-01.01.2008
-01.01.2008
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2008
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2008
-01.01.2008
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2002
-01.04.2004
-01.01.2014
-01.04.2004
-01.01.2014
-01.01.2014
-
-Änderung
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-
-Fundstelle G
-G 2013 490
-G 2007 108
-G 2007 108
-G 2001 201
-G 2001 201
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2007 108
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2001 1
-G 2013 490
-G 2013 490
-G 2007 108
-G 2007 108
-G 2013 490
-G 2013 490
-G 2007 108
-G 2007 108
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2007 108
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2007 108
-G 2007 108
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2001 201
-G 2004 103
-G 2013 490
-G 2004 103
-G 2013 490
-G 2013 490
-
-74
-Element
 § 138 Abs. 2
 § 138 Abs. 3
 § 138 Abs. 4
@@ -5169,8 +5482,282 @@ Titel 5.7.1
 § 153 Abs. 4
 § 154 Abs. 2
 § 154 Abs. 3
+§ 154a
+
+Nr. 735
+Beschlussdatum
+20.11.2000
+17.06.2013
+17.06.2013
+19.03.2007
+19.06.2017
+19.03.2007
+17.06.2013
+17.06.2013
+19.03.2007
+19.03.2007
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+19.03.2007
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+19.03.2007
+19.03.2007
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+08.05.2001
+19.01.2004
+17.06.2013
+19.01.2004
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+17.06.2013
+06.04.2009
+22.06.1998
+06.04.2009
+17.06.2013
+08.05.2001
+08.05.2001
+22.06.1998
+17.06.2013
+19.03.2007
+17.06.2013
+17.06.2013
+19.03.2007
+08.05.2001
+19.01.2004
+17.06.2013
+19.03.2007
+20.03.1995
+17.06.2013
+17.06.2013
+19.06.2017
+
+Inkrafttreten
+01.01.2002
+01.01.2014
+01.01.2014
+01.01.2008
+01.01.2018
+01.01.2008
+01.01.2014
+01.01.2014
+01.01.2008
+01.01.2008
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2008
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2008
+01.01.2008
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2002
+01.04.2004
+01.01.2014
+01.04.2004
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.08.2009
+01.01.1999
+01.08.2009
+01.01.2014
+01.01.2002
+01.01.2002
+01.01.1999
+01.01.2014
+01.01.2008
+01.01.2014
+01.01.2014
+01.01.2008
+01.01.2002
+01.04.2004
+01.01.2014
+01.01.2008
+26.11.1995
+01.01.2014
+01.01.2014
+01.01.2018
+
+Änderung
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+
+Fundstelle G
+G 2001 1
+G 2013 490
+G 2013 490
+G 2007 108
+G 2017-104
+G 2007 108
+G 2013 490
+G 2013 490
+G 2007 108
+G 2007 108
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2007 108
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2007 108
+G 2007 108
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2001 201
+G 2004 103
+G 2013 490
+G 2004 103
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2013 490
+G 2009 209
+G 1998 278
+G 2009 209
+G 2013 490
+G 2001 201
+G 2001 201
+G 1998 278
+G 2013 490
+G 2007 108
+G 2013 490
+G 2013 490
+G 2007 108
+G 2001 201
+G 2004 103
+G 2013 490
+G 2007 108
+G 1995 449
+G 2013 490
+G 2013 490
+G 2017-104
+
+Nr. 735
+Element
 § 156
 § 157
+§ 157 Abs. 3
 Titel 5.7.2
 § 158 Abs. 2
 § 158 Abs. 5
@@ -5186,6 +5773,8 @@ Titel 5.7.4
 § 164 Abs. 3
 § 165
 § 166
+§ 166 Abs. 1
+§ 166 Abs. 2
 § 167
 § 168
 Titel 5.10
@@ -5210,278 +5799,6 @@ Titel 5.12
 § 181
 § 181 Abs. 1, b.
 § 182
-
-Nr. 735
-Beschlussdatum
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-06.04.2009
-22.06.1998
-06.04.2009
-17.06.2013
-08.05.2001
-08.05.2001
-22.06.1998
-17.06.2013
-19.03.2007
-17.06.2013
-17.06.2013
-19.03.2007
-08.05.2001
-19.01.2004
-17.06.2013
-19.03.2007
-20.03.1995
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-17.06.2013
-19.01.2004
-17.06.2013
-19.03.2007
-17.06.2013
-20.03.1995
-19.03.2007
-19.03.2007
-19.03.2007
-19.03.2007
-17.06.2013
-11.05.1993
-19.03.2007
-17.06.2013
-17.06.2013
-17.06.2013
-08.05.2001
-08.05.2001
-17.06.2013
-08.05.2001
-17.06.2013
-17.06.2013
-17.06.2013
-08.05.2001
-17.06.2013
-08.05.2001
-17.06.2013
-08.05.2001
-08.05.2001
-08.05.2001
-19.03.2007
-08.05.2001
-08.05.2001
-08.05.2001
-08.05.2001
-08.05.2001
-17.06.2013
-08.05.2001
-
-Inkrafttreten
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.08.2009
-01.01.1999
-01.08.2009
-01.01.2014
-01.01.2002
-01.01.2002
-01.01.1999
-01.01.2014
-01.01.2008
-01.01.2014
-01.01.2014
-01.01.2008
-01.01.2002
-01.04.2004
-01.01.2014
-01.01.2008
-26.11.1995
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.04.2004
-01.01.2014
-01.01.2008
-01.01.2014
-26.11.1995
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2014
-28.11.1993
-01.01.2008
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2002
-01.01.2002
-01.01.2014
-01.01.2002
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2002
-01.01.2014
-01.01.2002
-01.01.2014
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2008
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2014
-01.01.2002
-
-Änderung
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-
-Fundstelle G
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2009 209
-G 1998 278
-G 2009 209
-G 2013 490
-G 2001 201
-G 2001 201
-G 1998 278
-G 2013 490
-G 2007 108
-G 2013 490
-G 2013 490
-G 2007 108
-G 2001 201
-G 2004 103
-G 2013 490
-G 2007 108
-G 1995 449
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2013 490
-G 2004 103
-G 2013 490
-G 2007 108
-G 2013 490
-G 1995 449
-G 2007 108
-G 2007 108
-G 2007 108
-G 2007 108
-G 2013 490
-G 1993 427
-G 2007 108
-G 2013 490
-G 2013 490
-G 2013 490
-G 2001 201
-G 2001 201
-G 2013 490
-G 2001 201
-G 2013 490
-G 2013 490
-G 2013 490
-G 2001 201
-G 2013 490
-G 2001 201
-G 2013 490
-G 2001 201
-G 2001 201
-G 2001 201
-G 2007 108
-G 2001 201
-G 2001 201
-G 2001 201
-G 2001 201
-G 2001 201
-G 2013 490
-G 2001 201
-
-Nr. 735
-Element
 § 183
 § 184
 § 185
@@ -5503,6 +5820,278 @@ Element
 § 196
 § 196 Abs. 1
 § 196 Abs. 2
+
+79
+Beschlussdatum
+17.06.2013
+17.06.2013
+19.06.2017
+17.06.2013
+17.06.2013
+19.01.2004
+17.06.2013
+19.03.2007
+17.06.2013
+20.03.1995
+19.03.2007
+19.03.2007
+19.03.2007
+19.03.2007
+17.06.2013
+11.05.1993
+19.03.2007
+17.06.2013
+19.06.2017
+19.06.2017
+17.06.2013
+17.06.2013
+08.05.2001
+08.05.2001
+17.06.2013
+08.05.2001
+17.06.2013
+17.06.2013
+17.06.2013
+08.05.2001
+17.06.2013
+08.05.2001
+17.06.2013
+08.05.2001
+08.05.2001
+08.05.2001
+19.03.2007
+08.05.2001
+08.05.2001
+08.05.2001
+08.05.2001
+08.05.2001
+17.06.2013
+08.05.2001
+08.05.2001
+08.05.2001
+08.05.2001
+19.03.2007
+08.05.2001
+17.06.2013
+17.06.2013
+08.05.2001
+08.05.2001
+08.05.2001
+17.06.2013
+19.03.2007
+19.03.2007
+17.06.2013
+17.06.2013
+17.06.2013
+08.05.2001
+08.05.2001
+08.05.2001
+19.03.2007
+19.03.2007
+
+Inkrafttreten
+01.01.2014
+01.01.2014
+01.01.2018
+01.01.2014
+01.01.2014
+01.04.2004
+01.01.2014
+01.01.2008
+01.01.2014
+26.11.1995
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2014
+28.11.1993
+01.01.2008
+01.01.2014
+01.01.2018
+01.01.2018
+01.01.2014
+01.01.2014
+01.01.2002
+01.01.2002
+01.01.2014
+01.01.2002
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2002
+01.01.2014
+01.01.2002
+01.01.2014
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2008
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2014
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2008
+01.01.2002
+01.01.2014
+01.01.2014
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2014
+01.01.2008
+01.01.2008
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2008
+01.01.2008
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Fundstelle G
+G 2013 490
+G 2013 490
+G 2017-104
+G 2013 490
+G 2013 490
+G 2004 103
+G 2013 490
+G 2007 108
+G 2013 490
+G 1995 449
+G 2007 108
+G 2007 108
+G 2007 108
+G 2007 108
+G 2013 490
+G 1993 427
+G 2007 108
+G 2013 490
+G 2017-104
+G 2017-104
+G 2013 490
+G 2013 490
+G 2001 201
+G 2001 201
+G 2013 490
+G 2001 201
+G 2013 490
+G 2013 490
+G 2013 490
+G 2001 201
+G 2013 490
+G 2001 201
+G 2013 490
+G 2001 201
+G 2001 201
+G 2001 201
+G 2007 108
+G 2001 201
+G 2001 201
+G 2001 201
+G 2001 201
+G 2001 201
+G 2013 490
+G 2001 201
+G 2001 201
+G 2001 201
+G 2001 201
+G 2007 108
+G 2001 201
+G 2013 490
+G 2013 490
+G 2001 201
+G 2001 201
+G 2001 201
+G 2013 490
+G 2007 108
+G 2007 108
+G 2013 490
+G 2013 490
+G 2013 490
+G 2001 201
+G 2001 201
+G 2001 201
+G 2007 108
+G 2007 108
+
+80
+Element
 § 196 Abs. 3
 § 196a
 § 196b
@@ -5511,7 +6100,7 @@ Element
 § 197
 § 198
 § 198 Abs. 1, d.
-§ 198 Abs. 1, e .
+§ 198 Abs. 1, e.
 § 198a
 § 199
 § 200 Abs. 1
@@ -5519,11 +6108,15 @@ Element
 § 202
 § 202 Abs. 3
 § 203
+§ 203
+§ 203 Abs. 3
+§ 203 Abs. 5
 § 204 Abs. 2
 § 206
 § 207
 § 207 Abs. 1, b.
 § 208 Abs. 1
+§ 208 Abs. 1bis
 § 209 Abs. 2
 § 209 Abs. 3
 § 210 Abs. 2
@@ -5547,30 +6140,14 @@ Titel 9.1
 § 222 Abs. 1, b.
 § 222 Abs. 1, c.
 § 222 Abs. 2
+§ 223 Abs. 1
+§ 224
+§ 224 Abs. 2
+§ 225
+§ 225a
 
-75
+Nr. 735
 Beschlussdatum
-08.05.2001
-08.05.2001
-08.05.2001
-19.03.2007
-08.05.2001
-17.06.2013
-17.06.2013
-08.05.2001
-08.05.2001
-08.05.2001
-17.06.2013
-19.03.2007
-19.03.2007
-17.06.2013
-17.06.2013
-17.06.2013
-08.05.2001
-08.05.2001
-08.05.2001
-19.03.2007
-19.03.2007
 19.03.2007
 08.05.2001
 08.05.2001
@@ -5587,11 +6164,15 @@ Beschlussdatum
 11.05.1993
 19.03.2007
 19.03.2007
+19.06.2017
+19.06.2017
+19.06.2017
 03.11.2014
 17.06.2013
 08.05.2001
 19.01.2004
 19.03.2007
+19.06.2017
 19.03.2007
 17.06.2013
 11.09.2006
@@ -5615,29 +6196,13 @@ Beschlussdatum
 17.06.2013
 17.06.2013
 17.06.2013
+20.03.1995
+17.06.2013
+19.06.2017
+17.06.2013
+19.06.2017
 
 Inkrafttreten
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2008
-01.01.2002
-01.01.2014
-01.01.2014
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2014
-01.01.2008
-01.01.2008
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2008
-01.01.2008
 01.01.2008
 01.01.2002
 01.01.2002
@@ -5654,11 +6219,15 @@ Inkrafttreten
 28.11.1993
 01.01.2008
 01.01.2008
+01.01.2018
+01.01.2018
+01.01.2018
 01.06.2015
 01.01.2014
 01.01.2002
 01.04.2004
 01.01.2008
+01.01.2018
 01.01.2008
 01.01.2014
 01.01.2007
@@ -5682,29 +6251,13 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+26.11.1995
+01.01.2014
+01.01.2018
+01.01.2014
+01.01.2018
 
 Änderung
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 aufgehoben
 aufgehoben
@@ -5721,11 +6274,15 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -5749,29 +6306,13 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
 
 Fundstelle G
-G 2001 201
-G 2001 201
-G 2001 201
-G 2007 108
-G 2001 201
-G 2013 490
-G 2013 490
-G 2001 201
-G 2001 201
-G 2001 201
-G 2013 490
-G 2007 108
-G 2007 108
-G 2013 490
-G 2013 490
-G 2013 490
-G 2001 201
-G 2001 201
-G 2001 201
-G 2007 108
-G 2007 108
 G 2007 108
 G 2001 201
 G 2001 201
@@ -5788,11 +6329,15 @@ G 2013 490
 G 1993 427
 G 2007 108
 G 2007 108
+G 2017-104
+G 2017-104
+G 2017-104
 G 2015 1
 G 2013 490
 G 2001 201
 G 2004 103
 G 2007 108
+G 2017-104
 G 2007 108
 G 2013 490
 G 2006 277
@@ -5816,37 +6361,15 @@ G 2013 490
 G 2013 490
 G 2013 490
 G 2013 490
-
-76
-Element
-§ 223 Abs. 1
-§ 224
-§ 225
-
-Nr. 735
-Beschlussdatum
-20.03.1995
-17.06.2013
-17.06.2013
-
-Inkrafttreten
-26.11.1995
-01.01.2014
-01.01.2014
-
-Änderung
-geändert
-geändert
-aufgehoben
-
-Fundstelle G
 G 1995 449
 G 2013 490
+G 2017-104
 G 2013 490
+G 2017-104
 
 Nr. 735
 
-77
+81
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -6159,7 +6682,7 @@ G 2001 201
 G 2001 201
 G 2001 201
 
-78
+82
 Beschlussdatum
 08.05.2001
 08.05.2001
@@ -6564,7 +7087,7 @@ Beschlussdatum
 17.06.2013
 17.06.2013
 
-79
+83
 Inkrafttreten
 01.01.2008
 01.01.2008
@@ -6641,7 +7164,7 @@ Element
 § 196 Abs. 1
 § 196 Abs. 2
 § 196 Abs. 3
-§ 198 Abs. 1, e .
+§ 198 Abs. 1, e.
 § 202 Abs. 3
 § 203
 § 208 Abs. 1
@@ -6833,7 +7356,7 @@ G 2013 490
 G 2013 490
 G 2013 490
 
-80
+84
 Beschlussdatum
 17.06.2013
 17.06.2013
@@ -7238,7 +7761,7 @@ Beschlussdatum
 17.06.2013
 17.06.2013
 
-81
+85
 Inkrafttreten
 01.01.2014
 01.01.2014
@@ -7507,29 +8030,279 @@ G 2013 490
 G 2013 490
 G 2013 490
 
-82
+86
 Beschlussdatum
 03.11.2014
 03.11.2014
 12.12.2016
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
 
 Nr. 735
 Inkrafttreten
 01.06.2015
 01.06.2015
 01.03.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 § 204 Abs. 2
 § 211
 § 212 Abs. 3, a.
+§ 7 Abs. 1
+§ 7 Abs. 1, a.
+§ 7 Abs. 1, b.
+§ 7 Abs. 1, c.
+§ 7 Abs. 1, d.
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 13 Abs. 2
+§ 14 Abs. 4
+§ 18 Abs. 2
+§ 18 Abs. 3
+§ 35 Abs. 3
+§ 35 Abs. 4
+§ 36 Abs. 2, 19.
+§ 36 Abs. 3
+§ 39 Abs. 5
+§ 45 Abs. 3
+§ 47
+§ 51
+§ 59a
+§ 59b
+§ 75 Abs. 4
+Titel 4
+Titel 4.1
+§ 105
+§ 105 Abs. 1
+§ 105 Abs. 2
+§ 105 Abs. 3
+§ 105 Abs. 4
+§ 105 Abs. 5
+§ 105a
+§ 105b
+§ 105c
+§ 105d
+§ 105e
+§ 105f
+§ 105g
+§ 105h
+Titel 4.2
+§ 115 Abs. 2
+§ 154a
+§ 157 Abs. 3
+§ 166 Abs. 1
+§ 166 Abs. 2
+§ 203
+§ 203 Abs. 3
+§ 203 Abs. 5
+§ 208 Abs. 1bis
+§ 224 Abs. 2
+§ 225a
 
 Änderung
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2015 1
 G 2015 1
 G 2017-021
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
+G 2017-104
