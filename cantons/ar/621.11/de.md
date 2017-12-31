@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "621.11"
 title: "Steuergesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/621.11/versions/1622/show_as_json"
+version: "2018-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/621.11/versions/1623/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2059"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuergesetz
 
-vom 21.05.2000 (Stand 01.01.2015)
+vom 21.05.2000 (Stand 01.01.2018)
 
 Die Stimmberechtigten von Appenzell Ausserrhoden,
 
@@ -2001,7 +2001,7 @@ beschliessen:
 
 <sup>1</sup> Dem Staat steht für die Steuern aus Gewinn an Grundstücken zuzüglich Zins ein gesetzliches Pfandrecht am Grundstück, das allen anderen Pfandrechten vorgeht, ohne Eintragung zu. Unbeschadet dieses Pfandrechts kann auch auf Pfändung betrieben werden.
 
-<sup>2</sup> Das Pfandrecht erlöscht, wenn es nicht innerhalb von sechs Monaten seit Rechtskraft der Veranlagungsverfügung, spätestens aber drei Jahre seit der Eintragung der Handänderung im Grundbuch eingetragen wird. Erfordert die Handänderung keine Eintragung im Grundbuch, ist die Feststellung durch die zuständige Steuerbehörde massgebend.
+<sup>2</sup> Das Pfandrecht erlischt, wenn es nicht innerhalb von sechs Monaten seit Rechtskraft der Veranlagungsverfügung, spätestens aber drei Jahre seit der Eintragung der Handänderung im Grundbuch eingetragen wird. Erfordert die Handänderung keine Eintragung im Grundbuch, ist die Feststellung durch die zuständige Steuerbehörde massgebend. Vorbehalten bleibt der Schutz gutgläubiger Dritter gemäss Art. 836 Abs. 2 ZGB für Pfandrechte im Betrag von über 1'000 Franken. \*
 
 <sup>3</sup> Das Pfandrechtsverfahren wird mit Erlass der Pfandrechtsverfügung eingeleitet.
 
@@ -2133,7 +2133,7 @@ beschliessen:
 
 <sup>1</sup> Der Gemeinde steht für die Handänderungssteuer zuzüglich Zins ein gesetzliches Pfandrecht am Grundstück, das allen anderen Pfandrechten vorgeht, ohne Eintragung zu. Unbeschadet dieses Pfandrechts kann auch auf Pfändung betrieben werden.
 
-<sup>2</sup> Das Pfandrecht erlöscht, wenn es nicht innerhalb von sechs Monaten seit Rechtskraft der Veranlagungsverfügung, spätestens aber drei Jahre seit der Eintragung der Handänderung im Grundbuch eingetragen wird. Erfordert die Handänderung keine Eintragung im Grundbuch, ist die Feststellung durch die zuständige Steuerbehörde massgebend.
+<sup>2</sup> Das Pfandrecht erlischt, wenn es nicht innerhalb von sechs Monaten seit Rechtskraft der Veranlagungsverfügung, spätestens aber drei Jahre seit der Eintragung der Handänderung im Grundbuch eingetragen wird. Erfordert die Handänderung keine Eintragung im Grundbuch, ist die Feststellung durch die zuständige Steuerbehörde massgebend. Vorbehalten bleibt der Schutz gutgläubiger Dritter gemäss Art. 836 Abs. 2 ZGB für Pfandrechte im Betrag von über 1'000 Franken. \*
 
 <sup>3</sup> Das Pfandrechtsverfahren wird mit Erlass der Pfandrechtsverfügung eingeleitet.
 
@@ -2715,6 +2715,8 @@ Lf. Nr. / Abl. 1164
 | 16.06.2014 | 01.01.2015 | Art. 90 Abs. 1, b) | geändert | 1266 / 2014, S. 688 |
 | 16.06.2014 | 01.01.2015 | Art. 208 | Titel geändert | 1266 / 2014, S. 688 |
 | 16.06.2014 | 01.01.2015 | Art. 208 Abs. 3 | aufgehoben | 1266 / 2014, S. 688 |
+| 20.03.2017 | 01.01.2018 | Art. 221 Abs. 2 | geändert | 1334 / 2017, S. 325 |
+| 20.03.2017 | 01.01.2018 | Art. 239 Abs. 2 | geändert | 1334 / 2017, S. 325 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -2879,8 +2881,10 @@ Lf. Nr. / Abl. 1164
 | Art. 210 Abs. 1 | 14.09.2009 | 01.01.2010 | geändert | 1122 / 2009, S. 1212 |
 | Art. 217 | 14.09.2009 | 01.01.2010 | totalrevidiert | 1122 / 2009, S. 1212 |
 | Art. 220 | 20.06.2005 | 01.09.2005 | totalrevidiert | 915 / 2005, S. 162 |
+| Art. 221 Abs. 2 | 20.03.2017 | 01.01.2018 | geändert | 1334 / 2017, S. 325 |
 | Art. 224 | 21.10.2007 | 01.01.2008 | totalrevidiert | 991 / 2007, S. 451, 829, 855 |
 | Art. 224 | 14.09.2009 | 01.01.2010 | Titel geändert | 1122 / 2009, S. 1212 |
+| Art. 239 Abs. 2 | 20.03.2017 | 01.01.2018 | geändert | 1334 / 2017, S. 325 |
 | Art. 243 Abs. 3 | 14.09.2009 | 01.01.2010 | geändert | 1122 / 2009, S. 1212 |
 | Art. 243 Abs. 4 | 14.09.2009 | 01.01.2010 | eingefügt | 1122 / 2009, S. 1212 |
 | Art. 245 Abs. 4 | 14.09.2009 | 01.01.2010 | eingefügt | 1122 / 2009, S. 1212 |
