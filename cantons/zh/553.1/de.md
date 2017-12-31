@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "553.1"
 title: "Kantonale Lotterieverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/120624/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/120627/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21834"
 format: "pdf"
 ---
@@ -21,8 +21,7 @@ die gewerbsmässigen Wetten vom 8. Juni 19232 erlaubten Lotterien
 und Wetten sowie die nach dem Bundesgesetz über Glücksspiele und
 Spielbanken vom 18. Dezember 19983 der kantonalen Regelung vorbehaltenen Glücksspiele sind den Bestimmungen dieser Verordnung
 unterstellt.10
-2 Für Lotterien von kantonalen und eidgenössischen Veranstaltungen
-allgemeinen Charakters (Ausstellungen usw.) bleiben abweichende
+2 Für Lotterien von kantonalen und eidgenössischen Veranstaltungen allgemeinen Charakters (Ausstellungen usw.) bleiben abweichende
 Verfügungen vorbehalten.
 3 Wo in dieser Verordnung der Ausdruck Lotterie gebraucht wird,
 umfasst er auch die Verlosungen und Glücksspiele.
@@ -39,12 +38,12 @@ Gewinne am Unterhaltungsanlass selber erfolgen (Art. 2 des zitierten Bundesgeset
 – die in geschlossener Gesellschaft durchgeführt werden.6
 4 Der Ertrag einer Veranstaltung nach Abs. 1 lit. b fällt an den die
 Veranstaltung durchführenden Verein.6
-§ 3. Keine Bewilligung zur Veranstaltung von Lotterien wird
-erteilt:
+§ 3. Keine Bewilligung zur Veranstaltung von Lotterien wird erteilt:
 a. an Veranstalter, die ihren Sitz nicht im Kanton Zürich haben,
 b. an Einzelpersonen sowie an Erwerbsunternehmungen,
+c. an Personenverbindungen, die sich zum Zwecke einer Lotterieveranstaltung zusammengefunden haben,
 
-1. 1. 11 - 71
+1. 1. 18 - 99
 
 1
 
@@ -52,18 +51,17 @@ b. an Einzelpersonen sowie an Erwerbsunternehmungen,
 
 Kantonale Lotterieverordnung (KLV)
 
-c. an Personenverbindungen, die sich zum Zwecke einer Lotterieveranstaltung zusammengefunden haben,
 d. an Personenverbindungen, die den Interessen des Staates oder der
 öffentlichen Wohlfahrt zuwiderlaufende Zwecke verfolgen,
 e. zur Finanzierung von Festen und ähnlichen Veranstaltungen,
-f. für Lotterien zur Erfüllung öffentlichrechtlicher gesetzlicher Verpflichtungen,
+f. für Lotterien zur Erfüllung öffentlich-rechtlicher gesetzlicher Verpflichtungen,
 g. für Lotterien für Institutionen, die Staats- oder Gemeindebeiträge
 erhalten, mit Ausnahme der Ausstellungen,
-h. für Lotterien, die ausserhalb des Kantons ausgespielt werden. Vorbehalten bleibt die Zulassung des Losvertriebes von Lotterien
-nach § 1 Abs. 2, jedoch für höchstens 10% des Gesamtwertes der
-Lose, sowie im gleichen Umfang die Zulassung des Losvertriebes
-von im Kanton nicht öffentlich zugelassenen auswärtigen Lotterien
-im Schosse der beteiligten Verbandsvereine.
+h. für Lotterien, die ausserhalb des Kantons ausgespielt werden. Vorbehalten bleibt die Zulassung des Losvertriebes von Lotterien nach
+§ 1 Abs. 2, jedoch für höchstens 10% des Gesamtwertes der Lose,
+sowie im gleichen Umfang die Zulassung des Losvertriebes von im
+Kanton nicht öffentlich zugelassenen auswärtigen Lotterien im
+Schosse der beteiligten Verbandsvereine.
 § 4. 1 Gesuche um Bewilligung von Lotterien gemäss § 2 Abs. 1
 sind an die Sicherheitsdirektion9 zu richten. Sie müssen über Art,
 Zweck, Zeit und Ort der Veranstaltung, den Veranstalter, den verantwortlichen Leiter des Unternehmens und den Spielplan Auskunft
@@ -105,7 +103,7 @@ Veranstaltung an die von der Sicherheitsdirektion9 bezeichneten Institutionen.
 § 10. Gegenstände, die aus polizeilichen Gründen zu beanstanden sind, wie Arzneien, gesundheitsschädliche Artikel, Waffen, Explosivstoffe, unzüchtige Bilder und Schriften usw., dürfen nicht als Gewinne in Aussicht gestellt und verabfolgt werden.
 § 11. Die Überwachung der Ziehung bei Lotterien nach § 2 lit. a,
 die Schätzung der Gewinne bei bewilligten Verlosungen und Glücksspielen sowie die Ausübung der Aufsicht bei der Durchführung dieser
-Anlässe ist Sache des Gemeinderates.
+Anlässe ist Sache des Gemeindevorstands12.
 § 12. Wird durch die Art des Losvertriebes einer bewilligten Lotterie das Publikum belästigt, ergeben sich Zweifel an der ernsthaften
 Durchführung des Unternehmens oder werden die Auflagen und
 Anordnungen der Behörden missachtet, so ist die Bewilligung zurückzuziehen und die Liquidation des Unternehmens von der Sicherheitsdirektion9 anzuordnen.
@@ -114,7 +112,7 @@ Bestimmungen dieser Verordnung fallen, entscheidet im Einzelfall die
 Sicherheitsdirektion9.
 § 14.8
 § 15.8
-1. 1. 11 - 71
+1. 1. 18 - 99
 
 3
 
@@ -123,25 +121,20 @@ Sicherheitsdirektion9.
 Kantonale Lotterieverordnung (KLV)
 
 II. Wetten
-§ 16.7 Für das Vermitteln und Eingehen von Wetten bei Pferderennen, Bootsrennen, Fussballwettkämpfen und ähnlichen Veranstaltungen kann an die veranstaltenden Gesellschaften und Vereine, sofern
-sie für einwandfreien Betrieb Gewähr bieten und sich nicht gewerbsmässig mit der Durchführung solcher Rennen befassen, von der
-Sicherheitsdirektion9 eine Bewilligung erteilt werden.
+§ 16.7 Für das Vermitteln und Eingehen von Wetten bei Pferderennen, Bootsrennen, Fussballwettkämpfen und ähnlichen Veranstaltungen kann an die veranstaltenden Gesellschaften und Vereine, sofern sie
+für einwandfreien Betrieb Gewähr bieten und sich nicht gewerbsmässig mit der Durchführung solcher Rennen befassen, von der Sicherheitsdirektion9 eine Bewilligung erteilt werden.
 § 17. Gesuche um Bewilligung der Vermittlung und Eingehung
 von Wetten sind schriftlich an die Sicherheitsdirektion9 zu richten. Sie
 haben über Zweck, Zeit und Ort der Veranstaltung, den Veranstalter,
-den verantwortlichen Leiter des Unternehmens und den Wettplan
-Auskunft zu geben. Die Gemeindepolizeibehörde ist in der Regel zur
-Vernehmlassung einzuladen. Bevor die Bewilligung erteilt ist, dürfen
-keine öffentlichen Vorbereitungshandlungen, namentlich keine Ankündigungen, erfolgen.
+den verantwortlichen Leiter des Unternehmens und den Wettplan Auskunft zu geben. Die Gemeindepolizeibehörde ist in der Regel zur Vernehmlassung einzuladen. Bevor die Bewilligung erteilt ist, dürfen keine
+öffentlichen Vorbereitungshandlungen, namentlich keine Ankündigungen, erfolgen.
 § 18. . . .5 Vom Gesamtbetrag der Wetteinsätze sind wenigstens
 zwei Drittel unter die Gewinner zu verteilen. Über den Ertrag und die
 Verwendung der Wetteinsätze ist innert Monatsfrist von der Veranstaltung an der Sicherheitsdirektion9 zu berichten.
 § 19. 1 Das Vermitteln und Eingehen von Wetten darf nur an den
 von der Sicherheitsdirektion9 bezeichneten Wettkampftagen stattfinden. Ausserhalb des Rennplatzes oder Wettkampfplatzes dürfen keine
 Annahmestellen für Wetten errichtet werden.7
-2 Die Sicherheitsdirektion9 bestimmt die Zahl der zulässigen
-Annahmestellen und ordnet die für die Regelung und Durchführung
-nötigen Massnahmen an.
+2 Die Sicherheitsdirektion9 bestimmt die Zahl der zulässigen Annahmestellen und ordnet die für die Regelung und Durchführung nötigen Massnahmen an.
 § 20. Neben der Bestrafung hat die Nichtbefolgung der Anweisungen der Behörden und Amtsstellen sowie Missbrauch der erteilten
 Bewilligung den sofortigen Widerruf der letzteren und die Liquidation
 des Unternehmens zur Folge.
@@ -190,8 +183,10 @@ seit 1. Mai 2006.
 seit 1. Juli 2010.
 11 Fassung gemäss RRB vom 3. November 2010 (OS 65, 802; ABl 2010, 2429). In
 Kraft seit 1. Januar 2011.
+12 Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In
+Kraft seit 1. Januar 2018.
 2
 
-1. 1. 11 - 71
+1. 1. 18 - 99
 
 5
