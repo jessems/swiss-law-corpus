@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "511.1"
 title: "Konkordat über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz"
 lang: "de"
-version: "2011-01-13"
-source: "https://bgs.zg.ch/api/de/texts_of_law/511.1/versions/468/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/511.1/versions/1729/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20740"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Konkordat über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz
 
 (Polizeikonkordat Zentralschweiz)
 
-Vom 6. November 2009 (Stand 10. Dezember 2010)
+Vom 6. November 2009 (Stand 1. Januar 2018)
 
 Die Kantone Luzern, Uri, Schwyz, Obwalden, Nidwalden und Zug,
 
@@ -142,7 +142,7 @@ vereinbaren:
 
 ###### Art. 15 Zweck
 
-<sup>1</sup> Die Kantone können im hoheitlichen und nicht-hoheitlichen Bereich zusammenarbeiten, indem sie in einer Vereinbarung die Erfüllung von Aufgaben einem oder mehreren Kantonen gegen Entschädigung zur selbstständigen Erfüllung übertragen (Leistungskauf).
+<sup>1</sup> Die Kantone können im hoheitlichen und nicht-hoheitlichen Bereich zusammenarbeiten, indem sie in einer Vereinbarung die Erfüllung von Aufgaben einem oder mehreren Kantonen gegen Entschädigung zur selbstständigen Erfüllung übertragen (Leistungskauf).[^1] \*
 
 <sup>2</sup> Der die Aufgabe wahrnehmende Kanton wird als Leistungserbringer bezeichnet, der die Aufgabenerfüllung übertragende Kanton als Leistungskäufer.
 
@@ -326,9 +326,9 @@ Beschlüsse gemäss lit. b – d können an eine Delegation gemäss Artikel 9 Ab
 
 ###### Art. 39 Inkrafttreten
 
-<sup>1</sup> Das Konkordat tritt, mit Ausnahme von Abschnitt II., in Kraft, sobald vier Kantone ihren Beitritt erklärt haben.[^1]
+<sup>1</sup> Das Konkordat tritt, mit Ausnahme von Abschnitt II., in Kraft, sobald vier Kantone ihren Beitritt erklärt haben.[^2]
 
-<sup>2</sup> Abschnitt II. tritt in Kraft, sobald dem Konkordat alle sechs Zentralschweizer Kantone beigetreten sind.[^2]
+<sup>2</sup> Abschnitt II. tritt in Kraft, sobald dem Konkordat alle sechs Zentralschweizer Kantone beigetreten sind.[^3]
 
 ###### Art. 40 Aufnahme in Rechtssammlung, Publikation
 
@@ -373,12 +373,15 @@ GS 30, 771
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 06.11.2009 | 10.12.2010 | Erlass | Erstfassung | GS 30, 771 |
+| 28.11.2017 | 01.01.2018 | Art. 15 Abs. 1 | geändert | GS 2017/075 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.11.2009 | 10.12.2010 | Erstfassung | GS 30, 771 |
+| Art. 15 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 
-[^1]: Es sind beigetreten: NW 2. Sept. 2010; SZ 3. Nov. 2010; OW 17. Nov. 2010; UR und ZG 30. Nov. 2010.
-[^2]: Mit Beitritt LU vom 13. Jan. 2011 ist auch Abschnitt II. in Kraft.
+[^1]: Delegation an die Sicherheitsdirektion für Vereinbarungen zur Übertragung von Aufgaben (Leistungskauf) im nicht-hoheitlichen Bereich (§ 8 Abs. 1 Ziff. 4 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^2]: Es sind beigetreten: NW 2. Sept. 2010; SZ 3. Nov. 2010; OW 17. Nov. 2010; UR und ZG 30. Nov. 2010.
+[^3]: Mit Beitritt LU vom 13. Jan. 2011 ist auch Abschnitt II. in Kraft.
