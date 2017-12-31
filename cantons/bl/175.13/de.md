@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "175.13"
 title: "Verordnung über Abschluss und Vollzug privatrechtlicher Verträge"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/16298/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/16300/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3791"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Abschluss und Vollzug privatrechtlicher Verträge
-Vom 17. Juni 2008 (Stand 1. Juli 2016)
+Vom 17. Juni 2008 (Stand 1. Januar 2018)
 Der Regierungsrat des Kantons Basel-Landschaft
 beschliesst:
 § 1
@@ -96,10 +96,13 @@ Nach Möglichkeit sind die von den Rechtsabteilungen geprüften Musterverträge 
 Bei Unsicherheiten sind Vertragsentwürfe durch die zuständige Rechtsabteilung überprüfen zu lassen. Die Direktionen bzw. die Geschäftsleitung des
 Kantonsgerichts können bestimmen, dass in weiteren Fällen oder generell Vertragsentwürfe durch die zuständige Rechtsabteilung zu überprüfen sind.
 § 4
-Budgetkonformität
+Finanzhaushaltsrechtliche Konformität *
 1
-Der Vertragsabschluss setzt voraus, dass der Finanzbedarf über einen
-rechtskräftigen Verpflichtungskredit oder einen rechtskräftigen Voranschlagskredit vollständig abgedeckt ist.
+Der Vertragsabschluss setzt voraus, dass für die mit dem Vertrag verbundene
+Ausgabe eine Rechtsgrundlage, ein Budgetkredit und eine Ausgabenbewilligung bestehen. *
+2
+Bei Ausgaben in den Zuständigkeiten der Direktionen und der Landeskanzlei
+kann die Ausgabenbewilligung mittels Unterzeichnung des Vertrags erfolgen. *
 § 5
 Vertragsinhalt
 1
@@ -110,9 +113,6 @@ b.
 klare Umschreibung der Vertragsleistungen, Qualitätsanforderungen, verbindliche Leistungs- und Liefertermine, Zeitpläne;
 c.
 Regelung der Arbeits- und Reisezeiten sowie, sofern zutreffend, der Reaktionszeiten;
-d.
-Regelung der Preise (Pauschale bzw. Globale bzw. Honoraransätze mit
-Kostendach), Währung, Nebenkosten, Spesen, Reisekosten etc.;
 1) GS 2016.026, SGS 420.21
 
 * Änderungstabellen am Schluss des Erlasses
@@ -123,8 +123,11 @@ GS 36.0704
 
 175.13
 
-e.
+d.
 
+Regelung der Preise (Pauschale bzw. Globale bzw. Honoraransätze mit
+Kostendach), Währung, Nebenkosten, Spesen, Reisekosten etc.;
+e.
 Zahlungsfristen, sofern zutreffend, die Regelung von Rabatten und Skonti, Mehrwertsteuerregelung, Kontierung;
 f.
 Vertragsbeginn, Vertragsende bzw. Vertragsdauer, Vertragsverlängerung
@@ -533,6 +536,36 @@ geändert
 
 GS 2016.027
 
+14.11.2017
+
+01.01.2018
+
+§4
+
+Titel geändert
+
+GS 2017.064
+
+14.11.2017
+
+01.01.2018
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2017.064
+
+14.11.2017
+
+01.01.2018
+
+§ 4 Abs. 2
+
+eingefügt
+
+GS 2017.064
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0704
@@ -711,6 +744,36 @@ GS 2016.027
 geändert
 
 GS 2016.027
+
+§4
+
+14.11.2017
+
+01.01.2018
+
+Titel geändert
+
+GS 2017.064
+
+§ 4 Abs. 1
+
+14.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.064
+
+§ 4 Abs. 2
+
+14.11.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.064
 
 § 5 Abs. 1, lit. k.
 
