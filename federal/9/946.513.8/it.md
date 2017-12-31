@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordinanza del 19 maggio 2010 concernente l'immissione in commercio di prodotti fabbricati conformemente a prescrizioni tecniche estere e la loro sorveglianza sul mercato (Ordinanza sull'immissione in commercio di prodotti conformi a prescrizioni tecniche estere, OIPPE)"
 short: "OIPPE"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20170501-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ fabbricati conformemente a prescrizioni tecniche estere
 e la loro sorveglianza sul mercato
 (Ordinanza sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere, OIPPE)
-del 19 maggio 2010 (Stato 1° maggio 2017)
+del 19 maggio 2010 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16a capoverso 2 lettera e, nonché 31 capoverso 1 della
@@ -110,9 +110,8 @@ b.
 le seguenti derrate alimentari:
 1.5 bevande alcoliche dolci per le quali non è indicato il tenore di alcool
 secondo l’articolo 62 capoverso 1 dell’ordinanza del DFI del 16 dicembre 20166 sulle bevande,
-2. bevande distillate destinate al consumo sulla cui etichetta non è indicato
-il nome del produttore svizzero o dell’importatore secondo l’articolo 46
-dell’ordinanza del 12 maggio 19997 sull’alcool,
+7
+2. …
 3. tabacchi manufatti e prodotti di sostituzione il cui imballaggio per la
 vendita al minuto non reca il prezzo di vendita al minuto in franchi
 svizzeri e la ragione sociale o il numero dell’impegno di garanzia del
@@ -127,7 +126,8 @@ RS 813.11
 Nuovo testo giusta il n. I dell’O del 12 apr. 2017, in vigore dal 1° mag. 2017
 (RU 2017 2631).
 RS 817.022.12
-RS 680.11
+Abrogato dal n. II 12 dell’all. 2 O del 15 set. 2017 sull’alcol, con effetto dal 1° gen. 2018
+(RU 2017 5161).
 RS 641.31
 RS 641.311
 
@@ -260,17 +260,14 @@ alle emissioni e al rendimento in deroga al regolamento (UE) n.
 4. i lavori soggetti alla legge del 20 giugno 193331 sul controllo dei metalli
 preziosi che non soddisfano le prescrizioni in materia di titoli e di designazione, caratterizzazione e composizione materiale di cui agli articoli 1–3 e 5–21 della suddetta legge,
 5.32 i seguenti apparecchi che non rispettano le prescrizioni tecniche di cui
-agli articoli 7, 10 e 11 e alle appendici 2.1, 2.2, 2.5, 2.7, 2.9 e 3.9
-dell’ordinanza del 7 dicembre 199833 sull’energia:
-– serbatoi di accumulo dell’acqua calda e accumulatori di calore con
-un volume utile ≤ 500 litri
-– frigoriferi e congelatori elettrici con raccordo alla rete e relative
-combinazioni
-– asciugabiancheria domestiche elettriche con raccordo alla rete
-– forni elettrici con raccordo alla rete
-– set top box complessi con raccordo alla rete
-– macchine da caffè elettriche per uso domestico con raccordo alla
-rete,
+agli articoli 3–8 e agli allegati 1.1, 1.3, 1.6, 1.15, 2.4 e 3.2 dell’ordinanza del 1° novembre 201733 sull’efficienza energetica:
+– frigoriferi e congelatori con raccordo alla rete e relative combinazioni,
+– asciugabiancheria domestiche con raccordo alla rete,
+– forni con raccordo alla rete,
+– serbatoi di accumulo dell’acqua calda con un volume utile ≤ 500
+litri,
+– set top box complessi con raccordo alla rete,
+– macchine da caffè per uso domestico con raccordo alla rete,
 6.34 legno e prodotti del legno soggetti all’ordinanza del 4 giugno 201035
 sulla dichiarazione concernente il legno e i prodotti del legno, che non
 soddisfano le prescrizioni in materia di dichiarazione di cui agli articoli 2–4 di detta ordinanza,
@@ -279,7 +276,8 @@ requisiti di cui all’allegato 4 numero 3 OIAt,
 8.38 pellicce e prodotti di pellicceria soggetti all’ordinanza del 7 dicembre
 201239 sulla dichiarazione delle pellicce, non conformi alle prescrizioni
 di cui agli articoli 3–7 dell’ordinanza suddetta, relative alla dichiarazione,
-
+9.40 i contatori d’elettricità diversi dai contatori di energia attiva per i quali
+il Dipartimento federale di giustizia e polizia ha emanato disposizioni in
 30
 
 31
@@ -291,15 +289,16 @@ di cui agli articoli 3–7 dell’ordinanza suddetta, relative alla dichiarazion
 37
 38
 39
+40
 
 Regolamento (UE) n. 2015/1185 della Commissione, del 24 aprile 2015, recante modalità
 di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in
 merito alle specifiche per la progettazione ecocompatibile degli apparecchi per il riscaldamento d’ambiente locale a combustibile solido, versione secondo GU L 193 del
 21.07.2015, pag. 1.
 RS 941.31
-Nuovo testo giusta il n. III 2 dell’O del 22 giu. 2016, in vigore dal 1° ago. 2016
-(RU 2016 2479).
-RS 730.01
+Nuovo testo giusta il n. 1 dell’all. 5 all’O del 1° nov. 2017 sull’efficienza energetica, in
+vigore dal 1° gen. 2018 (RU 2017 6951).
+RS 730.02
 Introdotto dall’art. 10 dell’O del 4 giu. 2010 sulla dichiarazione concernente il legno e
 i prodotti del legno, in vigore dal 1° ott. 2010 (RU 2010 2873).
 RS 944.021
@@ -309,6 +308,7 @@ RS 814.318.142.1
 Introdotto dall’art. 13 dell’O del 7 dic. 2012 sulla dichiarazione delle pellicce, in vigore
 dal 1° mar. 2013 (RU 2013 579).
 RS 944.022
+Introdotto dal n. I dell’O del 26 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 3121).
 
 5
 
@@ -316,8 +316,6 @@ RS 944.022
 
 Commercio con l’estero
 
-9.40 i contatori d’elettricità diversi dai contatori di energia attiva per i quali
-il Dipartimento federale di giustizia e polizia ha emanato disposizioni in
 virtù dell’articolo 33 dell’ordinanza del 15 febbraio 200641 sugli strumenti di misurazione, segnatamente i contatori d’elettricità per la misurazione dell’energia reattiva, la misurazione della potenza e la creazione
 del profilo di carico,
 10.42pellet e mattonelle in legno allo stato naturale, nella misura in cui non
@@ -368,7 +366,6 @@ il mercato interno.
 
 2 La domanda include:
 
-40
 41
 42
 43
@@ -384,7 +381,15 @@ b.
 un campione di imballaggio munito dell’etichetta originale o di una sua
 riproduzione in forma stampata o elettronica;
 
-Introdotto dal n. I dell’O del 26 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 3121).
+c.
+
+indicazioni sulla composizione e sulle specificazioni essenziali della derrata
+alimentare;
+
+d.
+
+indicazioni sulle disposizioni del diritto svizzero che non sono osservate;
+
 RS 941.210
 Introdotto dal n. III dell’O del 14 ott. 2015, in vigore dal 16 nov. 2015 (RU 2015 4171).
 La designazione dell’unità amministrativa è stata adattata in applicazione
@@ -395,15 +400,6 @@ O sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere
 
 946.513.8
-
-c.
-
-indicazioni sulla composizione e sulle specificazioni essenziali della derrata
-alimentare;
-
-d.
-
-indicazioni sulle disposizioni del diritto svizzero che non sono osservate;
 
 e.
 
@@ -451,6 +447,8 @@ materia di informazione sul prodotto di cui all’articolo 16e LOTC.
 può chiedere la modifica di tale informazione, compresa la denominazione specifica,
 soltanto se, senza tale modifica, la derrata alimentare pregiudicherebbe la sicurezza e
 la salute delle persone.
+3 Sono fatte salve:
+
 44
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
@@ -462,8 +460,6 @@ dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
 946.513.8
 
 Commercio con l’estero
-
-3 Sono fatte salve:
 
 a.
 
@@ -519,6 +515,7 @@ Contenuto delle decisioni di portata generale
 
 dono:
 a.
+
 45
 46
 47
@@ -527,6 +524,7 @@ a.
 8
 
 una descrizione che permetta di identificare la derrata alimentare;
+
 RS 232.11
 RS 910.12
 Introdotto dal n. I dell’O del 29 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2701).
@@ -841,7 +839,6 @@ Allegato
 (art. 18)
 
 Modifica del diritto vigente
-Le ordinanze qui appresso sono modificate come segue:
 …61
 
 61
