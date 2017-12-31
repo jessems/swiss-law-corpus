@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "740.100"
 title: "Gesetz über die Geoinformation im Kanton Aargau"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/740.100/versions/1758/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/740.100/versions/2517/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1557"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Geoinformation im Kanton Aargau
 
 (Kantonales Geoinformationsgesetz, KGeoIG)
 
-Vom 24.05.2011 (Stand 01.08.2013)
+Vom 24.05.2011 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -162,7 +162,7 @@ beschliesst:
 
 # 3. Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
 
-###### § 16 Organisation
+###### § 16 Organisation[^3] \*
 
 <sup>1</sup> Der Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen wird durch eine zentrale Stelle der kantonalen Verwaltung geführt.
 
@@ -175,14 +175,14 @@ beschliesst:
 - c) das Aufnahmeverfahren,
 - d) die nachträgliche Beglaubigung.
 
-###### § 17 Inhalt
+###### § 17 Inhalt[^4] \*
 
 <sup>1</sup> Der Regierungsrat bezeichnet durch Verordnung die
 
 - a) zusätzlichen eigentümerverbindlichen Geobasisdaten, die Inhalt des Katasters sind,
 - b) Informationen über Änderungen von öffentlich-rechtlichen Eigentumsbeschränkungen, die mit dem Inhalt des Katasters verknüpft werden.
 
-###### § 18 Programmvereinbarung
+###### § 18 Programmvereinbarung[^5] \*
 
 <sup>1</sup> Der Regierungsrat ist im Rahmen der beschlossenen Budgetmittel und Verpflichtungskredite sowie der beschlossenen Ziele endgültig zuständig für den Abschluss von Programmvereinbarungen mit dem Bund betreffend den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen. \*
 
@@ -238,7 +238,7 @@ beschliesst:
 
 <sup>2</sup> Das Verwaltungsgericht ist zuständig für Beschwerden gegen Einspracheentscheide.
 
-<sup>3</sup> Vorbehältlich der Vorgaben des Bundesrechts zur amtlichen Vermessung findet auf das Verfahren das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^3] Anwendung.
+<sup>3</sup> Vorbehältlich der Vorgaben des Bundesrechts zur amtlichen Vermessung findet auf das Verfahren das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^6] Anwendung.
 
 ###### § 23 Vollzug
 
@@ -254,7 +254,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat setzt eine Nomenklaturkommission bestehend aus Fachpersonen der Namensforschung, der Sprachwissenschaften und der amtlichen Vermessung ein.
 
-<sup>2</sup> Das zuständige Departement ist die nach kantonalem Recht zuständige Stelle gemäss Verordnung über die geografischen Namen (GeoNV) vom 21. Mai 2008[^4].
+<sup>2</sup> Das zuständige Departement ist die nach kantonalem Recht zuständige Stelle gemäss Verordnung über die geografischen Namen (GeoNV) vom 21. Mai 2008[^7].
 
 <sup>3</sup> Das zuständige Departement vertritt den Kanton in Beschwerdeverfahren nach GeoNV.
 
@@ -287,7 +287,7 @@ beschliesst:
 
 <sup>2</sup> Die Verfolgungsverjährung beträgt fünf Jahre.
 
-<sup>3</sup> Im Übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937[^5] Anwendung.
+<sup>3</sup> Im Übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937[^8] Anwendung.
 
 ###### § 29 Strafverfolgung
 
@@ -327,7 +327,7 @@ Schmid
 
 *Ablauf der Referendumsfrist: 24. Oktober 2011*
 
-*Inkrafttreten (mit Ausnahme der §§ 16–18): 1. Januar 2012*[^6]
+*Inkrafttreten (mit Ausnahme der §§ 16–18): 1. Januar 2012*[^9]
 
 2011/6-08
 
@@ -338,18 +338,27 @@ Schmid
 | 24.05.2011 | 01.01.2012 | Erlass | Erstfassung | 2011/6-08 |
 | 05.06.2012 | 01.08.2013 | § 18 Abs. 1 | geändert | 2013/1-09 |
 | 05.06.2012 | 01.08.2013 | § 24 Abs. 1 | geändert | 2013/1-09 |
+| 13.09.2017 | 01.01.2018 | § 16 | Titel geändert | 2017/9-13 |
+| 13.09.2017 | 01.01.2018 | § 17 | Titel geändert | 2017/9-13 |
+| 13.09.2017 | 01.01.2018 | § 18 | Titel geändert | 2017/9-13 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.05.2011 | 01.01.2012 | Erstfassung | 2011/6-08 |
+| § 16 | 13.09.2017 | 01.01.2018 | Titel geändert | 2017/9-13 |
+| § 17 | 13.09.2017 | 01.01.2018 | Titel geändert | 2017/9-13 |
+| § 18 | 13.09.2017 | 01.01.2018 | Titel geändert | 2017/9-13 |
 | § 18 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 | § 24 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 
 [^1]: SR 510.62
 [^2]: SAR 150.700
-[^3]: SAR 271.200
-[^4]: SR 510.625
-[^5]: SR 311.0
-[^6]: RRB vom 16. November 2011
+[^3]: Inkrafttreten: 1. Januar 2018
+[^4]: Inkrafttreten: 1. Januar 2018
+[^5]: Inkrafttreten: 1. Januar 2018
+[^6]: SAR 271.200
+[^7]: SR 510.625
+[^8]: SR 311.0
+[^9]: RRB vom 16. November 2011
