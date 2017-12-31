@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.731"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Volkswirtschaftsdirektion an das Amt für Wirtschaft und Arbeit"
 lang: "de"
-version: "2014-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.731/versions/1264/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.731/versions/1762/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20113"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verfügung über die Delegation von Entscheidungsbefugnissen der Volkswirtschaftsdirektion an das Amt für Wirtschaft und Arbeit
 
-Vom 2. Oktober 2009 (Stand 1. Januar 2014)
+Vom 2. Oktober 2009 (Stand 1. Januar 2018)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 
-gestützt auf § 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung vom 29. Oktober 1998[^1], § 2 des Einführungsgesetzes zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer vom 28. November 1996[^2], § 6 Bst. zi, zk und zr der Delegationsverordnung vom 23. November 1999[^3] und § 1 Bst. c der Verordnung zum Einführungsgesetz zum Schweizerischen Obligationenrecht vom 25. November 2003[^4], \*
+gestützt auf § 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung vom 29. Oktober 1998[^1], § 2 des Einführungsgesetzes zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer vom 28. November 1996[^2], § 6 Abs. 1 Ziff. 18, 19 und 24 der Delegationsverordnung (DelV) vom 28. November 2017[^3] und § 1 Bst. c der Verordnung zum Einführungsgesetz zum Schweizerischen Obligationenrecht vom 25. November 2003[^4], \*
 
 verfügt:
 
@@ -51,6 +51,7 @@ GS 30, 299
 | 30.09.2013 | 01.01.2014 | Ingress | geändert | GS 2013/059 |
 | 30.09.2013 | 01.01.2014 | Ziff. 1 Abs. 1, d) | geändert | GS 2013/059 |
 | 30.09.2013 | 01.01.2014 | Ziff. 1 Abs. 1, e) | eingefügt | GS 2013/059 |
+| 28.11.2017 | 01.01.2018 | Ingress | geändert | GS 2017/076 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -59,6 +60,7 @@ GS 30, 299
 | Erlass | 02.10.2009 | 01.10.2009 | Erstfassung | GS 30, 299 |
 | Ingress | 13.04.2010 | 01.05.2010 | geändert | GS 30, 469 |
 | Ingress | 30.09.2013 | 01.01.2014 | geändert | GS 2013/059 |
+| Ingress | 28.11.2017 | 01.01.2018 | geändert | GS 2017/076 |
 | Ziff. 1 Abs. 1, d) | 13.04.2010 | 01.05.2010 | eingefügt | GS 30, 469 |
 | Ziff. 1 Abs. 1, d) | 30.09.2013 | 01.01.2014 | geändert | GS 2013/059 |
 | Ziff. 1 Abs. 1, e) | 30.09.2013 | 01.01.2014 | eingefügt | GS 2013/059 |
