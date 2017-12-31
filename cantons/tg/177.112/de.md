@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.112"
 title: "Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.112/versions/1122/show_as_json"
+version: "2018-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.112/versions/1505/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18147"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals
 
-vom 09.12.2003 (Stand 01.01.2015)
+vom 09.12.2003 (Stand 01.01.2018)
 
 # 1. Allgemeine Bestimmungen
 
@@ -266,17 +266,21 @@ vom 09.12.2003 (Stand 01.01.2015)
 
 <sup>2</sup> Die Folgen einer diskriminierenden Kündigung aufgrund des Geschlechts richten sich nach den Bestimmungen des Gleichstellungsgesetzes[^7], wobei auch eine Entschädigung geltend gemacht werden kann.
 
-###### § 27 Abgangsentschädigung
+###### § 27 Abgangsentschädigung in Härtefällen \*
 
 <sup>1</sup> Mitarbeiterinnen und Mitarbeitern, deren Dienstverhältnis durch den Kanton gekündigt oder auf Veranlassung des Kantons im gegenseitigen Einvernehmen aufgelöst wird, ohne dass sie dazu durch ihre Leistungen oder ihr Verhalten begründeten Anlass gegeben haben, kann unter folgenden Voraussetzungen eine Abgangsentschädigung ausgerichtet werden:
 
 - 1. \* das Dienstverhältnis hat bis zur Auflösung ununterbrochen während mindestens fünf Jahren bestanden und
-- 2. die Mitarbeiterin oder der Mitarbeiter hat im Zeitpunkt der Auflösung des Dienstverhältnisses das 50. Altersjahr vollendet und
+- 2. \* die Mitarbeiterin oder der Mitarbeiter hat im Zeitpunkt der Auflösung des Dienstverhältnisses das 55. Altersjahr vollendet und
 - 3. die Mitarbeiterin oder der Mitarbeiter hat im Zeitpunkt der Auflösung des Dienstverhältnisses das 63. Altersjahr noch nicht vollendet.
 
-<sup>2</sup> Die Abgangsentschädigung beträgt im Regelfall bis höchstens sechs, in Ausnahmefällen bis höchstens 12 Monatslöhne. Sie wird von der Wahl- oder Anstellungsinstanz nach den Umständen des Einzelfalles spätestens bei Beendigung des Dienstverhältnisses mit Zustimmung des Personalamtes festgelegt. Dabei sind insbesondere das wirtschaftliche Fortkommen, die Dienstjahre und die persönlichen Verhältnisse zu berücksichtigen. Die Ausrichtung einer Abgangsentschädigung von mehr als sechs Monatslöhnen bedarf der Zustimmung des Regierungsrates. \*
+<sup>1<sup>bis</sup></sup> Keine Abgangsentschädigung wird ausgerichtet, wenn eine zumutbare Anschlussbeschäftigung vorliegt oder seitens des Kantons eine andere zumutbare Funktion oder Stelle angeboten wurde. Von der gesuchstellenden Person kann der Nachweis verlangt werden, dass sie sich intensiv um eine neue Stelle bemüht hat. \*
 
-<sup>3</sup> Die Monatsgrundbesoldung dient als Bemessungsgrundlage. Bei Personen mit wechselndem Pensum werden zur Feststellung des massgeblichen Beschäftigungsgrades die vorausgegangenen fünf Kalenderjahre berücksichtigt.
+<sup>2</sup> Die Abgangsentschädigung beträgt im Regelfall bis höchstens sechs, in Ausnahmefällen bis höchstens 12 Monatslöhne. Sie wird von der Wahl- oder Anstellungsinstanz nach den Umständen des Einzelfalles mit Zustimmung des Personalamtes festgelegt. Dabei sind insbesondere das wirtschaftliche Fortkommen, die Dienstjahre sowie die persönlichen Verhältnisse zu berücksichtigen. Die Ausrichtung einer Abgangsentschädigung von mehr als sechs Monatslöhnen bedarf zusätzlich der Zustimmung des Regierungsrates. \*
+
+<sup>3</sup> Als Bemessungsgrundlage gilt eine Monatsgrundbesoldung (1/12 des Jahreslohnes). Bei Personen mit wechselndem Pensum werden zur Feststellung des massgeblichen Beschäftigungsgrades die vorausgegangenen fünf Kalenderjahre berücksichtigt. \*
+
+<sup>3<sup>bis</sup></sup> Gesuche sind spätestens bis zur Beendigung des Dienstverhältnisses bei der Wahl- oder Anstellungsinstanz einzureichen; eine spätere Gesuchstellung lässt den Anspruch verwirken. \*
 
 <sup>4</sup> Sofern die Mitarbeiterin oder der Mitarbeiter im gegenseitigen Einvernehmen in den Ruhestand tritt, kann unter der Voraussetzung dass bei Beendigung des Dienstverhältnisses das 60. Altersjahr vollendet wurde, an Stelle einer Abgangsentschädigung ein Zuschuss zum Pensionskassen-Sparguthaben und/oder eine Vorzusatzrente gewährt werden. Ausnahmsweise ist eine solche Regelung schon ab vollendetem 58. Altersjahr möglich. Der Regierungsrat regelt die Einzelheiten.
 
@@ -322,7 +326,7 @@ vom 09.12.2003 (Stand 01.01.2015)
 
 <sup>1</sup> Das Dienstverhältnis endet auf Ende des Monats, in welchem die Mitarbeiterin oder der Mitarbeiter das 65. Altersjahr vollendet.
 
-<sup>2</sup> Eine Weiterbeschäftigung nach Vollendung des 65. Altersjahrs ist nur in Ausnahmefällen möglich, sofern eine solche im besonderen Interesse des Kantons liegt. Das Dienstverhältnis ist in diesen Fällen in ein befristetes Dienstverhältnis umzuwandeln, wobei keine Probezeit angesetzt wird. \*
+<sup>2</sup> Eine Weiterbeschäftigung nach Vollendung des 65. Altersjahrs ist möglich, sofern eine solche im Interesse des Kantons liegt. Das Dienstverhältnis ist in diesen Fällen in ein befristetes Dienstverhältnis umzuwandeln, wobei keine Probezeit angesetzt wird. \*
 
 <sup>3</sup> Vom Regierungsrat auf Amtsdauer gewählte Mitarbeiterinnen und Mitarbeiter werden in der Regel bis auf Ende des Monats wiedergewählt, in welchem sie das 65. Altersjahr vollenden.
 
@@ -511,7 +515,7 @@ vom 09.12.2003 (Stand 01.01.2015)
 
 <sup>2</sup> Der Anspruch auf unbezahlten Urlaub von Mitarbeiterinnen nach der Niederkunft richtet sich nach der Verordnung des Grossen Rates über die Besoldung des Staatspersonals[^14] sowie den Vollzugsbestimmungen des Regierungsrates[^15].
 
-<sup>3</sup> Bei unbezahltem Urlaub leistet der Arbeitgeber seinen Beitragsanteil an die Sparversicherung bis zu einem Monat weiter. Die Risikobeiträge leistet er längstens während 12 Monaten, wenn die Beiträge arbeitnehmerseitig auch bezahlt werden. Die fehlenden Sparbeiträge können durch freiwillige Einlagen nach Massgabe der Vorgaben der Pensionskasse des Staatspersonals kompensiert werden.
+<sup>3</sup> Bei unbezahltem Urlaub leistet der Arbeitgeber seinen Beitragsanteil an die Sparversicherung bis zu einem Monat weiter. Die Risikobeiträge leistet er längstens während 12 Monaten, wenn die Beiträge arbeitnehmerseitig auch bezahlt werden. Die fehlenden Sparbeiträge können durch freiwillige Einlagen nach Massgabe der Vorgaben der Pensionskasse des Staatspersonals[^16] kompensiert werden.
 
 ## 5.6. Mitarbeiterbeurteilung und Förderung
 
@@ -529,12 +533,14 @@ vom 09.12.2003 (Stand 01.01.2015)
 
 ###### § 53 Beurteilungsprädikate
 
-<sup>1</sup> Es werden die folgenden Beurteilungsprädikate eingesetzt:
+<sup>1</sup> Es werden folgende vier Beurteilungsprädikate eingesetzt: \*
 
-- 1. «A»: Die Anforderungen wurden übertroffen;
-- 2. «B»: Die Anforderungen wurden erfüllt;
+- 1. \* «A»: Die Anforderungen wurden sehr gut erfüllt;
+- 2. \* «B»: Die Anforderungen wurden gut erfüllt;
 - 3. «C»: Die Anforderungen wurden teilweise erfüllt;
 - 4. «D»: Die Anforderungen wurden nicht erfüllt.
+
+<sup>2</sup> Wurden die Anforderungen in jeder Beziehung herausragend erfüllt, wird das Prädikat «A» mit dem Zusatzprädikat «A+» ergänzt. \*
 
 ###### § 54 Vorgehen bei Uneinigkeit
 
@@ -605,7 +611,7 @@ vom 09.12.2003 (Stand 01.01.2015)
 
 <sup>2</sup> Auf ihr besonderes Verlangen hat sich das Zeugnis auf Angaben über die Art und Dauer des Dienstverhältnisses zu beschränken.
 
-<sup>3</sup> Der Anspruch auf ein Lehrzeugnis richtet sich nach den Bestimmungen des Schweizerischen Obligationenrechts[^16].
+<sup>3</sup> Der Anspruch auf ein Lehrzeugnis richtet sich nach den Bestimmungen des Schweizerischen Obligationenrechts[^17].
 
 # 6. Pflichten der Mitarbeiterinnen und Mitarbeiter
 
@@ -743,7 +749,7 @@ vom 09.12.2003 (Stand 01.01.2015)
 
 ###### § 72 Feier- und öffentliche Ruhetage
 
-<sup>1</sup> Feier- und öffentliche Ruhetage gemäss § 1 Ziffern 2 und 3 des Gesetzes über die öffentlichen Ruhetage[^17] werden an die Arbeitszeit angerechnet, sofern sie nicht auf Samstage oder Sonntage fallen.
+<sup>1</sup> Feier- und öffentliche Ruhetage gemäss § 1 Ziffern 2 und 3 des Gesetzes über die öffentlichen Ruhetage[^18] werden an die Arbeitszeit angerechnet, sofern sie nicht auf Samstage oder Sonntage fallen.
 
 <sup>2</sup> Vor Weihnachten und Neujahr erfolgt der Arbeitsschluss um 12.00 Uhr, vor Karfreitag und Auffahrt um 16.00 Uhr. Kein vorzeitiger Arbeitsschluss erfolgt vor 1. Mai und 1. August.
 
@@ -793,7 +799,7 @@ vom 09.12.2003 (Stand 01.01.2015)
 
 ###### § 77 Ausstandspflicht
 
-<sup>1</sup> Die Ausstandspflicht der Mitarbeiterinnen und Mitarbeiter richtet sich, soweit keine anderen Erlasse anwendbar sind, nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^18].
+<sup>1</sup> Die Ausstandspflicht der Mitarbeiterinnen und Mitarbeiter richtet sich, soweit keine anderen Erlasse anwendbar sind, nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^19].
 
 ###### § 78 Verbot zur Annahme von Geschenken und anderen Vorteilen
 
@@ -821,7 +827,7 @@ vom 09.12.2003 (Stand 01.01.2015)
 
 ###### § 83 Verantwortlichkeit
 
-<sup>1</sup> Die vermögens- und strafrechtliche Verantwortlichkeit der Mitarbeiterinnen und Mitarbeiter richtet sich nach dem Gesetz über die Verantwortlichkeit[^19], soweit keine anderen Erlasse anwendbar sind.
+<sup>1</sup> Die vermögens- und strafrechtliche Verantwortlichkeit der Mitarbeiterinnen und Mitarbeiter richtet sich nach dem Gesetz über die Verantwortlichkeit[^20], soweit keine anderen Erlasse anwendbar sind.
 
 <sup>2</sup> Die disziplinarische Verantwortlichkeit der auf Amtsdauer gewählten Personen richtet sich nach dem Gesetz über die Verantwortlichkeit.
 
@@ -833,11 +839,11 @@ vom 09.12.2003 (Stand 01.01.2015)
 
 ###### § 85 Rechtsschutz
 
-<sup>1</sup> Soweit diese Verordnung nichts Abweichendes regelt, richtet sich der Rechtsschutz betreffend personalrechtlicher Entscheide nach dem Gesetz über die Verwaltungsrechtspflege[^20].
+<sup>1</sup> Soweit diese Verordnung nichts Abweichendes regelt, richtet sich der Rechtsschutz betreffend personalrechtlicher Entscheide nach dem Gesetz über die Verwaltungsrechtspflege[^21].
 
 # 9. Schlussbestimmungen
 
-###### § 86 ...[^21]
+###### § 86 ...[^22]
 
 ###### § 87 \* Übergangsrecht
 
@@ -880,12 +886,19 @@ ABl. 50/2003
 | § 19 Abs. 2, 2. | 19.11.2013 | 01.01.2014 | geändert | ABl. 47/2013 |
 | § 19 Abs. 2, 3. | 19.11.2013 | 01.01.2014 | aufgehoben | ABl. 47/2013 |
 | § 25 Abs. 4 | 16.01.2006 | 01.01.2006 | geändert | ABl. 3/2006 |
+| § 27 | 28.11.2017 | 01.01.2018 | Titel geändert | ABl. 48/2017 |
 | § 27 Abs. 1, 1. | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
+| § 27 Abs. 1, 2. | 28.11.2017 | 01.01.2018 | geändert | ABl. 48/2017 |
+| § 27 Abs. 1<sup>bis</sup> | 28.11.2017 | 01.01.2018 | eingefügt | ABl. 48/2017 |
 | § 27 Abs. 2 | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
+| § 27 Abs. 2 | 28.11.2017 | 01.01.2018 | geändert | ABl. 48/2017 |
+| § 27 Abs. 3 | 28.11.2017 | 01.01.2018 | geändert | ABl. 48/2017 |
+| § 27 Abs. 3<sup>bis</sup> | 28.11.2017 | 01.01.2018 | eingefügt | ABl. 48/2017 |
 | Titel 4.6. | 16.01.2006 | 01.01.2006 | geändert | ABl. 3/2006 |
 | § 30 | 16.01.2006 | 01.01.2006 | Titel geändert | ABl. 3/2006 |
 | § 31 Abs. 1 | 19.11.2013 | 01.01.2014 | geändert | ABl. 47/2013 |
 | § 32 Abs. 2 | 19.11.2013 | 01.01.2014 | geändert | ABl. 47/2013 |
+| § 32 Abs. 2 | 28.11.2017 | 01.01.2018 | geändert | ABl. 48/2017 |
 | § 35 Abs. 1 | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
 | § 36 Abs. 1 | 25.09.2012 | 01.01.2013 | geändert | ABl. 40/2012 |
 | § 42 Abs. 1, 1. | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
@@ -894,6 +907,10 @@ ABl. 50/2003
 | § 42 Abs. 1, 3. | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
 | § 42 Abs. 1, 4. | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
 | § 49 Abs. 3 | 25.09.2012 | 01.01.2013 | geändert | ABl. 40/2012 |
+| § 53 Abs. 1 | 15.03.2016 | 01.01.2018 | geändert | ABl. 39/2016 |
+| § 53 Abs. 1, 1. | 15.03.2016 | 01.01.2018 | geändert | ABl. 39/2016 |
+| § 53 Abs. 1, 2. | 15.03.2016 | 01.01.2018 | geändert | ABl. 39/2016 |
+| § 53 Abs. 2 | 15.03.2016 | 01.01.2018 | eingefügt | ABl. 39/2016 |
 | § 58 Abs. 4 | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
 | § 58 Abs. 5 | 23.11.2010 | 01.01.2011 | eingefügt | ABl. 47/2010 |
 | § 59 Abs. 1 | 16.01.2006 | 01.01.2006 | geändert | ABl. 3/2006 |
@@ -921,13 +938,14 @@ ABl. 50/2003
 [^9]: 170.7
 [^10]: 177.22
 [^11]: 177.223
-[^12]: 177.42
+[^12]: Jetzt Reglement der Pensionskasse Thurgau; 177.42.
 [^13]: SR 832.20
 [^14]: 177.22
 [^15]: 177.223
-[^16]: SR 220
-[^17]: 822.9
-[^18]: 170.1
-[^19]: 170.3
-[^20]: 170.1
-[^21]: Änderung und Aufhebung bisherigen Rechtes, ABl. 2003, Seite 2738 ff.; ABl. 2006, Seite 128 ff.; ABl. 2007, Seite 2636 f.
+[^16]: Jetzt Pensionskasse Thurgau.
+[^17]: SR 220
+[^18]: 822.9
+[^19]: 170.1
+[^20]: 170.3
+[^21]: 170.1
+[^22]: Änderung und Aufhebung bisherigen Rechtes, ABl. 2003, Seite 2738 ff.; ABl. 2006, Seite 128 ff.; ABl. 2007, Seite 2636 f.
