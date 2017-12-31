@@ -4,8 +4,8 @@ sr: "810.305"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/643"
 title: "Verordnung vom 20. September 2013 über klinische Versuche mit Ausnahme klinischer Versuche mit Medizinprodukten (Verordnung über klinische Versuche; KlinV)"
 lang: "en"
-version: "2017-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20171126/en/pdf-a/fedlex-data-admin-ch-eli-cc-2013-643-20171126-en-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2013-643-20180101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,8 +15,8 @@ provided for information purposes only and has no legal force.
 
 Ordinance
 on Clinical Trials in Human Research
-(Clinical Trials Ordinance; ClinO)
-of 20 September 2013 (Status as of 1 May 2017)
+(Clinical Trials Ordinance, ClinO)
+of 20 September 2013 (Status as of 1 January 2018)
 
 The Swiss Federal Council,
 on the basis of the Human Research Act of 30 September 20111 (HRA),
@@ -199,7 +199,10 @@ b.
 
 be conversant with the legal requirements for clinical trials or be able to ensure compliance by calling in appropriate expertise.
 
-2 In addition, the investigator in a clinical trial of medicinal products or transplantation must be entitled to practise the medical profession independently.
+2 In addition, the investigator in a clinical trial of medicinal products or transplanta-
+
+tion must be entitled to practise the medical profession independently.
+
 3 For clinical trials of medical devices and for clinical trials covered by Chapter 4, a
 
 person without medical qualifications may also serve as an investigator, provided
@@ -270,12 +273,9 @@ i.
 
 other points relevant to their decision on participation.
 
-2 If the intention exists to make further use for research of biological material sam-
-
-pled or health-related personal data collected in the clinical trial, the persons concerned must also receive information on the points specified in Articles 28–32 of the
+2 If the intention exists to make further use for research of biological material sampled or health-related personal data collected in the clinical trial, the persons concerned must also receive information on the points specified in Articles 28–32 of the
 Human Research Ordinance of 20 September 20135.
 3 The information may be provided in stages. It may be additionally presented in a
-
 non-textual form.
 4 Appropriate measures must be taken to ensure that the persons concerned have
 
@@ -308,8 +308,8 @@ the investigator furnishes proof of the provision of information and consent,
 specifically by means of written confirmation by witnesses, or by a recording of verbal consent.
 
 2 In individual cases, the requirement to provide information in written form may be
-waived if:
 
+waived if:
 a.
 
 this could only be implemented with disproportionate effort, given the language skills of the person concerned; and
@@ -469,7 +469,6 @@ Clinical Trials Ordinance
 sor has a direct claim against the insurance company. Objections cannot be raised on
 the basis of the insurance policy or the Insurance Policies Act of 2 April 19088.
 3 If the insurance company is subject to action under paragraph 2, it shall have a
-
 right of recourse against the insured party.
 4 Paragraphs 1–3 apply mutatis mutandis if security of equivalent value is provided
 
@@ -581,7 +580,6 @@ c.
 document all processing operations which are essential to ensure traceability.
 
 2 Any person who stores biological material in connection with a clinical trial must,
-
 in particular:
 
 8
@@ -633,9 +631,11 @@ c.
 
 is recognised as standard in guidelines prepared in accordance with internationally accepted quality criteria.
 
-2 Clinical trials of medicinal products come under Category B if the medicinal
-product:
+2 Clinical
 
+trials of medicinal products come under Category B if the medicinal
+
+product:
 a.
 
 is authorised in Switzerland; and
@@ -647,6 +647,7 @@ is not used as specified in paragraph 1.
 3 They come under Category C if the medicinal product is not authorised in Switzer-
 
 land.
+
 4 In justified cases, a clinical trial of a medicinal product authorised in Switzerland
 
 may be assigned to a different category if this is possible or necessary with regard to
@@ -699,6 +700,7 @@ modified or pathogenic organisms
 1 For the purposes of this Ordinance, clinical trials of gene therapy are trials in
 
 which genetic information is introduced into somatic cells (somatic gene therapy).
+
 2 For the purposes of this Ordinance, clinical trials of genetically modified organ-
 
 isms are trials of medicinal products containing genetically modified organisms as
@@ -707,6 +709,7 @@ defined in the Release Ordinance of 10 September 20089, and in particular replic
 
 of medicinal products containing pathogenic organisms as defined in the Release
 Ordinance.
+
 4 For clinical trials of gene therapy and for clinical trials of genetically modified or
 
 pathogenic organisms, the provisions of this Ordinance concerning clinical trials of
@@ -736,6 +739,7 @@ Application
 documents specified in Annex 3 for review.
 2 The ethics committee may request additional information.
 3 The sponsor may submit the application instead of the investigator. In this case, the
+
 sponsor assumes the obligations of the investigator as specified in Articles 28 and 29
 and also the notification and reporting obligations vis-à-vis the responsible ethics
 committee. The application documents must be co-signed by the investigator.
@@ -810,21 +814,24 @@ j.
 
 for Category A clinical trials of therapeutic products capable of emitting ionising radiation: additionally, compliance with radiological protection legislation and the dose estimation;
 
+11
+
+810.305
+
+Medicine and Human Dignity
+
 k.
 
-for investigations involving radiation sources: additionally, compliance with
-radiological protection legislation and the dose estimation, in cases where an
-opinion does not have to be sought from the FOPH in accordance with Article 28;
+for investigations involving radiation sources10: additionally, compliance
+with radiological protection legislation and the dose estimation, in cases
+where an opinion does not have to be sought from the FOPH in accordance
+with Article 28;
 
 l.
 
 other areas, where this is necessary to assess the protection of participants.
-11
 
-810.305
 Art. 26
-
-Medicine and Human Dignity
 
 Procedure and deadlines
 
@@ -840,6 +847,7 @@ cle 24 paragraph 2, the clock shall be stopped until this information has been r
 4 It shall inform the Agency of its decision in the case of Category B and C clinical
 
 trials.
+
 Art. 27
 
 Multicentre clinical trials
@@ -848,6 +856,7 @@ Multicentre clinical trials
 
 trials to the lead committee in accordance with Article 47 paragraph 2 HRA. The
 sponsor may submit the application instead of the coordinating investigator; Article 24 paragraph 3 applies mutatis mutandis.
+
 2 The coordinating investigator is the person responsible in Switzerland for coordi-
 
 nation of the investigators responsible at the individual trial sites.
@@ -865,7 +874,20 @@ assessment within 15 days.
 receipt of the formally correct application. It shall inform the ethics committees
 concerned of its decision and the Agency in the case of Category B and C clinical
 trials.
+
+10
+
+12
+
+German text amended by Annex 11 no 6 of the Radiological Protection Ordinance of
+26 Apr. 2017, in force since 1 Jan. 2018 (AS 2017 4261). This amendment is not relevant
+to the English text.
+
+Clinical Trials Ordinance
+
 Art. 28
+
+810.305
 
 Procedure for investigations involving radiation sources
 
@@ -873,6 +895,7 @@ Procedure for investigations involving radiation sources
 
 additionally submit to the responsible ethics committee the documents specified in
 Annex 3 number 5. Subject to the provisions of the following paragraphs, the authorisation procedure is governed by Articles 24–27 and 29.
+
 2 The investigator shall additionally submit to the FOPH the application documents
 
 specified in Annex 3 number 6, informing the ethics committee at the same time, if
@@ -880,13 +903,7 @@ the effective dose per person, taking the uncertainty factor into account, is mo
 5 mSv per year and:
 a.
 
-12
-
 a radiopharmaceutical is used which is not authorised in Switzerland;
-
-Clinical Trials Ordinance
-
-810.305
 
 b.
 
@@ -895,7 +912,7 @@ intervention in question is not a routine nuclear medicine examination; or
 
 c.
 
-some other unsealed or sealed radioactive source is used.
+some other radioactive source11 is used.
 
 3 The FOPH shall deliver an opinion for the ethics committee on compliance with
 
@@ -924,7 +941,10 @@ which have to be taken immediately in order to protect the participants.
 2 The investigator shall submit to the ethics committee any application documents
 
 specified in Annex 3 which are affected by the change. At the same time, the investigator shall provide information on the reasons for the change.
+
 3 The following are considered to be significant changes:
+
+11
 
 a.
 
@@ -945,21 +965,27 @@ d.
 a change of sponsor, coordinating investigator or investigator responsible at
 a trial site.
 
-4 The ethics committee shall reach a decision on significant changes within 30 days.
-
-Article 26 applies mutatis mutandis.
-5 If a site at which a clinical trial is to be additionally conducted does not lie within
-
-the responsibility of the ethics committee which granted authorisation, the procedure
-is governed by Article 27 mutatis mutandis.
-6 Other changes must be notified to the ethics committee in the annual safety report
-specified in Article 43.
+German text amended by Annex 11 no 6 of the Radiological Protection Ordinance of
+26 Apr. 2017, in force since 1 Jan. 2018 (AS 2017 4261).
 
 13
 
 810.305
 
 Medicine and Human Dignity
+
+4 The ethics committee shall reach a decision on significant changes within 30 days.
+
+Article 26 applies mutatis mutandis.
+
+5 If a site at which a clinical trial is to be additionally conducted does not lie within
+
+the responsibility of the ethics committee which granted authorisation, the procedure
+is governed by Article 27 mutatis mutandis.
+
+6 Other changes must be notified to the ethics committee in the annual safety report
+
+specified in Article 43.
 
 Section 3
 
@@ -978,6 +1004,7 @@ Application
 1 The sponsor shall submit to the Agency the application documents specified in
 
 Annex 4 for review.
+
 2 The Agency may request additional information.
 
 Art. 32
@@ -1013,6 +1040,8 @@ other areas, where this is necessary to assess the safety or quality of the medi
 radiation, it shall additionally review compliance with radiological protection legislation and the dose estimation.
 3 For clinical trials of medical devices, it shall review:
 
+14
+
 a.
 
 the completeness of the application;
@@ -1021,30 +1050,31 @@ b.
 
 the requirements specified in Article 54 paragraph 4 letter b TPA.
 
+Clinical Trials Ordinance
+
 Art. 33
+
+810.305
 
 Procedure and deadlines
 
 1 The Agency shall acknowledge receipt of the application within 7 days and notify
 
 the sponsor of any formal deficiencies in the application documents.
+
 2 It shall reach a decision within 30 days of acknowledgement of receipt of the
 
 formally correct application documents.
+
 3 If a therapeutic product is to be used in persons for the first time or manufactured
 
 in a new process, this deadline may be extended by a maximum of 30 days. The
 Agency shall inform the sponsor of the extended deadline.
 
-14
-
-Clinical Trials Ordinance
-
-810.305
-
 4 If the Agency requests additional information in accordance with Article 31 para-
 
 graph 2, the clock shall be stopped until this information has been received.
+
 5 The Agency shall inform the responsible ethics committee and other competent
 
 cantonal authorities of its decision.
@@ -1077,9 +1107,16 @@ changes concerning the production of the therapeutic product which may affect pr
 4 The Agency shall reach a decision within 30 days after receipt of the complete
 
 application documents affected by the change. Article 33 applies mutatis mutandis.
+
 5 Other changes which affect the documents submitted to the Agency must be noti-
 
 fied to the Agency as quickly as possible.
+
+15
+
+810.305
+
+Medicine and Human Dignity
 
 Section 4
 Special Provisions for Clinical Trials of Gene Therapy, for Clinical
@@ -1094,6 +1131,7 @@ modified or pathogenic organisms
 
 ically modified or pathogenic organisms as defined in Article 22, the documents
 specified in Annex 4 number 4 must be submitted to the Agency.
+
 2 Before granting authorisation, the Agency shall seek opinions from the Swiss
 
 Expert Committee for Biosafety (SECB), the Federal Office for the Environment
@@ -1103,12 +1141,6 @@ Expert Committee for Biosafety (SECB), the Federal Office for the Environment
 and biological safety of the product are guaranteed with regard to the participants
 and to human health and the environment.
 4 It shall grant authorisation if:
-
-15
-
-810.305
-
-Medicine and Human Dignity
 
 a.
 
@@ -1129,6 +1161,7 @@ competent federal and cantonal authorities of its decision.
 6 Authorisations shall remain valid for the duration of the clinical trial, but for no
 
 longer than five years after they are granted.
+
 7 The Agency, the FOPH and the FOEN shall jointly issue guidelines on assessment
 
 of risks to human health and the environment.
@@ -1138,7 +1171,6 @@ Clinical trials of therapeutic products capable of emitting
 ionising radiation
 
 1 For Category B and C clinical trials of therapeutic products capable of emitting
-
 ionising radiation, the documents specified in Annex 4 number 5 must additionally
 be submitted to the Agency.
 2 In the case of Category C clinical trials, the Agency shall seek an opinion from the
@@ -1146,6 +1178,8 @@ be submitted to the Agency.
 FOPH before granting authorisation. The FOPH shall review compliance with
 radiological protection legislation and the dose estimation.
 3 The Agency shall grant authorisation if:
+
+16
 
 a.
 
@@ -1155,10 +1189,15 @@ b.
 
 the FOPH has raised no objections to the clinical trial.
 
+Clinical Trials Ordinance
+
+810.305
+
 4 The Agency shall reach a decision on Category C clinical trials within 60 days of
 
 acknowledgement of receipt of the formally correct application documents. It shall
 inform the FOPH of its decision.
+
 5 In the case of Category C clinical trials, it shall transmit to the FOPH directly after
 
 receipt:
@@ -1184,14 +1223,10 @@ Notification of safety and protective measures
 
 a clinical trial, the investigator shall notify the ethics committee of these measures,
 and of the circumstances necessitating them, within 7 days.
-16
-
-Clinical Trials Ordinance
-
-810.305
-
 2 In the case of clinical trials of medical devices, this notification shall be made
+
 within 2 days.
+
 3 For Category B and C clinical trials, the notifications specified in paragraphs 1 and
 
 2 shall be made to the Agency. This obligation rests on the sponsor.
@@ -1205,12 +1240,13 @@ interruption of a clinical trial
 trial in Switzerland within 90 days. Completion of a clinical trial is marked by the
 last participant’s final follow-up visit, in the absence of provisions to the contrary in
 the protocol.
+
 2 The investigator shall notify the ethics committee of the discontinuation or inter-
 
 ruption of the clinical trial within 15 days. In the notification, the reasons for the
 discontinuation or interruption shall be stated.
-3 The investigator shall submit a final report to the ethics committee within a year
 
+3 The investigator shall submit a final report to the ethics committee within a year
 after completion or discontinuation of the clinical trial, unless a longer period is
 specified in the protocol.
 4 If a multicentre clinical trial is discontinued or interrupted at one of the trial sites,
@@ -1221,6 +1257,13 @@ concerned in accordance with paragraph 2.
 
 Category B and C clinical trials, the notifications and reports specified in
 paragraphs 1–3 shall be made to the Agency. These obligations rest on the sponsor.
+
+17
+
+810.305
+
+Medicine and Human Dignity
+
 Art. 39
 
 Documentation of adverse events (AE) in clinical trials of medicinal
@@ -1229,6 +1272,7 @@ products
 1 If, in the course of a Category C clinical trial of medicinal products, adverse events
 
 which are not to be classified as serious occur in participants, they must be documented by the investigator in a standardised manner.
+
 2 Adverse events occurring in the course of a Category B clinical trial must be
 
 documented in a standardised manner, if this is envisaged in the protocol or was
@@ -1246,23 +1290,16 @@ Serious adverse events (SAE) in clinical trials of medicinal products
 investigator must document these in a standardised manner and notify the sponsor
 within 24 hours after they become known. Events which are not to be reported
 according to the protocol are exempted.
-
-17
-
-810.305
-
-Medicine and Human Dignity
-
 2 In the absence of provisions to the contrary in the protocol, the investigator shall
 
 notify the responsible ethics committee of a fatal serious adverse event occurring at
 a trial site in Switzerland within 7 days.
-3 In the case of a multicentre clinical trial, the coordinating investigator shall also
 
+3 In the case of a multicentre clinical trial, the coordinating investigator shall also
 report events as specified in paragraph 2 to the responsible ethics committee concerned within the same period.
 4 The definition of serious adverse events is governed by the rules of Good Clinical
-
 Practice as specified in Annex 1 number 2.
+
 Art. 41
 
 Suspected unexpected serious adverse reactions (SUSAR) in clinical
@@ -1273,7 +1310,6 @@ trials of medicinal products
 occurs in participants, the investigator must document this in a standardised manner
 and notify the sponsor within 24 hours after it becomes known.
 2 The investigator shall notify the responsible ethics committee of a fatal suspected
-
 unexpected serious adverse reaction occurring in Switzerland within 7 days, and of
 any other suspected unexpected serious adverse reaction within 15 days.
 3 If, in the case of a multicentre clinical trial, a suspected unexpected serious adverse
@@ -1281,81 +1317,124 @@ any other suspected unexpected serious adverse reaction within 15 days.
 reaction occurs at one of the trial sites, the coordinating investigator shall also notify
 the responsible ethics committee concerned in accordance with paragraph 2, within
 the same period.
+
 4 For Category B and C clinical trials, the notifications specified in paragraph 2 shall
 
 also be made to the Agency. This obligation rests on the sponsor. For Category A
 clinical trials, the sponsor is subject to the notification requirements specified in
 Article 59 paragraphs 1 and 2 TPA.
-5 The definition of a suspected unexpected serious adverse reaction is governed by
-
-the rules of Good Clinical Practice as specified in Annex 1 number 2.
-Art. 42
-
-Serious adverse events (SAE) in clinical trials of medical devices
-
-1 The investigator shall, within 7 days, notify the responsible ethics committee of
-
-serious adverse events which occur in participants in Switzerland in the course of a
-Category C clinical trial of medical devices and where it cannot be excluded that the
-events are attributable:
-a.
-
-to the device under investigation; or
-
-b.
-
-to an intervention undertaken in the clinical trial.
-
-2 If, in the case of a multicentre clinical trial, serious adverse events occur at one of
-
-the trial sites, the coordinating investigator shall also notify the responsible ethics
-committee concerned.
-3 For a Category C clinical trial, the notifications specified in paragraph 1 shall also
-be made to the Agency. This obligation rests on the sponsor. In addition, the sponsor
-shall notify the Agency of events occurring abroad. In the case of a Category A
-
 18
 
 Clinical Trials Ordinance
 
 810.305
 
-clinical trial, the sponsor is subject to the notification requirements specified in
-Article 15 paragraph 1 of the Medical Devices Ordinance of 17 October 200110.
-4 The definition of serious adverse events is governed by the rules of Good Clinical
+5 The definition of a suspected unexpected serious adverse reaction is governed by
 
-Practice as specified in Annex 1 number 2.
+the rules of Good Clinical Practice as specified in Annex 1 number 2.
+Art. 4212
+
+Serious adverse events (SAE) in clinical trials of medical devices
+
+1 The investigator shall, within 7 days, notify the responsible ethics committee of the
+
+following:
+a.
+
+serious adverse events which occur in participants in Switzerland in the
+course of a Category C clinical trial of medical devices and where it cannot
+be excluded that the events are attributable:
+1. to the device under investigation, or
+2. to an intervention undertaken in the clinical trial;
+
+b.
+
+device deficiencies that could have led to serious adverse events if suitable
+action had not been taken, intervention had not been made, or circumstances
+had been less fortunate.
+
+2 If, in the case of a multicentre clinical trial, serious adverse events or device defi-
+
+ciencies occur at one of the trial sites, the coordinating investigator shall also notify
+the responsible ethics committee concerned.
+
+3 For a Category C clinical trial, the notifications specified in paragraph 1 shall also
+
+be made to the Agency. This obligation rests on the sponsor. In addition, the sponsor
+shall notify the Agency of any events occurring or device deficiencies observed
+abroad. In the case of a Category A clinical trial, the sponsor is subject to the notification requirements specified in Article 15 paragraph 1 of the Medical Devices
+Ordinance of 17 October 200113.
+4 The definition of serious adverse events and device deficiencies is governed by the
+
+rules of Good Clinical Practice as specified in Annex 1 number 2.
 Art. 43
 
 Reporting on the safety of participants
 
 1 Once a year, the investigator shall present to the responsible ethics committee a list
 
-of events or adverse reactions as specified in Articles 40–42 and, on this basis, shall
-submit a report on their severity and causal relationship to the intervention, and on
-the safety of participants (annual safety report).
+of events, device deficiencies and adverse reactions as specified in Articles 40–42
+and, on this basis, shall submit a report on their severity and causal relationship to
+the intervention, and on the safety of participants (annual safety report, ASR).14
 2 In the case of clinical trials also conducted abroad according to the same protocol,
 
-the events or adverse reactions occurring abroad must also be included in the list and
-the report.
+the events, device deficiencies and adverse reactions occurring abroad must also be
+included in the list and the report.15
 3 For Category B and C clinical trials, reports as specified in paragraphs 1 and 2
-
 must also be submitted to the Agency. This obligation rests on the sponsor.
-Art. 44
+12
+13
+14
+15
 
-Reporting on investigations involving radiation sources
+Amended by Annex No 1 of the O of 25 Oct. 2017, in force since 26 Nov. 2017
+(AS 2017 5935).
+SR 812.213
+Amended by Annex No 1 of the O of 25 Oct. 2017, in force since 26 Nov. 2017
+(AS 2017 5935).
+Amended by Annex No 1 of the O of 25 Oct. 2017, in force since 26 Nov. 2017
+(AS 2017 5935).
 
-1 Within a year of the completion or discontinuation of a clinical trial which includ-
+19
 
-ed investigations involving unsealed or sealed radioactive sources, the investigator
-shall submit to the FOPH a final report including all information of relevance for
-radiological protection, and in particular a retrospective participant dose estimation.
-2 No reporting requirements apply in the case of routine nuclear medicine examina-
+810.305
+Art. 4416
 
-tions involving authorised radiopharmaceuticals.
-3 Within the framework of the opinion delivered in accordance with Article 28, or on
+Medicine and Human Dignity
 
-request, the FOPH may specify further exemptions from the reporting requirements.
+Assessment, notification and reporting on the use of radiation
+sources
+
+1 In clinical trials involving therapeutic products capable of emitting ionising radia-
+
+tion, and in investigations using radiation sources, the investigator shall assess
+compliance with the dose guidance value in accordance with Article 45 of the Radiological Protection Ordinance of 26 April 201717.
+
+2 If the permitted dose guidance value is exceeded at any time, the investigator shall
+
+notify the responsible ethics committee within seven working days of it becoming
+known.
+
+3 In the case of Category B and C clinical trials with therapeutic products that emit
+
+ionising radiation, notification in accordance with paragraph 2 must also be given to
+the Agency. This obligation rests on the sponsor.
+
+4 The responsible ethics committee and the Agency may obtain specialist advice
+
+from the FOPH in order to assess the dose calculation or the dose estimation and to
+decide what further measures are required.
+5 Within a year of the completion or discontinuation of a clinical trial which includ-
+
+ed investigations involving radioactive sources, the investigator shall submit to the
+FOPH a final report including all information of relevance for radiological protection, and in particular a retrospective participant dose estimation.
+6 The reporting requirements in accordance with paragraph 5 do not apply in the
+
+case of routine nuclear medicine examinations involving authorised radiopharmaceuticals.
+7 Within the framework of the opinion delivered in accordance with Article 28, or on
+
+request, the FOPH may specify further exemptions from the reporting requirements
+in accordance with paragraph 5.
 Art. 45
 
 Data retention requirements
@@ -1365,26 +1444,27 @@ Data retention requirements
 the last batch supplied of the medicinal product investigated or of the last medical
 device manufactured, but at least for ten years after the completion or discontinuation of the clinical trial. In the case of implantable medical devices, the retention
 period shall be at least 15 years.
+
 2 The
 
 investigator must retain all documents required for the identification and
 follow-up of participants, and all other original data, for at least ten years after the
 completion or discontinuation of the clinical trial. In the case of implantable medical
 devices, the retention period shall be at least 15 years.
-
 3 For clinical trials of transplant products and for clinical trials of blood and blood
 
 products, the retention requirements are governed by Article 40 paragraph 1 TPA.
 
-10
+16
+17
 
-SR 812.213
+20
 
-19
+Amended by Annex 11 no 6 of the Radiological Protection Ordinance of 26 Apr. 2017, in
+force since 1 Jan. 2018 (AS 2017 4261).
+SR 814.501
 
-810.305
-
-Medicine and Human Dignity
+Clinical Trials Ordinance
 
 Section 6
 
@@ -1394,20 +1474,24 @@ Art. 46
 
 Agency inspections
 
+810.305
+
 1 The Agency is entitled to inspect all clinical trials of therapeutic products and
 
 transplant products.
-2 If the Agency carries out inspections, it shall inform in advance the responsible
 
+2 If the Agency carries out inspections, it shall inform in advance the responsible
 ethics committee and other competent cantonal and federal authorities. They may
 participate in the inspection.
 3 The Agency’s powers are governed by Article 43 of the Medicinal Products Au-
 
-thorisation Ordinance of 17 October 200111.
+thorisation Ordinance of 17 October 200118.
+
 4 The Agency may additionally carry out inspections abroad at the sponsor’s ex-
 
 pense, if this is necessary to assess the clinical trial conducted in Switzerland. The
 sponsor must be informed in advance.
+
 5 The Agency shall inform the responsible ethics committee and other competent
 
 cantonal and federal authorities of the results of the inspection.
@@ -1439,21 +1523,22 @@ Coordination and information
 1 The responsible ethics committee, the Agency and the other competent cantonal
 
 authorities shall coordinate in advance the official measures to be taken.
+
 2 The right is reserved to take measures which have to be ordered without delay in
 
 order to protect the safety or health of the persons concerned. The ethics committees
 and the other competent federal and cantonal authorities shall immediately inform
 each other about such measures.
 
-11
-
-20
+18
 
 SR 812.212.1
 
-Clinical Trials Ordinance
+21
 
 810.305
+
+Medicine and Human Dignity
 
 Chapter 3
 Authorisation and Notification Procedures for Clinical Trials of the
@@ -1468,12 +1553,13 @@ Categorisation
 
 under Category A if the transplantation to be investigated is recognised as standard
 in guidelines prepared in accordance with internationally accepted quality criteria.
+
 2 A clinical trial of the transplantation of human organs, tissues and cells comes
 
 under Category C if the transplantation to be investigated is not recognised as standard as specified in paragraph 1.
 3 Clinical trials of the transplantation of embryonic and foetal tissues and cells come
-under Category C.
 
+under Category C.
 Art. 50
 
 Information and coordination in authorisation procedures
@@ -1481,6 +1567,7 @@ Information and coordination in authorisation procedures
 1 The investigator and the sponsor may simultaneously submit applications to the
 
 responsible ethics committee and to the FOPH.
+
 2 The responsible ethics committee and the FOPH shall inform each other about
 
 matters relating to the review areas specified both in Article 25 and in Article 53,
@@ -1509,6 +1596,9 @@ Art. 53
 Review areas
 
 For clinical trials of transplantation, the FOPH shall review:
+
+22
+
 a.
 
 the completeness of the application;
@@ -1517,11 +1607,9 @@ b.
 
 the origin of the organs, tissues or cells used in the clinical trial;
 
-21
+Clinical Trials Ordinance
 
 810.305
-
-Medicine and Human Dignity
 
 c.
 
@@ -1554,8 +1642,8 @@ Changes
 
 before being implemented. Exempt from this requirement are measures which have
 to be taken immediately in order to protect the participants.
-2 The sponsor must submit to the FOPH any application documents specified in
 
+2 The sponsor must submit to the FOPH any application documents specified in
 Annex 4 which are affected by the change. At the same time, the sponsor shall
 provide information on the reasons for the change.
 3 The following are considered to be significant changes:
@@ -1578,25 +1666,26 @@ participants.
 5 The FOPH shall reach a decision within 30 days of receipt of the complete set of
 
 application documents affected by the change. Article 33 applies mutatis mutandis.
+
 6 Other changes which affect documents submitted to the FOPH must be notified to
 
 the FOPH as quickly as possible.
 
-22
-
-Clinical Trials Ordinance
-
-Art. 56
+23
 
 810.305
+Art. 56
+
+Medicine and Human Dignity
 
 Special provisions for clinical trials of the transplantation of
 embryonic or foetal tissues and cells
 
 1 The FOPH shall grant authorisation if, in addition to Article 53, the requirements
 
-specified in Article 34 of the Transplantation Ordinance of 16 March 200712 are
+specified in Article 34 of the Transplantation Ordinance of 16 March 200719 are
 met.
+
 2 It shall grant authorisation within 60 days or, in the case of significant changes,
 
 within 30 days after receipt of the complete application documents.
@@ -1611,9 +1700,14 @@ Notifications and Reporting
 Art. 57
 1 For notifications and reporting in the case of clinical trials of transplantation,
 
-Articles 37–41, 43 and 44 apply mutatis mutandis.13
-2 The obligations which must be fulfilled under these provisions vis-à-vis the Agency are to be fulfilled, for clinical trials of transplantation, vis-à-vis the FOPH.
+Articles 37–41, 43 and 44 apply mutatis mutandis.20
+
+2 The obligations which must be fulfilled under these provisions vis-à-vis the Agen-
+
+cy are to be fulfilled, for clinical trials of transplantation, vis-à-vis the FOPH.
+
 3 For clinical trials of transplantation, the duties of the sponsor and the investigator
+
 concerning documentation, traceability and retention of records are governed by
 Articles 34 and 35 of the Transplantation Act.
 
@@ -1640,8 +1734,10 @@ Official measures
 tion of the clinical trial subject to additional conditions, particularly if:
 a.
 
-12
-13
+19
+20
+
+24
 
 it has reason to assume that the requirements are no longer met, the documents specified in Article 54 have been changed without due notification
 having been made, or the trial is not being conducted in accordance with
@@ -1649,12 +1745,11 @@ these documents;
 SR 810.211
 Correction of 27 Dec. 2013 (AS 2013 5579).
 
-23
+Clinical Trials Ordinance
 
-810.305
 b.
 
-Medicine and Human Dignity
+810.305
 
 such measures are necessitated by new information concerning safety or the
 scientific basis.
@@ -1710,9 +1805,6 @@ Art. 62
 Applicable provisions
 
 The provisions which apply mutatis mutandis are:
-
-24
-
 a.
 
 for the authorisation procedure for clinical trials, Articles 24–29;
@@ -1733,11 +1825,12 @@ e.
 
 for data retention requirements, Article 45 paragraph 2.
 
-Clinical Trials Ordinance
-
-Art. 63
+25
 
 810.305
+Art. 63
+
+Medicine and Human Dignity
 
 Documentation and notification of serious adverse events
 
@@ -1779,7 +1872,7 @@ at the request of the responsible ethics committee.
 
 the trial sites, the coordinating investigator shall also report the events as specified in
 paragraphs 1 and 3 to the responsible ethics committee concerned, within the same
-period.14
+period.21
 
 Chapter 5
 
@@ -1795,48 +1888,52 @@ Annex 5 number 1:
 a.
 
 in a primary registry recognised by the World Health Organization
-(WHO)15; or
+(WHO)22; or
 
 b.
 
-in the registry of the U.S. National Library of Medicine16.
+in the registry of the U.S. National Library of Medicine23.
 
 2 The sponsor shall additionally enter the data specified in Annex 5 number 2 in the
 
 supplementary federal database, using a Swiss national language.
+
 3 The data must be entered in the form authorised by the responsible ethics commit-
 
 tee.
 
-14
-15
-16
+21
+22
+23
+
+26
 
 Correction of 27 Dec. 2013 (AS 2013 5579).
 The registries can be consulted at: www.who.int > Programmes and projects > Clinical
 Trials – International Registry Platform.
 The registry can be consulted at: www.clinicaltrials.gov
 
-25
+Clinical Trials Ordinance
 
-810.305
 Art. 65
 
-Medicine and Human Dignity
+810.305
 
 Time of registration
 
 1 The registration specified in Article 64 must be performed before the clinical trial
 
 is conducted, subject to the provisions of paragraph 2.
+
 2 Clinical trials in which the medicinal product under investigation is being adminis-
 
 tered to adult persons for the first time (Phase I clinical trials) must be registered no
 later than one year after the completion of the clinical trial.
+
 3 The sponsor must update the data entered in accordance with the requirements of
+
 the registry in question, as specified in Article 64 paragraph 1, but at least once a
 year.
-
 Art. 66
 
 Responsibility
@@ -1862,7 +1959,7 @@ searching for clinical trials by keywords.
 
 3 The operation of the portal and of the supplementary federal database shall be
 
-guaranteed by the coordination office specified in Article 10 of the HRA Organisation Ordinance of 20 September 201317.
+guaranteed by the coordination office specified in Article 10 of the HRA Organisation Ordinance of 20 September 201324.
 
 Chapter 6
 
@@ -1882,31 +1979,30 @@ Repeal of other legislation
 
 The following Ordinances shall be repealed:
 
-17
-18
-
-26
+24
+25
 
 1.
 
-Ordinance of 14 June 199318 on the Waiver of Professional Confidentiality
+Ordinance of 14 June 199325 on the Waiver of Professional Confidentiality
 in Medical Research,
 
 2.
 
-Ordinance of 17 October 200119 on Clinical Trials of Therapeutic Products,
+Ordinance of 17 October 200126 on Clinical Trials of Therapeutic Products,
 
 SR 810.308
 [AS 1993 1983]
 
-Clinical Trials Ordinance
+27
 
+810.305
 3.
 Art. 70
 
-810.305
+Medicine and Human Dignity
 
-HIV Studies Ordinance of 30 June 199320.
+HIV Studies Ordinance of 30 June 199327.
 Amendment of other legislation
 
 The amendment of other legislation is regulated in Annex 6.
@@ -1918,15 +2014,17 @@ under existing law
 1 Clinical trials of therapeutic products and transplant products and trials of trans-
 
 plantation which were authorised before 1 January 2014 are considered to be Category C clinical trials.
+
 2 Other authorised clinical trials are considered to be Category B clinical trials.
 3 On request, the authority which authorised the clinical trial before 1 January 2014
 
 may assign the clinical trial to a different category. In this case, the liability, coverage, notification, reporting and documentation requirements are governed by the
 new law.
+
 4 The responsible ethics committee shall make the decision specified in paragraph 3
 
 according to the simplified procedure specified in Article 6 of the HRA Organisation
-Ordinance of 20 September 201321.
+Ordinance of 20 September 201328.
 5 The assessment of significant changes is governed by the new law.
 
 Art. 72
@@ -1948,24 +2046,23 @@ Art. 74
 
 Commencement
 
-This Ordinance shall come into force on 1 January 2014.
+This Ordinance comes into force on 1 January 2014.
 
-19
-20
-21
+26
+27
+28
+
+28
 
 [AS 2001 3511, 2004 4037 No I 6, 2007 5651 No II 3, 2010 1215 Annex 7 4043,
 2012 2777 Annex 5 No 4]
 [AS 1993 2294]
 SR 810.308
 
-27
+Clinical Trials Ordinance
 
 810.305
-
-Medicine and Human Dignity
-
-Annex 122
+Annex 129
 (Art. 3, 5, 19, 39–42)
 
 Rules and classifications
@@ -1974,7 +2071,7 @@ Rules and classifications
 Guidelines on scientific integrity
 
 The applicable guidelines are the Principles and Procedures for Integrity in Scientific Research issued by the Swiss Academies of Arts and Sciences, in the version
-dated 28 February 200823.
+dated 28 February 200830.
 
 2
 
@@ -1982,39 +2079,39 @@ Rules of Good Clinical Practice
 
 The applicable rules of Good Clinical Practice are:
 
-22
-23
+29
 
-24
+30
 
-25
-26
+31
 
-27
+32
+33
 
-28
+34
 
-28
+35
 
 1.
 
 for clinical trials of medicinal products and transplant products: the Guideline for Good Clinical Practice issued by the International Conference on
-Harmonisation, in the version dated 9 November 201624 (ICH Guideline);
+Harmonisation, in the version dated 9 November 201631 (ICH Guideline);
 
 2.
 
-for clinical trials of medical devices: Annexes VIII and X to Directive 93/42/EEC25 and Annexes 6 and 7 to Directive 90/385/EEC26 and the
-requirements specified in EN ISO 14155:201127. The definition of serious
+for clinical trials of medical devices: Annexes VIII and X to Directive 93/42/EEC32 and Annexes 6 and 7 to Directive 90/385/EEC33 and the
+requirements specified in EN ISO 14155:201134. The definition of serious
 adverse events in accordance with Article 42 is based on the Guidelines on
-Medical Devices (MEDDEV 2.7/3) of December 2010;28
+Medical Devices (MEDDEV 2.7/3) of May 201535;
 
 3.
 
 for clinical trials as specified in Chapters 3 and 4 of this Ordinance: the ICH
 Guideline mutatis mutandis.
 
-Revised in accordance with No I oft he FDHA Ordinance of 24 March 2017, in force
-since 1 May 2017 (AS 2017 2439).
+Revised in accordance with No I of the FDHA Ordinance of 24 March 2017
+(AS 2017 2439) and Annex No 1 of the O of 25 Oct. 2017, in force since 26 Nov. 2017
+(AS 2017 5935).
 These guidelines can be obtained against payment or consulted free of charge at the
 Federal Office of Public Health, CH-3003 Bern; they can also be accessed online at:
 www.akademien-schweiz.ch > Publications > Guidelines and Recommendations.
@@ -2030,33 +2127,33 @@ This standard can be consulted free of charge at the Federal Office of Public He
 CH-3003 Bern and at the Swiss Agency for Therapeutic Products, CH-3003 Bern. It can
 also be purchased from the Swiss information centre for technical rules (switec), Bürglistrasse 29, CH-8400 Winterthur; www.snv.ch
 These Guidelines can be consulted free of charge at the Federal Office of Public Health,
-CH-3003 Bern, or accessed online at: www.ec.europa.eu > DG Health & Consumers >
-Public health > Medical devices > Documents.
+CH-3003 Bern, or accessed online at: www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance.
 
-Clinical Trials Ordinance
+29
+
+810.305
 
 3
 
-810.305
+Medicine and Human Dignity
 
 International Classification of Diseases
 
 The applicable classification is the 2010 version of the International Classification of
-Diseases issued by the World Health Organization (WHO) (ICD-10)29; the relevant
+Diseases issued by the World Health Organization (WHO) (ICD-10)36; the relevant
 disease groups are those identified by three-character codes.
 
-29
+36
+
+30
 
 The Classification can be obtained against payment or consulted free of charge at the
 Federal Office of Public Health, CH-3003 Bern; it can also be accessed online at:
 www.who.int > Health topics > Classifications of disease.
 
-29
+Clinical Trials Ordinance
 
 810.305
-
-Medicine and Human Dignity
-
 Annex 2
 (Art. 13)
 
@@ -2077,11 +2174,11 @@ a. per person: 1 million Swiss francs;
 b. for damage to property: 50 000 Swiss francs;
 c. for the entire clinical trial: 10 million Swiss francs.
 
-30
+31
 
 810.305
 
-Clinical Trials Ordinance
+Medicine and Human Dignity
 
 Annex 3
 (Art. 24, 27–29)
@@ -2163,11 +2260,11 @@ acting on the sponsor’s behalf, and the investigator;
 
 any decisions or opinions of ethics committees abroad concerning the clinical trial, including any conditions imposed and the reasons given.
 
-31
+32
+
+Clinical Trials Ordinance
 
 810.305
-
-Medicine and Human Dignity
 
 2
 
@@ -2200,7 +2297,7 @@ other documents issued to participants;
 
 information on the type and amount of remuneration for participants;
 
-2.730
+2.737
 
 for Category B clinical trials of medicinal products: the prescribing information and the Investigator’s Brochure (IB), giving details of how the use of
 the product differs from the dosage/indication specified in the prescribing information;
@@ -2253,15 +2350,15 @@ number 4;
 
 any decisions or opinions of ethics committees abroad concerning the clinical trial, including any conditions imposed and the reasons given.
 
-30
-
-32
+37
 
 Correction of 27 Dec. 2013 (AS 2013 5579).
 
-Clinical Trials Ordinance
+33
 
 810.305
+
+Medicine and Human Dignity
 
 3
 
@@ -2344,11 +2441,11 @@ tissues and cells: the information specified in Annex 4 number 6.7;
 
 any decisions or opinions of ethics committees abroad concerning the clinical trial, including any conditions imposed and the reasons given.
 
-33
+34
+
+Clinical Trials Ordinance
 
 810.305
-
-Medicine and Human Dignity
 
 4
 
@@ -2408,7 +2505,7 @@ doses;
 5.2
 
 the licences required under Article 28 of the Radiological Protection Act of
-22 March 199131.
+22 March 199138.
 
 6
 
@@ -2422,15 +2519,15 @@ paragraph 2
 Information on the properties of the radiopharmaceutical, and in particular
 on pharmacokinetics, quality, stability, radiochemical purity and radionuclide purity;
 
-31
-
-34
+38
 
 SR 814.50
 
-Clinical Trials Ordinance
+35
 
 810.305
+
+Medicine and Human Dignity
 
 6.2
 
@@ -2449,19 +2546,19 @@ in humans and details of their professional qualifications;
 
 6.5
 
-information specified in the FOPH form for clinical trials of radiopharmaceuticals or radiolabelled compounds32.
+information specified in the FOPH form for clinical trials of radiopharmaceuticals or radiolabelled compounds39.
 
-32
+39
+
+36
 
 This form can be obtained [in French/German] from the Federal Office of Public Health,
 Radiological Protection Division, CH-3003 Bern; it can also be accessed online at:
 www.bag.admin.ch > Themen > Strahlung, Radioaktivität und Schall.
 
-35
-
 810.305
 
-Medicine and Human Dignity
+Clinical Trials Ordinance
 
 Annex 4
 (Art. 31, 34–36, 54, 55)
@@ -2545,11 +2642,11 @@ the first time: in addition, the study reports cited in the IB;
 for trials of transplant products or gene therapy: documents on preclinical
 and toxicology studies;
 
-36
-
-Clinical Trials Ordinance
+37
 
 810.305
+
+Medicine and Human Dignity
 
 2.6
 
@@ -2596,7 +2693,7 @@ all deviations,
 c. documentation of and reasons for any deviations from the standard
 ISO 14155,
 d. manufacturer’s statement or release in accordance with Annex VIII to
-Directive 93/42/EEC33 or Annex 6 to Directive 90/385/EEC34,
+Directive 93/42/EEC40 or Annex 6 to Directive 90/385/EEC41,
 e. confirmation that documentation is being kept available as specified in
 Annex VIII to Directive 93/42/EEC or Annex 6 to Directive
 90/385/EEC,
@@ -2612,8 +2709,10 @@ a. information on the conformity of the medical device,
 b. product information on the medical device,
 c. risk analysis for the new use and safety measures derived therefrom,
 
-33
-34
+40
+41
+
+38
 
 Council Directive 93/42/EEC of 14 June 1993 concerning medical devices, OJ L 169,
 12.7.1993, p. 1; last amended by Directive 2007/47/EC, OJ L 247, 21.9.2007, p. 21.
@@ -2621,14 +2720,13 @@ Council Directive 90/385/EEC of 20 June 1990 on the approximation of the laws of
 Member States relating to active implantable medical devices, OJ L 189, 20.7.1990, p. 17;
 last amended by Directive 2007/47/EC, OJ L 247, 21.9.2007, p. 21.
 
-37
+Clinical Trials Ordinance
 
-810.305
 d.
 e.
 f.
 
-Medicine and Human Dignity
+810.305
 
 other elements of the IB concerning the new use,
 list of the applicable standards for medical devices, description of deviations from these standards associated with the new use,
@@ -2684,33 +2782,38 @@ doses;
 5.2
 
 the licences required under Article 28 of the Radiological Protection Act of
-22 March 199135;
+22 March 199142;
 
 5.3
 
-for therapeutic products containing radioactive sources:
+for therapeutic products containing radioactive sources43:
 a. information on the properties of the radiopharmaceutical, and in particular on pharmacokinetics, quality, stability, radiochemical purity and
 radionuclide purity,
 b. for authorised radiopharmaceuticals: the prescribing information,
-c. for non-authorised radiopharmaceuticals: information on the manufacturing and quality control processes for the radiopharmaceutical, the
 
-35
-
-38
+42
+43
 
 SR 814.50
+German text amended by Annex 11 no 6 of the Radiological Protection Ordinance of
+26 Apr. 2017, in force since 1 Jan. 2018 (AS 2017 4261).
 
-Clinical Trials Ordinance
-
-d.
-e.
+39
 
 810.305
 
+Medicine and Human Dignity
+
+c.
+
+for non-authorised radiopharmaceuticals: information on the manufacturing and quality control processes for the radiopharmaceutical, the
 names of the persons responsible for these processes and details of their
 professional qualifications,
 the names of the persons responsible for the use of the radiopharmaceutical in humans and details of their professional qualifications,
-information specified in the FOPH form for clinical trials of radiopharmaceuticals or radiolabelled compounds36.
+information specified in the FOPH form for clinical trials of radiopharmaceuticals or radiolabelled compounds44.
+
+d.
+e.
 
 6
 
@@ -2757,18 +2860,17 @@ including any conditions imposed and the reasons given;
 
 information on any applications currently being reviewed by an ethics committee in Switzerland, and on any decisions of ethics committees in Switzerland.
 
-36
+44
+
+40
 
 This form can be obtained [in French/German] from the Federal Office of Public Health,
 Radiological Protection Division, CH-3003 Bern; it can also be accessed online at:
 www.bag.admin.ch > Themen > Strahlung, Radioaktivität und Schall.
 
-39
+Clinical Trials Ordinance
 
 810.305
-
-Medicine and Human Dignity
-
 Annex 5
 (Art. 64)
 
@@ -2777,7 +2879,8 @@ Content of registration
 
 Data to be entered in a registry
 
-In a registry as specified in Article 64 paragraph 1, the data specified in Version 1.2.1 of the WHO Trial Registration Data Set37 must be entered.
+The data specified in Version 1.2.1 of the WHO Trial Registration Data Set45 must
+be entered in a registry as specified in Article 64 paragraph 1.
 
 2
 
@@ -2786,9 +2889,7 @@ Data to be entered in the supplementary database
 In the supplementary database specified in Article 64 paragraph 2, the following
 data must be entered in a Swiss national language:
 
-37
-
-40
+45
 
 a.
 
@@ -2820,24 +2921,21 @@ trial sites.
 The Trial Registration Data Set can be consulted free of charge at the Federal Office of
 Public Health, CH-3003 Bern; it can also be accessed online at: www.who.int > Programmes and projects > Clinical Trials – International Registry Platform > Registry Network.
 
-Clinical Trials Ordinance
+41
 
 810.305
+
+Medicine and Human Dignity
+
 Annex 6
 (Art. 70)
 
 Amendment of other legislation
 The following Ordinances shall be amended as follows:
-…38
+…46
 
-38
-
-The amendments may be consulted under AS 2013 3407.
-
-41
-
-810.305
+46
 
 42
 
-Medicine and Human Dignity
+The amendments may be consulted under AS 2013 3407.
