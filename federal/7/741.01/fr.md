@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Loi fédérale du 19 décembre 1958 sur la circulation routière (LCR)"
 short: "LCR"
 lang: "fr"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20170901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20170901-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la circulation routière
 741.01
 
 (LCR)
-du 19 décembre 1958 (Etat le 1er septembre 2017)
+du 19 décembre 1958 (Etat le 1er janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 82, al. 1 et 2, 110, al. 1, let. a, 122, al. 1, et 123, al. 1, de la Constitution1,2
@@ -3881,7 +3881,8 @@ Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1e
 depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 209 Introduit par le ch. I de la LF du 15 juin 2012, le chap. 2 en vigueur depuis le
 1er janv. 2013, le chap. 3 depuis le 1er janv. 2014 (RO 2012 6291; FF 2010 7703).
-Le chap. 1 n’est pas encore en vigueur.
+Le chap. 1 n’est pas encore en vigueur. Voir aussi les disp. de coordination des art. 89b et
+89e au 1er janv. 2018 (RO 2017 6839).
 
 56
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)"
 short: "SVG"
 lang: "de"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20170901-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Strassenverkehrsgesetz
 741.01
 
 (SVG)1
-vom 19. Dezember 1958 (Stand am 1. September 2017)
+vom 19. Dezember 1958 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 82 Absätze 1 und 2, 110 Absatz 1 Buchstabe a, 122 Absatz 1
@@ -3578,22 +3578,19 @@ Strassenverkehrsunfall-Daten verpflichten, wenn dadurch die Erfüllung von Aufga
 Art. 89j
 Zweck
 
-199
-
 Das Informationssystem dient der Erfüllung folgender Aufgaben:
 a.
 
+199
+
 das Erfassungssystem: der Unterstützung der zuständigen Behörden bei der Durchführung von Administrativ- und Strafverfahren gegen Fahrzeugführer;
-
-b.
-
-das Auswertungssystem:
 
 Fassung gemäss Anhang Ziff. 73 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 200 Eingefügt durch Ziff. I des BG vom 15. Juni 2012, Abschn. 2 in Kraft seit 1. Jan. 2013,
 Abschn. 3 in Kraft seit 1. Jan. 2014 (AS 2012 6291, 2013 4669; BBl 2010 8447).
-Abschn. 1 ist noch nicht in Kraft.
+Abschn. 1 ist noch nicht in Kraft. Siehe auch die Koordinationsbestimmungen von
+Art. 89b und 89e auf 1. Jan. 2018 (AS 2017 6839).
 
 54
 
@@ -3601,13 +3598,12 @@ Abschn. 1 ist noch nicht in Kraft.
 
 Strassenverkehrsgesetz
 
-1.
-2.
-3.
+b.
 
-der Auswertung und Analyse von Strassenverkehrsunfällen,
-dem Erarbeiten von Grundlagen der Verkehrssicherheitspolitik,
-dem Erstellen der Strassenverkehrsunfall-Statistik.
+das Auswertungssystem:
+1. der Auswertung und Analyse von Strassenverkehrsunfällen,
+2. dem Erarbeiten von Grundlagen der Verkehrssicherheitspolitik,
+3. dem Erstellen der Strassenverkehrsunfall-Statistik.
 
 Art. 89k
 Inhalt
