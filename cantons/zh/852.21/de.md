@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.21"
 title: "Verordnung über die Jugendheime"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/120947/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/120949/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21884"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ der Schulgesetzgebung, insbesondere den Bestimmungen über die Bewilligung, die 
 B. Aufsicht
 § 4. 1 Vor Eröffnung eines Jugendheimes und vor dem Eintritt
 wesentlicher Änderungen sind dem Amt für Jugend und Berufsberatung7 schriftlich zu melden:
-1. 1. 13 - 79
+1. 1. 18 - 99
 
 1
 
@@ -72,7 +72,8 @@ eignet,
 – die Räume und Einrichtungen den besonderen Bedürfnissen der
 Zöglinge genügen, den baupolizeilichen Vorschriften entsprechen
 und hygienisch einwandfrei sind.
-§ 8. 1 Die Aufsichtsorgane besuchen die Jugendheime jährlich mindestens einmal. Sie haben das Recht jederzeitigen Zutritts zu sämtlichen Räumen der Jugendheime.
+§ 8. 1 Die Aufsichtsorgane besuchen die Jugendheime mindestens
+alle zwei Jahre. Sie haben das Recht jederzeitigen Zutritts zu sämtlichen Räumen der Jugendheime.13
 
 2
 
@@ -112,7 +113,7 @@ Heim und Schule eingereicht.
 § 12.7 Die Baudirektion kann nach Anhörung der Bildungsdirektion die Sicherstellung und bei Zweckentfremdung oder bei Wegfall
 der Voraussetzungen von § 7 des Gesetzes2 die volle oder teilweise
 Rückerstattung der Staatsbeiträge verlangen.
-1. 1. 13 - 79
+1. 1. 18 - 99
 
 3
 
@@ -181,13 +182,12 @@ d.
 Trägerschaft.
 2 Die Bildungsdirektion kann Richtlinien zur Ausrichtung der Kostenanteile erlassen.
 §§ 18 a–18 j.10
-§ 19.9 1 Die Bildungsdirektion legt für Aufenthalte gemäss § 14
-Abs. 1 und 2 eine durch die Jugendheime zu erhebende angebotsbezogene Mindestversorgertaxe fest. Übersteigt die Mindestversorgertaxe
-die von einem Jugendheim budgetierten Kosten, senkt das Amt für
-Jugend und Berufsberatung die Mindestversorgertaxe.
-2 Die Bildungsdirektion legt für den Aufenthalt von Kindern,
-Jugendlichen und jungen Erwachsenen mit ausserkantonalem Wohnsitz eine durch die Jugendheime zu erhebende angebotsbezogene Vollkostentaxe fest.
-1. 1. 13 - 79
+§ 19.14
+§ 19 a.8 1 Die Trägerschaft führt für jedes von ihr betriebene
+Jugendheim eine eigene, nach Angeboten getrennte Kostenrechnung.
+Die Rechnungslegung richtet sich nach der IVSE-Richtlinie LAKORE.
+
+1. 1. 18 - 99
 
 5
 
@@ -195,9 +195,6 @@ Jugendlichen und jungen Erwachsenen mit ausserkantonalem Wohnsitz eine durch die
 
 Verordnung über die Jugendheime
 
-§ 19 a.8 1 Die Trägerschaft führt für jedes von ihr betriebene
-Jugendheim eine eigene, nach Angeboten getrennte Kostenrechnung.
-Die Rechnungslegung richtet sich nach der IVSE-Richtlinie LAKORE.
 2 Das Jugendheim erstattet dem Amt für Jugend und Berufsberatung jährlich Bericht. Die Berichterstattung erfolgt bis zum 30. April
 des Folgejahres und umfasst insbesondere:
 a. einen Bericht über den Geschäftsgang und besondere Vorkommnisse,
@@ -205,6 +202,10 @@ b. die revidierte Jahresrechnung (Bilanz, Erfolgsrechnung, Anhang),
 c. den Bericht der externen Revisionsstelle,
 d. die Berichterstattungsformulare, insbesondere den Betriebsabrechnungsbogen, die Bilanz gemäss Kontenrahmen für soziale Einrichtungen IVSE von CURAVIVA, das Personalformular und den
 Belegungsnachweis.
+
+§ 19 b.12 Das Amt für Jugend und Berufsberatung entscheidet im
+Rahmen der Ausgabenkompetenz des Regierungsrates endgültig über
+die Kostenanteile gemäss § 7 des Gesetzes.
 
 3. Subventionen an andere Ausgaben von Jugendheimen
 besonderer Art9
@@ -257,8 +258,13 @@ In Kraft seit 1. Januar 2012.
 10 Aufgehoben durch RRB vom 26. September 2012 (OS 67, 436; ABl 2012-1005). In Kraft seit 1. Januar 2012.
 11 Fassung gemäss RRB vom 7. November 2012 (OS 67, 623; ABl 2012-11-16).
 In Kraft seit 1. Januar 2013.
+12 Eingefügt durch RRB vom 22. November 2017 (OS 72, 566; ABl 2017-12-01).
+In Kraft seit 1. Januar 2018.
+13 Fassung gemäss RRB vom 22. November 2017 (OS 72, 566; ABl 2017-12-01).
+In Kraft seit 1. Januar 2018.
+14 Aufgehoben durch RRB vom 22. November 2017 (OS 72, 566; ABl 2017-1201). In Kraft seit 1. Januar 2018.
 2
 
-1. 1. 13 - 79
+1. 1. 18 - 99
 
 7
