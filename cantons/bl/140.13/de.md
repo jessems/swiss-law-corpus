@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.13"
 title: "Verordnung über die Aktenführung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/12969/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/221867/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3194"
 format: "pdf"
 ---
@@ -15,11 +15,10 @@ format: "pdf"
 
 Verordnung
 über die Aktenführung
-Vom 17. Dezember 2002 (Stand 1. Januar 2003)
-
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 34 Absatz 2
-des Gesetzes über die Organisation des Regierungsrates und der kantonalen
-Verwaltung (Verwaltungsorganisationsgesetz) vom 6. Juni 19831) beschliesst:
+Vom 17. Dezember 2002 (Stand 1. Januar 2018)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 24 des Gesetzes vom 28. September 2017 1) über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), *
+beschliesst:
 § 1
 Geltungsbereich
 1
@@ -49,8 +48,7 @@ d.
 Dritten oder dem Landrat Rechenschaft über ihre geschäftlichen Aktivitäten abzulegen.
 3
 Die Aktenführung bildet die Voraussetzung für die rationelle Langzeitarchivierung von archivwürdigen Unterlagen des Kantons Basel-Landschaft.
-
-1) GS 28.436, SGS 140
+1) GS 2017.083, SGS 140
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -116,14 +114,17 @@ GS 34.0778
 
 140.13
 
-5
-
 Akten, die mit Hilfe von kryptografischen Verfahren gesichert werden, müssen
 innert nützlicher Frist und mit vertretbarem Aufwand verwendbar gemacht werden können.
+5
+
 § 7
 Archivierung
 1
-Die nicht mehr ständig benötigten Unterlagen müssen dem Staatsarchiv angeboten werden. Die Anbietepflicht tritt spätestens dann ein, wenn in den letzten zehn Jahren einem Dossier keine Unterlagen mehr beigefügt worden sind.
+Die nicht mehr ständig benötigten Unterlagen müssen dem Staatsarchiv
+angeboten werden. Die Anbietepflicht tritt spätestens dann ein, wenn in den
+letzten zehn Jahren einem Dossier keine Unterlagen mehr beigefügt worden
+sind.
 2
 Die Bewertung, Übernahme und Archivierung der Unterlagen richten sich
 nach den geltenden Normen zur Archivierung.
@@ -150,8 +151,8 @@ GS 34.0778
 
 4
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -170,6 +171,16 @@ Erlass
 Erstfassung
 
 GS 34.0778
+
+19.12.2017
+
+01.01.2018
+
+Ingress
+
+geändert
+
+GS 2017.086
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -182,7 +193,7 @@ GS 34.0778
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -199,6 +210,16 @@ Erlass
 Erstfassung
 
 GS 34.0778
+
+Ingress
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.086
 
 * Änderungstabellen am Schluss des Erlasses
 
