@@ -1,27 +1,27 @@
 ---
 jurisdiction: "VS"
 number: "810.13"
-title: "Verordnung über die ausserkantonalen Hospitalisationen"
+title: "Verordnung über die ausserkantonalen Hospitalisierungen"
 lang: "de"
-version: "2013-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/810.13/versions/2068/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/810.13/versions/2387/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18886"
 format: "lexwork"
 ---
 
 810.13
 
-Verordnung<br>über die ausserkantonalen Hospitalisationen
+Verordnung<br>über die ausserkantonalen Hospitalisierungen
 
-vom 30.05.2012 (Stand 01.05.2013)
+vom 22.11.2017 (Stand 01.01.2018)
 
 Der Staatsrat des Kantons Wallis
 
-eingesehen Artikel 41 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG);
+eingesehen Artikel 41 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG);
 
-eingesehen Artikel 6 des Dekrets betreffend die Spitalfinanzierung vom 15. Dezember 2011;
+eingesehen das Gesetz über die Krankenanstalten und -institutionen vom 14. März 2014 (GKAI);
 
-auf Antrag des Departements für Finanzen, Institutionen und Gesundheit,
+auf Antrag des Departements für Gesundheit, Soziales und Kultur,
 
 verordnet:
 
@@ -29,9 +29,9 @@ verordnet:
 
 ###### Art. 1 Gegenstand und Anwendungsbereich
 
-<sup>1</sup> Gegenstand dieser Verordnung ist die finanzielle Beteiligung des Kantons an ausserkantonal durchgeführten Behandlungen, die der obligatorischen Krankenpflegeversicherung unterstehen, für die Versicherten, die im Wallis wohnen (nachstehend: die Walliser Versicherten), in einem Listenspital im Sinne von Artikel 41 Absatz 1<sup>bis</sup> KVG oder im Fall von medizinischen Gründen im Sinne von Artikel 41 Absätze 3 und 3<sup>bis</sup> KVG.
+<sup>1</sup> Gegenstand dieser Verordnung ist die finanzielle Beteiligung des Kantons an ausserkantonal durchgeführten Behandlungen, die der obligatorischen Krankenpflegeversicherung unterstehen, für die Versicherten, die im Wallis wohnen (im Folgenden: die Walliser Versicherten), in einem Listenspital im Sinne von Artikel 41 Absatz 1bis KVG oder im Fall von medizinischen Gründen im Sinne von Artikel 41 Absätze 3 und 3<sup>bis</sup> KVG.
 
-<sup>2</sup> Vom Geltungsbereich dieser Verordnung ausgenommen sind Fälle, die anderen Versicherungen unterstehen, namentlich Haftpflichtversicherung, Privatversicherungen und Sozialversicherungen (IVG, UVG, usw.).
+<sup>2</sup> Vom Geltungsbereich dieser Verordnung ausgenommen sind Fälle, die anderen Versicherungen unterstehen, insbesondere Haftpflichtversicherung, Privatversicherungen und Sozialversicherungen (IVG, UVG usw.).
 
 ###### Art. 2 Definitionen
 
@@ -39,7 +39,7 @@ verordnet:
 
 - a) Listenspital: ein Spital, das auf der Walliser Liste oder auf der Liste seines Standortkantons steht;
 - b) medizinischen Gründen: Notfälle und Fälle, in denen die erforderlichen Leistungen nicht in einem Spital erbracht werden können, das auf der Walliser Liste steht;
-- c) Notfall: Notfälle ausserhalb des Kantons Wallis, bei denen der Gesundheitszustand des Patienten es nicht erlaubt, ihn in ein Spital im Wallis, das auf der Walliser Spitalliste für die betreffende Leistung aufgeführt ist, zu verlegen. Der Notfall dauert so lange an, als eine Verlegung in ein Spital, das auf der Walliser Liste steht, aus medizinischen Gründen nicht sinnvoll ist.
+- c) Notfall: Notfälle ausserhalb des Kantons Wallis, bei denen der Gesundheitszustand des Patienten es nicht erlaubt, ihn in ein Spital, das auf der Walliser Spitalliste für die betreffende Leistung aufgeführt ist, zu verlegen. Der Notfall dauert so lange an, als eine Verlegung in ein Spital, das auf der Walliser Liste steht, aus medizinischen Gründen nicht sinnvoll ist.
 
 <sup>2</sup> Als Spitalbehandlung gelten:
 
@@ -53,59 +53,62 @@ verordnet:
 
 ###### Art. 3 Auf der Walliser Liste stehendes ausserkantonales Spital
 
-<sup>1</sup> Im Fall einer ausserkantonalen Hospitalisation eines Walliser Versicherten in einem Spital, das auf der Walliser Liste steht, übernimmt der Kanton seinen Anteil nach dem Tarif des behandelnden Spitals:
+<sup>1</sup> Im Fall einer ausserkantonalen Hospitalisierung eines Walliser Versicherten in einem Spital, das auf der Walliser Liste steht, übernimmt der Kanton seinen Anteil nach dem Tarif des behandelnden Spitals:
 
 - a) wenn es sich um eine Leistung handelt, die zum Auftrag gehört, der diesem Spital vom Kanton erteilt wurde;
 - b) wenn ein medizinischer Grund vorliegt.
 
-<sup>2</sup> In den anderen Fällen übernimmt der Kanton seinen Anteil bis zur Höhe seiner Beteiligung, die er für eine Hospitalisation in einem Spital übernehmen würde, das auf der Walliser Liste steht, für die betreffende Leistung zu den Referenztarifen, die vom Kanton jährlich festgelegt werden.
+<sup>2</sup> In den anderen Fällen übernimmt der Kanton seinen Anteil bis zur Höhe seiner Beteiligung, die er für eine Hospitalisierung in einem Spital übernehmen würde, das auf der Walliser Liste steht, für die betreffende Leistung zu den Referenztarifen, die vom Kanton jährlich festgelegt werden.
 
 ###### Art. 4 Nicht auf der Walliser Liste stehendes ausserkantonales Spital
 
-<sup>1</sup> Im Fall einer ausserkantonalen Hospitalisation eines Walliser Versicherten aus medizinischen Gründen in einem Spital, das nicht auf der Walliser Liste steht, übernimmt der Kanton seinen Anteil zum Tarif des behandelnden Spitals.
+<sup>1</sup> Im Fall einer ausserkantonalen Hospitalisierung eines Walliser Versicherten aus medizinischen Gründen in einem Spital, das nicht auf der Walliser Liste steht, übernimmt der Kanton seinen Anteil zum Tarif des behandelnden Spitals.
 
-<sup>2</sup> Im Fall einer ausserkantonalen Hospitalisation eines Walliser Versicherten in einem Spital, das für die betreffende Leistung auf der Liste des Standortkantons steht, nicht aber auf der Walliser Liste, übernimmt der Kanton höchstens den Anteil, den er übernehmen würde für eine Hospitalisation in einem Spital, das auf der Walliser Liste steht, zu den Referenztarifen, die vom Kanton jährlich festgelegt werden.
+<sup>2</sup> Im Fall einer ausserkantonalen Hospitalisierung eines Walliser Versicherten in einem Spital, das für die betreffende Leistung auf der Liste des Standortkantons steht, nicht aber auf der Walliser Liste, übernimmt der Kanton höchstens den Anteil zum Referenztarif, der vom Kanton jährlich festgelegt wird.
 
-<sup>3</sup> Es wird keine kantonale Beteiligung gewährt für die ausserkantonalen Hospitalisationen von Walliser Versicherten in Spitälern, die nicht auf der Walliser Liste stehen, sofern diese Hospitalisationen nicht unter die Absätze 1 oder 2 des vorliegenden Artikels fallen.
+<sup>3</sup> Es wird keine kantonale Beteiligung gewährt für die ausserkantonalen Hospitalisierungen von Walliser Versicherten in Spitälern, die nicht auf der Walliser Liste stehen, sofern diese Hospitalisierungen nicht unter die Absätze 1 oder 2 des vorliegenden Artikels fallen.
 
-###### Art. 5 Kostengutsprache
+###### Art. 5 Finanzielle Beteiligung an spezifischen Leistungen
 
-<sup>1</sup> Die Beteiligung des Kantons zum Tarif des behandelnden Spitals wird nur gewährt, wenn vorgängig nach dem Verfahren, das im 4. Abschnitt der vorliegenden Verordnung beschrieben ist, eine Kostengutsprache erteilt wurde.
+<sup>1</sup> Der Staatsrat erstellt eine Liste mit Leistungen, deren ambulante Durchführung in der Regel wirksamer, zweckmässiger und wirtschaftlicher ist als die stationäre.
 
-###### Art. 6 Dauer der Beteiligung
+<sup>2</sup> Der Kanton beteiligt sich gemäss den in der vorliegenden Verordnung vorgesehenen Modalitäten nur dann an den Kosten der stationären Durchführung von Leistungen gemäss der Liste in Abs. 1, wenn diese medizinisch begründet ist.
 
-<sup>1</sup> Die Beteiligung des Kantons zum Tarif des behandelnden Spitals ist auf die Aufenthaltsdauer beschränkt, die vom Kantonsarztamt genehmigt wird. \*
+<sup>3</sup> Für eine Beteiligung des Kantons muss der behandelnde Arzt oder der Spitalarzt ein Gesuch anhand eines offiziellen Formulars an den Kanton übermitteln. Im Falle von Komplikationen, die aus einem ambulanten Aufenthalt einen stationären Aufenthalt machen, muss nach der Intervention ein begründetes Gesuch beim Kanton hinterlegt werden.
 
-###### Art. 7 Privat- oder Halbprivatabteilungen
+###### Art. 6 Kostengutsprache
 
-<sup>1</sup> Im Fall einer ausserkantonalen Hospitalisation in einer Privat- oder Halbprivatabteilung sind die Regeln und die Tarife für die Patienten anwendbar, die ausserkantonal in einer Allgemeinabteilung hospitalisiert sind.
+<sup>1</sup> Die Beteiligung des Kantons zum Tarif des behandelnden Spitals wird nur gewährt, wenn vorgängig nach dem Verfahren, das im 4. Kapitel der vorliegenden Verordnung beschrieben ist, eine Kostengutsprache erteilt wurde.
+
+<sup>2</sup> Unter Vorbehalt der finanziellen Beteiligung des Kantons an in Artikel 5 definierten Leistungen, welche maximal zum Referenztarif finanziert werden.
+
+###### Art. 7 Dauer der Beteiligung
+
+<sup>1</sup> Die Beteiligung des Kantons zum Tarif des behandelnden Spitals ist auf die Aufenthaltsdauer beschränkt, die von den Vertrauensärzten des Kantons genehmigt wird.
+
+###### Art. 8 Privat- oder Halbprivatabteilungen
+
+<sup>1</sup> Im Fall einer ausserkantonalen Hospitalisierung in einer Privat- oder Halbprivatabteilung sind die Regeln und die Tarife für die Patienten anwendbar, die ausserkantonal in einer Allgemeinabteilung hospitalisiert sind.
 
 # 3 Medizinische und administrative Instanzen
 
-###### Art. 8 \* Kantonsarztamt und Vertrauensärzte
+###### Art. 9 Vertrauensärzte
 
-<sup>1</sup> Das für den Bereich Gesundheit zuständige Departement (nachstehend: das Departement), beauftragt das Kantonsarztamt mit den in Absatz 3 des vorliegenden Artikels genannten Aufgaben.
+<sup>1</sup> Das für den Bereich Gesundheit zuständige Departement (im Folgenden: das Departement), ernennt Vertrauensärzte.
 
-<sup>2</sup> Das Departement ernennt nach Anhörung des Walliser Ärzteverbands die Vertrauensärzte, die für die Erfüllung dieser Aufgaben mit dem Kantonsarzt mitarbeiten.
+<sup>2</sup> Die Vertrauensärzte prüfen und entscheiden über die Gesuche um Kostengutsprache, allfällige Gesuche um Änderung des Entscheids sowie um dessen Verlängerung.
 
-<sup>3</sup> Das Kantonsarztamt übernimmt namentlich folgende Aufgaben:
+<sup>3</sup> Wenn nötig, können sie Experten ihrer Wahl heranziehen.
 
-- a) Gesuche um Kostengutsprache zum Tarif des behandelnden Spitals prüfen und darüber entscheiden;
-- b) dem gesuchstellenden Arzt den Entscheid über die Erteilung oder Ablehnung der Kostengutsprache zum Tarif des behandelnden Spitals zustellen;
-- c) statistische Datenerhebung;
-- d) sie nehmen die notwendigen Untersuchungshandlungen vor, namentlich im Falle eines Gesuchs um eine Änderung des Entscheids oder um dessen Verlängerung.
+<sup>4</sup> Die Vertrauensärzte werden vom Departement entschädigt.
 
-<sup>4</sup> Sobald der Entscheid zugestellt wird, informiert der gesuchstellende Arzt den Patienten und sendet das Original des Entscheids dem Zielspital zu. Er behält eine Kopie für seine Akten und lässt dem Patienten auf Anfrage eine Kopie zukommen. Der Patient kann eine Kopie des Entscheids ebenfalls beim Kantonsarztamt verlangen.
+###### Art. 10 Medizinische Kommission
 
-<sup>5</sup> Die Vertrauensärzte werden vom Departement entschädigt.
-
-###### Art. 9 Medizinische Kommission
-
-<sup>1</sup> Der Kantonsarzt und die Vertrauensärzte bilden eine medizinische Kommission, die den Auftrag hat, die besonderen Fälle zu untersuchen und über Einsprachen zu entscheiden.
+<sup>1</sup> Eine medizinische Kommission analysiert besondere Fälle und entscheidet über Einsprachen. Sie besteht insbesondere aus dem Kantonsarzt und den Vertrauensärzten.
 
 <sup>2</sup> Die administrative Unterstützung wird von der Dienststelle für Gesundheitswesen sichergestellt.
 
-###### Art. 10 Schweigepflicht und Datenschutz
+###### Art. 11 Schweigepflicht und Datenschutz
 
 <sup>1</sup> Die medizinischen und administrativen Instanzen, die ermächtigt sind, bei der Anwendung dieser Verordnung mitzuwirken, müssen sich nach den für sie geltenden gesetzlichen Bestimmungen an die Schweigepflicht halten.
 
@@ -113,98 +116,77 @@ verordnet:
 
 # 4 Verfahren
 
-###### Art. 11 Informationspflicht des Arztes
+###### Art. 12 Informationspflicht des Arztes
 
-<sup>1</sup> Der behandelnde Arzt oder der Spitalarzt, der eine ausserkantonale Behandlung vorschlägt, informiert den Patienten oder seinen gesetzlichen Vertreter über die finanziellen Folgen und die Übernahme oder Nichtübernahme der Kosten dieser Behandlung durch die Krankenversicherung, den Kanton oder den Versicherten.
+<sup>1</sup> Der antragstellende Arzt, der eine ausserkantonale Behandlung vorschlägt, informiert den Patienten oder seinen gesetzlichen Vertreter über den Entscheid und dessen allfälligen finanziellen Folgen für den Patienten.
 
-###### Art. 12 Vorgängiges Gesuch
+###### Art. 13 Vorgängiges Gesuch
 
-<sup>1</sup> Für eine Beteiligung des Kantons zum Tarif des behandelnden Spitals muss der behandelnde Arzt oder der Spitalarzt zuvor beim Kantonsarztamt mittels dem offiziellen Formular grundsätzlich auf elektronischem Wege ein Gesuch einreichen. \*
+<sup>1</sup> Für eine Beteiligung des Kantons zum Tarif des behandelnden Spitals muss der antragstellende Arzt, welcher eine ausserkantonale Hospitalisierung vorschlägt, zuvor ein Gesuch anhand eines offiziellen Formulars an den Vertrauensarzt stellen.
 
 <sup>2</sup> Es muss folgende Angaben enthalten:
 
-- a) den Namen des Patienten, seine Adresse und Telefonnummer und den Namen des Versicherers;
-- b) die Diagnose und eine Beschreibung der notwendigen medizinischen Behandlung;
-- c) das behandelnde Spital;
-- d) die voraussichtliche Dauer der Behandlung ausserhalb des Kantons;
-- e) das Eintrittsdatum;
-- f) das Datum des Gesuchs;
-- g) die Unterschrift und die vollständige Adresse des Arztes, der das Gesuch stellt.
+- a) den Namen des Patienten, seine Koordinaten und den Namen des Versicherers;
+- b) die Begründung der ausserkantonalen Behandlung (Notfall, Leistung nicht verfügbar, Wunsch des Patienten usw.) mitsamt der Diagnose und einer Beschreibung der notwendigen medizinischen Behandlung;
+- c) die allfällige Zuständigkeit eines anderen Versicherers (IV, UV, Haftpflicht usw.);
+- d) das behandelnde Spital;
+- e) die voraussichtliche Dauer der Behandlung ausserhalb des Kantons;
+- f) das Eintrittsdatum;
+- g) das Datum des Gesuchs;
+- h) die Unterschrift und die vollständige Adresse des Arztes, der das Gesuch stellt.
 
-###### Art. 13 Notfall
+<sup>3</sup> Dasselbe Verfahren gilt für die in Artikel 5 beschriebenen Fälle.
 
-<sup>1</sup> Bei Notfällen muss innerhalb von drei Tagen seit der Hospitalisation beim Kantonsarztamt nach demselben Verfahren ein Gesuch um Kostengutsprache zum Tarif des behandelnden Spitals eingereicht werden. \*
+###### Art. 14 Notfall
 
-###### Art. 14 Entscheid
+<sup>1</sup> Bei Notfällen muss innerhalb von drei Tagen seit der Hospitalisierung beim Kanton nach demselben Verfahren ein Gesuch um Kostengutsprache zum Tarif des behandelnden Spitals eingereicht werden.
 
-<sup>1</sup> Das Kantonsarztamt entscheidet nach der Prüfung der vorgängigen Gesuche über die Erteilung oder Ablehnung einer Kostengutsprache zum Tarif des behandelnden Spitals. \*
+###### Art. 15 Entscheid
 
-<sup>2</sup> Wenn nötig, können sie Experten ihrer Wahl beiziehen.
+<sup>1</sup> Die Vertrauensärzte entscheiden nach der Prüfung der vorgängigen Gesuche über die Erteilung einer Kostengutsprache zum Tarif des behandelnden Spitals oder zum Referenztarif oder über deren Ablehnung.
 
-###### Art. 15 Ausstand
+<sup>2</sup> Für die in Artikel 5 beschriebenen Fälle entscheidet der Vertrauensarzt nach Prüfung der vorgängig hinterlegten Kostengutsprache über die Erteilung oder Ablehnung einer Kostengutsprache für eine stationäre Behandlung.
 
-<sup>1</sup> Der Kantonsarzt oder der Vertrauensarzt dürfen nicht über ein Gesuch um Kostengutsprache zum Tarif des behandelnden Spitals entscheiden, wenn Ausstandsgründe nach Artikel 10 des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege vorliegen. \*
+<sup>3</sup> Die Dienststelle für Gesundheitswesen teilt den Entscheid dem Gesuchssteller mit, welcher die Pflicht hat, den Patienten, das Spital und den Versicherer zu informieren.
 
-###### Art. 16 Rechnung
+###### Art. 16 Ausstand
 
-<sup>1</sup> Die Rechnung wird dem Kantonsarztamt spätestens sechs Monate nach dem Austritt aus dem Spital zugestellt. \*
+<sup>1</sup> Ein Vertrauensarzt darf nicht über ein Gesuch um Kostengutsprache entscheiden, wenn Ausstandsgründe nach Artikel 10 des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) vorliegen.
+
+###### Art. 17 Rechnung
+
+<sup>1</sup> Die Rechnung wird der Dienststelle für Gesundheitswesen zugestellt.
 
 <sup>2</sup> Die Rechnung muss die Aufteilung der Kosten zwischen dem Kanton, dem Versicherer und gegebenenfalls der Zusatzversicherung oder dem Patienten angeben und sie muss an jeden Zahler gerichtet werden.
 
 <sup>3</sup> Fehlt eine Kostengutsprache zum Tarif des behandelnden Spitals, muss die Rechnung zu den Referenztarifen ausgestellt werden, die vom Kanton jährlich festgelegt werden.
 
-###### Art. 17 Versicherer
+###### Art. 18 Versicherer
 
 <sup>1</sup> Bei Behandlungen ausserhalb des Kantons, bei denen die Übernahme der Kosten zum Tarif des behandelnden Spitals genehmigt wurde, übernehmen die Versicherer ihren Anteil zu diesem Tarif.
 
 <sup>2</sup> Bei Behandlungen ausserhalb des Kantons, bei denen die Übernahme der Kosten zum Tarif des behandelnden Spitals nicht durch die Vertrauensärzte genehmigt wurde, handeln die Versicherer gemäss den Bestimmungen des KVG und entsprechend den allfälligen Zusatzversicherungen des Patienten.
 
-###### Art. 18 Statistiken
-
-<sup>1</sup> Das Kantonsarztamt erstellt die zur Anwendung dieser Verordnung notwendigen Statistiken nach den Modalitäten, wie sie von der medizinischen Kommission festgelegt werden, die in Artikel 9 vorgesehen ist. \*
-
 ###### Art. 19 Rechtsmittel
 
-<sup>1</sup> Gegen die Entscheide des Kantonsarztamtes können der Patient, sein gesetzlicher Vertreter, sein Versicherer, der das Gesuch stellende Arzt und in Ausnahmesituationen Angehörige des Patienten innert 30 Tagen nach der Zustellung bei der Ärztekommission Einsprache erheben. \*
+<sup>1</sup> Gegen die Entscheide der Vertrauensärzte können der Patient, sein gesetzlicher Vertreter, sein Versicherer, der das Gesuch stellende Arzt und in Ausnahmesituationen Angehörige des Patienten innert 30 Tagen nach der Zustellung bei der Ärztekommission Einsprache erheben.
 
 <sup>2</sup> Gegen die Einspracheentscheide der Ärztekommission kann innert 30 Tage nach der Zustellung gemäss den Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege beim Staatsrat Beschwerde eingereicht werden.
 
-###### Art. 20 Aufhebung und Inkrafttreten
-
-<sup>1</sup> Alle Bestimmungen, die der vorliegenden Verordnung zuwiderlaufen, sind aufgehoben, insbesondere die Verordnung über die ausserkantonalen Hospitalisationen vom 4. April 2007.
+###### Art. 20
 
 <sup>2</sup> Das Departement wird mit der Ausführung dieser Verordnung beauftragt.
 
-<sup>3</sup> Sie tritt am 1. Januar 2012 in Kraft.
-
-CSW BO/Abl. 24/2012
+CSW BO/Abl. 48/2017
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| 30.05.2012 | 01.01.2012 | Erlass | Erstfassung | BO/Abl. 24/2012 |
-| 20.03.2013 | 01.05.2013 | Art. 6 Abs. 1 | geändert | BO/Abl. 13/2013 |
-| 20.03.2013 | 01.05.2013 | Art. 8 | totalrevidiert | BO/Abl. 13/2013 |
-| 20.03.2013 | 01.05.2013 | Art. 12 Abs. 1 | geändert | BO/Abl. 13/2013 |
-| 20.03.2013 | 01.05.2013 | Art. 13 Abs. 1 | geändert | BO/Abl. 13/2013 |
-| 20.03.2013 | 01.05.2013 | Art. 14 Abs. 1 | geändert | BO/Abl. 13/2013 |
-| 20.03.2013 | 01.05.2013 | Art. 15 Abs. 1 | geändert | BO/Abl. 13/2013 |
-| 20.03.2013 | 01.05.2013 | Art. 16 Abs. 1 | geändert | BO/Abl. 13/2013 |
-| 20.03.2013 | 01.05.2013 | Art. 18 Abs. 1 | geändert | BO/Abl. 13/2013 |
-| 20.03.2013 | 01.05.2013 | Art. 19 Abs. 1 | geändert | BO/Abl. 13/2013 |
+| 22.11.2017 | 01.01.2018 | Erlass | Erstfassung | BO/Abl. 48/2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| Erlass | 30.05.2012 | 01.01.2012 | Erstfassung | BO/Abl. 24/2012 |
-| Art. 6 Abs. 1 | 20.03.2013 | 01.05.2013 | geändert | BO/Abl. 13/2013 |
-| Art. 8 | 20.03.2013 | 01.05.2013 | totalrevidiert | BO/Abl. 13/2013 |
-| Art. 12 Abs. 1 | 20.03.2013 | 01.05.2013 | geändert | BO/Abl. 13/2013 |
-| Art. 13 Abs. 1 | 20.03.2013 | 01.05.2013 | geändert | BO/Abl. 13/2013 |
-| Art. 14 Abs. 1 | 20.03.2013 | 01.05.2013 | geändert | BO/Abl. 13/2013 |
-| Art. 15 Abs. 1 | 20.03.2013 | 01.05.2013 | geändert | BO/Abl. 13/2013 |
-| Art. 16 Abs. 1 | 20.03.2013 | 01.05.2013 | geändert | BO/Abl. 13/2013 |
-| Art. 18 Abs. 1 | 20.03.2013 | 01.05.2013 | geändert | BO/Abl. 13/2013 |
-| Art. 19 Abs. 1 | 20.03.2013 | 01.05.2013 | geändert | BO/Abl. 13/2013 |
+| Erlass | 22.11.2017 | 01.01.2018 | Erstfassung | BO/Abl. 48/2017 |
