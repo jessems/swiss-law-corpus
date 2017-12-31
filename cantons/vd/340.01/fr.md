@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "340.01"
 title: "LOI sur l'exécution des condamnations pénales"
 lang: "fr"
-version: "2015-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/7af38266-9aac-429a-a5c7-d15b200395e7/html"
+version: "2018-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f30335de-80ab-4e94-8419-6708cf328fdd/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18439"
 format: "portal-html"
 ---
@@ -19,7 +19,7 @@ du 4 juillet 2006
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu la partie générale, les articles 365 et suivants, 372 et suivants, 388 et 391 du Code pénal suisse du 13 décembre 2002 (CP)
+vu la partie générale, les articles 365 et suivants, 372 et suivants, 388 et 391 du Code pénal suisse du 13 décembre 2002 (CP)[^1]
 
 vu le projet de loi présenté par le Conseil d'Etat
 
@@ -52,11 +52,23 @@ décrète
 
 ###### Art. 3 La personne condamnée[^4]
 
-<sup>1</sup> Est une personne condamnée, au sens de la présente loi, celle à l'endroit duquel les autorités pénales ont prononcé une peine ou ordonné une mesure, entrée en force ou exécutée de manière anticipée.
+<sup>1</sup> Est une personne condamnée, au sens de la présente loi, celle à l'endroit de laquelle les autorités pénales ont prononcé une peine ou ordonné une mesure, entrée en force ou exécutée de manière anticipée.
 
 ###### Art. 4 Egalité entre hommes et femmes
 
 <sup>1</sup> Toute désignation de personnes, de statuts et de fonctions utilisée dans la présente loi s'applique indifféremment aux hommes et aux femmes.
+
+###### Art. 4a Enregistrement des données et vidéosurveillance
+
+<sup>1</sup> Dans le but de maintenir la sécurité et le bon ordre, les établissements pénitentiaires peuvent procéder à l'enregistrement de données, en particulier par le biais de la vidéosurveillance.
+
+<sup>2</sup> La direction de l'établissement ou, sur délégation de cette dernière, un chef ou un sous-chef de maison, est en charge de la gestion des données précitées, conformément aux règles fixées par le Service pénitentiaire.
+
+<sup>3</sup> Les enregistrements peuvent être conservés, en vue d'une éventuelle extraction, pour une durée de 4 mois.
+
+###### Art. 4b Biens personnels
+
+<sup>1</sup> Le sort des biens personnels d'une personne condamnée, évadée, en fuite ou sans domicile connu est fixé par le Conseil d'Etat.
 
 # Titre II Autorités compétentes
 
@@ -82,7 +94,11 @@ décrète
 
 <sup>4</sup> Il peut décider de confier à des entités publiques ou privées des tâches relatives à l'exécution des peines et des mesures.
 
-###### Art. 8 L'Office d'exécution des peines[^7]
+###### Art. 7a Service en charge de la population
+
+<sup>1</sup> Le Service en charge de la population[^7] est compétent pour la mise en œuvre des décisions d'expulsion judiciaire au sens des articles 66a ss CP[^1] et 49a ss CPM[^8].
+
+###### Art. 8 L'Office d'exécution des peines[^9]
 
 <sup>1</sup> L'Office d'exécution des peines met en oeuvre l'exécution des condamnations pénales.
 
@@ -100,9 +116,9 @@ décrète
 
 <sup>2</sup> Il a notamment pour tâche d'enregistrer tous les jugements et toutes les décisions ultérieures soumis à l'inscription et rendus par les autorités cantonales, de communiquer les faits survenus pendant le délai d'épreuve qui nécessitent une décision de l'autorité compétente, de contrôler les éliminations qui doivent être opérées d'office, et de renseigner les autorités autorisées concernant le casier judiciaire.
 
-###### Art. 10 Les établissements pénitentiaires[^8]
+###### Art. 10 Les établissements pénitentiaires[^10]
 
-<sup>1</sup> Les établissements pénitentiaires assurent la garde, l'hébergement et le traitement des personnes condamnées qui leur sont confiés, et participent à la réalisation des objectifs assignés à l'exécution des peines privatives de liberté et des mesures. L'indépendance des instances responsables du traitement médical des personnes condamnées est garantie.
+<sup>1</sup> Les établissements pénitentiaires assurent la garde, l'hébergement et le traitement des personnes condamnées qui leur sont confiées, et participent à la réalisation des objectifs assignés à l'exécution des peines privatives de liberté et des mesures. L'indépendance des instances responsables du traitement médical des personnes condamnées est garantie.
 
 <sup>2</sup> Dans le cadre de l'exécution de leur mission, ils sont tenus de veiller au respect des droits fondamentaux et de la dignité de la personne condamnée, et de se conformer aux décisions prises par le Service pénitentiaire et l'Office d'exécution des peines.
 
@@ -112,7 +128,7 @@ décrète
 
 ## Chapitre II Les autorités judiciaires
 
-###### Art. 11 Le juge d'application des peines[^9]
+###### Art. 11 Le juge d'application des peines[^11]
 
 <sup>1</sup> Le juge d'application des peines prend les décisions postérieures à l'entrée en force du jugement pénal.
 
@@ -122,13 +138,15 @@ décrète
 
 <sup>4</sup> …
 
-<sup>5</sup> Dans la mesure prévue par l'article 356 du Code de procédure pénale suisse (ci-après : CPP) , il connaît des oppositions contre les ordonnances postérieures à une ordonnance pénale rendues par le Ministère public ou par les autorités compétentes en matière de contraventions.
+<sup>5</sup> Dans la mesure prévue par l'article 356 du Code de procédure pénale suisse (ci-après : CPP)[^12] , il connaît des oppositions contre les ordonnances postérieures à une ordonnance pénale rendues par le Ministère public ou par les autorités compétentes en matière de contraventions.
 
 <sup>6</sup> Lorsque la présente loi le prévoit, le juge d'application des peines statue en collège. Le collège est formé de trois juges d'application des peines.
 
+<sup>6bis</sup> Le juge d'application des peines peut, sous sa responsabilité, confier l'audition du condamné, d'un témoin ou de tout autre participant à la procédure, ainsi que d'autres actes d'instruction, à un collaborateur autorisé par le Tribunal cantonal. Dans ce cas de figure, les personnes précitées peuvent demander que le juge d'application des peines y procède personnellement.
+
 <sup>7</sup> L'Office du juge d'application des peines et son activité sont organisés par un règlement adopté par le Tribunal cantonal. L'Office du juge d'application des peines peut être associé à l'élaboration de ce règlement. Il est consulté avant l'adoption ou la modification de celui-ci.
 
-###### Art. 12 Le Ministère public, le tribunal d'arrondissement et le président du tribunal d'arrondissement[^10]
+###### Art. 12 Le Ministère public, le tribunal d'arrondissement et le président du tribunal d'arrondissement[^13]
 
 <sup>1</sup> Le Ministère public, le tribunal d'arrondissement et le président du tribunal d'arrondissement prennent les décisions postérieures à l'entrée en force du jugement pénal qui, aux termes du droit fédéral, relèvent expressément de la compétence du juge qui a rendu le jugement ou qui connaît de la commission d'une nouvelle infraction.
 
@@ -136,7 +154,7 @@ décrète
 
 ## Chapitre III Les institutions et les organes consultatifs
 
-###### Art. 13 Les établissements et les structures non pénitentiaires[^11]
+###### Art. 13 Les établissements et les structures non pénitentiaires[^14]
 
 <sup>1</sup> Les hôpitaux, établissements médico-sociaux, foyers et fondations assurent, selon le mandat qui leur est confié, l'hébergement, l'encadrement et le traitement des personnes condamnées dont ils ont la charge, et participent à la réalisation des objectifs assignés à l'exécution des peines et des mesures.
 
@@ -144,9 +162,9 @@ décrète
 
 <sup>3</sup> Ils doivent en outre collaborer avec les autorités, institutions et organes ayant à connaître de la situation de la personne condamnée, en leur fournissant à cet égard toutes les informations utiles et en leur soumettant toutes les propositions opportunes.
 
-<sup>4</sup> Sauf directives particulières de l'Office d'exécution des peines, les personnes condamnées sont soumis aux règles de l'institution à laquelle ils sont confiés.
+<sup>4</sup> Sauf directives particulières de l'Office d'exécution des peines, les personnes condamnées sont soumises aux règles de l'institution à laquelle elles sont confiées.
 
-###### Art. 14 L'autorité de probation[^12]
+###### Art. 14 L'autorité de probation[^15]
 
 <sup>1</sup> L'autorité de probation a pour tâche de préserver de la commission de nouvelles infractions la personne condamnée dont le sursis, le traitement ambulatoire, ou l'élargissement anticipé a été assorti d'une assistance de probation, et de favoriser son insertion sociale.
 
@@ -158,19 +176,19 @@ décrète
 
 <sup>5</sup> Un règlement désigne l'entité publique ou privée fonctionnant comme autorité de probation, et définit son organisation ainsi que son fonctionnement.
 
-###### Art. 14a Subventionnement[^13]
+###### Art. 14a Subventionnement[^16]
 
 <sup>1</sup> L'Etat subventionne l'autorité de probation.
 
 <sup>2</sup> La subvention correspond à la différence entre les charges reconnues indispensables par l'Etat que l'autorité de probation supporte pour accomplir les tâches lui incombant en vertu de la présente loi et les ressources propres dont cette autorité dispose.
 
-###### Art. 14b Forme et compétence[^14]
+###### Art. 14b Forme et compétence[^17]
 
 <sup>1</sup> Le montant de la subvention, les activités et prestations pour lesquelles l'autorité de probation est mandatée, de même que les conditions et charges auxquelles elle est soumise, sont fixés par convention.
 
 <sup>2</sup> Le chef du département auquel est rattaché le Service pénitentiaire est compétent pour conclure la convention.
 
-###### Art. 14c Conditions et durée[^15]
+###### Art. 14c Conditions et durée[^18]
 
 <sup>1</sup> A l'appui de sa demande de subvention, l'autorité de probation présente un budget analytique.
 
@@ -178,19 +196,19 @@ décrète
 
 <sup>3</sup> La subvention est accordée pour une période d'un an. Elle peut être renouvelée.
 
-###### Art. 14d Contrôle[^16]
+###### Art. 14d Contrôle[^19]
 
-<sup>1</sup> L'autorité de probation remet chaque année au service en charge des affaires pénitentiaires un rapport décrivant précisément l'usage qu'elle a fait de la subvention ainsi que la comptabilité analytique de l'année écoulée.
+<sup>1</sup> L'autorité de probation remet chaque année au service en charge des affaires pénitentiaires[^7] un rapport décrivant précisément l'usage qu'elle a fait de la subvention ainsi que la comptabilité analytique de l'année écoulée.
 
 <sup>2</sup> Le Service pénitentiaire s'assure que la subvention a été utilisée de manière conforme à l'affectation convenue ou décidée et que les conditions et les charges prévues ont été respectées.
 
 <sup>3</sup> L'autorité de probation est tenue de fournir toutes informations utiles à cet effet.
 
-###### Art. 14e Révocation[^17]
+###### Art. 14e Révocation[^20]
 
-<sup>1</sup> En cas de violation par l'autorité de probation des conditions et charges posées par la convention ou la décision d'octroi, le chef du département auquel est rattaché le Service pénitentiaire peut révoquer la subvention et ordonner le remboursement de tout ou partie des montants déjà perçus.
+<sup>1</sup> En cas de violation par l'autorité de probation des conditions et charges posées par la convention ou la décision d'octroi, le chef du département auquel est rattaché le Service pénitentiaire[^7] peut révoquer la subvention et ordonner le remboursement de tout ou partie des montants déjà perçus.
 
-###### Art. 15 La Commission interdisciplinaire consultative concernant les délinquants dangereux[^18]
+###### Art. 15 La Commission interdisciplinaire consultative concernant les délinquants dangereux[^21]
 
 <sup>1</sup> La Commission interdisciplinaire consultative concernant les délinquants dangereux a pour mission d'apprécier la dangerosité de la personne condamnée, d'évaluer le suivi psychiatrique et d'aider les autorités et les soignants à choisir leurs orientations et à prendre leurs décisions.
 
@@ -200,11 +218,11 @@ décrète
 
 <sup>4</sup> Sa composition, son organisation et son fonctionnement sont précisés dans un règlement.
 
-###### Art. 16 La Commission des visiteurs[^19]
+###### Art. 16 La Commission des visiteurs[^22]
 
 <sup>1</sup> …
 
-<sup>1bis</sup> La Commission des visiteurs a accès au dossier personnel des personnes détenues qui font appel à ses services. La personne détenue en est informée au préalable et peut s'opposer à cet accès, si elle rend vraisemblable un intérêt digne de protection. La procédure prévue à l'article 28 ainsi qu'au chapitre VII de la loi sur la protection des données personnelles du 21 novembre 2008 est applicable.
+<sup>1bis</sup> La Commission des visiteurs du Grand Conseil a accès au dossier personnel des personnes détenues qui font appel à ses services. La personne détenue en est informée au préalable et peut s'opposer à cet accès, si elle rend vraisemblable un intérêt digne de protection. La procédure prévue à l'article 28 ainsi qu'au chapitre VII de la loi sur la protection des données personnelles du 11 septembre 2007[^23] est applicable.
 
 <sup>2</sup> …
 
@@ -216,45 +234,34 @@ décrète
 
 ## Chapitre I Du Service pénitentiaire
 
-###### Art. 17 De l'exécution des peines privatives de liberté[^20]
+###### Art. 17 De l'exécution des peines privatives de liberté[^24]
 
-<sup>1</sup> Dans le cas où il apparaît, après la libération conditionnelle ou définitive d'une personne condamnée, qu'il existait contre ce dernier, à sa libération, un jugement exécutoire prononçant une peine privative de liberté, le Service pénitentiaire est compétent pour renoncer à lui faire exécuter cette peine (art. 75, al. 6 CP).
+<sup>1</sup> Dans le cas où il apparaît, après la libération conditionnelle ou définitive d'une personne condamnée, qu'il existait contre cette dernière, à sa libération, un jugement exécutoire prononçant une peine privative de liberté, le Service pénitentiaire est compétent pour renoncer à lui faire exécuter cette peine (art. 75, al. 6 CP[^1] ).
 
-###### Art. 18 De l'exécution des confiscations et des séquestres[^21]
+###### Art. 18 De l'exécution des confiscations et des séquestres[^25]
 
-<sup>1</sup> Dans le cas où la confiscation de biens a été ordonnée, le Service pénitentiaire est compétent pour détenir, restituer, détruire ou réaliser lesdits biens (art. 69 à 72 CP).
+<sup>1</sup> Dans le cas où la confiscation de biens a été ordonnée, le Service pénitentiaire est compétent pour détenir, restituer, détruire ou réaliser lesdits biens (art. 69 à 72 CP[^1]).
 
 <sup>2</sup> Le Service pénitentiaire exécute des décisions en matière de séquestres.
 
 ## Chapitre II De l'Office d'exécution des peines
 
-###### Art. 19 De l'exécution des peines en milieu fermé[^22]
+###### Art. 19 De l'exécution des peines en milieu fermé[^26]
 
 <sup>1</sup> S'agissant de l'exécution de peines privatives de liberté en milieu fermé, l'Office d'exécution des peines est compétent notamment pour :
 
-convoquer la personne condamnée en vue de l'exécution de sa peine, décerner un mandat d'arrêt, lancer un avis de recherches ou demander l'extradition (Art. 439, al. 4 CPP[^23] ) ;
-
-autoriser la personne condamnée à exécuter sa peine sous le régime de la semi-détention (art. 77b CP ) ou sous la forme de journées séparées (art. 79 CP) ;
-
-désigner l'établissement dans lequel la personne condamnée sera incarcéré (art. 76 CP) ;
-
-ordonner le placement d'une personne condamnée dans un établissement autre qu'un établissement d'exécution des peines (art. 80 CP) ;
-
-approuver, mettre en oeuvre et corriger le plan d'exécution de peine (art. 75, al. 3 CP) ;
-
-accorder des sorties (art. 84, al. 6 CP) ;
-
-ordonner une détention cellulaire de sûreté (art. 78, let. b) CP) ;
-
-ordonner le transfert du détenu dans un établissement ouvert (art. 77a CP) ;
-
-autoriser le détenu à exécuter le solde de sa peine sous la forme de travail externe ou sous la forme de travail et de logement externe (art. 77a CP) ;
-
-mettre en oeuvre les règles de conduite imposées dans le cadre de la libération conditionnelle et assurer le contrôle du respect desdites règles de conduite (art. 95 CP) ;
-
-autoriser le report de l'exécution de la peine ;
-
-mettre en oeuvre la peine privative de liberté de substitution faisant suite au non-paiement de la peine pécuniaire ou de l'amende en cas d'échec de la poursuite pour dettes.
+- a. convoquer la personne condamnée en vue de l'exécution de sa peine, décerner un mandat d'arrêt, lancer un avis de recherches ou demander l'extradition (Art. 439, al . 4 CPP[^27]);
+- b. autoriser la personne condamnée à exécuter sa peine sous le régime de la semi-détention, prononcer un avertissement à son encontre, ainsi que suspendre et interrompre l'exécution d'un tel régime (art. 77b CP[^1]);
+- c. désigner l'établissement dans lequel la personne condamnée sera incarcéré (art. 76 CP);
+- d. ordonner le placement d'une personne condamnée dans un établissement autre qu'un établissement d'exécution des peines (art. 80 CP);
+- e. approuver, mettre en oeuvre et corriger le plan d'exécution de sanction (art. 75, al. 3 CP);
+- f. accorder des sorties (art. 84, al . 6 CP);
+- g. ordonner une détention cellulaire de sûreté (art. 78, let. b) CP);
+- h. ordonner le transfert du détenu dans un établissement ouvert (art. 77a CP);
+- i. autoriser le détenu à exécuter le solde de sa peine sous la forme de travail externe ou sous la forme de travail et de logement externe (art. 77a CP);
+- j. mettre en oeuvre les règles de conduite imposées dans le cadre de la libération conditionnelle et assurer le contrôle du respect desdites règles de conduite (art. 95 CP);
+- k. autoriser le report de l'exécution de la peine;
+- l. mettre en oeuvre la peine privative de liberté de substitution faisant suite au non-paiement de la peine pécuniaire ou de l'amende en cas d'échec de la poursuite pour dettes.
 
 <sup>2</sup> Dans les cas visés notamment à l'alinéa 1, lettres c), e), f) et i), l'Office d'exécution des peines sollicite un avis de la Commission interdisciplinaire consultative concernant les délinquants dangereux, afin d'apprécier la dangerosité que présente la personne condamnée pour la collectivité (art. 75a CP).
 
@@ -263,38 +270,37 @@ mettre en oeuvre la peine privative de liberté de substitution faisant suite au
 - a. solliciter, en cas d'abus, l'interdiction des relations entre le détenu et son avocat (art. 84, al. 4 CP);
 - b. proposer d'interrompre l'exécution de la peine (art. 92 CP).
 
-<sup>3bis</sup> L'alinéa 1, lettres c), d), e), f), g) et h) est applicable à l'exécution anticipée de peines privatives de liberté ou de mesures.
+<sup>3bis</sup> S'agissant de l'exécution anticipée de peines privatives de liberté ou de mesures, seules les lettres c), d), e), f), g) et h) de l'alinéa 1 sont applicables.
 
 <sup>4</sup> Des règlements définissent les modalités d'exécution de la peine.
 
-###### Art. 20 De l'exécution des peines en milieu ouvert[^24]
+###### Art. 20 De l'exécution des peines en milieu ouvert[^28]
 
-<sup>1</sup> En ce qui concerne l'exécution d'un travail d'intérêt général, l'Office d'exécution des peines est compétent, quelle que soit l'autorité qui a ordonné ladite peine, notamment pour :
+<sup>1</sup> S'agissant de l'exécution d'une peine privative de liberté, d'une peine pécuniaire ou d'une amende sous la forme d'un travail d'intérêt général au sens de l'article 79a CP[^1], l'Office d'exécution des peines est notamment compétent pour :
 
-- a. fixer les modalités d'exécution du travail d'intérêt général (art. 38 CP) ;
-- b. modifier les modalités fixées en vue de l'exécution du travail d'intérêt général ;
-- c. prononcer un avertissement formel à l'endroit de la personne condamnée qui ne respecte pas les modalités fixées en vue de l'exécution du travail d'intérêt général (art. 39 CP) ;
-- d. proposer, aux termes d'un rapport écrit, au juge d'application des peines de convertir le travail d'intérêt général en une peine pécuniaire ou en une peine privative de liberté, lorsqu'en dépit d'un avertissement formel, la personne condamnée ne respecte pas les modalités fixées en vue de l'exécution du travail d'intérêt général (art. 39 CP) ;
-- e. proposer, à teneur d'un rapport écrit adressé au juge d'application des peines, d'interrompre l'exécution de la peine (art. 92 CP).
+- a. accorder à la personne condamnée l'exécution sous la forme d'un travail d'intérêt général (art. 79a CP ) ;
+- b. fixer et modifier les modalités d'exécution du travail d'intérêt général ;
+- c. prononcer un avertissement à l'endroit de la personne condamnée qui ne respecte pas les modalités fixées en vue de l'exécution du travail d'intérêt général ;
+- d. suspendre ou interrompre l'exécution sous la forme du travail d'intérêt général ;
+- e. ...
 
-<sup>2</sup> Pour ce qui est de l'exécution d'une peine privative de liberté sous la forme des arrêts domiciliaires, l'Office d'exécution des peines est compétent notamment pour :
+<sup>2</sup> Pour ce qui est de l'exécution d'une peine privative de liberté sous forme de surveillance électronique au sens de l'article 79b CP, l'Office d'exécution des peines est compétent notamment pour :
 
-- a. autoriser la personne condamnée à exécuter une peine privative de liberté sous la forme des arrêts domiciliaires ;
-- b. fixer les modalités d'exécution des arrêts domiciliaires ;
-- c. modifier les modalités fixées en vue de l'exécution des arrêts domiciliaires ;
-- d. prononcer un avertissement formel à l'endroit de la personne condamnée qui ne respecte pas les modalités fixées en vue de l'exécution des arrêts domiciliaires ;
-- e. interrompre l'exécution de la peine privative de liberté sous la forme des arrêts domiciliaires et ordonner l'exécution du solde de la peine en détention.
+- a. autoriser la personne condamnée à exécuter une peine privative de liberté sous forme de surveillance électronique ;
+- b. fixer et modifier les modalités d'exécution de la surveillance électronique ;
+- c. prononcer un avertissement à l'endroit de la personne condamnée qui ne respecte pas les modalités fixées en vue de l'exécution de la surveillance électronique ;
+- d. suspendre ou interrompre l'exécution de la peine privative de liberté sous forme de surveillance électronique et ordonner l'exécution du solde de la peine en régime ordinaire ou, si elle en remplit les conditions, en semi-détention ou en travail externe.
 
-<sup>3</sup> Les compétences liées à la mise en oeuvre et au suivi de l'exécution du travail d'intérêt général et des arrêts domiciliaires peuvent être déléguées à une institution publique ou privée.
+<sup>3</sup> Les compétences liées à la mise en oeuvre et au suivi de l'exécution du travail d'intérêt général et de la surveillance électronique peuvent être déléguées à une institution publique ou privée.
 
-<sup>4</sup> Les régimes et les procédures d'exécution du travail d'intérêt général et des arrêts domiciliaires sont précisés dans des règlements.
+<sup>4</sup> Les régimes et les procédures d'exécution du travail d'intérêt général et de la surveillance électronique sont précisés dans des règlements.
 
-###### Art. 21 De l'exécution des mesures[^25]
+###### Art. 21 De l'exécution des mesures[^29]
 
 <sup>1</sup> Dans le cas où un traitement ambulatoire a été ordonné à l'endroit d'une personne condamnée, l'Office d'exécution des peines est compétent notamment pour :
 
 - a. désigner l'autorité médicale en charge du traitement ;
-- b. ordonner un traitement institutionnel initial (art. 63, al. 3 CP) ;
+- b. ordonner un traitement institutionnel initial (art. 63, al. 3 CP[^1]) ;
 - c. contrôler l'exécution du traitement ambulatoire ;
 - d. procéder à l'examen annuel de la situation (art. 63a, al. 1 CP) ;
 - e. proposer la poursuite ou la cessation du traitement ;
@@ -327,26 +333,28 @@ mettre en oeuvre la peine privative de liberté de substitution faisant suite au
 
 <sup>4</sup> Avant de prendre les décisions visées notamment aux lettres a), b), c) et e) de l'alinéa 2 et à l'alinéa 3bis du présent article, l'Office d'exécution des peines sollicite de la Commission interdisciplinaire consultative concernant les délinquants dangereux un avis, afin d'apprécier la dangerosité que présente la personne condamnée pour la collectivité (art. 75a CP).
 
-<sup>5</sup> Dans le cas où la personne condamnée fait l'objet d'une interdiction d'exercer une profession, l'Office d'exécution des peines est compétent notamment pour :
+<sup>5</sup> Dans le cas où la personne condamnée fait l'objet d'une interdiction d'exercer une activité, de contact ou géographique au sens des articles 67ss CP, l'Office d'exécution des peines est compétent notamment pour :
 
-- a. saisir l'autorité compétente de la levée de l'interdiction d'exercer une profession, ou de la limitation de sa durée ou de son contenu (art. 67a, al. 3 CP) ;
-- b. proposer de lever l'interdiction d'exercer une profession, ou de limiter sa durée ou son contenu (art. 67a, al. 4 et 5 CP).
+- a. saisir, aux échéances prévues, l'autorité compétente de la levée de l'interdiction ou de la modification de sa durée ou de son contenu;
+- b. proposer, en tout temps, la levée de l'interdiction ou la modification de sa durée ou de son contenu;
+- c. ordonner l'utilisation d'un appareil technique fixé à l'auteur pour l'exécution de l'interdiction;
+- d. informer les tiers concernés des interdictions dont fait l'objet la personne condamnée.
 
 <sup>6</sup> Dans les cas prévus aux alinéas 1, lettres e) à j), 2, lettres e) à h), 3, lettres d) et e) et 5, l'Office d'exécution des peines adresse un rapport écrit à l'autorité judiciaire compétente.
 
-<sup>7</sup> Lorsque la direction de la procédure, au sens de l'article 61 CPP, envisage d'ordonner une exécution anticipée d'une mesure, elle prend au préalable l'avis de l'Office d'exécution des peines (art. 236, al. 3 CPP).
+<sup>7</sup> …
 
 <sup>8</sup> L'Office d'exécution des peines est également compétent pour délivrer un mandat d'arrêt, lancer un avis de recherche ou demander l'extradition dans les cas prévus aux alinéas 2, 3 et 4 (art. 439, al. 4 CPP).
 
-###### Art. 21a De la prescription de la peine[^26]
+###### Art. 21a De la prescription de la peine[^30]
 
 <sup>1</sup> L'Office d'exécution des peines examine d'office si la peine est prescrite.
 
-###### Art. 22 De la libération conditionnelle[^27]
+###### Art. 22 De la libération conditionnelle[^31]
 
-<sup>1</sup> Dans le cadre de la libération conditionnelle au bénéfice de laquelle peut être mise la personne condamnée qui exécute une peine privative de liberté en milieu fermé, sous le régime de la semi-détention ou sous la forme des arrêts domiciliaires, l'Office d'exécution des peines a notamment les attributions suivantes :
+<sup>1</sup> Dans le cadre de la libération conditionnelle au bénéfice de laquelle peut être mise la personne condamnée qui exécute une peine privative de liberté en milieu fermé, sous le régime de la semi-détention, du travail d'intérêt général ou sous forme de surveillance électronique, l'Office d'exécution des peines a notamment les attributions suivantes :
 
-- a. saisir l'autorité compétente de l'examen d'office de la libération conditionnelle de la peine privative de liberté (art. 86, al. 2 CP ) ;
+- a. saisir l'autorité compétente de l'examen d'office de la libération conditionnelle de la peine privative de liberté (art. 86, al. 2 CP[^1] ) ;
 - b. demander à la direction de l'établissement un rapport relatif à la personne condamnée (art. 86, al. 2 CP) ;
 - c. apprécier, après avoir sollicité l'avis de la Commission interdisciplinaire consultative concernant les délinquants dangereux, la dangerosité que présente la personne condamnée pour la collectivité (art. 75a CP) ;
 - d. proposer d'accorder, d'ajourner ou de refuser la libération conditionnelle ;
@@ -356,7 +364,7 @@ mettre en oeuvre la peine privative de liberté de substitution faisant suite au
 - h. proposer de prolonger le délai d'épreuve, de lever l'assistance de probation ou d'en ordonner une nouvelle, de modifier les règles de conduite imposées, de les révoquer ou d'en imposer de nouvelles (art. 95, al. 4 CP) ;
 - i. proposer d'ordonner la réintégration de la personne condamnée dans l'exécution de la peine (art. 95, al. 5 CP).
 
-<sup>2</sup> Dans le cadre de la libération conditionnelle qui peut être accordée à la personne condamnée à l'endroit duquel un traitement thérapeutique institutionnel, un internement ou un internement à vie a été ordonné, l'Office d'exécution des peines est compétent notamment pour :
+<sup>2</sup> Dans le cadre de la libération conditionnelle qui peut être accordée à la personne condamnée à l'endroit de laquelle un traitement thérapeutique institutionnel, un internement ou un internement à vie a été ordonné, l'Office d'exécution des peines est compétent notamment pour :
 
 - a. saisir l'autorité compétente de l'examen d'office de la libération de l'exécution institutionnelle de la mesure ou de l'internement (art. 62d, al. 1 et 64b, al. 1 CP) ;
 - b. demander à la direction de l'établissement ou de l'institution un rapport relatif à la personne condamnée (art. 62d, al. 1 et 64b, al. 1 CP) ;
@@ -373,37 +381,45 @@ mettre en oeuvre la peine privative de liberté de substitution faisant suite au
 
 <sup>3</sup> L'Office d'exécution des peines exerce les compétences décrites au présent article en adressant à l'autorité judiciaire compétente un rapport écrit.
 
-###### Art. 23 De l'exécution des peines prononcées avec sursis[^28]
+###### Art. 23 De l'exécution des peines prononcées avec sursis[^32]
 
 <sup>1</sup> Lorsqu'une peine prononcée à l'encontre d'une personne condamnée a été totalement ou partiellement suspendue, l'Office d'exécution des peines est chargé notamment de :
 
 - a. contrôler le déroulement du sursis ;
 - b. informer l'autorité compétente du non respect, par la personne condamnée, des règles de conduite imposées à lui dans le cadre du sursis dont il bénéficie ;
-- c. proposer de prolonger le délai d'épreuve, de lever l'assistance de probation ou d'en ordonner une nouvelle, de modifier les règles de conduite imposées, de les révoquer ou d'en imposer de nouvelles (art. 95, al. 4 CP) ;
+- c. proposer de prolonger le délai d'épreuve, de lever l'assistance de probation ou d'en ordonner une nouvelle, de modifier les règles de conduite imposées, de les révoquer ou d'en imposer de nouvelles (art. 95, al. 4 CP[^1]) ;
 - d. proposer d'ordonner la révocation du sursis (art. 95, al. 5 CP).
 
 <sup>2</sup> L'Office d'exécution des peines exerce les compétences décrites aux lettres b) à d) du présent article en adressant à l'autorité judiciaire compétente un rapport écrit.
 
+###### Art. 23a Information aux victimes[^33]
+
+<sup>1</sup> L'Office d'exécution des peines est compétent pour statuer sur les demandes d'informations déposées par les victimes et pour leur délivrer l'information (art. 92a CP[^1]).
+
 ## Chapitre III Des établissements pénitentiaires et des établissements et des structures non pénitentiaires
 
-###### Art. 24 De l'exécution des peines privatives de liberté et des mesures[^29]
+###### Art. 24 De l'exécution des peines privatives de liberté et des mesures[^34]
 
-<sup>1</sup> Dans le cadre de l'exécution d'une peine privative de liberté, d'un traitement institutionnel ou d'un internement, l'établissement dans lequel est placé la personne condamnée est compétent notamment pour :
+<sup>1</sup> Dans le cadre de l'exécution d'une peine privative de liberté, d'un traitement institutionnel ou d'un internement, l'établissement dans lequel est placée la personne condamnée est compétent notamment pour :
 
-- a. proposer à l'Office d'exécution des peines un plan d'exécution de la peine ou de la mesure, exécuter le plan approuvé par ledit office, procéder à des bilans d'évaluation et proposer d'apporter des corrections au plan d'exécution de la peine ou de la mesure (art. 75 et 90 CP ) ;
+- a. proposer à l'Office d'exécution des peines un plan d'exécution de la peine ou de la mesure, exécuter le plan approuvé par ledit office, procéder à des bilans d'évaluation et proposer d'apporter des corrections au plan d'exécution de la peine ou de la mesure (art. 75 et 90 CP[^1] ) ;
 - b. astreindre ou inciter la personne condamnée au travail en lui confiant autant que possible des tâches correspondant à ses aptitudes et à ses intérêts (art. 81, al. 1 et 90, al. 3 CP) ;
 - c. ordonner une détention cellulaire initiale, à titre de mesure thérapeutique, à titre de sûreté ou à titre de sanction disciplinaire (art. 78, let. a), b) et c) et 90, al. 1 CP) ;
 - d. ordonner une sanction disciplinaire à l'encontre de la personne condamnée qui contrevient de manière fautive aux prescriptions ou au plan d'exécution de la peine ou de la mesure (art. 91 CP) ;
 - e. adresser à l'Office d'exécution des peines un rapport écrit l'informant des abus constatés dans le cadre des relations entre un détenu et son avocat (art. 84, al. 4 CP) ;
-- f. délivrer des autorisations de visite (art.84, al. 1 CP).
+- f. délivrer des autorisations de visite (art.84, al. 1 CP) ;
+- g. procéder à un contrôle des visiteurs par le biais d'instruments de détection de métaux et une fouille par palpation, effectuée par une personne de même sexe. Si le visiteur n'obtempère pas, l'entrée dans l'établissement peut lui être refusée ;
+- h. en cas d'urgence, ordonner le transfert de la personne condamnée dans un autre établissement ;
+- i. ordonner la fouille et le contrôle des personnes condamnées, de leurs affaires, du matériel informatique, des cellules et d'autres lieux dans lesquels les affaires personnelles des personnes condamnées sont entreposées. Si de forts soupçons existent que la personne condamnée ait dissimulé un objet ou toute autre substance à l'intérieur de son corps, une fouille intime peut être ordonnée ;
+- j. ordonner aux personnes condamnées de se soumettre à des examens de sang, d'urine, de salive, des tests éthylométriques ainsi qu'à tout autre examen nécessaire notamment lors de soupçons d'absorption de substances prohibées ou dangereuses pour la santé.
 
-<sup>2</sup> Les lettres c) et d) de l'alinéa 1 du présent article ne sont pas applicables lorsque la personne condamnée est placée dans un établissement ou une structure non pénitentiaire.
+<sup>2</sup> Les lettres c), d), g) et h) de l'alinéa 1 du présent article ne sont pas applicables lorsque la personne condamnée est placée dans un établissement ou une structure non pénitentiaire.
 
-###### Art. 25 De la libération conditionnelle[^30]
+###### Art. 25 De la libération conditionnelle[^35]
 
-<sup>1</sup> Dans le cadre de la libération conditionnelle qui peut être accordée à la personne condamnée qui exécute une peine privative de liberté ou à l'endroit duquel un traitement thérapeutique institutionnel ou un internement a été ordonné, l'établissement dans lequel la personne condamnée est placé est compétent notamment pour :
+<sup>1</sup> Dans le cadre de la libération conditionnelle qui peut être accordée à la personne condamnée qui exécute une peine privative de liberté ou à l'endroit de laquelle un traitement thérapeutique institutionnel ou un internement a été ordonné, l'établissement dans lequel la personne condamnée est placée est compétent notamment pour :
 
-- a. rédiger un rapport renseignant sur le comportement et l'évolution du candidat à la libération conditionnelle (art. 86, al. 2 CP) ;
+- a. rédiger un rapport renseignant sur le comportement et l'évolution du candidat à la libération conditionnelle (art. 86, al. 2 CP[^1]) ;
 - b. formuler un pronostic quant à sa conduite future en liberté ;
 - c. préaviser sur l'octroi et les conditions de la libération.
 
@@ -411,42 +427,31 @@ mettre en oeuvre la peine privative de liberté de substitution faisant suite au
 
 ## Chapitre IV Du juge d'application des peines
 
-###### Art. 26 En tant que juge de la libération conditionnelle[^31]
+###### Art. 26 En tant que juge de la libération conditionnelle[^36]
 
 <sup>1</sup> Sous réserve des compétences que le droit fédéral attribue expressément au juge qui connaît de la commission d'une nouvelle infraction, le juge d'application des peines prend toutes les décisions relatives à la libération conditionnelle. Dès lors, ce dernier statue notamment sur :
 
-- a. l'octroi ou le refus de la libération conditionnelle (art. 62d, 64b et 86 CP) ;
+- a. l'octroi ou le refus de la libération conditionnelle (art. 62d, 64b et 86 CP[^1]) ;
 - b. l'assistance de probation et les règles de conduite à imposer dans le cadre de l'élargissement anticipé (art. 62, al. 3, 64b, 87, al. 1 et 94 CP) ;
 - c. la prolongation du délai d'épreuve (art. 62, al. 4, 64a, al. 2 et 87, al. 3 CP) ;
 - d. la prolongation du délai d'épreuve, la levée de l'assistance de probation ou la nécessité d'en imposer une nouvelle, la modification des règles de conduite imposées, leur révocation ou la nécessité d'en imposer de nouvelles (art. 95, al. 4 CP) ;
 - e. la réintégration de la personne condamnée dans l'exécution de la peine ou de la mesure (art. 95, al. 5 CP).
 
-<sup>2</sup> Lorsque la durée de la peine privative de liberté prononcée à l'encontre de la personne condamnée est égale ou supérieure à six ans ou lorsqu'un internement a été ordonné à l'endroit de la dite personne condamnée, le collège des juges d'application des peines est seul compétent pour prendre une quelconque décision relative à la libération conditionnelle.
+<sup>2</sup> Lorsque la durée de la peine privative de liberté prononcée à l'encontre de la personne condamnée est égale ou supérieure à six ans ou lorsqu'un internement a été ordonné à l'endroit de ladite personne condamnée, le collège des juges d'application des peines est seul compétent pour prendre une quelconque décision relative à la libération conditionnelle.
 
 <sup>3</sup> …
 
-###### Art. 27 En tant que juge de la peine privative de liberté de substitution[^32]
+###### Art. 27 …[^37]
 
-<sup>1</sup> Le juge d'application des peines statue sur les demandes formées conformément à l'article 36, alinéa 3 CP , lorsque l'amende ou la peine pécuniaire a été prononcée par un tribunal.
-
-<sup>2</sup> Il connaît des oppositions aux ordonnances pénales rendues en application de l'article 36, alinéa 3 CP par le Ministère public ou l'autorité compétente en matière de contraventions.
-
-<sup>3</sup> …
-
-<sup>4</sup> …
-
-###### Art. 28 En tant que juge de l'exécution des peines et des mesures[^33]
+###### Art. 28 En tant que juge de l'exécution des peines et des mesures[^38]
 
 <sup>1</sup> S'agissant de l'exécution de peines privatives de liberté en milieu fermé, le juge d'application des peines est compétent notamment pour :
 
 - a. décerner un mandat d'arrêt;
-- b. interdire, en cas d'abus, les relations entre un détenu et son avocat (art. 84 CP );
+- b. interdire, en cas d'abus, les relations entre un détenu et son avocat (art. 84 CP[^1] );
 - c. interrompre l'exécution de la peine (art. 92 CP).
 
-<sup>2</sup> S'agissant de l'exécution d'un travail d'intérêt général, le juge d'application des peines est compétent notamment pour :
-
-- a. convertir le travail d'intérêt général en une peine pécuniaire ou en une peine privative de liberté, lorsqu'en dépit d'un avertissement formel, la personne condamnée ne respecte pas les modalités fixées en vue de l'exécution du travail d'intérêt général (art. 39 CP) ;
-- b. interrompre l'exécution de la peine (art. 92 CP).
+<sup>2</sup> …
 
 <sup>3</sup> Dans le cadre d'un traitement ambulatoire, le juge d'application des peines est compétent notamment pour :
 
@@ -471,7 +476,7 @@ mettre en oeuvre la peine privative de liberté de substitution faisant suite au
 
 <sup>5</sup> Dans le cadre d'un internement, le juge d'application des peines est compétent pour ordonner la libération définitive de la personne condamnée (art. 64a, al. 5 CP).
 
-<sup>6</sup> Dans le cadre de l'exécution de l'interdiction d'exercer une profession, le juge d'application des peines est compétent pour ordonner la levée de l'interdiction, de même que pour limiter sa durée ou son contenu (art. 67a, al. 3 à 5 CP).
+<sup>6</sup> Dans le cadre de l'exécution de l'interdiction d'exercer une activité, de contact ou géographique au sens des articles 67ss CP, le juge d'application des peines est compétent pour ordonner la levée de l'interdiction, de même que pour modifier sa durée ou son contenu.
 
 <sup>7</sup> S'agissant de l'exécution d'une peine assortie du sursis, le juge d'application des peines est compétent notamment pour :
 
@@ -480,37 +485,33 @@ mettre en oeuvre la peine privative de liberté de substitution faisant suite au
 
 <sup>8</sup> …
 
-###### Art. 28a Procédure[^34]
+###### Art. 28a Procédure[^39]
 
-<sup>1</sup> La procédure devant le juge d'application des peines est régie par le CPP[^23] , et notamment par ses articles 364 et 365.
+<sup>1</sup> La procédure devant le juge d'application des peines est régie par le CPP[^12] , et notamment par ses articles 364 et 365.
 
 <sup>2</sup> Le juge d'application des peines ou le collège des juges peut statuer lorsque la personne condamnée, bien que dûment citée, ne comparaît pas devant lui. Les articles 366 et suivants CPP ne sont pas applicables.
 
 <sup>3</sup> Lorsque les circonstances l'exigent, et en particulier en cas de danger pour la sécurité et l'ordre publics, le juge d'application des peines peut ordonner les mesures provisionnelles ou d'extrême urgence nécessaires.
 
-## Chapitre V Du Ministère public, du Tribunal d'arrondissement et du président du Tribunal d'arrondissement[^35]
+## Chapitre V Du Ministère public, du Tribunal d'arrondissement et du président du Tribunal d'arrondissement[^40]
 
-###### Art. 29 De l'exécution des peines privatives de liberté[^36]
+###### Art. 29 De l'exécution des peines privatives de liberté[^41]
 
 <sup>1</sup> Lors de l'exécution d'une peine privative de liberté, le Ministère public, le tribunal d'arrondissement et le président du tribunal d'arrondissement sont compétents pour :
 
-ordonner la réintégration d'une personne condamnée qui a commis un crime ou un délit durant le délai d'épreuve assortissant sa libération conditionnelle (art. 89, al. 1 CP ) ;
+- a. ordonner la réintégration d'une personne condamnée qui a commis un crime ou un délit durant le délai d'épreuve assortissant sa libération conditionnelle (art. 89, al . 1 CP);
+- b. adresser un avertissement à la personne condamnée qui a commis un crime ou un délit durant le délai d'épreuve assortissant sa libération conditionnelle, prolonger ledit délai d'épreuve et imposer à la personne condamnée récidiviste une assistance de probation et des règles de conduite (art. 89, al . 2 CP);
+- c. prononcer une peine d'ensemble (art. 89, al . 6 CP);
+- d. prolonger le délai d'épreuve, lever l'assistance de probation ou en imposer une nouvelle, modifier les règles de conduite imposées, les révoquer ou en imposer de nouvelles (art. 95, al . 4 CP);
+- e. ordonner la réintégration de la personne condamnée dans l'exécution de la peine (art. 95, al . 5 CP).
 
-adresser un avertissement à la personne condamnée qui a commis un crime ou un délit durant le délai d'épreuve assortissant sa libération conditionnelle, prolonger ledit délai d'épreuve et imposer à la personne condamnée récidiviste une assistance de probation et des règles de conduite (art. 89, al. 2 CP) ;
+<sup>2</sup> La procédure applicable devant le Ministère public, le tribunal d'arrondissement, le président du tribunal d'arrondissement et le juge d'application des peines est réglée par le CPP[^12] et notamment ses articles 364 et suivants.
 
-prononcer une peine d'ensemble (art. 89, al. 6 CP) ;
-
-prolonger le délai d'épreuve, lever l'assistance de probation ou en imposer une nouvelle, modifier les règles de conduite imposées, les révoquer ou en imposer de nouvelles (art. 95, al. 4 CP) ;
-
-ordonner la réintégration de la personne condamnée dans l'exécution de la peine (art. 95, al. 5 CP).
-
-<sup>2</sup> La procédure applicable devant le Ministère public, le tribunal d'arrondissement, le président du tribunal d'arrondissement et le juge d'application des peines est réglée par le CPP et notamment ses articles 364 et suivants.
-
-###### Art. 30 De l'exécution des mesures[^37]
+###### Art. 30 De l'exécution des mesures[^42]
 
 <sup>1</sup> Dans le cas où un traitement ambulatoire a été ordonné à l'endroit d'une personne condamnée, le Ministère public, le tribunal d'arrondissement et le président du tribunal d'arrondissement sont compétents pour :
 
-- a. ordonner l'arrêt du traitement resté sans résultat (art. 63a, al. 3 CP ) ;
+- a. ordonner l'arrêt du traitement resté sans résultat (art. 63a, al. 3 CP[^1] ) ;
 - b. prolonger le délai d'épreuve, lever l'assistance de probation ou en imposer une nouvelle, modifier les règles de conduite imposées, les révoquer ou en imposer de nouvelles (art. 95, al. 4 CP) ;
 - c. ordonner la réintégration de la personne condamnée (art. 95, al. 5 CP).
 
@@ -527,27 +528,27 @@ ordonner la réintégration de la personne condamnée dans l'exécution de la pe
 
 <sup>3</sup> Lorsque un internement ou un internement à vie a été ordonné à l'endroit d'une personne condamnée, le Tribunal d'arrondissement ou le président du Tribunal d'arrondissement sont compétents pour :
 
-- a. libérer conditionnelement de la peine privative de liberté s'il est à prévoir que l'auteur se conduira correctement en liberté (art. 64, al. 3 CP) ;
+- a. libérer conditionnellement de la peine privative de liberté s'il est à prévoir que l'auteur se conduira correctement en liberté (art. 64, al. 3 CP) ;
 - b. ...
 - c. ordonner un traitement institutionnel en lieu et place de l'internement ou de l'internement à vie (art. 65 CP).
 
-<sup>4</sup> La procédure applicable devant le Ministère public, le tribunal d'arrondissement, le président du tribunal d'arrondissement et le juge d'application des peines est réglée par le CPP .
+<sup>4</sup> La procédure applicable devant le Ministère public, le tribunal d'arrondissement, le président du tribunal d'arrondissement et le juge d'application des peines est réglée par le CPP[^12] .
 
-###### Art. 31 De l'exécution des peines prononcées avec sursis[^38]
+###### Art. 31 De l'exécution des peines prononcées avec sursis[^43]
 
 <sup>1</sup> Dans le cadre de l'exécution d'une peine assortie du sursis, le Ministère public, le tribunal d'arrondissement et le président du tribunal d'arrondissement sont compétents pour :
 
-- a. révoquer le sursis dont bénéficie la personne condamnée, lorsque ce dernier a commis un crime ou un délit durant le délai d'épreuve (art. 46, al. 1 CP ) ;
+- a. révoquer le sursis dont bénéficie la personne condamnée, lorsque ce dernier a commis un crime ou un délit durant le délai d'épreuve (art. 46, al. 1 CP[^1] ) ;
 - b. prononcer une peine d'ensemble (art. 46, al. 1 CP) ;
 - c. adresser à la personne condamnée récidiviste un avertissement, prolonger le délai d'épreuve assortissant le sursis, imposer une assistance de probation et des règles de conduite (art. 46, al. 2 CP) ;
 - d. prolonger le délai d'épreuve, lever l'assistance de probation ou en imposer une nouvelle, modifier les règles de conduite imposées, les révoquer ou en imposer de nouvelles (art. 95, al. 4 CP) ;
 - e. ordonner la révocation du sursis (art. 95, al. 5 CP).
 
-<sup>2</sup> La procédure applicable devant le Ministère public, le tribunal d'arrondissement et le président du tribunal d'arrondissement est réglée par le CPP .
+<sup>2</sup> La procédure applicable devant le Ministère public, le tribunal d'arrondissement et le président du tribunal d'arrondissement est réglée par le CPP[^12] .
 
 ## Chapitre VI De l'autorité de probation
 
-###### Art. 32 De la liberté conditionnelle[^39]
+###### Art. 32 De la liberté conditionnelle[^44]
 
 <sup>1</sup> Lorsque la libération conditionnelle a été assortie d'une assistance de probation, l'autorité de probation est chargée notamment de :
 
@@ -555,43 +556,43 @@ ordonner la réintégration de la personne condamnée dans l'exécution de la pe
 - b. convoquer la personne condamnée à des entretiens réguliers ;
 - c. contrôler le respect, par la personne condamnée, des règles de conduite assortissant son élargissement anticipé ;
 - d. adresser régulièrement à l'Office d'exécution des peines des rapports relatifs à l'assistance de probation et au respect des règles de conduite ;
-- e. informer immédiatement l'Office d'exécution des peines des manquements commis, par la personne condamnée, dans le cadre de l'assistance de probation, ou du non respect, par celui-ci, des règles de conduite assortissant son élargissement anticipé (art. 95, al. 3 CP ) ;
+- e. informer immédiatement l'Office d'exécution des peines des manquements commis, par la personne condamnée, dans le cadre de l'assistance de probation, ou du non respect, par celui-ci, des règles de conduite assortissant son élargissement anticipé (art. 95, al. 3 CP[^1] ) ;
 - f. informer l'Office d'exécution des peines de ce que l'assistance de probation ou les règles de conduite imposées dans le cadre de la libération conditionnelle ne sont plus nécessaires ou doivent être modifiées (art. 95, al. 3 CP).
 
-###### Art. 33 De l'exécution des peines prononcées avec sursis[^40]
+###### Art. 33 De l'exécution des peines prononcées avec sursis[^45]
 
 <sup>1</sup> Lorsqu'une assistance de probation et des règles de conduite ont été ordonnées dans le cadre d'une peine totalement ou partiellement suspendue ou d'un traitement ambulatoire, l'autorité de probation est chargée notamment de :
 
 - a. fournir à la personne condamnée l'aide nécessaire à son intégration sociale ;
 - b. convoquer la personne condamnée à des entretiens réguliers ;
-- c. contrôler le respect, par la personne condamnée, des règles de conduite imposées pour la durée du délai d'épreuve (art. 44, al. 2 CP ) ;
+- c. contrôler le respect, par la personne condamnée, des règles de conduite imposées pour la durée du délai d'épreuve (art. 44, al. 2 CP[^1] ) ;
 - d. adresser régulièrement à l'Office d'exécution des peines des rapports relatifs à l'assistance de probation et au respect des règles de conduite ;
 - e. informer immédiatement l'Office d'exécution des peines des manquements commis, par la personne condamnée, dans le cadre de l'assistance de probation, ou du non respect, par celui-ci, des règles de conduite assortissant la suspension de la peine prononcée à son encontre (art. 95, al. 3 CP) ;
 - f. informer l'Office d'exécution des peines de ce que l'assistance de probation ou les règles de conduite imposées dans le cadre du sursis ne sont plus nécessaires ou doivent être modifiées (art. 95, al. 3 CP).
 
-## Chapitre VII Soins médicaux[^41]
+## Chapitre VII Soins médicaux[^46]
 
-###### Art. 33a Organisation[^42]
+###### Art. 33a Organisation[^47]
 
 <sup>1</sup> La prise en charge médicale des personnes condamnées est assurée par un service médical mandaté par le Service pénitentiaire.
 
 <sup>2</sup> L'étendue des prestations fournies est fixée dans une convention signée entre ledit service médical et le Service pénitentiaire.
 
-<sup>3</sup> Si le service médical mandaté par le Service pénitentiaire n'est pas à même de fournir les prestations nécessaires au sens de la LAMal[^43] ou de la convention, il peut mandater un praticien externe.
+<sup>3</sup> Si le service médical mandaté par le Service pénitentiaire n'est pas à même de fournir les prestations nécessaires au sens de la LAMal[^48] ou de la convention, il peut mandater un praticien externe.
 
-###### Art. 33b Principes[^44]
+###### Art. 33b Principes[^49]
 
-<sup>1</sup> Les personnes condamnées ont accès aux soins médicaux en tout temps, dans la mesure où le service médical estime ces derniers nécessaires.
+<sup>1</sup> Les personnes condamnées ont accès aux soins médicaux en tout temps, dans la mesure où le service médical les estime nécessaires et dans le cadre de la convention passée avec le Service pénitentiaire.
 
 <sup>2</sup> Les personnes condamnées à une mesure sont prises en charge par le service médical dans le cadre du régime fixé par l'autorité dont elles dépendent.
 
-<sup>3</sup> La demande de soins peut être présentée par la personne condamnée elle-même, par son représentant ou par un membre du personnel pénitentiaire en faveur de la personne condamnée. Les traitements ordonnés par l'autorité sont réservés (art. 56 à 64).
+<sup>3</sup> La demande de soins peut être présentée par écrit par la personne condamnée elle-même ou son représentant, sous réserve des cas d'urgence avérés. Les traitements ordonnés par l'autorité sont réservés (art. 56 à 64).
 
 <sup>4</sup> Selon leur nature, les soins médicaux sont prodigués dans les établissements pénitentiaires ou dans des structures hospitalières ou ambulatoires.
 
 <sup>5</sup> En cas de transfert d'une personne condamnée dans un autre établissement, le service médical transmet le dossier médical au médecin du nouvel établissement.
 
-###### Art. 33c Traitement sans consentement[^45]
+###### Art. 33c Traitement sans consentement[^50]
 
 <sup>1</sup> Le service médical peut prescrire par écrit une médication contre la volonté d'une personne détenue qui souffre de troubles psychiques nécessitant un traitement reconnu si les conditions cumulatives suivantes sont remplies :
 
@@ -599,7 +600,7 @@ ordonner la réintégration de la personne condamnée dans l'exécution de la pe
 - b. la personne détenue n'a pas la capacité de discernement requise pour saisir la nécessité du traitement ;
 - c. il n'existe pas de mesures appropriées moins rigoureuses.
 
-<sup>2</sup> Un plan de traitement écrit doit être établi par le médecin responsable et transmis pour validation au Médecin cantonal. Dans la mesure du possible, le service médical doit informer la personne détenue et le cas échéant sa personne de confiance au sens de l'article 56c de la loi sur la santé publique (LSP)[^46] , sur tous les éléments essentiels du traitement envisagé. L'information porte en particulier sur les raisons, le but, la nature, les modalités, les risques et les effets secondaires du traitement et les voies de droit à son encontre.
+<sup>2</sup> Un plan de traitement écrit doit être établi par le médecin responsable et transmis pour validation au Médecin cantonal. Dans la mesure du possible, le service médical doit informer la personne détenue et le cas échéant sa personne de confiance au sens de l'article 56c de la loi sur la santé publique (LSP)[^51] , sur tous les éléments essentiels du traitement envisagé. L'information porte en particulier sur les raisons, le but, la nature, les modalités, les risques et les effets secondaires du traitement et les voies de droit à son encontre.
 
 <sup>3</sup> Le traitement doit avoir lieu dans des locaux adaptés et une surveillance médicale adéquate doit être assurée.
 
@@ -607,11 +608,11 @@ ordonner la réintégration de la personne condamnée dans l'exécution de la pe
 
 <sup>5</sup> Le plan de traitement est communiqué par écrit à la personne détenue et le cas échéant à sa personne de confiance qui peuvent en appeler auprès de la Commission d'examen des plaintes conformément à l'article 15d LSP.
 
-###### Art. 33d Traitement d'urgence[^47]
+###### Art. 33d Traitement d'urgence[^52]
 
 <sup>1</sup> En cas d'urgence, les soins médicaux indispensables peuvent être administrés immédiatement si la protection de la personne détenue ou celle d'autrui l'exige. Le service médical prend en compte les orientations thérapeutiques de la personne détenue dont il a connaissance.
 
-###### Art. 33e Devoir d'information[^48]
+###### Art. 33e Devoir d'information[^53]
 
 <sup>1</sup> Lorsqu'un état de nécessité l'exige, les professionnels de la santé informent leur médecin responsable des faits importants dont ils ont connaissance et qui pourraient porter atteinte à la sécurité de la personne détenue, celle de l'établissement, du personnel, des intervenants, des personnes co-détenues, ou à la sécurité publique.
 
@@ -625,39 +626,45 @@ ordonner la réintégration de la personne condamnée dans l'exécution de la pe
 
 <sup>4</sup> Pour le surplus, le Conseil d'Etat précise par directive les modalités de la communication prévue aux alinéas précédents.
 
-###### Art. 33f Information lors de traitements ordonnés[^49]
+###### Art. 33f Information lors de traitements ordonnés[^54]
 
-<sup>1</sup> Dans les cas de traitements ordonnés par la justice, par l'Office d'exécution des peines (OEP) ou en cas de mesure prononcée conformément aux articles 56 à 64 CP , les professionnels de la santé mandatés par l'autorité renseignent cette dernière, à sa demande, sur le suivi, l'évolution du traitement et le respect des conditions spécifiées dans le mandat médico-légal.
+<sup>1</sup> Dans les cas de traitements ordonnés par la justice, par l'Office d'exécution des peines (OEP) ou en cas de mesure prononcée conformément aux articles 56 à 64 CP[^1] , les professionnels de la santé mandatés par l'autorité renseignent cette dernière, à sa demande, sur le suivi, l'évolution du traitement et le respect des conditions spécifiées dans le mandat médico-légal.
 
 <sup>2</sup> Le consentement du patient est nécessaire. En cas de refus de ce dernier, les professionnels de la santé ne peuvent renseigner que sur l'existence du traitement et sur sa fréquence.
 
 <sup>3</sup> Le Conseil d'Etat précise par directive les éléments concernés par le suivi et l'évolution du traitement et leurs modalités de transmission.
 
-###### Art. 33g Personne de confiance[^50]
+###### Art. 33g Personne de confiance[^55]
 
-<sup>1</sup> Les dispositions du Code civil relatives à la personne de confiance s'appliquent par analogie aux personnes détenues.
+<sup>1</sup> Les dispositions du Code civil[^56] relatives à la personne de confiance s'appliquent par analogie aux personnes détenues.
+
+###### Art. 33h Fouille intime et examens[^57]
+
+<sup>1</sup> La fouille intime, les examens de sang ou tout autre examen invasif mentionnés à l'article 24, alinéa 1, lettres i et j doivent être effectués par un médecin qui n'exerce pas dans l'établissement.
+
+<sup>2</sup> Des frais peuvent être perçus aux conditions fixées par le règlement d'application.
 
 # Titre IV Voies de recours
 
 ## Chapitre I Auprès du Service pénitentiaire
 
-###### Art. 34 Des décisions susceptibles de recours[^51]
+###### Art. 34 Des décisions susceptibles de recours[^58]
 
 <sup>1</sup> Les décisions des établissements pénitentiaires au sens de l'article 24 peuvent faire l'objet d'un recours auprès du Service pénitentiaire.
 
-###### Art. 35 Des règles de procédure[^52]
+###### Art. 35 Des règles de procédure[^59]
 
-<sup>1</sup> La déclaration de recours s'exerce par écrit dans les trois jours dès la notification de la décision attaquée. Cette déclaration n'entraîne pas d'effet suspensif.
+<sup>1</sup> La déclaration de recours s'exerce par écrit dans les trois jours dès la notification de la décision attaquée. Cette déclaration n'entraîne pas d'effet suspensif, sauf décision contraire de l'autorité de recours.
 
-## Chapitre II ...[^53]
+## Chapitre II ...[^60]
 
-###### Art. 36 …[^54]
+###### Art. 36 …[^61]
 
-###### Art. 37 …[^55]
+###### Art. 37 …[^62]
 
-## Chapitre III Auprès de la Chambre des recours pénale[^56]
+## Chapitre III Auprès de la Chambre des recours pénale[^63]
 
-###### Art. 38 Des décisions susceptibles de recours[^57]
+###### Art. 38 Des décisions susceptibles de recours[^64]
 
 <sup>1</sup> Peuvent faire l'objet d'un recours au Tribunal cantonal :
 
@@ -666,15 +673,15 @@ ordonner la réintégration de la personne condamnée dans l'exécution de la pe
 - les décisions rendues par le juge d'application des peines et par le collège des juges d'application des peines ;
 - les décisions judiciaires indépendantes rendues postérieurement au jugement par le tribunal d'arrondissement et le président du tribunal d'arrondissement.
 
-<sup>2</sup> La procédure est régie par les dispositions du CPP[^23] relatives au recours.
+<sup>2</sup> La procédure est régie par les dispositions du CPP[^12] relatives au recours.
 
-<sup>3</sup> En matière de sanctions disciplinaires, les motifs de recours sont limités à ceux fixés aux articles 95 et 97 de la loi fédérale du 17 juin 2005 sur le Tribunal fédéral (LTF) .
+<sup>3</sup> En matière de sanctions disciplinaires, les motifs de recours sont limités à ceux fixés aux articles 95 et 97 de la loi fédérale du 17 juin 2005 sur le Tribunal fédéral (LTF)[^65] .
 
 <sup>4</sup> Lorsque le recours porte sur la réintégration d'une personne condamnée en régime ordinaire d'exécution de peine ou de mesure, les décisions sur effet suspensif sont prises à trois jours.
 
-###### Art. 39 …[^58]
+###### Art. 39 …[^66]
 
-###### Art. 39a Participation du Ministère public[^59]
+###### Art. 39a Participation du Ministère public[^67]
 
 <sup>1</sup> Si le recours n'est pas manifestement irrecevable ou mal fondé, le Tribunal cantonal communique les recours au Ministère public et lui fixe un délai pour se déterminer.
 
@@ -749,11 +756,13 @@ ordonner la réintégration de la personne condamnée dans l'exécution de la pe
 
 <sup>2</sup> Il peut, en particulier, appliquer par analogie l'article 26a de la loi sur la police cantonale.
 
-###### Art. 93[^60]
+###### Art. 93[^68]
 
-<sup>1</sup> Le Conseil d'Etat peut confier à des agents privés des tâches de sécurité ; ces tâches ne doivent pas impliquer des contacts avec les détenus.
+<sup>1</sup> Le Conseil d'Etat peut confier à des agents privés des tâches de sécurité ; en principe, ces tâches ne doivent pas impliquer des contacts avec les personnes détenues. Le Conseil d'Etat ne peut accorder d'exception à cette règle que pour une durée déterminée, lorsqu'un appui aux agents pénitentiaires est nécessaire afin de répondre à un besoin extraordinaire.
 
 <sup>2</sup> Ces agents sont autorisés à tenir en respect d'éventuels évadés et à utiliser, le cas échéant, des moyens de contrainte pour les garder à disposition des agents pénitentiaires ou de la police.
+
+<sup>2bis</sup> Le Conseil d'Etat fixe dans un règlement les conditions d'engagement, les formations spécifiques exigées et dispensées aux agents privés, ainsi que leur périmètre et modalités d'intervention.
 
 <sup>3</sup> Le département peut, à titre temporaire, confier à des gendarmes des fonctions d'agents pénitentiaires.
 
@@ -765,70 +774,72 @@ ordonner la réintégration de la personne condamnée dans l'exécution de la pe
 
 <sup>3</sup> Le personnel est astreint à suivre ces cours ou cette école dans la mesure décidée par le département.
 
-[^1]: Voir aussi BLV 340.100 sur les établissements pénitentiaires
+[^1]: Code pénal suisse du 21.12.1937, RS 311.0
 [^2]: Historique: Modif. 5 du 03.03.2015 (Introduction Al. 1 d; entrée en vigueur au 01.09.2015)
 [^3]: Concordat du 10.04.2006 sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins (BLV 340.93)
-[^4]: Historique: Modif. 5 du 03.03.2015 (Modification Art. 3; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 4ter; entrée en vigueur au 01.01.2018; Introduction Art. 7bis; entrée en vigueur au 01.01.2018; Introduction Art. 11, Al. 6bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 23a; entrée en vigueur au 01.01.2018; Introduction Art. 33h; entrée en vigueur au 01.01.2018; Introduction Art. 93, Al. 2bis; entrée en vigueur au 01.01.2018)
+[^4]: Historique: Modif. 5 du 03.03.2015 (Modification Art. 3; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
 [^5]: Historique: Modif. 2 du 19.05.2009 (Abrogation Al. 2; entrée en vigueur au 01.01.2011)
 [^6]: Historique: Modif. 2 du 19.05.2009 (Abrogation Art. 6; entrée en vigueur au 01.01.2011)
-[^7]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 4; entrée en vigueur au 01.09.2015; Introduction Al. 5; entrée en vigueur au 01.09.2015)
-[^8]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1-4; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Introduction Art. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 4ter; entrée en vigueur au 01.01.2018; Introduction Art. 7bis; entrée en vigueur au 01.01.2018; Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 11, Al. 6bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 23a; entrée en vigueur au 01.01.2018; Introduction Art. 33h; entrée en vigueur au 01.01.2018; Introduction Art. 93, Al. 2bis; entrée en vigueur au 01.01.2018)
-[^9]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 5,6; entrée en vigueur au 01.01.2011; Introduction Al. 7; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Abrogation Al. 4; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Introduction Art. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 4ter; entrée en vigueur au 01.01.2018; Introduction Art. 7bis; entrée en vigueur au 01.01.2018; Introduction Al. 6bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 23a; entrée en vigueur au 01.01.2018; Introduction Art. 33h; entrée en vigueur au 01.01.2018; Introduction Art. 93, Al. 2bis; entrée en vigueur au 01.01.2018)
-[^10]: Historique: Modif. 2 du 19.05.2009 (Modification Al. t,1; entrée en vigueur au 01.01.2011)
-[^11]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1-4; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Introduction Art. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 4ter; entrée en vigueur au 01.01.2018; Introduction Art. 7bis; entrée en vigueur au 01.01.2018; Introduction Art. 11, Al. 6bis; entrée en vigueur au 01.01.2018; Modification Al. 4; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 23a; entrée en vigueur au 01.01.2018; Introduction Art. 33h; entrée en vigueur au 01.01.2018; Introduction Art. 93, Al. 2bis; entrée en vigueur au 01.01.2018)
-[^12]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1-4; entrée en vigueur au 01.09.2015)
-[^13]: Historique: Modif. 3 du 16.03.2010 (Introduction Art. 14a; entrée en vigueur au 01.06.2010)
-[^14]: Historique: Modif. 3 du 16.03.2010 (Introduction Art. 14b; entrée en vigueur au 01.06.2010) / Modif. 5 du 03.03.2015 (Modification Al. 1,2; entrée en vigueur au 01.09.2015)
-[^15]: Historique: Modif. 3 du 16.03.2010 (Introduction Art. 14c; entrée en vigueur au 01.06.2010) / Modif. 5 du 03.03.2015 (Abrogation Al. 2; entrée en vigueur au 01.09.2015)
-[^16]: Historique: Modif. 3 du 16.03.2010 (Introduction Art. 14d; entrée en vigueur au 01.06.2010)
-[^17]: Historique: Modif. 3 du 16.03.2010 (Introduction Art. 14e; entrée en vigueur au 01.06.2010)
-[^18]: Historique: Modif. 5 du 03.03.2015 (Modification Al. t,1-3; entrée en vigueur au 01.09.2015)
-[^19]: Historique: Modif. 3 du 16.03.2010 (Introduction Al. 1bis; entrée en vigueur au 01.06.2010) / Modif. 4 du 07.02.2012 (Modification Al. 1bis; entrée en vigueur au 01.07.2012; Abrogation Al. 1,2-4; entrée en vigueur au 01.07.2012) / Modif. 6 du 28.11.2017 (Introduction Art. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 4ter; entrée en vigueur au 01.01.2018; Introduction Art. 7bis; entrée en vigueur au 01.01.2018; Introduction Art. 11, Al. 6bis; entrée en vigueur au 01.01.2018; Introduction Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 23a; entrée en vigueur au 01.01.2018; Introduction Art. 33h; entrée en vigueur au 01.01.2018; Introduction Art. 93, Al. 2bis; entrée en vigueur au 01.01.2018)
-[^20]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Introduction Art. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 4ter; entrée en vigueur au 01.01.2018; Introduction Art. 7bis; entrée en vigueur au 01.01.2018; Introduction Art. 11, Al. 6bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 1bis; entrée en vigueur au 01.01.2018; Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 23a; entrée en vigueur au 01.01.2018; Introduction Art. 33h; entrée en vigueur au 01.01.2018; Introduction Art. 93, Al. 2bis; entrée en vigueur au 01.01.2018)
-[^21]: Historique: Modif. 5 du 03.03.2015 (Modification Al. t; entrée en vigueur au 01.09.2015; Introduction Al. 2; entrée en vigueur au 01.09.2015)
-[^22]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 a,e,f,2; entrée en vigueur au 01.09.2015; Introduction Al. 1 b,c,d,k,l,3bis; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Introduction Art. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 4ter; entrée en vigueur au 01.01.2018; Introduction Art. 7bis; entrée en vigueur au 01.01.2018; Introduction Art. 11, Al. 6bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 1bis; entrée en vigueur au 01.01.2018; Modification Al. 1b,1e; entrée en vigueur au 01.01.2018; Introduction Art. 23a; entrée en vigueur au 01.01.2018; Introduction Art. 33h; entrée en vigueur au 01.01.2018; Introduction Art. 93, Al. 2bis; entrée en vigueur au 01.01.2018) / Modif. 7 du 21.03.2023 (Abrogation Al. 1, a; entrée en vigueur au 01.07.2023; Introduction Art. 23b; entrée en vigueur au 01.07.2023; Introduction Art. 28a, Al. 4; entrée en vigueur au 01.07.2023)
-[^23]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
-[^24]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 c,d, 2 a,d; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Introduction Art. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 4ter; entrée en vigueur au 01.01.2018; Introduction Art. 7bis; entrée en vigueur au 01.01.2018; Introduction Art. 11, Al. 6bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 1bis; entrée en vigueur au 01.01.2018; Modification Al. 1a-d, 2a-d,3,4; entrée en vigueur au 01.01.2018; Abrogation Al. 1 e; entrée en vigueur au 01.01.2018; Introduction Art. 23a; entrée en vigueur au 01.01.2018; Introduction Art. 33h; entrée en vigueur au 01.01.2018; Introduction Art. 93, Al. 2bis; entrée en vigueur au 01.01.2018)
-[^25]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1,2 a,c,g,3 a,b,c, 4, 5, 6; entrée en vigueur au 01.09.2015; Introduction Al. 3bis, 7, 8; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Introduction Art. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 4ter; entrée en vigueur au 01.01.2018; Introduction Art. 7bis; entrée en vigueur au 01.01.2018; Introduction Art. 11, Al. 6bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 1bis; entrée en vigueur au 01.01.2018; Modification Al. 5; entrée en vigueur au 01.01.2018; Abrogation Al. 7; entrée en vigueur au 01.01.2018; Introduction Art. 23a; entrée en vigueur au 01.01.2018; Introduction Art. 33h; entrée en vigueur au 01.01.2018; Introduction Art. 93, Al. 2bis; entrée en vigueur au 01.01.2018) / Modif. 7 du 21.03.2023 (Abrogation Al. 8; entrée en vigueur au 01.07.2023; Introduction Art. 23b; entrée en vigueur au 01.07.2023; Introduction Art. 28a, Al. 4; entrée en vigueur au 01.07.2023)
-[^26]: Historique: Modif. 2 du 19.05.2009 (Introduction Art. 21a; entrée en vigueur au 01.01.2011)
-[^27]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 b,c,g,i, 2 b,c,g,h,j,k; entrée en vigueur au 01.09.2015; Introduction Al. 2 l; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Introduction Art. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 4ter; entrée en vigueur au 01.01.2018; Introduction Art. 7bis; entrée en vigueur au 01.01.2018; Introduction Art. 11, Al. 6bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 1bis; entrée en vigueur au 01.01.2018; Modification Al. 1,2; entrée en vigueur au 01.01.2018; Introduction Art. 23a; entrée en vigueur au 01.01.2018; Introduction Art. 33h; entrée en vigueur au 01.01.2018; Introduction Art. 93, Al. 2bis; entrée en vigueur au 01.01.2018)
-[^28]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 b; entrée en vigueur au 01.09.2015)
-[^29]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 a,b,d, 2; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Introduction Art. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 4ter; entrée en vigueur au 01.01.2018; Introduction Art. 7bis; entrée en vigueur au 01.01.2018; Introduction Art. 11, Al. 6bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 23a; entrée en vigueur au 01.01.2018; Modification Al. 1 g-j,2; entrée en vigueur au 01.01.2018; Introduction Art. 33h; entrée en vigueur au 01.01.2018; Introduction Art. 93, Al. 2bis; entrée en vigueur au 01.01.2018)
-[^30]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Introduction Art. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 4ter; entrée en vigueur au 01.01.2018; Introduction Art. 7bis; entrée en vigueur au 01.01.2018; Introduction Art. 11, Al. 6bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 23a; entrée en vigueur au 01.01.2018; Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 33h; entrée en vigueur au 01.01.2018; Introduction Art. 93, Al. 2bis; entrée en vigueur au 01.01.2018)
-[^31]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Abrogation Al. 3; entrée en vigueur au 01.09.2015; Modification Al. 1 e,2; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Introduction Art. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 4ter; entrée en vigueur au 01.01.2018; Introduction Art. 7bis; entrée en vigueur au 01.01.2018; Introduction Art. 11, Al. 6bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 23a; entrée en vigueur au 01.01.2018; Modification Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 33h; entrée en vigueur au 01.01.2018; Introduction Art. 93, Al. 2bis; entrée en vigueur au 01.01.2018)
-[^32]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1,2,4; entrée en vigueur au 01.01.2011; Abrogation Al. 3; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Modification Al. 1; entrée en vigueur au 01.09.2015; Abrogation Al. 4; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Introduction Art. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 4ter; entrée en vigueur au 01.01.2018; Introduction Art. 7bis; entrée en vigueur au 01.01.2018; Introduction Art. 11, Al. 6bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 23a; entrée en vigueur au 01.01.2018; Abrogation Art. 27; entrée en vigueur au 01.01.2018; Introduction Art. 33h; entrée en vigueur au 01.01.2018; Introduction Art. 93, Al. 2bis; entrée en vigueur au 01.01.2018)
-[^33]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 8; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Abrogation Al. 8; entrée en vigueur au 01.09.2015; Modification Al. 2 a, 4 a,b,h, 5; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Introduction Art. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 4ter; entrée en vigueur au 01.01.2018; Introduction Art. 7bis; entrée en vigueur au 01.01.2018; Introduction Art. 11, Al. 6bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 23a; entrée en vigueur au 01.01.2018; Abrogation Al. 2; entrée en vigueur au 01.01.2018; Modification Al. 6; entrée en vigueur au 01.01.2018; Introduction Art. 33h; entrée en vigueur au 01.01.2018; Introduction Art. 93, Al. 2bis; entrée en vigueur au 01.01.2018) / Modif. 7 du 21.03.2023 (Introduction Art. 23b; entrée en vigueur au 01.07.2023; Abrogation Al. 1, a; entrée en vigueur au 01.07.2023; Introduction Art. 28a, Al. 4; entrée en vigueur au 01.07.2023)
-[^34]: Historique: Modif. 5 du 03.03.2015 (Introduction Art. 28a; entrée en vigueur au 01.09.2015) / Modif. 7 du 21.03.2023 (Introduction Art. 23b; entrée en vigueur au 01.07.2023; Modification Al. 1,3; entrée en vigueur au 01.07.2023; Introduction Al. 4; entrée en vigueur au 01.07.2023)
-[^35]: Historique: Modif. 5 du 03.03.2015 (Modification ; entrée en vigueur au 01.09.2015)
-[^36]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1,2; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Modification Al. 1 a,b,e; entrée en vigueur au 01.09.2015) / Modif. 7 du 21.03.2023 (Introduction Art. 23b; entrée en vigueur au 01.07.2023; Introduction Art. 28a, Al. 4; entrée en vigueur au 01.07.2023; Modification Al. 2; entrée en vigueur au 01.07.2023)
-[^37]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1,4; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Modification Al. 1 c, 2 a,d,h, 3 a,c; entrée en vigueur au 01.09.2015; Abrogation Al. 3 b; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Introduction Art. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 4ter; entrée en vigueur au 01.01.2018; Introduction Art. 7bis; entrée en vigueur au 01.01.2018; Introduction Art. 11, Al. 6bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 23a; entrée en vigueur au 01.01.2018; Modification Al. 3 a; entrée en vigueur au 01.01.2018; Introduction Art. 33h; entrée en vigueur au 01.01.2018; Introduction Art. 93, Al. 2bis; entrée en vigueur au 01.01.2018) / Modif. 7 du 21.03.2023 (Introduction Art. 23b; entrée en vigueur au 01.07.2023; Introduction Art. 28a, Al. 4; entrée en vigueur au 01.07.2023; Modification Al. 4; entrée en vigueur au 01.07.2023)
-[^38]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1,2; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Modification Al. 1 a,c; entrée en vigueur au 01.09.2015) / Modif. 7 du 21.03.2023 (Introduction Art. 23b; entrée en vigueur au 01.07.2023; Introduction Art. 28a, Al. 4; entrée en vigueur au 01.07.2023; Modification Al. 2; entrée en vigueur au 01.07.2023)
-[^39]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 a,b,c,e; entrée en vigueur au 01.09.2015)
-[^40]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 a,b,c,e; entrée en vigueur au 01.09.2015)
-[^41]: Historique: Modif. 5 du 03.03.2015 (Introduction ; entrée en vigueur au 01.09.2015)
-[^42]: Historique: Modif. 5 du 03.03.2015 (Introduction Art. 33a; entrée en vigueur au 01.09.2015)
-[^43]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-[^44]: Historique: Modif. 5 du 03.03.2015 (Introduction Art. 33b; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Introduction Art. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 4ter; entrée en vigueur au 01.01.2018; Introduction Art. 7bis; entrée en vigueur au 01.01.2018; Introduction Art. 11, Al. 6bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 23a; entrée en vigueur au 01.01.2018; Modification Al. 1,3; entrée en vigueur au 01.01.2018; Introduction Art. 33h; entrée en vigueur au 01.01.2018; Introduction Art. 93, Al. 2bis; entrée en vigueur au 01.01.2018)
-[^45]: Historique: Modif. 5 du 03.03.2015 (Introduction Art. 33c; entrée en vigueur au 01.09.2015)
-[^46]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-[^47]: Historique: Modif. 5 du 03.03.2015 (Introduction Art. 33d; entrée en vigueur au 01.09.2015)
-[^48]: Historique: Modif. 5 du 03.03.2015 (Introduction Art. 33e; entrée en vigueur au 01.09.2015)
-[^49]: Historique: Modif. 5 du 03.03.2015 (Introduction Art. 33f; entrée en vigueur au 01.09.2015)
-[^50]: Historique: Modif. 5 du 03.03.2015 (Introduction Art. 33g; entrée en vigueur au 01.09.2015)
-[^51]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1; entrée en vigueur au 01.09.2015)
-[^52]: Historique: Modif. 6 du 28.11.2017 (Introduction Art. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 4ter; entrée en vigueur au 01.01.2018; Introduction Art. 7bis; entrée en vigueur au 01.01.2018; Introduction Art. 11, Al. 6bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 23a; entrée en vigueur au 01.01.2018; Introduction Art. 33h; entrée en vigueur au 01.01.2018; Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 93, Al. 2bis; entrée en vigueur au 01.01.2018)
-[^53]: Historique: Modif. 5 du 03.03.2015 (Abrogation ; entrée en vigueur au 01.09.2015)
-[^54]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Abrogation Art. 36; entrée en vigueur au 01.09.2015)
-[^55]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 1-2; entrée en vigueur au 01.01.2009) / Modif. 2 du 19.05.2009 (Abrogation Al. 3; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Abrogation Art. 37; entrée en vigueur au 01.09.2015)
-[^56]: Historique: Modif. 2 du 19.05.2009 (Modification ; entrée en vigueur au 01.01.2011) / Modif. 8 du 05.11.2024 (Modification ; entrée en vigueur au 01.01.2024)
-[^57]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1,2; entrée en vigueur au 01.01.2011; Introduction Al. 3; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Modification Al. 1,2; entrée en vigueur au 01.09.2015; Introduction Al. 4; entrée en vigueur au 01.09.2015) / Modif. 7 du 21.03.2023 (Introduction Art. 23b; entrée en vigueur au 01.07.2023; Introduction Art. 28a, Al. 4; entrée en vigueur au 01.07.2023; Modification Al. 4; entrée en vigueur au 01.07.2023) / Modif. 8 du 05.11.2024 (Modification Al. 1, Tiret 3; entrée en vigueur au 01.01.2024; Abrogation Al. 1, Tiret 4; entrée en vigueur au 01.01.2024; Abrogation Al. 3; entrée en vigueur au 01.01.2024; Introduction Art. 38a; entrée en vigueur au 01.01.2024)
-[^58]: Historique: Modif. 2 du 19.05.2009 (Abrogation Art. 39; entrée en vigueur au 01.01.2011)
-[^59]: Historique: Modif. 5 du 03.03.2015 (Introduction Art. 39a; entrée en vigueur au 01.09.2015) / Modif. 8 du 05.11.2024 (Introduction Art. 38a; entrée en vigueur au 01.01.2024; Modification Al. 1-2; entrée en vigueur au 01.01.2024)
-[^60]: Historique: Modif. 6 du 28.11.2017 (Introduction Art. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 4ter; entrée en vigueur au 01.01.2018; Introduction Art. 7bis; entrée en vigueur au 01.01.2018; Introduction Art. 11, Al. 6bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 23a; entrée en vigueur au 01.01.2018; Introduction Art. 33h; entrée en vigueur au 01.01.2018; Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Al. 2bis; entrée en vigueur au 01.01.2018)
-[^61]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
-[^62]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
-[^63]: Code civil suisse du 10 décembre 1907, RS 210
-[^64]: Loi fédérale du 17.06.2005 sur le Tribunal fédéral (RS 173.110)
-[^65]: Code pénal militaire du 13.06.1927, RS 321.0
-[^66]: Code pénal suisse du 21.12.1937, RS 311.0
-[^67]: Voir l'organigramme de l'Etat de Vaud
+[^7]: Voir l'organigramme de l'Etat de Vaud
+[^8]: Code pénal militaire du 13.06.1927, RS 321.0
+[^9]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 4; entrée en vigueur au 01.09.2015; Introduction Al. 5; entrée en vigueur au 01.09.2015)
+[^10]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1-4; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^11]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 5,6; entrée en vigueur au 01.01.2011; Introduction Al. 7; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Abrogation Al. 4; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Introduction Al. 6bis; entrée en vigueur au 01.01.2018)
+[^12]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+[^13]: Historique: Modif. 2 du 19.05.2009 (Modification Al. t,1; entrée en vigueur au 01.01.2011)
+[^14]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1-4; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 4; entrée en vigueur au 01.01.2018)
+[^15]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1-4; entrée en vigueur au 01.09.2015)
+[^16]: Historique: Modif. 3 du 16.03.2010 (Introduction Art. 14a; entrée en vigueur au 01.06.2010)
+[^17]: Historique: Modif. 3 du 16.03.2010 (Introduction Art. 14b; entrée en vigueur au 01.06.2010) / Modif. 5 du 03.03.2015 (Modification Al. 1,2; entrée en vigueur au 01.09.2015)
+[^18]: Historique: Modif. 3 du 16.03.2010 (Introduction Art. 14c; entrée en vigueur au 01.06.2010) / Modif. 5 du 03.03.2015 (Abrogation Al. 2; entrée en vigueur au 01.09.2015)
+[^19]: Historique: Modif. 3 du 16.03.2010 (Introduction Art. 14d; entrée en vigueur au 01.06.2010)
+[^20]: Historique: Modif. 3 du 16.03.2010 (Introduction Art. 14e; entrée en vigueur au 01.06.2010)
+[^21]: Historique: Modif. 5 du 03.03.2015 (Modification Al. t,1-3; entrée en vigueur au 01.09.2015)
+[^22]: Historique: Modif. 3 du 16.03.2010 (Introduction Al. 1bis; entrée en vigueur au 01.06.2010) / Modif. 4 du 07.02.2012 (Modification Al. 1bis; entrée en vigueur au 01.07.2012; Abrogation Al. 1,2-4; entrée en vigueur au 01.07.2012) / Modif. 6 du 28.11.2017 (Introduction Al. 1bis; entrée en vigueur au 01.01.2018)
+[^23]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[^24]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^25]: Historique: Modif. 5 du 03.03.2015 (Modification Al. t; entrée en vigueur au 01.09.2015; Introduction Al. 2; entrée en vigueur au 01.09.2015)
+[^26]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 a,e,f,2; entrée en vigueur au 01.09.2015; Introduction Al. 1 b,c,d,k,l,3bis; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 1b,1e; entrée en vigueur au 01.01.2018) / Modif. 7 du 21.03.2023 (Abrogation Al. 1, a; entrée en vigueur au 01.07.2023; Introduction Art. 23b; entrée en vigueur au 01.07.2023; Introduction Art. 28a, Al. 4; entrée en vigueur au 01.07.2023)
+[^27]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
+[^28]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 c,d, 2 a,d; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 1a-d, 2a-d,3,4; entrée en vigueur au 01.01.2018; Abrogation Al. 1 e; entrée en vigueur au 01.01.2018)
+[^29]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1,2 a,c,g,3 a,b,c, 4, 5, 6; entrée en vigueur au 01.09.2015; Introduction Al. 3bis, 7, 8; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 5; entrée en vigueur au 01.01.2018; Abrogation Al. 7; entrée en vigueur au 01.01.2018) / Modif. 7 du 21.03.2023 (Abrogation Al. 8; entrée en vigueur au 01.07.2023; Introduction Art. 23b; entrée en vigueur au 01.07.2023; Introduction Art. 28a, Al. 4; entrée en vigueur au 01.07.2023)
+[^30]: Historique: Modif. 2 du 19.05.2009 (Introduction Art. 21a; entrée en vigueur au 01.01.2011)
+[^31]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 b,c,g,i, 2 b,c,g,h,j,k; entrée en vigueur au 01.09.2015; Introduction Al. 2 l; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 1,2; entrée en vigueur au 01.01.2018)
+[^32]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 b; entrée en vigueur au 01.09.2015)
+[^33]: Historique: Modif. 6 du 28.11.2017 (Introduction Art. 23a; entrée en vigueur au 01.01.2018)
+[^34]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 a,b,d, 2; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 1 g-j,2; entrée en vigueur au 01.01.2018)
+[^35]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^36]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Abrogation Al. 3; entrée en vigueur au 01.09.2015; Modification Al. 1 e,2; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 2; entrée en vigueur au 01.01.2018)
+[^37]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1,2,4; entrée en vigueur au 01.01.2011; Abrogation Al. 3; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Modification Al. 1; entrée en vigueur au 01.09.2015; Abrogation Al. 4; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Abrogation Art. 27; entrée en vigueur au 01.01.2018)
+[^38]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 8; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Abrogation Al. 8; entrée en vigueur au 01.09.2015; Modification Al. 2 a, 4 a,b,h, 5; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Abrogation Al. 2; entrée en vigueur au 01.01.2018; Modification Al. 6; entrée en vigueur au 01.01.2018) / Modif. 7 du 21.03.2023 (Introduction Art. 23b; entrée en vigueur au 01.07.2023; Abrogation Al. 1, a; entrée en vigueur au 01.07.2023; Introduction Art. 28a, Al. 4; entrée en vigueur au 01.07.2023)
+[^39]: Historique: Modif. 5 du 03.03.2015 (Introduction Art. 28a; entrée en vigueur au 01.09.2015) / Modif. 7 du 21.03.2023 (Introduction Art. 23b; entrée en vigueur au 01.07.2023; Modification Al. 1,3; entrée en vigueur au 01.07.2023; Introduction Al. 4; entrée en vigueur au 01.07.2023)
+[^40]: Historique: Modif. 5 du 03.03.2015 (Modification ; entrée en vigueur au 01.09.2015)
+[^41]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1,2; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Modification Al. 1 a,b,e; entrée en vigueur au 01.09.2015) / Modif. 7 du 21.03.2023 (Introduction Art. 23b; entrée en vigueur au 01.07.2023; Introduction Art. 28a, Al. 4; entrée en vigueur au 01.07.2023; Modification Al. 2; entrée en vigueur au 01.07.2023)
+[^42]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1,4; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Modification Al. 1 c, 2 a,d,h, 3 a,c; entrée en vigueur au 01.09.2015; Abrogation Al. 3 b; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 3 a; entrée en vigueur au 01.01.2018) / Modif. 7 du 21.03.2023 (Introduction Art. 23b; entrée en vigueur au 01.07.2023; Introduction Art. 28a, Al. 4; entrée en vigueur au 01.07.2023; Modification Al. 4; entrée en vigueur au 01.07.2023)
+[^43]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1,2; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Modification Al. 1 a,c; entrée en vigueur au 01.09.2015) / Modif. 7 du 21.03.2023 (Introduction Art. 23b; entrée en vigueur au 01.07.2023; Introduction Art. 28a, Al. 4; entrée en vigueur au 01.07.2023; Modification Al. 2; entrée en vigueur au 01.07.2023)
+[^44]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 a,b,c,e; entrée en vigueur au 01.09.2015)
+[^45]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 a,b,c,e; entrée en vigueur au 01.09.2015)
+[^46]: Historique: Modif. 5 du 03.03.2015 (Introduction ; entrée en vigueur au 01.09.2015)
+[^47]: Historique: Modif. 5 du 03.03.2015 (Introduction Art. 33a; entrée en vigueur au 01.09.2015)
+[^48]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[^49]: Historique: Modif. 5 du 03.03.2015 (Introduction Art. 33b; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 1,3; entrée en vigueur au 01.01.2018)
+[^50]: Historique: Modif. 5 du 03.03.2015 (Introduction Art. 33c; entrée en vigueur au 01.09.2015)
+[^51]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^52]: Historique: Modif. 5 du 03.03.2015 (Introduction Art. 33d; entrée en vigueur au 01.09.2015)
+[^53]: Historique: Modif. 5 du 03.03.2015 (Introduction Art. 33e; entrée en vigueur au 01.09.2015)
+[^54]: Historique: Modif. 5 du 03.03.2015 (Introduction Art. 33f; entrée en vigueur au 01.09.2015)
+[^55]: Historique: Modif. 5 du 03.03.2015 (Introduction Art. 33g; entrée en vigueur au 01.09.2015)
+[^56]: Code civil suisse du 10 décembre 1907, RS 210
+[^57]: Historique: Modif. 6 du 28.11.2017 (Introduction Art. 33h; entrée en vigueur au 01.01.2018)
+[^58]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1; entrée en vigueur au 01.09.2015)
+[^59]: Historique: Modif. 6 du 28.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^60]: Historique: Modif. 5 du 03.03.2015 (Abrogation ; entrée en vigueur au 01.09.2015)
+[^61]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Abrogation Art. 36; entrée en vigueur au 01.09.2015)
+[^62]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 1-2; entrée en vigueur au 01.01.2009) / Modif. 2 du 19.05.2009 (Abrogation Al. 3; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Abrogation Art. 37; entrée en vigueur au 01.09.2015)
+[^63]: Historique: Modif. 2 du 19.05.2009 (Modification ; entrée en vigueur au 01.01.2011) / Modif. 8 du 05.11.2024 (Modification ; entrée en vigueur au 01.01.2024)
+[^64]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1,2; entrée en vigueur au 01.01.2011; Introduction Al. 3; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Modification Al. 1,2; entrée en vigueur au 01.09.2015; Introduction Al. 4; entrée en vigueur au 01.09.2015) / Modif. 7 du 21.03.2023 (Introduction Art. 23b; entrée en vigueur au 01.07.2023; Introduction Art. 28a, Al. 4; entrée en vigueur au 01.07.2023; Modification Al. 4; entrée en vigueur au 01.07.2023) / Modif. 8 du 05.11.2024 (Modification Al. 1, Tiret 3; entrée en vigueur au 01.01.2024; Abrogation Al. 1, Tiret 4; entrée en vigueur au 01.01.2024; Abrogation Al. 3; entrée en vigueur au 01.01.2024; Introduction Art. 38a; entrée en vigueur au 01.01.2024)
+[^65]: Loi fédérale du 17.06.2005 sur le Tribunal fédéral (RS 173.110)
+[^66]: Historique: Modif. 2 du 19.05.2009 (Abrogation Art. 39; entrée en vigueur au 01.01.2011)
+[^67]: Historique: Modif. 5 du 03.03.2015 (Introduction Art. 39a; entrée en vigueur au 01.09.2015) / Modif. 8 du 05.11.2024 (Introduction Art. 38a; entrée en vigueur au 01.01.2024; Modification Al. 1-2; entrée en vigueur au 01.01.2024)
+[^68]: Historique: Modif. 6 du 28.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Al. 2bis; entrée en vigueur au 01.01.2018)
+[^69]: Voir aussi BLV 340.100 sur les établissements pénitentiaires
