@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "144.110"
 title: "Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/85249/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/85253/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17287"
 format: "pdf-layout"
 ---
@@ -68,19 +68,17 @@ Die Haushaltsführung richtet sich nach den Grundsätzen der Gesetzmässigkeit, 
 
 ## B. Finanzpolitische Steuerung
 
-###### § 6 1. Haushaltsgleichgewicht – a) Mittelfristiger Ausgleich
+###### § 6[^3] 1. Haushaltsgleichgewicht – a) Mittelfristiger Ausgleich
 
 <sup>1</sup> Das Gesamtergebnis der Erfolgsrechnungen ist mittelfristig auszugleichen.
 
 <sup>2</sup> Der Kantonsrat kann in begründeten Fällen bestimmte Aufwände und Erträge von der Berechnung ausnehmen.
 
-<sup>3</sup> Ist der mittelfristige Ausgleich gefährdet, unterbreitet der Regierungsrat dem Kantonsrat Vorschläge für eine nachhaltige Verminderung der Aufwände oder eine Steigerung der Einnahmen.
+###### § 7[^4] b) Sicherung des mittelfristigen Haushaltsgleichgewichts
 
-###### § 7 b) Sicherung einer Schwankungsreserve
+<sup>1</sup> Ist der mittelfristige Ausgleich gefährdet, unterbreitet der Regierungsrat dem Kantonsrat Vorschläge für eine nachhaltige Verminderung der Aufwände oder Steigerung der Einnahmen.
 
-<sup>1</sup> Das Eigenkapital soll mindestens 100% des Ertrages der einfachen Einkommens- und Vermögenssteuern von natürlichen Personen nach der letzten abgeschlossenen Jahresrechnung betragen.
-
-<sup>2</sup> Unterschreitet das Eigenkapital die Grenze nach Abs. 1, ist der fehlende Betrag durch Überschüsse in der Erfolgsrechnung auszugleichen.
+<sup>2</sup> Ein Bilanzfehlbetrag ist durch Überschüsse in der Erfolgsrechnung auszugleichen.
 
 <sup>3</sup> Der Ausgleich gemäss Abs. 2 soll nur in begründeten Fällen mehr als fünf Jahre beanspruchen.
 
@@ -469,14 +467,12 @@ Der Regierungsrat kann die ihm gemäss diesem Gesetz zustehenden Kompetenzen an 
 
 ###### § 54 1. Übergangsbestimmungen – a) Geltungsdauer
 
-Die Verordnung über den Finanzhaushalt vom 22. Oktober 1986[^3] bleibt anwendbar auf:
+Die Verordnung über den Finanzhaushalt vom 22. Oktober 1986[^5] bleibt anwendbar auf:
 
 - a) den Vollzug des letzten vor Inkrafttreten dieses Gesetzes beschlossenen Voranschlages;
 - b) den Entwurf und die Genehmigung der dazugehörenden Jahresrechnung.
 
-###### § 55 b) Haushaltsgleichgewicht
-
-Die §§ 6 und 7 treten am 1. Januar 2018 in Kraft.
+###### § 55[^6]
 
 ###### § 56 c) Eröffnungsbilanz
 
@@ -494,12 +490,13 @@ Die §§ 6 und 7 treten am 1. Januar 2018 in Kraft.
 
 Unter Vorbehalt von § 54 und § 55 werden mit Inkrafttreten dieses Gesetzes aufgehoben:
 
-- a) die Verordnung über den Finanzhaushalt vom 22. Oktober 1986;[^4]
-- b) die Verordnung über die wirkungsorientierte Verwaltungsführung (WOV) vom 17. März 1999.[^5]
+- a) die Verordnung über den Finanzhaushalt vom 22. Oktober 1986;[^7]
+
+### b) die Verordnung über die wirkungsorientierte Verwaltungsführung (WOV) vom 17. März 1999.[^8]
 
 ###### § 59 3. Änderung bisherigen Rechts
 
-- 1. Die Geschäftsordnung für den Kantonsrat des Kantons Schwyz vom 28. April 1977[^6] wird wie folgt geändert:
+- 1. Die Geschäftsordnung für den Kantonsrat des Kantons Schwyz vom 28. April 1977[^9] wird wie folgt geändert:
 
 § 8 Abs. 2[^2] Die Amtsdauer der ständigen Kommissionen beginnt am Tag ihrer Bestellung und endigt am Tag ihrer Neubestellung. Die Berichterstattung über den Jahresbericht und die Geschäftsberichte für das dem Wahljahr vorausgehende Jahr obliegt aber den Kommissionen, die im Berichtsjahr im Amt waren. Gehört kein Mitglied einer solchen Kommission mehr dem Kantonsrat an, so erstattet die Kommission ihren Bericht schriftlich.
 
@@ -533,23 +530,23 @@ Staatswirtschaftskommission
 
 - − Vorberatung des Aufgaben- und Finanzplans inklusive des Voranschlages, der Nachtragskredite und des Jahresberichts
 
-2. Die Justizverordnung vom 18. November 2009[^7] wird wie folgt geändert:
+2. Die Justizverordnung vom 18. November 2009[^10] wird wie folgt geändert:
 
 | § 46a (neu) | Controlling und Rechnungslegung, Ausgabenbewilligung |
 |---|---|
 
-<sup>1</sup> Die kantonalen Gerichte sind dem Gesetz über den kantonalen Finanzhaushalt (FHG) vom 20. November 2013[^8] und den dazugehörenden Vollzugserlassen unterstellt.
+<sup>1</sup> Die kantonalen Gerichte sind dem Gesetz über den kantonalen Finanzhaushalt (FHG) vom 20. November 2013[^11] und den dazugehörenden Vollzugserlassen unterstellt.
 
 <sup>2</sup> Das Kantonsgericht und das Verwaltungsgericht unterbreiten dem Kantonsrat jährlich eine Übersicht über die Entwicklung der Finanzen und Leistungen, einen Voranschlagsentwurf sowie die Rechnung, die in den Aufgaben- und Finanzplan, den Voranschlag und in die Jahresrechnung integriert werden. Sie können dafür die Unterstützung der kantonalen Verwaltung beanspruchen.
 
 <sup>3</sup> Die kantonalen Gerichte sind bezüglich Ausgabenbewilligungskompetenz dem Regierungsrat gleichgestellt. §§ 25-31 FHG gelten sinngemäss.
 
-- 3. Die Spitalverordnung vom 22. Oktober 2003[^9] wird wie folgt geändert:
+- 3. Die Spitalverordnung vom 22. Oktober 2003[^12] wird wie folgt geändert:
 
 | § 17 Abs. 2 und 3 | b) Globalkredit |
 |---|---|
 
-<sup>2</sup> Er umfasst eine ganze Leistungsperiode und hat die Wirkung einer Ausgabenbewilligung im Sinne von § 29 Gesetz über den kantonalen Finanzhaushalt vom 20. November 2013[^10].
+<sup>2</sup> Er umfasst eine ganze Leistungsperiode und hat die Wirkung einer Ausgabenbewilligung im Sinne von § 29 Gesetz über den kantonalen Finanzhaushalt vom 20. November 2013[^13].
 
 <sup>3</sup> Wird ein Leistungsauftrag während der Leistungsperiode geändert und reicht dafür der bewilligte Globalkredit nicht aus, ist beim Kantonsrat eine Erhöhung der Ausgabenbewilligung zu beantragen.
 
@@ -559,16 +556,19 @@ Staatswirtschaftskommission
 
 <sup>2</sup> Er wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^11]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^14]
 
-[^1]: GS 23-83.
+[^1]: GS 23-83 mit Änderungen vom 13. Dezember 2017 (GS 25-18).
 [^2]: SRSZ 100.100.
-[^3]: SRSZ 144.110.
-[^4]: SRSZ 144.110.
-[^5]: SRSZ 143.210.
-[^6]: SRSZ 142.110.
-[^7]: SRSZ 231.110.
-[^8]: SRSZ 144.110.
-[^9]: SRSZ 574.110.
-[^10]: SRSZ 144.110.
-[^11]: 1. Januar 2016 (Abl 2015 2211).
+[^3]: Abs. 3 aufgehoben am 13. Dezember 2017.
+[^4]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 13. Dezember 2017.
+[^5]: SRSZ 144.110.
+[^6]: Aufgehoben am 13. Dezember 2017.
+[^7]: SRSZ 144.110.
+[^8]: SRSZ 143.210.
+[^9]: SRSZ 142.110.
+[^10]: SRSZ 231.110.
+[^11]: SRSZ 144.110.
+[^12]: SRSZ 574.110.
+[^13]: SRSZ 144.110.
+[^14]: 1. Januar 2016 (Abl 2015 2211); Änderungen vom 13. Dezember 2017 am 1. Januar 2018 (Abl 2018 499) in Kraft getreten.
