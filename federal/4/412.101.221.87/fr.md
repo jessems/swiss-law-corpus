@@ -4,25 +4,25 @@ sr: "412.101.221.87"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/816"
 title: "Ordonnance du SEFRI du 15 octobre 2012 sur la formation professionnelle initiale de praticienne forestière/praticien forestier avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2015-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/816/20150801/fr/xml/fedlex-data-admin-ch-eli-cc-2012-816-20150801-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/816/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-816-20180101-fr-xml-2.xml"
 format: "akn"
 ---
 
 412.101.221.87
 
-Ordonnance du SEFRI**<sup>[^1]</sup>** <br>sur la formation professionnelle initiale <br>Praticienne forestière/Praticien forestier <sup><sup><br></sup></sup>avec attestation fédérale de formation professionnelle (AFP)
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de praticienne forestière/praticien forestier avec attestation fédérale de formation professionnelle (AFP)**[^1]***
 
-du 15 octobre 2012 (Etat le 1<sup>er</sup> août 2015)
+du 15 octobre 2012 (Etat le 1<sup>er</sup> janvier 2018)
 
 | 19103 | Praticienne forestière AFP/Praticien forestier AFP Forstpraktikerin EBA/Forstpraktiker EBA Addetta selvicoltrice CFP/Addetto selvicoltore CFP |
 |---|---|
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), <br>en accord avec le Secrétariat d’Etat à l’économie (SECO),
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation <br>professionnelle (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection <br>des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:
+arrête:*[^5]*
 
 # Section 1 Objet et durée
 
@@ -83,28 +83,19 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
   - 14. réaliser des travaux de plantation,
   - 15. réaliser des soins aux jeunes peuplements.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5[^5]
+###### Art. 5[^6]
 
-<sup>1</sup> Dès le début de la formation et pendant toute la durée de celle-ci, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup> Les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup>
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
-En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de formation, aux travaux suivants:
-
-- a. travaux qui dépassent objectivement les capacités physiques ou psychiques des jeunes;
-- b. travaux qui exposent les jeunes à des influences physiques dangereuses pour la santé, notamment les travaux exposant à des secousses ou à des vibrations extrêmes ou à un bruit considérable;
-- c. travaux exposant les jeunes à des agents chimiques dangereux pour la santé signalés par une phrase R conformément à l’ordonnance du 18 mai 2005 sur les produits chimiques[^6]: R40, R45 et R46;
-- d. travaux qui s’effectuent avec des machines, des équipements et des outils présentant des risques d’accidents dont on peut supposer que les jeunes, du fait de leur conscience insuffisante des risques ou de leur manque d’expérience ou de formation, ne peuvent ni les identifier ni les prévenir;
-- e. travaux comportant des risques importants d’incendie, d’explosion, d’accident, de maladie ou d’empoisonnement;
-- f. travaux qui s’effectuent à des hauteurs dangereuses.
-
-<sup>5</sup> Cette dérogation, qui s’applique à une occupation selon l’al. 4, présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques élevés; ces dispositions particulières sont définies dans le plan de formation en tant que mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
 # Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
@@ -137,16 +128,11 @@ Le plan de formation:
 - c. désigne l’organe responsable des cours interentreprises et définit l’organisation des cours ainsi que leur répartition sur la durée de la formation professionnelle initiale;
 - d. établit un rapport cohérent entre les compétences opérationnelles et la procédure de qualification et décrit les modalités de cette dernière.
 
-<sup>3</sup>
-
-Sont annexées au plan de formation:
-
-- a. la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources;
-- b. les mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^8]
 
 ###### Art. 9 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -157,7 +143,7 @@ Sont réputées remplir les exigences minimales posées aux formateurs au sens d
 - a. les forestiers-bûcherons CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
 - b. les forestiers-bûcherons justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation.
 
-###### Art. 11 Nombre maximal de personnes en formation[^9]
+###### Art. 11 Nombre maximal de personnes en formation[^10]
 
 <sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
@@ -198,14 +184,14 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 - c.
   dans un cadre autre que celui d’une filière de formation réglementée et qui:
   - 1. a acquis l’expérience nécessaire visée à l’art. 32 OFPr,
-  - 2. a effectué 2 ans au minimum de cette expérience professionnelle dans le domaine d’activité des praticiens forestiers AFP, et[^10]
+  - 2. a effectué 2 ans au minimum de cette expérience professionnelle dans le domaine d’activité des praticiens forestiers AFP, et[^11]
   - 3. rend crédible son aptitude à satisfaire aux exigences de l’examen final (art. 17).
 
 ###### Art. 16 Objet des procédures de qualification
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
 
-###### Art. 17 Etendue et organisation de la procédure de qualification <br>avec examen final
+###### Art. 17 Etendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
@@ -213,7 +199,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 10 à 12 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 2 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit des examens écrit et oral. L’examen oral dure une heure au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -242,7 +228,7 @@ La note d’expérience correspond à la moyenne, arrondie à la première déci
 - a. l’enseignement des connaissances professionnelles;
 - b. les cours interentreprises.
 
-<sup>4</sup> La note de l’enseignement des connaissances professionnelles résulte de la moyenne, arrondie à une note entière ou à une demi-note, des quatre notes correspondantes des bulletins semestriels[^12].
+<sup>4</sup> La note de l’enseignement des connaissances professionnelles résulte de la moyenne, arrondie à une note entière ou à une demi-note, des quatre notes correspondantes des bulletins semestriels[^13].
 
 <sup>5</sup> La note des cours interentreprises correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes des contrôles de compétence.
 
@@ -281,9 +267,9 @@ Si l’attestation a été obtenue par le biais de la procédure de qualificatio
 - a. la note globale;
 - b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 20, al. 1, la note d’expérience.
 
-# Section 10 Développement de la qualité et organisation[^13]
+# Section 10 Développement de la qualité et organisation[^14]
 
-###### Art. 22 Commission suisse pour le développement de la profession <br>et la qualité des métiers de la forêt
+###### Art. 22 Commission suisse pour le développement de la profession et la qualité des métiers de la forêt
 
 <sup>1</sup>
 
@@ -315,19 +301,20 @@ Elle est chargée des tâches suivantes:
 
 <sup>2</sup> Les dispositions relatives aux procédures de qualification, au certificat et au titre (art. 15 à 21) entrent en vigueur le 1<sup>er</sup> janvier 2015.
 
-<sup>3</sup> Les modifications du 6 juillet 2015 entrent en vigueur le 1<sup>er</sup> août 2015[^14].
+<sup>3</sup> Les modifications du 6 juillet 2015 entrent en vigueur le 1<sup>er</sup> août 2015[^15].
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
 [^4]: RS 822.115
-[^5]: Version du 6 juillet 2015, en vigueur depuis le 1er août 2015
-[^6]: RS 813.11
-[^7]: Version du 6 juillet 2015, en vigueur depuis le 1er août 2015
-[^8]: RS 412.101.241
-[^9]: Version du 6 juillet 2015, en vigueur depuis le 1er août 2015
-[^10]: Version du 6 juillet 2015, en vigueur depuis le 1er août 2015
-[^11]: RS 412.101.241
-[^12]: Version du 6 juillet 2015, en vigueur depuis le 1er août 2015
-[^13]: Version du 6 juillet 2015, en vigueur depuis le 1er août 2015
-[^14]: Introduit le 6 juillet 2015
+[^5]: Nouvelle teneur selon le ch. I 136 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^6]: Nouvelle teneur selon le ch. II 136 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: Version du 6 juil. 2015, en vigueur depuis le 1er août 2015.
+[^8]: Nouvelle teneur selon le ch. III 28 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^9]: RS 412.101.241
+[^10]: Version du 6 juil. 2015, en vigueur depuis le 1er août 2015.
+[^11]: Version du 6 juil. 2015, en vigueur depuis le 1er août 2015.
+[^12]: RS 412.101.241
+[^13]: Version du 6 juil. 2015, en vigueur depuis le 1er août 2015.
+[^14]: Version du 6 juil. 2015, en vigueur depuis le 1er août 2015.
+[^15]: Introduit le 6 juil. 2015.
