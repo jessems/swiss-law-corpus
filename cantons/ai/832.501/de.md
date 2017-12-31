@@ -3,440 +3,381 @@ jurisdiction: "AI"
 number: "832.501"
 title: "Standeskommissionsbeschluss über die Prämienverbilligung in der Krankenversicherung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/5294/de"
+version: "2018-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/832.501/versions/1346/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1412"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-1
-
 832.501
 
-Standeskommissionsbeschluss
-über die Prämienverbilligung
-in der Krankenversicherung
-vom 2. April 19961
+Standeskommissionsbeschluss über die Prämienverbilligung in der Krankenversicherung
+
+vom 02.04.1996 (Stand 01.01.2018)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
-gestützt auf das Bundesgesetz über die Krankenversicherung vom 18. März 1994
-(KVG) und die Verordnung zum Bundesgesetz über die Krankenversicherung vom
-30. Oktober 1995 (VKVG) sowie den Landsgemeindebeschluss über die Prämienverbilligung zur Krankenpflegegrundversicherung vom 26. April 1998,2
+
+gestützt auf das Bundesgesetz über die Krankenversicherung vom 18. März 1994 (KVG) und die Verordnung zum Bundesgesetz über die Krankenversicherung vom 30. Oktober 1995 (VKVG) sowie den Landsgemeindebeschluss über die Prämienverbilligung zur Krankenpflegegrundversicherung vom 26. April 1998, \*
+
 beschliesst:
 
-l. Zweck und Organisation
-Art. 1
-Durch die Verbilligung der Prämien soll den beitragsberechtigten Personen ein angemessener Versicherungsschutz zu finanziell tragbaren Bedingungen gewährleistet werden.
+# l. Zweck und Organisation
 
-Zweck
+###### Art. 1 Zweck
 
-Art. 23
-Der Vollzug der Prämienverbilligung obliegt dem Gesundheits- und Sozialdepartement.
+<sup>1</sup> Durch die Verbilligung der Prämien soll den beitragsberechtigten Personen ein angemessener Versicherungsschutz zu finanziell tragbaren Bedingungen gewährleistet werden.
 
-1Mit Revisionen vom 18. Februar 1997, 26. August 1997, 18. November 1997, 15. Dezember 1998,
-28. Mai 2002, 3. Dezember 2002, 16. Dezember 2003, 6. Dezember 2004, 30. August 2005,
-10. Januar 2006, 7. März 2006, 14. August 2006, 12. September 2006, 19. Dezember 2006, 6. November 2007, 18. November 2008, 3. Februar 2009, 20. Oktober 2009, 26. November 2013,
-28. Januar 2014, 16. Dezember 2014, 24. März 2015, 3. November 2015, 1. Dezember 2015 und
-6. Dezember 2016.
-2Ingress abgeändert durch StKB vom 30. August 2005.
-3Abgeändert durch StKB vom 30. August 2005.
+###### Art. 2 \* Organe
 
-Organe
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-
-832.501
-
-2
-
-II. Prämienverbilligung
-Art. 31
-Anspruch
+<sup>1</sup> Der Vollzug der Prämienverbilligung obliegt dem Gesundheits- und Sozialdepartement.
 
-1
+# II. Prämienverbilligung
 
-Anspruch auf Prämienverbilligung haben Personen mit steuerrechtlichem Wohnsitz
-und Aufenthalt im Kanton Appenzell I. Rh., die bei einem vom Bund anerkannten
-Krankenversicherer eine obligatorische Krankenpflege-Grundversicherung abgeschlossen haben, wenn sie die Voraussetzungen gemäss diesem Beschluss erfüllen.
-2
+###### Art. 3 \* Anspruch
 
-Ehegatten haben einen Gesamtanspruch auf Prämienverbilligung. Gleiches gilt für
-Alleinstehende und Konkubinatspaare, die mit mindestens einem Kind zusammenleben, für dessen Unterhalt sie aufkommen.
-3
+<sup>1</sup> Anspruch auf Prämienverbilligung haben Personen mit steuerrechtlichem Wohnsitz und Aufenthalt im Kanton Appenzell I. Rh., die bei einem vom Bund anerkannten Krankenversicherer eine obligatorische Krankenpflege-Grundversicherung abgeschlossen haben, wenn sie die Voraussetzungen gemäss diesem Beschluss erfüllen.
 
-Junge Erwachsene zwischen 18 und 25 Jahren haben zusammen mit den Eltern
-oder einem Elternteil einen Gesamtanspruch auf Prämienverbilligung, wenn
-a) sie bei den Eltern oder einem Elternteil wohnen,
-b) sie ledig sind,
-c) sie keine Kinder haben, für deren Unterhalt sie aufkommen und
-d) ihr massgebendes Gesamteinkommen im Vorjahr zum Anspruchsjahr den
-Grenzwert von Fr. 12‘000.– nicht übersteigt.
-4
-
-Bezüglich der familiären und wirtschaftlichen Verhältnisse und des Wohnsitzes gilt
-als Stichtag der 1. Januar des Jahres, für welches die Prämienverbilligung beansprucht wird.
-5
-
-Der Gesamtanspruch auf Prämienverbilligung wird im Verhältnis der Richtprämien
-auf die berechtigten Personen aufgeteilt.
-Art. 3a2
-Eingetragene
-Partnerschaft
-
-Die Stellung eingetragener Partner* im Sinne des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni 2004 (Partnerschaftsgesetz; PartG) entspricht in diesem Beschluss derjenigen von Ehegatten.
-
-1Ergänzt (Abs. 4) durch StKB vom 28. Mai 2002 (Inkrafttreten: 1. Juni 2002). Abgeändert (Abs. 2)
-durch StKB vom 6. Dezember 2004 (Inkrafttreten: 1. Januar 2005). Aufgehoben (Abs. 4) durch StKB
-vom 30. August 2005. Aufgehoben (Abs. 3 erster Satz) durch StKB vom 7. März 2006 (Inkrafttreten:
-1. Januar 2006). Abgeändert (Abs. 1) durch StKB vom 3. Februar 2009 (Inkrafttreten: 1. Januar
-2009). Abgeändert (Abs. 3) und neu eingefügt (Abs. 4) durch StKB vom 26. November 2013 (Inkrafttreten: 1. Januar 2014). Abgeändert (Abs. 4) durch StKB vom 28. Januar 2014 (Inkrafttreten: 1. Januar 2014). Abgeändert durch StKB vom 16. Dezember 2014 (Inkrafttreten: 1. Januar 2015). Abgeändert (Abs. 2 und 3) durch StKB vom 3. November 2015 (Inkrafttreten: 1. Januar 2016).
-*Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-2Eingefügt durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007).
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-3
-
-832.501
-
-Art. 41
-1
-
-Anrechenbar für die Ermittlung des Anspruchs auf Prämienverbilligungsbeiträge
-sind die für das entsprechende Kalenderjahr festgelegten Richtprämien.
-
-Anrechenbare
-Prämien
-
-2
-
-Die Standeskommission legt die Richtprämien jährlich fest. Dabei orientiert sie sich
-an den Prämien für die obligatorische Krankenpflegeversicherung.
-Art. 52
-1
-
-Die anrechenbaren Prämien werden verbilligt, soweit sie den von der Standeskommission im Anhang jährlich festzulegenden Prozentsatz der Summe übersteigen, die sich aus dem massgebenden Gesamteinkommen ergibt.
-1bis
-
-Die Prämienverbilligung wird höchstens in der Höhe der effektiven Prämienlast
-gewährt.
-2
-
-Für die Ermittlung des massgebenden Gesamteinkommens wird die rechtskräftige
-definitive Steuerveranlagung im Kanton Appenzell I.Rh. des Vorvorjahres zum Anspruchsjahr beigezogen. Liegt diese am 31. März des Anspruchsjahres nicht vor,
-wird auf die letzte rechtskräftige definitive Steuerveranlagung abgestellt. Liegt auch
-eine solche nicht vor, wird mit der Berechnung gewartet, bis sie vorliegt.
-3
-
-Das massgebende Gesamteinkommen setzt sich wie folgt zusammen:
-a) das steuerpflichtige Gesamteinkommen;
-b) 10 % des steuerpflichtigen Gesamtvermögens;
-c) Unterhalts- und Verwaltungskosten für Grundstücke des Privatvermögens, soweit sie den Pauschalabzug von 20 % der entsprechenden Erträge übersteigen;
-d) Beiträge an anerkannte Formen der gebundenen Selbstvorsorge (Säule 3a);
-e) Einkaufsbeiträge an Einrichtungen der beruflichen Vorsorge;
-f) sämtliche Einkommen, die über das Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 2005 (BGSH) abgerechnet werden.
-4
-
-Für die Berechnung eines Gesamtsanpruchs werden die massgebenden Gesamteinkommen zusammengezählt.
-
-1Abgeändert (Abs. 2) durch StKB vom 30. August 2005.
-2Angefügt (Abs. 3 und 4) durch StKB vom 6. Dezember 2004 (Inkrafttreten: 1. Januar 2005). Abgeändert (Abs. 1 und 2) durch StKB vom 30. August 2005. Abgeändert (Abs. 1 - 3) durch StKB vom
-7. März 2006 (Inkrafttreten: 1. Januar 2006). Angefügt (Abs. 5) durch StKB vom 12. September 2006
-(Inkrafttreten: 1. Januar 2007). Angefügt (Abs. 3 lit. g) durch StKB vom 20. Oktober 2009. Abgeändert (Abs. 1, 3, 4 und 5) durch StKB vom 26. November 2013 (Inkrafttreten: 1. Januar 2014). Abgeändert durch StKB vom 28. Januar 2014 (Inkrafttreten: 1. Januar 2014). Abgeändert (Abs. 2, 4 und
-bis
-5) durch StKB vom 3. November 2015 (Inkrafttreten: 1. Januar 2016). Eingefügt (Abs. 1 und
-Abs. 6) und abgeändert (Abs. 5) durch StKB vom 1. Dezember 2015 (Inkrafttreten: 1. Januar 2016).
-
-Berechnung im
-Allgemeinen
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-
-832.501
-
-4
-
-5
-
-Die individuelle Prämienverbilligung für Kinder und junge Erwachsene wird auf die
-Hälfte der Richtprämien angehoben, sofern das massgebende Gesamteinkommen
-folgende Grenze nicht übersteigt:
-bei Personen, die einen Alleinanspruch haben
-Fr. 25‘000.–
-bei Personen, die zu zweit einen Gesamtanspruch haben
-Fr. 40‘000.–
-bei Personen, die zu dritt einen Gesamtanspruch haben
-Fr. 50‘000.–
-bei Personen, die mindestens zu viert einen
-Gesamtanspruch haben
-Fr. 60‘000.–
-6
-Die Prämienverbilligung wird ab einem Anspruch oder Gesamtanspruch von
-Fr. 100.– pro Jahr ausgerichtet.
-a)
-b)
-c)
-d)
-
-Art. 5a1
-Berechnung für
-junge Erwachsene
+<sup>2</sup> Ehegatten haben einen Gesamtanspruch auf Prämienverbilligung. Gleiches gilt für Alleinstehende und Konkubinatspaare, die mit mindestens einem Kind zusammenleben, für dessen Unterhalt sie aufkommen. \*
 
-1
-
-Bei jungen Erwachsenen wird die rechtskräftige definitive Steuerveranlagung des
-Vorjahres zum Anspruchsjahr abgewartet.
-2
-
-Liegt das massgebende Gesamteinkommen sowohl des Vorjahres als auch des
-Vorvorjahres zum Anspruchsjahr über Fr. 12‘000.–, wird die Prämienverbilligung auf
-der rechtskräftigen definitiven Steuerveranlagung des Vorvorjahres berechnet.
-3
-
-Liegt das massgebende Gesamteinkommen des Vorjahres, nicht aber jenes des
-Vorvorjahres über Fr. 12‘000.–, wird die Prämienverbilligung auf der Grundlage der
-rechtskräftigen definitiven Steuerveranlagung des Vorjahres berechnet.
-4
-
-Für die Berechnung des Gesamtanspruchs nach Art. 3 Abs. 3 wird die rechtskräftige definitive Steuerveranlagung des jungen Erwachsenen des Vorjahres zum Anspruchsjahr berücksichtigt. Dementsprechend wird ein allfälliger Gesamtanspruch
-für alle im Haushalt lebenden Personen erst nach Vorliegen der rechtskräftigen definitiven Steuerveranlagung des jungen Erwachsenen für das Vorjahr geprüft.
-Art. 62
-Sonderfälle
-
-1
-
-Für die Berechnung des Anspruchs von Personen, die an der Quelle besteuert
-werden, ist das der Quellensteuer zugrunde liegende auf ein Jahr umgerechnete
-Einkommen massgebend.
-2
-
-Bezüger von Ergänzungsleistungen zu einer AHV- oder IV-Rente erhalten die volle
-Durchschnittsprämie erstattet, Bezüger von Sozialhilfe die volle Richtprämie. Die
-
-1Eingefügt durch StKB vom 3. November 2015 (Inkrafttreten: 1. Januar 2016).
-2Ergänzt (Abs. 4) durch StKB vom 18. Februar 1997. Abgeändert (Abs. 4) durch StKB vom 28. Mai
-2002 (Inkrafttreten: 1. Juni 2002). Abgeändert (Abs. 3 und 4) durch StKB vom 30. August 2005. Abgeändert durch StKB vom 14. August 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert (Abs. 2)
-durch StKB vom 6. November 2007 (Inkrafttreten: 1. Januar 2008). Angefügt (Abs. 3 lit. g) durch
-StKB vom 20. Oktober 2009. Eingefügt (Abs. 5) durch StKB vom 28. Januar 2014 (Inkrafttreten:
-1. Januar 2014). Abgeändert durch StKB vom 16. Dezember 2014 (Inkrafttreten: 1. Januar 2015).
-Abgeändert (Abs. 6) durch StKB vom 3. November 2015 (Inkrafttreten: 1. Januar 2016).
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-5
-
-832.501
-
-Ausgleichskasse meldet der zuständigen Amtsstelle monatlich die Bezüger von
-Ergänzungsleistungen, das Sozialamt jährlich die Bezüger von Sozialhilfeleistungen.
-3
-
-Neuzuzüger aus dem Ausland, die nicht während des ganzen Kalenderjahres, für
-das die Prämienverbilligung bestimmt ist, der Versicherungspflicht für die Krankenpflegeversicherung unterliegen, haben Anrecht auf den Pro-Rata-Anteil des Prämienverbilligungsbeitrages.
-4
-
-Ausländer mit einer Aufenthaltsbewilligung, die weniger als 12 Monate gültig ist
-und die nicht aus einem unter Art. 65a KVG aufgeführten Staat stammen, sowie
-Personen mit einer Aufenthaltsbewilligung, gemäss welcher die Familienmitglieder
-oder Dritte vollständig für ihren Lebensunterhalt aufkommen, haben keinen Anspruch auf Prämienverbilligung.
-5
-
-Asylsuchende und vorläufig aufgenommene Personen ohne Flüchtlingsstatus haben keinen Anspruch auf Prämienverbilligung, solange sie Sozialhilfe beziehen oder
-in einer kantonalen Unterkunft wohnen.
-6
-
-Bei Personen mit einer Änderung des Zivilstandes im Vorjahr und bei Erwachsenen, deren massgebendes Gesamteinkommen im Vorvorjahr des Anspruchsjahres
-unter Fr. 12‘000.– lag, wird für die Ermittlung des massgebenden Gesamteinkommens auf die rechtskräftige definitive Steuerveranlagung für das Vorjahr gewartet
-und der Anspruch auf dieser Grundlage berechnet.
-Art. 6a1
-1
+<sup>3</sup> Junge Erwachsene zwischen 18 und 25 Jahren haben zusammen mit den Eltern oder einem Elternteil einen Gesamtanspruch auf Prämienverbilligung, wenn \*
 
-Für anspruchsberechtigte Personen mit Wohnsitz in einem Staat gemäss Art. 65a
-KVG wird das in der Schweiz erzielte quellenbesteuerte Einkommen für die Berechnung beigezogen.
+- a) sie bei den Eltern oder einem Elternteil wohnen,
+- b) sie ledig sind,
+- c) sie keine Kinder haben, für deren Unterhalt sie aufkommen und
+- d) ihr massgebendes Gesamteinkommen im Vorjahr zum Anspruchsjahr den Grenzwert von Fr. 12'000.-- nicht übersteigt.
 
-Personen nach
-Art. 65a KVG
+<sup>4</sup> Bezüglich der familiären und wirtschaftlichen Verhältnisse und des Wohnsitzes gilt als Stichtag der 1. Januar des Jahres, für welches die Prämienverbilligung beansprucht wird.
 
-2
+<sup>5</sup> Der Gesamtanspruch auf Prämienverbilligung wird im Verhältnis der Richtprämien auf die berechtigten Personen aufgeteilt.
 
-Es erfolgt eine Umrechnung auf die Kaufkraft des Wohnsitzstaates.
+###### Art. 3a \* Eingetragene Partnerschaft
 
-3
+<sup>1</sup> Die Stellung eingetragener Partner[^1] im Sinne des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni 2004 (Partnerschaftsgesetz; PartG) entspricht in diesem Beschluss derjenigen von Ehegatten.
 
-Die Standeskommission bestimmt die prozentuale Eigenleistung (Belastungsgrenze).
-4
+###### Art. 4 Anrechenbare Prämien
 
-Anspruchsberechtigte im Sinne dieses Artikels haben einen Antrag auf Prämienverbilligung mittels dem dafür vorgesehenen Formular zu stellen.
-III. Verfahren
-Art. 7
-Die zuständige Amtsstelle sorgt zusammen mit den Versicherern für eine angemessene Information der Bevölkerung über die Möglichkeit der Prämienverbilligung.
+<sup>1</sup> Anrechenbar für die Ermittlung des Anspruchs auf Prämienverbilligungsbeiträge sind die für das entsprechende Kalenderjahr festgelegten Richtprämien.
 
-1Eingefügt durch StKB vom 28. Mai 2002 (Inkrafttreten: 1. Juni 2002). Ergänzt (Abs. 4) durch StKB
-vom 3. Dezember 2002. Abgeändert (Abs. 1 und 4, Marginalie) durch StKB vom 30. August 2005.
+<sup>2</sup> Die Standeskommission legt die Richtprämien jährlich fest. Dabei orientiert sie sich an den Prämien für die obligatorische Krankenpflegeversicherung. \*
 
-Information
+###### Art. 5 \* Berechnung im Allgemeinen
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+<sup>1</sup> Die anrechenbaren Prämien werden verbilligt, soweit sie den von der Standeskommission im Anhang jährlich festzulegenden Prozentsatz der Summe übersteigen, die sich aus dem massgebenden Gesamteinkommen ergibt.
 
-832.501
+<sup>1<sup>bis</sup></sup> Die Prämienverbilligung wird höchstens in der Höhe der effektiven Prämienlast gewährt. \*
 
-6
+<sup>2</sup> Für die Ermittlung des massgebenden Gesamteinkommens wird die rechtskräftige definitive Steuerveranlagung im Kanton Appenzell I.Rh. des Vorvorjahres zum Anspruchsjahr beigezogen. Liegt diese am 31. März des Anspruchsjahres nicht vor, wird auf die letzte rechtskräftige definitive Steuerveranlagung abgestellt. Liegt auch eine solche nicht vor, wird mit der Berechnung gewartet, bis sie vorliegt. \*
 
-Art. 81
-Auskunfts- und
-Bescheinigungspflicht sowie
-Meldeprozess
+<sup>3</sup> Das massgebende Gesamteinkommen setzt sich wie folgt zusammen:
 
-1
+- a) das steuerpflichtige Gesamteinkommen;
+- b) 10% des steuerpflichtigen Gesamtvermögens;
+- c) Unterhalts- und Verwaltungskosten für Grundstücke des Privatvermögens, soweit sie den Pauschalabzug von 20% der entsprechenden Erträge übersteigen;
+- d) Beiträge an anerkannte Formen der gebundenen Selbstvorsorge (Säule 3a);
+- e) Einkaufsbeiträge an Einrichtungen der beruflichen Vorsorge;
+- f) sämtliche Einkommen, die über das Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 2005 (BGSH) abgerechnet werden.
 
-Personen, die Anspruch auf Prämienverbilligung erheben, ihre gesetzlichen oder
-bevollmächtigten Vertreter sowie die Versicherer haben den zuständigen Organen
-die nötigen Auskünfte wahrheitsgetreu zu erteilen, nötigenfalls zu belegen und eingetretene Änderungen umgehend mitzuteilen. Soweit erforderlich, haben sie Behörden und Institutionen zur Auskunftserteilung zu ermächtigen.
-2
+<sup>4</sup> Für die Berechnung eines Gesamtanspruchs werden die massgebenden Gesamteinkommen zusammengezählt. \*
 
-Die Verwaltungs- und Rechtspflegeorgane des Kantons und der Gemeinwesen, die
-Versicherer sowie Stellen oder Personen, die anspruchsberechtigte Personen unterstützen, haben den zuständigen Organen die erforderlichen Auskünfte kostenlos
-zu erteilen und die nötigen Unterlagen einzureichen.
-3
+<sup>5</sup> Die individuelle Prämienverbilligung für Kinder und junge Erwachsene wird auf die Hälfte der Richtprämien angehoben, sofern das massgebende Gesamteinkommen folgende Grenze nicht übersteigt: \*
 
-Die Versicherer haben ihren Versicherten im Kanton Appenzell I. Rh. die für die
-Prämienverbilligung erforderlichen Ausweise über die Prämien der gesetzlichen
-Krankenpflege-Grundversicherung kostenlos zuzustellen.
-4
+- a) bei Personen, die einen Alleinanspruch haben
+- b) bei Personen, die zu zweit einen Gesamtanspruch haben
+- c) bei Personen, die zu dritt einen Gesamtanspruch haben
+- d) bei Personen, die mindestens zu viert einen Gesamtanspruch haben
 
-Die Vollzugsstelle kann mit den Versicherern sämtliche für die Aufgabenerfüllung
-notwendigen Daten austauschen. Insbesondere ist die Durchführung zusätzlicher
-Meldeprozesse erlaubt.
-Art. 92
-Schweigepflicht
+<sup>6</sup> Die Prämienverbilligung wird ab einem Anspruch oder Gesamtanspruch von Fr. 100.-- pro Jahr ausgerichtet. \*
 
-Alle Personen, die mit dem Vollzug dieses Beschlusses betraut sind, haben über
-ihre Wahrnehmungen Verschwiegenheit zu bewahren. Art. 33 des Bundesgesetzes
-über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000
-(ATSG) ist sinngemäss anwendbar.
-Art. 103
+###### Art. 5a \* Berechnung für junge Erwachsene
 
-Anspruchsverfügung
+<sup>1</sup> Bei jungen Erwachsenen wird die rechtskräftige definitive Steuerveranlagung des Vorjahres zum Anspruchsjahr abgewartet.
 
-1
+<sup>2</sup> Liegt das massgebende Gesamteinkommen sowohl des Vorjahres als auch des Vorvorjahres zum Anspruchsjahr über Fr. 12'000.--, wird die Prämienverbilligung auf der rechtskräftigen definitiven Steuerveranlagung des Vorvorjahres berechnet.
 
-Personen, welche aufgrund des massgebenden Gesamteinkommens Anspruch auf
-Prämienverbilligung haben, stellt die zuständige Amtsstelle eine beschwerdefähige
-Verfügung zu, in welcher die Höhe des Prämienverbilligungsbeitrages festgestellt
-wird.
-2
+<sup>3</sup> Liegt das massgebende Gesamteinkommen des Vorjahres, nicht aber jenes des Vorvorjahres über Fr. 12'000.--, wird die Prämienverbilligung auf der Grundlage der rechtskräftigen definitiven Steuerveranlagung des Vorjahres berechnet.
 
-Anspruchsberechtigte, welche freiwillig auf den Prämienverbilligungsbeitrag ganz
-oder teilweise verzichten wollen, können dies der zuständigen Amtsstelle innert der
-gesetzten Beschwerdefrist ohne Begründung schriftlich mitteilen.
-3
+<sup>4</sup> Für die Berechnung des Gesamtanspruchs nach Art. 3 Abs. 3 wird die rechtskräftige definitive Steuerveranlagung des jungen Erwachsenen des Vorjahres zum Anspruchsjahr berücksichtigt. Dementsprechend wird ein allfälliger Gesamtanspruch für alle im Haushalt lebenden Personen erst nach Vorliegen der rechtskräftigen definitiven Steuerveranlagung des jungen Erwachsenen für das Vorjahr geprüft.
 
-Versicherte, die keine Verfügung erhalten haben und Anspruch auf Prämienverbilligung erheben, können den Erlass einer solchen bei der zuständigen Amtsstelle
-verlangen. Entsprechende Anträge sind schriftlich einzureichen und zu begründen.
+###### Art. 6 \* Sonderfälle
 
-1 Neuer Abs. 4 eingefügt durch StKB vom 26. November 2013 (Inkrafttreten: 1. Januar 2014).
-2Abgeändert durch StKB vom 30. August 2005.
-3Abgeändert durch StKB vom 14. August 2006 (Inkrafttreten: 1. Januar 2007).
+<sup>1</sup> Für die Berechnung des Anspruchs von Personen, die an der Quelle besteuert werden, ist das der Quellensteuer zugrundeliegende auf ein Jahr umgerechnete Einkommen massgebend. Bei quellenbesteuerten Personen mit einem ergänzend ordentlichen oder nachträglich ordentlichen Steuerverfahren gelten zusätzlich die Einkommens- und Vermögensverhältnisse gemäss entsprechender Steuerveranlagung.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-7
+<sup>2</sup> Bezüger von Ergänzungsleistungen zu einer AHV- oder IV-Rente erhalten die volle Durchschnittsprämie erstattet, Bezüger von Sozialhilfe die volle Richtprämie. Die Ausgleichskasse meldet der zuständigen Amtsstelle monatlich die Bezüger von Ergänzungsleistungen, das Sozialamt jährlich die Bezüger von Sozialhilfeleistungen.
 
-832.501
+<sup>3</sup> Neuzuzüger aus dem Ausland, die nicht während des ganzen Kalenderjahres, für das die Prämienverbilligung bestimmt ist, der Versicherungspflicht für die Krankenpflegeversicherung unterliegen, haben Anrecht auf den Pro-Rata-Anteil des Prämienverbilligungsbeitrages.
 
-Art. 111
-Die rechtskräftig zugesprochenen Prämienverbilligungsbeiträge werden den Versicherern gemäss Art. 65 KVG ausbezahlt und den Berechtigten von den Versicherern gutgeschrieben.
-Art. 11a2
+<sup>4</sup> Keinen Anspruch auf Prämienverbilligung haben:
 
-Auszahlung und
-Gutschrift
+- a) Angehörige eines nicht in Art. 65a KVG aufgeführten Staates, deren Aufenthaltsbewilligung weniger als 12 Monate gültig ist;
+- b) Personen, die ihren Mitwirkungspflichten der Steuergesetzgebung nicht nachgekommen sind und aus diesem Grund die wirtschaftlichen Verhältnisse nicht bekannt sind;
+- c) Personen, bei welchen Familienmitglieder oder Dritte vollständig für den Lebensunterhalt aufkommen. Ausgenommen bleiben Personen gemäss Art. 6 Abs. 2;
+- d) Asylsuchende und vorläufig aufgenommene Personen ohne Flüchtlingsstatus, solange sie Sozialhilfe beziehen oder in einer kantonalen Unterkunft wohnen.
 
-1
+<sup>5</sup> Bei Personen mit einer Änderung des Zivilstandes im Vorjahr und bei Erwachsenen, deren massgebendes Gesamteinkommen im Vorvorjahr des Anspruchsjahres unter Fr. 12'000.-- lag, wird für die Ermittlung des massgebenden Gesamteinkommens auf die rechtskräftige definitive Steuerveranlagung für das Vorjahr gewartet und der Anspruch auf dieser Grundlage berechnet.
 
-Provisorische
-Verfügung
+###### Art. 6a \* Personen nach Art. 65a KVG \*
 
-Personen, welche nachweisen können, dass sie für die Zeit bis zur definitiven Verfügung auf die Prämienverbilligung angewiesen sind, können beim Gesundheitsamt
-unter Einreichung der erforderlichen Unterlagen ein Gesuch um eine provisorische
-Verfügung stellen.
-2
+<sup>1</sup> Für anspruchsberechtigte Personen mit Wohnsitz in einem Staat gemäss Art. 65a KVG wird das in der Schweiz erzielte quellenbesteuerte Einkommen für die Berechnung beigezogen. \*
 
-Eine allfällige Differenz zur definitiven Verfügung wird rückwirkend verrechnet.
-Art. 12
+<sup>2</sup> Es erfolgt eine Umrechnung auf die Kaufkraft des Wohnsitzstaates.
 
-Leistungen nach diesem Beschluss sind nicht steuerpflichtig.
+<sup>3</sup> Die Standeskommission bestimmt die prozentuale Eigenleistung (Belastungsgrenze).
 
-Steuerbefreiung
+<sup>4</sup> Anspruchsberechtigte im Sinne dieses Artikels haben einen Antrag auf Prämienverbilligung mittels dem dafür vorgesehenen Formular zu stellen. \*
 
-Art. 12a3
-Art. 134
-1
+# III. Verfahren
 
-Zu Unrecht ausgerichtete Prämienverbilligungsbeiträge sind zurückzuerstatten.
+###### Art. 7 Information
 
-Rückerstattung
+<sup>1</sup> Die zuständige Amtsstelle sorgt zusammen mit den Versicherern für eine angemessene Information der Bevölkerung über die Möglichkeit der Prämienverbilligung.
 
-2
+###### Art. 8 Auskunfts- und Bescheinigungspflicht sowie Meldeprozess
 
-Die Bestimmungen von Art. 25 ATSG betreffend die Rückerstattung unrechtmässig
-bezogener Leistungen sind sinngemäss anwendbar.
-Art. 145
-Soweit dieser Beschluss keine Regelung enthält, finden die Bestimmungen des
-ATSG als ergänzendes Recht sinngemäss Anwendung.
-IV. Rechtspflege
-Art. 156
+<sup>1</sup> Personen, die Anspruch auf Prämienverbilligung erheben, ihre gesetzlichen oder bevollmächtigten Vertreter sowie die Versicherer haben den zuständigen Organen die nötigen Auskünfte wahrheitsgetreu zu erteilen, nötigenfalls zu belegen und eingetretene Änderungen umgehend mitzuteilen. Soweit erforderlich, haben sie Behörden und Institutionen zur Auskunftserteilung zu ermächtigen.
 
-1Abgeändert (Abs. 2) durch StKB vom 28. Mai 2002 (Inkrafttreten: 1. Juni 2002) und 10. Januar 2006
-(Inkrafttreten: 1. Januar 2006). Neue Fassung durch StKB vom 26. November 2013 (Inkrafttreten:
-1. Januar 2014).
-2 Eingefügt durch StKB vom 3. November 2015 (Inkrafttreten: 1. Januar 2016).
-3Eingefügt durch StKB vom 10. Januar 2006 (Inkrafttreten: 1. Januar 2006). Aufgehoben durch StKB
-vom 26. November 2013 (Inkrafttreten: 1. Januar 2014).
-4Abgeändert (Abs. 2) durch StKB vom 30. August 2005.
-5Abgeändert durch StKB vom 30. August 2005.
-6Abgeändert durch StKB vom 26. August 1997. Aufgehoben durch StKB vom 30. August 2005.
+<sup>2</sup> Die Verwaltungs- und Rechtspflegeorgane des Kantons und der Gemeinwesen, die Versicherer sowie Stellen oder Personen, die anspruchsberechtigte Personen unterstützen, haben den zuständigen Organen die erforderlichen Auskünfte kostenlos zu erteilen und die nötigen Unterlagen einzureichen.
 
-Ergänzendes
-Recht
+<sup>3</sup> Die Versicherer haben ihren Versicherten im Kanton Appenzell I.Rh. die für die Prämienverbilligung erforderlichen Ausweise über die Prämien der gesetzlichen Krankenpflege-Grundversicherung kostenlos zuzustellen.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+<sup>4</sup> Die Vollzugsstelle kann mit den Versicherern sämtliche für die Aufgabenerfüllung notwendigen Daten austauschen. Insbesondere ist die Durchführung zusätzlicher Meldeprozesse erlaubt. \*
 
-832.501
+###### Art. 9 \* Schweigepflicht
 
-8
+<sup>1</sup> Alle Personen, die mit dem Vollzug dieses Beschlusses betraut sind, haben über ihre Wahrnehmungen Verschwiegenheit zu bewahren. Art. 33 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 (ATSG) ist sinngemäss anwendbar.
 
-V. Schlussbestimmung
-Art. 161
-Inkrafttreten
+###### Art. 10 \* Anspruchsverfügung
 
-Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
+<sup>1</sup> Personen, welche aufgrund des massgebenden Gesamteinkommens Anspruch auf Prämienverbilligung haben, stellt die zuständige Amtsstelle eine beschwerdefähige Verfügung zu, in welcher die Höhe des Prämienverbilligungsbeitrages festgestellt wird.
 
-1Abgeändert durch StKB vom 30. August 2005.
+<sup>2</sup> Anspruchsberechtigte, welche freiwillig auf den Prämienverbilligungsbeitrag ganz oder teilweise verzichten wollen, können dies der zuständigen Amtsstelle innert der gesetzten Beschwerdefrist ohne Begründung schriftlich mitteilen.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-9
+<sup>3</sup> Versicherte, die keine Verfügung erhalten haben und Anspruch auf Prämienverbilligung erheben, können den Erlass einer solchen bei der zuständigen Amtsstelle verlangen. Entsprechende Anträge sind schriftlich einzureichen und zu begründen.
 
-832.501
+###### Art. 11 \* Auszahlung und Gutschrift
 
-Anhang1
-Für die Ermittlung des Prämienverbilligungsanspruchs im Jahre 2017 gilt:
-1.
+<sup>1</sup> Die rechtskräftig zugesprochenen Prämienverbilligungsbeiträge werden den Versicherern gemäss Art. 65 KVG ausbezahlt und den Berechtigten von den Versicherern gutgeschrieben.
 
-Die Richtprämien betragen für das Jahr 2017:
-- für Kinder (Jahrgang 1999 und jünger) Fr. 784.–
-- für junge Erwachsene (Jahrgang 1992 bis 1998) Fr. 3‘318.–
-- für Erwachsene (Jahrgang 1991 und älter) Fr. 3‘531.–
+###### Art. 11a \* Provisorische Verfügung
 
-2.
+<sup>1</sup> Personen, welche nachweisen können, dass sie für die Zeit bis zur definitiven Verfügung auf die Prämienverbilligung angewiesen sind, können beim Gesundheitsamt unter Einreichung der erforderlichen Unterlagen ein Gesuch um eine provisorische Verfügung stellen.
 
-Der eigene Prämienanteil der Versicherten (Selbstbehalt) wird wie folgt festgelegt:
-- 9 % bei einem massgebenden Gesamteinkommen unter Fr. 40'000.–;
-- 14 % bei einem massgebenden Gesamteinkommen von Fr. 80'000.– und
-darüber;
-- dazwischen steigt der Selbstbehalt schrittweise um 0.125 % pro Fr. 1'000.–
-von 9 % auf 14 %.
+<sup>2</sup> Eine allfällige Differenz zur definitiven Verfügung wird rückwirkend verrechnet.
 
-1Abgeändert durch StKB vom 18. Februar 1997, 18. November 1997, 15. Dezember 1998, 3. Dezember 1999, 21. November 2000, 4. Dezember 2001, 3. Dezember 2002, 16. Dezember 2003,
-6. Dezember 2004, 30. August 2005 (Einleitungssatz), 7. März 2006 und 19. Dezember 2006,
-6. November 2007, 18. November 2008, 17. November 2009, 16. November 2010, 28. Februar
-2012, 4. Dezember 2012, 26. November 2013, 28. Januar 2014, 16. Dezember 2014, 24. März 2015
-und 3. November 2015. Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar
-2017).
+###### Art. 12 Steuerbefreiung
+
+<sup>1</sup> Leistungen nach diesem Beschluss sind nicht steuerpflichtig.
+
+###### Art. 12a \* …
+
+###### Art. 13 Rückerstattung
+
+<sup>1</sup> Zu Unrecht ausgerichtete Prämienverbilligungsbeiträge sind zurückzuerstatten.
+
+<sup>2</sup> Die Bestimmungen von Art. 25 ATSG betreffend die Rückerstattung unrechtmässig bezogener Leistungen sind sinngemäss anwendbar. \*
+
+###### Art. 14 \* Ergänzendes Recht
+
+<sup>1</sup> Soweit dieser Beschluss keine Regelung enthält, finden die Bestimmungen des ATSG als ergänzendes Recht sinngemäss Anwendung.
+
+# IV. Rechtspflege
+
+###### Art. 15 \* …
+
+# V. Schlussbestimmung
+
+###### Art. 16 \* Inkrafttreten
+
+<sup>1</sup> Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
+
+# A1. Anhang
+
+###### Art. A1-1 \*
+
+<sup>1</sup> Für die Ermittlung des Prämienverbilligungsanspruchs im Jahre 2018 gilt:
+
+- 1. Die Richtprämien betragen für das Jahr 2018:
+  -  für Kinder (Jahrgang 2000 und jünger): Fr. 798.--
+  -  für junge Erwachsene (Jahrgang 1993 bis 1999): Fr. 3'447.--
+  -  für Erwachsene (Jahrgang 1992 und älter): Fr. 3'622.--
+- 2. Der eigene Prämienanteil der Versicherten (Selbstbehalt) wird wie folgt festgelegt:
+  -  9% bei einem massgebenden Gesamteinkommen unter Fr. 40'000.--;
+  -  14% bei einem massgebenden Gesamteinkommen von Fr. 80'000.-- und darüber;
+  -  dazwischen steigt der Selbstbehalt schrittweise um 0.125% pro Fr. 1'000.-- von 9% auf 14%.
+
+cGS -
+
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 02.04.1996 | 02.04.1996 | Erlass | Erstfassung | - |
+| 18.02.1997 | 18.02.1997 | Art. 6 | geändert | - |
+| 18.02.1997 | 18.02.1997 | Art. A1-1 | geändert | - |
+| 26.08.1997 | 26.08.1997 | Art. 15 | geändert | - |
+| 18.11.1997 | 18.11.1997 | Art. A1-1 | geändert | - |
+| 15.12.1998 | 15.12.1998 | Art. A1-1 | geändert | - |
+| 03.12.1999 | 03.12.1999 | Art. A1-1 | geändert | - |
+| 21.11.2000 | 21.11.2000 | Art. A1-1 | geändert | - |
+| 04.12.2001 | 04.12.2001 | Art. A1-1 | geändert | - |
+| 28.05.2002 | 01.06.2002 | Art. 3 | geändert | - |
+| 28.05.2002 | 01.06.2002 | Art. 6 | geändert | - |
+| 28.05.2002 | 01.06.2002 | Art. 6a | eingefügt | - |
+| 28.05.2002 | 01.06.2002 | Art. 11 | geändert | - |
+| 03.12.2002 | 03.12.2002 | Art. 6a Abs. 4 | eingefügt | - |
+| 03.12.2002 | 03.12.2002 | Art. A1-1 | geändert | - |
+| 16.12.2003 | 16.12.2003 | Art. A1-1 | geändert | - |
+| 06.12.2004 | 01.01.2005 | Art. 3 | geändert | - |
+| 06.12.2004 | 01.01.2005 | Art. 5 | geändert | - |
+| 06.12.2004 | 06.12.2004 | Art. A1-1 | geändert | - |
+| 30.08.2005 | 30.08.2005 | Ingress | geändert | - |
+| 30.08.2005 | 30.08.2005 | Art. 2 | geändert | - |
+| 30.08.2005 | 30.08.2005 | Art. 3 | geändert | - |
+| 30.08.2005 | 30.08.2005 | Art. 4 Abs. 2 | geändert | - |
+| 30.08.2005 | 30.08.2005 | Art. 5 | geändert | - |
+| 30.08.2005 | 30.08.2005 | Art. 6 | geändert | - |
+| 30.08.2005 | 30.08.2005 | Art. 6a | Titel geändert | - |
+| 30.08.2005 | 30.08.2005 | Art. 6a Abs. 1 | geändert | - |
+| 30.08.2005 | 30.08.2005 | Art. 6a Abs. 4 | geändert | - |
+| 30.08.2005 | 30.08.2005 | Art. 9 | geändert | - |
+| 30.08.2005 | 30.08.2005 | Art. 13 Abs. 2 | geändert | - |
+| 30.08.2005 | 30.08.2005 | Art. 14 | geändert | - |
+| 30.08.2005 | 30.08.2005 | Art. 15 | aufgehoben | - |
+| 30.08.2005 | 30.08.2005 | Art. 16 | geändert | - |
+| 30.08.2005 | 30.08.2005 | Art. A1-1 | geändert | - |
+| 10.01.2006 | 01.01.2006 | Art. 11 | geändert | - |
+| 10.01.2006 | 01.01.2006 | Art. 12a | eingefügt | - |
+| 07.03.2006 | 01.01.2006 | Art. 3 | geändert | - |
+| 07.03.2006 | 01.01.2006 | Art. 5 | geändert | - |
+| 07.03.2006 | 07.03.2006 | Art. A1-1 | geändert | - |
+| 14.08.2006 | 01.01.2007 | Art. 6 | geändert | - |
+| 14.08.2006 | 01.01.2007 | Art. 10 | geändert | - |
+| 12.09.2006 | 01.01.2007 | Art. 3a | eingefügt | - |
+| 12.09.2006 | 01.01.2007 | Art. 5 | geändert | - |
+| 19.12.2006 | 19.12.2006 | Art. A1-1 | geändert | - |
+| 06.11.2007 | 01.01.2008 | Art. 6 | geändert | - |
+| 06.11.2007 | 06.11.2007 | Art. A1-1 | geändert | - |
+| 18.11.2008 | 18.11.2008 | Art. A1-1 | geändert | - |
+| 03.02.2009 | 01.01.2009 | Art. 3 | geändert | - |
+| 20.10.2009 | 20.10.2009 | Art. 5 | geändert | - |
+| 20.10.2009 | 20.10.2009 | Art. 6 | geändert | - |
+| 17.11.2009 | 17.11.2009 | Art. A1-1 | geändert | - |
+| 16.11.2010 | 16.11.2010 | Art. A1-1 | geändert | - |
+| 28.02.2012 | 28.02.2012 | Art. A1-1 | geändert | - |
+| 04.12.2012 | 04.12.2012 | Art. A1-1 | geändert | - |
+| 26.11.2013 | 01.01.2014 | Art. 3 | geändert | - |
+| 26.11.2013 | 01.01.2014 | Art. 5 | geändert | - |
+| 26.11.2013 | 01.01.2014 | Art. 8 Abs. 4 | eingefügt | - |
+| 26.11.2013 | 01.01.2014 | Art. 11 | geändert | - |
+| 26.11.2013 | 01.01.2014 | Art. 12a | aufgehoben | - |
+| 26.11.2013 | 26.11.2013 | Art. A1-1 | geändert | - |
+| 28.01.2014 | 01.01.2014 | Art. 3 | geändert | - |
+| 28.01.2014 | 01.01.2014 | Art. 5 | geändert | - |
+| 28.01.2014 | 01.01.2014 | Art. 6 | geändert | - |
+| 28.01.2014 | 28.01.2014 | Art. A1-1 | geändert | - |
+| 16.12.2014 | 01.01.2015 | Art. 3 | geändert | - |
+| 16.12.2014 | 01.01.2015 | Art. 6 | geändert | - |
+| 16.12.2014 | 16.12.2014 | Art. A1-1 | geändert | - |
+| 24.03.2015 | 24.03.2015 | Art. A1-1 | geändert | - |
+| 03.11.2015 | 01.01.2016 | Art. 3 Abs. 2 | geändert | - |
+| 03.11.2015 | 01.01.2016 | Art. 3 Abs. 3 | geändert | - |
+| 03.11.2015 | 01.01.2016 | Art. 5 Abs. 2 | geändert | - |
+| 03.11.2015 | 01.01.2016 | Art. 5 Abs. 4 | geändert | - |
+| 03.11.2015 | 01.01.2016 | Art. 5 Abs. 5 | geändert | - |
+| 03.11.2015 | 01.01.2016 | Art. 5a | eingefügt | - |
+| 03.11.2015 | 01.01.2016 | Art. 11a | eingefügt | - |
+| 03.11.2015 | 03.11.2015 | Art. A1-1 | geändert | - |
+| 01.12.2015 | 01.01.2016 | Art. 5 Abs. 1<sup>bis</sup> | eingefügt | - |
+| 01.12.2015 | 01.01.2016 | Art. 5 Abs. 5 | geändert | - |
+| 01.12.2015 | 01.01.2016 | Art. 5 Abs. 6 | eingefügt | - |
+| 06.12.2016 | 01.01.2017 | Art. A1-1 | geändert | - |
+| 21.11.2017 | 01.01.2018 | Art. A1-1 | geändert | - |
+| 08.05.2018 | 01.01.2018 | Art. 6 | geändert | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 02.04.1996 | 02.04.1996 | Erstfassung | - |
+| Ingress | 30.08.2005 | 30.08.2005 | geändert | - |
+| Art. 2 | 30.08.2005 | 30.08.2005 | geändert | - |
+| Art. 3 | 28.05.2002 | 01.06.2002 | geändert | - |
+| Art. 3 | 06.12.2004 | 01.01.2005 | geändert | - |
+| Art. 3 | 30.08.2005 | 30.08.2005 | geändert | - |
+| Art. 3 | 07.03.2006 | 01.01.2006 | geändert | - |
+| Art. 3 | 03.02.2009 | 01.01.2009 | geändert | - |
+| Art. 3 | 26.11.2013 | 01.01.2014 | geändert | - |
+| Art. 3 | 28.01.2014 | 01.01.2014 | geändert | - |
+| Art. 3 | 16.12.2014 | 01.01.2015 | geändert | - |
+| Art. 3 Abs. 2 | 03.11.2015 | 01.01.2016 | geändert | - |
+| Art. 3 Abs. 3 | 03.11.2015 | 01.01.2016 | geändert | - |
+| Art. 3a | 12.09.2006 | 01.01.2007 | eingefügt | - |
+| Art. 4 Abs. 2 | 30.08.2005 | 30.08.2005 | geändert | - |
+| Art. 5 | 06.12.2004 | 01.01.2005 | geändert | - |
+| Art. 5 | 30.08.2005 | 30.08.2005 | geändert | - |
+| Art. 5 | 07.03.2006 | 01.01.2006 | geändert | - |
+| Art. 5 | 12.09.2006 | 01.01.2007 | geändert | - |
+| Art. 5 | 20.10.2009 | 20.10.2009 | geändert | - |
+| Art. 5 | 26.11.2013 | 01.01.2014 | geändert | - |
+| Art. 5 | 28.01.2014 | 01.01.2014 | geändert | - |
+| Art. 5 Abs. 1<sup>bis</sup> | 01.12.2015 | 01.01.2016 | eingefügt | - |
+| Art. 5 Abs. 2 | 03.11.2015 | 01.01.2016 | geändert | - |
+| Art. 5 Abs. 4 | 03.11.2015 | 01.01.2016 | geändert | - |
+| Art. 5 Abs. 5 | 03.11.2015 | 01.01.2016 | geändert | - |
+| Art. 5 Abs. 5 | 01.12.2015 | 01.01.2016 | geändert | - |
+| Art. 5 Abs. 6 | 01.12.2015 | 01.01.2016 | eingefügt | - |
+| Art. 5a | 03.11.2015 | 01.01.2016 | eingefügt | - |
+| Art. 6 | 18.02.1997 | 18.02.1997 | geändert | - |
+| Art. 6 | 28.05.2002 | 01.06.2002 | geändert | - |
+| Art. 6 | 30.08.2005 | 30.08.2005 | geändert | - |
+| Art. 6 | 14.08.2006 | 01.01.2007 | geändert | - |
+| Art. 6 | 06.11.2007 | 01.01.2008 | geändert | - |
+| Art. 6 | 20.10.2009 | 20.10.2009 | geändert | - |
+| Art. 6 | 28.01.2014 | 01.01.2014 | geändert | - |
+| Art. 6 | 16.12.2014 | 01.01.2015 | geändert | - |
+| Art. 6 | 08.05.2018 | 01.01.2018 | geändert | - |
+| Art. 6a | 28.05.2002 | 01.06.2002 | eingefügt | - |
+| Art. 6a | 30.08.2005 | 30.08.2005 | Titel geändert | - |
+| Art. 6a Abs. 1 | 30.08.2005 | 30.08.2005 | geändert | - |
+| Art. 6a Abs. 4 | 03.12.2002 | 03.12.2002 | eingefügt | - |
+| Art. 6a Abs. 4 | 30.08.2005 | 30.08.2005 | geändert | - |
+| Art. 8 Abs. 4 | 26.11.2013 | 01.01.2014 | eingefügt | - |
+| Art. 9 | 30.08.2005 | 30.08.2005 | geändert | - |
+| Art. 10 | 14.08.2006 | 01.01.2007 | geändert | - |
+| Art. 11 | 28.05.2002 | 01.06.2002 | geändert | - |
+| Art. 11 | 10.01.2006 | 01.01.2006 | geändert | - |
+| Art. 11 | 26.11.2013 | 01.01.2014 | geändert | - |
+| Art. 11a | 03.11.2015 | 01.01.2016 | eingefügt | - |
+| Art. 12a | 10.01.2006 | 01.01.2006 | eingefügt | - |
+| Art. 12a | 26.11.2013 | 01.01.2014 | aufgehoben | - |
+| Art. 13 Abs. 2 | 30.08.2005 | 30.08.2005 | geändert | - |
+| Art. 14 | 30.08.2005 | 30.08.2005 | geändert | - |
+| Art. 15 | 26.08.1997 | 26.08.1997 | geändert | - |
+| Art. 15 | 30.08.2005 | 30.08.2005 | aufgehoben | - |
+| Art. 16 | 30.08.2005 | 30.08.2005 | geändert | - |
+| Art. A1-1 | 18.02.1997 | 18.02.1997 | geändert | - |
+| Art. A1-1 | 18.11.1997 | 18.11.1997 | geändert | - |
+| Art. A1-1 | 15.12.1998 | 15.12.1998 | geändert | - |
+| Art. A1-1 | 03.12.1999 | 03.12.1999 | geändert | - |
+| Art. A1-1 | 21.11.2000 | 21.11.2000 | geändert | - |
+| Art. A1-1 | 04.12.2001 | 04.12.2001 | geändert | - |
+| Art. A1-1 | 03.12.2002 | 03.12.2002 | geändert | - |
+| Art. A1-1 | 16.12.2003 | 16.12.2003 | geändert | - |
+| Art. A1-1 | 06.12.2004 | 06.12.2004 | geändert | - |
+| Art. A1-1 | 30.08.2005 | 30.08.2005 | geändert | - |
+| Art. A1-1 | 07.03.2006 | 07.03.2006 | geändert | - |
+| Art. A1-1 | 19.12.2006 | 19.12.2006 | geändert | - |
+| Art. A1-1 | 06.11.2007 | 06.11.2007 | geändert | - |
+| Art. A1-1 | 18.11.2008 | 18.11.2008 | geändert | - |
+| Art. A1-1 | 17.11.2009 | 17.11.2009 | geändert | - |
+| Art. A1-1 | 16.11.2010 | 16.11.2010 | geändert | - |
+| Art. A1-1 | 28.02.2012 | 28.02.2012 | geändert | - |
+| Art. A1-1 | 04.12.2012 | 04.12.2012 | geändert | - |
+| Art. A1-1 | 26.11.2013 | 26.11.2013 | geändert | - |
+| Art. A1-1 | 28.01.2014 | 28.01.2014 | geändert | - |
+| Art. A1-1 | 16.12.2014 | 16.12.2014 | geändert | - |
+| Art. A1-1 | 24.03.2015 | 24.03.2015 | geändert | - |
+| Art. A1-1 | 03.11.2015 | 03.11.2015 | geändert | - |
+| Art. A1-1 | 06.12.2016 | 01.01.2017 | geändert | - |
+| Art. A1-1 | 21.11.2017 | 01.01.2018 | geändert | - |
+
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
