@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "925.161"
 title: "Verordnung über den Entschädigungsfonds für Tierverluste"
 lang: "de"
-version: "2012-10-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/925.161/versions/1046/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/925.161/versions/1752/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20970"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Entschädigungsfonds für Tierverluste[^1]
 
-Vom 22. September 1998 (Stand 1. Oktober 2012)
+Vom 22. September 1998 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -83,7 +83,7 @@ Die Entschädigungsansätze richten sich nach § 4.
 
 <sup>1</sup> Entschädigungsgesuche sind an den Kantonstierarzt zu richten.
 
-<sup>2</sup> Der Wert des Tieres wird aufgrund der eidgenössischen Richtlinien durch die Viehschätzungskommission bzw. bei Einzeltieren durch den Kommissionspräsidenten zusammen mit dem Kantonstierarzt festgelegt. Bei einer speziellen Tiergattung kann die Gesundheitsdirektion hier für bestimmte Fachexperten mit der Schätzung beauftragen. \*
+<sup>2</sup> Der Wert des Tieres wird aufgrund der eidgenössischen Richtlinien durch die Viehschätzungskommission bzw. bei Einzeltieren durch den Kommissionspräsidenten zusammen mit dem Kantonstierarzt festgelegt. Bei einer speziellen Tiergattung kann die Gesundheitsdirektion hier für bestimmte Fachexperten mit der Schätzung beauftragen.[^7] \*
 
 <sup>3</sup> Die Gesundheitsdirektion erlässt die Entschädigungsverfügung aufgrund des Berichts und Antrags der nach Abs. 2 zuständigen Stellen. \*
 
@@ -97,11 +97,11 @@ Die Entschädigungsansätze richten sich nach § 4.
 
 <sup>1</sup> Gegen die Entschädigungsverfügung der Gesundheitsdirektion kann innert 20 Tagen seit der Mitteilung bei der Gesundheitsdirektion schriftlich Einsprache erhoben werden. \*
 
-<sup>2</sup> Im Übrigen richtet sich das Verfahren nach den Vorschriften des Gesetzes über den Rechtsschutz in Verwaltungssachen[^7].
+<sup>2</sup> Im Übrigen richtet sich das Verfahren nach den Vorschriften des Gesetzes über den Rechtsschutz in Verwaltungssachen[^8].
 
 ###### § 8 Schlussbestimmungen
 
-<sup>1</sup> Die Verordnung über den Tierseuchenfonds vom 30. Mai 1989[^8] ist aufgehoben.
+<sup>1</sup> Die Verordnung über den Tierseuchenfonds vom 30. Mai 1989[^9] ist aufgehoben.
 
 <sup>2</sup> Diese Verordnung tritt am 1. Oktober 1998 in Kraft.
 
@@ -120,6 +120,7 @@ GS 26, 115
 | 22.12.1998 | 01.01.1999 | § 5 Abs. 3 | geändert | GS 26, 191 |
 | 22.12.1998 | 01.01.1999 | § 7 Abs. 1 | geändert | GS 26, 191 |
 | 18.09.2012 | 01.10.2012 | § 4a | eingefügt | GS 31, 621 |
+| 28.11.2017 | 01.01.2018 | § 5 Abs. 2 | geändert | GS 2017/075 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -132,6 +133,7 @@ GS 26, 115
 | § 3 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 4a | 18.09.2012 | 01.10.2012 | eingefügt | GS 31, 621 |
 | § 5 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 5 Abs. 2 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 5 Abs. 3 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 7 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 
@@ -141,5 +143,6 @@ GS 26, 115
 [^4]: SR 916.40
 [^5]: SR 916.401
 [^6]: SR 916.40
-[^7]: BGS 162.1
-[^8]: GS 23, 331
+[^7]: Delegation an die Gesundheitsdirektion für die Wahl der Viehschätzungskommission (§ 12 Abs. 1 Ziff. 4 Bst. b der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^8]: BGS 162.1
+[^9]: GS 23, 331
