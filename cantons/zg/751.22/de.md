@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.22"
 title: "Gesetz über die Steuern im Strassenverkehr"
 lang: "de"
-version: "1999-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/751.22/versions/804/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/751.22/versions/1683/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20647"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Gesetz<br>über die Steuern im Strassenverkehr
 
-Vom 30. Oktober 1986 (Stand 1. Januar 1999)
+Vom 30. Oktober 1986 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 41 Bst. b der Kantonsverfassung[^1] sowie auf Art. 105 des Bundesgesetzes über den Strassenverkehr (SVG)[^2],
+gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^1] sowie auf Art. 105 des Bundesgesetzes über den Strassenverkehr (SVG)[^2], \*
 
 beschliesst:
 
@@ -28,6 +28,16 @@ beschliesst:
 <sup>1</sup> Dieses Gesetz regelt die Strassenverkehrssteuern.
 
 <sup>2</sup> Die Gebühren im Motorfahrzeug- und Fahrradverkehr werden vom Regierungsrat festgelegt.
+
+###### § 1a \* Abtretung und Versteigerung von Kontrollschildnummern
+
+<sup>1</sup> Das Strassenverkehrsamt kann Kontrollschildnummern versteigern.
+
+<sup>2</sup> Fahrzeughaltende können die ihnen zugeteilte Kontrollschildnummer unentgeltlich oder entgeltlich an andere Fahrzeughaltende abtreten.
+
+<sup>3</sup> Der Regierungsrat legt die Modalitäten und das Verfahren der Abtretung und der Versteigerung von Kontrollschildnummern fest.
+
+<sup>4</sup> Der Ertrag aus der Abtretung und Versteigerung von Kontrollschildnummern dient nicht der Spezialfinanzierung der Baukosten für die Kantonsstrassen und ist von der Berechnung des Nettoertrags aus Steuern und Gebühren des Motorfahrzeug- und Mofaverkehrs ausgenommen[^3].
 
 ###### § 2 Steuerobjekt
 
@@ -140,13 +150,13 @@ beschliesst:
 
 <sup>2</sup> Gegen Entscheide des Regierungsrates kann innert 30 Tagen seit Mitteilung beim Verwaltungsgericht Verwaltungsgerichtsbeschwerde erhoben werden.
 
-<sup>3</sup> Das Verfahren richtet sich nach den Vorschriften des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)[^3].
+<sup>3</sup> Das Verfahren richtet sich nach den Vorschriften des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)[^4].
 
 # 4. Schlussbestimmungen
 
 ###### § 19 Änderung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle mit ihm in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere der Kantonsratsbeschluss über die Steuern und Gebühren im Motorfahrzeug- und Fahrradverkehr vom 25. Mai 1961[^4]. Vorbehalten bleibt der Kantonsratsbeschluss betreffend Steuerbefreiung von Katalysatorfahrzeugen vom 28. Februar 1985[^5].
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle mit ihm in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere der Kantonsratsbeschluss über die Steuern und Gebühren im Motorfahrzeug- und Fahrradverkehr vom 25. Mai 1961[^5]. Vorbehalten bleibt der Kantonsratsbeschluss betreffend Steuerbefreiung von Katalysatorfahrzeugen vom 28. Februar 1985[^6].
 
 ###### § 20 Inkrafttreten
 
@@ -163,17 +173,22 @@ GS 22, 835
 | 30.10.1986 | 01.01.1987 | Erlass | Erstfassung | GS 22, 835 |
 | 22.12.1998 | 01.01.1999 | § 5 Abs. 2 | geändert | GS 26, 191 |
 | 22.12.1998 | 01.01.1999 | § 18 Abs. 1 | geändert | GS 26, 191 |
+| 31.08.2017 | 01.01.2018 | Ingress | geändert | GS 2017/061 |
+| 31.08.2017 | 01.01.2018 | § 1a | eingefügt | GS 2017/061 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.10.1986 | 01.01.1987 | Erstfassung | GS 22, 835 |
+| Ingress | 31.08.2017 | 01.01.2018 | geändert | GS 2017/061 |
+| § 1a | 31.08.2017 | 01.01.2018 | eingefügt | GS 2017/061 |
 | § 5 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 18 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 
 [^1]: BGS 111.1
 [^2]: SR 741.01
-[^3]: BGS 162.1
-[^4]: GS 18, 193
-[^5]: GS 22, 647; dieser Beschluss galt bis 31. Dez. 1989.
+[^3]: § 35 GSW
+[^4]: BGS 162.1
+[^5]: GS 18, 193
+[^6]: GS 22, 647; dieser Beschluss galt bis 31. Dez. 1989.
