@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "212.223.3"
 title: "Gebührenreglement der Bernischen BVG- und Stiftungsaufsicht"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/133281/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/133285/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23744"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Règlement
 fixant les émoluments de l'Autorité bernoise de surveillance des
 institutions de prévoyance et des fondations (REmo ABSPF)
-du 20.08.2014 (état au 01.01.2017)
+du 20.08.2014 (état au 01.01.2018)
 
 Le conseil de surveillance de l'Autorité bernoise de surveillance des institutions
 de prévoyance et des fondations,
@@ -276,6 +276,26 @@ compensation pour allocations familiales. *
 
 212.223.3
 
+3.5 Remboursement de l'excédent de l'émolument *
+Art. 11a *
+1
+Lorsque le montant des revenus de l’émolument excède les charges annuelles de l’ABSPF de plus de cinq pour cent suite à une alimentation ou une
+dissolution partielle du fonds de réserve au sens de l’article 17 LABSPF,
+l’ABSPF rembourse aux institutions placées sous sa surveillance au moins la
+part de l'excédent de l'émolument dépassant ce pourcentage.
+2
+
+Lorsque l’excédent au sens de l’alinéa 1 est de cinq pour cent ou moins,
+l’ABSPF peut le rembourser, en totalité ou en partie, aux institutions placées
+sous sa surveillance.
+3
+
+L’ABSPF procède au remboursement en répartissant l’excédent entre les institutions placées sous sa surveillance proportionnellement à l’émolument de
+base perçu.
+4
+
+Elle déduit le montant du remboursement de la facture du prochain émolument annuel de base.
+
 4 Taxe de haute surveillance
 Art. 12
 1
@@ -297,6 +317,11 @@ L'émolument de base applicable pour 2015 se détermine sur la base du règlemen
 
 L'émolument de base applicable pour 2012, 2013 et 2014 se détermine sur la
 base du règlement fixant les émoluments en vigueur durant ces années.
+
+212.223.3
+
+6
+
 Art. 14
 Abrogation d'un acte législatif
 1
@@ -317,19 +342,12 @@ Art. A1-1
 
 1.
 
+2.
+
 Tarifs applicables à toutes les institutions surveillées
 1.1 1er Rappel concernant la présentation de documents (en particulier
 du rapport annuel, d'éléments du rapport annuel ou autres): CHF
 100
-
-212.223.3
-
-2.
-
-3.
-
-6
-
 1.2 2e Rappel concernant la présentation de documents (en particulier
 du rapport annuel, d'éléments du rapport annuel ou autres) sous
 commination de mesures relevant du droit de la surveillance: CHF
@@ -349,6 +367,13 @@ modifications: CHF 300 à 10'000
 2.5 Fusion, dissolution ou liquidation totale: CHF 900 à 30'000
 2.6 Liquidation partielle: CHF 900 à 20'000
 2.7 Commination ou prise de mesures relevant du droit de la surveillance: CHF 450 à 30'000
+
+7
+
+212.223.3
+
+3.
+
 Barème cadre applicable aux fondations classiques
 3.1 Prise en charge de la surveillance d'une fondation (y compris l'examen de l'acte de fondation) ou taxes de surveillance: CHF 900 à
 3000
@@ -360,13 +385,6 @@ approbation des modifications d'un acte de fondation: CHF 600 à
 3.5 Commination ou prise de mesures relevant du droit de la surveillance: CHF 450 à 3000
 3.6 Dispense de l'obligation de désigner un organe de révision: CHF 200
 à 1000
-
-7
-
-212.223.3
-
-4.
-
 Barème cadre applicable aux caisses de compensation pour allocations
 familiales
 4.1 Reconnaissance d'une caisse de compensation pour allocations familiales (y compris l'examen des statuts et des règlements): CHF
@@ -376,6 +394,8 @@ familiales
 4.3 Examen préalable ou examen d'un statut/ règlement ou de ses modifications: CHF 360 à 3000
 4.4 Fusion ou dissolution: CHF 540 à 3000
 4.5 Commination ou prise de mesures relevant du droit de la surveillance: CHF 450 à 3000
+
+4.
 
 T1 Dispositions transitoires de la modification du 15.11.2016 *
 Art. T1-1 *
@@ -398,14 +418,14 @@ le président: Gerber
 Tableau des modifications par date de décision
 Décision
 20.08.2014
+23.08.2016
+23.08.2016
 15.11.2016
 
 Entrée en vigueur
 01.01.2015
-01.01.2017
-
-15.11.2016
-
+01.01.2018
+01.01.2018
 01.01.2017
 
 15.11.2016
@@ -443,6 +463,8 @@ Modification
 Référence ROB
 
 Texte législatif
+Titre 3.5
+Art. 11a
 Art. 8 al. 1, Tableau, "jusqu'à
 100'000" / "CHF"
 Art. 8 al. 1, Tableau, "de
@@ -472,14 +494,15 @@ Art. 8 al. 1, Tableau, "de
 50'000'001 à
 100'000'000" /
 "CHF"
-Art. 8 al. 1, Tableau, "de
-100'000'001 à
-250'000'000"
 
 première version
+introduit
+introduit
 modifié
 
 14-91
+17-052
+17-052
 16-087
 
 modifié
@@ -507,10 +530,6 @@ modifié
 16-087
 
 modifié
-
-16-087
-
-renommé
 
 16-087
 
@@ -568,6 +587,9 @@ Référence ROB
 
 Art. 8 al. 1, Tableau, "de
 100'000'001 à
+250'000'000"
+Art. 8 al. 1, Tableau, "de
+100'000'001 à
 250'000'000" /
 "CHF"
 Art. 8 al. 1, Tableau, "de
@@ -598,13 +620,6 @@ Art. 8 al. 1, Tableau, "de
 5'000'000'001 à
 10'000'000'000" /
 "CHF"
-Art. 8 al. 1, Tableau, "de
-10'000'000'001 à
-15'000'000'000"
-
-modifié
-
-16-087
 
 renommé
 
@@ -639,6 +654,10 @@ modifié
 16-087
 
 renommé
+
+16-087
+
+modifié
 
 16-087
 
@@ -696,6 +715,9 @@ Référence ROB
 
 Art. 8 al. 1, Tableau, "de
 10'000'000'001 à
+15'000'000'000"
+Art. 8 al. 1, Tableau, "de
+10'000'000'001 à
 15'000'000'000" /
 "CHF"
 Art. 8 al. 1, Tableau, "de
@@ -725,20 +747,16 @@ Art. 10 al. 1, Tableau, "de
 500'001 à
 1'000'000" /
 "CHF"
-Art. 10 al. 1, Tableau, "de
-1'000'001 à
-5'000'000" /
-"CHF"
-
-modifié
-
-16-087
 
 renommé
 
 16-087
 
 modifié
+
+16-087
+
+renommé
 
 16-087
 
@@ -797,6 +815,10 @@ Entrée en vigueur
 01.01.2017
 
 15.11.2016
+
+01.01.2017
+
+15.11.2016
 15.11.2016
 15.11.2016
 
@@ -810,6 +832,10 @@ Modification
 
 Référence ROB
 
+Art. 10 al. 1, Tableau, "de
+1'000'001 à
+5'000'000" /
+"CHF"
 Art. 10 al. 1, Tableau, "de
 5'000'001 à
 10'000'000" /
@@ -832,6 +858,10 @@ Art. 10 al. 1, Tableau, "à partir de
 Art. 11 al. 1
 Titre T1
 Art. T1-1
+
+modifié
+
+16-087
 
 modifié
 
@@ -1280,6 +1310,8 @@ Art. 10 al. 1, Tableau, "à partir de
 500'000'001" /
 "CHF"
 Art. 11 al. 1
+Titre 3.5
+Art. 11a
 Titre T1
 Art. T1-1
 
@@ -1320,17 +1352,25 @@ modifié
 16-087
 
 15.11.2016
+23.08.2016
+23.08.2016
 15.11.2016
 15.11.2016
 
 01.01.2017
+01.01.2018
+01.01.2018
 01.01.2017
 01.01.2017
 
 modifié
 introduit
 introduit
+introduit
+introduit
 
 16-087
+17-052
+17-052
 16-087
 16-087
