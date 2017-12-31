@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "923.721"
 title: "Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee"
 lang: "de"
-version: "2009-01-01"
-source: "https://zh.odat.ch/cc/923.721-069.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/923.721-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21915"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -42,7 +42,7 @@ Der Fischeinsatz ist der Fischereikommission und den Kantonen vorbehalten.
 
 # B. Schutzbestimmungen
 
-###### § 4 Schonzeiten
+###### § 4[^3] Schonzeiten
 
 Es gelten folgende Schonzeiten:
 
@@ -62,11 +62,7 @@ Es gelten folgende Schonzeiten:
 
   -
 
-- Hecht
-
-  -
-
-###### § 5 Fangmindestmasse
+###### § 5[^3] Fangmindestmasse
 
 Die gefangenen Fische müssen von der Kopfspitze bis zum Ende der Schwanzflosse folgende Mindestlängen aufweisen:
 
@@ -75,7 +71,6 @@ Die gefangenen Fische müssen von der Kopfspitze bis zum Ende der Schwanzflosse 
 | – Seesaibling | 25 cm |
 | –Äsche | 32 cm |
 | – Felchen (alle Rassen) | 25 cm |
-| –Hecht | 45 cm |
 
 ###### § 6 Schon- und Sperrgebiete
 
@@ -99,7 +94,7 @@ Die Fischereikommission und die Kantone können für Laichfischfänge, Bestandes
 
 # C. Angelfischerei
 
-###### § 10[^3] Freiangelfischerei
+###### § 10[^4] Freiangelfischerei
 
 Vom Ufer aus darf ohne Patent mit einer Angelrute oder einer Schnur mit einem einzigen Köder mit einfachem Haken ohne Widerhaken gefischt werden. Erlaubt sind natürliche Köder, Lebensmittel sowie künstliche Fliegen. Ausgenommen sind Köderfische. Fliegen dürfen maximal Hakengrösse 8 aufweisen.
 
@@ -119,7 +114,7 @@ Für die patentpflichtige Fischerei sind folgende Fanggeräte und Hilfsmittel er
 
 - a. ein Köder pro Schnur/Zügel (Ausnahme: Hegene),
 - b. höchstens drei Einzel- oder Mehrfachhaken pro Köder,
-- c. [^3] Mehrfachhaken (Zwillinge und Drillinge) ohne Widerhaken, Einfachhaken mit Widerhaken dürfen nur durch Personen mit Sachkundenachweis verwendet werden,
+- c. [^4] Mehrfachhaken (Zwillinge und Drillinge) ohne Widerhaken, Einfachhaken mit Widerhaken dürfen nur durch Personen mit Sachkundenachweis verwendet werden,
 - d. die Hegene mit höchstens fünf Ködern mit Einfachhaken,
 - e. Feumer (Kescher),
 - f. Fischortungsgeräte,
@@ -131,13 +126,13 @@ Für die patentpflichtige Fischerei dürfen verwendet werden (pro Fischereiberec
 
 - a. Für die Uferfischerei: Zwei Ruten oder Schnüre (keine zusätzliche Freiangel).
 - b. Vom stehenden Boot: Drei Ruten oder Schnüre.
-- c. Bei der Schleppangelfischerei: Acht Köder. Der Abstand von seitlichen Auslegern (Seehunde u. Ä.) zum Boot darf höchstens 40 m betragen; seitliche Ausleger dürfen vom kalendarischen Sonnenaufgang bis Sonnenuntergang eingesetzt werden. Die Verwendung von seitlichen Auslegern ist im Seegebiet unterhalb der Linie vom Schiffsteg Zürichhorn bis zur Schiffswerft Wollishofen nur vom 1. November bis 31. März erlaubt. Die Verwendung von Tiefseeschleike, Downrigger, Unterwasserseehund und in der Wirkung vergleichbaren Geräten ist gemäss Tabelle in Anhang III geregelt.
+- c. [^3] Bei der Schleppangelfischerei: Zehn Köder. Der Abstand von seitlichen Auslegern (Seehunde u.Ä.) zum Boot darf höchstens 40 m betragen; seitliche Ausleger dürfen vom kalendarischen Sonnenaufgang bis Sonnenuntergang eingesetzt werden. Die Verwendung von seitlichen Auslegern ist im Seegebiet unterhalb der Linie vom Schiffsteg Zürichhorn bis zur Schiffswerft Wollishofen nur vom 1. November bis 31. März erlaubt. Die Verwendung von Tiefseeschleike, Downrigger, Unterwasserseehund und in der Wirkung vergleichbaren Geräten ist gemäss Tabelle in Anhang III geregelt. Gemäss Art. 53 Abs. 1 und 2 Bst. c der Binnenschifffahrtsverordnung[^5] dürfen Schiffe, die mit der Schleppangel fischen, in der inneren Uferzone parallel zum Ufer fahren.
 
 ###### § 14 Fangzahlbeschränkung
 
 Angelfischer dürfen pro Tag höchstens folgende Anzahl Fische fangen:
 
-| –Forellen | 4 Stück |
+| – Forellen | 4 Stück |
 |---|---|
 | – Felchen (alle Arten) | 10 Stück |
 | – Seesaibling | 10 Stück |
@@ -235,7 +230,7 @@ Die Berufsfischer können zur Mithilfe bei Bewirtschaftungsmassnahmen verpflicht
 
 ###### § 29 Inkraftsetzung
 
-Diese Ausführungsbestimmungen treten nach Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK[^4] auf den 1. Januar 2008 in Kraft.
+Diese Ausführungsbestimmungen treten nach Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK[^6] auf den 1. Januar 2008 in Kraft.
 
 ###### § 30 Aufhebung
 
@@ -253,29 +248,20 @@ Gebiete im Zürichsee und Obersee
 
 # Anhang I
 
--
-
-| 20. 11.–31. 12. | erlaubt | erlaubt | erlaubt | erlaubt |
-|---|---|---|---|---|
-| 1. 10.–19. 11. | erlaubt | erlaubt | – | erlaubt |
-| 1. 5.–30. 9. | erlaubt | erlaubt | erlaubt | erlaubt |
-| 1. 1.–30. 4. | , ausserhalb der 300-m-Uferzone: Sonnenaufgang bis Sonnenuntergang erlaubt \* Tiefer Seeteil | Sonnenaufgang bis Sonnenuntergang erlaubt Netzsperrgebiet Stadt Zürich: | 9.00–16.00 Uhr; vom 20. 11. bis 31. 12.: 9.00–14.00 Uhr – Übriges Seegebiet, Montag bis Freitag: | Samstag: 9.00 Uhr bis Sonnenuntergang; Sonntag: Sonnenaufgang bis 16.00 Uhr; vom 1. 10. bis 31. 12.: bis 14.00 Uhr – Übriges Seegebiet, Samstag und Sonntag: |
-
-\* Als tiefer Seeteil gilt der Seeteil zwischen der Linie Steg der ZSG Uetikon–Hafenanlage Rietliau und der Linie Seewasserpump
+| 1. 1.–30. 4. 1. 5.–30. 9. 1. 10.–19. 11. 20. 11.–31. 12. | Sonnenaufgang bis Sonnenuntergang erlaubt erlaubt erlaubt erlaubt Tiefer Seeteil\*, ausserhalb der 300-m-Uferzone: | Sonnenaufgang bis Sonnenuntergang erlaubt erlaubt erlaubt erlaubt Netzsperrgebiet Stadt Zürich: | 9.00–16.00 Uhr; vom 20. 11. bis 31. 12.: 9.00–14.00 Uhr – erlaubt – erlaubt Übriges Seegebiet, Montag bis Freitag: | Samstag: 9.00 Uhr bis Sonnenuntergang; Sonntag: Sonnenaufgang bis 16.00 Uhr; vom 1. 10. bis 31. 12.: bis 14.00 Uhr – erlaubt erlaubt erlaubt Übriges Seegebiet, Samstag und Sonntag: | -\* Als tiefer Seeteil gilt der Seeteil zwischen der Linie Steg der ZSG Uetikon–Hafenanlage Rietliau und der Linie Seewasser pumpwerk Tiefenbrunnen–Stadtgrenze Zürich/Kilchberg. |
+|---|---|---|---|---|---|
 
 Zeitliche Zulassung von Tiefseeschleike, Downrigger, Unterwasserseehund und Schlüchli
 
-werk Tiefenbrunnen–Stadtgrenze Zürich/Kilchberg.
-
 # Anhang III
 
-Mindestens 5-l Schwimmkörper,
+Mindestens 5-l-Schwimmkörper,
 
 rot-weiss horizontal/vertikal
 
-Mindestens 5-l Schwimmkörper,
+Mindestens 5-l-Schwimmkörper,
 
-rotweiss horizontal/vertikal
+rot-weiss horizontal/vertikal
 
 Die Grundnetz-Sätze sind an den Enden mit einem leichten, rot-weissen Kunststoff-
 
@@ -287,7 +273,7 @@ Schwimmkörper ist horizontal oder vertikal anzubringen. Die Schwimmkörper sind
 
 Initialen des Berufsfischers zu versehen.
 
-# A ) Grundnetz-Markierungen
+# A) Grundnetz-Markierungen
 
 # Anhang IV
 
@@ -299,19 +285,19 @@ Mittelmarkierung
 
 Bei mehr als 5 zusammengehängten
 
-Netzen: ein mindestens 5-l
+Netzen: ein mindestens 5-l-Schwimm-
 
-Schwimmkörper, rot-weiss diagonal,
+körper, rot-weiss diagonal, in der Mitte
 
-in der Mitte des Satzes
+des Satzes
 
-Mindestens 5-l Schwimmkörper,
+Mindestens 5-l-Schwimmkörper,
 
 rot-weiss diagonal
 
-Mindestens 5-l Schwimmkörper, rot-
+Mindestens 5-l-Schwimmkörper,
 
-weiss diagonal
+rot-weiss diagonal
 
 Schwebnetz-Sätze sind an den Enden mit einem leichten, rot-weissen Kunststoff-Schwimmkörper
 
@@ -327,6 +313,7 @@ Schwimmkörper sind mit den Initialen des Berufsfischers zu versehen.
 
 [^1]: OS 63, 31.
 [^2]: LS 923.72.
-[^3]: Fassung gemäss B vom 13. November 2008 (OS 64, 302). In Kraft seit 1. Januar 2009.
-[^4]: Die §§ 2–17, 21, 24, 25 und 27–29 sind am 18. Dezember 2007 vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt worden.
-[^5]: Redaktionell berichtigt. B) Netzsperrgebiet und Schongebiet bei der Linthkanalmündung A) Netzsperrgebiet Stadt Zürich
+[^3]: Fassung gemäss B vom 16. Juni 2017 (OS 72, 521: ABl 2017-09-08). In Kraft seit 1. Januar 2018. B) Netzsperrgebiet und Schongebiet bei der Linthkanalmündung A) Netzsperrgebiet Stadt Zürich
+[^4]: Fassung gemäss B vom 13. November 2008 (OS 64, 302). In Kraft seit 1. Januar 2009.
+[^5]: SR 747.201.1.
+[^6]: Die §§ 2–17, 21, 24, 25 und 27–29 sind am 18. Dezember 2007 vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt worden.
