@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.21"
 title: "Verordnung über die Jugendheime"
 lang: "de"
-version: "2013-01-01"
-source: "https://zh.odat.ch/cc/852.21-079.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/852.21-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21884"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -74,9 +74,9 @@ Das Amt für Jugend und Berufsberatung beaufsichtigt die Jugendheime. Es kann mi
 
 ###### § 8
 
-<sup>1</sup> Die Aufsichtsorgane besuchen die Jugendheime jährlich mindestens einmal. Sie haben das Recht jederzeitigen Zutritts zu sämtlichen Räumen der Jugendheime.
+<sup>1</sup> Die Aufsichtsorgane besuchen die Jugendheime mindestens alle zwei Jahre. Sie haben das Recht jederzeitigen Zutritts zu sämtlichen Räumen der Jugendheime.[^6]
 
-<sup>2</sup> Die Jugendheime haben den Aufsichtsorganen auf Verlangen Auskunft über die Zöglinge, das Personal und den Betrieb zu geben. Sie führen ein Verzeichnis der Zöglinge, das deren Personalien, die Adressen der Inhaber der elterlichen oder vormundschaftlichen Sorge[^6] und die Angabe der einweisenden Personen oder Behörden enthält.
+<sup>2</sup> Die Jugendheime haben den Aufsichtsorganen auf Verlangen Auskunft über die Zöglinge, das Personal und den Betrieb zu geben. Sie führen ein Verzeichnis der Zöglinge, das deren Personalien, die Adressen der Inhaber der elterlichen oder vormundschaftlichen Sorge[^7] und die Angabe der einweisenden Personen oder Behörden enthält.
 
 ###### § 9
 
@@ -122,11 +122,11 @@ Die Baudirektion kann nach Anhörung der Bildungsdirektion die Sicherstellung un
   - a. eine jugendstrafrechtliche Massnahme der Grund für den Aufenthalt ist oder
   - b. der Aufenthalt in einem Jugendheim über das vollendete 18. Altersjahr hinaus andauert.
 
-<sup>3</sup> Für den Aufenthalt von Jugendlichen und jungen Erwachsenen, die sich in einer erstmaligen beruflichen Ausbildung gemäss Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung[^7] befinden, leistet das Amt für Jugend und Berufsberatung keine Beiträge.
+<sup>3</sup> Für den Aufenthalt von Jugendlichen und jungen Erwachsenen, die sich in einer erstmaligen beruflichen Ausbildung gemäss Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung[^8] befinden, leistet das Amt für Jugend und Berufsberatung keine Beiträge.
 
 ###### § 15[^5]
 
-<sup>1</sup> Das Amt für Jugend und Berufsberatung legt gestützt auf das genehmigte Konzept gemäss § 10 a Abs. 2 der Verordnung über die Vermittlung von Pflegeplätzen und die Bewilligung von Kinder- und Jugendheimen, Kinderkrippen und Kinderhorten vom 25. Januar 2012[^8] für jedes Jugendheim fest:
+<sup>1</sup> Das Amt für Jugend und Berufsberatung legt gestützt auf das genehmigte Konzept gemäss § 10 a Abs. 2 der Verordnung über die Vermittlung von Pflegeplätzen und die Bewilligung von Kinder- und Jugendheimen, Kinderkrippen und Kinderhorten vom 25. Januar 2012[^9] für jedes Jugendheim fest:
 
 - a. die Zahl der beitragsberechtigten und weiteren Stellen,
 - b. deren anrechenbare Lohnklassen gemäss kantonalem Personalrecht.
@@ -165,15 +165,11 @@ Die Baudirektion kann nach Anhörung der Bildungsdirektion die Sicherstellung un
 
 <sup>2</sup> Die Bildungsdirektion kann Richtlinien zur Ausrichtung der Kostenanteile erlassen.
 
-§§ 18 a–18 j.[^9]
+§§ 18 a–18 j.[^10]
 
-###### § 19[^5]
+###### § 19[^11]
 
-<sup>1</sup> Die Bildungsdirektion legt für Aufenthalte gemäss § 14 Abs. 1 und 2 eine durch die Jugendheime zu erhebende angebotsbezogene Mindestversorgertaxe fest. Übersteigt die Mindestversorgertaxe die von einem Jugendheim budgetierten Kosten, senkt das Amt für Jugend und Berufsberatung die Mindestversorgertaxe.
-
-<sup>2</sup> Die Bildungsdirektion legt für den Aufenthalt von Kindern, Jugendlichen und jungen Erwachsenen mit ausserkantonalem Wohnsitz eine durch die Jugendheime zu erhebende angebotsbezogene Vollkostentaxe fest.
-
-###### § 19a[^10]
+###### § 19a[^12]
 
 <sup>1</sup> Die Trägerschaft führt für jedes von ihr betriebene Jugendheim eine eigene, nach Angeboten getrennte Kostenrechnung. Die Rechnungslegung richtet sich nach der IVSE-Richtlinie LAKORE.
 
@@ -184,13 +180,17 @@ Die Baudirektion kann nach Anhörung der Bildungsdirektion die Sicherstellung un
 - c. den Bericht der externen Revisionsstelle,
 - d. die Berichterstattungsformulare, insbesondere den Betriebsabrechnungsbogen, die Bilanz gemäss Kontenrahmen für soziale Einrichtungen IVSE von CURAVIVA, das Personalformular und den Belegungsnachweis.
 
+###### § 19b[^13]
+
+Das Amt für Jugend und Berufsberatung entscheidet im Rahmen der Ausgabenkompetenz des Regierungsrates endgültig über die Kostenanteile gemäss § 7 des Gesetzes.
+
 ## 3. Subventionen an andere Ausgaben von Jugendheimen besonderer Art[^5]
 
 ###### § 20
 
-Die Bildungsdirektion[^3] bestimmt die Höhe der Subventionen[^11]. Sie kann mit Jugendheimen besonderer Art Vereinbarungen über die Gewährung von Subventionen[^11]
+Die Bildungsdirektion[^3] bestimmt die Höhe der Subventionen[^14]. Sie kann mit Jugendheimen besonderer Art Vereinbarungen über die Gewährung von Subventionen[^14]
 
-an das Kostgeld zürcherischer Minderjähriger abschliessen oder das Amt für Jugend und Berufsberatung[^3] ermächtigen, in einzelnen Fällen solche Subventionen[^11] auszurichten.
+an das Kostgeld zürcherischer Minderjähriger abschliessen oder das Amt für Jugend und Berufsberatung[^3] ermächtigen, in einzelnen Fällen solche Subventionen[^14] auszurichten.
 
 # D. Übergangsbestimmungen
 
@@ -227,9 +227,12 @@ Für Jugendheime, denen der Regierungsrat im Sinne von § 10 dieser Verordnung d
 [^3]: Fassung gemäss RRB vom 18. August 1999 (OS 55, 419). In Kraft seit 1. Oktober 1999.
 [^4]: Fassung gemäss RRB vom 12. März 1997 (OS 54, 97). In Kraft seit 1. Januar 1996.
 [^5]: Fassung gemäss RRB vom 26. September 2012 (OS 67, 436; ABl 2012-10-05). In Kraft seit 1. Januar 2012.
-[^6]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 623; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
-[^7]: SR 831.20.
-[^8]: LS 852.23.
-[^9]: Aufgehoben durch RRB vom 26. September 2012 (OS 67, 436; ABl 2012-10-05). In Kraft seit 1. Januar 2012.
-[^10]: Eingefügt durch RRB vom 26. September 2012 (OS 67, 436; ABl 2012-10-05). In Kraft seit 1. Januar 2012.
-[^11]: Fassung gemäss RRB vom 19. Dezember 1990 (OS 51, 386). In Kraft seit 1. Januar 1991.
+[^6]: Fassung gemäss RRB vom 22. November 2017 (OS 72, 566; ABl 2017-12-01). In Kraft seit 1. Januar 2018.
+[^7]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 623; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^8]: SR 831.20.
+[^9]: LS 852.23.
+[^10]: Aufgehoben durch RRB vom 26. September 2012 (OS 67, 436; ABl 2012-10-05). In Kraft seit 1. Januar 2012.
+[^11]: Aufgehoben durch RRB vom 22. November 2017 (OS 72, 566; ABl 2017-12-01). In Kraft seit 1. Januar 2018.
+[^12]: Eingefügt durch RRB vom 26. September 2012 (OS 67, 436; ABl 2012-10-05). In Kraft seit 1. Januar 2012.
+[^13]: Eingefügt durch RRB vom 22. November 2017 (OS 72, 566; ABl 2017-12-01). In Kraft seit 1. Januar 2018.
+[^14]: Fassung gemäss RRB vom 19. Dezember 1990 (OS 51, 386). In Kraft seit 1. Januar 1991.
