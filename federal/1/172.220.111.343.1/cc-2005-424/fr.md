@@ -4,25 +4,22 @@ sr: "172.220.111.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/424"
 title: "Ordonnance du DDPS du 21 juin 2005 régissant l'évaluation des fonctions particulières du DDPS (Ordonnance sur l'évaluation des fonctions du DDPS)"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20170101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/424/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-424-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance du DDPS
-régissant l’évaluation des fonctions
-particulières du DDPS
-
 172.220.111.343.1
-
+Ordonnance du DDPS
+régissant l’évaluation des fonctions particulières du DDPS
 (Ordonnance sur l’évaluation des fonctions du DDPS)
-du 21 juin 2005 (Etat le 1er janvier 2017)
+du 21 juin 2005 (Etat le 1er janvier 2018)
 
-Le Département fédéral de la défense, de la protection de la population et
-des sports (DDPS),
+Le Département fédéral de la défense, de la protection de la population et des sports
+(DDPS),
 en accord avec le Département fédéral des finances (DFF),
-vu l’art. 52, al. 5, de l’ordonnance du 3 juillet 2001 sur le personnel de
-la Confédération (OPers)1,
+vu l’art. 52, al. 5, de l’ordonnance du 3 juillet 2001 sur le personnel
+de la Confédération (OPers)1,
 arrête:
 
 Art. 1
@@ -57,6 +54,11 @@ d’organisation, il sera procédé par comparaison avec d’autres unités.
 4 La suppléance permanente et complète du supérieur est en principe indemnisée par
 
 une classe de traitement supplémentaire.
+5 Lorsque
+
+l’attribution d’une fonction requiert une formation particulière, cette
+condition est réputée remplie dès lors que la formation ou la formation continue a
+été achevée avec succès.
 
 RO 2005 2481
 1
@@ -70,12 +72,6 @@ Nouvelle teneur selon le ch. I de l’O du DDPS du 7 déc. 2015, en vigueur depu
 172.220.111.343.1
 
 Conseil fédéral et administration fédérale
-
-5 Lorsque
-
-l’attribution d’une fonction requiert une formation particulière, cette
-condition est réputée remplie dès lors que la formation ou la formation continue a
-été achevée avec succès.
 
 6 L’évaluation et l’affectation de certains postes aux classes de salaire 18 à 38 sont
 
@@ -167,8 +163,8 @@ musicien)
 5
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du DDPS du 7 déc. 2015 (RO 2015 5043).
-Mise à jour selon le ch. II de l’O du DDPS du 8 juil. 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 2835).
+Mise à jour selon le ch. II des O du DDPS du 8 juil. 2016 (RO 2016 2835) et du
+30 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7269).
 
 3
 
@@ -697,10 +693,18 @@ cs
 
 Pilote militaire de carrière
 
+13
+
+Les candidats pilotes militaires de carrière pendant l’examen
+d’aptitudes aéronautiques à l’école des pilotes des Forces aériennes
+3.1a
+
+Pilote militaire de carrière
+
 15
 
-Les aspirants pilotes militaires de carrière pendant leur instruction de
-base pour devenir pilotes militaires de carrière (pil mil carr)
+Les aspirants pilotes militaires de carrière pendant leur instruction
+de base pour devenir pilotes militaires de carrière (pil mil carr)
 3.2
 
 Pilote militaire de carrière
