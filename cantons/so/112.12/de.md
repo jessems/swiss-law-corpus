@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "112.12"
 title: "Vollzugsverordnung zum Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/112.12/versions/4037/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/112.12/versions/4680/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15065"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung zum Gesetz über das Kantons- und Gemeindebürgerrecht
 
 (Bürgerrechtsverordnung)
 
-Vom 04.12.2006 (Stand 01.01.2013)
+Vom 04.12.2006 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -31,16 +31,16 @@ beschliesst:
 
 - a) zur Verleihung des Kantonsbürgerrechtes (Art. 82 Abs. 1 Bst. f KV);
 - b) zur Zuweisung eines Findelkindes (§ 4 Bürgerrechtsgesetz)[^5];
-- c) zur Nichtigerklärung einer Einbürgerung (Art. 41 BüG)[^6];
-- d) zur Erhebung von Beschwerden nach Artikel 51 Absatz 2 BüG.
+- c)\* zur Nichtigerklärung einer Einbürgerung (Art. 36 Absatz 3 BüG)[^6];
+- d)\* zur Erhebung von Beschwerden nach Artikel 47 Absatz 2 BüG.
 
 <sup>2</sup> Das Departement ist zuständig
 
 - a) zur Verleihung des Kantonsbürgerrechtes an Schweizer Bürger und Bürgerinnen (§ 13 Bürgerrechtsgesetz);
-- b) zur Antragstellung an die Einbürgerungskommission (§ 16 Bürgerrechtsgesetz);
-- c) für Meinungsäusserungen nach Artikel 25 und 32 BüG;
+- b)\* zur Antragstellung an die Fachkommission Bürgerrecht (§ 16 Bürgerrechtsgesetz);
+- c)\* für Meinungsäusserungen nach Artikel 25 Absatz 1 und Artikel 29 Abs. 1 BüG;
 - d) für die Entlassung aus dem Kantonsbürgerrecht (§ 24 Bürgerrechtsgesetz);
-- e) für die Entlassung aus dem Schweizer Bürgerrecht nach Artikel 42 Absatz 2 BüG.
+- e)\* für die Entlassung aus dem Schweizer Bürgerrecht nach Artikel 37 Absatz 2 BüG.
 
 <sup>3</sup> Das kantonale Amt ist zuständig, wenn im Gesetz oder in einer Verordnung nichts anderes bestimmt ist.
 
@@ -54,9 +54,9 @@ beschliesst:
 
 <sup>4</sup> Nach Rechtskraft der Bürgerrechtszusicherung übermittelt der Gemeinderat die Akten dem kantonalen Amt.
 
-<sup>5</sup> Das kantonale Amt holt die eidgenössische Einbürgerungsbewilligung ein.
+<sup>5</sup> Das kantonale Amt leitet die Akten mit Bericht und Antrag an die Fachkommission Bürgerrecht weiter. Diese prüft, ob das kantonale Bürgerrecht zugesichert werden kann.\*
 
-<sup>6</sup> Es leitet die Akten mit Bericht und Antrag an die kantonale Einbürgerungskommission weiter.
+<sup>6</sup> Das kantonale Amt holt die eidgenössische Einbürgerungsbewilligung ein.\*
 
 ###### § 3 b) Schweizer Bürger und Bürgerinnen
 
@@ -78,11 +78,27 @@ beschliesst:
 <sup>2</sup> Ausländische Staatsangehörige müssen überdies vorlegen:
 
 - a) Zivilstandsdokumente im Original (Geburtsurkunde, gegebenenfalls Eheurkunde, Todesurkunde, Scheidungsurteil mit Rechtskraftbescheinigung), nicht älter als 6 Monate, sowie sofern vorhanden, das ausländische Familienbüchlein; sind die Dokumente nicht in einer schweizerischen Amtssprache (deutsch, französisch, italienisch) ausgestellt, sind sie mit einer beglaubigten Übersetzung zu versehen;
-- b) einen handgeschriebenen Lebenslauf;
+- b)\* einen Lebenslauf;
 - c) Bestätigung über den Besuch eines staatsbürgerlichen Unterrichtes oder eines Neubürgerkurses;
-- d) sofern die Gesuchsteller anerkannte Flüchtlinge sind: den Asylentscheid der zuständigen Bundesbehörde und den Reiseausweis.
+- d)\* sofern die Gesuchsteller anerkannte Flüchtlinge sind: den Asylentscheid der zuständigen Bundesbehörde und den Reiseausweis;
+- e)\* Nachweis über ausreichende Deutschkenntnisse;
+- f)\* Aktuelle Arbeits-, Ausbildungs- oder Weiterbildungsbestätigung oder Ausweis über Leistungen Dritter, auf die ein Rechtsanspruch besteht (z.B. Leistungen einer Sozialversicherung oder Unterhaltsansprüche).
 
 <sup>3</sup> Die Bürgergemeinde und das kantonale Amt können weitere Unterlagen verlangen. Sie können bei der Kantonspolizei Informationen über die Gesuchsteller einholen.
+
+<sup>4</sup> Die jeweiligen Einwohnergemeinden werden über ordentliche Einbürgerungsgesuche ausländischer Staatsangehöriger informiert. Sie können zum Einbürgerungsgesuch schriftlich Stellung nehmen.\*
+
+###### § 5<sup>bis</sup>\* Aufnahme der Stimmberechtigten; Gelöbnis
+
+<sup>1</sup> Das Gelöbnis wird vom Gemeindepräsidenten oder von der Gemeindepräsidentin oder von einem anderen Mitglied des Gemeinderates abgenommen.
+
+<sup>2</sup> Die Gelöbnisformel lautet: "Ich gelobe, Verfassung und Gesetze zu beachten und alles zu tun, was das Wohl unseres Staatswesens fördert, und alles zu unterlassen, was ihm schadet".
+
+###### § 5<sup>ter</sup>\* Abgabe von Unterlagen an die Stimmberechtigten
+
+<sup>1</sup> Die Einwohnergemeinden geben den Jungbürgerinnen und Jungbürgern sowie den Neubürgerinnen und Neubürgern je ein Exemplar der Bundes- und Kantonsverfassung sowie ein Erinnerungsblatt ab. Die Unterlagen werden von der Staatskanzlei unentgeltlich zur Verfügung gestellt.
+
+<sup>2</sup> Die Einwohnergemeinden sorgen für den persönlichen Eintrag auf dem Erinnerungsblatt.
 
 # 2. Heimatschein
 
@@ -143,12 +159,40 @@ GS 101, 233
 | 04.12.2006 | 01.01.2006 | Erlass | Erstfassung | GS 101, 233 |
 | 03.09.2012 | 01.01.2013 | § 6 Abs. 1 | geändert | GS 2012, 55 |
 | 03.09.2012 | 01.01.2013 | § 6 Abs. 2 | geändert | GS 2012, 55 |
+| 23.10.2017 | 01.01.2018 | § 1 Abs. 1, c) | geändert | GS 2017, 48 |
+| 23.10.2017 | 01.01.2018 | § 1 Abs. 1, d) | geändert | GS 2017, 48 |
+| 23.10.2017 | 01.01.2018 | § 1 Abs. 2, b) | geändert | GS 2017, 48 |
+| 23.10.2017 | 01.01.2018 | § 1 Abs. 2, c) | geändert | GS 2017, 48 |
+| 23.10.2017 | 01.01.2018 | § 1 Abs. 2, e) | geändert | GS 2017, 48 |
+| 23.10.2017 | 01.01.2018 | § 2 Abs. 5 | geändert | GS 2017, 48 |
+| 23.10.2017 | 01.01.2018 | § 2 Abs. 6 | geändert | GS 2017, 48 |
+| 23.10.2017 | 01.01.2018 | § 5 Abs. 2, b) | geändert | GS 2017, 48 |
+| 23.10.2017 | 01.01.2018 | § 5 Abs. 2, d) | geändert | GS 2017, 48 |
+| 23.10.2017 | 01.01.2018 | § 5 Abs. 2, e) | eingefügt | GS 2017, 48 |
+| 23.10.2017 | 01.01.2018 | § 5 Abs. 2, f) | eingefügt | GS 2017, 48 |
+| 23.10.2017 | 01.01.2018 | § 5 Abs. 4 | eingefügt | GS 2017, 48 |
+| 23.10.2017 | 01.01.2018 | § 5<sup>bis</sup> | eingefügt | GS 2017, 48 |
+| 23.10.2017 | 01.01.2018 | § 5<sup>ter</sup> | eingefügt | GS 2017, 48 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.12.2006 | 01.01.2006 | Erstfassung | GS 101, 233 |
+| § 1 Abs. 1, c) | 23.10.2017 | 01.01.2018 | geändert | GS 2017, 48 |
+| § 1 Abs. 1, d) | 23.10.2017 | 01.01.2018 | geändert | GS 2017, 48 |
+| § 1 Abs. 2, b) | 23.10.2017 | 01.01.2018 | geändert | GS 2017, 48 |
+| § 1 Abs. 2, c) | 23.10.2017 | 01.01.2018 | geändert | GS 2017, 48 |
+| § 1 Abs. 2, e) | 23.10.2017 | 01.01.2018 | geändert | GS 2017, 48 |
+| § 2 Abs. 5 | 23.10.2017 | 01.01.2018 | geändert | GS 2017, 48 |
+| § 2 Abs. 6 | 23.10.2017 | 01.01.2018 | geändert | GS 2017, 48 |
+| § 5 Abs. 2, b) | 23.10.2017 | 01.01.2018 | geändert | GS 2017, 48 |
+| § 5 Abs. 2, d) | 23.10.2017 | 01.01.2018 | geändert | GS 2017, 48 |
+| § 5 Abs. 2, e) | 23.10.2017 | 01.01.2018 | eingefügt | GS 2017, 48 |
+| § 5 Abs. 2, f) | 23.10.2017 | 01.01.2018 | eingefügt | GS 2017, 48 |
+| § 5 Abs. 4 | 23.10.2017 | 01.01.2018 | eingefügt | GS 2017, 48 |
+| § 5<sup>bis</sup> | 23.10.2017 | 01.01.2018 | eingefügt | GS 2017, 48 |
+| § 5<sup>ter</sup> | 23.10.2017 | 01.01.2018 | eingefügt | GS 2017, 48 |
 | § 6 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 6 Abs. 2 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 
