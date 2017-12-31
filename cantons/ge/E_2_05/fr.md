@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2017-09-01"
-source: "https://www.lexfind.ch/tolv/171602/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/171604/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -152,26 +152,22 @@ d) les juges à la Cour d’appel du pouvoir judiciaire. (11)
 Art. 11 Serment des magistrats du Ministère public
 Avant d’entrer en fonction, les magistrats du Ministère public font devant le Grand Conseil le serment ou la promesse suivant :
 « Je jure ou je promets solennellement :
-– d’être fidèle à la République et canton de Genève, comme citoyen et comme magistrat du Ministère public;
-– de constater avec exactitude les infractions, d’en rechercher activement les auteurs et de poursuivre ces derniers sans aucune acception de personne, le riche comme
-le pauvre, le puissant comme le faible,le Suisse comme l’étranger;
-– de me conformer strictement aux lois;
-– de remplir ma charge avec dignité, rigueur, assiduité, diligence et humanité;
-– de ne point fléchir dans l’exercice de mes fonctions, ni par intérêt, ni par faiblesse, ni par espérance, ni par crainte, ni par faveur, ni par haine pour l’une ou l’autre des
-parties;
-– de n’écouter, enfin, aucune sollicitation et de ne recevoir, ni directement ni indirectement, aucun présent, aucune faveur, aucune promesse à l’occasion de mes
-fonctions. »
+d’être fidèle à la République et canton de Genève, comme citoyen et comme magistrat du Ministère public;
+de constater avec exactitude les infractions, d’en rechercher activement les auteurs et de poursuivre ces derniers sans aucune acception de personne, le riche comme le pauvre,
+le puissant comme le faible,le Suisse comme l’étranger;
+de me conformer strictement aux lois;
+de remplir ma charge avec dignité, rigueur, assiduité, diligence et humanité;
+de ne point fléchir dans l’exercice de mes fonctions, ni par intérêt, ni par faiblesse, ni par espérance, ni par crainte, ni par faveur, ni par haine pour l’une ou l’autre des parties;
+de n’écouter, enfin, aucune sollicitation et de ne recevoir, ni directement ni indirectement, aucun présent, aucune faveur, aucune promesse à l’occasion de mes fonctions. »
 Art. 12 Serment des juges
 Avant d’entrer en fonction, les juges font devant le Grand Conseil le serment ou la promesse suivant :
 « Je jure ou je promets solennellement :
-– d’être fidèle à la République et canton de Genève, comme citoyen et comme juge;
-– de rendre la justice à tous également, au pauvre comme au riche, au faible comme au puissant, au Suisse comme à l’étranger;
-– de me conformer strictement aux lois;
-– de remplir ma charge avec dignité, rigueur, assiduité, diligence et humanité;
-– de ne point fléchir dans l’exercice de mes fonctions, ni par intérêt, ni par faiblesse, ni par espérance, ni par crainte, ni par faveur, ni par haine pour l’une ou l’autre des
-parties;
-– de n’écouter, enfin, aucune sollicitation et de ne recevoir, ni directement ni indirectement, aucun présent, aucune faveur, aucune promesse à l’occasion de mes
-fonctions. »
+d’être fidèle à la République et canton de Genève, comme citoyen et comme juge;
+de rendre la justice à tous également, au pauvre comme au riche, au faible comme au puissant, au Suisse comme à l’étranger;
+de me conformer strictement aux lois;
+de remplir ma charge avec dignité, rigueur, assiduité, diligence et humanité;
+de ne point fléchir dans l’exercice de mes fonctions, ni par intérêt, ni par faiblesse, ni par espérance, ni par crainte, ni par faveur, ni par haine pour l’une ou l’autre des parties;
+de n’écouter, enfin, aucune sollicitation et de ne recevoir, ni directement ni indirectement, aucun présent, aucune faveur, aucune promesse à l’occasion de mes fonctions. »
 
 Chapitre II Formation
 Art. 13 Formation continue
@@ -189,10 +185,10 @@ Art. 15(17) Conseil supérieur de la magistrature
 Les magistrats sont soumis à la surveillance du conseil supérieur de la magistrature (ci-après : conseil).
 Art. 16 Fonction du conseil
 1 Le conseil veille au bon fonctionnement des juridictions.
-
 2 Il s’assure notamment que les magistrats exercent leur charge avec dignité, rigueur, assiduité, diligence et humanité.
 3 Il évalue en outre les compétences des candidats à un poste de magistrat et formule des préavis. (17)
 Art. 17 Composition du conseil
+
 1 Le conseil est composé :
 a) du procureur général;
 b) du président de la Cour de justice;
@@ -269,10 +265,10 @@ Art. 25 Principe
 2 En séance plénière,les tribunaux adoptent à cet effet un règlement.
 3 Ce dernier est publié au recueil systématique de la législation genevoise.
 Art. 26 Rapport d’activité
-
 Chaque année civile, les juridictions adressent à la commission de gestion du pouvoir judiciaire un rapport écrit de leurs activités.
 Art. 27 Dotation
 Le nombre de postes de magistrat titulaire alloué à chaque juridiction aux termes de la 2 e partie de la présente loi s’entend en autant de pleines charges.
+
 Art. 28 Pleines charges et demi-charges
 1 Les fonctions suivantes doivent être exercées à pleine charge :
 a) magistrat du Ministère public;
@@ -350,10 +346,10 @@ c) d’un magistrat d’une juridiction ou d’une cour pénales; (11)
 d) d’un magistrat d’un tribunal ou d’une cour de droit public; (11)
 e) d’un membre du personnel du pouvoir judiciaire.
 2 Le membre du personnel titulaire a un suppléant, qui le remplace s’il est empêché ou récusé.
-
 Art. 39 Election
 1 Seuls les magistrats exerçant une pleine charge et les membres du personnel du pouvoir judiciaire occupant un poste à un plein temps peuvent être élus et siéger au sein de la
 commission de gestion.
+
 2 Ils sont élus pour 3 ans et rééligibles une fois.
 3 Les magistrats sont élus par la conférence des présidents de juridiction. L’article 30 s’applique par analogie.
 4 Le membre du personnel et son suppléant sont élus à bulletin secret selon le système majoritaire prévu par la législation genevoise sur les droits politiques. Peuvent participer à
@@ -434,10 +430,10 @@ Art. 51 Personnel administratif des services centraux
 2 Il procède à leur assermentation.
 
 Chapitre VI Personnel du pouvoir judiciaire
-
 Art. 52 Statut
 1 Le personnel du pouvoir judiciaire est rattaché hiérarchiquement à la commission de gestion, soit par délégation au secrétaire général.
 2 Il est soumis au statut de la fonction publique selon :
+
 a) la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements public médicaux, du 4 décembre 1997;
 b) la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre
 1973.
@@ -446,12 +442,12 @@ D’entente avec le Conseil d’Etat, la commission de gestion peut déléguer t
 Art. 54 Serment
 Avant d’entrer en fonction, les membres du personnel du pouvoir judiciaire font le serment ou la promesse suivant :
 « Je jure ou je promets solennellement :
-– d’être fidèle à la République et canton de Genève et d’obéir à la juridiction ou au service auquel je suis rattaché;
-– de me conformer strictement aux lois;
-– de remplir ma fonction avec dignité, rigueur, assiduité, diligence et humanité;
-– de ne point fléchir dans l’exercice de mes attributions, ni par intérêt, ni par faiblesse, ni par espérance, ni par crainte, ni par faveur, ni par haine pour un justiciable;
-– de garder le secret de fonction sur toutes les informations que la loi ne me permet pas de divulguer;
-– de n’écouter, enfin, aucune sollicitation et de ne recevoir, ni directement ni indirectement, aucun présent, aucune faveur, aucune promesse à l’occasion de mes fonctions. »
+d’être fidèle à la République et canton de Genève et d’obéir à la juridiction ou au service auquel je suis rattaché;
+de me conformer strictement aux lois;
+de remplir ma fonction avec dignité, rigueur, assiduité, diligence et humanité;
+de ne point fléchir dans l’exercice de mes attributions, ni par intérêt, ni par faiblesse, ni par espérance, ni par crainte, ni par faveur, ni par haine pour un justiciable;
+de garder le secret de fonction sur toutes les informations que la loi ne me permet pas de divulguer;
+de n’écouter, enfin, aucune sollicitation et de ne recevoir, ni directement ni indirectement, aucun présent, aucune faveur, aucune promesse à l’occasion de mes fonctions. »
 
 Titre V Moyens financiers
 Art. 55 Inscription au budget de l’Etat
@@ -514,10 +510,10 @@ a) les curateurs et tuteurs;(12)
 b) les administrateurs d’office de la succession et les représentants de la communauté héréditaire.
 Art. 58A(11) Compétence de la Cour d’appel du pouvoir judiciaire
 La Cour d’appel du pouvoir judiciaire est compétente pour statuer sur la levée du secret de fonction auquel sont tenus :
-
 a) les membres du Conseil supérieur de la magistrature;
 b) les magistrats qui la composent.
 Art. 59 Compétence de la commission de gestion du pouvoir judiciaire
+
 1 La commission de gestion du pouvoir judiciaire est compétente pour statuer sur la levée du secret de fonction auquel est tenu le personnel du pouvoir judiciaire.
 2 Le cas échéant, elle consulte le président de la juridiction concernée.
 Art. 60 Conditions
@@ -577,13 +573,13 @@ d) une éventuelle sanction disciplinaire.(4)
 Art. 69 Serment
 Avant d’entrer en fonction, les médiateurs font devant le Conseil d’Etat le serment ou la promesse suivant :
 « Je jure ou je promets solennellement :
-– d’exercer ma mission dans le respect des lois, avec honneur, compétence et humanité;
-– de sauvegarder l’indépendance inhérente à ma mission;
-– de n’exercer aucune pression sur les personnes en litige afin d’obtenir leur adhésion à une entente qui ne serait pas librement négociée;
-– de veiller à ce que les personnes en litige concluent une entente libre et réfléchie;
-– de ne plus intervenir d’aucune manière dans la procédure une fois ma mission achevée;
-– de préserver le caractère secret de la médiation;
-– de respecter les règles de déontologie édictées par le Conseil d’Etat. »
+d’exercer ma mission dans le respect des lois, avec honneur, compétence et humanité;
+de sauvegarder l’indépendance inhérente à ma mission;
+de n’exercer aucune pression sur les personnes en litige afin d’obtenir leur adhésion à une entente qui ne serait pas librement négociée;
+de veiller à ce que les personnes en litige concluent une entente libre et réfléchie;
+de ne plus intervenir d’aucune manière dans la procédure une fois ma mission achevée;
+de préserver le caractère secret de la médiation;
+de respecter les règles de déontologie édictées par le Conseil d’Etat. »
 Art. 70 Indépendance, neutralité et impartialité
 1 Le médiateur exerce ses fonctions en toute indépendance, neutralité et impartialité.
 2 Il doit se récuser si l’une des causes prévues aux articles 15 et 15A de la loi sur la procédure administrative, du 12 septembre 1985, est réalisée, à moins que toutes les parties,
@@ -599,11 +595,11 @@ Art. 72 Sanctions disciplinaires
 le Conseil d’Etat.
 2 Les sanctions peuvent consister, selon la gravité du manquement, en :
 a) un avertissement;
-
 b) un blâme;
 c) une amende jusqu’à 10 000 F;
 d) une radiation provisoire pour un an ou plus;
 e) une radiation définitive.
+
 3 Ces sanctions peuvent être combinées.
 4 La poursuite et la sanction disciplinaires se prescrivent par 7 ans.
 Art. 73 Mesures
@@ -679,11 +675,11 @@ Section 1 Tribunal de première instance
 Art. 85 Composition
 Le Tribunal de première instance siège dans la composition d’un juge unique.
 Art. 86 Compétence
-
 1 Le Tribunal de première instance est compétent pour tous les actes de la juridiction civile contentieuse ou non contentieuse que la loi n’attribue pas à une autre autorité judiciaire ou
 administrative.
 2 Il exerce notamment, sauf si la loi désigne une autre autorité, les compétences que le CPC attribue : (7)
 a) à l’autorité de jugement de première instance;
+
 b) à l’autorité de conciliation; (7)
 c) au tribunal de l’exécution; (7)
 d) au tribunal désigné à l’article 356, alinéa 2, CPC en matière d’arbitrage.
@@ -762,10 +758,10 @@ Le Tribunal criminel connaît des infractions à propos desquelles le Ministère
 
 Section 5 Tribunal d’application des peines et des mesures
 Art. 101 Composition
-
 1 Le Tribunal d’application des peines et des mesures siège dans la composition d’un juge unique.
 2 Toutefois, il siège dans la composition de 3 juges dans les procédures postérieures aux jugements rendus par le Tribunal correctionnel ou le Tribunal criminel, relatives aux mesures
 thérapeutiques et à l’internement (art. 56 à 65 CP) ainsi qu’à la libération conditionnelle de l’exécution d’une peine privative de liberté (art. 86 à 89 CP).(26)
+
 Art. 102 Compétence
 Le Tribunal d’application des peines et des mesures exerce les compétences que la LaCP lui attribue.
 
@@ -841,6 +837,7 @@ mars 1981.
 
 Titre VIII Cour de justice
 Chapitre I Dispositions générales
+
 Art. 117 Dotation
 1 La Cour de justice est dotée de 35 postes de juge titulaire. (21)
 2 Un nombre équivalent de juges suppléants sont en outre affectés à la Cour de justice.
@@ -895,7 +892,7 @@ prud’hommes siège dans la composition d’un juge, qui la préside, de 2 juge
 Art. 124 Compétence
 La chambre des prud’hommes connaît :
 a) des appels et des recours dirigés contre les jugements du Tribunal des prud’hommes;
-b) des recours dirigés contre les décisions au fond du conciliateur prud’homme.
+b) des recours dirigés contre les décisions au fond du juge conciliateur du Tribunal des prud’hommes. (28)
 
 Section 4(11) Chambre de surveillance
 Art. 125 (11) Composition
@@ -917,10 +914,10 @@ Chapitre III(11) Cour pénale
 Section 1 Chambre pénale de recours
 Art. 127 Composition
 1 La chambre pénale de recours siège dans la composition de 3 juges.
-
 2 L’article 395 CPP est réservé. (26)
 Art. 128 Compétence
 1 La chambre pénale de recours est la juridiction prévue par :
+
 a) l’article 20, alinéa 1, CPP;
 b) l’article 7, alinéa 1, lettre c, PPMin.
 2 Elle exerce les compétences que :
@@ -1002,11 +999,11 @@ septembre 1952,
 8° la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982,
 9° la loi fédérale sur les allocations familiales dans l’agriculture, du 20 juin 1952,
 10° la loi fédérale sur les allocations familiales, du 24 mars 2006; (11)
-
 b) des contestations relatives à la prévoyance professionnelle opposant institutions de prévoyance, employeurs et ayants droit, y compris en cas de divorce ou de dissolution du
 partenariat enregistré, ainsi qu’aux prétentions en responsabilité (art. 331 à 331e CO; art. 52, 56a, al. 1, et 73 de la loi fédérale sur la prévoyance professionnelle, vieillesse,
 survivants et invalidité, du 25 juin 1982; art. 142 CC);
 c) des contestations relatives aux assurances complémentaires à l’assurance-maladie obligatoire prévue par la loi fédérale sur l’assurance-maladie, du 18 mars 1994.
+
 2 La chambre des assurances sociales connaît des recours contre les décisions du Tribunal administratif de première instance relatives aux assurances complémentaires à
 l’assurance-accidents obligatoire prévue par la loi fédérale sur l’assurance-accidents, du 20 mars 1981.
 3 La chambre des assurances sociales connaît en outre :
@@ -1090,11 +1087,11 @@ d) Tribunal des conflits.
 a) les juges d’instruction sont transférés de plein droit au Ministère public;
 b) les juges titulaires d’une chambre civile du Tribunal de première instance ou d’une chambre du Tribunal des baux et loyers sont transférés de plein droit au Tribunal civil;
 c) les juges suppléants du Tribunal de première instance sont transférés de plein droit au Tribunal civil;
-
 d) les juges assesseurs du Tribunal des baux et loyers y sont maintenus de plein droit;
 e) les juges et les conciliateurs de la juridiction des prud’hommes sont transférés de plein droit au Tribunal des prud’hommes; (11)
 f) les juges titulaires d’une chambre du Tribunal de police ou du Tribunal d’application des peines et des mesures sont transférés de plein droit au Tribunal pénal;
 g) les juges titulaires, les juges assesseurs, les juges suppléants et les juges assesseurs suppléants du Tribunal de la jeunesse sont transférés de plein droit au Tribunal des
+
 mineurs;
 h) les juges titulaires, les juges suppléants et les juges assesseurs de la commission cantonale de recours en matière administrative sont transférés de plein droit au Tribunal
 administratif de première instance;
@@ -1232,10 +1229,12 @@ n.t. : 101/2, 129/2, 129/3
 n.t. : chap. III du titre III de la 1 re partie, 17/1c, 17/2, 18/2, 19, 22/2, 136/2, 139/2;
 a. : 17/5, 22/3 (d. : 22/4 >> 22/3), 134/3g
 28. n. : (d. : 5/4 >> 5/5) 5/4, 144/10;
-n.t. : 5/3, 6/2a, 10/2a, 22/1, 103/4, 114/3
+n.t. : 5/3, 6/2a, 10/2a, 22/1, 103/4, 114/3;
+n.t. : 124/b
 29. n.t. : rectification selon 7C/1, B 2 05 (55/2)
 30. n.t. : 91/1
 
 25.11.2016 28.01.2017
+01.01.2018
 17.05.2017 17.05.2017
 02.06.2017 01.09.2017
