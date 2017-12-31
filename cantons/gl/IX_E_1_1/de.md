@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "IX E/1/1"
 title: "Einführungsgesetz zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/33609/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/194247/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6842"
 format: "pdf"
 ---
 
 IX E/1/1
 Einführungsgesetz zum Bundesgesetz über den Wald
-Vom 7. Mai 1995 (Stand 1. September 2014)
+Vom 7. Mai 1995 (Stand 1. Januar 2018)
 
 Die Landsgemeinde,
 gestützt auf Artikel 50 des Bundesgesetzes vom 4. Oktober 1991 über den
@@ -23,22 +23,20 @@ Art. 1 *
 
 Zweck
 
+Dieses Gesetz ergänzt die Waldgesetzgebung des Bundes und regelt deren Vollzug. *
 1
 
-Dieses Gesetz ergänzt die Waldgesetzgebung des Bundes und regelt deren Vollzug. *
 Art. 2 *
 
 Vollzugsorgane
 
-1
-
 Der Regierungsrat bezeichnet die Vollzugsorgane, soweit sie nicht durch
 dieses Gesetz bestimmt werden.
+1
+
 Art. 3
 
 Mindestkriterien für Wald (Art. 2 Abs. 4 WaG)
-
-1
 
 Die Mindestkriterien für Wald sind:
 a.
@@ -47,6 +45,7 @@ b.
 Breite mit Einschluss eines zweckmässigen Waldsaumes: 12 m;
 c.
 Alter der Bestockung auf Einwuchsflächen: 20 Jahre.
+1
 
 2. Schutz des Waldes vor Eingriffen
 2.1. Rodung und Waldfeststellung
@@ -54,21 +53,21 @@ Art. 4 *
 
 Verfahren (Art. 4–7 WaG)
 
-1
-
 Das zuständige Departement entscheidet über Rodungsgesuche.
 2
 Rodungsgesuche werden während 30 Tagen öffentlich aufgelegt; die Auflage wird im Amtsblatt ausgeschrieben.
 3
 Wer ein schutzwürdiges Interesse geltend macht, kann innerhalb der Auflagefrist beim zuständigen Departement Einsprache gegen das Rodungsgesuch erheben.
+1
+
 Art. 5
 
 Ersatzabgaben (Art. 8 WaG)
 
-1
-
 Ersatzabgaben gemäss Artikel 8 WaG sind dem kantonalen Fonds für
 Walderhaltung zuzuweisen.
+1
+
 SBE VI/1 84
 
 1
@@ -77,8 +76,6 @@ IX E/1/1
 Art. 6
 
 Ausgleich (Art. 9 WaG)
-
-1
 
 Für die durch Rodungsbewilligungen entstehenden Vorteile ist ein Ausgleichsbeitrag zu entrichten, der je zur Hälfte dem kantonalen Fonds für
 Walderhaltung und der Standortgemeinde zuzuweisen ist. Er entspricht der
@@ -89,43 +86,43 @@ der Standortgemeinden in der Rodungsbewilligung oder durch selbstständige Verf�
 3
 Für Vorhaben von besonderem öffentlichen Interesse kann ausnahmsweise
 auf die Erhebung eines Ausgleichsbeitrags verzichtet werden.
+1
+
 Art. 7
 
 Waldfeststellung (Art. 10 WaG)
 
-1
-
 …… *
 2
-Besteht an der Waldfeststellung ein öffentliches Interesse, ist sie von Amtes wegen vorzunehmen.
+Besteht an der Waldfeststellung ein öffentliches Interesse, ist sie von
+Amtes wegen vorzunehmen.
 3
-Die zuständige kantonale Verwaltungsbehörde erlässt eine Waldfeststellungsverfügung. Sie wird während 30 Tagen öffentlich aufgelegt und die
-Auflage im Amtsblatt ausgeschrieben. *
+Die zuständige kantonale Verwaltungsbehörde erlässt eine Waldfeststellungsverfügung. Sie wird während 30 Tagen öffentlich aufgelegt und die Auflage im Amtsblatt ausgeschrieben. *
 4
 Wer ein schutzwürdiges Interesse nachweist, kann innerhalb der Auflagefrist bei der zuständigen kantonalen Verwaltungsbehörde Einsprache erheben, welche darüber entscheidet. *
+1
 
 2.2. Wald und Raumplanung
 Art. 8 *
 
 Bauten und Anlagen im Wald (Art. 11 WaG)
 
-1
-
 Für die Erteilung der Baubewilligung für Bauten und Anlagen im Wald ist
 die Bewilligung der zuständigen Verwaltungsbehörde erforderlich. *
+1
+
 Art. 9
 
 Wald und Bauzone (Art. 13 WaG)
 
-1
-
-Bei der Revision von Nutzungsplänen gemäss kantonalem Raumentwicklungs- und Baugesetz 1) ist ein Waldfeststellungsverfahren durchzuführen,
-wo Bauzonen an den Wald grenzen oder in Zukunft daran grenzen sollen. *
+Bei der Revision von Nutzungsplänen gemäss kantonalem Raumentwicklungs- und Baugesetz1) ist ein Waldfeststellungsverfahren durchzuführen, wo
+Bauzonen an den Wald grenzen oder in Zukunft daran grenzen sollen. *
 2
 Die festgestellten Waldgrenzen sind planerisch festzuhalten und zusammen mit dem Nutzungsplan in der Gemeinde während 30 Tagen öffentlich
 aufzulegen.
 3
 Für das Einspracheverfahren gilt Artikel 7 Absatz 4 sinngemäss.
+1
 
 1)
 
@@ -139,8 +136,6 @@ Art. 10
 
 Zugänglichkeit (Art. 14 WaG)
 
-1
-
 Der Wald ist grundsätzlich der Allgemeinheit zugänglich.
 2
 Vorrichtungen, die die Zugänglichkeit des Waldes einschränken, sind verboten. Ausgenommen sind Vorrichtungen, die im Interesse der Walderhaltung erstellt werden.
@@ -152,33 +147,38 @@ Verwaltungsbehörden über Einschränkungen der Zugänglichkeit und Bewilligunge
 Einer Bewilligung bedarf es für diejenigen Veranstaltungen, bei welchen die
 Zahl der zu erwartenden Personen 200 überschreitet. Sind Waldreservate
 betroffen, ist jede Veranstaltung bewilligungspflichtig.
+1
+
 Art. 11
 
 Motorfahrzeugverkehr (Art. 15 WaG)
 
-1
-
 Wald und Waldstrassen dürfen gemäss Artikel 15 Absatz 1 WaG nur zu
 forstlichen Zwecken mit Motorfahrzeugen befahren werden.
 2
-Das zuständige Departement bezeichnet im Einvernehmen mit den Waldeigentümern, nach Anhören der zuständigen Gemeinderäte, der Eigentümer
-der Strassen und des Bodens jene Verkehrswege, die im Sinne von Artikel 15 WaG als Waldstrassen gelten. Dabei sind namentlich der tatsächliche
-Gebrauch, die Eignung der Strasse sowie die Herkunft der ausgerichteten
-Förderungsbeiträge zu berücksichtigen. *
+Das zuständige Departement bezeichnet im Einvernehmen mit den Waldeigentümern, nach Anhören der zuständigen Gemeindebehörde, der Eigentümer der Strassen und des Bodens jene Verkehrswege, die im Sinne von Artikel 15 WaG als Waldstrassen gelten. *
 3
-Zusätzlich zu den durch den Bund festgelegten Ausnahmen kann die
-Kantonspolizei, im Einvernehmen mit der zuständigen kantonalen Verwaltungsbehörde und den zuständigen Gemeinderäten und nach Anhören der
-Eigentümer der Strassen und des Bodens, die Benützung von Waldstrassen
-zu folgenden Zwecken gestatten, sofern die Strassenträgerschaft die Fahrbewilligungspraxis geregelt hat: *
-a.
-Land- und Alpwirtschaft;
-b.
-Unterhalt von Werken des öffentlichen Interesses;
-c.
-Jagd, insbesondere Abtransport von Schalenwild;
-d.
-weitere notwendige Dienste, die in Zusammenhang mit der zulässigen
-Nutzung des erschlossenen Gebietes stehen.
+Zusätzlich zu den durch den Bund festgelegten Ausnahmen kann der
+Kanton die Benützung von Waldstrassen zu folgenden Zwecken genehmigen: *
+a. *
+Bewirtschaftung Land- und Alpwirtschaft;
+b. *
+öffentliche Aufgaben;
+c. *
+Jagd gemäss kantonalen Jagdvorschriften;
+d. *
+Zufahrt zu rechtmässig erstellten Wohnbauten;
+e. *
+Organisation standortgebundener öffentlicher oder im öffentlichen
+Interesse liegender Veranstaltungen;
+f. *
+die Gemeinden können zusätzliche Ausnahmen zulassen und diese vom Erteilen einer Bewilligung abhängig machen.
+4
+Die Ausnahmen werden in einem Fahrbewilligungsreglement von den
+Gemeinden festgelegt. Die Reglemente bedürfen der Genehmigung durch
+die zuständige kantonale Verwaltungsbehörde im Einvernehmen mit der
+Kantonspolizei und nach Anhören der Eigentümer der Strassen und des Bodens. Bewilligungen gestützt auf die genehmigten Fahrbewilligungsreglemente erteilt die zuständige Gemeinde. *
+1
 
 3
 
@@ -188,24 +188,22 @@ Art. 12
 
 Nachteilige Nutzungen (Art. 16 WaG)
 
-1
-
 Nachteilige Nutzungen, insbesondere Weidgang, Reutrechte, Reistrechte,
 Weg-, Durchfahrts- und Durchleitungsrechte, Niederhalten von Bäumen,
 Streuenutzung, nichtforstliche Kleinbauten und -anlagen, sind dann unzulässig, wenn sie die Funktionen oder die Bewirtschaftung des Waldes gefährden oder beeinträchtigen.
+1
+
 Art. 13 *
 
 Waldabstand (Art. 17 WaG)
 
-1
-
 Der Mindestabstand von Bauten und Anlagen zum Waldrand beträgt
 15 Meter. Vorbehalten bleiben andere Abstände nach Baulinien der Gemeinde gemäss dem Raumentwicklungs- und Baugesetz.
+1
+
 Art. 14 *
 
 Umweltgefährdende Stoffe (Art. 18 WaG)
-
-1
 
 Die zuständige kantonale Verwaltungsbehörde entscheidet nach Anhören
 der kantonalen Umweltschutzfachstelle über Bewilligungen zur Verwendung
@@ -214,13 +212,12 @@ umweltgefährdender Stoffe gemäss Artikel 25 Absatz 1 WaV.
 Das zuständige Departement erlässt Weisungen betreffend den Vollzug der
 Vorschriften über umweltgefährdende Stoffe im Wald, am Waldrand sowie in
 forstlichen Pflanzgärten.
+1
 
 3. Schutz vor Naturereignissen
 Art. 15
 
 Schutz vor Naturereignissen (Art. 19 WaG)
-
-1
 
 Wo es der Schutz von Menschen und erheblichen Sachwerten erfordert, sichern der Kanton und die Gemeinden die betroffenen Gebiete vor Lawinen,
 Rutschungen, Erosion, Steinschlag, Felssturz, Murgängen und Hochwasser.
@@ -235,6 +232,7 @@ Schutzziele fest.
 4
 Die zuständige kantonale Verwaltungsbehörde koordiniert die Errichtung
 der Frühwarndienste gemäss Artikel 16 WaV. *
+1
 
 1)
 
@@ -247,8 +245,6 @@ Art. 16
 
 Gefahrenkataster, Gefahrenkarte
 
-1
-
 Die zuständige kantonale Verwaltungsbehörde führt ein Gefahrenkataster
 und eine Gefahrenkarte. Diese enthalten alle Naturgefahren, die Menschen
 oder erhebliche Sachwerte gefährden können, namentlich Lawinen, Rutschungen, Erosion, Steinschlag, Felssturz, Murgang und Hochwasser. *
@@ -260,6 +256,7 @@ Für die Erteilung von Baubewilligungen in Gefahrengebieten ist die Zustimmung d
 Baubewilligungsverfahrens bzw. des Leitverfahrens gemäss der Raumentwicklungs- und Baugesetzgebung erforderlich. Sie wird abhängig gemacht
 vom Gefahren- und Schadenpotenzial, dem Risiko sowie den geplanten
 Schutzmassnahmen. *
+1
 
 4. Pflege und Nutzung des Waldes
 4.1. Bewirtschaftung des Waldes
@@ -267,15 +264,13 @@ Art. 17 *
 
 Planungsvorschriften (Art. 20 WaG)
 
-1
-
 Der Regierungsrat regelt die überbetriebliche und betriebliche forstliche
 Planung nach Massgabe der Bundesgesetzgebung.
+1
+
 Art. 18
 
 Überbetriebliche forstliche Planung (Art. 20 WaG)
-
-1
 
 Die zuständige kantonale Verwaltungsbehörde erarbeitet die überbetriebliche forstliche Planung unter Mitwirkung der Waldeigentümer, der Gemeinden, der Bevölkerung sowie der interessierten Verwaltungsstellen und Verbände. Dabei ist der kantonale Richtplan zu berücksichtigen. *
 2
@@ -285,38 +280,38 @@ genehmigt.
 Generelle Planungen von forstlichen Verbauungen und Walderschliessungen sind Bestandteil der überbetrieblichen forstlichen Planung. Sie müssen
 während 30 Tagen bei der zuständigen kantonalen Verwaltungsbehörde und
 in den Standortgemeinden öffentlich aufgelegt werden. Wer ein schutzwürdiges Interesse nachweist, kann bei der zuständigen kantonalen Verwaltungsbehörde zuhanden des Regierungsrates Einsprache erheben. *
+1
+
 Art. 19 *
 
 Forstliche Betriebsplanung
 
-1
-
 Die zuständige kantonale Verwaltungsbehörde erarbeitet die forstliche
 Betriebsplanung unter Mitwirkung der Waldeigentümer. Dabei ist die überbetriebliche forstliche Planung zu berücksichtigen.
 2
-Die forstliche Betriebsplanung wird vom zuständigen Departement und
-den Waldeigentümern beidseitig genehmigt.
+Die forstliche Betriebsplanung wird vom zuständigen Departement und den
+Waldeigentümern beidseitig genehmigt.
+1
+
 5
 
 IX E/1/1
-3
-
 Die zuständige kantonale Verwaltungsbehörde übt die Kontrolle aus und
 ordnet die notwendigen Massnahmen an, wenn es die Walderhaltung erfordert oder wenn die Erfüllung der Waldfunktionen gefährdet ist.
+3
+
 Art. 20
 
 Waldreservate (Art. 20 Abs. 4 WaG)
 
-1
-
 Zum Schutz beziehungsweise zur Erhaltung besonders wertvoller Waldgebiete und Waldgesellschaften, bedrohter Pflanzen- und Tierarten, alter Bewirtschaftungsformen und wertvoller Landschaftselemente können im Rahmen der überbetrieblichen forstlichen Planung Waldreservate ausgeschieden werden.
 2
 Wo es die Sicherung der Reservate erfordert, trifft das zuständige Departement mit den Waldeigentümern eine langfristige vertragliche Regelung. *
+1
+
 Art. 21
 
 Holznutzung (Art. 21 WaG)
-
-1
 
 Holzschläge und -nutzungen im Wald bedürfen einer Bewilligung der zuständigen kantonalen Verwaltunsgsbehörde. Diese kann durch ein Reglement die Kompetenz für Bewilligungen kleinerer Schläge und Nutzungen an
 die Revierförster und Revierförsterinnen delegieren. *
@@ -327,15 +322,16 @@ Die Waldeigentümer benötigen für den eigenen Bedarf keine Bewilligung,
 sofern das Quantum unter 10 m³ pro Jahr liegt.
 4
 Die Waldeigentümer können in ihren Wäldern das Hauen und die Wegnahme von stehendem und liegendem Dürrholz bis zu einem maximalen Stockdurchmesser von 20 cm gestatten.
+1
+
 Art. 22 *
 
 Ausnahmen zum Kahlschlagverbot (Art. 22 WaG)
 
+Die zuständige kantonale Verwaltungsbehörde entscheidet über Ausnahmebewilligungen zum Kahlschlagverbot gemäss Artikel 22 WaG.
 1
 
-Die zuständige kantonale Verwaltungsbehörde entscheidet über Ausnahmebewilligungen zum Kahlschlagverbot gemäss Artikel 22 WaG.
 Art. 23 *
-1
 
 Forstliches Vermehrungsgut (Art. 24 WaG)
 
@@ -349,32 +345,30 @@ kantonalen Verwaltungsbehörde.
 Die zuständige kantonale Verwaltungsbehörde kontrolliert die gewerbliche
 Gewinnung von Saatgut und Pflanzenteilen und stellt Herkunftszeugnisse
 aus.
+1
 
 6
 
 IX E/1/1
 Art. 23a * Veräusserung und Teilung von Wald
-1
-
 Die Veräusserung von Wald im Eigentum von Gemeinden und Korporationen und die Teilung von Wald bedürfen der Bewilligung der zuständigen
 kantonalen Verwaltungsbehörde.
+1
 
 4.2. Verhütung und Behebung von Waldschäden
 Art. 24 *
 
 Allgemeine Waldschäden (Art. 27 Abs. 1 WaG)
 
-1
-
 Die zuständige kantonale Verwaltungsbehörde veranlasst die forstlichen
 Massnahmen gegen die Ursachen und Folgen von Schäden, welche die Erhaltung des Waldes bzw. dessen Funktionen gefährden können.
 2
 Sie vollzieht die den Wald und das Holz betreffenden Vorschriften der eidgenössischen Pflanzenschutzgesetzgebung.
+1
+
 Art. 25 *
 
 Schäden durch Wild (Art. 27 Abs. 2 WaG)
-
-1
 
 Die zuständige kantonale Verwaltungsbehörde führt zur Beurteilung der am
 Wald verursachten Wildschäden zusammen mit den örtlichen Forstorganen
@@ -384,11 +378,11 @@ Kann die Erhaltung des Waldes, insbesondere seine natürliche Verjüngung
 mit standortgerechten Baumarten, trotz Regulierung der Wildbestände ohne
 Schutzmassnahmen nicht gesichert werden, beschliesst das zuständige Departement ein Schadenverhütungskonzept und ordnet die zu treffenden
 Massnahmen an.
+1
+
 Art. 26
 
 Schäden durch Feuer
-
-1
 
 Das Feuern im Wald ist verboten.
 Sofern keine Gefährdungen des Waldes oder übermässigen Immissionen
@@ -402,6 +396,7 @@ bei Feuerstellen, die die Waldeigentümer gestattet haben.
 Das zuständige Departement beschliesst ein Konzept zur Verhütung und
 Bekämpfung von Waldbränden und ordnet die zu treffenden Massnahmen
 an. *
+1
 2
 
 7
@@ -413,8 +408,6 @@ Art. 27
 
 Ausbildung (Art. 30 WaG)
 
-1
-
 Für Personen, die im Wald gewerbsmässig Holzernte- und Motorsägearbeiten ausführen, ist die Grundausbildung nach den Richtlinien der Eidgenössischen forstlichen Ausbildungskommission oder eine gleichwertige
 Ausbildung obligatorisch. Für Personen mit beruflicher Erfahrung kann die
 zuständige kantonale Verwaltungsbehörde Ausnahmen bewilligen. *
@@ -422,18 +415,18 @@ zuständige kantonale Verwaltungsbehörde Ausnahmen bewilligen. *
 Für die Ausbildung der Waldarbeiter gemäss Artikel 30 WaG sorgt die zuständige kantonale Verwaltungsbehörde. *
 3
 …… *
+1
+
 Art. 28 *
 
 Beratung und Information (Art. 30 und 34 WaG)
 
-1
-
 Die zuständige kantonale Verwaltungsbehörde nimmt die Beratungs- und
 Informationspflicht gemäss den Artikeln 30 und 34 WaG wahr.
+1
 
 5.2. Finanzierung
 Art. 29 *
-1
 
 Grundsätze (Art. 35 WaG)
 
@@ -458,8 +451,10 @@ die überbetriebliche forstliche Planung;
 c.
 die Gewinnung und Lagerung des forstlichen Vermehrungsgutes;
 d.
-die Wildschadenverhütungsmassnahmen, soweit diese nicht durch die
-Mittel des kantonalen Wildschadenfonds abgedeckt werden können.
+die Wildschadenverhütungsmassnahmen, soweit diese nicht
+durch die Mittel des kantonalen Wildschadenfonds abgedeckt
+werden können.
+1
 
 8
 
@@ -468,79 +463,76 @@ Art. 30 *
 
 Beiträge (Art. 36–39 WaG)
 
-1
-
 Der Kanton leistet im Rahmen der bewilligten Budgetkredite Beiträge
 a.
-von höchstens 90 Prozent an die anerkannten Leistungen für Massnahmen zur Erfüllung der Schutzwaldfunktionen einschliesslich der
-Verhütung und Behebung von Waldschäden, welche den Schutzwald
-gefährden;
+von höchstens 90 Prozent an die anerkannten Leistungen für
+Massnahmen zur Erfüllung der Schutzwaldfunktionen einschliesslich der Verhütung und Behebung von Waldschäden, welche den
+Schutzwald gefährden;
 b.
-von höchstens 80 Prozent an die anerkannten Leistungen für Massnahmen zum Schutz von Menschen und erheblichen Sachwerten vor
-Naturereignissen und zur Förderung der Biodiversität im Wald;
+von höchstens 80 Prozent an die anerkannten Leistungen für
+Massnahmen zum Schutz von Menschen und erheblichen Sachwerten vor Naturereignissen und zur Förderung der Biodiversität
+im Wald;
 c.
-von höchstens 70 Prozent an die anerkannten Leistungen für Massnahmen zur Verbesserung der Wirtschaftlichkeit der Waldbewirtschaftung und der forstlichen Infrastrukturen wie Walderschliessungen und
-Wald-Weide-Ausscheidungen, sowie für Jungwaldpflege im Nutzwald.
+von höchstens 70 Prozent an die anerkannten Leistungen für
+Massnahmen zur Verbesserung der Wirtschaftlichkeit der Waldbewirtschaftung und der forstlichen Infrastrukturen wie Walderschliessungen und Wald-Weide-Ausscheidungen, sowie für Jungwaldpflege im Nutzwald.
 2
 Bei Einzelprojekten gelten die Höchstansätze gemäss Absatz 1 unter Einbezug von allfälligen Förderungsbeiträgen des Bundes.
 3
-Die Bemessung der Beiträge richtet sich nach den Kriterien des Bundesgesetzes für die Gewährung der Förderungsbeiträge des Bundes im jeweiligen
+Die Bemessung der Beiträge richtet sich nach den Kriterien des Bundesge setzes für die Gewährung der Förderungsbeiträge des Bundes im jeweiligen
 Massnahmenbereich.
+1
 
 5.3. Forstreservefonds
 Art. 31 *
 
 Verpflichtung
 
-1
-
 Gemeinden und Korporationen mit Waldeigentum sind verpflichtet,
 Forstreservefonds zu erhalten und zu speisen.
+1
+
 Art. 32
 
 Einlage
 
-1
-
 In die Forstreservefonds sind einzulegen:
 a.
-50 Prozent des Gewinns des Holzproduktionsbetriebs bezogen auf
-jene Holznutzungen, die den jährlichen Hiebsatz übersteigen;
+50 Prozent des Gewinns des Holzproduktionsbetriebs bezogen
+auf jene Holznutzungen, die den jährlichen Hiebsatz übersteigen;
 b.
-die Erlöse aus verkauften Waldparzellen und die Entschädigungen für
-die Einräumung von Dienstbarkeiten;
+die Erlöse aus verkauften Waldparzellen und die Entschädigungen
+für die Einräumung von Dienstbarkeiten;
 c.
-die durch Rodungen entstehenden Mehrwerte, soweit es sich nicht um
-Ausgleichsbeiträge gemäss Artikel 6 des Gesetzes handelt;
+die durch Rodungen entstehenden Mehrwerte, soweit es sich
+nicht um Ausgleichsbeiträge gemäss Artikel 6 des Gesetzes handelt;
 d.
 die Zinsen der Forstreservefonds.
 2
 Die zuständige kantonale Verwaltungsbehörde legt die jährlichen Einlagen
 gemäss Absatz 1 Buchstabe a fest. *
-Art. 33
-
-Entnahmen
-
 1
-
-Die Forstreservefonds sind für folgende Zwecke bestimmt:
-a.
-für Zuschüsse an Ertragsausfälle, wenn aus forstlichen oder wirtschaftlichen Gründen nicht der volle Hiebsatz genutzt wird;
 
 9
 
 IX E/1/1
+Art. 33
+
+Entnahmen
+
+Die Forstreservefonds sind für folgende Zwecke bestimmt:
+a.
+für Zuschüsse an Ertragsausfälle, wenn aus forstlichen oder
+wirtschaftlichen Gründen nicht der volle Hiebsatz genutzt wird;
+b.
 für Beiträge an die Restkosten forstlicher Verbesserungen und Investitionen.
 2
 Die Entnahmen unterliegen der Genehmigung des zuständigen Gemeinderates. *
-b.
+1
 
 5.4. Fonds für Walderhaltung
 Art. 34
 
 Zweckbestimmung
-
-1
 
 Der Kanton führt einen Fonds für Walderhaltung. Er ist bestimmt für Massnahmen, für die keine oder nur eine ungenügende Subventionierung möglich
 ist, insbesondere für:
@@ -549,15 +541,16 @@ Neubegründungen von Wald;
 b.
 Ertragsausfall bei Nutzungsbeschränkungen;
 c.
-Ablösung von nachteiligen Nutzungen im Sinne von Artikel 16 WaG;
+Ablösung von nachteiligen Nutzungen im Sinne von Artikel 16
+WaG;
 d.
-Massnahmen zugunsten des Natur- und Landschaftsschutzes im Wald
-und am Waldrand.
+Massnahmen zugunsten des Natur- und Landschaftsschutzes im
+Wald und am Waldrand.
+1
+
 Art. 35
 
 Einlagen
-
-1
 
 In diesen Fonds sind einzulegen:
 a.
@@ -568,6 +561,8 @@ c.
 andere für die Walderhaltung bestimmte Beiträge;
 d.
 die Zinsen dieses Fonds.
+1
+
 Art. 36 *
 1
 
@@ -577,26 +572,27 @@ Entnahmen
 
 6. Straf- und Verfahrensbestimmungen
 Art. 37
-1
 
 Strafbestimmung (Art. 43 WaG)
 
 Mit Busse bis zu 20'000 Franken wird bestraft, wer vorsätzlich: *
 a.
-ohne die erforderliche Grundausbildung im Wald gewerbsmässig Holzernte- und Motorsägearbeiten ausführt oder ausführen lässt (Art. 27);
+ohne die erforderliche Grundausbildung im Wald gewerbsmässig
+Holzernte- und Motorsägearbeiten ausführt oder ausführen lässt
+(Art. 27);
 b.
 unrechtmässig im Wald Feuer entfacht (Art. 26);
-c.
-Verfügungen missachtet, die auf dieses Gesetz oder das Bundesgesetz abgestützt sind.
+1
 
 10
 
 IX E/1/1
+Verfügungen missachtet, die auf dieses Gesetz oder das Bundesgesetz abgestützt sind.
+
+c.
 Art. 38
 
 Enteignungen (Art. 16 und 48 WaG)
-
-1
 
 Wenn Massnahmen zur Walderhaltung oder die Erstellung von Bauten und
 Anlagen zum Schutze vor Naturereignissen es erfordern, können sich der
@@ -605,27 +601,26 @@ Dienstbarkeiten durch Enteignung verschaffen.
 2
 Das Verfahren bei Enteignungen gemäss Absatz 1 sowie gemäss Artikel 16
 WaG richtet sich nach den Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch.
-Art. 38a * Verfahrenskoordination
 1
 
+Art. 38a * Verfahrenskoordination
 Die Verfahrenskoordination richtet sich nach den entsprechenden Bestimmungen der Raumentwicklungs- und Baugesetzgebung.
+1
+
 Art. 39
 
 Rechtsschutz
 
-1
-
 Soweit dieses Gesetz nichts anderes bestimmt, richtet sich der Rechtsschutz gegen Verwaltungsentscheide nach dem Verwaltungsrechtspflegegesetz1).
 2
 Die Beschwerdeinstanz gegenüber raumwirksamen Verfügungen, die in koordinierten Verfahren zu erlassen sind, bestimmt sich nach dem Raumentwicklungs- und Baugesetz. *
+1
 
 7. Forstorganisation; Staatswald; Einschränkung zur
 Walderhaltung *
 Art. 40
 
 Forstorganisation (Art. 51 WaG)
-
-1
 
 Der Regierungsrat bezeichnet das Organ der staatlichen Aufsicht über den
 Wald. Dieses setzt sich wie folgt aus Fachpersonen zusammen: *
@@ -639,13 +634,8 @@ einzigen Forstkreis vorsehen. *
 3
 Der Regierungsrat unterteilt im Einvernehmen mit den Gemeinden die
 Forstkreise in Forstreviere nach Massgabe der Waldfläche, der Eigentumsstruktur und der forstlichen Verhältnisse. *
-4
-Jedem Revier steht ein diplomierter Förster oder eine diplomierte Försterin
-vor. Er oder sie wird von der Gemeinde gewählt und untersteht *
-a.
-in administrativer und betrieblicher Hinsicht der zuständigen Gemeindebehörde;
-b.
-in fachtechnischer Hinsicht dem Kreisforstingenieur oder der Kreisforstingenieurin bzw. dem Organ der staatlichen Aufsicht.
+1
+
 1)
 
 GS III G/1
@@ -653,52 +643,58 @@ GS III G/1
 11
 
 IX E/1/1
+Jedem Revier steht ein diplomierter Förster oder eine diplomierte Försterin
+vor. Er oder sie wird von der Gemeinde gewählt und untersteht *
+a.
+in administrativer und betrieblicher Hinsicht der zuständigen
+Gemeindebehörde;
+b.
+in fachtechnischer Hinsicht dem Kreisforstingenieur oder der
+Kreisforstingenieurin bzw. dem Organ der staatlichen Aufsicht.
 5
-
 …… *
+6
 Der Regierungsrat erlässt eine Instruktion über die dienstlichen Pflichten
 und Hoheitsfunktionen der Revierförster und Revierförsterinnen.
-6
+4
 
 Art. 41 *
 
 Staatswald
 
-1
-
 Die zuständige kantonale Verwaltungsbehörde übt die Aufsicht über die im
 Eigentum des Kantons Glarus stehenden Wälder (Staatswald) aus. Die Bewirtschaftung erfolgt durch die zuständigen Kreisforstingenieure oder die
 Kreisforstingenieurinnen und Revierförster oder Revierförsterinnen.
+1
+
 Art. 42 *
 
 Einschränkung zur Walderhaltung
 
-1
-
 Der Regierungsrat kann nötigenfalls im Interesse der Erhaltung des Waldes
 und dessen Funktionen weitere Einschränkungen anordnen.
+1
 
 8. Schlussbestimmungen
 Art. 43
 
 Aufhebung bisherigen Rechts
 
-1
-
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden
 Erlasse aufgehoben, insbesondere das Vollziehungsgesetz vom 6. Mai 1906
 zum Bundesgesetz vom 11. Oktober 1902 betr. die eidgenössische Oberaufsicht über die Forstpolizei und der Landsgemeindebeschluss vom 4. Mai
 1947 über die Schaffung von Forstreservefonds.
+1
+
 Art. 44
 
 Inkrafttreten
-
-1
 
 Dieses Gesetz tritt am 1. Juli 1995 in Kraft.
 2
 Die Artikel 12, 13, 17, 18 und 19 treten nach der Genehmigung durch den
 Bund in Kraft.1)
+1
 
 1)
 
@@ -1392,6 +1388,96 @@ geändert
 
 SBE 2014 39
 
+03.05.2015
+
+01.01.2018
+
+Art. 11 Abs. 2
+
+geändert
+
+SBE 2017 32
+
+03.05.2015
+
+01.01.2018
+
+Art. 11 Abs. 3
+
+geändert
+
+SBE 2017 32
+
+03.05.2015
+
+01.01.2018
+
+Art. 11 Abs. 3, a.
+
+geändert
+
+SBE 2017 32
+
+03.05.2015
+
+01.01.2018
+
+Art. 11 Abs. 3, b.
+
+geändert
+
+SBE 2017 32
+
+03.05.2015
+
+01.01.2018
+
+Art. 11 Abs. 3, c.
+
+geändert
+
+SBE 2017 32
+
+03.05.2015
+
+01.01.2018
+
+Art. 11 Abs. 3, d.
+
+geändert
+
+SBE 2017 32
+
+03.05.2015
+
+01.01.2018
+
+Art. 11 Abs. 3, e.
+
+eingefügt
+
+SBE 2017 32
+
+03.05.2015
+
+01.01.2018
+
+Art. 11 Abs. 3, f.
+
+eingefügt
+
+SBE 2017 32
+
+03.05.2015
+
+01.01.2018
+
+Art. 11 Abs. 4
+
+eingefügt
+
+SBE 2017 32
+
 14
 
 IX E/1/1
@@ -1587,6 +1673,16 @@ geändert
 
 SBE X/1 85
 
+Art. 11 Abs. 2
+
+03.05.2015
+
+01.01.2018
+
+geändert
+
+SBE 2017 32
+
 Art. 11 Abs. 3
 
 07.05.2006
@@ -1596,6 +1692,86 @@ Art. 11 Abs. 3
 geändert
 
 SBE X/1 85
+
+Art. 11 Abs. 3
+
+03.05.2015
+
+01.01.2018
+
+geändert
+
+SBE 2017 32
+
+Art. 11 Abs. 3, a.
+
+03.05.2015
+
+01.01.2018
+
+geändert
+
+SBE 2017 32
+
+Art. 11 Abs. 3, b.
+
+03.05.2015
+
+01.01.2018
+
+geändert
+
+SBE 2017 32
+
+Art. 11 Abs. 3, c.
+
+03.05.2015
+
+01.01.2018
+
+geändert
+
+SBE 2017 32
+
+Art. 11 Abs. 3, d.
+
+03.05.2015
+
+01.01.2018
+
+geändert
+
+SBE 2017 32
+
+Art. 11 Abs. 3, e.
+
+03.05.2015
+
+01.01.2018
+
+eingefügt
+
+SBE 2017 32
+
+Art. 11 Abs. 3, f.
+
+03.05.2015
+
+01.01.2018
+
+eingefügt
+
+SBE 2017 32
+
+Art. 11 Abs. 4
+
+03.05.2015
+
+01.01.2018
+
+eingefügt
+
+SBE 2017 32
 
 Art. 13
 
@@ -1687,6 +1863,19 @@ totalrevidiert
 
 SBE X/1 85
 
+15
+
+IX E/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 18 Abs. 1
 
 07.05.2006
@@ -1776,19 +1965,6 @@ Art. 24
 totalrevidiert
 
 SBE X/1 85
-
-15
-
-IX E/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 25
 
