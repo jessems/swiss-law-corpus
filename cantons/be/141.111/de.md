@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.111"
 title: "Verordnung über die Stimmkreise"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/129073/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/129074/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22985"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Stimmkreise (SKV)
-vom 04.09.2013 (Stand 01.01.2016)
+vom 04.09.2013 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 38 Absatz 2 des Gesetzes vom 5. Juni 2012 über die politischen Rechte (PRG)1),
@@ -30,7 +30,7 @@ Stimmkreise mit mehreren Gemeinden
 1
 Die nachgenannten Einwohnergemeinden bilden unter Vorbehalt von Artikel 4
 je einen Stimmkreis:
-a
+a*
 b
 c
 d
@@ -41,7 +41,7 @@ h
 
 1)
 
-die Gemeinden Kirchdorf, Jaberg und Noflen (Verwaltungskreis Bern-Mittelland) mit Sitz in Kirchdorf,
+…
 die Gemeinden Wald (BE) und Niedermuhlern (Verwaltungskreis BernMittelland) mit Sitz in Wald,
 die Gemeinden Wiggiswil und Deisswil bei Münchenbuchsee (Verwaltungskreis Bern-Mittelland) mit Sitz in Wiggiswil,
 die Gemeinden Mötschwil und Rüti bei Lyssach (Verwaltungskreis Emmental) mit Sitz in Mötschwil,
@@ -97,22 +97,27 @@ Der Staatsschreiber: Auer
 Beschluss
 04.09.2013
 28.10.2015
+22.11.2017
 
 Inkrafttreten
 01.01.2014
 01.01.2016
+01.01.2018
 
 Element
 Erlass
 Art. 2 Abs. 1, f
+Art. 2 Abs. 1, a
 
 Änderung
 Erstfassung
+aufgehoben
 aufgehoben
 
 BAG-Fundstelle
 13-70
 15-89
+17-063
 
 141.111
 
@@ -121,20 +126,25 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 2 Abs. 1, a
 Art. 2 Abs. 1, f
 
 Beschluss
 04.09.2013
+22.11.2017
 28.10.2015
 
 Inkrafttreten
 01.01.2014
+01.01.2018
 01.01.2016
 
 Änderung
 Erstfassung
 aufgehoben
+aufgehoben
 
 BAG-Fundstelle
 13-70
+17-063
 15-89
