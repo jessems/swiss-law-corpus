@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "812.112"
 title: "Rahmenvertrag zwischen dem Kanton Appenzell Ausserrhoden und dem Spitalverbund Appenzell Ausserrhoden (SVAR)"
 lang: "de"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/6923/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/187971/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1912"
 format: "pdf"
 ---
@@ -15,9 +15,8 @@ Rahmenvertrag
 zwischen dem Kanton Appenzell
 Ausserrhoden und dem Spitalverbund
 Appenzell Ausserrhoden (SVAR)
-vom 20. Dezember 2011 (Stand 1. März 2016)
+vom 3. Juli 2018 (Stand 1. Januar 2018)
 
-1. Abschnitt: Allgemeines
 Art. 1
 
 Rechtsgrundlage
@@ -25,357 +24,141 @@ Rechtsgrundlage
 1
 
 Der Rahmenvertrag stützt sich auf Art. 29 des Gesetzes über den Spital1)
-verbund Appenzell Ausserrhoden vom 19. September 2011 (SVARG) .
+verbund Appenzell Ausserrhoden vom 19. September 2011 .
 
+2
+
+Er dient dem Vollzug von Art. 19 ff. SVARG und regelt namentlich die Nutzungs- und Eigentumsverhältnisse an Immobilien, Mobilien und Fonds.
+
+A. Immobilien
 Art. 2
+
+(1.)
+
+Spitäler Heiden und Herisau
+
 1
 
-Inhalt
+Der Kanton überträgt dem SVAR auf den 1. Januar 2012 nach Massgabe
+der Baurechtsverträge gemäss Anhang 1 die betriebsnotwendigen Bauten
+der Spitäler Heiden und Herisau.
+2
 
-Der Rahmenvertrag legt fest:
-
-a)
-b)
-
-c)
-d)
-
-die Grundzüge der Organisation des SVAR;
-die Eigentumsverhältnisse des SVAR, namentlich bezüglich der Ausscheidung von betriebsnotwendigen und nichtbetriebsnotwendigen
-Grundstücken, Bauten und Mobilien zwischen dem Kanton und dem
-SVAR;
-den Zins und die Dauer des Darlehens, welches der SVAR auf den
-Zeitpunkt der Verselbständigung vom Kanton erhält;
-das bei gutem Geschäftsgang zu leistende Entgelt für die Abgeltung
-des Dotationskapitals.
+Der Übertragungswert bestimmt sich nach der Übertragungsbilanz vom
+23. Mai 2012. Er beträgt insgesamt Fr. 60'330'000.–, wovon Fr. 23'671'000.–
+auf das Spital Heiden und Fr. 36'659'000.– auf das Spital Herisau entfallen.
 
 Art. 3
 
-Grundzüge der Organisation
+Psychiatrisches Zentrum Appenzell Ausserrhoden (PZA)
 
 1
 
-Die Organisation des SVAR richtet sich nach den organisationsrechtlichen
-Bestimmungen des SVARG.
+Der Kanton überträgt dem SVAR auf den 1. Januar 2018 nach Massgabe
+des Baurechtsvertrags gemäss Anhang 2 die Bauten des PZA zu einem
+Übertragungswert von Fr. 15'291'000.–.
+
 2
 
-Der Verwaltungsrat erlässt ein Organisationsreglement und, unter Vorbehalt der Genehmigung durch den Regierungsrat, ein Finanzreglement.
+Der Kanton führt im Rahmen der bewilligten Kredite die geplanten und
+beschlossenen Bau- und Unterhaltsarbeiten PZA gemäss der Projektorganisation nach Anhang 3 zu Ende.
 
 1)
 
-bGS 812.11
+SVARG (bGS 812.11)
+* vgl. Änderungstabelle am Schluss des Erlasses
+
+1
 
 812.112
 
 Ausserrhodische Gesetzessammlung
-
-2. Abschnitt : Baurecht
-Art. 4
-
-Baurechtsvertrag
-
-1
-
-Das Baurecht richtet sich nach den Baurechtsverträgen (Anhang I) zu diesem Vertrag.
-2
-
-Der Baurechtszins beträgt während zehn Jahren, d.h. bis 31. Dezember 2021,
-3 % vom Bodenwert. Er wird nach dieser Frist neu beurteilt.
-
-3. Abschnitt: Übernahme der Bauten
-Art. 5
-
-Übereignung der Bauten
-
-1
-
-Die betriebsnotwendigen Bauten der Spitäler Heiden und Herisau nach
-Anhang II zu diesem Vertrag gehen auf den 1. Januar 2012 gemäss Art. 19
-SVARG
-zum
-provisorischen
-Übertragungswert
-von
-insgesamt
-1)
-Fr. 60'075'000.– , wovon Fr. 23'129'000.– auf das Spital Heiden und
-Fr. 36'945'000.– auf das Spital Herisau entfallen, auf den SVAR über.
-2
-
-Der Übertragungswert sowie die ihm zugrunde liegenden Werte nach Anhang II werden nach Massgabe der im Februar 2012 zu erstellenden Übertragungsbilanz per 1. Januar 2012 in einem Nachtrag zu diesem Vertrag
-definitiv festgelegt.
-Art. 6
-
-Pflichten des Kantons
-
-1
-
-Der Kanton führt auf eigene Kosten die zu Vertragsbeginn geplanten und
-beschlossenen sowie die angefangenen Bau- und Unterhaltsarbeiten gemäss Anhang III zu diesem Vertrag zu Ende.
-2
-
-Wenn Umbauten des SVAR dazu genutzt werden, gleichzeitig bauliche
-Massnahmen zum Schutz vor Erdbebenschäden zu treffen und diese Massnahmen erforderlich, verhältnismässig und für den Kanton zumutbar sind,
-finanziert der Kanton erdbebensicherheitsbedingte Mehrkosten.
-
-1)
-
-Bericht BDO AG, St. Gallen, vom 21. Juni 2011, S. 1
-
-Ausserrhodische Gesetzessammlung
-
-812.112
-
-4. Abschnitt: Mietverträge
-Art. 7
-
-Zu mietende Liegenschaften
-
-1
-
-Der SVAR mietet die in Anhang II zu diesem Vertrag aufgeführten betriebsnotwendigen und nicht betriebsnotwendigen Grundstücke und Bauten
-des Psychiatrischen Zentrums Appenzell Ausserrhoden (PZA) in Herisau
-vom Kanton zum entgeltlichen Gebrauch.
-
-2
-
-Er mietet die in Anhang II zu diesem Vertrag aufgeführten nicht betriebsnotwendigen Grundstücke und Bauten der Spitäler Heiden und Herisau vom
-Kanton zum entgeltlichen Gebrauch.
-Art. 8
-1
-
-Mietantritt und Mietdauer
-
-Der Antritt der Mietverhältnisse ist der 1. Januar 2012.
-
-2
-
-Das Mietverhältnis kann für alle oder für einzelne Mietsachen nach Anhang
-II von beiden Parteien mit einer Frist von 12 Monaten jeweils auf den
-31. Dezember gekündigt werden.
-Art. 9
-
-Mietzins und periodische Anpassung
-
-1
-
-Der Mietzins für die betriebsnotwendigen und nicht betriebsnotwendigen
-Grundstücke und Bauten des PZA sowie die nicht betriebsnotwendigen
-Grundstücke und Bauten der Spitäler Heiden und Herisau beträgt insgesamt
-Fr. 3'836'198.– pro Jahr.
-
-2
-
-Der Mietzins für die betriebsnotwendigen Grundstücke und Bauten des
-PZA beträgt vom 1. Januar 2012 bis 31. Dezember 2014 Fr. 2'503'872.– pro
-Jahr und vom 1. Januar 2015 bis 31. Dezember 2017 Fr. 1'609'450.– pro Jahr.
-Sämtliche Nebenkosten gehen zu Lasten des SVAR.
 
 3
 
-Der Mietzins für die nicht betriebsnotwendigen Grundstücke und Bauten
-des PZA beträgt vom 1. Januar 2012 bis 31. Dezember 2014 Fr. 1'055'418.–
-pro Jahr und vom 1. Januar 2015 bis 31. Dezember 2017 Fr. 678'408.– pro
-Jahr. Sämtliche Nebenkosten gehen zu Lasten des SVAR.
+Die in der Staatsrechnung anfallenden Kosten für die Bau- und Unterhaltsarbeiten PZA werden jährlich auf den 1. Januar des Folgejahres in die Bilanz
+des SVAR übertragen. Die Übertragung erfolgt zu 58 % als Dotationskapital
+und zu 42 % als Fremdkapital.
+Art. 4
 
-4
-
-Der Mietzins für die nicht betriebsnotwendigen Grundstücke und Bauten
-der Spitäler Heiden und Herisau beträgt Fr. 276'908.– pro Jahr. Sämtliche
-Nebenkosten gehen zu Lasten des SVAR.
-
-5
-
-Die Mietzinsen sind pro Vierteljahr und jeweils im Voraus auf den 1. des
-Monats zu bezahlen.
-
-812.112
-
-Ausserrhodische Gesetzessammlung
-
-6
-
-Nach Rechnungsabschluss 2012 werden die Mietzinsen durch die Parteien
-rückwirkend per 1. Januar 2013 neu festgelegt. Können sich die Vertragsparteien nicht einigen, beauftragen sie einen gemeinsam zu bestimmenden,
-unabhängigen Experten mit der Erstellung eines Gutachtens. Die Mietzinsen,
-welche von anderen vergleichbaren Institutionen bezahlt werden, sowie die
-Tragbarkeit der Anlagenutzungskosten sind mit einzubeziehen.
-7
-
-Per 1. Januar 2018 werden entweder die Mietzinsen durch die Parteien neu
-festgelegt oder es wird ein Baurecht errichtet. Können sich die Vertragsparteien
-nicht auf einen Mietzins einigen, findet Art. 9 Abs. 6 sinngemäss Anwendung.
-Art. 10
-
-Pflichten des Kantons
+Belastung von Baurechten
 
 1
 
-Der Kanton führt auf eigene Kosten die zu Vertragsbeginn geplanten und
-beschlossenen sowie die angefangenen Bau- und Unterhaltsarbeiten gemäss
-Anhang III zu diesem Vertrag an den Mietsachen zu Ende.
-2
-
-Ihm obliegen die üblichen Unterhaltspflichten eines Eigentümers.
-
-Art. 11
-
-Pflichten der SVAR
-
-1
-
-Der SVAR verpflichtet sich, die Mietsachen sorgfältig zu gebrauchen. Für
-allfällige Schäden haftet er dem Kanton nach den Bestimmungen des Obligationenrechts.
-Art. 12
-
-Untermiete
-
-1
-
-Der SVAR kann, mit Zustimmung des Regierungsrates, die Mietsachen
-ganz oder teilweise an Dritte entgeltlich untervermieten.
-Art. 13
-1
-
-Ergänzendes Recht
-
-Auf die vereinbarte Miete gelten ergänzend die Vorschriften des Obligationenrechts und der Ortsgebrauch.
-
-Ausserrhodische Gesetzessammlung
-
-812.112
-
-5. Abschnitt: Übertragung der Mobilien
-Art. 14
-
-Bezeichnung der Mobilien
-
-1
-
-Die in Anhang IV zu diesem Vertrag aufgeführten Mobilien, Anlagen und
-Einrichtungen der Spitäler in Herisau und Heiden sowie des PZA, gehen,
-einschliesslich der medizinischen und technischen Apparate an den genannten Standorten, bei Vertragsabschluss als Sacheinlage in das Eigentum des
-SVAR über.
-Art. 15
-
-Entgelt
-
-1
-
-Die Mobilien werden auf den 1. Januar 2012 zum provisorischen Übertra1)
-gungswert von Fr. 12'254'000.– übertragen.
+Eine grundpfandrechtliche Belastung der vom Kanton eingeräumten Baurechte ist nur mit Zustimmung des Regierungsrates zulässig.
 
 2
 
-Der Übertragungswert sowie die ihm zugrunde liegenden Werte nach Anhang IV werden nach Massgabe der im Februar 2012 zu erstellenden Übertragungsbilanz per 1. Januar 2012 in einem Nachtrag zu diesem Vertrag
-definitiv festgelegt.
-Art. 16
+Im Übrigen ist der SVAR im Rahmen der vom Kanton eingeräumten Baurechte frei, diese zu belasten und/oder zu berechtigen.
 
-Gewährleistung und Haftung
+Art. 5
+
+Mietobjekte
 
 1
+
+Über die Nutzung von Immobilien, welche dem SVAR nicht im Baurecht
+übertragen werden, schliessen Kanton und SVAR separate Mietverträge ab.
+Art. 6
+
+Immobilienmanagement
+
+1
+
+Der SVAR ist für die Bewirtschaftung der im Baurecht übertragenen
+Grundstücke und Bauten verantwortlich. Er sorgt im Rahmen der Vorschriften
+des Bau- und des Mietrechts für deren Wert- und Funktionserhaltung.
+
+B. Mobilien und Fonds
+Art. 7
+
+(2.)
+
+Sacheinlage
+
+1
+
+Die in Anhang 4 aufgeführten Mobilien, Anlagen und Einrichtungen der
+Spitäler Herisau und Heiden sowie des PZA, einschliesslich der medizinischen und technischen Apparate an den genannten Standorten, gehen auf
+den 1. Januar 2012 zum Übertragungswert von Fr. 11'403'323.90 als Sacheinlage in das Eigentum des SVAR über.
+
+2
 
 Der Kanton schliesst an den übertragenen Mobilien die Gewährleistung,
 soweit zulässig, aus.
 
-6. Abschnitt: Kunstwerke
-Art. 17
-
-Leihe
-
-1
-
-Der Kanton überlässt dem SVAR gemäss Leihvertrag die vom SVAR bestimmten Kunstwerke aus der in Anhang V zu diesem Vertrag aufgeführten
-Liste zum unentgeltlichen Gebrauch.
-
 2
-
-Der SVAR trägt die Kosten für die Versicherung der Kunstwerke nach
-Abs. 1 dieser Bestimmung.
-
-1)
-
-Bericht BDO AG, St. Gallen, vom 21. Juni 2011, S. 3
-
-812.112
 
 Ausserrhodische Gesetzessammlung
 
-7. Abschnitt: Immobilienmanagement
-Art. 18
+Art. 8
 
-Grundsätze
+812.112
+
+Ausleihe von Kunstwerken
 
 1
 
-Der SVAR koordiniert die Bewirtschaftung der Grundstücke und Bauten
-und sorgt im Rahmen der Vorschriften des Bau- und des Mietrechts für deren Wert- und Funktionserhaltung.
+Der SVAR kann Kunstwerke aus der kantonalen Kunstsammlung gemäss
+den dafür geltenden Regelungen zum unentgeltlichen Gebrauch ausleihen.
+Die Kunstwerke bleiben im Eigentum des Kantons.
 2
 
-Die Wert- und Funktionserhaltung richtet sich namentlich nach den in der
-SIA-Norm "Erhaltung von Bauwerken" genannten Zielen.
-
-8. Abschnitt: Finanzen
-Art. 19
-
-Grundsätze des Finanzhaushaltes
-
-1
-
-Der SVAR verwaltet seine Finanzen wirtschaftlich, zweckmässig und
-rechtmässig nach den Vorgaben des Krankenversicherungsrechts des Bundes, den Standards der Schweizer Spitäler sowie nach den Grundsätzen
-des Finanzhaushaltsrechts von Appenzell Ausserrhoden.
-Art. 20
+Der SVAR trägt die Kosten für die Versicherung der ausgeliehenen Kunstwerke.
+Art. 9
 
 Übereignung von Fonds
 
 1
 
-Der Kanton übereignet dem SVAR alle für die Spitäler und Kliniken des
-Kantons gewidmeten, in Anhang VI zu diesem Vertrag aufgeführten Fonds
-und sonstigen Separatvermögen, zusätzlich zum Dotationskapital, auf den
-1. Januar 2012 zur bestimmungsgemässen Verwendung und Nutzung.
-Art. 21
+Der Kanton übereignet dem SVAR auf den 1. Januar 2012 zusätzlich zum
+Dotationskapital alle für die Spitäler und Kliniken des Kantons gewidmeten,
+in Anhang 5 aufgeführten Fonds und sonstigen Separatvermögen zur bestimmungsgemässen Verwendung und Nutzung.
 
-Darlehen und Hypothekendarlehen
+C. Übrige Finanzen
+Art. 10
 
-1
-
-Der SVAR erhält auf den 1. Januar 2012 vom Kanton Darlehen in der Höhe
-1)
-von insgesamt Fr. 68'000'000.– . Davon können Fr. 48'000'000.– in Form
-von Hypothekendarlehen im ersten Rang und Fr. 20'000'000.– in Form von
-Darlehen gewährt werden.
-2
-
-Die Bereitstellung der Mittel erfolgt in gegenseitiger Absprache zwischen
-dem SVAR und dem Finanzamt mit Vorlauf von sechs Monaten. Das Finanzamt informiert den Regierungsrat über die Absprache.
-
-3
-
-Der Zinssatz für die Hypothekendarlehen entspricht dem jeweiligen Zinssatz für eine 10-jährige Hypothek im ersten Rang der St.Galler Kantonalbank,
-plus/minus 0,5 %. Für das Jahr 2012 gilt ein Abschlag von 0,5 %.
-
-1)
-
-Art. 30 SVARG
-
-Ausserrhodische Gesetzessammlung
-
-812.112
-
-4
-
-Der Darlehenszins entspricht dem Hypothekarzins plus 1-2 % Risikoaufschlag.
-5
-
-Der SVAR kann die Darlehen vorzeitig teilweise oder ganz zurückzahlen.
-
-6
-
-Der Regierungsrat überprüft den Zinsrahmen alle zehn Jahre.
-
-Art. 22
+(3.)
 
 Entgelt für das Dotationskapital
 
@@ -387,80 +170,102 @@ zur Deckung von Verlusten.
 
 2
 
-Der SVAR entrichtet dem Kanton ab 2017 in Jahren mit positivem Betriebsergebnis, nach erfolgter Bildung von Reserven gemäss Abs. 1 dieser Bestimmung, ein Entgelt zu einem Zinssatz, der höchstens jenem für ein Darlehen
-des Kantons an den SVAR entspricht.
+Der SVAR entrichtet dem Kanton in Jahren mit positivem Betriebsergebnis,
+nach erfolgter Bildung von Reserven gemäss Abs. 1 dieser Bestimmung, ein
+Entgelt im Rahmen einer marktüblichen Verzinsung von Risikokapital.
 
 3
 
-Die Bestimmungen des Schweizerischen Obligationenrechts zur Reservenbildung bei der Aktiengesellschaft werden sinngemäss angewendet.
+Die Bestimmungen des Schweizerischen Obligationenrechts zur Reservenbildung beider Aktiengesellschaft werden sinngemäss angewendet.
 
-9. Abschnitt: Aufsicht
-Art. 23
+Art. 11
 
-Berichterstattung
+Darlehen des Kantons
 
 1
 
-Der SVAR informiert den Regierungsrat im jährlichen Geschäftsbericht
-insbesondere über:
-a)
-b)
-c)
-d)
-
-den Zustand der Bauten sowie deren Unterhalts- und Erneuerungsprobleme;
-den anstehenden Investitionsbedarf im Rahmen der Aufgaben- und
-Finanzplanung;
-allfällige Vorkommnisse mit Dritten, die an den Liegenschaften Rechte
-oder Pflichten haben;
-aktuelle Fragen der Kapitalbeschaffung und Finanzverwaltung.
-
-812.112
-
-Ausserrhodische Gesetzessammlung
-
-10. Abschnitt: Schlussbestimmung
-Art. 24
-1
-
-Inkrafttreten und Überprüfung
-1)
-
-Dieser Vertrag wird ab Inkrafttreten des SVARG angewendet.
+Der Kanton kann dem SVAR nach Massgabe von Art. 24 SVARG Darlehen,
+auch Hypothekendarlehen, gewähren.
 
 2
 
-Er wird von den Vertragsparteien in den Jahren 2012, 2013 und 2014 jeweils auf Ende eines Kalenderjahres überprüft.
+Darlehensgesuche sind mit einem Vorlauf von sechs Monaten beim Departement Finanzen einzubringen. Die Bereitstellung der Mittel sowie die Festlegung der Konditionen erfolgen in gegenseitiger Absprache zwischen dem
+SVAR und dem Departement Finanzen.
 
-1)
+3
 
-1. Januar 2012 (Abl. 2011, S. 1451)
+Über die Gewährung von Darlehen entscheidet auf Antrag des Departementes Finanzen der Regierungsrat.
+3
+
+812.112
+Art. 12
 
 Ausserrhodische Gesetzessammlung
 
-812.112
-
-Nachtrag zum Rahmenvertrag
-zwischen dem Kanton Appenzell
-Ausserrhoden und dem Spitalverbund
-Appenzell Ausserrhoden
-vom 28. August 2012
-
-Der Rahmenvertrag vom 20. Dezember 2011 wird nach Massgabe der Übertragungsbilanz vom 23. Mai 2012 wie folgt ergänzt:
-Art. 1
-
-Betriebsnotwendige Bauten
+Kontokorrentkredit
 
 1
 
-Die betriebsnotwendigen Bauten der Spitäler Heiden und Herisau gemäss
-Anhang II werden per 1. Januar 2012 zum definitiven Wert von insgesamt
-Fr. 60'330'000.– auf den SVAR übertragen. Davon entfallen Fr. 23'671'000.–
-auf das Spital Heiden und Fr. 36'659'000.– auf das Spital Herisau.
-Art. 2
+Der Kanton gewährt dem SVAR für die Überbrückung von kurzfristigen
+Liquiditätsengpässen einen Kontokorrentkredit zu marktüblichen Konditionen.
+2
+
+Die Gewährung und Überwachung des Kontokorrentkredits liegt in der
+Zuständigkeit des Departementes Finanzen.
+Art. 13
+
+Beschaffungen am Kapitalmarkt
+
 1
 
-Mobilien
+Der SVAR ist unter Wahrung der Vorgaben des Regierungsrates befugt,
+finanzielle Mittel am Kapitalmarkt aufzunehmen.
 
-Die Mobilien gemäss Anhang IV werden per 1. Januar 2012 zum definitiven
-Wert von Fr. 11'403'323.90 auf den SVAR übertragen.
+2
+
+Der SVAR informiert das Departement Finanzen sowie das Departement
+Gesundheit und Soziales mit ausreichendem Vorlauf über geplante Kapitalbeschaffungen.
+3
+
+Der Regierungsrat bestimmt auf Antrag des Departementes Finanzen und
+des Mitberichts des Departementes Gesundheit und Soziales die maximal
+zulässige Höhe der Kapitalbeschaffungen. Er entscheidet zudem über die
+allfällige Zustimmung zur grundpfandrechtlichen Belastung von Baurechten.
+
+D. Schlussbestimmungen
+Art. 14
+
+(4.)
+
+Aufhebung
+
+1
+
+Der Rahmenvertrag ersetzt den ursprünglichen Rahmenvertrag vom
+20. Dezember 2011 (Abl. 2012, S. 44) und den Nachtrag vom 28. August
+2012 (Abl. 2012, S. 1012).
+Art. 15
+
+1
+
+Inkrafttreten
+
+Der Rahmenvertrag wird mit Wirkung ab 1. Januar 2018 angewendet.
+
+Anhänge∗
+1
+2
+3
+4
+5
+∗
+
+Baurechtsverträge Heiden und Herisau
+Baurechtsvertrag PZA
+Geplante und beschlossene Bau- und Unterhaltsarbeiten PZA
+Mobilien, Anlagen und Einrichtungen
+Fonds und Separatvermögen
+
+Gemäss Beschluss vom 3. Juli 2018 werden die Anhänge nicht publiziert.
+
+4
