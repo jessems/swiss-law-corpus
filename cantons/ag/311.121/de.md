@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "311.121"
 title: "Verordnung über die Berufe, Organisationen und Betriebe im Gesundheitswesen"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/5483/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/5488/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1461"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Berufe, Organisationen und Betriebe im
 Gesundheitswesen (VBOB)
-Vom 11. November 2009 (Stand 1. Mai 2017)
+Vom 11. November 2009 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 2 Abs. 1, 4 Abs. 3, 5 Abs. 2, 7 Abs. 5, 8 Abs. 2, 9 Abs. 5, 15
@@ -112,12 +112,10 @@ SR 935.81
 311.121
 § 6
 Mutationen
-Veränderungen in den Verhältnissen wie Beendigung oder Verlegung der Tätigkeit, Änderungen der Personalien, der Geschäfts- oder Privatadresse sowie Mutationen bei den Medizinalpersonen, die zur Stellvertretung oder Assistenz bewilligt
-sind, müssen dem Departement umgehend schriftlich gemeldet werden.
+Veränderungen in den Verhältnissen wie Beendigung oder Verlegung der Tätigkeit, Änderungen der Personalien, der Geschäfts- oder Privatadresse und der Gesellschaftsform sowie Mutationen bei den Medizinalpersonen, die zur Stellvertretung
+oder Assistenz bewilligt sind, müssen dem Departement umgehend schriftlich gemeldet werden. *
 2
-Inhaberinnen und Inhaber einer Betriebsbewilligung haben dem Departement zusätzlich bauliche Veränderungen, Änderung der Organisation, der Bezeichnung, des
-Leistungsangebots und des Tätigkeitsgebiets sowie Veränderungen bei der Leitung
-zu melden.
+Inhaberinnen und Inhaber einer Betriebsbewilligung haben dem Departement zusätzlich bauliche Veränderungen, Änderung der Organisation und der Gesellschaftsform, der Bezeichnung, des Leistungsangebots und des Tätigkeitsgebiets sowie Veränderungen bei der Leitung und der Stellvertretung zu melden. *
 1
 
 2.2. Meldungen gemäss § 6 GesG
@@ -151,9 +149,6 @@ beglaubigte Übersetzung der Dokumente, falls sie nicht in einer schweizerischen
 Das Departement kann zusätzliche Unterlagen einfordern.
 4
 Die Meldung hat persönlich zu erfolgen.
-5
-Bei Meldungen, die diesen Anforderungen nicht genügen, ist eine angemessene
-Nachfrist zur Verbesserung anzusetzen, unter Androhung des Nichteintretens.
 1)
 
 2)
@@ -168,13 +163,15 @@ Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen (VMD) v
 3
 
 311.121
-6
+5
 
+Bei Meldungen, die diesen Anforderungen nicht genügen, ist eine angemessene
+Nachfrist zur Verbesserung anzusetzen, unter Androhung des Nichteintretens.
+6
 Die Meldung ist für jedes Kalenderjahr zu erneuern.
+7
 Veränderungen in den Verhältnissen wie Beendigung der Tätigkeit, Änderungen
 der Personalien sowie der Geschäftsadresse oder Privatadresse sind dem Departement umgehend schriftlich zu melden.
-7
-
 § 8
 Bestätigung
 1
@@ -222,10 +219,10 @@ beglaubigte Übersetzung der Dokumente, falls sie nicht in einer schweizerischen
 
 Bei Gesuchen um Erteilung einer Bewilligung gemäss § 4 GesG sind zusätzlich
 folgende Nachweise zu erbringen: *
-a)
-Vorliegen einer ausreichenden Haftpflichtversicherung oder andere, gleichwertige Sicherheiten und
-b)
-Angaben zu zweckmässigen Räumen, erforderlichen Geräten und Hilfsmitteln.
+a) * Vorliegen einer ausreichenden Haftpflichtversicherung,
+b) * Angaben zu zweckmässigen Räumen, erforderlichen Geräten und Hilfsmitteln
+und
+c) * Angaben zur Gesellschaftsform.
 3
 Die Bewilligungsbehörde kann bei Bedarf weitere Unterlagen und Angaben verlangen, insbesondere ein Arztzeugnis, das sich über den Gesundheitszustand der
 gesuchstellenden Person im Hinblick auf die Berufsausübung ausspricht.
@@ -270,8 +267,9 @@ Pflegefachfrauen und Pflegefachmänner,
 m) Podologinnen und Podologen,
 n)
 Physiotherapeutinnen und Physiotherapeuten,
-o)
-Psychotherapeutinnen und Psychotherapeuten.
+o) * Psychotherapeutinnen und Psychotherapeuten,
+p) * Naturheilpraktikerinnen und Naturheilpraktiker unter eidgenössisch anerkanntem Diplom,
+q) * Neuropsychologinnen und Neuropsychologen.
 2
 Die Berufsausübungsbewilligung ist für das ganze Kantonsgebiet gültig.
 1
@@ -288,16 +286,15 @@ der Bewilligungsinhaber ist gegenüber der Aufsichtsbehörde für ihr oder sein 
 Als selbstständige Ausübung gilt sowohl die privatwirtschaftliche Berufsausübung
 in eigener fachlicher Verantwortung als auch die Berufsausübung in eigener fachlicher Verantwortung im öffentlichen Dienst von Kanton und Gemeinden, soweit
 nicht andere Bestimmungen vorgehen. *
-§ 11
-Befreiung von der Bewilligungspflicht
-1
-Die Akupunktur ist von der Bewilligungspflicht befreit.
+§ 11 *
+
+…
+
 § 12
 Medizinalberufe
+1
 Die Bewilligung zur selbstständigen Ausübung der Medizinalberufe richtet sich
 ausschliesslich nach Bundesrecht.
-1
-
 § 13
 Dentalhygiene
 1
@@ -395,7 +392,18 @@ Die Bewilligung zur selbstständigen Tätigkeit als Psychotherapeutin oder Psych
 a) * …
 b) * …
 c) * …
+§ 25a * Naturheilpraktik unter eidgenössisch anerkanntem Diplom
+1
+Die Bewilligung zur selbstständigen Tätigkeit als Naturheilpraktikerin oder Naturheilpraktiker setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über
+das eidgenössische Diplom oder einen als gleichwertig anerkannten Ausbildungsabschluss in Naturheilpraktik ausweist.
+§ 25b * Neuropsychologie
+1
+Die Bewilligung zur selbstständigen Tätigkeit als Neuropsychologin oder Neuropsychologe setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über
+die Erfüllung der in Art. 50b KVV genannten Anforderungen ausweist.
 
+8
+
+311.121
 3.3. Unselbstständige Tätigkeit
 § 26
 Qualifikation
@@ -409,12 +417,7 @@ Assistentenbewilligung
 1
 Assistentenbewilligungen gemäss § 8 GesG werden einer Bewilligungsinhaberin
 oder einem Bewilligungsinhaber bei einem Vollzeitpensum im Umfang von höchstens 200 Stellenprozent erteilt.
-
-8
-
-311.121
 2
-
 Bei Zahnärztinnen und Zahnärzten kann dieses Pensum auf maximal zwei Personen verteilt werden. Bei Ärztinnen und Ärzten, Tierärztinnen und Tierärzten sowie
 Chiropraktorinnen und Chiropraktoren kann dieses Pensum auf maximal vier Assistentinnen und Assistenten aufgeteilt werden.
 3
@@ -441,12 +444,18 @@ werden.
 § 30
 Qualifikation
 Die Stellvertretung gemäss den §§ 9 und 27 GesG hat in fachlicher Hinsicht grundsätzlich über sämtliche Voraussetzungen, welche für die Erteilung einer Berufsausübungsbewilligung nötig sind, zu verfügen. Des Weiteren hat sie die Voraussetzungen gemäss § 5 Abs. 1 lit. b und c GesG zu erfüllen. *
+1
+
+9
+
+311.121
 2
+
 Bei Ärztinnen und Ärzten kann bei genügender fachlicher Qualifikation der Stellvertretung sowie bei Aufsicht durch eine räumlich nahe tätige Bewilligungsinhaberin oder einen Bewilligungsinhaber oder bei Aufsicht durch ein nahe gelegenes Spital auf den Weiterbildungstitel verzichtet werden.
 3
 Die Verantwortung für Auswahl und Einsatz der Stellvertretung obliegt der Inhaberin oder dem Inhaber der Berufsausübungsbewilligung beziehungsweise Betriebsbewilligung.
-1
-
+4
+Bei Stellvertretungen von Apothekerinnen und Apothekern wird auf den eidgenössischen Weiterbildungstitel verzichtet. *
 § 31
 Stellvertreterbewilligungen
 1
@@ -454,11 +463,7 @@ Die Stellvertretung bei Abwesenheit von Medizinalpersonen ist unter Vorbehalt
 von § 28 Abs. 1 bewilligungspflichtig.
 2
 Bewilligungen für Stellvertretungen werden für längstens ein Jahr erteilt. Sie können aus wichtigen Gründen verlängert werden.
-9
-
-311.121
 3
-
 Die Bewilligung kann auf zwei Personen aufgeteilt werden. Das Pensum darf gesamthaft nicht mehr als 100 Stellenprozent betragen.
 4
 Erfolgt die Stellvertretung durch eine Medizinalperson, die im Kanton Aargau bereits eine entsprechende Berufsausübungsbewilligung besitzt, genügt eine
@@ -478,8 +483,11 @@ und Betrieben gemäss § 27 GesG.
 1
 …*
 
+10
+
 Registereintrag
 
+311.121
 4. Bewilligungen an Organisationen und Betriebe im
 Gesundheitswesen
 4.1. Generelle Voraussetzungen
@@ -502,15 +510,8 @@ Angaben zur Personalsituation (Stellenplan) inklusive Angaben zur Ausbildung,
 f)
 Regelung der Stellvertretung und Angaben zu deren Qualifikationen,
 g) * Angaben zu Öffnungs- und Geschäftszeiten und
-h) * Nachweis über eine ausreichende Haftpflichtversicherung oder über andere,
-gleichwertige Sicherheiten.
-1
-
-10
-
-311.121
+h) * Nachweis über eine ausreichende Haftpflichtversicherung.
 2
-
 Die fachverantwortliche Leitungsperson hat den Nachweis zu erbringen,
 dass sie
 a)
@@ -536,15 +537,20 @@ Bei Gesuchen, die diesen Anforderungen nicht genügen, ist eine angemessene
 Nachfrist zur Verbesserung anzusetzen, unter Androhung des Nichteintretens.
 6
 Das Departement kann für die einzelnen Betriebe und Organisationen vollzugserläuternde Richtlinien erlassen.
+1
+
+11
+
+311.121
 § 34
 Bewilligung
+1
 Die Betriebsbewilligung wird auf die gesamtverantwortliche Leitungsperson und
 auf den bezeichneten Betrieb oder die Organisation ausgestellt. Bei verschiedenen
 Betriebsstandorten sind separate Bewilligungen notwendig. *
 2
 Veränderte räumliche und betriebliche Verhältnisse wie örtliche Verlegung, Neuoder Umbau und Wechsel der gesamtverantwortlichen Leitungsperson erfordern
 eine neue Bewilligung.
-1
 
 4.2. Betriebsbewilligungen gemäss § 25 GesG
 § 35
@@ -562,12 +568,7 @@ d)
 Organisationen der Krankenpflege und Hilfe zu Hause,
 e)
 Laboratorien,
-
-11
-
-311.121
 f)
-
 Abgabestellen für Mittel und Gegenstände gemäss Art. 35 Abs. 2 lit. g des
 Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 1),
 g)
@@ -576,7 +577,9 @@ h)
 ambulante ärztliche Einrichtungen gemäss Art. 35 Abs. 2 lit. n KVG,
 i) * Institutionen, die medizinische Forschung an Menschen betreiben,
 j) * Organisationen der Physiotherapie,
-k) * Organisationen der Ernährungsberatung.
+k) * Organisationen der Ernährungsberatung,
+l) * Organisationen der Hebammen,
+m) * Organisationen der Logopädie.
 2
 Das Departement kann insbesondere bei Neubauten und Umbauten von Apotheken
 oder Drogerien eine provisorische Betriebsbewilligung erteilen, auch wenn noch
@@ -586,7 +589,16 @@ Geschäftstätigkeit jedoch keine wesentlichen Gründe entgegenstehen. Nach voll
 Apotheken und Drogerien
 1
 Die Betriebsbewilligung setzt voraus, dass der Nachweis einer geeigneten Qualitätssicherung vorliegt und die Inspektion positiv verlaufen ist.
+
+1)
+
+12
+
+SR 832.10
+
+311.121
 2
+
 Die gesamtverantwortliche Leitungsperson der Apotheke hat die in Art. 40 KVV
 genannten Anforderungen zu erfüllen. Mindestens ein Jahr der verlangten zweijährigen praktischen Weiterbildung hat in einer öffentlichen Apotheke in der Schweiz zu
 erfolgen. *
@@ -609,16 +621,7 @@ KVV genannten Anforderungen erfüllt. Dabei hat sie sich auszuweisen
 a)
 im Bereich der Krankenpflege über eine fachlich qualifizierte Leitung und
 b) * über eine Anlaufstelle und Koordinationsstelle für ihre Dienste.
-
-1)
-
-12
-
-SR 832.10
-
-311.121
 2
-
 Das erforderliche Fachpersonal im Bereich der Krankenpflege gemäss Litera a–h
 hat sich über einen vom Bundesamt für Berufsbildung und Technologie (BBT), vom
 Staatssekretariat für Bildung, Forschung und Innovation (SBFI) oder vom Schweizerischen Roten Kreuz (SRK) anerkannten Abschluss wie folgt auszuweisen: *
@@ -639,8 +642,8 @@ g)
 Ausbildung Betagtenbetreuerin oder Betagtenbetreuer
 h)
 Ausbildung Pflegeassistentin oder Pflegeassistent oder
-i)
-Kurs Pflegehelferin oder Pflegehelfer SRK (im Minimum 120 Stunden Theorie und 10 Tage Praktikum).
+i) * Kurs Pflegehelferin oder Pflegehelfer SRK (im Minimum 120 Stunden Theorie und 12 bis 15 Tage Praktikum),
+j) * Berufsprüfung Fachfrau oder Fachmann Langzeitpflege und -betreuung.
 3
 Bei Bedarf kann das Departement Richtlinien insbesondere zu den notwendigen
 Stellenprozenten und deren Abdeckung durch Fachpersonal erlassen. *
@@ -650,7 +653,12 @@ Laboratorien
 Die Betriebsbewilligung setzt voraus, dass das Laboratorium die in Art. 53 lit. a
 und c–g sowie Art. 54 KVV genannten Anforderungen erfüllt. Dabei hat es sich
 über eine fachkundige Leitung und das erforderliche Fachpersonal auszuweisen.
+
+13
+
+311.121
 2
+
 Die Leitung muss die Voraussetzungen gemäss Art. 54 Abs. 3 KVV und Art. 42
 der Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995 1)
 erfüllen.
@@ -667,14 +675,6 @@ abzugebenden Mittel und Gegenstände den einschlägigen Vorschriften entsprechen
 2
 Auf das Erfordernis der Berufsausübungsbewilligung gemäss § 26 Abs. 1 lit. c
 GesG wird verzichtet.
-
-1)
-
-SR 832.112.31
-
-13
-
-311.121
 § 41
 Transport- und Rettungsunternehmen
 Die Betriebsbewilligung mit Berechtigung zu Primärtransporten (Notfalltransporten) setzt voraus, dass das Transport- und Rettungsunternehmen vom Interverband
@@ -700,36 +700,39 @@ generell keine vital gefährdeten Personen und keine Personen transportieren, be
 denen während des Transports eine vitale Gefährdung eintreten kann.
 1
 
+1)
+
+14
+
+SR 832.112.31
+
+311.121
 § 42
 Ambulante ärztliche Einrichtungen gemäss Art. 35 Abs. 2 lit. n KVG
-1
 Die Betriebsbewilligung setzt voraus, dass die Einrichtung über ein medizinisches
 Versorgungskonzept unter Angabe der verschiedenen Fachdisziplinen und das erforderliche Fachpersonal verfügt.
 2
 Zusätzlich wird vorausgesetzt, dass mindestens zwei Ärztinnen beziehungsweise
 Ärzte mit Berufsausübungsbewilligung, welche die nötigen fachlichen Voraussetzungen mitbringen, in der Einrichtung tätig sind. *
+1
+
 § 43
 Institution, die medizinische Forschung an Menschen betreiben
+1
 Die Betriebsbewilligung setzt voraus, dass die Institution über eine fachkundige
 Leitung und genügend Personal verfügt, welche Gewähr für eine korrekte Tätigkeit
 bieten.
 2
 Auf das Erfordernis der Berufsausübungsbewilligung gemäss § 26 Abs. 1 lit. c
 GesG wird verzichtet.
-1
-
 § 43a * Organisationen der Physiotherapie
 Die Betriebsbewilligung setzt voraus, dass die Organisation die in Art. 52a lit. b–e
 KVV genannten Anforderungen erfüllt.
-1
-
-14
-
-311.121
 2
-
 Das erforderliche Fachpersonal muss über eine Ausbildung gemäss Art. 47 Abs. 1
 lit. a KVV verfügen.
+1
+
 § 43b * Organisationen der Ernährungsberatung
 1
 Die Betriebsbewilligung setzt voraus, dass die Organisation die in Art. 52b lit. b–e
@@ -737,7 +740,24 @@ KVV genannten Anforderungen erfüllt.
 2
 Das erforderliche Fachpersonal muss über eine Ausbildung gemäss Art. 50a Abs. 1
 lit. a KVV verfügen.
+§ 43c * Organisationen der Hebammen
+1
+Die Betriebsbewilligung setzt voraus, dass die Organisation die in Art. 45a lit. b–e
+KVV genannten Anforderungen erfüllt.
+2
+Das erforderliche Fachpersonal muss über eine Ausbildung gemäss Art. 45 Abs. 1
+lit. a KVV verfügen.
+§ 43d * Organisationen der Logopädie
+1
+Die Betriebsbewilligung setzt voraus, dass die Organisation die in Art. 52c lit. b–e
+KVV genannten Anforderungen erfüllt.
+2
+Das erforderliche Fachpersonal muss über eine Ausbildung gemäss Art. 50 lit. a
+KVV verfügen.
 
+15
+
+311.121
 4.3. Stellvertretungen gemäss § 27 GesG
 § 44
 Befristung
@@ -756,6 +776,7 @@ Für die maximal 40%ige Abwesenheit innerhalb dieser Normalöffnungszeit kann
 sie sich durch eine gemäss § 27 bewilligte Assistentin oder einen Assistenten vertreten lassen.
 § 46
 Stellvertreterbewilligungen in Apotheken
+1
 Die gesamtverantwortliche Leitungsperson kann sich bis zu 20 Tagen Abwesenheit
 pro Kalenderjahr durch eine gemäss § 27 bewilligte Assistentin oder einen Assistenten vertreten lassen.
 2
@@ -763,8 +784,6 @@ Bei Abwesenheiten, die länger als 20 Arbeitstage pro Kalenderjahr dauern oder d
 44 Stunden Normalöffnungszeit pro Woche überschreiten, muss eine separate Stellvertreterbewilligung eingeholt werden.
 3
 Die Stellvertretung gemäss Absatz 2 hat die Voraussetzungen von § 30 zu erfüllen.
-1
-
 § 47
 Stellvertretung in Drogerien; Abdeckung Normalöffnungszeit
 1
@@ -775,12 +794,7 @@ Woche abzudecken.
 Für die maximal 40%ige Abwesenheit innerhalb dieser Normalöffnungszeit kann
 sie eine Stellvertretung bezeichnen. Diese hat die Voraussetzungen gemäss § 30 zu
 erfüllen.
-
-15
-
-311.121
 3
-
 Für eine Öffnungszeit von über 44–60 Stunden pro Woche kann sich die gesamtverantwortliche Leitungsperson durch eine Drogistin oder einen Drogisten mit eidgenössischem Fähigkeitszeugnis und dem zusätzlichen Nachweis von zwei Jahren
 praktischer Tätigkeit oder dem zusätzlichen Nachweis über die erfolgreiche Absolvierung des Stellvertreterkurses des Schweizerischen Drogistenverbands vertreten
 lassen. *
@@ -791,7 +805,11 @@ Voraussetzungen gemäss § 30 zu erfüllen.
 Stellvertreterbewilligungen in Drogerien
 1
 Stellvertretungen gemäss § 47 sind bewilligungspflichtig.
+16
+
+311.121
 2
+
 Die gesamtverantwortliche Leitungsperson kann sich bis zu 40 Tagen pro Kalenderjahr durch bewilligte Stellvertretungen gemäss Absatz 1 vertreten lassen.
 3
 Bei Abwesenheiten, die länger als 40 Arbeitstage pro Kalenderjahr dauern, muss
@@ -801,17 +819,16 @@ Die Stellvertretung gemäss Absatz 3 hat die Voraussetzungen von § 30 zu erfül
 § 49
 Stellvertretung in Einrichtungen gemäss Art. 35 Abs 2 lit. n KVG
 1
-Die gesamtverantwortliche Leitungsperson kann sich bis zu 40 Tagen pro Kalenderjahr durch andere in dieser Einrichtung mit Berufsausübungsbewilligung tätige
-Ärztinnen oder Ärzte vertreten lassen.
+Die gesamtverantwortliche Leitungsperson hat eine Vertretung für diese Funktion
+zu bezeichnen. Diese Stellvertretung muss über eine Berufsausübungsbewilligung
+gemäss § 26 Abs. 2 GesG verfügen. *
 2
-Bei Abwesenheiten, die länger als 40 Arbeitstage pro Kalenderjahr dauern, muss
-eine separate Stellvertreterbewilligung eingeholt werden.
+Die ärztliche Vertretung innerhalb des gleichen Fachgebiets kann durch in der
+Einrichtung bewilligte Medizinalpersonen mit Berufsausübungsbewilligung erfolgen. Es ist keine separate Stellvertreterbewilligung nötig. *
 3
-Die Stellvertretung gemäss Absatz 2 hat die Voraussetzungen von § 30 Abs. 1 zu
-erfüllen.
+…*
 4
-Bewilligungen für Stellvertretungen werden für längstens ein Jahr erteilt. Aus
-wichtigen Gründen ist eine Verlängerung möglich.
+…*
 
 5. Berufausübung und Berufspflichten
 5.1. Berufsausübung und Berufspflichten allgemein
@@ -823,9 +840,6 @@ Dabei kann die Weiterbildung nur zur Festigung von Kompetenzen, welche bereits
 in der Grundausbildung enthalten sind, führen. Eine ausbildungsfremde Weiterbildung kann das erlaubte Tätigkeitsfeld nicht erweitern.
 1
 
-16
-
-311.121
 § 51
 Organisationen und Betriebe
 1
@@ -838,6 +852,10 @@ Die Ausübung der Tätigkeit durch Umherziehen, auf Märkten oder Strassen bezie
 Wenn es die Art der Tätigkeit zwingend erfordert und eine geeignete Infrastruktur
 vorliegt, ist die Berufsausübung an Ausstellungen oder in mobiler Art und Weise
 möglich.
+
+17
+
+311.121
 § 53
 Berufsbezeichnung und Titel
 1
@@ -862,16 +880,12 @@ nennen. Werden Stellvertretungen und fachlich unselbstständig tätige Personen 
 Erfolgt die Bekanntmachung unter dem Namen einer Firma, eines Betriebs, einer
 Organisation oder ähnliches sind zusätzlich Namen und Berufsbezeichnungen gemäss Absatz 2 gut erkennbar aufzuführen.
 4
-Bezeichnungen oder Begriffsteile wie «Spital», «Klinik» und ähnliches sind den
-entsprechend bewilligten stationären Einrichtungen vorbehalten.
+Bezeichnungen oder Begriffsteile wie «Spital» und ähnliches sind den entsprechend bewilligten stationären Einrichtungen vorbehalten. *
 5
 Hinweise auf besondere Fachkompetenzen und Schwerpunkttätigkeiten setzen den
 Nachweis überdurchschnittlicher theoretischer und praktischer Fähigkeiten in diesem Fachbereich voraus. Die Verwendung des Begriffs «Zentrum» und ähnliches
 setzt die entsprechenden Kenntnisse und Fähigkeiten von mindestens zwei entsprechend in Berufen des Gesundheitswesens ausgebildeten Personen voraus.
 
-17
-
-311.121
 5.2. Patientendokumentation
 § 55
 Inhalt
@@ -882,9 +896,11 @@ Patienten zu dokumentieren.
 Aufgrund berufsspezifischer Besonderheiten kann von Absatz 1 abgewichen werden.
 1
 
+18
+
+311.121
 § 56
 Form und Führung
-1
 Der Inhalt der Patientendokumentation ist schriftlich oder elektronisch festzuhalten
 und laufend nachzuführen.
 2
@@ -892,6 +908,8 @@ Die Eintragungen müssen datiert und die eintragende Person identifizierbar sein
 3
 Bei Änderungen von Eintragungen ist der ursprünglichen Fassung ein Vermerk mit
 dem neuen Inhalt beizufügen.
+1
+
 § 57
 Aufbewahrung
 1
@@ -923,19 +941,19 @@ Zuständige Behörde gemäss § 21 Abs. 1 GesG ist das Departement.
 
 1
 
-18
+19
 
 311.121
+
 § 61
 Datenbekanntgabe
 1
 Zuständige Behörden gemäss § 21 Abs. 3 GesG sind für
 a) * den Schutz des Kindeswohls die Kindes- und Erwachsenenschutzbehörde, die
-Abklärungsstellen gemäss § 63 Abs. 1 und 2 des Einführungsgesetzes zum
-Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom
-27. März 1911 1), die Anlaufstelle gegen häusliche Gewalt oder die Kinderschutzgruppen an den Kantonsspitälern Aarau und Baden,
+Abklärungsstellen gemäss § 32 Abs. 2 und 3 des Einführungsgesetzes zum
+Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. Juni 2017 1), die Anlaufstelle gegen häusliche Gewalt oder die Kinderschutzgruppen an den Kantonsspitälern Aarau und Baden,
 b) * den Erwachsenenschutz die Kindes- und Erwachsenenschutzbehörde, die
-Abklärungsstellen gemäss § 63 Abs. 1 und 2 EG ZGB oder die Anlaufstelle
+Abklärungsstellen gemäss § 32 Abs. 2 und 3 EG ZGB oder die Anlaufstelle
 gegen häusliche Gewalt,
 c) * die Prüfung einer fürsorgerischen Unterbringung die im Rahmen der Gesetzgebung über die fürsorgerische Unterbringung zur Unterbringung Berechtigten,
 d)
@@ -972,9 +990,9 @@ eine im Anschluss an die Ausbildung zweijährige praktische Tätigkeit in unselb
 
 1)
 
-SAR 210.100
+20
 
-19
+SAR 210.300
 
 311.121
 5
@@ -985,13 +1003,22 @@ Inkrafttreten dieser Verordnung ein Gesuch um Erteilung einer Bewilligung einzur
 Bereits tätige ambulante ärztliche Einrichtungen gemäss Art. 35 Abs. 2 lit. n KVG
 und Institutionen gemäss § 25 Abs. 1 lit. d GesG, haben innert einem Jahr seit Inkrafttreten dieser Verordnung ein Gesuch um Erteilung einer Bewilligung einzureichen.
 § 62a * Übergangsrecht zur Änderung vom 25. Juni 2014
-1
 Bereits tätige Organisationen der Physiotherapie und der Ernährungsberatung gemäss Art. 52a und Art. 52b KVV haben innert zwei Jahren seit Inkrafttreten der
 Änderung vom 25. Juni 2014 ein Gesuch um Erteilung einer Bewilligung einzureichen.
+
+1
+
+§ 62b * Übergangsrecht zur Änderung vom 8. November 2017
+Personen und Organisationen, die bereits gemäss den §§ 10 Abs. 1 lit. q beziehungsweise 35 Abs. 1 lit. l und m tätig sind, haben innert zwei Jahren seit Inkrafttreten der Änderung vom 8. November 2017 ein Gesuch um Erteilung einer Bewilligung einzureichen.
+2
+Naturheilpraktikerinnen und Naturheilpraktiker haben innert fünf Jahren seit Inkrafttreten der Änderung vom 8. November 2017 die Bewilligungsvoraussetzungen
+gemäss § 25a zu erfüllen und ein Gesuch um Erteilung einer Berufsausübungsbewilligung einzureichen.
+1
+
 § 63
 Publikation und Inkrafttreten
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2010 in Kraft.
 1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2010 in Kraft.
 
 Aarau, 11. November 2009
 
@@ -1001,7 +1028,7 @@ BROGLI
 Staatsschreiber
 DR. GRÜNENFELDER
 
-20
+21
 
 311.121
 
@@ -1057,6 +1084,20 @@ Beschluss
 15.03.2017
 15.03.2017
 15.03.2017
+27.09.2017
+27.09.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+
+22
 
 Inkrafttreten
 01.01.2013
@@ -1109,6 +1150,18 @@ Inkrafttreten
 01.05.2017
 01.05.2017
 01.05.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 § 61 Abs. 1, lit. a)
@@ -1161,6 +1214,18 @@ Element
 § 41 Abs. 1
 § 41 Abs. 2, lit. b)
 § 41 Abs. 3
+§ 61 Abs. 1, lit. a)
+§ 61 Abs. 1, lit. b)
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 9 Abs. 2 bis, lit. a)
+§ 9 Abs. 2 bis, lit. b)
+§ 9 Abs. 2 bis, lit. c)
+§ 10 Abs. 1, lit. o)
+§ 10 Abs. 1, lit. p)
+§ 10 Abs. 1, lit. q)
+§ 11
+§ 25a
 
 Änderung
 geändert
@@ -1213,6 +1278,18 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
 
 AGS Fundstelle
 AGS 2012/6-7
@@ -1265,14 +1342,119 @@ AGS 2014/4-7
 AGS 2017/4-7
 AGS 2017/4-7
 AGS 2017/4-7
+AGS 2017/9-15
+AGS 2017/9-15
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
 
-21
+311.121
+Beschluss
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+
+Inkrafttreten
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+Element
+§ 25b
+§ 30 Abs. 4
+§ 33 Abs. 1, lit. h)
+§ 35 Abs. 1, lit. k)
+§ 35 Abs. 1, lit. l)
+§ 35 Abs. 1, lit. m)
+§ 38 Abs. 2, lit. i)
+§ 38 Abs. 2, lit. j)
+§ 43c
+§ 43d
+§ 49 Abs. 1
+§ 49 Abs. 2
+§ 49 Abs. 3
+§ 49 Abs. 4
+§ 54 Abs. 4
+§ 62b
+
+Änderung
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+
+AGS Fundstelle
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+
+23
 
 311.121
 
 Änderungstabelle - Nach Paragraph
 Element
 § 2 Abs. 3
+§ 6 Abs. 1
+§ 6 Abs. 2
 § 7 Abs. 1
 § 7 Abs. 1, lit. c)
 § 7 Abs. 2
@@ -1280,29 +1462,45 @@ Element
 § 8 Abs. 1
 § 9 Abs. 2, lit. a)
 § 9 Abs. 2 bis
+§ 9 Abs. 2 bis, lit. a)
+§ 9 Abs. 2 bis, lit. b)
+§ 9 Abs. 2 bis, lit. c)
 § 9 Abs. 4
+§ 10 Abs. 1, lit. o)
+§ 10 Abs. 1, lit. p)
+§ 10 Abs. 1, lit. q)
 § 10 Abs. 3
 § 10 Abs. 4
+§ 11
 § 19 Abs. 1
 § 25 Abs. 1
 § 25 Abs. 1, lit. a)
 § 25 Abs. 1, lit. b)
 § 25 Abs. 1, lit. c)
+§ 25a
+§ 25b
 § 26 Abs. 1
 § 29
 § 30 Abs. 1
+§ 30 Abs. 4
 § 31 Abs. 4
 § 31 Abs. 5
 § 32 Abs. 1
 § 33 Abs. 1, lit. g)
 § 33 Abs. 1, lit. h)
+§ 33 Abs. 1, lit. h)
 § 34 Abs. 1
 § 35 Abs. 1, lit. i)
 § 35 Abs. 1, lit. j)
 § 35 Abs. 1, lit. k)
+§ 35 Abs. 1, lit. k)
+§ 35 Abs. 1, lit. l)
+§ 35 Abs. 1, lit. m)
 § 36 Abs. 2
 § 38 Abs. 1, lit. b)
 § 38 Abs. 2
+§ 38 Abs. 2, lit. i)
+§ 38 Abs. 2, lit. j)
 § 38 Abs. 3
 § 41 Abs. 1
 § 41 Abs. 1
@@ -1315,18 +1513,14 @@ Element
 § 42 Abs. 2
 § 43a
 § 43b
-§ 47 Abs. 3
-§ 61 Abs. 1, lit. a)
-§ 61 Abs. 1, lit. b)
-§ 61 Abs. 1, lit. c)
-§ 62 Abs. 1
-§ 62 Abs. 4
-§ 62a
+§ 43c
 
-22
+24
 
 Beschluss
 25.06.2014
+08.11.2017
+08.11.2017
 25.06.2014
 25.06.2014
 25.06.2014
@@ -1334,29 +1528,45 @@ Beschluss
 25.06.2014
 25.06.2014
 25.06.2014
+08.11.2017
+08.11.2017
+08.11.2017
+25.06.2014
+08.11.2017
+08.11.2017
+08.11.2017
+25.06.2014
+25.06.2014
+08.11.2017
 25.06.2014
 25.06.2014
 25.06.2014
 25.06.2014
 25.06.2014
+08.11.2017
+08.11.2017
+25.06.2014
+25.06.2014
+25.06.2014
+08.11.2017
 25.06.2014
 25.06.2014
 25.06.2014
 25.06.2014
 25.06.2014
+08.11.2017
 25.06.2014
 25.06.2014
 25.06.2014
 25.06.2014
+08.11.2017
+08.11.2017
+08.11.2017
 25.06.2014
 25.06.2014
 25.06.2014
-25.06.2014
-25.06.2014
-25.06.2014
-25.06.2014
-25.06.2014
-25.06.2014
+08.11.2017
+08.11.2017
 25.06.2014
 25.06.2014
 15.03.2017
@@ -1369,16 +1579,12 @@ Beschluss
 25.06.2014
 25.06.2014
 25.06.2014
-25.06.2014
-30.05.2012
-30.05.2012
-30.05.2012
-25.06.2014
-25.06.2014
-25.06.2014
+08.11.2017
 
 Inkrafttreten
 01.09.2014
+01.01.2018
+01.01.2018
 01.09.2014
 01.09.2014
 01.09.2014
@@ -1386,29 +1592,45 @@ Inkrafttreten
 01.09.2014
 01.09.2014
 01.09.2014
+01.01.2018
+01.01.2018
+01.01.2018
+01.09.2014
+01.01.2018
+01.01.2018
+01.01.2018
+01.09.2014
+01.09.2014
+01.01.2018
 01.09.2014
 01.09.2014
 01.09.2014
 01.09.2014
 01.09.2014
+01.01.2018
+01.01.2018
+01.09.2014
+01.09.2014
+01.09.2014
+01.01.2018
 01.09.2014
 01.09.2014
 01.09.2014
 01.09.2014
 01.09.2014
+01.01.2018
 01.09.2014
 01.09.2014
 01.09.2014
 01.09.2014
+01.01.2018
+01.01.2018
+01.01.2018
 01.09.2014
 01.09.2014
 01.09.2014
-01.09.2014
-01.09.2014
-01.09.2014
-01.09.2014
-01.09.2014
-01.09.2014
+01.01.2018
+01.01.2018
 01.09.2014
 01.09.2014
 01.05.2017
@@ -1421,13 +1643,7 @@ Inkrafttreten
 01.09.2014
 01.09.2014
 01.09.2014
-01.09.2014
-01.01.2013
-01.01.2013
-01.01.2013
-01.09.2014
-01.09.2014
-01.09.2014
+01.01.2018
 
 Änderung
 geändert
@@ -1437,18 +1653,30 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
 geändert
 geändert
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
 geändert
 aufgehoben
 geändert
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -1456,33 +1684,35 @@ geändert
 eingefügt
 geändert
 geändert
-eingefügt
-eingefügt
-geändert
-geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 
 AGS Fundstelle
 AGS 2014/4-7
+AGS 2017/9-25
+AGS 2017/9-25
 AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/4-7
@@ -1490,29 +1720,45 @@ AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/4-7
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2014/4-7
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2014/4-7
+AGS 2014/4-7
+AGS 2017/9-25
 AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/4-7
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2014/4-7
+AGS 2014/4-7
+AGS 2014/4-7
+AGS 2017/9-25
 AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/4-7
+AGS 2017/9-25
 AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/4-7
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
 AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/4-7
-AGS 2014/4-7
-AGS 2014/4-7
-AGS 2014/4-7
-AGS 2014/4-7
-AGS 2014/4-7
-AGS 2014/4-7
+AGS 2017/9-25
+AGS 2017/9-25
 AGS 2014/4-7
 AGS 2014/4-7
 AGS 2017/4-7
@@ -1525,10 +1771,97 @@ AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/4-7
+AGS 2017/9-25
+
+311.121
+Element
+§ 43d
+§ 47 Abs. 3
+§ 49 Abs. 1
+§ 49 Abs. 2
+§ 49 Abs. 3
+§ 49 Abs. 4
+§ 54 Abs. 4
+§ 61 Abs. 1, lit. a)
+§ 61 Abs. 1, lit. a)
+§ 61 Abs. 1, lit. b)
+§ 61 Abs. 1, lit. b)
+§ 61 Abs. 1, lit. c)
+§ 62 Abs. 1
+§ 62 Abs. 4
+§ 62a
+§ 62b
+
+Beschluss
+08.11.2017
+25.06.2014
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+30.05.2012
+27.09.2017
+30.05.2012
+27.09.2017
+30.05.2012
+25.06.2014
+25.06.2014
+25.06.2014
+08.11.2017
+
+Inkrafttreten
+01.01.2018
+01.09.2014
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2013
+01.01.2018
+01.01.2013
+01.01.2018
+01.01.2013
+01.09.2014
+01.09.2014
+01.09.2014
+01.01.2018
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+
+AGS Fundstelle
+AGS 2017/9-25
 AGS 2014/4-7
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
+AGS 2017/9-25
 AGS 2012/6-7
+AGS 2017/9-15
 AGS 2012/6-7
+AGS 2017/9-15
 AGS 2012/6-7
 AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/4-7
+AGS 2017/9-25
+
+25
