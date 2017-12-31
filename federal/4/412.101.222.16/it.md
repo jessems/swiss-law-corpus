@@ -4,8 +4,8 @@ sr: "412.101.222.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/23"
 title: "Ordinanza della SEFRI dell' 8 dicembre 2014 sulla formazione professionale di base Disegnatrice in microtecnica/Disegnatore in microtecnica con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/23/20150201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-23-20150201-it-pdf-a-1.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/23/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-23-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza della SEFRI
 sulla formazione professionale di base
 Disegnatrice in microtecnica/Disegnatore in microtecnica
 con attestato federale di capacità (AFC)
-dell’8 dicembre 2014 (Stato 1° febbraio 2015)
+dell’8 dicembre 2014 (Stato 1° gennaio 2018)
 
 65018
 
@@ -31,14 +31,12 @@ Stampi/forme
 Prototipo
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
-di concerto con la Segreteria di Stato dell’economia (SECO),
-visto l’articolo 19 della legge federale del 13 dicembre 20021 sulla formazione
-professionale di base (LFPr);
+visto l’articolo 19 della legge del 13 dicembre 20021 sulla formazione professionale;
 visto l’articolo 12 dell’ordinanza del 19 novembre 20032 sulla formazione
 professionale (OFPr);
-visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 20073 sulla
-protezione dei giovani lavoratori (OLL 5),
-ordina:
+visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 20073 sulla protezione
+dei giovani lavoratori (OLL 5),
+ordina:4
 
 Sezione 1: Oggetto, indirizzi professionali e durata
 Art. 1
@@ -53,22 +51,28 @@ a.
 utilizzano i programmi informatici per la realizzazione di piani tecnici bidimensionali e di pezzi tridimensionali per il laboratorio di microtecnica e in
 base a richieste specifiche;
 
-b.
-
-conoscono le tecniche di fabbricazione di base e i processi aziendali. Stabiliscono le gamme operative per lo sviluppo dei prodotti e sanno pianificare le
-diverse fasi operative;
-
 RU 2015 185
 1
 RS 412.10
 2
 RS 412.101
 3
-RS 412.101
+RS 822.115
+4
+Nuovo testo giusta il n. I 160 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
 1
 
 412.101.222.16
+
+Istruzione professionale
+
+b.
+
+conoscono le tecniche di fabbricazione di base e i processi aziendali. Stabiliscono le gamme operative per lo sviluppo dei prodotti e sanno pianificare le
+diverse fasi operative;
+
 c.
 
 svolgono le loro mansioni in maniera autonoma all’interno del team. Verificano regolarmente che il loro lavoro sia conforme alle norme di fabbricazione;
@@ -134,12 +138,15 @@ svolgimento di lavorazioni:
 1. preparare le macchine,
 2. lavorare i pezzi,
 3. assemblare i componenti delle macchine,
-4. controllare la conformità;
 
 Formazione professionale di base Disegnatrice in microtecnica/
 Disegnatore in microtecnica con AFC. O della SEFRI
 
+4.
+
 412.101.222.16
+
+controllare la conformità;
 
 b.
 
@@ -175,39 +182,49 @@ professionali per la competenza operativa c.3 si svolge a seconda dell’indiriz
 professionale.
 
 Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
-Art. 5
+Art. 55
 1 All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone
+
 in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro
 e alla protezione della salute e dell’ambiente, in particolare quelle relative alla
-comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi) in questi
-tre settori.
-2 Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
+comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
+2 Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e
+
+considerate nelle procedure di qualificazione.
 3 Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo
 
 sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed
 economici.
-4 In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in
+4 In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4
 
-formazione in conformità con il loro stato di formazione per i lavori che espongono i
-giovani ad agenti chimici pericolosi per la salute e per i lavori con macchine, equipaggiamenti o attrezzi che comportano rischi di infortuni che presumibilmente i
-giovani, per scarsa consapevolezza della sicurezza o per scarsa esperienza o formazione, non possono riconoscere o evitare.
+capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità
+
+5
+
+Nuovo testo giusta il n. II 160 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
 3
 
 412.101.222.16
+
+Istruzione professionale
+
+con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 5 L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette
 
-persone vengano formate, istruite e sorvegliate in maniera adeguata al più elevato
-pericolo d’infortunio; tali precauzioni particolari sono fissate nel piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro
-e la protezione della salute.
+persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato
+pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di
+formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul
+lavoro e la protezione della salute.
 
 Sezione 4:
 Durata della formazione in ciascun luogo di formazione e lingua
 d’insegnamento
 Art. 6
 
-Formazione professionale pratica in azienda e in luoghi
-di formazione equivalenti
+Formazione professionale pratica in azienda e in luoghi di
+formazione equivalenti
 
 La formazione professionale pratica in azienda comprende in media 3–4 giornate
 alla settimana per tutta la durata della formazione professionale di base.
@@ -219,6 +236,7 @@ Scuola professionale
 
 obbligatorio presso la scuola professionale comprende 1800
 lezioni. Dette lezioni sono suddivise secondo la tabella seguente:
+
 Insegnamento
 
 1° anno
@@ -226,6 +244,20 @@ Insegnamento
 2° anno
 
 3° anno
+
+4° anno
+
+Totale
+
+a. Conoscenze professionali
+– Svolgimento di lavorazioni
+Attuazione delle norme relative alla
+sicurezza sul lavoro, alla protezione
+della salute e dell’ambiente
+– Realizzazione di piani
+– Progettazione di prodotti semplici
+– Gestione di processi
+Totale
 
 240
 
@@ -285,20 +317,6 @@ Totale delle lezioni
 
 1800
 
-a. Conoscenze professionali
-– Svolgimento di lavorazioni
-Attuazione delle norme relative alla
-sicurezza sul lavoro, alla protezione
-della salute e dell’ambiente
-– Realizzazione di piani
-– Progettazione di prodotti semplici
-– Gestione di processi
-Totale
-
-4° anno
-
-Totale
-
 350
 (20)
 
@@ -308,12 +326,12 @@ Totale
 
 tenti sono ammesse deroghe minime al numero di lezioni prescritte per anno di
 formazione in un campo di competenze operative.
-3 Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del
-27 aprile 20064 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
-4 La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova
+3 Per
 
-la scuola professionale.
-4
+gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del
+27 aprile 20066 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+
+6
 
 4
 
@@ -324,7 +342,11 @@ Disegnatore in microtecnica con AFC. O della SEFRI
 
 412.101.222.16
 
+4 La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova
+
+la scuola professionale.
 5 È raccomandato l’insegnamento bilingue nella lingua nazionale locale e in un’altra
+
 lingua nazionale o in inglese.
 6 I Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -360,25 +382,24 @@ riporta i contenuti della formazione di base e le disposizioni relative alla
 sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun
 luogo di formazione.
 
-3 Al piano di formazione sono allegati:
+3 Al piano di formazione è allegato l’elenco degli strumenti per la promozione della
 
-a.
+qualità della formazione professionale di base con indicazione del centro di distribuzione.7
 
-l’elenco degli strumenti per la promozione della qualità della formazione
-professionale di base con indicazione del centro di distribuzione;
+7
 
-b.
-
-le misure di accompagnamento riguardanti la sicurezza sul lavoro e la
-protezione della salute.
+Nuovo testo giusta il n. III 31 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
 5
 
 412.101.222.16
 
+Istruzione professionale
+
 Sezione 6:
-Requisiti minimi per i formatori e numero massimo di persone
-in formazione in azienda
+Requisiti minimi per i formatori e numero massimo di persone in
+formazione in azienda
 Art. 10
 
 Requisiti professionali minimi richiesti ai formatori
@@ -415,27 +436,22 @@ Art. 11
 
 Numero massimo di persone in formazione in azienda
 
-Nelle aziende che impiegano un formatore al 100 per cento o
-due formatori ciascuno almeno al 60 per cento può svolgere il
-tirocinio una persona in formazione.
-1
+1 Nelle aziende che impiegano un formatore al 100 per cento o due formatori cia-
 
-Per ogni altro specialista occupato al 100 per cento o per
-ogni due specialisti in più occupati ciascuno almeno al 60 per
-cento può svolgere il tirocinio una persona in formazione in
-più.
-2
+scuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
+2 Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più
 
-È considerato specialista il titolare di un attestato federale di
-capacità o di una qualifica equivalente nel campo della persona in formazione.
-3
+occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in
+formazione in più.
+3 È considerato specialista il titolare di un attestato federale di capacità o di una
 
-Nelle aziende che possono impiegare solo una persona in
-formazione una seconda persona può iniziare il tirocinio quando la prima arriva all’ultimo anno della formazione professionale di base.
-4
+qualifica equivalente nel campo della persona in formazione.
+4 Nelle aziende che possono impiegare solo una persona in formazione una seconda
 
-In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle
-5
+persona può iniziare il tirocinio quando la prima arriva all’ultimo anno della formazione professionale di base.
+5 In casi particolari l’autorità cantonale può autorizzare il superamento del numero
+
+massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
 
 6
 
@@ -444,11 +460,9 @@ Disegnatore in microtecnica con AFC. O della SEFRI
 
 412.101.222.16
 
-aziende di tirocinio che da più anni svolgono la loro funzione di
-formazione con risultati particolarmente positivi.
 Sezione 7:
-Documentazione dell’apprendimento, rapporto di formazione
-e documentazione delle prestazioni
+Documentazione dell’apprendimento, rapporto di formazione e
+documentazione delle prestazioni
 Art. 12
 
 Documentazione dell’apprendimento
@@ -501,6 +515,8 @@ calcolo della nota dei luoghi di formazione secondo l’articolo 19 capoverso 3.
 
 412.101.222.16
 
+Istruzione professionale
+
 Sezione 8: Procedure di qualificazione
 Art. 16
 
@@ -532,8 +548,8 @@ Nelle procedure di qualificazione occorre dimostrare di aver acquisito le compet
 operative di cui all’articolo 4.
 Art. 18
 
-Durata e svolgimento della procedura di qualificazione
-con esame finale
+Durata e svolgimento della procedura di qualificazione con esame
+finale
 
 1 Nella procedura di qualificazione con esame finale vengono esaminate, nel modo
 indicato, le competenze operative dei seguenti campi di qualificazione:
@@ -646,7 +662,7 @@ orale
 20 %
 
 «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza
-della SEFRI del 27 aprile 20065 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+della SEFRI del 27 aprile 20068 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 2 Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti
 
@@ -673,16 +689,18 @@ la nota complessiva raggiunge almeno il 4.
 
 delle note ponderate dei singoli campi di qualificazione dell’esame finale e della
 nota ponderata dei luoghi di formazione.
+3 Per nota dei luoghi di formazione si intende la media arrotondata a un decimale
 
-5
+delle note relative a:
+8
 
 RS 412.101.241
 
 9
 
 412.101.222.16
-3 Per nota dei luoghi di formazione si intende la media arrotondata a un decimale
-delle note relative a:
+
+Istruzione professionale
 
 a.
 
@@ -732,11 +750,9 @@ OFPr.
 
 2 Qualora si debba ripetere un campo di qualificazione, esso va ripetuto interamente.
 3 Il campo di qualificazione dell’esame parziale deve essere ripetuto al più tardi
-
 insieme all’esame finale.
-4 Qualora
+4 Qualora si ripeta l’esame finale senza frequentare nuovamente l’insegnamento
 
-si ripeta l’esame finale senza frequentare nuovamente l’insegnamento
 professionale, resta valida la nota relativa all’insegnamento professionale conseguita
 in precedenza. Se si ripetono almeno due semestri di insegnamento professionale,
 per il calcolo della nota relativa all’insegnamento professionale fanno stato solo le
@@ -754,22 +770,21 @@ Caso particolare
 
 regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza
 viene meno la nota dei luoghi di formazione.
-
-10
-
-Formazione professionale di base Disegnatrice in microtecnica/
-Disegnatore in microtecnica con AFC. O della SEFRI
-
-412.101.222.16
-
 2 Per il calcolo della nota complessiva valgono le note sottoelencate con la seguente
 
 ponderazione:
 a.
 
+10
+
 esame parziale: 20 per cento;
 
+Formazione professionale di base Disegnatrice in microtecnica/
+Disegnatore in microtecnica con AFC. O della SEFRI
+
 b.
+
+412.101.222.16
 
 lavoro pratico: 40 per cento;
 
@@ -784,6 +799,7 @@ cultura generale: 20 per cento.
 Sezione 9: Attestazioni e titolo
 Art. 22
 1 Chi ha superato la procedura di qualificazione consegue l’attestato federale di
+
 capacità (AFC).
 2 L’attestato federale di capacità conferisce il diritto di avvalersi del titolo legalmen-
 
@@ -832,18 +848,19 @@ almeno un rappresentante della Confederazione e uno dei Cantoni.
 2 Le regioni linguistiche sono adeguatamente rappresentate.
 3 Gli indirizzi professionali devono essere rappresentati.
 4 La Commissione si autocostituisce.
-
-11
-
-412.101.222.16
 5 Essa svolge in particolare i seguenti compiti:
 
 a.
 
 verifica costantemente, ma almeno ogni cinque anni, l’ordinanza sulla formazione professionale di base e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici. Nella verifica tiene conto
+11
+
+412.101.222.16
+
+Istruzione professionale
+
 di eventuali nuovi aspetti organizzativi della formazione professionale di
 base;
-
 b.
 
 chiede alla competente organizzazione del mondo del lavoro di presentare
@@ -871,8 +888,9 @@ Organizzazione e responsabili dei corsi interaziendali
 
 responsabile dei corsi interaziendali l’associazione Convention patronale de
 l’industrie horlogère suisse (CP).
+2 In collaborazione con le organizzazioni del mondo del lavoro competenti, i Can-
 
-2 In collaborazione con le organizzazioni del mondo del lavoro competenti, i Cantoni possono delegare a un altro ente responsabile lo svolgimento dei corsi interaziendali, in particolare se non sono più garantiti la qualità o lo svolgimento degli
+toni possono delegare a un altro ente responsabile lo svolgimento dei corsi interaziendali, in particolare se non sono più garantiti la qualità o lo svolgimento degli
 stessi.
 3 I Cantoni disciplinano con l’ente responsabile l’organizzazione e lo svolgimento
 
@@ -888,19 +906,23 @@ Abrogazione di altri atti normativi
 
 1 Sono abrogati:
 
-6
-7
-
-12
-
 a.
 
 il regolamento del 30 gennaio 2002 concernente il tirocinio e l’esame finale
-di tirocinio – Disegnatore in microtecnica/Disegnatrice in microtecnica6;
+di tirocinio – Disegnatore in microtecnica/Disegnatrice in microtecnica9;
 
 b.
 
-il programma d’insegnamento professionale del 30 gennaio 2002 – Disegnatore in microtecnica/Disegnatrice in microtecnica7.
+il programma d’insegnamento professionale del 30 gennaio 2002 – Disegnatore in microtecnica/Disegnatrice in microtecnica10.
+
+2 È revocata l’approvazione del regolamento del 30 gennaio 2002 concernente i corsi
+
+d’introduzione per disegnatori in microtecnica.
+
+9
+10
+
+12
 
 FF 2002 4166
 FF 2002 4166
@@ -908,22 +930,20 @@ FF 2002 4166
 Formazione professionale di base Disegnatrice in microtecnica/
 Disegnatore in microtecnica con AFC. O della SEFRI
 
-412.101.222.16
-
-2 È revocata l’approvazione del regolamento del 30 gennaio 2002 concernente i corsi
-d’introduzione per disegnatori in microtecnica.
-
 Art. 26
+
+412.101.222.16
 
 Disposizioni transitorie
 
 1 Le persone che hanno iniziato la formazione di disegnatore in microtecnica prima
 
 del 1° febbraio 2015 la portano a termine in base al diritto anteriore.
-2 Chi ripete la procedura di qualificazione con esame finale per disegnatore in
+2 Chi
+
+ripete la procedura di qualificazione con esame finale per disegnatore in
 microtecnica entro il 31 dicembre 2020, viene valutato, su richiesta, in base al diritto
 anteriore.
-
 Art. 27
 
 Entrata in vigore
@@ -932,6 +952,7 @@ Entrata in vigore
 
 2015.
 2 Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo
+
 (art. 16–22), ad eccezione delle disposizioni relative all’esame parziale, entrano in
 vigore il 1° gennaio 2019.
 3 Le disposizioni concernenti l’esame parziale entrano in vigore il 1° gennaio 2017.
@@ -941,3 +962,5 @@ vigore il 1° gennaio 2019.
 412.101.222.16
 
 14
+
+Istruzione professionale
