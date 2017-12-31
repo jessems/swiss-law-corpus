@@ -4,8 +4,8 @@ sr: "412.101.220.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/292"
 title: "Verordnung des SBFI vom 27. April 2015 über die berufliche Grundbildung Montage-Elektrikerin/Montage-Elektriker mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/292/20150601/de/xml/fedlex-data-admin-ch-eli-cc-2015-292-20150601-de-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/292/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2015-292-20180101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,18 +13,16 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Montage-Elektrikerin/Montage-Elektriker <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 27. April 2015 (Stand am 1. Juni 2015)
+vom 27. April 2015 (Stand am 1. Januar 2018)
 
-| 47419 | Montage-Elektrikerin EFZ/Montage-Elektriker EFZ |
+| 47419 | Montage-Elektrikerin EFZ/Montage-Elektriker EFZ Electricienne de montage CFC/Electricien de montage CFC Elettricista di montaggio AFC |
 |---|---|
-|  | Electricienne de montage CFC/Electricien de montage CFC |
-|  | Elettricista di montaggio AFC |
 
-Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI), <br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft (SECO),
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1] (BBG), auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-verordnet:
+verordnet:[^4]
 
 # 1. Abschnitt: Gegenstand und Dauer
 
@@ -89,23 +87,17 @@ Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 7
+###### Art. 7[^5]
 
 <sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
 <sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen vermittelt.
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup>
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
-In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden:
-
-- a. Arbeiten mit Maschinen, Ausrüstungen oder Werkzeugen, die mit Unfallgefahren verbunden sind, von denen anzunehmen ist, dass Jugendliche sie wegen mangelnden Sicherheitsbewusstseins oder wegen mangelnder Erfahrung oder Ausbildung nicht erkennen oder nicht abwenden können;
-- b. Arbeiten, bei denen eine erhebliche Brand-, Explosions-, Unfall-, Erkrankungs- oder Vergiftungsgefahr besteht;
-- c. Arbeiten in gefährlichen Höhen.
-
-<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 # 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 
@@ -140,28 +132,23 @@ Der Bildungsplan hat folgenden Inhalt:
 - c. Er bezeichnet die Trägerschaft der überbetrieblichen Kurse und legt deren Organisation und Aufteilung über die Dauer der beruflichen Grundbildung fest;
 - d. Er bezieht die Handlungskompetenzen konsistent auf das Qualifikationsverfahren und beschreibt dessen System.
 
-<sup>3</sup>
-
-Dem Bildungsplan angefügt sind:
-
-- a. das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle;
-- b. die begleitenden Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes.
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^6]
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
 ###### Art. 12 Fachliche Mindestanforderungen an Berufsbildnerinnen <br>und Berufsbildner
 
-<sup>1</sup> Lernende dürfen in Betrieben ausgebildet werden, die gemäss der Verordnung vom 7. November 2001[^5] über elektrische Niederspannungsinstallationen (NIV) über eine allgemeine Installationsbewilligung verfügen oder eine gemäss NIV fachkundige Person beschäftigen. Die fachkundige Person bestimmt eine Berufsbildnerin oder einen Berufsbildner nach Absatz 2. Eine Teilzeitbeschäftigung der fachkundigen Person von mindestens 40 Prozent ist möglich, wenn im Betrieb zusätzlich mindestens eine Person nach Abs. 2 beschäftigt ist, welche die Betreuung der Lernenden sicherstellen.
+<sup>1</sup> Lernende dürfen in Betrieben ausgebildet werden, die gemäss der Verordnung vom 7. November 2001[^8] über elektrische Niederspannungsinstallationen (NIV) über eine allgemeine Installationsbewilligung verfügen oder eine gemäss NIV fachkundige Person beschäftigen. Die fachkundige Person bestimmt eine Berufsbildnerin oder einen Berufsbildner nach Absatz 2. Eine Teilzeitbeschäftigung der fachkundigen Person von mindestens 40 Prozent ist möglich, wenn im Betrieb zusätzlich mindestens eine Person nach Abs. 2 beschäftigt ist, welche die Betreuung der Lernenden sicherstellen.
 
 <sup>2</sup>
 
 Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
 
-- a. Elektroinstallateurin EFZ oder Elektroinstallateur EFZ mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet unter fachkundiger Leitung gemäss NIV[^6];
+- a. Elektroinstallateurin EFZ oder Elektroinstallateur EFZ mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet unter fachkundiger Leitung gemäss NIV[^9];
 - b. gelernte Elektromonteurin oder gelernter Elektromonteur mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet unter fachkundiger Leitung gemäss NIV;
 - c. einschlägiger Abschluss der höheren Berufsbildung mit mindestens 5 Jahren beruflicher Praxis im Lehrgebiet unter fachkundiger Leitung gemäss NIV;
 - d. einschlägiger Hochschulabschluss mit mindestens 5 Jahren beruflicher Praxis im Lehrgebiet unter fachkundiger Leitung gemäss NIV;
@@ -228,7 +215,7 @@ Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung 
 - c.
   ausserhalb eines geregelten Bildungsganges und:
   - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-  - 2. von dieser beruflichen Erfahrung mindestens 2 Jahre im Bereich der Montage-Elektrikerinnen und Montage-Elektriker unter fachkundiger Leitung nach NIV[^7] erworben hat, und
+  - 2. von dieser beruflichen Erfahrung mindestens 2 Jahre im Bereich der Montage-Elektrikerinnen und Montage-Elektriker unter fachkundiger Leitung nach NIV[^10] erworben hat, und
   - 3. glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
 
 ###### Art. 20 Gegenstand der Qualifikationsverfahren
@@ -243,7 +230,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 
 - a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 14 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation darf als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^11] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -346,7 +333,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 27 Aufhebung anderer Erlasse
 
-<sup>1</sup> Die Verordnung des SBFI vom 20. Dezember 2006[^9] über die berufliche Grundbildung Montage-Elektrikerin/Montage-Elektriker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+<sup>1</sup> Die Verordnung des SBFI vom 20. Dezember 2006[^12] über die berufliche Grundbildung Montage-Elektrikerin/Montage-Elektriker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 <sup>2</sup> Die Genehmigung des Bildungsplans Montage-Elektrikerin/Montage-Elektriker vom 20. Dezember 2006 wird widerrufen.
 
@@ -365,9 +352,12 @@ Sie hat insbesondere folgende Aufgaben:
 [^1]: SR 412.10
 [^2]: SR 412.101
 [^3]: SR 822.115
-[^4]: SR 412.101.241
-[^5]: SR 734.27
-[^6]: SR 734.27
-[^7]: SR 734.27
-[^8]: SR 412.101.241
-[^9]: AS 2007 611
+[^4]: Fassung gemäss Ziff. I 34 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 34 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: Fassung gemäss Ziff. III 12 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^7]: SR 412.101.241
+[^8]: SR 734.27
+[^9]: SR 734.27
+[^10]: SR 734.27
+[^11]: SR 412.101.241
+[^12]: AS 2007 611
