@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "146.11"
 title: "Dienstordnung der Bildungs-, Kultur- und Sportdirektion BL"
 lang: "de"
-version: "2013-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/146.11/versions/2081/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/146.11/versions/2100/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3103"
 format: "lexwork"
 ---
@@ -13,33 +13,39 @@ format: "lexwork"
 
 Dienstordnung<br>der Bildungs-, Kultur- und Sportdirektion BL
 
-Vom 15.01.2013 (Stand 01.01.2013)
+Vom 15.01.2013 (Stand 01.01.2018)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 6 des Dekretes vom 6. Juni 1983[^1] zum Verwaltungsorganisationsgesetz, beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+
+gestützt auf § 20 Absatz 4 und § 24 des Gesetzes vom 28. September 2017[^1] über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), \*
+
+beschliesst:
 
 ###### § 1 Aufgaben
 
 <sup>1</sup> In den Geschäftsbereich der Bildungs-, Kultur- und Sportdirektion (BKSD) fallen alle Aufgaben auf den Gebieten der Bildung auf allen Stufen, Kind und Jugend, Behindertenangebote sowie Kultur und Sport, sofern und soweit sie nicht ausdrücklich einer anderen Direktion, den Gemeinden, einem speziellen Gremium oder einer Institution zugewiesen sind.
 
+<sup>2</sup> Die BKSD nimmt zudem Aufgaben in den folgenden Bereichen wahr: \*
+
+- a. Projekte im Bildungssektor;
+- b. Trägerschaftsverantwortung für die Hochschulen.
+
 ###### § 2 Gliederung der Direktion
 
-<sup>1</sup> Die BKSD untersteht der Direktionsvorsteherin oder dem Direktionsvorsteher und umfasst folgende Dienststellen:
+<sup>1</sup> Die Gliederung der Direktion in Dienststellen richtet sich nach § 8 der Verordnung vom 19. Dezember 2017[^2] zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft. \*
 
-- a. Generalsekretariat,
-- b. Volksschulen,
-- c. Gymnasien,
-- d. Berufsbildung und Berufsberatung,
-- e. Erwachsenenbildung,
-- f. Schulpsychologie,
-- g. Kind, Jugend und Behindertenangebote,
-- h. Kultur,
-- i. Sport,
-- j. Schul- und Büromaterial und Verlag des Kantons Basel-Landschaft.
+- a. \* …
+- b. \* …
+- c. \* …
+- d. \* …
+- e. \* …
+- f. \* …
+- g. \* …
+- h. \* …
+- i. \* …
+- j. \* …
 
-<sup>2</sup> Sie nimmt zudem Aufgaben in den folgenden Bereichen wahr:
-
-- a. Projekte im Bildungssektor,
-- b. Trägerschaftsverantwortung für die Hochschulen.
+<sup>2</sup> … \*
 
 ###### § 3 Führung der Direktion
 
@@ -126,7 +132,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 6 des Dekretes 
 
 ###### § 12 Schlussbestimmungen
 
-<sup>1</sup> Die Dienstordnung vom 22. Dezember 1998[^2] der Bildungs-, Kultur- und Sportdirektion wird aufgehoben.
+<sup>1</sup> Die Dienstordnung vom 22. Dezember 1998[^3] der Bildungs-, Kultur- und Sportdirektion wird aufgehoben.
 
 <sup>2</sup> Diese Dienstordnung tritt rückwirkend am 1. Januar 2013 in Kraft.
 
@@ -139,12 +145,41 @@ GS 38.0001
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 15.01.2013 | 01.01.2013 | Erlass | Erstfassung | GS 38.0001 |
+| 19.12.2017 | 01.01.2018 | Ingress | geändert | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 1 Abs. 2 | eingefügt | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1 | geändert | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. a. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. b. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. c. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. d. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. e. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. f. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. g. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. h. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. i. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. j. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 2 | aufgehoben | GS 2017.086 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 15.01.2013 | 01.01.2013 | Erstfassung | GS 38.0001 |
+| Ingress | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
+| § 1 Abs. 2 | 19.12.2017 | 01.01.2018 | eingefügt | GS 2017.086 |
+| § 2 Abs. 1 | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
+| § 2 Abs. 1, Bst. a. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 2 Abs. 1, Bst. b. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 2 Abs. 1, Bst. c. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 2 Abs. 1, Bst. d. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 2 Abs. 1, Bst. e. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 2 Abs. 1, Bst. f. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 2 Abs. 1, Bst. g. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 2 Abs. 1, Bst. h. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 2 Abs. 1, Bst. i. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 2 Abs. 1, Bst. j. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 2 Abs. 2 | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
 
-[^1]: GS 28.448, SGS 140.1
-[^2]: GS 33.549, SGS 146.11
+[^1]: GS 2017.083, SGS 140
+[^2]: GS 2017.086, SGS 140.11
+[^3]: GS 33.549, SGS 146.11
