@@ -4,8 +4,8 @@ sr: "412.101.220.80"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/866"
 title: "Verordnung des SBFI vom 1. November 2013 über die berufliche Grundbildung Berufsfeld Verkehrswegbau mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/866/20140101/de/xml/fedlex-data-admin-ch-eli-cc-2013-866-20140101-de-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/866/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2013-866-20180101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Berufsfeld Verkehrswegbau <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 1. November 2013 (Stand am 1. Januar 2014)
+vom 1. November 2013 (Stand am 1. Januar 2018)
 
 | 51416 | Gleisbauerin EFZ/Gleisbauer EFZ |
 |---|---|
@@ -40,11 +40,11 @@ vom 1. November 2013 (Stand am 1. Januar 2014)
 |  | Constructrice de routes CFC/Constructeur de routes CFC |
 |  | Costruttrice stradale AFC/Costruttore stradale AFC |
 
-Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI), <br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft (SECO),
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1] (BBG),<br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) und<br>auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung vom 28. September 2007<sup>[^3]</sup> (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-verordnet:
+verordnet:[^4]
 
 # 1. Abschnitt: Gegenstand und Dauer
 
@@ -147,25 +147,17 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 5
+###### Art. 5[^5]
 
 <sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
 <sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen vermittelt.
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup>
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
-In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden:
-
-- a. Arbeiten mit Maschinen, Ausrüstungen oder Werkzeugen, die mit Unfallgefahren verbunden sind, von denen anzunehmen ist, dass Jugendliche sie wegen mangelnden Sicherheitsbewusstseins oder wegen mangelnder Erfahrung oder Ausbildung nicht erkennen oder nicht abwenden können;
-- b. Arbeiten, bei denen eine erhebliche Brand-, Explosions-, Unfall-, Erkrankungs- oder Vergiftungsgefahr besteht;
-- c. Arbeiten unter Tag, unter Wasser, in gefährlichen Höhen, in engen Räumen oder bei Einsturzgefahr;
-- d. Arbeiten, die mit gesundheitsgefährdenden physikalischen Einwirkungen verbunden sind, namentlich ionisierende Strahlungen; Arbeiten bei extremer Hitze, Kälte oder erheblicher Nässe; Arbeiten mit erheblichen Stössen, Lärm oder Erschütterungen;
-- e. Arbeiten mit gesundheitsgefährdenden chemischen Agenzien.
-
-<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden. Diese besonderen Vorkehrungen werden im Bildungsplan in Leistungszielen zur Arbeitssicherheit und zum Gesundheitsschutz festgelegt.
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 # 4. Abschnitt: Umfang der Bildung an den einzelnen Lernorten und Unterrichtssprache
 
@@ -185,12 +177,12 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 | – berufsspezifische Handlungskompetenzbereiche | 80 | 120 | 160 | 360 |
 | Total | 200 | 200 | 200 | 600 |
 | b. Allgemeinbildung | 120 | 120 | 120 | 360 |
-| c. Sport | 40 | 40 | 40 | 120 |
-| Total Lektionen | 360 | 360 | 360 | 1080 |
+| c. Sport | [tab]40 | [tab]40 | [tab]40 | [tab]120 |
+| [tab]**Total Lektionen** | [tab]**360** | [tab]**360** | [tab]**360** | [tab]**1080** |
 
 <sup>2</sup> Geringfügige Abweichungen der vorgegebenen Anzahl der Lektionen pro Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>4</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 
@@ -214,7 +206,7 @@ Die Tage und die Inhalte sind wie folgt auf 7–10 überbetriebliche Kurse aufge
 | A2 | Ausführen allgemeiner Arbeiten im Verkehrswegbau | – Objekt einmessen und abstecken | 1. | 5 |
 | A3 | Organisieren der Arbeiten und Gewährleisten von Arbeitssicherheit, Gesundheitsschutz sowie Umweltschutz Ausführen allgemeiner Arbeiten im Verkehrswegbau | – Maschinen, Geräte und Werkzeuge bedienen und warten– Natursteinblöcke und Steinkörbe versetzen– Arbeitssicherheit und Gesundheitsschutz | 1. | 5 |
 | A4 | Organisieren der Arbeiten und Gewährleisten von Arbeitssicherheit, Gesundheitsschutz sowie Umweltschutz Ausführen allgemeiner Arbeiten im Verkehrswegbau | – Arbeits- und Baustellen vorbereiten– Arbeits- und Baustellen einrichten und abräumen– Betonarbeiten für kleinere Objekte im Team gemäss Plan ausführen– Betonfertigelemente versetzen– Arbeitssicherheit und Gesundheitsschutz | 1. | 5 |
-| Total Tage |  | **20** |  |  |
+| **Total Tage** |  |  |  | **20** |
 
 - b. Berufsspezifische überbetriebliche Kurse für Gleisbauerin EFZ und Gleisbauer EFZ:
 
@@ -223,7 +215,7 @@ Die Tage und die Inhalte sind wie folgt auf 7–10 überbetriebliche Kurse aufge
 | GLB1 | Ausführen von Gleisbauarbeiten | – Gleise montieren und unterhalten | 1. | 5 |
 | GLB2 | Ausführen von Gleisbauarbeiten | – Vermessungen und Versicherungen von Gleisen– Gleis- und Weichenkontrollen– Umgebungsarbeiten | 2. | 5 |
 | GLB3 | Ausführen von Gleisbauarbeiten | – Weichen montieren und unterhalten | 3. | 5 |
-| Total Tage |  | **15** |  |  |
+| **Total Tage** |  |  |  | **15** |
 
 - c. Berufsspezifische überbetriebliche Kurse für Grundbauerin EFZ und Grundbauer EFZ:
 
@@ -232,7 +224,7 @@ Die Tage und die Inhalte sind wie folgt auf 7–10 überbetriebliche Kurse aufge
 | GRB1 | Ausführen von Grundbauarbeiten | – Aufschlussbohrungen/Rammsondierungen | 1. | 5 |
 | GRB2 | Ausführen von Grundbauarbeiten | – Grundwasserfassung/-absenkung– Baugrubenabschlüsse, Aussteifungen, Spritzbetonarbeiten | 2. | 5 |
 | GRB3 | Ausführen von Grundbauarbeiten | – Anker-, Vernagelungs-, Injektions-arbeiten – Pfahl- und Jettingarbeiten | 3. | 5 |
-| Total Tage |  | **15** |  |  |
+| **Total Tage** |  |  |  | **15** |
 
 - d. Berufsspezifische Kurse für Industrie- und Unterlagsbodenbauerin EFZ und ­bauer EFZ:
 
@@ -243,7 +235,7 @@ Die Tage und die Inhalte sind wie folgt auf 7–10 überbetriebliche Kurse aufge
 | IUB3 | Ausführen von Arbeiten an schwimmenden Estrichen und Industrie-böden | [tab]Kunstharzbeläge– Untergrundprüfung/-vorbereitung– Fugen, Abschlussprofile, Nebenarbeiten– Schwimmende Estriche und Industrieböden erstellen | 2. | 10 |
 | IUB4 | Ausführen von Arbeiten an schwimmenden Estrichen und Industrie-böden | [tab]Zement-Kunstharzbeläge– Untergrundprüfung/-vorbereitung– Fugen, Abschlussprofile, Nebenarbeiten– Schwimmende Estriche und Industrieböden erstellen | 3. | 5 |
 | IUB5 | Ausführen von Arbeiten an schwimmenden Estrichen und Industrie-böden | [tab]Spezialbeläge– Untergrundprüfung/-vorbereitung– Fugen, Abschlussprofile, Nebenarbeiten– Schwimmende Estriche und Industrieböden erstellen | 3. | 5 |
-| Total Tage |  | **30** |  |  |
+| **Total Tage** |  |  |  | **30** |
 
 - e. Berufsspezifische überbetriebliche Kurse für Pflästerin EFZ und Pflästerer EFZ:
 
@@ -255,7 +247,7 @@ Die Tage und die Inhalte sind wie folgt auf 7–10 überbetriebliche Kurse aufge
 | PFL4 | Ausführen von Pflästererarbeiten | – Naturstein-/Trockenmauern inkl. Sanierung | 2. | 5 |
 | PFL5 | Ausführen von Pflästererarbeiten | – Absteckungen– Kunstpflästerungen– Randabschlüsse | 3. | 5 |
 | PFL6 | Ausführen von Pflästererarbeiten | – Unterhalt und Sanierung von Natursteinbelägen– Randabschlüsse | 3. | 5 |
-| Total Tage |  | **30** |  |  |
+| [tab]**Total Tage** | [tab] | [tab] | [tab] | [tab]**30** |
 
 - f. Berufsspezifische überbetriebliche Kurse für Strassenbauerin EFZ und Strassenbauer EFZ:
 
@@ -267,7 +259,7 @@ Die Tage und die Inhalte sind wie folgt auf 7–10 überbetriebliche Kurse aufge
 | STB4 | Ausführen von Strassenbauarbeiten | – Einbau bitumenhaltiger Beläge – Sanierung bitumenhaltiger Beläge | 2. | 5 |
 | STB5 | Ausführen von Strassenbauarbeiten | – Einbau bitumenhaltiger Beläge – Sanierung bitumenhaltiger Beläge | 3. | 5 |
 | STB6 | Ausführen von Strassenbauarbeiten | – Einbau bitumenhaltiger Beläge – Sanierung bitumenhaltiger Beläge | 3. | 5 |
-| Total Tage |  | **30** |  |  |
+| **Total Tage** |  |  |  | **30** |
 
 <sup>3</sup> Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.
 
@@ -372,7 +364,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 |---|---|---|
 | 1 | Organisieren der Arbeiten und Gewährleisten von Arbeitssicherheit, Gesundheitsschutz sowie Umweltschutz | 20 % |
 | 2 | Ausführen allgemeiner Arbeiten im Verkehrswegbau | 10 % |
-| 3 | Ausführen von berufsspezifischen Arbeiten | 70 % |
+| [tab]3 | [tab]Ausführen von berufsspezifischen Arbeiten | [tab]70 % |
 
 -
   Die vorgegebene praktische Arbeit dauert:
@@ -390,7 +382,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 |  | Ausführen allgemeiner Arbeiten im Verkehrswegbau |  |  |  |
 | 2 | Ausführen von berufsspezifischen Arbeiten | 60 Min. | 30 Min. | 70 % |
 
-- a. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^5] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- a. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -517,7 +509,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 25 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung des SBFI vom 18. Dezember 2007[^6] über die berufliche Grundbildung Berufsfeld «Verkehrswegbau» wird aufgehoben.
+<sup>1</sup> Die Verordnung des SBFI vom 18. Dezember 2007[^8] über die berufliche Grundbildung Berufsfeld «Verkehrswegbau» wird aufgehoben.
 
 <sup>2</sup> Die Genehmigung des Bildungsplans Berufsfeld «Verkehrswegbau» vom 18. Dezember 2007 wird widerrufen.
 
@@ -536,6 +528,8 @@ Sie hat insbesondere folgende Aufgaben:
 [^1]: SR 412.10
 [^2]: SR 412.101
 [^3]: SR 822.115
-[^4]: SR 412.101.241
-[^5]: SR 412.101.241
-[^6]: SR 412.101.220.80
+[^4]: Fassung gemäss Ziff. I 55 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 55 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: SR 412.101.241
+[^7]: SR 412.101.241
+[^8]: SR 412.101.220.80
