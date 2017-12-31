@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.110"
 title: "Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.110/versions/3879/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.110/versions/4224/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32082"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt[^1]
 
 (Polizeiverordnung, PolV)
 
-Vom 3. Juni 1997 (Stand 1. Juli 2016)
+Vom 3. Juni 1997 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -76,7 +76,7 @@ beschliesst:
 
 ###### § 7 Erstattung der Ausbildungskosten
 
-<sup>1</sup> Die maximale Rückerstattungssumme beträgt 20'000 Franken.
+<sup>1</sup> Die maximale Rückerstattungssumme beträgt 30'000 Franken. \*
 
 ###### § 8 Bewaffnung
 
@@ -267,6 +267,7 @@ KB 11.06.1997
 | 17.05.2011 | 22.05.2011 | § 18 Abs. 1, lit. 7. | geändert | - |
 | 17.05.2011 | 22.05.2011 | § 18 Abs. 3 | geändert | - |
 | 28.06.2016 | 01.07.2016 | § 1a | eingefügt | KB 02.07.2016 |
+| 22.08.2017 | 01.01.2018 | § 7 Abs. 1 | geändert | KB 26.08.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -274,6 +275,7 @@ KB 11.06.1997
 |---|---|---|---|---|
 | Erlass | 03.06.1997 | 01.07.1997 | Erstfassung | KB 11.06.1997 |
 | § 1a | 28.06.2016 | 01.07.2016 | eingefügt | KB 02.07.2016 |
+| § 7 Abs. 1 | 22.08.2017 | 01.01.2018 | geändert | KB 26.08.2017 |
 | § 13a | 16.12.1997 | 01.01.1998 | eingefügt | - |
 | § 17 Abs. 1 | 17.05.2011 | 22.05.2011 | geändert | - |
 | § 17 Abs. 1, lit. 4. | 17.05.2011 | 22.05.2011 | geändert | - |
