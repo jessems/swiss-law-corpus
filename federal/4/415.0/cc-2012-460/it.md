@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/460"
 title: "Legge federale del 17 giugno 2011 sulla promozione dello sport e dell'attività fisica (Legge sulla promozione dello sport, LPSpo)"
 short: "LPSpo"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-460-20130101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-460-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla promozione dello sport e dell’attività fisica
 415.0
 
 (Legge sulla promozione dello sport, LPSpo)
-del 17 giugno 2011 (Stato 1° gennaio 2013)
+del 17 giugno 2011 (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 68 della Costituzione federale1;
@@ -76,6 +76,7 @@ misure di promozione dello sport e dell’attività fisica.
 2 La Confederazione promuove l’iniziativa privata e collabora in particolare con le
 
 federazioni sportive svizzere.
+
 RU 2012 3953
 1
 RS 101
@@ -143,7 +144,7 @@ consente loro di vivere lo sport in tutte le sue dimensioni.
 
 2
 
-Legge sulla promozione dello sport
+L sulla promozione dello sport
 
 Art. 7
 
@@ -268,7 +269,7 @@ sport proponendo formazioni e perfezionamento a livello terziario.
 
 4
 
-Legge sulla promozione dello sport
+L sulla promozione dello sport
 
 415.0
 
@@ -301,10 +302,11 @@ b.
 
 sostiene la formazione e il perfezionamento degli allenatori;
 
-c.
-
-offre la possibilità agli sportivi di punta di sviluppare il loro livello competitivo durante il servizio militare o di protezione civile.
-
+c.3 offre agli sportivi di punta nonché a militari o a membri della protezione
+civile impiegati come allenatori, assistenti o funzionari a favore di sportivi di
+punta la possibilità di mettere a profitto il servizio militare o di protezione
+civile obbligatorio o volontario per lo sviluppo del livello competitivo e per
+le gare degli sportivi di punta.
 3 Può promuovere offerte che consentono di conciliare sport e formazione.
 
 Art. 17
@@ -320,19 +322,26 @@ Cantoni contribuiscano in misura adeguata ai costi.
 stazioni sportive internazionali. Al riguardo, collabora con i Cantoni e i Comuni
 interessati, nonché con le federazioni sportive organizzatrici.
 
-Capitolo 5: Correttezza e sicurezza
-Sezione 1: Misure generali
-Art. 18
-1 La Confederazione si impegna per il rispetto della correttezza e della sicurezza
+3
 
-nello sport. Combatte gli effetti collaterali indesiderati dello sport.
+Nuovo testo giusta il n. 6 dell’all. alla LF 18 mar. 2016, in vigore dal 1° gen. 2018
+(RU 2016 4277, 2017 2297; FF 2014 5939).
+
 5
 
 415.0
 
 Sport e attività fisica
 
-2 Collabora con i Cantoni e le federazioni. Subordina la concessione di aiuti finanziari all’associazione mantello delle federazioni sportive svizzere, ad altre organizzazioni sportive o a organizzatori responsabili di manifestazioni sportive al loro
+Capitolo 5: Correttezza e sicurezza
+Sezione 1: Misure generali
+Art. 18
+1 La Confederazione si impegna per il rispetto della correttezza e della sicurezza
+
+nello sport. Combatte gli effetti collaterali indesiderati dello sport.
+2 Collabora con i Cantoni e le federazioni. Subordina la concessione di aiuti finan-
+
+ziari all’associazione mantello delle federazioni sportive svizzere, ad altre organizzazioni sportive o a organizzatori responsabili di manifestazioni sportive al loro
 impegno per uno sport corretto e sicuro.
 3 Può attuare direttamente misure preventive nell’ambito di programmi e progetti.
 
@@ -371,16 +380,16 @@ misure necessarie.
 4 Indipendentemente da un eventuale procedimento penale, l’organo competente per
 
 le misure antidoping di cui all’articolo 19 può disporre la confisca e la distruzione di
-prodotti dopanti o di oggetti destinati direttamente allo sviluppo e all’applicazione di
-metodi dopanti.
 
 6
 
-Legge sulla promozione dello sport
-
-Art. 21
+L sulla promozione dello sport
 
 415.0
+
+prodotti dopanti o di oggetti destinati direttamente allo sviluppo e all’applicazione di
+metodi dopanti.
+Art. 21
 
 Controlli antidoping
 
@@ -451,17 +460,16 @@ d.
 realizza una grossa cifra d’affari o un guadagno considerevole agendo per
 mestiere.
 
-4 Se la fabbricazione, l’acquisto, l’importazione, l’esportazione, il transito o il pos-
-
-sesso sono finalizzati esclusivamente al consumo personale, il responsabile è esente
-da pena.
-
 7
 
 415.0
 
 Sport e attività fisica
 
+4 Se la fabbricazione, l’acquisto, l’importazione, l’esportazione, il transito o il pos-
+
+sesso sono finalizzati esclusivamente al consumo personale, il responsabile è esente
+da pena.
 Art. 23
 
 Azione penale
@@ -474,7 +482,7 @@ antidoping di cui all’articolo 19 e all’Amministrazione delle dogane.
 
 colo 19 capoverso 3, l’organo che ha eseguito i controlli informa le competenti
 autorità di perseguimento penale e trasmette loro tutti gli atti.
-3 Conformemente all’articolo 104 capoverso 2 del Codice di procedura penale3,
+3 Conformemente all’articolo 104 capoverso 2 del Codice di procedura penale4,
 l’organo competente per le misure antidoping di cui all’articolo 19 dispone dei
 seguenti diritti di parte:
 
@@ -523,14 +531,20 @@ comunicare i risultati dei controlli antidoping ai competenti organi antidoping 
 
 necessari per la valutazione delle richieste e delle autorizzazioni. La comunicazione
 dei dati richiede l’esplicito consenso dello sportivo interessato.
-3 Nei casi di cui al capoverso 1 lettera b possono essere comunicati soltanto i dati
 
-seguenti:
-
-3
+4
 
 8
 
+RS 312.0
+
+L sulla promozione dello sport
+
+415.0
+
+3 Nei casi di cui al capoverso 1 lettera b possono essere comunicati soltanto i dati
+
+seguenti:
 a.
 
 le generalità;
@@ -538,12 +552,6 @@ le generalità;
 b.
 
 le indicazioni mediche e geografiche necessarie affinché i controlli antidoping possano svolgersi conformemente alle norme internazionali.
-
-RS 312.0
-
-Legge sulla promozione dello sport
-
-415.0
 
 4 L’organo competente per le misure antidoping di cui all’articolo 19 provvede
 
@@ -562,7 +570,7 @@ UFSPO
 sente legge sempre che non se ne occupino altri servizi della Confederazione.
 2 È responsabile dei sistemi d’informazione conformemente alla legge federale del
 
-17 giugno 20114 sui sistemi d’informazione della Confederazione nel campo dello
+17 giugno 20115 sui sistemi d’informazione della Confederazione nel campo dello
 sport.
 3 Gestisce la Scuola universitaria federale dello sport e due centri per i corsi e la
 
@@ -589,21 +597,23 @@ quadro di programmi pluriennali gestiti con mandati di prestazioni.
 
 misura adeguata al finanziamento. La Confederazione mira a soluzioni basate sul
 partenariato.
+
+5
+
+[RU 2012 4639. RU 2016 3541 art. 37]. Vedi ora l’O del 19 giu. 2015 (RS 415.1).
+
+9
+
+415.0
+
+Sport e attività fisica
+
 3 L’Assemblea federale stabilisce mediante decreto federale semplice l’ammontare
 
 massimo pluriennale dei mezzi finanziari.
 4 La Confederazione accorda aiuti finanziari nel quadro dei crediti stanziati.
 
-4
-
-RS 415.1
-
-9
-
-415.0
 Art. 29
-
-Sport e attività fisica
 
 Prestazioni commerciali
 
@@ -679,16 +689,16 @@ e.
 
 emana prescrizioni sulla gestione dei fondi di terzi;
 
+L sulla promozione dello sport
+
 f.
+
+415.0
 
 decide in merito alla concessione di contributi federali a progetti di ricerca
 nel campo delle scienze dello sport.
 
-Legge sulla promozione dello sport
-
 Art. 32
-
-415.0
 
 Rifiuto o restituzione di aiuti finanziari
 
@@ -714,7 +724,7 @@ della correttezza e sicurezza nello sport, in particolare nella lotta contro il
 doping.
 
 2 Le organizzazioni inadempienti possono essere escluse da ogni altro sostegno.
-3 Gli articoli 37–39 della legge del 5 ottobre 19905 sui sussidi non sono applicabili
+3 Gli articoli 37–39 della legge del 5 ottobre 19906 sui sussidi non sono applicabili
 nei casi di cui al capoverso 1 lettera c.
 
 Capitolo 8: Disposizioni finali
@@ -722,12 +732,12 @@ Art. 33
 
 Diritto previgente: abrogazione
 
-La legge federale del 17 marzo 19726 che promuove la ginnastica e lo sport è abrogata.
+La legge federale del 17 marzo 19727 che promuove la ginnastica e lo sport è abrogata.
 Art. 34
 
 Modifica del diritto vigente
 
-…7
+…8
 Art. 35
 
 Disposizioni transitorie
@@ -735,20 +745,14 @@ Disposizioni transitorie
 Fino all’entrata in vigore della legislazione sull’aiuto alle scuole universitarie e sul
 coordinamento nel settore universitario svizzero, alla Scuola universitaria federale
 dello sport sono applicabili le disposizioni seguenti:
+a.
 
-5
 6
 7
-
-a.
+8
 
 la Scuola universitaria federale dello sport collabora con le scuole universitarie professionali esistenti. Il DDPS è competente per la conclusione delle
 relative convenzioni;
-
-b.
-
-il DDPS è competente per l’accreditamento dei cicli di studio; può emanare
-direttive.
 
 RS 616.1
 [RU 1972 1069, 1987 107, 1994 1390, 1995 1458, 2000 1891 n. V 2, 2001 2790 all. n. 1,
@@ -758,17 +762,23 @@ Le mod. possono essere consultate alla RU 2012 3953.
 11
 
 415.0
-Art. 36
 
 Sport e attività fisica
+
+b.
+
+il DDPS è competente per l’accreditamento dei cicli di studio; può emanare
+direttive.
+
+Art. 36
 
 Coordinamento dell’articolo 367 capoverso 2quinquies del Codice
 penale con la modifica del 19 marzo 2010 della legge militare
 
 Indipendentemente dal fatto che entri prima in vigore la modifica del 19 marzo
-20108 della legge militare del 3 febbraio 19959 o la presente modifica, alla seconda
+20109 della legge militare del 3 febbraio 199510 o la presente modifica, alla seconda
 di queste entrate in vigore o all’entrata in vigore simultanea delle due leggi,
-l’articolo 367 capoverso 2quinquies del Codice penale10 diviene l’articolo 367 capoverso 2sexies.
+l’articolo 367 capoverso 2quinquies del Codice penale11 diviene l’articolo 367 capoverso 2sexies.
 Art. 37
 
 Referendum ed entrata in vigore
@@ -776,12 +786,12 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 201211
+Data dell’entrata in vigore: 1° ottobre 201212
 
-8
 9
 10
 11
+12
 
 12
 

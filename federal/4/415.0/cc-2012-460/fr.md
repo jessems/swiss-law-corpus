@@ -5,19 +5,16 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/460"
 title: "Loi fédérale du 17 juin 2011 sur l'encouragement du sport et de l'activité physique (Loi sur l'encouragement du sport, LESp)"
 short: "LESp"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-460-20130101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-460-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Loi fédérale
-sur l’encouragement du sport et
-de l’activité physique*
-
 415.0
-
+Loi fédérale
+sur l’encouragement du sport et de l’activité physique*
 (Loi sur l’encouragement du sport, LESp)
-du 17 juin 2011 (Etat le 1er janvier 2013)
+du 17 juin 2011 (Etat le 1er janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 68 de la Constitution1,
@@ -32,9 +29,9 @@ Art. 1
 
 Buts
 
-1 La présente loi poursuit les buts suivants, en vue d’accroître les capacités physi-
+1 La présente loi poursuit les buts suivants, en vue d’accroître les capacités phy-
 
-ques de la population, de promouvoir la santé, d’encourager le développement
+siques de la population, de promouvoir la santé, d’encourager le développement
 global de l’individu et de renforcer la cohésion sociale:
 a.
 
@@ -78,6 +75,7 @@ Collaboration avec les cantons, les communes et le secteur privé
 1 La Confédération collabore avec les cantons et les communes. Elle tient compte
 
 des mesures qu’ils prennent pour encourager le sport et l’activité physique.
+
 RO 2012 3953
 *
 Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
@@ -161,7 +159,7 @@ et des jeunes et leur permet de découvrir le sport dans toutes ses dimensions.
 ils atteignent 20 ans.
 2
 
-Loi sur l’encouragement du sport
+L sur l’encouragement du sport
 
 Art. 7
 
@@ -299,7 +297,7 @@ formations et des formations continues de degré tertiaire.
 
 4
 
-Loi sur l’encouragement du sport
+L sur l’encouragement du sport
 
 415.0
 
@@ -336,13 +334,18 @@ b.
 
 soutien de la formation et de la formation continue des entraîneurs;
 
-c.
+c.3
 
-création d’une formule permettant aux sportifs d’élite d’améliorer leurs performances pendant le service militaire et le service de protection civile.
+création d’une formule permettant aux sportifs d’élite, ainsi qu’aux militaires ou aux personnes astreintes à servir dans la protection civile engagés
+comme entraîneur, accompagnateur ou fonctionnaire pour le compte de
+sportifs d’élite, de mettre à profit le service militaire ou l’engagement dans
+la protection civile, obligatoire ou volontaire, pour améliorer leurs performances ou celles des sportifs pour le compte desquels ils sont engagés et
+pour participer à des compétitions.
 
-3 La Confédération peut encourager des offres permettant de concilier sport et étu-
+3 La
 
-des.
+Confédération peut encourager des offres permettant de concilier sport et
+études.
 Art. 17
 
 Manifestations sportives internationales
@@ -356,8 +359,19 @@ les cantons participent de manière appropriée aux frais.
 manifestations sportives internationales. Elle collabore à cet effet avec les cantons et
 les communes concernés, ainsi qu’avec les fédérations sportives organisatrices.
 
+3
+
+Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
+1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+
+5
+
+415.0
+
 Chapitre 5
 Section 1
+
+Sport et activité physique
 
 Ethique et sécurité
 Mesures générales
@@ -366,12 +380,6 @@ Art. 18
 1 La Confédération s’engage en faveur du respect de l’éthique et de la sécurité dans
 
 le sport. Elle lutte contre les dérives du sport.
-5
-
-415.0
-
-Sport et activité physique
-
 2 Elle collabore avec les cantons et les fédérations. Les aides financières destinées à
 
 l’organisation faîtière des fédérations sportives suisses ou à d’autres organisations
@@ -419,6 +427,13 @@ présente loi, à retenir des produits dopants à la frontière ou dans un entre
 4 L’autorité compétente en matière de lutte contre le dopage (art. 19) peut, indépen-
 
 damment de toute procédure pénale, ordonner la saisie et la destruction de produits
+
+6
+
+L sur l’encouragement du sport
+
+415.0
+
 dopants ou d’objets destinés au développement ou à l’application de méthodes de
 dopage.
 Art. 21
@@ -428,13 +443,6 @@ Contrôles
 1 Quiconque participe à des compétitions sportives peut être soumis à des contrôles
 
 antidopage.
-
-6
-
-Loi sur l’encouragement du sport
-
-415.0
-
 2 Sont habilités à réaliser des contrôles antidopage:
 
 a.
@@ -504,6 +512,13 @@ important.
 
 n’encourt aucune peine si la fabrication, l’acquisition, l’importation,
 l’exportation, le transit ou la détention sont réservés à son usage personnel.
+
+7
+
+415.0
+
+Sport et activité physique
+
 Art. 23
 
 Poursuite pénale
@@ -512,18 +527,11 @@ Poursuite pénale
 
 suite pénale peuvent associer à l’enquête l’autorité compétente en matière de lutte
 contre le dopage (art. 19) et l’Administration des douanes.
-
-7
-
-415.0
-
-Sport et activité physique
-
 2 Lorsqu’un contrôle antidopage révèle l’usage d’une méthode ou d’un produit visé à
 
 l’art. 19, al. 3, l’organe ayant réalisé le contrôle en informe les autorités de poursuite
 pénale compétentes et leur transmet les documents en sa possession.
-3 Conformément à l’art. 104, al. 2, du code de procédure pénale3, l’autorité compé-
+3 Conformément à l’art. 104, al. 2, du code de procédure pénale4, l’autorité compé-
 
 tente en matière de lutte contre le dopage visée à (art. 19) est reconnue comme partie
 et dispose par conséquent des droits suivants:
@@ -578,7 +586,7 @@ ces données requiert l’accord explicite de l’athlète concerné.
 
 mises:
 
-3
+4
 
 8
 
@@ -593,7 +601,7 @@ réaliser les contrôles antidopage conformément aux normes internationales.
 
 RS 312.0
 
-Loi sur l’encouragement du sport
+L sur l’encouragement du sport
 
 415.0
 
@@ -618,7 +626,7 @@ OFSPO
 présente loi, pour autant qu’elles ne relèvent pas d’autres organes fédéraux.
 2 Il est responsable des systèmes d’information visés par la loi fédérale du 17 juin
 
-2011 sur les systèmes d’information de la Confédération dans le domaine du sport4.
+2011 sur les systèmes d’information de la Confédération dans le domaine du sport5.
 3 Il gère la Haute école fédérale de sport et deux centres de cours et de formation,
 
 l’un à Macolin, l’autre à Tenero.
@@ -649,7 +657,7 @@ tent une contribution suffisante au financement des mesures prévues. La Conféd
 simple fixant un crédit pluriannuel.
 4 La Confédération octroie des aides financières dans le cadre des crédits alloués.
 
-4
+5
 
 RS 415.1
 
@@ -746,7 +754,7 @@ f.
 décider de l’octroi de contributions fédérales aux projets de recherche en
 sciences du sport.
 
-Loi sur l’encouragement du sport
+L sur l’encouragement du sport
 
 Art. 32
 
@@ -779,7 +787,7 @@ domaine de l’éthique et de la sécurité dans le sport, notamment dans la lut
 contre le dopage.
 
 2 Les organisations fautives peuvent se voir refuser tout nouveau soutien.
-3 Les art. 37 à 39 de la loi du 5 octobre 1990 sur les subventions5 ne sont pas appli-
+3 Les art. 37 à 39 de la loi du 5 octobre 1990 sur les subventions6 ne sont pas appli-
 
 cables dans les cas visés à l’al. 1, let. c.
 
@@ -791,22 +799,22 @@ Art. 33
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 17 mars 1972 encourageant la gymnastique et les sports6 est
+La loi fédérale du 17 mars 1972 encourageant la gymnastique et les sports7 est
 abrogée.
 Art. 34
 
 Modification du droit en vigueur
 
-…7
+…8
 Art. 35
 
 Dispositions transitoires
 
 Jusqu’à l’entrée en vigueur de la législation sur l’aide aux hautes écoles et la coordination dans le domaine suisse des hautes écoles:
 
-5
 6
 7
+8
 
 a.
 
@@ -829,13 +837,13 @@ Art. 36
 
 Sport et activité physique
 
-Coordination de l’art. 367, al. 2quinquies, du code pénal avec
-la modification du 19 mars 2010 de la loi sur l’armée
+Coordination de l’art. 367, al. 2quinquies, du code pénal avec la
+modification du 19 mars 2010 de la loi sur l’armée
 
-Quel que soit l’ordre dans lequel la modification du 19 mars 20108 de la loi du
-3 février 1995 sur l’armée9 et la présente modification entrent en vigueur, à l’entrée
+Quel que soit l’ordre dans lequel la modification du 19 mars 20109 de la loi du
+3 février 1995 sur l’armée10 et la présente modification entrent en vigueur, à l’entrée
 en vigueur de la seconde de ces lois ou à leur entrée en vigueur simultanée,
-l’art. 367, al. 2quinquies, CP10 devient l’art. 367, al. 2sexies, CP.
+l’art. 367, al. 2quinquies, CP11 devient l’art. 367, al. 2sexies, CP.
 Art. 37
 
 Référendum et entrée en vigueur
@@ -843,12 +851,12 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 201211
+Date de l’entrée en vigueur: 1er octobre 201212
 
-8
 9
 10
 11
+12
 
 12
 
