@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "850.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/91576/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/91579/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18387"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz über die
 öffentliche Sozialhilfe (Sozialhilfeverordnung)
-vom 15. Oktober 1985 (Stand 1. Januar 2017)
+vom 15. Oktober 1985 (Stand 1. Januar 2018)
 
 1. Massnahmen
 1.1. Allgemeine Hilfeleistungen
@@ -576,7 +576,9 @@ Gewähr für die zweckentsprechende und effiziente Verwendung der finanziellen B
 die Einrichtung führt eine Kostenrechnung gemäss den Vorgaben des kantonalen Fürsorgeamtes.
 
 § 29b * Angebotsplanung
-1 Der Kanton ermittelt in einer Planperiode von vier Jahren den angemessenen qualitativen und quantitativen Bedarf an Angeboten für erwachsene Menschen mit Behinderung. Methode und Vorgehen bei der Bedarfsermittlung stimmt der Kanton namentlich mit den Kantonen der Ostschweiz ab.
+1 Der Kanton ermittelt periodisch den angemessenen qualitativen und quantitativen
+Bedarf an Angeboten für erwachsene Menschen mit Behinderung. Methode und Vorgehen bei der Bedarfsermittlung stimmt der Kanton namentlich mit den Kantonen
+der Ostschweiz ab. *
 2 Gestützt auf den ermittelten Bedarf sichert das Departement die erforderlichen
 Leistungsangebote.
 § 29c *
@@ -584,16 +586,15 @@ Leistungsvertrag und Leistungsabgeltung
 1 Das Departement regelt die Form der Leistungsabgeltung für die Dauer der Planperiode in Leistungsverträgen.
 2 Das Departement legt jährlich die Höhe der Leistungsabgeltung gegenüber den einzelnen Einrichtungen fest.
 3 Das Fürsorgeamt überprüft die vereinbarten Leistungen anhand der jährlichen Berichterstattung der Einrichtungen und über periodische Audits vor Ort.
-§ 29d * Leistungsangebote: Wohnen, Beschäftigung und Werkstätte *
-1 Der Kanton gilt den Einrichtungen ausschliesslich die Angebote «Wohnen», «Beschäftigung» und «Werkstätte» nach leistungsorientierten Kriterien ab. *
+§ 29d * Leistungsangebote: Wohnen und Tagesstruktur *
+1 Der Kanton gilt den Einrichtungen namentlich die Angebote «Wohnen», «Tagesstruktur mit Lohn» und «Tagesstruktur ohne Lohn» nach leistungsorientierten Kriterien ab. Zusätzliche Angebote sind im Leistungsvertrag zu regeln. *
 2 Das Departement erlässt Weisungen betreffend Inhalt und Definition der erwähnten
 Leistungsangebote. *
 3 … *
 § 29e *
-Bemessung der Leistungsabgeltung
-1 Die finanzielle Abgeltung des Kantons basiert auf einem objekt- und einem subjektorientierten Teil.
-2 Der objektorientierte Teil umfasst im Wesentlichen die anrechenbaren Sach- und
-Anlagekosten unter Einbezug der anrechenbaren Erlöse. *
+Leistungsabgeltung *
+1 Die Leistungsabgeltung des Kantons erfolgt in der Regel über pauschalierte Beiträge. *
+2 Die finanzielle Abgeltung des Kantons basiert auf einem objekt- und einem subjektorientierten Teil. *
 
 13
 
@@ -601,14 +602,29 @@ Anlagekosten unter Einbezug der anrechenbaren Erlöse. *
 
 RRV Sozialhilfe (SHV)
 
-Der subjektorientierte Teil beinhaltet im Wesentlichen die Abgeltung der Betreuungsleistungen an Hand der Einstufung des in Punkten berechneten individuellen
-Betreuungsbedarfs (IBB).
+Der objektorientierte Teil umfasst im Wesentlichen die anrechenbaren Sach- und
+Anlagekosten unter Einbezug der anrechenbaren Erlöse sowie die Personal- ohne
+Betreuungskosten. *
+4 Der subjektorientierte Teil beinhaltet im Wesentlichen die Abgeltung der Betreuungsleistungen anhand der Einstufung des in Punkten berechneten individuellen
+Betreuungsbedarfs (IBB). *
 3
 
+§ 29ebis * Bemessung der Leistungsabgeltung
+1 Die Bemessung der Leistungsabgeltung erfolgt gesondert nach Leistungsangeboten
+und Finanzierungseinheit.
+2 Es werden folgende Bemessungskategorien unterschieden:
+1.
+Wohnen und Tagesstruktur ohne Lohn für Menschen mit geistiger oder körperlicher Behinderung;
+2.
+Wohnen und Tagesstruktur ohne Lohn für Menschen mit psychischer oder
+Suchtbehinderung;
+3.
+Tagesstruktur mit Lohn für Menschen mit geistiger oder körperlicher Behinderung sowie
+4.
+Tagesstruktur mit Lohn für Menschen mit psychischer oder Suchtbehinderung.
 § 29f *
 Berechnung der Leistungsabgeltung
-1 Von den budgetierten Mitteln des Kantons werden vorab die gesamten vom Kanton
-ermittelten anrechenbaren Sach- und Anlagekosten aller Einrichtungen mit Leistungsvertrag in Abzug gebracht.
+1 Die Pauschalen werden gestützt auf den anrechenbaren Nettoaufwand je Leistungs angebot, Finanzierungseinheit und Betreuungsbedarfsstufe festgelegt. *
 2 Die verbleibenden Mittel stehen für die Abgeltung der Betreuungsleistungen zur
 Verfügung. Diese werden durch die IBB-Gesamtpunktezahl aller Einrichtungen geteilt, daraus resultiert ein Frankenbetrag pro IBB-Punkt beziehungsweise Stufe. *
 3 Das Departement erlässt Weisungen zum Verfahren der IBB-Einstufung und die finanzielle Abgeltung der Einrichtungen mit Leistungsvertrag. *
@@ -620,17 +636,6 @@ Vollkosten zu beteiligen.
 Rente, Ergänzungsleistungen und Hilflosenentschädigung.
 3 Personen ohne Anspruch auf maximale Ergänzungsleistungen beteiligen sich im
 gleichen Umfang an den Kosten wie Personen mit maximalen Ergänzungsleistungen.
-4 An den Kosten für «Beschäftigung» haben sich die externen Betreuten im Rahmen
-ihres EL-Anspruchs für die Tagesbetreuung zu beteiligen, wenn sie Hilfe benötigen
-(z. B. Einnahme des Mittagessens und weitere intensive Betreuung). *
-§ 29h * Über- und Unterdeckung *
-1 Ergibt sich für eine Einrichtung im objektorientierten Anteil eine Überdeckung,
-wird diese mit dem Anspruch auf die subjektorientierte Abgeltung verrechnet. Ergibt
-sich eine Unterdeckung, gleicht der Kanton diese aus. *
-2 Ergibt sich auf Grund der subjektorientierten Abgeltung eine Überdeckung, ist diese zu 100 % zweckgebunden zu verbuchen. Sie dient zum Ausgleich allfälliger Unterschiede im subjektorientierten Bereich. Ergibt sich eine Unterdeckung, ist diese
-mit Spenden oder anderen Mitteln zu decken. *
-3 Im Wohn-, Beschäftigungs- und Werkstättenbereich sind die zweckgebundenen
-Verbuchungen gegen oben auf 20 % des anfallenden subjektorientierten Nettoaufwandes beschränkt. *
 
 14
 
@@ -638,10 +643,24 @@ RRV Sozialhilfe (SHV)
 
 850.11
 
-Ist der Plafond erreicht, behält der Kanton 100 % der anrechenbaren Überschüsse
-zurück. *
+An den Kosten für «Tagesstruktur ohne Lohn» haben sich die externen Betreuten
+im Rahmen ihres EL-Anspruchs für die Tagesbetreuung zu beteiligen, wenn sie Hilfe benötigen (z.B. Einnahme des Mittagessens und weitere intensive Betreuung). *
 4
 
+§ 29h * Schwankungsfonds *
+1 Die Einrichtung führt einen in der Bilanz als zweckgebundenes Kapital ausgewiesenen Schwankungsfonds. *
+2 Der Schwankungsfonds ist nach oben und unten plafoniert. *
+3 Die Einrichtung weist die vom Kanton geprüften Überschüsse, die sie in stationären Wohnangeboten und Tagesstrukturen erzielt, zu 95 % dem Schwankungsfonds
+zu, bis der obere Plafond erreicht ist. 5 % der Überschüsse sind dem Eigenkapital
+zuzuweisen. *
+4 Die Einrichtung deckt die vom Kanton geprüften Defizite, die ihr mit stationären
+Wohnangeboten und Tagesstrukturen entstehen, zu 95 % durch Mittel des Schwankungsfonds, bis der untere Plafond erreicht ist. 5 % der Defizite sind aus dem Eigen kapital oder aus frei erwirtschafteten Mitteln beziehungsweise Spenden zu decken. *
+5 Die Zuschüsse und Entnahmen aus dem Schwankungsfonds sind nach Leistungsangebot und Finanzierungseinheit differenziert auszuweisen. *
+§ 29hbis * Regelung bei Erreichen des Plafonds
+1 Ist der obere Plafond erreicht, sind zusätzliche Überschüsse zu 50 % dem Kanton
+zurück zu erstatten. 50 % des zusätzlichen Überschusses sind dem Eigenkapital zuzuweisen.
+2 Ist der untere Plafond erreicht, sind Defizite mit Einnahmen aus anderen Leistungsbereichen oder frei erwirtschafteten Mitteln auszugleichen.
+3 Das Departement erlässt Weisungen, in denen die Plafonierung des Schwankungsfonds sowie weitere Bestimmungen zum Schwankungsfonds definiert sind.
 § 29i *
 Investitionsbeiträge an Einrichtungen mit Leistungsvertrag
 1 Der Kanton beteiligt sich an den anrechenbaren Baukosten einer Einrichtung im
@@ -649,6 +668,13 @@ Umfang von 55 %.
 2 Der Kanton beteiligt sich an den anrechenbaren Betriebseinrichtungen einer Einrichtung im Umfang von 33⅓ %.
 3 Der Regierungsrat erlässt Weisungen bezüglich Vorgaben für Bauten (Richtraumprogramm) sowie für die Ausrichtung von Investitionsbeiträgen an Einrichtungen
 für Menschen mit Behinderung. *
+
+15
+
+850.11
+
+RRV Sozialhilfe (SHV)
+
 § 29k * Betreuung und Finanzierung im Einzelfall
 1 Eine Betreuung ausserhalb einer Einrichtung mit Leistungsvertrag, die einer Person
 mit Behinderung auf Grund ihrer besonderen Situation besser gerecht wird und nicht
@@ -663,21 +689,31 @@ Mitwirkung, Sanktionen
 Leistungsüberprüfung in qualitativer und quantitativer Hinsicht dienen.
 2 Den Controlling- und Aufsichtsorganen des Kantons ist vor Ort zwecks Revision
 der finanziellen Beiträge beziehungsweise zwecks Aufsicht Zugang zu den Unterlagen und Einsicht in die Akten zu gewähren. Die gewünschten Auskünfte sind zu erteilen.
-3 Werden Anordnungen nicht befolgt oder die Mitwirkung verweigert, kann die Auszahlung von finanziellen Beiträgen ganz oder teilweise verweigert werden.
-§ 29m * Erfolgsbeitrag *
-1 Erzielt eine Werkstatt eine Ertragssteigerung, so dass der objektorientierte Teil des
-Betriebsbeitrags des Kantons im Vergleich zum Vorjahr geringer ausfällt, kann sie
-50 % vom eingesparten Betriebsbeitrag als freie Reserven zurücklegen. Die Verwendung der freien Reserven ist mit dem Sozialamt abzusprechen. *
+3 Werden Anordnungen nicht befolgt, Leistungen nicht oder in ungenügender Weise
+erbracht oder die Mitwirkung verweigert, kann das Sozialamt beziehungsweise das
+Departement namentlich: *
+1. * fehlende und unzureichende Datengrundlagen von Einrichtungen nach einmaliger Mahnung basierend auf den verfügbaren Informationen selber festlegen;
+2. * Massnahmen zur Behebung von Mängeln anordnen;
+3. * die Auszahlung von finanziellen Beiträgen ganz oder teilweise verweigern;
+4. * urteilsfähige betreute Personen oder deren gesetzliche Vertretung informieren,
+wenn das Wohl der betreuten Personen gefährdet erscheint;
+5. * den Entzug der Betriebsbewilligung anordnen;
+6. * die Schliessung der Einrichtung verfügen, wenn Gefahr in Verzug ist.
+§ 29m *
+1 … *
 
-15
-
-850.11
-
-RRV Sozialhilfe (SHV)
+Erfolgsbeitrag *
 
 § 29n * Rechnungswesen
 1 Das Departement erlässt Weisungen mit Vorgaben für die Rechnungslegung und
 Kostenrechnung.
+
+16
+
+RRV Sozialhilfe (SHV)
+
+850.11
+
 § 30
 Bedingungen, Auflagen
 1 Der Bezug eines Kantonsbeitrages verpflichtet zur Aufnahme von hilfsbedürftigen
@@ -708,19 +744,18 @@ individuelle Leistungsansprüche, namentlich von Versicherungen, vollumfänglich
 Betreuungs- und Pflegeangebote zur Bewilligung der Politischen
 Gemeinde
 1 Die für die Betreuung und Pflege hauptverantwortliche Person muss einen anerkannten Abschluss im Erziehungs-, Gesundheits- oder Sozialbereich auf Sekundarstufe II und in diesen Bereichen eine mindestens zweijährige Berufserfahrung nachweisen.
-1)
+2 Das Departement umschreibt in den Weisungen die konkret in Frage kommenden
+Ausbildungen. *
 
-16
+1)
 
 850.6
 
-RRV Sozialhilfe (SHV)
+17
 
 850.11
 
-Das Departement umschreibt in den Weisungen die konkret in Frage kommenden
-Ausbildungen. *
-2
+RRV Sozialhilfe (SHV)
 
 § 35
 Zuständigkeit, Verfahren
@@ -748,11 +783,11 @@ erfolgen.
 1 Fürsorgebehörden sind untereinander und gegenüber den Amtsstellen des Kantons
 zur Zusammenarbeit und Auskunftserteilung verpflichtet, soweit dies für die Aufgabenerfüllung notwendig ist.
 
-17
-
-850.11
+18
 
 RRV Sozialhilfe (SHV)
+
+850.11
 
 4. Übergangs- und Schlussbestimmungen
 § 38
@@ -784,14 +819,14 @@ Recht.
 1)
 2)
 
-18
-
 Jetzt Departement für Finanzen und Soziales.
 Aufhebung bisherigen Rechtes, ABl. 1986, Seite 10.
 
-RRV Sozialhilfe (SHV)
+19
 
 850.11
+
+RRV Sozialhilfe (SHV)
 
 § 43b * Intertemporale Regelung
 1 Gegenüber Kantonen, die der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) in den Bereichen A und B beigetreten sind, gelten für die Zeit ab Inkrafttreten der IVSE bis zum Beitritt des Kantons Thurgau dieselben Rechte und Pflichten wie gegenüber Vereinbarungskantonen der Interkantonalen Vereinbarung über
@@ -807,9 +842,9 @@ verbuchen, so dürfen diese nur zweckgebunden für den Betrieb oder für Investi
 
 1)
 
-850.6
+20
 
-19
+850.6
 
 850.11
 
@@ -849,8 +884,6 @@ Monat und Person"
 § 2e Abs. 1, Tabelle, "ab
 40 %" / "Integrationszulage pro
 Monat und Person"
-
-20
 
 Beschluss
 15.10.1985
@@ -968,10 +1001,9 @@ geändert
 
 ABl. 4/2016
 
+21
+
 850.11
-
-RRV Sozialhilfe (SHV)
-
 Element
 § 2e Abs. 1, Tabelle, "ab
 50 %" / "Integrationszulage pro
@@ -1002,6 +1034,10 @@ und Person"
 § 2h
 § 2h Abs. 1
 § 2h Abs. 2
+
+22
+
+RRV Sozialhilfe (SHV)
 
 Beschluss
 26.01.2016
@@ -1107,9 +1143,10 @@ ABl. 36/2005
 ABl. 4/2016
 ABl. 4/2016
 
-21
-
 850.11
+
+RRV Sozialhilfe (SHV)
+
 Element
 § 2h Abs. 3
 § 2h Abs. 4
@@ -1156,10 +1193,6 @@ Titel 1.2.1.
 § 28c
 § 28d
 § 28d
-
-22
-
-RRV Sozialhilfe (SHV)
 
 Beschluss
 26.01.2016
@@ -1349,10 +1382,9 @@ ABl. 35/1995
 ABl. 35/1995
 ABl. 49/2012
 
+23
+
 850.11
-
-RRV Sozialhilfe (SHV)
-
 Element
 § 28e
 § 28e Abs. 2
@@ -1363,42 +1395,46 @@ Element
 § 29a
 § 29b
 § 29b
+§ 29b Abs. 1
 § 29c
 § 29c
 § 29d
 § 29d
+§ 29d
+§ 29d Abs. 1
 § 29d Abs. 1
 § 29d Abs. 2
 § 29d Abs. 3
 § 29e
+§ 29e
+§ 29e Abs. 1
 § 29e Abs. 2
+§ 29e Abs. 2
+§ 29e Abs. 3
+§ 29e Abs. 4
+§ 29ebis
 § 29f
+§ 29f Abs. 1
 § 29f Abs. 2
 § 29f Abs. 3
 § 29g
 § 29g Abs. 4
+§ 29g Abs. 4
+§ 29h
 § 29h
 § 29h
 § 29h Abs. 1
+§ 29h Abs. 1
+§ 29h Abs. 2
 § 29h Abs. 2
 § 29h Abs. 3
+§ 29h Abs. 3
 § 29h Abs. 4
-§ 29i
-§ 29i Abs. 3
-§ 29k
-§ 29l
-§ 29m
-§ 29m
-§ 29m Abs. 1
-§ 29n
-§ 31
-§ 33
-§ 34
-§ 34 Abs. 2
-§ 35a
-§ 35b
-§ 37a
-§ 37b
+§ 29h Abs. 4
+
+24
+
+RRV Sozialhilfe (SHV)
 
 Beschluss
 29.08.1995
@@ -1410,42 +1446,42 @@ Beschluss
 06.09.2011
 13.11.2007
 06.09.2011
+12.12.2017
 13.11.2007
 06.09.2011
 06.09.2011
 10.12.2013
+12.12.2017
 10.12.2013
+12.12.2017
+10.12.2013
+10.12.2013
+06.09.2011
+12.12.2017
+12.12.2017
+10.12.2013
+12.12.2017
+12.12.2017
+12.12.2017
+12.12.2017
+06.09.2011
+12.12.2017
 10.12.2013
 10.12.2013
 06.09.2011
 10.12.2013
+12.12.2017
 06.09.2011
 10.12.2013
+12.12.2017
 10.12.2013
-06.09.2011
+12.12.2017
 10.12.2013
-06.09.2011
+12.12.2017
 10.12.2013
+12.12.2017
 10.12.2013
-10.12.2013
-10.12.2013
-10.12.2013
-06.09.2011
-10.12.2013
-06.09.2011
-06.09.2011
-06.09.2011
-10.12.2013
-10.12.2013
-10.12.2013
-29.08.1995
-06.09.2011
-06.09.2011
-10.12.2013
-06.09.2011
-06.09.2011
-02.11.1999
-02.11.1999
+12.12.2017
 
 Inkrafttreten
 01.10.1995
@@ -1457,42 +1493,42 @@ Inkrafttreten
 01.01.2012
 01.01.2008
 01.01.2012
+01.01.2018
 01.01.2008
 01.01.2012
 01.01.2012
 01.01.2014
+01.01.2018
 01.01.2014
+01.01.2018
+01.01.2014
+01.01.2014
+01.01.2012
+01.01.2018
+01.01.2018
+01.01.2014
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2012
+01.01.2018
 01.01.2014
 01.01.2014
 01.01.2012
 01.01.2014
+01.01.2018
 01.01.2012
 01.01.2014
+01.01.2018
 01.01.2014
-01.01.2012
+01.01.2018
 01.01.2014
-01.01.2012
+01.01.2018
 01.01.2014
+01.01.2018
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2012
-01.01.2014
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2014
-01.01.2014
-01.01.2014
-01.10.1995
-01.01.2012
-01.01.2012
-01.01.2014
-01.01.2012
-01.01.2012
-01.01.2000
-01.01.2000
+01.01.2018
 
 Änderung
 eingefügt
@@ -1504,42 +1540,42 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
 Titel geändert
+Titel geändert
+geändert
 geändert
 geändert
 aufgehoben
 eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
 Titel geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 geändert
 eingefügt
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 Titel geändert
-geändert
-eingefügt
-aufgehoben
+Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
+geändert
 
 Amtsblatt
 ABl. 35/1995
@@ -1551,47 +1587,74 @@ ABl. 48/2010
 ABl. 36/2011
 ABl. 46/2007
 ABl. 36/2011
+ABl. 50/2017
 ABl. 46/2007
 ABl. 36/2011
 ABl. 36/2011
 ABl. 50/2013
+ABl. 50/2017
 ABl. 50/2013
+ABl. 50/2017
+ABl. 50/2013
+ABl. 50/2013
+ABl. 36/2011
+ABl. 50/2017
+ABl. 50/2017
+ABl. 50/2013
+ABl. 50/2017
+ABl. 50/2017
+ABl. 50/2017
+ABl. 50/2017
+ABl. 36/2011
+ABl. 50/2017
 ABl. 50/2013
 ABl. 50/2013
 ABl. 36/2011
 ABl. 50/2013
+ABl. 50/2017
 ABl. 36/2011
 ABl. 50/2013
+ABl. 50/2017
 ABl. 50/2013
-ABl. 36/2011
+ABl. 50/2017
 ABl. 50/2013
-ABl. 36/2011
+ABl. 50/2017
 ABl. 50/2013
+ABl. 50/2017
 ABl. 50/2013
-ABl. 50/2013
-ABl. 50/2013
-ABl. 50/2013
-ABl. 36/2011
-ABl. 50/2013
-ABl. 36/2011
-ABl. 36/2011
-ABl. 36/2011
-ABl. 50/2013
-ABl. 50/2013
-ABl. 50/2013
-ABl. 35/1995
-ABl. 36/2011
-ABl. 36/2011
-ABl. 50/2013
-ABl. 36/2011
-ABl. 36/2011
-ABl. 44/1999
-ABl. 44/1999
-
-23
+ABl. 50/2017
 
 850.11
+
+RRV Sozialhilfe (SHV)
+
 Element
+§ 29h Abs. 5
+§ 29hbis
+§ 29i
+§ 29i Abs. 3
+§ 29k
+§ 29l
+§ 29l Abs. 3
+§ 29l Abs. 3, 1.
+§ 29l Abs. 3, 2.
+§ 29l Abs. 3, 3.
+§ 29l Abs. 3, 4.
+§ 29l Abs. 3, 5.
+§ 29l Abs. 3, 6.
+§ 29m
+§ 29m
+§ 29m Abs. 1
+§ 29m Abs. 1
+§ 29n
+§ 31
+§ 33
+§ 34
+§ 34 Abs. 2
+§ 35a
+§ 35b
+§ 37a
+§ 37b
 § 41
 § 43a
 § 43b
@@ -1602,11 +1665,33 @@ Element
 § 43d
 § 43d Abs. 1
 
-24
-
-RRV Sozialhilfe (SHV)
-
 Beschluss
+12.12.2017
+12.12.2017
+06.09.2011
+10.12.2013
+06.09.2011
+06.09.2011
+12.12.2017
+12.12.2017
+12.12.2017
+12.12.2017
+12.12.2017
+12.12.2017
+12.12.2017
+06.09.2011
+10.12.2013
+10.12.2013
+12.12.2017
+10.12.2013
+29.08.1995
+06.09.2011
+06.09.2011
+10.12.2013
+06.09.2011
+06.09.2011
+02.11.1999
+02.11.1999
 02.11.1999
 06.09.2005
 06.08.2007
@@ -1618,6 +1703,32 @@ Beschluss
 10.12.2013
 
 Inkrafttreten
+01.01.2018
+01.01.2018
+01.01.2012
+01.01.2014
+01.01.2012
+01.01.2012
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2012
+01.01.2014
+01.01.2014
+01.01.2018
+01.01.2014
+01.10.1995
+01.01.2012
+01.01.2012
+01.01.2014
+01.01.2012
+01.01.2012
+01.01.2000
+01.01.2000
 01.01.2000
 01.01.2006
 11.08.2007
@@ -1629,6 +1740,32 @@ Inkrafttreten
 01.01.2014
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 geändert
 eingefügt
@@ -1640,6 +1777,32 @@ Titel geändert
 geändert
 
 Amtsblatt
+ABl. 50/2017
+ABl. 50/2017
+ABl. 36/2011
+ABl. 50/2013
+ABl. 36/2011
+ABl. 36/2011
+ABl. 50/2017
+ABl. 50/2017
+ABl. 50/2017
+ABl. 50/2017
+ABl. 50/2017
+ABl. 50/2017
+ABl. 50/2017
+ABl. 36/2011
+ABl. 50/2013
+ABl. 50/2013
+ABl. 50/2017
+ABl. 50/2013
+ABl. 35/1995
+ABl. 36/2011
+ABl. 36/2011
+ABl. 50/2013
+ABl. 36/2011
+ABl. 36/2011
+ABl. 44/1999
+ABl. 44/1999
 ABl. 44/1999
 ABl. 36/2005
 ABl. 32/2007
@@ -1649,3 +1812,5 @@ ABl. 50/2013
 ABl. 36/2011
 ABl. 50/2013
 ABl. 50/2013
+
+25
