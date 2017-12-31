@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "520.120"
 title: "Beschluss über die von der Dienststelle für zivile Sicherheit und Militär erhobenen Kosten und Gebühren"
 lang: "de"
-version: "2014-01-31"
-source: "https://www.lexfind.ch/tolv/100332/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/100335/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19580"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Beschluss
 über die von der Dienststelle für zivile
 Sicherheit und Militär erhobenen Kosten und
 Gebühren
-vom 18.12.2013 (Stand 31.01.2014)
+vom 18.12.2013 (Stand 01.01.2018)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 Absatz 3 der Kantonsverfassung;
@@ -73,23 +73,20 @@ Gemeinschaft auf kantonaler Ebene
 
 Der Kostentarif für Einsätze des Zivilschutzes zugunsten der
 Gemeinschaft und für Leistungen zugunsten Dritter (Ordnungsdienst, Verkehrsregelung oder Unterstützung im Rahmen von privaten, sportlichen
-oder anderweitigen Veranstaltungen) wird folgendermassen festgelegt:
+oder anderweitigen Veranstaltungen) wird folgendermassen festgelegt: *
 1
 
 a)
 b)
-c)
-d)
-e)
-f)
 
 Tagestarif pro Person für Einsätze auf kantonaler Ebene: 60 Franken;
 Stundentarif pro Person (u.a. Aufstellen und Entfernen von Strassensignalisationen): 15 Franken;
-Kilometertarif pro leichtes Fahrzeug: 2 Franken;
-Kilometertarif pro Geländefahrzeug: 3 Franken;
+c) * Kilometertarif pro leichtes Fahrzeug: 1 Franken;
+d) * Kilometertarif pro Geländefahrzeug: 1.5 Franken;
+e)
 Kilometertarif für andere Fahrzeuge effektive Kosten;
+f)
 Frai Entscheidkosten: 250 Franken.
-
 Grundsätzlich sind die obigen Tarife nicht auf die Einwohnergemeinden
 des Kantons anwendbar.
 2
@@ -176,37 +173,67 @@ Kraft.
 Änderungstabelle - Nach Beschluss
 Beschluss
 18.12.2013
+20.12.2017
+20.12.2017
+20.12.2017
 
 4
 
 Inkrafttreten
 31.01.2014
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
+Art. 2 Abs. 1
+Art. 2 Abs. 1, c)
+Art. 2 Abs. 1, d)
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 Quelle Publikation
 BO/Abl. 5/2014
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
 
 520.120
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 2 Abs. 1
+Art. 2 Abs. 1, c)
+Art. 2 Abs. 1, d)
 
 Beschluss
 18.12.2013
+20.12.2017
+20.12.2017
+20.12.2017
 
 Inkrafttreten
 31.01.2014
+01.01.2018
+01.01.2018
+01.01.2018
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 Quelle Publikation
 BO/Abl. 5/2014
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
 
 5
