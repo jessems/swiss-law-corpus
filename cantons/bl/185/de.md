@@ -3,18 +3,19 @@ jurisdiction: "BL"
 number: "185"
 title: "Finanzausgleichsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/11251/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/11257/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2942"
 format: "pdf"
 ---
 
-1
-
 185
 
+1
+
 Finanzausgleichsgesetz (FAG)
-Vom 25. Juni 2009 (Stand 1. Januar 2016)
+Vom 25. Juni 2009 (Stand 1. Januar 2018)
+
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 135 der Kantonsverfassung vom 17. Mai 19841),
 beschliesst:2)
@@ -49,8 +50,8 @@ Härtebeiträge und für die Übergangsbeiträge (kurz: Ausgleichsfonds).
 Alle Einwohnergemeinden entrichten jährlich einen Beitrag nach Massgabe
 der Einwohnerzahl in den Ausgleichsfonds. Der Beitrag wird jährlich vom Regierungsrat nach Massgabe des zu erwartenden Bedarfs festgelegt.
 3
-Der Regierungsrat legt den Höchstbetrag des Beitrags in der Verordnung fest.
-Er berücksichtigt dabei die Empfehlungen der Konsultativkommission.
+Der Regierungsrat legt den Höchstbetrag des Beitrags in der Verordnung
+fest. Er berücksichtigt dabei die Empfehlungen der Konsultativkommission.
 1) GS 29.276, SGS 100
 2) Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 27. August 2009.
 
@@ -80,8 +81,7 @@ Der fiktive Einkommenssteuerfuss ist die Summe der Einkommenssteuererträge der 
 2
 Der fiktive Vermögenssteuerfuss sowie die fiktiven Ertrags- und Kapitalsteuersätze sind analog zum fiktiven Einkommenssteuerfuss definiert.
 3
-Die Steuerkraft einer Einwohnergemeinde ist die Summe ihrer mit den fiktiven
-Steuerfüssen und -sätzen umgerechneten Steuererträge geteilt durch ihre
+Die Steuerkraft einer Einwohnergemeinde ist die Summe ihrer mit den fiktiven Steuerfüssen und -sätzen umgerechneten Steuererträge geteilt durch ihre
 Einwohnerzahl.
 4
 …*
@@ -115,7 +115,8 @@ GS 36.1176
 § 6a *
 Empfängergemeinden
 1
-Die Empfängergemeinden erhalten die Summe der Beiträge gemäss § 6. Vorbehalten bleibt Absatz 2.
+Die Empfängergemeinden erhalten die Summe der Beiträge gemäss § 6.
+Vorbehalten bleibt Absatz 2.
 2
 Ist die Summe kleiner oder grösser als die Differenz der Steuerkraft der Empfängergemeinden zum Ausgleichsniveau multipliziert mit ihrer Einwohnerzahl,
 erhalten die Empfängergemeinden einen zusätzlichen bzw. einen reduzierten
@@ -124,9 +125,7 @@ Beitrag.
 Zusatz, Reduktion, Ausgleichsfonds
 1
 Der zusätzliche Beitrag beträgt pro Einwohner höchstens die Differenz bis
-zum Ausgleichsniveau und ist zudem bei demjenigen Wert begrenzt, der einem
-Abschöpfungssatz von 17% entsprechen würde. Er wird dem Ausgleichsfonds
-entnommen.
+zum Ausgleichsniveau und ist zudem bei demjenigen Wert begrenzt, der einem Abschöpfungssatz von 17% entsprechen würde. Er wird dem Ausgleichsfonds entnommen.
 2
 Die Reduktion des Beitrags pro Einwohner entspricht der Differenz bis zum
 Ausgleichsniveau. Sie wird in den Ausgleichsfonds eingelegt.
@@ -163,6 +162,7 @@ GS 36.1176
 185
 
 4
+2
 
 Die Berechnung der Lastenabgeltung richtet sich nach:
 a.
@@ -174,8 +174,6 @@ c.
 …
 3
 …
-2
-
 § 12
 Sozialhilfe
 1
@@ -229,8 +227,8 @@ c. * …
 Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
 § 15b * Leistung des Kantons, Primarschule
 1
-Zur Kompensation der Aufgabenverschiebung «6. Primarschuljahr» leistet der
-Kanton den Einwohnergemeinden:
+Zur Kompensation der Aufgabenverschiebung «6. Primarschuljahr» leistet
+der Kanton den Einwohnergemeinden:
 a.
 im Jahr 2015 CHF 14'537'500,
 b.
@@ -242,20 +240,20 @@ Der Anteil einer Einwohnergemeinde richtet sich nach deren Anzahl Primarschüler
 Zur Kompensation der Aufgabenverschiebung «EL-AHV/EL-IV» leistet der
 Kanton den Einwohnergemeinden jährlich CHF 14,3 Millionen.
 2
-Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
+Der einzelne Gemeindeanteil richtet sich nach der gewichteten Anzahl hochbetagter Einwohner und Einwohnerinnen sowie nach deren wirtschaftlichen
+Verhältnissen. Der Regierungsrat regelt die Einzelheiten. *
 
 5 Schlussbestimmungen
 § 16
 Änderung des Gesetzes über den öffentlichen Verkehr
 1
-Das Gesetz vom 18. April 19851) zur Förderung des öffentlichen Verkehrs
+Das Gesetz vom 18. April 1985 1) zur Förderung des öffentlichen Verkehrs
 wird wie folgt geändert: ... 2)
 § 17
 Änderung des Ergänzungsleistungsgesetzes
 1
 Das Ergänzungsleistungsgesetz vom 15. Februar 1973 3) zur AHV und zur IV
 wird wie folgt geändert: ... 4)
-
 1)
 2)
 3)
@@ -277,13 +275,13 @@ GS 36.1176
 § 18
 Änderung des Sozialhilfegesetzes
 1
-Das Gesetz vom 21. Juni 2001 1) über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG) wird wie folgt geändert: ... 2)
+Das Gesetz vom 21. Juni 2001 5) über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG) wird wie folgt geändert: ... 6)
 § 19
 Aufhebung bisherigen Rechts
 1
-Das Finanzausgleichsgesetz vom 5. Juni 20033) wird aufgehoben.
+Das Finanzausgleichsgesetz vom 5. Juni 20037) wird aufgehoben.
 § 20
-In-Kraft-Treten
+Inkrafttreten
 1
 Dieses Gesetz tritt am 1. Januar 2010 in Kraft.
 § 21 *
@@ -305,9 +303,9 @@ Jahr 2018 40% und im Jahr 2019 20% der Differenz gemäss Absatz 2.
 In der Verordnung werden die Differenzbeträge gemäss Absatz 2 für die
 betroffenen Einwohnergemeinden festgeschrieben.
 
-1) GS 34.143, SGS 850
-2) GS 36.1180
-3) GS 34.1130, SGS 185
+5) GS 34.143, SGS 850
+6) GS 36.1180
+7) GS 34.1130, SGS 185
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -775,6 +773,26 @@ Inhalt geändert
 
 GS 2016.003
 
+15.06.2017
+
+01.01.2018
+
+§ 15c Abs. 2
+
+geändert
+
+GS 2017.046
+
+15.06.2017
+
+01.01.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.046
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1176
@@ -1201,6 +1219,16 @@ eingefügt
 
 GS 2016.003
 
+§ 15c Abs. 2
+
+15.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.046
+
 § 21
 
 24.09.2015
@@ -1217,11 +1245,10 @@ Anhang 1
 
 01.01.2015
 
-Name und Inhalt geän-
+Name und Inhalt geändert
 
 GS 2014.119
 
-dert
 Anhang 1
 
 24.09.2015
@@ -1241,6 +1268,16 @@ Anhang 1
 Inhalt geändert
 
 GS 2016.003
+
+Anhang 1
+
+15.06.2017
+
+01.01.2018
+
+Inhalt geändert
+
+GS 2017.046
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1275,6 +1312,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+15.06.2017
+
+2017.046
+
+01.01.2018
+
+LRV 2016-167
 
 28.01.2016
 
