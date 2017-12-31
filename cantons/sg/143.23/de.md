@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "143.23"
-title: "Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2017"
+title: "Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2018"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/78142/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/78143/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15676"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ Gesetzessammlung des Kantons St.Gallen
 143.23
 
 Verordnung
-über die Bemessung des Lohns des Staatspersonals im Jahr 2017
-vom 6. Dezember 2016 (Stand 1. Januar 2017)
+über die Bemessung des Lohns des Staatspersonals im Jahr 2018
+vom 5. Dezember 2017 (Stand 1. Januar 2018)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -25,17 +25,17 @@ Art. 1
 
 Lohn
 
-Der Lohn des Staatspersonals bemisst sich im Jahr 2017 nach den Ansätzen gemäss Anhang zu diesem Erlass.
+Der Lohn des Staatspersonals bemisst sich im Jahr 2018 nach den Ansätzen gemäss Anhang zu diesem Erlass.
 1
 
 1
 2
 
 sGS 143.1.
-Im Amtsblatt veröffentlicht am 27. Dezember 2016, ABl 2016, 3660 ff.; in Vollzug ab 1. Januar
-2017.
+Im Amtsblatt veröffentlicht am 18. Dezember 2017, ABl 2017, 3696 ff.; in Vollzug ab 1. Januar
+2018.
 
-nGS 2017-001
+nGS 2018-002
 
 143.23
 
@@ -47,16 +47,16 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2017-001
+2018-002
 
 Erlassdatum Vollzugsbeginn
-06.12.2016
-01.01.2017
+05.12.2017
+01.01.2018
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn
-06.12.2016
-01.01.2017
+05.12.2017
+01.01.2018
 
 2
 
@@ -67,18 +67,18 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2017-001
+2018-002
 
 143.23
 Anhang
 
-Lohntabelle für das Jahr 2017 1
-nach Art. 35 Bst. a des Personalgesetzes 2 sowie in Anwendung des Regierungsbeschlusses über die Lohnansätze für das Staatspersonal im Jahr 2017 vom 6. Dezember 2016.
+Lohntabelle für das Jahr 20181
+nach Art. 35 Bst. a des Personalgesetzes 2 sowie in Anwendung des Regierungsbeschlusses über die Lohnansätze für das Staatspersonal im Jahr 2018 vom 5. Dezember 2017.
 Ansätze der Lohnklassen
 Klasse
 
 Grundlohn
-(ohne 13.'Monatslohn)
+(ohne 13. Monatslohn)
 Fr.
 
 1
@@ -198,7 +198,7 @@ Fr.
 1
 2
 
-Gegenüber 2016 unverändert.
+Gegenüber 2017 unverändert.
 sGS 143.1.
 
 bis
@@ -266,7 +266,7 @@ bis
 160'627.20
 
 Jahreslohn
-(mit 13.'Monatslohn)
+(mit 13. Monatslohn)
 Fr.
 
 32'540.30
