@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "701.13"
 title: "Verordnung über den Quartierplan"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/701.13-071.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/701.13-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21865"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -60,7 +60,7 @@ Weitere als Quartierplangrenze in Frage kommende Hindernisse im Sinne von § 124
 
 <sup>1</sup> Baudenkmäler nach § 127 PBG sind Bauten und Anlagen, die durch dauernde oder provisorische Schutzmassnahmen geschützt sind.
 
-<sup>2</sup> Wird durch den Quartierplan die Beeinträchtigung eines inventarisierten Schutzobjektes in Aussicht genommen, melden im privaten Quartierplan die Grundeigentümer und im öffentlichen Quartierplan die Quartierplankommission die vorgesehene Massnahme dem Gemeinderat; hernach gilt § 213 PBG.
+<sup>2</sup> Wird durch den Quartierplan die Beeinträchtigung eines inventarisierten Schutzobjektes in Aussicht genommen, melden im privaten Quartierplan die Grundeigentümer und im öffentlichen Quartierplan die Quartierplankommission die vorgesehene Massnahme dem Gemeindevorstand[^4]; hernach gilt § 213 PBG.
 
 ## 3. Gestaltungsplan und Sonderbauvorschriften (§ 129 PBG)
 
@@ -181,7 +181,7 @@ Ist das Verfahren rechtskräftig eingeleitet, sind die Akten durch vollständige
 
 ###### § 25 B. Zwischenentscheide vor der ersten Grundeigentümerversammlung – I. Allgemein
 
-<sup>1</sup> Nach der rechtskräftigen Verfahrenseinleitung und vor der ersten Grundeigentümerversammlung entscheidet in der Regel der Gemeinderat, ob
+<sup>1</sup> Nach der rechtskräftigen Verfahrenseinleitung und vor der ersten Grundeigentümerversammlung entscheidet in der Regel der Gemeindevorstand[^4], ob
 
 - a. Sonderbauvorschriften oder ein Gestaltungsplan ausgearbeitet werden sollen,
 - b. eine Umlegung nach Werten geboten ist,
@@ -254,7 +254,7 @@ Der erste Entwurf im Sinne von § 151 PBG hat je nach den konkreten Zielen des V
 
 - a. Plan des Beizugsgebiets,
 - b. Grundeigentümertabelle,
-- c. Pläne 1 : 500 oder 1 : 1000 über den Alt- und Neubestand,
+- c. Pläne 1: 500 oder 1:1000 über den Alt- und Neubestand,
 - d. Zuteilungstabelle,
 - e. Vermessungsplan,
 - f. Baulinienplan,
@@ -289,7 +289,7 @@ Der erste Entwurf im Sinne von § 151 PBG hat je nach den konkreten Zielen des V
 
 ###### § 33 D. Festsetzung bei Sonderbauvorschriften und Gestaltungsplänen
 
-<sup>1</sup> Für die Durchführung des Quartierplans notwendige Sonderbauvorschriften und Gestaltungspläne (§ 7 Abs. 1), deren Erlass in die gleiche Zuständigkeit wie die Bau- und Zonenordnung fällt (§§ 88 und 86 Abs. 2 Satz 1 PBG), sind nach Fertigstellung des bereinigten Entwurfs und vor Festsetzung des Quartierplans dem nach der Gemeindeordnung zuständigen Organ zum Entscheid vorzulegen; bei Zuständigkeit des Gemeinderates erfolgt die Zustimmung zu entsprechenden privaten Gestaltungsplänen zusammen mit der Quartierplanfestsetzung.
+<sup>1</sup> Für die Durchführung des Quartierplans notwendige Sonderbauvorschriften und Gestaltungspläne (§ 7 Abs. 1), deren Erlass in die gleiche Zuständigkeit wie die Bau- und Zonenordnung fällt (§§ 88 und 86 Abs. 2 Satz 1 PBG), sind nach Fertigstellung des bereinigten Entwurfs und vor Festsetzung des Quartierplans dem nach der Gemeindeordnung zuständigen Organ zum Entscheid vorzulegen; bei Zuständigkeit des Gemeindevorstands[^4] erfolgt die Zustimmung zu entsprechenden privaten Gestaltungsplänen zusammen mit der Quartierplanfestsetzung.
 
 <sup>2</sup> Bei abweichender Zuständigkeit wird unmittelbar anschliessend an den Beschluss über die Sonderbauvorschriften oder den Gestaltungsplan – allenfalls nach Durchführung der erforderlichen Anpassung im hiefür vorgeschriebenen Verfahren – der Quartierplan festgesetzt.
 
@@ -303,13 +303,13 @@ Der rechtskräftig festgesetzte Quartierplan samt Sonderbauvorschriften oder Ges
 
 ###### § 35 F. Vollzug
 
-Der Eintritt neuer Rechtsverhältnisse aufgrund einer Gebietssanierung ist nötigenfalls von den interessierten Grundeigentümern dem Gemeinderat zwecks Anmeldung für den grundbuchlichen Vollzug und Durchführung des Geldausgleichs schriftlich zu melden.
+Der Eintritt neuer Rechtsverhältnisse aufgrund einer Gebietssanierung ist nötigenfalls von den interessierten Grundeigentümern dem Gemeindevorstand[^4] zwecks Anmeldung für den grundbuchlichen Vollzug und Durchführung des Geldausgleichs schriftlich zu melden.
 
 ###### § 36 G. Bau der Erschliessungsanlagen – I. Projektgenehmigung und Aufsicht
 
-<sup>1</sup> Werden die quartierplanlichen Anlagen im privaten Verfahren nach § 166 PBG erstellt, sind die Projekte vor Baubeginn dem Gemeinderat oder den zuständigen Werkträgern zur Genehmigung zu unterbreiten.
+<sup>1</sup> Werden die quartierplanlichen Anlagen im privaten Verfahren nach § 166 PBG erstellt, sind die Projekte vor Baubeginn dem Gemeindevorstand[^4] oder den zuständigen Werkträgern zur Genehmigung zu unterbreiten.
 
-<sup>2</sup> Abweichungen vom genehmigten Projekt sind nur im Einvernehmen mit dem Gemeinderat oder dem zuständigen Werkträger gestattet.
+<sup>2</sup> Abweichungen vom genehmigten Projekt sind nur im Einvernehmen mit dem Gemeindevorstand[^4] oder dem zuständigen Werkträger gestattet.
 
 <sup>3</sup> Der Genehmigungsinstanz ist es jederzeit gestattet, genehmigungspflichtige Bauarbeiten zu überprüfen und, falls es die Umstände erfordern, die Inangriffnahme einzelner Bauabschnitte von einer besonderen Kontrolle abhängig zu machen.
 
@@ -326,11 +326,11 @@ Gesuche um den Bau quartierplanlicher Anlagen durch die Gemeinde haben zu enthal
 
 ###### § 38 Quartierplankommission
 
-<sup>1</sup> Die Quartierplankommission im Sinne von § 130 PBG wird vom Gemeinderat auf eine Amtsdauer von vier Jahren gewählt.
+<sup>1</sup> Die Quartierplankommission im Sinne von § 130 PBG wird vom Gemeindevorstand[^4] auf eine Amtsdauer von vier Jahren gewählt.
 
 <sup>2</sup> Die Kommission besteht aus mindestens drei und höchstens fünf ordentlichen Mitgliedern; nach Möglichkeit sollen ihr auch Sachverständige angehören.
 
-<sup>3</sup> Für das Wahlverfahren und die Wählbarkeit gilt das Gesetz über die politischen Rechte vom 1. September 2003[^4], für den Ausstand § 5a des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^5].[^6]
+<sup>3</sup> Für das Wahlverfahren und die Wählbarkeit gilt das Gesetz über die politischen Rechte vom 1. September 2003[^5], für den Ausstand § 5a des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^6].[^7]
 
 <sup>4</sup> Die Beschlüsse der Quartierplankommission sind zu protokollieren.
 
@@ -342,7 +342,7 @@ Gesuche um den Bau quartierplanlicher Anlagen durch die Gemeinde haben zu enthal
 
 <sup>3</sup> Das Protokoll wird innert sechs Tagen an die Teilnahmeberechtigten versandt.
 
-<sup>4</sup> Teilnehmer, die nicht innert zehn Tagen seit Zustellung des Protokolls beim Gemeinderat oder Bauamt schriftlich Berichtigungen begehren, haben die Richtigkeit des Protokolls anerkannt.
+<sup>4</sup> Teilnehmer, die nicht innert zehn Tagen seit Zustellung des Protokolls beim Gemeindevorstand[^4] oder Bauamt schriftlich Berichtigungen begehren, haben die Richtigkeit des Protokolls anerkannt.
 
 # IV. Mitwirkung mehrerer Gemeinden
 
@@ -356,7 +356,7 @@ Die Planausarbeitung erfolgt in gemeinsamen Grundeigentümerversammlungen und in
 
 ###### § 42 Beschlussfassung und Kundmachung
 
-<sup>1</sup> Beschlüsse, welche die Quartierplanbeteiligten betreffen, fassen die Gemeinderäte der gelegenen Sache getrennt.
+<sup>1</sup> Beschlüsse, welche die Quartierplanbeteiligten betreffen, fassen die Gemeindevorstände[^4] der gelegenen Sache getrennt.
 
 <sup>2</sup> Beschlüsse, die einen Fristenlauf auslösen, sind jedoch zeitlich möglichst koordiniert zu fassen und durchzuführen.
 
@@ -380,7 +380,7 @@ Können sich die Gemeinden hinsichtlich Inhalt oder Verfahren nicht einigen, ent
 
 ###### § 46 Unterstellung altrechtlicher Quartierpläne unter neues Recht
 
-<sup>1</sup> Begehren um Unterstellung bereits unter altem Recht eingeleiteter Quartierplanverfahren sind schriftlich beim Gemeinderat einzureichen; gleiches gilt für die Meldung des Verfahrensstands privater Quartierplanverfahren im Sinne von § 355 Abs. 2 PBG.
+<sup>1</sup> Begehren um Unterstellung bereits unter altem Recht eingeleiteter Quartierplanverfahren sind schriftlich beim Gemeindevorstand[^4] einzureichen; gleiches gilt für die Meldung des Verfahrensstands privater Quartierplanverfahren im Sinne von § 355 Abs. 2 PBG.
 
 <sup>2</sup> Bereits festgesetzte oder genehmigte altrechtliche Quartierpläne können durch Teilrevision dem neuen Recht unterstellt werden, soweit dadurch nicht in hängige Schätzungsverfahren eingegriffen wird. Derartige Teilrevisionen haben sich auf die gesetzlich notwendigen Anpassungen und Ergänzungen zu beschränken.
 
@@ -394,12 +394,13 @@ Können sich die Gemeinden hinsichtlich Inhalt oder Verfahren nicht einigen, ent
 
 ###### § 48 Inkraftsetzung
 
-Diese Verordnung tritt nach der Veröffentlichung im Amtsblatt auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^7].
+Diese Verordnung tritt nach der Veröffentlichung im Amtsblatt auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^8].
 
 [^1]: OS 46, 788 und GS V, 147.
 [^2]: LS 700.1.
 [^3]: Fassung gemäss RRB vom 8. Juli 1998 (OS 54, 630). In Kraft seit 1. August 1998.
-[^4]: LS 161.
-[^5]: LS 175.2.
-[^6]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 806; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^7]: In Kraft seit 1. Juli 1978 (OS 46, 833).
+[^4]: Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
+[^5]: LS 161.
+[^6]: LS 175.2.
+[^7]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 806; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^8]: In Kraft seit 1. Juli 1978 (OS 46, 833).
