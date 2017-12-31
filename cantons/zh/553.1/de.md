@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "553.1"
 title: "Kantonale Lotterieverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/553.1-071.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/553.1-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21834"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -49,7 +49,7 @@ Keine Bewilligung zur Veranstaltung von Lotterien wird erteilt:
 - c. an Personenverbindungen, die sich zum Zwecke einer Lotterieveranstaltung zusammengefunden haben,
 - d. an Personenverbindungen, die den Interessen des Staates oder der öffentlichen Wohlfahrt zuwiderlaufende Zwecke verfolgen,
 - e. zur Finanzierung von Festen und ähnlichen Veranstaltungen,
-- f. für Lotterien zur Erfüllung öffentlichrechtlicher gesetzlicher Verpflichtungen,
+- f. für Lotterien zur Erfüllung öffentlich-rechtlicher gesetzlicher Verpflichtungen,
 - g. für Lotterien für Institutionen, die Staats- oder Gemeindebeiträge erhalten, mit Ausnahme der Ausstellungen,
 - h. für Lotterien, die ausserhalb des Kantons ausgespielt werden. Vorbehalten bleibt die Zulassung des Losvertriebes von Lotterien nach § 1 Abs. 2, jedoch für höchstens 10% des Gesamtwertes der Lose, sowie im gleichen Umfang die Zulassung des Losvertriebes von im Kanton nicht öffentlich zugelassenen auswärtigen Lotterien im Schosse der beteiligten Verbandsvereine.
 
@@ -91,7 +91,7 @@ Gegenstände, die aus polizeilichen Gründen zu beanstanden sind, wie Arzneien, 
 
 ###### § 11
 
-Die Überwachung der Ziehung bei Lotterien nach § 2 lit. a, die Schätzung der Gewinne bei bewilligten Verlosungen und Glücksspielen sowie die Ausübung der Aufsicht bei der Durchführung dieser Anlässe ist Sache des Gemeinderates.
+Die Überwachung der Ziehung bei Lotterien nach § 2 lit. a, die Schätzung der Gewinne bei bewilligten Verlosungen und Glücksspielen sowie die Ausübung der Aufsicht bei der Durchführung dieser Anlässe ist Sache des Gemeindevorstands[^9].
 
 ###### § 12
 
@@ -117,7 +117,7 @@ Gesuche um Bewilligung der Vermittlung und Eingehung von Wetten sind schriftlich
 
 ###### § 18
 
-. . .[^9]
+. . .[^10]
 
 Vom Gesamtbetrag der Wetteinsätze sind wenigstens zwei Drittel unter die Gewinner zu verteilen. Über den Ertrag und die Verwendung der Wetteinsätze ist innert Monatsfrist von der Veranstaltung an der Sicherheitsdirektion[^5] zu berichten.
 
@@ -147,7 +147,7 @@ Ausgenommen von diesen Vorschriften sind die von der Interkantonalen Landeslotte
 
 ###### § 23
 
-Übertretungen von Vorschriften dieser Verordnung und von Verfügungen der ausführenden Organe, für welche die Bundeserlasse keine Strafen vorsehen, werden mit Busse[^10] bis zu Fr. 1000 bestraft.
+Übertretungen von Vorschriften dieser Verordnung und von Verfügungen der ausführenden Organe, für welche die Bundeserlasse keine Strafen vorsehen, werden mit Busse[^11] bis zu Fr. 1000 bestraft.
 
 ###### § 24
 
@@ -159,7 +159,7 @@ Die Sicherheitsdirektion[^5] wird mit dem Vollzug beauftragt.
 
 ###### § 26
 
-<sup>1</sup> Diese Verordnung tritt mit ihrer Bekanntmachung im Amtsblatt[^11] in Kraft.
+<sup>1</sup> Diese Verordnung tritt mit ihrer Bekanntmachung im Amtsblatt[^12] in Kraft.
 
 <sup>2</sup> Die Verordnung betreffend das Lotteriewesen, das Spielen und die gewerbsmässigen Wetten vom 14. Juni 1924 wird dadurch aufgehoben.
 
@@ -171,6 +171,7 @@ Die Sicherheitsdirektion[^5] wird mit dem Vollzug beauftragt.
 [^6]: Eingefügt durch RRB vom 2. Februar 2000 (OS 56, 73). In Kraft seit 1. April 2000.
 [^7]: Fassung gemäss RRB vom 2. Februar 2000 (OS 56, 73). In Kraft seit 1. April 2000.
 [^8]: Aufgehoben durch RRB vom 2. Februar 2000 (OS 56, 73). In Kraft seit 1. April 2000.
-[^9]: Erster Satz aufgehoben durch RRB vom 7. Mai 1986 (OS 49, 614). In Kraft seit 1. Juni 1986.
-[^10]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 802; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^11]: 28. Juni 1932.
+[^9]: Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
+[^10]: Erster Satz aufgehoben durch RRB vom 7. Mai 1986 (OS 49, 614). In Kraft seit 1. Juni 1986.
+[^11]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 802; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^12]: 28. Juni 1932.
