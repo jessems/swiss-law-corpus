@@ -3,660 +3,265 @@ jurisdiction: "BE"
 number: "426.112"
 title: "Verordnung über Beiträge an Trockenstandorte und Feuchtgebiete"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/117377/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/253518/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21354"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Verordnung über Beiträge an Trockenstandorte und Feuchtgebiete (FTV)
 
-426.112
-
-Verordnung
-über Beiträge an Trockenstandorte und Feuchtgebiete (FTV)
-vom 12.09.2001 (Stand 01.01.2014)
+vom 12.09.2001 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 62 des Naturschutzgesetzes vom 15. September 1992 1) ,
+
+gestützt auf Artikel 62 des Naturschutzgesetzes vom 15. September 1992[^1] ,
+
 auf Antrag der Volkswirtschaftsdirektion,
+
 beschliesst:
 
-1 Allgemeines
-Art. 1
-Zweck und Gegenstand
-1
-Diese Verordnung bezweckt die Erhaltung und Förderung der Trockenstandorte und Feuchtgebiete im Sinne der Artikel 22 ff. des Naturschutzgesetzes sowie der Vorranggebietsflächen und der lokalen Biotope in Moorlandschaften
-von besonderer Schönheit und von nationaler Bedeutung. *
-2
+# 1 Allgemeines
 
-Sie regelt die Erstellung der Inventare und die Ausrichtung der Bewirtschaftungsbeiträge.
-Art. 2
-Bewirtschaftungsauflagen
-1
-Unter Vertrag genommene Flächen dürfen *
-a
-b*
-c
+###### Art. 1 Zweck und Gegenstand
 
-nicht mit Pflanzenbehandlungsmitteln behandelt werden,
-nicht gedüngt werden,
-nur mit Tieren der Rindergattung sowie mit Ziegen und Pferden beweidet
-werden, wobei die Beweidung während der Vegetationsruhe untersagt ist.
-2
-Die Abteilung Naturförderung (ANF) setzt die zur Sicherung der Trockenstandorte und Feuchtgebiete erforderlichen weiteren Bewirtschaftungsauflagen
-im Bewirtschaftungsvertrag fest; sie kann in begründeten Fällen von den Auflagen nach Absatz 1 abweichen. *
-Art. 3
+<sup>1</sup> Diese Verordnung bezweckt die Erhaltung und Förderung der Trockenstandorte und Feuchtgebiete im Sinne der Artikel 22 ff. des Naturschutzgesetzes sowie der Vorranggebietsflächen und der lokalen Biotope in Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung. \*
 
-Beiträge
-1. Grundsätze
-1
-Das NSI setzt die Höhe der Beiträge nach Massgabe der Artikel 8 ff. im Bewirtschaftungsvertrag fest.
-1)
+<sup>2</sup> Sie regelt die Erstellung der Inventare und die Ausrichtung der Bewirtschaftungsbeiträge.
 
-BSG 426.11
-* Änderungstabellen am Schluss des Erlasses
-01-68
+###### Art. 2 Bewirtschaftungsauflagen
 
-426.112
+<sup>1</sup> Unter Vertrag genommene Flächen dürfen \*
 
-2
+- a nicht mit Pflanzenbehandlungsmitteln behandelt werden,
+- b \* nicht gedüngt werden,
+- c nur mit Tieren der Rindergattung sowie mit Ziegen und Pferden beweidet werden, wobei die Beweidung während der Vegetationsruhe untersagt ist.
 
-2
+<sup>2</sup> Die Abteilung Naturförderung (ANF) setzt die zur Sicherung der Trockenstandorte und Feuchtgebiete erforderlichen weiteren Bewirtschaftungsauflagen im Bewirtschaftungsvertrag fest; sie kann in begründeten Fällen von den Auflagen nach Absatz 1 abweichen. \*
 
-Es werden nur Beiträge an die Bewirtschaftung inventarisierter Flächen ausgerichtet.
-3
+###### Art. 3 Beiträge 1. Grundsätze
 
-Bei einer Beitragssumme von weniger als 100 Franken pro Jahr wird kein Bewirtschaftungsvertrag abgeschlossen.
-Art. 4
-2. Ordentliche Beiträge
-1
-Mit den Beiträgen nach dieser Verordnung wird die besondere ökologische
-Leistung der Bewirtschafterinnen und Bewirtschafter für den Erhalt der biologischen Qualität der Trockenstandorte und Feuchtgebiete und der zu deren Erhalt notwendigen Pufferzonen und Vorranggebietsflächen abgegolten. *
-2
+<sup>1</sup> Die ANF setzt die Höhe der Beiträge nach Massgabe der Artikel 8 ff. im Bewirtschaftungsvertrag fest. \*
 
-Die Beiträge werden zusätzlich zu den Biodiversitätsbeiträgen nach Artikel 56
-Absatz 1 der eidgenössischen Verordnung vom 23. Oktober 2013 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV 1)) ausgerichtet, aber unter Einschluss derjenigen nach Artikel 56 Absätze 2 und 3
-DZV. *
-3
+<sup>2</sup> Es werden nur Beiträge an die Bewirtschaftung inventarisierter Flächen ausgerichtet.
 
-Ein Pufferzonenbeitrag wird nur in Ausnahmefällen gewährt; im Sömmerungsgebiet muss ausserdem eine Düngung aus topografischer Sicht möglich sein. *
-4
+<sup>2a</sup> Beitragsberechtigt sind Bewirtschafterinnen und Bewirtschafter, welche die entsprechenden Bewirtschaftungseinheiten in der elektronischen Agrardatenbank des Amts für Landwirtschaft und Natur erfasst haben. \*
 
-Bei den landwirtschaftlich genutzten Flächen im Sömmerungsgebiet gemäss
-der eidgenössischen Verordnung vom 7. Dezember 1998 über den landwirtschaftlichen Produktionskataster und die Ausscheidung von Zonen (Landwirtschaftliche Zonen-Verordnung2)) sind in den Beiträgen nach den Artikeln 8 ff.
-die Unterhalts- und Pflegebeiträge gemäss den Programmvereinbarungen mit
-dem Bund im Bereich Natur und Landschaft enthalten. *
-5
+<sup>3</sup> … \*
 
-Die Auszahlung sämtlicher Beiträge nach dieser Verordnung an die Bewirtschafterinnen und Bewirtschafter erfolgt über die elektronische Agrardatenbank
-des Amts für Landwirtschaft und Natur. *
-Art. 5
-3. Einmalige Beiträge
-1
-Massnahmen zur Verminderung einer übermässigen Verbuschung können
-durch einmalige, höchstens den Aufwand abgeltende Beiträge unterstützt werden, wenn der Bestand an kleinen Bäumen, Sträuchern, Zwergsträuchern und
-Adlerfarn (Pteridium aquilinum) mehr als 20 Prozent des Trockenstandortes
-oder Feuchtgebietes bedeckt.
+###### Art. 4 2. Ordentliche Beiträge
 
-1)
-2)
+<sup>1</sup> Mit den Beiträgen nach dieser Verordnung wird die besondere ökologische Leistung der Bewirtschafterinnen und Bewirtschafter für den Erhalt der biologischen Qualität der Trockenstandorte und Feuchtgebiete und der zu deren Erhalt notwendigen Pufferzonen und Vorranggebietsflächen abgegolten. \*
 
-SR 910.13
-SR 912.1
+<sup>2</sup> … \*
 
-3
+<sup>3</sup> Ein Pufferzonenbeitrag wird nur in Ausnahmefällen gewährt; im Sömmerungsgebiet muss ausserdem eine Düngung aus topografischer Sicht möglich sein. \*
 
-426.112
+<sup>4</sup> … \*
 
-2 Inventare
-Art. 6
-Inventar der Trockenstandorte
-1
-Das Inventar der Trockenstandorte umfasst die im Geoportal des Kantons
-Bern bezeichneten Objekte; es wird nach dem nationalen Schlüssel für Trockenwiesen und -weiden erstellt. *
-2
+<sup>5</sup> Die Auszahlung sämtlicher Beiträge nach dieser Verordnung an die Bewirtschafterinnen und Bewirtschafter erfolgt über die elektronische Agrardatenbank des Amts für Landwirtschaft und Natur. \*
 
-Folgende Flächen werden inventarisiert: *
+###### Art. 5 3. Einmalige Beiträge
 
-a
-b
-c
-d
+<sup>1</sup> Massnahmen zur Verminderung einer übermässigen Verbuschung können durch einmalige, höchstens den Aufwand abgeltende Beiträge unterstützt werden, wenn der Bestand an kleinen Bäumen, Sträuchern, Zwergsträuchern und Adlerfarn (Pteridium aquilinum) mehr als 20 Prozent des Trockenstandortes oder Feuchtgebietes bedeckt.
 
-gemähte Flächen ab 10 Aren,
-Weideflächen auf der Landwirtschaftlichen Nutzfläche (LN) ab 20 Aren,
-Sömmerungsweideflächen unterhalb der Waldgrenze ab 100 Aren,
-in Moorlandschaften gemähte Flächen ab 5 Aren sowie Weideflächen auf
-der LN und Sömmerungsweideflächen je ab 10 Aren.
-3
-…*
-Art. 7 *
-Inventar der Feuchtgebiete
-1
-Das Inventar der Feuchtgebiete umfasst die im Geoportal des Kantons Bern
-bezeichneten Objekte; es wird nach dem nationalen Flachmoorschlüssel erstellt.
-2
+# 2 Inventare
 
-a
-b
-c
+###### Art. 6 Inventar der Trockenstandorte
 
-Folgende Flächen werden inventarisiert:
-gemähte Flächen ab 10 Aren,
-Weideflächen auf der LN und Sömmerungsweideflächen je ab 20 Aren,
-in Moorlandschaften gemähte Flächen ab 5 Aren sowie Weideflächen auf
-der LN und Sömmerungsweideflächen je ab 10 Aren.
+<sup>1</sup> Das Inventar der Trockenstandorte umfasst die im Geoportal des Kantons Bern bezeichneten Objekte; es wird nach dem nationalen Schlüssel für Trockenwiesen und -weiden erstellt. \*
 
-3 Ordentliche Beiträge
-Art. 8 *
-Zusammensetzung
-1
-Der ordentliche Bewirtschaftungsbeitrag für Trockenstandorte, Feuchtgebiete
-und Vorranggebietsflächen besteht aus dem Grundbeitrag gemäss Artikel 9;
-Zuschläge werden nur für Trockenstandorte und Feuchtgebiete ausgerichtet.
-2
+<sup>2</sup> Folgende Flächen werden inventarisiert: \*
 
-Zuschläge werden nach dem wirtschaftlich begründeten Mehraufwand, der für
-die Zweckerreichung nach Artikel 1 erforderlich ist, berechnet und ausgerichtet
-für
-a
-b
-c
-d
+- a gemähte Flächen ab 10 Aren,
+- b Weideflächen auf der Landwirtschaftlichen Nutzfläche (LN) ab 20 Aren,
+- c Sömmerungsweideflächen unterhalb der Waldgrenze ab 100 Aren,
+- d in Moorlandschaften gemähte Flächen ab 5 Aren sowie Weideflächen auf der LN und Sömmerungsweideflächen je ab 10 Aren.
 
-Strukturvielfalt bei extensiv genutzten Weiden und Wytweiden,
-besondere Artenvielfalt bei Mähflächen und Weiden,
-Mahdhindernisse bei Mähflächen,
-erschwerten Heutransport ab Wildheuflächen,
+<sup>3</sup> … \*
 
-426.112
+###### Art. 7 \* Inventar der Feuchtgebiete
 
-4
+<sup>1</sup> Das Inventar der Feuchtgebiete umfasst die im Geoportal des Kantons Bern bezeichneten Objekte; es wird nach dem nationalen Flachmoorschlüssel erstellt.
 
-e
-f
+<sup>2</sup> Folgende Flächen werden inventarisiert:
 
-Zuschlag für Handarbeit auf Mähflächen,
-Pflegeschnitt mit Abtransport des Schnittguts ab LN-Weideflächen.
-3
-Der Pufferzonenbeitrag wird nach dem wirtschaftlich begründeten Minderertrag berechnet, darf aber den Betrag von 400 Franken pro Hektare nicht übersteigen.
-Art. 9
-Grundbeitrag
-1
-Der Grundbeitrag pro Hektare beträgt in allen Fällen *
-a
-b
-c
-d
+- a gemähte Flächen ab 10 Aren,
+- b Weideflächen auf der LN und Sömmerungsweideflächen je ab 20 Aren,
+- c in Moorlandschaften gemähte Flächen ab 5 Aren sowie Weideflächen auf der LN und Sömmerungsweideflächen je ab 10 Aren.
 
-für gemähte Flächen auf der LN:
-für Weideland auf der LN:
-für gemähte Flächen im Sömmerungsgebiet:
-für Weideland im Sömmerungsgebiet:
-2
-…*
+# 3 Ordentliche Beiträge
 
-CHF 1700
-CHF 900
-CHF 1200
-CHF 500
+###### Art. 8 \* Zusammensetzung
 
-3
+<sup>1</sup> Der ordentliche Bewirtschaftungsbeitrag für Trockenstandorte, Feuchtgebiete und Vorranggebietsflächen besteht aus dem Grundbeitrag gemäss Artikel 9; Zuschläge werden nur für Trockenstandorte und Feuchtgebiete ausgerichtet.
 
-Bei Feuchtgebieten (Mähflächen und Weiden) mit mittleren Entwässerungseingriffen wird der Grundbeitrag um 150 Franken pro Hektare herabgesetzt. Als
-mittlerer Entwässerungseingriff gilt der Unterhalt von bestehenden, maximal 30
-Zentimeter tiefen und 40 Zentimeter breiten Abzugsgräben, die ausschliesslich
-dem Abführen von Oberflächenwasser dienen.
-4
+<sup>2</sup> Zuschläge werden nach dem wirtschaftlich begründeten Mehraufwand, der für die Zweckerreichung nach Artikel 1 erforderlich ist, berechnet und ausgerichtet für
 
-Bei Feuchtgebieten mit grossen Entwässerungseingriffen werden weder
-Grundbeitrag noch Zuschläge ausgerichtet.
-Art. 10 *
+- a Strukturvielfalt bei extensiv genutzten Weiden und Wytweiden,
+- b besondere Artenvielfalt bei Mähflächen und Weiden,
+- c Mahdhindernisse bei Mähflächen,
+- d \* erschwerten Heutransport,
+- e Zuschlag für Handarbeit auf Mähflächen,
+- f Pflegeschnitt mit Abtransport des Schnittguts ab LN-Weideflächen.
 
-…
+<sup>3</sup> Der Pufferzonenbeitrag wird nach dem wirtschaftlich begründeten Minderertrag berechnet, darf aber den Betrag von 400 Franken pro Hektare nicht übersteigen.
 
-Art. 11 *
+###### Art. 9 Grundbeitrag
 
-…
+<sup>1</sup> Der Grundbeitrag pro Hektare beträgt in allen Fällen \*
 
-Art. 12 *
+- a \* für gemähte Flächen auf der LN: CHF 400
+- b \* für Weideland auf der LN: CHF 250
+- c \* für gemähte Flächen im Sömmerungsgebiet: CHF 600
+- d \* für Weideland im Sömmerungsgebiet: CHF 250
 
-…
+<sup>2</sup> … \*
 
-Art. 13 *
+<sup>3</sup> Bei Feuchtgebieten (Mähflächen und Weiden) mit mittleren Entwässerungseingriffen wird der Grundbeitrag um 150 Franken pro Hektare herabgesetzt. Als mittlerer Entwässerungseingriff gilt der Unterhalt von bestehenden, maximal 30 Zentimeter tiefen und 40 Zentimeter breiten Abzugsgräben, die ausschliesslich dem Abführen von Oberflächenwasser dienen.
 
-…
+<sup>4</sup> Bei Feuchtgebieten mit grossen Entwässerungseingriffen werden weder Grundbeitrag noch Zuschläge ausgerichtet.
 
-Art. 14 *
+###### Art. 10–16 \*…
 
-…
+###### Art. 17 Vollzug
 
-Art. 15 *
+<sup>1</sup> Die ANF erstellt die kantonalen Inventare der Trockenstandorte und Feuchtgebiete. Sie kann bei Bedarf Flächenanpassungen vornehmen. \*
 
-…
+<sup>2</sup> Sie überprüft regelmässig die Vegetationsentwicklung der Trockenstandorte und Feuchtgebiete und sie kontrolliert die Einhaltung der Vertragspflichten. Kontrollen erfolgen in der Regel mindestens einmal pro Vertragsperiode. \*
 
-Art. 16 *
+<sup>3</sup> Die ANF kann die Beiträge kürzen, verweigern oder zurückfordern, wenn die Bewirtschaftungsauflagen nicht eingehalten werden. \*
 
-…
+<sup>4</sup> Sie kann Aufgaben, insbesondere im Bereich der Kontrolle, mittels Leistungsvereinbarung an geeignete Fachpersonen und -organisationen übertragen. Die Bewirtschafterinnen und Bewirtschafter beteiligen sich an den Kontrollkosten. \*
 
-Art. 17
-Vollzug
-1
-Die ANF erstellt die kantonalen Inventare der Trockenstandorte und Feuchtgebiete. *
-2
+# 4. Übergangs- und Schlussbestimmungen
 
-In der Regel kontrolliert das sie die Vertragsobjekte während der Vertragsdauer mindestens einmal. *
+###### Art. 18 Beitragsjahr 2001
 
-5
+<sup>1</sup> Bewirtschafterinnen und Bewirtschafter, die bereits vor Inkrafttreten dieser Verordnung einen Bewirtschaftungsvertrag abgeschlossen haben, erhalten im Beitragsjahr 2001 die neuen Beiträge, sofern diese höher sind als die bisherigen.
 
-426.112
+<sup>2</sup> Ab dem Beitragsjahr 2002 werden nur noch die neuen Beiträge ausgerichtet.
 
-3
+###### Art. 19 Aufhebung eines Erlasses
 
-Sie kann die Beiträge kürzen, verweigern oder zurückfordern, wenn die Bewirtschaftungsauflagen nicht eingehalten werden. *
-4
+<sup>1</sup> Die Verordnung vom 17. Mai 1989 über Beiträge an Trockenstandorte und Feuchtgebiete (VTF) wird aufgehoben.
 
-Sie kann Aufgaben, insbesondere im Bereich der Kontrolle, mittels Leistungsvereinbarung an geeignete Fachpersonen und -organisationen übertragen. *
+###### Art. 20 Inkrafttreten
 
-4. Übergangs- und Schlussbestimmungen
-Art. 18
-Beitragsjahr 2001
-1
-Bewirtschafterinnen und Bewirtschafter, die bereits vor Inkrafttreten dieser
-Verordnung einen Bewirtschaftungsvertrag abgeschlossen haben, erhalten im
-Beitragsjahr 2001 die neuen Beiträge, sofern diese höher sind als die bisherigen.
-2
+<sup>1</sup> Diese Verordnung tritt rückwirkend auf den 1. Mai 2001 in Kraft.
 
-Ab dem Beitragsjahr 2002 werden nur noch die neuen Beiträge ausgerichtet.
+# T1 Übergangsbestimmung der Änderung vom 30.04.2014 \*
 
-Art. 19
-Aufhebung eines Erlasses
-1
-Die Verordnung vom 17. Mai 1989 über Beiträge an Trockenstandorte und
-Feuchtgebiete (VTF) wird aufgehoben.
-Art. 20
-Inkrafttreten
-1
-Diese Verordnung tritt rückwirkend auf den 1. Mai 2001 in Kraft.
+###### Art. T1-1 \*
 
-T1 Übergangsbestimmung der Änderung vom 30.04.2014 *
-Art. T1-1 *
-1
-Vertraglich vereinbarte Beitragsansätze und Bewirtschaftungsauflagen bleiben bis zum Ende der am 1. Januar 2014 laufenden Vertragsdauer unverändert; Beitragserhöhungen können bereits auf dieses Datum hin gewährt werden.
+<sup>1</sup> Vertraglich vereinbarte Beitragsansätze und Bewirtschaftungsauflagen bleiben bis zum Ende der am 1. Januar 2014 laufenden Vertragsdauer unverändert; Beitragserhöhungen können bereits auf dieses Datum hin gewährt werden.
 
-Bern, 12. September 2001
-
-Im Namen des Regierungsrats
-Der Präsident: Luginbühl
-Der Staatsschreiber: Nuspliger
-
-426.112
-
-6
+Bern, 12. September 2001 Im Namen des Regierungsrats Der Präsident: Luginbühl Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-12.09.2001
-03.09.2003
-12.03.2008
-16.09.2009
-16.09.2009
-16.09.2009
-16.09.2009
-16.09.2009
-16.09.2009
-16.09.2009
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
 
-Inkrafttreten
-01.05.2001
-01.10.2003
-01.06.2008
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-
-Element
-Erlass
-Art. 4 Abs. 3
-Art. 4 Abs. 3
-Art. 1 Abs. 1
-Art. 4 Abs. 1
-Art. 4 Abs. 4
-Art. 4 Abs. 5
-Art. 6 Abs. 3
-Art. 9 Abs. 2
-Art. 16
-Art. 1 Abs. 1
-Art. 2 Abs. 1
-Art. 2 Abs. 1, b
-Art. 2 Abs. 2
-Art. 4 Abs. 1
-Art. 4 Abs. 2
-Art. 4 Abs. 3
-Art. 6 Abs. 1
-Art. 6 Abs. 2
-Art. 7
-Art. 8
-Art. 9 Abs. 1
-Art. 10
-Art. 11
-Art. 12
-Art. 13
-Art. 14
-Art. 15
-Art. 17 Abs. 1
-Art. 17 Abs. 2
-Art. 17 Abs. 3
-Art. 17 Abs. 4
-Titel T1
-Art. T1-1
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-
-BAG-Fundstelle
-01-68
-03-84
-08-39
-09-105
-09-105
-09-105
-09-105
-09-105
-09-105
-09-105
-14-47
-14-47
-14-47
-14-47
-14-47
-14-47
-14-47
-14-47
-14-47
-14-47
-14-47
-14-47
-14-47
-14-47
-14-47
-14-47
-14-47
-14-47
-14-47
-14-47
-14-47
-14-47
-14-47
-14-47
-
-7
-
-426.112
+| Beschluss |  | Inkrafttreten |  | Element |  | Änderung |  | BAG-Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 12.09.2001 |  | 01.05.2001 |  | Erlass |  | Erstfassung |  | 01-68 |  |
+| 03.09.2003 |  | 01.10.2003 |  | Art. 4 Abs. 3 |  | geändert |  | 03-84 |  |
+| 12.03.2008 |  | 01.06.2008 |  | Art. 4 Abs. 3 |  | geändert |  | 08-39 |  |
+| 16.09.2009 |  | 01.01.2010 |  | Art. 1 Abs. 1 |  | geändert |  | 09-105 |  |
+| 16.09.2009 |  | 01.01.2010 |  | Art. 4 Abs. 1 |  | geändert |  | 09-105 |  |
+| 16.09.2009 |  | 01.01.2010 |  | Art. 4 Abs. 4 |  | eingefügt |  | 09-105 |  |
+| 16.09.2009 |  | 01.01.2010 |  | Art. 4 Abs. 5 |  | eingefügt |  | 09-105 |  |
+| 16.09.2009 |  | 01.01.2010 |  | Art. 6 Abs. 3 |  | aufgehoben |  | 09-105 |  |
+| 16.09.2009 |  | 01.01.2010 |  | Art. 9 Abs. 2 |  | aufgehoben |  | 09-105 |  |
+| 16.09.2009 |  | 01.01.2010 |  | Art. 16 |  | aufgehoben |  | 09-105 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Art. 1 Abs. 1 |  | geändert |  | 14-47 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Art. 2 Abs. 1 |  | geändert |  | 14-47 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Art. 2 Abs. 1, b |  | geändert |  | 14-47 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Art. 2 Abs. 2 |  | geändert |  | 14-47 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Art. 4 Abs. 1 |  | geändert |  | 14-47 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Art. 4 Abs. 2 |  | geändert |  | 14-47 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Art. 4 Abs. 3 |  | geändert |  | 14-47 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Art. 6 Abs. 1 |  | geändert |  | 14-47 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Art. 6 Abs. 2 |  | geändert |  | 14-47 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Art. 7 |  | geändert |  | 14-47 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Art. 8 |  | geändert |  | 14-47 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Art. 9 Abs. 1 |  | geändert |  | 14-47 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Art. 10 |  | aufgehoben |  | 14-47 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Art. 11 |  | aufgehoben |  | 14-47 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Art. 12 |  | aufgehoben |  | 14-47 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Art. 13 |  | aufgehoben |  | 14-47 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Art. 14 |  | aufgehoben |  | 14-47 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Art. 15 |  | aufgehoben |  | 14-47 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Art. 17 Abs. 1 |  | geändert |  | 14-47 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Art. 17 Abs. 2 |  | geändert |  | 14-47 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Art. 17 Abs. 3 |  | geändert |  | 14-47 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Art. 17 Abs. 4 |  | geändert |  | 14-47 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Titel T1 |  | eingefügt |  | 14-47 |  |
+| 30.04.2014 |  | 01.01.2014 |  | Art. T1-1 |  | eingefügt |  | 14-47 |  |
+| 22.11.2017 |  | 01.01.2018 |  | Art. 3 Abs. 1 |  | geändert |  | 17-060 |  |
+| 22.11.2017 |  | 01.01.2018 |  | Art. 3 Abs. 2a |  | eingefügt |  | 17-060 |  |
+| 22.11.2017 |  | 01.01.2018 |  | Art. 3 Abs. 3 |  | aufgehoben |  | 17-060 |  |
+| 22.11.2017 |  | 01.01.2018 |  | Art. 4 Abs. 2 |  | aufgehoben |  | 17-060 |  |
+| 22.11.2017 |  | 01.01.2018 |  | Art. 4 Abs. 4 |  | aufgehoben |  | 17-060 |  |
+| 22.11.2017 |  | 01.01.2018 |  | Art. 8 Abs. 2, d |  | geändert |  | 17-060 |  |
+| 22.11.2017 |  | 01.01.2018 |  | Art. 9 Abs. 1, a |  | geändert |  | 17-060 |  |
+| 22.11.2017 |  | 01.01.2018 |  | Art. 9 Abs. 1, b |  | geändert |  | 17-060 |  |
+| 22.11.2017 |  | 01.01.2018 |  | Art. 9 Abs. 1, c |  | geändert |  | 17-060 |  |
+| 22.11.2017 |  | 01.01.2018 |  | Art. 9 Abs. 1, d |  | geändert |  | 17-060 |  |
+| 22.11.2017 |  | 01.01.2018 |  | Art. 17 Abs. 1 |  | geändert |  | 17-060 |  |
+| 22.11.2017 |  | 01.01.2018 |  | Art. 17 Abs. 2 |  | geändert |  | 17-060 |  |
+| 22.11.2017 |  | 01.01.2018 |  | Art. 17 Abs. 3 |  | geändert |  | 17-060 |  |
+| 22.11.2017 |  | 01.01.2018 |  | Art. 17 Abs. 4 |  | geändert |  | 17-060 |  |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 1 Abs. 1
-Art. 1 Abs. 1
-Art. 2 Abs. 1
-Art. 2 Abs. 1, b
-Art. 2 Abs. 2
-Art. 4 Abs. 1
-Art. 4 Abs. 1
-Art. 4 Abs. 2
-Art. 4 Abs. 3
-Art. 4 Abs. 3
-Art. 4 Abs. 3
-Art. 4 Abs. 4
-Art. 4 Abs. 5
-Art. 6 Abs. 1
-Art. 6 Abs. 2
-Art. 6 Abs. 3
-Art. 7
-Art. 8
-Art. 9 Abs. 1
-Art. 9 Abs. 2
-Art. 10
-Art. 11
-Art. 12
-Art. 13
-Art. 14
-Art. 15
-Art. 16
-Art. 17 Abs. 1
-Art. 17 Abs. 2
-Art. 17 Abs. 3
-Art. 17 Abs. 4
-Titel T1
-Art. T1-1
 
-Beschluss
-12.09.2001
-16.09.2009
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-16.09.2009
-30.04.2014
-30.04.2014
-03.09.2003
-12.03.2008
-30.04.2014
-16.09.2009
-16.09.2009
-30.04.2014
-30.04.2014
-16.09.2009
-30.04.2014
-30.04.2014
-30.04.2014
-16.09.2009
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-16.09.2009
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
-30.04.2014
+| Element |  | Beschluss |  | Inkrafttreten |  | Änderung |  | BAG-Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Erlass |  | 12.09.2001 |  | 01.05.2001 |  | Erstfassung |  | 01-68 |  |
+| Art. 1 Abs. 1 |  | 16.09.2009 |  | 01.01.2010 |  | geändert |  | 09-105 |  |
+| Art. 1 Abs. 1 |  | 30.04.2014 |  | 01.01.2014 |  | geändert |  | 14-47 |  |
+| Art. 2 Abs. 1 |  | 30.04.2014 |  | 01.01.2014 |  | geändert |  | 14-47 |  |
+| Art. 2 Abs. 1, b |  | 30.04.2014 |  | 01.01.2014 |  | geändert |  | 14-47 |  |
+| Art. 2 Abs. 2 |  | 30.04.2014 |  | 01.01.2014 |  | geändert |  | 14-47 |  |
+| Art. 3 Abs. 1 |  | 22.11.2017 |  | 01.01.2018 |  | geändert |  | 17-060 |  |
+| Art. 3 Abs. 2a |  | 22.11.2017 |  | 01.01.2018 |  | eingefügt |  | 17-060 |  |
+| Art. 3 Abs. 3 |  | 22.11.2017 |  | 01.01.2018 |  | aufgehoben |  | 17-060 |  |
+| Art. 4 Abs. 1 |  | 16.09.2009 |  | 01.01.2010 |  | geändert |  | 09-105 |  |
+| Art. 4 Abs. 1 |  | 30.04.2014 |  | 01.01.2014 |  | geändert |  | 14-47 |  |
+| Art. 4 Abs. 2 |  | 30.04.2014 |  | 01.01.2014 |  | geändert |  | 14-47 |  |
+| Art. 4 Abs. 2 |  | 22.11.2017 |  | 01.01.2018 |  | aufgehoben |  | 17-060 |  |
+| Art. 4 Abs. 3 |  | 03.09.2003 |  | 01.10.2003 |  | geändert |  | 03-84 |  |
+| Art. 4 Abs. 3 |  | 12.03.2008 |  | 01.06.2008 |  | geändert |  | 08-39 |  |
+| Art. 4 Abs. 3 |  | 30.04.2014 |  | 01.01.2014 |  | geändert |  | 14-47 |  |
+| Art. 4 Abs. 4 |  | 16.09.2009 |  | 01.01.2010 |  | eingefügt |  | 09-105 |  |
+| Art. 4 Abs. 4 |  | 22.11.2017 |  | 01.01.2018 |  | aufgehoben |  | 17-060 |  |
+| Art. 4 Abs. 5 |  | 16.09.2009 |  | 01.01.2010 |  | eingefügt |  | 09-105 |  |
+| Art. 6 Abs. 1 |  | 30.04.2014 |  | 01.01.2014 |  | geändert |  | 14-47 |  |
+| Art. 6 Abs. 2 |  | 30.04.2014 |  | 01.01.2014 |  | geändert |  | 14-47 |  |
+| Art. 6 Abs. 3 |  | 16.09.2009 |  | 01.01.2010 |  | aufgehoben |  | 09-105 |  |
+| Art. 7 |  | 30.04.2014 |  | 01.01.2014 |  | geändert |  | 14-47 |  |
+| Art. 8 |  | 30.04.2014 |  | 01.01.2014 |  | geändert |  | 14-47 |  |
+| Art. 8 Abs. 2, d |  | 22.11.2017 |  | 01.01.2018 |  | geändert |  | 17-060 |  |
+| Art. 9 Abs. 1 |  | 30.04.2014 |  | 01.01.2014 |  | geändert |  | 14-47 |  |
+| Art. 9 Abs. 1, a |  | 22.11.2017 |  | 01.01.2018 |  | geändert |  | 17-060 |  |
+| Art. 9 Abs. 1, b |  | 22.11.2017 |  | 01.01.2018 |  | geändert |  | 17-060 |  |
+| Art. 9 Abs. 1, c |  | 22.11.2017 |  | 01.01.2018 |  | geändert |  | 17-060 |  |
+| Art. 9 Abs. 1, d |  | 22.11.2017 |  | 01.01.2018 |  | geändert |  | 17-060 |  |
+| Art. 9 Abs. 2 |  | 16.09.2009 |  | 01.01.2010 |  | aufgehoben |  | 09-105 |  |
+| Art. 10 |  | 30.04.2014 |  | 01.01.2014 |  | aufgehoben |  | 14-47 |  |
+| Art. 11 |  | 30.04.2014 |  | 01.01.2014 |  | aufgehoben |  | 14-47 |  |
+| Art. 12 |  | 30.04.2014 |  | 01.01.2014 |  | aufgehoben |  | 14-47 |  |
+| Art. 13 |  | 30.04.2014 |  | 01.01.2014 |  | aufgehoben |  | 14-47 |  |
+| Art. 14 |  | 30.04.2014 |  | 01.01.2014 |  | aufgehoben |  | 14-47 |  |
+| Art. 15 |  | 30.04.2014 |  | 01.01.2014 |  | aufgehoben |  | 14-47 |  |
+| Art. 16 |  | 16.09.2009 |  | 01.01.2010 |  | aufgehoben |  | 09-105 |  |
+| Art. 17 Abs. 1 |  | 30.04.2014 |  | 01.01.2014 |  | geändert |  | 14-47 |  |
+| Art. 17 Abs. 1 |  | 22.11.2017 |  | 01.01.2018 |  | geändert |  | 17-060 |  |
+| Art. 17 Abs. 2 |  | 30.04.2014 |  | 01.01.2014 |  | geändert |  | 14-47 |  |
+| Art. 17 Abs. 2 |  | 22.11.2017 |  | 01.01.2018 |  | geändert |  | 17-060 |  |
+| Art. 17 Abs. 3 |  | 30.04.2014 |  | 01.01.2014 |  | geändert |  | 14-47 |  |
+| Art. 17 Abs. 3 |  | 22.11.2017 |  | 01.01.2018 |  | geändert |  | 17-060 |  |
+| Art. 17 Abs. 4 |  | 30.04.2014 |  | 01.01.2014 |  | geändert |  | 14-47 |  |
+| Art. 17 Abs. 4 |  | 22.11.2017 |  | 01.01.2018 |  | geändert |  | 17-060 |  |
+| Titel T1 |  | 30.04.2014 |  | 01.01.2014 |  | eingefügt |  | 14-47 |  |
+| Art. T1-1 |  | 30.04.2014 |  | 01.01.2014 |  | eingefügt |  | 14-47 |  |
 
-Inkrafttreten
-01.05.2001
-01.01.2010
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2010
-01.01.2014
-01.01.2014
-01.10.2003
-01.06.2008
-01.01.2014
-01.01.2010
-01.01.2010
-01.01.2014
-01.01.2014
-01.01.2010
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2010
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2010
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-
-BAG-Fundstelle
-01-68
-09-105
-14-47
-14-47
-14-47
-14-47
-09-105
-14-47
-14-47
-03-84
-08-39
-14-47
-09-105
-09-105
-14-47
-14-47
-09-105
-14-47
-14-47
-14-47
-09-105
-14-47
-14-47
-14-47
-14-47
-14-47
-14-47
-09-105
-14-47
-14-47
-14-47
-14-47
-14-47
-14-47
+[^1]: BSG 426.11
