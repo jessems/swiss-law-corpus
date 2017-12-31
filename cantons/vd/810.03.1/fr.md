@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "810.03.1"
 title: "RÈGLEMENT sur les établissements sanitaires et les établissements apparentés de droit privé dans le Canton de Vaud"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/cfc7ebf8-f059-49b5-8c6f-f10bbc6ae287/html"
+version: "2018-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6f858361-5825-45ff-8f41-7386eb008ae4/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22167"
 format: "portal-html"
 ---
@@ -51,17 +51,12 @@ arrête
 
 <sup>1</sup> Au sens du présent règlement, les établissements se répartissent dans les catégories suivantes :
 
-les hôpitaux et cliniques de soins aigus (somatiques et psychiatriques) ;
-
-les centres de traitement et de réadaptation ;
-
-les établissements médicaux de soins ambulatoires ;
-
-les maisons de naissance
-
-les établissements médico-sociaux ;
-
-les établissements apparentés (notamment les instituts de radiologie, les laboratoires d'analyses médicales et autres institutions où sont dispensées des prestations médicales sans effet thérapeutique direct).
+- a. les hôpitaux et cliniques de soins aigus (somatiques et psychiatriques) ;
+- b. les centres de traitement et de réadaptation ;
+- c. les établissements médicaux de soins ambulatoires ;
+- d. les maisons de naissance ;
+- e. les établissements médico -sociaux ;
+- f. les établissements apparentés (notamment les instituts de radiologie, les laboratoires d'analyses médicales et autres institutions où sont dispensées des prestations médicales sans effet thérapeutique direct).
 
 # Titre II Autorisations
 
@@ -82,7 +77,7 @@ les établissements apparentés (notamment les instituts de radiologie, les labo
 - a. dénomination de l'établissement ;
 - b. acte constitutif et statuts de l'établissement ;
 - c. description de l'activité et du concept de l'établissement ainsi que des données précises sur sa capacité de prise en charge ;
-- d. liste, fonctions et documents requis par la LSP et ses dispositions d'application pour les personnes citées au chapitre III du présent titre, en particulier les responsables de l'exploitation, des soins médicaux, des soins infirmiers et de la pharmacie ;
+- d. liste, fonctions et documents requis par la LSP[^3] et ses dispositions d'application pour les personnes citées au chapitre III du présent titre, en particulier les responsables de l'exploitation, des soins médicaux, des soins infirmiers et de la pharmacie ;
 - e. effectif des postes du personnel prévus pour prodiguer les soins et organigramme ;
 - f. plans de l'immeuble et descriptif des locaux ;
 - g. extrait du registre foncier ou copie du contrat de bail ;
@@ -191,15 +186,16 @@ les établissements apparentés (notamment les instituts de radiologie, les labo
 
 <sup>1</sup> La personne assumant la responsabilité des soins infirmiers au sens de l'article 149b LSP[^3] doit justifier d'une activité de 80 % au moins sous réserve d'une autre organisation agréée par le département.
 
-<sup>2</sup> Elle doit être titulaire d'un titre d'infirmière admis selon le droit fédéral ou jugé équivalent et être au bénéfice des formations suivantes :
+<sup>2</sup> Elle doit être titulaire d'un titre d'infirmière admis selon le droit fédéral ou jugé équivalent. Suivant l'organisation de l'établissement, elle prendra la fonction d'infirmière-cheffe et devra être au bénéfice des formations suivantes :
 
-formation en gestion (niveau infirmière-cheffe d'unité de soins) ;
+- formation en gestion (niveau infirmière-cheffe d'unité de soins) ;
+- formation complémentaire reconnue correspondant aux activités et à la mission de l'établissement.
 
-formation complémentaire reconnue correspondant aux activités et à la mission de l'établissement.
+<sup>3</sup> Dans les établissements où la responsabilité des soins infirmiers n'est pas assurée par l'infirmière-cheffe, mais par une infirmière référente, selon une organisation agréée par le département, c'est cette infirmière référente qui devra être au bénéfice de la formation complémentaire correspondant aux activités et à la mission de l'établissement.
 
-<sup>3</sup> Les deux types de formations peuvent être acquises par deux personnes différentes selon une organisation agréée par le département.
+<sup>4</sup> Une infirmière-cheffe doit justifier d'une expérience professionnelle de cinq ans au moins.
 
-<sup>4</sup> La personne doit justifier d'une expérience professionnelle de cinq ans au moins.
+<sup>4bis</sup> L'infirmière référente d'un établissement psycho-social médicalisé (ci-après : EPSM) doit justifier d'une expérience professionnelle dans le domaine de la psychiatrie adulte ainsi que, au titre de formation complémentaire reconnue, d'une spécialisation en santé mentale. Cette spécialisation doit être acquise dans les deux ans suivant l'engagement.
 
 <sup>5</sup> Le département émet des directives d'application.
 
@@ -209,13 +205,15 @@ formation complémentaire reconnue correspondant aux activités et à la mission
 
 ###### Art. 20 Autres personnes responsables[^7]
 
-<sup>1</sup> L'établissement désigne les personnes qualifiées pour assumer la responsabilité :
+<sup>1</sup> Le cas échéant, l'établissement désigne les personnes qualifiées pour assumer la responsabilité :
 
 - de la pharmacie ou du stockage des médicaments ;
 - du laboratoire ;
 - de l'hygiène préventive et du contrôle des infections ;
 - de la stérilisation et des toxiques ;
-- du stockage du sang et des produits sanguins.
+- du stockage du sang et des produits sanguins ;
+- de l'accompagnement socio-éducatif en EPSM ;
+- du suivi administratif des dossiers en EPSM.
 
 # Titre III Devoirs des responsables de l'établissement
 
@@ -318,7 +316,7 @@ formation complémentaire reconnue correspondant aux activités et à la mission
 
 ###### Art. 32 Stupéfiants[^12]
 
-<sup>1</sup> La législation fédérale sur les stupéfiants et les dispositions cantonales d'exécution sont applicables[^13] . En particulier :
+<sup>1</sup> La législation fédérale sur les stupéfiants[^13] et les dispositions cantonales d'exécution[^14] sont applicables . En particulier :
 
 - les stupéfiants doivent être détenus sous clé séparément des autres médicaments ;
 - une comptabilité des stupéfiants doit être tenue ;
@@ -362,7 +360,7 @@ formation complémentaire reconnue correspondant aux activités et à la mission
 
 ###### Art. 39 Sécurité et devoir de diligence
 
-<sup>1</sup> L'établissement doit pouvoir démontrer que la sécurité des produits est garantie et que les dispositions particulières et les devoirs de diligence au sens de la législation fédérale sur les produits thérapeutiques sont respectés.
+<sup>1</sup> L'établissement doit pouvoir démontrer que la sécurité des produits est garantie et que les dispositions particulières et les devoirs de diligence au sens de la législation fédérale sur les produits thérapeutiques[^2] sont respectés.
 
 ###### Art. 40 Obligation d'archiver
 
@@ -511,13 +509,25 @@ formation complémentaire reconnue correspondant aux activités et à la mission
 
 ## Chapitre V Etablissements médico-sociaux
 
-###### Art. 60 Définition[^14]
+###### Art. 60 Définition[^15]
 
 <sup>1</sup> Les EMS sont des établissements destinés à soigner, héberger et accompagner des personnes dont la dépendance ou la perte d'autonomie nécessite de l'aide, une surveillance ou des soins mais non une hospitalisation.
 
 <sup>2</sup> Leur équipement se compose de mobilier et d'installations sanitaires et thérapeutiques adaptés à leur mission.
 
+<sup>2bis</sup> Les établissements psycho-sociaux médicalisés (EPSM) sont une catégorie particulière d'EMS destinés à des personnes majeures souffrant d'une maladie mentale évolutive, de troubles pathologiques liés à la personnalité ou d'addiction en comorbidité, et qui, au vu de leur âge, de leur état de santé ou de leur autonomie, ne nécessitent pas d'hébergement dans un EMS ayant un mandat de gériatrie ou de psychiatrie de l'âge avancé.
+
 <sup>3</sup> Les séjours peuvent être de courte ou de longue durée.
+
+###### Art. 60a Missions des EPSM[^16]
+
+<sup>1</sup> Chaque EPSM se choisit l'une des trois missions spécifiques suivantes :
+
+- a. maintien des acquis et de réhabilitation ;
+- b. réduction des risques et d'engagement dans le suivi ;
+- c. insertion socio-professionnelle.
+
+<sup>2</sup> La définition du contenu des missions et des bénéficiaires auxquels celles-ci s'adressent, du profil-type des équipes d'accompagnement ainsi que des prestations assurées, est fixée dans une directive du département.
 
 ###### Art. 61 Conditions supplémentaires d'octroi de l'autorisation d'exploiter
 
@@ -529,11 +539,13 @@ formation complémentaire reconnue correspondant aux activités et à la mission
 
 <sup>2</sup> Ce projet doit être validé par le service.
 
-###### Art. 63 Personnel[^15]
+###### Art. 63 Personnel[^17]
 
 <sup>1</sup> Le département fixe la dotation minimale en personnel soignant dans l'EMS en tenant compte du financement des soins requis évalués au moyen de l'outil reconnu.
 
 <sup>2</sup> Le département peut fixer des normes minimales de personnel d'animation.
+
+<sup>3</sup> Pour les EPSM, le département fixe la dotation minimale en personnel d'accompagnement socio-éducatif au moyen de l'outil reconnu.
 
 ###### Art. 64 Qualité des soins et de l'animation
 
@@ -545,13 +557,15 @@ formation complémentaire reconnue correspondant aux activités et à la mission
 
 <sup>1</sup> Le département édicte des recommandations relatives aux conditions de délégations d'actes médicaux après avoir consulté les associations professionnelles concernées.
 
-###### Art. 66 Architecture et équipement[^16]
+###### Art. 66 Architecture et équipement[^18]
 
 <sup>1</sup> Le département fixe des exigences minimales en matière architecturale, d'équipement, d'organisation des locaux et des circulations.
 
 <sup>2</sup> Ces directives visent à assurer la sécurité, un confort suffisant, le respect de l'intimité des résidents et l'hygiène.
 
 <sup>3</sup> Des dérogations sont possibles pour tenir compte des situations existantes.
+
+<sup>4</sup> Des directives spécifiques sont applicables aux EPSM.
 
 ## Chapitre VI Etablissements apparentés aux établissements sanitaires
 
@@ -607,7 +621,7 @@ formation complémentaire reconnue correspondant aux activités et à la mission
 
 <sup>3</sup> Une procédure ordinaire est introduite sans délai.
 
-<sup>4</sup> Au surplus, la loi sur la procédure administrative[^17] est applicable.
+<sup>4</sup> Au surplus, la loi sur la procédure administrative[^19] est applicable.
 
 ###### Art. 72 Instruction
 
@@ -633,6 +647,14 @@ formation complémentaire reconnue correspondant aux activités et à la mission
 
 <sup>1</sup> Les hôpitaux et les cliniques disposent d'un délai d'une année dès l'entrée en vigueur du présent règlement pour satisfaire aux conditions de l'article 43, alinéas 2 et 4. Le département peut prolonger ce délai de six mois au maximum.
 
+###### Art. 75a Dispositions transitoires du règlement modifiant du 27.06.2018[^20]
+
+<sup>1</sup> Pour une période transitoire allant du 1er janvier 2018 au 31 décembre 2022, les EPSM doivent solliciter l'attribution de mandats annuels de prestations par le département, portant sur les éléments suivants :
+
+- a. indication de la mission de l'EPSM ;
+- b. dotation et niveau de formation du personnel de soins et socio-éducatif, en fonction de la mission ;
+- c. engagement de l'EPSM à fournir des informations permettant de vérifier le respect de la législation, notamment en matière d'affectation des ressources allouées et de règles comptables et financières.
+
 ###### Art. 76 Abrogation
 
 <sup>1</sup> Le règlement du 16 juin 2004 sur les établissements sanitaires et les établissements apparentés de droit privé dans le Canton de Vaud est abrogé.
@@ -646,19 +668,20 @@ formation complémentaire reconnue correspondant aux activités et à la mission
 [^3]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 [^4]: Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
 [^5]: Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( BLV 850.11)
-[^6]: Historique: Modif. 1 du 27.06.2018 (Modification Al. 2,3,4; entrée en vigueur au 01.01.2018; Introduction Al. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 60, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 60a; entrée en vigueur au 01.01.2018; Introduction Art. 63, Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 66, Al. 4; entrée en vigueur au 01.01.2018; Introduction Art. 78; entrée en vigueur au 01.01.2018)
-[^7]: Historique: Modif. 1 du 27.06.2018 (Introduction Art. 18, Al. 4bis; entrée en vigueur au 01.01.2018; Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 60, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 60a; entrée en vigueur au 01.01.2018; Introduction Art. 63, Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 66, Al. 4; entrée en vigueur au 01.01.2018; Introduction Art. 78; entrée en vigueur au 01.01.2018)
+[^6]: Historique: Modif. 1 du 27.06.2018 (Modification Al. 2,3,4; entrée en vigueur au 01.01.2018; Introduction Al. 4bis; entrée en vigueur au 01.01.2018)
+[^7]: Historique: Modif. 1 du 27.06.2018 (Modification Al. 1; entrée en vigueur au 01.01.2018)
 [^8]: Loi fédérale du 19.06.1992 sur la protection des données (RS 235.1)
 [^9]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
 [^10]: Historique: Modif. 2 du 16.12.2020 (Modification Al. 1; entrée en vigueur au 16.12.2020; Introduction Art. 75b; entrée en vigueur au 16.12.2020)
 [^11]: Historique: Modif. 2 du 16.12.2020 (Modification Al. 4; entrée en vigueur au 16.12.2020; Introduction Art. 75b; entrée en vigueur au 16.12.2020)
 [^12]: Historique: Modif. 3 du 13.08.2025 (Modification Al. 1, Tiret 1; entrée en vigueur au 01.10.2025)
-[^13]: Voir les sections RS et RSV 812.1
-[^14]: Historique: Modif. 1 du 27.06.2018 (Introduction Art. 18, Al. 4bis; entrée en vigueur au 01.01.2018; Introduction Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 60a; entrée en vigueur au 01.01.2018; Introduction Art. 63, Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 66, Al. 4; entrée en vigueur au 01.01.2018; Introduction Art. 78; entrée en vigueur au 01.01.2018)
-[^15]: Historique: Modif. 1 du 27.06.2018 (Introduction Art. 18, Al. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 60, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 60a; entrée en vigueur au 01.01.2018; Introduction Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 66, Al. 4; entrée en vigueur au 01.01.2018; Introduction Art. 78; entrée en vigueur au 01.01.2018)
-[^16]: Historique: Modif. 1 du 27.06.2018 (Introduction Art. 18, Al. 4bis; entrée en vigueur au 01.01.2018; Introduction Art. 60, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 60a; entrée en vigueur au 01.01.2018; Introduction Art. 63, Al. 3; entrée en vigueur au 01.01.2018; Introduction Al. 4; entrée en vigueur au 01.01.2018; Introduction Art. 78; entrée en vigueur au 01.01.2018)
-[^17]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^18]: Règlement du 25.03.1987 sur les stupéfiants (BLV 812.11.1)
-[^19]: Loi fédérale du 03.10.1951 sur les stupéfiants et les substances psychotropes (RS 812.121)
+[^13]: Loi fédérale du 03.10.1951 sur les stupéfiants et les substances psychotropes (RS 812.121)
+[^14]: Règlement du 25.03.1987 sur les stupéfiants (BLV 812.11.1)
+[^15]: Historique: Modif. 1 du 27.06.2018 (Introduction Al. 2bis; entrée en vigueur au 01.01.2018)
+[^16]: Historique: Modif. 1 du 27.06.2018 (Introduction Art. 60a; entrée en vigueur au 01.01.2018)
+[^17]: Historique: Modif. 1 du 27.06.2018 (Introduction Al. 3; entrée en vigueur au 01.01.2018)
+[^18]: Historique: Modif. 1 du 27.06.2018 (Introduction Al. 4; entrée en vigueur au 01.01.2018)
+[^19]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 [^20]: Correspond à l'article 2 du réglement modifiant du 27.06.2018
-[^21]: Voir l'organigramme de l'Etat de Vaud
+[^21]: Voir les sections RS et RSV 812.1
+[^22]: Voir l'organigramme de l'Etat de Vaud
