@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.31.1"
 title: "RÈGLEMENT organique du Tribunal cantonal"
 lang: "fr"
-version: "2017-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e623a103-a3a2-47ab-a5ba-39563b5d2595/html"
+version: "2018-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/66118053-54dd-452d-80db-e9f101934564/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19576"
 format: "portal-html"
 ---
@@ -75,13 +75,14 @@ arrête
 
 <sup>2</sup> En cas d'empêchement, un membre de la Cour administrative est remplacé par le suppléant ou, à son défaut, par un autre juge, dans l'ordre d'élection.
 
-###### Art. 6 Attributions juridictionnelles[^10]
+###### Art. 6[^10]
 
 <sup>1</sup> La Cour administrative statue :
 
 - a. sur les récusations (art. 50, al. 2 CPC[^11] , 4a, al. 2 LVCPP[^12] , 8a, al. 3, 5 et 7 CDPJ[^13] , 22 LVLP[^14] , 9 ss LPA-VD[^9] ) ;
 - b. sur la récusation du président de la Chambre des avocats ou de la Chambre du stage (art. 17 LPAv[^4] ) ;
-- c. sur la récusation du président de la Chambre des agents d'affaires brevetés (art. 56 LPAg[^5] ).
+- c. sur la récusation du président de la Chambre des agents d'affaires brevetés (art. 56 LPAg[^5] ) ;
+- d. sur l'interdiction de la représentation professionnelle à une personne pour de justes motifs (art. 44 LVLP).
 
 ## Section III Président du Tribunal cantonal
 
@@ -335,11 +336,11 @@ arrête
 
 ###### Art. 41
 
-<sup>1</sup> Le président de la Cour civile préside les commissions d'examens d'avocat.
+<sup>1</sup> Le Tribunal cantonal désigne parmi ses membres le président des commissions d'examens d'avocat, ainsi que son suppléant.
 
-<sup>2</sup> Le président de la Cour des poursuites et faillites préside les commissions d'examens d'agents d'affaires brevetés et des préposés des offices de poursuites et faillites.
+<sup>2</sup> Le président de la Cour des poursuites et faillites préside les commissions d'examens d'agents d'affaires brevetés et des préposés des offices de poursuites et faillites. Il peut se faire remplacer par un autre juge cantonal de la même section.
 
-<sup>3</sup> Ils peuvent se faire remplacer par un autre juge cantonal de la même section.
+<sup>3</sup> …
 
 ## Section VI Greffe
 
