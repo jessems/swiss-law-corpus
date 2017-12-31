@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.6"
 title: "Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/97108/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/225032/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19105"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Loi
 sur la procédure et la juridiction
 administratives
 (LPJA)
-du 06.10.1976 (état 01.04.2016)
+du 06.10.1976 (état 01.01.2018)
 
 Le Grand Conseil du canton du Valais
 vu l'article 65 de la Constitution cantonale;
@@ -699,8 +699,7 @@ L'autorité administrative compétente doit se dessaisir en faveur de l'autorit�
 
 a) * si elle infère de l'état de fait que l'infraction commise est un crime ou
 un délit;
-b) * si le contrevenant requiert un travail d'intérêt général à la place d'une
-amende;
+b) * …
 c) * si le lésé entend faire valoir ses droits dans la procédure pénale.
 Art. 34i *
 
@@ -4225,6 +4224,14 @@ Art. 25 al. 3
 
 introduit
 
+12.05.2016
+
+01.01.2018
+
+Art. 34h al. 2, b)
+
+abrogé
+
 BO/Abl. 13/2009;
 RO/AGS f 390 | d 399
 BO/Abl. 13/2009;
@@ -4249,6 +4256,8 @@ BO/Abl. 13/2009;
 RO/AGS f 390 | d 399
 BO/Abl. 49/2015,
 13/2016
+BO/Abl. 24/2016,
+40/2017
 
 44
 
@@ -5003,6 +5012,14 @@ Art. 34h al. 2, b)
 
 modifié
 
+Art. 34h al. 2, b)
+
+12.05.2016
+
+01.01.2018
+
+abrogé
+
 Art. 34h al. 2, c)
 
 11.02.2009
@@ -5018,15 +5035,6 @@ Art. 34i
 01.01.1993
 
 introduit
-
-Art. 34i
-
-14.09.2006
-
-01.01.2007
-
-révisé
-totalement
 
 RO/AGS 1992 f 17 | d
 17
@@ -5076,12 +5084,12 @@ BO/Abl. 13/2009;
 RO/AGS f 390 | d 399
 BO/Abl. 13/2009;
 RO/AGS f 390 | d 399
+BO/Abl. 24/2016,
+40/2017
 BO/Abl. 13/2009;
 RO/AGS f 390 | d 399
 RO/AGS 1992 f 17 | d
 17
-BO/Abl. 38/2006,
-52/2006
 
 47
 
@@ -5092,22 +5100,25 @@ Décision
 
 Art. 34i
 
-11.02.2009
+14.09.2006
 
 Entrée en
 vigueur
-01.01.2011
+01.01.2007
 
 Modification
 
 Source publication
 
-Art. 34j
+Art. 34i
 
 11.02.2009
 
 01.01.2011
+01.01.2011
 
+révisé
+totalement
 révisé
 totalement
 introduit
@@ -5302,14 +5313,8 @@ Art. 44 al. 1, b)
 
 introduit
 
-Art. 45
-
-16.05.1991
-
-01.01.1993
-
-abrogé
-
+BO/Abl. 38/2006,
+52/2006
 BO/Abl. 13/2009;
 RO/AGS f 390 | d 399
 BO/Abl. 13/2009;
@@ -5362,8 +5367,10 @@ RO/AGS 1992 f 17 | d
 17
 RO/AGS 1992 f 17 | d
 17
-RO/AGS 1992 f 17 | d
-17
+
+Art. 34j
+
+11.02.2009
 
 Art. 34k
 
@@ -5384,10 +5391,18 @@ Entrée en
 vigueur
 01.01.1993
 
+Art. 45
 Art. 46 al. 2
-Art. 46 al. 3
+
+abrogé
+
+16.05.1991
+
+01.01.1993
 
 modifié
+
+Art. 46 al. 3
 
 16.05.1991
 
@@ -5585,14 +5600,6 @@ Art. 65
 
 01.01.1993
 
-Art. 65
-
-09.11.2006
-
-01.07.2007
-
-révisé
-totalement
 révisé
 totalement
 
@@ -5608,8 +5615,6 @@ RO/AGS 1992 f 17 | d
 17
 RO/AGS 1992 f 17 | d
 17
-BO/Abl. 14/2008,
-35/2008
 RO/AGS 1992 f 17 | d
 17
 BO/Abl. 14/2008,
@@ -5620,6 +5625,8 @@ BO/Abl. 14/2008,
 35/2008
 RO/AGS 1992 f 17 | d
 17
+BO/Abl. 14/2008,
+35/2008
 RO/AGS 1992 f 17 | d
 17
 RO/AGS 1992 f 17 | d
@@ -5648,8 +5655,8 @@ RO/AGS 1992 f 17 | d
 17
 RO/AGS 1992 f 17 | d
 17
-BO/Abl. 48/2006,
-22/2007
+RO/AGS 1992 f 17 | d
+17
 
 49
 
@@ -5658,24 +5665,27 @@ Elément
 
 Décision
 
-Art. 66
+Art. 65
 
-16.05.1991
+09.11.2006
 
 Entrée en
 vigueur
-01.01.1993
+01.07.2007
 
 Modification
 
 Source publication
 
-Art. 66 al. 1, b)
+Art. 66
 
-09.11.2006
+16.05.1991
 
+01.01.1993
 01.07.2007
 
+révisé
+totalement
 révisé
 totalement
 modifié
@@ -5870,14 +5880,8 @@ Art. 75 al. 1, f)
 
 abrogé
 
-Art. 75 al. 1, g)
-
-16.05.1991
-
-01.01.1993
-
-introduit
-
+BO/Abl. 48/2006,
+22/2007
 RO/AGS 1992 f 17 | d
 17
 BO/Abl. 48/2006,
@@ -5930,8 +5934,10 @@ RO/AGS 1996 f 98 | d
 101
 BO/Abl. 48/2006,
 22/2007
-RO/AGS 1992 f 17 | d
-17
+
+Art. 66 al. 1, b)
+
+09.11.2006
 
 Art. 67
 
@@ -5946,16 +5952,24 @@ Modification
 
 Source publication
 
-09.11.2006
+16.05.1991
 
 Entrée en
 vigueur
-01.07.2007
+01.01.1993
 
 Art. 75 al. 1, g)
-Art. 75 al. 1, h)
+Art. 75 al. 1, g)
+
+introduit
+
+09.11.2006
+
+01.07.2007
 
 modifié
+
+Art. 75 al. 1, h)
 
 09.11.2006
 
@@ -6155,14 +6169,8 @@ Art. 80 al. 1, e)
 
 modifié
 
-Art. 80 al. 1, f)
-
-16.05.1991
-
-01.01.1993
-
-modifié
-
+RO/AGS 1992 f 17 | d
+17
 BO/Abl. 48/2006,
 22/2007
 BO/Abl. 48/2006,
@@ -6209,8 +6217,6 @@ RO/AGS 1998 f 85 | d
 92
 RO/AGS 1998 f 85 | d
 92
-RO/AGS 1992 f 17 | d
-17
 RO/AGS 1992 f 17 | d
 17
 RO/AGS 1992 f 17 | d
@@ -6229,16 +6235,24 @@ Modification
 
 Source publication
 
-09.11.2006
+16.05.1991
 
 Entrée en
 vigueur
+01.01.1993
+
+Art. 80 al. 1, f)
+Titre 5.2.2
+
+modifié
+
+09.11.2006
+
 01.07.2007
 
-Titre 5.2.2
-Art. 81a
-
 introduit
+
+Art. 81a
 
 09.11.2006
 
@@ -6442,14 +6456,8 @@ Art. 89 al. 2
 
 modifié
 
-Art. 89 al. 3
-
-16.05.1991
-
-01.01.1993
-
-modifié
-
+RO/AGS 1992 f 17 | d
+17
 BO/Abl. 48/2006,
 22/2007
 BO/Abl. 48/2006,
@@ -6503,8 +6511,6 @@ RO/AGS 1992 f 17 | d
 17
 RO/AGS 1992 f 17 | d
 17
-RO/AGS 1992 f 17 | d
-17
 
 52
 
@@ -6517,16 +6523,24 @@ Modification
 
 Source publication
 
-14.05.1998
+16.05.1991
 
 Entrée en
 vigueur
-01.01.1999
+01.01.1993
 
 Art. 89 al. 3
-Art. 89 al. 4
+Art. 89 al. 3
+
+modifié
+
+14.05.1998
+
+01.01.1999
 
 abrogé
+
+Art. 89 al. 4
 
 16.05.1991
 
@@ -6615,6 +6629,8 @@ Art. 96
 révisé
 totalement
 
+RO/AGS 1992 f 17 | d
+17
 RO/AGS 1998 f 149 | d
 161
 RO/AGS 1992 f 17 | d

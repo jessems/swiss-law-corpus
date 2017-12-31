@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.6"
 title: "Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/97108/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/225032/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19105"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetz
 über das Verwaltungsverfahren und die
 Verwaltungsrechtspflege
 (VVRG)
-vom 06.10.1976 (Stand 01.04.2016)
+vom 06.10.1976 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen den Artikel 65 der Kantonsverfassung;
@@ -692,8 +692,7 @@ Die zuständige Verwaltungsbehörde muss sich zugunsten der Untersuchungsbehörd
 
 a) * wenn sie aufgrund des Sachverhalts auf eine Straftat im Sinne eines
 Verbrechens oder Vergehens schliesst;
-b) * wenn der Fehlbare an Stelle einer Busse eine gemeinnützige Arbeit
-fordert;
+b) * …
 14
 
 172.6
@@ -4206,6 +4205,14 @@ Art. 25 Abs. 3
 
 eingefügt
 
+12.05.2016
+
+01.01.2018
+
+Art. 34h Abs. 2, b)
+
+aufgehoben
+
 46
 
 Quelle Publikation
@@ -4219,6 +4226,8 @@ BO/Abl. 13/2009;
 RO/AGS f 390 | d 399
 BO/Abl. 49/2015,
 13/2016
+BO/Abl. 24/2016,
+40/2017
 
 172.6
 
@@ -4961,6 +4970,14 @@ Art. 34h Abs. 2, b)
 
 geändert
 
+Art. 34h Abs. 2, b)
+
+12.05.2016
+
+01.01.2018
+
+aufgehoben
+
 Art. 34h Abs. 2, c)
 
 11.02.2009
@@ -4998,14 +5015,6 @@ Art. 34j
 11.02.2009
 
 01.01.2011
-
-eingefügt
-
-Art. 34k
-
-16.05.1991
-
-01.01.1993
 
 eingefügt
 
@@ -5054,6 +5063,8 @@ BO/Abl. 13/2009;
 RO/AGS f 390 | d 399
 BO/Abl. 13/2009;
 RO/AGS f 390 | d 399
+BO/Abl. 24/2016,
+40/2017
 BO/Abl. 13/2009;
 RO/AGS f 390 | d 399
 RO/AGS 1992 f 17 | d
@@ -5064,8 +5075,6 @@ BO/Abl. 13/2009;
 RO/AGS f 390 | d 399
 BO/Abl. 13/2009;
 RO/AGS f 390 | d 399
-RO/AGS 1992 f 17 | d
-17
 
 49
 
@@ -5074,12 +5083,20 @@ Element
 Art. 34k
 
 Beschluss
-14.09.2006
+16.05.1991
 
 Inkrafttreten
-01.01.2007
+01.01.1993
 
 Änderung
+eingefügt
+
+Art. 34k
+
+14.09.2006
+
+01.01.2007
+
 totalrevidiert
 
 Art. 34k Abs. 1
@@ -5290,17 +5307,11 @@ Art. 47 Abs. 3
 
 geändert
 
-Art. 49 Abs. 1
-
-16.05.1991
-
-01.01.1993
-
-geändert
-
 50
 
 Quelle Publikation
+RO/AGS 1992 f 17 | d
+17
 BO/Abl. 38/2006,
 52/2006
 BO/Abl. 28/2000,
@@ -5321,8 +5332,6 @@ BO/Abl. 13/2009;
 RO/AGS f 390 | d 399
 BO/Abl. 13/2009;
 RO/AGS f 390 | d 399
-RO/AGS 1992 f 17 | d
-17
 RO/AGS 1992 f 17 | d
 17
 RO/AGS 1992 f 17 | d
@@ -5360,7 +5369,7 @@ RO/AGS 1992 f 17 | d
 
 172.6
 Element
-Art. 49 Abs. 2
+Art. 49 Abs. 1
 
 Beschluss
 16.05.1991
@@ -5369,6 +5378,14 @@ Inkrafttreten
 01.01.1993
 
 Änderung
+geändert
+
+Art. 49 Abs. 2
+
+16.05.1991
+
+01.01.1993
+
 eingefügt
 
 Art. 51 Abs. 2
@@ -5579,19 +5596,13 @@ Art. 68
 
 aufgehoben
 
-Art. 69
-
-16.05.1991
-
-01.01.1993
-
-aufgehoben
-
 Quelle Publikation
 RO/AGS 1992 f 17 | d
 17
 RO/AGS 1992 f 17 | d
 17
+RO/AGS 1992 f 17 | d
+17
 BO/Abl. 14/2008,
 35/2008
 RO/AGS 1992 f 17 | d
@@ -5638,8 +5649,6 @@ RO/AGS 1992 f 17 | d
 17
 BO/Abl. 48/2006,
 22/2007
-RO/AGS 1992 f 17 | d
-17
 RO/AGS 1992 f 17 | d
 17
 RO/AGS 1992 f 17 | d
@@ -5649,7 +5658,7 @@ RO/AGS 1992 f 17 | d
 
 172.6
 Element
-Art. 70
+Art. 69
 
 Beschluss
 16.05.1991
@@ -5658,6 +5667,14 @@ Inkrafttreten
 01.01.1993
 
 Änderung
+aufgehoben
+
+Art. 70
+
+16.05.1991
+
+01.01.1993
+
 aufgehoben
 
 Art. 71
@@ -5868,17 +5885,11 @@ Art. 76 Abs. 1, b)
 
 aufgehoben
 
-Art. 76 Abs. 1, c)
-
-09.11.2006
-
-01.07.2007
-
-aufgehoben
-
 52
 
 Quelle Publikation
+RO/AGS 1992 f 17 | d
+17
 RO/AGS 1992 f 17 | d
 17
 RO/AGS 1992 f 17 | d
@@ -5933,20 +5944,26 @@ BO/Abl. 48/2006,
 22/2007
 BO/Abl. 48/2006,
 22/2007
-BO/Abl. 48/2006,
-22/2007
 
 172.6
 Element
-Art. 76 Abs. 1, d)
+Art. 76 Abs. 1, c)
 
 Beschluss
-16.05.1991
+09.11.2006
 
 Inkrafttreten
-01.01.1993
+01.07.2007
 
 Änderung
+aufgehoben
+
+Art. 76 Abs. 1, d)
+
+16.05.1991
+
+01.01.1993
+
 aufgehoben
 
 Art. 76 Abs. 1, e)
@@ -6157,15 +6174,9 @@ Art. 83 Abs. 1
 
 geändert
 
-Art. 83 Abs. 1, c)
-
-16.05.1991
-
-01.01.1993
-
-aufgehoben
-
 Quelle Publikation
+BO/Abl. 48/2006,
+22/2007
 RO/AGS 1992 f 17 | d
 17
 RO/AGS 1992 f 17 | d
@@ -6216,8 +6227,6 @@ RO/AGS 1992 f 17 | d
 17
 BO/Abl. 48/2006,
 22/2007
-RO/AGS 1992 f 17 | d
-17
 RO/AGS 1992 f 17 | d
 17
 RO/AGS 1992 f 17 | d
@@ -6227,18 +6236,26 @@ RO/AGS 1992 f 17 | d
 
 172.6
 Element
-Art. 83 Abs. 1, e)
-Art. 83 Abs. 1, f)
+Art. 83 Abs. 1, c)
 
 Beschluss
-28.06.1989
 16.05.1991
 
 Inkrafttreten
-01.01.1991
 01.01.1993
 
 Änderung
+aufgehoben
+
+Art. 83 Abs. 1, e)
+Art. 83 Abs. 1, f)
+
+28.06.1989
+16.05.1991
+
+01.01.1991
+01.01.1993
+
 aufgehoben
 aufgehoben
 
@@ -6442,17 +6459,11 @@ Art. 92 Abs. 1
 
 geändert
 
-Art. 93
-
-29.01.1988
-
-01.09.1989
-
-aufgehoben
-
 54
 
 Quelle Publikation
+RO/AGS 1992 f 17 | d
+17
 RO/AGS 1990 f 6 | d 6
 RO/AGS 1992 f 17 | d
 17
@@ -6506,20 +6517,26 @@ RO/AGS 1992 f 17 | d
 17
 RO/AGS 1998 f 149 | d
 161
-RO/AGS 1989 f 12 | d
-11
 
 172.6
 Element
-Art. 94
+Art. 93
 
 Beschluss
-14.05.1998
+29.01.1988
 
 Inkrafttreten
-01.01.1999
+01.09.1989
 
 Änderung
+aufgehoben
+
+Art. 94
+
+14.05.1998
+
+01.01.1999
+
 aufgehoben
 
 Art. 94 Abs. 3, b)
@@ -6555,6 +6572,8 @@ Art. 96
 totalrevidiert
 
 Quelle Publikation
+RO/AGS 1989 f 12 | d
+11
 RO/AGS 1998 f 149 | d
 161
 RO/AGS 1992 f 17 | d
