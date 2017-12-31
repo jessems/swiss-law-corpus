@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "122.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2015-03-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/122.1/versions/924/show_as_json"
+version: "2018-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/122.1/versions/1647/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13384"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Gesetz<br>über die Ausübung der politischen Rechte \*
 
-(Abstimmungsgesetz)
+(Abstimmungsgesetz, AG)
 
-vom 17.02.1974 (Stand 01.03.2015)
+vom 17.02.1974 (Stand 01.01.2018)
 
 Das Volk des Kantons Obwalden erlässt,
 
@@ -48,7 +48,7 @@ als Gesetz:
 
 ###### Art. 2a \* Ergänzendes Recht
 
-<sup>1</sup> Soweit die Abstimmungsgesetzgebung[^4] nicht ausdrücklich etwas anderes bestimmt, gelten sinngemäss die Vorschriften des Bundesgesetzes über die politischen Rechte[^5] .
+<sup>1</sup> Soweit die Abstimmungsgesetzgebung nicht ausdrücklich etwas anderes bestimmt, gelten sinngemäss die Vorschriften der Bundesgesetzgebung über die politischen Rechte. \*
 
 ###### Art. 3 Stimmort
 
@@ -64,15 +64,15 @@ als Gesetz:
 - b. der neue Wohnsitz wird Stimmort, sobald er vor Abschluss des Stimmregisters gesetzlich geregelt und die Stimmberechtigung zuhanden des Stimmregisters gemeldet ist;
 - c. hat die stimmberechtigte Person am bisherigen Wohnsitz den Stimmrechtsausweis schon erhalten, so muss sie diesen zuhanden des Stimmregisters am neuen Wohnsitz abgeben, wenn sie hier stimmen will.
 
-<sup>5</sup> Fahrende können in eidgenössischen Angelegenheiten in ihrer Heimatgemeinde stimmen. \*
+<sup>5</sup> Fahrende üben ihr Stimmrecht in ihrer Heimatgemeinde aus. \*
 
 ###### Art. 4 \* Stimmberechtigung \*
 
 <sup>1</sup> Stimmberechtigt ist, wer gemäss Verfassung stimmfähig und im Stimmregister eingetragen ist.
 
-<sup>2</sup> Vom Stimmrecht ist ausgeschlossen, wer wegen Geisteskrankheit oder Geistesschwäche unter umfassender Beistandschaft steht. \*
+<sup>2</sup> Vom Stimmrecht ist ausgeschlossen, wer wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft steht oder durch eine vorsorgebeauftragte Person vertreten wird. \*
 
-<sup>3</sup> Für die Wählbarkeit sind die Bestimmungen der Verfassung massgebend.
+<sup>3</sup> Als von der Wählbarkeit ausgeschlossene Bevormundete im Sinne von Art. 46 Abs. 1 KV gelten Personen, die dauernd urteilsunfähig sind, unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden. \*
 
 ###### Art. 4a \* Unvereinbarkeit der Amtspflichten \*
 
@@ -98,7 +98,7 @@ als Gesetz:
 
 <sup>3</sup> Eine Frist gilt nur dann als eingehalten, wenn die Handlung innerhalb derselben vorgenommen wird. Schriftliche Eingaben müssen am letzten Tag der Frist bis spätestens 17.00 Uhr an die Stelle, bei der sie einzureichen sind, gelangt sein. \*
 
-<sup>4</sup> Die Vorschriften über den Fristenstillstand gemäss Staatsverwaltungsgesetz[^6] bzw. Gerichtsorganisationsgesetz[^7] finden keine Anwendung. \*
+<sup>4</sup> Die Vorschriften über den Fristenstillstand gemäss Staatsverwaltungsgesetz[^4] bzw. Gerichtsorganisationsgesetz[^5] finden keine Anwendung. \*
 
 <sup>5</sup> Der Regierungsrat kann die in diesem Gesetz und im Gesetz über die Wahl des Kantonsrates festgehaltenen Fristen für die Wahlverfahren oder für die Entscheide über Sachgeschäfte in begründeten Fällen in Ausführungsbestimmungen über die Wahlanordnung oder im Kreisschreiben zur Volksabstimmung ändern. \*
 
@@ -226,11 +226,11 @@ als Gesetz:
 
 <sup>2</sup> Ist ein Ordnungsantrag gestellt, wird die Beratung über die Vorlage bis zu seiner Erledigung unterbrochen.
 
-###### Art. 21 Erwahrung des Ergebnisses
+###### Art. 21 Ermittlung des Ergebnisses \*
 
 <sup>1</sup> Die Stimmenzähler melden dem Versammlungsleiter einzeln ihre Ergebnisse. Das Mehr muss aus den Angaben der Stimmenzähler übereinstimmend hervorgehen.
 
-<sup>2</sup> Ist das Ergebnis nach einmaliger Wiederholung der Abstimmung noch immer nicht übereinstimmend, erfolgt Abzählung.
+<sup>2</sup> Ist das Ergebnis nicht übereinstimmend, erfolgt Abzählung. \*
 
 <sup>3</sup> Das Verfahren der Abzählung wird vom Versammlungsleiter oder, wenn die Versammlung mit seinem Vorschlag nicht einverstanden ist, von ihr festgesetzt. Nötigenfalls wird zuerst über das Verfahren abgestimmt.
 
@@ -248,9 +248,9 @@ als Gesetz:
 
 <sup>1</sup> Eine Wahl ist zustandegekommen, wenn ein Vorgeschlagener das absolute Mehr der Stimmenden erreicht hat.
 
-<sup>2</sup> Kommt keine Wahl zustande, fällt der Reihe nach je ein Vorschlag, auf den am wenigsten Stimmen entfallen sind, aus der Wahl. Können die Stimmenzähler nach zweimaliger Aufnahme des Handmehrs nicht übereinstimmend erklären, wer aus der Wahl fällt, so können vom Versammlungsleiter, jedoch nur im Einverständnis der Gemeindeversammlung, gleichzeitig zwei Vorschläge als aus der Wahl fallend erklärt werden. Andernfalls muss abgestimmt werden, wer aus der Wahl fällt.
+<sup>2</sup> Kommt keine Wahl zustande, fällt der Reihe nach je ein Vorschlag, auf den am wenigsten Stimmen entfallen sind, aus der Wahl. Können die Stimmenzähler nicht übereinstimmend erklären, wer aus der Wahl fällt, erfolgt Abzählung. \*
 
-<sup>3</sup> Abzählung darf erst erfolgen, wenn nicht mehr als drei Vorgeschlagene miteinander in der gleichen Wahl stehen.
+<sup>3</sup> … \*
 
 # 3. Geheime Abstimmung an der Gemeindeversammlung \*
 
@@ -297,9 +297,9 @@ als Gesetz:
 
 ###### Art. 26 Bekanntgabe
 
-<sup>1</sup> Traktanden und Datum einer Urnenabstimmung sind mindestens vier Wochen vorher im Amtsblatt bekanntzugeben.
+<sup>1</sup> Traktanden und Datum einer Urnenabstimmung sind mindestens sechs Wochen vorher im Amtsblatt bekanntzugeben. \*
 
-<sup>2</sup> Bei Wahlen beträgt die Frist acht Wochen. Mit der Bekanntgabe ist zur Einreichung von Wahlvorschlägen aufzufordern. \*
+<sup>2</sup> Bei Wahlen beträgt die Frist mindestens acht Wochen. Mit der Bekanntgabe ist zur Einreichung von Wahlvorschlägen aufzufordern. \*
 
 ###### Art. 27 Stimmrechtsausweis
 
@@ -307,13 +307,19 @@ als Gesetz:
 
 <sup>2</sup> Der Stimmrechtsausweis enthält die zur Identifizierung erforderlichen Angaben über die Person des Stimmberechtigten.
 
-<sup>3</sup> Ist die Stimmberechtigung unterschiedlich, müssen sich die Stimmrechtsausweise in der Farbe oder durch einen gut sichtbaren Aufdruck unterscheiden.
+<sup>2a</sup> Der Stimmrechtsausweis berechtigt zur Teilnahme am Urnengang, für den er ausgestellt wurde. \*
 
-###### Art. 28 \* Stimmaterial
+<sup>3</sup> Ist die Stimmberechtigung unterschiedlich, müssen sich die Stimmrechtsausweise durch einen gut sichtbaren Aufdruck unterscheiden. \*
+
+###### Art. 28 \* Stimmmaterial a. Zustellung \*
 
 <sup>1</sup> Der Stimmrechtsausweis sowie der Stimm- und Wahlzettel sind von der Gemeinde den Stimmberechtigten mindestens drei und frühestens vier Wochen vor dem Abstimmungstag zuzustellen. Die Abstimmungsvorlage und die erläuternde Botschaft dürfen auch früher abgegeben werden. \*
 
 <sup>2</sup> Die Abstimmungsvorlage und die erläuternde Botschaft sind überdies auch elektronisch allgemein zugänglich zu machen. Nur bei Vorliegen wichtiger Gründe kann ausnahmsweise darauf verzichtet werden. \*
+
+###### Art. 28a \* b. Aufbewahrung
+
+<sup>1</sup> Die Gemeinden bewahren die Blanko-Stimmrechtsausweise, die leeren Stimmkuverts sowie die Stimm- und Wahlzettel in einem verschlossenen Archivraum oder Kasten auf.
 
 ###### Art. 29 \* Stimmabgabe a. Grundsätze
 
@@ -323,13 +329,13 @@ als Gesetz:
 
 <sup>3</sup> Das Stimmgeheimnis ist zu wahren.
 
-###### Art. 30 \* b. Vorzeitige und briefliche Stimmabgabe
+###### Art. 30 \* b. vorzeitige und briefliche Stimmabgabe \*
 
-<sup>1</sup> Die Stimmberechtigten können brieflich wählen und stimmen, sobald sie das amtliche Stimmaterial erhalten haben:
+<sup>1</sup> Die Stimmberechtigten können brieflich wählen und stimmen, sobald sie das amtliche Stimmmaterial erhalten haben: \*
 
 - a. während den ordentlichen Schalteröffnungszeiten bei der Gemeindekanzlei;
 - b. durch Rücksendung per Post;
-- c. durch Einwurf in den vom Gemeinderat bezeichneten Briefkasten (Abstimmungsbriefkasten).
+- c. \* durch Einwurf in den Abstimmungsbriefkasten der Gemeinde.
 
 <sup>2</sup> Die brieflich abgegebene Stimme muss vor Urnenschluss mit dem unterzeichneten Stimmrechtsausweis am Abstimmungstag beim Stimmbüro eingetroffen sein. \*
 
@@ -345,35 +351,43 @@ als Gesetz:
 
 <sup>1</sup> Der Stimmberechtigte hat seine Stimme persönlich an der Urne abzugeben; Stellvertretung ist untersagt.
 
-<sup>2</sup> Bei brieflicher Stimmabgabe darf das verschlossene Rücksendekuvert durch Drittpersonen zur Post, zum Abstimmungsbriefkasten oder zur Gemeindekanzlei überbracht werden.
+<sup>2</sup> Bei brieflicher Stimmabgabe darf das verschlossene Stimmkuvert durch Drittpersonen zur Post, zum Abstimmungsbriefkasten der Gemeinde oder zur Gemeindekanzlei gebracht werden. \*
 
 ###### Art. 31a \* Verbotenes Vorgehen
 
 <sup>1</sup> Das planmässige Einsammeln, Ausfüllen oder Ändern von Stimm- und Wahlzetteln und das Verteilen schon ausgefüllter oder geänderter Stimm- und Wahlzettel ist verboten.
 
-###### Art. 31b \* Ungültige Stimm- und Wahlzettel \*
+###### Art. 31b \* Ungültige Stimm- und Wahlzettel a. im Allgemeinen \*
 
-<sup>1</sup> Nicht gültig sind:
+<sup>1</sup> Stimm- und Wahlzettel sind ungültig, wenn sie: \*
 
-- a. Stimm- und Wahlzettel, die nicht abgestempelt sind, sowie nicht amtliche Stimm- und Wahlzettel;
-- b. Stimm- und Wahlzettel, die anders als handschriftlich ausgefüllt sowie planmässig eingesammelt, ausgefüllt oder abgeändert worden sind;
-- c. Stimm- und Wahlzettel, die den Willen des Stimmenden nicht eindeutig erkennen lassen;
-- d. Stimm- und Wahlzettel, die ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen enthalten;
-- e. \* Wahlzettel, die mehr Namen enthalten, als Sitze zu vergeben sind.
+- a. \* nicht amtlich sind;
+- b. \* nicht für diese Abstimmung oder Wahl bestimmt sind;
+- c. \* anders als handschriftlich ausgefüllt oder abgeändert sind;
+- d. \* den Willen des Stimmenden nicht eindeutig erkennen lassen;
+- e. \* ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen enthalten;
 - f. \* …
+- g. \* planmässig eingesammelt, ausgefüllt oder abgeändert sind;
+- h. \* bei der persönlichen Stimmabgabe nicht abgestempelt sind;
+- i. \* bei Wahlen mehr Namen enthalten, als Sitze zu vergeben sind.
 
-<sup>2</sup> Eine brieflich abgegebene Stimme ist überdies ungültig, wenn: \*
+<sup>2–5</sup> … \*
+
+###### Art. 31c \* b. bei brieflicher Stimmabgabe
+
+<sup>1</sup> Bei brieflicher Stimmabgabe ist die Stimme überdies ungültig, wenn:
 
 - a. sie nach Urnenschluss beim Stimmbüro eintrifft;
-- b. \* der Stimmrechtsausweis nicht beiliegt;
-- c. \* der Stimmrechtsausweis nicht unterzeichnet ist;
-- d. \* der Stimm- oder Wahlzettel nicht in einem neutralen oder im amtlichen anonymisierten Rücksendekuvert ist.
+- b. der Stimmrechtsausweis nicht beiliegt;
+- c. der Stimmrechtsausweis nicht unterzeichnet ist;
+- d. für die gleiche Abstimmung oder Wahl mehrere gleich oder nicht gleich lautende Stimm- oder Wahlzettel im Stimmkuvert sind;
+- e. sich der Stimm- oder Wahlzettel in einem nichtamtlichen oder unverschlossenen Stimmkuvert befindet.
 
-<sup>3</sup> Als leer gilt ein Stimm- oder Wahlzettel, auf dem sich keine Stimme befindet.
+###### Art. 31d \* Leere Stimm- und Wahlzettel sowie leere Stimmkuverts
 
-<sup>4</sup> … \*
+<sup>1</sup> Als leer gilt ein Stimm- und Wahlzettel, auf dem sich keine Stimme befindet.
 
-<sup>5</sup> Enthält das Rücksendekuvert für eine Abstimmung oder Wahl keinen Stimm- oder Wahlzettel, so wird dies als „nicht gestimmt“ oder „nicht gewählt“ gewertet. \*
+<sup>2</sup> Enthält das Stimmkuvert für die Abstimmung oder Wahl keinen Stimm- oder Wahlzettel, wird dies als „nicht gestimmt“ oder „nicht gewählt“ gewertet.
 
 ###### Art. 32 Stimmbüro
 
@@ -389,11 +403,13 @@ als Gesetz:
 
 ## 4.2. Sachabstimmungen
 
-###### Art. 33 \* Botschaft
+###### Art. 33 \* Erläuternde Botschaft \*
 
 <sup>1</sup> Der Regierungsrat bzw. der Gemeinderat informiert die Stimmberechtigten über die Abstimmungsvorlagen. Sie beachten dabei die Grundsätze der Vollständigkeit, der Sachlichkeit, der Transparenz und der Verhältnismässigkeit.
 
-<sup>2</sup> Der Regierungsrat bzw. der Gemeinderat erläutert die Abstimmungsvorlagen in einer kurzen, sachlichen Botschaft, die auch den Auffassungen wesentlicher Minderheiten Rechnung trägt. Sie enthält den Wortlaut der auf dem Stimmzettel gestellten Fragen. Bei Volksbegehren und Referenden teilen die Urheberkomitees ihre Argumente dem Regierungsrat bzw. Gemeinderat mit; dieser berücksichtigt sie in seiner erläuternden Botschaft. Der Regierungsrat bzw. der Gemeinderat kann ehrverletzende, krass wahrheitswidrige oder zu lange Äusserungen ändern oder zurückweisen.
+<sup>2</sup> Der Regierungsrat bzw. der Gemeinderat erläutert die Abstimmungsvorlagen in einer kurzen, sachlichen Botschaft (Abstimmungserläuterungen), die auch den Auffassungen wesentlicher Minderheiten Rechnung trägt. Sie enthält den Wortlaut der auf dem Stimmzettel gestellten Fragen. \*
+
+<sup>3</sup> Bei Volksbegehren und Referenden teilen die Urheberkomitees ihre Argumente dem Regierungsrat bzw. dem Gemeinderat mit; dieser berücksichtigt sie in seiner erläuternden Botschaft. Der Regierungsrat bzw. der Gemeinderat kann ehrverletzende, krass wahrheitswidrige oder zu lange Äusserungen ändern oder zurückweisen. \*
 
 ###### Art. 33a \* Initiativen mit Gegenantrag
 
@@ -431,7 +447,7 @@ als Gesetz:
 
 ### 4.3.2. Gesamterneuerungswahlen
 
-###### Art. 36 Wahlvorschläge a. Inhalt
+###### Art. 36 Wahlvorschläge a. Anzahl Namen \*
 
 <sup>1</sup> Die Wahlvorschläge dürfen höchstens so viele Namen wählbarer Personen enthalten, als Vertreter zu wählen sind.
 
@@ -439,47 +455,47 @@ als Gesetz:
 
 <sup>3</sup> Enthält ein Wahlvorschlag überzählige Namen, werden die letzten vom Gemeinderat gestrichen.
 
-###### Art. 37 b. Einreichung
+###### Art. 37 b. Einreichung, Bezeichnung und Angaben \*
 
 <sup>1</sup> Die Wahlvorschläge können bis zum 41. Tag (dem sechstletzten Montag) vor dem Wahlsonntag bei der Gemeindekanzlei schriftlich eingereicht werden. Sie sind zu ihrer Unterscheidung von andern Wahlvorschlägen mit einer Bezeichnung zu versehen. \*
 
 <sup>2</sup> Auf dem Wahlvorschlag sind die Kandidaten mit Namen, Vornamen, Beruf und Wohnadresse aufzuführen; nötigenfalls ist der Jahrgang anzugeben.
 
-###### Art. 38 c. Unterzeichnung
+###### Art. 38 c. Unterzeichnung und Vertretung \*
 
 <sup>1</sup> Jeder Wahlvorschlag muss von mindestens fünf in der betreffenden Gemeinde wohnhaften Stimmberechtigten eigenhändig unterzeichnet sein.
 
 <sup>2</sup> Der Erstunterzeichner ist berechtigt und verpflichtet, im Namen der Unterzeichner die zur Beseitigung von Anständen erforderlichen Erklärungen rechtsverbindlich abzugeben.
 
-<sup>3</sup> Ein Stimmberechtigter darf nicht mehr als einen Wahlvorschlag unterzeichnen.
+<sup>3</sup> Ein Stimmberechtigter darf für die gleiche Wahl nicht mehr als einen Wahlvorschlag unterzeichnen. \*
 
 <sup>4</sup> Er kann nach Einreichung des Wahlvorschlages seine Unterschrift nicht zurückziehen.
 
 ###### Art. 39 \* d. Rückzug
 
-<sup>1</sup> Ein Wahlvorschlag kann bis zum 37. Tag (dem sechstletzten Freitag) vor dem Wahlsonntag von der erstunterzeichnenden Person im Einverständnis mit der vorgeschlagenen Person durch schriftliche Erklärung an den Gemeinderat wieder zurückgezogen werden. \*
+<sup>1</sup> Ein Wahlvorschlag kann bis zum 39. Tag (dem sechstletzten Mittwoch) vor dem Wahlsonntag von der erstunterzeichnenden Person im Einverständnis mit der vorgeschlagenen Person durch schriftliche Erklärung an den Gemeinderat wieder zurückgezogen werden. \*
 
 ###### Art. 40 \* e. Auflage
 
 <sup>1</sup> Die Wahlvorschläge liegen vom 41. Tag (dem sechstletzten Montag) vor dem Wahlsonntag an in der Gemeindekanzlei oder, wo keine besteht, an einem vom Gemeinderat bekannt gegebenen, geeigneten Ort zur Einsichtnahme auf. \*
 
-###### Art. 41 \* Einverständnis mit dem Wahlvorschlag
+###### Art. 41 \* f. Einverständnis und Ablehnung \*
 
 <sup>1</sup> Dem Wahlvorschlag ist die Erklärung der vorgeschlagenen Person beizulegen, dass sie mit ihrer Kandidatur einverstanden ist.
 
-<sup>2</sup> Fehlt eine solche Erklärung, setzt der Gemeinderat der vorgeschlagenen Person eine Frist bis zum 37. Tag (dem sechstletzten Freitag) vor dem Wahlsonntag für eine allfällige Ablehnung. \*
+<sup>2</sup> Fehlt eine solche Erklärung, setzt der Gemeinderat der vorgeschlagenen Person eine Frist bis zum 39. Tag (dem sechstletzten Mittwoch) vor dem Wahlsonntag für eine allfällige Ablehnung. \*
 
 <sup>3</sup> Lehnt eine vorgeschlagene Person ab, so wird ihr Name von Amtes wegen auf dem Wahlvorschlag gestrichen. \*
 
-###### Art. 42 Mehrfach Vorgeschlagene
+###### Art. 42 g. mehrfach Vorgeschlagene \*
 
-<sup>1</sup> Steht eine vorgeschlagene Person auf mehr als einem Wahlvorschlag, fordert der Gemeinderat sie auf, bis zum 37. Tag (dem sechstletzten Freitag) vor dem Wahlsonntag zu erklären, auf welchem Vorschlag ihr Name stehen bleiben soll. Erfolgt keine Erklärung, so entscheidet dies der Gemeinderat durch das Los. Auf den andern Wahlvorschlägen ist dieser Name zu streichen. \*
+<sup>1</sup> Steht eine vorgeschlagene Person auf mehr als einem Wahlvorschlag, fordert der Gemeinderat sie auf, bis zum 39. Tag (dem sechstletzten Mittwoch) vor dem Wahlsonntag zu erklären, auf welchem Vorschlag ihr Name stehen bleiben soll. Erfolgt keine Erklärung, so entscheidet dies der Gemeinderat durch Los. Auf den andern Wahlvorschlägen ist dieser Name zu streichen. \*
 
-###### Art. 43 Prüfung des Wahlvorschlages
+###### Art. 43 Prüfung und Bereinigung der Wahlvorschläge \*
 
 <sup>1</sup> Der Gemeinderat prüft die Wahlvorschläge auf die gesetzlichen Erfordernisse und auf die Gültigkeit der Unterschriften.
 
-<sup>2</sup> Er streicht die Namen nicht wählbarer Kandidatinnen oder Kandidaten und setzt den unterzeichnenden Personen eine Frist bis zum 33. Tag (dem fünftletzten Dienstag) vor dem Wahlsonntag, innert der sie Ersatzvorschläge für amtlich gestrichene Vorgeschlagene einreichen, die Bezeichnung von Vorgeschlagenen verbessern oder die Bezeichnung des Wahlvorschlages zum Zweck einer deutlichen Unterscheidung von andern Vorschlägen ändern können. \*
+<sup>2</sup> Er streicht die Namen nicht wählbarer Kandidatinnen und Kandidaten und setzt den unterzeichnenden Personen eine Frist bis zum 37. Tag (dem sechstletzten Freitag) vor dem Wahlsonntag, innert der sie Ersatzvorschläge für amtlich gestrichene Vorgeschlagene einreichen, die Bezeichnung von Vorgeschlagenen verbessern oder die Bezeichnung des Wahlvorschlages zum Zweck einer deutlichen Unterscheidung von andern Vorschlägen ändern können. \*
 
 ###### Art. 44 \* Bereinigte Wahlvorschläge
 
@@ -533,7 +549,7 @@ als Gesetz:
 
 <sup>3</sup> Der Gemeinderat lässt im ersten Wahlgang die Namen der vorgeschlagenen Personen mit der angegebenen Bezeichnung in ausgeloster Reihenfolge auf einen Wahlzettel drucken. Auf dem Wahlzettel ist die Anzahl der zu wählenden Mitglieder der betreffenden Behörde anzugeben. \*
 
-<sup>4</sup> Ein zweiter Wahlgang hat in der Regel innerhalb von vier Wochen nach dem ersten Wahlgang stattzufinden. \*
+<sup>4</sup> Ein zweiter Wahlgang hat in der Regel innerhalb von fünf Wochen nach dem ersten Wahlgang stattzufinden. \*
 
 <sup>5</sup> Der Gemeinderat kann bestimmen, dass die Wahl des Präsidiums und des Vizepräsidiums des Gemeinderates zusammen mit den Gesamterneuerungswahlen durchgeführt wird. \*
 
@@ -579,7 +595,7 @@ als Gesetz:
 - b. den Wortlaut des Volksbegehrens mit Begründung;
 - c. die Namen und Adressen eines mindestens dreiköpfigen Initiativkomitees sowie die Rückzugsberechtigten;
 - d. eine vorbehaltlose Rückzugsklausel;
-- e. \* den Hinweis, dass sich strafbar macht, wer das Ergebnis der Unterschriftensammlung für ein Volksbegehren fälscht (Art. 282 Strafgesetzbuch[^8]) oder wer bei der Unterschriftensammlung besticht oder sich bestechen lässt (Art. 281 Strafgesetzbuch).
+- e. \* den Hinweis, dass sich strafbar macht, wer das Ergebnis der Unterschriftensammlung für ein Volksbegehren fälscht (Art. 282 Strafgesetzbuch[^6]) oder wer bei der Unterschriftensammlung besticht oder sich bestechen lässt (Art. 281 Strafgesetzbuch).
 
 <sup>2</sup> Werden mehrere Volksbegehren zur Unterzeichnung aufgelegt, so bildet jedes einzelne Gegenstand einer eigenen Unterschriftenliste.
 
@@ -676,7 +692,15 @@ als Gesetz:
 
 ###### Art. 54a \* Beschwerdefrist
 
-<sup>1</sup> Die Beschwerde ist innert drei Tagen seit der Entdeckung des Beschwerdegrundes einzureichen. Sie muss spätestens am vierten Tag nach der Veröffentlichung der Ergebnisse im Amtsblatt bei der Beschwerdeinstanz eintreffen.[^9]
+<sup>1</sup> Die Beschwerde ist einzureichen: \*
+
+- a. \* wegen Unregelmässigkeit bei der Vorbereitung und Durchführung von Abstimmungen innert drei Tagen, nachdem der Beschwerdeführer von der Unregelmässigkeit Kenntnis erhalten hat oder erhalten haben muss;
+- b. \* gegen einen Entscheid, der zugestellt wird, innert drei Tagen nach erfolgter Zustellung;
+- c. \* gegen einen Entscheid, der veröffentlicht wird, innert drei Tagen nach der Veröffentlichung im Amtsblatt.
+
+<sup>2</sup> Die Befristung der Beschwerdemöglichkeit richtet sich in den Fällen von Absatz 1 Buchstabe a sinngemäss nach Art. 77 Abs. 2 des Bundesgesetzes über die politischen Rechte[^7]. \*
+
+<sup>3</sup> Die Beschwerde muss fristgerecht und eingeschrieben eingereicht werden oder fristgerecht der Beschwerdeinstanz übergeben worden sein. \*
 
 ###### Art. 54b \* Beschwerdebefugnis
 
@@ -696,20 +720,20 @@ als Gesetz:
 
 ###### Art. 55a \* Änderung bisherigen Rechts
 
-<sup>1</sup> ...[^10]:
+<sup>1</sup> ...[^8]:
 
 ###### Art. 56 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden die ihm widersprechenden Bestimmungen aufgehoben, insbesondere:
 
-- a. das Gesetz über die geheime Abstimmung bei eidgenössischen Wahlen und Volksentscheiden vom 30. April 1911[^11],
-- b. das Gesetz über das Abstimmungs- und Wahlverfahren in den Gemeinden vom 24. Mai 1959[^12] ;
-- c. der Kantonsratsbeschluss betreffend Ermächtigung des Regierungsrates zur Regelung des Verfahrens bei kantonalen Urnenabstimmungen vom 1. April 1922[^13] ;
-- d. die Verordnung über das Zeremoniell und das Verfahren an der Landsgemeinde (Landsgemeindeverordnung) vom 13. November 1975[^14] .
+- a. das Gesetz über die geheime Abstimmung bei eidgenössischen Wahlen und Volksentscheiden vom 30. April 1911[^9],
+- b. das Gesetz über das Abstimmungs- und Wahlverfahren in den Gemeinden vom 24. Mai 1959[^10] ;
+- c. der Kantonsratsbeschluss betreffend Ermächtigung des Regierungsrates zur Regelung des Verfahrens bei kantonalen Urnenabstimmungen vom 1. April 1922[^11] ;
+- d. die Verordnung über das Zeremoniell und das Verfahren an der Landsgemeinde (Landsgemeindeverordnung) vom 13. November 1975[^12] .
 
 ###### Art. 57 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft.[^15]
+<sup>1</sup> Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft.[^13]
 
 ###### Art. 58 Vollzug
 
@@ -736,7 +760,8 @@ geändert durch:
 - Nachtrag zur Kantonsverfassung (Ergänzung der Unvereinbarkeitsregelung) vom 16. Dezember 2007, in Kraft seit 16. Dezember 2007 (OGS 2007, 95),
 - Nachtrag vom 3. Dezember 2009, von der Bundeskanzlei genehmigt am 13. Januar 2010, in Kraft seit 1. Februar 2010 (OGS 2009, 53),
 - Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43),
-- Gesetz über die Anpassungen im Anschluss an die Evaluation der Justizreform (Rechtspflegebehörden) vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 54 und 2015, 6)
+- Gesetz über die Anpassungen im Anschluss an die Evaluation der Justizreform (Rechtspflegebehörden) vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 54 und 2015, 6),
+- Nachtrag vom 30. Juni 2017, Botschaft und Vorlage des Regierungsrats vom 4. April 2017, Kantonsratssitzungen vom 31. Mai und 30. Juni 2017 (22.17.02), von der Bundeskanzlei genehmigt am 15. August 2017, in Kraft seit 1. Januar 2018 (OGS 2017, 42 und 56)
 
 OGS 1976, 4
 
@@ -908,6 +933,60 @@ OGS 1976, 4
 | 04.12.2014 | 01.03.2015 | Art. 35a Abs. 2 | geändert | OGS 2014, 54 |
 | 04.12.2014 | 01.03.2015 | Art. 35a Abs. 3 | eingefügt | OGS 2014, 54 |
 | 04.12.2014 | 01.03.2015 | Art. 35a Abs. 4 | eingefügt | OGS 2014, 54 |
+| 30.06.2017 | 01.01.2018 | Art. 2a Abs. 1 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 3 Abs. 5 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 4 Abs. 2 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 4 Abs. 3 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 21 | Titel geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 21 Abs. 2 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 23 Abs. 2 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 23 Abs. 3 | aufgehoben | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 26 Abs. 1 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 26 Abs. 2 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 27 Abs. 2a | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 27 Abs. 3 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 28 | Titel geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 28a | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 30 | Titel geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 30 Abs. 1 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 30 Abs. 1, c. | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 31 Abs. 2 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 31b | Titel geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 31b Abs. 1 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 31b Abs. 1, a. | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 31b Abs. 1, b. | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 31b Abs. 1, c. | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 31b Abs. 1, d. | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 31b Abs. 1, e. | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 31b Abs. 1, g. | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 31b Abs. 1, h. | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 31b Abs. 1, i. | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 31b Abs. 2 | aufgehoben | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 31b Abs. 3 | aufgehoben | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 31b Abs. 5 | aufgehoben | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 31c | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 31d | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 33 | Titel geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 33 Abs. 2 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 33 Abs. 3 | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 36 | Titel geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 37 | Titel geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 38 | Titel geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 38 Abs. 3 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 39 Abs. 1 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 41 | Titel geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 41 Abs. 2 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 42 | Titel geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 42 Abs. 1 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 43 | Titel geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 43 Abs. 2 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 53 Abs. 4 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 54a Abs. 1 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 54a Abs. 1, a. | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 54a Abs. 1, b. | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 54a Abs. 1, c. | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 54a Abs. 2 | eingefügt | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 54a Abs. 3 | eingefügt | OGS 2017, 42 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -919,6 +998,7 @@ OGS 1976, 4
 | Art. 1 Abs. 1, d. | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
 | Art. 1 Abs. 2 | 27.01.2006 | 01.04.2006 | geändert | OGS 2006, 5 |
 | Art. 2a | 03.12.2009 | 01.02.2010 | eingefügt | OGS 2009, 53 |
+| Art. 2a Abs. 1 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
 | Art. 3 Abs. 1 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
 | Art. 3 Abs. 3 | 04.12.1977 | 01.03.1978 | geändert | OGS 1978, 24 |
 | Art. 3 Abs. 3 | 25.06.1995 | 25.06.1995 | aufgehoben | OGS 1995, 84 |
@@ -926,9 +1006,12 @@ OGS 1976, 4
 | Art. 3 Abs. 4 | 25.06.1995 | 25.06.1995 | geändert | OGS 1995, 84 |
 | Art. 3 Abs. 4 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
 | Art. 3 Abs. 5 | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
+| Art. 3 Abs. 5 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
 | Art. 4 | 04.12.1977 | 01.03.1978 | totalrevidiert | OGS 1978, 24 |
 | Art. 4 | 16.12.2007 | 16.12.2007 | Titel geändert | OGS 2007, 95 |
 | Art. 4 Abs. 2 | 03.05.2012 | 01.01.2013 | geändert | OGS 2012, 29 |
+| Art. 4 Abs. 2 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 4 Abs. 3 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
 | Art. 4a | 04.12.1977 | 01.03.1978 | eingefügt | OGS 1978, 24 |
 | Art. 4a | 16.12.2007 | 16.12.2007 | Titel geändert | OGS 2007, 95 |
 | Art. 4b | 04.12.1977 | 01.03.1978 | eingefügt | OGS 1978, 24 |
@@ -950,6 +1033,10 @@ OGS 1976, 4
 | Art. 18 | 04.12.1977 | 01.03.1978 | totalrevidiert | OGS 1978, 24 |
 | Art. 18 Abs. 5 | 12.06.1994 | 12.06.1994 | eingefügt | OGS 1995, 22 |
 | Art. 19 Abs. 3 | 04.12.1977 | 01.03.1978 | geändert | OGS 1978, 24 |
+| Art. 21 | 30.06.2017 | 01.01.2018 | Titel geändert | OGS 2017, 42 |
+| Art. 21 Abs. 2 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 23 Abs. 2 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 23 Abs. 3 | 30.06.2017 | 01.01.2018 | aufgehoben | OGS 2017, 42 |
 | Titel 3. | 04.12.1977 | 01.03.1978 | eingefügt | OGS 1978, 24 |
 | Art. 23a | 04.12.1977 | 01.03.1977 | eingefügt | OGS 1978, 24 |
 | Titel 4. | 04.12.1977 | 01.03.1977 | geändert | OGS 1978, 24 |
@@ -962,37 +1049,65 @@ OGS 1976, 4
 | Art. 24 Abs. 1, d., 2. | 04.12.1977 | 01.03.1978 | geändert | OGS 1978, 24 |
 | Art. 24 Abs. 1, d., 3. | 04.12.1977 | 01.03.1978 | geändert | OGS 1978, 24 |
 | Art. 24 Abs. 1, d., 4. | 04.12.1977 | 01.03.1978 | geändert | OGS 1978, 24 |
+| Art. 26 Abs. 1 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
 | Art. 26 Abs. 2 | 04.12.1977 | 01.03.1978 | geändert | OGS 1978, 24 |
 | Art. 26 Abs. 2 | 26.02.1984 | 01.01.1986 | geändert | OGS 1986, 2 |
 | Art. 26 Abs. 2 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
+| Art. 26 Abs. 2 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 27 Abs. 2a | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
+| Art. 27 Abs. 3 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
 | Art. 28 | 03.12.2009 | 01.02.2010 | totalrevidiert | OGS 2009, 53 |
+| Art. 28 | 30.06.2017 | 01.01.2018 | Titel geändert | OGS 2017, 42 |
 | Art. 28 Abs. 1 | 26.02.1984 | 01.01.1986 | geändert | OGS 1986, 2 |
 | Art. 28 Abs. 1 | 25.06.1995 | 25.06.1995 | geändert | OGS 1995, 84 |
 | Art. 28 Abs. 2 | 20.09.2001 | 01.01.2002 | aufgehoben | OGS 2001, 83 |
+| Art. 28a | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
 | Art. 29 | 25.06.1995 | 01.12.1995 | totalrevidiert | OGS 1995, 84 |
 | Art. 30 | 25.06.1995 | 01.12.1995 | totalrevidiert | OGS 1995, 84 |
+| Art. 30 | 30.06.2017 | 01.01.2018 | Titel geändert | OGS 2017, 42 |
+| Art. 30 Abs. 1 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 30 Abs. 1, c. | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
 | Art. 30 Abs. 2 | 15.03.2001 | 01.05.2001 | geändert | OGS 2001, 20 |
 | Art. 30a | 25.06.1995 | 25.06.1995 | eingefügt | OGS 1995, 84 |
 | Art. 31 | 03.12.2009 | 01.02.2010 | totalrevidiert | OGS 2009, 53 |
+| Art. 31 Abs. 2 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
 | Art. 31a | 04.12.1977 | 01.03.1978 | eingefügt | OGS 1978, 24 |
 | Art. 31b | 04.12.1977 | 01.03.1978 | eingefügt | OGS 1978, 24 |
 | Art. 31b | 26.02.1984 | 01.01.1986 | Titel geändert | OGS 1986, 2 |
 | Art. 31b | 15.03.2001 | 01.05.2001 | Titel geändert | OGS 2001, 20 |
+| Art. 31b | 30.06.2017 | 01.01.2018 | Titel geändert | OGS 2017, 42 |
+| Art. 31b Abs. 1 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 31b Abs. 1, a. | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 31b Abs. 1, b. | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 31b Abs. 1, c. | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 31b Abs. 1, d. | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
 | Art. 31b Abs. 1, e. | 05.03.1989 | 05.03.1989 | aufgehoben | OGS 1989, 110 |
 | Art. 31b Abs. 1, e. | 15.03.2001 | 01.05.2001 | eingefügt | OGS 2001, 20 |
+| Art. 31b Abs. 1, e. | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
 | Art. 31b Abs. 1, f. | 26.02.1984 | 01.01.1986 | aufgehoben | OGS 1986, 2 |
+| Art. 31b Abs. 1, g. | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
+| Art. 31b Abs. 1, h. | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
+| Art. 31b Abs. 1, i. | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
 | Art. 31b Abs. 2 | 25.06.1995 | 01.12.1995 | geändert | OGS 1995, 84 |
+| Art. 31b Abs. 2 | 30.06.2017 | 01.01.2018 | aufgehoben | OGS 2017, 42 |
 | Art. 31b Abs. 2, b. | 15.03.2001 | 01.05.2001 | geändert | OGS 2001, 20 |
 | Art. 31b Abs. 2, c. | 15.03.2001 | 01.05.2001 | geändert | OGS 2001, 20 |
 | Art. 31b Abs. 2, d. | 22.04.1999 | 01.01.2000 | eingefügt | OGS 1999, 75 |
 | Art. 31b Abs. 2, d. | 23.10.2003 | 01.01.2004 | geändert | OGS 2003, 37 |
+| Art. 31b Abs. 3 | 30.06.2017 | 01.01.2018 | aufgehoben | OGS 2017, 42 |
 | Art. 31b Abs. 4 | 26.02.1984 | 01.01.1986 | eingefügt | OGS 1986, 2 |
 | Art. 31b Abs. 4 | 15.03.2001 | 01.05.2001 | aufgehoben | OGS 2001, 20 |
 | Art. 31b Abs. 5 | 03.12.2009 | 01.02.2010 | eingefügt | OGS 2009, 53 |
+| Art. 31b Abs. 5 | 30.06.2017 | 01.01.2018 | aufgehoben | OGS 2017, 42 |
+| Art. 31c | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
+| Art. 31d | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
 | Art. 32 Abs. 3 | 04.12.1977 | 01.03.1978 | geändert | OGS 1978, 24 |
 | Art. 32 Abs. 3 | 25.06.1995 | 01.12.1995 | geändert | OGS 1995, 84 |
 | Art. 32 Abs. 5 | 15.03.2001 | 01.05.2001 | geändert | OGS 2001, 20 |
 | Art. 33 | 03.12.2009 | 01.02.2010 | totalrevidiert | OGS 2009, 53 |
+| Art. 33 | 30.06.2017 | 01.01.2018 | Titel geändert | OGS 2017, 42 |
+| Art. 33 Abs. 2 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 33 Abs. 3 | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
 | Art. 33a | 05.03.1989 | 05.03.1989 | eingefügt | OGS 1989, 110 |
 | Titel 4.3.1. | 23.10.2003 | 01.01.2004 | geändert | OGS 2003, 37 |
 | Art. 35 | 26.02.1984 | 01.01.1986 | totalrevidiert | OGS 1986, 2 |
@@ -1001,20 +1116,31 @@ OGS 1976, 4
 | Art. 35a Abs. 2 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 54 |
 | Art. 35a Abs. 3 | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 54 |
 | Art. 35a Abs. 4 | 04.12.2014 | 01.03.2015 | eingefügt | OGS 2014, 54 |
+| Art. 36 | 30.06.2017 | 01.01.2018 | Titel geändert | OGS 2017, 42 |
+| Art. 37 | 30.06.2017 | 01.01.2018 | Titel geändert | OGS 2017, 42 |
 | Art. 37 Abs. 1 | 26.02.1984 | 01.01.1986 | geändert | OGS 1986, 2 |
 | Art. 37 Abs. 1 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
+| Art. 38 | 30.06.2017 | 01.01.2018 | Titel geändert | OGS 2017, 42 |
+| Art. 38 Abs. 3 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
 | Art. 39 | 04.12.1977 | 01.03.1978 | totalrevidiert | OGS 1978, 24 |
 | Art. 39 | 26.02.1984 | 01.01.1986 | totalrevidiert | OGS 1986, 2 |
 | Art. 39 Abs. 1 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
+| Art. 39 Abs. 1 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
 | Art. 40 | 26.02.1984 | 01.01.1986 | totalrevidiert | OGS 1986, 2 |
 | Art. 40 Abs. 1 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
 | Art. 41 | 22.04.1999 | 01.06.1999 | totalrevidiert | OGS 1999, 75 |
+| Art. 41 | 30.06.2017 | 01.01.2018 | Titel geändert | OGS 2017, 42 |
 | Art. 41 Abs. 2 | 26.02.1984 | 01.01.1986 | geändert | OGS 1986, 2 |
+| Art. 41 Abs. 2 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
 | Art. 41 Abs. 3 | 15.03.1998 | 15.03.1998 | geändert | OGS 1999, 17 |
+| Art. 42 | 30.06.2017 | 01.01.2018 | Titel geändert | OGS 2017, 42 |
 | Art. 42 Abs. 1 | 26.02.1984 | 01.01.1986 | geändert | OGS 1986, 2 |
 | Art. 42 Abs. 1 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
+| Art. 42 Abs. 1 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 43 | 30.06.2017 | 01.01.2018 | Titel geändert | OGS 2017, 42 |
 | Art. 43 Abs. 2 | 26.02.1984 | 01.01.1986 | geändert | OGS 1986, 2 |
 | Art. 43 Abs. 2 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
+| Art. 43 Abs. 2 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
 | Art. 44 | 04.12.1977 | 01.03.1978 | totalrevidiert | OGS 1978, 24 |
 | Art. 45 | 04.12.1977 | 01.03.1978 | aufgehoben | OGS 1978, 24 |
 | Art. 46 Abs. 2 | 04.12.1977 | 01.03.1978 | aufgehoben | OGS 1978, 24 |
@@ -1036,6 +1162,7 @@ OGS 1976, 4
 | Art. 53 Abs. 3 | 03.12.2009 | 01.02.2010 | geändert | OGS 2009, 53 |
 | Art. 53 Abs. 4 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 75 |
 | Art. 53 Abs. 4 | 03.12.2009 | 01.02.2010 | geändert | OGS 2009, 53 |
+| Art. 53 Abs. 4 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
 | Art. 53 Abs. 5 | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
 | Art. 53 Abs. 5 | 03.12.2009 | 01.02.2010 | geändert | OGS 2009, 53 |
 | Art. 53 Abs. 6 | 03.12.2009 | 01.02.2010 | geändert | OGS 2009, 53 |
@@ -1073,6 +1200,12 @@ OGS 1976, 4
 | Art. 54 | 25.06.1995 | 25.06.1995 | totalrevidiert | OGS 1995, 84 |
 | Art. 54a | 25.06.1995 | 25.06.1995 | eingefügt | OGS 1995, 84 |
 | Art. 54a | 23.10.2003 | 01.01.2004 | totalrevidiert | OGS 2003, 37 |
+| Art. 54a Abs. 1 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
+| Art. 54a Abs. 1, a. | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
+| Art. 54a Abs. 1, b. | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
+| Art. 54a Abs. 1, c. | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
+| Art. 54a Abs. 2 | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
+| Art. 54a Abs. 3 | 30.06.2017 | 01.01.2018 | eingefügt | OGS 2017, 42 |
 | Art. 54b | 25.06.1995 | 25.06.1995 | eingefügt | OGS 1995, 84 |
 | Art. 54c | 25.06.1995 | 25.06.1995 | eingefügt | OGS 1995, 84 |
 | Titel 6. | 25.06.1995 | 25.06.1995 | eingefügt | OGS 1995, 84 |
@@ -1081,15 +1214,13 @@ OGS 1976, 4
 [^1]: GDB 101.0
 [^2]: SR 161.1 und 161.11
 [^3]: Ursprünglich Abschnitte II und IV; seit Nachtrag vom 4. Dezembver 1977: Abschnitt V (OGS 1978, 24); diesen Abschnitten entsprechen heute Kapitel 2. und 5.
-[^4]: GDB 122
-[^5]: SR 161.1
-[^6]: GDB 130.1
-[^7]: GDB 134.1
-[^8]: SR 311.0
-[^9]: Satz 2 ist nicht auf Bundesurnengänge anwendbar (vgl. Art. 77 Abs. 2 BPR, SR 161.1; Genehmigung der Bundeskanzlei vom 2.12.2003)
-[^10]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2001, 20 konsultiert werden
-[^11]: OGS 1922, 8
-[^12]: OGS 1962, 7
-[^13]: Nicht veröffentlicht
-[^14]: OGS 1976, 59, OGS 1991, 48, aufgehoben durch Nachtrag vom 22. April 1999 (Ziff. II)
-[^15]: An der Volksabstimmung vom 17. Februar 1974 angenommen
+[^4]: GDB 130.1
+[^5]: GDB 134.1
+[^6]: SR 311.0
+[^7]: SR 161.1
+[^8]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2001, 20 konsultiert werden
+[^9]: OGS 1922, 8
+[^10]: OGS 1962, 7
+[^11]: Nicht veröffentlicht
+[^12]: OGS 1976, 59, OGS 1991, 48, aufgehoben durch Nachtrag vom 22. April 1999 (Ziff. II)
+[^13]: An der Volksabstimmung vom 17. Februar 1974 angenommen
