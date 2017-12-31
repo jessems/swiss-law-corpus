@@ -3,245 +3,178 @@ jurisdiction: "SH"
 number: "900.300"
 title: "Gesetz zur Förderung der Regional- und Standortentwicklung im Kanton Schaffhausen"
 lang: "de"
-version: "2011-11-01"
-source: "https://www.lexfind.ch/tolv/74586/de"
+version: "2018-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/900.300/versions/1319/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14778"
-format: "pdf"
+format: "lexwork"
 ---
 
 900.300
 
-Gesetz
-zur Förderung
-der Regional- und Standortentwicklung
-im Kanton Schaffhausen
-vom 19. Mai 2008
+Gesetz<br>zur Förderung der Regional- und Standortentwicklung im Kanton Schaffhausen
 
-Der Kantonsrat Schaffhausen
-beschliesst als Gesetz:
+Vom 19.05.2008 (Stand 01.01.2018)
 
-I.
+Der Kantonsrat Schaffhausen,
 
-Allgemeine Bestimmungen
+beschliesst:
 
-Art. 1
-Dieses Gesetz soll die Wettbewerbsfähigkeit und Innovationskraft Zweck
-im Kanton durch eine gezielte Förderung von Initiativen, Programmen und Projekten zur Regional- und Standortentwicklung stärken,
-die Wertschöpfung erhöhen und zur Schaffung und Erhaltung von
-Arbeitsplätzen beitragen.
-Art. 2
-Ziele
-Ziele der Förderung sind insbesondere:
-a) ein nachhaltiges Wachstum von Wirtschaft, Bevölkerung und
-Steuersubstrat bei gleichzeitiger Stärkung von Wohlfahrt und
-Lebensqualität sowie eines attraktiven Arbeitsmarktes;
-b) der Ausbau der volkswirtschaftlichen Diversifikation und die
-Stärkung zukunftsorientierter Branchen;
-c) eine nachhaltige Entwicklung von Gesellschaft und Umwelt;
-d) die Entwicklung leistungsfähiger Gemeinden durch überkommunale Zusammenarbeit oder Verbundlösungen und eine zeitgemässe Aufgabenteilung zwischen Kanton und Gemeinden;
-e) die Sicherstellung eines qualitativ hochwertigen und kostengünstigen Service Public und einer leistungsfähigen Verwaltung;
-Amtsblatt 2008, S. 737
-Schaffhauser Rechtsbuch 1997
+# 1 Allgemeine Bestimmungen
 
-1/2012
+###### Art. 1 Zweck
 
-1
+<sup>1</sup> Dieses Gesetz soll die Wettbewerbsfähigkeit und Innovationskraft im Kanton durch eine gezielte Förderung von Initiativen, Programmen und Projekten zur Regional- und Standortentwicklung stärken, die Wertschöpfung erhöhen und zur Schaffung und Erhaltung von Arbeitsplätzen beitragen.
 
-900.300
+###### Art. 2 Ziele
 
-Förderung der Regional- und Standortentwicklung
+<sup>1</sup> Ziele der Förderung sind insbesondere:
 
-f) ein Ausbau der Zusammenarbeit mit den benachbarten Gebietskörperschaften.
+- a) ein nachhaltiges Wachstum von Wirtschaft, Bevölkerung und Steuersubstrat bei gleichzeitiger Stärkung von Wohlfahrt und Lebensqualität sowie eines attraktiven Arbeitsmarktes
+- b) der Ausbau der volkswirtschaftlichen Diversifikation und die Stärkung zukunftsorientierter Branchen
+- c) eine nachhaltige Entwicklung von Gesellschaft und Umwelt
+- d) die Entwicklung leistungsfähiger Gemeinden durch überkommunale Zusammenarbeit oder Verbundlösungen und eine zeitgemässe Aufgabenteilung zwischen Kanton und Gemeinden
+- e) die Sicherstellung eines qualitativ hochwertigen und kostengünstigen Service Public und einer leistungsfähigen Verwaltung
+- f) ein Ausbau der Zusammenarbeit mit den benachbarten Gebietskörperschaften
 
-II. Förderungsmassnahmen
-Art. 3
-Massnahmen
-und Voraussetzungen
+# 2 Förderungsmassnahmen
 
-1 Zur Förderung kann der Kanton Finanzhilfen in Form von Investitions- und Betriebsbeiträgen oder Zinskostenzuschüssen oder Darlehen gewähren für innovative und wertschöpfungsorientierte Vorhaben, die
-a) einen volkswirtschaftlichen Nutzen für den Kanton bzw. seine
-Regionen und Gemeinden haben,
-b) zu einer Verbesserung der Rahmenbedingungen führen bzw.
-die Konkurrenzposition gegenüber anderen Regionen im Wettbewerb der Standorte verbessern,
-c) strukturelle Probleme der Gegenwart oder Zukunft lösen oder
-d) nachhaltig positive Auswirkungen auf den Kanton bzw. die Regionen und Gemeinden haben und die Standortattraktivität erhöhen.
-5)
-2
-Unter Vorbehalt von Art. 14bis werden nicht gefördert:
-a) Investitionen, welche die Basisinfrastruktur betreffen;
-b) Vorhaben, die unter andere Förderprogramme fallen oder zu
-den Kernaufgaben von Kanton und Gemeinden gehören;
-c) Projekte, welche nicht den langfristigen Zielsetzungen des kantonalen Umsetzungsprogramms entsprechen.
-3
-Den Vorhaben muss ein klares Konzept sowie eine definierte
-Trägerschaft zugrunde liegen.
-4 Es besteht kein Rechtsanspruch auf Förderungsmassnahmen.
+###### Art. 3 Massnahmen und Voraussetzungen
 
-Art. 4
-Leistungsvereinbarung
+<sup>1</sup> Zur Förderung kann der Kanton Finanzhilfen in Form von Investitions- und Betriebsbeiträgen oder Zinskostenzuschüssen oder Darlehen gewähren für innovative und wertschöpfungsorientierte Vorhaben, die:
 
-2
+- a) einen volkswirtschaftlichen Nutzen für den Kanton bzw. seine Regionen und Gemeinden haben
+- b) zu einer Verbesserung der Rahmenbedingungen führen bzw. die Konkurrenzposition gegenüber anderen Regionen im Wettbewerb der Standorte verbessern
+- c) strukturelle Probleme der Gegenwart oder Zukunft lösen oder
+- d) nachhaltig positive Auswirkungen auf den Kanton bzw. die Regionen und Gemeinden haben und die Standortattraktivität erhöhen
 
-Die Gewährung von Förderungsmassnahmen wird mit den Leistungsempfängern in einer Vereinbarung, welche die gegenseitigen
-Verpflichtungen festhält, geregelt.
-2 Förderungsmassnahmen werden von Auflagen abhängig gemacht.
-3 Zu Unrecht bezogene Förderungsmassnahmen sind mit Zins zurückzuerstatten. Ebenso sind ausgerichtete Förderungsmassnahmen ganz oder teilweise zurückzuerstatten, wenn die mit der Leistungsvereinbarung eingegangenen Verpflichtungen nicht oder nicht
-vollständig eingehalten werden.
-1
+<sup>2</sup> Unter Vorbehalt von Art. 14<sup>bis</sup> werden nicht gefördert: \*
 
-Schaffhauser Rechtsbuch 1997
+- a) Investitionen, welche die Basisinfrastruktur betreffen
+- b) Vorhaben, die unter andere Förderprogramme fallen oder zu den Kernaufgaben von Kanton und Gemeinden gehören
+- c) Projekte, welche nicht den langfristigen Zielsetzungen des kantonalen Umsetzungsprogramms entsprechen
 
-Förderung der Regional- und Standortentwicklung
+<sup>3</sup> Den Vorhaben muss ein klares Konzept sowie eine definierte Trägerschaft zugrunde liegen.
 
-900.300
+<sup>4</sup> Es besteht kein Rechtsanspruch auf Förderungsmassnahmen.
 
-III. Finanzierung
-Art. 5
-Die Finanzierung der Förderungsmassnahmen erfolgt mit Mitteln Mittelherkunft
-eines Generationenfonds für Kanton und Gemeinden, des Bundes
-sowie unter Beteiligung von Leistungsempfängern und interessierten Dritten.
-Art. 6
-1 Der Generationenfonds wird geäufnet aus:
-Generationenfonds für
-a) einem Anteil der Jubiläumsausschüttung 2008 der Schaffhau- Kanton und
-Gemeinden
-ser Kantonalbank in Höhe von 40 Mio. Franken,
-b) dem Liquidationserlös des kaufmännischen Direktorialfonds,
-c) seinen Kapitalerträgen sowie
-d) allfälligen weiteren Zuwendungen.
-2 Die Mittel des Generationenfonds dürfen bis zu einem Bestand
-von 10 Mio. Franken für Förderungsmassnahmen verwendet werden.
-Art. 7
-Der Bund richtet dem Kanton pauschal bemessene Beiträge aus Beiträge des
-seinem Fonds für Regionalentwicklung aus, welche aufgrund des Bundes
-kantonalen Umsetzungsprogramms in mehrjährigen Programmvereinbarungen festgelegt werden und projektbezogen zu verwenden sind.
-2 Der Kanton kann über die gemeinsam mit dem Bund finanzierten
-Vorhaben hinaus auch solche fördern, welche vom Bund aus rechtlichen oder finanziellen Gründen nicht unterstützt werden.
-1
+###### Art. 4 Leistungsvereinbarung
 
-Art. 8
-Die Leistungsempfänger haben sich mit eigenen Mitteln an den Beteiligung der
-Kosten der Vorhaben nach Massgabe ihres Nutzens und im Rah- Leistungsempfänger
-men ihrer Möglichkeiten angemessen zu beteiligen.
+<sup>1</sup> Die Gewährung von Förderungsmassnahmen wird mit den Leistungsempfängern in einer Vereinbarung, welche die gegenseitigen Verpflichtungen festhält, geregelt.
 
-IV. Zuständigkeiten und Aufgaben
-Art. 9
-Der Kantonsrat bewilligt jährlich mit dem Staatsvoranschlag die aus Kantonsrat
-dem Generationenfonds für die Finanzierung der Förderungsmassnahmen zur Verfügung stehenden Mittel.
-Schaffhauser Rechtsbuch 1997
+<sup>2</sup> Förderungsmassnahmen werden von Auflagen abhängig gemacht.
 
-1/2009
+<sup>3</sup> Zu Unrecht bezogene Förderungsmassnahmen sind mit Zins zurückzuerstatten. Ebenso sind ausgerichtete Förderungsmassnahmen ganz oder teilweise zurückzuerstatten, wenn die mit der Leistungsvereinbarung eingegangenen Verpflichtungen nicht oder nicht vollständig eingehalten werden.
 
-3
+<sup>4</sup> Die Leistungsvereinbarung ist in geeigneter Weise zu publizieren. \*
 
-900.300
+# 3 Finanzierung
 
-Förderung der Regional- und Standortentwicklung
+###### Art. 5 Mittelherkunft
 
-Art. 10
-Regierungsrat
+<sup>1</sup> Die Finanzierung der Förderungsmassnahmen erfolgt mit Mitteln eines Generationenfonds für Kanton und Gemeinden, des Bundes sowie unter Beteiligung von Leistungsempfängern und interessierten Dritten.
 
-Der Regierungsrat entscheidet im Rahmen der zur Verfügung stehenden Mittel über die Gewährung von Förderungsmassnahmen
-aufgrund des von ihm genehmigten kantonalen Umsetzungsprogramms. Er erstattet dem Kantonsrat jährlich Bericht über die
-verwendeten Mittel, die getroffenen Massnahmen und die erzielten
-Auswirkungen.
+###### Art. 6 Generationenfonds für Kanton und Gemeinden
 
-Geschäftsstelle
+<sup>1</sup> Der Generationenfonds wird geäufnet aus:
 
-Der Kanton führt eine Geschäftsstelle als Anlauf-, Informationsund Beratungsorgan zwischen Verwaltung und Leistungsempfängern sowie zur Administration und Überwachung der Realisierung
-der geförderten Initiativen, Programme und Projekte. Der Regierungsrat kann diese Aufgabe mit einem Leistungsauftrag Dritten
-übertragen.
-2 Die Geschäftsstelle darf mit Zustimmung des Regierungsrates
-von der entsprechenden Trägerschaft Aufträge zur Leitung oder
-Sachbearbeitung von Vorhaben übernehmen, die ausserhalb ihres
-Grundauftrages liegen. Diese sind aus den für das Vorhaben zur
-Verfügung stehenden Mitteln zu finanzieren. Die Geschäftsstelle
-darf nicht selbst als Trägerin des Vorhabens auftreten oder dieses
-in eigenem Namen durchführen.
+- a) einem Anteil der Jubiläumsausschüttung 2008 der Schaffhauser Kantonalbank in Höhe von Fr. 40'000'000.00
+- b) dem Liquidationserlös des kaufmännischen Direktorialfonds
+- c) seinen Kapitalerträgen sowie
+- d) allfälligen weiteren Zuwendungen
 
-Art. 11
-1
+<sup>2</sup> Die Mittel des Generationenfonds dürfen bis zu einem Bestand von Fr. 10'000'000.00 für Förderungsmassnahmen verwendet werden.
 
-V. Änderung bisherigen Rechts
-Art. 12
-Aufzuhebende
-Gesetze
+###### Art. 7 Beiträge des Bundes
 
-1 Das Gesetz betreffend die Organisation des kaufmännischen Di1)
-rektoriums vom 20. März 1860 wird aufgehoben.
-2
-Der kaufmännische Direktorialfonds wird liquidiert. Die Aktiven
-gehen zum Verkehrswert unbelastet ins Kantonsvermögen über.
-Der Liquidationserlös wird dem Generationenfonds zugewiesen.
+<sup>1</sup> Der Bund richtet dem Kanton pauschal bemessene Beiträge aus seinem Fonds für Regionalentwicklung aus, welche aufgrund des kantonalen Umsetzungsprogramms in mehrjährigen Programmvereinbarungen festgelegt werden und projektbezogen zu verwenden sind.
 
-Art. 13
-Anzupassende
-Gesetze
+<sup>2</sup> Der Kanton kann über die gemeinsam mit dem Bund finanzierten Vorhaben hinaus auch solche fördern, welche vom Bund aus rechtlichen oder finanziellen Gründen nicht unterstützt werden.
 
-Das Wirtschaftsförderungsgesetz vom 23. November 1998
-wie folgt geändert:
+###### Art. 8 Beteiligung der Leistungsempfänger
 
-2)
+<sup>1</sup> Die Leistungsempfänger haben sich mit eigenen Mitteln an den Kosten der Vorhaben nach Massgabe ihres Nutzens und im Rahmen ihrer Möglichkeiten angemessen zu beteiligen.
 
-wird
+# 4 Zuständigkeiten und Aufgaben
 
-Art. 5 Abs. 2
-Aufgehoben
+###### Art. 9 \* Kantonsrat
 
-4
+<sup>1</sup> Der Kantonsrat bewilligt jährlich mit dem Budget die aus dem Generationenfonds für die Finanzierung der Fördermassnahmen zur Verfügung stehenden Mittel.
 
-Schaffhauser Rechtsbuch 1997
+<sup>2</sup> Sollen mit dem Budget einmalige Fördermassnahmen aus dem Generationenfonds von mehr als Fr. 1'000'000.00 oder wiederkehrende Fördermassnahmen aus dem Generationenfonds von mehr als Fr. 100'000.00 bewilligt werden, so informiert der Regierungsrat den Kantonsrat mit dem Budget über die Trägerschaft, die Grundidee, die Projektkosten, die geplante Umsetzung und die angestrebten Ziele dieser Fördermassnahmen.
 
-Förderung der Regional- und Standortentwicklung
+###### Art. 10 Regierungsrat
 
-900.300
+<sup>1</sup> Der Regierungsrat entscheidet im Rahmen der zur Verfügung stehenden Mittel über die Gewährung von Förderungsmassnahmen aufgrund des von ihm genehmigten kantonalen Umsetzungsprogramms. Er erstattet dem Kantonsrat jährlich Bericht über die verwendeten Mittel, die getroffenen Massnahmen und die erzielten Auswirkungen.
 
-VI. Übergangs- und Schlussbestimmungen
-Art. 14
-Die für Förderungsmassnahmen im Jahre 2008 vor Inkrafttreten Vor Inkrafttreten
-dieses Gesetzes aufgewendeten Mittel sind ebenfalls dem Genera- verwendete
-Mittel
-tionenfonds zu entnehmen.
-Art. 14
+###### Art. 11 \* Geschäftsstelle
 
-bis 6)
+<sup>1</sup> Der Kanton führt eine Geschäftsstelle:
 
-Durch Beschluss des Kantonsrates können dem Generationenfonds für die Elektrifizierung der Bahnlinie Schaffhausen - Erzingen
-(- Basel) Beiträge bis insgesamt 15 Mio. Franken entnommen werden.
-Art. 15
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erfor- Verordnung des
-Regierungsderlichen zusätzlichen Regelungen in einer Verordnung.
-rates
-Art. 16
-1 Dieses Gesetz untersteht dem Referendum.
-Inkrafttreten
-2
-Dieses Gesetz fällt dahin, wenn das Gesetz über eine Jubiläumsausschüttung 2008 der Schaffhauser Kantonalbank vom 19. Mai
-2008 abgelehnt wird.
-3 Der Regierungsrat bestimmt das Inkrafttreten 3).
-4 Dieses Gesetz ist im Amtsblatt zu veröffentlichen 4) und in die kantonale Gesetzessammlung aufzunehmen.
+- a) als Anlauf-, Informations- und Beratungsorgan zwischen Verwaltung und Leistungsempfängern
+- b) zur Administration und Überwachung der Realisierung der geförderten Projekte und Programme sowie zur Kontrolle der Einhaltung der Leistungsvereinbarungen
 
-Fussnoten:
-1) SHR 941.200
-2) SHR 900.100
-3) In Kraft getreten am 1. September 2008 (Amtsblatt 2008, S.
-1210).
-4) Amtsblatt 2008, S. 737.
-5) Fassung gemäss G vom 6. Juni 2011, in Kraft getreten am
-1. November 2011 (Amtsblatt 2011, S. 759, S. 1436).
-6) Eingefügt durch G vom 6. Juni 2011, in Kraft getreten am
-1. November 2011 (Amtsblatt 2011, S. 759, S. 1436).
+<sup>2</sup> Der Regierungsrat kann die Aufgaben gemäss Abs. 1 lit. a mit einem Leistungsauftrag Dritten übertragen.
 
-Schaffhauser Rechtsbuch 1997
+<sup>3</sup> Mit Zustimmung des Regierungsrates darf der Dritte in Ausnahmefällen von der Trägerschaft Aufträge zur Sachbearbeitung oder Leitung von Projekten übernehmen, die ausserhalb der Aufgaben gemäss Abs. 1 lit. a liegen. Solche Tätigkeiten sind aus den für das Vorhaben zur Verfügung stehenden Mitteln zu finanzieren und der Dritte darf nicht selbst Träger des Projektes sein oder dieses in eigenem Namen durchführen.
 
-1/2012
+# 5 Änderung bisherigen Rechts
 
-5
+###### Art. 12 Aufzuhebende Gesetze
 
-900.300
+<sup>1</sup> Das Gesetz betreffend die Organisation des kaufmännischen Direktoriums vom 20. März 1860 wird aufgehoben.
 
-6
+<sup>2</sup> Der kaufmännische Direktorialfonds wird liquidiert. Die Aktiven gehen zum Verkehrswert unbelastet ins Kantonsvermögen über. Der Liquidationserlös wird dem Generationenfonds zugewiesen.
 
-Förderung der Regional- und Standortentwicklung
+###### Art. 13 Anzupassende Gesetze[^1]
 
-Schaffhauser Rechtsbuch 1997
+# 6 Übergangs- und Schlussbestimmungen
+
+###### Art. 14 Vor Inkrafttreten verwendete Mittel
+
+<sup>1</sup> Die für Förderungsmassnahmen im Jahre 2008 vor Inkrafttreten dieses Gesetzes aufgewendeten Mittel sind ebenfalls dem Generationenfonds zu entnehmen.
+
+###### Art. 14<sup>bis</sup> \*
+
+<sup>1</sup> Durch Beschluss des Kantonsrates können dem Generationenfonds für die Elektrifizierung der Bahnlinie Schaffhausen – Erzingen (– Basel) Beiträge bis insgesamt Fr. 15'000'000.00 entnommen werden.
+
+###### Art. 15 Verordnung des Regierungsrates
+
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen zusätzlichen Regelungen in einer Verordnung.
+
+###### Art. 16 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz untersteht dem Referendum.
+
+<sup>2</sup> Dieses Gesetz fällt dahin, wenn das Gesetz über eine Jubiläumsausschüttung 2008 der Schaffhauser Kantonalbank vom 19. Mai 2008 abgelehnt wird.
+
+<sup>3</sup> Der Regierungsrat bestimmt das Inkrafttreten[^2].
+
+<sup>4</sup> Dieses Gesetz ist im Amtsblatt zu veröffentlichen[^3] und in die kantonale Gesetzessammlung aufzunehmen.
+
+Abl. 2008, S. 737, S. 1210
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 19.05.2008 | 01.09.2008 | Erlass | Erstfassung | Abl. 2008, S. 737, S. 1210 |
+| 06.06.2011 | 01.11.2011 | Art. 3 Abs. 2 | geändert | Abl. 2011, S. 759, S. 1436 |
+| 06.06.2011 | 01.11.2011 | Art. 14<sup>bis</sup> | eingefügt | Abl. 2011, S. 759, S. 1436 |
+| 04.09.2017 | 01.01.2018 | Art. 4 Abs. 4 | eingefügt | Abl. 2017, S. 1417, S. 2051 |
+| 04.09.2017 | 01.01.2018 | Art. 9 | totalrevidiert | Abl. 2017, S. 1417, S. 2051 |
+| 04.09.2017 | 01.01.2018 | Art. 11 | totalrevidiert | Abl. 2017, S. 1417, S. 2051 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.05.2008 | 01.09.2008 | Erstfassung | Abl. 2008, S. 737, S. 1210 |
+| Art. 3 Abs. 2 | 06.06.2011 | 01.11.2011 | geändert | Abl. 2011, S. 759, S. 1436 |
+| Art. 4 Abs. 4 | 04.09.2017 | 01.01.2018 | eingefügt | Abl. 2017, S. 1417, S. 2051 |
+| Art. 9 | 04.09.2017 | 01.01.2018 | totalrevidiert | Abl. 2017, S. 1417, S. 2051 |
+| Art. 11 | 04.09.2017 | 01.01.2018 | totalrevidiert | Abl. 2017, S. 1417, S. 2051 |
+| Art. 14<sup>bis</sup> | 06.06.2011 | 01.11.2011 | eingefügt | Abl. 2011, S. 759, S. 1436 |
+
+[^1]: Gegenstandslos.
+[^2]: In Kraft getreten am 1. September 2008 (Amtsblatt 2008, S. 1210).
+[^3]: Amtsblatt 2008, S. 737.
