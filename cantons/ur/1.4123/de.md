@@ -1,169 +1,157 @@
 ---
 jurisdiction: "UR"
 number: "1.4123"
-title: "VERORDNUNG über die Eignungsvoraussetzungen für das Kantons- und Gemeindebürgerrecht"
+title: "Verordnung über die Eignungsvoraussetzungen für das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/90755/de"
+version: "2018-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/1.4123/versions/1002/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18278"
-format: "pdf"
+format: "lexwork"
 ---
 
 1.4123
-VERORDNUNG
-über die Eignungsvoraussetzungen für das Kantonsund Gemeindebürgerrecht
-(vom 26. Oktober 2011 1 ; Stand am 1. April 2012)
+
+Verordnung<br>über die Eignungsvoraussetzungen für das Kantons- und Gemeindebürgerrecht
+
+Vom 01.02.2017 (Stand 01.01.2018)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 5 Absatz 4 des Gesetzes über das Kantons- und Gemeindebürgerrecht 2 sowie Artikel 90 Absatz 2 der Verfassung des Kantons
-Uri 3 ,
+
+gestützt auf Artikel 5 Absatz 4 des Gesetzes über das Kantons- und Gemeindebürgerrecht (RB 1.4121) sowie Artikel 90 Absatz 2 der Verfassung des Kantons Uri (RB 1.1101),
+
 beschliesst:
-1. Abschnitt:
 
-Gegenstand
+# 1 Gegenstand
 
-Artikel 1
-Diese Verordnung führt die für den Erwerb des Kantons- und Gemeindebürgerrechts geltenden Eignungsvoraussetzungen näher aus.
-2. Abschnitt:
+###### Artikel 1
 
-Eignungsvoraussetzungen
+<sup>1</sup> Diese Verordnung führt die für den Erwerb des Kantons- und Gemeindebürgerrechts geltenden Eignungsvoraussetzungen näher aus.
 
-Artikel 2
+# 2 Eignungsvoraussetzungen
 
-Eingliederung
+###### Artikel 2 Vertrautsein mit den Lebensverhältnissen (Art. 5 Bst. b KBüG)
 
-In die kommunalen, kantonalen und schweizerischen Verhältnisse eingegliedert ist die gesuchstellende Person, wenn sie soziale Beziehungen zu
-Schweizerinnen und Schweizern am Arbeitsplatz, in Nachbarschaft, Gemeinde, Ortsteil, Quartier, Kirche oder anderen Institutionen pflegt.
-Artikel 3
+<sup>1</sup> Die Bewerberin oder der Bewerber ist mit den schweizerischen, kantonalen und kommunalen Verhältnissen vertraut, wenn sie oder er namentlich:
 
-Vertrautheit
+- a) über Grundkenntnisse der geografischen, historischen, politischen und gesellschaftlichen Verhältnisse in der Schweiz, im Kanton Uri und in der Gemeinde verfügt
+- b) am sozialen und kulturellen Leben der Gesellschaft in der Schweiz, im Kanton Uri und in der Gemeinde teilnimmt und
+- c) Kontakte zu Schweizerinnen und Schweizern innerhalb des Kantons und der Gemeinde pflegt
 
-Mit den Lebensgewohnheiten, Sitten und Gebräuchen ist insbesondere vertraut, wer am öffentlichen Geschehen interessiert ist, darüber Bescheid
-weiss und sich daran beteiligt.
-Artikel 4
+<sup>2</sup> Die Grundkenntnisse der geografischen, historischen, politischen und gesellschaftlichen Verhältnisse werden mit einem Test nachgewiesen. Die zuständige Direktion[^1] kann den Test zusammen mit den Gemeinden selber durchführen oder die Durchführung an öffentliche oder private Anbieter delegieren. Sie stellt sicher, dass sich die Bewerberin oder der Bewerber mit Hilfe von geeigneten Hilfsmitteln oder Kursen auf den Test vorbereiten kann. Die entsprechenden Kosten gehen zulasten der Bewerberin oder des Bewerbers.
 
-Beachtung der schweizerischen Rechtsordnung
+<sup>3</sup> Vom Test befreit sind Personen, die:
 
-Die schweizerische Rechtsordnung beachtet, wer:
-___________
-1
-2
-3
+- a) während insgesamt mindestens fünf Jahren in der Schweiz den Unterricht auf Volksschulstufe und Sekundarstufe II besucht haben und einen Nachweis für den Unterrichtsbesuch vorlegen können
+- b) zum Zeitpunkt der Gesuchseinreichung unter 16 Jahre alt sind oder
+- c) bei denen aus anderen Gründen die Kenntnis der mit dem Bürgerrecht verbundenen Rechte und Pflichten offenkundig vorhanden ist
 
-AB vom 4. November 2011
-RB 1.4121
-RB 1.1101
+###### Artikel 3 Gefährdung der inneren und äusseren Sicherheit (Art. 5 Bst. c KBüG)
 
-1
+<sup>1</sup> Die Bewerberin oder der Bewerber gefährdet die innere oder äussere Sicherheit der Schweiz, wenn konkrete Anhaltspunkte bestehen für eine Beteiligung, Unterstützung, Förderung oder Anwerbung namentlich in folgenden Bereichen:
 
-1.4123
-a) keine Strafverfahren in der Schweiz oder in anderen Staaten gegen sich
-hängig hat;
-b) in den letzten zehn Jahren die Rechtsordnung der Schweiz sowie des
-jeweiligen Aufenthaltsstaats beachtet hat und
-c) auch über diese zehn Jahre hinaus keine strafbaren Handlungen begangen hat und auch heute noch weder mit einer Strafverfolgung noch einer
-Verurteilung rechnen muss.
-Artikel 5
+- a) Terrorismus
+- b) gewalttätiger Extremismus
+- c) organisierte Kriminalität oder
+- d) verbotener Nachrichtendienst
 
-Kenntnis der mit dem Bürgerrecht verbundenen Rechte
-und Pflichten
-a) Test
+###### Artikel 4 Nichtbeachtung der öffentlichen Sicherheit und Ordnung (Art. 5a Abs. 1 Bst. a KBüG)
 
-1 Die Kenntnis der mit dem Bürgerrecht verbundenen Rechte und Pflichten
+<sup>1</sup> Die Bewerberin oder der Bewerber gilt als nicht erfolgreich integriert, wenn sie oder er die öffentliche Sicherheit und Ordnung dadurch nicht beachtet, dass sie oder er:
 
-wird mit einem staatskundlichen Test nachgewiesen.
-2 Die zuständige Direktion 4 kann den Test zusammen mit den Gemeinden
+- a) gesetzliche Vorschriften und behördliche Verfügungen erheblich oder wiederholt missachtet
+- b) wichtige öffentlich-rechtliche oder privatrechtliche Verpflichtungen mutwillig nicht erfüllt oder
+- c) wenn sie oder er nachweislich Verbrechen oder Vergehen gegen den öffentlichen Frieden, Völkermord, Verbrechen gegen die Menschlichkeit oder Kriegsverbrechen öffentlich billigt oder dafür wirbt
 
-selber durchführen oder die Durchführung an öffentliche oder private Anbieter delegieren.
-3 Die Kosten für den Test gehen zu Lasten der gesuchstellenden Person.
-Artikel 6
+<sup>2</sup> Die Bewerberin oder der Bewerber gilt zudem als nicht erfolgreich integriert, wenn im Strafregister-Informationssystem VOSTRA ein sie betreffender Eintrag mit folgendem Inhalt für die zuständige kantonale Behörde[^2] einsehbar ist:
 
-b) Freistellung vom Test
+- a) eine unbedingte Strafe oder eine teilbedingte Freiheitsstrafe für ein Vergehen oder ein Verbrechen
+- b) eine stationäre Massnahme bei Erwachsenen oder eine geschlossene Unterbringung bei Jugendlichen
+- c) ein Tätigkeitsverbot, ein Kontakt- und Rayonverbot oder eine Landesverweisung
+- d) eine bedingte oder teilbedingte Geldstrafe von mehr als 90 Tagessätzen, eine bedingte Freiheitsstrafe von mehr als drei Monaten, ein bedingter oder teilbedingter Freiheitsentzug von mehr als drei Monaten oder eine bedingte oder teilbedingte gemeinnützige Arbeit von mehr als 360 Stunden als Hauptsanktion
+- e) eine bedingte oder teilbedingte Geldstrafe von höchstens 90 Tagessätzen, eine bedingte Freiheitsstrafe von höchstens drei Monaten, ein bedingter oder teilbedingter Freiheitsentzug von höchstens drei Monaten oder eine bedingte oder teilbedingte gemeinnützige Arbeit von höchstens 360 Stunden als Hauptsanktion, sofern sich die betroffene Person in der Probezeit nicht bewährt hat
 
-Vom staatskundlichen Test befreit sind Personen, die:
-a) während insgesamt mindestens fünf Jahren in der Schweiz den Unterricht auf Volksschulstufe und Sekundarstufe II besucht haben und einen
-Nachweis für den Unterrichtsbesuch vorlegen können;
-b) zum Zeitpunkt der Gesuchseinreichung unter 16 Jahre alt sind oder
-c) bei denen aus anderen Gründen die Kenntnis der mit dem Bürgerrecht
-verbundenen Rechte und Pflichten offenkundig vorhanden ist.
-Artikel 7
+<sup>3</sup> Für ausländische Strafregistereinträge gilt Absatz 2 sinngemäss.
 
-Sprachkenntnisse
-a) Anforderungen
+###### Artikel 5 Respektierung der Werte der Bundesverfassung (Art. 5a Abs. 1 Bst. b KBüG)
 
-1 Die Beurteilung der Sprachkenntnisse erfolgt gestützt auf ein Sprachen-
+<sup>1</sup> Als Werte der Bundesverfassung gelten namentlich folgende Grundprinzipien, Grundrechte und Pflichten:
 
-kompetenzprofil, das sich auf die Sprachniveaus des «Gemeinsamen europäischen Referenzrahmens für Sprachen» (GER) 5 bezieht.
-2 Die gesuchstellende Person muss über mündliche Sprachkenntnisse in
-Deutsch auf der Niveaustufe B1 verfügen.
-3 Die gesuchstellende Person hat die Wahl, ob sie den Nachweis in Standarddeutsch oder Dialekt erbringen will.
+- a) die rechtstaatlichen Prinzipien sowie die freiheitlich demokratische Grundordnung der Schweiz
+- b) die Grundrechte wie die Gleichberechtigung von Mann und Frau, das Recht auf Leben und persönliche Freiheit, die Glaubens- und Gewissensfreiheit sowie die Meinungsfreiheit
+- c) die Pflicht zu Militär- oder zivilem Ersatzdienst und zum Schulbesuch
 
-___________
-4
-5
+###### Artikel 6 Sprachnachweis (Art. 5a Abs. 1 Bst. c KBüG)
 
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-http://www.coe.int/T/DG4/Portfolio/?L=E&M=/main_pages/levels.html
+<sup>1</sup> Die Bewerberin oder der Bewerber muss in deutscher Sprache mündliche Sprachkompetenzen mindestens auf dem Referenzniveau B1 und schriftliche Sprachkompetenzen mindestens auf dem Referenzniveau A2 des in Europa allgemein anerkannten Referenzrahmens für Sprachen nachweisen.
 
-2
+<sup>2</sup> Der Nachweis für die Sprachkompetenzen nach Absatz 1 gilt als erbracht, wenn die Bewerberin oder der Bewerber:
 
-1.4123
-Artikel 8
+- a) die deutsche Sprache als Muttersprache spricht und schreibt
+- b) während mindestens fünf Jahren die obligatorische Schule in deutscher Sprache besucht hat
+- c) eine Ausbildung auf Sekundarstufe II oder Tertiärstufe in deutscher Sprache abgeschlossen hat
+- d) über einen Sprachnachweis verfügt, der die Sprachkompetenzen nach Absatz 1 bescheinigt und der sich auf einen Sprachtest abstützt, der den allgemein anerkannten Qualitätsstandards für Sprachtestverfahren entspricht
 
-b) Nachweis der Sprachkenntnisse
+<sup>3</sup> Die Kosten für den Erwerb des Nachweises nach Absatz 2 Buchstabe d gehen zulasten der Bewerberin oder des Bewerbers.
 
-1 Der
+###### Artikel 7 Teilnahme am Wirtschaftsleben oder am Erwerb von Bildung (Art. 5a Abs. 1 Bst. d KBüG)
 
-Nachweis der ausreichenden Deutschkenntnisse gilt als erbracht,
-wenn die gesuchstellende Person:
-a) deutscher Muttersprache ist;
-b) während insgesamt mindestens fünf Jahren in der Schweiz den Unterricht auf Volksschulstufe und Sekundarstufe II in deutscher Sprache besucht hat und einen Nachweis über den Unterrichtsbesuch vorlegt;
-c) über ein Sprachdiplom verfügt, das deutsche Sprachkenntnisse auf der
-Niveaustufe B1 ausweist oder
-d) die Bestätigung einer vom Regierungsrat anerkannten Stelle 6 vorlegt,
-die belegt, dass sie über deutsche Sprachkenntnisse auf der Niveaustufe B1 verfügt.
-2 Die Kosten für den Erwerb des Nachweises nach Absatz 1 gehen zu Lasten der gesuchstellenden Person.
-Artikel 9
+<sup>1</sup> Die Bewerberin oder der Bewerber nimmt am Wirtschaftsleben teil, wenn sie oder er die Lebenshaltungskosten und Unterhaltsverpflichtungen im Zeitpunkt der Gesuchstellung und der Einbürgerung deckt durch Einkommen, Vermögen oder Leistungen Dritter, auf die ein Rechtsanspruch besteht.
 
-Geordnete finanzielle Verhältnisse
+<sup>2</sup> Die Bewerberin oder der Bewerber nimmt am Erwerb von Bildung teil, wenn sie oder er im Zeitpunkt der Gesuchstellung oder der Einbürgerung in Aus- oder Weiterbildung ist.
 
-Geordnete finanzielle Verhältnisse sind gegeben, wenn:
-a) die Lebenskosten und Unterhaltsverpflichtungen der gesuchstellenden
-Person in angemessenem Umfang durch Einkommen, Vermögen und
-Rechtsansprüche gegen Dritte gedeckt sind;
-b) die gesuchstellende Person in den letzten fünf Jahren vor Einreichung
-des Einbürgerungsgesuchs sowie während des Einbürgerungsverfahrens keine wirtschaftliche Hilfe gemäss Sozialhilfegesetz 7 und keine
-Leistungen der Asylfürsorge bezogen hat;
-c) das Betreibungsregister für die letzten fünf Jahre vor Einreichung des
-Gesuchs sowie während des Einbürgerungsverfahrens keine Einträge
-von Verlustscheinen und keine Einträge von Betreibungen von öffentlichrechtlichen Körperschaften sowie von Versicherungen der obligatorischen Krankenversicherung aufweist und
-d) keine fälligen Steuerforderungen vorhanden sind.
+<sup>3</sup> Das Erfordernis der Teilnahme am Wirtschaftsleben oder am Erwerb von Bildung erfüllt nicht, wer in den fünf Jahren unmittelbar vor der Gesuchstellung oder während des Einbürgerungsverfahrens:
 
-___________
-6
-7
+- a) Sozialhilfe bezieht, ausser die bezogene Sozialhilfe wird vollständig zurückerstattet
+- b) im Betreibungsregister Einträge von Verlustscheinen und von Betreibungen von öffentlich-rechtlichen Körperschaften sowie von Versicherungen der obligatorischen Krankenversicherung aufweist oder
+- c) fällige Steuerforderungen aufweist
 
-Anerkannt sind alle telc-anerkannten Prüfungszentren (AB vom 17. Februar 2012).
-RB 2.3421
+###### Artikel 8 Förderung der Integration der Familienmitglieder (Art. 5a Abs. 1 Bst. e KBüG)
 
-3
+<sup>1</sup> Die Bewerberin oder der Bewerber fördert die Integration der Familienmitglieder, wenn sie oder er diese unterstützt:
 
-1.4123
-3. Abschnitt:
+- a) beim Erwerb von Sprachkompetenzen in deutscher Sprache
+- b) bei der Teilnahme am Wirtschaftsleben oder am Erwerb von Bildung
+- c) bei der Teilnahme am sozialen und kulturellen Leben der Gesellschaft oder
+- d) bei anderen Aktivitäten, die zu ihrer Integration beitragen
 
-Inkrafttreten
+###### Artikel 9 Berücksichtigung der persönlichen Verhältnisse
 
-Artikel 10
-1 Diese Verordnung unterliegt dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt, wann sie in Kraft tritt 8 .
+<sup>1</sup> Die zuständige Behörde berücksichtigt die persönlichen Verhältnisse der Bewerberin oder des Bewerbers angemessen bei der Beurteilung der Kriterien nach den Artikeln 6 und 7. Eine Abweichung von den Kriterien ist möglich, wenn die Bewerberin oder der Bewerber diese nicht oder nur unter erschwerten Bedingungen erfüllen können aufgrund:
 
-Im Namen des Landrats
-Der Landratspräsident: Josef Schuler
-Die Ratssekretärin: Kristin Arnold Thalmann
+- a) einer körperlichen, geistigen oder psychischen Behinderung
+- b) einer schweren oder langandauernden Krankheit
+- c) anderer gewichtiger persönlicher Umstände, namentlich wegen:
+  -  einer ausgeprägten Lern-, Lese- oder Schreibschwäche
+  -  Erwerbsarmut
+  -  der Wahrnehmung von Betreuungsaufgaben
+  -  Sozialalhilfeabhängigkeit, zu der es wegen einer erstmaligen formalen Bildung in der Schweiz kam, sofern die Sozialhilfeabhängigkeit nicht durch persönliches Verhalten herbeigeführt wurde
 
-___________
-8
+# 3 Schlussbestimmungen
 
-Vom Regierungsrat in Kraft gesetzt auf den 1. April 2012 (AB vom 17. Februar 2012).
+###### Artikel 10 Aufhebung bisherigen Rechts
 
-4
+<sup>1</sup> Die Verordnung vom 26. Oktober 2011 über die Eignungsvoraussetzungen für das Kantons- und Gemeindebürgerrecht wird aufgehoben.
+
+###### Artikel 11 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung untersteht dem fakultativen Referendum.
+
+<sup>2</sup> Sie tritt gleichzeitig mit der Änderung des Gesetzes über das Kantons- und Gemeindebürgerrecht in Kraft[^3].
+
+AB 10.02.2017
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 01.02.2017 | 01.01.2018 | Erlass | Erstfassung | AB 10.02.2017 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.02.2017 | 01.01.2018 | Erstfassung | AB 10.02.2017 |
+
+[^1]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^2]: Amt für Justiz; siehe Organisationsreglement (RB 2.3322).
+[^3]: In Kraft gesetzt auf den 1. Januar 2018 (AB vom 9. Juni 2017).
