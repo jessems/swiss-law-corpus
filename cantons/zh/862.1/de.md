@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "862.1"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2011-07-01"
-source: "https://zh.odat.ch/cc/862.1-073.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/862.1-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22539"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -117,9 +117,9 @@ Der Direktion obliegt die Geschäftsführung der Anstalt. Sie vollzieht die Besc
 
 ###### § 9a[^4] Weitergabe von Daten
 
-<sup>1</sup> Die Anstalt erhält von den Gemeinden, den Grundbuch- und Vermessungsämtern sowie den kantonalen Amtsstellen diejenigen Personen-, Eigentums-, Grundstücks- und Vermessungsdaten, welche sie für die Erfüllung ihrer gesetzlichen Aufgaben benötigt.
+<sup>1</sup> Die Anstalt erhält von den Gemeinden, den Grundbuchämtern und Nachführungsstellen der amtlichen Vermessung[^5] sowie den kantonalen Amtsstellen diejenigen Personen-, Eigentums-, Grundstücks- und Vermessungsdaten, welche sie für die Erfüllung ihrer gesetzlichen Aufgaben benötigt.
 
-<sup>2</sup> Die Anstalt teilt den Gemeinden, den Grundbuch- und Vermessungsämtern sowie den kantonalen Amtsstellen diejenigen Daten mit, welche diese für die Erfüllung ihrer gesetzlichen Aufgaben benötigen.
+<sup>2</sup> Die Anstalt teilt den Gemeinden, den Grundbuchämtern und Nachführungsstellen der amtlichen Vermessung[^5] sowie den kantonalen Amtsstellen diejenigen Daten mit, welche diese für die Erfüllung ihrer gesetzlichen Aufgaben benötigen.
 
 # III. Versicherungspflicht
 
@@ -263,9 +263,9 @@ Die Gebäudeschätzungen werden durch Kreisschätzer vorgenommen.
 
 Die Kreisschätzer erstellen über die Schätzung ein Protokoll.
 
-###### § 31[^1] Mitteilung des Schätzungsergebnisses
+###### § 31[^5] Mitteilung des Schätzungsergebnisses
 
-Die Anstalt eröffnet dem Versicherten das Ergebnis der Schätzung schriftlich und teilt es dem Gemeinderat und dem Grundbuchamt schriftlich mit.
+Die Anstalt eröffnet dem Versicherten das Ergebnis der Schätzung schriftlich und teilt es der Gemeinde und dem Grundbuchamt schriftlich oder in elektronischer Form mit.
 
 ###### § 32 Schätzungskosten
 
@@ -413,7 +413,7 @@ Bei Total- und Teilschäden ist der Schaden nach dem Verhältnis des tatsächlic
 
 <sup>1</sup> Kleinere Schäden werden von einem Kreisschätzer, mittlere Schäden von einem Kreisschätzer und dem Statthalter und grosse Schäden von der Schätzungskommission abgeschätzt, die aus dem Statthalter als Obmann und zwei Kreisschätzern besteht.
 
-<sup>2</sup> ...[^5]
+<sup>2</sup> ...[^6]
 
 ###### § 55 Abschätzungsbericht
 
@@ -515,7 +515,7 @@ Die Entschädigung wird nach dem Verschulden des Versicherten gekürzt, wenn
 
 <sup>2</sup> Die Leistungen der Anstalt an die Grundpfandgläubiger sind hier vom Versicherten zurückzuerstatten, soweit ihm kein Anspruch auf Schadenvergütung zusteht.
 
-<sup>3</sup> Die Rechte der Grundpfandgläubiger nach Art. 822 ZGB[^6] bleiben vorbehalten.
+<sup>3</sup> Die Rechte der Grundpfandgläubiger nach Art. 822 ZGB[^7] bleiben vorbehalten.
 
 ###### § 72 Rückgriff
 
@@ -535,11 +535,11 @@ Im Strafverfahren gegen den Verursacher des Schadens hat die Anstalt die Stellun
 
 # IX. Rechtsschutz
 
-###### § 75[^7]
+###### § 75[^8]
 
-###### § 76[^8] Versicherungsbereich
+###### § 76[^9] Versicherungsbereich
 
-Gegen Anordnungen der Anstalt im Versicherungsbereich kann Rekurs beim Baurekursgericht[^9] erhoben werden.
+Gegen Anordnungen der Anstalt im Versicherungsbereich kann Rekurs beim Baurekursgericht[^10] erhoben werden.
 
 ###### § 77[^1] Personalrecht; administrative Belange
 
@@ -547,17 +547,17 @@ Gegen Anordnungen der Anstalt im Versicherungsbereich kann Rekurs beim Baurekurs
 
 <sup>2</sup> Anordnungen des Verwaltungsrates können mit Beschwerde beim Verwaltungsgericht angefochten werden.
 
-###### § 78[^5]
+###### § 78[^6]
 
 # X. Schluss- und Übergangsbestimmungen
 
-###### § 79[^10] Vollzugsverordnung
+###### § 79[^11] Vollzugsverordnung
 
 ###### § 80 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Durch dieses Gesetz werden die §§ 1–20, 21 Abs. 2, 22–30, 33–39, 42–61 und 75–76 des Gesetzes über die Gebäudeversicherung vom 28. Januar 1934 mit den seitherigen Änderungen aufgehoben.
 
-<sup>2</sup> Die §§ 31, 32, 40 und 41 werden auf einen vom Regierungsrat zu bestimmenden Zeitpunkt aufgehoben.[^11]
+<sup>2</sup> Die §§ 31, 32, 40 und 41 werden auf einen vom Regierungsrat zu bestimmenden Zeitpunkt aufgehoben.[^12]
 
 ###### § 81 Änderung bisherigen Rechts
 
@@ -577,21 +577,22 @@ Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wir
 
 ###### § 83 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^12].
+<sup>1</sup> Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^13].
 
-<sup>2</sup> Der Regierungsrat ist ermächtigt, die §§ 31 und 46 gesondert auf einen späteren Zeitpunkt in Kraft zu setzen[^13].
+<sup>2</sup> Der Regierungsrat ist ermächtigt, die §§ 31 und 46 gesondert auf einen späteren Zeitpunkt in Kraft zu setzen[^14].
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^2]: OS 45, 418 und GS VI, 655.
 [^3]: Fassung gemäss G vom 7. Februar 1999 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
 [^4]: Eingefügt durch G vom 7. Februar 1999 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
-[^5]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^6]: SR 210.
-[^7]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2011.
-[^8]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2011.
-[^9]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Juli 2011.
-[^10]: Aufgehoben durch G vom 7. Februar 1999 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
-[^11]: Aufgehoben seit 1. Januar 1982 (OS 48, 252).
-[^12]: In Kraft seit 1. Januar 1976, mit Ausnahme der §§ 31 und 46.
-[^13]: In Kraft seit 1. Januar 1982 (OS 48, 252).
-[^14]: LS 175.2.
+[^5]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
+[^6]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^7]: SR 210.
+[^8]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2011.
+[^9]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2011.
+[^10]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Juli 2011.
+[^11]: Aufgehoben durch G vom 7. Februar 1999 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
+[^12]: Aufgehoben seit 1. Januar 1982 (OS 48, 252).
+[^13]: In Kraft seit 1. Januar 1976, mit Ausnahme der §§ 31 und 46.
+[^14]: In Kraft seit 1. Januar 1982 (OS 48, 252).
+[^15]: LS 175.2.
