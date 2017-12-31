@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/49387/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/49396/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch 1) *
 (EGzZGB)
-Vom 12. Juni 1994 (Stand 1. Januar 2017)
+Vom 12. Juni 1994 (Stand 1. Januar 2018)
 
 Vom Volke angenommen am 12. Juni 19942)
 
@@ -1053,6 +1053,18 @@ Die Kosten für Massnahmen sind von der betroffenen Person oder den Inhabern
 der elterlichen Sorge zu tragen, soweit nicht Dritte zahlungspflichtig sind.
 2
 Subsidiär sind sie vom Gemeinwesen zu tragen, welches für die öffentlich-rechtliche Unterstützung zuständig ist. Die entsprechenden Bestimmungen sind anwendbar.
+Art. 63b *
+Kosten im Zusammenhang mit medizinischen Massnahmen
+1
+Die Kosten im Zusammenhang mit medizinischen Massnahmen, die im Verfahren
+der fürsorgerischen Unterbringung anfallen und nicht Teil der Gerichtsverfahrenskosten sind oder von den Krankenversicherern getragen werden, sind von der Person
+zu tragen, auf die sich das Verfahren bezieht.
+2
+Uneinbringliche Kosten sind von der Wohnsitzgemeinde zu tragen.
+
+20
+
+210.100
 Art. 64
 
 4. Archivierung
@@ -1062,10 +1074,6 @@ Die Akten werden von der Kindes- und Erwachsenenschutzbehörde beziehungsweise b
 2
 Die Beistände sind verpflichtet, sämtliche Akten nach Ende der Vormundschaft
 oder Beistandschaft der Kindes- und Erwachsenenschutzbehörde geordnet zu übergeben.
-
-20
-
-210.100
 Art. 64a
 b) Akteneinsicht
 1
@@ -1104,7 +1112,12 @@ Hinterlässt der Erblasser keine Erben (Art. 466), fällt die Erbschaft:
 1.
 je zur Hälfte an die Wohn- und an die Heimatgemeinde, wenn der Erblasser
 im Kanton heimatberechtigt und wohnhaft war;
+
+21
+
+210.100
 2.
+
 ganz an die Heimatgemeinde, wenn der Erblasser im Kanton heimatberechtigt, aber im Ausland wohnhaft war;
 3.
 zur Hälfte an die Wohngemeinde und zur Hälfte an den Kanton, wenn der
@@ -1114,10 +1127,6 @@ War der Erblasser Bürger mehrerer bündnerischer Gemeinden, ist der Anteil, der
 auf die Heimatgemeinde entfällt, zwischen ihnen zu teilen.
 3
 Die Erbschaft ist zu gemeinnützigen Zwecken zu verwenden.
-
-21
-
-210.100
 Art. 68
 2. Rechnungsruf
 1
@@ -1153,6 +1162,10 @@ oder an eine von ihm bevollmächtigte Person herausgegeben werden. Die Herausgab
 2
 Erbverträge werden den Vertragsparteien nur ausgehändigt, wenn eine schriftliche
 Übereinkunft gemäss Artikel 513 Absatz 1 hinterlegt wird oder sämtliche Vertragsparteien es verlangen.
+
+22
+
+210.100
 Art. 72 *
 4. Eröffnung
 1
@@ -1160,10 +1173,6 @@ Wer Kenntnis von einer letztwilligen Verfügung oder einem Erbvertrag hat, ist v
 weiterzuleiten, sobald er vom Tod des Erblassers Kenntnis erhalten hat. *
 2
 Ist der Erblasser gestorben, sind die bekannten Erben zur Eröffnung der letztwilligen Verfügung oder des Erbvertrages vor das Regionalgericht zu laden. Die Eröffnung ist im Register vorzumerken. *
-
-22
-
-210.100
 Art. 73
 
 III. Örtliche Zuständigkeit zur Entgegennahme mündlicher Verfügungen
@@ -1200,14 +1209,14 @@ Art. 75
 Das Sicherungsinventar (Art. 553) wird vom Einzelrichter am Regionalgericht, einem Aktuar des Regionalgerichts oder einem durch den Einzelrichter am Regional gericht bezeichneten Notar aufgenommen. *
 2
 Das Inventar soll in einem möglichst vollständigen Verzeichnis die Vermögenswerte und die Schulden des Erblassers enthalten sowie die Bücher und Urkunden aufführen, die Aufschluss über die Erbschaft geben können.
-3
-Die Aktiven und Passiven können geschätzt werden, wobei Sachverständige beigezogen werden können.
-4
-Die im Sicherungsinventar enthaltenen Angaben sind für die Erbteilung nicht endgültig.
-
 23
 
 210.100
+3
+
+Die Aktiven und Passiven können geschätzt werden, wobei Sachverständige beigezogen werden können.
+4
+Die im Sicherungsinventar enthaltenen Angaben sind für die Erbteilung nicht endgültig.
 Art. 76
 
 II. Öffentliches Inventar
@@ -1243,6 +1252,10 @@ des Geschäftes der Erbschaft zum Nachteil gereichen könnte.
 2
 Bewilligt der Einzelrichter am Regionalgericht die Fortsetzung des Geschäftes des
 Erblassers durch einen Miterben, so entscheidet er auch über allfällige Sicherstellungsbegehren der Miterben. *
+
+24
+
+210.100
 Art. 80
 5. Rechnungsruf
 1
@@ -1253,11 +1266,7 @@ Die Frist zur Anmeldung der Forderungen ist auf mindestens einen Monat, vom
 Tage der ersten Publikation im Kantonsamtsblatt an gerechnet, anzusetzen. Die
 Gläubiger sind in der Auskündung auf die Folgen der Nichtanmeldung aufmerksam
 zu machen.
-24
-
-210.100
 3
-
 Jedem Gläubiger ist auf Verlangen und auf Kosten der Erbschaft eine Bescheinigung über die erfolgte Anmeldung auszuhändigen.
 Art. 81 *
 6. Abschluss des Inventars und Frist für die Erklärung der Erben
@@ -1286,27 +1295,25 @@ Können sich die Erben über den Anrechnungswert von Grundstücken in Sinne von
 Artikel 618 nicht einigen, ist der Einzelrichter am Regionalgericht für die Ernennung der Sachverständigen zuständig; er beauftragt in der Regel die amtliche Schätzungskommission. *
 2
 Der Weiterzug richtet sich nach der Zivilprozessordnung 2). *
+
+1)
+2)
+
+BR 219.300
+SR 272
+
+25
+
+210.100
 Art. 85
 II. Erbteilungsklage
 1
 Nach Abschluss des Schriftenwechsels trifft der Gerichtspräsident die notwendigen
 Anordnungen, um den Sachverhalt abzuklären.
 2
-Er kann insbesondere die Parteien zu weiteren schriftlichen oder mündlichen Vernehmlassungen über bestimmte Fragen anhalten und einer Partei den Beweis für bestimmte, von ihr aufgestellte Behauptungen auferlegen, soweit das Zivilgesetzbuch 3)
+Er kann insbesondere die Parteien zu weiteren schriftlichen oder mündlichen Vernehmlassungen über bestimmte Fragen anhalten und einer Partei den Beweis für bestimmte, von ihr aufgestellte Behauptungen auferlegen, soweit das Zivilgesetzbuch 1)
 nicht abweichende Vorschriften über die Beweislastverteilung enthält.
-1)
-2)
-3)
-
-BR 219.300
-SR 272
-SR 210
-
-25
-
-210.100
 3
-
 Das Gericht kann auf Antrag oder von Amtes wegen weitere Beweiserhebungen
 anordnen.
 4
@@ -1350,6 +1357,13 @@ sind;
 4.
 Fasslager, Gestelle und dergleichen sowie die Löschgeräte.
 
+1)
+
+26
+
+SR 210
+
+210.100
 2.4.2. Zerstückelungsverbot
 Art. 88
 I. Grösse der Parzelle
@@ -1357,12 +1371,7 @@ I. Grösse der Parzelle
 Die Zerstückelung von Waldgrundstücken in kleinere Parzellen als 50 Aren und
 von anderen Grundstücken, soweit das Bundesrecht keine andere Regelung vorsieht,
 in kleinere Parzellen als 12 Aren ist unzulässig.
-
-26
-
-210.100
 2
-
 Hof- und Bauplätze, Gärten, Baum- und Pflanzgärten sowie Weinberge fallen, soweit das Bundesrecht keine anderen Regelungen vorsieht, nicht unter dieses Zerstückelungsverbot.
 3
 Im Güterzusammenlegungsverfahren zugeteilte Grundstücke dürfen nicht wieder
@@ -1403,6 +1412,13 @@ Art. 95 *
 
 …
 
+1)
+
+Nunmehr Departement für Volkswirtschaft und Soziales
+
+27
+
+210.100
 Art. 96
 
 VIII. Pflanzen
@@ -1416,16 +1432,7 @@ Nussbäume;
 4 m für hochstämmige Obstbäume mit Ausnahme der Nussbäume;
 3.
 2 m für Zwergobstbäume, Zwetschgen- und Pflaumenbäume und dergleichen;
-
-1)
-
-Nunmehr Departement für Volkswirtschaft und Soziales
-
-27
-
-210.100
 4.
-
 0,50 m für kleinere Gartenbäume und Sträucher, die auf eine Höhe von 3 m
 zurückgeschnitten werden; der Nachbar kann verlangen, dass sie alljährlich im
 Herbst in dieser Weise beschnitten werden; dieser Anspruch unterliegt keiner
@@ -1461,14 +1468,15 @@ Baut der Nachbar unter Mitbenutzung der Brandmauern, hat er sich in sie durch
 Leistung eines Beitrages einzukaufen. Dieser beträgt in der Regel die Hälfte der Er stellungskosten, kann aber bei geringerer Beanspruchung der Mauer entsprechend
 reduziert werden. Die Mauer geht dadurch ins Miteigentum der beiden Nachbarn
 über.
-4
-Schon bestehende Brandmauern kann der Nachbar für seinen Bau mitbenutzen,
-wenn sie an der Grenze stehen. Ausser dem Beitrag an die Erstellungskosten hat er
-die Hälfte des Wertes des Bodenstreifens, auf dem die Mauer steht, zu bezahlen, wo durch er Miteigentümer der Mauer wird.
 
 28
 
 210.100
+4
+
+Schon bestehende Brandmauern kann der Nachbar für seinen Bau mitbenutzen,
+wenn sie an der Grenze stehen. Ausser dem Beitrag an die Erstellungskosten hat er
+die Hälfte des Wertes des Bodenstreifens, auf dem die Mauer steht, zu bezahlen, wo durch er Miteigentümer der Mauer wird.
 Art. 99
 2. Bauliche Veränderungen und Unterhalt
 1
@@ -1505,19 +1513,17 @@ Einkauf verlangt werden. Artikel 98 Absätze 3 bzw. 4 dieses Gesetzes ist sinnge
 Für gemeinschaftliche Stützmauern gelten mit Bezug auf die Unterhaltspflicht und
 bauliche Veränderungen die gleichen Grundsätze wie für die Brandmauern (Art. 99
 dieses Gesetzes).
-Art. 101
-1
-…*
-2
-…*
-
-XI. Einfriedung
 
 29
 
 210.100
+Art. 101
+XI. Einfriedung
+1
+…*
+2
+…*
 3
-
 Einfriedungen sowie Bäume auf der Grenze zweier Grundstücke sind im Zweifel
 als Miteigentum der beiden Grundeigentümer anzusehen.
 4
@@ -1560,7 +1566,6 @@ Frist nicht ein, hat der Gemeindevorstand die erforderlichen Massnahmen zur Aus�
 6
 Wer das Tret- und Streckrecht unter Verletzung der Bestimmungen dieses Artikels
 ausübt, hat den verursachten Schaden zu ersetzen.
-
 30
 
 210.100
@@ -1749,11 +1754,10 @@ Bedarf bis zu 100 Minutenlitern, für den häuslichen und gewerblichen Bedarf bi
 3
 Vorbehalten bleiben die Vorschriften über den Gewässerschutz.
 
-2.4.7. Dienstbarkeiten an Grundstücken und Gemeinatzung
-
 34
 
 210.100
+2.4.7. Dienstbarkeiten an Grundstücken und Gemeinatzung
 Art. 122
 
 I. Weidrechte
@@ -1793,23 +1797,21 @@ Berechtigten diesem den entsprechenden Wertbetrag zahlt oder ihm einen Teil des
 belasteten Waldes zu Eigentum abtritt.
 2
 Die Bestimmungen der Forstgesetzgebung sind vorbehalten. 2)
-Art. 127
-III. Waldstreuerecht
-1
-Waldstreueberechtigungen dürfen nur im Rahmen der forstpolizeilichen Vorschriften ausgeübt werden.3)
+
 1)
 2)
-3)
 
-Siehe Art. 21 Waldgesetz, BR 920.100 und Art. 17 GVV z KaWG, BR 920.110
 Siehe Art. 21 Waldgesetz, BR 920.100 und Art. 17 GVV z KaWG, BR 920.110
 Siehe Art. 21 Waldgesetz, BR 920.100 und Art. 17 GVV z KaWG, BR 920.110
 
 35
 
 210.100
+Art. 127
+III. Waldstreuerecht
+1
+Waldstreueberechtigungen dürfen nur im Rahmen der forstpolizeilichen Vorschriften ausgeübt werden.1)
 2
-
 Für die Ablösung dieser Berechtigung ist Artikel 126 dieses Gesetzes sinngemäss
 anwendbar.
 Art. 128
@@ -1837,7 +1839,17 @@ Bodens gehört, beschlossen werden. *
 Art. 129
 I. Einseitige Ablösung
 1
-Die Vorschriften des ZGB1) betreffend die einseitige Ablösung von Grundpfandrechten (Art. 828 und 829) sind anwendbar.
+Die Vorschriften des ZGB2) betreffend die einseitige Ablösung von Grundpfandrechten (Art. 828 und 829) sind anwendbar.
+
+1)
+2)
+
+36
+
+Siehe Art. 21 Waldgesetz, BR 920.100 und Art. 17 GVV z KaWG, BR 920.110
+SR 210
+
+210.100
 Art. 130
 
 II. Gesetzliches Pfandrecht
@@ -1848,13 +1860,6 @@ des betroffenen Grundstückes nur, wenn das kantonale Recht es vorsieht. Das Pfa
 2
 Pfandrechte, die allen anderen vorgehen, haben unter sich den gleichen Rang. Die
 übrigen gesetzlichen Pfandrechte erhalten den Rang nach Massgabe ihrer Entstehung. *
-1)
-
-36
-
-SR 210
-
-210.100
 Art. 131
 2. Die einzelnen Pfandrechte
 1
@@ -1885,14 +1890,6 @@ den Fristenlauf nicht.
 3
 Geht die Forderung durch Tilgung, Verjährung, Erlass oder auf andere Weise unter,
 erlischt in jedem Falle auch das Pfandrecht.
-4
-Pfandrechte, die noch nicht eingetragen sind, verwirken nach Ablauf von fünf
-Jahren seit Ende des Kalenderjahres, in welchem der forderungsbegründende Tatbestand eingetreten ist.
-Art. 133
-4. Verfahren
-1
-Wer ein gesetzliches Pfandrecht geltend macht oder dessen Erlöschen durch Eintragung in das Grundbuch hindern will, hat eine anfechtbare Pfandrechtsverfügung zu
-erlassen.
 
 1)
 2)
@@ -1903,8 +1900,16 @@ BR 915.100
 37
 
 210.100
-2
+4
 
+Pfandrechte, die noch nicht eingetragen sind, verwirken nach Ablauf von fünf
+Jahren seit Ende des Kalenderjahres, in welchem der forderungsbegründende Tatbestand eingetreten ist.
+Art. 133
+4. Verfahren
+1
+Wer ein gesetzliches Pfandrecht geltend macht oder dessen Erlöschen durch Eintragung in das Grundbuch hindern will, hat eine anfechtbare Pfandrechtsverfügung zu
+erlassen.
+2
 Diese ist kurz zu begründen und hat insbesondere den Pfandeigentümer, den Pfandgegenstand, die pfandgesicherte Forderung samt Zinsen und Kosten, den Schuldner
 der öffentlichen Forderung, die Berechnungsgrundlagen der Forderung zu bezeichnen und eine Rechtsmittelbelehrung zu enthalten; gegebenenfalls ist die Eintragung
 in das Grundbuch anzuordnen.
@@ -1934,16 +1939,6 @@ Der Grosse Rat ist zuständig zum Erlass einer Verordnung über die Viehverpfän
 2
 Die Regierung ist zuständig zum Erlass einer Verordnung über die Ausübung des
 Pfandleihe- und Trödlergewerbes. 2)
-
-2.4.10. Grundbuch
-Art. 137 *
-
-I. Allgemeine Bestimmungen
-1. Grundbuchkreise
-1
-Jede Gemeinde bildet einen Grundbuchkreis.
-2
-Die Regierung kann mehrere Gemeinden zu einem Grundbuchkreis vereinigen.
 1)
 2)
 
@@ -1953,10 +1948,17 @@ BR 219.400
 Noch nicht erlassen
 
 210.100
+2.4.10. Grundbuch
+Art. 137 *
+
+I. Allgemeine Bestimmungen
+1. Grundbuchkreise
+1
+Jede Gemeinde bildet einen Grundbuchkreis.
+2
+Die Regierung kann mehrere Gemeinden zu einem Grundbuchkreis vereinigen.
 3
-
 Die Entscheide der Regierung sind endgültig.
-
 Art. 138 *
 2. Aufsicht
 1
@@ -1998,6 +2000,14 @@ oder auf Gesuch in den Ausstand.
 Befinden sich die Grundbuchverwalter und die Stellvertreter gleichzeitig im Ausstand, bezeichnet die Aufsichtsstelle eine ausserordentliche Stellvertretung.
 4
 Bei Streitigkeiten über den Ausstand entscheidet die Aufsichtsstelle.
+
+1)
+
+BR 210.300
+
+39
+
+210.100
 Art. 142 *
 
 6. Rechtsmittel
@@ -2005,16 +2015,6 @@ a) Verfahrensrecht
 1
 Vorbehältlich anderslautender Bestimmungen gilt für das Rechtsmittelverfahren
 das Gesetz über die Verwaltungsrechtspflege 2).
-
-1)
-2)
-
-BR 210.300
-BR 370.100
-
-39
-
-210.100
 Art. 143 *
 b) Anfechtung von Verfügungen des Grundbuchamts
 1
@@ -2046,6 +2046,14 @@ Art. 145a * 2. Öffentlich-rechtliche Eigentumsbeschränkungen
 1
 Die für ein bestimmtes Grundstück verfügten Eigentumsbeschränkungen des öffentlichen kantonalen und kommunalen Rechts, die dem Eigentümer eine dauerhafte
 Nutzungs- und Verfügungsbeschränkung oder eine grundstückbezogene Pflicht auferlegen, sind im Grundbuch anzumerken.
+
+2)
+
+40
+
+BR 370.100
+
+210.100
 Art. 145b * 3. Aufbewahrungspflicht
 1
 Die Akten des Papier-Grundbuchs sind in zweckmässiger und geeigneter Weise
@@ -2055,11 +2063,7 @@ Die Hauptbuchblätter und Belege sind elektronisch einzulesen und zu sichern.
 Art. 145c * 4. Öffentliches Bereinigungsverfahren
 1
 Die Aufsichtsstelle ordnet auf Antrag des Grundbuchamts das öffentliche Bereinigungsverfahren an und bezeichnet das betroffene Gebiet.
-40
-
-210.100
 2
-
 Das Grundbuchamt überprüft mit den Beteiligten die Dienstbarkeiten sowie die
 Vor- und Anmerkungen auf ihre aktuelle rechtliche und tatsächliche Bedeutung und
 erstellt für jedes Grundstück ein Verzeichnis über die bereinigten oder unverändert
@@ -2093,7 +2097,12 @@ in die Protokolle betreffend ihre Grundstücke verlangen.
 Art. 146c * 4. Veröffentlichung der Daten im Internet
 1
 Der Kanton publiziert die ohne Interessennachweis einsehbaren Daten des Hauptbuchs im Internet.
+
+41
+
+210.100
 2
+
 Es dürfen nur grundstücksbezogene und bis maximal fünf Abfragen pro Tag erfol gen. Die Zugriffe werden automatisch protokolliert und die Protokolle während eines Jahres aufbewahrt.
 3
 Grundeigentümer können bei der Fachstelle auf schriftliches Gesuch hin Einsicht
@@ -2101,10 +2110,6 @@ in die Protokolle betreffend ihre Grundstücke verlangen.
 4
 Die Fachstelle prüft regelmässig die Zugriffsstatistik und ergreift Massnahmen bei
 Missbrauch.
-
-41
-
-210.100
 Art. 146d * 5. Elektronischer Geschäftsverkehr
 1
 Der elektronische Geschäftsverkehr für die Grundbuchämter ist zugelassen.
@@ -2143,7 +2148,12 @@ Das Grundbuchamt erlässt einen Aufruf zur Anmeldung der Eintragung, Änderung
 oder Löschung von Rechten und bereinigt diese. Erfolgt die Grundbucheinführung
 gestützt auf den Eigentumserwerb aus einer Güterzusammenlegung, kann auf den
 Aufruf und die nochmalige Bereinigung der Rechte verzichtet werden.
+
+42
+
+210.100
 3
+
 Das Grundbuchamt publiziert nach Abschluss der Bereinigungsarbeiten die Fertigstellung des Grundbuchs.
 4
 Streitige Fälle werden einer Einigungskommission unterbreitet. Diese beantragt bei
@@ -2152,11 +2162,7 @@ Art. 147c * 4. Verifikation, Inkraftsetzung
 1
 Das Grundbuchamt teilt die Fertigstellung der Grundbuchanlage der Fachstelle mit,
 welche die Richtigkeit prüft.
-42
-
-210.100
 2
-
 Auf Antrag der Fachstelle setzt die Aufsichtsstelle das eidgenössische Grundbuch
 in Kraft.
 3
@@ -2186,16 +2192,17 @@ durch Vertrag beziehungsweise Verzicht der Beteiligten;
 3.
 durch unverschuldeten Untergang der für das Fideikommiss angewiesenen
 Gegenstände;
+43
+
+210.100
 4.
+
 durch die Unfähigkeit des Stiftungsinhabers beziehungsweise seines Nachlasses, den verbrauchten Wert des Fideikommisses zu ersetzen.
 2
 Erlischt das Fideikommiss durch Aussterben des berechtigten Stammes, fällt es,
 abweichende Bestimmungen der Stiftungsurkunde vorbehalten, den Intestaterben
 des Stifters nach den Grundsätzen der gesetzlichen Erbfolge anheim.
 
-43
-
-210.100
 3.1.2. Familienrecht
 Art. 150
 
@@ -2229,14 +2236,15 @@ Lebt ein überlebender Ehegatte mit den gemeinsamen Kindern nach Inkrafttreten
 des neuen Eherechtes vom 5. Oktober 1984 unter einer fortgesetzten Gütergemeinschaft, können die Gläubiger, die bei der Betreibung auf Pfändung gegen den Ehegatten oder gegen eines der Kinder zu Verlust gekommen sind, beim Einzelrichter
 am Regionalgericht die Aufhebung der Gütergemeinschaft verlangen. Wird diese
 Aufhebung von den Gläubigern eines Kindes gefordert, können die übrigen Beteiligten verlangen, dass es ausscheide. *
+
+44
+
+210.100
 Art. 153a * II. Berufsbeistandschaften
 1
 Die Berufsbeistandschaften können von einem Regionalverband bis zwei Jahre
 nach Inkrafttreten der Einteilung des Kantons in Regionen betrieben werden. *
 
-44
-
-210.100
 3.1.3. Sachenrecht
 Art. 154
 I. Gesetzliches Pfandrecht
@@ -2277,18 +2285,16 @@ Art. 159
 1
 Die Regierung erlässt die notwendigen Ausführungsbestimmungen.
 
+45
+
+210.100
 3.1.4. Verfahrensrecht
 Art. 160
 I. Anwendbares Recht
 1
 Die Bestimmungen dieses Gesetzes finden auch auf Verfahren Anwendung, die im
 Zeitpunkt des Inkrafttretens rechtshängig sind.
-
-45
-
-210.100
 2
-
 Dabei gelten folgende Ausnahmen und Einschränkungen:
 1.
 die Zuständigkeit der Instanz, bei welcher ein Verfahren im Zeitpunkt des Inkrafttretens rechtshängig ist, beurteilt sich nach bisherigem Recht;
@@ -2320,28 +2326,29 @@ das EGzZGB vom 5. März 19442), aufgehoben.
 2
 Verweisen geltende Erlasse auf Bestimmungen, welche durch dieses Gesetz aufge hoben werden, finden die entsprechenden Bestimmungen dieses Gesetzes oder der
 mit ihm erlassenen Verordnungen Anwendung.
-Art. 163 *
-III. Änderung von Erlassen
-1
-Die Änderung von Gesetzen wird im Anhang3) geregelt.
 
 1)
 2)
-3)
 
 46
 
 Mit RB vom 27. Juni 1994 auf den 1. Oktober 1994 in Kraft gesetzt.
 aRB 222; Änderungen (AGS) gemäss Sachwortregister BR
-Der Anhang ist nicht im BR enthalten, siehe KA 2011, S. 4295 ff.
 
 210.100
+Art. 163 *
+III. Änderung von Erlassen
+1
+Die Änderung von Gesetzen wird im Anhang3) geregelt.
 2
-
 Soweit grossrätliche Verordnungen, die den Vorgaben von Artikel 32 Absatz 1
 Kantonsverfassung nicht entsprechen, nicht im Einklang mit der Teilrevision des
 Schweizerischen Zivilgesetzbuches vom 19. Dezember 2008 (Erwachsenenschutz,
 Personenrecht, Kindesrecht) stehen, kann der Grosse Rat sie durch Verordnung anpassen.
+
+3)
+
+Der Anhang ist nicht im BR enthalten, siehe KA 2011, S. 4295 ff.
 
 47
 
@@ -2970,6 +2977,7 @@ Beschluss
 20.10.2015
 20.10.2015
 20.10.2015
+02.09.2016
 
 50
 
@@ -3012,6 +3020,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
 
 Element
 Art. 147d
@@ -3052,6 +3061,7 @@ Art. 151 Abs. 1
 Art. 152 Abs. 1
 Art. 153 Abs. 1
 Art. 153a Abs. 1
+Art. 63b
 
 Änderung
 eingefügt
@@ -3092,6 +3102,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 AGS Fundstelle
 2015-005
@@ -3128,6 +3139,7 @@ AGS Fundstelle
 2016-001
 2016-001
 2016-001
+2017-023
 
 210.100
 
@@ -3436,6 +3448,7 @@ Art. 38 Abs. 1, c)
 Art. 38 Abs. 1, d)
 Art. 38 Abs. 1, e)
 Art. 51 Abs. 1, b)
+Art. 63b
 Art. 69
 Art. 70 Abs. 1
 Art. 72
@@ -3489,7 +3502,6 @@ Art. 130 Abs. 2
 Art. 131 Abs. 1, 2.
 Art. 131 Abs. 2, 1.
 Art. 131 Abs. 2, 2.
-Art. 132 Abs. 1
 
 52
 
@@ -3506,6 +3518,7 @@ Beschluss
 13.01.2015
 13.01.2015
 13.01.2015
+02.09.2016
 16.06.2010
 16.06.2010
 16.06.2010
@@ -3559,7 +3572,6 @@ Beschluss
 06.12.2004
 26.11.2000
 06.12.2004
-15.06.2010
 
 Inkrafttreten
 01.07.2007
@@ -3574,6 +3586,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2018
 01.01.2011
 01.01.2011
 01.01.2011
@@ -3627,7 +3640,6 @@ Inkrafttreten
 01.11.2005
 01.01.2001
 01.11.2005
-01.01.2011
 
 Änderung
 Titel geändert
@@ -3642,6 +3654,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 totalrevidiert
 geändert
 totalrevidiert
@@ -3690,7 +3703,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 totalrevidiert
-geändert
 geändert
 geändert
 geändert
@@ -3707,6 +3719,7 @@ AGS Fundstelle
 2015-005
 2015-005
 2015-005
+2017-023
 2010, 2483
 2010, 2483
 2010, 2483
@@ -3743,6 +3756,7 @@ AGS Fundstelle
 
 210.100
 Element
+Art. 132 Abs. 1
 Art. 135
 Art. 137
 Art. 138
@@ -3783,6 +3797,7 @@ Art. 160a
 Art. 163
 
 Beschluss
+15.06.2010
 26.11.2000
 11.06.2014
 11.06.2014
@@ -3823,6 +3838,7 @@ Beschluss
 07.12.2011
 
 Inkrafttreten
+01.01.2011
 01.01.2001
 01.01.2015
 01.01.2015
@@ -3863,6 +3879,7 @@ Inkrafttreten
 01.01.2013
 
 Änderung
+geändert
 aufgehoben
 totalrevidiert
 totalrevidiert
