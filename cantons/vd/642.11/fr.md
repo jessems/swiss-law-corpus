@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "642.11"
 title: "LOI sur les impôts directs cantonaux"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/113638/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/113681/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20913"
 format: "pdf"
 ---
 
-Adopté le 04.07.2000, entrée en vigueur le 01.01.2001 - Etat au 01.01.2017 (en vigueur)
+Adopté le 04.07.2000, entrée en vigueur le 01.01.2001 - Etat au 01.01.2018 (en vigueur)
 
 LOI
 sur les impôts directs cantonaux
@@ -112,7 +112,7 @@ ou d'une personne exerçant une profession libérale. Sont notamment considéré
 succursales, usines, ateliers, comptoirs de vente, représentations permanentes, mines et autres lieux d'exploitation de
 ressources naturelles, ainsi que les chantiers de construction ou de montage ouverts pendant douze mois au moins.
 Art. 5
-Autres éléments imposables 26
+Autres éléments imposables 26, 37
 1
 Les personnes physiques qui, au regard du droit fiscal, ne sont ni domiciliées, ni en séjour en Suisse sont assujetties à
 l'impôt à raison de leur rattachement économique lorsque :
@@ -128,7 +128,7 @@ e. elles perçoivent des revenus provenant d'institutions de droit privé ayant 
 d'autres formes reconnues de prévoyance individuelle liée, qui ont leur siège dans le canton ;
 f. en raison de leur activité dans le trafic international à bord d'un bateau, d'un aéronef ou d'un véhicule de transports
 routiers, elles reçoivent un salaire ou d'autres rémunérations d'un employeur ayant son siège ou un établissement
-stable dans le canton.
+stable dans le canton ; les marins travaillant à bord de navires de haute mer sont exemptés de cet impôt.
 2
 Lorsque, en lieu et place de l'une des personnes mentionnées ci-dessus, la prestation est versée à un tiers, c'est ce dernier
 qui est assujetti à l'impôt.
@@ -1104,18 +1104,19 @@ SECTION II
 CAS PARTICULIERS
 
 Art. 48
-Versements de capitaux remplaçant des prestations périodiques
+Versements de capitaux remplaçant des prestations périodiques37
 1
 Lorsque le revenu comprend des versements de capitaux remplaçant des prestations périodiques, l'impôt se calcule
 compte tenu des autres revenus et des déductions autorisées, au taux qui serait applicable si une prestation annuelle était
 servie en lieu et place de la prestation unique.
-2
-Sont notamment considérés comme des versements de capitaux remplaçant des prestations périodiques, au sens de l'alinéa
-1, le rachat des assurances de rentes viagères qui est imposable à raison de 40%.
 
 Impôts cantonaux sur le revenu et la fortune
 
 642.11
+
+2
+
+…
 
 Art. 48a
 Bénéfices de liquidation 15
@@ -1150,8 +1151,10 @@ Les époux qui vivent en ménage commun répondent solidairement du montant glob
 TITRE III
 
 IMPÔT SUR LA FORTUNE
+1
+
 Art. 50
-Objet 1
+Objet
 1
 L'impôt sur la fortune est perçu sur la fortune nette.
 2
@@ -1198,14 +1201,15 @@ Titres, droits, créances 1, 3, 12
 …
 2
 Les créances douteuses et les droits litigieux sont estimés en tenant compte de la probabilité de leur recouvrement.
-3
-Les parts de placements collectifs qui possèdent des immeubles en propriété directe sont imposables pour la différence
-entre la valeur de l’ensemble des actifs du placement et celle de ses immeubles en propriété directe.
 
 642.11
 
 L. impôts directs cantonaux
 
+3
+
+Les parts de placements collectifs qui possèdent des immeubles en propriété directe sont imposables pour la différence
+entre la valeur de l’ensemble des actifs du placement et celle de ses immeubles en propriété directe.
 Art. 57
 Assurances
 1
@@ -1264,6 +1268,7 @@ compensation.
 TITRE V
 
 IMPÔT SUR LES GAINS IMMOBILIERS
+
 Art. 61
 Objet de l'impôt 1, 3
 1
@@ -1284,13 +1289,13 @@ Exemptions 6
 1
 L'impôt sur les gains immobiliers n'est pas perçu :
 a. lorsque l'aliénateur est le canton, une commune, une association de communes, une fédération de communes ou une
-agglomération vaudoises, un de leurs établissements sans personnalité juridique ou la Confédération, dans les
-limites de la législation fédérale A ;
 
 Impôts cantonaux sur le revenu et la fortune
 
 642.11
 
+agglomération vaudoises, un de leurs établissements sans personnalité juridique ou la Confédération, dans les
+limites de la législation fédérale A ;
 b. lorsque le total des gains réalisés au cours d'une année fiscale est inférieur à 5'000 francs.
 Art. 63
 Contribuable
@@ -1429,7 +1434,9 @@ g. l'investissement supplémentaire fait par le contribuable à l'occasion d'une
 différée selon l'article 65, alinéa 1, lettres d à f ;
 h. les frais consacrés à un projet non exécuté spécifiquement conçu pour l'immeuble et irréalisable ailleurs ;
 i. la taxe pour l'équipement communautaire d'un bien-fonds liée à des mesures d'aménagement du territoire due à la
-commune par le propriétaire du fonds.
+commune par le propriétaire du fonds ;
+j. la taxe sur la plus-value liée à des mesures d'aménagement du territoire due par le propriétaire du fonds ;
+k. la taxe d'incitation en cas de non-construction d'une parcelle due par le propriétaire du fonds.
 2
 Les dépenses qui donnent lieu à une déduction du revenu et la valeur du travail du contribuable qui n'a pas été imposée
 comme revenu ne peuvent pas être déduites.
@@ -2050,7 +2057,7 @@ recettes ; les autres dépenses ne peuvent l'être que dans la mesure où elles 
 Les placements collectifs qui possèdent des immeubles en propriété directe sont soumis à l’impôt sur le bénéfice pour le
 rendement de ces immeubles.
 Art. 103a
-Personnes morales poursuivant des buts idéaux32
+Personnes morales poursuivant des buts idéaux35
 1
 Sont exonérés de l'impôt les bénéfices des personnes morales qui poursuivent des buts idéaux pour autant qu'ils
 n'excèdent pas 20'000 francs et qu'ils soient affectés exclusivement et irrévocablement à ces buts.
@@ -2170,7 +2177,7 @@ MORALES ET PLACEMENTS COLLECTIFS POUR
 LEURS IMMEUBLES EN PROPRIÉTÉ DIRECTE
 
 Art. 111
-Associations, fondations, autres personnes morales et placements collectifs de capitaux 12, 32
+Associations, fondations, autres personnes morales et placements collectifs de capitaux 12, 35
 1
 L'impôt sur le bénéfice des associations, fondations, autres personnes morales et placements collectifs de capitaux qui
 possèdent des immeubles en propriété directe est de 4.75% du bénéfice net.
@@ -2440,7 +2447,7 @@ sont ceux de l'année civile qui précède l'année fiscale.
 L'impôt est réparti entre l'Etat et les communes intéressées en fonction des coefficients retenus pour l'établissement du
 barème.
 Art. 133
-Structure du barème 21
+Structure du barème 21, 37
 1
 Le barème tient compte de manière forfaitaire des frais professionnels (art. 30), des primes et cotisations d'assurance (art.
 37, al. 1, let. d, f et g), ainsi que de la situation de famille (art. 42 et 43).
@@ -2455,12 +2462,12 @@ Impôts cantonaux sur le revenu et la fortune
 
 3
 
-La personne assujetie à l'impôt à la source peut, dans le premier trimestre suivant la fin de l'année civile au cours de
+La personne assujettie à l'impôt à la source peut, dans le premier trimestre suivant la fin de l'année civile au cours de
 laquelle les retenues à la source ont été opérées, demander à l'autorité fiscale qu'elle rectifie ces retenues en prenant en
-considération les déductions prévues au premier alinéa, à l'article 37, alinéa 1, lettres b, c, e et k ainsi qu'à l'article 40, ou le
-coefficient de sa commune de résidence ou de domicile, lorsqu'il s'écarte de manière significative du coefficient moyen au
-sens de l'article 132, alinéa 2. Si le débiteur de la prestation a déjà effectué le décompte avec l'autorité fiscale compétente,
-celle-ci peut restituer le surplus directement au contribuable.
+considération les déductions prévues au premier alinéa, à l'article 37, alinéa 1, lettres b, c, e, k et l ainsi qu'à l'article 40, ou
+le coefficient de sa commune de résidence ou de domicile, lorsqu'il s'écarte de manière significative du coefficient moyen
+au sens de l'article 132, alinéa 2. Si le débiteur de la prestation a déjà effectué le décompte avec l'autorité fiscale
+compétente, celle-ci peut restituer le surplus directement au contribuable.
 Art. 134
 Impôts pris en considération
 1
@@ -2597,12 +2604,12 @@ prévoyance individuelle liée doivent l'impôt sur ces prestations.
 Le taux de l'impôt est prévu par la loi annuelle d'impôt A. Pour les prestations en capital, il est calculé conformément à
 l'article 49.
 Art. 144
-Travailleurs dans une entreprise de transports internationaux 9
+Travailleurs dans une entreprise de transports internationaux 9, 37
 1
 Les personnes domiciliées à l'étranger, qui, travaillant dans le trafic international, à bord d'un bateau, d'un aéronef ou d'un
 véhicule de transports routiers, reçoivent un salaire ou d'autres rémunérations d'un employeur ayant son siège ou un
 établissement stable dans le canton doivent l'impôt sur ces prestations conformément aux articles 130, 131, 132 et 133,
-alinéas 1 et 2.
+alinéas 1 et 2 ; les marins travaillant à bord de navires de haute mer sont exemptés de cet impôt.
 Art. 144a
 Bénéficiaires de participations de collaborateur 26
 1
@@ -2950,14 +2957,14 @@ personnes qui n'en ont pas reçu doivent en demander à l'autorité fiscale dans
 Les formules de déclaration des personnes morales sont remises après la clôture de l'exercice commercial. Les personnes
 morales qui n'en ont pas reçu doivent en demander à l'autorité fiscale dans un délai raisonnable.
 Art. 174
-Dépôt des déclarations 3, 24
+Dépôt des déclarations 3, 24, 37
 1
 La déclaration, signée personnellement par le contribuable, doit être renvoyée avec les annexes prescrites, dans le délai
 fixé par le Département des finances, à l'adresse indiquée.
 1bis
-Le contribuable peut également déposer sa déclaration d'impôt par voie électronique. Dans ce cas, il reçoit dans
-les 10 jours par courrier le résumé de cette déclaration. Faute de réclamation ou de nouvelle déclaration dans un délai
-de 30 jours, la déclaration d'impôt est réputée valablement déposée.
+Le contribuable peut également déposer sa déclaration d'impôt par voie électronique. L’autorité fiscale lui fait parvenir
+un résumé de cette déclaration par le même canal et, à sa demande, par courrier dans les 10 jours. Faute de réclamation ou
+de nouvelle déclaration dans un délai de 30 jours, la déclaration d'impôt est réputée valablement déposée.
 2
 La personne qui conteste être contribuable doit exposer les motifs pour lesquels elle estime ne pas être astreinte à l'impôt.
 3
@@ -4474,7 +4481,7 @@ de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté, confo
 Entrée en vigueur : 01.01.2001.
 
 en vigueur
-Etat au 01.01.2017
+Etat au 01.01.2018
 
 Tableau des modifications ( LI )
 
@@ -6398,19 +6405,18 @@ bloc le 17.12.2008
 
 (RA/FAO 30.12.2008)
 
-ev le 01.01.2009
-
-(RA/FAO 27.02.2009)
-
 EMPL :
 Législature 2007-2012,
 TOME 7 Conseil d'Etat 4
 
 1er débat :
-TOME 7 Grand Conseil 323
-
 2ème débat :
-TOME 7 Grand Conseil 600
+TOME 7 Grand Conseil 323, TOME 7 Grand Conseil 600
+460, 521
+
+ev le 01.01.2009
+
+(RA/FAO 27.02.2009)
 
 3ème débat :
 TOME 8 Grand Conseil 84
@@ -7255,7 +7261,7 @@ bloc le 08.10.2013
 
 ev le 01.01.2014
 
-(RA/FAO 24/27/31.12.2013)
+(RA/FAO 24.12.2013)
 
 EMPL :
 Législature 2012-2017,
@@ -7773,6 +7779,8 @@ Alinéa(s)
 
 20
 
+En vigueur le
+
 Etat
 Abrogation
 
@@ -7862,11 +7870,92 @@ historique
 
 260
 261
-277h
 
 1,2
 
+277h
+
+642.11-37
+
+modif. en
+bloc le 13.12.2017
+
+(RA/FAO 22.12.2017)
+
+ev le 01.01.2018
+
+(RA/FAO 13.03.2018)
+Actes liés
+
+Art.
+5
+
+Alinéa(s)
+1f
+
+48
+
 En vigueur le
+
+Etat
+Modification
+
+historique
+
+2
+
+Abrogation
+
+historique
+
+133
+
+3
+
+Modification
+
+historique
+
+144
+
+1
+
+Modification
+
+historique
+
+174
+
+1bis
+
+Modification
+
+historique
+
+642.11-38
+
+modif. en
+bloc le 24.04.2018
+
+(RA/FAO 08.05.2018)
+
+ev le 01.09.2018
+
+(RA/FAO 28.08.2018)
+Actes liés
+
+Art.
+70
+
+Alinéa(s)
+1 j,k
+
+En vigueur le
+
+Etat
+Introduction
+
+historique
 
 Tableau des commentaires (LI)
 
