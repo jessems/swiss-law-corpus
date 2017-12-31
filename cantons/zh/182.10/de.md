@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.10"
 title: "Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/133185/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/133188/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23725"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Art. 1 Die Römisch-katholische Körperschaft des Kantons Zürich Bestand,
 vereinigt die römisch-katholischen Kantonseinwohnerinnen und -ein- Autonomie
 wohner und ihre Kirchgemeinden in einer selbstständigen Körperschaft des öffentlichen Rechts gemäss Art. 130 Abs. 1 lit. b der Verfassung des Kantons Zürich5.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 1
 
@@ -131,7 +131,7 @@ sitze des Schweizer Bürgerrechtes oder der Niederlassungs- oder Aufenthaltsbewi
 sich unter Vorbehalt der Bestimmungen der Kirchenordnung nach
 dem Gesetz über die politischen Rechte (GPR)7.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 3
 
@@ -221,7 +221,7 @@ Angebrochene Amtsdauern werden nicht mitgezählt.
 und den verbleibenden Restwert je ein Mitglied zu.
 4 Die Wahlen finden nach dem Majorzverfahren statt.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 5
 
@@ -281,80 +281,63 @@ Recht, dessen Anträge in den vorberatenden Kommissionen zu vertreten.
 
 Römisch-katholische Körperschaft – Kirchenordnung
 
-a.
-
-b.
-c.
-d.
-e.
-a.
-b.
-c.
-d.
-e.
-f.
-g.
-h.
-i.
-a.
-
-b.
-c.
-d.
-e.
-f.
-
 182.10
 
 Art. 27 Die Synode ist zuständig für:
 Aufgaben
 1 Folgende Wahlen:
-Wahl der Präsidentin oder des Präsidenten, der Vizepräsidentin
+a. Wahl der Präsidentin oder des Präsidenten, der Vizepräsidentin
 oder des Vizepräsidenten, der weiteren Mitglieder der Geschäftsleitung, der Geschäftsprüfungs- und der Finanzkommission sowie
 weiterer ständiger Kommissionen und deren Präsidien,
-Wahl des Synodalrates und seiner Präsidentin oder seines Präsidenten auf die Amtsdauer der Synode,
-Wahl der Präsidentin oder des Präsidenten und der Mitglieder und
-Ersatzmitglieder der Rekurskommission,
-Wahl der Ombudspersonen der Personalombudsstelle,
-Wahl ihrer Vertretung in Organisationen.
+b. Wahl des Synodalrates und seiner Präsidentin oder seines Präsidenten auf die Amtsdauer der Synode,
+c. Wahl der Präsidentin oder des Präsidenten und der Mitglieder
+und Ersatzmitglieder der Rekurskommission,
+d. Wahl der Ombudspersonen der Personalombudsstelle,
+e. Wahl ihrer Vertretung in Organisationen,
+f.20 Wahl der Mitglieder der Aufsichtskommission über Kirchgemeinden und Zweckverbände.
 2 Folgende Rechtserlasse:
-Beschlüsse über die Kirchenordnung nach Massgabe von Art. 11
+a. Beschlüsse über die Kirchenordnung nach Massgabe von Art. 11
 und 12,
-Geschäftsordnung der Synode,
-Reglement über die Rekurskommission,
-Reglement über den Finanzhaushalt und den Finanzausgleich der
+b. Geschäftsordnung der Synode,
+c. Reglement über die Rekurskommission,
+d. Reglement über den Finanzhaushalt und den Finanzausgleich der
 Körperschaft,
-Reglement über Baukostenbeiträge an die Kirchgemeinden,
-Reglement über die Entschädigung der Organe,
-Anstellungsordnung für die Angestellten der Kirchgemeinden und
+e. Reglement über Baukostenbeiträge an die Kirchgemeinden,
+f. Reglement über die Entschädigung der Organe,
+g. Anstellungsordnung für die Angestellten der Kirchgemeinden und
 der Körperschaft,
-Reglement über die Neuwahl der Pfarrer und die Wahl der Gemeindeleitungen,
-weitere Reglemente von grundlegender Bedeutung.
+h. Reglement über die Neuwahl der Pfarrer und die Wahl der Gemeindeleitungen,
+i. weitere Reglemente von grundlegender Bedeutung.
 3 Folgende allgemeine Verwaltungshandlungen:
-Zusammenstellung, Bekanntmachung und Erwahrung von Wahl
-und Abstimmungsergebnissen in der Körperschaft sowie Behandlung von Rekursen gemäss § 149 des Gesetzes über die politischen
-Rechte7,
-Aufsicht über den Synodalrat,
-Genehmigung des Voranschlages und Abnahme von Jahresrechnung und Jahresbericht,
-Festsetzung der Beitragssätze für die finanziellen Leistungen der
+21
+a. Zusammenstellung, Bekanntmachung und Erwahrung von Wahl
+und Abstimmungsergebnissen in der Körperschaft sowie Behandlung von Rekursen hinsichtlich der Wahlergebnisse der Mitglieder der Synode,
+b. Aufsicht über den Synodalrat,
+c. Genehmigung des Voranschlages und Abnahme von Jahresrechnung und Jahresbericht,
+d. Festsetzung der Beitragssätze für die finanziellen Leistungen der
 Kirchgemeinden an die Zentralkasse,
-Beschlussfassung über Neubildung, Namensänderung, Zusammenschluss und Auflösung von Kirchgemeinden,
-Schaffung und Aufhebung von Dienststellen, welche von der Körperschaft finanziert werden,
-
-1. 1. 17 - 95
+e. Beschlussfassung über Neubildung, Namensänderung, Zusammenschluss und Auflösung von Kirchgemeinden,
+1. 1. 18 - 99
 
 7
 
 182.10
+f.
+g.
+h.
+
+i.
 
 Römisch-katholische Körperschaft – Kirchenordnung
 
-g. Stellungnahmen zu kantonalen Gesetzen, welche die Körperschaft
-unmittelbar betreffen,
-h. Abschluss einer Vereinbarung mit dem Diözesanbischof betreffend eine paritätische Schlichtungsstelle und Wahl der Vertreter
+Schaffung und Aufhebung von Dienststellen, welche von der Körperschaft finanziert werden,
+Stellungnahmen zu kantonalen Gesetzen, welche die Körperschaft unmittelbar betreffen,
+Abschluss einer Vereinbarung mit dem Diözesanbischof betreffend eine paritätische Schlichtungsstelle und Wahl der Vertreter
 der Körperschaft in diese,
-i. Beitritt der Körperschaft zu Organisationen und Verbänden, wenn
-damit finanzielle Verpflichtungen verbunden sind, welche die Finanzkompetenz des Synodalrates übersteigen.
+Beitritt der Körperschaft zu Organisationen und Verbänden,
+wenn damit finanzielle Verpflichtungen verbunden sind, welche
+die Finanzkompetenz des Synodalrates übersteigen.
+
 Finanzkompetenzen
 
 Art. 28 Die Synode beschliesst über die Finanzen der Körperschaft, insbesondere über Voranschlag und Abnahme der Jahresrechnung. Sie ist unter Vorbehalt der Kompetenzen des Synodalrates und
@@ -391,12 +374,13 @@ Geschäftsprüfungskommission
 Art. 31 1 Die Geschäftsprüfungskommission umfasst sieben Mitglieder. Sie prüft die Jahresberichte des Synodalrates und der Rekurskommission sowie den Vollzug der von der Synode dem Synodalrat
 überwiesenen Geschäfte. Die Synode kann ihr weitere Geschäfte zur
 Prüfung und Berichterstattung übertragen.
-2 Ihre weiteren Aufgaben und Kompetenzen werden in der Geschäftsordnung geregelt.
 8
 
 Römisch-katholische Körperschaft – Kirchenordnung
 
 182.10
+
+2 Ihre weiteren Aufgaben und Kompetenzen werden in der Geschäftsordnung geregelt.
 
 Art. 32 1 Die Finanzkommission umfasst sieben Mitglieder. Sie Finanzkommission
 prüft den Voranschlag und die Jahresrechnung der Körperschaft.
@@ -429,8 +413,7 @@ tätigen Mitgliedern des Seelsorgekapitels steht ein Vorschlagsrecht
 zuhanden der Synode zu.
 Art. 38 1 Die Mitgliedschaft im Synodalrat ist unvereinbar mit Unvereinbarder Mitgliedschaft in der Synode, in einer Kirchenpflege oder im Vor- keit
 stand eines Zweckverbandes von Kirchgemeinden.
-
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 9
 
@@ -438,12 +421,13 @@ stand eines Zweckverbandes von Kirchgemeinden.
 
 Römisch-katholische Körperschaft – Kirchenordnung
 
-2 Für die Unvereinbarkeit wegen Verwandtschaft gilt § 28 des kantonalen Gesetzes über die politischen Rechte7 als subsidiäres Recht
+2 Kein Mitglied des Synodalrates darf gleichzeitig der Aufsichtskommission über Kirchgemeinden und Zweckverbände angehören.20
+3 Für die Unvereinbarkeit wegen Verwandtschaft gilt § 28 des kantonalen Gesetzes über die politischen Rechte7 als subsidiäres Recht
 gemäss Art. 6.
-3 Die Mehrheit der Mitglieder des Synodalrates darf nicht in einem
+4 Die Mehrheit der Mitglieder des Synodalrates darf nicht in einem
 Anstellungsverhältnis nach der Anstellungsordnung der Körperschaft
 stehen.
-4 Die Mitgliedschaft im Synodalrat ist unvereinbar mit einem Anstellungsverhältnis beim Sekretariat des Synodalrates und beim Generalvikariat.
+5 Die Mitgliedschaft im Synodalrat ist unvereinbar mit einem Anstellungsverhältnis beim Sekretariat des Synodalrates und beim Generalvikariat.
 
 Konstituierung
 
@@ -490,11 +474,17 @@ f.
 
 Römisch-katholische Körperschaft – Kirchenordnung
 
+p.
+q.
+r.20
+
 182.10
 
-p. Information der Synode und der Öffentlichkeit über seine Tätigkeiten von allgemeinem Interesse,
-q. Erfüllung aller weiteren Aufgaben der Körperschaft, welche die
-Kirchenordnung nicht einer anderen Behörde überträgt.
+Information der Synode und der Öffentlichkeit über seine Tätigkeiten von allgemeinem Interesse,
+Erfüllung aller weiteren Aufgaben der Körperschaft, welche die
+Kirchenordnung nicht einer anderen Behörde überträgt,
+Entscheide über Rekurse gegen aufsichtsrechtliche Anordnungen der Aufsichtskommission über Kirchgemeinden und Zweckverbände.
+
 Art. 42 1 Der Synodalrat beschliesst Ausgaben im Rahmen des FinanzVoranschlages und der besonderen Ausgabenbeschlüsse der Synode. kompetenzen
 2 In eigener Kompetenz beschliesst er über:
 a. Ausgaben, die zwingende Folgen von gesetzlichen Vorschriften oder
@@ -507,21 +497,22 @@ aber nicht mehr als Fr. 300 000 im Jahr,
 insgesamt aber nicht mehr als Fr. 45 000 im Jahr.
 3 Erreicht die Teuerung gemäss Zürcher Städteindex der Konsumentenpreise seit der letzten Anpassung 5%, stellt der Synodalrat der
 Synode Antrag auf Anpassung der Ansätze.
+Art. 42 a20 1 Die allgemeine Aufsicht über die Kirchgemeinden Aufsicht über
+und Zweckverbände obliegt einer eigenständigen und weisungsunab- die Kirchund
+hängigen Kommission des Synodalrates. Sie führt Visitationen durch gemeinden
+Zweckverbände
+und ordnet die im Kirchgemeindereglement vorgesehenen aufsichtsrechtlichen Massnahmen an.
+2 Die Aufsichtskommission über Kirchgemeinden und Zweckverbände besteht aus einer Präsidentin oder einem Präsidenten und vier
+weiteren Mitgliedern. Sie konstituiert sich selbst.
+3 Die Wahl der fünf Mitglieder erfolgt durch die Synode auf Vorschlag des Synodalrates. Die Wahl erfolgt für eine Amtsdauer von vier
+Jahren, bei Ersatzwahlen für den Rest der laufenden Amtsdauer. Die
+Wahl findet in der Mitte der Amtsdauer der Synode statt.
 
 V. Die Rekurskommission
-Art. 43 1 Die Rekurskommission ist die Judikative der Körper- Bestand
-schaft. Sie ist in ihrer Recht sprechenden Tätigkeit unabhängig und
-nur dem Recht verpflichtet.
-2 Sie setzt sich aus der Präsidentin oder dem Präsidenten, vier
-ordentlichen Mitgliedern und drei Ersatzmitgliedern zusammen.
-Art. 44 1 Die Präsidentin oder der Präsident sowie die Mitglieder Wahl
-und Ersatzmitglieder werden von der Synode aus dem Kreis der
-stimmberechtigten Mitglieder der Körperschaft gewählt.
-2 Die Wahl erfolgt für eine Amtsdauer von vier Jahren, bei Ersatzwahlen für den Rest der laufenden Amtsdauer. Wiederwahl ist möglich.
-Art. 45 1 Die Mitgliedschaft in der Rekurskommission ist unver- Unvereinbareinbar mit der Mitgliedschaft in der Synode, im Synodalrat und in einer keit
-Kirchenpflege oder im Vorstand eines Zweckverbandes von Kirchgemeinden.
+Art. 4321 1 Die Rekurskommission ist die Judikative der Körper- Bestand
+schaft. Sie ist unabhängig und nur dem Recht verpflichtet.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 11
 
@@ -529,6 +520,20 @@ Kirchenpflege oder im Vorstand eines Zweckverbandes von Kirchgemeinden.
 
 Römisch-katholische Körperschaft – Kirchenordnung
 
+2 Sie setzt sich aus der Präsidentin oder dem Präsidenten und vier
+Mitgliedern zusammen.
+
+Wahl
+
+Art. 44 1 Die Präsidentin oder der Präsident sowie die Mitglieder
+und Ersatzmitglieder werden von der Synode aus dem Kreis der
+stimmberechtigten Mitglieder der Körperschaft gewählt.
+2 Die Wahl erfolgt für eine Amtsdauer von vier Jahren, bei Ersatzwahlen für den Rest der laufenden Amtsdauer. Wiederwahl ist möglich.
+
+Unvereinbarkeit
+
+Art. 45 1 Die Mitgliedschaft in der Rekurskommission ist unvereinbar mit der Mitgliedschaft in der Synode, im Synodalrat, in der Aufsichtskommission über Kirchgemeinden und Zweckverbände, in einer
+Kirchenpflege oder im Vorstand eines Zweckverbands von Kirchgemeinden.21
 2 Für die Unvereinbarkeit wegen Aufsichtsverhältnis und Verwandtschaft werden die §§ 26 und 28 GPR7 als subsidiäres Recht gemäss Art. 6
 angewendet.
 
@@ -537,39 +542,21 @@ Aufgaben
 Art. 46 1 Die Rekurskommission beurteilt Rekurse in Dreierbesetzung. Vorbehalten ist die Zuständigkeit staatlicher Organe nach
 § 18 Abs. 1 des Kirchengesetzes9 bei Anordnungen, welche sich allein
 unmittelbar auf kantonales Recht stützen.
-2 Sie übt die Aufsicht über die Kirchgemeinden und Zweckverbände
-in Dreierbesetzung aus. Vorbehalten ist die Aufsicht des Bezirksrates
-und des Regierungsrates nach § 11 Abs. 4 des Kirchengesetzes9 bei der
-Anwendung staatlichen Rechts.
+2 . . .22
 
 Rekurse
 
-Art. 47 Mit Rekurs können angefochten werden:
-a. Entscheide des Synodalrates über Streitigkeiten zwischen Kirchgemeinden, Kirchgemeinden und Zweckverbänden oder Letzteren,
-b. Entscheide des Synodalrates über Rekurse zu personalrechtlichen
-Anordnungen der Kirchgemeinden und Zweckverbände,
-c. Anordnungen des Synodalrates gegenüber Kirchgemeinden und
-Zweckverbänden,
-d. Personalrechtliche Anordnungen des Synodalrates,
-e. Anordnungen der Kirchgemeinden und Zweckverbände sowie ihrer
-Organe,
-f. Einspracheentscheide der Kirchenpflegen in Steuersachen, wenn
-die Zugehörigkeit zur Kirche bestritten wird,
-g. Handlungen und Unterlassungen der Organe der Körperschaft, die
-das Initiativ-, das Referendums- oder das Stimm- und Wahlrecht der
-Mitglieder der Körperschaft und der Kirchgemeinden verletzen,
-h. Reglemente, Beschlüsse und andere nicht referendumspflichtige
-Rechtsakte der Synode, die nicht unter lit. g fallen, wenn geltend
-gemacht wird, dass sie gegen die Kirchenordnung oder staatliches
-Recht verstossen. Ausgenommen sind die Erwahrung von Wahl- und
-Abstimmungsergebnissen, die Genehmigung des Voranschlages und
-die Abnahme der Jahresrechnung und des Jahresberichts sowie die
-Festsetzung der Beitragssätze zur Ermittlung der Zentralkassenbeiträge der Kirchgemeinden.
-
-Rekursverfahren
-
-Art. 48 1 Für das Rekursverfahren finden die für das Verwaltungsgericht geltenden Bestimmungen des kantonalen Verwaltungsrechtspflegegesetzes8 und bei Rekursen nach Art. 46 lit. f die für den Bezirksrat geltenden Bestimmungen des GPR7 als subsidiäres Recht gemäss
-Art. 6 Anwendung.
+Art. 4721 Mit Rekurs können angefochten werden:
+a. Anordnungen und Erlasse des Synodalrates, insbesondere:
+1. Entscheide des Synodalrates über Streitigkeiten zwischen Kirchgemeinden, Kirchgemeinden und Zweckverbänden oder Letzteren,
+2. Aufsichtsrechtliche Entscheide und Anordnungen des Synodalrates gegenüber Kirchgemeinden und Zweckverbänden,
+3. Entscheide des Synodalrates über Rekurse zu personalrechtlichen Anordnungen der Kirchgemeinden und Zweckverbände,
+4. Personalrechtliche Anordnungen des Synodalrates,
+b. Anordnungen und Erlasse der Kirchgemeinden und Zweckverbände
+sowie ihrer Organe,
+c. Unrechtmässiges Verweigern oder Verzögern einer anfechtbaren
+Anordnung durch den Synodalrat, eine Kirchgemeinde, einen
+Zweckverband oder ihre Organe,
 
 12
 
@@ -577,17 +564,26 @@ Römisch-katholische Körperschaft – Kirchenordnung
 
 182.10
 
+d. Handlungen und Unterlassungen der Organe der Körperschaft und
+der Kirchgemeinden, die das Initiativ-, das Referendums- oder das
+Stimm- und Wahlrecht der Mitglieder der Körperschaft oder der
+Kirchgemeinden verletzen,
+e. Reglemente, Beschlüsse und andere nicht referendumspflichtige
+Rechtsakte der Synode, die nicht unter lit. d fallen, wenn geltend
+gemacht wird, dass sie gegen die Kirchenordnung oder staatliches
+Recht verstossen. Ausgenommen sind die Erwahrung von Wahlund Abstimmungsergebnissen, die Genehmigung des Voranschlages und die Abnahme der Jahresrechnung und des Jahresberichts
+sowie die Festsetzung der Beitragssätze zur Ermittlung der Zentralkassenbeiträge der Kirchgemeinden,
+f. Einspracheentscheide der Kirchenpflegen in Steuersachen, wenn
+die Zugehörigkeit zur Kirche bestritten wird.
+Art. 48 1 Für das Rekursverfahren finden die für das Verwaltungs- Rekursgericht geltenden Bestimmungen des kantonalen Verwaltungsrechts- verfahren
+pflegegesetzes8 als subsidiäres Recht gemäss Art. 6 Anwendung.21
 2 Für die Revision von erstinstanzlichen Anordnungen und von
 Entscheiden der Rekurskommission gilt in gleicher Weise der vierte
 Abschnitt des kantonalen Verwaltungsrechtspflegegesetzes8.
-
 Art. 49 Ein Mitglied der Rekurskommission hat in Angelegen- Besondere
 heiten der eigenen Kirchgemeinde oder des eigenen Zweckverbandes Ausstandsbestimmung
 in den Ausstand zu treten.
-Art. 50 Die Rekurskommission übt die Aufsicht über die Kirch- Aufsicht
-gemeinden und Zweckverbände in Anwendung der Bestimmungen des über die Kirchund
-kantonalen Gemeindegesetzes6 als subsidiäres Recht gemäss Art. 6 aus. gemeinden
-Zweckverbände
+Art. 5022
 Art. 51 Die Rekurskommission erstattet der Synode jährlich Be- Berichterstattung
 richt über ihre Tätigkeit.
 Art. 52 Die Rekurskommission gibt sich eine Geschäftsordnung Geschäftsordnung und
@@ -600,22 +596,8 @@ bestehenden Kirchgemeinden sind in einem Verzeichnis im Anhang
 aufgeführt.
 2 Sie umfassen die auf ihrem Gebiet wohnhaften Mitglieder der
 Körperschaft.
-3 Für die Neubildung, die Namensänderung, den Zusammenschluss
-und die Auflösung von Kirchgemeinden ist die Synode zuständig. Gebietsveränderungen bedürfen der Genehmigung des Synodalrates.
-Art. 54 1 Die Kirchgemeinden sind selbstständige Körperschaften Autonomie;
-des öffentlichen Rechts gemäss Art. 130 Abs. 1 lit. b der Verfassung des Stimm- und
-Wahlrecht;
-Kantons Zürich5.
-subsidiäres
-2 Sie regeln ihre Angelegenheiten im Rahmen der Kirchenordnung Recht
-autonom.
-3 Stimm- und wahlberechtigt sind die Mitglieder der Kirchgemeinde,
-welche das 18. Altersjahr zurückgelegt haben und im Besitze des
-Schweizer Bürgerrechtes oder der Niederlassungs- oder Aufenthaltsbewilligung sind.
-4 Wo die Kirchgemeindeordnung keine eigenen Bestimmungen
-enthält, wird das staatliche Recht sinngemäss als eigenes Recht angewendet.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 13
 
@@ -623,10 +605,30 @@ enthält, wird das staatliche Recht sinngemäss als eigenes Recht angewendet.
 
 Römisch-katholische Körperschaft – Kirchenordnung
 
+3 Für die Neubildung, die Namensänderung, den Zusammenschluss
+und die Auflösung von Kirchgemeinden ist die Synode zuständig. Gebietsveränderungen bedürfen der Genehmigung des Synodalrates.
+
+Autonomie;
+Stimm- und
+Wahlrecht;
+subsidiäres
+Recht
+
+Art. 54 1 Die Kirchgemeinden sind selbstständige Körperschaften
+des öffentlichen Rechts gemäss Art. 130 Abs. 1 lit. b der Verfassung des
+Kantons Zürich5.
+2 Sie regeln ihre Angelegenheiten im Rahmen der Kirchenordnung
+autonom.
+3 Stimm- und wahlberechtigt sind die Mitglieder der Kirchgemeinde,
+welche das 18. Altersjahr zurückgelegt haben und im Besitze des
+Schweizer Bürgerrechtes oder der Niederlassungs- oder Aufenthaltsbewilligung sind.
+4 Wo die Kirchgemeindeordnung und das Kirchgemeindereglement10
+keine eigenen Bestimmungen enthalten, wird das staatliche Recht sinngemäss als eigenes Recht angewendet.21
+
 Organisation
 
-Art. 55 1 Die Kirchgemeinden regeln ihre Organisation sowie
-Zuständigkeit und Aufgaben ihrer Organe im Rahmen des Kirchengesetzes9 in einer Kirchgemeindeordnung.
+Art. 55 1 Die Kirchgemeinden regeln ihre Organisation sowie Zuständigkeit und Aufgaben ihrer Organe im Rahmen des Kirchengesetzes9, der Kirchenordnung und des Kirchgemeindereglements10 in einer
+Kirchgemeindeordnung.21
 2 Die Kirchenpflege besteht aus mindestens fünf Mitgliedern.
 3 Der Pfarrer sowie der Diakon, die Pastoralassistentin oder der
 Pastoralassistent mit Gemeindeleitungsfunktion können nicht Mitglieder der Kirchenpflege sein. Sie nehmen an den Sitzungen mit beratender Stimme teil. Die Kirchgemeindeordnung kann die Teilnahme von
@@ -649,14 +651,18 @@ Personen die Kirchensteuer.
 2 Die Kirchenpflege entscheidet über Bestand und Umfang der
 Steuerpflicht. Ihr Entscheid kann unter Vorbehalt von Abs. 3 gemäss
 den Bestimmungen des kantonalen Steuergesetzes angefochten werden.
+
+14
+
+Römisch-katholische Körperschaft – Kirchenordnung
+
+182.10
+
 3 Wird die Zugehörigkeit zur Kirche bestritten, kann bei der Kirchenpflege Einsprache erhoben werden. Der Einspracheentscheid ist
 bei der Rekurskommission der Körperschaft anfechtbar. Für die Verfahren gilt das kantonale Recht als subsidiäres Recht gemäss Art. 6.
 
-Wahl der
-Pfarrer
-
-Art. 58 1 Die Kirchgemeinden wählen nach den Bestimmungen
-der §§ 113–118 GPR7 die Pfarrer auf eine Amtsdauer von sechs Jahren.
+Art. 58 1 Die Kirchgemeinden wählen nach den Bestimmungen Wahl der
+der §§ 113–118 GPR7 die Pfarrer auf eine Amtsdauer von sechs Jahren. Pfarrer
 2 Pfarradministratoren mit Gemeindeleitungsfunktion müssen sich
 nach spätestens zwei Jahren der Wahl nach Abs. 1 unterziehen.
 3 Wählbar sind Personen, welche die Voraussetzungen für die Amtsausübung nach der kirchlichen Ordnung erfüllen.
@@ -666,13 +672,6 @@ Die Kirchgemeindeordnungen bestimmen, ob die Neuwahl der Pfarrer
 an der Kirchgemeindeversammlung oder an der Urne erfolgt.
 5 Die vorzeitige Entlassung nach § 115 GPR7 regelt die Synode im
 Reglement.
-
-14
-
-Römisch-katholische Körperschaft – Kirchenordnung
-
-182.10
-
 Art. 59 1 Kann kein Priester als Pfarrer gewählt werden, wählt die Wahl der
 Kirchgemeinde den Diakon, die Pastoralassistentin oder den Pastoral- Gemeindeassistenten mit Gemeindeleitungsfunktion auf eine Amtsdauer von leitung
 drei Jahren.
@@ -686,28 +685,31 @@ Art. 60 1 Die Kirchenpflege unterstützt die Seelsorgerinnen und ZusammenSeelsor
 mit der Pfarrei
 2 Sie arbeitet mit dem Pfarreirat oder mit der entsprechenden
 Organisation zusammen und lässt sich in seelsorglichen Angelegenheiten von diesem Gremium beraten.
-Art. 61 1 Die Kirchgemeinden können sich zu Zweckverbänden Zusammenzusammenschliessen. Die Bestimmungen des kantonalen Gemeinde- arbeit unter
-den Kirchgesetzes gelten als subsidiäres Recht gemäss Art. 6.
+Art. 61 1 Die Kirchgemeinden können sich zu Zweckverbänden Zusammenarbeit unter
+zusammenschliessen.21
+den Kirch2 Sie können auch vertraglich eine Zusammenarbeit vereinbaren,
 gemeinden
-2 Sie können auch vertraglich eine Zusammenarbeit vereinbaren,
 namentlich für die Organisation von Seelsorgeräumen und für die
 Seelsorge Anderssprachiger.
-Art. 62 Die Kirchgemeinden und ihre Verbindungen unterstehen Aufsicht
-der Aufsicht der Rekurskommission und der Oberaufsicht des Synodalrates. Die Bestimmungen des kantonalen Gemeindegesetzes6 gelten als subsidiäres Recht gemäss Art. 6.
 
-VII. Finanzen
-Art. 63 1 Die Körperschaft führt eine Zentralkasse.
-Zentralkasse
-2 Mit der Zentralkasse finanziert sie ihre Aufgaben sowie Baukostenbeiträge und allfällige weitere Leistungen an die Kirchgemeinden.
-3 Die Zentralkasse wird durch Beiträge der Kirchgemeinden, Kostenbeiträge des Staates sowie Zuwendungen gespeist.
-
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 15
 
 182.10
+Aufsicht
 
 Römisch-katholische Körperschaft – Kirchenordnung
+
+Art. 6221 Die Kirchgemeinden und ihre Verbindungen unterstehen der Aufsicht der Aufsichtskommission über Kirchgemeinden und
+Zweckverbände sowie der Oberaufsicht des Synodalrates.
+
+VII. Finanzen
+Zentralkasse
+
+Art. 63 1 Die Körperschaft führt eine Zentralkasse.
+2 Mit der Zentralkasse finanziert sie ihre Aufgaben sowie Baukostenbeiträge und allfällige weitere Leistungen an die Kirchgemeinden.
+3 Die Zentralkasse wird durch Beiträge der Kirchgemeinden, Kostenbeiträge des Staates sowie Zuwendungen gespeist.
 
 Beiträge
 der Kirchgemeinden
@@ -744,33 +746,25 @@ nötig sind, werden den Kirchgemeinden Beiträge ausgerichtet.
 2 Das Reglement über Baukostenbeiträge regelt die Ausgestaltung
 der Beiträge und das Verfahren.
 
-Sonderbeiträge
-
-Art. 69 1 An Ausgaben, welche die Finanzkraft einer Kirchgemeinde übermässig beanspruchen, können Sonderbeiträge ausgerichtet werden.
-2 Das Finanzreglement regelt die Einzelheiten für die Ausrichtung
-von Beiträgen für Sonderaufwendungen.
-
-Kürzung
-von Finanzausgleichsbeiträgen
-
-Art. 70 Der Synodalrat kann Beiträge der Kirchgemeinden aus
-dem Finanzausgleich oder an den Finanzausgleich gemäss den Bestimmungen des Finanzreglements kürzen.
-
-Rekurs
-
-Art. 71 Entscheide des Synodalrates über finanzielle Leistungen
-der Körperschaft oder über Finanzausgleichsbeiträge an die Kirchgemeinden oder von Kirchgemeinden an die Körperschaft oder an den
-Finanzausgleich sind mit Rekurs bei der Rekurskommission anfechtbar.
-
 16
 
 Römisch-katholische Körperschaft – Kirchenordnung
 
 182.10
 
+Art. 69 1 An Ausgaben, welche die Finanzkraft einer Kirchge- Sonderbeiträge
+meinde übermässig beanspruchen, können Sonderbeiträge ausgerichtet werden.
+2 Das Finanzreglement regelt die Einzelheiten für die Ausrichtung
+von Beiträgen für Sonderaufwendungen.
+Art. 70 Der Synodalrat kann Beiträge der Kirchgemeinden aus Kürzung
+dem Finanzausgleich oder an den Finanzausgleich gemäss den Bestim- von Finanzausgleichsmungen des Finanzreglements kürzen.
+beiträgen
+Art. 71 Entscheide des Synodalrates über finanzielle Leistungen Rekurs
+der Körperschaft oder über Finanzausgleichsbeiträge an die Kirchgemeinden oder von Kirchgemeinden an die Körperschaft oder an den
+Finanzausgleich sind mit Rekurs bei der Rekurskommission anfechtbar.
 Art. 72 Auf Zweckverbände von Kirchgemeinden mit einheit- Steuerlichem Steuerfuss und zentralem Steuerbezug (Steuer-Zweckverbände) Zweckverbände
 sind bezüglich des Finanzwesens die Bestimmungen über die Kirchgemeinden sinngemäss anwendbar.
-Art. 72 a15 1 Die Finanzkontrolle des Kantons Zürich prüft die Prüfung der
+Art. 72 a16 1 Die Finanzkontrolle des Kantons Zürich prüft die Prüfung der
 Zentralkasse und erstattet darüber dem Synodalrat und der Synode Zentralkasse
 schriftlich Bericht.
 2 Die Synode wählt eine andere Revisionsstelle, wenn die Finanzkontrolle diese Aufgabe nicht übernimmt.
@@ -781,8 +775,17 @@ VIII. Übergangs- und Schlussbestimmungen
 Art. 74 1 Die Kirchenordnung tritt nach Annahme durch die Inkrafttreten
 Stimmberechtigten und Genehmigung durch den Regierungsrat2 zusammen mit dem neuen kantonalen Kirchengesetz9 in Kraft3.
 2 Sie ersetzt die Kirchenordnung vom 28. November 1982 mit seitherigen Änderungen.
-Art. 75 1 Die gewählten Organe bleiben bis zum Ablauf der Amts- Übergangsbestimmung
-dauer nach bisherigem Recht im Amt.
+
+1. 1. 18 - 99
+
+17
+
+182.10
+Übergangsbestimmung
+
+Römisch-katholische Körperschaft – Kirchenordnung
+
+Art. 75 1 Die gewählten Organe bleiben bis zum Ablauf der Amtsdauer nach bisherigem Recht im Amt.
 2 Die Rekurskommission wird vor dem Inkrafttreten der neuen
 Kirchenordnung gewählt. Sie tritt ihr Amt mit deren Inkrafttreten an.
 
@@ -797,33 +800,29 @@ Vom Regierungsrat genehmigt am 25. November 2009.
 7 LS 161.
 8 LS 175.2.
 9 LS 180.1.
-2
-
-1. 1. 17 - 95
-
-17
-
-182.10
-
-10
-
-Römisch-katholische Körperschaft – Kirchenordnung
-
-Fassung gemäss B vom 7. April 2011 (OS 67, 396). In Kraft seit 1. Oktober
+10 LS 182.60.
+11 Fassung gemäss B vom 7. April 2011 (OS 67, 396). In Kraft seit 1. Oktober
 2012.
-11 Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober
+12 Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober
 2012.
-12 Fassung gemäss B vom 6. Dezember 2012 (OS 68, 207). In Kraft seit 1. Juni
+13 Fassung gemäss B vom 6. Dezember 2012 (OS 68, 207). In Kraft seit 1. Juni
 2013.
-13 Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
-14 Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
-15 Eingefügt durch B vom 4. Dezember 2014 (OS 70, 261). In Kraft seit 1. November 2015.
-16 Fassung gemäss B vom 5. November 2015 (OS 71, 116). In Kraft seit 1. Juli
+14 Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+15 Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
+16 Eingefügt durch B vom 4. Dezember 2014 (OS 70, 261). In Kraft seit 1. November 2015.
+17 Fassung gemäss B vom 5. November 2015 (OS 71, 116). In Kraft seit 1. Juli
 2016.
-17 Fassung gemäss B vom 23. Mai 2016 (OS 71, 455; ABl 2016-06-10). In Kraft
+18 Fassung gemäss B vom 23. Mai 2016 (OS 71, 455; ABl 2016-06-10). In Kraft
 seit 26. Oktober 2016.
-18 Fassung gemäss B vom 23. Mai 2016 (OS 71, 457; ABl 2016-06-10). In Kraft
+19 Fassung gemäss B vom 23. Mai 2016 (OS 71, 457; ABl 2016-06-10). In Kraft
 seit 1. Januar 2017.
+20 Eingefügt durch B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft
+seit 1. Januar 2018.
+21 Fassung gemäss B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft
+seit 1. Januar 2018.
+22 Aufgehoben durch B vom 29. Juni 2017 (OS 72, 454; ABl 2017-07-21). In Kraft
+seit 1. Januar 2018.
+2
 
 18
 
@@ -847,7 +846,7 @@ Affoltern a. A.
 Aeugst a. A., Affoltern a. A., Hedingen,
 Obfelden, Ottenbach
 
-Andelfingen-Feuerthalen10
+Andelfingen-Feuerthalen11
 
 Adlikon, Andelfingen, Benken,
 Dachsen, Feuerthalen, Flurlingen,
@@ -855,7 +854,7 @@ Humlikon, Kleinandelfingen, LaufenUhwiesen, Marthalen, Oberstammheim,
 Ossingen, Trüllikon, Truttikon,
 Unterstammheim, Waltalingen
 
-Bauma14
+Bauma15
 
 Bäretswil, Bauma, Fischenthal
 
@@ -899,7 +898,7 @@ Geroldswil
 
 Geroldswil, Oetwil a. d. L., Weiningen
 
-Glattfelden-Eglisau-Rafz12
+Glattfelden-Eglisau-Rafz13
 
 Eglisau, Glattfelden, Hüntwangen,
 Rafz, Stadel, Wasterkingen, Weiach, Wil
@@ -920,7 +919,7 @@ Hinwil
 
 Hirzel-Schönenberg-Hütten Hirzel, Hütten, Schönenberg
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 19
 
@@ -928,7 +927,7 @@ Hirzel-Schönenberg-Hütten Hirzel, Hütten, Schönenberg
 
 Römisch-katholische Körperschaft – Kirchenordnung
 
-Hombrechtikon18
+Hombrechtikon19
 
 Bubikon (Gemeindeteil Wolfhausen),
 Grüningen, Hombrechtikon
@@ -937,7 +936,7 @@ Horgen
 
 Horgen
 
-Illnau-Effretikon17
+Illnau-Effretikon18
 
 Brütten, Illnau-Effretikon (ohne
 Gemeindeteil Kyburg), Lindau
@@ -1001,7 +1000,7 @@ Richterswil
 
 Richterswil
 
-Rickenbach-Seuzach13
+Rickenbach-Seuzach14
 
 Altikon, Dägerlen, Dinhard, Ellikon
 a. d. Th., Elsau, Hettlingen, Rickenbach,
@@ -1011,7 +1010,7 @@ Rümlang
 
 Rümlang
 
-18
+19
 
 Rüti
 
@@ -1022,7 +1021,7 @@ Schlieren
 
 Schlieren
 
-St. Petrus Embrachertal16
+St. Petrus Embrachertal17
 
 Embrach, Freienstein-Teufen, Lufingen,
 Oberembrach, Rorbas
@@ -1074,12 +1073,12 @@ Winterthur
 
 Winterthur
 
-Zell17
+Zell18
 
 Illnau-Effretikon (Gemeindeteil
 Kyburg), Schlatt, Weisslingen, Zell
 
-Zollikon-Zumikon11
+Zollikon-Zumikon12
 
 Zollikon, Zumikon
 
@@ -1149,7 +1148,7 @@ Zürich
 (Quartier Hirslanden sowie
 Hauptteil des Quartiers Hottingen)
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 21
 
