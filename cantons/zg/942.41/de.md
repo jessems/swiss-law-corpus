@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "942.41"
 title: "Gesetz über Lotterien und gewerbsmässige Wetten"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/108481/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/108484/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20436"
 format: "pdf"
 ---
@@ -16,12 +16,12 @@ Kanton Zug
 Gesetz
 über Lotterien und gewerbsmässige Wetten
 (Lotteriegesetz)
-Vom 6. Juli 1978 (Stand 1. Oktober 2013)
+Vom 6. Juli 1978 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 41 Bst. b der Kantonsverfassung1) sowie in Vollziehung des
-Bundesgesetzes betreffend die Lotterien und die gewerbsmässigen Wetten
-vom 8. Juni 19232),
+gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung1) sowie in Vollzie­
+hung des Bundesgesetzes betreffend die Lotterien und die gewerbsmässigen
+Wetten vom 8. Juni 19232), *
 beschliesst:
 
 1. Einführungsbestimmungen zum Bundesgesetz
@@ -29,14 +29,17 @@ beschliesst:
 § 1
 Sicherheitsdirektion *
 1
-Der Vollzug des Bundesgesetzes betreffend die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923 (nachstehend «Bundesgesetz» genannt)
+Der Vollzug des Bundesgesetzes betreffend die Lotterien und die gewerbs­
+mässigen Wetten vom 8. Juni 1923 (nachstehend «Bundesgesetz» genannt)
 obliegt der Sicherheitsdirektion. *
 2
 Die Sicherheitsdirektion entscheidet über: *
 1.
-Gesuche um Bewilligung zur Durchführung von Lotterien zu gemeinnützigen oder wohltätigen Zwecken (Art. 5 ff. des Bundesgesetzes);
+Gesuche um Bewilligung zur Durchführung von Lotterien zu gemein­
+nützigen oder wohltätigen Zwecken (Art. 5 ff. des Bundesgesetzes);
 2.
-Gesuche um Bewilligung für den gewerbsmässigen Handel mit Prämienlosen (Art. 28 des Bundesgesetzes);
+Gesuche um Bewilligung für den gewerbsmässigen Handel mit Prämi­
+enlosen (Art. 28 des Bundesgesetzes);
 
 1)
 2)
@@ -49,10 +52,11 @@ GS 21, 159
 1
 
 942.41
-3. * Gesuche um Durchführungsbewilligungen für interkantonal oder gesamtschweizerisch durchgeführte Lotterien und Wetten (Art. 15 der
-Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung
-und Ertragsverwendung von interkantonal oder gesamtschweizerisch
-durchgeführten Lotterien und Wetten)3).
+3. * Gesuche um Durchführungsbewilligungen für interkantonal oder ge­
+samtschweizerisch durchgeführte Lotterien und Wetten (Art. 15 der
+Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilli­
+gung und Ertragsverwendung von interkantonal oder gesamtschweize­
+risch durchgeführten Lotterien und Wetten)3).
 § 2
 Regierungsrat
 1
@@ -65,7 +69,9 @@ Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz2).
 § 3
 Bewilligungsvoraussetzungen
 1
-Die Bewilligung zur Ausgabe einer Lotterie wird nur erteilt, wenn ein Bedürfnis für einen gemeinnützigen, wohltätigen oder kulturellen Zweck nachgewiesen ist und im Übrigen die Bedingungen des Bundesgesetzes erfüllt
+Die Bewilligung zur Ausgabe einer Lotterie wird nur erteilt, wenn ein Be­
+dürfnis für einen gemeinnützigen, wohltätigen oder kulturellen Zweck nach­
+gewiesen ist und im Übrigen die Bedingungen des Bundesgesetzes erfüllt
 sind.
 2
 Für Geldlotterien gilt die weitere Einschränkung, dass es sich um eine
@@ -76,12 +82,16 @@ werden könnte.
 Verhältnis zu anderen Lotterien und Wetten
 1
 Es gelten die Bestimmungen
-a) der Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Lotterien3), insbesondere Art. 3;
-b) der Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten4).
+a) der Interkantonalen Vereinbarung betreffend die gemeinsame Durch­
+führung von Lotterien3), insbesondere Art. 3;
+b) der Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilli­
+gung und Ertragsverwendung von interkantonal oder gesamtschweize­
+risch durchgeführten Lotterien und Wetten4).
 § 5
 Höhe und Wert der Gewinne
 1
-Die Summe der nach ihrem wahren Wert geschätzten Gewinne muss mindestens 50 Prozent des Nominalbetrages der ausgegebenen Lose betragen.
+Die Summe der nach ihrem wahren Wert geschätzten Gewinne muss min­
+destens 50 Prozent des Nominalbetrages der ausgegebenen Lose betragen.
 3)
 2)
 3)
@@ -97,12 +107,14 @@ BGS 942.42
 942.41
 2
 
-Die Schätzung der Gewinne durch Sachverständige auf Kosten der Lotterieunternehmung bleibt vorbehalten.
+Die Schätzung der Gewinne durch Sachverständige auf Kosten der Lotte­
+rieunternehmung bleibt vorbehalten.
 § 6
 Lotteriereglement
 1
 Die Einzelheiten betreffend die Durchführung einer Lotterie sind in einem
-Lotteriereglement festzulegen, das der Genehmigung der Sicherheitsdirektion bedarf. *
+Lotteriereglement festzulegen, das der Genehmigung der Sicherheitsdirekti­
+on bedarf. *
 § 7
 Überwachung
 1
@@ -124,7 +136,8 @@ Betrag der zu Gunsten der Lotterie verfallenen Gewinne;
 4.
 Reinertrag der Lotterie.
 3
-Die Sicherheitsdirektion kann vom Veranstalter nach Abschluss der Lotterie einen Ausweis über die Verwendung des Reinertrages verlangen. *
+Die Sicherheitsdirektion kann vom Veranstalter nach Abschluss der Lotte­
+rie einen Ausweis über die Verwendung des Reinertrages verlangen. *
 § 9
 Bewilligungsgebühr
 1
@@ -139,7 +152,8 @@ der Beanspruchung der Behörden bestimmt und beträgt Fr. 50.– bis 1000.–.
 Bewilligungsvoraussetzungen
 1
 Die Bewilligung zum gewerbsmässigen Handel mit Prämienlosen wird nur
-an Bewerber erteilt, die vertrauenswürdig sind und über einen guten Leumund verfügen. Bei juristischen Personen wird die Bewilligung nur erteilt,
+an Bewerber erteilt, die vertrauenswürdig sind und über einen guten Leu­
+mund verfügen. Bei juristischen Personen wird die Bewilligung nur erteilt,
 wenn alle an der Geschäftsführung beteiligten Personen vertrauenswürdig
 sind.
 3
@@ -169,15 +183,20 @@ und ähnliche Veranstaltungen, bei denen über den Gewinn durch Ziehung
 von Losen oder Nummern oder durch ein ähnliches auf Zufall gestelltes
 Mittel entschieden wird.
 2
-Solche Veranstaltungen dürfen nur in Verbindung mit einem Unterhaltungsanlass oder einer Ausstellung durchgeführt werden. Lottospiele gelten
-als selbstständige Unterhaltungsanlässe. Die Ausgabe der Lose oder Einsatzkarten, die Losziehung und die Ausrichtung der Gewinne haben in unmittelbarem Zusammenhang mit dem Unterhaltungsanlass oder der Ausstellung zu erfolgen. Die Gewinne dürfen nicht in Geldbeträgen bestehen.
+Solche Veranstaltungen dürfen nur in Verbindung mit einem Unterhal­
+tungsanlass oder einer Ausstellung durchgeführt werden. Lottospiele gelten
+als selbstständige Unterhaltungsanlässe. Die Ausgabe der Lose oder Ein­
+satzkarten, die Losziehung und die Ausrichtung der Gewinne haben in un­
+mittelbarem Zusammenhang mit dem Unterhaltungsanlass oder der Aus­
+stellung zu erfolgen. Die Gewinne dürfen nicht in Geldbeträgen bestehen.
 § 13
 Bewilligungspflicht
 1
 Lotterien des kantonalen Rechtes sind bewilligungspflichtig.
 2
 Keiner Bewilligung bedürfen Veranstaltungen, bei denen jedermann ohne
-Leistung eines Einsatzes in irgendwelcher Form an einer Losziehung teilnehmen kann.
+Leistung eines Einsatzes in irgendwelcher Form an einer Losziehung teil­
+nehmen kann.
 § 14
 Bewilligungsvoraussetzungen
 1
@@ -196,8 +215,8 @@ Die Höchstspielsumme für eine Lotterie des kantonalen Rechtes beträgt
 Fr. 20 000.–.
 2
 Bei Veranstaltungen für gemeinnützige, wohltätige oder kulturelle Zwecke
-kann die Spielsumme durch die Sicherheitsdirektion angemessen erhöht
-werden. *
+kann die Spielsumme durch den Regierungsrat angemessen erhöht wer­
+den.1) *
 § 16
 Bewilligungsbehörden
 1
@@ -206,7 +225,9 @@ Gemeinde, in welcher die Veranstaltung durchgeführt wird. *
 2
 …*
 3
-Das Gesuch um Bewilligung der Veranstaltung ist rechtzeitig vor dem Unterhaltungsanlass mit den erforderlichen Angaben der zuständigen Bewilligungsbehörde einzureichen. *
+Das Gesuch um Bewilligung der Veranstaltung ist rechtzeitig vor dem Un­
+terhaltungsanlass mit den erforderlichen Angaben der zuständigen Bewilli­
+gungsbehörde einzureichen. *
 4
 …*
 § 17
@@ -217,30 +238,40 @@ Die Bewilligung ist zu verweigern:
 Organisationen, deren Zweck vorwiegend kommerzieller Natur ist
 oder allein in der Durchführung von Lotterien besteht;
 2.
-wenn der verantwortliche Vertreter des Veranstalters keine Gewähr für
-die korrekte Durchführung der Lotterie bietet;
+wenn der verantwortliche Vertreter des Veranstalters keine Gewähr
+für die korrekte Durchführung der Lotterie bietet;
 3.
-wenn der Veranstalter im gleichen Kalenderjahr bereits eine oder mehrere Lotterien mit einer Spielsumme von zusammen Fr. 20 000.–
+wenn der Veranstalter im gleichen Kalenderjahr bereits eine oder
+mehrere Lotterien mit einer Spielsumme von zusammen Fr. 20 000.–
 durchgeführt hat.
 2
-Gegen den Entscheid des Gemeinde- oder Regierungsrates kann nach den
-Vorschriften des Verwaltungsrechtspflegegesetzes Beschwerde geführt werden. *
+Gegen den Entscheid des Gemeinde­ oder Regierungsrates kann nach den
+Vorschriften des Verwaltungsrechtspflegegesetzes Beschwerde geführt wer­
+den. *
 § 18
 Bewilligungsgebühr
 1
 Die Bewilligungsgebühr beträgt 2 Prozent der bewilligten Spielsumme.
 2
 Bleibt der Wert der verkauften Lose oder der geleisteten Einsätze unter der
-bewilligten Spielsumme, entsteht daraus kein Anspruch auf Gebührenreduktion.
+bewilligten Spielsumme, entsteht daraus kein Anspruch auf Gebührenreduk­
+tion.
+1)
+
+Delegation an die Sicherheitsdirektion für die angemessene Erhöhung der Spielsumme bei
+Veranstaltungen für gemeinnützige, wohltätige oder kulturelle Zwecke (§ 8 Abs. 1 Ziff. 1
+der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
 
 5
 
 942.41
 3
 
-Wird eine bewilligte Veranstaltung aus stichhaltigen Gründen nicht durchgeführt, kann die Bewilligungsbehörde die Durchführung der Veranstaltung
+Wird eine bewilligte Veranstaltung aus stichhaltigen Gründen nicht durch­
+geführt, kann die Bewilligungsbehörde die Durchführung der Veranstaltung
 innert der folgenden sechs Monate ohne zusätzliche Gebühr gestatten. Ist
-die Durchführung innert sechs Monaten nicht möglich, erlischt die ursprüngliche Bewilligung, und die Gebühr reduziert sich auf Fr. 20.–.
+die Durchführung innert sechs Monaten nicht möglich, erlischt die ur­
+sprüngliche Bewilligung, und die Gebühr reduziert sich auf Fr. 20.–.
 4
 Die Gebühr ist innert zehn Tagen nach der Veranstaltung zu bezahlen.
 5
@@ -249,7 +280,9 @@ Zwecke kann die Gebühr erlassen werden. *
 § 19
 Durchführung der Lotterie
 1
-Lose dürfen bei Lotterien mit einer Spielsumme bis zu Fr. 5000.– frühestens 14 Tage, bei Lotterien mit einer Spielsumme von über Fr. 5000.– frühestens 20 Tage vor dem betreffenden Anlass verkauft werden.
+Lose dürfen bei Lotterien mit einer Spielsumme bis zu Fr. 5000.– frühes­
+tens 14 Tage, bei Lotterien mit einer Spielsumme von über Fr. 5000.– frü­
+hestens 20 Tage vor dem betreffenden Anlass verkauft werden.
 2
 Einsatzkarten für Lottoveranstaltungen dürfen nur während des Anlasses
 und nur dort, wo dieser stattfindet, verkauft werden.
@@ -258,21 +291,28 @@ Der Preis des einzelnen Loses bei einer Lotterie und der Einsatzkarte bei
 einer Lottoveranstaltung darf höchstens Fr. 2.–, der Preis einer Dauerkarte
 höchstens Fr. 40.– betragen. *
 4
-Lose oder Einsatzkarten dürfen nur bis zum Betrag der bewilligten Spielsumme verkauft werden. Zu diesem Zwecke muss der Lottoveranstalter die
+Lose oder Einsatzkarten dürfen nur bis zum Betrag der bewilligten Spiel­
+summe verkauft werden. Zu diesem Zwecke muss der Lottoveranstalter die
 geleisteten Einsätze laufend addieren.
 § 20
 Höhe und Wert der Gewinne
 1
 Die Gewinnsumme muss mindestens 50 Prozent der Spielsumme betragen.
 2
-Der Wert der Gewinne richtet sich nach ihrem Marktwert. Die Bewilligungsbehörde kann auf Kosten des Veranstalters eine amtliche Schätzung
+Der Wert der Gewinne richtet sich nach ihrem Marktwert. Die Bewilli­
+gungsbehörde kann auf Kosten des Veranstalters eine amtliche Schätzung
 der Gewinne anordnen.
 3
-Den Naturalgaben gleichgestellt sind Gutscheine für nach Art und Wert genau bezeichnete Waren oder Dienstleistungen.
+Den Naturalgaben gleichgestellt sind Gutscheine für nach Art und Wert
+genau bezeichnete Waren oder Dienstleistungen.
 4
-Bei Beginn einer Veranstaltung muss eine Liste der zu gewinnenden Naturalgaben mit ihrem Wert vorhanden sein. Diese Liste ist der Bewilligungsbehörde oder den Kontrollorganen vorzuweisen und der Abrechnung beizulegen.
+Bei Beginn einer Veranstaltung muss eine Liste der zu gewinnenden Natu­
+ralgaben mit ihrem Wert vorhanden sein. Diese Liste ist der Bewilligungs­
+behörde oder den Kontrollorganen vorzuweisen und der Abrechnung beizu­
+legen.
 5
-Fällt eine Naturalgabe mehreren Gewinnern gemeinsam zu, ist die Verteilung der Gewinne dem Veranstalter zu überlassen.
+Fällt eine Naturalgabe mehreren Gewinnern gemeinsam zu, ist die Vertei­
+lung der Gewinne dem Veranstalter zu überlassen.
 
 6
 
@@ -294,7 +334,8 @@ Ausweis über Höhe und Verwendungszweck des Reinertrages verlangen. *
 § 22
 Aufsicht und Überwachung
 1
-Die Aufsicht über Lotterien des kantonalen Rechts übt die Bewilligungsbehörde aus. *
+Die Aufsicht über Lotterien des kantonalen Rechts übt die Bewilligungs­
+behörde aus. *
 2
 …*
 
@@ -306,14 +347,15 @@ Bewilligungspflicht
 Die gewerbsmässige Vermittlung und Eingehung von Wetten aller Art und
 weiterer Glücksspiele bedarf einer Bewilligung der Sicherheitsdirektion. *
 2
-Die Bewilligung wird nur an Bewerber erteilt, die Gewähr für eine einwandfreie Durchführung der Wetten bieten.
+Die Bewilligung wird nur an Bewerber erteilt, die Gewähr für eine
+einwandfreie Durchführung der Wetten bieten.
 § 24
 Spielbedingungen
 1
 Der Wetteinsatz darf Fr. 5.– nicht übersteigen.
 2
-Vom Gesamtbetrag des Wetteinsatzes sind 70 Prozent an die Wettenden zu
-verteilen.
+Vom Gesamtbetrag des Wetteinsatzes sind 70 Prozent an die Wettenden
+zu verteilen.
 3
 Der Reinerlös ist für die Deckung der Unkosten der Veranstaltung, zur
 Förderung des Sportes oder für einen gemeinnützigen Zweck zu verwenden.
@@ -330,13 +372,16 @@ aber Franken 50.–.
 § 26
 Interne Vereinsveranstaltungen
 1
-Vereine und Organisationen, die in geschlossenem Kreise Glücks- und Unterhaltungsspiele durchführen, bedürfen hierzu keiner Bewilligung.
+Vereine und Organisationen, die in geschlossenem Kreise Glücks­ und
+Unterhaltungsspiele durchführen, bedürfen hierzu keiner Bewilligung.
 § 27
 Öffentliche Anlässe
 1
-Öffentliche Glücks- und Unterhaltungsspiele um ausgesetzte Naturalgaben
-an Märkten und Festen können vom Gemeinderat jener Gemeinde, in welcher die Veranstaltung stattfindet, bewilligt werden, sofern die Spiele nach
-landesüblichen Begriffen keine übermässigen Gewinne oder Verluste ermöglichen.
+Öffentliche Glücks­ und Unterhaltungsspiele um ausgesetzte Naturalgaben
+an Märkten und Festen können vom Gemeinderat jener Gemeinde, in wel­
+cher die Veranstaltung stattfindet, bewilligt werden, sofern die Spiele nach
+landesüblichen Begriffen keine übermässigen Gewinne oder Verluste er­
+möglichen.
 2
 Der Bewilligungsbehörde ist ein Plan mit Wertangabe der ausgesetzten
 Preise einzureichen.
@@ -344,43 +389,80 @@ Preise einzureichen.
 Die Gebühr bemisst sich nach dem Verwaltungsgebührentarif1).
 
 4. Erträge der SWISSLOS Interkantonale Landeslotterie und
-der Sport-Toto-Gesellschaft *
+der Sport­Toto­Gesellschaft *
 § 27bis *
 1
-Der Kanton Zug ist Mitglied der Genossenschaft SWISSLOS Interkantonale Landeslotterie und des Vereins Sport-Toto-Gesellschaft.
+Der Kanton Zug ist Mitglied der Genossenschaft SWISSLOS Interkanto­
+nale Landeslotterie und des Vereins Sport­Toto­Gesellschaft.
 2
-Der Regierungsrat legt die Aufteilung des Anteils des Kantons Zug am Ertrag der SWISSLOS Interkantonale Landeslotterie zwischen dem Lotteriefonds und dem Sport-Toto-Fonds fest.
-3
-Der dem Lotteriefonds zufliessende Anteil des Kantons am Ertrag der
-SWISSLOS Interkantonalen Landeslotterie verwendet der Regierungsrat
-ausschliesslich für wohltätige, gemeinnützige oder kulturelle Zwecke. Beiträge werden nur an Vorhaben mit einem Bezug zum Kanton Zug oder an
-Vorhaben mit gesamtschweizerischer Bedeutung ausgerichtet. Für den
-Sport-Toto-Anteil gelten die Bestimmungen des Sportgesetzes2).
-4
-Der Regierungsrat orientiert periodisch über die Mittelverwendung.
+Der Regierungsrat legt die Aufteilung des Anteils des Kantons Zug am Er­
+trag der SWISSLOS Interkantonale Landeslotterie zwischen dem Lotterie­
+fonds und dem Sport­Toto­Fonds fest.
 
 1)
-2)
 
 8
 
 BGS 641.1
-BGS 417.1
 
 942.41
+3
+
+Der dem Lotteriefonds zufliessende Anteil des Kantons am Ertrag der
+SWISSLOS Interkantonale Landeslotterie verwendet der Regierungsrat aus­
+schliesslich für wohltätige, gemeinnützige oder kulturelle Zwecke. Beiträge
+werden nur an Vorhaben mit einem Bezug zum Kanton Zug, an Vorhaben
+mit gesamtschweizerischer Bedeutung und für sofortige Hilfeleistungen bei
+Katastrophen im In­ und Ausland sowie bei Kriegen ausgerichtet. Für den
+Sport­Toto­Anteil gelten die Bestimmungen des Sportgesetzes 1).2) 3) 4) *
+4
+Der Regierungsrat orientiert periodisch über die Mittelverwendung.
+
 5. Strafen und Massnahmen
 § 28
 Strafen
 1
-Übertretungen dieses Gesetzes sowie der gestützt darauf erlassenen Verfügungen werden, soweit nicht Strafbestimmungen des Bundes zur Anwendung gelangen, mit Busse gemäss Übertretungsstrafgesetz1) bestraft. *
+Übertretungen dieses Gesetzes sowie der gestützt darauf erlassenen Verfü­
+gungen werden, soweit nicht Strafbestimmungen des Bundes zur Anwen­
+dung gelangen, mit Busse gemäss Übertretungsstrafgesetz5) bestraft. *
 2
 In leichten Fällen kann die Bewilligungsbehörde einen Verweis erteilen.
 § 29
 Massnahmen
 1
-Die Bewilligungsbehörde kann Organisatoren, deren Vertreter oder Beauftragte gegen Bestimmungen dieser Gesetze oder der sich darauf stützenden
-Verfügungen verstossen haben, die Erteilung einer Bewilligung nach kantonalem Recht während höchstens fünf Jahren verweigern.
+Die Bewilligungsbehörde kann Organisatoren, deren Vertreter oder Beauf­
+tragte gegen Bestimmungen dieser Gesetze oder der sich darauf stützenden
+Verfügungen verstossen haben, die Erteilung einer Bewilligung nach kanto­
+nalem Recht während höchstens fünf Jahren verweigern.
 
+1)
+2)
+
+3)
+
+4)
+
+5)
+
+BGS 417.1
+Delegation an die zuständige Direktion für Beiträge für wohltätige, gemeinnützige und kul­
+turelle Zwecke zu Lasten des Fonds bis Fr. 10'000.– im Einzelfall (§ 3 Abs. 1 Ziff. 4 der
+Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+Delegation an die Direktion des Innern für Beiträge zu Lasten des Fonds für wohltätige,
+gemeinnützige und kulturelle Zwecke an kantonal tätige Institutionen und Gruppen, die
+Kinder­ und Jugendprobleme zu lösen suchen oder Kindern und Jugendlichen eine sinnvol­
+le Freizeitgestaltung ermöglichen, sofern sie im Einzelfall den Betrag von Fr. 20'000.– und
+insgesamt pro Jahr Fr. 200'000.– nicht übersteigen (§ 4 Abs. 1 Ziff. 10 der Delegationsver­
+ordnung (DelV) vom 28. November 2017, BGS 153.3).
+Delegation an die Direktion für Bildung und Kultur für Beiträge zur Förderung des kulturel­
+len Lebens zu Lasten des Fonds für wohltätige, gemeinnützige und kulturelle Zwecke, so­
+fern sie im Einzelfall den Betrag von Fr. 20'000.– nicht übersteigen (§ 5 Abs. 1 Ziff. 2 der
+Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+BGS 312.1
+
+9
+
+942.41
 6. Schlussbestimmungen
 § 30
 Inkrafttreten
@@ -392,26 +474,26 @@ Der Regierungsrat hat das Gesetz zu vollziehen.
 § 31
 Aufhebung bisherigen Rechts
 1
-Gleichzeitig wird die kantonale Vollziehungsverordnung zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten vom 20. Dezember 19242) mit den Abänderungen und Ergänzungen vom 17. Dezember
-19543), vom 8. Februar 19574) und vom 11. Mai 19655) aufgehoben.
+Gleichzeitig wird die kantonale Vollziehungsverordnung zum Bundesge­
+setz betreffend die Lotterien und die gewerbsmässigen Wetten vom 20. De­
+zember 19241) mit den Abänderungen und Ergänzungen vom 17. Dezember
+19542), vom 8. Februar 19573) und vom 11. Mai 19654) aufgehoben.
 
 1)
 2)
 3)
 4)
-5)
 
-BGS 312.1
+10
+
 GS 12, 53
 GS 17, 181
 GS 17, 367
 GS 19, 39
 
-9
-
 942.41
 
-Änderungstabelle - Nach Beschluss
+Änderungstabelle ­ Nach Beschluss
 Beschluss
 06.07.1978
 06.04.1989
@@ -441,8 +523,10 @@ Beschluss
 28.08.2009
 28.08.2009
 23.05.2013
-
-10
+31.08.2017
+31.08.2017
+28.11.2017
+28.11.2017
 
 Inkrafttreten
 06.07.1978
@@ -473,6 +557,10 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.10.2013
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -503,6 +591,10 @@ Titel 4.
 § 21 Abs. 1
 § 21 Abs. 3
 § 28 Abs. 1
+Ingress
+§ 27bis Abs. 3
+§ 15 Abs. 2
+§ 27bis Abs. 3
 
 Änderung
 Erstfassung
@@ -530,6 +622,10 @@ eingefügt
 geändert
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -563,158 +659,184 @@ GS 29, 33
 GS 29, 933
 GS 29, 933
 GS 2013/052
-
-942.41
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-§1
-§ 1 Abs. 1
-§ 1 Abs. 2
-§ 1 Abs. 2, 3.
-§ 2 Abs. 1
-§4
-§ 6 Abs. 1
-§ 7 Abs. 1
-§ 8 Abs. 2
-§ 8 Abs. 3
-§ 15 Abs. 2
-§ 16 Abs. 1
-§ 16 Abs. 2
-§ 16 Abs. 3
-§ 16 Abs. 4
-§ 17 Abs. 2
-§ 18 Abs. 5
-§ 19 Abs. 3
-§ 21 Abs. 1
-§ 21 Abs. 3
-§ 22 Abs. 1
-§ 22 Abs. 2
-§ 23 Abs. 1
-Titel 4.
-§ 27bis
-§ 28 Abs. 1
-§ 28 Abs. 1
-
-Beschluss
-06.07.1978
-22.12.1998
-22.12.1998
-22.12.1998
-04.05.2006
-22.12.1998
-04.05.2006
-22.12.1998
-22.12.1998
-22.12.1998
-22.12.1998
-03.10.2000
-06.04.1989
-06.04.1989
-06.04.1989
-30.11.2006
-06.04.1989
-06.04.1989
-06.04.1989
-28.08.2009
-28.08.2009
-26.11.2006
-26.11.2006
-22.12.1998
-04.05.2006
-04.05.2006
-22.12.2005
-23.05.2013
-
-Inkrafttreten
-06.07.1978
-01.01.1999
-01.01.1999
-01.01.1999
-15.07.2006
-01.01.1999
-15.07.2006
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-14.10.2000
-01.07.1989
-01.07.1989
-01.07.1989
-01.01.2008
-01.07.1989
-01.07.1989
-01.07.1989
-01.01.2009
-01.01.2009
-01.01.2008
-01.01.2008
-01.01.1999
-15.07.2006
-15.07.2006
-01.01.2007
-01.10.2013
-
-Änderung
-Erstfassung
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-geändert
-
-GS Fundstelle
-GS 21, 159
-GS 26, 191
-GS 26, 191
-GS 26, 191
-GS 28, 723
-GS 26, 191
-GS 28, 723
-GS 26, 191
-GS 26, 191
-GS 26, 191
-GS 26, 191
-GS 26, 731
-GS 23, 307
-GS 23, 307
-GS 23, 307
-GS 29, 33
-GS 23, 307
-GS 23, 307
-GS 23, 307
-GS 29, 933
-GS 29, 933
-GS 29, 33
-GS 29, 33
-GS 26, 191
-GS 28, 723
-GS 28, 723
-GS 28, 635
-GS 2013/052
+GS 2017/057
+GS 2017/057
+GS 2017/075
+GS 2017/075
 
 11
+
+942.41
+
+Änderungstabelle ­ Nach Artikel
+Element
+Erlass
+Ingress
+§1
+§ 1 Abs. 1
+§ 1 Abs. 2
+§ 1 Abs. 2, 3.
+§ 2 Abs. 1
+§4
+§ 6 Abs. 1
+§ 7 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 3
+§ 15 Abs. 2
+§ 15 Abs. 2
+§ 16 Abs. 1
+§ 16 Abs. 2
+§ 16 Abs. 3
+§ 16 Abs. 4
+§ 17 Abs. 2
+§ 18 Abs. 5
+§ 19 Abs. 3
+§ 21 Abs. 1
+§ 21 Abs. 3
+§ 22 Abs. 1
+§ 22 Abs. 2
+§ 23 Abs. 1
+Titel 4.
+§ 27bis
+§ 27bis Abs. 3
+§ 27bis Abs. 3
+§ 28 Abs. 1
+§ 28 Abs. 1
+
+12
+
+Beschluss
+06.07.1978
+31.08.2017
+22.12.1998
+22.12.1998
+22.12.1998
+04.05.2006
+22.12.1998
+04.05.2006
+22.12.1998
+22.12.1998
+22.12.1998
+22.12.1998
+03.10.2000
+28.11.2017
+06.04.1989
+06.04.1989
+06.04.1989
+30.11.2006
+06.04.1989
+06.04.1989
+06.04.1989
+28.08.2009
+28.08.2009
+26.11.2006
+26.11.2006
+22.12.1998
+04.05.2006
+04.05.2006
+31.08.2017
+28.11.2017
+22.12.2005
+23.05.2013
+
+Inkrafttreten
+06.07.1978
+01.01.2018
+01.01.1999
+01.01.1999
+01.01.1999
+15.07.2006
+01.01.1999
+15.07.2006
+01.01.1999
+01.01.1999
+01.01.1999
+01.01.1999
+14.10.2000
+01.01.2018
+01.07.1989
+01.07.1989
+01.07.1989
+01.01.2008
+01.07.1989
+01.07.1989
+01.07.1989
+01.01.2009
+01.01.2009
+01.01.2008
+01.01.2008
+01.01.1999
+15.07.2006
+15.07.2006
+01.01.2018
+01.01.2018
+01.01.2007
+01.10.2013
+
+Änderung
+Erstfassung
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 21, 159
+GS 2017/057
+GS 26, 191
+GS 26, 191
+GS 26, 191
+GS 28, 723
+GS 26, 191
+GS 28, 723
+GS 26, 191
+GS 26, 191
+GS 26, 191
+GS 26, 191
+GS 26, 731
+GS 2017/075
+GS 23, 307
+GS 23, 307
+GS 23, 307
+GS 29, 33
+GS 23, 307
+GS 23, 307
+GS 23, 307
+GS 29, 933
+GS 29, 933
+GS 29, 33
+GS 29, 33
+GS 26, 191
+GS 28, 723
+GS 28, 723
+GS 2017/057
+GS 2017/075
+GS 28, 635
+GS 2013/052
