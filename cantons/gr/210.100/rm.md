@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "rm"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/49387/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/49396/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.100
 
 Lescha introductiva tar il cudesch civil svizzer1) * (LItCCS)
-dals 12-06-1994 (versiun dals 01-01-2017)
+dals 12-06-1994 (versiun dals 01-01-2018)
 
 acceptada dal pievel ils 12 da zercladur 19942)
 
@@ -1237,6 +1237,15 @@ custs.
 2
 En moda subsidiara ston els vegnir surpigliads da la communitad ch'è cumpetenta
 per il sustegn tenor il dretg public. Las disposiziuns correspundentas èn applitgablas.
+Art. 63b *
+Custs en connex cun mesiras medicinalas
+1
+Ils custs en connex cun mesiras medicinalas che resultan en la procedura dal
+plazzament per motivs da provediment e che n'èn betg part dals custs da la
+procedura giudiziala u che na vegnan betg pajads da las assicuranzas da malsauns,
+ston vegnir pajads da la persuna, a la quala la procedura sa referescha.
+2
+Custs nunincassabels ston vegnir surpigliads da la vischnanca da domicil.
 Art. 64
 
 4. archivaziun
@@ -1269,16 +1278,6 @@ Art. 66
 En in'ordinaziun regla la regenza en spezial ils detagls davart:
 a)
 l'organisaziun da las autoritads per la protecziun d'uffants e da creschids;
-b)
-la direcziun da las curatellas;
-c)
-il plazzament per motivs d'assistenza;
-d)
-ils custs da procedura e da mesiras, en spezial las taxas sco er l'indemnisaziun
-e la cumpensaziun da las spesas dals procuraturs;
-e)
-l'indemnisaziun dals commembers da las autoritads en uffizi accessoric.
-
 1)
 
 DG 170.050
@@ -1286,6 +1285,17 @@ DG 170.050
 21
 
 210.100
+b)
+c)
+d)
+e)
+
+la direcziun da las curatellas;
+il plazzament per motivs d'assistenza;
+ils custs da procedura e da mesiras, en spezial las taxas sco er l'indemnisaziun
+e la cumpensaziun da las spesas dals procuraturs;
+l'indemnisaziun dals commembers da las autoritads en uffizi accessoric.
+
 2.3. DRETG D'IERTA
 2.3.1. Dretg d'ierta legal e disposiziuns per causa da mort
 Art. 67
@@ -1328,6 +1338,10 @@ l'artitgel 22 alinea 3.
 Per il depositur sto vegnir emessa ina retschavida, en la quala sto vegnir rendì
 attent ch'el stoppia – en cas da partenza da la vischnanca – procurar ch'il deposit
 vegnia surdà al nov uffizi cumpetent.
+
+22
+
+210.100
 Art. 70
 2. conservaziun
 1
@@ -1339,10 +1353,6 @@ Davart las entradas e davart las sortidas sto vegnir manà in register spezial.
 Las disposiziuns testamentaras ed ils contracts d'ierta ston vegnir registrads e
 conservads en ina cuverta bain serrada en in lieu segir che n'è betg accessibel a
 persunas nunautorisadas.
-
-22
-
-210.100
 Art. 71
 3. consegna
 1
@@ -1386,6 +1396,9 @@ sche betg tut ils ertavels n'èn enconuschents;
 2.
 sch'ils ertavels enconuschents n'èn betg tuts preschents, represchentads u abels
 d'agir e sche la sigillaziun para d'esser giustifitgada tenor las circumstanzas;
+23
+
+210.100
 3.
 sch'in ertavel pretenda in inventari public;
 4.
@@ -1397,10 +1410,6 @@ immediatamain annunzia al derschader singul da la dretgira regiunala. *
 3
 La sigillaziun vegn fatga dal derschader singul da la dretgira regiunala u d'in auter
 emploià da la dretgira regiunala. *
-
-23
-
-210.100
 Art. 75
 2. inventari da segiranza
 1
@@ -1447,20 +1456,20 @@ vegnir mess en salv en in lieu segir suenter lur registraziun en l'inventari.
 Objects movibels, dals quals la conservaziun è colliada cun custs sproporziunads u
 cun dischavantatgs essenzials, po l'administratur d'ierta ingiantar u vender uschè
 bain sco pussaivel.
+24
+
+210.100
 3
+
 Bains immobigliars pon mo vegnir vendids cun il consentiment da tut ils ertavels.
+
 Art. 79
 4. manar vinavant la fatschenta
 1
 L'administratur d'ierta sto procurar che la fatschenta dal testader vegnia manada
 vinavant en l'interess dals ertavels e dals crediturs, sch'ina interrupziun da la
 fatschenta avess dischavantatgs per l'ierta.
-
-24
-
-210.100
 2
-
 Sch'il derschader singul da la dretgira regiunala permetta ch'in cunertavel mainia
 vinavant la fatschenta dal testader, decida el er davart eventualas pretensiuns da
 garanzia dals cunertavels. *
@@ -1501,6 +1510,13 @@ derschader singul da la dretgira regiunala. *
 L'administratur d'ierta è obligà da communitgar al derschader singul da la dretgira
 regiunala, cur che sia activitad è terminada. *
 
+1)
+
+DG 219.300
+
+25
+
+210.100
 2.3.3. Partiziun d'ierta
 Art. 84
 I. Valur imputabla da bains immobigliars
@@ -1509,17 +1525,8 @@ Sch'ils ertavels na pon betg sa cunvegnir davart la valur imputabla da bains
 immobigliars en il senn da l'artitgel 618, è il derschader singul da la dretgira
 regiunala cumpetent per nominar ils experts; el incumbensescha per regla la
 cumissiun uffiziala da stimaziun. *
-1)
-
-DG 219.300
-
-25
-
-210.100
 2
-
-Il recurs sa drizza tenor il cudesch da procedura civila 1). *
-
+Il recurs sa drizza tenor il cudesch da procedura civila 2). *
 Art. 85
 II. Plant da partiziun d'ierta
 1
@@ -1528,7 +1535,7 @@ ordinaziuns necessarias per sclerir ils fatgs.
 2
 En spezial po el ordinar a las partidas da prender ulteriuras posiziuns en scrit u a
 bucca davart tschertas dumondas ed incumbensar ina partida da cumprovar tschertas
-pretensiuns ch'ella ha fatg, uschenavant ch'il cudesch civil svizzer 2) na cuntegna betg
+pretensiuns ch'ella ha fatg, uschenavant ch'il cudesch civil svizzer 3) na cuntegna betg
 prescripziuns divergentas davart la repartiziun da la cumprova.
 3
 La dretgira po ordinar d'uffizi u sin proposta ulteriuras retschertgas da cumprova.
@@ -1557,6 +1564,16 @@ ils ischs ed ils barcuns;
 ils indrizs colliads architectonicamain cun l'edifizi sco maschinas, motors,
 ascensurs, conducts da bischens, conducts electrics, indrizs sanitars,
 stgaudaments, chalderas, bigls, foss da puschina e.u.v.
+
+2)
+3)
+
+26
+
+CS 272
+CS 210
+
+210.100
 Art. 87
 II. Parts accessoricas
 1
@@ -1572,15 +1589,7 @@ n'èn betg avant maun ils indrizs correspundents ch'èn colliads cun l'edifizi e
 ch'èn necessaris tenor l'isanza locala per far diever da las abitaziuns;
 4.
 deposits da butschins, curunas e.u.v. sco er ils apparats da stizzar fieu.
-1)
-2)
 
-26
-
-CS 272
-CS 210
-
-210.100
 2.4.2. Scumond da parcellaziun
 Art. 88
 I. Grondezza da la parcella
@@ -1621,6 +1630,13 @@ Art. 92 *
 
 …
 
+1)
+
+ussa: departament d'economia publica e fatgs socials
+
+27
+
+210.100
 Art. 93 *
 
 …
@@ -1633,13 +1649,6 @@ Art. 95 *
 
 …
 
-1)
-
-ussa: departament d'economia publica e fatgs socials
-
-27
-
-210.100
 Art. 96
 
 VIII. Plantas
@@ -1689,7 +1698,12 @@ IX. Mirs-spartafieu
 1
 Sche construcziuns autas vegnan construidas en moda serrada, ston vegnir
 installads mirs-spartafieu.
+
+28
+
+210.100
 2
+
 Quels pon vegnir mess sin il cunfin, uschia ch'ina da lur mesadads è plazzada sin il
 terren dal vischin.
 3
@@ -1698,12 +1712,7 @@ cumprar en cun pajar ina contribuziun. Questa importa per regla la mesadad dals
 custs da construcziun, po dentant vegnir reducida correspundentamain, sch'il mir
 vegn duvrà en moda reducida. Il mir daventa qua tras cumproprietad dals dus
 vischins.
-
-28
-
-210.100
 4
-
 Da mirs-spartafieu gia existents po il vischin far cundiever per sia construcziun,
 sche quels mirs stattan sin il cunfin. Ultra da la contribuziun per ils custs da
 construcziun sto el pajar la mesadad da la valur da la strivla da terren, sin la quala
@@ -1742,7 +1751,12 @@ bain immobigliar da quel proprietari che l'ha construì, premess ch'ins na saja 
 cunvegnì autramain. Sch'i na po ni vegnir cumprovà ni vegnir concludì cun
 segirezza or da la funcziun dal mir da sustegn da tge proprietari ch'il mir era vegnì
 construì, vegn supponì ch'il mir saja en cumproprietad dals vischins.
+
+29
+
+210.100
 3
+
 Sch'il vischin, che n'è betg cumproprietari dal mir da sustegn al cunfin u sin il
 cunfin, fa – suenter ch'il mir è vegnì construì – midadas da construcziun che
 constituissan per el l'obligaziun da vischin da construir in mir da sustegn, po vegnir
@@ -1753,10 +1767,6 @@ senn.
 Per mirs da sustegn communabels valan ils medems princips areguard l'obligaziun
 da mantegniment ed areguard las midadas da construcziun sco per ils mirs-spartafieu
 (art. 99 da questa lescha).
-
-29
-
-210.100
 Art. 101
 XI. Clasiras
 1
@@ -1800,7 +1810,11 @@ immobigliar cunfinant.
 Il dretg da passadi per volver l'arader permetta a l'autorisà dad ir – da la vart
 fruntala da ses er – cun sia manadira fin 4 m en il bain immobigliar cunfinant e da
 volver là l'arader.
+30
+
+210.100
 4
+
 Per far diever dal dretg da passadi per arar e per volver l'arader dastgan saivs da
 pastgira vegnir allontanadas, ston dentant vegnir restabilidas en moda equivalenta
 suenter l'arar.
@@ -1812,11 +1826,7 @@ dumonda – in termin per far la racolta. Sch'el n'observa betg quest termin, ha
 suprastanza communala d'ordinar las mesiras necessarias per far diever dal dretg da
 passadi per arar e per volver l'arader. Resalvadas restan las disposiziuns penalas da
 las ordinaziuns communalas funsilas.
-30
-
-210.100
 6
-
 Tgi che fa diever dal dretg da passadi per arar e per volver l'arader e violescha las
 disposiziuns da quest artitgel, sto remplazzar il donn chaschunà.
 Art. 105
@@ -1855,7 +1865,9 @@ cas d'urgenza e sch'ina autra via n'è betg avant maun, po excepziunalmain vegni
 charrà da la mesadad da favrer fin il 1. da mars er sur terren senza naiv e betg schelà.
 Sch'i resulta qua tras in donn considerabel per il proprietari dal bain immobigliar, sto
 quest donn vegnir indemnisà.
+31
 
+210.100
 2.4.4. Disposiziuns da dretg public
 Art. 108
 I. Segns publics da mesiraziun
@@ -1865,10 +1877,6 @@ da mesiraziun sin lur bains immobigliars u a lur cunfins.
 2
 Eventualas dispitas concernent donns da cultira vegnan giuditgadas definitivamain
 dals stimaders uffizials.
-
-31
-
-210.100
 Art. 109
 II. Procedura da termaziun da dretg privat
 1
@@ -1906,6 +1914,15 @@ corporaziuns e d'instituziuns da dretg public a la perscrutaziun.
 4
 …*
 
+1)
+2)
+
+32
+
+CS 272
+DG 490.150
+
+210.100
 2.4.5. Bigls, funtaunas ed aua sutterrana
 Art. 112
 I. Utilisaziun da bigls esters
@@ -1916,16 +1933,6 @@ bavrar il muvel, uschenavant che quai po succeder senza donns considerabels.
 2
 En quest cas è l'utilisader obligà da sa participar en moda adequata al nettegiament
 ed – en cas d'ina cunutilisaziun pli lunga – er al mantegniment dal bigl.
-
-1)
-2)
-
-32
-
-CS 272
-DG 490.150
-
-210.100
 Art. 113
 II. Deviaziun da funtaunas, d'autras auas privatas e d'aua sutterrana
 1
@@ -1967,6 +1974,9 @@ ni engrevgiar lur utilisaziun en moda smesirada.
 2
 En cas da dispita decida la regenza.
 
+33
+
+210.100
 2.4.6. Chaussas senza patrun e chaussas publicas
 Art. 116
 I. Terren gudagnà tras correcziun
@@ -1979,13 +1989,6 @@ II. Objects natirals ed antiquitads senza patrun
 L'attribuziun d'objects natirals u d'antiquitads senza patrun d'ina valur scientifica
 considerabla sa drizza tenor las disposiziuns da la lescha chantunala davart la
 protecziun da la natira e da la patria1) (art. 724).
-1)
-
-DG 496.000
-
-33
-
-210.100
 Art. 118
 III. Terren senza patrun
 1
@@ -2024,7 +2027,15 @@ Las auas sutterranas èn auas publicas, sch'ellas sa chattan – sin basa da lur
 extensiun territoriala, da la dimensiun, da l'impurtanza per la bilantscha d'aua e da la
 mancanza da relaziun cun in bain immobigliar u cun in cumplex da bains
 immobigliars – medemamain sco las auas sur terra ordaifer la sfera dal dretg privat.
+1)
+
+34
+
+DG 496.000
+
+210.100
 2
+
 Igl è permess senza concessiun da retrair aua or da talas auas, numnadamain fin a
 100 liters per minuta per il basegn agricul e fin a 50 liters per minuta per il basegn
 chasan ed industrial.
@@ -2039,12 +2050,7 @@ I. Dretgs da pasculaziun
 1
 En cas da dubi dastga mo vegnir fatg diever dal dretg da pasculaziun cun il muvel
 ch'è vegnì envernà cun il pavel dal bain immobigliar dominant.
-
-34
-
-210.100
 2
-
 Malgrà l'existenza da la servitut ha l'engrevgià il dretg da prender las mesiras
 necessarias per cultivar ses bain immobigliar. Sche l'autorisà vegn donnegià tras quai
 en moda considerabla, po el pretender ch'ils donns vegnian indemnisads.
@@ -2076,6 +2082,15 @@ l'economia forestala. Sch'igl è necessari da restrenscher considerablamain
 l'utilisaziun da laina pervia da nauscha economia, sto la part culpaivla – tut tenor las
 circumstanzas – ubain renunziar a l'utilisaziun da laina fin ch'il donnegià po far
 diever senza restricziuns da ses dretg, ubain indemnisar quel.
+
+1)
+
+vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e l'art. 17 OECG
+tar la LCG, DG 920.110
+
+35
+
+210.100
 Art. 126
 2. cumprar liber
 1
@@ -2089,24 +2104,7 @@ III. Dretg dad ir per sternim da guaud
 1
 Da dretgs dad ir per sternim da guaud dastga mo vegnir fatg diever en il rom da las
 prescripziuns da la polizia forestala 3).
-1)
-
-2)
-
-3)
-
-vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e l'art. 17 OECG
-tar la LCG, DG 920.110
-vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e l'art. 17 OECG
-tar la LCG, DG 920.110
-vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e l'art. 17 OECG
-tar la LCG, DG 920.110
-
-35
-
-210.100
 2
-
 Per cumprar liber quest dretg è applitgabel l'artitgel 126 da questa lescha confurm
 al senn.
 Art. 128
@@ -2139,6 +2137,18 @@ regenza è definitiva. L'introducziun po mo vegnir concludida cun il consentimen
 dus terzs da tut ils proprietaris da bains immobigliars, als quals appartegnan almain
 dus terzs dal terren suttamess a la pasculaziun cumina. *
 
+2)
+
+3)
+
+36
+
+vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e l'art. 17 OECG
+tar la LCG, DG 920.110
+vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e l'art. 17 OECG
+tar la LCG, DG 920.110
+
+210.100
 2.4.8. Dretg da pegn funsil
 Art. 129
 I. Substituziun unilaterala
@@ -2153,16 +2163,7 @@ II. Dretg da pegn legal
 Per pretensiuns da dretg public exista in dretg da pegn legal a quint dal bain
 immobigliar pertutgà mo, sch'il dretg chantunal prevesa quai. Vers auters dretgs da
 pegn ha il dretg da pegn mo la preferenza en ils cas menziunads en la lescha.
-
-1)
-
-36
-
-CS 210
-
-210.100
 2
-
 Dretgs da pegn che han la preferenza vers tut ils auters, han il medem rang tranter
 els. Ils ulteriurs dretgs da pegn legals survegnan il rang sco quai ch'els èn vegnids
 constituids. *
@@ -2177,7 +2178,7 @@ sin ils bains immobigliars;
 2. * per ils custs da l'execuziun d'uffizi da la vischnanca e dal chantun tenor
 l'artitgel 73 alinea 3, tenor l'artitgel 79 alinea 4, tenor l'artitgel 84 alinea 3 e
 tenor l'artitgel 94 alinea 3 da la lescha davart la planisaziun dal territori per il
-chantun Grischun1).
+chantun Grischun2).
 2
 In dretg da pegn che ha la preferenza vers tut ils auters dretgs da pegn exista:
 1. * per las premias da l'institut d'assicuranza d'edifizis che vegnan debitadas dal
@@ -2189,7 +2190,19 @@ construcziun e.u.v.) che crodan sin immobiglias e sin edifizis, exceptà las
 taxas periodicas da diever;
 3.
 per las contribuziuns che vegnan debitadas dal proprietari dal bain
-immobigliar tenor l'artitgel 33 da la lescha da meglieraziun 2).
+immobigliar tenor l'artitgel 33 da la lescha da meglieraziun 3).
+
+1)
+2)
+3)
+
+CS 210
+DG 801.100
+DG 915.100
+
+37
+
+210.100
 Art. 132
 3. constituziun e durada
 1
@@ -2208,16 +2221,6 @@ va en mintga cas er a fin il dretg da pegn.
 Dretgs da pegn che n'èn betg anc inscrits, perdan lur vigur suenter la scadenza da 5
 onns dapi la fin da l'onn chalendar, il qual è succedì il causal che ha constituì la
 pretensiun.
-
-1)
-2)
-
-DG 801.100
-DG 915.100
-
-37
-
-210.100
 Art. 133
 4. procedura
 1
@@ -2250,8 +2253,11 @@ dretg da pegn. Sche l'autorisà refusa dal tuttafatg u parzialmain da permetter
 l'extincziun, sto el relaschar entaifer 30 dis ina disposiziun contestabla en chaussa.
 Art. 135 *
 
+38
+
 …
 
+210.100
 2.4.9. Pegn movibel
 Art. 136
 I. Ordinaziun executiva
@@ -2262,15 +2268,6 @@ muvel1), en la quala vegnan designads ils circuls ed ils funcziunaris.
 La regenza è cumpetenta per relaschar in'ordinaziun davart l'execuziun da las
 professiuns d'emprestader cunter pegn e da vendider da rauba veglia 2).
 
-1)
-2)
-
-38
-
-DG 219.400
-betg anc relaschada
-
-210.100
 2.4.10. Register funsil
 Art. 137 *
 
@@ -2313,6 +2310,15 @@ Art. 140 *
 1
 Ils emploiads dals uffizis dal register funsil èn suttamess a l'obligaziun da
 discreziun.
+1)
+2)
+
+DG 219.400
+betg anc relaschada
+
+39
+
+210.100
 Art. 141 *
 5. recusaziun
 1
@@ -2326,20 +2332,13 @@ Sch'ils administraturs dal register funsil ed ils substituts èn a medem temp en
 recusaziun, designescha il post da surveglianza ina substituziun extraordinaria.
 4
 Davart dispitas pervia da la recusaziun decida il post da surveglianza.
-1)
-
-DG 210.300
-
-39
-
-210.100
 Art. 142 *
 
 6. meds legals
 a) dretg processual
 1
 Cun resalva da disposiziuns divergentas vala la lescha davart la giurisdicziun
-administrativa1) per la procedura da meds legals.
+administrativa2) per la procedura da meds legals.
 Art. 143 *
 b) contestaziun da disposiziuns da l'uffizi dal register funsil
 1
@@ -2348,7 +2347,7 @@ surveglianza.
 2
 Cunter decisiuns da recurs dal post da surveglianza poi vegnir fatg recurs entaifer
 30 dis tar la dretgira chantunala. Exceptadas èn decisiuns en chaussas da taxas. La
-procedura sa drizza tenor il cudesch da procedura civila 2).
+procedura sa drizza tenor il cudesch da procedura civila 3).
 
 2.5. … *
 2.5.1. … *
@@ -2362,6 +2361,18 @@ Las taxas vegnan calculadas sin basa da la lavur impundida e da l'impurtanza da 
 fatschenta. En il cas singul importan ellas maximalmain 20 000 francs.
 3
 Las taxas dal register funsil van a favur dal circul da register funsil.
+
+1)
+2)
+3)
+
+40
+
+DG 210.300
+DG 370.100
+CS 272
+
+210.100
 Art. 145 *
 
 II. Gestiun dal register funsil
@@ -2374,16 +2385,6 @@ inscrits en il register funsil.
 Ils bains immobigliars senza patrun ed ils bains immobigliars publics da la
 vischnanca politica pon vegnir inscrits en il register funsil sin basa d'ina decleraziun
 d'inscripziun.
-
-1)
-2)
-
-40
-
-DG 370.100
-CS 272
-
-210.100
 Art. 145a * 2. restricziuns da la proprietad dal dretg public
 1
 Las restricziuns da la proprietad dal dretg public chantunal e communal, ch'èn
@@ -2422,6 +2423,10 @@ III. Register funsil informatisà
 1
 La gestiun dal register funsil cun agid da l'informatica (register funsil informatisà)
 è admessa.
+
+41
+
+210.100
 Art. 146a * 2. disponibladad da las datas
 1
 Ils circuls da register funsil mettan a disposiziun las datas da lur register funsil per
@@ -2431,12 +2436,7 @@ Art. 146b * 3. portal d'infurmaziun electronic
 A las persunas u a las instituziuns ch'èn autorisadas tenor il dretg federal dat il post
 spezialisà – sin basa da cunvegnas spezialas – l'autorisaziun per l'access electronic
 en la procedura d'invista.
-
-41
-
-210.100
 2
-
 El procura che las prescripziuns federalas davart la protecziun da datas vegnian
 observadas e prenda immediatamain davent il dretg d'access, sche las datas vegnan
 retratgas u elavuradas en moda abusiva.
@@ -2473,6 +2473,10 @@ Per conservar las datas a lunga vista consegnan ils circuls da register funsil �
 las directivas dal post spezialisà – ina giada per onn a la confederaziun l'entir
 effectiv da datas dal register principal, che han vigur giuridica e ch'èn vegnidas
 stizzadas.
+
+42
+
+210.100
 Art. 147 *
 
 IV. Introducziun dal register funsil federal
@@ -2487,10 +2491,6 @@ controllar ils dretgs inscrits e transferir ils dretgs inscrits rectifitgads en 
 register funsil federal;
 c)
 stizzar ils dretgs che na pon betg vegnir inscrits ed ils dretgs ch'èn ids a fin.
-
-42
-
-210.100
 Art. 147a * 2. ordinaziun
 1
 Il post da surveglianza fixescha il cumenzament ed il territori cumpiglià da la
@@ -2529,6 +2529,10 @@ Art. 147d * 5. custs
 Ina mesadad dals custs da l'introducziun dal register funsil va a quint dals
 proprietaris dals bains immobigliars participads, l'autra mesadad a quint da la
 vischnanca.
+
+43
+
+210.100
 Art. 148 *
 6. instituziuns chantunalas dal register funsil
 1
@@ -2541,9 +2545,6 @@ analogamain las prescripziuns davart l'indriz e la gestiun dal register funsil f
 Ils registers d'immobiglias e da servituts pon vegnir manads cun agid da
 l'informatica.
 
-43
-
-210.100
 3. Part finala
 3.1. DISPOSIZIUNS TRANSITORICAS
 3.1.1. Dretg da persunas
@@ -2575,6 +2576,10 @@ Il register dals bains matrimonials vegn conservà tar l'uffizi dal register da
 commerzi. El maina ils registers concernent il mantegniment da l'uniun dals bains
 tenor l'artitgel 9e alinea 1 dal titel final e concernent la subordinaziun al nov dretg
 tenor l'artitgel 10b alinea 1 dal titel final.
+
+44
+
+210.100
 Art. 151
 2. separaziun dals bains sin proposta dals crediturs
 1
@@ -2590,17 +2595,8 @@ La consorta che viva suenter l'entrada en vigur dal nov dretg matrimonial dals 5
 d'october 1984 sut il stadi da l'uniun dals bains po pretender tar il derschader singul
 da la dretgira regiunala l'ordinaziun da la segirada da ses bain appurtà en la lètg,
 sch'il consort refusa ina tala segirada. *
-1)
-
-44
-
-CS 281.1
-
-210.100
 2
-
 I valan las disposiziuns davart la procedura per proteger la lètg.
-
 Art. 153
 
 4. aboliziun da la cuminanza dals bains cuntinuada sin dumonda dals
@@ -2627,6 +2623,14 @@ admess tenor il dretg nov. Sche la pretensiun da dretg public scada cun l'entrad
 vigur da questa lescha e sch'il dretg da pegn è er admess tenor il dretg nov, extingua
 quel, sch'el na vegn betg inscrit en il register funsil entaifer ils termins tenor
 l'artitgel 132 da questa lescha dapi l'entrada en vigur da questa lescha.
+
+1)
+
+CS 281.1
+
+45
+
+210.100
 Art. 155 *
 
 II. Dretg dal register funsil
@@ -2648,10 +2652,6 @@ En las vischnancas, en las qualas las prescripziuns formalas – cun u senza
 cumplettaziun – vegnan decleradas dal cussegl federal en il senn da l'artitgel 46 dal
 titel final sco suffizientas, survegnan questas furmas il cumplain effect da register
 funsil.
-
-45
-
-210.100
 Art. 158
 b) tenor l'artitgel 48 dal titel final
 1
@@ -2680,6 +2680,9 @@ da l'entrada en vigur, vegn giuditgada tenor il dretg vertent;
 per tut las decisiuns communitgadas suenter l'entrada en vigur vegn
 l'admissibladad d'in med legal giuditgada tenor il dretg nov.
 
+46
+
+210.100
 3.1.5. Dretg d'ierta *
 Art. 160a * I. Deposit da disposiziuns testamentaras e da contracts d'ierta
 1
@@ -2694,9 +2697,6 @@ Sche la persuna è morta, procura il president cirquital che la disposiziun
 testamentara u ch'il contract d'ierta vegnia tramess vinavant al derschader ch'è
 cumpetent per l'avertura.
 
-46
-
-210.100
 3.2. DISPOSIZIUNS FINALAS
 Art. 161
 I. Entrada en vigur
@@ -3359,6 +3359,7 @@ Conclus
 20-10-2015
 20-10-2015
 20-10-2015
+02-09-2016
 
 50
 
@@ -3401,6 +3402,7 @@ Entrada en vigur
 01-01-2017
 01-01-2017
 01-01-2017
+01-01-2018
 
 Element
 Art. 147d
@@ -3441,6 +3443,7 @@ Art. 151 al. 1
 Art. 152 al. 1
 Art. 153 al. 1
 Art. 153a al. 1
+Art. 63b
 
 Modificaziun
 integraziun
@@ -3481,6 +3484,7 @@ midada
 midada
 midada
 midada
+integraziun
 
 Publicaziun en la CUL
 2015-005
@@ -3517,6 +3521,7 @@ Publicaziun en la CUL
 2016-001
 2016-001
 2016-001
+2017-023
 
 210.100
 
@@ -3825,6 +3830,7 @@ Art. 38 al. 1, c)
 Art. 38 al. 1, d)
 Art. 38 al. 1, e)
 Art. 51 al. 1, b)
+Art. 63b
 Art. 69
 Art. 70 al. 1
 Art. 72
@@ -3878,7 +3884,6 @@ Art. 130 al. 2
 Art. 131 al. 1, 2.
 Art. 131 al. 2, 1.
 Art. 131 al. 2, 2.
-Art. 132 al. 1
 
 52
 
@@ -3895,6 +3900,7 @@ Conclus
 13-01-2015
 13-01-2015
 13-01-2015
+02-09-2016
 16-06-2010
 16-06-2010
 16-06-2010
@@ -3948,7 +3954,6 @@ Conclus
 06-12-2004
 26-11-2000
 06-12-2004
-15-06-2010
 
 Entrada en vigur
 01-07-2007
@@ -3963,6 +3968,7 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2018
 01-01-2011
 01-01-2011
 01-01-2011
@@ -4016,7 +4022,6 @@ Entrada en vigur
 01-11-2005
 01-01-2001
 01-11-2005
-01-01-2011
 
 Modificaziun
 midada dal titel
@@ -4031,6 +4036,7 @@ midada
 midada
 midada
 midada
+integraziun
 revisiun totala
 midada
 revisiun totala
@@ -4079,7 +4085,6 @@ aboliziun
 aboliziun
 aboliziun
 revisiun totala
-midada
 midada
 midada
 midada
@@ -4096,6 +4101,7 @@ Publicaziun en la CUL
 2015-005
 2015-005
 2015-005
+2017-023
 2010, 2483
 2010, 2483
 2010, 2483
@@ -4132,6 +4138,7 @@ Publicaziun en la CUL
 
 210.100
 Element
+Art. 132 al. 1
 Art. 135
 Art. 137
 Art. 138
@@ -4172,6 +4179,7 @@ Art. 160a
 Art. 163
 
 Conclus
+15-06-2010
 26-11-2000
 11-06-2014
 11-06-2014
@@ -4212,6 +4220,7 @@ Conclus
 07-12-2011
 
 Entrada en vigur
+01-01-2011
 01-01-2001
 01-01-2015
 01-01-2015
@@ -4252,6 +4261,7 @@ Entrada en vigur
 01-01-2013
 
 Modificaziun
+midada
 aboliziun
 revisiun totala
 revisiun totala
