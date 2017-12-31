@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/551"
 title: "Ordinanza del 22 giugno 2005 sul traffico di rifiuti (OTRif)"
 short: "OTRif"
 lang: "it"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/551/20170701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-551-20170701-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/551/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-551-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul traffico di rifiuti
 814.610
 
 (OTRif)
-del 22 giugno 2005 (Stato 1° luglio 2017)
+del 22 giugno 2005 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 30b capoverso 1, 30f capoversi 1–3, 30g capoverso 1,
@@ -112,6 +112,7 @@ Elenchi dei rifiuti e dei metodi di smaltimento8
 cazioni (DATEC) emana un’ordinanza comprendente un elenco dei rifiuti e un
 elenco dei metodi di smaltimento. A tal fine, tiene conto degli elenchi dei rifiuti e
 dei metodi di smaltimento dell’Unione europea9 e della Convenzione di Basilea.10
+
 2 Nell’elenco dei rifiuti designa quali:
 
 a.
@@ -168,6 +169,7 @@ Definizioni
 1 Sono considerate aziende fornitrici le imprese e i servizi di autorità che conse-
 
 gnano i loro rifiuti ad altre unità locali o a terzi. Le imprese di smaltimento che trasferiscono i rifiuti ad altre unità locali o a terzi ai fini dello smaltimento sono considerate anch’esse aziende fornitrici. Non sono considerate aziende fornitrici le aziende e i relativi servizi di autorità che si limitano a trasportare rifiuti per conto di terzi.
+
 2 Sono considerate imprese di smaltimento le imprese che prendono in consegna i
 
 rifiuti ai fini dello smaltimento nonché i posti di raccolta gestiti dai Cantoni o dai
@@ -189,8 +191,8 @@ speciali o di altri rifiuti soggetti a controllo.
 
 ripresa soltanto ai posti di raccolta autorizzati a riprenderli.
 3 Le aziende fornitrici possono consegnare tutti gli altri rifiuti soggetti a controllo
-soltanto ai centri autorizzati a ricevere tali rifiuti.
 
+soltanto ai centri autorizzati a ricevere tali rifiuti.
 Art. 5
 
 Miscelazione e diluizione di rifiuti
@@ -232,7 +234,6 @@ c.
 non aumenta il carico ambientale.
 
 4 Le imprese di smaltimento possono miscelare o diluire rifiuti speciali ai fini della
-
 consegna se ciò non avviene allo scopo di assoggettare i rifiuti a prescrizioni meno
 severe riducendo il tenore di sostanze nocive.
 5 Per la miscelazione e la diluizione di altri rifiuti soggetti a controllo si applicano le
@@ -243,8 +244,10 @@ Art. 6
 Obbligo di modulo di accompagnamento15
 
 1 Per la consegna di rifiuti speciali e di altri rifiuti soggetti a controllo con obbligo di
+
 modulo di accompagnamento, le aziende fornitrici devono utilizzare i moduli di
 accompagnamento secondo l’allegato 1 e compilarli con le indicazioni richieste.16
+
 2 Non sono necessari moduli di accompagnamento per i rifiuti speciali:
 
 a.
@@ -405,7 +408,6 @@ Rilascio dell’autorizzazione
 cantonale rilascia l’autorizzazione se dalla domanda risulta che
 l’impresa di smaltimento è in grado di smaltire i rifiuti in modo rispettoso
 dell’ambiente.
-
 2 Nell’autorizzazione l’autorità cantonale definisce in particolare:
 
 a.
@@ -422,11 +424,11 @@ le condizioni da osservare per smaltire i rifiuti in modo rispettoso dell’ambi
 l’impiego di determinati impianti e infrastrutture nonché il ricorso a personale specializzato.
 
 3 L’autorità cantonale rilascia l’autorizzazione per un periodo massimo di cinque
-
 anni.
 4 L’autorità cantonale inserisce le indicazioni di cui al capoverso 2 lettere a e b nella
 
 banca dati dell’Ufficio federale dell’ambiente (UFAM) (art. 41 cpv. 1).19
+
 Art. 11
 
 Controllo al momento della ricezione di rifiuti con obbligo
@@ -469,11 +471,12 @@ indicazioni richieste secondo l’allegato 1; d’intesa con l’azienda fornitr
 smaltimento può ricevere i rifiuti anche presso la sede dell’azienda fornitrice se si
 tratta di rifiuti di produzione di composizione nota e invariata, generati regolarmente
 preso detta sede.22
-4 Se constata che non è autorizzata a ricevere i rifiuti speciali e gli altri rifiuti soggetti a controllo con obbligo di modulo di accompagnamento o che i rifiuti non corrispondono alle indicazioni riportate sui moduli di accompagnamento, l’impresa di
+4 Se constata che non è autorizzata a ricevere i rifiuti speciali e gli altri rifiuti sogget-
+
+ti a controllo con obbligo di modulo di accompagnamento o che i rifiuti non corrispondono alle indicazioni riportate sui moduli di accompagnamento, l’impresa di
 smaltimento rispedisce i rifiuti all’azienda fornitrice o, d’intesa con tale azienda, si
 occupa della loro consegna a un terzo autorizzato. In caso di pericolo per l’ambiente,
 informa l’autorità cantonale.23
-
 Art. 1224
 
 Obblighi di notifica
@@ -574,9 +577,11 @@ i rifiuti sono etichettati secondo le prescrizioni dell’articolo 7.
 
 compilare i moduli di accompagnamento con le indicazioni richieste
 secondo l’allegato 1.
+
 3 Possono consegnare i rifiuti speciali soltanto alle imprese di smaltimento il cui
 
 nome è riportato sui moduli di accompagnamento.
+
 4 Se non possono consegnare i rifiuti alle imprese di smaltimento, i trasportatori
 
 devono restituirli all’azienda fornitrice o, d’accordo con tale azienda, consegnarli a
@@ -604,8 +609,8 @@ Capitolo 3: Traffico transfrontaliero di rifiuti
 Sezione 1: Limitazioni all’esportazione e all’importazione
 Art. 14
 1 L’esportazione di rifiuti secondo la Convenzione di Basilea è consentita soltanto
-
 verso Stati che:
+
 a.30 sono membri dell’OCSE o dell’UE; e
 b.
 
@@ -613,7 +618,6 @@ sono Parti alla Convenzione di Basilea o con i quali è stato concluso un
 accordo secondo l’articolo 11 della Convenzione di Basilea.
 
 2 L’importazione di rifiuti secondo la Convenzione di Basilea è consentita soltanto
-
 da Stati che sono Parti alla Convenzione stessa o con i quali è stato concluso un
 accordo secondo l’articolo 11 della Convenzione di Basilea.
 3 Sono considerati rifiuti secondo la Convenzione di Basilea:
@@ -682,6 +686,7 @@ soltanto l’esportazione della quantità di campioni necessaria e i singoli cam
 3 Il DATEC stabilisce in un’ordinanza i metodi di smaltimento che vengono consi-
 
 derati come riciclaggio; a tal fine si basa sulla Convenzione di Basilea.
+
 4 L’esportatore
 
 può effettuare un’esportazione non soggetta ad autorizzazione
@@ -694,6 +699,7 @@ Domanda
 1 La domanda di autorizzazione all’esportazione deve includere la documentazione
 
 seguente:
+
 a.35 la prova che sono soddisfatte le condizioni per l’autorizzazione all’esportazione di cui all’articolo 17 lettere a–f;
 b.
 
@@ -708,13 +714,15 @@ un modulo di notifica compilato nella banca dati elettronica dell’UFAM.
 2 L’esportatore inoltra all’UFAM la domanda e una copia per ciascuno dei documen-
 
 ti per lo Stato importatore e gli Stati di transito.
+
 3 L’UFAM verifica la completezza della domanda e prima di autorizzare l’esporta-
 
 zione chiede l’approvazione delle autorità competenti dello Stato importatore e degli
 Stati di transito.
-4 L’UFAM informa della ricezione della domanda il Cantone in cui si trovano i
 
+4 L’UFAM informa della ricezione della domanda il Cantone in cui si trovano i
 rifiuti notificati per l’esportazione.
+
 Art. 1736
 
 Condizioni per l’autorizzazione all’esportazione
@@ -788,7 +796,6 @@ Termini di disbrigo e informazione del Cantone interessato
 decide in merito alla domanda entro 30 giorni dalla conferma
 dell’avvenuta ricezione del modulo di notifica da parte dell’autorità competente
 dello Stato importatore.
-
 37
 38
 39
@@ -824,9 +831,11 @@ Garanzia finanziaria
 1 Chi esporta rifiuti soggetti ad autorizzazione deve fornire una garanzia finanziaria
 
 sotto forma di garanzia bancaria o assicurativa a favore dell’UFAM.
+
 2 La garanzia finanziaria serve a coprire tutti i costi generati quando l’esportatore
 
 non adempie agli obblighi secondo gli articoli 33 e 34.
+
 3 L’UFAM stabilisce l’importo e la durata della garanzia finanziaria.
 4 L’importo della garanzia finanziaria è determinato dai costi:
 
@@ -863,36 +872,36 @@ Art. 22
 
 Obbligo del consenso
 
-1 I rifiuti possono essere importati soltanto previo consenso dell’UFAM.42
-2 Non è necessario un consenso per l’importazione di rifiuti:
+1 I rifiuti possono essere importati soltanto con il consenso dell’UFAM. È considera-
 
-a.
+to importazione anche lo stoccaggio in un deposito doganale aperto, in un deposito
+di merci di gran consumo o in un deposito franco doganale.42
+2 Non è necessario un consenso per l’importazione di rifiuti:
 41
 42
 
 12
 
-destinati al riciclaggio:
 Nuovo testo giusta il n. I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014
 (RU 2014 193).
-Nuovo testo giusta il n. I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016
-(RU 2016 1117).
+Nuovo testo giusta il n. II 2 dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 5963).
 
 Traffico di rifiuti. O
 
-1.
-2.
-
-b.
-
 814.610
 
-da uno Stato membro dell’OCSE o dell’UE se sono rifiuti secondo la
+a.
+
+destinati al riciclaggio:
+1. da uno Stato membro dell’OCSE o dell’UE se sono rifiuti secondo la
 lista verde dei rifiuti della decisione del Consiglio dell’OCSE e non
 rifiuti secondo l’articolo 14 capoverso 3, o
-da uno Stato che non è membro dell’OCSE o dell’UE se sono rifiuti
+2. da uno Stato che non è membro dell’OCSE o dell’UE se sono rifiuti
 secondo l’allegato IX della Convenzione di Basilea e non rifiuti
 secondo l’articolo 14 capoverso 3;
+
+b.
 
 da uno Stato membro dell’OCSE o dell’UE se si tratta di campioni di rifiuti
 importati per verificare le possibilità tecniche di smaltimento; è consentita
@@ -946,9 +955,7 @@ Art. 2445
 Limitazione della durata del consenso
 
 1 L’UFAM rilascia il consenso per un periodo massimo di un anno.
-2 Può rilasciare il consenso per un periodo massimo di tre anni alle imprese di smal-
-
-timento titolari di un consenso preliminare di importazione secondo il capitolo II D
+2 Può rilasciare il consenso per un periodo massimo di tre anni alle imprese di smaltimento titolari di un consenso preliminare di importazione secondo il capitolo II D
 cifra 2 caso 2 della decisione del Consiglio dell’OCSE.
 
 43
@@ -975,12 +982,12 @@ Termini di disbrigo e informazione
 
 alle autorità competenti dello Stato esportatore e degli Stati di transito l’avvenuta
 ricezione del modulo di notifica.
-2 Decide,
 
-entro 30 giorni dall’invio di tale conferma, se rilasciare il consenso
+2 Decide, entro 30 giorni dall’invio di tale conferma, se rilasciare il consenso
 all’importazione prevista in Svizzera e comunica la sua decisione all’esportatore,
 alle autorità competenti dello Stato esportatore e degli Stati di transito nonché ai
 Cantoni interessati.
+
 Art. 26
 
 Notifica da parte dell’impresa di smaltimento con sede in Svizzera
@@ -994,10 +1001,11 @@ Obbligo di informazione
 1 Se il trasportatore non può consegnare i rifiuti all’impresa di smaltimento prevista
 
 dalla notifica, deve informare senza indugio l’UFAM e l’autorità cantonale competente.
+
 2 Se lo smaltimento di rifiuti importati non può essere eseguito conformemente alla
+
 notifica o se subisce un ritardo notevole, l’impresa di smaltimento deve informare
 senza indugio l’UFAM e l’autorità cantonale competente.
-
 Art. 2846
 
 Sezione 4: Transito
@@ -1215,9 +1223,7 @@ Etichettatura dei rifiuti speciali
 
 territorio svizzero secondo l’articolo 7 oppure con una corrispondente dicitura in uso
 nel Paese d’origine, in lingua italiana, francese, tedesca o inglese.
-2 I rifiuti speciali che vengono esportati devono essere etichettati secondo l’artico-
-
-lo 7 per il trasporto in territorio svizzero.
+2 I rifiuti speciali che vengono esportati devono essere etichettati secondo l’articolo 7 per il trasporto in territorio svizzero.
 3 La responsabilità dell’etichettatura incombe:
 
 a.
@@ -1289,6 +1295,7 @@ Basilea a riprendere i rifiuti.
 2 L’UFAM dispone la ripresa dei rifiuti al più tardi 30 giorni dopo la ricezione della
 
 segnalazione completa o entro un termine più lungo concordato tra le autorità interessate.
+
 3 Se in Svizzera non è possibile smaltire i rifiuti in modo rispettoso dell’ambiente,
 
 l’UFAM obbliga l’esportatore a provvedere affinché i rifiuti vengano smaltiti
@@ -1356,8 +1363,8 @@ Coordinamento tra le autorità federali
 
 il consenso di diverse autorità federali, queste ultime coordinano le loro procedure.
 2 In questi casi l’UFAM può rilasciare un’autorizzazione o un consenso secondo la
-
 presente ordinanza soltanto previa autorizzazione o consenso dell’altra autorità federale.
+
 Art. 3962
 
 Aiuti all’esecuzione
@@ -1373,10 +1380,10 @@ Cantoni inseriscono nella banca dati dell’UFAM, con il rispettivo numero
 d’esercizio, le aziende fornitrici di rifiuti speciali e di altri rifiuti soggetti a controllo
 con obbligo di modulo di accompagnamento, nonché le imprese di smaltimento che
 necessitano di un’autorizzazione secondo l’articolo 8.63
-
 2 Provvedono affinché le imprese di smaltimento che gestiscono unità locali nella
 
 loro regione adempiano ai loro obblighi di notifica.
+
 3 Forniscono sostegno all’Amministrazione delle dogane nell’ambito del prelievo e
 
 dell’analisi di campioni di rifiuti.64
@@ -1402,6 +1409,7 @@ Protezione dell’equilibrio ecologico
 
 tenti secondo il capoverso 5 provvedono allo smaltimento dei rifiuti rispettoso
 dell’ambiente.65
+
 5 La competenza per lo smaltimento dei rifiuti spetta:
 
 a.
@@ -1419,10 +1427,12 @@ Banca dati elettronica e accesso ai dati
 1 L’UFAM gestisce una banca dati per i dati che, ai sensi della presente ordinanza
 
 sul traffico di rifiuti, devono essere rilevati per via elettronica.67
+
 2 ...68
 3 I Cantoni e l’Amministrazione delle dogane hanno accesso ai dati che li riguar-
 
 dano.69
+
 Art. 42
 
 Statistica ed elenco delle aziende fornitrici e delle imprese di
@@ -1446,6 +1456,7 @@ il tipo e la quantità dei rifiuti speciali esportati e importati.
 2 Pubblica periodicamente una statistica con dati sul tipo e la quantità degli altri
 
 rifiuti smaltiti soggetti a controllo.
+
 3 Pubblica su Internet un elenco:
 
 65
@@ -1487,7 +1498,6 @@ Compiti dell’Amministrazione delle dogane70
 delle dogane esamina a ogni esportazione, importazione o
 transito di rifiuti i moduli di accompagnamento e il modulo secondo l’articolo 31
 capoverso 8 mediante controlli a campione.71
-
 2 Si oppone:72
 
 a.
@@ -1499,9 +1509,7 @@ b.
 all’esportazione o all’importazione di rifiuti in assenza dell’autorizzazione o
 del consenso dell’UFAM necessari secondo la presente ordinanza.
 
-3 Se si oppone all’esportazione, all’importazione o al transito di rifiuti, l’Ammi-
-
-nistrazione delle dogane informa l’UFAM. Questi decide in merito alla ripresa o al
+3 Se si oppone all’esportazione, all’importazione o al transito di rifiuti, l’Amministrazione delle dogane informa l’UFAM. Questi decide in merito alla ripresa o al
 respingimento dei rifiuti.73
 4 …74
 
