@@ -1,899 +1,326 @@
 ---
 jurisdiction: "LU"
 number: "2"
-title: "Bürgerrechtsgesetz"
+title: "Kantonales Bürgerrechtsgesetz"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/56299/de"
+version: "2018-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/2/versions/3140/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10593"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 2
-Bürgerrechtsgesetz
-(kBüG)
-vom 21. November 1994 (Stand 1. Juli 2014)
+2
 
-Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaften des Regierungsrates vom 15. Dezember 1992 und vom
-3. Mai 19941, *
+Kantonales Bürgerrechtsgesetz
+
+(KBüG)
+
+vom 15.05.2017 (Stand 01.01.2018)
+
+Der Kantonsrat des Kantons Luzern,
+
+nach Einsicht in die Botschaft des Regierungsrates vom 29. November 2016[^1],
+
 beschliesst:
 
-1 Gemeinsame Bestimmungen
-§ 1
+# 1 Gemeinsame Bestimmungen
 
-Begriffsbestimmungen
-Die nachstehenden Begriffe haben im Bürgerrechtsgesetz folgende Bedeutung:
-a.
-Kantonsbürgerrecht: Bürgerrecht des Kantons Luzern,
-b. * Gemeindebürgerrecht: Bürgerrecht in einer luzernischen Einwohnergemeinde,
-c. * …
-d. * Gemeinden sind die Einwohnergemeinden,
-e.
-Bundesgesetz: Bundesgesetz über Erwerb und Verlust des Schweizer Bürgerrechts
-vom 29. September 19522.
-1
+###### § 1 Begriffsbestimmungen
 
-§ 2*
+<sup>1</sup> Die nachstehenden Begriffe haben im Kantonalen Bürgerrechtsgesetz folgende Bedeutung:
 
-Geltungsbereich
-Dieses Gesetz gilt für den Erwerb und den Verlust des Kantonsbürgerrechts und des
-Gemeindebürgerrechts.
-1
+- a. Kantonsbürgerrecht: Bürgerrecht des Kantons Luzern,
+- b. Gemeindebürgerrecht: Bürgerrecht in einer luzernischen Einwohnergemeinde,
+- c. Gemeinden sind die Einwohnergemeinden,
+- d. Bundesgesetz: Bundesgesetz über das Schweizer Bürgerrecht vom 20. Juni 2014[^2].
 
-1
-2
+###### § 2 Geltungsbereich
 
-*
+<sup>1</sup> Dieses Gesetz gilt für den Erwerb und den Verlust des Kantonsbürgerrechts und des Gemeindebürgerrechts.
 
-GR 1993 98 und 1994 765
-SR 141.0
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+###### § 3 Eidgenössisches Recht
 
-K 1994 3261 | G 1995 21
+<sup>1</sup> Für den Erwerb und den Verlust des Bürgerrechts von Gesetzes wegen sowie für die Wiedereinbürgerung und die erleichterte Einbürgerung sind das Schweizerische Zivilgesetzbuch vom 10. Dezember 1907 (ZGB)[^3] und das Gesetz sowie die Verordnung[^4] des Bundes über das Schweizer Bürgerrecht massgebend.
 
-2
+# 2 Erwerb und Verlust des Gemeinde- und des Kantonsbürgerrechts durch behördlichen Beschluss
 
-Nr. 2
+## 2.1 Allgemeines
 
-§ 3
+###### § 4 Grundsatz
 
-Eidgenössisches Recht
-Für den Erwerb und den Verlust des Bürgerrechts von Gesetzes wegen sowie für die
-Wiedereinbürgerung und die erleichterte Einbürgerung sind das Schweizerische Zivilgesetzbuch (ZGB)3 und das Bundesrecht über das Schweizer Bürgerrecht massgebend.
-1
+<sup>1</sup> Jede natürliche Person kann nach den Bestimmungen dieses Gesetzes das Gemeinde- und das Kantonsbürgerrecht erlangen.
 
-2
+###### § 5 Einheit von Gemeinde- und Kantonsbürgerrecht
 
-Das Einbürgerungsverfahren richtet sich nach den Mindestvorschriften der Bundesgesetzgebung über das Schweizer Bürgerrecht und nach den Bestimmungen des vorliegenden Gesetzes.
+<sup>1</sup> Mit dem Gemeindebürgerrecht ist notwendigerweise das Kantonsbürgerrecht verbunden.
 
-2 Erwerb und Verlust des Kantons- und
-Gemeindebürgerrechts durch behördlichen
-Beschluss
-2.1 Allgemeines
-§ 4
+###### § 6 Anzahl Bürgerrechte
 
-Grundsatz
-Jede natürliche Person kann nach den Bestimmungen dieses Gesetzes das Gemeindeund das Kantonsbürgerrecht erlangen.
-1
+<sup>1</sup> Jede natürliche Person kann höchstens zwei schweizerische Gemeindebürgerrechte haben.
 
-§ 5
+<sup>2</sup> Die Bürgerrechte, welche die Ehefrau gestützt auf den bis 31. Dezember 2012 geltenden Artikel 161 aZGB als ledig hatte, werden nicht mitgezählt. Dies gilt auch bei der Übertragung dieser Bürgerrechte auf minderjährige Kinder.
 
-Einheit von Gemeinde- und Kantonsbürgerrecht
-Mit dem Gemeindebürgerrecht ist notwendigerweise das Kantonsbürgerrecht verbunden.
-1
+<sup>3</sup> Das Nähere regelt der Regierungsrat in der Verordnung.
 
-§ 6
+###### § 7 Findelkinder
 
-Anzahl Bürgerrechte
-Jede natürliche Person kann höchstens zwei schweizerische Gemeindebürgerrechte haben.
-1
+<sup>1</sup> Das Findelkind wird Bürger oder Bürgerin der Gemeinde, in der es gefunden wird.
 
-2
+<sup>2</sup> Die so erworbenen Bürgerrechte erlöschen, wenn die Abstammung des Kindes festgestellt wird, sofern es noch minderjährig ist und nicht staatenlos wird.
 
-Die Bürgerrechte, welche die Ehefrau als ledig hatte (Artikel 161 ZGB), werden nicht
-mitgezählt.
-3
+###### § 8 Irrtümlich angenommenes Schweizer Bürgerrecht
 
-Das Nähere regelt der Regierungsrat in der Verordnung.
+<sup>1</sup> Wer aufgrund des Artikels 22 des Bundesgesetzes das Kantonsbürgerrecht erhält, wird Bürger oder Bürgerin der Gemeinde, die ihn oder sie bis dahin als Bürger oder Bürgerin behandelt hat.
 
-§ 7
-1
+## 2.2 Erwerb durch behördlichen Beschluss
 
-Findelkinder
-Das Findelkind wird Bürger oder Bürgerin der Gemeinde, in der es gefunden wird.
+### 2.2.1 Kantonsbürgerrecht
 
-2
+###### § 9 Schweizerinnen und Schweizer
 
-Wird seine Abstammung festgestellt, verliert es das Bürgerrecht gemäss Absatz 1, sofern es noch minderjährig ist und nicht staatenlos wird. Es erhält das Kantons- und
-Gemeindebürgerrecht nach Artikel 4 des Bundesgesetzes. *
-3
+<sup>1</sup> Schweizerinnen und Schweizer erwerben das Kantonsbürgerrecht mit der Erteilung des Gemeindebürgerrechts.
 
-SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+###### § 10 Ausländerinnen und Ausländer
 
-Nr. 2
+<sup>1</sup> Ausländerinnen und Ausländern erteilt das Justiz- und Sicherheitsdepartement das Kantonsbürgerrecht aufgrund des von einer Gemeinde zugesicherten Gemeindebürgerrechts, wenn die Voraussetzungen gemäss den §§ 18–25 erfüllt sind und die eidgenössische Einbürgerungsbewilligung vorliegt.
 
-3
+### 2.2.2 Gemeindebürgerrecht
 
-§ 8
+###### § 11 Gesuch
 
-Irrtümlich angenommenes Schweizer Bürgerrecht
-Wer aufgrund des Artikels 29 des Bundesgesetzes das Kantonsbürgerrecht erhält, wird
-Bürger oder Bürgerin der Gemeinde, die ihn oder sie bis dahin als Bürger oder Bürgerin
-behandelt hat.
-1
+<sup>1</sup> Das Einbürgerungsgesuch ist mit den erforderlichen Unterlagen bei der Gemeinde einzureichen.
 
-2.2 Erwerb durch behördlichen Beschluss
-2.2.1 Kantonsbürgerrecht
-§ 9
+<sup>2</sup> Das Nähere regelt der Regierungsrat in der Verordnung.
 
-Schweizer und Schweizerinnen
-Schweizer und Schweizerinnen erwerben das Kantonsbürgerrecht mit der Erteilung des
-Gemeindebürgerrechts.
-1
+###### § 12 Einbezug minderjähriger Kinder
 
-§ 10
+<sup>1</sup> Minderjährige Kinder werden auf Gesuch hin in die Einbürgerung der Eltern einbezogen, wenn sie unter deren elterlicher Sorge stehen und mit ihnen zusammenleben.
 
-Ausländer und Ausländerinnen
+<sup>2</sup> Üben die Eltern die elterliche Sorge gemeinsam aus, bedarf der Einbezug in die Einbürgerung der Zustimmung beider Elternteile.
 
-Ausländern und Ausländerinnen erteilt das Justiz- und Sicherheitsdepartement 4 das
-Kantonsbürgerrecht aufgrund des von einer Gemeinde zugesicherten Gemeindebürgerrechts, wenn die Voraussetzungen gemäss § 13 erfüllt sind und die eidgenössische Einbürgerungsbewilligung vorliegt.
-1
+<sup>3</sup> Bei Kindern ab dem 12. Altersjahr sind die Voraussetzungen nach den §§ 18–25 eigenständig und altersgerecht zu prüfen.
 
-2.2.2 Gemeindebürgerrecht
-§ 11
+<sup>4</sup> Jugendliche über 16 Jahre haben ihren eigenen Willen auf Erwerb des Bürgerrechts schriftlich zu erklären.
 
-Gesuch
-Das Einbürgerungsgesuch ist mit den erforderlichen Unterlagen bei der Gemeinde einzureichen. *
-1
+###### § 13 Individuelle Einbürgerung von minderjährigen Kindern und Personen unter umfassender Beistandschaft
 
-2
+<sup>1</sup> Minderjährige Kinder und Personen unter umfassender Beistandschaft können selbständig eingebürgert werden.
 
-Das Nähere regelt der Regierungsrat in der Verordnung.
+<sup>2</sup> Ihr gesetzlicher Vertreter oder ihre gesetzliche Vertreterin vertritt sie im Einbürgerungsverfahren.
 
-§ 12
+###### § 14 Rechtswirksamkeit
 
-Schweizer und Schweizerinnen
-Schweizer und Schweizerinnen erhalten das Gemeinde- und das Kantonsbürgerrecht
-auf Gesuch hin, wenn sie
-a.
-in den letzten fünf Jahren vor der Gesuchseinreichung während insgesamt dreier
-Jahre in der Einbürgerungsgemeinde gewohnt haben,
-b.
-unmittelbar vor der Einbürgerung während mindestens eines Jahres ununterbrochen in der Einbürgerungsgemeinde gewohnt haben und
-1
+<sup>1</sup> Für schweizerische Gesuchstellerinnen und Gesuchsteller wird das Bürgerrecht mit Rechtskraft des Einbürgerungsentscheids der Gemeinde wirksam.
 
-4
+<sup>2</sup> Haben sie nach der Einbürgerung nebst dem erworbenen luzernischen Gemeindebürgerrecht mehr als ein weiteres ausserkantonales Gemeindebürgerrecht und weisen sie innert 30 Tagen nicht nach, dass sie ein Gesuch um Verzicht auf die überzähligen ausserkantonalen Gemeindebürgerrechte eingereicht haben, wird das erworbene luzernische Gemeindebürgerrecht nicht wirksam. Der Nachweis ist der Gemeinde, deren Bürgerrecht erworben wurde, zu erbringen.
 
-Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
-(G 2003 89), wurde in den §§ 10, 16, 30–32 und 35 die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
+<sup>3</sup> Für ausländische Gesuchstellerinnen und Gesuchsteller werden das Gemeinde- und das Kantonsbürgerrecht mit Rechtskraft des Einbürgerungsentscheids des Justiz- und Sicherheitsdepartementes wirksam.
 
-4
-c.
+###### § 15 Rechtshängigkeit
 
-Nr. 2
-in der Einbürgerungsgemeinde einen guten Ruf geniessen.
+<sup>1</sup> Zieht die ausländische gesuchstellende Person während des Verfahrens in eine andere Gemeinde oder in einen anderen Kanton um, so bleibt die mit dem Gesuch befasste Gemeinde oder das Justiz- und Sicherheitsdepartement zuständig, wenn die zur Zusicherung notwendige Prüfung abgeschlossen ist.
 
-§ 13
+###### § 16 Veröffentlichung
 
-Ausländer und Ausländerinnen
-Ausländern und Ausländerinnen kann auf Gesuch hin das Gemeindebürgerrecht zugesichert werden, wenn sie zusätzlich zu den Voraussetzungen gemäss § 12
-a.
-in die örtlichen Verhältnisse eingegliedert sind,
-b.
-mit den örtlichen Lebensgewohnheiten, Sitten und Gebräuchen vertraut sind und
-sie akzeptieren,
-c.
-die Rechtsordnung beachten,
-d.
-die innere und äussere Sicherheit der Schweiz nicht gefährden.
-1
+<sup>1</sup> Die Gemeinde macht die Namen und Adressen der Personen bekannt, denen das Gemeindebürgerrecht erteilt oder zugesichert worden ist.
 
-§ 14
+<sup>2</sup> Die Gemeinde kann die Namen und Adressen der Personen bekannt machen, die ein Einbürgerungsgesuch eingereicht haben.
 
-Einbezug minderjähriger Kinder *
-Minderjährige Kinder werden auf Gesuch hin in die Einbürgerung der Eltern einbezogen, wenn sie unter deren elterlicher Sorge stehen. *
-1
+###### § 17 Schweizerinnen und Schweizer
 
-2
+<sup>1</sup> Schweizerinnen und Schweizer erhalten das Gemeinde- und das Kantonsbürgerrecht auf Gesuch hin, wenn sie
 
-Üben die Eltern die elterliche Sorge gemeinsam aus, bedarf der Einbezug in die Einbürgerung der Zustimmung beider Elternteile. *
-3
+- a. sich in den letzten fünf Jahren vor Einreichung des Gesuchs während insgesamt dreier Jahre in der Einbürgerungsgemeinde aufgehalten haben,
+- b. sich unmittelbar vor der Einbürgerung während mindestens eines Jahres ununterbrochen in der Einbürgerungsgemeinde aufgehalten haben und
+- c. in der Einbürgerungsgemeinde einen guten Ruf geniessen.
 
-Die Gemeinde kann von der Zustimmung eines Elternteils gemäss Absatz 2 absehen,
-wenn es die Verhältnisse erfordern. *
-4
+###### § 18 Ausländerinnen und Ausländer
 
-Jugendliche über 16 Jahren haben ihren eigenen Willen auf Erwerb des Bürgerrechts
-schriftlich zu erklären.
+<sup>1</sup> Ausländerinnen und Ausländern kann auf Gesuch hin das Gemeindebürgerrecht zugesichert werden, wenn sie zusätzlich zu den Voraussetzungen gemäss § 17
 
-§ 15
+- a. erfolgreich integriert sind,
+- b. mit den örtlichen Lebensverhältnissen vertraut sind und
+- c. keine Gefährdung der inneren und äusseren Sicherheit der Schweiz darstellen.
 
-Individuelle Einbürgerung von Minderjährigen und Personen unter umfassender Beistandschaft *
-1
-Minderjährige und Personen unter umfassender Beistandschaft können selbständig eingebürgert werden. *
-2
+<sup>2</sup> Der Situation von Personen, welche die Kriterien von Absatz 1a und b aufgrund einer Behinderung oder Krankheit oder anderer gewichtiger persönlicher Umstände nicht oder nur unter erschwerten Bedingungen erfüllen können, ist angemessen Rechnung zu tragen.
 
-Ihr gesetzlicher Vertreter oder ihre gesetzliche Vertreterin vertritt sie im Einbürgerungsverfahren.
-3
+###### § 19 Erfolgreiche Integration
 
-Nach vollendetem 16. Altersjahr ist die selbständige Einbürgerung nur mit schriftlicher
-Zustimmung der Betroffenen möglich.
+<sup>1</sup> Eine erfolgreiche Integration zeigt sich insbesondere
 
-§ 16
+- a. im Beachten der öffentlichen Sicherheit und Ordnung,
+- b. in der Respektierung der Werte der Bundesverfassung,
+- c. in der Fähigkeit, sich im Alltag in deutscher Sprache und Schrift zu verständigen,
+- d. in der Teilnahme am Wirtschaftsleben oder am Erwerb von Bildung,
+- e. in der Förderung und Unterstützung der Integration des Ehemannes oder der Ehefrau, des eingetragenen Partners oder der eingetragenen Partnerin oder der minderjährigen Kinder, über welche die elterliche Sorge ausgeübt wird.
 
-Rechtswirksamkeit
-Für schweizerische Gesuchsteller und Gesuchstellerinnen wird das Bürgerrecht mit
-Rechtskraft des Einbürgerungsentscheids der Gemeinde wirksam. *
-1
+###### § 20 Beachten der öffentlichen Sicherheit und Ordnung
 
-2
+<sup>1</sup> Die gesuchstellende Person verstösst gegen die öffentliche Sicherheit und Ordnung, wenn sie namentlich
 
-Haben sie nach der Einbürgerung nebst dem erworbenen luzernischen Gemeindebürgerrecht mehr als ein weiteres ausserkantonales Gemeindebürgerrecht und weisen sie innert 30 Tagen nicht nach, dass sie ein Gesuch um Verzicht auf die überzähligen ausserkantonalen Gemeindebürgerrechte eingereicht haben, wird das erworbene luzernische
-Gemeindebürgerrecht nicht wirksam. Der Nachweis ist der Gemeinde, deren Bürgerrecht erworben wurde, zu erbringen. *
+- a. gesetzliche Vorschriften und behördliche Verfügungen missachtet,
+- b. öffentlich-rechtliche oder privatrechtliche Verpflichtungen nicht erfüllt,
+- c. nachweislich Verbrechen oder Vergehen gegen den öffentlichen Frieden, Völkermord, Verbrechen gegen die Menschlichkeit oder Kriegsverbrechen öffentlich billigt oder dafür wirbt.
 
-Nr. 2
+<sup>2</sup> Eine Einbürgerung ist ausgeschlossen, solange ein Eintrag im Strafregister des Bundes besteht, der für die zuständigen Einbürgerungsbehörden einsehbar ist. Ausnahmen sind bei bedingten Strafen und Übertretungen möglich. Massgebend ist die Schwere der Straftat.
 
-5
+###### § 21 Respektierung der Werte der Bundesverfassung
 
-3
+<sup>1</sup> Die gesuchstellende Person hat die Werte der Bundesverfassung zu respektieren. Dazu gehören insbesondere
 
-Für ausländische Gesuchsteller und Gesuchstellerinnen werden das Gemeinde- und das
-Kantonsbürgerrecht mit Rechtskraft des Einbürgerungsentscheids des Justiz- und Sicherheitsdepartementes wirksam.
+- a. die rechtsstaatlichen Prinzipien sowie die freiheitlich-demokratische Grundordnung der Schweiz,
+- b. die Grundrechte, wie die Gleichberechtigung von Mann und Frau, das Recht auf Leben und persönliche Freiheit, die Glaubens- und Gewissensfreiheit sowie die Meinungsfreiheit,
+- c. die Pflicht zum Militär- oder zivilen Ersatzdienst und zum Schulbesuch.
 
-§ 17 *
+###### § 22 Sprachnachweis
 
-Veröffentlichung
-Die Gemeinde macht die Namen der Personen bekannt, denen das Gemeindebürgerrecht erteilt oder zugesichert worden ist.
-1
+<sup>1</sup> Die gesuchstellende Person muss in Deutsch mündliche Sprachkompetenzen auf dem Referenzniveau B1 und schriftliche Sprachkompetenzen auf dem Referenzniveau A2 des Gemeinsamen Europäischen Referenzrahmens für Sprachen (GER) nachweisen.
 
-2.2.3 … *
-§ 18 *
+<sup>2</sup> Der Nachweis für die Sprachkompetenzen nach Absatz 1 gilt als erbracht, wenn die gesuchstellende Person
 
-…
+- a. Deutsch als Muttersprache spricht und schreibt,
+- b. während mindestens fünf Jahren die obligatorische Schule in deutscher Sprache besucht hat,
+- c. eine Ausbildung auf Sekundarstufe II oder auf Tertiärstufe in deutscher Sprache abgeschlossen hat,
+- d. über einen Sprachnachweis verfügt, der die Sprachkompetenzen nach Absatz 1 bescheinigt und der sich auf einen Sprachtest abstützt, der den allgemein anerkannten Qualitätsstandards für Sprachtestverfahren entspricht.
 
-2.3 Verlust durch behördlichen Beschluss
-§ 19
+###### § 23 Teilnahme am Wirtschaftsleben oder Erwerb von Bildung
 
-Einbürgerung in einem andern Kanton
-Personen, die ein ausserkantonales Gemeindebürgerrecht erwerben, verlieren
-a.
-die luzernischen Gemeindebürgerrechte, wenn ihnen mindestens zwei ausserkantonale Gemeindebürgerrechte verbleiben,
-b.
-die luzernischen Gemeindebürgerrechte bis auf eines, wenn ihnen mit diesem zusammen mehr als zwei Gemeindebürgerrechte verbleiben.
-2
-Personen, die nach Absatz 1b luzernische Gemeindebürgerrechte verlieren, können innert 30 Tagen erklären, welches luzernische Gemeindebürgerrecht sie beibehalten wollen. Die Erklärung ist gegenüber dieser Gemeinde abzugeben. *
-1
+<sup>1</sup> Die gesuchstellende Person nimmt am Wirtschaftsleben teil, wenn sie durch Einkommen, Vermögen oder Leistungen Dritter, auf die ein Rechtsanspruch besteht, ihre Lebensunterhaltskosten und Unterhaltsverpflichtungen im Zeitpunkt der Gesuchstellung und der Einbürgerung deckt.
 
-3
+<sup>2</sup> Die gesuchstellende Person nimmt am Erwerb von Bildung teil, wenn sie im Zeitpunkt der Gesuchstellung oder der Einbürgerung in Aus- oder Weiterbildung ist.
 
-Bleibt die Erklärung im Sinn des Absatzes 2 aus, verbleibt jenes luzernische Gemeindebürgerrecht, das zuletzt erworben wurde.
+<sup>3</sup> Wer in den drei Jahren unmittelbar vor der Gesuchstellung oder während des Einbürgerungsverfahrens Sozialhilfe bezieht, erfüllt das Erfordernis der Teilnahme am Wirtschaftsleben oder am Erwerb von Bildung nicht, ausser die bezogene Sozialhilfe wird vollständig zurückerstattet.
 
-§ 20
+###### § 24 Förderung der Integration von Familienmitgliedern
 
-Einbürgerung in einer luzernischen Gemeinde
-Personen, die ein luzernisches Gemeindebürgerrecht erwerben, verlieren
-a.
-die vorbestehenden luzernischen Gemeindebürgerrechte, wenn sie noch ein ausserkantonales Gemeindebürgerrecht haben,
-b.
-die vorbestehenden luzernischen Gemeindebürgerrechte bis auf eines, wenn sie
-damit mehr als zwei Gemeindebürgerrechte haben.
-2
-Personen, die nach Absatz 1b luzernische Gemeindebürgerrechte verlieren, können innert 30 Tagen erklären, welches luzernische Gemeindebürgerrecht sie beibehalten wollen. Die Erklärung ist gegenüber dieser Gemeinde abzugeben. *
-1
+<sup>1</sup> Die gesuchstellende Person fördert die Integration der Familienmitglieder, wenn sie diese unterstützt:
 
-3
+- a. beim Erwerb von Sprachkompetenzen in deutscher Sprache,
+- b. bei der Teilnahme am Wirtschaftsleben oder am Erwerb von Bildung,
+- c. bei der Teilnahme am sozialen und kulturellen Leben der Gesellschaft am Ort oder
+- d. bei anderen Aktivitäten, die zu ihrer Integration in der Schweiz und am Ort beitragen.
 
-Bleibt die Erklärung im Sinn des Absatzes 2 aus, verbleibt jenes luzernische Gemeindebürgerrecht, das zuletzt erworben wurde.
+###### § 25 Vertrautsein mit den örtlichen Lebensverhältnissen
 
-6
+<sup>1</sup> Die gesuchstellende Person ist mit den örtlichen Lebensverhältnissen vertraut, wenn sie namentlich
 
-Nr. 2
+- a. über Grundkenntnisse der geografischen, historischen, politischen und gesellschaftlichen Verhältnisse in Bund, Kanton und Gemeinde verfügt,
+- b. am sozialen und kulturellen Leben der lokalen Gesellschaft teilnimmt und
+- c. Kontakte zu Schweizerinnen und Schweizern pflegt.
 
-§ 21
+## 2.3 Verlust durch behördlichen Beschluss
 
-Verlust durch Verzicht
-Aus dem Gemeinde- oder Kantonsbürgerrecht werden auf Gesuch hin jene entlassen,
-die den Nachweis erbringen, dass sie ein anderes Gemeinde- oder Kantonsbürgerrecht
-besitzen. Vorbehalten bleibt Artikel 161 ZGB.
-1
+###### § 26 Einbürgerung in einem andern Kanton
 
-2
+<sup>1</sup> Personen, die ein ausserkantonales Gemeindebürgerrecht erwerben, verlieren
 
-Die Entlassung aus dem Schweizer Bürgerrecht richtet sich nach Artikel 42 des Bundesgesetzes.
-3
+- a. die luzernischen Gemeindebürgerrechte, wenn ihnen mindestens zwei ausserkantonale Gemeindebürgerrechte verbleiben,
+- b. die luzernischen Gemeindebürgerrechte bis auf eines, wenn ihnen mit diesem zusammen mehr als zwei Gemeindebürgerrechte verbleiben.
 
-Mit der Entlassung aus dem Kantonsbürgerrecht entfällt auch das Gemeindebürgerrecht und nach Artikel 42 des Bundesgesetzes das Schweizer Bürgerrecht.
+<sup>2</sup> Personen, die nach Absatz 1b luzernische Gemeindebürgerrechte verlieren, können innert 30 Tagen erklären, welches luzernische Gemeindebürgerrecht sie beibehalten wollen. Die Erklärung ist gegenüber der betreffenden Gemeinde abzulegen.
 
-§ 22 *
+<sup>3</sup> Bleibt die Erklärung im Sinn des Absatzes 2 aus, verbleibt jenes luzernische Gemeindebürgerrecht, das zuletzt erworben wurde.
 
-Verlust und Verzicht bei Minderjährigen und Personen unter umfassender Beistandschaft
-1
-Für den Verlust des Bürgerrechts Minderjähriger und von Personen unter umfassender
-Beistandschaft sowie den Einbezug der Kinder in die Entlassung ihrer Eltern aus dem
-Bürgerrecht gelten die Bestimmungen der §§ 14 und 15 sinngemäss.
+###### § 27 Einbürgerung in einer luzernischen Gemeinde
 
-3…*
-§ 23 *
+<sup>1</sup> Personen, die ein luzernisches Gemeindebürgerrecht erwerben, verlieren
 
-…
+- a. die vorbestehenden luzernischen Gemeindebürgerrechte, wenn sie noch ein ausserkantonales Gemeindebürgerrecht haben,
+- b. die vorbestehenden luzernischen Gemeindebürgerrechte bis auf eines, wenn sie damit mehr als zwei Gemeindebürgerrechte haben.
 
-§ 24 *
+<sup>2</sup> Personen, die nach Absatz 1b luzernische Gemeindebürgerrechte verlieren, können innert 30 Tagen erklären, welches luzernische Gemeindebürgerrecht sie beibehalten wollen. Die Erklärung ist gegenüber der betreffenden Gemeinde abzugeben.
 
-…
+<sup>3</sup> Bleibt die Erklärung im Sinn des Absatzes 2 aus, verbleibt jenes luzernische Gemeindebürgerrecht, das zuletzt erworben wurde.
 
-§ 25 *
+###### § 28 Verlust durch Verzicht
 
-…
+<sup>1</sup> Aus dem Gemeinde- oder Kantonsbürgerrecht werden auf Gesuch hin jene entlassen, die den Nachweis erbringen, dass sie ein anderes Gemeinde- oder Kantonsbürgerrecht besitzen.
 
-§ 26 *
+<sup>2</sup> Die Entlassung aus dem Schweizer Bürgerrecht richtet sich nach Artikel 37 des Bundesgesetzes.
 
-…
+<sup>3</sup> Mit der Entlassung aus dem Kantonsbürgerrecht entfällt auch das Gemeindebürgerrecht und nach Artikel 37 des Bundesgesetzes das Schweizer Bürgerrecht.
 
-§ 27 *
+###### § 29 Verlust und Verzicht bei minderjährigen Kindern und Personen unter umfassender Beistandschaft
 
-…
+<sup>1</sup> Für den Verlust des Bürgerrechts minderjähriger Kinder und von Personen unter umfassender Beistandschaft sowie den Einbezug der Kinder in die Entlassung ihrer Eltern aus dem Bürgerrecht gelten Artikel 38 des Bundesgesetzes sowie sinngemäss die Bestimmungen der §§ 12 und 13.
 
-§ 28 *
+# 3 Verfahren
 
-…
+###### § 30 Zuständigkeiten
 
-§ 29 *
+<sup>1</sup> Zuständig für Entscheide, die gestützt auf dieses Gesetz ergehen, sind
 
-…
+- a. die Gemeindeversammlung für die Zusicherung des Gemeindebürgerrechts an ausländische Gesuchstellerinnen und Gesuchsteller,
+- b. der Gemeinderat für die
+  -  Erteilung des Gemeindebürgerrechts an schweizerische Gesuchstellerinnen und Gesuchsteller,
+  -  Entlassung aus dem Gemeindebürgerrecht, soweit damit nicht der Verlust des Schweizer Bürgerrechts verbunden ist,
+- c. das Justiz- und Sicherheitsdepartement für die
+  -  Erteilung des Kantonsbürgerrechts an ausländische Gesuchstellerinnen und Gesuchsteller,
+  -  Entlassung aus dem Schweizer Bürgerrecht,
+  -  Nichtigerklärung nach Artikel 36 Absatz 3 des Bundesgesetzes,
+  -  Feststellung, ob eine Person das Schweizer Bürgerrecht besitzt (Art. 43 Abs. 1 Bundesgesetz).
 
-Nr. 2
+<sup>2</sup> Die Stimmberechtigten können das Recht auf Erteilung des Gemeindebürgerrechts gemäss Absatz 1a und b ganz oder teilweise dem Gemeinderat, der Gemeindeversammlung, dem Gemeindeparlament oder einer durch die Gemeinde geschaffenen Kommission übertragen.
 
-7
+###### § 31 Stellungnahmen und Zustimmungen
 
-4 Verfahren
-§ 30
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement ist zuständig für Meinungsäusserungen und Stellungnahmen ohne unmittelbaren Entscheidcharakter gemäss Bundesgesetz, namentlich in folgenden Fällen:
 
-Zuständigkeiten
-Zuständig für Entscheide, die gestützt auf dieses Gesetz ergehen, sind
-a.
-die Gemeindeversammlung für die Zusicherung des Gemeindebürgerrechts an
-ausländische Gesuchsteller und Gesuchstellerinnen gemäss § 13;
-b. * der Gemeinderat für die
-1.
-Erteilung des Gemeindebürgerrechts an schweizerische Gesuchsteller und
-Gesuchstellerinnen gemäss § 12,
-2.
-Entlassung aus dem Gemeindebürgerrecht, soweit damit nicht der Verlust
-des Schweizer Bürgerrechts verbunden ist;
-c. * …
-d.
-das Justiz- und Sicherheitsdepartement für die
-1.
-Erteilung des Kantonsbürgerrechts an ausländische Gesuchsteller und Gesuchstellerinnen,
-2.
-Entlassung aus dem Schweizer Bürgerrecht,
-3.
-Nichtigerklärung nach Artikel 41 Absatz 2 des Bundesgesetzes.
-2
-Die Stimmberechtigten können das Recht auf Erteilung des Gemeindebürgerrechts
-gemäss den Unterabsätzen 1a und b ganz oder teilweise dem Gemeinderat, der Gemeindeversammlung, dem Gemeindeparlament oder einer durch die Gemeinde geschaffenen
-Kommission übertragen. *
-1
+- a. Stellungnahme zu Gesuchen um erleichterte Einbürgerung (Art. 25 Abs. 1 Bundesgesetz),
+- b. Stellungnahme zu Gesuchen um Wiedereinbürgerung (Art. 29 Abs. 1 Bundesgesetz),
+- c. Zustimmung zum Entzug des Schweizer Bürgerrechts (Art. 42 Bundesgesetz).
 
-3
+<sup>2</sup> Die betroffenen Gemeinden sind anzuhören.
 
-…*
+###### § 32 Gebühren
 
-§ 31
+<sup>1</sup> Die Gemeinde und der Kanton erheben für die Bearbeitung der Gesuche um Ein- und Ausbürgerung höchstens kostendeckende Gebühren. Das Nähere regelt der Regierungsrat in der Verordnung.
 
-Feststellungsverfahren
-Das Justiz- und Sicherheitsdepartement entscheidet, wenn fraglich ist, ob eine Person
-das Schweizer Bürgerrecht besitzt (Artikel 49 Bundesgesetz).
-1
+###### § 33 Verfahrensgarantien
 
-§ 32
+<sup>1</sup> Die gesuchstellenden Personen haben Anspruch auf ein faires Verfahren und Akteneinsicht. Es ist ihnen das rechtliche Gehör zu gewähren.
 
-Stellungnahmen und Zustimmungen
-Das Justiz- und Sicherheitsdepartement ist zuständig für Meinungsäusserungen und
-Stellungnahmen ohne unmittelbaren Entscheidcharakter gemäss Bundesgesetz, namentlich in folgenden Fällen:
-a.
-Stellungnahme zu Gesuchen um Erteilung der eidgenössischen Einbürgerungsbewilligung (Artikel 13 Bundesgesetz),
-b.
-Stellungnahme zu Gesuchen um Wiedereinbürgerung (Artikel 25 Bundesgesetz),
-c.
-Stellungnahme zu Gesuchen um erleichterte Einbürgerung (Artikel 32, 58a und
-58b Bundesgesetz),
-d.
-Zustimmung zur Nichtigerklärung einer Einbürgerung (Artikel 41 Absatz 1 Bundesgesetz),
-e.
-Zustimmung zum Entzug des Schweizer Bürgerrechts (Artikel 48 Bundesgesetz).
-2
-Die betroffenen Gemeinden sind anzuhören.
-1
+###### § 34 Datenbearbeitung und Amtshilfe
 
-8
+<sup>1</sup> Die zuständigen kommunalen und kantonalen Behörden und Organe können die zur Erfüllung ihrer Aufgaben nach diesem Gesetz nötigen Personendaten bearbeiten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofilen.
 
-Nr. 2
+<sup>2</sup> Die Behörden des Kantons und der Gemeinden sind verpflichtet, den mit dem Vollzug dieses Gesetzes betrauten Behörden und Organen die Daten bekannt zu geben, die für die Erfüllung der Aufgaben nach diesem Gesetz nötig sind.
 
-§ 33 *
+###### § 35 Verfahrensordnung
 
-Gebühren
-Die Gemeinde und der Kanton erheben für die Bearbeitung der Gesuche um Ein- und
-Ausbürgerung höchstens kostendeckende Gebühren. Das Nähere regelt der Regierungsrat in der Verordnung.
-1
+<sup>1</sup> Gegen Entscheide der Gemeindeversammlung, des Gemeindeparlaments, des Gemeinderates oder einer Kommission gemäss § 30 ist die Verwaltungsbeschwerde an das Justiz- und Sicherheitsdepartement zulässig.
 
-§ 34
+###### § 36 Verordnungsrecht
 
-Akteneinsicht
-Die Gesuchsteller und Gesuchstellerinnen sowie die in die Einbürgerung miteinbezogenen Familienangehörigen haben Anspruch auf Akteneinsicht.
-1
+<sup>1</sup> Der Regierungsrat regelt das Vollzugsrecht in der Verordnung.
 
-§ 35 *
+# 4 Schlussbestimmungen
 
-Verfahrensordnung
-Gegen Entscheide der Gemeindeversammlung, des Gemeindeparlaments, des Gemeinderates oder einer Kommission gemäss § 30 ist die Verwaltungsbeschwerde an den Regierungsrat zulässig. *
-1
+###### § 37 Mehrfachbürgerrechte
 
-2
+<sup>1</sup> Wer nach dem bisherigen Recht mehr als zwei Gemeindebürgerrechte hatte, kann sie bis zur nächsten Einbürgerung in einer luzernischen Gemeinde oder einem andern Kanton behalten.
 
-Entscheide des Justiz- und Sicherheitsdepartementes und Beschwerdeentscheide des
-Regierungsrates sind mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht 5 anfechtbar.
+###### § 38 Hängige Gesuche
 
-§ 36
-1
+<sup>1</sup> Vor dem Inkrafttreten dieses Gesetzes eingereichte Gesuche werden bis zum Entscheid über das Gesuch nach den Bestimmungen des bisherigen Rechts behandelt.
 
-Verordnungsrecht
-Der Regierungsrat erlässt die notwendigen Vollziehungsverordnungen.
+<sup>2</sup> Die Zuständigkeit der Instanz, bei welcher ein Verfahren im Zeitpunkt des Inkrafttretens dieses Gesetzes hängig ist, besteht nach bisherigem Recht fort.
 
-5 Schlussbestimmungen
-§ 37
+K 2017 1441 | G 2017-089
 
-Aufhebung von Erlassen
-Alle diesem Gesetz widersprechenden Vorschriften, insbesondere das Bürgerrechtsgesetz vom 29. Dezember 19226 und die sich darauf beziehende Verordnung7, sowie das
-Gesetz über die Einführung des Bundesgesetzes über Erwerb und Verlust des Schweizer
-Bürgerrechts vom 9. Oktober 19568 werden aufgehoben.
-1
+# Änderungstabelle - nach Paragraf
 
-5
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 15.05.2017 | 01.01.2018 | Erstfassung | K 2017 1441 \| G 2017-089 |
 
-6
-7
-8
+# Änderungstabelle - nach Beschlussdatum
 
-Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
-2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-G X 487 (SRL Nr. 2)
-V XV 647 (SRL Nr. 3)
-G XV 164 (SRL Nr. 4)
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 15.05.2017 | 01.01.2018 | Erlass | Erstfassung | K 2017 1441 \| G 2017-089 |
 
-Nr. 2
-
-§ 38
-
-9
-Änderung des Gemeindegesetzes9
-
-§ 39
-
-Mehrfachbürgerrechte
-Wer nach dem bisherigen Recht mehr als zwei Gemeindebürgerrechte hatte, kann sie
-bis zur nächsten Einbürgerung in einer luzernischen Gemeinde oder einem andern
-Kanton behalten.
-1
-
-§ 40
-
-Hängige Gesuche
-Einbürgerungsgesuche, die beim Inkrafttreten dieses Gesetzes noch nicht entschieden
-sind, werden nach diesem Gesetz beurteilt.
-1
-
-§ 41
-
-Inkrafttreten
-Das Gesetz tritt am 1. Februar 1995 in Kraft. Es unterliegt dem fakultativen Referendum10.
-1
-
-9
-
-10
-
-Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
-betreffend Fremdänderungen aus dem Erlass entfernt.
-Die Referendumsfrist lief am 27. Januar 1995 unbenützt ab (K 1995 325).
-
-10
-
-Nr. 2
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-Ingress
-§ 1 Abs. 1, b.
-§ 1 Abs. 1, c.
-§ 1 Abs. 1, d.
-§2
-§ 7 Abs. 2
-§ 11 Abs. 1
-§ 14
-§ 14 Abs. 1
-§ 14 Abs. 2
-§ 14 Abs. 3
-§ 15
-§ 15 Abs. 1
-§ 16 Abs. 1
-§ 16 Abs. 2
-§ 17
-Titel 2.2.3
-§ 18
-§ 19 Abs. 2
-§ 20 Abs. 2
-§ 22
-Titel 3
-§ 23
-§ 24
-§ 25
-§ 26
-§ 27
-§ 28
-§ 29
-§ 30 Abs. 1, b.
-§ 30 Abs. 1, c.
-§ 30 Abs. 2
-§ 30 Abs. 3
-§ 33
-§ 35
-§ 35 Abs. 1
-
-Beschlussdatum
-21.11.1994
-28.04.2008
-28.04.2008
-09.12.2013
-28.04.2008
-09.12.2013
-13.12.2011
-19.03.2007
-13.12.2011
-13.12.2011
-13.12.2011
-19.03.2007
-13.12.2011
-13.12.2011
-19.03.2007
-19.03.2007
-19.03.2007
-11.09.2006
-11.09.2006
-19.03.2007
-19.03.2007
-13.12.2011
-09.12.2013
-09.12.2013
-09.12.2013
-09.12.2013
-09.12.2013
-09.12.2013
-09.12.2013
-09.12.2013
-28.04.2008
-09.12.2013
-28.04.2008
-09.12.2013
-11.09.2006
-16.06.2008
-09.12.2013
-
-Inkrafttreten
-01.02.1995
-01.08.2008
-01.08.2008
-01.07.2014
-01.08.2008
-01.07.2014
-01.01.2013
-01.01.2008
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2008
-01.01.2013
-01.01.2013
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2007
-01.01.2007
-01.01.2008
-01.01.2008
-01.01.2013
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.08.2008
-01.07.2014
-01.08.2008
-01.07.2014
-01.01.2007
-01.01.2009
-01.07.2014
-
-Änderung
-Erstfassung
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-
-Fundstelle G
-K 1994 3261 | G 1995 21
-G 2008 256
-G 2008 294
-G 2014 53
-G 2008 294
-G 2014 53
-G 2012 45
-G 2007 108
-G 2012 45
-G 2012 45
-G 2012 45
-G 2007 108
-G 2012 45
-G 2012 45
-G 2007 108
-G 2007 108
-G 2007 108
-G 2006 273
-G 2006 273
-G 2007 108
-G 2007 108
-G 2012 45
-G 2014 53
-G 2014 53
-G 2014 53
-G 2014 53
-G 2014 53
-G 2014 53
-G 2014 53
-G 2014 53
-G 2008 294
-G 2014 53
-G 2008 294
-G 2014 53
-G 2006 273
-G 2008 333
-G 2014 53
-
-Nr. 2
-
-11
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-21.11.1994
-11.09.2006
-11.09.2006
-11.09.2006
-19.03.2007
-19.03.2007
-19.03.2007
-19.03.2007
-19.03.2007
-19.03.2007
-19.03.2007
-28.04.2008
-28.04.2008
-28.04.2008
-28.04.2008
-28.04.2008
-16.06.2008
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-09.12.2013
-09.12.2013
-09.12.2013
-09.12.2013
-09.12.2013
-09.12.2013
-09.12.2013
-09.12.2013
-09.12.2013
-09.12.2013
-09.12.2013
-09.12.2013
-09.12.2013
-
-Inkrafttreten
-01.02.1995
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.01.2009
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-
-Element
-Erlass
-Titel 2.2.3
-§ 18
-§ 33
-§ 11 Abs. 1
-§ 14 Abs. 3
-§ 16 Abs. 1
-§ 16 Abs. 2
-§ 17
-§ 19 Abs. 2
-§ 20 Abs. 2
-Ingress
-§ 1 Abs. 1, b.
-§ 1 Abs. 1, d.
-§ 30 Abs. 1, b.
-§ 30 Abs. 2
-§ 35
-§ 7 Abs. 2
-§ 14
-§ 14 Abs. 1
-§ 14 Abs. 2
-§ 15
-§ 15 Abs. 1
-§ 22
-§ 1 Abs. 1, c.
-§2
-Titel 3
-§ 23
-§ 24
-§ 25
-§ 26
-§ 27
-§ 28
-§ 29
-§ 30 Abs. 1, c.
-§ 30 Abs. 3
-§ 35 Abs. 1
-
-Änderung
-Erstfassung
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-
-Fundstelle G
-K 1994 3261 | G 1995 21
-G 2006 273
-G 2006 273
-G 2006 273
-G 2007 108
-G 2007 108
-G 2007 108
-G 2007 108
-G 2007 108
-G 2007 108
-G 2007 108
-G 2008 256
-G 2008 294
-G 2008 294
-G 2008 294
-G 2008 294
-G 2008 333
-G 2012 45
-G 2012 45
-G 2012 45
-G 2012 45
-G 2012 45
-G 2012 45
-G 2012 45
-G 2014 53
-G 2014 53
-G 2014 53
-G 2014 53
-G 2014 53
-G 2014 53
-G 2014 53
-G 2014 53
-G 2014 53
-G 2014 53
-G 2014 53
-G 2014 53
-G 2014 53
+[^1]: B 68-2017
+[^2]: SR 141.0
+[^3]: SR 210
+[^4]: SR 141.01
