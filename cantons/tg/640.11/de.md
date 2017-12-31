@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/86631/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/86636/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17607"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz über die
 Staats- und Gemeindesteuern
-vom 10. November 1992 (Stand 1. Januar 2017)
+vom 10. November 1992 (Stand 1. Januar 2018)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -130,6 +130,13 @@ RRV Staats- und Gemeindesteuern (StV)
 § 4*
 Feuerwehrsold
 1 Zu den Kernaufgaben der Feuerwehr im Sinn von § 26 Ziffer 12 des Gesetzes gehören die Teilnahme an Übungen, Kursen, Inspektionen, Pikettdienste sowie Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenwehr, Elementarschadenbewältigung und dergleichen.
+§ 4a *
+Vereinfachtes Abrechnungsverfahren
+1 Das vereinfachte Verfahren nach § 38a des Gesetzes ist nicht anwendbar für:
+1.
+Kapitalgesellschaften und Genossenschaften;
+2.
+die Mitarbeit des Ehegatten sowie der Kinder im eigenen Betrieb.
 § 5*
 Liquidationsgewinne
 1 Bei der Festsetzung der Liquidationsgewinne nach § 38b Absatz 1 des Gesetzes ist
@@ -153,13 +160,6 @@ von Liegenschaften;
 Grundeigentümerbeiträge an Strassen, Trottoirs, Werkleitungen, Abwasserreinigungsanlagen, Kanalisationen und dergleichen;
 3.
 Quartierplan-, Gestaltungsplan-, Arealüberbauungsplan-, Vermessungs-, Güterzusammenlegungs- und Meliorationskosten;
-4.
-die mit dem Erwerb und der Veräusserung von Liegenschaften verbundenen
-Kosten wie Handänderungssteuern, Grundbuchgebühren, Vermittlerprovisionen und Grundstückgewinnsteuern;
-5.
-private Aufwendungen wie Heizungskosten, Energieverbrauch, Wasserzins,
-Kehrichtabfuhr- oder Abwasserbeseitigungsgebühren.
-
 1)
 2)
 
@@ -170,7 +170,15 @@ SR 831.40
 
 RRV Staats- und Gemeindesteuern (StV)
 
+4.
+5.
+
 640.11
+
+die mit dem Erwerb und der Veräusserung von Liegenschaften verbundenen
+Kosten wie Handänderungssteuern, Grundbuchgebühren, Vermittlerprovisionen und Grundstückgewinnsteuern;
+private Aufwendungen wie Heizungskosten, Energieverbrauch, Wasserzins,
+Kehrichtabfuhr- oder Abwasserbeseitigungsgebühren.
 
 § 8*
 Liegenschaftenaufwand nach Erwerb
@@ -199,13 +207,10 @@ bei Liegenschaften, die von Dritten vorwiegend geschäftlich genutzt werden;
 bei Liegenschaften, deren Bruttomietertrag Fr. 50 000.– im Jahr übersteigt.
 § 10a * Vermögensverwaltungskosten
 1 Für die Verwahrung und Verwaltung von Wertschriften (ohne Darlehen, Bankguthaben aller Art und Beteiligungen nach § 22 Absatz 2 des Gesetzes) durch Dritte
-können für sämtliche abzugsfähigen Kosten pauschal 2,5 Promille des Steuerwertes
+können für sämtliche abzugsfähigen Kosten pauschal 2 Promille des Steuerwertes
 der durch Dritte verwalteten Wertschriften des Privatvermögens, maximal
 Fr. 6 000.– abgezogen werden. Der Nachweis höherer abzugsfähiger Kosten bleibt
 vorbehalten. *
-§ 11
-Anlagekosten
-1 Bau- und Landkreditzinsen während der Bauphase gelten als Anlagekosten im Sinne von § 34 Absatz 1 Ziffer 3 des Gesetzes.
 
 5
 
@@ -213,6 +218,9 @@ Anlagekosten
 
 RRV Staats- und Gemeindesteuern (StV)
 
+§ 11
+Anlagekosten
+1 Bau- und Landkreditzinsen während der Bauphase gelten als Anlagekosten im Sinne von § 34 Absatz 1 Ziffer 3 des Gesetzes.
 § 11a *
 Krankheits- und Unfallkosten
 1 Als Krankheits- und Unfallkosten gelten die Kosten für Massnahmen zur Erhaltung
@@ -253,16 +261,14 @@ beide Elternteile gleich hohe finanzielle Beiträge, bildet der bedeutendere Ant
 der tatsächlichen Betreuung das subsidiäre Kriterium.
 2 Bei getrennt besteuerten Pflichtigen mit gemeinsamer elterlicher Sorge ohne
 gemeinsamem Haushalt wird der Kinderabzug nach § 36 Absatz 2 Ziffer 1 des Gesetzes wie folgt zugeteilt:
-1.
-Befindet sich das Kind in alternierender Obhut beider Elternteile und fliessen
-keine Beiträge von einem zum anderen Elternteil für den Unterhalt des Kindes
-oder sind die Beiträge beider Elternteile gleich hoch, dann ist das Ausmass der
-Obhut jedes Elternteils massgebend;
+1. * Befindet sich das Kind in alternierender Obhut beider Elternteile und fliessen
+keine Unterhaltsbeiträge nach § 34 Absatz 1 Ziffer 5 des Gesetzes, wird der
+Kinderabzug hälftig aufgeteilt;
 2.
 Befindet sich das Kind nicht in alternierender Obhut, dann steht der Abzug
 dem mit dem Kind im gleichen Haushalt lebenden Elternteil zu.
 3 Der Vermögensfreibetrag gemäss § 53 Absatz 1 Ziffer 3 des Gesetzes steht jenem
-Elternteil zu, der den Kinderabzug nach § 36 Absatz 2 Ziffer 1 des Gesetzes beanspruchen kann.
+Elternteil zu, der den Kinderabzug nach § 36 Absatz 2 Ziffer 1 des Gesetzes beanspruchen kann. Bei hälftiger Teilung des Kinderabzuges wird auch der Vermögensfreibetrag entsprechend aufgeteilt. *
 
 2.3. Vermögenssteuer *
 § 13 *
@@ -575,11 +581,10 @@ Wertvermehrende Aufwendungen
 1 Nicht als wertvermehrende Aufwendungen gelten namentlich Unterhaltskosten sowie Investitionen, die den Unterhaltskosten gleichgestellt sind, Betriebsverluste,
 Zinsausfall auf dem Eigenkapital, Mietzinsausfälle, Kosten nicht ausgeführter
 Projekte und nicht als Einkommen versteuerte eigene Arbeit.
-§ 29a * Dauerhaftigkeit bei selbstgenutzter Wohnliegenschaft
-1 Eine dauernd und ausschliesslich selbstgenutzte Wohnliegenschaft im Sinne von
-§ 129 Absatz 1 Ziffer 9 des Gesetzes liegt vor, wenn die Selbstbewohnung während
-mindestens drei Jahren ununterbrochen angedauert hat.
-2 Von der Mindestdauer von drei Jahren kann abgewichen werden, wenn für die Veräusserung unverschuldete Gründe vorliegen und keine spekulativen Motive erkennbar sind.
+§ 29a *
+
+…
+
 § 30
 Berechnung der Eigentumsdauer
 1 Werden zu verschiedenen Zeiten erworbene Grundstücke oder Anteile an solchen
@@ -593,6 +598,12 @@ anders als durch den Verkauf abgewendet werden kann.
 1 Bei Überführungen von Grundstücken des Privatvermögens in das Geschäftsvermögen nach § 127 Absatz 2 Ziffer 3 des Gesetzes gilt als massgebender Überführungswert der ortsüblich erzielbare Marktwert. *
 2 Der Überführungswert gemäss Absatz 1 gilt neu als Einkommenssteuerwert des
 überführten Grundstücks. *
+§ 31b * Umstrukturierung land- oder forstwirtschaftliche Betriebe
+1 Wird ein land- oder forstwirtschaftlicher Betrieb, nach Massgabe des Bundesrechts,
+im Zusammenhang mit einer Umstrukturierung (insbesondere Fusion, Spaltung oder
+Umwandlung) auf eine andere Personenunternehmung (Einzelfirma, Personengesellschaft) oder auf eine juristische Person übertragen und sind die Voraussetzungen von
+§ 21 Absatz 1 des Gesetzes erfüllt, werden bei der Übertragung von Grundstücken
+keine Grundstückgewinn- und Handänderungssteuern erhoben.
 
 15
 
@@ -600,16 +611,11 @@ anders als durch den Verkauf abgewendet werden kann.
 
 RRV Staats- und Gemeindesteuern (StV)
 
-§ 31b * Umstrukturierung land- oder forstwirtschaftliche Betriebe
-1 Wird ein land- oder forstwirtschaftlicher Betrieb, nach Massgabe des Bundesrechts,
-im Zusammenhang mit einer Umstrukturierung (insbesondere Fusion, Spaltung oder
-Umwandlung) auf eine andere Personenunternehmung (Einzelfirma, Personengesellschaft) oder auf eine juristische Person übertragen und sind die Voraussetzungen von
-§ 21 Absatz 1 des Gesetzes erfüllt, werden bei der Übertragung von Grundstücken
-keine Grundstückgewinn- und Handänderungssteuern erhoben.
-2 Werden während den der Umstrukturierung nachfolgenden fünf Jahren Beteiligungsrechte zu einem über dem übertragenen steuerlichen Eigenkapital liegenden
+Werden während den der Umstrukturierung nachfolgenden fünf Jahren Beteiligungsrechte zu einem über dem übertragenen steuerlichen Eigenkapital liegenden
 Preis veräussert, werden die übertragenen stillen Reserven auf den Grundstücken mit
 der Grundstückgewinn- und Handänderungssteuer nach den §§ 204 bis 206 des Gesetzes nachbesteuert. Die Steuerbilanz der juristischen Person wird entsprechend
 angepasst.
+2
 
 6. Steuerbehörden
 § 32
@@ -630,16 +636,14 @@ gewähren.
 Revisionstabelle
 1 Die Gemeindesteuerämter erstellen jedes Kalenderjahr eine Steuerrevisionstabelle
 nach den Weisungen der Steuerverwaltung. *
+2 Die eingeforderten Revisionsunterlagen sind der Steuerverwaltung zusammen mit
+der Steuerrevisionstabelle bis spätestens am 31. Januar des folgenden Jahres einzureichen.
 
 16
 
 RRV Staats- und Gemeindesteuern (StV)
 
 640.11
-
-Die eingeforderten Revisionsunterlagen sind der Steuerverwaltung zusammen mit
-der Steuerrevisionstabelle bis spätestens am 31. Januar des folgenden Jahres einzureichen.
-2
 
 7. Veranlagungsverfahren
 § 35 *
@@ -665,6 +669,10 @@ Datenweitergabe an Amt für Geoinformation
 der Applikation Grundsteuern genutzt werden.
 2 Die zusätzlichen Merkmale dürfen ausschliesslich für eine maschinelle oder manuelle Datenzusammenführung verwendet werden. Diese dürfen durch das Amt für
 Geoinformation weder genutzt noch Dritten zugänglich gemacht werden.
+§ 36
+Akteneinsicht
+1 Die nicht vom Steuerpflichtigen eingereichten Akten stehen ihm zur Einsicht offen,
+sofern die Ermittlung des Sachverhaltes abgeschlossen ist und soweit nicht öffentli che oder private Interessen entgegenstehen.
 
 17
 
@@ -672,10 +680,6 @@ Geoinformation weder genutzt noch Dritten zugänglich gemacht werden.
 
 RRV Staats- und Gemeindesteuern (StV)
 
-§ 36
-Akteneinsicht
-1 Die nicht vom Steuerpflichtigen eingereichten Akten stehen ihm zur Einsicht offen,
-sofern die Ermittlung des Sachverhaltes abgeschlossen ist und soweit nicht öffentli che oder private Interessen entgegenstehen.
 § 37
 Weisungsrecht
 1 Die Steuerverwaltung kann allen an der Veranlagung beteiligten Behörden Weisungen erteilen.
@@ -700,16 +704,14 @@ Steuererklärung eine Kanzleigebühr.
 4 Reicht eine steuerpflichtige Person die Steuererklärung nicht fristgerecht ein oder
 läuft eine erstreckte Frist unbenutzt ab, erfolgt eine Mahnung mit neuer Fristansetzung. Ab der zweiten Mahnung wird jeweils eine Mahngebühr von Fr. 50.– erhoben. *
 5 Die Kanzleigebühren werden mit der Steuerrechnung eröffnet und bezogen. Betreffend juristischer Personen erfolgen Eröffnung und Bezug zusammen mit der direkten Bundessteuerrechnung. Deren Anfechtung richtet sich nach § 191a des Gesetzes.
+6 Rechtskräftige Gebührenrechnungen gelten als definitive Rechtsöffnungstitel im
+Sinne von § 192 Absatz 4 des Gesetzes.
 
 18
 
 RRV Staats- und Gemeindesteuern (StV)
 
 640.11
-
-Rechtskräftige Gebührenrechnungen gelten als definitive Rechtsöffnungstitel im
-Sinne von § 192 Absatz 4 des Gesetzes.
-6
 
 § 39c *
 Gebühren für schriftliche Auskünfte und Vorbescheide
@@ -1071,6 +1073,7 @@ Titel 2.2.
 § 3a
 §4
 §4
+§ 4a
 §5
 §5
 §5
@@ -1079,6 +1082,7 @@ Titel 2.2.
 § 9 Abs. 2, 1.
 § 10a
 § 10a Abs. 1
+§ 10a Abs. 1
 § 11a
 § 11a
 § 11b
@@ -1086,8 +1090,6 @@ Titel 2.2.
 § 11b Abs. 3
 § 11b Abs. 4
 § 11c
-§ 11c Abs. 1
-§ 11c Abs. 1
 § 11c Abs. 1
 
 28
@@ -1118,6 +1120,7 @@ Beschluss
 26.11.2013
 18.08.1998
 27.11.2012
+28.11.2017
 23.10.2001
 02.12.2008
 30.11.2010
@@ -1126,6 +1129,7 @@ Beschluss
 28.11.2000
 02.12.2008
 02.12.2014
+28.11.2017
 18.08.1998
 07.12.2004
 23.10.2001
@@ -1134,8 +1138,6 @@ Beschluss
 23.10.2001
 07.12.2004
 08.12.2009
-30.11.2010
-29.11.2011
 
 Inkrafttreten
 01.01.1993
@@ -1163,6 +1165,7 @@ Inkrafttreten
 01.01.2014
 01.01.1999
 01.01.2013
+01.01.2018
 01.01.2002
 01.01.2009
 01.01.2011
@@ -1171,6 +1174,7 @@ Inkrafttreten
 01.01.2001
 01.01.2009
 01.01.2015
+01.01.2018
 01.01.1999
 01.01.2005
 01.01.2002
@@ -1179,8 +1183,6 @@ Inkrafttreten
 01.01.2002
 01.01.2005
 01.01.2010
-01.01.2011
-01.01.2012
 
 Änderung
 Erstfassung
@@ -1208,6 +1210,7 @@ eingefügt
 eingefügt
 aufgehoben
 eingefügt
+eingefügt
 geändert
 aufgehoben
 eingefügt
@@ -1216,15 +1219,14 @@ geändert
 geändert
 eingefügt
 geändert
-eingefügt
 geändert
 eingefügt
 geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
-geändert
-geändert
+eingefügt
 geändert
 
 Amtsblatt
@@ -1253,6 +1255,7 @@ ABl. 48/2013
 ABl. 48/2013
 ABl. 33/1998
 ABl. 48/2012
+ABl. 48/2017
 ABl. 44/2001
 ABl. 49/2008
 ABl. 48/2010
@@ -1261,6 +1264,7 @@ ABl. 49/2004
 ABl. 48/2000
 ABl. 49/2008
 ABl. 49/2014
+ABl. 48/2017
 ABl. 33/1998
 ABl. 49/2004
 ABl. 44/2001
@@ -1269,16 +1273,18 @@ ABl. 44/2001
 ABl. 44/2001
 ABl. 49/2004
 ABl. 50/2009
-ABl. 48/2010
-ABl. 48/2011
 
 640.11
 
 RRV Staats- und Gemeindesteuern (StV)
 
 Element
+§ 11c Abs. 1
+§ 11c Abs. 1
 § 12 Abs. 2
 § 12a
+§ 12a Abs. 2, 1.
+§ 12a Abs. 3
 Titel 2.3.
 Titel 2.3.
 § 13
@@ -1318,14 +1324,14 @@ b.
 § 22a Abs. 1, 8.
 § 22a Abs. 1, 9.
 § 22a Abs. 1, 10.
-§ 22a Abs. 1, 11.
-§ 22a Abs. 2
-§ 22b
-§ 22b Abs. 2
 
 Beschluss
+30.11.2010
+29.11.2011
 11.11.2003
 07.12.2004
+28.11.2017
+28.11.2017
 18.08.1998
 02.12.2008
 18.08.1998
@@ -1358,8 +1364,12 @@ Beschluss
 26.11.2013
 
 Inkrafttreten
+01.01.2011
+01.01.2012
 01.01.2004
 01.01.2005
+01.01.2018
+01.01.2018
 01.01.1999
 01.01.2009
 01.01.1999
@@ -1392,8 +1402,12 @@ Inkrafttreten
 01.01.2014
 
 Änderung
+geändert
+geändert
 eingefügt
 eingefügt
+geändert
+geändert
 aufgehoben
 eingefügt
 aufgehoben
@@ -1426,8 +1440,12 @@ geändert
 eingefügt
 
 Amtsblatt
+ABl. 48/2010
+ABl. 48/2011
 ABl. 45/2003
 ABl. 49/2004
+ABl. 48/2017
+ABl. 48/2017
 ABl. 33/1998
 ABl. 49/2008
 ABl. 33/1998
@@ -1473,20 +1491,12 @@ ABl. 48/2013
 26.11.2013
 26.11.2013
 26.11.2013
-26.11.2013
-26.11.2013
-18.10.1994
-26.11.2013
 
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.1995
 01.01.2014
 
 eingefügt
@@ -1495,26 +1505,22 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
 
 ABl. 48/2013
 ABl. 48/2013
 ABl. 48/2013
 ABl. 48/2013
 ABl. 48/2013
-ABl. 48/2013
-ABl. 48/2013
-ABl. 48/2013
-ABl. 42/1994
 ABl. 48/2013
 
 29
 
 640.11
 Element
+§ 22a Abs. 1, 11.
+§ 22a Abs. 2
+§ 22b
+§ 22b Abs. 2
 § 22b Abs. 3
 § 23
 § 23 Abs. 1
@@ -1543,6 +1549,7 @@ Titel 4.3.
 § 26c
 § 26c Abs. 2
 § 29a
+§ 29a
 § 31a
 § 31a
 § 31a Abs. 1
@@ -1555,17 +1562,16 @@ Titel 4.3.
 § 35a
 § 35b
 § 35c
-§ 39a
-§ 39b
-§ 39b Abs. 4
-§ 39c
-§ 39d
 
 30
 
 RRV Staats- und Gemeindesteuern (StV)
 
 Beschluss
+26.11.2013
+26.11.2013
+18.10.1994
+26.11.2013
 26.11.2013
 18.10.1994
 07.12.2004
@@ -1594,6 +1600,7 @@ Beschluss
 02.12.2008
 26.11.2013
 26.11.2013
+28.11.2017
 07.12.2004
 26.11.2013
 26.11.2013
@@ -1606,13 +1613,12 @@ Beschluss
 22.09.2009
 30.11.2010
 29.11.2011
-11.11.2003
-27.11.2012
-26.11.2013
-27.11.2012
-26.11.2013
 
 Inkrafttreten
+01.01.2014
+01.01.2014
+01.01.1995
+01.01.2014
 01.01.2014
 01.01.1995
 01.01.2005
@@ -1641,6 +1647,7 @@ Inkrafttreten
 01.01.2009
 01.01.2014
 01.01.2014
+01.01.2018
 01.01.2005
 01.01.2014
 01.01.2014
@@ -1653,15 +1660,14 @@ Inkrafttreten
 01.10.2009
 01.01.2011
 01.01.2012
-01.01.2004
-01.01.2013
-01.01.2014
-01.01.2013
-01.01.2014
 
 Änderung
 eingefügt
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 eingefügt
 geändert
@@ -1688,6 +1694,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+aufgehoben
 eingefügt
 Titel geändert
 geändert
@@ -1698,15 +1705,14 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-Titel geändert
-eingefügt
-geändert
 eingefügt
 eingefügt
 
 Amtsblatt
+ABl. 48/2013
+ABl. 48/2013
+ABl. 42/1994
+ABl. 48/2013
 ABl. 48/2013
 ABl. 42/1994
 ABl. 49/2004
@@ -1735,6 +1741,7 @@ ABl. 45/2003
 ABl. 49/2008
 ABl. 48/2013
 ABl. 48/2013
+ABl. 48/2017
 ABl. 49/2004
 ABl. 48/2013
 ABl. 48/2013
@@ -1747,17 +1754,17 @@ ABl. 39/2009
 ABl. 39/2009
 ABl. 48/2010
 ABl. 48/2011
-ABl. 45/2003
-ABl. 48/2012
-ABl. 48/2013
-ABl. 48/2012
-ABl. 48/2013
 
 640.11
 
 RRV Staats- und Gemeindesteuern (StV)
 
 Element
+§ 39a
+§ 39b
+§ 39b Abs. 4
+§ 39c
+§ 39d
 § 40
 § 40 Abs. 4
 § 40 Abs. 5
@@ -1798,13 +1805,13 @@ Element
 § 52 Abs. 5
 § 54a
 § 54b
-§ 55
-§ 58
-§ 58 Abs. 1
-Titel 10.
-§ 59
 
 Beschluss
+11.11.2003
+27.11.2012
+26.11.2013
+27.11.2012
+26.11.2013
 18.08.1998
 14.06.2005
 28.11.2000
@@ -1845,13 +1852,13 @@ Beschluss
 06.12.2016
 28.11.2000
 28.11.2000
-18.08.1998
-11.11.2003
-26.11.2013
-27.11.2012
-18.10.1994
 
 Inkrafttreten
+01.01.2004
+01.01.2013
+01.01.2014
+01.01.2013
+01.01.2014
 01.01.1999
 01.07.2005
 01.01.2001
@@ -1892,60 +1899,60 @@ Inkrafttreten
 01.01.2017
 01.01.2001
 01.01.2001
-01.01.1999
-01.01.2004
-01.01.2014
-01.01.2013
-01.01.1995
 
 Änderung
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 Titel geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Amtsblatt
+ABl. 45/2003
+ABl. 48/2012
+ABl. 48/2013
+ABl. 48/2012
+ABl. 48/2013
 ABl. 33/1998
 ABl. 24/2005
 ABl. 48/2000
@@ -1986,16 +1993,16 @@ ABl. 48/2010
 ABl. 49/2016
 ABl. 48/2000
 ABl. 48/2000
-ABl. 33/1998
-ABl. 45/2003
-ABl. 48/2013
-ABl. 48/2012
-ABl. 42/1994
 
 31
 
 640.11
 Element
+§ 55
+§ 58
+§ 58 Abs. 1
+Titel 10.
+§ 59
 § 59
 § 60
 § 60
@@ -2029,6 +2036,11 @@ Titel 11.
 RRV Staats- und Gemeindesteuern (StV)
 
 Beschluss
+18.08.1998
+11.11.2003
+26.11.2013
+27.11.2012
+18.10.1994
 27.11.2012
 08.12.2009
 27.11.2012
@@ -2058,6 +2070,11 @@ Beschluss
 27.11.2012
 
 Inkrafttreten
+01.01.1999
+01.01.2004
+01.01.2014
+01.01.2013
+01.01.1995
 01.01.2013
 01.01.2010
 01.01.2013
@@ -2087,6 +2104,11 @@ Inkrafttreten
 01.01.2013
 
 Änderung
+Titel geändert
+geändert
+geändert
+eingefügt
+aufgehoben
 eingefügt
 aufgehoben
 eingefügt
@@ -2116,6 +2138,11 @@ aufgehoben
 eingefügt
 
 Amtsblatt
+ABl. 33/1998
+ABl. 45/2003
+ABl. 48/2013
+ABl. 48/2012
+ABl. 42/1994
 ABl. 48/2012
 ABl. 50/2009
 ABl. 48/2012
