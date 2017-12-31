@@ -1,19 +1,19 @@
 ---
 jurisdiction: "VS"
 number: "340.100"
-title: "Verordnung über die Rechte und Pflichten von Gefangenen"
+title: "Verordnung über die Rechte und Pflichten von inhaftierten Personen"
 lang: "fr"
-version: "2015-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/340.100/versions/1703/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/340.100/versions/2980/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19569"
 format: "lexwork"
 ---
 
 340.100
 
-Ordonnance<br>sur les droits et les devoirs de la personne détenue
+Ordonnance<br>sur les droits et les devoirs de la personne détenue \*
 
-du 18.12.2013 (état 01.01.2015)
+du 18.12.2013 (état 01.01.2018)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -37,7 +37,7 @@ ordonne:
 
 ###### Art. 1 Objet
 
-<sup>1</sup> La présente ordonnance arrête les droits et les devoirs de la personne détenue.
+<sup>1</sup> La présente ordonnance arrête les droits et les devoirs de la personne détenue. \*
 
 <sup>2</sup> Demeurent réservées les dispositions légales du droit fédéral, intercantonal et cantonal en la matière.
 
@@ -65,13 +65,13 @@ ordonne:
 
 <sup>2</sup> Il ne doit pas être fait de différence de traitement fondée, notamment, sur la race, la couleur, le sexe, la langue, la religion, l'opinion politique ou toute autre opinion, l'origine nationale ou sociale, la naissance, la situation économique.
 
-###### Art. 6 Détenues femmes
+###### Art. 6 Détenues femmes \*
 
-<sup>1</sup> Les besoins spécifiques aux femmes, notamment au niveau physique, professionnel, social et psychologique, doivent être pris en compte lors de la prise de décision affectant l'un ou l'autre aspect de leur détention.
+<sup>1</sup> Les besoins spécifiques aux femmes, notamment au niveau physique, professionnel, social et psychologique, doivent être pris en compte lors de la prise de décision affectant l'un ou l'autre aspect de leur détention. \*
 
 ###### Art. 7 Surveillance
 
-<sup>1</sup> L'inspection des locaux de détention et le contrôle du respect des droits individuels des détenus relèvent de la Commission de Justice.
+<sup>1</sup> L'inspection des locaux de détention et le contrôle du respect des droits individuels des détenus relèvent de la Commission de Justice. \*
 
 <sup>2</sup> Demeurent réservées:
 
@@ -82,11 +82,11 @@ ordonne:
 
 <sup>1</sup> La présente ordonnance est portée à la connaissance du personnel du service.
 
-<sup>2</sup> Elle doit être communiquée aux détenus, par écrit, dans l'une ou l'autre des deux langues officielles. En outre, son contenu doit être porté à la connaissance de la personne détenue dans une langue qu'elle comprend.
+<sup>2</sup> Elle doit être communiquée aux détenus, par écrit, dans l'une ou l'autre des deux langues officielles. En outre, son contenu doit être porté à la connaissance de la personne détenue dans une langue qu'elle comprend. \*
 
 ###### Art. 9 Bonne foi et abus de droit
 
-<sup>1</sup> Chaque personne détenue doit exercer ses droits et exécuter ses obligations selon les règles de la bonne foi; celles-ci commandent, notamment, à chaque détenu d'exercer ses droits dans le respect de ceux d'autrui.
+<sup>1</sup> Chaque personne détenue doit exercer ses droits et exécuter ses obligations selon les règles de la bonne foi; celles-ci commandent, notamment, à chaque détenu d'exercer ses droits dans le respect de ceux d'autrui. \*
 
 <sup>2</sup> L'abus manifeste d'un droit n'est pas protégé.
 
@@ -102,9 +102,9 @@ ordonne:
 
 ###### Art. 11 Droits de la victime
 
-<sup>1</sup> Sur demande motivée, le service peut informer à l'avance la victime au sens de la législation sur l'aide aux victimes d'infractions de la date et de la durée des allégements, de la date d'interruption de la détention, ainsi que de la libération conditionnelle ou définitive de la personne détenue.
+<sup>1</sup> Sur demande motivée, le service peut informer à l'avance la victime au sens de la législation sur l'aide aux victimes d'infractions de la date et de la durée des allégements, de la date d'interruption de la détention, ainsi que de la libération conditionnelle ou définitive de la personne détenue. \*
 
-<sup>2</sup> Elle est renseignée, par la même autorité, de l'évasion de la personne détenue et de ses suites.
+<sup>2</sup> Elle est renseignée, par la même autorité, de l'évasion de la personne détenue et de ses suites. \*
 
 <sup>3</sup> Demeure réservée la législation fédérale en la matière.
 
@@ -121,47 +121,47 @@ ordonne:
 - a) l'identité de la personne incarcérée;
 - b) le motif de sa détention et l'autorité qui l'a décidée;
 - c) la date et l'heure de l'admission;
-- d) la liste des effets personnels du détenu qui seront placés en lieu sûr conformément à l'article 21;
+- d) \* la liste des effets personnels du détenu qui seront placés en lieu sûr conformément à l'article 21;
 - e) toute blessure visible ou toute plainte de mauvais traitement antérieurs et;
-- f) sous réserve des impératifs relatifs au secret médical, toute information sur l'état de santé du détenu significative pour le bien-être physique ou mental de ce détenu ou des autres.
+- f) \* sous réserve des impératifs relatifs au secret médical, toute information sur l'état de santé du détenu significative pour le bien-être physique ou mental de ce détenu ou des autres.
 
 <sup>3</sup> Les autorités concernées reçoivent un extrait de la fiche d'écrou.
 
 ###### Art. 13 Consultation du dossier
 
-<sup>1</sup> Sous réserve des cas prévus par la loi, la personne détenue doit pouvoir accéder en tout temps à son dossier ou le conserver en cellule, en particulier, les documents relatifs à son état de santé et aux procédures judiciaires la concernant, ainsi que le plan d'exécution individualisé.
+<sup>1</sup> Sous réserve des cas prévus par la loi, la personne détenue doit pouvoir accéder en tout temps à son dossier ou le conserver en cellule, en particulier, les documents relatifs à son état de santé et aux procédures judiciaires la concernant, ainsi que le plan d'exécution individualisé. \*
 
 ###### Art. 14 Formalités d'entrée a) Fouille
 
-<sup>1</sup> Tout nouvel arrivant doit accepter la fouille de sa personne et de ses effets. Seule une personne du même sexe peut procéder à une fouille corporelle. Si elle implique un déshabillage, elle se fera en l'absence d'autres détenus.
+<sup>1</sup> Tout nouvel arrivant doit accepter la fouille de sa personne et de ses effets. Seule une personne du même sexe peut procéder à une fouille corporelle. Si elle implique un déshabillage, elle se fera en l'absence d'autres détenus. \*
 
 <sup>2</sup> 2 Si une fouille corporelle approfondie est nécessaire, le service décide le transfert au Réseau Santé Valais/l'Hôpital du Valais (ci-après: RSV/HVS) en avisant le service de médecine pénitentiaire (ci-après: SMP). Les modalités sont réglées dans un contrat de prestations entre le département dont relève la sécurité, celui dont relève la santé et le RSV/HVS.
 
 ###### Art. 15 b) Hygiène personnelle
 
-<sup>1</sup> Tout nouvel arrivant dans un des établissements mentionnés à l'article 21 alinéa 1 lettres b à e de la loi d'application du code pénal suisse (LACP) peut être tenu de prendre une douche.
+<sup>1</sup> Tout nouvel arrivant dans un des établissements mentionnés à l'article 14 alinéa 1 lettres b et c de la loi d'application du code pénal (LACP) peut être tenu de prendre une douche. \*
 
 <sup>2</sup> Pour des raisons d'hygiène, il peut être astreint à se faire couper les cheveux.
 
 ###### Art. 16 c) Dépôt et remise de vêtements
 
-<sup>1</sup> Le détenu dépose ses vêtements civils qui sont inventoriés selon l'article 21.
+<sup>1</sup> Le détenu dépose ses vêtements civils qui sont inventoriés selon l'article 21. \*
 
 <sup>2</sup> Contre quittance, il reçoit les vêtements de l'établissement dont il doit user avec soin.
 
 <sup>3</sup> Le port de certains vêtements personnels est réglé par une directive interne.
 
-<sup>4</sup> L'alinéa 1 ne s'applique pas au régime de la semi-détention, du travail externe, du travail et logement externes et de l'exécution par journées séparées.
+<sup>4</sup> L'alinéa 1 ne s'applique pas au régime de la semi-détention, du travail externe et du travail et logement externes. \*
 
 ###### Art. 17 d) Visite médicale initiale
 
-<sup>1</sup> Tout détenu sera examiné par le SMP dans les 24 heures suivant l'incarcération.
+<sup>1</sup> Tout détenu sera examiné par le SMP dans les 24 heures suivant l'incarcération. \*
 
-<sup>2</sup> L'alinéa 1 ne s'applique pas au régime de la semi-détention et de l'exécution par journées séparées. Par contre, pour l'octroi de ces régimes, un certificat médical préalable est exigé de la personne condamnée.
+<sup>2</sup> L'alinéa 1 ne s'applique pas au régime de la semi-détention. Par contre, pour l'octroi de ce régime, un certificat médical préalable est exigé de la personne condamnée. \*
 
 ###### Art. 18 e) Documents d'identité
 
-<sup>1</sup> L'identité du détenu est vérifiée à son arrivée, sur la base de documents. Si ceux-ci font défaut, le détenu est tenu de les présenter ultérieurement.
+<sup>1</sup> L'identité du détenu est vérifiée à son arrivée, sur la base de documents. Si ceux-ci font défaut, le détenu est tenu de les présenter ultérieurement. \*
 
 <sup>2</sup> Les documents d'identité sont mis en dépôt selon l'article 21.
 
@@ -169,49 +169,49 @@ ordonne:
 
 <sup>4</sup> Si des documents d'identité existent mais ne sont pas présentés, ce fait doit être signalé à la police afin qu'il soit consigné en tant que perte dans le système de recherches informatisées de police RIPOL.
 
-###### Art. 19 Objets laissés au détenu
+###### Art. 19 Objets laissés au détenu \*
 
-<sup>1</sup> Il est laissé à la disposition du détenu:
+<sup>1</sup> Il est laissé à la disposition du détenu: \*
 
 - a) ses effets personnels;
-- b) les objets auxquels il attache une importance affective particulière et ceux qui sont destinés à meubler ses loisirs dans la mesure où le fonctionnement, l'ordre et la sécurité de l'établissement le permettent et pour autant qu'ils ne soient pas de nature à porter atteinte aux intérêts légitimes du personnel ou des autres détenus.
+- b) \* les objets auxquels il attache une importance affective particulière et ceux qui sont destinés à meubler ses loisirs dans la mesure où le fonctionnement, l'ordre et la sécurité de l'établissement le permettent et pour autant qu'ils ne soient pas de nature à porter atteinte aux intérêts légitimes du personnel ou des autres détenus.
 
-<sup>2</sup> Si le détenu est porteur de médicaments, le SMP décide de l'usage à en faire.
+<sup>2</sup> Si le détenu est porteur de médicaments, le SMP décide de l'usage à en faire. \*
 
 ###### Art. 20 Animaux de compagnie
 
 <sup>1</sup> La détention d'animaux de compagnie est réglée par une instruction générale du service compte tenu des principes suivants:
 
-- a) aucun animal de compagnie n'est autorisé en détention provisoire et en détention pour des motifs de sûreté;
+- a) \* aucun animal de compagnie n'est autorisé en détention provisoire et en détention pour des motifs de sûreté;
 - b) celui qui entend garder un animal de compagnie dans sa cellule pendant l'exécution de sa peine doit établir que les conditions de sa détention dans l'établissement satisfont à la législation sur la protection des animaux;
-- c) la décision du responsable d'établissement intervient selon les critères posés à l'article 19 alinéa 1 lettre b; jusqu'à décision connue, l'animal de compagnie est, si nécessaire, placé en pension aux frais du détenu;
-- d) le détenu prend les dispositions utiles à l'hébergement de l'animal de compagnie dont la garde lui est refusée; à défaut, le service y pourvoit aux frais du détenu.
+- c) \* la décision du responsable d'établissement intervient selon les critères posés à l'article 19 alinéa 1 lettre b; jusqu'à décision connue, l'animal de compagnie est, si nécessaire, placé en pension aux frais du détenu;
+- d) \* le détenu prend les dispositions utiles à l'hébergement de l'animal de compagnie dont la garde lui est refusée; à défaut, le service y pourvoit aux frais du détenu.
 
 ###### Art. 21 Inventaire des objets mis en dépôt
 
-<sup>1</sup> Les valeurs, les objets et les vêtements qui ne sont pas laissés au détenu sont inventoriés par un employé et mis en dépôt.
+<sup>1</sup> Les valeurs, les objets et les vêtements qui ne sont pas laissés au détenu sont inventoriés par un employé et mis en dépôt. \*
 
-<sup>2</sup> Cet inventaire, ainsi que ses modifications ultérieures, sont reconnus et signés par le détenu; ils sont contresignés par l'employé. Si le détenu refuse de signer, il en est fait mention dans l'inventaire avec indication des motifs. Celui-ci est établi en trois exemplaires, dont l'un est remis au détenu.
+<sup>2</sup> Cet inventaire, ainsi que ses modifications ultérieures, sont reconnus et signés par le détenu; ils sont contresignés par l'employé. Si le détenu refuse de signer, il en est fait mention dans l'inventaire avec indication des motifs. Celui-ci est établi en trois exemplaires, dont l'un est remis au détenu. \*
 
 <sup>3</sup> La conservation et la garde des biens inventoriés sont assurées par l'établissement.
 
-<sup>4</sup> Par mesure d'hygiène, des objets peuvent être détruits et ce fait consigné à l'inventaire; le détenu en sera informé préalablement.
+<sup>4</sup> Par mesure d'hygiène, des objets peuvent être détruits et ce fait consigné à l'inventaire; le détenu en sera informé préalablement. \*
 
 ###### Art. 22 Evasion
 
 <sup>1</sup> Les objets appartenant à une personne évadée sont vendus après une année. Le produit est versé sur le compte de dépôt de cette personne. Les objets de peu de valeur sont détruits ou sont remis à une oeuvre caritative.
 
-<sup>2</sup> Après échéance d'un délai de 10 ans à compter de l'évasion, le montant est versé sur un fonds de soutien pour les personnes détenues.
+<sup>2</sup> Après échéance d'un délai de 10 ans à compter de l'évasion, le montant est versé sur un fonds de soutien pour les personnes détenues, dont les modalités sont prévues dans un règlement du Conseil d'Etat. \*
 
 <sup>3</sup> Les effets et espèces de la personne évadée ne sont envoyés ou transmis ni à l'intéressé, ni à son mandataire, ni à une tierce personne. Les documents officiels peuvent, sur demande officielle, être remis à une autorité suisse ou étrangère.
 
 ###### Art. 23 Compte de dépôt
 
-<sup>1</sup> Un compte de dépôt est établi pour chaque détenu.
+<sup>1</sup> Un compte de dépôt est établi pour chaque détenu. \*
 
 <sup>2</sup> Ce compte est alimenté par:
 
-- a) les valeurs inventoriées à l'entrée du détenu dans l'établissement;
+- a) \* les valeurs inventoriées à l'entrée du détenu dans l'établissement;
 - b) les versements qu'il peut recevoir de l'extérieur, pour autant qu'ils soient autorisés par le responsable de l'établissement;
 - c) le produit de la vente des objets lui appartenant s'il s'est évadé.
 
@@ -227,49 +227,49 @@ ordonne:
 
 <sup>1</sup> A bref délai, le nouvel arrivant est entendu par le responsable de l'établissement. Cette audition a notamment pour but:
 
-- a) de renseigner le responsable de l'établissement sur la personnalité, les capacités et les besoins individuels du détenu afin d'établir un plan d'exécution de la peine ou de la mesure et d'organiser sa prise en charge;
-- b) de renseigner, à sa demande, le détenu sur ses droits et obligations;
-- c) d'informer la représentation étrangère dont relève le détenu, à sa demande.
+- a) \* de renseigner le responsable de l'établissement sur la personnalité, les capacités et les besoins individuels du détenu afin d'établir un plan d'exécution de la peine ou de la mesure et d'organiser sa prise en charge;
+- b) \* de renseigner, à sa demande, le détenu sur ses droits et obligations;
+- c) \* d'informer la représentation étrangère dont relève le détenu, à sa demande.
 
 ###### Art. 26 Information des proches
 
 <sup>1</sup> Le droit du prévenu arrêté de faire informer immédiatement de sa situation un proche est réglé par le code de procédure pénale.
 
-<sup>2</sup> Après son audition d'entrée par le responsable de l'établissement, le détenu peut informer ses proches de son lieu de détention et leur donner les indications nécessaires au sujet du courrier, des visites et de l'usage du téléphone.
+<sup>2</sup> Après son audition d'entrée par le responsable de l'établissement, le détenu peut informer ses proches de son lieu de détention et leur donner les indications nécessaires au sujet du courrier, des visites et de l'usage du téléphone. \*
 
-<sup>3</sup> Le responsable de l'établissement doit aviser de son arrivée le représentant légal du détenu dès qu'il apprend qu'il en est pourvu.
+<sup>3</sup> Le responsable de l'établissement doit aviser de son arrivée le représentant légal du détenu dès qu'il apprend qu'il en est pourvu. \*
 
 ## 2.2 Libération
 
 ###### Art. 27 Principes
 
-<sup>1</sup> A moins que la peine ne soit entièrement exécutée, aucun détenu ne peut être libéré sans un ordre écrit, daté et signé d'une autorité compétente.
+<sup>1</sup> A moins que la peine ne soit entièrement exécutée, aucun détenu ne peut être libéré sans un ordre écrit, daté et signé d'une autorité compétente. \*
 
-<sup>2</sup> Au moment de la libération d'un détenu, celle-ci est inscrite dans le registre d'écrou où doivent en tout cas être mentionnées:
+<sup>2</sup> Au moment de la libération d'un détenu, celle-ci est inscrite dans le registre d'écrou où doivent en tout cas être mentionnées: \*
 
 - a) la date et l'heure de la libération ou du transfert vers un autre lieu de détention, la destination et l'autorité chargée du transfert;
 - b) l'indication que la peine a été subie, levée, interrompue ou qu'une libération conditionnelle a été prononcée.
 
-###### Art. 28 Décès du détenu
+###### Art. 28 Décès du détenu \*
 
-<sup>1</sup> En cas de décès pendant la privation de liberté, les circonstances et les causes du décès ainsi que la destination du corps de la personne décédée doivent figurer sur le registre d'écrou.
+<sup>1</sup> En cas de décès pendant la privation de liberté, les circonstances et les causes du décès ainsi que la destination du corps de la personne décédée doivent figurer sur le registre d'écrou. \*
 
 ###### Art. 29 Restitution des objets mis en dépôt
 
-<sup>1</sup> Lorsqu'un détenu quitte l'établissement, les biens inventoriés lui sont rendus, à l'exception des objets ou des vêtements qu'il a pu envoyer à l'extérieur ou qui ont dû être détruits par mesure d'hygiène; lui est également rendu le solde de son compte de dépôt qui n'est pas remis à l'autorité de probation, à l'autorité de protection de l'adulte, à l'autorité compétente en matière d'aide sociale ou à l'autorité compétente en matière de migration. L'autorité qui a établi les documents d'identité est informée de leur restitution.
+<sup>1</sup> Lorsqu'un détenu quitte l'établissement, les biens inventoriés lui sont rendus, à l'exception des objets ou des vêtements qu'il a pu envoyer à l'extérieur ou qui ont dû être détruits par mesure d'hygiène; lui est également rendu le solde de son compte de dépôt qui n'est pas remis à l'autorité de probation, à l'autorité de protection de l'adulte, à l'autorité compétente en matière d'aide sociale ou à l'autorité compétente en matière de migration. L'autorité qui a établi les documents d'identité est informée de leur restitution. \*
 
-<sup>2</sup> Le détenu donne décharge au bas de l'inventaire. En cas de refus, l'employé le mentionne et en indique les motifs.
+<sup>2</sup> Le détenu donne décharge au bas de l'inventaire. En cas de refus, l'employé le mentionne et en indique les motifs. \*
 
-<sup>3</sup> Lorsqu'un détenu est transféré dans un autre établissement, les objets laissés à sa disposition et les biens inventoriés sont remis contre décharge au personnel d'escorte. Ils sont envoyés par la poste ou par chemin de fer si leur volume ne permet pas une prise en charge par le personnel d'escorte; les frais sont à la charge du détenu en exécution de peine ou viennent s'ajouter aux autres frais de détention provisoire ou de détention pour des motifs de sûreté pour le prévenu.
+<sup>3</sup> Lorsqu'un détenu est transféré dans un autre établissement, les objets laissés à sa disposition et les biens inventoriés sont remis contre décharge au personnel d'escorte. Ils sont envoyés par la poste ou par chemin de fer si leur volume ne permet pas une prise en charge par le personnel d'escorte; les frais sont à la charge du détenu en exécution de peine ou viennent s'ajouter aux autres frais de détention provisoire ou de détention pour des motifs de sûreté pour le prévenu. \*
 
 ###### Art. 30 Mesures d'aide
 
-<sup>1</sup> Des dispositions sont prises pour s'assurer que le détenu libéré:
+<sup>1</sup> Des dispositions sont prises pour s'assurer que le détenu libéré: \*
 
 - a) dispose des documents et pièces d'identité nécessaires, de vêtements convenables et appropriés au climat et de moyens suffisants pour arriver à destination, et
 - b) puisse, selon les cas, bénéficier immédiatement après sa sortie des structures répondant à ses besoins spécifiques, en particulier, l'aide sociale, la curatelle, les établissements pour étrangers et les foyers pour personnes sans domicile fixe.
 
-<sup>2</sup> Avant sa sortie, à sa demande, le détenu reçoit une aide en matière de recherche d'un logement approprié et d'un travail.
+<sup>2</sup> Avant sa sortie, à sa demande, le détenu reçoit une aide en matière de recherche d'un logement approprié et d'un travail. \*
 
 <sup>3</sup> Demeure réservée, l'assistance sociale continue prévue par le code pénal.
 
@@ -277,33 +277,33 @@ ordonne:
 
 ###### Art. 31 Locaux de logement
 
-<sup>1</sup> Les locaux destinés au logement des détenus doivent répondre aux exigences de la santé et de l'hygiène, notamment en ce qui concerne le cubage d'air, une surface raisonnable, l'éclairage, le chauffage et l'aération.
+<sup>1</sup> Les locaux destinés au logement des détenus doivent répondre aux exigences de la santé et de l'hygiène, notamment en ce qui concerne le cubage d'air, une surface raisonnable, l'éclairage, le chauffage et l'aération. \*
 
-<sup>2</sup> Un système d'alarme doit permettre aux détenus de contacter en tout temps le personnel immédiatement.
+<sup>2</sup> Un système d'alarme doit permettre aux détenus de contacter en tout temps le personnel immédiatement. \*
 
 ###### Art. 32 Locaux communs et de travail
 
-<sup>1</sup> Dans tout local où les détenus sont appelés à vivre en commun ou à travailler:
+<sup>1</sup> Dans tout local où les détenus sont appelés à vivre en commun ou à travailler: \*
 
-- a) les fenêtres doivent être suffisamment grandes pour que le détenu puisse notamment lire et travailler à la lumière naturelle dans des conditions normales. L'agencement de ces fenêtres doit permettre l'entrée d'air frais, sauf s'il existe un système de climatisation approprié. En outre, les fenêtres doivent, compte tenu des exigences de sécurité, présenter par leurs dimensions, emplacement et construction, une apparence aussi normale que possible;
+- a) \* les fenêtres doivent être suffisamment grandes pour que le détenu puisse notamment lire et travailler à la lumière naturelle dans des conditions normales. L'agencement de ces fenêtres doit permettre l'entrée d'air frais, sauf s'il existe un système de climatisation approprié. En outre, les fenêtres doivent, compte tenu des exigences de sécurité, présenter par leurs dimensions, emplacement et construction, une apparence aussi normale que possible;
 - b) la lumière artificielle doit être conforme aux normes techniques admises en la matière;
-- c) un système d'interphone et d'alarme doit permettre aux détenus de contacter le personnel immédiatement.
+- c) \* un système d'interphone et d'alarme doit permettre aux détenus de contacter le personnel immédiatement.
 
 ###### Art. 33 Installations sanitaires
 
-<sup>1</sup> Les installations sanitaires et leur accès doivent permettre au détenu de satisfaire aux besoins naturels au moment voulu dans des conditions de décence et de propreté.
+<sup>1</sup> Les installations sanitaires et leur accès doivent permettre au détenu de satisfaire aux besoins naturels au moment voulu dans des conditions de décence et de propreté. \*
 
 ###### Art. 34 Douches
 
-<sup>1</sup> Les installations de douche doivent être suffisantes pour que chaque détenu puisse être à même et tenu de les utiliser à une température adaptée.
+<sup>1</sup> Les installations de douche doivent être suffisantes pour que chaque détenu puisse être à même et tenu de les utiliser à une température adaptée. \*
 
 ###### Art. 35 Cellule - Dortoir
 
-<sup>1</sup> Les détenus doivent en principe être logés pendant la nuit dans des cellules sauf dans les cas où il est considéré comme préférable qu'ils cohabitent avec d'autres détenus.
+<sup>1</sup> Les détenus doivent en principe être logés pendant la nuit dans des cellules sauf dans les cas où il est considéré comme préférable qu'ils cohabitent avec d'autres détenus. \*
 
-<sup>2</sup> Une cellule doit être partagée uniquement si elle est adaptée à un usage collectif et doit être occupée par des détenus aptes à cohabiter.
+<sup>2</sup> Une cellule doit être partagée uniquement si elle est adaptée à un usage collectif et doit être occupée par des détenus aptes à cohabiter. \*
 
-<sup>3</sup> En cas de nécessité, les détenus peuvent être logés dans des cellules à plusieurs places ou en dortoir. Dans la mesure du possible, les détenus doivent pouvoir choisir avant d'être contraints de partager une cellule pendant la nuit.
+<sup>3</sup> En cas de nécessité, les détenus peuvent être logés dans des cellules à plusieurs places ou en dortoir. Dans la mesure du possible, les détenus doivent pouvoir choisir avant d'être contraints de partager une cellule pendant la nuit. \*
 
 ###### Art. 36 Service intérieur
 
@@ -311,13 +311,13 @@ ordonne:
 
 ###### Art. 37 Literie
 
-<sup>1</sup> Chaque détenu doit disposer d'un lit individuel, surélevé par rapport au niveau du sol, et d'une literie individuelle changée tous les quinze jours au moins.
+<sup>1</sup> Chaque détenu doit disposer d'un lit individuel, surélevé par rapport au niveau du sol, et d'une literie individuelle changée tous les quinze jours au moins. \*
 
 ###### Art. 38 Vêtements
 
-<sup>1</sup> Tout détenu dépourvu de vêtements personnels adéquats doit recevoir des vêtements adaptés au climat. Ces vêtements ne doivent en aucune manière être dégradants ou humiliants. Ils doivent être propres et maintenus en bon état.
+<sup>1</sup> Tout détenu dépourvu de vêtements personnels adéquats doit recevoir des vêtements adaptés au climat. Ces vêtements ne doivent en aucune manière être dégradants ou humiliants. Ils doivent être propres et maintenus en bon état. \*
 
-<sup>2</sup> Lorsqu'un détenu obtient la permission de sortir de l'établissement, il doit porter des vêtements ne faisant pas état de son statut pénal. En cas de nécessité, l'administration lui en fournira pour la durée de la permission.
+<sup>2</sup> Lorsqu'un détenu obtient la permission de sortir de l'établissement, il doit porter des vêtements ne faisant pas état de son statut pénal. En cas de nécessité, l'administration lui en fournira pour la durée de la permission. \*
 
 # 4 Santé, médication et alimentation
 
@@ -329,7 +329,7 @@ ordonne:
 
 <sup>3</sup> Les moyens financiers nécessaires pour assurer le financement du SMP sont fixés annuellement par voie budgétaire par les deux chefs de départements concernés et le RSV/HVS.
 
-<sup>4</sup> Le SMP est tenu d'assurer aux détenus un niveau de soins médicaux équivalent à celui dont bénéficie la population générale, sous réserve des restrictions imposées par les mesures de sécurité.
+<sup>4</sup> Le SMP est tenu d'assurer aux détenus un niveau de soins médicaux équivalent à celui dont bénéficie la population générale, sous réserve des restrictions imposées par les mesures de sécurité. \*
 
 <sup>5</sup> Le libre choix du médecin traitant ou d'autres thérapeutes est en principe exclu.
 
@@ -337,13 +337,13 @@ ordonne:
 
 <sup>1</sup> Une visite médicale régulière est aménagée par le SMP. Une directive interne fixe les modalités d'inscription et de participation à la visite médicale.
 
-<sup>2</sup> Les membres du personnel et les détenus ont l'obligation de signaler sans délai tout cas exigeant un examen médical immédiat.
+<sup>2</sup> Les membres du personnel et les détenus ont l'obligation de signaler sans délai tout cas exigeant un examen médical immédiat. \*
 
-<sup>3</sup> L'alinéa premier du présent article ne s'applique pas au régime de la semi-détention, du travail externe, du travail et logement externes et de l'exécution par journées séparées. Les détenus soumis à ces régimes se font soigner à leur frais par le médecin de leur choix.
+<sup>3</sup> L'alinéa premier du présent article ne s'applique pas au régime de la semi-détention, du travail externe et du travail et logement externes. Les détenus soumis à ces régimes se font soigner à leur frais par le médecin de leur choix. \*
 
 ###### Art. 41 Accouchement
 
-<sup>1</sup> Les femmes détenues enceintes sont transférées pour l'accouchement au RSV/HVS. Les modalités sont réglées dans un contrat de prestations entre les départements concernés et le RSV/HVS.
+<sup>1</sup> Les femmes détenues enceintes sont transférées pour l'accouchement au RSV/HVS. Les modalités sont réglées dans un contrat de prestations entre les départements concernés et le RSV/HVS. \*
 
 ###### Art. 42 Hospitalisation - Médecin spécialiste
 
@@ -353,9 +353,9 @@ ordonne:
 
 <sup>1</sup> La LACP règle le sort des frais médicaux et d'hospitalisation.
 
-<sup>2</sup> Si nécessaire, le détenu est assuré contre les risques d'accidents et de maladies professionnelles par le service.
+<sup>2</sup> Si nécessaire, le détenu est assuré contre les risques d'accidents et de maladies professionnelles par le service. \*
 
-<sup>3</sup> L'alinéa premier du présent article ne s'applique pas au régime de la semi-détention, du travail externe, du travail et logement externes et de l'exécution par journées séparées.
+<sup>3</sup> L'alinéa premier du présent article ne s'applique pas au régime de la semi-détention, du travail externe et du travail et logement externes. \*
 
 ###### Art. 44 Soins dentaires
 
@@ -363,7 +363,7 @@ ordonne:
 
 <sup>2</sup> Les frais dentaires sont pris en charge conformément aux dispositions concordataires et à la LACP, y compris pour les personnes se trouvant en détention avant jugement.
 
-<sup>3</sup> Les personnes détenues en régime de semi-détention, de journées séparées ou de travail externe ainsi que du travail et logement externes assument elles-mêmes la totalité des frais dentaires.
+<sup>3</sup> Les personnes détenues en régime de semi-détention ou de travail externe ainsi que du travail et logement externes assument elles-mêmes la totalité des frais dentaires. \*
 
 ###### Art. 45 Respect de l'indépendance des médecins et droits des patients
 
@@ -371,12 +371,12 @@ ordonne:
 
 ###### Art. 46 Hygiène personnelle
 
-<sup>1</sup> L'hygiène personnelle est exigée de chaque détenu. A cet effet:
+<sup>1</sup> L'hygiène personnelle est exigée de chaque détenu. A cet effet: \*
 
 - a) chacun devra disposer des articles de toilette nécessaires (savon, rasoir, brosse à dents); au besoin, l'établissement les mettra à disposition et, si nécessaire, gratuitement une première fois;
 - b) chacun devra prendre au moins une douche chaude par semaine.
 
-<sup>2</sup> Chaque détenu peut prendre une douche quotidienne.
+<sup>2</sup> Chaque détenu peut prendre une douche quotidienne. \*
 
 <sup>3</sup> L'entretien de la chevelure et de la barbe est réglé par directive interne.
 
@@ -394,11 +394,11 @@ ordonne:
 
 ###### Art. 48 Alimentation
 
-<sup>1</sup> Les détenus doivent recevoir le matin, à midi et le soir une nourriture saine et suffisante. Chaque détenu disposera d'eau potable.
+<sup>1</sup> Les détenus doivent recevoir le matin, à midi et le soir une nourriture saine et suffisante. Chaque détenu disposera d'eau potable. \*
 
 <sup>2</sup> Une alimentation diététique ou adaptée est servie sur prescription médicale.
 
-<sup>3</sup> Pour le surplus, dans la mesure du possible, il est tenu compte de l'état de santé des détenus et de leurs convictions culturelles, philosophiques et religieuses dûment établies.
+<sup>3</sup> Pour le surplus, dans la mesure du possible, il est tenu compte de l'état de santé des détenus et de leurs convictions culturelles, philosophiques et religieuses dûment établies. \*
 
 <sup>4</sup> Le gaspillage est interdit.
 
@@ -407,14 +407,14 @@ ordonne:
 <sup>1</sup> Une instruction de service, arrêtée par le département dont relève la sécurité, en collaboration avec le département dont relève la santé, définit, en cas de grève de la faim:
 
 - a) les missions respectives du service et du SMP;
-- b) les moyens à mettre en oeuvre pour assurer une parfaite information réciproque du détenu, du service et du SMP.
+- b) \* les moyens à mettre en oeuvre pour assurer une parfaite information réciproque du détenu, du service et du SMP.
 
-<sup>2</sup> Le SMP, respectivement le médecin traitant de l'établissement hospitalier dans lequel le détenu est placé:
+<sup>2</sup> Le SMP, respectivement le médecin traitant de l'établissement hospitalier dans lequel le détenu est placé: \*
 
 - a) informe le gréviste de la faim, de manière objective et répétée, des risques inhérents à un jeûne prolongé;
 - b) signale au service le moment où le gréviste de la faim commence à courir un risque sérieux de lésions graves et irréversibles.
 
-<sup>3</sup> Le SMP, respectivement le médecin traitant de l'établissement hospitalier dans lequel le détenu est placé, est compétent pour procéder à une alimentation forcée pour autant que le détenu court le risque de lésions graves et irréversibles. La mesure doit respecter la dignité humaine, doit pouvoir être raisonnablement exigée des personnes concernées et ne doit pas entraîner de danger grave pour la vie et la santé du détenu. Elle doit concerner un détenu privé de sa pleine capacité de discernement, selon attestation d'un médecin n'appartenant pas à l'établissement, et ne doit pas être contraire aux directives anticipées du détenu, dussent-elles entraîner la mort de celui-ci.
+<sup>3</sup> Le SMP, respectivement le médecin traitant de l'établissement hospitalier dans lequel le détenu est placé, est compétent pour procéder à une alimentation forcée pour autant que le détenu court le risque de lésions graves et irréversibles. La mesure doit respecter la dignité humaine, doit pouvoir être raisonnablement exigée des personnes concernées et ne doit pas entraîner de danger grave pour la vie et la santé du détenu. Elle doit concerner un détenu privé de sa pleine capacité de discernement, selon attestation d'un médecin n'appartenant pas à l'établissement, et ne doit pas être contraire aux directives anticipées du détenu, dussent-elles entraîner la mort de celui-ci. \*
 
 ###### Art. 50 Traitement sans consentement
 
@@ -432,19 +432,19 @@ ordonne:
 
 <sup>1</sup> L'ordre et la discipline doivent être maintenus dans l'intérêt de la sécurité, d'une vie communautaire bien organisée et des objectifs poursuivis dans l'établissement.
 
-###### Art. 53 Devoirs généraux des détenus
+###### Art. 53 Devoirs généraux des détenus \*
 
-<sup>1</sup> Les détenus doivent observer les dispositions de la présente ordonnance et toutes les instructions générales ou particulières en rapport avec celle-ci.
+<sup>1</sup> Les détenus doivent observer les dispositions de la présente ordonnance et toutes les instructions générales ou particulières en rapport avec celle-ci. \*
 
 <sup>2</sup> Ils sont soumis à la discipline de l'établissement et doivent se conformer aux ordres généraux ou particuliers émanant du responsable de l'établissement ou du personnel.
 
-<sup>3</sup> Ils doivent accepter la fouille de leur personne, de leurs effets ou de leur cellule, voire la fouille corporelle approfondie s'ils sont soupçonnés de dissimuler des objets interdits dans leur corps; l'article 14 s'applique par analogie. Les cellules sont contrôlées régulièrement; en règle générale, l'intéressé en est informé par la suite.
+<sup>3</sup> Ils doivent accepter la fouille de leur personne, de leurs effets ou de leur cellule, voire la fouille corporelle approfondie s'ils sont soupçonnés de dissimuler des objets interdits dans leur corps; l'article 14 s'applique par analogie. Les cellules sont contrôlées régulièrement; en règle générale, l'intéressé en est informé par la suite. \*
 
 <sup>4</sup> Les objets et substance découverts, dont la possession est interdite, sont confisqués. Le responsable d'établissement décide notamment s'ils sont inventoriés et déposés (art. 21), détruits ou réaffectés.
 
 <sup>5</sup> Le responsable de l'établissement peut ordonner des examens d'urine et des alcotests.
 
-<sup>6</sup> S'ils causent des dégâts ou des dommages, ou provoquent des mesures entraînant des frais, intentionnellement ou par négligence grave, les détenus sont tenus de les payer. Le responsable de l'établissement peut prélever ces montants sur la rémunération pour autant que son but éducatif ne soit pas compromis.
+<sup>6</sup> S'ils causent des dégâts ou des dommages, ou provoquent des mesures entraînant des frais, intentionnellement ou par négligence grave, les détenus sont tenus de les payer. Le responsable de l'établissement peut prélever ces montants sur la rémunération pour autant que son but éducatif ne soit pas compromis. \*
 
 ## 5.2 Discipline
 
@@ -455,9 +455,9 @@ ordonne:
 - a) l'évasion;
 - b) l'inobservation d'une des conditions d'un congé;
 - c) l'acquisition, la détention et le trafic d'armes et d'objets dangereux;
-- d) l'aliénation, la détérioration volontaire ou consécutive à une négligence grave d'outils, d'appareils, d'installations ou de tous biens appartenant à l'établissement, au personnel, à d'autres détenus ou à des tiers;
+- d) \* l'aliénation, la détérioration volontaire ou consécutive à une négligence grave d'outils, d'appareils, d'installations ou de tous biens appartenant à l'établissement, au personnel, à d'autres détenus ou à des tiers;
 - e) le refus de travailler et toute autre manifestation de mauvaise volonté évidente dans le travail;
-- f) la communication interdite avec d'autres détenus ou avec des personnes étrangères à l'établissement;
+- f) \* la communication interdite avec d'autres détenus ou avec des personnes étrangères à l'établissement;
 - g) les actes de violence contre un codétenu ou le personnel et tout autre acte tombant sous le coup de la loi pénale;
 - h) l'inobservation d'un devoir général ou spécial, ou encore d'une interdiction qui résulte précisément de la présente ordonnance ou d'une instruction;
 - i) l'inobservation d'un ordre du personnel consécutive à la menace expresse d'une sanction disciplinaire en cas d'insoumission;
@@ -472,7 +472,7 @@ ordonne:
 
 - a) l'avertissement écrit;
 - b) la suppression temporaire, complète ou partielle, de la possibilité de disposer de ressources financières, des activités de loisirs et des relations avec le monde extérieur;
-- c) l'amende jusqu'à 1'000 francs. Le produit des amendes disciplinaires est affecté à un fonds de soutien pour les détenus ou détenus libérés;
+- c) \* l'amende jusqu'à 1'000 francs. Le produit des amendes disciplinaires est affecté à un fonds de soutien pour les détenus ou détenus libérés, dont les modalités sont prévues dans un règlement du Conseil d'Etat;
 - d) l'isolement cellulaire après le travail;
 - e) les arrêts.
 
@@ -484,7 +484,7 @@ ordonne:
 
 ###### Art. 56 Isolement cellulaire
 
-<sup>1</sup> En cas d'isolement cellulaire après le travail, le détenu est placé dans une cellule spéciale de 18h30 à 6h30; il y demeure les samedis, dimanches et jours fériés.
+<sup>1</sup> En cas d'isolement cellulaire après le travail, le détenu est placé dans une cellule spéciale de 18h30 à 6h30; il y demeure les samedis, dimanches et jours fériés. \*
 
 <sup>2</sup> Il est soumis:
 
@@ -495,19 +495,19 @@ ordonne:
 
 <sup>1</sup> Les arrêts sont exécutés dans une cellule spéciale, dotée d'un équipement limité.
 
-<sup>2</sup> Au régime des arrêts, le détenu ne peut faire des achats, correspondre avec l'extérieur, utiliser la radio, la télévision et tout autre appareil de reproduction du son et de l'image, recevoir de visite sous réserve des contacts avec le défenseur, les autorités, le médecin de prison et l'assistance religieuse.
+<sup>2</sup> Au régime des arrêts, le détenu ne peut faire des achats, correspondre avec l'extérieur, utiliser la radio, la télévision et tout autre appareil de reproduction du son et de l'image, recevoir de visite sous réserve des contacts avec le défenseur, les autorités, le médecin de prison et l'assistance religieuse. \*
 
-<sup>3</sup> Dès le deuxième jour, le détenu aux arrêts a droit, quotidiennement, à une promenade en plein air d'une heure au moins.
+<sup>3</sup> Dès le deuxième jour, le détenu aux arrêts a droit, quotidiennement, à une promenade en plein air d'une heure au moins. \*
 
 <sup>4</sup> Le chef de service peut autoriser des dérogations au régime des arrêts fixé aux alinéas 1 et 2 si les circonstances l'exigent.
 
-<sup>5</sup> Avant la mise en oeuvre d'une sanction d'arrêts pour quatre jours et plus, le SMP sera consulté pour préavis. En outre, le SMP doit visiter le détenu aux arrêts tous les jours et faire rapport au responsable de l'établissement s'il estime nécessaire de suspendre l'exécution de la sanction ou de la modifier (al. 4) pour des raisons de santé physique ou mentale.
+<sup>5</sup> Avant la mise en oeuvre d'une sanction d'arrêts pour quatre jours et plus, le SMP sera consulté pour préavis. En outre, le SMP doit visiter le détenu aux arrêts tous les jours et faire rapport au responsable de l'établissement s'il estime nécessaire de suspendre l'exécution de la sanction ou de la modifier (al. 4) pour des raisons de santé physique ou mentale. \*
 
 ###### Art. 58 Régime juridique des sanctions disciplinaires
 
 <sup>1</sup> Les sanctions disciplinaires sont décidées par le chef de service ou, sur délégation, par le responsable de l'établissement et, en cas d'empêchement ou de récusation, par son remplaçant.
 
-<sup>2</sup> Avant le prononcé de toute sanction disciplinaire, le détenu doit être entendu oralement ou par écrit.
+<sup>2</sup> Avant le prononcé de toute sanction disciplinaire, le détenu doit être entendu oralement ou par écrit. \*
 
 <sup>3</sup> Si nécessaire, il sera procédé à des enquêtes ou à des confrontations; il en sera dressé procès-verbal.
 
@@ -517,7 +517,7 @@ ordonne:
 
 <sup>6</sup> Le recours n'a pas d'effet suspensif, sauf décision contraire du juge saisi.
 
-<sup>7</sup> La poursuite d'une infraction disciplinaire se prescrit par trois mois à compter de la commission de celle-ci. La prescription est suspendue tant que la personne détenue est absente de l'établissement. Au terme d'une année, l'infraction disciplinaire ne peut plus être poursuivie.
+<sup>7</sup> La poursuite d'une infraction disciplinaire se prescrit par trois mois à compter de la commission de celle-ci. La prescription est suspendue tant que la personne détenue est absente de l'établissement. Au terme d'une année, l'infraction disciplinaire ne peut plus être poursuivie. \*
 
 <sup>8</sup> L'exécution d'une sanction disciplinaire se prescrit par six mois à compter de l'entrée en force de la décision.
 
@@ -527,17 +527,17 @@ ordonne:
 
 ###### Art. 59 Mesures de sûreté particulières
 
-<sup>1</sup> Le responsable d'établissement ordonne des mesures de sûreté particulières de prévention lorsqu'il existe un risque élevé que la personne détenue s'évade ou commette des actes de violence.
+<sup>1</sup> Le responsable d'établissement ordonne des mesures de sûreté particulières de prévention lorsqu'il existe un risque élevé que la personne détenue s'évade ou commette des actes de violence. \*
 
 <sup>2</sup> Sont notamment considérés comme des mesures de sûreté particulières:
 
 - a) la consignation de la personne dans sa cellule ou dans une autre cellule libre;
 - b) le retrait ou la confiscation d'objets d'usage courant, de pièces du mobilier ou d'éléments de l'habillement qui pourraient être utilisés à mauvais escient;
 - c) le changement de cellule;
-- d) l'emploi de menottes ou de liens pour une durée de 12 heures au maximum;
+- d) \* l'emploi de menottes pour une durée de 12 heures au maximum;
 - e) le placement dans une cellule de sûreté aménagée à cet effet.
 
-<sup>3</sup> La personne placée dans une cellule de sûreté ou maintenue par des liens doit être observée et as-sistée de manière appropriée, le cas échéant avec la collaboration d'un médecin du SMP.
+<sup>3</sup> La personne placée dans une cellule de sûreté ou maintenue par des menottes doit être observée et assistée de manière appropriée, le cas échéant avec la collaboration d'un médecin du SMP. \*
 
 <sup>4</sup> Ces mesures cessent avec la disparition du motif qui les justifie.
 
@@ -547,7 +547,7 @@ ordonne:
 
 ###### Art. 60 Contrainte directe dans le périmètre de l'établissement
 
-<sup>1</sup> La contrainte directe est admissible, en dernier recours, contre des personnes détenues, en cas de légitime défense, de tentative d'évasion, de résistance active ou passive à un ordre licite ou de mutinerie.
+<sup>1</sup> La contrainte directe est admissible, en dernier recours, contre des personnes détenues, en cas de légitime défense, de tentative d'évasion, de résistance active ou passive à un ordre licite ou de mutinerie. \*
 
 <sup>2</sup> Elle est aussi admissible contre les personnes qui se trouvent dans l'enceinte de l'établissement sans y être autorisées, qui tentent d'y pénétrer ou de libérer des personnes détenues.
 
@@ -565,51 +565,51 @@ ordonne:
 
 ###### Art. 62 Obligation de travailler
 
-<sup>1</sup> Chaque détenu est astreint au travail qui lui est assigné. Il doit toutefois bénéficier d'au moins une journée de repos hebdomadaire et de suffisamment de temps pour s'instruire et s'adonner à d'autres activités.
+<sup>1</sup> Chaque détenu est astreint au travail qui lui est assigné. Il doit toutefois bénéficier d'au moins une journée de repos hebdomadaire et de suffisamment de temps pour s'instruire et s'adonner à d'autres activités. \*
 
 <sup>2</sup> Une dispense ne peut être accordée que pour des raisons exceptionnelles admises par le service, ou pour des raisons de santé sur certificat du SMP.
 
-<sup>3</sup> Dans la mesure du possible, le responsable de l'établissement attribue le travail selon les capacités et les désirs de chacun compte tenu des besoins et des possibilités de l'établissement. La sécurité peut aussi déterminer le choix de l'occupation.
+<sup>3</sup> Dans la mesure du possible, le responsable de l'établissement attribue le travail selon les capacités et les désirs de chacun compte tenu des besoins et des possibilités de l'établissement. La sécurité peut aussi déterminer le choix de l'occupation. \*
 
-<sup>4</sup> Chaque détenu doit travailler consciencieusement et avec discipline. Il ne lui est pas permis de s'éloigner d'un groupe de travail ni de quitter son lieu de travail sans autorisation.
+<sup>4</sup> Chaque détenu doit travailler consciencieusement et avec discipline. Il ne lui est pas permis de s'éloigner d'un groupe de travail ni de quitter son lieu de travail sans autorisation. \*
 
-<sup>5</sup> Les dispositions régissant le régime de la semi-détention, du travail externe, du travail et logement externes ainsi que du régime d'exécution des peines par journées séparées au sens du CP sont réservées.
+<sup>5</sup> Les dispositions régissant le régime de la semi-détention, du travail externe, du travail et logement externes au sens du CP sont réservées. \*
 
 ###### Art. 63 Méthodes de travail
 
-<sup>1</sup> L'organisation et les méthodes de travail pénitentiaires doivent se rapprocher autant que possible de celles qui régissent un travail analogue hors de l'établissement, afin de préparer les détenus aux conditions de la vie professionnelle normale.
+<sup>1</sup> L'organisation et les méthodes de travail pénitentiaires doivent se rapprocher autant que possible de celles qui régissent un travail analogue hors de l'établissement, afin de préparer les détenus aux conditions de la vie professionnelle normale. \*
 
 ###### Art. 64 Lieux de travail
 
-<sup>1</sup> La mise au travail des détenus doit être assurée par l'administration elle-même dans ses propres ateliers et exploitations ou, le cas échéant, avec le concours d'entrepreneurs privés.
+<sup>1</sup> La mise au travail des détenus doit être assurée par l'administration elle-même dans ses propres ateliers et exploitations ou, le cas échéant, avec le concours d'entrepreneurs privés. \*
 
-<sup>2</sup> Lorsque des détenus, avec leur accord, sont mis à la disposition d'entrepreneurs privés, ils doivent toujours être placés sous le contrôle de l'administration pénitentiaire. Celle-ci exige des employeurs un salaire normal pour ce travail, en tenant compte toutefois du rendement des détenus.
+<sup>2</sup> Lorsque des détenus, avec leur accord, sont mis à la disposition d'entrepreneurs privés, ils doivent toujours être placés sous le contrôle de l'administration pénitentiaire. Celle-ci exige des employeurs un salaire normal pour ce travail, en tenant compte toutefois du rendement des détenus. \*
 
 ###### Art. 65 Sécurité et hygiène
 
-<sup>1</sup> La sécurité et l'hygiène du travail doivent être assurées aux détenus dans des conditions prescrites par la législation topique.
+<sup>1</sup> La sécurité et l'hygiène du travail doivent être assurées aux détenus dans des conditions prescrites par la législation topique. \*
 
-###### Art. 66 Formation de base et complémentaire des personnes détenues
+###### Art. 66 Formation de base et complémentaire des personnes détenues \*
 
-<sup>1</sup> Les détenus reconnus capables d'acquérir les connaissances théoriques et pratiques indispensables peuvent être autorisés, selon les possibilités offertes par l'établissement, à entreprendre une formation de base et continue, un apprentissage ou une formation professionnelle.
+<sup>1</sup> Les détenus reconnus capables d'acquérir les connaissances théoriques et pratiques indispensables peuvent être autorisés, selon les possibilités offertes par l'établissement, à entreprendre une formation de base et continue, un apprentissage ou une formation professionnelle. \*
 
 <sup>2</sup> Le responsable de l'établissement s'entoure de tous les renseignements utiles. Il peut notamment soumettre le condamné à des tests d'orientation professionnelle et exiger de sa part une participation financière aux frais de formation.
 
-<sup>3</sup> Les décisions et directives concordataires en la matière sont réservées. Le chef de service délivre les autorisations et donne les accords que ces normes concordataires placent dans la compétence de l'autorité du canton de jugement pour les détenus relevant de la juridiction valaisanne.
+<sup>3</sup> Les décisions et directives concordataires en la matière sont réservées. Le chef de service délivre les autorisations et donne les accords que ces normes concordataires placent dans la compétence de l'autorité du canton de jugement pour les détenus relevant de la juridiction valaisanne. \*
 
 ###### Art. 67 Rémunération
 
-<sup>1</sup> Les personnes détenues reçoivent une rémunération pour le travail accompli.
+<sup>1</sup> Les personnes détenues reçoivent une rémunération pour le travail accompli. \*
 
-<sup>2</sup> Les personnes détenues qui suivent une formation ou se perfectionnent ont droit à une indemnité équitable comparable à la rémunération versée pour le travail.
+<sup>2</sup> Les personnes détenues qui suivent une formation ou se perfectionnent ont droit à une indemnité équitable comparable à la rémunération versée pour le travail. \*
 
 <sup>3</sup> La réglementation du concordat et de la LACP s'applique pour le surplus.
 
-# 7 Droits du détenu
+# 7 Droits du détenu \*
 
 ###### Art. 68 Droits subjectifs
 
-<sup>1</sup> Le détenu jouit des droits subjectifs que lui reconnaît la présente ordonnance:
+<sup>1</sup> Le détenu jouit des droits subjectifs que lui reconnaît la présente ordonnance: \*
 
 - a) par l'emploi des expressions "avoir droit", "pouvoir", "avoir la faculté";
 - b) par l'énoncé de conditions d'adoption d'une décision;
@@ -625,17 +625,17 @@ ordonne:
 - f) du droit à des vêtements appropriés (art. 38);
 - g) du droit à une alimentation saine et suffisante, ainsi qu'à de l'eau potable (art. 48 al. 1).
 
-<sup>3</sup> Le détenu jouit, pour le surplus, des droits subjectifs prévus au présent chapitre.
+<sup>3</sup> Le détenu jouit, pour le surplus, des droits subjectifs prévus au présent chapitre. \*
 
 ###### Art. 69 Promenades - Exercices physiques
 
-<sup>1</sup> Dès le premier jour de sa détention, le détenu qui n'est pas occupé à un travail à l'extérieur doit pouvoir faire quotidiennement une promenade ou des exercices physiques en plein air pendant une heure au minimum.
+<sup>1</sup> Dès le premier jour de sa détention, le détenu qui n'est pas occupé à un travail à l'extérieur doit pouvoir faire quotidiennement une promenade ou des exercices physiques en plein air pendant une heure au minimum. \*
 
-<sup>2</sup> Le détenu aux arrêts est privé de ce droit le premier jour de la sanction (art. 57 al. 3).
+<sup>2</sup> Le détenu aux arrêts est privé de ce droit le premier jour de la sanction (art. 57 al. 3). \*
 
 ###### Art. 70 Acquisition de subsistance
 
-<sup>1</sup> Le détenu peut s'approvisionner au magasin de l'établissement selon les instructions du responsable de l'établissement.
+<sup>1</sup> Le détenu peut s'approvisionner au magasin de l'établissement selon les instructions du responsable de l'établissement. \*
 
 <sup>2</sup> Les achats à l'extérieur et par correspondance ne peuvent être faits qu'avec l'autorisation du responsable de l'établissement.
 
@@ -643,7 +643,7 @@ ordonne:
 
 <sup>1</sup> Le temps des loisirs est réservé au repos, à la détente et à la formation; il est, en principe, passé en cellule sous réserve des loisirs collectifs et de la pratique individuelle du sport.
 
-<sup>2</sup> Les activités bruyantes dans les cellules sont interdites dans la mesure où elles importunent les voisins, en particulier entre 20 heures et 9 heures. Dans cette mesure, le détenu peut:
+<sup>2</sup> Les activités bruyantes dans les cellules sont interdites dans la mesure où elles importunent les voisins, en particulier entre 20 heures et 9 heures. Dans cette mesure, le détenu peut: \*
 
 - a) jouer d'un instrument de musique;
 - b) écouter de la musique, la radio et regarder la télévision, l'article 74 étant réservé;
@@ -654,75 +654,75 @@ ordonne:
 
 <sup>1</sup> Est facultative:
 
-- a) la participation aux manifestations récréatives que peuvent organiser le responsable de l'établissement ou les détenus avec son accord;
+- a) \* la participation aux manifestations récréatives que peuvent organiser le responsable de l'établissement ou les détenus avec son accord;
 - b) la pratique des sports de groupe selon les modalités fixées par une directive interne;
-- c) la fréquentation d'un enseignement collectif que peuvent organiser le responsable de l'établissement ou les détenus avec son accord.
+- c) \* la fréquentation d'un enseignement collectif que peuvent organiser le responsable de l'établissement ou les détenus avec son accord.
 
 ###### Art. 73 c) Lecture
 
-<sup>1</sup> Le détenu peut lire les journaux mis à disposition par l'établissement ou d'autres détenus; il peut, à ses frais, s'abonner à des journaux ou revues sur autorisation du responsable de l'établissement prise en application des dispositions sur la liberté d'information.
+<sup>1</sup> Le détenu peut lire les journaux mis à disposition par l'établissement ou d'autres détenus; il peut, à ses frais, s'abonner à des journaux ou revues sur autorisation du responsable de l'établissement prise en application des dispositions sur la liberté d'information. \*
 
-<sup>2</sup> Il peut recevoir de la lecture et emprunter des ouvrages à la bibliothèque de l'établissement qui en est pourvue; à défaut, le responsable de l'établissement fera bénéficier le détenu des services d'une bibliothèque publique.
+<sup>2</sup> Il peut recevoir de la lecture et emprunter des ouvrages à la bibliothèque de l'établissement qui en est pourvue; à défaut, le responsable de l'établissement fera bénéficier le détenu des services d'une bibliothèque publique. \*
 
-<sup>3</sup> Le responsable de l'établissement porte une attention particulière sur l'accès aux journaux et aux livres en langues étrangères.
+<sup>3</sup> Le responsable de l'établissement porte une attention particulière sur l'accès aux journaux et aux livres en langues étrangères. \*
 
 ###### Art. 74 d) Radio - Télévision
 
-<sup>1</sup> Chaque détenu peut faire usage d'un poste de radio, d'un téléviseur et de tout autre appareil de reproduction du son ou de l'image à condition que sa cellule soit équipée des installations techniques nécessaires.
+<sup>1</sup> Chaque détenu peut faire usage d'un poste de radio, d'un téléviseur et de tout autre appareil de reproduction du son ou de l'image à condition que sa cellule soit équipée des installations techniques nécessaires. \*
 
 <sup>2</sup> Les principes concernant la location d'un poste de radio ou de télévision et le visionnement des émissions de télévision dans les locaux communs qui en sont pourvus sont arrêtés dans une directive interne.
 
-<sup>3</sup> Le responsable de l'établissement porte une attention particulière sur l'accès aux émissions de radio et de télévision en langues étrangères.
+<sup>3</sup> Le responsable de l'établissement porte une attention particulière sur l'accès aux émissions de radio et de télévision en langues étrangères. \*
 
 ###### Art. 75 Information des proches
 
-<sup>1</sup> Tout détenu a le droit d'informer immédiatement sa famille en cas de transfert dans un autre établissement, de maladie grave ou de blessure sévère dont il souffre.
+<sup>1</sup> Tout détenu a le droit d'informer immédiatement sa famille en cas de transfert dans un autre établissement, de maladie grave ou de blessure sévère dont il souffre. \*
 
-<sup>2</sup> En cas de décès, de maladie grave, de blessure sérieuse ou de transfert dans un hôpital, les autorités - sauf demande contraire du détenu - doivent informer immédiatement son conjoint ou son compagnon ou, si l'intéressé est célibataire, le parent le plus proche ou toute autre personne préalablement désignée par le détenu.
+<sup>2</sup> En cas de décès, de maladie grave, de blessure sérieuse ou de transfert dans un hôpital, les autorités - sauf demande contraire du détenu - doivent informer immédiatement son conjoint ou son compagnon ou, si l'intéressé est célibataire, le parent le plus proche ou toute autre personne préalablement désignée par le détenu. \*
 
 ###### Art. 76 Contacts avec l'extérieur a) Correspondance
 
-<sup>1</sup> En principe, la correspondance des détenus n'est pas limitée; des restrictions peuvent cependant être décidées par le responsable de l'établissement dans la mesure où l'ordre et le bon fonctionnement de l'établissement l'exigent.
+<sup>1</sup> En principe, la correspondance des détenus n'est pas limitée; des restrictions peuvent cependant être décidées par le responsable de l'établissement dans la mesure où l'ordre et le bon fonctionnement de l'établissement l'exigent. \*
 
 <sup>2</sup> La correspondance est soumise à la censure du responsable de l'établissement, qui pourra décider, lorsque l'ordre et la sécurité de l'établissement sont mis en péril, de refuser de la transmettre au destinataire. Le responsable de l'établissement pourra par contre renoncer à ce contrôle dans la mesure où il peut prévoir que sa confiance ne sera pas trompée; tel est le cas, notamment, du courrier d'une autorité judiciaire ou du ministère public.
 
-<sup>3</sup> Le détenu peut en principe correspondre librement, sans surveillance aucune, avec les organismes officiels nationaux et internationaux, les ecclésiastiques, médecins, avocats, notaires, curateurs ou toute autre personne remplissant des tâches analogues. Sont réservées les restrictions justifiées par la sécurité et le bon ordre au sein de l'établissement.
+<sup>3</sup> Le détenu peut en principe correspondre librement, sans surveillance aucune, avec les organismes officiels nationaux et internationaux, les ecclésiastiques, médecins, avocats, notaires, curateurs ou toute autre personne remplissant des tâches analogues. Sont réservées les restrictions justifiées par la sécurité et le bon ordre au sein de l'établissement. \*
 
-<sup>4</sup> La correspondance échangée entre le détenu et son avocat peut être limitée ou interdite par le chef de service en cas d'abus. Son contenu ne peut faire l'objet d'aucun contrôle.
+<sup>4</sup> La correspondance échangée entre le détenu et son avocat peut être limitée ou interdite par le chef de service en cas d'abus. Son contenu ne peut faire l'objet d'aucun contrôle. \*
 
-<sup>5</sup> Le responsable de l'établissement peut exiger l'avance des frais de traduction d'une correspondance qui n'est pas rédigée dans une langue officielle de la part d'un détenu solvable adressant ou recevant un courrier abondant qui n'est pas échangé avec un proche ou pour la sauvegarde d'un droit fondamental.
+<sup>5</sup> Le responsable de l'établissement peut exiger l'avance des frais de traduction d'une correspondance qui n'est pas rédigée dans une langue officielle de la part d'un détenu solvable adressant ou recevant un courrier abondant qui n'est pas échangé avec un proche ou pour la sauvegarde d'un droit fondamental. \*
 
 ###### Art. 77 b) Téléphone
 
-<sup>1</sup> En cas d'urgence, le détenu peut être autorisé par le responsable de l'établissement à utiliser le téléphone.
+<sup>1</sup> En cas d'urgence, le détenu peut être autorisé par le responsable de l'établissement à utiliser le téléphone. \*
 
-<sup>2</sup> Seules les communications urgentes de l'extérieur sont transmises au détenu.
+<sup>2</sup> Seules les communications urgentes de l'extérieur sont transmises au détenu. \*
 
-<sup>3</sup> Les entretiens téléphoniques peuvent être surveillés et enregistrés. Sauf exception prévue par la loi, le détenu en est averti et les interlocuteurs préalablement informés afin de pouvoir refuser la conversation.
+<sup>3</sup> Les entretiens téléphoniques peuvent être surveillés et enregistrés. Sauf exception prévue par la loi, le détenu en est averti et les interlocuteurs préalablement informés afin de pouvoir refuser la conversation. \*
 
 <sup>4</sup> L'usage d'une cabine téléphonique pouvant être installée dans les locaux communs d'un établissement est réglé par une directive interne.
 
 ###### Art. 78 c) Colis
 
-<sup>1</sup> Le détenu peut recevoir six colis par année au moins; des envois supplémentaires peuvent lui être transmis par le responsable de l'établissement si leur contrôle ne perturbe pas le bon fonctionnement de l'établissement.
+<sup>1</sup> Le détenu peut recevoir six colis par année au moins; des envois supplémentaires peuvent lui être transmis par le responsable de l'établissement si leur contrôle ne perturbe pas le bon fonctionnement de l'établissement. \*
 
-<sup>2</sup> Il est interdit de faire parvenir aux détenus des médicaments, de l'alcool et des stupéfiants.
+<sup>2</sup> Il est interdit de faire parvenir aux détenus des médicaments, de l'alcool et des stupéfiants. \*
 
-<sup>3</sup> Les colis sont contrôlés et remis ouverts aux détenus.
+<sup>3</sup> Les colis sont contrôlés et remis ouverts aux détenus. \*
 
-<sup>4</sup> Les colis qui ne satisfont pas à ces prescriptions ne sont pas distribués; ils sont retournés à l'expéditeur sauf s'il en résulte des frais excessifs, auquel cas ils sont détruits. Le détenu en sera informé.
+<sup>4</sup> Les colis qui ne satisfont pas à ces prescriptions ne sont pas distribués; ils sont retournés à l'expéditeur sauf s'il en résulte des frais excessifs, auquel cas ils sont détruits. Le détenu en sera informé. \*
 
 ###### Art. 79 d) Visites - Principes
 
-<sup>1</sup> Le détenu a droit à une visite d'une heure par semaine au moins.
+<sup>1</sup> Le détenu a droit à une visite d'une heure par semaine au moins. \*
 
 <sup>2</sup> Les visites n'ont lieu que moyennant autorisation préalable du responsable de l'établissement. Celui-ci pourra refuser les visites qui risqueraient de perturber l'ordre et la discipline.
 
 <sup>3</sup> Les jours, les heures et la durée des visites sont fixés par le responsable de l'établissement, qui tiendra compte, dans la mesure du possible, de la disponibilité des visiteurs.
 
-<sup>4</sup> Le nombre maximal de personnes admises par visite est fixé par le responsable de l'établissement. Il est au minimum de deux adultes, de trois pour les proches (art. 110 CP). Le responsable de l'établissement décide du nombre d'enfants du détenu admis à la visite.
+<sup>4</sup> Le nombre maximal de personnes admises par visite est fixé par le responsable de l'établissement. Il est au minimum de deux adultes, de trois pour les proches (art. 110 CP). Le responsable de l'établissement décide du nombre d'enfants du détenu admis à la visite. \*
 
-<sup>5</sup> Ne constitue pas une visite l'entretien du détenu avec les ecclésiastiques, médecins, avocats, notaires, curateurs ou toute autre personne remplissant des tâches analogues.
+<sup>5</sup> Ne constitue pas une visite l'entretien du détenu avec les ecclésiastiques, médecins, avocats, notaires, curateurs ou toute autre personne remplissant des tâches analogues. \*
 
 ###### Art. 80 Visites - Formalités
 
@@ -732,13 +732,13 @@ ordonne:
 
 <sup>3</sup> Le responsable de l'établissement peut ordonner toute mesure de sécurité, notamment la fouille personnelle du visiteur, lorsqu'une telle mesure paraît nécessaire et proportionnée.
 
-<sup>4</sup> Le visiteur remet au gardien tout objet qu'il destine au détenu. Il lui est strictement interdit de remettre directement quoi que ce soit au détenu.
+<sup>4</sup> Le visiteur remet au gardien tout objet qu'il destine au détenu. Il lui est strictement interdit de remettre directement quoi que ce soit au détenu. \*
 
 <sup>5</sup> Toute personne qui pénètre sans autorisation sur le territoire d'un établissement ou qui ne respecte pas les conditions de visite sera refoulée.
 
 ###### Art. 81 e) Congés
 
-<sup>1</sup> Le congé est un moyen dont dispose l'autorité pour préparer le retour du détenu à la vie libre.
+<sup>1</sup> Le congé est un moyen dont dispose l'autorité pour préparer le retour du détenu à la vie libre. \*
 
 <sup>2</sup> Les congés sont accordés en conformité des normes concordataires traitant de l'octroi d'autorisations de sortie aux personnes condamnées adultes et jeunes adultes.
 
@@ -750,11 +750,11 @@ ordonne:
 
 <sup>3</sup> Les modalités pratiques de l'assistance religieuse et des services religieux sont arrêtées dans une instruction générale du service.
 
-<sup>4</sup> Les visites d'un ecclésiastique à une personne détenue doivent être annoncées au responsable de l'établissement qui en fixe la durée et la fréquence. Les entretiens se déroulent sans surveillance.
+<sup>4</sup> Les visites d'un ecclésiastique à une personne détenue doivent être annoncées au responsable de l'établissement qui en fixe la durée et la fréquence. Les entretiens se déroulent sans surveillance. \*
 
 ###### Art. 83 Assistance sociale
 
-<sup>1</sup> Chaque établissement organise l'assistance sociale des détenus.
+<sup>1</sup> Chaque établissement organise l'assistance sociale des détenus. \*
 
 <sup>2</sup> Il sollicitera, au besoin, tous les concours nécessaires, notamment auprès du réseau probation, de l'administration cantonale ou communale et des institutions spécialisées.
 
@@ -780,82 +780,35 @@ ordonne:
 
 ###### Art. 86 Recours
 
-<sup>1</sup> Le détenu peut recourir à un juge du Tribunal cantonal contre les décisions sur réclamation du service ou des établissements.
+<sup>1</sup> Le détenu peut recourir à un juge du Tribunal cantonal contre les décisions sur réclamation du service ou des établissements. \*
 
-<sup>2</sup> Le détenu ne peut être assisté ou représenté par un autre détenu. Pour le surplus, la LPJA s'applique.
+<sup>2</sup> Le détenu ne peut être assisté ou représenté par un autre détenu. Pour le surplus, la LPJA s'applique. \*
 
 ###### Art. 86a \* Traitement contraire à la dignité humaine
 
-<sup>1</sup> Le détenu peut saisir le tribunal de l'application des peines et mesures pour faire constater qu'un traitement inhumain ou dégradant est infligé ou a été subi durant la détention.
+<sup>1</sup> Le détenu peut saisir le tribunal de l'application des peines et mesures pour faire constater qu'un traitement inhumain ou dégradant est infligé ou a été subi durant la détention. \*
 
-<sup>2</sup> Le tribunal procède à une enquête prompte et impartiale si le détenu fait valoir des allégations vraisemblables de traitement prohibé.
+<sup>2</sup> Le tribunal procède à une enquête prompte et impartiale si le détenu fait valoir des allégations vraisemblables de traitement prohibé. \*
 
 <sup>3</sup> La décision du tribunal est sujette à recours auprès d'un juge du Tribunal cantonal. Les articles 379 à 397 CPP s'appliquent par analogie.
 
 ###### Art. 87 Plainte - Dénonciation
 
-<sup>1</sup> Le détenu peut, en lui adressant une plainte ou une dénonciation, attirer l'attention du département sur une situation de fait ou de droit envers laquelle il considère qu'une intervention de sa part serait justifiée; ce moyen est ouvert chaque fois que la voie du recours est irrecevable.
+<sup>1</sup> Le détenu peut, en lui adressant une plainte ou une dénonciation, attirer l'attention du département sur une situation de fait ou de droit envers laquelle il considère qu'une intervention de sa part serait justifiée; ce moyen est ouvert chaque fois que la voie du recours est irrecevable. \*
 
 <sup>2</sup> Le plaignant ou dénonciateur n'a pas la qualité de partie à la procédure et n'a, en principe, pas un droit à ce que son intervention soit examinée ou fasse l'objet d'une décision sur le fond.
 
-# 9 Exécution des peines par journées séparées et sous le régime de la semi-détention
+# 9 … \*
 
-###### Art. 88 Principes
+###### Art. 88 \* …
 
-<sup>1</sup> L'exécution facilitée d'une peine privative de liberté s'entend:
+###### Art. 89 \* …
 
-- a) de l'exécution sous la forme de la semi-détention;
-- b) de l'exécution sous la forme de journées séparées.
+###### Art. 90 \* …
 
-<sup>2</sup> Une peine privative de liberté peut être exécutée de manière facilitée si sa durée n'excède pas les durées maximales autorisées par le droit fédéral.
+###### Art. 91 \* …
 
-<sup>3</sup> Les régimes d'exécution par journées séparées et en semi-détention ne peuvent être cumulés.
-
-<sup>4</sup> L'existence d'antécédents judiciaires ne fait pas obstacle à l'exécution facilitée d'une peine.
-
-<sup>5</sup> En tout temps, le condamné peut renoncer à l'exécution facilitée; dans ce cas, le solde de la peine est subi immédiatement sous le régime ordinaire.
-
-<sup>6</sup> Celui qui exécute une peine selon le régime facilité est tenu de payer, au plus tard à son entrée en détention, les frais de logement et de pension selon le tarif arrêté par le droit concordataire.
-
-###### Art. 89 Procédure
-
-<sup>1</sup> Le service peut autoriser une personne, sur demande écrite et motivée, à subir une peine privative de liberté sous le régime des journées séparées. La demande doit être présentée au service dans les 30 jours dès la notification de la convocation.
-
-<sup>2</sup> Le condamné demandant à exécuter sa peine sous la forme de la semi-détention doit présenter, dans un délai de 30 jours dès la notification de sa convocation par le service, la preuve d'une activité professionnelle ou une attestation de formation ou d'une activité structurée et encadrée.
-
-<sup>3</sup> L'exécution facilitée est accordée, par décision, aux conditions prévues par le droit fédéral.
-
-<sup>4</sup> Le service est compétent pour déterminer l'établissement où sera subie la peine; il sera tenu compte, dans la mesure du possible, du lieu de travail de chaque condamné.
-
-<sup>5</sup> Si la requête est admise, le condamné reçoit une consigne contenant les dates des journées de détention, les heures d'entrée et de sortie de la prison.
-
-###### Art. 90 Semi-détention
-
-<sup>1</sup> Chaque nuit passée en prison compte comme journée de détention; le nombre de ces nuits doit être égal à la durée de la peine prononcée.
-
-<sup>2</sup> En principe, le condamné peut quitter la prison le matin à six heures et doit rentrer le soir à 20h30 au plus tard.
-
-<sup>3</sup> L'exécution selon le régime de la semi-détention implique que le condamné subisse, chaque semaine, 95 heures de détention, au minimum; en règle générale, la personne détenue passe en outre chaque semaine au moins 24 heures consécutives en détention, en principe en fin de semaine, pendant les deux premiers mois de la détention. Dès le troisième mois, les règles relatives aux congés sont applicables.
-
-<sup>4</sup> Exceptionnellement, le chef de service pourra déroger à l'alinéa qui précède, par décision motivée, pour tenir équitablement compte des distances séparant le lieu du travail du condamné de son lieu de détention, ou encore des particularités de telle ou telle profession.
-
-<sup>5</sup> Les indépendants, les voyageurs de commerce et les autres condamnés n'ayant pas un horaire précis imposé par l'employeur doivent présenter chaque semaine au responsable de l'établissement un programme d'activité détaillé dont l'inobservation sans juste motif entraîne l'exécution du solde de la peine sous régime ordinaire, l'article 92 alinéa 4 étant réservé.
-
-###### Art. 91 Exécution par journées séparées
-
-<sup>1</sup> L'exécution sous forme de journées séparées se fait par tranches de 48 heures au minimum et doit en principe être terminée dans un délai de six mois.
-
-<sup>2</sup> Le nombre de journées séparées doit être égal à la durée de la peine prononcée.
-
-###### Art. 92 Dispositions communes
-
-<sup>1</sup> Les frais de déplacement de la prison au lieu de travail sont à la charge du condamné.
-
-<sup>2</sup> Le condamné n'est assuré contre le risque d'accident qu'à l'intérieur de la prison.
-
-<sup>3</sup> L'interruption de l'exécution de la peine pour cause de santé n'est possible que sur la base d'un certificat médical; le temps de la maladie ou de l'invalidité consécutive à un accident n'est pas compté dans le calcul de l'exécution de la peine.
-
-<sup>4</sup> Le service peut ordonner, par décision motivée d'effet immédiat, l'exécution du solde de la peine sous régime ordinaire, si le condamné se conduit mal ou s'il n'observe pas strictement la consigne qu'il a reçue.
+###### Art. 92 \* …
 
 # 10 Détention provisoire ou détention pour des motifs de sûreté
 
@@ -931,6 +884,12 @@ ordonne:
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2014 après avoir été publiée au Bulletin officiel.
 
+# T1 Disposition transitoire de la modification du 27.09.2017 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Les peines privatives de liberté ainsi que les peines privatives de liberté de substitution pour les amendes et les peines pécuniaires, prononcées avant l'entrée en vigueur du présent acte législatif et dont l'exécution a déjà commencé, sont régies par les articles 88 à 92 de l'ordonnance sur les droits et les devoirs de la personne détenue dans sa teneur avant son abrogation.
+
 RCV BO/Abl. 52/2013
 
 # Tableau des modifications par date de décision
@@ -938,13 +897,315 @@ RCV BO/Abl. 52/2013
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 18.12.2013 | 01.01.2014 | Acte législatif | première version | BO/Abl. 52/2013 |
+| 18.12.2013 | 01.01.2018 | Art. 20 al. 1, a) | modifié | BO/Abl. 52/2013 |
+| 18.12.2013 | 01.01.2018 | Art. 20 al. 1, c) | modifié | BO/Abl. 52/2013 |
 | 19.11.2014 | 01.01.2015 | Art. 86a | introduit | BO/Abl. 49/2014 |
 | 19.11.2014 | 01.01.2015 | Art. 100a | introduit | BO/Abl. 49/2014 |
+| 27.09.2017 | 01.01.2018 | Titre de l'acte législatif | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 1 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 6 | titre modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 6 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 7 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 8 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 9 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 11 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 11 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 12 al. 2, d) | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 12 al. 2, f) | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 13 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 14 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 15 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 16 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 16 al. 4 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 17 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 17 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 18 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 19 | titre modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 19 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 19 al. 1, b) | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 19 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 20 al. 1, c) | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 20 al. 1, d) | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 21 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 21 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 21 al. 4 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 22 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 23 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 23 al. 2, a) | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 25 al. 1, a) | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 25 al. 1, b) | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 25 al. 1, c) | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 26 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 26 al. 3 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 27 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 27 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 28 | titre modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 28 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 29 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 29 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 29 al. 3 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 30 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 30 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 31 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 31 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 32 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 32 al. 1, a) | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 32 al. 1, c) | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 33 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 34 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 35 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 35 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 35 al. 3 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 37 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 38 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 38 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 39 al. 4 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 40 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 40 al. 3 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 41 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 43 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 43 al. 3 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 44 al. 3 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 46 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 46 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 48 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 48 al. 3 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 49 al. 1, b) | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 49 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 49 al. 3 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 53 | titre modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 53 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 53 al. 3 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 53 al. 6 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 54 al. 1, d) | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 54 al. 1, f) | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 55 al. 1, c) | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 56 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 57 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 57 al. 3 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 57 al. 5 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 58 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 58 al. 7 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 59 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 59 al. 2, d) | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 59 al. 3 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 60 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 62 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 62 al. 3 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 62 al. 4 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 62 al. 5 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 63 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 64 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 64 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 65 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 66 | titre modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 66 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 66 al. 3 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 67 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 67 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Titre 7 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 68 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 68 al. 3 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 69 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 69 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 70 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 71 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 72 al. 1, a) | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 72 al. 1, c) | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 73 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 73 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 73 al. 3 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 74 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 74 al. 3 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 75 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 75 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 76 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 76 al. 3 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 76 al. 4 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 76 al. 5 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 77 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 77 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 77 al. 3 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 78 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 78 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 78 al. 3 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 78 al. 4 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 79 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 79 al. 4 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 79 al. 5 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 80 al. 4 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 81 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 82 al. 4 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 83 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 86 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 86 al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 86a al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 86a al. 2 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 87 al. 1 | modifié | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Titre 9 | abrogé | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 88 | abrogé | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 89 | abrogé | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 90 | abrogé | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 91 | abrogé | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. 92 | abrogé | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Titre T1 | introduit | BO/Abl. 40/2017 |
+| 27.09.2017 | 01.01.2018 | Art. T1-1 | introduit | BO/Abl. 40/2017 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 18.12.2013 | 01.01.2014 | première version | BO/Abl. 52/2013 |
+| Titre de l'acte législatif | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 1 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 6 | 27.09.2017 | 01.01.2018 | titre modifié | BO/Abl. 40/2017 |
+| Art. 6 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 7 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 8 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 9 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 11 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 11 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 12 al. 2, d) | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 12 al. 2, f) | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 13 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 14 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 15 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 16 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 16 al. 4 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 17 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 17 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 18 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 19 | 27.09.2017 | 01.01.2018 | titre modifié | BO/Abl. 40/2017 |
+| Art. 19 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 19 al. 1, b) | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 19 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 20 al. 1, a) | 18.12.2013 | 01.01.2018 | modifié | BO/Abl. 52/2013 |
+| Art. 20 al. 1, c) | 18.12.2013 | 01.01.2018 | modifié | BO/Abl. 52/2013 |
+| Art. 20 al. 1, c) | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 20 al. 1, d) | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 21 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 21 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 21 al. 4 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 22 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 23 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 23 al. 2, a) | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 25 al. 1, a) | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 25 al. 1, b) | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 25 al. 1, c) | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 26 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 26 al. 3 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 27 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 27 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 28 | 27.09.2017 | 01.01.2018 | titre modifié | BO/Abl. 40/2017 |
+| Art. 28 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 29 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 29 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 29 al. 3 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 30 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 30 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 31 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 31 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 32 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 32 al. 1, a) | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 32 al. 1, c) | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 33 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 34 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 35 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 35 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 35 al. 3 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 37 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 38 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 38 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 39 al. 4 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 40 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 40 al. 3 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 41 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 43 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 43 al. 3 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 44 al. 3 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 46 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 46 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 48 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 48 al. 3 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 49 al. 1, b) | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 49 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 49 al. 3 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 53 | 27.09.2017 | 01.01.2018 | titre modifié | BO/Abl. 40/2017 |
+| Art. 53 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 53 al. 3 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 53 al. 6 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 54 al. 1, d) | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 54 al. 1, f) | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 55 al. 1, c) | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 56 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 57 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 57 al. 3 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 57 al. 5 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 58 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 58 al. 7 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 59 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 59 al. 2, d) | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 59 al. 3 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 60 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 62 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 62 al. 3 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 62 al. 4 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 62 al. 5 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 63 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 64 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 64 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 65 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 66 | 27.09.2017 | 01.01.2018 | titre modifié | BO/Abl. 40/2017 |
+| Art. 66 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 66 al. 3 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 67 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 67 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Titre 7 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 68 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 68 al. 3 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 69 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 69 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 70 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 71 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 72 al. 1, a) | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 72 al. 1, c) | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 73 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 73 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 73 al. 3 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 74 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 74 al. 3 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 75 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 75 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 76 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 76 al. 3 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 76 al. 4 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 76 al. 5 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 77 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 77 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 77 al. 3 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 78 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 78 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 78 al. 3 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 78 al. 4 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 79 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 79 al. 4 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 79 al. 5 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 80 al. 4 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 81 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 82 al. 4 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 83 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 86 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 86 al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
 | Art. 86a | 19.11.2014 | 01.01.2015 | introduit | BO/Abl. 49/2014 |
+| Art. 86a al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 86a al. 2 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Art. 87 al. 1 | 27.09.2017 | 01.01.2018 | modifié | BO/Abl. 40/2017 |
+| Titre 9 | 27.09.2017 | 01.01.2018 | abrogé | BO/Abl. 40/2017 |
+| Art. 88 | 27.09.2017 | 01.01.2018 | abrogé | BO/Abl. 40/2017 |
+| Art. 89 | 27.09.2017 | 01.01.2018 | abrogé | BO/Abl. 40/2017 |
+| Art. 90 | 27.09.2017 | 01.01.2018 | abrogé | BO/Abl. 40/2017 |
+| Art. 91 | 27.09.2017 | 01.01.2018 | abrogé | BO/Abl. 40/2017 |
+| Art. 92 | 27.09.2017 | 01.01.2018 | abrogé | BO/Abl. 40/2017 |
 | Art. 100a | 19.11.2014 | 01.01.2015 | introduit | BO/Abl. 49/2014 |
+| Titre T1 | 27.09.2017 | 01.01.2018 | introduit | BO/Abl. 40/2017 |
+| Art. T1-1 | 27.09.2017 | 01.01.2018 | introduit | BO/Abl. 40/2017 |
