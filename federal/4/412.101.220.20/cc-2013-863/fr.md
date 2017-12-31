@@ -4,27 +4,25 @@ sr: "412.101.220.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/863"
 title: "Ordonnance du SEFRI du 1<sup>er</sup> novembre 2013 sur la formation professionnelle initiale de coiffeuse/coiffeur avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/863/20140101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-863-20140101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/863/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-863-20180101-fr-xml-2.xml"
 format: "akn"
 ---
 
 412.101.220.20
 
-Ordonnance du SEFRI<br>sur la formation professionnelle initiale<br>Coiffeuse/Coiffeur<br>avec certificat fédéral de capacité (CFC)
+Ordonnance du SEFRI<br>sur la formation professionnelle initiale de coiffeuse/coiffeur avec certificat fédéral de capacité (CFC)**[^1]***
 
 du 1<sup>er</sup> novembre 2013 (Etat le 1 (Etat le 1
 
-| 82014 | Coiffeuse CFC/Coiffeur CFC |
+| 82014 | Coiffeuse CFC/Coiffeur CFC Coiffeuse EFZ/Coiffeur EFZ Parrucchiera AFC/Parrucchiere AFC |
 |---|---|
-|  | Coiffeuse EFZ/Coiffeur EFZ |
-|  | Parrucchiera AFC/Parrucchiere AFC |
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), <br>en accord avec le Secrétariat d’Etat à l’économie (SECO),
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:
+arrête:*[^5]*
 
 # Section 1 Objet et durée
 
@@ -118,22 +116,19 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
   - 1. éliminer les déchets,
   - 2. prévenir les accidents.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5
+###### Art. 5[^6]
 
-<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
-<sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et sont prises en considération dans les procédures de qualification.
+<sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup>
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux qui exposent les jeunes aux agents chimiques dangereux pour la santé signalés par une phrase R conformément à l’ordonnance du 18 mai 2005 sur les produits chimiques[^4]:
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
-- 1. substances pouvant entraîner une sensibilisation par inhalation (désignées par «S» dans la liste «Valeurs limites d’exposition aux postes de travail»; R43),
-- 2. substances pouvant causer des cancers (désignées par «C» dans la liste «Valeurs limites d’exposition aux postes de travail»; R40, R45).
-
-<sup>4</sup> Cette dérogation, qui s’applique à une occupation selon l’al. 3, présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques élevés; ces dispositions particulières sont définies dans le plan de formation sous la forme d’objectifs évaluateurs en matière de sécurité au travail et de protection de la santé.
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
 # Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
@@ -177,7 +172,7 @@ Le plan de formation:
 
 ###### Art. 9 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -242,7 +237,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
 
-###### Art. 17 Etendue et organisation de la procédure de qualification <br>avec examen final
+###### Art. 17 Etendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
@@ -251,7 +246,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 - a. examen partiel d’une durée de 3 à 5 heures. Ce domaine de qualification est évalué vers la fin de la deuxième année de formation. L’examen partiel porte sur les travaux professionnels de base. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 5 à 7 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation peut être utilisé comme aide;
 - c. connaissances professionnelles d’une durée de 3 à 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 30 minutes au maximum;
-- d. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+- d. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -343,7 +338,7 @@ Elle est chargée des tâches suivantes:
 
 ###### Art. 23 Abrogation du droit en vigueur
 
-<sup>1</sup> L’ordonnance du SEFRI du 14 décembre 2005 sur la formation professionnelle initiale de coiffeuse/coiffeur[^7] avec certificat fédéral de capacité (CFC) est abrogée.
+<sup>1</sup> L’ordonnance du SEFRI du 14 décembre 2005 sur la formation professionnelle initiale de coiffeuse/coiffeur[^9] avec certificat fédéral de capacité (CFC) est abrogée.
 
 <sup>2</sup> L’approbation du plan de formation relatif à l’ordonnance du 14 décembre 2005 sur la formation professionnelle initiale de coiffeuse/coiffeur avec certificat fédéral de capacité (CFC) est révoquée.
 
@@ -361,10 +356,12 @@ Elle est chargée des tâches suivantes:
 
 <sup>3</sup> Les dispositions relatives à l’examen partiel entrent en vigueur le 1<sup>er</sup> janvier 2016.
 
-[^1]: RS 412.10
-[^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RS 813.11
-[^5]: RS 412.101.241
-[^6]: RS 412.101.241
-[^7]: RO2006 203
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: RS 822.115
+[^5]: Nouvelle teneur selon le ch. I 13 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^6]: Nouvelle teneur selon le ch. II 13 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: RS 412.101.241
+[^8]: RS 412.101.241
+[^9]: RO2006 203

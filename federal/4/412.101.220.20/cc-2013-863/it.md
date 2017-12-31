@@ -4,8 +4,8 @@ sr: "412.101.220.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/863"
 title: "Ordinanza della SEFRI del 1° novembre 2013 sulla formazione professionale di base Parrucchiera/Parrucchiere con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/863/20140101/it/xml/fedlex-data-admin-ch-eli-cc-2013-863-20140101-it-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/863/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2013-863-20180101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,18 +13,18 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base<br>Parrucchiera/Parrucchiere<br>con attestato federale di capacità (AFC)
 
-del 1° novembre 2013 (Stato 1° gennaio 2014)
+del 1° novembre 2013 (Stato 1° gennaio 2018)
 
 | 82014 | Parrucchiera AFC/Parrucchiere AFC |
 |---|---|
 |  | Coiffeuse EFZ/Coiffeur EFZ |
 |  | Coiffeuse CFC/Coiffeur CFC |
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con la Segreteria di Stato dell’economia (SECO),
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione <br>professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:
+ordina:*[^4]*
 
 # Sezione 1: Oggetto e durata
 
@@ -120,20 +120,17 @@ La formazione prevede, nei seguenti campi di competenze operative, le competenze
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 5
+###### Art. 5[^5]
 
-<sup>1</sup> All’inizio e durante la formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+<sup>2</sup> Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
 
-<sup>3</sup>
+<sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per lavori che li espongono ad agenti chimici pericolosi per la salute contrassegnati con una delle seguenti frasi R secondo l’ordinanza del 18 maggio 2005 sui prodotti chimici[^4]:
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
-- 1. possibile sensibilizzazione tramite contatto cutaneo (designazione «S» conformemente alla lista «Valori limite d’esposizione sui posti di lavoro»; R43),
-- 2. può provocare il cancro (designazione «K» secondo la lista «Valori limite d’esposizione sui posti di lavoro»; R40, R 45).
-
-<sup>4</sup> L’impiego di persone in formazione secondo il capoverso 3 presuppone che dette persone vengano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate nel piano di formazione sotto forma di obiettivi di valutazione concernenti la sicurezza sul lavoro e la protezione della salute.
+<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
 # Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
 
@@ -177,7 +174,7 @@ Il piano di formazione:
 
 ###### Art. 9 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
@@ -190,7 +187,7 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 - c. attestato professionale federale di parrucchiere e conclusione di un modulo di didattica supplementare alla qualifica secondo l’articolo 44 capoverso 2 OFPr;
 - d. diploma di parrucchiere e conclusione di un modulo di didattica supplementare alla qualifica secondo l’articolo 44 capoverso 2 OFPr.
 
-**Art. 11**Numero massimo di persone in formazione
+###### Art. 11 Numero massimo di persone in formazione
 
 <sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
 
@@ -242,7 +239,7 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
 
 Nelle procedure di qualificazione si deve dimostrare di aver acquisito le competenze operative di cui all’articolo 4.
 
-###### Art. 17 Durata e svolgimento della procedura di qualificazione <br>con esame finale
+###### Art. 17 Durata e svolgimento della procedura di qualificazione con esame finale
 
 <sup>1</sup>
 
@@ -251,7 +248,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 - a. «esame parziale», della durata di tre-cinque ore. L’esame ha luogo verso la fine del secondo anno di formazione. Sono oggetto dell’esame lavori professionali di base. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di cinque-sette ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento;
 - c. «conoscenze professionali», della durata di tre-quattro ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di 30 minuti;
-- d. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- d. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -312,7 +309,7 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 - a. la nota complessiva;
 - b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 20 capoverso 1, la nota relativa all’insegnamento professionale.
 
-# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità <br>per parrucchieri AFC
+# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità per parrucchieri AFC
 
 ###### Art. 22
 
@@ -343,7 +340,7 @@ La Commissione ha i seguenti compiti:
 
 ###### Art. 23 Diritto previgente: abrogazione
 
-<sup>1</sup> È abrogata l’ordinanza della SEFRI del 14 dicembre 2005[^7] sulla formazione professionale di base di parrucchiera/parrucchiere con attestato federale di capacità (AFC).
+<sup>1</sup> È abrogata l’ordinanza della SEFRI del 14 dicembre 2005[^8] sulla formazione professionale di base di parrucchiera/parrucchiere con attestato federale di capacità (AFC).
 
 <sup>2</sup> È revocata l’approvazione del piano di formazione concernente l’ordinanza della SEFRI del 14 dicembre 2005 sulla formazione professionale di base di parrucchiere con attestato federale di capacità (AFC).
 
@@ -364,7 +361,8 @@ La Commissione ha i seguenti compiti:
 [^1]: RS 412.10
 [^2]: RS 412.101
 [^3]: RS 822.115
-[^4]: RS 813.11
-[^5]: RS 412.101.241
+[^4]: Nuovo testo giusta il n. I 13 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta il n. II 13 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^6]: RS 412.101.241
-[^7]: RU 2006 203
+[^7]: RS 412.101.241
+[^8]: RU 2006 203
