@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "831.101"
 title: "Ordonnance d'exécution de la loi du 26 octobre 1978 portant introduction de la loi fédérale sur l'assurance-vieillesse et survivants"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/45114/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/45116/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8406"
 format: "pdf"
 ---
@@ -415,7 +415,7 @@ Art. 26a13) En cas de fusion de communes, la quote-part de base au
 sens de l'article 19, alinéa 2, est allouée durant les quatre années qui
 suivent l'entrée en vigueur de la présente modification pour chacune des
 anciennes communes rattachées à la nouvelle entité.
-Art. 27 Le Gouvernement fixe la date de l'entrée en vigueur9) de la
+Art. 27 Le Gouvernement fixe la date de l'entrée en vigueur 9) de la
 présente ordonnance.
 Delémont, le 6 décembre 1978
 
@@ -437,6 +437,9 @@ ses effets pour les années 2016 et 2017.
 2 Elle est applicable aux contributions aux frais d'administration perçues
 
 dès l'exercice 2016.
+3 La durée de validité de la présente modification est prolongée pour les
+
+années 2018 et 2019.17)
 
 10
 
@@ -475,6 +478,8 @@ vigueur depuis le 1er janvier 2009
 1er janvier 2012
 16) Introduit par le ch. l de l'ordonnance du 15 décembre 2015, en vigueur depuis le
 1er janvier 2016
+17) Introduit par le ch. l de l'ordonnance du 28 novembre 2017, en vigueur depuis le
+1er janvier 2018
 2)
 
 11
