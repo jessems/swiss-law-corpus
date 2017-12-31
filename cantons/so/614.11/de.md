@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.11"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2017-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.11/versions/4562/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.11/versions/4618/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14917"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Staats- und Gemeindesteuern
 
 (Steuergesetz)
 
-Vom 01.12.1985 (Stand 01.01.2017)
+Vom 01.12.1985 (Stand 01.01.2018)
 
 Der Kantonsrat von Solothurn
 
@@ -1125,6 +1125,10 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 <sup>3</sup> Die kollektiven Kapitalanlagen gemäss § 84 Absatz 1 Buchstabe b unterliegen der Gewinnsteuer für den Ertrag aus direktem Grundbesitz.\*
 
+###### § 95<sup>bis</sup>\* 5bis. Gewinne von juristischen Personen mit ideellen Zwecken
+
+<sup>1</sup> Gewinne von juristischen Personen mit ideellen Zwecken werden nicht besteuert, sofern sie höchstens 20'000 Franken betragen und ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind.
+
 ###### § 96 6. Abzug von Verlusten
 
 <sup>1</sup> Verluste aus den sieben der Steuerperiode vorangegangenen Geschäftsjahren können abgezogen werden, soweit sie bei der Berechnung des steuerbaren Reingewinnes dieser Jahre nicht berücksichtigt werden konnten.\*
@@ -1220,6 +1224,10 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 <sup>1</sup> Als steuerbares Eigenkapital der Vereine, Stiftungen und übrigen juristischen Personen gilt das Reinvermögen.
 
 <sup>2</sup> Die Ermittlung des Reinvermögens richtet sich nach den für die natürlichen Personen geltenden Vorschriften.
+
+###### § 106<sup>bis</sup>\* 4. Kapital von juristischen Personen mit ideellen Zwecken
+
+<sup>1</sup> Kapital von juristischen Personen mit ideellen Zwecken wird nicht besteuert, sofern es höchstens 200'000 Franken beträgt und ausschliesslich und unwiderruflich diesen Zwecken gewidmet ist.
 
 ###### § 107\* II. Steuerberechnung 1. Kapitalgesellschaften und Genossenschaften
 
@@ -3468,6 +3476,8 @@ GS 90, 185
 | 23.06.2015 | 01.01.2016 | Titel 10. | eingefügt | GS 2015, 27 |
 | 23.06.2015 | 01.01.2016 | § 287 | eingefügt | GS 2015, 27 |
 | 23.06.2015 | 01.01.2016 | § 288 | eingefügt | GS 2015, 27 |
+| 09.05.2017 | 01.01.2018 | § 95<sup>bis</sup> | eingefügt | GS 2017, 21 |
+| 09.05.2017 | 01.01.2018 | § 106<sup>bis</sup> | eingefügt | GS 2017, 21 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -3730,6 +3740,7 @@ GS 90, 185
 | § 95 Abs. 1 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 95 Abs. 2<sup>bis</sup> | 30.06.1999 | 01.01.2001 | eingefügt | - |
 | § 95 Abs. 3 | 21.10.2007 | 01.01.2008 | geändert | - |
+| § 95<sup>bis</sup> | 09.05.2017 | 01.01.2018 | eingefügt | GS 2017, 21 |
 | § 96 Abs. 1 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 96 Abs. 3 | 23.06.2015 | 01.01.2016 | eingefügt | GS 2015, 27 |
 | § 97 | 22.05.2002 | 01.01.2004 | totalrevidiert | - |
@@ -3751,6 +3762,7 @@ GS 90, 185
 | § 104 Abs. 1 | 17.03.2010 | 01.01.2011 | geändert | - |
 | § 104 Abs. 3 | 17.03.2010 | 01.01.2011 | geändert | - |
 | § 105 Abs. 1 | 30.06.1999 | 01.01.2001 | geändert | - |
+| § 106<sup>bis</sup> | 09.05.2017 | 01.01.2018 | eingefügt | GS 2017, 21 |
 | § 107 | 22.05.2002 | 01.01.2004 | totalrevidiert | - |
 | § 107 Abs. 1 | 17.03.2010 | 01.01.2011 | geändert | - |
 | § 107 Abs. 2 | 04.05.2005 | 01.01.2006 | geändert | - |
