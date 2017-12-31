@@ -3,531 +3,520 @@ jurisdiction: "VS"
 number: "550.100"
 title: "Verordnung zum Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.100/versions/1503/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.100/versions/2391/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32187"
 format: "lexwork"
 ---
 
 550.100
 
-Verordnung<br>zum Gesetz über die Kantonspolizei \*
+Verordnung<br>zum Gesetz über die Kantonspolizei
 
-(VKantPol)
+(PolV)
 
-vom 01.10.1986 (Stand 01.01.2017)
+vom 20.12.2017 (Stand 01.01.2018)
 
 Der Staatsrat des Kantons Wallis
 
-eingesehen die Artikel 8 und 29 des Gesetzes über die Kantonspolizei vom 20. Januar 1953;
+eingesehen das Gesetz über die Kantonspolizei vom 11. November 2016 (PolG);
 
-auf Antrag des Departements für Sicherheit und Institutionen,
+eingesehen Artikel 89 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996 (GORBG);
 
-verordnet:
+auf Antrag des Departements für Sicherheit, Institutionen und Sport,
 
-# 1 Aufgabenbereich der Kantonspolizei
+verordnet:[^1]
 
-###### Art. 1 Allgemeiner Auftrag
+# 1 Allgemeine Bestimmungen
 
-<sup>1</sup> Die Aufgaben der Kantonspolizei sind im Gesetz über die Kantonspolizei und in der Strafprozessordnung definiert. \*
+###### Art. 1 Gegenstand
 
-- a) \* …
-- b) \* …
-- c) \* …
-- d) \* …
+<sup>1</sup> Die vorliegende Verordnung bestimmt:
 
-<sup>2</sup> Ausserdem hat sie die Aufgabe: \*
+- a) die allgemeine Organisation der Einheiten der Kantonspolizei, ihre territoriale Einteilung, ihre Bezeichnung und ihre Aufträge;
+- b) die Dienstgradordnung;
+- c) den Bestand an Polizisten;
+- d) die Dauer der Aufbewahrung von Polizeidaten;
+- e) den Status und die Aufnahmebedingungen von Polizisten, Polizeihilfspersonal und Polizeiaspiranten;
+- f) die Pauschalgebühren für präventive Einsätze der Kantonspolizei, für ihre Intervention bei Veranstaltungen oder für Leistungen zugunsten Dritter.
 
-- a) \* im Rahmen des Möglichen allen strafbaren Handlungen vorzubeugen und diese zu verhindern;
-- b) \* nach strafbaren Handlungen und deren Urhebern zu fahnden, die gerichtspolizeilichen Aufgaben zu erfüllen und die Gefangenen zu eskortieren;
-- c) \* die Einsatzkräfte und -mittel im Rahmen ihres Grundauftrags und der Sofortmassnahmen zu organisieren und zu koordinieren.
+###### Art. 2 Allgemeine Organisation
 
-<sup>3</sup> Jeder Angehörige der Kantonspolizei kann sowohl für die eine als auch für die andere dieser Aufgaben herangezogen werden. \*
+<sup>1</sup> Die Kantonspolizei bildet ein einziges Korps, das militärisch organisiert ist und durch einen Kommandanten geführt wird. Sie umfasst:
 
-###### Art. 2 Besondere Aufgaben
+- a) zwei operative Einheiten: die Gendarmerie und die Kriminalpolizei;
+- b) fünf Unterstützungseinheiten: die Einheiten Leitung und Controlling, Kommunikation und Prävention, Planung, Verwaltung und Rechtsangelegenheiten und Logistik.
 
-<sup>1</sup> Die Kantonspolizei wacht über die Einhaltung der bestehenden Gesetze und sorgt nötigenfalls für deren Ausführung, wenn ihre Mitwirkung durch Gesetz ausdrücklich vorgeschrieben ist.
+<sup>2</sup> Jede Einheit wird von einem Stabsoffizier geführt.
 
-<sup>2</sup> Sie wirkt mit bei der Vollstreckung rechtskräftiger Entscheide und Urteile.
+<sup>3</sup> Der Kommandant und die Stabsoffiziere bilden das Kommando.
 
-###### Art. 3 \* Zusammenarbeit mit der Gemeindepolizei
+<sup>4</sup> Die Einheiten arbeiten zusammen und unterstützen sich gegenseitig.
 
-<sup>1</sup> Die Kantonspolizei und die Gemeindepolizei unterstützen sich gegenseitig bei der Aufrechterhaltung der öffentlichen Ordnung.
+###### Art. 3 Allgemeine Aufträge
 
-<sup>2</sup> Unter Vorbehalt gegenteiliger gesetzlicher Bestimmungen kann die Kantonspolizei einen Teil ihrer Aufgaben durch Vereinbarung der Gemeindepolizei übertragen.
+<sup>1</sup> Die Aufträge der Kantonspolizei sind im Gesetz über die Kantonspolizei definiert.
 
-<sup>3</sup> …
+<sup>2</sup> Jeder Angehörige der Kantonspolizei kann sowohl für den einen als auch für den anderen dieser Aufträge herangezogen werden.
 
-<sup>4</sup> …
+# 2 Allgemeine Organisation der Einheiten der Kantonspolizei, Bezeichnung und Aufträge
 
-# 2 Organisation
+## 2.1 Operative Einheiten
 
-###### Art. 4 Organisatorische Gliederung
-
-<sup>1</sup> Die Kantonspolizei bildet ein einziges Korps, bestehend aus der Gendarmerie, der Kriminalpolizei und den Stabsdiensten. \*
-
-<sup>2</sup> Die Gendarmerie erhält die Ordnung aufrecht, sorgt für die öffentliche Sicherheit und Ruhe, verhütet und verhindert nach Möglichkeit strafbare Handlungen, überwacht Personen und Fahrzeuge auf öffentlichen Strassen, steht den Strassenbenützern bei und nimmt bei Unfällen den Tatbestand auf und führt die in ihrer Kompetenz liegenden gerichtspolizeilichen Ermittlungen durch. \*
-
-<sup>3</sup> Die Kriminalpolizei forscht nach strafbaren Handlungen, sammelt Indizien und Beweise, ermittelt die Identität der Täter, fahndet nach diesen und hält diese zur Verfügung der Justizbehörden.
-
-<sup>4</sup> Die Stabsdienste gewährleisten namentlich die administrative und finanzielle Verwaltung, die Informatik, die Telekommunikation, die Rekrutierung, die Ausbildung, die Information und die Einsatzplanung und beschaffen dem Kommandanten die für die Führung erforderlichen Unterlagen. \*
-
-<sup>5</sup> … \*
-
-<sup>6</sup> … \*
-
-<sup>7</sup> … \*
-
-###### Art. 5 \* Gendarmerie
+###### Art. 4 Gendarmerie a) Organisation
 
 <sup>1</sup> Die Gendarmerie umfasst:
 
-- a) drei Regionaleinheiten, nämlich:
-  -  Kreis I, umfassend die Bezirke des Oberwallis,
-  -  Kreis II, umfassend die Bezirke des Mittelwallis,
-  -  Kreis III, umfassend die Bezirke des Unterwallis;
-- b) spezialisierte Einheiten, namentlich:
-  -  die Abteilung Intervention, bestehend aus der Gruppe Intervention und der Gruppe Vermisstensuche.
+- a) drei regionale Kreise, und zwar das Oberwallis, das Mittelwallis und das Unterwallis;
+- b) spezialisierte Abteilungen, und zwar:
+  -  die Abteilung Spezialeinheiten,
+  -  die Abteilung Verkehr.
 
-<sup>2</sup> Jeder Kreis umfasst Territorialbasen A in Brig und Visp für den Kreis I, in Siders und Sitten für den Kreis II und in Martinach und Monthey für den Kreis III.
+###### Art. 5 b) Regionale Kreise
 
-<sup>3</sup> Ausserdem umfasst jeder Kreis Territorialbasen B und dezentralisierte Posten, deren Zahl, Wichtigkeit und Standort nach den Erfordernissen des Dienstes festgelegt werden.
+<sup>1</sup> Jeder regionale Kreis umfasst:
 
-<sup>4</sup> Die Territorialbasis A verfügt über eine Pikett- und Interventionsreserve mit verstärktem Bestand für den Kreis und bietet einen regelmässigen Schalterdienst. Die Territorialbasis B interveniert im Bereich ihres Sektors, leistet in der Regel keinen Pikettdienst und bietet einen beschränkten Schalterdienst. Der Posten interveniert in seinem Sektor und bietet keinen Schalterdienst, ausser bei temporär anerkanntem Bedarf.
+- a) eine mobile Einheit, die hauptsächlich die Polizeipräsenz und die 24 Stunden-Interventionsbereitschaft in allen Sektoren des Kreises einschliesslich der Nationalstrassen übernimmt;
+- b) die territorialen Basen A, die territorialen Basen B und die Posten, die hauptsächlich die Aufgaben der bürgernahen Polizei und der Verwaltungspolizei übernehmen und die Tatbestände aufnehmen und die Ermittlungen durchführen, die in ihre Zuständigkeit fallen. Die territorialen Basen A bieten einen regelmässigen Schalterdienst. Die territorialen Basen B und die Posten bieten einen eingeschränkten Schalterdienst;
+- c) ein Führungsbüro des Kreises, das die Planung, die operative Koordination sowie die Verwaltungsaufsicht des Kreises gewährleistet.
 
-<sup>5</sup> Die mobile Einheit stellt die Interventionsbereitschaft in allen Sektoren eines Kreises, inklusive Nationalstrasse, sicher. Die verschiedenen Gruppen verteilen sich, grundsätzlich, auf die Territorialbasen A.
+###### Art. 6 c) Abteilung Spezialeinheiten
 
-<sup>6</sup> Der Chef des Kreises Gendarmerie versieht seinen Dienst in der einen und anderen Territorialbasis A seines Kreises, entsprechend den Erfordernissen des Dienstes.
+<sup>1</sup> Die Abteilung Spezialeinheiten umfasst:
 
-###### Art. 6 \* Kriminalpolizei
+- a) eine Interventionsgruppe;
+- b) eine Hundegruppe;
+- c) eine Gruppe Rückschaffungen;
+
+<sup>2</sup> Die Abteilung Spezialeinheiten unterstützt die operativen Einheiten bei gefährlichen Einsätzen. Sie koordiniert ausserdem die Rückschaffungen von Migranten.
+
+###### Art. 7 d) Abteilung Verkehr
+
+<sup>1</sup> Die Abteilung Verkehr umfasst:
+
+- a) technische Gruppen;
+- b) eine Gruppe, die für das Kompetenzzentrum für Schwerverkehr zuständig ist;
+- c) eine Gruppe für Verkehrsprävention;
+- d) eine Gruppe, die für das Verkehrsbüro zuständig ist.
+
+<sup>2</sup> Die Abteilung Verkehr unterstützt die Gendarmeriekreise bei speziellen und technischen Kontrollen im Strassenverkehr. Sie koordiniert ausserdem die Tätigkeiten rund um die Verkehrserziehung und -prävention und leitet die Verwaltungsaufgaben insbesondere in Zusammenhang mit der Aufnahme von Unfällen und Verkehrsübertretungen.
+
+###### Art. 8 Kriminalpolizei a) Organisation
 
 <sup>1</sup> Die Kriminalpolizei umfasst:
 
-- a) drei Regionaleinheiten, nämlich:
-  -  Kreis I für die Bezirke des Oberwallis in Visp,
-  -  Kreis II für die Bezirke des Mittelwallis in Sitten,
-  -  Kreis III für die Bezirke des Unterwallis in Saint-Maurice;
-- b) spezialisierte Einheiten, namentlich:
-  -  die kriminaltechnische Abteilung, bestehend aus der Gruppe Identifikation und der Gruppe Koordination,
-  -  Die Abteilung Wirtschaftsdelikte, welche namentlich die Bereiche Wirtschaftskriminalität und Geldwäscherei abdeckt,
-  -  die Abteilung Betäubungsmittel, welche in erster Linie mit der Repression des unerlaubten Betäubungsmittelhandels beauftragt ist,
-  -  die Abteilung Observation, welche Auskünfte im Bereich der gerichtlichen Polizei beschafft,
-  -  die Gruppe Spezialermittlung, welche Aufträge der Bundesanwaltschaft ausführt.
+- a) drei regionale Kreise, und zwar das Oberwallis, das Mittelwallis und das Unterwallis;
+- b) Spezialabteilungen, und zwar:
+  -  die kriminaltechnische Abteilung,
+  -  die Abteilung Wirtschaftsdelikte,
+  -  die Abteilung Betäubungsmittel,
+  -  die Abteilung für operative Unterstützung,
+  -  die Abteilung für Jugend und Sitte,
+  -  die Abteilung für Auskünfte, Analyse und Dokumentation.
 
-###### Art. 7 \* Stabsdienste
+###### Art. 9 b) Regionale Kreise
 
-<sup>1</sup> Die Stabsdienste umfassen spezialisierte Einheiten, namentlich:
+<sup>1</sup> Jeder regionale Kreis beugt Straftaten vor, ermittelt diese und führt Ermittlungen durch. Er sammelt Indizien und Beweise, sucht die Täter, ermittelt deren Identität und stellt diese Informationen der Justiz zur Verfügung.
 
-- a) \* die Einsatzzentrale und den Krisenstab der Kantonspolizei;
-- b) die Abteilung Ausbildung und Prävention;
-- c) die Abteilung Verwaltung;
-- d) die Abteilung Technik/Intendanz/Material;
-- e) die Abteilung Informatik und Dokumentation;
-- f) die Abteilung Information.
+<sup>2</sup> Im Rahmen seiner Zuständigkeiten koordiniert der Kreis die Ermittlungen, die in seinem Gebiet durchgeführt werden.
 
-###### Art. 8 \* Gerichtspolizeiliche Koordination
+###### Art. 10 c) Kriminaltechnische Abteilung
 
-<sup>1</sup> Die gerichtspolizeiliche Koordination obliegt der Gruppe Koordination der kriminaltechnischen Abteilung, welche Informationen sammelt, auswertet und an die Kreise und spezialisierten Einheiten verbreitet.
+<sup>1</sup> Die kriminaltechnische Abteilung ermittelt Spuren und Indizien an den Tatorten und wertet diese aus. Sie identifiziert lebende und tote Personen.
 
-<sup>2</sup> Die Kreischefs der Kriminalpolizei und der Gendarmerie erstellen eine Synthese über die Ermittlungen und Operationen im Kampf gegen die Kriminalität in ihrem Sektor und informieren hierüber die Gruppe Koordination.
+###### Art. 11 d) Abteilung Wirtschaftsdelikte
 
-###### Art. 9 \* …
+<sup>1</sup> Die Abteilung Wirtschaftsdelikte führt wichtige umfassende Ermittlungen im Bereich Wirtschaftskriminalität durch.
 
-###### Art. 10 Zuständigkeitsbereich
+<sup>2</sup> Bei Geldwäsche und organisierter Kriminalität ergreift und koordiniert sie Massnahmen in den einzelnen Regionen des Kantons.
 
-<sup>1</sup> Unter Vorbehalt gegenteiliger gesetzlicher Bestimmungen ist der Staatsrat in bezug auf das Polizeiwesen mit einer Generalvollmacht ausgestattet; er erlasst die zur Anwendung der vorliegenden Verordnung notwendigen Verfügungen und fasst auf Antrag des Departementsvorstehers Beschluss über:
+###### Art. 12 e) Abteilung Betäubungsmittel
 
-- a) die Genehmigung des Dienstreglements, das die Organisation näher umschreibt;
-- b) die der Kantonspolizei übertragenen Aufgaben;
-- c) die Schaffung spezialisierter Einheiten und Polizeiposten, insofern sie nicht schon durch diese Verordnung beschlossen werden;
-- d) die Bewaffnung und Ausrüstung;
-- e) die Ausbildung, die Ernennungen, den Aufstieg und die Beförderungen;
-- f) die Höhe der an die Mitglieder der Kantonspolizei zu entrichtenden Entschädigungen;
-- g) die Kosten und Gebühren für Polizeieins atze;
-- h) die Vereinbarungen mit den Gemeinden betreffend Zusammenarbeit.
+<sup>1</sup> Die Abteilung Betäubungsmittel führt in erster Linie Ermittlungen bezüglich Betäubungsmittel-handel durch.
 
-<sup>2</sup> In Verwaltungsangelegenheiten untersteht die Kantonspolizei dem Departementsvorsteher.
+<sup>2</sup> Sie kontrolliert regelmässig die von Betäubungsmittelkonsumenten aufgesuchten Orte und betreibt insbesondere zusammen mit den Suchthilfeeinrichtungen Prävention.
 
-<sup>3</sup> In gerichtspolizeilichen Angelegenheiten untersteht die Kantonspolizei der Verfahrensleitung. Ist ein Mitglied der Kantonspolizei in ein Strafverfahren verwickelt, bestimmt der Oberstaatsanwalt die polizeilichen Sachbearbeiter. \*
+###### Art. 13 f) Abteilung für operative Unterstützung
 
-<sup>4</sup> Der Kommandant ist mit der Leitung, der Organisation und der Überwachung der gesamten Kantonspolizei im Rahmen der beschlossenen Strukturen betraut.
+<sup>1</sup> Die Abteilung für operative Unterstützung umfasst:
 
-###### Art. 11 Kommando
+- a) eine Gruppe Observation;
+- b) eine technische Gruppe.
 
-<sup>1</sup> Dem Kommandanten steht ein Stab von 5 Offizieren zur Seite: der Chef der Gendarmerie, der Chef der Kriminalpolizei, der Chef der Stabsdienste, der Chef Operation, der Stabschef. Ihre Aufgaben sind im Dienstreglement und in dem für jeden Offizier erstellten Pflichtenheft definiert. \*
+<sup>2</sup> Sie unterstützt die Einheiten bei der Suche nach Informationen und bei der gezielten Suche nach Personen sowie beim Einsatz von technischen Mitteln.
 
-<sup>2</sup> Der Kommandant und sein Stab bilden das Kommando der Kantonspolizei.
+###### Art. 14 g) Abteilung für Jugend und Sitte
 
-<sup>3</sup> Die Bereitschaft wird durch einen Offizier sichergestellt: den Dienstoffizier.
+<sup>1</sup> Die Abteilung für Jugend und Sitte behandelt Angelegenheiten bezüglich Jugendstraftaten und stellt die Koordination der Prävention sicher.
 
-<sup>4</sup> Ist der Kommandant abwesend oder verhindert, bestimmt er seinen Stellvertreter.
+<sup>2</sup> Sie übernimmt Sittlichkeitsdelikte und führt Einvernahmen unter Anwendung besonderer Massnahmen gemäss der schweizerischen Strafprozessordnung zum Schutz von Opfern und Kindern durch.
 
-###### Art. 12 Rangordnung
+<sup>3</sup> Sie koordiniert die Aufgaben der Kantonspolizei gemäss der Gesetzgebung über Prostitution und die Ermittlungen bei Menschenhandel.
 
-<sup>1</sup> In der uniformierten Polizei gilt folgende Rangordnung: Hauptmann, Leutnant, Adjutant, Feldweibel, Wachtmeister, Korporal, Gefreiter, Gendarm. \*
+###### Art. 15 h) Abteilung für Auskünfte, Analyse und Dokumentation
 
-<sup>2</sup> In der Kriminalpolizei: Kommissar, Chefinspektor, Hauptinspektor, Inspektor I, Inspektor II, Inspektor III, Kriminalbeamter. \*
+<sup>1</sup> Die Abteilung für Auskünfte, Analyse und Dokumentation umfasst:
 
-<sup>3</sup> Der Kreis und die spezialisierte Einheit werden je nach Verantwortlichkeiten und Anforderungen der Funktion von einem Leutnant oder einem Adjutanten bzw. von einem Chefinspektor oder Hauptinspektor geleitet. Aufgrund gleicher Kriterien werden die Territorialbasen und die Gruppen von einem Feldweibel oder Wachtmeister bzw. von einem Hauptinspektor oder Inspektor I geleitet. \*
+- a) eine Gruppe Spezialermittlungen und Gewaltbekämpfung bei Sportveranstaltungen;
+- b) eine Gruppe Koordination und Dokumentation;
+- c) eine Gruppe Digitale Ermittlungen.
 
-<sup>4</sup> Vorbehalten bleibt die Anstellung von Verwaltungsbeamten und wissenschaftlichen Mitarbeitern für diese verschiedenen Posten, wenn ein entsprechendes Bedürfnis nachgewiesen ist. \*
+<sup>2</sup> Sie sammelt, verarbeitet und wertet ständig Auskünfte und Statistiken für die operativen Einheiten und das Kommando aus.
 
-###### Art. 13 Bestand
+###### Art. 16 Führungsbüro
 
-<sup>1</sup> Der Bestand der Kantonspolizei wird durch den Staatsrat bestimmt. Er beläuft sich maximal auf einen Polizeibeamten für 650 Einwohner. \*
+<sup>1</sup> Die operativen Einheiten verfügen über ein Führungsbüro, das die Chefs der Einheiten im Hinblick auf die strategische und operative Verwaltung und bei der Planung der Einheit direkt unterstützt.
 
-<sup>2</sup> Die Personalbeschaffung erfolgt gemäss den im Budget verfügbaren Mitteln. \*
+<sup>2</sup> Das Führungsbüro wird vom Vertreter des Chefs der Einheit geführt.
 
-<sup>3</sup> Im Bestand des Polizeikorps nicht inbegriffen sind: \*
+###### Art. 17 Zusätzliche operative Strukturen
 
-- a) \* die Verwaltungsbeamten der Polizei, welche aufgrund ihrer Funktion die Mitglieder des Polizeikorps in der Ausübung der Aufgaben, welche keine Polizeiausbildung erfordern, eng und stetig unterstützen;
-- b) \* das Zivilpersonal, welches die Intendanz wahrnimmt.
+<sup>1</sup> Die Kantonspolizei verfügt über zusätzliche operative Strukturen, die im Bedarfsfall vom Kommandanten mobilisiert werden und für die ein Offizier die Verantwortung trägt.
 
-<sup>4</sup> … \*
+###### Art. 18 Pikettdienst
 
-###### Art. 14 Kompetenzübertragung - Dienstweg - Dienstbefehle
+<sup>1</sup> Die operativen Einheiten verfügen über Interventions- und Kommandopiketts, deren Zahl und Organisation vom Kommandanten festgelegt werden.
 
-<sup>1</sup> Ohne gegenteilige Weisung des Kommandanten ist jeder Offizier für alle üblichen seinen Dienstzweig betreffenden Angelegenheiten mit einer Generalvollmacht ausgestattet. Er kann unter Beibehaltung seiner Verantwortlichkeit einen Teil seiner Befugnisse an den Leutnant/Adjutant bzw. Chefinspektor übertragen. \*
+## 2.2 Unterstützungseinheiten
 
-<sup>2</sup> Der Dienstweg ist einzuhalten.
+###### Art. 19 Leitung und Controlling
 
-<sup>3</sup> Der Kommandant arbeitet ein Dienstreglement aus und erlässt die für einen guten Dienstbetrieb nötigen Dienstbefehle.
+<sup>1</sup> Die Einheit Leitung und Controlling unterstützt direkt den Kommandanten insbesondere in den Bereichen Personalwesen, Behandlung von strategischen Dossiers des Polizeikorps und des Controllings der Dienststelle.
 
-# 3 Rekrutierung, Anstellung, Beförderungen und Versetzung der Polizeibeamten
+<sup>2</sup> Der Chef der Einheit fungiert als stellvertretender Kommandant.
 
-###### Art. 15 Rekrutierung
+###### Art. 20 Kommunikation und Prävention
 
-<sup>1</sup> Die Aufnahme in die Polizeilehre und in die Aspirantenschule der Gendarmerie oder der Kriminalpolizei erfolgt aufgrund besonderer Fähigkeiten, die der Beruf erfordert, und aufgrund von Prüfungen.
+<sup>1</sup> Die Einheit Kommunikation und Prävention ist für die interne und externe Kommunikation des Polizeikorps sowie für die Verbrechensprävention zuständig. Sie informiert die Bevölkerung über die Medien und das Internet.
 
-<sup>2</sup> Ein vom Staatsrat erlassenes Reglement legt die Zulassungsbedingungen zu diesen Prüfungen fest und umschreibt die Organisation der Polizeibeamtenlehre und der Aspirantenschulen sowie die Weiterbildung.
+###### Art. 21 Planung
 
-<sup>3</sup> Auf Ersuchen der zuständigen Behörde können Angehörige der Gemeindepolizeikorps an Kursen, die von der Polizei organisiert werden, teilnehmen.
+<sup>1</sup> Die Einheit Planung verwaltet die Einsatzzentrale der Kantonspolizei, die ausserdem als kantonale Warnungs- und Alarmzentrale fungiert, und die dazugehörigen Redundanzen. Sie ist zudem für die Grundausbildung und die Weiterbildung und die Planung einer Krisenverwaltung zuständig.
 
-###### Art. 16 Anstellung - Ernennung - Kündigung
+<sup>2</sup> Der Leiter der Einheit fungiert im Bedarfsfall als Krisenstabschef der Kantonspolizei.
 
-<sup>1</sup> In die Ränge der Kantonspolizei kann aufgenommen werden:
+###### Art. 22 Verwaltung und Rechtsangelegenheiten
 
-- a) wer die Polizeilehre oder eine der in Artikel 15 erwähnten Aspirantenschulen mit Erfolg abgeschlossen hat;
-- b) wer eine als gleichwertig erachtete Ausbildung genossen hat.
+<sup>1</sup> Die Einheit Verwaltung und Rechtsangelegenheiten ist für die Gerichts- und Gesetzesunterlagen, für die Finanzverwaltung, Beschlagnahmungen und die Kanzlei zuständig. Sie verwaltet ausserdem das kantonale Waffenbüro und achtet auf die Anwendung der Gesetzgebung über Sicherheitsunternehmen.
 
-<sup>2</sup> Ausserdem muss die Berufung in die Funktion des Kommandanten, Dienstchefs und Chefs einer Territorial- oder spezialisierten Einheit vorgängig im Amtsblatt ausgeschrieben werden. Vorbehalten bleiben die Versetzungsmöglichkeiten mit einem Mitarbeiter gleichen Ranges. Bei gleicher Fähigkeit wird den Kandidaten aus dem Korps der Vorzug gegeben. \*
+###### Art. 23 Logistik
 
-<sup>3</sup> Ein endgültig ernannter Beamte kann sein Dienstverhältnis mittels sechsmonatiger Kündigungsfrist jederzeit auflösen; der Staatsrat ist für die Verkürzung dieser Frist zuständig. Wird das Dienstverhältnis auf Anfrage des Beamten hin oder aufgrund eines schweren Fehlers seinerseits aufgelöst, bevor die Frist von fünf Jahren abgelaufen ist, sind die vom Kanton bezahlten Kosten für die berufliche Ausbildung in der Höhe eines Betrages von 10'000 Franken zurück zu vergüten, wobei für jedes volle Dienstjahr 2'000 Franken abgezogen wird. \*
+<sup>1</sup> Die Einheit Logistik ist für die materielle, informationstechnologische und technische Unterstützung (Telekommunikation) des Korps, für die Verwaltung der Räumlichkeiten, für die Intendanz, für die Garage und die Wartung der Fahrzeuge zuständig.
 
-<sup>4</sup> Jeder Aspirant, der kündigt oder aus eigenem Verschulden entlassen wird, hat eine durch das Reglement des Staatsrates über die Aspirantenschule festgesetzte Entschädigung zu leisten. \*
+###### Art. 24 Organisation
 
-###### Art. 17 Weiterbildung
+<sup>1</sup> Die Unterstützungseinheiten sind in Abteilungen oder Gruppen eingeteilt.
 
-<sup>1</sup> Die Weiterbildung obliegt der Abteilung Ausbildung und Prävention. Das vom Kommandanten bezeichnete Personal ist gehalten, die von dieser Abteilung oder von anderen Behörden und Institutionen erteilten oder organisierten Kurse zu besuchen. \*
+<sup>2</sup> Sie können über ein Führungsbüro verfügen, das für die Verwaltung, für die Einsätze und für die Planung der Einheit zuständig ist.
 
-###### Art. 18 Beförderung
+###### Art. 25 Pikettdienst
 
-<sup>1</sup> Die Beförderung des Polizeibeamten liegt in der Kompetenz des Staatsrates. Sein Entscheid stützt sich auf:
+<sup>1</sup> Die Unterstützungseinheiten können über Reserve- und Interventionspiketts verfügen, deren Zahl und Organisation vom Kommandanten festgelegt werden.
 
-- a) die Qualität der in der ausgeübten Funktion erbrachten Leistung der Kandidaten; und
-- b) das Ergebnis der von den Kandidaten abgelegten Fähigkeitsprüfungen; und
-- c) \* die Zahl der Dienstjahre, nämlich grundsätzlich frühestens nach:
-  -  drei Jahren für den Grad des Gefreiten oder Inspektors III,
-  -  neun Jahren für den Grad des Korporals oder Inspektors II,
-  -  dreizehn Jahren für den Grad des Wachtmeisters oder Inspektors I.
+## 2.3 Spiel der Kantonspolizei und Ehrendienst
 
-<sup>2</sup> Die Besetzung eines Feldweibel-/Hauptinspektor-, Adjutanten-, Leutnants-, Chefinspektor- und Offizierspostens muss einem strukturellen Bedürfnis entsprechen. \*
+###### Art. 26 Spiel der Kantonspolizei
 
-###### Art. 19 Versetzungen
+<sup>1</sup> Die Kantonspolizei verfügt über ein Spiel, welches sich insbesondere aus Korpsmitgliedern und anderen Mitarbeitern des Staats Wallis zusammensetzt.
 
-<sup>1</sup> Die Dauer der Versetzung auf einen Posten oder der Zuteilung einer Funktion hängt von den Bedürfnissen des Dienstes und von den familiären Verhältnissen des Beamten ab.
+<sup>2</sup> Der Staatsrat ist für die Genehmigung der Proben und der Konzerte des Spiels sowie für die Komiteesitzungen während der Dienstzeit zuständig. Diese Zuständigkeit kann auf den Kommandanten übertragen werden.
 
-<sup>2</sup> Für Versetzungen ist der Kommandant zuständig.
+<sup>3</sup> Der Kommandant regelt die Organisation und die Einsatzmodalitäten über eine Dienstanweisung und spezielle Dienstbefehle.
 
-# 4 Vorgehen
+###### Art. 27 Ehrendienst
 
-###### Art. 20 Grundsätze
+<sup>1</sup> Die Kantonspolizei verfügt über einen Ehrendienst in Paradeuniform, deren Mitglieder aus sämtlichen Einheiten stammen.
 
-<sup>1</sup> Jedes polizeiliche Handeln muss im öffentlichen Interesse liegen und den Grundsätzen der Verhältnismässigkeit entsprechen.
+<sup>2</sup> Der Ehrendienst wird insbesondere bei Beisetzungen von Persönlichkeiten des öffentlichen Lebens und kantonalen Veranstaltungen eigesetzt.
 
-<sup>2</sup> Die Uniform gilt als Ausweis. Polizeibeamte in Zivil legitimieren sich in Ausübung ihres Dienstes mit ihrem Polizeiausweis, es sei denn, ausserordentliche Umstände hindern sie daran.
+<sup>3</sup> Der Kommandant regelt die Organisation, die Einsatzmodalitäten und die einzelnen Entwicklungsphasen über eine Dienstanweisung.
 
-###### Art. 21 Feststellung der Person
+## 2.4 Dienstgrade und Bestand an Polizisten im Korps
 
-<sup>1</sup> Die Polizeibeamten haben das Recht, von allen Personen, die sie in Ausübung ihres Dienstes anhalten, den Nachweis ihrer Identität zu verlangen.
+###### Art. 28 Dienstgrade
 
-<sup>2</sup> Kann die Person diesen Nachweis nicht erbringen und erweist sich eine nähere Überprüfung als notwendig, kann sie zur Identifizierung auf einen Polizeiposten oder ein anderes Polizeibüro geführt werden.
+<sup>1</sup> Der Leiter der Kantonspolizei trägt den Grad des Kommandanten.
 
-<sup>3</sup> Diese Überprüfung hat unverzüglich zu erfolgen. Ist die Identität festgestellt, verlässt die betroffene Person sofort die Räume der Polizei.
+<sup>2</sup> Die Stabsoffiziere tragen den Grad des Oberstleutnants.
 
-###### Art. 22 Massnahmen gegen die Person
+<sup>3</sup> Die anderen Dienstgrade der Kantonspolizei, beziehungsweise der Kriminalpolizei, sind die Folgenden:
 
-<sup>1</sup> Eine beschuldigte Person oder, wenn Gefahr im Verzuge liegt, eines Verbrechens oder Vergehens verdächtigte Person kann Identifizierungsmassnahmen unterzogen werden, wie Fotografieren oder Abnahme der Fingerabdrücke, die geeignet sind, ihre Identität festzustellen oder ihre Schuld nachzuweisen.
+- a) Offiziere: Major, Hauptmann und Leutnant;
+- b) Höher Unteroffiziere: Adjutant, Feldweibel; Hauptinspektor;
+- c) Unteroffiziere: Wachtmeister, Korporal; Hauptinspektor Adjunkt, Inspektor I;
+- d) Agenten: Gefreiter, Gendarm; Inspektor II, Inspektor III;
+- e) Agenten in Ausbildung: Aspiranten.
 
-<sup>2</sup> Das gleiche gilt nötigenfalls und auf Entscheid eines Polizeioffiziers für Personen, deren Identität zweifelhaft ist und nicht anders festgestellt werden kann, insbesondere wenn die Person verdächtigt wird, falsche Angaben zu machen.
+<sup>4</sup> Die Stellvertreter der Chefs der operativen Einheiten tragen den Grad des Majors.
 
-<sup>3</sup> Das fotografische, daktyloskopische und andere gesammelte Material wird gemäss Gesetz über die Akten der gerichtlichen Polizei vernichtet.
+<sup>5</sup> Die Kreise und die Spezialabteilungen der operativen Einheiten werden von einem Hauptmann geleitet, dessen Stellvertreter ein Leutnant ist.
 
-###### Art. 23 Durchsuchung von Fahrzeugen und Behältnissen
+<sup>6</sup> Der Stabsoffizier, der für eine Unterstützungseinheit zuständig ist, ernennt seinen Stellvertreter unter seinen Untergebenen. Die Chefs der Abteilungen der Unterstützungseinheiten tragen den Dienstgrad des Hauptmannes.
 
-<sup>1</sup> Liegt Gefahr im Verzuge, können Polizeibeamte Fahrzeuge und Behältnisse durchsuchen, wenn der Verdacht besteht, dass diese Gegenstände enthalten, die von Straftaten herrühren oder zu deren Begehung dienten oder dienen könnten.
+###### Art. 29 Bestand an Polizisten im Korps
 
-###### Art. 24 Personendurchsuchung
+<sup>1</sup> Der Bestand an Polizisten im Korps wird durch den Staatsrat bestimmt. Er beläuft sich maximal auf einen Polizisten für 650 Einwohner.
 
-<sup>1</sup> Jeder Polizeibeamte kann aus Gründen der Sicherheit Personen gemäss den Bestimmungen der Schweizerischen Strafprozessordnung durchsuchen, die: \*
+<sup>2</sup> Die Personalanstellung erfolgt gemäss den im Budget verfügbaren Mitteln.
 
-- a) \* zwecks Vorführung vor die Verfahrensleitung verhaftet oder festgenommen worden sind;
-- b) \* verdächtigt werden, ein Verbrechen oder Vergehen begangen zu haben und noch im Besitze des Diebesgutes oder der Tatwerkzeuge zu sein;
-- c) verdächtigt werden, Waffen auf sich zu tragen;
-- d) zur Personenfeststellung zurückgehalten werden zwecks näherer Überprüfung.
+# 3 Aufbewahrung von Polizeidaten
 
-<sup>2</sup> Bewusstlose, sich in einer Notlage befindende, verstorbene und, wenn Gefahr im Verzuge liegt, alle andern Personen können zur Abklärung durchsucht werden.
+###### Art. 30 Grundsatz
 
-<sup>3</sup> Erweist sich eine Durchsuchung als notwendig, ist diese den Umständen angepasst und so schonend wie möglich durchzuführen. Die Durchsuchung der Person muss durch Polizeibeamte des gleichen Geschlechts vorgenommen werden, es sei denn, die unmittelbare Sicherheit zwinge zu sofortigem Handeln.
+<sup>1</sup> Die von der Kantonspolizei bei der Erfüllung ihrer Aufgaben gesammelten Daten werden für die erneute Nutzung für polizeiliche Zwecke aufbewahrt.
 
-###### Art. 25 Verhaftung
+###### Art. 31 Aufbewahrungsfrist
 
-<sup>1</sup> Ausser bei Ertappen auf frischer Tat eröffnet der Polizeibeamte dem Betroffenen bei dessen Verhaftung den Haftbefehl.
+<sup>1</sup> Die Aufbewahrungsfrist für Daten:
 
-<sup>2</sup> Ist der Polizeibeamte nicht im Besitze des Haftbefehls, gibt er dem Betroffenen den Grund seiner Verhaftung bekannt.
+- a) der gerichtlichen Polizei ist durch die Gesetzgebung über die Akten der gerichtlichen Polizei geregelt;
+- b) der Verkehrspolizei oder der Verwaltungspolizei ist auf 7 Jahre festgesetzt;
+- c) der öffentlichen Sicherheit ist auf 10 Jahre festgesetzt.
 
-###### Art. 25a \* …
+<sup>2</sup> Die Daten bezüglich des Verschwindens einer Person werden solange aufbewahrt, bis die verschwundene Person gefunden wurde. Diese Frist darf 50 Jahre jedoch nicht überschreiten.
 
-###### Art. 25b \* …
+<sup>3</sup> Die durch das Bundesrecht festgesetzten Aufbewahrungsfristen bleiben vorbehalten.
 
-###### Art. 25c \* …
+<sup>4</sup> Enthalten Dateien Daten unterschiedlicher Art, gilt die längste Aufbewahrungsfrist.
 
-# 5 Dienstverhältnis der Mitglieder der Kantonspolizei
+###### Art. 32 Verlängerung
 
-###### Art. 26 Grundsatz
+<sup>1</sup> Nach Ablauf der Aufbewahrungsfrist kann der Kommandant anhand der Umstände des jeweiligen Einzelfalls die Verlängerung der Aufbewahrung verfallener Daten für eine von ihm festgesetzte Dauer anordnen. Dabei darf die durch das Gesetz vorgegebene Höchstfrist jedoch nicht überschritten werden.
 
-<sup>1</sup> Unter Vorbehalt des Gesetzes über die Kantonspolizei, der vorliegenden Verordnung sowie der speziellen Bestimmungen und in Anwendung von Artikel 8 des vorerwähnten Gesetzes, ist die Gesetzgebung betreffend das Dienstverhältnis der Beamten und Angestellten des Staates Wallis auf die Mitglieder der Kantonspolizei, die Aspiranten und die Lehrlinge anwendbar. \*
+<sup>2</sup> Die Verlängerung ist namentlich zulässig:
 
-<sup>2</sup> Das Dienstverhältnis der Lehrlinge wird überdies durch verbindliche eidgenössische und kantonale Vorschriften geregelt.
+- a) wenn die Aufbewahrung verfallener Daten für die Verhütung oder die Verfolgung von schweren Straftatbeständen weiterhin notwendig ist;
+- b) wenn die Aufbewahrung durch besondere, unter anderem wissenschaftliche, didaktische oder statistische Gründe gerechtfertigt ist.
 
-###### Art. 27 Verhalten ausser Dienst
+# 4 Status der Mitglieder der Kantonspolizei
 
-<sup>1</sup> Das Verhalten der Mitglieder der Kantonspolizei muss immer mit ihrer Stellung vereinbar sein.
+## 4.1 Polizisten
 
-<sup>2</sup> Sie melden alle Vorkommnisse, die Verwaltungs- oder Gerichtsbehörden interessieren könnten; nötigenfalls schreiten sie sofort ein.
+###### Art. 33 Anstellungsbedingungen
 
-###### Art. 28 Zurechtweisungen
+<sup>1</sup> Um als Polizist angestellt zu werden, muss man:
 
-<sup>1</sup> Zurechtweisungen in Form eines mündlichen oder schriftlichen Verweises liegen in der Kompetenz des Kommandanten. Die Disziplinarkommission befasst sich nicht damit.
+- a) Schweizerbürger sein;
+- b) ohne Vorstrafen sein und einen ausgezeichneten Leumund geniessen;
+- c) in guter körperlicher und gesundheitlicher Verfassung sein;
+- d) eine anerkannte akademische, berufliche oder militärische Ausbildung absolviert haben;
+- e) Inhaber eines eidgenössischen Fähigkeitszeugnisses oder einer gleichwertigen Bescheinigung sein;
+- f) darf weder Gegenstand eines Schuldbetreibungs- oder Konkursverfahrens noch Gegenstand eines Verlustscheins sein.
 
-<sup>2</sup> Gegen die Verfügung kann beim Staatsrat Beschwerde eingereicht werden.
+<sup>2</sup> Die Anstellungsbehörde entscheidet über jeden Einzelfall.
 
-###### Art. 29 Wohnort
+###### Art. 34 Zuteilung und Versetzung
 
-<sup>1</sup> Ausser beim Vorliegen ausserordentlicher Umstände müssen die Mitglieder der Kantonspolizei ihren Wohnsitz so wählen, dass sie innert einer der jeweiligen Funktion entsprechenden und vom Kommandanten vorgeschriebenen Zeit ihren üblichen Arbeitsort erreichen.
+<sup>1</sup> Die Zuteilungen und Versetzungen liegen in der Zuständigkeit des Kommandanten und erfüllen die Dienstanforderungen.
 
-<sup>2</sup> Erfordert es der Dienstbetrieb, können sie gehalten werden, Dienstwohnungen zu beziehen.
+<sup>2</sup> Bei der Zuteilung oder der Versetzung kann die familiäre Situation des Betreffenden berücksichtigt werden.
 
-###### Art. 30 Arbeitszeit, Urlaub und Ferien
+###### Art. 35 Aufstieg und Beförderung
 
-<sup>1</sup> Die Mitglieder der Kantonspolizei sind verpflichtet, die Überstunden zu leisten, die ein reibungsloser Dienstbetrieb erfordert.
+<sup>1</sup> Der Aufstieg fällt in die Zuständigkeit des Departementschefs und erfolgt unter Berücksichtigung:
 
-<sup>2</sup> Sie haben Anrecht auf mindestens einen freien Sonntag pro Monat.
+- a) der Dienstanforderungen;
+- b) des Ergebnisses einer Eignungsprüfung;
+- c) der Dienstjahre.
 
-<sup>3</sup> Erfordern es die Umstände, kann der Kommandant ausnahmsweise und vorübergehend eine Urlaubs- und Feriensperre verhängen.
+<sup>2</sup> Kann in Anspruch genommen werden für den Dienstgrad:
 
-###### Art. 31 Rechtsbeistand
+- a) des Gefreiten oder des Inspektors II, sofern der Agent mindestens drei vollendete Dienstjahre vorweisen kann;
+- b) des Korporals oder des Inspektors I, sofern der Agent mindestens neun vollendete Dienstjahre vorweisen kann;
+- c) des Wachtmeisters oder des stellvertretenden Hauptinspektors, sofern der Agent mindestens dreizehn vollendete Dienstjahre vorweisen kann.
 
-<sup>1</sup> Wird ein Mitglied der Kantonspolizei wegen einer in Ausübung des Dienstes erfolgten Handlung in ein Zivil-, Straf- oder Verwaltungsverfahren verwickelt, garantiert ihm der Staat in der Regel den Beistand eines Rechtsanwaltes.
+<sup>3</sup> Die Beförderung oder die Versetzung in den Grad eines Stabsoffiziers, eines Offiziers oder eines höheren Unteroffiziers muss den strukturellen Anforderungen entsprechen, erfolgt über eine interne oder externe Ausschreibung und geht aus den Bestimmungen der Gesetzgebung über das Staatspersonal hervor.
 
-###### Art. 32 Bewaffnung, Ausrüstung und Bekleidung
+###### Art. 36 Schiessen, persönliche Sicherheit und körperliche Verfassung
 
-<sup>1</sup> Die Mitglieder der Kantonspolizei werden auf Kosten des Staates bewaffnet, ausgerüstet und bekleidet (Uniformen). Im Falle einer Demission, Entlassung oder Versetzung in den Ruhestand sind sie zur Rückerstattung verpflichtet. \*
+<sup>1</sup> Die Polizisten müssen jederzeit dazu in der Lage sein, ihren Auftrag auszuführen. Daher müssen sie in guter körperlicher Verfassung sein.
 
-<sup>2</sup> Die Bekleidung wird periodisch erneuert. Der Bedarf muss begründet werden und wird überprüft.
+<sup>2</sup> Der Kommandant schreibt über Dienstanweisungen und -befehle Pflichttrainings vor, insbesondere in den Bereichen Schiessen, persönliche Sicherheit und Sport.
 
-<sup>3</sup> … \*
+###### Art. 37 Ausrüstung
 
-###### Art. 33 Versicherungen
+<sup>1</sup> Je nach Aufgabe und Zuteilung können die Polizisten dazu verpflichtet werden, eine Uniform und Dienstabzeichen zu tragen.
 
-<sup>1</sup> Der Staat versichert die Mitglieder der Kantonspolizei gegen Betriebs- und Nichtbetriebsunfälle.
+<sup>2</sup> Im Dienst sind die Polizisten bewaffnet.
 
-<sup>2</sup> Er versichert auch die Personen gegen Unfall und die Folgen der Haftpflicht, die der Polizei Hilfe leisten.
+<sup>3</sup> Sie werden auf Kosten des Staates gemäss den Richtlinien des Kommandanten ausgerüstet. Sie sind dazu verpflichtet, die Ausrüstung bei Kündigung, Entlassung oder Pensionierung zurückzugeben. Der Departementschef ist dafür zuständig, auf Vormeinung des Kommandanten über den Rückkauf eines Teils der Ausrüstung zu entscheiden.
 
-<sup>3</sup> … \*
+<sup>4</sup> Der Kommandant händigt den Polizisten eine Polizeikarte aus.
 
-# 6 Schluss- und Übergangsbestimmungen
+###### Art. 38 Interventionspflicht
 
-###### Art. 34 Aufhebung, Abänderungen und Anpassungen bisherigen Rechts
+<sup>1</sup> Bei Notfällen, Ertappen auf frischer Tat oder bei Gefahr im Verzug sind die Polizisten dazu verpflichtet, auch ausserhalb ihrer Arbeitszeiten einzugreifen oder aufgrund der Gefahr Straftaten zu melden.
 
-<sup>1</sup> Alle dieser Verordnung widersprechenden Bestimmungen sind aufgehoben, namentlich das Ausführungsreglement vom 4. Juni 1969 zum Gesetz über die Kantonspolizei.
+<sup>2</sup> In diesem Fall gelten sie als im Dienst befindlich.
 
-<sup>2</sup> Abgeändert und angepasst werden namentlich folgende Bestimmungen:
+###### Art. 39 Wohnort
 
-- a) \* …
-- b) der Artikel 7 des Beschlusses betreffend die Erhebung der Hundetaxe vom 13. Dezember 1976;
-- c) der Artikel 3 der Vollziehungsverordnung zum Gesetz betreffend das Reklamewesen vom 21. Januar 1930;
-- d) der Artikel 18 des Ausführungsreglements vom 21. April 1954 zum Stempelgesetz vom 1. November 1953;
-- e) der Artikel 27 des Vollziehungsreglements vom 13. Mai 1937 zum Gesetz vom 11. November 1926 zur Vollziehung des Bundesgesetzes vom 8. Juni 1923 betreffend die Lotterien und gewerbsmässigen Wetten;
-- f) Gegenstandslos durch die Aufhebung des Gesetzes betreffend die kinematographischen Vorstellungen;
-- g) Gegenstandslos durch die Aufhebung des Gesetzes betreffend die Übertragungen von Polizeivorschriften;
-- h) der Artikel 6 Absatz 1 des Beschlusses über den Schutz wildwachsender Pflanzen vom 3. April 1936;
-- i) der Artikel 3 des Beschlusses betreffend den Schutz der Landschaft der Borgne vom 25. April 1984;
-- j) der Artikel 3 des Beschlusses für den Schutz der paläontologischen Landschaft von Vieux-Emosson vom 9. November 1983;
-- k) der Artikel 9 Absatz 1 der Verordnung betreffend den Bau und den Betrieb der nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte vom 5. Februar 1958.
+<sup>1</sup> Die Polizisten müssen im Kanton Wallis wohnen, es sei denn es liegen aussergewöhnliche Umstände vor und die Polizisten können innerhalb einer vom Kommandanten vorgegebenen Zeit ihren Arbeitsplatz erreichen.
 
-###### Art. 35 Übergangsbestimmung
+<sup>2</sup> Je nach den Bedürfnissen des Dienstes und seiner Funktion können sie dazu verpflichtet werden, ihren Wohnsitz in einem festgelegten Sektor zu wählen.
 
-<sup>1</sup> Die unter den Bezeichnungen "Polizeimasse" und "Sterbekasse" bestehenden Guthaben werden den Anspruchsberechtigten überwiesen und dem Privatrecht unterstellt.
+###### Art. 40 Militärdienst
 
-###### Art. 36 Erworbene Rechte
+<sup>1</sup> Die Polizisten sind gemäss dem Bundesgesetz über die Armee und die Militärverwaltung von der Militärdienstpflicht befreit. Sie können daher keinen Anspruch auf eine Beförderungsausbildung (Unteroffizier Offizier) geltend machen.
 
-<sup>1</sup> Die materielle Stellung und der Grad der derzeitigen Mitglieder der Kantonspolizei werden durch das Inkrafttreten der vorliegenden Verordnung nicht verändert.
+<sup>2</sup> Zuteilungen in spezielle Militäreinheiten bleiben vorbehalten. Der Kommandant ist dafür zuständig, über Ausnahmen zu entscheiden.
 
-###### Art. 37 Inkrafttreten
+###### Art. 41 Entschädigungsleistung bei Beendigung des Dienstverhältnisses
 
-<sup>1</sup> Der Staatsrat überwacht die Anwendung dieser Verordnung und bestimmt deren Inkrafttreten.
+<sup>1</sup> Jeder Polizist, der vor dem erfüllten fünften Dienstjahr kündigt oder aus eigener Schuld entlassen wird, hat dem Staat als Entgelt für die Beteiligung an den vom Kanton übernommenen Ausbildungskosten in der Regel eine Entschädigung in Höhe von 50'000 Franken zu entrichten. Dieser Betrag wird proportional zu den geleisteten Dienstjahren reduziert.
 
-CSW RO/AGS 1987 f 211, 116 | d 215, 119
+###### Art. 42 Urlaub, Ferien und Überstunden
+
+<sup>1</sup> Wenn aussergewöhnliche Umstände es erfordern, kann der Kommandant den Bezug von Ferien und Freitagen für eine begrenzte Zeit untersagen. Er kann zudem Ferien vorschreiben, sie verschieben oder sogar die Rückkehr der Polizisten aus ihren Ferien anordnen. In diesen Fällen übernimmt der Staat die den Polizisten gegebenenfalls entstandenen Kosten.
+
+<sup>2</sup> Die Polizisten sind verpflichtet, Überstunden zu leisten, wenn die Anforderungen des Dienstes dies erfordern.
+
+###### Art. 43 Verhalten
+
+<sup>1</sup> Die Polizisten vermeiden - auch ausserhalb des Dienstes - jegliches Verhalten, das ihrer Stellung schadet.
+
+###### Art. 44 Disziplinarverfahren bei einem Verweis
+
+<sup>1</sup> Bei einem Disziplinarverfahren mit schriftlichem Verweis gelten die Bestimmungen des Gesetzes über das Personal des Staates Wallis.
+
+## 4.2 Polizeihilfspersonal
+
+###### Art. 45 Begriffsbestimmung
+
+<sup>1</sup> Zum Polizeihilfspersonal gehören:
+
+- a) die zivilen Mitarbeiter;
+- b) die öffentlichen Sicherheitsassistenten.
+
+<sup>2</sup> Sie können aufgefordert werden, einen Eid abzulegen.
+
+###### Art. 46 Anstellungsbedingungen
+
+<sup>1</sup> Um als Polizeihilfskraft angestellt zu werden, muss man:
+
+- a) volljährig sein;
+- b) ohne Vorstrafen sein und einen ausgezeichneten Leumund geniessen;
+- c) und darf weder Gegenstand eines Schuldbetreibungs- oder Konkursverfahrens noch Gegenstand eines Verlustscheins sein.
+
+<sup>2</sup> Die erforderliche berufliche Ausbildung hängt von dem vom Korps zugewiesenen Auftrag ab.
+
+###### Art. 47 Zivile Mitarbeiter
+
+<sup>1</sup> Bei vereidigten zivilen Mitarbeitern handelt es sich namentlich um Finanzanalytiker, strafrechtliche Ermittlungsspezialisten, technische Mitarbeiter des Kompetenzzentrums für Schwerverkehr und Mediensprecher.
+
+<sup>2</sup> Die zivilen Mitarbeiter, die das Polizeikorps unterstützen, insbesondere das Verwaltungspersonal, die Angestellten der Polizeigarage und der Intendanz sowie das Abwartspersonal sind nicht vereidigt.
+
+###### Art. 48 Öffentliche Sicherheitsassistent a) Anstellungsbedingungen
+
+<sup>1</sup> Um als öffentlicher Sicherheitsassistent angestellt zu werden, muss man:
+
+- a) die Anstellungsbedingungen für das Polizeihilfspersonal erfüllen;
+- b) in bester körperlicher und gesundheitlicher Verfassung sein;
+- c) in Besitz eines Führerausweises der für die Funktion notwendigen Kategorien sein;
+- d) Inhaber eines eidgenössischen Fähigkeitszeugnisses oder einer gleichwertigen Bescheinigung sein;
+- e) eine Ausbildung zum öffentlichen Sicherheitsassistenten absolviert und ein Diplom oder eine gleichwertige Bescheinigung erhalten haben.
+
+###### Art. 49 b) Aufgaben
+
+<sup>1</sup> Die öffentlichen Sicherheitsassistenten übernehmen insbesondere die folgenden Aufgaben:
+
+- a) Unterstützung der Agenten der Gendarmerie;
+- b) Transport von Gefangenen;
+- c) Arbeit als Operator in den Einsatzzentralen.
+
+<sup>2</sup> Je nach Funktion und Art des zugewiesenen Auftrags können sie für die Anwendung der in der Verordnung über die Anwendung von Zwangsmitteln durch die Kantonspolizei vorgesehenen Zwangsmittel, darunter die Feuerwaffe, geschult und dazu berechtigt werden.
+
+<sup>3</sup> Die Uniform der öffentlichen Sicherheitsassistenten unterscheidet sich von der Uniform der Polizisten und dient ihrer Legitimation.
+
+###### Art. 50 c) Schiessen, persönliche Sicherheit und körperliche Verfassung
+
+<sup>1</sup> Die öffentlichen Sicherheitsassistenten müssen jederzeit in der Lage sein, ihren Auftrag auszuführen. Daher müssen sie stets in guter körperlicher Verfassung sein.
+
+<sup>2</sup> Der Kommandant schreibt über Dienstanweisungen und -befehle Pflichttrainings vor, insbesondere in den Bereichen persönliche Sicherheit und Sport sowie im Bereich Schiessen für bewaffnete Sicherheitsassistenten.
+
+###### Art. 51 Anwendbares Recht
+
+<sup>1</sup> Unter Vorbehalt anderer Bestimmungen gelten die Artikel 34, 35 Absatz 3, 37 Absatz 1 und 3, 39 und 42 bis 44 analog für das Polizeihilfspersonal.
+
+## 4.3 Polizeiaspiranten
+
+###### Art. 52 Begriffsbestimmung
+
+<sup>1</sup> Der Aspirant ist Mitglied der Kantonspolizei in Ausbildung an einer Polizeischule oder in der praktischen Ausbildung mit dem Ziel des Erhalts des eidgenössischen Fachausweises Polizist unter Berücksichtigung der Richtlinien des schweizerischen Polizeiinstituts und des Staatssekretariats für Bildung, Forschung und Innovation.
+
+<sup>2</sup> Der Aspirant zählt nicht zum Bestand des Polizeikorps.
+
+###### Art. 53 Anstellungsbedingungen für die Aspirantenschule
+
+<sup>1</sup> Die Anstellungsbedingungen für die Aspirantenschule sind die Folgenden:
+
+- a) Schweizerische Staatsbürgerschaft oder laufendes Einbürgerungsverfahren, das spätestens zum Ausbildungsende abgeschlossen sein muss;
+- b) keine Vorstrafen und ausgezeichneter Leumund;
+- c) beste körperliche und gesundheitliche Verfassung;
+- d) Mindestalter 18 Jahre bei der Einreichung der Bewerbung;
+- e) abgeschlossene Ausbildung gemäss den für das Erscheinen zu den Prüfungen für den eidgenössischen Fachausweis Polizist verlangten Anforderungen;
+- f) darf weder Gegenstand eines Schuldbetreibungs- oder Konkursverfahrens noch Gegenstand eines Verlustscheins sein;
+- g) in der Regel Mindestgrösse von 160 Zentimetern bei Frauen und 170 Zentimetern bei Männern;
+- h) Besitz des Führerausweises der Kategorie B.
+
+<sup>2</sup> Die vom Ausbildungszentrum vorgeschriebenen ergänzenden Anstellungsbedingungen sind vorbehalten.
+
+###### Art. 54 Prüfung und Auswahl
+
+<sup>1</sup> Bewerber, welche die Anstellungsbedingungen erfüllen, werden zu einer Prüfung eingeladen. Diese umfasst namentlich Sprach-, Sport-, Psychologie- und Psychometrietests sowie Bewerbungsgespräche.
+
+<sup>2</sup> Die Auswahl erfolgt in Ausscheidungsphasen.
+
+###### Art. 55 Anwendbares Recht
+
+<sup>1</sup> Die Aspiranten unterliegen denselben Vorschriften wie die Polizisten; diese gelten analog unter Vorbehalt der nachstehenden Bestimmungen.
+
+<sup>2</sup> Die Vorschriften des Ausbildungszentrums sind vorbehalten.
+
+###### Art. 56 Überstunden und Entschädigungen
+
+<sup>1</sup> Während der Ausbildung müssen die Aspiranten ihre gesamte Zeit der Ausbildung widmen. Überstunden werden nicht vergütet; Nachtarbeit und Tätigkeiten, die nicht im Lehrplan enthalten sind, sind integrierender Bestandteil der Ausbildung.
+
+<sup>2</sup> Sofern der Kommandant keine besonderen Richtlinien festlegt, haben die Aspiranten keinen Anspruch auf Entschädigungen im Sinne der Verordnung über Besoldung, Spesen und Zulagen.
+
+###### Art. 57 Arbeitsverhältnis
+
+<sup>1</sup> Die Anstellung der Aspiranten ist zeitlich begrenzt.
+
+<sup>2</sup> Sofern nichts anderes vereinbart wird, kann die Anstellung während der ersten drei Monate von jeder Partei unter Einhaltung einer Kündigungsfrist von sieben Tagen beendet werden. Danach und bis zum Ende der Ausbildung gilt eine Kündigungsfrist von einem Monat.
+
+<sup>3</sup> Jeder Aspirant, der während seiner Ausbildung kündigt oder aus eigener Schuld entlassen wird, hat dem Staat als Entgelt eine Entschädigung in Höhe von maximal 50'000 Franken zu entrichten, die proportional anhand der Dauer der absolvierten Ausbildung ermittelt wird.
+
+<sup>4</sup> Der erfolgreiche Abschluss der Ausbildung begründet keinen Anspruch auf eine anschliessende Anstellung.
+
+# 5 Pauschalgebühren
+
+###### Art. 58 Ordnungsdienst bei Veranstaltungen
+
+<sup>1</sup> In folgenden Fällen wird eine Pauschalgebühr von 250 Franken pro Stunde und Agent erhoben:
+
+- a) Einsatz des Ordnungsdienstes der Kantonspolizei bei einer nicht genehmigten Veranstaltung oder bei einer genehmigten Veranstaltung, bei der die Sicherheitsvorschriften nicht eingehalten wurden;
+- b) präventiver Einsatz der Kantonspolizei bei Veranstaltungen mit wirtschaftlichen-, sportlichen-, kulturellen- oder sonstigen Zielen;
+- c) Einsatz der Kantonspolizei, der in erster Linie durch das Verhalten eines Einzelnen oder durch von Veranstaltungsteilnehmern begangene Gewalttätigkeiten notwendig geworden ist.
+
+# T1 Übergangs- und Schlussbestimmungen
+
+###### Art. T1-1 Übergangsrecht
+
+<sup>1</sup> Die aktuelle Lohnsituation der Mitglieder der Kantonspolizei wird sich aufgrund der strukturellen Änderungen in Zusammenhang mit dem Inkrafttreten der vorliegenden Verordnung nicht verschlechtern.
+
+CSW BO/Abl. 52/2017
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| 01.10.1986 | 01.01.1987 | Erlass | Erstfassung | RO/AGS 1987 f 211, 116 \| d 215, 119 |
-| 31.01.1992 | 01.07.1992 | Art. 34 Abs. 2, a) | aufgehoben | RO/AGS 1992 f 173 \| d 184 |
-| 27.09.1995 | 01.05.1996 | Erlasstitel | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 1 Abs. 1 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 1 Abs. 1, a) | aufgehoben | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 1 Abs. 1, b) | aufgehoben | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 1 Abs. 1, c) | aufgehoben | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 1 Abs. 1, d) | aufgehoben | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 1 Abs. 2 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 1 Abs. 2, a) | eingefügt | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 1 Abs. 2, b) | eingefügt | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 1 Abs. 2, c) | eingefügt | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 1 Abs. 3 | eingefügt | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 3 | totalrevidiert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 4 Abs. 1 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 4 Abs. 2 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 4 Abs. 4 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 4 Abs. 5 | aufgehoben | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 4 Abs. 6 | aufgehoben | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 4 Abs. 7 | aufgehoben | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 5 | totalrevidiert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 6 | totalrevidiert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 7 | totalrevidiert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 8 | totalrevidiert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 9 | aufgehoben | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 11 Abs. 1 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 12 Abs. 1 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 12 Abs. 2 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 12 Abs. 3 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 12 Abs. 4 | eingefügt | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 14 Abs. 1 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 16 Abs. 2 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 17 Abs. 1 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 18 Abs. 1, c) | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 18 Abs. 1, c), 2. | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 18 Abs. 1, c), 3. | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 18 Abs. 2 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 24 Abs. 1, a) | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 26 Abs. 1 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 32 Abs. 1 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 32 Abs. 3 | aufgehoben | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 27.09.1995 | 01.05.1996 | Art. 33 Abs. 3 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| 20.12.1995 | 01.01.1997 | Art. 26 Abs. 1 | geändert | RO/AGS 1996 f 217, 268 \| d 223, 276 |
-| 06.07.2001 | 01.01.2002 | Art. 13 Abs. 1 | geändert | RO/AGS 2001 f 163 \| d 169 |
-| 06.07.2001 | 01.01.2002 | Art. 13 Abs. 2 | geändert | RO/AGS 2001 f 163 \| d 169 |
-| 06.07.2001 | 01.01.2002 | Art. 13 Abs. 3 | geändert | RO/AGS 2001 f 163 \| d 169 |
-| 06.07.2001 | 01.01.2002 | Art. 13 Abs. 3, a) | eingefügt | RO/AGS 2001 f 163 \| d 169 |
-| 06.07.2001 | 01.01.2002 | Art. 13 Abs. 3, b) | eingefügt | RO/AGS 2001 f 163 \| d 169 |
-| 06.07.2001 | 01.01.2002 | Art. 13 Abs. 4 | eingefügt | RO/AGS 2001 f 163 \| d 169 |
-| 06.07.2001 | 01.01.2002 | Art. 16 Abs. 3 | eingefügt | RO/AGS 2001 f 163 \| d 169 |
-| 06.07.2001 | 01.01.2002 | Art. 16 Abs. 4 | eingefügt | RO/AGS 2001 f 163 \| d 169 |
-| 23.03.2005 | 01.01.2005 | Art. 33 Abs. 3 | aufgehoben | BO/Abl. 20/2005 |
-| 15.02.2006 | 01.01.2006 | Art. 18 Abs. 1, c), 1. | geändert | BO/Abl. 17/2006 |
-| 14.03.2007 | 01.07.2007 | Art. 25a | eingefügt | BO/Abl. 28/2007 |
-| 14.03.2007 | 01.07.2007 | Art. 25b | eingefügt | BO/Abl. 28/2007 |
-| 14.03.2007 | 01.07.2007 | Art. 25c | eingefügt | BO/Abl. 28/2007 |
-| 16.12.2008 | 01.06.2009 | Art. 13 Abs. 1 | geändert | BO/Abl. 20/2009 |
-| 16.12.2008 | 01.06.2009 | Art. 13 Abs. 2 | geändert | BO/Abl. 20/2009 |
-| 16.12.2008 | 01.06.2009 | Art. 13 Abs. 3, a) | geändert | BO/Abl. 20/2009 |
-| 16.12.2008 | 01.06.2009 | Art. 13 Abs. 4 | aufgehoben | BO/Abl. 20/2009 |
-| 11.02.2009 | 01.01.2011 | Art. 10 Abs. 3 | geändert | BO/Abl. 13/2009, 26/2010 |
-| 11.02.2009 | 01.01.2011 | Art. 24 Abs. 1 | geändert | BO/Abl. 13/2009, 26/2010 |
-| 11.02.2009 | 01.01.2011 | Art. 24 Abs. 1, a) | geändert | BO/Abl. 13/2009, 26/2010 |
-| 11.02.2009 | 01.01.2011 | Art. 24 Abs. 1, b) | geändert | BO/Abl. 13/2009, 26/2010 |
-| 15.02.2013 | 01.01.2014 | Art. 1 Abs. 2, a) | geändert | BO/Abl. 9/2013, 52/2013 |
-| 15.02.2013 | 01.01.2014 | Art. 1 Abs. 2, c) | geändert | BO/Abl. 9/2013, 52/2013 |
-| 15.02.2013 | 01.01.2014 | Art. 4 Abs. 4 | geändert | BO/Abl. 9/2013, 52/2013 |
-| 15.02.2013 | 01.01.2014 | Art. 7 Abs. 1, a) | geändert | BO/Abl. 9/2013, 52/2013 |
-| 14.09.2016 | 01.01.2017 | Art. 25a | aufgehoben | BO/Abl. 39/2016 |
-| 14.09.2016 | 01.01.2017 | Art. 25b | aufgehoben | BO/Abl. 39/2016 |
-| 14.09.2016 | 01.01.2017 | Art. 25c | aufgehoben | BO/Abl. 39/2016 |
+| 20.12.2017 | 01.01.2018 | Erlass | Erstfassung | BO/Abl. 52/2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| Erlass | 01.10.1986 | 01.01.1987 | Erstfassung | RO/AGS 1987 f 211, 116 \| d 215, 119 |
-| Erlasstitel | 27.09.1995 | 01.05.1996 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 1 Abs. 1 | 27.09.1995 | 01.05.1996 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 1 Abs. 1, a) | 27.09.1995 | 01.05.1996 | aufgehoben | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 1 Abs. 1, b) | 27.09.1995 | 01.05.1996 | aufgehoben | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 1 Abs. 1, c) | 27.09.1995 | 01.05.1996 | aufgehoben | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 1 Abs. 1, d) | 27.09.1995 | 01.05.1996 | aufgehoben | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 1 Abs. 2 | 27.09.1995 | 01.05.1996 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 1 Abs. 2, a) | 27.09.1995 | 01.05.1996 | eingefügt | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 1 Abs. 2, a) | 15.02.2013 | 01.01.2014 | geändert | BO/Abl. 9/2013, 52/2013 |
-| Art. 1 Abs. 2, b) | 27.09.1995 | 01.05.1996 | eingefügt | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 1 Abs. 2, c) | 27.09.1995 | 01.05.1996 | eingefügt | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 1 Abs. 2, c) | 15.02.2013 | 01.01.2014 | geändert | BO/Abl. 9/2013, 52/2013 |
-| Art. 1 Abs. 3 | 27.09.1995 | 01.05.1996 | eingefügt | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 3 | 27.09.1995 | 01.05.1996 | totalrevidiert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 4 Abs. 1 | 27.09.1995 | 01.05.1996 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 4 Abs. 2 | 27.09.1995 | 01.05.1996 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 4 Abs. 4 | 27.09.1995 | 01.05.1996 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 4 Abs. 4 | 15.02.2013 | 01.01.2014 | geändert | BO/Abl. 9/2013, 52/2013 |
-| Art. 4 Abs. 5 | 27.09.1995 | 01.05.1996 | aufgehoben | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 4 Abs. 6 | 27.09.1995 | 01.05.1996 | aufgehoben | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 4 Abs. 7 | 27.09.1995 | 01.05.1996 | aufgehoben | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 5 | 27.09.1995 | 01.05.1996 | totalrevidiert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 6 | 27.09.1995 | 01.05.1996 | totalrevidiert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 7 | 27.09.1995 | 01.05.1996 | totalrevidiert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 7 Abs. 1, a) | 15.02.2013 | 01.01.2014 | geändert | BO/Abl. 9/2013, 52/2013 |
-| Art. 8 | 27.09.1995 | 01.05.1996 | totalrevidiert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 9 | 27.09.1995 | 01.05.1996 | aufgehoben | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 10 Abs. 3 | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009, 26/2010 |
-| Art. 11 Abs. 1 | 27.09.1995 | 01.05.1996 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 12 Abs. 1 | 27.09.1995 | 01.05.1996 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 12 Abs. 2 | 27.09.1995 | 01.05.1996 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 12 Abs. 3 | 27.09.1995 | 01.05.1996 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 12 Abs. 4 | 27.09.1995 | 01.05.1996 | eingefügt | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 13 Abs. 1 | 06.07.2001 | 01.01.2002 | geändert | RO/AGS 2001 f 163 \| d 169 |
-| Art. 13 Abs. 1 | 16.12.2008 | 01.06.2009 | geändert | BO/Abl. 20/2009 |
-| Art. 13 Abs. 2 | 06.07.2001 | 01.01.2002 | geändert | RO/AGS 2001 f 163 \| d 169 |
-| Art. 13 Abs. 2 | 16.12.2008 | 01.06.2009 | geändert | BO/Abl. 20/2009 |
-| Art. 13 Abs. 3 | 06.07.2001 | 01.01.2002 | geändert | RO/AGS 2001 f 163 \| d 169 |
-| Art. 13 Abs. 3, a) | 06.07.2001 | 01.01.2002 | eingefügt | RO/AGS 2001 f 163 \| d 169 |
-| Art. 13 Abs. 3, a) | 16.12.2008 | 01.06.2009 | geändert | BO/Abl. 20/2009 |
-| Art. 13 Abs. 3, b) | 06.07.2001 | 01.01.2002 | eingefügt | RO/AGS 2001 f 163 \| d 169 |
-| Art. 13 Abs. 4 | 06.07.2001 | 01.01.2002 | eingefügt | RO/AGS 2001 f 163 \| d 169 |
-| Art. 13 Abs. 4 | 16.12.2008 | 01.06.2009 | aufgehoben | BO/Abl. 20/2009 |
-| Art. 14 Abs. 1 | 27.09.1995 | 01.05.1996 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 16 Abs. 2 | 27.09.1995 | 01.05.1996 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 16 Abs. 3 | 06.07.2001 | 01.01.2002 | eingefügt | RO/AGS 2001 f 163 \| d 169 |
-| Art. 16 Abs. 4 | 06.07.2001 | 01.01.2002 | eingefügt | RO/AGS 2001 f 163 \| d 169 |
-| Art. 17 Abs. 1 | 27.09.1995 | 01.05.1996 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 18 Abs. 1, c) | 27.09.1995 | 01.05.1996 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 18 Abs. 1, c), 1. | 15.02.2006 | 01.01.2006 | geändert | BO/Abl. 17/2006 |
-| Art. 18 Abs. 1, c), 2. | 27.09.1995 | 01.05.1996 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 18 Abs. 1, c), 3. | 27.09.1995 | 01.05.1996 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 18 Abs. 2 | 27.09.1995 | 01.05.1996 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 24 Abs. 1 | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009, 26/2010 |
-| Art. 24 Abs. 1, a) | 27.09.1995 | 01.05.1996 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 24 Abs. 1, a) | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009, 26/2010 |
-| Art. 24 Abs. 1, b) | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009, 26/2010 |
-| Art. 25a | 14.03.2007 | 01.07.2007 | eingefügt | BO/Abl. 28/2007 |
-| Art. 25a | 14.09.2016 | 01.01.2017 | aufgehoben | BO/Abl. 39/2016 |
-| Art. 25b | 14.03.2007 | 01.07.2007 | eingefügt | BO/Abl. 28/2007 |
-| Art. 25b | 14.09.2016 | 01.01.2017 | aufgehoben | BO/Abl. 39/2016 |
-| Art. 25c | 14.03.2007 | 01.07.2007 | eingefügt | BO/Abl. 28/2007 |
-| Art. 25c | 14.09.2016 | 01.01.2017 | aufgehoben | BO/Abl. 39/2016 |
-| Art. 26 Abs. 1 | 27.09.1995 | 01.05.1996 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 26 Abs. 1 | 20.12.1995 | 01.01.1997 | geändert | RO/AGS 1996 f 217, 268 \| d 223, 276 |
-| Art. 32 Abs. 1 | 27.09.1995 | 01.05.1996 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 32 Abs. 3 | 27.09.1995 | 01.05.1996 | aufgehoben | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 33 Abs. 3 | 27.09.1995 | 01.05.1996 | geändert | RO/AGS 1996 f 213, 484 \| d 218, 491 |
-| Art. 33 Abs. 3 | 23.03.2005 | 01.01.2005 | aufgehoben | BO/Abl. 20/2005 |
-| Art. 34 Abs. 2, a) | 31.01.1992 | 01.07.1992 | aufgehoben | RO/AGS 1992 f 173 \| d 184 |
+| Erlass | 20.12.2017 | 01.01.2018 | Erstfassung | BO/Abl. 52/2017 |
+
+[^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
