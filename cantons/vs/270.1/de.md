@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "270.1"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2014-06-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/270.1/versions/1693/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/270.1/versions/2366/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18627"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Zivilprozessordnung
 
 (EGZPO)
 
-vom 11.02.2009 (Stand 01.06.2014)
+vom 11.02.2009 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -97,6 +97,12 @@ verordnet:
 ###### Art. 8 Öffentlichkeit der Verhandlungen
 
 <sup>1</sup> Die im zivilrechtlichen Bereich Recht sprechenden Behörden verhandeln unter Ausschluss der Öffentlichkeit.
+
+###### Art. 8a \* Gerichtliches Verbot
+
+<sup>1</sup> Auf Anruf des Berechtigten oder im Auftrag des Polizeigerichts ist die Gemeindepolizei oder andernfalls die Kantonspolizei zuständig, die Missachtung des gerichtlichen Verbots (Art. 258 ZPO) festzustellen und abzuklären.
+
+<sup>2</sup> Sie verzeigt den Fehlbaren beim Polizeigericht, das die Schweizerische Strafprozessordnung und das Einführungsgesetz zur Schweizerischen Strafprozessordnung anwendet.
 
 ###### Art. 9 Anpassung des kantonalen Rechts
 
@@ -181,12 +187,14 @@ CSW BO/Abl. 26/2010
 | 15.11.2013 | 01.06.2014 | Art. 9a | eingefügt | BO/Abl. 51/2013, 14/2014 |
 | 15.11.2013 | 01.06.2014 | Titel T1 | eingefügt | BO/Abl. 51/2013, 14/2014 |
 | 15.11.2013 | 01.06.2014 | Art. T1-1 | eingefügt | BO/Abl. 51/2013, 14/2014 |
+| 11.11.2016 | 01.01.2018 | Art. 8a | eingefügt | BO/Abl. 49/2016, 49/2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 11.02.2009 | 01.01.2011 | Erstfassung | BO/Abl. 26/2010 |
+| Art. 8a | 11.11.2016 | 01.01.2018 | eingefügt | BO/Abl. 49/2016, 49/2017 |
 | Art. 9a | 15.11.2013 | 01.06.2014 | eingefügt | BO/Abl. 51/2013, 14/2014 |
 | Titel T1 | 15.11.2013 | 01.06.2014 | eingefügt | BO/Abl. 51/2013, 14/2014 |
 | Art. T1-1 | 15.11.2013 | 01.06.2014 | eingefügt | BO/Abl. 51/2013, 14/2014 |
