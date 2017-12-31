@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.313"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/6281/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/6284/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1651"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Volksschule
-Vom 27. Juni 2012 (Stand 1. August 2017)
+Vom 27. Juni 2012 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 4, 7 Abs. 5, 13 Abs. 2 und 3, 16 Abs. 3, 38 Abs. 3, 38e
@@ -507,14 +507,10 @@ Das Departement Bildung, Kultur und Sport und die Schulpflege können von den
 Eltern die Unterzeichnung einer schriftlichen Vereinbarung verlangen, worin die
 einzelnen Modalitäten der privaten Schulung festgelegt sind. *
 
-4. Schulsozialarbeit
-§ 35
-Fachliche Unterstützung
-1
-Das BKS unterstützt die Schulsozialarbeiterinnen und -sozialarbeiter sowie die
-Schulträger in fachlichen Belangen. *
-2
-…*
+4. … *
+§ 35 *
+
+…
 
 5. Ausserschulische Jugendarbeit
 § 36
@@ -551,14 +547,15 @@ Zusicherung und Bemessung der Beiträge
 1
 Beiträge können nur im Rahmen der vom Grossen Rat bewilligten Mittel gewährt
 werden. Ein Anspruch auf Beiträge des Kantons besteht nicht.
+2
+Beitragszusicherungen gelten für die Dauer von drei Jahren und verfallen, wenn
+nicht innert dieser Frist mit dem Vorhaben begonnen wird.
+
 11
 
 421.313
-2
-
-Beitragszusicherungen gelten für die Dauer von drei Jahren und verfallen, wenn
-nicht innert dieser Frist mit dem Vorhaben begonnen wird.
 3
+
 Die Beiträge betragen für
 a)
 Leitbilder und Konzepte, Infrastruktur von Jugendeinrichtungen, Angebote
@@ -645,6 +642,8 @@ Beschluss
 26.10.2016
 26.10.2016
 02.11.2016
+03.05.2017
+03.05.2017
 
 Inkrafttreten
 01.08.2014
@@ -692,6 +691,8 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.08.2017
+01.01.2018
+01.01.2018
 
 Element
 §4
@@ -739,6 +740,8 @@ Anhang 3
 § 34 Abs. 3
 § 34 Abs. 4
 Anhang 3
+Titel 4.
+§ 35
 
 Änderung
 Titel geändert
@@ -786,6 +789,8 @@ aufgehoben
 geändert
 eingefügt
 Inhalt geändert
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 AGS 2014/3-13
@@ -833,6 +838,8 @@ AGS 2016/7-30
 AGS 2016/7-30
 AGS 2016/7-30
 AGS 2017/5-11
+AGS 2017/8-3
+AGS 2017/8-3
 
 13
 
@@ -870,6 +877,8 @@ Titel 2.6.
 § 32d
 § 34 Abs. 3
 § 34 Abs. 4
+Titel 4.
+§ 35
 § 35 Abs. 1
 § 35 Abs. 2
 Anhang 2
@@ -919,6 +928,8 @@ Beschluss
 02.07.2014
 26.10.2016
 26.10.2016
+03.05.2017
+03.05.2017
 26.03.2014
 26.03.2014
 26.03.2014
@@ -966,6 +977,8 @@ Inkrafttreten
 01.08.2015
 01.01.2017
 01.01.2017
+01.01.2018
+01.01.2018
 01.08.2014
 01.08.2014
 01.08.2014
@@ -1013,6 +1026,8 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+aufgehoben
+aufgehoben
 geändert
 aufgehoben
 eingefügt
@@ -1060,6 +1075,8 @@ AGS 2015/3-3
 AGS 2015/3-3
 AGS 2016/7-30
 AGS 2016/7-30
+AGS 2017/8-3
+AGS 2017/8-3
 AGS 2014/3-13
 AGS 2014/3-13
 AGS 2014/3-13
