@@ -4,8 +4,8 @@ sr: "412.101.222.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/632"
 title: "Ordinanza della SEFRI del 21 ottobre 2016 sulla formazione professionale di base delle professioni nel campo professionale dell'involucro edilizio con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/632/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-632-20170101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/632/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-632-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla formazione professionale di base
 
 delle professioni nel campo professionale dell’involucro edilizio con
 attestato federale di capacità (AFC)
-del 21 ottobre 2016 (Stato 1° gennaio 2017)
+del 21 ottobre 2016 (Stato 1° gennaio 2018)
 
 51914
 
@@ -49,14 +49,12 @@ Storenmonteurin EFZ / Storenmonteur EFZ
 Storiste CFC
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
-di concerto con la Segreteria di Stato dell’economia,
-visto l’articolo 19 della legge federale del 13 dicembre 20021 sulla formazione
-professionale (LFPr);
+visto l’articolo 19 della legge del 13 dicembre 20021 sulla formazione professionale;
 visto l’articolo 12 dell’ordinanza del 19 novembre 20032 sulla formazione
 professionale (OFPr);
 visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 20073 sulla protezione
 dei giovani lavoratori (OLL 5),
-ordina:
+ordina:4
 
 RU 2016 3781
 1
@@ -65,6 +63,9 @@ RS 412.10
 RS 412.101
 3
 RS 822.115
+4
+Nuovo testo giusta il n. I 169 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
 1
 
@@ -290,16 +291,17 @@ elettronici,
 
 Sezione 3:
 Sicurezza sul lavoro, protezione della salute e dell’ambiente
-Art. 5
+Art. 55
 1 All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone
 
 in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro
 e alla protezione della salute e dell’ambiente, in particolare quelle relative alla
-comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi) in questi
-tre settori.
-2 Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di forma-
+comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
-zione e considerate nelle procedure di qualificazione.
+5
+
+Nuovo testo giusta il n. II 169 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
 5
 
@@ -307,75 +309,23 @@ zione e considerate nelle procedure di qualificazione.
 
 Istruzione professionale
 
+2 Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e
+
+considerate nelle procedure di qualificazione.
 3 Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo
 
 sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed
 economici.
-4 In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in
+4 In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4
 
-formazione in conformità con il loro stato di formazione per le attività qui di seguito
-elencate:
-a.
-
-lavori che espongono i giovani a effetti fisici pericolosi per la salute, segnatamente lavori che implicano una forte esposizione al rumore o alle vibrazioni;
-
-b.
-
-lavori che espongono i giovani ad agenti chimici pericolosi per la salute
-(sostanze) contrassegnati con una delle seguenti frasi R secondo l’ordinanza
-del 18 maggio 20054 sui prodotti chimici o da una delle seguenti frasi H secondo la versione del regolamento (CE) n. 1272/20085 citata nell’allegato 2
-numero 1 dell’ordinanza del 5 giugno 20156 sui prodotti chimici: R42 /
-H334, R43 / H317;
-
-c.
-
-lavori con macchine, equipaggiamenti o attrezzi che comportano rischi di
-infortuni che presumibilmente i giovani, per scarsa consapevolezza della
-sicurezza o per scarsa esperienza o formazione, non possono riconoscere o
-evitare;
-
-d.
-
-lavori ad altezze pericolose;
-
-e.
-
-lavori che comportano un notevole pericolo d’incendio, di esplosione o di
-malattia;
-
-f.
-
-lavori che superano obiettivamente le capacità fisiche dei giovani;
-
-g.
-
-lavori che espongono i giovani a effetti fisici pericolosi per la salute, segnatamente lavori in condizioni di caldo o freddo estremo o di forte umidità.
-
+capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità
+con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 5 L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette
 
-persone vengano formate, istruite e sorvegliate in maniera adeguata al più elevato
-pericolo d’infortunio; tali precauzioni particolari sono fissate nel piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro
-e la protezione della salute.
-
-4
-5
-
-6
-
-6
-
-[RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103,
-2013 201 3041 n. I 3, 2014 2073 all. 11 n. 1 3857. RU 2015 1903 art. 91]
-Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del
-16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle
-sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e
-che reca modifica al regolamento (CE) n. 1907/2006
-RS 813.11
-
-412.101.222.26
-
-Formazione professionale di base delle professioni nel campo
-professionale dell’involucro edilizio con AFC. O della SEFRI
+persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato
+pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di
+formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul
+lavoro e la protezione della salute.
 
 Sezione 4:
 Durata della formazione in ciascun luogo di formazione e lingua
@@ -397,6 +347,10 @@ obbligatorio presso la scuola professionale comprende 1080
 lezioni. Dette lezioni sono suddivise secondo la tabella seguente:
 
 Insegnamento
+
+a. Conoscenze professionali
+– campi di competenze operative interprofessionali (CCO 1 e 2)
+– campi di competenze operative specifici della professione (CCO 3 e 4)
 
 1° anno
 
@@ -457,18 +411,22 @@ Totale delle lezioni
 
 1080
 
-a. Conoscenze professionali
-– campi di competenze operative interprofessionali (CCO 1 e 2)
-– campi di competenze operative specifici della professione (CCO 3 e 4)
-
 2 D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro compe-
 
 tenti sono ammesse deroghe minime al numero di lezioni prescritte per anno di
 formazione in un campo di competenze operative.
+
+6
+
+412.101.222.26
+
+Formazione professionale di base delle professioni nel campo
+professionale dell’involucro edilizio con AFC. O della SEFRI
+
 3 Per
 
 gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del
-27 aprile 20067 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+27 aprile 20066 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 4 La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova
 
 la scuola professionale.
@@ -477,16 +435,7 @@ la scuola professionale.
 lingua nazionale o in inglese.
 6 I Cantoni possono autorizzare altre lingue d’insegnamento.
 
-7
-
-RS 412.101.241
-
-7
-
-412.101.222.26
 Art. 8
-
-Istruzione professionale
 
 Corsi interaziendali
 
@@ -495,15 +444,33 @@ Corsi interaziendali
 
 segue:
 
-Costruttore di facciate
-
-Costruttore di ponteggi
-
 CCO 1 interprofessionale
 CCO 2 interprofessionale
 CCO 2 interprofessionale
 CCO 3+4 specifico della prof.
 CCO 3+4 specifico della prof.
+
+2
+
+Corso 4
+Corso 5
+Corso 6
+
+CCO 3+4 specifico della prof.
+CCO 3+4 specifico della prof.
+CCO 3+4 specifico della prof.
+
+Corso 7
+Corso 8
+Corso 9
+Corso 10
+
+CCO 3+4 specifico della prof.
+CCO 3+4 specifico della prof.
+CCO 3+4 specifico della prof.
+CCO 3+4 specifico della prof.
+
+Costruttore di ponteggi
 
 Corso 1
 Corso 2.1
@@ -511,11 +478,13 @@ Corso 2.2
 Corso 3.1
 Corso 3.2
 
+Costruttore di facciate
+
+1
+
 Corpitetto
 
 Campi di competenze operative (CCO)
-
-1
 
 Impermeabilizzatore
 Anno Corsi
@@ -610,7 +579,44 @@ n. gg.
 
 15
 
+Durata
+
 n. gg.
+
+3
+
+6
+
+Montatore di avvolgibili
+
+Professioni
+
+RS 412.101.241
+
+7
+
+412.101.222.26
+
+Istruzione professionale
+
+Costruttore di ponteggi
+
+Montatore di avvolgibili
+
+Campi di competenze operative (CCO)
+
+Costruttore di facciate
+
+Totale
+Totale
+
+Corpitetto
+
+Anno Corsi
+
+Impermeabilizzatore
+
+Professioni
 
 9
 23
@@ -634,49 +640,13 @@ n. gg.
 
 Durata
 
-n. gg.
-2
-
-3
-
-Corso 4
-Corso 5
-Corso 6
-
-CCO 3+4 specifico della prof.
-CCO 3+4 specifico della prof.
-CCO 3+4 specifico della prof.
-
-Corso 7
-Corso 8
-Corso 9
-Corso 10
-
-CCO 3+4 specifico della prof.
-CCO 3+4 specifico della prof.
-CCO 3+4 specifico della prof.
-CCO 3+4 specifico della prof.
-
-Totale
-Totale
-
 CCO 1+2 interprofessionale
 CCO 3+4 specifico della prof.
-
-Montatore di avvolgibili
-
-Professioni
+n. gg.
 
 3 Nell’ultimo semestre della formazione professionale di base non si svolgono corsi
 
 interaziendali.
-
-8
-
-Formazione professionale di base delle professioni nel campo
-professionale dell’involucro edilizio con AFC. O della SEFRI
-
-412.101.222.26
 
 Sezione 5: Piano di formazione
 Art. 9
@@ -699,16 +669,21 @@ riporta i contenuti della formazione di base e le disposizioni relative alla
 sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun
 luogo di formazione.
 
-3 Al piano di formazione sono allegati:
+3 Al piano di formazione è allegato l’elenco degli strumenti per la promozione della
 
-a.
+qualità della formazione professionale di base con indicazione del centro di distribuzione.7
 
-l’elenco degli strumenti per la promozione della qualità della formazione
-professionale di base con indicazione del centro di distribuzione;
+7
 
-b.
+8
 
-le misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
+Nuovo testo giusta il n. III 39 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+
+Formazione professionale di base delle professioni nel campo
+professionale dell’involucro edilizio con AFC. O della SEFRI
+
+412.101.222.26
 
 Sezione 6:
 Requisiti minimi per i formatori e numero massimo di persone
@@ -740,17 +715,14 @@ attestato federale di capacità di una professione affine con le necessarie
 conoscenze professionali nel campo professionale dell’involucro edilizio di
 livello AFC e almeno tre anni di esperienza professionale nel campo
 d’insegnamento;
-9
 
-412.101.222.26
 e.
-
-Art. 11
-
-Istruzione professionale
 
 titolo della formazione professionale superiore in ambito pertinente e almeno
 due anni di esperienza professionale nel campo d’insegnamento.
+
+Art. 11
+
 Numero massimo di persone in formazione in azienda
 
 1 Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascu-
@@ -770,6 +742,12 @@ persona può iniziare il tirocinio quando la prima arriva all’ultimo anno dell
 5 In casi particolari l’autorità cantonale può autorizzare il superamento del numero
 
 massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
+
+9
+
+412.101.222.26
+
+Istruzione professionale
 
 Sezione 7:
 Documentazione dell’apprendimento, rapporto di formazione
@@ -802,15 +780,9 @@ e le decisioni adottate vengono messe per iscritto.
 3 Dopo la scadenza prefissata il formatore verifica l’efficacia delle misure concor-
 
 date e ne riporta l’esito nel successivo rapporto di formazione.
-10
+4 Se gli obiettivi non sono stati raggiunti o se è a rischio il buon esito della forma-
 
-Formazione professionale di base delle professioni nel campo
-professionale dell’involucro edilizio con AFC. O della SEFRI
-
-412.101.222.26
-
-4 Se gli obiettivi non sono stati raggiunti o se è a rischio il buon esito della formazione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
-
+zione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
 Art. 14
 
 Documentazione delle prestazioni nella scuola professionale
@@ -818,11 +790,318 @@ Documentazione delle prestazioni nella scuola professionale
 Le scuole professionali documentano le prestazioni delle persone in formazione nei
 campi di competenze operative in cui è svolto l’insegnamento e nella cultura generale e consegnano alle persone in formazione una pagella alla fine di ogni semestre.
 
-Sezione 8: Procedure di qualificazione
-Art. 15 a 208
+Sezione 8:8 Procedure di qualificazione
+Art. 15
 
-Sezione 9: Attestazioni e titolo
-Art. 219
+Ammissione
+
+È ammesso alle procedure di qualificazione chi ha assolto la formazione professionale di base:
+
+8
+
+10
+
+a.
+
+secondo le disposizioni della presente ordinanza;
+
+b.
+
+in un istituto di formazione riconosciuto dal Cantone; o
+
+Entra in vigore il 1° gen. 2020.
+
+Formazione professionale di base delle professioni nel campo
+professionale dell’involucro edilizio con AFC. O della SEFRI
+
+c.
+
+412.101.222.26
+
+al di fuori di un ciclo di formazione regolamentato, se:
+1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr,
+2. di tale esperienza professionale ha svolto almeno tre anni nel campo
+della professione prescelta, e
+3. rende verosimile il possesso dei requisiti per la rispettiva procedura di
+qualificazione.
+
+Art. 16
+
+Oggetto
+
+Nelle procedure di qualificazione occorre dimostrare di aver acquisito le competenze
+operative di cui all’articolo 4.
+Art. 17
+
+Durata e svolgimento della procedura di qualificazione
+con esame finale
+
+1 Nella procedura di qualificazione con esame finale vengono esaminate, nel modo
+
+indicato, le competenze operative dei seguenti campi di qualificazione:
+a.
+
+«lavoro pratico»:
+1. sotto forma di lavoro pratico prestabilito per impermeabilizzatori,
+copritetto, costruttori di facciate e montatori di avvolgibili della durata
+di 12 ore. L’esame per questo campo di qualificazione ha luogo verso la
+fine della formazione professionale di base. La persona in formazione
+deve dimostrare di essere in grado di svolgere le attività richieste in
+modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione
+dell’apprendimento e dei corsi interaziendali. Il campo di qualificazione
+comprende le competenze operative e i relativi campi sottoelencati con
+le seguenti ponderazioni:
+Voce
+
+Campi di competenze operative
+
+Ponderazione
+
+1
+
+Campo di competenze operative 1 (interprofessionale)
+Campo di competenze operative 2 (interprofessionale)
+Campo di competenze operative 3
+(specifico della professione)
+Campo di competenze operative 4
+(specifico della professione)
+
+20 %
+
+2
+3
+
+2.
+
+20 %
+60 %
+
+sotto forma di lavoro pratico individuale per costruttori di ponteggi della durata di 24-120 ore. L’esame per questo campo di qualificazione ha
+luogo verso la fine della formazione professionale di base. La persona
+in formazione deve dimostrare di essere in grado di svolgere le attività
+richieste in modo professionalmente corretto e adeguato alle necessità e
+alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali. Di norma, il
+campo di qualificazione comprende tutti i campi di competenze
+operative sottoelencati con le seguenti ponderazioni:
+11
+
+412.101.222.26
+
+b.
+
+Istruzione professionale
+
+Voce
+
+Descrizione
+
+Ponderazione
+
+1
+2
+3
+4
+
+Esecuzione e risultato del lavoro
+Documentazione
+Presentazione
+Colloquio professionale
+
+60 %
+10 %
+10 %
+20 %
+
+«conoscenze professionali», della durata di tre ore. L’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di
+base. Il campo di qualificazione «conoscenze professionali» comprende i
+campi di competenze operative e i tipi di esame sottoelencati con le seguenti
+ponderazioni:
+Voce
+
+Campi di competenze operative
+
+1
+
+Campo di competenze operative 1 (interprofessionale)
+Campo di competenze operative 2 (interprofessionale)
+Campo di competenze operative 3
+(specifico della prof.)
+Campo di competenze operative 4
+(specifico della prof.)
+
+Tipo di
+esame/
+Durata
+
+Ponderazione
+
+scritto
+
+2
+3
+
+c.
+
+45 min.
+
+25 %
+
+90 min.
+
+50 %
+
+45 min.
+
+25 %
+
+«cultura generale». Per questo campo di qualificazione fa stato l’ordinanza
+della SEFRI del 27 aprile 20069 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+
+2 Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti
+
+d’esame.
+Art. 18
+
+Superamento, calcolo e ponderazione delle note
+
+1 La procedura di qualificazione con esame finale è superata se:
+
+a.
+
+per il campo di qualificazione «lavoro pratico» viene attribuito almeno il 4; e
+
+b.
+
+la nota complessiva raggiunge almeno il 4.
+
+2 La nota complessiva è data dalla media, arrotondata a un decimale, della somma
+
+delle note ponderate dei singoli campi di qualificazione dell’esame finale e della
+nota ponderata relativa all’insegnamento professionale.
+3 Per nota relativa all’insegnamento professionale si intende la media arrotondata al
+
+punto o al mezzo punto della somma delle sei note delle pagelle semestrali relative
+all’insegnamento delle conoscenze professionali.
+4 Per il calcolo della nota complessiva valgono le note sottoelencate con la seguente
+
+ponderazione:
+
+9
+
+12
+
+RS 412.101.241
+
+Formazione professionale di base delle professioni nel campo
+professionale dell’involucro edilizio con AFC. O della SEFRI
+
+a.
+
+lavoro pratico: 50 per cento;
+
+b.
+
+conoscenze professionali: 15 per cento;
+
+c.
+
+cultura generale: 20 per cento;
+
+d.
+
+nota relativa all’insegnamento professionale: 15 per cento.
+
+Art. 19
+
+412.101.222.26
+
+Ripetizioni
+
+1 La
+
+ripetizione della procedura di qualificazione è disciplinata dall’articolo 33
+OFPr.
+
+2 Qualora si debba ripetere un campo di qualificazione, esso va ripetuto interamente.
+3 Qualora si ripeta l’esame finale senza frequentare nuovamente l’insegnamento
+
+professionale, resta valida la nota relativa all’insegnamento professionale conseguita
+in precedenza. Se si ripetono almeno due semestri di insegnamento professionale,
+per il calcolo della nota relativa all’insegnamento professionale fanno stato solo le
+nuove note.
+Art. 20
+
+Caso particolare
+
+1 Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione
+
+regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza
+viene meno la nota relativa all’insegnamento professionale.
+2 Per il calcolo della nota complessiva valgono le note sottoelencate con la seguente
+
+ponderazione:
+a.
+
+lavoro pratico: 50 per cento;
+
+b.
+
+conoscenze professionali: 30 per cento;
+
+c.
+
+cultura generale: 20 per cento.
+
+Sezione 9:10 Attestazioni e titolo
+Art. 21
+1 Chi ha superato la procedura di qualificazione consegue l’attestato federale di
+
+capacità (AFC).
+2 L’attestato federale di capacità conferisce il diritto di avvalersi del titolo legalmen-
+
+te protetto nella professione appresa:
+
+10
+
+a.
+
+«Impermeabilizzatrice AFC»/«Impermeabilizzatore AFC»;
+
+b.
+
+«Copritetto AFC»;
+
+c.
+
+«Costruttrice di facciate AFC»/«Costruttore di facciate AFC»;
+
+Entra in vigore il 1° gen. 2020.
+
+13
+
+412.101.222.26
+
+Istruzione professionale
+
+d.
+
+«Costruttrice di ponteggi AFC»/«Costruttore di ponteggi AFC»;
+
+e.
+
+«Montatrice di avvolgibili AFC»/«Montatore di avvolgibili AFC».
+
+3 Se l’attestato federale di capacità è stato conseguito mediante procedura di quali-
+
+ficazione con esame finale, nel certificato delle note sono riportate:
+a.
+
+la nota complessiva;
+
+b.
+
+le note di ogni campo di qualificazione dell’esame finale e, fatto salvo
+l’articolo 20 capoverso 1, la nota relativa all’insegnamento professionale.
 
 Sezione 10: Sviluppo della qualità e organizzazione
 Art. 22
@@ -854,17 +1133,7 @@ sentate.
 4 La Commissione si autocostituisce.
 5 Essa svolge in particolare i seguenti compiti:
 
-8
-9
-
-In vigore dal 1° gen. 2020
-In vigore dal 1° gen. 2020
-
-11
-
-412.101.222.26
-
-Istruzione professionale
+14
 
 a.
 
@@ -893,7 +1162,12 @@ e.
 esprime un parere riguardo agli strumenti per la promozione della qualità
 della formazione professionale di base, in particolare sulle disposizioni esecutive concernenti le procedure di qualificazione.
 
+Formazione professionale di base delle professioni nel campo
+professionale dell’involucro edilizio con AFC. O della SEFRI
+
 Art. 23
+
+412.101.222.26
 
 Organizzazione e responsabili dei corsi interaziendali
 
@@ -916,7 +1190,7 @@ Abrogazione di altri atti normativi e revoca di approvazioni
 
 1È
 
-abrogata l’ordinanza della SEFRI dell’8 novembre 200710 sulla formazione
+abrogata l’ordinanza della SEFRI dell’8 novembre 200711 sulla formazione
 professionale di base Policostruttrice/Policostruttore con attestato federale di capacità (AFC).
 
 2 È revocata l’approvazione del piano di formazione Policostruttrice/Policostruttore
@@ -931,17 +1205,6 @@ Disposizioni transitorie
 persone che hanno iniziato la formazione di policostruttore prima del
 1° gennaio 2017 la portano a termine in base al diritto anteriore.
 
-10
-
-12
-
-[RU 2007 7037]
-
-Formazione professionale di base delle professioni nel campo
-professionale dell’involucro edilizio con AFC. O della SEFRI
-
-412.101.222.26
-
 2 Chi ripete la procedura di qualificazione con esame finale per policostruttore entro
 
 il 31 dicembre 2021 viene valutato, su richiesta, in base al diritto anteriore.
@@ -954,10 +1217,14 @@ Entrata in vigore
 
 (art. 15–21) entrano in vigore il 1° gennaio 2020.
 
-13
+11
+
+[RU 2007 7037]
+
+15
 
 412.101.222.26
 
-14
+16
 
 Istruzione professionale
