@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/482"
 title: "Ordonnance du 20 août 2014 sur le système d'information du service civil"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-482-20160701-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-482-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur le système d’information du service civil
 
 824.095
 
-du 20 août 2014 (Etat le 1er juillet 2016)
+du 20 août 2014 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 80, al. 4, de la loi fédérale du 6 octobre 1995 sur le service civil (LSC)1,
@@ -34,10 +34,9 @@ Art. 2
 
 Organes responsables
 
-1 L’Organe d’exécution du service civil (organe d’exécution) est responsable du
+1 L’Office fédéral du service civil (CIVI)2 est responsable du développement et de
 
-développement et de l’exploitation du système d’information automatisé du service
-civil (système E-ZIVI).
+l’exploitation du système d’information automatisé du service civil (système EZIVI).
 2 Il peut faire appel à d’autres services fédéraux ou à des prestataires privés pour le
 
 développement technique et l’exploitation du système.
@@ -59,31 +58,32 @@ c.
 la préparation, l’exécution, l’administration, le contrôle et l’évaluation des
 périodes d’affectation;
 
-d.
-
-l’exécution d’inspections et de contrôles d’efficacité dans les établissements
-d’affectation;
-
-e.
-
-la préparation, l’exécution, le financement, l’administration, le contrôle et
-l’évaluation des cours d’introduction et de formation pour les personnes
-astreintes au service civil;
-
-f.
-
-l’exécution des procédures disciplinaires et le traitement des demandes en
-dommages-intérêts;
-
+d.3 l’exécution d’inspections et de contrôles d’efficacité dans les établissements
+d’affectation et l’encadrement de ces derniers;
+e.4 la préparation, l’exécution, le financement, l’administration, le contrôle et
+l’évaluation des journées d’introduction destinées aux personnes demandant
 RO 2014 2781
 1
 RS 824.0
+2
+La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de
+l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1). Il a été
+tenu compte de cette mod. dans tout le texte.
+3
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6699).
 
 1
 
 824.095
 
 Travail d’intérêt général
+
+à être admises au service civil et des cours de formation destinés aux personnes astreintes au service civil;
+f.
+
+l’exécution des procédures disciplinaires et le traitement des demandes en
+dommages-intérêts;
 
 g.
 
@@ -117,9 +117,8 @@ Art. 4
 Publication des données de base et des possibilités d’affectation
 
 Les données de base et les possibilités d’affectation des établissements d’affectation
-reconnus peuvent être rendues accessibles à tout un chacun sur le site de l’organe
-d’exécution, pour autant que les établissements d’affectation concernés l’aient
-accepté.
+reconnus peuvent être rendues accessibles à tout un chacun sur le site du CIVI, pour
+autant que les établissements d’affectation concernés l’aient accepté.
 
 Section 2
 
@@ -154,14 +153,23 @@ b.
 
 les institutions demandant à être reconnues en tant qu’établissement d’affectation et les établissements d’affectation reconnus;
 
-c.
+c.5 les établissements de formation et les enseignants;
 
-les établissements de formation;
+4
+5
 
-d.
+2
 
-les périodes d’affectation et les cours d’introduction et de formation;
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6699).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6699).
 
+Système d’information du service civil. O
+
+824.095
+
+d.6 les périodes d’affectation, les journées d’introduction et les cours de formation;
 e.
 
 les procédures disciplinaires et les procédures de recours;
@@ -172,15 +180,8 @@ les résultats des inspections et des contrôles d’efficacité.
 
 3 Le SAD contient des données sur les indicateurs relatifs aux processus et aux
 
-dossiers; ces données servent au suivi des prestations et à la conduite et l’optimisation des procédures de l’organe d’exécution.
-
-2
-
-Système d’information du service civil. O
-
+dossiers; ces données servent au suivi des prestations et à la conduite et l’optimisation des procédures du CIVI.
 Art. 6
-
-824.095
 
 Collecte de données
 
@@ -191,10 +192,7 @@ a.
 les personnes demandant à être admises au service civil et les personnes
 astreintes au service civil;
 
-b.
-
-les institutions demandant à être reconnues en tant qu’établissement d’affectation;
-
+b.7 les institutions demandant à être reconnues en tant qu’établissement d’affectation et les établissements d’affectation reconnus;
 c.
 
 les établissements de formation;
@@ -207,9 +205,9 @@ Art. 7
 
 Droits de consultation et de traitement
 
-1 L’organe d’exécution et les chargés d’exécution ont accès aux données du SG dans
+1 Le CIVI et les chargés d’exécution ont accès aux données du SG dans le cadre de
 
-le cadre de leurs tâches légales.
+leurs tâches légales.
 2 Les autorités compétentes ont accès en ligne aux données du SC dans le cadre de
 
 leurs tâches légales.
@@ -223,25 +221,37 @@ Art. 8
 
 Communication des données personnelles
 
-L’organe d’exécution communique des données personnelles aux organes et personnes suivants dans les buts mentionnés ci-après:
+Le CIVI communique des données personnelles aux organes et personnes suivants
+dans les buts mentionnés ci-après:
 
-2
-3
+6
+7
 
 a.
 
 aux CFF, en vue de la facturation des trajets en transports publics effectués
 par les personnes en service;
 
-b2
+b8
 
 aux autorités suisses et éventuellement à d’autres institutions spécialisées, en
 vue de garantir la sécurité de la personne astreinte lors d’affectations à
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6699).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6699).
+
+3
+
+824.095
+
+Travail d’intérêt général
+
 l’étranger, de l’examen des demandes de reconnaissance d’établissements
 d’affectation souhaitant proposer des affectations à l’étranger ou dans le
 domaine de l’agriculture et de l’examen des demandes d’aide financière
 d’établissements d’affectation;
-
 c.
 
 aux personnes astreintes au service civil et aux établissements d’affectation,
@@ -251,17 +261,7 @@ d.
 
 aux employeurs des personnes en service, en vue de constater l’impossibilité
 de résilier le contrat de travail pendant les délais de protection prévus à
-l’art. 336c, al. 1, let. a, du code des obligations3;
-
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1927).
-RS 220
-
-3
-
-824.095
-
-Travail d’intérêt général
+l’art. 336c, al. 1, let. a, du code des obligations9;
 
 e.
 
@@ -287,24 +287,46 @@ i.
 
 aux établissements hôteliers, en vue de la réservation des nuitées des personnes astreintes au service civil;
 
-j.4
-
-aux services spécialisés désignés par l’organe d’exécution, en vue des examens médicaux et des mesures préventives en prévision d’affectations à
-l’étranger;
-
-k.5 aux institutions mandatées par les établissements d’affectation pour mener
-des tests d’aptitude en prévision d’affectations à l’étranger.
+j.10 aux services spécialisés désignés par le CIVI, en vue des examens médicaux
+et des mesures préventives en prévision d’affectations à l’étranger;
+k.11 aux institutions mandatées par les établissements d’affectation pour mener
+des tests d’aptitude en prévision d’affectations à l’étranger;
+l.12 aux prestataires de services spécialisés dans les évaluations, en vue de mener
+auprès des personnes demandant à être admises au service civil, des personnes astreintes au service civil, des établissements d’affectation et des enseignants des enquêtes visant à évaluer les journées d’introduction, les cours
+de formation et les périodes d’affectation.
 Art. 9
 
 Surveillance et coordination
 
-1 L’organe d’exécution exerce la surveillance:
+1 Le CIVI exerce la surveillance:
 
 a.
 
+8
+9
+10
+11
+12
+
+4
+
 sur le traitement des données personnelles au sens de la présente ordonnance;
 
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1927).
+RS 220
+Introduite par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1927).
+Introduite par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1927).
+Introduite par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6699).
+
+Système d’information du service civil. O
+
 b.
+
+824.095
 
 sur le respect de la protection et de la sécurité des données par les particuliers et les institutions privées qui sont parties au système E-ZIVI.
 
@@ -328,21 +350,6 @@ données personnelles soient traitées conformément aux prescriptions.
 
 confiées veillent dans leur domaine à ce que les données personnelles soient traitées
 conformément aux prescriptions.
-
-4
-5
-
-4
-
-Introduite par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1927).
-Introduite par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1927).
-
-Système d’information du service civil. O
-
-824.095
-
 3 Les autorités, les particuliers et les institutions privées s’assurent que les données
 
 personnelles qu’ils ont saisies dans les sous-systèmes visés à l’art. 5, al. 1, ou communiquées aux services compétents soient complètes, correctes et à jour.
@@ -350,24 +357,52 @@ Art. 11
 
 Sécurité des données
 
-1 La sécurité des données est régie par les art. 8 à 12 de l’ordonnance du 14 juin
+1 La sécurité des données est régie par les dispositions suivantes:
 
-1993 relative à la loi fédérale sur la protection des données6, les dispositions de
-l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale7
-et les directives du Conseil fédéral du 14 août 2013 concernant la sécurité des TIC
-dans l’administration fédérale8.
+a.
+
+les art. 8 à 12 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la
+protection des données13;
+
+b.
+
+l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration
+fédérale14;
+
+c.
+
+les directives du Conseil fédéral du 1er juillet 2015 concernant la sécurité des
+TIC dans l’administration fédérale15.16
+
 2 Les
 
 autorités, les particuliers et les institutions privées autorisées en vertu de
 l’art. 7 prennent les mesures organisationnelles et techniques requises, conformément au droit de la protection des données, afin de protéger les données personnelles
 contre toute perte ou tout vol et contre tout traitement ou consultation non autorisés.
 
-3 L’organe d’exécution édicte un règlement de traitement qui contient les disposi-
+3 Le CIVI édicte un règlement de traitement qui contient les dispositions requises sur
 
-tions requises sur les mesures organisationnelles, les mesures de sécurité et le contrôle du traitement des données.
+les mesures organisationnelles, les mesures de sécurité et le contrôle du traitement
+des données.
 4 Il veille à l’établissement automatique d’un historique indiquant quel est l’utilisa-
 
 teur à l’origine de l’état des données du moment et quand il est intervenu.
+13
+14
+15
+16
+
+RS 235.11
+RS 172.010.58
+FF 2015 5313
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6699).
+
+5
+
+824.095
+
+Travail d’intérêt général
 
 Section 4
 
@@ -397,36 +432,19 @@ Art. 13
 
 Archivage
 
-1A
+1 A l’échéance de la durée de conservation, le CIVI transmet aux Archives fédérales,
 
-l’échéance de la durée de conservation, l’organe d’exécution transmet aux
-Archives fédérales, rend anonymes ou détruit toutes les données, conformément à
-l’art. 21 de la loi fédérale du 19 juin 1992 sur la protection des données9.
-
+rend anonymes ou détruit toutes les données, conformément à l’art. 21 de la loi
+fédérale du 19 juin 1992 sur la protection des données17.
 2 Les données transmises aux Archives fédérales sont détruites dans le système
 
 E-ZIVI.
-6
-7
-8
-9
-
-RS 235.11
-RS 172.010.58
-FF 2013 6003
-RS 235.1
-
-5
-
-824.095
 Art. 14
-
-Travail d’intérêt général
 
 Statistiques
 
-L’organe d’exécution communique à l’Office fédéral de la statistique les données
-dont celui-ci a besoin pour accomplir ses tâches.
+Le CIVI communique à l’Office fédéral de la statistique les données dont celui-ci a
+besoin pour accomplir ses tâches.
 
 Section 5
 
@@ -440,8 +458,16 @@ et personnes raccordés directement au SG ou au SAD.
 2 Les services et personnes raccordés directement au système E-ZIVI prennent en
 
 charge les frais d’acquisition et d’exploitation de leurs appareils et du logiciel dont
-ils ont besoin. L’organe d’exécution fixe les conditions auxquelles ces appareils et le
-logiciel doivent répondre.
+ils ont besoin Le CIVI fixe les conditions auxquelles ces appareils et le logiciel
+doivent répondre.
+
+17
+
+6
+
+RS 235.1
+
+Système d’information du service civil. O
 
 Section 6
 
@@ -451,7 +477,9 @@ Art. 16
 
 Abrogation d’autres actes
 
-L’ordonnance du 30 juin 2004 sur le système d’information du service civil10 est
+824.095
+
+L’ordonnance du 30 juin 2004 sur le système d’information du service civil18 est
 abrogée.
 Art. 17
 
@@ -474,18 +502,7 @@ période d’introduction
 
 Si, après l’entrée en vigueur de la présente ordonnance, le système d’information
 ZIVI+ doit être maintenu ou remis en fonction en vue de surmonter de graves perturbations techniques ou organisationnelles, l’ordonnance du 30 juin 2004 sur le
-
-10
-
-6
-
-[RO 2004 3633, 2007 4525, 2009 1119]
-
-Système d’information du service civil. O
-
-824.095
-
-système d’information du service civil11 demeure applicable pendant neuf mois au
+système d’information du service civil19 demeure applicable pendant neuf mois au
 plus à compter de l’entrée en vigueur de la présente ordonnance.
 Art. 19
 
@@ -493,8 +510,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 septembre 2014.
 
-11
+18
+19
 
+[RO 2004 3633, 2007 4525, 2009 1119]
 [RO 2004 3633, 2007 4525, 2009 1119]
 
 7
@@ -503,171 +522,160 @@ La présente ordonnance entre en vigueur le 15 septembre 2014.
 
 Travail d’intérêt général
 
-Annexe12
+Annexe20
 (art. 7, al. 4)
 
-Données personnelles figurant dans le système E-ZIVI: utilisateurs, accès et droit de consultation et
-de traitement
-Utilisateur:
+Données personnelles figurant dans le système d’information automatisé du service civil: utilisateurs, accès et
+droits de consultation et de traitement
+A Utilisateurs, codes et accès au système de gestion et au système clients
+Utilisateur
 
-Code utilisé
-dans le tableau:
+Code utilisé dans
+le tableau
 
-Accès:
+Accès
 
-Chef de produit Reconnaissance, encadrement et inspection des établissements d’affectation (REI)
+Chef Exécution
 
 a
 
-Système de gestion (SG)
+SG
 
-Collaborateur REI
+Collaborateur de l’unité principale Encadrement des établissements d’affectation (REI)
 
 b
 
 SG
 
-Chef de produit Encadrement des civilistes et affectations (ECA)
+Cadre de l’unité principale Encadrement des civilistes (ECA)
 
 c
 
 SG
 
-Collaborateur ECA
+Spécialiste Exécution
 
 d
 
 SG
 
-Chef de produit Introduction et formation des civilistes (IFS)
+Collaborateur de l’unité principale ECA
 
 e
 
 SG
 
-Collaborateur IFS
+Collaborateur de l’unité principale Introduction et formation ZIVI
 
 f
 
 SG
 
-Chef de l’unité spécialisée Admission
+Chef de centre régional
 
 g
 
 SG
 
-Collaborateur Soutien à l’exécution
+Collaborateur REI auprès d’un centre régional
 
 h
 
 SG
 
-Collaborateur Centre de gestion administrative
+Collaborateur ECA auprès d’un centre régional
 
 i
 
 SG
 
-Service juridique
+Collaborateur Centre de gestion administrative auprès d’un centre régional
 
 j
 
 SG
 
-Collaborateur Contrôle de gestion
+Service juridique
 
 k
 
 SG
 
-Comptabilité
+Finances
 
 l
 
 SG
 
-Collaborateur Ressources humaines
-
-m
-
-SG
-
-12
+20
 
 8
 
-Nouvelle teneur selon le ch. II de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1927).
+Nouvelle teneur selon le ch. II de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6699).
 
 824.095
 
 Système d’information du service civil. O
 
-Utilisateur:
+Utilisateur
 
-Code utilisé
-dans le tableau:
+Code utilisé dans
+le tableau
 
-Accès:
+Accès
 
-Collaborateur Communication
+Communication
+
+m
+
+SG
+
+Controlling stratégique et politique (CSP)
 
 n
 
 SG
 
-Chef de centre régional
+Administrateur système
 
 o
 
-SG
-
-Comité directeur de l’organe d’exécution
-
-p
-
-SG
-
-Administrateur système
-
-q
-
-SG et Système clients (SC)
+SG / SC
 
 Personne demandant à être admise au service civil ou personne astreinte au service civil
 
-r
+p
 
 SC
 
 Institution demandant à être reconnue en tant qu’établissement d’affectation ou établissement
 d’affectation
 
-s
+q
 
 SC
 
 Assurance militaire
 
-t
+r
 
 SC
 
 Autorité cantonale chargée de la taxe d’exemption ou Administration fédérale des contributions
 
+s
+
+SC
+
+Organe chargé des questions d’allocations pour perte de gain
+
+t
+
+SC
+
+Enseignant
+
 u
-
-SC
-
-Organes chargés des questions d’allocations pour perte de gain
-
-v
-
-SC
-
-Enseignants
-
-w
 
 SC
 
@@ -677,24 +685,23 @@ SC
 
 Travail d’intérêt général
 
+B Données, droits de consultation et de traitement
 Données
 
 Droits des utilisateurs
 A = Consultation
-B = Traitement (enregistrement,
-modification et téléchargement)
-Organe d’exécution
+B = Traitement (enregistrement, modification et téléchargement)
+CIVI
 
 a
-1.
+
+Clients
 
 b
 
 c
 
 d
-
-Clients
 
 e
 
@@ -712,7 +719,9 @@ k
 
 l
 
-m n
+m
+
+n
 
 o
 
@@ -720,231 +729,258 @@ p
 
 q
 
-r
+1.
 
-t
+Données personnelles concernant la personne demandant à être admise au service civil ou la personne astreinte au service civil
 
-Données personnelles concernant la personne demandant à être admise au service civil ou concernant la personne astreinte au service civil
+1.1
 
-1.1 Auto-inscription et envoi de la demande en ligne
-1 Nom
-2 Prénom
-3 Adresse (y compris numéro de téléphone et adresse
-électronique)
-4 Date de naissance
-5 Lieu d’origine
-6 Canton d’origine
-7 Numéro d’assuré AVS
+Auto-inscription et envoi de la demande en ligne
 
-A
-A
-A
+1.
+2.
+3.
+4.
+5.
+6.
+7.
 
-B
-B
-B
+Nom
+Prénom
+Adresse (y compris numéro de téléphone portable et
+adresse électronique)
+Date de naissance
+Lieu d’origine
+Canton d’origine
+Numéro d’assuré AVS
 
-A
-A
-A
+1.2
 
-A
-A
-A
+Inscription et saisie de la demande
 
-A
-A
-A
+8.
+9.
+10.
 
-A
-A
-A
+Nom
+Prénom
+Adresse (y compris numéro de téléphone portable et
+adresse électronique)
+Date de naissance
+Lieu d’origine
 
-B
-B
-B
-
-B
-B
-B
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-B
-B
-B
-B
-
-A
-A
-A
-
-B
-B
-B
-
-B
-B
-B
-
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-B
-B
-B
-B
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-1.2 Inscription et saisie de la demande
-8 Nom
-9 Prénom
-10 Adresse (y compris numéro de téléphone et adresse
-électronique)
-11 Date de naissance
-12 Lieu d’origine
-13 Canton d’origine
-14 Numéro d’assuré AVS
+11.
+12.
 
 10
 
-s
+A
+A
+A
 
-u
+A
+A
+A
 
-v
+A
+A
+A
 
-w
+A
+A
+A
 
-824.095
+A
+A
+A
 
-Système d’information du service civil. O
+A
+A
+A
 
-Données
+A
+A
+A
 
-Droits des utilisateurs
-A = Consultation
-B = Traitement (enregistrement,
-modification et téléchargement)
-Organe d’exécution
+A
+A
+A
 
-a
+A
+A
+A
 
-b
+A
+A
+A
 
-c
+A
+A
+A
 
-d
+B
+B
+B
 
-Clients
+B
+B
+B
 
-e
+A
+A
+A
+A
 
-f
+A
+A
+A
+A
 
-g
+A
+A
+A
+A
 
-h
+A
+A
+A
+A
 
-i
+A
+A
+A
+A
 
-j
+A
+A
+A
+A
 
-k
+A
+A
+A
+A
 
-l
+A
+A
+A
+A
 
-m n
+A
+A
+A
+A
 
-o
+A
+A
+A
+A
 
-p
+A
+A
+A
+A
 
-q
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+A
+A
+A
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
 
 r
 
@@ -954,470 +990,85 @@ t
 
 u
 
-v
+824.095
 
-1.3 Données personnelles concernant la personne astreinte au service civil
-15 Numéro de système de la personne demandant
-à être admise au service civil ou de la personne
-astreinte au service civil
-16 Nom
-17 Prénom
-18 Adresse (y compris numéro de téléphone et adresse
-électronique)
-19 Date de naissance
-20 Lieu d’origine
-21 Canton d’origine
-22 Ancien numéro d’assuré AVS
-23 Nouveau numéro d’assuré AVS
-24 Activités professionnelles
-25 Champ destiné aux coordonnées
-26 Langue de correspondance
-27 Sexe
-28 Indications en vue du signalement et de la révocation
-dans le RIPOL
-29 Formation
+Système d’information du service civil. O
+
+Données
+
+Droits des utilisateurs
+A = Consultation
+B = Traitement (enregistrement, modification et téléchargement)
+CIVI
+
+Clients
+
+a
+
+b
+
+c
+
+A
+A
+
+A
+A
+
+B
+B
+
+d
+
+13.
+14.
+
+Canton d’origine
+Numéro d’assuré AVS
+
+1.3
+
+Données personnelles concernant la personne astreinte au service civil
+
+15.
+
+Numéro de système de la personne demandant à être
+admise au service civil ou de la personne astreinte au
+service civil
+Nom
+Prénom
+Adresse (y compris numéro de téléphone portable et
+adresse électronique)
+Date de naissance
+Lieu d’origine
+Canton d’origine
+Ancien numéro d’assuré AVS
+Nouveau numéro d’assuré AVS
+Activités professionnelles
+Champ destiné aux coordonnées
+Langue de correspondance
+Sexe
+
+16.
+17.
+18.
+19.
+20.
+21.
+22.
+23.
+24.
+25.
+26.
+27.
 
 11
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-B
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-
-A
-A
-A
-
-B
-B
-B
-
-A
-A
-B
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-B
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-B
-
-B
-
-A
-
-A
-A
-
-w
-
-824.095
-
-Travail d’intérêt général
-
-Données
-
-Droits des utilisateurs
-A = Consultation
-B = Traitement (enregistrement,
-modification et téléchargement)
-Organe d’exécution
-
-a
-2.
-
-b
-
-Clients
-
-c
-
-d
-
 e
 
 f
 
 g
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 h
 
@@ -1427,53 +1078,53 @@ j
 
 k
 
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
 l
 
-m n
+m
+
+n
 
 o
 
 p
 
+A
+A
+
+B
+B
+
+A
+A
+
 q
 
 r
 
-A
+s
 
-A
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
+t
 
 A
 
@@ -1487,125 +1138,381 @@ A
 
 A
 
-B
+A
 
-B
+A
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
 A
 A
 
 B
 B
-
-B
 B
 
 A
-A
-
-A
-A
-
 A
 A
 
 B
 B
-
-A
-A
-
-A
-
-B
-
 B
 
 A
-
 A
-
-A
-
-B
-
-A
-
 A
 
 B
-
+B
 B
 
 A
-
 A
-
 A
 
 B
+B
+B
+
+B
+B
+B
 
 A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+A
+A
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+
+u
+
+824.095
+
+Travail d’intérêt général
+
+Données
+
+Droits des utilisateurs
+A = Consultation
+B = Traitement (enregistrement, modification et téléchargement)
+CIVI
+
+a
+28.
+29.
+
+Indications en vue du signalement et de la révocation
+dans le RIPOL
+Formation
+
+2.
 
 Procédure d’admission
 
-2.1 Envoi de la demande en ligne
-30 Déclaration de la personne demandant à être admise
-au service civil qu’elle ne peut pas concilier le service
-militaire avec sa conscience
-31 Déclaration de la personne demandant à être admise
-au service civil qu’elle est disposée à effectuer le
-service civil conformément à la LSC
-32 Photocopie téléchargée de la carte d’identité ou
-du passeport
-33 Confirmation de l’envoi de la demande par la personne
-demandant à être admise au service civil
-2.2 Envoi de la demande en dehors d’E-ZIVI
-34 Formulaire de demande officiel téléchargé
-35 Déclaration de la personne demandant à être admise
-au service civil qu’elle ne peut pas concilier le service
-militaire avec sa conscience
-36 Déclaration de la personne demandant à être admise au
-service civil qu’elle est disposée à effectuer le service
-civil conformément à la LSC
-37 Photocopie téléchargée de la carte d’identité ou
-du passeport
-
-12
-
-s
-
-t
-
-u
-
-v
-
-w
-
-824.095
-
-Système d’information du service civil. O
-
-Données
-
-Droits des utilisateurs
-A = Consultation
-B = Traitement (enregistrement,
-modification et téléchargement)
-Organe d’exécution
-
-38 Date de réception de la demande d’admission
-
 Clients
-
-a
 
 b
 
 c
 
-d
+A
+
+B
+
+2.1
+
+Envoi de la demande en ligne
+
+30.
+
+Déclaration de la personne demandant à être admise au A
+service civil qu’elle ne peut pas concilier le service militaire avec sa conscience
+Déclaration de la personne demandant à être admise au A
+service civil qu’elle est disposée à effectuer le service
+civil conformément à la LSC
+Copie numérique de la carte d’identité ou du passeport A
+Confirmation de l’envoi de la demande par la personne A
+demandant à être admise au service civil
+
+A
+
+32.
+33.
+2.2
+
+Envoi de la demande en dehors d’E-ZIVI
+
+34.
+35.
+
+Formulaire de demande officiel téléchargé
+Déclaration de la personne demandant à être admise
+au service civil qu’elle ne peut pas concilier le service
+militaire avec sa conscience
+
+12
 
 e
 
@@ -1621,7 +1528,101 @@ j
 
 k
 
-m n
+l
+
+m
+
+n
+
+B
+A
+
+31.
+
+d
+
+A
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
 
 o
 
@@ -1629,260 +1630,72 @@ p
 
 q
 
+A
+
+B
+A
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+B
+B
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+
+B
+B
+
+A
+A
+
 r
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-l
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-A
-
-B
-B
-
-A
-
-A
-
-B
-B
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-B
-B
-
-A
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-A
-A
-A
-
-B
-B
-A
-B
-
-B
-B
-A
-A
-
-A
-A
-A
-B
-
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-B
-A
-
-A
-A
-
-B
-A
-
-A
-A
-
-B
-A
-
-A
-A
-
-A
-A
-
-B
-B
-
-A
-B
 
 s
 
@@ -1890,42 +1703,368 @@ t
 
 u
 
+824.095
+
+Système d’information du service civil. O
+
+Données
+
+Droits des utilisateurs
+A = Consultation
+B = Traitement (enregistrement, modification et téléchargement)
+CIVI
+
+36.
+
+a
+
+b
+
+c
+
+e
+
+f
+
+g
+
+h
+
+i
+
+j
+
+k
+
+A
+
+A
+
+B
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
 A
 
 A
 
-2.3 Administration de la procédure d’admission
-39 Compétence du centre régional ou de l’organe central
-pour la personne demandant à être admise au service
-civil ou pour la personne astreinte au service civil
-40 Aptitude
-41 Dernier grade militaire obtenu par la personne
-astreinte au service civil
-42 Jours de service militaire accomplis et restant à
-effectuer et catégorie de décompte APG
-43 Statut lors de l’admission: personne astreinte
-au service militaire ou conscrit
-44 Reconsidération d’une décision de non-entrée
-en matière ou de rejet
-45 Implication de la justice militaire
-46 Remarques concernant la demande d’admission
-47 Inscription en ligne à la journée d’introduction
-48 Inscription par l’organe d’exécution à la journée
-d’introduction
-49 Administration de la journée d’introduction
-50 Confirmation de la demande (en ligne)
+B
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+
+A
+
+B
+B
+
+A
+
+A
+
+B
+B
+
+A
+
+B
+B
+
+A
+
+B
+
+A
+
+A
+
+B
+
+A
+
+A
+
+B
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+
+A
+
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+37.
+38.
+
+Déclaration de la personne demandant à être admise
+au service civil qu’elle est disposée à effectuer le service civil conformément à la LSC
+Copie numérique de la carte d’identité ou du passeport
+Date de réception de la demande d’admission
+
+2.3
+
+Administration de la procédure d’admission
+
+39.
+
+Compétence du centre régional ou de l’organe central A
+pour la personne demandant à être admise au service civil ou pour la personne astreinte au service civil
+Aptitude
+A
+Dernier grade militaire obtenu par la personne astreinte A
+au service civil
+Jours de service militaire accomplis et restant à effec- A
+tuer; catégorie de décompte APG
+Statut lors de l’admission: personne astreinte au service A
+militaire ou conscrit
+Reconsidération d’une décision de non-entrée en
+A
+matière ou de rejet
+Implication de la justice militaire
+A
+Remarques concernant la demande d’admission
+A
+Inscription en ligne à la journée d’introduction
+A
+Inscription par le CIVI à la journée d’introduction
+A
+
+40.
+41.
+42.
+43.
+44.
+45.
+46.
+47.
+48.
 
 13
 
+Clients
+
+d
+
+l
+
+m
+
+n
+
+o
+
+p
+
 A
+
+B
+
+A
+
+A
+
+A
+
+B
+B
+
+A
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
 A
 
 A
 A
 
-v
+A
 
-w
+A
+
+B
+B
+
+A
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+
+B
+
+A
+
+A
+
+B
+
+A
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+A
+B
+B
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+
+A
+A
+A
+
+B
+A
+
+q
+
+r
+
+s
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+t
+
+u
 
 824.095
 
@@ -1935,30 +2074,58 @@ Données
 
 Droits des utilisateurs
 A = Consultation
-B = Traitement (enregistrement,
-modification et téléchargement)
-Organe d’exécution
+B = Traitement (enregistrement, modification et téléchargement)
+CIVI
 
-a
-51 Confirmation de la demande téléchargée
+49.
+50.
+51.
+52.
+53.
+54.
+55.
+56.
+
+Administration de la journée d’introduction
+Confirmation de la demande (en ligne)
+Téléchargement de la confirmation de la demande
 (en cas d’envoi en dehors d’E-ZIVI)
-52 Date de réception de la confirmation de la demande
-53 Décision concernant la demande d’admission
-54 Jours de service civil à accomplir
-55 Dossier de la personne demandant à être admise au
-service civil avec tous les documents de la procédure
-d’admission
-56 Correspondance entre la personne astreinte au service
-civil et l’organe d’exécution
+Date de réception de la confirmation de la demande
+Décision concernant la demande d’admission
+Jours de service civil à accomplir
+Dossier de la personne demandant à être admise au
+service civil contenant tous les documents de la procédure d’admission
+Correspondance entre la personne astreinte au service
+civil et le CIVI
+
 3.
 
+Affectations
+
+57.
+
+Liste de présence des cours de formation (présence et
+remarques)
+Données personnelles de l’enseignant (nom, prénom,
+sexe, numéro de téléphone portable et adresse électronique)
+Cours de formation du CIVI
+Inscription en ligne aux cours de formation
+Collaborateur responsable des enregistrements
+
+58.
+59.
+60.
+61.
+
+14
+
+Clients
+
+a
+
+b
+
 c
-
-d
-
-A
-
-B
 
 e
 
@@ -1968,320 +2135,284 @@ g
 
 h
 
-A
-
 i
 
 j
 
 k
 
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+d
+
+A
+A
+A
+
+A
+A
+A
+
+B
+A
+B
+
+A
+A
+A
+
+B
+A
+B
+
+B
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
 l
 
-m n
-
-B
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-
-A
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-A
+n
 
 o
 
 p
 
+A
+A
+
+B
+B
+B
+
+A
+B
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+
+B
+
+A
+
+A
+
+B
+
+B
+
+B
+
+B
+
+A
+
+m
+
+A
+A
+
+A
+A
+A
+
+B
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+A
+B
+
+B
+A
+B
+
+A
+A
+A
+
+B
+A
+B
+
+B
+A
+B
+
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+A
+B
+
 q
 
 r
-
-A
-
-A
-
-B
-
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-A
-
-A
-
-B
-
-A
 
 s
 
 t
 
+A
+
+A
+
+A
+A
+
+A
+
+A
+B
+
+A
+A
+
 u
-
-v
-
-A
-
-A
-
-A
-A
-
-A
-
-w
-
-Affectations
-
-57 Liste de présence des cours de formation (présence et
-remarques)
-58 Cours de formation de l’organe d’exécution suivis
-59 Collaborateur responsable des enregistrements
-60 Statut militaire en service long
-61 Nombre de jours de service supplémentaires
-volontaires
-62 Exemption du service en vertu de l’art. 13 LSC
-63 Photo passeport pour la carte de légitimation
-du service civil
-
-14
-
-b
-
-Clients
-
-B
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-A
-A
-
-B
-B
-B
-A
-
-A
-A
-A
-A
-
-B
-A
-A
-A
-
-A
-A
-B
-A
-
-A
-A
-A
-B
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-B
-
-B
-B
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-B
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-
-A
-A
-
-B
-
-A
-
-B
-
-B
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
 
 824.095
 
@@ -2291,29 +2422,24 @@ Données
 
 Droits des utilisateurs
 A = Consultation
-B = Traitement (enregistrement,
-modification et téléchargement)
-Organe d’exécution
+B = Traitement (enregistrement, modification et téléchargement)
+CIVI
 
-64 Remarques concernant la personne astreinte
-au service civil
-65 Évaluation de l’aptitude au travail
-66 Examen médical effectué par le médecin-conseil
-67 Résultat de la vérification de la réputation
-de la personne astreinte au service civil
-68 Résultat de la vérification de l’aptitude de la personne
-astreinte au service civil
-69 Convocations
-70 Jours de service planifiés et accomplis
-71 Déclaration des jours de service accomplis
-72 Motif du congé
-73 Procédures disciplinaires et pénales
-74 Interdiction d’accomplir des affectations
-75 Exclusion du service civil
-76 Libération ordinaire du service civil
-77 Libération avant terme du service civil
-78 Dossier contenant tous les documents de la personne
-astreinte au service civil, à l’exception de la documentation d’admission, de l’examen par le médecinconseil et des procédures disciplinaires et pénales
+62.
+63.
+64.
+65.
+66.
+67.
+68.
+69.
+70.
+71.
+72.
+73.
+74.
+75.
+76.
 
 15
 
@@ -2341,7 +2467,151 @@ j
 
 k
 
+Statut militaire en service long
 A
+Nombre de jours de service supplémentaires volontaires A
+Exemption du service en vertu de l’art. 13 LSC
+A
+Photo passeport pour la carte de légitimation du service
+civil
+Remarques concernant la personne astreinte au service A
+civil
+Évaluation de l’aptitude au travail
+A
+Examen médical effectué par le médecin-conseil
+A
+Résultat de la vérification de la réputation de la perA
+sonne astreinte au service civil
+Résultat de la vérification de l’aptitude de la personne A
+astreinte au service civil
+Communications entre la personne astreinte au service
+civil et l’établissement d’affectation en vue d’une convention d’affectation
+A
+Données relatives à l’affectation (convention
+d’affectation)
+Convocations
+A
+Jours de service planifiés et accomplis
+A
+Déclaration des jours de service accomplis
+A
+Motif du congé
+A
+
+A
+A
+A
+
+B
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+B
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+
+B
+
+B
+
+A
+
+B
+
+A
+B
+A
+
+A
+B
+A
+
+B
+
+A
+
+A
+
+A
+
+B
+B
+B
+
+A
+A
+A
+
+B
+B
+B
+
+B
+
+A
+A
+A
+
+B
+B
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
 
 A
 
@@ -2365,242 +2635,162 @@ A
 
 A
 
-A
-
-B
-A
 B
 
-B
 A
-B
 
 B
 
 B
 
-B
-B
 A
-B
-A
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-A
-A
-A
-B
-A
-B
-
-A
-A
-
-A
-
-A
-A
-
-A
-
-B
 
 A
 A
 A
 
 A
+A
+A
+A
 
+B
+A
+A
+
+B
+B
+B
+B
+
+A
 A
 A
 B
 
 B
+B
+B
+B
 
+A
+A
+A
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+A
+A
 A
 A
 
 l
 
-m n
+A
+
+m
+
+n
 
 o
 
 p
 
-q
-
-A
-
-B
-
-A
-
-B
-
-A
-
-B
-
-A
-
-B
-B
-B
-
-A
-A
-A
-
-B
-A
-A
-
-B
-
-A
-
-A
-
-B
-A
-A
-A
-B
-B
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-A
-B
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-A
-A
-A
-B
-A
-B
-
 r
 
 s
 
-A
-
 t
 
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+
+q
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+
 u
-
-v
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-A
-
-B
-
-A
-
-B
-B
-B
-B
-A
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-B
-B
-
-w
 
 824.095
 
@@ -2610,26 +2800,50 @@ Données
 
 Droits des utilisateurs
 A = Consultation
-B = Traitement (enregistrement,
-modification et téléchargement)
-Organe d’exécution
-
-79 Correspondance entre la personne astreinte
-au service civil et l’organe d’exécution
-80 Convention de report de la libération du service civil
-81 Congé à l’étranger
-82 Report de service
-83 Interruption d’affectation
-84 Caisse-maladie de la personne astreinte au service
-civil
-85 Coordonnées bancaires de la personne astreinte
-au service civil
-86 Certificat de travail après une affectation
-87 Données relatives aux demandes en dommagesintérêts
-
-Clients
+B = Traitement (enregistrement, modification et téléchargement)
+CIVI
 
 a
+77.
+78.
+79.
+80.
+81.
+82.
+
+83.
+84.
+85.
+86.
+87.
+88.
+89.
+90.
+91.
+
+16
+
+Procédures disciplinaires et pénales
+Interdiction d’accomplir des périodes de service
+Exclusion du service civil
+Libération ordinaire du service civil
+Libération avant terme du service civil
+Dossier contenant tous les documents de la personne
+astreinte au service civil, à l’exception de la documentation d’admission, de l’examen par le médecin-conseil
+et des procédures disciplinaires et pénales
+Correspondance entre la personne astreinte au service
+civil et le CIVI
+Convention de report de la libération du service civil
+Congé à l’étranger
+Report de service
+Interruption d’affectation
+Caisse-maladie de la personne astreinte au service civil
+Coordonnées bancaires de la personne astreinte au
+service civil
+Certificat de travail après une affectation
+Données relatives aux demandes en dommages-intérêts
+
+Clients
 
 b
 
@@ -2641,57 +2855,7 @@ e
 
 f
 
-A
-
-A
-
-B
-
-B
-
-A
-
-B
-
-A
-
-A
-
-B
-B
-B
-B
-B
-
-A
-B
-B
-B
-B
-
-A
-
-A
-
-B
-
-B
-
-B
-B
-
-B
-B
-
-A
-
-A
-
 g
-
-A
-
-B
 
 h
 
@@ -2699,624 +2863,700 @@ i
 
 j
 
+k
+
+B
+B
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+B
+B
+A
+
+A
+A
+A
+B
+B
+
+A
+A
+A
+A
+B
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+
+A
+A
+B
+A
+B
+
+B
+A
+A
+A
+A
+A
+
+A
+
+A
+
+B
+
+B
+
+B
+
+A
+
+B
+
+A
+
+B
+
+B
+
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+B
+B
+
+A
+A
+A
+A
+A
+B
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+A
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+B
+
+A
+B
+
+B
+B
+
+B
+
+A
+B
+
+l
+
+m
+
+n
+
+A
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+
+o
+
+p
+
+B
+B
+B
+B
+B
+B
+
+q
+
+r
+
+s
+
+t
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+
+A
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+B
+
+A
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+B
 B
 
 A
 
 A
 
-B
-A
-A
-A
-A
+u
 
-A
+824.095
 
-B
+Système d’information du service civil. O
 
-A
-A
-A
-A
-A
+Données
 
-B
+Droits des utilisateurs
+A = Consultation
+B = Traitement (enregistrement, modification et téléchargement)
+CIVI
 
-B
+a
 
-A
+Clients
 
-A
-A
+b
+
+c
+
+d
+
+e
+
+f
+
+g
+
+h
+
+i
+
+j
 
 k
 
 l
 
+m
+
+n
+
+o
+
+p
+
+q
+
+r
+
+A
+A
+A
+A
+A
 A
 
-m n
-
+A
+A
+A
+A
+A
 A
 
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
 A
 
 A
 
 A
 B
+A
+A
+A
+A
 
 4.
 
 Institutions demandant à être reconnues en tant qu’établissement d’affectation ou établissements d’affectation
 
-88
-89
-90
-91
-92
+92.
+93.
+94.
+95.
+96.
+97.
 
 Nom
 Adresse
 Interlocuteur
 Numéro de système
-Numéro d’identification de l’entreprise (IDE)
-
-16
-
-B
-B
-B
-A
-B
-
-B
-B
-B
-A
-B
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-o
-
-p
-
-q
-
-r
-
-B
-
-A
-
-B
-
-A
-
-B
-B
-B
-B
-B
-
-A
-
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-
-B
-
-B
-
-B
-B
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-s
-
-t
-
-u
-
-A
-A
-
-A
-
-A
-A
-A
-A
-
-B
-
-A
-
-A
-
-A
-
-B
-B
-
-A
-
-A
-
-B
-B
-B
-A
-B
-
-A
-A
-A
-A
-
-B
-B
-B
-A
-B
-
-A
-A
-A
-
-v
-
-w
-
-824.095
-
-Système d’information du service civil. O
-
-Données
-
-Droits des utilisateurs
-A = Consultation
-B = Traitement (enregistrement,
-modification et téléchargement)
-Organe d’exécution
-
-93 Domaine d’activité de l’établissement d’affectation au
-sens de l’art. 4 LSC
-94 Liste des cahiers des charges avec activités
-95 Exigences particulières concernant la réputation
+Numéro d’identification de l’entreprise
+Domaine d’activité de l’établissement d’affectation
+au sens de l’art. 4 LSC
+Liste des cahiers des charges avec activités
+Exigences particulières concernant la réputation
 des personnes astreintes au service civil
-96 Exigences particulières concernant l’aptitude
+Exigences particulières concernant l’aptitude
 des personnes astreintes au service civil
-97 Données internes: forme juridique, évaluation
-financière, aide financière, réexamen, statuts,
+Données internes: forme juridique, évaluation
+financière, aide financière, réexamen, statut,
 description, destinataire de la décision
-98 Données relatives au traitement de la demande
-99 Assujettissement à la contribution
-100 Décision de reconnaissance
-101 Données pour la demande d’aide financière
-102 Compétence du centre régional ou de l’organe
-central pour l’établissement d’affectation
-103 Données concernant les inspections
-104 Dossier avec tous les documents concernant
-l’établissement d’affectation
-105 Données relatives aux demandes
-en dommages-intérêts
+Données relatives au traitement de la demande
+Assujettissement à la contribution
+Décision de reconnaissance
+Données pour la demande d’aide financière
+
+98.
+99.
+100.
+101.
+102.
+103.
+104.
+105.
 
 17
 
-Clients
+A
+A
+A
+A
+A
+A
 
-a
+B
+B
+B
+A
+B
+B
 
-b
+A
+A
+A
+A
+A
+A
 
-c
+A
+A
+A
+A
+A
+A
 
-d
+A
+A
+A
+A
+A
+A
 
-e
+A
+A
+A
+A
+A
+A
 
-f
+B
+B
+B
+A
+B
+B
 
-g
+B
+B
+B
+A
+B
+B
 
-h
+A
+A
+A
+A
+A
+A
 
-i
+B
+B
+B
+A
+B
+B
 
-j
+A
+A
+A
+A
+A
+A
 
-k
+A
+A
+A
+A
+A
 
-m n
+A
+A
 
-o
+B
+B
 
-p
+A
+A
 
-q
+A
+A
 
-r
+A
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+A
+
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+A
+
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
 
 s
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-l
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-B
-
-A
-A
-
-A
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-B
-
-B
-
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-
-B
-B
-B
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-B
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-A
-A
-A
-A
-
-A
-
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-
-A
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-B
-
-B
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
 
 t
 
 u
-
-v
-
-w
 
 824.095
 
@@ -3326,13 +3566,8 @@ Données
 
 Droits des utilisateurs
 A = Consultation
-B = Traitement (enregistrement,
-modification et téléchargement)
-Organe d’exécution
-
-106 Correspondance entre l’établissement d’affectation
-et l’organe d’exécution
-5.
+B = Traitement (enregistrement, modification et téléchargement)
+CIVI
 
 Clients
 
@@ -3348,18 +3583,6 @@ e
 
 f
 
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
 g
 
 h
@@ -3368,74 +3591,131 @@ i
 
 j
 
+k
+
+106. Compétence du centre régional ou de l’organe central A
+pour l’établissement d’affectation
+107. Données concernant les inspections
+A
+108. Données concernant l’encadrement
+A
+109. Dossier contenant tous les documents concernant
+A
+l’établissement d’affectation
+110. Données relatives aux demandes en dommages-intérêts
+111. Correspondance entre l’établissement d’affectation et le A
+CIVI
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+A
+
+B
+
+A
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+B
+B
+B
+
+A
+A
+A
+
+B
+B
+B
+
+A
+A
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+B
+
+B
+B
+
+B
+A
+
+B
+
+B
+A
+
+B
+B
+
+5.
+
+Procédure de recours
+
+5.1
+
+Procédure de recours en matière d’admissions
+
+112. Date de réception et objet du recours
+113. Réponse
+114. Décision du Tribunal administratif fédéral
+5.2
+
+m
+
+n
+
 o
 
 p
 
 q
 
-B
-
-A
-
-A
-
-A
-A
-A
-
-B
-B
-B
-
-B
-
-B
-
-B
-
-B
-B
-B
-
-B
-B
-B
-
-B
-B
-B
-
-k
-
-l
-
-m n
-
-B
-
-A
-
-B
-
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-
-A
-
 A
 
 A
@@ -3445,87 +3725,88 @@ B
 A
 
 A
-A
-A
 
 A
 A
+
+B
+B
+B
+
+A
+A
+A
+
+B
+B
+A
+
+B
+B
+A
+
+B
+B
 A
 
 B
 B
 B
 
-Procédure de recours
-
-5.1 Procédure de recours en matière d’admissions
-107 Date de réception et objet du recours
-108 Réponse
-109 Décision du Tribunal administratif fédéral
-
 B
 B
 B
 
-5.2 Procédure de recours en matière d’affectations
-110 Recourant (personne astreinte au service civil
+A
+
+B
+
+B
+
+B
+
+B
+
+B
+
+A
+A
+
+B
+B
+
+B
+B
+
+B
+B
+
+B
+B
+
+B
+B
+
+Procédure de recours en matière d’affectations
+
+115. Recourant (personne astreinte au service civil
 ou établissement d’affectation)
-111 Date de réception et objet du recours
-112 Réponse
-113 Décision du Tribunal administratif fédéral
-
-A
-
-5.3 Procédures de recours en matière de reconnaissances
-114 Recourant (établissement d’affectation ou autorité
-cantonale du marché de l’emploi)
-115 Date de réception et objet du recours
-116 Réponse
+116. Date de réception et objet du recours
+117. Réponse
 
 18
 
-B
-
-B
-
-B
+l
 
 A
-
-A
-
-B
-
-B
-B
-
-B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-
-B
-B
 
 r
 
 s
-A
 
 t
 
 u
-
-v
-
-w
 
 824.095
 
@@ -3535,27 +3816,21 @@ Données
 
 Droits des utilisateurs
 A = Consultation
-B = Traitement (enregistrement,
-modification et téléchargement)
-Organe d’exécution
-
-117 Décision du Tribunal administratif fédéral
-
-19
+B = Traitement (enregistrement, modification et téléchargement)
+CIVI
 
 a
+118. Décision du Tribunal administratif fédéral
+5.3
 
 b
 
-B
-
-B
+A
 
 c
+A
 
 d
-
-Clients
 
 e
 
@@ -3565,28 +3840,78 @@ g
 
 h
 
+B
+
 i
+B
 
 j
-B
 
 k
 
 l
 
-m n
+m
+
+n
 
 o
 
-p
+B
 
-q
+B
 
-A
+Procédures de recours en matière de reconnaissances
+
+119. Recourant (établissement d’affectation ou autorité
+cantonale du marché de l’emploi)
+120. Date de réception et objet du recours
+121. Réponse
+122. Décision du Tribunal administratif fédéral
+
+19
+
+Clients
 
 A
 
 B
+
+B
+
+B
+
+B
+
+B
+
+A
+A
+A
+
+B
+B
+A
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+
+p
+
+q
 
 r
 
@@ -3595,10 +3920,6 @@ s
 t
 
 u
-
-v
-
-w
 
 824.095
 
