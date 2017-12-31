@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.3"
 title: "Loi sur le contrôle des finances"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/63105/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/226138/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12006"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur le contrôle des finances (LCCF)
 
 Etat au
-er
-1 janvier 2015
+1er janvier 2018
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 69 et 77 de la Constitution de la République et Canton de
@@ -83,11 +82,8 @@ Le CCF traite avec le Conseil d'Etat.
 
 Le Conseil d'Etat définit ses relations avec le CCF.
 
-o
-
-FO 2006 N 79
-1)
-RSN 101
+FO 2006 No 79
+1) RSN 101
 
 1
 
@@ -172,8 +168,7 @@ notamment sur:
 2
 
 Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-er
-et L du 20 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 janvier 2015
+et L du 20 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 er janvier 2015
 
 601.3
 a) les établissements cantonaux de droit public dotés de la personnalité
@@ -242,12 +237,9 @@ essentielles définies à l'article 13.
 3)
 4)
 
-er
-
-Teneur selon L du 24 juin 2014 (RSN 601; FO 2014 N° 28) avec effet au 1 janvier 2015
+Teneur selon L du 24 juin 2014 (RSN 601; FO 2014 N° 28) avec effet au 1er janvier 2015
 Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-er
-et L du 20 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 janvier 2015
+et L du 20 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 er janvier 2015
 
 3
 
@@ -280,9 +272,16 @@ neuchâteloise sur d'autres sites informatiques que celui de l'Etat.
 Les collaborateurs du CCF qui ont connaissance de faits soumis au secret
 sont eux-mêmes tenus au secret. Il en est de même pour les mandataires (art.
 10) auxquels recourt le CCF.
+Protection des
+données
+
+Art. 17a5) Le CCF peut accéder en ligne à toutes les données nécessaires à
+l'accomplissement des tâches mentionnées aux articles 13 à 15 de la présente
+loi, y compris les données sensibles et les données soumises au secret fiscal.
+
 Communication
 
-Art. 185) 1Le secrétariat général du Grand Conseil remet au CCF tout acte du
+Art. 186) 1Le secrétariat général du Grand Conseil remet au CCF tout acte du
 Grand Conseil ayant une portée financière.
 2
 
@@ -301,7 +300,7 @@ régulièrement le chef ou la cheffe du CCF pour un échange de vues.
 Relations avec le
 Grand Conseil
 
-Art. 206) En cas de besoin, les organes du Grand Conseil s'adressent au
+Art. 207) En cas de besoin, les organes du Grand Conseil s'adressent au
 CCF par la commission de gestion ou par la commission des finances. Ces
 dernières entretiennent des contacts réguliers avec le CCF.
 
@@ -311,10 +310,27 @@ Rapports de
 contrôle d'audit
 interne
 
-Art. 217) 1Le CCF consigne le résultat de ses investigations dans un rapport
+Art. 218) 1Le CCF consigne le résultat de ses investigations dans un rapport
 qu'il adresse aux membres du Conseil d'Etat, au chancelier d'Etat et à l'organe
 contrôlé, ainsi qu'aux services centraux de l'administration cantonale s'ils sont
 concernés par une partie des observations émises.
+5)
+
+6)
+7)
+
+8)
+
+4
+
+Introduit par L du 5 décembre 2017 (RSN 150.5; FO 2017 No 52) avec effet au 1er janvier
+2018
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+et L du 20 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 er janvier 2015
+Teneur selon L du 24 juin 2014 (RSN 601; FO 2014 N° 28) avec effet au 1er janvier 2015
+
+601.3
 2
 
 Lorsqu'il constate une lacune ou une erreur, le CCF fixe à l'organe contrôlé un
@@ -324,21 +340,6 @@ délai pour y remédier; il peut formuler des propositions.
 Le CCF invite les organes contrôlés à prendre position, dans un délai
 déterminé, sur les observations et les recommandations émises dans ses
 rapports. Si l'organe contrôlé ne se prononce pas dans le délai fixé, ou s'il ne
-5)
-6)
-
-7)
-
-4
-
-Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-er
-et L du 20 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 janvier 2015
-er
-Teneur selon L du 24 juin 2014 (RSN 601; FO 2014 N° 28) avec effet au 1 janvier 2015
-
-601.3
 donne pas suite aux recommandations émises, le CCF soumet le cas, avec
 ses propositions, au chef ou à la cheffe du département intéressé et au
 président ou à la présidente du Conseil d'Etat.
@@ -347,7 +348,7 @@ président ou à la présidente du Conseil d'Etat.
 En cas de divergence, le chef ou la cheffe du département intéressé ou le
 président ou la présidente du Conseil d'Etat saisit le Conseil d'Etat qui statue
 définitivement.
-Rapport d'audit sur Art. 21a8) 1Le CCF établit un rapport succinct sur les comptes annuels de
+Rapport d'audit sur Art. 21a9) 1Le CCF établit un rapport succinct sur les comptes annuels de
 les comptes
 l'Etat et l'adresse au Grand Conseil.
 annuels de l'Etat
@@ -362,16 +363,15 @@ par analogie.
 Découverte
 d'irrégularités
 
-Art. 229) 1S'il découvre des irrégularités propres à entraîner le dépôt de
+Art. 2210) 1S'il découvre des irrégularités propres à entraîner le dépôt de
 mesures conservatoires, le CCF prend immédiatement toutes les mesures
 nécessaires et avise sans tarder le chef ou la cheffe du département intéressé,
 le Conseil d'Etat et les bureaux de la commission des finances et de la
 commission de gestion du Grand Conseil.
-2
+2Le CCF signale au ministère public les infractions qui se poursuivent d'office
 
-Le CCF signale au ministère public les infractions qui se poursuivent d'office
 et dont il a connaissance dans le cadre de ses activités.
-Rapport de gestion Art. 2310) 1Le CCF présente au Conseil d'Etat un rapport annuel de gestion.
+Rapport de gestion Art. 2311) 1Le CCF présente au Conseil d'Etat un rapport annuel de gestion.
 et d'activité
 Ce rapport est communiqué au Grand Conseil.
 2
@@ -383,7 +383,7 @@ Consultation et
 publicité des
 documents
 
-Art. 2411) 1Les rapports cités à l'article 21a, alinéa 1, et à l'article 23, alinéa 1,
+Art. 2412) 1Les rapports cités à l'article 21a, alinéa 1, et à l'article 23, alinéa 1,
 sont publics.
 2
 
@@ -396,23 +396,15 @@ Toutefois, le CCF peut en toute indépendance prendre la décision de rendre
 l'un de ses rapports public. Le CCF peut également décider d'un accès limité
 ou assorti de charges comme le prévoit la loi sur la transparence aux articles
 24 et 25.
-
-8)
-
-er
-
-Introduit par L du 24 juin 2014 (RSN 601; FO 2014 N° 28) avec effet au 1 janvier 2015
-Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-er
-et L du 20 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 janvier 2015
-10)
-Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-er
-et L du 20 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 janvier 2015
-11)
-er
-Teneur selon L du 24 juin 2014 (RSN 601; FO 2014 N° 28) avec effet au 1 janvier 2015
 9)
+
+Introduit par L du 24 juin 2014 (RSN 601; FO 2014 N° 28) avec effet au 1 er janvier 2015
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+et L du 20 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 er janvier 2015
+11) Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+et L du 20 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 er janvier 2015
+12) Teneur selon L du 24 juin 2014 (RSN 601; FO 2014 N° 28) avec effet au 1 er janvier 2015
+10)
 
 5
 
@@ -423,34 +415,25 @@ Modification du
 droit en vigueur
 
 Art. 25 Les modifications du droit en vigueur figurent en annexe.
-Art. 2612)
+Art. 2613)
 
 Entrée en vigueur
 
 Art. 27
 
-1
+1La présente loi est soumise au référendum facultatif.
 
-La présente loi est soumise au référendum facultatif.
-
-2
-
-Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
-
-3
-
-Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
+2Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
+3Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
 Loi promulguée par le Conseil d’Etat le 4 décembre 2006.
 L’entrée en vigueur est fixée avec effet au 1er janvier 2007.
 
-12)
+13)
 
 6
 
-er
-
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 
 601.3
 Annexe
@@ -458,33 +441,30 @@ Annexe
 
 Modification du droit en vigueur
 Le droit en vigueur est modifié comme suit:
-1. Loi sur les finances, du 21 octobre 198013)
+1. Loi sur les finances, du 21 octobre 198014)
 Art. 48 à 57
 Abrogés
 2. Le terme "inspection des finances" est remplacé par celui de "contrôle
 cantonal des finances" dans les textes suivants:
-a) article 33, alinéa 2, de la loi sur la viticulture (LVit), du 30 juin 197614);
+a) article 33, alinéa 2, de la loi sur la viticulture (LVit), du 30 juin 197615);
 b) chiffre 3 de l'annexe intitulée "Liste des fonctions de l'administration
 cantonale incompatibles avec le mandat de député au Grand Conseil" à
-la loi sur les droits politiques (LDP), du 17 octobre 198415);
+la loi sur les droits politiques (LDP), du 17 octobre 198416);
 c) article 7, alinéa 1, lettre b, de la loi sur la haute surveillance de la gestion
 du Tribunal cantonal et l'exercice des autres compétences du Grand
 Conseil en matière judiciaire (loi sur la haute surveillance, LHS), du 27
-janvier 200416);
+janvier 200417);
 d) article 38, alinéa 2, du décret portant adhésion du canton de Neuchâtel à
 la convention visant à la création de la Haute école ARC NeuchâtelBerne-Jura et portant abrogation des dispositions légales relatives à la
-Haute école neuchâteloise (HEN), du 28 janvier 200417).
+Haute école neuchâteloise (HEN), du 28 janvier 200418).
 
-13)
+14)
 
 RSN 601
 RSN 916.120
+16) RSN 141
+17) RSN 151.110
+18) RSN 416.67
 15)
-RSN 141
-16)
-RSN 151.110
-17)
-RSN 416.67
-14)
 
 7
