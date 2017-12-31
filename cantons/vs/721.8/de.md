@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.8"
 title: "Gesetz über die Nutzbarmachung der Wasserkräfte"
 lang: "de"
-version: "2017-03-15"
-source: "https://lex.vs.ch/api/fr/texts_of_law/721.8/versions/2115/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/721.8/versions/3377/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18674"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Nutzbarmachung der Wasserkräfte
 
 (kWRG)
 
-vom 28.03.1990 (Stand 15.03.2017)
+vom 28.03.1990 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -607,7 +607,7 @@ beschliesst:
 
 ###### Art. 60 \* 5. Erweiterungs- und Modernisierungsinvestitionen
 
-<sup>1</sup> Modernisierungsinvestitionen, welche die Verbesserung der Energiequalität oder der Energieproduktion zum Inhalt haben und innerhalb der zweiten Hälfte der Konzessionsdauer mit der Zustimmung des verfügungsberechtigten GErweiterungs- und Modernisierungsinvestitionen, welche die Verbesserung der Energiequalität oder der Energieproduktion zum Inhalt haben und mit der Zustimmung des verfügungsberechtigten Gemeinwesens verwirklicht wurden, sind dem Konzessionär im Rahmen der Ausübung des Heimfalls zu vergüten.emeinwesens verwirklicht wurden, sind dem Konzessionär im Rahmen der Ausübung des Heimfalls zu vergüten.
+<sup>1</sup> Erweiterungs- und Modernisierungsinvestitionen, welche die Verbesserung der Energiequalität oder der Energieproduktion zum Inhalt haben und mit der Zustimmung des verfügungsberechtigten Gemeinwesens verwirklicht wurden, sind dem Konzessionär im Rahmen der Ausübung des Heimfalls zu vergüten.
 
 <sup>2</sup> Die Vergütung bezieht sich nur auf Anlagen, die unentgeltlich heimfallen, und entspricht höchstens dem Restwert der Investitionen bei einer branchenüblichen Abschreibung unter Berücksichtigung der Veränderung des Geldwerts.
 
@@ -718,9 +718,13 @@ Diese Beträge können entsprechend erhöht werden, wenn die verlangten Prüfung
 
 <sup>1</sup> … \*
 
+<sup>1<sup>bis</sup></sup> Zehn Prozent der vom Kanton erhobenen Wasserzinsen und der besonderen Wasserkraftsteuer werden nach den üblichen Bedingungenin einen verzinslichen Spezialfonds angelegt, der vom zuständigen Departement verwaltet wird. \*
+
 <sup>2</sup> Dieser Fonds wird zum Kauf oder Rückkauf von Wasserkraftanlagen oder zum Erwerb von Beteiligungsrechten an Gesellschaften, die solche Anlagen betreiben, verwendet. \*
 
 <sup>3</sup> Dieser Fonds kann auch in Form von finanziellen Beiträgen, Beiträgen à fonds perdu, zinslosen oder anderweitig günstigen Darlehen zur Erfüllung der für die WEG in Artikel 2 des Gesetzes über die Walliser Elektrizitätsgesellschaft festgelegten Ziele verwendet werden. \*
+
+<sup>3<sup>bis</sup></sup> Bis 2035 kann dieser Fonds auch zur Finanzierung der im kantonalen Energiegesetz vorgesehenen Finanzhilfen und Fördermassnahmen verwendet werden, sofern der Saldo des Fonds 150 Millionen Franken beträgt.
 
 <sup>4</sup> Falls die ordentlichen Mittel des Finanzierungsfonds nicht zur Deckung des Bedarfs der WEG ausreichen, kann der Staatsrat dem Fonds Vorschüsse in Form von Darlehen gewähren.
 
@@ -739,6 +743,8 @@ Diese Beträge können entsprechend erhöht werden, wenn die verlangten Prüfung
 <sup>1</sup> Der Kanton erhebt von jedem Betrieb, der Wasserkräfte ausnutzt, von der Inbetriebsetzung des Werkes an, eine besondere Wasserkraftsteuer, welche 60 Prozent des nach dem Bundesgesetz über die Nutzbarmachung der Wasserkräfte vorgesehenen Höchstansatzes beträgt.
 
 <sup>2</sup> … \*
+
+<sup>2<sup>bis</sup></sup> Fünfzehn Prozent der gesamten vom Kanton beziehbaren besonderen Wasserkraftsteuer werden jedes Jahr in einem Finanzierungsfonds angelegt, der zur Erhöhung des Aktienkapitals der Walliser Elektrizitätsgesellschaft (WEG) dient. Dieser Fonds wird dem Kanton und den Gemeinden zur Verfügung gestellt, welche ihn im Verhältnis zu ihren Rechten an der nach diesem Gesetz organisierten Gesellschaft benützen. \*
 
 <sup>3</sup> Dieser Fonds ist von allen Steuern befreit und wird vom zuständigen Departement verwaltet.
 
@@ -1062,6 +1068,8 @@ CSW RO/AGS 1990 f 11, 172 | d 11, 180
 | 10.11.2016 | 15.03.2017 | Art. 70a | eingefügt | BO/Abl. 49/2016, 12/2017 |
 | 10.11.2016 | 15.03.2017 | Art. 99 Abs. 1 | geändert | BO/Abl. 49/2016, 12/2017 |
 | 10.11.2016 | 15.03.2017 | Art. 102 Abs. 4 | geändert | BO/Abl. 49/2016, 12/2017 |
+| 10.11.2016 | 01.01.2018 | Art. 70 Abs. 1<sup>bis</sup> | eingefügt | BO/Abl. 49/2016, 34/2017 |
+| 10.11.2016 | 01.01.2018 | Art. 71 Abs. 2<sup>bis</sup> | eingefügt | BO/Abl. 49/2016, 34/2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1127,10 +1135,12 @@ CSW RO/AGS 1990 f 11, 172 | d 11, 180
 | Art. 69 | 15.09.2011 | 01.01.2012 | totalrevidiert | BO/Abl. 38/2011 |
 | Art. 70 | 10.11.2016 | 15.03.2017 | totalrevidiert | BO/Abl. 49/2016, 12/2017 |
 | Art. 70 Abs. 1 | 12.03.2014 | 01.01.2015 | aufgehoben | BO/Abl. 15/2014 |
+| Art. 70 Abs. 1<sup>bis</sup> | 10.11.2016 | 01.01.2018 | eingefügt | BO/Abl. 49/2016, 34/2017 |
 | Art. 70 Abs. 2 | 15.12.2004 | 01.06.2005 | geändert | BO/Abl. 2/2005 |
 | Art. 70 Abs. 3 | 15.12.2004 | 01.06.2005 | geändert | BO/Abl. 2/2005 |
 | Art. 70a | 10.11.2016 | 15.03.2017 | eingefügt | BO/Abl. 49/2016, 12/2017 |
 | Art. 71 Abs. 2 | 12.03.2014 | 01.01.2015 | aufgehoben | BO/Abl. 15/2014 |
+| Art. 71 Abs. 2<sup>bis</sup> | 10.11.2016 | 01.01.2018 | eingefügt | BO/Abl. 49/2016, 34/2017 |
 | Art. 71 Abs. 4 | 15.12.2004 | 01.06.2005 | geändert | BO/Abl. 2/2005 |
 | Art. 87 | 15.12.2004 | 01.06.2005 | aufgehoben | BO/Abl. 2/2005 |
 | Art. 88 | 15.12.2004 | 01.06.2005 | aufgehoben | BO/Abl. 2/2005 |
