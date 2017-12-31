@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "822.111"
 title: "Abfallverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/104484/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/104488/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20044"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 822.111
 
 Abfallverordnung (AbfV)
-vom 11.02.2004 (Stand 01.01.2009)
+vom 11.02.2004 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 18 Absatz 2, 25 Absatz 5 und 36 des Gesetzes über die Abfälle vom 18. Juni 2003 (Abfallgesetz, AbfG1)),
@@ -82,9 +82,8 @@ Art. 7
 Entsorgung der Siedlungsabfälle
 1
 Die Gemeinden können vorschreiben, dass Siedlungsabfälle sowie andere
-Abfälle vergleichbarer Zusammensetzung aus Betrieben (Industrie, Gewerbe,
-Handel, Dienstleistung usw.) dem kommunalen Sammeldienst zu übergeben
-sind.
+Abfälle vergleichbarer Zusammensetzung aus Unternehmen mit weniger als
+250 Vollzeitstellen dem kommunalen Sammeldienst zu übergeben sind. *
 Art. 8
 Tiefbauamt des Kantons
 1
@@ -99,29 +98,28 @@ Kleine Mengen
 1
 Als kleine Mengen von Sonderabfällen aus Haushalt und Kleingewerbe gelten
 insbesondere
-a
-b
+a*
+b*
 
-reine und mit anderen Materialien vermischte Medikamente, Chemikalien
-und Hilfsmittel für Haushalt, Garten und Hobby,
-nicht branchenübliche Sonderabfälle aus dem Kleingewerbe in Mengen,
-wie sie gewöhnlich im Haushalt anfallen.
+reine und mit anderen Materialien vermischte Medikamente, Chemikalien,
+Altöle und Hilfsmittel für Haushalt, Garten und Hobby,
+nicht betriebsspezifische Sonderabfälle aus dem Kleingewerbe bis zu 20
+Kilogramm pro Anlieferung.
 
 Art. 10
 Rücknahmestellen
 1
 Rücknahmestellen sind vom Kanton bezeichnete Verkaufsgeschäfte des
 Fachhandels, die kleine Mengen von Sonderabfällen aus dem Haushalt zurücknehmen.
+Art. 11
+Entsorgung durch die Gemeinde
+1
+Als Kleingewerbe gilt ein Unternehmen mit weniger als zehn Vollzeitstellen. *
 
 3
 
 822.111
 
-Art. 11
-Entsorgung durch die Gemeinde
-1
-Als Kleingewerbe gilt ein Betrieb, in dem neben dem Arbeitgeber nicht mehr
-als 400 Stellenprozente besetzt sind.
 2
 
 Öffentliche Sammelstellen sind von oder im Auftrag der Gemeinde betriebene
@@ -134,12 +132,11 @@ Sonderabfälle.
 4
 
 Die Gemeinde fördert die Entsorgung kleiner Mengen von Sonderabfällen indem sie
-a
+a*
 b
 c
 
-regelmässig Sammlungen durchführt und Sammelstellen für Mineralöl,
-Speiseöl, Leuchtstoffröhren und Batterien betreibt,
+regelmässig Sammlungen durchführt,
 ständige Sammelstellen für kleine Mengen von Sonderabfällen nach Artikel 9 betreibt oder
 andere, gleichwertige Entsorgungsmöglichkeiten anbietet.
 
@@ -151,29 +148,14 @@ Soweit die Gesetzgebung nichts anderes bestimmt, richtet sich die Entsorgung der
 2
 
 Bauabfälle dürfen nur an Abfallanlagen abgegeben werden, die über die notwendigen Bewilligungen verfügen.
-Art. 13
-Bauabfälle
-1
-Als Bauabfälle gelten insbesondere
-a
-b
-c
-d
+Art. 13 *
 
-Aushub-, Abraum- und Ausbruchmaterial,
-mineralische Bauabfälle ("Bauschutt"),
-brennbare Bauabfälle,
-andere Bauabfälle ("Bausperrgut").
+…
 
 Art. 14
 Recyclingbaustoffe
 1
 Mineralische Bauabfälle gelten so lange als Abfall, bis sie zu einem normierten Recyclingbaustoff aufbereitet sind.
-
-822.111
-
-4
-
 2
 
 Als normierte Recyclingbaustoffe gelten insbesondere Dachziegelgranulat,
@@ -182,13 +164,25 @@ Asphaltgranulat, Recycling-Kiessand P, Recycling-Kiessand A, Recycling-Kiessand 
 
 Für die Zusammensetzung der einzelnen Recyclingbaustoffe sowie für deren
 Qualität und Verwendungsmöglichkeit ist die Richtlinie für die Verwertung mineralischer Bauabfälle des Bundesamtes für Umwelt (BAFU), 2006, massgebend. *
+3a
+
+Asphaltgranulat in loser Form darf ohne Deckschicht nicht verwendet werden. *
+
+822.111
+
+4
+
 4
 
 Wird die erforderliche Qualität nicht erreicht, muss das Material entweder wieder aufbereitet und die Qualität des neu hergestellten Recyclingbaustoffs vor
 der Verwendung erneut beurteilt werden oder es ist auf einer bewilligten Deponie abzulagern.
 5
 
-Recyclingbaustoffe gelten als Abfall, wenn sie unter Missachtung der Verwendungseinschränkungen der in Absatz 3 genannten Richtlinie eingesetzt werden.
+Recyclingbaustoffe gelten als Abfall, wenn sie unter Missachtung der Verwendungseinschränkungen der in Absatz 3 genannten Richtlinie oder unter Missachtung von Absatz 3a eingesetzt werden. *
+6
+
+Wer Recyclingbaustoffe abgibt, muss seine Kundinnen und Kunden in geeigneter Weise über die Verwendungseinschränkungen von Recyclingbaustoffen
+informieren. *
 Art. 15
 Entsorgungsnachweis
 1
@@ -201,46 +195,39 @@ Die Bauherrschaft sorgt für die Erstellung und Aufbewahrung des Entsorgungsnach
 3
 
 Das AWA oder die Fachstelle für Abfall der Gemeinde kann den Entsorgungsnachweis während der Aufbewahrungsfrist jederzeit einsehen oder herausverlangen. *
-Art. 16
-Grössere Bau- und Abbrucharbeiten
-1
-Als grössere Bau- und Abbrucharbeiten gelten
-a
-b
-c
+Art. 16 *
 
-bei Neubau: mehr als 3000 Kubikmeter umbautes Volumen,
-bei Umbau: mehr als 1000 Kubikmeter umbautes Volumen,
-bei Abbruch: mehr als 500 Kubikmeter umbautes Volumen.
-2
-Der Abbruch nach Absatz 1 Buchstabe c umfasst auch Abbrucharbeiten innerhalb von Gebäuden.
+…
+
 Art. 17
-Deklaration der Entsorgungswege
+Entsorgungskonzept *
 1
-Die Deklaration der Entsorgungswege zeigt auf, dass und wie eine rechtmässige Entsorgung möglich ist.
-
-5
+Das Entsorgungskonzept zeigt auf, dass und wie eine rechtmässige Entsorgung möglich ist. *
 2
 
-a
-b
-c
+Es enthält mindestens Angaben *
+
+a*
+b*
+c*
 d
 
-822.111
-Sie enthält mindestens Angaben
-zur Bezeichnung der Baustelle,
-zur Art der anfallenden Abfälle,
-zur Menge der erwarteten Abfälle,
+zur Art, Qualität und Menge der anfallenden Abfälle,
+…
+…
 zum Ort der Entsorgung der Abfälle.
 
 Art. 18
 Genehmigung
 1
-Die Bewilligungsbehörde holt vor der Genehmigung der Deklaration der Entsorgungswege den Fachbericht des AWA ein. *
+Die Bewilligungsbehörde genehmigt in ihrer Verfügung das Entsorgungskonzept. *
 2
 
-Sie genehmigt in ihrer Verfügung die Deklaration der Entsorgungswege.
+…*
+
+5
+
+822.111
 
 3
 
@@ -248,7 +235,7 @@ Sind die Angaben nach Artikel 17 im Zeitpunkt der Verfügung noch nicht möglich
 Baugesetzes vom 9. Juni 1985 (BauG1)).
 4
 
-Die Bewilligungsbehörde eröffnet die Verfügung auch dem AWA. *
+…*
 
 2.3.3 Ausgediente Sachen
 Art. 19
@@ -271,15 +258,6 @@ Art. 20a * Bewilligungsfreie Anlagen
 1
 Keine kantonale Betriebsbewilligung benötigen insbesondere
 a
-
-1)
-2)
-
-Anlagen zur Verwertung von kompostier- oder vergärbaren Abfällen, deren Behandlungskapazität weniger als 1000 Tonnen pro Jahr beträgt,
-BSG 721.0
-BSG 721.1
-
-822.111
 b
 c
 d
@@ -288,36 +266,46 @@ f
 g
 h
 i
-k
+1)
+2)
+3)
 
-6
-
+Anlagen zur Verwertung von kompostier- oder vergärbaren Abfällen, deren Behandlungskapazität weniger als 1000 Tonnen pro Jahr beträgt,
 Aufbereitungsplätze für mineralische Bauabfälle, die weniger als 100 Kubikmeter pro Jahr aufbereiten,
 Unternehmen und Sammelstellen nach Artikel 8 Absatz 2 der Verordnung
 des Bundesrates vom 22. Juni 2005 über den Verkehr mit Abfällen
-(VeVA1)),
+(VeVA3)),
 Sammelstellen der Gemeinden,
 Materialabbaustellen, die Aushub zur Auffüllung entgegennehmen,
 Werkstätten, die Altkleider sortieren,
 Betriebe, die Bauabfälle nur zwischenlagern,
 Betriebe, die nur ihre eigenen Produktionsabfälle behandeln,
 öffentliche Abfallumladestationen,
+BSG 721.0
+BSG 721.1
+SR 814.610
+
+822.111
+k*
+
+6
+
 Betriebe, die nur tierische Nebenprodukte im Sinne der Verordnung des
-Bundesrates vom 23. Juni 2004 über die Entsorgung von tierischen
-Nebenprodukten (VTNP2)) entsorgen.
+Bundesrates vom 25. Mai 2011 über die Entsorgung von tierischen
+Nebenprodukten (VTNP)1) entsorgen.
 
 Art. 21
 Verfahren
 1
 Benötigt die Abfallanlage keine anderen Bewilligungen, richtet sich das Verfahren nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege
-(VRPG3)).
+(VRPG2)).
 2
 
-Benötigt die Abfallanlage weitere Bewilligungen, richtet sich das Verfahren zudem nach dem Koordinationsgesetz vom 21. März 1994 (KoG 4)).
+Benötigt die Abfallanlage weitere Bewilligungen, richtet sich das Verfahren zudem nach dem Koordinationsgesetz vom 21. März 1994 (KoG 3)).
 Art. 22
 Einreichung des Gesuchs
 1
-Das Betriebsbewilligungsgesuch ist beim AWA einzureichen. *
+Das Betriebsbewilligungsgesuch ist beim AWA einzureichen. Es ist das amtliche Formular zu verwenden. *
 2
 
 Wird die Betriebsbewilligung im koordinierten Verfahren nach dem KoG erteilt,
@@ -331,12 +319,25 @@ Das Betriebsbewilligungsgesuch hat alle für die Beurteilung der Abfallbehandlun
 Das AWA legt die notwendigen Beurteilungsgrundlagen für die verschiedenen
 Anlagetypen fest. Es arbeitet dabei mit Branchenverbänden zusammen. *
 
+3 Bauten und Anlagen auf belasteten Standorten
+Art. 24
+
+Entsorgungskonzept
+1. Verfahren *
+1
+Für das Entsorgungskonzept gilt grundsätzlich die Regelung nach Artikel 17
+und 18. *
+2
+
+Die Bewilligungsbehörde holt vor der Genehmigung des Entsorgungskonzepts den Fachbericht des AWA ein. *
+3
+
 1)
 2)
 3)
-4)
 
-SR 814.610
+Die Bewilligungsbehörde eröffnet die Verfügung auch dem AWA. *
+
 SR 916.441.22
 BSG 155.21
 BSG 724.1
@@ -345,17 +346,10 @@ BSG 724.1
 
 822.111
 
-3 Bauten und Anlagen auf belasteten Standorten
-Art. 24
-Verfahren
-1
-Für die Deklaration der Entsorgungswege gilt grundsätzlich die Regelung
-nach Artikel 17 und 18.
 Art. 25
-Deklaration der Entsorgungswege
+2. Inhalt *
 1
-Zusätzlich zu den Angaben nach Artikel 17 Absatz 2 hat die Deklaration der
-Entsorgungswege mindestens zu enthalten:
+Zusätzlich zu den Angaben nach Artikel 17 Absatz 2 hat das Entsorgungskonzept mindestens zu enthalten *
 a
 b
 
@@ -391,30 +385,54 @@ die zu treffen sind, gestützt auf die bereits vorhandenen Angaben beurteilt
 werden können.
 
 Art. 27
-2. Inhalt der Voruntersuchung
+2. Inhalt und Fachkompetenz *
 1
 Die Voruntersuchung enthält insbesondere
 a
 
-1)
-
 die notwendigen Angaben zur Beurteilung des Standortes nach Artikel 8
 der Verordnung des Bundesrates vom 26. August 1998 über die Sanierung von belasteten Standorten (Altlasten-Verordnung, AltlV 1)),
+b
+die Beurteilung der bestehenden und der geplanten Meteorentwässerung.
+2
+Die Verfasserin oder der Verfasser der Voruntersuchung muss über die erforderliche Fachkompetenz verfügen und der Behörde auf deren Verlangen die
+entsprechenden Nachweise vorlegen. *
+
+1)
+
 SR 814.680
 
 822.111
-b
 
 8
 
-die Beurteilung der bestehenden und der geplanten Meteorentwässerung.
-
 4 Finanzierung
+Art. 27a * Übermässige Belastung
+1
+Die Kosten für die Untersuchung, Überwachung und Sanierung von Gemeindedeponien belasten die Gemeinde finanziell übermässig, soweit der Schwellenwert überschritten wird.
+2
+
+Der Schwellenwert ergibt sich aus der Multiplikation des harmonisierten Steuerertragsindexes mit der mittleren Wohnbevölkerung und dem zumutbaren Beitrag pro Einwohner, dividiert durch Hundert.
+3
+
+Die Berechnung des harmonisierten Steuerertragsindexes richtet sich nach
+den Artikeln 8 und 9 des Gesetzes vom 27. November 2000 über den Finanzund Lastenausgleich (FILAG)1).
+4
+
+Die Ermittlung der mittleren Wohnbevölkerung richtet sich nach den Artikeln 7
+und 9 FILAG.
+5
+
+Der zumutbare Beitrag pro Einwohner beträgt 500 Franken.
+
 Art. 28
 Sicherheitsleistung
 1
 Die Sicherheitsleistung wird freigegeben, wenn die Voraussetzungen für ihre
 Leistung nicht mehr gegeben sind.
+Art. 28a * Abfallabgabe
+1
+Die Abfallabgabe beträgt zehn Franken pro Tonne angelieferter Abfälle.
 Art. 29
 Verträge des Kantons mit ausserkantonalen Anlagen
 1
@@ -429,6 +447,15 @@ Statistiken und Abrechnung
 1
 Die abgabepflichtigen Betreiberinnen und Betreiber von Anlagen stellen dem
 AWA innerhalb von 30 Tagen die Statistik über die Abfallmengen des vergangenen Halbjahres zu. *
+
+1)
+
+BSG 631.1
+
+9
+
+822.111
+
 2
 
 Das AWA stellt die Abfallabgabe halbjährlich aufgrund der angelieferten Abfallmengen in Rechnung. *
@@ -447,10 +474,6 @@ Schlacke aus Anlagen zur Verbrennung von Siedlungsabfällen, die aus
 der Verbrennung von Abfällen aus dem Kanton Bern entstanden ist,
 ausserkantonale Abfälle, die im Ursprungskanton bereits mit einer kantonalen Abfallabgabe belastet worden sind,
 Rückstände aus der mechanischen Sortierung von Bauabfällen ("Feinfraktion").
-
-9
-
-822.111
 
 5 Vollzug
 Art. 32
@@ -479,6 +502,11 @@ AWA
 1. Funktion *
 1
 Das AWA ist die kantonale Fachstelle für die Abfallbewirtschaftung. *
+
+822.111
+
+10
+
 Art. 34
 2. Zuständigkeiten
 1
@@ -504,13 +532,7 @@ Das AWA unterstützt die Gemeinden auch *
 a
 
 beim Erlass der Reglemente, insbesondere durch Erarbeitung von Musterreglementen und durch Beratung,
-
-822.111
-
-10
-
 b
-
 beim Vollzug, insbesondere bei neuen Abfallarten oder in schwierigen Fällen.
 4
 Es erarbeitet die für den Vollzug notwendigen Richtlinien und Formulare.
@@ -532,10 +554,16 @@ Pflichten Dritter
 Jedermann ist verpflichtet,
 a
 b
-c
 
 den Behörden die für den Vollzug erforderlichen Auskünfte zu erteilen,
 die für den Vollzug notwendigen Abklärungen durchzuführen oder zu dulden,
+
+11
+
+822.111
+
+c
+
 den Behörden jederzeit den freien Zutritt zu allen Abfallanlagen und zu
 den anderen Anlagen zu gewähren, soweit dies für die Abfallbewirtschaftung notwendig ist.
 
@@ -554,10 +582,6 @@ Name und Adresse der Abfallanlage,
 Art der Abfälle, die angenommen oder behandelt werden,
 Art der Behandlung.
 
-11
-
-822.111
-
 6 Massnahmen
 Art. 37
 Herstellung des rechtmässigen Zustandes
@@ -573,11 +597,10 @@ Art. 38
 Die BVE schliesst die öffentlich-rechtlichen Verträge nach Artikel 35 des Abfallgesetzes ab.
 2
 
-Sie stellt insbesondere sicher, dass die Privaten und Institutionen
-
 a
 b
 
+Sie stellt insbesondere sicher, dass die Privaten und Institutionen
 den massgebenden Vorschriften unterstehen,
 die für die Erfüllung der übertragenen Aufgaben verhältnismässigen
 Massnahmen treffen.
@@ -590,10 +613,18 @@ erlassen über
 a
 b
 c
+1)
+2)
 
 die Entsorgung von Bauabfällen,
 die kantonale Betriebsbewilligung,
 die belasteten Standorte.
+BSG 155.21
+BSG 721.0
+
+822.111
+
+12
 
 7 Schlussbestimmungen
 Art. 40
@@ -604,32 +635,26 @@ Folgende Erlasse werden geändert: 1.
 2.
 3.
 4.
-1)
-2)
-3)
-4)
-5)
-6)
 
-Verordnung vom 18. September 2002 über die Ordnungsbussen (Kantonale Ordnungsbussenverordnung, KOBV3)):
-Bauverordnung vom 6. März 1985 (BauV4)):
-Kantonale Tierseuchenverordnung vom 3. November 1999 (KTSV5)):
-Kantonale Waldverordnung vom 29. Oktober 1997 (KWaV6)):
-BSG 155.21
-BSG 721.0
-BSG 324.111
-BSG 721.1
-BSG 916.51
-BSG 921.111
-
-822.111
-
-12
+Verordnung vom 18. September 2002 über die Ordnungsbussen (Kantonale Ordnungsbussenverordnung, KOBV1)):
+Bauverordnung vom 6. März 1985 (BauV2)):
+Kantonale Tierseuchenverordnung vom 3. November 1999 (KTSV3)):
+Kantonale Waldverordnung vom 29. Oktober 1997 (KWaV4)):
 
 Art. 41
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Juni 2004 in Kraft.
+
+T1 Übergangsbestimmungen der Änderung vom 16.08.2017 *
+Art. T1-1 * Entsorgung der Siedlungsabfälle
+1
+Der Artikel 7 ist ab dem 1. Januar 2019 anwendbar.
+2
+
+Bis zum 31. Dezember 2018 können die Gemeinden vorschreiben, dass Siedlungsabfälle sowie andere Abfälle vergleichbarer Zusammensetzung aus
+Betrieben (Industrie, Gewerbe, Handel, Dienstleistung usw.) dem kommunalen
+Sammeldienst zu übergeben sind.
 
 Bern, 11. Februar 2004
 
@@ -638,6 +663,16 @@ Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
 
 Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 5. April 2004.
+
+1)
+2)
+3)
+4)
+
+BSG 324.111
+BSG 721.1
+BSG 916.51
+BSG 921.111
 
 13
 
@@ -670,6 +705,23 @@ Beschluss
 29.10.2008
 29.10.2008
 29.10.2008
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
 
 Inkrafttreten
 01.06.2004
@@ -697,6 +749,23 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -724,6 +793,23 @@ Art. 34 Abs. 3
 Art. 35 Abs. 2
 Art. 35 Abs. 3
 Art. 36a Abs. 1
+Art. 7 Abs. 1
+Art. 9 Abs. 1, a
+Art. 9 Abs. 1, b
+Art. 11 Abs. 1
+Art. 11 Abs. 4, a
+Art. 13
+Art. 14 Abs. 3a
+Art. 14 Abs. 5
+Art. 14 Abs. 6
+Art. 16
+Art. 17
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 2, a
+Art. 17 Abs. 2, b
+Art. 17 Abs. 2, c
+Art. 18 Abs. 1
 
 Änderung
 Erstfassung
@@ -750,6 +836,23 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 geändert
 
 BAG-Fundstelle
@@ -778,10 +881,119 @@ BAG-Fundstelle
 08-125
 08-125
 08-125
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
 
 822.111
+Beschluss
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
 
 14
+Inkrafttreten
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+Element
+Art. 18 Abs. 2
+Art. 18 Abs. 4
+Art. 20a Abs. 1, k
+Art. 22 Abs. 1
+Art. 24
+Art. 24 Abs. 1
+Art. 24 Abs. 2
+Art. 24 Abs. 3
+Art. 25
+Art. 25 Abs. 1
+Art. 27
+Art. 27 Abs. 2
+Art. 27a
+Art. 28a
+Titel T1
+Art. T1-1
+
+Änderung
+aufgehoben
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+
+15
+
+822.111
 
 Änderungstabelle - nach Artikel
 Element
@@ -789,15 +1001,225 @@ Erlass
 Art. 2 Abs. 1
 Art. 2 Abs. 2
 Art. 3
+Art. 7 Abs. 1
+Art. 9 Abs. 1, a
+Art. 9 Abs. 1, b
+Art. 11 Abs. 1
+Art. 11 Abs. 4, a
+Art. 13
 Art. 14 Abs. 3
+Art. 14 Abs. 3a
+Art. 14 Abs. 5
+Art. 14 Abs. 6
 Art. 15 Abs. 3
+Art. 16
+Art. 17
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 2, a
+Art. 17 Abs. 2, b
+Art. 17 Abs. 2, c
 Art. 18 Abs. 1
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 18 Abs. 4
 Art. 18 Abs. 4
 Art. 20
 Art. 20 Abs. 1
 Art. 20a
+Art. 20a Abs. 1, k
+Art. 22 Abs. 1
 Art. 22 Abs. 1
 Art. 23 Abs. 2
+Art. 24
+Art. 24 Abs. 1
+Art. 24 Abs. 2
+Art. 24 Abs. 3
+Art. 25
+Art. 25 Abs. 1
+Art. 27
+Art. 27 Abs. 2
+
+Beschluss
+11.02.2004
+29.10.2008
+29.10.2008
+16.04.2008
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.04.2008
+16.08.2017
+16.08.2017
+16.08.2017
+29.10.2008
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+29.10.2008
+16.08.2017
+16.08.2017
+29.10.2008
+16.08.2017
+16.04.2008
+16.04.2008
+16.04.2008
+16.08.2017
+29.10.2008
+16.08.2017
+29.10.2008
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+16.08.2017
+
+Inkrafttreten
+01.06.2004
+01.01.2009
+01.01.2009
+01.07.2008
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.07.2008
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2009
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2009
+01.01.2018
+01.01.2018
+01.01.2009
+01.01.2018
+01.07.2008
+01.07.2008
+01.07.2008
+01.01.2018
+01.01.2009
+01.01.2018
+01.01.2009
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+Änderung
+Erstfassung
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+eingefügt
+
+BAG-Fundstelle
+04-21
+08-125
+08-125
+08-52
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+08-52
+17-050
+17-050
+17-050
+08-125
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+08-125
+17-050
+17-050
+08-125
+17-050
+08-52
+08-52
+08-52
+17-050
+08-125
+17-050
+08-125
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+17-050
+
+822.111
+Element
+Art. 27a
+Art. 28a
 Art. 30 Abs. 1
 Art. 30 Abs. 2
 Art. 32 Abs. 2
@@ -810,21 +1232,13 @@ Art. 35 Abs. 2
 Art. 35 Abs. 3
 Art. 36a
 Art. 36a Abs. 1
+Titel T1
+Art. T1-1
 
+16
 Beschluss
-11.02.2004
-29.10.2008
-29.10.2008
-16.04.2008
-16.04.2008
-29.10.2008
-29.10.2008
-29.10.2008
-16.04.2008
-16.04.2008
-16.04.2008
-29.10.2008
-29.10.2008
+16.08.2017
+16.08.2017
 29.10.2008
 29.10.2008
 29.10.2008
@@ -837,21 +1251,12 @@ Beschluss
 29.10.2008
 16.04.2008
 29.10.2008
+16.08.2017
+16.08.2017
 
 Inkrafttreten
-01.06.2004
-01.01.2009
-01.01.2009
-01.07.2008
-01.07.2008
-01.01.2009
-01.01.2009
-01.01.2009
-01.07.2008
-01.07.2008
-01.07.2008
-01.01.2009
-01.01.2009
+01.01.2018
+01.01.2018
 01.01.2009
 01.01.2009
 01.01.2009
@@ -864,21 +1269,12 @@ Inkrafttreten
 01.01.2009
 01.07.2008
 01.01.2009
+01.01.2018
+01.01.2018
 
 Änderung
-Erstfassung
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
 eingefügt
-geändert
-geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -891,21 +1287,12 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
-04-21
-08-125
-08-125
-08-52
-08-52
-08-125
-08-125
-08-125
-08-52
-08-52
-08-52
-08-125
-08-125
+17-050
+17-050
 08-125
 08-125
 08-125
@@ -918,3 +1305,5 @@ BAG-Fundstelle
 08-125
 08-52
 08-125
+17-050
+17-050
