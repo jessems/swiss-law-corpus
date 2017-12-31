@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.405"
 title: "Richtlinien zur Freiwilligenarbeit"
 lang: "de"
-version: "2014-04-01"
-source: "https://zh.odat.ch/cc/181.405-084.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/181.405-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23968"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -65,7 +65,7 @@ Diese Richtlinien gelten sinngemäss für Pfarrämter in Institutionen sowie ges
 - c. Planung, Koordination, Begleitung und Auswertung der Einsätze von Freiwilligen,
 - d. Abschluss von Einsatzvereinbarungen mit Freiwilligen und Überprüfung des Einhaltens der Einsatzvereinbarungen,
 - e. Planung und Organisation der Weiterbildung von Freiwilligen,
-- f. Anweisung von Freiwilligen zum Besuch von Fort- und Weiterbildungen sowie Bewilligung von Gesuchen um Teilnahme an Fort- und Weiterbildungen,
+- f. Anweisung von Freiwilligen zum Besuch von Weiterbildungen[^3] sowie Bewilligung von Gesuchen um Teilnahme an Weiterbildungen[^3],
 - g. periodische Überprüfung der Rahmenbedingungen für die Freiwilligen und die Freiwilligenarbeit in der Kirchgemeinde.
 
 ###### § 7 Unterstützung
@@ -92,13 +92,15 @@ Pfarrerinnen, Pfarrer und Angestellte, die Ansprechpersonen gemäss § 6 Abs. 1 
 - d. Genügen von Planung, Koordination und Begleitung der Einsätze,
 - e. Zufriedenheit der Person oder Stelle, welcher der Einsatz zugutekommt.
 
-###### § 10 Unfallversicherung
+###### § 10[^3] Unfallversicherung
 
-Die Kirchgemeinden versichern Freiwillige gegen Unfälle, die diese im Zusammenhang mit der Freiwilligenarbeit erleiden.
+<sup>1</sup> Die Kirchgemeinden versichern Freiwillige, die nicht im Rahmen eines Arbeitsverhältnisses obligatorisch gegen Nichtberufsunfall versichert sind, gegen Unfälle, die diese im Zusammenhang mit der Freiwilligenarbeit erleiden.
+
+<sup>2</sup> Die Versicherung gemäss Abs. 1 umfasst mindestens die Heilungskosten bei Spitalaufenthalten, ein Taggeld sowie Kapitalleistungen bei Invalidität und Tod.
 
 ###### § 11 Haftung
 
-Die Haftung für Schäden, die Freiwillige im Rahmen ihrer Freiwilligenarbeit verursachen, richtet sich nach den Bestimmungen des Haftungsgesetzes[^3]. Diese Bestimmungen sind sinngemäss anwendbar.
+Die Haftung für Schäden, die Freiwillige im Rahmen ihrer Freiwilligenarbeit verursachen, richtet sich nach den Bestimmungen des Haftungsgesetzes[^4]. Diese Bestimmungen sind sinngemäss anwendbar.
 
 ###### § 12 Ausweis der Einsätze
 
@@ -112,21 +114,21 @@ Die Kirchenpflegen und die Ansprechpersonen gemäss § 6 Abs. 1 sowie Pfarrerinn
 
 ###### § 14 Rechte – a. Persönlichkeitsschutz
 
-Der Schutz der Persönlichkeit der Freiwilligen richtet sich nach § 75 der Personalverordnung[^4] und § 170 der Vollzugsverordnung zur Personalverordnung[^5]. Diese Bestimmungen sind sinngemäss anwendbar.
+Der Schutz der Persönlichkeit der Freiwilligen richtet sich nach § 75 der Personalverordnung[^5] und § 170 der Vollzugsverordnung zur Personalverordnung[^6]. Diese Bestimmungen sind sinngemäss anwendbar.
 
 ###### § 15 b. Sachschaden
 
-Der Ersatz von Sachschäden, die Freiwillige im Zusammenhang mit der Freiwilligenarbeit erleiden, richtet sich nach §§ 78 und 79 der Vollzugsverordnung zur Personalverordnung[^5]. Diese Bestimmungen sind sinngemäss anwendbar.
+Der Ersatz von Sachschäden, die Freiwillige im Zusammenhang mit der Freiwilligenarbeit erleiden, richtet sich nach §§ 78 und 79 der Vollzugsverordnung zur Personalverordnung[^6]. Diese Bestimmungen sind sinngemäss anwendbar.
 
 ###### § 16 c. Rechtsschutz
 
-Der Schutz von Freiwilligen vor ungerechtfertigten Angriffen richtet sich nach § 49 der Personalverordnung[^4]. Diese Bestimmung ist sinngemäss anwendbar.
+Der Schutz von Freiwilligen vor ungerechtfertigten Angriffen richtet sich nach § 49 der Personalverordnung[^5]. Diese Bestimmung ist sinngemäss anwendbar.
 
 ###### § 17 d. Auslagenersatz
 
 <sup>1</sup> Die Freiwilligen haben Anspruch auf Ersatz der notwendigen Auslagen, die ihnen im Zusammenhang mit der Freiwilligenarbeit entstehen.
 
-<sup>2</sup> Der Ersatz von Auslagen gemäss Abs. 1 richtet sich nach §§ 67–77 der Vollzugsverordnung zur Personalverordnung[^5] und nach dem vom Kirchenrat erlassenen Allgemeinen Spesenreglement. Diese Bestimmungen sind sinngemäss anwendbar.
+<sup>2</sup> Der Ersatz von Auslagen gemäss Abs. 1 richtet sich nach §§ 67–77 der Vollzugsverordnung zur Personalverordnung[^6] und nach dem vom Kirchenrat erlassenen Allgemeinen Spesenreglement. Diese Bestimmungen sind sinngemäss anwendbar.
 
 ###### § 18 Pflichten – a. Aufgabenerfüllung
 
@@ -136,11 +138,11 @@ Der Schutz von Freiwilligen vor ungerechtfertigten Angriffen richtet sich nach �
 
 <sup>3</sup> Freiwillige, die nicht in der Lage sind, die vereinbarte Freiwilligenarbeit zu leisten, informieren unverzüglich die Ansprechperson gemäss § 6 Abs. 1 oder die für sie zuständige Person der Kirchgemeinde.
 
-###### § 19 b. Fort- und Weiterbildung
+###### § 19 b. Weiterbildung
 
-<sup>1</sup> Die Freiwilligen besuchen Fort- und Weiterbildungen, die sie persönlich und fachlich befähigen, Freiwilligenarbeit zu leisten.
+<sup>1</sup> Die Freiwilligen besuchen Weiterbildungen[^3], die sie persönlich und fachlich befähigen, Freiwilligenarbeit zu leisten.
 
-<sup>2</sup> Die Kirchgemeinde trägt die Kosten für Fort- und Weiterbildungen, welche die Freiwilligen auf Anweisung oder mit Bewilligung der Ansprechperson gemäss § 6 Abs. 1 besuchen.
+<sup>2</sup> Die Kirchgemeinde trägt die Kosten für Weiterbildungen[^3], welche die Freiwilligen auf Anweisung oder mit Bewilligung der Ansprechperson gemäss § 6 Abs. 1 besuchen.
 
 ###### § 20 c. Schweigepflicht
 
@@ -154,6 +156,7 @@ Diese Richtlinien treten am 1. April 2014 in Kraft.
 
 [^1]: OS 69, 67; Begründung siehe ABl 2013-11-22.
 [^2]: LS 181.10.
-[^3]: LS 170.1.
-[^4]: LS 181.40.
-[^5]: LS 181.401.
+[^3]: Fassung gemäss B vom 20. September 2017 (OS 72, 617; ABl 2017-10-06). In Kraft seit 1. Januar 2018.
+[^4]: LS 170.1.
+[^5]: LS 181.40.
+[^6]: LS 181.401.
