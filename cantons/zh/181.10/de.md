@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.10"
 title: "Kirchenordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/133084/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/133089/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23713"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Zürich besteht aufgrund des Wortes Gottes, das im Evangelium von
 Jesus Christus Gestalt gefunden hat.
 2 Sie führt die von Huldrych Zwingli und Heinrich Bullinger begonnene Reformation weiter.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 1
 
@@ -144,7 +144,7 @@ namentlich mit mission 21.
 3 Sie unterstützt insbesondere das Hilfswerk der Evangelischen
 Kirchen Schweiz HEKS sowie Brot für alle BFA als Werke des Schweizerischen Evangelischen Kirchenbundes.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 3
 
@@ -244,7 +244,7 @@ für die Zusammenarbeit mit den weiteren kantonalen kirchlichen Körperschaften 
 3 Der Kirchenrat regelt die Einzelheiten in einer Verordnung. Er
 kann diese gemeinsam mit den weiteren kantonalen kirchlichen Körperschaften erlassen.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 5
 
@@ -330,7 +330,7 @@ und Tat. Sie berührt das ganze Leben.
 2 Der Gottesdienst ist Mittelpunkt der Verkündigung. Er ist Quell
 des Lebens der Gemeinde und Zeugnis in der Welt.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 7
 
@@ -425,7 +425,7 @@ Art. 44 Taufe und Abendmahl sind die Sakramente der refor- Taufe und
 mierten Kirche. Sie sind Zeichen für den Bund Gottes mit den Men- Abendmahl
 schen in Jesus Christus und Bekenntnis des Glaubens.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 9
 
@@ -516,7 +516,7 @@ Gottesdienst statt.
 auf einen Sonntag fallen, Gottesdienst zu halten, wenn nicht am Tag
 davor oder danach ein Gottesdienst stattfindet.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 11
 
@@ -611,7 +611,7 @@ führung von Gottesdiensten in besonderen Lebenslagen.
 2 Sie klären im Gespräch mit den Beteiligten die theologisch und
 liturgisch verantwortete Gestaltung solcher Gottesdienste.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 13
 
@@ -696,7 +696,7 @@ Botschaft und der christlichen Überlieferung Glauben zu wecken und
 zu vertiefen.
 3 Spiritualität ist Lebensgestaltung aus dem Glauben.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 15
 
@@ -784,7 +784,7 @@ Art. 81 1 Kirchgemeinden, Landeskirche und evangelische Bil- Grundsatz
 dungsorte fördern die Bildungsarbeit mit Erwachsenen.
 2 Die Kirchgemeinden nutzen Beratung, Aus- und Weiterbildung,
 Grundlagenarbeit und Kursmodelle der Gesamtkirchlichen Dienste.
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 17
 
@@ -874,7 +874,7 @@ gionsgemeinschaften, kirchlichen Organisationen, sozialen und kulturellen Instit
 2 Sie koordinieren ihre Öffentlichkeitsarbeit untereinander und
 mit anderen kirchlichen Organisationen.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 19
 
@@ -965,7 +965,7 @@ gleichen Geheimhaltungspflicht.
 offenlegen. Dieser kann die Zustimmung erteilen, wenn überwiegende
 kirchliche, öffentliche oder private Interessen dies gebieten.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 21
 
@@ -1051,7 +1051,7 @@ oder der Dekan leitet die Feier.
 3 Die Pfarrerin oder der Pfarrer bestätigt das Ordinationsgelübde
 und hält anschliessend die Antrittspredigt.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 23
 
@@ -1148,7 +1148,7 @@ der Kirchenrat die Anstellung in einem Zusatzdienst, so wird die
 betreffende Pfarrstelle als Teilamt fortgeführt, sofern sie durch eine
 gewählte Pfarrerin oder einen gewählten Pfarrer besetzt ist.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 25
 
@@ -1242,7 +1242,7 @@ Anstellung vom Kirchenrat zu erteilen. Der Kirchenrat regelt die Ausnahmen.
 2 Die Wählbarkeit setzt die Wahlfähigkeit und die zur Führung des
 Pfarramtes nötige persönliche Befähigung voraus.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 27
 
@@ -1336,7 +1336,7 @@ Art. 140 1 Der Kirchenrat gibt Empfehlungen für die Stellenpen- Stellenumfang
 sen im Bereich der Gemeindedienste heraus.
 2 Kirchgemeinden, die Beiträge aus dem Finanzausgleich beziehen,
 dürfen die empfohlenen Stellenpensen nicht überschreiten.
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 29
 
@@ -1421,7 +1421,7 @@ Art. 150 1 Die Kirchenpflege, die Pfarrerinnen und Pfarrer sowie Grundsatz
 die Angestellten sind in gemeinsamer Verantwortung zum Aufbau der der Zuordnung
 Gemeinde gerufen.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 31
 
@@ -1511,7 +1511,7 @@ in der Kirchgemeindeversammlung vorsieht.
 2 Bei Erneuerungswahlen ist die stille Wahl ausgeschlossen.
 3 Die Bestimmungen des Gemeindegesetzes6 und des Gesetzes über
 die politischen Rechte7 über Gemeindewahlen finden subsidiär Anwendung.
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 33
 
@@ -1607,7 +1607,7 @@ die politischen Rechte7 über Gemeindewahlen finden subsidiär Anwendung.
 Art. 168 Die Rechnungsprüfungskommission konstituiert sich mit Konstituierung
 Ausnahme der Präsidentin oder des Präsidenten selber.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 35
 
@@ -1694,7 +1694,7 @@ den politischen Gemeinden und den Schulgemeinden.
 
 Schulgemeinden
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 37
 
@@ -1782,7 +1782,7 @@ Art. 185 1 Für die Organisation und Geschäftsführung der Be- Organisation
 zirkskirchenpflege gelten die Bestimmungen des Gemeindegesetzes6 und Geschäftsführung
 über die Gemeindebehörden sinngemäss.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 39
 
@@ -1862,7 +1862,7 @@ und vertritt dieses nach aussen.
 2 Neu gewählte Dekaninnen und Dekane werden im Rahmen eines a. Stellung
 Gottesdienstes durch ein Mitglied des Kirchenrates im Amt eingesetzt.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 41
 
@@ -1952,7 +1952,7 @@ c. in Zusammenarbeit mit der zuständigen Bezirkskirchenpflege Vermittlung bei S
 d. Förderung der Zusammenarbeit zwischen den Mitgliedern des
 Diakonatskapitels,
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 43
 
@@ -2042,7 +2042,7 @@ vom Statistischen Amt des Kantons Zürich zuletzt ermittelt worden
 ist. Den Kirchgemeinschaften steht unabhängig von der Mitgliederzahl
 je ein Sitz zu.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 45
 
@@ -2136,7 +2136,7 @@ der Kirchgemeinden an die Landeskirche in Steuerprozenten,
 e. die jährliche Kenntnisnahme des Finanzplanes der Landeskirche,
 f. die Prüfung und Genehmigung der Rechnungen der Landeskirche
 und ihrer Fonds.
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 47
 
@@ -2220,7 +2220,7 @@ n. Aufsicht über die selbstständigen, aufgrund des Zivilgesetzbuches10
 zur Förderung von Aufgaben der Landeskirche geschaffenen kirchlichen Stiftungen,
 o. Stellungnahme zu Fragen theologischer und kirchlicher sowie ethischer und gesellschaftlicher Natur durch öffentliche Erklärungen,
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 49
 
@@ -2304,7 +2304,7 @@ b. Rekursentscheide des Kirchenrates über erstinstanzliche Anordnungen der Bezi
 c. erstinstanzliche Anordnungen des Kirchenrates.
 2 Gegen Anordnungen und Rekursentscheide im Bereich des Personalrechtes ist der Rekurs an die Rekurskommission unzulässig.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 51
 
@@ -2397,7 +2397,7 @@ a. Beiträge der Kirchgemeinden,
 b. Kostenbeiträge des Kantons,
 c. weitere Mittel gemäss Finanzverordnung.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 Finanzierung
 
@@ -2491,7 +2491,7 @@ Pfarrhaus oder keine Pfarrwohnung bewohnen, Amtsräume zur Verfügung.
 die von Pfarrerinnen und Pfarrern zu leistende Entschädigung für die
 Nutzung von Pfarrhaus oder Pfarrwohnung fest.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 55
 
@@ -2583,9 +2583,11 @@ Kraft seit 1. Januar 2015.
 seit 1. Januar 2015.
 15 Fassung gemäss B vom 24. November 2015 (OS 71, 107; ABl 2015-11-27). In
 Kraft seit 1. April 2016.
+16 Fassung gemäss B vom 13. Juni 2017 (OS 72, 576; ABl 2017-06-16). In Kraft
+seit 1. Januar 2018.
 2
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 57
 
@@ -2651,17 +2653,15 @@ Stallikon-Wettswil
 
 Bezirk Horgen
 Adliswil
-Hirzel
-Horgen
-Hütten
-
+Horgen16
 Kilchberg
 Langnau a. A.
+
 Oberrieden
 Richterswil
-
 Rüschlikon
-Schönenberg
+Schönenberg-Hütten16
+
 Thalwil
 Wädenswil
 
@@ -2774,7 +2774,7 @@ Rheinau-Ellikon
 Stammheim
 Trüllikon-Truttikon
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 59
 
