@@ -4,8 +4,8 @@ sr: "818.101.126"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/892"
 title: "Ordonnance du DFI du 1<sup>er</sup> décembre 2015 sur la déclaration d'observations en rapport avec les maladies transmissibles de l'homme (ODMT)"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-892-20170101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-892-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance du DFI
 sur la déclaration d’observations en rapport avec
 les maladies transmissibles de l’homme
-du 1er décembre 2015 (Etat le 1er janvier 2017)
+du 1er décembre 2015 (Etat le 1er janvier 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 19 de l’ordonnance du 29 avril 2015 sur les épidémies (OEp)1,
@@ -421,8 +421,8 @@ soumis à déclaration ou
 pas dans un délai de
 24 heures
 
-Mise à jour selon le ch. I de l’O du DFI du 1er mars 2016 (RO 2016 667) et les ch. I et II de l’O du DFI du 19 oct. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3841).
+Mise à jour selon le ch. I de l’O du DFI du 1er mars 2016 (RO 2016 667), les ch. I et II de l’O du DFI du 19 oct. 2016 (RO 2016 3841) et le ch. I de l’O du DFI
+du 10 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6671).
 
 818.101.126
 
@@ -451,8 +451,7 @@ cliniques*
 résultat d’analyses cliniques
 2 heures,
 ou décès qui
-par
-– permet de conclure à une téléphone
+par télé– permet de conclure à une phone
 maladie transmissible inhabituelle ou inattendue
 (agent pathogène, degré de
 gravité)** et
@@ -478,43 +477,26 @@ séjour
 – date de naissance,
 sexe, nationalité
 
-* s’applique aussi aux
-résultats d’analyses
-qui, observés individuellement, ne sont pas
-soumis à déclaration ou
-pas dans un délai de
-2 heures
-** respecter les prescriptions d’emballage et
-d’expédition correspondant à l’agent
-pathogène présumé
-
 3 Sida
 
 critères cliniques remplis*
 
-– diagnostic et manifestation
+– diagnostic et manifestation – code élaboré à
 – diagnostic de laboratoire
+partir du prénom,
 demandé
+lieu de domicile
 – décours
+– date de naissance,
 – exposition
+sexe, nationalité
 – appartenance à un groupe
+– pays d’origine
 de personnes à risque accru
 d’infection
 – comportements à risque ou
 facteurs de risque
 – mesures prises
-
-– code élaboré à
-partir du prénom,
-lieu de domicile
-– date de naissance,
-sexe, nationalité
-– pays d’origine
-
-* selon la définition
-européenne du cas de
-sida (décision
-2002/253/CE5)
 
 5
 
@@ -529,6 +511,20 @@ l’OFSP
 non
 
 Remarques
+
+* s’applique aussi aux
+résultats d’analyses
+qui, observés individuellement, ne sont pas
+soumis à déclaration ou
+pas dans un délai de
+2 heures
+** respecter les prescriptions d’emballage et
+d’expédition correspondant à l’agent
+pathogène présumé
+* selon la définition
+européenne du cas de
+sida (décision
+2002/253/CE5)
 
 Décision 2002/253/CE de la Commission du 19 mars 2002 établissant des définitions de cas pour la déclaration des maladies transmissibles au réseau communautaire en application de la décision n° 2119/98/CE du Parlement européen et du Conseil, JO L 86 du 3.4.2002, p. 44; modifiée en dernier lieu par la décision
 d’exécution 2012/506/UE, JO L 262 du 27.9.2012, p. 1.
@@ -556,8 +552,7 @@ concernée
 
 suspicion clinique et
 2 heures,
-avis du spécialiste en infectio- par
-téléphone
+avis du spécialiste en infectio- par téléphone
 logie et
 pose d’un diagnostic de
 laboratoire spécifique*
@@ -594,6 +589,9 @@ laboratoire
 suspicion clinique et
 administration de l’antitoxine
 
+2 heures,
+par téléphone
+
 – diagnostic et manifestation
 – diagnostic de laboratoire
 demandé
@@ -617,11 +615,29 @@ envoyer les échantillons au
 centre de référence désigné
 par l’OFSP
 
-8
+5a Brucellose
 
-2 heures,
-par
-téléphone
+résultat positif d’analyses
+de laboratoire
+
+1 semaine
+
+– diagnostic et manifestation
+– diagnostic de laboratoire
+demandé
+– décours
+– exposition
+– comportements à risque
+ou facteurs de risque
+
+– initiales du prénom non
+et du nom, lieu de
+domicile
+– date de naissance,
+sexe, nationalité
+– activité professionnelle
+
+8
 
 Déclaration à
 l’OFSP
@@ -643,9 +659,6 @@ spécifique
 Données sur l’observation soumise à
 déclaration
 
-Données sur la personne
-concernée
-
 6 Entérobactéries résultat positif d’analyses de
 productrices de laboratoire
 carbapénèmases
@@ -653,24 +666,22 @@ carbapénèmases
 
 1 semaine
 
-– diagnostic et manifestation
+– diagnostic et manifestation – initiales du prénom non
 – diagnostic de laboratoire
+et du nom, lieu de
 demandé
+domicile
 – décours
+– date de naissance,
 – exposition
+sexe, nationalité
 – appartenance à un groupe
-de personnes à risque accru
+– activité professionde personnes à risque accru
+nelle
 d’infection
 – comportements à risque ou
 facteurs de risque
 – mesures prises
-
-– initiales du prénom non
-et du nom, lieu de
-domicile
-– date de naissance,
-sexe, nationalité
-– activité professionnelle
 
 7 Fièvre de
 Chikungunya
@@ -701,6 +712,17 @@ demandé
 – statut vaccinal
 – mesures prises
 
+9
+
+Critères de déclaration
+
+Données sur la personne
+concernée
+
+Déclaration à
+l’OFSP
+également
+
 – nom, prénom,
 non
 adresse et numéro
@@ -718,14 +740,6 @@ séjour
 – sexe, date de
 naissance, nationalité
 – activité professionnelle
-
-9
-
-Critères de déclaration
-
-Déclaration à
-l’OFSP
-également
 
 Remarques
 
@@ -745,15 +759,6 @@ spécifique
 Données sur l’observation soumise à
 déclaration
 
-Données sur la personne
-concernée
-
-Déclaration à
-l’OFSP
-également
-
-Remarques
-
 9 Maladie de
 CreutzfeldtJakob
 
@@ -762,11 +767,15 @@ forme de maladie de Creutzfeldt-Jakob (MCJ) *
 
 1 semaine
 
-– diagnostic et manifestation
+– diagnostic et manifestation – prénom, nom,
 – diagnostic de laboratoire
+adresse et numéro
 demandé
+de téléphone
 – décours
+– date de naissance,
 – exposition
+sexe, nationalité
 – appartenance à un groupe
 de personnes à risque accru
 d’infection
@@ -774,11 +783,34 @@ d’infection
 facteurs de risque
 – mesures prises
 
-– prénom, nom,
-adresse et numéro
-de téléphone
-– date de naissance,
-sexe, nationalité
+10 Fièvre de
+dengue
+
+résultat positif d’analyses de
+laboratoire
+
+24 heures
+
+– diagnostic et manifestation
+– diagnostic de laboratoire
+demandé
+– décours
+– exposition
+
+6
+
+10
+
+Cf. note relative au ch. 3
+
+Données sur la personne
+concernée
+
+Déclaration à
+l’OFSP
+également
+
+Remarques
 
 non
 
@@ -795,20 +827,6 @@ les cadavres au centre
 de référence désigné
 par l’OFSP
 
-10 Fièvre de
-dengue
-
-résultat positif d’analyses de
-laboratoire
-
-24 heures
-
-– diagnostic et manifestation
-– diagnostic de laboratoire
-demandé
-– décours
-– exposition
-
 – nom, prénom,
 non
 adresse et numéro
@@ -817,12 +835,6 @@ de téléphone; le cas
 séjour
 – date de naissance,
 sexe, nationalité
-
-6
-
-10
-
-Cf. note relative au ch. 3
 
 818.101.126
 
@@ -878,8 +890,7 @@ sexe, nationalité
 
 suspicion clinique et
 2 heures,
-avis du spécialiste en infectio- par
-téléphone
+avis du spécialiste en infectio- par téléphone
 logie et
 pose d’un diagnostic de
 laboratoire spécifique*
@@ -1129,10 +1140,9 @@ Remarques
 
 * seulement à partir de
 matériel normalement
-stérile (sang, liquide
-céphalorachidien,
-liquide articulaire;
-urine exclue)
+stérile tel que sang, liquide céphalorachidien
+ou liquide articulaire;
+urine exclue
 
 818.101.126
 
@@ -1150,9 +1160,6 @@ spécifique
 Données sur l’observation soumise à
 déclaration
 
-Données sur la personne
-concernée
-
 19 Hépatite A
 
 résultat positif d’analyses de
@@ -1160,28 +1167,25 @@ laboratoire
 
 24 heures
 
-– diagnostic et manifestation
+– diagnostic et manifestation – nom, prénom,
+non
 – diagnostic de laboratoire
+adresse et numéro
 demandé
+de téléphone; le cas
 – décours
+échéant: lieu de
 – exposition
+séjour
 – statut vaccinal
+– date de naissance,
 – appartenance à un groupe
-de personnes à risque accru
-d’infection
+sexe, nationalité
+de personnes à risque accru – activité professiond’infection
+nelle
 – comportements à risque ou
 facteurs de risque
 – mesures prises
-
-– nom, prénom,
-non
-adresse et numéro
-de téléphone; le cas
-échéant: lieu de
-séjour
-– date de naissance,
-sexe, nationalité
-– activité professionnelle
 
 20 Hépatite B
 
@@ -1191,6 +1195,8 @@ laboratoire et
 demande du médecin cantonal
 de déclarer le cas*
 
+14
+
 – diagnostic et manifestation
 – diagnostic de laboratoire
 demandé
@@ -1203,6 +1209,13 @@ d’infection
 – comportements à risque ou
 facteurs de risque
 – mesures prises
+
+Données sur la personne
+concernée
+
+Déclaration à
+l’OFSP
+également
 
 – nom, prénom,
 non
@@ -1214,12 +1227,6 @@ séjour
 sexe, nationalité
 – activité professionnelle
 – pays d’origine
-
-14
-
-Déclaration à
-l’OFSP
-également
 
 Remarques
 
@@ -1282,48 +1289,40 @@ sexe, nationalité
 d’analyses cliniques
 n’a pas encore été déclaré
 
-22 Infection à VIH
+21a Hépatite E
 
 résultat positif d’analyses de
-laboratoire confirmé*
+laboratoire*
 
 – diagnostic et manifestation
 – diagnostic de laboratoire
 demandé
 – décours
 – exposition
-– appartenance à un groupe
-de personnes à risque accru
-d’infection
 – comportements à risque ou
 facteurs de risque
 – mesures prises
-– résultats de laboratoire*
 
-– code élaboré à
-partir du prénom,
-lieu de domicile
+– nom, prénom,
+non
+adresse et numéro
+de téléphone; le
+cas échéant: lieu
+de séjour
 – date de naissance,
 sexe, nationalité
-– pays d’origine
+– activité professionnelle
 
-* selon les directives du
-concept de test VIH de
-l’OFSP (résultats de
-laboratoire avec charge
-virale et résistance),
-nombre de cellules T
-CD4.
+* au moyen d’une
+analyse PCR
 
 15
 
-1 semaine
+24 heures
 
 Déclaration à
 l’OFSP
 également
-
-non
 
 Remarques
 
@@ -1343,8 +1342,30 @@ spécifique
 Données sur l’observation soumise à
 déclaration
 
-Données sur la personne
-concernée
+22 Infection à VIH
+
+résultat positif d’analyses de
+laboratoire confirmé*
+
+1 semaine
+
+– diagnostic et manifestation – code élaboré à
+– diagnostic de laboratoire
+partir du prénom,
+demandé
+lieu de domicile
+– décours
+– date de naissance,
+– exposition
+sexe, nationalité
+– appartenance à un groupe
+– pays d’origine
+de personnes à risque accru
+d’infection
+– comportements à risque ou
+facteurs de risque
+– mesures prises
+– résultats de laboratoire*
 
 23 Influenza A
 HxNy (nouveau
@@ -1352,17 +1373,37 @@ sous-type)
 
 suspicion clinique* et
 2 heures,
-avis du spécialiste en infectio- par
-téléphone
+avis du spécialiste en infectio- par téléphone
 logie et
 pose d’un diagnostic de
 laboratoire spécifique**
+
+16
 
 – diagnostic et manifestation
 – diagnostic de laboratoire
 demandé
 – exposition
 – mesures prises
+
+Données sur la personne
+concernée
+
+Déclaration à
+l’OFSP
+également
+
+Remarques
+
+non
+
+* selon les directives du
+concept de test VIH de
+l’OFSP (résultats de
+laboratoire avec charge
+virale et résistance),
+nombre de cellules T
+CD4.
 
 – nom, prénom,
 oui
@@ -1386,55 +1427,6 @@ l’obtention du résultat
 positif d’analyses de
 laboratoire
 
-24 Fièvre de
-Crimée-Congo
-
-suspicion clinique et
-2 heures,
-avis du spécialiste en infectio- par
-téléphone
-logie et
-pose d’un diagnostic de
-laboratoire spécifique*
-
-– diagnostic et manifestation
-– diagnostic de laboratoire
-demandé
-– exposition
-– mesures prises
-
-– nom, prénom,
-oui
-adresse et numéro
-de téléphone; le cas
-échéant: lieu de
-séjour
-– date de naissance,
-sexe, nationalité
-
-envoyer les échantillons au
-centre de référence désigné
-par l’OFSP
-respecter les instructions
-du centre de référence
-relatives à l’emballage et à
-l’expédition
-* ou, en l’absence de
-signes cliniques spécifiques ou en cas de
-découverte fortuite, au
-plus tard lors de
-l’obtention du résultat
-positif d’analyses de
-laboratoire
-
-16
-
-Déclaration à
-l’OFSP
-également
-
-Remarques
-
 818.101.126
 
 Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
@@ -1454,12 +1446,12 @@ déclaration
 Données sur la personne
 concernée
 
-25 Fièvre de Lassa
+24 Fièvre de
+Crimée-Congo
 
 2 heures,
 suspicion clinique et
-avis du spécialiste en infectio- par
-téléphone
+avis du spécialiste en infectio- par téléphone
 logie et
 pose d’un diagnostic de
 laboratoire spécifique*
@@ -1494,23 +1486,23 @@ l’obtention du résultat
 positif d’analyses de
 laboratoire
 
-26 Légionellose
+25 Fièvre de Lassa
 
-résultat positif d’analyses de
-laboratoire
+suspicion clinique et
+2 heures,
+avis du spécialiste en infectio- par téléphone
+logie et
+pose d’un diagnostic de
+laboratoire spécifique*
 
 – diagnostic et manifestation
 – diagnostic de laboratoire
 demandé
-– décours
 – exposition
-– comportements à risque ou
-facteurs de risque
-– résultat d’analyses de
-laboratoire*
+– mesures prises
 
 – nom, prénom,
-non
+oui
 adresse et numéro
 de téléphone; le cas
 échéant: lieu de
@@ -1518,12 +1510,22 @@ séjour
 – date de naissance,
 sexe, nationalité
 
-* seulement si le test a
-été effectué au laboratoire du cabinet
+envoyer les échantillons au
+centre de référence désigné
+par l’OFSP
+respecter les instructions
+du centre de référence
+relatives à l’emballage et à
+l’expédition
+* ou, en l’absence de
+signes cliniques spécifiques ou en cas de
+découverte fortuite, au
+plus tard lors de
+l’obtention du résultat
+positif d’analyses de
+laboratoire
 
 17
-
-1 semaine
 
 Déclaration à
 l’OFSP
@@ -1550,35 +1552,7 @@ déclaration
 Données sur la personne
 concernée
 
-27 Listériose
-
-résultat positif d’analyses de
-laboratoire
-
-24 heures
-
-– diagnostic et manifestation
-– diagnostic de laboratoire
-demandé
-– décours
-– exposition
-– appartenance à un groupe
-de personnes à risque accru
-d’infection
-– comportements à risque ou
-facteurs de risque
-
-– nom, prénom,
-non
-adresse et numéro
-de téléphone; le cas
-échéant: lieu de
-séjour
-– date de naissance,
-sexe, nationalité
-
-28 Paludisme
-(malaria)
+26 Légionellose
 
 résultat positif d’analyses de
 laboratoire
@@ -1590,17 +1564,66 @@ laboratoire
 demandé
 – décours
 – exposition
-– appartenance à un groupe à
-risque accru d’infection
+– comportements à risque ou
+facteurs de risque
 – résultat d’analyses de
 laboratoire*
 
-– initiales du prénom non
-et du nom, lieu de
-domicile
+– nom, prénom,
+non
+adresse et numéro
+de téléphone; le cas
+échéant: lieu de
+séjour
 – date de naissance,
 sexe, nationalité
-– pays d’origine
+
+27 Listériose
+
+résultat positif d’analyses de
+laboratoire
+
+24 heures
+
+– diagnostic et manifestation – nom, prénom,
+non
+– diagnostic de laboratoire
+adresse et numéro
+demandé
+de téléphone; le cas
+– décours
+échéant: lieu de
+– exposition
+séjour
+– appartenance à un groupe
+– date de naissance,
+de personnes à risque accru
+sexe, nationalité
+d’infection
+– comportements à risque ou
+facteurs de risque
+
+28 Paludisme
+(malaria)
+
+résultat positif d’analyses de
+laboratoire
+
+1 semaine
+
+– diagnostic et manifestation – initiales du prénom non
+– diagnostic de laboratoire
+et du nom, lieu de
+demandé
+domicile
+– décours
+– date de naissance,
+– exposition
+sexe, nationalité
+– appartenance à un groupe à – pays d’origine
+risque accru d’infection
+– résultat d’analyses de
+laboratoire*
 
 18
 
@@ -1609,6 +1632,9 @@ l’OFSP
 également
 
 Remarques
+
+* seulement si le test a
+été effectué au laboratoire du cabinet
 
 * seulement si le test a
 été effectué au laboratoire du cabinet
@@ -1637,8 +1663,7 @@ Marburg
 
 2 heures,
 suspicion clinique et
-avis du spécialiste en infectio- par
-téléphone
+avis du spécialiste en infectio- par téléphone
 logie et
 pose d’un diagnostic de
 laboratoire spécifique*
@@ -1689,18 +1714,16 @@ demandé
 – mesures prises
 
 – nom, prénom,
-non
 adresse et numéro
-de téléphone; le cas
-échéant: lieu de
-séjour
+de téléphone; le
+cas échéant: lieu
+de séjour
 – date de naissance,
 sexe, nationalité
 
 à la demande du médecin
 cantonal, envoyer un
-échantillon pour génotypage à un laboratoire
-désigné par l’OFSP
+échantillon pour génotypage à un centre de référence désigné par l’OFSP
 * ou, en l’absence de
 signes cliniques spécifiques ou en cas de découverte fortuite, au
 plus tard lors de
@@ -1715,6 +1738,8 @@ laboratoire
 Déclaration à
 l’OFSP
 également
+
+non
 
 Remarques
 
@@ -1737,15 +1762,20 @@ déclaration
 Données sur la personne
 concernée
 
+Déclaration à
+l’OFSP
+également
+
+Remarques
+
 31 Maladie à
 méningocoques
 invasive
 
-suspicion clinique et
-pose d’un diagnostic de
-laboratoire spécifique* **
-
+suspicion clinique et pose
 24 heures
+d’un diagnostic de laboratoire
+spécifique* **
 
 – diagnostic et manifestation
 – diagnostic de laboratoire
@@ -1758,19 +1788,20 @@ facteurs de risque
 – mesures prises
 
 – nom, prénom,
-non
 adresse et numéro
-de téléphone; le cas
-échéant: lieu de
-séjour
+de téléphone; le
+cas échéant: lieu
+de séjour
 – date de naissance,
 sexe, nationalité
 
+non
+
 * seulement à partir de
 matériel normalement
-stérile (sang, liquide
-céphalorachidien, liquide articulaire; urine
-exclue)
+stérile tel que sang, liquide céphalorachidien
+ou liquide articulaire;
+urine exclue
 ** ou, en l’absence de
 signes cliniques spécifiques ou en cas de découverte fortuite, au
 plus tard lors de
@@ -1783,8 +1814,7 @@ MERS
 
 2 heures,
 suspicion clinique* et
-avis du spécialiste en infectio- par
-téléphone
+avis du spécialiste en infectio- par téléphone
 logie et
 pose d’un diagnostic de
 laboratoire spécifique et
@@ -1822,12 +1852,6 @@ fonction de l’épidémie
 
 20
 
-Déclaration à
-l’OFSP
-également
-
-Remarques
-
 818.101.126
 
 Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
@@ -1851,8 +1875,7 @@ concernée
 
 2 heures,
 suspicion clinique et
-avis du spécialiste en infectio- par
-téléphone
+avis du spécialiste en infectio- par téléphone
 logie et
 pose d’un diagnostic de
 laboratoire spécifique
@@ -1906,15 +1929,15 @@ domicile
 sexe, nationalité
 
 * à partir de matériel
-normalement stérile
-(sang, liquide céphalorachidien, liquide articulaire; urine exclue)
+normalement stérile tel
+que sang, liquide céphalorachidien, ou liquide articulaire; urine
+exclue
 
 35 Variole
 
 suspicion clinique et
 2 heures,
-avis du spécialiste en infectio- par
-téléphone
+avis du spécialiste en infectio- par téléphone
 logie et
 pose d’un diagnostic de
 laboratoire spécifique*
@@ -1996,6 +2019,16 @@ séjour
 – date de naissance,
 sexe, nationalité
 
+envoyer les échantillons au
+centre de référence désigné
+par l’OFSP
+* ou, en l’absence de
+signes cliniques spécifiques ou en cas de découverte fortuite, au
+plus tard lors de
+l’obtention du résultat
+positif d’analyses de
+laboratoire
+
 37 Rubéole
 
 résultat positif d’analyses de
@@ -2014,13 +2047,16 @@ facteurs de risque
 – mesures prises
 
 – nom, prénom,
-non
 adresse et numéro
-de téléphone; le cas
-échéant: lieu de
-séjour
+de téléphone; le
+cas échéant: lieu
+de séjour
 – date de naissance,
 sexe, nationalité
+
+à la demande du médecin
+cantonal, envoyer un
+échantillon pour génotypage à un centre de référence désigné par l’OFSP
 
 22
 
@@ -2028,17 +2064,9 @@ Déclaration à
 l’OFSP
 également
 
-Remarques
+non
 
-envoyer les échantillons au
-centre de référence désigné
-par l’OFSP
-* ou, en l’absence de
-signes cliniques spécifiques ou en cas de découverte fortuite, au
-plus tard lors de
-l’obtention du résultat
-positif d’analyses de
-laboratoire
+Remarques
 
 818.101.126
 
@@ -2063,8 +2091,7 @@ concernée
 
 suspicion clinique* et
 2 heures,
-avis du spécialiste en infectio- par
-téléphone
+avis du spécialiste en infectio- par téléphone
 logie et
 pose d’un diagnostic de
 laboratoire spécifique et
@@ -2103,10 +2130,14 @@ laboratoire
 39 Syphilis
 
 résultat positif d’analyses de
+laboratoire et demande du
+médecin cantonal de déclarer
+le cas*
+ou
+initiation d’un traitement
+antibiotique contre la syphilis
+
 1 semaine
-laboratoire et
-demande du médecin cantonal
-de déclarer le cas*
 
 – diagnostic et manifestation
 – diagnostic de laboratoire
@@ -2134,6 +2165,8 @@ n’a pas encore été déclaré
 
 diagnostic clinique
 
+1 semaine
+
 –
 –
 –
@@ -2146,8 +2179,6 @@ domicile
 sexe, nationalité
 
 23
-
-1 semaine
 
 diagnostic et manifestation
 décours
@@ -2207,26 +2238,24 @@ suspicion clinique*
 
 24 heures
 
-– diagnostic et manifestation
+– diagnostic et manifestation – nom, prénom,
+oui
 – diagnostic de laboratoire
+adresse et numéro
 demandé
+de téléphone; le cas
 – décours
+échéant: lieu de
 – exposition
+séjour
 – statut vaccinal
+– date de naissance,
 – appartenance à un groupe
+sexe, nationalité
 de personnes à risque accru
 d’infection
 – comportements à risque ou
 facteurs de risque
-
-– nom, prénom,
-oui
-adresse et numéro
-de téléphone; le cas
-échéant: lieu de
-séjour
-– date de naissance,
-sexe, nationalité
 
 24
 
@@ -2444,7 +2473,7 @@ l’OFSP
 
 Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
-Annexe 2
+Annexe 27
 (art. 3, al. 1)
 
 Déclarations complémentaires aux résultats d’analyses cliniques
@@ -2479,14 +2508,15 @@ par autopsie
 
 1 semaine
 
-– diagnostic et manifestation
+– diagnostic et mani- – nom, prénom
+festation
+– date de naissance, sexe
 – décours
 – comportements à
-risque ou facteurs
-de risque
+risque ou facteurs de
+risque
 
-– nom, prénom
-– date de naissance, sexe
+7
 
 27
 
@@ -2498,6 +2528,8 @@ des analyses de laboratoire
 ou
 décès d’un cas de rougeole
 (suspecté)
+
+Mise à jour selon le ch. I de l’O du DFI du 10 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6671).
 
 Remarques
 
@@ -2514,17 +2546,17 @@ congénitale
 
 infection rubéoleuse chez
 1 semaine
-une femme enceinte confirmée par laboratoire et fin
-de la grossesse*
+une femme enceinte confirmée par laboratoire et fin de
+la grossesse*
 ou
-infection rubéoleuse chez
-un nouveau-né ou un enfant
-mort-né, confirmée par *
-ou
-(suspicion de) syndrome de
-rubéole congénitale chez un
+infection rubéoleuse chez un
 nouveau-né ou un enfant
-mort-né*
+mort-né, confirmée par
+laboratoire
+ou
+syndrome de rubéole
+congénitale chez un nouveau-né, un enfant mort-né
+ou un petit enfant ou suspicion d’un tel syndrome**
 
 – diagnostic et mani- – nom et prénom de la mère
 festation
@@ -2572,6 +2604,10 @@ Remarques
 
 * accouchement, fausse couche
 ou avortement
+** même sans confirmation de
+laboratoire et indépendamment
+d’une déclaration de résultats
+d’analyses cliniques
 
 * déclarer les résultats après
 12 mois de traitement; en cas
@@ -2583,7 +2619,7 @@ déclarer les résultats après
 
 Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
-Annexe 37
+Annexe 38
 (art. 4, al. 1)
 
 Déclarations de résultats d’analyses de laboratoire
@@ -2612,13 +2648,12 @@ d’analyses de
 laboratoire
 
 résultats qui dépassent
+24 heures
 l’ampleur attendue pour
 la période ou le lieu
 considéré et qui pourraient requérir des
-mesures de protection
-de la santé publique*
-
-24 heures
+mesures de protection de
+la santé publique*
 
 – résultat avec
 interprétation
@@ -2652,9 +2687,6 @@ requérir des mesures de
 protection de la santé
 publique*
 
-2 heures,
-par téléphone
-
 – résultat avec
 interprétation
 – analyse: matériel,
@@ -2677,12 +2709,15 @@ correspondant à
 l’agent pathogène
 présumé
 
-7
+8
 
 29
 
-Mise à jour selon le ch. I de l’O du DFI du 1er mars 2016 (RO 2016 667) et les ch. I et II de l’O du DFI du 19 oct. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3841).
+2 heures,
+par téléphone
+
+Mise à jour selon le ch. I de l’O du DFI du 1er mars 2016 (RO 2016 667), les ch. I et II de l’O du DFI du 19 oct. 2016 (RO 2016 3841) et le ch. I de l’O du DFI
+du 10 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6671).
 
 818.101.126
 
@@ -2714,8 +2749,9 @@ adresse; le cas
 échéant: lieu de séméthode
 jour
 – analyse d’échan– date de naissance,
-tillons prélevés dans
+tillons prélevés
 sexe
+dans
 l’environnement:
 lieu du prélèvement
 
@@ -2768,8 +2804,8 @@ résultat positif
 méthode
 
 – initiales du prénom
-et du nom,
-lieu de domicile
+et du nom, lieu de
+domicile
 – date de naissance,
 sexe
 
@@ -2777,6 +2813,20 @@ sexe
 l’OFSP, envoyer des
 isolats au centre de
 référence
+
+résultat négatif*
+
+1 semaine
+
+– résultat avec interprétation
+– analyse: matériel,
+méthode
+
+– initiales du prénom
+et du nom, lieu de
+domicile
+– date de naissance,
+sexe
 
 30
 
@@ -2797,13 +2847,16 @@ résultats négatifs
 des prélèvements
 dans l’environnement
 
+* seulement à la
+demande de l’OFSP
+en vue d’enquêtes
+épidémiologiques
+
 818.101.126
 
 Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
 
 Observation
-
-Critères de déclaration
 
 Délai de
 déclaration
@@ -2811,28 +2864,28 @@ déclaration
 Données sur le résultat des
 analyses de laboratoire
 
-Données sur la personne
-concernée
-
-6 Entérobactéries
+6 Entérobactéries résultat positif
 productrices de
-carbapénèmases
-(EPC)
-
-résultat positif
+carbapénèmases (EPC)
 
 1 semaine
 
-– résultat avec interprétation: espèce,
-caractérisation phénotypique ou moléculaire
+– résultat avec inter- – initiales du prénom
+prétation: espèce, et
+et du nom, lieu de
+si connue caractéridomicile
+sation phénotypique – date de naissance,
+ou moléculaire
+sexe
 – analyse: matériel,
 méthode
 
-– initiales du prénom
-et du nom, lieu de
-domicile
-– date de naissance,
-sexe
+si une caractérisation
+de la résistance n’est
+pas possible, envoyer
+les échantillons au
+centre de référence
+désigné par l’OFSP
 
 7 Virus
 Chikungunya
@@ -2846,12 +2899,17 @@ interprétation
 – analyse: matériel,
 méthode
 
-– nom, prénom
-et adresse;
-le cas échéant:
-lieu de séjour
+– nom, prénom et
+adresse; le cas
+échéant: lieu de
+séjour
 – date de naissance,
 sexe
+
+à la demande de
+l’OFSP, envoyer des
+échantillons au centre
+de référence
 
 8 Chlamydia
 trachomatis
@@ -2910,15 +2968,15 @@ sexe
 
 31
 
+Critères de déclaration
+
+Données sur la personne
+concernée
+
 Transmission
 des échantillons
 
 Remarques
-
-à la demande de
-l’OFSP, envoyer des
-échantillons au centre
-de référence
 
 * ne déclarer que les
 résultats des échantillons provenant
@@ -2945,6 +3003,15 @@ déclaration
 Données sur le résultat des
 analyses de laboratoire
 
+10 Corynebacterium. diphtheriae et autres
+corynébactéries
+produisant la
+toxine
+(C. ulcerans, C.
+pseudotuberculosis)
+
+résultat positif*
+
 24 heures
 
 – résultat avec
@@ -2960,6 +3027,10 @@ séjour
 méthode
 sexe
 
+résultat négatif de la
+recherche du gène de la
+toxine*
+
 24 heures
 
 – résultat avec
@@ -2974,7 +3045,10 @@ séjour
 – date de naissance,
 sexe
 
-11 Coxiella burnetii résultat positif*
+11 Coxiella
+burnetii
+
+résultat positif*
 
 1 semaine
 
@@ -2992,13 +3066,72 @@ lieu de domicile
 – date de naissance,
 sexe
 
+résultat négatif**
+
+1 semaine
+
+– résultat avec
+interprétation
+– analyse: matériel,
+méthode
+
+– initiales du prénom
+et du nom,
+lieu de domicile
+– date de naissance,
+sexe
+
+32
+
+Données sur la personne
+concernée
+
+Transmission
+des échantillons
+
+Remarques
+
+* ne pas déclarer les
+évaluations du statut
+immunitaire
+
 à la demande de
 l’OFSP, envoyer des
 échantillons au centre
 de référence
 
+* ne déclarer que les
+infections aiguës
+
+** seulement à la
+demande de l’OFSP
+en vue d’enquêtes
+épidémiologiques
+
+818.101.126
+
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+
+Observation
+
+Critères de déclaration
+
+Délai de
+déclaration
+
+Données sur le résultat des
+analyses de laboratoire
+
+Données sur la personne
+concernée
+
+Transmission
+des échantillons
+
 12 Virus de la
 dengue
+
+résultat positif
 
 24 heures
 
@@ -3019,52 +3152,26 @@ l’OFSP, envoyer des
 échantillons au centre
 de référence
 
-10 Corynebacterésultat positif*
-rium. diphtheriae
-et autres corynébactéries produisant la toxine
-(C. ulcerans, C.
-pseudotubercurésultat négatif de la
-losis)
-recherche du gène de la
-toxine*
+résultat négatif*
 
-32
+1 semaine
 
-résultat positif
+– résultat avec
+interprétation
+– analyse: matériel,
+méthode
 
-Données sur la personne
-concernée
+– nom, prénom
+et adresse;
+le cas échéant:
+lieu de séjour
+– date de naissance,
+sexe
 
-Transmission
-des échantillons
-
-Remarques
-
-* ne pas déclarer les
-évaluations du statut
-immunitaire
-
-* ne déclarer que les
-infections aiguës
-
-818.101.126
-
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
-
-Observation
-
-Critères de déclaration
-
-Délai de
-déclaration
-
-Données sur le résultat des
-analyses de laboratoire
-
-Données sur la personne
-concernée
-
-13 Virus d’Ebola
+* seulement à la
+demande de l’OFSP
+en vue d’enquêtes
+épidémiologiques
 
 résultat positif*
 
@@ -3082,6 +3189,11 @@ adresse; le cas
 – date de naissance,
 sexe
 
+* les échantillons
+doivent être analysés exclusivement
+par le centre de référence désigné par
+l’OFSP
+
 résultat négatif*
 
 2 heures,
@@ -3098,12 +3210,31 @@ adresse; le cas
 – date de naissance,
 sexe
 
-14 Escherichia coli
-entérohémorrhagique
-(EHEC, VTEC
-ou STEC)
+13 Virus d’Ebola
 
-résultat positif
+33
+
+Remarques
+
+818.101.126
+
+Lutte contre les maladies
+
+Observation
+
+Critères de déclaration
+
+Délai de
+déclaration
+
+Données sur le résultat des
+analyses de laboratoire
+
+Données sur la personne
+concernée
+
+Transmission
+des échantillons
 
 24 heures
 
@@ -3123,6 +3254,22 @@ sexe
 l’OFSP, envoyer une
 sélection d’échantillons
 au centre de référence
+
+résultat négatif*
+
+1 semaine
+
+– résultat avec
+interprétation
+– analyse: matériel,
+méthode
+
+– nom, prénom
+et adresse;
+le cas échéant:
+lieu de séjour
+– date de naissance,
+sexe
 
 15 Francisella
 tularensis
@@ -3147,8 +3294,10 @@ l’OFSP, envoyer des
 échantillons au centre
 de référence
 
-16 Virus de la fièvre résultat positif
-jaune
+16 Virus de la
+fièvre jaune
+
+résultat positif
 
 24 heures
 
@@ -3168,35 +3317,6 @@ envoyer les échantillons au centre de
 référence désigné par
 l’OFSP
 
-33
-
-Transmission
-des échantillons
-
-Remarques
-
-* les échantillons
-doivent être analysés exclusivement
-par le centre de référence désigné par
-l’OFSP
-
-818.101.126
-
-Lutte contre les maladies
-
-Observation
-
-Critères de déclaration
-
-Délai de
-déclaration
-
-Données sur le résultat des
-analyses de laboratoire
-
-Données sur la personne
-concernée
-
 résultat négatif
 
 24 heures
@@ -3213,6 +3333,34 @@ séjour
 - date de naissance,
 sexe
 
+14 Escherichia coli résultat positif
+entérohémorrhagique
+(EHEC, VTEC
+ou STEC)
+
+34
+
+Remarques
+
+* seulement à la
+demande de l’OFSP
+en vue d’enquêtes
+épidémiologiques
+
+818.101.126
+
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+
+Observation
+
+Critères de déclaration
+
+Délai de
+déclaration
+
+Données sur le résultat des
+analyses de laboratoire
+
 17 Hantavirus
 
 résultat positif
@@ -3220,15 +3368,14 @@ résultat positif
 1 semaine
 
 – résultat avec
-interprétation: type,
-si connu
-– analyse: matériel,
-méthode
-
 – initiales du prénom
+interprétation: type,
 et du nom, lieu de
+si connu
 domicile
+– analyse: matériel,
 – date de naissance,
+méthode
 sexe
 
 18 Haemophilus
@@ -3239,22 +3386,22 @@ résultat positif*
 1 semaine
 
 – résultat avec
-interprétation: type,
-si connu
-– analyse: matériel,
-méthode
-
 – initiales du prénom
+interprétation: type,
 et du nom, lieu de
+si connu
 domicile
+– analyse: matériel,
 – date de naissance,
+méthode
 sexe
 
 * seulement à partir
-de matériel normalement stérile (sang,
-liquide céphalorachidien, liquide
-articulaire; urine
-exclue)
+de matériel normalement stérile tel
+que sang, liquide
+céphalorachidien,
+liquide articulaire;
+urine exclue
 
 19 Virus de
 l’hépatite A
@@ -3279,8 +3426,26 @@ sexe
 évaluations du statut
 immunitaire
 
-20 Virus de
-l’hépatite B
+résultat négatif**
+
+1 semaine
+
+– résultat avec
+interprétation
+– analyse: matériel,
+méthode
+
+– nom, prénom et
+adresse; le cas
+échéant: lieu de
+séjour
+– date de naissance,
+sexe
+
+** seulement à la
+demande de l’OFSP
+en vue d’enquêtes
+épidémiologiques
 
 résultat positif*
 
@@ -3302,7 +3467,13 @@ sexe
 évaluations du statut
 immunitaire
 
-34
+20 Virus de
+l’hépatite B
+
+35
+
+Données sur la personne
+concernée
 
 Transmission
 des échantillons
@@ -3311,7 +3482,7 @@ Remarques
 
 818.101.126
 
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+Lutte contre les maladies
 
 Observation
 
@@ -3345,6 +3516,45 @@ séjour
 – date de naissance,
 sexe
 
+21a Virus de
+l’hépatite E
+
+résultat positif au moyen 24 heures
+d’une analyse PCR
+
+– résultat avec
+interprétation
+– analyse: matériel,
+méthode
+
+– nom, prénom et
+adresse; le cas
+échéant: lieu de
+séjour
+– date de naissance,
+sexe
+
+résultat négatif**
+
+1 semaine
+
+– résultat avec
+interprétation
+– analyse: matériel,
+méthode
+
+– nom, prénom et
+adresse; le cas
+échéant: lieu de
+séjour
+– date de naissance,
+sexe
+
+** seulement à la
+demande de l’OFSP
+en vue d’enquêtes
+épidémiologiques
+
 22 VIH
 
 résultat positif*
@@ -3358,6 +3568,16 @@ partir du prénom,
 lieu de domicile
 – date de naissance,
 sexe
+
+envoyer les échantil* confirmation requise
+lons aux laboratoires de
+selon les directives
+confirmation désignés
+du concept de test
+par l’OFSP après le
+VIH de l’OFSP
+diagnostic primaire
+avant la déclaration
 
 23 Virus influenza
 (saisonniers,
@@ -3380,10 +3600,85 @@ domicile
 – date de naissance,
 sexe
 
+36
+
+Transmission
+des échantillons
+
+Remarques
+
+à la demande de
+l’OFSP, envoyer les
+échantillons au centre
+de référence désigné
+par l’OFSP
+
+* ne pas déclarer:
+résultats d’un test
+antigène rapide
+
+818.101.126
+
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+
+Observation
+
+Critères de déclaration
+
+Délai de
+déclaration
+
+Données sur le résultat des
+analyses de laboratoire
+
+Données sur la personne
+concernée
+
+Transmission
+des échantillons
+
 24 Virus Influenza
 A HxNy (nouveau sous-type
 avec potentiel
 pandémique)
+
+résultat positif
+
+2 heures,
+par téléphone
+
+– résultat avec
+interprétation
+– analyse: matériel,
+méthode
+
+– nom, prénom et
+adresse; le cas
+échéant: lieu de
+séjour
+– date de naissance,
+sexe
+
+envoyer les échantillons au centre de
+référence désigné par
+l’OFSP
+
+résultat négatif
+
+2 heures,
+par téléphone
+
+– résultat avec
+interprétation
+– analyse: matériel,
+méthode
+
+– nom, prénom et
+adresse; le cas
+échéant: lieu de
+séjour
+– date de naissance,
+sexe
 
 résultat positif
 
@@ -3419,27 +3714,16 @@ séjour
 – date de naissance,
 sexe
 
-35
+25 Virus de
+Crimée-Congo
 
-Transmission
-des échantillons
+37
 
 Remarques
 
-envoyer les échantil* confirmation
-lons aux laboratoires de
-requise selon les
-confirmation désignés
-directives du conpar l’OFSP après le
-cept de test VIH de
-diagnostic primaire
-l’OFSP avant la déclaration
-* ne pas déclarer:
-résultats d’un test
-antigène rapide
-
-envoyer les échantillons au centre de
-référence désigné par
+* les échantillons
+doivent être analysés exclusivement
+par le centre de référence désigné par
 l’OFSP
 
 818.101.126
@@ -3447,6 +3731,8 @@ l’OFSP
 Lutte contre les maladies
 
 Observation
+
+Critères de déclaration
 
 Délai de
 déclaration
@@ -3457,40 +3743,7 @@ analyses de laboratoire
 Données sur la personne
 concernée
 
-25 Virus de Crimée- résultat positif
-Congo
-
-2 heures,
-par téléphone
-
-– résultat avec
-interprétation
-– analyse: matériel,
-méthode
-
-– nom, prénom et
-adresse; le cas
-échéant: lieu de
-séjour
-– date de naissance,
-sexe
-
-résultat négatif
-
-2 heures,
-par téléphone
-
-– résultat avec
-interprétation
-– analyse: matériel,
-méthode
-
-– nom, prénom et
-adresse; le cas
-échéant: lieu de
-séjour
-– date de naissance,
-sexe
+26 Virus de Lassa
 
 résultat positif*
 
@@ -3532,8 +3785,7 @@ résultat positif
 
 – résultat avec
 interprétation: titre
-d’anticorps et type,
-si connu
+type, si connu
 – analyse: matériel,
 méthode
 
@@ -3544,13 +3796,25 @@ lieu de séjour
 – date de naissance,
 sexe
 
-26 Virus de Lassa
+résultat négatif*
+
+1 semaine
+
+– résultat avec
+interprétation
+– analyse: matériel,
+méthode
+
+– nom, prénom
+et adresse;
+le cas échéant:
+lieu de séjour
+– date de naissance,
+sexe
 
 27 Legionella spp.
 
-36
-
-Critères de déclaration
+38
 
 Transmission
 des échantillons
@@ -3562,14 +3826,14 @@ doivent être analysés exclusivement
 par le centre de référence désigné par
 l’OFSP
 
-* les échantillons
-doivent être analysés exclusivement
-par le centre de référence désigné par
-l’OFSP
-
 envoyer les isolats au
 centre de référence
 désigné par l’OFSP
+
+* seulement à la
+demande de l’OFSP
+en vue d’enquêtes
+épidémiologiques
 
 818.101.126
 
@@ -3585,12 +3849,6 @@ déclaration
 Données sur le résultat des
 analyses de laboratoire
 
-Données sur la personne
-concernée
-
-Transmission
-des échantillons
-
 28 Listeria
 monocytogenes
 
@@ -3599,24 +3857,37 @@ résultat positif
 24 heures
 
 – résultat avec
-interprétation: type,
-si connu
-– analyse: matériel,
-méthode
-
 – nom, prénom et
+interprétation: type,
 adresse; le cas
+si connu
 échéant: lieu de
+– analyse: matériel,
 séjour
+méthode
 – date de naissance,
 sexe
 
-envoyer les isolats au
-centre de référence
-désigné par l’OFSP
+résultat négatif*
 
-29 Virus de
-Marburg
+1 semaine
+
+– résultat avec
+interprétation
+– analyse: matériel,
+méthode
+
+– nom, prénom
+et adresse;
+le cas échéant:
+lieu de séjour
+– date de naissance,
+sexe
+
+* seulement à la
+demande de l’OFSP
+en vue d’enquêtes
+épidémiologiques
 
 résultat positif*
 
@@ -3634,6 +3905,11 @@ adresse; le cas
 séjour
 – date de naissance,
 sexe
+
+* les échantillons
+doivent être analysés exclusivement
+par le centre de référence désigné par
+l’OFSP
 
 résultat négatif*
 
@@ -3668,28 +3944,33 @@ lieu de séjour
 – date de naissance,
 sexe
 
+29 Virus de
+Marburg
+
 30 Virus de la
 rougeole
 
-37
+39
+
+Données sur la personne
+concernée
+
+Transmission
+des échantillons
 
 Remarques
 
-* les échantillons
-doivent être analysés exclusivement
-par le centre de référence désigné par
-l’OFSP
+envoyer les isolats au
+centre de référence
+désigné par l’OFSP.
 
-à la demande du
-médecin cantonal et en
-cas d’analyse PCR
-positive, envoyer un
-échantillon pour
-génotypage à un
-laboratoire désigné par
-l’OFSP
+envoyer les échantillons avec un résultat
+positif au moyen d’une
+analyse PCR à un
+centre de référence
+désigné par l’OFSP
 
-* ne pas déclarer: les
+* ne pas déclarer les
 évaluations du statut
 immunitaire
 
@@ -3698,11 +3979,6 @@ immunitaire
 Lutte contre les maladies
 
 Observation
-
-31 Coronavirus
-MERS
-
-38
 
 Critères de déclaration
 
@@ -3718,23 +3994,8 @@ concernée
 Transmission
 des échantillons
 
-Résultat négatif* au
-moyen d’une analyse
-PCR
-
-24 heures
-
-– résultat avec
-interprétation
-– analyse: matériel,
-méthode
-
-– nom, prénom,
-et adresse;
-le cas échéant:
-lieu de séjour
-– date de naissance,
-sexe
+31 Coronavirus
+MERS
 
 résultat positif
 
@@ -3778,32 +4039,6 @@ envoyer les échantillons au centre de
 référence désigné par
 l’OFSP
 
-Remarques
-
-818.101.126
-
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
-
-Observation
-
-Critères de déclaration
-
-Délai de
-déclaration
-
-Données sur le résultat des
-analyses de laboratoire
-
-Données sur la personne
-concernée
-
-Transmission
-des échantillons
-
-32 Complexe
-Mycobacterium
-tuberculosis
-
 résultat positif*
 
 24 heures
@@ -3822,18 +4057,16 @@ séjour
 – date de naissance,
 sexe
 
-en cas de résistance à la * microscopie ou
+en cas de résistance à la * microscopie ou mise
 rifampicine, envoyer
-mise en évidence
-les échantillons au
-moléculaire directe
+en évidence molécules échantillons au
+laire directe et/ou
 centre de référence
-et/ou culture
+culture
 désigné par l’OFSP
 ** à déclarer dans
 chaque cas: résistances à
-l’isoniazide, à la
-rifampicine, à
+l’isoniazide, à la rifampicine, à
 l’éthambutol et au
 pyrazinamide
 en cas de résistance à
@@ -3842,6 +4075,31 @@ rifampicine, déclarer
 aussi les résultats du
 test de résistance plus
 approfondi
+
+32 Complexe
+Mycobacterium
+tuberculosis
+
+40
+
+Remarques
+
+818.101.126
+
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+
+Observation
+
+Critères de déclaration
+
+Délai de
+déclaration
+
+Données sur le résultat des
+analyses de laboratoire
+
+Données sur la personne
+concernée
 
 33 Neisseria
 gonorrhoeae
@@ -3882,34 +4140,10 @@ séjour
 – date de naissance,
 sexe
 
-39
+35 Plasmodium
+spp.
 
-envoyer les isolats au
-centre de référence
-désigné par l’OFSP
-
-Remarques
-
-* seulement à partir
-de matériel normalement stérile (sang,
-liquide céphalorachidien, liquide articulaire; urine exclue)
-
-818.101.126
-
-Lutte contre les maladies
-
-Observation
-
-Délai de
-déclaration
-
-Données sur le résultat des
-analyses de laboratoire
-
-Données sur la personne
-concernée
-
-35 Plasmodium spp. résultat positif
+résultat positif
 
 1 semaine
 
@@ -3926,9 +4160,11 @@ domicile
 sexe
 
 36 Virus de la
-résultat positif *
-variole (Variola /
+variole
+(Variola /
 Vaccinia)
+
+résultat positif *
 
 2 heures,
 par téléphone
@@ -3964,6 +4200,51 @@ séjour
 – date de naissance,
 sexe
 
+41
+
+Transmission
+des échantillons
+
+Remarques
+
+envoyer les isolats au
+centre de référence
+désigné par l’OFSP
+
+* seulement à partir
+de matériel normalement stérile tel
+que sang, liquide
+céphalorachidien ou
+liquide articulaire;
+urine exclue
+
+* les échantillons
+doivent être analysés exclusivement
+par le centre de référence désigné par
+l’OFSP
+
+818.101.126
+
+Lutte contre les maladies
+
+Observation
+
+Critères de déclaration
+
+Délai de
+déclaration
+
+Données sur le résultat des
+analyses de laboratoire
+
+Données sur la personne
+concernée
+
+Transmission
+des échantillons
+
+Remarques
+
 37 Virus de la
 poliomyélite
 
@@ -3985,6 +4266,14 @@ séjour
 – date de naissance,
 sexe
 
+envoyer les échantillons au centre de
+référence désigné par
+l’OFSP
+
+ne pas déclarer: les
+évaluations du statut
+immunitaire
+
 38 Prions
 
 résultat positif
@@ -4004,50 +4293,6 @@ séjour
 – date de naissance,
 sexe
 – date de décès
-
-40
-
-Critères de déclaration
-
-Transmission
-des échantillons
-
-Remarques
-
-* les échantillons
-doivent être analysés exclusivement
-par le centre de référence désigné par
-l’OFSP
-
-envoyer les échantillons au centre de
-référence désigné par
-l’OFSP
-
-ne pas déclarer: les
-évaluations du statut
-immunitaire
-
-818.101.126
-
-Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
-
-Observation
-
-Critères de déclaration
-
-Délai de
-déclaration
-
-Données sur le résultat des
-analyses de laboratoire
-
-Données sur la personne
-concernée
-
-Transmission
-des échantillons
-
-Remarques
 
 39 Virus de la rage
 
@@ -4095,10 +4340,34 @@ envoyer les échantillons au centre de
 référence désigné par
 l’OFSP
 
-40 Virus de la
-rubéole
+42
 
-résultat positif*
+818.101.126
+
+Déclaration d’observations en rapport avec les maladies transmissibles de l’homme. O du DFI
+
+Observation
+
+Critères de déclaration
+
+Délai de
+déclaration
+
+Données sur le résultat des
+analyses de laboratoire
+
+Données sur la personne
+concernée
+
+Transmission
+des échantillons
+
+Remarques
+
+40 Virus de la
+rubéole*
+
+résultat positif
 
 24 heures
 
@@ -4114,9 +4383,17 @@ séjour
 – date de naissance,
 sexe
 
-41 Salmonella spp.
+envoyer les échantillons avec un résultat
+positif au moyen d’une
+analyse PCR à un
+centre de référence
+désigné par l’OFSP
 
-résultat positif
+* ne pas déclarer les
+évaluations du statut
+immunitaire
+
+41 Salmonella spp. résultat positif
 
 24 heures
 
@@ -4133,12 +4410,6 @@ lieu de séjour
 – date de naissance,
 sexe
 
-41
-
-* ne pas déclarer: les
-évaluations du statut
-immunitaire
-
 envoyer tous les isolats
 n’appartenant pas au
 sérotype Enteritidis au
@@ -4149,6 +4420,58 @@ l’OFSP, envoyer des
 isolats du sérotype
 Enteritidis au centre de
 référence
+
+résultat négatif*
+
+1 semaine
+
+– résultat avec
+interprétation
+– analyse: matériel,
+méthode
+
+– nom, prénom
+et adresse;
+le cas échéant:
+lieu de séjour
+– date de naissance,
+sexe
+
+résultat positif*
+
+1 semaine
+
+– résultat avec
+– initiales du prénom
+interprétation: type,
+et du nom, lieu de
+si connu
+domicile
+– analyse: matériel,
+– date de naissance,
+méthode
+sexe
+
+42 Streptococcus
+pneumoniae
+
+43
+
+* seulement à la
+demande de l’OFSP
+en vue d’enquêtes
+épidémiologiques
+
+envoyer les isolats au
+centre de référence
+désigné par l’OFSP
+
+* seulement à partir
+de matériel normalement stérile tel
+que sang, liquide
+céphalorachidien ou
+liquide articulaire;
+urine exclue
 
 818.101.126
 
@@ -4169,38 +4492,6 @@ concernée
 
 Transmission
 des échantillons
-
-Remarques
-
-42 Streptococcus
-pneumoniae
-
-résultat positif*
-
-1 semaine
-
-– résultat avec
-interprétation: type,
-si connu
-– analyse: matériel,
-méthode
-
-– initiales du prénom
-et du nom, lieu de
-domicile
-– date de naissance,
-sexe
-
-envoyer les isolats au
-centre de référence
-désigné par l’OFSP
-
-* seulement à partir
-de matériel normalement stérile
-(sang, liquide
-céphalorachidien,
-liquide articulaire;
-urine exclue)
 
 43 Coronavirus du
 SRAS
@@ -4247,8 +4538,6 @@ envoyer les échantillons au centre de
 référence désigné par
 l’OFSP
 
-44 Shigella spp.
-
 résultat positif
 
 24 heures
@@ -4271,17 +4560,27 @@ l’OFSP, envoyer des
 isolats au centre de
 référence
 
-45 Treponema
-pallidum
+résultat négatif*
+
+1 semaine
+
+– résultat avec
+interprétation
+– analyse: matériel,
+méthode
+
+– nom, prénom
+et adresse;
+le cas échéant:
+lieu de séjour
+– date de naissance,
+sexe
 
 résultat positif
 
 1 semaine
 
-– résultat avec
-interprétation*
-– analyse: matériel,
-méthode
+– résultat
 
 – initiales du prénom
 et du nom, lieu de
@@ -4289,10 +4588,19 @@ domicile
 – date de naissance,
 sexe
 
-42
+44 Shigella spp.
 
-* concernant les
-stades actifs ou tardifs de la syphilis
+45 Treponema
+pallidum
+
+44
+
+Remarques
+
+* seulement à la
+demande de l’OFSP
+en vue d’enquêtes
+épidémiologiques
 
 818.101.126
 
@@ -4419,7 +4727,7 @@ envoyer les échantillons au centre de
 référence désigné par
 l’OFSP
 
-43
+45
 
 Transmission
 des échantillons
@@ -4462,7 +4770,30 @@ domicile
 – date de naissance,
 sexe
 
-51 Virus Zika
+* ne pas déclarer: les
+évaluations du statut
+immunitaire
+
+résultat négatif**
+
+1 semaine
+
+– résultat avec
+interprétation
+– analyse: matériel,
+méthode
+
+– nom, prénom
+et adresse;
+le cas échéant:
+lieu de séjour
+– date de naissance,
+sexe
+
+** seulement à la
+demande de l’OFSP
+en vue d’enquêtes
+épidémiologiques
 
 résultat positif
 
@@ -4480,16 +4811,12 @@ lieu de séjour
 – date de naissance,
 sexe
 
-44
+51 Virus Zika
+
+46
 
 Transmission
 des échantillons
-
-Remarques
-
-* ne pas déclarer: les
-évaluations du statut
-immunitaire
 
 envoyer les échantillons provenant de
 femmes enceintes au
@@ -4501,12 +4828,14 @@ l’OFSP, envoyer des
 d’autres cas suspects au
 centre de référence
 
+Remarques
+
 Déclaration d’observations en rapport
 avec les maladies transmissibles de l’homme. O du DFI
 
 818.101.126
 
-Annexe 48
+Annexe 49
 (art. 5, al. 1)
 
 Statistiques sur les résultats d’analyses de laboratoire
@@ -4518,26 +4847,18 @@ Campylobacter spp.
 Nombre total de tests effectués durant une année civile
 (par méthode et par mois), dont nombre de résultats positifs.
 
-Entérobactéries productrices Nombre total de tests effectués durant une année civile
-de carbapénèmases (EPC)
-(par méthode et par mois), dont nombre de résultats positifs.
 Chlamydia trachomatis
 
 Nombre total de tests effectués durant une année civile,
 (par méthode et par mois), dont nombre de résultats positifs.
 
+Entérobactéries productrices Nombre total de tests effectués durant une année civile
+de carbapénèmases (EPC)
+(par méthode et par mois), dont nombre de résultats positifs.
 Francisella tularensis
 
 Nombre total de tests effectués durant une année civile, dont
 nombre de résultats positifs et de résultats négatifs.
-
-VIH
-
-Nombre total de tests effectués durant une année civile, dont
-nombre de tests réactifs, dont nombre de résultats confirmés
-positifs.
-Statistique fondée seulement sur les tests diagnostiques
-(sans les tests effectués dans le cadre du don de sang).
 
 Legionella spp.
 
@@ -4554,20 +4875,39 @@ Salmonella spp.
 Nombre total de tests effectués durant une année civile
 (par méthode et par mois), dont nombre de résultats positifs.
 
+VIH
+
+Nombre total de tests effectués durant une année civile, dont
+nombre de tests réactifs, dont nombre de résultats confirmés
+positifs.
+Statistique fondée seulement sur les tests diagnostiques
+(sans les tests effectués dans le cadre du don de sang).
+
+Virus de l’hépatite C
+
+Nombre total de tests effectués durant une année civile
+(par méthode et par mois), dont nombre de résultats positifs.
+
+Virus de l’hépatite E
+
+Nombre total de tests effectués durant une année civile
+(par méthode et par mois), dont nombre de résultats positifs.
+
 Virus Zika
 
 Nombre total de tests effectués durant une année civile
 (par méthode et par mois), dont nombre de résultats positifs.
 
-8
+9
 
-Mise à jour selon le ch. I de l’O du DFI du 1er mars 2016 (RO 2016 667) et le ch. II de
-l’O du DFI du 19 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3841).
+Mise à jour selon le ch. I de l’O du DFI du 1er mars 2016 (RO 2016 667), le ch. II de
+l’O du DFI du 19 oct. 2016 (RO 2016 3841) et le ch. I de l’O du DFI du 10 nov. 2017, en
+vigueur depuis le 1er janv. 2018 (RO 2017 6671).
 
-45
+47
 
 818.101.126
 
-46
+48
 
 Lutte contre les maladies
