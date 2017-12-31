@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "813.101"
 title: "Verordnung zum Spitalgesetz"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/74756/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/74757/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14827"
 format: "pdf"
 ---
@@ -16,10 +16,8 @@ zum Spitalgesetz (Spitalverordnung)
 vom 26. März 2013
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 39 und 49a des Bundesgesetzes über die Kran1)
-kenversicherung vom 18. März 1994 (KVG) sowie auf Art. 5, 6
-2)
-und 31 des Spitalgesetzes vom 22. November 2004
+gestützt auf Art. 39 und 49a des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG) 1) sowie auf Art. 5, 6
+und 31 des Spitalgesetzes vom 22. November 2004 2)
 verordnet:
 §1
 Das Departement des Innern ist das zum Vollzug des Spitalge- Zuständiges
@@ -109,7 +107,8 @@ Anträgen sind differenzierte Angaben zu Qualität und Wirtschaftlichkeit beizul
 3 Das Departement des Innern kann die Bearbeitung von Anträgen
 gemäss Abs. 2, welche die Leistungsaufträge anderer Spitäler in
 erheblichem Masse tangieren, bis zur ordentlichen Überarbeitung
-der Spitalplanung gemäss Abs. 1 zurückstellen. Im Falle einer früheren Bearbeitung sind die übrigen vom Antrag massgeblich betroffenen Spitäler anzuhören.
+der Spitalplanung gemäss Abs. 1 zurückstellen. Im Falle einer
+früheren Bearbeitung sind die übrigen vom Antrag massgeblich betroffenen Spitäler anzuhören.
 4 Für die partielle oder vollständige Kündigung von Leistungsaufträgen gilt im Regelfall eine beidseitige Kündigungsfrist von sechs
 Monaten. Längerfristig absehbare Änderungen sind möglichst frühzeitig anzuzeigen.
 5 Kürzere Kündigungsfristen sind möglich, wenn ein Spital einen
@@ -118,23 +117,24 @@ wenn die mit dem Leistungsauftrag verbundenen Auflagen des
 Kantons nicht erfüllt werden oder wenn schwerwiegende Qualitätsmängel festgestellt werden.
 
 §5
-In den folgenden Fällen werden stationäre Spitalbehandlungen oh- Leistungsvergüne Kostengutsprache des Kantonsärztlichen Dienstes Schaffhau- tung ohne Kossen nach den für die entsprechenden Spitäler geltenden Tarifen tengutsprache
-vergütet:
+In den folgenden Fällen werden stationäre Spitalbehandlungen oh- Leistungsvergüne Kostengutsprache des Gesundheitsamts nach den für die ent- tung ohne Kostengutsprache
+sprechenden Spitäler geltenden Tarifen vergütet: 6)
 a) Behandlungen in Listenspitälern, die im Rahmen der Leistungsaufträge gemäss Spitalliste des Kantons Schaffhausen erfolgen;
 b) Behandlungen in Spitälern, deren Tarife unter den Referenztarifen gemäss § 6 Abs. 3 liegen;
 c) Behandlungen der hochspezialisierten Medizin, die in einem im
-Rahmen der Interkantonalen Vereinbarung über die hochspeziSchaffhauser Rechtsbuch 1997
+Rahmen der Interkantonalen Vereinbarung über die hochspezi-
 
-1/2014
+Schaffhauser Rechtsbuch 1997
+
+1/2018
 
 3
 
 813.101
 
 Spitalverordnung
-3)
 
-alisierte Medizin (IVHSM) dafür bezeichneten Spital durchgeführt werden;
+alisierte Medizin (IVHSM) 3) dafür bezeichneten Spital durchgeführt werden;
 d) Geburtshilfe bis und mit 33. Schwangerschaftswoche, inkl. Neonatologie;
 e) Rehabilitationsbehandlungen bei neurologischen Erkrankungen
 und Querschnittslähmung.
@@ -145,16 +145,17 @@ Referenztarife
 4
 
 1 Bei stationären Behandlungen, die keine der Bedingungen gemäss § 5 erfüllen, übernehmen der Kanton und der Versicherer die
-Vergütung nach dem Tarif des entsprechenden Spitals, wenn der
-Kantonsärztliche Dienst Schaffhausen die medizinische Notwendigkeit im Rahmen einer vorgängig eingeholten Kostengutsprache
-ausdrücklich bestätigt hat.
+Vergütung nach dem Tarif des entsprechenden Spitals, wenn das
+Gesundheitsamt die medizinische Notwendigkeit im Rahmen einer
+vorgängig eingeholten Kostengutsprache ausdrücklich bestätigt
+hat. 6)
 2 Die medizinische Notwendigkeit wird anerkannt, wenn die entsprechende Leistung in keinem Listenspital mit entsprechendem
 Leistungsauftrag des Kantons Schaffhausen erbracht werden kann
 oder in Notfällen, wenn die stationäre Behandlungsbedürftigkeit
 nicht vorhersehbar und die Überweisung in ein Listenspital mit entsprechendem Leistungsauftrag des Kantons Schaffhausen aus
 medizinischen Gründen nicht möglich war.
-3 Liegt keine Kostengutsprache des Kantonsärztlichen Dienstes
-vor, erfolgt die Vergütung höchstens nach den folgenden Referenztarifen:
+3 Liegt keine Kostengutsprache des Gesundheitsamtes vor, erfolgt
+die Vergütung höchstens nach den folgenden Referenztarifen: 6)
 a) Baserate des Kantonsspitals Schaffhausen bei akutsomatischen Behandlungen, die in einem nicht-universitären Listenspitals des Kantons Schaffhausen durchgeführt werden können;
 b) Baserate des Universitätsspitals Zürich bzw. des Kinderspitals
 Zürich bei akutsomatischen Behandlungen, die in keinem nichtuniversitären Schaffhauser Listenspital durchgeführt werden
@@ -184,8 +185,8 @@ b) 55 % ab dem Jahr 2017.
 §8
 1 Soweit keine abweichenden vertraglichen Regelungen bestehen,
 Abrechnungsstellen die Spitäler dem Gesundheitsamt Schaffhausen den ge- und Auszahschuldeten Kantonsanteil für die erbrachten Leistungen mit den lungsmodalitäten
-gemäss Art. 59 Abs. 1 der Verordnung über die Krankenversiche4)
-rung (KVV) vorgesehenen Angaben in Rechnung.
+gemäss Art. 59 Abs. 1 der Verordnung über die Krankenversiche4) vorgesehenen Angaben in Rechnung.
+rung (KVV)
 2 Im Falle von Rechnungskorrekturen der Versicherer sind die Spitäler verpflichtet, das Gesundheitsamt zu informieren und die Fakturierung der Kantonsbeiträge entsprechend zu korrigieren.
 
 §9
@@ -207,7 +208,7 @@ Inkrafttreten
 
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2018
 
 5
 
@@ -216,12 +217,21 @@ Schaffhauser Rechtsbuch 1997
 Spitalverordnung
 
 Fussnoten:
-1) SR 832.10.
-2) SHR 813.100.
-3) SHR 813.140.
-4) SR 832.102.
-5) Amtsblatt 2013, S. 481.
+1)
+2)
+3)
+4)
+5)
+6)
 
 6
+
+SR 832.10.
+SHR 813.100.
+SHR 813.140.
+SR 832.102.
+Amtsblatt 2013, S. 481.
+Fassung gemäss RRB vom 19. Dezember 2017, in Kraft getreten am
+1. Januar 2018 (Amtsblatt 2017, S. 2046).
 
 Schaffhauser Rechtsbuch 1997
