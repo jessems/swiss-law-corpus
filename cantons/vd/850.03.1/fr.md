@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.03.1"
 title: "RÈGLEMENT d’application de la loi du 9 novembre 2010 sur l’harmonisation et la coordination de l’octroi des prestations sociales et d’aide à la formation et au logement cantonales vaudoises"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/136151/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/136154/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24296"
 format: "pdf"
 ---
 
-Adopté le 30.05.2012, entrée en vigueur le 01.01.2013 - Etat au 01.01.2017 (en vigueur)
+Adopté le 30.05.2012, entrée en vigueur le 01.01.2013 - Etat au 01.01.2018 (en vigueur)
 
 RÈGLEMENT
 850.03.1
@@ -96,9 +96,11 @@ Sur la valeur de la fortune commerciale, s'applique une franchise par UER de CHF
 Art. 5
 Situations particulières de taxation
 1
-En cas d’imposition à la source, de taxation d’office et en cas d’absence d’une taxation entrée en force, l’autorité se basera
-sur une déclaration fournie par le requérant et fondée sur des pièces justificatives permettant d’établir le revenu déterminant
-au sens de l’article 6 de la loi A.
+En cas de taxation d'office et en cas d'absence d'une taxation entrée en force, l'autorité se basera sur une déclaration
+fournie par le requérant et fondée sur des pièces justificatives permettant d'établir le revenu déterminant au sens de
+l'article 6 de la loi.
+1bis
+En cas d'imposition à la source, l'autorité se basera sur les données fiscales disponibles dans le SI RDU.
 2
 Pour établir la situation financière, le calcul du revenu déterminant prend en compte les mêmes rubriques servant à
 calculer le revenu et la fortune nets que celles contenues dans la décision de taxation fiscale.
@@ -106,12 +108,16 @@ calculer le revenu et la fortune nets que celles contenues dans la décision de 
 Les rubriques servant à calculer le revenu et la fortune nets issues d’une décision de taxation définitive ou d’une
 actualisation au sens de l’article 6 qui n’ont pas évolué, peuvent être reprises par l’autorité, pour autant qu’elles ne soient
 pas antérieures de plus de 3 ans à l’année pour laquelle la prestation est calculée.
+4
+Le revenu brut issu de l'imposition à la source est soumis à un taux de conversion pour tenir compte des cotisations et
+versements aux assurances sociales des 1er et 2e piliers. Le taux de conversion est fixé selon les directives du Département
+de la santé et de l'action sociale.
 Art. 6
 Actualisation de la situation financière
 1
-En présence d’un écart sensible entre la situation financière réelle et la dernière décision de taxation ou une déclaration
-antérieure du requérant, l’autorité se base sur une déclaration du requérant et fondée sur des pièces justificatives pour le
-calcul du revenu déterminant au sens de l’article 6 de la loi A.
+En présence d'un écart sensible entre la situation financière réelle et la dernière décision de taxation (ordinaire ou à la
+source) ou une déclaration antérieure du requérant, l'autorité se base sur une déclaration du requérant et fondée sur des
+pièces justificatives pour le calcul du revenu déterminant au sens de l'article 6 de la loi.
 2
 Pour établir la situation financière réelle, le calcul du revenu déterminant prend en compte les mêmes rubriques servant à
 calculer le revenu et la fortune nets que celles contenues dans la décision de taxation fiscale.
@@ -145,6 +151,11 @@ l’enfant.
 4
 Lorsque la garde est partagée, en parts égales, entre les père et mère, les législations spéciales peuvent prévoir de prendre
 en considération l'enfant mineur du côté des deux parents, notamment pour l'octroi de la prestation.
+
+Politique et organisation sociale
+
+850.03.1
+
 Art. 9
 Attribution des enfants majeurs à l’unité économique de référence d’un parent séparé ou divorcé
 1
@@ -157,11 +168,6 @@ Si l’enfant n’a pas son domicile auprès d’un des parents, il est attribu�
 ou décision de justice, doit entretenir financièrement l’enfant de manière prépondérante. En absence d’un entretien
 prépondérant, l’enfant informe les autorités à quel parent il doit être attribué. Si l’enfant ne se prononce pas sur cette
 question dans un délai raisonnable, l’autorité décide de l’attribution de l’enfant.
-
-Politique et organisation sociale
-
-850.03.1
-
 Art. 10
 Attribution des enfants mineurs vivant dans des institutions ou des familles d’accueil
 1
@@ -226,6 +232,11 @@ i. liens unissant les membres de l’UER (art. 10 LHPSB) ;
 j. éléments détaillés de la dernière décision de taxation des membres de l'UER ;
 k. montant des prestations catégorielles actuellement octroyées, limité à l'entretien s'agissant des bourses d'étude ;
 l. prestations suivantes actuellement octroyées :
+
+850.03.1
+
+R. d'applic. LHPS
+
 1. prestations complémentaires AVS/AI ;
 2. prestations complémentaires pour familles ;
 3. prestations cantonales de la rente pont ;
@@ -235,11 +246,6 @@ m. suivi des demandes ;
 n. noms et coordonnées du curateur ;
 o. montant du RDU ;
 p. informations financières supplémentaires nécessaires au calcul du revenu déterminant pour la prestation demandée ;
-
-850.03.1
-
-R. d'applic. LHPS
-
 q. versions numérisées des documents établissant les droits aux prestations ;
 r. autres informations nécessaires pour établir le droit aux prestations, selon une typologie décidée par le chef du
 département en charge du SI RDU, après validation par l’organe d’exploitation du SI RDU.
@@ -303,6 +309,11 @@ A l’échéance des durées de conservation, l’organe d’exploitation du SI 
 données.
 4
 Est réservée l’obligation de conservation de données en vertu de la loi cantonale sur l’archivage A.
+
+Politique et organisation sociale
+
+850.03.1
+
 Art. 19
 Sécurité des données
 1
@@ -317,11 +328,6 @@ le traitement des données contenues dans le SI RDU par les utilisateurs, ainsi 
 institutions cantonales, fédérales et communales et à des tiers.
 2
 Pour le surplus, la loi sur la statistique cantonale As’applique.
-
-Politique et organisation sociale
-
-850.03.1
-
 Art. 21
 Organe responsable pour l’organisation et la gestion du SI RDU
 1
@@ -372,15 +378,14 @@ l'année de formation en cours au moment de l'entrée en vigueur du présent rè
 conformément à la loi du 11 septembre 1973 sur l'aide aux études et à la formation professionnelleAet à son règlement
 d'application du 21 février 1975B.
 Art. 26
-Entrée en vigueur2, 3, 4, 5, 6
+Entrée en vigueur2, 3, 4, 5, 6, 8
 1
-Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui entre en vigueur le 1er
-janvier 2013, sauf en ce qui concerne les prestations catégorielles d'aides aux études et à la formation professionnelle au
-sens de l'article 2, alinéa 1, lettre a) de la loi, pour lesquelles l'entrée en vigueur est fixée simultanément à l'entrée en
-vigueur de la loi du 1 juillet 2014 sur l'aide aux études et à la formation professionnelle, sous réserve de l'entrée en vigueur
-pour ces prestations des articles 14 à 24 du présent règlement avec effet au 1er août 2013, ainsi que les prestations
-circonstancielles d'offre d'accueil de jour des enfants au sens de l'article 2, alinéa 1, lettre b) de la loi, pour lesquelles
-l'entrée en vigueur est fixée au 1er août 2018.
+Le Département de la santé et de l’action sociale est chargé de l’exécution du présent règlement qui entre en vigueur
+le 1er janvier 2013, sauf en ce qui concerne les prestations catégorielles d’aides aux études et à la formation professionnelle
+au sens de l’article 2, alinéa 1, lettre a) de la loi, pour lesquelles l’entrée en vigueur est fixée au 1er avril 2015, sous réserve
+de l’entrée en vigueur pour ces prestations des articles 14 à 24 du présent règlement avec effet au 1er août 2013, ainsi que
+les prestations circonstancielles d’offre d’accueil de jour des enfants au sens de l’article 2, alinéa 1, lettre b) de la loi, pour
+lesquelles l’entrée en vigueur est fixée au 1er août 2020.
 
 Accès des autorités et autres instances d'application aux données du SI RDU (art. 15, 1er al. du règlement RHPS)
 
@@ -869,7 +874,7 @@ O
 (1) et (2) en référence à l'article 14, alinéa 2 du règlement d'application LHPS
 
 en vigueur
-Etat au 01.01.2017
+Etat au 01.01.2018
 
 Tableau des modifications ( RLHPS )
 
@@ -1072,10 +1077,75 @@ Art.
 Alinéa(s)
 4
 
+850.03.1-08
+
 En vigueur le
+
+modif. en
+bloc le 13.12.2017
 
 Etat
 Introduction
+
+(RA/FAO 29.12.2017)
+
+historique
+
+ev le 01.01.2018
+
+(RA/FAO 29.12.2017)
+Actes liés
+
+Art.
+26
+
+Alinéa(s)
+1
+
+850.03.1-09
+
+En vigueur le
+
+modif. en
+bloc le 04.07.2018
+
+Etat
+Modification
+
+(RA/FAO 17.07.2018)
+
+historique
+
+ev le 01.08.2018
+
+(RA/FAO 17.07.2018)
+Actes liés
+
+Art.
+5
+
+Alinéa(s)
+1
+
+5
+6
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+1bis,4
+
+Introduction
+
+historique
+
+1
+
+Modification
 
 historique
 
@@ -1125,20 +1195,6 @@ Art. 4
 lien vers article
 
 Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
-
-Art. 5
-
-lien vers article
-
-Comm. A : Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
-d'aide à la formation et au logement cantonales vaudoises (RSV 850.03)
-
-Art. 6
-
-lien vers article
-
-Comm. A : Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
-d'aide à la formation et au logement cantonales vaudoises (RSV 850.03)
 
 Art. 8
 
