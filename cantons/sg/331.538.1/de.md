@@ -1,19 +1,19 @@
 ---
 jurisdiction: "SG"
 number: "331.538.1"
-title: "Regierungsbeschluss über die Prämienverbilligung 2017 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat"
+title: "Regierungsbeschluss über die Prämienverbilligung 2018 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.538.1/versions/2179/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.538.1/versions/2347/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16110"
 format: "lexwork"
 ---
 
 331.538.1
 
-Regierungsbeschluss<br>über die Prämienverbilligung 2017 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat
+Regierungsbeschluss<br>über die Prämienverbilligung 2018 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat
 
-vom 06.12.2016 (Stand 01.01.2017)
+vom 05.12.2017 (Stand 01.01.2018)
 
 Die Regierung des Kantons St.Gallen
 
@@ -38,17 +38,17 @@ als Beschluss:[^2]
 <sup>1</sup> Die regionalen Referenzprämien betragen:
 
 - a) für eine erwachsene Person ab dem 26. Altersjahr:
-  -  Region 1: Fr. 4'402.20
-  -  Region 2: Fr. 4'099.20
-  -  Region 3: Fr. 3'912.00
+  -  Region 1: Fr. 4'669.80
+  -  Region 2: Fr. 4'343.40
+  -  Region 3: Fr. 4'157.40
 - b) für eine erwachsene Person bis zum vollendeten 25. Altersjahr:
-  -  Region 1: Fr. 4'222.80
-  -  Region 2: Fr. 3'932.40
-  -  Region 3: Fr. 3'760.80
+  -  Region 1: Fr. 4'473.60
+  -  Region 2: Fr. 4'162.80
+  -  Region 3: Fr. 3'998.40
 - c) für ein Kind:
-  -  Region 1: Fr. 1'032.00
-  -  Region 2: Fr. 940.80
-  -  Region 3: Fr. 902.40
+  -  Region 1: Fr. 1'083.60
+  -  Region 2: Fr. 996.00
+  -  Region 3: Fr. 956.40
 
 # (2.) II. Belastungsgrenzen
 
@@ -61,21 +61,21 @@ als Beschluss:[^2]
 <sup>1</sup> Die Belastungsgrenzen in Prozent betragen:
 
 - a) für erwerbstätige Personen:
-  -  massgebendes Einkommen bis Fr. 7'500.–: 13,6 Prozent
-  -  massgebendes Einkommen von Fr. 7'501.– bis Fr. 12'500.–: 15,6 Prozent
-  -  massgebendes Einkommen ab Fr. 12'501.–: 16,6 Prozent
+  -  massgebendes Einkommen bis Fr. 7'500.–: 15,0 Prozent
+  -  massgebendes Einkommen von Fr. 7'501.– bis Fr. 12'500.–: 17,0 Prozent
+  -  massgebendes Einkommen ab Fr. 12'501.–: 18,0 Prozent
 - b) für erwerbstätige Personen und mitversicherte Ehepartnerinnen oder -partner:
-  -  massgebendes Einkommen bis Fr. 10'000.–: 13,6 Prozent
-  -  massgebendes Einkommen von Fr. 10'001.– bis Fr. 15'000.–: 15,6 Prozent
-  -  massgebendes Einkommen ab Fr. 15'001.–: 16,6 Prozent
+  -  massgebendes Einkommen bis Fr. 10'000.–: 15,0 Prozent
+  -  massgebendes Einkommen von Fr. 10'001.– bis Fr. 15'000.–: 17,0 Prozent
+  -  massgebendes Einkommen ab Fr. 15'001.–: 18,0 Prozent
 - c) für erwerbstätige Personen und mitversicherte Kinder:
-  -  massgebendes Einkommen bis Fr. 10'000.–: 13,6 Prozent
-  -  massgebendes Einkommen von Fr. 10'001.– bis Fr. 15'000.–: 15,6 Prozent
-  -  massgebendes Einkommen ab Fr. 15'001.–: 17,6 Prozent
+  -  massgebendes Einkommen bis Fr. 10'000.–: 15,0 Prozent
+  -  massgebendes Einkommen von Fr. 10'001.– bis Fr. 15'000.–: 17,0 Prozent
+  -  massgebendes Einkommen ab Fr. 15'001.–: 19,0 Prozent
 - d) für erwerbstätige Personen und mitversicherte Ehepartnerinnen oder -partner sowie mitversicherte Kinder:
-  -  massgebendes Einkommen bis Fr. 15'000.–: 13,6 Prozent
-  -  massgebendes Einkommen von Fr. 15'001.– bis Fr. 20'000.–: 15,6 Prozent
-  -  massgebendes Einkommen ab Fr. 20'001.–: 17,6 Prozent
+  -  massgebendes Einkommen bis Fr. 15'000.–: 15,0 Prozent
+  -  massgebendes Einkommen von Fr. 15'001.– bis Fr. 20'000.–: 17,0 Prozent
+  -  massgebendes Einkommen ab Fr. 20'001.–: 19,0 Prozent
 
 # (3.) III. Obergrenze des Einkommens
 
@@ -98,27 +98,30 @@ als Beschluss:[^2]
 
 <sup>2</sup> Art. 12 Abs. 3 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^5] wird sachgemäss angewendet.
 
-###### Art. 7 Kaufkraftindex
+# (4.) IV. Kaufkraftindex
 
-<sup>1</sup> Für die Umrechnung des anrechenbaren Einkommens in die Kaufkraft im Wohnsitzstaat der anspruchsberechtigten Person werden die Umrechnungsfaktoren nach Art. 1 der Verordnung des Eidgenössischen Departementes des Innern über die Preisniveauindizes und die Durchschnittsprämien 2017 für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen[^6] angewendet.
+###### Art. 7 Umrechnung in die Kaufkraft im Wohnsitzstaat
 
-nGS 2017-007
+<sup>1</sup> Für die Umrechnung des für Prämienverbilligungen nach Art. 65 Abs. 1 und 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^6] anrechenbaren Einkommens in die Kaufkraft im Wohnsitzstaat der anspruchsberechtigten Person werden die Umrechnungsfaktoren nach Art. 1 der Verordnung des Eidgenössischen Departementes des Innern über die Preisniveauindizes und die Durchschnittsprämien 2018 für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen[^7] angewendet.
+
+nGS 2018-010
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 2017-007 | 06.12.2016 | 01.01.2017 |
+| Erlass | Grunderlass | 2018-010 | 05.12.2017 | 01.01.2018 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 06.12.2016 | 01.01.2017 | Erlass | Grunderlass | 2017-007 |
+| 05.12.2017 | 01.01.2018 | Erlass | Grunderlass | 2018-010 |
 
 [^1]: sGS 331.111.
-[^2]: Im Amtsblatt veröffentlicht am 27. Dezember 2016, ABl 2016, 3677 ff.; in Vollzug ab 1. Januar 2017.
+[^2]: Im Amtsblatt veröffentlicht am 18. Dezember 2017, ABl 2017, 3707 ff.; in Vollzug ab 1. Januar 2018.
 [^3]: sGS 331.111.
 [^4]: SR 832.10.
 [^5]: sGS 331.111.
-[^6]: SR 832.112.51.
+[^6]: SR 832.10.
+[^7]: SR 832.112.51.
