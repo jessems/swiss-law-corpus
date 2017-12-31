@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/883"
 title: "Ordinanza del 30 novembre 2012 sulla liquidità delle banche e delle società di intermediazione mobiliare (Ordinanza sulla liquidità, OLiq)"
 short: "OLiq"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-883-20170101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-883-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla liquidità delle banche
 952.06
 
 (Ordinanza sulla liquidità, OLiq)
-del 30 novembre 2012 (Stato 1° gennaio 2017)
+del 30 novembre 2012 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 capoverso 2, 10 capoverso 4 lettera a e 56 della legge
@@ -42,7 +42,7 @@ Principi
 poter rispettare i propri obblighi di pagamento anche in situazioni di stress.
 2 Esse detengono una riserva di liquidità durevole e calcolata in modo adeguato per
 
-far fronte a peggioramenti della liquidità che si producono in tempi brevi e assicurano un adeguato rifinanziamento a medio-lungo termine.2
+far fronte a peggioramenti della liquidità che si producono in tempi brevi e assicurano un adeguato finanziamento a medio-lungo termine.2
 
 Capitolo 2: Rendiconto
 Art. 3
@@ -52,13 +52,16 @@ Rilevamento dei dati
 1 La FINMA può esigere che le banche presentino un rapporto sulla liquidità con-
 
 formemente alle prescrizioni del Comitato di Basilea per la vigilanza bancaria3.
+2 Essa è segnatamente autorizzata a rilevare dati ai fini del computo della quota
 
+strutturale di liquidità (Net Stable Funding Ratio, NSFR) e, se necessario, di ulteriori
+indicatori a livello di gruppo finanziario e di singolo istituto.4
 RU 2012 7251
 1
 RS 952.0
 2
-Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
-(RU 2014 2321).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7635).
 3
 Comitato di Basilea per la vigilanza bancaria – Basilea III: Schema internazionale per la
 misurazione, la regolamentazione e il monitoraggio del rischio di liquidità, dicembre
@@ -67,14 +70,9 @@ misurazione, la regolamentazione e il monitoraggio del rischio di liquidità, di
 1
 
 952.06
+Art. 45
 
 Banche e casse di risparmio
-
-2 Essa è segnatamente autorizzata a rilevare dati ai fini del computo della quota
-
-strutturale di liquidità (Net Stable Funding Ratio, NSFR) e, se necessario, di ulteriori
-indicatori a livello di gruppo finanziario e di singolo istituto.4
-Art. 45
 
 Compiti della società di audit
 
@@ -117,6 +115,9 @@ deflussi di fondi nelle posizioni di bilancio e fuori bilancio.6
 2 Esse individuano, gestiscono e sorvegliano i rischi di liquidità nonché il fabbiso-
 
 gno di finanziamento del gruppo finanziario e di tutte le entità giuridiche, i settori di
+attività e le valute rilevanti per il rischio di liquidità, considerando le restrizioni
+legali, regolamentari e operative al trasferimento di liquidità.
+
 4
 5
 6
@@ -134,8 +135,6 @@ Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 201
 
 O sulla liquidità
 
-attività e le valute rilevanti per il rischio di liquidità, considerando le restrizioni
-legali, regolamentari e operative al trasferimento di liquidità.
 3 Esse individuano, gestiscono e sorvegliano i rischi di liquidità infragiornalieri. I
 
 rischi di liquidità incorsi non devono pregiudicare né gli obblighi né i sistemi di
@@ -191,6 +190,9 @@ Piano d’emergenza
 
 caso di mancanza di liquidità. Esse stabiliscono in forma adeguata nelle direttive
 interne e nelle istruzioni le competenze, i mezzi di comunicazione e le misure necessarie.
+2 L’elaborazione del piano d’emergenza deve tenere conto in particolare degli sce-
+
+nari di stress di cui all’articolo 9 capoverso 1 nonché dei risultati degli stress test.
 
 7
 
@@ -200,13 +202,9 @@ Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 201
 3
 
 952.06
+Art. 11
 
 Banche e casse di risparmio
-
-2 L’elaborazione del piano d’emergenza deve tenere conto in particolare degli sce-
-
-nari di stress di cui all’articolo 9 capoverso 1 nonché dei risultati degli stress test.
-Art. 11
 
 Compiti della società di audit
 
@@ -256,28 +254,26 @@ all’articolo 13 risulta almeno pari a 1.
 2 Il requisito LCR deve essere adempito separatamente a livello di gruppo finanzia-
 
 rio e di singolo istituto per quanto riguarda:
-
-8
-
-4
-
-a.
-
-la totalità delle posizioni elencate negli articoli 15a, 15b e 16 in tutte le
-valute, se necessario convertite in franchi svizzeri; e
-
+a.9 la totalità delle posizioni elencate negli articoli 15a, 15b e 16 in tutte le valute, convertite in franchi svizzeri; e
 b.
 
 la totalità delle posizioni elencate negli articoli 15a, 15b e 16 in franchi svizzeri tenendo in considerazione l’articolo 17.
 
+3 La FINMA stabilisce:
+
+8
+9
+
+4
+
 Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015, art. 17e cpv.
 2 e 3 in vigore dal 1° gen. 2017 (RU 2014 2321).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7635).
 
 952.06
 
 O sulla liquidità
-
-3 La FINMA stabilisce:
 
 a.
 
@@ -288,17 +284,16 @@ non si riveli opportuno dal profilo della normativa sulla vigilanza;
 b.
 
 in che misura la società madre quale istituto singolo possa essere esonerata
-dall’adempimento del requisito LCR in caso di gruppi finanziari con struttura di holding.
+dall’adempimento del requisito LCR in caso di gruppi finanziari con struttura di holding;
 
+c.10 in che misura per le banche delle categorie 4 e 5 secondo l’allegato 3
+dell’ordinanza del 30 aprile 201411 sulle banche (OBCR) si possano prevedere agevolazioni relative alla comprova dell’adempimento del requisito
+LCR.
 4 Nel singolo caso essa può:
 
-a.
-
-emanare una deroga all’obbligo di consolidamento in materia di vigilanza
-previsto nell’articolo 7 dell’ordinanza del 1° giugno 20129 sui fondi propri al
-fine di poter rilevare ulteriori partecipazioni determinanti dal punto di vista
-del rischio di liquidità;
-
+a.12 emanare disposti che derogano all’obbligo di consolidamento in materia di
+vigilanza di cui all’articolo 7 dell’ordinanza del 1° giugno 201213 sui fondi
+propri (OFoP), se ciò è necessario al fine del rilevamento di ulteriori partecipazioni determinanti dal punto di vista del rischio di liquidità;
 b.
 
 definire esigenze più rigorose riguardo all’adempimento del requisito LCR
@@ -307,10 +302,10 @@ commerciali, dei rischi di liquidità assunti, della strategia aziendale, della
 qualità della gestione del rischio di liquidità o del grado di sviluppo delle
 tecniche utilizzate.
 
-5 La FINMA può inoltre esigere che i singoli istituti che si rifinanziano in misura
+5 La FINMA può inoltre esigere che i singoli istituti che si finanziano in misura
 
 significativa tramite succursali all’estero calcolino il requisito LCR senza considerare i prospettati afflussi derivanti da tali succursali. In questo caso essa può definire
-ulteriori esigenze per l’adempimento del requisito LCR in base a una propria valutazione dei rischi.
+ulteriori esigenze per l’adempimento del requisito LCR in base a una propria valutazione dei rischi.14
 6 Su richiesta della banca, la FINMA può esonerare dall’adempimento del requisito
 
 LCR le succursali estere in Svizzera, le cui società madri sottostanno all’estero a una
@@ -320,6 +315,12 @@ Art. 15
 HQLA: Definizione e composizione
 
 1 Sono considerate HQLA gli attivi:
+
+10
+11
+12
+13
+14
 
 a.
 
@@ -331,9 +332,21 @@ b.
 
 che soddisfano gli altri requisiti conformemente all’articolo 15d.
 
-2 Possono essere considerate HQLA:
+Introdotta dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7635).
+RS 952.02
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7635).
+RS 952.03
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7635).
 
-9
+5
+
+952.06
+
+Banche e casse di risparmio
+
+2 Possono essere considerate HQLA:
 
 a.
 
@@ -343,14 +356,6 @@ b.
 
 le attività liquide di elevata qualità ai sensi dell’articolo 15b (categorie 2a
 e 2b).
-
-RS 952.03
-
-5
-
-952.06
-
-Banche e casse di risparmio
 
 Art. 15a
 
@@ -387,7 +392,7 @@ d.
 i titoli negoziabili che consistono in crediti nella valuta del Paese nei confronti di un Governo centrale o una banca centrale, emessi dal Governo centrale interessato o dalla banca centrale nel Paese interessato o nel Paese di
 provenienza della banca, se il Governo centrale presenta una ponderazione
 del rischio superiore allo 0 per cento conformemente al paragrafo 53 del
-metodo standard secondo Basilea II10; nonché
+metodo standard secondo Basilea II15; nonché
 
 e.
 
@@ -400,10 +405,19 @@ paragrafo 53 del metodo standard secondo Basilea II.
 2 I titoli negoziabili di cui al capoverso 1 lettere c e cbis possono rientrare nella
 
 categoria 1 solo se soddisfano le seguenti condizioni:
-
-10
+15
 
 6
+
+Comitato di Basilea per la vigilanza bancaria - Basilea II: International Convergence of
+Capital Measurement and Capital Standards A Revised Framework Comprehensive
+Version; consultabile al sito: www.bis.org > Monetary & financial stability > Basel
+Committee on Banking Supervision > Basel III > Related Information Basel II – June
+2006 (comprehensive version).
+
+952.06
+
+O sulla liquidità
 
 a.
 
@@ -415,16 +429,6 @@ b.
 in caso di crediti garantiti, sussiste la garanzia esplicita, irrevocabile e
 incondizionata di un Governo centrale o di un ente territoriale subordinato
 oppure la responsabilità solidale di più enti territoriali;
-
-Comitato di Basilea per la vigilanza bancaria - Basilea II: International Convergence of
-Capital Measurement and Capital Standards A Revised Framework Comprehensive
-Version; consultabile al sito: www.bis.org > Monetary & financial stability > Basel
-Committee on Banking Supervision > Basel III > Related Information Basel II – June
-2006 (comprehensive version).
-
-952.06
-
-O sulla liquidità
 
 c.
 
@@ -449,8 +453,7 @@ i titoli negoziabili che rappresentano crediti nei confronti:
 2. di una banca centrale,
 3. di un ente territoriale subordinato dotato di autonomia di bilancio e del
 diritto di riscuotere imposte o di un altro ente di diritto pubblico,
-4. del Fondo europeo di stabilità finanziaria,
-5. del Meccanismo europeo di stabilizzazione finanziaria,
+4. e 5.16 ...
 6. di una banca multilaterale di sviluppo;
 
 abis. i titoli negoziabili garantiti dalle istituzioni elencate nella lettera a;
@@ -460,21 +463,33 @@ i prestiti di imprese negoziabili compresi i titoli del mercato monetario, se
 sono emessi da società che né singolarmente né in correlazione ad altre sono
 considerate quale istituto finanziario ai sensi dell’allegato 1; e
 
-c.
-
-i titoli di credito negoziabili, coperti e disciplinati da leggi speciali, che non
+c.17 i titoli di credito negoziabili, coperti e disciplinati da leggi speciali, che non
 sono stati emessi dalla banca stessa o da un altro istituto finanziario ad essa
-correlato ai sensi dell’allegato 1. Possono essere conteggiati anche i prestiti
-ipotecari emessi dalle centrali di emissione di obbligazioni fondiarie conformemente alla legge del 25 giugno 193011 sulle obbligazioni fondiarie.
-
+correlato ai sensi dell’allegato 1; possono essere conteggiati anche i prestiti
+ipotecari emessi dalle centrali di emissione di obbligazioni fondiarie conformemente alla legge del 25 giugno 193018 sulle obbligazioni fondiarie
+(LOF).
 2 I titoli negoziabili di cui al capoverso 1 lettere a e abis possono rientrare nella
 
 categoria 2a solo se soddisfano le seguenti condizioni:
 a.
 
+16
+17
+18
+
 presentano una ponderazione del rischio del 20 per cento al massimo conformemente al paragrafo 53 del metodo standard secondo Basilea II;
 
+Abrogati dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7635).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7635).
+RS 211.423.4
+
+7
+
+952.06
 b.
+
+Banche e casse di risparmio
 
 non rappresentano un debito di un istituto finanziario ai sensi dell’allegato 1
 o di una società correlata a un istituto finanziario. Costituiscono un’eccezione i prestiti di istituti finanziari istituiti da un Governo centrale o dal
@@ -485,30 +500,25 @@ non concorrenziale e senza scopo di lucro.
 3 I prestiti di imprese di cui al capoverso 1 lettera b e i titoli di credito coperti con-
 
 formemente al capoverso 1 lettera c possono rientrare nella categoria 2a se:
-
-11
-
-RS 211.423.4
-
-7
-
-952.06
-
-Banche e casse di risparmio
-
 a.
 
 dispongono di almeno una valutazione a lungo termine corrispondente alla
-classe di rating 1 o 2 conformemente all’allegato 2 dell’ordinanza del
-1° giugno 201212 sui fondi propri, oppure, in sua mancanza, hanno ottenuto
-una valutazione a corto termine equiparabile da parte di un’agenzia di rating
-riconosciuta dalla FINMA;
+classe di rating 1 o 2 secondo l’allegato 2 OFoP19;
 
 b.
 
-non dispongono di una valutazione ai sensi della lettera a, ma la loro probabilità di inadempienza valutata internamente corrisponde a una valutazione
-della classe di rating 1 o 2 conformemente all’allegato 2 dell’ordinanza sui
-fondi propri.
+in mancanza di tale valutazione dispongono di una valutazione a corto termine equiparabile eseguita da un’agenzia di rating riconosciuta dalla
+FINMA;
+
+c.
+
+servono a coprire i deflussi all’estero e dispongono di una valutazione equiparabile a quella di cui alla lettera a o b eseguita da un’agenzia di rating
+riconosciuta dalla rispettiva autorità nazionale di vigilanza; o
+
+d.
+
+non dispongono di una valutazione di cui alle lettere a–c, ma la loro probabilità di inadempienza, valutata internamente, corrisponde a una valutazione
+della classe di rating 1 o 2 secondo l’allegato 2 OFoP.20
 
 4 Gli attivi della categoria 2a sono valutati al valore attuale di mercato, applicando
 
@@ -535,6 +545,12 @@ HQLA: Computabilità
 1 Ai fini del calcolo del requisito LCR, gli attivi possono essere conteggiati nel
 
 volume complessivo di HQLA nel modo seguente:
+
+19
+20
+
+8
+
 a.
 
 attivi della categoria 1: nessuna limitazione;
@@ -547,6 +563,13 @@ del 15 per cento;
 c.
 
 attivi delle categorie 2a e 2b considerati congiuntamente: fino al limite massimo del 40 per cento.
+RS 952.03
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7635).
+
+952.06
+
+O sulla liquidità
 
 2 Prima di procedere al calcolo dei limiti massimi di cui al capoverso 1 lettere b e c,
 è necessario:
@@ -568,30 +591,17 @@ svolgere le operazioni di finanziamento garantite che:
 3. hanno una durata di al massimo 30 giorni di calendario.
 
 3 I limiti massimi vanno rispettati a livello di gruppo finanziario e di singolo istituto.
-
-12
-
-8
-
-RS 952.03
-
-952.06
-
-O sulla liquidità
-
 4 La FINMA definisce le modalità di computo dei limiti massimi.
 5 Gli attivi delle categorie 1 e 2 che rappresentano titoli, prestiti o titoli di credito
 
-emessi all’estero possono essere conteggiati nel volume di HQLA solo se:
+emessi all’estero, possono essere conteggiati nel volume di HQLA solo se:
 a.
 
-sono riconosciuti quali HQLA dalla competente autorità estera di vigilanza;
-o
+presentano i requisiti di qualità HQLA conformemente alla pertinente regolamentazione estera; o
 
 b.
 
-sono denominati in franchi svizzeri e riconosciuti dalla BNS come idonei a
-operazioni di pronti contro termine.
+sono riconosciuti dalla BNS come idonei a operazioni di pronti contro termine.21
 
 6 Per l’adempimento del requisito LCR sono determinanti le HQLA detenute il
 
@@ -616,20 +626,31 @@ i requisiti operativi che la gestione delle HQLA deve adempiere affinché sia
 possibile acquisire liquidità in modo affidabile nell’orizzonte temporale di
 30 giorni anche conformemente allo scenario di stress;
 
-c.
+c.22 le modalità per un’adeguata diversificazione delle HQLA.
 
-le modalità per un’adeguata diversificazione delle HQLA della categoria 2.
+21
+22
 
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7635).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7635).
+
+9
+
+952.06
 Art. 15e
+
+Banche e casse di risparmio
 
 HQLA: Pareggio
 
 1 Le operazioni di finanziamento garantite vengono pareggiate se comprendono lo
 
 scambio di HQLA e scadono entro 30 giorni di calendario.
-2 Sono considerate operazioni di finanziamento garantite i collateral swap, le opera-
+2 Sono considerate operazioni di finanziamento garantite i collateral swap e i finan-
 
-zioni di pronti contro termine e i finanziamenti di titoli.
+ziamenti di titoli come le operazioni di pronti contro termine, le operazioni di prestito di titoli e i crediti garantiti da titoli.23
 3 Le operazioni della BNS che diminuiscono la liquidità vengono pareggiate indi-
 
 pendentemente dal tipo di garanzia se scadono entro 30 giorni di calendario. Le
@@ -645,13 +666,10 @@ comprende sia il prestito di attivi non coperto sia la vendita di attivi non cop
 5 Per le operazioni effettuate con la BNS che prevedono contrattualmente la possibi-
 
 lità di disdetta, il termine di disdetta è determinante per calcolare la durata residua.
+6 La FINMA emana disposizioni tecniche di esecuzione per le operazioni di finan-
 
-9
-
-952.06
-
-Banche e casse di risparmio
-
+ziamento garantite effettuate nelle valute estere nelle quali la banca non possiede
+alcun conto presso la corrispondente banca centrale estera.24
 Art. 16
 
 Deflusso netto di fondi
@@ -679,6 +697,19 @@ goria che presenta il tasso di afflusso minore.
 7 Per le posizioni da pareggiare ai sensi dell’articolo 15e non viene preso in conside-
 
 razione alcun afflusso né deflusso di fondi.
+23
+24
+
+10
+
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7635).
+Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7635).
+
+952.06
+
+O sulla liquidità
+
 8 Le posizioni di bilancio e fuori bilancio non possono essere rilevate due volte. In
 
 particolare, gli attivi compresi nel volume di HQLA non possono essere computati
@@ -717,12 +748,6 @@ rilevante.
 2 Ai fini del computo del requisito LCR, i limiti massimi del 15 e del 40 per cento
 
 previsti nell’articolo 15c capoverso 1 lettere b e c devono essere rispettati per ogni
-10
-
-952.06
-
-O sulla liquidità
-
 valuta estera rilevante. Il limite massimo del 75 per cento per gli afflussi di fondi di
 cui all’articolo 16 capoverso 2 non si applica.
 3 La FINMA disciplina:
@@ -748,6 +773,13 @@ estere rilevanti, qualora sia necessario ai fini della realizzazione di standard
 
 deflusso netto di fondi in franchi svizzeri non possono essere computate per coprire
 il deflusso netto di fondi nella valuta estera in questione.
+
+11
+
+952.06
+
+Banche e casse di risparmio
+
 Art. 17b
 
 Mancato adempimento del requisito LCR
@@ -769,37 +801,28 @@ raggiunto entro un termine adeguato, la FINMA può adottare misure appropriate.
 richiesto di fornire nel corso del mese informazioni a scadenze ravvicinate riguardanti il requisito LCR; può inoltre richiedere ulteriori informazioni inerenti alla
 liquidità, adeguate alla durata e all’entità del mancato raggiungimento del requisito
 LCR.
-Art. 17c
+Art. 17c25
 
 Documentazione sulla liquidità
 
 1 La
 
 FINMA stabilisce la forma e il contenuto dei formulari per comprovare
-l’adempimento del requisito LCR.
+l’adempimento del requisito LCR (documentazione sulla liquidità). Può prevedere
+agevolazioni per banche delle categorie 4 e 5 secondo l’allegato 3 OBCR26.
 
 2 Ai fini della valutazione delle posizioni menzionate nella documentazione sulla
 
-liquidità, le banche si fondano sulla chiusura allestita conformemente alle norme in
-materia di rendiconto.
+liquidità, le banche si fondano sulla chiusura allestita conformemente alle prescrizioni contabili.
+3 Le banche senza rilevanza sistemica inoltrano la documentazione sulla liquidità
 
-11
+alla BNS mensilmente, entro 20 giorni di calendario dall’ultimo giorno del mese. Se
+una banca lo richiede, in casi motivati la FINMA può stabilire una minore frequenza
+per la notifica.
+4 Le banche di rilevanza sistemica inoltrano la documentazione sulla liquidità alla
 
-952.06
-
-Banche e casse di risparmio
-
-3 Le banche senza rilevanza sistemica inoltrano mensilmente la documentazione
-
-sulla liquidità alla BNS, al più tardi entro il giorno 20 del mese seguente.
-4 Le banche di rilevanza sistemica inoltrano mensilmente la documentazione sulla
-
-liquidità alla BNS, al più tardi entro il giorno 15 del mese seguente.
-5 La data di riferimento è l’ultimo giorno del mese.
-6 Se una banca lo richiede, in casi motivati la FINMA può stabilire una frequenza
-
-ridotta per la notifica in deroga al capoverso 3.
-7 Essa definisce speciali obblighi di notifica per le banche che:
+BNS mensilmente, entro 15 giorni di calendario dall’ultimo giorno del mese.
+5 La FINMA definisce speciali obblighi di notifica per le banche che:
 
 a.
 
@@ -807,12 +830,26 @@ detengono posizioni in valute estere rilevanti di cui all’articolo 17a capover
 
 b.
 
-si rifinanziano in misura significativa tramite succursali all’estero conformemente all’articolo 14 capoverso 5.
+si finanziano in misura significativa tramite succursali all’estero di cui
+all’articolo 14 capoverso 5.
 
-8 La FINMA può esigere che la documentazione sulla liquidità contenga informa-
+6 Può esigere che la documentazione sulla liquidità contenga informazioni supple-
 
-zioni supplementari riguardo ad attivi con incidenza sulla liquidità e non considerati
-HQLA.
+mentari riguardo ad attivi con incidenza sulla liquidità e non considerati HQLA.
+
+25
+26
+
+12
+
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7635).
+RS 952.02
+
+952.06
+
+O sulla liquidità
+
 Art. 17d
 
 Deflussi e afflussi di fondi all’interno del gruppo
@@ -824,9 +861,9 @@ Art. 17e
 
 Pubblicazione
 
-1 Le banche informano regolarmente e in modo adeguato il pubblico in merito al
+1 Le banche informano regolarmente e in modo adeguato il pubblico in merito alla
 
-loro requisito LCR.
+loro liquidità e al loro requisito LCR.27
 2 Le banche di rilevanza sistemica sono tenute a indicare il requisito LCR sotto
 
 forma di media giornaliera degli ultimi 90 giorni. Se sussiste solo un obbligo di
@@ -843,21 +880,18 @@ Società di audit
 
 La società di audit è tenuta a confermare l’esattezza dei dati comunicati nella documentazione sulla liquidità e il rispetto del requisito LCR conformemente alle prescrizioni previste dal sistema di verifica.
 
-12
-
-952.06
-
-O sulla liquidità
-
 Sezione 3: Esigenze quantitative per depositi privilegiati
-Art. 1813
+Art. 1828
 1 Le banche comunicano alla FINMA, nell’ambito delle procedure generali di noti-
 
 fica, la somma di:
-a.
+a.29 depositi iscritti alla chiusura dell’esercizio nelle posizioni di bilancio di cui
+all’allegato 1 numeri 2.3 e 2.7 OBCR30;
 
-depositi iscritti alla chiusura dell’esercizio nelle poste di bilancio di cui
-all’allegato 1 numeri 2.3 e 2.7 dell’ordinanza del 30 aprile 201414 sulle banche;
+27
+28
+29
+30
 
 b.
 
@@ -867,6 +901,20 @@ all’articolo 37a LBCR;
 c.
 
 depositi ai sensi della lettera b, considerati garantiti conformemente all’articolo 37h LBCR.
+
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7635).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
+(RU 2014 2321).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7635).
+RS 952.02
+
+13
+
+952.06
+
+Banche e casse di risparmio
 
 2 Sulla base dei dati comunicati conformemente al capoverso 1 lettera c, la FINMA
 
@@ -893,24 +941,8 @@ Scopo
 obblighi di pagamento anche in una situazione eccezionalmente difficile.
 2 Oltre alle esigenze applicabili a tutte le banche, esse devono soddisfare le partico-
 
-lari esigenze quantitative in materia di liquidità conformemente al presente capitolo.15
-
-13
-14
-15
-
-Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
-(RU 2014 2321).
-RS 952.02
-Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
-(RU 2014 2321).
-
-13
-
-952.06
+lari esigenze quantitative in materia di liquidità conformemente al presente capitolo.31
 Art. 20
-
-Banche e casse di risparmio
 
 Cerchia di consolidamento
 
@@ -935,6 +967,17 @@ Scenario di stress
 1 Lo scenario di stress deve fondarsi contemporaneamente su un evento di crisi
 
 specifico alla banca e su un evento di crisi comune all’intero mercato.
+31
+
+14
+
+Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
+(RU 2014 2321).
+
+952.06
+
+O sulla liquidità
+
 2 Lo scenario di stress deve basarsi sull’ipotesi che:
 
 a.
@@ -980,12 +1023,6 @@ Afflussi e deflussi di liquidità
 1 In uno scenario di stress gli afflussi di liquidità vengono calcolati moltiplicando
 
 diverse categorie di crediti di bilancio per i rispettivi tassi di afflusso. Non devono
-14
-
-952.06
-
-O sulla liquidità
-
 essere calcolati come afflussi di liquidità i titoli che confluiscono nel portafoglio
 titoli del cuscinetto di liquidità conformemente all’articolo 25.
 2 I deflussi di liquidità vengono calcolati moltiplicando diverse categorie di impegni
@@ -1011,9 +1048,14 @@ una parte secondaria.
 a.
 
 titoli di debito di Stati o di banche centrali nonché della Banca dei regolamenti internazionali, del Fondo monetario internazionale o delle banche
+15
+
+952.06
+
+Banche e casse di risparmio
+
 multilaterali di sviluppo, alle quali è attribuita una ponderazione di rischio
 dello 0 per cento conformemente alle prescrizioni sui fondi propri;
-
 b.
 
 prestiti ipotecari svizzeri emessi dalla Centrale d’emissione di obbligazioni
@@ -1042,13 +1084,8 @@ d.
 
 titoli del mercato monetario;
 
-e.
-
-titoli di credito garantiti.
-
-4 La FINMA può ampliare o ridurre l’elenco dei titoli da calcolare nella parte prima-
-
-ria e secondaria del cuscinetto di liquidità.
+e.32 titoli garantiti da attivi.
+4 La FINMA può ampliare o ridurre l’elenco dei titoli da calcolare nella parte primaria e secondaria del cuscinetto di liquidità.
 5 Per i titoli della parte primaria e secondaria del cuscinetto di liquidità la FINMA
 
 stabilisce tassi di sconto minimi per il calcolo del valore di alienazione. Questi tassi
@@ -1060,11 +1097,6 @@ titoli della parte primaria.
 7 In un orizzonte temporale di 30 giorni tale liquidità deve essere composta per
 
 almeno il 50 per cento da titoli della parte primaria.
-15
-
-952.06
-
-Banche e casse di risparmio
 
 Sezione 3: Ulteriori disposizioni
 Art. 26
@@ -1082,6 +1114,17 @@ FINMA e alla BNS.
 
 deve presentare, per autorizzazione, un piano per colmare le mancanze di liquidità.
 4 Se il piano è insufficiente, la FINMA adotta misure adeguate.
+
+32
+
+16
+
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7635).
+
+952.06
+
+O sulla liquidità
 
 Art. 27
 
@@ -1117,23 +1160,18 @@ d.
 la suddivisione dei titoli liquidi non gravati e liberamente disponibili secondo il numero internazionale di identificazione dei titoli per Paese ISIN a
 livello di singolo istituto senza le succursali situate all’estero;
 
-e.
-
-la liquidità conformemente alle lettere a–c in uno scenario di stress che permette di continuare ad effettuare rifinanziamenti sicuri sul mercato pronti
-contro termine.
-
+e.33 la liquidità conformemente alle lettere a–c in uno scenario di stress che permette di continuare a effettuare finanziamenti sicuri sul mercato pronti contro termine.
 2 Le banche di rilevanza sistemica presentano inoltre mensilmente alla FINMA e alla
 
 BNS, al più tardi l’ultimo giorno del mese successivo, un rapporto che descrive le
 modifiche più importanti intervenute in merito alla liquidità rispetto al mese precedente e che ne indica i motivi.
 3 La FINMA determina la forma del rendiconto.
 
-16
+Art. 28a34
 
-952.06
+Liquidità infragiornaliera
 
-O sulla liquidità
-
+La FINMA può raccogliere informazioni sulla liquidità infragiornaliera.
 Art. 29
 
 Compiti della società di audit
@@ -1141,6 +1179,19 @@ Compiti della società di audit
 Conformemente alle prescrizioni previste dal sistema di verifica la società di audit
 conferma il rendiconto riguardante le esigenze quantitative in materia di liquidità
 delle banche di rilevanza sistemica e la loro osservanza.
+
+33
+34
+
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7635).
+Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7635).
+
+17
+
+952.06
+
+Banche e casse di risparmio
 
 Capitolo 5: Consulenza della BNS
 Art. 30
@@ -1156,8 +1207,8 @@ Disposizioni transitorie
 esigere da tutte le banche il relativo rendiconto.
 2 Il periodo di osservazione termina conformemente alle indicazioni del Comitato di
 
-Basilea16, al più tardi tuttavia con l’introduzione dell’indicatore NSFR.17
-Art. 31a18
+Basilea35, al più tardi tuttavia con l’introduzione dell’indicatore NSFR.36
+Art. 31a37
 
 Disposizioni transitorie della modifica del 25 giugno 2014
 
@@ -1189,12 +1240,23 @@ Art. 32
 
 Modifica del diritto vigente
 
-...19
-16
+...38
+Art. 33
 
-17
+Entrata in vigore
+
+1 Fatti salvi i capoversi 2 e 3, la presente ordinanza entra in vigore il 1° gennaio
+
+2013.
+2 Per le banche che non sono di rilevanza sistemica, le disposizioni degli articoli 5–
+10 entrano in vigore il 1° gennaio 2014.
+35
+
+36
+37
+38
+
 18
-19
 
 Comitato di Basilea per la vigilanza bancaria - Basilea III: The Liquidity Coverage Ratio
 and liquidity risk monitoring tools; consultabile al sito: www.bis.org > Monetary &
@@ -1205,31 +1267,21 @@ Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 201
 Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2321).
 La mod. può essere consultata alla RU 2012 7251.
 
-17
+O sulla liquidità
 
 952.06
-Art. 33
 
-Banche e casse di risparmio
-
-Entrata in vigore
-
-1 Fatti salvi i capoversi 2 e 3, la presente ordinanza entra in vigore il 1° gennaio
-
-2013.
-2 Per le banche che non sono di rilevanza sistemica, le disposizioni degli articoli 5–
-10 entrano in vigore il 1° gennaio 2014.
 3 Le disposizioni del quarto capitolo entrano in vigore il 15° giorno del mese succes-
 
 sivo alla loro approvazione da parte dell’Assemblea federale.
 
-18
+19
 
 952.06
 
-O sulla liquidità
+Banche e casse di risparmio
 
-Allegato 120
+Allegato 139
 (art. 15a cpv. 2 lett. c e 15b cpv. 2 lett. b)
 
 Istituto finanziario
@@ -1272,17 +1324,17 @@ sono consolidati fornitori di prestazioni di servizi conformemente alla lettera 
 C. Non sono considerate quale istituto finanziario le filiali di istituti non finanziari
 che non dispongono dell’autorizzazione di esercitare come banca e che forniscono
 una o più delle attività sopracitate esclusivamente a società di gruppo.
+39
+
 20
 
 Introdotto dal n. II dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2321).
 
-19
-
 952.06
 
-Banche e casse di risparmio
+O sulla liquidità
 
-Allegato 221
+Allegato 240
 (art. 16 cpv. 3)
 
 Deflussi di fondi e tassi di deflusso
@@ -1292,146 +1344,71 @@ Categorie di deflusso
 
 Depositi di clienti privati
 
-1.1 I depositi di clienti privati comprendono tutti i depositi a
+1.1
+
+I depositi di clienti privati comprendono tutti i depositi a
 vista e a termine con una durata residua o un termine di
 disdetta fino a 30 giorni di calendario. Depositi a termine
 con una durata residua superiore a 30 giorni di calendario
 non sono presi in considerazione.
-1.1.1
-depositi stabili
-1.1.2
-depositi meno stabili
-1.2 Depositi di clienti privati che ammontano a più di
-1,5 milioni di franchi svizzeri. Sono compresi tutti i
-depositi a vista e a termine con una durata residua o un
-termine di disdetta fino a 30 giorni di calendario.
-2.
+1.1.1 depositi stabili
+1.1.2 depositi meno stabili
 
 Tasso di deflusso
 (percentuale)
 
 5
 10
-20
+
+1.2
+
+Depositi di clienti privati che ammontano a più di 1,5 mili- 20
+oni di franchi svizzeri. Sono compresi tutti i depositia vista
+e a termine con una durata residua o un termine di disdetta
+fino a 30 giorni di calendario.
+
+2.
 
 Mezzi finanziari non garantiti, messi a disposizione da
 clienti commerciali o da grandi clienti
 
-2.1 Depositi a vista e a termine di piccole imprese con una
+2.1
+
+Depositi a vista e a termine di piccole imprese con una
 durata residua o un termine di disdetta fino a 30 giorni di
 calendario
-2.1.1
-depositi stabili
-2.1.2
-depositi meno stabili
-2.2 Depositi operativi correlati a servizi di clearing, deposito
-e cash-management
-2.2.1
-depositi operativi di tutte le controparti,
-completamente coperti dalla garanzia dei
-depositi
-2.2.2
-depositi operativi di tutte le controparti, non
-completamente coperti dalla garanzia dei
-depositi
-2.3 Depositi computabili depositati presso l’istituto centrale
-da membri di un gruppo finanziario
+2.1.1 depositi stabili
+2.1.2 depositi meno stabili
 
 5
 10
 
-5
-25
+2.2
 
-25
+Depositi operativi correlati a servizi di clearing, deposito e
+cash-management
+2.2.1 depositi operativi di tutte le controparti, completa5
+mente coperti dalla garanzia dei depositi
+2.2.2 depositi operativi di tutte le controparti, non comple- 25
+tamente coperti dalla garanzia dei depositi
 
-2.4 Depositi di istituti non finanziari, Governi centrali, banche centrali, enti territoriali subordinati e altri enti di
-diritto pubblico e banche multilaterali di sviluppo, se:
+2.3
 
-21
+Depositi computabili depositati presso l’istituto centrale da 25
+membri di un gruppo finanziario
 
-20
+2.4
 
-Introdotto dal n. II dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2321).
-
-952.06
-
-O sulla liquidità
-
-Categorie di deflusso
-
-2.4.1
-
-Tasso di deflusso
-(percentuale)
-
-i depositi complessivi sono completamente
-coperti dalla garanzia dei depositi
-i depositi complessivi non sono completamente
-coperti dalla garanzia dei depositi
-i depositi sono investiti da fondazioni di libero
-passaggio, bancarie o di investimento che
-riuniscono depositi derivanti da conti di libero
-passaggio e dalla previdenza individuale
-vincolata
-
-20
-
-2.5 Depositi a vista e a termine di istituti finanziari ai sensi
-dell’allegato 1 comprese le società ad essi correlate, di
-tutte le altre persone giuridiche e dei clienti commerciali
-quali le casse pensioni, con una durata residua o un
-termine di disdetta fino a 30 giorni di calendario
-
-100
-
-2.4.2
-2.4.3
+Depositi di istituti non finanziari, Governi centrali, banche
+centrali, enti territoriali subordinati e altri enti di diritto
+pubblico e banche multilaterali di sviluppo, se:
+2.4.1 i depositi complessivi sono completamente coperti 20
+dalla garanzia dei depositi
 
 40
-40
 
-2.6 Titoli di credito non garantiti
-
-100
-
-2.7 Ulteriori apporti necessari alle riserve delle banche centrali
-
-100
-
-3.
-
-Transazioni garantite e collateral swap che scadono
-entro 30 giorni di calendario e le cui garanzie non
-sono utilizzate per la copertura di short position
-
-3.1 Operazioni di finanziamento attuate con la BNS e garantite mediante attivi della categoria 2b o titoli non considerati HQLA («attivi non HQLA») e collateral swap che
-comprendono lo scambio di attivi della stessa categoria e
-non sono pareggiati
-3.2 Operazioni di finanziamento garantite tramite attivi della
-categoria 2b o attivi non HQLA e la cui controparte è:
-– il proprio Governo centrale o banche multilaterali di
-sviluppo; o
-– enti territoriali nazionali subordinati o altri enti di
-diritto pubblico con una ponderazione del rischio che
-ammonta al massimo al 20 per cento
-
-0
-
-25
-
-3.3 Collateral swap che comprendono lo scambio di attivi
-della categoria 2b con attivi della categoria 2a
-
-35
-
-3.4 Operazioni di finanziamento garantite mediante attivi
-della categoria 2b e non concluse con il proprio Governo
-centrale, né con banche multilaterali di sviluppo o enti
-territoriali nazionali di diritto pubblico quali controparte,
-con una ponderazione del rischio che ammonta al massimo al 20 per cento
-
-50
+Introdotto dal n. II dell’O del 25 giu. 2014 (RU 2014 2321). Aggiornato dal n. II dell’O
+del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7635).
 
 21
 
@@ -1444,82 +1421,84 @@ Categorie di deflusso
 Tasso di deflusso
 (percentuale)
 
-3.5 Collateral swap che comprendono lo scambio di attivi
+2.4.2 i depositi complessivi non sono completamente
+40
+coperti dalla garanzia dei depositi
+2.4.3 i depositi sono investiti da fondazioni di libero pas- 40
+saggio, bancarie o di investimento che riuniscono
+depositi derivanti da conti di libero passaggio e dalla
+previdenza individuale vincolata
+2.5
+
+100
+Depositi a vista e a termine di istituti finanziari ai sensi
+dell’allegato 1 comprese le società ad essi correlate, di tutte
+le altre persone giuridiche e dei clienti commerciali quali
+le casse pensioni, con una durata residua o un termine di
+disdetta fino a 30 giorni di calendario
+
+2.6
+
+Titoli di credito non garantiti
+
+2.7
+
+Ulteriori apporti necessari alle riserve delle banche centrali 100
+
+3.
+
+Transazioni garantite e collateral swap che scadono
+entro 30 giorni di calendario e le cui garanzie non sono
+utilizzate per la copertura di short position
+
+3.1
+
+Operazioni di finanziamento attuate con la BNS e garantite 0
+mediante attivi della categoria 2b o titoli non considerati
+HQLA («attivi non HQLA») e collateral swap che comprendono lo scambio di attivi della stessa categoria e non
+sono pareggiati
+
+3.2
+
+Operazioni di finanziamento garantite tramite attivi della
+categoria 2b o attivi non HQLA e la cui controparte è:
+–
+il proprio Governo centrale o banche multilaterali di
+sviluppo; o
+–
+enti territoriali nazionali subordinati o altri enti di
+25
+diritto pubblico con una ponderazione del rischio che
+ammonta al massimo al 20 per cento
+
+3.3
+
+Collateral swap che comprendono lo scambio di attivi
+della categoria 2b con attivi della categoria 2a
+
+3.4
+
+50
+Operazioni di finanziamento garantite mediante attivi
+della categoria 2b e non concluse con il proprio Governo
+centrale, né con banche multilaterali di sviluppo o enti
+territoriali nazionali di diritto pubblico quali controparte,
+con una ponderazione del rischio che ammonta al massimo
+al 20 per cento
+
+3.5
+
+Collateral swap che comprendono lo scambio di attivi
 della categoria 2b con attivi della categoria 1 oppure di
 attivi non HQLA con attivi della categoria 2b
 
-50
-
-3.6 Collateral swap che comprendono lo scambio di attivi
-non HQLA con attivi della categoria 2a
-
-85
-
-3.7 Tutte le restanti operazioni di finanziamento garantite
-mediante attivi non HQLA e tutti i collateral swap che
-comprendono lo scambio di attivi non HQLA con attivi
-della categoria 1
+22
 
 100
-
-4
-
-Collateral swap, se le garanzie sono utilizzate per
-coprire short position
-
-4.1 Collateral swap che comprendono lo scambio di attivi
-della stessa categoria
-
-0
-
-4.2 Collateral swap che comprendono lo scambio di attivi
-della categoria 2a con attivi della categoria 1
-
-15
-
-4.3 Collateral swap che comprendono lo scambio di attivi
-della categoria 2b con attivi della categoria 2a
 
 35
 
-4.4 Collateral swap che comprendono lo scambio di attivi
-della categoria 2b con attivi della categoria 1 oppure di
-attivi non HQLA con attivi della categoria 2b
-
 50
-
-4.5 Collateral swap che comprendono lo scambio di attivi
-non HQLA con attivi della categoria 2a
-
-85
-
-4.6 Collateral swap che comprendono lo scambio di attivi
-non HQLA con attivi della categoria 1
-
-100
-
-5
-
-Derivati e altre transazioni
-
-5.1 Deflusso netto di fondi provenienti da operazioni su
-derivati
-
-100
-
-5.2 Maggiore fabbisogno di liquidità in relazione a valori
-soglia di rating inerenti a operazioni finanziarie e su
-derivati e altre transazioni
-
-100
-
-5.3 Maggiore fabbisogno di liquidità dovuto a garanzie
-eccedentarie detenute da una banca in relazione a operazioni su derivati e altre transazioni e contrattualmente
-revocabili in ogni momento dalla controparte
-
-100
-
-22
 
 952.06
 
@@ -1530,65 +1509,103 @@ Categorie di deflusso
 Tasso di deflusso
 (percentuale)
 
-5.4 Maggiore fabbisogno di liquidità in relazione a garanzie
+3.6
+
+Collateral swap che comprendono lo scambio di attivi non 85
+HQLA con attivi della categoria 2a
+
+3.7
+
+Tutte le restanti operazioni di finanziamento garantite
+mediante attivi non HQLA e tutti i collateral swap che
+comprendono lo scambio di attivi non HQLA con attivi
+della categoria 1
+
+4.
+
+Collateral swap, se le garanzie sono utilizzate per
+coprire short position
+
+4.1
+
+Collateral swap che comprendono lo scambio di attivi
+della stessa categoria
+
+0
+
+4.2
+
+Collateral swap che comprendono lo scambio di attivi
+della categoria 2a con attivi della categoria 1
+
+15
+
+4.3
+
+Collateral swap che comprendono lo scambio di attivi
+della categoria 2b con attivi della categoria 2a
+
+35
+
+4.4
+
+Collateral swap che comprendono lo scambio di attivi
+della categoria 2b con attivi della categoria 1 oppure di
+attivi non HQLA con attivi della categoria 2b
+
+50
+
+4.5
+
+Collateral swap che comprendono lo scambio di attivi
+non HQLA con attivi della categoria 2a
+
+85
+
+4.6
+
+Collateral swap che comprendono lo scambio di attivi
+non HQLA con attivi della categoria 1
+
+100
+
+100
+
+5.
+
+Derivati e altre transazioni
+
+5.1
+
+Deflusso netto di fondi provenienti da operazioni su
+derivati
+
+100
+
+5.2
+
+Maggiore fabbisogno di liquidità in relazione a valori
+soglia di rating inerenti a operazioni finanziarie e su derivati e altre transazioni
+
+100
+
+5.3
+
+Maggiore fabbisogno di liquidità dovuto a garanzie ecce- 100
+dentarie detenute da una banca in relazione a operazioni
+su derivati e altre transazioni e contrattualmente revocabili
+in ogni momento dalla controparte
+
+5.4
+
+Maggiore fabbisogno di liquidità in relazione a garanzie
 per operazioni su derivati e altre transazioni contrattualmente dovute dalla banca che sottostà all’obbligo di
 dichiarazione
 
-100
+5.5
 
-5.5 Maggiore fabbisogno di liquidità in relazione a operazioni su derivati e altre transazioni che permettono alla
-controparte di sostituire le garanzie con attivi non HQLA
-
-100
-
-5.6 Maggiore fabbisogno di liquidità dovuto a variazioni del
-valore di mercato di operazioni su derivati e altre transazioni
-
-100 per cento del
-maggiore deflusso
-netto di garanzie
-nell’arco di
-30 giorni di calendario durante gli
-ultimi 24 mesi o
-100 per cento
-sulla base di un
-modello interno
-
-5.7 Maggiore fabbisogno di liquidità dovuto a variazioni di
-valutazione di garanzie a copertura di operazioni su
-derivati e altre transazioni e che non rappresentano attivi
-della categoria 1
-
-20
-
-6
-
-Perdita di possibilità di finanziamento in caso di titoli
-garantiti da attivi (asset-backed securities, ABS), titoli
-di credito garantiti e altri strumenti di finanziamento
-strutturati (questo vale per tutti gli importi che giungono
-a scadenza e i valori patrimoniali restituiti entro 30 giorni
-di calendario)
-
-100
-
-7
-
-Perdita di possibilità di finanziamento derivante da
-titoli del mercato monetario garantiti da attivi (assetbacked commercial papers, ABCP), società veicolo
-(conduit), veicoli di finanziamento su titoli (securities
-investment vehicle) e altre linee di finanziamento simili
-
-7.1 Importi che scadono entro 30 giorni
-
-100
-
-7.2 Altre possibili perdite di possibilità di finanziamento
-
-100
-
-7.3 Opzioni inserite in convenzioni di finanziamento che
-prevedono la restituzione di crediti o un potenziale sostegno alla liquidità entro 30 giorni
+Maggiore fabbisogno di liquidità in relazione a operazioni 100
+su derivati e altre transazioni che permettono alla controparte di sostituire le garanzie con attivi non HQLA
 
 100
 
@@ -1600,78 +1617,80 @@ Banche e casse di risparmio
 
 Categorie di deflusso
 
+Tasso di deflusso
+(percentuale)
+
+5.6
+
+Maggiore fabbisogno dovuto a variazioni del valore di
+mercato di operazioni su derivati e altre transazioni
+
+100 per cento del
+valore più alto in
+termini assoluti
+del deflusso netto
+di garanzie
+nell’arco di
+30 giorni di calendario durante gli
+ultimi 24 mesi o
+100 per cento
+sulla base di un
+modello interno
+
+5.7
+
+Maggiore fabbisogno di liquidità dovuto a variazioni di
+20
+valutazione di garanzie a copertura di operazioni su derivati e altre transazioni e che non rappresentano attivi della
+categoria 1
+
+6.
+
+Perdita di possibilità di finanziamento in caso di titoli 100
+garantiti da attivi (asset-backed securities, ABS), titoli
+di credito garantiti e altri strumenti di finanziamento
+strutturati (questo vale per tutti gli importi che giungono
+a scadenza e i valori patrimoniali restituiti entro 30 giorni
+di calendario)
+
+7
+
+Perdita di possibilità di finanziamento derivante da
+titoli del mercato monetario garantiti da attivi (assetbacked commercial papers, ABCP), società veicolo
+(conduit), veicoli di finanziamento su titoli (securities
+investment vehicle) e altre linee di finanziamento simili
+
+7.1
+
+Importi che scadono entro 30 giorni
+
+100
+
+7.2
+
+Altre possibili perdite di possibilità di finanziamento
+
+100
+
+7.3
+
+Opzioni inserite in convenzioni di finanziamento che prevedono la restituzione di crediti o un potenziale sostegno
+alla liquidità entro 30 giorni
+
+100
+
 8.
 
 Linee di credito e di liquidità
 
-8.1 Linee di credito e di liquidità confermate e inutilizzate,
-nei confronti di:
-8.1.1
-clienti privati e piccole imprese
-8.1.2
-istituti non finanziari, Governi centrali, banche
-centrali, enti territoriali subordinati e altri enti
-di diritto pubblico e banche multilaterali di
-sviluppo
-8.1.2.1 linee di credito
-8.1.2.2 linee di liquidità
-8.1.3
-banche che sottostanno alla vigilanza della
-FINMA o a una regolamentazione del requisito
-LCR statuita da un’autorità estera
-8.1.4
-tutti gli altri istituti finanziari ai sensi
-dell’allegato 1 (comprese banche estere che non
-sottostanno a una regolamentazione del
-requisito LCR statuita da un’autorità estera,
-imprese di investimento, assicurazioni, società
-fiduciarie nonché beneficiari)
-8.1.4.1 linee di credito
-8.1.4.2 linee di liquidità
-8.1.5
-il sistema svizzero di garanzia dei depositi
-8.1.6
-tutte le altre persone giuridiche e i clienti
-commerciali comprese le società correlate a
-istituti finanziari
-8.2 Obblighi derivanti da linee di credito e di liquidità revocabili senza condizioni, inutilizzate e non confermate
-9.
+8.1
 
+Parte inutilizzata di linee di credito e di liquidità revocabili con riserva o irrevocabili nonché transazioni con titoli
+sintetici equiparabili, nei confronti di:
+8.1.1 clienti privati e piccole imprese
 5
 
-10
-30
-40
-
-40
-100
-50
-100
-
-0
-
-Altri obblighi eventuali volti allo stanziamento di
-fondi, quali garanzie, crediti documentari, linee di
-credito e di liquidità revocabili
-
-9.1 Finanziamento di operazioni commerciali (approccio
-retrospettivo)
-
 24
-
-Tasso di deflusso
-(percentuale)
-
-100 per cento del
-deflusso netto
-medio sull’intero
-portafoglio
-nell’arco di
-30 giorni di calendario durante gli
-ultimi 24 mesi
-oppure 5 per cento
-del volume in
-sospeso
 
 952.06
 
@@ -1682,7 +1701,42 @@ Categorie di deflusso
 Tasso di deflusso
 (percentuale)
 
-9.2 Garanzie e crediti documentari non correlati a finanziamenti di operazioni commerciali (approccio retrospettivo)
+8.1.2 istituti non finanziari, Governi centrali, banche centrali, enti territoriali subordinati e altri enti di diritto
+pubblico e banche multilaterali di sviluppo
+8.1.2.1 linee di credito
+10
+8.1.2.2 linee di liquidità
+30
+8.1.3 banche che sottostanno alla vigilanza della FINMA 40
+o a una regolamentazione del requisito LCR statuita
+da un’autorità estera
+8.1.4 tutti gli altri istituti finanziari ai sensi dell’allegato 1
+(comprese banche estere che non sottostanno a una
+regolamentazione del requisito LCR statuita da
+un’autorità estera, imprese di investimento, assicurazioni, società fiduciarie nonché beneficiari)
+8.1.4.1 linee di credito
+40
+8.1.4.2 linee di liquidità
+100
+8.1.5 il sistema svizzero di garanzia dei depositi
+50
+8.1.6 tutte le altre persone giuridiche e i clienti commer- 100
+ciali comprese le società correlate a istituti finanziari
+8.2
+
+Obblighi derivanti da linee di credito e di liquidità revoca- 0
+bili senza condizioni, inutilizzate e non confermate
+
+9.
+
+Altri obblighi eventuali volti allo stanziamento di fondi,
+quali garanzie, crediti documentari, linee di credito e di
+liquidità revocabili
+
+9.1
+
+Finanziamento di operazioni commerciali (approccio
+retrospettivo)
 
 100 per cento del
 deflusso netto
@@ -1692,64 +1746,8 @@ nell’arco di
 30 giorni di calendario durante gli
 ultimi 24 mesi
 oppure 5 per cento
-del volume in
-sospeso
-
-9.3 Obblighi non contrattuali quali:
-9.3.1
-potenziali prelievi di liquidità da joint venture o
-da partecipazioni minoritarie a imprese
-9.3.2
-potenziale richiesta di riacquisto di titoli di
-debito della stessa banca
-9.3.3
-potenziale richiesta di riacquisto di titoli di
-debito di società veicolo e veicoli di
-finanziamento su titoli legati alla banca, nonché
-di linee di finanziamento simili, che a causa
-della loro struttura trasferiscono alla banca un
-rischio di liquidità
-9.3.4
-prodotti strutturati aventi particolari requisiti in
-materia di liquidità o per i quali la banca
-assicura la facilità di accesso al mercato; sono
-esclusi i prodotti che non generano alcun
-funding della banca e che possono essere ridotti
-senza incidere sulla liquidità
-9.3.5
-fondi del mercato monetario amministrati e
-gestiti allo scopo di mantenere un valore stabile,
-come i fondi constant-net-asset-value del
-mercato monetario
-9.3.6
-altri obblighi non contrattuali
-
-0
-0 per cento del
-volume in sospeso
-20 per cento
-dell’importo che
-scade 30 giorni di
-calendario dopo il
-rifinanziamento
-5 per cento del
-volume di emissione
-
-5 per cento del
-volume di emissione
-0
-
-10. Potenziale richiesta di riacquisto di titoli di credito
-della stessa banca con durata (residua) superiore a
-30 giorni tramite commercianti di valori mobiliari o
-market makers ad essa correlati
-
-0
-
-11. Short position di clienti, coperte da garanzie di altri
-clienti non considerate HQLA
-
-50
+del valore nominale dell’importo
+non ancora versato
 
 25
 
@@ -1762,27 +1760,103 @@ Categorie di deflusso
 Tasso di deflusso
 (percentuale)
 
-12. Short position della banca coperte da operazioni di
+9.2
+
+Garanzie e crediti documentari non correlati a finanzia100 per cento del
+menti di operazioni commerciali (approccio retrospettivo) deflusso netto
+medio sull’intero
+portafoglio
+nell’arco di
+30 giorni di calendario durante gli
+ultimi 24 mesi
+oppure 5 per cento
+del valore nominale dell’importo
+non ancora versato
+
+9.3
+
+Obblighi non contrattuali quali:
+9.3.1 potenziali prelievi di liquidità da joint venture o da 0
+partecipazioni minoritarie a imprese
+9.3.2 potenziale richiesta di riacquisto di titoli di debito
+0 per cento
+della stessa banca
+20 per cento
+9.3.3 potenziale richiesta di riacquisto di titoli di debito
+di società veicolo e veicoli di finanziamento su titoli dell’importo che
+legati alla banca, nonché di linee di finanziamento
+scade 30 giorni di
+simili, che a causa della loro struttura trasferiscono calendario dopo il
+alla banca un rischio di liquidità
+finanziamento
+5 per cento del
+9.3.4 prodotti strutturati e titoli sintetici equiparabili
+aventi particolari requisiti in materia di liquidità,
+volume di emisin particolare prodotti per i quali la banca assicura
+sione
+una buona negoziabilità. Sono esclusi i prodotti
+che non generano alcun funding della banca e che
+possono essere ridotti senza incidere sulla liquidità
+5 per cento del
+9.3.5 fondi del mercato monetario amministrati e gestiti
+volume di emisallo scopo di mantenere un valore stabile, come i
+fondi constant-net-asset-value del mercato monetario sione
+9.3.6 altri obblighi non contrattuali
+0
+
+10.
+
+Potenziale richiesta di riacquisto di titoli di credito
+della stessa banca con durata (residua) superiore a
+30 giorni tramite commercianti di valori mobiliari o
+market makers ad essa correlati
+
+0
+
+11.
+
+Short position di clienti, coperte da garanzie di altri
+clienti non considerate HQLA
+
+50
+
+26
+
+952.06
+
+O sulla liquidità
+
+Categorie di deflusso
+
+Tasso di deflusso
+(percentuale)
+
+12.
+
+Short position della banca coperte da operazioni di
 finanziamento garantite
 
 0
 
-13. Altri deflussi di fondi contrattuali entro 30 giorni (ad
-es. deflussi a copertura di finanziamenti di titoli non
-assicurati, short position non coperte, dividendi o
+13.
+
+Altri deflussi di fondi contrattuali entro 30 giorni
+(ad es. deflussi a copertura di finanziamenti di titoli
+non assicurati, short position non coperte, dividendi o
 versamenti contrattuali di interessi)
 
 100
 
-14. Obblighi contrattuali di rinnovare concessioni di
+14.
+
+Obblighi contrattuali di rinnovare concessioni di
 credito («rollover»), se tali obblighi non sono già stati
 considerati in altre categorie di deflusso:
-14.1 nei confronti di clienti privati, piccole imprese, imprese
-non finanziarie e altre persone giuridiche comprese
-società collegate a istituti finanziari
 
+14.1 nei confronti di clienti privati, piccole imprese, imprese
 100 per cento, se
-la differenza tra i
+non finanziarie e altre persone giuridiche comprese società la differenza tra i
+collegate a istituti finanziari
 deflussi ai sensi
 del numero 14.1 e
 la metà degli
@@ -1799,73 +1873,82 @@ afflussi contrattuali ai sensi
 dell’allegato 3,
 numeri 5.1 e 5.2
 risulta negativa
-
 14.2 nei confronti di istituti finanziari
 
 100
 
-15. Deflussi di fondi interni al gruppo (solo per il singolo
-istituto)
+15.
 
 100
 
-26
+Deflussi di fondi interni al gruppo (solo per il singolo
+istituto)
+
+27
 
 952.06
 
-O sulla liquidità
+Banche e casse di risparmio
 
-Allegato 322
+Allegato 341
 (art. 16 cpv. 5)
 
 Afflussi di fondi e tassi di afflusso
 Categorie di afflusso
 
-1.
-
-tasso di
+Tasso di
 afflusso
 (percentuale)
 
+1.
+
 Operazioni di finanziamento garantite che scadono entro
-30 giorni di calendario e sono coperte dalle garanzie elencate
-ai numeri da 1.1 a 1.6 e collateral swap, se le loro garanzie non
+30 giorni di calendario e sono coperte dalle garanzie elencate ai
+numeri da 1.1 a 1.6 e collateral swap, se le loro garanzie non
 sono utilizzate per coprire short position
 
-1.1 Collateral swap che comprendono lo scambio di attivi della stessa
+1.1
+
+Collateral swap che comprendono lo scambio di attivi della stessa
 categoria e non sono pareggiati
 
 0
 
-1.2 Collateral swap che comprendono lo scambio di attivi della categoria 2a con attivi della categoria 2b
+1.2
+
+Collateral swap che comprendono lo scambio di attivi della
+categoria 2a con attivi della categoria 2b
 
 35
 
-1.3 Operazioni di finanziamento garantite mediante attivi della categoria 2b e collateral swap che comprendono lo scambio di attivi
-della categoria 1 con attivi della categoria 2b o lo scambio di attivi
-della categoria 2b con attivi non HQLA
+1.3
 
-50
+Operazioni di finanziamento garantite mediante attivi della catego- 50
+ria 2b e collateral swap che comprendono lo scambio di attivi della
+categoria 1 con attivi della categoria 2b o lo scambio di attivi della
+categoria 2b con attivi non HQLA
 
-1.4 Prestiti marginali coperti da garanzie considerate attivi non HQLA
+1.4
 
-50
+Prestiti marginali coperti da garanzie considerate attivi non HQLA 50
 
-1.5 Collateral swap che comprendono lo scambio di attivi della categoria 2a con attivi non HQLA
+1.5
 
-85
+Collateral swap che comprendono lo scambio di attivi della
+categoria 2a con attivi non HQLA
 
-1.6 Tutte le restanti operazioni di finanziamento garantite mediante
-attivi non HQLA, e collateral swap che comprendono lo scambio
-di attivi della categoria 1 con attivi non HQLA
+1.6
 
+Tutte le restanti operazioni di finanziamento garantite mediante
 100
+attivi non HQLA, e collateral swap che comprendono lo scambio di
+attivi della categoria 1 con attivi non HQLA
 
 2.
 
 Operazioni di finanziamento, prestiti marginali e collateral
-swap che scadono entro 30 giorni di calendario e garantiti, se
-le garanzie sono utilizzate per coprire short position
+swap che scadono entro 30 giorni di calendario e garantiti,
+se le garanzie sono utilizzate per coprire short position
 
 0
 
@@ -1884,61 +1967,63 @@ depositi presso l’istituto centrale di un sistema finanziario)
 
 5.
 
-Altri afflussi, suddivisi secondo la controparte
+Altri afflussi, suddivisi secondo la controparte, entro 30 giorni
+di calendario
 
-5.1 Crediti nei confronti di clienti privati e piccole imprese
+5.1
 
-22
+Crediti contrattuali nei confronti di clienti privati e piccole imprese 50
 
-50
+41
 
-Introdotto dal n. II dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2321).
+Introdotto dal n. II dell’O del 25 giu. 2014 (RU 2014 2321). Aggiornato dal n. II dell’O
+del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7635).
 
-27
+28
+
+85
+
+O sulla liquidità
 
 952.06
 
-Banche e casse di risparmio
-
 Categorie di afflusso
 
-tasso di
+Tasso di
 afflusso
 (percentuale)
 
-5.2 Crediti nei confronti di istituti non finanziari e di tutte le altre
-persone giuridiche derivanti da operazioni non menzionate nelle
-categorie di afflusso precedenti
+5.2
+
+Crediti contrattuali nei confronti di istituti non finanziari e di tutte
+le altre persone giuridiche derivanti da operazioni non menzionate
+nelle categorie di afflusso precedenti
 
 50
 
-5.3 Crediti nei confronti di istituti finanziari e banche centrali derivanti da operazioni non menzionate nelle categorie di afflusso
-precedenti
+5.3
+
+Crediti contrattuali nei confronti di istituti finanziari e banche
+centrali derivanti da operazioni non menzionate nelle categorie
+di afflusso precedenti
 
 100
 
 6.
 
-Altri afflussi contrattuali di fondi
-
-6.1 Afflusso netto di fondi derivanti da operazioni su derivati
-
-100
-
-6.2 Afflussi contrattuali derivanti da titoli che scadono entro 30 giorni
-di calendario, non costituiscono HQLA e non sono già considerati
-in altre voci
-
-100
-
-6.3 Afflussi di fondi nel corso dei 30 giorni seguenti, stipulati contrattualmente, irrevocabili e non già considerati in altre voci
-
-100
+Altri afflussi contrattuali di fondi, entro 30 giorni di calendario
 
 7.
 
+Afflussi di fondi infragruppo entro 30 giorni di calendario
+(solo per il singolo istituto)
+
 100
 
-28
+29
 
-Afflussi di fondi interni al gruppo (solo per il singolo istituto)
+952.06
+
+30
+
+Banche e casse di risparmio
