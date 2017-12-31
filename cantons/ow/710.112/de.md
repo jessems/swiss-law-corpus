@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "710.112"
 title: "Ausführungsbestimmungen über die Energieverwendung im Gebäudebereich"
 lang: "de"
-version: "2011-06-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/710.112/versions/611/show_as_json"
+version: "2018-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/710.112/versions/1407/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13849"
 format: "lexwork"
 ---
@@ -13,65 +13,98 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Energieverwendung im Gebäudebereich
 
-vom 17.05.2011 (Stand 01.06.2011)
+vom 07.02.2017 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Obwalden,
 
-gestützt auf Artikel 75 Ziffer 2 der Kantonsverfassung vom 19. Mai 1968[^1] und Artikel 4 Buchstabe h und i des Baugesetzes vom 12. Juni 1994[^2],
+gestützt auf Artikel 75 Ziffer 2 der Kantonsverfassung vom 19. Mai 1968[^1] und Artikel 4 Buchstabe h und i des Baugesetzes vom 12. Juni 1994[^2]
 
 beschliesst:
 
-###### Art. 1 Anwendbare Vorschriften a. Grundsatz
+###### Art. 1 Anwendbare Vorschriften a. MuKEn Basimodul
 
-<sup>1</sup> Die Mustervorschriften der Kantone im Energiebereich (MuKEn), Aus- gabe 2008, sind im Kanton wie folgt verbindlich:
+<sup>1</sup> Für die Energieverwendung im Gebäudebereich gelten Teile A bis P des Basismoduls der Mustervorschriften der Kantone im Energiebereich (MuKEn), Ausgabe 2014, mit folgenden Ergänzungen:
 
-- a. Teil A: sinngemäss;
-- b. Teil B, C, D, E, F, G und H unter dem Vorbehalt der nachfolgenden Bestimmungen.
+- a. Beim Systemnachweis sind für Standorte, die unter 800 m ü. M. liegen, die Daten der Klimastation Luzern oder für Standorte über 800 m ü. M. die Daten der Klimastation Engelberg zu verwenden. Auf eine Klimakorrektur der Grenzwerte bei den Einzelanforderungen wird verzichtet. Beim Systemnachweis gilt der mit den Werten von Anhang 3 errechnete Grenzwert Q(h,li) für eine Jahresmitteltemperatur von 8.5 °C. Er wird um 8 % pro K höhere oder tiefere Jahresmitteltemperatur der Klimastation reduziert bzw. erhöht. Die Anpassung des Grenzwerts P(h,li) erfolgt entsprechend der Abweichung der Auslegungstemperatur zu -8 °C (Art. 1.7 Abs. 3);
+- b. Die Höhenkorrektur für die Klimastation Engelberg beträgt 2 kWh/m² (Art. 1.23 Abs. 3);
+- c. Die Ersatzabgabe für die Befreiung von den Anforderungen an die Eigenstromerzeugung beträgt Fr. 1 000.– pro nicht realisiertem kW Leistung (Art. 1.28).
 
-<sup>2</sup> Die Mustervorschriften können im Internet[^3] eingesehen oder beim Bau- und Raumentwicklungsdepartement bezogen werden.
+###### Art. 2 b. MuKEn Module
 
-###### Art. 2 b. ergänzende Bestimmungen
+<sup>1</sup> Es gelten überdies die folgenden Module der Mustervorschriften der Kantone im Energiebereich (MuKEn), Ausgabe 2014:
 
-<sup>1</sup> Art. 1.6 Abs. 3 MuKEn lautet wie folgt:
+- a. Modul 3 (Heizungen im Freien und Freiluftbäder);
+- b. Modul 4 (Ferienhäuser und Ferienwohnungen);
+- c. Modul 7 (Ausführungsbestätigung);
+- d. Modul 11 (Wärmedämmung/Ausnützung).
 
-Beim Systemnachweis sind für Standorte, die unter 1000 m ü. M. liegen, die Daten der Klimastation Luzern oder für Standorte über 1000 m ü. M. die Daten der Klimastation Engelberg zu verwenden. Auf eine Klimakorrektur der Grenzwerte bei den Einzelanforderungen wird verzichtet. Beim Systemnachweis gilt der mit den Werten von Anhang 1c errechnete Grenzwert für eine Jahresmitteltemperatur von 8,5°C. Er wird um 8% pro K höhere oder tiefere Jahresmitteltemperatur der Klimastation reduziert bzw. erhöht.
+###### Art. 3 Bezug der Mustervorschriften
 
-<sup>2</sup> Für Ferienhäuser gilt Art. 5.1 der MuKEn.
+<sup>1</sup> Die Mustervorschriften der Kantone im Energiebereich (MuKEn), Ausgabe 2014, können im Internet[^3] eingesehen oder beim Bau- und Raumentwicklungsdepartement bezogen werden.
 
-###### Art. 3 Ausnahmen
+###### Art. 4 Stand der Technik
 
-<sup>1</sup> Ausnahmen gewährt im Rahmen der MuKEn die Bewilligungsbehörde.
+<sup>1</sup> Soweit diese Ausführungsbestimmungen nichts anderes bestimmen, gelten als Stand der Technik die Anforderungen und Rechenmethoden der geltenden Normen und Empfehlungen der Fachorganisationen. Das Bau- und Raumentwicklungsdepartement kann diejenigen Normen und Empfehlungen der Fachorganisationen bezeichnen, welche im Kanton nicht als Stand der Technik gelten.
 
-###### Art. 4 Beiträge
+###### Art. 5 Zuständigkeiten a. Kanton
 
-<sup>1</sup> Gestützt auf Art. 4 Bst. i und Art. 49 Abs. 2 des Baugesetzes bewilligt der Regierungsrat jährlich das Förderprogramm und erlässt die zugehörigen Bestimmungen.
+<sup>1</sup> Der Regierungsrat:
 
-<sup>2</sup> Das Bau- und Raumentwicklungsdepartement bewilligt im Einzelfall die Kantonsbeiträge im Rahmen des Staatsvorschlags und des Förderprogramms nach Absatz 1.
+- a. erlässt die Grundlagen für die kantonale Energiepolitik;
+- b. bewilligt das jährliche Förderprogramm und erlässt die zugehörigen Bestimmungen.
 
-###### Art. 5 Übergangsrechtliche Bestimmungen
+<sup>2</sup> Das Bau- und Raumentwicklungsdepartement:
 
-<sup>1</sup> Im Sinne von Art. 64a Abs. 2 des Baugesetzes gilt Folgendes:
+- a. führt eine Energiefachstelle;
+- b. stellt die Kommunikation und die Koordination mit den für die Energie zuständigen Stellen des Bundes, der Kantone und der Gemeinden sicher;
+- c. erarbeitet die Grundlagen für die kantonale Energiepolitik;
+- d. bewilligt im Einzelfall Beiträge gemäss Art. 49 Abs. 2 des Baugesetzes[^4].
 
-Für Bauten, die den zertifizierten Standard Minergie oder Minergie Eco erfüllen, zählen die Aussenwandquerschnitte bei der Berechnung der Ausnützungs-, Geschossflächen- oder Überbauungsziffer nur zur Hälfte. Bei der Erfüllung des Minergie P oder A, Minergie P oder A Eco Standards werden die Aussenwandquerschnitte nicht berücksichtigt.
+###### Art. 6 b. Einwohnergemeinden
 
-###### Art. 6 Inkrafttreten
+<sup>1</sup> Die Einwohnergemeinden sind für die Erarbeitung und den Erlass der Grundlagen für die kommunale Energiepolitik zuständig und vollziehen die Bestimmungen betreffend den Energiebereich bei Bauten und Anlagen.
 
-<sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Juni 2011 in Kraft.
+<sup>2</sup> Handelt es sich um baubewilligungspflichtige Vorhaben, erfolgt die Prüfung sowie die Gewährung von Ausnahmen im Rahmen der MuKEn jeweils im Rahmen des Baubewilligungsverfahrens.
 
-OGS 2011, 30
+###### Art. 7 Übertragung von Vollzugsaufgaben an Private
+
+<sup>1</sup> Der Kanton und die Einwohnergemeinden können öffentlich-rechtliche Körperschaften, Private und private Organisationen zum Vollzug beiziehen und diesen insbesondere Prüf-, Kontroll- und Überwachungsaufgaben übertragen. Sie erteilen den zum Vollzug beigezogenen Dritten Leistungsaufträge und überprüfen periodisch deren Tätigkeiten.
+
+###### Art. 8 Projektnachweis
+
+<sup>1</sup> Für jede geplante energierelevante Massnahme ist der betreffenden Einwohnergemeinde auf Verlangen hin ein Projektnachweis einzureichen, mit welchem belegt wird, dass die energierelevanten Vorschriften von Bund und Kantonen eingehalten werden.
+
+<sup>2</sup> Der Projektnachweis ist sowohl von der Bauherrschaft als auch von der projektverantwortlichen Person zu unterzeichnen.
+
+###### Art. 9 Wärmedämmung
+
+<sup>1</sup> Im Sinne der Massnahme G5 des Energiekonzepts 2009 wird für Bauten, die den zertifizierten Standard Minergie P oder Minergie P Eco erfüllen, die Konstruktionsstärke der Aussenwand und des Dachs nicht berücksichtigt.
+
+Informationen zum Erlass
+
+Ursprüngliche Fundstelle: OGS 2017, 8
+
+Ursprüngliches Inkrafttreten: 1. Januar 2018
+
+Aufgehobener Erlass:
+
+AB über die Energieverwendung im Gebäudebereich vom 17. Mai 2011 (OGS 2011, 30)
+
+OGS 2017, 8
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 17.05.2011 | 01.06.2011 | Erlass | Erstfassung | OGS 2011, 30 |
+| 07.02.2017 | 01.01.2018 | Erlass | Erstfassung | OGS 2017, 8 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 17.05.2011 | 01.06.2011 | Erstfassung | OGS 2011, 30 |
+| Erlass | 07.02.2017 | 01.01.2018 | Erstfassung | OGS 2017, 8 |
 
 [^1]: GDB 101.0
 [^2]: GDB 710.1
-[^3]: http://www.energie-zentralschweiz.ch >Vollzug >Obwalden >Energiegesetze und Verordnungen >Zusammenfassung und Originaltext MuKEn08
+[^3]: http://www.energie-zentralschweiz.ch >Vollzug >Obwalden >MuKEn >MuKEn 2014 Zusammenfassung (4 Seiten) > MuKEn 2014 (98 Seiten)
+[^4]: GDB 710.1
