@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "730.1"
 title: "Energiegesetz"
 lang: "fr"
-version: "2004-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/730.1/versions/774/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/730.1/versions/2281/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19082"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'énergie
 
 (LcEne)
 
-du 15.01.2004 (état 01.07.2004)
+du 15.01.2004 (état 01.01.2018)
 
 Le Grand Conseil du canton du Valais
 
@@ -196,9 +196,9 @@ ordonne:
 
 ###### Art. 20 Standards de qualité dans le domaine du bâtiment
 
-<sup>1</sup> Pour encourager la construction de bâtiments répondant à des critères de qualité déterminée, en particulier au standard Minergie, il est octroyé les incitations suivantes:
+<sup>1</sup> Pour encourager la construction de bâtiments répondant à des critères de qualité déterminée, en particulier au standard Minergie, il est octroyé les incitations suivantes: \*
 
-- a) un bonus de 15 pour cent sur l'indice d'utilisation du sol fixé par le règlement communal des zones et des constructions, sous réserve de ne pas dépasser une augmentation maximale d'indice de 0.15;
+- a) \* un bonus de dix pour cent sur l'indice brut d'utilisation du sol fixé par le règlement communal des zones et des constructions, sous réserve de ne pas dépasser une augmentation maximale de 0.10;
 - b) l'utilisation gratuite des eaux souterraines à des fins thermo-énergétiques;
 - c) une dispense du décompte individuel des frais de chauffage et d'eau chaude.
 
@@ -259,9 +259,13 @@ RCV BO/Abl. 7/2004, 26/2004
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 15.01.2004 | 01.07.2004 | Acte législatif | première version | BO/Abl. 7/2004, 26/2004 |
+| 15.12.2016 | 01.01.2018 | Art. 20 al. 1 | modifié | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 20 al. 1, a) | modifié | BO/Abl. 1/2017, 31/2017 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 15.01.2004 | 01.07.2004 | première version | BO/Abl. 7/2004, 26/2004 |
+| Art. 20 al. 1 | 15.12.2016 | 01.01.2018 | modifié | BO/Abl. 1/2017, 31/2017 |
+| Art. 20 al. 1, a) | 15.12.2016 | 01.01.2018 | modifié | BO/Abl. 1/2017, 31/2017 |

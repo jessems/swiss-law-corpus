@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "730.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2004-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/730.1/versions/774/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/730.1/versions/2281/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19082"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Energiegesetz
 
 (kEnG)
 
-vom 15.01.2004 (Stand 01.07.2004)
+vom 15.01.2004 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -196,9 +196,9 @@ verordnet:
 
 ###### Art. 20 Qualitätsstandards im Gebäudebereich
 
-<sup>1</sup> Für die Förderung bestimmter Qualitätskriterien im Gebäudebereich, insbesondere nach dem Minergie- Standard, werden folgende Anreize gewährt:
+<sup>1</sup> Für die Förderung bestimmter Qualitätskriterien im Gebäudebereich, insbesondere nach dem Minergie Standard, werden folgende Anreize gewährt: \*
 
-- a) ein Bonus von 15 Prozent auf der im Bau- und Zonenreglement der Gemeinde vorgesehenen Ausnützungsziffer, wobei letztere um maximal 0.15 erhöht werden darf;
+- a) \* ein Bonus von zehn Prozent auf der im Bau- und Zonenreglement der Gemeinde vorgesehenen Geschossflächenziffer, wobei Letztere um maximal 0.10 erhöht werden darf;
 - b) die unentgeltliche Nutzung des Grundwassers zu thermischen Zwecken;
 - c) die Befreiung von der verbrauchsabhängigen Heiz- und Warmwasserkostenabrechnung.
 
@@ -259,9 +259,13 @@ CSW BO/Abl. 7/2004, 26/2004
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 15.01.2004 | 01.07.2004 | Erlass | Erstfassung | BO/Abl. 7/2004, 26/2004 |
+| 15.12.2016 | 01.01.2018 | Art. 20 Abs. 1 | geändert | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 20 Abs. 1, a) | geändert | BO/Abl. 1/2017, 31/2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 15.01.2004 | 01.07.2004 | Erstfassung | BO/Abl. 7/2004, 26/2004 |
+| Art. 20 Abs. 1 | 15.12.2016 | 01.01.2018 | geändert | BO/Abl. 1/2017, 31/2017 |
+| Art. 20 Abs. 1, a) | 15.12.2016 | 01.01.2018 | geändert | BO/Abl. 1/2017, 31/2017 |
