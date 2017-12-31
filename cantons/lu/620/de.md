@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "620"
 title: "Steuergesetz"
 lang: "de"
-version: "2017-12-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/620/versions/3153/show_as_json"
+version: "2018-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/620/versions/3168/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9796"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuergesetz
 
 (StG)
 
-vom 22.11.1999 (Stand 01.12.2017)
+vom 22.11.1999 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -120,7 +120,7 @@ beschliesst:
 <sup>1</sup> Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz sind aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtig, wenn sie
 
 - a. im Kanton Luzern eine Erwerbstätigkeit ausüben,
-- b. als Mitglieder der Verwaltung oder der Geschäftsführung von juristischen Personen mit Sitz oder Betriebsstätte im Kanton Tantiemen, Sitzungsgelder, feste Entschädigungen oder ähnliche Vergütungen beziehen,
+- b. \* als Mitglieder der Verwaltung oder der Geschäftsführung von juristischen Personen mit Sitz oder Betriebsstätte im Kanton Tantiemen, Sitzungsgelder, feste Entschädigungen, geldwerte Vorteile aus Mitarbeiterbeteiligungen oder ähnliche Vergütungen beziehen,
 - c. Gläubigerinnen oder Nutzniesserinnen von Forderungen sind, die durch Grund- oder Faustpfand auf Grundstücken im Kanton gesichert sind,
 - d. Pensionen, Ruhegehälter oder andere Leistungen erhalten, die aufgrund eines früheren öffentlich-rechtlichen Arbeitsverhältnisses von einer Arbeitgeberin, einem Arbeitgeber oder einer Vorsorgeeinrichtung mit Sitz im Kanton ausgerichtet werden,
 - e. Leistungen aus schweizerischen privatrechtlichen Einrichtungen der beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge mit Sitz oder Betriebsstätte im Kanton erhalten,
@@ -223,11 +223,19 @@ beschliesst:
 
 ###### § 21 Besteuerung nach dem Aufwand
 
-<sup>1</sup> Natürliche Personen, die erstmals oder nach mindestens zehnjähriger Landesabwesenheit steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz nehmen und hier keine Erwerbstätigkeit ausüben, haben das Recht, bis zum Ende der laufenden Steuerperiode anstelle der Einkommens- und Vermögenssteuer eine Steuer nach dem Aufwand zu entrichten.
+<sup>1</sup> Natürliche Personen haben das Recht, anstelle der Einkommens- und Vermögenssteuer eine Steuer nach dem Aufwand zu entrichten, wenn sie \*
 
-<sup>2</sup> Besitzen diese Personen nicht das Schweizer Bürgerrecht, kann ihnen das Recht auf Entrichtung der Steuer nach dem Aufwand auch weiterhin zugestanden werden.
+- a. \* nicht das Schweizer Bürgerrecht besitzen,
+- b. \* erstmals oder nach mindestens zehnjähriger Unterbrechung unbeschränkt steuerpflichtig (§ 8) sind und
+- c. \* in der Schweiz keine Erwerbstätigkeit ausüben.
 
-<sup>3</sup> Die Steuer vom Einkommen wird nach den jährlichen, in der Bemessungsperiode im In- und Ausland entstandenen Lebenshaltungskosten der steuerpflichtigen Person und der von ihr unterhaltenen, in der Schweiz lebenden Personen bemessen. Die Bemessungsgrundlage entspricht für steuerpflichtige Personen mit eigenem Haushalt mindestens dem siebenfachen Betrag des Mietzinses oder des Mietwertes (100%) und für die übrigen steuerpflichtigen Personen dem dreifachen Betrag des Pensionspreises für Unterkunft und Verpflegung am Ort des Aufenthalts nach Absatz 1, mindestens aber 600 000 Franken. Die Steuer wird nach den ordentlichen Einkommenssteuertarifen berechnet. \*
+<sup>2</sup> Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, müssen beide die Voraussetzungen nach Absatz 1 erfüllen. \*
+
+<sup>3</sup> Die Steuer, die an die Stelle der Einkommenssteuer tritt, wird nach den jährlichen, in der Bemessungsperiode im In- und Ausland entstandenen Lebenshaltungskosten der steuerpflichtigen Person und der von ihr unterhaltenen Personen, mindestens aber nach dem höchsten der folgenden Beträge bemessen: \*
+
+- a. \* 600 000 Franken,
+- b. \* für Steuerpflichtige mit eigenem Haushalt: dem Siebenfachen des jährlichen Mietzinses oder des Mietwerts (100%) nach § 28 Absätze 2 und 3,
+- c. \* für die übrigen Steuerpflichtigen: dem Dreifachen des jährlichen Pensionspreises für Unterkunft und Verpflegung am Ort des Aufenthalts nach § 8.
 
 <sup>4</sup> Die Steuer vom Vermögen wird nach einem steuerbaren Vermögen bemessen, das mindestens dem Zwanzigfachen der Bemessungsgrundlage nach Absatz 3 entspricht. Sie wird nach dem ordentlichen Vermögenssteuertarif berechnet. \*
 
@@ -240,7 +248,9 @@ beschliesst:
 - e. der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen fliessen,
 - f. der Einkünfte, für welche die steuerpflichtige Person aufgrund eines von der Schweiz abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzliche oder teilweise Entlastung von ausländischen Steuern beansprucht.
 
-<sup>6</sup> Der Regierungsrat erlässt die zur Erhebung der Steuer nach dem Aufwand erforderlichen Vorschriften. Er kann eine von den Absätzen 3–5 abweichende Steuerbemessung und Steuerberechnung vorsehen, wenn dies erforderlich ist, um den in den Absätzen 1 und 2 erwähnten Steuerpflichtigen die Entlastung von den Steuern eines ausländischen Staates zu ermöglichen, mit dem die Schweiz ein Abkommen zur Vermeidung der Doppelbesteuerung abgeschlossen hat. \*
+<sup>6</sup> Werden Einkünfte aus einem Staat nur dann von dessen Steuern entlastet, wenn die Schweiz diese Einkünfte allein oder mit anderen Einkünften zum Satz des Gesamteinkommens besteuert, wird die Steuer nicht nur nach den in Absatz 5 bezeichneten Einkünften, sondern auch nach allen aufgrund des betreffenden Doppelbesteuerungsabkommens der Schweiz zugewiesenen Einkommensbestandteilen aus dem Quellenstaat bemessen. \*
+
+<sup>7</sup> Der Regierungsrat passt den Betrag nach Absatz 3a an den Landesindex der Konsumentenpreise an. § 61 Absatz 2 gilt sinngemäss. \*
 
 #### 1.2.1.7 Steuerbefreiung
 
@@ -262,9 +272,36 @@ beschliesst:
 
 ###### § 24 Unselbständige Erwerbstätigkeit
 
-<sup>1</sup> Steuerbar sind alle Einkünfte aus einem privatrechtlichen oder einem öffentlich-rechtlichen Arbeitsverhältnis mit Einschluss der Nebeneinkünfte, wie Entschädigungen für Sonderleistungen, Provisionen, Zulagen, Dienstalters- und Jubiläumsgeschenke, Gratifikationen, Trinkgelder, Tantiemen und andere geldwerte Vorteile.
+<sup>1</sup> Steuerbar sind alle Einkünfte aus einem privatrechtlichen oder öffentlich-rechtlichen Arbeitsverhältnis mit Einschluss der Nebeneinkünfte wie Entschädigungen für Sonderleistungen, Provisionen, Zulagen, Dienstalters- und Jubiläumsgeschenke, Gratifikationen, Trinkgelder, Tantiemen, geldwerte Vorteile aus Mitarbeiterbeteiligungen und andere geldwerte Vorteile. \*
 
 <sup>2</sup> Kapitalabfindungen aus einer mit dem Arbeitsverhältnis verbundenen Vorsorgeeinrichtung oder gleichartige Kapitalabfindungen von Arbeitgebern werden nach § 58 besteuert.
+
+<sup>3</sup> Die von Arbeitgeberinnen und Arbeitgebern getragenen Kosten der berufsorientierten Aus- und Weiterbildung einschliesslich Umschulungskosten stellen unabhängig von deren Höhe keinen anderen geldwerten Vorteil im Sinne von Absatz 1 dar. \*
+
+###### § 24a \* Mitarbeiterbeteiligungen
+
+<sup>1</sup> Als echte Mitarbeiterbeteiligungen gelten:
+
+- a. Aktien, Genussscheine, Partizipationsscheine, Genossenschaftsanteile oder Beteiligungen anderer Art, die die Arbeitgeberin, deren Muttergesellschaft oder eine andere Konzerngesellschaft den Mitarbeiterinnen und Mitarbeitern abgibt,
+- b. Optionen auf den Erwerb von Beteiligungen nach Absatz 1a.
+
+<sup>2</sup> Als unechte Mitarbeiterbeteiligung gelten Anwartschaften auf blosse Bargeldabfindungen.
+
+###### § 24b \* Einkünfte aus echten Mitarbeiterbeteiligungen
+
+<sup>1</sup> Geldwerte Vorteile aus echten Mitarbeiterbeteiligungen, ausser aus gesperrten oder nicht börsenkotierten Optionen, sind im Zeitpunkt des Erwerbs als Einkommen aus unselbständiger Erwerbstätigkeit steuerbar. Die steuerbare Leistung entspricht deren Verkehrswert vermindert um einen allfälligen Erwerbspreis.
+
+<sup>2</sup> Bei Mitarbeiteraktien sind für die Berechnung der steuerbaren Leistung Sperrfristen mit einem Diskont von 6 Prozent pro Sperrjahr auf deren Verkehrswert zu berücksichtigen. Dieser Diskont gilt längstens für zehn Jahre.
+
+<sup>3</sup> Geldwerte Vorteile aus gesperrten oder nicht börsenkotierten Mitarbeiteroptionen werden im Zeitpunkt der Ausübung besteuert. Die steuerbare Leistung entspricht dem Verkehrswert der Aktie bei Ausübung vermindert um den Ausübungspreis.
+
+###### § 24c \* Einkünfte aus unechten Mitarbeiterbeteiligungen
+
+<sup>1</sup> Geldwerte Vorteile aus unechten Mitarbeiterbeteiligungen sind im Zeitpunkt ihres Zuflusses steuerbar.
+
+###### § 24d \* Anteilsmässige Besteuerung
+
+<sup>1</sup> Hatte die steuerpflichtige Person nicht während der gesamten Zeitspanne zwischen Erwerb und Entstehen des Ausübungsrechts der gesperrten Mitarbeiteroptionen (§ 24b Abs. 3) steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz, werden die geldwerten Vorteile daraus anteilsmässig im Verhältnis zwischen der gesamten zu der in der Schweiz verbrachten Zeitspanne besteuert.
 
 ###### § 25 Selbständige Erwerbstätigkeit
 
@@ -313,7 +350,7 @@ beschliesst:
 
 <sup>2</sup> Der Erlös aus Bezugsrechten gilt nicht als Vermögensertrag, sofern diese zum Privatvermögen der steuerpflichtigen Person gehören.
 
-<sup>3</sup> Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile aus Aktien, Anteilen an Gesellschaften mit beschränkter Haftung, Genossenschaftsanteilen und Partizipationsscheinen (einschliesslich Gratisaktien, Gratisnennwerterhöhungen und dergleichen) sind im Umfang von 50 Prozent steuerbar, wenn diese Beteiligungsrechte mindestens 10 Prozent des Grund- oder Stammkapitals einer Kapitalgesellschaft oder Genossenschaft darstellen. \*
+<sup>3</sup> Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile aus Aktien, Anteilen an Gesellschaften mit beschränkter Haftung, Genossenschaftsanteilen und Partizipationsscheinen (einschliesslich Gratisaktien, Gratisnennwerterhöhungen und dergleichen) sind im Umfang von 60 Prozent steuerbar, wenn diese Beteiligungsrechte mindestens 10 Prozent des Grund- oder Stammkapitals einer Kapitalgesellschaft oder Genossenschaft darstellen. \*
 
 <sup>4</sup> Die Rückzahlung von Einlagen, Aufgeldern und Zuschüssen, die von den Inhaberinnen und Inhabern der Beteiligungsrechte nach dem 31. Dezember 1996 geleistet worden sind, wird gleich behandelt wie die Rückzahlung von Grund- oder Stammkapital. \*
 
@@ -377,7 +414,9 @@ beschliesst:
 - g. die Zahlung von Genugtuungssummen,
 - h. die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung,
 - i. die Kapitalgewinne aus Veräusserung von Privatvermögen; vorbehalten bleiben die Bestimmungen des Grundstückgewinnsteuergesetzes,
-- k. die Gewinne aus Glückspielen in Spielbanken im Sinn des Bundesgesetzes über Glückspiele und Spielbanken[^12].
+- k. \* die Gewinne aus Glückspielen in Spielbanken im Sinn des Bundesgesetzes über Glückspiele und Spielbanken[^12],
+- l. \* der Sold der Milizfeuerwehrleute für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenabwehr, Elementarschadenbewältigung und dergleichen) bis zum Betrag von jährlich 5000 Franken; ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt,
+- m. \* die einzelnen Gewinne aus einer Lotterie oder einer lotterieähnlichen Veranstaltung bis zu einem Betrag von 1000 Franken.
 
 #### 1.2.2.3 Ermittlung des Reineinkommens
 
@@ -389,12 +428,12 @@ beschliesst:
 
 <sup>1</sup> Als Berufskosten werden abgezogen:
 
-- a. die notwendigen Kosten für Fahrten zwischen Wohn- und Arbeitsstätte,
+- a. \* die notwendigen Kosten für Fahrten zwischen Wohn- und Arbeitsstätte bis zu einem Maximalbetrag von 6000 Franken,
 - b. die notwendigen Mehrkosten für Verpflegung ausserhalb der Wohnstätte und bei Schichtarbeit,
-- c. die übrigen für die Ausübung des Berufs erforderlichen Kosten,
-- d. die mit dem Beruf zusammenhängenden Weiterbildungs- und Umschulungskosten.
+- c. \* die übrigen für die Ausübung des Berufs erforderlichen Kosten, § 40 Absatz 1m bleibt vorbehalten.
+- d. \* …
 
-<sup>2</sup> Für die Berufskosten nach Absatz 1a–c legt das Finanzdepartement Pauschalen fest; im Fall von Absatz 1a und Absatz 1c steht den Steuerpflichtigen der Nachweis höherer Kosten offen.
+<sup>2</sup> Für die Berufskosten nach den Absätzen 1b und c legt das Finanzdepartement Pauschalen fest; im Fall von Absatz 1c steht der steuerpflichtigen Person der Nachweis höherer Kosten offen. \*
 
 ###### § 34 Selbständige Erwerbstätigkeit
 
@@ -405,13 +444,14 @@ beschliesst:
 - a. die Abschreibungen, Rückstellungen und Wertberichtigungen nach den §§ 35 und 36,
 - b. die eingetretenen und verbuchten Verluste auf Geschäftsvermögen,
 - c. die Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist,
-- d. die Zinsen auf Geschäftsschulden sowie die Zinsen, die auf Beteiligungen nach § 25 Absatz 2 entfallen.
+- d. \* die Zinsen auf Geschäftsschulden sowie die Zinsen, die auf Beteiligungen nach § 25 Absatz 2 entfallen,
+- e. \* die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals.
 
 <sup>3</sup> Nicht zu den geschäfts- oder berufsmässig begründeten Kosten gehören Zahlungen von Bestechungsgeldern im Sinn des schweizerischen Strafrechts an schweizerische und fremde Amtsträgerinnen und Amtsträger. \*
 
 ###### § 35 Abschreibungen
 
-<sup>1</sup> Geschäftsmässig begründete Abschreibungen von Aktiven sind zulässig, soweit sie buchmässig oder, wenn eine kaufmännische Buchhaltung fehlt, in besonderen Abschreibungstabellen ausgewiesen sind.
+<sup>1</sup> Geschäftsmässig begründete Abschreibungen von Aktiven sind zulässig, soweit sie buchmässig oder, bei vereinfachter Buchführung nach Artikel 957 Absatz 2 des Obligationenrechts, in besonderen Abschreibungstabellen ausgewiesen sind. \*
 
 <sup>2</sup> In der Regel werden die Abschreibungen nach dem tatsächlichen Wert der einzelnen Vermögensteile berechnet oder nach ihrer voraussichtlichen Gebrauchsdauer angemessen verteilt.
 
@@ -463,17 +503,26 @@ beschliesst:
 - f. die Prämien und Beiträge für die Erwerbsersatzordnung, die Arbeitslosenversicherung und die obligatorische Unfallversicherung,
 - g. \* die Einlagen, Prämien und Beiträge für die Lebens-, die Kranken- und die nicht unter Absatz 1f fallende Unfallversicherung sowie die Zinsen von Sparkapitalien der steuerpflichtigen Person und der von ihr unterhaltenen Personen bis zum Gesamtbetrag von 4900 Franken für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben; 2500 Franken für die übrigen Steuerpflichtigen; die Abzüge von 4900 Franken beziehungsweise 2500 Franken erhöhen sich um 1400 Franken beziehungsweise 700 Franken für steuerpflichtige Personen ohne Beiträge gemäss Absatz 1d und 1e sowie um 700 Franken für jedes im Sinn von § 42 Absatz 1a abzugsberechtigte Kind,
 - h. \* die Krankheits- und Unfallkosten der steuerpflichtigen Person und der von ihr unterhaltenen Personen, soweit die steuerpflichtige Person die Kosten selber trägt und diese fünf Prozent der um die Aufwendungen nach den §§ 33–40 Absatz 1g verminderten steuerbaren Einkünfte übersteigen, sowie die behinderungsbedingten Kosten der steuerpflichtigen Person oder der von ihr unterhaltenen Personen mit Behinderungen im Sinn des Behindertengleichstellungsgesetzes[^14], soweit die steuerpflichtige Person die Kosten selber trägt; der Regierungsrat ist ermächtigt, ergänzende Vorschriften zu erlassen; das Finanzdepartement kann für die anrechenbaren Kosten Pauschalansätze festlegen,
-- i. \* die freiwilligen Leistungen von Geld und übrigen Vermögenswerten an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind (§ 70 Abs. 1h), wenn diese Leistungen in der Steuerperiode 100 Franken erreichen und insgesamt 20 Prozent der um die Aufwendungen nach den §§ 33–40 Absatz 1g verminderten steuerbaren Einkünfte nicht übersteigen; im gleichen Umfang abzugsfähig sind entsprechende freiwillige Leistungen an Bund, Kanton, Gemeinden und deren Anstalten (§ 70 Abs. 1a–c); der Regierungsrat kann bei Vorliegen eines erheblichen öffentlichen Interesses einen höheren Abzug bewilligen für Zuwendungen an juristische Personen, die in beträchtlichem Mass durch den Staat oder die Gemeinden unterstützt werden,
-- k. \* die Zuwendungen und Beiträge an die im Kantonsrat vertretenen Parteien, wenn die Zuwendungen in der Steuerperiode 100 Franken erreichen und insgesamt 10 Prozent der um die Aufwendungen nach den §§ 33–40 Absatz 1g verminderten steuerbaren Einkünfte nicht übersteigen, höchstens aber 5300 Franken .
+- i. \* die freiwilligen Leistungen von Geld und übrigen Vermögenswerten an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind (§ 70 Abs. 1h), wenn diese Leistungen in der Steuerperiode 100 Franken erreichen und insgesamt 20 Prozent der um die Aufwendungen nach den §§ 33–40 Absatz 1g verminderten steuerbaren Einkünfte nicht übersteigen; im gleichen Umfang abzugsfähig sind entsprechende freiwillige Leistungen an Bund, Kanton, Gemeinden und deren Anstalten (§ 70 Abs. 1 a–d); der Regierungsrat kann bei Vorliegen eines erheblichen öffentlichen Interesses einen höheren Abzug bewilligen für Zuwendungen an juristische Personen, die in beträchtlichem Mass durch den Kanton oder die Gemeinden unterstützt werden,
+- k. \* die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag von 5300 Franken an politische Parteien, die
+  -  im Parteienregister nach Artikel 76a des Bundesgesetzes vom 17. Dezember 1976 über die politischen Rechte[^15] eingetragen sind,
+  -  in einem kantonalen Parlament vertreten sind,
+  -  in einem Kanton bei den letzten Wahlen des kantonalen Parlaments mindestens 3 Prozent der Stimmen erreicht haben,
+- l. \* die nachgewiesenen Kosten bis 5700 Franken für die Drittbetreuung jedes Kindes, welches das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, der Ausbildung oder der Erwerbsunfähigkeit der steuerpflichtigen Person stehen,
+- m. \* die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich der Umschulungskosten, bis zum Gesamtbetrag von 12 000 Franken, sofern:
+  -  ein erster Abschluss auf der Sekundarstufe II vorliegt, oder
+  -  das 20. Lebensjahr vollendet ist und es sich nicht um die Ausbildungskosten bis zum ersten Abschluss auf Sekundarstufe II handelt.
 
 <sup>2</sup> Leben Ehegatten in rechtlich und tatsächlich ungetrennter Ehe, werden vom Erwerbseinkommen, das ein Ehegatte unabhängig vom Beruf, Geschäft oder Gewerbe des andern Ehegatten erzielt, 4700 Franken abgezogen. Ein gleicher Abzug ist zulässig bei erheblicher Mitarbeit eines Ehegatten im Beruf, Geschäft oder Gewerbe des andern Ehegatten. Die beiden Abzüge können nicht gleichzeitig geltend gemacht werden. \*
+
+<sup>3</sup> Von den einzelnen Gewinnen aus Lotterien oder lotterieähnlichen Veranstaltungen werden 5 Prozent, jedoch höchstens 5000 Franken, als Einsatzkosten abgezogen. \*
 
 ###### § 41 Nicht abziehbare Kosten und Aufwendungen
 
 <sup>1</sup> Nicht abziehbar sind die übrigen Kosten und Aufwendungen, insbesondere
 
 - a. die Aufwendungen für den Unterhalt der steuerpflichtigen Person und ihrer Familie, insbesondere die Mietkosten und Baurechtszinsen sowie der durch die berufliche Stellung der steuerpflichtigen Person bedingte Privataufwand,
-- b. die Ausbildungskosten,
+- b. \* …
 - c. die Aufwendungen für Schuldentilgung,
 - d. die Aufwendungen für die Anschaffung, Herstellung oder Wertvermehrung von Vermögensgegenständen,
 - e. die Einkommens-, Grundstückgewinn- und Vermögenssteuern von Bund, Kantonen und Gemeinden und gleichartige ausländische Steuern.
@@ -488,11 +537,11 @@ beschliesst:
   -  6700 Franken, wenn das Kind das sechste Altersjahr noch nicht vollendet hat,
   -  7200 Franken, wenn das Kind das sechste Altersjahr vollendet hat,
   -  12 500 Franken, wenn das Kind in schulischer oder beruflicher Ausbildung steht und sich dafür ständig am auswärtigen Ausbildungsort aufhalten muss,
-- b. für jedes im eigenen Haushalt lebende Kind, welches das 15. Altersjahr noch nicht vollendet hat, 2000 Franken für die eigene Betreuung; der Abzug erhöht sich auf höchstens 6700 Franken für Fremdbetreuungskosten, die infolge Berufstätigkeit entstehen,
-- c. für jedes im eigenen Haushalt lebende Kind, welches das 15. Altersjahr noch nicht vollendet hat, 2000 Franken für die eigene Betreuung; der Abzug erhöht sich um die ungedeckten Fremdbetreuungskosten, welche infolge schwerer Erkrankung der das Kind betreuenden Person anfallen,
+- b. \* für jedes im eigenen Haushalt lebende Kind, welches das 14. Altersjahr noch nicht vollendet hat, 1000 Franken für die eigene Betreuung; der Abzug erhöht sich auf höchstens 5700 Franken für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit oder Ausbildung der steuerpflichtigen Person stehen,
+- c. \* für jedes im eigenen Haushalt lebende Kind, welches das 14. Altersjahr noch nicht vollendet hat, 1000 Franken für die eigene Betreuung; der Abzug erhöht sich um die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbsunfähigkeit der steuerpflichtigen Person stehen,
 - d. für jede erwerbsunfähige oder beschränkt erwerbsfähige Person, an deren Unterhalt die steuerpflichtige Person mindestens einen Beitrag in der Höhe des Abzugs leistet, 2600 Franken; der Abzug kann nicht beansprucht werden für den Ehegatten oder für Kinder, für die der steuerpflichtigen Person ein Abzug gemäss Absatz 1a oder § 40 Absatz 1c zusteht; verwitweten, in getrennter Ehe lebenden, geschiedenen und ledigen Steuerpflichtigen ohne Kinder, denen der Tarif nach § 57 Absatz 2 zusteht, wird der Abzug nur für unterstützungsbedürftige Personen gewährt, die nicht im Haushalt der steuerpflichtigen Person leben.
 
-<sup>2</sup> Ehegatten in rechtlich und tatsächlich ungetrennter Ehe können die Abzüge gemäss Absatz 1a–d nur einmal beanspruchen. \*
+<sup>2</sup> Ehegatten in rechtlich und tatsächlich ungetrennter Ehe können die Abzüge gemäss Absatz 1a–d nur einmal beanspruchen. Werden die Eltern getrennt besteuert, wird der Abzug nach Absatz 1a, der Versicherungsabzug für Kinder nach § 40 Absatz 1g und der steuerfreie Betrag nach § 52 Absatz 1c hälftig geteilt, wenn das Kind unter gemeinsamer elterlicher Sorge steht und keine Unterhaltsbeiträge nach § 40 Absatz 1c für das Kind geltend gemacht werden. \*
 
 <sup>3</sup> Die Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgesetzt.
 
@@ -540,6 +589,12 @@ beschliesst:
 - b. dem Katasterwert in den übrigen Fällen.
 
 <sup>3</sup> Sind im massgebenden Bemessungszeitpunkt (§ 55) Investitionen getätigt, für die noch keine Katasterschatzung vorliegt, sind diese mit ihrem vollen Wert zu berücksichtigen. Bei selbstbewohnten Liegenschaften im Sinn von Absatz 2a sind sie mit 75 Prozent ihres Wertes zu berücksichtigen. Steht eine landwirtschaftliche Ertragswertschatzung in Aussicht, sind die Investitionen mit einem Drittel ihres Wertes zu erfassen.
+
+###### § 48a \* Mitarbeiterbeteiligungen
+
+<sup>1</sup> Mitarbeiterbeteiligungen nach § 24b Absatz 1 sind zum Verkehrswert einzusetzen. Allfällige Sperrfristen sind angemessen zu berücksichtigen.
+
+<sup>2</sup> Mitarbeiterbeteiligungen nach den §§ 24b Absatz 3 und 24c sind bei Zuteilung ohne Steuerwert zu deklarieren.
 
 ###### § 49 \* …
 
@@ -664,7 +719,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 ###### § 59a \* Vereinfachtes Abrechnungsverfahren
 
-<sup>1</sup> Für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit ist die Steuer ohne Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge zu einem Satz von 4,5 Prozent zu erheben. Voraussetzung ist, dass die Arbeitgeberinnen und Arbeitgeber die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens nach den Artikeln 2 und 3 des Bundesgesetzes gegen die Schwarzarbeit vom 17. Juni 2005[^15] entrichten. Damit sind die Einkommenssteuern von Kanton und Gemeinde abgegolten.
+<sup>1</sup> Für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit ist die Steuer ohne Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge zu einem Satz von 4,5 Prozent zu erheben. Voraussetzung ist, dass die Arbeitgeberinnen und Arbeitgeber die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens nach den Artikeln 2 und 3 des Bundesgesetzes gegen die Schwarzarbeit vom 17. Juni 2005[^16] entrichten. Damit sind die Einkommenssteuern von Kanton und Gemeinde abgegolten.
 
 <sup>2</sup> Die Bestimmungen von § 114 Absätze 1a sowie 2–4 gelten sinngemäss.
 
@@ -797,7 +852,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 - h. die juristischen Personen, die öffentliche oder gemeinnützige Zwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind; unternehmerische Zwecke sind grundsätzlich nicht gemeinnützig; der Erwerb und die Verwaltung von wesentlichen Kapitalbeteiligungen an Unternehmen gelten als gemeinnützig, wenn das Interesse an der Unternehmenserhaltung dem gemeinnützigen Zweck untergeordnet ist und keine geschäftsleitenden Tätigkeiten ausgeübt werden,
 - i. die juristischen Personen, die kantonal oder gesamtschweizerisch Kultuszwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind,
 - k. \* die ausländischen Staaten für ihre inländischen, ausschliesslich dem unmittelbaren Gebrauch der diplomatischen und konsularischen Vertretungen bestimmten Liegenschaften sowie die von der Steuerpflicht befreiten institutionellen Begünstigten nach Artikel 2 Absatz 1 des Gaststaatgesetzes für die Liegenschaften, die Eigentum der institutionellen Begünstigten sind und die von deren Dienststellen benützt werden,
-- l. konzessionierte Verkehrsunternehmen, die von verkehrspolitischer Bedeutung sind und im Steuerjahr keinen Reingewinn erzielt oder im Steuerjahr und den zwei vorangegangenen Jahren keine Dividenden oder ähnliche Gewinnanteile ausgerichtet haben,
+- l. \* die vom Bund konzessionierten Verkehrs- und Infrastrukturunternehmen, die für diese Tätigkeit Abgeltungen erhalten oder aufgrund ihrer Konzession einen ganzjährigen Betrieb von nationaler Bedeutung aufrecht erhalten müssen; die Steuerbefreiung erstreckt sich auch auf Gewinne aus der konzessionierten Tätigkeit, die frei verfügbar sind; von der Steuerbefreiung ausgenommen sind jedoch Nebenbetriebe und Liegenschaften, die keine notwendige Beziehung zur konzessionierten Tätigkeit haben,
 - m. die im Kantonsrat vertretenen politischen Parteien,
 - n. \* die kollektiven Kapitalanlagen mit direktem Grundbesitz, sofern deren Anlegerinnen und Anleger ausschliesslich steuerbefreite Einrichtungen der beruflichen Vorsorge nach Absatz 1e oder steuerbefreite inländische Sozialversicherungs- und Ausgleichskassen nach Absatz 1f sind.
 
@@ -837,7 +892,8 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 - a. die Steuern, nicht aber die Steuerbussen,
 - b. die Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist,
-- c. \* die freiwilligen Leistungen von Geld und übrigen Vermögenswerten bis zu 20 Prozent des Reingewinns an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind (§ 70 Abs. 1h), sowie an Bund, Kanton, Gemeinden und deren Anstalten (§ 70 Abs. 1a–c); der Regierungsrat kann bei Vorliegen eines erheblichen öffentlichen Interesses einen höheren Abzug bewilligen für Zuwendungen an juristische Personen, die in beträchtlichem Mass durch den Kanton oder die Gemeinden unterstützt werden.
+- c. \* die freiwilligen Leistungen von Geld und übrigen Vermögenswerten bis zu 20 Prozent des Reingewinns an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind (§ 70 Abs. 1h), sowie an Bund, Kanton, Gemeinden und deren Anstalten (§ 70 Abs. 1 a–d); der Regierungsrat kann bei Vorliegen eines erheblichen öffentlichen Interesses einen höheren Abzug bewilligen für Zuwendungen an juristische Personen, die in beträchtlichem Mass durch den Kanton oder die Gemeinden unterstützt werden,
+- d. \* die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals.
 
 <sup>2</sup> Dem geschäftsmässig begründeten Aufwand gleichgestellt sind die Rabatte, die Skonti, die Umsatzbonifikationen und die Rückvergütungen auf dem Entgelt für Lieferungen und Leistungen sowie die zur Verteilung an die Versicherten bestimmten Überschüsse von Versicherungsgesellschaften.
 
@@ -870,7 +926,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 ###### § 76 Abschreibungen
 
-<sup>1</sup> Geschäftsmässig begründete Abschreibungen von Aktiven sind zulässig, soweit sie buchmässig oder, wenn eine kaufmännische Buchhaltung fehlt, in besonderen Abschreibungstabellen ausgewiesen sind.
+<sup>1</sup> Geschäftsmässig begründete Abschreibungen von Aktiven sind zulässig, soweit sie buchmässig oder, bei vereinfachter Buchführung nach Artikel 957 Absatz 2 des Obligationenrechts, in besonderen Abschreibungstabellen ausgewiesen sind. \*
 
 <sup>2</sup> In der Regel werden die Abschreibungen nach dem tatsächlichen Wert der einzelnen Vermögensteile berechnet oder nach ihrer voraussichtlichen Gebrauchsdauer angemessen verteilt.
 
@@ -983,7 +1039,11 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>1</sup> Die Steuer je Einheit der Vereine, Stiftungen und übrigen juristischen Personen beträgt 1,5 Prozent des Reingewinns. \*
 
-<sup>2</sup> Gewinne unter 10 000 Franken werden nicht besteuert.
+<sup>2</sup> Gewinne bis höchstens 20 000 Franken werden nicht besteuert. \*
+
+###### § 87a \* Juristische Personen mit ideellen Zwecken
+
+<sup>1</sup> Gewinne von juristischen Personen mit ideellen Zwecken werden nicht besteuert, sofern sie höchstens 20 000 Franken betragen und ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind.
 
 ###### § 88 \* Kollektive Kapitalanlagen
 
@@ -1028,6 +1088,8 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>2</sup> Eigenkapital unter 100 000 Franken von Vereinen, Stiftungen und übrigen juristischen Personen mit Ausnahme der kollektiven Kapitalanlagen wird nicht besteuert. \*
 
+<sup>3</sup> Eigenkapital unter 100 000 Franken von juristischen Personen mit ideellen Zwecken wird nicht besteuert, sofern es ausschliesslich und unwiderruflich diesen Zwecken gewidmet ist. \*
+
 ###### § 94 \* Holding-, Domizil- und Verwaltungsgesellschaften
 
 <sup>1</sup> Holding-, Domizil- und Verwaltungsgesellschaften entrichten eine feste Steuer von 0,01 Promille des steuerbaren Eigenkapitals, mindestens aber 500 Franken.
@@ -1042,6 +1104,10 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 - a. Grundstücke von Kapitalgesellschaften und Genossenschaften, welche die Voraussetzungen für die Bundeshilfe gemäss den Artikeln 51 und 52 des Wohnbau- und Eigentumsförderungsgesetzes erfüllen,
 - b. Grundstücke von Kapitalgesellschaften und Genossenschaften, auf denen sich zur Hauptsache der Betrieb eines nach kaufmännischer Art geführten Unternehmens der Eigentümerin oder einer diese beherrschenden natürlichen oder juristischen Person abwickelt, sofern letztere mindestens einen Viertel des Steuerwertes des Grundstücks selber als Kapital eingelegt hat. Die blosse Verwaltung und Nutzung des Grundstücks als Kapitalanlage oder der Handel damit gelten nicht als Betrieb.
+
+<sup>3</sup> Die Kapitalgesellschaften entrichten anstelle der ordentlichen Steuern eine Minimalsteuer von 500 Franken, wenn dieser Betrag die sich nach den §§ 72–95 Absätze 1 und 2 ergebenden Steuern übersteigt. \*
+
+<sup>4</sup> Die Genossenschaften entrichten anstelle der ordentlichen Steuern eine Minimalsteuer von 200 Franken, wenn dieser Betrag die sich nach den §§ 72–95 Absätze 1 und 2 ergebenden Steuern übersteigt. \*
 
 ### 1.3.5 Zeitliche Bemessung
 
@@ -1069,7 +1135,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>1</sup> Anwendbar sind die am Ende der Steuerperiode geltenden Steuereinheiten.
 
-### 1.3.6 Höchstbelastung von Korporationen[^16]
+### 1.3.6 Höchstbelastung von Korporationen[^17]
 
 ###### § 100 \*
 
@@ -1091,7 +1157,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>2</sup> Steuerbar sind
 
-- a. alle Einkünfte aus einem Arbeitsverhältnis mit Einschluss der Nebeneinkünfte wie Entschädigungen für Sonderleistungen, Provisionen, Zulagen, Dienstalters- und Jubiläumsgeschenke, Abgangsentschädigungen, Gratifikationen, Trinkgelder, Tantiemen und andere geldwerte Vorteile,
+- a. \* alle Einkünfte aus einem Arbeitsverhältnis mit Einschluss der Nebeneinkünfte wie Entschädigungen für Sonderleistungen, Provisionen, Zulagen, Dienstalters- und Jubiläumsgeschenke, Gratifikationen, Trinkgelder, Tantiemen, geldwerte Vorteile aus Mitarbeiterbeteiligungen und andere geldwerte Vorteile,
 - b. alle an die Stelle des Erwerbseinkommens tretenden Ersatzeinkünfte aus einem Arbeitsverhältnis sowie aus einer Kranken-, Unfall-, Haftpflicht-, Invaliden- und Arbeitslosenversicherung; dazu gehören insbesondere Taggelder, Entschädigungen, Teilrenten und an deren Stelle tretende Kapitalleistungen.
 
 <sup>3</sup> Naturalleistungen und Trinkgelder werden in der Regel nach den für die Eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
@@ -1104,7 +1170,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>3</sup> Für Leistungen, die eine Versicherung nicht nach Massgabe des versicherten Verdienstes ausrichtet oder die neben ein allfälliges Erwerbseinkommen treten, beträgt der Steuersatz 9 Prozent.
 
-<sup>4</sup> Der Steuerabzug umfasst die Staats- und Gemeindesteuern. Die Gemeindesteuern berechnen sich nach dem gewogenen Mittel der Gemeindesteuern im Kalenderjahr, das dem Steuerjahr vorausgeht.
+<sup>4</sup> Der Steuerabzug umfasst die Staats- und Gemeindesteuern. Massgebend für die Staatssteuern sind die Steuereinheiten im Kalenderjahr, das dem Steuerjahr vorausgeht. Die Gemeindesteuern berechnen sich nach dem gewogenen Mittel der Gemeindesteuern im Kalenderjahr, das dem Steuerjahr vorausgeht. \*
 
 ###### § 104 Ausgestaltung der Steuertarife
 
@@ -1122,7 +1188,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 ###### § 106 Arbeitnehmerinnen und Arbeitnehmer
 
-<sup>1</sup> Im Ausland wohnhafte Arbeitnehmerinnen und Arbeitnehmer, die hier für kurze Dauer als Grenzgängerinnen, Grenzgänger, Wochenaufenthalterinnen, Wochenaufenthalter oder als leitende Angestellte für eine Arbeitgeberin oder einen Arbeitgeber mit Sitz oder Betriebsstätte im Kanton Luzern erwerbstätig sind, unterliegen für ihr Einkommen aus unselbständiger Erwerbstätigkeit sowie für die an dessen Stelle tretenden Ersatzeinkünfte einem Steuerabzug an der Quelle nach Massgabe der §§ 101–105.
+<sup>1</sup> Im Ausland wohnhafte Arbeitnehmerinnen und Arbeitnehmer, die hier für kurze Dauer, als Grenzgängerinnen, Grenzgänger, Wochenaufenthalterinnen, Wochenaufenthalter oder als leitende Angestellte für eine Arbeitgeberin oder einen Arbeitgeber mit Sitz oder Betriebsstätte im Kanton Luzern erwerbstätig sind, unterliegen für ihr Einkommen aus unselbständiger Erwerbstätigkeit sowie für die an dessen Stelle tretenden Ersatzeinkünfte einem Steuerabzug an der Quelle nach Massgabe der §§ 101–105. \*
 
 ###### § 107 Arbeitnehmerinnen und Arbeitnehmer bei internationalen Transporten
 
@@ -1147,11 +1213,11 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 ###### § 109 Organe juristischer Personen
 
-<sup>1</sup> Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsführung von juristischen Personen mit Sitz oder tatsächlicher Verwaltung im Kanton Luzern sowie von ausländischen Unternehmen, die im Kanton Luzern Betriebsstätten unterhalten, unterliegen für die ihnen ausgerichteten Tantiemen, Sitzungsgelder, festen Entschädigungen und ähnlichen Vergütungen einem Steuerabzug an der Quelle.
+<sup>1</sup> Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsführung von juristischen Personen mit Sitz oder tatsächlicher Verwaltung im Kanton sind für die ihnen ausgerichteten Tantiemen, Sitzungsgelder, festen Entschädigungen, Mitarbeiterbeteiligungen und ähnlichen Vergütungen steuerpflichtig. \*
 
-<sup>2</sup> Als steuerbare Einkünfte gelten die Bruttoeinkünfte, einschliesslich aller Zulagen und Nebenbezüge. Dazu gehören auch die Entschädigungen, die nicht der steuerpflichtigen Person selber, sondern einer Drittperson zufliessen.
+<sup>2</sup> Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsführung von ausländischen Unternehmungen, welche im Kanton Betriebsstätten unterhalten, sind für die ihnen zulasten dieser Betriebsstätten ausgerichteten Tantiemen, Sitzungsgelder, festen Entschädigungen, Mitarbeiterbeteiligungen und ähnlichen Vergütungen steuerpflichtig. \*
 
-<sup>3</sup> Die Steuer beträgt 20 Prozent der steuerbaren Einkünfte.
+<sup>3</sup> Die Steuer beträgt 20 Prozent der steuerbaren Einkünfte. Als steuerbare Einkünfte gelten die Bruttoeinkünfte, einschliesslich aller Zulagen und Nebenbezüge. Dazu gehören auch die Entschädigungen, die nicht der steuerpflichtigen Person selber, sondern einer Drittperson zufliessen. \*
 
 ###### § 110 Hypothekargläubigerinnen und -gläubiger
 
@@ -1174,9 +1240,15 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>4</sup> Bei Kapitalleistungen wird die Steuer nach § 58 berechnet.
 
+###### § 111a \* Empfängerinnen und Empfänger von Mitarbeiterbeteiligungen
+
+<sup>1</sup> Personen, die im Zeitpunkt des Zuflusses von geldwerten Vorteilen aus gesperrten Mitarbeiteroptionen (§ 24b Abs. 3) im Ausland wohnhaft sind, werden für den geldwerten Vorteil anteilsmässig nach § 24d steuerpflichtig.
+
+<sup>2</sup> Die Steuer beträgt 20 Prozent des geldwerten Vorteils.
+
 ###### § 112 Begriffsbestimmung
 
-<sup>1</sup> Als im Ausland wohnhafte Steuerpflichtige nach den §§ 106–111 gelten natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz und juristische Personen ohne Sitz oder tatsächliche Verwaltung in der Schweiz.
+<sup>1</sup> Als im Ausland wohnhafte Steuerpflichtige nach den §§ 106–111a gelten natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz und juristische Personen ohne Sitz oder tatsächliche Verwaltung in der Schweiz. \*
 
 ###### § 113 Abgegoltene Steuer
 
@@ -1190,8 +1262,9 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 - a. bei Fälligkeit von Geldleistungen, ungeachtet allfälliger Einwände oder Lohnpfändungen, die geschuldete Steuer zurückzubehalten und bei andern Leistungen (insbesondere Naturalleistungen und Trinkgeldern) die geschuldete Steuer von der steuerpflichtigen Person einzufordern,
 - b. der steuerpflichtigen Person eine Aufstellung oder eine Bestätigung über die Höhe des Steuerabzugs sowie auf Verlangen einen Lohnausweis auszustellen,
-- c. die Steuern der Dienststelle Steuern des Kantons[^17] abzuliefern, mit ihr darüber abzurechnen und ihr zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren sowie auf Verlangen mündlich oder schriftlich Auskunft zu erteilen,
-- d. Personen, die nach § 122 Absatz 2 der nachträglichen ordentlichen Veranlagung unterliegen, der Dienststelle Steuern des Kantons unaufgefordert zu melden.
+- c. die Steuern der Dienststelle Steuern des Kantons[^18] abzuliefern, mit ihr darüber abzurechnen und ihr zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren sowie auf Verlangen mündlich oder schriftlich Auskunft zu erteilen,
+- d. \* Personen, die nach § 122 Absatz 2 der nachträglichen ordentlichen Veranlagung unterliegen, der Dienststelle Steuern des Kantons unaufgefordert zu melden,
+- e. \* die anteilsmässigen Steuern auf im Ausland ausgeübten Mitarbeiteroptionen zu entrichten; die Arbeitgeberin oder der Arbeitgeber schuldet die anteilsmässige Steuer auch dann, wenn der geldwerte Vorteil von einer ausländischen Konzerngesellschaft ausgerichtet wird.
 
 <sup>2</sup> Der Steuerabzug ist auch dann vorzunehmen, wenn die steuerpflichtige Person in einem andern Kanton der Besteuerung unterliegt.
 
@@ -1307,7 +1380,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>1</sup> Die Dienststelle Steuern des Kantons steht unter der Aufsicht des Finanzdepartementes.
 
-#### 1.5.1.3 Kantonsgericht[^18]
+#### 1.5.1.3 Kantonsgericht[^19]
 
 ###### § 128
 
@@ -1351,7 +1424,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>2</sup> Für Beweiserhebungen und das Beschwerdeverfahren gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes, soweit dieses Gesetz nichts Abweichendes vorschreibt.
 
-<sup>3</sup> Für Aufsichtsbeschwerden gelten die §§ 180 ff. des Verwaltungsrechtspflegegesetzes[^19]. \*
+<sup>3</sup> Für Aufsichtsbeschwerden gelten die §§ 180 ff. des Verwaltungsrechtspflegegesetzes[^20]. \*
 
 #### 1.5.2.2 Amtspflichten
 
@@ -1488,7 +1561,10 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 - c. Verzeichnisse über sämtliche Wertschriften, Forderungen und Schulden,
 - d. Bescheinigungen über Art und Höhe der persönlichen Beiträge an Einrichtungen der beruflichen Vorsorge und für anerkannte Vorsorgeformen, sofern sie nicht im Lohnausweis aufgeführt sind.
 
-<sup>2</sup> Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung die unterzeichneten Jahresrechnungen der Steuerperiode oder, wenn sie nach dem Obligationenrecht nicht zur Führung von Geschäftsbüchern verpflichtet sind, Aufstellungen über Aktiven und Passiven, Einnahmen und Ausgaben sowie Privatentnahmen und Privateinlagen beilegen.
+<sup>2</sup> Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung beilegen: \*
+
+- a. \* die unterzeichneten Jahresrechnungen (Bilanzen, Erfolgsrechnungen) der Steuerperiode oder
+- b. \* bei vereinfachter Buchführung nach Artikel 957 Absatz 2 des Obligationenrechts: Aufstellungen über Einnahmen und Ausgaben, über die Vermögenslage sowie über Privatentnahmen und -einlagen in der Steuerperiode.
 
 <sup>3</sup> Zudem haben Kapitalgesellschaften und Genossenschaften das ihrer Veranlagung zur Gewinnsteuer dienende Eigenkapital am Ende der Steuerperiode oder der Steuerpflicht auszuweisen. Dieses besteht aus dem einbezahlten Grund- oder Stammkapital, den in der Handelsbilanz ausgewiesenen Einlagen, Aufgeldern und Zuschüssen im Sinn von § 27 Absatz 4, den offenen und den aus versteuertem Gewinn gebildeten stillen Reserven sowie aus jenem Teil des Fremdkapitals, dem wirtschaftlich die Bedeutung von Eigenkapital zukommt. \*
 
@@ -1498,7 +1574,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>2</sup> Sie müssen auf Verlangen der Veranlagungsbehörde insbesondere mündlich oder schriftlich Auskunft erteilen, Geschäftsbücher, Belege und weitere Bescheinigungen sowie Urkunden über den Geschäftsverkehr vorlegen.
 
-<sup>3</sup> Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen müssen Urkunden und sonstige Belege, die mit ihrer Tätigkeit in Zusammenhang stehen, während zehn Jahren aufbewahren.
+<sup>3</sup> Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen müssen Urkunden und sonstige Belege, die mit ihrer Tätigkeit in Zusammenhang stehen, während zehn Jahren aufbewahren. Die Art und Weise der Führung und der Aufbewahrung richtet sich nach den Artikeln 957–958 f. des Obligationenrechts. \*
 
 <sup>4</sup> Die Veranlagungsbehörde kann von einer steuerpflichtigen Person mit Wohnsitz oder Sitz im Ausland verlangen, dass sie eine Vertretung in der Schweiz bezeichnet.
 
@@ -1529,7 +1605,8 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 - a. juristische Personen über die den Mitgliedern der Verwaltung und anderer Organe ausgerichteten Leistungen; Stiftungen reichen zusätzlich eine Bescheinigung über die ihren Begünstigten erbrachten Leistungen ein,
 - b. Einrichtungen der beruflichen Vorsorge und der gebundenen Selbstvorsorge über die den Vorsorgenehmerinnen und -nehmern oder den Begünstigten erbrachten Leistungen,
-- c. einfache Gesellschaften und Personengesellschaften über alle Verhältnisse, die für die Veranlagung der Teilhaberinnen und Teilhaber von Bedeutung sind, insbesondere über ihren Anteil an Einkommen und Vermögen der Gesellschaft.
+- c. \* einfache Gesellschaften und Personengesellschaften über alle Verhältnisse, die für die Veranlagung der Teilhaberinnen und Teilhaber von Bedeutung sind, insbesondere über ihren Anteil an Einkommen und Vermögen der Gesellschaft,
+- d. \* Arbeitgeberinnen und Arbeitgeber, die ihren Angestellten Mitarbeiterbeteiligungen einräumen, über alle für deren Veranlagung notwendigen Angaben.
 
 <sup>2</sup> Handelt es sich in den Fällen nach Absatz 1b um Kapitalleistungen, hat die Meldung an die Dienststelle Steuern des Kantons spätestens 30 Tage vor der Auszahlung zu erfolgen.
 
@@ -1619,7 +1696,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>1</sup> ... \*
 
-<sup>2</sup> Die Einwohnergemeinde oder die Dienststelle Steuern des Kantons kann bis spätestens zwei Jahre nach Ablauf der Veranlagungsperiode bei der zuständigen Veranlagungsbehörde gegen zu niedrige Veranlagungen Einsprache erheben.
+<sup>2</sup> Die Einwohnergemeinde oder die Dienststelle Steuern des Kantons kann gegen Veranlagungen bis spätestens 60 Tage nach Eröffnung an die steuerpflichtige Person bei der zuständigen Veranlagungsbehörde Einsprache erheben. \*
 
 ###### § 162 Verfahren
 
@@ -1641,7 +1718,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>1</sup> Gegen den Einspracheentscheid kann die steuerpflichtige Person Verwaltungsgerichtsbeschwerde erheben.
 
-<sup>2</sup> Das Beschwerderecht steht auch der Dienststelle Steuern des Kantons zu, wenn sie zuvor gestützt auf § 161 Einsprache erhoben hat.
+<sup>2</sup> Das Beschwerderecht steht auch der Einwohnergemeinde oder der Dienststelle Steuern des Kantons zu, wenn sie zuvor gestützt auf § 161 Absatz 2 Einsprache erhoben hat. \*
 
 <sup>3</sup> Die Beschwerdefrist beträgt 30 Tage seit Zustellung des Einspracheentscheids.
 
@@ -1786,13 +1863,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>1</sup> Die Steuerausscheidung ist von der für die ordentliche Veranlagung zuständigen Behörde vorzunehmen.
 
-###### § 181 Entscheid
-
-<sup>1</sup> Der Entscheid über die Steuerausscheidung enthält die Berechnung der im Kanton Luzern steuerbaren Einkommens- und Vermögensteile bzw. Gewinn- und Kapitalanteile.
-
-<sup>2</sup> Er ist der steuerpflichtigen Person, den am Steuerrechtsverhältnis beteiligten Einwohnergemeinden und der Dienststelle Steuern des Kantons zuzustellen.
-
-<sup>3</sup> Gegen den Entscheid stehen der steuerpflichtigen Person, den am Steuerrechtsverhältnis beteiligten Einwohnergemeinden und der Dienststelle Steuern des Kantons das Einsprache- und das Beschwerderecht zu.
+###### § 181 \* …
 
 ### 1.5.8 Inventar
 
@@ -1954,7 +2025,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>2</sup> Hat die zahlungspflichtige Person keinen Wohnsitz in der Schweiz oder sind ihr gehörende Vermögenswerte mit Arrest belegt, kann die Betreibung ohne vorherige Mahnung eingeleitet werden.
 
-<sup>3</sup> Rechtskräftige Verfügungen und Entscheide der Steuerbehörden und des Kantonsgerichtes sind vollstreckbaren gerichtlichen Urteilen im Sinn von Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs[^20] gleichgestellt.
+<sup>3</sup> Rechtskräftige Verfügungen und Entscheide der Steuerbehörden und des Kantonsgerichtes sind vollstreckbaren gerichtlichen Urteilen im Sinn von Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs[^21] gleichgestellt.
 
 <sup>4</sup> Eine Eingabe der Steuerforderung in öffentliche Inventare und auf Rechnungsrufe ist nicht erforderlich.
 
@@ -1973,6 +2044,8 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 <sup>1</sup> Steuerpflichtigen, für die infolge einer Notlage die Bezahlung der Steuern, Bussen, Zinsen und Kosten eine grosse Härte bedeuten würde, können die geschuldeten Beträge ganz oder teilweise erlassen werden.
 
 <sup>2</sup> Soweit eine Notlage, die zu einem vollständigen Erlass berechtigt, schon bei der Veranlagung offensichtlich gegeben ist, kann sie im Veranlagungsverfahren berücksichtigt werden.
+
+<sup>3</sup> Soweit dieses Gesetz nichts Abweichendes regelt, sind für den Erlass die Artikel 167–167e des Bundesgesetzes über die direkte Bundessteuer[^22] sinngemäss anzuwenden. \*
 
 ###### § 201 Verfahren
 
@@ -2012,13 +2085,13 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 ###### § 204 Arrest
 
-<sup>1</sup> Die Sicherstellungsverfügung gilt als Arrestbefehl nach Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs[^21]. Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
+<sup>1</sup> Die Sicherstellungsverfügung gilt als Arrestbefehl nach Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs[^23]. Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
 
 <sup>2</sup> Die Einsprache gegen den Arrestbefehl nach Artikel 278 des Bundesgesetzes über Schuldbetreibung und Konkurs ist nicht zulässig.
 
 ###### § 205 Löschung im Handelsregister
 
-<sup>1</sup> Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn die Dienststelle Steuern des Kantons der Dienststelle Handelsregister und Staatsarchiv[^22] angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind. \*
+<sup>1</sup> Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn die Dienststelle Steuern des Kantons der Dienststelle Handelsregister und Staatsarchiv[^24] angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind. \*
 
 ###### § 206 Gesetzliches Grundpfandrecht
 
@@ -2070,9 +2143,9 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 
 ###### § 210
 
-<sup>1</sup> Die Strafverfolgung verjährt zwei Jahre nach dem rechtskräftigen Abschluss des Verfahrens, in dem die Verfahrenspflichten verletzt wurden.
+<sup>1</sup> Die Strafverfolgung verjährt drei Jahre nach dem rechtskräftigen Abschluss des Verfahrens, in dem die Verfahrenspflichten verletzt wurden. \*
 
-<sup>2</sup> Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber der steuerpflichtigen Person oder gegenüber einer der in § 213 genannten Personen unterbrochen. Sie kann aber insgesamt nicht um mehr als die Hälfte ihrer ursprünglichen Dauer hinausgeschoben werden.
+<sup>2</sup> Die Verjährung tritt nicht mehr ein, wenn die zuständige Behörde vor Ablauf der Verjährungsfrist eine Verfügung erlassen hat. \*
 
 <sup>3</sup> Die Behörde, welche die Staatssteuer erhebt, bezieht auch die Bussen. Diese fallen zu gleichen Teilen an den Staat und die Einwohnergemeinde.
 
@@ -2156,7 +2229,7 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 <sup>2</sup> Die straflose Selbstanzeige kann auch eingereicht werden:
 
 - a. nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz,
-- b. nach einer Umwandlung nach den Artikeln 53–68 des Fusionsgesetzes vom 3. Oktober 2003 (FusG)[^23] durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen,
+- b. nach einer Umwandlung nach den Artikeln 53–68 des Fusionsgesetzes vom 3. Oktober 2003 (FusG)[^25] durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen,
 - c. nach einer Absorption (Art. 3 Abs. 1a FusG) oder Abspaltung (Art. 29 Unterabs. b FusG) durch die weiterbestehende juristische Person für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
 
 <sup>3</sup> Die straflose Selbstanzeige muss von den Organen oder Vertretungen der juristischen Person eingereicht werden. Von einer Strafverfolgung gegen diese Organe oder Vertretungen wird abgesehen und ihre Solidarhaftung entfällt.
@@ -2213,9 +2286,9 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 
 <sup>1</sup> Die Strafverfolgung wegen vollendeter Steuerhinterziehung verjährt zehn Jahre nach dem Ablauf der Steuerperiode, für welche die steuerpflichtige Person nicht oder unvollständig veranlagt wurde oder der Steuerabzug an der Quelle nicht gesetzmässig erfolgte, oder zehn Jahre nach Ablauf des Kalenderjahres, in dem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt wurde oder Nachlasswerte im Inventarverfahren verheimlicht oder beiseite geschafft wurden.
 
-<sup>2</sup> Die Strafverfolgung wegen versuchter Steuerhinterziehung verjährt vier Jahre nach dem rechtskräftigen Abschluss des Verfahrens, in dem die versuchte Steuerhinterziehung begangen wurde.
+<sup>2</sup> Die Strafverfolgung wegen versuchter Steuerhinterziehung verjährt sechs Jahre nach dem rechtskräftigen Abschluss des Verfahrens, in dem versucht wurde, die Steuern zu hinterziehen. \*
 
-<sup>3</sup> Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber der steuerpflichtigen Person oder gegenüber einer der in § 213 genannten Personen unterbrochen. Die Unterbrechung wirkt sowohl gegenüber der steuerpflichtigen Person wie gegenüber diesen andern Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist von neuem zu laufen; sie kann aber insgesamt nicht um mehr als die Hälfte ihrer ursprünglichen Dauer verlängert werden.
+<sup>3</sup> Die Verjährung tritt nicht mehr ein, wenn die zuständige Behörde vor Ablauf der Verjährungsfrist eine Verfügung erlassen hat. \*
 
 #### 1.7.2.5 Bezug
 
@@ -2229,7 +2302,7 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 
 ###### § 225 Steuerbetrug
 
-<sup>1</sup> Wer zum Zweck der Steuerhinterziehung vorsätzlich gefälschte, verfälschte oder inhaltlich unwahre Urkunden zur Täuschung gebraucht, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft. \*
+<sup>1</sup> Wer zum Zweck der Steuerhinterziehung gefälschte, verfälschte oder inhaltlich unwahre Urkunden zur Täuschung gebraucht oder als zum Steuerabzug an der Quelle verpflichtete Person abgezogene Steuern zu ihrem oder einer anderen Person Nutzen verwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. Eine bedingte Strafe kann mit einer Busse bis zu 10 000 Franken verbunden werden. \*
 
 <sup>2</sup> Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 
@@ -2237,7 +2310,7 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 
 ###### § 226 Veruntreuung von Quellensteuern
 
-<sup>1</sup> Wer als zum Steuerabzug an der Quelle verpflichtete Person vorsätzlich abgezogene Steuern zu ihrem oder zum Nutzen einer andern Person verwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft. \*
+<sup>1</sup> Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene Steuern zu eigenem oder zu einer anderen Person Nutzen verwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. Eine bedingte Strafe kann mit einer Busse bis zu 10 000 Franken verbunden werden. \*
 
 <sup>2</sup> Werden Quellensteuern im Geschäftsbereich einer juristischen Person, eines Personenunternehmens oder einer Körperschaft oder Anstalt des öffentlichen Rechts veruntreut, ist Absatz 1 dieser Bestimmung auf die Personen anwendbar, die für sie gehandelt haben oder hätten handeln sollen.
 
@@ -2249,15 +2322,15 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 
 ###### § 228 Verfahren
 
-<sup>1</sup> Das Verfahren richtet sich nach der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^24]. \*
+<sup>1</sup> Das Verfahren richtet sich nach der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^26]. \*
 
 <sup>2</sup> Entscheide der letzten kantonalen Instanz unterliegen der Beschwerde in Strafsachen an das Bundesgericht. \*
 
 ###### § 229 Verjährung der Strafverfolgung
 
-<sup>1</sup> Die Strafverfolgung der Steuervergehen verjährt nach Ablauf von zehn Jahren, seitdem der Täter oder die Täterin die letzte strafbare Tätigkeit ausgeführt hat.
+<sup>1</sup> Die Strafverfolgung der Steuervergehen verjährt nach Ablauf von 15 Jahren, seit der Täter oder die Täterin die letzte strafbare Tätigkeit ausgeführt hat. \*
 
-<sup>2</sup> Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Täter oder der Täterin, dem Anstifter oder der Anstifterin sowie dem Gehilfen oder der Gehilfin unterbrochen. Die Unterbrechung wirkt gegenüber jeder dieser Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie kann aber insgesamt nicht um mehr als fünf Jahre hinausgeschoben werden.
+<sup>2</sup> Die Verjährung tritt nicht mehr ein, wenn vor Ablauf der Verjährungsfrist ein erstinstanzliches Urteil ergangen ist. \*
 
 # 2 Personalsteuer
 
@@ -2313,7 +2386,7 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 
 <sup>1</sup> Die Einwohnergemeinden und die staatlich anerkannten Kirchgemeinden erheben zur Deckung ihrer Ausgaben die in § 1 genannten Steuern. \*
 
-<sup>2</sup> Die Stimmberechtigten der Gemeinden setzen jährlich im Anschluss an die Genehmigung des Voranschlags die zu beziehenden Gemeindesteuern in gleichen Einheiten oder Bruchteilen von Einheiten für Vermögen und Einkommen, Gewinn und Kapital fest.
+<sup>2</sup> Die Stimmberechtigten der Gemeinden setzen jährlich mit dem Budget die zu beziehenden Gemeindesteuern in gleichen Einheiten oder Bruchteilen von Einheiten für Vermögen und Einkommen, Gewinn und Kapital fest. \*
 
 ###### § 237 Zuständigkeit
 
@@ -2331,7 +2404,7 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 
 <sup>1</sup> Ist eine Person in mehreren Gemeinden steuerpflichtig, hat unter diesen eine Steuerausscheidung zu erfolgen. Der Regierungsrat erlässt die entsprechenden Bestimmungen.
 
-<sup>2</sup> Gegen den Entscheid über die Steuerausscheidung steht der steuerpflichtigen Person sowie den am Steuerrechtsverhältnis beteiligten Einwohnergemeinden das Einspracherecht zu. Die Einsprachefrist beträgt 30 Tage.
+<sup>2</sup> … \*
 
 ###### § 240 Kirchensteuer
 
@@ -2385,26 +2458,26 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Steuergesetz vom 27. Mai 1946[^25],
-- b. Gesetz betreffend die Besteuerung der Stifte und Klöster vom 16. Mai 1928[^26].
+- a. Steuergesetz vom 27. Mai 1946[^27],
+- b. Gesetz betreffend die Besteuerung der Stifte und Klöster vom 16. Mai 1928[^28].
 
 ###### § 249 Änderung von Erlassen
 
-<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^27] geändert:
+<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^29] geändert:
 
-- a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern, vom 21. März 1911[^28],
-- b. Übertretungsstrafgesetz vom 14. September 1976[^29],
-- c. Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908[^30],
-- d. Gesetz über die Handänderungssteuer vom 28. Juni 1983[^31],
-- e. Gesetz über die Grundstückgewinnsteuer vom 31. Oktober 1961[^32],
-- f. Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven vom 13. September 1988[^33],
-- g. Gesetz über den direkten Finanzausgleich vom 22. Juni 1987[^34],
-- h. Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz) vom 30. Januar 1996[^35],
-- i. Gesetz über den Feuerschutz vom 5. November 1957[^36],
-- k. Energiegesetz vom 7. März 1989[^37],
-- l. Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995[^38],
-- m. Gesetz über die Familienzulagen vom 10. März 1981[^39],
-- n. Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsgesetz) vom 27. Juni 1961[^40].
+- a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern, vom 21. März 1911[^30],
+- b. Übertretungsstrafgesetz vom 14. September 1976[^31],
+- c. Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908[^32],
+- d. Gesetz über die Handänderungssteuer vom 28. Juni 1983[^33],
+- e. Gesetz über die Grundstückgewinnsteuer vom 31. Oktober 1961[^34],
+- f. Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven vom 13. September 1988[^35],
+- g. Gesetz über den direkten Finanzausgleich vom 22. Juni 1987[^36],
+- h. Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz) vom 30. Januar 1996[^37],
+- i. Gesetz über den Feuerschutz vom 5. November 1957[^38],
+- k. Energiegesetz vom 7. März 1989[^39],
+- l. Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995[^40],
+- m. Gesetz über die Familienzulagen vom 10. März 1981[^41],
+- n. Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsgesetz) vom 27. Juni 1961[^42].
 
 ## 4.3 Übergangsbestimmungen
 
@@ -2462,6 +2535,10 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 
 <sup>1</sup> Auf Erbgängen, die vor Inkrafttreten des Bundesgesetzes über die Vereinfachung der Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige vom 20. März 2008 eröffnet wurden, sind die Bestimmungen über die Nachsteuern nach bisherigem Recht anwendbar.
 
+###### § 258b \* Anpassung des Steuerstrafrechts an die Allgemeinen Bestimmungen des StGB
+
+<sup>1</sup> Für die Beurteilung von Straftaten, die in Steuerperioden vor Inkrafttreten des Bundesgesetzes über eine Anpassung des DBG und des StHG an die Allgemeinen Bestimmungen des StGB vom 26. September 2014[^43] begangen wurden, ist das neue Recht anwendbar, sofern dieses milder ist als das in jenen Steuerperioden geltende Recht.
+
 ### 4.3.7 Kapitalgewinne von Beteiligungsgesellschaften
 
 ###### § 259
@@ -2473,6 +2550,12 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 <sup>3</sup> Überträgt eine Kapitalgesellschaft oder Genossenschaft eine Beteiligung von mindestens 20 Prozent am Grund- oder Stammkapital anderer Gesellschaften, welche vor dem 1. Januar 1997 in ihrem Besitz war, auf eine ausländische Konzerngesellschaft, wird die Differenz zwischen dem Gewinnsteuerwert und dem Verkehrswert der Beteiligung zum steuerbaren Reingewinn gerechnet. In diesem Fall gehören die betreffenden Beteiligungen weiterhin zum Bestand der vor dem 1. Januar 1997 gehaltenen Beteiligung. Gleichzeitig ist die Kapitalgesellschaft oder Genossenschaft berechtigt, in der Höhe dieser Differenz eine unbesteuerte Reserve zu bilden. Diese Reserve ist steuerlich wirksam aufzulösen, wenn die übertragene Beteiligung an einen konzernfremden Dritten veräussert wird, wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird. Die Kapitalgesellschaft oder Genossenschaft hat jeder Steuererklärung ein Verzeichnis der Beteiligungen beizulegen, für die eine unbesteuerte Reserve im Sinn dieser Bestimmung besteht. Am 31. Dezember 2006 wird die unbesteuerte Reserve steuerneutral aufgelöst.
 
 <sup>4</sup> Sofern das Geschäftsjahr nach dem Inkrafttreten dieses Gesetzes endet, wird die Gewinnsteuer für dieses Geschäftsjahr nach neuem Recht festgesetzt.
+
+### 4.3.8 Besteuerung nach dem Aufwand \*
+
+###### § 259a \*
+
+<sup>1</sup> Für natürliche Personen, die im Zeitpunkt des Inkrafttretens des Bundesgesetzes über die Besteuerung nach dem Aufwand vom 28. September 2012[^44] nach dem Aufwand besteuert wurden, gilt während fünf Jahren weiterhin § 21 Absätze 1, 2 und 6 des bisherigen Rechts.
 
 ## 4.4 Direkte Bundessteuer
 
@@ -2494,7 +2577,7 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 
 ###### § 263
 
-<sup>1</sup> Das Gesetz tritt am 1. Januar 2001 in Kraft. Es unterliegt dem fakultativen Referendum[^41].
+<sup>1</sup> Das Gesetz tritt am 1. Januar 2001 in Kraft. Es unterliegt dem fakultativen Referendum[^45].
 
 K 1999 3078 | G 2000 1
 
@@ -2509,17 +2592,35 @@ K 1999 3078 | G 2000 1
 | § 2 Abs. 3 | 11.09.2017 | 01.12.2017 | geändert | G 2017-101 |
 | § 7 Abs. 1 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | § 7 Abs. 3 | 19.03.2007 | 01.01.2008 | eingefügt | G 2007 108 |
+| § 10 Abs. 1, b. | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
 | § 16 | 11.09.2006 | 01.01.2007 | Titel geändert | G 2007 9 |
 | § 16 Abs. 2 | 13.12.2011 | 01.01.2013 | geändert | G 2012 45 |
 | § 16 Abs. 3 | 11.09.2006 | 01.01.2007 | geändert | G 2007 9 |
 | § 18 | 09.03.2009 | 01.01.2010 | Titel geändert | G 2009 321 |
 | § 18 Abs. 3 | 09.03.2009 | 01.01.2010 | eingefügt | G 2009 321 |
 | § 19 Abs. 3 | 11.09.2006 | 01.01.2007 | eingefügt | G 2007 9 |
+| § 21 Abs. 1 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 21 Abs. 1, a. | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
+| § 21 Abs. 1, b. | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
+| § 21 Abs. 1, c. | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
+| § 21 Abs. 2 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
 | § 21 Abs. 3 | 07.11.2011 | 01.01.2013 | geändert | G 2012 117 |
+| § 21 Abs. 3 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 21 Abs. 3, a. | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
+| § 21 Abs. 3, b. | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
+| § 21 Abs. 3, c. | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
 | § 21 Abs. 4 | 07.11.2011 | 01.01.2013 | geändert | G 2012 117 |
 | § 21 Abs. 5 | 07.11.2011 | 01.01.2013 | eingefügt | G 2012 117 |
 | § 21 Abs. 6 | 07.11.2011 | 01.01.2013 | eingefügt | G 2012 117 |
+| § 21 Abs. 6 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 21 Abs. 7 | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
 | § 22 Abs. 1 | 09.03.2009 | 01.01.2010 | geändert | G 2009 321 |
+| § 24 Abs. 1 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 24 Abs. 3 | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
+| § 24a | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
+| § 24b | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
+| § 24c | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
+| § 24d | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
 | § 25 Abs. 2 | 09.03.2009 | 01.01.2009 | geändert | G 2009 321 |
 | § 25a | 09.03.2009 | 01.01.2011 | eingefügt | G 2009 321 |
 | § 25b | 09.03.2009 | 01.01.2009 | eingefügt | G 2009 321 |
@@ -2528,9 +2629,20 @@ K 1999 3078 | G 2000 1
 | § 27 Abs. 1, c. | 09.03.2009 | 01.01.2009 | geändert | G 2009 321 |
 | § 27 Abs. 1, e. | 09.03.2009 | 01.01.2010 | geändert | G 2009 321 |
 | § 27 Abs. 3 | 09.03.2009 | 01.01.2009 | eingefügt | G 2009 321 |
+| § 27 Abs. 3 | 12.12.2016 | 01.01.2018 | geändert | G 2017-032 |
 | § 27 Abs. 4 | 09.03.2009 | 01.01.2011 | eingefügt | G 2009 321 |
 | § 27a | 09.03.2009 | 01.01.2010 | eingefügt | G 2009 321 |
+| § 31 Abs. 1, k. | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 31 Abs. 1, l. | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
+| § 31 Abs. 1, m. | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
+| § 33 Abs. 1, a. | 12.12.2016 | 01.01.2018 | geändert | G 2017-030 |
+| § 33 Abs. 1, c. | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 33 Abs. 1, d. | 12.12.2016 | 01.01.2018 | aufgehoben | G 2017-035 |
+| § 33 Abs. 2 | 12.12.2016 | 01.01.2018 | geändert | G 2017-030 |
+| § 34 Abs. 2, d. | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 34 Abs. 2, e. | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
 | § 34 Abs. 3 | 11.09.2006 | 01.01.2007 | eingefügt | G 2007 9 |
+| § 35 Abs. 1 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
 | § 37 Abs. 1 | 09.03.2009 | 01.01.2011 | geändert | G 2009 321 |
 | § 39 Abs. 2 | 09.03.2009 | 01.01.2010 | geändert | G 2009 321 |
 | § 40 Abs. 1, a. | 09.03.2009 | 01.01.2010 | geändert | G 2009 321 |
@@ -2538,13 +2650,27 @@ K 1999 3078 | G 2000 1
 | § 40 Abs. 1, g. | 09.03.2009 | 01.01.2010 | geändert | G 2009 321 |
 | § 40 Abs. 1, h. | 13.09.2004 | 01.01.2005 | geändert | G 2004 513 |
 | § 40 Abs. 1, i. | 11.09.2006 | 01.01.2007 | geändert | G 2007 9 |
+| § 40 Abs. 1, i. | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
 | § 40 Abs. 1, k. | 09.03.2009 | 01.01.2010 | geändert | G 2009 321 |
+| § 40 Abs. 1, k. | 12.12.2016 | 01.01.2018 | geändert | G 2017-031 |
+| § 40 Abs. 1, k. | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 40 Abs. 1, k., 1. | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
+| § 40 Abs. 1, k., 2. | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
+| § 40 Abs. 1, k., 3. | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
+| § 40 Abs. 1, l. | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-031 |
+| § 40 Abs. 1, m. | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
 | § 40 Abs. 2 | 09.03.2009 | 01.01.2011 | geändert | G 2009 321 |
+| § 40 Abs. 3 | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
+| § 41 Abs. 1, b. | 12.12.2016 | 01.01.2018 | aufgehoben | G 2017-035 |
 | § 42 Abs. 1 | 09.03.2009 | 01.01.2011 | geändert | G 2009 321 |
 | § 42 Abs. 1, a. | 13.12.2011 | 01.01.2013 | geändert | G 2012 45 |
+| § 42 Abs. 1, b. | 12.12.2016 | 01.01.2018 | geändert | G 2017-031 |
+| § 42 Abs. 1, c. | 12.12.2016 | 01.01.2018 | geändert | G 2017-031 |
 | § 42 Abs. 2 | 11.09.2006 | 01.01.2008 | geändert | G 2007 9 |
+| § 42 Abs. 2 | 12.12.2016 | 01.01.2018 | geändert | G 2017-031 |
 | § 43 Abs. 3 | 09.03.2009 | 01.01.2010 | geändert | G 2009 321 |
 | § 45 | 09.03.2009 | 01.01.2011 | geändert | G 2009 321 |
+| § 48a | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
 | § 49 | 11.09.2006 | 01.01.2007 | aufgehoben | G 2007 9 |
 | § 52 Abs. 1, c. | 11.09.2006 | 01.01.2008 | geändert | G 2007 9 |
 | § 57 Abs. 1 | 09.03.2009 | 01.01.2011 | geändert | G 2009 321 |
@@ -2562,12 +2688,16 @@ K 1999 3078 | G 2000 1
 | § 65 Abs. 2 | 11.09.2006 | 01.01.2008 | geändert | G 2007 9 |
 | § 70 Abs. 1, c. | 28.04.2008 | 01.08.2008 | geändert | G 2008 294 |
 | § 70 Abs. 1, k. | 09.03.2009 | 01.01.2010 | geändert | G 2009 321 |
+| § 70 Abs. 1, l. | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
 | § 70 Abs. 1, n. | 09.03.2009 | 01.01.2010 | eingefügt | G 2009 321 |
 | § 70 Abs. 2 | 28.04.2008 | 01.08.2008 | geändert | G 2008 294 |
 | § 70 Abs. 3 | 28.04.2008 | 01.08.2008 | geändert | G 2008 294 |
 | § 73 Abs. 1, c. | 11.09.2006 | 01.01.2006 | geändert | G 2007 9 |
+| § 73 Abs. 1, c. | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 73 Abs. 1, d. | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
 | § 73 Abs. 3 | 11.09.2006 | 01.01.2007 | eingefügt | G 2007 9 |
 | § 75 | 13.09.2004 | 01.01.2005 | geändert | G 2004 513 |
+| § 76 Abs. 1 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
 | § 76 Abs. 4 | 09.03.2009 | 01.01.2009 | geändert | G 2009 321 |
 | § 78 Abs. 1 | 09.03.2009 | 01.01.2011 | geändert | G 2009 321 |
 | § 78 Abs. 4 | 09.03.2009 | 01.01.2011 | geändert | G 2009 321 |
@@ -2577,32 +2707,56 @@ K 1999 3078 | G 2000 1
 | § 82 Abs. 1 | 09.03.2009 | 01.01.2011 | geändert | G 2009 321 |
 | § 83 Abs. 2, b. | 09.03.2009 | 01.01.2011 | geändert | G 2009 321 |
 | § 87 Abs. 1 | 09.03.2009 | 01.01.2012 | geändert | G 2009 321 |
+| § 87 Abs. 2 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 87a | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
 | § 88 | 09.03.2009 | 01.01.2012 | geändert | G 2009 321 |
 | § 92 Abs. 1, b. | 09.03.2009 | 01.01.2010 | geändert | G 2009 321 |
 | § 92 Abs. 3 | 11.09.2006 | 01.01.2007 | aufgehoben | G 2007 9 |
 | § 93 Abs. 1 | 11.09.2006 | 01.01.2010 | geändert | G 2007 9 |
 | § 93 Abs. 2 | 09.03.2009 | 01.01.2010 | geändert | G 2009 321 |
+| § 93 Abs. 3 | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
 | § 94 | 13.09.2004 | 01.01.2005 | geändert | G 2004 513 |
 | § 95 Abs. 1 | 09.03.2009 | 01.01.2011 | geändert | G 2009 321 |
+| § 95 Abs. 3 | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-029 |
+| § 95 Abs. 4 | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-029 |
 | § 100 | 09.03.2009 | 01.01.2011 | geändert | G 2009 321 |
 | § 101 Abs. 1 | 14.09.2009 | 01.01.2010 | geändert | G 2009 349 |
+| § 102 Abs. 2, a. | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 103 Abs. 4 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 106 Abs. 1 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 109 Abs. 1 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 109 Abs. 2 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 109 Abs. 3 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
 | § 110 Abs. 3 | 09.03.2009 | 01.01.2009 | geändert | G 2009 321 |
+| § 111a | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
+| § 112 Abs. 1 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 114 Abs. 1, d. | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 114 Abs. 1, e. | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
 | § 124 Abs. 2 | 25.01.2010 | 01.01.2013 | geändert | G 2010 57 |
 | § 125 | 25.01.2010 | 01.01.2013 | geändert | G 2010 57 |
 | § 132 Abs. 3 | 16.06.2008 | 01.01.2009 | geändert | G 2008 333 |
+| § 146 Abs. 2 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 146 Abs. 2, a. | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
+| § 146 Abs. 2, b. | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
 | § 146 Abs. 3 | 09.03.2009 | 01.01.2011 | eingefügt | G 2009 321 |
+| § 147 Abs. 3 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 150 Abs. 1, c. | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 150 Abs. 1, d. | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
 | § 150 Abs. 4 | 09.03.2009 | 01.01.2010 | geändert | G 2009 321 |
 | § 150 Abs. 5 | 01.12.2014 | 01.01.2016 | geändert | G 2015 63 |
 | § 160 Abs. 2 | 09.03.2009 | 01.01.2011 | aufgehoben | G 2009 321 |
 | § 160 Abs. 3 | 09.03.2009 | 01.01.2011 | aufgehoben | G 2009 321 |
 | § 161 | 09.03.2009 | 01.01.2011 | Titel geändert | G 2009 321 |
 | § 161 Abs. 1 | 09.03.2009 | 01.01.2011 | aufgehoben | G 2009 321 |
+| § 161 Abs. 2 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 164 Abs. 2 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
 | § 165 Abs. 3 | 11.09.2006 | 01.01.2009 | geändert | G 2007 9 |
 | Titel 1.5.5.2 | 11.09.2006 | 01.01.2007 | geändert | G 2007 9 |
 | § 167 Abs. 1 | 11.09.2006 | 01.01.2007 | geändert | G 2007 9 |
 | § 174 | 09.03.2009 | 01.01.2010 | Titel geändert | G 2009 321 |
 | § 176 Abs. 1 | 09.03.2009 | 01.01.2010 | geändert | G 2009 321 |
 | § 178a | 09.03.2009 | 01.01.2010 | eingefügt | G 2009 321 |
+| § 181 | 12.12.2016 | 01.01.2018 | aufgehoben | G 2017-035 |
 | § 184 Abs. 3 | 13.12.2011 | 01.01.2013 | geändert | G 2012 45 |
 | § 186 Abs. 4 | 13.12.2011 | 01.01.2013 | geändert | G 2012 45 |
 | § 189 Abs. 1 | 25.01.2010 | 01.01.2013 | geändert | G 2010 57 |
@@ -2610,9 +2764,12 @@ K 1999 3078 | G 2000 1
 | § 189 Abs. 3 | 25.01.2010 | 01.01.2013 | eingefügt | G 2010 57 |
 | § 191 Abs. 1 | 11.09.2006 | 01.01.2007 | geändert | G 2007 9 |
 | § 196 Abs. 3 | 11.09.2006 | 01.01.2007 | geändert | G 2007 9 |
+| § 200 Abs. 3 | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
 | § 201 Abs. 5 | 11.09.2006 | 01.01.2009 | geändert | G 2007 9 |
 | § 205 Abs. 1 | 14.03.2017 | 01.04.2017 | geändert | G 2017-049 |
 | § 209 Abs. 4 | 11.09.2006 | 01.01.2007 | geändert | G 2007 9 |
+| § 210 Abs. 1 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 210 Abs. 2 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
 | § 211 Abs. 3 | 09.03.2009 | 01.01.2010 | geändert | G 2009 321 |
 | § 211 Abs. 4 | 09.03.2009 | 01.01.2010 | geändert | G 2009 321 |
 | § 211 Abs. 5 | 09.03.2009 | 01.01.2010 | eingefügt | G 2009 321 |
@@ -2625,16 +2782,24 @@ K 1999 3078 | G 2000 1
 | § 219 Abs. 2 | 09.03.2009 | 01.01.2010 | geändert | G 2009 321 |
 | § 220 Abs. 2 | 09.03.2009 | 01.01.2010 | geändert | G 2009 321 |
 | § 222 Abs. 3 | 11.09.2006 | 01.01.2007 | geändert | G 2007 9 |
+| § 223 Abs. 2 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 223 Abs. 3 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
 | § 225 Abs. 1 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
+| § 225 Abs. 1 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
 | § 225 Abs. 3 | 09.03.2009 | 01.01.2010 | eingefügt | G 2009 321 |
 | § 226 Abs. 1 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
+| § 226 Abs. 1 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
 | § 226 Abs. 3 | 09.03.2009 | 01.01.2010 | eingefügt | G 2009 321 |
 | § 228 Abs. 1 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
 | § 228 Abs. 2 | 11.09.2006 | 01.01.2007 | geändert | G 2007 9 |
+| § 229 Abs. 1 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
+| § 229 Abs. 2 | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
 | § 232 Abs. 2 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
 | § 235 Abs. 2 | 25.01.2010 | 01.01.2013 | aufgehoben | G 2010 57 |
 | § 236 Abs. 1 | 28.04.2008 | 01.08.2008 | geändert | G 2008 294 |
+| § 236 Abs. 2 | 20.06.2016 | 01.01.2018 | geändert | G 2016 173 |
 | § 237 Abs. 2 | 11.09.2006 | 01.01.2007 | geändert | G 2007 9 |
+| § 239 Abs. 2 | 12.12.2016 | 01.01.2018 | aufgehoben | G 2017-035 |
 | Titel 3.3 | 09.02.2014 | 09.02.2014 | aufgehoben | G 2014 38 |
 | Titel 3.3.1 | 09.02.2014 | 09.02.2014 | aufgehoben | G 2014 38 |
 | § 241 | 09.02.2014 | 09.02.2014 | aufgehoben | G 2014 38 |
@@ -2657,6 +2822,9 @@ K 1999 3078 | G 2000 1
 | § 257 | 11.09.2006 | 01.01.2007 | aufgehoben | G 2007 9 |
 | § 258 Abs. 3 | 11.09.2006 | 01.01.2007 | eingefügt | G 2007 9 |
 | § 258a | 09.03.2009 | 01.01.2010 | eingefügt | G 2009 321 |
+| § 258b | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
+| Titel 4.3.8 | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
+| § 259a | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
 | Titel 4.5 | 11.09.2006 | 01.01.2007 | aufgehoben | G 2007 9 |
 | § 261 | 11.09.2006 | 01.01.2007 | aufgehoben | G 2007 9 |
 | Titel 4.6 | 11.09.2006 | 01.01.2007 | aufgehoben | G 2007 9 |
@@ -2823,6 +2991,91 @@ K 1999 3078 | G 2000 1
 | 01.12.2014 | 01.01.2016 | § 60 Abs. 3 | aufgehoben | G 2015 60 |
 | 01.12.2014 | 01.01.2016 | § 61 | geändert | G 2015 61 |
 | 01.12.2014 | 01.01.2016 | § 150 Abs. 5 | geändert | G 2015 63 |
+| 20.06.2016 | 01.01.2018 | § 236 Abs. 2 | geändert | G 2016 173 |
+| 12.12.2016 | 01.01.2018 | § 10 Abs. 1, b. | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 21 Abs. 1 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 21 Abs. 1, a. | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 21 Abs. 1, b. | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 21 Abs. 1, c. | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 21 Abs. 2 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 21 Abs. 3 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 21 Abs. 3, a. | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 21 Abs. 3, b. | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 21 Abs. 3, c. | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 21 Abs. 6 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 21 Abs. 7 | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 24 Abs. 1 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 24 Abs. 3 | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 24a | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 24b | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 24c | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 24d | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 27 Abs. 3 | geändert | G 2017-032 |
+| 12.12.2016 | 01.01.2018 | § 31 Abs. 1, k. | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 31 Abs. 1, l. | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 31 Abs. 1, m. | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 33 Abs. 1, a. | geändert | G 2017-030 |
+| 12.12.2016 | 01.01.2018 | § 33 Abs. 1, c. | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 33 Abs. 1, d. | aufgehoben | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 33 Abs. 2 | geändert | G 2017-030 |
+| 12.12.2016 | 01.01.2018 | § 34 Abs. 2, d. | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 34 Abs. 2, e. | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 35 Abs. 1 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 40 Abs. 1, i. | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 40 Abs. 1, k. | geändert | G 2017-031 |
+| 12.12.2016 | 01.01.2018 | § 40 Abs. 1, k. | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 40 Abs. 1, k., 1. | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 40 Abs. 1, k., 2. | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 40 Abs. 1, k., 3. | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 40 Abs. 1, l. | eingefügt | G 2017-031 |
+| 12.12.2016 | 01.01.2018 | § 40 Abs. 1, m. | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 40 Abs. 3 | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 41 Abs. 1, b. | aufgehoben | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 42 Abs. 1, b. | geändert | G 2017-031 |
+| 12.12.2016 | 01.01.2018 | § 42 Abs. 1, c. | geändert | G 2017-031 |
+| 12.12.2016 | 01.01.2018 | § 42 Abs. 2 | geändert | G 2017-031 |
+| 12.12.2016 | 01.01.2018 | § 48a | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 70 Abs. 1, l. | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 73 Abs. 1, c. | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 73 Abs. 1, d. | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 76 Abs. 1 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 87 Abs. 2 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 87a | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 93 Abs. 3 | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 95 Abs. 3 | eingefügt | G 2017-029 |
+| 12.12.2016 | 01.01.2018 | § 95 Abs. 4 | eingefügt | G 2017-029 |
+| 12.12.2016 | 01.01.2018 | § 102 Abs. 2, a. | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 103 Abs. 4 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 106 Abs. 1 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 109 Abs. 1 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 109 Abs. 2 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 109 Abs. 3 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 111a | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 112 Abs. 1 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 114 Abs. 1, d. | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 114 Abs. 1, e. | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 146 Abs. 2 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 146 Abs. 2, a. | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 146 Abs. 2, b. | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 147 Abs. 3 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 150 Abs. 1, c. | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 150 Abs. 1, d. | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 161 Abs. 2 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 164 Abs. 2 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 181 | aufgehoben | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 200 Abs. 3 | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 210 Abs. 1 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 210 Abs. 2 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 223 Abs. 2 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 223 Abs. 3 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 225 Abs. 1 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 226 Abs. 1 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 229 Abs. 1 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 229 Abs. 2 | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 239 Abs. 2 | aufgehoben | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 258b | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | Titel 4.3.8 | eingefügt | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 259a | eingefügt | G 2017-035 |
 | 14.03.2017 | 01.04.2017 | § 205 Abs. 1 | geändert | G 2017-049 |
 | 11.09.2017 | 01.12.2017 | § 2 Abs. 3 | geändert | G 2017-101 |
 
@@ -2840,30 +3093,34 @@ K 1999 3078 | G 2000 1
 [^12]: SR 935.52
 [^13]: SR 831.40
 [^14]: SR 151.3
-[^15]: SR 822.41 (BBl 2005 4193)
-[^16]: Gemäss Gesetz über die Korporationen vom 9. Dezember 2013, in Kraft seit dem 1. Juli 2014 (G 2014 53), wurde im Titel sowie in § 100 die Bezeichnung «Korporationsgemeinden» durch «Korporationen» ersetzt.
-[^17]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurden in den §§ 114–117, 119, 120, 122, 124–127, 131, 133, 134, 150, 158–161, 164–167, 170, 175, 178, 181, 189, 202, 203, 205, 207, 209, 218, 220 und 222 die Bezeichnungen «kantonale Steuerverwaltung» bzw. «Steuerverwaltung» durch «Dienststelle Steuern des Kantons» bzw. «Dienststelle Steuern» ersetzt.
-[^18]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde in den Zwischentiteln vor den §§ 128 und 164 sowie in den §§ 128, 137, 154, 165–167, 198, 209, 220 und 222 die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-[^19]: SRL Nr. 40
-[^20]: SR 281.1
+[^15]: SR 161.1
+[^16]: SR 822.41 (BBl 2005 4193)
+[^17]: Gemäss Gesetz über die Korporationen vom 9. Dezember 2013, in Kraft seit dem 1. Juli 2014 (G 2014 53), wurde im Titel sowie in § 100 die Bezeichnung «Korporationsgemeinden» durch «Korporationen» ersetzt.
+[^18]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurden in den §§ 114–117, 119, 120, 122, 124–127, 131, 133, 134, 150, 158–161, 164–167, 170, 175, 178, 181, 189, 202, 203, 205, 207, 209, 218, 220 und 222 die Bezeichnungen «kantonale Steuerverwaltung» bzw. «Steuerverwaltung» durch «Dienststelle Steuern des Kantons» bzw. «Dienststelle Steuern» ersetzt.
+[^19]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde in den Zwischentiteln vor den §§ 128 und 164 sowie in den §§ 128, 137, 154, 165–167, 198, 209, 220 und 222 die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+[^20]: SRL Nr. 40
 [^21]: SR 281.1
-[^22]: Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
-[^23]: SR 221.301
-[^24]: SR 312.0
-[^25]: G XIII 243 (SRL Nr. 620)
-[^26]: G XI 117 (SRL Nr. 186)
-[^27]: Die Gesetzesänderungen, die der Grosse Rat am 22. November 1999 zusammen mit dem Steuergesetz beschlossen hat, bilden gemäss § 249 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 12. Februar 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 88). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet.
-[^28]: SRL Nr. 200
-[^29]: SRL Nr. 300
-[^30]: SRL Nr. 630
-[^31]: SRL Nr. 645
-[^32]: SRL Nr. 647
-[^33]: SRL Nr. 861
-[^34]: SRL Nr. 610
-[^35]: SRL Nr. 650
-[^36]: SRL Nr. 740
-[^37]: SRL Nr. 773
-[^38]: SRL Nr. 866
-[^39]: SRL Nr. 885
-[^40]: SRL Nr. 626
-[^41]: Die Referendumsfrist lief am 2. Februar 2000 unbenützt ab (K 2000 287).
+[^22]: SR 642.11
+[^23]: SR 281.1
+[^24]: Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
+[^25]: SR 221.301
+[^26]: SR 312.0
+[^27]: G XIII 243 (SRL Nr. 620)
+[^28]: G XI 117 (SRL Nr. 186)
+[^29]: Die Gesetzesänderungen, die der Grosse Rat am 22. November 1999 zusammen mit dem Steuergesetz beschlossen hat, bilden gemäss § 249 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 12. Februar 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 88). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet.
+[^30]: SRL Nr. 200
+[^31]: SRL Nr. 300
+[^32]: SRL Nr. 630
+[^33]: SRL Nr. 645
+[^34]: SRL Nr. 647
+[^35]: SRL Nr. 861
+[^36]: SRL Nr. 610
+[^37]: SRL Nr. 650
+[^38]: SRL Nr. 740
+[^39]: SRL Nr. 773
+[^40]: SRL Nr. 866
+[^41]: SRL Nr. 885
+[^42]: SRL Nr. 626
+[^43]: AS 2015 779
+[^44]: AS 2013 779
+[^45]: Die Referendumsfrist lief am 2. Februar 2000 unbenützt ab (K 2000 287).
