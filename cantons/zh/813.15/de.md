@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.15"
 title: "Gesetz über das Universitätsspital Zürich"
 lang: "de"
-version: "2015-05-01"
-source: "https://zh.odat.ch/cc/813.15-089.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/813.15-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23396"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -61,33 +61,44 @@ Das Universitätsspital kann mit Genehmigung des Regierungsrates und unter Berü
 
 ## I. Kantonale Behörden
 
-###### § 8 Kantonsrat
+###### § 8[^6] Kantonsrat
 
 Der Kantonsrat
 
 - 1. übt die Oberaufsicht aus,
-- 2. [^3] beschliesst das Leistungsgruppenbudget,
+- 2. beschliesst auf Antrag des Regierungsrates über die Erhöhung oder Senkung des Dotationskapitals,
 - 3. [^3] genehmigt den Geschäftsbericht, die Jahresrechnung und die Verwendung des Gewinns oder die Deckung des Verlusts,
-- 4. genehmigt die Wahl des Spitalrates,
-- 5. [^3] genehmigt Entscheide gemäss § 7 Ziff. 1.
+- 4. genehmigt die Wahl der Präsidentin oder des Präsidenten und der einzelnen Mitglieder des Spitalrates,
+- 5. genehmigt die Eigentümerstrategie und den Bericht über deren Umsetzung,
+- 6. [^3] genehmigt Entscheide gemäss § 7 Ziff. 1.
 
-###### § 9 Regierungsrat
+###### § 9[^6] Regierungsrat
 
 Der Regierungsrat
 
-- 1. legt die Leistungsaufträge für das Universitätsspital fest,
-- 2. übt die allgemeine Aufsicht über das Universitätsspital aus,
+- 1. übt die allgemeine Aufsicht aus,
+- 2. legt die Leistungsaufträge fest,
 - 3. [^3] entscheidet bei Uneinigkeit der Vertragspartner endgültig über Leistungsvereinbarungen gemäss § 3 Abs. 2 und über Zusammenarbeitsverträge gemäss § 6 Abs. 1,
-- 4. [^3] stellt Antrag zum Leistungsgruppenbudget an den Kantonsrat,
-- 5. [^3] verabschiedet den Geschäftsbericht, die Jahresrechnung und den Antrag zur Verwendung des Gewinns oder zur Deckung des Verlusts zuhanden des Kantonsrates,
-- 6. wählt die Präsidentin oder den Präsidenten sowie die weiteren Mitglieder des Spitalrates und legt deren Entschädigung fest,
-- 7. genehmigt das Spitalstatut, das Personalreglement und das Finanzreglement,
-- 8. genehmigt die von der für das Gesundheitswesen zuständigen Direktion des Regierungsrates ausgehandelten Vereinbarungen mit ausserkantonalen Hoheitsträgern über Leistungsaufträge für das Universitätsspital,
-- 9. genehmigt Beteiligungen, Auslagerungen und Gesellschaftsgründungen gemäss § 7.
+- 4. legt die Eigentümerstrategie fest, die insbesondere folgende Inhalte umfasst:
+  - a. mittelfristige Ziele des Kantons als Eigentümer und Vorgaben zu deren Erreichung,
+  - b. finanzielle Zielwerte, insbesondere zum Eigenkapital, zur Rendite und zur zulässigen Verschuldung,
+  - c. Vorgaben zum Rechnungslegungsstandard, zur Berichterstattung und zum Risikocontrolling,
+  - d. Vorgaben zu einer zweckgebundenen Investitions- und Immobilienplanung (Immobilienstrategie),
+- 5. stellt Antrag an den Kantonsrat für die Erhöhung oder Senkung des Dotationskapitals sowie für finanzielle Beiträge nach § 16 Abs. 2,
+- 6. [^3] verabschiedet den Geschäftsbericht, die Jahresrechnung und den Antrag zur Verwendung des Gewinns oder zur Deckung des Verlusts zuhanden des Kantonsrates,
+- 7. wählt die Präsidentin oder den Präsidenten sowie die weiteren Mitglieder des Spitalrates und legt deren Entschädigung fest,
+- 8. genehmigt
+  - a. das Spitalstatut und das Personalreglement,
+  - b. den Bericht der für das Gesundheitswesen zuständigen Direktion des Regierungsrates über die Umsetzung der Eigentümerstrategie,
+  - c. die von der für das Gesundheitswesen zuständigen Direktion des Regierungsrates ausgehandelten Vereinbarungen mit ausserkantonalen Hoheitsträgern über Leistungsaufträge für das Universitätsspital,
+  - d. Beteiligungen, Auslagerungen und Gesellschaftsgründungen gemäss § 7,
+  - e. den Entschädigungsbericht,
+- 9. legt dem Kantonsrat den Bericht zur Umsetzung der Eigentümerstrategie zur Genehmigung vor,
+- 10. überprüft die Eigentümerstrategie mindestens alle vier Jahre und führt sie nach.
 
 ## II. Organe des Universitätsspitals
 
-###### § 10 Spitalrat – 1. Zusammensetzung
+###### § 10 Spitalrat – a. Zusammensetzung
 
 <sup>1</sup> Der Spitalrat besteht aus fünf bis sieben Mitgliedern. Der Regierungsrat bestimmt die Mitgliederzahl.
 
@@ -97,19 +108,19 @@ Der Regierungsrat
 
 <sup>4</sup> Die Spitaldirektion nimmt in der Regel an den Sitzungen des Spitalrates mit beratender Stimme teil und hat das Antragsrecht.
 
-###### § 11 2. Funktion und Aufgaben
+###### § 11[^6] b. Funktion und Aufgaben
 
-<sup>1</sup> Der Spitalrat ist das oberste Führungsorgan des Universitätsspitals.
+<sup>1</sup> Der Spitalrat ist das oberste Führungsorgan.
 
-<sup>2</sup> Er ist verantwortlich für die Erfüllung der kantonalen Leistungsaufträge.[^3]
+<sup>2</sup> Er ist verantwortlich für die Erfüllung der kantonalen Leistungsaufträge und die Umsetzung der Eigentümerstrategie.
 
 <sup>3</sup> Der Spitalrat
 
 - 1. schliesst Leistungsvereinbarungen mit den zuständigen Direktionen des Regierungsrates ab,
 - 2. regelt die Zusammenarbeit mit Hochschulen und schliesst Verträge ab,
-- 3. [^3] stellt bei der für das Gesundheitswesen zuständigen Direktion des Regierungsrates Antrag zum Leistungsgruppenbudget,
-- 4. verabschiedet den Entwicklungs- und Finanzplan zur Kenntnisnahme an den Regierungsrat,
-- 5. [^3] verabschiedet den Geschäftsbericht, die Jahresrechnung und den Antrag zur Verwendung des Gewinns oder zur Deckung des Verlusts zuhanden des Regierungsrates,
+- 3. erstattet der für das Gesundheitswesen zuständigen Direktion des Regierungsrates Bericht über die Umsetzung der Eigentümerstrategie des Regierungsrates,
+- 4. stellt zuhanden des Regierungsrates Antrag für die Erhöhung oder Senkung des Dotationskapitals sowie für finanzielle Beiträge nach § 16 Abs. 2,
+- 5. verabschiedet zuhanden des Regierungsrates den Geschäftsbericht, die Jahresrechnung und den Antrag zur Verwendung des Gewinns oder zur Deckung des Verlusts,
 - 6. erlässt sein Organisationsreglement,
 - 7. erlässt das Spitalstatut, das Personalreglement, das Finanzreglement, die Taxordnung sowie weitere Reglemente,
 - 8. legt die Unternehmensstrategie fest,
@@ -118,7 +129,8 @@ Der Regierungsrat
 - 11. [^3] ernennt die Klinik- und Institutsdirektorinnen und -direktoren,
 - 12. übt die Aufsicht über die mit der Geschäftsführung betrauten Personen aus,
 - 13. behandelt Rekurse gegen Anordnungen der Spitaldirektion,
-- 14. regelt die erstinstanzliche Entscheidbefugnis der Organe und Organisationseinheiten des Universitätsspitals.
+- 14. regelt die erstinstanzliche Entscheidbefugnis der Organe und Organisationseinheiten des Universitätsspitals,
+- 15. sorgt für ein angemessenes Risikomanagement und ein internes Kontrollsystem.
 
 ###### § 12 Spitaldirektion
 
@@ -126,7 +138,7 @@ Der Regierungsrat
 
 <sup>2</sup> Sie besteht aus der Leiterin oder dem Leiter der Verwaltung, des Pflegedienstes und des ärztlichen Dienstes. Sie kann mit Vertreterinnen oder Vertretern weiterer Bereiche erweitert werden. Der Spitalrat legt den Vorsitz und dessen Kompetenzen fest.
 
-<sup>3</sup> Die Spitaldirektion[^6]
+<sup>3</sup> Die Spitaldirektion[^7]
 
 - 1. stellt die Wirtschaftlichkeit der Betriebsführung sicher,
 - 2. [^3] erstellt den Geschäftsbericht, die Jahresrechnung und den Antrag zur Verwendung des Gewinns oder zur Deckung des Verlusts zuhanden des Spitalrates,
@@ -143,23 +155,23 @@ Der Regierungsrat
 
 <sup>2</sup> Für das öffentlich-rechtlich angestellte Personal gelten die für das Staatspersonal anwendbaren Bestimmungen. Das Personalreglement kann von den für das Staatspersonal geltenden Bestimmungen abweichen, soweit dies aus betrieblichen Gründen erforderlich ist.
 
-###### § 14[^6] Ärztliche Zusatzhonorare
+###### § 14[^7] Ärztliche Zusatzhonorare
 
-Die Erwirtschaftung und die Verwendung von ärztlichen Zusatzhonoraren richten sich nach dem Gesetz über die ärztlichen Zusatzhonorare[^7].
+Die Erwirtschaftung und die Verwendung von ärztlichen Zusatzhonoraren richten sich nach dem Gesetz über die ärztlichen Zusatzhonorare[^8].
 
 ###### § 15 Berufliche Vorsorge
 
-<sup>1</sup> Das Personal wird bei der BVK Personalvorsorge des Kantons Zürich versichert.[^8]
+<sup>1</sup> Das Personal wird bei der BVK Personalvorsorge des Kantons Zürich versichert.[^9]
 
 <sup>2</sup> Die Assistenz- und Oberärzte sowie die Assistenten und Oberassistenten werden in der Regel bei der Vorsorgestiftung Verband Schweizerischer Assistenz- und Oberärzte (VSAO) versichert.
 
 # D. Mittel
 
-###### § 16 Dotationskapital
+###### § 16[^6] Dotationskapital und weitere Mittel
 
-<sup>1</sup> Der Kanton stellt dem Universitätsspital ein bar eingelegtes Dotationskapital von mindestens 5 Mio. und höchstens 50 Mio. Franken zu den Selbstkosten zur Verfügung.[^3]
+<sup>1</sup> Der Kanton stellt dem Universitätsspital ein Dotationskapital zur Verfügung.
 
-<sup>2</sup> 5 Mio. Franken werden dem Universitätsspital auf den Zeitpunkt der Verselbstständigung zur Verfügung gestellt. Der Rest kann auf Antrag des Spitalrates vom Regierungsrat schrittweise freigegeben werden.
+<sup>2</sup> Der Kanton kann dem Universitätsspital für bestimmte Zwecke weitere Mittel zur Verfügung stellen. Sie gelten als neue Ausgabe gemäss § 37 Abs. 1 des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006[^10].
 
 ###### § 17[^5]
 
@@ -167,45 +179,47 @@ Die Erwirtschaftung und die Verwendung von ärztlichen Zusatzhonoraren richten s
 
 Die Erfüllung weiterer Leistungen gemäss § 3 Abs. 3 finanziert das Universitätsspital aus Eigen- oder Drittmitteln.
 
-§§ 19–21.[^5]
+§§ 19–21.13
 
-###### § 22[^3] Liegenschaften
+###### § 22[^6] Baurechte
 
-<sup>1</sup> Der Kanton stellt dem Universitätsspital die Bauten gegen Verrechnung der Anlagenutzungskosten zur Verfügung.
+<sup>1</sup> Der Kanton räumt dem Universitätsspital an den von ihm für die Erfüllung des gesetzlichen Zweckes gemäss § 2 benötigten Grundstücken im Hochschulquartier Zürich Zentrum Baurechte ein.
 
-<sup>2</sup> Er erstellt Neu-, Um- und Erweiterungsbauten und führt wertvermehrende Unterhaltsarbeiten aus. Der Regierungsrat regelt die Zuständigkeiten.
+<sup>2</sup> Der Regierungsrat bezeichnet die betroffenen Grundstücke und regelt die Einzelheiten der Baurechte vertraglich.
 
-<sup>3</sup> Das Universitätsspital kann im Rahmen der Finanzkompetenzordnung Mietverträge mit Dritten schliessen.
+<sup>3</sup> Das Baurecht endet an denjenigen Grundstücken vorzeitig, die für die Erfüllung des gesetzlichen Auftrags und des Leistungsauftrags des Universitätsspitals nicht mehr benötigt werden.
+
+<sup>4</sup> Die Übertragung eines Baurechts auf Dritte ist nur in Ausnahmefällen zulässig. Sie unterliegt der Genehmigung durch den Regierungsrat und den Kantonsrat.
+
+<sup>5</sup> Die Vermietung von Bauten an Dritte ist in der Investitions- und Immobilienplanung auszuweisen.
+
+###### § 22a[^11] Strategische Koordination
+
+Das Universitätsspital koordiniert die Planung seiner Immobilien mit jener des Regierungsrates.
 
 ###### § 23[^5]
 
-###### § 24[^3] Fremdmittel
+###### § 24[^6] Fremdmittel
 
-Das Universitätsspital darf ausser zur Beschaffung betriebsnotwendiger Mobilien keine Fremdmittel aufnehmen.
+Das Universitätsspital darf in dem in der Eigentümerstrategie festgelegten Rahmen Fremdmittel aufnehmen.
 
-# E. Finanzhaushalt und Rechnungsführung
+# E. Rechnungslegung und Rechnungsführung[^6]
 
-###### § 25 Finanzhaushalt
+###### § 25[^6] Rechnungslegung
 
-<sup>1</sup> Für die Haushaltführung gelten die Vorschriften über den kantonalen Finanzhaushalt[^9].
+Das Universitätsspital führt seine Rechnung nach einem anerkannten Rechnungslegungsstandard. Der Regierungsrat legt den Standard fest.
 
-<sup>2</sup> Das Finanzreglement kann Abweichungen vom Finanzhaushaltsrecht vorsehen, soweit die betrieblichen Verhältnisse dies erfordern.
+###### § 26[^6] Finanzplanung
 
-###### § 26 Entwicklungs- und Finanzplan
-
-<sup>1</sup> Das Universitätsspital erstellt einen Entwicklungs- und Finanzplan. Dieser umfasst alle Unternehmensbereiche, die in der Jahresrechnung konsolidiert werden.
-
-<sup>2</sup> Der Entwicklungs- und Finanzplan gibt Auskunft über die mittelfristige Entwicklung der Leistungen und Ressourcen. Er ist an die Vorgaben der integrierten Planung des Kantons gebunden und wird jährlich aktualisiert.
-
-<sup>3</sup> Der Entwicklungs- und Finanzplan des Universitätsspitals wird dem Antrag an den Regierungsrat zum Leistungsgruppenbudget zur Kenntnisnahme beigefügt.[^3]
+Das Universitätsspital erstellt jährlich eine mittelfristige Planerfolgsrechnung und eine mittelfristige Planbilanz und informiert den Regierungsrat darüber.
 
 ###### § 27 Drittmittel
 
 Für jeden Drittmittelkredit wird eine separate Rechnung geführt.
 
-###### § 28 Jahresrechnung
+###### § 28 Konsolidierte Jahresrechnung
 
-<sup>1</sup> Die Jahresrechnung wird nach den geltenden gesetzlichen Bestimmungen konsolidiert. Das Finanzreglement bestimmt die Einzelheiten.
+<sup>1</sup> Das Universitätsspital wird in der konsolidierten Rechnung des Kantons erfasst. Es liefert die Unterlagen gemäss den Vorgaben der für das Finanzwesen zuständigen Direktion des Regierungsrates.[^6]
 
 <sup>2</sup> Bei der Genehmigung von Beteiligungen, Auslagerungen und Gesellschaftsgründungen gemäss § 7 kann der Regierungsrat weitere Auflagen betreffend die Jahresrechnung machen.
 
@@ -227,7 +241,7 @@ Anordnungen des Spitalrates können mit Beschwerde beim Verwaltungsgericht angef
 
 <sup>2</sup> Dem Rekurs in personalrechtlichen Streitigkeiten kommt keine aufschiebende Wirkung zu.
 
-<sup>3</sup> Im Übrigen richtet sich das Verfahren nach den Vorschriften des Verwaltungsrechtspflegegesetzes[^10], unter Vorbehalt der Bestimmungen der Patientenrechtsgesetzgebung[^11].
+<sup>3</sup> Im Übrigen richtet sich das Verfahren nach den Vorschriften des Verwaltungsrechtspflegegesetzes[^12], unter Vorbehalt der Bestimmungen der Patientenrechtsgesetzgebung[^13].
 
 # G. Schluss- und Übergangsbestimmungen
 
@@ -252,20 +266,44 @@ Bis zum Erlass neuer Regelungen gelten die bisherigen Verordnungen und Reglement
 
 Das geltende Recht wird wie folgt geändert:
 
-- a. Das Gesundheitsgesetz vom 4. November 1962[^12]: . . .[^13]
-- b. Das Universitätsgesetz vom 15. März 1998[^14]: . . .[^13]
+- a. Das Gesundheitsgesetz vom 4. November 1962[^14]: . . .[^15]
+- b. Das Universitätsgesetz vom 15. März 1998[^16]: . . .[^15]
+
+# Übergangsbestimmungen zur Änderung vom 12. Juni 2017
+
+(OS 72, 549)
+
+*Bewertung der Immobilien*
+
+- I. Die zum Zeitpunkt der Einräumung der Baurechte gemäss § 22 auf den betroffenen Grundstücken stehenden Bauten und Anlagen werden zu Buchwerten in das Eigentum des Universitätsspitals übertragen.
+
+*Eröffnungsbilanz*
+
+- II.
+
+<sup>1</sup> Auf den Zeitpunkt der Übertragung der Bauten und Anlagen auf das Universitätsspital legt der Regierungsrat für dieses eine Eröffnungsbilanz mit einer Eigenkapitalquote von höchstens 60% fest.
+
+<sup>2</sup> Die auf das Universitätsspital übergehenden Werte werden bis zum Erreichen dieser Eigenkapitalquote, höchstens aber bis zum Buchwert, als Dotationskapital eingebracht oder der Reserve zugewiesen. Im Übrigen werden sie gegen eine Darlehensforderung des Kantons übertragen.
+
+*Verzinsung und Amortisation*
+
+- III. <sup>1</sup> Das Darlehen gemäss Ziff. II Abs. 2 wird zum internen Zinssatz des Kantons verzinst.
+
+<sup>2</sup> Die jährliche Amortisation des Darlehens hat mindestens dem Wertverlust der Bauten und Anlagen bei Anwendung branchenüblicher Abschreibungssätze zu entsprechen. Darüber hinausgehende Amortisationen sind unter Einhaltung einer Kündigungsfrist von 30 Tagen auf Ende eines Monats möglich.
 
 [^1]: OS 61, 426. Inkrafttreten: 1. Januar 2007.
 [^2]: ABl 2003, 126.
 [^3]: Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
 [^4]: LS 813.20.
 [^5]: Aufgehoben durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
-[^6]: Fassung gemäss G vom 14. Januar 2008 (OS 63, 199; ABl 2007, 1609). In Kraft seit 1. Januar 2008.
-[^7]: LS 813.14.
-[^8]: Fassung gemäss G über die Nachführung des Personalrechts im Hinblick auf die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 20. Oktober 2014 (OS 70, 83; ABl 2013-12-27). In Kraft seit 1. Mai 2015.
-[^9]: LS 611.
-[^10]: LS 175.2.
-[^11]: LS 813.13.
-[^12]: LS 810.1.
-[^13]: Text siehe OS 61, 426.
-[^14]: LS 415.11.
+[^6]: Fassung gemäss G vom 12. Juni 2017 (OS 72, 549; ABl 2015-05-22). In Kraft seit 1. Januar 2018.
+[^7]: Fassung gemäss G vom 14. Januar 2008 (OS 63, 199; ABl 2007, 1609). In Kraft seit 1. Januar 2008.
+[^8]: LS 813.14.
+[^9]: Fassung gemäss G über die Nachführung des Personalrechts im Hinblick auf die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 20. Oktober 2014 (OS 70, 83; ABl 2013-12-27). In Kraft seit 1. Mai 2015.
+[^10]: LS 611.
+[^11]: Eingefügt durch G vom 12. Juni 2017 (OS 72, 549; ABl 2015-05-22). In Kraft seit 1. Januar 2018.
+[^12]: LS 175.2.
+[^13]: LS 813.13.
+[^14]: LS 810.1.
+[^15]: Text siehe OS 61, 426.
+[^16]: LS 415.11.
