@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131.1"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/127188/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/127191/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22724"
 format: "pdf"
 ---
@@ -16,13 +16,13 @@ format: "pdf"
 Direktionsverordnung
 über die Delegation von Befugnissen der Justiz-, Gemeinde- und
 Kirchendirektion (DelDV JGK)
-vom 31.03.2006 (Stand 01.01.2015)
+vom 31.03.2006 (Stand 01.01.2018)
 
 Die Justiz-, Gemeinde- und Kirchendirektion des Kantons Bern,
 gestützt auf Artikel 19 Absatz 2 des Personalgesetzes vom 16. September
-2004 (PG1)), Artikel 14 Absatz 1 und Artikel 19 der Personalverordnung vom 18.
-Mai 2005 (PV2)) sowie Artikel 153 der Verordnung vom 3. Dezember 2003 über
-die Steuerung von Finanzen und Leistungen (FLV3)),
+2004 (PG)1), Artikel 14 Absatz 1 der Personalverordnung vom 18. Mai 2005
+(PV)2) sowie Artikel 153 der Verordnung vom 3. Dezember 2003 über die
+Steuerung von Finanzen und Leistungen (FLV)3), *
 beschliesst:
 
 1 Gegenstand
@@ -63,8 +63,7 @@ BSG 621.1
 
 c
 Abteilungsvorsteherinnen und Abteilungsvorsteher,
-d
-Justizinspektorinnen und Justizinspektoren.
+d* …
 e* …
 f* …
 3
@@ -99,9 +98,7 @@ f * die Bewilligung von Urlaub bis zu zehn Arbeitstagen pro Anlass für den
 Besuch von externen Weiterbildungsveranstaltungen (Art. 175 Abs. 2 Bst.
 a PV).
 2
-Zuständig für die Bewilligung von Urlaub von mehr als zehn Arbeitstagen pro
-Anlass (Art. 175 Abs. 2 Bst. b PV) für die Zentralverwaltung ist die Vorsteherin
-bzw. der Vorsteher des Amtes für Betriebswirtschaft und Aufsicht im Einvernehmen mit dem Personalamt. *
+…*
 3
 
 …*
@@ -114,16 +111,16 @@ bzw. der Vorsteher des Amtes für Betriebswirtschaft und Aufsicht im Einvernehme
 
 …*
 
-3
-
-152.221.131.1
-
 Art. 5
 Mitwirkung der Finanzdirektion und des Personalamtes
 1
 Wo die Mitwirkung der Finanzdirektion oder des Personalamtes erforderlich
 ist, stellt das Amt für Betriebswirtschaft und Aufsicht den Verkehr mit diesen
 Stellen sicher.
+
+3
+
+152.221.131.1
 
 3 Ausgabenbefugnisse
 Art. 6
@@ -141,15 +138,11 @@ neue wiederkehrende Ausgaben bis 50 000 Franken,
 gebundene einmalige Ausgaben bis 100 000 Franken,
 gebundene wiederkehrende Ausgaben bis 100 000 Franken.
 2
-Die Vorsteherin oder der Vorsteher der Abteilung Personal und Logistik des
-Amtes für Betriebswirtschaft und Aufsicht hat pro Fall folgende Ausgabenbefugnisse:
-a
-b
-
-neue einmalige Ausgaben bis 25 000 Franken,
-gebundene einmalige Ausgaben bis 25 000 Franken.
-3
 …*
+3
+
+…*
+
 4
 
 Im Übrigen gelten die Bestimmungen von Artikel 140 Absatz 1 FLV.
@@ -176,17 +169,18 @@ Im Übrigen gelten die Bestimmungen von Artikel 140 Absatz 1 FLV.
 Art. 9
 Subdelegation
 1
-Die Subdelegation von Befugnissen im Personal- und Finanzbereich ist unzulässig.
-
-152.221.131.1
-
-4
+Die Subdelegation von Befugnissen im Personal- und Finanzbereich ist zulässig. Diese Delegationen sind in einem Organisationsreglement zu regeln. *
 
 5 Schlussbestimmungen
 Art. 10
 Aufhebung eines Erlasses
 1
 Die Direktionsverordnung vom 1. Juni 1999 über die Delegation von Befugnissen der Justiz-, Gemeinde- und Kirchendirektion (DelDV JGK) wird aufgehoben.
+
+152.221.131.1
+
+4
+
 Art. 11
 Inkrafttreten
 1
@@ -220,6 +214,11 @@ Beschluss
 28.11.2011
 28.11.2011
 03.12.2014
+12.12.2017
+12.12.2017
+12.12.2017
+12.12.2017
+12.12.2017
 
 Inkrafttreten
 01.07.2006
@@ -239,6 +238,11 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2015
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -258,6 +262,11 @@ Art. 2 Abs. 2, a
 Art. 2 Abs. 2, e
 Art. 2 Abs. 2, f
 Art. 6 Abs. 3
+Ingress
+Art. 2 Abs. 2, d
+Art. 4 Abs. 2
+Art. 6 Abs. 2
+Art. 9 Abs. 1
 
 Änderung
 Erstfassung
@@ -277,6 +286,11 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 
 BAG-Fundstelle
 06-43
@@ -296,6 +310,11 @@ BAG-Fundstelle
 12-4
 12-4
 15-3
+17-074
+17-074
+17-074
+17-074
+17-074
 
 152.221.131.1
 
@@ -304,9 +323,11 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Ingress
 Art. 1 Abs. 1
 Art. 1 Abs. 1
 Art. 2 Abs. 2, a
+Art. 2 Abs. 2, d
 Art. 2 Abs. 2, e
 Art. 2 Abs. 2, f
 Art. 3
@@ -315,17 +336,22 @@ Art. 4 Abs. 1
 Art. 4 Abs. 1, f
 Art. 4 Abs. 2
 Art. 4 Abs. 2
+Art. 4 Abs. 2
 Art. 4 Abs. 3
 Art. 4 Abs. 4
 Art. 4 Abs. 5
+Art. 6 Abs. 2
 Art. 6 Abs. 3
 Art. 7
+Art. 9 Abs. 1
 
 Beschluss
 31.03.2006
+12.12.2017
 06.10.2009
 12.10.2011
 28.11.2011
+12.12.2017
 28.11.2011
 28.11.2011
 12.10.2011
@@ -334,36 +360,46 @@ Beschluss
 06.10.2009
 06.10.2009
 12.10.2011
+12.12.2017
 12.10.2011
 06.10.2009
 12.10.2011
+12.12.2017
 03.12.2014
 12.10.2011
+12.12.2017
 
 Inkrafttreten
 01.07.2006
+01.01.2018
 01.01.2010
 01.01.2012
 01.01.2012
+01.01.2018
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2010
-01.01.2012
-01.01.2010
-01.01.2010
 01.01.2012
 01.01.2012
 01.01.2010
 01.01.2012
+01.01.2010
+01.01.2010
+01.01.2012
+01.01.2018
+01.01.2012
+01.01.2010
+01.01.2012
+01.01.2018
 01.01.2015
 01.01.2012
+01.01.2018
 
 Änderung
 Erstfassung
 geändert
 geändert
 geändert
+geändert
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -377,12 +413,17 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+geändert
 
 BAG-Fundstelle
 06-43
+17-074
 09-114
 11-112
 12-4
+17-074
 12-4
 12-4
 11-112
@@ -391,8 +432,11 @@ BAG-Fundstelle
 09-114
 09-114
 11-112
+17-074
 11-112
 09-114
 11-112
+17-074
 15-3
 11-112
+17-074
