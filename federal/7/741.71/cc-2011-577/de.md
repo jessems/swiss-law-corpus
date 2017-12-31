@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/577"
 title: "Bundesgesetz vom 19. März 2010 über die Abgabe für die Benützung von Nationalstrassen (Nationalstrassenabgabegesetz, NSAG)"
 short: "NSAG"
 lang: "de"
-version: "2011-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/577/20111201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-577-20111201-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/577/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-577-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von Nationalstrassen
 741.71
 
 (Nationalstrassenabgabegesetz, NSAG)
-vom 19. März 2010 (Stand am 1. Dezember 2011)
+vom 19. März 2010 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 86 Absatz 2 der Bundesverfassung1,
@@ -30,13 +30,13 @@ Art. 1
 Gegenstand
 
 Dieses Gesetz regelt die Erhebung der Abgabe für die Benützung von Nationalstrassen (Abgabe).
-Art. 2
+Art. 23
 
 Geltungsbereich
 
 Die Abgabe wird für die Benützung von Nationalstrassen erster und zweiter Klasse
-(abgabepflichtige Nationalstrassen) gemäss Bundesbeschluss vom 21. Juni 19603
-über das Nationalstrassennetz erhoben.
+(abgabepflichtige Nationalstrassen) gemäss Bundesbeschlusses vom 10. Dezember
+20124 über das Nationalstrassennetz erhoben.
 
 2. Abschnitt: Abgabepflicht
 Art. 3
@@ -48,7 +48,7 @@ Abgabeobjekt
 In- oder Ausland immatrikuliert sind und mit denen abgabepflichtige Nationalstrassen benützt werden.
 2 Sie ist nicht zu entrichten für Fahrzeuge, die der Schwerverkehrsabgabe nach dem
 
-Schwerverkehrsabgabegesetz vom 19. Dezember 19974 unterliegen.
+Schwerverkehrsabgabegesetz vom 19. Dezember 19975 unterliegen.
 
 AS 2011 4105
 1
@@ -56,8 +56,12 @@ SR 101
 2
 BBl 2008 1337
 3
-SR 725.113.11
+Fassung gemäss Anhang Ziff. II 6 des BG vom 30. Sept. 2016 über den Fonds für die
+Nationalstrassen und den Agglomerationsverkehr, in Kraft seit 1. Jan. 2020
+(AS 2017 6825; BBl 2015 2065).
 4
+BBl 2017 7807
+5
 SR 641.81
 
 1
@@ -192,12 +196,12 @@ erhebt die Abgabe an der Grenze und im Ausland.
 Art. 10
 1 Der Reinertrag der Abgabe wird nach den Bestimmungen des Bundesgesetzes vom
 
-22. März 19855 über die Verwendung der zweckgebundenen Mineralölsteuer verwendet.
+22. März 19856 über die Verwendung der zweckgebundenen Mineralölsteuer verwendet.
 2 Als Reinertrag gilt der Ertrag nach Abzug der Aufwandsentschädigungen gemäss
 
 Artikel 19.
 
-5
+6
 
 SR 725.116.2
 
@@ -221,13 +225,12 @@ b.
 
 die Kantone im Landesinnern.
 
-Art. 12
+Art. 127
 
 Sicherheitsleistung
 
 Bestreitet eine Person, die nicht in der Schweiz Wohnsitz hat, bei einer Kontrolle die
-Abgabepflicht oder bezahlt sie die Abgabe und gegebenenfalls die Busse nicht
-sofort, so muss sie die entsprechenden Beträge hinterlegen oder eine andere angemessene Sicherheit leisten.
+Abgabepflicht oder bezahlt sie die Abgabe nicht sofort, so muss sie die entsprechenden Beträge hinterlegen oder eine andere angemessene Sicherheit leisten.
 
 6. Abschnitt: Rechtsschutz
 Art. 13
@@ -241,43 +244,49 @@ die Bundesrechtspflege.
 7. Abschnitt: Strafbestimmungen
 Art. 14
 
-Übertretungen
+Vergehen und Übertretungen8
 
 1 Wer entgegen den Artikeln 3–5, 7 und 8 vorsätzlich oder fahrlässig mit einem
 
 Fahrzeug eine abgabepflichtige Nationalstrasse benützt oder die Vignette vorschriftswidrig verwendet, wird mit einer Busse von 200 Franken bestraft.
-2 Wenn das Fahrzeug nicht angehalten oder die Fahrzeugführerin oder der Fahrzeug-
+2 …9
+3 Artikel 245 des Strafgesetzbuchs10 ist anwendbar.
 
-führer nicht identifiziert werden konnte, wird die Busse der Halterin oder dem Halter
-zugestellt.
-3 Artikel 245 des Strafgesetzbuchs6 ist anwendbar.
+7
+8
+9
+10
 
-Art. 15
+4
+
+Fassung gemäss Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, in
+Kraft seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
+Fassung gemäss Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, in
+Kraft seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
+Aufgehoben durch Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016,
+mit Wirkung seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
+SR 311.0
+
+Nationalstrassenabgabegesetz
+
+Art. 1511
+
+741.71
 
 Strafverfolgung durch die Zollverwaltung
 
 1 Die Zollverwaltung verfolgt und beurteilt Übertretungen, die sie in ihrem Zustän-
 
-digkeitsbereich feststellt (Art. 11 Bst. a). Verstösse gegen Artikel 245 des Strafgesetzbuchs7 überweist sie an ein Strafgericht.
-6
-7
+digkeitsbereich feststellt (Art. 11 Bst. a). Verstösse gegen Artikel 245 des Strafgesetzbuchs12 werden von den Kantonen verfolgt und beurteilt.
+2 Für
 
-4
+das Verfahren der Zollverwaltung gilt das Ordnungsbussengesetz vom
+18. März 201613.
 
-SR 311.0
-SR 311.0
+3 Lehnt die Täterin oder der Täter das Ordnungsbussenverfahren ab oder wird die
 
-Nationalstrassenabgabegesetz
-
-741.71
-
-2 Die Zollverwaltung kann die Busse im vereinfachten Verfahren nach Artikel 16
-
-Absatz 2 aussprechen.
-3 Lehnt die Täterin oder der Täter das vereinfachte Verfahren ab oder wird die Busse
-
-nicht innerhalb von 30 Tagen bezahlt, so verfolgt und beurteilt die Zollverwaltung
-die Übertretung nach dem Bundesgesetz vom 22. März 19748 über das Verwaltungsstrafrecht.
+Busse nicht innerhalb von 30 Tagen bezahlt, so verfolgt und beurteilt die Zollverwaltung die Übertretung nach dem Bundesgesetz vom 22. März 197414 über das
+Verwaltungsstrafrecht.
 Art. 16
 
 Strafverfolgung durch die Kantone
@@ -285,15 +294,7 @@ Strafverfolgung durch die Kantone
 1 Die Kantone verfolgen Übertretungen, die sie in ihrem Zuständigkeitsbereich fest-
 
 stellen (Art. 11 Bst. b).
-2 Polizeiorgane, die zur Erhebung der Ordnungsbussen im Strassenverkehr ermäch-
-
-tigt sind, können die Busse im vereinfachten Verfahren aussprechen. Die Busse ist
-sofort oder innerhalb von 30 Tagen zu bezahlen und wird mit der Bezahlung rechtskräftig. Im vereinfachten Verfahren werden keine Kosten erhoben. Der Bundesrat
-bezeichnet die Angaben, die im Bussenformular für das vereinfachte Verfahren enthalten sein müssen.
-3 Lehnt die Täterin oder der Täter das vereinfachte Verfahren ab oder wird die Busse
-
-nicht innerhalb von 30 Tagen bezahlt, so wird das ordentliche Verfahren nach den
-kantonalen Verfahrensvorschriften für Übertretungen angewendet.
+2 und 3 …15
 4 Der Bussenertrag fällt den Kantonen zu.
 
 Art. 17
@@ -315,14 +316,26 @@ Anbringen der Vignette.
 tende Zusammenarbeit mit ausländischen Behörden zur Durchsetzung der Abgabe.
 3 Das Eidgenössische Finanzdepartement kann die Kontrolle und die Strafverfol-
 
-gung im vereinfachten Verfahren durch Vertrag ganz oder teilweise Dritten übertragen.
+gung im Ordnungsbussenverfahren durch Vertrag ganz oder teilweise Dritten übertragen.16
 4 Die Zollverwaltung und die Kantone können die Abgabeerhebung durch Vertrag
 
 ganz oder teilweise Dritten übertragen.
+11
+12
+13
+14
+15
+16
 
-8
-
+Fassung gemäss Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, in
+Kraft seit 1. Jan. 2020, Abs. 1 seit 1. Jan. 2018 (AS 2017 6559; BBl 2015 959).
+SR 311.0
+SR 314.1
 SR 313.0
+Aufgehoben durch Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016,
+mit Wirkung seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
+Fassung gemäss Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, in
+Kraft seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
 
 5
 
@@ -341,9 +354,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten: 1. Dezember 20119
+Inkrafttreten: 1. Dezember 201117
 
-9
+17
 
 6
 
