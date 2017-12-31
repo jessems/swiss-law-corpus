@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/679"
 title: "Verordnung des VBS vom 28. November 2003 über die vordienstliche Ausbildung (VAusb-VBS)"
 short: "VAusb-VBS"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20150101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS
 512.151
 
 (VAusb-VBS)
-vom 28. November 2003 (Stand am 1. Januar 2015)
+vom 28. November 2003 (Stand am 1. Januar 2018)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 (VBS),
@@ -66,7 +66,7 @@ f.
 Schmiedekurse;
 
 g.2 Sanitätskurse.
-2 Sie untersteht dem Heer.
+2 Sie untersteht dem Kommando Ausbildung3.
 
 AS 2003 4603
 1
@@ -74,13 +74,16 @@ SR 512.15
 2
 Eingefügt durch Ziff. I der V des VBS vom 1. Nov. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3807).
+3
+Ausdruck gemäss Ziff. I der V des VBS vom 30. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7403). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
 
 1
 
 512.151
 Art. 3
 
-Ausbildung
+Militärische Ausbildung
 
 Leitung und Durchführung
 
@@ -124,18 +127,20 @@ Schmiedekurse
 
 Kompetenzzentrum Armeetiere
 
-g.3 Sanitätskurse
+g.4 Sanitätskurse
 
 Lehrverband Logistik / Sanität der
 Logistikbasis der Armee
 
-2 Die leitenden Organisationseinheiten können im Einvernehmen mit dem Kom-
+2 Die leitenden Organisationseinheiten können im Einvernehmen mit dem Chef oder
 
-mandanten Heer die Durchführung von Ausbildungskursen an militärische Gesellschaften und Dachverbände übertragen.
+der Chefin Kommando Ausbildung5 die Durchführung von Ausbildungskursen an
+militärische Gesellschaften und Dachverbände übertragen.
 3 Die Durchführung von Funkaufklärer-, Militärmusik-, Schmiede- und Sanitätskur-
 
 sen kann durch die leitenden Organisationseinheiten im Einvernehmen mit dem
-Kommandanten Heer vertraglich an Dritte übertragen werden.4
+Chef oder der Chefin Kommando Ausbildung vertraglich an Dritte übertragen
+werden.6
 Art. 4
 
 Teilnahme
@@ -148,6 +153,24 @@ Militärischer Leistungsausweis
 
 Das Bestehen der Ausbildungs- und Ausbildungsleiterkurse wird in den militärischen Leistungsausweis eingetragen.
 
+4
+5
+
+6
+
+2
+
+Eingefügt durch Ziff. I der V des VBS vom 1. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3807).
+Ausdruck gemäss Ziff. I der V des VBS vom 30. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7403). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+Fassung gemäss Ziff. I der V des VBS vom 1. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3807).
+
+Vordienstliche Ausbildung. V des VBS
+
+512.151
+
 2. Abschnitt: Leistungen des Bundes
 Art. 6
 
@@ -157,22 +180,7 @@ Entschädigungen und Vergütungen
 2 Die Durchführung von Lager wird nur einmal pro Jahr und Fachbereich entschä-
 
 digt.
-
-3
-4
-
-2
-
-Eingefügt durch Ziff. I der V des VBS vom 1. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3807).
-Fassung gemäss Ziff. I der V des VBS vom 1. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3807).
-
-Vordienstliche Ausbildung. V des VBS
-
 Art. 7
-
-512.151
 
 Versand und Portokosten
 
@@ -196,9 +204,9 @@ Art. 9
 Budgetierung
 
 1 Die leitenden Organisationseinheiten erstellen jährlich ein Budget.
-2 Sie reichen das Budget dem Heer ein; dieses erstellt ein Gesamtbudget für die
-vordienstliche Ausbildung.
+2 Sie reichen das Budget dem Kommando Ausbildung ein; dieses erstellt ein Ge-
 
+samtbudget für die vordienstliche Ausbildung.
 Art. 10
 
 Abrechnung
@@ -215,57 +223,64 @@ Art. 11
 
 Revisionsstelle
 
-Die Ausbildung Heer ist Revisionsstelle für die vordienstliche Ausbildung.
+Das Kommando Ausbildung7 ist Revisionsstelle für die vordienstliche Ausbildung.
+7
 
-4. Abschnitt: Schlussbestimmungen
-Art. 125
-
-5
-
-Aufgehoben durch Ziff. V 4 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+Ausdruck gemäss Ziff. I der V des VBS vom 30. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7403).
 
 3
 
 512.151
-Art. 13
 
-Ausbildung
+Militärische Ausbildung
+
+4. Abschnitt: Schlussbestimmungen
+Art. 128
+Art. 13
 
 Fachtechnische Weisungen
 
-1 Die leitenden Organisationseinheiten erlassen im Einvernehmen mit dem Heer
+1 Die leitenden Organisationseinheiten erlassen im Einvernehmen mit dem Kom-
 
-fachtechnische Weisungen.
-2 Sie legen darin insbesondere die Leiter, die teilnahmeberechtigten Jahrgänge und
+mando Ausbildung fachtechnische Weisungen.
+2 Sie legen darin insbesondere den Leiter und die Leiterin, die teilnahmeberechtigten
 
-die weiteren Teilnahmevoraussetzungen fest.
+Jahrgänge und die weiteren Teilnahmevoraussetzungen fest.9
 Art. 14
 
 Vollzug
 
-Das Heer vollzieht diese Verordnung und erlässt die nötigen Weisungen.
+Das Kommando Ausbildung vollzieht diese Verordnung und erlässt die nötigen
+Weisungen.
 Art. 15
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EMD vom 18. Dezember 19756 über die militärtechnische Vorbildung wird aufgehoben.
+Die Verordnung des EMD vom 18. Dezember 197510 über die militärtechnische
+Vorbildung wird aufgehoben.
 Art. 16
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-6
+8
+9
+10
 
 4
 
+Aufgehoben durch Ziff. V 4 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+Fassung gemäss Ziff. I der V des VBS vom 30. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7403).
 In der AS nicht veröffentlicht.
 
 Vordienstliche Ausbildung. V des VBS
 
 512.151
-Anhang7
+Anhang11
 (Art. 6 Abs. 1)
 
 Entschädigungen und Vergütungen
@@ -345,7 +360,7 @@ sowie Teilnehmerinnen und Teilnehmer
 
 an Ausbildungs- und Ausbildungsleiterkursen erhalten einen Gutschein zum Bezug
 
-7
+11
 
 Bereinigt gemäss Ziff. III 2 der V des VBS vom 1. Dez. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4495).
@@ -354,7 +369,7 @@ Bereinigt gemäss Ziff. III 2 der V des VBS vom 1. Dez. 2014, in Kraft seit 1. J
 
 512.151
 
-Ausbildung
+Militärische Ausbildung
 
 eines Halbtax-Bahnbilletts zweiter Klasse für die Reise vom Wohnort an den Kursort und zurück.
 2 Offiziere und höhere Unteroffiziere, die in Uniform reisen, erhalten eine Ver-

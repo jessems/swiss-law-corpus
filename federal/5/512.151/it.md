@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/679"
 title: "Ordinanza del DDPS del 28 novembre 2003 concernente l'istruzione premilitare (OISP-DDPS)"
 short: "OISP-DDPS"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20150101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’istruzione premilitare
 512.151
 
 (OISP-DDPS)
-del 28 novembre 2003 (Stato 1° gennaio 2015)
+del 28 novembre 2003 (Stato 1° gennaio 2018)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport (DDPS),
@@ -69,7 +69,7 @@ f.
 corsi per maniscalchi;
 
 g.2 corsi sanitari.
-2 Essa è subordinata alle Forze terrestri.
+2 Essa è subordinata al Comando Istruzione3.
 
 RU 2003 4603
 1
@@ -77,13 +77,16 @@ RS 512.15
 2
 Introdotta dal n. I dell’O del DDPS del 1° nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3807).
+3
+Nuova espr. giusta il n. I dell’O del DDPS del 30 nov. 2017, in vigore dal
+1° gen. 2018 (RU 2017 7403). Di detta mod. é tenuto conto in tutto il presente testo.
 
 1
 
 512.151
 Art. 3
 
-Istruzione
+Istruzione militare
 
 Direzione e organizzazione
 
@@ -91,61 +94,36 @@ Direzione e organizzazione
 
 premilitare sono organizzati in Svizzera, sotto la direzione e il controllo delle unità
 organizzative seguenti:
-a.
-
-corsi per esploratori radio
-
+a. corsi per esploratori radio
 Formazione d’addestramento delle
 trasmissioni e dell’aiuto alla condotta
-
-b.
-
-corsi della musica militare
-
+b. corsi della musica militare
 Centro di competenza per la musica
 militare
-
-c.
-
-corsi per pontonieri
-
+c. corsi per pontonieri
 Formazione d’addestramento del
 genio/del salvataggio
-
-d.
-
-corsi per giovani autisti
-
+d. corsi per giovani autisti
 Formazione d’addestramento della
 logistica
-
-e.
-
-corsi veterinari e del treno
-
+e. corsi veterinari e del treno
 Centro di competenza per gli animali
 dell’esercito
-
-f.
-
-corsi per maniscalchi
-
+f. corsi per maniscalchi
 Centro di competenza per gli animali
 dell’esercito
-
-g.3 corsi sanitari
-
+g.4 corsi sanitari
 Formazione d’addestramento della
 logistica / Sanità militare della Base
 logistica dell’esercito
+2 Le unità organizzative dirigenti possono, d’intesa con il capo del Comando Istru-
 
-2 Le unità organizzative dirigenti possono, d’intesa con il comandante delle Forze
+zione5, affidare a società militari e ad associazioni militari mantello l’organizzazione
+di corsi d’istruzione premilitare.
+3 Le unità organizzative dirigenti possono, d’intesa con il capo del Comando Istru-
 
-terrestri, affidare a società militari e ad associazioni militari mantello l’organizzazione di corsi d’istruzione premilitare.
-3 Le unità organizzative dirigenti possono, d’intesa con il comandante delle Forze
-
-terrestri, affidare a terzi per contratto l’organizzazione di corsi per esploratori radio,
-corsi della musica militare, corsi per maniscalchi e corsi sanitari.4
+zione, affidare a terzi per contratto l’organizzazione di corsi per esploratori radio,
+corsi della musica militare, corsi per maniscalchi e corsi sanitari.6
 Art. 4
 
 Partecipazione
@@ -158,15 +136,18 @@ Libretto delle prestazioni militari
 
 L’assolvimento dei corsi d’istruzione premilitare e dei corsi d’istruzione per monitori dell’istruzione premilitare è iscritto nel libretto delle prestazioni militari.
 
-3
 4
+5
+6
 
 2
 
 Introdotta dal n. I dell’O del DDPS del 1° nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3807).
-Nuovo testo giusta il n. I dell’O del DDPS del 1° nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3807).
+Nuova espr. giusta il n. I dell’O del DDPS del 30 nov. 2017, in vigore dal
+1° gen. 2018 (RU 2017 7403). Di detta mod. é tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del DDPS del 1° nov. 2013, in vigore dal
+1° gen. 2014 (RU 2013 3807).
 
 Istruzione premilitare. O del DDPS
 
@@ -205,9 +186,9 @@ Art. 9
 Preventivo
 
 1 Le unità organizzative dirigenti allestiscono annualmente un preventivo.
-2 Esse trasmettono il preventivo alle Forze terrestri, le quali allestiscono un preven-
+2 Esse trasmettono il preventivo al Comando Istruzione, il quale allestisce un pre-
 
-tivo globale per l’istruzione premilitare.
+ventivo globale per l’istruzione premilitare.
 Art. 10
 
 Conteggio
@@ -224,57 +205,66 @@ Art. 11
 
 Organo di revisione
 
-L’Istruzione delle Forze terrestri è l’organo di revisione per l’istruzione premilitare.
+Il Comando Istruzione7 è l’organo di revisione per l’istruzione premilitare.
+
+7
+
+Nuova espr. giusta il n. I dell’O del DDPS del 30 nov. 2017, in vigore dal
+1° gen. 2018 (RU 2017 7403).
 
 3
 
 512.151
 
-Istruzione
+Istruzione militare
 
 Sezione 4: Disposizioni finali
-Art. 125
+Art. 128
 Art. 13
 
 Istruzioni tecniche
 
-1 Le unità organizzative dirigenti emanano le istruzioni tecniche d’intesa con le
+1 Le unità organizzative dirigenti emanano le istruzioni tecniche d’intesa con il
 
-Forze terrestri.
-2 In tali istruzioni, esse stabiliscono segnatamente i monitori dell’istruzione premili-
+Comando Istruzione.
+2 In tali istruzioni, esse stabiliscono segnatamente il monitore dell’istruzione premi-
 
-tare, le classi d’età con diritto di partecipazione e le ulteriori condizioni per la partecipazione.
+litare, le classi d’età con diritto di partecipazione e le ulteriori condizioni per la partecipazione.9
 Art. 14
 
 Esecuzione
 
-Le Forze terrestri sono incaricate dell’esecuzione della presente ordinanza ed emanano le necessarie istruzioni.
+Il Comando Istruzione é incaricato dell’esecuzione della presente ordinanza ed
+emanano le necessarie istruzioni.
 Art. 15
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DMF del 18 dicembre 19756 concernente i corsi tecnici premilitari è
-abrogata.
+L’ordinanza del DMF del 18 dicembre 197510 concernente i corsi tecnici premilitari
+è abrogata.
 Art. 16
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-5
-6
+8
+9
+10
 
 4
 
 Abrogato dal n. V 4 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+Nuovo testo giusta il n. I dell’O del DDPS del 30 nov. 2017, in vigore dal
+1° gen. 2018 (RU 2017 7403).
 Non pubblicata nella RU.
 
 512.151
 
 Istruzione premilitare. O del DDPS
 
-Allegato7
+Allegato11
 (art. 6 cpv. 1)
 
 Indennità
@@ -311,27 +301,15 @@ Indennità di corso per i funzionari e i partecipanti
 
 1 Sono versate le indennità giornaliere seguenti:
 
-a.
-
-ispettori
-
-80 franchi
-
-b.
-
-relatori
-
-80 franchi
-
-c.
-
-capi dei corsi d’istruzione per monitori dell’istruzione premilitare 60 franchi
-
-d.
-
-partecipanti ai corsi d’istruzione per monitori dell’istruzione
+a. ispettori
+b. relatori
+c. capi dei corsi d’istruzione per monitori dell’istruzione premilitare
+d. partecipanti ai corsi d’istruzione per monitori dell’istruzione
 premilitare
 
+80 franchi
+80 franchi
+60 franchi
 40 franchi
 
 2 Per il calcolo della durata dell’attività di servizio è considerato il tempo compreso
@@ -352,7 +330,7 @@ Indennità di trasporto per i funzionari e i partecipanti
 1 I funzionari interessati e i partecipanti ai corsi d’istruzione premilitare e ai corsi per
 
 l’istruzione dei monitori dell’istruzione premilitare ricevono un buono per il ritiro di
-7
+11
 
 Aggiornato dal n. III 2 dell’O del DDPS del 1° dic. 2014, in vigore dal 1° gen. 2015
 (RU 2014 4495).
@@ -361,7 +339,7 @@ Aggiornato dal n. III 2 dell’O del DDPS del 1° dic. 2014, in vigore dal 1° g
 
 512.151
 
-Istruzione
+Istruzione militare
 
 un biglietto di seconda classe a metà prezzo per il viaggio di andata e ritorno dal
 luogo di domicilio al luogo in cui si tiene il corso.
