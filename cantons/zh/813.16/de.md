@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.16"
 title: "Gesetz über das Kantonsspital Winterthur"
 lang: "de"
-version: "2015-05-01"
-source: "https://zh.odat.ch/cc/813.16-089.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/813.16-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23367"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -163,13 +163,9 @@ Die Erfüllung weiterer Leistungen gemäss § 3 Abs. 3 finanziert das Kantonsspi
 
 §§ 18–20.[^5]
 
-###### § 21[^3] Liegenschaften
+###### § 21[^9] Liegenschaften
 
-<sup>1</sup> Der Kanton stellt dem Kantonsspital Winterthur die Bauten gegen Verrechnung der Anlagenutzungskosten zur Verfügung.
-
-<sup>2</sup> Er erstellt Neu-, Um- und Erweiterungsbauten und führt wertvermehrende Unterhaltsarbeiten aus. Der Regierungsrat regelt die Zuständigkeiten.
-
-<sup>3</sup> Das Kantonsspital Winterthur kann im Rahmen der Finanzkompetenzordnung Mietverträge mit Dritten schliessen.
+Der Kanton stellt dem Kantonsspital Winterthur die Bauten gemäss § 40 a des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 2005[^10] zur Verfügung.
 
 ###### § 22[^5]
 
@@ -181,7 +177,7 @@ Das Kantonsspital Winterthur darf ausser zur Beschaffung betriebsnotwendiger Mob
 
 ###### § 24 Finanzhaushalt
 
-<sup>1</sup> Für die Haushaltführung gelten die Vorschriften über den kantonalen Finanzhaushalt[^9].
+<sup>1</sup> Für die Haushaltführung gelten die Vorschriften über den kantonalen Finanzhaushalt[^11].
 
 <sup>2</sup> Das Finanzreglement kann Abweichungen vom Finanzhaushaltsrecht vorsehen, soweit die betrieblichen Verhältnisse dies erfordern.
 
@@ -221,7 +217,7 @@ Anordnungen des Spitalrates können mit Beschwerde beim Verwaltungsgericht angef
 
 <sup>2</sup> Dem Rekurs in personalrechtlichen Streitigkeiten kommt keine aufschiebende Wirkung zu.
 
-<sup>3</sup> Im Übrigen richtet sich das Verfahren nach den Vorschriften des Verwaltungsrechtspflegegesetzes[^10], unter Vorbehalt der Bestimmungen der Patientenrechtsgesetzgebung[^11].
+<sup>3</sup> Im Übrigen richtet sich das Verfahren nach den Vorschriften des Verwaltungsrechtspflegegesetzes[^12], unter Vorbehalt der Bestimmungen der Patientenrechtsgesetzgebung[^13].
 
 # G. Schluss- und Übergangsbestimmungen
 
@@ -250,6 +246,8 @@ Bis zum Erlass neuer Regelungen gelten die bisherigen Verordnungen und Reglement
 [^6]: Fassung gemäss G vom 14. Januar 2008 (OS 63, 201; ABl 2007, 1607). In Kraft seit 1. Januar 2008.
 [^7]: LS 813.14.
 [^8]: Fassung gemäss G über die Nachführung des Personalrechts im Hinblick auf die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 20. Oktober 2014 (OS 70, 83; ABl 2013-12-27). In Kraft seit 1. Mai 2015.
-[^9]: LS 611.
-[^10]: LS 175.2.
-[^11]: LS 813.13.
+[^9]: Fassung gemäss G über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 2. November 2015 (OS 71, 153; ABl 2015-03-27). In Kraft seit 1. Januar 2018.
+[^10]: LS 172.1.
+[^11]: LS 611.
+[^12]: LS 175.2.
+[^13]: LS 813.13.
