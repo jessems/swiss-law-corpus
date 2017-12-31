@@ -3,803 +3,341 @@ jurisdiction: "VS"
 number: "311.200"
 title: "Allgemeine Ausführungsverordnung zum Einführungsgesetz zum Schweizerischen Strafgesetzbuch"
 lang: "de"
-version: "2015-07-03"
-source: "https://www.lexfind.ch/tolv/98825/de"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/311.200/versions/2371/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19347"
-format: "pdf"
+format: "lexwork"
 ---
 
 311.200
 
-Allgemeine Ausführungsverordnung zum
-Einführungsgesetz zum Schweizerischen
-Strafgesetzbuch
+Allgemeine Ausführungsverordnung zum Einführungsgesetz zum Schweizerischen Strafgesetzbuch
+
 (AVEGStGB)
-vom 04.10.2006 (Stand 03.07.2015)
 
-Der Grosse Rat des Kantons Wallis
-eingesehen die Artikel 57 Absatz 2 der Kantonsverfassung und Artikel 89
-des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten;
-eingesehen die Artikel 24 Absatz 1, 25 Absatz 2, 30 Absatz 5, 33 Absatz 7,
-35 Absatz 5, 52 Absatz 3 und 62 Absatz 1 des Einführungsgesetzes zum
-Schweizerischen Strafgesetzbuch (EGStGB);
-auf Vorschlag des Departements für Finanzen, Institutionen und Sicherheit,
-verordnet: 1)
+vom 27.09.2017 (Stand 01.01.2018)
 
-1 Allgemeine Bestimmungen
-Art. 1
+Der Staatsrat des Kantons Wallis
 
-Pflicht zur Zusammenarbeit
+eingesehen den Artikel 57 Absatz 2 der Kantonsverfassung;
 
-Die Behörden des Kantons, der Bezirke, der Gemeindevereinigungen und
-der Gemeinden sind gehalten, den mit dem Vollzug dieser Verordnung
-betrauten Behörden auf Ersuchen hin jene Auskünfte zu erteilen, die für die
-Anwendung dieser Verordnung erforderlich sind.
-1
+eingesehen den Artikel 89 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten;
 
-Art. 2 *
+eingesehen die Artikel 2, 18, Absatz 5, 41 Absatz 6, 57 Absatz 5 und 91 des Einführungsgesetzes zum Schweizerischen Strafgesetzbuch (EGStGB);
 
-Meldepflicht
+auf Antrag des Departements für Sicherheit, Institutionen und Sport,
 
-Die Beilage der vorliegenden Verordnung legt die relevanten Tatsachen
-dar, die im Sinne des Artikels 28b EGStGB von der Meldepflicht betroffen
-sind.
-1
+verordnet:[^1]
 
-1)
+# 1 Allgemeine Bestimmungen
 
-In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Statuts oder
-der Funktion in gleicher Weise für Mann oder Frau.
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 1 Gegenstand
 
-1
+<sup>1</sup> Die vorliegende Verordnung enthält die Ausführungsbestimmungen zum EGStGB betreffend:
 
-311.200
-Der der Meldepflicht unterstellte Psychiater und Psychologe unterliegt
-nicht der Untersuchungspflicht über jede relevante Tatsache, welche in der
-Beilage aufgeführt ist.
-2
+- a) die stationären therapeutischen Massnahmen, die Verwahrung, die ambulanten therapeutischen Massnahmen und die Freiheitsstrafe im geschlossenen Vollzug;
+- b) die fälligen Sicherheitsleistungen zur Vollstreckung von Geldstrafen und Bussen;
+- c) die Bewährungshilfe und die Weisungen;
+- d) die Organisation und die Arbeitsweise der Kommission zur Beurteilung der Gemeingefährlichkeit.
 
-Sie unterrichten den Verurteilten über die relevante Tatsache, die sie in
-Ausführung ihrer Meldepflicht bekannt geben.
-3
+<sup>2</sup> Vorbehalten bleiben die unter Artikel 2 aufgeführten Verordnungen.
 
-Die Strafbehörde als Endempfängerin dieser Information übernimmt die
-Verantwortung der Einschätzung der Gemeingefährlichkeit.
-4
+<sup>3</sup> Die vorliegende Verordnung regelt ebenfalls die Ausführungsbestimmungen zu den Verordnungen des Bundesrates über das Strafregister und zum Strafgesetzbuch und zum Militärstrafgesetz (nachfolgend: V-StGB-MStG).
 
-Der Artikel 17 des Schweizerischen Strafgesetzbuches und die Bestimmungen des Gesundheitsgesetzes, welche die Entbindung vom Berufsgeheimnis behandeln, bleiben vorbehalten.
-5
+###### Art. 2 Vorbehalt
 
-Die Entschädigung des Psychiaters und des Psychologen für die Ausübung seiner Meldepflicht ist in Übereinstimmung mit Punkt 02.0070 (Leistung in Abwesenheit des Patienten) TARMED festgehalten, welcher sinngemäss zur Anwendung kommt.
-6
+<sup>1</sup> Vorbehalten bleiben:
 
-2 Inhaftierung und Entlassung
-Art. 3
+- a) die Verordnung über die Rechte und Pflichten von inhaftierten Personen;
+- b) die Verordnung über die Halbgefangenschaft;
+- c) die Verordnung über den Vollzug von Einziehungen;
+- d) die Verordnung über die gemeinnützige Arbeit;
+- e) die Verordnung über den elektronisch überwachten Strafvollzug;
+- f) die Verordnung betreffend die Organisation, die Rechte und Pflichten des Personals der Dienststelle für Straf- und Massnahmenvollzug.
 
-Vorladung
-a) Form
+###### Art. 3 Pflicht zur Zusammenarbeit
 
-Die Dienststelle lädt die verurteilte Person, die sich auf freiem Fuss befindet, zur Inhaftierung, Unterbringung oder Verwahrung postalisch vor.
-1
+<sup>1</sup> Die Behörden des Kantons, der Bezirke, der Gemeindeverbände und der Gemeinden müssen den mit dem Vollzug dieser Verordnung betrauten Behörden auf Ersuchen hin alle Auskünfte erteilen, die für die Anwendung dieser Verordnung erforderlich sind.
 
-Wenn die verurteilte Person keinen in der Schweiz bekannten Wohnsitz
-oder Aufenthalt hat, wird die Vorladung durch Veröffentlichung im kantonalen Amtsblatt vorgenommen.
-2
+###### Art. 4 Meldepflicht
 
-Art. 4
-1
+<sup>1</sup> Im Anhang der vorliegenden Verordnung sind die relevanten Sachverhalte aufgelistet, auf die sich die Meldepflicht im Sinne vom Artikel 28 EGStGB bezieht.
 
-b) Inhalt
+<sup>2</sup> Die an die Meldepflicht gebundene Fachärzte für Psychiatrie und Psychologen haben keine Untersuchungspflicht über die im Anhang aufgelisteten relevanten Sachverhalte.
 
-Die Vorladung hat insbesondere zu enthalten:
+<sup>3</sup> Sie unterrichten die verurteilte Person über die relevante Tatsache, die sie in Ausführung ihrer Meldepflicht bekannt geben.
 
-a)
-b)
+<sup>4</sup> Die Strafbehörde als Endempfängerin der Information übernimmt die Verantwortung über die Einschätzung der Gemeingefährlichkeit.
 
-das Datum und die Anstalt bei welcher sich der Verurteilte zu melden
-hat;
-die Folgen im Unterlassungsfall.
+<sup>5</sup> Vorbehalten bleiben Artikel 17 StGB und die Bestimmungen des Gesundheitsgesetzes über die Entbindung vom Berufsgeheimnis.
 
-Art. 5
+<sup>6</sup> Die Entschädigung des Facharztes für Psychiatrie oder des Psychologen für die Ausübung seiner Meldepflicht wird entsprechend Punkt 02.0070 (Ärztliche Leistung in Abwesenheit des Patienten) TARMED geregelt, der sinngemäss anwendbar ist.
 
-Haftbefehl
+# 2 Vollzug von stationären therapeutischen Massnahmen, Verwahrung, ambulanten therapeutischen Massnahmen, Freiheitsstrafen in einer geschlossenen Anstalt oder im Arbeits- und Wohnexternat
 
-Die Dienststelle stellt gegen den Verurteilten, welcher der Vorladung keine
-Folge leistet und keine Verschiebung des Strafvollzugs oder der Massnahme erwirkt hat einen Haftbefehl aus.
-1
+###### Art. 5 Anordnung der Sanktion a) Form
 
-2
+<sup>1</sup> Die Dienststelle für Straf- und Massnahmenvollzug (nachfolgend: die Dienststelle) stellt folgende Dokumente aus:
 
-311.200
-2
+- a) eine Vorladung zum Strafantritt für Personen, die zu einer Freiheitsstrafe verurteilt worden sind;
+- b) eine Einweisungsverfügung für Personen, die sich einer stationären therapeutischen Massnahme unterziehen müssen oder die verwahrt werden;
+- c) einen Vollzugsverfügung für Personen, die sich einer ambulanten Therapie unterziehen müssen.
 
-Im Allgemeinen ist der Haftbefehl schriftlich zu erlassen.
+<sup>2</sup> Wenn die verurteilte Person keinen bekannten Wohnsitz oder Aufenthaltsort in der Schweiz hat, wird die Anordnung der Sanktion durch Veröffentlichung im Amtsblatt vorgenommen.
 
-3
+###### Art. 6 b) Inhalt
 
-Er beinhaltet:
+<sup>1</sup> Im Besonderen wird in der Anordnung der Sanktion in allen Fällen erwähnt:
 
-a)
-b)
-c)
+- a) das Datum und die Vollzugsanstalt, bei der sich die vorgeladene Person melden muss respektive die Art der ambulanten Behandlung, der sie sich unterziehen muss;
+- b) die Folgen des Ausbleibens oder der Entziehung.
 
-d)
-e)
+###### Art. 7 Haftbefehl
 
-die möglichst genaue Bezeichnung der zu verhaftenden Person mit
-Namen, Beruf und Wohnort;
-der Grund der Verhaftung;
-den Befehl an den Träger des Haftbefehls, die im Befehl bezeichnete
-Person zu verhaften und in ein Gefängnis oder auf einen Polizeiposten zu bringen;
-den Befehl an die Polizeiorgane und die Bürger, zum Vollzug des
-Haftbefehls Beistand zu leisten, sofern sie dazu aufgefordert werden;
-das Datum und die Unterschrift der Behörde, die ihn erlassen hat.
+<sup>1</sup> Die Dienststelle stellt einen Haftbefehl gegen die verurteilte Person aus, die der Anordnung der Sanktion keine Folge leistet und die keinen Strafaufschub erhalten hat.
 
-In dringlichen Fällen kann der Haftbefehl telegrafisch oder telefonisch
-übermittelt werden.
-4
+<sup>2</sup> In der Regel wird der Haftbefehl schriftlich erlassen.
 
-Die Kantonspolizei sorgt für die Einschreibung der Personenbeschreibung
-in das automatisierte Fahndungssystem (RIPOL).
-5
+<sup>3</sup> Er enthält:
 
-Art. 6
+- a) die Angaben zur Behörde, die den Haftbefehl erlässt, und zu den mit der Umsetzung der Anordnung der Sanktion betrauten Personen;
+- b) die möglichst genaue Bezeichnung der zu verhaftenden Person mit Namen, Herkunft und Wohnort;
+- c) den Grund für den Haftbefehl;
+- d) das Datum und die Unterschrift der Behörde, die den Haftbefehl erlässt;
+- e) die ausdrückliche Ermächtigung der Polizei, zum Vollzug wenn nötig Gewalt anzuwenden sowie Häuser, Wohnungen und andere nicht allgemein zugängliche Räume zu betreten.
 
-Auslieferung zum Zweck des Vollzugs
+<sup>4</sup> In dringlichen Fällen kann der Haftbefehl mündlich übermittelt werden. In diesen Fällen muss der Befehl schriftlich innerhalb von zehn Werktagen bestätigt werden.
 
-Die Dienststelle stellt die zuständige Behörde dar, um das Bundesamt für
-Justiz aufzufordern, das Auslieferungsverfahren zum Zweck des Vollzugs
-eines sich im Ausland befindlichen Verurteilten einzuleiten und um seinen
-Gesuchen Folge zu leisten.
-1
+<sup>5</sup> Die Polizei sorgt dafür, die Meldung ins automatisierte Polizeifahndungssystem (RIPOL) einzutragen.
 
-Die Verfahrenskosten sind vom Verurteilten zu tragen. Die Dienststelle
-leistet Kostenvorschuss.
-2
+###### Art. 8 Arbeits- und Wohnexternat
 
-Art. 7
+<sup>1</sup> Bei Bedarf kann die Dienststelle für die Betreuung der inhaftierten Person, die im Strafvollzug ausserhalb der Anstalt arbeitet oder wohnt, die für die Bewährungshilfe zuständige Behörde hinzuziehen.
 
-Internationale Rechtshilfe
+<sup>2</sup> Stimmt die inhaftierte Person zu, kann die Dienststelle mithilfe des Arbeitgebers eine Kontrolle des Arbeitsexternats und des Wohn- und Arbeitsexternats durchführen.
 
-Die Dienststelle stellt die zuständige Behörde dar, um mit dem Bundesamt
-für Justiz den der Schweiz gestellten Ersuchen um Überstellung zu entsprechen. Die Direktion wird vorgängig angehört.
-1
+# 3 Vollstreckung von Geldstrafen und Bussen
 
-2
+###### Art. 9 Sicherheitsleistung a) Anforderung
 
-Artikel 36f Ziffer 2 der Strafprozessordnung bleibt vorbehalten.
+<sup>1</sup> Grundsätzlich werden Sicherheitsleistungen verlangt, wenn die verurteilte Person:
 
-Art. 8
+- a) keinen bekannten Wohnsitz in der Schweiz hat;
+- b) in ihrer Abwesenheit verurteilt wurde.
 
-Arbeits- und Wohnexternat
+<sup>2</sup> Die Sicherungsurkunde muss einen Gerichtsstand im Kanton Wallis vorsehen, wenn das Grundstück nicht im Kanton gelegen ist, der Bürge seinen Wohnsitz oder die Anstalt ihren Sitz nicht im Kanton Wallis hat.
 
-Der sich im Strafvollzug befindliche Gefangene, welcher ausserhalb arbeitet und wohnt, geniesst die den Umständen entsprechenden Betreuungsmassnahmen.
-1
+###### Art. 10 b) Fehlen der Sicherheitsleistung und Verwendung
 
-3
+<sup>1</sup> Leistet die verurteilte Person nicht innerhalb der gesetzten Frist ausreichend Sicherheit, fordert die Dienststelle unverzüglich die Bezahlung der Geldstrafe oder der Busse ein.
 
-311.200
-Zu diesem Zweck übermittelt die Direktion der Dienststelle die Entscheidung betreffend das Arbeits- und Wohnexternat sowie alle anderen nützlichen Informationen wenigstens 30 Tage vor dem Datum, an dem sich wirksam werden muss.
-2
+<sup>2</sup> Zahlt die verurteilte Person, die eine Sicherheitsleistung geleistet hat, nicht fristgemäss eine Anzahlung, verwendet die Dienststelle die Sicherheiten für den gesamten Schuldsaldo.
 
-3 Beschlagnahme
-Art. 9
+# 4 Bewährungshilfe - Weisungen
 
-Verwertung
+###### Art. 11 Walliser Stiftung für Bewährungshilfe a) Rechtsform
 
-Die zuständige Dienststelle des sich mit den öffentlichen Finanzen befassenden Departements führt die öffentlichen Versteigerungen von Gegenständen oder Vermögenswerten, deren Einziehung durch den Richter bestimmt wurde, durch.
-1
+<sup>1</sup> Die Walliser Stiftung für Bewährungshilfe (nachfolgend: die Stiftung) ist eine Stiftung im Sinne der Artikel 80 und folgende des Schweizerischen Zivilgesetzbuches und will die betreuten Personen namentlich vor Rückfälligkeit bewahren und sozial integrieren.
 
-2
+<sup>2</sup> Die der Stiftung jährlich gewährten finanziellen Leistungen werden in einem Leistungsauftrag festgelegt.
 
-Ausnahmsweise kann dies mittels Freihandverkauf erfolgen.
+<sup>3</sup> Die Stiftung setzt sich aus einem Stiftungsrat und einer Geschäftsleitung zusammen.
 
-Ausgenommen sind diejenigen Fälle, in denen die beschlagnahmten Gegenstände oder Vermögenswerte zerstört oder dem Geschädigten zugesprochen werden.
-3
+<sup>4</sup> Dem Stiftungsrat gehören unabhängige Mitglieder an, die in den Bereichen Verhütung von Straftaten und sozialer Integration berufliche und persönliche Erfahrung gesammelt haben. Die Bezeichnung der Mitglieder erfolgt in Übereinstimmung mit dem Gesetz über die Beteiligung des Staates an juristischen Personen und anderen Einrichtungen.
 
-Art. 10
+<sup>5</sup> Die Leitung wird dem Dienstchef anvertraut; im Verhinderungsfall oder auf Delegation übernimmt der Chef des Amts für Sanktionen und Begleitmassnahmen die Leitung.
 
-Ansprüche der Geschädigten oder Dritter
+###### Art. 12 b) Befugnisse
 
-Solange Geschädigte oder Dritte Ansprüche auf die beschlagnahmten Gegenstände oder Vermögenswerte geltend machen können, wird die Verwertung nicht an Hand genommen.
-1
+<sup>1</sup> Die Stiftung hat folgende Befugnisse:
 
-Ausgenommen sind diejenigen Beschlagnahmungsfälle, bei denen es sich
-um schnell verderbliche Waren handelt, Waren, die einer schnellen Wertminderung unterliegen, oder deren Aufbewahrung überaus kostspielig ist.
-2
+- a) auf Antrag der Dienststelle und durch ihre Mitarbeitenden, gegebenenfalls mithilfe anderer Partner des Netzwerkes, die Betreuung der sich im vorzeitigen Strafvollzug befindlichen beschuldigten oder verurteilten Personen sicherzustellen, um sie vor Rückfälligkeit zu bewahren und sozial zu integrieren, sowie einen Bericht über den Umfang der Betreuung zu erstellen;
+- b) im Rahmen der durch die Statuten festgesetzten Grenzen finanzielle Hilfe zu gewähren;
+- c) das für die Sicherheit zuständige Departement und die Dienststelle in Fragen zu beraten, die diesen unterbreitet werden.
 
-Art. 11
+<sup>2</sup> Die Stiftung ist nicht der Sozialdienst der Strafanstalten.
 
-Verfahren
+###### Art. 13 Leistungsauftrag
 
-Vorbehalten der nachfolgenden Absätze, findet die Versteigerung in Übereinstimmung mit Artikel 229 und folgende des Obligationenrechts und den
-Bestimmungen des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch statt.
-1
+<sup>1</sup> Bevor die Dienststelle einer Erwachsenenschutzbehörde oder einem privatrechtlichen Partner einen Leistungsauftrag ausstellt, muss sie sich über die fachliche Eignung des beauftragten Spezialisten vergewissern und ihn angemessen auf seine Pflichten aufmerksam machen.
 
-Die Versteigerungen von Fahrnisgegenständen werden durch einen oder
-mehrere ermächtigte Beamte oder von einer oder mehreren Personen, welche vom Departement ernannt wurden, geleitet.
-2
+###### Art. 14 Einwilligung der auf Bewährung gesetzten Person
 
-Die beschlagnahmten Gegenstände oder Vermögenswerte dürfen nicht zu
-einem Schleuderpreis verkauft werden, wenn der Verwertungserlös dem
-Geschädigten zukommt.
-3
+<sup>1</sup> Der mit dem Mandat betraute Partner hat gegenüber der Dienststelle in den in Artikel 58 Absatz 1 EGStGB vorgesehenen Fällen eine Meldepflicht.
 
-4
+<sup>2</sup> Die auf Bewährung gesetzte Person hat dem sachdienlichen Datenaustausch zuzustimmen. Fehlt ihre Einwilligung, wird davon ausgegangen, dass sie sich der Bewährungshilfe entzieht.
 
-311.200
-4
+###### Art. 15 Weisungen
 
-Jegliche Gewährleistung wird ausgeschlossen.
+<sup>1</sup> Die Artikel 13 und 14 gelten sinngemäss für die Weisungen.
 
-5
+###### Art. 16 Urinprobe
 
-Die Spezialgesetzgebung bleibt vorbehalten.
+<sup>1</sup> Sofern dies ihre Vermögenslage oder ihr Arbeitsverdienst erlaubt, übernimmt die verurteilte Person die Kosten in Zusammenhang mit einer positiven Urinprobe, wenn sie deren Ergebnis nicht anficht. Das gleiche gilt, wenn im Falle einer Anfechtung die zweite Probe das Ergebnis bestätigt.
 
-Art. 12
+<sup>2</sup> In den anderen Fällen übernimmt der Kanton, der die Massnahme angeordnet hat, die Kosten in Zusammenhang mit diesen Proben.
 
-Verwertungserlös
+# 5 Kommission zur Beurteilung der Gemeingefährlichkeit
 
-Der Verwertungserlös der beschlagnahmten Fahrnisgegenstände oder
-Vermögenswerte fallen dem Kanton oder der Gemeinde zu.
-1
+###### Art. 17 Ernennung der Mitglieder und Stellvertreter
 
-Die Fälle, in denen der Verwertungserlös dem Geschädigten zukommt,
-bleiben vorbehalten.
-2
+<sup>1</sup> Die Kommission zur Beurteilung der Gemeingefährlichkeit umfasst sechs ordentliche Mitglieder und sechs Stellvertreter.
 
-4 Vollzug der Geldstrafe und der Busse
-Art. 13
+<sup>2</sup> Die ordentlichen Mitglieder und Stellvertreter werden vom Staatsrat für eine Verwaltungsperiode ernannt.
 
-Sicherheitsleistung
-a) Erfordernis
+<sup>3</sup> Nach deren Ablauf können die ordentlichen Mitglieder und die Stellvertreter durch Staatsratsbeschluss in ihrem Amt bestätigt werden.
 
-Grundsätzlich werden Sicherheitsleistungen verlangt, wenn der Verurteilte:
-1
+<sup>4</sup> Die Ernennung der Kommissionsmitglieder und Stellvertreter sowie allfällige Änderungen in Zusammenhang mit der Zusammensetzung werden im Amtsblatt veröffentlicht.
 
-a)
-b)
+###### Art. 18 Organisation
 
-keinen bekannten Wohnsitz in der Schweiz hat;
-in Abwesenheit verurteilt wurde.
+<sup>1</sup> Die Kommission beziehungsweise jede Unterkommission wird von einem im kantonalen Anwaltsregister eingetragenen Anwalt oder seinem Stellvertreter präsidiert.
 
-Der Garantievertrag muss einen Gerichtsstand im Kanton Wallis vorsehen, wenn das Grundstück nicht im Kanton gelegen ist, der Bürge seinen
-Wohnsitz oder die Anstalt ihren Sitz nicht im Kanton Wallis hat.
-2
+<sup>2</sup> Der Staatsrat ernennt den Präsidenten für eine Verwaltungsperiode.
 
-Art. 14
+<sup>3</sup> Darüber hinaus und sofern im EGStGB oder in der vorliegenden Verordnung nichts anderes bestimmt ist, organisieren sich die Kommission und Unterkommissionen selbstständig.
 
-b) Fehlen der Sicherheitsleistung und Verwendung
+###### Art. 19 Koordination und Informationsaustausch
 
-Leistet der Verurteilte nicht fristgemäss genügend Sicherheit, fordert die
-Dienststelle unverzüglich die Bezahlung der Geldstrafe oder der Busse ein.
-1
+<sup>1</sup> Die Unterkommissionen koordinieren sich untereinander, damit sie zu einer einheitlichen Praxis gelangen.
 
-Zahlt der Verurteilte, der eine Sicherheitsleistung geleistet hat, nicht fristgemäss eine Anzahlung, verwendet die Dienststelle die Sicherheiten für
-den gesamten Schuldsaldo.
-2
+<sup>2</sup> Jede Unterkommission tauscht ihre Informationen mit der anderen Unterkommission aus, wenn sie sich zu einer Grundsatzfrage äussern muss.
 
-5 Gemeinnützige Arbeit
-Art. 15
+###### Art. 20 Quorum
 
-Vollzugsübertragung
+<sup>1</sup> Die Kommission respektive jede Unterkommission tagt rechtsgültig, wenn fünf ihrer Mitglieder anwesend sind.
 
-Der Vollzug der gemeinnützigen Arbeit kann an den Wohnsitzkanton der
-verurteilten Person übertragen werden.
-1
+<sup>2</sup> In jedem Fall anwesend sein muss der Facharzt für Psychiatrie und Psychotherapie mit Kenntnissen in forensischer Medizin.
 
-5
+###### Art. 21 Ausstand
 
-311.200
-Das von einem anderen Kanton an den Kanton Wallis gestellte Gesuch
-um Vollzug der gemeinnützigen Arbeit kann insbesondere abgelehnt werden, wenn:
-2
+<sup>1</sup> Für die Mitglieder der Kommission gelten die Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtpflege (VVRG) betreffend den Ausstand. Vorbehalten bleibt Artikel 62d Absatz 2 StGB.
 
-a)
-b)
+<sup>2</sup> Kann die Kommission infolge Verhinderung oder Ausstand ihrer Mitglieder und Stellvertreter nicht gültig tagen, ernennt der Staatsrat ein oder mehrere ausserordentliche Mitglieder. Die Zusammensetzung der Kommission muss jene bleiben, die im EGStGB vorgesehen ist.
 
-die verurteilte Person nicht oder nicht mehr Wohnsitz im Kanton Wallis hat;
-sich die verurteilte Person nicht zur ersten Vorladung der Dienststelle
-einfindet.
+###### Art. 22 Entschädigung der Kommissionsmitglieder und Stellvertreter
 
-Art. 16
+<sup>1</sup> Die Entschädigung der Kommissionsmitglieder und Stellvertreter ist in einem Sonderbeschluss des Staatsrates festgelegt.
 
-Mahnung
+###### Art. 23 Anrufung der Kommission
 
-Die Dienststelle hört den Betroffenen vor dem Aussprechen einer Mahnung mündlich oder schriftlich an.
-1
+<sup>1</sup> Die Behörde befasst die Kommission mit einer in ihrer Zuständigkeit liegenden relevanten Angelegenheit, indem sie jedem Mitglied ein Aktendossier zustellt. Nach Möglichkeit wird dieses Dossier elektronisch zugestellt.
 
-Fehlt der Verurteilte an der Sitzung beantragt die Dienststelle die Umwandlung der gemeinnützigen Arbeit.
-2
+<sup>2</sup> Das Dossier muss umfassend sein und alle Elemente enthalten, die eine Einstufung der Gemeingefährlichkeit der verurteilten Person möglich machen (Strafurteile, Strafvollzugsakten, psychiatrische Gutachten usw.).
 
-Art. 17
+###### Art. 24 Durchführung ergänzender Untersuchungen
 
-Suspendierung und Unterbrechung
+<sup>1</sup> In den zehn Tagen nach Erhalt des Dossiers kann jedes Kommissionsmitglied von der anrufenden Behörde verlangen, eine ergänzende Untersuchung durchzuführen.
 
-Der Verurteilte, gegen welchen der Suspendierungs- oder Unterbrechungsentscheid ergangen ist, hat den Vollzug der gemeinnützigen Arbeit
-unverzüglich einzustellen.
-1
+###### Art. 25 Einvernahme der verurteilten Person und der Drittpersonen
 
-Einer allfälligen Beschwerde gegen den Suspendierungs- oder Unterbrechungsentscheid wird die aufschiebende Wirkung entzogen.
-2
+<sup>1</sup> Die Kommission kann die verurteilte Person einvernehmen.
 
-Art. 18
+<sup>2</sup> Die verurteilte Person muss persönlich erscheinen und kann sich nicht durch einen Beauftragten vertreten lassen; sie kann sich jedoch von einem Berater begleiten lassen.
 
-Verzicht
+<sup>3</sup> Die Kommission kann ausserdem in Anwesenheit der verurteilten Person alle Personen einvernehmen, die zur Kenntnis des Falles nützliche Erläuterungen abgeben können. Wenn dies die Umstände erfordern, kann die Drittperson in Abwesenheit der verurteilten Person einvernommen werden. Dieser kann das Recht auf Kenntnisnahme des Protokolls verweigert werden; diesfalls ist Artikel 26 VVRG anwendbar.
 
-Der Verurteilte kann schriftlich und eindeutig auf die Verbüssung der Strafe in Form der gemeinnützigen Arbeit verzichten. Dieser Verzicht ist unwiderruflich.
-1
+<sup>4</sup> Die Aussagen der einvernommenen Personen werden protokolliert.
 
-2
+###### Art. 26 Frist zur Abgabe der Vormeinung
 
-Die Verzicht kann jederzeit erfolgen.
+<sup>1</sup> Ausser in Notfällen und unter besonderen Umständen hat die Kommission ihre Vormeinung innert einer Frist von drei Monaten seit Anrufung einzureichen.
 
-Wenn der Verzicht während dem Vollzug erfolgt, ordnet die Dienststelle
-den Unterbruch der Strafe an und fordert den Begünstigten auf, eine Abrechung der geleisteten Stunden zu erstellen.
-3
+###### Art. 27 Verfahren
 
-6
+<sup>1</sup> Wenn es die Umstände erlauben oder erfordern, kann eine Vormeinung auf dem Zirkulationsweg gefasst werden, ausser ein Mitglied verlange die Beratung oder die verurteilte Person werde mündlich angehört.
 
-311.200
-6 Bewährungshilfe - Weisungen
-Art. 19
+<sup>2</sup> Die Vormeinungen werden mit der Mehrheit der anwesenden Mitglieder gefasst. Bei Stimmengleichheit gibt die Stimme des Präsidenten den Ausschlag.
 
-Der Walliser Fürsorge- und Schutzverein
-a) Rechtsstatus
+<sup>3</sup> Die Kommission berät in den ihr unterbreiteten Fällen in Abwesenheit der Betroffenen. Ihre Beratungen sind geheim.
 
-Der Walliser Fürsorge- und Schutzverein stellt ein Verein nach Artikel 60
-fortfolgende des Schweizerischen Zivilgesetzbuches dar, mit dem Ziel, die
-Rückfälligkeit der betreuten Personen zu verhindern und deren Resozialisierung zu fördern.
-1
+<sup>4</sup> Der Präsident unterzeichnet die Vormeinung.
 
-Durch die Genehmigung ihrer Statuten durch den Staatsrat profitieren sie
-von Subventionen.
-2
+###### Art. 28 Sekretariat
 
-Folgende Mitglieder sind von Rechts wegen im Vorstand des Vereins vertreten:
-3
+<sup>1</sup> Das Sekretariat der Kommission wird vom Amt für Sanktionen und Begleitmassnahmen geführt. Es übernimmt den Empfang und die Verwaltungen der Gesuche um eine Vormeinung. Es organisiert die Sitzungen und versendet die Einberufungen sowie die für die Einschätzung der Fälle nötigen Unterlagen.
 
-a)
-b)
-c)
+<sup>2</sup> Unter der Leitung und der Verantwortung des Kommissionspräsidenten verfasst das Sekretariat die Vormeinungen und stellt sie der anrufenden Behörde zu.
 
-der Dienstchef, als Direktor der Bewährungshilfe und sein Adjunkt;
-der Direktor der Gefängnisanstalten;
-ein vom Departement des öffentlichen Gesundheitswesens ernannter
-Arzt.
+# 6 Ausführungsbestimmungen zu den Verordnungen des Bundesrats
 
-Art. 20
-1
+###### Art. 29 Verordnung über das Strafregister a) Koordinationsstelle
 
-b) Aufgaben
+<sup>1</sup> Die Dienststelle ist die Koordinationsstelle im Sinne der Bundesgesetzgebung.
 
-Der Walliser Fürsorge- und Schutzverein hat folgende Aufgaben:
+<sup>2</sup> Zusätzlich zu den gemäss Bundesgesetzgebung vorgesehenen Befugnissen hat die Koordinationsstelle folgende Aufgaben:
 
-a)
+- a) die Eintragung sämtlicher Urteile und nachträglicher Entscheide, die der Eintragung unterliegen und von einer kantonalen Behörde gefällt wurden (Art. 366 Abs. 1 und 2 StGB);
+- b) die Eintragung der hängigen Strafverfahren sowie der Entscheide, die den Vollzug der Strafen oder Massnahmen betreffen, gemäss der Artikel 6 und 7 der Verordnung über das Strafregister;
+- c) die Meldungen der während der Probezeit eingetretenen Tatsachen, die einen Entscheid der zuständigen Behörde erfordern;
+- d) die Kontrolle und nötigenfalls Entfernung eines Eintrags von Amtes wegen (Art. 369 und 369a StGB);
+- e) die Information der Öffentlichkeit und der Behörden im Bereich des automatisierten Strafregisters.
 
-b)
-c)
+###### Art. 30 b) Mitteilungsfrist
 
-auf Vorschlag der Dienststelle und durch Vermittlung seiner Mitglieder
-übernimmt er die Betreuung der Verurteilten im Hinblick auf ihre Wiedereingliederung;
-Gewährung einer finanziellen Hilfe im Rahmen der durch die Statuten
-festgesetzten Grenzen;
-das Departement und die Dienststelle in den ihnen unterbreiteten Fragen zu beraten.
+<sup>1</sup> Die Fristen für die Übermittlung von Strafbefehlen und Urteilen sind im EGStGB verankert.
 
-Die Walliser Vereinigung der Bewährungshilfe gilt nicht als Sozialdienst
-der Strafanstalten.
-2
+###### Art. 31 c) Auszug und Auskunft
 
-Art. 21
+<sup>1</sup> Die Mitteilung eines Strafregisterauszugs an Privatpersonen (Art. 371 StGB) ist ausschliesslich Sache des Bundesamtes für Justiz. Die Bestellung eines Strafregisterauszugs kann an den Poststellen erfolgen. Der Auszug kann ausserdem online bestellt werden.
 
-Leistungsauftrag
+###### Art. 32 Verordnung zum Strafgesetzbuch und zum Militärstrafgesetz
 
-Bevor ein Leistungsauftrag erteilt wird, muss sich die Dienststelle von der
-Sachkenntnis des beauftragten Spezialisten vergewissern und diesen über
-die ihm billigerweise obliegenden Verpflichtungen aufklären.
-1
+<sup>1</sup> Im Sinne der V-StGB-MStG:
 
-2
+- a) ist die Dienststelle die zuständige Behörde oder Vollzugsbehörde;
+- b) ist das Straf- und Massnahmenvollzugsgericht das zuständige Gericht, gegensätzliche Bestimmungen des Bundesrechts bleiben vorbehalten.
 
-Die Dienststelle überwacht die Ausführung des Auftrags nicht.
+# T1 Übergangsbestimmungen
 
-7
+###### Art. T1-1 Übergangsbestimmung
 
-311.200
-Art. 22
+<sup>1</sup> Für die in den Kapiteln 2 bis 4 behandelten Strafen und Massnahmen wird die vorliegende Verordnung ab ihrem Inkrafttreten angewendet.
 
-Informationspflicht
+###### Art. T1-2 Ersatzmassnahme für die Untersuchungshaft
 
-Der beauftragte Partner verpflichtet sich, die Dienststelle regelmässig
-über die Weiterführung und die Effektivität der Massnahme zu informieren
-und ihr jegliche Verweigerung der Behandlung durch den Probanten sowie
-das Scheitern der Übernahme mitzuteilen.
-1
+<sup>1</sup> Wenn als Ersatzmassnahme für die Untersuchungshaft eine Kontroll- oder Behandlungspflicht angeordnet wird, für deren Vollzug die Dienststelle zuständig ist, gelten sinngemäss die Bestimmungen der vorliegenden Verordnung zur Bewährungshilfe und den Weisungen.
 
-Der Probant hat dem sachdienlichen Datenaustausch zuzustimmen. Eine
-Verweigerung gilt als Entzug von der Bewährungshilfe.
-2
+# A1 Anhang 1 zu Artikel 4
 
-Art. 23
-1
+###### Art. A1-1 Katalog mit Handlungen, die unverzüglich zu melden sind
 
-Weisungen
+<sup>1</sup> Handlung in Zusammenhang mit dem rechtsmedizinischen Auftrag:
 
-Die Artikel 21 und 22 sind auf die Weisungen analog anzuwenden.
+- a) zweimaliges aufeinanderfolgendes und unentschuldigtes Fehlen an einer Psychotherapiesitzung;
+- b) Abbruch der therapeutischen Betreuung durch die verurteilte Person;
+- c) Nichtbefolgen der vorgeschriebene medikamentösen Behandlung, die im Rahmen der forensischen Behandlung angeordnet wurde;
+- d) Konsum von toxischen Substanzen, die auf eine Einstellungsänderung schliessen lassen (Alkohol, Drogen, Medikamente usw.);
+- e) Suizidgefahr;
+- f) notfallmässige Hospitalisierung aufgrund einer psychischen Dekompensation;
+- g) Vorhandensein von Faktoren oder Risikosituationen, die mit dem zuständigen Facharzt für Psychiatrie oder dem Psychologen besprochen und danach durch die gerichtliche oder administrative Behörde gemeldet werden.
 
-Art. 24
+<sup>2</sup> Verhaltensänderungen und veränderte Einstellung:
 
-Urinprobe
+- a) persistente Veränderung der Einstellung, wie zum Beispiel Passivität, Aggressivität oder Nervosität;
+- b) persistente Einstellungsänderung zur Psychotherapie, wie zum Beispiel eine Verringerung der aktiven Mitwirkung oder eine Verschlechterung der therapeutischen Allianz;
+- c) sehr aussergewöhnliche Äusserungen, welche ein Gefühl von Feindlichkeit, Rachegelüste, Drohungen gegen andere oder gegen die Behörden ausdrücken;
+- d) persistente Veränderung der Haltung gegenüber den begangenen Straftaten (Weigerung darüber zu reden, Negation oder Weigerung Verantwortung zu übernehmen);
+- e) Verhalten, das auf eine Phase der Dekompensation schliessen lässt;
+- f) beachtliche Schwierigkeiten, eine Konfliktsituation, eine Enttäuschung oder Frustration zu bewältigen;
+- g) ungewöhnliche Faszination für Gewaltaten, Waffen oder waffenähnliche Gegenständen, oder sexuelle Praktiken, die strafrechtlich geahndet werden.
 
-Der Verurteilte übernimmt die Kosten der Urinproben, welchen er unterliegt, wenn sein Vermögen oder sein Arbeitsverdienst dies zulässt.
-1
+<sup>3</sup> Rechtswidrige Handlungen:
 
-In den anderen Fällen werden die Kosten, die mit diesen Proben zusammenhängen, von demjenigen Kanton getragen, der die Massnahme angeordnet hat.
-2
+- a) Wissen um Tat- oder Fluchtvorbereitungen.
 
-7 Kommission zur Beurteilung der Gemeingefähr-lichkeit
-Art. 25
+CSW BO/Abl. 40/2017
 
-Ernennung der Mitglieder und Stellvertreter
+# Änderungstabelle - Nach Beschluss
 
-Die Kommission, welche die Gemeingefährlichkeit zu beurteilen hat, besteht unter anderem aus fünf Stellvertretern, welche vom Staatsrat für eine
-Verwaltungsperiode ernannt werden.
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 27.09.2017 | 01.01.2018 | Erlass | Erstfassung | BO/Abl. 40/2017 |
 
-Nach deren Ablauf können die Mitglieder und die Stellvertreter durch
-Staatsratsbeschluss in ihrem Amt bestätigt werden.
-2
+# Änderungstabelle - Nach Artikel
 
-Die Ernennung der Kommissionsmitglieder und der Stellvertreter, sowie
-allfällige Änderungen derselben werden im Amtsblatt veröffentlicht.
-3
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 27.09.2017 | 01.01.2018 | Erstfassung | BO/Abl. 40/2017 |
 
-Art. 26
-
-Vorsitz und interne Organisation
-
-Die Kommission wird durch den Vertreter des Anwaltsverbandes oder seinen Stellvertreter präsidiert.
-1
-
-2
-
-8
-
-Der Staatsrat ernennt den Präsidenten für eine Verwaltungsperiode.
-
-311.200
-3
-
-Im Übrigen organisiert sich die Kommission selbständig.
-
-Art. 27
-1
-
-Quorum
-
-Die Kommission tagt nur in Anwesenheit von fünf Mitgliedern gültig.
-
-Der leitende Arzt oder der stellvertretende Arzt eines kantonalen
-Psychiatriezentrums muss in jedem Fall anwesend sein.
-2
-
-Art. 28
-
-Ausstand
-
-Die Ausstandsgründe des Gesetzes über das Verwaltungsverfahren und
-die Verwaltungsrechtspflege sind für die Mitglieder der Kommission anwendbar. Artikel 62d Absatz 2 des Schweizerischen Strafgesetzbuches
-bleibt vorbehalten.
-1
-
-Wenn die Kommission infolge Verhinderung oder Ausstand ihrer Mitglieder
-und Stellvertreter nicht gültig tagen kann, ernennt der Staatsrat ein oder
-mehrere ausserordentliche Mitglieder. Die Kommission muss wie im Einführungsgesetz zum Schweizerischen Strafgesetzbuch vorgesehen zusammengesetzt sein.
-2
-
-Art. 29
-
-Entschädigung der Mitglieder und der Stellvertreter
-
-Die Entschädigung der Mitglieder und der Stellvertreter wird durch den
-Beschluss des Staatsrates über die Kommissionsentschädigungen geregelt.
-1
-
-Art. 30
-
-Anrufung der Kommission
-
-Die Behörde befasst die Kommission mit einer in ihrer Zuständigkeit liegenden relevanten Angelegenheit, indem sie jedem Mitglied ein Aktendossier zustellt. Nach Möglichkeit wird das Aktendossier elektronisch zugestellt.
-1
-
-Das Aktendossier hat umfassend zu sein und muss die Gesamtheit der
-Elemente erfassen, um die Gemeingefährlichkeit des Verurteilten feststellen zu können (Strafurteil, Strafvollzugsakte, psychiatrisches Gutachten
-usw.)
-2
-
-Art. 31
-
-Ergänzung der Untersuchung
-
-Jedes Mitglied der Kommission kann innerhalb von zehn Tagen seit Erhalt
-des Aktendossiers bei der sich mit der Sache befassenden Behörde verlangen, dass eine Ergänzung der Untersuchung durchgeführt wird.
-1
-
-9
-
-311.200
-Art. 32
-1
-
-Anhörung des Verurteilten und Dritter
-
-Die Kommission kann eine Anhörung des Verurteilten durchführen.
-
-Der Verurteilte hat persönlich zu erscheinen und kann sich nicht durch
-einen Beauftragten vertreten lassen; er kann jedoch einen Berater beiziehen.
-2
-
-Die Kommission kann zudem in Anwesenheit des Verurteilten alle Personen einvernehmen, die zur Kenntnis des Falles nützliche Erläuterungen abgeben können. Erfordern es die Umstände, kann die Drittperson in Abwesenheit des Verurteilten einvernommen werden. Diesem kann das Recht
-auf Kenntnisnahme des Protokolls verweigert werden; diesfalls ist Artikel 26
-des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege anwendbar.
-3
-
-4
-
-Die Aussagen der einvernommenen Personen werden protokolliert.
-
-Art. 33
-
-Frist zur Einreichung der Vormeinung
-
-Die Kommission hat ihre Vormeinung innert einer Frist von drei Monaten
-seit Anrufung einzureichen.
-1
-
-Art. 34
-
-Verfahren
-
-Wenn es die Umstände erlauben oder erfordern, kann eine Vormeinung
-auf dem Zirkulationsweg gefasst werden, wenn nicht ein Mitglied die Beratung verlangt oder der Verurteilte mündlich anzuhören ist.
-1
-
-Die Vormeinungen werden von der Mehrzahl der anwesenden Mitglieder
-abgegeben. Bei Stimmengleichheit gibt diejenige des Präsidenten den Ausschlag.
-2
-
-Die Kommission berät die ihr unterbreiteten Fällen in Abwesenheit der
-Betroffenen. Ihre Beratungen sind geheim.
-3
-
-4
-
-10
-
-Der Präsident redigiert und unterzeichnet die Vormeinung.
-
-311.200
-8 Übergangs- und Schlussbestimmungen
-Art. 35
-
-Übergangregelung
-a) Gerichtliche Busse
-
-Das für den Straf- und Massnahmenvollzug zuständige Departement kann
-den zu einer gerichtlichen Busse Verurteilten ermächtigen, diese gemäss
-altem Recht in Raten zu bezahlen.
-1
-
-Die Dienststelle kann den zu einer Busse Verurteilten ermächtigen, diese
-durch eine Arbeitsleistung abzuverdienen.
-2
-
-3
-
-Eine Stunde Arbeitsleistung entspricht:
-
-a)
-b)
-c)
-
-10 Franken/Busse für jenen Teil der Busse bis und mit 500 Franken;
-20 Franken/Busse für jenen Teil der Busse zwischen 501 und 1'000
-Franken;
-40 Franken/Busse für jenen Teil der Busse welcher 1'000 Franken
-übersteigt.
-
-Muss der Entscheid zum Abverdienen der Busse augrund des Verhaltens
-des Betroffenen widerrufen werden, so werden die Akten dem Richter zur
-Umwandlung des Bussenrestes in Haft übermittelt.
-4
-
-Im Übrigen sind die Bestimmungen über die gemeinnützige Arbeit analog
-anwendbar.
-5
-
-Art. 36
-
-b) Gemeinnützige Arbeit
-
-Eine Freiheitsstrafe von maximal 180 Tagen, ausgesprochen unter altem
-Recht, kann in Form der gemeinnützigen Arbeit vollzogen werden.
-1
-
-Das Gesuch um Vollzug der Strafe in Form der gemeinnützigen Arbeit
-muss schriftlich und spätestens innert einer Verwirkungsfrist von 20 Tagen
-nach der Zustellung der Vorladung, sich in der Strafanstalt zum Strafvollzug
-einzufinden, bei der Dienststelle eingereicht werden.
-2
-
-Die Dienststelle untersucht das Gesuch und informiert sich über die Persönlichkeit des Verurteilten; sie hört den Betroffenen an; im Falle des Nichterscheinens wird vermutet, dass der Betroffene auf den Vollzug der Strafe
-in Form der gemeinnützigen Arbeit verzichtet. Die Dienststelle entscheidet
-aufgrund des Gesuchs.
-3
-
-Im Übrigen finden die Bestimmungen des Bundesrechts und des kantonalen Rechts analog Anwendung.
-4
-
-11
-
-311.200
-Art. 37
-
-Aufhebung
-
-Alle nach Inkrafttreten dieser Verordnung widersprechenden Bestimmungen sind aufgehoben.
-1
-
-Art. 38
-
-Inkrafttreten
-
-Die vorliegende Verordnung wird im Amtsblatt publiziert, um im gleichen
-Zeitpunkt wie das Einführungsgesetz zum Schweizerischen Strafgesetzbuch in Kraft zu treten.
-1
-
-A1 Anhang 1 zu Artikel 1 *
-Art. A1-1 *
-1
-
-Tatsachen im Zusammenhang mit dem forensischen Mandat:
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-
-2
-
-Verhaltens- und Einstellungsänderungen:
-
-a)
-b)
-
-12
-
-zwei aufeinanderfolgende Abwesenheiten, ohne ersichtlichen Grund,
-an einer Psychotherapiesitzung;
-die Beendigung der therapeutischen Betreuung durch die verurteilte
-Person;
-nichtbefolgen der vorgeschriebene medikamentösen Behandlung
-angeordnet im Rahmen der forensischen Behandlung;
-Konsum von toxischen Substanzen, die auf eine Einstllungsänderung
-schliessen lassen (Alkohol, Drogen, Medikamente usw.);
-ein Suizidrisiko;
-notfallmässige Hospitalisation aufgrund einer psychischen Dekompensation;
-Vorhandensein von Faktoren oder Risikosituationen, gemeldet durch
-die gerichtliche und administrative Behörde, und zuvor mit dem beauftragten psychiatrischen Arzt oder Psychologen diskutiert.
-eine persistente Veränderung der Einstellung, wie zum Beispiel Passivität, Aggressivitär, Nervosität;
-eine persistente Einstellungsänderung zur Psychotherapie, wie zum
-Beispiel eine Verringerung der aktiven Mitbeteiligung und Verschlechterung der therapeutischen Allianz;
-
-311.200
-c)
-
-d)
-
-e)
-f)
-g)
-
-3
-
-ausserordentlich ungewohnte Erklärungen, welche ein Gefühl von
-Feindlichkeit, Rachegelüsten, Drohungen gegen andere oder die Behörde ausdrücke;
-eine persistente Veränderung der Haltung gegenüber den begangenen Straftaten (Verweigerung, darüber zu reden, Negation oder Verweigerung der Verantwortungsübernahme);
-ein Verhalten gekennzeichnet durch eine Phase von Dekompensation;
-eine beachtliche Schwierigkeit eine Konfliktsituation, eine Enttäuschung oder Frustration zu bewältigen;
-ein ungewöhnlicher Anreiz für Gewaltat, die Waffen oder verwandte
-Objekte, oder sexuell geahndete Aktivitäten aus dem Strafgesetzbuch.
-
-Widerrechtliche Handlungen:
-
-a)
-
-die Kenntnis von Vorbereitungen einer Straftat oder einer Flucht.
-
-13
-
-311.200
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-04.10.2006
-
-Inkrafttreten
-01.01.2007
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-27.05.2015
-27.05.2015
-27.05.2015
-
-03.07.2015
-03.07.2015
-03.07.2015
-
-Art. 2
-Titel A1
-Art. A1-1
-
-totalrevidiert
-eingefügt
-eingefügt
-
-14
-
-Quelle Publikation
-BO/Abl. 42/2006,
-52/2006
-BO/Abl. 27/2015
-BO/Abl. 27/2015
-BO/Abl. 27/2015
-
-311.200
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-04.10.2006
-
-Inkrafttreten
-01.01.2007
-
-Änderung
-Erstfassung
-
-Art. 2
-Titel A1
-Art. A1-1
-
-27.05.2015
-27.05.2015
-27.05.2015
-
-03.07.2015
-03.07.2015
-03.07.2015
-
-totalrevidiert
-eingefügt
-eingefügt
-
-Quelle Publikation
-BO/Abl. 42/2006,
-52/2006
-BO/Abl. 27/2015
-BO/Abl. 27/2015
-BO/Abl. 27/2015
-
-15
+[^1]: In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann oder Frau.
