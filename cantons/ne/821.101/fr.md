@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.101"
 title: "Règlement d'application de la loi d'introduction de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2017-09-20"
-source: "https://www.lexfind.ch/tolv/54796/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/54797/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10311"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ d'application de la loi d'introduction de la loi fédérale sur
 l'assurance-maladie (RALILAMal)
 
 Etat au
-20 septembre 2017
+er
+1 janvier 2018
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
@@ -448,12 +449,12 @@ règle générale, le début et la fin des subsides doivent correspondre au
 début et à la fin de l’aide sociale matérielle. Le département peut prévoir des
 exceptions.
 b) personnes
-Art. 29 1Les personnes bénéficiaires de prestations complémentaires à
+Art. 297) 1Les personnes bénéficiaires de prestations complémentaires à
 bénéficiaires de
 l'AVS/AI sont classifiées d'office dans la classification des bénéficiaires dont la
 prestations
-complémentaire prime est subventionnée intégralement jusqu'à concurrence du montant fixé
-chaque année par le Département fédéral de l'intérieur.
+complémentaire prime est subventionnée jusqu'à concurrence du montant fixé chaque année
+par le Département fédéral de l'intérieur.
 s à l'AVS/AI
 2La
 
@@ -475,28 +476,33 @@ c) bénéficiaires
 d'aides
 individuelles
 
-Art. 29a7) Ont droit au subside de leur prime jusqu'à concurrence du montant
+Art. 29a8) Ont droit au subside de leur prime jusqu'à concurrence du montant
 fixé chaque année par le Département fédéral de l'intérieur les personnes qui:
-- vivent en permanence pour une longue période dans un EMS autorisé au
-sens de la loi de santé (LS), du 6 février 19958), et
+
 7)
+8)
 
 6
 
+er
+
+Teneur selon A du 14 novembre 2017 (FO 2017 N° 46) avec effet au 1 janvier 2018
 Introduit par A du 20 février 2017 (FO 2017 N° 8) avec effet au 1er mars 2017
 
 821.101
+- vivent en permanence pour une longue période dans un EMS autorisé au
+sens de la loi de santé (LS), du 6 février 19959), et
 - disposent d’un revenu déterminant supérieur aux dépenses reconnues
-selon la loi fédérale sur les prestations complémentaires (LPC)9) mais sont
+selon la loi fédérale sur les prestations complémentaires (LPC)10) mais sont
 au bénéfice d'une aide individuelle annuelle, au sens de l'article 23 de la loi
 sur le financement des établissements médicaux-sociaux (LFinEMS), du 28
-septembre 201010), qui est supérieure à la prime moyenne cantonale pour le
+septembre 201011), qui est supérieure à la prime moyenne cantonale pour le
 groupe d'âge considéré de l'année en question.
 d) personnes de
 condition
 indépendante
 
-Art. 3011) 1Les assurés de condition indépendante au sens du recensement
+Art. 3012) 1Les assurés de condition indépendante au sens du recensement
 fiscal perçoivent un subside chaque année sur demande conformément à
 l'article 17, alinéa 1, 2e phrase, LILAMal.
 2L'office
@@ -529,18 +535,44 @@ a) taxation
 ordinaire;
 principe
 
-Art. 31 La décision de taxation ordinaire de l'année courante est
+Art. 3113) La décision de taxation ordinaire de l'année courante est
 déterminante pour l'établissement de la classification annuelle. Est réputée
 ordinaire la décision de taxation portant sur une période annuelle de 360 jours.
 L'article 32 est réservé.
+2
 
+L’office informe les assurés lorsque leur revenu déterminant s’inscrit dans les
+normes de classification pouvant donner droit à un subside. Celui-ci doit être
+confirmé par les assurés dans un délai de 30 jours à compter de la date de
+notification. L’office se réserve le droit d’effectuer des contrôles portant sur les
+conditions d’octroi des subsides conformément à l’article 28a de la loi
+d’introduction de la loi fédérale sur l’assurance-maladie (LILAMal).
 b) date d'effet de
 la classification
 
-Art. 32 1Lorsque la taxation fiscale de l'année courante a été déposée par
-l'assuré dans le délai ordinaire prescrit par le service compétent pour la
+Art. 3214) 1Lorsque la déclaration fiscale de l'année courante a été déposée
+par l'assuré dans le délai ordinaire prescrit par le service compétent pour la
 taxation, la classification prend effet au 1er janvier de l'année courante si elle
 est en sa faveur, au 1er du mois suivant si elle est en sa défaveur.
+9)
+
+RSN 800.1
+RS 831.30
+11)
+832.30
+12)
+Teneur selon A du 20 février 2017 (FO 2017 N° 8) avec effet au 1er mars 2017
+13)
+er
+Teneur selon A du 14 novembre 2017 (FO 2017 N° 46) avec effet au 1 janvier 2018
+14)
+er
+Teneur selon A du 14 novembre 2017 (FO 2017 N° 46) avec effet au 1 janvier 2018
+10)
+
+7
+
+821.101
 2Lorsqu'un
 
 délai supplémentaire a été accordé par l'autorité de taxation
@@ -553,20 +585,6 @@ courante dans le délai ordinaire imparti par le service compétent pour la
 taxation sans avoir obtenu de ce service un délai supplémentaire, il est
 classifié d'office dans le groupe des personnes non bénéficiaires avec effet au
 1er avril de l'année courante. L'assuré est reclassifié à sa demande selon la
-
-8)
-
-RSN 800.1
-RS 831.30
-10)
-832.30
-11)
-Teneur selon A du 20 février 2017 (FO 2017 N° 8) avec effet au 1er mars 2017
-9)
-
-7
-
-821.101
 procédure prévue pour la classification intermédiaire au sens de l'article 18
 LILAMal.
 4Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale de l'année
@@ -624,11 +642,14 @@ Classification
 personnelle des
 mineurs
 
+8
+
 Art. 37 Exceptionnellement, lorsque les circonstances le justifient, l'office
 peut, même en l’absence de revenu, classifier l’enfant mineur pour lui-même,
 notamment en raison d’un placement ou lorsque l’enfant est pourvu d’un
 tuteur.
 
+821.101
 Personnes en
 Art. 38 1Si l’assuré majeur n’a pas encore de formation, ses père et mère
 formation initiale
@@ -644,10 +665,6 @@ dès 26 ans
 du GSR. L'office peut procéder à une classification d'office lorsqu'il constate
 
 que les conditions sont réunies.
-
-8
-
-821.101
 3L'office
 
 apprécie la situation en tenant compte de l’ensemble des
@@ -680,17 +697,17 @@ des intéressés.
 b) Procédure
 d'octroi
 
-Art. 39 1Le subside peut être demandé, pour l'année courante, jusqu'au 31
-décembre de chaque année. La date de la réception de la demande par le
-GSR est déterminante.
-2Le subside prend effet dès le mois du début de la formation, mais au plus tôt
+Art. 3915) 1La date de la demande est déterminante pour l’octroi du subside
+conformément à l’article 18, alinéa 3 LILAMal.
+2
 
-au 1er janvier de l'année courante jusqu’au terme de l'année civile courante.
-Sont réservés l'interruption ou la fin de la formation en cours d'année.
-3L'office
+Le subside est accordé dès le mois du dépôt de la demande de prestations
+sociales, jusqu’au terme de l’année civile. Sont réservées l’interruption ou la fin
+de la formation en cours d’année.
+3
 
-peut accorder le subside pour une durée plus longue lorsque la
-formation s'étend sur plusieurs années.
+L’office peut prolonger l’octroi du subside, lorsque la formation s’étend sur
+plusieurs années.
 Personnes
 reprenant une
 formation
@@ -707,6 +724,15 @@ Art. 41 L'office, peut, sur demande, accorder des subsides extraordinaires,
 indépendamment du revenu déterminant. Il en fixe le début, la fin et, le cas
 échéant, les éventuelles conditions de restitution.
 
+15)
+
+er
+
+Teneur selon A du 14 novembre 2017 (FO 2017 N° 46) avec effet au 1 janvier 2018
+
+9
+
+821.101
 Classification
 intermédiaire
 
@@ -718,9 +744,6 @@ c) les revenus de l’assuré se modifient durablement, notamment par suite de
 la perte d’un emploi ou d’un changement d’orientation professionnelle, pour
 autant que la modification entraîne une diminution de revenus d’au moins
 20%.
-9
-
-821.101
 2Une
 
 période de chômage partiel ne donne pas droit à une classification
@@ -781,6 +804,9 @@ de subside.
 
 la suppression du subside. L'office en fixe, le cas échéant, l’effet rétroactif.
 
+10
+
+821.101
 Section 2: Restitution de subsides indûment perçus
 Décision de
 restitution
@@ -792,9 +818,6 @@ Art. 48
 2L'étendue de l'obligation de restituer est fixée par une décision.
 3L'office indique la possibilité d'une remise dans la décision de restitution.
 
-10
-
-821.101
 Remise
 
 Art. 49 1La restitution entière ou partielle des subsides alloués indûment ne
@@ -819,7 +842,7 @@ Art. 50 1Il y a situation difficile lorsque les dépenses reconnues selon l'alin
 a) comme montant destiné à la couverture des besoins vitaux: les montants
 maximaux indiqués à l'article 3b, alinéa 1, lettre a, de la loi fédérale sur les
 prestations complémentaires à l'assurance-vieillesse, survivants et invalidité
-(LPC), du 15 mars 196512);
+(LPC), du 15 mars 196516);
 b) comme loyer et accessoires: le montant réel, mais au plus, le montant
 maximal au sens de l'article 5, alinéa 1, lettre b, LPC;
 c) comme montant pour l'assurance obligatoire des soins: les primes réelles,
@@ -849,6 +872,13 @@ a) les ressources totales en espèces ou en nature provenant de l'exercice
 d'une activité lucrative;
 b) les autres éléments de revenus prévus à l'article 3c, lettres b à h, LPC.
 
+16)
+
+RS 831.30
+
+11
+
+821.101
 Section 3: Droits et obligations des assureurs
 Etablissement des
 décomptes avec
@@ -860,14 +890,6 @@ la transmet aux assureurs pour vérification.
 3Après contrôle, l'office établit un décompte définitif par assureur et décide du
 
 règlement des soldes.
-
-12)
-
-RS 831.30
-
-11
-
-821.101
 Versement des
 subsides aux
 assureurs
@@ -941,6 +963,9 @@ Art. 58 Lorsque l’assuré reçoit une aide sociale matérielle, les autorités
 compétentes peuvent exiger des assureurs qu’ils versent leurs prestations en
 leurs mains ou celles de tiers.
 
+12
+
+821.101
 Remboursement
 du contentieux
 
@@ -954,9 +979,6 @@ l’exécution forcée.
 
 la procédure d’exécution forcée.
 
-12
-
-821.101
 CHAPITRE IV
 Dispositions finales
 Dispositions
@@ -965,19 +987,19 @@ modifiées
 Art. 60 Sont modifiés dès l’entrée en vigueur du présent règlement:
 a) la directive relative à l'assurance-maladie des requérants d'asile, des
 personnes admises à titre provisoire et des personnes à protéger, du 23
-décembre 200513)
+décembre 200517)
 Préambule
 Vu le règlement d'application de la loi fédérale sur l'assurance-maladie
 (RALILAMal), du 18 décembre 2013
 b) l'Arrêté d'application de l'ordonnance fédérale relative au relèvement des
-limites de revenu introduit dans la LAMal, du 10 septembre 199614)
+limites de revenu introduit dans la LAMal, du 10 septembre 199618)
 Article 2 alinéa 2
 Sous réserve de l'article 29 RALILAMal
 
 Abrogation
 
 Art. 61 Le Règlement d'application de la loi d'introduction de la loi fédérale
-sur l'assurance-maladie (RALILAMal), du 31 janvier 199615), est abrogé.
+sur l'assurance-maladie (RALILAMal), du 31 janvier 199619), est abrogé.
 
 Entrée en vigueur
 
@@ -990,12 +1012,12 @@ Art. 62
 sera publié dans la Feuille officielle et sera inséré au Recueil de la
 législation neuchâteloise.
 
-13)
+17)
 
 RSN 132.092
 RSN 821.106
-15)
+19)
 FO 1996 N° 10
-14)
+18)
 
 13
