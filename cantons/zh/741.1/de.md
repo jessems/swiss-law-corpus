@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "741.1"
 title: "Verkehrsabgabengesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://zh.odat.ch/cc/741.1-083.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/741.1-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21979"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -79,13 +79,13 @@ Bei verspäteter Rückgabe der Kontrollschilder sowie bei unberechtigter Inverke
 - b. Fahrzeuge mit besonderer Antriebsart,
 - c. Fahrzeuge mit besonderen Bewilligungen.
 
-<sup>2</sup> Er setzt die Verkehrsabgaben für die Fahrzeugarten der landwirtschaftlichen Motorfahrzeuge fest. Die Verkehrsabgaben betragen höchstens Fr. 200. Für landwirtschaftliche Anhänger wird keine Verkehrsabgabe erhoben.
+<sup>2</sup> Er setzt die Verkehrsabgaben für die Fahrzeugarten der landwirtschaftlichen Motorfahrzeuge und der Veteranenfahrzeuge fest. Die Verkehrsabgaben für landwirtschaftliche Motorfahrzeuge betragen höchstens Fr. 200, für Veteranenfahrzeuge höchstens Fr. 400. Für Anhänger dieser beiden Fahrzeugarten wird keine Verkehrsabgabe erhoben.[^9]
 
 <sup>3</sup> Der Regierungsrat setzt den Betrag fest, bis zu dem wegen der Umtriebe die Verkehrsabgabe nicht erhoben oder nicht zurückerstattet wird.
 
-###### § 10a[^9]
+###### § 10a[^10]
 
-<sup>1</sup> Die Verkehrsabgaben für leichte Motorwagen, die bei der ersten Inverkehrsetzung den zwei besten Kategorien nach dem Ausführungsrecht des Bundes zum Energiegesetz vom 26. Juni 1998[^10] und zum Umweltschutzgesetz vom 7. Oktober 1983[^11] angehören, werden für das laufende und die drei folgenden Kalenderjahre wie folgt ermässigt:
+<sup>1</sup> Die Verkehrsabgaben für leichte Motorwagen, die bei der ersten Inverkehrsetzung den zwei besten Kategorien nach dem Ausführungsrecht des Bundes zum Energiegesetz vom 26. Juni 1998[^11] und zum Umweltschutzgesetz vom 7. Oktober 1983[^12] angehören, werden für das laufende und die drei folgenden Kalenderjahre wie folgt ermässigt:
 
 - a. um 80%, wenn die Motorwagen der besten Kategorie angehören,
 - b. um 50%, wenn die Motorwagen der zweitbesten Kategorie angehören.
@@ -98,15 +98,15 @@ Bei verspäteter Rückgabe der Kontrollschilder sowie bei unberechtigter Inverke
 
 Der Regierungsrat bezeichnet die Amtsstellen, welche die Verkehrsabgaben erheben.
 
-###### § 12[^12]
+###### § 12[^13]
 
-Der Reinertrag der Verkehrsabgaben ist dem Strassenfonds gemäss Strassengesetz[^13] gutzuschreiben.
+Der Reinertrag der Verkehrsabgaben ist dem Strassenfonds gemäss Strassengesetz[^14] gutzuschreiben.
 
 # II. Vollzug des Strassenverkehrsrechts des Bundes
 
 ###### § 13
 
-<sup>1</sup> Der Regierungsrat bezeichnet die Amtsstellen, welche die Fahrzeuge und die Führer prüfen, die Fahrzeug- und Führerausweise erteilen und entziehen, die Fahrradkennzeichen ausgeben und alle übrigen Aufgaben besorgen, welche die Bundesgesetzgebung über den Strassenverkehr[^14] den Kantonen überträgt oder vorbehält.
+<sup>1</sup> Der Regierungsrat bezeichnet die Amtsstellen, welche die Fahrzeuge und die Führer prüfen, die Fahrzeug- und Führerausweise erteilen und entziehen, die Fahrradkennzeichen ausgeben und alle übrigen Aufgaben besorgen, welche die Bundesgesetzgebung über den Strassenverkehr[^15] den Kantonen überträgt oder vorbehält.
 
 <sup>2</sup> ...[^8]
 
@@ -116,7 +116,7 @@ Die zuständige Direktion des Regierungsrates setzt die Prüfungs- und Verwaltun
 
 ###### § 15
 
-<sup>1</sup> Der Halter eines Motorfahrzeuges oder Fahrrades ist verpflichtet, der Polizei Auskunft zu geben, wer das Fahrzeug geführt oder wem er es überlassen hat. Vorbehalten bleibt das Recht, der Polizei in sinngemässer Anwendung der Bestimmungen der Strafprozessordnung[^15] über das Zeugnisverweigerungsrecht die Auskunft zu verweigern.
+<sup>1</sup> Der Halter eines Motorfahrzeuges oder Fahrrades ist verpflichtet, der Polizei Auskunft zu geben, wer das Fahrzeug geführt oder wem er es überlassen hat. Vorbehalten bleibt das Recht, der Polizei in sinngemässer Anwendung der Bestimmungen der Strafprozessordnung[^16] über das Zeugnisverweigerungsrecht die Auskunft zu verweigern.
 
 <sup>2</sup> Der gewerbsmässige Vermieter von Motorfahrzeugen oder Fahrrädern hat ausserdem ein Verzeichnis der Mieter zu führen, in das die Polizei jederzeit Einsicht nehmen kann.
 
@@ -128,11 +128,11 @@ Die zuständige Direktion des Regierungsrates setzt die Prüfungs- und Verwaltun
 
 <sup>2</sup> Der Regierungsrat kann diese Befugnis durch Verordnung[^7] allen oder einzelnen Gemeinden übertragen.
 
-<sup>3</sup> Der Regierungsrat kann den Verkehr von Motorfahrzeugen zu Sport- und Vergnügungszwecken abseits öffentlicher Verkehrsflächen im Sinne des Strassenverkehrsrechts des Bundes[^14] einschränken oder untersagen.
+<sup>3</sup> Der Regierungsrat kann den Verkehr von Motorfahrzeugen zu Sport- und Vergnügungszwecken abseits öffentlicher Verkehrsflächen im Sinne des Strassenverkehrsrechts des Bundes[^15] einschränken oder untersagen.
 
 ###### § 17
 
-<sup>1</sup> Der Regierungsrat erlässt durch Verordnung[^7] die nötigen weiteren Vorschriften zum Vollzug des Strassenverkehrsrechts des Bundes[^14].
+<sup>1</sup> Der Regierungsrat erlässt durch Verordnung[^7] die nötigen weiteren Vorschriften zum Vollzug des Strassenverkehrsrechts des Bundes[^15].
 
 <sup>2</sup> Die zuständige Direktion des Regierungsrates sorgt für die Durchführung des Verkehrsunterrichts für Motorfahrzeugführer und Radfahrer, die wiederholt Verkehrsregeln übertreten haben.[^1]
 
@@ -140,13 +140,13 @@ Die zuständige Direktion des Regierungsrates setzt die Prüfungs- und Verwaltun
 
 # III. Straf- und Schlussbestimmungen
 
-###### § 18[^16]
+###### § 18[^17]
 
 Zuwiderhandlungen gegen die Vorschriften dieses Gesetzes oder der gestützt darauf erlassenen Verordnungen werden mit Busse bestraft. In leichten Fällen kann ein Verweis erteilt werden.
 
 ###### § 19
 
-Das Gesetz betreffend das Strassenwesen vom 20. August 1893 wird wie folgt abgeändert: . . .[^17]
+Das Gesetz betreffend das Strassenwesen vom 20. August 1893 wird wie folgt abgeändert: . . .[^18]
 
 ###### § 20
 
@@ -173,7 +173,7 @@ Für leichte Motorwagen, die längstens drei Jahre vor Inkrafttreten dieses Gese
 
 <sup>3</sup> Die Ermässigung der Verkehrsabgaben ist bis zur Einführung der Energie- oder Umweltetikette für Lieferwagen befristet.
 
-# Anhang[^9]
+# Anhang[^10]
 
 | 1. Lastwagen, schwere Sattelschlepper und (§ 2 Abs. 1 lit. a) a. Gesamtgewicht: |  |  |  | Gesellschaftswagen |  |
 |---|---|---|---|---|---|
@@ -212,7 +212,7 @@ Für leichte Motorwagen, die längstens drei Jahre vor Inkrafttreten dieses Gese
 | von | 3001 | bis | 3200 kg | Fr. | 790 |
 | von | 3201 | bis | 3500 kg | Fr. | 930 |
 | über 3500 kg: |  |  |  |  |  |
-| Zuschlag für je weitere volle oder angebrochene 500 kg Gesamtgewicht 3. Motorräder mit Hubkolbenmotor (§ 2 Abs. 1 lit. a. Hubraum: bis 300 cm<sup>3</sup> Hubraum Zuschlag für je weitere volle oder angebrochene 100 cm<sup>3</sup> Hubraum |  |  |  | Fr. c) | 260 |
+| Zuschlag für je weitere volle oder angebrochene 500 kg Gesamtgewicht 3. Motorräder mit Hubkolbenmotor (§ 2 Abs. 1 lit. c) a. Hubraum: bis 300 cm<sup>3</sup> Hubraum Zuschlag für je weitere volle oder angebrochene 100 cm<sup>3</sup> Hubraum |  |  |  | Fr. | 260 |
 | Fr. | 34 |  |  |  |  |
 | Fr. | 9 |  |  |  |  |
 | b. Abgaskategorie: |  |  |  |  |  |
@@ -230,13 +230,14 @@ Für leichte Motorwagen, die längstens drei Jahre vor Inkrafttreten dieses Gese
 [^6]: Fassung gemäss G vom 2. Dezember 1990 (OS 51, 359). In Kraft seit 1. Januar 1991.
 [^7]: LS 741.11.
 [^8]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^9]: Eingefügt durch G vom 28. November 2011 (OS 68, 457; ABl 2010, 814). In Kraft seit 1. Januar 2014.
-[^10]: SR 730.0.
-[^11]: SR 814.01.
-[^12]: Fassung gemäss Strassengesetz vom 27. September 1981 (OS 48, 273). In Kraft seit 1. Januar 1983 (OS 48, 618).
-[^13]: LS 722.1.
-[^14]: SR 741.
-[^15]: LS 321.
-[^16]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^17]: Text siehe OS 42, 356.
-[^18]: Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
+[^9]: Fassung gemäss G vom 3. April 2017 (OS 72, 451; ABl 2016-11-04). In Kraft seit 1. Januar 2018.
+[^10]: Eingefügt durch G vom 28. November 2011 (OS 68, 457; ABl 2010, 814). In Kraft seit 1. Januar 2014.
+[^11]: SR 730.0.
+[^12]: SR 814.01.
+[^13]: Fassung gemäss Strassengesetz vom 27. September 1981 (OS 48, 273). In Kraft seit 1. Januar 1983 (OS 48, 618).
+[^14]: LS 722.1.
+[^15]: SR 741.
+[^16]: LS 321.
+[^17]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^18]: Text siehe OS 42, 356.
+[^19]: Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
