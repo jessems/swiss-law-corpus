@@ -5,1101 +5,617 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1949/1093_1185_1137"
 title: "Verordnung der Bundesversammlung vom 30. März 1949 über die Verwaltung der Armee (VBVA)"
 short: "VBVA"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/1093_1185_1137/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1949-1093_1185_1137-20070101-de-pdf-a.pdf"
-format: "pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/1093_1185_1137/20180101/de/xml/fedlex-data-admin-ch-eli-cc-1949-1093_1185_1137-20180101-de-xml-5.xml"
+format: "akn"
 ---
 
-Verordnung der Bundesversammlung
-über die Verwaltung der Armee
-
 510.30
 
-(VBVA)1
-vom 30. März 1949 (Stand am 27. Dezember 2006)
+Verordnung der Bundesversammlung<br>über die Verwaltung der Armee
+
+(VBVA)[^1]
+
+vom 30. März 1949 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 29 und 149 des Militärgesetzes vom 3. Februar 19952 (MG),3
-nach Einsicht in eine Botschaft des Bundesrates vom 10. August 19484,
+
+gestützt auf Artikel 29 Absatz 2 des Militärgesetzes vom 3. Februar 1995[^2] (MG),[^3] <br>nach Einsicht in eine Botschaft des Bundesrates vom 10. August 1948[^4],
+
 beschliesst:
 
-I. Kommissariatsdienst5
-1. Zuständigkeit6
-Art. 1
-1 Das Bundesamt für Betriebe des Heeres7 ist die Zentralstelle für den Kommissa-
+# I. Kommissariatsdienst[^5]
 
-riatsdienst. Zum Kommissariatsdienst gehören das Rechnungs-, Verpflegungs-,
-Betriebsstoff- und Unterkunftswesen der Armee.8
-2 Im Verkehr mit den Kantonen, Gemeinden und Privaten kann das Oberkriegskom-
+## 1. Zuständigkeit[^6]
 
-missariat nach Bedarf die Vermittlung der kantonalen Militärbehörden in Anspruch
-nehmen.
-Art. 2
-1 Die Eidgenössische Finanzverwaltung ist die Zentralstelle für den Geldverkehr.
-2 Die Eidgenössische Finanzkontrolle ist die Oberrevisionsstelle.
+###### Art. 1
 
-AS 1949 II 1093
-1
-Fassung gemäss Ziff. I der V der BVers vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
-(AS 2002 3641, 2003 4005; BBl 2002 858).
-2
-SR 510.10
-3
-Fassung gemäss Ziff. I der V der BVers vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
-(AS 2002 3641, 2003 4005; BBl 2002 858).
-4
-BBl 1948 II 1053
-5
-Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
-6
-Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
-7
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
-8
-Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
+<sup>1</sup> Die Logistikbasis der Armee[^7] ist die Zentralstelle für den Kommissariatsdienst. Zum Kommissariatsdienst gehören das Rechnungs‑, Verpflegungs‑, Betriebsstoff- und Unterkunftswesen der Armee.[^8]
 
-1
+<sup>2</sup> Im Verkehr mit den Kantonen, Gemeinden und Privaten kann das Truppenrechnungswesen[^9] nach Bedarf die Vermittlung der kantonalen Militärbehörden in Anspruch nehmen.
 
-510.30
+###### Art. 2
 
-Organisation und Verwaltung
+<sup>1</sup> Die Eidgenössische Finanzverwaltung ist die Zentralstelle für den Geldverkehr.
 
-Art. 39
-1 Das Bundesamt für Betriebe des Heeres hat die Oberleitung des Kommissariats-
+<sup>2</sup> Die Eidgenössische Finanzkontrolle ist die Oberrevisionsstelle.
 
-dienstes im Ausbildungsdienst sowie im Assistenz- und im Aktivdienst.10
-2 Die Chefs Kommissariatsdienst11, Kommissariatsoffiziere, Quartiermeister, Fourie-
+###### Art. 3[^10]
 
-re, ...12 und Fouriergehilfen, sofern diese mit der Rechnungs- und Geschäftsführung
-beauftragt sind, leiten und besorgen den Kommissariatsdienst der Stäbe und Einheiten der Armee sowie der Schulen und Kurse.
-Art. 413
-1 Die Kommandanten überwachen den Kommissariatsdienst in ihrem Kommando-
+<sup>1</sup> Die Logistikbasis der Armee hat die Oberleitung des Kommissariatsdienstes im Ausbildungsdienst sowie im Assistenz- und im Aktivdienst.[^11]
 
-bereich.
-2 Das Bundesamt für Betriebe des Heeres, die Chefs Kommissariatsdienst und die
+<sup>2</sup> Die Chefs Kommissariatsdienst, die Quartiermeister, Fouriere und die mit der Rechnungs- und Geschäftsführung beauftragten Truppenbuchhalter leiten und besorgen den Kommissariatsdienst der Stäbe und Einheiten der Armee sowie der Schulen und Kurse.[^12]
 
-Quartiermeister kontrollieren als fachtechnische Aufsichtsorgane den Kommissariatsdienst der Armee, der Grossen Verbände und der Truppenkörper. Die Kommandanten der Grossen Verbände und der Truppenkörper haben dafür zu sorgen, dass die
-ihnen unterstellten Chefs Kommissariatsdienst und Quartiermeister ihre Kontrollaufgaben erfüllen.
+###### Art. 4[^13]
 
-2. Rechnungswesen14
-Art. 515
-1 Die Einheiten und Stäbe sind administrativ selbständig. Der Rechnungsführer der
+<sup>1</sup> Die Kommandanten überwachen den Kommissariatsdienst in ihrem Kommandobereich.
 
-Einheit oder des Stabes führt die Truppenbuchhaltung.
-2 Die Versorgungsformationen führen zudem die Fachdienstbuchhaltung.
+<sup>2</sup> Die Logistikbasis der Armee, die Chefs Kommissariatsdienst[^14] und die Quartiermeister kontrollieren als fachtechnische Aufsichtsorgane den Kommissariatsdienst der Armee, der Grossen Verbände und der Truppenkörper. Die Kommandanten der Grossen Verbände und der Truppenkörper haben dafür zu sorgen, dass die ihnen unterstellten Chefs Kommissariatsdienst und Quartiermeister ihre Kontrollaufgaben erfüllen.
 
-Art. 6
-1 Im Dienstbetrieb ist bei allen Ausgaben grösste Sparsamkeit zu üben. Alle nicht
+## 2. Rechnungswesen[^15]
 
-notwendigen Ausgaben sind zu vermeiden.
+###### Art. 5[^16]
 
-9
-10
-11
-12
-13
-14
-15
+<sup>1</sup> Die Einheiten und Stäbe sind administrativ selbständig. Der Rechnungsführer der Einheit oder des Stabes führt die Truppenbuchhaltung.
 
-2
+<sup>2</sup> …[^17]
 
-Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
-Fassung gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit
-1. Jan. 1996 (SR 510.10).
-Bezeichnung gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit
-1. Jan. 1996 (SR 510.10). Diese Änd. ist im ganzen Erlass berücksichtigt.
-Bezeichnung gestrichen durch Ziff. 3 des Anhangs zum BG vom 22. Juni 1990
-(AS 1990 1882; BBl 1989 II 1194).
-Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
-Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
-Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
+###### Art. 6
 
-Verwaltung der Armee – V der BVers
+<sup>1</sup> Im Dienstbetrieb ist bei allen Ausgaben grösste Sparsamkeit zu üben. Alle nicht notwendigen Ausgaben sind zu vermeiden.
 
-510.30
+<sup>2</sup> Die Logistikbasis der Armee kann Weisungen zum Vollzug dieses Grundsatzes erlassen.[^18]
 
-2 Das Bundesamt für Betriebe des Heeres kann Weisungen zum Vollzug dieses
+###### Art. 7
 
-Grundsatzes erlassen.16
+<sup>1</sup> Die Logistikbasis der Armee revidiert die Buchhaltungen der Truppe. Die Eidgenössische Finanzkontrolle erledigt die Oberrevision innert eines Jahres nach Eingang der Buchhaltungen beim Truppenrechnungswesen.[^19]
 
-...17
-Art. 7
-1 Das Bundesamt für Betriebe des Heeres revidiert die Buchhaltungen der Truppe.
+<sup>2</sup> Werden der Truppe Revisionsbemerkungen mitgeteilt, so muss sie der Logistikbasis der Armee innert zweier Monate eine schriftliche Stellungnahme einreichen. Jedermann ist verpflichtet, die zur Aufklärung notwendige Auskunft zu erteilen.[^20]
 
-Die Eidgenössische Finanzkontrolle erledigt die Oberrevision innert eines Jahres
-nach Eingang der Buchhaltungen beim Oberkriegskommissariat.18
-2 Werden der Truppe Revisionsbemerkungen mitgeteilt, so muss sie dem Bundesamt
+<sup>3</sup> Über streitige Forderungen, die aus Revisionsbemerkungen entstehen, entscheidet die Logistikbasis der Armee.[^21]
 
-für Betriebe des Heeres innert zweier Monate eine schriftliche Stellungnahme einreichen. Jedermann ist verpflichtet, die zur Aufklärung notwendige Auskunft zu erteilen.19
-3 Über streitige Forderungen, die aus Revisionsbemerkungen entstehen, entscheidet
+###### Art. 8[^22]
 
-die Logistikbasis der Armee.20
-Art. 821
-Das Bundesamt für Betriebe des Heeres bewahrt die Buchhaltungen der Einheiten
-und Stäbe sowie der Schulen und Kurse während fünf Jahren auf.
+Die Logistikbasis der Armee bewahrt sämtliche Buchhaltungen und die dazugehörigen Dokumente während fünf Jahren auf.
 
-3.22 Inventarwesen
-Art. 9
-1 Über
+## 3.[^23] Inventarwesen
 
-alle von den Truppen angeschafften Gegenstände von bleibendem Wert
-(Inventargegenstände) ist eine Inventarkontrolle zu führen.
+###### Art. 9
 
-2 Dem Bundesamt für Betriebe des Heeres obliegt die Oberleitung des Inventar-
+<sup>1</sup> Über alle von den Truppen angeschafften Gegenstände von bleibendem Wert (Inventargegenstände) ist eine Inventarkontrolle zu führen.
 
-wesens der Armee.
-3 Die Truppenkommandanten haben für die lückenlose Führung und Kontrolle der
+<sup>2</sup> Der Logistikbasis der Armee obliegt die Oberleitung des Inventarwesens der Armee.
 
-Inventare zu sorgen.
-16
-17
-18
-19
-20
+<sup>3</sup> Die Truppenkommandanten haben für die lückenlose Führung und Kontrolle der Inventare zu sorgen.
 
-21
-22
+<sup>4</sup> Die Chefs Kommissariatsdienst und die Quartiermeister führen anlässlich der vorgeschriebenen Kassenrevisionen auch die Revision der Inventare durch.[^24]
 
-Eingefügt durch Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
-Titel aufgehoben durch Ziff. I des BB vom 21. März 1986 (AS 1986 1716;
-BBl 1985 II 1225).
-Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
-Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
-Fassung gemäss Ziff. I 9 der V der BVers vom 20. Dez. 2006 über die Anpassung von
-Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
-Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
-Ursprünglich Ziff. 4.
+###### Art. 10
 
-3
-
-510.30
-
-Organisation und Verwaltung
-
-4 Die Chefs Kommissariatsdienst, Kommissariatsoffiziere und Quartiermeister füh-
-
-ren anlässlich der vorgeschriebenen Kassenrevisionen auch die Revision der Inventare durch.
-Art. 10
 Die Gemeinden sind verpflichtet, nach dem Wegzug der Truppe die Unterkunftseinrichtungen in Verwahrung und Aufsicht zu nehmen.
 
-II. Sold
-1. Allgemeines
-Art. 11
-1 Die Angehörigen der Armee werden nach ihrem Grad besoldet. Vorbehalten bleibt
+# II. Sold
 
-Artikel 18.23
-2 Die Soldberechtigung beginnt mit dem Einrückungstag gemäss Aufgebot und hört
+## 1. Allgemeines
 
-mit dem Entlassungstag auf.
-3 Der Bundesrat setzt den Sold fest.24
+###### Art. 11
 
-Art. 1225
+<sup>1</sup> Die Angehörigen der Armee werden nach ihrem Grad besoldet.[^25]
+
+<sup>2</sup> Die Soldberechtigung beginnt mit dem Einrückungstag gemäss Aufgebot und hört mit dem Entlassungstag auf.
+
+<sup>2bis</sup> Die Zeit zwischen der Rekrutenschule und Ausbildungsdiensten zur Erlangung des Grades Wachtmeister, Feldweibel, Hauptfeldweibel, Fourier oder Leutnant oder zwischen solchen Ausbildungsdiensten wird besoldet, sofern die jeweiligen Dienste höchstens sechs Wochen auseinanderliegen.[^26]
+
+<sup>3</sup> Der Bundesrat setzt den Sold fest.[^27]
+
+###### Art. 12[^28]
+
 Nicht soldberechtigt sind:
 
-23
-24
-25
-26
-27
-28
+- 1. …[^29]
+- 2.
+  Militärdienstpflichtige:[^30]
+  - a.[^31] …
+  - b. für die Teilnahme an Inspektionen der Bewaffnung und persönlichen Ausrüstung;
+  - c. für Abgabe, Rücknahme und Austausch von Bewaffnung und Ausrüstung, …[^32];
+  - d.[^33] für die Stellung und Abholung von Dienstpferden;
+  - e. für die Teilnahme an besonderen Kursen zur Erfüllung der Schiesspflicht;
+  - f. für die Dauer von Untersuchungshaft und für Verbüssung von Strafen jeder Art ausserhalb des Dienstes;
+  - g. für die Vorladung zum Erscheinen vor militärischen Behörden;
+  - h.[^34] die eine Altersrente der Alters- und Hinterlassenenversicherung beziehen oder das ordentliche Rentenalter nach Artikel 21 des Bundesgesetzes vom 20. Dezember 1946[^35] über die Alters- und Hinterlassenenversicherung erreicht haben;
+  - i.[^36] während einer Anstellung beim Bund ihren Militärdienst in der Militärverwaltung leisten;
+  - j.[^37] für die ein Einsatz nach Artikel 65*c* MG angeordnet wurde.
+- 3. die ausgebildeten Piloten und Beobachter für das individuelle Training.
 
-4
+###### Art. 13[^38]
 
-1.
+###### Art. 14[^39]
 
-...26
-
-2.
-
-Wehrpflichtige:
-a. für das Erscheinen vor sanitarischen Untersuchungskommissionen ausserhalb eines Dienstes;
-b. für die Teilnahme an Inspektionen der Bewaffnung und persönlichen
-Ausrüstung;
-c. für Abgabe, Rücknahme und Austausch von Bewaffnung und Ausrüstung, ...27;
-28
-d. für die Stellung und Abholung von Dienstpferden;
-
-Fassung gemäss Ziff. 3 des Anhangs zum BG vom 22. Juni 1990, in Kraft seit
-1. Jan. 1991 (AS 1990 1882; BBl 1989 II 1194).
-Eingefügt durch Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit
-1. Jan. 1996 (SR 510.10).
-Fassung gemäss Ziff. I des BB vom 13. Okt. 1965, in Kraft seit 1. Jan. 1966
-(AS 1965 885; BBl 1965 II 337).
-Aufgehoben durch Ziff. I der V der BVers vom 4. Okt. 2002, mit Wirkung seit 1. Jan.
-2003 (AS 2002 3641 3642; BBl 2002 858).
-Bezeichnung gestrichen durch Ziff. 3 des Anhangs zum BG vom 22. Juni 1990
-(AS 1990 1882; BBl 1989 II 1194).
-Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
-
-Verwaltung der Armee – V der BVers
-
-e.
-f.
-g.
-3.
-
-510.30
-
-für die Teilnahme an besonderen Kursen zur Erfüllung der Schiesspflicht;
-für die Dauer von Untersuchungshaft und für Verbüssung von Strafen
-jeder Art ausserhalb des Dienstes;
-für die Vorladung zum Erscheinen vor militärischen Behörden.
-
-die ausgebildeten Piloten und Beobachter für das individuelle Training.
-
-Art. 1329
-Art. 1430
 Über allfällige Differenzen betreffend die Soldberechtigung entscheidet die Logistikbasis der Armee.
-Art. 15
-Der Anspruch des Angehörigen der Armee31 auf den Sold und andere Vergütungen
-verjährt in einem Jahr, vom Tage der Fälligkeit des Anspruches an gerechnet.
 
-2. Gradsold
-Art. 1632
-Art. 1733
-1 Subalternoffiziere, Offiziersaspiranten, Unteroffiziere, Gefreite und Soldaten erhal-
+###### Art. 15
 
-ten für Dienstleistungen, die nicht als Wiederholungskurse angerechnet werden und
-die für die Erreichung eines höheren Grades oder für besondere fachdienstliche Ausbildung erforderlich sind, eine Soldzulage.34
-2 Die Piloten-, Beobachter- und Bordoperateurschüler erhalten während der Unter-
+Der Anspruch des Angehörigen der Armee[^40] auf den Sold und andere Vergütungen verjährt in einem Jahr, vom Tage der Fälligkeit des Anspruches an gerechnet.
 
-offiziersschule, der Fliegerschule sowie während Trainingstagen, die sie während
-ihrer fliegerischen Ausbildungszeit zu bestehen haben, eine Flugzulage.35
-3 Die Höhe der Sold- und Flugzulagen wird durch den Bundesrat festgesetzt.
-29
-30
+## 2. Gradsold
 
-31
-32
-33
-34
-35
+###### Art. 16[^41]
 
-Aufgehoben durch Ziff. I des BB vom 21. März 1986 (AS 1986 1716; BBl 1985 II 1225).
-Fassung gemäss Ziff. I 9 der V der BVers vom 20. Dez. 2006 über die Anpassung von
-Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
-Bezeichnung gemäss Ziff. I des BB vom 21. März 1986 (AS 1986 1716;
-BBl 1985 II 1225). Diese Änderung ist im ganzen Erlass berücksichtigt.
-Aufgehoben durch Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995 (SR 510.10).
-Fassung gemäss Ziff. I des BB vom 13. Okt. 1965, in Kraft seit 1. Jan. 1966
-(AS 1965 885; BBl 1965 II 337).
-Fassung gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit
-1. Jan. 1996 (SR 510.10).
-Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
+###### Art. 17[^42]
 
-5
+<sup>1</sup> Subalternoffiziere, Offiziersaspiranten, Unteroffiziere, Gefreite und Soldaten erhalten für Dienstleistungen, die nicht als Wiederholungskurse angerechnet werden und die für die Erreichung eines höheren Grades oder für besondere fachdienstliche Ausbildung erforderlich sind, eine Soldzulage.[^43]
 
-510.30
+<sup>2</sup> Die Piloten-, Beobachter- und Bordoperateurschüler erhalten während der Unteroffiziersschule, der Fliegerschule sowie während Trainingstagen, die sie während ihrer fliegerischen Ausbildungszeit zu bestehen haben, eine Flugzulage.[^44]
 
-Organisation und Verwaltung
+<sup>2bis</sup> Angehörige der Armee, die im Ausland besoldet Friedensförderungsdienst oder Assistenzdienst leisten, erhalten während dieser Dienstleistung eine Soldzulage.[^45]
 
-3. Funktionssold
-Art. 1836
-Fachoffiziere erhalten einen Sold nach ihrer Funktion.
-Art. 1937
-1 Nicht wehrpflichtige Freiwillige (Kadetten, Pfadfinder und andere) beziehen für
+<sup>3</sup> Die Höhe der Sold- und Flugzulagen wird durch den Bundesrat festgesetzt.
 
-ihre freiwilligen Dienstleistungen keinen Sold.38 Sie haben Anspruch auf eine Kleiderentschädigung.39 Sofern sie nicht zu Hause essen und schlafen können, haben sie
-Anspruch auf Verpflegung und Unterkunft. Für Krankheits- und Unfallfolgen, die
-bei ihrem Einsatz entstehen, übernimmt der Bund die Haftung.
-2 In gleicher Weise haftet der Bund bei Krankheiten und Unfällen der von den Be-
+###### Art. 18 und 19[^46]
 
-hörden der Kantone und Gemeinden zur Durchführung der Mobilmachung40 oder
-entsprechender Übungen eingesetzten Personen, sofern diese nicht dienstpflichtig
-...41 sind.
-3 Dem Bund bleibt der Rückgriff auf den Schädiger vorbehalten.
-4 Der Bundesrat kann die in den Absätzen 1 und 2 erwähnten Personen der Militär-
+###### Art. 20–22[^47]
 
-versicherung unterstellen.
-Art. 20–2242
+# III. Verpflegung
 
-III. Verpflegung
-1. Verpflegung des Angehörigen der Armee
-...43
-Art. 23
-1 Jeder Angehörige der Armee, der Sold bezieht, ist verpflegungsberechtigt.
-36
-37
-38
-39
-40
-41
-42
-43
+## 1. Verpflegung des Angehörigen der Armee
 
-6
+###### Art. 23
 
-Fassung gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit
-1. Jan. 1996 (SR 510.10).
-Fassung gemäss Ziff. I des BB vom 13. Okt. 1965, in Kraft seit 1. Jan. 1966
-(AS 1965 885; BBl 1965 II 337).
-Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
-Fassung des zweiten Satzes gemäss Ziff. 3 des Anhangs zum BG vom 22. Juni 1990,
-in Kraft seit 1. Jan. 1991 (AS 1990 1882 1892; BBl 1990 II 1194).
-Ausdruck gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit
-1. Jan. 1996 (SR 510.10).
-Bezeichnung gestrichen durch Ziff. 3 des Anhangs zum BG vom 22. Juni 1990
-(AS 1990 1882; BBl 1989 II 1194).
-Aufgehoben durch Ziff. 3 des Anhangs zum BG vom 22. Juni 1990 (AS 1990 1882;
-BBl 1989 II 1194).
-Gliederungstitel aufgehoben durch Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995
-(SR 510.10).
+<sup>1</sup> Jeder Angehörige der Armee, der Sold bezieht, ist verpflegungsberechtigt.
 
-Verwaltung der Armee – V der BVers
+<sup>2</sup> …[^48]
 
-510.30
+###### Art. 24[^49]
 
-2 ...44
-
-Art. 2445
 Folgende Angehörige der Armee, die keinen Sold beziehen, sind verpflegungsberechtigt:
-a.
 
-Angehörige der Armee, die am Vortag reisen müssen, um zur festgesetzten
-Einrückungszeit antreten zu können, für die auswärts eingenommenen Mahlzeiten;
+- a.[^50] …
+- b. Teilnehmer an Nachschiesskursen, für den ganzen Tag;
+- c. Arrestanten, die den Arrest ausserhalb des Dienstes verbringen, für den ganzen Tag.
 
-b.
+###### Art. 25[^51]
 
-Teilnehmer an Nachschiesskursen, für den ganzen Tag;
+<sup>1</sup> Die Angehörigen der Armee erhalten entweder Naturalverpflegung oder Pensionsverpflegung.
 
-c.
+<sup>2</sup> Die Naturalverpflegung bildet die Regel. Sie kann für bestimmte Dienstleistungen durch eine Zulage ergänzt werden.
 
-Arrestanten, die den Arrest ausserhalb des Dienstes verbringen, für den ganzen Tag.
+<sup>3</sup> Können die Truppe oder einzelne Angehörige der Armee nicht in natura verpflegt werden, so erhalten sie Pensionsverpflegung.
 
-Art. 2546
-1 Die Angehörigen der Armee erhalten entweder Naturalverpflegung oder Pensions-
+<sup>4</sup> Der Bundesrat setzt für die Naturalverpflegung und die Pensionsverpflegung Rahmenkredite fest.
 
-verpflegung.
-2 Die Naturalverpflegung bildet die Regel. Sie kann für bestimmte Dienstleistungen
+<sup>5</sup> Die Logistikbasis der Armee setzt für die Naturalverpflegung den Basiskredit pro Person und Tag sowie allfällige Zulagen nach der Entwicklung der Marktpreise fest. Es bestimmt die Ansätze für die Pensionsverpflegung.
 
-durch eine Zulage ergänzt werden.
-3 Können die Truppe oder einzelne Angehörige der Armee nicht in natura verpflegt
+###### Art. 26 und 27[^52]
 
-werden, so erhalten sie Pensionsverpflegung.
-4 Der Bundesrat setzt für die Naturalverpflegung und die Pensionsverpflegung Rah-
+## 2. Verpflegung der Pferde und Maultiere
 
-menkredite fest.
-5 Das Bundesamt für Betriebe des Heeres setzt für die Naturalverpflegung den Basis-
+###### Art. 28
 
-kredit pro Person und Tag sowie allfällige Zulagen nach der Entwicklung der Marktpreise fest. Es bestimmt die Ansätze für die Pensionsverpflegung.
+<sup>1</sup> Sämtliche für den Militärdienst eingeschätzten Pferde und Maultiere, die Bundespferde und -maultiere der Eidgenössischen Militärpferdeanstalt sowie die Privatpferde von Instruktoren sind vom Zeitpunkt der Übernahme bis zur Rückgabe durch die Truppe zu füttern.[^53]
 
-...47
-Art. 2648
+<sup>2</sup> Die Fütterungspflicht dieser Pferde erstreckt sich auch auf die Dauer ihres Aufenthaltes in einem Pferdedepot oder in einer Pferdekuranstalt.[^54]
 
-44
-45
-46
-47
-48
+<sup>3</sup> Der Bundesrat setzt die Futterration und den Ansatz der Futtervergütung fest.[^55]
 
-Aufgehoben durch Ziff. I des BB vom 13. Okt. 1965 (AS 1965 885; BBl 1965 II 337).
-Fassung gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit
-1. Jan. 1996 (SR 510.10).
-Fassung gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit
-1. Jan. 1996 (SR 510.10).
-Gliederungstitel aufgehoben durch Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995
-(SR 510.10).
-Aufgehoben durch Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995 (SR 510.10).
+## 3. Beschaffung der Verpflegung
 
-7
+###### Art. 29
 
-510.30
+Die Beschaffung der Verpflegung und der Futtermittel erfolgt:[^56]
 
-Organisation und Verwaltung
+- 1. durch Selbstsorge;
+- 2.[^57] durch Nachschub aus Verpflegungsmagazinen der Armee oder von anderen Truppen;
+- 3.[^58] durch Vorsorge der Kommandanten der Mobilmachungsplätze;
+- 4.[^59] …
 
-...49
-Art. 2750
+###### Art. 30
 
-2. Verpflegung der Pferde und Maultiere
-Art. 28
-1 Sämtliche für den Militärdienst eingeschätzten Pferde und Maultiere, die Bundes-
+<sup>1</sup> Können im Aktivdienst bei Wegzug der Truppe Verpflegungs‑, Fourage‑, Holz- und allenfalls andere Depots nicht an eine andere Truppe übergeben und auch nicht liquidiert werden, so sind die Depots der zuständigen Gemeindebehörde in Verwahrung zu geben.
 
-pferde und -maultiere der Eidgenössischen Militärpferdeanstalt sowie die Privatpferde von Instruktoren sind vom Zeitpunkt der Übernahme bis zur Rückgabe durch
-die Truppe zu füttern.51
-2 Die Fütterungspflicht dieser Pferde erstreckt sich auch auf die Dauer ihres Aufent-
+<sup>2</sup> Die Gemeindebehörden sind verpflichtet, solche Truppendepots in die Verwaltung zu übernehmen. Sie haben alle nötigen Vorkehren zu treffen, um die vor Verderbnis zu schützen und für deren Sicherheit zu sorgen. Wenn daraus besondere Kosten erwachsen, werden diese vom Bunde übernommen.
 
-haltes in einem Pferdedepot oder in einer Pferdekuranstalt.52
-3 Der Bundesrat setzt die Futterration und den Ansatz der Futtervergütung fest.53
+# IV. Unterkunft
 
-3. Beschaffung der Verpflegung
-Art. 29
-Die Beschaffung der Verpflegung und der Futtermittel erfolgt:54
-1.
+## 1. Allgemeines
 
-durch Selbstsorge;
+###### Art. 31
 
-2.55
+<sup>1</sup> Der Bund sorgt für die Unterkunft der Truppen.
 
-durch Nachschub aus Verpflegungsmagazinen der Armee, von Versorgungsoder anderen Truppen;
+<sup>2</sup>
 
-3.56 durch Vorsorge der Kommandanten der Mobilmachungsplätze;
-4.
+Die Unterkunft der Truppen erfolgt:
 
-49
-50
-51
-52
-53
-54
-55
-56
+- a.[^60] in Kasernen oder kasernenmässig eingerichteten Gebäuden (Kasernierung);
+- b. in Kantonnementen von Gemeinden und Einwohnern;
+- c. in Biwaks;
+- d. durch Einquartierung bei den Einwohnern.
 
-8
+<sup>3</sup> Der Bundesrat setzt die Entschädigungsansätze für die Truppenunterkunft fest.
 
-durch Vorsorge der Gemeinden.
+## 2. Kasernierung
 
-Gliederungstitel aufgehoben durch Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995
-(SR 510.10).
-Aufgehoben durch Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995 (SR 510.10).
-Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
-Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
-Fassung gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit
-1. Jan. 1996 (SR 510.10).
-Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
-Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
-Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
+###### Art. 32[^61]
 
-Verwaltung der Armee – V der BVers
+Für die Benützung von Kasernen oder kasernenmässig eingerichteten Gebäuden, die nicht dem Bund gehören, schliesst der Bund mit den Eigentümern Verträge ab.
 
-510.30
+## 3. Kantonnemente
 
-Art. 30
-1 Können im Aktivdienst bei Wegzug der Truppe Verpflegungs-, Fourage-, Holz-
+###### Art. 33
 
-und allenfalls andere Depots nicht an eine andere Truppe übergeben und auch nicht
-liquidiert werden, so sind die Depots der zuständigen Gemeindebehörde in Verwahrung zu geben.
-2 Die Gemeindebehörden sind verpflichtet, solche Truppendepots in die Verwaltung
+<sup>1</sup> Die Gemeinden und Einwohner sind verpflichtet, für die Unterkunft der Truppe einschliesslich Armeetiere, Fahrzeuge und mitgeführtes Material die notwendigen geeigneten Räumlichkeiten und Plätze mit den erforderlichen Einrichtungen und Gerätschaften zur Verfügung zu stellen.[^62]
 
-zu übernehmen. Sie haben alle nötigen Vorkehren zu treffen, um die vor Verderbnis
-zu schützen und für deren Sicherheit zu sorgen. Wenn daraus besondere Kosten
-erwachsen, werden diese vom Bunde übernommen.
+<sup>2</sup> …[^63]
 
-IV. Unterkunft
-1. Allgemeines
-Art. 31
-1 Der Bund sorgt für die Unterkunft der Truppen.
-2 Die Unterkunft der Truppen erfolgt:
+<sup>3</sup> Die Einwohner sind verpflichtet, auf Weisung der Gemeindebehörden die verlangten Unterkunftsräumlichkeiten zur Verfügung zu halten und die ihnen auferlegten Leistungen vorzubereiten.
 
-a.57 in Kasernen oder kasernenmässig eingerichteten Gebäuden (Kasernierung);
-b.
+###### Art. 34
 
-in Kantonnementen von Gemeinden und Einwohnern;
+<sup>1</sup> Bei der Belegung von Ortschaften sind die hygienischen Verhältnisse zu berücksichtigen. Ortschaften, die für Mensch oder Tier ansteckende Krankheiten aufweisen, dürfen nur im Einverständnis mit dem dienstleitenden[^64] Sanitäts- oder Veterinäroffizier belegt werden.
 
-c.
+<sup>2</sup> Die Gemeindebehörden sind verpflichtet, die Truppenkommandanten oder ihre Organe, die mit der Vorbereitung der Unterkunft beauftragt sind, auf das Vorhandensein solcher Krankheiten aufmerksam zu machen.
 
-in Biwaks;
+<sup>3</sup> Die Gemeindebehörden haften der Militärverwaltung gegenüber für alle Schäden, die infolge Verheimlichung oder Vortäuschung ansteckender Krankheiten erwachsen, unter Vorbehalt der strafrechtlichen Verfolgung.
 
-d.
+###### Art. 35
 
-durch Einquartierung bei den Einwohnern.
+<sup>1</sup> Die Truppenkommandanten haben sich für die Unterkunft in Kantonnementen oder für die Einquartierung möglichst frühzeitig an die Gemeindebehörden zu wenden, welche die für die Unterbringung erforderlichen Vorbereitungen zu treffen haben.
 
-3 Der Bundesrat setzt die Entschädigungsansätze für die Truppenunterkunft fest.
+<sup>2</sup> Die Truppe kann Unterkunftsräumlichkeiten nur dann direkt bei den Einwohnern verlangen, wenn die Gemeindebehörden nicht rechtzeitig erreichbar sind oder ihren Pflichten nicht oder nur ungenügend nachkommen. In diesen Fällen sind die Gemeindebehörden und die übergeordneten Kommandostellen durch die Truppenkommandanten von getroffenen Anordnungen sofort in Kenntnis zu setzen.
 
-2. Kasernierung
-Art. 3258
-Für die Benützung von Kasernen oder kasernenmässig eingerichteten Gebäuden, die
-nicht dem Bund gehören, schliesst der Bund mit den Eigentümern Verträge ab.
+<sup>3</sup> Die Truppenkommandanten sind dafür verantwortlich, dass nur Räumlichkeiten verlangt und belegt werden, die den tatsächlichen Bedürfnissen der Truppe entsprechen.
 
-3. Kantonnemente
-Art. 33
-1 Die Gemeinden und Einwohner sind verpflichtet, für die Unterkunft der Truppe
+###### Art. 36
 
-einschliesslich Armeetiere, Fahrzeuge und mitgeführtes Material die notwendigen
-57
-58
+<sup>1</sup> Vor Bezug und vor Verlassen der Unterkunft ist der Zustand der Unterkunftsräumlichkeiten, Einrichtungen und Gerätschaften durch die Truppe mit dem Besitzer oder dessen Stellvertreter oder, in deren Abwesenheit, einem Vertreter der Gemeindebehörde festzustellen.
 
-Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
-Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
+<sup>2</sup> Über Mängel und Schäden ist ein Protokoll aufzunehmen, welches von der Truppe und dem Besitzer, dessen Stellvertreter oder dem Vertreter der Gemeindebehörde zu unterzeichnen ist.
 
-9
+<sup>3</sup> Beim Verlassen der Unterkunft hat die Truppe die benützten Plätze, Räumlichkeiten, Einrichtungen und Fahrhabe in geordnetem Zustand gegen Bescheinigung zu übergeben.
 
-510.30
+<sup>4</sup> Für Beschädigungen, verursacht durch die Truppenbelegung, finden die Vorschriften über die Entschädigung von Land- und Sachschaden Anwendung.
 
-Organisation und Verwaltung
+###### Art. 37
 
-geeigneten Räumlichkeiten und Plätze mit den erforderlichen Einrichtungen und
-Gerätschaften zur Verfügung zu stellen.59
-2 ...60
-3 Die Einwohner sind verpflichtet, auf Weisung der Gemeindebehörden die verlang-
+<sup>1</sup> Die Truppe hat die von den Gemeindebehörden angewiesenen Räumlichkeiten und Einrichtungen anzunehmen, sofern diese für die Unterkunft geeignet sind.
 
-ten Unterkunftsräumlichkeiten zur Verfügung zu halten und die ihnen auferlegten
-Leistungen vorzubereiten.
-Art. 34
-1 Bei der Belegung von Ortschaften sind die hygienischen Verhältnisse zu berück-
+<sup>2</sup> Über Meinungsverschiedenheiten zwischen Truppenkommandanten und Gemeindebehörden über die Eignung und Benützung von Unterkunftsräumlichkeiten und Einrichtungen entscheidet der Kommandant der Territorialdivision.[^65]
 
-sichtigen. Ortschaften, die für Mensch oder Tier ansteckende Krankheiten aufweisen,
-dürfen nur im Einverständnis mit dem dienstleitenden61 Sanitäts- oder Veterinäroffizier belegt werden.
-2 Die
+<sup>3</sup> Kultusstätten sowie Luxusräume und Objekte, deren Benützung voraussichtlich unverhältnismässige Beschädigungen und Kosten oder sonst schwere Nachteile verursachen würde (z. B. kunstgewerbliche und historisch wertvolle Räume, erstklassige Hotels usw.), sind nur im Notfall zu belegen.
 
-Gemeindebehörden sind verpflichtet, die Truppenkommandanten oder ihre
-Organe, die mit der Vorbereitung der Unterkunft beauftragt sind, auf das Vorhandensein solcher Krankheiten aufmerksam zu machen.
+###### Art. 38[^66]
 
-3 Die Gemeindebehörden haften der Militärverwaltung gegenüber für alle Schäden,
+<sup>1</sup> Offizieren, höheren Unteroffizieren und einzelnen weiblichen Angehörigen der Armee werden in der Regel Zimmer mit Betten zur Verfügung gestellt.[^67]
 
-die infolge Verheimlichung oder Vortäuschung ansteckender Krankheiten erwachsen, unter Vorbehalt der strafrechtlichen Verfolgung.
-Art. 35
-1 Die Truppenkommandanten haben sich für die Unterkunft in Kantonnementen oder
+<sup>2</sup> Oberwachtmeistern, Wachtmeistern und Korporalen werden wenn möglich eigene Räume zur Verfügung gestellt.[^68]
 
-für die Einquartierung möglichst frühzeitig an die Gemeindebehörden zu wenden,
-welche die für die Unterbringung erforderlichen Vorbereitungen zu treffen haben.
-2 Die Truppe kann Unterkunftsräumlichkeiten nur dann direkt bei den Einwohnern
+<sup>3</sup> Angehörige der Armee, die wegen Mangels an Offizieren oder höheren Unteroffizieren entsprechende Funktionen ausüben, haben den gleichen Anspruch auf Unterkunft wie Offiziere oder höhere Unteroffiziere.[^69] Den gleichen Anspruch wie die Unteroffiziere haben Gefreite und Soldaten, welche Dienst als Unteroffiziere leisten. Dieser Anspruch besteht nur, wenn der nach den Vorschriften über die Organisation der Armee vorgesehene Sollbestand nicht erreicht wird und ein Ausgleich innerhalb des Truppenkörpers nicht möglich ist.[^70]
 
-verlangen, wenn die Gemeindebehörden nicht rechtzeitig erreichbar sind oder ihren
-Pflichten nicht oder nur ungenügend nachkommen. In diesen Fällen sind die Gemeindebehörden und die übergeordneten Kommandostellen durch die Truppenkommandanten von getroffenen Anordnungen sofort in Kenntnis zu setzen.
-3 Die Truppenkommandanten sind dafür verantwortlich, dass nur Räumlichkeiten
+<sup>4</sup> Stabsoffizieren und Einheitskommandanten werden, soweit möglich, Einzelzimmer zur Verfügung gestellt.
 
-verlangt und belegt werden, die den tatsächlichen Bedürfnissen der Truppe entsprechen.
-Art. 36
-1 Vor Bezug und vor Verlassen der Unterkunft ist der Zustand der Unterkunftsräum-
+###### Art. 39
 
-lichkeiten, Einrichtungen und Gerätschaften durch die Truppe mit dem Besitzer oder
-dessen Stellvertreter oder, in deren Abwesenheit, einem Vertreter der Gemeindebehörde festzustellen.
-59
-60
-61
+<sup>1</sup> Die Entschädigungen für die Benützung von Räumlichkeiten sind vom Tage der Übernahme an bis zum Tage der Rückgabe auszurichten. Nichtbenützung von belegten Räumlichkeiten unterbricht die Entschädigungsberechtigung nicht.
 
-10
+<sup>2</sup> Für die Festsetzung der Entschädigungen sind die jeweiligen Bestände an Mann und Tier (ohne Abzug von kurzfristig Beurlaubten) massgebend.
 
-Fassung gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit
-1. Jan. 1996 (SR 510.10).
-Aufgehoben durch Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995 (SR 510.10).
-Fassung dieses Wortes gemäss Ziff. II des BB vom 13. Okt. 1965, in Kraft seit
-1. Jan. 1966 (AS 1965 885; BBl 1965 II 337).
+<sup>3</sup> In den Entschädigungsansätzen für die Benützung von Unterkunftsräumlichkeiten ist die Vergütung für Gebrauch und normale Abnützung der beanspruchten Räumlichkeiten, Einrichtungen und Gerätschaften, für Aus- und Einräumen sowie für Reinigung inbegriffen.[^71]
 
-Verwaltung der Armee – V der BVers
+<sup>4</sup> Über streitige Forderungen des Kantonnementsgebers gegen den Bund entscheidet die Logistikbasis der Armee.[^72]
 
-510.30
+###### Art. 40[^73]
 
-2 Über Mängel und Schäden ist ein Protokoll aufzunehmen, welches von der Truppe
+<sup>1</sup> Die Abrechnung über die Unterkunftsentschädigung erfolgt durch die Truppe mit den Gemeindebehörden. Diese sind verpflichtet, den Besitzern der in Anspruch genommenen Unterkunftsräumlichkeiten den ihnen zufallenden Entschädigungsanteil sofort nach Zahlungseingang auszubezahlen.
 
-und dem Besitzer, dessen Stellvertreter oder dem Vertreter der Gemeindebehörde zu
-unterzeichnen ist.
-3 Beim Verlassen der Unterkunft hat die Truppe die benützten Plätze, Räumlichkei-
+<sup>2</sup> Die Gemeindebehörden haben den Entschädigungsberechtigten auf Verlangen die Abrechnung der Truppe über die ihnen zukommenden Unterkunftsentschädigungen vorzulegen.
 
-ten, Einrichtungen und Fahrhabe in geordnetem Zustand gegen Bescheinigung zu
-übergeben.
-4 Für
+<sup>3</sup> Den Gemeindebehörden oder den von ihnen beauftragten Personen wird für ihre Tätigkeit im Zusammenhang mit der Truppenunterbringung keine Entschädigung ausgerichtet.
 
-Beschädigungen, verursacht durch die Truppenbelegung, finden die Vorschriften über die Entschädigung von Land- und Sachschaden Anwendung.
-Art. 37
+<sup>4</sup> Für die gemäss Artikel 132 MG[^74] von den Gemeinden unentgeltlich anzuweisenden Lokale haben die Gemeinden zu ihren Lasten die Besitzer der beanspruchten Räumlichkeiten entsprechend den vom Bundesrat festzusetzenden Ansätzen für Truppenunterkunft zu entschädigen.
 
-1 Die Truppe hat die von den Gemeindebehörden angewiesenen Räumlichkeiten und
+<sup>5</sup> Über streitige Forderungen des Kantonnementsgebers gegen die Gemeinde entscheidet die Logistikbasis der Armee.[^75]
 
-Einrichtungen anzunehmen, sofern diese für die Unterkunft geeignet sind.
-2 Über Meinungsverschiedenheiten zwischen Truppenkommandanten und Gemein-
+###### Art. 41[^76]
 
-debehörden über die Eignung und Benützung von Unterkunftsräumlichkeiten und
-Einrichtungen entscheidet der Kommandant der Territorialdivision oder Territorialbrigade.62
-3 Kultusstätten sowie Luxusräume und Objekte, deren Benützung voraussichtlich
+## 4. Biwaks
 
-unverhältnismässige Beschädigungen und Kosten oder sonst schwere Nachteile verursachen würde (z. B. kunstgewerbliche und historisch wertvolle Räume, erstklassige Hotels usw.), sind nur im Notfall zu belegen.
-Art. 3863
-1 Offizieren,
+###### Art. 42
 
-höheren Unteroffizieren und einzelnen weiblichen Angehörigen der
-Armee werden in der Regel Zimmer mit Betten zur Verfügung gestellt.64
+<sup>1</sup> Beim Bezug von Biwaks sind die Gemeinden und Einwohner verpflichtet, die Lagerplätze zur Verfügung zu stellen.
 
-2 Wachtmeistern und Korporalen werden wenn möglich eigene Räume zur Verfü-
+<sup>2</sup> Die Gemeinden haben das notwendige Stroh gegen Entschädigung zu liefern.
 
-gung gestellt.65
-3 Wachtmeister
+<sup>3</sup> Organisierte Zeltplätze sowie Sportanlagen dürfen nur im Einvernehmen mit den Besitzern benützt werden.[^77]
 
-und Korporale, die wegen Mangels an Offizieren oder höheren
-Unteroffizieren entsprechende Funktionen ausüben, haben den gleichen Anspruch
-auf Unterkunft wie Offiziere oder höhere Unteroffiziere. Den gleichen Anspruch wie
-die Unteroffiziere haben Gefreite und Soldaten, welche Dienst als Unteroffiziere
-leisten. Dieser Anspruch besteht nur, wenn der nach den Vorschriften über die Organisation der Armee vorgesehene Sollbestand nicht erreicht wird und ein Ausgleich
-innerhalb des Truppenkörpers nicht möglich ist.66
+## 5. Einquartierung bei den Einwohnern
 
-62
-63
-64
-65
-66
+###### Art. 43
 
-Fassung gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit
-1. Jan. 1996 (SR 510.10).
-Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
-Fassung gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit
-1. Jan. 1996 (SR 510.10).
-Fassung gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit
-1. Jan. 1996 (SR 510.10).
-Fassung gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit
-1. Jan. 1996 (SR 510.10).
+<sup>1</sup> Bei Einquartierung bei den Einwohnern, welche die Ausnahme bildet, werden Mannschaft und Armeetiere auf die Haushaltungen nach deren Leistungsvermögen verteilt. Die Verteilung erfolgt durch die Gemeindebehörden im Einvernehmen mit dem Truppenkommandanten. Artikel 38 findet sinngemäss Anwendung.
 
-11
+<sup>2</sup> Mit der Einquartierung bei den Einwohnern kann dem Quartiergeber die Verpflegung von Mannschaften und Armeetieren gegen Entschädigung überbunden werden.
 
-510.30
+<sup>3</sup> Den Einwohnern sollen die nötigen Wohn- und Schlafräume und Küchen zur Verfügung bleiben.
 
-Organisation und Verwaltung
+## 6.[^78] Verjährung
 
-4 Stabsoffizieren und Einheitskommandanten werden, soweit möglich, Einzelzimmer
+###### Art. 43a
 
-zur Verfügung gestellt.
-Art. 39
-1 Die Entschädigungen für die Benützung von Räumlichkeiten sind vom Tage der
+Sämtliche Forderungen auf Entschädigung aus Truppenunterkunft verjähren mit dem Ablauf eines Jahres nach dem Wegzug der Truppe.
 
-Übernahme an bis zum Tage der Rückgabe auszurichten. Nichtbenützung von belegten Räumlichkeiten unterbricht die Entschädigungsberechtigung nicht.
-2 Für die Festsetzung der Entschädigungen sind die jeweiligen Bestände an Mann
+# V. Reisen und Transporte
 
-und Tier (ohne Abzug von kurzfristig Beurlaubten) massgebend.
-3 In den Entschädigungsansätzen für die Benützung von Unterkunftsräumlichkeiten
+## 1. Eisenbahnen, Schiffe, Post und andere öffentliche Transportanstalten
 
-ist die Vergütung für Gebrauch und normale Abnützung der beanspruchten Räumlichkeiten, Einrichtungen und Gerätschaften, für Aus- und Einräumen sowie für Reinigung inbegriffen.67
-4 Über streitige Forderungen des Kantonnementsgebers gegen den Bund entscheidet
+###### Art. 44[^79]
 
-die Logistikbasis der Armee.68
-Art. 4069
-1 Die Abrechnung über die Unterkunftsentschädigung erfolgt durch die Truppe mit
+Der Bund trägt die Transportkosten für das öffentliche Verkehrsmittel beim Einrükken und bei der Entlassung von Truppen, für Dienstreisen sowie für alle Transporte von Truppen, Fahrzeugen, Armeetieren und Material für den dienstlichen Bedarf der Armee. Der Bundesrat kann vorsehen, dass die Kosten für die Reise in den Urlaub ganz oder teilweise vom Bund übernommen werden.
 
-den Gemeindebehörden. Diese sind verpflichtet, den Besitzern der in Anspruch
-genommenen Unterkunftsräumlichkeiten den ihnen zufallenden Entschädigungsanteil sofort nach Zahlungseingang auszubezahlen.
-2 Die Gemeindebehörden haben den Entschädigungsberechtigten auf Verlangen die
+###### Art. 45–56[^80]
 
-Abrechnung der Truppe über die ihnen zukommenden Unterkunftsentschädigungen
-vorzulegen.
-3 Den Gemeindebehörden oder den von ihnen beauftragten Personen wird für ihre
+## 2. …
 
-Tätigkeit im Zusammenhang mit der Truppenunterbringung keine Entschädigung
-ausgerichtet.
-4 Für die gemäss Artikel 132 MG70 von den Gemeinden unentgeltlich anzuweisen-
+###### Art. 57–58[^81]
 
-den Lokale haben die Gemeinden zu ihren Lasten die Besitzer der beanspruchten
-Räumlichkeiten entsprechend den vom Bundesrat festzusetzenden Ansätzen für
-Truppenunterkunft zu entschädigen.
+# VI. …
 
-67
-68
+###### Art. 59–79[^82]
 
-69
-70
+# VII. …
 
-12
+###### Art. 80–85[^83]
 
-Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
-Fassung gemäss Ziff. I 9 der V der BVers vom 20. Dez. 2006 über die Anpassung von
-Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
-Fassung gemäss Ziff. I des BB vom 13. Okt. 1965, in Kraft seit 1. Jan. 1966
-(AS 1965 885; BBl 1965 II 337).
-Zitat gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit
-1. Jan. 1996 (SR 510.10).
+# VIII. Land- und Sachschaden
 
-Verwaltung der Armee – V der BVers
+## 1. Allgemeines
 
-510.30
+###### Art. 86–87[^84]
 
-5 Über streitige Forderungen des Kantonnementsgebers gegen die Gemeinde ent-
+###### Art. 88
 
-scheidet die Logistikbasis der Armee.71
-Art. 4172
+<sup>1</sup> und<sup>2</sup> …[^85]
 
-4. Biwaks
-Art. 42
-1 Beim Bezug von Biwaks sind die Gemeinden und Einwohner verpflichtet, die
+<sup>3</sup> Die Truppe übernimmt und übergibt Schiessplätze wenn möglich im Beisein des Besitzers oder seines Vertreters. Diesem kann eine vom Bundesrat festgesetzte Pauschalentschädigung ausgerichtet werden.[^86]
 
-Lagerplätze zur Verfügung zu stellen.
-2 Die Gemeinden haben das notwendige Stroh gegen Entschädigung zu liefern.
-3 Organisierte Zeltplätze sowie Sportanlagen dürfen nur im Einvernehmen mit den
+## 2. …
 
-Besitzern benützt werden.73
+###### Art. 89–97[^87]
 
-5. Einquartierung bei den Einwohnern
-Art. 43
-1 Bei
+# VIIIa. Militärische Anlagen [^88]
 
-Einquartierung bei den Einwohnern, welche die Ausnahme bildet, werden
-Mannschaft und Armeetiere auf die Haushaltungen nach deren Leistungsvermögen
-verteilt. Die Verteilung erfolgt durch die Gemeindebehörden im Einvernehmen mit
-dem Truppenkommandanten. Artikel 38 findet sinngemäss Anwendung.
+###### Art. 98
 
-2 Mit der Einquartierung bei den Einwohnern kann dem Quartiergeber die Verpfle-
+<sup>1</sup> Der Erwerb von Grundstücken für militärische Anlagen sowie die Begründung dinglicher Rechte an solchen ist Sache des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (VBS)[^89].
 
-gung von Mannschaften und Armeetieren gegen Entschädigung überbunden werden.
-3 Den Einwohnern sollen die nötigen Wohn- und Schlafräume und Küchen zur Ver-
+<sup>2</sup> Das VBS ist ermächtigt, nötigenfalls die Enteignung durchzuführen.
 
-fügung bleiben.
+###### Art. 99[^90]
 
-71
+###### Art. 100[^91]
 
-72
-73
+# IX. …
 
-Fassung gemäss Ziff. I 9 der V der BVers vom 20. Dez. 2006 über die Anpassung von
-Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
-Aufgehoben durch Ziff. I des BB vom 21. März 1986 (AS 1986 1716; BBl 1985 II 1225).
-Eingefügt durch Ziff. I des BB vom 13. Okt. 1965 (AS 1965 885; BBl 1965 II 337).
-Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
+###### Art. 101–103[^92]
 
-13
+###### Art. 104[^93]
 
-510.30
+###### Art. 105[^94]
 
-Organisation und Verwaltung
+###### Art. 106–108[^95]
 
-6. Verjährung74
-Art. 43a75
-Sämtliche Forderungen auf Entschädigung aus Truppenunterkunft verjähren mit dem
-Ablauf eines Jahres nach dem Wegzug der Truppe.
+# X. Requisition
 
-V. Reisen und Transporte
-1. Eisenbahnen, Schiffe, Post und andere öffentliche Transportanstalten
-Art. 4476
-Der Bund trägt die Transportkosten für das öffentliche Verkehrsmittel beim Einrükken und bei der Entlassung von Truppen, für Dienstreisen sowie für alle Transporte
-von Truppen, Fahrzeugen, Armeetieren und Material für den dienstlichen Bedarf der
-Armee. Der Bundesrat kann vorsehen, dass die Kosten für die Reise in den Urlaub
-ganz oder teilweise vom Bund übernommen werden.
-Art. 45–5677
+###### Art. 109[^96]
 
-2. ...
-Art. 57–5878
+<sup>1</sup> Durch die Requisition können Stäbe und Truppen im Aktivdienst[^97] diejenigen Hilfsmittel in Anspruch nehmen, deren sie zur Erfüllung ihnen gestellter Aufgaben bedürfen. Vorbehalten bleiben besondere Abmachungen in Staatsverträgen.
 
-VI. ...
-Art. 59–7979
+<sup>2</sup> Die Requisitionen können bewegliche und unbewegliche Sachen umfassen.
 
-74
-75
-76
-77
-78
-79
+<sup>3</sup> Sofern den Organen des Zivilschutzes und der Kriegswirtschaft ein Requisitionsrecht zusteht, gelten die nachstehenden Grundsätze sinngemäss auch für diese Requisitionen. Der Bundesrat ordnet die Koordination und das Verfahren.
 
-14
+###### Art. 110[^98]
 
-Eingefügt durch Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
-Eingefügt durch Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
-Fassung gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit
-1. Jan. 1996 (SR 510.10).
-Aufgehoben durch Ziff. I des BB vom 13. Okt. 1965 (AS 1965 885; BBl 1965 II 337).
-Siehe jedoch AS 1966 651 Ziff. I und AS 1968 497 Art. 128 Abs. 2 Bst. c.
-Aufgehoben durch Ziff. I des BB vom 13. Okt. 1965 (AS 1965 885; BBl 1965 II 337).
-Siehe jedoch AS 1966 651 Ziff. I und AS 1968 497 Art. 128 Abs. 2 Bst. c.
-Aufgehoben durch Ziff. I des BB vom 13. Okt. 1965 (AS 1965 885; BBl 1965 II 337).
-Siehe jedoch AS 1966 651 Ziff. I und AS 1968 497 Art. 128 Abs. 2 Bst. c.
+<sup>1</sup>
 
-Verwaltung der Armee – V der BVers
+Die Vorbereitung der Requisition umfasst insbesondere:
 
-510.30
+- a. die Ermittlung des Bestandes an einzelnen Kategorien von requirierbaren Sachen;
+- b. die Pflicht zur Führung von Kontrollen über solche Sachen durch Kantone oder Gemeinden sowie mit ihrem Einverständnis durch private Organisationen;
+- c. die Belegung solcher Sachen mit Stellungsbefehlen;
+- d. die Pflicht für den Halter von mit einem Stellungsbefehl belegten Sachen, diese an- und abzumelden sowie unentgeltlich zu periodischen Inspektionen vorzuführen.
 
-VII. ...
-Art. 80–8580
+<sup>2</sup> Der Bundesrat erlässt die Vorschriften betreffend die Kontrolle, die Meldepflicht und die Inspektionen.
 
-VIII. Land- und Sachschaden
-1. Allgemeines
-Art. 86–8781
-Art. 88
-1-2 ...82
-3 Die Truppe übernimmt und übergibt Schiessplätze wenn möglich im Beisein des
+###### Art. 111[^99]
 
-Besitzers oder seines Vertreters. Diesem kann eine vom Bundesrat festgesetzte Pauschalentschädigung ausgerichtet werden.83
+<sup>1</sup> Wird die Pikettstellung der Armee verfügt, so gilt diese gleichzeitig auch für die mit einem Stellungsbefehl belegten Sachen.
 
-2. ...
-a. ...
-Art. 89–9784
+<sup>2</sup> Mit der Pikettstellung ist der Handel mit diesen Sachen sowie deren Ausfuhr ohne Bewilligung des VBS verboten.
 
-VIIIa. Militärische Anlagen 85
-Art. 98
-1 Der Erwerb von Grundstücken für militärische Anlagen sowie die Begründung
+<sup>3</sup> Der Halter von mit einem Stellungsbefehl belegten Sachen hat diese so bereitzumachen. dass sie zu jeder Zeit gestellt werden können.
 
-dinglicher Rechte an solchen ist Sache des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (VBS)86.
-80
-81
-82
-83
-84
-85
-86
+###### Art. 112[^100]
 
-Aufgehoben durch Ziff. I des BB vom 13. Okt. 1965 (AS 1965 885; BBl 1965 II 337).
-Siehe jedoch AS 1966 651 Ziff. I und AS 1968 497 Art. 128 Abs. 2 Bst. c.
-Aufgehoben durch Ziff. I der V der BVers vom 4. Okt. 2002, mit Wirkung seit 1. Jan.
-2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
-Aufgehoben durch Ziff. I der V der BVers vom 4. Okt. 2002, mit Wirkung seit 1. Jan.
-2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
-Eingefügt durch Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987
-(AS 1986 1716 1723; BBl 1985 II 1225).
-Aufgehoben durch Ziff. I der V der BVers vom 4. Okt. 2002, mit Wirkung seit 1. Jan.
-2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
-Ursprünglich Titel b. Fassung gemäss Ziff. I der V der BVers vom 4. Okt. 2002, in Kraft
-seit 1. Jan. 2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
+<sup>1</sup> Die Halter sind verpflichtet, die mit einem Stellungsbefehl belegten Sachen gemäss den Anordnungen im Mobilmachungsplakat oder besonderen Weisungen ohne Entschädigung zu stellen.
 
-15
+<sup>2</sup> Ist die mit einem Stellungsbefehl belegte Sache auf einen Stellungs- bzw. Inspektionsplatz zu überbringen, übernimmt der Bund die Haftung für Schäden des Überbringers auf dem direkten Weg von und zu diesem Platz sowie während der Ein- und Abschatzung bzw. Inspektion, sofern den Überbringer oder einen Dritten kein Verschulden trifft. Die Artikel 135 Absätze 2–4 MG gelten sinngemäss.[^101]
 
-510.30
+###### Art. 113[^102]
 
-Organisation und Verwaltung
+<sup>1</sup> Während der Dauer der Requisition hat der Halter Anspruch auf eine angemessene Entschädigung.
 
-2 Das VBS ist ermächtigt, nötigenfalls die Enteignung durchzuführen.
+<sup>2</sup> Der Bund haftet für alle während der Dauer der Requisition entstandenen Schäden und Verluste, sofern diese nicht auf normale Abnützung oder Fehler und Mängel vor der Requisition zurückzuführen sind.
 
-Art. 9987
+<sup>3</sup> Der Bund haftet auch für Schäden, die bei Ein- oder Abschatzungen oder bei Inspektionen verursacht werden. Die Artikel 135 Absätze 2–4 MG gelten sinngemäss.[^103]
 
-c. ...
-Art. 10088
+<sup>4</sup> Der Bundesrat erlässt die Vorschriften über Ein- und Abschatzungen; er setzt die Höchstschatzungssummen und die Entschädigungsansätze für die requirierten Sachen fest.
 
-IX. ...
-1. ...
-Art. 101–10389
+# XI. …
 
-2. ...
-Art. 10490
-Art. 10591
-Art. 106–10892
+## 1. …
 
-87
-88
-89
-90
-91
-92
+###### Art. 114–118[^104]
 
-16
+## 2. …
 
-Aufgehoben durch Ziff. I der V der BVers vom 4. Okt. 2002, mit Wirkung seit 1. Jan.
-2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
-Aufgehoben durch Ziff. II des BG vom 22. Juni 1984 über die Änderung der MO
-(AS 1984 1324; BBl 1983 II 462).
-Aufgehoben durch Ziff. V Abs. 2 des BG vom 5. Okt. 1967 über die Änderung der MO
-(AS 1968 73; BBl 1966 II 378).
-Aufgehoben durch Ziff. I der V der BVers vom 4. Okt. 2002, mit Wirkung seit 1. Jan.
-2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
-Aufgehoben durch Anhang Ziff. 21 des BG vom 4. Okt. 1991 (AS 1992 288;
-BBl 1991 II 465).
-Aufgehoben durch Ziff. I der V der BVers vom 4. Okt. 2002, mit Wirkung seit 1. Jan.
-2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
+###### Art. 119–122[^105]
 
-Verwaltung der Armee – V der BVers
+## 3. …
 
-510.30
+###### Art. 123–124[^106]
 
-X. Requisition
-Art. 10993
-1 Durch
+# XII. …
 
-die Requisition können Stäbe und Truppen im Aktivdienst94 diejenigen
-Hilfsmittel in Anspruch nehmen, deren sie zur Erfüllung ihnen gestellter Aufgaben
-bedürfen. Vorbehalten bleiben besondere Abmachungen in Staatsverträgen.
+## 1. …
 
-2 Die Requisitionen können bewegliche und unbewegliche Sachen umfassen.
-3 Sofern den Organen des Zivilschutzes und der Kriegswirtschaft ein Requisitions-
+###### Art. 125[^107]
 
-recht zusteht, gelten die nachstehenden Grundsätze sinngemäss auch für diese Requisitionen. Der Bundesrat ordnet die Koordination und das Verfahren.
-Art. 11095
-1 Die Vorbereitung der Requisition umfasst insbesondere:
+## 2. …
 
-a.
+###### Art. 126–127[^108]
 
-die Ermittlung des Bestandes an einzelnen Kategorien von requirierbaren Sachen;
+## 3. …
 
-b.
+###### Art. 128–131[^109]
 
-die Pflicht zur Führung von Kontrollen über solche Sachen durch Kantone
-oder Gemeinden sowie mit ihrem Einverständnis durch private Organisationen;
+###### Art. 132–164[^110]
 
-c.
+# XIII. Übergangs- und Schlussbestimmungen
 
-die Belegung solcher Sachen mit Stellungsbefehlen;
+###### Art. 165[^111]
 
-d.
+###### Art. 166[^112]
 
-die Pflicht für den Halter von mit einem Stellungsbefehl belegten Sachen,
-diese an- und abzumelden sowie unentgeltlich zu periodischen Inspektionen
-vorzuführen.
+###### Art. 167
 
-2 Der Bundesrat erlässt die Vorschriften betreffend die Kontrolle, die Meldepflicht
+<sup>1</sup> Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Beschlusses[^113].[^114]
 
-und die Inspektionen.
-Art. 11196
-1 Wird die Pikettstellung der Armee verfügt, so gilt diese gleichzeitig auch für die
+<sup>2</sup>
 
-mit einem Stellungsbefehl belegten Sachen.
-2 Mit der Pikettstellung ist der Handel mit diesen Sachen sowie deren Ausfuhr ohne
+Auf diesen Zeitpunkt werden alle mit ihm in Widerspruch stehenden Vorschriften aufgehoben, insbesondere:
 
-Bewilligung des VBS verboten.
-3 Der Halter von mit einem Stellungsbefehl belegten Sachen hat diese so bereitzuma-
+- a. der Bundesbeschluss vom 27. März 1885[^115] betreffend die definitive Einführung des Verwaltungsreglements für die schweizerische Armee nebst dem Verwaltungsreglement gleichen Datums[^116];
+- b. der Beschluss der Bundesversammlung vom 19. Dezember 1946[^117] über die Genehmigung der Abänderung des Verwaltungsreglements für die schweizerische Armee.
 
-chen. dass sie zu jeder Zeit gestellt werden können.
+<sup>3</sup> Der Bundesrat wird mit dem Vollzug beauftragt.
 
-93
-94
-95
-96
+Datum des Inkrafttretens: 1. Januar 1950[^118]
 
-Fassung gemäss Ziff. I des BB vom 13. Okt. 1965, in Kraft seit 1. Jan. 1966
-(AS 1965 885; BBl 1965 II 337).
-Ausdruck gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit
-1. Jan. 1996 (SR 510.10).
-Fassung gemäss Ziff. I des BB vom 13. Okt. 1965, in Kraft seit 1. Jan. 1966
-(AS 1965 885; BBl 1965 II 337).
-Fassung gemäss Ziff. I des BB vom 13. Okt. 1965, in Kraft seit 1. Jan. 1966
-(AS 1965 885; BBl 1965 II 337).
-
-17
-
-510.30
-
-Organisation und Verwaltung
-
-Art. 11297
-1 Die Halter sind verpflichtet, die mit einem Stellungsbefehl belegten Sachen gemäss
-
-den Anordnungen im Mobilmachungsplakat oder besonderen Weisungen ohne Entschädigung zu stellen.
-2 Ist die mit einem Stellungsbefehl belegte Sache auf einen Stellungs- bzw. Inspek-
-
-tionsplatz zu überbringen, übernimmt der Bund die Haftung für Schäden des Überbringers auf dem direkten Weg von und zu diesem Platz sowie während der Ein- und
-Abschatzung bzw. Inspektion, sofern den Überbringer oder einen Dritten kein Verschulden trifft. Die Artikel 135 Absätze 2–4 MG gelten sinngemäss.98
-Art. 11399
-1 Während der Dauer der Requisition hat der Halter Anspruch auf eine angemessene
-
-Entschädigung.
-2 Der Bund haftet für alle während der Dauer der Requisition entstandenen Schäden
-
-und Verluste, sofern diese nicht auf normale Abnützung oder Fehler und Mängel vor
-der Requisition zurückzuführen sind.
-3 Der Bund haftet auch für Schäden, die bei Ein- oder Abschatzungen oder bei In-
-
-spektionen verursacht werden. Die Artikel 135 Absätze 2–4 MG gelten sinngemäss.100
-4 Der Bundesrat erlässt die Vorschriften über Ein- und Abschatzungen; er setzt die
-
-Höchstschatzungssummen und die Entschädigungsansätze für die requirierten Sachen
-fest.
-
-XI. ...
-1. ...
-Art. 114–118101
-
-97
-
-Fassung gemäss Ziff. I des BB vom 13. Okt. 1965, in Kraft seit 1. Jan. 1966
-(AS 1965 885; BBl 1965 II 337).
-98
-Fassung des zweiten Satzes gemäss Ziff. I der V der BVers vom 4. Okt. 2002, in Kraft seit
-1. Jan. 2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
-99
-Fassung gemäss Ziff. I des BB vom 13. Okt. 1965, in Kraft seit 1. Jan. 1966
-(AS 1965 885; BBl 1965 II 337).
-100 Fassung gemäss Ziff. I der V der BVers vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
-(AS 2002 3641, 2003 4005; BBl 2002 858).
-101 Aufgehoben durch Ziff. V Abs. 2 des BG vom 5. Okt. 1967 über die Änderung der MO
-(AS 1968 73; BBl 1966 II 378).
-
-18
-
-Verwaltung der Armee – V der BVers
-
-510.30
-
-2. ...
-Art. 119–122102
-
-3. ...
-Art. 123–124103
-
-XII. ...
-1. ...
-Art. 125104
-
-2. ...
-Art. 126–127105
-
-3. ...
-Art. 128–131106
-Art. 132–164107
-
-102
-103
-104
-105
-106
-107
-
-Aufgehoben durch Ziff. II des BG vom 22. Juni 1984 über die Änderung der MO
-(AS 1984 1324; BBl 1983 II 462).
-Aufgehoben durch Ziff. I der V der BVers vom 4. Okt. 2002, mit Wirkung seit 1. Jan.
-2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
-Aufgehoben durch Ziff. I der V der BVers vom 4. Okt. 2002, mit Wirkung seit 1. Jan.
-2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
-Aufgehoben durch Ziff. I der V der BVers vom 4. Okt. 2002, mit Wirkung seit 1. Jan.
-2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
-Aufgehoben durch Ziff. I der V der BVers vom 4. Okt. 2002, mit Wirkung seit 1. Jan.
-2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
-Aufgehoben durch Ziff. I des BB vom 10. Juni 1971 (AS 1971 936; BBl 1970 II 1185).
-
-19
-
-510.30
-
-Organisation und Verwaltung
-
-XIII. Übergangs- und Schlussbestimmungen
-Art. 165108
-Art. 166109
-Art. 167
-1 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Beschlusses110.111
-2 Auf diesen Zeitpunkt werden alle mit ihm in Widerspruch stehenden Vorschriften
-
-aufgehoben, insbesondere:
-a.
-
-der Bundesbeschluss vom 27. März 1885112 betreffend die definitive Einführung des Verwaltungsreglements für die schweizerische Armee nebst dem
-Verwaltungsreglement gleichen Datums113;
-
-b.
-
-der Beschluss der Bundesversammlung vom 19. Dezember 1946114 über die
-Genehmigung der Abänderung des Verwaltungsreglements für die schweizerische Armee.
-
-3 Der Bundesrat wird mit dem Vollzug beauftragt.
-
-Datum des Inkrafttretens: 1. Januar 1950115
-
-108
-109
-110
-111
-112
-113
-114
-115
-
-20
-
-Aufgehoben durch Ziff. I des BB vom 13. Okt. 1965 (AS 1965 885; BBl 1965 II 337).
-Aufgehoben durch Art. 22 Abs. 2 Bst. c des BG vom 4. Okt. 1963 über die baulichen
-Massnahmen im Zivilschutz (SR 520.2).
-Heute: Verordnung der Bundesversammlung (Art. 163 Abs. 1 der BV, SR 101).
-Fassung gemäss Ziff. I der V der BVers vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
-(AS 2002 3641, 2003 4005; BBl 2002 858).
-[AS 8 196]
-[AS 8 198, 62 1067]
-[AS 8 198, 62 1067]
-BRB vom 22. Aug. 1949 (AS 1949 II 1132)
+[^1]: Fassung gemäss Ziff. I der V der BVers vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
+[^2]: SR 510.10
+[^3]: Fassung gemäss Ziff. I der V der BVers vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2017 2299; BBl 2014 6955).
+[^4]: BBl 1948 II 1053
+[^5]: Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^6]: Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^7]: Ausdruck gemäss Ziff. I der V der BVers vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2017 2299; BBl 2014 6955). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^8]: Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^9]: Ausdruck gemäss Ziff. I der V der BVers vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2017 2299; BBl 2014 6955). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^10]: Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^11]: Fassung gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1).
+[^12]: Fassung gemäss Ziff. I der V der BVers vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2017 2299; BBl 2014 6955).
+[^13]: Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^14]: Bezeichnung gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^15]: Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^16]: Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^17]: Aufgehoben durch Ziff. I der V der BVers vom 18. März 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 2299; BBl 2014 6955).
+[^18]: Eingefügt durch Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^19]: Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^20]: Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^21]: Fassung gemäss Ziff. I 9 der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2007 (AS 2006 5599; BBl 2006 7759).
+[^22]: Fassung gemäss Ziff. I der V der BVers vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2017 2299; BBl 2014 6955).
+[^23]: Ursprünglich Ziff. 4.
+[^24]: Fassung gemäss Ziff. I der V der BVers vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2017 2299; BBl 2014 6955).
+[^25]: Fassung gemäss Ziff. I der V der BVers vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2017 2299; BBl 2014 6955).
+[^26]: Eingefügt durch Ziff. I der V der BVers vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2017 2299; BBl 2014 6955).
+[^27]: Eingefügt durch Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1).
+[^28]: Fassung gemäss Ziff. I des BB vom 13. Okt. 1965, in Kraft seit 1. Jan. 1966 (AS 1965 885; BBl 1965 II 337).
+[^29]: Aufgehoben durch Ziff. I der V der BVers vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3641; BBl 2002 858).
+[^30]: Fassung gemäss Ziff. I der V der BVers vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2017 2299; BBl 2014 6955).
+[^31]: Aufgehoben durch Ziff. I der V der BVers vom 18. März 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 2299; BBl 2014 6955).
+[^32]: Bezeichnung gestrichen durch Ziff. 3 des Anhangs zum BG vom 22. Juni 1990, mit Wirkung seit 1. Jan. 1991 (AS 1990 1882; BBl 1989 II 1194).
+[^33]: Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^34]: Eingefügt durch Ziff. I der V der BVers vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2017 2299; BBl 2014 6955).
+[^35]: SR 831.10
+[^36]: Eingefügt durch Ziff. I der V der BVers vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2017 2299; BBl 2014 6955).
+[^37]: Eingefügt durch Ziff. I der V der BVers vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2017 2299; BBl 2014 6955).
+[^38]: Aufgehoben durch Ziff. I des BB vom 21. März 1986, mit Wirkung seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^39]: Fassung gemäss Ziff. I 9 der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2007 (AS 2006 5599; BBl 2006 7759).
+[^40]: Bezeichnung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225). Diese Änderung ist im ganzen Erlass berücksichtigt.
+[^41]: Aufgehoben durch Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, mit Wirkung seit 1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1).
+[^42]: Fassung gemäss Ziff. I des BB vom 13. Okt. 1965, in Kraft seit 1. Jan. 1966 (AS 1965 885; BBl 1965 II 337).
+[^43]: Fassung gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1).
+[^44]: Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^45]: Eingefügt durch Ziff. I der V der BVers vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2017 2299; BBl 2014 6955).
+[^46]: Aufgehoben durch Ziff. I der V der BVers vom 18. März 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 2299; BBl 2014 6955).
+[^47]: Aufgehoben durch Ziff. 3 des Anhangs zum BG vom 22. Juni 1990, mit Wirkung seit 1. Jan. 1991 (AS 1990 1882; BBl 1989 II 1194).
+[^48]: Aufgehoben durch Ziff. I des BB vom 13. Okt. 1965, mit Wirkung seit 1. Jan. 1966 (AS 1965 885; BBl 1965 II 337).
+[^49]: Fassung gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1).
+[^50]: Aufgehoben durch Ziff. I der V der BVers vom 18. März 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 2299; BBl 2014 6955).
+[^51]: Fassung gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1).
+[^52]: Aufgehoben durch Anhang Ziff. 8 des Militärgesetzes vom 3. Febr.1995, mit Wirkung seit 1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1).
+[^53]: Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^54]: Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^55]: Fassung gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1).
+[^56]: Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^57]: Fassung gemäss Ziff. I der V der BVers vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2017 2299; BBl 2014 6955).
+[^58]: Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^59]: Aufgehoben durch Ziff. I der V der BVers vom 18. März 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 2299; BBl 2014 6955).
+[^60]: Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^61]: Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^62]: Fassung gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1).
+[^63]: Aufgehoben durch Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, mit Wirkung seit 1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1).
+[^64]: Fassung dieses Wortes gemäss Ziff. II des BB vom 13. Okt. 1965, in Kraft seit 1. Jan. 1966 (AS 1965 885; BBl 1965 II 337).
+[^65]: Fassung gemäss Ziff. I der V der BVers vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2017 2299; BBl 2014 6955).
+[^66]: Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^67]: Fassung gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1).
+[^68]: Fassung gemäss Ziff. I der V der BVers vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2017 2299; BBl 2014 6955).
+[^69]: Fassung gemäss Ziff. I der V der BVers vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2017 2299; BBl 2014 6955).
+[^70]: Fassung gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1).
+[^71]: Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^72]: Fassung gemäss Ziff. I 9 der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2007 (AS 2006 5599; BBl 2006 7759).
+[^73]: Fassung gemäss Ziff. I des BB vom 13. Okt. 1965, in Kraft seit 1. Jan. 1966 (AS 1965 885; BBl 1965 II 337).
+[^74]: Zitat gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1).
+[^75]: Fassung gemäss Ziff. I 9 der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2007 (AS 2006 5599; BBl 2006 7759).
+[^76]: Aufgehoben durch Ziff. I des BB vom 21. März 1986, mit Wirkung seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^77]: Eingefügt durch Ziff. I des BB vom 13. Okt. 1965, in Kraft seit 1. Jan. 1966 (AS 1965 885; BBl 1965 II 337). Fassung gemäss Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^78]: Eingefügt durch Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^79]: Fassung gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1).
+[^80]: Aufgehoben durch Ziff. I des BB vom 13. Okt. 1965, mit Wirkung seit 1. Jan. 1966 (AS 1965 885; BBl 1965 II 337). Siehe jedoch AS 1966 651 Ziff. I und AS 1968 497 Art. 128 Abs. 2 Bst. c.
+[^81]: Aufgehoben durch Ziff. I des BB vom 13. Okt. 1965, mit Wirkung seit 1. Jan. 1966 (AS 1965 885; BBl 1965 II 337). Siehe jedoch AS 1966 651 Ziff. I und AS 1968 497 Art. 128 Abs. 2 Bst. c.
+[^82]: Aufgehoben durch Ziff. I des BB vom 13. Okt. 1965, mit Wirkung seit 1. Jan. 1966 (AS 1965 885; BBl 1965 II 337). Siehe jedoch AS 1966 651 Ziff. I und AS 1968 497 Art. 128 Abs. 2 Bst. c.
+[^83]: Aufgehoben durch Ziff. I des BB vom 13. Okt. 1965, mit Wirkung seit 1. Jan. 1966 (AS 1965 885; BBl 1965 II 337). Siehe jedoch AS 1966 651 Ziff. I und AS 1968 497 Art. 128 Abs. 2 Bst. c.
+[^84]: Aufgehoben durch Ziff. I der V der BVers vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
+[^85]: Aufgehoben durch Ziff. I der V der BVers vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
+[^86]: Eingefügt durch Ziff. I des BB vom 21. März 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1716; BBl 1985 II 1225).
+[^87]: Aufgehoben durch Ziff. I der V der BVers vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
+[^88]: Ursprünglich Titel b. Fassung gemäss Ziff. I der V der BVers vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
+[^89]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^90]: Aufgehoben durch Ziff. I der V der BVers vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
+[^91]: Aufgehoben durch Ziff. II des BG vom 22. Juni 1984 über die Änderung der MO, mit Wirkung seit 1. Jan. 1985 (AS 1984 1324; BBl 1983 II 462).
+[^92]: Aufgehoben durch Ziff. V Abs. 2 des BG vom 5. Okt. 1967 über die Änderung der MO, mit Wirkung seit 1. Jan. 1985 (AS 1984 1324; BBl 1983 II 462).
+[^93]: Aufgehoben durch Ziff. I der V der BVers vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
+[^94]: Aufgehoben durch Anhang Ziff. 21 des BG vom 4. Okt. 1991, mit Wirkung seit 15. Febr. 1992 (AS 1992 288; BBl 1991 II 465).
+[^95]: Aufgehoben durch Ziff. I der V der BVers vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
+[^96]: Fassung gemäss Ziff. I des BB vom 13. Okt. 1965, in Kraft seit 1. Jan. 1966 (AS 1965 885; BBl 1965 II 337).
+[^97]: Ausdruck gemäss Anhang Ziff. 8 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1).
+[^98]: Fassung gemäss Ziff. I des BB vom 13. Okt. 1965, in Kraft seit 1. Jan. 1966 (AS 1965 885; BBl 1965 II 337).
+[^99]: Fassung gemäss Ziff. I des BB vom 13. Okt. 1965, in Kraft seit 1. Jan. 1966 (AS 1965 885; BBl 1965 II 337).
+[^100]: Fassung gemäss Ziff. I des BB vom 13. Okt. 1965, in Kraft seit 1. Jan. 1966 (AS 1965 885; BBl 1965 II 337).
+[^101]: Fassung des zweiten Satzes gemäss Ziff. I der V der BVers vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
+[^102]: Fassung gemäss Ziff. I des BB vom 13. Okt. 1965, in Kraft seit 1. Jan. 1966 (AS 1965 885; BBl 1965 II 337).
+[^103]: Fassung gemäss Ziff. I der V der BVers vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
+[^104]: Aufgehoben durch Ziff. V Abs. 2 des BG vom 5. Okt. 1967 über die Änderung der MO, mit Wirkung seit 1. Jan. 1968 (AS 1968 73; BBl 1966 II 378).
+[^105]: Aufgehoben durch Ziff. II des BG vom 22. Juni 1984 über die Änderung der MO, mit Wirkung seit 1. Jan. 1985 (AS 1984 1324; BBl 1983 II 462).
+[^106]: Aufgehoben durch Ziff. I der V der BVers vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
+[^107]: Aufgehoben durch Ziff. I der V der BVers vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
+[^108]: Aufgehoben durch Ziff. I der V der BVers vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
+[^109]: Aufgehoben durch Ziff. I der V der BVers vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
+[^110]: Aufgehoben durch Ziff. I des BB vom 10. Juni 1971, mit Wirkung seit 1. Jan. 1972 (AS 1971 936; BBl 1970 II 1185).
+[^111]: Aufgehoben durch Ziff. I des BB vom 13. Okt. 1965, mit Wirkung seit 1. Jan. 1966 (AS 1965 885; BBl 1965 II 337).
+[^112]: Aufgehoben durch Art. 22 Abs. 2 Bst. c des BG vom 4. Okt. 1963 über die baulichen Massnahmen im Zivilschutz, mit Wirkung seit 25. Mai 1965 (AS 1964 487).
+[^113]: Heute: Verordnung der Bundesversammlung (Art. 163 Abs. 1 der BV, SR 101).
+[^114]: Fassung gemäss Ziff. I der V der BVers vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2002 3641, 2003 4005; BBl 2002 858).
+[^115]: [AS 8 196]
+[^116]: [AS 8 198, 62 1067]
+[^117]: [AS 8 198, 62 1067]
+[^118]: BRB vom 22. Aug. 1949 (AS 1949 II 1132)

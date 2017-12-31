@@ -5,1071 +5,614 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1949/1093_1185_1137"
 title: "Ordonnance de l'Assemblée fédérale du 30 mars 1949 concernant l'administration de l'armée (OAdma)"
 short: "OAdma"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/1093_1185_1137/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1949-1093_1185_1137-20070101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/1093_1185_1137/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-1949-1093_1185_1137-20180101-fr-xml-5.xml"
+format: "akn"
 ---
 
-Ordonnance de l’Assemblée fédérale
-concernant l’administration de l’armée
-
 510.30
 
-(OAdma)1
-du 30 mars 1949 (Etat le 27 décembre 2006)
+Ordonnance de l’Assemblée fédérale<br>concernant l’administration de l’armée
+
+(OAdma)[^1]
+
+du 30 mars 1949 (État le 1<sup>er</sup> janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 29 et 149 de la loi du 3 février 1995 sur l’armée (LAAM)2,3
-vu le message du Conseil fédéral du 10 août 19484,
+
+vu l’art. 29, al. 2, de la loi du 3 février 1995 sur l’armée (LAAM)[^2],[^3] <br>vu le message du Conseil fédéral du 10 août 1948[^4],
+
 arrête:
 
-I. Service du commissariat5
-1. Compétence6
-Art. 1
-1 L’Office fédéral des exploitations des Forces terrestres7 est l’organe central pour le
-service du commissariat. Sont régis par ce service, la comptabilité, les subsistances,
-les carburants et le logement de l’armée.8
-2 Pour ses rapports avec les cantons, les communes et les particuliers, l’Office fédé-
+# I. Service du commissariat[^5]
 
-ral des exploitations des Forces terrestres peut, au besoin, avoir recours aux autorités
-militaires cantonales.
-Art. 2
-1 L’Administration fédérale des finances est l’organe central du mouvement des
+## 1. Compétence[^6]
 
-fonds.
-2 Le Contrôle fédéral des finances est l’organe supérieur de révision.
+###### Art. 1
 
-RO 1949 II 1185
-1
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, en vigueur depuis le
-1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
-2
-RS 510.10
-3
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, en vigueur depuis le
-1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
-4
-FF 1948 II 997
-5
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 RO 1986 1716 1723; FF 1985 II 1261).
-6
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 RO 1986 1716 1723; FF 1985 II 1261).
-7
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
-cette modification dans tout le présent texte.
-8
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 RO 1986 1716 1723; FF 1985 II 1261).
+<sup>1</sup> La Base logistique de l’armée[^7] est l’organe central pour le service du commissariat. Sont régis par ce service, la comptabilité, les subsistances, les carburants et le logement de l’armée.[^8]
 
-1
+<sup>2</sup> Pour ses rapports avec les cantons, les communes et les particuliers, Comptabilité de la troupe[^9] peut, au besoin, avoir recours aux autorités militaires cantonales.
 
-510.30
+###### Art. 2
 
-Organisation et administration
+<sup>1</sup> L’Administration fédérale des finances est l’organe central du mouvement des fonds.
 
-Art. 39
-1 L’Office fédéral des exploitations des Forces terrestres a la haute direction du ser-
+<sup>2</sup> Le Contrôle fédéral des finances est l’organe supérieur de révision.
 
-vice du commissariat pendant le service d’instruction, le service d’appui et le service
-actif.10
-2 Les chefs du service du commissariat11, les officiers du commissariat, les quartiers-
+###### Art. 3[^10]
 
-maîtres, les fourriers, ...12 et les aides-fourriers chargés de ces tâches, dirigent et
-assument le service du commissariat des états-majors et unités de l’armée, ainsi que
-des écoles et des cours.
-Art. 413
-1 Les commandants surveillent le service du commissariat de leurs troupes.
-2 L’Office fédéral des exploitations des Forces terrestres, les chefs du service du
+<sup>1</sup> La Base logistique de l’armée a la haute direction du service du commissariat pendant le service d’instruction, le service d’appui et le service actif.[^11]
 
-commissariat et les quartiers maîtres contrôlent, en qualité d’organes techniques et
-de surveillance, le service du commissariat de l’armée, des Grandes Unités et des
-corps de troupe. Les commandants des Grandes Unités et des corps de troupe veillent
-à ce que les chefs du service du commissariat et les quartiers-maîtres remplissent leur
-tâche de contrôle.
+<sup>2</sup> Les chefs du service du commissariat, les quartiers-maîtres, les fourriers et les comptables de la troupe chargés de la tenue des comptes et de la conduite des affaires dirigent et assument le service du commissariat des états-majors et unités de l’armée ainsi que des écoles et des cours.[^12]
 
-2. Comptabilité14
-Art. 515
-1 Les unités et les états-majors sont administrativement indépendants. Le comptable
+###### Art. 4[^13]
 
-de l’unité ou de l’état-major tient la comptabilité de la troupe.
-2 Les formations de soutien tiennent la comptabilité de leur service technique.
+<sup>1</sup> Les commandants surveillent le service du commissariat de leurs troupes.
 
-Art. 6
-1 La plus stricte économie doit être observée dans toutes les dépenses. Celles qui ne
+<sup>2</sup> La Base logistique de l’armée, les chefs du service du commissariat[^14] et les quartiers maîtres contrôlent, en qualité d’organes techniques et de surveillance, le service du commissariat de l’armée, des Grandes Unités et des corps de troupe. Les commandants des Grandes Unités et des corps de troupe veillent à ce que les chefs du service du commissariat et les quartiers-maîtres remplissent leur tâche de contrôle.
 
-répondent pas à une nécessité doivent être évitées.
+## 2. Comptabilité[^15]
 
-9
-10
-11
+###### Art. 5[^16]
 
-12
-13
-14
-15
+<sup>1</sup> Les unités et les états-majors sont administrativement indépendants. Le comptable de l’unité ou de l’état-major tient la comptabilité de la troupe.
 
-2
+<sup>2</sup> …[^17]
 
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 RO 1986 1716 1723; FF 1985 II 1261).
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
-l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
-Nouvelle expression selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
-l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10). Il a été tenu
-compte de cette modification dans tout le présent texte.
-Mots abrogés par le ch. 3 de l’appendice à la LF du 22 juin 1990 (RO 1990 1882;
-FF 1989 II 1078).
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 RO 1986 1716 1723; FF 1985 II 1261).
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 RO 1986 1716 1723; FF 1985 II 1261).
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 RO 1986 1716 1723; FF 1985 II 1261).
+###### Art. 6
 
-Administration de l’armée – O de l'Ass. féd.
+<sup>1</sup> La plus stricte économie doit être observée dans toutes les dépenses. Celles qui ne répondent pas à une nécessité doivent être évitées.
 
-510.30
+<sup>2</sup> La Base logistique de l’armée peut édicter des directives pour l’application de ce principe.[^18]
 
-2 L’Office fédéral des exploitations des Forces terrestres peut édicter des directives
+###### Art. 7
 
-pour l’application de ce principe.16
-...17
-Art. 7
-1 L’Office fédéral des exploitations des Forces terrestres révise les comptabilités re-
+<sup>1</sup> La Base logistique de l’armée révise les comptabilités remises par la troupe. La révision supérieure doit être faite par le Contrôle fédéral des finances dans un délai d’un an à compter de la remise des comptabilités à la Comptabilité de la troupe.[^19]
 
-mises par la troupe. La révision supérieure doit être faite par le Contrôle fédéral des
-finances dans le délai d’une année à compter de la remise des comptabilités à
-l’Office fédéral des exploitations des Forces terrestres.18
-2 Lorsque des observations de révision sont communiquées à la troupe, celle-ci doit
+<sup>2</sup> Lorsque des observations de révision sont communiquées à la troupe, celle-ci doit adresser ses explications à la Base logistique de l’armée dans un délai de deux mois. Chacun est tenu de fournir les renseignements nécessaires.[^20]
 
-adresser ses explications à l’Office fédéral des exploitations des Forces terrestres
-dans un délai de deux mois. Chacun est tenu de fournir les renseignements nécessaires.19
-3 Les litiges concernant les prétentions fondées sur des observations de révision sont
+<sup>3</sup> Les litiges concernant les prétentions fondées sur des observations de révision sont tranchés par la Base logistique de l’armée.[^21]
 
-tranchés par la Base logistique de l’armée.20
-Art. 821
-L’Office fédéral des exploitations des Forces terrestres conserve pendant cinq ans les
-comptabilités des unités et des états-majors, ainsi que des écoles et des cours.
+###### Art. 8[^22]
 
-3.22 Inventaires
-Art. 9
-1 Tous les objets de valeur durable acquis par la troupe (objets d’inventaire) doivent
+La Base logistique de l’armée conserve pendant cinq ans toutes les comptabilités et les pièces annexes.
 
-figurer dans un inventaire.
-2 L’Office fédéral des exploitations des Forces terrestres exerce la haute surveillance
+## 3.[^23] Inventaires
 
-sur la tenue des inventaires de l’armée.
-3 Les commandants de troupes s’assurent que les inventaires sont bien tenus et
+###### Art. 9
 
-contrôlés.
+<sup>1</sup> Tous les objets de valeur durable acquis par la troupe (objets d’inventaire) doivent figurer dans un inventaire.
 
-16
-17
-18
-19
-20
+<sup>2</sup> La Base logistique de l’armée exerce la haute surveillance sur la tenue des inventaires de l’armée.
 
-21
-22
+<sup>3</sup> Les commandants de troupes s’assurent que les inventaires sont bien tenus et contrôlés.
 
-Introduit par le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987
-(RO 1986 1716 1723; FF 1985 II 1261).
-Titre abrogé par le ch. I de l’AF du 21 mars 1986 (RO 1986 1716; FF 1985 II 1261).
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 RO 1986 1716 1723; FF 1985 II 1261).
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 RO 1986 1716 1723; FF 1985 II 1261).
-Nouvelle teneur selon le ch. I 9 de l'O de l'Ass. féd. du 20 déc. 2006 concernant l'adaptation d'actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le
-Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
-Anciennement ch. 4.
+<sup>4</sup> Les chefs du service du commissariat et les quartiers-maîtres vérifient les inventaires lors des révisions de caisse prescrites.[^24]
 
-3
+###### Art. 10
 
-510.30
+Après le départ des troupes, les communes sont tenues de mettre les installations de cantonnements en lieu sûr et d’en assurer la surveillance.
 
-Organisation et administration
+# II. Solde
 
-4 Les chefs du service du commissariat, les officiers du commissariat et les quartiers
+## 1. Généralités
 
-maîtres vérifient les inventaires lors des révisions de caisse prescrites.
-Art. 10
-Après le départ des troupes, les communes sont tenues de mettre les installations de
-cantonnements en lieu sûr et d’en assurer la surveillance.
+###### Art. 11
 
-II. Solde
-1. Généralités
-Art. 11
-1 Les militaires reçoivent la solde de leur grade. L’art. 18 est réservé.23
-2 Le droit à la solde commence le jour d’entrée au service fixé par l’ordre de marche
+<sup>1</sup> Les militaires reçoivent la solde correspondant à leur grade.[^25]
 
-et cesse le jour du licenciement.
-3 Le Conseil fédéral fixe la solde.24
+<sup>2</sup> Le droit à la solde commence le jour d’entrée au service fixé par l’ordre de marche et cesse le jour du licenciement.
 
-Art. 1225
+<sup>2bis</sup> Entre l’école de recrues et les services d’instruction destinés à l’obtention du grade de sergent, de sergent-major, de sergent-major chef, de fourrier ou de lieutenant, ou entre ces services d’instruction, les militaires reçoivent leur solde si les intervalles entre les services n’excèdent pas six semaines.[^26]
+
+<sup>3</sup> Le Conseil fédéral fixe la solde.[^27]
+
+###### Art. 12[^28]
+
 N’ont pas droit à la solde:
 
-23
-24
-25
-26
-27
-28
+- 1.[^29] …
+- 2.
+  les personnes astreintes au service militaire:[^30]
+  - a.[^31] …
+  - b. qui prennent part aux inspections de l’armement et de l’équipement personnel,
+  - c. qui rendent, reprennent ou échangent l’armement et l’équipement, …[^32],
+  - d.[^33] qui présentent ou reprennent des chevaux de service,
+  - e. qui prennent part aux cours spéciaux pour l’accomplissement du tir obligatoire,
+  - f. qui sont en détention préventive ou subissent des peines en dehors du service,
+  - g. qui doivent se présenter à une autorité militaire,
+  - h.[^34] qui perçoivent une rente de vieillesse de l’assurance-vieillesse et survivants ou qui ont atteint l’âge ordinaire de la retraite mentionné à l’art. 21 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^35];
+  - i.[^36] qui accomplissent leur service militaire dans l’administration militaire tout en étant employées à la Confédération;
+  - j.[^37] qui accomplissent un engagement ordonné en vertu de l’art. 65*c* LAAM.
+- 3. les pilotes et observateurs instruits, pour l’entraînement individuel.
 
-4
+###### Art. 13[^38]
 
-1.
+###### Art. 14[^39]
 
-...26
+Les litiges concernant le droit à la solde sont tranchés par la Base logistique de l’armée.
 
-2.
+###### Art. 15
 
-les militaires:
-a. qui passent devant une commission de visite sanitaire en dehors d’un
-service;
-b. qui prennent part aux inspections de l’armement et de l’équipement personnel;
-c. qui rendent, reprennent ou échangent l’armement et l’équipement, ...27.
-d.28 qui présentent ou reprennent des chevaux de service;
-e. qui prennent part aux cours spéciaux pour l’accomplissement du tir obligatoire;
-f. qui sont en détention préventive ou subissent des peines en dehors du
-service;
+Le droit du militaire à la solde et à d’autres indemnités se prescrit par une année à compter du jour où la prétention est devenue exigible.
 
-Nouvelle teneur selon le ch. 3 de l’appendice à la LF du 22 juin 1990, en vigueur depuis le
-1er janv. 1991 (RO 1990 1882 1892 FF 1989 II 1078).
-Introduit par le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration
-militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
-Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966
-(RO 1965 893; FF 1965 II 357).
-Abrogé par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2003
-(RO 2002 3641 3642; FF 2002 816).
-Mots abrogés par le ch. 3 de l’appendice à la LF du 22 juin 1990 (RO 1990 1882:
-FF 1989 II 1078).
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 RO 1986 1716 1723; FF 1985 II 1261).
+## 2. Solde du grade
 
-Administration de l’armée – O de l'Ass. féd.
+###### Art. 16[^40]
 
-g.
-3.
+###### Art. 17[^41]
 
-510.30
+<sup>1</sup> Les officiers subalternes, aspirants officiers, sous-officiers, appointés et soldats reçoivent un supplément de solde pour les services qui ne sont pas imputés sur la durée des cours de répétition et qui sont exigés pour accéder à un grade supérieur ou obtenir une formation spéciale.[^42]
 
-qui doivent se présenter à une autorité militaire;
+<sup>2</sup> Les élèves pilotes, les élèves observateurs et les élèves opérateurs de bord reçoivent une indemnité de vol pendant l’école de sous-officiers, l’école d’aviation et pour les cours d’entraînement qu’ils doivent accomplir, au besoin, durant leur période d’instruction.[^43]
 
-les pilotes et observateurs instruits, pour l’entraînement individuel.
+<sup>2bis</sup> Les militaires reçoivent un supplément de solde pour la période durant laquelle ils accomplissent un service de promotion de la paix ou un service d’appui à l’étranger donnant droit à la solde.[^44]
 
-Art. 1329
-Art. 1430
-Les litiges concernant le droit à la solde sont tranchés par la Base logistique de
-l’armée.
-Art. 15
-Le droit du militaire à la solde et à d’autres indemnités se prescrit par une année à
-compter du jour où la prétention est devenue exigible.
+<sup>3</sup> Le montant du supplément de solde et de l’indemnité de vol est fixé par le Conseil fédéral.
 
-2. Solde du grade
-Art. 1631
-Art. 1732
-1 Les officiers subalternes, aspirants officiers, sous-officiers, appointés et soldats re-
+###### Art. 18 et 19[^45]
 
-çoivent un supplément de solde pour les services qui ne sont pas imputés sur la durée
-des cours de répétition et qui sont exigés pour accéder à un grade supérieur ou obtenir une formation spéciale.33
-2 Les élèves pilotes, les élèves observateurs et les élèves opérateurs de bord reçoivent
+###### Art. 20 à 22[^46]
 
-une indemnité de vol pendant l’école de sous-officiers, l’école d’aviation et pour les
-cours d’entraînement qu’ils doivent accomplir, au besoin, durant leur période d’instruction.34
-3 Le montant du supplément de solde et de l’indemnité de vol est fixé par le Conseil
+# III. Subsistance
 
-fédéral.
+## 1. Subsistance du militaire[^47]
 
-29
-30
+###### Art. 23
 
-31
-32
-33
-34
+<sup>1</sup> Tout militaire qui reçoit la solde a droit à la subsistance.
 
-Abrogé par le ch. I de l’AF du 21 mars 1986 (RO 1986 1716; FF 1985 II 1261).
-Nouvelle teneur selon le ch. I 9 de l'O de l'Ass. féd. du 20 déc. 2006 concernant l'adaptation d'actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le
-Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
-Abrogé par le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration
-militaire (RS 510.10).
-Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966
-(RO 1965 893; FF 1965 II 357).
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
-l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
+<sup>2</sup> …[^48]
 
-5
+###### Art. 24[^49]
 
-510.30
-
-Organisation et administration
-
-3. Solde de fonction
-Art. 1835
-Les officiers spécialistes reçoivent une solde selon leur fonction.
-Art. 1936
-1 Les volontaires non astreints au service militaire (cadets, éclaireurs et autres) ne
-
-reçoivent pas de solde pour leur service volontaire.37 Ils ont droit à une indemnité
-d’habillement.38 La Confédération répond des suites des maladies et accidents survenus dans l’accomplissement de leurs tâches.
-2 La Confédération répond de la même façon des maladies et accidents dont sont
-
-frappées, dans l’exercice de leurs fonctions, les personnes désignées par les cantons
-et les communes pour remplir des tâches concernant la mobilisation39 et des exercices correspondants, lorsque ces personnes ne sont pas astreintes au service militaire...40
-3 Le droit de recours de la Confédération contre l’auteur du dommage est réservé.
-4 Le Conseil fédéral peut mettre au bénéfice de l’assurance militaire les personnes
-
-mentionnées aux al. 1 et 2.
-Art. 20 à 2241
-
-35
-36
-37
-38
-39
-40
-41
-
-6
-
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
-l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
-Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966
-(RO 1965 893; FF 1965 II 357).
-Nouvelle teneur de la 1er phrase selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis
-le 1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
-Nouvelle teneur de la 2e phrase selon le ch. 3 de l’appendice à la LF du 22 juin 1990,
-en vigueur depuis le 1er janv. 1991 (RO 1990 1882 1892; FF 1989 II 1078).
-Nouvelle expression selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
-l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
-Mots abrogés par le ch. 3 de l’appendice à la LF du 22 juin 1990 (RO 1990 1882;
-FF 1989 II 1078).
-Abrogés par le ch. 3 de l’appendice à la LF du 22 juin 1990 (RO 1990 1882;
-FF 1989 II 1078).
-
-Administration de l’armée – O de l'Ass. féd.
-
-510.30
-
-III. Subsistance
-1. Subsistance du militaire42
-...43
-Art. 23
-1 Tout militaire qui reçoit la solde a droit à la subsistance.
-2 ...44
-
-Art. 2445
 Les militaires ci-après, qui ne reçoivent pas de solde, ont droit à la subsistance:
-a.
 
-pour les repas pris à l’extérieur, les militaires qui doivent se mettre en route
-la veille pour entrer en service à l’heure fixée;
+- a.[^50] …
+- b. pour la journée entière, les participants aux cours de tir pour retardataires;
+- c. pour la journée entière, les militaires aux arrêts en dehors du service.
 
-b.
+###### Art. 25[^51]
 
-pour la journée entière, les participants aux cours de tir pour retardataires;
+<sup>1</sup> Le militaire reçoit la subsistance en nature ou en pension.
 
-c.
+<sup>2</sup> La subsistance en nature constitue la règle. Pour certains services, un supplément peut être accordé sous forme d’une augmentation de crédit.
 
-pour la journée entière, les militaires aux arrêts en dehors du service.
+<sup>3</sup> La subsistance en pension n’est accordée qu’aux troupes et aux militaires isolés qui ne peuvent la recevoir en nature.
 
-Art. 2546
-1 Le militaire reçoit la subsistance en nature ou en pension.
-2 La subsistance en nature constitue la règle. Pour certains services, un supplément
+<sup>4</sup> Le Conseil fédéral fixe des crédits-cadres pour la subsistance en nature et pour la subsistance en pension.
 
-peut être accordé sous forme d’une augmentation de crédit.
-3 La subsistance en pension n’est accordée qu’aux troupes et aux militaires isolés qui
+<sup>5</sup> Pour la subsistance en nature, La Base logistique de l’armée fixe le crédit de base par personne et par jour, ainsi que les suppléments éventuels en fonction de l’évolution des prix du marché. Il fixe les taux des indemnités de subsistance en pension.
 
-ne peuvent la recevoir en nature.
-4 Le Conseil fédéral fixe des crédits-cadres pour la subsistance en nature et pour la
+###### Art. 26 et 27[^52]
 
-subsistance en pension.
-5 Pour la subsistance en nature, l’Office fédéral des exploitations des Forces terres-
+## 2. Subsistance des chevaux et mulets
 
-tres fixe le crédit de base par personne et par jour, ainsi que les suppléments éventuels en fonction de l’évolution des prix du marché. Il fixe les taux des indemnités de
-subsistance en pension.
+###### Art. 28
 
-42
-43
-44
-45
-46
+<sup>1</sup> Tous les chevaux et mulets estimés pour le service, les chevaux et mulets du Dépôt fédéral des chevaux de l’armée, ainsi que les chevaux privés des instructeurs, reçoivent le fourrage du jour de leur réception par la troupe à celui de leur reddition.[^53]
 
-Nouvelle dénomination selon le ch. I de l’AF du 21 mars 1986 (RO 1986 1716;
-FF 1985 II 1261). Il a été tenu compte de cette modification dans tout le présent texte.
-Titre abrogé par le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration
-militaire (RS 510.10).
-Abrogé par le ch. I de l’AF du 13 oct. 1965 (RO 1965 893; FF 1965 II 357).
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
-l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
-l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
+<sup>2</sup> Ces chevaux et mulets reçoivent également le fourrage pendant leur séjour dans un dépôt de chevaux ou une infirmerie.
 
-7
+<sup>3</sup> Le Conseil fédéral fixe la ration de fourrage et le taux de l’indemnité de fourrage.[^54]
 
-510.30
+## 3. Approvisionnement en vivres et fourrages
 
-Organisation et administration
+###### Art. 29
 
-...47
-Art. 2648
-
-...49
-Art. 2750
-
-2. Subsistance des chevaux et mulets
-Art. 28
-1 Tous les chevaux et mulets estimés pour le service, les chevaux et mulets du Dépôt
-
-fédéral des chevaux de l’armée, ainsi que les chevaux privés des instructeurs, reçoivent le fourrage du jour de leur réception par la troupe à celui de leur reddition.51
-2 Ces chevaux et mulets reçoivent également le fourrage pendant leur séjour dans un
-
-dépôt de chevaux ou une infirmerie.
-3 Le Conseil fédéral fixe la ration de fourrage et le taux de l’indemnité de fourrage.52
-
-3. Approvisionnement en vivres et fourrages
-Art. 29
 L’approvisionnement en vivres et fourrages est assuré:
-1.
 
-par les soins de la troupe elle-même;
+- 1. par les soins de la troupe elle-même;
+- 2.[^55] par les magasins des subsistances de l’armée ou d’autres troupes;
+- 3.[^56] par les soins des commandants des places de mobilisation;
+- 4.[^57] …
 
-2.53 par les magasins des subsistances de l’armée, les troupes de soutien ou les
-autres troupes;
+###### Art. 30
 
-47
-48
-49
-50
-51
-52
-53
+<sup>1</sup> En temps de service actif, les dépôts de vivres, de fourrages, de bois ou de toute autre marchandise qui ne peuvent pas être liquidés au départ de la troupe ou remis à une autre troupe seront confiés à la garde de l’autorité communale.
 
-8
+<sup>2</sup> Les autorités communales ont l’obligation de gérer ces dépôts. Elles prennent toutes mesures propres à éviter la détérioration des marchandises et à en assurer la garde. Les frais extraordinaires qui pourraient en résulter sont à la charge de la Confédération.
 
-Titre abrogé par le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration
-militaire (RS 510.10).
-Abrogé par le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration
-militaire (RS 510.10).
-Titre abrogé par le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration
-militaire (RS 510.10).
-Abrogé par le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration
-militaire (RS 510.10).
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
-l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
+# IV. Logement
 
-Administration de l’armée – O de l'Ass. féd.
+## 1. Généralités
 
-510.30
+###### Art. 31
 
-3.54 par les soins des commandants des places de mobilisation;
-4.
+<sup>1</sup> La Confédération pourvoit au logement des troupes.
 
-par les soins des communes.
+<sup>2</sup>
 
-Art. 30
-1 En temps de service actif, les dépôts de vivres, de fourrages, de bois ou de toute
+Les troupes peuvent être logées:
 
-autre marchandise qui ne peuvent pas être liquidés au départ de la troupe ou remis à
-une autre troupe seront confiés à la garde de l’autorité communale.
-2 Les autorités communales ont l’obligation de gérer ces dépôts. Elles prennent tou-
+- a.[^58] dans des casernes ou des bâtiments aménagés en casernes (casernement);
+- b. dans des cantonnements appartenant aux communes ou aux habitants;
+- c. au bivouac;
+- d. chez l’habitant.
 
-tes mesures propres à éviter la détérioration des marchandises et à en assurer la
-garde. Les frais extraordinaires qui pourraient en résulter sont à la charge de la Confédération.
+<sup>3</sup> Le Conseil fédéral fixe les indemnités pour le logement des troupes.
 
-IV. Logement
-1. Généralités
-Art. 31
-1 La Confédération pourvoit au logement des troupes.
-2 Les troupes peuvent être logées:
+## 2. Casernement
 
-a.55 dans des casernes ou des bâtiments aménagés en casernes (casernement);
-b.
+###### Art. 32[^59]
 
-dans des cantonnements appartenant aux communes ou aux habitants;
-
-c.
-
-au bivouac;
-
-d.
-
-chez l’habitant.
-
-3 Le Conseil fédéral fixe les indemnités pour le logement des troupes.
-
-2. Casernement
-Art. 3256
 Pour l’usage des casernes et des bâtiments aménagés en casernes qui ne lui appartiennent pas, la Confédération passe des contrats avec les propriétaires.
 
-54
-55
-56
+## 3. Cantonnements
 
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
+###### Art. 33
 
-9
+<sup>1</sup> Les communes et les habitants sont tenus de fournir à la troupe les locaux et places appropriés, avec les installations et le matériel nécessaires, pour le logement des hommes, des animaux de l’armée, des véhicules et du matériel.[^60]
 
-510.30
+<sup>2</sup> …[^61]
 
-Organisation et administration
+<sup>3</sup> Les habitants doivent, sur avis de l’autorité communale, fournir les locaux et places demandés et préparer les prestations qui leur incombent.
 
-3. Cantonnements
-Art. 33
-1 Les communes et les habitants sont tenus de fournir à la troupe les locaux et places
+###### Art. 34
 
-appropriés, avec les installations et le matériel nécessaires, pour le logement des
-hommes, des animaux de l’armée, des véhicules et du matériel.57
-2 ...58
-3 Les habitants doivent, sur avis de l’autorité communale, fournir les locaux et places
-demandés et préparer les prestations qui leur incombent.
+<sup>1</sup> Les cantonnements seront choisis compte tenu des conditions hygiéniques. Les localités où règnent des maladies contagieuses pour l’homme ou les animaux ne seront occupées qu’avec l’autorisation de l’officier préposé au service de santé ou au service vétérinaire.
 
-Art. 34
-1 Les cantonnements seront choisis compte tenu des conditions hygiéniques. Les lo-
+<sup>2</sup> Les autorités communales sont tenues de porter ces maladies à la connaissance des commandants de troupes ou des organes chargés de préparer les cantonnements.
 
-calités où règnent des maladies contagieuses pour l’homme ou les animaux ne seront
-occupées qu’avec l’autorisation de l’officier préposé au service de santé ou au service vétérinaire.
-2 Les autorités communales sont tenues de porter ces maladies à la connaissance des
+<sup>3</sup> Sous réserve des poursuites pénales, les autorités communales répondent envers l’administration militaire de tous les dommages pouvant résulter de la dissimulation ou de la fausse déclaration d’une maladie contagieuse.
 
-commandants de troupes ou des organes chargés de préparer les cantonnements.
-3 Sous réserve des poursuites pénales, les autorités communales répondent envers
+###### Art. 35
 
-l’administration militaire de tous les dommages pouvant résulter de la dissimulation
-ou de la fausse déclaration d’une maladie contagieuse.
-Art. 35
-1 Pour s’assurer des cantonnements ou le logement chez l’habitant, les commandants
+<sup>1</sup> Pour s’assurer des cantonnements ou le logement chez l’habitant, les commandants de troupes doivent s’adresser aussitôt que possible aux autorités communales, lesquelles sont tenues de faire les préparatifs nécessaires.
 
-de troupes doivent s’adresser aussitôt que possible aux autorités communales, lesquelles sont tenues de faire les préparatifs nécessaires.
-2 La troupe n’a le droit de requérir des logements directement de l’habitant que si
+<sup>2</sup> La troupe n’a le droit de requérir des logements directement de l’habitant que si l’autorité communale ne peut pas être atteinte à temps, ou si elle ne remplit pas ou qu’imparfaitement ses obligations. Dans ce cas, les commandants de troupes porteront immédiatement les mesures prises à la connaissance des autorités communales et de leur supérieur.
 
-l’autorité communale ne peut pas être atteinte à temps, ou si elle ne remplit pas ou
-qu’imparfaitement ses obligations. Dans ce cas, les commandants de troupes porteront immédiatement les mesures prises à la connaissance des autorités communales
-et de leur supérieur.
-3 Les commandants veillent, sous leur responsabilité, à ce que les troupes ne deman-
+<sup>3</sup> Les commandants veillent, sous leur responsabilité, à ce que les troupes ne demandent et n’occupent que les locaux dont elles ont réellement besoin.
 
-dent et n’occupent que les locaux dont elles ont réellement besoin.
-Art. 36
-1 Avant d’occuper et de quitter un cantonnement, la troupe constatera l’état des lo-
+###### Art. 36
 
-caux, installations et ustensiles avec le propriétaire ou son mandataire, ou, en leur
-absence, avec un représentant de l’autorité communale.
-57
-58
+<sup>1</sup> Avant d’occuper et de quitter un cantonnement, la troupe constatera l’état des locaux, installations et ustensiles avec le propriétaire ou son mandataire, ou, en leur absence, avec un représentant de l’autorité communale.
 
-10
+<sup>2</sup> Les défectuosités et les dommages seront consignés dans un procès-verbal, signé par le représentant de la troupe et le propriétaire ou son mandataire, ou le représentant de l’autorité communale.
 
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
-l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
-Abrogé par le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration
-militaire (RS 510.10).
+<sup>3</sup> En quittant un cantonnement, la troupe doit rendre en bon état les places, locaux, installations et objets mobiliers employés; elle demandera une attestation écrite.
 
-Administration de l’armée – O de l'Ass. féd.
+<sup>4</sup> Les dégâts causés par la troupe sont réglés conformément aux dispositions concernant les dommages aux cultures et à la propriété.
 
-510.30
+###### Art. 37
 
-2 Les défectuosités et les dommages seront consignés dans un procès-verbal, signé
+<sup>1</sup> La troupe est tenue d’accepter les locaux et installations désignés par l’autorité communale s’ils répondent à leur destination.
 
-par le représentant de la troupe et le propriétaire ou son mandataire, ou le représentant de l’autorité communale.
-3 En quittant un cantonnement, la troupe doit rendre en bon état les places, locaux,
+<sup>2</sup> Les divergences entre les commandants de troupe et les autorités communales concernant la destination et l’usage des locaux et installations sont réglées par le commandant de la division territoriale.[^62]
 
-installations et objets mobiliers employés; elle demandera une attestation écrite.
-4 Les dégâts causés par la troupe sont réglés conformément aux dispositions concer-
+<sup>3</sup> Les lieux servant au culte, ainsi que les locaux de luxe et les bâtiments qui ne pourraient être occupés qu’au risque de détériorations et de frais excessifs ou d’autres graves inconvénients (tels que locaux d’un intérêt artistique ou historique, hôtels de premier rang, etc.) ne doivent être requis qu’en cas de nécessité absolue.
 
-nant les dommages aux cultures et à la propriété.
-Art. 37
-1 La troupe est tenue d’accepter les locaux et installations désignés par l’autorité
+###### Art. 38[^63]
 
-communale s’ils répondent à leur destination.
-2 Les divergences entre les commandants de troupe et les autorités communales
+<sup>1</sup> Les officiers, les sous-officiers supérieurs et chaque militaire de sexe féminin pourront, en général, disposer de chambres avec lits.[^64]
 
-concernant la destination et l’usage des locaux et installations sont réglées par le
-commandant de la division ou de la brigade territoriale.59
-3 Les lieux servant au culte, ainsi que les locaux de luxe et les bâtiments qui ne pour-
+<sup>2</sup> Les sergents-chefs, les sergents et les caporaux disposeront dans la mesure du possible de leurs propres locaux.[^65]
 
-raient être occupés qu’au risque de détériorations et de frais excessifs ou d’autres
-graves inconvénients (tels que locaux d’un intérêt artistique ou historique, hôtels de
-premier rang, etc.) ne doivent être requis qu’en cas de nécessité absolue.
-Art. 3860
-1 Les officiers, les sous-officiers supérieurs et chaque militaire de sexe féminin pour-
+<sup>3</sup> Les militaires qui, en raison du manque d’officiers ou de sous-officiers supérieurs, exercent des fonctions normalement dévolues à ceux-ci, ont le même droit au logement que les officiers et les sous-officiers supérieurs.[^66] Les appointés et les soldats qui exercent une fonction de sous-officier, ont le même droit que ces derniers. Ce droit existe uniquement si l’effectif réglementaire selon les prescriptions concernant l’organisation de l’armée ne peut pas être atteint et s’il n’est pas possible d’équilibrer l’effectif dans le cadre du corps de troupe.[^67]
 
-ront, en général, disposer de chambres avec lits.61
-2 Les sergents et les caporaux disposeront dans la mesure du possible de leurs pro-
+<sup>4</sup> Les officiers supérieurs et les commandants d’unité ont droit, dans la mesure du possible, à des chambres particulières.
 
-pres locaux.62
-3 Les sergents et les caporaux qui, en raison du manque d’officiers ou de sous-offi-
+###### Art. 39
 
-ciers supérieurs, exercent des fonctions de ceux-ci, ont le même droit au logement
-que les officiers et les sous-officiers supérieurs. Les appointés et les soldats qui exercent une fonction de sous-officier, ont le même droit que ces derniers. Ce droit existe
-uniquement si l’effectif réglementaire selon les prescriptions concernant l’organisation de l’armée ne peut pas être atteint et s’il n’est pas possible d’équilibrer
-l’effectif dans le cadre du corps de troupe.63
-4 Les officiers supérieurs et les commandants d’unité ont droit, dans la mesure du
+<sup>1</sup> Le droit à l’indemnité pour l’usage de locaux court du jour de la prise de possession à celui de la reddition. Le fait de laisser temporairement des locaux vacants ne suspend pas l’obligation d’indemniser le propriétaire.
 
-possible, à des chambres particulières.
+<sup>2</sup> Les indemnités sont déterminées par l’effectif des hommes et des animaux (sans déduction des hommes en congé pour une courte durée).
 
-59
-60
-61
-62
-63
+<sup>3</sup> Les indemnités couvrent l’usage et l’usure normale des locaux et ustensiles requis, le déménagement et l’emménagement, ainsi que le nettoyage.[^68]
 
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
-l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
-l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
-l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
-l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
+<sup>4</sup> Les litiges nés des prétentions du logeur envers la Confédération sont tranchés par la Base logistique de l’armée.[^69]
 
-11
+###### Art. 40[^70]
 
-510.30
+<sup>1</sup> La troupe établit le compte des indemnités de logement avec l’autorité communale. Après réception du paiement, cette dernière est tenue de verser immédiatement aux propriétaires des locaux requis l’indemnité à laquelle ils ont droit.
 
-Organisation et administration
+<sup>2</sup> Sur demande, l’autorité communale présente aux propriétaires le compte, établi par la troupe, des indemnités auxquelles ils ont droit.
 
-Art. 39
-1 Le droit à l’indemnité pour l’usage de locaux court du jour de la prise de posses-
+<sup>3</sup> L’autorité communale ou ses représentants n’ont droit à aucune indemnité pour l’activité exercée lors du logement des troupes.
 
-sion à celui de la reddition. Le fait de laisser temporairement des locaux vacants ne
-suspend pas l’obligation d’indemniser le propriétaire.
-2 Les indemnités sont déterminées par l’effectif des hommes et des animaux (sans
+<sup>4</sup> Les communes indemnisent à leurs frais, dans la limite des taux fixés par le Conseil fédéral pour le logement des troupes, les propriétaires des locaux qu’elles doivent fournir gratuitement en vertu de l’art. 132 LAAM[^71].
 
-déduction des hommes en congé pour une courte durée).
-3 Les indemnités couvrent l’usage et l’usure normale des locaux et ustensiles requis,
+<sup>5</sup> Les litiges nés des prétentions du logeur envers la commune sont tranchés par la Base logistique de l’armée.[^72]
 
-le déménagement et l’emménagement, ainsi que le nettoyage.64
-4 Les litiges nés des prétentions du logeur envers la Confédération sont tranchés par
+###### Art. 41[^73]
 
-la Base logistique de l’armée.65
-Art. 4066
-1 La troupe établit le compte des indemnités de logement avec l’autorité communale.
+## 4. Bivouacs
 
-Après réception du paiement, cette dernière est tenue de verser immédiatement aux
-propriétaires des locaux requis l’indemnité à laquelle ils ont droit.
-2 Sur demande, l’autorité communale présente aux propriétaires le compte, établi par
+###### Art. 42
 
-la troupe, des indemnités auxquelles ils ont droit.
-3 L’autorité communale ou ses représentants n’ont droit à aucune indemnité pour
+<sup>1</sup> Les communes et les habitants sont tenus de mettre à la disposition de la troupe les emplacements nécessaires aux bivouacs.
 
-l’activité exercée lors du logement des troupes.
-4 Les communes indemnisent à leurs frais, dans la limite des taux fixés par le Conseil
+<sup>2</sup> Les communes sont en outre tenues de fournir la paille contre paiement d’une indemnité.
 
-fédéral pour le logement des troupes, les propriétaires des locaux qu’elles doivent
-fournir gratuitement en vertu de l’art. 132 LAAM67.
-5 Les litiges nés des prétentions du logeur envers la commune sont tranchés par la
+<sup>3</sup> Les terrains aménagés pour camper et les terrains de sport ne peuvent être utilisés qu’après entente avec les propriétaires.[^74]
 
-Base logistique de l’armée.68
-Art. 4169
+## 5. Logement chez l’habitant
 
-64
-65
+###### Art. 43
 
-66
-67
-68
+<sup>1</sup> Le logement de la troupe chez l’habitant constitue l’exception. Les hommes et les animaux sont alors répartis entre les ménages, suivant les possibilités. La répartition est faite par l’autorité communale, d’entente avec le commandant de troupes. L’art. 38 est applicable par analogie.
 
-69
+<sup>2</sup> Lorsque la troupe loge chez l’habitant, le logeur peut être tenu, contre paiement d’une indemnité, de nourrir les hommes et les animaux.
 
-12
+<sup>3</sup> Les chambres et cuisines nécessaires à l’habitant demeurent à sa disposition.
 
-Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le
-1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
-Nouvelle teneur selon le ch. I 9 de l'O de l'Ass. féd. du 20 déc. 2006 concernant l'adaptation d'actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le
-Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
-Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966
-(RO 1965 893; FF 1965 II 357).
-Nouvelle référence selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
-l’administration militaire, vigueur depuis le 1er janv. 1996 (RS 510.10).
-Nouvelle teneur selon le ch. I 9 de l'O de l'Ass. féd. du 20 déc. 2006 concernant l'adaptation d'actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le
-Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
-Abrogé par le ch. I de l’AF du 21 mars 1986 (RO 1986 1716; FF 1985 II 1261).
+## 6.[^75] Prescription
 
-Administration de l’armée – O de l'Ass. féd.
+###### Art. 43a
 
-510.30
+Toutes les prétentions concernant les indemnités pour le logement des troupes se prescrivent par une année à compter du jour du départ de la troupe.
 
-4. Bivouacs
-Art. 42
-1 Les communes et les habitants sont tenus de mettre à la disposition de la troupe les
+# V. Voyages et transports
 
-emplacements nécessaires aux bivouacs.
-2 Les communes sont en outre tenues de fournir la paille contre paiement d’une in-
+## 1. Chemins de fer, bateaux, poste et autres entreprises publiques transport
 
-demnité.
-3 Les terrains aménagés pour camper et les terrains de sport ne peuvent être utilisés
+###### Art. 44[^76]
 
-qu’après entente avec les propriétaires.70
+La Confédération prend à sa charge les frais de transport public lors de l’entrée en service et du licenciement des troupes, des voyages de service, ainsi que les frais de tous les transports de troupes, de véhicules, d’animaux de l’armée et de matériel destiné au service. Le Conseil fédéral peut prévoir que la Confédération prend totalement ou partiellement en charge les coûts des billets de congé.
 
-5. Logement chez l’habitant
-Art. 43
-1 Le logement de la troupe chez l’habitant constitue l’exception. Les hommes et les
+###### Art. 45 à 56[^77]
 
-animaux sont alors répartis entre les ménages, suivant les possibilités. La répartition
-est faite par l’autorité communale, d’entente avec le commandant de troupes.
-L’art. 38 est applicable par analogie.
-2 Lorsque la troupe loge chez l’habitant, le logeur peut être tenu, contre paiement
+## 2. …
 
-d’une indemnité, de nourrir les hommes et les animaux.
-3 Les chambres et cuisines nécessaires à l’habitant demeurent à sa disposition.
+###### Art. 57 et 58[^78]
 
-6.71 Prescription
-Art. 43a
-Toutes les prétentions concernant les indemnités pour le logement des troupes se
-prescrivent par une année à compter du jour du départ de la troupe.
+# VI. …
 
-70
+###### Art. 59 à 79[^79]
 
-71
-
-Introduit par le ch. I de l’AF du 13 oct. 1965 (RO 1965 893; FF 1965 II 357). Nouvelle
-teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987
-(RO 1986 1716 1723; FF 1985 II 1261).
-Introduit par le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987
-(RO 1986 1716 1723; FF 1985 II 1261).
+# VII. …
 
-13
+###### Art. 80 à 85[^80]
 
-510.30
+# VIII. Dommages aux cultures et à la propriété
 
-Organisation et administration
+## 1. Généralités
 
-V. Voyages et transports
-1. Chemins de fer, bateaux, poste et autres entreprises publiques
-de transport
-Art. 4472
-La Confédération prend à sa charge les frais de transport public lors de l’entrée en
-service et du licenciement des troupes, des voyages de service, ainsi que les frais de
-tous les transports de troupes, de véhicules, d’animaux de l’armée et de matériel destiné au service. Le Conseil fédéral peut prévoir que la Confédération prend totalement ou partiellement en charge les coûts des billets de congé.
-Art. 45 à 5673
+###### Art. 86 et 87[^81]
 
-2. ...
-Art. 57 et 5874
+###### Art. 88
 
-VI. ...
-Art. 59 à 7975
+<sup>1 et <sup>2</sup></sup> …[^82]
 
-VII. ...
-Art. 80 à 8576
+<sup>3</sup> La troupe prend possession des places de tir et les restitue si possible en présence du propriétaire ou de son représentant. Une indemnité forfaitaire, fixée par le Conseil fédéral, peut être versée au propriétaire.[^83]
 
-72
-73
-74
-75
-76
+## 2. …
 
-14
+###### Art. 89 à 97[^84]
 
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et
-l’administration militaire, en vigueur depuis le 1er janv. 1996 (RS 510.10).
-Abrogés par le ch. I de l’AF du 13 oct. 1965 (RO 1965 893; FF 1965 II 357).
-Voir toutefois RO 1966 675 ch. I et 1968 521 art. 128 al. 2 let. c.
-Abrogés par le ch. I de l’AF du 13 oct. 1965 (RO 1965 893; FF 1965 II 357).
-Voir toutefois RO 1966 675 ch. I et 1968 521 art. 128 al. 2 let. c.
-Abrogés par le ch. I de l’AF du 13 oct. 1965 (RO 1965 893; FF 1965 II 357).
-Voir toutefois RO 1966 675 ch. I et 1968 521 art. 128 al. 2 let. c.
-Abrogés par le ch. I de l’AF du 13 oct. 1965 (RO 1965 893; FF 1965 II 357).
-Voir toutefois RO 1966 675 ch. I et 1968 521 art. 128 al. 2 let. c.
-
-Administration de l’armée – O de l'Ass. féd.
-
-510.30
-
-VIII. Dommages aux cultures et à la propriété
-1. Généralités
-Art. 86 et 8777
-Art. 88
-1 et 2 ... 78
-3 La troupe prend possession des places de tir et les restitue si possible en présence
+# VIIIa. Installations militaires[^85]
 
-du propriétaire ou de son représentant. Une indemnité forfaitaire, fixée par le Conseil
-fédéral, peut être versée au propriétaire.79
+###### Art. 98
 
-2. ...
-a. ...
-Art. 89 à 9780
+<sup>1</sup> Le droit d’acquérir des biens-fonds pour des installations militaires ou de constituer à cet effet des droits réels sur des biens-fonds appartient au Département fédéral de la défense, de la protection de la population et des sports (DDPS)[^86].
 
-VIIIa. Installations militaires81
-Art. 98
-1 Le droit d’acquérir des biens-fonds pour des installations militaires ou de constituer
+<sup>2</sup> Le DDPS peut, au besoin, requérir l’expropriation.
 
-à cet effet des droits réels sur des biens-fonds appartient au Département fédéral de
-la défense, de la protection de la population et des sports (DDPS)82.
-2 Le DDPS peut, au besoin, requérir l’expropriation.
+###### Art. 99[^87]
 
-Art. 9983
+###### Art. 100[^88]
 
-77
-78
-79
-80
-81
-82
+# IX. …
 
-83
+###### Art. 101 à 103[^89]
 
-Abrogés par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004
-(RO 2002 3641, 2003 4005; FF 2002 816).
-Abrogés par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004
-(RO 2002 3641, 2003 4005; FF 2002 816).
-Introduit par le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987
-(RO 1986 1716 1723; FF 1985 II 1261).
-Abrogés par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004
-(RO 2002 3641, 2003 4005; FF 2002 816).
-Anciennement tit. b. Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 4 oct. 2002,
-en vigueur depuis le 1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
-cette modification dans tout le présent texte.
-Abrogé par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004
-(RO 2002 3641, 2003 4005; FF 2002 816).
+###### Art. 104[^90]
 
-15
+###### Art. 105[^91]
 
-510.30
+###### Art. 106 à 108[^92]
 
-Organisation et administration
+# X. Réquisition
 
-c. ...
-Art. 10084
+###### Art. 109[^93]
 
-IX. ...
-1. ...
-Art. 101 à 10385
+<sup>1</sup> En cas de service actif, les états-majors et les troupes peuvent se procurer par la réquisition les moyens auxiliaires dont ils ont besoin pour l’exécution de leurs tâches. Sont réservés les accords spéciaux avec des Etats étrangers.
 
-2. ...
-Art. 10486
-Art. 10587
-Art. 106 à 10888
+<sup>2</sup> La réquisition peut s’étendre à des biens mobiliers et immobiliers.
 
-X. Réquisition
-Art. 10989
-1 En cas de service actif, les états-majors et les troupes peuvent se procurer par la
+<sup>3</sup> Lorsqu’un droit de réquisition est dévolu aux organes de la protection civile et de l’économie de guerre, les dispositions ci-après s’appliquent par analogie à ces réquisitions. Le Conseil fédéral arrête les prescriptions réglant la coordination et la procédure.
 
-réquisition les moyens auxiliaires dont ils ont besoin pour l’exécution de leurs tâches. Sont réservés les accords spéciaux avec des Etats étrangers.
-2 La réquisition peut s’étendre à des biens mobiliers et immobiliers.
-3 Lorsqu’un droit de réquisition est dévolu aux organes de la protection civile et de
+###### Art. 110[^94]
 
-l’économie de guerre, les dispositions ci-après s’appliquent par analogie à ces réquisitions. Le Conseil fédéral arrête les prescriptions réglant la coordination et la procédure.
+<sup>1</sup>
 
-84
-85
-86
-87
-88
-89
+La préparation de la réquisition comprend notamment:
 
-16
+- a. le recensement des diverses catégories de biens pouvant être réquisitionnés;
+- b. l’obligation pour les cantons ou les communes et, avec leur assentiment, pour des organismes privés de tenir des contrôles de ces biens;
+- c. l’établissement des ordres de fourniture pour ces biens;
+- d. l’obligation pour le détenteur de biens visés par un ordre de fourniture de signaler les mutations et de présenter ces biens gratuitement à des inspections périodiques.
 
-Abrogé par le ch. II de la LF du 22 juin 1984 modifiant l’OM (RO 1984 1324;
-FF 1983 II 486).
-Abrogés par le ch. V al. 2 de la LF du 5 oct. 1967 modifiant l’OM (RO 1968 73;
-FF 1966 II 387).
-Abrogé par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004
-(RO 2002 3641, 2003 4005; FF 2002 816).
-Abrogé par le ch 21 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
-Abrogés par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004
-(RO 2002 3641, 2003 4005; FF 2002 816).
-Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966
-(RO 1965 893; FF 1965 II 357).
+<sup>2</sup> Le Conseil fédéral arrête les prescriptions concernant les contrôles, les inscriptions obligatoires et les inspections.
 
-Administration de l’armée – O de l'Ass. féd.
+###### Art. 111[^95]
 
-510.30
+<sup>1</sup> L’ordre de mise de piquet de l’armée s’applique aussi aux biens visés par un ordre de fourniture.
 
-Art. 11090
-1 La préparation de la réquisition comprend notamment:
+<sup>2</sup> Lorsque la mise de piquet a été ordonnée, le commerce de ces biens, ainsi que leur exportation sans l’autorisation du DDPS sont interdits.
 
-a.
+<sup>3</sup> Le détenteur de biens visés par un ordre de fourniture doit les tenir prêts à être présentés en tout temps.
 
-le recensement des diverses catégories de biens pouvant être réquisitionnés;
+###### Art. 112[^96]
 
-b.
+<sup>1</sup> Les détenteurs sont tenus de présenter, sans indemnité, les biens visés par un ordre de fourniture conformément aux ordres de l’affiche de mobilisation ou aux instructions particulières.
 
-l’obligation pour les cantons ou les communes et, avec leur assentiment, pour
-des organismes privés de tenir des contrôles de ces biens;
+<sup>2</sup> Lorsque des biens visés par un ordre de fourniture doivent être présentés sur une place de fourniture ou d’inspection, la Confédération répond des dommages subis par le conducteur durant le trajet direct d’aller et retour, ainsi que pendant l’estimation d’entrée et de sortie ou l’inspection, à condition qu’aucune faute ne soit imputable au conducteur ou à un tiers. L’art. 135, al. 2 à 4, LAAM est applicable par analogie.[^97]
 
-c.
+###### Art. 113[^98]
 
-l’établissement des ordres de fourniture pour ces biens;
+<sup>1</sup> Une indemnité équitable est payée au détenteur durant la réquisition.
 
-d.
+<sup>2</sup> La Confédération répond des dommages et pertes survenant durant la réquisition, à moins qu’ils ne soient imputables à l’usure normale ou à des défauts ou insuffisances existant avant la réquisition.
 
-l’obligation pour le détenteur de biens visés par un ordre de fourniture de signaler les mutations et de présenter ces biens gratuitement à des inspections
-périodiques.
+<sup>3</sup> La Confédération répond aussi des dommages survenant pendant les estimations d’entrée et de sortie ou lors des inspections. L’art. 135, al. 2 à 4, LAAM est applicable par analogie.[^99]
 
-2 Le Conseil fédéral arrête les prescriptions concernant les contrôles, les inscriptions
+<sup>4</sup> Le Conseil fédéral arrête les prescriptions concernant les estimations d’entrée et de sortie; il fixe les taux maximaux d’estimation et d’indemnité pour les biens réquisitionnés.
 
-obligatoires et les inspections.
-Art. 11191
-1 L’ordre de mise de piquet de l’armée s’applique aussi aux biens visés par un ordre
+# XI. …
 
-de fourniture.
-2 Lorsque la mise de piquet a été ordonnée, le commerce de ces biens, ainsi que leur
+## 1. …
 
-exportation sans l’autorisation du DDPS sont interdits.
-3 Le détenteur de biens visés par un ordre de fourniture doit les tenir prêts à être pré-
+###### Art. 114 à 118[^100]
 
-sentés en tout temps.
-Art. 11292
-1 Les détenteurs sont tenus de présenter, sans indemnité, les biens visés par un ordre
-de fourniture conformément aux ordres de l’affiche de mobilisation ou aux instructions particulières.
-2 Lorsque des biens visés par un ordre de fourniture doivent être présentés sur une
+## 2. …
 
-place de fourniture ou d’inspection, la Confédération répond des dommages subis
-par le conducteur durant le trajet direct d’aller et retour, ainsi que pendant l’estimation d’entrée et de sortie ou l’inspection, à condition qu’aucune faute ne soit imputable au conducteur ou à un tiers. L’art. 135, al. 2 à 4, LAAM est applicable par
-analogie.93
+###### Art. 119 à 122[^101]
 
-90
-91
-92
-93
+## 3. …
 
-Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966
-(RO 1965 893; FF 1965 II 357).
-Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966
-(RO 1965 893; FF 1965 II 357).
-Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966
-(RO 1965 893; FF 1965 II 357).
-Nouvelle teneur de la phrase selon le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, en vigueur
-depuis le 1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
+###### Art. 123 et 124[^102]
 
-17
+# XII. …
 
-510.30
+## 1. …
 
-Organisation et administration
+###### Art. 125[^103]
 
-Art. 11394
-1 Une indemnité équitable est payée au détenteur durant la réquisition.
-2 La Confédération répond des dommages et pertes survenant durant la réquisition, à
+## 2. …
 
-moins qu’ils ne soient imputables à l’usure normale ou à des défauts ou insuffisances
-existant avant la réquisition.
-3 La Confédération répond aussi des dommages survenant pendant les estimations
+###### Art. 126 et 127[^104]
 
-d’entrée et de sortie ou lors des inspections. L’art. 135, al. 2 à 4, LAAM est applicable par analogie.95
-4 Le Conseil fédéral arrête les prescriptions concernant les estimations d’entrée et de
+## 3. …
 
-sortie; il fixe les taux maximaux d’estimation et d’indemnité pour les biens réquisitionnés.
+###### Art. 128 à 131[^105]
 
-XI. ...
-1. ...
-Art. 114 à 11896
+###### Art. 132 à 164[^106]
 
-2. ...
-Art. 119 à 12297
+# XIII. Dispositions transitoires et finales
 
-3. ...
-Art. 123 et 12498
+###### Art. 165[^107]
 
-94
-95
-96
-97
-98
+###### Art. 166[^108]
 
-18
+###### Art. 167
 
-Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966
-(RO 1965 893; FF 1965 II 357).
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, en vigueur depuis le
-1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
-Abrogés par le ch. V al. 2 de la LF du 5 oct. 1967 modifiant l’OM (RO 1968 73;
-FF 1966 II 387).
-Abrogés par le ch. II de la LF du 22 juin 1984 modifiant l’OM (RO 1984 1324;
-FF 1983 II 486).
-Abrogés par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004
-(RO 2002 3641, 2003 4005; FF 2002 816).
+<sup>1</sup> Le Conseil fédéral fixe la date d’entrée en vigueur du présent arrêté[^109].[^110]
 
-Administration de l’armée – O de l'Ass. féd.
+<sup>2</sup>
 
-510.30
+L’arrêté[^111] abroge à cette date toutes les prescriptions contraires, notamment:
 
-XII. ...
-1. ...
-Art. 12599
+- a. l’arrêté fédéral du 27 mars 1885[^112] concernant l’introduction définitive du règlement d’administration pour l’armée suisse et le règlement d’administration de la même date[^113];
+- b. l’arrêté de l’Assemblée fédérale du 19 décembre 1946[^114] approuvant la modification du règlement d’administration pour l’armée suisse.
 
-2. ...
-Art. 126 et 127100
+<sup>3</sup> Le Conseil fédéral est chargé de son exécution.
 
-3. ...
-Art. 128 à 131101
-Art. 132 à 164102
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1950[^115]
 
-XIII. Dispositions transitoires et finales
-Art. 165103
-Art. 166104
-Art. 167
-1 Le Conseil fédéral fixe la date d’entrée en vigueur du présent arrêté105.106
-2 L’arrêté107 abroge à cette date toutes les prescriptions contraires, notamment:
-
-a.
-
-99
-100
-101
-102
-103
-104
-105
-106
-107
-
-l’arrêté fédéral du 27 mars 1885108 concernant l’introduction définitive du règlement d’administration pour l’armée suisse et le règlement d’administration de la même date109;
-Abrogé par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004
-(RO 2002 3641, 2003 4005; FF 2002 816).
-Abrogés par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004
-(RO 2002 3641, 2003 4005; FF 2002 816).
-Abrogés par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004
-(RO 2002 3641, 2003 4005; FF 2002 816).
-Abrogés par le ch. I de l’AF du 10 juin 1971 (RO 1971 936; FF 1970 II 1205).
-Abrogé par le ch. I de l’AF du 13 oct. 1965 (RO 1965 893; FF 1965 II 357).
-Abrogé par l’art. 22 al. 2 let. c de la LF du 4 oct. 1963 sur les constructions de protection
-civile (RS 520.2).
-Actuellement «ordonnance de l’Assemblée fédérale» (art. 163, al. 1, Cst. - RS 101).
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, en vigueur depuis le
-1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
-Actuellement «ordonnance de l’Assemblée fédérale» (art. 163, al. 1, Cst. - RS 101).
-
-19
-
-510.30
-b.
-
-Organisation et administration
-
-l’arrêté de l’Assemblée fédérale du 19 décembre 1946110 approuvant la modification du règlement d’administration pour l’armée suisse.
-
-3 Le Conseil fédéral est chargé de son exécution.
-
-Date de l’entrée en vigueur: 1er janvier 1950111
-
-108
-109
-110
-111
-
-20
-
-[RO 8 189]
-[RO 8 191, 62 1050]
-[RO 62 1050]
-ACF du 22 août 1949 (RO 1949 II 1226)
+[^1]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
+[^2]: RS 510.10
+[^3]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 2299; FF 2014 6693).
+[^4]: FF 1948 II 997
+[^5]: Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
+[^6]: Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
+[^7]: Nouvelle expression selon le ch. I de l’O de l’Ass. féd. du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 2299; FF 2014 6693). Il a été tenu compte de cette mod. dans tout le texte.
+[^8]: Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
+[^9]: Nouvelle expression selon le ch. I de l’O de l’Ass. féd. du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 2299; FF 2014 6693).
+[^10]: Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
+[^11]: Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration militaire, en vigueur depuis le 1er janv. 1996 (RO 1995 4093; FF 1993 IV 1).
+[^12]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 2299; FF 2014 6693).
+[^13]: Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
+[^14]: Nouvelle expression selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration militaire, en vigueur depuis le 1er janv. 1996 (RO 1995 4093; FF 1993 IV 1). Il a été tenu compte de cette mod. dans tout le texte.
+[^15]: Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
+[^16]: Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
+[^17]: Abrogé par le ch. I de l’O de l’Ass. féd. du 18 mars 2016, avec effet au 1er janv. 2018 (RO 2017 2299; FF 2014 6693).
+[^18]: Introduit par le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
+[^19]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 2299; FF 2014 6693).
+[^20]: Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
+[^21]: Nouvelle teneur selon le ch. I 9 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation d’actes législatifs aux disp. de la LTF et de la LTAF, en vigueur depuis le 1er janv. 2007 (RO 2006 5599; FF 2006 7351).
+[^22]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 2299; FF 2014 6693).
+[^23]: Anciennement ch. 4.
+[^24]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 2299; FF 2014 6693).
+[^25]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 2299; FF 2014 6693).
+[^26]: Introduit par le ch. I de l’O de l’Ass. féd. du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 2299; FF 2014 6693).
+[^27]: Introduit par le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration militaire, en vigueur depuis le 1er janv. 1996 (RO 1995 4093; FF 1993 IV 1).
+[^28]: Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966 (RO 1965 893; FF 1965 II 357).
+[^29]: Abrogé par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2003 (RO 2002 3641 3642; FF 2002 816).
+[^30]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 2299; FF 2014 6693).
+[^31]: Abrogée par le ch. I de l’O de l’Ass. féd. du 18 mars 2016, avec effet au 1er janv. 2018 (RO 2017 2299; FF 2014 6693).
+[^32]: Mots abrogés par le ch. 3 de l’app. à la LF du 22 juin 1990, avec effet au 1er janv. 1991 (RO 1990 1882; FF 1989 II 1078).
+[^33]: Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
+[^34]: Introduite par le ch. I de l’O de l’Ass. féd. du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 2299; FF 2014 6693).
+[^35]: RS 831.10
+[^36]: Introduite par le ch. I de l’O de l’Ass. féd. du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 2299; FF 2014 6693).
+[^37]: Introduite par le ch. I de l’O de l’Ass. féd. du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 2299; FF 2014 6693).
+[^38]: Abrogé par le ch. I de l’AF du 21 mars 1986, avec effet au 1er janv. 1987 (RO 1986 1716; FF 1985 II 1261).
+[^39]: Nouvelle teneur selon le ch. I 9 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation d’actes législatifs aux disp. de la LTF et de la LTAF, en vigueur depuis le 1er janv. 2007 (RO 2006 5599; FF 2006 7351).
+[^40]: Abrogé par le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration militaire, avec effet au 1er janv. 1996 (RO 1995 4093; FF 1993 IV 1).
+[^41]: Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966 (RO 1965 893; FF 1965 II 357).
+[^42]: Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration militaire, en vigueur depuis le 1er janv. 1996 (RO 1995 4093; FF 1993 IV 1).
+[^43]: Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
+[^44]: Introduit par le ch. I de l’O de l’Ass. féd. du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 2299; FF 2014 6693).
+[^45]: Abrogés par le ch. I de l’O de l’Ass. féd. du 18 mars 2016, avec effet au 1er janv. 2018 (RO 2017 2299; FF 2014 6693).
+[^46]: Abrogés par le ch. 3 de l’app. à la LF du 22 juin 1990, avec effet au 1er janv. 1991 (RO 1990 1882; FF 1989 II 1078).
+[^47]: Nouvelle dénomination selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1716; FF 1985 II 1261). Il a été tenu compte de cette mod. dans tout le texte.
+[^48]: Abrogé par le ch. I de l’AF du 13 oct. 1965, avec effet au 1er janv. 1966 (RO 1965 893; FF 1965 II 357).
+[^49]: Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration militaire, en vigueur depuis le 1er janv. 1996 (RO 1995 4093; FF 1993 IV 1).
+[^50]: Abrogée par le ch. I de l’O de l’Ass. féd. du 18 mars 2016, avec effet au 1er janv. 2018 (RO 2017 2299; FF 2014 6693).
+[^51]: Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration militaire, en vigueur depuis le 1er janv. 1996 (RO 1995 4093; FF 1993 IV 1).
+[^52]: Abrogés par le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration militaire, avec effet au 1er janv. 1996 (RO 1995 4093; FF 1993 IV 1).
+[^53]: Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
+[^54]: Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration militaire, en vigueur depuis le 1er janv. 1996 (RO 1995 4093; FF 1993 IV 1).
+[^55]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 2299; FF 2014 6693).
+[^56]: Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
+[^57]: Abrogé par le ch. I de l’O de l’Ass. féd. du 18 mars 2016, avec effet au 1er janv. 2018 (RO 2017 2299; FF 2014 6693).
+[^58]: Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
+[^59]: Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
+[^60]: Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration militaire, en vigueur depuis le 1er janv. 1996 (RO 1995 4093; FF 1993 IV 1).
+[^61]: Abrogé par le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration militaire, avec effet au 1er janv. 1996 (RO 1995 4093; FF 1993 IV 1).
+[^62]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 2299; FF 2014 6693).
+[^63]: Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
+[^64]: Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration militaire, en vigueur depuis le 1er janv. 1996 (RO 1995 4093; FF 1993 IV 1).
+[^65]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 2299; FF 2014 6693).
+[^66]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 2299; FF 2014 6693).
+[^67]: Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration militaire, en vigueur depuis le 1er janv. 1996 (RO 1995 4093; FF 1993 IV 1).
+[^68]: Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
+[^69]: Nouvelle teneur selon le ch. I 9 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation d’actes législatifs aux disp. de la LTF et de la LTAF, en vigueur depuis le 1er janv. 2007 (RO 2006 5599; FF 2006 7351).
+[^70]: Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966 (RO 1965 893; FF 1965 II 357).
+[^71]: Nouvelle référence selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration militaire, vigueur depuis le 1er janv. 1996 (RO 1995 4093; FF 1993 IV 1).
+[^72]: Nouvelle teneur selon le ch. I 9 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation d’actes législatifs aux disp. de la LTF et de la LTAF, en vigueur depuis le 1er janv. 2007 (RO 2006 5599; FF 2006 7351).
+[^73]: Abrogé par le ch. I de l’AF du 21 mars 1986, avec effet au 1er janv. 1987 (RO 1986 1716; FF 1985 II 1261).
+[^74]: Introduit par le ch. I de l’AF du 13 oct. 1965 (RO 1965 893; FF 1965 II 357). Nouvelle teneur selon le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
+[^75]: Introduit par le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
+[^76]: Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 fév. 1995 sur l’armée et l’administration militaire, en vigueur depuis le 1er janv. 1996 (RO 1995 4093; FF 1993 IV 1).
+[^77]: Abrogés par le ch. I de l’AF du 13 oct. 1965 (RO 1965 893; FF 1965 II 357). Voir toutefois RO 1966 675 ch. I et 1968 521 art. 128 al. 2 let. c.
+[^78]: Abrogés par le ch. I de l’AF du 13 oct. 1965 (RO 1965 893; FF 1965 II 357). Voir toutefois RO 1966 675 ch. I et 1968 521 art. 128 al. 2 let. c.
+[^79]: Abrogés par le ch. I de l’AF du 13 oct. 1965 (RO 1965 893; FF 1965 II 357). Voir toutefois RO 1966 675 ch. I et 1968 521 art. 128 al. 2 let. c.
+[^80]: Abrogés par le ch. I de l’AF du 13 oct. 1965 (RO 1965 893; FF 1965 II 357). Voir toutefois RO 1966 675 ch. I et 1968 521 art. 128 al. 2 let. c.
+[^81]: Abrogés par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
+[^82]: Abrogés par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
+[^83]: Introduit par le ch. I de l’AF du 21 mars 1986, en vigueur depuis le 1er janv. 1987 (RO 1986 1716 1723; FF 1985 II 1261).
+[^84]: Abrogés par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
+[^85]: Anciennement tit. b. Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
+[^86]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^87]: Abrogé par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
+[^88]: Abrogé par le ch. II de la LF du 22 juin 1984 modifiant l’OM, avec effet au 1er janv. 1985 (RO 1984 1324; FF 1983 II 486).
+[^89]: Abrogés par le ch. V al. 2 de la LF du 5 oct. 1967 modifiant l’OM, avec effet au 1er janv. 1968 (RO 1968 73; FF 1966 II 387).
+[^90]: Abrogé par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
+[^91]: Abrogé par le ch 21 de l’annexe à la LF du 4 oct. 1991, avec effet au 15 fév. 1992 (RO 1992 288; FF 1991 II 461).
+[^92]: Abrogés par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
+[^93]: Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966 (RO 1965 893; FF 1965 II 357).
+[^94]: Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966 (RO 1965 893; FF 1965 II 357).
+[^95]: Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966 (RO 1965 893; FF 1965 II 357).
+[^96]: Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966 (RO 1965 893; FF 1965 II 357).
+[^97]: Nouvelle teneur de la phrase selon le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
+[^98]: Nouvelle teneur selon le ch. I de l’AF du 13 oct. 1965, en vigueur depuis le 1er janv. 1966 (RO 1965 893; FF 1965 II 357).
+[^99]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
+[^100]: Abrogés par le ch. V al. 2 de la LF du 5 oct. 1967 modifiant l’OM, avec effet au 1er janv. 1968 (RO 1968 73; FF 1966 II 387).
+[^101]: Abrogés par le ch. II de la LF du 22 juin 1984 modifiant l’OM , avec effet au 1er janv. 1985 (RO 1984 1324; FF 1983 II 486).
+[^102]: Abrogés par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
+[^103]: Abrogé par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
+[^104]: Abrogés par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
+[^105]: Abrogés par le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
+[^106]: Abrogés par le ch. I de l’AF du 10 juin 1971, avec effet au 1er janv. 1972 (RO 1971 936; FF 1970 II 1205).
+[^107]: Abrogé par le ch. I de l’AF du 13 oct. 1965, avec effet au 1er janv. 1966 (RO 1965 893; FF 1965 II 357).
+[^108]: Abrogé par l’art. 22 al. 2 let. c de la LF du 4 oct. 1963 sur les constructions de protection civile, avec effet au 25 mai 1964 (RO 1964 483; FF 1962 II 607).
+[^109]: Actuellement: O de l’Ass. féd. (art. 163, al. 1, Cst.; RS 101).
+[^110]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2002 3641, 2003 4005; FF 2002 816).
+[^111]: Actuellement: O de l’Ass. féd. (art. 163, al. 1, Cst.; RS 101).
+[^112]: [RO 8 189]
+[^113]: [RO 8 191, 62 1050]
+[^114]: [RO 62 1050]
+[^115]: ACF du 22 août 1949.
