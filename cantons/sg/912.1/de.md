@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "912.1"
 title: "Zivilstandsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/912.1/versions/486/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/912.1/versions/2309/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16174"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Zivilstandsverordnung
 
 (ZStV)
 
-vom 14.06.2005 (Stand 01.01.2013)
+vom 14.06.2005 (Stand 01.01.2018)
 
 Die Regierung des Kantons St.Gallen
 
@@ -105,16 +105,7 @@ als Verordnung:[^4]
 
 <sup>2</sup> Die Dienststelle veranlasst umgehend die polizeilichen Ermittlungen und orientiert das zuständige Zivilstandsamt.
 
-###### Art. 11\* Veröffentlichung
-
-<sup>1</sup> Die politische Gemeinde kann Geburten, Todesfälle, Trauungen und Eintragungen von Partnerschaften[^16] amtlich bekannt machen.
-
-<sup>2</sup> Den Verzicht auf die amtliche Bekanntmachung können verlangen:
-
-- a) bei Geburten ein Elternteil;
-- b) bei Todesfällen nächste Angehörige;
-- c) bei Trauungen die Braut oder der Bräutigam;
-- d) bei Eintragungen von Partnerschaften die Partnerin oder der Partner.[^17]
+###### Art. 11\* …
 
 ###### Art. 12\* Mitteilung von Gerichtsurteilen, Verwaltungsverfügungen und Einbürgerungen
 
@@ -129,10 +120,10 @@ als Verordnung:[^4]
 
 ###### Art. 13\* Beurkundung von Gerichtsurteilen, Verwaltungsverfügungen und Einbürgerungen
 
-<sup>1</sup> Das zuständige Zivilstandsamt beurkundet:[^18]
+<sup>1</sup> Das zuständige Zivilstandsamt beurkundet:[^16]
 
 - a) die Änderung des Personenstandes aufgrund eines st.gallischen Gerichtsurteils am Amtssitz des erstinstanzlichen Gerichtes;
-- a<sup>bis</sup>) die gerichtliche Feststellung des Todes[^19] am wahrscheinlichen Todesort der unter Anzeichen des Todes verschwundenen Person;
+- a<sup>bis</sup>) die gerichtliche Feststellung des Todes[^17] am wahrscheinlichen Todesort der unter Anzeichen des Todes verschwundenen Person;
 - b) …
 - c) Einbürgerungen am neuen Heimatort;
 - d) Entlassungen aus dem Bürgerrecht und Verlust des Bürgerrechts am bisherigen Heimatort;
@@ -140,21 +131,21 @@ als Verordnung:[^4]
 
 ###### Art. 14 Beschwerdeverfahren
 
-<sup>1</sup> Gegen Verfügungen der Zivilstandsbeamtin oder des Zivilstandsbeamten kann innert vierzehn Tagen beim Amt für Bürgerrecht und Zivilstand schriftlich und begründet Beschwerde[^20] geführt werden.
+<sup>1</sup> Gegen Verfügungen der Zivilstandsbeamtin oder des Zivilstandsbeamten kann innert vierzehn Tagen beim Amt für Bürgerrecht und Zivilstand schriftlich und begründet Beschwerde[^18] geführt werden.
 
-<sup>2</sup> Im Übrigen werden die Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^21] über den Rekurs sachgemäss angewendet.
+<sup>2</sup> Im Übrigen werden die Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^19] über den Rekurs sachgemäss angewendet.
 
 # (3.) III. Schlussbestimmungen
 
-###### Art. 15 [^22]
+###### Art. 15 [^20]
 
-###### Art. 16 [^23]
+###### Art. 16 [^21]
 
-###### Art. 17 [^24]
+###### Art. 17 [^22]
 
 ###### Art. 18 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über das Zivilstandswesen vom 19. April 1988[^25] wird aufgehoben.
+<sup>1</sup> Die Verordnung über das Zivilstandswesen vom 19. April 1988[^23] wird aufgehoben.
 
 ###### Art. 19 Vollzugsbeginn
 
@@ -171,6 +162,7 @@ nGS 40–62
 | Art. 5 | geändert | 46–36 | 23.11.2010 | *keine Angabe* |
 | Art. 7a | eingefügt | 46–36 | 23.11.2010 | *keine Angabe* |
 | Art. 11 | geändert | 42–28 | 21.11.2006 | *keine Angabe* |
+| Art. 11 | aufgehoben | 2017-053 | 05.09.2017 | 01.01.2018 |
 | Art. 12 | geändert | 46–36 | 23.11.2010 | *keine Angabe* |
 | Art. 12 | geändert | 48–47 | 11.12.2012 | 01.01.2013 |
 | Art. 13 | geändert | 46–36 | 23.11.2010 | *keine Angabe* |
@@ -187,6 +179,7 @@ nGS 40–62
 | 23.11.2010 | *keine Angabe* | Art. 12 | geändert | 46–36 |
 | 23.11.2010 | *keine Angabe* | Art. 13 | geändert | 46–36 |
 | 11.12.2012 | 01.01.2013 | Art. 12 | geändert | 48–47 |
+| 05.09.2017 | 01.01.2018 | Art. 11 | aufgehoben | 2017-053 |
 
 [^1]: SR 210.
 [^2]: SR 211.112.2.
@@ -203,13 +196,11 @@ nGS 40–62
 [^13]: Art. 3 der eidg Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
 [^14]: Art. 35 Abs. 4 der eidg Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
 [^15]: Art. 38 Abs. 1 der eidg Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
-[^16]: Art. 57 Abs. 1 der eidg. Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
-[^17]: Art. 57 Abs. 2 Bst. d der eidg. Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
-[^18]: Art. 22 Abs. 4 der eidg Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
-[^19]: Art. 34 und 42 des Schweizerischen Zivilgesetzbuches, SR 210.
-[^20]: Art. 90 Abs. 1 der eidg Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
-[^21]: sGS 951.1.
+[^16]: Art. 22 Abs. 4 der eidg Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
+[^17]: Art. 34 und 42 des Schweizerischen Zivilgesetzbuches, SR 210.
+[^18]: Art. 90 Abs. 1 der eidg Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
+[^19]: sGS 951.1.
+[^20]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^21]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^22]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^23]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^24]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^25]: nGS 34–120 (sGS 912.1).
+[^23]: nGS 34–120 (sGS 912.1).
