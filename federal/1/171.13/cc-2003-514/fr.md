@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Règlement du Conseil national du 3 octobre 2003 (RCN)"
 short: "RCN"
 lang: "fr"
-version: "2015-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20151130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20151130-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ Règlement du Conseil national
 171.13
 
 (RCN)
-du 3 octobre 2003 (Etat le 30 novembre 2015)
+du 3 octobre 2003 (Etat le 1er janvier 2018)
 
 Le Conseil national,
 vu l’art. 36 de la loi du 13 décembre 2002 sur l’Assemblée fédérale
 (loi sur le Parlement, LParl)1,
-vu le rapport du 10 avril 2003 de la Commission des institutions politiques
-du Conseil national2,
+vu le rapport du 10 avril 2003 de la Commission des institutions politiques du
+Conseil national2,
 arrête:
 
 Chapitre 1
@@ -608,8 +608,8 @@ Conseil national. R
 
 Chapitre 3 Procédure
 Section 1
-Objets soumis à délibération: examen préalable, attribution, examen de
-la recevabilité
+Objets soumis à délibération: examen préalable, attribution,
+examen de la recevabilité
 Art. 21
 
 Examen préalable
@@ -974,10 +974,8 @@ commission) doit faire l’objet d’un débat organisé, conformément à l’a
 gée de l’examen préalable commence l’examen du projet d’arrêté.
 3 Chacun des groupes dispose d’un temps de parole d’au moins dix minutes.
 
-e.31 Rapport de gestion du Conseil fédéral
-Art. 33cbis
-En règle générale, les membres du Conseil fédéral et le chancelier de la Confédération défendent devant le Conseil national la partie du rapport de gestion du Conseil
-fédéral relative à leur département ou à la Chancellerie.
+e. …
+Art. 33cbis 31
 
 27
 28
@@ -997,8 +995,10 @@ de la législature), avec effet au 30 nov. 2015 (RO 2015 4485; FF 2015 6405).
 Nouvelle teneur selon le ch. I de l’A du CN du 25 sept. 2015 (Procédure applicable au
 programme de la législature), en vigueur depuis le 30 nov. 2015 (RO 2015 4485;
 FF 2015 6405).
-Introduite par le ch. I de l’A du CN du 19 déc. 2008 (Rapport de gestion du Conseil
-fédéral), en vigueur depuis le 1er mars 2009 (RO 2009 699; FF 2008 985 995).
+Introduit par le ch. I de l’A du CN du 19 déc. 2008 (Rapport de gestion du Conseil
+fédéral) (RO 2009 699; FF 2008 985 995). Abrogé par le ch. I de l’A du CN du
+29 sept. 2017 (Rapport de gestion du Conseil fédéral), avec effet au 1er janv. 2018
+(RO 2017 5141; FF 2017 3241 3247).
 
 Conseil national. R
 
@@ -1777,7 +1777,7 @@ modification pour la durée restante du mandat.
 Les art. 28a et 28b s’appliquent aux initiatives parlementaires, motions et postulats
 qui n’ont pas encore été déposés au moment de l’entrée en vigueur de la modification du 3 octobre 2008.
 
-Dispositions transitoires de la modification du 12 décembre 201556
+Dispositions transitoires de la modification du 12 décembre 201456
 L’art. 28, al. 2, 2e phrase, s’applique aux interventions qui sont combattues au sein
 du conseil à partir de la date de l’entrée en vigueur de la modification du
 12 décembre 2014.
