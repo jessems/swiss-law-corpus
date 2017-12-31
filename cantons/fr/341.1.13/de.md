@@ -1,135 +1,193 @@
 ---
 jurisdiction: "FR"
 number: "341.1.13"
-title: "Reglement über die Arbeitsdauer und die Arbeitszeit bestimmter Kategorien von Mitarbeitern der Anstalten von Bellechasse"
+title: "Verordnung über die Arbeitsdauer und die Arbeitszeiten bestimmter Kategorien von Mitarbeitenden der Freiburger Strafanstalt"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/21761/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/21765/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4964"
 format: "pdf"
 ---
 
 341.1.13
-Reglement
-vom 19. Dezember 1995
+Verordnung über die Arbeitsdauer und die Arbeitszeiten
+bestimmter Kategorien von Mitarbeitenden der Freiburger
+Strafanstalt
+vom 05.12.2017 (Fassung in Kraft getreten am 01.01.2018)
 
-über die Arbeitsdauer und die Arbeitszeit bestimmter
-Kategorien von Mitarbeitern der Anstalten von Bellechasse
 Der Staatsrat des Kantons Freiburg
-gestützt auf den Artikel 58 Abs. 2 des Gesetzes vom 17. Oktober 2001 über
-das Staatspersonal (StPG);
-gestützt auf den Artikel 40 Abs. 2 des Reglements vom 17. Dezember 2002
-über das Staatspersonal (StPR);
-gestützt auf die Stellungnahme der Verwaltungskommission der Anstalten
-von Bellechasse;
-gestützt auf die Stellungnahme des Personalamtes des Staates;
-auf Antrag der Justiz-, Polizei- und Militärdirektion,
+gestützt auf die Artikel 58 Abs. 2 und 59 des Gesetzes vom 17. Oktober
+2001 über das Staatspersonal (StPG);
+gestützt auf die Artikel 40 Abs. 2 und 47 ff. des Reglements vom 17. Dezember 2002 über das Staatspersonal (StPR);
+gestützt auf die Artikel 10 und 26 des Gesetzes vom 7. Oktober 2016 über
+den Straf- und Massnahmenvollzug (SMVG);
+gestützt auf die Stellungnahme des Amts für Personal und Organisation des
+Staates;
+auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
 Art. 1
-
-Zweck
-
-Dieses Reglement setzt für die Mitarbeiter der Anstalten von Bellechasse
+Gegenstand
+1
+Diese Verordnung setzt für die Mitarbeitenden der Freiburger Strafanstalt
 besondere Bestimmungen fest über:
-a) der Arbeitsdauer der dem Landwirtschaftsbetrieb unterstellten
-Aufseher;
-b) die
-Arbeitszeit
-der
-Mitarbeiter,
-die
-Aufsichtsund
-Nachtwächteraufgaben ausüben, und der Aussenwächter;
-c) den Pikett- und den Präsenzdienst;
-d) die Entschädigung für Nachtdienst, Sonntagsdienst oder Dienst an
-dienstfreien Tagen.
+a) die Arbeitsdauer der dem Landwirtschaftsbetrieb unterstellten Fachleute für Justizvollzug;
+b) die Arbeitszeit der Fachleute für Justizvollzug und der Nachtwächterinnen und Nachtwächter;
+c) die Entschädigung für Nachtdienst, Sonntagsdienst oder Dienst an
+dienstfreien Tagen;
+d) den Pikettdienst.
 Art. 2
 Grundsätze
-1 Die Direktion der Anstalten legt die Arbeitszeit entsprechend den
-Bedürfnissen fest, so dass der Dienst rund um die Uhr gewährleistet ist.
+1
+Die Direktion der Anstalt legt die Arbeitszeit entsprechend den Bedürfnis sen so fest, dass der Dienst rund um die Uhr gewährleistet ist.
 
 1
 
-Anstalten von Bellechasse, Arbeitsdauer und Arbeitszeit – R
+Freiburger Strafanstalt, Arbeitsdauer und Arbeitszeiten – V
 
 341.1.13
-
-2 Die Mitarbeiter können verpflichtet werden, ihre ordentliche Arbeitszeit
-
-ganz oder teilweise während der Nacht, an Samstagen, Sonntagen und
-dienstfreien Tagen zu leisten.
-3 Der nachts von 23 bis 6 Uhr geleistete Dienst wird gemäss Artikel 47a
-StPR kompensiert.
-Art. 3
-
-Arbeitsdauer der dem Landwirtschaftsbetrieb unterstellten
-Aufseher
-Die wöchentliche Arbeitsdauer der dem Landwirtschaftsbetrieb
-unterstellten Aufseher beträgt im Jahresdurchschnitt höchstens 46 Stunden.
-Art. 4
-
-Ordentliche Arbeitszeit
-a) Aufseher
-1 Die Aufseher sind verpflichtet, einen Teil ihrer ordentlichen Arbeitszeit
-während der Nacht, an Samstagen, Sonntagen und dienstfreien Tagen zu
-leisten.
-2 Die wöchentliche Arbeitsdauer verteilt sich auf ganze und halbe Tage.
-3…
-
-Art. 5
-b) Nachtwächter und Aussenwächter
-1 Die Nachtwächter und die Aussenwächter leisten ihre ordentliche
-Arbeitszeit hauptsächlich während der Nacht. Für einen Teil des Personals
-beginnt oder endet die Arbeitszeit am Tag, und zwar nach einem
-bestimmten Turnus.
-2 Die Nachtwächter und die Aussenwächter sind verpflichtet, einen Teil
-ihrer ordentlichen Arbeitszeit an Samstagen, Sonntagen und dienstfreien
-Tagen zu leisten.
-3 Wenn der Dienst es erfordert, können sie verpflichtet werden, während
-höchstens acht aufeinanderfolgenden Nächten zu arbeiten. Sie haben
-durchschnittlich zweimal je Monat die Nacht von Samstag und Sonntag
-frei.
-Art. 6
-
-Entschädigung für Nachtdienst, Dienst an Sonntagen oder
-dienstfreien Tagen
-1 Wird die ordentliche Arbeitszeit oder der Permanenzdienst während der
-Nacht, an einem Sonntag oder an einem dienstfreien Tag geleistet, so
-besteht Anspruch auf eine Entschädigung pro rata temporis von 44 Franken
-je Nacht, je Sonntag oder je dienstfreien Tag. Anspruch auf beide
-Entschädigungen besteht für die Nachtarbeit, die an einem Sonntag oder an
-einem dienstfreien Tag geleistet wird.
 
 2
 
-Anstalten von Bellechasse, Arbeitsdauer und Arbeitszeit – R
+Die Mitarbeitenden können verpflichtet werden, ihre ordentliche Arbeitszeit ganz oder teilweise während der Nacht und an Samstagen, Sonntagen
+und dienstfreien Tagen zu leisten.
+3
+Der nachts zwischen 23 Uhr und 6 Uhr geleistete Dienst wird gemäss Arti kel 47a StPR kompensiert.
+Art. 3
+
+Arbeitsdauer der dem Landwirtschaftsbetrieb unterstellten
+Fachleute für Justizvollzug
+1
+Die wöchentliche Arbeitsdauer der dem Landwirtschaftsbetrieb unterstell ten Fachleute für Justizvollzug beträgt im Jahresdurchschnitt 42 Stunden.
+Art. 4
+Ordentliche Arbeitszeit
+1
+Die Fachleute für Justizvollzug sind verpflichtet, einen Teil ihrer ordentli chen Arbeitszeit während der Nacht, an Samstagen, Sonntagen und dienstfreien Tagen zu leisten.
+2
+Die Fachleute für Justizvollzug am Standort des Zentralgefängnisses arbei ten durchgehende Schichten von 11 Stunden und 10 Minuten im Tagdienst
+und 13 Stunden und 10 Minuten im Nachtdienst, wovon 2 Stunden Pausenzeit sind.
+3
+Die wöchentliche Arbeitsdauer der Fachleute für Justizvollzug am Standort
+der Anstalten von Bellechasse verteilt sich auf ganze und halbe Tage.
+4
+Die Nachtwächterinnen und Nachtwächter am Standort der Anstalten von
+Bellechasse können verpflichtet werden, während höchstens acht aufeinanderfolgenden Nächten 10 Stunden und 35 Minuten während der Woche und
+11 Stunden und 5 Minuten am Wochenende zu arbeiten, wenn der Dienst es
+erfordert. Sie haben durchschnittlich zweimal pro Monat die Samstag- und
+die Sonntagnacht frei.
+5
+Die Nachtwächterinnen und Nachtwächter leisten die Arbeitszeit für die
+Ausbildung und Führung der Hunde tagsüber, zusätzlich zur ordentlichen
+Arbeitszeit. Diese Zeit wird grundsätzlich gemäss den Artikeln 59 und 91
+StPG kompensiert.
+Art. 5
+
+Entschädigung für Nachtdienst, Dienst an Sonntagen oder
+dienstfreien Tagen
+1
+Wird die ordentliche Arbeitszeit oder der Bereitschaftsdienst während der
+Nacht, an einem Sonntag oder an einem dienstfreien Tag geleistet, so besteht Anspruch auf die Entschädigungen gemäss Artikel 48 StPR.
+2
+Nachtwächterinnen und Nachtwächter haben keinen Anspruch auf die Entschädigung für Nachtdienst.
+
+2
+
+Freiburger Strafanstalt, Arbeitsdauer und Arbeitszeiten – V
 
 341.1.13
 
-2 Keinen Anspruch auf die Entschädigung für Nachtdienst haben:
+3
 
-a) die dem Landwirtschaftsbetrieb unterstellten Mitarbeiter;
-b) die Nachtwächter und die Aussenwächter.
-3 Der Betrag der Entschädigung wird gemäss Artikel 110 StPR der
-Teuerung angepasst.
+Nachtwächterinnen und Nachtwächter, die verpflichtet werden, tagsüber
+ausserhalb ihrer gewohnten Arbeitszeit zu arbeiten, erhalten eine Unannehmlichkeitsentschädigung für Tagdienst von Fr. 3.30 pro Stunde.
+4
+Die Entschädigung wird gemäss Artikel 132 StPR der Teuerung angepasst.
+Art. 6
+
+Entschädigung für Kauf, Unterhalt und Ausbildung von Diensthunden
+1
+Fachleute für Justizvollzug haben beim Kauf eines Diensthundes Anspruch
+auf einen einmaligen Beitrag von:
+a) 45 % des Kaufpreises für einen Junghund im Alter von 2–6 Monaten;
+b) 65 % des Kaufpreises für einen Junghund im Alter von 6–24 Monaten.
+2
+Für den Unterhalt eines Diensthundes erhalten die Fachleute für Justizvoll zug pro Tag:
+a) Fr. 3.50 für einen Hund in Ausbildung;
+b) Fr. 7.50 für einen Einsatz- oder Suchhund;
+c) 10 Franken für zwei Hunde.
+3
+Ausserdem beteiligt sich die Freiburger Strafanstalt zu 80 % an den Tierarztkosten für Diensthunde.
+4
+Für die Ausbildung eines Diensthundes ausserhalb der Dienstzeiten erhal ten die Fachleute für Justizvollzug pro Tag 8 Franken.
+5
+Die Entschädigungen nach Absatz 2 dieses Artikels werden gemäss Artikel
+132 StPR angepasst.
 Art. 7
-Pikett- und Präsenzdienst
-1 Die der Direktion der Anstalten unterstellten Mitarbeiter können
-verpflichtet werden, während drei aufeinanderfolgenden Wochen
-Pikettdienst zu leisten; sie können zu einem Präsenzdienst von höchstens
-acht aufeinanderfolgenden Tagen oder Nächten verpflichtet werden.
-2 Zu den in Absatz 1 aufgeführten Diensten können im Notfall oder bei
-ausserordentlicher Arbeitsüberlastung auch andere Mitarbeiter der
-Anstalten verpflichtet werden.
-3 Die Kompensation und die Vergütung dieser Dienste richten sich nach
-den Artikeln 57, 58 und 110 StPR.
+Pikettdienst
+1
+Die der Direktion der Freiburger Strafanstalt unterstellten Mitarbeitenden
+können verpflichtet werden, während zwei aufeinanderfolgenden Wochen
+Pikettdienst zu leisten.
+2
+Zu den Diensten nach Absatz 1 können auch andere Mitarbeitende der
+Freiburger Strafanstalt verpflichtet werden.
+3
+Die Kompensation und die Vergütung dieser Dienste richten sich nach den
+Artikeln 57 und 132 StPR.
 Art. 8
-
-Inkrafttreten
-
-1 Dieses Reglement tritt am 1. Januar 1996 in Kraft.
-2 Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
-aufgenommen und im Sonderdruck herausgegeben.
+Vertretungsentschädigung
+1
+Personen, die eine Sektorchefin oder einen Sektorchef oder eine Brigadenchefin oder einen Brigadenchef vertreten, erhalten bei einer Vollzeitstelle
+eine monatliche Entschädigung von 250 Franken.
 
 3
+
+Freiburger Strafanstalt, Arbeitsdauer und Arbeitszeiten – V
+
+341.1.13
+
+Art. 9
+Aufhebung bisherigen Rechts
+1
+Das Reglement vom 19. Dezember 1995 über die Arbeitsdauer und die
+Arbeitszeit bestimmter Kategorien von Mitarbeitern der Anstalten von Bellechasse (SGF 341.1.13) wird aufgehoben.
+Art. 10
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. Januar 2018 in Kraft.
+
+4
+
+Freiburger Strafanstalt, Arbeitsdauer und Arbeitszeiten – V
+
+341.1.13
+
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+05.12.2017
+
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2018
+2017_108
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Beschluss
+05.12.2017
+
+5
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2018
+2017_108
