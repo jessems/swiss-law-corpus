@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "836.01"
 title: "LOI d'application de la loi fédérale sur les allocations familiales et sur des prestations cantonales en faveur de la famille"
 lang: "fr"
-version: "2016-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/bd7234fb-82d7-4eb1-816f-03f3b3116172/html"
+version: "2018-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6dda439d-727b-474e-8851-b3f04b159beb/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20447"
 format: "portal-html"
 ---
@@ -274,8 +274,8 @@ décrète
 
 <sup>1</sup> Ces allocations se composent de :
 
-- a. un montant mensuel fixe de Fr. 200.-, destiné à couvrir divers frais non pris en charge par d'autres régimes sociaux;
-- b. un montant mensuel variable de Fr. 550.- au maximum, déterminé en fonction de l'intensité de l'assistance prodiguée par le parent.
+- a. un montant mensuel fixe destiné à couvrir divers frais non pris en charge par d'autres régimes sociaux, correspondant au montant minimum de l'allocation familiale pour enfant au sens de l'article 3, alinéa 1 de la loi ;
+- b. un montant mensuel variable, déterminé en fonction de l'intensité de l'assistance prodiguée par le parent. Ce montant ne peut excéder 16% du montant maximal de la rente mensuelle de vieillesse au sens de l'article 34 de la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants.
 
 ###### Art. 27 Adaptation du montant
 
@@ -365,7 +365,7 @@ décrète
 
 ###### Art. 35 Caisse cantonale d'allocations familiales (CCAF)[^44]
 
-<sup>1</sup> La CCAF est un établissement de droit public doté de la personnalité morale. Son siège est à Montreux. Elle est gérée par la Caisse cantonale de compensation AVS conformément à l'article 2, alinéa 1 de la loi du 26 mai 1965 sur l'organisation de la Caisse cantonale de compensation.
+<sup>1</sup> La CCAF est un établissement de droit public doté de la personnalité morale. Son siège est à Vevey. Elle est gérée par la Caisse cantonale de compensation AVS conformément à l'article 2, alinéa 1 de la loi du 26 mai 1965 sur l'organisation de la Caisse cantonale de compensation[^45] .
 
 <sup>2</sup> Elle est exemptée de tous les impôts cantonaux et communaux, y compris du droit de timbre, à l'exception :
 
@@ -373,13 +373,13 @@ décrète
 - b. du droit de mutation sur les transferts immobiliers ;
 - c. de l'impôt sur les gains immobiliers.
 
-###### Art. 36 Affiliation[^45]
+###### Art. 36 Affiliation[^46]
 
 <sup>1</sup> L'Etat et les communes sont affiliés à la CCAF.
 
 <sup>2</sup> …
 
-###### Art. 37 Attributions particulières[^46]
+###### Art. 37 Attributions particulières[^47]
 
 <sup>1</sup> La CCAF a notamment les attributions particulières suivantes :
 
@@ -388,9 +388,9 @@ décrète
 - c. appliquer le régime des allocations de maternité ou d'adoption ;
 - d. fonctionner comme organisme de liaison pour donner les renseignements dans le cadre de l'application des accords bilatéraux conclus entre la Suisse et l'Union européenne.
 
-###### Art. 38 Conseil d'administration[^47]
+###### Art. 38 Conseil d'administration[^48]
 
-<sup>1</sup> La CCAF est administrée par le Conseil d'administration de la CCAVS institué conformément à la loi du 26 mai 1965 sur l'organisation de la Caisse cantonale de compensation[^48] .
+<sup>1</sup> La CCAF est administrée par le Conseil d'administration de la CCAVS institué conformément à la loi du 26 mai 1965 sur l'organisation de la Caisse cantonale de compensation[^45] .
 
 <sup>2</sup> …
 
@@ -496,11 +496,11 @@ décrète
 
 # Titre VI Dispositions finales et transitoires
 
-###### Art. 48a Dispositions transitoires de la loi du 11.12.2012
+###### 48a Dispositions transitoires de la loi du 11 décembre 2012
 
 <sup>1</sup> Les familles bénéficiant de l'allocation augmentée au sens de l'article 3, alinéa 1 ter de la loi, pour jeunes en formation et pour lesquelles, du fait de la modification du montant de l'allocation augmentée, le montant total des allocations familiales reçues serait diminué, restent au bénéfice du montant versé précédemment.
 
-###### Art. 48b Dispositions transitoires de la loi du 29.09.2015
+###### 48b Dispositions transitoires de la loi du 29 septembre 2015
 
 <sup>1</sup> Le montant minimum de l'allocation pour enfant au sens de l'article 3, alinéa 1, de la loi s'élève à 230 francs jusqu'au 31 août 2016. Il est fixé à 250 francs du 1er septembre 2016 au 31 décembre 2018.
 
@@ -508,7 +508,7 @@ décrète
 
 <sup>3</sup> Le montant minimum de l'augmentation des allocations selon l'article 3, alinéa 1ter, de la loi s'élève à 140 francs jusqu'au 31 août 2016. Cette augmentation est fixée à 120 francs à compter du 1er septembre 2016 et à 80 francs du 1er janvier 2019 au 31 décembre 2021.
 
-###### Art. 48c Dispositions transitoires de la loi du 29.09.2015
+###### 48c Dispositions transitoires de la loi du 29 septembre 2015
 
 <sup>1</sup> La charge financière en lien avec les hausses suivantes est supportée par l'Etat pour la période comprise entre le 1er septembre 2016 et le 31 décembre 2016 :
 
@@ -518,7 +518,7 @@ décrète
 
 <sup>2</sup> Le Conseil d'Etat fixe les modalités de prise en charge des montants correspondants.
 
-###### Art. 48d Dispositions transitoires de la loi du 29.09.2015
+###### 48d Dispositions transitoires de la loi du 29 septembre 2015
 
 <sup>1</sup> Le montant total des allocations perçues par un ayant droit au 31 décembre 2021 ne sera pas réduit conformément aux nouvelles dispositions en vigueur dès le 1er janvier 2022, tant et aussi longtemps que le nombre d'enfants de la famille et le type d'allocations versées restent identiques.
 
@@ -574,10 +574,10 @@ décrète
 [^42]: Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont (BLV 850.053)
 [^43]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
 [^44]: Historique: Modif. 4 du 13.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
-[^45]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013; Abrogation Al. 2; entrée en vigueur au 01.01.2013)
-[^46]: Historique: Modif. 5 du 11.12.2018 (Introduction Art. 28, Al. 3; entrée en vigueur au 01.03.2019; Abrogation Al. 1, b; entrée en vigueur au 01.03.2019; Introduction Art. 41a, Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 41b; entrée en vigueur au 01.03.2019; Introduction Art. 41c; entrée en vigueur au 01.03.2019; Introduction Art. 44, Al. 1, h; entrée en vigueur au 01.03.2019; Introduction Art. 46, Al. 3-4; entrée en vigueur au 01.03.2019; Introduction Art. 46a; entrée en vigueur au 01.03.2019)
-[^47]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013; Abrogation Al. 2-4; entrée en vigueur au 01.01.2013)
-[^48]: Loi du 26.05.1965 sur l'organisation de la Caisse cantonale de compensation (BLV 831.11)
+[^45]: Loi du 26.05.1965 sur l'organisation de la Caisse cantonale de compensation (BLV 831.11)
+[^46]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013; Abrogation Al. 2; entrée en vigueur au 01.01.2013)
+[^47]: Historique: Modif. 5 du 11.12.2018 (Introduction Art. 28, Al. 3; entrée en vigueur au 01.03.2019; Abrogation Al. 1, b; entrée en vigueur au 01.03.2019; Introduction Art. 41a, Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 41b; entrée en vigueur au 01.03.2019; Introduction Art. 41c; entrée en vigueur au 01.03.2019; Introduction Art. 44, Al. 1, h; entrée en vigueur au 01.03.2019; Introduction Art. 46, Al. 3-4; entrée en vigueur au 01.03.2019; Introduction Art. 46a; entrée en vigueur au 01.03.2019)
+[^48]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013; Abrogation Al. 2-4; entrée en vigueur au 01.01.2013)
 [^49]: Historique: Modif. 2 du 11.12.2012 (Abrogation Al. 1,2 b-d; entrée en vigueur au 01.01.2013; Modification Al. 3,4; entrée en vigueur au 01.01.2013)
 [^50]: Historique: Modif. 2 du 11.12.2012 (Abrogation Al. 1; entrée en vigueur au 01.01.2013; Modification Al. 2; entrée en vigueur au 01.01.2013)
 [^51]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 1,2; entrée en vigueur au 01.01.2013)
