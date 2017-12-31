@@ -4,25 +4,25 @@ sr: "412.101.222.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/464"
 title: "Ordonnance du SEFRI du 22 juillet 2014 sur la formation professionnelle initiale de plâtrière contructrice à sec/plâtrier constructeur à sec avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/464/20150101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-464-20150101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/464/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-464-20180101-fr-xml-2.xml"
 format: "akn"
 ---
 
 412.101.222.09
 
-Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>plâtrière constructrice à sec/plâtrier constructeur à sec <br>avec certificat fédéral de capacité (CFC)
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de plâtrière constructrice à sec/plâtrier constructeur à sec avec certificat fédéral de capacité (CFC)**[^1]***
 
-du 22 juillet 2014 (Etat le 1<sup>er</sup> janvier 2015)
+du 22 juillet 2014 (Etat le 1<sup>er</sup> janvier 2018)
 
 | 52002 | Plâtrière constructrice à sec CFC/ Plâtrier constructeur à sec CFC Gipserin-Trockenbauerin EFZ/ Gipser-Trockenbauer EFZ Gessatrice-costruttrice a secco AFC/ Gessatore-costruttore a secco AFC |
 |---|---|
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), <br>en accord avec le Secrétariat d’Etat à l’économie (SECO),
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation <br>professionnelle (OFPr)[^2], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection <br>des jeunes travailleurs (OLT 5)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:
+arrête:*[^5]*
 
 # Section 1 Objet, domaines spécifiques et durée
 
@@ -77,29 +77,23 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
   - 1. assurer la sécurité au travail et la protection de la santé,
   - 2. assurer la protection de l’environnement.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5
+###### Art. 5[^6]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
-<sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et sont prises en considération dans les procédures de qualification.
+<sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup> Les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup>
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
-En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux suivants:
-
-- a. les travaux exposant les jeunes à des agents chimiques dangereux pour la santé signalés par une phrase R conformément à l’ordonnance du 18 mai 2005 sur les produits chimiques[^4]: R39, R40, R42, R43, R45, R46, R48, R60 et R61;
-- b. les travaux qui s’effectuent avec des machines, des équipements et des outils présentant des risques d’accidents dont on peut supposer que les jeunes, du fait de leur conscience insuffisante des risques ou de leur manque d’expérience ou de formation, ne peuvent ni les identifier ni les prévenir;
-- c. les travaux qui s’effectuent à des hauteurs dangereuses.
-
-<sup>5</sup> Cette dérogation, qui s’applique à une occupation selon l’al. 4, présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques élevés; ces dispositions particulières sont définies dans le plan de formation sous la forme d’objectifs évaluateurs en matière de sécurité au travail et de protection de la santé.
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
 # Section 4 Etendue de la formation dans les différents lieux de formation et langue d’enseignement
 
-###### Art. 6 Formation à la pratique professionnelle dans l’entreprise <br>et dans d’autres lieux de formation comparables
+###### Art. 6 Formation à la pratique professionnelle dans l’entreprise et dans d’autres lieux de formation comparables
 
 La formation à la pratique professionnelle en entreprise s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 4 jours par semaine.
 
@@ -121,7 +115,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
@@ -172,7 +166,7 @@ Le plan de formation:
 
 <sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des organes de diffusion.
 
-# Section 6 Exigences minimales posées aux formateurs et nombre maximal <br>de personnes en formation dans l’entreprise
+# Section 6 Exigences minimales posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
 
 ###### Art. 10 Exigences minimales posées aux formateurs
 
@@ -242,7 +236,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
 
-###### Art. 18 Etendue et organisation de la procédure de qualification <br>avec examen final
+###### Art. 18 Etendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
@@ -267,7 +261,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 4. | Sécurité au travail, protection de la santé et protection de l’environnement | écrit | 10 % |
 | 5. | Entretien professionnel (sur tous les domaines de compétences opérationnelles) | oral/30 min | 20 % |
 
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -388,8 +382,8 @@ Les organes responsables des cours interentreprises sont:
 
 Sont abrogés:
 
-- a. le règlement du 10 janvier 1984 concernant l’apprentissage et l’examen de fin d’apprentissage de plâtrier[^7];
-- b. le programme d’enseignement professionnel du 10 janvier 1984 pour les apprentis plâtriers[^8].
+- a. le règlement du 10 janvier 1984 concernant l’apprentissage et l’examen de fin d’apprentissage de plâtrier[^9];
+- b. le programme d’enseignement professionnel du 10 janvier 1984 pour les apprentis plâtriers[^10].
 
 <sup>2</sup> L’approbation du règlement du 26 février 1996 sur l’organisation de cours d’introduction destinés aux apprentis plâtriers en bâtiment est révoquée.
 
@@ -405,11 +399,13 @@ Sont abrogés:
 
 <sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 16 à 22) entrent en vigueur le 1<sup>er</sup> janvier 2018.
 
-[^1]: RS 412.10
-[^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RS 813.11
-[^5]: RS 412.101.241
-[^6]: SR 412.101.241
-[^7]: FF 1984 II 504
-[^8]: FF 1984 II 504
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: RS 822.115
+[^5]: Nouvelle teneur selon le ch. I 156 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^6]: Nouvelle teneur selon le ch. II 156 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: RS 412.101.241
+[^8]: SR 412.101.241
+[^9]: FF 1984 II 504
+[^10]: FF 1984 II 504
