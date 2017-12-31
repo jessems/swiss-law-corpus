@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "641.1"
 title: "Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen"
 lang: "de"
-version: "2017-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/641.1/versions/1577/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/641.1/versions/1680/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20564"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen
 
 (Verwaltungsgebührentarif)
 
-Vom 11. März 1974 (Stand 1. Januar 2017)
+Vom 11. März 1974 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 41 Bst. e der Kantonsverfassung[^1] und in Ausführung der §§ 19 und 79 des Einführungsgesetzes zum ZGB vom 17. August 1911[^2],
+gestützt auf § 41 Abs. 1 Bst. e der Kantonsverfassung[^1] und in Ausführung von § 19 und § 79 des Einführungsgesetzes zum ZGB vom 17. August 1911[^2], \*
 
 beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwaltungs- und Zivilsachen:[^3]
 
@@ -86,6 +86,32 @@ beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwaltu
 - 38.<sup>ter</sup> \* Jährliche Abonnementsgebühren für eine private Sicherheitseinrichtung mit direkter Alarmierung der Polizei: 550 bis 5 100
 - 38.<sup>quater</sup> \* Der Polizeitransport einer Person, gegen die eine fürsorgerische Freiheitsentziehung angeordnet wurde, in eine geeignete Anstalt wird nach dem für die Benützung des Rettungsdienstes jeweils geltenden Gebührentarif[^4] in Rechnung gestellt.
 - 38.<sup>quinquies</sup> \* Verwaltungshandlungen im Zivilschutz: 50 bis 2400
+
+###### § 4a \* D.1. Amtshandlungen im Bereich des kantonalen Archivwesens
+
+<sup>1</sup>
+
+- 38.1. Benutzungsberatung im Lesesaal und archivische Fachbetreuung über 1/2 Stunde, pro Stunde: 80
+- 38.2. Ausdrucke ab Mikrofilm in Selbstbedienung im Lesesaal ab 11. Stück/Tag, für jede Kopie A4 und A3: 1
+- 38.3. Fotokopien durch Kundendienst bis A3 s/w: 2
+- 38.4. Fotokopien durch Kundendienst bis A3 farbig: 4
+- 38.5. Digitalisierungsarbeiten, Führungen, Transkriptionen, erstreckte Öffnungszeiten für Einzelbenutzer/innen (soweit Kapazitäten vorhanden sind) pro Stunde und beteiligte/n Archivmitarbeitende/n: 80
+- 38.6. Historische und archivische Fachauskünfte, die mit Recherchen verbunden sind mit Aufwand über 1/2 Stunde, pro Stunde: 80
+- 38.7. Bestätigungen (Zeugnisse, Schulnachweise) pro bestätigtes Dokument: 20
+- 38.8. Herstellung von Mikrofilmkopien und Reproduktionen bei externen Anbietern, Preis vom Anbieter zuzüglich Bearbeitungspauschale: 100
+- 38.9. Elektronische Übermittlung von gescannten Archivunterlagen in Standardqualität bis 20 Seiten pauschal: 20
+- 38.10. Für jede weitere gescannte und übermittelte Seite: 2
+- 38.11. Versand Briefpost Inland pauschal pro Auftrag: 5
+- 38.12. Versand Briefpost Ausland pauschal pro Auftrag: 10
+- 38.13. Versand Pakete gemäss geltenden Postgebühren zuzüglich Verpackung: 10
+- 38.14. Verwendung von Reproduktionen für Publikationen, bei einer Auflage bis 5000 Exemplaren und pro Bild: 50
+- 38.15. Bei einer Auflage von über 5000 Exemplaren: 150
+- 38.16. Verwendung von Reproduktionen für Webseitenpräsentation pro Bild: 100
+- 38.17. Vorübergehende Unterbringung von Drittarchiven (ausserhalb von Nothilfe und Erschliessungsprojekten) pro Laufmeter Unterlagen pro Jahr: 65
+- 38.18. Pro Planschrankschublade pro Jahr: 50
+- 38.19. Verkauf von Archivmaterial für Archive im Kanton zum Einkaufspreis des Staatsarchivs zuzüglich 1 Prozent des Verkaufspreises pro Kaufvorgang als Bearbeitungspauschale, jedoch mindestens: 30
+- 38.20. Leistungen innerhalb der kantonalen Verwaltung des Kantons Zug: kostenlos.
+- 38.21. Externe Nutzer/innen von Bildungs- und Forschungsinstitutionen sowie Partnerorganisationen) und in weiteren begründeten Fällen: Gebührenreduktion oder -verzicht möglich.
 
 ###### § 5 E. Amtshandlungen der Gemeinde- und Bürgerräte
 
@@ -390,12 +416,15 @@ GS 20, 403
 | 25.08.2016 | 01.01.2017 | § 13 Abs. 1, 116., h) | geändert | GS 2016/045 |
 | 25.08.2016 | 01.01.2017 | § 13 Abs. 1, 116., k) | geändert | GS 2016/045 |
 | 25.08.2016 | 01.01.2017 | § 13 Abs. 1, 116., l) | eingefügt | GS 2016/045 |
+| 31.08.2017 | 01.01.2018 | Ingress | geändert | GS 2017/058 |
+| 31.08.2017 | 01.01.2018 | § 4a | eingefügt | GS 2017/058 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.03.1974 | 01.04.1974 | Erstfassung | GS 20, 403 |
+| Ingress | 31.08.2017 | 01.01.2018 | geändert | GS 2017/058 |
 | § 1 Abs. 1, 1. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 1 Abs. 1, 2. | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
 | § 1 Abs. 1, 3. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
@@ -444,6 +473,7 @@ GS 20, 403
 | § 4 Abs. 1, 38.<sup>ter</sup> | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 4 Abs. 1, 38.<sup>quater</sup> | 26.11.2006 | 01.01.2008 | eingefügt | GS 29, 22 |
 | § 4 Abs. 1, 38.<sup>quinquies</sup> | 30.09.2010 | 01.01.2011 | eingefügt | GS 30, 755 |
+| § 4a | 31.08.2017 | 01.01.2018 | eingefügt | GS 2017/058 |
 | § 5 Abs. 1, 39. | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
 | § 5 Abs. 1, 40. | 30.08.2001 | 17.11.2001 | geändert | GS 27, 203 |
 | § 5 Abs. 1, 40. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
