@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "921.1"
 title: "Kantonales Waldgesetz"
 lang: "de"
-version: "2014-07-01"
-source: "https://zh.odat.ch/cc/921.1-085.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/921.1-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22941"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -249,9 +249,9 @@ Es können Korporationen des kantonalen Zivilrechts mit Teilrechten gebildet wer
 
 ###### § 32 Waldverbände
 
-<sup>1</sup> Alle Waldeigentümerinnen und Waldeigentümer innerhalb eines vom Gemeinderat festgelegten Gebiets bilden zum Zweck der gemeinsamen Waldpflege und -bewirtschaftung eine Körperschaft des kantonalen Zivilrechts mit eigener Rechtspersönlichkeit, wenn die Mehrheit der Stimmenden, denen mindestens die Hälfte des Waldes gehört, der Gründung zustimmt. Für gemeindeübergreifende Zusammenschlüsse legt der kantonale Forstdienst den Perimeter fest.
+<sup>1</sup> Alle Waldeigentümerinnen und Waldeigentümer innerhalb eines vom Gemeindevorstand[^5] festgelegten Gebiets bilden zum Zweck der gemeinsamen Waldpflege und -bewirtschaftung eine Körperschaft des kantonalen Zivilrechts mit eigener Rechtspersönlichkeit, wenn die Mehrheit der Stimmenden, denen mindestens die Hälfte des Waldes gehört, der Gründung zustimmt. Für gemeindeübergreifende Zusammenschlüsse legt der kantonale Forstdienst den Perimeter fest.
 
-<sup>2</sup> Der Gemeinderat, bei gemeindeübergreifenden Zusammenschlüssen der Bezirksrat, leitet die Gründungsversammlung.
+<sup>2</sup> Der Gemeindevorstand[^5], bei gemeindeübergreifenden Zusammenschlüssen der Bezirksrat, leitet die Gründungsversammlung.
 
 <sup>3</sup> Die Statuten regeln Zweck, Organisation und Finanzen. Sie bedürfen der Genehmigung.
 
@@ -259,23 +259,23 @@ Es können Korporationen des kantonalen Zivilrechts mit Teilrechten gebildet wer
 
 ###### § 33 Waldzusammenlegungen und andere Verbesserungsmassnahmen
 
-Für Waldzusammenlegungen und andere Verbesserungsmassnahmen gelten die Bestimmungen der Landwirtschaftsgesetzgebung[^5] betreffend Bodenverbesserungen und weitere Massnahmen zur Verbesserung der Betriebsverhältnisse.
+Für Waldzusammenlegungen und andere Verbesserungsmassnahmen gelten die Bestimmungen der Landwirtschaftsgesetzgebung[^6] betreffend Bodenverbesserungen und weitere Massnahmen zur Verbesserung der Betriebsverhältnisse.
 
-# VI. Rechtsschutz[^6]
+# VI. Rechtsschutz[^7]
 
-###### § 33a[^6] Rekursinstanz
+###### § 33a[^7] Rekursinstanz
 
 <sup>1</sup> Anordnungen, die in Anwendung des Bundesgesetzes vom 4. Oktober 1991 über den Wald[^2] und dieses Gesetzes ergehen, können mit Rekurs beim Baurekursgericht angefochten werden.
 
 <sup>2</sup> Ausgenommen sind Akte des Regierungsrates.
 
-###### § 33b[^6] Behördenbeschwerde
+###### § 33b[^7] Behördenbeschwerde
 
 Gegen Rekursentscheide, welche die Anordnung einer kantonalen Instanz ganz oder teilweise aufheben, kann die zuständige Direktion zur Wahrung öffentlicher Interessen Beschwerde erheben.
 
-# VII.[^7] Strafbestimmungen
+# VII.[^8] Strafbestimmungen
 
-###### § 34[^8] Übertretungen
+###### § 34[^9] Übertretungen
 
 <sup>1</sup> Mit Busse bis zu Fr. 10 000 wird bestraft, wer vorsätzlich und ohne Berechtigung:
 
@@ -288,7 +288,7 @@ Gegen Rekursentscheide, welche die Anordnung einer kantonalen Instanz ganz oder 
 
 <sup>2</sup> Gehilfenschaft ist strafbar.
 
-<sup>3</sup> ...[^9]
+<sup>3</sup> ...[^10]
 
 ###### § 35 Strafverfahren
 
@@ -296,7 +296,7 @@ Gegen Rekursentscheide, welche die Anordnung einer kantonalen Instanz ganz oder 
 
 <sup>2</sup> Die Untersuchung und Beurteilung von Widerhandlungen ist Sache der Statthalterämter.
 
-# VIII.[^7] Schlussbestimmungen
+# VIII.[^8] Schlussbestimmungen
 
 ## 1. Aufhebung und Änderung bisherigen Rechts
 
@@ -306,7 +306,7 @@ Das Gesetz betreffend das Forstwesen vom 28. Juli 1907 wird aufgehoben.
 
 ###### § 37 Änderung
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^10]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^11]
 
 ## 2. Übergangsbestimmungen
 
@@ -332,7 +332,7 @@ Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendige Verordnung
 
 ###### § 42 Inkraftsetzung
 
-Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^11].
+Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^12].
 
 ## Übergangsbestimmung zur Änderung vom 28. Oktober 2013
 
@@ -344,10 +344,11 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^2]: SR 921.0.
 [^3]: Genehmigt vom UVEK am 22. Januar 1999.
 [^4]: Fassung gemäss G vom 15. März 2004 (OS 59, 504). In Kraft seit 1. Januar 2005 (OS 59, 505).
-[^5]: LS 910.1.
-[^6]: Eingefügt durch Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
-[^7]: Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
-[^8]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^9]: Aufgehoben durch G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^10]: Text siehe OS 54, 665.
-[^11]: In Kraft seit 1. April 1999 (OS 55, 160).
+[^5]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
+[^6]: LS 910.1.
+[^7]: Eingefügt durch Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+[^8]: Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+[^9]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^10]: Aufgehoben durch G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^11]: Text siehe OS 54, 665.
+[^12]: In Kraft seit 1. April 1999 (OS 55, 160).
