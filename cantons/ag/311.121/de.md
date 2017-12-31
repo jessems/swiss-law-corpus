@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "311.121"
 title: "Verordnung über die Berufe, Organisationen und Betriebe im Gesundheitswesen"
 lang: "de"
-version: "2017-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/311.121/versions/2388/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/311.121/versions/2555/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1461"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Berufe, Organisationen und Betriebe im Gesundheitswesen
 
 (VBOB)
 
-Vom 11.11.2009 (Stand 01.05.2017)
+Vom 11.11.2009 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -74,9 +74,9 @@ beschliesst:
 
 ###### § 6 Mutationen
 
-<sup>1</sup> Veränderungen in den Verhältnissen wie Beendigung oder Verlegung der Tätigkeit, Änderungen der Personalien, der Geschäfts- oder Privatadresse sowie Mutationen bei den Medizinalpersonen, die zur Stellvertretung oder Assistenz bewilligt sind, müssen dem Departement umgehend schriftlich gemeldet werden.
+<sup>1</sup> Veränderungen in den Verhältnissen wie Beendigung oder Verlegung der Tätigkeit, Änderungen der Personalien, der Geschäfts- oder Privatadresse und der Gesellschaftsform sowie Mutationen bei den Medizinalpersonen, die zur Stellvertretung oder Assistenz bewilligt sind, müssen dem Departement umgehend schriftlich gemeldet werden. \*
 
-<sup>2</sup> Inhaberinnen und Inhaber einer Betriebsbewilligung haben dem Departement zusätzlich bauliche Veränderungen, Änderung der Organisation, der Bezeichnung, des Leistungsangebots und des Tätigkeitsgebiets sowie Veränderungen bei der Leitung zu melden.
+<sup>2</sup> Inhaberinnen und Inhaber einer Betriebsbewilligung haben dem Departement zusätzlich bauliche Veränderungen, Änderung der Organisation und der Gesellschaftsform, der Bezeichnung, des Leistungsangebots und des Tätigkeitsgebiets sowie Veränderungen bei der Leitung und der Stellvertretung zu melden. \*
 
 ## 2.2. Meldungen gemäss § 6 GesG
 
@@ -133,8 +133,9 @@ beschliesst:
 
 <sup>2 <sup>bis</sup></sup> Bei Gesuchen um Erteilung einer Bewilligung gemäss § 4 GesG sind zusätzlich folgende Nachweise zu erbringen: \*
 
-- a) Vorliegen einer ausreichenden Haftpflichtversicherung oder andere, gleichwertige Sicherheiten und
-- b) Angaben zu zweckmässigen Räumen, erforderlichen Geräten und Hilfsmitteln.
+- a) \* Vorliegen einer ausreichenden Haftpflichtversicherung,
+- b) \* Angaben zu zweckmässigen Räumen, erforderlichen Geräten und Hilfsmitteln und
+- c) \* Angaben zur Gesellschaftsform.
 
 <sup>3</sup> Die Bewilligungsbehörde kann bei Bedarf weitere Unterlagen und Angaben verlangen, insbesondere ein Arztzeugnis, das sich über den Gesundheitszustand der gesuchstellenden Person im Hinblick auf die Berufsausübung ausspricht.
 
@@ -163,7 +164,9 @@ beschliesst:
 - l) Pflegefachfrauen und Pflegefachmänner,
 - m) Podologinnen und Podologen,
 - n) Physiotherapeutinnen und Physiotherapeuten,
-- o) Psychotherapeutinnen und Psychotherapeuten.
+- o) \* Psychotherapeutinnen und Psychotherapeuten,
+- p) \* Naturheilpraktikerinnen und Naturheilpraktiker unter eidgenössisch anerkanntem Diplom,
+- q) \* Neuropsychologinnen und Neuropsychologen.
 
 <sup>2</sup> Die Berufsausübungsbewilligung ist für das ganze Kantonsgebiet gültig.
 
@@ -171,9 +174,7 @@ beschliesst:
 
 <sup>4</sup> Als selbstständige Ausübung gilt sowohl die privatwirtschaftliche Berufsausübung in eigener fachlicher Verantwortung als auch die Berufsausübung in eigener fachlicher Verantwortung im öffentlichen Dienst von Kanton und Gemeinden, soweit nicht andere Bestimmungen vorgehen. \*
 
-###### § 11 Befreiung von der Bewilligungspflicht
-
-<sup>1</sup> Die Akupunktur ist von der Bewilligungspflicht befreit.
+###### § 11 \* …
 
 ###### § 12 Medizinalberufe
 
@@ -244,6 +245,14 @@ beschliesst:
 - b) \* …
 - c) \* …
 
+###### § 25a \* Naturheilpraktik unter eidgenössisch anerkanntem Diplom
+
+<sup>1</sup> Die Bewilligung zur selbstständigen Tätigkeit als Naturheilpraktikerin oder Naturheilpraktiker setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über das eidgenössische Diplom oder einen als gleichwertig anerkannten Ausbildungsabschluss in Naturheilpraktik ausweist.
+
+###### § 25b \* Neuropsychologie
+
+<sup>1</sup> Die Bewilligung zur selbstständigen Tätigkeit als Neuropsychologin oder Neuropsychologe setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über die Erfüllung der in Art. 50b KVV genannten Anforderungen ausweist.
+
 ## 3.3. Unselbstständige Tätigkeit
 
 ###### § 26 Qualifikation
@@ -277,6 +286,8 @@ beschliesst:
 <sup>2</sup> Bei Ärztinnen und Ärzten kann bei genügender fachlicher Qualifikation der Stellvertretung sowie bei Aufsicht durch eine räumlich nahe tätige Bewilligungsinhaberin oder einen Bewilligungsinhaber oder bei Aufsicht durch ein nahe gelegenes Spital auf den Weiterbildungstitel verzichtet werden.
 
 <sup>3</sup> Die Verantwortung für Auswahl und Einsatz der Stellvertretung obliegt der Inhaberin oder dem Inhaber der Berufsausübungsbewilligung beziehungsweise Betriebsbewilligung.
+
+<sup>4</sup> Bei Stellvertretungen von Apothekerinnen und Apothekern wird auf den eidgenössischen Weiterbildungstitel verzichtet. \*
 
 ###### § 31 Stellvertreterbewilligungen
 
@@ -313,7 +324,7 @@ beschliesst:
 - e) Angaben zur Personalsituation (Stellenplan) inklusive Angaben zur Ausbildung,
 - f) Regelung der Stellvertretung und Angaben zu deren Qualifikationen,
 - g) \* Angaben zu Öffnungs- und Geschäftszeiten und
-- h) \* Nachweis über eine ausreichende Haftpflichtversicherung oder über andere, gleichwertige Sicherheiten.
+- h) \* Nachweis über eine ausreichende Haftpflichtversicherung.
 
 <sup>2</sup> Die fachverantwortliche Leitungsperson hat den Nachweis zu erbringen,
 
@@ -353,7 +364,9 @@ dass sie
 - h) ambulante ärztliche Einrichtungen gemäss Art. 35 Abs. 2 lit. n KVG,
 - i) \* Institutionen, die medizinische Forschung an Menschen betreiben,
 - j) \* Organisationen der Physiotherapie,
-- k) \* Organisationen der Ernährungsberatung.
+- k) \* Organisationen der Ernährungsberatung,
+- l) \* Organisationen der Hebammen,
+- m) \* Organisationen der Logopädie.
 
 <sup>2</sup> Das Departement kann insbesondere bei Neubauten und Umbauten von Apotheken oder Drogerien eine provisorische Betriebsbewilligung erteilen, auch wenn noch nicht alle Bewilligungsvoraussetzungen vollständig erfüllt sind, der Aufnahme der Geschäftstätigkeit jedoch keine wesentlichen Gründe entgegenstehen. Nach vollständiger Erfüllung der Bewilligungsvoraussetzungen wird die definitive Betriebsbewilligung erteilt.
 
@@ -388,7 +401,8 @@ dass sie
 - f) berufliche Grundbildung Fachfrau oder Fachmann Betreuung (Nachweis Fachrichtung Betagte),
 - g) Ausbildung Betagtenbetreuerin oder Betagtenbetreuer
 - h) Ausbildung Pflegeassistentin oder Pflegeassistent oder
-- i) Kurs Pflegehelferin oder Pflegehelfer SRK (im Minimum 120 Stunden Theorie und 10 Tage Praktikum).
+- i) \* Kurs Pflegehelferin oder Pflegehelfer SRK (im Minimum 120 Stunden Theorie und 12 bis 15 Tage Praktikum),
+- j) \* Berufsprüfung Fachfrau oder Fachmann Langzeitpflege und -betreuung.
 
 <sup>3</sup> Bei Bedarf kann das Departement Richtlinien insbesondere zu den notwendigen Stellenprozenten und deren Abdeckung durch Fachpersonal erlassen. \*
 
@@ -447,6 +461,18 @@ dass sie
 
 <sup>2</sup> Das erforderliche Fachpersonal muss über eine Ausbildung gemäss Art. 50a Abs. 1 lit. a KVV verfügen.
 
+###### § 43c \* Organisationen der Hebammen
+
+<sup>1</sup> Die Betriebsbewilligung setzt voraus, dass die Organisation die in Art. 45a lit. b–e KVV genannten Anforderungen erfüllt.
+
+<sup>2</sup> Das erforderliche Fachpersonal muss über eine Ausbildung gemäss Art. 45 Abs. 1 lit. a KVV verfügen.
+
+###### § 43d \* Organisationen der Logopädie
+
+<sup>1</sup> Die Betriebsbewilligung setzt voraus, dass die Organisation die in Art. 52c lit. b–e KVV genannten Anforderungen erfüllt.
+
+<sup>2</sup> Das erforderliche Fachpersonal muss über eine Ausbildung gemäss Art. 50 lit. a KVV verfügen.
+
 ## 4.3. Stellvertretungen gemäss § 27 GesG
 
 ###### § 44 Befristung
@@ -489,13 +515,13 @@ dass sie
 
 ###### § 49 Stellvertretung in Einrichtungen gemäss Art. 35 Abs 2 lit. n KVG
 
-<sup>1</sup> Die gesamtverantwortliche Leitungsperson kann sich bis zu 40 Tagen pro Kalenderjahr durch andere in dieser Einrichtung mit Berufsausübungsbewilligung tätige Ärztinnen oder Ärzte vertreten lassen.
+<sup>1</sup> Die gesamtverantwortliche Leitungsperson hat eine Vertretung für diese Funktion zu bezeichnen. Diese Stellvertretung muss über eine Berufsausübungsbewilligung gemäss § 26 Abs. 2 GesG verfügen. \*
 
-<sup>2</sup> Bei Abwesenheiten, die länger als 40 Arbeitstage pro Kalenderjahr dauern, muss eine separate Stellvertreterbewilligung eingeholt werden.
+<sup>2</sup> Die ärztliche Vertretung innerhalb des gleichen Fachgebiets kann durch in der Einrichtung bewilligte Medizinalpersonen mit Berufsausübungsbewilligung erfolgen. Es ist keine separate Stellvertreterbewilligung nötig. \*
 
-<sup>3</sup> Die Stellvertretung gemäss Absatz 2 hat die Voraussetzungen von § 30 Abs. 1 zu erfüllen.
+<sup>3</sup> … \*
 
-<sup>4</sup> Bewilligungen für Stellvertretungen werden für längstens ein Jahr erteilt. Aus wichtigen Gründen ist eine Verlängerung möglich.
+<sup>4</sup> … \*
 
 # 5. Berufausübung und Berufspflichten
 
@@ -533,7 +559,7 @@ dass sie
 
 <sup>3</sup> Erfolgt die Bekanntmachung unter dem Namen einer Firma, eines Betriebs, einer Organisation oder ähnliches sind zusätzlich Namen und Berufsbezeichnungen gemäss Absatz 2 gut erkennbar aufzuführen.
 
-<sup>4</sup> Bezeichnungen oder Begriffsteile wie «Spital», «Klinik» und ähnliches sind den entsprechend bewilligten stationären Einrichtungen vorbehalten.
+<sup>4</sup> Bezeichnungen oder Begriffsteile wie «Spital» und ähnliches sind den entsprechend bewilligten stationären Einrichtungen vorbehalten. \*
 
 <sup>5</sup> Hinweise auf besondere Fachkompetenzen und Schwerpunkttätigkeiten setzen den Nachweis überdurchschnittlicher theoretischer und praktischer Fähigkeiten in diesem Fachbereich voraus. Die Verwendung des Begriffs «Zentrum» und ähnliches setzt die entsprechenden Kenntnisse und Fähigkeiten von mindestens zwei entsprechend in Berufen des Gesundheitswesens ausgebildeten Personen voraus.
 
@@ -581,8 +607,8 @@ dass sie
 
 <sup>1</sup> Zuständige Behörden gemäss § 21 Abs. 3 GesG sind für
 
-- a) \* den Schutz des Kindeswohls die Kindes- und Erwachsenenschutzbehörde, die Abklärungsstellen gemäss § 63 Abs. 1 und 2 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911[^9], die Anlaufstelle gegen häusliche Gewalt oder die Kinderschutzgruppen an den Kantonsspitälern Aarau und Baden,
-- b) \* den Erwachsenenschutz die Kindes- und Erwachsenenschutzbehörde, die Abklärungsstellen gemäss § 63 Abs. 1 und 2 EG ZGB oder die Anlaufstelle gegen häusliche Gewalt,
+- a) \* den Schutz des Kindeswohls die Kindes- und Erwachsenenschutzbehörde, die Abklärungsstellen gemäss § 32 Abs. 2 und 3 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. Juni 2017[^9], die Anlaufstelle gegen häusliche Gewalt oder die Kinderschutzgruppen an den Kantonsspitälern Aarau und Baden,
+- b) \* den Erwachsenenschutz die Kindes- und Erwachsenenschutzbehörde, die Abklärungsstellen gemäss § 32 Abs. 2 und 3 EG ZGB oder die Anlaufstelle gegen häusliche Gewalt,
 - c) \* die Prüfung einer fürsorgerischen Unterbringung die im Rahmen der Gesetzgebung über die fürsorgerische Unterbringung zur Unterbringung Berechtigten,
 - d) die Anzeigeerstattung für Wahrnehmungen, die auf Verbrechen oder Vergehen schliessen lassen, die Strafverfolgungsbehörden,
 - e) das Inkasso von Forderungen aus dem Behandlungsverhältnis die Organe des Schuldbetreibungsrechts,
@@ -611,6 +637,12 @@ dass sie
 ###### § 62a \* Übergangsrecht zur Änderung vom 25. Juni 2014
 
 <sup>1</sup> Bereits tätige Organisationen der Physiotherapie und der Ernährungsberatung gemäss Art. 52a und Art. 52b KVV haben innert zwei Jahren seit Inkrafttreten der Änderung vom 25. Juni 2014 ein Gesuch um Erteilung einer Bewilligung einzureichen.
+
+###### § 62b \* Übergangsrecht zur Änderung vom 8. November 2017
+
+<sup>1</sup> Personen und Organisationen, die bereits gemäss den §§ 10 Abs. 1 lit. q beziehungsweise 35 Abs. 1 lit. l und m tätig sind, haben innert zwei Jahren seit Inkrafttreten der Änderung vom 8. November 2017 ein Gesuch um Erteilung einer Bewilligung einzureichen.
+
+<sup>2</sup> Naturheilpraktikerinnen und Naturheilpraktiker haben innert fünf Jahren seit Inkrafttreten der Änderung vom 8. November 2017 die Bewilligungsvoraussetzungen gemäss § 25a zu erfüllen und ein Gesuch um Erteilung einer Berufsausübungsbewilligung einzureichen.
 
 ###### § 63 Publikation und Inkrafttreten
 
@@ -685,6 +717,34 @@ Dr. Grünenfelder
 | 15.03.2017 | 01.05.2017 | § 41 Abs. 1 | geändert | 2017/4-07 |
 | 15.03.2017 | 01.05.2017 | § 41 Abs. 2, lit. b) | geändert | 2017/4-07 |
 | 15.03.2017 | 01.05.2017 | § 41 Abs. 3 | geändert | 2017/4-07 |
+| 27.09.2017 | 01.01.2018 | § 61 Abs. 1, lit. a) | geändert | 2017/9-15 |
+| 27.09.2017 | 01.01.2018 | § 61 Abs. 1, lit. b) | geändert | 2017/9-15 |
+| 08.11.2017 | 01.01.2018 | § 6 Abs. 1 | geändert | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 6 Abs. 2 | geändert | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 9 Abs. 2 <sup>bis</sup>, lit. a) | geändert | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 9 Abs. 2 <sup>bis</sup>, lit. b) | geändert | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 9 Abs. 2 <sup>bis</sup>, lit. c) | eingefügt | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 10 Abs. 1, lit. o) | geändert | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 10 Abs. 1, lit. p) | eingefügt | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 10 Abs. 1, lit. q) | eingefügt | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 11 | aufgehoben | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 25a | eingefügt | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 25b | eingefügt | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 30 Abs. 4 | eingefügt | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 33 Abs. 1, lit. h) | geändert | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 35 Abs. 1, lit. k) | geändert | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 35 Abs. 1, lit. l) | eingefügt | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 35 Abs. 1, lit. m) | eingefügt | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 38 Abs. 2, lit. i) | geändert | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 38 Abs. 2, lit. j) | eingefügt | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 43c | eingefügt | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 43d | eingefügt | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 49 Abs. 1 | geändert | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 49 Abs. 2 | geändert | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 49 Abs. 3 | aufgehoben | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 49 Abs. 4 | aufgehoben | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 54 Abs. 4 | geändert | 2017/9-25 |
+| 08.11.2017 | 01.01.2018 | § 62b | eingefügt | 2017/9-25 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -692,6 +752,8 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | Erlass | 11.11.2009 | 01.01.2010 | Erstfassung | 2009 S. 421 |
 | § 2 Abs. 3 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 6 Abs. 1 | 08.11.2017 | 01.01.2018 | geändert | 2017/9-25 |
+| § 6 Abs. 2 | 08.11.2017 | 01.01.2018 | geändert | 2017/9-25 |
 | § 7 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 7 Abs. 1, lit. c) | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 7 Abs. 2 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
@@ -699,29 +761,45 @@ Dr. Grünenfelder
 | § 8 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 9 Abs. 2, lit. a) | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 9 Abs. 2 <sup>bis</sup> | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
+| § 9 Abs. 2 <sup>bis</sup>, lit. a) | 08.11.2017 | 01.01.2018 | geändert | 2017/9-25 |
+| § 9 Abs. 2 <sup>bis</sup>, lit. b) | 08.11.2017 | 01.01.2018 | geändert | 2017/9-25 |
+| § 9 Abs. 2 <sup>bis</sup>, lit. c) | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
 | § 9 Abs. 4 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 10 Abs. 1, lit. o) | 08.11.2017 | 01.01.2018 | geändert | 2017/9-25 |
+| § 10 Abs. 1, lit. p) | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
+| § 10 Abs. 1, lit. q) | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
 | § 10 Abs. 3 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 10 Abs. 4 | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
+| § 11 | 08.11.2017 | 01.01.2018 | aufgehoben | 2017/9-25 |
 | § 19 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 25 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 25 Abs. 1, lit. a) | 25.06.2014 | 01.09.2014 | aufgehoben | 2014/4-07 |
 | § 25 Abs. 1, lit. b) | 25.06.2014 | 01.09.2014 | aufgehoben | 2014/4-07 |
 | § 25 Abs. 1, lit. c) | 25.06.2014 | 01.09.2014 | aufgehoben | 2014/4-07 |
+| § 25a | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
+| § 25b | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
 | § 26 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 29 | 25.06.2014 | 01.09.2014 | aufgehoben | 2014/4-07 |
 | § 30 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 30 Abs. 4 | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
 | § 31 Abs. 4 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 31 Abs. 5 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 32 Abs. 1 | 25.06.2014 | 01.09.2014 | aufgehoben | 2014/4-07 |
 | § 33 Abs. 1, lit. g) | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 33 Abs. 1, lit. h) | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
+| § 33 Abs. 1, lit. h) | 08.11.2017 | 01.01.2018 | geändert | 2017/9-25 |
 | § 34 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 35 Abs. 1, lit. i) | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 35 Abs. 1, lit. j) | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
 | § 35 Abs. 1, lit. k) | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
+| § 35 Abs. 1, lit. k) | 08.11.2017 | 01.01.2018 | geändert | 2017/9-25 |
+| § 35 Abs. 1, lit. l) | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
+| § 35 Abs. 1, lit. m) | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
 | § 36 Abs. 2 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 38 Abs. 1, lit. b) | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 38 Abs. 2 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 38 Abs. 2, lit. i) | 08.11.2017 | 01.01.2018 | geändert | 2017/9-25 |
+| § 38 Abs. 2, lit. j) | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
 | § 38 Abs. 3 | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
 | § 41 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 41 Abs. 1 | 15.03.2017 | 01.05.2017 | geändert | 2017/4-07 |
@@ -734,13 +812,23 @@ Dr. Grünenfelder
 | § 42 Abs. 2 | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
 | § 43a | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
 | § 43b | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
+| § 43c | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
+| § 43d | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
 | § 47 Abs. 3 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 49 Abs. 1 | 08.11.2017 | 01.01.2018 | geändert | 2017/9-25 |
+| § 49 Abs. 2 | 08.11.2017 | 01.01.2018 | geändert | 2017/9-25 |
+| § 49 Abs. 3 | 08.11.2017 | 01.01.2018 | aufgehoben | 2017/9-25 |
+| § 49 Abs. 4 | 08.11.2017 | 01.01.2018 | aufgehoben | 2017/9-25 |
+| § 54 Abs. 4 | 08.11.2017 | 01.01.2018 | geändert | 2017/9-25 |
 | § 61 Abs. 1, lit. a) | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
+| § 61 Abs. 1, lit. a) | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
 | § 61 Abs. 1, lit. b) | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
+| § 61 Abs. 1, lit. b) | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
 | § 61 Abs. 1, lit. c) | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 62 Abs. 1 | 25.06.2014 | 01.09.2014 | aufgehoben | 2014/4-07 |
 | § 62 Abs. 4 | 25.06.2014 | 01.09.2014 | aufgehoben | 2014/4-07 |
 | § 62a | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
+| § 62b | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
 
 [^1]: SAR 301.100
 [^2]: SR 811.11
@@ -750,4 +838,4 @@ Dr. Grünenfelder
 [^6]: SR 832.102
 [^7]: SR 832.10
 [^8]: SR 832.112.31
-[^9]: SAR 210.100
+[^9]: SAR 210.300
