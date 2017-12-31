@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/129263/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/129269/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les droits politiques (LDP)
-du 05.06.2012 (état au 01.01.2017)
+du 05.06.2012 (état au 01.01.2018)
 
 Le Grand Conseil du canton de Berne,
 en application des articles 55 à 63, 73 et 85 de la Constitution cantonale 1) et vu
@@ -2477,74 +2477,47 @@ Art. A2-1
 Le cercle électoral du Mittelland méridional au sens de l'article 63, alinéa 1,
 chiffre 7 se compose des communes municipales suivantes:
 1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-
 Arni (BE),
+2
 Belp,
+3
 Biglen,
+4
 Bowil,
+5
 Brenzikofen,
+6
 Freimettigen,
-Gelterfingen,
+7* …
+8
 Gerzensee,
+9
 Grosshöchstetten,
-Guggisberg,
-Häutligen,
-Herbligen,
-Jaberg,
-Kaufdorf,
-Kehrsatz,
-Kiesen,
-Kirchdorf (BE),
-Kirchenthurnen,
-Köniz,
-Konolfingen,
-Landiswil,
-Linden,
-Lohnstorf,
-Mirchel,
-Mühledorf (BE),
-Mühlethurnen,
-Münsingen,
-Niederhünigen,
-Niedermuhlern,
-Noflen,
-Oberbalm,
-Oberdiessbach,
-Oberhünigen,
-Oberthal,
+10 Guggisberg,
+11 Häutligen,
+12 Herbligen,
+13 Jaberg,
+14 Kaufdorf,
+15 Kehrsatz,
+16 Kiesen,
+17 Kirchdorf (BE),
+18 Kirchenthurnen,
+19 Köniz,
+20 Konolfingen,
+21 Landiswil,
+22 Linden,
+23 Lohnstorf,
+24 Mirchel,
+25 * …
+26 Mühlethurnen,
+27 Münsingen,
+28 Niederhünigen,
+29 Niedermuhlern,
+30 * …
+31 Oberbalm,
+32 Oberdiessbach,
+33 Oberhünigen,
+34 Oberthal,
 
 49
 
@@ -2556,7 +2529,7 @@ Oberthal,
 38 Rüeggisberg,
 39 Rümligen,
 40 Rüschegg,
-41 Schlosswil,
+41 * …
 42 Schwarzenburg,
 43 * …
 44 Toffen,
@@ -2581,12 +2554,20 @@ Décision
 05.06.2012
 05.06.2012
 16.11.2016
+22.11.2017
+22.11.2017
+22.11.2017
+22.11.2017
 
 Entrée en vigueur
 01.11.2013
 01.11.2013
 01.11.2013
 01.01.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Elément
 
@@ -2598,8 +2579,16 @@ Texte législatif
 Art. A1-1 al. 1, 25
 Art. A1-1 al. 1, 29
 Art. A2-1 al. 1, 43
+Art. A2-1 al. 1, 7
+Art. A2-1 al. 1, 25
+Art. A2-1 al. 1, 30
+Art. A2-1 al. 1, 41
 
 première version
+abrogé
+abrogé
+abrogé
+abrogé
 abrogé
 abrogé
 abrogé
@@ -2608,6 +2597,10 @@ abrogé
 13-68
 13-68
 16-081
+17-062
+17-062
+17-062
+17-062
 
 51
 
@@ -2621,17 +2614,29 @@ Décision
 Texte législatif
 Art. A1-1 al. 1, 25
 Art. A1-1 al. 1, 29
+Art. A2-1 al. 1, 7
+Art. A2-1 al. 1, 25
+Art. A2-1 al. 1, 30
+Art. A2-1 al. 1, 41
 Art. A2-1 al. 1, 43
 
 05.06.2012
 05.06.2012
 05.06.2012
+22.11.2017
+22.11.2017
+22.11.2017
+22.11.2017
 16.11.2016
 
 Entrée en vigueur
 01.11.2013
 01.11.2013
 01.11.2013
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2017
 
 Modification
@@ -2642,8 +2647,16 @@ première version
 abrogé
 abrogé
 abrogé
+abrogé
+abrogé
+abrogé
+abrogé
 
 13-68
 13-68
 13-68
+17-062
+17-062
+17-062
+17-062
 16-081
