@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.1"
 title: "Gesetz über die Akten der gerichtlichen Polizei"
 lang: "de"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/312.1/versions/1439/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/312.1/versions/2645/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19245"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Akten der gerichtlichen Polizei
 
 (GAgPol)
 
-vom 28.06.1984 (Stand 01.01.2017)
+vom 28.06.1984 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -152,11 +152,11 @@ beschliesst:
 
 <sup>2</sup> Unter der Verantwortung des Kommandanten der Kantonspolizei können Auskünfte erteilt werden an:
 
-- a) \* den Chef des Verwaltungs- und Rechtsdienstes des Departements für Sicherheit und Institutionen insoweit es erforderlich ist für den Straf- und Massnahmenvollzug, die Ausführung der Schutzaufsicht und die Vorbehandlung der Begnadigungsgesuche;
+- a) \* den Chef der Dienststelle für den Straf- und Massnahmenvollzug insoweit es erforderlich ist für den Straf- und Massnahmenvollzug, die Ausführung der Schutzaufsicht und die Vorbehandlung der Begnadigungsgesuche;
 - b) \* den Chef der kantonalen mit der Fremdenpolizei beauftragten Dienststelle für den Vollzug der gesetzlichen Vorschriften des Bundes;
 - c) \* den Chef der kantonalen mit den Einbürgerungen beauftragten Dienststelle für den Vollzug der gesetzlichen Vorschriften des Bundes;
 - d) \* den Chef der kantonalen Dienststelle für den Strassenverkehr im Rahmen der Zulassung der Personen im Strassenverkehr;
-- e) den Direktor der Strafanstalten im Rahmen des Straf- und Massnahmenvollzuges;
+- e) \* …
 - f) den Direktor der kantonalen Ausgleichskasse für den Vollzug der gesetzlichen Vorschriften des Bundes;
 - g) \* den Chef der kantonalen mit dem Militärwesen beauftragten Dienststelle für den Vollzug der gesetzlichen Vorschriften des Bundes;
 - h) \* den Chef des Personalamtes für die Anstellung von Bewerbern für gewisse Stellen im öffentlichen Dienst. Das Reglement bezeichnet diese Stellen und bestimmt die Bedingungen;
@@ -321,6 +321,8 @@ CSW RO/AGS 1984 f 23, 205 | d 23, 217
 | 12.03.2015 | 01.01.2016 | Art. 17 Abs. 2 | geändert | BO/Abl. 14/2015, 40/2015 |
 | 12.06.2015 | 01.01.2016 | Art. 17 Abs. 1 | geändert | BO/Abl. 14/2015, 40/2015 |
 | 18.12.2015 | 01.01.2017 | Art. 10 Abs. 2, j) | eingefügt | BO/Abl. 4/2016, 39/2016 |
+| 12.05.2016 | 01.01.2018 | Art. 10 Abs. 2, a) | geändert | BO/Abl. 24/2016, 40/2017 |
+| 12.05.2016 | 01.01.2018 | Art. 10 Abs. 2, e) | aufgehoben | BO/Abl. 24/2016, 40/2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -341,9 +343,11 @@ CSW RO/AGS 1984 f 23, 205 | d 23, 217
 | Art. 10 Abs. 1, g) | 09.10.2003 | 01.02.2004 | eingefügt | BO/Abl. 43/2003, 5/2004 |
 | Art. 10 Abs. 2, a) | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 28/2000, 51/2000 |
 | Art. 10 Abs. 2, a) | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009, 26/2010 |
+| Art. 10 Abs. 2, a) | 12.05.2016 | 01.01.2018 | geändert | BO/Abl. 24/2016, 40/2017 |
 | Art. 10 Abs. 2, b) | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009, 26/2010 |
 | Art. 10 Abs. 2, c) | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009, 26/2010 |
 | Art. 10 Abs. 2, d) | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009, 26/2010 |
+| Art. 10 Abs. 2, e) | 12.05.2016 | 01.01.2018 | aufgehoben | BO/Abl. 24/2016, 40/2017 |
 | Art. 10 Abs. 2, g) | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009, 26/2010 |
 | Art. 10 Abs. 2, h) | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009, 26/2010 |
 | Art. 10 Abs. 2, i) | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009, 26/2010 |
