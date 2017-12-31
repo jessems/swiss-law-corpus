@@ -5,265 +5,136 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/518"
 title: "Verordnung vom 26. September 2003 über die Arbeitsverhältnisse des Personals des Bundesstrafgerichts, des Bundesverwaltungsgerichts und des Bundespatentgerichts (PVGer)"
 short: "PVGer"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/518/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-518-20140101-de-pdf-a.pdf"
-format: "pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/518/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2003-518-20180101-de-xml-5.xml"
+format: "akn"
 ---
 
 172.220.117
-Verordnung
-über die Arbeitsverhältnisse des Personals
-des Bundesstrafgerichts, des Bundesverwaltungsgerichts
-und des Bundespatentgerichts
-(PVGer)1
-vom 26. September 2003 (Stand am 1. Januar 2014)
+
+Verordnung<br>über die Arbeitsverhältnisse des Personals <br>des Bundesstrafgerichts, des Bundesverwaltungsgerichts und des Bundespatentgerichts
+
+(PVGer)[^1]
+
+vom 26. September 2003 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 37 des Bundespersonalgesetzes vom 24. März 20002,
+
+gestützt auf Artikel 37 des Bundespersonalgesetzes vom 24. März 2000[^2],
+
 verordnet:
-Art. 1
 
-Gegenstand und Geltungsbereich
+###### Art. 1 Gegenstand und Geltungsbereich
 
-1 Diese Verordnung regelt die Arbeitsverhältnisse des Personals:
+<sup>1</sup>
 
-a.3 des Bundesstrafgerichts, des Bundesverwaltungsgerichts und des Bundespatentgerichts;
-b.
+Diese Verordnung regelt die Arbeitsverhältnisse des Personals:
 
-der Verwaltungseinheiten, für die das Bundesstrafgericht administrativ zuständig ist.4
+- a.[^3] des Bundesstrafgerichts, des Bundesverwaltungsgerichts und des Bundespatentgerichts;
+- b. der Verwaltungseinheiten, für die das Bundesstrafgericht administrativ zuständig ist.<sup>[^4]</sup>
 
-2 Soweit diese Verordnung keine besonderen Regelungen enthält, sind die Bundes-
+<sup>2</sup> Soweit diese Verordnung keine besonderen Regelungen enthält, sind die Bundespersonalverordnung vom 3. Juli 2001[^5] (BPV) und das Ausführungsrecht des Eidgenössischen Finanzdepartements (EFD) zur BPV sowie die Verordnung vom 22. November 2017[^6] über den Schutz von Personendaten des Bundespersonals anwendbar.[^7]
 
-personalverordnung vom 3. Juli 20015 (BPV) und das Ausführungsrecht des Eidgenössischen Finanzdepartements (EFD) zur BPV sowie die Verordnung vom 3. Juli
-20016 über den Schutz von Personaldaten in der Bundesverwaltung anwendbar.
-3 Das
+<sup>3</sup> Das Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentgericht regeln die Zuständigkeit innerhalb des Gerichts für die Arbeitgeberentscheide in einem Reglement.[^8]
 
-Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentgericht regeln die Zuständigkeit innerhalb des Gerichts für die Arbeitgeberentscheide in einem Reglement.7
+###### Art. 2<sup>[^9]</sup> Personalpolitik
 
-AS 2003 3669
-1
-Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 15. Dez. 2011
-(AS 2011 5243).
-2
-SR 172.220.1
-3
-Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 15. Dez. 2011
-(AS 2011 5243).
-4
-Fassung gemäss Ziff. I der V vom 7. Sept. 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 4595).
-5
-SR 172.220.111.3
-6
-SR 172.220.111.4
-7
-Eingefügt durch Ziff. I der V vom 7. Sept. 2005 (AS 2005 4595). Fassung gemäss Ziff. I
-der V vom 2. Nov. 2011, in Kraft seit 15. Dez. 2011 (AS 2011 5243).
+<sup>1</sup> Die Personalpolitik des Bundesrates und des EFD ist für das Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentgericht massgebend, sofern die besondere Stellung oder Funktion der Gerichte nicht etwas anderes verlangt.
 
-1
+<sup>2</sup> Das Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentgericht koordinieren ihre personalpolitischen Massnahmen mit dem Bundesgericht. An der Human-Resources-Konferenz nehmen die Eidgenössischen Gerichte durch einen gemeinsam bestimmten Vertreter beziehungsweise eine gemeinsam bestimmte Vertreterin teil.
 
-172.220.117
-Art. 28
+###### Art. 3<sup>[^10]</sup> Berichterstattung
 
-Bundesrat und Bundesverwaltung
+Das Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentgericht erfassen periodisch die Daten, die über die Erreichung der Ziele des Bundespersonalgesetzes Aufschluss geben. Sie unterbreiten ihren Bericht dem Bundesgericht zuhanden der Bundesversammlung.
 
-Personalpolitik
-
-1 Die Personalpolitik des Bundesrates und des EFD ist für das Bundesstrafgericht,
-
-das Bundesverwaltungsgericht und das Bundespatentgericht massgebend, sofern die
-besondere Stellung oder Funktion der Gerichte nicht etwas anderes verlangt.
-2 Das Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentge-
-
-richt koordinieren ihre personalpolitischen Massnahmen mit dem Bundesgericht. An
-der Human-Resources-Konferenz nehmen die Eidgenössischen Gerichte durch einen
-gemeinsam bestimmten Vertreter beziehungsweise eine gemeinsam bestimmte
-Vertreterin teil.
-Art. 39
-
-Berichterstattung
-
-Das Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentgericht
-erfassen periodisch die Daten, die über die Erreichung der Ziele des Bundespersonalgesetzes Aufschluss geben. Sie unterbreiten ihren Bericht dem Bundesgericht
-zuhanden der Bundesversammlung.
-Art. 4
-
-Stellenzugang
+###### Art. 4 Stellenzugang
 
 Das Amt des Generalsekretärs oder der Generalsekretärin ist Schweizer Staatsangehörigen vorbehalten. Dies gilt auch für den Stellvertreter oder die Stellvertreterin.
-Art. 5
 
-Probezeit
+###### Art. 5 Probezeit
 
-1 Die Probezeit dauert drei Monate.10
-2 Für den Generalsekretär oder die Generalsekretärin, die Stellvertretung sowie die
+<sup>1</sup> Die Probezeit dauert drei Monate.[^11]
 
-Gerichtsschreiberinnen und Gerichtsschreiber beträgt die Probezeit sechs Monate.
-3 Bei befristeten Arbeitsverhältnissen oder bei Übertritten aus einer Verwaltungsein-
+<sup>2</sup> Für den Generalsekretär oder die Generalsekretärin, die Stellvertretung sowie die Gerichtsschreiberinnen und Gerichtsschreiber beträgt die Probezeit sechs Monate.
 
-heit nach Artikel 1 BPV11 kann die Probezeit verkürzt oder ganz auf sie verzichtet
-werden.
-Art. 612
+<sup>3</sup> Bei befristeten Arbeitsverhältnissen oder bei Übertritten aus einer Verwaltungseinheit nach Artikel 1 BPV[^12] kann die Probezeit verkürzt oder ganz auf sie verzichtet werden.
 
-Arbeitsmarktzulage
+###### Art. 6<sup>[^13]</sup> Arbeitsmarktzulage
 
 Zur Gewinnung und Erhaltung ausgewiesener Personen können das Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentgericht eine Arbeitsmarktzulage von bis zu 20 Prozent des Höchstbetrages der Lohnklasse nach Arbeitsvertrag gewähren.
 
-8
-9
-10
-11
-12
+###### Art. 7<sup>[^14]</sup> Funktionsbewertung
 
-2
+<sup>1</sup> Das Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentgericht bewerten die Funktionen und weisen jede Funktion einer Lohnklasse zu. Sie wenden dabei die Bewertungskriterien gemäss BPV[^15] und die Richtlinien des EFD sinngemäss an. Sie sorgen dafür, dass das Lohngefüge im Vergleich mit der Bundesverwaltung kohärent ist, und koordinieren ihre Funktionsbewertungen mit dem Bundesgericht.
 
-Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 15. Dez. 2011
-(AS 2011 5243).
-Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 15. Dez. 2011
-(AS 2011 5243).
-Fassung gemäss Ziff. II der V vom 20. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4397).
-SR 172.220.111.3
-Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 15. Dez. 2011
-(AS 2011 5243).
+<sup>2</sup> Reiht das Bundesstrafgericht, das Bundesverwaltungsgericht oder das Bundespatentgericht eine Funktion in die Lohnklasse 32 oder in eine höhere Lohnklasse ein, so holt es vorgängig die Zustimmung der Finanzdelegation ein. Es legt seinem Antrag ein Gutachten des EFD bei.
 
-Arbeitsverhältnisse des Personals des Bundesstrafgerichts,
-des Bundesverwaltungsgerichts und des Bundespatentgerichts. V
+###### Art. 8<sup>[^16]</sup> Wohnort
 
-Art. 713
+Das Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentgericht können für einzelne Personalkategorien die Pflicht vorsehen, an einem bestimmten Ort zu wohnen, sofern dies aus dienstlichen Gründen erforderlich ist.
 
-172.220.117
+###### Art. 9<sup>[^17]</sup> Sozialplan
 
-Funktionsbewertung
+Zuständig für die Ausarbeitung und die Unterzeichnung eines allfälligen Sozialplans nach Artikel 31 Absatz 4 des Bundespersonalgesetzes vom 26. September 2003 sind das Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentgericht.
 
-1 Das
+###### Art. 10 Sozialpartnerschaft
 
-Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentgericht bewerten die Funktionen und weisen jede Funktion einer Lohnklasse zu. Sie
-wenden dabei die Bewertungskriterien gemäss BPV14 und die Richtlinien des EFD
-sinngemäss an. Sie sorgen dafür, dass das Lohngefüge im Vergleich mit der Bundesverwaltung kohärent ist, und koordinieren ihre Funktionsbewertungen mit dem
-Bundesgericht.
-2 Reiht
+Die Mitsprache und Mitwirkung der von Bundesrat und EFD anerkannten Personalverbände in personalrelevanten Angelegenheiten, insbesondere bei Umstrukturierungen, ist durch frühzeitige und umfassende Information und durch Gelegenheit zur Stellungnahme zu gewährleisten; gegebenenfalls werden Verhandlungen geführt. Die Behandlung grundsätzlicher Fragen ist mit dem EFD zu koordinieren.
 
-das Bundesstrafgericht, das Bundesverwaltungsgericht oder das Bundespatentgericht eine Funktion in die Lohnklasse 32 oder in eine höhere Lohnklasse ein,
-so holt es vorgängig die Zustimmung der Finanzdelegation ein. Es legt seinem
-Antrag ein Gutachten des EFD bei.
-Art. 815
+###### Art. 11<sup>[^18]</sup> Begleitausschuss der Sozialpartner
 
-Wohnort
+Der Begleitausschuss der Sozialpartner nach Artikel 108 BPV[^19] ist für das Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentgericht nicht zuständig.
 
-Das Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentgericht
-können für einzelne Personalkategorien die Pflicht vorsehen, an einem bestimmten
-Ort zu wohnen, sofern dies aus dienstlichen Gründen erforderlich ist.
-Art. 916
+###### Art. 12[^20]
 
-Sozialplan
-
-Zuständig für die Ausarbeitung und die Unterzeichnung eines allfälligen Sozialplans
-nach Artikel 31 Absatz 4 des Bundespersonalgesetzes vom 26. September 2003 sind
-das Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentgericht.
-Art. 10
-
-Sozialpartnerschaft
-
-Die Mitsprache und Mitwirkung der von Bundesrat und EFD anerkannten Personalverbände in personalrelevanten Angelegenheiten, insbesondere bei Umstrukturierungen, ist durch frühzeitige und umfassende Information und durch Gelegenheit zur
-Stellungnahme zu gewährleisten; gegebenenfalls werden Verhandlungen geführt.
-Die Behandlung grundsätzlicher Fragen ist mit dem EFD zu koordinieren.
-Art. 1117
-
-Begleitausschuss der Sozialpartner
-
-Der Begleitausschuss der Sozialpartner nach Artikel 108 BPV18 ist für das Bundesstrafgericht, das Bundesverwaltungsgericht und das Bundespatentgericht nicht
-zuständig.
-13
-14
-15
-16
-17
-18
-
-Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 15. Dez. 2011
-(AS 2011 5243).
-SR 172.220.111.3
-Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 15. Dez. 2011
-(AS 2011 5243).
-Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 15. Dez. 2011
-(AS 2011 5243).
-Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 15. Dez. 2011
-(AS 2011 5243).
-SR 172.220.111.3
-
-3
-
-172.220.117
-
-Bundesrat und Bundesverwaltung
-
-Art. 1219
-Art. 13
-
-Änderung bisherigen Rechts
+###### Art. 13 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
-Art. 13a20
 
-Übergangsbestimmungen zur Änderung vom 7. September 2005
+###### Art. 13a<sup>[^21]</sup> Übergangsbestimmungen zur Änderung vom 7. September 2005
 
-1 Bei der erstmaligen Anstellung des Personals des Bundesverwaltungsgerichts darf
+<sup>1</sup> Bei der erstmaligen Anstellung des Personals des Bundesverwaltungsgerichts darf eine Stelle nur extern besetzt werden, wenn die Rekrutierung aus dem Kreis der bisherigen Mitarbeiter und Mitarbeiterinnen der Rekurskommissionen und Beschwerdedienste keinen Erfolg zeitigt. Vorbehalten bleiben Stellen, für die es bei den Rekurskommissionen und Beschwerdediensten keine vergleichbare Stelle gibt. Die bisherigen Mitarbeiter und Mitarbeiterinnen der Rekurskommissionen und Beschwerdedienste werden direkt kontaktiert und zur Bewerbung aufgefordert; sie sind in jedem Fall zu einem Bewerbungsgespräch einzuladen.
 
-eine Stelle nur extern besetzt werden, wenn die Rekrutierung aus dem Kreis der
-bisherigen Mitarbeiter und Mitarbeiterinnen der Rekurskommissionen und Beschwerdedienste keinen Erfolg zeitigt. Vorbehalten bleiben Stellen, für die es bei
-den Rekurskommissionen und Beschwerdediensten keine vergleichbare Stelle gibt.
-Die bisherigen Mitarbeiter und Mitarbeiterinnen der Rekurskommissionen und
-Beschwerdedienste werden direkt kontaktiert und zur Bewerbung aufgefordert; sie
-sind in jedem Fall zu einem Bewerbungsgespräch einzuladen.
-2 Nach einem Übertritt aus einer Rekurskommission oder einem Beschwerdedienst
+<sup>2</sup> Nach einem Übertritt aus einer Rekurskommission oder einem Beschwerdedienst kann auf die Probezeit verzichtet werden.
 
-kann auf die Probezeit verzichtet werden.
-3 Stellt das Bundesverwaltungsgericht einen bisherigen Mitarbeiter oder eine bishe-
+<sup>3</sup> Stellt das Bundesverwaltungsgericht einen bisherigen Mitarbeiter oder eine bisherige Mitarbeiterin in einer tiefer bewerteten Funktion an, so finden die Vorschriften über die Lohngarantie gemäss Artikel 52*a* Absatz 1 und 2 BPV[^22] Anwendung.
 
-rige Mitarbeiterin in einer tiefer bewerteten Funktion an, so finden die Vorschriften
-über die Lohngarantie gemäss Artikel 52a Absatz 1 und 2 BPV21 Anwendung.
-Art. 14
+###### Art. 14 Inkrafttreten
 
-Inkrafttreten
+<sup>1</sup> Diese Verordnung tritt, mit Ausnahme von Absatz 2, am 1. November 2003 in Kraft.
 
-1 Diese Verordnung tritt, mit Ausnahme von Absatz 2, am 1. November 2003 in
-
-Kraft.
-2 Die Ziffern 6–8 des Anhangs treten am 1. April 2004 in Kraft.
-
-19
-20
-21
-
-4
-
-Aufgehoben durch Ziff. I der V vom 7. Sept. 2005, mit Wirkung seit 1. Jan. 2007
-(AS 2005 4595).
-Eingefügt durch Ziff. I der V vom 7. Sept. 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 4595).
-SR 172.220.111.3
-
-Arbeitsverhältnisse des Personals des Bundesstrafgerichts,
-des Bundesverwaltungsgerichts und des Bundespatentgerichts. V
-
-172.220.117
+<sup>2</sup> Die Ziffern 6–8 des Anhangs treten am 1. April 2004 in Kraft.
 
 Anhang
+
 (Art. 13)
 
-Änderung bisherigen Rechts
+# Änderung bisherigen Rechts
+
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…22
 
-22
+…[^23]
 
-Die Änderungen können unter AS 2003 3669 konsultiert werden.
-
-5
-
-172.220.117
-
-6
-
-Bundesrat und Bundesverwaltung
+[^1]: Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 15. Dez. 2011 (AS 2011 5243).
+[^2]: SR 172.220.1
+[^3]: Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 15. Dez. 2011 (AS 2011 5243).
+[^4]: Fassung gemäss Ziff. I der V vom 7. Sept. 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4595).
+[^5]: SR 172.220.111.3
+[^6]: SR 172.220.111.4
+[^7]: Fassung gemäss Anhang 8 Ziff. II 2 der V vom 22. Nov. 2017 über den Schutz von Personendaten des Bundespersonals, in Kraft seit 1. Jan. 2018 (AS 2017 7271).
+[^8]: Eingefügt durch Ziff. I der V vom 7. Sept. 2005 (AS 2005 4595). Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 15. Dez. 2011 (AS 2011 5243).
+[^9]: Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 15. Dez. 2011 (AS 2011 5243).
+[^10]: Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 15. Dez. 2011 (AS 2011 5243).
+[^11]: Fassung gemäss Ziff. II der V vom 20. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4397).
+[^12]: SR 172.220.111.3
+[^13]: Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 15. Dez. 2011 (AS 2011 5243).
+[^14]: Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 15. Dez. 2011 (AS 2011 5243).
+[^15]: SR 172.220.111.3
+[^16]: Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 15. Dez. 2011 (AS 2011 5243).
+[^17]: Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 15. Dez. 2011 (AS 2011 5243).
+[^18]: Fassung gemäss Ziff. I der V vom 2. Nov. 2011, in Kraft seit 15. Dez. 2011 (AS 2011 5243).
+[^19]: SR 172.220.111.3
+[^20]: Aufgehoben durch Ziff. I der V vom 7. Sept. 2005, mit Wirkung seit 1. Jan. 2007 (AS 2005 4595).
+[^21]: Eingefügt durch Ziff. I der V vom 7. Sept. 2005, in Kraft seit 1. Okt. 2005 (AS 2005 4595).
+[^22]: SR 172.220.111.3
+[^23]: Die Änderungen können unter AS 2003 3669 konsultiert werden.
