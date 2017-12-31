@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "712.15"
 title: "Gesetz über Wasser, Boden und Abfall"
 lang: "de"
-version: "2010-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/712.15/versions/3270/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/712.15/versions/4698/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16410"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Gesetz über Wasser, Boden und Abfall
 
 (GWBA)
 
-Vom 04.03.2009 (Stand 01.01.2010)
+Vom 04.03.2009 (Stand 01.01.2018)
 
 Der Kantonsrat von Solothurn
 
-gestützt auf Artikel 3<sup>bis</sup> Absatz 3 des Bundesgesetzes über die Wasserbaupolizei vom 22. Juni 1877[^1], Artikel 12 des Bundesgesetzes über den Wasserbau vom 21. Juni 1991[^2], Artikel 75 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916[^3], Artikel 58 des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober 1975[^4], Artikel 18a Absatz 2, Artikel 18b, Artikel 21 Absatz 2 und Artikel 22 des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966[^5], Artikel 45 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991[^6], Artikel 36 und 65 Absatz 1 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^7], Artikel 54 des Bundesgesetzes über die wirtschaftliche Landesversorgung vom 8. Oktober 1982[^8], Artikel 335 Absatz 2 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^9], Artikel 71, Artikel 85, Artikel 93 Absatz 1, Artikel 114, Artikel 115, Artikel 116, Artikel 118, Artikel 125, Artikel 131 und Artikel 132 Absatz 1 Buchstabe i) der Verfassung des Kantons Solothurn vom 8. Juni 1986[^10] sowie § 284 Buchstabe f) des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954[^11]
+gestützt auf Artikel 12 des Bundesgesetzes über den Wasserbau vom 21. Juni 1991[^1], Artikel 75 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte (WRG) vom 22. Dezember 1916[^2], Artikel 58 des Bundesgesetzes über die Binnenschifffahrt (BSG) vom 3. Oktober 1975[^3], Artikel 18a Absatz 2, Artikel 18b, Artikel 21 Absatz 2 und Artikel 22 des Bundesgesetzes über den Natur- und Heimatschutz (NHG) vom 1. Juli 1966[^4], Artikel 45 des Bundesgesetzes über den Schutz der Gewässer (GSchG) vom 24. Januar 1991[^5], Artikel 36 und 65 Absatz 1 des Bundesgesetzes über den Umweltschutz (USG) vom 7. Oktober 1983[^6], Artikel 54 des Bundesgesetzes über die wirtschaftliche Landesversorgung (LVG) vom 8. Oktober 1982[^7], Artikel 335 Absatz 2 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^8] sowie Artikel 71, Artikel 85, Artikel 93 Absatz 1, Artikel 114, Artikel 115, Artikel 116, Artikel 118, Artikel 125, Artikel 131 und Artikel 132 Absatz 1 Buchstabe i) der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986[^9]
 
-nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 12. August 2008 (RRB Nr. 2008/1384)
+nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 12. August 2008 (RRB Nr. 2008/1384)\*
 
 beschliesst:
 
@@ -69,7 +69,7 @@ beschliesst:
 - b) die Grundwasservorkommen;
 - c) die grösseren Quellen, insbesondere wenn sie für die öffentliche Wasserversorgung oder für die kommerzielle Nutzung von Bedeutung sind.
 
-<sup>3</sup> Vorbehalten bleiben private Rechte an öffentlichen Gewässern sowie die privaten Quellen, einschliesslich der damit gleichgesetzten privaten Grundwasservorkommen. Als solche gelten Grundwasservorkommen, welche auf ein einzelnes oder wenige Grundstücke beschränkt sind (Art. 704 ZGB[^12]).
+<sup>3</sup> Vorbehalten bleiben private Rechte an öffentlichen Gewässern sowie die privaten Quellen, einschliesslich der damit gleichgesetzten privaten Grundwasservorkommen. Als solche gelten Grundwasservorkommen, welche auf ein einzelnes oder wenige Grundstücke beschränkt sind (Art. 704 ZGB[^10]).
 
 ###### § 7 Hoheit
 
@@ -107,17 +107,17 @@ beschliesst:
 
 <sup>1</sup> Die Ausrichtung von Leistungen für die Erhaltung und die Pflege von Biotopen richtet sich nach dem Natur- und Heimatschutzrecht.
 
-<sup>2</sup> Landwirtschaftliche Bewirtschafter und Bewirtschafterinnen haben Anspruch auf Abgeltung der mit Nutzungseinschränkungen und Schutzmassnahmen im Bauverbotsbereich nach § 25 und in Uferschutzzonen verbundenen Nachteile, sofern diese nicht anderweitig abgegolten werden und wirtschaftlich nicht tragbar sind.
+<sup>2</sup> Landwirtschaftliche Bewirtschafter und Bewirtschafterinnen haben Anspruch auf Abgeltung der mit Nutzungseinschränkungen und Schutzmassnahmen im Gewässerraum verbundenen Nachteile, sofern diese nicht anderweitig abgegolten werden und wirtschaftlich nicht tragbar sind.\*
 
-<sup>3</sup> Die Kostentragung richtet sich nach den §§ 127 Absatz 2 und 128 des Planungs- und Baugesetzes vom 3. Dezember 1978[^13].
+<sup>3</sup> Die Kostentragung richtet sich nach den §§ 127 Absatz 2 und 128 des Planungs- und Baugesetzes vom 3. Dezember 1978[^11].
 
 ###### § 13 Enteignung
 
-<sup>1</sup> Die Enteignung ist im Verfahren der Nutzungsplanung nach dem Planungs- und Baugesetz vom 3. Dezember 1978[^14] vorzunehmen. Die Bestimmungen zur Enteignung im Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954[^15] und die Verordnung über das Enteignungsverfahren vom 28. Oktober 1954[^16] gelten subsidiär.
+<sup>1</sup> Die Enteignung ist im Verfahren der Nutzungsplanung nach dem Planungs- und Baugesetz vom 3. Dezember 1978[^12] vorzunehmen. Die Bestimmungen zur Enteignung im Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954[^13] und die Verordnung über das Enteignungsverfahren vom 28. Oktober 1954[^14] gelten subsidiär.
 
 <sup>2</sup> Unternehmen im öffentlichen Interesse kann der Regierungsrat das Enteignungsrecht verleihen.
 
-<sup>3</sup> Für Wasserkraftwerke mit einer Leistung unter 300 Kilowatt ist das kantonale Enteignungsrecht[^17] anwendbar.
+<sup>3</sup> Für Wasserkraftwerke mit einer Leistung unter 300 Kilowatt ist das kantonale Enteignungsrecht[^15] anwendbar.
 
 ## 1.4. Grundlagenbeschaffung
 
@@ -148,7 +148,7 @@ beschliesst:
 
 <sup>2</sup> Die Gewässer und ihre Ufer sind in ihrer Natürlichkeit zu erhalten und, wo möglich und zweckmässig, in einen naturnahen Zustand zu überführen.
 
-<sup>3</sup> Der Raumbedarf der Gewässer ist sicherzustellen.
+<sup>3</sup> …\*
 
 ###### § 17 Gewässerplanung
 
@@ -176,7 +176,7 @@ beschliesst:
 
 ###### § 19 Gestaltung von Bauten und Anlagen
 
-<sup>1</sup> Ausserhalb des Siedlungsgebietes sind Bauten und Anlagen in und an Gewässern so auszuführen, dass sie möglichst wenig in Erscheinung treten und sich auf natürliche Weise in die Bach-, Fluss- oder Seelandschaft einfügen.
+<sup>1</sup> Ausserhalb des Siedlungsgebietes sind nach Bundesrecht zulässige neue Bauten und Anlagen im Gewässerraum so auszuführen, dass sie möglichst wenig in Erscheinung treten und sich auf natürliche Weise in die Bach-, Fluss- oder Seelandschaft einfügen.\*
 
 <sup>2</sup> Als Baustoffe sind soweit möglich natürliche Materialien zu verwenden.
 
@@ -184,96 +184,56 @@ beschliesst:
 
 <sup>1</sup> Gewässer oder einzelne Gewässerabschnitte sind in der Regel durch raumplanerische Massnahmen oder im Zusammenhang mit Unterhaltsmassnahmen und bautechnischen Erneuerungsarbeiten aufzuwerten.
 
-<sup>2</sup> Eine vorzeitige Aufwertung kann vorgenommen werden, wenn
+<sup>2</sup> …\*
 
-- a) der ökologische Nachteil besonders gross oder das Landschaftsbild erheblich beeinträchtigt ist und
-- b) die finanziellen Aufwendungen in einem tragbaren Verhältnis zu den erzielbaren Verbesserungen stehen.
+###### § 21\* …
 
-###### § 21 Raumbedarf der Gewässer
+## 2.2. Uferschutz und Gewässerraum\*
 
-<sup>1</sup> Der Raumbedarf der Gewässer umfasst jenes Gebiet, welches für die Gewährleistung der natürlichen Funktionen des Gewässers und den Hochwasserschutz erforderlich ist.
+### 2.2.1. …\*
 
-## 2.2. Planungs- und baurechtliche Vorgaben
+###### § 22\* …
 
-### 2.2.1. Uferschutzzonen
+###### § 23 Gewässerraum\*
 
-###### § 22 Uferschutzzonen im Richtplan
+<sup>1</sup> Der Gewässerraum ist mit den Instrumenten der Nutzungsplanung festzulegen.\*
 
-<sup>1</sup> Im kantonalen Richtplan können Bäche, Flüsse, Seen und ihre Ufer als Schutzgebiete ausgeschieden werden.
+<sup>2</sup> Im bundesrechtlich erforderlichen Gewässerraum gelten mindestens die Nutzungsbeschränkungen gemäss Gewässerschutzverordnung (GSchV) vom 28. Oktober 1998[^16].\*
 
-###### § 23 Uferschutzzonen im Nutzungsplan
+<sup>3</sup> Für nach Inkrafttreten der Revision vom 5. September 2017 innerhalb des Gewässerraums erstellte Bauten und Anlagen gilt eine generelle Weichungspflicht. Werden am Gewässer im öffentlichen Interesse irgendwelche Veränderungen vorgenommen, so hat deren Eigentümer alle erforderlichen Anpassungen auf eigene Kosten vorzunehmen.\*
 
-<sup>1</sup> Kanton und Einwohnergemeinden scheiden im Rahmen ihrer Planungshoheit Uferschutzzonen aus oder legen Baulinien fest.
+<sup>4</sup> Für Schäden, die durch Hochwasser an im Gewässerraum liegenden Bauten und Anlagen entstehen, haften weder der Kanton noch die Gemeinde.\*
 
-###### § 24 Ausdehnung und Nutzung der Uferschutzzonen
+###### § 24\* …
 
-<sup>1</sup> Uferschutzzonen können über den Raumbedarf des Gewässers hinaus weitere Flächen erfassen; sie sind naturnah zu nutzen.
+### 2.2.2. …\*
 
-<sup>2</sup> In Uferschutzzonen gemäss kantonalem Richtplan (§ 22) gelten die Rechtswirkungen der Juraschutzzone[^18] .
+###### § 25\* …
 
-<sup>3</sup> In Uferschutzzonen im Sinne von § 23 besteht ein Bauverbot sowie ein Verbot von Terrainveränderungen und Veränderungen der Ufer; §§ 29 f. sind anwendbar. Weitergehende Zonenvorschriften bleiben vorbehalten.
+###### § 26\* …
 
-### 2.2.2. Bauverbot und andere Nutzungsbeschränkungen
+###### § 27\* …
 
-###### § 25 Bauverbot
+###### § 28\* …
 
-<sup>1</sup> Sofern Baulinien oder Schutzzonen nichts anderes vorsehen, besteht für Bauten und Anlagen innerhalb der Bauzone in und entlang von Gewässern ein Bauverbot in einer Breite von
+###### § 29 Zuständige Behörde\*
 
-- a) 5 Metern bei Kanälen;
-- b) 7 Metern bei Bächen;
-- c) 12 Metern bei der Dünnern, Lüssel, Lützel, Oesch und dem Russbach;
-- d) 15 Metern bei Flüssen und Seen.
+<sup>1</sup> Die nach Bundesrecht erforderlichen Bewilligungen für Nutzungen im Gewässerraum erteilt innerhalb der Bauzone die örtliche Baubehörde, im Übrigen das Departement.\*
 
-<sup>2</sup> Ausserhalb der Bauzone beträgt der minimale Bauabstand 10 Meter bei Kanälen, 15 Meter bei Bächen sowie 30 Meter bei Flüssen und Seen. Wo landwirtschaftlich genutzte Flächen an Gewässer anstossen, dürfen unbefestigte Flurwege bis zu einem Drittel des Abstands errichtet werden.
+- a)\* …
+- b)\* …
+- c)\* …
+- d)\* …
 
-###### § 26 Messweise
+<sup>2</sup> …\*
 
-<sup>1</sup> Der Abstand bemisst sich ab der Uferlinie bei mittlerem Wasserstand.
+###### § 30\* …
 
-<sup>2</sup> Bei der Emme gilt die Vorlandzone als Flussgebiet.
-
-###### § 27 Verbot von Terrainveränderungen und Veränderungen der Ufer
-
-<sup>1</sup> Innerhalb des Bauverbotsbereichs gemäss § 25 sind auch Terrainveränderungen und Veränderungen der Ufer verboten, soweit sie nicht der Aufwertung der Gewässer oder dem Wasserbau dienen.
-
-###### § 28 Bestehende Bauten und Anlagen
-
-<sup>1</sup> Vor Inkrafttreten des Gesetzes rechtmässig erstellte oder bewilligte Bauten und Anlagen im Bauverbotsbereich nach § 25 sind in ihrem Bestand geschützt. Dasselbe gilt für Bauten und Anlagen im Bereich nachträglich ausgeschiedener Uferschutzzonen nach § 23.
-
-<sup>2</sup> Bedurften sie seinerzeit keiner gewässerrechtlichen Ausnahmebewilligung, besteht in den Schranken des Bundesrechts und des allgemeinen Baupolizeirechts Anspruch auf Erneuerung und Ausbau im bestehenden Volumen.
-
-<sup>3</sup> Unter der Voraussetzung und innerhalb der Schranken gemäss Absatz 2 besteht ferner Anspruch auf Wiederaufbau, ausserhalb der Bauzone indessen nur nach Untergang durch höhere Gewalt.
-
-<sup>4</sup> Vorbehalten bleiben Bauverbote zum Schutz vor Naturgefahren (Gefahrenkarte).
-
-###### § 29 Ausnahmen von den Verboten nach §§ 25 und 27
-
-<sup>1</sup> Ausnahmen kann innerhalb der Bauzone die örtliche Baubehörde und im Übrigen das Departement namentlich bewilligen:
-
-- a) für Bauten und Anlagen, deren Zweck einen Standort am Ufer erfordert;
-- b) wenn es im Interesse des Orts- und Landschaftsbildes unerlässlich ist;
-- c) für Neubauten und Anbauten in der Bauzone, wenn sie in ein weitgehend überbautes Gebiet zu liegen kommen und das Grundstück anders nicht zweckmässig überbaubar ist;
-- d) für Umbauten.
-
-<sup>2</sup> Ausnahmebewilligungen gestützt auf die Gesetzgebung über die Schifffahrt bleiben vorbehalten.
-
-###### § 30 Schranken für Ausnahmebewilligungen
-
-<sup>1</sup> Die Ausnahmebewilligung darf den Schutzzweck nicht vereiteln und es dürfen ihr keine überwiegenden öffentlichen Interessen oder strengere Bestimmungen des Natur- und Heimatschutzrechts oder des Fischereirechts entgegenstehen. Ein Minimalabstand von einem Meter ist ausser bei standortgebundenen Bauten und Anlagen immer einzuhalten.
-
-<sup>2</sup> Ausnahmebewilligungen dürfen nur erteilt werden, wenn sich die Baute oder Anlage gut in die Bach-, Fluss- oder Seelandschaft einfügt.
-
-###### § 31 Sonstige Nutzungsbeschränkungen
-
-<sup>1</sup> Ausserhalb der Bauzone ist der Bauverbotsbereich gemäss § 25 naturnah zu nutzen.
-
-<sup>2</sup> Der Regierungsrat kann bestimmte Tätigkeiten und Nutzungen auf dem Verordnungsweg verbieten. Mit landwirtschaftlichen Bewirtschafterinnen und Bewirtschaftern sollen Nutzungsbeschränkungen nach Möglichkeit über Vereinbarungen festgelegt werden.
-
-<sup>3</sup> Weitergehende Nutzungsbeschränkungen in den Zonenvorschriften kantonaler und kommunaler Nutzungspläne bleiben vorbehalten.
+###### § 31\* …
 
 ###### § 32 Ufervegetation
 
-<sup>1</sup> Ausnahmebewilligungen für die Beseitigung von Ufervegetation (Art. 22 Abs. 2 NHG)[^19] erteilt das Departement.
+<sup>1</sup> Ausnahmebewilligungen für die Beseitigung von Ufervegetation (Art. 22 Abs. 2 NHG)[^17] erteilt das Departement.
 
 <sup>2</sup> Ufervegetation auf öffentlichem Grund darf mit den Stämmen bis an die Nachbargrenze und mit den Ästen bis 2 Meter über diese reichen.
 
@@ -281,7 +241,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton und die Einwohnergemeinden sichern durch ihre Richt- und Nutzungsplanung den freien Zugang zu den Ufern und deren Begehbarkeit, soweit dies mit verhältnismässigem Aufwand möglich ist.
 
-### 2.2.3. Zuständigkeit und Verfahren
+### 2.2.3. …\*
 
 ###### § 34 Geltung des Planungs- und Baurechts
 
@@ -321,6 +281,8 @@ beschliesst:
 
 <sup>2</sup> Auf Gesuch hin kann der Regierungsrat auch andere Personen des öffentlichen oder privaten Rechts mit dem Unterhalt oder der Ausführung wasserbaulicher Massnahmen an öffentlichen Gewässern betrauen.
 
+<sup>3</sup> Über Gesuche von Einwohnergemeinden befindet das Departement.\*
+
 ###### § 40 Bei privaten Gewässern
 
 <sup>1</sup> An privaten Gewässern obliegen Unterhalt und Wasserbau den Eigentümerinnen und Eigentümern.
@@ -351,23 +313,33 @@ beschliesst:
 
 ### 2.3.3. Finanzierung von Unterhalt und Wasserbau an öffentlichen Gewässern
 
-###### § 45 Kostentragung im Allgemeinen
+###### § 45 Kostentragung Gewässerunterhalt\*
 
-<sup>1</sup> Führt der Kanton Massnahmen des Unterhalts oder Wasserbaus durch, verlegt der Regierungsrat die Kosten auf den Kanton und die Einwohnergemeinden, die daraus Nutzen ziehen. Der Kanton trägt mindestens einen Viertel der Gesamtkosten.
+<sup>1</sup> Führt der Kanton Massnahmen des Unterhalts durch, verlegt der Regierungsrat die Kosten auf den Kanton und die Einwohnergemeinden, die daraus Nutzen ziehen. Der Kanton trägt mindestens einen Viertel der Gesamtkosten.\*
 
 <sup>2</sup> Wird der Gewässerunterhalt gemäss § 39 Absatz 1 delegiert, leistet der Kanton der pflichtigen Einwohnergemeinde Beiträge in der Form von Pauschalen pro Laufmeter durchgeführter Massnahmen, welche vom Regierungsrat festgelegt werden.
 
-<sup>3</sup> Bei Delegation der Ausführung wasserbaulicher Massnahmen nach § 39 Absatz 1 beteiligt sich der Kanton mindestens zu einem Viertel an den erforderlichen Gesamtkosten. Die restlichen Kosten verteilt der Regierungsrat auf die Einwohnergemeinden, die aus den Massnahmen Nutzen ziehen.
+<sup>3</sup> …\*
 
-<sup>4</sup> Zwischen Kanton und Einwohnergemeinden nach Absatz 1 oder Absatz 3 zu verlegen sind diejenigen Kosten, die nach Abzug allfälliger Bundesbeiträge und allfälliger Abgeltungen aus dem Natur- und Heimatschutzfonds gemäss § 128 Planungs- und Baugesetz vom 3. Dezember 1978[^20] von den Gesamtkosten verbleiben.
+<sup>4</sup> …\*
 
-<sup>5</sup> Bei Delegationen nach § 39 Absatz 2 gelten die Absätze 2 bis 4 sinngemäss.
+<sup>5</sup> …\*
+
+###### § 45<sup>bis</sup>\* Kostentragung Wasserbau
+
+<sup>1</sup> Die Kosten wasserbaulicher Massnahmen werden durch den Regierungsrat festgelegt.
+
+<sup>2</sup> Der Kanton trägt einen Anteil von 30 Prozent der Gesamtkosten. Wenn die Bundesbeiträge und allfällige Beiträge Dritter mehr als 60 Prozent dieser Kosten abdecken, reduziert sich der Anteil des Kantons so weit, dass den Einwohnergemeinden, die aus den Massnahmen Nutzen ziehen, ein solcher von 10 Prozent verbleibt.
+
+<sup>3</sup> Bei Massnahmen, welche die Anforderungen an die Natürlichkeit der Gewässer nach § 18 und den Gewässerraum erfüllen, tragen die Einwohnergemeinden, die daraus Nutzen ziehen, einen Anteil von 10 Prozent der Gesamtkosten. Der Kanton trägt die nach Abzug von Bundesbeiträgen und allfälliger Beiträge Dritter verbleibenden Kosten.
 
 ###### § 46 Besondere Fälle
 
-<sup>1</sup> Bei Massnahmen, welche die Anforderungen an die Natürlichkeit und an den Raumbedarf der Gewässer gemäss §§ 18 und 21 erfüllen, erhöht sich der Staatsbeitrag auf mindestens 45 Prozent.
+<sup>1</sup> …\*
 
-<sup>2</sup> Führen mangelhafter Unterhalt oder Wasserbau zu erheblichem Mehraufwand, tragen in Abweichung von § 45 die Säumigen dessen Kosten.
+<sup>1<sup>bis</sup></sup> Bei Delegationen nach § 39 Absatz 2 gelten die Bestimmungen der §§ 45 Absatz 2 und 45<sup>bis</sup> sinngemäss. Im Falle von § 39 Absatz 3 nimmt das Departement die Kostenverteilung vor.\*
+
+<sup>2</sup> Führen mangelhafter Unterhalt oder Wasserbau zu erheblichem Mehraufwand, tragen in Abweichung von §§ 45 und 45<sup>bis</sup> die Säumigen dessen Kosten.\*
 
 <sup>3</sup> Bei Bodenverbesserungs-Unternehmen richten sich die Staatsbeiträge nach den Vorschriften über das Bodenverbesserungswesen.
 
@@ -397,7 +369,7 @@ beschliesst:
 <sup>1</sup> Wer den Abfluss eines privaten Gewässers verlegen oder verändern will, bedarf einer Bewilligung, wenn davon betroffen sind:
 
 - a) der Bedarf mehrerer Personen;
-- b) die Erhaltung der Fruchtbarkeit des Bodens in einem grösseren Umkreis:
+- b)\* die Erhaltung der Fruchtbarkeit des Bodens in einem grösseren Umkreis;
 - c) der Wasserstand oder Wasserlauf eines öffentlichen Gewässers in erheblicher Weise;
 - d) das Gebiet eines anderen Kantons.
 
@@ -424,10 +396,10 @@ beschliesst:
 <sup>1</sup> Wer öffentliche Gewässer über den Gemeingebrauch hinausgehend, jedoch nicht einer Sondernutzung gleichkommend nutzt, bedarf einer Bewilligung. Dies gilt insbesondere für die
 
 - a) vorübergehende erhebliche Wasserentnahme aus Oberflächengewässern;
-- b) Förderung von Grundwasser in den Gewässerschutzbereichen Au oder Zu zwecks temporärer Absenkung des Grundwasserspiegels;
-- c) Errichtung und Änderung von Bauten und Anlagen von geringfügiger Bedeutung im Raum von Oberflächengewässern und unter dem höchsten Grundwasserspiegel in den Gewässerschutzbereichen A_u oder Z_u.
+- b)\* Förderung von Grundwasser in den Gewässerschutzbereichen A_u oder Z_u zwecks temporärer Absenkung des Grundwasserspiegels;
+- c)\* Errichtung und Änderung von Bauten und Anlagen von geringfügiger Bedeutung auf dem kantonseigenen Areal von Oberflächengewässern oder unter dem mittleren Grundwasserspiegel in den Gewässerschutzbereichen A_u oder Z_u.
 
-<sup>2</sup> Das Departement kann für bestimmte Gebiete und Nutzungen Ausnahmen von der Bewilligungspflicht verfügen.
+<sup>2</sup> Das Departement kann für bestimmte Gebiete und Nutzungen Ausnahmen von der Bewilligungspflicht verfügen. Solche Verfügungen werden durch Publikation im kantonalen Amtsblatt eröffnet.\*
 
 ###### § 54 Sondernutzung
 
@@ -436,13 +408,13 @@ beschliesst:
 - a) Wasserkraftnutzung;
 - b) dauernde erhebliche Wasserentnahme aus Oberflächengewässern;
 - c) Nutzung öffentlicher Grundwasservorkommen und öffentlicher Quellen;
-- d) Errichtung und Änderung von Bauten und Anlagen von nicht bloss geringfügiger Bedeutung im Raum von Oberflächengewässern oder unter dem höchsten Grundwasserspiegel in den Gewässerschutzbereichen A_u oder Z_u;
+- d)\* Errichtung und Änderung von Bauten und Anlagen von nicht bloss geringfügiger Bedeutung auf dem kantonseigenen Areal von Oberflächengewässern oder unter dem mittleren Grundwasserspiegel in den Gewässerschutzbereichen A_u oder Z_u;
 - e) Entnahme von Kies und anderem Material in erheblichem Umfang;
 - f) Nutzung des Gewässers zu Wärme- oder Kühlzwecken.
 
 ###### § 55 Einschränkungen
 
-<sup>1</sup> Der Regierungsrat kann bei Vorliegen besonderer Umstände Nutzungen öffentlicher Gewässer vorübergehend entschädigungslos einschränken und das Wasser für andere dringliche Bedürfnisse verwenden lassen.
+<sup>1</sup> Der Regierungsrat kann bei Vorliegen besonderer Umstände Nutzungen öffentlicher Gewässer vorübergehend entschädigungslos einschränken und das Wasser für andere dringliche Bedürfnisse verwenden lassen. Entsprechende Beschlüsse des Regierungsrates werden durch Publikation im kantonalen Amtsblatt eröffnet.\*
 
 ### 3.2.2. Voraussetzungen für die Erteilung der Bewilligung und der Konzession
 
@@ -506,11 +478,11 @@ beschliesst:
 - b) den Betrieb zwei Jahre unterbrechen und ihn binnen einer angesetzten angemessenen Frist nicht wieder aufnehmen;
 - c) wichtige Pflichten wiederholt oder in schwerwiegender Weise verletzen.
 
-<sup>3</sup> Für den Widerruf und die Abänderung der Bewilligung oder der Konzession gilt das Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^21].
+<sup>3</sup> Für den Widerruf und die Abänderung der Bewilligung oder der Konzession gilt das Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^18].
 
-###### § 65 Folgen des Erlöschens 1. Stilllegung
+###### § 65 Folgen des Erlöschens 1. Stilllegung und Rückbau\*
 
-<sup>1</sup> Wird eine Anlage nach Erlöschen der Bewilligung oder Konzession nicht weiter benutzt, ist deren Inhaber oder Inhaberin verpflichtet, auf eigene Kosten jene Massnahmen zu treffen, die zur Stilllegung oder zum Abbruch des Werkes sowie zur Wiederherstellung des vorherigen Gewässerzustandes nötig werden; abweichende Bestimmungen in der Bewilligung oder Konzession bleiben vorbehalten.
+<sup>1</sup> Wird eine Anlage nach Erlöschen der Bewilligung oder Konzession nicht weiter benutzt, ist deren Inhaber oder Inhaberin verpflichtet, auf eigene Kosten jene Massnahmen zu treffen, die zur Stilllegung oder zum Rückbau des Werkes sowie zur Wiederherstellung des ursprünglichen Gewässerzustandes nötig werden; abweichende Bestimmungen in der Bewilligung oder Konzession bleiben vorbehalten.\*
 
 <sup>2</sup> Diese Massnahmen sind im Einvernehmen mit dem Departement auszuführen.
 
@@ -550,7 +522,7 @@ beschliesst:
 
 ###### § 70 Zuständigkeit für den Vollzug von Bundesrecht
 
-<sup>1</sup> Der Regierungsrat oder, wenn das Departement die Konzession erteilt hat, das Departement vollziehen das Bundesgesetz über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916[^22], soweit dessen Vollzug den Kantonen überlassen ist.
+<sup>1</sup> Der Regierungsrat oder, wenn das Departement die Konzession erteilt hat, das Departement vollziehen das Bundesgesetz über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916[^19], soweit dessen Vollzug den Kantonen überlassen ist.
 
 <sup>2</sup> Das Departement erfüllt die Aufgaben, welche der Bund im Zusammenhang mit der Gewährleistung der Sicherheit von Stauanlagen dem Kanton übertragen hat.
 
@@ -582,7 +554,7 @@ beschliesst:
 
 ###### § 75 2. Höhe, Berechnungsart und Gebührenerhebung
 
-<sup>1</sup> Der Kantonsrat bestimmt Höhe und Berechnungsart der Gebühren im Gebührentarif vom 24. Oktober 1979[^23].
+<sup>1</sup> Der Kantonsrat bestimmt Höhe und Berechnungsart der Gebühren im Gebührentarif vom 24. Oktober 1979[^20].
 
 <sup>2</sup> Der Regierungsrat regelt die Modalitäten der Gebührenerhebung. Abweichende Bestimmungen in Bewilligungen und Konzessionen bleiben vorbehalten.
 
@@ -590,7 +562,7 @@ beschliesst:
 
 ###### § 76 Schifffahrt
 
-<sup>1</sup> Der Regierungsrat regelt den Vollzug des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober 1975[^24] und erlässt ergänzendes kantonales Recht zur Schifffahrt in einer Verordnung.
+<sup>1</sup> Der Regierungsrat regelt den Vollzug des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober 1975[^21] und erlässt ergänzendes kantonales Recht zur Schifffahrt in einer Verordnung.
 
 ###### § 77 Wasserrechtsverzeichnis
 
@@ -608,7 +580,7 @@ beschliesst:
 
 <sup>1</sup> Der Schutz der Gewässer umfasst die Erhaltung und wo nötig die Sanierung der ober- und unterirdischen Gewässer in quantitativer und qualitativer Hinsicht.
 
-<sup>2</sup> Für den Schadendienst gilt die Spezialgesetzgebung[^25].
+<sup>2</sup> Für den Schadendienst gilt die Spezialgesetzgebung[^22].
 
 ###### § 79 Zweck
 
@@ -618,7 +590,7 @@ beschliesst:
 
 ###### § 80 Grundsatz
 
-<sup>1</sup> Das Departement ist die kantonale Fachstelle für Gewässerschutz (Art. 49 Abs. 1 Satz 1 GSchG[^26]).
+<sup>1</sup> Das Departement ist die kantonale Fachstelle für Gewässerschutz (Art. 49 Abs. 1 Satz 1 GSchG[^23]).
 
 <sup>2</sup> Es vollzieht die Bestimmungen über den Schutz der Gewässer, soweit dieses Gesetz oder die Verordnung nicht ausdrücklich eine andere Behörde für zuständig erklärt.
 
@@ -628,20 +600,20 @@ beschliesst:
 
 ###### § 82 Besondere kantonale Zuständigkeiten
 
-<sup>1</sup> Das Departement und die Polizeiorgane üben die Gewässerschutzpolizei (Art. 49 GSchG[^27]) aus. Sie arbeiten zusammen und ziehen bei Bedarf das Amt für Wald, Jagd und Fischerei bei.
+<sup>1</sup> Das Departement und die Polizeiorgane üben die Gewässerschutzpolizei (Art. 49 GSchG[^24]) aus. Sie arbeiten zusammen und ziehen bei Bedarf das Amt für Wald, Jagd und Fischerei bei.
 
-<sup>2</sup> Die Motorfahrzeugkontrolle überprüft die Einhaltung der Bundesvorschriften über Bau und Ausrüstung von Fahrzeugen zur Beförderung gefährlicher Güter[^28] sowie der eidgenössischen[^29] und kantonalen[^30] Vorschriften über Schiffe.
+<sup>2</sup> Die Motorfahrzeugkontrolle überprüft die Einhaltung der Bundesvorschriften über Bau und Ausrüstung von Fahrzeugen zur Beförderung gefährlicher Güter[^25] sowie der eidgenössischen[^26] und kantonalen[^27] Vorschriften über Schiffe.
 
 ###### § 83 Einwohnergemeinden
 
 <sup>1</sup> Die Einwohnergemeinden vollziehen die Bestimmungen über den Schutz der Gewässer im Rahmen des Planungs- und Baurechts sowie der ihnen delegierten Aufgaben.
 
-<sup>2</sup> Sie scheiden Grundwasserschutzzonen (Art. 20 GSchG[^31]) von lokaler Bedeutung aus.
+<sup>2</sup> Sie scheiden Grundwasserschutzzonen (Art. 20 GSchG[^28]) von lokaler Bedeutung aus.
 
 <sup>3</sup> Sie bewilligen:
 
 - a) Versickerungen und Einleitungen von nicht verschmutztem Abwasser, soweit sie die Verordnung dazu ermächtigt, und
-- b) Deckschichten verletzende Anlagen (Art. 32 Abs. 2 Bst. b GSchV[^32]) im Gewässerschutzbereich Au, soweit sie in die Bauzone zu liegen kommen.
+- b) Deckschichten verletzende Anlagen (Art. 32 Abs. 2 Bst. b GSchV[^29]) im Gewässerschutzbereich Au, soweit sie in die Bauzone zu liegen kommen.
 
 <sup>4</sup> Sie erstellen und betreiben die öffentlichen Bauten und Anlagen für die Versickerung von nicht verschmutztem Abwasser.
 
@@ -651,7 +623,7 @@ beschliesst:
 
 <sup>1</sup> Träger im Sinne von § 91 können bei der Einwohnergemeinde oder beim Departement um die Ausscheidung von Grundwasserschutzzonen ersuchen.
 
-<sup>2</sup> Im Rahmen des Gesuchsverfahrens um Bundesbeiträge nach Artikel 62a Gewässerschutzgesetz vom 24. Januar 1991[^33] zur Reduktion von Stoffen im Grundwasser haben sie insbesondere folgende Aufgaben:
+<sup>2</sup> Im Rahmen des Gesuchsverfahrens um Bundesbeiträge nach Artikel 62a Gewässerschutzgesetz vom 24. Januar 1991[^30] zur Reduktion von Stoffen im Grundwasser haben sie insbesondere folgende Aufgaben:
 
 - a) sie erarbeiten die Beitragsgesuche und zahlen den Berechtigten die Abgeltungen aus;
 - b) sie beraten die Landwirte und Landwirtinnen bezüglich Reduktion der Abschwemmung und Auswaschung von Stoffen;
@@ -663,21 +635,23 @@ beschliesst:
 
 <sup>1</sup> Meteorwasser ist nach Möglichkeit auf dem Grundstück zu versickern oder, soweit sinnvoll, zu sammeln und für Zwecke einzusetzen, die kein Trinkwasser erfordern.
 
-<sup>2</sup> Versickerungen von nicht verschmutztem Abwasser und Einleitungen von solchem in Gewässer bedürfen einer Bewilligung, Versickerungen kleiner Mengen über die Oberfläche ausgenommen. Soweit die Einwohnergemeinden diese Bewilligung erteilen, sind zusätzliche kantonale Bewilligungen bezüglich Unterschreitung des Abstands zum Gewässer gemäss § 29 in Verbindung mit §§ 25 und 27 sowie bezüglich gesteigerten Gemeingebrauchs im Sinne von § 53 nicht erforderlich.
+<sup>2</sup> Versickerungen von nicht verschmutztem Abwasser bedürfen einer Bewilligung, Versickerungen kleiner Mengen über die Oberfläche ausgenommen. Die Bewilligungspflicht von Einleitungen solchen Abwassers in ein oberirdisches Gewässer richtet sich nach Bundesrecht.\*
 
-###### § 86 Bewilligungspflicht für Erdsonden
+<sup>3</sup> Soweit die Einwohnergemeinden diese Bewilligung erteilen (§ 83 Abs. 3 Bst. a) oder eine solche nicht erforderlich ist, bedarf es keiner zusätzlichen kantonalen Bewilligung nach § 53 Absatz 1 Buchstabe c.\*
 
-<sup>1</sup> Erdsonden bedürfen einer Bewilligung des Departements.
+###### § 86 Bewilligungspflicht für Erdwärmesonden\*
+
+<sup>1</sup> Erdwärmesonden bedürfen einer Bewilligung des Departements.\*
 
 ###### § 87 Hofdüngeranlagen und Nährstoffe in der Landwirtschaft
 
 <sup>1</sup> Hofdüngeranlagen bedürfen einer gewässerschutzrechtlichen Bewilligung.
 
-<sup>2</sup> Der Regierungsrat legt die maximale Nährstoffbelastung pro Hektare gemäss Artikel 14 Absatz 6 Gewässerschutzgesetz vom 14. Januar 1991[^34] fest.
+<sup>2</sup> Der Regierungsrat legt die maximale Nährstoffbelastung pro Hektare gemäss Artikel 14 Absatz 6 Gewässerschutzgesetz vom 14. Januar 1991[^31] fest.
 
 ###### § 88 Ergänzung der Bundesbeiträge nach Artikel 62a Gewässerschutzgesetz
 
-<sup>1</sup> Beiträge an wirtschaftlich nicht tragbare Massnahmen der Landwirtschaft zur Verhinderung der Abschwemmung und Auswaschung von Stoffen leisten in Ergänzung zu den Bundesbeiträgen nach Artikel 62a Gewässerschutzgesetz vom 24. Januar 1991[^35]
+<sup>1</sup> Beiträge an wirtschaftlich nicht tragbare Massnahmen der Landwirtschaft zur Verhinderung der Abschwemmung und Auswaschung von Stoffen leisten in Ergänzung zu den Bundesbeiträgen nach Artikel 62a Gewässerschutzgesetz vom 24. Januar 1991[^32]
 
 - a) zur Reduktion von Stoffen im Grundwasser: die Träger (§ 91) der Wasserversorgung;
 - b) zur Reduktion von Stoffen in Oberflächengewässern: der Kanton.
@@ -729,7 +703,7 @@ beschliesst:
 - a) die Erarbeitung von regionalen Plänen (REP, RWP) unter Einbezug der Träger;
 - b) die gewässerschutzrechtliche Bewilligung von Abwasserreinigungsanlagen, Kleinkläranlagen und Sonderbauwerken wie Regenbecken, Pumpwerke oder Düker;
 - c) die gewässerschutzrechtliche Bewilligung von Grundwasserfassungen;
-- d) Verfügungen und Kontrollen bezüglich der Einleitung von verschmutztem Abwasser in die Kanalisation gemäss den Anhängen 3.2 und 3.3 der eidgenössischen Gewässerschutzverordnung vom 28. Oktober 1998[^36];
+- d) Verfügungen und Kontrollen bezüglich der Einleitung von verschmutztem Abwasser in die Kanalisation gemäss den Anhängen 3.2 und 3.3 der eidgenössischen Gewässerschutzverordnung vom 28. Oktober 1998[^33];
 - e) die Aufsicht über den Vollzug der massgeblichen Bundesvorschriften.
 
 ###### § 96 Delegation an einen anderen Träger
@@ -748,7 +722,7 @@ beschliesst:
 
 <sup>1</sup> Alle Träger sind hinsichtlich ihrer Rechte und Pflichten den Einwohnergemeinden grundsätzlich gleichgestellt.
 
-<sup>2</sup> Für die Erschliessungsplanung gemäss Planungs- und Baugesetz vom 3. Dezember 1978[^37] bleibt die Einwohnergemeinde jedoch auch bei Übertragung von Aufgaben der Siedlungswasserwirtschaft verantwortlich. Ihr obliegt ferner der Erlass der Reglemente nach § 109 Absatz 2 und § 121, wenn der Träger kein Zweckverband im Sinne des Gemeindegesetzes vom 16. Februar 1992[^38] ist. Im Übrigen gilt das Gemeindegesetz.
+<sup>2</sup> Für die Erschliessungsplanung gemäss Planungs- und Baugesetz vom 3. Dezember 1978[^34] bleibt die Einwohnergemeinde jedoch auch bei Übertragung von Aufgaben der Siedlungswasserwirtschaft verantwortlich. Ihr obliegt ferner der Erlass der Reglemente nach § 109 Absatz 2 und § 121, wenn der Träger kein Zweckverband im Sinne des Gemeindegesetzes vom 16. Februar 1992[^35] ist. Im Übrigen gilt das Gemeindegesetz.
 
 ###### § 99 Beizug Dritter
 
@@ -812,7 +786,7 @@ beschliesst:
 
 <sup>1</sup> Die Träger sind verpflichtet, die gesetzlich vorgeschriebenen Anlagen zu erstellen und die Siedlungswasserwirtschaft zu gewährleisten. Ausgenommen sind Unterbrechungen infolge höherer Gewalt und Unterhaltsarbeiten.
 
-<sup>2</sup> Erstellen Grundeigentümer oder Grundeigentümerinnen aufgrund des Planungs- und Baugesetzes vom 3. Dezember 1978[^39] solche Anlagen selbst, üben die Träger zusammen mit der Baubehörde die Aufsicht über deren Planung, Bau und Unterhalt aus.
+<sup>2</sup> Erstellen Grundeigentümer oder Grundeigentümerinnen aufgrund des Planungs- und Baugesetzes vom 3. Dezember 1978[^36] solche Anlagen selbst, üben die Träger zusammen mit der Baubehörde die Aufsicht über deren Planung, Bau und Unterhalt aus.
 
 <sup>3</sup> Die Träger sind zur Erfüllung von grösseren Aufträgen der Wasserversorgung nicht verpflichtet, wenn dies mit erheblichen Aufwendungen verbunden wäre, die von den übrigen Bezügerinnen und Bezügern der Leistungen mitgetragen werden müssten.
 
@@ -822,7 +796,7 @@ beschliesst:
 
 <sup>2</sup> Die Träger erstellen ein technisches Reglement, das dem Regierungsrat zur Genehmigung zu unterbreiten ist. Dabei gilt § 98 Absatz 2.
 
-<sup>3</sup> Die Versorgung mit Trinkwasser unterliegt den Vorschriften der eidgenössischen Lebensmittelgesetzgebung[^40].
+<sup>3</sup> Die Versorgung mit Trinkwasser unterliegt den Vorschriften der eidgenössischen Lebensmittelgesetzgebung[^37].
 
 ###### § 110 Verantwortungsvoller Umgang mit Ressourcen
 
@@ -862,7 +836,7 @@ beschliesst:
 
 ###### § 115 Private Anschlüsse ausserhalb der Bauzone
 
-<sup>1</sup> Werden ausserhalb der Bauzone Bauten obligatorisch oder freiwillig angeschlossen, kann der Träger (§ 91) die Anschlussstelle sowie die Führung und Dimensionierung privater Anschlussleitungen so festlegen, dass sie weitere Anschlüsse Dritter ermöglichen. Im Übrigen gelten die Bestimmungen des Planungs- und Baugesetzes vom 3. Dezember 1978[^41] über private Erschliessungsanlagen.
+<sup>1</sup> Werden ausserhalb der Bauzone Bauten obligatorisch oder freiwillig angeschlossen, kann der Träger (§ 91) die Anschlussstelle sowie die Führung und Dimensionierung privater Anschlussleitungen so festlegen, dass sie weitere Anschlüsse Dritter ermöglichen. Im Übrigen gelten die Bestimmungen des Planungs- und Baugesetzes vom 3. Dezember 1978[^38] über private Erschliessungsanlagen.
 
 <sup>2</sup> Durch die Leitungsführung und -dimensionierung nach Absatz 1 entstehende Mehrkosten sind vom Träger zu bevorschussen.
 
@@ -885,7 +859,7 @@ beschliesst:
 
 ###### § 118 Anwendbare Bestimmungen
 
-<sup>1</sup> Die Bestimmungen des Planungs- und Baugesetzes vom 3. Dezember 1978[^42] sowie der Kantonalen Verordnung über Grundeigentümerbeiträge und -gebühren vom 3. Juli 1978[^43] sind anwendbar.
+<sup>1</sup> Die Bestimmungen des Planungs- und Baugesetzes vom 3. Dezember 1978[^39] sowie der Kantonalen Verordnung über Grundeigentümerbeiträge und -gebühren vom 3. Juli 1978[^40] sind anwendbar.
 
 ###### § 119 Grundsätze der Bemessung der Abgaben
 
@@ -897,7 +871,7 @@ beschliesst:
 
 <sup>1</sup> Würden kostendeckende und verursachergerechte Abgaben die umweltverträgliche Abwasserentsorgung gefährden, so kann diese soweit erforderlich anders finanziert werden.
 
-<sup>2</sup> Bei der Wasserversorgung sind Abweichungen vom Grundsatz der selbsttragenden Finanzierung oder vom Verursacherprinzip unter den Voraussetzungen von § 161 Absatz 2 des Gemeindegesetzes vom 16. Februar 1992[^44] zulässig.
+<sup>2</sup> Bei der Wasserversorgung sind Abweichungen vom Grundsatz der selbsttragenden Finanzierung oder vom Verursacherprinzip unter den Voraussetzungen von § 161 Absatz 2 des Gemeindegesetzes vom 16. Februar 1992[^41] zulässig.
 
 <sup>3</sup> Abweichungen sind vom Träger offen zu legen und werden vom Regierungsrat nur genehmigt, wenn der Träger aufzeigt, mit welchen Massnahmen er innert vertretbarer Frist zur Einhaltung der Bemessungsgrundsätze zurückkehrt.
 
@@ -907,53 +881,23 @@ beschliesst:
 
 <sup>2</sup> Es gilt § 98 Absatz 2.
 
-# 6. Abwasserfonds
+# 6. …\*
 
-###### § 122 Abwasserabgabe
+###### § 122\* …
 
-<sup>1</sup> Der Kanton erhebt eine Abgabe auf dem gereinigten Abwasser und weist die Einnahmen dem Abwasserfonds zu.
+###### § 123\* …
 
-###### § 123 Abgabepflicht
+###### § 124\* …
 
-<sup>1</sup> Die Abgabe wird erhoben bei den Trägern (§ 91) von öffentlichen Abwasserreinigungsanlagen oder bei den Einwohnergemeinden, wenn diese ihre Abwässer in ausserkantonalen Anlagen reinigen lassen.
+###### § 125\* …
 
-<sup>2</sup> Die geleistete Abgabe ist nach dem Verursacherprinzip auf die Pflichtigen gemäss §§ 116 ff. zu überwälzen.
+###### § 126\* …
 
-###### § 124 Ausnahmen
+###### § 127\* …
 
-<sup>1</sup> Private Abwasserreinigungsanlagen (Direkteinleiter) sind von der Abgabepflicht befreit.
+###### § 128\* …
 
-<sup>2</sup> Der Regierungsrat sieht Erleichterungen für Betriebe vor, die infolge Überwälzung der Abgabe gemäss § 123 Absatz 2 unverhältnismässig stark belastet würden.
-
-###### § 125 Bemessung der Abgabe
-
-<sup>1</sup> Die Abgabe bemisst sich nach der Restverschmutzung des gereinigten Abwassers und dessen Menge, abzüglich des Anteils, der von ausserhalb des Kantons eingeleitet wird.
-
-###### § 126 Verwendung der Mittel
-
-<sup>1</sup> Die Mittel des Abwasserfonds werden verwendet für Beiträge an die Planung und den Bau von Abwasseranlagen.
-
-<sup>2</sup> Beiträge können auch in Form von Kapitalbeteiligungen, Bürgschaften, Risikogarantien oder Darlehen geleistet werden.
-
-###### § 127 Zuständigkeiten
-
-<sup>1</sup> Der Kantonsrat regelt in einer Verordnung:
-
-- a) die Grundsätze der Abgabepflicht (§§ 122 ff.);
-- b) die Höhe der Abgabe (§ 125);
-- c) die beitragsberechtigten Projekte und deren Priorisierung (§ 126).
-
-<sup>2</sup> Der Regierungsrat entscheidet über die Gewährung von Erleichterungen nach § 124 Absatz 2, verfügt über die Fondsmittel und leistet im Rahmen der verfügbaren Mittel Beiträge nach § 126.
-
-<sup>3</sup> Die Erhebung der Abgabe obliegt dem Departement.
-
-###### § 128 Geltungsdauer
-
-<sup>1</sup> Die Bestimmungen über die Erhebung von Abgaben für den Abwasserfonds sind bis Ende des Jahres 2009 befristet und fallen dann ersatzlos dahin.
-
-<sup>2</sup> Der Anspruch auf die Ausrichtung von Beiträgen aus dem Abwasserfonds entfällt, wenn die Fondsmittel erschöpft sind. In diesem Zeitpunkt fallen auch die Bestimmungen über die Ausrichtung von Beiträgen ersatzlos dahin.
-
-# 7. Boden, belastete Standorte und Altlastenfonds
+# 7. Boden und belastete Standorte\*
 
 ## 7.1. Allgemeines
 
@@ -965,7 +909,7 @@ beschliesst:
 
 ###### § 130 Zuständigkeit
 
-<sup>1</sup> Das Departement vollzieht die Verordnung über Belastungen des Bodens vom 1. Juli 1998[^45] und die Verordnung über die Sanierung von belasteten Standorten vom 26. August 1998[^46].
+<sup>1</sup> Das Departement vollzieht die Verordnung über Belastungen des Bodens (VBBo) vom 1. Juli 1998[^42] und die Verordnung über die Sanierung von belasteten Standorten (AltlV) vom 26. August 1998[^43] sowie die kantonalrechtlichen Bestimmungen des Boden- und Altlastenrechts.\*
 
 ###### § 131 Verzeichnis der natürlichen Bodeneigenschaften
 
@@ -973,46 +917,54 @@ beschliesst:
 
 ###### § 132 Verzeichnis über schadstoffbelastete Böden
 
-<sup>1</sup> Das Departement erstellt und führt ein Verzeichnis über schadstoffbelastete Böden im Sinne der Verordnung über Belastungen des Bodens vom 1. Juli 1998[^47]. Es teilt die Ergebnisse den Betroffenen in geeigneter Weise mit.
+<sup>1</sup> Das Departement erstellt und führt ein Verzeichnis über schadstoffbelastete Böden im Sinne der VBBo[^44]. Die Karte Prüfperimeter Bodenabtrag ist öffentlich.\*
 
-<sup>2</sup> Nachgewiesene Schadstoffbelastungen des Bodens, welche die Richtwerte nach der Verordnung über Belastungen des Bodens auf einer grossen Fläche überschreiten, werden im Zonenplan ausgewiesen.
+<sup>2</sup> …\*
 
 ###### § 133 Kataster
 
-<sup>1</sup> Belastete Standorte werden gemäss Artikel 32c Absatz 2 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^48] in einen öffentlich zugänglichen Kataster aufgenommen.
+<sup>1</sup> Belastete Standorte werden gemäss Artikel 32c Absatz 2 des Bundesgesetzes über den Umweltschutz (USG) vom 7. Oktober 1983[^45] in einen öffentlich zugänglichen Kataster aufgenommen.\*
 
 <sup>2</sup> Der Regierungsrat regelt das Verfahren, die Anlage sowie die Publikation des Katasters.
 
-###### § 134 Anmerkung von belasteten Standorten oder Altlasten im Grundbuch
+###### § 134 Anmerkung von belasteten Standorten im Grundbuch\*
 
-<sup>1</sup> Das Departement kann die Anmerkung «belasteter Standort» oder «Altlast» im Grundbuch vornehmen lassen.
+<sup>1</sup> Im Grundbuch wird auf Grundstücken, auf denen sich ein im Kataster der belasteten Standorte eingetragener Standort befindet, die Anmerkung „belasteter Standort“ eingetragen.\*
 
-###### § 135 Zerstückelungsverbot
+###### § 135 Sicherstellung der Kostendeckung\*
 
-<sup>1</sup> Grundstücke, die in den Kataster eingetragen sind oder auf denen im Grundbuch der zugrundeliegende Sachverhalt angemerkt ist, dürfen nicht parzelliert werden (Zerstückelungsverbot). Davon ausgenommen sind belastete Standorte, welche nachweislich nicht überwachungs- oder sanierungsbedürftig sind.
+<sup>1</sup> Zuständige Behörde für die Sicherstellung der Kostendeckung und die Bewilligung gemäss Art. 32d<sup>bis</sup> des USG [^46] ist das Departement.\*
 
-<sup>2</sup> Das Departement bewilligt Ausnahmen vom Zerstückelungsverbot, wenn ein wichtiger Grund gegeben ist, der nicht in der Person der Eigentümerin oder des Eigentümers liegt, oder wenn durch die Zerstückelung die Sanierung oder die Sicherungs- und Behebungsmassnahmen nicht vereitelt werden und die Kosten hierfür sichergestellt sind.
+<sup>2</sup> …\*
 
-<sup>3</sup> Der Regierungsrat kann vorschreiben, auf welche Weise im Grundbuch der Einbezug eines Grundstückes in den Kataster sichtbar zu machen ist.
+<sup>3</sup> …\*
 
 ###### § 136 Bauen auf belasteten Standorten und schadstoffbelasteten Böden
 
-<sup>1</sup> Wer auf einer Parzelle, welche im Kataster der belasteten Standorte eingetragen ist oder bei welcher Verdacht auf Verunreinigungen des Bodens oder des mineralischen Untergrundes vorliegt, erhebliche Mengen Material ausheben will, muss dieses auf Schadstoffe untersuchen und dem Departement vorgängig das Untersuchungsprogramm zur Stellungnahme vorlegen. Die Baubehörden ordnen diese Untersuchung und die Erarbeitung des Entsorgungskonzepts an, in welchem auch der Nachweis über die Einhaltung von Artikel 3 der Verordnung über die Sanierung von belasteten Standorten vom 26. August 1998[^49] erbracht werden muss.
+<sup>1</sup> Wer auf einem Grundstück, welches im Kataster der belasteten Standorte oder im Verzeichnis der belasteten Böden eingetragen ist oder bei welchem Verdacht auf Verunreinigungen des Bodens oder des mineralischen Untergrundes vorliegt, bauen oder bestehende Bauten entfernen will, muss das Grundstück auf Schadstoffe untersuchen.\*
+
+<sup>1<sup>bis</sup></sup> Der Baubehörde ist vor der Untersuchung zuhanden des Departements das Untersuchungsprogramm zur Stellungnahme einzureichen.\*
+
+<sup>1<sup>ter</sup></sup> Das Departement ordnet die Untersuchung an. Mit der Untersuchung ist auch der Nachweis über die Einhaltung von Artikel 3 der AltlV vom 26. August 1998[^47] zu erbringen.\*
+
+<sup>1<sup>quater</sup></sup> Sollten erhebliche Mengen belastetes Material ausgehoben werden, ist gestützt auf die Untersuchung ein Entsorgungskonzept auszuarbeiten.\*
 
 <sup>2</sup> Das Departement beurteilt das Untersuchungsergebnis und bewilligt das darauf basierende Entsorgungskonzept.
 
-<sup>3</sup> Die Baubehörden erteilen Baubewilligungen gleichzeitig mit der Bewilligung des Entsorgungskonzeptes durch das Departement.
+<sup>3</sup> Die Baubehörden erteilen Baubewilligungen gleichzeitig mit der Beurteilung des Untersuchungsergebnisses und der Bewilligung des Entsorgungskonzeptes durch das Departement.\*
 
-## 7.3. Altlastenfonds
+# 7.<sup>bis</sup> Abgaben auf Abfälle\*
+
+## 7.3. …\*
 
 ###### § 137 Abfallabgaben
 
-<sup>1</sup> Der Kanton erhebt Abgaben auf den Abfällen, die zur Entsorgung
+<sup>1</sup> Der Kanton erhebt Abgaben auf Abfälle, die zur Entsorgung\*
 
 - a) in eine Kehrichtverbrennungsanlage oder
 - b) in eine Deponie
 
-gebracht werden, und weist die Einnahmen dem Altlastenfonds zu.
+gebracht werden. Sie werden nach den Bestimmungen von § 165 verwendet.
 
 ###### § 138 Abgabepflicht
 
@@ -1020,39 +972,56 @@ gebracht werden, und weist die Einnahmen dem Altlastenfonds zu.
 
 <sup>2</sup> Die geleisteten Abgaben sind nach dem Verursacherprinzip zu überwälzen.
 
+<sup>3</sup> Die Bestimmungen über die Erhebung von Abfallabgaben sind bis Ende des Jahres 2040 befristet und fallen dann ersatzlos dahin.\*
+
 ###### § 139 Ausnahmen
 
 <sup>1</sup> Die Verbrennung von Klärschlamm sowie die Deponierung von Verbrennungsrückständen aus abgabepflichtigen Kehrichtverbrennungsanlagen sind von der Abgabe befreit.
 
-###### § 140 Bemessung der Abgaben
+<sup>2</sup> Der Regierungsrat kann mit anderen Kantonen Vereinbarungen über Abfalllieferungen über die Kantonsgrenze hinaus treffen, insbesondere Abfälle von der Abgabe befreien, wenn diese bereits im Herkunftskanton einer Abgabe unterliegen.\*
+
+<sup>3</sup> Der Regierungsrat verzichtet auf die Erhebung der Abgabe auf ausserkantonalen Abfällen.\*
+
+<sup>4</sup> Der Regierungsrat kann Betrieben, deren Belastung durch die Abgabe an den Altlastenfonds im Jahr mehr als 600 Franken pro Beschäftigten beträgt, bis zu 90 Prozent der diesen Betrag übersteigenden Abgabe zurückerstatten.\*
+
+###### § 140 Bemessung und Höhe der Abgaben\*
 
 <sup>1</sup> Die Abgaben bemessen sich nach dem Gewicht des angelieferten Abfalls.
 
-###### § 141 Verwendung der Mittel
+<sup>2</sup> Die Abgabe beträgt für Kehrichtverbrennungsanlagen 15 Franken pro Tonne angelieferter Abfälle und für Deponien des Typs E 5 Franken pro Tonne angelieferter Abfälle.\*
 
-<sup>1</sup> Die Mittel des Altlastenfonds werden verwendet für die:
+<sup>3</sup> Verändern sich die Rahmenbedingungen wesentlich, insbesondere durch Erhöhung oder Reduktion der eidgenössischen Abgaben oder durch massgebliche Änderung der Abgabenhöhe in den Nachbarkantonen, kann der Regierungsrat eine Anpassung der Abgabe innerhalb des Rahmens von 5 bis 25 Franken beschliessen.\*
 
-- a) Kosten der Voruntersuchung, Detailuntersuchung, Ausarbeitung eines Sanierungsprojektes, Sanierung und Überwachung von belasteten Standorten, soweit der Verursacher oder die Verursacherin nicht ermittelt werden kann oder der Verursacher, die Verursacherin, der Inhaber oder die Inhaberin zahlungsunfähig sind;
-- b) Kosten der Voruntersuchung, Detailuntersuchung, Ausarbeitung eines Sanierungsprojektes, Sanierung und Überwachung von belasteten Standorten, wenn ein Standort zu bearbeiten ist, auf dem zu wesentlichen Teilen Siedlungsabfälle abgelagert worden sind;
-- c) Kosten, welche der Kanton gemäss Artikel 32d Absatz 5 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^50] tragen muss.
+###### § 140<sup>bis</sup>\* Abgabepflicht
 
-###### § 142 Zuständigkeiten
+<sup>1</sup> Als Kehrichtverbrennungsanlagen gelten Anlagen, in welchen vorwiegend Siedlungsabfälle verbrannt werden.
 
-<sup>1</sup> Der Kantonsrat regelt in einer Verordnung:
+<sup>2</sup> Abfälle auf Deponien des Typs E sind abgabepflichtig. Ausgenommen sind Verbrennungsrückstände aus abgabepflichtigen Kehrichtverbrennungsanlagen.
 
-- a) die Grundsätze der Abgabepflicht (§§ 137 ff.);
-- b) die Höhe der Abgaben (§ 140);
-- c) die Verwendung der Mittel (§ 141).
+###### § 140<sup>ter</sup>\* Abfallentsorgung in ausserkantonalen Anlagen
 
-<sup>2</sup> Der Regierungsrat verfügt über die Fondsmittel und leistet im Rahmen der verfügbaren Mittel Zahlungen nach § 141.
+<sup>1</sup> Werden Abfälle in ausserkantonalen Anlagen entsorgt, können die Gemeinden mit den Anlagebetreibern vereinbaren, dass diese die Abgabe direkt entrichten.
 
-<sup>3</sup> Die Erhebung der Abgaben obliegt dem Departement.
+<sup>2</sup> Die Vereinbarungen sind dem Amt zur Genehmigung einzureichen.
 
-###### § 143 Geltungsdauer
+###### § 140<sup>quater</sup>\* Statistiken und Abrechnung
 
-<sup>1</sup> Die Bestimmungen über die Erhebung von Abgaben für den Altlastendfonds sind bis Ende des Jahres 2040 befristet und fallen dann ersatzlos dahin.
+<sup>1</sup> Die abgabepflichtigen Anlagenbetreiber und Gemeinden stellen dem Amt jeweils per Ende Januar jedes Jahres die Statistik über die Abfallmengen des vergangenen Jahres zu.
 
-<sup>2</sup> Die verbleibenden Mittel des Altlastenfonds werden bis zu dessen Erschöpfung gemäss § 141 verwendet.
+<sup>2</sup> Das zuständige Amt stellt die Abgabe im Voraus halbjährlich aufgrund der zu erwartenden Abfallmengen in Rechnung.
+
+<sup>3</sup> Die Schlussabrechnung erfolgt jährlich:
+
+- a) bei den Kehrichtverbrennungsanlagen aufgrund des tatsächlich angelieferten Gewichts am Jahresende;
+- b) bei den Deponien des Typs E aufgrund des tatsächlich eingelagerten Gewichts am Jahresende.
+
+<sup>4</sup> Die Abgabepflichtigen stellen dem Amt alle nötigen Unterlagen und Beweismittel zur Verfügung, die zur Überprüfung der Angaben erforderlich sind. Das Amt ist berechtigt, Kontrollen durchzuführen.
+
+###### § 141\* …
+
+###### § 142\* …
+
+###### § 143\* …
 
 # 8. Abfallwirtschaft
 
@@ -1060,7 +1029,7 @@ gebracht werden, und weist die Einnahmen dem Altlastenfonds zu.
 
 ###### § 144 Zweck
 
-<sup>1</sup> Dieses Kapitel regelt die Einführung und den Vollzug der Bundesgesetzgebung über die Abfälle[^51], setzt die Grundsätze von Artikel 114 Absatz 3 und 4 der Verfassung des Kantons Solothurn vom 8. Juni 1986[^52] um und regelt die Aufgabenverteilung.
+<sup>1</sup> Dieses Kapitel regelt die Einführung und den Vollzug der Bundesgesetzgebung über die Abfälle[^48], setzt die Grundsätze von Artikel 114 Absatz 3 und 4 der Verfassung des Kantons Solothurn vom 8. Juni 1986[^49] um und regelt die Aufgabenverteilung.
 
 ###### § 145 Geltungsbereich
 
@@ -1078,15 +1047,17 @@ gebracht werden, und weist die Einnahmen dem Altlastenfonds zu.
 
 ###### § 147 Aufgaben der Einwohnergemeinden
 
-<sup>1</sup> Die Einwohnergemeinden regeln ihre Aufgaben in Reglementen, die dem Regierungsrat zur Genehmigung unterbreitet werden müssen.
+<sup>1</sup> Die Einwohnergemeinden regeln ihre Aufgaben in Reglementen, die dem Departement zur Genehmigung unterbreitet werden müssen.\*
 
 <sup>2</sup> Einwohnergemeinden können sich für die gemeinsame Erfüllung dieser Aufgaben zusammenschliessen.
 
-<sup>3</sup> Die Einwohnergemeinden informieren und beraten über die Abfallvermeidung, Entsorgung von Siedlungsabfällen, kompostierbaren Abfällen, Kleinmengen von Sonderabfällen und Bauabfällen. Das Amt unterstützt die Einwohnergemeinden.
+<sup>3</sup> Die Einwohnergemeinden informieren und beraten über die Abfallvermeidung, Entsorgung von Siedlungsabfällen, biogenen Abfällen, Sonderabfällen aus Haushalten und Bauabfällen. Das Amt unterstützt die Einwohnergemeinden.\*
 
 ###### § 148 Gebühren und Kostenüberwälzung
 
 <sup>1</sup> Für die Entsorgung von Siedlungsabfällen treffen die Einwohnergemeinden eine Regelung, die von den Verursachern und Verursacherinnen Gebühren in Abhängigkeit von der Menge des Abfalls erhebt. Sie können die ihnen verbleibenden Entsorgungskosten durch eine Grundgebühr abdecken. Der Gesamtertrag der Gebühren darf die Kosten der Entsorgung nicht übersteigen.
+
+<sup>2</sup> Die kantonale Schätzungskommission urteilt über Beschwerden gegen Abfallgebühren.\*
 
 ###### § 149 Weisungs- und Zuweisungsrecht
 
@@ -1106,11 +1077,18 @@ gebracht werden, und weist die Einnahmen dem Altlastenfonds zu.
 
 <sup>4</sup> Die Baubehörden können in der Baubewilligung Auflagen über das Erstellen von Einrichtungen zum getrennten Sammeln von Abfällen machen.
 
+<sup>5</sup> Die Einwohnergemeinden erstellen jährlich öffentlich zugängliche Verzeichnisse mit den Angaben der Mengen der Siedlungsabfälle auf ihrem Gebiet und stellen diese dem Departement zu.\*
+
 ###### § 151 Sonderabfälle und andere kontrollpflichtige Abfälle
 
-<sup>1</sup> Das Departement ist zuständige Behörde für den Vollzug der Verordnung über den Verkehr mit Abfällen (VeVA) vom 22. Juni 2005[^53].
+<sup>1</sup> Das Departement ist zuständige Behörde für den Vollzug der Verordnung über den Verkehr mit Abfällen (VeVA) vom 22. Juni 2005[^50].
 
-<sup>2</sup> Die Einwohnergemeinden führen regelmässig Sammlungen von Sonderabfällen durch oder führen eine Sammelstelle.
+<sup>2</sup> Die Einwohnergemeinden sorgen dafür, dass getrennt gesammelt und entsorgt werden:\*
+
+- a)\* Sonderabfälle aus Haushalten;
+- b)\* nicht betriebsspezifische Sonderabfälle bis zu 20 kg pro Anlieferung aus Unternehmen mit weniger als 10 Vollzeitstellen.
+
+<sup>3</sup> Sie sorgen für die Bereitstellung der zur Erfüllung des Absatzes 2 notwendigen Infrastruktur, insbesondere für die Einrichtung von Sammelstellen. Wenn nötig sorgen sie ausserdem für die Durchführung regelmässiger Sammlungen.\*
 
 ###### § 152 Ausgediente Fahrzeuge
 
@@ -1120,9 +1098,9 @@ gebracht werden, und weist die Einnahmen dem Altlastenfonds zu.
 
 <sup>1</sup> Die Einwohnergemeinden sorgen für den Vollzug der Entsorgung der Bauabfälle.
 
-<sup>2</sup> Für Baustellen und Abbrüche mit mehr als 100 m³ Abfällen ist der Baubehörde vor der Erteilung der Bewilligung durch die Bauherrschaft ein Konzept und nach Abschluss der Arbeiten ein Nachweis für die Entsorgung zu erbringen.
+<sup>2</sup> …\*
 
-<sup>3</sup> Für die Hinterfüllungen, Koffer- und Dammschüttungen sind in erster Linie zugelassene Materialien aus der Aufbereitung von Baustellenabfällen einzusetzen.
+<sup>3</sup> …\*
 
 ###### § 154 Übrige Abfälle
 
@@ -1167,7 +1145,7 @@ gebracht werden, und weist die Einnahmen dem Altlastenfonds zu.
 <sup>3</sup> Die Übernahme der Störfallnachsorge hat zur Folge, dass der Kanton:
 
 - a) die Haftung für Schäden trägt, die durch die Deponie verursacht werden;
-- b) auf seine Kosten dafür sorgt, dass die nötigen Massnahmen zur Verhinderung und Beseitigung der Folgen eines Schadensereignisses getroffen werden. Die Geltendmachung von Schadensersatzansprüchen richtet sich nach dem Verantwortlichkeitsgesetz vom 26. Juni 1966[^54].
+- b) auf seine Kosten dafür sorgt, dass die nötigen Massnahmen zur Verhinderung und Beseitigung der Folgen eines Schadensereignisses getroffen werden. Die Geltendmachung von Schadensersatzansprüchen richtet sich nach dem Verantwortlichkeitsgesetz vom 26. Juni 1966[^51].
 
 <sup>4</sup> Der Regierungsrat regelt die Einzelheiten der Festsetzung und Bezahlung der Entschädigung, der Fondsverwaltung sowie die weiteren Leistungen der Parteien in Verträgen mit den Betreiberinnen und Betreibern von Deponien sowie den Grundeigentümerinnen und Grundeigentümern.
 
@@ -1179,7 +1157,7 @@ gebracht werden, und weist die Einnahmen dem Altlastenfonds zu.
 
 <sup>1</sup> Soweit das Gesetz den Erlass von Ausführungsbestimmungen nicht dem Kantonsrat vorbehält, erlässt der Regierungsrat die zu seinem Vollzug notwendigen Verordnungen.
 
-<sup>2</sup> Der Regierungsrat regelt den Vollzug der Chemikaliengesetzgebung[^55], der Dünger-Verordnung[^56] und der Pflanzenschutzmittelverordnung[^57].
+<sup>2</sup> …\*
 
 <sup>3</sup> Das Departement vollzieht dieses Gesetz, soweit nicht eine andere Behörde als zuständig bezeichnet ist. Es übt die Aufsicht über die öffentlichen Gewässer sowie über den Bau, Betrieb und Unterhalt von Anlagen aus und erlässt Weisungen für die Aufgabenerfüllung.
 
@@ -1193,17 +1171,17 @@ gebracht werden, und weist die Einnahmen dem Altlastenfonds zu.
 
 ###### § 161 Übertragung von Aufgaben an Private
 
-<sup>1</sup> Für die Übertragung von Aufgaben dieses Gesetzes an Private gilt die Gesetzgebung über die wirkungsorientierte Verwaltungsführung[^58].
+<sup>1</sup> Für die Übertragung von Aufgaben dieses Gesetzes an Private gilt die Gesetzgebung über die wirkungsorientierte Verwaltungsführung[^52].
 
 ###### § 162 Vollstreckung 1. Anwendbares Recht
 
-<sup>1</sup> Die Vollstreckung richtet sich, unter Vorbehalt der nachstehenden Bestimmungen, nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^59].
+<sup>1</sup> Die Vollstreckung richtet sich, unter Vorbehalt der nachstehenden Bestimmungen, nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^53].
 
 ###### § 163 2. Wiederherstellung und Ersatz
 
 <sup>1</sup> Wer gegen dieses Gesetz, seine Ausführungsvorschriften oder gegen gestützt darauf erlassene vollstreckbare Verfügungen verstösst und dabei öffentliche Gewässer in ihrem Zustand oder in ihrer Funktion beeinträchtigt, ist unabhängig von einem Strafverfahren zur Wiederherstellung des rechtmässigen Zustandes verpflichtet.
 
-<sup>2</sup> Auf Verfügungen der zuständigen Behörde betreffend Wiederherstellung des rechtmässigen Zustandes ist das Planungs- und Baugesetz vom 3. Dezember 1978[^60] anwendbar.
+<sup>2</sup> Auf Verfügungen der zuständigen Behörde betreffend Wiederherstellung des rechtmässigen Zustandes ist das Planungs- und Baugesetz vom 3. Dezember 1978[^54] anwendbar.
 
 <sup>3</sup> Erscheint die Wiederherstellung unter Abwägung der öffentlichen Interessen nicht zweckmässig, so bestimmt die zuständige Behörde die Ersatzmassnahmen im Umfang der mutmasslichen Wiederherstellungskosten.
 
@@ -1213,16 +1191,28 @@ gebracht werden, und weist die Einnahmen dem Altlastenfonds zu.
 
 <sup>1</sup> Die Vollzugsinstanzen erheben für Verfügungen, Kontrollen, Dienstleistungen und andere Massnahmen nach diesem Gesetz Gebühren nach dem Verursacherprinzip. Die besonderen Bestimmungen über Gebühren in einzelnen Kapiteln dieses Gesetzes bleiben vorbehalten.
 
-###### § 165 Verwendungszweck der Erträge aus der Gewässernutzung
+###### § 165 Verwendungszweck der Erträge aus der Gewässernutzung und der Abfallabgaben\*
 
-<sup>1</sup> Die für die Gewässernutzung zu leistenden Gebühren und Wasserzinse wie auch die Erträge aus den Bootssteuern sind zu verwenden für:
+<sup>1</sup> Die für die Gewässernutzung zu leistenden Gebühren und Wasserzinsen wie auch die Erträge aus den Schiffssteuern sowie die Abfallabgaben sind zu verwenden für:\*
 
 - a) Massnahmen des Wasserbaus und des Gewässerunterhalts, den Gewässerschutz, die Bildung und Förderung von regionalen Trägern nach § 103 sowie für den kantonalen Vollzug des Wasserrechts;
-- b) Beiträge nach der kantonalen Energiegesetzgebung[^61].
+- b) Beiträge nach der kantonalen Energiegesetzgebung[^55].
+- c)\* notwendige Massnahmen zur Untersuchung, Überwachung und Sanierung belasteter Standorte:
+  -  den Kostenanteil der Verursacher, die der Kanton trägt, wenn der Verursacher nicht ermittelt werden kann oder zahlungsunfähig ist (Art. 32d Abs. 3 des USG [^56]);
+  -  35 Prozent der Kosten, wenn ein Standort zu bearbeiten ist, auf dem zu einem wesentlichen Teil Siedlungsabfälle abgelagert worden sind;
+  -  Kosten, welche der Kanton gemäss Artikel 32d Absatz 5 des USG 7. Oktober 1983 tragen muss;
+  -  Kosten welche der Kanton als Verursacher bezahlen muss;
+- d)\* 100 Prozent der nach Abzug der Abgeltungen des Bundes verbleibenden Kosten für notwendige Massnahmen zur Untersuchung, Überwachung und Sanierung von belasteten Standorten bei Schiessanlagen im Kanton Solothurn, die nicht einem überwiegend gewerblichen Zweck dienen und auf die nach dem 8. Dezember 2014 keine Abfälle mehr gelangt sind, wenn
+  -  nach der Sanierung der Boden am Standort uneingeschränkt genutzt werden kann;
+  -  der Kanton die Massnahmen selber durchführt oder Dritte damit beauftragt;
+  -  in begründeten Ausnahmefällen z.B. Bauvorhaben der Inhaber oder die Inhaberin die notwendigen Massnahmen mit Zustimmung des zuständigen Departements selber durchführt.
+- e)\* Beiträge an Erfolg versprechende neuartige Verfahren und Anlagen zur Verminderung, Reinigung und Verwertung von Abwässern;
+- f)\* Kosten der Ersatzvornahme nach der Verordnung über die Lagerung und Beseitigung von ausgedienten Fahrzeugen[^57], wenn der Inhaber oder Inhaberin eines Fahrzeuges oder Schrott nicht ermittelt werden kann oder zahlungsunfähig ist;
+- g)\* Erhebungen nach § 131.
 
-<sup>2</sup> Für Erfolg versprechende neuartige Verfahren und Anlagen zur Vermeidung, Verminderung, Reinigung und Verwertung von Abwässern können ausnahmsweise ebenfalls Beiträge ausgerichtet werden.
+<sup>2</sup> …\*
 
-<sup>3</sup> Der Kantonsrat bewilligt auf der Grundlage einer vom Regierungsrat erstellten Mehrjahresplanung die notwendigen Kredite.
+<sup>3</sup> …\*
 
 <sup>4</sup> Die Verwendung der zweckgebundenen Mittel ist jährlich im Geschäftsbericht auszuweisen.
 
@@ -1236,9 +1226,9 @@ gebracht werden, und weist die Einnahmen dem Altlastenfonds zu.
 
 ###### § 167 Gesetzliches Pfandrecht
 
-<sup>1</sup> Dem Kanton steht für sämtliche Forderungen aus Bewilligungen und Konzessionen ein Anspruch auf Errichtung eines gesetzlichen Grundpfandes im Sinne von § 284 Buchstabe f des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954[^62] zu.
+<sup>1</sup> Dem Kanton steht für sämtliche Forderungen aus Bewilligungen und Konzessionen ein Anspruch auf Errichtung eines gesetzlichen Grundpfandes im Sinne von § 284 Buchstabe f des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954[^58] zu.
 
-<sup>2</sup> Zugunsten des Kantons, der Einwohnergemeinden und der Träger im Sinne von § 91 besteht ohne Eintragung in das Grundbuch ein gesetzliches Pfandrecht, das jeder eingetragenen Belastung vorgeht, für rechtskräftige Forderungen aufgrund des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^63] oder des Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991[^64], aus:
+<sup>2</sup> Zugunsten des Kantons, der Einwohnergemeinden und der Träger im Sinne von § 91 besteht ohne Eintragung in das Grundbuch ein gesetzliches Pfandrecht, das jeder eingetragenen Belastung vorgeht, für rechtskräftige Forderungen aufgrund des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^59] oder des Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991[^60], aus:
 
 - a) der Entsorgung von Abfällen;
 - b) der Voruntersuchung, Detailuntersuchung, Ausarbeitung eines Sanierungsprojektes, Sanierung oder Überwachung von belasteten Standorten;
@@ -1248,7 +1238,7 @@ gebracht werden, und weist die Einnahmen dem Altlastenfonds zu.
 
 ###### § 168 Rechtsschutz
 
-<sup>1</sup> Der Rechtsschutz richtet sich nach den Gesetzen über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^65] und über die Gerichtsorganisation vom 13. März 1977[^66] oder, soweit anwendbar, nach dem Planungs- und Baurecht[^67] oder dem Gemeindegesetz vom 16. Februar 1992[^68].
+<sup>1</sup> Der Rechtsschutz richtet sich nach den Gesetzen über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^61] und über die Gerichtsorganisation vom 13. März 1977[^62] oder, soweit anwendbar, nach dem Planungs- und Baurecht[^63] oder dem Gemeindegesetz vom 16. Februar 1992[^64].
 
 <sup>2</sup> Privatrechtliche Einwendungen gegen Gesuche um Erteilung einer Bewilligung oder Konzession werden durch das Zivilgericht beurteilt.
 
@@ -1256,7 +1246,7 @@ gebracht werden, und weist die Einnahmen dem Altlastenfonds zu.
 
 <sup>1</sup> Wer vorsätzlich oder fahrlässig gegen dieses Gesetz, seine Ausführungsvorschriften oder eine gestützt darauf erlassene Verfügung verstösst oder Abfälle im öffentlichen Raum liegen lässt oder wegwirft, wird mit Busse bis zu 5'000 Franken, im Wiederholungsfall bis zu 20'000 Franken, bestraft.
 
-<sup>2</sup> Artikel 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht vom 22. März 1974[^69] sind anwendbar.
+<sup>2</sup> Artikel 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht vom 22. März 1974[^65] sind anwendbar.
 
 ###### § 170 Ordnungsbussen
 
@@ -1266,11 +1256,11 @@ gebracht werden, und weist die Einnahmen dem Altlastenfonds zu.
 
 <sup>3</sup> Der Regierungsrat stellt die Liste der Übertretungen auf, die durch Ordnungsbussen zu ahnden sind, bestimmt den Bussenbetrag, regelt die Bezahlung und bezeichnet die zur Erhebung von Ordnungsbussen ermächtigten Organe.
 
-<sup>4</sup> Das Verfahren richtet sich nach dem Ordnungsbussengesetz des Bundes vom 24. Juni 1970[^70].
+<sup>4</sup> Das Verfahren richtet sich nach dem Ordnungsbussengesetz des Bundes vom 24. Juni 1970[^66].
 
-# 10. Übergangs- und Schlussbestimmungen
+# 10. Übergangsbestimmungen\*
 
-## 10.1. Übergangsbestimmungen
+## 10.1. Übergangsbestimmungen des Beschlusses vom 4. März 2009\*
 
 ###### § 171 Anwendbarkeit auf bestehende Rechtsverhältnisse
 
@@ -1284,7 +1274,7 @@ gebracht werden, und weist die Einnahmen dem Altlastenfonds zu.
 
 ###### § 173 Weiteres Übergangsrecht 1. Verletzung von Pflichten des Gewässerunterhalts und Wasserbaus nach dem Gesetz über die Rechte am Wasser
 
-<sup>1</sup> Hat eine Einwohnergemeinde vor Inkrafttreten dieses Gesetzes die Pflichten des Gewässerunterhalts oder des Wasserbaus nach dem Gesetz über die Rechte am Wasser vom 27. September 1959[^71] nicht erfüllt und fällt deshalb erheblicher Mehraufwand an, trägt sie dessen Kosten.
+<sup>1</sup> Hat eine Einwohnergemeinde vor Inkrafttreten dieses Gesetzes die Pflichten des Gewässerunterhalts oder des Wasserbaus nach dem Gesetz über die Rechte am Wasser vom 27. September 1959[^67] nicht erfüllt und fällt deshalb erheblicher Mehraufwand an, trägt sie dessen Kosten.
 
 ###### § 174 2. Bestehende Gewässernutzungen
 
@@ -1296,31 +1286,43 @@ gebracht werden, und weist die Einnahmen dem Altlastenfonds zu.
 
 <sup>1</sup> Träger im Sinne von § 91 haben ihre Abgabenreglemente (§ 121), soweit notwendig, innert zwei Jahren ab Inkrafttreten des Gesetzes an die Bestimmungen über die Finanzierung der Siedlungswasserwirtschaft anzupassen.
 
-###### § 176 4. Verhältnis zwischen der Ausrichtung von Beiträgen aus dem Abwasserfonds und solchen aus den Erträgen der Gewässernutzung
-
-<sup>1</sup> Beiträge nach § 165 sind ausgeschlossen, soweit solche aus dem Abwasserfonds (§ 126) möglich sind.
+###### § 176\* …
 
 ###### § 177 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a) das Gesetz über die Rechte am Wasser vom 27. September 1959[^72];
-- b) das Gesetz betreffend Vollzug des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 29. März 1925[^73];
-- c) die kantonsrätliche Verordnung betreffend Vollzug des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 21. Juli 1925[^74];
-- d) die kantonsrätliche Verordnung über die Berechnung des Wasserzinses vom 13. September 1989[^75];
-- e) die Kantonale Verordnung über die Abfälle vom 26. Februar 1992[^76].
+- a) das Gesetz über die Rechte am Wasser vom 27. September 1959[^68];
+- b) das Gesetz betreffend Vollzug des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 29. März 1925[^69];
+- c) die kantonsrätliche Verordnung betreffend Vollzug des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 21. Juli 1925[^70];
+- d) die kantonsrätliche Verordnung über die Berechnung des Wasserzinses vom 13. September 1989[^71];
+- e) die Kantonale Verordnung über die Abfälle vom 26. Februar 1992[^72].
 
-###### § 178 Änderung bisherigen Rechts
+###### § 178 \*
 
-<sup>1</sup> Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
+<sup>1</sup> …\*
 
-## 10.2. Schlussbestimmungen
+## 10.2. …\*
 
-###### § 179 Inkrafttreten
+###### § 179 \*
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.
+<sup>1</sup> …\*
 
-<sup>2</sup> Die Ausführungsvorschriften über die Abfälle (§§ 144 ff.) unterliegen gemäss Artikel 37 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^77] der Genehmigung des Bundes.
+<sup>2</sup> …\*
+
+## 10.3 Übergangsbestimmungen der Revision vom 5. September 2017\*
+
+###### § 180\* Verwendung Saldo Abwasserfonds
+
+<sup>1</sup> Die bei der Inkraftsetzung dieser Revision verbleibenden Mittel des Abwasserfonds gemäss den früheren §§ 122 ff. werden dem Eigenkapital gutgeschrieben und nach § 165 verwendet.
+
+###### § 181\* Verwendung Saldo Altlastenfonds
+
+<sup>1</sup> Die bei der Inkraftsetzung dieser Revision verbleibenden Mittel des Altlastenfonds gemäss §§ 137 ff. werden dem Eigenkapital gutgeschrieben und nach § 165 verwendet.
+
+###### § 182\* Verwendung Saldo des Fonds zur Finanzierung von Massnahmen zur Beseitigung ausgedienter Fahrzeuge
+
+<sup>1</sup> Die bei der Inkraftsetzung dieser Revision verbleibenden Mittel des Fonds zur Finanzierung von Massnahmen zur Beseitigung ausgedienter Fahrzeuge und Schrott gemäss § 10 der Verordnung über die Lagerung und Beseitigung von ausgedienten Fahrzeugen[^73] werden dem Eigenkapital gutgeschrieben und gemäss § 165 verwendet.
 
 Dieser Beschluss unterliegt dem fakultativen Referendum.
 
@@ -1337,87 +1339,333 @@ GS 104, 34
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 04.03.2009 | 01.01.2010 | Erlass | Erstfassung | GS 104, 34 |
+| 27.06.2017 | 01.01.2018 | § 159 Abs. 2 | aufgehoben | GS 2017, 34 |
+| 05.09.2017 | 01.01.2018 | Ingress | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 12 Abs. 2 | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 16 Abs. 3 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 19 Abs. 1 | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 20 Abs. 2 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 21 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | Titel 2.2. | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | Titel 2.2.1. | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 22 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 23 | Sachüberschrift geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 23 Abs. 1 | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 23 Abs. 2 | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 23 Abs. 3 | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 23 Abs. 4 | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 24 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | Titel 2.2.2. | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 25 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 26 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 27 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 28 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 29 | Sachüberschrift geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 29 Abs. 1 | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 29 Abs. 1, a) | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 29 Abs. 1, b) | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 29 Abs. 1, c) | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 29 Abs. 1, d) | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 29 Abs. 2 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 30 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 31 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | Titel 2.2.3. | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 39 Abs. 3 | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 45 | Sachüberschrift geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 45 Abs. 1 | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 45 Abs. 3 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 45 Abs. 4 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 45 Abs. 5 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 45<sup>bis</sup> | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 46 Abs. 1 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 46 Abs. 1<sup>bis</sup> | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 46 Abs. 2 | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 49 Abs. 1, b) | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 53 Abs. 1, b) | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 53 Abs. 1, c) | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 53 Abs. 2 | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 54 Abs. 1, d) | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 55 Abs. 1 | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 65 | Sachüberschrift geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 65 Abs. 1 | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 85 Abs. 2 | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 85 Abs. 3 | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 86 | Sachüberschrift geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 86 Abs. 1 | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | Titel 6. | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 122 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 123 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 124 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 125 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 126 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 127 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 128 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | Titel 7. | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 130 Abs. 1 | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 132 Abs. 1 | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 132 Abs. 2 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 133 Abs. 1 | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 134 | Sachüberschrift geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 134 Abs. 1 | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 135 | Sachüberschrift geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 135 Abs. 1 | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 135 Abs. 2 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 135 Abs. 3 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 136 Abs. 1 | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 136 Abs. 1<sup>bis</sup> | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 136 Abs. 1<sup>ter</sup> | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 136 Abs. 1<sup>quater</sup> | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 136 Abs. 3 | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | Titel 7.<sup>bis</sup> | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | Titel 7.3. | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 137 Abs. 1 | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 138 Abs. 3 | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 139 Abs. 2 | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 139 Abs. 3 | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 139 Abs. 4 | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 140 | Sachüberschrift geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 140 Abs. 2 | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 140 Abs. 3 | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 140<sup>bis</sup> | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 140<sup>ter</sup> | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 140<sup>quater</sup> | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 141 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 142 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 143 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 147 Abs. 1 | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 147 Abs. 3 | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 148 Abs. 2 | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 150 Abs. 5 | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 151 Abs. 2 | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 151 Abs. 2, a) | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 151 Abs. 2, b) | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 151 Abs. 3 | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 153 Abs. 2 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 153 Abs. 3 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 165 | Sachüberschrift geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 165 Abs. 1 | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 165 Abs. 1, c) | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 165 Abs. 1, d) | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 165 Abs. 1, e) | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 165 Abs. 1, f) | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 165 Abs. 1, g) | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 165 Abs. 2 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 165 Abs. 3 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | Titel 10. | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | Titel 10.1. | geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 176 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 178 | Sachüberschrift geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 178 Abs. 1 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | Titel 10.2. | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 179 | Sachüberschrift geändert | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 179 Abs. 1 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 179 Abs. 2 | aufgehoben | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | Titel 10.3 | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 180 | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 181 | eingefügt | GS 2017, 40 |
+| 05.09.2017 | 01.01.2018 | § 182 | eingefügt | GS 2017, 40 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.03.2009 | 01.01.2010 | Erstfassung | GS 104, 34 |
+| Ingress | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 12 Abs. 2 | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 16 Abs. 3 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 19 Abs. 1 | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 20 Abs. 2 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 21 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| Titel 2.2. | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| Titel 2.2.1. | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 22 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 23 | 05.09.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 40 |
+| § 23 Abs. 1 | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 23 Abs. 2 | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 23 Abs. 3 | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 23 Abs. 4 | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 24 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| Titel 2.2.2. | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 25 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 26 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 27 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 28 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 29 | 05.09.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 40 |
+| § 29 Abs. 1 | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 29 Abs. 1, a) | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 29 Abs. 1, b) | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 29 Abs. 1, c) | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 29 Abs. 1, d) | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 29 Abs. 2 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 30 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 31 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| Titel 2.2.3. | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 39 Abs. 3 | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 45 | 05.09.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 40 |
+| § 45 Abs. 1 | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 45 Abs. 3 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 45 Abs. 4 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 45 Abs. 5 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 45<sup>bis</sup> | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 46 Abs. 1 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 46 Abs. 1<sup>bis</sup> | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 46 Abs. 2 | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 49 Abs. 1, b) | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 53 Abs. 1, b) | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 53 Abs. 1, c) | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 53 Abs. 2 | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 54 Abs. 1, d) | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 55 Abs. 1 | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 65 | 05.09.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 40 |
+| § 65 Abs. 1 | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 85 Abs. 2 | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 85 Abs. 3 | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 86 | 05.09.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 40 |
+| § 86 Abs. 1 | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| Titel 6. | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 122 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 123 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 124 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 125 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 126 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 127 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 128 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| Titel 7. | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 130 Abs. 1 | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 132 Abs. 1 | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 132 Abs. 2 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 133 Abs. 1 | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 134 | 05.09.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 40 |
+| § 134 Abs. 1 | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 135 | 05.09.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 40 |
+| § 135 Abs. 1 | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 135 Abs. 2 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 135 Abs. 3 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 136 Abs. 1 | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 136 Abs. 1<sup>bis</sup> | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 136 Abs. 1<sup>ter</sup> | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 136 Abs. 1<sup>quater</sup> | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 136 Abs. 3 | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| Titel 7.<sup>bis</sup> | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| Titel 7.3. | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 137 Abs. 1 | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 138 Abs. 3 | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 139 Abs. 2 | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 139 Abs. 3 | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 139 Abs. 4 | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 140 | 05.09.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 40 |
+| § 140 Abs. 2 | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 140 Abs. 3 | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 140<sup>bis</sup> | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 140<sup>ter</sup> | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 140<sup>quater</sup> | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 141 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 142 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 143 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 147 Abs. 1 | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 147 Abs. 3 | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 148 Abs. 2 | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 150 Abs. 5 | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 151 Abs. 2 | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 151 Abs. 2, a) | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 151 Abs. 2, b) | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 151 Abs. 3 | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 153 Abs. 2 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 153 Abs. 3 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 159 Abs. 2 | 27.06.2017 | 01.01.2018 | aufgehoben | GS 2017, 34 |
+| § 165 | 05.09.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 40 |
+| § 165 Abs. 1 | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 165 Abs. 1, c) | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 165 Abs. 1, d) | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 165 Abs. 1, e) | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 165 Abs. 1, f) | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 165 Abs. 1, g) | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 165 Abs. 2 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 165 Abs. 3 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| Titel 10. | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| Titel 10.1. | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 40 |
+| § 176 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 178 | 05.09.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 40 |
+| § 178 Abs. 1 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| Titel 10.2. | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 179 | 05.09.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 40 |
+| § 179 Abs. 1 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| § 179 Abs. 2 | 05.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 40 |
+| Titel 10.3 | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 180 | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 181 | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
+| § 182 | 05.09.2017 | 01.01.2018 | eingefügt | GS 2017, 40 |
 
-[^1]: SR 721.10.
-[^2]: SR 721.100.
-[^3]: SR 721.80.
-[^4]: SR 747.201.
-[^5]: SR 451.
-[^6]: SR 814.20.
-[^7]: SR 814.01.
-[^8]: SR 531.
-[^9]: SR 311.0.
-[^10]: BGS 111.1.
-[^11]: BGS 211.1.
-[^12]: SR 210.
-[^13]: BGS 711.1.
-[^14]: BGS 711.1.
-[^15]: BGS 211.1.
-[^16]: BGS 212.435.3.
-[^17]: BGS 211.1 und BGS 212.435.3.
-[^18]: Vgl. §§ 24 ff. Verordnung über den Natur- und Heimatschutz vom 14. November 1980 (BGS 435.141).
-[^19]: SR 451.
-[^20]: BGS 711.1.
-[^21]: BGS 124.11.
-[^22]: SR 721.80.
-[^23]: BGS 615.11.
-[^24]: SR 747.201.
-[^25]: BGS 712.922 und BGS 712.921.
-[^26]: SR 814.20.
-[^27]: SR 814.20.
-[^28]: SR 741.4.
-[^29]: SR 747.20.
-[^30]: BGS 736.12.
+[^1]: SR 721.100.
+[^2]: SR 721.80.
+[^3]: SR 747.201.
+[^4]: SR 451.
+[^5]: SR 814.20.
+[^6]: SR 814.01.
+[^7]: SR 531.
+[^8]: SR 311.0.
+[^9]: BGS 111.1.
+[^10]: SR 210.
+[^11]: BGS 711.1.
+[^12]: BGS 711.1.
+[^13]: BGS 211.1.
+[^14]: BGS 212.435.3.
+[^15]: BGS 211.1 und BGS 212.435.3.
+[^16]: SR 814.201.
+[^17]: SR 451.
+[^18]: BGS 124.11.
+[^19]: SR 721.80.
+[^20]: BGS 615.11.
+[^21]: SR 747.201.
+[^22]: BGS 712.922 und BGS 712.921.
+[^23]: SR 814.20.
+[^24]: SR 814.20.
+[^25]: SR 741.4.
+[^26]: SR 747.20.
+[^27]: BGS 736.12.
+[^28]: SR 814.20.
+[^29]: SR 814.201.
+[^30]: SR 814.20.
 [^31]: SR 814.20.
-[^32]: SR 814.201.
-[^33]: SR 814.20.
-[^34]: SR 814.20.
-[^35]: SR 814.20.
-[^36]: SR 814.201.
-[^37]: BGS 711.1.
-[^38]: BGS 131.1.
+[^32]: SR 814.20.
+[^33]: SR 814.201.
+[^34]: BGS 711.1.
+[^35]: BGS 131.1.
+[^36]: BGS 711.1.
+[^37]: SR 817.
+[^38]: BGS 711.1.
 [^39]: BGS 711.1.
-[^40]: SR 817.
-[^41]: BGS 711.1.
-[^42]: BGS 711.1.
-[^43]: BGS 711.41.
-[^44]: BGS 131.1.
-[^45]: SR 814.12.
-[^46]: SR 814.680.
-[^47]: SR 814.12.
-[^48]: SR 814.01.
-[^49]: SR 814.680.
-[^50]: SR 814.01.
-[^51]: Artikel 30 ff. von SR 814.01.
-[^52]: BGS 111.1.
-[^53]: SR 814.610.
-[^54]: BGS 124.21.
-[^55]: SR 813.1, 813.11, 814.81 und 813.12.
-[^56]: SR 916.171.
-[^57]: SR 916.161.
-[^58]: BGS 115.1 und BGS 115.11.
-[^59]: BGS 124.11.
-[^60]: BGS 711.1.
-[^61]: BGS 941.
-[^62]: BGS 211.1.
-[^63]: SR 814.01.
-[^64]: SR 814.20.
-[^65]: BGS 124.11.
-[^66]: BGS 125.12.
-[^67]: BGS 711.1 und 711.61.
-[^68]: BGS 131.1.
-[^69]: SR 313.0.
-[^70]: SR 741.03.
-[^71]: GS 81, 196 (BGS 712.11).
-[^72]: GS 81, 196 (BGS 712.11).
-[^73]: GS 70, 51 (BGS 712.51).
-[^74]: GS 70, 101 (BGS 712.52).
-[^75]: GS 91, 439 (BGS 712.571).
-[^76]: GS 92, 387 (BGS 812.52).
-[^77]: SR 814.01.
+[^40]: BGS 711.41.
+[^41]: BGS 131.1.
+[^42]: SR 814.12.
+[^43]: SR 814.680.
+[^44]: SR 814.12.
+[^45]: SR 814.01.
+[^46]: SR 814.01.
+[^47]: SR 814.680.
+[^48]: Artikel 30 ff. von SR 814.01.
+[^49]: BGS 111.1.
+[^50]: SR 814.610.
+[^51]: BGS 124.21.
+[^52]: BGS 115.1 und BGS 115.11.
+[^53]: BGS 124.11.
+[^54]: BGS 711.1.
+[^55]: BGS 941.
+[^56]: SR 814.01.
+[^57]: BGS 812.53.
+[^58]: BGS 211.1.
+[^59]: SR 814.01.
+[^60]: SR 814.20.
+[^61]: BGS 124.11.
+[^62]: BGS 125.12.
+[^63]: BGS 711.1 und 711.61.
+[^64]: BGS 131.1.
+[^65]: SR 313.0.
+[^66]: SR 741.03.
+[^67]: GS 81, 196 (BGS 712.11).
+[^68]: GS 81, 196 (BGS 712.11).
+[^69]: GS 70, 51 (BGS 712.51).
+[^70]: GS 70, 101 (BGS 712.52).
+[^71]: GS 91, 439 (BGS 712.571).
+[^72]: GS 92, 387 (BGS 812.52).
+[^73]: KRB vom 18. April 1973, GS 86,120.
