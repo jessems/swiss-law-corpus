@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX E/1/1"
 title: "Einführungsgesetz zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20E/1/1/versions/1623/show_as_json"
+version: "2018-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20E/1/1/versions/1984/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6842"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IX E/1/1
 
 Einführungsgesetz zum Bundesgesetz über den Wald
 
-Vom 07.05.1995 (Stand 01.09.2014)
+Vom 07.05.1995 (Stand 01.01.2018)
 
 Die Landsgemeinde,
 
@@ -103,14 +103,18 @@ beschliesst:
 
 <sup>1</sup> Wald und Waldstrassen dürfen gemäss Artikel 15 Absatz 1 WaG nur zu forstlichen Zwecken mit Motorfahrzeugen befahren werden.
 
-<sup>2</sup> Das zuständige Departement bezeichnet im Einvernehmen mit den Waldeigentümern, nach Anhören der zuständigen Gemeinderäte, der Eigentümer der Strassen und des Bodens jene Verkehrswege, die im Sinne von Artikel 15 WaG als Waldstrassen gelten. Dabei sind namentlich der tatsächliche Gebrauch, die Eignung der Strasse sowie die Herkunft der ausgerichteten Förderungsbeiträge zu berücksichtigen. \*
+<sup>2</sup> Das zuständige Departement bezeichnet im Einvernehmen mit den Waldeigentümern, nach Anhören der zuständigen Gemeindebehörde, der Eigentümer der Strassen und des Bodens jene Verkehrswege, die im Sinne von Artikel 15 WaG als Waldstrassen gelten. \*
 
-<sup>3</sup> Zusätzlich zu den durch den Bund festgelegten Ausnahmen kann die Kantonspolizei, im Einvernehmen mit der zuständigen kantonalen Verwaltungsbehörde und den zuständigen Gemeinderäten und nach Anhören der Eigentümer der Strassen und des Bodens, die Benützung von Waldstrassen zu folgenden Zwecken gestatten, sofern die Strassenträgerschaft die Fahrbewilligungspraxis geregelt hat: \*
+<sup>3</sup> Zusätzlich zu den durch den Bund festgelegten Ausnahmen kann der Kanton die Benützung von Waldstrassen zu folgenden Zwecken genehmigen: \*
 
-- a. Land- und Alpwirtschaft;
-- b. Unterhalt von Werken des öffentlichen Interesses;
-- c. Jagd, insbesondere Abtransport von Schalenwild;
-- d. weitere notwendige Dienste, die in Zusammenhang mit der zulässigen Nutzung des erschlossenen Gebietes stehen.
+- a. \* Bewirtschaftung Land- und Alpwirtschaft;
+- b. \* öffentliche Aufgaben;
+- c. \* Jagd gemäss kantonalen Jagdvorschriften;
+- d. \* Zufahrt zu rechtmässig erstellten Wohnbauten;
+- e. \* Organisation standortgebundener öffentlicher oder im öffentlichen Interesse liegender Veranstaltungen;
+- f. \* die Gemeinden können zusätzliche Ausnahmen zulassen und diese vom Erteilen einer Bewilligung abhängig machen.
+
+<sup>4</sup> Die Ausnahmen werden in einem Fahrbewilligungsreglement von den Gemeinden festgelegt. Die Reglemente bedürfen der Genehmigung durch die zuständige kantonale Verwaltungsbehörde im Einvernehmen mit der Kantonspolizei und nach Anhören der Eigentümer der Strassen und des Bodens. Bewilligungen gestützt auf die genehmigten Fahrbewilligungsreglemente erteilt die zuständige Gemeinde. \*
 
 ## 2.4. Schutz vor anderen Beeinträchtigungen
 
@@ -467,6 +471,15 @@ SBE VI/1 84
 | 04.05.2014 | 01.09.2014 | Art. 23a | eingefügt | SBE 2014 39 |
 | 04.05.2014 | 01.09.2014 | Art. 37 Abs. 1 | geändert | SBE 2014 39 |
 | 04.05.2014 | 01.09.2014 | Art. 40 Abs. 2 | geändert | SBE 2014 39 |
+| 03.05.2015 | 01.01.2018 | Art. 11 Abs. 2 | geändert | SBE 2017 32 |
+| 03.05.2015 | 01.01.2018 | Art. 11 Abs. 3 | geändert | SBE 2017 32 |
+| 03.05.2015 | 01.01.2018 | Art. 11 Abs. 3, a. | geändert | SBE 2017 32 |
+| 03.05.2015 | 01.01.2018 | Art. 11 Abs. 3, b. | geändert | SBE 2017 32 |
+| 03.05.2015 | 01.01.2018 | Art. 11 Abs. 3, c. | geändert | SBE 2017 32 |
+| 03.05.2015 | 01.01.2018 | Art. 11 Abs. 3, d. | geändert | SBE 2017 32 |
+| 03.05.2015 | 01.01.2018 | Art. 11 Abs. 3, e. | eingefügt | SBE 2017 32 |
+| 03.05.2015 | 01.01.2018 | Art. 11 Abs. 3, f. | eingefügt | SBE 2017 32 |
+| 03.05.2015 | 01.01.2018 | Art. 11 Abs. 4 | eingefügt | SBE 2017 32 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -491,7 +504,16 @@ SBE VI/1 84
 | Art. 9 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 39 |
 | Art. 10 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 85 |
 | Art. 11 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 85 |
+| Art. 11 Abs. 2 | 03.05.2015 | 01.01.2018 | geändert | SBE 2017 32 |
 | Art. 11 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 85 |
+| Art. 11 Abs. 3 | 03.05.2015 | 01.01.2018 | geändert | SBE 2017 32 |
+| Art. 11 Abs. 3, a. | 03.05.2015 | 01.01.2018 | geändert | SBE 2017 32 |
+| Art. 11 Abs. 3, b. | 03.05.2015 | 01.01.2018 | geändert | SBE 2017 32 |
+| Art. 11 Abs. 3, c. | 03.05.2015 | 01.01.2018 | geändert | SBE 2017 32 |
+| Art. 11 Abs. 3, d. | 03.05.2015 | 01.01.2018 | geändert | SBE 2017 32 |
+| Art. 11 Abs. 3, e. | 03.05.2015 | 01.01.2018 | eingefügt | SBE 2017 32 |
+| Art. 11 Abs. 3, f. | 03.05.2015 | 01.01.2018 | eingefügt | SBE 2017 32 |
+| Art. 11 Abs. 4 | 03.05.2015 | 01.01.2018 | eingefügt | SBE 2017 32 |
 | Art. 13 | 02.05.2010 | 01.07.2011 | totalrevidiert | SBE XI/5 383 |
 | Art. 14 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 85 |
 | Art. 15 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 85 |
