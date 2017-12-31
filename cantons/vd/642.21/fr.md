@@ -3,828 +3,235 @@ jurisdiction: "VD"
 number: "642.21"
 title: "LOI sur l'estimation fiscale des immeubles"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/119585/fr"
+version: "2018-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/642.21?id=56c4fbf5-6c89-4adf-b81e-5d43190a58d9"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21673"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 18.11.1935, entrée en vigueur le 01.01.1937 - Etat au 01.01.2016 (en vigueur)
-
 LOI
-sur l'estimation fiscale des immeubles
-(LEFI)
 
-642.21
+sur l'estimation fiscale des immeubles
+
+(LEFI)
 
 du 18 novembre 1935
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
 
-Chapitre I
-
-Objets de l'estimation
-
-Art. 1
-1
-
-Il est établi une estimation dite «estimation fiscale» en vue de déterminer la valeur d'imposition:
-a. des immeubles (biens-fonds, droits distincts et permanents, mines);
-b. des installations techniques et industrielles qui comportent des réseaux de transmission, de distribution à des tiers,
-de circulation ou de transport (réseaux d'eau, de gaz, d'électricité, de chemin de fer, etc.).
-2
-Cette estimation représente l'estimation officielle au sens de l'article 19 de la Constitution A.
+# Chapitre I Objets de l'estimation
 
-Chapitre II
+###### Art. 1
 
-Bases de l'estimation
+<sup>1</sup> Il est établi une estimation dite «estimation fiscale» en vue de déterminer la valeur d'imposition:
 
-Art. 2 3
-1
+- a. des immeubles (biens-fonds, droits distincts et permanents, mines);
+- b. des installations techniques et industrielles qui comportent des réseaux de transmission, de distribution à des tiers, de circulation ou de transport (réseaux d'eau, de gaz, d'électricité, de chemin de fer, etc.).
 
-L'estimation fiscale est faite par biens-fonds en prenant la moyenne entre sa valeur de rendement et sa valeur vénale.
-Toutefois, la valeur fiscale ne pourra être supérieure à la valeur vénale.
-3
-La valeur de rendement d'un immeuble correspond au rendement brut ou net capitalisé à un taux tenant compte du loyer
-de l'argent et des charges annuelles et périodiques.
-4
-La valeur vénale d'un immeuble représente la valeur marchande de celui-ci.
-5
-L'estimation fiscale des immeubles agricoles correspond à la valeur de rendement.
-2
+<sup>2</sup> Cette estimation représente l'estimation officielle au sens de l'article 19 de la Constitution[^1] .
 
-Art. 3
-1
+# Chapitre II Bases de l'estimation
 
-L'estimation fiscale comprend l'estimation du sol, des bâtiments et des accessoires.
-Les accessoires, sur terrain d'autrui, des installations techniques et industrielles prévues à l'article premier, sous lettre b),
-ne sont cependant pas pris en considération pour le calcul de l'impôt foncier communal sans défalcation A.
-3
-Il est tenu compte, dans l'estimation, des servitudes actives et passives et des charges foncières B.
-4
-Les droits d'habitation et d'usufruit Cn'exercent aucune influence sur l'évaluation d'un immeuble.
-2
+###### Art. 2[^2]
 
-Art. 4
-1
+<sup>1</sup> L'estimation fiscale est faite par biens-fonds en prenant la moyenne entre sa valeur de rendement et sa valeur vénale.
 
-Les méthodes d'estimation et taux de capitalisation à prévoir pour les différents objets mentionnés à l'article premier sont
-fixés par le règlement Aprévu à l'article 26 ci-après.
+<sup>2</sup> Toutefois, la valeur fiscale ne pourra être supérieure à la valeur vénale.
 
-Chapitre III
+<sup>3</sup> La valeur de rendement d'un immeuble correspond au rendement brut ou net capitalisé à un taux tenant compte du loyer de l'argent et des charges annuelles et périodiques.
 
-Organes
+<sup>4</sup> La valeur vénale d'un immeuble représente la valeur marchande de celui-ci.
 
-Art. 5 7, 8
-1
+<sup>5</sup> L'estimation fiscale des immeubles agricoles correspond à la valeur de rendement.
 
-La compétence pour procéder aux estimations fiscales, leur mise à jour et leur révision, est attribuée à la commission de
-district du lieu de situation de l'immeuble, sous réserve des compétences du conservateur du Registre foncier (ci-après : le
-conservateur) définies à l'alinéa 2 ci-après.
-2
-Le conservateur est compétent :
-a. pour les immeubles non agricoles, lorsque la valeur vénale est connue ;
-b. pour les immeubles agricoles, lorsque la valeur de rendement est établie.
-3
-La commission de district est constituée de 3 membres. Elle se compose d'un président, d'un collaborateur du Registre
-foncier et d'un représentant de la commune du lieu de situation de l'immeuble. Le président peut être remplacé par un
-président suppléant.
+###### Art. 3
 
-642.21
+<sup>1</sup> L'estimation fiscale comprend l'estimation du sol, des bâtiments et des accessoires.
 
-L. estimation fiscale des immeubles
+<sup>2</sup> Les accessoires, sur terrain d'autrui, des installations techniques et industrielles prévues à l'article premier, sous lettre b), ne sont cependant pas pris en considération pour le calcul de l'impôt foncier communal sans défalcation[^3] .
 
-4
+<sup>3</sup> Il est tenu compte, dans l'estimation, des servitudes actives et passives et des charges foncières[^4] .
 
-Le Conseil d'Etat nomme le président, le ou les présidents suppléants et le collaborateur du Registre foncier. La
-municipalité intéressée nomme le troisième membre.
-5
-Le Conseil d'Etat peut déléguer la tâche d'estimation fiscale, dévolue au conservateur, au conservateur adjoint ou à un
-substitut du Registre foncier.
-6
-Le Registre foncier assure le secrétariat de la commission de district.
-Art. 6 7, 8
-1
+<sup>4</sup> Les droits d'habitation et d'usufruit[^5] n'exercent aucune influence sur l'évaluation d'un immeuble.
 
-Une commission des installations techniques, désignée par le Conseil d'Etat, est chargée de l'estimation des installations
-prévues à l'article premier, lettre b), de l'estimation des grandes exploitations industrielles ainsi que des fabriques et usines
-importantes. Elle comprend un président, deux membres et un suppléant. Un des membres est le directeur du Registre
-foncier qui en assure le secrétariat.
-Art. 7 7
-1
+###### Art. 4
 
-Le département en charge du Registre foncier (ci-après : le département) Aveille à la coordination des estimations dans
-tout le canton.
-Art. 8 7
+<sup>1</sup> Les méthodes d'estimation et taux de capitalisation à prévoir pour les différents objets mentionnés à l'article premier sont fixés par le règlement[^6] prévu à l'article 26 ci-après.
 
-…
+# Chapitre III Organes
 
-Art. 9 1, 2
+###### Art. 5[^7]
 
-…
+<sup>1</sup> La compétence pour procéder aux estimations fiscales, leur mise à jour et leur révision, est attribuée à la commission de district du lieu de situation de l'immeuble, sous réserve des compétences du conservateur du Registre foncier (ci-après : le conservateur) définies à l'alinéa 2 ci-après.
 
-Art. 10 2, 4, 7
-1
+<sup>2</sup> Le conservateur est compétent :
 
-Les membres des commissions de district et de la commission des installations techniques sont nommés pour une période
-de cinq ans.
+- a. pour les immeubles non agricoles, lorsque la valeur vénale est connue ;
+- b. pour les immeubles agricoles, lorsque la valeur de rendement est établie.
 
-Chapitre IV
-Art. 11
+<sup>3</sup> La commission de district est constituée de 3 membres. Elle se compose d'un président, d'un collaborateur du Registre foncier et d'un représentant de la commune du lieu de situation de l'immeuble. Le président peut être remplacé par un président suppléant.
 
-3, 7
+<sup>4</sup> Le Conseil d'Etat nomme le président, le ou les présidents suppléants et le collaborateur du Registre foncier. La municipalité intéressée nomme le troisième membre.
 
-Notification
+<sup>5</sup> Le Conseil d'Etat peut déléguer la tâche d'estimation fiscale, dévolue au conservateur, au conservateur adjoint ou à un substitut du Registre foncier.
 
-…
+<sup>6</sup> Le Registre foncier assure le secrétariat de la commission de district.
 
-Chapitre V
+###### Art. 6[^8]
 
-Réclamation 6
+<sup>1</sup> Une commission des installations techniques, désignée par le Conseil d'Etat, est chargée de l'estimation des installations prévues à l'article premier, lettre b), de l'estimation des grandes exploitations industrielles ainsi que des fabriques et usines importantes. Elle comprend un président, deux membres et un suppléant. Un des membres est le directeur du Registre foncier qui en assure le secrétariat.
 
-Art. 12 3, 6, 7
-1
+###### Art. 7[^9]
 
-Le propriétaire peut former une réclamation contre la décision du conservateur, de la commission de district ou de la
-commission des installations techniques.
-2
-La commission de district est compétente pour examiner les réclamations contre ses propres décisions et celles du
-conservateur.
-Art. 13 3, 6
-1
+<sup>1</sup> Le département en charge du Registre foncier (ci-après : le département)[^10] veille à la coordination des estimations dans tout le canton.
 
-La commission convoque le propriétaire si elle le juge nécessaire ou s'il le demande.
+###### Art. 8 …[^11]
 
-Art. 14 2
-Art. 15 2, 3, 5, 6
-1
+###### Art. 9 …[^12]
 
-Le recours au Tribunal cantonal contre les décisions sur réclamation rendues par la commission s'exerce conformément à
-la loi sur la procédure administrative A.
-2
-…
-Art. 16 2
-Art. 17 2
-Art. 18 2
+###### Art. 10[^13]
 
-Chapitre VI
+<sup>1</sup> Les membres des commissions de district et de la commission des installations techniques sont nommés pour une période de cinq ans.
 
-Inscription
+# Chapitre IV Notification
 
-Art. 19 3
-1
-2
+###### Art. 11 …[^14]
 
-Une fois la décision entrée en force, le conservateur du registre foncier procède à l'inscription définitive des estimations.
-Il procède de même à l'occasion de la mise à jour et de la revision des estimations.
+# Chapitre V Réclamation[^15]
 
-Impôts cantonaux sur le revenu et la fortune
+###### Art. 12[^16]
 
-Chapitre VII
+<sup>1</sup> Le propriétaire peut former une réclamation contre la décision du conservateur, de la commission de district ou de la commission des installations techniques.
 
-642.21
+<sup>2</sup> La commission de district est compétente pour examiner les réclamations contre ses propres décisions et celles du conservateur.
 
-Mise à jour
+###### Art. 13[^17]
 
-Art. 20 7
-1
+<sup>1</sup> La commission convoque le propriétaire si elle le juge nécessaire ou s'il le demande.
 
-Le conservateur ou la commission de district procède périodiquement à la mise à jour des estimations. Cette opération a
-pour but de revoir l'estimation des immeubles lorsqu'il est constaté notamment par demande motivée des propriétaires, par
-mutations, réunion ou division de biens-fonds, construction ou démolition de bâtiments, constitution ou radiation de
-servitudes, ou par d'autres opérations que la valeur fiscale de ces immeubles a notablement augmenté ou diminué.
-Art. 21 2, 3, 6, 7
-1
+###### Art. 14[^18]
 
-Les estimations faites par le conservateur ou la commission de district pour la mise à jour sont communiquées par écrit
-aux intéressés.
-2
-Les articles 12, 13 et 15 sont applicables.
+###### Art. 15[^19]
 
-Chapitre VIII
+<sup>1</sup> Le recours au Tribunal cantonal contre les décisions sur réclamation rendues par la commission s'exerce conformément à la loi sur la procédure administrative[^20] .
 
-Révision
+<sup>2</sup> …
 
-Art. 22
-1
+###### Art. 16[^21]
 
-La révision des estimations peut être ordonnée pour l'ensemble des immeubles du canton, pour certaines catégories de
-biens-fonds, pour tous les immeubles d'un territoire communal ou d'une partie notable de ce territoire, s'il est démontré que
-leur valeur fiscale s'écarte notablement de l'estimation portée au registre.
-2
-Cette révision est ordonnée par le Conseil d'Etat, après enquête administrative, notamment à l'occasion de nouvelles
-mensurations cadastrales, ou, dans le cadre d'une commune, à la requête de la municipalité dûment autorisée par le conseil
-communal ou général.
-3
-Les articles 11 à 19 sont applicables.
-Art. 23 7
-1
+###### Art. 17[^22]
 
-Tout propriétaire peut demander la révision de l'estimation de son immeuble, s'il rend vraisemblable que la valeur fiscale
-de celui-ci s'écarte de l'estimation portée au registre.
-2
-Le département a le même droit.
-3
-Sauf demande spéciale et motivée, cette révision se fait en même temps que la mise à jour périodique prévue à l'article 20.
-4
-Les frais de révisions opérées à la requête du propriétaire, en dehors des opérations périodiques de mise à jour, sont
-supportés par le requérant.
-Art. 24 2, 3
-1
-2
+###### Art. 18[^23]
 
-Les estimations résultant de la révision prévue à l'article 23 sont communiquées par écrit aux propriétaires intéressés.
-La procédure de réclamation et de recours est régie par les articles 12, 13 et 15 ci-dessus.
+# Chapitre VI Inscription
 
-Chapitre IX
+###### Art. 19[^24]
 
-Frais
+<sup>1</sup> Une fois la décision entrée en force, le conservateur du registre foncier procède à l'inscription définitive des estimations.
 
-Art. 25
-1
+<sup>2</sup> Il procède de même à l'occasion de la mise à jour et de la revision des estimations.
 
-Les frais résultant des opérations prévues par la présente loi sont supportés:
-– 2/3 par l'Etat,
-– 1/3 par la commune intéressée.
-2
-Les frais provoqués par une demande injustifiée ou abusive de revision peuvent être mis en tout ou en partie à la charge
-du propriétaire qui l'a formulée.
+# Chapitre VII Mise à jour
 
-Chapitre X
+###### Art. 20[^25]
 
-Règlement
+<sup>1</sup> Le conservateur ou la commission de district procède périodiquement à la mise à jour des estimations. Cette opération a pour but de revoir l'estimation des immeubles lorsqu'il est constaté notamment par demande motivée des propriétaires, par mutations, réunion ou division de biens-fonds, construction ou démolition de bâtiments, constitution ou radiation de servitudes, ou par d'autres opérations que la valeur fiscale de ces immeubles a notablement augmenté ou diminué.
 
-Art. 26
-1
+<sup>2</sup> Les autorités du canton et des communes communiquent d'office ou sur demande les informations utiles pour l'application de l'alinéa 1.
 
-Le Conseil d'Etat fixe, par un règlement A, les détails d'exécution et d'application de la présente loi, ainsi que les règles
-concernant l'activité des divers organes qui concourent à l'estimation fiscale des immeubles.
+###### Art. 21[^26]
 
-Chapitre XI
+<sup>1</sup> Les estimations faites par le conservateur ou la commission de district pour la mise à jour sont communiquées par écrit aux intéressés.
 
-Dispositions finales
+<sup>2</sup> Les articles 12, 13 et 15 sont applicables.
 
-Art. 27
-1
+# Chapitre VIII Révision
 
-La loi du 27 novembre 1911 sur la perception du droit de mutation Asera révisée pour être mise en harmonie avec la
-présente loi.
+###### Art. 22
 
-642.21
+<sup>1</sup> La révision des estimations peut être ordonnée pour l'ensemble des immeubles du canton, pour certaines catégories de biens-fonds, pour tous les immeubles d'un territoire communal ou d'une partie notable de ce territoire, s'il est démontré que leur valeur fiscale s'écarte notablement de l'estimation portée au registre.
 
-L. estimation fiscale des immeubles
+<sup>2</sup> Cette révision est ordonnée par le Conseil d'Etat, après enquête administrative, notamment à l'occasion de nouvelles mensurations cadastrales, ou, dans le cadre d'une commune, à la requête de la municipalité dûment autorisée par le conseil communal ou général.
 
-Art. 28
-1
+<sup>3</sup> Les articles 11 à 19 sont applicables.
 
-Sont abrogées la loi du 21 février 1918 sur l'estimation officielle des immeubles (taxes vénales) ainsi que toutes
-dispositions contraires à la présente loi.
-Art. 29
-1
+###### Art. 23[^27]
 
-Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi qui entrera en vigueur le 1er janvier 1937.
+<sup>1</sup> Tout propriétaire peut demander la révision de l'estimation de son immeuble, s'il rend vraisemblable que la valeur fiscale de celui-ci s'écarte de l'estimation portée au registre.
 
-en vigueur
-Etat au 01.01.2016
+<sup>2</sup> Le département a le même droit.
 
-Tableau des modifications ( LEFI )
+<sup>3</sup> Sauf demande spéciale et motivée, cette révision se fait en même temps que la mise à jour périodique prévue à l'article 20.
 
-642.21
+<sup>4</sup> Les frais de révisions opérées à la requête du propriétaire, en dehors des opérations périodiques de mise à jour, sont supportés par le requérant.
 
-Loi sur l'estimation fiscale des immeubles (LEFI)
-du 18.11.1935
+###### Art. 24[^28]
 
-(RA/FAO 1935 180)
+<sup>1</sup> Les estimations résultant de la révision prévue à l'article 23 sont communiquées par écrit aux propriétaires intéressés.
 
-ev le 01.01.1937
+<sup>2</sup> La procédure de réclamation et de recours est régie par les articles 12, 13 et 15 ci-dessus.
 
-EMPL :
-04.09.1935 am 1190
+# Chapitre IX Frais
 
-1er débat :
-04.09.1935 am 1238, 1242,
-12.11.1935 pm 205, 206
+###### Art. 25
 
-2ème débat :
-12.11.1935 pm 206, 209
+<sup>1</sup> Les frais résultant des opérations prévues par la présente loi sont supportés:
 
-3ème débat :
-18.11.1935 pm 263, 264
+- 2/3 par l'Etat,
+- 1/3 par la commune intéressée.
 
-642.21-01
+<sup>2</sup> Les frais provoqués par une demande injustifiée ou abusive de revision peuvent être mis en tout ou en partie à la charge du propriétaire qui l'a formulée.
 
-modif. en
-bloc le 26.09.1989
+# Chapitre X Règlement
 
-(RA/FAO 1989 383)
+###### Art. 26
 
-ev le 01.01.1990
+<sup>1</sup> Le Conseil d'Etat fixe, par un règlement[^6] , les détails d'exécution et d'application de la présente loi, ainsi que les règles concernant l'activité des divers organes qui concourent à l'estimation fiscale des immeubles.
 
-EMPL :
-13.09.1989 am 1652
+# Chapitre XI Dispositions finales
 
-1er débat :
-13.09.1989 am 1663
+###### Art. 27
 
-2ème débat :
-26.09.1989 am 2059
+<sup>1</sup> La loi du 27 novembre 1911 sur la perception du droit de mutation[^29] sera révisée pour être mise en harmonie avec la présente loi.
 
-Art.
-9
+###### Art. 28
 
-Alinéa(s)
-2
+<sup>1</sup> Sont abrogées la loi du 21 février 1918 sur l'estimation officielle des immeubles (taxes vénales) ainsi que toutes dispositions contraires à la présente loi.
 
-En vigueur le
+###### Art. 29
 
-Etat
-Modification
+<sup>1</sup> Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi qui entrera en vigueur le 1er janvier 1937.
 
-historique
-
-9
-
-3
-
-Abrogation
-
-historique
-
-(RA/FAO 1989 383)
-
-642.21-02
-
-modif. en
-bloc le 18.12.1989
-
-(RA/FAO 1989 692)
-
-EMPL :
-21.11.1989 am 514, 661
-
-1er débat :
-22.11.1989 am 831
-
-2ème débat :
-12.12.1989 pm 1957,
-18.12.1989 pm 2042
-
-Art.
-9
-
-En vigueur le
-
-Etat
-Abrogation
-
-historique
-
-10
-
-Modification
-
-historique
-
-14
-
-Abrogation
-
-historique
-
-Modification
-
-historique
-
-16
-
-Abrogation
-
-historique
-
-17
-
-Abrogation
-
-historique
-
-18
-
-Abrogation
-
-historique
-
-15
-
-Alinéa(s)
-
-2
-
-ev le 01.07.1991
-
-(RA/FAO 1935 180)
-
-(RA/FAO 1989 692)
-
-21
-
-2
-
-Modification
-
-historique
-
-24
-
-2
-
-Modification
-
-historique
-
-642.21-03
-
-modif. en
-bloc le 04.07.2000
-
-(RA/FAO 2000 328)
-
-EMPL :
-30.05.2000 pm 723
-
-1er débat :
-20.06.2000 pm 1681, 1682
-
-2ème débat :
-04.07.2000 am 1874
-
-Art.
-2
-
-En vigueur le
-
-Etat
-Introduction
-
-historique
-
-11
-
-Modification
-
-historique
-
-12
-
-Modification
-
-historique
-
-13
-
-Modification
-
-historique
-
-15
-
-Modification
-
-historique
-
-Modification
-
-historique
-
-21
-
-Modification
-
-historique
-
-24
-
-Modification
-
-historique
-
-19
-
-Alinéa(s)
-5
-
-1
-
-642.21-04
-
-modif. en
-bloc le 21.03.2006
-
-(RA/FAO 21.03.2006)
-
-EMPL :
-07.03.2006 pm 8432
-
-1er débat :
-07.03.2006 pm 8432
-
-2ème débat :
-21.03.2006 pm 9271
-
-Art.
-10
-
-En vigueur le
-
-Etat
-Modification
-
-Alinéa(s)
-
-ev le 01.01.2001
-
-ev le 01.07.2006
-
-(RA/FAO 2000 328)
-
-(RA/FAO 16.06.2006)
-
-historique
-
-642.21-05
-
-modif. en
-bloc le 12.06.2007
-
-(RA/FAO 29.06.2007)
-
-ev le 01.01.2008
-
-(RA/FAO 21.08.2007)
-Actes liés
-
-Art.
-15
-
-Alinéa(s)
-1
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-642.21-06
-
-modif. en
-bloc le 28.10.2008
-
-(RA/FAO 11.11.2008)
-
-EMPL :
-Législature 2007-2012,
-TOME 6 Conseil d'Etat 368
-
-1er débat :
-TOME 6 Grand Conseil 356
-
-2ème débat :
-TOME 6 Grand Conseil 499
-
-Art.
-C5
-
-En vigueur le
-01.01.2009
-
-Etat
-Modification
-
-historique
-
-12
-
-01.01.2009
-
-Modification
-
-historique
-
-13
-
-01.01.2009
-
-Modification
-
-historique
-
-Alinéa(s)
-
-ev le 31.12.2008
-
-(RA/FAO 30.12.2008)
-Actes liés
-
-15
-
-1
-
-01.01.2009
-
-Modification
-
-historique
-
-15
-
-2
-
-01.01.2009
-
-Abrogation
-
-historique
-
-21
-
-2
-
-01.01.2009
-
-Modification
-
-historique
-
-modif. en
-bloc le 17.12.2008
-
-(RA/FAO 30.12.2008)
-
-642.21-07
-
-ev le 01.01.2009
-
-(RA/FAO 27.02.2009)
-Actes liés
-
-Les modiﬁcations 6 et 7 entrent en vigueur au 1er janvier 2009. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur diﬀérentes
-sont mentionnées.
-Art.
-5
-
-Alinéa(s)
-1-5
-
-5
-
-6
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-Introduction
-
-historique
-
-6
-
-Modification
-
-historique
-
-7
-
-Modification
-
-historique
-
-8
-
-Abrogation
-
-historique
-
-10
-
-Modification
-
-historique
-
-11
-
-Abrogation
-
-historique
-
-12
-
-1
-
-Modification
-
-historique
-
-12
-
-2
-
-Introduction
-
-historique
-
-Modification
-
-historique
-
-20
-21
-
-1
-
-Modification
-
-historique
-
-23
-
-2
-
-Modification
-
-historique
-
-642.21-08
-
-modif. en
-bloc le 08.12.2015
-
-(RA/FAO 15.12.2015)
-
-ev le 01.01.2016
-
-(RA/FAO 08.03.2016)
-Actes liés
-
-Art.
-5
-
-Alinéa(s)
-3,4
-
-6
-
-1
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-Modification
-
-historique
-
-642.21
-
-Tableau des commentaires (LEFI)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Loi sur l'estimation fiscale des immeubles (LEFI)
-du 18.11.1935
-
-Art. 1 lien vers article
-Comm. A : Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
-
-Art. 3 lien vers article
-Comm. A : Loi du 05.12.1956 sur les impôts communaux (RSV 650.11)
-Comm. B : Voir art.730 ss du Code civil suisse du 10.12.1907 (RS 210)
-Comm. C : Voir art.745 ss du Code civil suisse du 10.12.1907 (RS 210)
-
-Art. 4 lien vers article
-Comm. A : Règlement du 22.12.1936 sur l'estimation fiscale des immeubles (RSV 642.21.1)
-
-Art. 7 lien vers article
-Comm. A : Actuellement Département des finances et des relations extérieures
-
-Art. 15 lien vers article
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
-
-Art. 26 lien vers article
-Comm. A : Règlement du 22.12.1936 sur l'estimation fiscale des immeubles (RSV 642.21.1)
-
-Art. 27 lien vers article
-Comm. A : Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les
-successions et donations ( RSV 648.11)
+[^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^2]: Historique: Modif. 3 du 04.07.2000 (Introduction Al. 5; entrée en vigueur au 01.01.2001)
+[^3]: Loi du 05.12.1956 sur les impôts communaux (BLV 650.11)
+[^4]: Voir art.730 ss du Code civil suisse du 10.12.1907 (RS 210)
+[^5]: Voir art.745 ss du Code civil suisse du 10.12.1907 (RS 210)
+[^6]: Règlement du 22.12.1936 sur l'estimation fiscale des immeubles (BLV 642.21.1)
+[^7]: Historique: Modif. 7 du 17.12.2008 (Modification Al. 1-5; entrée en vigueur au 01.01.2009; Introduction Al. 6; entrée en vigueur au 01.01.2009) / Modif. 8 du 08.12.2015 (Modification Al. 3,4; entrée en vigueur au 01.01.2016)
+[^8]: Historique: Modif. 7 du 17.12.2008 (Modification Art. 6; entrée en vigueur au 01.01.2009) / Modif. 8 du 08.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016)
+[^9]: Historique: Modif. 7 du 17.12.2008 (Modification Art. 7; entrée en vigueur au 01.01.2009)
+[^10]: Voir l'organigramme de l'Etat de Vaud
+[^11]: Historique: Modif. 7 du 17.12.2008 (Abrogation Art. 8; entrée en vigueur au 01.01.2009)
+[^12]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 2; entrée en vigueur au 01.01.1990; Abrogation Al. 3; entrée en vigueur au 01.01.1990) / Modif. 2 du 18.12.1989 (Abrogation Art. 9; entrée en vigueur au 01.07.1991)
+[^13]: Historique: Modif. 2 du 18.12.1989 (Modification Art. 10; entrée en vigueur au 01.07.1991) / Modif. 4 du 21.03.2006 (Modification Art. 10; entrée en vigueur au 01.07.2006) / Modif. 7 du 17.12.2008 (Modification Art. 10; entrée en vigueur au 01.01.2009)
+[^14]: Historique: Modif. 3 du 04.07.2000 (Modification Art. 11; entrée en vigueur au 01.01.2001) / Modif. 7 du 17.12.2008 (Abrogation Art. 11; entrée en vigueur au 01.01.2009)
+[^15]: Historique: Modif. 6 du 28.10.2008 (Modification ; entrée en vigueur au 01.01.2009)
+[^16]: Historique: Modif. 3 du 04.07.2000 (Modification Art. 12; entrée en vigueur au 01.01.2001) / Modif. 6 du 28.10.2008 (Modification Art. 12; entrée en vigueur au 01.01.2009) / Modif. 7 du 17.12.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Introduction Al. 2; entrée en vigueur au 01.01.2009)
+[^17]: Historique: Modif. 3 du 04.07.2000 (Modification Art. 13; entrée en vigueur au 01.01.2001) / Modif. 6 du 28.10.2008 (Modification Art. 13; entrée en vigueur au 01.01.2009)
+[^18]: Historique: Modif. 2 du 18.12.1989 (Abrogation Art. 14; entrée en vigueur au 01.07.1991)
+[^19]: Historique: Modif. 2 du 18.12.1989 (Modification Al. 2; entrée en vigueur au 01.07.1991) / Modif. 3 du 04.07.2000 (Modification Art. 15; entrée en vigueur au 01.01.2001) / Modif. 5 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 6 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
+[^20]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^21]: Historique: Modif. 2 du 18.12.1989 (Abrogation Art. 16; entrée en vigueur au 01.07.1991)
+[^22]: Historique: Modif. 2 du 18.12.1989 (Abrogation Art. 17; entrée en vigueur au 01.07.1991)
+[^23]: Historique: Modif. 2 du 18.12.1989 (Abrogation Art. 18; entrée en vigueur au 01.07.1991)
+[^24]: Historique: Modif. 3 du 04.07.2000 (Modification Al. 1; entrée en vigueur au 01.01.2001)
+[^25]: Historique: Modif. 7 du 17.12.2008 (Modification Art. 20; entrée en vigueur au 01.01.2009) / Modif. 9 du 13.12.2017 (Introduction Al. 2; entrée en vigueur au 01.01.2018)
+[^26]: Historique: Modif. 2 du 18.12.1989 (Modification Al. 2; entrée en vigueur au 01.07.1991) / Modif. 3 du 04.07.2000 (Modification Art. 21; entrée en vigueur au 01.01.2001) / Modif. 6 du 28.10.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 7 du 17.12.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
+[^27]: Historique: Modif. 7 du 17.12.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
+[^28]: Historique: Modif. 2 du 18.12.1989 (Modification Al. 2; entrée en vigueur au 01.07.1991) / Modif. 3 du 04.07.2000 (Modification Art. 24; entrée en vigueur au 01.01.2001)
+[^29]: Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations ( BLV 648.11)
