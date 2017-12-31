@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.611.1"
 title: "Direktionsverordnung über die Bemessung der Sozialhilfeleistungen für Personen des Asylbereichs"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/132646/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/132649/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23626"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Bemessung der Sozialhilfeleistungen für Personen des
 Asylbereichs
-vom 29.04.2010 (Stand 01.01.2015)
+vom 29.04.2010 (Stand 01.01.2018)
 
 Die Polizei- und Militärdirektion des Kantons Bern,
 gestützt auf Artikel 5 des Einführungsgesetzes vom 20. Januar 2009 zum Ausländer- und zum Asylgesetz (EG AuG und AsylG 1)) und Artikel 10 der Einführungsverordnung vom 14. Oktober 2009 zum Ausländer- und zum Asylgesetz
@@ -176,8 +176,10 @@ Aufgaben notwendigen Daten und Informationen zur Verfügung zu stellen. Insbeson
 Art. 9 *
 Globalpauschale für die Asylsozialhilfe
 1
-Das MIP vergütet den von ihm beauftragten Asylsozialhilfestellen für jede Sozialhilfe beziehende Person pro Tag eine Globalpauschale. Die Höhe der Globalpauschale für Personen, die in Kollektivunterkünften wohnen (erste Phase),
-kann von der Höhe der Globalpauschale für Personen abweichen, die in Privatwohnungen wohnen (zweite Phase).
+Das MIP vergütet den von ihm beauftragten Asylsozialhilfestellen für jede
+Sozialhilfe beziehende Person pro Tag eine Globalpauschale. Die Höhe der
+Globalpauschale für Personen, die in Kollektivunterkünften wohnen (erste Phase), kann von der Höhe der Globalpauschale für Personen abweichen, die in
+Privatwohnungen wohnen (zweite Phase).
 2
 
 Die Höhe der Globalpauschale richtet sich nach der Globalpauschale, die der
@@ -203,13 +205,13 @@ b
 Die Globalpauschale für Personen in der zweiten Phase kann bis zu 20
 Prozent gesenkt werden. Sie kann nach Aufenthaltsgemeinde abgestuft
 werden.
+5a
+Das MIP richtet den Asylsozialhilfestellen einen Sockelbeitrag für den Betrieb
+von Kollektivunterkünften aus, wenn die Auslastungsquote einen von ihm festgelegten Schwellenwert unterschreitet. *
 6
+
 Mit der Globalpauschale sind sämtliche vergütbaren Aufwendungen der Asylsozialhilfestellen bei kostengünstigen Lösungen abgegolten, sofern keine
 andere Abgeltung vorgesehen ist.
-Art. 9a *
-Globalpauschale für die Nothilfe
-1
-Das MIP vergütet den Asylsozialhilfestellen für jede Nothilfe beziehende Person pro Tag eine Globalpauschale.
 
 1)
 
@@ -219,15 +221,21 @@ SR 142.312
 
 860.611.1
 
+Art. 9a *
+Globalpauschale für die Nothilfe
+1
+Das MIP vergütet den Asylsozialhilfestellen für jede Nothilfe beziehende Person pro Tag eine Globalpauschale.
 2
 
-Die Globalpauschale für die Nothilfe setzt sich grundsätzlich wie die Globalpauschale nach Artikel 9 Absatz 3 und 4 zusammen, wobei für den Anteil der
-Sozialhilfekosten immer der Minimalansatz nach Anhang 1 gilt.
+Die Globalpauschale für die Nothilfe setzt sich grundsätzlich wie die Globalpauschale nach Artikel 9 zusammen, wobei für den Anteil der Sozialhilfekosten
+immer der Minimalansatz nach Anhang 1 gilt. *
 Art. 9b *
 Anpassung der Globalpauschale
 1
-Das MIP gibt den Asylsozialhilfestellen die Höhe der Globalpauschalen unmittelbar nach der Publikation der jährlich anzupassenden Pauschalansätze durch
-das Bundesamt für Migration schriftlich bekannt.
+Das MIP gibt den Asylsozialhilfestellen die Höhe der Globalpauschalen und
+des Schwellenwerts nach Artikel 9 Absatz 5a unmittelbar nach der Publikation
+der jährlich anzupassenden Pauschalansätze durch das Staatssekretariat für
+Migration schriftlich bekannt. *
 2
 
 Ändert sich die Höhe der Globalpauschalen des Bundes, gibt das MIP den
@@ -267,6 +275,11 @@ Gesamtheit der ihnen zugewiesenen Personen des Asylbereichs.
 
 Der nach Absatz 1 auszubezahlende Betrag darf nicht unter die Stufe «Minus
 » fallen. Vorbehalten bleibt Artikel 6 EG AuG und AsylG.
+
+860.611.1
+
+6
+
 7
 
 Den verbleibenden Teil der Globalpauschale können die Asylsozialhilfestellen
@@ -275,11 +288,6 @@ Art. 11 *
 Freiheitsentzug
 1
 Während eines Freiheitsentzugs wird keine Globalpauschale vergütet.
-
-860.611.1
-
-6
-
 Art. 12 *
 Spital- und Klinikaufenthalt
 1
@@ -324,6 +332,10 @@ die Aufwendungen für die erstmalige Einrichtung der Unterkünfte sowie
 deren Unterhalt und Ersatz und
 alle weiteren im Zusammenhang mit der Miete und dem Betrieb der Unterkünfte entstehenden Gebäude- und Einrichtungskosten.
 
+7
+
+860.611.1
+
 Art. 16 *
 Sonderunterbringung und besondere Massnahmen im Asylbereich
 1
@@ -337,11 +349,6 @@ beim MIP einholen.
 Das MIP erteilt die Kostengutsprache nur, wenn eine Notwendigkeit belegt ist
 und die Sonderunterbringung Kosten von weniger als 250 Franken pro Person
 und Tag verursacht.
-
-7
-
-860.611.1
-
 3
 
 In der Regel erfolgt die Sonderunterbringung in Institutionen, die einer kantonalen Bewilligungs- und Aufsichtspflicht unterstehen.
@@ -376,8 +383,6 @@ Soweit nicht Versicherungseinrichtungen oder andere Kostenträger aufzukommen ha
 a
 b
 c
-d
-
 1)
 
 medizinisch notwendige Sachleistungen,
@@ -385,13 +390,14 @@ die Sonderschulung Minderjähriger, denen infolge Invalidität der Besuch
 der Volksschule nicht möglich ist,
 die Betreuung hilfloser Minderjähriger (analog Hilflosenentschädigung),
 sowie
-notwendige zahnmedizinische Behandlungen und Honorare für Vertrauenszahnärzte.
-
 SR 832.10
 
 860.611.1
+d
 
 8
+
+notwendige zahnmedizinische Behandlungen und Honorare für Vertrauenszahnärzte.
 
 Art. 22
 Nicht vergütbare Aufwendungen
@@ -445,7 +451,7 @@ SR 832.112.31
 Art. 25
 Revision
 1
-Das MIP kann unter Beachtung der Verjährungsfristen des Staatsbeitragsgesetzes vom 16. September 1992 (StBG 1)) materiell geprüfte Abrechnungen jederzeit einer Revision unterziehen. *
+Das MIP kann unter Beachtung der Verjährungsfristen des Staatsbeitragsgesetzes vom 16. September 1992 (StBG 2)) materiell geprüfte Abrechnungen jederzeit einer Revision unterziehen. *
 Art. 26
 Auskunftspflicht
 1
@@ -552,7 +558,7 @@ Haushalt
 
 36.00
 
-1)
+2)
 
 BSG 641.1
 
@@ -882,6 +888,9 @@ Beschluss
 05.12.2014
 05.12.2014
 05.12.2014
+22.11.2017
+22.11.2017
+22.11.2017
 
 Inkrafttreten
 01.07.2010
@@ -921,6 +930,9 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -960,6 +972,9 @@ Titel A1
 Art. A1-1
 Titel A2
 Art. A2-1
+Art. 9 Abs. 5a
+Art. 9a Abs. 2
+Art. 9b Abs. 1
 
 Änderung
 Erstfassung
@@ -997,6 +1012,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 
@@ -1038,6 +1056,9 @@ BAG-Fundstelle
 15-6
 15-6
 15-6
+17-061
+17-061
+17-061
 
 13
 
@@ -1053,8 +1074,11 @@ Art. 6 Abs. 2, a
 Art. 8
 Titel 2.1
 Art. 9
+Art. 9 Abs. 5a
 Art. 9a
+Art. 9a Abs. 2
 Art. 9b
+Art. 9b Abs. 1
 Art. 10
 Art. 11
 Art. 12
@@ -1092,8 +1116,11 @@ Beschluss
 05.12.2014
 05.12.2014
 05.12.2014
+22.11.2017
 05.12.2014
+22.11.2017
 05.12.2014
+22.11.2017
 05.12.2014
 05.12.2014
 05.12.2014
@@ -1131,8 +1158,11 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2018
 01.01.2015
+01.01.2018
 01.01.2015
+01.01.2018
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1173,6 +1203,9 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1209,8 +1242,11 @@ BAG-Fundstelle
 15-6
 15-6
 15-6
+17-061
 15-6
+17-061
 15-6
+17-061
 15-6
 15-6
 15-6
