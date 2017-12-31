@@ -4,34 +4,31 @@ sr: "412.101.222.29"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/710"
 title: "Ordonnance du SEFRI du 27 juillet 2016 sur la formation professionnelle initiale de maquettiste d'architecture avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/710/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-710-20170101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/710/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-710-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 412.101.222.29
 Ordonnance du SEFRI
 sur la formation professionnelle initiale
-Maquettiste d’architecture avec certificat fédéral de
+de maquettiste d’architecture avec certificat fédéral de
 capacité (CFC)*
-du 27 juillet 2016 (Etat le 1er janvier 2017)
+du 27 juillet 2016 (Etat le 1er janvier 2018)
 
 54603
 
 Maquettiste d’architecture CFC
 Architekturmodellbauerin EFZ/Architekturmodellbauer EFZ
-Costruttrice di plastici architettonici AFC/
-Costruttore di plastici architettonici AFC
+Costruttrice di plastici architettonici AFC/ Costruttore di plastici architettonici AFC
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
-en accord avec le Secrétariat d’Etat à l’économie,
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle
-(LFPr)1,
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle1,
 vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle
 (OFPr)2,
 vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes
 travailleurs (OLT 5)3,
-arrête:
+arrête:4
 
 Section 1
 
@@ -57,14 +54,15 @@ ils se distinguent par leur créativité, leur capacité de représentation spat
 et leur aptitude conceptuelle. Ils disposent d’un savoir technique, sont inté-
 
 RO 2016 4241
-*
-Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 1
 RS 412.10
 2
 RS 412.101
 3
 RS 822.115
+4
+Nouvelle teneur selon le ch. I 170 de l’O du SEFRI du 24 nov. 2017 concernant la mod.
+d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 
 1
 
@@ -135,15 +133,15 @@ création et réalisation de maquettes d’architecture:
 5. assurer la protection de l’environnement,
 6. entretenir les outils, les appareils et les machines.
 
-Formation professionnelle initiale Maquettiste d’architecture avec CFC.
-O du SEFRI
+Formation professionnelle initiale
+de maquettiste d’architecture avec CFC. O du SEFRI
 
 412.101.222.29
 
 Section 3
 Sécurité au travail, protection de la santé et protection
 de l’environnement
-Art. 5
+Art. 55
 1 Dès le début de la formation, les prestataires de la formation remettent et expli-
 
 quent aux personnes en formation les directives et les recommandations en matière
@@ -152,54 +150,21 @@ en particulier celles relatives à la communication des dangers (symboles de dan
 pictogrammes, signes d’interdiction) dans ces trois domaines.
 2 Les directives et les recommandations précitées font partie intégrante de la forma-
 
-tion dispensée dans tous les lieux de formation et sont prises en considération dans
-les procédures de qualification.
-3 Les personnes en formation acquièrent, sur tous les lieux de formation, des con-
+tion dispensée dans tous les lieux de formation et elles sont prises en considération
+dans les procédures de qualification.
+3 Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de
+formation, des connaissances en matière de développement durable, notamment en
+ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
+4 En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4,
 
-naissances en matière de développement durable, notamment en ce qui concerne
-l’équilibre entre les intérêts sociétaux, écologiques et économiques.
-4 En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en
+al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur
+niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+5 La dérogation visée à l’al. 4 présuppose que les personnes en formation soient
 
-formation, en fonction de leur niveau de connaissance, aux travaux suivants:
-a.
-
-les travaux qui les exposent à des agents chimiques dangereux pour la santé
-signalés par une phrase R conformément à l’ordonnance du 18 mai 2005 sur
-les produits chimiques4 ou par une phrase H conformément à la version
-énoncée à l’annexe 2, ch. 1, de l’ordonnance du 5 juin 2015 sur les produits
-chimiques5 du règlement (CE) no 1272/20086: R39/H370, R40/H351,
-R42/H334, R43/H317, R45/H350, R46/H340, R48/H372 et H373,
-R60/H360F et R61/H360D;
-
-b.
-
-les travaux qui s’effectuent avec des machines, des équipements et des outils
-présentant des risques d’accidents dont on peut supposer que les jeunes, du
-fait de leur conscience insuffisante des risques ou de leur manque d’expérience ou de formation, ne peuvent ni les identifier ni les prévenir.
-
-5 Cette dérogation, qui s’applique à une occupation selon l’al. 4, présuppose que les
-
-personnes en formation soient formées, encadrées et surveillées en fonction des
-risques élevés; ces dispositions particulières sont définies dans le plan de formation
-sous la forme d’objectifs évaluateurs en matière de sécurité au travail et de protection de la santé.
-
-4
-5
-6
-
-[RO 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103,
-2013 201 3041 ch. I 3, 2014 2073 annexe 11 ch. 1 3857. RO 2015 1903 art. 91].
-RS 813.11
-Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008
-relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges,
-modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement
-(CE) no 1907/2006.
-
-3
-
-412.101.222.29
-
-Formation professionnelle
+formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces
+dispositions particulières sont définies dans l’annexe du plan de formation à titre de
+mesures d’accompagnement en matière de sécurité au travail et de protection de la
+santé.
 
 Section 4
 Etendue de la formation dans les différents lieux de formation
@@ -211,7 +176,18 @@ dans d’autres lieux de formation comparables
 
 La formation à la pratique professionnelle en entreprise s’étend sur toute la durée de
 la formation professionnelle initiale, en moyenne à raison de 4 jours par semaine.
+
+5
+
+Nouvelle teneur selon le ch. II 170 de l’O du SEFRI du 24 nov. 2017 concernant la mod.
+d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+
+3
+
+412.101.222.29
 Art. 7
+
+Formation professionnelle
 
 Ecole professionnelle
 
@@ -221,6 +197,11 @@ obligatoire dispensé à l’école professionnelle comprend 1440
 périodes d’enseignement. Celles-ci sont réparties selon le tableau suivant:
 
 Enseignement
+
+a. Connaissances professionnelles
+– Planification des mandats et organisation du travail
+– Création et réalisation de maquettes
+d’architecture
 
 1re année
 
@@ -294,12 +275,6 @@ Total des périodes d’introduction
 
 1440
 
-a. Connaissances professionnelles
-– Planification des mandats et
-organisation du travail
-– Création et réalisation de maquettes
-d’architecture
-
 2 De légères divergences par rapport au nombre prescrit de périodes d’enseignement
 
 par année d’apprentissage au sein d’un domaine de compétences opérationnelles
@@ -308,7 +283,7 @@ du travail compétentes.
 3 L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du
 
 27 avril 2006 concernant les conditions minimales relatives à la culture générale
-dans la formation professionnelle initiale7.
+dans la formation professionnelle initiale6.
 4 La
 
 langue d’enseignement est en règle générale la langue nationale du lieu
@@ -326,18 +301,11 @@ Cours interentreprises
 1 Les cours interentreprises comprennent 29 jours de cours, à raison de 8 heures de
 
 cours par jour.
-7
+2 Les jours et les contenus sont répartis sur 5 cours comme suit:
+
+6
 
 4
-
-RS 412.101.241
-
-Formation professionnelle initiale Maquettiste d’architecture avec CFC.
-O du SEFRI
-
-412.101.222.29
-
-2 Les jours et les contenus sont répartis sur 5 cours comme suit:
 
 a.
 
@@ -352,10 +320,23 @@ b.
 
 le cours II (technique de moulage) a lieu durant la 2e année d’apprentissage,
 comprend 3 jours et porte sur les compétences opérationnelles ci-après:
-1. préparer et organiser le travail,
-2. utiliser et travailler des matériaux,
-3. assurer la sécurité au travail et la protection de la santé,
-4. assurer la protection de l’environnement;
+
+RS 412.101.241
+
+Formation professionnelle initiale
+de maquettiste d’architecture avec CFC. O du SEFRI
+
+1.
+2.
+3.
+4.
+
+412.101.222.29
+
+préparer et organiser le travail,
+utiliser et travailler des matériaux,
+assurer la sécurité au travail et la protection de la santé,
+assurer la protection de l’environnement;
 
 c.
 
@@ -394,13 +375,6 @@ Art. 9
 1 Un plan de formation, édicté par l’organisation du monde du travail compétente et
 
 approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
-
-5
-
-412.101.222.29
-
-Formation professionnelle
-
 2 Le plan de formation:
 
 a.
@@ -414,18 +388,16 @@ compétences opérationnelles,
 b.
 
 détaille les contenus de la formation initiale et les dispositions en matière de
-sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et
-acquises dans chaque lieu de formation.
+sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation.
+5
 
-3 Sont annexées au plan de formation:
+412.101.222.29
 
-a.
+Formation professionnelle
 
-la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources;
+3 Le plan de formation est assorti de la liste des instruments servant à promouvoir la
 
-b.
-
-les mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
+qualité de la formation professionnelle initiale avec indication des sources.7
 
 Section 6
 Exigences minimales posées aux formateurs et nombre maximal
@@ -462,14 +434,6 @@ Nombre maximal de personnes en formation dans l’entreprise
 1 Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux forma-
 
 teurs occupés chacun au moins à 60 % peuvent former une personne en formation.
-
-6
-
-Formation professionnelle initiale Maquettiste d’architecture avec CFC.
-O du SEFRI
-
-412.101.222.29
-
 2 Une personne supplémentaire peut être formée pour chaque professionnel occupé à
 
 100 % ou pour chaque groupe de deux professionnels occupés chacun au moins à
@@ -485,6 +449,18 @@ année de formation professionnelle initiale.
 
 formé depuis plusieurs années des personnes avec grand succès à dépasser le
 nombre maximal de personnes en formation.
+
+7
+
+6
+
+Nouvelle teneur selon le ch. III 40 de l’O du SEFRI du 24 nov. 2017 concernant la mod.
+d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+
+Formation professionnelle initiale
+de maquettiste d’architecture avec CFC. O du SEFRI
+
+412.101.222.29
 
 Section 7
 Dossier de formation, rapport de formation et dossiers des prestations
@@ -516,13 +492,7 @@ mention de ses conclusions dans le prochain rapport de formation.
 
 réussite de la personne en formation sont compromises, le formateur le signale par
 écrit aux parties contractantes et à l’autorité cantonale.
-
-7
-
-412.101.222.29
 Art. 14
-
-Formation professionnelle
 
 Dossier des prestations fournies à l’école professionnelle
 
@@ -530,17 +500,270 @@ Les écoles professionnelles documentent les prestations de la personne en forma
 relatives aux domaines de compétences opérationnelles enseignés et à la culture
 générale, et établissent un bulletin à son intention au terme de chaque semestre.
 
-Section 8
+Section 88
 
 Procédures de qualification
 
-Art. 15 à 208
+Art. 15
 
-Section 9
+Admission
+
+Est admise aux procédures de qualification la personne qui a suivi la formation
+professionnelle initiale:
+
+8
+
+a.
+
+conformément à la présente ordonnance;
+
+b.
+
+dans une institution de formation accréditée par le canton, ou
+
+Entre en vigueur le 1er janvier 2021.
+
+7
+
+412.101.222.29
+c.
+
+Formation professionnelle
+
+dans un cadre autre que celui d’une filière de formation réglementée et qui:
+1. a acquis l’expérience professionnelle nécessaire visée à l’art. 32 OFPr,
+2. a effectué 3 ans au minimum de cette expérience professionnelle dans
+le domaine d’activité des maquettistes d’architecture CFC, et
+3. démontre qu’elle satisfait aux exigences des procédures de qualification.
+
+Art. 16
+
+Objet
+
+Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
+Art. 17
+
+Etendue et organisation de la procédure de qualification
+avec examen final
+
+1 La procédure de qualification avec examen final porte sur les compétences opéra-
+
+tionnelles dans les domaines de qualification ci-après selon les modalités suivantes:
+a.
+
+travail pratique. Les autorités cantonales compétentes décident laquelle des
+deux formes doit prendre l’examen:
+1.
+
+2.
+
+8
+
+travail pratique prescrit (TPP) d’une durée de 32 heures. Ce domaine de
+qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même
+d’exécuter les tâches demandées dans les règles de l’art et en fonction
+des besoins et de la situation. Le dossier de formation et les documents
+relatifs aux cours interentreprises peuvent être utilisés comme aides. Ce
+domaine de qualification porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations suivantes:
+Point
+Domaine de compétences opérationnelles
+d’appréciation
+
+Pondération
+
+1
+2
+
+30 %
+70 %
+
+Planification des mandats et organisation du travail
+Création et réalisation de maquettes d’architecture
+
+travail pratique individuel (TPI) d’une durée de 40 à 120 heures. Ce
+domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à
+même d’exécuter les tâches demandées dans les règles de l’art et en
+fonction des besoins et de la situation. Le dossier de formation et les
+documents relatifs aux cours interentreprises peuvent être utilisés
+comme aides. Ce domaine de qualification porte sur les domaines de
+compétences opérationnelles ci-après assortis des pondérations suivantes:
+
+Formation professionnelle initiale
+de maquettiste d’architecture avec CFC. O du SEFRI
+
+b.
+
+c.
+
+412.101.222.29
+
+Point
+Domaine de compétences opérationnelles
+d’appréciation
+
+Pondération
+
+1
+2
+3
+4
+
+60 %
+10 %
+10 %
+20 %
+
+Exécution et résultat du travail
+Documentation
+Présentation
+Entretien professionnel
+
+connaissances professionnelles d’une durée de 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. Il
+porte, pour toutes les orientations, sur les domaines de compétences opérationnelles ci-après assortis des durées et des pondérations suivantes sous la
+forme d’examens écrits:
+Point
+Domaine de compétences opérationnelles
+d’appréciation
+
+Durée
+
+Pondération
+
+1
+2
+
+90 min.
+150 min.
+
+35 %
+65 %
+
+Planification des mandats et organisation du travail
+Création et réalisation de maquettes d’architecture
+
+culture générale. Ce domaine de qualification est régi par l’ordonnance du
+SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la
+culture générale dans la formation professionnelle initiale9.
+
+2 Dans chaque domaine de qualification, les prestations sont évaluées par au moins
+
+deux experts aux examens.
+Art. 18
+
+Conditions de réussite, calcul et pondération des notes
+
+1 La procédure de qualification avec examen final est réussie si:
+
+a.
+
+la note du domaine de qualification «travail pratique» est supérieure ou égale
+à 4, et que
+
+b.
+
+la note globale est supérieure ou égale à 4.
+
+2 La note globale correspond à la moyenne, arrondie à la première décimale, des
+
+notes pondérées des domaines de qualification de l’examen final et de la note
+d’expérience pondérée.
+3 La note de l’enseignement des connaissances professionnelles correspond à la
+
+moyenne, arrondie à une note entière ou à une demi-note, des 8 notes semestrielles.
+4 Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
+
+9
+
+a.
+
+travail pratique: 50 %;
+
+b.
+
+connaissances professionnelles: 15 %;
+
+c.
+
+culture générale: 20 %;
+
+d.
+
+note d’expérience: 15 %.
+
+RS 412.101.241
+
+9
+
+412.101.222.29
+Art. 19
+
+Formation professionnelle
+
+Répétitions
+
+1 La répétition de la procédure de qualification est régie par l’art. 33 OFPr.
+2 Si un domaine de qualification doit être répété, il doit l’être dans sa globalité.
+3 Pour les personnes qui répètent l’examen final et qui ne suivent plus l’enseigne-
+
+ment des connaissances professionnelles, l’ancienne note d’expérience est prise en
+compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances
+professionnelles pendant 2 semestres au minimum, seules les nouvelles notes sont
+prises en compte pour le calcul de la note d’expérience.
+Art. 20
+
+Cas particulier
+
+1 Pour les personnes qui ont suivi la formation préalable hors du cadre de la forma-
+
+tion professionnelle initiale réglementée et subi l’examen final régi par la présente
+ordonnance, il n’y a pas de note d’expérience.
+2 Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
+
+a.
+
+travail pratique: 50 %;
+
+b.
+
+connaissances professionnelles: 30 %;
+
+c.
+
+culture générale: 20 %.
+
+Section 910
 
 Certificat et titre
 
-Art. 219
+Art. 21
+1 La personne qui a réussi une procédure de qualification reçoit le certificat fédéral
+
+de capacité (CFC).
+2 Le CFC autorise ses titulaires à porter le titre légalement protégé de «maquettiste
+
+d’architecture CFC».
+3 Si le CFC a été obtenu par le biais de la procédure de qualification avec examen
+
+final, le bulletin de notes mentionne:
+
+10
+
+10
+
+a.
+
+la note globale;
+
+b.
+
+les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 20, al. 1, la note d’expérience.
+
+Entre en vigueur le 1er janvier 2021.
+
+Formation professionnelle initiale
+de maquettiste d’architecture avec CFC. O du SEFRI
+
+412.101.222.29
 
 Section 10
 
@@ -571,11 +794,6 @@ des cantons.
 3 La commission s’auto-constitue.
 4 La commission est chargée des tâches suivantes:
 
-8
-9
-
-8
-
 a.
 
 examiner régulièrement, au moins tous les 5 ans, l’ordonnance sur la formation professionnelle initiale et le plan de formation en fonction des développements économiques, technologiques, écologiques et didactiques; intégrer,
@@ -585,14 +803,6 @@ b.
 
 demander à l’organisation du monde du travail compétente de proposer au
 SEFRI des modifications de l’ordonnance, pour autant que les développements constatés requièrent une adaptation de cette dernière;
-
-En vigueur à partir du 1er janv. 2021.
-En vigueur à partir du 1er janv. 2021.
-
-Formation professionnelle initiale Maquettiste d’architecture avec CFC.
-O du SEFRI
-
-412.101.222.29
 
 c.
 
@@ -627,6 +837,13 @@ Verband Architekturmodellbau (VAM).
 
 compétentes, confier l’organisation des cours interentreprises à une autre institution,
 notamment si la qualité ou l’organisation de ces cours ne peut plus être assurée.
+
+11
+
+412.101.222.29
+
+Formation professionnelle
+
 3 Les cantons déterminent l’organisation et le déroulement des cours interentreprises
 
 avec l’organe responsable.
@@ -645,12 +862,12 @@ Abrogation d’autres actes et révocation d’une approbation
 a.
 
 le règlement du 17 janvier 1995 concernant l’apprentissage et l’examen de
-fin d’apprentissage de maquettiste d’architecture10;
+fin d’apprentissage de maquettiste d’architecture11;
 
 b.
 
 le programme d’enseignement professionnel du 17 janvier 1995 pour les
-maquettistes d’architecture11;
+maquettistes d’architecture12;
 
 2 L’approbation du règlement du 9 octobre 2001 concernant les cours d’introduction
 
@@ -665,18 +882,7 @@ avant le 1er janvier 2017 l’achèvent selon l’ancien droit.
 2 Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2022
 
 l’examen de fin d’apprentissage de maquettiste d’architecture verront leurs prestations appréciées selon l’ancien droit.
-10
-11
-
-FF 1995 III 433
-FF 1995 III 433
-
-9
-
-412.101.222.29
 Art. 26
-
-Formation professionnelle
 
 Entrée en vigueur
 
@@ -687,4 +893,10 @@ l’al. 2 étant réservées.
 
 (art. 15 à 21) entrent en vigueur le 1er janvier 2021.
 
-10
+11
+12
+
+12
+
+FF 1995 III 433
+FF 1995 III 433

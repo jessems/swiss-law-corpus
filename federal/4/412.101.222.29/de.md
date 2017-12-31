@@ -4,8 +4,8 @@ sr: "412.101.222.29"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/710"
 title: "Verordnung des SBFI vom 27. Juli 2016 über die berufliche Grundbildung Architekturmodellbauerin/Architekturmodellbauer mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/710/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-710-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/710/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-710-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des SBFI
 
 Architekturmodellbauerin/Architekturmodellbauer
 mit eidgenössischem Fähigkeitszeugnis (EFZ)
-vom 27. Juli 2016 (Stand am 1. Januar 2017)
+vom 27. Juli 2016 (Stand am 1. Januar 2018)
 
 54603
 
@@ -26,12 +26,11 @@ Costruttrice di plastici architettonici AFC /
 Costruttore di plastici architettonici AFC
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
-im Einvernehmen mit dem Staatssekretariat für Wirtschaft,
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021 (BBG),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021,
 auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20032 (BBV)
-und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung vom 28. September
-20073 (ArGV 5),
-verordnet:
+und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung
+vom 28. September 20073 (ArGV 5),
+verordnet:4
 
 1. Abschnitt: Gegenstand und Dauer
 Art. 1
@@ -57,6 +56,10 @@ SR 412.10
 SR 412.101
 3
 SR 822.115
+4
+Fassung gemäss Ziff. I 170 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
 1
 
@@ -125,7 +128,7 @@ Architekturmodellbauer mit EFZ. V des SBFI
 412.101.222.29
 
 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
-Art. 5
+Art. 55
 1 Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bil-
 
 dung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz
@@ -137,48 +140,15 @@ den Qualifikationsverfahren berücksichtigt.
 3 Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung,
 
 insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und
-wirtschaftlichen Interessen vermittelt.
-4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entspre-
+wirtschaftlichen Interessen, vermittelt.
+4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach
 
-chend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden:
-a.
-
-Arbeiten mit gesundheitsgefährdenden chemischen Agenzien (Substanzen),
-die mit einem der folgenden R-Sätze nach der Chemikalienverordnung vom
-18. Mai 20054 bzw. der folgenden H-Sätze nach der in Anhang 2 Ziffer 1 der
-Chemikalienverordnung vom 5. Juni 20155 genannten Fassung der Verordnung (EG) Nr. 1272/20086 versehen sind: R39/H370, R40/H351, R42/H334,
-R43/H317, R45/H350, R46/H340, R48/H372 und H373, R60/H360F und
-R61/H360D;
-
-b.
-
-Arbeiten mit Maschinen, Ausrüstungen oder Werkzeugen, die mit Unfallgefahren verbunden sind, von denen anzunehmen ist, dass Jugendliche sie
-wegen mangelnden Sicherheitsbewusstseins oder wegen mangelnder Erfahrung oder Ausbildung nicht erkennen oder nicht abwenden können.
-
+Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen
+werden.
 5 Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entspre-
 
 chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden;
-diese besonderen Vorkehrungen werden im Bildungsplan in Leistungszielen zur
-Arbeitssicherheit und zum Gesundheitsschutz festgelegt.
-
-4
-
-5
-6
-
-[AS 2005 2721, 2007 821, 2009 401 805 1135, 2010 5223, 2011 5227, 2012 6103, 2013
-201 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91]. Siehe heute: Chemikalienverordnung vom 5. Juni 2015 (SR 813.11).
-SR 813.11
-Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
-16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen
-und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und
-1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006.
-
-3
-
-412.101.222.29
-
-Berufsbildung
+diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 4. Abschnitt:
 Umfang der Bildung an den einzelnen Lernorten
@@ -197,14 +167,27 @@ Berufsfachschule
 1 Der obligatorische Unterricht an der Berufsfachschule umfasst 1440 Lektionen.
 
 Diese teilen sich gemäss nachfolgender Tabelle auf:
+
+5
+
+Fassung gemäss Ziff. II 170 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
+
+3
+
+412.101.222.29
+
+Berufsbildung
+
 Unterricht
+
+1. Lehrjahr 2. Lehrjahr 3. Lehrjahr 4. Lehrjahr
 
 a. Berufskenntnisse
 – Planen der Aufträge und Organisieren
 der Arbeiten
 – Entwerfen und Gestalten von Architekturmodellen
-
-1. Lehrjahr 2. Lehrjahr 3. Lehrjahr 4. Lehrjahr
 
 Total
 
@@ -277,7 +260,7 @@ möglich.
 3 Für
 
 den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom
-27. April 20067 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+27. April 20066 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 4 Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 5 Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weite-
@@ -285,23 +268,16 @@ den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom
 ren Landessprache oder in Englisch ist empfohlen.
 6 Die Kantone können andere Unterrichtssprachen zulassen.
 
-7
-
-4
-
-SR 412.101.241
-
-Berufliche Grundbildung Architekturmodellbauerin/
-Architekturmodellbauer mit EFZ. V des SBFI
-
 Art. 8
-
-412.101.222.29
 
 Überbetriebliche Kurse
 
 1 Die überbetrieblichen Kurse umfassen neunundzwanzig Tage zu acht Stunden.
 2 Die Tage und die Inhalte sind wie folgt auf fünf Kurse aufgeteilt:
+
+6
+
+4
 
 a.
 
@@ -320,6 +296,13 @@ und beinhaltet folgende Handlungskompetenzen:
 2. Werkstoffe verarbeiten und bearbeiten;
 3. Arbeitssicherheit und Gesundheitsschutz sicherstellen;
 4. Umweltschutz sicherstellen.
+
+SR 412.101.241
+
+Berufliche Grundbildung Architekturmodellbauerin/
+Architekturmodellbauer mit EFZ. V des SBFI
+
+412.101.222.29
 
 c.
 
@@ -350,12 +333,6 @@ beinhaltet folgende Handlungskompetenzen:
 
 Kurse mehr statt.
 
-5
-
-412.101.222.29
-
-Berufsbildung
-
 5. Abschnitt: Bildungsplan
 Art. 9
 1 Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der
@@ -375,16 +352,15 @@ b.
 Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt
 und gelernt werden.
 
-3 Dem Bildungsplan angefügt sind:
+5
 
-a.
+412.101.222.29
 
-das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen
-Grundbildung mit Angabe der Bezugsquelle;
+Berufsbildung
 
-b.
+3 Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der
 
-die begleitenden Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes.
+Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.7
 
 6. Abschnitt:
 Mindestanforderungen an die Berufsbildnerinnen und Berufsbildner
@@ -397,9 +373,6 @@ und Berufsbildner
 Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben
 a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine
 der folgenden Qualifikationen verfügt:
-
-6
-
 a.
 
 Architekturmodellbauerin EFZ oder Architekturmodellbauer EFZ mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
@@ -420,12 +393,7 @@ d.
 einschlägiger Abschluss einer Fachhochschule mit mindestens drei Jahren
 beruflicher Praxis im Lehrgebiet.
 
-Berufliche Grundbildung Architekturmodellbauerin/
-Architekturmodellbauer mit EFZ. V des SBFI
-
 Art. 11
-
-412.101.222.29
 
 Höchstzahl der Lernenden
 
@@ -445,6 +413,19 @@ lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der ber
 5 In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren
 
 Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
+
+7
+
+6
+
+Fassung gemäss Ziff. III 40 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
+
+Berufliche Grundbildung Architekturmodellbauerin/
+Architekturmodellbauer mit EFZ. V des SBFI
+
+412.101.222.29
 
 7. Abschnitt:
 Lerndokumentation, Bildungsbericht und Leistungsdokumentation
@@ -479,13 +460,6 @@ Sie halten die getroffenen Entscheide und Massnahmen schriftlich fest.
 3 Die Berufsbildnerin oder der Berufsbildner überprüft die Wirkung der vereinbarten
 
 Massnahmen nach der gesetzten Frist und hält den Befund im nächsten Bildungsbericht fest.
-
-7
-
-412.101.222.29
-
-Berufsbildung
-
 4 Werden die Ziele der vereinbarten Massnahmen nicht erreicht oder ist der Ausbil-
 
 dungserfolg gefährdet, teilt die Berufsbildnerin oder der Berufsbildner dies den
@@ -497,11 +471,262 @@ Leistungsdokumentation in der Berufsfachschule
 Die Berufsfachschulen dokumentieren die Leistungen der Lernenden in den unterrichteten Handlungskompetenzbereichen und in der Allgemeinbildung und stellen
 ihnen am Ende jedes Semesters ein Zeugnis aus.
 
-8. Abschnitt: Qualifikationsverfahren
-Art. 15–208
+8. Abschnitt:8 Qualifikationsverfahren
+Art. 15
 
-9. Abschnitt: Ausweise und Titel
-Art. 219
+Zulassung
+
+Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung
+absolviert hat:
+a.
+8
+
+nach den Bestimmungen dieser Verordnung;
+In Kraft ab 1. Jan. 2021.
+
+7
+
+412.101.222.29
+
+Berufsbildung
+
+b.
+
+in einer vom Kanton dafür anerkannten Bildungsinstitution; oder
+
+c.
+
+ausserhalb eines geregelten Bildungsganges und:
+1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
+2. von dieser beruflichen Erfahrung mindestens drei Jahre im Bereich der
+Architekturmodellbauerin EFZ oder des Architekturmodellbauers EFZ
+erworben hat, und
+3. glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
+
+Art. 16
+
+Gegenstand
+
+In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
+nach Artikel 4 erworben worden sind.
+Art. 17
+
+Umfang und Durchführung des Qualifikationsverfahrens
+mit Abschlussprüfung
+
+1 Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompe-
+
+tenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
+a.
+
+Praktische Arbeit. Die zuständige kantonale Behörde entscheidet, in welcher
+der folgenden beiden Prüfungsformen diese Arbeit erbracht werden muss:
+1. Als vorgegebene praktische Arbeit (VPA) im Umfang von 32 Stunden.
+Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die
+geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der
+überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden. Der
+Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche mit den nachstehenden Gewichtungen:
+
+2.
+
+8
+
+Position
+
+Handlungskompetenzbereiche
+
+Gewichtung
+
+1
+2
+
+Planen der Aufträge und Organisieren der Arbeiten
+Entwerfen und Gestalten von Architekturmodellen
+
+30 %
+70 %
+
+Als individuelle praktische Arbeit (IPA) im Umfang von 40–120 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen
+Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig
+ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
+Der
+Qualifikationsbereich
+beinhaltet
+alle
+Handlungskompetenzbereiche und umfasst die folgenden Positionen
+mit den nachstehenden Gewichtungen:
+
+Berufliche Grundbildung Architekturmodellbauerin/
+Architekturmodellbauer mit EFZ. V des SBFI
+
+b.
+
+c.
+
+412.101.222.29
+
+Position
+
+Handlungskompetenzbereiche
+
+Gewichtung
+
+1
+2
+3
+4
+
+Ausführung und Resultat der Arbeit
+Dokumentation
+Präsentation
+Fachgespräch
+
+60 %
+10 %
+10 %
+20 %
+
+Berufskenntnisse, im Umfang von vier Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Der Qualifikationsbereich Berufskenntnisse umfasst die folgenden Handlungskompetenzbereiche, die schriftlich im nachstehenden Umfang geprüft und wie folgt
+gewichtet werden:
+Position
+
+Handlungskompetenzbereiche
+
+Dauer
+
+Gewichtung
+
+1
+2
+
+Planen der Aufträge und Organisieren der Arbeiten
+Entwerfen und Gestalten von Architekturmodellen
+
+90 Min. 35 %
+150 Min. 65 %
+
+Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 20069 über die Mindestvorschriften für die
+Allgemeinbildung in der beruflichen Grundbildung.
+
+2 In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen
+
+oder -experten die Leistungen.
+Art. 18
+
+Bestehen, Notenberechnung, Notengewichtung
+
+1 Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
+
+a.
+
+der Qualifikationsbereich «praktische Arbeit» mindestens mit der Note 4
+bewertet wird; und
+
+b.
+
+die Gesamtnote mindestens 4 beträgt.
+
+2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der
+
+gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung und
+der gewichteten Erfahrungsnote.
+3 Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der
+
+Summe der acht Semesterzeugnisnoten für den Unterricht in den Berufskenntnissen.
+4 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
+
+tet:
+
+9
+
+a.
+
+praktische Arbeit: 50 %;
+
+b.
+
+Berufskenntnisse: 15 %;
+
+c.
+
+Allgemeinbildung: 20 %
+
+d.
+
+Erfahrungsnote 15 %.
+
+SR 412.101.241
+
+9
+
+412.101.222.29
+Art. 19
+
+Berufsbildung
+
+Wiederholungen
+
+1 Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
+2 Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit
+
+zu wiederholen.
+3 Wird die Abschlussprüfung ohne erneuten Besuch des Unterrichts in den Berufs-
+
+kenntnissen wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der
+Unterricht in den Berufskenntnissen während mindestens zwei Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+Art. 20
+
+Spezialfall
+
+1 Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen
+
+Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
+2 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
+
+tet:
+a.
+
+praktische Arbeit: 50 %;
+
+b.
+
+Berufskenntnisse: 30 %;
+
+c.
+
+Allgemeinbildung: 20 %.
+
+9. Abschnitt:10 Ausweise und Titel
+Art. 21
+1 Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenös-
+
+sische Fähigkeitszeugnis (EFZ).
+2 Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Architektur-
+
+modellbauerin EFZ» oder «Architekturmodellbauer EFZ» zu führen.
+3 Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
+
+erworben worden, so werden im Notenausweis aufgeführt:
+
+10
+
+10
+
+a.
+
+die Gesamtnote;
+
+b.
+
+die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter
+dem Vorbehalt von Artikel 20 Absatz 1, die Erfahrungsnote.
+
+In Kraft ab 1. Jan. 2021.
+
+Berufliche Grundbildung Architekturmodellbauerin/
+Architekturmodellbauer mit EFZ. V des SBFI
+
+412.101.222.29
 
 10. Abschnitt: Qualitätsentwicklung und Organisation
 Art. 22
@@ -532,20 +757,8 @@ Kantone.
 
 a.
 
-8
-9
-
-8
-
 Sie überprüft die Bildungsverordnung und den Bildungsplan laufend, mindestens aber alle fünf Jahre, auf wirtschaftliche, technologische, ökologische
 und didaktische Entwicklungen; dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
-Treten am 1. Jan. 2021 in Kraft.
-Tritt am 1. Jan. 2021 in Kraft.
-
-Berufliche Grundbildung Architekturmodellbauerin/
-Architekturmodellbauer mit EFZ. V des SBFI
-
-412.101.222.29
 
 b.
 
@@ -582,6 +795,12 @@ der Verband Architekturmodellbau (VAM).
 
 kung der zuständigen Organisationen der Arbeitswelt einer anderen Trägerschaft
 übertragen, namentlich wenn die Qualität oder die Durchführung der überbetrieblichen Kurse nicht mehr gewährleistet ist.
+11
+
+412.101.222.29
+
+Berufsbildung
+
 3 Die Kantone regeln mit der Trägerschaft die Organisation und Durchführung der
 
 überbetrieblichen Kurse.
@@ -596,26 +815,15 @@ Aufhebung anderer Erlasse und Widerruf einer Genehmigung
 
 a.
 
-das Reglement vom 17. Januar 199510 über die Ausbildung und die Lehrabschlussprüfung der Architekturmodellbauerin oder des Architekturmodellbauers;
+das Reglement vom 17. Januar 199511 über die Ausbildung und die Lehrabschlussprüfung der Architekturmodellbauerin oder des Architekturmodellbauers;
 
 b.
 
-der Lehrplan vom 17. Januar 199511 für den beruflichen Unterricht der Architekturmodellbauerin oder des Architekturmodellbauers.
+der Lehrplan vom 17. Januar 199512 für den beruflichen Unterricht der Architekturmodellbauerin oder des Architekturmodellbauers.
 
 2 Die Genehmigung des Reglements vom 9. Oktober 2001 über die Einführungskurse für Architekturmodellbauer-Lehrlinge wird widerrufen.
 
-10
-11
-
-BBl 1995 III 441
-BBl 1995 III 441
-
-9
-
-412.101.222.29
 Art. 25
-
-Berufsbildung
 
 Übergangsbestimmungen
 
@@ -635,4 +843,10 @@ Inkrafttreten
 2 Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 15–21)
 treten am 1. Januar 2021 in Kraft.
 
-10
+11
+12
+
+12
+
+BBl 1995 III 441
+BBl 1995 III 441
