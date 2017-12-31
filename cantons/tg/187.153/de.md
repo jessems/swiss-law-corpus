@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.153"
 title: "Verordnung des Evangelischen Kirchenrates des Kantons Thurgau zum kirchlichen Stimm- und Wahlrecht"
 lang: "de"
-version: "2015-10-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.153/versions/2933/show_as_json"
+version: "2018-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.153/versions/2935/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18487"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Evangelischen Kirchenrates des Kantons Thurgau zum kirchlichen Stimm- und Wahlrecht
 
-vom 20.08.2003 (Stand 01.10.2015)
+vom 20.08.2003 (Stand 01.01.2018)
 
 Erlassen vom Kirchenrat gestützt auf § 5 Abs. 2 der Verfassung der Evangelischen Landeskirche des Kantons Thurgau[^1].
 
@@ -29,9 +29,9 @@ Erlassen vom Kirchenrat gestützt auf § 5 Abs. 2 der Verfassung der Evangelisch
 
 <sup>1</sup> Das Stimm- und Wahlrecht in Angelegenheiten der Landeskirche und der Kirchgemeinde steht den Mitgliedern der Evangelischen Landeskirche zu, die das 16. Altersjahr vollendet haben und die nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden. \*
 
-<sup>2</sup> Ausländische Mitglieder der Landeskirche erhalten das Stimm- und Wahlrecht mit der Niederlassungsbewilligung automatisch.
+<sup>2</sup> Ausländische Mitglieder der Landeskirche mit melderechtlichem Wohnsitz im Kanton, die über eine ausländer- oder freizügigkeitsrechtliche Aufenthalts- oder Niederlassungsbewilligung in der Schweiz verfügen, erhalten das Stimm- und Wahlrecht mit ihrer Anmeldung auf dem Einwohneramt der zuständigen Politischen Gemeinde. \*
 
-<sup>3</sup> Ausländische Mitglieder der Landeskirche ohne Niederlassungsbewilligung aber mit zivilrechtlichem Wohnsitz im Kanton können durch eine persönliche Erklärung bei der Kirchenvorsteherschaft die Eintragung ins Stimmregister verlangen.
+<sup>3</sup> … \*
 
 ###### § 3 Wohnsitzpflicht
 
@@ -73,7 +73,7 @@ Erlassen vom Kirchenrat gestützt auf § 5 Abs. 2 der Verfassung der Evangelisch
 
 ###### § 8 Stimmregister
 
-<sup>1</sup> Die Kirchenvorsteherschaft ist für die Führung des Stimmregisters verantwortlich. Gemäss § 7 Absatz 2 des kantonalen Gesetzes über das Stimm- und Wahlrecht vom 12. Februar 2014[^5] kann die politische Gemeinde die Führung der Stimmregister übernehmen. \*
+<sup>1</sup> Die Kirchenvorsteherschaft ist für die Führung des Stimmregisters verantwortlich. Gemäss § 7 Abs. 2 des kantonalen Gesetzes über das Stimm- und Wahlrecht vom 12. Februar 2014[^5] kann die politische Gemeinde die Führung der Stimmregister übernehmen. \*
 
 ###### § 9 Stimmrechts-Ausweis
 
@@ -170,6 +170,14 @@ Erlassen vom Kirchenrat gestützt auf § 5 Abs. 2 der Verfassung der Evangelisch
 ###### § 22 Wahlen
 
 <sup>1</sup> Die Wahlen der Kirchenvorsteherschaft und ihres Präsidenten oder ihrer Präsidentin, der Gemeindepfarrer oder Gemeindepfarrerinnen, der ordinierten Diakone oder Diakoninnen, des Pflegers oder der Pflegerin und der Abgeordneten in die Synode sind geheim durchzuführen. Die übrigen Wahlen erfolgen offen, wenn nicht das Organisationsreglement der Kirchgemeinde die geheime Wahl vorsieht oder mindestens ein Viertel der Stimmenden einem Antrag auf geheime Wahl zustimmt. Über diesen Antrag darf nicht diskutiert werden.
+
+###### § 22a \* Besondere Bestimmungen für die Wahlen der Gemeindepfarrer oder Gemeindepfarrerinnen und der ordinierten Diakone
+
+<sup>1</sup> Massgebend für die Wahlen der Gemeindepfarrer oder Gemeindepfarrerinnen und der ordinierten Diakone und Diakoninnen ist das absolute Mehr.
+
+<sup>2</sup> Zur Ermittlung des absoluten Mehrs werden die leeren Stimmen nicht ausgeschieden.
+
+<sup>3</sup> Ein zweiter Wahlgang findet nicht statt.
 
 ###### § 23 Annahme der Wahl
 
@@ -316,9 +324,12 @@ Erlassen vom Kirchenrat gestützt auf § 5 Abs. 2 der Verfassung der Evangelisch
 | Erlass | 20.08.2003 | 20.08.2003 | Erstfassung | 34/2003 |
 | § 1 Abs. 1 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
 | § 2 Abs. 1 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
+| § 2 Abs. 2 | 16.08.2017 | 01.01.2018 | geändert | 37/2017 |
+| § 2 Abs. 3 | 16.08.2017 | 01.01.2018 | aufgehoben | 37/2017 |
 | § 8 Abs. 1 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
 | § 9 Abs. 2 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
 | § 10 Abs. 1 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
+| § 22a | 16.08.2017 | 01.01.2018 | eingefügt | 37/2017 |
 | § 23 Abs. 1 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
 | § 23 Abs. 2 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
 | § 24 Abs. 1 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
@@ -327,9 +338,9 @@ Erlassen vom Kirchenrat gestützt auf § 5 Abs. 2 der Verfassung der Evangelisch
 | § 44 Abs. 2 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
 
 [^1]: RB 187.11
-[^2]: 161.1
-[^3]: 161.11
-[^4]: 131.1
-[^5]: 161.1
-[^6]: 161.11
-[^7]: 161.1
+[^2]: RB 161.1
+[^3]: RB 161.11
+[^4]: RB 131.1
+[^5]: RB 161.1
+[^6]: RB 161.11
+[^7]: RB 161.1
