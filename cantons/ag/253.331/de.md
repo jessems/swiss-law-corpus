@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.331"
 title: "Verordnung über die Organisation der Justizvollzugsanstalt Lenzburg"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/567/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/568/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/124"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Organisation der Justizvollzugsanstalt Lenzburg *
-Vom 21. Januar 2004 (Stand 1. März 2017)
+Vom 21. Januar 2004 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 16 Abs. 2 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010 1) und § 50 Abs. 2 des Gesetzes über die
@@ -29,10 +29,10 @@ Der Kanton Aargau betreibt in Lenzburg die geschlossene Justizvollzugsanstalt.
 Sie besteht aus einer Strafanstalt für männliche Erwachsene und einem Zentralgefängnis für verschiedene Vollzugsformen gegenüber Frauen, Männern und Jugendlichen. *
 2
 In der Strafanstalt werden vollzogen: *
-a) * Freiheitsstrafen und stationäre Massnahmen;
+a) * Freiheitsstrafen, stationäre Massnahmen und Verwahrungen;
 b)
 ambulante Massnahmen während des Vollzugs einer Freiheitsstrafe;
-c) * vorzeitiger Sanktionsantritt;
+c) * vorzeitiger Sanktionsvollzug;
 d) * Untersuchungs- und Sicherheitshaft;
 e) * …
 f)
@@ -171,8 +171,7 @@ oder seinem Zuständigkeitsbereich betrifft.
 4. Chefin oder Chef Sicherheitsdienst *
 1
 Die Chefin oder der Chef Sicherheitsdienst *
-a) * leitet das für die Bewachung und Betreuung zuständige Vollzugspersonal in
-der Strafanstalt;
+a) * leitet das für die Bewachung und Betreuung zuständige Personal in der Strafanstalt;
 b) * sorgt zusammen mit der Leiterin oder dem Leiter Vollzug und der Leiterin
 oder dem Leiter Zentralgefängnis für die Gewährleistung der Anstaltssicherheit;
 c) * beaufsichtigt den Vollzug im Sicherheitstrakt der Strafanstalt und in der Abteilung für erhöhte Sicherheit im Zentralgefängnis;
@@ -184,9 +183,7 @@ oder seinem Zuständigkeitsbereich betrifft.
 § 7a * 4bis. Leiterin oder Leiter Zentralgefängnis
 1
 Die Leiterin oder der Leiter Zentralgefängnis
-a)
-führt das für die Bewachung und Betreuung zuständige Vollzugspersonal im
-Zentralgefängnis;
+a) * führt das für die Bewachung und Betreuung zuständige Personal im Zentralgefängnis;
 b)
 gewährleistet zusammen mit der Chefin oder dem Chef Sicherheitsdienst die
 Sicherheit im Zentralgefängnis;
@@ -203,7 +200,6 @@ Direktorin oder dem Direktor zum Entscheid vor;
 253.331
 e)
 f)
-
 g)
 
 entscheidet selbständig über erzieherische Massnahmen;
@@ -231,6 +227,7 @@ Bei Bedarf können weitere von der Direktorin oder dem Direktor bestimmte Mitarb
 Die übrigen Angestellten erfüllen die Aufgaben und Funktionen gemäss ihrer Stellenbeschreibung, allenfalls ergänzt mit einem Pflichtenheft. *
 § 10
 7. Gemeinsame Bestimmungen
+1
 Die Angestellten leisten ihre Arbeit gemäss den internen Vorschriften und dem
 Leitbild der Anstalt.
 2
@@ -245,7 +242,6 @@ Zur Aufrechterhaltung der Ordnung und Sicherheit, insbesondere zum Schutz Dritte
 geregelt. *
 5
 Die Angestellten haben über die Gefangenen und den Anstaltsbetrieb Verschwiegenheit zu wahren (Art. 320 StGB 1)).
-1
 
 1)
 
@@ -278,12 +274,40 @@ e)
 die Behandlung der Beschwerden von Gefangenen.
 
 4. Disziplinarwesen
-§ 12
-1. Zuständigkeiten und Sanktionen
+§ 11a * 1. Tatbestände
+Als schuldhafte Pflichtverletzungen, die eine Disziplinierung zur Folge haben,
+gelten insbesondere:
+a)
+Gewalt, Drohung oder Beschimpfung gegen das Personal, Mitgefangene oder
+andere Personen;
+b)
+Entweichung, Flucht oder Versuche dazu;
+c)
+Schmuggel und Besitz verbotener Gegenstände;
+d)
+Alkohol- und Drogentatbestände, wobei die Verweigerung von Blut- und
+Urinproben und Atemlufttests einem Verstoss gleichgesetzt ist;
+e)
+Beschädigung und Aneignung von fremdem Eigentum;
+f)
+Ungehorsam gegen Anordnungen des Personals.
 1
-Die Disziplinarbefugnis gegenüber Gefangenen steht der Direktorin oder dem Direktor zu. In deren oder dessen Abwesenheit übernimmt die Leiterin oder der Leiter
-Vollzug diese Aufgabe. *
+
+§ 12
+2. Zuständigkeiten und Sanktionen *
+1
+Die Disziplinarbefugnis gegenüber Gefangenen steht der Direktorin oder dem Direktor sowie deren oder dessen Stellvertretung zu. *
+
+1)
+
+6
+
+Gesetz über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000
+(SAR 165.100)
+
+253.331
 2
+
 Der Direktorin oder dem Direktor stehen folgende Disziplinarsanktionen zur Verfügung: *
 a)
 mündlicher oder schriftlicher Verweis;
@@ -299,30 +323,26 @@ Aus Sicherheitsgründen und bei Verdunklungsgefahr kann vor Erlass der Disziplin
 Mehrere disziplinarische Sanktionen können gleichzeitig verfügt werden.
 5
 Die strafrechtliche Ahndung eines Disziplinarverstosses bleibt vorbehalten.
-1)
-
 6
-
-Gesetz über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000
-(SAR 165.100)
-
-253.331
+Die Direktorin oder der Direktor kann die Disziplinarbefugnis in einem Reglement
+an weitere Mitarbeitende delegieren. Von der Delegation ausgenommen ist die Verfügung von Arrest oder Sicherungsmassnahmen. *
 § 13
-2. Verfahren und Rechtsmittel
+3. Verfahren und Rechtsmittel *
+1
 Die Gefangenen können innert drei Tagen seit Eröffnung der Disziplinarverfügung
-schriftlich und begründet Beschwerde beim Departement Volkswirtschaft und Inneres erheben. Die Frist ist gewahrt, wenn die Beschwerde innert drei Tagen dem
-Vollzugspersonal übergeben wird. *
+schriftlich und begründet Beschwerde beim Amt für Justizvollzug erheben. Die Frist
+ist gewahrt, wenn die Beschwerde innert drei Tagen dem Personal übergeben wird. *
 2
-Die Direktorin oder der Direktor überweist dem Departement Volkswirtschaft und
-Inneres Beschwerden der Gefangenen gegen Disziplinarverfügungen umgehend
-zusammen mit einer Stellungnahme. *
+Die Direktorin oder der Direktor überweist dem Amt für Justizvollzug Beschwerden der Gefangenen gegen Disziplinarverfügungen umgehend zusammen mit einer
+Stellungnahme. *
 3
-Bei Gutheissung der Beschwerde kann das Departement Volkswirtschaft und Inneres eine andere Disziplinarsanktion gemäss § 12 Abs. 2 anordnen. *
+Bei Gutheissung der Beschwerde kann das Amt für Justizvollzug eine andere Disziplinarsanktion gemäss § 12 Abs. 2 anordnen. *
 4
-Beschwerdeentscheide des Departements Volkswirtschaft und Inneres in Disziplinarsachen können innert 30 Tagen seit Eröffnung mit Verwaltungsgerichtsbeschwerde angefochten werden. *
+Beschwerdeentscheide des Amts für Justizvollzug in Disziplinarsachen können
+innert 30 Tagen seit Eröffnung mit Verwaltungsgerichtsbeschwerde angefochten
+werden. *
 5
 Im Übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes 1).
-1
 
 5. Rechtsschutz
 § 14
@@ -330,10 +350,19 @@ Im Übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes 1).
 1
 Gegen Anordnungen und Verfügungen von Angestellten können die Gefangenen
 Beschwerde bei der Direktorin oder dem Direktor erheben. *
+
+1)
+
+SAR 271.200
+
+7
+
+253.331
 2
+
 Gegen Verfügungen und Beschwerdeentscheide der Direktorin oder des Direktors
-kann beim Departement Volkswirtschaft und Inneres Beschwerde erhoben werden.
-Dessen Entscheide können mit Verwaltungsgerichtsbeschwerde angefochten werden. *
+kann beim Amt für Justizvollzug Beschwerde erhoben werden. Dessen Entscheide
+können mit Verwaltungsgerichtsbeschwerde angefochten werden. *
 3
 Es gelten die Vorschriften des Verwaltungsrechtspflegegesetzes. Vorbehalten bleiben die abweichenden Bestimmungen im Disziplinarwesen.
 § 15
@@ -347,22 +376,15 @@ Der Rechtsschutz der Angestellten richtet sich nach den Bestimmungen des Persona
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt mit Ausnahme von § 11 am 1. März 2004 in Kraft. § 11 tritt am 1. April 2005 in Kraft.
 1
 
-1)
-
-SAR 271.200
-
-7
-
-253.331
 § 17
 2. Aufhebung und Weitergeltung bisherigen Rechts
+1
 Mit Inkrafttreten dieser Verordnung werden die §§ 1, 2, 3 lit. b und c sowie 7–14
 des Dekrets über die Organisation der Strafanstalt Lenzburg vom 27. Oktober
 1959 1) aufgehoben.
 2
 Die §§ 1a, 3 lit. a, 4–6 und 16 des Dekrets über die Organisation der Strafanstalt
-Lenzburg vom 27. Oktober 1959 1) werden per 1. April 2005 aufgehoben.
-1
+Lenzburg vom 27. Oktober 1959 2) werden per 1. April 2005 aufgehoben.
 
 Aarau, 21. Januar 2004
 
@@ -373,9 +395,11 @@ Staatsschreiber
 PFIRTER
 
 1)
+2)
 
 8
 
+AGS Bd. 4 S. 771; 2001 S. 97 (SAR 253.330)
 AGS Bd. 4 S. 771; 2001 S. 97 (SAR 253.330)
 
 253.331
@@ -709,6 +733,20 @@ Beschluss
 23.06.2010
 23.06.2010
 21.12.2016
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
+25.10.2017
 
 10
 
@@ -717,14 +755,56 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.03.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 § 13 Abs. 3
 § 14 Abs. 1
 § 14 Abs. 2
 § 9 Abs. 1
+§ 1 Abs. 2, lit. a)
+§ 1 Abs. 2, lit. c)
+§ 7 Abs. 1, lit. a)
+§ 7a Abs. 1, lit. a)
+§ 11a
+§ 12
+§ 12 Abs. 1
+§ 12 Abs. 6
+§ 13
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 13 Abs. 3
+§ 13 Abs. 4
+§ 14 Abs. 2
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -735,6 +815,20 @@ AGS 2010/5-12
 AGS 2010/5-12
 AGS 2010/5-12
 AGS 2017/1-10
+AGS 2017/9-21
+AGS 2017/9-21
+AGS 2017/9-21
+AGS 2017/9-21
+AGS 2017/9-21
+AGS 2017/9-21
+AGS 2017/9-21
+AGS 2017/9-21
+AGS 2017/9-21
+AGS 2017/9-21
+AGS 2017/9-21
+AGS 2017/9-21
+AGS 2017/9-21
+AGS 2017/9-21
 
 253.331
 
@@ -746,6 +840,8 @@ Ingress
 § 1 Abs. 1
 § 1 Abs. 2
 § 1 Abs. 2, lit. a)
+§ 1 Abs. 2, lit. a)
+§ 1 Abs. 2, lit. c)
 § 1 Abs. 2, lit. c)
 § 1 Abs. 2, lit. d)
 § 1 Abs. 2, lit. e)
@@ -775,10 +871,12 @@ Ingress
 §7
 § 7 Abs. 1
 § 7 Abs. 1, lit. a)
+§ 7 Abs. 1, lit. a)
 § 7 Abs. 1, lit. b)
 § 7 Abs. 1, lit. c)
 § 7 Abs. 1, lit. e)
 § 7a
+§ 7a Abs. 1, lit. a)
 § 8 Abs. 1
 § 8 Abs. 2
 § 8 Abs. 3
@@ -790,18 +888,14 @@ Ingress
 § 11 Abs. 2, lit. b)
 § 11 Abs. 2, lit. c)
 § 11 Abs. 2, lit. d)
+§ 11a
+§ 12
+§ 12 Abs. 1
 § 12 Abs. 1
 § 12 Abs. 2
 § 12 Abs. 2, lit. b)
 § 12 Abs. 2, lit. c)
 § 12 Abs. 2, lit. d)
-§ 12 Abs. 2, lit. e)
-§ 12 Abs. 2, lit. f)
-§ 13 Abs. 1
-§ 13 Abs. 2
-§ 13 Abs. 2
-§ 13 Abs. 3
-§ 13 Abs. 3
 
 Beschluss
 23.06.2010
@@ -810,7 +904,9 @@ Beschluss
 23.06.2010
 23.06.2010
 23.06.2010
+25.10.2017
 23.06.2010
+25.10.2017
 23.06.2010
 23.06.2010
 23.06.2010
@@ -839,10 +935,12 @@ Beschluss
 23.06.2010
 23.06.2010
 23.06.2010
+25.10.2017
 23.06.2010
 23.06.2010
 23.06.2010
 23.06.2010
+25.10.2017
 23.06.2010
 23.06.2010
 23.06.2010
@@ -854,17 +952,13 @@ Beschluss
 23.06.2010
 23.06.2010
 29.06.2005
+25.10.2017
+25.10.2017
+23.06.2010
+25.10.2017
 23.06.2010
 23.06.2010
 23.06.2010
-23.06.2010
-23.06.2010
-23.06.2010
-23.06.2010
-10.08.2005
-10.08.2005
-23.06.2010
-10.08.2005
 23.06.2010
 
 Inkrafttreten
@@ -874,7 +968,9 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2018
 01.01.2011
+01.01.2018
 01.01.2011
 01.01.2011
 01.01.2011
@@ -903,10 +999,12 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2018
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2018
 01.01.2011
 01.01.2011
 01.01.2011
@@ -918,20 +1016,18 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.09.2005
+01.01.2018
+01.01.2018
+01.01.2011
+01.01.2018
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.09.2005
-01.09.2005
-01.01.2011
-01.09.2005
 01.01.2011
 
 Änderung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -970,12 +1066,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -989,6 +1081,8 @@ geändert
 geändert
 geändert
 eingefügt
+Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -1002,7 +1096,9 @@ AGS 2010/5-12
 AGS 2010/5-12
 AGS 2010/5-12
 AGS 2010/5-12
+AGS 2017/9-21
 AGS 2010/5-12
+AGS 2017/9-21
 AGS 2010/5-12
 AGS 2010/5-12
 AGS 2010/5-12
@@ -1031,10 +1127,12 @@ AGS 2010/5-12
 AGS 2010/5-12
 AGS 2010/5-12
 AGS 2010/5-12
+AGS 2017/9-21
 AGS 2010/5-12
 AGS 2010/5-12
 AGS 2010/5-12
 AGS 2010/5-12
+AGS 2017/9-21
 AGS 2010/5-12
 AGS 2010/5-12
 AGS 2010/5-12
@@ -1046,50 +1144,116 @@ AGS 2005 S. 367
 AGS 2010/5-12
 AGS 2010/5-12
 AGS 2005 S. 334
+AGS 2017/9-21
+AGS 2017/9-21
+AGS 2010/5-12
+AGS 2017/9-21
 AGS 2010/5-12
 AGS 2010/5-12
 AGS 2010/5-12
-AGS 2010/5-12
-AGS 2010/5-12
-AGS 2010/5-12
-AGS 2010/5-12
-AGS 2005 S. 368
-AGS 2005 S. 368
-AGS 2010/5-12
-AGS 2005 S. 368
 AGS 2010/5-12
 
 11
 
 253.331
 Element
+§ 12 Abs. 2, lit. e)
+§ 12 Abs. 2, lit. f)
+§ 12 Abs. 6
+§ 13
+§ 13 Abs. 1
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 13 Abs. 2
+§ 13 Abs. 2
+§ 13 Abs. 3
+§ 13 Abs. 3
+§ 13 Abs. 3
+§ 13 Abs. 4
 § 13 Abs. 4
 § 14 Abs. 1
+§ 14 Abs. 2
 § 14 Abs. 2
 § 14 Abs. 2
 
 12
 
 Beschluss
+23.06.2010
+23.06.2010
+25.10.2017
+25.10.2017
+10.08.2005
+25.10.2017
+10.08.2005
+23.06.2010
+25.10.2017
+10.08.2005
+23.06.2010
+25.10.2017
 21.05.2008
+25.10.2017
 23.06.2010
 21.05.2008
 23.06.2010
+25.10.2017
 
 Inkrafttreten
+01.01.2011
+01.01.2011
+01.01.2018
+01.01.2018
+01.09.2005
+01.01.2018
+01.09.2005
+01.01.2011
+01.01.2018
+01.09.2005
+01.01.2011
+01.01.2018
 01.01.2009
+01.01.2018
 01.01.2011
 01.01.2009
 01.01.2011
+01.01.2018
 
 Änderung
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
 geändert
 
 AGS Fundstelle
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2017/9-21
+AGS 2017/9-21
+AGS 2005 S. 368
+AGS 2017/9-21
+AGS 2005 S. 368
+AGS 2010/5-12
+AGS 2017/9-21
+AGS 2005 S. 368
+AGS 2010/5-12
+AGS 2017/9-21
 AGS 2008 S. 454
+AGS 2017/9-21
 AGS 2010/5-12
 AGS 2008 S. 454
 AGS 2010/5-12
+AGS 2017/9-21
