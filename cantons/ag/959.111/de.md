@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "959.111"
 title: "Verordnung über Lotterien und gewerbsmässige Wetten"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/959.111/versions/2200/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/959.111/versions/2539/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1130"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über Lotterien und gewerbsmässige Wetten \*
 
 (Lotterieverordnung)
 
-Vom 27.09.1976 (Stand 01.01.2016)
+Vom 27.09.1976 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf das Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen Wetten[^1] und § 18 des Einführungsgesetzes vom 27. Dezember 1911 zum Schweizerischen Obligationenrecht[^2],
+gestützt auf das Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923[^1] und § 1b Abs. 2 des Gesetzes über Lotterien und Glücksspiele vom 8. Mai 1838[^2], \*
 
 beschliesst:
 
@@ -323,6 +323,7 @@ Bd. 9 S. 330
 | 29.08.2012 | 01.01.2013 | § 10 Abs. 2 | geändert | 2012/6-12 |
 | 29.08.2012 | 01.01.2013 | § 21 Abs. 1 | geändert | 2012/6-12 |
 | 09.12.2015 | 01.01.2016 | § 6 Abs. 1 | geändert | 2015/6-37 |
+| 27.09.2017 | 01.01.2018 | Ingress | geändert | 2017/9-15 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -330,6 +331,7 @@ Bd. 9 S. 330
 |---|---|---|---|---|
 | Erlass | 27.09.1976 | 01.11.1976 | Erstfassung | Bd. 9 S. 330 |
 | Erlasstitel | 26.03.2008 | 23.06.2008 | geändert | 2008 S. 114 |
+| Ingress | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
 | § 1 Abs. 3 | 26.03.2008 | 23.06.2008 | eingefügt | 2008 S. 114 |
 | § 4 | 29.08.2012 | 01.01.2013 | Titel geändert | 2012/6-12 |
 | § 4 Abs. 1 | 29.08.2012 | 01.01.2013 | geändert | 2012/6-12 |
@@ -372,7 +374,7 @@ Bd. 9 S. 330
 | § 33 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 459 |
 
 [^1]: SR 935.51
-[^2]: SAR 210.200
+[^2]: SAR 959.100
 [^3]: SR 935.51
 [^4]: Heute: Dekret über die durch den Staat zu beziehenden Gebühren vom 23. November 1977 (SAR 661.110).
 [^5]: SR 935.51
