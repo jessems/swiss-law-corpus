@@ -1,641 +1,100 @@
 ---
 jurisdiction: "BL"
 number: "761.11"
-title: "Verordnung über den Feuerschutz"
+title: "Verordnung über die Prävention vor Schäden durch Brand- und gravitative Naturgefahren"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/15271/de"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/761.11/versions/1899/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3605"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 761.11
 
-Verordnung
-über den Feuerschutz
-Vom 9. Dezember 1997 (Stand 1. Januar 2015)
+Verordnung<br>über die Prävention vor Schäden durch Brand- und gravitative Naturgefahren
+
+(Brand- und Naturgefahrenpräventionsverordnung, BNPV)
+
+Vom 29.08.2017 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf das Gesetz vom 12. Januar 19811) über den Feuerschutz (FeuG),
+
+gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
+
 beschliesst:
 
-1 Allgemeines
-§ 1
-Sorgfaltspflichten
-1
-Es sind insbesondere folgende allgemeine Sorgfaltspflichten (§ 4 FeuG) zu
-beachten:
-a.
-Brennstoffe und andere brennbare Materialien dürfen nicht zu nahe an
-Feuerstellen und anderen Einrichtungen, an denen sie sich entzünden
-können, gelagert werden.
-b.
-Mit feuergefährlichen Stoffen und Waren darf in der Nähe von offenem
-Feuer, Feuerungsanlagen, elektrischen Strahlern und funkenerzeugenden
-Einrichtungen nicht umgegangen werden.
-c.
-In Kellern, Estrichen, Scheunen, Ställen und an anderen Orten, wo leichtbrennbare Materialien und Gegenstände angehäuft sind, darf weder geraucht noch mit ungeschützten Flammen umgegangen werden.
-d.
-Feuerarbeiten, wie Schweissen oder Löten, dürfen nur unter Wahrung der
-erforderlichen Sicherheitsvorkehrungen ausgeführt werden.
-e.
-Öle, Fette, Bitumen und dergleichen dürfen nicht unbeaufsichtigt erhitzt
-werden.
-f.
-Ein Feuer darf weder mit einer feuergefährlichen Flüssigkeit entfacht noch
-übergossen werden. Mit derartigen Flüssigkeiten getränkte Stoffe dürfen
-nur in dazu bestimmten Feuerungsanlagen verbrannt werden.
-g.
-Es ist nicht gestattet, Bodenwichse, Schuhwichse, Paraffin oder ähnliche
-leicht entzündliche Stoffe direkt auf offenem Feuer oder Kochstellen zu
-erwärmen. Hiezu ist das Wasserbad zu benützen.
-
-1) SGS 761, GS 27.704
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1038
-
-2
-
-761.11
-
-h.
-
-Warme Asche und Rauchzeugabfall dürfen nur in nichtbrennbaren und
-geschlossenen Behältern auf nichtbrennbarer Unterlage aufbewahrt werden.
-Mit leicht entzündlichen Flüssigkeiten getränkte Putzlappen und Putzfäden sind in nichtbrennbaren und geschlossenen Behältern auf nichtbrennbarer Unterlage zu versorgen.
-Feuerwerk darf nur so abgebrannt werden, dass für Personen und Sachen keine Gefährdung entsteht.
-Feuerzeuge, Streichhölzer, Feuerwerkskörper und dergleichen dürfen nur
-so aufbewahrt werden, dass sie für Kinder und Unzurechnungsfähige
-nicht ohne weiteres erreichbar sind.
-Beim Feuern im Freien sind alle Vorkehrungen zu treffen, damit an Gebäuden und Fahrhabe kein Schaden entsteht. In Gebieten mit erhöhter
-Gras- oder Waldbrandgefahr sind das Rauchen und das Feuern verboten.
-Elektrische Sicherheitseinrichtungen, wie Sicherungen, Leitungs-schutzschalter und dergleichen, dürfen nicht überbrückt werden.
-Elektrische Energieverbraucher aller Art, wie Wärmeapparate, Motoren,
-Leuchten, Radio- und Fernsehgeräte, dürfen nicht so aufgestellt oder eingebaut werden, dass für brennbare Gebäudeteile oder andere Gegenstände eine unmittelbare Entzündungsgefahr besteht.
-
-i.
-
-k.
-l.
-
-m.
-
-n.
-o.
-
-§ 2*
-Verbindliche technische Vorschriften
-1
-Die Brandschutz-Vorschriften der Vereinigung Kantonaler Feuerversicherungen (VKF) werden verbindlich erklärt (§ 6 FeuG).
-2
-Sie bestehen aus: *
-a. * der Brandschutznorm VKF, Ausgabe 2015;
-b.
-den Brandschutzrichtlinien;
-*
-c.
-den Prüfvorschriften.
-§ 2a
-Weitere verbindliche technische Vorschriften
-1
-Folgende technische Wegleitungen (§ 6 FeuG) werden verbindlich erklärt: *
-a.
-die Richtlinien des Schweizerischen Vereins des Gas- und Wasserfaches
-(SVGW),
-b.
-die Richtlinien der Eidgenössischen Koordinationskommission für Arbeitssicherheit (EKAS);
-c.
-die jeweils geltende technische Norm des Schweizerischen Elektrotechnischen Vereins (SEV) für Niederspannungs-Installationen (NIN) SN SEV
-1000:2005.
-2
-Jede Verbindlicherklärung von technischen Vorschriften sowie spätere Ergänzungen und Änderungen sind im Amtsblatt des Kantons Basel-Landschaft zu
-veröffentlichen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1038
-
-3
-
-761.11
-
-§ 3
-Brandschutzauflagen
-1
-Im Baubewilligungsverfahren ist die Basellandschaftliche Gebäudeversicherung (BGV) für die Festsetzung der Brandschutzauflagen (§ 9 FeuG) für folgende Bauten und Anlagen zuständig:
-a.
-Industrie- und Gewerbebauten;
-b.
-Lagerhäuser und -räume;
-c.
-Hotels, Gasthöfe, Appartementhäuser, Heime, Spitäler, Anstalten;
-d.
-Bauten und Räume, in denen sich zeitweise viele Menschen aufhalten,
-wie Verkaufsgeschäfte, Einkaufszentren, Bürogebäude, Kantinen, Säle,
-Dancings, Schulen, Theater, Kinos, Ausstellungs- und Sporthallen, Bahnhöfe, Museen usw.;
-e. * Wohngebäude und Nebenbauten ab 12 m²;
-f.
-Hochhäuser;
-g.
-landwirtschaftliche Gebäude;
-h. * Parkhäuser, Tiefgaragen und Einstellräume;
-i.
-Anlagen zur Verarbeitung, zum Umschlag oder zur Lagerung von feuergefährlichen Stoffen und Waren;
-k.
-automatische Feuerungsanlagen für feste, flüssige und gasförmige
-Brennstoffe;
-l.
-stationäre Anlagen für den Gebrauch von Gasen, wie Sauerstoff, Acetylen, Flüssiggas, Erdgas usw.;
-m. Kaminanlagen und ein- oder angebaute Feuerungseinrichtungen, wie
-Backöfen, Sitzkünste, Rauchkammern, Cheminées sowie Trocknungseinrichtungen.
-2
-Für Anlagen gemäss Absatz 1 Buchstabe k kann die BGV ihre Mitwirkung im
-Baubewilligungsverfahren auf den Erlass von Rahmenvorschriften beschränken.
-3
-Im Plangenehmigungsverfahren gemäss Arbeitsgesetz vom 13. März 1964 1)
-wirkt die BGV bei der Festlegung der Brandschutzauflagen mit.
-§ 4
-Weitere Aufgaben der BGV
-1
-Die BGV ist berechtigt, zum Schutz von Personen und Sachen alles vorzukehren, was der Verhütung von Feuer-, Blitzschlag- und Explosionsschäden
-dient, insbesondere:
-a.
-Blitzschutzmassnahmen,
-b.
-Feuerschaukurse,
-c.
-Instruktionskurse,
-d.
-allgemeine Orientierung der Bevölkerung über mögliche Brandgefahren,
-e.
-periodische Kontrollen von Einrichtungen und Anlagen.
-1) SR 822.11
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1038
-
-4
-
-761.11
-
-2
-
-Die BGV hat darüber zu wachen, dass die Brandverhütung und die Brandbekämpfung im ganzen Kanton einheitlich gewährleistet sind.
-3
-Die Kosten für Feuerschutzvorkehrungen haben die Eigentümerinnen bzw.
-Eigentümer zu tragen.
-
-2 Brandschutzkontrollen und Feuerschau
-§ 5
-Rohbaukontrollen
-1
-Wärmetechnische Anlagen aller Art sind der BGV, bzw. deren Organe, rechtzeitig im Rohbau zur Kontrolle zu melden.
-Änderungen von wärmetechnischen Anlagen sind der BGV, bzw. deren Organe, vor der Inbetriebnahme zu melden.
-2
-Meldepflichtig sind in 1. Linie die Eigentümerinnen bzw. Eigentümer und in
-2. Linie die Benützenden oder die Erstellenden der Anlagen.
-3
-Den Organen der BGV ist zum Zweck der Kontrolle jederzeit Zutritt zu
-gewähren und wahrheitsgetreu Auskunft zu erteilen.
-4
-Die Kosten dieser Kontrolle gehen in der Regel zulasten der BGV. Werden
-wegen mangelhafter Ausführung zusätzliche Kontrollgänge nötig, so ist die
-BGV berechtigt, die anfallenden Kosten von den Eigentümerinnen bzw.
-Eigentümern zu erheben.
-5
-Ist eine umfassende Kontrolle wegen des Baufortschritts nicht mehr möglich
-oder zeigen sich Abweichungen gegenüber den einschlägigen Vorschriften, so
-kann die BGV die vollständige oder teilweise Entfernung der Anlage auf Kosten
-der Eigentümerin bzw. des Eigentümers verlangen.
-§ 6
-Abnahmekontrolle
-1
-Nach Fertigstellung der Bauten und Anlagen wird in der Regel die Übereinstimmung mit den Bewilligungen von den Organen der BGV überprüft.
-2
-Die BGV kann vor Inbetriebnahme von Anlagen oder Einrichtungen eine
-brandschutztechnische Prüfung durchführen oder veranlassen und die Vorlage
-amtlicher Prüfatteste verlangen.
-§ 7
-Aufgaben der Gemeinden
-1
-Die Gemeinden haben die Feuerschau zu organisieren und durchzuführen.
-2
-Zur Erfüllung dieser Aufgabe können sie eigene fachkundige Feuerschauerinnen bzw. Feuerschauer bestimmen oder andere von der BGV anerkannte
-Sachverständige damit beauftragen.
-3
-Die Kosten der Feuerschau hat die Gemeinde zu tragen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1038
-
-5
-
-761.11
-
-§ 8
-Umfang der Kontrolle
-1
-Bei der Feuerschau ist zu prüfen, ob:
-a.
-brennbares Material in einem genügenden Abstand von wärmetechnischen Anlagen gelagert ist;
-b.
-Asche, Rauchzeugabfälle und Putzlappen vorschriftsgemäss aufbewahrt
-werden;
-c.
-die Treppenhäuser und alle sonstigen Fluchtwege frei zugänglich sind;
-d.
-die vorgeschriebenen Löscheinrichtungen und -geräte einsatzbereit sind;
-e.
-Treibstoffe oder andere feuergefährliche Stoffe vorschriftsgemäss gelagert sind;
-f.
-Fahrzeuge, Geräte oder Maschinen mit Verbrennungsmotoren den Vorschriften entsprechend ein- oder aufgestellt sind;
-g.
-andere offensichtliche brandschutztechnische Mängel bestehen.
-§ 9
-Kontrollfristen
-1
-Die Feuerschau ist in folgenden Zeitabständen durchzuführen
-a.
-in Wohnhäusern bei Bedarf,
-b.
-alle 2 Jahre in Geschäftshäusern, in öffentlichen, landwirtschaftlichen,
-gewerblich oder industriell genutzten Gebäuden ohne besondere Feueroder Explosionsgefährdung,
-c.
-jährlich in Gebäuden und Räumen mit besonderer Feuer- oder Explosionsgefährdung oder grosser Personenbelegung, wie Warenhäuser, Hotels, Dancings, Heime, Spitäler usw.
-2
-In besonderen Fällen können die BGV oder die Gemeinden Kontrollen in kürzeren oder längeren Zeitabständen anordnen.
-§ 10
-Durchführung der Kontrolle
-1
-Die Feuerschau ist, soweit möglich, im Beisein der Gebäudeeigentümerinnen
-bzw. Gebäudeeigentümer oder der Benützenden durchzuführen.
-2
-Den Kontrollorganen ist der zur Erfüllung ihrer Aufgaben erforderliche Zutritt
-zu gewähren.
-3
-Es sind ihnen die notwendigen Auskünfte wahrheitsgetreu zu erteilen.
-4
-Die Ergebnisse der Kontrollen sind schriftlich festzuhalten.
-§ 11
-Geheimhaltungspflicht
-1
-Die Kontrollorgane unterstehen der amtlichen Geheimhaltungspflicht.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1038
-
-761.11
-
-6
-3 Kaminfegedienst
-
-§ 12
-Kaminfegekreise
-1
-Das Kantonsgebiet ist in Kaminfegekreise eingeteilt. Deren Anzahl und Grösse werden durch die Verwaltungskommission der BGV festgelegt und periodisch überprüft.
-§ 13
-Wahl der Kreisinhabenden
-1
-Als Kreisinhabende sind nur Bewerberinnen bzw. Bewerber, welche die
-schweizerische Kaminfegermeisterprüfung bestanden haben, wählbar. Die
-Wahl erfolgt nach öffentlicher Ausschreibung durch die Verwaltungskommission der BGV.
-2
-Die Kreisinhabenden üben ihre Tätigkeit längstens bis zum 31. Dezember des
-Jahres aus, in dem sie die AHV-Altersgrenze erreichen.
-3
-Wünscht eine Kreisinhabende bzw. ein Kreisinhabender vorzeitig zurückzutreten, ist dies der BGV mindestens 6 Monate vorher mitzuteilen.
-4
-Bei einer allfälligen Abwahl durch die Verwaltungskommission der BGV ist
-eine Frist von mindestens 6 Monaten einzuhalten.
-§ 14
-Aufsicht
-1
-Die Kreisinhabenden unterstehen in ihrer Berufsausübung der BGV.
-§ 15
-Reinigungs- und Kontrollpflicht
-1
-Die Kreisinhabenden sind verpflichtet, alle in Gebrauch stehenden wärmetechnischen Anlagen fachgerecht zu kontrollieren und zu reinigen. Sie überwachen die Einhaltung der Brandschutzvorschriften.
-§ 16
-Massnahmen gegen fehlbare Kreisinhabende
-1
-Die BGV ist ermächtigt, bei Pflichtverletzung von Kreisinhabenden die erforderlichen Massnahmen zu treffen. In schwerwiegenden Fällen kann die Verwaltungskommission der BGV die sofortige Abwahl beschliessen.
-
-4 ... *
-§ 17 *
-
-…
-
-§ 18 *
-
-…
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1038
-
-761.11
-
-7
-§ 19 *
-
-…
-
-5 Schlussbestimmungen
-§ 20
-Aufhebung bisherigen Rechts
-1
-Die Verordnung vom 1. Dezember 19811) wird aufgehoben.
-§ 21
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 1998 in Kraft.
-
-1) GS 27.854, SGS 761.11
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1038
-
-761.11
-
-8
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-09.12.1997
-
-01.01.1998
+# 1 Allgemeine Bestimmungen
 
-Erlass
+###### § 1 Regelungsbereich
 
-Erstfassung
+<sup>1</sup> Diese Verordnung regelt die Einzelheiten des Gesetzes vom 12. Januar 2017[^2] über die Prävention vor Schäden durch Brand- und gravitative Naturgefahren (Brand- und Naturgefahrenpräventionsgesetz, BNPG).
 
-GS 32.1038
+###### § 2 Vollzug
 
-14.12.2004
+<sup>1</sup> Diese Verordnung wird unter Vorbehalt anderer Zuständigkeitsvorschriften von der Basellandschaftlichen Gebäudeversicherung (BGV) vollzogen.
 
-01.01.2005
+<sup>2</sup> Die BGV betreibt ein Brandschutzinspektorat sowie eine Fachstelle für Elementarschadenprävention.
 
-§2
+<sup>3</sup> Sie kann nicht hoheitliche Aufgaben an Dritte übertragen.
 
-totalrevidiert
+###### § 3 Vorabklärung
 
-GS 35.385
+<sup>1</sup> Die Bauherrschaften können bei der BGV Vorabklärungen über Schutzmassnahmen gegen Brand- und Naturgefahrenschäden vornehmen lassen.
 
-14.12.2004
+<sup>2</sup> Die Vorabklärungen sind unentgeltlich.
 
-01.01.2005
+###### § 4 Kontrolle der Schutzmassnahmen (§ 16 Abs. 1 BNPG)
 
-§ 2a Abs. 1
+<sup>1</sup> Die BGV und die Gemeinden können die Schutzmassnahmen erstmalig wie auch wiederholt kontrollieren.
 
-geändert
+# 2 Brandschadenprävention
 
-GS 35.385
+###### § 5 Brandschutzvorschriften (§ 4 Abs. 1 BNPG)
 
-14.12.2004
+<sup>1</sup> Die Brandschutzvorschriften der Vereinigung Kantonaler Feuerversicherungen (VKF) umfassen deren Brandschutznorm und deren Brandschutzrichtlinien sowie die technischen Vorschriften, die jene als massgebend erklären.
 
-01.01.2005
+###### § 6 Brandschutzabstände (§ 5 BNPG)
 
-§ 3 Abs. 1, lit. e.
+<sup>1</sup> Als Gebäude gemäss § 5 Absatz 1 BNPG gelten Bauten und Anlagen.
 
-geändert
+<sup>2</sup> Der Brandschutzabstand gemäss § 5 Absatz 2 BNPG kann verringert werden, wenn im Grundbuch eine Dienstbarkeit zulasten des Nachbargrundstücks eingetragen ist, wonach dessen Gebäude die Brandschutzabstände gemäss VKF einhalten müssen.
 
-GS 35.385
+<sup>3</sup> Die Löschung der Dienstbarkeit gemäss Absatz 2 bedarf der Zustimmung der BGV.
 
-14.12.2004
+<sup>4</sup> Wenn das benachbarte Grundstück dauernd nicht überbaut werden darf, bemisst sich der Brandschutzabstand gemäss § 5 Absatz 2 BNPG von der Mitte des benachbarten Grundstücks aus.
 
-01.01.2005
+###### § 7 Abbrennen pyrotechnischer Gegenstände (§ 2 Abs. 2 BNPG)
 
-§ 3 Abs. 1, lit. h.
+<sup>1</sup> Das Abbrennen pyrotechnischer Gegenstände im Innern von Bauten und Anlagen bedarf der Bewilligung der BGV (Abbrandbewilligung).
 
-geändert
+<sup>2</sup> Die Erteilung der Abbrandbewilligung richtet sich nach den Brandschutzvorschriften der VKF.
 
-GS 35.385
+<sup>3</sup> Das Abbrennen pyrotechnischer Gegenstände der Kategorien F1 und P3 der eidgenössischen Sprengstoffverordnung[^3] ist bewilligungsfrei.
 
-27.08.2013
+# 3 Prävention vor Schäden durch Naturgefahren
 
-01.01.2014
+###### § 8 Gravitative Naturgefahren (§ 10 Abs. 1 BNPG)
 
-Titel 4
+<sup>1</sup> Die Naturgefahrenkarten Basel-Landschaft, die Gefahrenhinweiskarten Basel-Landschaft sowie die schweizerische Gefährdungskarte Oberflächenabfluss geben Hinweis auf die Gefahrengebiete Hochwasser, Überschwemmung, Steinschlag und Erdrutsch. Im Anwendungsfall ist der Gegenbeweis zulässig.
 
-aufgehoben
+###### § 9 Wegleitung
 
-GS 38.248
+<sup>1</sup> Die Bau- und Umweltschutzdirektion und die BGV erstellen eine Wegleitung über Schutzmassnahmen gegen Schäden durch gravitative Naturgefahren (Wegleitung Objektschutz Naturgefahren).
 
-27.08.2013
+GS 2017.045
 
-01.01.2014
+# Änderungstabelle - Nach Beschlussdatum
 
-§ 17
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 29.08.2017 | 01.01.2018 | Erlass | Erstfassung | GS 2017.045 |
 
-aufgehoben
+# Änderungstabelle - Nach Paragraf
 
-GS 38.248
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 29.08.2017 | 01.01.2018 | Erstfassung | GS 2017.045 |
 
-27.08.2013
-
-01.01.2014
-
-§ 18
-
-aufgehoben
-
-GS 38.248
-
-27.08.2013
-
-01.01.2014
-
-§ 19
-
-aufgehoben
-
-GS 38.248
-
-10.03.2015
-
-01.01.2015
-
-§ 2 Abs. 2
-
-geändert
-
-GS 2015.014
-
-10.03.2015
-
-01.01.2015
-
-§ 2 Abs. 2, lit. a.
-
-geändert
-
-GS 2015.014
-
-10.03.2015
-
-01.01.2015
-
-§ 2 Abs. 2, lit. c.
-
-geändert
-
-GS 2015.014
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1038
-
-761.11
-
-9
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-Erlass
-
-09.12.1997
-
-01.01.1998
-
-Erstfassung
-
-GS 32.1038
-
-§2
-
-14.12.2004
-
-01.01.2005
-
-totalrevidiert
-
-GS 35.385
-
-§ 2 Abs. 2
-
-10.03.2015
-
-01.01.2015
-
-geändert
-
-GS 2015.014
-
-§ 2 Abs. 2, lit. a.
-
-10.03.2015
-
-01.01.2015
-
-geändert
-
-GS 2015.014
-
-§ 2 Abs. 2, lit. c.
-
-10.03.2015
-
-01.01.2015
-
-geändert
-
-GS 2015.014
-
-§ 2a Abs. 1
-
-14.12.2004
-
-01.01.2005
-
-geändert
-
-GS 35.385
-
-§ 3 Abs. 1, lit. e.
-
-14.12.2004
-
-01.01.2005
-
-geändert
-
-GS 35.385
-
-§ 3 Abs. 1, lit. h.
-
-14.12.2004
-
-01.01.2005
-
-geändert
-
-GS 35.385
-
-Titel 4
-
-27.08.2013
-
-01.01.2014
-
-aufgehoben
-
-GS 38.248
-
-§ 17
-
-27.08.2013
-
-01.01.2014
-
-aufgehoben
-
-GS 38.248
-
-§ 18
-
-27.08.2013
-
-01.01.2014
-
-aufgehoben
-
-GS 38.248
-
-§ 19
-
-27.08.2013
-
-01.01.2014
-
-aufgehoben
-
-GS 38.248
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1038
+[^1]: GS 29.276, SGS 100
+[^2]: GS 2017.043, SGS 761
+[^3]: SR 941.411
