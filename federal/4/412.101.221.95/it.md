@@ -4,8 +4,8 @@ sr: "412.101.221.95"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/615"
 title: "Ordinanza della SEFRI del 14 agosto 2013 sulla formazione professionale di base Falegname con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/615/20140101/it/xml/fedlex-data-admin-ch-eli-cc-2013-615-20140101-it-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/615/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2013-615-20180101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Falegname <br>con attestato federale di capacità (AFC)
 
-del 14 agosto 2013 (Stato 1° gennaio 2014)
+del 14 agosto 2013 (Stato 1° gennaio 2018)
 
 | 30513 | Falegname AFC Schreinerin EFZ/Schreiner EFZ Ebéniste CFC/Menuisière/Menuisier CFC |
 |---|---|
@@ -22,11 +22,11 @@ del 14 agosto 2013 (Stato 1° gennaio 2014)
 | 30516 | Falegname da carri |
 | 30517 | Costruzione di sci |
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con la Segreteria di Stato dell’economia (SECO),
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge federale del 13 dicembre 2002[^1] sulla formazione professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione <br>professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla <br>protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:
+ordina:*[^4]*
 
 # Sezione 1: Oggetto, indirizzi professionali e durata
 
@@ -115,21 +115,17 @@ La formazione prevede, nei seguenti campi di competenze operative, le competenze
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 5
+###### Art. 5[^5]
 
-<sup>1</sup> All’inizio e durante la formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+<sup>2</sup> Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
 
-- [tab] <sup>3</sup> In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per:
-- a. lavori che superano obiettivamente le normali capacità fisiche dei giovani;
-- b. lavori che espongono i giovani a effetti fisici pericolosi per la salute, segnatamente lavori che implicano una forte esposizione al rumore o alle vibrazioni;
-- c. lavori che espongono i giovani ad agenti chimici pericolosi per la salute (sostanze) contrassegnati con una delle seguenti frasi R secondo l’ordinanza del 18 maggio 2005[^4] sui prodotti chimici: R39, R40, R42, R43, R45, R46, R48, R60 e R61;
-- d. lavori che si effettuano con macchine, equipaggiamenti o attrezzi che presentano rischi di incidenti, che presumibilmente i giovani, per mancanza di sicurezza o per scarsa esperienza o formazione, non possono individuare o prevenire;
-- e. lavori che comportano un notevole pericolo d’incendio, di esplosione o di infortunio;
-- f. lavori ad altezze pericolose.
+<sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup> Tale deroga presuppone una formazione, istruzioni e sorveglianza maggiori, adeguate al più elevato pericolo d’infortunio; esse devono riflettersi negli obiettivi di valutazione concernenti la sicurezza sul lavoro e la protezione della salute riportati nel piano di formazione.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+
+<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
 # Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
 
@@ -182,7 +178,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 9 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
@@ -261,7 +257,7 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
 
 Nelle procedure di qualificazione si deve dimostrare di aver acquisito le competenze operative di cui all’articolo 4.
 
-###### Art. 18 Durata e svolgimento della procedura di qualificazione <br>con esame finale
+###### Art. 18 Durata e svolgimento della procedura di qualificazione con esame finale
 
 <sup>1</sup>
 
@@ -274,7 +270,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
   - 2. eccezionalmente sotto forma di lavoro pratico prestabilito (LPP) della durata di 12–16 ore. L’autorità cantonale competente decide nei singoli casi su esplicita richiesta dell’azienda di tirocinio. Ciò presuppone che l’autorità d’esame metta dei compiti a disposizione. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - c. «conoscenze professionali», della durata di tre ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di un’ora;
 - d. «conoscenze professionali», della durata di tre ore. L’esame ha luogo verso la fine della formazione professionale di base.
-- e. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- e. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -352,7 +348,7 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 - b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 21 capoverso 1, la nota dei luoghi di formazione;
 - c. l’indirizzo professionale.
 
-# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità <br>per falegnami AFC
+# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità per falegnami AFC
 
 ###### Art. 23
 
@@ -386,10 +382,10 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 20 dicembre 2001[^7] concernente il tirocinio e l’esame finale di tirocinio per falegname (mobili/arredamenti interni) e falegname (costruzione/finestre);
-- b. il programma del 20 dicembre 2001[^8] per l’insegnamento professionale dei falegnami (mobili/arredamenti interni) e dei falegnami (costruzione/ finestre);
-- c. il regolamento dell’11 giugno 1981[^9] concernente il tirocinio e l’esame finale di tirocinio per falegnami da carri;
-- d. il programma del 28 maggio 1979[^10] per l’insegnamento professionale dei falegnami;
+- a. il regolamento del 20 dicembre 2001[^8] concernente il tirocinio e l’esame finale di tirocinio per falegname (mobili/arredamenti interni) e falegname (costruzione/finestre);
+- b. il programma del 20 dicembre 2001[^9] per l’insegnamento professionale dei falegnami (mobili/arredamenti interni) e dei falegnami (costruzione/ finestre);
+- c. il regolamento dell’11 giugno 1981[^10] concernente il tirocinio e l’esame finale di tirocinio per falegnami da carri;
+- d. il programma del 28 maggio 1979[^11] per l’insegnamento professionale dei falegnami;
 - e. il regolamento del Consiglio dell’educazione del Cantone Lucerna del 4 febbraio 1994 concernente il tirocinio e l’esame finale di tirocinio per costruttori di sci;
 - f. il programma del Consiglio dell’educazione del Cantone Lucerna 4 febbraio 1994 per l’insegnamento professionale dei costruttori di sci.
 
@@ -420,10 +416,11 @@ Sono abrogati:
 [^1]: RS 412.10
 [^2]: RS 412.101
 [^3]: RS 822.115
-[^4]: RS 813.11
-[^5]: RS 412.101.241
+[^4]: Nuovo testo giusta il n. I 143 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta il n. II 143 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^6]: RS 412.101.241
-[^7]: FF 2002 4169
+[^7]: RS 412.101.241
 [^8]: FF 2002 4169
-[^9]: FF 1981 1050
-[^10]: FF 1991 1115
+[^9]: FF 2002 4169
+[^10]: FF 1981 1050
+[^11]: FF 1991 1115
