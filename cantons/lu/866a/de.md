@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "866a"
 title: "Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/58262/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/58265/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11015"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 zum Gesetz über die Verbilligung von Prämien der
 Krankenversicherung
 (Prämienverbilligungsverordnung)
-vom 12. Dezember 1995 (Stand 1. Januar 2017)
+vom 12. Dezember 1995 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 2, 6, 7 Absatz 3, 17 Absatz 3 und 20 Absätze 2 und 4 des Prämienverbilligungsgesetzes vom 24. Januar 19951,
@@ -44,45 +44,50 @@ Nr. 866a
 2 Anspruch auf Prämienverbilligung *
 § 2*
 
-Definitiver genereller Anspruch im Jahr 2017 *
-Ein Anspruch auf Prämienverbilligung nach § 7 Absatz 1 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 besteht für das Jahr 2017, soweit die anrechenbaren Prämien das massgebende Einkommen um einen bestimmten Prozentsatz übersteigen. Dieser Prozentsatz wird
-für das Jahr 2017 wie folgt definitiv festgesetzt: *
-a. * minimaler Prozentsatz 10 Prozent
-b. * Anstieg pro Franken des massgebenden Einkommens 0,00020 Prozent.
+Genereller Anspruch für das Jahr 2018 *
+Ein Anspruch auf Prämienverbilligung nach § 7 Absatz 1 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 besteht für das Jahr 2018, soweit die anrechenbaren Prämien das massgebende Einkommen um einen bestimmten Prozentsatz übersteigen. Dieser Prozentsatz beträgt für das Jahr 2018 mindestens 10 Prozent. Für jeden Franken des massgebenden
+Einkommens steigt er um 0,00020 Prozentpunkte an. *
+a. * …
+b. * …
 2
 …*
 1
 
 3
 
-Die Ausgleichskasse berechnet den definitiven generellen Anspruch für das Jahr 2017.
-Ergeben sich gegenüber der provisorischen Berechnung des Anspruchs für das Jahr 2017
-Abweichungen, zahlt die Ausgleichskasse den Krankenversicherern allfällige Restbeträge aus und fordert von ihnen allfällige zu viel ausbezahlte Beträge zurück. *
+…*
 
 § 2a *
 
-Definitiver Anspruch auf Prämienverbilligung für Kinder und junge Erwachsene für das Jahr 2017 *
+Anspruch auf Prämienverbilligung für Kinder und junge Erwachsene
+für das Jahr 2018 *
 1
 Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Lebensjahr
-leben, haben für das Jahr 2017 einen definitiven Anspruch auf die Verbilligung der anrechenbaren Prämien der Kinder um die Hälfte, sofern die persönlichen Voraussetzungen
-gemäss § 5 des Prämienverbilligungsgesetzes erfüllt sind und ihr massgebendes Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes 54 000 Franken nicht übersteigt. *
+leben, haben für das Jahr 2018 Anspruch auf die Verbilligung der anrechenbaren Prämien der Kinder um die Hälfte, sofern die persönlichen Voraussetzungen gemäss § 5 des
+Prämienverbilligungsgesetzes erfüllt sind und ihr massgebendes Einkommen im Sinn
+von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes 60 000 Franken nicht übersteigt. *
 2
 
 Die Prämien von jungen Erwachsenen bis zum vollendeten 25. Altersjahr werden für
-das Jahr 2017 definitiv um die Hälfte verbilligt, sofern diese die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllen und eine mindestens sechs
-Monate dauernde Ausbildung absolvieren, welche einen Anspruch auf eine Ausbildungszulage gemäss dem Bundesgesetz über die Familienzulagen vom 24. März 2006 2 begründet. Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern wohnen, besteht der definitive Anspruch auf eine hälftige Verbilligung der Prämien
-zudem nur, wenn das gemeinsame massgebende Einkommen im Sinn von § 7 Absätze
-2–6 des Prämienverbilligungsgesetzes 54 000 Franken nicht übersteigt. *
+das Jahr 2018 um die Hälfte verbilligt, sofern diese die persönlichen Voraussetzungen
+gemäss § 5 des Prämienverbilligungsgesetzes erfüllen und eine mindestens sechs Monate dauernde Ausbildung absolvieren, welche einen Anspruch auf eine Ausbildungszulage
+gemäss dem Bundesgesetz über die Familienzulagen vom 24. März 2006 2 begründet.
+Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern wohnen, besteht der Anspruch auf eine hälftige Verbilligung der Prämien zudem nur, wenn
+das gemeinsame massgebende Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes 60 000 Franken nicht übersteigt. *
 3
 
 …*
 
 4
 
-Die Ausgleichskasse berechnet den definitiven Anspruch auf Prämienverbilligung für
-Kinder und junge Erwachsene in Ausbildung für das Jahr 2017. Ergeben sich gegenüber
-der provisorischen Berechnung des Anspruchs für das Jahr 2017 Differenzen, zahlt die
-Ausgleichskasse den Krankenversicherern allfällige Restbeträge aus und fordert von ihnen allfällige zu viel ausbezahlte Beträge zurück. *
+…*
+
+§ 2b *
+
+Leistungen bei mehreren Ansprüchen
+Prämienverbilligungen gemäss § 2a sind von den Leistungen, die gemäss § 2 festgesetzt werden, abzuziehen.
+1
+
 2
 
 SR 836.2
@@ -91,42 +96,36 @@ Nr. 866a
 
 3
 
-§ 2b *
-
-Leistungen bei mehreren Ansprüchen
-Prämienverbilligungen gemäss § 2a sind von den Leistungen, die gemäss § 2 festgesetzt werden, abzuziehen.
-1
-
 3 Berechnungsgrundlagen
 § 3*
 
 Anrechenbare Prämien
-Zur Berechnung des Anspruchs auf Prämienverbilligung für das Jahr 2017 gelten in
+Zur Berechnung des Anspruchs auf Prämienverbilligung für das Jahr 2018 gelten in
 den einzelnen Prämienregionen die folgenden Richtprämien pro Jahr in Franken: *
 a.
 Prämienregion 1:
 1. * Erwachsene
-4296.–
+4428.–
 2. * junge Erwachsene
-3984.–
+4128.–
 3. * Kinder
-996.–
+1044.–
 b.
 Prämienregion 2:
 1. * Erwachsene
-3960.–
+4068.–
 2. * junge Erwachsene
-3672.–
+3804.–
 3. * Kinder
-912.–
+960.–
 c.
 Prämienregion 3:
 1. * Erwachsene
-3792.–
+3900.–
 2. * junge Erwachsene
-3528.–
+3648.–
 3. * Kinder
-876.–
+912.–
 2
 Für Personen, die Ergänzungsleistungen zur AHV/IV beziehen, gelten die vom Bund
 für die Berechnung der Ergänzungsleistungen festgelegten Durchschnittsprämien für die
@@ -151,14 +150,6 @@ Absatz 2 des Prämienverbilligungsgesetzes beträgt pro Kind oder jungen Erwachs
 in Ausbildung 9000 Franken.
 1
 
-3
-
-SRL Nr. 620
-
-4
-
-Nr. 866a
-
 § 4
 
 Letzte rechtskräftige Steuerveranlagung *
@@ -166,6 +157,14 @@ Die Ausgleichskasse berücksichtigt in Fällen gemäss § 7 Absatz 4 Sätze 2 un
 Prämienverbilligungsgesetzes auch rechtskräftige Steuerveranlagungen für vorangehende Veranlagungsperioden mit Auswirkungen auf das Jahr, für das Prämienverbilligung
 beansprucht wird (Anspruchsjahr). *
 1
+
+3
+
+SRL Nr. 620
+
+4
+
+Nr. 866a
 
 2
 
@@ -212,6 +211,11 @@ des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 6 (KVG) gelt
 machen. Das Verfahren richtet sich nach § 12 des Prämienverbilligungsgesetzes.
 1
 
+2
+
+Der Gesamtanspruch wird unter Vorbehalt der folgenden Bestimmungen nach den allgemeinen Vorschriften des Prämienverbilligungsgesetzes berechnet. Fehlen kantonale
+Vorschriften, sind die Regeln der Prämienverbilligung nach Artikel 66a KVG als subsidiäres Recht anwendbar.
+
 4
 5
 6
@@ -224,10 +228,6 @@ Nr. 866a
 
 5
 
-2
-
-Der Gesamtanspruch wird unter Vorbehalt der folgenden Bestimmungen nach den allgemeinen Vorschriften des Prämienverbilligungsgesetzes berechnet. Fehlen kantonale
-Vorschriften, sind die Regeln der Prämienverbilligung nach Artikel 66a KVG als subsidiäres Recht anwendbar.
 3
 
 Die vom Bund festgelegten Durchschnittsprämien der EG-Staaten gelten als Richtprämien für Personen, die in EG-Staaten wohnen. Ausländische Einkommen und Vermögen
@@ -268,14 +268,6 @@ Die Krankenversicherer haben der Ausgleichskasse die Jahresrechnung im Sinn von
 § 20 Absatz 4 des Prämienverbilligungsgesetzes bis zum 31. März des Folgejahres vorzulegen.
 1
 
-7
-
-SR 831.101
-
-6
-
-Nr. 866a
-
 5 Geringfügige Beträge
 § 7*
 
@@ -283,6 +275,14 @@ Ausschluss der Auszahlung
 Liegt der gesamte Anspruch auf Prämienverbilligung unter 100 Franken, wird der Betrag nicht ausbezahlt. Dies gilt auch bei einem Gesamtanspruch im Sinn von § 5 Absatz
 2 des Prämienverbilligungsgesetzes.
 1
+
+7
+
+SR 831.101
+
+6
+
+Nr. 866a
 
 § 7a *
 
@@ -366,39 +366,55 @@ geändert
 Titel geändert
 Titel geändert
 
+§2
 § 2 Abs. 1
 § 2 Abs. 1
 § 2 Abs. 1
 
+19.12.2017
 15.12.2015
 07.02.2017
 12.09.2017
 
+01.01.2018
 01.01.2016
 01.01.2017
 01.01.2017
 
+Titel geändert
 geändert
 geändert
 geändert
 
+§ 2 Abs. 1
 § 2 Abs. 1, a.
+§ 2 Abs. 1, a.
+§ 2 Abs. 1, b.
 § 2 Abs. 1, b.
 § 2 Abs. 2
 § 2 Abs. 2
 
+19.12.2017
 07.02.2017
+19.12.2017
 07.02.2017
+19.12.2017
 07.02.2017
 12.09.2017
 
+01.01.2018
 01.01.2017
+01.01.2018
 01.01.2017
+01.01.2018
 01.01.2017
 01.01.2017
 
+geändert
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
 aufgehoben
 
@@ -414,30 +430,57 @@ aufgehoben
 eingefügt
 geändert
 
+§ 2 Abs. 3
 § 2a
 § 2a
 § 2a
 
+19.12.2017
 09.12.2014
 07.02.2017
 12.09.2017
 
+01.01.2018
 01.01.2015
 01.01.2017
 01.01.2017
 
+aufgehoben
 geändert
 Titel geändert
 Titel geändert
 
+§ 2a
 § 2a Abs. 1
 § 2a Abs. 1
 § 2a Abs. 1
 
+19.12.2017
 15.12.2015
 07.02.2017
 12.09.2017
 
+01.01.2018
+01.01.2016
+01.01.2017
+01.01.2017
+
+Titel geändert
+geändert
+geändert
+geändert
+
+§ 2a Abs. 1
+§ 2a Abs. 2
+§ 2a Abs. 2
+§ 2a Abs. 2
+
+19.12.2017
+15.12.2015
+07.02.2017
+12.09.2017
+
+01.01.2018
 01.01.2016
 01.01.2017
 01.01.2017
@@ -445,32 +488,21 @@ Titel geändert
 geändert
 geändert
 geändert
-
-§ 2a Abs. 2
-§ 2a Abs. 2
-§ 2a Abs. 2
-
-15.12.2015
-07.02.2017
-12.09.2017
-
-01.01.2016
-01.01.2017
-01.01.2017
-
-geändert
-geändert
 geändert
 
+§ 2a Abs. 2
 § 2a Abs. 3
 § 2a Abs. 3
 
+19.12.2017
 07.02.2017
 12.09.2017
 
+01.01.2018
 01.01.2017
 01.01.2017
 
+geändert
 eingefügt
 aufgehoben
 
@@ -486,85 +518,53 @@ aufgehoben
 eingefügt
 geändert
 
+§ 2a Abs. 4
 § 2b
 §3
 § 3 Abs. 1
 § 3 Abs. 1
 § 3 Abs. 1
+§ 3 Abs. 1
+§ 3 Abs. 1, a., 1.
 § 3 Abs. 1, a., 1.
 § 3 Abs. 1, a., 1.
 § 3 Abs. 1, a., 2.
 § 3 Abs. 1, a., 2.
+§ 3 Abs. 1, a., 2.
 § 3 Abs. 1, a., 3.
-§ 3 Abs. 1, a., 3.
-§ 3 Abs. 1, b., 1.
-§ 3 Abs. 1, b., 1.
-§ 3 Abs. 1, b., 2.
-§ 3 Abs. 1, b., 2.
-§ 3 Abs. 1, b., 3.
-§ 3 Abs. 1, b., 3.
-§ 3 Abs. 1, c., 1.
-§ 3 Abs. 1, c., 1.
-§ 3 Abs. 1, c., 2.
-§ 3 Abs. 1, c., 2.
-§ 3 Abs. 1, c., 3.
 
+19.12.2017
 28.11.2006
 17.11.2009
 09.12.2014
 15.12.2015
 15.11.2016
+07.11.2017
 15.12.2015
 15.11.2016
+07.11.2017
 15.12.2015
 15.11.2016
-15.12.2015
-15.11.2016
-15.12.2015
-15.11.2016
-15.12.2015
-15.11.2016
-15.12.2015
-15.11.2016
-15.12.2015
-15.11.2016
-15.12.2015
-15.11.2016
+07.11.2017
 15.12.2015
 
+01.01.2018
 01.01.2007
 01.01.2010
 01.01.2015
 01.01.2016
 01.01.2017
+01.01.2018
 01.01.2016
 01.01.2017
+01.01.2018
 01.01.2016
 01.01.2017
-01.01.2016
-01.01.2017
-01.01.2016
-01.01.2017
-01.01.2016
-01.01.2017
-01.01.2016
-01.01.2017
-01.01.2016
-01.01.2017
-01.01.2016
-01.01.2017
+01.01.2018
 01.01.2016
 
+aufgehoben
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -586,53 +586,72 @@ G 2006 358
 G 2014 416
 K 2017 393 | G 2017-016
 K 2017 2559 | G 2017093
+G 2017-118
 G 2015 373
 K 2017 393 | G 2017-016
 K 2017 2559 | G 2017093
+G 2017-118
 K 2017 393 | G 2017-016
+G 2017-118
 K 2017 393 | G 2017-016
+G 2017-118
 K 2017 393 | G 2017-016
 K 2017 2559 | G 2017093
 K 2017 393 | G 2017-016
 K 2017 2559 | G 2017093
+G 2017-118
 G 2014 416
 K 2017 393 | G 2017-016
 K 2017 2559 | G 2017093
+G 2017-118
 G 2015 373
 K 2017 393 | G 2017-016
 K 2017 2559 | G 2017093
+G 2017-118
 G 2015 373
 K 2017 393 | G 2017-016
 K 2017 2559 | G 2017093
+G 2017-118
 K 2017 393 | G 2017-016
 K 2017 2559 | G 2017093
 K 2017 393 | G 2017-016
 K 2017 2559 | G 2017093
+G 2017-118
 G 2006 358
 G 2009 382
 G 2014 416
 G 2015 373
 G 2016-52
+G 2017-099
 G 2015 373
 G 2016-52
+G 2017-099
 G 2015 373
 G 2016-52
-G 2015 373
-G 2016-52
-G 2015 373
-G 2016-52
-G 2015 373
-G 2016-52
-G 2015 373
-G 2016-52
-G 2015 373
-G 2016-52
-G 2015 373
-G 2016-52
+G 2017-099
 G 2015 373
 
 8
 Element
+§ 3 Abs. 1, a., 3.
+§ 3 Abs. 1, a., 3.
+§ 3 Abs. 1, b., 1.
+§ 3 Abs. 1, b., 1.
+§ 3 Abs. 1, b., 1.
+§ 3 Abs. 1, b., 2.
+§ 3 Abs. 1, b., 2.
+§ 3 Abs. 1, b., 2.
+§ 3 Abs. 1, b., 3.
+§ 3 Abs. 1, b., 3.
+§ 3 Abs. 1, b., 3.
+§ 3 Abs. 1, c., 1.
+§ 3 Abs. 1, c., 1.
+§ 3 Abs. 1, c., 1.
+§ 3 Abs. 1, c., 2.
+§ 3 Abs. 1, c., 2.
+§ 3 Abs. 1, c., 2.
+§ 3 Abs. 1, c., 3.
+§ 3 Abs. 1, c., 3.
 § 3 Abs. 1, c., 3.
 § 3a
 § 3b
@@ -660,6 +679,25 @@ Titel 4
 Nr. 866a
 Beschlussdatum
 15.11.2016
+07.11.2017
+15.12.2015
+15.11.2016
+07.11.2017
+15.12.2015
+15.11.2016
+07.11.2017
+15.12.2015
+15.11.2016
+07.11.2017
+15.12.2015
+15.11.2016
+07.11.2017
+15.12.2015
+15.11.2016
+07.11.2017
+15.12.2015
+15.11.2016
+07.11.2017
 11.06.2013
 11.06.2013
 12.12.2000
@@ -685,6 +723,25 @@ Beschlussdatum
 
 Inkrafttreten
 01.01.2017
+01.01.2018
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2016
+01.01.2017
+01.01.2018
 01.07.2013
 01.07.2013
 01.01.2001
@@ -709,6 +766,25 @@ Inkrafttreten
 01.01.1998
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -735,6 +811,25 @@ eingefügt
 
 Fundstelle G
 G 2016-52
+G 2017-099
+G 2015 373
+G 2016-52
+G 2017-099
+G 2015 373
+G 2016-52
+G 2017-099
+G 2015 373
+G 2016-52
+G 2017-099
+G 2015 373
+G 2016-52
+G 2017-099
+G 2015 373
+G 2016-52
+G 2017-099
+G 2015 373
+G 2016-52
+G 2017-099
 G 2013 276
 G 2013 276
 G 2000 430
@@ -1173,6 +1268,86 @@ aufgehoben
 
 geändert
 
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+07.11.2017
+19.12.2017
+19.12.2017
+19.12.2017
+19.12.2017
+19.12.2017
+19.12.2017
+19.12.2017
+19.12.2017
+19.12.2017
+
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+§ 3 Abs. 1
+§ 3 Abs. 1, a., 1.
+§ 3 Abs. 1, a., 2.
+§ 3 Abs. 1, a., 3.
+§ 3 Abs. 1, b., 1.
+§ 3 Abs. 1, b., 2.
+§ 3 Abs. 1, b., 3.
+§ 3 Abs. 1, c., 1.
+§ 3 Abs. 1, c., 2.
+§ 3 Abs. 1, c., 3.
+§2
+§ 2 Abs. 1
+§ 2 Abs. 1, a.
+§ 2 Abs. 1, b.
+§ 2 Abs. 3
+§ 2a
+§ 2a Abs. 1
+§ 2a Abs. 2
+§ 2a Abs. 4
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+aufgehoben
+
 Fundstelle G
 K 2017 393 | G 2017-016
 K 2017 393 | G 2017-016
@@ -1188,3 +1363,22 @@ K 2017 2559 | G 2017093
 K 2017 2559 | G 2017093
 K 2017 2559 | G 2017093
 K 2017 2559 | G 2017093
+G 2017-099
+G 2017-099
+G 2017-099
+G 2017-099
+G 2017-099
+G 2017-099
+G 2017-099
+G 2017-099
+G 2017-099
+G 2017-099
+G 2017-118
+G 2017-118
+G 2017-118
+G 2017-118
+G 2017-118
+G 2017-118
+G 2017-118
+G 2017-118
+G 2017-118
