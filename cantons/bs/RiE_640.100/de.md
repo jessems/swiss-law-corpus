@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 640.100"
 title: "Steuerordnung der Gemeinde Riehen"
 lang: "de"
-version: "2017-01-28"
-source: "https://www.lexfind.ch/tolv/21106/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/21110/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4815"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ RiE 640.100
 Steuerordnung
 
 Steuerordnung der Gemeinde Riehen 1)
-Vom 26. März 2003 (Stand 28. Januar 2017)
+Vom 26. März 2003 (Stand 1. Januar 2018)
 Der Einwohnerrat Riehen,
 beschliesst auf Antrag des Gemeinderats und gestützt auf § 2 Abs. 1
 und 2 des Gesetzes über die direkten Steuern (Steuergesetz) vom 12.
@@ -24,7 +24,7 @@ der Einwohnergemeinde Riehen vom 27. Februar 2002 4) folgende
 Ordnung:
 
 A. Allgemeine Bestimmungen
-§ 1.
+§ 1
 
 Gegenstand
 
@@ -32,14 +32,14 @@ Diese Ordnung regelt die Steuererhebung der Einwohnergemeinde
 Riehen.
 1
 
-§ 2. 5)
+§ 2 5)
 
 Steuerarten
 
 Die Einwohnergemeinde Riehen erhebt eine Steuer auf dem Einkommen, dem Vermögen und auf den Grundstückgewinnen der natürlichen Personen.
 1
 
-§ 3.
+§ 3
 
 Anwendung kantonalen Rechts
 
@@ -75,7 +75,7 @@ Riehen: Einwohnergemeinde
 B. Die einzelnen Steuern
 I. Die Einkommens- und Vermögenssteuer 6)
 1. Steuerpflicht
-§ 4.
+§ 4
 
 Grundsatz
 
@@ -90,7 +90,7 @@ wirtschaftlich gleichkommende persönliche Nutzungsrechte haben.
 Im Übrigen gelten für die Steuerpflicht die §§ 3–13 des Steuergesetzes sinngemäss.
 1
 
-§ 5.
+§ 5
 
 Besteuerung nach dem Aufwand und Steuerbefreiung
 
@@ -98,7 +98,7 @@ Für die Besteuerung nach dem Aufwand sowie die Steuerbefreiung
 gelten die §§ 14 und 15 des Steuergesetzes sinngemäss.
 1
 
-§ 6.
+§ 6
 
 Steuererleichterungen
 
@@ -116,7 +116,7 @@ Gegen den Entscheid des Gemeinderats kann Rekurs an den Regierungsrat erhoben we
 1
 
 2. Steuerbare Einkünfte
-§ 7. 7)
+§ 7 7)
 Die Ermittlung des steuerbaren Einkommens und Vermögens richtet
 sich nach den §§ 17–35 bzw. den §§ 45–48 des Steuergesetzes.
 1
@@ -135,7 +135,7 @@ RiE 640.100
 Steuerordnung
 
 3. Steuerberechnung
-§ 8. 8)
+§ 8 8)
 
 Grundsatz
 
@@ -146,7 +146,7 @@ Für die Bemessung der kommunalen Steuern ist die rechtskräftige
 Veranlagung der kantonalen Steuer massgebend.
 1
 
-§ 9.
+§ 9
 
 Steuerfuss
 
@@ -161,13 +161,13 @@ Der Gemeinderat legt die entsprechenden Steuerfüsse fest. 11)
 1
 
 4. Zeitliche Grundlagen
-§ 10. 12)
+§ 10 12)
 Die zeitlichen Grundlagen richten sich nach den §§ 40–44 bzw. den
 §§ 53–57 des Steuergesetzes.
 1
 
 II. Die Grundstückgewinnsteuer
-§ 11.
+§ 11
 
 Grundsatz
 
@@ -199,7 +199,7 @@ bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
 3
 
 RiE 640.100
-§ 12. 14)
+§ 12 14)
 
 Riehen: Einwohnergemeinde
 
@@ -211,19 +211,19 @@ Der Steuerfuss der Grundstückgewinnsteuer bestimmt sich gemäss
 
 C. Organisation, Verfahren und Steuerbezug
 (C.)1. Steuererhebung
-§ 13.
+§ 13
 Die Gemeindeverwaltung ist für den Vollzug dieser Ordnung zuständig.
 1
 
 (C.)2. Veranlagung der Steuer
-§ 14.
+§ 14
 
 Grundsatz
 
 Für die Veranlagung der Steuer sind die §§ 137–148 des Steuergesetzes sinngemäss anwendbar.
 1
 
-§ 15.
+§ 15
 
 Einspracheverfahren
 
@@ -236,7 +236,7 @@ Im Übrigen gelten für das Einspracheverfahren die §§ 160–163 des
 Steuergesetzes sinngemäss.
 1
 
-§ 16.
+§ 16
 
 Rekursverfahren
 
@@ -248,7 +248,7 @@ Der weitere Rechtsweg richtet sich nach den §§ 171 und 172 des
 Steuergesetzes.
 1
 
-§ 17.
+§ 17
 
 Änderungen rechtskräftiger Verfügungen und Entscheide
 
@@ -266,7 +266,7 @@ RiE 640.100
 
 Steuerordnung
 
-§ 18.
+§ 18
 
 Erhebung von Nachsteuern
 
@@ -280,7 +280,7 @@ Die Gemeindeverwaltung erhebt die Nachsteuern aufgrund der Ergebnisse des kanton
 1
 
 (C.)3. Steuerbezug
-§ 19. 16)
+§ 19 16)
 
 Grundsatz
 
@@ -291,7 +291,7 @@ Bezug und Sicherung der kommunalen Steuern erfolgen gemäss den
 §§ 194 und 196–206 des Steuergesetzes.
 1
 
-§ 20.
+§ 20
 
 Dateneinsicht durch die Gemeindeverwaltung
 
@@ -300,7 +300,7 @@ der kantonalen Steuerverwaltung Einsicht in die Daten der in Riehen
 steuerpflichtigen Personen nehmen kann.
 1
 
-§ 21.
+§ 21
 
 Fälligkeit der Steuern
 
@@ -308,7 +308,7 @@ Die Fälligkeiten der Gemeindesteuern richten sich nach § 194 des
 Steuergesetzes.
 1
 
-§ 22.
+§ 22
 
 Zinsausgleich
 
@@ -317,14 +317,14 @@ Der Zinsausgleich richtet sich nach § 195 Abs. 1–3 des Steuergesetzes.
 Der Gemeinderat regelt die Einzelheiten.
 1
 
-§ 23.
+§ 23
 
 Zinssätze
 
 Der Gemeinderat legt den Vergütungs- und den Belastungszinssatz 17) jeweils für ein Kalenderjahr fest.
 1
 
-§ 24. 18)
+§ 24 18)
 
 Vorauszahlungen
 
@@ -345,7 +345,7 @@ Für die Zinssätze siehe Anhang, Ziff. 4.
 5
 
 RiE 640.100
-§ 25.
+§ 25
 
 Riehen: Einwohnergemeinde
 
@@ -359,14 +359,14 @@ Steuern zuständige Mitglied des Gemeinderats oder an die Gemeindeverwaltung del
 Im Übrigen gelten die §§ 200 und 201 des Steuergesetzes sinngemäss.
 1
 
-§ 26.
+§ 26
 1
 
 Steuerrückerstattung
 
 Die Steuerrückerstattung richtet sich nach § 202 des Steuergesetzes.
 
-§ 27.
+§ 27
 
 Übrige Verfahrensbestimmungen
 
@@ -377,7 +377,7 @@ gegebenenfalls in Zusammenarbeit mit der Steuerverwaltung, vollzogen.
 1
 
 D. Steuerstrafrecht
-§ 28.
+§ 28
 
 Grundsatz
 
@@ -386,7 +386,7 @@ Für die Verletzung von Verfahrenspflichten und die Steuerhinterziehung gelten d
 Das Strafmass richtet sich nach den im kantonalen Verfahren angewandten Kriterien.
 1
 
-§ 29.
+§ 29
 
 Verfahren und Bezug
 
@@ -414,7 +414,7 @@ RiE 640.100
 Steuerordnung
 
 E. Schlussbestimmungen
-§ 30.
+§ 30
 
 Ausführungsbestimmungen
 
@@ -426,7 +426,7 @@ Er kann Gebühren für Mahnungen, Bescheinigungen und andere
 Verfahrensmassnahmen der Gemeindeverwaltung festsetzen.
 1
 
-§ 31.
+§ 31
 
 Aufhebung bisherigen Rechts
 
@@ -434,7 +434,7 @@ Diese Ordnung ersetzt die Steuerordnung der Gemeinde Riehen
 vom 22. August 2001.
 1
 
-§ 32.
+§ 32
 
 Übergangsbestimmungen
 
@@ -456,7 +456,7 @@ Der Bezug der Gemeindesteuern, insbesondere die Fälligkeiten und
 der Zinsausgleich, bis und mit Steuerperiode 2002 richtet sich nach altem Recht.
 1
 
-§ 33.
+§ 33
 
 Wirksamkeit
 
@@ -479,7 +479,6 @@ Anhang
 RiE 640.100
 
 Anhang
-
 1. Übergangsbestimmung aus Abschn. II des ERB vom 28. 11. 2007
 (wirksam seit 1. 1. 2008),
 betr. §§ 2, Titel I., 7, 8, 9 Abs. 1 und 3, 10, 11 Abs. 2, 12, 18 Abs. 2,
@@ -520,11 +519,11 @@ Riehen: Einwohnergemeinde
 
 4. Fussnote zu § 23, Vergütungs- und Belastungszinssatz
 § 23: Der Vergütungs- und Verzugszinssatz ist wie folgt festgelegt worden:
-– für 2015 auf 1,5 % Vergütungszins, auf 4,0 % Belastungszins (GB vom
-16. 12. 2014, KtBl 2014 II 2276);
 – für 2016 auf 1,25 % Vergütungszins, auf 4,0 % Belastungszins (GB vom
 8. 12. 2015, KtBl 2015 II 2390);
 – für 2017 auf 1,25 % Vergütungszins, auf 4,0 % Belastungszins (GB vom
 29. 11. 2016, KtBl 2016 II 2285).
+– für 2018 auf 1,0 % Vergütungszins, auf 3,5 % Belastungszins (GB vom
+5. 12. 2017, KtBl 2017 II 2324).
 
 2
