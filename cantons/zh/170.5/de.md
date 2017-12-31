@@ -1,152 +1,292 @@
 ---
 jurisdiction: "ZH"
 number: "170.5"
-title: "Gesetz über die Gesetzessammlungen und das Amtsblatt"
+title: "Publikationsgesetz"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/126574/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/126576/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22636"
 format: "pdf"
 ---
 
-Publikationsgesetz
+Publikationsgesetz (PublG)
 
 170.5
 
-Gesetz
-über die Gesetzessammlungen und das Amtsblatt
-(Publikationsgesetz)
-(vom 27. September 1998)1
-I. Amtliche Publikationsorgane
-§ 1. 1 Die Offizielle Gesetzessammlung ist eine chronologisch Offizielle
-Gesetzesnachgeführte Sammlung des kantonalen Rechts.
-sammlung
-2 In der Offiziellen Gesetzessammlung werden Erlasse kantonaler
-Behörden und selbständiger Anstalten mit generell-abstrakten Normen veröffentlicht, welche Personen Pflichten auferlegen oder Rechte
-einräumen oder die Organisation, die Zuständigkeit und die Aufgaben
-der Behörden oder das Verfahren regeln.
-3 Der Regierungsrat kann weitere Erlasse in die Offizielle Gesetzessammlung aufnehmen, wenn hiefür ein Bedürfnis besteht.
-§ 2. 1 Das in der Offiziellen Gesetzessammlung veröffentlichte Loseblattund an einem bestimmten Stichtag geltende kantonale Recht wird in sammlung
-eine nach Sachgebieten geordnete Loseblattsammlung aufgenommen.
-2 Erlasse mit einer Geltungsdauer bis zu drei Monaten werden
-nicht aufgenommen.
-3 Die Loseblattsammlung wird regelmässig auf bestimmte Stichtage nachgeführt.
-§ 3. 1 Stimmt der Inhalt der Loseblattsammlung nicht mit der Massgeblicher
-Veröffentlichung in der Offiziellen Gesetzessammlung überein, so gilt Text
-die Fassung der Offiziellen Gesetzessammlung.
-2 Werden kantonale Erlasse infolge der Änderung von Bundesrecht als Ganzes nicht mehr anwendbar, ordnet der Regierungsrat
-deren Entfernung aus der Loseblattsammlung an.
-§ 4. 1 Zur Offiziellen Gesetzessammlung wird regelmässig ein Register
-Register herausgegeben.
-2 Der Loseblattsammlung sind ein systematisches Register und ein
-Sachregister beigefügt.
-§ 5. 1 Im Amtsblatt oder in Beilagen können Verfügungen, Be- Amtsblatt
-schlüsse und andere amtliche Texte der gesetzgebenden, vollziehenden
-und richterlichen Behörden veröffentlicht werden, die nicht in der
-Offiziellen Gesetzessammlung erscheinen.
+Publikationsgesetz (PublG)
+(vom 30. November 2015)1, 2
+Der Kantonsrat,
+nach Einsichtnahme in die Anträge des Regierungsrates vom 22. Oktober 20143 und der Kommission für Staat und Gemeinden vom 8. Mai
+2015,
+beschliesst:
 
-1. 7. 09 - 65
+1. Abschnitt: Allgemeine Bestimmungen
+§ 1. Dieses Gesetz regelt die rechtswirksame Veröffentlichung von Gegenstand
+Erlassen, Anordnungen, Beschlüssen und anderen amtlichen Texten,
+die Pflichten auferlegen oder Rechte einräumen oder die Organisation, die Zuständigkeit und die Aufgaben der Behörden und der Verwaltung regeln oder deren Verfahrensabläufe festschreiben.
+§ 2. Diesem Gesetz unterstehen die rechtsetzenden, vollziehen- Geltungsbereich
+den und richterlichen Behörden und die Verwaltungsstellen des Kantons sowie dessen Organisationen des öffentlichen Rechts.
+§ 3. 1 Erlasse und rechtsetzende Vereinbarungen gelten nur, wenn Rechtssie nach den Bestimmungen dieses Gesetzes veröffentlicht worden sind. wirkungen der
+Veröffentlichung
+2 Ein amtlicher Text, der nach den Bestimmungen dieses Gesetzes
+veröffentlicht worden ist, gilt als bekannt.
+3 Ist ein amtlicher Text gemäss § 13 ausserordentlich veröffentlicht
+worden, bleibt den Betroffenen der Nachweis offen, dass sie davon
+keine Kenntnis hatten und trotz pflichtgemässer Sorgfalt davon keine
+Kenntnis haben konnten.
+§ 4. Der Regierungsrat bezeichnet die für die Herausgabe der amt- Zuständigkeit
+lichen Publikationsorgane und des Behördenverzeichnisses zuständige des Regierungsrates
+Stelle.
+§ 5. Wer die Veröffentlichung eines Textes in einem amtlichen Verantwortung
+Publikationsorgan veranlasst, ist für den Inhalt der Veröffentlichung für die Veröffentlichung
+verantwortlich.
+
+1. 1. 18 - 99
 
 1
 
 170.5
 
-Publikationsgesetz
+Publikationsgesetz (PublG)
 
-2 Im Amtsblatt können auch nichtamtliche Anzeigen veröffentlicht
-werden. Der Regierungsrat legt die Grundsätze darüber fest, welche
-Art von privaten Inseraten aufgenommen wird.
+2. Abschnitt: Amtliche Publikationsorgane
+A. Gesetzessammlungen
+Offizielle
+Gesetzessammlung
 
-Einzelheiten
+§ 6. 1 Die Offizielle Gesetzessammlung (OS) ist die chronologische
+Sammlung des kantonalen Rechts.
+2 In der OS werden veröffentlicht:
+a. die Kantonsverfassung,
+b. die Gesetze, Verordnungen und weiteren Erlasse,
+c. die rechtsetzenden Vereinbarungen des Kantons mit Gemeinden,
+Organisationen, anderen Kantonen, dem Bund und dem Ausland,
+d. die Erlasse interkantonaler Organe, die unter Mitwirkung des Kantons Zürich geschaffen wurden,
+e. die Normalarbeitsverträge und allgemeinverbindlichen Gesamtarbeitsverträge.
+3 Weitere Beschlüsse und Vereinbarungen können in der OS veröffentlicht werden, wenn ein hinreichendes öffentliches Interesse besteht.
+4 Die Veröffentlichung in der OS erfolgt, sobald das Datum des
+teilweisen oder umfassenden Inkrafttretens feststeht.
+5 Zur OS wird ein Register geführt.
 
-§ 6. Der Regierungsrat regelt die Einzelheiten über Preis, Abgabe und Bezug der amtlichen Publikationsorgane.
+Loseblattsammlung
 
-II. Arten und Zeitpunkt der Veröffentlichung
-Ordentliche
-Publikation
+§ 7. 1 Die Loseblattsammlung (LS) umfasst die in der OS veröffentlichten Erlasse und rechtsetzenden Vereinbarungen in ihrer aktuell
+geltenden Fassung.
+2 Sie wird nach Sachgebieten geordnet.
+3 Zur LS wird ein Register geführt.
 
-§ 7. Die ordentliche Publikation erfolgt in der Offiziellen Gesetzessammlung.
+Verweisung auf
+Normen Dritter
 
-Ausserordentliche
-Publikation
+§ 8. 1 Verweist ein in der LS veröffentlichter Erlass auf von Dritten erlassene Normen, die nicht in einem amtlichen Publikationsorgan
+veröffentlicht sind, gibt eine Fussnote die Verwaltungsstelle oder die
+Internetadresse an, bei der die Normen eingesehen oder bezogen werden können.
+2 Der Regierungsrat kann die Dritten verpflichten, die Normen zur
+öffentlichen Einsichtnahme aufzulegen oder öffentlich zugänglich zu
+machen. Er regelt die Entschädigung. Allfällige Entschädigungsansprüche der Dritten richten sich sinngemäss nach den §§ 183bis–183quater EG
+ZGB6.
 
-§ 8. 1 Eine Bekanntmachung erfolgt auf andere Weise, wenn
-a. dies zur Sicherstellung der Wirkung unerlässlich ist,
-b. die ordentliche Veröffentlichung vor dem Inkrafttreten wegen
-Dringlichkeit oder anderer ausserordentlicher Verhältnisse nicht
-möglich ist.
-2 Die Publikation in der Offiziellen Gesetzessammlung hat sobald
-als möglich zu erfolgen.
+Massgeblicher
+Wortlaut
 
-Veröffentlichung durch
-Verweisung
+§ 9. Weicht der in der LS veröffentlichte Wortlaut eines Textes
+von demjenigen in der OS ab, gilt der Text der OS. Die LS wird entsprechend berichtigt.
 
-§ 9. Rechtsetzende Erlasse sowie Teile davon, die sich wegen ihres besonderen Charakters nicht für die Veröffentlichung in der Offiziellen Gesetzessammlung eignen, werden in dieser angezeigt und auf
-Verlangen abgegeben. Dies geschieht insbesondere, wenn sie
-a. technischer Natur sind und sich nur an Fachleute wenden,
-b. sich aus besonderen, namentlich drucktechnischen Gründen nicht
-für die Publikation in den Gesetzessammlungen eignen.
+2
 
-Veröffentlichung,
+Publikationsgesetz (PublG)
+
+170.5
+
+§ 10. 1 Erlasse und rechtsetzende Vereinbarungen werden in der Veröffentlichung
+Regel spätestens fünf Tage vor ihrem Inkrafttreten in der OS veröffent- und
 Inkrafttreten
+licht.
+2 Der Regierungsrat bestimmt das Datum des Inkrafttretens, soweit
+der Erlass oder die rechtsetzende Vereinbarung dies nicht regelt.
 
-§ 10. 1 Die Veröffentlichung rechtsetzender Erlasse soll mindestens zehn Tage vor ihrem Inkrafttreten erfolgen.
-2 Ist der Zeitpunkt des Inkrafttretens eines rechtsetzenden Erlasses
-nicht festgelegt, wird er vom Regierungsrat bestimmt.
+B. Amtsblatt
+§ 11. 1 Im Amtsblatt werden amtliche Texte veröffentlicht, deren Amtsblatt
+Veröffentlichung rechtlich vorgeschrieben ist.
+2 Weitere amtliche Texte können darin veröffentlicht werden, wenn
+ein hinreichendes öffentliches Interesse besteht.
+3 Das Amtsblatt ist nach Sachgebieten gegliedert und mit einer
+Suchfunktion ausgestattet.
+4 Der Regierungsrat regelt in einer Verordnung die Gegenstände im
+Einzelnen, die Aufnahme nicht amtlicher Anzeigen sowie die Erscheinungsweise.
 
-Informatikunterstützte
-Informationssysteme
+C. Anderweitige amtliche Publikationen
+§ 12. Der Regierungsrat kann für bestimmte Sachgebiete sowie für Andere amtliche
+interkantonale Vereinbarungen und Erlasse interkantonaler Organe Publikationsorgane
+ein anderes amtliches Publikationsorgan bezeichnen.
+§ 13. Amtliche Texte können vorerst auf andere Weise veröffent- Ausserordentlicht werden, wenn dies zur Sicherstellung der beabsichtigten Wirkung liche Veröffentder Veröffentlichung, wegen Dringlichkeit oder wegen ausserordent- lichung
+licher Umstände erforderlich ist.
 
-§ 11. Die amtlichen Publikationsorgane werden soweit als möglich zusätzlich auf informatikunterstützten Informationssystemen der
-Öffentlichkeit zugänglich gemacht.
+D. Gemeinsame Bestimmungen
+§ 14. 1 Die rechtswirksame Veröffentlichung erfolgt unter Vor- Rechtswirksame
+behalt abweichender Bestimmungen in der Regel einmalig und aus- Veröffentlichung
+schliesslich im Amtsblatt und nach Massgabe von § 6 in der OS.
+2 Die Veröffentlichung kann durch Verweisung auf eine andere
+Fundstelle erfolgen, wenn der amtliche Text für die amtlichen Publikationsorgane nicht geeignet ist. Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
 
-Veröffentlichung durch
-Dritte
-
-§ 12. 1 Der Regierungsrat kann Dritte mit der Herausgabe der
-amtlichen Publikationsorgane betrauen.
-2 Die mechanische oder elektronische Übernahme der amtlichen
-Publikationsorgane und deren Verwertung in unveränderter Form bedürfen einer Bewilligung.
-
-2
-
-Publikationsgesetz
-
-170.5
-
-III. Rechtswirkungen
-§ 13. 1 Rechtsetzende Erlasse verpflichten nur, wenn sie nach Wirkungen
-diesem Gesetz bekanntgemacht worden sind.
-2 Wird ein rechtsetzender Erlass durch Verweisung oder auf ausserordentlichem Weg bekanntgemacht, bleibt den Betroffenen der Nachweis offen, dass sie ihn nicht kannten und ihn trotz pflichtgemässer
-Sorgfalt nicht kennen konnten.
-§ 14. 1 Auf der Staatskanzlei und im Staatsarchiv können die amt- Recht zur
-lichen kantonalen Publikationsorgane eingesehen werden, einschliess- Einsichtnahme
-lich der Erlasse, die durch Verweisung gemäss § 9 veröffentlicht wurden.
-2 Auf den Gemeindekanzleien kann jede Person
-a. die Offizielle Gesetzessammlung ab Band 53,
-b. die Loseblattsammlung sowie
-c. das Amtsblatt des laufenden und des vergangenen Jahres einsehen.
-3 Auf der Staatskanzlei und im Staatsarchiv kann jede Person
-a. die Amtliche und die Systematische Sammlung des Bundesrechts
-einsehen,
-b. den vollständigen Text ausserordentlich bekanntgemachter Bundeserlasse, die in der Amtlichen Sammlung des Bundesrechts noch
-nicht veröffentlicht wurden, einsehen und beziehen.
-
-IV. Schlussbestimmungen
-§ 15. Das Kantonsratsgesetz vom 5. April 1981 wird wie folgt Änderung bisherigen Rechts
-geändert: . . .2
-§ 16. Das Gesetz betreffend die Einführung eines Amtsblattes Aufhebung bisherigen Rechts
-vom 18. Dezember 1833 wird aufgehoben.
-§ 17. 1 Dieses Gesetz untersteht der Volksabstimmung.
-2 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens3.
-
-1
-
-OS 54, 793.
-Text siehe OS 54, 795.
-3 In Kraft seit 1. Januar 1999 (OS 54, 904).
-2
-
-1. 7. 09 - 65
+1. 1. 18 - 99
 
 3
+
+170.5
+
+Publikationsgesetz (PublG)
+
+Form der
+Veröffentlichung
+
+§ 15. 1 Die amtlichen Publikationsorgane werden auf einer Internetseite des Kantons veröffentlicht.
+2 Die Stelle, die für die Herausgabe der amtlichen Publikationsorgane zuständig ist, stellt deren Authentizität und Integrität durch
+geeignete Massnahmen sicher.
+3 Die amtlichen Publikationsorgane können zusätzlich ganz oder
+teilweise in gedruckter Form veröffentlicht werden. Die elektronische
+Fassung ist die massgebende.
+4 Der Regierungsrat regelt in einer Verordnung, wann und wie häufig OS und Amtsblatt veröffentlicht und ob diese in gedruckter Form
+herausgegeben werden.
+
+Berichtigungen
+
+§ 16. 1 Die Stelle, die für die Herausgabe der amtlichen Publikationsorgane zuständig ist, berichtigt veröffentlichte amtliche Texte, die
+a. nicht dem Beschluss der erlassenden Instanz entsprechen,
+b. inhaltlich bedeutungslose Rechtschreib-, Grammatik- oder Darstellungsfehler enthalten,
+c. sinnstörende formale Fehler, insbesondere falsche Verweisungen
+und gesetzestechnische oder terminologische Unstimmigkeiten, aufweisen.
+2 Berichtigungen werden im Publikationsorgan, das den Fehler aufweist, veröffentlicht.
+3 § 45 des Kantonsratsgesetzes vom 5. April 19815 bleibt vorbehalten.
+
+In Rechtsmittelverfahren
+geänderte
+Erlasse
+
+§ 17. Wird ein Erlass in einem Rechtsmittelverfahren ganz oder
+teilweise aufgehoben oder geändert, wird dies in der OS und in der LS
+veröffentlicht.
+
+3. Abschnitt: Behördenverzeichnis
+Zweck
+
+§ 18. Das Behördenverzeichnis informiert über die geltende Organisation der Behörden und der Verwaltung sowie deren personelle
+Besetzung.
+
+Form und
+Herausgabe
+
+§ 19. 1 Das Behördenverzeichnis wird im Internet veröffentlicht.
+2 Es kann zusätzlich als Staatskalender in gedruckter Form veröffentlicht werden.
+3 Aus den Eintragungen im Behördenverzeichnis können weder
+Rechte noch Pflichten abgeleitet werden.
+4 Im Behördenverzeichnis können nicht amtliche Anzeigen veröffentlicht werden.
+4
+
+Publikationsgesetz (PublG)
+
+170.5
+
+4. Abschnitt: Datenschutz und Einsichtnahme
+§ 20. 1 Veröffentlichungen nach diesem Gesetz dürfen Personen- Datenschutz
+daten und besondere Personendaten gemäss § 3 des Gesetzes über die
+Information und den Datenschutz vom 12. Februar 20074 enthalten,
+soweit dies für eine in einem Gesetz vorgesehene Veröffentlichung
+notwendig ist.
+2 Die Verordnung legt die Zeiträume fest, während derer die Veröffentlichungen über eine Suchfunktion erschlossen werden. Sie berücksichtigt dabei insbesondere die Interessen der Öffentlichkeit und
+die privaten Interessen.
+§ 21. 1 In die im Internet veröffentlichten amtlichen Publikations- Einsichtnahme
+organe und das Behördenverzeichnis kann bei jeder Gemeinde Ein- a. in amtliche
+Publikationssicht genommen werden.
+organe und das
+2 Der Regierungsrat bezeichnet die Stelle, bei der in die VeröffentBehördenverzeichnis
+lichungen in gedruckter Form Einsicht genommen werden kann.
+§ 22. Der Regierungsrat bezeichnet in einer Verordnung die Stelle, b. in Erlasse des
+bei der die von Art. 18 des Publikationsgesetzes vom 18. Juni 20047 vor- Bundes und das
+Bundesblatt
+geschriebenen Inhalte eingesehen werden können.
+
+5. Abschnitt: Gebühren
+§ 23. 1 Die Einsichtnahme in die im Internet veröffentlichten amt- Einsichtnahme
+lichen Publikationsorgane und das Behördenverzeichnis sowie deren in elektronische
+Ausgaben
+Herunterladen für die individuelle Bearbeitung sind unentgeltlich.
+2 Zusätzliche Dienstleistungen sind kostenpflichtig.
+3 Der Regierungsrat kann in einer Verordnung besondere Anforderungen an die Verwertung der amtlichen Publikationsorgane und
+des Behördenverzeichnisses durch Dritte festlegen.
+§ 24. Der Bezug der amtlichen Publikationsorgane in gedruckter Bezug von
+Form, von Separatdrucken und des gedruckten Staatskalenders ist gedruckten
+Ausgaben
+kostenpflichtig.
+
+1. 1. 18 - 99
+
+5
+
+170.5
+
+Publikationsgesetz (PublG)
+
+Aufträge zur
+Veröffentlichung
+
+§ 25. 1 Veröffentlichungen in der OS sind unentgeltlich.
+2 Veröffentlichungen im Amtsblatt und im Behördenverzeichnis sind
+kostenpflichtig. Davon ausgenommen sind:
+a. Veröffentlichungen im Zusammenhang mit der kantonalen Rechtsetzung,
+b. Veröffentlichungen für die Ausübung des Stimm- und Wahlrechts
+und die weiteren politischen Rechte in Kantonsangelegenheiten,
+c. amtliche Bekanntmachungen im Behördenverzeichnis.
+3 Der Regierungsrat kann in einer Verordnung weitere Ausnahmen
+vorsehen.
+
+Regelung der
+Gebühren und
+Kosten
+
+§ 26. 1 Der Regierungsrat legt in einer Verordnung die gebührenpflichtigen Leistungen und die Gebührenansätze fest und regelt die
+Erhebung der Gebühren.
+2 Die Gebühren für nicht amtliche Anzeigen richten sich nach
+marktüblichen Konditionen.
+
+6. Abschnitt: Schlussbestimmungen
+Aufhebung
+bisherigen
+Rechts
+
+§ 27. Das Gesetz über die Gesetzessammlungen und das Amtsblatt (Publikationsgesetz) vom 27. September 1998 wird aufgehoben.
+§ 28. Das bisherige Recht wird gemäss Anhang geändert.
+
+Änderung
+bisherigen
+Rechts
+
+1
+
+OS 72, 527.
+Inkrafttreten: 1. Januar 2018 (ABl 2017-12-22).
+3 ABl 2014-11-07.
+4 LS 170.4.
+5 LS 171.1.
+6 LS 230.
+7 SR 170.512.
+8 Text siehe OS 72, 527.
+2
+
+6
+
+Publikationsgesetz (PublG)
+
+170.5
+
+Anhang
+Die nachstehenden Gesetze werden wie folgt geändert:
+a. Das Gemeindegesetz (GG) vom 6. Juni 1926 (LS 131.1): . . .8
+b. Das Kantonsratsgesetz (KRG) vom 5. April 1981 (LS 171.1): . . .8
+c. Das Verwaltungsrechtspflegegesetz (VRG) vom 24. Mai 1959
+(LS 175.2): . . .8
+d. Das Gastgewerbegesetz vom 1. Dezember 1996 (LS 935.11): . . .8
+
+1. 1. 18 - 99
+
+7
