@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "912.1"
 title: "Zivilstandsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/80089/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/185068/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16174"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 912.1
 
 Zivilstandsverordnung
-vom 14. Juni 2005 (Stand 1. Januar 2013)
+vom 14. Juni 2005 (Stand 1. Januar 2018)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -40,6 +40,14 @@ b) die Erfüllung der zivilstandsamtlichen Aufgaben;
 c) die Aufteilung der Verwaltungskosten.
 2
 
+Art. 2
+
+Zivilstandsbeamtin und Zivilstandsbeamter
+
+Die politische Gemeinde wählt die Zivilstandsbeamtin oder den Zivilstandsbeamten sowie die Leiterin oder den Leiter des Zivilstandsamtes und regelt die Stellvertretung. Sie stellt die Anstellungsverfügung der kantonalen Aufsichtsbehörde
+zu.
+1
+
 1
 2
 3
@@ -56,14 +64,6 @@ Art. 1 Abs. 1 der eidg Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
 nGS 40–62
 
 912.1
-Art. 2
-
-Zivilstandsbeamtin und Zivilstandsbeamter
-
-Die politische Gemeinde wählt die Zivilstandsbeamtin oder den Zivilstandsbeamten sowie die Leiterin oder den Leiter des Zivilstandsamtes und regelt die Stellvertretung. Sie stellt die Anstellungsverfügung der kantonalen Aufsichtsbehörde
-zu.
-1
-
 2
 
 Wählbar ist, wer die bundesrechtlichen Voraussetzungen 6 erfüllt.
@@ -81,10 +81,10 @@ Sonderzivilstandsamt
 Das Amt für Bürgerrecht und Zivilstand führt ein Sonderzivilstandsamt.
 
 Das Sonderzivilstandsamt beurkundet:
-a) ausländische Entscheide und Urkunden über den Zivilstand; 7
+a) ausländische Entscheide und Urkunden über den Zivilstand;7
 b) die testamentarische Anerkennung eines Kindes;8
 c) die Namensänderung;9
-d) die Adoption und deren Aufhebung. 10
+d) die Adoption und deren Aufhebung.10
 2
 
 Art. 4
@@ -106,6 +106,9 @@ Die kantonale Aufsichtsbehörde kann:
 a) Ausnahmen von der Aktenprüfungspflicht festlegen;
 b) zusätzlich Fälle der Aktenprüfungspflicht unterstellen.
 2
+
+Sie kann einzelne Zivilstandsbeamtinnen oder Zivilstandsbeamte von der Aktenvorlegungspflicht befreien, wenn sie über die erforderliche Sachkenntnis verfügen.
+3
 
 6
 7
@@ -129,9 +132,6 @@ Art. 15 a Abs. 2 und Art. 16 Abs. 6 der eidg Zivilstandsverordnung vom 28. April
 211.112.2.
 
 912.1
-Sie kann einzelne Zivilstandsbeamtinnen oder Zivilstandsbeamte von der Aktenvorlegungspflicht befreien, wenn sie über die erforderliche Sachkenntnis verfügen.
-3
-
 Art. 6
 
 Mitwirkungspflichten
@@ -182,18 +182,6 @@ Person.
 Sie leitet die Unterlagen der kantonalen Aufsichtsbehörde weiter, wenn die Personendaten später festgestellt werden.
 2
 
-12
-13
-14
-
-Art. 45a Abs. 1 und 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (SR
-210), Art. 77 Abs. 1 der eidg Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
-Art. 3 der eidg Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
-Art. 35 Abs. 4 der eidg Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
-
-3
-
-912.1
 Art. 10
 
 Findelkind
@@ -202,22 +190,26 @@ Die politische Gemeinde bezeichnet eine Dienststelle für die Entgegennahme der
 Meldung über das Auffinden eines Findelkindes.15
 1
 
+12
+13
+14
+15
+
+Art. 45a Abs. 1 und 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (SR
+210), Art. 77 Abs. 1 der eidg Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
+Art. 3 der eidg Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
+Art. 35 Abs. 4 der eidg Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
+Art. 38 Abs. 1 der eidg Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
+
+3
+
+912.1
 Die Dienststelle veranlasst umgehend die polizeilichen Ermittlungen und orientiert das zuständige Zivilstandsamt.
 2
 
 Art. 11*
 
-Veröffentlichung
-
-Die politische Gemeinde kann Geburten, Todesfälle, Trauungen und Eintragungen von Partnerschaften16 amtlich bekannt machen.
-1
-
-Den Verzicht auf die amtliche Bekanntmachung können verlangen:
-a) bei Geburten ein Elternteil;
-b) bei Todesfällen nächste Angehörige;
-c) bei Trauungen die Braut oder der Bräutigam;
-d) bei Eintragungen von Partnerschaften die Partnerin oder der Partner. 17
-2
+…
 
 Art. 12*
 
@@ -226,8 +218,8 @@ Mitteilung von Gerichtsurteilen, Verwaltungsverfügungen und Einbürgerungen
 Das Gericht oder die Verwaltungsbehörde meldet:
 a) im Kanton erlassene Gerichtsurteile, die eine Änderung des Personenstandes
 zur Folge haben, dem zuständigen Zivilstandsamt am Amtssitz des erstinstanzlichen Gerichtes;
-b) Unterstellung einer Person unter umfassende Beistandschaft sowie Aufhebung
-der umfassenden Beistandschaft dem zuständigen Zivilstandsamt am Wohnsitz der betroffenen Person;
+b) Unterstellung einer Person unter umfassende Beistandschaft sowie Aufhebung der umfassenden Beistandschaft dem zuständigen Zivilstandsamt am
+Wohnsitz der betroffenen Person;
 bbis) Feststellung der Wirksamkeit eines Vorsorgeauftrags für eine dauernd urteilsunfähige Person dem zuständigen Zivilstandsamt am Sitz der zuständigen
 Kindes- und Erwachsenenschutzbehörde;
 c) Einbürgerungen dem zuständigen Zivilstandsamt am neuen Heimatort;
@@ -235,56 +227,54 @@ d) Entlassungen aus dem Bürgerrecht und Verlust des Bürgerrechts dem zuständi
 e) Bürgerrechtsfeststellungen dem zuständigen Zivilstandsamt am Heimatort.
 1
 
-15
+Art. 13*
+
+Beurkundung von Gerichtsurteilen, Verwaltungsverfügungen und Einbürgerungen
+
+Das zuständige Zivilstandsamt beurkundet: 16
+a) die Änderung des Personenstandes aufgrund eines st.gallischen Gerichtsurteils am Amtssitz des erstinstanzlichen Gerichtes;
+abis) die gerichtliche Feststellung des Todes 17 am wahrscheinlichen Todesort der
+unter Anzeichen des Todes verschwundenen Person;
+b) …
+c) Einbürgerungen am neuen Heimatort;
+d) Entlassungen aus dem Bürgerrecht und Verlust des Bürgerrechts am bisherigen Heimatort;
+e) Bürgerrechtsfeststellungen, die eine Änderung im Personenstandsregister
+über den Besitz des Bürgerrechts zur Folge haben, am Heimatort.
+1
+
 16
 17
 
 4
 
-Art. 38 Abs. 1 der eidg Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
-Art. 57 Abs. 1 der eidg. Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
-Art. 57 Abs. 2 Bst. d der eidg. Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
+Art. 22 Abs. 4 der eidg Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
+Art. 34 und 42 des Schweizerischen Zivilgesetzbuches, SR 210.
 
 912.1
-Art. 13*
-
-Beurkundung von Gerichtsurteilen, Verwaltungsverfügungen und Einbürgerungen
-
-Das zuständige Zivilstandsamt beurkundet: 18
-a) die Änderung des Personenstandes aufgrund eines st.gallischen Gerichtsurteils am Amtssitz des erstinstanzlichen Gerichtes;
-abis) die gerichtliche Feststellung des Todes 19 am wahrscheinlichen Todesort der
-unter Anzeichen des Todes verschwundenen Person;
-b) …
-c) Einbürgerungen am neuen Heimatort;
-d) Entlassungen aus dem Bürgerrecht und Verlust des Bürgerrechts am bisherigen Heimatort;
-e) Bürgerrechtsfeststellungen, die eine Änderung im Personenstandsregister über
-den Besitz des Bürgerrechts zur Folge haben, am Heimatort.
-1
-
 Art. 14
 
 Beschwerdeverfahren
 
 Gegen Verfügungen der Zivilstandsbeamtin oder des Zivilstandsbeamten kann
 innert vierzehn Tagen beim Amt für Bürgerrecht und Zivilstand schriftlich und
-begründet Beschwerde20 geführt werden.
+begründet Beschwerde18 geführt werden.
 1
 
-Im Übrigen werden die Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196521 über den Rekurs sachgemäss angewendet.
+Im Übrigen werden die Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196519 über den Rekurs sachgemäss angewendet.
 2
 
 III. Schlussbestimmungen
 Art. 15
 
-22
+20
 
 Art. 16
 
-23
+21
 
 Art. 17
 
-24
+22
 
 Art. 18
 
@@ -292,7 +282,14 @@ Aufhebung bisherigen Rechts
 
 (3.)
 
-Die Verordnung über das Zivilstandswesen vom 19. April 1988 25 wird aufgehoben.
+Die Verordnung über das Zivilstandswesen vom 19. April 1988 23 wird aufgehoben.
+1
+
+Art. 19
+
+Vollzugsbeginn
+
+Dieser Erlass wird nach der Genehmigung durch den Bund ab 1. Juli 2005 angewendet.
 1
 
 18
@@ -301,11 +298,7 @@ Die Verordnung über das Zivilstandswesen vom 19. April 1988 25 wird aufgehoben.
 21
 22
 23
-24
-25
 
-Art. 22 Abs. 4 der eidg Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
-Art. 34 und 42 des Schweizerischen Zivilgesetzbuches, SR 210.
 Art. 90 Abs. 1 der eidg Zivilstandsverordnung vom 28. April 2004, SR 211.112.2.
 sGS 951.1.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -316,16 +309,6 @@ nGS 34–120 (sGS 912.1).
 5
 
 912.1
-Art. 19
-
-Vollzugsbeginn
-
-Dieser Erlass wird nach der Genehmigung durch den Bund ab 1. Juli 2005 angewendet.
-1
-
-6
-
-912.1
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
@@ -333,6 +316,7 @@ Erlass
 Art. 3
 Art. 5
 Art. 7a
+Art. 11
 Art. 11
 Art. 12
 Art. 12
@@ -344,6 +328,7 @@ geändert
 geändert
 eingefügt
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -354,6 +339,7 @@ nGS-Fundstelle
 46–36
 46–36
 42–28
+2017-053
 46–36
 48–47
 46–36
@@ -364,6 +350,7 @@ Erlassdatum
 23.11.2010
 23.11.2010
 21.11.2006
+05.09.2017
 23.11.2010
 11.12.2012
 23.11.2010
@@ -374,6 +361,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2018
 keine Angabe
 01.01.2013
 keine Angabe
@@ -387,6 +375,7 @@ eingefügt
 geändert
 geändert
 geändert
+aufgehoben
 
 nGS-Fundstelle
 40–62
@@ -397,6 +386,7 @@ nGS-Fundstelle
 46–36
 46–36
 48–47
+2017-053
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -408,6 +398,9 @@ Erlassdatum
 23.11.2010
 23.11.2010
 11.12.2012
+05.09.2017
+
+6
 
 Vollzugsbeginn
 01.07.2005
@@ -418,6 +411,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.01.2013
+01.01.2018
 
 Bestimmung
 Erlass
@@ -428,5 +422,4 @@ Art. 7a
 Art. 12
 Art. 13
 Art. 12
-
-7
+Art. 11
