@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.51"
 title: "Reglement über Organisation und Verfahren der Rekurskommission der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2010-01-01"
-source: "https://zh.odat.ch/cc/182.51-067.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/182.51-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23708"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -18,31 +18,31 @@ Die Synode beschliesst:
 
 # 1. Organisation
 
-###### § 1 Zusammensetzung, Amtsdauer (Art. 43, 44 KO)
+###### § 1[^2] Zusammensetzung, Amtsdauer
 
-<sup>1</sup> Die Rekurskommission besteht aus fünf nebenamtlichen Mitgliedern und drei Ersatzmitgliedern. Sie beurteilt Rekurse und übt die Aufsicht über die Kirchgemeinden und Zweckverbände aus.
+<sup>1</sup> Die Rekurskommission setzt sich aus fünf nebenamtlichen Mitgliedern zusammen.
 
-<sup>2</sup> Die Synode wählt die Präsidentin oder den Präsidenten und die Mitglieder und Ersatzmitglieder auf eine Amtsdauer von vier Jahren. Wiederwahl ist möglich.
+<sup>2</sup> Die Synode wählt die Präsidentin oder den Präsidenten und die Mitglieder auf eine Amtsdauer von vier Jahren. Wiederwahl ist möglich.
 
 <sup>3</sup> Die Rekurskommission konstituiert sich mit Ausnahme der Präsidentin oder des Präsidenten selber.
 
-###### § 2 Unabhängigkeit (Art. 43 KO)
+###### § 2 Unabhängigkeit
 
-<sup>1</sup> Die Rekurskommission ist in ihrer rechtsprechenden Tätigkeit unabhängig und nur dem Recht verpflichtet.
+<sup>1</sup> Die Rekurskommission ist unabhängig und nur dem Recht verpflichtet.[^2]
 
 <sup>2</sup> Sie erstellt den jährlichen Voranschlag und übt die Kreditkontrolle ihrer Kostenstelle aus.
 
 <sup>3</sup> Die Synode übt die administrative Aufsicht über die Geschäftsführung der Rekurskommission aus. Diese erstattet ihr jährlich Bericht über ihre Geschäftsführung.
 
-###### § 3 Besondere Ausstandsbestimmungen (Art. 49 KO)
+###### § 3 Besondere Ausstandsbestimmungen
 
 <sup>1</sup> Die Kommissionsmitglieder haben in Angelegenheiten der eigenen Kirchgemeinde oder des eigenen Zweckverbandes in den Ausstand zu treten.
 
-<sup>2</sup> Ist eine Sache Gegenstand eines Rekurses, bei der ein Kommissionsmitglied in der Aufsichtsfunktion über die Kirchgemeinden mitgewirkt hat, so hat es im Rekursverfahren in den Ausstand zu treten.
+<sup>2</sup> ...[^3]
 
-###### § 4 Organisation (Art. 46, 50, 52 KO)
+###### § 4 Organisation
 
-<sup>1</sup> Die Rekurskommission trifft aufsichtsrechtliche Entscheide und Rekursentscheide in Dreierbesetzung.
+<sup>1</sup> Die Rekurskommission entscheidet in Dreierbesetzung.[^2]
 
 <sup>2</sup> Sie gibt sich eine Geschäftsordnung.
 
@@ -64,29 +64,19 @@ Die Mitglieder der Rekurskommission sowie die Angestellten des Sekretariats habe
 
 Der Sitz der Rekurskommission befindet sich in Zürich.
 
-# 2. Aufsicht
-
-###### § 8 Aufsicht über die Kirchgemeinden (Art. 50 KO)
-
-<sup>1</sup> Die Rekurskommission übt die Aufsicht über die Kirchgemeinden aus. Die entsprechenden Bestimmungen des kantonalen Gemeindegesetzes[^2] sind als subsidiäres Recht sinngemäss anwendbar.
-
-<sup>2</sup> Sie wacht insbesondere darüber, dass die Kirchgemeindebehörden und Angestellten ihre Pflichten gemäss den gesetzlichen Vorschriften und im Sinne der Einvernehmlichkeit erfüllen.
-
-<sup>3</sup> Sie führt in jeder Kirchgemeinde mindestens alle zwei Jahre eine Visitation durch. Sie prüft dabei namentlich die Archive, Protokolle, Register und Verzeichnisse. Sie trifft die zur Behebung entdeckter Mängel erforderlichen Anordnungen.
-
-<sup>4</sup> Sie überwacht die Haushaltsführung der Kirchgemeinden. Sie nimmt zu diesem Zweck jährlich Stichproben vor.
+###### § 8[^3]
 
 # 3. Rekurse
 
-###### § 9 Verfahren (Art. 48 KO)
+###### § 9 Verfahren
 
-<sup>1</sup> Auf das Rekursverfahren sind die für das Verwaltungsgericht geltenden Bestimmungen des kantonalen Verwaltungsrechtspflegegesetzes[^3] und bei Rekursen nach Art. 47 lit. g der Kirchenordnung[^4] die für den Bezirksrat geltenden Bestimmungen des kantonalen Gesetzes über die politischen Rechte[^5] als subsidiäres Recht anwendbar. Vorbehalten bleiben abweichende Bestimmungen in diesem Reglement.
+<sup>1</sup> Auf das Rekursverfahren finden die Bestimmungen der Kirchenordnung Anwendung.[^2]
 
-<sup>2</sup> Die Revision von erstinstanzlichen Anordnungen und von Entscheiden der Rekurskommission richtet sich nach den Bestimmungen des kantonalen Verwaltungsrechtspflegegesetzes[^3] über die Revision.
+<sup>2</sup> Die Revision von erstinstanzlichen Anordnungen und von Entscheiden der Rekurskommission richtet sich nach den Bestimmungen des kantonalen Verwaltungsrechtspflegegesetzes[^4] über die Revision.
 
-###### § 10 Zuständigkeit bei Rekursen (Art. 47 KO)
+###### § 10 Zuständigkeit bei Rekursen
 
-<sup>1</sup> Die Rekurskommission entscheidet Rekurse gegen Anordnungen kirchlich-körperschaftlicher Organe, die ihr durch die Kirchenordnung[^4] zur Entscheidung zugewiesen sind, wenn die Verletzung kirchlich-körperschaftlichen Rechts geltend gemacht wird.
+<sup>1</sup> Die Zuständigkeit der Rekurskommission richtet sich nach Art. 47 KO[^5].[^2]
 
 <sup>2</sup> Wird gleichzeitig der staatliche Rechtsweg wegen Verletzung unmittelbar anwendbaren staatlichen Rechts beschritten, regelt sie das Vorgehen mit der zuständigen staatlichen Instanz in einem Meinungsaustausch.
 
@@ -140,13 +130,15 @@ Das Reglement tritt am 1. Januar 2010 zusammen mit dem kantonalen Kirchengesetz 
 
 ###### § 17
 
-Die im Zeitpunkt des Inkrafttretens hängigen Aufsichts- und Rechtsmittelverfahren führt die bisher zuständige Instanz zu Ende (§ 28 und 29 Abs. 2 VO zum KiG[^8] und zum GjG[^4]).
+Die im Zeitpunkt des Inkrafttretens hängigen Aufsichts- und Rechtsmittelverfahren führt die bisher zuständige Instanz zu Ende (§ 28 und 29 Abs. 2 VO zum KiG[^8] und zum GjG[^5]).
 
 [^1]: OS 64, 852.
-[^2]: LS 131.1.
-[^3]: LS 175.2.
-[^4]: LS 182.10.
-[^5]: LS 161.
+[^2]: Fassung gemäss B vom 29. Juni 2017 (OS 72, 458; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
+[^3]: Aufgehoben durch B vom 29. Juni 2017 (OS 72, 458; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
+[^4]: LS 175.2.
+[^5]: LS 182.10.
 [^6]: LS 180.11.
 [^7]: LS 184.1.
 [^8]: LS 180.1.
+[^9]: LS 131.1.
+[^10]: LS 161.
