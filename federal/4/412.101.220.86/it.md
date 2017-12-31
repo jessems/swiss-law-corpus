@@ -4,25 +4,25 @@ sr: "412.101.220.86"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/762"
 title: "Ordinanza della SEFRI del 3 novembre 2008 sulla formazione professionale di base Progettista meccanica/Progettista meccanico con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/762/20160101/it/xml/fedlex-data-admin-ch-eli-cc-2008-762-20160101-it-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/762/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2008-762-20180101-it-xml-5.xml"
 format: "akn"
 ---
 
 412.101.220.86
 
-Ordinanza della SEFRI**[^1]** <br>sulla formazione professionale di base <br>Progettista meccanica/Progettista meccanico <br>con attestato federale di capacità (AFC)
+Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Progettista meccanica/Progettista meccanico <br>con attestato federale di capacità (AFC)
 
-del 3 novembre 2008 (Stato 1° gennaio 2016)
+del 3 novembre 2008 (Stato 1° gennaio 2018)
 
 | 64208 | Progettista meccanica AFC/ Progettista meccanico AFC Konstrukteurin EFZ/Konstrukteur EFZ Dessinatrice-constructrice industrielle CFC/ Dessinateur-constructeur industriel CFC |
 |---|---|
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)*[^2]*, <br>di concerto con la Segreteria di Stato dell’economia (SECO),
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge federale del 13 dicembre 2002[^3] sulla formazione professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^4] sulla formazione professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza 5 del 28 settembre 2007[^5] <br>concernente la legge sul lavoro (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:
+ordina:[^4]
 
 # Sezione 1: Oggetto e durata
 
@@ -30,7 +30,7 @@ ordina:
 
 <sup>1</sup> La denominazione professionale è progettista meccanica AFC / progettista meccanico AFC.
 
-<sup>2</sup> I progettisti meccanici AFC sviluppano e realizzano in collaborazione con altri specialisti pezzi singoli e gruppi di costruzioni per apparecchi, macchine o installazioni come pure utensili e dispositivi di produzione. Elaborano ordini, mansionari o parti di progetti. Redigono documentazioni relative alla produzione, al montaggio e al controllo ed elaborano i dati relativi alla produzione. Per il funzionamento e la manutenzione dei prodotti curano la stesura di relative istruzioni e documentazione. Lavorano nel rispetto dell’efficienza energetica e delle risorse.[^6]
+<sup>2</sup> I progettisti meccanici AFC sviluppano e realizzano in collaborazione con altri specialisti pezzi singoli e gruppi di costruzioni per apparecchi, macchine o installazioni come pure utensili e dispositivi di produzione. Elaborano ordini, mansionari o parti di progetti. Redigono documentazioni relative alla produzione, al montaggio e al controllo ed elaborano i dati relativi alla produzione. Per il funzionamento e la manutenzione dei prodotti curano la stesura di relative istruzioni e documentazione. Lavorano nel rispetto dell’efficienza energetica e delle risorse.[^5]
 
 <sup>3</sup> I progettisiti meccanici AFC si distinguono per il loro modo di pensare e operare nel rispetto dei criteri economici ed ecologici. Realizzano gli ordini e i progetti in modo sistematico e autonomo. Sono abituati a lavorare in gruppo, si dimostrano flessibili e aperti nei confronti delle novità. Rispettano i principi della sicurezza sul lavoro, della protezione della salute e dell’ambiente.
 
@@ -87,13 +87,17 @@ La formazione approfondita comprende le seguenti competenze operative:
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 6
+###### Art. 6[^6]
 
-<sup>1</sup> All’inizio della formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+<sup>2</sup> Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
 
-<sup>3</sup> In deroga all’articolo 4 capoverso 1 OLL 5[^7] le persone in formazione possono essere coinvolte, a seconda del loro stato di formazione, per il servizio e la manutenzione di impianti, come macchine, motori d’avviamento, impianti di trasporto e la manipolazione di utensili che comportano un notevole pericolo d’infortunio, nonché per il servizio e la manutenzione di recipienti a pressione con contenuto nocivo, infiammabile o esplosivo. Tale deroga presuppone una formazione, istruzioni e sorveglianza maggiori, adeguate al più elevato pericolo d’infortunio.
+<sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
+
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+
+<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
 # Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
 
@@ -115,7 +119,7 @@ La formazione approfondita comprende le seguenti competenze operative:
 
 # Sezione 5: Piano di formazione e cultura generale
 
-###### Art. 9 Piano di formazione[^8]
+###### Art. 9 Piano di formazione[^7]
 
 <sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione emanato dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
 
@@ -129,12 +133,7 @@ Il piano di formazione:
 - d. definisce l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata della formazione di base;
 - e. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
 
-<sup>3</sup>
-
-Al piano di formazione sono allegati:
-
-- a. l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione;
-- b. le misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^8]
 
 ###### Art. 10 Cultura generale
 
@@ -344,24 +343,24 @@ Sono abrogati:
 
 <sup>3</sup> Le disposizioni concernenti l’esame parziale entrano in vigore il 1° gennaio 2011.
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-[^3]: RS 412.10
-[^4]: RS 412.101
-[^5]: RS 822.115
-[^6]: Versione del 9 novembre 2015, in vigore dal 1° gennaio 2016
-[^7]: RS 822.115.2
-[^8]: Versione del 9 novembre 2015, in vigore dal 1° gennaio 2016
+[^1]: RS 412.10
+[^2]: RS 412.101
+[^3]: RS 822.115
+[^4]: Nuovo testo giusta il n. I 58 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^6]: Nuovo testo giusta il n. II 58 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^7]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^8]: Nuovo testo giusta il n. III 17 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^9]: RS 412.101.241
-[^10]: Versione del 9 novembre 2015, in vigore dal 1° gennaio 2016
-[^11]: Abrogato il 9 novembre 2015, in vigore dal 1° gennaio 2016
-[^12]: Introdotto il 9 novembre 2015, in vigore dal 1° gennaio 2016
+[^10]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^11]: Abrogato il 9 nov. 2015, con effetto dal 1° gen. 2016.
+[^12]: Introdotto il 9 nov. 2015, in vigore dal 1° gen. 2016.
 [^13]: RS 412.101.241
-[^14]: Versione del 9 novembre 2015, in vigore dal 1° gennaio 2016
-[^15]: Versione del 9 novembre 2015, in vigore dal 1° gennaio 2016
-[^16]: Versione del 9 novembre 2015, in vigore dal 1° gennaio 2016
+[^14]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^15]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^16]: Versione del 9 nov. 2015, in vigore dal 1° gen. 2016.
 [^17]: RS 172.31
 [^18]: FF 1997 IV 768
 [^19]: FF 1997 IV 768
-[^20]: Introdotto il 9 novembre 2015, in vigore dal 1° gennaio 2016
-[^21]: Introdotto il 9 novembre 2015, in vigore dal 1° gennaio 2016
+[^20]: Introdotto il 9 nov. 2015, in vigore dal 1° gen. 2016.
+[^21]: Introdotto il 9 nov. 2015, in vigore dal 1° gen. 2016.
