@@ -4,27 +4,25 @@ sr: "412.101.220.76"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/46"
 title: "Ordonnance du SEFRI du 12 décembre 2007 sur la formation professionnelle initiale d'aide en technique du bâtiment avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/46/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-46-20130101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/46/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-46-20180101-fr-xml-1.xml"
 format: "akn"
 ---
 
 412.101.220.76
 
-Ordonnance du SEFRI**[^1]** <br>sur la formation professionnelle initiale <br>Aide en technique du bâtiment avec <br>attestation fédérale de formation professionnelle (AFP)
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’aide en technique du bâtiment avec attestation fédérale de formation professionnelle (AFP)**[^1]***
 
-du 12 décembre 2007 (Etat le 1<sup>er</sup> janvier 2013)
+du 12 décembre 2007 (Etat le 1<sup>er</sup> janvier 2018)
 
-| 47705 | Aide en technique du bâtiment AFP |
+| 47705 | Aide en technique du bâtiment AFP Haustechnikpraktikerin EBA/Haustechnikpraktiker EBA Addetta alla tecnica della costruzione CFP/ Addetto alla tecnica della costruzione CFP |
 |---|---|
-|  | Haustechnikpraktikerin EBA/Haustechnikpraktiker EBA |
-|  | Addetta alla tecnica della costruzione CFP/ Addetto alla tecnica della costruzione CFP |
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^2],<br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^3],<br>vu l’art. 50 de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail <br>(OLT 1)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:
+arrête:*[^5]*
 
 # Section 1 Objet, domaines spécifiques et durée
 
@@ -125,17 +123,21 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 - f. capacité de jugement et faculté de décision;
 - g. civilité.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 7
+###### Art. 7[^6]
 
-<sup>1</sup> Dès le début de la formation, les prestataires de la formation donnent aux personnes en formation des directives et des recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et ils les leur expliquent.
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup> En dérogation à l’art. 47, let. a, b et d, OLT 1, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, au service et à l’entretien d’installations et au maniement d’appareils qui comportent un risque élevé d’accident. Cette dérogation présuppose une formation, un encadrement ainsi qu’une surveillance étendus et adaptés au risque élevé d’accident ou au risque élevé pour la santé, que doivent refléter les objectifs évaluateurs en matière de sécurité au travail et de protection de la santé.
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-# Section 4 Parts assumées par les différents lieux de formation et <br>langue d’enseignement
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
+
+# Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
 ###### Art. 8 Parts assumées par les différents lieux de formation
 
@@ -179,9 +181,9 @@ En outre, le plan de formation fixe:
 
 ###### Art. 11 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
-# Section 6 Exigences posées aux prestataires de la formation initiale <br>en entreprise
+# Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
 ###### Art. 12 Exigences minimales posées aux formateurs
 
@@ -260,7 +262,7 @@ L’examen final porte sur les domaines de qualification ci-après selon les mod
 
 - a. travail pratique d’une durée de 8 heures. La personne en formation doit montrer, dans le cadre d’un travail pratique prescrit ou effectué dans un contexte donné, qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 2 heures. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 1 heure au maximum;
-- c. culture générale. L’examen final dans le domaine de qualification «culture générale» est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+- c. culture générale. L’examen final dans le domaine de qualification «culture générale» est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
 
 ###### Art. 19 Conditions de réussite, calcul et pondération des notes
 
@@ -320,7 +322,7 @@ Le bulletin de notes mentionne:
 - b. les notes de chaque domaine de qualification de l’examen final ainsi que la note d’expérience;
 - c. le domaine spécifique choisi.
 
-# Section 10 Commission suisse pour le développement professionnel et la qualité <br>de la formation des professions de la technique du bâtiment
+# Section 10 Commission suisse pour le développement professionnel et la qualité de la formation des professions de la technique du bâtiment
 
 ###### Art. 23
 
@@ -334,7 +336,7 @@ La Commission suisse pour le développement professionnel et la qualité de la f
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^7]. Elle s’auto-constitue.
+<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^9]. Elle s’auto-constitue.
 
 <sup>4</sup>
 
@@ -351,10 +353,12 @@ La commission est chargée des tâches suivantes:
 
 <sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 17 à 22) entrent en vigueur le 1<sup>er</sup> janvier 2010.
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.111
-[^5]: RS 412.101.241
-[^6]: RS 412.101.241
-[^7]: RS 172.31
+[^4]: RS 822.115
+[^5]: Nouvelle teneur selon le ch. I 52 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^6]: Nouvelle teneur selon le ch. II 52 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: RS 412.101.241
+[^8]: RS 412.101.241
+[^9]: RS 172.31
