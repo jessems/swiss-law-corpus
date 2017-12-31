@@ -4,25 +4,25 @@ sr: "412.101.221.89"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/851"
 title: "Verordnung des SBFI vom 5. November 2012 über die berufliche Grundbildung Anlagen- und Apparatebauerin/Anlagen- und Apparatebauer mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/851/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2012-851-20130101-de-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/851/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2012-851-20180101-de-xml-3.xml"
 format: "akn"
 ---
 
 412.101.221.89
 
-Verordnung des SBFI**<sup>[^1]</sup>**<br>über die berufliche Grundbildung <br>Anlagen- und Apparatebauerin/<br>Anlagen- und Apparatebauer <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
+Verordnung des SBFI <br>über die berufliche Grundbildung <br>Anlagen- und Apparatebauerin/<br>Anlagen- und Apparatebauer <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 5. November 2012 (Stand am 1. Januar 2013)
+vom 5. November 2012 (Stand am 1. Januar 2018)
 
 | 44727 | Anlagen- und Apparatebauerin EFZ/ Anlagen- und Apparatebauer EFZ Constructrice d’appareils industriels CFC/ Constructeur d’appareils industriels CFC Costruttrice d’impianti e apparecchi AFC/ Costruttore d’impianti e apparecchi AFC |
 |---|---|
 
-Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI), <br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft,
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG), auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV) und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung vom 28. September 2007[^4] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-verordnet:
+verordnet:*[^4]*
 
 # 1. Abschnitt: Gegenstand und Dauer
 
@@ -106,20 +106,17 @@ Die Schwerpunktausbildung umfasst folgende Handlungskompetenzen:
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 6
+###### Art. 6[^5]
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
 <sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-<sup>3</sup>
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden:
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
-- a. Arbeiten mit Maschinen, Ausrüstungen oder Werkzeugen, die mit Unfallgefahren verbunden sind, von denen anzunehmen ist, dass Jugendliche sie wegen mangelnden Sicherheitsbewusstsein oder wegen mangelnder Erfahrung oder Ausbildung nicht erkennen oder nicht abwenden können;
-- b. Arbeiten, bei denen eine erhebliche Brand-, Explosions-, Unfall-, Erkrankungs- oder Vergiftungsgefahr besteht.
-
-<sup>4</sup> Voraussetzung ist eine den erhöhten Gefährdungen angepasste verstärkte Ausbildung, Anleitung und Überwachung; diese werden in Ressourcen zu Arbeitssicherheit und Gesundheitsschutz im Bildungsplan festgelegt.
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 # 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 
@@ -176,7 +173,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 10 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^5] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
@@ -253,7 +250,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 - a. Teilprüfung, im Umfang von 11 Stunden. Dieser Qualifikationsbereich wird gegen Ende des zweiten Bildungsjahres geprüft. Geprüft werden grundlegende Berufsarbeiten. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Praktische Arbeit als individuelle praktische Arbeit (IPA) im Umfang von 24–80 Stunden oder als vorgegebene praktische Arbeit (VPA) im Umfang von 12–16 Stunden. Die zuständige kantonale Behörde entscheidet über die Prüfungsform. Dieser Qualifikationsbereich prüft eine Handlungskompetenz der Schwerpunktausbildung und wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - c. Berufskenntnisse, im Umfang von 4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich befragt.
-- d. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- d. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -301,9 +298,9 @@ Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichte
 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
 
 - a. Teilprüfung: 25 %;
-- a. praktische Arbeit: 25 %;
-- b. Berufskenntnisse: 30 %;
-- c. Allgemeinbildung: 20 %.
+- b. praktische Arbeit: 25 %;
+- c. Berufskenntnisse: 30 %;
+- d. Allgemeinbildung: 20 %.
 
 # 9. Abschnitt: Ausweise und Titel
 
@@ -352,8 +349,8 @@ Sie hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 28. März 2002[^7] über die Ausbildung und die Lehrabschlussprüfung der Anlagen- und Apparatebauer/Anlagen- und Apparatebauerin;
-- b. der Lehrplan vom 28. März 2002[^8] für den beruflichen Unterricht der Anlagen- und Apparatebauer/Anlagen- und Apparatebauerin.
+- a. das Reglement vom 28. März 2002[^8] über die Ausbildung und die Lehrabschlussprüfung der Anlagen- und Apparatebauer/Anlagen- und Apparatebauerin;
+- b. der Lehrplan vom 28. März 2002[^9] für den beruflichen Unterricht der Anlagen- und Apparatebauer/Anlagen- und Apparatebauerin.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 18. März 2002 über die Einführungskurse für Anlagen- und Apparatebauer/Anlagen- und Apparatebauerin wird widerrufen.
 
@@ -371,11 +368,12 @@ Es werden aufgehoben:
 
 <sup>3</sup> Die Bestimmungen über die Teilprüfung treten am 1. Januar 2015 in Kraft.
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: SR 822.115
-[^5]: SR 412.101.241
+[^1]: SR 412.10
+[^2]: SR 412.101
+[^3]: SR 822.115
+[^4]: Fassung gemäss Ziff. I 138 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 138 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^6]: SR 412.101.241
-[^7]: BBl 2002 7350
+[^7]: SR 412.101.241
 [^8]: BBl 2002 7350
+[^9]: BBl 2002 7350
