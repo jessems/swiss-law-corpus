@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.621"
 title: "Organisationsreglement des Verwaltungsgerichts"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/123726/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/123728/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22255"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 162.621
 
 Organisationsreglement des Verwaltungsgerichts (OrR VG)
-vom 22.09.2010 (Stand 01.01.2014)
+vom 22.09.2010 (Stand 01.01.2018)
 
 Das Verwaltungsgericht des Kantons Bern,
 in Ausführung von Artikel 12 und Artikel 51 Absatz 2 Buchstabe b des Gesetzes
@@ -387,8 +387,8 @@ Die sozialversicherungsrechtliche und die verwaltungsrechtliche Abteilung sowie 
 beurteilen die ihnen zugewiesenen Streitigkeiten und erfüllen weitere Aufgaben.
 2
 
-Die sozialversicherungsrechtliche Abteilung beurteilt neben den ihr durch das
-GSOG zugewiesenen Streitigkeiten auch jene aus dem Gebiet des Sozialhilferechts. *
+…*
+
 3
 
 Die Abteilungen organisieren sich selbst, soweit die Organisation nicht durch
@@ -417,7 +417,11 @@ Die Präsidentin oder der Präsident der sozialversicherungsrechtlichen Abteilun
 3
 
 Die Abteilungspräsidentin oder der Abteilungspräsident bezeichnet die Richterinnen und Richter, die für einzelne Geschäfte in einer anderen Abteilung mitwirken.
+4
 
+Sie oder er stellt der Geschäftsleitung zusammen mit der Generalsekretärin
+oder dem Generalsekretär Antrag auf Anstellung und Zuteilung des
+administrativen Personals.
 1)
 2)
 3)
@@ -432,11 +436,6 @@ Die Absätze 3 bis 6 entsprechen den bisherigen Absätzen 2 bis 5
 
 162.621
 
-4
-
-Sie oder er stellt der Geschäftsleitung zusammen mit der Generalsekretärin
-oder dem Generalsekretär Antrag auf Anstellung und Zuteilung des
-administrativen Personals.
 5
 
 Sie oder er wird durch die stellvertretende Abteilungspräsidentin oder den
@@ -471,22 +470,22 @@ Sie stellt ferner der Geschäftsleitung in folgenden Fällen Antrag:
 a
 b
 c
+d
 
 Genehmigung ihres Organisationsreglements,
 Wahl der Abteilungspräsidentin oder des Abteilungspräsidenten zuhanden
 des Plenums,
 Bezeichnung der neutralen Vorsitzenden des Schiedsgerichts in Sozialversicherungsstreitigkeiten und der Vertretung des Verwaltungsgerichts in
 weiteren richterlichen Behörden zuhanden des Plenums,
+Bezeichnung der Richterinnen und Richter, die in anderen Abteilungen
+oder in Arbeitsgruppen mitwirken,
 
 162.621
 
 10
 
-d
-
-Bezeichnung der Richterinnen und Richter, die in anderen Abteilungen
-oder in Arbeitsgruppen mitwirken,
 e
+
 Anstellung und Zuteilung der Gerichtsschreiberinnen und Gerichtsschreiber.
 4
 Die Abteilungskonferenz kann einzelfallweise oder ständige Ausschüsse bilden und diesen Aufgaben in ihrem Zuständigkeitsbereich übertragen.
@@ -901,6 +900,7 @@ Beschluss
 25.10.2012
 25.10.2012
 14.11.2013
+27.10.2016
 
 Inkrafttreten
 01.01.2011
@@ -915,6 +915,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2014
+01.01.2018
 
 Element
 Erlass
@@ -928,6 +929,7 @@ Art. 38 Abs. 1, e
 Art. 38a
 Art. 38b
 Art. 38c
+Art. 18 Abs. 2
 Art. 18 Abs. 2
 
 Änderung
@@ -943,6 +945,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
 
 BAG-Fundstelle
 10-79
@@ -957,6 +960,7 @@ BAG-Fundstelle
 13-22
 13-22
 14-2
+17-013
 
 19
 
@@ -965,6 +969,7 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 18 Abs. 2
 Art. 18 Abs. 2
 Art. 38
 Art. 38 Abs. 1
@@ -980,6 +985,7 @@ Art. 38c
 Beschluss
 22.09.2010
 14.11.2013
+27.10.2016
 25.10.2012
 25.10.2012
 25.10.2012
@@ -994,6 +1000,7 @@ Beschluss
 Inkrafttreten
 01.01.2011
 01.01.2014
+01.01.2018
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1008,6 +1015,7 @@ Inkrafttreten
 Änderung
 Erstfassung
 eingefügt
+aufgehoben
 Titel geändert
 geändert
 eingefügt
@@ -1022,6 +1030,7 @@ eingefügt
 BAG-Fundstelle
 10-79
 14-2
+17-013
 13-22
 13-22
 13-22
