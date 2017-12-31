@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "741.100"
 title: "Reglement betreffend die Strassensignalisation und -reklamen"
 lang: "fr"
-version: "1999-02-08"
-source: "https://www.lexfind.ch/tolv/97241/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/97243/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19124"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Règlement
 concernant la signalisation routière et la
 publicité sur les routes
-du 08.11.1989 (état 08.02.1999)
+du 08.11.1989 (état 01.01.2018)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 3 alinéa 2 de la loi d'application de la législation fédérale sur la
@@ -172,25 +172,26 @@ Art. 8
 
 Autorités compétentes
 
-A l'extérieur des localités, la pose de tout panneau-réclame ou annonce
-sur les voies publiques et à leurs abords jusqu'à une distance de 30 mètres
-du bord de la chaussée est soumise à une autorisation écrite délivrée par
-l'autorité cantonale compétente en matière de constructions sur préavis de
-la commission de signalisation et de la commune s'il s'agit de voies publiques communales.
+La pose ou la modification de réclames routières sur les voies publiques
+et à leurs abords jusqu'à un distance de 30 mètres du bord de la chaussée
+est soumise à une autorisation de construire délivrée par le conseil municipal, laquelle fait également office d'autorisation au sens de l'ordonnance fédérale sur la signalisation routière. *
 1
 
-En dehors de la zone des 30 mètres, les dispositions des règlements
-communaux et du droit cantonal des constructions sont applicables.
+La commission cantonale en charge de la signalisation routière rend une
+décision spéciale concernant la sécurité routière. En outre, si le projet de
+réclame routière est situé à l'extérieur de la zone à bâtir, une décision spéciale est rendue par la commission cantonale des constructions. Ces décisions, qui lient le conseil municipal, sont intégrées dans l'autorisation. *
 2
 
-A l'intérieur des localités, l'autorisation est donnée par l'autorité cantonale
-compétente en matière de constructions sur préavis de la commune et de
-la commission de signalisation.
+Le Conseil d'Etat exerce la haute surveillance en matière de réclames
+routières par l'intermédiaire du département compétent lequel peut ordonner, et au besoin prendre, les mesures nécessaires à la cessation du danger après avoir fixé un délai aux autorités défaillantes. *
 3
 
-La Police cantonale est compétente pour délivrer des autorisations temporaires (affiches, banderoles, etc.). Demeurent réservées les dispositions
-de la loi sur les affiches-réclames.
+En dehors de la zone des 30 mètres, la législation sur l’aménagement du
+territoire et sur les constructions s’applique. *
 4
+
+La Police cantonale est compétente pour délivrer des autorisations temporaires d'une durée maximale de 60 jours (affiches, banderoles, etc.). *
+5
 
 3 Dispositions communes
 Art. 9
@@ -207,6 +208,9 @@ juridiction administratives, la loi sur le régime communal et la législation e
 matière de construction.
 2
 
+4
+
+741.100
 Art. 10 *
 
 Frais
@@ -218,37 +222,28 @@ et émoluments fixés selon le tarif ci-après:
 
 a)
 
-4
+b)
 
 chantiers:
 1.
 autoroute
 2.
 route cantonale I
-
-Fr. 200
-Fr. 80
-
-741.100
 3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-
-b)
-
 route cantonale II (à faible trafic)
+4.
 route communale
+5.
 durée du chantier jusqu'à sept jours
+6.
 durée du chantier jusqu'à un mois
+7.
 durée du chantier jusqu'à six moi
+8.
 durée du chantier plus de six mois
+9.
 durée du chantier plus d'une année
-genre de signalisation: autoroute: bande
+10. genre de signalisation: autoroute: bande
 d'arrêt d'urgence
 11. genre de signalisation: autoroute: trafic sur
 une voie
@@ -268,6 +263,8 @@ par signal ou indicateur de direction
 2.
 pour signalisation hôtelière: par mât
 
+Fr. 200
+Fr. 80
 Fr. 50
 Fr. 40
 Fr. 30
@@ -294,6 +291,9 @@ mettre en place la signalisation autorisée.
 
 Les communes sont exonérées.
 
+5
+
+741.100
 Art. 11
 
 Abrogation des dispositions antérieures et entrée en vigueur
@@ -306,14 +306,11 @@ routière du 25 mai 1983.
 
 Il sera publié au Bulletin officiel.
 
-5
-
-741.100
 3
 
-6
-
 Il entre en vigueur simultanément à la LALCR.
+
+6
 
 741.100
 
@@ -340,14 +337,64 @@ Acte législatif
 
 Art. 10
 
+RO/AGS 1989 f 285,
+175 | d 289, 178
+BO/Abl. 6/1999
+
+15.12.2016
+
+01.01.2018
+
+Art. 8 al. 1
+
 première
 version
 révisé
 totalement
+modifié
 
-RO/AGS 1989 f 285,
-175 | d 289, 178
-BO/Abl. 6/1999
+15.12.2016
+
+01.01.2018
+
+Art. 8 al. 2
+
+modifié
+
+15.12.2016
+
+01.01.2018
+
+Art. 8 al. 3
+
+modifié
+
+15.12.2016
+
+01.01.2018
+
+Art. 8 al. 4
+
+modifié
+
+15.12.2016
+
+01.01.2018
+
+Art. 8 al. 5
+
+introduit
+
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
 
 7
 
@@ -366,23 +413,73 @@ Entrée en
 vigueur
 01.01.1990
 
+Modification
+
+Source publication
+
+01.01.2018
+
+première
+version
+modifié
+
+01.01.2018
+
+modifié
+
+15.12.2016
+
+01.01.2018
+
+modifié
+
+Art. 8 al. 4
+
+15.12.2016
+
+01.01.2018
+
+modifié
+
+Art. 8 al. 5
+
+15.12.2016
+
+01.01.2018
+
+introduit
+
 Art. 10
 
 20.01.1999
 
 08.02.1999
 
-8
-
-Modification
-
-Source publication
-
-première
-version
 révisé
 totalement
 
 RO/AGS 1989 f 285,
 175 | d 289, 178
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
 BO/Abl. 6/1999
+
+Art. 8 al. 1
+
+15.12.2016
+
+Art. 8 al. 2
+
+15.12.2016
+
+Art. 8 al. 3
+
+8

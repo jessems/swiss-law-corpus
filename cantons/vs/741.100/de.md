@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "741.100"
 title: "Reglement betreffend die Strassensignalisation und -reklamen"
 lang: "de"
-version: "1999-02-08"
-source: "https://www.lexfind.ch/tolv/97241/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/97243/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19124"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Reglement
 betreffend die Strassensignalisation und
 -reklamen
-vom 08.11.1989 (Stand 08.02.1999)
+vom 08.11.1989 (Stand 01.01.2018)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 3 Absatz 2 des Ausführungsgesetzes über die Bundesgesetzgebung betreffend den Strassenverkehr vom 30. September 1987
@@ -168,22 +168,30 @@ Art. 8
 
 Zuständige Behörden
 
-Ausserorts ist für sämtliches Aufstellen von Reklametafeln oder Ankündigungen auf öffentlichen Verkehrsadern und innerhalb 30 Metern von deren
-Rand eine schriftliche Bewilligung erforderlich. Diese wird durch die zuständige kantonale Behörde für das Bauwesen nach Anhörung der Kommission
-für Strassensignalisation oder durch die Gemeinde, wenn es sich um öffentliche Gemeindeverkehrsadern handelt, erteilt.
+Das Aufstellen oder das Ändern von Strassenreklamen auf öffentlichen
+Verkehrsadern und innerhalb 30 Metern von deren Rand unterliegt der
+Baubewilligungspflicht. Die Baubewilligung wird vom Gemeinderat erteilt,
+die auch als Bewilligung gemäss der eidgenössischen Signalisationsverordnung gilt. *
 1
 
-Ausserhalb der Zone von 30 Metern sind die Bestimmungen der Gemeindereglemente und das kantonale Baurecht anwendbar.
+Die Kantonale Kommission für Strassensignalisation erteilt eine Spezialbewilligung aus Sicht der Strassensicherheit. Zusätzlich erteilt die Kantonale Baukommission eine Spezialbewilligung für Strassenreklamen ausserhalb der Bauzone. Diese Spezialbewilligungen, die für den Gemeinderat
+verbindlich sind, werden in die Bewilligung integriert. *
 2
 
-Innerorts erteilt die zuständige kantonale Behörde für das Bauwesen die
-Bewilligung auf Vormeinung der Gemeinde und der Kommission für
-Strassensignalisation.
+Der Staatsrat übt die Oberaufsicht über die Strassenreklamen durch das
+zuständige Departement aus, das Massnahmen zur Beseitigung der Gefährdung anordnen und bei Bedarf selber ergreifen kann, wenn die säumige
+Behörde trotz angemessener Frist ihrer Pflicht nicht nachkommt. *
 3
 
-Die Kantonspolizei ist zuständig zur Erteilung von zeitlich begrenzten Bewilligungen (Plakate, Spruchbänder usw.). Vorbehalten bleiben die Bestimmungen des Gesetzes über die Plakatreklamen.
+Ausserhalb der Zone von 30 Metern sind die Bestimmungen des Raumplanungsrechts und der Baugesetzgebung anwendbar. *
 4
 
+Die Kantonspolizei ist für die Erteilung von zeitlich begrenzten Bewilligungen von maximal 60 Tagen zuständig (Plakate, Spruchbänder usw.). *
+5
+
+4
+
+741.100
 3 Allgemeine Bestimmungen
 Art. 9
 
@@ -192,9 +200,6 @@ Rechtsmittel
 Gegen die Entscheide der kantonalen Kommission für Strassensignalisation kann innert 30 Tagen nach Zustellung an den Staatsrat Rekurs eingereicht werden.
 1
 
-4
-
-741.100
 Im übrigen sind die Rechtsmittel gegen Entscheide aufgrund des vorliegenden Reglementes durch das Gesetz über das Verwaltungsverfahren
 und die Verwaltungsrechtspflege, das Gesetz über die Gemeindeordnung
 und die Baugesetzgebung geregelt.
@@ -230,6 +235,10 @@ Dauer der Baustelle bis zu 1 Monat
 Dauer der Baustelle bis zu 6 Monate
 Dauer der Baustelle mehr als 6 Monate
 
+9.
+
+Dauer der Baustelle mehr als ein Jahr
+
 Fr. 200
 Fr. 80
 Fr. 50
@@ -238,10 +247,6 @@ Fr. 30
 Fr. 50
 Fr. 80
 Fr. 100
-
-9.
-
-Dauer der Baustelle mehr als ein Jahr
 Fr. 200
 
 10.
@@ -257,34 +262,29 @@ Fr. 30
 Fr. 100
 Fr. 200
 
-13.
-
-14.
-15.
-16.
-
-Signalisationsart: Kantonsstrasse: ohne
-Eingriff auf die Fahrbahn (Gehsteige Fahrbahnrand)
-Signalisationsart: Kantonsstrasse: Baustellen ohne Leuchten oder Drehkellen
-Signalisationsart: Kantonsstrasse: Baustellen mit Leuchten oder Drehkellen
-Vorgesehener Eingriff der KSSK oder der
-Polizei, pro Intervention
-
-Fr. 20
-Fr. 40
-Fr. 90
-Fr. 100
 5
 
 741.100
+13.
+
 b)
 
+Signalisationsart: Kantonsstrasse: ohne
+Eingriff auf die Fahrbahn (Gehsteige Fahrbahnrand)
+14. Signalisationsart: Kantonsstrasse: Baustellen ohne Leuchten oder Drehkellen
+15. Signalisationsart: Kantonsstrasse: Baustellen mit Leuchten oder Drehkellen
+16. Vorgesehener Eingriff der KSSK oder der
+Polizei, pro Intervention
 private Signalisation:
 1.
 pro Signal oder Wegweiser
 2.
 für Hotelsignalisation: pro Pfosten
 
+Fr. 20
+Fr. 40
+Fr. 90
+Fr. 100
 Fr. 40
 Fr. 40
 
@@ -330,17 +330,63 @@ Erlass
 Erstfassung
 
 20.01.1999
+15.12.2016
 
 08.02.1999
+01.01.2018
 
 Art. 10
+Art. 8 Abs. 1
 
 totalrevidiert
+geändert
+
+15.12.2016
+
+01.01.2018
+
+Art. 8 Abs. 2
+
+geändert
+
+15.12.2016
+
+01.01.2018
+
+Art. 8 Abs. 3
+
+geändert
+
+15.12.2016
+
+01.01.2018
+
+Art. 8 Abs. 4
+
+geändert
+
+15.12.2016
+
+01.01.2018
+
+Art. 8 Abs. 5
+
+eingefügt
 
 Quelle Publikation
 RO/AGS 1989 f 285,
 175 | d 289, 178
 BO/Abl. 6/1999
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
 
 7
 
@@ -359,6 +405,46 @@ Inkrafttreten
 Änderung
 Erstfassung
 
+Art. 8 Abs. 1
+
+15.12.2016
+
+01.01.2018
+
+geändert
+
+Art. 8 Abs. 2
+
+15.12.2016
+
+01.01.2018
+
+geändert
+
+Art. 8 Abs. 3
+
+15.12.2016
+
+01.01.2018
+
+geändert
+
+Art. 8 Abs. 4
+
+15.12.2016
+
+01.01.2018
+
+geändert
+
+Art. 8 Abs. 5
+
+15.12.2016
+
+01.01.2018
+
+eingefügt
+
 Art. 10
 
 20.01.1999
@@ -372,4 +458,14 @@ totalrevidiert
 Quelle Publikation
 RO/AGS 1989 f 285,
 175 | d 289, 178
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
 BO/Abl. 6/1999
