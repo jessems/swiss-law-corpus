@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "633.410"
 title: "Reglement der Linthebene-Melioration"
 lang: "de"
-version: "2011-11-03"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/633.410/versions/72/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/633.410/versions/2382/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17064"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>der Linthebene-Melioration
 
-vom 03.11.2011 (Stand 03.11.2011)
+vom 03.11.2011 (Stand 01.01.2018)
 
 Der Aufsichtsrat der Linthebene-Melioration
 
@@ -117,9 +117,11 @@ als Reglement:[^2]
 
 ###### Art. 14 b) Verwaltungskommission und Rekurskommission
 
-<sup>1</sup> Die Entschädigung der Mitglieder der Verwaltungskommission und der Rekurskommission richtet sich nach der Verordnung über die Vergütungen an Kommissionen und Experten der staatlichen Verwaltung des Kantons St.Gallen vom 10. Februar 1970.[^5]
+<sup>1</sup> Die Entschädigung der Mitglieder der Verwaltungskommission und der Rekurskommission richtet sich nach der Verordnung des Kantons St.Gallen über die Höhe, Ausrichtung und Ablieferung von Vergütungen an die Mitglieder strategischer Leistungsorgane von Organisationen mit kantonaler Beteiligung vom 6. Oktober 2015[^5].\*
 
-<sup>2</sup> Das Werk trägt die Kosten.
+<sup>2</sup> Das volle Taggeld beträgt Fr. 1 000.–. Der Präsident der Verwaltungskommission erhält zusätzlich eine feste Vergütung von Fr. 5 000.–.\*
+
+<sup>3</sup> Das Werk trägt die Kosten.\*
 
 ###### Art. 15 c) Leitung
 
@@ -171,17 +173,23 @@ nGS 47–78
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 47–78 | 03.11.2011 | 03.11.2011 |
+| Art. 14, Abs. 1 | geändert | 2018-024 | 21.11.2017 | 01.01.2018 |
+| Art. 14, Abs. 2 | geändert | 2018-024 | 21.11.2017 | 01.01.2018 |
+| Art. 14, Abs. 3 | eingefügt | 2018-024 | 21.11.2017 | 01.01.2018 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 03.11.2011 | 03.11.2011 | Erlass | Grunderlass | 47–78 |
+| 21.11.2017 | 01.01.2018 | Art. 14, Abs. 1 | geändert | 2018-024 |
+| 21.11.2017 | 01.01.2018 | Art. 14, Abs. 2 | geändert | 2018-024 |
+| 21.11.2017 | 01.01.2018 | Art. 14, Abs. 3 | eingefügt | 2018-024 |
 
 [^1]: sGS 633.41 (im Kanton Schwyz SRSZ 312.320.1).
 [^2]: In Vollzug ab 3. November 2011.
 [^3]: sGS 633.41(im Kanton Schwyz SRSZ 312.320.1).
 [^4]: sGS 633.41 (im Kanton Schwyz SRSZ 312.320.1).
-[^5]: sGS 145.1.
+[^5]: sGS 145.2.
 [^6]: Art. 32 Abs. 1 Bst. a IKV, sGS 633.41.
 [^7]: Amtsblatt des Kantons St.Gallen vom 22. Dezember 1997, ABl 1997, 2667 ff.; Amtsblatt des Kantons Schwyz vom 2. Januar 1998, Seite 9 ff.
