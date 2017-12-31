@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Regolamento del 17 aprile 2008 del Tribunale amministrativo federale (RTAF)"
 short: "RTAF"
 lang: "it"
-version: "2017-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20171201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20171201-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ del Tribunale amministrativo federale
 173.320.1
 
 (RTAF)
-del 17 aprile 2008 (Stato 1° dicembre 2017)
+del 17 aprile 2008 (Stato 1° gennaio 2018)
 
 Il Tribunale amministrativo federale,
 visto l’articolo 16 capoverso 1 lettera a della legge del 17 giugno 20051
@@ -613,8 +613,7 @@ collettivamente negli affari di competenza della Corte plenaria o della Commissi
 amministrativa.
 2 Il presidente della Conferenza dei presidenti e il segretario generale firmano collet-
 
-tivamente negli affari di competenza della Conferenza dei presidenti, mentre il
-presidente della Conferenza dei presidenti e il presidente del Tribunale amministrativo federale firmano collettivamente le prese di posizione sui progetti di atti normativi.
+tivamente negli affari di competenza della Conferenza dei presidenti.11
 3 Il presidente del Tribunale amministrativo federale firma individualmente laddove
 
 l’affare è di sua esclusiva competenza.
@@ -628,7 +627,7 @@ Art. 18
 
 Numero e composizione
 
-1 Il Tribunale amministrativo federale consta di sei corti.11
+1 Il Tribunale amministrativo federale consta di sei corti.12
 2 Le corti sono composte dai giudici attribuiti loro dalla Corte plenaria.
 3 La Commissione amministrativa può ordinare ai giudici di prestare il loro concorso
 
@@ -646,8 +645,11 @@ amministrativa. Quest’ultima invita le corti interessate ad esprimersi in meri
 
 10
 11
+12
 
 RS 172.327.1
+Nuovo testo giusta il n. I della D del TAF del 12 dic. 2017, in vigore dal 1° gen. 2018
+(RU 2018 3).
 Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
 (RU 2016 1373).
 
@@ -671,7 +673,7 @@ Art. 21
 Organizzazione
 
 Le corti si organizzano autonomamente nella misura in cui i compiti e l’organizzazione non siano definiti dalla LTAF o dal presente regolamento.
-Art. 2212
+Art. 2213
 
 Corti riunite
 
@@ -688,23 +690,23 @@ votazione; altrimenti, la decisione gli spetta.
 5 La Conferenza dei presidenti regola la procedura delle corti riunite in una direttiva.
 6 Le corti IV, V e VI regolano la procedura delle corti IV, V e VI riunite. A questa
 
-procedura non si applica il capoverso 1.13
+procedura non si applica il capoverso 1.14
 Art. 23
 
 Competenze
 
 1 La prima corte giudica le cause che riguardano principalmente le infrastrutture,
 
-l’ambiente, i tributi e il personale, come pure i procedimenti secondo la legge federale del 25 settembre 201514 sulle attività informative. Esercita la vigilanza
-sull’attività delle Commissioni di stima e dei loro presidenti.15
+l’ambiente, i tributi e il personale, come pure i procedimenti secondo la legge federale del 25 settembre 201515 sulle attività informative. Esercita la vigilanza
+sull’attività delle Commissioni di stima e dei loro presidenti.16
 2 La seconda corte giudica le cause che riguardano principalmente l’economia, la
 
 concorrenza e la formazione.
 
-12
 13
 14
 15
+16
 
 10
 
@@ -722,14 +724,14 @@ Tribunale amministrativo federale. R
 
 3 La terza corte giudica le cause che riguardano principalmente le assicurazioni
 
-sociali e la sanità.16
+sociali e la sanità.17
 4 La quarta e la quinta corte giudicano le cause che riguardano principalmente il
 
-diritto d’asilo.17
+diritto d’asilo.18
 5 La sesta corte giudica le cause che riguardano principalmente il diritto degli strani-
 
-eri e la cittadinanza.18
-6 La ripartizione delle cause è regolata dettagliatamente nell’allegato.19
+eri e la cittadinanza.19
+6 La ripartizione delle cause è regolata dettagliatamente nell’allegato.20
 
 Art. 24
 
@@ -766,10 +768,10 @@ zione necessita dell’approvazione della Commissione amministrativa.
 della camera è scelto dai giudici della corte giusta l’articolo 20 LTAF; la sua nomina
 deve essere approvata dalla Commissione amministrativa. Le camere possono inoltre designare un sostituto del presidente della camera.
 
-16
 17
 18
 19
+20
 
 Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
 (RU 2016 1373).
@@ -950,7 +952,7 @@ corte non partecipi come ulteriore membro in virtù del regolamento della
 corte.
 
 3bis Il collegio giudicante può comprendere membri di corti diverse, in particolare se
-si tratta di statuire su quesiti concernenti ambiti giuridici comuni.20
+si tratta di statuire su quesiti concernenti ambiti giuridici comuni.21
 4 Le corti stabiliscono se e in che forma la composizione del collegio giudicante è
 
 resa nota alle parti.
@@ -980,7 +982,7 @@ care la motivazione della sentenza soltanto con il consenso di tutti i giudici i
 
 scritta è messa in circolazione per approvazione presso i membri del collegio giudicante. Il capoverso 1 si applica per analogia.
 
-20
+21
 
 14
 
@@ -1028,21 +1030,21 @@ Art. 38
 
 Diritto previgente: abrogazione e modifica
 
-1 Il regolamento del Tribunale amministrativo federale dell’11 dicembre 200621 è
+1 Il regolamento del Tribunale amministrativo federale dell’11 dicembre 200622 è
 
 abrogato.
-2 …22
+2 …23
 
 Art. 39
 
 Disposizione transitoria dell’articolo 19
 
-L’attribuzione dei giudici alle Corti da parte della Commissione giudiziaria conformemente all’articolo 173 numero 5 della legge del 13 dicembre 200223 sul Parlamento (disposizione transitoria dell’art. 40a) è vincolante fino al 31 dicembre 2008.
+L’attribuzione dei giudici alle Corti da parte della Commissione giudiziaria conformemente all’articolo 173 numero 5 della legge del 13 dicembre 200224 sul Parlamento (disposizione transitoria dell’art. 40a) è vincolante fino al 31 dicembre 2008.
 Sono fatti salvi trasferimenti per motivi rilevanti secondo l’articolo 19 capoverso 3.
 
-21
 22
 23
+24
 
 [RU 2006 5287]
 La mod. può essere consultata alla RU 2008 2189.
@@ -1068,7 +1070,7 @@ Disposizioni transitorie degli articoli 32 e 35
 1 Ai procedimenti pendenti si applica il nuovo diritto.
 2 I collegi giudicanti costituiti secondo l’articolo 25 capoversi 1–3 del regolamento
 
-dell’11 dicembre 200624 del Tribunale amministrativo federale prima dell’entrata in
+dell’11 dicembre 200625 del Tribunale amministrativo federale prima dell’entrata in
 vigore del presente regolamento rimangono intatti.
 Art. 42
 
@@ -1076,7 +1078,7 @@ Entrata in vigore
 
 Il presente regolamento entra in vigore il 1° giugno 2008.
 
-24
+25
 
 16
 
@@ -1086,7 +1088,7 @@ Il presente regolamento entra in vigore il 1° giugno 2008.
 
 Tribunale amministrativo federale. R
 
-Allegato25
+Allegato26
 (art. 23 cpv. 6)
 
 Ripartizione delle cause
@@ -1096,7 +1098,7 @@ Prima corte
 
 La prima corte giudica le cause in materia di:
 
-25
+26
 
 –
 
@@ -1501,7 +1503,7 @@ all’estero;
 
 –
 
-aiuto sociale giusta la legge federale del 26 settembre 201426 concernente
+aiuto sociale giusta la legge federale del 26 settembre 201427 concernente
 persone e istituzioni svizzere all’estero;
 
 –
@@ -1511,7 +1513,7 @@ soggiorno all’aeroporto (diritto degli stranieri);
 
 –
 
-divieto di lasciare la Svizzera giusta la legge federale del 21 marzo 199727
+divieto di lasciare la Svizzera giusta la legge federale del 21 marzo 199728
 sulle misure per la salvaguardia della sicurezza interna;
 
 –
@@ -1531,8 +1533,8 @@ corte).
 
 d’asilo.
 
-26
 27
+28
 
 20
 
