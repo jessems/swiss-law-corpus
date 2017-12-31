@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "832.115"
 title: "Ordonnance concernant la réduction des primes dans l'assurance-maladie"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/48442/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/48444/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9130"
 format: "pdf"
 ---
@@ -105,7 +105,7 @@ moins de 18 ans révolus.
 adultes de moins de 25 ans en formation qui sont à la charge de leurs
 parents, d'au moins la moitié de la prime cantonale moyenne fixée dans
 l'ordonnance du DFI relative aux primes moyennes de l'assurance
-obligatoire des soins pour le calcul des prestations complémentaires 5).
+obligatoire des soins pour le calcul des prestations complémentaires5).
 
 2
 
@@ -117,6 +117,10 @@ déterminant
 Art. 8 1 Le revenu imposable taxé définitivement pour l'avant-dernière
 année fiscale qui précède l'année d'assurance sert de base de calcul du
 revenu déterminant.
+1bis Par revenu imposable au sens du présent article, on entend le revenu
+
+déterminant pour le taux, soit le revenu suisse et étranger (revenu
+mondial).11)
 2 Le revenu imposable est corrigé de la manière suivante :
 
 a) le rendement ou l'excédent de dépenses provenant de la propriété
@@ -130,10 +134,11 @@ c) un montant supplémentaire par contribuable marié, veuf, divorcé ou
 séparé, sans enfant à charge, fixé chaque année est déduit;
 d) la déduction par contribuable avec enfant à charge est majorée d'un
 montant fixé chaque année;
-e) la déduction par enfant à charge est majorée d'un montant fixé chaque
-année;
-f) un pourcentage allant jusqu'à 5 % de la fortune imposable taxée
-définitivement est ajouté; il est arrêté chaque année.
+e) la déduction par enfant à charge est majorée d'un montant fixé
+chaque année;
+f)12) un pourcentage allant jusqu'à 5 % de la fortune imposable
+déterminante pour le taux (fortune mondiale) taxée définitivement est
+ajouté; il est arrêté chaque année.
 3 Pour les
 
 personnes imposées à la source, le revenu imposable taxé
@@ -157,15 +162,13 @@ a) En général
 
 Art. 9 1 Le montant total des subsides fédéraux et cantonaux est réparti
 sur le cercle des bénéficiaires défini par le Gouvernement.
+3
+
+832.115
 2
 
 A cet effet, les assurés sont regroupés en fonction de leur revenu
 déterminant exprimé en paliers de mille francs.
-
-3
-
-832.115
-
 3
 
 L'arrêté annuel fixe le montant maximal du revenu déterminant qui
@@ -175,15 +178,17 @@ revenu déterminant.
 b) Réduction
 totale des primes
 
-Art. 108)9) Une réduction totale de la prime est accordée aux catégories
-d'assurés suivantes :
-a) les bénéficiaires de prestations complémentaires à l'AVS/AI jusqu’à
+Art. 108)9)13)
+Une réduction totale de la prime est accordée aux
+catégories suivantes d'assurés domiciliés dans le canton du Jura :
+a)12) les bénéficiaires de prestations complémentaires à l'AVS/AI, jusqu’à
 concurrence de la prime de l'assureur qui offre, sur l'ensemble du
-territoire cantonal, la prime la plus avantageuse en tiers payant;
-b) les bénéficiaires de prestations d'aide sociale, y compris ceux qui
+territoire cantonal, la prime la plus avantageuse;
+b)
+les bénéficiaires de prestations d'aide sociale, y compris ceux qui
 pourraient obtenir de l'aide sociale s'ils ne bénéficiaient pas de la
-réduction de prime, jusqu'à concurrence de la prime de l'assureur qui
-offre, sur l'ensemble du territoire cantonal, la prime la plus
+réduction de prime, jusqu'à concurrence de la prime de l'assureur
+qui offre, sur l'ensemble du territoire cantonal, la prime la plus
 avantageuse en tiers payant.
 
 c) Couverture
@@ -217,6 +222,10 @@ L’organe de contrôle au sens de l’article 64a, alinéa 3, LAMal1) est
 l’organe de révision selon l’article 86 OAMal3).
 4
 
+4
+
+832.115
+
 SECTION 4 : Procédure
 Cercle des
 bénéficiaires
@@ -225,10 +234,6 @@ Art. 12 1 Les personnes soumises à l'obligation de s'assurer dans le
 Canton bénéficient, sur demande, de réductions de primes si leur revenu
 déterminant ne dépasse pas le montant maximal fixé par le
 Gouvernement.
-4
-
-832.115
-
 2 Les articles 10 et 18 demeurent réservés.
 
 Exceptions
@@ -274,6 +279,11 @@ les personnes assujetties à l'impôt à titre partiel et domiciliées dans le
 Canton;
  les personnes arrivées dans le Canton durant l'année qui précède
 l'année d'assurance.
+
+5
+
+832.115
+
 5 L'attestation des parents est également valable pour les enfants dont ils
 
 assument l'entretien.
@@ -285,10 +295,6 @@ nécessaires sur la formule de demande avec les annexes exigées et les
 transmet à la Caisse de compensation qui calcule le revenu déterminant
 sur la base de la décision de taxation remise par le Service des
 contributions ou l'assuré.
-
-5
-
-832.115
 2
 
 Les assurés imposés à la source joignent une attestation du dernier
@@ -338,6 +344,11 @@ de l'année au cours de laquelle la demande est déposée.
 En cas d'admission d'un assuré au cours de l'année, le droit à la
 réduction des primes naît le premier jour du mois de l'affiliation, à
 condition que la demande soit déposée avant la fin de cette année.
+
+6
+
+832.115
+
 3 Le droit à la réduction des primes prend fin le dernier jour du mois du
 
 décès ou du départ à l'étranger; il s'éteint dans tous les cas à la fin de
@@ -352,9 +363,6 @@ déterminant en cours d'année s'il a perdu son emploi.
 
 fiscale qui précède l'année d'assurance, un ajustement à la baisse du
 revenu déterminant.
-6
-
-832.115
 3 Les
 
 parents peuvent prétendre à une réduction de primes pour les
@@ -393,6 +401,10 @@ restant à la fin décembre de la même année, sur la base du montant des
 réductions de primes déterminé pour l’année d’assurance; la différence
 par rapport au décompte final (art. 24) est réglée au cours de l'année
 suivante, en général dans les trois mois.
+
+7
+
+832.115
 2 Il n'est pas versé d'intérêt sur les subsides à payer.
 
 Décompte des
@@ -410,10 +422,6 @@ et demander des renseignements aux organes de contrôle des assureurs.
 
 cantonal établi par la Caisse de compensation et résume ses
 constatations dans un rapport de révision.
-7
-
-832.115
-
 Restitution
 
 Art. 26 1 Les subsides cantonaux versés à tort doivent être restitués.
@@ -440,6 +448,10 @@ opposition.
 à recours à la Cour des assurances.
 3 La procédure est régie par le Code de procédure administrative 7).
 
+8
+
+832.115
+
 SECTION 7 : Dispositions transitoire et finales9)
 Disposition
 transitoire
@@ -452,10 +464,6 @@ Abrogation
 
 Art. 28 L'ordonnance du 21 novembre 1995 concernant la réduction des
 primes dans l'assurance-maladie est abrogée.
-
-8
-
-832.115
 
 Entrée en
 vigueur
@@ -481,8 +489,13 @@ RS 831.30
 le 1er janvier 2015
 9) Nouvelle teneur selon le ch. I de l'ordonnance du 3 novembre 2015, en vigueur
 depuis le 1er janvier 2016
-10) Introduit par le ch. I de l'ordonnance du 3 novembre 2015, en vigueur depuis le 1 er
-janvier 2016
+10) Introduit par le ch. I de l'ordonnance du 3 novembre 2015, en vigueur depuis le
+1er janvier 2016
+11) Introduit par le ch. I de l'ordonnance du 24 octobre 2017, en vigueur depuis le
+1er janvier 2018
+12) Nouvelle teneur selon le ch. I de l'ordonnance du 24 octobre 2017, en vigueur depuis
+le 1er janvier 2018
+13) Nouvelle teneur selon le ch. I de l'ordonnance du 12 décembre 2017
 2)
 
 9
