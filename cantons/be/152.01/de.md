@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/128518/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/128523/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation des Regierungsrates und der Verwaltung
 (Organisationsgesetz, OrG)
-vom 20.06.1995 (Stand 01.01.2017)
+vom 20.06.1995 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -252,7 +252,8 @@ Die Mitglieder des Regierungsrates dürfen unter Vorbehalt der folgenden Bestimm
 2
 
 Sie dürfen mit Genehmigung des Regierungsrates Verwaltungsorganen
-wirtschaftlicher oder gemeinnütziger Unternehmungen und Organisationen angehören, wenn es im Interesse des Kantons nötig ist. Der Regierungsrat informiert über die Tätigkeiten im Geschäftsbericht.
+wirtschaftlicher oder gemeinnütziger Unternehmungen und Organisationen
+angehören, wenn es im Interesse des Kantons nötig ist. Der Regierungsrat informiert über die Tätigkeiten im Geschäftsbericht.
 3
 
 In den letzten sechs Monaten vor dem Ausscheiden aus dem Amt dürfen Mitglieder des Regierungsrates mit Genehmigung des Regierungsrates eine
@@ -483,7 +484,8 @@ Art. 34
 Staatskanzlei
 1
 Die Staatskanzlei erfüllt die ihr zugewiesenen Stabsfunktionen sowie Aufgaben auf dem Gebiet der politischen Planung, der politischen Rechte, der amtlichen Veröffentlichung von Erlassen, der Information der Öffentlichkeit, der
-Sprachen, der begleitenden Rechtsetzung, der Betreuung bernjurassischer Angelegenheiten, der Gleichstellung von Frau und Mann und der Archivierung. *
+Sprachen, der begleitenden Rechtsetzung, der Betreuung bernjurassischer
+Angelegenheiten, der Gleichstellung von Frau und Mann und der Archivierung. *
 2
 
 Innerhalb der kantonalen Verwaltung hat die Staatskanzlei die gleiche Stellung wie eine Direktion.
@@ -522,14 +524,15 @@ Der Regierungsrat, die Direktionen und die Staatskanzlei können Sachverständig
 2
 
 Sie können Kommissionen mit Sachverständigen oder Vertretungen bestimmter Bevölkerungsgruppen einsetzen. In jeder Kommission sind beide Geschlechter wenn möglich zu mindestens 30 Prozent vertreten.
-3
-
-Die spezifischen Bedürfnisse der französischsprachigen Minderheit werden
-ebenfalls berücksichtigt.
 
 11
 
 152.01
+
+3
+
+Die spezifischen Bedürfnisse der französischsprachigen Minderheit werden
+ebenfalls berücksichtigt.
 
 2.3 Amtsbezirke *
 Art. 38
@@ -570,21 +573,21 @@ a
 b
 c
 d
-e
 
 Verwaltungsregion Berner Jura: Verwaltungskreis Berner Jura,
 Verwaltungsregion Seeland: Verwaltungskreise Biel/Bienne und Seeland,
 Verwaltungsregion Emmental-Oberaargau: Verwaltungskreise Emmental
 und Oberaargau,
 Verwaltungsregion Bern-Mittelland: Verwaltungskreis Bern-Mittelland,
-Verwaltungsregion Oberland: Verwaltungskreise Thun, ObersimmentalSaanen, Frutigen-Niedersimmental und Interlaken-Oberhasli.
 
 152.01
 
 12
 
-4
+e
 
+Verwaltungsregion Oberland: Verwaltungskreise Thun, ObersimmentalSaanen, Frutigen-Niedersimmental und Interlaken-Oberhasli.
+4
 Die Zugehörigkeit der Gemeinden zu einem Verwaltungskreis wird in Anhang
 2 umschrieben.
 5
@@ -1073,7 +1076,8 @@ der anliegenden Gemeinden.
 
 22
 
-12. Deutschsprachiger Amtsbezirk Konolfingen mit Hauptort Schlosswil:
+12. * Deutschsprachiger Amtsbezirk Konolfingen mit Hauptort Schlosswil (per
+1.1.2018 aufgehoben infolge Fusion mit Grosshöchstetten):
 a) * Einwohnergemeinde Allmendingen, Einwohnergemeinde Arni (BE),
 Einwohnergemeinde Biglen, Einwohnergemeinde Bowil, Einwohnergemeinde
 Brenzikofen,
@@ -1087,9 +1091,8 @@ Einwohnergemeinde
 Mirchel,
 Einwohnergemeinde Münsingen, Einwohnergemeinde Niederhünigen, Einwohnergemeinde Oberdiessbach, Einwohnergemeinde
 Oberhünigen, Einwohnergemeinde Oberthal, Einwohnergemeinde
-Oppligen, Einwohnergemeinde Rubigen, Einwohnergemeinde
-Schlosswil, Einwohnergemeinde Walkringen, Einwohnergemeinde
-Wichtrach, Einwohnergemeinde Worb, Einwohnergemeinde Zäziwil.
+Oppligen, Einwohnergemeinde Rubigen, Einwohnergemeinde Walkringen, Einwohnergemeinde Wichtrach, Einwohnergemeinde Worb,
+Einwohnergemeinde Zäziwil.
 13. Deutschsprachiger Amtsbezirk Laupen mit Hauptort Laupen:
 a) Einwohnergemeinde Clavaleyres, Einwohnergemeinde Ferenbalm,
 Einwohnergemeinde Frauenkappelen, Einwohnergemeinde Golaten,
@@ -1161,19 +1164,19 @@ Einwohnergemeinde Schwarzenburg.
 24
 
 22. Deutschsprachiger Amtsbezirk Seftigen mit Hauptort Belp:
-a) Einwohnergemeinde
+a) * Einwohnergemeinde
 Belp,
 Einwohnergemeinde
 Burgistein,
-Einwohnergemeinde Gelterfingen, Einwohnergemeinde Gerzensee,
-Einwohnergemeinde
-Gurzelen,
+Einwohnergemeinde Gerzensee, Einwohnergemeinde Gurzelen,
 Einwohnergemeinde
 Jaberg,
-Einwohnergemeinde Kaufdorf, Einwohnergemeinde Kehrsatz,
-Einwohnergemeinde Kirchdorf (BE), Einwohnergemeinde Kirchenthurnen, Einwohnergemeinde Lohnstorf, Einwohnergemeinde
-Mühledorf (BE), Einwohnergemeinde Mühlethurnen, Einwohnergemeinde Niedermuhlern, Einwohnergemeinde Noflen, Einwohnergemeinde Riggisberg, Einwohnergemeinde Rüeggisberg, Einwohnergemeinde Rümligen, Einwohnergemeinde Seftigen, Einwohnergemeinde Toffen, Einwohnergemeinde Uttigen, Einwohnergemeinde
-Wald (BE), Einwohnergemeinde Wattenwil,
+Einwohnergemeinde
+Kaufdorf,
+Einwohnergemeinde Kehrsatz, Einwohnergemeinde Kirchdorf (BE),
+Einwohnergemeinde Kirchenthurnen, Einwohnergemeinde Lohnstorf,
+Einwohnergemeinde Mühlethurnen, Einwohnergemeinde Niedermuhlern, Einwohnergemeinde Riggisberg, Einwohnergemeinde Rüeggisberg, Einwohnergemeinde Rümligen, Einwohnergemeinde Seftigen, Einwohnergemeinde Toffen, Einwohnergemeinde Uttigen,
+Einwohnergemeinde Wald (BE), Einwohnergemeinde Wattenwil,
 23. Deutschsprachiger Amtsbezirk Signau mit Hauptort Langnau:
 a) Einwohnergemeinde Eggiwil, Einwohnergemeinde Langnau im Emmental, Einwohnergemeinde Lauperswil, Einwohnergemeinde Röthenbach im Emmental, Einwohnergemeinde Rüderswil, Einwohnergemeinde Schangnau, Einwohnergemeinde Signau, Einwohnergemeinde Trub, Einwohnergemeinde Trubschachen.
 24. Deutschsprachiger Amtsbezirk Thun mit Hauptort Thun:
@@ -1336,30 +1339,29 @@ Deutschsprachige Verwaltungsregion Bern-Mittelland:
 a) * Verwaltungskreis Bern-Mittelland: Einwohnergemeinde Allmendingen, Einwohnergemeinde Arni, Einwohnergemeinde Bäriswil,
 Einwohnergemeinde Belp, Einwohnergemeinde Bern, Einwohnergemeinde Biglen, Einwohnergemeinde Bolligen, Einwohnergemeinde
 Bowil, Einwohnergemeinde Bremgarten bei Bern, Einwohnergemeinde Brenzikofen, Einwohnergemeinde Clavaleyres, Einwohnergemeinde Diemerswil, Einwohnergemeinde Deisswil bei Münchenbuchsee, Einwohnergemeinde Fraubrunnen, Einwohnergemeinde Ferenbalm, Einwohnergemeinde Frauenkappelen, Einwohnergemeinde
-Freimettigen, Einwohnergemeinde Gelterfingen, Einwohnergemeinde
-Gerzensee, Einwohnergemeinde Golaten, Einwohnergemeinde
-Grosshöchstetten, Einwohnergemeinde Guggisberg, Einwohnergemeinde Gurbrü, Einwohnergemeinde Häutligen, Einwohnergemeinde
-Herbligen, Einwohnergemeinde Iffwil, Einwohnergemeinde Ittigen,
-Einwohnergemeinde Jaberg, Einwohnergemeinde Jegenstorf,
-Einwohnergemeinde Kaufdorf, Einwohnergemeinde Kehrsatz,
-Einwohnergemeinde Kiesen, Einwohnergemeinde Kirchdorf (BE),
-Einwohnergemeinde Kirchenthurnen, Einwohnergemeinde Kirchlindach, Einwohnergemeinde Konolfingen, Einwohnergemeinde Köniz,
-Einwohnergemeinde Kriechenwil, Einwohnergemeinde Landiswil,
+Freimettigen, Einwohnergemeinde Gerzensee, Einwohnergemeinde
+Golaten, Einwohnergemeinde Grosshöchstetten, Einwohnergemeinde Guggisberg, Einwohnergemeinde Gurbrü, Einwohnergemeinde
+Häutligen, Einwohnergemeinde Herbligen, Einwohnergemeinde Iffwil, Einwohnergemeinde Ittigen, Einwohnergemeinde Jaberg,
+Einwohnergemeinde Jegenstorf, Einwohnergemeinde Kaufdorf,
 Einwohnergemeinde
-Laupen,
+Kehrsatz,
 Einwohnergemeinde
-Linden,
-Einwohnergemeinde Lohnstorf, Einwohnergemeinde Mattstetten,
+Kiesen,
+Einwohnergemeinde Kirchdorf (BE), Einwohnergemeinde Kirchenthurnen, Einwohnergemeinde Kirchlindach, Einwohnergemeinde
+Konolfingen, Einwohnergemeinde Köniz, Einwohnergemeinde Kriechenwil, Einwohnergemeinde Landiswil, Einwohnergemeinde Laupen, Einwohnergemeinde Linden, Einwohnergemeinde Lohnstorf,
+Einwohnergemeinde Mattstetten, Einwohnergemeinde Meikirch,
+Einwohnergemeinde Mirchel, Einwohnergemeinde Moosseedorf,
+Einwohnergemeinde Mühleberg, Einwohnergemeinde Mühlethurnen,
+Einwohnergemeinde Münchenbuchsee, Einwohnergemeinde Münchenwiler, Einwohnergemeinde Münsingen, Einwohnergemeinde
+Muri bei Bern, Einwohnergemeinde Neuenegg, Einwohnergemeinde
+Niederhünigen, Einwohnergemeinde Niedermuhlern, Einwohnergemeinde Oberbalm, Einwohnergemeinde Oberdiessbach, Einwohnergemeinde Oberhünigen, Einwohnergemeinde Oberthal, Einwohnergemeinde
+Oppligen,
 Einwohnergemeinde
-Meikirch,
-Einwohnergemeinde
-Mirchel,
-Einwohnergemeinde Moosseedorf, Einwohnergemeinde Mühleberg,
-Einwohnergemeinde Mühledorf (BE), Einwohnergemeinde Mühlethurnen, Einwohnergemeinde Münchenbuchsee, Einwohnergemeinde Münchenwiler, Einwohnergemeinde Münsingen, Einwohnergemeinde Muri bei Bern, Einwohnergemeinde Neuenegg,
-Einwohnergemeinde Niederhünigen, Einwohnergemeinde Niedermuhlern, Einwohnergemeinde Noflen, Einwohnergemeinde Oberbalm,
-Einwohnergemeinde Oberdiessbach, Einwohnergemeinde Oberhünigen, Einwohnergemeinde Oberthal, Einwohnergemeinde Oppligen,
-Einwohnergemeinde Ostermundigen, Einwohnergemeinde Riggisberg, Einwohnergemeinde Rubigen, Einwohnergemeinde Rüeggisberg, Einwohnergemeinde Rümligen, Einwohnergemeinde Rüschegg, Einwohnergemeinde Schlosswil, Einwohnergemeinde Stettlen, Einwohnergemeinde Toffen, Einwohnergemeinde UrtenenSchönbühl, Einwohnergemeinde Vechigen, Einwohnergemeinde
-Schwarzenburg, Einwohnergemeinde Wald (BE), Einwohnergemein-
+Ostermundigen,
+Einwohnergemeinde Riggisberg, Einwohnergemeinde Rubigen,
+Einwohnergemeinde Rüeggisberg, Einwohnergemeinde Rümligen,
+Einwohnergemeinde Rüschegg, Einwohnergemeinde Stettlen,
+Einwohnergemeinde Toffen, Einwohnergemeinde Urtenen-Schönbühl, Einwohnergemeinde Vechigen, Einwohnergemeinde Schwarzenburg, Einwohnergemeinde Wald (BE), Einwohnergemeinde Walkringen, Einwohnergemeinde Wichtrach, Einwohnergemeinde Wiggiswil, Einwohnergemeinde Wileroltigen, Einwohnergemeinde Woh-
 
 152.01
 
@@ -1367,10 +1369,7 @@ Schwarzenburg, Einwohnergemeinde Wald (BE), Einwohnergemein-
 
 32
 
-de Walkringen, Einwohnergemeinde Wichtrach, Einwohnergemeinde
-Wiggiswil, Einwohnergemeinde Wileroltigen, Einwohnergemeinde
-Wohlen bei Bern, Einwohnergemeinde Worb, Einwohnergemeinde
-Zäziwil, Einwohnergemeinde Zollikofen, Einwohnergemeinde Zuzwil
+len bei Bern, Einwohnergemeinde Worb, Einwohnergemeinde Zäziwil, Einwohnergemeinde Zollikofen, Einwohnergemeinde Zuzwil
 (BE).
 Deutschsprachige Verwaltungsregion Oberland:
 a) Verwaltungskreis
@@ -1726,6 +1725,22 @@ Inkrafttreten
 
 01.01.2017
 
+22.11.2017
+
+01.01.2018
+
+22.11.2017
+
+01.01.2018
+
+22.11.2017
+
+01.01.2018
+
+22.11.2017
+
+01.01.2018
+
 Element
 Art. 30
 Titel A1
@@ -1757,6 +1772,14 @@ Art. 16 Abs. 2
 Art. 17 Abs. 4
 Art. A1-1 Abs. 1,
 12., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A1-1 Abs. 1,
+12.
+Art. A1-1 Abs. 1,
+12., a)
+Art. A1-1 Abs. 1,
+22., a)
 Art. A2-1 Abs. 1,
 4., a)
 
@@ -1825,6 +1848,22 @@ geändert
 geändert
 
 16-081
+
+geändert
+
+17-062
+
+geändert
+
+17-062
+
+geändert
+
+17-062
+
+geändert
+
+17-062
 
 152.01
 
@@ -2068,9 +2107,15 @@ Art. A1-1 Abs. 1,
 Art. A1-1 Abs. 1,
 9., a)
 Art. A1-1 Abs. 1,
+12.
+Art. A1-1 Abs. 1,
+12., a)
+Art. A1-1 Abs. 1,
 12., a)
 Art. A1-1 Abs. 1,
 14., a)
+Art. A1-1 Abs. 1,
+22., a)
 Art. A1-1 Abs. 1,
 26., a)
 Titel A2
@@ -2083,6 +2128,8 @@ Art. A2-1 Abs. 1,
 3., a)
 Art. A2-1 Abs. 1,
 3., b)
+Art. A2-1 Abs. 1,
+4., a)
 Art. A2-1 Abs. 1,
 4., a)
 
@@ -2147,6 +2194,14 @@ geändert
 
 15-88
 
+22.11.2017
+
+01.01.2018
+
+geändert
+
+17-062
+
 16.11.2016
 
 01.01.2017
@@ -2155,6 +2210,14 @@ geändert
 
 16-081
 
+22.11.2017
+
+01.01.2018
+
+geändert
+
+17-062
+
 28.10.2015
 
 01.01.2016
@@ -2162,6 +2225,14 @@ geändert
 geändert
 
 15-88
+
+22.11.2017
+
+01.01.2018
+
+geändert
+
+17-062
 
 28.10.2015
 
@@ -2218,3 +2289,11 @@ geändert
 geändert
 
 16-081
+
+22.11.2017
+
+01.01.2018
+
+geändert
+
+17-062

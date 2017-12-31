@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/128518/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/128523/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Loi
 sur l'organisation du Conseil-exécutif et de l'administration (Loi
 d'organisation, LOCA)
-du 20.06.1995 (état au 01.01.2017)
+du 20.06.1995 (état au 01.01.2018)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -1082,7 +1082,9 @@ b) Il comprend en outre les eaux du lac de Brienz touchant aux communes riverain
 
 152.01
 
-12. District germanophone de Konolfingen, ayant pour chef-lieu Schlosswil:
+12. * District germanophone de Konolfingen, ayant pour chef-lieu Schlosswil
+(abrogé au 1er janvier 2018, en raison de la fusion de Schlosswil avec
+Grosshöchstetten):
 a) * Commune municipale d'Allmendingen, Commune municipale d'Arni
 (BE), Commune municipale de Biglen, Commune municipale de Bowil, Commune municipale de Brenzikofen, Commune municipale de
 Freimettigen, Commune municipale de Grosshöchstetten, Commune
@@ -1090,8 +1092,8 @@ municipale de Häutligen, Commune municipale de Herbligen, Commune municipale de
 Commune municipale de Landiswil, Commune municipale de Linden, Commune municipale de Mirchel, Commune municipale de
 Münsingen, Commune municipale de Niederhünigen, Commune municipale d'Oberdiessbach, Commune municipale d'Oberhünigen,
 Commune municipale d'Oberthal, Commune municipale d'Oppligen,
-Commune municipale de Rubigen, Commune municipale de
-Schlosswil, Commune municipale de Walkringen, Commune municipale de Wichtrach, Commune municipale de Worb, Commune municipale de Zäziwil.
+Commune municipale de Rubigen, Commune municipale de Walkringen, Commune municipale de Wichtrach, Commune municipale de
+Worb, Commune municipale de Zäziwil.
 13. District germanophone de Laupen, ayant pour chef-lieu Laupen:
 a) Commune municipale de Clavaleyres, Commune municipale de Ferenbalm, Commune municipale de Frauenkappelen, Commune municipale de Golaten, Commune municipale de Gurbrü, Commune
 municipale de Kriechenwil, Commune municipale de Laupen, Commune municipale de Mühleberg, Commune municipale de Münchenwiler, Commune municipale de Neuenegg, Commune municipale de
@@ -1102,14 +1104,14 @@ municipale de Petit-Val, Commune municipale de Rebévelier, Commune municipale d
 Commune municipale de Saicourt, Commune mixte de Saules (BE),
 Commune municipale de Schelten, Commune municipale de Seehof,
 Commune municipale de Sorvilier, Commune municipale de Tavannes, Commune mixte de Valbirse.
-15. District francophone de La Neuveville, ayant pour chef-lieu La Neuveville:
-a) Commune municipale de La Neuveville, Commune mixte de Nods,
-Commune mixte de Plateau de Diesse.
 
 152.01
 
 24
 
+15. District francophone de La Neuveville, ayant pour chef-lieu La Neuveville:
+a) Commune municipale de La Neuveville, Commune mixte de Nods,
+Commune mixte de Plateau de Diesse.
 16. District germanophone de Nidau, ayant pour chef-lieu Nidau:
 a) Commune municipale d'Aegerten, Commune municipale de Bellmund, Commune municipale de Brügg, Commune municipale de
 Bühl, Commune municipale d'Epsach, Commune municipale de Hagneck, Commune municipale de Hermrigen, Commune municipale
@@ -1134,25 +1136,30 @@ Zweisimmen.
 20. District germanophone de Gessenay, ayant pour chef-lieu Saanen:
 a) Commune municipale de Gsteig, Commune municipale de Lauenen,
 Commune municipale de Saanen.
-21. District germanophone de Schwarzenbourg, ayant pour chef-lieu Schwarzenburg:
-a) Commune municipale de Guggisberg, Commune mixte de Rüschegg, Commune municipale de Schwarzenburg.
 
 25
 
 152.01
 
+21. District germanophone de Schwarzenbourg, ayant pour chef-lieu Schwarzenburg:
+a) Commune municipale de Guggisberg, Commune mixte de Rüschegg, Commune municipale de Schwarzenburg.
 22. District germanophone de Seftigen, ayant pour chef-lieu Belp:
-a) Commune municipale de Belp, Commune municipale de Burgistein,
-Commune municipale de Gelterfingen, Commune municipale de
-Gerzensee, Commune municipale de Gurzelen, Commune municipale de Jaberg, Commune municipale de Kaufdorf, Commune municipale de Kehrsatz, Commune municipale de Kirchdorf (BE), Commune municipale de Kirchenthurnen, Commune municipale de
-Lohnstorf, Commune municipale de Mühledorf (BE), Commune municipale de Mühlethurnen, Commune municipale de Niedermuhlern,
-Commune municipale de Noflen, Commune municipale de Riggisberg, Commune municipale de Rüeggisberg, Commune municipale
-de Rümligen, Commune municipale de Seftigen, Commune municipale de Toffen, Commune municipale d'Uttigen, Commune municipale de Wald (BE), Commune municipale de Wattenwil,
+a) * Commune municipale de Belp, Commune municipale de Burgistein,
+Commune municipale de Gerzensee, Commune municipale de Gurzelen, Commune municipale de Jaberg, Commune municipale de
+Kaufdorf, Commune municipale de Kehrsatz, Commune municipale
+de Kirchdorf (BE), Commune municipale de Kirchenthurnen, Commune municipale de Lohnstorf, Commune municipale de Mühlethurnen, Commune municipale de Niedermuhlern, Commune municipale
+de Riggisberg, Commune municipale de Rüeggisberg, Commune
+municipale de Rümligen, Commune municipale de Seftigen, Commune municipale de Toffen, Commune municipale d'Uttigen, Commune municipale de Wald (BE), Commune municipale de Wattenwil,
 23. District germanophone de Signau, ayant pour chef-lieu Langnau:
 a) Commune municipale d'Eggiwil, Commune municipale de Langnau
 im Emmental, Commune municipale de Lauperswil, Commune municipale de Rüthenbach im Emmental, Commune municipale de Rüderswil, Commune municipale de Schangnau, Commune municipale
 de Signau, Commune municipale de Trub, Commune municipale de
 Trubschachen.
+
+152.01
+
+26
+
 24. District germanophone de Thoune, ayant pour chef-lieu Thun:
 a) Commune municipale d'Amsoldingen, Commune municipale de Blumenstein, Commune municipale de Buchholterberg, Commune municipale d'Eriz, Commune municipale de Fahrni, Commune municipale de Forst-Längenbühl, Commune municipale de Heiligenschwendi, Commune municipale de Heimberg, Commune municipale de
 Hilterfingen, Commune municipale de Homberg, Commune municipale de Horrenbach–Buchen, Commune municipale d'Oberhofen am
@@ -1163,16 +1170,15 @@ municipale de Thun, Commune municipale d'Uebeschi, Commune
 municipale d'Uetendorf, Commune municipale d'Unterlangenegg,
 Commune municipale de Wachseldorn, Commune municipale de
 Zwieselberg.
-
-152.01
-b)
-
-26
-
-Il comprend en outre les eaux du lac de Thoune touchant aux communes riveraines.
+b) Il comprend en outre les eaux du lac de Thoune touchant aux communes riveraines.
 25. District germanophone de Trachselwald, ayant pour chef-lieu Trachselwald:
 a) Commune municipale d'Affoltern im Emmental, Commune municipale de Dürrenroth, Commune municipale d'Eriswil, Commune municipale de Huttwil, Commune municipale de Lützelflüh, Commune
 municipale de Rüegsau, Commune municipale de Sumiswald, Commune municipale de Trachselwald, Commune municipale de Walterswil (BE), Commune municipale de Wyssachen.
+
+27
+
+152.01
+
 26. District germanophone de Wangen, ayant pour chef-lieu Wangen:
 a) * Commune municipale d'Attiswil, Commune municipale de Berken,
 Commune municipale de Bettenhausen, Commune municipale de
@@ -1183,9 +1189,9 @@ de Rumisberg, Commune municipale de Seeberg, Commune municipale de Thörigen, Co
 Commune municipale de Walliswil bei Wangen, Commune municipale de Wangen an der Aare, Commune municipale de Wangenried,
 Commune municipale de Wiedlisbach, Commune mixte de Wolfisberg.
 
-27
-
 152.01
+
+28
 
 A2 Annexe 2 à l'article 39a *
 Art. A2-1 *
@@ -1210,10 +1216,11 @@ Sorvilier, Commune municipale de Tavannes, Commune municipale
 de Tramelan, Commune mixte de Valbirse, Commune municipale de
 Villeret.
 
-152.01
-2.
+29
 
-28
+152.01
+
+2.
 
 Région administrative bilingue du Seeland
 a) Arrondissement administratif de Biel/Bienne: Commune municipale
@@ -1240,11 +1247,10 @@ Walperswil, Commune municipale de Wengi, Commune municipale
 de Worben. Il comprend en outre les eaux du lac de Bienne jusqu'à
 la frontière cantonale Berne-Neuchâtel.
 
-29
-
 152.01
-
 3.
+
+30
 
 Région administrative germanophone de l'Emmental et de la Haute-Argovie
 a) * Arrondissement administratif de la Haute-Argovie: Commune municipale d'Aarwangen, Commune municipale d'Attiswil, Commune municipale d'Auswil, Commune municipale de Bannwil, Commune municipale de Berken, Commune municipale de Bettenhausen, Commune
@@ -1264,10 +1270,9 @@ Commune municipale de Walliswil bei Wangen, Commune municipale de Walterswil (BE
 Aare, Commune municipale de Wangenried, Commune municipale
 de Wiedlisbach, Commune mixte de Wolfisberg, Commune municipale de Wynau, Commune municipale de Wyssachen.
 
+31
+
 152.01
-
-30
-
 b) * Arrondissement administratif de l'Emmental: Commune municipale
 d'Aefligen, Commune municipale d'Affoltern im Emmental, Commune
 municipale d'Alchenstorf, Commune municipale de Bätterkinden,
@@ -1280,52 +1285,45 @@ Commune municipale de Signau, Commune municipale de Sumiswald, Commune municipal
 de Trub, Commune municipale de Trubschachen, Commune municipale d'Utzenstorf, Commune municipale de Willadingen, Commune
 municipale de Wynigen, Commune municipale de Wiler bei Utzenstorf, Commune municipale de Zielebach.
 
-31
-
 152.01
-
 4.
-
-Région administrative germanophone de Berne-Mittelland et arrondissement administratif de Berne-Mittelland
-
-152.01
 
 32
 
+Région administrative germanophone de Berne-Mittelland et arrondissement administratif de Berne-Mittelland
+
+33
+
+152.01
 a) * Commune municipale d'Allmendingen, Commune municipale d'Arni,
 Commune municipale de Bäriswil, Commune municipale de Belp,
 Commune municipale de Bern, Commune municipale de Biglen,
 Commune municipale de Bolligen, Commune municipale de Bowil,
 Commune municipale de Bremgarten bei Bern, Commune municipale de Brenzikofen, Commune municipale de Clavaleyres, Commune municipale de Diemerswil, Commune municipale de Deisswil
-bei Münchenbuchsee, Commune municipale de Fraubrunnen, Commune municipale de Ferenbalm, Commune municipale de Frauenkappelen, Commune municipale de Freimettigen, Commune municipale de Gelterfingen, Commune municipale de Gerzensee, Commune municipale de Golaten, Commune municipale de Grosshöchstetten, Commune municipale de Guggisberg, Commune municipale
-de Gurbrü, Commune municipale de Häutligen, Commune municipale de Herbligen, Commune municipale d'Iffwil, Commune municipale d'Ittigen, Commune municipale de Jaberg, Commune municipale de Jegenstorf, Commune municipale de Kaufdorf, Commune
-municipale de Kehrsatz, Commune municipale de Kiesen, Commune
-municipale de Kirchdorf (BE), Commune municipale de Kirchenthurnen, Commune municipale de Kirchlindach, Commune municipale
-de Konolfingen, Commune municipale de Köniz, Commune municipale de Kriechenwil, Commune municipale de Landiswil, Commune
-municipale de Laupen, Commune municipale de Linden, Commune
-municipale de Lohnstorf, Commune municipale de Mattstetten, Commune municipale de Meikirch, Commune municipale de Mirchel,
-Commune municipale de Moosseedorf, Commune municipale de
-Mühleberg, Commune municipale de Mühledorf (BE), Commune municipale de Mühlethurnen, Commune municipale de Münchenbuchsee, Commune municipale de Münchenwiler, Commune municipale
-de Münsingen, Commune municipale de Muri bei Bern, Commune
-municipale de Neuenegg, Commune municipale de Niederhünigen,
-Commune municipale de Niedermuhlern, Commune municipale de
-Noflen, Commune municipale d'Oberbalm, Commune municipale
-d'Oberdiessbach, Commune municipale d'Oberhünigen, Commune
-municipale d'Oberthal, Commune municipale d'Oppligen, Commune
-municipale d'Ostermundigen, Commune municipale de Riggisberg,
-Commune municipale de Rubigen, Commune municipale de Rüeggisberg, Commune municipale de Rümligen, Commune municipale
-de Rüschegg, Commune municipale de Schlosswil, Commune muni-
+bei Münchenbuchsee, Commune municipale de Fraubrunnen, Commune municipale de Ferenbalm, Commune municipale de Frauenkappelen, Commune municipale de Freimettigen, Commune municipale de Gerzensee, Commune municipale de Golaten, Commune
+municipale de Grosshöchstetten, Commune municipale de Guggisberg, Commune municipale de Gurbrü, Commune municipale de
+Häutligen, Commune municipale de Herbligen, Commune municipale d'Iffwil, Commune municipale d'Ittigen, Commune municipale de
+Jaberg, Commune municipale de Jegenstorf, Commune municipale
+de Kaufdorf, Commune municipale de Kehrsatz, Commune municipale de Kiesen, Commune municipale de Kirchdorf (BE), Commune
+municipale de Kirchenthurnen, Commune municipale de Kirchlindach, Commune municipale de Konolfingen, Commune municipale
+de Köniz, Commune municipale de Kriechenwil, Commune municipale de Landiswil, Commune municipale de Laupen, Commune municipale de Linden, Commune municipale de Lohnstorf, Commune
+municipale de Mattstetten, Commune municipale de Meikirch, Commune municipale de Mirchel, Commune municipale de Moosseedorf,
+Commune municipale de Mühleberg, Commune municipale de Mühlethurnen, Commune municipale de Münchenbuchsee, Commune
+municipale de Münchenwiler, Commune municipale de Münsingen,
+Commune municipale de Muri bei Bern, Commune municipale de
+Neuenegg, Commune municipale de Niederhünigen, Commune municipale de Niedermuhlern, Commune municipale d'Oberbalm, Commune municipale d'Oberdiessbach, Commune municipale d'Oberhünigen, Commune municipale d'Oberthal, Commune municipale d'Oppligen, Commune municipale d'Ostermundigen, Commune municipale de Riggisberg, Commune municipale de Rubigen, Commune
+municipale de Rüeggisberg, Commune municipale de Rümligen,
+Commune municipale de Rüschegg, Commune municipale de Stettlen, Commune municipale de Toffen, Commune municipale d'Urtenen-Schönbühl, Commune municipale de Vechigen, Commune mu-
 
-33
+152.01
 
 5.
 
-152.01
-cipale de Stettlen, Commune municipale de Toffen, Commune municipale d'Urtenen-Schönbühl, Commune municipale de Vechigen,
-Commune municipale de Schwarzenburg, [Teneur du 19. 10. 2010]
-Commune municipale de Wald (BE), Commune municipale de Walkringen, Commune municipale de Wichtrach, Commune municipale
-de Wiggiswil, Commune municipale de Wileroltigen, Commune municipale de Wohlen bei Bern, Commune municipale de Worb, Commune municipale de Zäziwil, Commune municipale de Zollikofen,
-Commune municipale de Zuzwil (BE).
+34
+
+nicipale de Schwarzenburg, [Teneur du 19. 10. 2010] Commune municipale de Wald (BE), Commune municipale de Walkringen, Commune municipale de Wichtrach, Commune municipale de Wiggiswil,
+Commune municipale de Wileroltigen, Commune municipale de
+Wohlen bei Bern, Commune municipale de Worb, Commune municipale de Zäziwil, Commune municipale de Zollikofen, Commune municipale de Zuzwil (BE).
 Région administrative germanophone de l'Oberland
 a) Arrondissement administratif de Thoune: Commune municipale
 d'Amsoldingen, Commune municipale de Blumenstein, Commune
@@ -1345,11 +1343,12 @@ Commune municipale de Boltigen, Commune municipale de Gsteig,
 Commune municipale de Lauenen, Commune municipale de Lenk,
 Commune municipale de Saanen, Commune municipale de St. Stephan, Commune municipale de Zweisimmen.
 
+35
+
 152.01
-
-34
-
 c)
+
+d)
 
 Arrondissement administratif de Frutigen et du Bas-Simmental: Commune municipale d'Adelboden, Commune mixte d'Aeschi bei Spiez,
 Commune municipale de Därstetten, Commune mixte de Diemtigen,
@@ -1365,8 +1364,6 @@ d'Oberried am Brienzersee, Commune municipale de Ringgenberg
 (BE), Commune municipale de Saxeten, Commune mixte de Schattenhalb, Commune municipale de Schwanden bei Brienz, Commune
 municipale d'Unterseen, Commune municipale de Wilderswil. Il comprend en outre les eaux du lac de Brienz touchant aux communes riveraines.
 
-d)
-
 Berne, le 20 juin 1995
 
 Au nom du Grand Conseil,
@@ -1376,9 +1373,9 @@ le chancelier: Nuspliger
 ACE n° 3233 du 29 novembre 1995:
 entrée en vigueur le 1er janvier 1996. L'article 53, chiffre 15 LOCA n'entre en vigueur que le 1er janvier 1997.
 
-35
-
 152.01
+
+36
 
 Tableau des modifications par date de décision
 Décision
@@ -1599,10 +1596,10 @@ modifié
 14-44
 14-44
 
-152.01
+37
 Décision
 
-36
+152.01
 
 19.03.2014
 19.03.2014
@@ -1671,6 +1668,20 @@ Entrée en vigueur
 
 01.01.2017
 
+22.11.2017
+22.11.2017
+
+01.01.2018
+01.01.2018
+
+22.11.2017
+
+01.01.2018
+
+22.11.2017
+
+01.01.2018
+
 Elément
 
 Modification
@@ -1708,6 +1719,13 @@ Art. 16 al. 2
 Art. 17 al. 4
 Art. A1-1 al. 1,
 12., a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A1-1 al. 1, 12.
+Art. A1-1 al. 1,
+12., a)
+Art. A1-1 al. 1,
+22., a)
 Art. A2-1 al. 1, 4.,
 a)
 
@@ -1777,9 +1795,23 @@ modifié
 
 16-081
 
-37
+modifié
+modifié
+
+17-062
+17-062
+
+modifié
+
+17-062
+
+modifié
+
+17-062
 
 152.01
+
+38
 
 Tableau des modifications par disposition
 Elément
@@ -2001,9 +2033,9 @@ modifié
 00-29
 03-115
 
-152.01
+39
 
-38
+152.01
 
 Elément
 
@@ -2055,10 +2087,15 @@ Art. A1-1 al. 1, 6.,
 a)
 Art. A1-1 al. 1, 9.,
 a)
+Art. A1-1 al. 1, 12.
+Art. A1-1 al. 1,
+12., a)
 Art. A1-1 al. 1,
 12., a)
 Art. A1-1 al. 1,
 14., a)
+Art. A1-1 al. 1,
+22., a)
 Art. A1-1 al. 1,
 26., a)
 Titre A2
@@ -2071,6 +2108,8 @@ Art. A2-1 al. 1, 3.,
 a)
 Art. A2-1 al. 1, 3.,
 b)
+Art. A2-1 al. 1, 4.,
+a)
 Art. A2-1 al. 1, 4.,
 a)
 
@@ -2108,13 +2147,25 @@ modifié
 
 15-88
 
+22.11.2017
 16.11.2016
 
+01.01.2018
 01.01.2017
 
 modifié
+modifié
 
+17-062
 16-081
+
+22.11.2017
+
+01.01.2018
+
+modifié
+
+17-062
 
 28.10.2015
 
@@ -2123,6 +2174,14 @@ modifié
 modifié
 
 15-88
+
+22.11.2017
+
+01.01.2018
+
+modifié
+
+17-062
 
 28.10.2015
 
@@ -2179,3 +2238,11 @@ modifié
 modifié
 
 16-081
+
+22.11.2017
+
+01.01.2018
+
+modifié
+
+17-062
