@@ -3,130 +3,841 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/21007/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/21014/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
 
 122.72.21
-Beschluss
-vom 19. November 1990
+Beschluss über die Einreihung der Funktionen des
+Staatspersonals
+vom 19.11.1990 (Fassung in Kraft getreten am 01.01.2018)
 
-über die Einreihung der Funktionen des Staatspersonals
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 4, 13 und 14 des Gesetzes vom 26. Februar 1987
 über die Besoldungen des Staatspersonals (GBStP);
-gestützt auf die sektoriellen Beschlüsse über die Einreihung der
-Funktionen;
+gestützt auf die sektoriellen Beschlüsse über die Einreihung der Funktionen;
 in Erwägung:
-In Übereinstimmung mit Artikel 13 Abs. 3 GBStP wird die geltende
-Einreihung der Funktionen veröffentlicht.
+In Übereinstimmung mit Artikel 13 Abs. 3 GBStP wird die geltende Einreihung der Funktionen veröffentlicht.
 Auf Antrag der Finanzdirektion,
 
 beschliesst:
 Art. 1
-
 Geltungsbereich
-
-1 Dieser Beschluss legt die Einreihung der Funktionen in die Gehaltsskala
-
+1
+Dieser Beschluss legt die Einreihung der Funktionen in die Gehaltsskala
 gemäss Artikel 4 GBStP fest.
-2 Die Einreihung der Funktionen in die Skala der Besoldungen ausser
-Klasse wird in einem besonderen Beschluss geregelt.
+2
+Die Einreihung der Funktionen in die Skala der Besoldungen ausser Klasse
+wird in einem besonderen Beschluss geregelt.
 Art. 2
-
 Einreihungsverzeichnis
-
-Die Funktionen des Staatspersonals werden nach dem Verzeichnis im
-Anhang eingereiht.
+1
+Die Funktionen des Staatspersonals werden nach dem Verzeichnis im Anhang 1 eingereiht.
 Art. 3
-
 Referenzfunktion
-
-Die
-im Einreihungsverzeichnis
-Referenzfunktionen.
+1
+Die im Einreihungsverzeichnis aufgeführten Funktionen sind Referenzfunktionen.
 Art. 4
-
-aufgeführten
-
-Funktionen
-
-sind
-
 Zuweisung der Anfangsklassen und der Selektionsklassen
-
+1
 Die den Referenzfunktionen im Einreihungsverzeichnis zugewiesenen
 Klassen sind Funktionsklassen (Art. 14 Bst. b GBStP).
-1
 
 1
-
-Staatspersonal, Einreihung der Funktionen – B
 
 122.72.21
 
-2 Die den Referenzfunktionen zugewiesenen Anfangsklassen (Art. 14 Bst. a
+Staatspersonal, Einreihung der Funktionen – B
+2
 
+Die den Referenzfunktionen zugewiesenen Anfangsklassen (Art. 14 Bst. a
 GBStP) sind unmittelbar unter den im Einreihungsverzeichnis festgesetzten
 Funktionsklassen angesetzt.
-2bis Für die nach dem 1. März 1994 angestellten Mitarbeiter werden die den
+2bis
+Für die nach dem 1. März 1994 angestellten Mitarbeiter werden die den
 Referenzfunktionen zugewiesenen Anfangsklassen (Art. 14 Bst. a GBStP)
-zwei Klassen unter den im Einreihungsverzeichnis festgesetzten
-Funktionsklassen angesetzt.
-3 Die den Referenzfunktionen zugewiesenen Selektionsklassen (Art. 14 Bst.
-c GBStP) sind unmittelbar über den im Einreihungsverzeichnis
-festgesetzten Funktionsklassen angesetzt. Der Staatsrat kann jedoch
-gewisse Funktionen Selektionsklassen zuweisen, die nicht an die
-Funktionsklassen angrenzen. Die Aufstellung dieser Funktionen ist
-Gegenstand eines besonderen Beschlusses.
+zwei Klassen unter den im Einreihungsverzeichnis festgesetzten Funktionsklassen angesetzt.
+3
+Die den Referenzfunktionen zugewiesenen Selektionsklassen (Art. 14 Bst.
+c GBStP) sind unmittelbar über den im Einreihungsverzeichnis festgesetz ten Funktionsklassen angesetzt. Der Staatsrat kann jedoch gewisse Funktionen Selektionsklassen zuweisen, die nicht an die Funktionsklassen angren zen. Die Aufstellung dieser Funktionen ist Gegenstand eines besonderen Beschlusses.
 Art. 5
 Einreihung innerhalb der Bandbreiten
-1 Werden einer Referenzfunktion mehrere Funktionsklassen zugewiesen, so
+1
+Werden einer Referenzfunktion mehrere Funktionsklassen zugewiesen, so
 wird die Einreihung innerhalb der Bandbreite vom Staatsrat vorgenommen.
-2 Diese Einreihung wird in Richtlinien festgehalten, die vom Staatsrat
-genehmigt und den Anstellungsbehörden sowie dem Amt für Personal und
-Organisation zugestellt werden.
+2
+Diese Einreihung wird in Richtlinien festgehalten, die vom Staatsrat genehmigt und den Anstellungsbehörden sowie dem Amt für Personal und Organisation zugestellt werden.
 Art. 6
 Zuordnung der Arbeitsstellen
-Jede Arbeitsstelle wird einer Referenzfunktion und einer Funktionsklasse in
-Übereinstimmung mit dem Einreihungsverzeichnis und den vom Staatsrat
+1
+Jede Arbeitsstelle wird einer Referenzfunktion und einer Funktionsklasse
+in Übereinstimmung mit dem Einreihungsverzeichnis und den vom Staatsrat
 genehmigten Richtlinien nach Artikel 5 Abs. 2 zugeordnet.
 Art. 7
 Mitteilung
-Nach Inkrafttreten dieses Beschlusses erhält der Mitarbeiter eine Mitteilung
-über seine Referenzfunktion.
+1
+Nach Inkrafttreten dieses Beschlusses erhält der Mitarbeiter eine Mitteilung über seine Referenzfunktion.
 Art. 8
 Änderung der Einreihung
+1
 Für Änderungen der Einreihung gemäss Einreihungsverzeichnis und den
 vom Staatsrat genehmigten Richtlinien ist das Verfahren anwendbar, das im
-Reglement vom 11. Juni 1991 über das Verfahren zur Bewertung und
-Einreihung der Funktionen des Staatspersonals vorgesehen ist.
+Reglement vom 11. Juni 1991 über das Verfahren zur Bewertung und Einreihung der Funktionen des Staatspersonals vorgesehen ist.
 Art. 9
 Aufhebung bisherigen Rechts
+1
 Die sektoriellen und individuellen Beschlüsse über die Einreihung der
 Funktionen werden aufgehoben.
 
 2
 
+122.72.21
+
 Staatspersonal, Einreihung der Funktionen – B
 
 Art. 10
+Inkrafttreten und Veröffentlichung
+1
+Dieser Beschluss tritt am 1. Januar 1991 in Kraft.
+2
+Er ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung
+aufzunehmen und im Sonderdruck herauszugeben.
+
+ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
+Anhang 1:
+
+Einreihung der Funktionen des Personals des Staates Freiburg
+(Art. 2)
+
+3
 
 122.72.21
 
-Inkrafttreten und Veröffentlichung
+Staatspersonal, Einreihung der Funktionen – B
 
-1 Dieser Beschluss tritt am 1. Januar 1991 in Kraft.
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+19.11.1990
+11.06.1991
+29.10.1991
+16.11.1992
+03.05.1993
+16.07.1993
+15.03.1994
+14.07.1995
+21.01.1997
+09.06.1998
+09.12.1998
+29.06.1999
+07.02.2000
+20.03.2000
+03.10.2000
+24.04.2001
+01.05.2001
+29.05.2001
+04.02.2002
+14.11.2002
+14.11.2002
+17.12.2002
+18.02.2003
+25.02.2003
+24.03.2003
+23.06.2003
+06.10.2003
+03.11.2003
+16.12.2003
+16.12.2003
+03.05.2004
+06.07.2004
+17.08.2005
+20.12.2005
+20.12.2005
+12.12.2006
+11.06.2007
+14.11.2007
+09.12.2008
+03.02.2009
+07.04.2009
+15.09.2009
+22.12.2009
+04.05.2010
+30.11.2010
+01.03.2011
+03.10.2011
+11.10.2011
+13.12.2011
+30.04.2013
 
-Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
-Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+Berührtes Element
+Erlass
+Art. 8
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Art. 4
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Art. 5
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
 
-2
+Änderungstyp
+Grunderlass
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
-
-Einreihung der Funktionen des Personals des Staates Freiburg
+4
+
+Inkrafttreten
+01.01.1991
+01.01.1992
+01.01.1992
+01.01.1993
+03.05.1993
+01.09.1993
+01.03.1994
+14.07.1995
+01.01.1997
+01.07.1998
+01.01.1999
+01.01.1999
+01.03.2000
+01.04.2000
+01.10.2000
+01.07.2001
+01.06.2001
+01.09.2001
+01.01.2002
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2004
+01.07.2003
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.03.2004
+01.09.2004
+01.09.2005
+01.01.2006
+01.01.2006
+01.01.2007
+01.07.2007
+01.01.2008
+01.08.2009
+01.03.2009
+01.05.2009
+01.10.2009
+01.01.2010
+01.01.2010
+01.01.2011
+01.03.2011
+01.01.2012
+01.09.2011
+01.01.2012
+01.06.2013
+
+Quelle (ASF seit 2002)
+BL/AGS 1990 f 502 / d 510
+BL/AGS 1991 f 302 / d 308
+BL/AGS 1991 f 591 / d 603
+BL/AGS 1992 f 490 / d 492
+BL/AGS 1993 f 242 / d 241
+BL/AGS 1993 f 370 / d 374
+BL/AGS 1994 f 200 / d 204
+BL/AGS 1995 f 377 / d 379
+BL/AGS 1997 f 38 / d 38
+BL/AGS 1998 f 317 / d 319
+BL/AGS 1998 f 630 / d 639
+BL/AGS 1999 f 239 / d 242
+BL/AGS 2000 f 33 / d 36
+BL/AGS 2000 f 89 / d 93
+BL/AGS 2000 f 630 / d 606
+BL/AGS 2001 f 207 / d 212
+BL/AGS 2001 f 223 / d 226
+BL/AGS 2001 f 245 / d 248
+2002_018
+2002_120
+2002_120
+2003_024
+2003_041
+2003_045
+2003_053
+2003_092
+2003_123
+2003_149
+2003_188
+2004_008
+2004_058
+2004_087
+2005_078
+2005_149
+2005_148
+2007_022
+2007_065
+2007_107 + 2008_001
+2008_146
+2009_009
+2009_039
+2009_103
+2009_149
+2010_056
+2010_153
+2011_021
+2011_096
+2011_098 (d)
+2011_144
+2013_030
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – B
+Beschluss
+23.06.2014
+23.06.2014
+30.06.2014
+15.12.2014
+15.12.2014
+23.12.2014
+05.05.2015
+16.02.2016
+12.04.2016
+04.07.2016
+02.05.2017
+03.07.2017
+03.07.2017
+29.08.2017
+05.12.2017
+19.12.2017
+
+Berührtes Element
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+
+Änderungstyp
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+Inkrafttreten
+01.07.2014
+01.07.2014
+01.07.2014
+01.01.2015
+01.01.2015
+01.07.2015
+01.01.2015
+01.01.2016
+01.05.2016
+01.08.2016
+01.01.2017
+01.08.2017
+01.08.2017
+01.07.2017
+01.01.2018
+01.01.2018
+
+Quelle (ASF seit 2002)
+2014_058
+2014_061
+2014_056
+2014_108
+2014_109
+2014_115
+2015_042
+2016_028
+2016_057
+2016_096
+2017_036
+2017_065
+2017_066
+2017_073
+2017_107
+2017_124
+
+Inkrafttreten
+01.01.1991
+01.03.1994
+01.01.2003
+01.01.1992
+01.01.1992
+01.01.1993
+03.05.1993
+01.09.1993
+14.07.1995
+01.01.1997
+01.07.1998
+01.01.1999
+01.01.1999
+01.03.2000
+01.04.2000
+01.10.2000
+01.07.2001
+01.06.2001
+01.09.2001
+01.01.2002
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2004
+01.07.2003
+01.01.2004
+01.01.2004
+01.01.2004
+
+Quelle (ASF seit 2002)
+BL/AGS 1990 f 502 / d 510
+BL/AGS 1994 f 200 / d 204
+2002_120
+BL/AGS 1991 f 302 / d 308
+BL/AGS 1991 f 591 / d 603
+BL/AGS 1992 f 490 / d 492
+BL/AGS 1993 f 242 / d 241
+BL/AGS 1993 f 370 / d 374
+BL/AGS 1995 f 377 / d 379
+BL/AGS 1997 f 38 / d 38
+BL/AGS 1998 f 317 / d 319
+BL/AGS 1998 f 630 / d 639
+BL/AGS 1999 f 239 / d 242
+BL/AGS 2000 f 33 / d 36
+BL/AGS 2000 f 89 / d 93
+BL/AGS 2000 f 630 / d 606
+BL/AGS 2001 f 207 / d 212
+BL/AGS 2001 f 223 / d 226
+BL/AGS 2001 f 245 / d 248
+2002_018
+2002_120
+2003_024
+2003_041
+2003_045
+2003_053
+2003_092
+2003_123
+2003_149
+2003_188
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Art. 4
+Art. 5
+Art. 8
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+Beschluss
+19.11.1990
+15.03.1994
+14.11.2002
+11.06.1991
+29.10.1991
+16.11.1992
+03.05.1993
+16.07.1993
+14.07.1995
+21.01.1997
+09.06.1998
+09.12.1998
+29.06.1999
+07.02.2000
+20.03.2000
+03.10.2000
+24.04.2001
+01.05.2001
+29.05.2001
+04.02.2002
+14.11.2002
+17.12.2002
+18.02.2003
+25.02.2003
+24.03.2003
+23.06.2003
+06.10.2003
+03.11.2003
+16.12.2003
+
+5
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – B
+Berührtes Element
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+
+Änderungstyp
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+Beschluss
+16.12.2003
+03.05.2004
+06.07.2004
+17.08.2005
+20.12.2005
+20.12.2005
+12.12.2006
+11.06.2007
+14.11.2007
+09.12.2008
+03.02.2009
+07.04.2009
+15.09.2009
+22.12.2009
+04.05.2010
+30.11.2010
+01.03.2011
+03.10.2011
+11.10.2011
+13.12.2011
+30.04.2013
+23.06.2014
+23.06.2014
+30.06.2014
+15.12.2014
+15.12.2014
+23.12.2014
+05.05.2015
+16.02.2016
+12.04.2016
+04.07.2016
+02.05.2017
+03.07.2017
+03.07.2017
+29.08.2017
+05.12.2017
+19.12.2017
+
+6
+
+Inkrafttreten
+01.01.2004
+01.03.2004
+01.09.2004
+01.09.2005
+01.01.2006
+01.01.2006
+01.01.2007
+01.07.2007
+01.01.2008
+01.08.2009
+01.03.2009
+01.05.2009
+01.10.2009
+01.01.2010
+01.01.2010
+01.01.2011
+01.03.2011
+01.01.2012
+01.09.2011
+01.01.2012
+01.06.2013
+01.07.2014
+01.07.2014
+01.07.2014
+01.01.2015
+01.01.2015
+01.07.2015
+01.01.2015
+01.01.2016
+01.05.2016
+01.08.2016
+01.01.2017
+01.08.2017
+01.08.2017
+01.07.2017
+01.01.2018
+01.01.2018
+
+Quelle (ASF seit 2002)
+2004_008
+2004_058
+2004_087
+2005_078
+2005_149
+2005_148
+2007_022
+2007_065
+2007_107 + 2008_001
+2008_146
+2009_009
+2009_039
+2009_103
+2009_149
+2010_056
+2010_153
+2011_021
+2011_096
+2011_098 (d)
+2011_144
+2013_030
+2014_058
+2014_061
+2014_056
+2014_108
+2014_109
+2014_115
+2015_042
+2016_028
+2016_057
+2016_096
+2017_036
+2017_065
+2017_066
+2017_073
+2017_107
+2017_124
+
+Staatspersonal, Einreihung der Funktionen – B
+
+122.72.21
+
+ANHANG 1
+Einreihung der Funktionen des Personals des Staates Freiburg (Art. 2)
+
 INHALTSVERZEICHNIS
 1 00
 1 10
@@ -163,11 +874,9 @@ Regionale Arbeitsvermittlungszentren
 Kantonale Sozialversicherungsanstalt (KSVA)
 
 2 00
-
-Justiz – Polizei – Gefängnis
-
 2 10
 
+Justiz – Polizei – Gefängnis
 Justiz
 
 2 20
@@ -184,12 +893,9 @@ Stabsdienste
 
 2 40
 
-Gefängnisse
+Freiburger Strafanstalt (FRSA)
 
-2 50
-
-Anstalten von Bellechasse (AB)
-
+…
 3 00
 
 Unterrichtswesen
@@ -209,13 +915,8 @@ Beruflicher Unterricht (gemäss BBT)
 3 35
 
 Berufsschulen (GIBS, KBS, LW)
-3
-
-Staatspersonal, Einreihung der Funktionen – B
 
 3 40
-
-122.72.21
 
 Fachhochschule Freiburg für Technik und Wirtschaft (FHF-TW)
 
@@ -226,6 +927,9 @@ Pädagogische Hochschule (PH)
 3 47
 
 Fachhochschulen FH (FHF-TW, PH, KPS)
+1
+
+Staatspersonal, Einreihung der Funktionen – B
 
 3 50
 
@@ -292,14 +996,18 @@ Fahrzeugprüfung
 Zeughaus (ZGH)
 
 5 00
-5 10
 
 Technisch-wissenschaftlicher Bereich
+
+5 10
+
 Allgemeiner technisch-wissenschaftlicher Bereich
 
 5 20
 
 Museum – Denkmalpflege
+
+122.72.21
 
 5 25
 
@@ -332,21 +1040,19 @@ Landwirtschaftliches Institut des Kantons Freiburg (LIG)
 5 55
 
 Kantonale Gebäudeversicherung (KGV)
-4
-
-Staatspersonal, Einreihung der Funktionen – B
 
 6 00
-
-Spital- und Sozialwesen
-
 6 10
 
+Spital- und Sozialwesen
 Spitalexternes Personal
 
 6 20
 
 Schulzahnpflege
+2
+
+Staatspersonal, Einreihung der Funktionen – B
 
 6 30
 
@@ -379,10 +1085,6 @@ Abkürzungen
 AAFR
 
 Amt für Archäologie
-
-AB
-
-Anstalten von Bellechasse
 
 ASS
 
@@ -424,6 +1126,10 @@ FHF-TW
 
 Fachhochschule Freiburg für Technik und Wirtschaft
 
+FRSA
+
+Freiburger Strafanstalt
+
 GBStP
 
 Gesetz über die Besoldungen des Staatspersonals
@@ -452,12 +1158,6 @@ KL
 
 Klasse gemäss Gehaltsskala des Staatspersonals
 
-5
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-
 KSTV
 
 Kantonale Steuerverwaltung
@@ -467,12 +1167,19 @@ KSVA
 Kantonale Sozialversicherungsanstalt
 
 KUB
-LIG
 
 Kantons- und Universitätsbibliothek
 Landwirtschaftliches Institut des Kantons Freiburg in
-Grangeneuve
 
+LIG
+
+3
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – B
+
+Grangeneuve
 LW
 
 Lehrwerkstätten
@@ -568,14 +1275,6 @@ Sekretär/in
 08–10
 
 a
-6
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
 
 110
 
@@ -603,19 +1302,27 @@ a
 
 170
 
+Verwaltungssachbearbeiter/in
+
 12–14
 
 a
 
+4
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – B
+Funktionen :
+
+KL
+
 180
 
-Verwaltungssachbearbeiter/in
 Höhere Verwaltungssachbearbeiterin/
 Höherer Verwaltungssachbearbeiter
 
 16–18
-
-b
 
 190
 
@@ -762,17 +1469,6 @@ Wissenschaftliche/r Berater/in
 
 26–30
 
-a
-
-7
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
-
 670
 
 Juristische/r Berater/in
@@ -792,10 +1488,28 @@ Dienstchef/in
 24–36
 
 720
-725
 
 Direktor/in einer kulturellen Institution
+
 28–30
+
+5
+
+b
+
+a
+
+a
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – B
+Funktionen :
+
+KL
+
+725
+
 Stellvertretende/r Direktor/in einer kulturellen 25–28
 Institution
 
@@ -936,25 +1650,6 @@ Steuerkontrolleur/in
 
 11–15
 
-a
-
-a
-
-* Für die Anstalten gemäss Artikel 2 StPR.
-
-a
-
-a
-
-8
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
-
 070
 
 Hauptsteuereinschätzer/in
@@ -978,6 +1673,25 @@ Hilfsrevisor/in
 Revisor/in
 
 19–23
+
+a
+
+* Für die Anstalten gemäss Artikel 2 StPR.
+
+6
+
+a
+
+a
+
+b
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – B
+Funktionen :
+
+KL
 
 150
 
@@ -1043,8 +1757,6 @@ und Dokumentation
 130
 150
 170
-
-b
 
 10–12
 a
@@ -1113,23 +1825,13 @@ Gruppenchef/in KSVA
 
 a
 
-16–18
-a
-
-9
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
-
 050
 
 Sektorchef/in KSVA
 
 16
+
+a
 
 060
 
@@ -1149,7 +1851,20 @@ Justiz
 
 Substitut/in beim Betreibungsamt
 
+a
+
+16–18
+
+7
+
 16–20
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – B
+Funktionen :
+
+KL
 
 020
 
@@ -1198,6 +1913,10 @@ Gerichtsbehörden
 
 110
 120
+
+a
+a
+
 130
 
 Gerichtsschreiber/in beim Kantonsgericht
@@ -1248,27 +1967,6 @@ Richter
 
 ...
 
-a
-
-a
-a
-
-23–24
-
-28–29
-beim 26–29
-
-Richterin/erstinstanzlicher 33
-
-10
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
-
 2 20
 
 Gendarmerie
@@ -1297,13 +1995,35 @@ a
 
 Polizist/in
 Spezialisierter Polizeibeamter/
-Spezialisierte Polizeibeamtin
 
 16
 
 a
 
 070
+
+23–24
+
+28–29
+beim 26–29
+
+Richterin/erstinstanzlicher 33
+
+8
+
+a
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – B
+Funktionen :
+
+KL
+
+Spezialisierte Polizeibeamtin
+
+17
+
 090
 
 Postenchef/in
@@ -1378,49 +2098,6 @@ Stellvertretende Brigadenchefin
 
 18–20
 
-230
-290
-410
-
-460
-470
-
-070
-210
-230
-290
-
-a
-
-17
-
-20–22
-21
-a
-
-24–26
-
-24–25
-a
-
-29
-
-a
-
-17
-
-20–22
-21
-
-11
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
-
 Brigadenchef/in
 Spezialisierter Polizei-Offizier/
 Spezialisierte Polizei-Offizierin
@@ -1441,24 +2118,62 @@ Korps-Chef/in
 
 30–32
 
+230
+290
+410
+
+460
+470
+
+070
+210
+230
+290
+410
+430
+470
+
+9
+
+20–22
+21
+a
+
+24–26
+
+24–25
+a
+
+29
+
+17
+
+20–22
+21
+
+24–26
+
+29
+
+a
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – B
+
 2 35
+070
+210
+
+Funktionen :
+
+KL
 
 Stabsdienste
 Spezialisierter Polizeibeamter/
 Spezialisierte Polizeibeamtin
 
 17
-
-410
-430
-470
-
-070
-210
-
-24–26
-
-29
 
 Gruppenchef/in
 Spezialisierter Polizei-Unteroffizier/
@@ -1490,61 +2205,26 @@ Chef/in Stabsdienste
 
 2 40
 
-Gefängnisse
+Freiburger Strafanstalt (FRSA)
 
 010
 
 Fachfrau/Fachmann für Justizvollzug
 
-15
-
 030
 
-Stellvertretende/r Oberaufseher/in
-
-15
+…
 
 050
 
-Oberaufseher/in
-
-17
+…
 
 2 50
 
-Anstalten von Bellechasse (AB)
+…
 
 010
-
-Fachfrau/Fachmann für Justizvollzug AB
-
-15
-
-a
-
 030
-
-Sektorchef/in AB
-
-17–19
-
-a
-
-050
-
-Brigadenchef/in AB
-
-16
-
-a
-
-3 00
-
-Unterrichtswesen
-
-3 10
-
-Primarschulen
 
 230
 290
@@ -1559,16 +2239,32 @@ Primarschulen
 
 27
 
+15
+
 a
 
-12
+…
+Sektorchef/in
 
-122.72.21
+17–19
 
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
+m
 
-KL
+050
+
+Brigadenchef/in
+
+16
+
+m
+
+3 00
+
+Unterrichtswesen
+
+3 10
+
+Primarschulen
 
 010
 
@@ -1596,18 +2292,28 @@ a
 
 070
 
-b
-
-110
-
 Sonder- und Förderklassenlehrer/in
 22
 Stellvertretende Schulleiterin/Stellvertretender 20
 Schulleiter
 
+b
+
+110
 120
 
 Schulleiter/in
+
+24
+
+10
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – B
+Funktionen :
+
+KL
 
 3 20
 
@@ -1635,15 +2341,14 @@ b
 
 110
 
-b
-
-150
-
 Lehrer/in OS
 22
 Stellvertretende Orientierungsschuldirektorin/ 24
 Stellvertretender Orientierungsschuldirektor
 
+b
+
+150
 160
 
 Orientierungsschuldirektor/in
@@ -1695,9 +2400,12 @@ Mitarbeiter HTA
 3 40
 010
 
-24
-
 25–27
+
+a
+
+a
+a
 
 030
 
@@ -1712,25 +2420,9 @@ Abteilungsvorsteher/in HTA
 29
 
 3 45
-
-Pädagogische Hochschule (PH)
-
-a
-
-a
-a
-
-13
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
-
 040
 
+Pädagogische Hochschule (PH)
 Instrumentallehrer/in PH
 
 17–18
@@ -1758,6 +2450,14 @@ Rektor/in PH
 3 47
 
 Fachhochschulen FH (FHF-TW, PH, KPS)
+11
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – B
+Funktionen :
+
+KL
 
 080
 
@@ -1884,19 +2584,7 @@ Konservatorium
 
 Instrumentallehrer/in, nicht diplomiert
 
-a
-
-a
-
 11–16
-14
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
 
 030
 
@@ -1939,6 +2627,22 @@ Lehr– und Forschungsrat/rätin Uni
 Lektor/in
 
 23–27
+12
+
+25
+
+a
+
+a
+
+a
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – B
+Funktionen :
+
+KL
 
 070
 
@@ -2072,19 +2776,6 @@ Cafeteriaangestellte/r
 
 a
 
-a
-
-25
-
-15
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
-
 070
 
 Gouvernante
@@ -2133,17 +2824,25 @@ Strassenunterhalt
 
 Strassenwärter/in
 
+06–08
+13
+
+a
+
+a
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – B
+Funktionen :
+
+KL
+
 030
 
 ...
 
 050
-
-a
-
-06–08
-
-a
 
 Chauffeur–Strassenwärter/in
 
@@ -2242,9 +2941,12 @@ Forstwart
 030
 050
 
+05–08
+
 a
 
-05–08
+a
+
 Forstwartin/Qualifizierter 10
 
 a
@@ -2264,19 +2966,6 @@ Equipenchef/in (Forstwart/in)
 Forstwart-Vorarbeiter/in
 
 14
-
-a
-
-a
-
-16
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
 
 4 50
 
@@ -2327,6 +3016,19 @@ Spezialisierte/r Betriebsangestellte/r ZGH
 Qualifizierte/r Handwerker/in ZGH
 
 08–12
+
+14
+
+a
+
+a
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – B
+Funktionen :
+
+KL
 
 070
 
@@ -2447,17 +3149,7 @@ Dienstes
 
 Leiter/in eines technischen Dienstes
 
-a
-
 18–24
-17
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
 
 290
 
@@ -2508,6 +3200,14 @@ Museum – Denkmalpflege
 Redaktor/in des Inventars
 
 20
+15
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – B
+Funktionen :
+
+KL
 
 030
 
@@ -2607,38 +3307,17 @@ Cheflaborant/in
 
 a
 
-020
-030
-
-wissenschaftliche/r 18–20
-
-a
-
-16
-18–20
-
-a
-
-a
-
-18
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
-
-Lebensmittelkontrolleur/in
-Kantonale Lebensmittelinspektorin/
-Kantonaler Lebensmittelinspektor
+130
 
 16–18
 
 a
 
 140
+
+Lebensmittelkontrolleur/in
+Kantonale Lebensmittelinspektorin/
+Kantonaler Lebensmittelinspektor
 
 18–20
 
@@ -2680,9 +3359,34 @@ Cheftierärztin/Cheftierarzt eines Standorts
 
 Zivilschutz (ZS)
 
+020
+030
+
+wissenschaftliche/r 18–20
+
+16
+
+a
+
+16
+18–20
+
+a
+
+a
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – B
+Funktionen :
+
+KL
+
 010
 
 Instruktor/in ZS
+
+14–16
 
 030
 
@@ -2788,23 +3492,6 @@ Datenbankadministrator/in
 
 23–25
 
-130
-
-14–16
-
-b
-
-b
-
-19
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
-
 290
 
 EDV–Systemleiter/in
@@ -2859,9 +3546,26 @@ Sektorchef/in ITA
 
 ...
 
+18–24
+
+17
+
+b
+
+b
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – B
+Funktionen :
+
+KL
+
 490
 
 Adjunkt/in des Sektionschefs ITA
+
+24–26
 
 510
 
@@ -2869,15 +3573,12 @@ Sektionschef/in ITA
 Landwirtschaftliches
 Freiburg (LIG)
 
+27–28
+
 5 50
 010
 030
 050
-
-18–24
-
-24–26
-27–28
 
 Institut
 
@@ -2943,26 +3644,14 @@ Höhere/r technische/r Mitarbeiter/in LIG
 
 230
 
+18–22
+
+250
+
 Ingenieur/in HTL, LIG
 Wissenschaftliche/r
 Mitarbeiter/in
 ETH/HS
-
-250
-
-a
-
-18–22
-LIG, 25–26
-
-20
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
 
 270
 
@@ -3031,6 +3720,18 @@ Kantonale/r Feuerinspektor/in
 6 00
 
 Spital– und Sozialwesen
+18
+
+LIG, 25–26
+
+a
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – B
+Funktionen :
+
+KL
 
 6 10
 
@@ -3152,15 +3853,6 @@ Arzt/Ärztin im Vollamt
 
 27–31
 
-21
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
-
 290
 
 Stellvertretende/r Chefarzt/ärztin
@@ -3218,11 +3910,24 @@ Spitalpersonal
 Ärzte
 
 010
-040
 
 Arzt/Ärztin im Vollamt
 Chefarzt-Vizedirektor/
 Chefärztin-Vizedirektorin
+
+040
+
+27–31
+34–35
+
+19
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – B
+Funktionen :
+
+KL
 
 6 32
 
@@ -3252,9 +3957,7 @@ Pflegepersonal
 
 010
 
-Technische Assistentin/Technischer Assistent
-
-05–06
+…
 
 020
 
@@ -3300,13 +4003,13 @@ a
 
 080
 
-07
-
-090
-
 Assistent/in Gesundheit und Soziales
 Krankenpfleger/in FA SRK
 mit Sonderausbildung
+
+07
+
+090
 
 11
 
@@ -3336,27 +4039,17 @@ Pflegefachfrau/fachmann
 
 a
 
-27–31
-34–35
-
-22
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
-
-Pflegefachfrau/fachmann mit Fachausbildung
-Stellvertretende Stationsleiterin/
-Stellvertretender Stationsleiter
+170
 
 18–19
 
 a
 
 210
+
+Pflegefachfrau/fachmann mit Fachausbildung
+Stellvertretende Stationsleiterin/
+Stellvertretender Stationsleiter
 
 19–21
 
@@ -3401,10 +4094,9 @@ einer Klinik/Abteilung
 
 17–18
 
-170
-
 310
 330
+380
 
 Leiterin 21–22
 
@@ -3414,11 +4106,20 @@ a
 
 a
 
-380
-
 Leiter/in Pflegedienst eines FSN-Standorts
+20
+
+25–29
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – B
+Funktionen :
 
 390
+
+KL
+
 6 34
 
 Leiter/in des Pflegedienstes
@@ -3438,11 +4139,24 @@ Hilfsbetreuer/in
 
 06–07
 
+040
+
+Sterilisationsfachfrau/-fachmann
+
+05–06
+
+a
+
 050
 
-Pharmaassistent/in
+a
 
+060
+
+Pharmaassistent/in
 11
+Technische Assistentin/Technischer Assistent 06–07
+im OP
 
 070
 
@@ -3481,35 +4195,11 @@ Biomedizinischer Analytiker
 
 06–08
 
+190
+
 Masseur/euse
 
 12
-
-160
-170
-180
-190
-
-25–29
-a
-
-a
-
-11–12
-13–14
-
-a
-
-15–16
-
-23
-
-122.72.21
-
-Staatspersonal, Einreihung der Funktionen – B
-Funktionen :
-
-KL
 
 210
 
@@ -3566,6 +4256,36 @@ a
 
 Betriebs– und Hauswirtschaftspersonal
 
+160
+170
+180
+
+21
+
+a
+
+a
+
+11–12
+13–14
+
+a
+
+15–16
+
+15
+
+20–23
+
+a
+
+122.72.21
+
+Staatspersonal, Einreihung der Funktionen – B
+Funktionen :
+
+KL
+
 010
 
 Verkäufer/in
@@ -3608,10 +4328,4 @@ Technische/r Vizedirektor/in
 
 27–29
 
-15
-
-20–23
-
-a
-
-24
+22
