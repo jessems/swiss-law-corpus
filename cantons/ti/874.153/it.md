@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "874.153"
 title: "Direttive sull’aliquota di sussidiamento, sui costi riconosciuti dei centri che organizzano attività extrascolastiche e sul contributo alle famiglie"
 lang: "it"
-version: "2017-09-01"
-source: "https://www.lexfind.ch/tolv/131858/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/131863/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23466"
 format: "pdf"
 ---
 
-6.4.2.1.1.3
+874.153
+
 Direttive
 sull’aliquota di sussidiamento, sui costi riconosciuti dei
 centri che organizzano attività extrascolastiche e sul contributo
@@ -23,9 +24,7 @@ visto l’art. 3 della legge sugli stipendi degli impiegati dello Stato e dei do
 1954,
 emana le seguenti direttive:
 
-1
-
-1. Aliquota di sussidiamento e salari del personale educativo
+1. Aliquota di sussidiamento e salari del personale educativo1
 1.1 L’aliquota di sussidiamento è pari al 40%; sono riconosciuti ai fini del sussidio i salari annui
 effettivamente versati al personale educativo fino a concorrenza massima delle seguenti classi di
 stipendio compreso l’adeguamento al rincaro deciso annualmente dal Consiglio di Stato:
@@ -79,8 +78,6 @@ Terzo anno fr. 1’572.–
 Per il computo dei salari riconosciuti dall’ente sussidiante fanno testo gli importi segnalati sul
 modulo 3 «Lista del personale» se comprovati dai relativi contratti di lavoro (da allegare) e dai
 consuntivi degli ultimi due anni d’esercizio.
-2
-
 1.2 L’aliquota di sussidiamento è aumentata di 3 punti percentuali (vedi art. 45 cpv. 2 RLFam) e
 ammonta quindi complessivamente al 43% se sono soddisfatti i seguenti requisiti supplementari
 per quanto concerne le retribuzioni minime:
@@ -95,15 +92,15 @@ formazione specifica (stipendio annuo lordo)
 Classe minima riconosciuta per il personale educativo senza 10
 formazione specifica (stipendio annuo lordo)
 
-1
-
 Stipendio
 
 Per la compilazione del preventivo 2018 fa ancora stato la scala stipendi valida fino al 31 dicembre
 2017; a partire dal preventivo 2019 si applica la scala stipendi in vigore dal 1° gennaio 2019.
-2
-Il presente punto entra in vigore dal 1.1.2018 - BU 2017, 200.
+1
 
+1
+
+874.153
 Per il computo dei salari riconosciuti dall’ente sussidiante fanno testo gli importi segnalati sul
 modulo 3 «Lista del personale» se comprovati dai relativi contratti di lavoro (da allegare) e dai
 consuntivi degli ultimi due anni d’esercizio.
@@ -128,8 +125,7 @@ mensili. Le modalità di calcolo vengono definite dall’Ufficio del sostegno a 
 famiglie e i giovani. Il diritto a tale contributo inizia in corrispondenza al riconoscimento del diritto
 alla riduzione dei premi dell’assicurazione obbligatoria delle cure medico-sanitarie secondo la
 legge di applicazione della Legge federale sull’assicurazione malattie del 26 giugno 1997
-3
-(LCAMal). I contributi percepiti in base a dati inesatti devono in ogni caso essere restituiti.
+(LCAMal).2 I contributi percepiti in base a dati inesatti devono in ogni caso essere restituiti.
 6. Abrogazione
 Le direttive sui costi massimi riconosciuti dei centri che organizzano attività extrascolastiche del 19
 settembre 2013 sono abrogate.
@@ -142,9 +138,10 @@ L’Aggiunto di Direzione e Capo staff: Roberto Sandrinelli
 
 Pubblicate nel BU 2017, 200.
 
-3
-
 Qualora la decisione di riduzione del premio non fosse ancora disponibile alla prima fatturazione
 dell’anno della retta del centro, la retta è fatturata interamente e l’eventuale deduzione applicata
 retroattivamente dal centro sino alla data a partire dalla quale è stato riconosciuto il diritto del sussidio e
 quindi versata all’UFaG nel conteggio successivo.
+2
+
+2
