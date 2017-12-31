@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211"
 title: "Besoldungsverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/194440/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/8469/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2329"
 format: "pdf"
 ---
@@ -236,21 +236,13 @@ Pikettdienst und ausserordentliche Arbeitszeit
 
 Pikettdienst wird als Präsenzdienst oder Bereitschaftsdienst geleistet: *
 
-a) *
-
-b) *
-
-c) *
-
-Präsenzdienst liegt vor, wenn Angestellte bei Abruf sofort am Arbeitsplatz zur Verfügung zu stehen und sich darum in unmittelbarer Nähe
+a) * Präsenzdienst liegt vor, wenn Angestellte bei Abruf sofort am Arbeitsplatz zur Verfügung zu stehen und sich darum in unmittelbarer Nähe
 des Arbeitsplatzes aufzuhalten haben.
-Bereitschaftsdienst liegt vor, wenn sich Angestellte auf Abruf bereit zu
+b) * Bereitschaftsdienst liegt vor, wenn sich Angestellte auf Abruf bereit zu
 halten haben, um innert einer vorgegebenen Frist am Arbeitsplatz zu
 erscheinen und die Arbeit aufzunehmen.
-Bei Abruf der Arbeitsleistung während des Pikettdienstes wird für die
-nun beginnende Arbeitszeit keine Pikettdienst-Entschädigung oder
-keine Pikettdienst-Zeitgutschrift mehr gewährt.
-
+c) * Bei Abruf der Arbeitsleistung während des Pikettdienstes wird für die
+nun beginnende Arbeitszeit keine Pikettdienst-Entschädigung oder keine Pikettdienst-Zeitgutschrift mehr gewährt.
 2
 
 Angeordnete Arbeit ausserhalb der ordentlichen Arbeitszeit (Überstunden),
@@ -260,7 +252,11 @@ Arbeitszeit vorsehen. *
 
 Angestellte, die aufgrund des Arbeitsvertrages zeitverschoben, in Schicht
 oder an Samstagen, Sonn- und Feiertagen arbeiten, erhalten keine Entschädigung, wenn sie bereits im Lohn berücksichtigt ist.
-4–5
+4
+
+…*
+
+5
 
 …*
 
@@ -276,7 +272,12 @@ des Lohnes gewähren, solange die Zusatzfunktion ausgeübt wird. *
 
 Die Ausführungsvorschriften können monatliche Pauschalen festlegen. *
 
+5
+
+142.211
 Art. 11
+
+Ausserrhodische Gesetzessammlung
 
 Ausserfamiliäre Kinderbetreuung
 
@@ -286,23 +287,15 @@ Angestellte mit einem oder mehreren Kindern, für die sie die elterliche Sorge n
 im Hinblick auf eine Adoption besteht, erhalten unter folgenden Voraussetzungen eine Zulage von Fr. 200.-- pro Monat und Kind bis zum 12. Altersjahr
 für die ausserfamiliäre Kinderbetreuung:
 a)
-
-Der Beschäftigungsgrad beträgt mindestens die Hälfte eines vollen
-Pensums;
-
-5
-
-142.211
 b)
-
 c)
 d)
 e)
 
-Ausserrhodische Gesetzessammlung
-
-die Betreuung eines Kindes während der Arbeitszeit kann nicht
-anders sichergestellt werden als durch eine ausserfamiliäre Kinderbetreuung;
+Der Beschäftigungsgrad beträgt mindestens die Hälfte eines vollen
+Pensums;
+die Betreuung eines Kindes während der Arbeitszeit kann nicht anders
+sichergestellt werden als durch eine ausserfamiliäre Kinderbetreuung;
 die Betreuung erfolgt durch eine dazu spezialisierte Einrichtung oder
 Person;
 der Kanton stellt kein eigenes oder entsprechend vergünstigtes
@@ -335,25 +328,24 @@ auswärtige Übernachtung werden die effektiven Kosten eines Mittelklassehotels 
 oder teurer ist.
 4
 
+6
+
 Spesenrechnungen sind durch die vorgesetzte Stelle zu visieren.
+
+Ausserrhodische Gesetzessammlung
 
 IV. Weitere Leistungen
 Art. 13
-1
 
+142.211
 (1.4.)
 
 Anerkennungsprämien
 
+1
+
 Der Gesamtbetrag für Anerkennungsprämien darf 0.5 % der gesamten
 Lohnsumme nicht übersteigen. *
-
-6
-
-Ausserrhodische Gesetzessammlung
-
-142.211
-
 2
 
 Der Regierungsrat bestimmt jährlich den Betrag, welcher der Kantonskanzlei, den Departementen und den Gerichten für die Ausrichtung von Anerkennungsprämien zur Verfügung gestellt wird. Die selbständigen Anstalten und
@@ -386,10 +378,17 @@ Leistungen pro rata temporis gewährt.
 
 …*
 
+7
+
+142.211
+
+Ausserrhodische Gesetzessammlung
+
 2. Abschnitt: Besondere Bestimmungen
-I. Besondere Funktionen
 
 (2.)
+
+I. Besondere Funktionen
 
 (2.1.)
 
@@ -412,17 +411,15 @@ Klasse 20
 Klasse 18
 Klasse 19
 
-7
-
-142.211
-
-Ausserrhodische Gesetzessammlung
-
 …*
 
 (2.2.)
 
-Art. 16–17 *
+Art. 16 *
+
+…
+
+Art. 17 *
 
 …
 
@@ -442,15 +439,21 @@ b)
 c)
 
 d)
+8
 
 Kategorie A: Lehrende mit akademischer und pädagogischer Ausbildung, diplomierte Lehrende an Berufsschulen und Lehrende für Bildnerisches Gestalten, Musik und Sport, die Klassenunterricht erteilen
-und eine anerkannte pädagogische Ausbildung für die Sekundarstufe
-II vorweisen können.
+und eine anerkannte pädagogische Ausbildung für die Sekundarstufe II
+vorweisen können.
 Kategorie B: Lehrende mit akademischer Ausbildung, die nicht über
 eine entsprechende pädagogische Ausbildung verfügen.
 Kategorie C: Lehrende mit Lehrbefähigung für die Sekundarstufe I,
-Lehrende mit Fachhochschul- und pädagogischer Ausbildung, Lehrende mit Meisterprüfung bzw. höherer Fachprüfung und pädagogischer Ausbildung und Lehrende, welche Einzelunterricht erteilen.
+Lehrende mit Fachhochschul- und pädagogischer Ausbildung, Lehrende mit Meisterprüfung bzw. höherer Fachprüfung und pädagogischer
+Ausbildung und Lehrende, welche Einzelunterricht erteilen.
 Kategorie D: alle übrigen Lehrenden
+
+Ausserrhodische Gesetzessammlung
+
+142.211
 
 2
 
@@ -477,13 +480,6 @@ D
 90 %
 
 Ab dem 11. Dienstjahr: Gehaltsklasse 15 (Minima und Maxima der Gehaltsklassen werden entsprechend gesenkt)
-
-8
-
-Ausserrhodische Gesetzessammlung
-
-142.211
-
 3
 
 Die individuelle Lohnbestimmung richtet sich sinngemäss nach Art. 5. Der
@@ -512,10 +508,22 @@ Fachpersonen mit einem von der Erziehungsdirektorenkonferenz (EDK)
 anerkannten oder einem von ihr äquivalent beurteilten Diplomabschluss werden ohne Funktionsbewertung wie folgt in die Gehaltsklassen eingeteilt
 (funktionelle Lohnbestimmung):
 a)
+1)
+2)
+
+1. – 10. Dienstjahr zu 90 % der Gehaltsklasse 11
+
+bGS 411.0
+bGS 413.12
+
+9
+
+142.211
 b)
 2
 
-1. – 10. Dienstjahr zu 90 % der Gehaltsklasse 11
+Ausserrhodische Gesetzessammlung
+
 11. – 20. Dienstjahr zu 90 % der Gehaltsklasse 14
 
 Im Weiteren ist Art. 18 anwendbar.
@@ -524,7 +532,7 @@ IV. Kantonspolizei
 Art. 20
 1
 
-2)
+(2.4.)
 
 Lohnbestimmung für Polizeiangehörige
 
@@ -534,42 +542,30 @@ a)
 b)
 c)
 d)
-1)
-
-(2.4.)
-
-Aspirantin/Aspirant
-Polizistin/Polizist
-Gefreite
-Korporalin/Korporal
-
-Klasse 4
-Klasse 6
-Klasse 7
-Klasse 8
-
-bGS 411.0
-bGS 413.12
-
-9
-
-142.211
 e) *
 f)
 g)
 h)
 i)
 
-Ausserrhodische Gesetzessammlung
-
+Aspirantin/Aspirant
+Polizistin/Polizist
+Gefreite
+Korporalin/Korporal
 Wachtmeisterin/Wachtmeister
-Klasse 9
 Feldweibelin/Feldweibel
-Klasse 10
 Adjutantin/Adjutant
-Klasse 12
-Polizeioffizierin/ Polizeioffizier (gemäss Funktionswert) Klasse 13–17
+Polizeioffizierin/ Polizeioffizier (gemäss Funktionswert)
 Polizeikommandantin/ Polizeikommandant
+
+Klasse 4
+Klasse 6
+Klasse 7
+Klasse 8
+Klasse 9
+Klasse 10
+Klasse 12
+Klasse 13–17
 Klasse 19
 
 2
@@ -577,25 +573,30 @@ Klasse 19
 Bei einem Wechsel in eine Funktion, die einem tieferen Dienstgrad entspricht, ist der Lohn nach der entsprechenden Gehaltsklasse neu zu bestimmen. In der Regel ist damit keine Änderung im Dienstgrad verbunden.
 
 …*
+Art. 21 *
 
 (3.)
-
-Art. 21 *
 
 …
 
 4. Abschnitt: Schlussbestimmungen
 Art. 22
+1
 
 (4.)
 
 Aufhebung bisherigen Rechts
 
-1
-
 Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden
 Erlasse, Bestimmungen, Regelungen, Vereinbarungen und Abmachungen
 aufgehoben.
+
+10
+
+Ausserrhodische Gesetzessammlung
+
+142.211
+
 2
 
 Insbesondere wird die Verordnung über Taggelder und Spesen1) aufgehoben.
@@ -607,7 +608,8 @@ a)
 b)
 
 Verordnung zum Polizeigesetz3)
-Verordnung über die Anstellungsbedingungen der Chef- und Leitenden Ärzte an den kantonalen Spitälern4)
+Verordnung über die Anstellungsbedingungen der Chef- und Leitenden
+Ärzte an den kantonalen Spitälern4)
 
 Art. 23
 
@@ -617,22 +619,6 @@ Art. 23
 
 Für die Überführung wird die bestehende Besoldung aufgeteilt in den Lohn
 und allfällige Abgeltungen nach Art. 8 ff.
-1)
-
-bGS 142.251 (lf. Nr. 337)
-Die Änderungen wurden in den betreffenden Erlassen eingefügt.
-3)
-bGS 521.11
-4)
-bGS 812.111.2
-2)
-
-10
-
-Ausserrhodische Gesetzessammlung
-
-142.211
-
 2
 
 Es besteht bei der Überführung ins neue Lohnsystem grundsätzlich kein
@@ -655,16 +641,23 @@ dieser Verordnung bestimmt. Die Lohntabelle wird bei generellen Lohnanpassungen 
 Die Löhne 2009 werden bei der Überführung ins neue Besoldungssystem
 gemäss Anhang 1 auf den 1. August 2010 garantiert.
 Art. 25
+1
 
 Inkrafttreten
 
-1
-
 Die Verordnung tritt gleichzeitig mit dem Personalgesetz in Kraft.5)
 
-5)
+1)
 
+bGS 142.251 (lf. Nr. 337)
+Die Änderungen wurden in den betreffenden Erlassen eingefügt.
+3)
+bGS 521.11
+4)
+bGS 812.111.2
+5)
 1. Januar 2008 (RRB vom 20. November 2007; Abl. 2007, S. 1207)
+2)
 
 11
 
@@ -1186,8 +1179,8 @@ Lf. Nr. / Abl.
 
 Anhang 1
 
-Lohntabelle 2021
-(Löhne 2021; ohne generelle Erhöhung)
+Lohntabelle 2018
+(Löhne 2018; mit genereller Erhöhung)
 
 Jahresgehalt
 
@@ -1197,415 +1190,423 @@ Gehaltsklasse
 
 Funktionswerte
 
+Mittelwert
+
+Minimum
+
+Maximum
+
+Differenz
+
+Mittelwert
+
+Minimum
+
+Maximum
+
+Differenz
+
 1
 
 1 - 108
 
-Mittelwert
-53'921
+53'599
 
-Minimum
-43'136
+42'879
 
-Maximum
-64'705
+64'319
 
-Differenz
-21'569
+21'440
 
-Mittelwert
-4'148
+4'124
 
-Minimum
-3'318
+3'299
 
-Maximum
-4'977
+4'948
 
-Differenz
-1'659
+1'649
 
 2
 
 109 - 135
 
-57'958
+57'612
 
-46'367
+46'090
 
-69'548
+69'133
 
-23'181
+23'043
 
-4'459
+4'431
 
-3'567
+3'545
 
-5'350
+5'318
 
-1'783
+1'773
 
 3
 
 136 - 163
 
-62'296
+61'924
 
-50'459
+50'158
 
-74'133
+73'691
 
-23'674
+23'532
 
-4'792
+4'763
 
-3'881
+3'858
 
-5'703
+5'669
 
-1'822
+1'811
 
 4
 
 164 - 192
 
-66'959
+66'560
 
-54'237
+53'914
 
-79'681
+79'206
 
-25'444
+25'293
 
-5'151
+5'120
 
-4'172
+4'147
 
-6'129
+6'092
 
-1'957
+1'946
 
 5
 
 193 - 222
 
-71'973
+71'543
 
-59'016
+58'664
 
-84'929
+84'422
 
-25'913
+25'758
 
-5'537
+5'504
 
-4'540
+4'513
 
-6'533
+6'494
 
-1'993
+1'981
 
 6
 
 223 - 253
 
-77'362
+76'901
 
-63'437
+63'059
 
-91'286
+90'742
 
-27'849
+27'683
 
-5'951
+5'916
 
-4'880
+4'851
 
-7'022
+6'981
 
-2'142
+2'130
 
 7
 
 254 - 285
 
-83'153
+82'657
 
-69'017
+68'605
 
-97'288
+96'708
 
-28'271
+28'103
 
-6'397
+6'359
 
-5'309
+5'277
 
-7'484
+7'439
 
-2'175
+2'162
 
 8
 
 286 - 318
 
-89'378
+88'845
 
-74'183
+73'741
 
-104'573
+103'949
 
-30'390
+30'208
 
-6'875
+6'835
 
-5'706
+5'673
 
-8'044
+7'996
 
-2'338
+2'323
 
 9
 
 319 - 352
 
-96'069
+95'497
 
-80'698
+80'217
 
-111'440
+110'775
 
-30'742
+30'557
 
-7'390
+7'346
 
-6'208
+6'171
 
-8'572
+8'521
 
-2'364
+2'350
 
 10
 
 353 - 387
 
-103'259
+102'644
 
-86'737
+86'220
 
-119'781
+119'067
 
-33'044
+32'847
 
-7'943
+7'896
 
-6'672
+6'633
 
-9'214
+9'159
 
-2'542
+2'526
 
 11
 
 388 - 423
 
-110'991
+110'329
 
-94'343
+93'780
 
-127'638
+126'877
 
-33'295
+33'096
 
-8'538
+8'488
 
-7'257
+7'214
 
-9'818
+9'760
 
-2'561
+2'546
 
 12
 
 424 - 460
 
-119'299
+118'587
 
-101'403
+100'798
 
-137'194
+136'376
 
-35'791
+35'578
 
-9'177
+9'122
 
-7'800
+7'753
 
-10'553
+10'491
 
-2'753
+2'737
 
 13
 
 461 - 498
 
-128'231
+127'466
 
-108'995
+108'345
 
-147'466
+146'586
 
-38'471
+38'241
 
-9'864
+9'805
 
-8'384
+8'335
 
-11'344
+11'276
 
-2'960
+2'942
 
 14
 
 499 - 537
 
-137'830
+137'008
 
-117'156
+116'457
 
-158'504
+157'559
 
-41'348
+41'102
 
-10'603
+10'540
 
-9'012
+8'958
 
-12'193
+12'120
 
-3'181
+3'162
 
 15
 
 538 - 577
 
-148'149
+147'265
 
-125'927
+125'176
 
-170'370
+169'354
 
-44'443
+44'178
 
-11'396
+11'329
 
-9'687
+9'628
 
-13'105
+13'028
 
-3'418
+3'399
 
 16
 
 578 - 618
 
-159'237
+158'288
 
-135'351
+134'544
 
-183'123
+182'031
 
-47'772
+47'486
 
-12'249
+12'177
 
-10'412
+10'350
 
-14'086
+14'003
 
-3'674
+3'653
 
 17
 
 619 - 660
 
-171'158
+170'137
 
-145'486
+144'618
 
-196'830
+195'656
 
-51'344
+51'038
 
-13'166
+13'088
 
-11'191
+11'124
 
-15'141
+15'051
 
-3'950
+3'926
 
 18
 
 661 - 703
 
-183'971
+182'874
 
-156'375
+155'442
 
-211'566
+210'304
 
-55'191
+54'862
 
-14'152
+14'068
 
-12'029
+11'957
 
-16'274
+16'177
 
-4'245
+4'220
 
 19
 
 704 - 747
 
-197'741
+196'562
 
-168'079
+167'077
 
-227'402
+226'046
 
-59'323
+58'969
 
-15'211
+15'120
 
-12'929
+12'852
 
-17'492
+17'388
 
-4'563
+4'536
 
 20
 
 ab 748
 
-212'543
+211'275
 
-180'660
+179'583
 
-244'425
+242'967
 
-63'765
+63'384
 
-16'350
+16'252
 
-13'897
+13'814
 
-18'802
+18'689
 
-4'905
+4'875
 
-Gemäss RRB-2020-455 vom 17. November 2020
+Gemäss RRB-2017-605 vom 12. Dezember 2017 werden die Werte 2017 (Anhang 1 BVO) per 1. Januar 2018 generell um 0.6 % erhöht.
 
 "OIBOH
 
@@ -1817,22 +1818,189 @@ Total
 
 Anhang 3
 
-Lohntabelle für kantonale Lehrende für das Jahr 2021
+Lohntabelle für kantonale Lehrende für das Jahr 2018
 Diese Tabelle beinhaltet die Besoldung gemäss Art. 14 Abs. 1 der Weisungen über die Kriterien zur individuellen
 Lohnbestimmung für Lehrende an kantonalen Schulen vom 26. Mai 2010 (bGS 142.211.3).
-Die Besoldung (Jahres-Bruttogehalt inkl. 13. Monatslohn) beträgt:
-Laufbahnstufe
 
-Kategorie A
+Die Besoldung (Jahres-Bruttogehalt inkl. 13. Monatslohn) beträgt:
+
+93780
+99151
+104522
+111606
+114901
+120396
+122715
+124915
+126014
+126877
+136047
+138249
+140451
+142653
+144856
+151462
+153965
+155068
+155869
+157559
+158148
+158739
+159328
+159918
+160507
+161098
+161687
+162277
+162866
+163457
+164046
+164636
+165225
+165816
+166405
+166995
+167585
+168175
+168765
 
 Kategorie B
 97,5% Kat. A
+91436
+96673
+101909
+108815
+112029
+117386
+119647
+121792
+122863
+123705
+132646
+134792
+136939
+139086
+141235
+147676
+150116
+151191
+151972
+153620
+154195
+154770
+155345
+155920
+156495
+157070
+157645
+158220
+158795
+159370
+159945
+160520
+161095
+161671
+162245
+162820
+163395
+163971
+164545
 
 Kategorie C
 95,0% Kat. A
+89091
+94194
+99296
+106025
+109156
+114376
+116579
+118669
+119713
+120533
+129245
+131336
+133428
+135520
+137613
+143889
+146267
+147314
+148075
+149681
+150241
+150802
+151362
+151922
+152482
+153043
+153603
+154163
+154723
+155284
+155844
+156404
+156964
+157525
+158085
+158645
+159205
+159766
+160326
 
 Kategorie D
 90% Kat. A
+84402
+89236
+94070
+100445
+103411
+108356
+110443
+112424
+113412
+114189
+122443
+124424
+126406
+128388
+130370
+136316
+138569
+139561
+140282
+141803
+142333
+142865
+143395
+143926
+144457
+144988
+145519
+146049
+146580
+147111
+147642
+148172
+148703
+149234
+149765
+150295
+150826
+151358
+151888
+
+169354
+
+165120
+
+160886
+
+152419
+
+Laufbahnstufe
+
+Kategorie A
 
 1
 2
@@ -1873,171 +2041,4 @@ Kategorie D
 37
 38
 39
-
-94'343
-99'746
-105'149
-112'276
-115'590
-121'118
-123'451
-125'664
-126'770
-127'638
-136'863
-139'078
-141'294
-143'509
-145'725
-152'371
-154'889
-155'998
-156'804
-158'504
-159'097
-159'691
-160'284
-160'878
-161'470
-162'065
-162'657
-163'251
-163'843
-164'438
-165'030
-165'624
-166'216
-166'811
-167'403
-167'997
-168'591
-169'184
-169'778
-170'370
-
-91'984
-97'252
-102'520
-109'469
-112'700
-118'090
-120'365
-122'522
-123'601
-124'447
-133'441
-135'601
-137'762
-139'921
-142'082
-148'562
-151'017
-152'098
-152'884
-154'541
-155'120
-155'699
-156'277
-156'856
-157'433
-158'013
-158'591
-159'170
-159'747
-160'327
-160'904
-161'483
-162'061
-162'641
-163'218
-163'797
-164'376
-164'954
-165'534
-166'111
-
-89'626
-94'759
-99'892
-106'662
-109'811
-115'062
-117'278
-119'381
-120'432
-121'256
-130'020
-132'124
-134'229
-136'334
-138'439
-144'752
-147'145
-148'198
-148'964
-150'579
-151'142
-151'706
-152'270
-152'834
-153'397
-153'962
-154'524
-155'088
-155'651
-156'216
-156'779
-157'343
-157'905
-158'470
-159'033
-159'597
-160'161
-160'725
-161'289
-161'852
-
-84'909
-89'771
-94'634
-101'048
-104'031
-109'006
-111'106
-113'098
-114'093
-114'874
-123'177
-125'170
-127'165
-129'158
-131'153
-137'134
-139'400
-140'398
-141'124
-142'654
-143'187
-143'722
-144'256
-144'790
-145'323
-145'859
-146'391
-146'926
-147'459
-147'994
-148'527
-149'062
-149'594
-150'130
-150'663
-151'197
-151'732
-152'266
-152'800
-153'333
-
 40
-
-Gemäss RRB-2020-526 vom 15. Dezember 2020
