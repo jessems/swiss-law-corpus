@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/9959/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/9962/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2748"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Steuergesetz
-Vom 13. Dezember 2005 (Stand 1. Januar 2017)
+Vom 13. Dezember 2005 (Stand 1. Januar 2018)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 197 des Gesetzes vom 7. Februar 19741) über die Staats- und
 Gemeindesteuern (Steuergesetz),
@@ -632,8 +632,8 @@ Bearbeitung von Einsprachen unter Anhörung des Veranlagungspersonals.
 § 14 *
 Vergütung für Veranlagung (§ 107a StG)
 1
-Die Vergütung gemäss § 107a des Steuergesetzes für die Einschätzung der
-Unselbständigerwerbenden und Nichterwerbstätigen beträgt CHF 30 pro veranlagten Steuerpflichtigen und Veranlagungsperiode und gilt für die Bearbeitung der Steuererklärungen der Steuerperioden 2015 und 2016. *
+Die Vergütung gemäss § 107a des Steuergesetzes 1) für die Einschätzung der
+Unselbständigerwerbenden und Nichterwerbstätigen beträgt CHF 30 pro veranlagten Steuerpflichtigen und Veranlagungsperiode und gilt für die Bearbeitung der Steuererklärungen der Steuerperioden 2017 und 2018. *
 § 15
 
 Katasterschätzung, Zonenkategorien, Ertragswertlimiten
@@ -646,9 +646,9 @@ Zone 1 (Markzone); umfassend die Gemeinden Allschwil, Aesch, Arisdorf,
 Arlesheim, Augst, Biel-Benken, Binningen, Birsfelden, Böckten, Bottmingen, Ettingen, Frenkendorf, Füllinsdorf, Gelterkinden, Itingen, Lausen,
 Liestal, Münchenstein, Muttenz, Oberwil, Pfeffingen, Pratteln, Reinach,
 Schönenbuch, Sissach und Therwil;
-b.
-Zone 2 (Übergangszone); umfassend die Gemeinden Bubendorf, Buckten, Buus, Diegten, Diepflingen, Giebenach, Hersberg, Hölstein, Läufelfingen, Maisprach, Niederdorf, Nusshof, Oberdorf, Ormalingen, Rickenbach,
-Rümlingen, Seltisberg, Tecknau, Tenniken, Thürnen, Waldenburg, Wintersingen, Ziefen und Zunzgen;
+
+1) GS 25.427, SGS 331
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0784
@@ -656,8 +656,11 @@ GS 35.0784
 331.11
 
 11
-c.
+b.
 
+Zone 2 (Übergangszone); umfassend die Gemeinden Bubendorf, Buckten, Buus, Diegten, Diepflingen, Giebenach, Hersberg, Hölstein, Läufelfingen, Maisprach, Niederdorf, Nusshof, Oberdorf, Ormalingen, Rickenbach,
+Rümlingen, Seltisberg, Tecknau, Tenniken, Thürnen, Waldenburg, Wintersingen, Ziefen und Zunzgen;
+c.
 Zone 3 (Landzone); umfassend die Gemeinden Anwil, Arboldswil, Bennwil, Bretzwil, Eptingen, Häfelfingen, Hemmiken, Känerkinden, Kilchberg,
 Lampenberg, Langenbruck, Lauwil, Liedertswil, Lupsingen, Oltingen,
 Ramlinsburg, Reigoldswil, Rothenfluh, Rünenberg, Titterten, Wenslingen,
@@ -807,9 +810,9 @@ Gemeinden die Höchstsätze.
 § 19 *
 Vergütungs- und Verzugszins (§§ 135a und 135b StG)
 1
-Der Vergütungszins für das Kalenderjahr 2017 beträgt 0,2%. *
+Der Vergütungszins für das Kalenderjahr 2018 beträgt 0,2%. *
 2
-Der Verzugszins für das Kalenderjahr 2017 beträgt 6,0%. *
+Der Verzugszins für das Kalenderjahr 2018 beträgt 6,0%. *
 3
 Die Berechnung der Zinsen gemäss den Absätzen 1 und 2 wird auf der Basis
 eines Kalenderjahres mit 365 bzw. 366 Tagen vorgenommen. *
@@ -1143,6 +1146,36 @@ geändert
 
 GS 2016.059
 
+07.11.2017
+
+01.01.2018
+
+§ 14 Abs. 1
+
+geändert
+
+GS 2017.062
+
+28.11.2017
+
+01.01.2018
+
+§ 19 Abs. 1
+
+geändert
+
+GS 2017.070
+
+28.11.2017
+
+01.01.2018
+
+§ 19 Abs. 2
+
+geändert
+
+GS 2017.070
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0784
@@ -1342,6 +1375,16 @@ geändert
 
 GS 2015.084
 
+§ 14 Abs. 1
+
+07.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.062
+
 § 19
 
 12.11.2013
@@ -1382,6 +1425,16 @@ geändert
 
 GS 2016.059
 
+§ 19 Abs. 1
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.070
+
 § 19 Abs. 2
 
 18.11.2014
@@ -1411,6 +1464,16 @@ GS 2015.069
 geändert
 
 GS 2016.059
+
+§ 19 Abs. 2
+
+28.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.070
 
 § 19 Abs. 3
 
