@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.12"
 title: "Verordnung über die Generalsekretären-Konferenz"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/12977/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/212974/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3195"
 format: "pdf"
 ---
@@ -15,8 +15,11 @@ format: "pdf"
 
 Verordnung
 über die Generalsekretären-Konferenz
-Vom 30. Oktober 2001 (Stand 1. Januar 2002)
-Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
+Vom 30. Oktober 2001 (Stand 1. Januar 2018)
+
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 24 des Gesetzes vom 28. September 2017 1) über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), *
+beschliesst:
 § 1
 Grundsatz
 1
@@ -46,11 +49,9 @@ Arbeitsgruppe «Lehrlingswesen», Aufgaben zuteilen.
 § 3
 Mitglieder
 1
-Die Konferenz setzt sich aus je 1 bis 2 Personen der Leitungen der Generalsekretariate und der Landeskanzlei sowie 1 Vertreterin oder 1 Vertreter der Gerichte zusammen.
-2
-Die Konferenzmitglieder bestimmen ihre Stellvertretungen.
-3
-Sie können sich im Einverständnis mit der vorsitzenden Person durch Mitarbeiterinnen oder Mitarbeiter begleiten lassen.
+Die Konferenz setzt sich aus je 1 bis 2 Personen der Leitungen der Generalsekretariate und der Landeskanzlei sowie 1 Vertreterin oder 1 Vertreter der
+Gerichte zusammen.
+1) GS 2017.083, SGS 140
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -59,6 +60,12 @@ GS 34.0313
 2
 
 140.12
+
+2
+
+Die Konferenzmitglieder bestimmen ihre Stellvertretungen.
+Sie können sich im Einverständnis mit der vorsitzenden Person durch Mitarbeiterinnen oder Mitarbeiter begleiten lassen.
+3
 
 § 4
 Konstitution
@@ -100,12 +107,6 @@ Information der Mitarbeiterinnen und Mitarbeiter
 1
 Die Konferenzmitglieder informieren ihre betroffenen Mitarbeiterinnen und
 Mitarbeiter über die Beschlüsse der Konferenz.
-§ 9
-Bezeichnungsänderung
-1
-Die Bezeichnungen «Direktionssekretärin» und «Direktionssekretär» werden
-in folgenden Bestimmungen durch «Generalsekretärin» bzw. «Generalsekretär» ersetzt: ...1)
-1) GS 34.315
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -115,10 +116,17 @@ GS 34.0313
 
 140.12
 
+§ 9
+Bezeichnungsänderung
+1
+Die Bezeichnungen «Direktionssekretärin» und «Direktionssekretär» werden
+in folgenden Bestimmungen durch «Generalsekretärin» bzw. «Generalsekretär» ersetzt: ...1)
 § 10
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
+
+1) GS 34.315
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -149,6 +157,16 @@ Erstfassung
 
 GS 34.0313
 
+19.12.2017
+
+01.01.2018
+
+Ingress
+
+geändert
+
+GS 2017.086
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0313
@@ -177,6 +195,16 @@ Erlass
 Erstfassung
 
 GS 34.0313
+
+Ingress
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.086
 
 * Änderungstabellen am Schluss des Erlasses
 
