@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "700"
 title: "Polizeigesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/700/versions/1646/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/700/versions/2009/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3636"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Polizeigesetz
 
 (PolG)
 
-Vom 28.11.1996 (Stand 01.01.2015)
+Vom 28.11.1996 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
@@ -53,7 +53,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 <sup>1</sup> Die Polizei Basel-Landschaft erfüllt folgende Aufgaben: \*
 
 - a. \* Sie ergreift Massnahmen, um unmittelbar drohende Gefahren für die öffentliche Sicherheit und Ordnung sowie für Mensch, Tier und Umwelt abzuwehren und eingetretene Störungen zu beseitigen;
-- b. \* sie trifft Vorkehrungen zur Verhinderung und Bekämpfung von Straftaten;
+- b. \* sie trifft Vorkehrungen zur Erkennung, Verhinderung und Bekämpfung von Straftaten;
 - c. \* sie hilft Menschen, die unmittelbar an Leib und Leben bedroht oder anderweitig in Not sind;
 - d. \* sie wirkt mit bei der Strafverfolgung nach den Vorschriften der Schweizerischen Strafprozessordnung[^3];
 - e. \* sie erhebt Ordnungsbussen gemäss dem Ordnungsbussengesetz[^4] sowie dem Betäubungsmittelgesetz[^5];
@@ -893,6 +893,47 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>3</sup> Die Befugnisse gelten auch für die Kontrolle des Eingangs zu weiteren Behörden im gleichen Gebäude.
 
+# 9a Bedrohungsmanagement \*
+
+###### § 47d \* Zweck und Aufgabe
+
+<sup>1</sup> Die für das Bedrohungsmanagement zuständige Stelle bezweckt die Erkennung und Verhinderung von Straftaten, welche von Personen mit einer erhöhten, gegen andere Personen gerichteten Gewaltbereitschaft («gefährdende Personen») konkret angedroht oder auf andere Weise in Aussicht gestellt werden und welche die physische, psychische oder sexuelle Integrität von anderen Personen schwer beeinträchtigen.
+
+<sup>2</sup> Die für das Bedrohungsmanagement zuständige Stelle trifft eine Einschätzung betreffend Risiko und kommuniziert mit den relevanten Stellen, namentlich anderen Behörden, Institutionen, Fachpersonen und Dritten, hinsichtlich allfälliger zu treffender Massnahmen.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
+
+###### § 47e \* Abklärung der Gefährdungslage, Gefährderansprache, Ermahnung
+
+<sup>1</sup> Droht eine gefährdende Person konkret damit, dass sie eine Straftat im Sinne von § 47d Absatz 1 begehen wird, oder stellt sie eine solche auf andere Weise in Aussicht, kann die für das Bedrohungsmanagement zuständige Stelle:
+
+- a. Abklärungen zur Einschätzung der Gefährlichkeit dieser Person und betreffend notwendige Massnahmen treffen;
+- b. die dafür notwendigen Daten einschliesslich besonderer Personendaten erheben und diese mit den relevanten Stellen austauschen;
+- c. die gefährdende Person auf ihr Verhalten ansprechen («Gefährderansprache») und sie über das gesetzeskonforme Verhalten sowie die Folgen der Missachtung informieren («Ermahnung»).
+
+<sup>2</sup> Die für das Bedrohungsmanagement zuständige Stelle kann die gefährdende Person vorladen. Sie kann sie nach § 25 vorführen lassen, wenn ihr Erscheinen unbedingt erforderlich ist und:
+
+- a. einer Vorladung bisher ohne hinreichenden Grund nicht Folge geleistet wurde oder
+- b. Gefahr im Verzug ist.
+
+<sup>3</sup> Die Abklärungen und die Gefährderansprache sowie die Ermahnung können auch am Aufenthaltsort der gefährdenden Person erfolgen, wenn es für die Einschätzung des Risikopotentials erforderlich ist, namentlich zur Einschätzung der Lebensumstände, der Familienverhältnisse oder der Paardynamik. Liegen Gründe gemäss Absatz 2 vor, sind auch eine zwangsweise Gefährderansprache und eine Ermahnung am Aufenthaltsort zulässig.
+
+<sup>4</sup> Die für das Bedrohungsmanagement zuständige Stelle informiert die gefährdende Person zu Beginn des Gesprächs darüber:
+
+- a. aus welchem Anlass das Gespräch erfolgt und mit welchem Zweck;
+- b. dass keinerlei Auskunfts- oder Mitwirkungspflichten bestehen;
+- c. dass Informationen an Dritte weitergeleitet werden können und Strafbehörden Einsicht in die Unterlagen verlangen können.
+
+<sup>5</sup> Ist ein Strafverfahren hängig, koordiniert die für das Bedrohungsmanagement zuständige Stelle ihr Vorgehen mit der Verfahrensleitung.
+
+###### § 47f \* Datenbekanntgabe
+
+<sup>1</sup> Die für das Bedrohungsmanagement zuständige Stelle kann Daten von gefährdenden Personen an gefährdete Personen sowie an Behörden und Private weitergeben, wenn dies zur Abwehr oder Verhütung einer ernsthaften Gefahr erforderlich und geeignet ist.
+
+<sup>2</sup> Behörden nach § 3 Abs. 1 des Informations- und Datenschutzgesetzes[^33] sowie Medizinalpersonen im Sinne von § 22 des Gesundheitsgesetzes[^34] dürfen der für das Bedrohungsmanagement zuständigen Stelle Meldungen betreffend gefährdende Personen erstatten.
+
+<sup>3</sup> Die Datenweitergabe nach Absatz 1 wird der gefährdenden Person mitgeteilt, soweit und solange dadurch nicht die Erfüllung der gesetzlichen Aufgabe ernsthaft gefährdet wird.
+
 # 10 Rechte und Pflichten Privater
 
 ###### § 48 \* …
@@ -936,7 +977,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 51c \* Ausnahmen von der Bewilligungspflicht
 
-<sup>1</sup> Vorbehalten ist die bewilligungsfreie Tätigkeit aufgrund der Freizügigkeitsregeln des Bundesgesetzes vom 6. Oktober 1995[^33] über den Binnenmarkt sowie des Abkommens vom 21. Juni 1999[^34] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit.
+<sup>1</sup> Vorbehalten ist die bewilligungsfreie Tätigkeit aufgrund der Freizügigkeitsregeln des Bundesgesetzes vom 6. Oktober 1995[^35] über den Binnenmarkt sowie des Abkommens vom 21. Juni 1999[^36] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit.
 
 ###### § 51d \* Bewilligungsvoraussetzungen
 
@@ -989,10 +1030,10 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>2</sup> Sie dürfen nur in folgenden Fällen und unter Beachtung des Verhältnismässigkeitsprinzips unmittelbaren Zwang anwenden:
 
-- a. rechtfertigende Notwehr und rechtfertigender Notstand nach Artikel 15 und 17 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937[^35];
-- b. Selbsthilfe nach Artikel 52 Absatz 3 des Schweizerischen Obligationenrechts vom 30. März 1911[^36];
+- a. rechtfertigende Notwehr und rechtfertigender Notstand nach Artikel 15 und 17 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937[^37];
+- b. Selbsthilfe nach Artikel 52 Absatz 3 des Schweizerischen Obligationenrechts vom 30. März 1911[^38];
 - c. Ausübung des Hausrechts;
-- d. vorläufige Festnahme nach Artikel 218 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^37];
+- d. vorläufige Festnahme nach Artikel 218 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^39];
 - e. ausdrückliche oder stillschweigende Zustimmung der Betroffenen zu Eingriffen, wie etwa Fahrzeug- und Effektenkontrolle oder Körperdurchsuchungen bei Grossanlässen;
 - f. Eingriffe von untergeordneter Bedeutung bei der Wahrnehmung übertragener Staatsaufgaben.
 
@@ -1055,7 +1096,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>2</sup> Mit Busse nicht unter CHF 200 wird bestraft, wer in schwerwiegender Weise gegen §§ 51i-51m verstösst.
 
-<sup>3</sup> Die Bestimmungen des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937[^38] betreffend die Übertretungen sind anwendbar.
+<sup>3</sup> Die Bestimmungen des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937[^40] betreffend die Übertretungen sind anwendbar.
 
 <sup>4</sup> Fahrlässigkeit, Versuch und Gehilfenschaft sind strafbar. Nicht strafbar ist die fahrlässige Zuwiderhandlung gegen § 51k Buchstabe a.
 
@@ -1162,7 +1203,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Personen, welche gemäss § 27 Absatz 1 Buchstabe a (öffentliches Ärgernis, Gefährdung der öffentlichen Sicherheit und Ordnung) in Polizeigewahrsam genommen wurden, werden die vollen mit dem Polizeigewahrsam verbundenen Kosten auferlegt.
 
-<sup>2</sup> Steht der Polizeigewahrsam im Zusammenhang mit einer strafbaren Handlung, so gelten die Kostenverrechnungsbestimmungen der Schweizerischen Strafprozessordnung[^39].
+<sup>2</sup> Steht der Polizeigewahrsam im Zusammenhang mit einer strafbaren Handlung, so gelten die Kostenverrechnungsbestimmungen der Schweizerischen Strafprozessordnung[^41].
 
 ###### § 55d \* Inkasso im Ausland
 
@@ -1176,21 +1217,21 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 56 Änderung des Gesetzes über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz)
 
-<sup>1</sup> Das Gesetz vom 28. Mai 1970[^40] über die Organisation und die Verwaltung der Gemeinden) wird wie folgt geändert: ...[^41]
+<sup>1</sup> Das Gesetz vom 28. Mai 1970[^42] über die Organisation und die Verwaltung der Gemeinden) wird wie folgt geändert: ...[^43]
 
 ###### § 57 Änderung des Gesetzes betreffend die Strafprozessordnung
 
-<sup>1</sup> Das Gesetz vom 30. Oktober 1941[^42] betreffend die Strafprozessordnung(StPO) wird wie folgt geändert: ...[^43]
+<sup>1</sup> Das Gesetz vom 30. Oktober 1941[^44] betreffend die Strafprozessordnung(StPO) wird wie folgt geändert: ...[^45]
 
 ###### § 58 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten[^44] dieses Gesetzes.
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten[^46] dieses Gesetzes.
 
 GS 32.778
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2265)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3105)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1450,6 +1491,12 @@ GS 32.778
 | 16.01.2014 | 01.01.2015 | Titel 13 | geändert | GS 2014.045 |
 | 16.01.2014 | 01.01.2015 | § 55e | eingefügt | GS 2014.045 |
 | 16.01.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.045 |
+| 28.09.2017 | 01.01.2018 | § 3 Abs. 1, Bst. b. | geändert | GS 2017.072 |
+| 28.09.2017 | 01.01.2018 | Titel 9a | eingefügt | GS 2017.072 |
+| 28.09.2017 | 01.01.2018 | § 47d | eingefügt | GS 2017.072 |
+| 28.09.2017 | 01.01.2018 | § 47e | eingefügt | GS 2017.072 |
+| 28.09.2017 | 01.01.2018 | § 47f | eingefügt | GS 2017.072 |
+| 28.09.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.072 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1474,6 +1521,7 @@ GS 32.778
 | § 3 Abs. 1 | 16.01.2014 | 01.01.2015 | geändert | GS 2014.045 |
 | § 3 Abs. 1, Bst. a. | 16.01.2014 | 01.01.2015 | geändert | GS 2014.045 |
 | § 3 Abs. 1, Bst. b. | 16.01.2014 | 01.01.2015 | geändert | GS 2014.045 |
+| § 3 Abs. 1, Bst. b. | 28.09.2017 | 01.01.2018 | geändert | GS 2017.072 |
 | § 3 Abs. 1, Bst. c. | 16.01.2014 | 01.01.2015 | geändert | GS 2014.045 |
 | § 3 Abs. 1, Bst. d. | 16.01.2014 | 01.01.2015 | geändert | GS 2014.045 |
 | § 3 Abs. 1, Bst. e. | 22.02.2001 | 01.04.2002 | geändert | GS 34.211 |
@@ -1664,6 +1712,10 @@ GS 32.778
 | § 47a | 16.01.2014 | 15.06.2014 | eingefügt | GS 2014.045 |
 | § 47b | 16.01.2014 | 15.06.2014 | eingefügt | GS 2014.045 |
 | § 47c | 16.01.2014 | 15.06.2014 | eingefügt | GS 2014.045 |
+| Titel 9a | 28.09.2017 | 01.01.2018 | eingefügt | GS 2017.072 |
+| § 47d | 28.09.2017 | 01.01.2018 | eingefügt | GS 2017.072 |
+| § 47e | 28.09.2017 | 01.01.2018 | eingefügt | GS 2017.072 |
+| § 47f | 28.09.2017 | 01.01.2018 | eingefügt | GS 2017.072 |
 | § 48 | 16.01.2014 | 01.01.2015 | aufgehoben | GS 2014.045 |
 | § 49 | 16.01.2014 | 01.01.2015 | aufgehoben | GS 2014.045 |
 | § 50 | 16.01.2014 | 01.01.2015 | aufgehoben | GS 2014.045 |
@@ -1709,6 +1761,7 @@ GS 32.778
 | Titel 13 | 16.01.2014 | 01.01.2015 | geändert | GS 2014.045 |
 | § 55e | 16.01.2014 | 01.01.2015 | eingefügt | GS 2014.045 |
 | Anhang 1 | 16.01.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.045 |
+| Anhang 1 | 28.09.2017 | 01.01.2018 | Inhalt geändert | GS 2017.072 |
 
 [^1]: In der Volksabstimmung vom 2. März 1997 angenommen.
 [^2]: SR 312.0
@@ -1742,15 +1795,17 @@ GS 32.778
 [^30]: SR 361
 [^31]: SR 780.1
 [^32]: SR 120
-[^33]: SR 943.02
-[^34]: SR 0.142.112.681
-[^35]: SR 311.0
-[^36]: SR 220
-[^37]: SR 312.0
-[^38]: SR 311.0
+[^33]: GS 37.1165, SGS 162
+[^34]: GS 36.0808, SGS 901
+[^35]: SR 943.02
+[^36]: SR 0.142.112.681
+[^37]: SR 311.0
+[^38]: SR 220
 [^39]: SR 312.0
-[^40]: GS 24.293, SGS 180
-[^41]: GS 32.793
-[^42]: GS 18.609, SGS 251
+[^40]: SR 311.0
+[^41]: SR 312.0
+[^42]: GS 24.293, SGS 180
 [^43]: GS 32.793
-[^44]: Vom Regierungsrat am 18. März 1997 auf den 1. Januar 1998 in Kraft gesetzt.
+[^44]: GS 18.609, SGS 251
+[^45]: GS 32.793
+[^46]: Vom Regierungsrat am 18. März 1997 auf den 1. Januar 1998 in Kraft gesetzt.
