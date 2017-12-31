@@ -2,603 +2,288 @@
 jurisdiction: "CH"
 sr: "172.220.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/656"
-title: "Ordonnance du 16 septembre 2014 sur le personnel scientifique de l'École polytechnique fédérale de Zurich"
+title: "Ordonnance du 16 septembre 2014 sur le personnel scientifique de l'Ecole polytechnique fédérale de Zurich"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/656/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-656-20150101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/656/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-656-20180101-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur le personnel scientifique de
-l’Ecole polytechnique fédérale de Zurich
-
 172.220.113.11
 
-du 16 septembre 2014 (Etat le 1er janvier 2015)
+Ordonnance<br>sur le personnel scientifique de l’Ecole polytechnique fédérale de Zurich
+
+du 16 septembre 2014 (Etat le 1<sup>er</sup> janvier 2018)
 
 La Direction de l’Ecole polytechnique fédérale de Zurich,
-vu l’art. 3, al. 1, de l’ordonnance du 15 mars 2001 sur le personnel du domaine
-des EPF (OPers-EPF)1,
+
+vu l’art. 3, al. 1, de l’ordonnance du 15 mars 2001 sur le personnel du domaine des EPF (OPers-EPF)[^1],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Champ d’application
 
-Art. 1
+<sup>1</sup>
 
-Champ d’application
+La présente ordonnance régit les rapports de service du personnel scientifique de l’Ecole polytechnique fédérale de Zurich (EPF de Zurich). Celui-ci comprend:
 
-1 La présente ordonnance régit les rapports de service du personnel scientifique de
+- a. les assistants et premiers assistants;
+- b. les collaborateurs scientifiques engagés pour une durée déterminée;
+- c. les collaborateurs scientifiques engagés pour une durée indéterminée.
 
-l’Ecole polytechnique fédérale de Zurich (EPF de Zurich). Celui-ci comprend:
-a.
+<sup>2</sup> Ne relèvent pas de la présente ordonnance les collaborateurs possédant une qualification académique auxquels incombent essentiellement des tâches liées à l’infrastructure.
 
-les assistants et premiers assistants;
+<sup>3</sup> Demeurent réservées les conditions d’engagement prévues par l’OPers-EPF.
 
-b.
+###### Art. 2 Classement des fonctions
 
-les collaborateurs scientifiques engagés pour une durée déterminée;
+<sup>1</sup> Le classement des fonctions est effectué conformément à l’annexe 1 de la présente ordonnance. Elle se fonde sur la grille des fonctions EPF figurant à l’annexe 1 de l’OPers-EPF.
 
-c.
+<sup>2</sup> Toute demande de changement de fonction ou d’échelon de fonction doit être adressée au domaine d’infrastructure du personnel par le service de l’échelon hiérarchique supérieur.
 
-les collaborateurs scientifiques engagés pour une durée indéterminée.
+###### Art. 3 Subordination hiérarchique
 
-2 Ne relèvent pas de la présente ordonnance les collaborateurs possédant une qualifi-
+<sup>1</sup> Le personnel scientifique est subordonné à un responsable de budget au sens de l’art. 13 du règlement des finances de l’EPF de Zurich du 28 septembre 2005[^2].
 
-cation académique auxquels incombent essentiellement des tâches liées à l’infrastructure.
-3 Demeurent réservées les conditions d’engagement prévues par l’OPers-EPF.
+<sup>2</sup> Lorsque le personnel scientifique est rattaché à un institut, à un département ou à une autre unité de l’EPF de Zurich, le directeur de l’unité en question est réputé supérieur hiérarchique.
 
-Art. 2
+###### Art. 4 Plan de carrière et formation continue
 
-Classement des fonctions
+<sup>1</sup> Le supérieur hiérarchique direct mène avec les assistants supérieurs I et II et les collaborateurs scientifiques I et II engagés pour une durée déterminée supérieure à quatre ans un entretien sur le plan de carrière au cours de la quatrième année de leur engagement.
 
-1 Le classement des fonctions est effectué conformément à l’annexe 1 de la présente
+<sup>2</sup> Les assistants, assistants supérieurs et collaborateurs scientifiques peuvent assister gratuitement aux cours dispensés dans les deux EPF dans le cadre des études de bachelor et de master.
 
-ordonnance. Elle se fonde sur la grille des fonctions EPF figurant à l’annexe 1 de
-l’OPers-EPF.
-2 Toute demande de changement de fonction ou d’échelon de fonction doit être
-adressée au domaine d’infrastructure du personnel par le service de l’échelon hiérarchique supérieur.
+<sup>3</sup> Le personnel scientifique peut suivre des cours de formation continue universitaire en accord avec son supérieur hiérarchique.
 
-Art. 3
+# Section 2 Assistants et premiers assistants
 
-Subordination hiérarchique
+###### Art. 5 Positions
 
-1 Le personnel scientifique est subordonné à un responsable de budget au sens de
+<sup>1</sup> L’engagement en tant qu’assistant ou premier assistant sert à la poursuite de la carrière académique ou au développement professionnel.
 
-l’art. 13 du règlement des finances de l’EPF de Zurich du 28 septembre 20052.
+<sup>2</sup>
 
-RO 2014 3803
-1
-RS 172.220.113
-2
-RSETHZ 245
+On distingue les positions suivantes:
 
-1
+- a. assistant;
+- b. premier assistant I;
+- c. premier assistant II.
 
-172.220.113.11
+###### Art. 6 Conditions d’engagement
 
-Conseil fédéral et administration fédérale
+<sup>1</sup> Peuvent être engagées en qualité d’assistants ou de premiers assistants les personnes titulaires d’un diplôme universitaire reconnu par l’EPF de Zurich.
 
-2 Lorsque le personnel scientifique est rattaché à un institut, à un département ou à
+<sup>2</sup>
 
-une autre unité de l’EPF de Zurich, le directeur de l’unité en question est réputé
-supérieur hiérarchique.
-Art. 4
+Sont engagés en qualité d’assistants:
 
-Plan de carrière et formation continue
+- a. les candidats au doctorat au sens de l’ordonnance du 1<sup>er</sup> juillet 2008 sur le doctorat de l’EPF de Zurich[^3];
+- b. les postdoctorants.
 
-1 Le supérieur hiérarchique direct mène avec les assistants supérieurs I et II et les
+<sup>3</sup> Sont engagés en qualité de premiers assistants I les titulaires d’un diplôme universitaire qui possèdent un doctorat et au minimum deux ans d’expérience professionnelle.
 
-collaborateurs scientifiques I et II engagés pour une durée déterminée supérieure à
-quatre ans un entretien sur le plan de carrière au cours de la quatrième année de leur
-engagement.
-2 Les assistants, assistants supérieurs et collaborateurs scientifiques peuvent assister
+<sup>4</sup> Sont engagés en qualité de premiers assistants II les titulaires d’un diplôme universitaire qui possèdent un doctorat et au minimum cinq ans d’expérience professionnelle.
 
-gratuitement aux cours dispensés dans les deux EPF dans le cadre des études de
-bachelor et de master.
-3 Le personnel scientifique peut suivre des cours de formation continue universitaire
+###### Art. 7 Taux d’occupation des assistants
 
-en accord avec son supérieur hiérarchique.
+<sup>1</sup> Le taux d’occupation des candidats au doctorat est de 100 %.
 
-Section 2
+<sup>2</sup> Un engagement à temps partiel n’est possible que dans des cas motivés, notamment pour charge de famille ou activité auprès d’un autre employeur.
 
-Assistants et premiers assistants
+###### Art. 8 Salaire
 
-Art. 5
-
-Positions
-
-1 L’engagement en tant qu’assistant ou premier assistant sert à la poursuite de la
-
-carrière académique ou au développement professionnel.
-2 On distingue les positions suivantes:
-
-a.
-
-assistant;
-
-b.
-
-premier assistant I;
-
-c.
-
-premier assistant II.
-
-Art. 6
-
-Conditions d’engagement
-
-1 Peuvent être engagées en qualité d’assistants ou de premiers assistants les per-
-
-sonnes titulaires d’un diplôme universitaire reconnu par l’EPF de Zurich.
-2 Sont engagés en qualité d’assistants:
-
-a.
-
-les candidats au doctorat au sens de l’ordonnance du 1er juillet 2008 sur le
-doctorat de l’EPF de Zurich3;
-
-b.
-
-les postdoctorants.
-
-3 Sont engagés en qualité de premiers assistants I les titulaires d’un diplôme univer-
-
-sitaire qui possèdent un doctorat et au minimum deux ans d’expérience professionnelle.
-
-3
-
-2
-
-RS 414.133.1
-
-Personnel scientifique de l’EPF de Zurich. O de la Direction
-
-172.220.113.11
-
-4 Sont engagés en qualité de premiers assistants II les titulaires d’un diplôme univer-
-
-sitaire qui possèdent un doctorat et au minimum cinq ans d’expérience professionnelle.
-Art. 7
-
-Taux d’occupation des assistants
-
-1 Le taux d’occupation des candidats au doctorat est de 100 %.
-2 Un engagement à temps partiel n’est possible que dans des cas motivés, notam-
-
-ment pour charge de famille ou activité auprès d’un autre employeur.
-Art. 8
-
-Salaire
-
-1 Le salaire est déterminé comme suit:
-
-a.
-
-candidats au doctorat: montants fixes selon l’annexe 2;
-
-b.
-
-postdoctorants: montants fixes selon l’annexe 3;
-
-c.
-
-premiers assistants I et II: salaire initial individuel, compte tenu de l’expérience utile au sens de l’art. 26 OPers-EPF avec adaptation annuelle basée
-sur l’appréciation des prestations.
-
-2 Les montants au sens de l’al. 1, let. a et b, sont déterminés par la direction de
-
-l’école.
-3 Les charges d’enseignement des candidats au doctorat dépassant le volume mini-
-
-mal habituel du département sont rémunérées par un montant supérieur.
-Art. 9
-
-Durée de l’engagement
-(art. 17b, al. 2, let. b, de la loi du 4 oct. 1991 sur les EPF4)
-
-1 Les assistants et premiers assistants sont engagés pour une période de six ans au
-maximum.
-2 En cas de passage de la fonction d’assistant à celle de premier assistant, les années
-
-d’assistanat ne sont pas prises en compte.
-Art. 10
-
-Tâches
-
-1 Les candidats au doctorat consacrent au moins 70 % de leur temps de travail à leur
-
-propre thèse et au projet de recherche sur lequel elle se fonde ainsi qu’à leurs études
-de doctorat. Ils assument en outre des tâches d’enseignement et des prestations de
-services d’intérêt général. Les départements règlent l’ampleur de ces tâches. Demeurent réservés les accords spéciaux avec les bailleurs de fonds tiers.
-2 Les postdoctorants mènent leurs propres travaux de recherche et participent à des
-
-projets de recherche. Ils assument en outre des tâches importantes dans le domaine
-relevant de la responsabilité de leur supérieur hiérarchique en matière d’enseignement, de recherche et de prestations de services.
-
-4
-
-RS 414.110
-
-3
-
-172.220.113.11
-
-Conseil fédéral et administration fédérale
-
-3 Les premiers assistants I et II assument des tâches de direction dans le domaine
-
-relevant de la responsabilité de leur supérieur en matière de préparation, d’organisation et de réalisation de projets de recherche ainsi que dans l’enseignement. Ils
-assument en outre des tâches administratives ou liées à l’infrastructure.
-
-Section 3
-Collaborateurs scientifiques engagés pour une durée déterminée
-Art. 11
-
-Positions
-
-1 L’engagement en tant que collaborateur scientifique pour une durée déterminée
-
-sert à la poursuite de la carrière de gestionnaire de projet.
-2 On distingue les positions suivantes:
-
-a.
-
-assistant scientifique I;
-
-b.
-
-assistant scientifique II;
-
-c.
-
-collaborateur scientifique I;
-
-d.
-
-collaborateur scientifique II.
-
-Art. 12
-
-Conditions d’engagement
-
-1 Peuvent être engagés en qualité de collaborateurs scientifiques pour une durée
-
-déterminée les titulaires d’un diplôme universitaire reconnu par l’EPF de Zurich.
-2 Sont engagés en qualité d’assistants scientifiques I les titulaires d’un diplôme
-
-universitaire sans expérience professionnelle et qui ne visent pas le doctorat.
-3 Peuvent être engagés en qualité d’assistants scientifiques II:
-
-a.
-
-les titulaires d’un diplôme universitaire qui possèdent un doctorat;
-
-b.
-
-les titulaires d’un diplôme universitaire sans doctorat qui justifient d’au
-moins trois ans d’expérience professionnelle et de connaissances spécialisées correspondant au doctorat.
-
-4 Peuvent être engagés en qualité de collaborateurs scientifiques I les titulaires d’un
-
-diplôme universitaire au sens de l’al. 3 qui possèdent en plus au moins deux ans
-d’expérience professionnelle.
-5 Peuvent être engagés en qualité de collaborateurs scientifiques II les titulaires d’un
-
-diplôme universitaire au sens de l’al. 3 qui possèdent en plus au moins cinq ans
-d’expérience professionnelle.
-
-4
-
-Personnel scientifique de l’EPF de Zurich. O de la Direction
-
-Art. 13
-
-172.220.113.11
-
-Salaire
+<sup>1</sup>
 
 Le salaire est déterminé comme suit:
-a.
 
-assistants scientifiques I et II: montants fixes selon l’annexe 3;
+- a. candidats au doctorat: montants fixes selon l’annexe 2;
+- b. postdoctorants: montants fixes selon l’annexe 3;
+- c. premiers assistants I et II: salaire initial individuel, compte tenu de l’expé-rience utile au sens de l’art. 26 OPers-EPF avec adaptation annuelle basée sur l’appréciation des prestations.
 
-b.
+<sup>2</sup> Les montants au sens de l’al. 1, let. a et b, sont déterminés par la direction de l’école.
 
-collaborateurs scientifiques I et II: salaire individuel compte tenu de l’expérience utile selon l’art. 27 OPers-EPF avec adaptation annuelle basée sur
-l’appréciation des prestations.
+<sup>3</sup> Les charges d’enseignement des candidats au doctorat dépassant le volume minimal habituel du département sont rémunérées par un montant supérieur.
 
-Art. 14
+###### Art. 9 Durée de l’engagement (art. 17b, al. 2, let. b, de la loi du 4 oct. 1991 sur les EPF[^4])
 
-Durée de l’engagement
-(art. 17b, al. 2, de la loi du 4 oct. 1991 sur les EPF5)
+<sup>1</sup> Les assistants et premiers assistants sont engagés pour une période de six ans au maximum.
 
-La durée maximale de l’engagement à durée déterminée est de six ans pour les
-collaborateurs scientifiques assumant une fonction similaire à celle des assistants ou
-premiers assistants, et de neuf ans pour les collaborateurs scientifiques engagés dans
-des projets d’enseignement et de recherche.
-Art. 15
+<sup>2</sup> En cas de passage de la fonction d’assistant à celle de premier assistant, les années d’assistanat ne sont pas prises en compte.
 
-Tâches
+###### Art. 10 Tâches
 
-Les collaborateurs scientifiques engagés pour une durée déterminée assument des
-tâches d’enseignement et de recherche et des prestations de services d’intérêt général.
+<sup>1</sup> Les candidats au doctorat consacrent au moins 70 % de leur temps de travail à leur propre thèse et au projet de recherche sur lequel elle se fonde ainsi qu’à leurs études de doctorat. Ils assument en outre des tâches d’enseignement et des prestations de services d’intérêt général. Les départements règlent l’ampleur de ces tâches. Demeurent réservés les accords spéciaux avec les bailleurs de fonds tiers.
 
-Section 4
-Collaborateurs scientifiques engagés pour une durée indéterminée
-Art. 16
+<sup>2</sup> Les postdoctorants mènent leurs propres travaux de recherche et participent à des projets de recherche. Ils assument en outre des tâches importantes dans le domaine relevant de la responsabilité de leur supérieur hiérarchique en matière d’enseignement, de recherche et de prestations de services.
 
-Positions
+<sup>3</sup> Les premiers assistants I et II assument des tâches de direction dans le domaine relevant de la responsabilité de leur supérieur en matière de préparation, d’organisation et de réalisation de projets de recherche ainsi que dans l’enseignement. Ils assument en outre des tâches administratives ou liées à l’infrastructure.
 
-1 L’engagement en tant que collaborateur scientifique pour une durée indéterminée
+# Section 3 Collaborateurs scientifiques engagés pour une durée déterminée
 
-sert à la poursuite de la carrière académique.
-2 On distingue les positions suivantes:
+###### Art. 11 Positions
 
-a.
+<sup>1</sup> L’engagement en tant que collaborateur scientifique pour une durée déterminée sert à la poursuite de la carrière de gestionnaire de projet.
 
-collaborateur scientifique supérieur I;
+<sup>2</sup>
 
-b.
+On distingue les positions suivantes:
 
-collaborateur scientifique supérieur II;
+- a. assistant scientifique I;
+- b. assistant scientifique II;
+- c. collaborateur scientifique I;
+- d. collaborateur scientifique II.
 
-c.
+###### Art. 12 Conditions d’engagement
 
-senior scientist I;
+<sup>1</sup> Peuvent être engagés en qualité de collaborateurs scientifiques pour une durée déterminée les titulaires d’un diplôme universitaire reconnu par l’EPF de Zurich.
 
-d.
+<sup>2</sup> Sont engagés en qualité d’assistants scientifiques I les titulaires d’un diplôme universitaire sans expérience professionnelle et qui ne visent pas le doctorat.
 
-senior scientist II.
+<sup>3</sup>
 
-Art. 17
+Peuvent être engagés en qualité d’assistants scientifiques II:
 
-Conditions d’engagement
+- a. les titulaires d’un diplôme universitaire qui possèdent un doctorat;
+- b. les titulaires d’un diplôme universitaire sans doctorat qui justifient d’au moins trois ans d’expérience professionnelle et de connaissances spécialisées correspondant au doctorat.
 
-1 Peuvent être engagés pour une durée indéterminée les scientifiques justifiant d’une
+<sup>4</sup> Peuvent être engagés en qualité de collaborateurs scientifiques I les titulaires d’un diplôme universitaire au sens de l’al. 3 qui possèdent en plus au moins deux ans d’expérience professionnelle.
 
-qualification académique reconnue qui permet d’exercer des tâches d’enseignement
-et de recherche et des prestations de services.
+<sup>5</sup> Peuvent être engagés en qualité de collaborateurs scientifiques II les titulaires d’un diplôme universitaire au sens de l’al. 3 qui possèdent en plus au moins cinq ans d’expérience professionnelle.
 
-5
+###### Art. 13 Salaire
 
-RS 414.110
+Le salaire est déterminé comme suit:
 
-5
+- a. assistants scientifiques I et II: montants fixes selon l’annexe 3;
+- b. collaborateurs scientifiques I et II: salaire individuel compte tenu de l’expérience utile selon l’art. 27 OPers-EPF avec adaptation annuelle basée sur l’appréciation des prestations.
 
-172.220.113.11
+###### Art. 14 Durée de l’engagement (art. 17b, al. 2, de la loi du 4 oct. 1991 sur les EPF[^5])
 
-Conseil fédéral et administration fédérale
+La durée maximale de l’engagement à durée déterminée est de six ans pour les collaborateurs scientifiques assumant une fonction similaire à celle des assistants ou premiers assistants, et de neuf ans pour les collaborateurs scientifiques engagés dans des projets d’enseignement et de recherche.
 
-2 Pendant la durée des rapports de service, seule la direction de l’école peut décider,
+###### Art. 15 Tâches
 
-sur proposition de la direction du département concerné, de transformer l’engagement à durée déterminée en engagement à durée indéterminée.
-3 Peuvent être classées dans la position de senior scientist II les personnes qui possè-
+Les collaborateurs scientifiques engagés pour une durée déterminée assument des tâches d’enseignement et de recherche et des prestations de services d’intérêt général.
 
-dent les qualifications énumérées à l’al. 1 et qui:
-a.
+# Section 4 Collaborateurs scientifiques engagés pour une durée indéterminée
 
-sont reconnues au niveau international et, conformément aux critères
-internationaux, entrent en ligne de compte pour une chaire, et
+###### Art. 16 Positions
 
-b.
+<sup>1</sup> L’engagement en tant que collaborateur scientifique pour une durée indéterminée sert à la poursuite de la carrière académique.
 
-sont professeurs titulaires de l’EPF de Zurich.
+<sup>2</sup>
 
-4 Le classement dans la position de senior scientist II relève de la compétence de la
+On distingue les positions suivantes:
 
-direction de l’école sur proposition de la direction du département concerné.
-Art. 18
+- a. collaborateur scientifique supérieur I;
+- b. collaborateur scientifique supérieur II;
+- c. senior scientist I;
+- d. senior scientist II.
 
-Salaire
+###### Art. 17 Conditions d’engagement
 
-Les art. 26 à 28 OPers-EPF s’appliquent à la détermination et à la progression du
-salaire.
-Art. 19
+<sup>1</sup> Peuvent être engagés pour une durée indéterminée les scientifiques justifiant d’une qualification académique reconnue qui permet d’exercer des tâches d’enseignement et de recherche et des prestations de services.
 
-Tâches
+<sup>2</sup> Pendant la durée des rapports de service, seule la direction de l’école peut décider, sur proposition de la direction du département concerné, de transformer l’engagement à durée déterminée en engagement à durée indéterminée.
 
-1 Les
+<sup>3</sup>
 
-collaborateurs scientifiques supérieurs collaborent à l’enseignement, aux
-travaux de recherche et à l’accompagnement des étudiants et assurent un appui
-administratif ou technique.
+Peuvent être classées dans la position de senior scientist II les personnes qui possèdent les qualifications énumérées à l’al. 1 et qui:
 
-2 Les senior scientists I et II dirigent un domaine d’enseignement ou de recherche ou
+- a. sont reconnues au niveau international et, conformément aux critères internationaux, entrent en ligne de compte pour une chaire, et
+- b. sont professeurs titulaires de l’EPF de Zurich.
 
-un groupe de recherche.
+<sup>4</sup> Le classement dans la position de senior scientist II relève de la compétence de la direction de l’école sur proposition de la direction du département concerné.
 
-Section 5
+###### Art. 18 Salaire
 
-Dispositions finales
+Les art. 26 à 28 OPers-EPF s’appliquent à la détermination et à la progression du salaire.
 
-Art. 20
+###### Art. 19 Tâches
 
-Abrogation d’un autre acte
+<sup>1</sup> Les collaborateurs scientifiques supérieurs collaborent à l’enseignement, aux travaux de recherche et à l’accompagnement des étudiants et assurent un appui administratif ou technique.
 
-L’ordonnance du 12 décembre 2005 sur le personnel scientifique de l’Ecole polytechnique fédérale de Zurich6 est abrogée.
-Art. 21
+<sup>2</sup> Les senior scientists I et II dirigent un domaine d’enseignement ou de recherche ou un groupe de recherche.
 
-Entrée en vigueur
+# Section 5 Dispositions finales
 
-La présente ordonnance entre en vigueur le 1er janvier 2015.
+###### Art. 20 Abrogation d’un autre acte
 
-6
+L’ordonnance du 12 décembre 2005 sur le personnel scientifique de l’Ecole polytechnique fédérale de Zurich[^6] est abrogée.
 
-6
+###### Art. 21 Entrée en vigueur
 
-[RO 2006 3375, 2008 4297, 2014 161]
-
-172.220.113.11
-
-Personnel scientifique de l’EPF de Zurich. O de la Direction
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2015.
 
 Annexe 1
+
 (art. 2, al. 1)
 
-Désignation des fonctions
-1 Engagement à durée déterminée
-Fonction académique
+# Désignation des fonctions
 
-Fonction dans un projet
+## 1 Engagement à durée déterminée
 
-Code
+| Fonction académique | Fonction dans un projet | Code | Echelon de fonction |
+|---|---|---|---|
+| Candidat au doctorat | Assistant scientifique I | 1011 | 06 |
+| Postdoctorant | Assistant scientifique II | 1022 | 08 |
+| Premier assistant I | Collaborateur scientifique I | 1023 | 09 |
+| Premier assistant II | Collaborateur scientifique II | 1024 | 10 |
 
-Echelon de fonction
+## 2 Engagement à durée indéterminée
 
-Candidat au doctorat
-Postdoctorant
-Premier assistant I
-Premier assistant II
-
-Assistant scientifique I
-Assistant scientifique II
-Collaborateur scientifique I
-Collaborateur scientifique II
-
-1011
-1022
-1023
-1024
-
-06
-08
-09
-10
-
-Fonction
-
-Code
-
-Echelon de fonction
-
-Collaborateur scientifique supérieur I
-Collaborateur scientifique supérieur II
-Senior scientist I
-Senior scientist II
-
-1031
-1032
-1033
-1034
-
-10
-11
-12
-13
-
-2 Engagement à durée indéterminée
-
-7
-
-172.220.113.11
-
-Conseil fédéral et administration fédérale
+| Fonction | Code | Echelon de fonction |
+|---|---|---|
+| Collaborateur scientifique supérieur I | 1031 | 10 |
+| Collaborateur scientifique supérieur II | 1032 | 11 |
+| Senior scientist I | 1033 | 12 |
+| Senior scientist II | 1034 | 13 |
 
 Annexe 2
+
 (art. 8, al. 1, let. a)
 
-Salaires des candidats au doctorat
-Salaires
-Année
+# Salaires des candidats au doctorat
 
-Niveau
+**Salaires**
 
-Salaire (en francs)
+| Année | Niveau | Salaire (en francs) |
+|---|---|---|
+| 1<sup>re</sup> année | Standard | 47 040 |
+|  | 2 | 52 855 |
+|  | 3 | 58 670 |
+|  | 4 | 64 485 |
+|  | 5 | 70 300 |
+| 2<sup>e</sup> année | Standard | 48 540 |
+|  | 2 | 55 230 |
+|  | 3 | 61 920 |
+|  | 4 | 68 610 |
+|  | 5 | 75 300 |
+| 3<sup>e</sup> année | Standard | 50 040 |
+|  | 2 | 57 610 |
+|  | 3 | 65 180 |
+|  | 4 | 72 750 |
+|  | 5 | 80 320 |
 
-1re année
+Annexe 3
 
-Standard
-2
-3
-4
-5
-
-47 040
-52 855
-58 670
-64 485
-70 300
-
-2e année
-
-Standard
-2
-3
-4
-5
-
-48 540
-55 230
-61 920
-68 610
-75 300
-
-3e année
-
-Standard
-2
-3
-4
-5
-
-50 040
-57 610
-65 180
-72 750
-80 320
-
-8
-
-172.220.113.11
-
-Personnel scientifique de l’EPF de Zurich. O de la Direction
-
-Annexe 37
 (art. 8, al. 1, let. b, et 13, let. a)
 
-Salaires des assistants scientifiques I et II et des postdoctorants
-Salaires
-1re année
-(en francs)
+# Salaires des assistants scientifiques I et II et des postdoctorants
 
-2e année
-(en francs)
+**Salaires**
 
-3e année
-(en francs)
+|  | 1<sup>re</sup> année<br>(en francs) | 2<sup>e</sup> année<br>(en francs) | 3<sup>e</sup> année<br>(en francs) |
+|---|---|---|---|
+| Assistant scientifique I | 70 300 | 75 300 | 80 320 |
+| Assistant scientifique II | 86 800 | 91 150 | 95 600 |
+| Postdoctorant | 86 800 | 91 150 | 95 600 |
 
-Assistant scientifique I
-Assistant scientifique II
-
-70 300
-86 300
-
-75 300
-90 600
-
-80 320
-95 000
-
-Postdoctorant
-
-86 300
-
-90 600
-
-95 000
-
-7
-
-Mise à jour selon l’erratum du 23 déc. 2014 (RO 2014 4715).
-
-9
-
-172.220.113.11
-
-10
-
-Conseil fédéral et administration fédérale
+[^1]: RS 172.220.113
+[^2]: RSETHZ 245
+[^3]: RS 414.133.1
+[^4]: RS 414.110
+[^5]: RS 414.110
+[^6]: [RO 2006 3375, 2008 4297, 2014 161]
