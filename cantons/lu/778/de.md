@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "778"
 title: "Verordnung über den Gebührenbezug des Strassenverkehrsamtes"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/59313/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/59315/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11221"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 778
 Verordnung
 über den Gebührenbezug des
 Strassenverkehrsamtes
-vom 30. Oktober 2001 (Stand 1. Juli 2017)
+vom 30. Oktober 2001 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 8 des Gesetzes über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 19941, Artikel 62 des Bundesgesetzes über
@@ -94,10 +94,11 @@ Gebührengesetz vom 14. September 19937 in Rechnung gestellt.
 1
 
 § 5
-1
 
 Rechnungstellung
-Das Strassenverkehrsamt stellt Rechnung.
+Das Strassenverkehrsamt stellt Rechnung. Für eine Papierrechnung wird eine Gebühr
+von Fr. 1.50 erhoben. *
+1
 
 2
 
@@ -379,8 +380,7 @@ Fr. 18.–
 Die Gebühr für die Übertragung von Kontrollschildern mit weissem Grund und
 schwarzer Schrift auf einen anderen Halter oder eine andere Halterin im Rahmen von
 § 16c Absatz 2 der Strassenverkehrsverordnung vom 9. Dezember 19868 beträgt
-100 Franken. Sie beträgt 50 Franken bei der Übertragung von Kontrollschildern infolge
-Geschäftsübernahme beziehungsweise Namensänderung von Firmen bei gleichbleibender Kombination Fahrzeug - Kontrollschildnummer sowie infolge Erbgangs. *
+100 Franken. *
 1
 
 4
@@ -665,6 +665,7 @@ Nr. 778
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 5 Abs. 1
 § 5 Abs. 3
 §6
 §7
@@ -709,6 +710,7 @@ Erlass
 § 19 Abs. 2, e.
 § 19 Abs. 2, f.
 § 19 Abs. 3
+§ 19 Abs. 3
 § 19 Abs. 4
 § 20
 § 21
@@ -722,11 +724,10 @@ Erlass
 § 23 Abs. 1, c.
 § 23 Abs. 2
 § 24
-§ 25
-§ 25 Abs. 1, b.
 
 Beschlussdatum
 30.10.2001
+12.12.2017
 26.11.2013
 16.12.2003
 15.12.2009
@@ -771,6 +772,7 @@ Beschlussdatum
 18.11.2014
 18.11.2014
 18.11.2014
+12.12.2017
 02.12.2005
 07.12.2004
 07.12.2004
@@ -784,11 +786,10 @@ Beschlussdatum
 07.12.2004
 07.12.2004
 16.12.2003
-07.12.2004
-18.02.2011
 
 Inkrafttreten
 01.01.2002
+01.01.2018
 01.01.2014
 01.01.2004
 01.01.2010
@@ -833,6 +834,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2018
 01.01.2006
 01.01.2005
 01.01.2005
@@ -846,13 +848,12 @@ Inkrafttreten
 01.01.2005
 01.01.2005
 01.01.2004
-01.01.2005
-01.03.2011
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -898,6 +899,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 eingefügt
@@ -906,13 +908,12 @@ eingefügt
 aufgehoben
 geändert
 eingefügt
-geändert
-geändert
 geändert
 geändert
 
 Fundstelle G
 G 2001 369
+G 2017-115
 G 2013 618
 G 2003 444
 G 2009 464
@@ -957,6 +958,7 @@ G 2014 389
 G 2014 389
 G 2014 389
 G 2014 389
+G 2017-115
 G 2005 481
 G 2004 583
 G 2004 583
@@ -970,11 +972,11 @@ G 2006 356
 G 2004 583
 G 2004 583
 G 2003 425
-G 2004 583
-G 2011 87
 
 12
 Element
+§ 25
+§ 25 Abs. 1, b.
 § 25 Abs. 1, c.
 § 26 Abs. 1
 § 26 Abs. 1, h.
@@ -992,6 +994,8 @@ Element
 
 Nr. 778
 Beschlussdatum
+07.12.2004
+18.02.2011
 18.02.2011
 21.02.2003
 07.12.2004
@@ -1008,6 +1012,8 @@ Beschlussdatum
 09.12.2015
 
 Inkrafttreten
+01.01.2005
+01.03.2011
 01.03.2011
 01.04.2003
 01.01.2005
@@ -1024,6 +1030,8 @@ Inkrafttreten
 01.02.2016
 
 Änderung
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1040,6 +1048,8 @@ eingefügt
 eingefügt
 
 Fundstelle G
+G 2004 583
+G 2011 87
 G 2011 87
 G 2003 27
 G 2004 583
@@ -1386,6 +1396,8 @@ Beschlussdatum
 30.05.2017
 30.05.2017
 30.05.2017
+12.12.2017
+12.12.2017
 
 Nr. 778
 Inkrafttreten
@@ -1403,6 +1415,8 @@ Inkrafttreten
 01.07.2017
 01.07.2017
 01.07.2017
+01.01.2018
+01.01.2018
 
 Element
 § 8 Abs. 1, d.
@@ -1419,6 +1433,8 @@ Element
 § 18 Abs. 2
 § 21 Abs. 1, n.
 § 27 Abs. 2bis
+§ 5 Abs. 1
+§ 19 Abs. 3
 
 Änderung
 geändert
@@ -1435,6 +1451,8 @@ geändert
 aufgehoben
 geändert
 eingefügt
+geändert
+geändert
 
 Fundstelle G
 G 2015 365
@@ -1451,3 +1469,5 @@ G 2017-061
 G 2017-061
 G 2017-061
 G 2017-061
+G 2017-115
+G 2017-115
