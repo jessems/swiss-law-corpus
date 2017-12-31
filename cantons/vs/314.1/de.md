@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "314.1"
 title: "Einführungsgesetz zum Bundesgesetz über das Jugendstrafrecht"
 lang: "de"
-version: "2011-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/314.1/versions/1424/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/314.1/versions/2347/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19348"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über das Jugendstrafrecht
 
 (EGJStG)
 
-vom 14.09.2006 (Stand 01.01.2011)
+vom 14.09.2006 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -219,7 +219,7 @@ verordnet:
 
 ###### Art. 24 Freiheitsentzug - Allgemeine Bestimmungen
 
-<sup>1</sup> Die Strafanstalten des Kantons Wallis stellen der Jugendstrafjustiz die geeigneten Strukturen für den Vollzug des Freiheitsentzuges, der in Anwendung der Artikel 25 JStG angeordnet wird, zur Verfügung.
+<sup>1</sup> Die für den Straf- und Massnahmenvollzug zuständige Dienststelle (nachstehend: Dienststelle) stellt der Jugendstrafjustiz die geeigneten Strukturen für den Vollzug des Freiheitsentzugs, der in Anwendung von Artikel 25 JStG angeordnet wird, zur Verfügung. Dazu gehört insbesondere die unter ihrer Leitung stehende öffentlich-rechtliche Anstalt Pramont. \*
 
 <sup>2</sup> Der tageweise Strafvollzug und der Vollzug in der Form der Halbgefangenschaft werden in den Erziehungsanstalten vollstreckt (Art. 27 JStG).
 
@@ -253,7 +253,7 @@ verordnet:
 
 <sup>1</sup> Bei der bedingten Entlassung aus dem Freiheitsentzug wendet der Jugendrichter die Bestimmungen der Artikel 28 bis 31 JStG an.
 
-<sup>2</sup> Die Kommission gemäss Artikel 28 Absatz 3 JStG besteht aus drei Personen, nämlich aus einem Vertreter der richterlichen Gewalt oder der Staatsanwaltschaft, aus einem Vertreter der Verwaltung der kantonalen Strafanstalten und aus einem Psychiater oder Psychologen der kantonalen Dienststelle für die Jugend. Der Psychiater oder der Psychologe darf sich früher nicht mit den Verhältnissen des Jugendlichen, dessen bedingte Entlassung zur Entscheidung ansteht, befasst haben.
+<sup>2</sup> Die Kommission gemäss Artikel 28 Absatz 3 JStG besteht aus drei Personen, nämlich aus einem Vertreter der richterlichen Gewalt oder der Staatsanwaltschaft, aus einem Vertreter der Dienststelle und aus einem Psychiater oder Psychologen der kantonalen Dienststelle für die Jugend. Der Psychiater oder der Psychologe darf sich früher nicht mit den Verhältnissen des Jugendlichen, dessen bedingte Entlassung zur Entscheidung ansteht, befasst haben. \*
 
 <sup>3</sup> Begeht der verurteilte, inzwischen erwachsen gewordene Jugendliche während der Probezeit eine neue strafbare Handlung, so ist die Urteilsbehörde der ordentlichen Strafjustiz gemäss Artikel 89 StGB für den Widerruf der bedingten Entlassung zuständig.
 
@@ -327,6 +327,8 @@ CSW BO/Abl. 38/2006, 52/2006
 | 12.11.2009 | 01.01.2011 | Art. 10 | aufgehoben | BO/Abl. 49/2009, 26/2010 |
 | 12.11.2009 | 01.01.2011 | Art. 11 | aufgehoben | BO/Abl. 49/2009, 26/2010 |
 | 12.11.2009 | 01.01.2011 | Art. 29 | totalrevidiert | BO/Abl. 49/2009, 26/2010 |
+| 12.05.2016 | 01.01.2018 | Art. 24 Abs. 1 | geändert | BO/Abl. 24/2016, 40/2017 |
+| 12.05.2016 | 01.01.2018 | Art. 27 Abs. 2 | geändert | BO/Abl. 24/2016, 40/2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -339,4 +341,6 @@ CSW BO/Abl. 38/2006, 52/2006
 | Titel 3 | 12.11.2009 | 01.01.2011 | aufgehoben | BO/Abl. 49/2009, 26/2010 |
 | Art. 10 | 12.11.2009 | 01.01.2011 | aufgehoben | BO/Abl. 49/2009, 26/2010 |
 | Art. 11 | 12.11.2009 | 01.01.2011 | aufgehoben | BO/Abl. 49/2009, 26/2010 |
+| Art. 24 Abs. 1 | 12.05.2016 | 01.01.2018 | geändert | BO/Abl. 24/2016, 40/2017 |
+| Art. 27 Abs. 2 | 12.05.2016 | 01.01.2018 | geändert | BO/Abl. 24/2016, 40/2017 |
 | Art. 29 | 12.11.2009 | 01.01.2011 | totalrevidiert | BO/Abl. 49/2009, 26/2010 |

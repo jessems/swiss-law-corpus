@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "314.1"
 title: "Einführungsgesetz zum Bundesgesetz über das Jugendstrafrecht"
 lang: "fr"
-version: "2011-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/314.1/versions/1424/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/314.1/versions/2347/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19348"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application de la loi fédérale régissant la condition pénale des mi
 
 (LADPMin)
 
-du 14.09.2006 (état 01.01.2011)
+du 14.09.2006 (état 01.01.2018)
 
 Le Grand Conseil du canton du Valais
 
@@ -219,7 +219,7 @@ ordonne:
 
 ###### Art. 24 Privation de liberté - Dispositions communes
 
-<sup>1</sup> Les établissements de détention du canton du Valais mettent à disposition de la justice des mineurs les structures appropriées pour l'exécution de la privation de liberté ordonnée selon l'article 25 DPMin.
+<sup>1</sup> Le service dont relève l'application des peines et mesures (ci-après: service) met à la disposition de la justice des mineurs les structures appropriées pour l'exécution de la privation de liberté ordonnée selon l'article 25 DPMin, en particulier l'établissement de droit public de Pramont placé sous sa direction. \*
 
 <sup>2</sup> La semi-détention et les journées séparées sont exécutées dans des foyers d'éducation (art. 27 DPMin).
 
@@ -253,7 +253,7 @@ ordonne:
 
 <sup>1</sup> Pour les questions de libération conditionnelle, le juge des mineurs applique les dispositions des articles 28 à 31 DPMin.
 
-<sup>2</sup> La commission ad hoc prévue par l'article 28 alinéa 3 DPMin est constituée de trois personnes, soit d'un représentant du pouvoir judiciaire ou du ministère public, d'un représentant du service pénitentiaire cantonal et d'un psychiatre ou un psychologue du service cantonal de la jeunesse. Le psychiatre ou le psychologue ne doit pas être intervenu précédemment dans la situation du mineur dont la libération conditionnelle est envisagée.
+<sup>2</sup> La commission ad hoc prévue par l'article 28 alinéa 3 DPMin est constituée de trois personnes, soit d'un représentant du pouvoir judiciaire ou du ministère public, d'un représentant du service et d'un psychiatre ou un psychologue du service cantonal de la jeunesse. Le psychiatre ou le psychologue ne doit pas être intervenu précédemment dans la situation du mineur dont la libération conditionnelle est envisagée. \*
 
 <sup>3</sup> En cas de nouvelle infraction commise pendant le délai d'épreuve par un condamné devenu adulte, c'est l'autorité de jugement des adultes qui procède à la révocation de la libération conditionnelle, en appliquant l'article 89 CP.
 
@@ -327,6 +327,8 @@ RCV BO/Abl. 38/2006, 52/2006
 | 12.11.2009 | 01.01.2011 | Art. 10 | abrogé | BO/Abl. 49/2009, 26/2010 |
 | 12.11.2009 | 01.01.2011 | Art. 11 | abrogé | BO/Abl. 49/2009, 26/2010 |
 | 12.11.2009 | 01.01.2011 | Art. 29 | révisé totalement | BO/Abl. 49/2009, 26/2010 |
+| 12.05.2016 | 01.01.2018 | Art. 24 al. 1 | modifié | BO/Abl. 24/2016, 40/2017 |
+| 12.05.2016 | 01.01.2018 | Art. 27 al. 2 | modifié | BO/Abl. 24/2016, 40/2017 |
 
 # Tableau des modifications par disposition
 
@@ -339,4 +341,6 @@ RCV BO/Abl. 38/2006, 52/2006
 | Titre 3 | 12.11.2009 | 01.01.2011 | abrogé | BO/Abl. 49/2009, 26/2010 |
 | Art. 10 | 12.11.2009 | 01.01.2011 | abrogé | BO/Abl. 49/2009, 26/2010 |
 | Art. 11 | 12.11.2009 | 01.01.2011 | abrogé | BO/Abl. 49/2009, 26/2010 |
+| Art. 24 al. 1 | 12.05.2016 | 01.01.2018 | modifié | BO/Abl. 24/2016, 40/2017 |
+| Art. 27 al. 2 | 12.05.2016 | 01.01.2018 | modifié | BO/Abl. 24/2016, 40/2017 |
 | Art. 29 | 12.11.2009 | 01.01.2011 | révisé totalement | BO/Abl. 49/2009, 26/2010 |
