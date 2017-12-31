@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "730.111"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Enteignung"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/730.111/versions/1566/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/730.111/versions/2538/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/810"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollziehungsverordnung zum Bundesgesetz über die Enteignung
 
-Vom 18.12.1931 (Stand 01.01.2013)
+Vom 18.12.1931 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -23,14 +23,14 @@ beschliesst:
 
 ###### § 1
 
-<sup>1</sup> Zur Beurteilung von Forderungen auf Ersatz des Schadens, der entsteht:
+<sup>1</sup> Zur Beurteilung von Forderungen auf Ersatz des Schadens, der entsteht: \*
 
 - 1. aus Handlungen zur Vorbereitung eines Unternehmens, für das die Enteignung beansprucht wird, und
 - 2. im Verlaufe des Betriebes von elektrischen Stark- und Schwachstromanlagen infolge von Änderungen und Reparaturen an den elektrischen Leitungen,
 
-ist der Bezirksgerichtspräsident, in dessen Bezirk sich die geschädigte Sache oder bei Grenzgrundstücken der überwiegende Teil des vom Schaden betroffenen Abschnittes derselben befindet, als Einzelrichter zuständig.
+ist die Bezirksgerichtspräsidentin beziehungsweise der Bezirksgerichtspräsident, in deren beziehungsweise dessen Bezirk sich die geschädigte Sache oder bei Grenzgrundstücken der überwiegende Teil des vom Schaden betroffenen Abschnittes derselben befindet, als Einzelrichterin beziehungsweise Einzelrichter zuständig.
 
-<sup>2</sup> Der Gerichtspräsident ist befugt, den Bezirksgerichtsschreiber als Protokollführer beizuziehen.
+<sup>2</sup> Die Bezirksgerichtspräsidentin beziehungsweise der Bezirksgerichtspräsident ist befugt, die Bezirksgerichtsschreiberin beziehungsweise den Bezirksgerichtsschreiber zur Protokollführung beizuziehen. \*
 
 ###### § 2
 
@@ -74,12 +74,16 @@ Bd. 2 S. 451
 | 10.08.2005 | 01.09.2005 | § 3 Abs. 2 | geändert | 2005 S. 428 |
 | 10.08.2005 | 01.09.2005 | § 4 | totalrevidiert | 2005 S. 428 |
 | 27.06.2012 | 01.01.2013 | § 2 Abs. 1 | geändert | 2012/5-09 |
+| 27.09.2017 | 01.01.2018 | § 1 Abs. 1 | geändert | 2017/9-15 |
+| 27.09.2017 | 01.01.2018 | § 1 Abs. 2 | geändert | 2017/9-15 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.12.1931 | 01.01.1932 | Erstfassung | Bd. 2 S. 451 |
+| § 1 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
+| § 1 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
 | § 2 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 3 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 428 |
 | § 4 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 428 |
