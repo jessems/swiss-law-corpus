@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "722.1"
 title: "Strassengesetz"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/122907/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/122913/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22137"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ k. Wildschutzanlagen,
 l. Böschungen, deren Bewirtschaftung und Unterhalt dem Anstösser
 nicht zugemutet werden kann.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 1
 
@@ -98,7 +98,7 @@ Kantonsverfassung2 und des Finanzhaushaltsgesetzes7 bewilligt.
 § 10. 1 Über den Bau von Gemeindestrassen beschliessen die nach Gemeindeder Gemeindeordnung zuständigen Organe. Sie beachten dabei den strassen
 Erschliessungsplan gemäss Planungs- und Baugesetz8.
 2 Soweit offensichtlich Interessen einer Nachbargemeinde berührt
-werden, ist deren Gemeinderat vorher anzuhören.
+werden, ist deren Gemeindevorstand33 vorher anzuhören.
 § 11. 1 Auf Begehren einer Gemeinde kann die Baudirektion eine Baupflicht
 andere Gemeinde nach ihrer Anhörung zum Bau einer Strasse ver- von Nachbarpflichten, wenn dies für die ansprechende Gemeinde unerlässlich und gemeinden
 für die angesprochene Gemeinde zumutbar ist.
@@ -108,11 +108,12 @@ Groberschliessung von Baugebieten ein Nutzen erwächst.
 
 3. Projektierung
 § 12. 1 Die Baudirektion ist verantwortlich für die Projektierung Projektder Staatsstrassen; sie gibt staatlichen Amtsstellen, den regionalen Pla- bearbeitung
-nungsvereinigungen und den Gemeinderäten der Gemeinden, die vom
-Projekt in ihren Interessen berührt werden, in geeigneten Bearbeitungsstadien Gelegenheit zur Äusserung von Begehren.
+nungsvereinigungen und den Gemeindevorständen33 der Gemeinden,
+die vom Projekt in ihren Interessen berührt werden, in geeigneten Bearbeitungsstadien Gelegenheit zur Äusserung von Begehren.
 2 Gemeindestrassen werden von dem nach der Gemeindeordnung
 zuständigen Organ projektiert; dieses hört die Baudirektion und die
-Gemeinderäte von Nachbargemeinden rechtzeitig an, wenn deren Interessen berührt werden.
+Gemeindevorstände33 von Nachbargemeinden rechtzeitig an, wenn
+deren Interessen berührt werden.
 § 13. 1 Die Projekte sind der Bevölkerung vor der Kreditbewilli- Mitwirkung der
 gung in einer Orientierungsversammlung oder durch öffentliche Auf- Bevölkerung
 lage zur Stellungnahme zu unterbreiten; bei Projekten von untergeordneter Bedeutung kann darauf verzichtet werden.
@@ -122,7 +123,7 @@ a. mündlich in der ersten oder nötigenfalls in einer weitern Orientierungsvers
 b. schriftlich im Antrag zur Kreditbewilligung, im Kreditbeschluss
 oder durch besondern Bericht.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 3
 
@@ -149,7 +150,9 @@ Projektfestsetzung
 
 § 15.23 1 Projekte für Staatsstrassen werden durch den Regierungsrat festgesetzt. Die Baudirektion ist zur Festsetzung zuständig, wenn
 die Kreditbewilligung in ihrer Kompetenz liegt. Mit der Projektfestsetzung ist das Enteignungsrecht erteilt.
-2 Projekte für Gemeindestrassen werden vom Gemeinderat festgesetzt. Der Festsetzungsbeschluss bedarf der Genehmigung des Bezirksrates, wenn die Erteilung des Enteignungsrechtes erforderlich ist.
+2 Projekte für Gemeindestrassen werden vom Gemeindevorstand33
+festgesetzt. Der Festsetzungsbeschluss bedarf der Genehmigung des
+Bezirksrates, wenn die Erteilung des Enteignungsrechtes erforderlich ist.
 3 Einmündungen von Gemeindestrassen in Staatsstrassen bedürfen
 der Genehmigung durch die Baudirektion. Die Genehmigung ist zu
 erteilen, wenn keine öffentlichen Interessen verletzt werden. Gegen
@@ -207,7 +210,7 @@ Bauträgers angeordnet; im Übrigen gelten die entsprechenden Gesetze.
 gesetzgebung10; sofern dieses Gesetz keine abweichenden Bestimmungen enthält.
 § 22.22
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 5
 
@@ -291,7 +294,7 @@ sofern der Wegabschnitt:
 a. in unmittelbarer Nähe des Ufers verläuft oder die Erschliessung
 öffentlicher Betriebe und Anlagen am Gewässer verbessert und
 b. einen hohen Erholungswert aufweist.
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 7
 
@@ -378,7 +381,7 @@ Polizeivorschriften über das Strassengebiet selbst, seine Benützung sowie Vors
 grenzende Gebiet auf.
 2 Vorbehalten bleiben die verkehrspolizeilichen Vorschriften.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 9
 
@@ -469,7 +472,7 @@ Rechnungsjahr je Kilometer seines Strassennetzes.
 4 Nationalstrassen fallen bei der Berechnung der Beträge ausser
 Betracht. Autobahnähnlich ausgebaute Strassen werden doppelt, Einbahnstrassensysteme in beiden Richtungen angerechnet.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 11
 
@@ -554,7 +557,7 @@ dabei an die Ersatzforderung gegenüber dem Staat anzurechnen.
 möglich, ist die staatliche Beteiligung an den Einnahmen aus dem Sondergebrauch bei der Übertragung zu ordnen.
 4 Vorbehalten bleiben die inhaltlichen Bestimmungen des Planungsund Baugesetzes8 über die Inanspruchnahme des öffentlichen Grunds.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 13
 
@@ -639,16 +642,15 @@ Abtretungsentschädigung mit dem Mehrwertbeitrag verrechnet.
 Schuldner des Beitrags bleibt, wer im Zeitpunkt der Vollendung
 der Anlage Eigentümer des Grundstücks ist, für welches die Beitragspflicht besteht.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 15
 
 722.1
-f.
 
 Strassengesetz (StrG)
 
-(§ 17 f) Die Beiträge sind, soweit sie nicht verrechnet werden, in
+f. (§ 17 f) Die Beiträge sind, soweit sie nicht verrechnet werden, in
 der Regel innert sechs Monaten seit der rechtskräftigen Feststellung von Bestand und Umfang der Beitragspflicht und der allfälligen Abtretungsentschädigung für das betreffende Grundstück,
 frühestens jedoch sechs Monate nach der Bauvollendung, zu bezahlen.
 Die Zahlungsfrist kann ausnahmsweise, wenn die Verhältnisse des
@@ -656,7 +658,6 @@ Beitragspflichtigen es rechtfertigen, bis auf fünf Jahre erstreckt
 werden. Die Beitragssumme ist in diesem Fall vom Zeitpunkt des
 Ablaufs der ordentlichen Zahlungsfrist an zum Zinsfuss der Zürcher Kantonalbank für erste Hypotheken zu verzinsen. Fallen die
 Gründe für die Erstreckung der Zahlungsfrist dahin, wird die Stundung widerrufen.
-
 g. (§ 17 g) Bedarf es besonderer Massnahmen, um aus der durch den
 Bau oder die Verbesserung einer Strasse oder eines Platzes für ein
 Grundstück entstandenen Wertvermehrung Nutzen zu ziehen, ist
@@ -724,7 +725,7 @@ Rechts
 Inkrafttreten
 2 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens14.
 
-1. 4. 16 - 92
+1. 1. 18 - 99
 
 17
 
@@ -807,6 +808,7 @@ Kraft seit 1. April 2016.
 Kraft seit 1. April 2016.
 32 Aufgehoben durch Urteil des Bundesgerichts vom 4. November 2015 (1C_157/
 2014).
-1. 4. 16 - 92
+33 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
+1. 1. 18 - 99
 
 19
