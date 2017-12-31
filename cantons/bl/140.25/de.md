@@ -1,221 +1,203 @@
 ---
 jurisdiction: "BL"
 number: "140.25"
-title: "Verordnung über die Genehmigung der Gemeindereglemente"
+title: "Verordnung über die Zuständigkeit für die Genehmigung von Gemeindenormen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/12942/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/212968/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3191"
 format: "pdf"
 ---
 
-1
-
 140.25
 
+1
+
 Verordnung
-über die Genehmigung der Gemeindereglemente
-Vom 9. März 1999 (Stand 1. Januar 2015)
+über die Zuständigkeit für die Genehmigung von
+Gemeindenormen
+Vom 24. Oktober 2017 (Stand 1. Januar 2018)
+
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 12a des Dekretes vom 6. Juni 19831) zum Verwaltungsorganisationsgesetz,
+gestützt auf § 168 Absatz 2 des Gesetzes vom 28. Mai 19701) über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz), *
 beschliesst:
 § 1
+Regelungsbereich
 1
-Der Regierungsrat ist Genehmigungsbehörde der:
+Diese Verordnung regelt die Zuständigkeit für die Genehmigung der Gemeindeordnung und der Gemeindereglemente sowie der kommunalen und interkommunalen Verträge mit reglementswesentlichem Inhalt («Verträge»).
+§ 2
+Regierungsrat
+1
+Der Regierungsrat ist zuständig für die Genehmigung der:
 a.
 Gemeindeordnungen,
 b.
 Planungs- und Bauvorschriften der Gemeinden,
 c.
-Statuten der Burgerkorporationen
-2
-Er ist überdies für diejenigen Gemeindereglemente Genehmigungsbehörde,
-die ihm auf Gesetzesstufe zur Genehmigung zugewiesen sind.
-§ 2
-1
-Die Finanz- und Kirchendirektion ist Genehmigungsbehörde der kommunalen:
-a.
-Steuerreglemente:
-b.
-Besoldungsreglemente;
-c.
-Feuerwehrreglemente;
-d. * ...
+Reglemente über Urnenwahlen und -abstimmungen,
+d.
+Reglemente und Verträge mit finanziellen Auswirkungen auf den Kanton,
 e.
-Bürgernutzenreglemente;
+Verträge über gemeinsame Behörden,
 f.
-Abstimmungsreglemente;
+Verträge über die Kindes- und Erwachsenenschutzbehörden,
 g.
-Baurechtsreglemente;
+Statuten der Zweckverbände,
 h.
-Benützungs- und Gebührenreglemente für Gebäude, Anlagen und Einrichtungen, soweit deren Erlass in die Zuständigkeit der Gesamtheit der
-Stimmberechtigten oder des Einwohnerrates fällt,
-*
+Beitritte zu ausserkantonalen Zweckverbänden,
 i.
-Behörden- und Kommissionsreglemente;
-k.
-Verwaltungs- und Organisationsreglemente.
-l. * Fondsreglemente
-
-1) GS 28.448, SGS 140.1
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0634
-
-2
-
-140.25
-
+Statuten der Burgerkorporationen.
 § 3
+Finanz- und Kirchendirektion
 1
-Die Volkswirtschafts- und Gesundheitsdirektion ist Genehmigungsbehörde
-der kommunalen: *
-a. * Reglemente für Innovationsförderungen,
-b.
-Revierverbandsverträge,
-c.
-Friedhof- und Begräbnisreglemente,
-d.
-Reittierreglemente,
-e.
-Flurreglemente,
-f.
-Wohnungsabnahmereglemente,
-g.
-Marktreglemente,
-h.
-Wohnbauförderungsreglemente,
-i.
-Kinder- und Jugendzahnpflegereglemente,
-k.
-Mietzinsbeitragsreglemente,
-l.
-Waldnutzungsreglemente,
-m. Gabholzreglemente,1)
-n.
-Reglemente über Beiträge an Pflegende im Spitexbereich,
-*
-o.
-Hundereglemente.
-p. * Betriebs- und Nutzungsreglemente für Hütten, die einem Rodungsverfahren unterstellt gewesen sind.
-§ 4
-1
-Die Bau- und Umweltschutzdirektion ist Genehmigungsbehörde der kommunalen:
+Die Finanz- und Kirchendirektion ist zuständig für die Genehmigung von Reglementen und Verträgen aus folgenden Sachbereichen:
 a.
-Kanalisationsreglemente,
+Behörden und Kommissionen,
 b.
-Wasserreglemente,
+Organisation und Verwaltung,
 c.
-Abfallreglemente,
-d.
-Reglemente über die Öl- und Gasfeuerungskontrolle,
-e.
-Submissionsreglemente,
-f.
-Gemeindeantennenreglemente,
-g.
-Umweltschutzreglemente,
-h.
-Energiereglemente.
-§ 5
-1
-Die Sicherheitsdirektion ist Genehmigungsbehörde der kommunalen: *
-a.
-Polizeireglemente,
-*
-b.
-...
-c.
-Reklamereglemente,
-1) Berichtigung vom 5. Mai 2004 (GS 35.133).
+Personal,
+1) GS 24.293, SGS 180
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 33.0634
+GS 2017.055
 
 140.25
+
+2
+d.
+e.
+f.
+g.
+h.
+i.
+j.
+
+Steuern,
+Fonds,
+EL-Zusatzbeiträge,
+Benützung und Gebühren für Gebäude, Anlagen und Einrichtungen,
+Baurechte,
+Feuerwehr,
+Bürgernutzen.
+
+§ 4
+Volkswirtschafts- und Gesundheitsdirektion
+1
+Die Volkswirtschafts- und Gesundheitsdirektion ist zuständig für die Genehmigung von Reglementen und Verträgen aus folgenden Sachbereichen:
+a.
+Innovationsförderung,
+b.
+Wohnbauförderung,
+c.
+Wohnungsabnahme,
+d.
+Mietzinsbeiträge,
+e.
+Markt,
+f.
+Hunde,
+g.
+Reittiere,
+h.
+Flur,
+i.
+Waldnutzung,
+j.
+Gabholz,
+k.
+Hütten, die einem Rodungsverfahren unterstellt gewesen sind,
+l.
+Revierverbände,
+m. Betreuung und Pflege durch Bezugspersonen,
+n.
+Kinder- und Jugendzahnpflege,
+o.
+Friedhof und Begräbnis.
+§ 5
+Bau- und Umweltschutzdirektion
+1
+Die Bau- und Umweltschutzdirektion ist zuständig für die Genehmigung von
+Reglementen und Verträgen aus folgenden Sachbereichen:
+a.
+Wasser,
+b.
+Abwasser,
+c.
+Abfall,
+d.
+Umweltschutz,
+e.
+Öl- und Gasfeuerungskontrolle,
+f.
+Submission,
+g.
+Gemeindeantennen,
+h.
+Energie.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.055
 
 3
-d.
-e.
-f. *
-g.
-h.
-i. *
 
-Einbürgerungsreglemente,
-Parkierreglemente,
-...
-Katastrophenorganisationsreglemente,1)
-Reglemente über das Banntagsschiessen. 2)
-Reglemente über die Videoüberwachung.
+140.25
 
-*
 § 6
+Sicherheitsdirektion
 1
-Die Bildungs-, Kultur- und Sportdirektion ist Genehmigungsbehörde der kommunalen:
+Die Sicherheitsdirektion ist zuständig für die Genehmigung von Reglementen
+und Verträgen aus folgenden Sachbereichen:
 a.
-Bildungsreglemente,
+Polizei,
 b.
-Reglemente über abweichende Unterrichtszeiten,
+Katastrophenorganisation,
 c.
-Verwaltungs- und Organisationsreglemente betreffend Bestimmungen
-über abweichende Unterrichtszeiten,
+Videoüberwachung,
 d.
-Reglemente über die Verpflegung von Schulkindern,
+Banntagsschiessen,
 e.
-Reglemente über Beiträge an den Musikschulbesuch,
+Reklamen,
 f.
-Reglemente über Beiträge an Umweltschutzabonnemente von Schulkindern,
+Parkieren,
 g.
-Reglemente über Beiträge an den Privatschulbesuch,
-h.
-Reglemente über die Gemeindebibliotheken und gemeindeeigene Schulbibliotheken,
-i.
-Jugendhausreglemente,
-k.
-Reglemente über Tagesheime.
-
+Einbürgerung.
 § 7
+Bildungs-, Kultur- und Sportdirektion
 1
-Der Regierungsrat bestimmt die Genehmigungsbehörden der übrigen
-Gemeindereglemente nach dem Grundsatz der sachlichen Zuständigkeit einer
-Direktion.
+Die Bildungs-, Kultur- und Sportdirektion ist zuständig für die Genehmigung
+von Reglementen und Verträgen aus folgenden Sachbereichen:
+a.
+Primarstufe,
+b.
+Musikschule,
+c.
+Verpflegung von Schülerinnen und Schülern,
+d.
+Beiträge an den Schulweg,
+e.
+familienergänzende Kinderbetreuung,
+f.
+Gemeindebibliotheken und Schulbibliotheken,
+g.
+Jugendhäuser.
 § 8
+Stellungnahme anderer Direktionen
 1
-Vor der Genehmigung eines Gemeindereglementes hat die Direktion die Stellungnahme jener Direktionen einzuholen, die mit dem Reglement ebenfalls inhaltlich befasst sind.
+Vor der Genehmigung eines Reglements oder Vertrags hat die Direktion die
+Stellungnahme jener Direktionen einzuholen, die mit dem Reglement bzw. Vertrag ebenfalls inhaltlich befasst sind.
 2
 Können sich die an der Genehmigung beteiligten Direktionen nicht einigen,
 entscheidet der Regierungsrat über die Genehmigung.
 
-1) Berichtigung vom 5. Mai 2004 (GS 35.133).
-2) Berichtigung vom 5. Mai 2004 (GS 35.133).
-
 * Änderungstabellen am Schluss des Erlasses
 
-GS 33.0634
+GS 2017.055
+
+140.25
 
 4
-
-140.25
-
-§ 9
-1
-Die Verordnung vom 17. Februar 1987 3) über die Genehmigung der Gemeindereglemente wird aufgehoben.
-§ 10
-1
-Diese Verordnung tritt am 1. Juli 1999 in Kraft.
-
-3) GS 29.397, SGS 140.25
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0634
-
-140.25
-
-5
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -228,143 +210,33 @@ Wirkung
 
 Publiziert mit
 
-09.03.1999
+24.10.2017
 
-01.07.1999
+01.01.2018
 
 Erlass
 
 Erstfassung
 
-GS 33.0634
+GS 2017.055
 
-08.02.2000
+19.12.2017
 
-01.03.2000
+01.01.2018
 
-§ 3 Abs. 1, lit. a.
-
-geändert
-
-GS 33.1120
-
-13.02.2001
-
-01.03.2001
-
-§ 2 Abs. 1, lit. i.
+Ingress
 
 geändert
 
-GS 34.43
-
-25.09.2001
-
-01.01.2002
-
-§ 2 Abs. 1, lit. d.
-
-aufgehoben
-
-GS 34.271
-
-25.09.2001
-
-01.01.2002
-
-§ 2 Abs. 1, lit. l.
-
-eingefügt
-
-GS 34.271
-
-23.09.2003
-
-15.10.2003
-
-§ 3 Abs. 1, lit. o.
-
-geändert
-
-GS 34.1226
-
-23.09.2003
-
-15.10.2003
-
-§ 5 Abs. 1, lit. b.
-
-aufgehoben
-
-GS 34.1226
-
-05.09.2006
-
-01.10.2006
-
-§ 3 Abs. 1, lit. p.
-
-eingefügt
-
-GS 35.985
-
-05.09.2006
-
-01.10.2006
-
-§ 5 Abs. 1, lit. f.
-
-aufgehoben
-
-GS 35.985
-
-05.09.2006
-
-01.10.2006
-
-§6
-
-Titel geändert
-
-GS 35.985
-
-19.06.2007
-
-01.09.2007
-
-§ 5 Abs. 1, lit. i.
-
-eingefügt
-
-GS 36.135
-
-28.10.2014
-
-01.01.2015
-
-§ 3 Abs. 1
-
-geändert
-
-GS 2014.107
-
-28.10.2014
-
-01.01.2015
-
-§ 5 Abs. 1
-
-geändert
-
-GS 2014.107
+GS 2017.086
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 33.0634
+GS 2017.055
 
 140.25
 
-6
+5
 
 Änderungstabelle - Nach Artikel
 Element
@@ -379,134 +251,24 @@ Publiziert mit
 
 Erlass
 
-09.03.1999
+24.10.2017
 
-01.07.1999
+01.01.2018
 
 Erstfassung
 
-GS 33.0634
+GS 2017.055
 
-§ 2 Abs. 1, lit. d.
+Ingress
 
-25.09.2001
+19.12.2017
 
-01.01.2002
-
-aufgehoben
-
-GS 34.271
-
-§ 2 Abs. 1, lit. i.
-
-13.02.2001
-
-01.03.2001
+01.01.2018
 
 geändert
 
-GS 34.43
-
-§ 2 Abs. 1, lit. l.
-
-25.09.2001
-
-01.01.2002
-
-eingefügt
-
-GS 34.271
-
-§ 3 Abs. 1
-
-28.10.2014
-
-01.01.2015
-
-geändert
-
-GS 2014.107
-
-§ 3 Abs. 1, lit. a.
-
-08.02.2000
-
-01.03.2000
-
-geändert
-
-GS 33.1120
-
-§ 3 Abs. 1, lit. o.
-
-23.09.2003
-
-15.10.2003
-
-geändert
-
-GS 34.1226
-
-§ 3 Abs. 1, lit. p.
-
-05.09.2006
-
-01.10.2006
-
-eingefügt
-
-GS 35.985
-
-§ 5 Abs. 1
-
-28.10.2014
-
-01.01.2015
-
-geändert
-
-GS 2014.107
-
-§ 5 Abs. 1, lit. b.
-
-23.09.2003
-
-15.10.2003
-
-aufgehoben
-
-GS 34.1226
-
-§ 5 Abs. 1, lit. f.
-
-05.09.2006
-
-01.10.2006
-
-aufgehoben
-
-GS 35.985
-
-§ 5 Abs. 1, lit. i.
-
-19.06.2007
-
-01.09.2007
-
-eingefügt
-
-GS 36.135
-
-§6
-
-05.09.2006
-
-01.10.2006
-
-Titel geändert
-
-GS 35.985
+GS 2017.086
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 33.0634
+GS 2017.055
