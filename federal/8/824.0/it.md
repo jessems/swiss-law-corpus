@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445"
 title: "Legge federale del 6 ottobre 1995 sul servizio civile sostitutivo (Legge sul servizio civile, LSC)"
 short: "LSC"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20160701-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul servizio civile sostitutivo
 824.0
 
 (Legge sul servizio civile, LSC)
-del 6 ottobre 1995 (Stato 1° luglio 2016)
+del 6 ottobre 1995 (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 18 capoverso 1 della Costituzione federale1;2
@@ -138,22 +138,22 @@ cooperazione allo sviluppo e aiuto umanitario;
 
 Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4843;
 FF 2001 5451).
-Introdotta dal n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1831; FF
-2014 5749).
+Introdotta dal n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883;
+FF 2014 5749).
 Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
+(RU 2016 1883; FF 2014 5749).
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4843; FF 2001 5451).
-Introdotta dal n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1831; FF
-2014 5749).
+Introdotta dal n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883;
+FF 2014 5749).
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4843; FF 2001 5451).
 Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-Abrogata dal n. I della LF del 25 set. 2015, con effetto dal 1° lug. 2016 (RU 2016 1831;
+(RU 2016 1883; FF 2014 5749).
+Abrogata dal n. I della LF del 25 set. 2015, con effetto dal 1° lug. 2016 (RU 2016 1883;
 FF 2014 5749).
 
-Servizio civile sostitutivo. LF
+L sul servizio civile
 
 824.0
 
@@ -211,16 +211,16 @@ Consiglio federale può affidargli mandati a tal fine.20
 20
 
 Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-Introdotto dal n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1831; FF
-2014 5749).
+(RU 2016 1883; FF 2014 5749).
+Introdotto dal n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883;
+FF 2014 5749).
 Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-Introdotto dal n. I della LF del 3 ott. 2008 (RU 2009 1093; FF 2008 2255). Nuovo testo
-giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1831; FF 2014
-5749).
-Introdotto dal n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093; FF
-2008 2255).
+(RU 2016 1883; FF 2014 5749).
+Introdotto dal n. I della LF del 3 ott. 2008 (RU 2009 1093; FF 2008 2255). Nuovo
+testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883;
+FF 2014 5749).
+Introdotto dal n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093;
+FF 2008 2255).
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4843; FF 2001 5451).
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
@@ -285,16 +285,16 @@ c.
 
 non distorca le condizioni della concorrenza.
 
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4843; FF 2001 5451).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4843;
+FF 2001 5451).
 Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
+(RU 2016 1883; FF 2014 5749).
 Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
+(RU 2016 1883; FF 2014 5749).
 Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
+(RU 2016 1883; FF 2014 5749).
 
-Servizio civile sostitutivo. LF
+L sul servizio civile
 
 824.0
 
@@ -365,13 +365,13 @@ diritti e gli obblighi di un istituto d’impiego.28
 28
 
 Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
+(RU 2016 1883; FF 2014 5749).
 Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4843;
 FF 2001 5451).
 Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
+(RU 2016 1883; FF 2014 5749).
 Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
+(RU 2016 1883; FF 2014 5749).
 
 5
 
@@ -433,29 +433,35 @@ prestare un servizio civile straordinario anche oltre la durata complessiva di
 cui all’articolo 8 (art. 14).
 
 Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
+(RU 2016 1883; FF 2014 5749).
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4843; FF 2001 5451).
 Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
+(RU 2016 1883; FF 2014 5749).
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4843; FF 2001 5451).
 Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
+(RU 2016 1883; FF 2014 5749).
 Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
+(RU 2016 1883; FF 2014 5749).
 Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
+(RU 2016 1883; FF 2014 5749).
 
-Servizio civile sostitutivo. LF
+L sul servizio civile
 
-Art. 10
+Art. 1036
 
 824.0
 
 Inizio dell’obbligo di prestare servizio civile
 
-L’obbligo di prestare servizio civile inizia quando la decisione d’ammissione al servizio civile passa in giudicato; simultaneamente si estingue l’obbligo di prestare servizio militare.
+1 L’obbligo di prestare servizio civile inizia quando la decisione d’ammissione al
+
+servizio civile passa in giudicato. Simultaneamente termina l’obbligo di prestare
+servizio militare.
+2 L’obbligo di custodia in luogo sicuro e di manutenzione dell’equipaggiamento
+
+personale, il disbrigo delle formalità amministrative per il proscioglimento dall’obbligo di prestare servizio militare e la riconsegna dell’equipaggiamento personale sono retti dalla legislazione militare.
 Art. 11
 
 Termine dell’obbligo di prestare servizio civile
@@ -463,16 +469,32 @@ Termine dell’obbligo di prestare servizio civile
 1 L’obbligo di prestare servizio civile termina con il licenziamento o con l’esclu-
 
 sione dal servizio civile.
-2 Il licenziamento dal servizio civile è retto per analogia dalle disposizioni sulla
+2 Il licenziamento dal servizio civile delle persone che devono prestare servizio
 
-durata dell’obbligo di prestare servizio militare (art. 13 della L militare del 3 feb.
-199536).37
+civile avviene:
+a.
+
+per le persone che non erano incorporate nell’esercito, 12 anni dopo l’inizio
+dell’anno successivo a quello in cui la decisione d’ammissione è passata in
+giudicato;
+
+b.
+
+per le persone che erano incorporate nell’esercito, entro la fine dell’anno in
+cui secondo la legislazione militare sarebbero state prosciolte dall’obbligo di
+prestare servizio militare.37
+
 2bis Le persone che devono prestare servizio civile possono continuare a essere impiegate all’estero o nell’ambito di casi di rigore per al massimo 12 anni oltre il
 termine ordinario di cessazione dell’obbligo di prestare servizio civile, sempre che
 abbiano dato il loro consenso.38
 3 L’organo d’esecuzione pronuncia il licenziamento anticipato dal servizio civile di
 
 chi:
+
+36
+37
+38
+
 a.
 
 è incapace al lavoro prevedibilmente in modo duraturo;
@@ -487,36 +509,26 @@ c.
 in relazione all’obbligo di prestare servizio civile ha fatto ricorso alla violenza nei confronti di una persona o ha minacciato di farlo in misura tale da
 risultare intollerabile per il servizio civile;
 
-d.
-
-è stato autorizzato, su sua richiesta, a prestare servizio militare; può presentare una domanda d’ammissione al servizio militare soltanto chi ha terminato
-regolarmente il primo impiego di servizio civile.39
-
-4 …40
-
-36
-37
-38
-
-39
-40
-
-RS 510.10
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4843; FF 2001 5451).
-Introdotto dal n. I della LF del 21 mar. 2003 (RU 2003 4843; FF 2001 5451). Nuovo testo
-giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1831; FF 2014
-5749).
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-Abrogato dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4843;
-FF 2001 5451).
+Nuovo testo giusta il n. 8 dell’all. alla LF 18 mar. 2016, in vigore dal 1° gen. 2018
+(RU 2016 4277, 2017 2297; FF 2014 5939).
+Nuovo testo giusta il n. 8 dell’all. alla LF 18 mar. 2016, in vigore dal 1° gen. 2018
+(RU 2016 4277, 2017 2297; FF 2014 5939).
+Introdotto dal n. I della LF del 21 mar. 2003 (RU 2003 4843; FF 2001 5451). Nuovo
+testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883;
+FF 2014 5749).
 
 7
 
 824.0
 
 Prestazioni di lavoro di pubblico interesse
+
+d.
+
+è stato autorizzato, su sua richiesta, a prestare servizio militare; può presentare una domanda d’ammissione al servizio militare soltanto chi ha terminato
+regolarmente il primo impiego di servizio civile.39
+
+4 …40
 
 Art. 1241
 
@@ -561,7 +573,28 @@ Esonero dal servizio per attività indispensabili
 della legge militare del 3 febbraio 199543.
 2 Gli esoneri dal servizio sono pronunciati dall’organo d’esecuzione.
 
+39
+40
+41
+42
+43
+
+8
+
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+Abrogato dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4843;
+FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+RS 311.0
+RS 510.10
+
+L sul servizio civile
+
 Art. 1444
+
+824.0
 
 Servizio civile straordinario
 
@@ -572,24 +605,6 @@ di sostegno possono presentare richieste in tal senso all’organo federale comp
 2 Al servizio civile straordinario non sono applicabili gli articoli 4a lettere a e b,
 6 capoverso 1, 19 e 28 capoverso 2.
 3 Per il servizio civile straordinario valgono le seguenti disposizioni:
-
-41
-42
-43
-44
-
-8
-
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-RS 311.0
-RS 510.10
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4843; FF 2001 5451).
-
-Servizio civile sostitutivo. LF
-
-824.0
 
 a.
 
@@ -631,10 +646,7 @@ c.
 
 può ordinare un servizio di picchetto;
 
-d.45
-
-...
-
+d.45 ...
 e.
 
 può assumere esso stesso i diritti e gli obblighi di un istituto d’impiego.
@@ -655,6 +667,21 @@ Tassa d’esenzione
 
 stare servizio civile prestando personalmente servizio devono pagare una tassa
 sostitutiva.
+
+44
+45
+
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843; FF 2001 5451).
+Abrogata dal n. I della LF del 25 set. 2015, con effetto dal 1° lug. 2016 (RU 2016 1883;
+FF 2014 5749).
+
+9
+
+824.0
+
+Prestazioni di lavoro di pubblico interesse
+
 2 La tassa sostitutiva è disciplinata dalla legge federale del 12 giugno 195946 sulla
 
 tassa d’esenzione dall’obbligo militare.
@@ -665,23 +692,6 @@ Informazione
 1 L’organo d’esecuzione informa il pubblico e le persone interessate sul servizio
 
 civile.
-
-45
-46
-47
-
-Abrogata dal n. I della LF del 25 set. 2015, con effetto dal 1° lug. 2016 (RU 2016 1831;
-FF 2014 5749).
-RS 661
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4843;
-FF 2001 5451).
-
-9
-
-824.0
-
-Prestazioni di lavoro di pubblico interesse
-
 2 Le autorità competenti informano i reclutandi sul servizio civile, in particolare
 
 durante le giornate d’orientamento.
@@ -712,61 +722,65 @@ secondo la presente legge.
 3 Il Consiglio federale stabilisce quali dati concernenti il richiedente e il suo obbligo
 
 di prestare servizio militare sono necessari.
-Art. 16c52
 
-Comunicazione di dati personali
-
-Su domanda dell’organo d’esecuzione, il servizio competente del Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS) gli fornisce
-le seguenti indicazioni concernenti il richiedente:
-
+46
+47
 48
 49
 
 50
 51
-52
 
 10
 
+RS 661
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4843;
+FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+Introdotto dal n. I della LF del 21 mar. 2003 (RU 2003 4843; FF 2001 5451). Nuovo testo
+giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093;
+FF 2008 2255).
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+Introdotto dal n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093;
+FF 2008 2255).
+
+L sul servizio civile
+
+Art. 16c52
+
+824.0
+
+Comunicazione di dati personali
+
+Su domanda dell’organo d’esecuzione, il servizio competente del Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS) gli fornisce
+le seguenti indicazioni concernenti il richiedente:
 a.
 
 indicazioni sull’idoneità al servizio militare;
 
 b.
 
-dati necessari per calcolare il numero di giorni di servizio civile da prestare.
+dati necessari per calcolare il numero di giorni di servizio civile da prestare;
 
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-Introdotto dal n. I della LF del 21 mar. 2003 (RU 2003 4843; FF 2001 5451). Nuovo testo
-giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093;
-FF 2008 2255).
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-Introdotto dal n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093;
-FF 2008 2255).
-Introdotto dal n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009
-(RU 2009 1093; FF 2008 2255).
-
-Servizio civile sostitutivo. LF
-
+c.53 incorporazione nell’esercito e cessazione prevista dell’obbligo di prestare
+servizio militare.
 Art. 17
-
-824.0
 
 Effetto della domanda d’ammissione
 
 1 Chi ha presentato la domanda al più tardi tre mesi prima del successivo servizio
 
 militare non è tenuto a entrare in servizio fintanto che sulla sua domanda non sia
-stata presa una decisione passata in giudicato.53 Le domande presentate più tardi non
+stata presa una decisione passata in giudicato.54 Le domande presentate più tardi non
 prosciolgono dall’obbligo di prestare servizio militare fino alla notificazione della
-decisione d’ammissione.54
-1bis ...55
+decisione d’ammissione.55
+1bis ...56
 2 Il Consiglio federale disciplina in quali casi si può derogare ai principi di cui al
 
 capoverso 1.
-Art. 17a56
+Art. 17a57
 
 Giornata d’introduzione
 
@@ -778,7 +792,34 @@ zione della propria domanda.
 zione.
 3 La Confederazione assume le spese di viaggio e di vitto.
 
-Art. 1857
+52
+53
+54
+55
+56
+
+57
+
+Introdotto dal n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093;
+FF 2008 2255).
+Introdotta dal n. 8 dell’all. alla LF 18 mar. 2016, in vigore dal 1° gen. 2018
+(RU 2016 4277, 2017 2297; FF 2014 5939).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843; FF 2001 5451).
+Nuovo testo del per. giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009
+(RU 2009 1093; FF 2008 2255).
+Introdotto dal n. I della LF del 21 mar. 2003 (RU 2003 4843; FF 2001 5451).
+Abrogato dal n. I della LF del 25 set. 2015, con effetto dal 1° lug. 2016 (RU 2016 1883;
+FF 2014 5749).
+Introdotto dal n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883;
+FF 2014 5749).
+
+11
+
+824.0
+Art. 1858
+
+Prestazioni di lavoro di pubblico interesse
 
 Ammissione
 
@@ -792,46 +833,16 @@ segue la giornata d’introduzione entro tre mesi dalla presentazione della doma
 3 L’organo d’esecuzione non entra nel merito della domanda se il richiedente non la
 
 conferma entro il termine fissato dal Consiglio federale.
-Art. 18a58
+Art. 18a59
 
 Notificazione della decisione
 
 1 L’organo d’esecuzione notifica la propria decisione al richiedente e al servizio
 
 competente del DDPS.
-
-53
-54
-55
-
-56
-57
-58
-
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4843; FF 2001 5451).
-Nuovo testo del per. giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009
-(RU 2009 1093; FF 2008 2255).
-Introdotto dal n. I della LF del 21 mar. 2003 (RU 2003 4843; FF 2001 5451). Abrogato
-dal n. I della LF del 25 set. 2015, con effetto dal 1° lug. 2016 (RU 2016 1831; FF 2014
-5749).
-Introdotto dal n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1831; FF
-2014 5749).
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-Introdotto dal n. I della LF del 21 mar. 2003 (RU 2003 4843; FF 2001 5451). Nuovo testo
-giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093;
-FF 2008 2255).
-
-11
-
-824.0
-
-Prestazioni di lavoro di pubblico interesse
-
 2 Una volta notificata la decisione, la domanda non può più essere ritirata.
 
-Art. 18b59
+Art. 18b60
 
 Partecipazione alla giornata d’introduzione e ammissione durante
 un periodo di servizio militare
@@ -843,15 +854,45 @@ mentre sta prestando servizio militare di partecipare alla giornata d’introduz
 
 zio militare è licenziato dal servizio se possibile il giorno stesso, al più tardi il giorno
 seguente.
-Art. 18c60
+Art. 18c61
 
 Spese procedurali
 
 La procedura d’ammissione è gratuita.
-Art. 18d61
+Art. 18d62
+
+58
+59
+
+60
+
+61
+
+62
+
+12
+
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+Introdotto dal n. I della LF del 21 mar. 2003 (RU 2003 4843; FF 2001 5451). Nuovo testo
+giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093;
+FF 2008 2255).
+Introdotto dal n. I della LF del 21 mar. 2003 (RU 2003 4843; FF 2001 5451). Nuovo
+testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883;
+FF 2014 5749).
+Introdotto dal n. I della LF del 21 mar. 2003 (RU 2003 4843; FF 2001 5451). Nuovo testo
+giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093;
+FF 2008 2255).
+Introdotto dal n. I della LF del 21 mar. 2003 (RU 2003 4843; FF 2001 5451). Abrogato
+dal n. I della LF del 3 ott. 2008, con effetto dal 1° apr. 2009 (RU 2009 1093;
+FF 2008 2255).
+
+L sul servizio civile
+
+824.0
 
 Capitolo 3: Prestazione del servizio civile
-Art. 1962
+Art. 1963
 
 Preparazione degli impieghi
 
@@ -863,16 +904,6 @@ nell’istituto d’impiego.
 prestare servizio civile e verifica se sono soddisfatti i requisiti del mansionario.
 3 L’organo d’esecuzione verifica:
 
-59
-
-60
-
-61
-
-62
-
-12
-
 a.
 
 la reputazione della persona che deve prestare servizio civile, qualora lo preveda il mansionario;
@@ -883,23 +914,7 @@ se il comportamento tenuto nell’ambito del servizio civile dalla persona che
 deve prestare servizio civile fa sorgere dubbi fondati sulla sua idoneità
 all’impiego previsto;
 
-Introdotto dal n. I della LF del 21 mar. 2003 (RU 2003 4843; FF 2001 5451). Nuovo testo
-giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1831; FF 2014
-5749).
-Introdotto dal n. I della LF del 21 mar. 2003 (RU 2003 4843; FF 2001 5451). Nuovo testo
-giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093;
-FF 2008 2255).
-Introdotto dal n. I della LF del 21 mar. 2003 (RU 2003 4843; FF 2001 5451). Abrogato
-dal n. I della LF del 3 ott. 2008, con effetto dal 1° apr. 2009 (RU 2009 1093;
-FF 2008 2255).
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-
-Servizio civile sostitutivo. LF
-
 c.
-
-824.0
 
 se, nel caso di impieghi all’estero, la persona che deve prestare servizio civile dispone, sulla base di giustificativi, delle qualifiche necessarie secondo il
 mansionario.
@@ -907,7 +922,7 @@ mansionario.
 4 Per la verifica della reputazione di cui al capoverso 3 lettera a l’organo d’ese-
 
 cuzione può consultare, conformemente all’articolo 367 capoversi 2 lettera j e 4
-CP63 in combinato disposto con l’articolo 365 capoverso 2 lettera m CP, i dati del
+CP64 in combinato disposto con l’articolo 365 capoverso 2 lettera m CP, i dati del
 casellario giudiziale concernenti le sentenze e i procedimenti penali pendenti.
 5 Se necessario ai fini della verifica della reputazione, l’organo d’esecuzione può
 
@@ -933,10 +948,24 @@ dall’organo d’esecuzione.
 
 zione della persona che deve prestare servizio civile non ne consente l’impiego o, in
 caso d’impiego all’estero, se la persona non dispone delle qualifiche necessarie.
+
+63
+64
+
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+RS 311.0
+
+13
+
+824.0
+
+Prestazioni di lavoro di pubblico interesse
+
 L’organo d’esecuzione può rifiutarsi di approvare la convenzione d’impiego se nutre
 dubbi fondati sull’idoneità all’impiego della persona che deve prestare servizio
 civile.
-Art. 2064
+Art. 2065
 
 Frazionamento del servizio civile
 
@@ -952,19 +981,7 @@ nell’anno che segue il momento in cui l’ammissione al servizio civile è pas
 giudicato.
 2 Il Consiglio federale disciplina le eccezioni.
 
-63
-64
-
-RS 311.0
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4843; FF 2001 5451).
-
-13
-
-824.0
 Art. 22
-
-Prestazioni di lavoro di pubblico interesse
 
 Convocazione
 
@@ -973,13 +990,13 @@ Convocazione
 vizio civile.
 2 Esso notifica la convocazione alla persona che deve prestare servizio civile e
 
-all’istituto d’impiego al più tardi tre mesi prima dell’inizio del periodo d’impiego.65
+all’istituto d’impiego al più tardi tre mesi prima dell’inizio del periodo d’impiego.66
 3 Il Consiglio federale disciplina i casi in cui sono applicabili termini di convocazio-
 
-ne più brevi.66
+ne più brevi.67
 4 Le persone che devono prestare servizio civile possono partecipare, su base volon-
 
-taria, a servizi di picchetto che comportano termini di convocazione più brevi.67
+taria, a servizi di picchetto che comportano termini di convocazione più brevi.68
 Art. 23
 
 Interruzione di un impiego
@@ -996,6 +1013,26 @@ Il Consiglio federale emana prescrizioni concernenti la trattazione di domande d
 differimento del servizio e il computo dei giorni di servizio sulla durata del servizio
 civile.
 
+65
+66
+67
+68
+
+14
+
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843; FF 2001 5451).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4843;
+FF 2001 5451).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4843;
+FF 2001 5451).
+
+L sul servizio civile
+
+824.0
+
 Capitolo 4: Statuto della persona che deve prestare servizio civile
 Sezione 1: Diritti e obblighi generali
 Art. 25
@@ -1010,33 +1047,12 @@ Consulenza e assistenza
 
 1 Nell’ambito del servizio civile l’interessato riceve se necessario consulenza sociale
 
-e legale.68
-
-65
-66
-67
-68
-
-14
-
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4843; FF 2001 5451).
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4843; FF 2001 5451).
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4843; FF 2001 5451).
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-
-Servizio civile sostitutivo. LF
-
-824.0
-
-2 ...69
+e legale.69
+2 ...70
 3 Per la consulenza e il sostegno sociale è applicabile per analogia la legge federale
 
-del 24 giugno 197770 sulla competenza ad assistere le persone nel bisogno.
-4 e 5 …71
+del 24 giugno 197771 sulla competenza ad assistere le persone nel bisogno.
+4 e 5 …72
 
 Art. 27
 
@@ -1063,6 +1079,25 @@ alle convocazioni e istruzioni dell’organo d’esecuzione o dei suoi delegati.
 
 supplementari connessi a impieghi di gruppo.
 
+69
+70
+71
+72
+
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+Abrogato dal n. I della LF del 25 set. 2015, con effetto dal 1° lug. 2016 (RU 2016 1883;
+FF 2014 5749).
+RS 851.1
+Abrogati dal n. I della LF del 3 ott. 2008, con effetto dal 1° apr. 2009 (RU 2009 1093;
+FF 2008 2255).
+
+15
+
+824.0
+
+Prestazioni di lavoro di pubblico interesse
+
 Sezione 2: Diritti nei riguardi dell’istituto d’impiego
 Art. 28
 
@@ -1084,28 +1119,8 @@ a.
 la rimunerazione finanziaria di ore supplementari nonché di lavori a turni, di
 notte e nel fine settimana;
 
-b.72 la concessione di un periodo di riposo supplementare per il lavoro a turni, di
+b.73 la concessione di un periodo di riposo supplementare per il lavoro a turni, di
 notte e nel fine settimana.
-
-69
-70
-71
-72
-
-Abrogato dal n. I della LF del 25 set. 2015, con effetto dal 1° lug. 2016 (RU 2016 1831;
-FF 2014 5749).
-RS 851.1
-Abrogati dal n. I della LF del 3 ott. 2008, con effetto dal 1° apr. 2009
-(RU 2009 1093; FF 2008 2255).
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4843; FF 2001 5451).
-
-15
-
-824.0
-
-Prestazioni di lavoro di pubblico interesse
-
 Art. 29
 
 Prestazioni a favore di chi presta servizio civile
@@ -1144,21 +1159,39 @@ assume i costi speciali che risultano da un impiego all’estero.
 d, l’istituto d’impiego versa alla persona che presta servizio civile una congrua
 indennità finanziaria. Non deve versare un’indennità finanziaria per non aver fornito
 la prestazione di cui al capoverso 1 lettera d se la persona che presta servizio civile
-utilizza il proprio alloggio privato.73
+utilizza il proprio alloggio privato.74
 3 La Confederazione assume i costi di cui al capoverso 1 connessi a corsi di forma-
 
-zione secondo l’articolo 36.74
+zione secondo l’articolo 36.75
+
+73
+74
+75
+
+16
+
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+
+L sul servizio civile
+
+824.0
+
 4 Qualora l’istituto d’impiego sia divenuto insolvente e non sia quindi in grado di
 
 fornire le prestazioni di cui al capoverso 1, la Confederazione versa alla persona che
 presta servizio civile le corrispondenti prestazioni pecuniarie. Le pretese di
-quest’ultima nei confronti dell’istituto d’impiego passano alla Confederazione.75
+quest’ultima nei confronti dell’istituto d’impiego passano alla Confederazione.76
 Art. 30
 
 Congedo
 
 Il congedo è concesso dall’istituto d’impiego. Il Consiglio federale stabilisce le condizioni e la durata del congedo e stabilisce i casi in cui l’istituto d’impiego deve consultare l’organo d’esecuzione.
-Art. 3176
+Art. 3177
 
 Certificato di lavoro
 
@@ -1166,29 +1199,9 @@ Al termine dell’impiego la persona che presta servizio civile riceve dall’is
 d’impiego un certificato di lavoro. Se l’impiego dura meno di 54 giorni è sufficiente
 un attestato del lavoro svolto.
 
-73
-74
-75
-76
-
-16
-
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-Introdotto dal n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009
-(RU 2009 1093; FF 2008 2255).
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-
-Servizio civile sostitutivo. LF
-
-824.0
-
 Sezione 3:
 Obblighi nei riguardi delle autorità e dell’istituto d’impiego
-Art. 3277
+Art. 3278
 
 Obbligo di notificazione e d’informazione
 
@@ -1205,11 +1218,32 @@ Visite mediche e misure mediche di prevenzione
 
 1 Chi deve prestare servizio civile si sottopone alle visite mediche necessarie per
 
-verificare la sua capacità al lavoro o i suoi problemi di salute.78
+verificare la sua capacità al lavoro o i suoi problemi di salute.79
 2 Per quanto le condizioni di salute dell’interessato lo giustifichino, l’organo d’ese-
 
 cuzione può, per determinare la capacità al lavoro, ordinare esami medici e misure
 mediche di prevenzione già prima del servizio, a spese dell’assicurazione militare.
+
+76
+77
+78
+79
+
+Introdotto dal n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093;
+FF 2008 2255).
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+
+17
+
+824.0
+
+Prestazioni di lavoro di pubblico interesse
+
 Art. 34
 
 Obbligo di discrezione
@@ -1222,35 +1256,14 @@ Attività lucrativa nell’istituto d’impiego
 
 Chi sta prestando servizio civile non può esercitare alcuna attività lucrativa nell’istituto d’impiego.
 
-Sezione 4: Formazione79
-Art. 3680
+Sezione 4: Formazione80
+Art. 3681
 
 Corsi di formazione
 
 1 Chi presta servizio civile segue i corsi di formazione prescritti dall’organo d’ese-
 
 cuzione.
-
-77
-78
-79
-80
-
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-
-17
-
-824.0
-
-Prestazioni di lavoro di pubblico interesse
-
 2 Il Consiglio federale stabilisce:
 
 a.
@@ -1279,7 +1292,7 @@ raggiunti.
 4 Chi ha seguito integralmente un corso di formazione riceve un attestato di fre-
 
 quenza.
-Art. 36a81
+Art. 36a82
 
 Centro di formazione
 
@@ -1288,7 +1301,28 @@ Art. 37
 
 Costi
 
-1 La Confederazione assume i costi dei corsi di formazione di cui all’articolo 36.82
+1 La Confederazione assume i costi dei corsi di formazione di cui all’articolo 36.83
+
+80
+81
+82
+83
+
+18
+
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+Introdotto dal n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883;
+FF 2014 5749).
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+
+L sul servizio civile
+
+824.0
+
 2 Può partecipare:
 
 a.
@@ -1301,11 +1335,11 @@ ai costi per l’introduzione fornita dagli istituti d’impiego, se l’introdu
 dev’essere impartita da terzi e comporta pertanto oneri particolari.
 
 Sezione 5: Prestazioni pecuniarie della Confederazione
-Art. 3883
+Art. 3884
 
 Indennità per perdita di guadagno
 
-Chi presta servizio civile ha diritto a un’indennità per perdita di guadagno conformemente alla legge del 25 settembre 195284 sulle indennità di perdita di guadagno.
+Chi presta servizio civile ha diritto a un’indennità per perdita di guadagno conformemente alla legge del 25 settembre 195285 sulle indennità di perdita di guadagno.
 Art. 39
 
 Buoni per il viaggio e il trasporto dei bagagli
@@ -1313,36 +1347,23 @@ Buoni per il viaggio e il trasporto dei bagagli
 Chi presta servizio civile ottiene i necessari buoni per il viaggio e per il trasporto dei
 bagagli all’interno delle frontiere nazionali. La Confederazione ne assume i costi.
 
-81
-82
-83
-84
-
-18
-
-Introdotta dal n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1831; FF
-2014 5749).
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-RS 834.1
-
-Servizio civile sostitutivo. LF
-
-824.0
-
 Sezione 6: Assicurazione
-Art. 4085
+Art. 4086
 Chi presta servizio civile è assicurato conformemente alla legge federale del
-19 giugno 199286 sull’assicurazione militare; per danni alle persone la responsabilità
+19 giugno 199287 sull’assicurazione militare; per danni alle persone la responsabilità
 della Confederazione è disciplinata esclusivamente da tale legge.
 
-Sezione 7:87
+Sezione 7:88
 Segni distintivi delle persone che prestano servizio civile, degli istituti
 d’impiego e degli impieghi di gruppo
 Art. 40a
 1 L’organo d’esecuzione può:
+
+84
+85
+86
+87
+88
 
 a.
 
@@ -1352,6 +1373,21 @@ civile;
 b.
 
 mettere targhe segnaletiche a disposizione degli istituti d’impiego;
+
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+RS 834.1
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843; FF 2001 5451).
+RS 833.1
+Introdotta dal n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093;
+FF 2008 2255).
+
+19
+
+824.0
+
+Prestazioni di lavoro di pubblico interesse
 
 c.
 
@@ -1372,44 +1408,33 @@ Domanda
 presentano all’organo d’esecuzione una domanda scritta di riconoscimento quale
 istituto d’impiego. Il Consiglio federale emana prescrizioni concernenti il contenuto
 della domanda, i documenti da allegare e la procedura di presentazione delle
-domande per via elettronica.88
+domande per via elettronica.89
 2 L’organo d’esecuzione non necessita di alcun riconoscimento per impiegare persone che prestano servizio civile.
 
-85
-86
-87
-88
-
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4843; FF 2001 5451).
-RS 833.1
-Introdotta dal n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009
-(RU 2009 1093; FF 2008 2255).
-Nuovo testo del per. giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4843; FF 2001 5451).
-
-19
-
-824.0
-
-Prestazioni di lavoro di pubblico interesse
-
-Art. 4289
+Art. 4290
 
 Decisione di riconoscimento
 
 1 L’organo d’esecuzione decide in merito al riconoscimento di un istituto d’impiego.
 2 L’organo d’esecuzione accetta la domanda se l’istituto richiedente soddisfa i requi-
 
-siti di cui agli articoli 2–6.90
+siti di cui agli articoli 2–6.91
 2bis Se l’istituto richiedente non soddisfa i requisiti di cui all’articolo 4 capoverso 1,
 
 l’organo d’esecuzione può accettare la domanda sempre che i mansionari delle
-persone che prestano servizio civile contemplino esclusivamente compiti che rientrano negli ambiti d’attività di cui all’articolo 4 capoverso 1.91
+persone che prestano servizio civile contemplino esclusivamente compiti che rientrano negli ambiti d’attività di cui all’articolo 4 capoverso 1.92
 2ter L’organo d’esecuzione respinge la domanda se l’istituto richiedente o l’attività
 
-prevista non corrisponde agli scopi del servizio civile.92
+prevista non corrisponde agli scopi del servizio civile.93
 3 L’organo d’esecuzione può respingere la domanda se:
+
+89
+90
+91
+92
+93
+
+20
 
 a.
 
@@ -1421,30 +1446,35 @@ b.
 l’istituto richiedente non offre impieghi in un ambito d’attività appartenente
 a un programma prioritario.
 
+Nuovo testo del per. giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+Introdotto dal n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883;
+FF 2014 5749).
+Introdotto dal n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883;
+FF 2014 5749).
+
+L sul servizio civile
+
+824.0
+
 4 Il riconoscimento può essere vincolato a condizioni e oneri ed essere limitato nel
 
 tempo.
-Art. 4393
+Art. 4394
 
-Procedura di riconoscimento94
+Procedura di riconoscimento95
 
 1 L’organo d’esecuzione può sottoporre la domanda all’esame di servizi pubblici
 
 svizzeri qualificati e, all’occorrenza, di altre istituzioni specializzate.
 2 La procedura è gratuita. Per il resto, si applicano le disposizioni della legge federa-
 
-le del 20 dicembre 196895 sulla procedura amministrativa.
+le del 20 dicembre 196896 sulla procedura amministrativa.
 3 L’organo d’esecuzione può rinunciare a riscuotere il tributo:
-
-89
-90
-91
-92
-93
-94
-95
-
-20
 
 a.
 
@@ -1456,23 +1486,6 @@ b.
 
 se un istituto d’impiego impiega una persona che presta servizio civile che,
 durante l’impiego, necessita di sostegno o assistenza particolari;
-
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4843; FF 2001 5451).
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-Introdotto dal n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1831; FF
-2014 5749).
-Introdotto dal n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1831; FF
-2014 5749).
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4843; FF 2001 5451).
-RU 2004 431
-RS 172.021
-
-Servizio civile sostitutivo. LF
-
-824.0
 
 c.
 
@@ -1486,7 +1499,7 @@ lettera h;
 
 e.
 
-in caso di impieghi a titolo di prova.96
+in caso di impieghi a titolo di prova.97
 
 Capitolo 6: Statuto dell’istituto d’impiego
 Sezione 1: Rapporto con le autorità
@@ -1505,7 +1518,25 @@ L’istituto d’impiego fornisce all’organo d’esecuzione le informazioni ne
 segnatamente:
 a.
 
+94
+95
+96
+97
+
 per tenere il controllo dei giorni di servizio prestati;
+
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843; FF 2001 5451).
+RU 2004 431
+RS 172.021
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+
+21
+
+824.0
+
+Prestazioni di lavoro di pubblico interesse
 
 b.
 
@@ -1523,26 +1554,12 @@ Tributi dell’istituto d’impiego
 1 Per ogni giorno computabile di servizio civile l’organo d’esecuzione riscuote dal-
 
 l’istituto d’impiego un tributo quale conguaglio per la prestazione lavorativa ottenuta. Il Consiglio federale stabilisce l’importo del tributo e disciplina le basi di calcolo.
-1bis Le istituzioni della Confederazione non versano alcun tributo.97
+1bis Le istituzioni della Confederazione non versano alcun tributo.98
 2 Il Consiglio federale può sospendere l’esecuzione del capoverso 1 se la situazione
 
 economica o se la domanda di far capo a persone che prestano servizio civile non
 consentono la riscossione del tributo.
 3 L’organo d’esecuzione può rinunciare a riscuotere il tributo:
-
-96
-97
-
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016
-1831; FF 2014 5749).
-Introdotto dal n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093;
-FF 2008 2255).
-
-21
-
-824.0
-
-Prestazioni di lavoro di pubblico interesse
 
 a.
 
@@ -1567,7 +1584,7 @@ lettera h;
 
 e.
 
-in caso di impieghi a titolo di prova.98
+in caso di impieghi a titolo di prova.99
 
 4 È salvo l’articolo 6.
 
@@ -1579,13 +1596,29 @@ Aiuto finanziario a favore dell’istituto d’impiego
 
 sostenere finanziariamente progetti che servono alla conservazione dei beni culturali,
 alla protezione dell’ambiente e della natura, alla salvaguardia del paesaggio o alle
-foreste.99
+foreste.100
 2 Il Consiglio federale disciplina gli altri presupposti per la concessione del sostegno
 
 finanziario e definisce i costi di progetto computabili.
 
+98
+
+Introdotto dal n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093;
+FF 2008 2255).
+99
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+100 Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+
+22
+
+L sul servizio civile
+
+824.0
+
 Sezione 2: Rapporto con le persone che prestano servizio civile
-Art. 48100
+Art. 48101
 
 Obblighi dell’istituto d’impiego
 
@@ -1601,31 +1634,14 @@ Non può esigere dalla stessa un comportamento illecito.
 
 salute, l’istituto d’impiego tratta la persona che presta servizio civile alla medesima
 stregua dei lavoratori che eseguono gli stessi lavori o lavori comparabili.
-
-98
-
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-99
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-100 Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-
-22
-
-Servizio civile sostitutivo. LF
-
 Art. 49
-
-824.0
 
 Diritto d’impartire istruzioni
 
 1 L’istituto d’impiego ha il diritto d’impartire istruzioni a chi presta servizio civile.
 2 Può delegare l’esercizio di tale diritto ai suoi collaboratori. Può inoltre delegarlo a
 
-terzi che:101
+terzi che:102
 a.
 
 forniscono a chi presta servizio civile una formazione introduttiva;
@@ -1634,7 +1650,7 @@ b.
 
 esso sostiene nell’ambito delle sue finalità e al servizio dei quali mette pertanto a disposizione persone che prestano servizio civile.
 
-Art. 50102
+Art. 50103
 
 Cessione di diritti e obblighi
 
@@ -1656,6 +1672,21 @@ gli sono subordinati.
 tivi della sua attività di mediazione.
 3 È escluso il prestito di persone che prestano servizio civile.
 
+101
+
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+102 Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+103 Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+
+23
+
+824.0
+
+Prestazioni di lavoro di pubblico interesse
+
 Art. 51
 
 Iniziazione al lavoro
@@ -1669,22 +1700,7 @@ Art. 52
 Danni all’istituto d’impiego
 
 La Confederazione risponde per i danni causati da chi presta servizio civile all’istituto d’impiego nello svolgimento del suo servizio, sempre che l’istituto possa far
-valere il diritto al risarcimento dei danni in applicazione, per analogia, dell’articolo 321e del Codice delle obbligazioni103.
-
-101
-
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-102 Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-103 RS 220
-
-23
-
-824.0
-
-Prestazioni di lavoro di pubblico interesse
-
+valere il diritto al risarcimento dei danni in applicazione, per analogia, dell’articolo 321e del Codice delle obbligazioni104.
 Art. 53
 
 Danni a terzi e regresso dell’istituto d’impiego
@@ -1701,11 +1717,11 @@ a.
 se l’istituto d’impiego è una persona giuridica di diritto pubblico e se le sue
 disposizioni in materia di responsabilità non prevedono alcuna pretesa diretta contro essa;
 
-b.104 …
+b.105 …
 3 Risarcito il danno, l’istituto d’impiego può esercitare regresso contro la Confede-
 
 razione, sempre che conformemente all’applicazione per analogia dell’articolo 321e
-del Codice delle obbligazioni105 esso potrebbe richiedere risarcimento alla persona
+del Codice delle obbligazioni106 esso potrebbe richiedere risarcimento alla persona
 che presta servizio civile.
 Art. 54
 
@@ -1717,9 +1733,25 @@ come se si trattasse di danni recati ai suoi lavoratori.
 2 Se in seguito ad un sinistro la persona che presta servizio civile ha diritto a presta-
 
 zioni dell’assicurazione militare, essa non può far valere alcuna pretesa contro l’istituto d’impiego e i suoi lavoratori.
+
+104
+105
+
+RS 220
+Abrogata dal n. 6 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 II 766,
+1994 V 897).
+106 RS 220
+
+24
+
+L sul servizio civile
+
+824.0
+
 3 L’assicurazione militare può esercitare regresso contro l’istituto d’impiego e i suoi
 
-lavoratori giusta la legge federale del 19 giugno 1992106 sull’assicurazione militare
+lavoratori giusta la legge federale del 19 giugno 1992107 sull’assicurazione militare
 soltanto se la persona interessata ha provocato il danno intenzionalmente o per
 negligenza grave.
 Art. 55
@@ -1735,22 +1767,7 @@ presta servizio civile qualora questa l’abbia cagionato intenzionalmente o per
 3 Se il danneggiato è la Confederazione, essa ha diritto d’azione contro la persona
 
 che presta servizio civile, sempre che quest’ultima abbia causato il danno intenzionalmente o per negligenza grave.
-
-104
-
-Abrogata dal n. 6 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 II 766,
-1994 V 897).
-105 RS 220
-106 RS 833.1
-
-24
-
-Servizio civile sostitutivo. LF
-
 Art. 56
-
-824.0
 
 Perdita o danneggiamento di oggetti della persona che presta
 servizio civile
@@ -1785,11 +1802,23 @@ Principi della responsabilità
 
 1 Sono applicabili per analogia gli articoli 42, 43 capoverso 1, 44 capoverso 1, 45 a
 
-47, 49, 50 capoverso 1, nonché 51 a 53 del Codice delle obbligazioni107.
+47, 49, 50 capoverso 1, nonché 51 a 53 del Codice delle obbligazioni108.
 2 In caso di responsabilità della persona che presta servizio civile, si tiene adegua-
 
 tamente conto delle sue condizioni personali nonché del suo precedente comportamento durante il servizio civile e delle circostanze particolari dell’impiego.
+
+107
+108
+
+RS 833.1
+RS 220
+
+25
+
+824.0
 Art. 58
+
+Prestazioni di lavoro di pubblico interesse
 
 Procedura
 
@@ -1798,9 +1827,9 @@ Procedura
 prima istanza l’autorità competente mediante decisione formale.
 2 La competenza di pronunciare decisioni ai sensi del capoverso 1 spetta alle dire-
 
-zioni generali e alle direzioni di circondario dell’Azienda delle PTT108 e delle Ferrovie federali svizzere, nonché al Consiglio dei PF, sempre che siano istituti
+zioni generali e alle direzioni di circondario dell’Azienda delle PTT109 e delle Ferrovie federali svizzere, nonché al Consiglio dei PF, sempre che siano istituti
 d’impiego; negli altri casi, al Dipartimento federale delle finanze.
-3 …109
+3 …110
 
 Art. 59
 
@@ -1808,26 +1837,9 @@ Prescrizione, disposizioni generali
 
 1 Le azioni di risarcimento e di riparazione contro la Confederazione nonché le
 
-azioni di risarcimento della medesima110 si prescrivono in un anno a decorrere dal
+azioni di risarcimento della medesima111 si prescrivono in un anno a decorrere dal
 giorno in cui il danneggiato ha avuto conoscenza del danno e del responsabile e in
 ogni caso in cinque anni dal giorno dell’atto che ha cagionato il danno.
-
-107
-108
-109
-
-RS 220
-Ora: La Posta Svizzera
-Abrogato dal n. 105 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-110 Rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
-
-25
-
-824.0
-
-Prestazioni di lavoro di pubblico interesse
-
 2 Qualora le pretese risultino da un comportamento punibile per il quale il diritto
 
 penale prevede una prescrizione più lunga, questa è applicabile.
@@ -1849,14 +1861,30 @@ Interruzione ed opponibilità della prescrizione
 
 1 Per eccepire o interrompere la prescrizione sono applicabili per analogia gli articoli
 
-135 a 138 e 142 del Codice delle obbligazioni111.
+135 a 138 e 142 del Codice delle obbligazioni112.
 2 È considerata azione anche la richiesta scritta di risarcimento dei danni presentata
 
-alle direzioni generali e alle direzioni di circondario dell’azienda delle PTT112 e
+alle direzioni generali e alle direzioni di circondario dell’azienda delle PTT113 e
 delle FFS nonché al Consiglio dei Politecnici, sempre che siano istituti d’impiego, e
 al Dipartimento federale delle finanze.
 
-Capitolo 8: Tutela giurisdizionale113
+109
+110
+
+Ora: La Posta Svizzera
+Abrogato dal n. 105 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+111 Rettificato dalla CdR dell’AF (art. 33 LRC – RU 1974 1051).
+112 RS 220
+113 Ora: La Posta Svizzera
+
+26
+
+L sul servizio civile
+
+824.0
+
+Capitolo 8: Tutela giurisdizionale114
 Art. 62
 
 Colloquio con l’istituto d’impiego; denuncia
@@ -1868,41 +1896,21 @@ presenza di un rappresentante dell’organo d’esecuzione.
 2 Qualora non si raggiunga un’intesa, la persona che presta servizio civile può spor-
 
 gere denuncia presso l’organo d’esecuzione contro l’istituto d’impiego. L’organo
-d’esecuzione sente senza indugio gli interessati e prende le misure necessarie.114
-Art. 63115
+d’esecuzione sente senza indugio gli interessati e prende le misure necessarie.115
+Art. 63116
 
 Ricorso al Tribunale amministrativo federale
 
 1 Contro le decisioni di prima istanza può essere interposto ricorso al Tribunale
 
 amministrativo federale.
-
-111
-112
-113
-
-RS 220
-Ora: La Posta Svizzera
-Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009
-(RU 2009 1093; FF 2008 2255).
-114 Nuovo testo del per. giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4843; FF 2001 5451).
-115 Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009
-(RU 2009 1093; FF 2008 2255).
-
-26
-
-Servizio civile sostitutivo. LF
-
-824.0
-
 2 Le autorità cantonali localmente competenti responsabili del mercato del lavoro
 
 sono legittimate a ricorrere contro le decisioni di riconoscimento di cui all’articolo 42 se fanno valere una violazione dell’articolo 6.
 3 L’organo d’esecuzione è legittimato a ricorrere contro le decisioni di terzi incaricati ai sensi dell’articolo 79 capoverso 2.
 
-Art. 64116
-Art. 65117
+Art. 64117
+Art. 65118
 
 Procedura dinanzi al Tribunale amministrativo federale
 
@@ -1919,12 +1927,35 @@ zioni a impieghi nel quadro di programmi prioritari.
 4 Per il rimanente, la tutela giurisdizionale è retta dalle disposizioni generali sull’am-
 
 ministrazione della giustizia federale.
+
+114
+115
+116
+117
+118
+
+Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009
+(RU 2009 1093; FF 2008 2255).
+Nuovo testo del per. giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009
+(RU 2009 1093; FF 2008 2255).
+Abrogato dal n. I della LF del 3 ott. 2008, con effetto dal 1° apr. 2009 (RU 2009 1093;
+FF 2008 2255).
+Nuovo testo giusta il n. I 13 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
+federale (RU 2006 5599; FF 2006 7109).
+
+27
+
+824.0
 Art. 66
+
+Prestazioni di lavoro di pubblico interesse
 
 Termini di ricorso
 
-Il termine per interporre ricorso al Tribunale amministrativo federale è di:118
-a.119 10 giorni per ricorsi contro misure disciplinari, convocazioni e decisioni
+Il termine per interporre ricorso al Tribunale amministrativo federale è di:119
+a.120 10 giorni per ricorsi contro misure disciplinari, convocazioni e decisioni
 d’interruzione o di proroga di impieghi;
 b.
 
@@ -1938,26 +1969,7 @@ Mancanze disciplinari
 
 1 Qualora la persona che deve prestare servizio civile violi intenzionalmente o per
 
-negligenza obblighi imposti dalla legge o dalle relative ordinanze, l’organo d’esecu-
-
-116
-
-Abrogato dal n. I della LF del 3 ott. 2008, con effetto dal 1° apr. 2009
-(RU 2009 1093; FF 2008 2255).
-117 Nuovo testo giusta il n. I 13 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
-federale (RU 2006 5599; FF 2006 7109).
-118 Nuovo testo giusta il n. 105 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-119 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4843; FF 2001 5451).
-
-27
-
-824.0
-
-Prestazioni di lavoro di pubblico interesse
-
-zione può disporre misure disciplinari nei suoi riguardi; sono salve le disposizioni
+negligenza obblighi imposti dalla legge o dalle relative ordinanze, l’organo d’esecuzione può disporre misure disciplinari nei suoi riguardi; sono salve le disposizioni
 penali di cui agli articoli 72 a 78.
 2 Si può rinunciare all’inflizione delle misure se è sufficiente un avvertimento e un
 
@@ -1991,7 +2003,20 @@ plinare si prescrivono in dodici mesi.
 2 L’interruzione della prescrizione è esclusa.
 3 La prescrizione del perseguimento è sospesa durante una procedura giudiziaria.
 
+119
+
+Nuovo testo giusta il n. 105 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+120 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843; FF 2001 5451).
+
+28
+
+L sul servizio civile
+
 Art. 71
+
+824.0
 
 Procedura
 
@@ -2002,7 +2027,7 @@ l’interessato. Qualora gli interessi dell’istituto d’impiego o dell’inch
 può ordinare l’interruzione immediata del servizio.
 2 L’organo d’esecuzione istruisce la procedura entro 60 giorni e la conclude con
 
-decisione formale.120
+decisione formale.121
 
 Sezione 2: Disposizioni penali
 Art. 72
@@ -2012,24 +2037,12 @@ Rifiuto del servizio civile
 1 Chiunque, nell’intenzione di rifiutare il servizio civile, non si presenta a un servizio
 
 al quale è convocato, abbandona il suo istituto d’impiego senza permesso o non vi
-
-120
-
-28
-
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-
-Servizio civile sostitutivo. LF
-
-824.0
-
 ritorna dopo un’assenza giustificata, è punito con una pena detentiva fino a 18 mesi
-o con una pena pecuniaria.121
+o con una pena pecuniaria.122
 2 Chiunque rifiuta di prestare un servizio civile straordinario è punito con una pena
 
-detentiva o pecuniaria.122
-3 ...123
+detentiva o pecuniaria.123
+3 ...124
 4 Fatto salvo l’articolo 75, il colpevole è esente da pena se in seguito ad incapacità al
 
 lavoro viene licenziato anticipatamente dal servizio civile e questa incapacità sussisteva già al momento del fatto.
@@ -2041,14 +2054,41 @@ Omissione del servizio
 
 servizio al quale è convocato, abbandona senza permesso il suo istituto d’impiego o
 non vi ritorna dopo un’assenza giustificata, è punito con una pena pecuniaria fino a
-180 aliquote giornaliere.124
+180 aliquote giornaliere.125
 2 Chiunque non si presenta ad un servizio civile straordinario è punito con una pena
 
-detentiva fino a 3 anni o con una pena pecuniaria.125
+detentiva fino a 3 anni o con una pena pecuniaria.126
 3 Nei casi poco gravi si applica una pena disciplinare.
+
+121
+122
+123
+124
+125
+126
+
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+Nuovo testo giusta il n. 2 dell’all. alla LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+Abrogato dal n. I della LF del 25 set. 2015, con effetto dal 1° lug. 2016 (RU 2016 1883;
+FF 2014 5749).
+Nuovo testo giusta il n. 2 dell’all. alla LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+Nuovo testo giusta il n. 2 dell’all. alla LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+
+29
+
+824.0
+
+Prestazioni di lavoro di pubblico interesse
+
 4 Se più tardi il colpevole riprende spontaneamente il lavoro, il giudice può attenuare
 
-la pena.126
+la pena.127
 5 Fatto salvo l’articolo 75, il colpevole è esente da pena se in seguito ad incapacità al
 
 lavoro viene licenziato anticipatamente dal servizio civile e questa incapacità sussisteva già al momento del fatto.
@@ -2059,40 +2099,10 @@ Omissione del servizio per negligenza
 1 Chiunque, per negligenza, non si presenta ad un servizio al quale è stato convocato,
 
 abbandona senza permesso il suo istituto d’impiego o non vi ritorna per tempo o del
-tutto dopo un’assenza giustificata, è punito con la multa.127
-
-121
-122
-123
-124
-125
-126
-127
-
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-Nuovo testo giusta il n. 2 dell’all. alla LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-Abrogato dal n. I della LF del 25 set. 2015, con effetto dal 1° lug. 2016 (RU 2016 1831;
-FF 2014 5749).
-Nuovo testo giusta il n. 2 dell’all. alla LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-Nuovo testo giusta il n. 2 dell’all. alla LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-Nuovo testo giusta il n. 2 dell’all. alla LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-Nuovo testo giusta il n. 2 dell’all. alla LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-
-29
-
-824.0
-
-Prestazioni di lavoro di pubblico interesse
-
+tutto dopo un’assenza giustificata, è punito con la multa.128
 2 Se il colpevole non si presenta per negligenza ad un servizio civile straordinario, il
 
-giudice può pronunciare una pena pecuniaria fino a 90 aliquote giornaliere.128
+giudice può pronunciare una pena pecuniaria fino a 90 aliquote giornaliere.129
 3 Nei casi poco gravi si applica una pena disciplinare.
 4 Fatto salvo l’articolo 75, il colpevole è esente da pena se in seguito ad incapacità al
 
@@ -2104,10 +2114,10 @@ Inosservanza di una convocazione al servizio civile
 1 Chi, senza rendersi reo di rifiuto del servizio, omissione del servizio o omissione
 
 del servizio per negligenza, non dà seguito ad una convocazione al servizio civile,
-pur essendo in grado di viaggiare, è punito con la multa.129
+pur essendo in grado di viaggiare, è punito con la multa.130
 2 Nei casi poco gravi si applica una pena disciplinare.
 
-Art. 76130
+Art. 76131
 
 Grave violazione degli obblighi
 
@@ -2115,7 +2125,31 @@ Grave violazione degli obblighi
 2 Se il colpevole viola gravemente i suoi obblighi durante un servizio civile straor-
 
 dinario, il giudice può pronunciare una pena pecuniaria fino a 90 aliquote giornaliere.
-Art. 77131
+
+127
+128
+129
+130
+131
+
+30
+
+Nuovo testo giusta il n. 2 dell’all. alla LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+Nuovo testo giusta il n. 2 dell’all. alla LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+Nuovo testo giusta il n. 2 dell’all. alla LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+Nuovo testo giusta il n. 2 dell’all. alla LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+Nuovo testo giusta il n. 2 dell’all. alla LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+
+L sul servizio civile
+
+Art. 77132
+
+824.0
 
 Reati commessi all’estero
 
@@ -2127,35 +2161,11 @@ Disposizioni penali completive, procedimento penale
 1 Il Consiglio federale può dichiarare punibili le infrazioni contro singole disposi-
 
 zioni d’esecuzione della presente legge e comminare la multa per le contravvenzioni
-a queste disposizioni.132
+a queste disposizioni.133
 2 Il procedimento penale è aperto su denuncia dell’organo d’esecuzione e spetta ai
 
 Cantoni.
-
-128
-129
-130
-131
-132
-
-30
-
-Nuovo testo giusta il n. 2 dell’all. alla LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-Nuovo testo giusta il n. 2 dell’all. alla LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-Nuovo testo giusta il n. 2 dell’all. alla LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-Nuovo testo giusta il n. 2 dell’all. alla LF del 21 mar. 2003, in vigore dal 1° gen. 2007
-(RU 2006 3389 3424; FF 1999 1669).
-
-Servizio civile sostitutivo. LF
-
-Art. 78a133
-
-824.0
+Art. 78a134
 
 Obbligo di comunicazione e diritto di ricorso
 
@@ -2190,9 +2200,24 @@ Sistema d’informazione
 
 d’esecuzione sviluppa e gestisce un sistema automatizzato d’informazione per l’adempimento dei compiti previsti dalla presente legge.
 
+132
+
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+133 Nuovo testo giusta il n. 2 dell’all. alla LF del 21 mar. 2003, in vigore dal 1° gen. 2007
+(RU 2006 3389; FF 1999 1669).
+134 Introdotto dal n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883;
+FF 2014 5749).
+
+31
+
+824.0
+
+Prestazioni di lavoro di pubblico interesse
+
 1bis Può trattare dati personali degni di particolare protezione concernenti:
 
-a.134 …
+a.135 …
 b.
 
 l’idoneità al servizio militare dei richiedenti;
@@ -2209,42 +2234,65 @@ lo stato di salute delle persone che devono prestare servizio civile;
 
 e.
 
-i procedimenti disciplinari o penali secondo la presente legge.135
-
-133
-
-Introdotto dal n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1831; FF
-2014 5749).
-134 Abrogata dal n. I della LF del 3 ott. 2008, con effetto dal 1° apr. 2009 (RU 2009 1093;
-FF 2008 2255).
-135 Introdotto dal n. VII 1 della LF del 24 mar. 2000 concernente l’istituzione e
-l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
-(RU 2000 1891; FF 1999 7979).
-
-31
-
-824.0
-
-Prestazioni di lavoro di pubblico interesse
+i procedimenti disciplinari o penali secondo la presente legge.136
 
 1ter Per adempiere i compiti previsti dalla presente legge, l’organo d’esecuzione è
 
-autorizzato a utilizzare sistematicamente il numero d’assicurato secondo l’articolo 50c della legge federale del 20 dicembre 1946136 sull’assicurazione per la
-vecchiaia e per i superstiti.137
+autorizzato a utilizzare sistematicamente il numero d’assicurato secondo l’articolo 50c della legge federale del 20 dicembre 1946137 sull’assicurazione per la
+vecchiaia e per i superstiti.138
 1quater L’organo d’esecuzione può registrare dati concernenti condanne, procedimenti
 penali pendenti e misure privative della libertà in quanto tali dati siano necessari per
 motivare una decisione relativa all’esclusione dal servizio civile o da prestazioni di
-servizio civile o per verificare la reputazione in vista di determinati impieghi.138
-2 Possono essere collegati in linea al sistema d’informazione:139
+servizio civile o per verificare la reputazione in vista di determinati impieghi.139
+2 Possono essere collegati in linea al sistema d’informazione:140
 
-a.140 i competenti servizi del DDPS, per la trasmissione di dati relativi alla trattazione delle domande e al proscioglimento dall’obbligo di prestare servizio
+a.141 i competenti servizi del DDPS, per la trasmissione di dati relativi alla trattazione delle domande e al proscioglimento dall’obbligo di prestare servizio
 militare;
-b.141 …
-l’assicurazione militare142, per il disbrigo di casi assicurati;
-
+b.142 …
 c.
 
-d.143 gli organi di cui all’articolo 21 della legge del 25 settembre 1952144 sulle
+135
+136
+
+137
+138
+139
+
+140
+141
+142
+143
+
+32
+
+l’assicurazione militare143, per il disbrigo di casi assicurati;
+
+Abrogata dal n. I della LF del 3 ott. 2008, con effetto dal 1° apr. 2009 (RU 2009 1093;
+FF 2008 2255).
+Introdotto dal n. VII 1 della LF del 24 mar. 2000 concernente l’istituzione e
+l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
+(RU 2000 1891; FF 1999 7979).
+RS 831.10
+Introdotto dal n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093;
+FF 2008 2255).
+Introdotto dal n. I della LF del 3 ott. 2008 (RU 2009 1093; FF 2008 2255). Nuovo
+testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883;
+FF 2014 5749).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843; FF 2001 5451).
+Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4843; FF 2001 5451).
+Abrogata dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4843;
+FF 2001 5451).
+Nuova espr. giusta in n. II cpv. 1 lett. e della LF del 18 mar. 2005 sul trasferimento della
+gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005 (RU 2005 2881;
+FF 2004 2493).
+
+L sul servizio civile
+
+824.0
+
+d.144 gli organi di cui all’articolo 21 della legge del 25 settembre 1952145 sulle
 indennità di perdita di guadagno, per i chiarimenti necessari per determinare
 gli aventi diritto;
 e.
@@ -2257,50 +2305,12 @@ f.
 terzi ai quali sono stati delegati compiti dell’organo d’esecuzione, per
 l’adempimento di questi compiti.
 
-3 …145
+3 …146
 4 Il Consiglio federale disciplina in particolare:
 
 a.
 
-136
-137
-138
-
-139
-140
-141
-142
-
-143
-144
-145
-
-32
-
 l’organizzazione e la gestione del sistema d’informazione;
-
-RS 831.10
-Introdotto dal n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093;
-FF 2008 2255).
-Introdotto dal n. I della LF del 3 ott. 2008 (RU 2009 1093; FF 2008 2255). Nuovo testo
-giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1831; FF 2014
-5749).
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4843; FF 2001 5451).
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4843; FF 2001 5451).
-Abrogata dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4843;
-FF 2001 5451).
-Nuova espr. giusta in n. II cpv. 1 lett. e della LF del 18 mar. 2005 sul trasferimento della
-gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005 (RU 2005 2881;
-FF 2004 2493).
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-RS 834.1
-Abrogato dal n. I della LF del 3 ott. 2008, con effetto dal 1° apr. 2009 (RU 2009 1093;
-FF 2008 2255).
-
-Servizio civile sostitutivo. LF
 
 b.
 
@@ -2324,11 +2334,9 @@ la sicurezza dei dati;
 
 g.
 
-la durata di conservazione dei dati.146
+la durata di conservazione dei dati.147
 
-Art. 80a147
-
-824.0
+Art. 80a148
 
 Gestione di atti
 
@@ -2355,7 +2363,34 @@ degli istituti d’impiego riconosciuti.
 2 Negli atti, l’organo d’esecuzione può trattare dati personali degni di particolare
 
 protezione secondo l’articolo 80 capoverso 1bis.
-Art. 80b148
+
+144
+145
+146
+147
+
+148
+
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+RS 834.1
+Abrogato dal n. I della LF del 3 ott. 2008, con effetto dal 1° apr. 2009 (RU 2009 1093;
+FF 2008 2255).
+Nuovo testo giusta il n. VII 1 della LF del 24 mar. 2000 concernente l’istituzione e
+l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
+(RU 2000 1891; FF 1999 7979).
+Introdotto dal n. VII 1 della LF del 24 mar. 2000 concernente l’istituzione e
+l’adeguamento di basi legali per il trattamento di dati personali (RU 2000 1891;
+FF 1999 7979). Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal
+1° apr. 2009 (RU 2009 1093; FF 2008 2255).
+
+33
+
+824.0
+
+Prestazioni di lavoro di pubblico interesse
+
+Art. 80b149
 
 Comunicazione di dati personali
 
@@ -2368,42 +2403,31 @@ agli istituti d’impiego, per la valutazione dell’idoneità e per la convocaz
 delle persone che devono prestare servizio civile e delle persone obbligate a
 prestare un lavoro di pubblico interesse (persone astrette al lavoro);
 
-b.149 agli istituti d’istruzione, per lo svolgimento di corsi di formazione;
+b.150 agli istituti d’istruzione, per lo svolgimento di corsi di formazione;
 c.
 
 ai medici di fiducia e al Servizio medico militare, per l’accertamento della
 capacità al lavoro e dell’idoneità al servizio militare;
 
-146
-
-Nuovo testo giusta il n. VII 1 della LF del 24 mar. 2000 concernente l’istituzione e
-l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
-(RU 2000 1891; FF 1999 7979).
-147 Introdotto dal n. VII 1 della LF del 24 mar. 2000 concernente l’istituzione e
-l’adeguamento di basi legali per il trattamento di dati personali (RU 2000 1891;
-FF 1999 7979). Nuovo testo giusta il n. I della LF del 3 ott. 2008, in vigore dal
-1° apr. 2009 (RU 2009 1093; FF 2008 2255).
-148 Introdotto dal n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093;
-FF 2008 2255).
-149 Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-
-33
-
-824.0
-
-Prestazioni di lavoro di pubblico interesse
-
 d.
 
-alle competenti autorità militari, per il controllo dell’adempimento dell’obbligo di prestare servizio militare secondo gli articoli 7–27 della legge militare del 3 febbraio 1995150 e della prestazione di lavoro per rifiuto del servizio militare secondo l’articolo 81 del Codice penale militare del 13 giugno
-1927151;
+alle competenti autorità militari, per il controllo dell’adempimento dell’obbligo di prestare servizio militare secondo gli articoli 7–27 della legge militare del 3 febbraio 1995151 e della prestazione di lavoro per rifiuto del servizio militare secondo l’articolo 81 del Codice penale militare del 13 giugno
+1927152;
 
 e.
 
 alle autorità della giustizia militare, per la valutazione delle violazioni dell’obbligo di prestare servizio militare;
 
-f.152 alle autorità penali, per il giudizio delle infrazioni alla presente legge;
+f.153 alle autorità penali, per il giudizio delle infrazioni alla presente legge;
+
+149
+150
+151
+152
+153
+
+34
+
 g.
 
 all’Ufficio federale di polizia, per l’inserimento nel sistema di ricerca informatizzato di segnalazioni concernenti persone che devono prestare servizio
@@ -2435,6 +2459,19 @@ l.
 alle autorità cantonali o comunali d’assistenza sociale, per l’assistenza alle
 persone che devono prestare servizio civile e alle persone astrette al lavoro;
 
+Introdotto dal n. I della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093;
+FF 2008 2255).
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+RS 510.10
+RS 321.0
+Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1883; FF 2014 5749).
+
+L sul servizio civile
+
+824.0
+
 m. agli uffici d’esecuzione e fallimento, per l’accertamento della sospensione
 degli atti esecutivi e dell’impignorabilità dei beni.
 2 L’organo d’esecuzione comunica ai terzi cui ha delegato singoli compiti esecutivi
@@ -2443,52 +2480,37 @@ degli atti esecutivi e dell’impignorabilità dei beni.
 
 cui al capoverso 1 i dati personali necessari.
 
-150
-151
-152
-
-34
-
-RS 510.10
-RS 321.0
-Nuovo testo giusta il n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1831; FF 2014 5749).
-
-Servizio civile sostitutivo. LF
-
-824.0
-
 Sezione 2: ...
-Art. 81 e 82153
-Art. 83154
-Art. 83a155
+Art. 81 e 82154
+Art. 83155
+Art. 83a156
 
 Sezione 2a: ...
-Art. 83b156
+Art. 83b157
 
-Sezione 2b:157
+Sezione 2b:158
 Disposizione transitoria della modifica del 25 settembre 2015
 Art. 83c
 Le persone che devono prestare servizio civile e che hanno presentato una domanda
 d’ammissione al servizio civile prima dell’entrata in vigore della modifica del
 25 settembre 2015 seguono il corso d’introduzione secondo il diritto anteriore.
 
-153
 154
 155
 156
 157
+158
 
 Abrogati dal n. II 37 della LF del 20 mar. 2008 concernente l’aggiornamento formale
 del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-Abrogato dal n. I della LF del 25 set. 2015, con effetto dal 1° lug. 2016 (RU 2016 1831;
+Abrogato dal n. I della LF del 25 set. 2015, con effetto dal 1° lug. 2016 (RU 2016 1883;
 FF 2014 5749).
 Abrogato dal n. II 37 della LF del 20 mar. 2008 concernente l’aggiornamento formale
 del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 Introdotto dal n. I della LF del 3 ott. 2008 (RU 2009 1093; FF 2008 2255). Abrogato dal
-n. I della LF del 25 set. 2015, con effetto dal 1° lug. 2016 (RU 2016 1831; FF 2014 5749).
-Introdotta dal n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1831; FF
-2014 5749).
+n. I della LF del 25 set. 2015, con effetto dal 1° lug. 2016 (RU 2016 1883; FF 2014 5749).
+Introdotta dal n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2016 1883;
+FF 2014 5749).
 
 35
 
@@ -2496,34 +2518,64 @@ Introdotta dal n. I della LF del 25 set. 2015, in vigore dal 1° lug. 2016 (RU 2
 
 Prestazioni di lavoro di pubblico interesse
 
+Sezione 2c:159 Disposizioni transitorie della modifica del 18 marzo 2016
+Art. 83d
+
+Adeguamento della durata del servizio civile ordinario
+
+1 L’organo d’esecuzione sottrae dal numero dei giorni di servizio civile non ancora
+
+prestati alla data dell’entrata in vigore della modifica del 18 marzo 2016 il numero di
+giorni di servizio militare ridotto secondo la legislazione militare riveduta moltiplicato per 1,5.
+2 Se i numeri ottenuti non sono interi, vengono arrotondati per difetto.
+
+Art. 83e
+
+Licenziamento dal servizio civile
+
+1 Il licenziamento ordinario di persone che devono prestare servizio civile ammesse
+
+al servizio civile prima dell’entrata in vigore della modifica del 18 marzo 2016 è
+retto dal diritto anteriore.
+2 L’obbligo di prestare servizio civile per le persone che non erano incorporate
+
+nell’esercito, per i militari di truppa e per i sottufficiali termina tuttavia al più tardi
+12 anni dopo l’inizio dell’anno successivo a quello in cui la decisione d’ammissione
+è passata in giudicato. Sono fatti salvi gli accordi relativi all’età del licenziamento
+conclusi secondo l’articolo 11 capoverso 2bis.
+3 Le persone il cui obbligo di prestare servizio civile termina in virtù del capoverso 2
+
+con l’entrata in vigore della modifica del 18 marzo 2016 sono licenziate dal servizio
+anche se non hanno assolto interamente il servizio civile ordinario.
+
 Sezione 3: Referendum ed entrata in vigore
 Art. 84
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 1996158
-Articoli 18, 42, 43, 79 e 80: 1° giugno 1996159
-Numero 9 dell’all.: 1° gennaio 1997160
+Data dell’entrata in vigore: 1° ottobre 1996160
+Articoli 18, 42, 43, 79 e 80: 1° giugno 1996161
+Numero 9 dell’all.: 1° gennaio 1997162
 
-158
 159
-160
+
+Introdotta dal n. 8 dell’all. alla LF 18 mar. 2016, in vigore dal 1° gen. 2018
+(RU 2016 4277, 2017 2297; FF 2014 5939).
+160 DCF dell’8 mag. 1996.
+161 DCF dell’8 mag. 1996.
+162 DCF dell’8 mag. 1996.
 
 36
 
-DCF dell’8 mag. 1996.
-DCF dell’8 mag. 1996.
-DCF dell’8 mag. 1996.
-
-Servizio civile sostitutivo. LF
+L sul servizio civile
 
 824.0
 Allegato
 
 Modificazione del diritto vigente
-…161
+…163
 
-161
+163
 
 Le mod. possono essere consultate alla RU 1996 1445.
 

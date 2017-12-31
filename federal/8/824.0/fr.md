@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445"
 title: "Loi fédérale du 6 octobre 1995 sur le service civil (LSC)"
 short: "LSC"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20160701-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le service civil
 824.0
 
 (LSC)
-du 6 octobre 1995 (Etat le 1er juillet 2016)
+du 6 octobre 1995 (Etat le 1er janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 18, al. 1, de la constitution1,2
@@ -140,8 +140,8 @@ Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 
 (RO 2003 4843; FF 2001 5819).
 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+Introduite par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016
+(RO 2016 1883; FF 2014 6493).
 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
@@ -211,8 +211,8 @@ peut lui donner des mandats concernant ces programmes.21
 20
 21
 
-Introduite par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016
-(RO 2016 1883; FF 2014 6493).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1883; FF 2014 6493).
 Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016
 (RO 2016 1883; FF 2014 6493).
 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
@@ -422,25 +422,25 @@ e.
 accomplir un service civil extraordinaire pouvant dépasser la durée fixée à
 l’art. 8 (art. 14).
 
-Art. 10
+Art. 1034
 
 Début de l’astreinte au service civil
 
-L’astreinte au service civil commence dès l’instant où la décision d’admission au
-service civil entre en force; l’obligation de servir dans l’armée s’éteint simultanément.
-Art. 11
+1 L’astreinte au service civil commence dès que la décision d’admission au service
 
-Fin de l’astreinte au service civil
+civil entre en force. L’obligation de servir dans l’armée s’éteint simultanément.
+2 L’obligation de garder l’équipement personnel en lieu sûr et de le maintenir en bon
 
-1 L’astreinte au service civil prend fin dès l’instant où la personne astreinte est libé-
-
-rée ou exclue du service civil.
+état, la procédure administrative relative à la libération de l’obligation de servir dans
+l’armée et la restitution de l’équipement personnel sont régies par la législation
+militaire.
 
 29
 30
 31
 32
 33
+34
 
 6
 
@@ -454,16 +454,34 @@ Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
+1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 
 824.0
 
 Service civil. LF
 
-2bis La libération des personnes astreintes peut être reportée de douze ans au plus,
-avec leur consentement, pour une affectation à l’étranger ou dans les cas de rigueur.34
-2 L’art. 13 de la loi fédérale du 3 février 1995 sur l’armée et l’administration mili-
+Art. 11
 
-taire35, qui règle la durée de l’obligation d’accomplir du service militaire, est applicable par analogie à la libération du service civil.36
+Fin de l’astreinte au service civil
+
+1 L’astreinte au service civil prend fin dès l’instant où la personne astreinte est libé-
+
+rée ou exclue du service civil.
+2 La libération du service civil a lieu:
+
+a.
+
+pour les personnes qui n’étaient pas incorporées dans l’armée, douze ans
+après le début de l’année suivant l’entrée en force de la décision d’admission;
+
+b.
+
+pour les personnes qui étaient incorporées dans l’armée, durant l’année au
+cours de laquelle elles auraient été libérées du service militaire selon la législation militaire.35
+
+2bis La libération des personnes astreintes peut être reportée de douze ans au plus,
+avec leur consentement, pour une affectation à l’étranger ou dans les cas de rigueur.36
 3 L’organe d’exécution prononce la libération avant terme du service civil dans les
 
 cas suivants:
@@ -494,29 +512,20 @@ Exclusion du service civil et interdiction d’accomplir des périodes
 de service
 
 1 L’organe d’exécution peut exclure du service civil les personnes astreintes dont la
-présence est incompatible avec les impératifs du service parce qu’elles ont été condamnées pour un crime ou un délit ou à une mesure entraînant une privation de
-liberté.
-2 Il peut interdire à titre provisoire aux personnes astreintes d’accomplir des périodes
-
-de service lorsqu’une procédure pénale en cours éveille des doutes légitimes sur la
-compatibilité de leur présence avec les impératifs du service.
-3 Afin de décider de l’exclusion du service civil ou de l’interdiction d’accomplir des
-
-périodes de service, l’organe d’exécution peut consulter les données du casier judiciaire relatives aux jugements et aux procédures pénales en cours, conformément à
-34
+présence est incompatible avec les impératifs du service parce qu’elles ont été con-
 
 35
 36
+
 37
 38
 39
 
+Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
+1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 Introduit par le ch. I de la LF du 21 mars 2003 (RO 2003 4843; FF 2001 5819).
 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-RS 510.10
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
 Abrogé par le ch. I de la LF du 21 mars 2003, avec effet au 1er janv. 2004
@@ -530,6 +539,15 @@ Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
 
 Travail d’intérêt général
 
+damnées pour un crime ou un délit ou à une mesure entraînant une privation de
+liberté.
+2 Il peut interdire à titre provisoire aux personnes astreintes d’accomplir des périodes
+
+de service lorsqu’une procédure pénale en cours éveille des doutes légitimes sur la
+compatibilité de leur présence avec les impératifs du service.
+3 Afin de décider de l’exclusion du service civil ou de l’interdiction d’accomplir des
+
+périodes de service, l’organe d’exécution peut consulter les données du casier judiciaire relatives aux jugements et aux procédures pénales en cours, conformément à
 l’art. 367, al. 2, let. j, et 4, du code pénal (CP)40, en relation avec l’art. 365, al. 2,
 let. l, CP.
 4 Si l’organe d’exécution a besoin d’informations complémentaires pour rendre sa
@@ -570,6 +588,12 @@ présenter des requêtes allant dans ce sens à l’organe compétent de la Conf
 2 Les art. 4a, let. a et b, 6, al. 1, 19 et 28, al. 2, ne sont pas applicables.
 3 Les dispositions suivantes sont applicables:
 
+40
+41
+42
+
+8
+
 a.
 
 l’organe d’exécution peut convoquer immédiatement les personnes admises
@@ -579,6 +603,15 @@ b.
 
 le recours contre le transfert à une affectation au service civil extraordinaire
 n’a pas d’effet suspensif;
+
+RS 311.0
+RS 510.10
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
+
+824.0
+
+Service civil. LF
 
 c.
 
@@ -594,21 +627,6 @@ applicables par analogie.
 
 res. Il peut, à cette occasion, déroger aux art. 7a, al. 3, 29, 37, al. 2, 46, al. 1 et 2 et
 47.
-40
-41
-42
-
-8
-
-RS 311.0
-RS 510.10
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843; FF 2001 5819).
-
-824.0
-
-Service civil. LF
-
 5 L’organe d’exécution:
 
 a.
@@ -624,7 +642,10 @@ c.
 
 peut ordonner un service de piquet;
 
-d.43 …
+d.43
+
+…
+
 e.
 
 peut assumer lui-même les droits et les obligations d’un établissement
@@ -658,6 +679,22 @@ civil.
 
 lors des journées d’information.
 
+43
+44
+45
+
+Abrogée par le ch. I de la LF du 25 sept. 2015, avec effet au 1er juil. 2016
+(RO 2016 1883; FF 2014 6493).
+RS 661. Actuellement: LF sur la taxe d’exemption de l’obligation de servir.
+Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4843; FF 2001 5819).
+
+9
+
+824.0
+
+Travail d’intérêt général
+
 Chapitre 2
 
 Admission au service civil
@@ -668,26 +705,6 @@ Dépôt de la demande
 
 Les personnes astreintes au service militaire peuvent déposer en tout temps une
 demande d’admission au service civil.
-
-43
-44
-45
-46
-
-Abrogée par le ch. I de la LF du 25 sept. 2015, avec effet au 1er juil. 2016
-(RO 2016 1883; FF 2014 6493).
-RS 661. Actuellement: LF sur la taxe d’exemption de l’obligation de servir.
-Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4843; FF 2001 5819).
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-
-9
-
-824.0
-
-Travail d’intérêt général
-
 Art. 16a47
 
 Forme de la demande
@@ -721,7 +738,38 @@ indications relatives à son aptitude au service militaire;
 b.
 
 données permettant de calculer le nombre de jours de service civil qu’il doit
-accomplir.
+accomplir;
+
+c.51 incorporation dans l’armée et date prévisible de la fin de son astreinte au
+service militaire.
+
+46
+47
+
+48
+49
+50
+51
+
+10
+
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4843; FF 2001 5819). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en
+vigueur depuis le 1er avr. 2009 (RO 2009 1093; FF 2008 2379).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avr. 2009
+(RO 2009 1093; FF 2008 2379).
+Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avr. 2009
+(RO 2009 1093; FF 2008 2379).
+Introduite par le ch. 8 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
+1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+
+824.0
+
+Service civil. LF
 
 Art. 17
 
@@ -732,41 +780,12 @@ Effet de la demande d’admission
 service militaire n’est pas tenu d’entrer en service tant que sa demande n’a pas fait
 l’objet d’une décision entrée en force. Si la demande est déposée ultérieurement, son
 auteur n’est pas libéré de l’obligation d’accomplir son service militaire tant que la
-décision ne lui a pas été notifiée.51
-1bis …52
+décision ne lui a pas été notifiée.52
+1bis …53
 2 Le Conseil fédéral règle les cas dans lesquels il peut être dérogé aux principes
 énoncés à l’al. 1.
 
-47
-
-48
-49
-50
-51
-52
-
-10
-
-Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4843; FF 2001 5819). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en
-vigueur depuis le 1er avr. 2009 (RO 2009 1093; FF 2008 2379).
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avr. 2009
-(RO 2009 1093; FF 2008 2379).
-Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avr. 2009
-(RO 2009 1093; FF 2008 2379).
-Nouvelle teneur de la phrase selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le
-1er avr. 2009 (RO 2009 1093; FF 2008 2379).
-Introduit par le ch. I de la LF du 21 mars 2003 (RO 2003 4843; FF 2001 5819) Abrogé
-par le ch. I de la LF du 25 sept. 2015, avec effet au 1er juil. 2016 (RO 2016 1883;
-FF 2014 6493).
-
-824.0
-
-Service civil. LF
-
-Art. 17a53
+Art. 17a54
 
 Journée d’introduction
 
@@ -776,7 +795,7 @@ une journée d’introduction.
 2 Les journées d’introduction sont organisées par l’organe d’exécution.
 3 La Confédération supporte les frais de voyage et de repas.
 
-Art. 1854
+Art. 1855
 
 Admission
 
@@ -792,7 +811,7 @@ suivent le dépôt de sa demande, l’organe d’exécution déclare la demande 
 3 Si, au terme du délai fixé par le Conseil fédéral, le requérant n’a pas confirmé sa
 
 demande, l’organe d’exécution n’entre pas en matière sur la demande.
-Art. 18a55
+Art. 18a56
 
 Notification de la décision
 
@@ -802,7 +821,34 @@ DDPS.
 2 Lorsque l’organe d’exécution a notifié sa décision, la demande ne peut plus être
 
 retirée.
-Art. 18b56
+
+52
+53
+
+54
+55
+56
+
+Nouvelle teneur de la phrase selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le
+1er avr. 2009 (RO 2009 1093; FF 2008 2379).
+Introduit par le ch. I de la LF du 21 mars 2003 (RO 2003 4843; FF 2001 5819) Abrogé
+par le ch. I de la LF du 25 sept. 2015, avec effet au 1er juil. 2016 (RO 2016 1883;
+FF 2014 6493).
+Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016
+(RO 2016 1883; FF 2014 6493).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+Introduit par le ch. I de la LF du 21 mars 2003 (RO 2003 4843; FF 2001 5819). Nouvelle
+teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avr. 2009
+(RO 2009 1093; FF 2008 2379).
+
+11
+
+824.0
+
+Travail d’intérêt général
+
+Art. 18b57
 
 Participation à la journée d’introduction et admission durant
 une période de service militaire
@@ -815,42 +861,18 @@ part à la journée d’introduction.
 
 service militaire est libéré de cette période de service si possible le même jour, au
 plus tard le jour suivant.
-
-53
-54
-55
-
-56
-
-Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016
-(RO 2016 1883; FF 2014 6493).
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-Introduit par le ch. I de la LF du 21 mars 2003 (RO 2003 4843; FF 2001 5819). Nouvelle
-teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avr. 2009
-(RO 2009 1093; FF 2008 2379).
-Introduit par le ch. I de la LF du 21 mars 2003 (RO 2003 4843; FF 2001 5819). Nouvelle
-teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016
-(RO 2016 1883; FF 2014 6493).
-
-11
-
-824.0
-
-Travail d’intérêt général
-
-Art. 18c57
+Art. 18c58
 
 Frais de procédure
 
 La procédure d’admission est gratuite.
-Art. 18d58
+Art. 18d59
 
 Chapitre 3
 
 Déroulement du service civil
 
-Art. 1959
+Art. 1960
 
 Préparation des affectations
 
@@ -879,21 +901,37 @@ en cas d’affectation à l’étranger, que la personne astreinte justifie des 
 
 4 Afin de vérifier la réputation de la personne astreinte au sens de l’al. 3, let. a, il
 
-peut consulter les données du casier judiciaire relatives aux jugements et aux procédures pénales en cours, conformément à l’art. 367, al. 2, let. j, et 4, CP60, en relation
-avec l’art. 365, al. 2, let. m, CP.
-5 Si l’organe d’exécution a besoin d’informations complémentaires pour vérifier la
-
-réputation de la personne astreinte, il peut requérir par écrit:
-
-57
+peut consulter les données du casier judiciaire relatives aux jugements et aux procé57
 
 58
 
 59
+
 60
 
 12
 
+Introduit par le ch. I de la LF du 21 mars 2003 (RO 2003 4843; FF 2001 5819). Nouvelle
+teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016
+(RO 2016 1883; FF 2014 6493).
+Introduit par le ch. I de la LF du 21 mars 2003 (RO 2003 4843; FF 2001 5819). Nouvelle
+teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avr. 2009
+(RO 2009 1093; FF 2008 2379).
+Introduit par le ch. I de la LF du 21 mars 2003 (RO 2003 4843; FF 2001 5819). Abrogé
+par le ch. I de la LF du 3 oct. 2008, avec effet au 1er avr. 2009 (RO 2009 1093;
+FF 2008 2379).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+
+824.0
+
+Service civil. LF
+
+dures pénales en cours, conformément à l’art. 367, al. 2, let. j, et 4, CP61, en relation
+avec l’art. 365, al. 2, let. m, CP.
+5 Si l’organe d’exécution a besoin d’informations complémentaires pour vérifier la
+
+réputation de la personne astreinte, il peut requérir par écrit:
 a.
 
 auprès de l’autorité qui a statué: un complément d’information et la consultation du jugement ou des pièces du dossier ayant conduit à l’inscription au
@@ -903,20 +941,6 @@ b.
 
 auprès du ministère public: un complément d’information et la consultation
 des pièces du dossier ayant conduit à l’inscription au casier judiciaire.
-
-Introduit par le ch. I de la LF du 21 mars 2003 (RO 2003 4843; FF 2001 5819). Nouvelle
-teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avr. 2009
-(RO 2009 1093; FF 2008 2379).
-Introduit par le ch. I de la LF du 21 mars 2003 (RO 2003 4843; FF 2001 5819). Abrogé
-par le ch. I de la LF du 3 oct. 2008, avec effet au 1er avr. 2009 (RO 2009 1093;
-FF 2008 2379).
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-RS 311.0
-
-824.0
-
-Service civil. LF
 
 6 L’autorité qui a statué ou le ministère public accèdent à la requête si celle-ci ne
 
@@ -931,7 +955,7 @@ tion de la personne astreinte ne permet pas l’affectation ou, en cas d’affec
 l’étranger, si la personne astreinte ne dispose pas des qualifications professionnelles
 exigées. Il peut refuser d’approuver la convention d’affectation s’il a des doutes
 légitimes sur l’aptitude de la personne astreinte à l’affectation.
-Art. 2061
+Art. 2062
 
 Fractionnement du service civil
 
@@ -944,7 +968,7 @@ Début de la première période d’affectation
 1 La personne astreinte commence sa première période d’affectation au plus tard
 
 durant l’année civile qui suit l’entrée en force de la décision d’admission au service
-civil.62
+civil.63
 2 Le Conseil fédéral règle les exceptions.
 
 Art. 22
@@ -954,14 +978,33 @@ Convocation
 1 L’organe d’exécution convoque la personne astreinte au service civil.
 2 Il notifie la convocation à la personne astreinte et à l’établissement d’affectation au
 
-moins trois mois avant le début de l’affectation.63
-3 Le Conseil fédéral règle les cas dans lesquels des délais de convocation plus courts
+moins trois mois avant le début de l’affectation.64
 
-sont applicables.64
+61
+62
+63
+64
+
+RS 311.0
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
+
+13
+
+824.0
+
+Travail d’intérêt général
+
+3 Le Conseil fédéral règle les cas dans lesquels des délais de convocation plus courts
+sont applicables.65
 4 Les
 
 personnes astreintes peuvent, volontairement et moyennant des délais de
-convocation plus courts, participer à des services de piquet.65
+convocation plus courts, participer à des services de piquet.66
 
 Art. 23
 
@@ -970,29 +1013,6 @@ Interruption d’une période d’affectation
 1 L’organe d’exécution peut interrompre une période d’affectation si des motifs
 
 importants l’exigent.
-61
-62
-63
-64
-65
-
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843; FF 2001 5819).
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843; FF 2001 5819).
-Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4843; FF 2001 5819).
-Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4843; FF 2001 5819).
-
-13
-
-824.0
-
-Travail d’intérêt général
-
 2 La personne astreinte et l’établissement d’affectation peuvent faire recours contre
 
 la décision d’interruption.
@@ -1024,12 +1044,34 @@ Conseil et assistance
 1 Dans la mesure où elle en a besoin et que ce besoin découle de l’accomplissement
 
 du service civil, la personne astreinte reçoit des conseils dans les domaines social et
-juridique.66
-2 …67
+juridique.67
+2 …68
 3 La loi fédérale du 24 juin 1977 sur la compétence en matière d’assistance des
 
-personnes dans le besoin68 s’applique par analogie au conseil et à l’assistance sociale des personnes effectuant leur service civil.
-4 et 5 …69
+personnes dans le besoin69 s’applique par analogie au conseil et à l’assistance sociale des personnes effectuant leur service civil.
+65
+66
+67
+68
+69
+
+14
+
+Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4843; FF 2001 5819).
+Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4843; FF 2001 5819).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+Abrogé par le ch. I de la LF du 25 sept. 2015, avec effet au 1er juil. 2016 (RO 2016 1883;
+FF 2014 6493).
+RS 851.1
+
+824.0
+
+Service civil. LF
+
+4 et 5 …70
 
 Art. 27
 
@@ -1042,25 +1084,6 @@ service civil agit selon les règles de la bonne foi.
 
 particulier soin des biens qui lui sont confiés.
 3 Elle obtempère:
-
-66
-67
-68
-69
-
-14
-
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-Abrogé par le ch. I de la LF du 25 sept. 2015, avec effet au 1er juil. 2016 (RO 2016 1883;
-FF 2014 6493).
-RS 851.1
-Abrogés par le ch. I de la LF du 3 oct. 2008, avec effet au 1er avr. 2009 (RO 2009 1093;
-FF 2008 2379).
-
-824.0
-
-Service civil. LF
 
 a.
 
@@ -1101,7 +1124,22 @@ a.
 
 la compensation financière des heures supplémentaires, du travail en équipes, du travail de nuit et du travail de fin de semaine;
 
-b.70 l’octroi d’un temps de repos supplémentaire pour le travail en équipes, le travail de nuit et le travail de fin de semaine.
+b.71 l’octroi d’un temps de repos supplémentaire pour le travail en équipes, le travail de nuit et le travail de fin de semaine.
+
+70
+71
+
+Abrogés par le ch. I de la LF du 3 oct. 2008, avec effet au 1er avr. 2009 (RO 2009 1093;
+FF 2008 2379).
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
+
+15
+
+824.0
+
+Travail d’intérêt général
+
 Art. 29
 
 Prestations en faveur de la personne en service
@@ -1109,9 +1147,6 @@ Prestations en faveur de la personne en service
 1 Pour chaque jour de service pris en compte, l’établissement d’affectation fournit à
 
 la personne en service les prestations suivantes:
-
-70
-
 a.
 
 il lui verse une somme d’argent de poche correspondant à la solde d’un soldat;
@@ -1133,15 +1168,6 @@ e.
 il lui rembourse les frais occasionnés si des déplacements quotidiens sont
 exceptionnellement nécessaires;
 
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843; FF 2001 5819).
-
-15
-
-824.0
-
-Travail d’intérêt général
-
 f.
 
 il prend à sa charge les frais spéciaux qu’occasionne une affectation à
@@ -1152,15 +1178,15 @@ l’étranger.
 l’établissement d’affectation n’est pas en mesure de fournir les prestations
 prévues à l’al. 1, let. b, c ou d, il verse à la personne en service une indemnité appropriée. Si la personne en service utilise son logement privé, l’établissement
 d’affectation ne doit pas lui verser l’indemnité prévue pour la prestation visée à
-l’al. 1, let. d.71
+l’al. 1, let. d.72
 
 3 La Confédération supporte les frais visés à l’al. 1 quand ils sont occasionnés par
-des cours de formation visés à l’art. 36.72
+des cours de formation visés à l’art. 36.73
 4 Si l’établissement d’affectation est devenu insolvable et n’est de ce fait pas en
 
 mesure de fournir les prestations prévues à l’al. 1, la Confédération les verse à la
 personne en service sous forme pécuniaire. Les prétentions de la personne en service
-à l’égard de l’établissement d’affectation passent à la Confédération.73
+à l’égard de l’établissement d’affectation passent à la Confédération.74
 Art. 30
 
 Congés
@@ -1168,7 +1194,7 @@ Congés
 Les congés sont accordés par l’établissement d’affectation. Le Conseil fédéral fixe
 les conditions et la durée des congés et règle les cas dans lesquels l’établissement
 d’affectation demande le préavis de l’organe d’exécution.
-Art. 3174
+Art. 3175
 
 Certificat de travail
 
@@ -1176,20 +1202,6 @@ A la fin de son affectation, la personne en service reçoit un certificat de tra
 l’établissement d’affectation. Si l’affectation a duré moins de 54 jours, le certificat
 de travail peut être remplacé par une attestation de travail.
 
-Section 3
-Devoirs envers les autorités et l’établissement d’affectation
-Art. 3275
-
-Obligation de s’annoncer et de fournir des renseignements
-
-1 Le Conseil fédéral règle les modalités concernant l’obligation de s’annoncer et de
-
-fournir des renseignements que doivent observer la personne astreinte et la personne
-exclue du service civil.
-2 Des enquêtes à but scientifique peuvent être menées lors des journées d’intro-
-
-duction, des cours de formation et durant le service civil ordinaire.
-71
 72
 73
 74
@@ -1205,20 +1217,31 @@ Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avr. 20
 (RO 2009 1093; FF 2008 2379).
 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1883; FF 2014 6493).
 
 824.0
 
 Service civil. LF
 
+Section 3
+Devoirs envers les autorités et l’établissement d’affectation
+Art. 3276
+
+Obligation de s’annoncer et de fournir des renseignements
+
+1 Le Conseil fédéral règle les modalités concernant l’obligation de s’annoncer et de
+
+fournir des renseignements que doivent observer la personne astreinte et la personne
+exclue du service civil.
+2 Des enquêtes à but scientifique peuvent être menées lors des journées d’intro-
+
+duction, des cours de formation et durant le service civil ordinaire.
 Art. 33
 
 Examens médicaux et mesures médicales préventives
 
 1 La personne astreinte se soumet aux examens médicaux nécessaires pour évaluer
 
-sa capacité de travail ou une atteinte à sa santé.76
+sa capacité de travail ou une atteinte à sa santé.77
 2 Dans la mesure où l’état de santé d’une personne astreinte semble le justifier, l’or-
 
 gane d’exécution peut, avant même le début de l’affectation, ordonner des examens
@@ -1240,9 +1263,9 @@ lucrative dans l’établissement d’affectation.
 
 Section 4
 
-Formation77
+Formation78
 
-Art. 3678
+Art. 3679
 
 Cours de formation
 
@@ -1250,6 +1273,25 @@ Cours de formation
 
 l’organe d’exécution.
 2 Le Conseil fédéral détermine:
+76
+77
+78
+79
+
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+
+17
+
+824.0
+
+Travail d’intérêt général
 
 a.
 
@@ -1275,24 +1317,7 @@ les personnes qui ne sont pas tenues de suivre les cours de formation.
 3 L’organe d’exécution fixe les objectifs de formation et contrôle qu’ils sont atteints.
 4 Quiconque a suivi un cours de formation dans son intégralité reçoit une attestation.
 
-76
-77
-78
-
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-
-17
-
-824.0
-
-Travail d’intérêt général
-
-Art. 36a79
+Art. 36a80
 
 Centre de formation
 
@@ -1301,7 +1326,7 @@ Art. 37
 
 Frais
 
-1 La Confédération supporte les frais des cours de formation visés à l’art. 36.80
+1 La Confédération supporte les frais des cours de formation visés à l’art. 36.81
 2 Elle peut participer
 
 a.
@@ -1318,12 +1343,12 @@ Section 5
 
 Prestations en espèces de la Confédération
 
-Art. 3881
+Art. 3882
 
 Allocation pour perte de gain
 
 Quiconque accomplit un service civil a droit à une allocation pour perte de gain au
-sens de la loi du 25 septembre 1952 sur les allocations pour perte de gain82.
+sens de la loi du 25 septembre 1952 sur les allocations pour perte de gain83.
 Art. 39
 
 Bons de transport pour personnes et bagages
@@ -1331,22 +1356,10 @@ Bons de transport pour personnes et bagages
 La personne qui accomplit son service civil reçoit pour ses déplacements en Suisse
 les bons de transport nécessaires pour elle-même et pour ses bagages. La Confédération supporte les frais.
 
-Section 6
-
-Assurance
-
-Art. 4083
-La personne accomplissant le service civil est assurée conformément à la loi fédérale
-du 19 juin 1992 sur l’assurance militaire (LAM)84; en cas de dommages corporels, la
-responsabilité de la Confédération se limite exclusivement aux dispositions de cette
-loi.
-
-79
 80
 81
 82
 83
-84
 
 18
 
@@ -1357,15 +1370,22 @@ Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
 RS 834.1
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843; FF 2001 5819).
-RS 833.1
 
 824.0
 
 Service civil. LF
 
-Section 785
+Section 6
+
+Assurance
+
+Art. 4084
+La personne accomplissant le service civil est assurée conformément à la loi fédérale
+du 19 juin 1992 sur l’assurance militaire (LAM)85; en cas de dommages corporels, la
+responsabilité de la Confédération se limite exclusivement aux dispositions de cette
+loi.
+
+Section 786
 Signes distinctifs des personnes accomplissant le service civil, des
 établissements d’affectation et des affectations en groupe
 Art. 40a
@@ -1398,40 +1418,24 @@ Demande
 1 Les institutions qui souhaitent employer des personnes astreintes doivent déposer
 
 auprès de l’organe d’exécution une demande en reconnaissance sous forme écrite.
-Le Conseil fédéral règle les modalités concernant la demande, les pièces qui l’accompagnent, ainsi que la procédure de dépôt par voie électronique.86
+Le Conseil fédéral règle les modalités concernant la demande, les pièces qui l’accompagnent, ainsi que la procédure de dépôt par voie électronique.87
 2 L’organe
 
 d’exécution n’a pas besoin d’être reconnu comme établissement
 d’affectation pour pouvoir employer des personnes astreintes.
-Art. 4287
 
-Décision de reconnaissance
-
-1 L’organe d’exécution décide de la reconnaissance d’un établissement d’affectation.
-2 Il accepte la demande si l’institution requérante remplit les exigences prévues aux
-
-art. 2 à 6.88
-2bis Si l’institution requérante ne remplit pas les exigences prévues à l’art. 4, al. 1,
-
-l’organe d’exécution peut accepter la demande à condition que les cahiers des
-charges des personnes en service ne contiennent que des tâches correspondant aux
-domaines d’activité visés à l’art. 4, al. 1.89
+84
 85
 86
 87
-88
-89
 
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
+RS 833.1
 Introduite par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avr. 2009
 (RO 2009 1093; FF 2008 2379).
 Nouvelle teneur de la phrase selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4843; FF 2001 5819).
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843; FF 2001 5819).
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016
-(RO 2016 1883; FF 2014 6493).
 
 19
 
@@ -1439,9 +1443,22 @@ Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil.
 
 Travail d’intérêt général
 
+Art. 4288
+
+Décision de reconnaissance
+
+1 L’organe d’exécution décide de la reconnaissance d’un établissement d’affectation.
+2 Il accepte la demande si l’institution requérante remplit les exigences prévues aux
+
+art. 2 à 6.89
+2bis Si l’institution requérante ne remplit pas les exigences prévues à l’art. 4, al. 1,
+
+l’organe d’exécution peut accepter la demande à condition que les cahiers des
+charges des personnes en service ne contiennent que des tâches correspondant aux
+domaines d’activité visés à l’art. 4, al. 1.90
 2ter L’organe d’exécution rejette la demande si l’institution requérante ou l’activité
 
-prévue est contraire à l’esprit du service civil.90
+prévue est contraire à l’esprit du service civil.91
 3 Il peut rejeter la demande:
 
 a.
@@ -1457,7 +1474,7 @@ d’activité faisant partie d’un programme prioritaire.
 4 La reconnaissance peut être liée à certaines conditions ou charges et peut être
 
 limitée dans le temps.
-Art. 4391
+Art. 4392
 
 Procédure de reconnaissance
 
@@ -1466,8 +1483,35 @@ Procédure de reconnaissance
 ses qualifiés ou, au besoin, à d’autres institutions spécialisées.
 2 La procédure est gratuite. Au surplus, la loi fédérale du 20 décembre 1968 sur la
 
-procédure administrative92 est applicable.
-3 …93
+procédure administrative93 est applicable.
+3 …94
+
+88
+89
+90
+91
+92
+93
+94
+
+20
+
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016
+(RO 2016 1883; FF 2014 6493).
+Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016
+(RO 2016 1883; FF 2014 6493).
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
+RS 172.021
+Abrogé par le ch. II 4 de l’annexe à la LF du 20 mars 2008 (Réorganisation des commissions extraparlementaires), avec effet au 1er janv. 2009 (RO 2008 5941; FF 2007 6273).
+
+824.0
+
+Service civil. LF
 
 Chapitre 6
 Section 1
@@ -1486,14 +1530,6 @@ Art. 45
 Obligation de renseigner
 
 L’établissement d’affectation communique à l’organe d’exécution tous les renseignements nécessaires notamment:
-
-90
-91
-92
-93
-
-20
-
 a.
 
 en vue du contrôle des jours de service effectués;
@@ -1506,17 +1542,6 @@ c.
 
 en vue de l’évaluation des affectations et à des fins statistiques.
 
-Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016
-(RO 2016 1883; FF 2014 6493).
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843; FF 2001 5819).
-RS 172.021
-Abrogé par le ch. II 4 de l’annexe à la LF du 20 mars 2008 (Réorganisation des commissions extraparlementaires), avec effet au 1er janv. 2009 (RO 2008 5941; FF 2007 6273).
-
-824.0
-
-Service civil. LF
-
 Art. 46
 
 Contributions de l’établissement d’affectation
@@ -1524,12 +1549,14 @@ Contributions de l’établissement d’affectation
 1 L’organe d’exécution prélève auprès de l’établissement d’affectation, pour chaque
 
 jour mis au compte du service civil des personnes qui lui sont attribuées, une contribution pour la main-d’œuvre fournie. Le Conseil fédéral fixe le montant de la contribution et définit les bases de calcul.
-1bis Aucune contribution n’est prélevée auprès des institutions de la Confédération.94
+1bis Aucune contribution n’est prélevée auprès des institutions de la Confédération.95
 2 Le Conseil fédéral peut suspendre l’exécution de l’al. 1 lorsque la situation écono-
 
 mique ou la demande de personnes astreintes au service civil ne permettent pas le
 prélèvement d’une contribution.
 3 L’organe d’exécution peut renoncer à percevoir la contribution:
+
+95
 
 a.
 
@@ -1551,7 +1578,15 @@ pour les affectations dans le domaine d’activité visé à l’art. 4, al. 1, 
 
 e.
 
-pour les affectations à l’essai.95
+pour les affectations à l’essai.96
+Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avr. 2009
+(RO 2009 1093; FF 2008 2379).
+
+21
+
+824.0
+
+Travail d’intérêt général
 
 4 L’art. 6 est réservé.
 
@@ -1562,33 +1597,16 @@ Aide financière en faveur de l’établissement d’affectation
 1 La Confédération peut exceptionnellement soutenir financièrement, dans les li-
 
 mites des crédits alloués, des projets dans les domaines de la conservation des biens
-culturels, de la protection de l’environnement et de la nature, de l’entretien du paysage ou de la forêt.96
+culturels, de la protection de l’environnement et de la nature, de l’entretien du paysage ou de la forêt.97
 2 Le Conseil fédéral définit les autres conditions donnant droit à l’aide financière et
 
 les frais de projet imputables.
-
-94
-95
-96
-
-Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avr. 2009
-(RO 2009 1093; FF 2008 2379).
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-
-21
-
-824.0
-
-Travail d’intérêt général
 
 Section 2
 
 Rapports avec les personnes en service
 
-Art. 4897
+Art. 4898
 
 Devoirs de l’établissement d’affectation
 
@@ -1616,13 +1634,33 @@ service.
 2 Il peut déléguer ce droit à son personnel auxiliaire. Il peut également le déléguer
 
 aux personnes:
-a.98 qui initient les personnes en service à leurs tâches;
+a.99 qui initient les personnes en service à leurs tâches;
 b.
+
+96
+97
+98
+99
+
+22
 
 que l’établissement d’affectation soutient, en vertu du but qu’il poursuit, et
 au service desquelles il détache les personnes astreintes qui lui sont attribuées.
 
-Art. 5099
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+
+824.0
+
+Service civil. LF
+
+Art. 50100
 
 Transfert des droits et obligations
 
@@ -1642,23 +1680,6 @@ elles lui sont subordonnées.
 par son office d’intermédiaire.
 3 La location des services d’une personne en service est exclue.
 
-97
-98
-99
-
-22
-
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-
-824.0
-
-Service civil. LF
-
 Art. 51
 
 Initiation à l’activité de la personne en service
@@ -1675,7 +1696,7 @@ Art. 52
 Dommage causé à l’établissement d’affectation
 
 La Confédération répond du dommage que la personne en service cause à l’établissement d’affectation dans l’accomplissement de ses obligations, pour autant que
-l’établissement puisse prétendre à des dommages-intérêts, en application par analogie de l’art. 321e du code des obligations100.
+l’établissement puisse prétendre à des dommages-intérêts, en application par analogie de l’art. 321e du code des obligations101.
 Art. 53
 
 Dommage causé à des tiers et droit de recours de l’établissement
@@ -1697,10 +1718,25 @@ lorsque l’établissement d’affectation est une personne morale de droit publ
 et que ses règles de responsabilité civile ne prévoient pas d’action directe
 contre elle;
 
-b.101 …
+b.102 …
+100
+
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1883; FF 2014 6493).
+101 RS 220
+102 Abrogée par le ch. 6 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888,
+1994 V 897, 1999 4168).
+
+23
+
+824.0
+
+Travail d’intérêt général
+
 3 Si l’établissement d’affectation a versé des dommages-intérêts, il peut exercer une
 
-action récursoire contre la Confédération lorsque l’art. 321e du code des obligations102, appliqué par analogie, lui conférerait la même faculté à l’égard de la personne en service.
+action récursoire contre la Confédération lorsque l’art. 321e du code des obligations103, appliqué par analogie, lui conférerait la même faculté à l’égard de la personne en service.
 Art. 54
 
 Dommage causé à la personne en service
@@ -1711,25 +1747,9 @@ même manière qu’il répond du dommage qu’il cause à son personnel.
 2 Si, à la suite d’un dommage, la personne en service a droit à des prestations de la
 
 part de l’assurance militaire, elle ne peut faire valoir aucun droit envers l’établissement d’affectation ou son personnel.
-
-100
-101
-
-RS 220
-Abrogée par le ch. 6 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888,
-1994 V 897, 1999 4168).
-102 RS 220
-
-23
-
-824.0
-
-Travail d’intérêt général
-
 3 L’assurance militaire ne peut recourir contre l’établissement d’affectation ou son
 
-personnel en vertu de la LAM103 que lorsque la personne responsable a agi intentionnellement ou par négligence grave.
+personnel en vertu de la LAM104 que lorsque la personne responsable a agi intentionnellement ou par négligence grave.
 Art. 55
 
 Responsabilité civile de la personne en service
@@ -1754,6 +1774,12 @@ ration de ses objets personnels.
 2 La Confédération lui alloue une indemnité équitable. A cet égard, elle examine
 
 notamment:
+
+103
+104
+
+24
+
 a.
 
 si le dommage causé est en relation directe avec l’accomplissement des obligations de la personne en service;
@@ -1772,13 +1798,20 @@ d.
 si la personne en service a été ou sera indemnisée d’une autre manière pour
 le dommage.
 
+RS 220
+RS 833.1
+
+824.0
+
+Service civil. LF
+
 Art. 57
 
 Principes régissant la responsabilité civile
 
 1 Les art. 42, 43, al. 1, 44, al. 1, 45 à 47, 49, 50, al. 1, et 51 à 53 du code des obliga-
 
-tions104 sont applicables par analogie.
+tions105 sont applicables par analogie.
 2 Si la personne en service est reconnue civilement responsable, il sera tenu compte
 
 équitablement de sa situation personnelle, de ses antécédents dans le cadre du service civil et des circonstances particulières de l’affectation.
@@ -1789,24 +1822,11 @@ Procédure
 1 L’autorité compétente statue en première instance sur les demandes en dommages-
 
 intérêts, sur les demandes en réparation du tort moral et sur les recours.
-
-103
-104
-
-24
-
-RS 833.1
-RS 220
-
-824.0
-
-Service civil. LF
-
 2 Ont la compétence de rendre des décisions au sens de l’al. 1 les directions géné-
 
-rales et les directions d’arrondissement de l’entreprise des PTT105 et des CFF ainsi
+rales et les directions d’arrondissement de l’entreprise des PTT106 et des CFF ainsi
 que le Conseil des EPF, lorsque ces instances ont qualité d’établissement d’affectation; le Département fédéral des finances est compétent dans les autres cas.
-3 …106
+3 …107
 
 Art. 59
 
@@ -1814,7 +1834,7 @@ Prescription, généralités
 
 1 Le droit de demander à la Confédération la réparation du dommage ou du tort
 
-moral et le droit de la Confédération de demander la107 réparation du dommage se
+moral et le droit de la Confédération de demander la108 réparation du dommage se
 prescrivent par un an à compter du jour où la personne lésée a eu connaissance du
 dommage et de l’identité de la personne responsable, et en tout cas par cinq ans à
 compter de l’acte dommageable.
@@ -1834,30 +1854,31 @@ Art. 61
 
 Interruption et invocation de la prescription
 
-1 Les art. 135 à 138 et 142 du code des obligations108 s’appliquent par analogie à
+1 Les art. 135 à 138 et 142 du code des obligations109 s’appliquent par analogie à
 
 l’interruption et à l’invocation de la prescription.
-2 Est assimilée à une action la demande écrite en réparation d’un dommage adressée
-
-aux directions générales et aux directions d’arrondissement de l’entreprise des
-PTT109 et des CFF ainsi qu’au Conseil des EPF, lorsque ces instances ont qualité
-d’établissement d’affectation, et au Département fédéral des finances.
-
 105
 106
+107
 
+RS 220
 Actuellement: La Poste suisse.
 Abrogé par le ch. 105 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au
 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-107 Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
-108 RS 220
-109 Actuellement: La Poste suisse.
+108 Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+109 RS 220
 
 25
 
 824.0
 
 Travail d’intérêt général
+
+2 Est assimilée à une action la demande écrite en réparation d’un dommage adressée
+
+aux directions générales et aux directions d’arrondissement de l’entreprise des
+PTT110 et des CFF ainsi qu’au Conseil des EPF, lorsque ces instances ont qualité
+d’établissement d’affectation, et au Département fédéral des finances.
 
 Chapitre 8
 
@@ -1874,8 +1895,8 @@ tort, elle peut exiger de celui-ci une entrevue en présence d’un représentan
 2 Si les parties ne peuvent se mettre d’accord, la personne en service peut dénoncer
 
 l’établissement d’affectation à l’organe d’exécution. Celui-ci entend les parties sans
-délai et prend les mesures nécessaires.110
-Art. 63111
+délai et prend les mesures nécessaires.111
+Art. 63112
 
 Recours au Tribunal administratif fédéral
 
@@ -1889,9 +1910,8 @@ vertu de l’art. 42, dans la mesure où elles invoquent une violation de l’ar
 3 L’organe d’exécution peut faire recours contre les décisions rendues par des tiers
 
 mandatés en vertu de l’art. 79, al. 2.
-Art. 64112
-
-Art. 65113
+Art. 64113
+Art. 65114
 
 Procédure devant le Tribunal administratif fédéral
 
@@ -1901,21 +1921,17 @@ ne s’agisse pas d’un recours téméraire. Les parties ne reçoivent pas de d
 2 N’ont pas d’effet suspensif les recours contre les convocations portant sur des
 
 affectations à l’aide en cas de catastrophe et de situation d’urgence ou contre les
-décisions de transfert de la personne astreinte à l’aide en cas de catastrophe et de
-situation d’urgence (art. 7a et 23).
-3 L’organe d’exécution peut lever l’effet suspensif des recours contre les convoca-
-
-tions portant sur des affectations dans le cadre de programmes prioritaires.
-
 110
+111
 
+Actuellement: La Poste suisse.
 Nouvelle teneur de la phrase selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4843; FF 2001 5819).
-111 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avr. 2009
+112 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avr. 2009
 (RO 2009 1093; FF 2008 2379).
-112 Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 1er avr. 2009 (RO 2009 1093;
+113 Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 1er avr. 2009 (RO 2009 1093;
 FF 2008 2379).
-113 Nouvelle teneur selon le ch. I 13 de l’O de l’Ass. féd. du 20 déc. 2006 concernant
+114 Nouvelle teneur selon le ch. I 13 de l’O de l’Ass. féd. du 20 déc. 2006 concernant
 l’adaptation d’actes législatifs aux disp. de la L sur le TF et sur le TAF, avec effet au
 1er janv. 2007 (RO 2006 5599; FF 2006 7351).
 
@@ -1925,6 +1941,11 @@ l’adaptation d’actes législatifs aux disp. de la L sur le TF et sur le TAF,
 
 Service civil. LF
 
+décisions de transfert de la personne astreinte à l’aide en cas de catastrophe et de
+situation d’urgence (art. 7a et 23).
+3 L’organe d’exécution peut lever l’effet suspensif des recours contre les convoca-
+
+tions portant sur des affectations dans le cadre de programmes prioritaires.
 4 Au surplus, les voies de droit sont régies par les dispositions générales de la procé-
 
 dure fédérale.
@@ -1932,8 +1953,8 @@ Art. 66
 
 Délais de recours
 
-Le délai de recours devant le Tribunal administratif fédéral est de:114
-a.115 dix jours pour les recours contre les mesures disciplinaires, les convocations,
+Le délai de recours devant le Tribunal administratif fédéral est de:115
+a.116 dix jours pour les recours contre les mesures disciplinaires, les convocations,
 et les décisions d’interruption ou de prolongation des affectations;
 b.
 
@@ -1976,25 +1997,24 @@ Fixation de la sanction disciplinaire
 L’organe d’exécution fixe la sanction disciplinaire d’après la faute commise, en
 tenant compte des mobiles, des antécédents et de la situation personnelle de la personne astreinte, ainsi que de son comportement antérieur dans le cadre du service
 civil.
-Art. 70
 
-Prescription
-
-1 Les fautes disciplinaires et leurs sanctions se prescrivent par douze mois.
-2 L’interruption de la prescription est exclue.
-
-114
+115
 
 Nouvelle teneur selon le ch. 105 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-115 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+116 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 
 27
 
 824.0
+Art. 70
 
 Travail d’intérêt général
 
+Prescription
+
+1 Les fautes disciplinaires et leurs sanctions se prescrivent par douze mois.
+2 L’interruption de la prescription est exclue.
 3 Toutefois, la prescription de la poursuite est suspendue pendant une procédure
 
 judiciaire.
@@ -2004,41 +2024,40 @@ Procédure
 
 1 L’organe
 
-d’exécution ouvre une procédure disciplinaire d’office ou116 lorsque
+d’exécution ouvre une procédure disciplinaire d’office ou117 lorsque
 l’établissement d’affectation dénonce une violation des obligations de la personne
 astreinte. Il lui notifie par écrit l’ouverture de la procédure. Il peut ordonner
 l’interruption immédiate de l’affectation si les intérêts de l’établissement d’affectation ou les besoins de l’enquête l’exigent.
 2 L’organe d’exécution instruit la procédure dans les 60 jours et la clôt par une
-décision.117
+décision.118
 
 Section 2
 
-Dispositions pénales118
+Dispositions pénales119
 
 Art. 72
 
 Refus de servir
 
-1 Quiconque, dans le dessein de refuser le service civil, omet de se présenter pour
+1 Celui qui, dans le dessein de refuser le service civil, omet de se présenter pour
 
 accomplir une période de service à laquelle il a été convoqué, quitte son établissement d’affectation sans autorisation ou n’y retourne pas après une absence justifiée,
-est puni d’une peine privative de liberté de 18 mois au plus ou d’une peine pécuniaire.119
-
+sera puni d’une peine privative de liberté de 18 mois au plus ou d’une peine pécuniaire.120
 2 Celui qui refuse d’accomplir une période de service civil extraordinaire sera puni
 
-d’une peine privative de liberté ou d’une peine pécuniaire.120
-3 …121
+d’une peine privative de liberté ou d’une peine pécuniaire.121
+3 …122
 4 Sous réserve de l’art. 75, la personne fautive n’est pas punissable si, pour cause
 
 d’incapacité de travail, elle est libérée du service civil avant terme, et si cette incapacité de travail existait déjà au moment du refus de servir.
 
-116
 117
 118
-
 119
+
 120
 121
+122
 
 28
 
@@ -2046,8 +2065,8 @@ Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
+selon la clé de conversion de l’art. 333 al. 2 à 6 CP (RS 311.0), dans la teneur de la LF du
+13 déc. 2002 (RO 2006 3459).
 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
 Nouvelle teneur selon le ch. 2 de l’annexe à LF du 21 mars 2003, en vigueur depuis le
@@ -2066,14 +2085,14 @@ Insoumission
 1 Celui qui, sans avoir le dessein de refuser le service civil, omet de se présenter
 
 pour accomplir une période de service à laquelle il a été convoqué, quitte son établissement d’affectation sans autorisation ou n’y retourne pas après une absence
-justifiée, sera puni d’une peine pécuniaire de 180 jours-amende au plus.122
+justifiée, sera puni d’une peine pécuniaire de 180 jours-amende au plus.123
 2 Celui qui omet de se présenter à une période de service civil extraordinaire sera
 
-puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.123
+puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.124
 3 Dans les cas mineurs, la personne fautive sera punie disciplinairement.
 4 Si, par la suite, la personne fautive se présente spontanément pour accomplir son
 
-service civil, le juge pourra atténuer la peine.124
+service civil, le juge pourra atténuer la peine.125
 5 Sous réserve de l’art. 75, la personne fautive n’est pas punissable si, pour cause
 
 d’incapacité de travail, elle est libérée du service civil avant terme, et si cette incapacité de travail existait déjà au moment de l’insoumission.
@@ -2085,11 +2104,11 @@ Insoumission par négligence
 
 service à laquelle il a été convoqué, quitte son établissement d’affectation sans
 autorisation ou n’y retourne pas, ou pas à temps, après une absence justifiée, sera
-puni d’une amende.125
+puni d’une amende.126
 2 Si la personne omet par négligence de se présenter à une période de service civil
 
 extraordinaire, le juge pourra prononcer une peine pécuniaire de 90 jours-amende au
-plus.126
+plus.127
 3 Dans les cas mineurs, la personne fautive sera punie disciplinairement.
 4 Sous réserve de l’art. 75, la personne fautive n’est pas punissable si, pour cause
 
@@ -2101,13 +2120,13 @@ Inobservation d’une convocation au service civil
 1 Celui qui, sans s’être rendu coupable d’un refus de servir, d’une insoumission
 
 simple ou d’une insoumission par négligence, ne donne pas suite à une convocation
-au service civil, bien qu’il puisse se déplacer, sera puni d’une amende.127
-122
+au service civil, bien qu’il puisse se déplacer, sera puni d’une amende.128
 123
 124
 125
 126
 127
+128
 
 Nouvelle teneur selon le ch. 2 de l’annexe à LF du 21 mars 2003, en vigueur depuis le
 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
@@ -2130,7 +2149,7 @@ Travail d’intérêt général
 
 2 Dans les cas mineurs, la personne fautive sera punie disciplinairement.
 
-Art. 76128
+Art. 76129
 
 Manquement grave aux devoirs
 
@@ -2141,7 +2160,7 @@ puni d’une amende.
 
 service civil extraordinaire, le juge pourra prononcer une peine pécuniaire de
 90 jours-amende au plus.
-Art. 77129
+Art. 77130
 
 Infractions commises à l’étranger
 
@@ -2153,11 +2172,11 @@ Dispositions pénales complémentaires
 
 1 Le Conseil fédéral peut déclarer punissables de l’amende les infractions à des
 
-dispositions exécutoires de la présente loi.130
+dispositions exécutoires de la présente loi.131
 2 La poursuite pénale a lieu sur dénonciation de l’organe d’exécution; elle incombe
 
 aux cantons.
-Art. 78a131
+Art. 78a132
 
 Obligation de fournir des renseignements et droit de recours
 
@@ -2180,15 +2199,15 @@ Généralités
 
 d’exécution la compétence d’édicter, par voie d’ordonnance ou de règlement, des
 instructions générales de service pour l’exécution du service civil.
-128
+129
 
 Nouvelle teneur selon le ch. 2 de l’annexe à LF du 21 mars 2003, en vigueur depuis le
 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-129 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
+130 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015, en vigueur depuis le
 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-130 Nouvelle teneur selon le ch. 2 de l’annexe à LF du 21 mars 2003, en vigueur depuis le
+131 Nouvelle teneur selon le ch. 2 de l’annexe à LF du 21 mars 2003, en vigueur depuis le
 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-131 Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016
+132 Introduit par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016
 (RO 2016 1883; FF 2014 6493).
 
 30
@@ -2213,7 +2232,7 @@ Mise en place d’un système d’information
 pour l’accomplissement des tâches prescrites par la présente loi.
 1bis Il peut traiter des données sensibles concernant:
 
-a.132 …
+a.133 …
 b.
 
 l’aptitude au service militaire du requérant;
@@ -2230,30 +2249,30 @@ l’état de santé de la personne astreinte;
 e.
 
 les procédures disciplinaires ou pénales ouvertes en vertu de la présente
-loi.133
+loi.134
 
 1ter Il est habilité à utiliser systématiquement le numéro d’assuré AVS visé à
-l’art. 50c de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants134 pour accomplir les tâches qui lui incombent en vertu de la présente loi.135
+l’art. 50c de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants135 pour accomplir les tâches qui lui incombent en vertu de la présente loi.136
 1quater Il peut enregistrer des données concernant des condamnations, des enquêtes
 pénales en cours et des mesures entraînant une privation de liberté si elles sont
 nécessaires pour motiver une décision relative à l’exclusion du service civil ou à
 l’interdiction d’accomplir des périodes de service ou pour vérifier la réputation
-d’une personne astreinte en vue de certaines affectations.136
-2 Peuvent être raccordés en ligne au système d’information:137
+d’une personne astreinte en vue de certaines affectations.137
+2 Peuvent être raccordés en ligne au système d’information:138
 
-a.138 les services compétents du DDPS, pour la transmission de données dans le
+a.139 les services compétents du DDPS, pour la transmission de données dans le
 cadre du traitement des demandes d’admission et de l’extinction de
 l’obligation de servir dans l’armée;
 
-132
 133
-
 134
-135
 
+135
 136
 
 137
+
+138
 
 Abrogée par le ch. I de la LF du 3 oct. 2008, avec effet au 1er avr. 2009 (RO 2009 1093;
 FF 2008 2379).
@@ -2276,13 +2295,13 @@ Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
 
 Travail d’intérêt général
 
-b.139 …
-l’assurance militaire140, pour le traitement des événements assurés;
+b.140 …
+l’assurance militaire141, pour le traitement des événements assurés;
 
 c.
 
-d.141 les organes visés à l’art. 21 de la loi du 25 septembre 1952 sur les allocations
-pour perte de gain142, pour la détermination des ayants droit;
+d.142 les organes visés à l’art. 21 de la loi du 25 septembre 1952 sur les allocations
+pour perte de gain143, pour la détermination des ayants droit;
 e.
 
 les autorités chargées des questions concernant la taxe d’exemption;
@@ -2292,7 +2311,7 @@ f.
 les tiers auxquels ont été confiées des tâches d’exécution incombant à
 l’organe d’exécution, pour l’accomplissement de ces tâches.
 
-3 …143
+3 …144
 4 Le Conseil fédéral règle notamment:
 
 a.
@@ -2321,9 +2340,9 @@ la sécurité des données;
 
 g.
 
-la durée de conservation des données.144
+la durée de conservation des données.145
 
-Art. 80a145
+Art. 80a146
 
 Gestion des dossiers
 
@@ -2331,16 +2350,16 @@ Gestion des dossiers
 
 d’exécution traite les dossiers:
 
-138
 139
 140
-
 141
+
 142
 143
 144
-
 145
+
+146
 
 32
 
@@ -2387,7 +2406,7 @@ des établissements d’affectation reconnus.
 2 L’organe d’exécution peut traiter les données sensibles visées à l’art. 80, al. 1bis,
 
 qui sont contenues dans les dossiers.
-Art. 80b146
+Art. 80b147
 
 Communication de données personnelles
 
@@ -2399,7 +2418,7 @@ a.
 les établissements d’affectation, pour déterminer l’aptitude et pour convoquer les personnes astreintes au service civil ou les personnes astreintes à un
 travail d’intérêt public (personnes astreintes au travail);
 
-b.147 les établissements de formation, pour donner des cours de formation;
+b.148 les établissements de formation, pour donner des cours de formation;
 c.
 
 les médecins-conseil et le Service médico-militaire, pour déterminer la capacité de travail et l’aptitude au service militaire;
@@ -2407,21 +2426,21 @@ les médecins-conseil et le Service médico-militaire, pour déterminer la capac
 d.
 
 les autorités militaires concernées, pour contrôler l’accomplissement du service militaire conformément aux art. 7 à 27 de la loi fédérale du 3 février
-1995 sur l’armée et l’administration militaire148 et l’accomplissement de
+1995 sur l’armée et l’administration militaire149 et l’accomplissement de
 l’astreinte au travail pour refus de servir dans l’armée conformément à
-l’art. 81 du code pénal militaire du 13 juin 1927149;
+l’art. 81 du code pénal militaire du 13 juin 1927150;
 
 e.
 
 les autorités de la justice militaire, pour apprécier les infractions à l’obligation d’accomplir un service militaire;
 
-f.150 les autorités pénales, pour juger les infractions à la présente loi;
+f.151 les autorités pénales, pour juger les infractions à la présente loi;
 
-146
 147
 148
 149
 150
+151
 
 g.
 
@@ -2485,28 +2504,28 @@ Section 2
 
 …
 
-Art. 81 et 82151
-Art. 83152
-Art. 83a153
+Art. 81 et 82152
+Art. 83153
+Art. 83a154
 
 Section 2a
 
 …
 
-Art. 83b154
+Art. 83b155
 
-Section 2b155
+Section 2b156
 Disposition transitoire relative à la modification du 25 septembre 2015
 Art. 83c
 Les personnes astreintes au service civil qui ont déposé une demande d’admission
 avant l’entrée en vigueur de la modification du 25 septembre 2015 suivent le cours
 d’introduction prévu par l’ancien droit.
-151
 152
 153
 154
-
 155
+
+156
 
 34
 
@@ -2516,8 +2535,8 @@ Abrogé par le ch. I de la LF du 25 sept. 2015, avec effet au 1er juil. 2016 (RO
 FF 2014 6493).
 Abrogé par le ch. II 37 de la LF du 20 mars 2008 relative à la mise à jour formelle du
 droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-Introduite par le ch. I de la LF du 3 oct. 2008 (RO 2009 1093; FF 2008 2379). Abrogée
-par le ch. I de la LF du 25 sept. 2015, avec effet au 1er juil. 2016 (RO 2016 1883;
+Introduit par le ch. I de la LF du 3 oct. 2008 (RO 2009 1093; FF 2008 2379). Abrogé par
+le ch. I de la LF du 25 sept. 2015, avec effet au 1er juil. 2016 (RO 2016 1883;
 FF 2014 6493).
 Introduite par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil. 2016
 (RO 2016 1883; FF 2014 6493).
@@ -2525,6 +2544,37 @@ Introduite par le ch. I de la LF du 25 sept. 2015, en vigueur depuis le 1er juil
 824.0
 
 Service civil. LF
+
+Section 2c157
+Dispositions transitoires relatives à la modification du 18 mars 2016
+Art. 83d
+
+Adaptation de la durée du service civil ordinaire
+
+1 L’organe d’exécution réduit le nombre de jours de service civil qui n’ont pas
+
+encore été accomplis à l’entrée en vigueur de la modification du 18 mars 2016 en
+multipliant par 1,5 le nombre de jours de service militaire qui sont réduits en vertu
+de la révision de la législation militaire.
+2 Le nombre obtenu est arrondi à l’entier inférieur.
+
+Art. 83e
+
+Libération du service civil
+
+1 La libération ordinaire des personnes astreintes admises au service civil avant
+
+l’entrée en vigueur de la modification du 18 mars 2016 est régie par l’ancien droit.
+2 L’astreinte
+
+au service civil des personnes qui n’étaient pas incorporées dans
+l’armée, des militaires de la troupe et des sous-officiers prend fin au plus tard 12 ans
+après le début de l’année suivant l’entrée en force de la décision d’admission. Les
+conventions relatives à l’âge de libération conclues en vertu de l’art. 11, al. 2bis, sont
+réservées.
+3 Les personnes dont l’astreinte au service civil prend fin avec l’entrée en vigueur de
+la modification du 18 mars 2016 en vertu de l’al. 2 sont libérées même si elles n’ont
+pas accompli la totalité de leur service civil ordinaire.
 
 Section 3
 
@@ -2534,17 +2584,17 @@ Art. 84
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 1996156
-Art. 18, 42, 43, 79 et 80: 1er juin 1996157
-Annexe, ch. 9: 1er janvier 1997158
+Date de l’entrée en vigueur: 1er octobre 1996158
+Art. 18, 42, 43, 79 et 80: 1er juin 1996159
+Annexe, ch. 9: 1er janvier 1997160
 
-156
 157
-158
 
-ACF du 8 mai 1996
-ACF du 8 mai 1996
-ACF du 8 mai 1996
+Introduite par le ch. 8 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
+1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+158 ACF du 8 mai 1996
+159 ACF du 8 mai 1996
+160 ACF du 8 mai 1996
 
 35
 
@@ -2555,9 +2605,9 @@ Travail d’intérêt général
 Annexe
 
 Modification du droit en vigueur
-…159
+…161
 
-159
+161
 
 36
 
