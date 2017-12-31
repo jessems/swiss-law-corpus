@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "911.51"
 title: "Gesetz über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/911.51/versions/1142/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/911.51/versions/2325/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14071"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge
 
 (GIVU)
 
-vom 28.06.1979 (Stand 01.01.2013)
+vom 28.06.1979 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -66,18 +66,19 @@ als Gesetz:[^4]
 - d) das Kind sich dauernd im Ausland aufhält;
 - e)\* …
 - f) die Eltern zusammenwohnen;
-- g) die erforderlichen Auskünfte vorenthalten werden.
+- g)\* die erforderlichen Auskünfte vorenthalten werden;
+- h)\* wenn das Kind dauernd nicht bei den Eltern lebt und die nach dem Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni 1977[^7] zuständige Gemeinde für den Unterhalt des Kindes aufkommt.
 
 ###### Art. 4\* Höhe a) Grundsatz
 
-<sup>1</sup> Der Unterhaltsbeitrag wird bis zum Betrag der höchsten Waisenrente der eidgenössischen Alters- und Hinterlassenenversicherung[^7] bevorschusst:\*
+<sup>1</sup> Der Unterhaltsbeitrag wird bis zum Betrag der höchsten Waisenrente der eidgenössischen Alters- und Hinterlassenenversicherung[^8] bevorschusst:\*
 
 - a) wenn das anrechenbare Einkommen das Mindesteinkommen nicht übersteigt;
 - b) teilweise, wenn das anrechenbare Einkommen die Bevorschussungsgrenze nicht übersteigt.
 
 ###### Art. 4<sup>bis</sup>\* b) anrechenbares Einkommen
 
-<sup>1</sup> Anrechenbar ist das Einkommen des obhutsberechtigten Elternteils, des Konkubinatspartners, des Stiefelternteils und des eingetragenen Partners.[^8]
+<sup>1</sup> Anrechenbar ist das Einkommen des obhutsberechtigten Elternteils, des Konkubinatspartners, des Stiefelternteils und des eingetragenen Partners.[^9]
 
 <sup>2</sup> Als Einkommen werden angerechnet:
 
@@ -102,7 +103,7 @@ als Gesetz:[^4]
 <sup>1</sup> Das Mindesteinkommen entspricht:
 
 - a) beim alleinstehenden obhutsberechtigten Elternteil dem doppelten Betrag des für Alleinstehende massgebenden allgemeinen Lebensbedarfs für ordentliche Ergänzungsleistungen, erhöht um einen Zwanzigstel;
-- b) beim verheirateten, in einer eingetragenen Partnerschaft[^9] oder im Konkubinat lebenden obhutsberechtigten Elternteil dem doppelten Betrag des für Ehepaare und für eingetragene Partner massgebenden allgemeinen Lebensbedarfs für ordentliche Ergänzungsleistungen, erhöht um einen Zwanzigstel.
+- b) beim verheirateten, in einer eingetragenen Partnerschaft[^10] oder im Konkubinat lebenden obhutsberechtigten Elternteil dem doppelten Betrag des für Ehepaare und für eingetragene Partner massgebenden allgemeinen Lebensbedarfs für ordentliche Ergänzungsleistungen, erhöht um einen Zwanzigstel.
 
 <sup>2</sup> Leben Kinder, für die eine Unterhaltspflicht der Eltern besteht, mit dem obhutsberechtigten Elternteil im gleichen Haushalt, wird das Mindesteinkommen erhöht für das erste Kind um einen Viertel, für das zweite Kind um einen Fünftel und für jedes weitere Kind um einen Sechstel des doppelten Betrags des für Alleinstehende massgebenden allgemeinen Lebensbedarfs für ordentliche Ergänzungsleistungen, erhöht um einen Zwanzigstel.
 
@@ -118,7 +119,7 @@ als Gesetz:[^4]
 
 ###### Art. 5 Zuständigkeit
 
-<sup>1</sup> Die Vorschusspflicht obliegt der politischen Gemeinde am zivilrechtlichen Wohnsitz[^10] des Kindes.
+<sup>1</sup> Die Vorschusspflicht obliegt der politischen Gemeinde am zivilrechtlichen Wohnsitz[^11] des Kindes.
 
 <sup>2</sup> Sie kann die Durchführung der Bevorschussung einer öffentlichen oder privaten sozialen Beratungsstelle übertragen. Bei Anständen entscheidet die zuständige Gemeindebehörde durch Verfügung.
 
@@ -138,13 +139,13 @@ als Gesetz:[^4]
 
 # (3.) III. Schlussbestimmungen
 
-###### Art. 8 [^11]
+###### Art. 8 [^12]
 
-###### Art. 9 [^12]
+###### Art. 9 [^13]
 
 ###### Art. 10 Vollzugsvorschriften
 
-<sup>1</sup> Der Regierungsrat erlässt durch Verordnung Vorschriften über das Verfahren.[^13]
+<sup>1</sup> Der Regierungsrat erlässt durch Verordnung Vorschriften über das Verfahren.[^14]
 
 ###### Art. 11 Gegenrechtsvereinbarungen
 
@@ -168,6 +169,8 @@ nGS 34–118
 | Art. 2, Abs. 3 | geändert | 47–149 | 24.04.2012 | *keine Angabe* |
 | Art. 3, Abs. 1, c) | aufgehoben | 26–25 | 10.01.1991 | *keine Angabe* |
 | Art. 3, Abs. 1, e) | aufgehoben | 26–25 | 10.01.1991 | *keine Angabe* |
+| Art. 3, Abs. 1, g) | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 3, Abs. 1, h) | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 4 | geändert | 26–25 | 10.01.1991 | *keine Angabe* |
 | Art. 4, Abs. 1 | geändert | 34–117 | 11.11.1999 | *keine Angabe* |
 | Art. 4<sup>bis</sup> | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
@@ -197,6 +200,8 @@ nGS 34–118
 | 23.01.2007 | *keine Angabe* | Art. 4<sup>bis</sup> | geändert | 42–55 |
 | 23.01.2007 | *keine Angabe* | Art. 4<sup>ter</sup> | geändert | 42–55 |
 | 24.04.2012 | *keine Angabe* | Art. 2, Abs. 3 | geändert | 47–149 |
+| 25.04.2017 | 01.01.2018 | Art. 3, Abs. 1, g) | geändert | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 3, Abs. 1, h) | eingefügt | 2017-064 |
 
 [^1]: ABl 1978, 1135.
 [^2]: Fassung gemäss Änderung des Schweizerischen Zivilgesetzbuches vom 26. Juni 1998, in Kraft ab 1. Januar 2000 (AS 1999, 1118 ff.).
@@ -204,10 +209,11 @@ nGS 34–118
 [^4]: Abgekürzt GIVU. Vom Grossen Rat erlassen am 9. Mai 1979; nach unbenützter Referendumsfrist rechtsgültig geworden am 28. Juni 1979; in Vollzug ab 1. Januar 1980.
 [^5]: Art. 23 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
 [^6]: Art. 293 Abs. 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-[^7]: Art. 25 und 37 Abs. 1 des BG über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946, SR 831.10.
-[^8]: Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni 2004, SR 211.231.
+[^7]: SR 851.1.
+[^8]: Art. 25 und 37 Abs. 1 des BG über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946, SR 831.10.
 [^9]: Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni 2004, SR 211.231.
-[^10]: Art. 23 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-[^11]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^10]: Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni 2004, SR 211.231.
+[^11]: Art. 23 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
 [^12]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^13]: VV zum GIVU, sGS 911.511.
+[^13]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^14]: VV zum GIVU, sGS 911.511.
