@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "170"
 title: "Gesetz über die Korporationen"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/56589/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/56591/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10679"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 170
 Gesetz
 über die Korporationen
-vom 9. Dezember 2013 (Stand 1. Juli 2014)
+vom 9. Dezember 2013 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 25. Juni 2013 1,
@@ -884,7 +884,7 @@ Rechnungsmodells (HRM).
 
 Sie können den Voranschlag auch als eine zusammengefasste Form des HRM, ergänzt
 mit den Konti der Kostenrechnung (Modell Kore) oder als Globalbudget für die ganze
-Verwaltung oder Teile davon nach den Grundsätzen der WOV vorlegen. Die entsprechenden Vorschriften des Gemeindegesetzes sind sinngemäss anwendbar.
+Verwaltung oder Teile davon nach den Grundsätzen der WOV vorlegen. *
 4
 
 Die zuständige kantonale Aufsichtsbehörde erlässt Weisungen über die Darstellung.
@@ -1454,18 +1454,23 @@ Nr. 170
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 49 Abs. 3
 
 Beschlussdatum
 09.12.2013
+20.06.2016
 
 Inkrafttreten
 01.07.2014
+01.01.2018
 
 Änderung
 Erstfassung
+geändert
 
 Fundstelle G
 K 2013 3767 | G 2014 53
+2016 173
 
 26
 
@@ -1474,15 +1479,20 @@ Nr. 170
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 09.12.2013
+20.06.2016
 
 Inkrafttreten
 01.07.2014
+01.01.2018
 
 Element
 Erlass
+§ 49 Abs. 3
 
 Änderung
 Erstfassung
+geändert
 
 Fundstelle G
 K 2013 3767 | G 2014 53
+2016 173
