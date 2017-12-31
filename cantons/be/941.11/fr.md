@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "941.11"
 title: "Verordnung über das Mass- und Gewichtswesen"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/99503/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/99505/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19463"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les poids et mesures (OPM)
-du 16.08.2000 (état au 01.01.2017)
+du 16.08.2000 (état au 01.01.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 12, 16, alinéa 1, 17 et 24, alinéa 1 de la loi fédérale du 17 juin
@@ -141,10 +141,11 @@ La présente ordonnance entre en vigueur le 1er janvier 2001.
 A1 Annexe 1: Office de vérification BE+2 (à l'art. 3, lit. b) *
 Art. A1-1 * Office de vérification BE+2
 1
-Allmendingen, Arni (BE), Belp, Biglen, Bowil, Brenzikofen, Eggiwil, Freimettigen, Gelterfingen, Gerzensee, Grosshöchstetten, Guggisberg, Häutligen, Herbligen, Jaberg, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Kirchenthurnen, Konolfingen, Landiswil, Langnau im Emmental, Lauperswil, Linden, Lohnstorf,
-Mirchel, Mühledorf (BE), Mühlethurnen, Münsingen, Niederhünigen, Niedermuhlern, Noflen, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Riggisberg, Röthenbach im Emmental, Rubigen, Rüderswil, Rüeggisberg, Rümligen,
-Rüschegg, Schangnau, Schlosswil, Schwarzenburg, Signau, Toffen, Trub,
-Trubschachen, Wald (BE), Walkringen, Wichtrach, Worb, Zäziwil. *
+Allmendingen, Arni (BE), Belp, Biglen, Bowil, Brenzikofen, Eggiwil, Freimettigen, Gerzensee, Grosshöchstetten, Guggisberg, Häutligen, Herbligen, Jaberg,
+Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Kirchenthurnen, Konolfingen, Landiswil, Langnau im Emmental, Lauperswil, Linden, Lohnstorf, Mirchel, Mühlethurnen, Münsingen, Niederhünigen, Niedermuhlern, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Riggisberg, Röthenbach im Emmental, Rubigen,
+Rüderswil, Rüeggisberg, Rümligen, Rüschegg, Schangnau, Schwarzenburg,
+Signau, Toffen, Trub, Trubschachen, Wald (BE), Walkringen, Wichtrach, Worb,
+Zäziwil. *
 
 A2 Annexe 2: Office de vérification BE+3 (à l'art. 3, lit. c) *
 Art. A2-1 * Office de vérification BE+3
@@ -216,6 +217,7 @@ Décision
 21.10.2015
 28.10.2015
 16.11.2016
+22.11.2017
 
 Entrée en vigueur
 01.01.2001
@@ -256,6 +258,7 @@ Entrée en vigueur
 01.01.2016
 01.01.2016
 01.01.2017
+01.01.2018
 
 Elément
 
@@ -301,6 +304,7 @@ Art. 6 al. 1
 Art. 7
 Art. A3-1 al. 1
 Art. A1-1 al. 1
+Art. A1-1 al. 1
 
 première version
 modifié
@@ -338,6 +342,7 @@ modifié
 titre modifié
 modifié
 abrogé
+modifié
 modifié
 modifié
 
@@ -379,6 +384,7 @@ modifié
 15-84
 15-89
 16-082
+17-063
 
 941.11
 
@@ -416,6 +422,7 @@ Art. 9 al. 1
 Titre A1
 Titre A1
 Art. A1-1
+Art. A1-1 al. 1
 Art. A1-1 al. 1
 Art. A1-1 al. 1
 Art. A1-1 al. 1
@@ -459,6 +466,7 @@ Art. A3-1 al. 1
 07.11.2012
 06.11.2013
 16.11.2016
+22.11.2017
 16.09.2009
 16.09.2009
 16.09.2009
@@ -499,6 +507,7 @@ Entrée en vigueur
 01.01.2013
 01.01.2014
 01.01.2017
+01.01.2018
 01.01.2010
 01.01.2010
 01.01.2010
@@ -542,6 +551,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 introduit
 introduit
@@ -581,6 +591,7 @@ modifié
 12-104
 13-98
 16-082
+17-063
 09-106
 09-106
 09-106
