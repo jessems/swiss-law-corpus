@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "539c"
 title: "Statut der Universität Luzern"
 lang: "de"
-version: "2017-03-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/539c/versions/3022/show_as_json"
+version: "2018-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/539c/versions/3194/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9909"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Statut<br>der Universität Luzern
 
-vom 12.12.2001 (Stand 01.03.2017)
+vom 12.12.2001 (Stand 01.01.2018)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -372,11 +372,11 @@ Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prore
 
 ###### § 25 Gleichstellungskommission
 
-<sup>1</sup> Die Gleichstellungskommission unterstützt die Universitätsorgane in ihren Bestrebungen zur Beseitigung von Diskriminierungen sowie zur Verwirklichung der Gleichstellung der Geschlechter und der Gleichstellung der Menschen mit Behinderung. Sie arbeitet zu diesem Zweck mit den zuständigen Instanzen der Universität Luzern und den Fakultäten, Seminaren, Instituten und weiteren Organisationseinheiten zusammen. Sie erhält dazu die notwendigen Informationen. \*
+<sup>1</sup> Die Gleichstellungskommission begleitet und fördert die nachhaltige Verankerung der Chancengleichheit als Querschnittaufgabe im Sinne der Qualitätsentwicklung in allen Aufgabenbereichen der Universität. \*
 
-<sup>2</sup> Die Gleichstellungskommission besteht aus mindestens sechs Mitgliedern, wobei die Fakultäten, das wissenschaftliche Personal, die Studierenden und das übrige Universitätspersonal mit je einer Person vertreten sind sowie die oder der Gleichstellungsbeauftragte und die Generalsekretärin oder der Generalsekretär Einsitz nehmen. Es ist auf eine ausgewogene Vertretung der Geschlechter zu achten. Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. \*
+<sup>2</sup> Die Gleichstellungskommission besteht aus mindestens sieben Mitgliedern, wobei die Fakultäten, das wissenschaftliche Personal, die Studierenden und das übrige Universitätspersonal mit je einer Person vertreten sind sowie die oder der Gleichstellungsbeauftragte, die Generalsekretärin oder der Generalsekretär und die Leiterin oder der Leiter des Personaldienstes Einsitz nehmen. Weitere Personen können auf Antrag der Rektorin oder des Rektors zur Wahl vorgeschlagen werden. Es ist auf eine ausgewogene Vertretung der Geschlechter zu achten. Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. \*
 
-<sup>3</sup> Der Senat wählt die Mitglieder der Gleichstellungskommission auf Vorschlag der Fakultäten und der einzelnen Gruppierungen auf eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich.
+<sup>3</sup> Der Senat wählt die Mitglieder der Gleichstellungskommission auf Vorschlag der Fakultäten, der einzelnen Gruppierungen und der Rektorin oder des Rektors auf eine Amtsdauer von zwei Jahren. Eine Wiederwahl ist möglich; die gesamte Amtszeit eines Mitglieds der Gleichstellungskommission darf die Dauer von acht Jahren nicht überschreiten. Für die Mitglieder von Amtes wegen gemäss Absatz 2 gilt keine Amtszeitbeschränkung. \*
 
 ## 2.3a Ombudsstelle \*
 
@@ -749,7 +749,10 @@ G 2002 65
 | § 24 Abs. 2 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 24 Abs. 2 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
 | § 25 Abs. 1 | 22.02.2013 | 30.11.2014 | geändert | G 2014 403 |
+| § 25 Abs. 1 | 15.12.2017 | 01.01.2018 | geändert | G 2017-120 |
 | § 25 Abs. 2 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
+| § 25 Abs. 2 | 15.12.2017 | 01.01.2018 | geändert | G 2017-120 |
+| § 25 Abs. 3 | 15.12.2017 | 01.01.2018 | geändert | G 2017-120 |
 | Titel 2.3a | 22.02.2013 | 01.08.2013 | eingefügt | G 2013 196 |
 | § 25a | 22.02.2013 | 01.08.2013 | eingefügt | G 2013 196 |
 | Titel 2.4 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
@@ -850,6 +853,9 @@ G 2002 65
 | 18.01.2017 | 01.03.2017 | § 26 | Titel geändert | G 2017-015 |
 | 18.01.2017 | 01.03.2017 | § 26 Abs. 1 | geändert | G 2017-015 |
 | 18.01.2017 | 01.03.2017 | § 26 Abs. 2 | geändert | G 2017-015 |
+| 15.12.2017 | 01.01.2018 | § 25 Abs. 1 | geändert | G 2017-120 |
+| 15.12.2017 | 01.01.2018 | § 25 Abs. 2 | geändert | G 2017-120 |
+| 15.12.2017 | 01.01.2018 | § 25 Abs. 3 | geändert | G 2017-120 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 539
