@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1964/99_95_95"
 title: "Bundesgesetz vom 4. Oktober 1963 über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe (Rohrleitungsgesetz, RLG)"
 short: "RLG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/99_95_95/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1964-99_95_95-20070101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/99_95_95/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1964-99_95_95-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ flüssiger oder gasförmiger Brenn- oder Treibstoffe
 746.1
 
 (Rohrleitungsgesetz, RLG1)
-vom 4. Oktober 1963 (Stand am 13. Juni 2006)
+vom 4. Oktober 1963 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 23, 24quater, 26bis, 64 und 64bis der Bundesverfassung2,3
@@ -25,9 +25,8 @@ nach Einsicht in eine Botschaft des Bundesrates vom 28. September 19624,
 beschliesst:
 
 I. Allgemeine Bestimmungen
-...5
 Art. 1
-Geltungsbereich6 1 Dieses Gesetz findet Anwendung auf Rohrleitungen zur Beförderung
+Geltungsbereich5 1 Dieses Gesetz findet Anwendung auf Rohrleitungen zur Beförderung
 
 von Erdöl, Erdgas oder anderen vom Bundesrat bezeichneten flüssigen
 oder gasförmigen Brenn- oder Treibstoffen sowie auf die dem Betrieb
@@ -44,26 +43,26 @@ b.
 Rohrleitungen, welche die Landesgrenze kreuzen, ausgenommen jedoch Verteilleitungen von Stadtgas im engeren Wirtschaftsgebiet des Gasversorgungsunternehmens, sofern sie
 nicht unter Buchstabe a fallen.
 
+3 Der besonderen Ordnung von Abschnitt IV unterstehen Rohrleitun-
+
+gen, bei denen die Voraussetzungen von Absatz 2 nicht zutreffen.
+
 AS 1964 99
 1
 Abkürzung eingefügt durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination
 und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000
-(AS 1999 3071 3124; BBl 1998 2591).
+(AS 1999 3071; BBl 1998 2591).
 2
 [BS 1 3; AS 1961 476, 1976 711]. Den genannten Bestimmungen entsprechen heute die
 Art. 81, 91, 122 und 123 der BV vom 18. April 1999 (SR 101).
 3
 Fassung gemäss Anhang Ziff. 21 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
-seit 1. Jan. 2001 (SR 272).
+seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 4
 BBl 1962 II 791
 5
-Gliederungstitel aufgehoben durch Ziff. I 11 des BG vom 18. Juni 1999 über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 1999 3071;
-BBl 1998 2591).
-6
 Eingefügt durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 
 1
@@ -72,18 +71,14 @@ BBl 1998 2591).
 
 Rohrleitungsanlagen
 
-3 Der besonderen Ordnung von Abschnitt IV unterstehen Rohrleitun-
-
-gen, bei denen die Voraussetzungen von Absatz 2 nicht zutreffen.
 4 Der Bundesrat kann Rohrleitungen von geringer Länge, namentlich
 
 Rohrleitungen, die Bestandteil einer Einrichtung zur Lagerung, zum
 Umschlag, zur Aufbereitung oder zur Verwertung von Brenn- oder
 Treibstoffen bilden, vom Gesetz ausnehmen.
-5 ...7
+5 …6
 
-...8
-Art. 29
+Art. 27
 1. Plangenehmigung
 
 1 Rohrleitungsanlagen nach Artikel 1 Absatz 2 dürfen nur mit einer
@@ -91,7 +86,7 @@ Art. 29
 Plangenehmigung der Aufsichtsbehörde erstellt oder geändert werden.
 2 Das Plangenehmigungsverfahren richtet sich nach diesem Gesetz und
 
-subsidiär nach dem Bundesgesetz vom 20. Juni 193010 über die Enteignung (EntG).
+subsidiär nach dem Bundesgesetz vom 20. Juni 19308 über die Enteignung (EntG).
 3 Mit der Plangenehmigung werden sämtliche nach Bundesrecht erfor-
 
 derlichen Bewilligungen erteilt.
@@ -102,45 +97,22 @@ Rohrleitungsanlage (Unternehmung) in der Erfüllung ihrer Aufgaben
 nicht unverhältnismässig einschränkt.
 Art. 3
 2. Voraussetzungen
-a. allgemeine11
+a. allgemeine9
 
+6
 7
-8
 
+8
 9
 
 10
-11
-
-12
 
 2
 
 1 Die Plangenehmigung ist zu verweigern oder, wenn eine mildere
 
 Massnahme ausreicht, nur unter einschränkenden Bedingungen oder
-Auflagen zu erteilen:12
-
-Aufgehoben durch Anhang Ziff. 78 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-Gliederungstitel aufgehoben durch Ziff. I 11 des BG vom 18. Juni 1999 über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 1999 3071;
-BBl 1998 2591).
-Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-SR 711
-Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-
-746.1
-
-Bundesgesetz
-
+Auflagen zu erteilen:10
 a.
 
 wenn Bau oder Betrieb der Anlage Personen, Sachen oder
@@ -153,6 +125,23 @@ wenn ein bestehendes öffentliches Werk gestört oder die Ausführung eines gepl
 wesentlich erschwert wird und überwiegende öffentliche Interessen die Rücksichtnahme auf das bestehende oder geplante
 Werk gebieten,
 
+Aufgehoben durch Anhang Ziff. 78 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+SR 711
+Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+
+746.1
+
+Rohrleitungsgesetz
+
 c.
 
 wenn von den Kantonen geltend gemachte wesentliche öffentliche Interessen an der Schaffung oder Wahrung von Siedlungsräumen oder Industriezonen es erfordern,
@@ -161,7 +150,7 @@ d.
 
 wenn die Sicherheit des Landes, die Behauptung der Unabhängigkeit oder Neutralität der Schweiz es verlangen, oder um eine dem Gesamtinteresse des Landes widersprechende wirtschaftliche Abhängigkeit zu vermeiden,
 
-e.13 wenn die ersuchende Unternehmung die Anforderungen nach
+e.11 wenn die ersuchende Unternehmung die Anforderungen nach
 Artikel 4 nicht erfüllt, oder
 f.
 
@@ -170,10 +159,22 @@ erfordern.
 
 2 Aus anderen als den in Absatz 1 genannten Gründen darf die Plan-
 
-genehmigung weder verweigert noch mit einschränkenden Bedingungen oder Auflagen versehen werden.14
-Art. 415
+genehmigung weder verweigert noch mit einschränkenden Bedingungen oder Auflagen versehen werden.12
+Art. 413
 b. ausländische
 Unternehmung
+
+Eine ausländische Unternehmung muss eine in der Schweiz ansässige
+Geschäftsführung und Betriebsleitung sowie eine Betriebsorganisation
+haben, welche die Einhaltung des schweizerischen Rechts gewährleistet.
+Art. 5–914
+Art. 1015
+
+3. Enteignungsrecht
+
+11
+
+12
 
 13
 
@@ -181,18 +182,23 @@ Unternehmung
 
 15
 
-Eine ausländische Unternehmung muss eine in der Schweiz ansässige
-Geschäftsführung und Betriebsleitung sowie eine Betriebsorganisation
-haben, welche die Einhaltung des schweizerischen Rechts gewährleistet.
+Der Unternehmung, die um eine Plangenehmigung ersucht, steht das
+Enteignungsrecht zu.
 
 Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Aufgehoben durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination
+und Vereinfachung von Entscheidverfahren, mit Wirkung seit (AS 1999 3071;
+BBl 1998 2591).
+Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 
 3
@@ -201,69 +207,23 @@ BBl 1998 2591).
 
 Rohrleitungsanlagen
 
-Art. 5–916
-
-...17
-Art. 1018
-3. Enteignungsrecht
-
-Der Unternehmung, die um eine Plangenehmigung ersucht, steht das
-Enteignungsrecht zu.
 Art. 11
-
 4. Anspruch
 auf Kreuzung
-von Verkehrswegen19
+von Verkehrswegen16
 
 1 Die Unternehmung hat gegen angemessene Entschädigung Anspruch
 
 auf Kreuzung von Verkehrswegen, sofern nach der Erstellung der
 Kreuzung der unbehinderte Betrieb des Verkehrswegs durch die nötigen Sicherheitsvorkehren gewährleistet bleibt und ein geplanter Ausbau des Verkehrswegs nicht beeinträchtigt wird. Während des Baus
 der Kreuzung darf der Verkehr nur so weit eingeschränkt werden, als
-dies für die Bauarbeiten erforderlich ist.20
+dies für die Bauarbeiten erforderlich ist.17
 2 Im Falle von Streitigkeiten über das Vorliegen der Voraussetzungen
 
-nach Absatz 1 und über die Höhe der Entschädigung findet das EntG21
+nach Absatz 1 und über die Höhe der Entschädigung findet das EntG18
 Anwendung.
-Art. 1222
-
-16
-17
-
-18
-
-19
-
-20
-
-21
-22
-
-4
-
-Aufgehoben durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591).
-Gliederungstitel aufgehoben durch Ziff. I 11 des BG vom 18. Juni 1999 über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 1999 3071;
-BBl 1998 2591).
-Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-SR 711
-Aufgehoben durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591).
-
-746.1
-
-Bundesgesetz
-
-Art. 1323
+Art. 1219
+Art. 1320
 5. Transportpflicht
 
 1 Die Unternehmung ist verpflichtet, vertraglich Transporte für Dritte
@@ -277,7 +237,41 @@ zu übernehmen, wenn sie technisch möglich und wirtschaftlich zumutbar sind, un
 
 zivilrechtliche Ansprüche aus dem Vertrag entscheiden die
 Zivilgerichte.
-Art. 14–1524
+Art. 14–1521
+
+16
+
+17
+
+18
+19
+
+20
+
+21
+
+4
+
+Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+SR 711
+Aufgehoben durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Aufgehoben durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+
+Rohrleitungsgesetz
+
+746.1
 
 II. Aufsicht, Bau und Betrieb
 1. Aufsicht
@@ -291,44 +285,17 @@ Art. 16
 
 Kommunikation (Departement) kann diese Aufsicht ausdehnen auf
 den Bau, den Unterhalt und den Betrieb anderer Rohrleitungsanlagen,
-sofern diese dem Bund oder einer Bundesanstalt gehören.25
-Art. 1726
+sofern diese dem Bund oder einer Bundesanstalt gehören.22
+Art. 1723
 2. Zuständigkeit
 
 1 Aufsichtsbehörde ist das Bundesamt. Es kann für die Ausübung der
 
 Aufsicht die Kantone und private Fachverbände zuziehen.
-2
+2 Zur Begutachtung von Fragen der Sicherheit der Rohrleitungsanlagen
 
-Zur Begutachtung von Fragen der Sicherheit der Rohrleitungsanlagen
 setzt das Departement eine Kommission ein.
-
-23
-
-24
-25
-
-26
-
-Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Aufgehoben durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591).
-Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-
-5
-
-746.1
-
-Rohrleitungsanlagen
-
-Art. 1827
+Art. 1824
 3. Inhalt
 
 Das Bundesamt ordnet die zum Schutz von Personen, Sachen und
@@ -345,17 +312,40 @@ gewähren, und es sind ihnen alle gewünschten Auskünfte zu erteilen.
 2 Das zur Durchführung von Kontrollen erforderliche Personal und
 
 Material ist ihnen kostenlos zur Verfügung zu stellen.
+
+22
+
+23
+
+24
+
+Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+
+5
+
+746.1
+
+Rohrleitungsanlagen
+
 Art. 20
 5. Geschäftsbericht,
 statistische
 Angaben
 
-Die Rohrleitungsunternehmungen haben dem Bundesamt28 alljährlich
+Die Rohrleitungsunternehmungen haben dem Bundesamt25 alljährlich
 den Geschäftsbericht mit Jahresrechnung und Bilanz zu übermitteln
 und ihr die nötigen statistischen Angaben zur Verfügung zu stellen.
 
 2. Bau
-Art. 2129
+Art. 2126
 1. Ordentliches
 Plangenehmigungsverfahren
 a. Einleitung
@@ -363,7 +353,7 @@ a. Einleitung
 Das Plangenehmigungsgesuch ist mit den erforderlichen Unterlagen
 beim Bundesamt einzureichen. Dieses prüft die Unterlagen auf ihre
 Vollständigkeit und verlangt allenfalls Ergänzungen.
-Art. 21a30
+Art. 21a27
 
 b. Aussteckung
 
@@ -374,34 +364,7 @@ kenntlich machen.
 2 Einwände gegen die Aussteckung sind sofort, jedenfalls aber vor
 
 Ablauf der Auflagefrist beim Bundesamt vorzubringen.
-27
-
-28
-
-29
-
-30
-
-6
-
-Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Ausdruck gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591). Diese Änd. ist im ganzen Erlass berücksichtigt.
-Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Eingefügt durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-
-746.1
-
-Bundesgesetz
-
-Art. 21b31
+Art. 21b28
 c. Anhörung,
 Publikation
 und Auflage
@@ -416,20 +379,51 @@ ist in den amtlichen Publikationsorganen der betroffenen Kantone und Gemeinden z
 
 3 Die öffentliche Auflage hat den Enteignungsbann nach den Artikeln
 
-42–44 EntG32 zur Folge.
-Art. 2233
+42–44 EntG29 zur Folge.
+
+25
+
+26
+
+27
+
+28
+
+29
+
+6
+
+Ausdruck gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Eingefügt durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Eingefügt durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+SR 711
+
+Rohrleitungsgesetz
+
+746.1
+
+Art. 2230
 d. Persönliche
 Anzeige
 
-Spätestens mit der öffentlichen Auflage des Gesuchs muss die Unternehmung den Entschädigungsberechtigten nach Artikel 31 EntG34 eine
+Spätestens mit der öffentlichen Auflage des Gesuchs muss die Unternehmung den Entschädigungsberechtigten nach Artikel 31 EntG31 eine
 persönliche Anzeige über die zu enteignenden Rechte zustellen.
-Art. 22a35
 
 e. Einsprache
 
 1 Wer nach den Vorschriften des Bundesgesetzes vom 20. Dezember
 
-196836 über das Verwaltungsverfahren oder des EntG37 Partei ist, kann
+Art. 22a32
+196833 über das Verwaltungsverfahren oder des EntG34 Partei ist, kann
 während der Auflagefrist beim Bundesamt Einsprache erheben. Wer
 keine Einsprache erhebt, ist vom weiteren Verfahren ausgeschlossen.
 2 Innerhalb
@@ -440,44 +434,13 @@ Artikeln 39–41 EntG sind beim Bundesamt einzureichen.
 
 3 Die betroffenen Gemeinden wahren ihre Interessen mit Einsprache.
 
-31
-
-32
-33
-
-34
-35
-
-36
-37
-
-Eingefügt durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-SR 711
-Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-SR 711
-Eingefügt durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-SR 172.021
-SR 711
-
-7
-
-746.1
-
-Rohrleitungsanlagen
-
-Art. 22b38
+Art. 22b35
 f. Bereinigung
 in der Bundesverwaltung
 
 Das Bereinigungsverfahren in der Bundesverwaltung richtet sich nach
 Artikel 62b des Regierungs- und Verwaltungsorganisationsgesetzes
-vom 21. März 199739.
+vom 21. März 199736.
 
 2. Plangenehmigung;
 Geltungsdauer;
@@ -485,15 +448,52 @@ Beschwerde
 
 1 Mit der Plangenehmigung entscheidet das Bundesamt gleichzeitig
 
-Art. 2340
+Art. 2337
+
+30
+
+31
+32
+
+33
+34
+35
+
+36
+37
+
 auch über die enteignungsrechtlichen Einsprachen.
+
+Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+SR 711
+Eingefügt durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+SR 172.021
+SR 711
+Eingefügt durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+SR 172.010
+Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+
+7
+
+746.1
+
+Rohrleitungsanlagen
+
 2 Die Plangenehmigung erlischt, wenn ein Jahr nach ihrer rechtskräfti-
 
 gen Erteilung mit der Ausführung des Bauvorhabens nicht begonnen
 worden ist. Das Bundesamt kann die Geltungsdauer der Plangenehmigung aus wichtigen Gründen angemessen verlängern.
-3 ...41
+3 …38
 
-Art. 2442
+Art. 2439
 3. Vereinfachtes
 Plangenehmigungsverfahren
 
@@ -521,52 +521,45 @@ werden im vereinfachten Verfahren genehmigt.
 
 nicht publiziert und nicht öffentlich aufgelegt. Das Bundesamt unterbreitet die Planvorlage den Betroffenen, soweit sie nicht vorher schriftlich ihre Einwilligung gegeben haben; deren Einsprachefrist beträgt
 30 Tage. Das Bundesamt kann bei Kantonen und Gemeinden Stellungnahmen einholen. Es setzt dafür eine angemessene Frist.
-38
-
-39
-40
-
-41
-42
-
-8
-
-Eingefügt durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-SR 172.010
-Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Aufgehoben durch Anhang Ziff. 78 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-
-746.1
-
-Bundesgesetz
-
 4 Im Übrigen gelten die Bestimmungen für das ordentliche Verfahren.
 
 Im Zweifelsfall wird dieses durchgeführt.
 Art. 25
-4. Baubeginn43
+4. Baubeginn40
+
+38
+39
+
+40
+
+8
 
 Vor der rechtskräftigen Genehmigung der Pläne darf mit dem Bau
 nicht begonnen werden.
 
+Aufgehoben durch Anhang Ziff. 78 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+
+746.1
+
+Rohrleitungsgesetz
+
+Art. 2641
 5. Schätzungsverfahren;
 vorzeitige
 Besitzeinweisung
 
 1 Nach
 
-Art. 2644
 Abschluss des Plangenehmigungsverfahrens wird, soweit
 erforderlich, das Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen
-des EntG45 durchgeführt. Es werden nur angemeldete Forderungen
+des EntG42 durchgeführt. Es werden nur angemeldete Forderungen
 behandelt.
 2 Das Bundesamt übermittelt dem Präsidenten der Schätzungskommis-
 
@@ -579,48 +572,18 @@ die vorzeitige Besitzeinweisung bedeutende Nachteile entstünden. Im
 Art. 27
 6. Schutzmassnahmen
 während des
-Baues46
+Baues43
 
-1 Die Unternehmung47 trifft diejenigen Massnahmen, die zur Sicher-
+1 Die Unternehmung44 trifft diejenigen Massnahmen, die zur Sicher-
 
 heit des Baues und zur Vermeidung von Gefahren für Personen, Sachen und wichtige Rechtsgüter sowie von unzumutbaren Belästigungen der Anwohner notwendig sind.
 2 Werden durch die Bauarbeiten öffentliche Einrichtungen wie Ver-
 
 kehrswege, Leitungen oder andere Anlagen betroffen, so hat die Unternehmung nach Massgabe des öffentlichen Interesses deren Fortbenutzung zu ermöglichen.
-
-43
-
-44
-
-45
-46
-
-47
-
-Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-SR 711
-Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Ausdruck gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591). Diese Änd. ist im ganzen Erlass berücksichtigt.
-
-9
-
-746.1
-
-Rohrleitungsanlagen
-
 3 Die wirtschaftliche Nutzung des Grundeigentums während des Baues
 
 ist sicherzustellen.
-Art. 2848
+Art. 2845
 7. Bauvorhaben
 Dritter
 
@@ -628,7 +591,36 @@ Die Errichtung und Änderung von Bauten und Anlagen Dritter darf
 nur mit Zustimmung des Bundesamtes bewilligt werden, wenn sie:
 a.
 
+41
+
+42
+43
+
+44
+
+45
+
 Rohrleitungsanlagen kreuzen;
+
+Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+SR 711
+Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Ausdruck gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+
+9
+
+746.1
+
+Rohrleitungsanlagen
 
 b.
 
@@ -636,7 +628,7 @@ die Betriebssicherheit der Rohrleitungsanlage beeinträchtigen
 könnten.
 
 Art. 29
-8. Kostentragung49
+8. Kostentragung46
 
 1 Beeinträchtigt eine neue Rohrleitungsanlage bestehende Verkehrs-
 
@@ -645,10 +637,10 @@ Vorbehalt abweichender Vereinbarungen die Kosten aller Massnahmen, die zur Beheb
 neue Anlage.
 2 Im Falle von Streitigkeiten über die Anwendung dieser Bestimmung
 
-ist das in den Artikeln 57 ff. des EntG50 vorgesehene Verfahren einzuleiten.
+ist das in den Artikeln 57 ff. des EntG47 vorgesehene Verfahren einzuleiten.
 
 3. Betrieb
-Art. 3051
+Art. 3048
 1. Betriebsbewilligung
 
 1 Rohrleitungsanlagen dürfen nur mit einer Bewilligung des Bundes-
@@ -658,31 +650,7 @@ amtes betrieben werden.
 
 a.
 
-48
-
-49
-
-50
-51
-
-10
-
 die Rohrleitungsanlage diesem Gesetz, den Ausführungsbestimmungen und der Plangenehmigung entspricht;
-
-Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-SR 711
-Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-
-746.1
-
-Bundesgesetz
 
 b.
 
@@ -694,14 +662,39 @@ c.
 
 die vorgeschriebene Haftpflichtversicherung abgeschlossen ist.
 
-Art. 3152
+Art. 3149
 2. Betriebsbereitschaft und
 -sicherheit
 
-Die Rohrleitungsanlagen sind in betriebsbereitem und betriebssicherem Zustand zu erhalten.
-Art. 32
+46
 
-3. Schadhaftigkeit der Anlage
+47
+48
+
+49
+
+10
+
+Die Rohrleitungsanlagen sind in betriebsbereitem und betriebssicherem Zustand zu erhalten.
+
+Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+SR 711
+Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+
+Rohrleitungsgesetz
+
+746.1
+
+Art. 32
+3. Schadhaftigkeit der
+Anlage
 
 1 Wird
 
@@ -712,7 +705,7 @@ unverzüglich alle geeigneten Massnahmen zu treffen, um das Entstehen oder die A
 
 Bundesamt und die von der Kantonsregierung bezeichnete
 Alarmstelle sind unverzüglich zu benachrichtigen.
-Art. 32a53
+Art. 32a50
 
 4. Betriebseinstellung
 
@@ -728,37 +721,15 @@ erteilten Weisungen.
 3 Es hört vor seinem Entscheid die betroffenen Kantone und die Un-
 
 ternehmung an.
-Art. 32b54
+Art. 32b51
 5. Beseitigung
 der Anlage
-
-52
-
-53
-
-54
 
 Soweit ein öffentliches Interesse besteht, muss die Unternehmung bei
 Aufgabe des Betriebes die Rohrleitungsanlage auf eigene Kosten
 beseitigen und den früheren Zustand wiederherstellen.
+Art. 32c52
 
-Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Eingefügt durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Eingefügt durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-
-11
-
-746.1
-
-Rohrleitungsanlagen
-
-Art. 32c55
 6. Eigentumsverhältnisse
 
 Die Rohrleitungsanlage steht, sofern es nicht anders geordnet ist, im
@@ -769,9 +740,33 @@ Art. 33
 1. Haftpflicht
 a. Grundsatz
 
+50
+
+51
+
+52
+
 1 Wird durch den Betrieb einer Rohrleitungsanlage oder durch einen
 
-Mangel oder die fehlerhafte Behandlung einer nicht in Betrieb stehenden Anlage ein Mensch getötet oder in seiner Gesundheit geschädigt
+Mangel oder die fehlerhafte Behandlung einer nicht in Betrieb stehen-
+
+Eingefügt durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Eingefügt durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+Eingefügt durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+
+11
+
+746.1
+
+Rohrleitungsanlagen
+
+den Anlage ein Mensch getötet oder in seiner Gesundheit geschädigt
 oder Sachschaden verursacht, so haftet der Inhaber der Anlage für den
 Schaden. Steht die Anlage nicht im Eigentum des Inhabers, so haftet
 mit ihm der Eigentümer solidarisch.
@@ -782,14 +777,14 @@ durch kriegerische Ereignisse oder durch grobes Verschulden des
 Geschädigten verursacht wurde, ohne dass ihn selbst oder eine Person,
 für die er verantwortlich ist, ein Verschulden trifft.
 3 Die Haftung für Schäden am Transportgut richtet sich nach dem
-Obligationenrecht56.
+Obligationenrecht53.
 Art. 34
 b. Schadenersatz,
 Genugtuung
 usw.
 
 Art und Umfang des Schadenersatzes, die Zusprechung einer Genugtuungssumme, die Haftung mehrerer und der Rückgriff unter den
-Haftpflichtigen richten sich nach den Bestimmungen des Obligationenrechtes57 über unerlaubte Handlungen.
+Haftpflichtigen richten sich nach den Bestimmungen des Obligationenrechtes54 über unerlaubte Handlungen.
 
 2. Haftpflichtversicherung
 a. Grundsatz
@@ -807,25 +802,8 @@ Artikeln 33 und 34 abzuschliessen.
 Schadenereignis decken bis zum Betrage von mindestens
 a.
 
-55
-
-56
-57
-
-12
-
 10 Millionen Franken bei Rohrleitungsanlagen für flüssige
 Brenn- oder Treibstoffe;
-
-Eingefügt durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-SR 220
-SR 220
-
-746.1
-
-Bundesgesetz
 
 b.
 
@@ -834,7 +812,7 @@ Brenn- oder Treibstoffe.
 
 3 Sofern das öffentliche Interesse es zulässt oder erheischt, können
 
-diese Beträge durch die Plangenehmigung58 herabgesetzt oder erhöht
+diese Beträge durch die Plangenehmigung55 herabgesetzt oder erhöht
 werden.
 4 Das Bundesamt kann von der Versicherungspflicht ganz oder teil-
 
@@ -843,13 +821,30 @@ geleistet wird.
 5 Der Bund und die Kantone sind als Inhaber von Rohrleitungsanlagen
 
 nicht versicherungspflichtig.
+
+53
+54
+55
+
+12
+
+SR 220
+SR 220
+Ausdruck gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591). Diese Änd. ist im ganzen Erlass berücksichtigt.
+
+Rohrleitungsgesetz
+
+746.1
+
 Art. 36
 b. Aussetzen und
 Aufhören der
 Versicherung
 
 Aussetzen und Aufhören der Versicherung sind vom Versicherer dem
-Bundesamt59 zu melden. Sie werden, sofern die Versicherung nicht
+Bundesamt56 zu melden. Sie werden, sofern die Versicherung nicht
 vorher durch eine andere ersetzt wurde, erst 30 Tage nach dem Eingang der Meldung wirksam.
 Art. 37
 
@@ -862,7 +857,7 @@ Einreden; Rückgriffsrecht
 deckung ein Forderungsrecht unmittelbar gegen den Versicherer.
 2 Einreden
 
-aus dem Versicherungsvertrag oder aus dem Versicherungsvertragsgesetz vom 2. April 190860 können dem Geschädigten
+aus dem Versicherungsvertrag oder aus dem Versicherungsvertragsgesetz vom 2. April 190857 können dem Geschädigten
 nicht entgegengehalten werden.
 
 3 Der Versicherer hat ein Rückgriffsrecht gegen den Versicherungs-
@@ -883,26 +878,6 @@ jedes Geschädigten gegen den Versicherer im Verhältnis der Versicherungsdeckun
 
 können die übrigen Geschädigten durch den angerufenen Richter unter
 Hinweis auf die Rechtsfolgen auffordern lassen, ihre Ansprüche innert
-58
-
-59
-
-60
-
-Ausdruck gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591). Diese Änd. ist im ganzen Erlass berücksichtigt.
-Ausdruck gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-SR 221.229.1
-
-13
-
-746.1
-
-Rohrleitungsanlagen
-
 bestimmter Frist beim gleichen Richter einzuklagen. Der angerufene
 Richter hat über die Verteilung der Versicherungsleistung auf die
 mehreren Ansprüche zu entscheiden. Bei der Verteilung der Versicherungsleistung sind die fristgemäss eingeklagten Ansprüche, ohne
@@ -917,10 +892,26 @@ Art. 39
 Bestimmungen
 a. Verjährung
 
+56
+
+57
+
 1 Schadenersatz- und Genugtuungsansprüche aus Schadenereignissen,
 
 die durch eine Rohrleitungsanlage verursacht wurden, verjähren in
 zwei Jahren vom Tag hinweg, an dem der Geschädigte Kenntnis vom
+
+Ausdruck gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
+SR 221.229.1
+
+13
+
+746.1
+
+Rohrleitungsanlagen
+
 Schaden und von der Person des Ersatzpflichtigen erlangt hat, jedenfalls aber mit dem Ablauf von zehn Jahren vom Tag des Schadenereignisses an. Wird die Klage aus einer strafbaren Handlung hergeleitet,
 für die das Strafrecht eine längere Verjährung vorsieht, so gilt diese
 auch für den Zivilanspruch.
@@ -931,39 +922,25 @@ wirkt auch gegenüber dem Versicherer und umgekehrt.
 
 Rückgriff unter mehreren aus einem Schadenereignis Haftpflichtigen und der Rückgriff des Versicherers verjähren in zwei Jahren vom Tag hinweg, an dem die zugrunde liegende Leistung vollständig erbracht und der Pflichtige bekannt wurde.
 
-4 Im Übrigen gilt das Obligationenrecht61.
+4 Im Übrigen gilt das Obligationenrecht58.
 
-Art. 4062
+Art. 4059
 
-b. ...
-
-...
+b. …
 
 IV. Rohrleitungsanlagen unter der Aufsicht der Kantone
-Art. 41
+Art. 4160
 1. Grundsatz
-
-61
-62
-
-14
 
 Rohrleitungsanlagen, die nicht unter Artikel 1 Absatz 2 fallen und
 nicht gestützt auf Artikel 1 Absatz 4 vom Gesetz ausgenommen sind,
 unterstehen ausser den Bestimmungen dieses Abschnitts nur den
-Bestimmungen über Haftpflicht und Versicherung (Abschnitt III),
-Strafen und Verwaltungsmassnahmen (Abschnitt V) des Gesetzes
-sowie den vom Bundesrat zu erlassenden Sicherheitsvorschriften.
-
-SR 220
-Aufgehoben durch Anhang Ziff. 21 des Gerichtsstandsgesetzes vom 24. März 2000
-(SR 272).
-
-746.1
-
-Bundesgesetz
-
+Bestimmungen über die Transportpflicht (Art. 13), über Haftpflicht
+und Versicherung (III. Kap.), Strafen und Verwaltungsmassnahmen
+(V. Kap.) des Gesetzes sowie den vom Bundesrat zu erlassenden
+Sicherheitsvorschriften.
 Art. 42
+
 2. Bewilligungspflicht
 
 1 Bau und Betrieb von Rohrleitungsanlagen im Sinne von Artikel 41
@@ -974,6 +951,23 @@ oder der von ihr bezeichneten Stelle.
 
 genannten Voraussetzungen verweigert oder an einschränkende Bedingungen oder Auflagen geknüpft werden. Vorbehalten bleiben Bedingungen und Auflagen, die dem Vollzug der übrigen Gesetzgebung
 dienen.
+
+58
+59
+60
+
+14
+
+SR 220
+Aufgehoben durch Anhang Ziff. 21 des Gerichtsstandsgesetzes vom 24. März 2000, mit
+Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+Fassung gemäss Anhang Ziff. II 11 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+
+Rohrleitungsgesetz
+
+746.1
+
 Art. 43
 3. Aufsicht und
 Oberaufsicht
@@ -981,7 +975,7 @@ Oberaufsicht
 Rohrleitungsanlagen mit kantonaler Bewilligung gemäss Artikel 42
 unterstehen der Aufsicht des Kantons und der Oberaufsicht des Bundes.
 
-V. Strafen und Verwaltungsmassnahmen63
+V. Strafen und Verwaltungsmassnahmen61
 Art. 44
 1. Beschädigung
 von Rohrleitungsanlagen
@@ -1010,12 +1004,17 @@ unvollständige Angaben macht,
 wer unbefugt den Bau einer Rohrleitungsanlage oder die Verwirklichung eines Bauvorhabens gemäss Artikel 28 beginnt oder weiterführt,
 wer unbefugt den Betrieb einer Rohrleitungsanlage aufnimmt oder
 weiterführt,
+wer die an eine Plangenehmigung oder Bewilligung geknüpften Bedingungen oder Auflagen oder seine Versicherungs- oder Sicherstellungspflicht nicht erfüllt,
+wer bei Undichtwerden einer Rohrleitungsanlage die in Artikel 32
+vorgesehenen Massnahmen und Meldungen nicht unverzüglich vornimmt,
+wird, wenn er vorsätzlich handelt, und sofern kein schwererer Straftatbestand erfüllt ist, mit Haft oder Busse bis zu 20 000 Franken bestraft. Versuch und Gehilfenschaft sind strafbar.
 
-63
+61
 
 Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise
+umzurechnen.
 
 15
 
@@ -1023,10 +1022,6 @@ von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
 
 Rohrleitungsanlagen
 
-wer die an eine Plangenehmigung oder Bewilligung geknüpften Bedingungen oder Auflagen oder seine Versicherungs- oder Sicherstellungspflicht nicht erfüllt,
-wer bei Undichtwerden einer Rohrleitungsanlage die in Artikel 32
-vorgesehenen Massnahmen und Meldungen nicht unverzüglich vornimmt,
-wird, wenn er vorsätzlich handelt, und sofern kein schwererer Straftatbestand erfüllt ist, mit Haft oder Busse bis zu 20 000 Franken bestraft. Versuch und Gehilfenschaft sind strafbar.
 Dienen die verletzten Bedingungen oder Auflagen dem Schutze der
 Sicherheit des Landes, der Unabhängigkeit oder der Neutralität der
 Schweiz oder der Vermeidung einer dem Gesamtinteresse des Landes
@@ -1034,57 +1029,64 @@ widersprechenden wirtschaftlichen Abhängigkeit, so kann auf Gefängnis erkannt 
 2. Handelt der Täter fahrlässig, so ist die Strafe Busse bis 10 000
 Franken.
 3. Der Bundesrat kann Widerhandlungen gegen die Ausführungsvorschriften mit den gleichen Strafen bedrohen.
-4. ...64
-Art. 45a65
+4. …62
+Art. 45a63
 2a. Weitere
 Strafbestimmungen
 
 Die besonderen Bestimmungen des Bundesgesetzes vom 22. März
-197466 über das Verwaltungsstrafrecht (Verwaltungsstrafrechtsgesetz)
+197464 über das Verwaltungsstrafrecht (Verwaltungsstrafrechtsgesetz)
 (Art. 14–18) sind anwendbar.
-Art. 4667
+Art. 4665
 
 3. Allgemeine
 Bestimmungen
 
 1 Auf die Widerhandlungen des Artikels 44 werden die allgemeinen
 
-Bestimmungen des Strafgesetzbuches68 angewendet.
+Bestimmungen des Strafgesetzbuches66 angewendet.
 2 Auf die Widerhandlungen der Artikel 45 und 45a werden die allge-
 
-meinen Bestimmungen des Verwaltungsstrafrechtsgesetzes69 (Art. 2–
+meinen Bestimmungen des Verwaltungsstrafrechtsgesetzes67 (Art. 2–
 13) angewendet.
-Art. 46a70
+Art. 46a68
 3a. Verfahren
 und Zuständigkeit
 
+1 Die Widerhandlungen des Artikels 44 unterstehen der Bundesstraf-
+
+gerichtsbarkeit.
+2 Die Widerhandlungen der Artikel 45 und 45a werden nach den Ver-
+
+fahrensvorschriften des Verwaltungsstrafrechtsgesetzes69 vom Bundesamt verfolgt und beurteilt.
+
+62
+63
 64
 65
 66
 67
 68
 69
-70
 
 16
 
-1 Die Widerhandlungen des Artikels 44 unterstehen der Bundesstraf-
-
-gerichtsbarkeit.
-
-Aufgehoben durch Ziff. 14 des Anhangs zum VStrR (SR 313.0).
-Eingefügt durch Ziff. 14 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
+Aufgehoben durch Ziff. 14 des Anhangs zum VStrR, mit Wirkung seit 1. Jan. 1975
+(AS 1974 1857; BBl 1971 I 993).
+Eingefügt durch Ziff. 14 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975
+(AS 1974 1857; BBl 1971 I 993).
 SR 313.0
-Fassung gemäss Ziff. 14 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
+Fassung gemäss Ziff. 14 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975
+(AS 1974 1857; BBl 1971 I 993).
 SR 311.0
 SR 313.0
-Eingefügt durch Ziff. 14 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
+Eingefügt durch Ziff. 14 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975
+(AS 1974 1857; BBl 1971 I 993).
+SR 313.0
+
+Rohrleitungsgesetz
 
 746.1
-
-Bundesgesetz
-
-2 Die Widerhandlungen der Artikel 45 und 45a werden nach den Verfahrensvorschriften des Verwaltungsstrafrechtsgesetzes71 vom Bundesamt verfolgt und beurteilt.
 
 Art. 47
 4. Verwaltungsmassnahmen
@@ -1096,9 +1098,9 @@ Mahnung nicht innert der festgesetzten Frist befolgt, so kann sie das
 Bundesamt unbeschadet der Einleitung oder des Ausganges eines
 Strafverfahrens auf Kosten des Säumigen durchführen oder durchführen lassen.
 
-2 ...72
+2 …70
 
-Art. 47a73
+Art. 47a71
 5. Bearbeitung
 von Personendaten
 
@@ -1129,17 +1131,22 @@ anlagen mit
 wohlerworbenen Rechte werden im Sinne von Absatz 2 anerkannt.
 kantonaler
 Bewilligung oder
-Konzession
+2
+Während der Geltungsdauer der kantonalen Bewilligung oder KonKonzession
+
+zession, höchstens aber während 50 Jahren vom Inkrafttreten dieses
+Gesetzes an, ist der Inhaber von der Einholung einer Bundeskonzession befreit. Er hat sich innert zweier Jahre vom gleichen Zeitpunkt an
+den Vorschriften des Artikels 4 anzupassen. Die Rechte und Pflichten
+des Inhabers einer vom Kanton vor Inkrafttreten dieses Gesetzes
+70
 
 71
-72
-73
 
-SR 313.0
 Aufgehoben durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591).
+Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
 Eingefügt durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 
 17
@@ -1148,12 +1155,6 @@ BBl 1998 2591).
 
 Rohrleitungsanlagen
 
-2 Während der Geltungsdauer der kantonalen Bewilligung oder Kon-
-
-zession, höchstens aber während 50 Jahren vom Inkrafttreten dieses
-Gesetzes an, ist der Inhaber von der Einholung einer Bundeskonzession befreit. Er hat sich innert zweier Jahre vom gleichen Zeitpunkt an
-den Vorschriften des Artikels 4 anzupassen. Die Rechte und Pflichten
-des Inhabers einer vom Kanton vor Inkrafttreten dieses Gesetzes
 erteilten Bewilligung oder Konzession zum Bau und Betrieb einer
 Rohrleitungsanlage dürfen gestützt auf dieses Gesetz nur aus zwingenden Gründen des öffentlichen Interesses zu seinen Ungunsten geändert
 werden.
@@ -1179,7 +1180,7 @@ oder Betrieb weiterführen, sofern nicht die zuständige Bewilligungsoder Konzes
 3 Die Bewilligung oder Konzession ist zu erteilen, sofern nicht zwin-
 
 gende Gründe des öffentlichen Interesses entgegenstehen.
-Art. 5174
+Art. 5172
 2. Übergangsbestimmungen
 zur Änderung
 vom 18. Juni
@@ -1198,20 +1199,20 @@ Die Anlagen können weiterbetrieben werden.
 
 dieser Änderung konzessioniert wurde, aus Gründen eingestellt oder
 eingeschränkt werden, für die der Konzessionär nicht einzustehen hat,
-74
+so leistet ihm der Bund eine angemessene Entschädigung für den entstandenen Schaden.
+
+72
 
 18
 
-Aufgehoben durch Art. 45 Abs. 2 des Gewässerschutzgesetzes vom 8. Okt. 1971
-[AS 1972 950]. Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die
-Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000
-(AS 1999 3071 3124; BBl 1998 2591).
+Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
 
 746.1
 
-Bundesgesetz
+Rohrleitungsgesetz
 
-so leistet ihm der Bund eine angemessene Entschädigung für den entstandenen Schaden.
 Art. 52
 3. Vollzug
 
@@ -1223,7 +1224,7 @@ Gesetzes.
 2 Er
 
 erlässt die erforderlichen Ausführungsvorschriften, namentlich
-über:75
+über:73
 1.
 
 die mit dem Vollzug betrauten Amtsstellen des Bundes, ihre
@@ -1236,31 +1237,31 @@ die Anforderungen, denen die Rohrleitungsanlagen zum
 Schutze von Personen, Sachen und wichtigen Rechtsgütern zu
 entsprechen haben;
 
-3.76 das Plangenehmigungsverfahren;
-4.77 die Gebühren für die Tätigkeit des Bundesamtes.
+3.74 das Plangenehmigungsverfahren;
+4.75 die Gebühren für die Tätigkeit des Bundesamtes.
 3 Die Kantone regeln soweit nötig die Zuständigkeiten zur Erfüllung
 
 der ihnen zugewiesenen Aufgaben und das dabei anwendbare Verfahren.
-Datum des Inkrafttretens: 1. März 196478
+Datum des Inkrafttretens: 1. März 196476
+
+73
+
+74
 
 75
 
 76
 
-77
-
-78
-
 Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
-BRB vom 25. Febr. 1964 (AS 1964 114)
+BRB vom 25. Febr. 1964
 
 19
 
