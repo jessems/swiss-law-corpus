@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/122475/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/122479/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Arrêté du Conseil-exécutif
 concernant l'orthographe officielle des noms des communes
-du 07.02.1956 (état au 01.01.2017)
+du 07.02.1956 (état au 01.01.2018)
 
 Le Conseil-exécutif du canton de Berne,
 en application de l'arrêté du Conseil fédéral du 5 février 1954 concernant les
@@ -110,10 +110,10 @@ District d'Interlaken: Beatenberg, Bönigen [Bönigen bei Interlaken], Brienz
 (BE), Brienzwiler, Därligen, Grindelwald, Gsteigwiler, Gündlischwand,
 Habkern, Hofstetten bei Brienz, Interlaken, Iseltwald, Lauterbrunnen, Leissigen, Lütschental, Matten bei Interlaken, Niederried bei Interlaken, Oberried am Brienzersee, Ringgenberg (BE), Saxeten, Schwanden bei Brienz,
 Unterseen, Wilderswil.
-m * District de Konolfingen: Allmendingen , Arni (BE) [Arni bei Biglen], Biglen,
+m * District de Konolfingen: Allmendingen, Arni (BE) [Arni bei Biglen], Biglen,
 Bowil, Brenzikofen, Freimettigen, Grosshöchstetten, Häutligen, Herbligen,
 Kiesen, Konolfingen, Landiswil, Linden [Linden bei Oberdiessbach], Mirchel, Münsingen, Niederhünigen, Oberdiessbach, Oberthal, Oberhünigen,
-Oppligen, Rubigen, Schlosswil, Walkringen, Wichtrach, Worb, Zäziwil.
+Oppligen, Rubigen, Walkringen, Wichtrach, Worb, Zäziwil.
 n * District de Laufon
 o
 District de Laupen: Clavaleyres, Ferenbalm, Frauenkappelen, Golaten,
@@ -137,10 +137,8 @@ v
 District de Gessenay: Gsteig [Gsteig bei Gstaad], Lauenen [Lauenen bei
 Gstaad], Saanen.
 w * District de Schwarzenbourg: Guggisberg, Rüschegg, Schwarzenburg.
-x * District de Seftigen: Belp, Burgistein, Gelterfingen, Gerzensee, Gurzelen,
-Jaberg, Kaufdorf, Kehrsatz, Kirchdorf (BE), Kirchenthurnen, Lohnstorf,
-Mühledorf (BE) [Mühledorf bei Kirchdorf], Mühlethurnen, Niedermuhlern,
-Noflen [Noflen (BE)], Riggisberg, Rüeggisberg, Rümligen, Seftigen, Toffen, Uttigen, Wald (BE), Wattenwil.
+x * District de Seftigen: Belp, Burgistein, Gerzensee, Gurzelen, Jaberg, Kaufdorf, Kehrsatz, Kirchdorf (BE), Kirchenthurnen, Lohnstorf, Mühlethurnen,
+Niedermuhlern, Riggisberg, Rüeggisberg, Rümligen, Seftigen, Toffen, Uttigen, Wald (BE), Wattenwil.
 
 172.121
 
@@ -403,6 +401,8 @@ Décision
 28.10.2015
 28.10.2015
 16.11.2016
+22.11.2017
+22.11.2017
 
 6
 Entrée en vigueur
@@ -410,6 +410,8 @@ Entrée en vigueur
 01.01.2016
 01.01.2016
 01.01.2017
+01.01.2018
+01.01.2018
 
 Elément
 
@@ -421,7 +423,11 @@ Art. 5 al. 1, f
 Art. 5 al. 1, i
 Art. 5 al. 1, ab
 Art. 5 al. 1, m
+Art. 5 al. 1, m
+Art. 5 al. 1, x
 
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -431,6 +437,8 @@ modifié
 15-89
 15-89
 16-082
+17-063
+17-063
 
 7
 
@@ -467,6 +475,7 @@ Art. 5 al. 1, m
 Art. 5 al. 1, m
 Art. 5 al. 1, m
 Art. 5 al. 1, m
+Art. 5 al. 1, m
 Art. 5 al. 1, n
 Art. 5 al. 1, p
 Art. 5 al. 1, p
@@ -479,8 +488,7 @@ Art. 5 al. 1, x
 Art. 5 al. 1, x
 Art. 5 al. 1, x
 Art. 5 al. 1, x
-Art. 5 al. 1, z
-Art. 5 al. 1, z
+Art. 5 al. 1, x
 Art. 5 al. 1, z
 
 07.02.1956
@@ -509,6 +517,7 @@ Art. 5 al. 1, z
 07.11.2012
 06.11.2013
 16.11.2016
+22.11.2017
 14.01.2004
 19.02.1997
 12.11.2014
@@ -521,9 +530,8 @@ Art. 5 al. 1, z
 15.10.2008
 14.12.2011
 06.11.2013
+22.11.2017
 01.11.2006
-01.12.2010
-06.11.2013
 
 Entrée en vigueur
 07.02.1956
@@ -552,6 +560,7 @@ Entrée en vigueur
 01.01.2013
 01.01.2014
 01.01.2017
+01.01.2018
 01.01.2004
 01.07.1996
 01.01.2015
@@ -564,9 +573,8 @@ Entrée en vigueur
 01.01.2009
 01.01.2012
 01.01.2014
+01.01.2018
 01.01.2007
-01.01.2011
-01.01.2014
 
 Modification
 
@@ -640,6 +648,7 @@ GS 1993
 12-104
 13-98
 16-082
+17-063
 04-7
 97–27
 14-111
@@ -652,9 +661,8 @@ GS 1993
 08-116
 12–8
 13-98
+17-063
 06-126
-10-106
-13-98
 
 172.121
 
@@ -664,17 +672,23 @@ Elément
 
 Décision
 
+Art. 5 al. 1, z
+Art. 5 al. 1, z
 Art. 5 al. 1, ab
 Art. 5 al. 1, ab
 Art. 5 al. 1, ab
 Art. 5 al. 1, ab
 
+01.12.2010
+06.11.2013
 24.10.2007
 15.10.2008
 01.12.2010
 28.10.2015
 
 Entrée en vigueur
+01.01.2011
+01.01.2014
 01.01.2008
 01.01.2009
 01.01.2011
@@ -688,7 +702,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 
+10-106
+13-98
 07-132
 08-116
 10-106
