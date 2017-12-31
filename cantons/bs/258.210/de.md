@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "258.210"
 title: "Verordnung über den Justizvollzug"
 lang: "de"
-version: "2016-10-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/258.210/versions/3915/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/258.210/versions/4308/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4734"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Justizvollzug
 
 (Justizvollzugsverordnung, JVV)
 
-Vom 11. Februar 2014 (Stand 1. Oktober 2016)
+Vom 11. Februar 2014 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -520,11 +520,28 @@ beschliesst:
 
 ### 2.3.2. Halbgefangenschaft
 
-###### § 56 Verwendung des Einkommens
+###### § 55a \* Anwendungsbereich
 
-<sup>1</sup> Die eingewiesene Person hat den maximalen Kostenbeitrag pro Vollzugstag gemäss den Richtlinien des Strafvollzugskonkordates der Kantone der Nordwest- und Innerschweiz an die Vollzugskosten zu leisten, soweit sie dazu unter Berücksichtigung ihrer finanziellen Verhältnisse in der Lage ist.
+<sup>1</sup> Die Vollzugsform der Halbgefangenschaft ist zulässig für Freiheitsstrafen sowie Ersatzfreiheitsstrafen, für Bussen und Geldstrafen.
 
-<sup>2</sup> Das der eingewiesenen Person belassene Einkommen wird von ihr selbst verwaltet.
+<sup>2</sup> Sie kommt zur Anwendung, wenn die ausgefällte Strafe oder die Gesamtdauer der gemeinsam zu vollziehenden Strafen:
+
+- a) nicht mehr als zwölf Monate beträgt, ohne dass die angerechnete Untersuchungs- oder Sicherheitshaft berücksichtigt wird;
+- b) mehr als zwölf Monate beträgt, unter der Berücksichtigung der angerechneten Untersuchungs- oder Sicherheitshaft jedoch nicht mehr als sechs Monate zu vollziehen sind.
+
+<sup>3</sup> Bei teilbedingten Strafen ist der unbedingte Teil massgeblich.
+
+###### § 55b \* Verfahren
+
+<sup>1</sup> Die Abteilung Strafvollzug kann der verurteilten Person auf Gesuch hin den Strafvollzug in Form der Halbgefangenschaft bewilligen.
+
+<sup>2</sup> Das Gesuch, eine Strafe ganz oder teilweise in Form der Halbgefangenschaft zu verbüssen, ist spätestens 60 Tage vor Strafantritt bzw. vor dem beabsichtigten Übertritt in die Halbgefangenschaft schriftlich bei der Abteilung Strafvollzug einzureichen, die nach Prüfung der formellen Voraussetzungen das Gesuch der Vollzugseinrichtung zur Stellungnahme überweist.
+
+###### § 56 Kostenbeteiligung \*
+
+<sup>1</sup> Die verurteilte Person entrichtet einen Kostenbeitrag an die Vollzugskosten und stellt diesen mit regelmässigen Vorschüssen sicher. Die zuständige Behörde kann den Kostenbeitrag ganz oder teilweise erlassen, wenn die verurteilte Person darum ersucht und ihre Notlage nachweist. \*
+
+<sup>2</sup> … \*
 
 ###### § 57 Wechsel des Arbeitsplatzes
 
@@ -546,9 +563,11 @@ beschliesst:
 
 <sup>1</sup> Der eingewiesenen Person kann, sofern sie sich am Arbeitsplatz und in der Vollzugseinrichtung klaglos verhält, Freizeit ausserhalb der Vollzugseinrichtung in Form von Ausgang oder Urlaub wie folgt gewährt werden:
 
-- a) im 3. Vollzugsmonat bis zu 24 Stunden;
-- b) vom 4. bis zum 7. Vollzugsmonat monatlich bis zu 36 Stunden;
-- c) ab dem 8. Vollzugsmonat monatlich bis zu 48 Stunden.
+- a) \* im dritten bis sechsten Vollzugsmonat je ein Ausgang von fünf Stunden und ein Beziehungsurlaub von 24 Stunden;
+- b) \* ab dem siebten Vollzugsmonat je ein Ausgang von fünf Stunden und ein Beziehungsurlaub von 36 Stunden.
+- c) \* …
+
+<sup>1<sup>bis</sup></sup> Im ersten und zweiten Vollzugsmonat werden keine Vollzugsöffnungen gewährt. \*
 
 <sup>2</sup> Der Ausgang bzw. Urlaub ist am Stück zu beziehen.
 
@@ -562,7 +581,13 @@ beschliesst:
 
 ###### § 62 Anwendungsbereich und Dauer
 
-<sup>1</sup> Electronic Monitoring kann für den Vollzug einer Freiheitsstrafe von 20 Tagen bis zu zwölf Monaten oder anstelle des Arbeitsexternates oder des Wohn- und Arbeitsexternats für die Dauer von mindestens drei bis höchstens zwölf Monaten zur Anwendung gelangen. \*
+<sup>1</sup> Die Vollzugsform Electronic Monitoring ist zulässig für Freiheitsstrafen sowie Ersatzfreiheitsstrafen, für Bussen und Geldstrafen. \*
+
+<sup>1<sup>bis</sup></sup> Sie kommt zur Anwendung, wenn die ausgefällte Strafe oder die Gesamtdauer der gemeinsam zu vollziehenden Strafen nicht weniger als 20 Tage und nicht mehr als zwölf Monate beträgt. \*
+
+<sup>1<sup>ter</sup></sup> Angerechnete Untersuchungs- oder Sicherheitshaft wird bei der Berechnung nicht berücksichtigt. \*
+
+<sup>1<sup>quater</sup></sup> Bei teilbedingten Strafen ist die Gesamtdauer der Strafe (bedingter und unbedingter Teil) massgeblich. \*
 
 <sup>2</sup> Bei nach Jugendstrafrecht zu beurteilenden oder beurteilten Personen kann Electronic Monitoring durch die zuständige Stelle auch als Ersatzmassnahme für Untersuchungs- oder Sicherheitshaft sowie im Vollzug von Schutzmassnahmen und Freiheitsentzügen angeordnet werden.
 
@@ -572,16 +597,19 @@ beschliesst:
 
 <sup>1</sup> Die Gewährung der Vollzugsform des Electronic Monitoring setzt voraus, dass:
 
-- a) die verurteilte Person ihr Einverständnis zu dieser Form des Vollzugs erklärt hat;
-- b) die verurteilte Person einen festgelegten Kostenbeitrag an die Vollzugskosten von Fr. 25 pro Tag leistet, soweit sie dazu unter Berücksichtigung ihrer finanziellen Verhältnisse in der Lage ist;
-- c) die verurteilte Person über eine Wohnung verfügt und bereit ist, den zuständigen Mitarbeiterinnen bzw. Mitarbeitern im Rahmen des Electronic Monitoring Programms Zugang zu dieser zu gewähren;
-- d) \* die Wohnung der verurteilten Person über einen Telefonanschluss oder ein technisch ausreichendes Mobilfunknetz verfügt und die verurteilte Person die technisch bedingten Verbindungsgebühren übernimmt, soweit sie dazu unter Berücksichtigung ihrer finanziellen Verhältnisse in der Lage ist;
-- e) das schriftliche Einverständnis aller mit der verurteilten Person in derselben Wohnung lebenden erwachsenen Personen vorliegt;
-- f) die verurteilte Person körperlich und geistig in der Lage ist, einem angemessenen Arbeits-, Ausbildungs- oder Beschäftigungsprogramm nachzugehen;
-- g) die verurteilte Person eine Arbeits- bzw. Ausbildungsstelle oder – etwa im Falle invalider oder mit Erziehungsaufgaben betrauter Personen – eine geeignete anderweitige Tagesstruktur aufweist und sich schriftlich damit einverstanden erklärt, dass die betreffenden Stellen über den Vollzug der Freiheitsstrafe in Form des Electronic Monitoring informiert werden;
-- h) die verurteilte Person bereit ist, sich einem im Voraus vereinbarten Tages- und Wochenablauf zu unterziehen und anzunehmen ist, sie werde der Belastung des Vollzugs der Freiheitsstrafe in Form des Electronic Monitoring gewachsen sein und das entgegengebrachte Vertrauen nicht missbrauchen;
-- i) keine zu vollziehende ausländerrechtliche Entfernungsmassnahme über die verurteilte Person ausgesprochen worden ist;
-- j) die verurteilte Person, die aus einer anderen Form des Strafvollzugs ins Electronic Monitoring übertritt, sich während des bisherigen Vollzugs bewährt hat.
+- a) \* ein Gesuch der verurteilten Person vorliegt;
+- b) \* nicht zu erwarten ist, dass die verurteilte Person flieht oder weitere Straftaten begeht;
+- c) \* die verurteilte Person über ein Aufenthaltsrecht in der Schweiz verfügt und das Recht hat, einer Arbeit nachgehen oder eine Ausbildung absolvieren zu dürfen;
+- d) \* keine zu vollziehende ausländerrechtliche Entfernungsmassnahme über die verurteilte Person verfügt und keine Landesverweisung gemäss Art. 66a und 66abis StGB ausgesprochen wurden;
+- e) \* die verurteilte Person über eine Privathaftpflichtversicherung verfügt;
+- f) \* die verurteilte Person den Vollzugsbedingungen zustimmt und anzunehmen ist, sie werde der Belastung des Vollzugs der Freiheitsstrafe in Form des Electronic Monitoring gewachsen sein und das entgegengebrachte Vertrauen nicht missbrauchen;
+- g) \* die verurteilte Person über eine geeignete, dauerhafte Unterkunft verfügt und bereit ist, der Vollzugsbehörde während der Dauer des Vollzugs jederzeit auch ohne Voranmeldung Zutritt zu gewähren;
+- h) \* die Unterkunft der verurteilten Person über einen Telefonanschluss oder ein für die elektronische Datenübertragung des Überwachungsgeräts ausreichendes Mobilfunknetz verfügt;
+- i) \* das schriftliche Einverständnis aller mit der verurteilten Person in derselben Wohnung lebenden erwachsenen Personen vorliegt;
+- j) \* die verurteilte Person eine Arbeits- bzw. Ausbildungsstelle mit einem Beschäftigungsumfang von mindestens 20 Stunden pro Woche oder eine geeignete anderweitige Tagesstruktur aufweist oder ihr eine Arbeit mit einem Beschäftigungsumfang von mindestens 20 Stunden zugewiesen werden kann;
+- k) \* keine beruflichen, familiären oder anderen wichtigen Gründe vorliegen, die gegen den Vollzug der Freiheitsstrafe in Form des Electronic Monitoring sprechen.
+
+<sup>2</sup> Als Unterkunft gemäss Abs.1 lit. g kann auch ein Wohnheim oder eine ähnliche, auf eine dauerhafte Unterbringung ausgerichtete Wohnform in Frage kommen, sofern sie für den Vollzug der Freiheitsstrafe in Form des Electronic Monitoring geeignet ist und die Zustimmung der Institutionsleitung vorliegt. Diese Zustimmung beinhaltet zugleich das Einverständnis, dass der zuständigen Vollzugsbehörde während der Dauer des Vollzugs jederzeit auch ohne Voranmeldung Zutritt gewährt wird. \*
 
 ###### § 64 Bewilligungsverfahren und Programm
 
@@ -593,6 +621,10 @@ beschliesst:
 
 <sup>4</sup> Die Vollzugseinrichtung legt das Vollzugsprogramm fest. Dieses kann neben Arbeits-, Ausbildungs-, Freizeit- und Sportaktivitäten auch die obligatorische Teilnahme an Einzel- oder Gruppentherapien sowie besonderen Erziehungs- oder Lernprogrammen vorsehen. Insbesondere kann es Weisungen enthalten über Aufenthalt, ärztliche Betreuung, Verzicht auf alkoholische Getränke, Schadensdeckung und Einkommensverwaltung.
 
+###### § 64a \* Kostenbeteiligung
+
+<sup>1</sup> Die verurteilte Person entrichtet einen Kostenbeitrag an die Vollzugskosten und stellt diesen mit regelmässigen Vorschüssen sicher. Die zuständige Behörde kann den Kostenbeitrag ganz oder teilweise erlassen, wenn die verurteilte Person darum ersucht und ihre Notlage nachweist.
+
 ###### § 65 Vollzug
 
 <sup>1</sup> Während der Dauer der Strafverbüssung in Form des Electronic Monitoring wird die betroffene Person durch eine Mitarbeiterin bzw. einen Mitarbeiter der Vollzugseinrichtung betreut. \*
@@ -601,19 +633,20 @@ beschliesst:
 
 <sup>3</sup> Kann die verurteilte Person das ihr zugewiesene Programm nicht einhalten oder verändern sich die festgelegten Programmvorgaben, insbesondere betreffend Arbeitsort oder -zeit, so hat die verurteilte Person dies unverzüglich der zuständigen Mitarbeiterin bzw. dem zuständigen Mitarbeiter der Vollzugseinrichtung mitzuteilen.
 
-<sup>4</sup> Es besteht kein Anspruch auf Freizeit ausserhalb der Wohnung zur freien Verfügung. Die Gewährung von Freizeit ausserhalb der Wohnung zur freien Verfügung bemisst sich progressiv nach der zu durchlaufenden Progressionsphase des Electronic Monitoring.
+<sup>4</sup> An arbeits- oder ausbildungsfreien Tagen, namentlich an Samstagen, Sonntagen und Feiertagen, kann der verurteilten Person pro Tag maximal folgende freie Zeit eingeräumt werden: \*
 
-<sup>5</sup> Freizeiten ausserhalb der Wohnungen zur freien Verfügung richten sich nach dem von der Vollzugseinrichtung festzulegenden Progressionsplan. \*
+- a) \* im ersten und zweiten Vollzugsmonat je drei Stunden;
+- b) \* im dritten und vierten Vollzugsmonat je vier Stunden oder stattdessen ein Mal pro Monat an einem Wochenende 24 Stunden;
+- c) \* im fünften und sechsten Vollzugsmonat je sechs Stunden oder stattdessen ein Mal pro Monat an einem Wochenende 24 Stunden;
+- d) \* ab dem siebten Vollzugsmonat je acht Stunden oder stattdessen ein Mal pro Monat an einem Wochenende 36 Stunden.
 
-- a) \* …
-- b) \* …
-- c) \* …
+<sup>5</sup> … \*
 
-<sup>6</sup> Beim Übertritt in das Electronic Monitoring Programm im Rahmen der Verbüssung einer längeren Freiheitsstrafe wird mit derjenigen Progressionsphase begonnen, welche für die übertretende Person eine mindestens gleichwertige Progressionsphase bedeutet.
+<sup>6</sup> … \*
 
-<sup>7</sup> Zusätzlich kann die zuständige Mitarbeiterin bzw. der zuständige Mitarbeiter der Vollzugseinrichtung der betroffenen Person während allen Progressionsphasen maximal zweimal pro Woche zeitlich begrenzte Freizeit ausserhalb der Wohnung zur freien Verfügung gewähren. Diese beträgt in der Regel maximal drei Stunden und dauert bis spätestens 24.00 Uhr. Bei besonderen Ereignissen können Ausnahmen bewilligt werden.
+<sup>7</sup> … \*
 
-<sup>8</sup> Geht die betroffene Person an Samstagen oder Sonntagen einer Arbeit nach, kann die Freizeit ausserhalb der Wohnung zur freien Verfügung auf andere Wochentage gelegt werden.
+<sup>8</sup> … \*
 
 ###### § 66 Verwarnung, stufenweise Rückversetzung und Abbruch
 
@@ -627,15 +660,28 @@ beschliesst:
 
 <sup>5</sup> Wird die betroffene Person in der Folge rechtskräftig verurteilt, so wird das Electronic Monitoring definitiv abgebrochen.
 
+<sup>6</sup> Bei einem unverschuldeten teilweisen oder ganzen Verlust der Arbeit, Ausbildung oder Beschäftigung kann von einem Abbruch abgesehen werden, sofern die verurteilte Person innerhalb von 14 Tagen eine andere geeignete Tätigkeit findet sowie in dieser Übergangszeit deren Betreuung und Überwachung sichergestellt sind. \*
+
 ###### § 67 Versicherung
 
 <sup>1</sup> Die verurteilte Person hat während der Dauer der Strafverbüssung in Form des Electronic Monitoring selbst für ihren Versicherungsschutz zu sorgen.
 
 ### 2.3.4. Gemeinnützige Arbeit
 
+###### § 67a \* Anwendungsbereich
+
+<sup>1</sup> Die Vollzugsform gemeinnützige Arbeit ist zulässig für Freiheitsstrafen, Bussen und Geldstrafen.
+
+<sup>2</sup> Sie kommt zur Anwendung, wenn die ausgefällte Strafe oder die Gesamtdauer der gemeinsam zu vollziehenden Strafen:
+
+- a) nicht mehr als sechs Monate beträgt; angerechnete Untersuchungs- oder Sicherheitshaft wird bei der Berechnung nicht berücksichtigt, oder
+- b) mehr als sechs Monate beträgt, unter Berücksichtigung der angerechneten Untersuchungs- oder Sicherheitshaft jedoch nicht mehr als sechs Monate zu vollziehen sind.
+
+<sup>3</sup> Bei teilbedingten Strafen ist die Gesamtdauer der Strafe (bedingter und unbedingter Teil) massgeblich.
+
 ###### § 68 Einsatzbetriebe
 
-<sup>1</sup> Soziale Einrichtungen und Werke im öffentlichen Interesse im Sinne von Art. 37 Abs. 2 StGB sind namentlich:
+<sup>1</sup> Soziale Einrichtungen und Werke im öffentlichen Interesse im Sinne von Art. 79a Abs. 2 StGB sind namentlich: \*
 
 - a) Alters- und Pflegeheime, Spitäler und Kliniken;
 - b) Hilfswerke für Kranke, Invalide und Katastrophengeschädigte;
@@ -646,7 +692,9 @@ beschliesst:
 
 ###### § 69 Verfahren
 
-<sup>1</sup> Nach Urteilseingang setzt die Vollzugseinrichtung der verurteilten Person eine Frist an, sich zu melden.
+<sup>1</sup> Die Abteilung Strafvollzug kann der verurteilten Person auf Gesuch hin den Vollzug einer Freiheitsstrafe, einer Geldstrafe oder einer Busse in Form der gemeinnützigen Arbeit bewilligen. Die gemeinnützige Arbeit ist ausgeschlossen für den Vollzug einer Ersatzfreiheitsstrafe. \*
+
+<sup>1<sup>bis</sup></sup> Das Gesuch, eine Strafe in Form der gemeinnützigen Arbeit zu verbüssen, ist spätestens 60 Tage vor Strafantritt bzw. vor dem beabsichtigten Antritt der gemeinnützigen Arbeit schriftlich bei der Abteilung Strafvollzug einzureichen, welche nach Prüfung der formellen Voraussetzungen das Gesuch der Vollzugseinrichtung zur Stellungnahme überweist. \*
 
 <sup>2</sup> Die Vollzugseinrichtung hört die verurteilte Person an und bestimmt sodann die Art, die Form und den Zeitraum der zu leistenden gemeinnützigen Arbeit und kann diese an Auflagen und Bedingungen knüpfen. Angeordnete Lernprogramme werden an die Strafe angerechnet.
 
@@ -833,6 +881,46 @@ KB 15.02.2014
 | 13.09.2016 | 01.10.2016 | § 65 Abs. 5, lit. a) | aufgehoben | KB 17.09.2016 |
 | 13.09.2016 | 01.10.2016 | § 65 Abs. 5, lit. b) | aufgehoben | KB 17.09.2016 |
 | 13.09.2016 | 01.10.2016 | § 65 Abs. 5, lit. c) | aufgehoben | KB 17.09.2016 |
+| 12.12.2017 | 01.01.2018 | § 55a | eingefügt | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 55b | eingefügt | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 56 | Titel geändert | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 56 Abs. 1 | geändert | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 56 Abs. 2 | aufgehoben | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 60 Abs. 1, lit. a) | geändert | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 60 Abs. 1, lit. b) | geändert | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 60 Abs. 1, lit. c) | aufgehoben | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 60 Abs. 1<sup>bis</sup> | eingefügt | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 62 Abs. 1 | geändert | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 62 Abs. 1<sup>bis</sup> | eingefügt | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 62 Abs. 1<sup>ter</sup> | eingefügt | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 62 Abs. 1<sup>quater</sup> | eingefügt | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 63 Abs. 1, lit. a) | geändert | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 63 Abs. 1, lit. b) | geändert | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 63 Abs. 1, lit. c) | geändert | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 63 Abs. 1, lit. d) | geändert | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 63 Abs. 1, lit. e) | geändert | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 63 Abs. 1, lit. f) | geändert | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 63 Abs. 1, lit. g) | geändert | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 63 Abs. 1, lit. h) | geändert | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 63 Abs. 1, lit. i) | geändert | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 63 Abs. 1, lit. j) | geändert | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 63 Abs. 1, lit. k) | eingefügt | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 63 Abs. 2 | eingefügt | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 64a | eingefügt | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 65 Abs. 4 | geändert | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 65 Abs. 4, lit. a) | eingefügt | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 65 Abs. 4, lit. b) | eingefügt | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 65 Abs. 4, lit. c) | eingefügt | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 65 Abs. 4, lit. d) | eingefügt | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 65 Abs. 5 | aufgehoben | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 65 Abs. 6 | aufgehoben | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 65 Abs. 7 | aufgehoben | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 65 Abs. 8 | aufgehoben | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 66 Abs. 6 | eingefügt | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 67a | eingefügt | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 68 Abs. 1 | geändert | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 69 Abs. 1 | geändert | KB 16.12.2017 |
+| 12.12.2017 | 01.01.2018 | § 69 Abs. 1<sup>bis</sup> | eingefügt | KB 16.12.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -845,14 +933,54 @@ KB 15.02.2014
 | § 50 Abs. 1 | 13.09.2016 | 01.10.2016 | geändert | KB 17.09.2016 |
 | Titel 2.3.1. | 13.09.2016 | 01.10.2016 | geändert | KB 17.09.2016 |
 | § 52 Abs. 2, lit. a) | 13.09.2016 | 01.10.2016 | geändert | KB 17.09.2016 |
+| § 55a | 12.12.2017 | 01.01.2018 | eingefügt | KB 16.12.2017 |
+| § 55b | 12.12.2017 | 01.01.2018 | eingefügt | KB 16.12.2017 |
+| § 56 | 12.12.2017 | 01.01.2018 | Titel geändert | KB 16.12.2017 |
+| § 56 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
+| § 56 Abs. 2 | 12.12.2017 | 01.01.2018 | aufgehoben | KB 16.12.2017 |
+| § 60 Abs. 1, lit. a) | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
+| § 60 Abs. 1, lit. b) | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
+| § 60 Abs. 1, lit. c) | 12.12.2017 | 01.01.2018 | aufgehoben | KB 16.12.2017 |
+| § 60 Abs. 1<sup>bis</sup> | 12.12.2017 | 01.01.2018 | eingefügt | KB 16.12.2017 |
 | § 62 Abs. 1 | 13.09.2016 | 01.10.2016 | geändert | KB 17.09.2016 |
+| § 62 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
+| § 62 Abs. 1<sup>bis</sup> | 12.12.2017 | 01.01.2018 | eingefügt | KB 16.12.2017 |
+| § 62 Abs. 1<sup>ter</sup> | 12.12.2017 | 01.01.2018 | eingefügt | KB 16.12.2017 |
+| § 62 Abs. 1<sup>quater</sup> | 12.12.2017 | 01.01.2018 | eingefügt | KB 16.12.2017 |
+| § 63 Abs. 1, lit. a) | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
+| § 63 Abs. 1, lit. b) | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
+| § 63 Abs. 1, lit. c) | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
 | § 63 Abs. 1, lit. d) | 13.09.2016 | 01.10.2016 | geändert | KB 17.09.2016 |
+| § 63 Abs. 1, lit. d) | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
+| § 63 Abs. 1, lit. e) | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
+| § 63 Abs. 1, lit. f) | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
+| § 63 Abs. 1, lit. g) | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
+| § 63 Abs. 1, lit. h) | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
+| § 63 Abs. 1, lit. i) | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
+| § 63 Abs. 1, lit. j) | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
+| § 63 Abs. 1, lit. k) | 12.12.2017 | 01.01.2018 | eingefügt | KB 16.12.2017 |
+| § 63 Abs. 2 | 12.12.2017 | 01.01.2018 | eingefügt | KB 16.12.2017 |
 | § 64 Abs. 2 | 13.09.2016 | 01.10.2016 | geändert | KB 17.09.2016 |
+| § 64a | 12.12.2017 | 01.01.2018 | eingefügt | KB 16.12.2017 |
 | § 65 Abs. 1 | 13.09.2016 | 01.10.2016 | geändert | KB 17.09.2016 |
+| § 65 Abs. 4 | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
+| § 65 Abs. 4, lit. a) | 12.12.2017 | 01.01.2018 | eingefügt | KB 16.12.2017 |
+| § 65 Abs. 4, lit. b) | 12.12.2017 | 01.01.2018 | eingefügt | KB 16.12.2017 |
+| § 65 Abs. 4, lit. c) | 12.12.2017 | 01.01.2018 | eingefügt | KB 16.12.2017 |
+| § 65 Abs. 4, lit. d) | 12.12.2017 | 01.01.2018 | eingefügt | KB 16.12.2017 |
 | § 65 Abs. 5 | 13.09.2016 | 01.10.2016 | geändert | KB 17.09.2016 |
+| § 65 Abs. 5 | 12.12.2017 | 01.01.2018 | aufgehoben | KB 16.12.2017 |
 | § 65 Abs. 5, lit. a) | 13.09.2016 | 01.10.2016 | aufgehoben | KB 17.09.2016 |
 | § 65 Abs. 5, lit. b) | 13.09.2016 | 01.10.2016 | aufgehoben | KB 17.09.2016 |
 | § 65 Abs. 5, lit. c) | 13.09.2016 | 01.10.2016 | aufgehoben | KB 17.09.2016 |
+| § 65 Abs. 6 | 12.12.2017 | 01.01.2018 | aufgehoben | KB 16.12.2017 |
+| § 65 Abs. 7 | 12.12.2017 | 01.01.2018 | aufgehoben | KB 16.12.2017 |
+| § 65 Abs. 8 | 12.12.2017 | 01.01.2018 | aufgehoben | KB 16.12.2017 |
+| § 66 Abs. 6 | 12.12.2017 | 01.01.2018 | eingefügt | KB 16.12.2017 |
+| § 67a | 12.12.2017 | 01.01.2018 | eingefügt | KB 16.12.2017 |
+| § 68 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
+| § 69 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
+| § 69 Abs. 1<sup>bis</sup> | 12.12.2017 | 01.01.2018 | eingefügt | KB 16.12.2017 |
 
 [^1]: SR 311.0.
 [^2]: SR 312.0.
