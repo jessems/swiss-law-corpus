@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "930"
 title: "Spitalgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/930/versions/1819/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/930/versions/2049/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3325"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Spitalgesetz
 
-Vom 17.11.2011 (Stand 01.01.2013)
+Vom 17.11.2011 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -222,7 +222,7 @@ beschliesst:[^2]
 - c. die Kredite für gemeinwirtschaftliche Leistungen;
 - d. die Kredite für andere besondere Leistungen.
 
-<sup>3</sup> Er genehmigt die Jahresrechnung und den Geschäftsbericht.
+<sup>3</sup> Er nimmt die Jahresrechnung und den Geschäftsbericht zur Kenntnis. \*
 
 <sup>4</sup> Er nimmt die Spitalliste zur Kenntnis.
 
@@ -235,7 +235,7 @@ beschliesst:[^2]
 - a. Er legt den Rechnungsstandard fest;
 - b. er beantragt dem Landrat das Grundkapital;
 - c. er beantragt dem Landrat die Bewilligung von Krediten für gemeinwirtschaftliche und andere besondere Leistungen, die die Unternehmen im Auftrag des Kantons erfüllen;
-- d. er beantragt dem Landrat die Genehmigung der Jahresrechnung und des Geschäftsberichtes;
+- d. \* er genehmigt die Jahresrechnung und den Geschäftsbericht;
 - e. er wählt die Verwaltungsräte der Unternehmen und deren Präsidien;
 - f. er bestimmt die Eigentümerstrategie der Unternehmen;
 - g. er genehmigt die Überführung einzelner Betriebsbereiche in rechtlich eigenständige Einheiten und die Beteiligung an anderen Unternehmen.
@@ -357,7 +357,7 @@ GS 37.0867
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2970)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2972)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -365,13 +365,19 @@ GS 37.0867
 |---|---|---|---|---|
 | 17.11.2011 | 01.01.2012 | Erlass | Erstfassung | GS 37.0867 |
 | 19.09.2013 | 01.01.2013 | § 29 | aufgehoben | GS 38.314 |
+| 15.06.2017 | 01.01.2018 | § 19 Abs. 3 | geändert | GS 2017.077 |
+| 15.06.2017 | 01.01.2018 | § 20 Abs. 2, Bst. d. | geändert | GS 2017.077 |
+| 15.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.077 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 17.11.2011 | 01.01.2012 | Erstfassung | GS 37.0867 |
+| § 19 Abs. 3 | 15.06.2017 | 01.01.2018 | geändert | GS 2017.077 |
+| § 20 Abs. 2, Bst. d. | 15.06.2017 | 01.01.2018 | geändert | GS 2017.077 |
 | § 29 | 19.09.2013 | 01.01.2013 | aufgehoben | GS 38.314 |
+| Anhang 1 | 15.06.2017 | 01.01.2018 | Inhalt geändert | GS 2017.077 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: in der Volksabstimmung vom 11. März 2012 angenommen.
