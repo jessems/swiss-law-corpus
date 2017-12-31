@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "901.100"
 title: "Verordnung zum Gesetz über die Regionalpolitik"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/99319/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/99320/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19428"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordonnance
 sur la loi sur la politique régionale
-du 09.12.2009 (état 01.01.2014)
+du 09.12.2009 (état 01.01.2018)
 
 Le Conseil d'Etat du canton du Valais
 vu les articles 15, 31 et 38 de la Constitution cantonale;
@@ -407,36 +407,32 @@ La présente ordonnance abroge le règlement sur l'aide en matière d'investisse
 
 A1 Annexe 1 aux articles 3 alinéa 2 et 15
 Art. A1-1
-En qualité de zones au sens de l’article 3 alinéa 2 et 15 de l’ordonnance
-sont valables:
+En qualité de zones au sens de l'article 3 alinéa 2 et de l'article 15 de l'ordonnance sont valables: *
 1
 
-a)
-b)
+a) *
+b) *
 c)
-d)
-e)
-f)
-g)
+d) *
+
+Conches: Bellwald, Lax, Binn, Obergoms, Ernen, Goms;
+Rarogne oriental: Bister, Bettmeralp, Grengiols;
+Brigue: Simplon, Zwischbergen;
+Viège: Eisten, Saas Grund, Embd, Staldenried, Randa, Törbel, Saas
+Almagell, Visperterminen, Saas Balen;
+e) * Rarogne occidental: Blatten, Ferden, Eischoll, Kippel;
+f) * Loèche: Albinen, Oberems, Ergisch, Guttet-Feschel, Inden;
+g) * Herens: Evolène, Saint-Martin, Hérémence, Mont-Noble;
+h)
+Martigny: Isérables, Trient;
 8
 
-Conches: Bellwald, Binn, Blitzingen, Ernen, Grafschaft, Münster-Geschinen, Niederwald, Obergoms, Reckingen-Gluringen;
-Rarogne oriental: Bettmeralp, Bister, Gregniols;
-Brigue: Simplon, Zwischbergen;
-Viège: Eisten, Embd, Randa, Saas Almagell, Saas Balen, Saas
-Grund, Staldenried, Törbel, Visperterminen;
-Rarogne occidental: Blatten, Bürchen, Eischoll, Ferden, Kippel, Unterbäch;
-Loèche: Albinen, Ergisch, Guttet-Feschel, Oberems;
-Hérens: Evolène, Hérémence, Mont-Noble, Saint-Martin;
-
 901.100
-h)
-i)
-j)
+i) *
+j) *
 
-Martigny: Isérables, Trient;
-Entremont: Bourg-St-Pierre, Liddes;
-Saint-Maurice: Finhaut.
+Entremont: Bourg-Saint-Pierre, Liddes;
+St-Maurice: Finhaut.
 
 9
 
@@ -466,18 +462,45 @@ BO/Abl. 51/2009
 18.12.2013
 18.12.2013
 18.12.2013
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
 
 01.01.2012
 01.01.2012
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Art. 14 al. 1
 Art. 14 al. 3
 Art. 3 al. 4
 Art. 3 al. 5
 Art. 3 al. 6
+Art. A1-1 al. 1
+Art. A1-1 al. 1, a)
+Art. A1-1 al. 1, b)
+Art. A1-1 al. 1, d)
+Art. A1-1 al. 1, e)
+Art. A1-1 al. 1, f)
+Art. A1-1 al. 1, g)
+Art. A1-1 al. 1, i)
+Art. A1-1 al. 1, j)
 
 première
 version
@@ -486,6 +509,15 @@ abrogé
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 10
 
@@ -494,6 +526,15 @@ BO/Abl. 52/2011
 BO/Abl. 3/2014
 BO/Abl. 3/2014
 BO/Abl. 3/2014
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
 
 901.100
 
@@ -515,18 +556,45 @@ Art. 3 al. 5
 Art. 3 al. 6
 Art. 14 al. 1
 Art. 14 al. 3
+Art. A1-1 al. 1
+Art. A1-1 al. 1, a)
+Art. A1-1 al. 1, b)
+Art. A1-1 al. 1, d)
+Art. A1-1 al. 1, e)
+Art. A1-1 al. 1, f)
+Art. A1-1 al. 1, g)
+Art. A1-1 al. 1, i)
+Art. A1-1 al. 1, j)
 
 18.12.2013
 18.12.2013
 18.12.2013
 21.12.2011
 21.12.2011
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
 
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2012
 01.01.2012
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Modification
 
@@ -539,6 +607,15 @@ introduit
 introduit
 modifié
 abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 BO/Abl. 51/2009
 BO/Abl. 3/2014
@@ -546,5 +623,14 @@ BO/Abl. 3/2014
 BO/Abl. 3/2014
 BO/Abl. 52/2011
 BO/Abl. 52/2011
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
 
 11

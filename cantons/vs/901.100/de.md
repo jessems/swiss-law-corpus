@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "901.100"
 title: "Verordnung zum Gesetz über die Regionalpolitik"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/99319/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/99320/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19428"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zum Gesetz über die Regionalpolitik
-vom 09.12.2009 (Stand 01.01.2014)
+vom 09.12.2009 (Stand 01.01.2018)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 15, 31 und 38 der Kantonsverfassung;
@@ -399,32 +399,26 @@ Diese Verordnung ersetzt das Reglement über Investitionshilfe zu Gunsten von In
 901.100
 A1 Anhang 1 zu Artikeln 3 Absatz 2 und 15
 Art. A1-1
+Als Gebiete im Sinne von Artikel 3 Absatz 2 und von Artikel 15 der Verordnung gelten: *
 1
 
-Als Gebiete im Sinne von Art. 3 Abs. 2 und Art. 15 der Verordnung gelten:
-
-a)
-b)
+a) *
+b) *
 c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
+d) *
 
-Goms: Bellwald, Binn, Blitzingen, Ernen, Grafschaft, Münster-Geschinen, Niederwald, Obergoms, Reckingen-Gluringen;
-Östlich-Raron: Bettmeralp, Bister, Gregniols;
+Goms: Bellwald, Lax, Binn, Obergoms, Ernen, Goms;
+Östlich Raron: Bister, Bettmeralp, Grengiols;
 Brig: Simplon, Zwischbergen;
-Visp: Eisten, Embd, Randa, Saas Almagell, Saas Balen, Saas Grund,
-Staldenried, Törbel, Visperterminen;
-Westlich-Raron: Blatten, Bürchen, Eischoll, Ferden, Kippel, Unterbäch;
-Leuk: Albinen, Ergisch, Guttet-Feschel, Oberems;
-Hérens: Evolène, Hérémence, Mont-Noble, Saint-Martin;
+Visp: Eisten, Saas Grund, Embd, Staldenried, Randa, Törbel, Saas
+Almagell, Visperterminen, Saas Balen;
+e) * Westlich Raron: Blatten, Ferden, Eischoll, Kippel;
+f) * Leuk: Albinen, Oberems, Ergisch, Guttet-Feschel, Inden;
+g) * Herens: Evolène, Saint-Martin, Hérémence, Mont-Noble;
+h)
 Martigny: Isérables, Trient;
-Entremont: Bourg-St-Pierre, Liddes;
-Saint-Maurice: Finhaut.
+i) * Entremont: Bourg-Saint-Pierre, Liddes;
+j) * St. Maurice: Finhaut;
 
 9
 
@@ -438,6 +432,15 @@ Beschluss
 18.12.2013
 18.12.2013
 18.12.2013
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
 
 10
 
@@ -448,6 +451,15 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -456,6 +468,15 @@ Art. 14 Abs. 3
 Art. 3 Abs. 4
 Art. 3 Abs. 5
 Art. 3 Abs. 6
+Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1, a)
+Art. A1-1 Abs. 1, b)
+Art. A1-1 Abs. 1, d)
+Art. A1-1 Abs. 1, e)
+Art. A1-1 Abs. 1, f)
+Art. A1-1 Abs. 1, g)
+Art. A1-1 Abs. 1, i)
+Art. A1-1 Abs. 1, j)
 
 Änderung
 Erstfassung
@@ -464,6 +485,15 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Quelle Publikation
 BO/Abl. 51/2009
@@ -472,6 +502,15 @@ BO/Abl. 52/2011
 BO/Abl. 3/2014
 BO/Abl. 3/2014
 BO/Abl. 3/2014
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
 
 901.100
 
@@ -483,6 +522,15 @@ Art. 3 Abs. 5
 Art. 3 Abs. 6
 Art. 14 Abs. 1
 Art. 14 Abs. 3
+Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1, a)
+Art. A1-1 Abs. 1, b)
+Art. A1-1 Abs. 1, d)
+Art. A1-1 Abs. 1, e)
+Art. A1-1 Abs. 1, f)
+Art. A1-1 Abs. 1, g)
+Art. A1-1 Abs. 1, i)
+Art. A1-1 Abs. 1, j)
 
 Beschluss
 09.12.2009
@@ -491,6 +539,15 @@ Beschluss
 18.12.2013
 21.12.2011
 21.12.2011
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
 
 Inkrafttreten
 01.01.2010
@@ -499,6 +556,15 @@ Inkrafttreten
 01.01.2014
 01.01.2012
 01.01.2012
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Änderung
 Erstfassung
@@ -507,6 +573,15 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Quelle Publikation
 BO/Abl. 51/2009
@@ -515,5 +590,14 @@ BO/Abl. 3/2014
 BO/Abl. 3/2014
 BO/Abl. 52/2011
 BO/Abl. 52/2011
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
 
 11
