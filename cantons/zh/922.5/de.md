@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "922.5"
 title: "Wildschadenverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://zh.odat.ch/cc/922.5-064.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/922.5-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22501"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -51,13 +51,13 @@ Werden die vom Amt für Landschaft und Natur verfügten Rehwildabschüsse in ein
 
 ###### § 5 Zuständigkeit
 
-<sup>1</sup> Streitigkeiten über die Erstellung und Beseitigung von Schutzeinrichtungen entscheidet der Gemeinderat.
+<sup>1</sup> Streitigkeiten über die Erstellung und Beseitigung von Schutzeinrichtungen entscheidet der Gemeindevorstand[^5].
 
-<sup>2</sup> Gegen diesen Entscheid kann Rekurs an die Baudirektion[^5] erhoben werden.
+<sup>2</sup> Gegen diesen Entscheid kann Rekurs an die Baudirektion[^6] erhoben werden.
 
 ## 2. Wildschadenverhütung in der offenen Flur
 
-###### § 6[^6] Schutzmassnahmen
+###### § 6[^7] Schutzmassnahmen
 
 <sup>1</sup> Die Bewirtschafterin oder der Bewirtschafter erstellt im Einvernehmen mit der Jagdgesellschaft und der Fischerei- und Jagdverwaltung die notwendigen Wildschadenverhütungsmassnahmen.
 
@@ -74,7 +74,7 @@ Werden die vom Amt für Landschaft und Natur verfügten Rehwildabschüsse in ein
 - a. Nachsaaten und die Instandstellung von Feldkulturen,
 - b. das Ergreifen weiterer Kulturmassnahmen zur Vermeidung wildschadenbedingter Ertragsausfälle in Folgekulturen.
 
-###### § 7[^6] Wildaustritt
+###### § 7[^7] Wildaustritt
 
 Beiträge an Schutzmassnahmen werden nur ausgerichtet, wenn vom Waldrand ein Abstand von mindestens fünf Metern eingehalten wird.
 
@@ -94,9 +94,9 @@ Streitigkeiten über die Erstellung und Beseitigung von Schutzmassnahmen entsche
 
 ###### § 11 Beitragsvoraussetzungen
 
-<sup>1</sup> Beiträge werden nur ausgerichtet für Massnahmen, die den Richtlinien der Baudirektion[^5] entsprechen.
+<sup>1</sup> Beiträge werden nur ausgerichtet für Massnahmen, die den Richtlinien der Baudirektion[^6] entsprechen.
 
-<sup>2</sup> und[^5]. . .[^2]
+<sup>2</sup> und[^6]. . .[^2]
 
 ###### § 12 Eigenleistung der Jagdgesellschaft, verfügbares Material
 
@@ -110,17 +110,17 @@ Die Jagdgesellschaft ist verpflichtet, an Besprechungen zur Planung von Schutzma
 
 # II. Ermittlung und Entschädigung von Wildschaden
 
-###### § 14[^6] Meldung des Schadens
+###### § 14[^7] Meldung des Schadens
 
 <sup>1</sup> Geschädigte melden einen Wildschaden sofort nach der Feststellung der von der Jagdgesellschaft bezeichneten Stelle.
 
 <sup>2</sup> Das für Wildschäden zuständige Mitglied der Jagdgesellschaft vereinbart mit der oder dem Geschädigten umgehend die zu ergreifenden Sofortmassnahmen, um weitere Schäden möglichst zu verhindern.
 
-###### § 15[^6] Ermittlung des Schadens, Entschädigungsansätze
+###### § 15[^7] Ermittlung des Schadens, Entschädigungsansätze
 
 <sup>1</sup> Die Baudirektion legt das Verfahren zur Ermittlung und die Ansätze zur Entschädigung von Wildschäden fest.
 
-<sup>2</sup> Sie bestimmt eine Fachperson, die mit den Parteien die Höhe des Wildschadens ermittelt. Im Übrigen richtet sich das Verfahren nach §§ 21 ff.
+<sup>2</sup> Sie bestimmt eine Fachperson, die mit den Parteien die Höhe des Wildschadens ermittelt. Im Übrigen richtet sich das Verfahren nach §§ 21ff.
 
 ###### § 16 Schätzung des Schadens – a. An Waldbäumen
 
@@ -171,7 +171,7 @@ Die Jagdgesellschaft hat den Wildschaden zu ersetzen.
 
 <sup>1</sup> Kann nicht sofort eine Einigung über die Höhe des Wildschadens erzielt werden, kommt das Schiedsverfahren gemäss § 46 des Jagdgesetzes[^4] zur Anwendung.
 
-<sup>2</sup> Den Vorsitz des Schiedsgerichts führt der vom Gemeinderat gewählte Schiedsrichter.
+<sup>2</sup> Den Vorsitz des Schiedsgerichts führt der vom Gemeindevorstand[^5] gewählte Schiedsrichter.
 
 ###### § 22 Inhalt der Klage
 
@@ -209,7 +209,7 @@ Soweit das Gesetz nichts anderes bestimmt, gilt diese Verordnung sinngemäss auc
 
 ###### § 29 Ausführungsbestimmungen
 
-Die Baudirektion[^5] erlässt Richtlinien, insbesondere
+Die Baudirektion[^6] erlässt Richtlinien, insbesondere
 
 - a. über die Anforderungen an die beitragsberechtigten Schutzmassnahmen,
 - b. über die anrechenbaren Kosten für Schutzmassnahmen,
@@ -227,5 +227,6 @@ Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 [^2]: Aufgehoben durch RRB vom 17. Dezember 2008 (OS 64, 4; ABl 2009, 39). In Kraft seit 1. Januar 2009.
 [^3]: Eingefügt durch RRB vom 17. Dezember 2008 (OS 64, 4; ABl 2009, 39). In Kraft seit 1. Januar 2009.
 [^4]: LS 922.1.
-[^5]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
-[^6]: Fassung gemäss RRB vom 17. Dezember 2008 (OS 64, 4; ABl 2009, 39). In Kraft seit 1. Januar 2009.
+[^5]: Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
+[^6]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
+[^7]: Fassung gemäss RRB vom 17. Dezember 2008 (OS 64, 4; ABl 2009, 39). In Kraft seit 1. Januar 2009.
