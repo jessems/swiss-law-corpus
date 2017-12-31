@@ -1,19 +1,19 @@
 ---
 jurisdiction: "BL"
 number: "350.115"
-title: "Reglement über die Versicherungsprämien und die Brandschutzabgaben"
+title: "Reglement über die Versicherungsprämien und die Präventions- und Interventionsbeiträge"
 lang: "de"
-version: "2017-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/350.115/versions/1750/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/350.115/versions/2136/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2702"
 format: "lexwork"
 ---
 
 350.115
 
-Reglement über die Versicherungsprämien und die Brandschutzabgaben
+Reglement über die Versicherungsprämien und die Präventions- und Interventionsbeiträge \*
 
-Vom 18.02.2015 (Stand 01.01.2017)
+Vom 18.02.2015 (Stand 01.01.2018)
 
 Die Verwaltungskommission der Basellandschaftlichen Gebäudeversicherung,
 
@@ -29,9 +29,13 @@ beschliesst:
 
 <sup>3</sup> Der Index der Versicherungswerte für das Jahr 2017 beträgt 137 Punkte. \*
 
-# 1 Gebäude-Feuer- und Gebäude-Elementarschadenversicherung, Tarifsätze (Versicherungsprämie, Brandschutzabgabe) je CHF 1'000 Versicherungswert
+<sup>4</sup> Der lndex der Versicherungswerte für das Jahr 2018 beträgt 137 Punkte. \*
 
-###### § 2 Grundprämien und Brandschutzabgaben nach Gebäudeklassen (aufgrund der Bauart des Gebäudes)
+<sup>5</sup> Der Index der Prämien der Grundstückversicherung für das Jahr 2018 beträgt 137 Punkte. \*
+
+# 1 Gebäude-Feuer- und Gebäude-Elementarschadenversicherung, Tarifsätze (Versicherungsprämie, Präventions- und Interventionsbeitrag) je CHF 1'000 Versicherungswert \*
+
+###### § 2 Grundprämien und Präventions- und Interventionsbeiträge nach Gebäudeklassen (aufgrund der Bauart des Gebäudes) \*
 
 <sup>1</sup> Versicherungsprämiensatz:
 
@@ -40,7 +44,7 @@ beschliesst:
 - c. Gebäudeklasse 3:
 - d. Minimalbetrag pro Objekt:
 
-<sup>2</sup> Brandschutzabgabesatz:
+<sup>2</sup> Präventions- und Interventionsbeitragssatz: \*
 
 - a. Gebäudeklasse 1:
 - b. Gebäudeklasse 2:
@@ -64,7 +68,7 @@ beschliesst:
 - g. Betriebsklasse 7
 - h. Betriebsklasse 8
 
-<sup>3</sup> Brandschutzabgabesatz:
+<sup>3</sup> Präventions- und Interventionsbeitragssatz: \*
 
 - a. Betriebsklasse 1
 - b. Betriebsklasse 2
@@ -87,29 +91,41 @@ beschliesst:
 
 ###### § 6 Grundstückversicherung
 
+<sup>1<sup>bis</sup></sup> Der Index der Prämien für das Jahr 2018 beträgt 137 Punkte. \*
+
 <sup>1</sup> Die Prämien der Grundstückversicherung betragen:
 
-- a. Grundtaxe je Eigentümer und Rechnung
-- b. Flächenbeitrag pro 10 Aren Grundbesitz
+- a. \* Grundtaxe pro Grundstück (für Eigentümer mit mehreren Grundstücken werden die Grundtaxen bis zu 6 Grundstücken voll verrechnet, für weitere Grundstücke können die Grundtaxen in Form eines Rabattes teilweise oder ganz erlassen werden)
+- b. \* Flächenbeitrag pro angebrochenen 10 Aren und pro Grundstück
 
 ###### § 7 Gebäude-Wasserschadenversicherung
 
-<sup>1</sup> Der Prämientarif je CHF 1'000 Versicherungswert für die freiwillige Wasserschadenversicherung beträgt (Basisdeckung, degressive Prämie je CHF 1'000 Versicherungswert):
+<sup>1</sup> … \*
 
-- a. bis CHF 1 Million
-- b. CHF 1 bis 2 Millionen
-- c. CHF 2 bis 3 Millionen
-- d. CHF 3 bis 5 Millionen
-- e. CHF 5 bis 10 Millionen
-- f. CHF 10 bis 50 Millionen
-- g. über CHF 50 Millionen
-- h. Jahres-Minimal-Prämie pro Objekt
+<sup>1<sup>bis</sup></sup> Die Prämientarife je CHF 1'000 Versicherungswert für die freiwilligen Wasserschadenversicherungen betragen (degressive Prämien je CHF 1'000 Versicherungswert): \*
 
-Zusatzdeckung Wasser plus: Ab 1. Januar 2005 beträgt der Zuschlag dafür 15% der Jahresprämie der Basisdeckung.
+- a. Produkt Wasser Basis:
+  -  bis CHF 1 Million
+  -  CHF 1 bis 2 Millionen
+  -  CHF 2 bis 3 Millionen
+  -  CHF 3 bis 5 Millionen
+  -  CHF 5 bis 10 Millionen
+  -  CHF 10 bis 50 Millionen
+  -  über CHF 50 Millionen
+  -  Jahresminimalprämie pro Objekt
+- b. Produkt Wasser Plus:
+  -  bis CHF 1 Million
+  -  CHF 1 bis 2 Millionen
+  -  CHF 2 bis 3 Millionen
+  -  CHF 3 bis 5 Millionen
+  -  CHF 5 bis 10 Millionen
+  -  CHF 10 bis 50 Millionen
+  -  über CHF 50 Millionen
+  -  Jahresminimalprämie pro Objekt
 
 ###### § 8 Mahngebühren
 
-<sup>1</sup> Für ausstehende Versicherungsprämien und Brandschutzabgaben kann pro Mahnung eine Bearbeitungsgebühr von CHF 30 in Rechnung gestellt werden.
+<sup>1</sup> Für ausstehende Versicherungsprämien und Präventions- und Interventionsbeiträge kann pro Mahnung eine Bearbeitungsgebühr von CHF 30 in Rechnung gestellt werden. \*
 
 GS 2015.020
 
@@ -120,13 +136,39 @@ GS 2015.020
 | 18.02.2015 | 01.01.2015 | Erlass | Erstfassung | GS 2015.020 |
 | 16.09.2015 | 01.01.2016 | § 1 Abs. 2 | eingefügt | GS 2016.087 |
 | 14.09.2016 | 01.01.2017 | § 1 Abs. 3 | eingefügt | GS 2016.088 |
+| 20.09.2017 | 01.01.2018 | Erlasstitel | geändert | GS 2017.090 |
+| 20.09.2017 | 01.01.2018 | § 1 Abs. 4 | eingefügt | GS 2017.090 |
+| 20.09.2017 | 01.01.2018 | § 1 Abs. 5 | eingefügt | GS 2017.090 |
+| 20.09.2017 | 01.01.2018 | Titel 1 | geändert | GS 2017.090 |
+| 20.09.2017 | 01.01.2018 | § 2 | Titel geändert | GS 2017.090 |
+| 20.09.2017 | 01.01.2018 | § 2 Abs. 2 | geändert | GS 2017.090 |
+| 20.09.2017 | 01.01.2018 | § 3 Abs. 3 | geändert | GS 2017.090 |
+| 20.09.2017 | 01.01.2018 | § 6 Abs. 1<sup>bis</sup> | eingefügt | GS 2017.090 |
+| 20.09.2017 | 01.01.2018 | § 6 Abs. 1, Bst. a. | geändert | GS 2017.090 |
+| 20.09.2017 | 01.01.2018 | § 6 Abs. 1, Bst. b. | geändert | GS 2017.090 |
+| 20.09.2017 | 01.01.2018 | § 7 Abs. 1 | aufgehoben | GS 2017.090 |
+| 20.09.2017 | 01.01.2018 | § 7 Abs. 1<sup>bis</sup> | eingefügt | GS 2017.090 |
+| 20.09.2017 | 01.01.2018 | § 8 Abs. 1 | geändert | GS 2017.090 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 18.02.2015 | 01.01.2015 | Erstfassung | GS 2015.020 |
+| Erlasstitel | 20.09.2017 | 01.01.2018 | geändert | GS 2017.090 |
 | § 1 Abs. 2 | 16.09.2015 | 01.01.2016 | eingefügt | GS 2016.087 |
 | § 1 Abs. 3 | 14.09.2016 | 01.01.2017 | eingefügt | GS 2016.088 |
+| § 1 Abs. 4 | 20.09.2017 | 01.01.2018 | eingefügt | GS 2017.090 |
+| § 1 Abs. 5 | 20.09.2017 | 01.01.2018 | eingefügt | GS 2017.090 |
+| Titel 1 | 20.09.2017 | 01.01.2018 | geändert | GS 2017.090 |
+| § 2 | 20.09.2017 | 01.01.2018 | Titel geändert | GS 2017.090 |
+| § 2 Abs. 2 | 20.09.2017 | 01.01.2018 | geändert | GS 2017.090 |
+| § 3 Abs. 3 | 20.09.2017 | 01.01.2018 | geändert | GS 2017.090 |
+| § 6 Abs. 1<sup>bis</sup> | 20.09.2017 | 01.01.2018 | eingefügt | GS 2017.090 |
+| § 6 Abs. 1, Bst. a. | 20.09.2017 | 01.01.2018 | geändert | GS 2017.090 |
+| § 6 Abs. 1, Bst. b. | 20.09.2017 | 01.01.2018 | geändert | GS 2017.090 |
+| § 7 Abs. 1 | 20.09.2017 | 01.01.2018 | aufgehoben | GS 2017.090 |
+| § 7 Abs. 1<sup>bis</sup> | 20.09.2017 | 01.01.2018 | eingefügt | GS 2017.090 |
+| § 8 Abs. 1 | 20.09.2017 | 01.01.2018 | geändert | GS 2017.090 |
 
 [^1]: GS 27.690, SGS 350
