@@ -4,8 +4,8 @@ sr: "641.207.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/834"
 title: "Ordinanza del DFF dell' 11 dicembre 2009 concernente l'interesse moratorio e rimuneratorio"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/834/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-834-20170101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/834/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-834-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ concernente l’interesse moratorio e rimuneratorio
 
 641.207.1
 
-dell’11 dicembre 2009 (Stato 1° gennaio 2017)
+dell’11 dicembre 2009 (Stato 1° gennaio 2018)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 74 capoverso 4 della legge del 18 marzo 20051 sulle dogane (LD);
@@ -58,7 +58,7 @@ d’affari;
 
 f.9
 
-in caso di pagamento tardivo delle imposte dovute in base alla LIOm.
+in caso di pagamento tardivo delle imposte dovute in base alla LIOm;
 
 RU 2009 6835
 1
@@ -80,8 +80,8 @@ all. n. II 5. RU 2009 5203 art. 110]
 [RU 1994 1464, 1995 4669, 1996 2378, 1997 2779 n. II 37, 1998 1801]
 8
 [CS 6 178; RU 1950 1467 art. 4, 5, 1954 1316 art. 2, 1958 471, 1959 1343 art. 11
-n. IV 1625 n. I lett. b 1699, 1971 941, 1973 644 n. II 2 1061, 1974 1857 all. n. 28, 1982
-142, 1987 2474, 1992 288 all. n. 27. RU 1994 1464 art. 82]
+n. IV 1625 n. I lett. b 1699, 1971 941, 1973 644 n. II 2 1061, 1974 1857 all. n. 28,
+1982 142, 1987 2474, 1992 288 all. n. 27. RU 1994 1464 art. 82]
 9
 Introdotta dall’art. 13 dell’O del DFF del 22 nov. 2013 sulle agevolazioni fiscali per
 l’imposta sugli oli minerali, in vigore dal 1° gen. 2014 (RU 2013 4489).
@@ -92,6 +92,8 @@ l’imposta sugli oli minerali, in vigore dal 1° gen. 2014 (RU 2013 4489).
 
 Imposte
 
+g.10 in caso di pagamento tardivo delle imposte dovute in base alla legge del
+21 giugno 193211 sull’alcool.
 2 Il tasso di interesse annuo ammonta al:
 
 a.
@@ -112,19 +114,19 @@ d.
 
 e.
 
-5 % fino al 30 giugno 1990.10
+5 % fino al 30 giugno 1990.12
 
 3 L’interesse
 
 moratorio viene riscosso unicamente se ammonta ad almeno
 100 franchi. È fatto salvo l’interesse moratorio per crediti fatti valere nell’ambito di
-una procedura d’esecuzione forzata.11
+una procedura d’esecuzione forzata.13
 
 4 In caso di riscossione posticipata dell’imposta sull’importazione non viene riscosso
 
 alcun interesse moratorio ai sensi del capoverso 1 lettere a, c o d se all’atto
 dell’importazione l’importatore era registrato come contribuente sul territorio svizzero e se egli avesse potuto dedurre a titolo di imposta precedente l’imposta dovuta
-all’Amministrazione federale delle dogane.12
+all’Amministrazione federale delle dogane.14
 Art. 2
 
 Interesse rimuneratorio
@@ -137,32 +139,33 @@ in caso di rimborso tardivo delle imposte secondo gli articoli 61 e 88 capoverso
 
 b.
 
-in caso di restituzione tardiva dei tributi doganali secondo l’articolo 74
-capoverso 3 LD e l’articolo 188 OD;
+in caso di restituzione tardiva dei tributi doganali secondo l’articolo 74 capoverso 3 LD e l’articolo 188 OD;
 
 c.
 
-in caso di rimborso tardivo delle imposte dovute in base alla legge del 2 settembre 199913 sull’IVA;
+in caso di rimborso tardivo delle imposte dovute in base alla legge del 2 settembre 199915 sull’IVA;
 
 d.
 
 in caso di rimborso tardivo delle imposte dovute in base all’ordinanza del
-22 giugno 199414 sull’IVA;
+22 giugno 199416 sull’IVA;
 
-e.15 in caso di restituzione tardiva dell’imposta sugli oli minerali e del supplemento fiscale sugli oli minerali gravante i carburanti secondo l’articolo 106a
-dell’ordinanza del 20 novembre 199616 sull’imposizione degli oli minerali.
-
+e.17 in caso di restituzione tardiva dell’imposta sugli oli minerali e del supplemento fiscale sugli oli minerali gravante i carburanti secondo l’articolo 106a
+dell’ordinanza del 20 novembre 199618 sull’imposizione degli oli minerali;
 10
 11
 12
 13
-
 14
 15
+
 16
 
 2
 
+Introdotta dal n. II 8 dell’all. 2 all’O del 15 set. 2017 sull’acol, in vigore dal 1° gen. 2018
+(RU 2017 5161).
+RS 680
 Nuovo testo giusta il n. I dell’O del DFF del 24 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 6203).
 Nuovo testo giusta il n. I dell’O del DFF del 13 set. 2016, in vigore dal 1° gen. 2017
@@ -173,14 +176,12 @@ Introdotto dal n. I dell’O del DFF del 13 set. 2016, in vigore dal 1° gen. 20
 2006 2197 all. n. 52 2673 3243 5379 all. n. II 5, 2007 1411 all. n. 7 3425 all. n. 1 6637
 all. n. II 5. RU 2009 5203 art. 110]
 [RU 1994 1464, 1995 4669, 1996 2378, 1997 2779 n. II 37, 1998 1801]
-Introdotta dall’art. 13 dell’O del DFF del 22 nov. 2013 sulle agevolazioni fiscali per
-l’imposta sugli oli minerali, in vigore dal 1° gen. 2014 (RU 2013 4489).
-RS 641.611
 
 Interesse moratorio e rimuneratorio. O del DFF
 
 641.207.1
 
+f.19 in caso di restituzione tardiva dell’imposta sulle bevande distillate conformemente all’articolo 73 dell’ordinanza del 15 settembre 201720 sull’alcol.
 2 Il tasso di interesse annuo ammonta al:
 
 a.
@@ -193,7 +194,7 @@ b.
 
 c.
 
-5 % dal 1° gennaio 1995 al 31 dicembre 2009.17
+5 % dal 1° gennaio 1995 al 31 dicembre 2009.21
 
 3 L’interesse rimuneratorio viene corrisposto unicamente se ammonta ad almeno
 
@@ -202,7 +203,7 @@ Art. 3
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DFF del 4 aprile 200718 concernente l’interesse moratorio e rimuneratorio è abrogata.
+L’ordinanza del DFF del 4 aprile 200722 concernente l’interesse moratorio e rimuneratorio è abrogata.
 Art. 4
 
 Entrata in vigore
@@ -211,7 +212,17 @@ La presente ordinanza entra in vigore il 1° gennaio 2010.
 
 17
 18
+19
+20
+21
+22
 
+Introdotta dall’art. 13 dell’O del DFF del 22 nov. 2013 sulle agevolazioni fiscali per
+l’imposta sugli oli minerali, in vigore dal 1° gen. 2014 (RU 2013 4489).
+RS 641.611
+Introdotta dal n. II 8 dell’all. 2 all’O del 15 set. 2017 sull’acol, in vigore dal 1° gen. 2018
+(RU 2017 5161).
+RS 680.11
 Nuovo testo giusta il n. I dell’O del DFF del 24 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 6203).
 [RU 2007 1801]
