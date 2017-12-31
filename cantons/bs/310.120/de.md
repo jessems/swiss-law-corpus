@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.120"
 title: "Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen"
 lang: "de"
-version: "2016-05-12"
-source: "https://www.lexfind.ch/tolv/18872/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/18874/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4394"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Bewilligungsverordnung
 
 Verordnung über die Fachpersonen und Betriebe im
 Gesundheitswesen (Bewilligungsverordnung)
-Vom 6. Dezember 2011 (Stand 12. Mai 2016)
+Vom 6. Dezember 2011 (Stand 1. Januar 2018)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf die §§ 21 bis 49 und § 65 des Gesundheitsgesetzes
 (GesG) vom 21. September 2011 1) und Art. 34ff. des Bundesgesetzes
@@ -26,18 +26,18 @@ Psychologieberufe (Psychologieberufegesetz, PsyG) vom 18. März
 beschliesst:
 
 I. Geltungsbereich
-§ 1.
+§ 1
 Diese Verordnung regelt die Pflichten der Fachpersonen und Betriebe im Gesundheitswesen (Fachpersonen und Betriebe).
 1
 
 II. Zuständigkeiten
 II.1. Aufsicht und Vollzug
-§ 2.
+§ 2
 Das Gesundheitsdepartement ist für die Aufsicht über die Fachpersonen und Betriebe sowie für den Vollzug dieser Verordnung zuständig, soweit nicht eine andere Behörde bezeichnet ist.
 1
 
 II.2. Gesundheitspolizeiliche Massnahmen
-§ 3.
+§ 3
 Die gesundheitspolizeilichen Funktionsträgerinnen und Funktionsträger sind berechtigt, gesundheitspolizeiliche Massnahmen zu ergreifen oder zu verfügen.
 1
 
@@ -55,7 +55,7 @@ SR 935.81.
 Medizinalpersonen / Komplementärmedizin
 
 II.3. Bewilligungsbehörden
-§ 4.
+§ 4
 
 Medizinische Dienste 4)
 
@@ -135,7 +135,7 @@ Eingefügt am 22. Dezember 2015, wirksam seit 1. Januar
 
 Bewilligungsverordnung
 
-§ 5.
+§ 5
 
 310.120
 
@@ -163,7 +163,7 @@ Kanton Basel-Stadt aus medizinische Ferndienstleistungen
 anbieten.
 1
 
-§ 6.
+§ 6
 
 Gesundheitsversorgung
 
@@ -223,7 +223,7 @@ Medizinalpersonen / Komplementärmedizin
 
 III. Bewilligungs- und Meldepflichten
 III.1. Bewilligungspflicht
-§ 7.
+§ 7
 Die selbstständige Ausübung der in § 30 Abs. 1 GesG genannten
 Berufe und Tätigkeiten sowie die Führung eines Betriebs gemäss § 36
 Abs. 1 GesG ist bewilligungspflichtig, sofern nichts anderes bestimmt
@@ -239,7 +239,7 @@ der Bewilligungs- und Meldepflicht befreit.
 1
 
 III.2. Bewilligung zur eingeschränkten Berufsausübung
-§ 8.
+§ 8
 Auf Antrag wird bei Aufgabe der selbstständigen Praxistätigkeit die
 Bewilligung zur selbstständigen Berufsausübung auf die Betreuung
 und Behandlung von Angehörigen und nahen Bekannten eingeschränkt.
@@ -249,7 +249,7 @@ leitender Stellung tätig waren, werden in Bezug auf Abs. 1 den selbstständigen
 1
 
 III.3. Meldepflicht gemäss Art. 35 MedBG und Art. 23 PsyG 18)
-§ 9.
+§ 9
 Meldungen gemäss Art. 35 Abs. 2 MedBG und Art. 23 Abs. 1
 PsyG sind schriftlich bei der zuständigen Behörde einzureichen. 19)
 2
@@ -282,13 +282,13 @@ Bewilligungsverordnung
 
 IV. Bewilligungsverfahren
 IV.1. Bewilligungsgesuch
-§ 10.
+§ 10
 Das Bewilligungsgesuch ist der zuständigen Behörde spätestens zwei
 Monate vor der Tätigkeits- oder Betriebsaufnahme schriftlich einzureichen.
 1
 
 IV.2. Urkunden und Angaben
-§ 11.
+§ 11
 
 Allgemeine Urkunden
 
@@ -338,7 +338,7 @@ Medizinalpersonen / Komplementärmedizin
 Die Bewilligungsbehörde kann das Originaldokument oder eine beglaubigte Abschrift einfordern.
 7
 
-§ 12.
+§ 12
 
 Zusätzliche Urkunden für die Betriebsbewilligung
 
@@ -350,7 +350,7 @@ b)
 Stellenplan, der die Personalsituation aufzeigt.
 1
 
-§ 13.
+§ 13
 
 Weitere Urkunden
 
@@ -369,7 +369,7 @@ Berufsausübung von unselbstständig tätigen Fachpersonen
 nachweisen.
 1
 
-§ 14.
+§ 14
 1
 
 Angaben
@@ -400,7 +400,7 @@ Bewilligungsverordnung
 310.120
 
 IV.3. Bewilligungserteilung und Publikation
-§ 15.
+§ 15
 
 Bewilligungserteilung
 
@@ -428,7 +428,7 @@ Kontrollen und Inspektionen Kommissionen einsetzen oder geeignete
 externe Stellen beauftragen; diese unterstehen den Weisungen der zuständigen Behörden.
 1
 
-§ 16.
+§ 16
 
 Publikation
 
@@ -441,7 +441,7 @@ Registereintragungen werden von den Bewilligungsbehörden veranlasst.
 1
 
 IV.4. Einfaches, rasches und kostenloses Verfahren
-§ 17.
+§ 17
 Gesuche für eine Bewilligung zur selbstständigen Berufsausübung
 oder für eine Betriebsbewilligung von Personen oder Organisationen,
 die bereits im Besitz einer entsprechenden Bewilligung eines anderen
@@ -456,7 +456,7 @@ Verfahren behandelt.
 Medizinalpersonen / Komplementärmedizin
 
 IV.5. Erlöschen und Entzug der Bewilligung
-§ 18.
+§ 18
 Die Bewilligung erlischt aus den in § 33 Abs. 2 GesG oder § 45 Abs. 2
 GesG genannten Gründen.
 2
@@ -465,7 +465,7 @@ Die Bewilligung wird entzogen, wenn ein in § 34 Abs. 1 GesG oder
 1
 
 IV.6. Gebühren und Kosten
-§ 19.
+§ 19
 Die Erteilung einer Bewilligung, die Erteilung einer eingeschränkten
 Bewilligung und die Entgegennahme und Bearbeitung von Meldungen sind gebührenpflichtig.
 2
@@ -477,7 +477,7 @@ Die Gebühren werden in einer separaten Verordnung geregelt.
 
 V. Änderung der Verhältnisse und Überprüfung
 V.1. Änderung der Verhältnisse
-§ 20.
+§ 20
 Anstehende Änderungen der Verhältnisse sind unter Beilage der erforderlichen Urkunden zwei Monate im Voraus zu melden; nicht planbare Änderungen sind sofort nach Eintritt der Veränderung zu melden.
 2
 Veränderte Verhältnisse sind insbesondere:
@@ -507,7 +507,7 @@ Bewilligungsverordnung
 
 V.2. Überprüfung der Bewilligungsvoraussetzungen und der
 Berufspflichten
-§ 21.
+§ 21
 Die zuständige Behörde überprüft regelmässig, ob die Bewilligungsvoraussetzungen noch gegeben sind und die Berufspflichten eingehalten werden.
 2
 Sie ist befugt, angekündigt oder unangekündigt Kontrollen und Inspektionen in den Praxis- und Betriebsräumlichkeiten durchzuführen.
@@ -524,14 +524,14 @@ oder Funktionsträger oder die Organe der Kantonspolizei beizuziehen.
 
 VI. Pflichten der Fachpersonen und Betriebe
 VI.1. Anwesenheitspflicht
-§ 22.
+§ 22
 Während den Öffnungszeiten der Praxis oder des Betriebs ist die Bewilligungsinhaberin oder der Bewilligungsinhaber oder mindestens
 ein Mitglied der medizinischen oder fachlichen Leitung des Betriebs
 oder eine Stellvertretung gemäss §§ 28 f. in der Regel anwesend.
 1
 
 VI.2. Berufsausübung
-§ 23.
+§ 23
 Art und Umfang der Berufs- oder Tätigkeitsausübung richten sich
 nach der Bewilligung sowie nach der erforderlichen und erworbenen
 Aus- und Weiterbildung.
@@ -560,14 +560,14 @@ Betriebs gelten die Abs. 1 bis 5 sinngemäss.
 6
 
 VI.3. Beizug anderer Fachpersonen
-§ 24.
+§ 24
 Bei Verdacht auf Krankheiten, Verletzungen oder Komplikationen,
 deren Behandlungen nicht durch die absolvierte Ausbildung gedeckt
 sind, ist eine dafür befähigte Fachperson beizuziehen.
 1
 
 VI.4. Räumlichkeiten, Einrichtungen und Ausrüstungen
-§ 25.
+§ 25
 Die Räumlichkeiten, Einrichtungen und Ausrüstungen haben den
 Anforderungen einer zweckentsprechenden Gesundheitsversorgung
 zu genügen.
@@ -576,7 +576,7 @@ Das Gesundheitsdepartement kann entsprechende Ausführungsvorschriften erlassen.
 1
 
 VI.5. Qualitätssicherung
-§ 26.
+§ 26
 Die Fachpersonen und Betriebe haben die Qualitätssicherungsvorschriften der jeweiligen Berufsgattung jederzeit einzuhalten.
 2
 Sie haben jederzeit ein angemessenes Qualitätssicherungssystem
@@ -591,7 +591,7 @@ Das Gesundheitsdepartement kann entsprechende Ausführungsvorschriften erlassen.
 VII. Stellvertretung, Assistenz, Praktikum und unselbstständige
 Tätigkeit
 VII.1. Allgemeines
-§ 27.
+§ 27
 Selbstständig tätige Fachpersonen sowie Betriebe sind berechtigt,
 Stellvertreterinnen oder Stellvertreter, Assistentinnen oder Assistenten, Praktikantinnen oder Praktikanten sowie unselbstständig tätige
 Fachpersonen anzustellen.
@@ -604,7 +604,7 @@ Bewilligungsverordnung
 310.120
 
 VII.2. Stellvertretung
-§ 28.
+§ 28
 
 Allgemeines
 
@@ -614,7 +614,7 @@ Für die Stellvertretung in Apotheken kann auf die Anforderungen
 an die praktische unselbstständige Tätigkeit gemäss § 35 Abs. 1 verzichtet werden. 25)
 1
 
-§ 29.
+§ 29
 
 Stellvertretung in den Gebieten der universitären Medizinalberufe, Psychotherapie und Drogerie 26)
 
@@ -636,7 +636,7 @@ Die Stellvertretungstätigkeit in Spitälern ist von der Bewilligungsund Meldepf
 1
 
 VII.3. Assistenz
-§ 30.
+§ 30
 
 Allgemeines
 
@@ -672,7 +672,7 @@ kann der Assistentin oder dem Assistent die vorübergehende Weiterführung der P
 im Einzelfall die nötigen Auflagen und Einschränkungen an.
 3
 
-§ 31.
+§ 31
 
 Assistenz in den Gebieten der universitären Medizinalberufe
 
@@ -691,7 +691,7 @@ Die Assistenztätigkeit in Spitälern ist von der Meldepflicht befreit. 33)
 2
 
 VII.4. Praktikum
-§ 32.
+§ 32
 
 Allgemeines
 
@@ -701,7 +701,7 @@ einer Ausbildungsstätte gemäss § 34 Abs. 1 bis 3.
 Die aufgetragenen fachlichen Tätigkeiten sind dem jeweiligen Ausbildungsstand anzupassen.
 1
 
-§ 33.
+§ 33
 
 Praktikum im Gebiet der universitären Medizinalberufe
 
@@ -734,7 +734,7 @@ Bewilligungsverordnung
 VIII. Anforderungen an die Aus- und Weiterbildung und an die
 praktische unselbstständige Tätigkeit
 VIII.1. Zertifikate der absolvierten Aus- und Weiterbildungen
-§ 34.
+§ 34
 Als Zertifikate der absolvierten Aus- und Weiterbildungen gemäss
 § 11 Abs. 1 Bst. a gilt der Nachweis des erfolgreichen Abschlusses einer Aus- oder Weiterbildung an einer:
 a)
@@ -776,7 +776,7 @@ dem Gebiet nachzuweisen, in welchem die medizinische Ferndienstleistung erbracht
 Medizinalpersonen / Komplementärmedizin
 
 VIII.2. Nachweis der praktischen unselbstständigen Tätigkeit
-§ 35.
+§ 35
 Die Anforderungen an die praktische unselbstständige Tätigkeit der
 in der Verordnung vom 27. Juni 1995 über die Krankenversicherung
 (KVV) genannten Berufe und Tätigkeiten gelten sinngemäss.
@@ -801,7 +801,7 @@ fachlichen Leitung eines Betriebs gestattet wird.
 
 IX. Bestimmungen zu den Betrieben
 IX.1. Medizinische oder fachliche Leitung
-§ 36.
+§ 36
 Die fachliche Organisation und Aufsicht eines Betriebs wird durch
 die medizinische oder fachliche Leitung gewährleistet.
 2
@@ -814,7 +814,7 @@ ab.
 1
 
 IX.2. Betriebskonzept und Stellenplan
-§ 37.
+§ 37
 Das Betriebskonzept gewährleistet die strukturellen und fachlichen
 Voraussetzungen für eine medizinisch oder fachlich zweckmässige Tätigkeitsausübung.
 2
@@ -829,7 +829,7 @@ Bewilligungsverordnung
 310.120
 
 IX.3. Spitäler und Pflegeheime
-§ 38.
+§ 38
 Die
 zweckentsprechende
 pharmazeutische Versorgung
@@ -844,7 +844,7 @@ Die Bewilligungsbehörde zieht zur Beurteilung der pharmazeutischen Versorgung d
 
 X. Weitere Bestimmungen zu einzelnen Berufen und Tätigkeiten
 X.1. Universitäre Medizinalberufe gemäss Art. 2 MedBG
-§ 39.
+§ 39
 
 Bewilligungsvoraussetzungen
 
@@ -854,7 +854,7 @@ die Berufspflichten richten sich nach Bundesrecht.
 Die weiteren Bestimmungen dieser Verordnung gelten für die universitären Medizinalberufe, soweit sie dem MedBG nicht widersprechen.
 1
 
-§ 40.
+§ 40
 
 Apotheke
 
@@ -863,7 +863,7 @@ Vorschriften der Heilmittelgesetzgebung.
 1
 
 X.2. Augenoptik
-§ 41.
+§ 41
 
 Bewilligungspflichtige Tätigkeit
 
@@ -871,7 +871,7 @@ Die Bewilligungspflicht umfasst die selbstständige Durchführung von
 optometrischen Messungen sowie die Anpassung von Kontaktlinsen.
 1
 
-§ 42.
+§ 42
 
 Meldepflicht
 
@@ -891,12 +891,12 @@ der Berufs- oder Tätigkeitsaufnahme.
 2
 
 X.3. Drogerie
-§ 43.
+§ 43
 Die zur Bewilligungserteilung erforderliche Inspektion der Drogerieräumlichkeiten, Einrichtungen und Ausrüstungen beachtet die Vorschriften der Heilmittelgesetzgebung.
 1
 
 X.4. Logopädie
-§ 44.
+§ 44
 Die Logopädin oder der Logopäde beherrscht einen deutschschweizerischen Dialekt.
 2
 Wird die Logopädie in einer anderen Sprache als Deutsch ausgeübt,
@@ -904,7 +904,7 @@ hat die Logopädin oder der Logopäde diese Sprache zu beherrschen.
 1
 
 X.5. Medizinische Massage
-§ 45.
+§ 45
 
 Praktische unselbstständige Tätigkeit
 
@@ -914,7 +914,7 @@ eines Physiotherapeuten erfolgen, die oder der die Voraussetzungen
 zur selbstständigen Berufsausübung erfüllt.
 1
 
-§ 46.
+§ 46
 
 Supervision
 
@@ -940,7 +940,7 @@ Supervision eine provisorische und befristete Bewilligung zur selbstständigen B
 5
 
 X.6. Psychotherapie
-§ 47.
+§ 47
 Die fachlichen und persönlichen Bewilligungsvoraussetzungen sowie
 die Berufspflichten richten sich nach Bundesrecht.
 2
@@ -950,14 +950,14 @@ nicht widersprechen.
 1
 
 X.7. Führen eines medizinischen Laboratoriums
-§ 48.
+§ 48
 Zum Führen eines medizinischen Laboratoriums ist berechtigt, wer
 sich über eine in Art. 54 Abs. 3 KVV und dessen Ausführungsbestimmungen definierte Aus- und Weiterbildung ausweisen kann.
 1
 
 X.8. Nicht ärztliche alternativ- und komplementärmedizinische
 Berufe und Tätigkeiten
-§ 49.
+§ 49
 
 Bewilligungspflichtige Berufe und Tätigkeiten
 
@@ -969,16 +969,12 @@ Homöopathie;
 c)
 Traditionelle Chinesische Medizin und Akupunktur;
 d)
-Heilpraktik
-(Allgemeine
-Naturheilkunde
-und
-Phytotherapie);
+Heilpraktik (Allgemeine Naturheilkunde und Phytotherapie);
 e)
 Ayurveda.
 1
 
-§ 50.
+§ 50
 
 Meldepflichtige Berufe und Tätigkeiten
 
@@ -1015,11 +1011,11 @@ oder die anzuwendenden Verfahren und Methoden verlangen.
 Die zuständige Behörde führt eine Liste mit den gemeldeten Fachpersonen, Betrieben und deren Berufe und Tätigkeiten.
 6
 Sie kann jederzeit Massnahmen im Sinne von § 21 ergreifen.
-§ 51. 36)
+§ 51 36)
 
 Fachkommission nicht ärztliche Alternativ- und Komplementärmedizin
 
-§ 52.
+§ 52
 
 Zertifikat und Fähigkeitsnachweise
 
@@ -1037,13 +1033,13 @@ und über genügende Fähigkeitsnachweise im Sinne von Abs. 1 verfügt. 37)
 … 40)
 1
 
-§ 53. 41)
+§ 53 41)
 
 Kantonale Prüfung in nicht ärztlicher Alternativ- und
 Komplementärmedizin
 
 X.9. Krebsregister 42)
-§ 53a. 43)
+§ 53a 43)
 
 Bekanntgabe von Daten an Früherkennungsprogramme
 
@@ -1096,11 +1092,11 @@ einer Bekanntgabe ausdrücklich zugestimmt hat.
 
 XI. Übergangs- und Schlussbestimmungen
 XI.1. Gebühren
-§ 54. 44)
+§ 54 44)
 
 XI.2. Stellvertretung Drogerie
-§ 55.
-Während sechs Jahren nach Wirksamkeit dieses Erlasses können
+§ 55
+Während sieben Jahren nach Wirksamkeit dieses Erlasses können
 Stellvertretungen in Drogerien während 40% der allgemein üblichen
 Wochenöffnungszeiten von Drogistinnen oder Drogisten mit eidgenössischem Fähigkeitszeugnis ausgeübt werden, wenn sie den Nachweis einer zweijährigen praktischen unselbstständigen Tätigkeit erbringen und eine von der Kantonsapothekervereinigung Schweiz anerkannte Zusatzausbildung besucht haben, welche dazu befähigt, befristet die fachtechnische Verantwortung in einer Drogerie zu übernehmen. 45)
 2
@@ -1110,14 +1106,14 @@ Die Stellvertretung gemäss Abs. 1 ist bewilligungspflichtig.
 1
 
 XI.3. Psychotherapie
-§ 56. 46)
-§ 57. 47)
+§ 56 46)
+§ 57 47)
 
 Fachkommission Psychotherapie
 
 § 54 aufgehoben durch § 17 Abs. 1 lit. a der Verordnung über die Gebühren
 im Gesundheitswesen vom 22. 10. 2013 (wirksam seit 27. 10. 2013).
-Fassung vom 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+Fassung vom 14. November 2017, in Kraft seit 1. Januar 2018 (KB 18.11.2017)
 46)
 Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
 47)
@@ -1132,16 +1128,16 @@ Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
 
 Medizinalpersonen / Komplementärmedizin
 
-§ 58. 48)
+§ 58 48)
 
 Zertifikat und Kenntnisse
 
-§ 59. 49)
+§ 59 49)
 
 Bewilligungserteilung
 
 XI.4. Änderung und Aufhebung bisheriger Erlasse
-§ 60.
+§ 60
 1
 
 Folgende Erlasse werden geändert oder aufgehoben:
@@ -1194,7 +1190,7 @@ Bewilligungsverordnung
 310.120
 
 XI.5. Übergangsbestimmung zur Änderung vom 22.12.2015 51) 52)
-§ 61. 53)
+§ 61 53)
 
 Nicht ärztliche Alternativ- und Komplementärmedizin
 
