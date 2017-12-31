@@ -1,34 +1,33 @@
 ---
 jurisdiction: "FR"
 number: "122.72.31"
-title: "Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2017"
+title: "Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2018"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/24579/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/24581/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5502"
 format: "pdf"
 ---
 
 122.72.31
 Ordonnance
-du 5 décembre 2016
+du 19 décembre 2017
 
 concernant la fixation des échelles de traitements du
-personnel de l’Etat pour l’année 2017
-
+personnel de l’Etat pour l’année 2018
 Le Conseil d’Etat du canton de Fribourg
 Vu l’article 81 de la loi du 17 octobre 2001 sur le personnel de l’Etat
 (LPers) ;
 Considérant :
 L’indice suisse des prix à la consommation, qui sert de référence au calcul
-du renchérissement, a enregistré une baisse de 2,6 points entre le mois de
-novembre 2010 (indice = 109,6 pts) et le mois d’octobre 2016 (indice =
-107,0 pts). L’indice du mois de novembre 2016 sera également en dessous
-de l’indice de novembre 2010. Par conséquent, l’indice retenu pour fixer les
-échelles de traitements pour l’année 2017 est maintenu au niveau de
-l’indice de novembre 2010, soit 109,6 points. En revanche, en application
-de l’article 81 al. 4 LPers, le Conseil d’Etat a décidé d’accorder une
-augmentation réelle de 0,4 % au personnel de l’Etat.
+du renchérissement, a enregistré une baisse de 2 points entre le mois de
+novembre 2010 (indice = 109,6 pts) et le mois de novembre 2017
+(indice = 107,6 pts).
+Toutefois, l’indice retenu pour fixer les échelles de traitements pour l’année
+2018 est maintenu au niveau de l’indice de novembre 2010, soit 109,6
+points.
+En revanche, en application de l’article 81 al. 4 LPers, le Conseil d’Etat a
+décidé d’accorder une augmentation réelle de 0,3 % au personnel de l’Etat.
 Sur la proposition de la Direction des finances,
 
 Arrête :
@@ -38,13 +37,13 @@ Adaptation des échelles de traitements
 personnel de l’Etat (échelles de traitements) sont maintenues au niveau de
 l’indice de novembre 2010, soit 109,6 points (mai 2000 = 100 pts).
 2 Les échelles de traitements font l’objet d’une revalorisation réelle de
-0,4 %.
+0,3 %.
 Art. 2
 
-Echelle générale au 1er janvier 2017
+Echelle générale au 1er janvier 2018
 
 1 L’échelle générale déterminante pour la fixation du traitement de base du
-personnel de l’Etat au 1er janvier 2017 est consignée dans le tableau
+personnel de l’Etat au 1er janvier 2018 est consignée dans le tableau
 suivant :
 
 1
@@ -67,283 +66,283 @@ Maximum
 
 01
 
-40 831.80
+40 956.00
 
-44 234.45
+44 369.00
 
-58 902.60
+59 079.60
 
-63 811.15
+64 002.90
 
 02
 
-41 673.60
+41 803.80
 
-45 146.40
+45 287.45
 
-60 796.20
+60 979.20
 
-65 862.55
+66 060.80
 
 03
 
-42 618.00
+42 754.80
 
-46 169.50
+46 317.70
 
-62 845.80
+63 034.80
 
-68 082.95
+68 287.70
 
 04
 
-43 683.00
+43 814.40
 
-47 323.25
+47 465.60
 
-64 963.20
+65 173.20
 
-70 376.80
+70 604.30
 
 05
 
-44 861.40
+44 996.40
 
-48 599.85
+48 746.10
 
-67 246.20
+67 459.80
 
-72 850.05
+73 081.45
 
 06
 
-46 152.60
+46 291.20
 
-49 998.65
+50 148.80
 
-69 562.80
+69 780.60
 
-75 359.70
+75 595.65
 
 07
 
-47 550.60
+47 694.00
 
-51 513.15
+51 668.50
 
-72 039.60
+72 261.60
 
-78 042.90
+78 283.40
 
 08
 
-49 056.60
+49 204.20
 
-53 144.65
+53 304.55
 
-74 623.80
+74 850.60
 
-80 842.45
+81 088.15
 
 09
 
-50 680.80
+50 833.80
 
-54 904.20
+55 069.95
 
-77 247.60
+77 479.80
 
-83 684.90
+83 936.45
 
 10
 
-52 428.00
+52 589.40
 
-56 797.00
+56 971.85
 
-79 994.40
+80 235.00
 
-86 660.60
+86 921.25
 
 11
 
-54 295.80
+54 465.60
 
-58 820.45
+59 004.40
 
-82 914.60
+83 163.60
 
-89 824.15
+90 093.90
 
 12
 
-56 275.20
+56 455.20
 
-60 964.80
+61 159.80
 
-85 999.20
+86 257.20
 
-93 165.80
+93 445.30
 
 13
 
-58 347.00
+58 522.20
 
-63 209.25
+63 399.05
 
-89 122.80
+89 403.60
 
-96 549.70
+96 853.90
 
 14
 
-60 559.80
+60 741.60
 
-65 606.45
+65 803.40
 
-92 361.00
+92 648.40
 
-100 057.75
+100 369.10
 
 15
 
-62 890.80
+63 079.80
 
-68 131.70
+68 336.45
 
-95 692.20
+95 986.20
 
-103 666.55
+103 985.05
 
 16
 
-65 353.20
+65 549.40
 
-70 799.30
+71 011.85
 
-99 180.00
+99 481.80
 
-107 445.00
+107 771.95
 
 17
 
-67 939.80
+68 143.80
 
-73 601.45
+73 822.45
 
-102 740.40
+103 049.40
 
-111 302.10
+111 636.85
 
 18
 
-70 647.00
+70 862.40
 
-76 534.25
+76 767.60
 
-106 447.20
+106 767.00
 
-115 317.80
+115 664.25
 
 19
 
-73 454.40
+73 680.60
 
-79 575.60
+79 820.65
 
-110 306.40
+110 638.20
 
-119 498.60
+119 858.05
 
 20
 
-76 408.80
+76 646.40
 
-82 776.20
+83 033.60
 
-114 339.00
+114 682.20
 
-123 867.25
+124 239.05
 
 21
 
-79 488.00
+79 726.80
 
-86 112.00
+86 370.70
 
-118 523.40
+118 893.60
 
-128 400.35
+128 801.40
 
 22
 
-82 705.20
+82 953.60
 
-89 597.30
+89 866.40
 
-122 897.40
+123 277.80
 
-133 138.85
+133 550.95
 
 23
 
-86 055.60
+86 314.20
 
-93 226.90
+93 507.05
 
-127 431.60
+127 821.60
 
-138 050.90
+138 473.40
 
 24
 
-89 520.60
+89 789.40
 
-96 980.65
+97 271.85
 
-132 054.00
+132 454.20
 
-143 058.50
+143 492.05
 
 25
 
-93 117.60
+93 397.80
 
-100 877.40
+101 180.95
 
-136 861.20
+137 272.80
 
-148 266.30
+148 712.20
 
 26
 
-96 852.60
+97 146.60
 
-104 923.65
+105 242.15
 
-141 832.20
+142 258.20
 
-153 651.55
+154 113.05
 
 27
 
-100 727.40
+101 037.00
 
-109 121.35
+109 456.75
 
-146 917.20
+147 358.20
 
-159 160.30
+159 638.05
 
 28
 
-104 739.00
+105 064.80
 
-113 467.25
+113 820.20
 
-152 191.80
+152 648.40
 
-164 874.45
+165 369.10
 
 2
 
@@ -365,94 +364,92 @@ Maximum
 
 29
 
-108 874.20
+109 201.20
 
-117 947.05
+118 301.30
 
-157 563.00
+158 047.80
 
-170 693.25
+171 218.45
 
 30
 
-113 146.20
+113 485.80
 
-122 575.05
+122 942.95
 
-163 176.00
+163 674.00
 
-176 774.00
+177 313.50
 
 31
 
-117 562.80
+117 915.60
 
-127 359.70
+127 741.90
 
-168 908.40
+169 419.00
 
-182 984.10
+183 537.25
 
 32
 
-122 130.60
+122 497.80
 
-132 308.15
+132 705.95
 
-174 738.60
+175 263.60
 
-189 300.15
+189 868.90
 
 33
 
-126 837.60
+127 222.80
 
-137 407.40
+137 824.70
 
-180 787.20
+181 330.20
 
-195 852.80
+196 441.05
 
 34
 
-131 675.40
+132 079.20
 
-142 648.35
+143 085.80
 
-187 045.20
+187 606.80
 
-202 632.30
+203 240.70
 
 35
 
-136 653.60
+137 076.00
 
-148 041.40
+148 499.00
 
-193 391.40
+193 971.60
 
-209 507.35
+210 135.90
 
 36
 
-141 781.80
+142 207.20
 
-153 596.95
+154 057.80
 
-199 939.80
+200 549.40
 
-216 601.45
+217 261.85
 
-2 L’échelle correspond à l’indice des prix à la consommation de
-109,6 points (mai 2000 = 100 pts).
+L’échelle correspond à l’indice des prix à la consommation de
+novembre 2010, soit 109,6 points (mai 2000 = 100 pts).
+2
 
 Art. 3
-
-Echelle spéciale au 1er janvier 2017
-
+Echelle spéciale au 1er janvier 2018
 1 L’échelle spéciale déterminante pour la fixation du traitement de base de
-
-certaines catégories de personnel de l’Etat au 1er janvier 2017 est consignée
+certaines catégories de personnel de l’Etat au 1er janvier 2018 est consignée
 dans le tableau suivant :
 Echelle
 
@@ -468,48 +465,48 @@ Maximum
 
 H01
 
-147 054.00
+147 495.60
 
-159 308.50
+159 786.90
 
-206 632.20
+207 258.60
 
-223 851.55
+224 530.15
 
 H02
 
-152 497.20
+152 955.00
 
-165 205.30
+165 701.25
 
-213 601.80
+214 243.20
 
-231 401.95
+232 096.80
 
 H03
 
-158 065.20
+158 543.40
 
-171 237.30
+171 755.35
 
-220 590.00
+221 252.40
 
-238 972.50
+239 690.10
 
 H04
 
-163 775.40
+164 275.20
 
-177 423.35
+177 964.80
 
-227 825.40
+228 509.40
 
-246 810.85
-
-2
+247 551.85
 
 L’échelle correspond à l’indice des prix à la consommation de
-109,6 points (mai 2000 = 100 pts).
+novembre 2010, soit 109,6 points (mai 2000 = 100 pts).
+2
+
 Art. 4
 Secteurs subventionnés
 Lorsque l’Etat subventionne les charges salariales de certains secteurs, les
@@ -519,6 +516,6 @@ Art. 5
 
 Entrée en vigueur
 
-Cette ordonnance entre en vigueur le 1er janvier 2017.
+Cette ordonnance entre en vigueur le 1er janvier 2018.
 
 3
