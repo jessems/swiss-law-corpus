@@ -4,25 +4,25 @@ sr: "412.101.221.57"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/80"
 title: "Ordonnance du SEFRI du 20 décembre 2010 sur la formation professionnelle initiale d'aide en soins et accompagnement avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/80/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-80-20130101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/80/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-80-20180101-fr-xml-2.xml"
 format: "akn"
 ---
 
 412.101.221.57
 
-Ordonnance du SEFRI**<sup>[^1]</sup>** <br>sur la formation professionnelle initiale <br>Aide en soins et accompagnement avec attestation <br>fédérale de formation professionnelle (AFP)
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’aide en soins et accompagnement avec attestation fédérale de formation professionnelle (AFP)**[^1]***
 
-du 20 décembre 2010 (Etat le 1<sup>er</sup> janvier 2013)
+du 20 décembre 2010 (Etat le 1<sup>er</sup> janvier 2018)
 
 | 86913 | Aide en soins et accompagnement AFP Assistentin Gesundheit und Soziales EBA/ Assistent Gesundheit und Soziales EBA Addetta alle cure sociosanitarie CFP/ Addetto alle cure sociosanitarie CFP |
 |---|---|
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation <br>professionnelle (OFPr)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:
+arrête:*[^5]*
 
 # Section 1 Objet et durée
 
@@ -31,7 +31,7 @@ arrête:
 Les aides en soins et accompagnement AFP maîtrisent notamment les activités suivantes et se distinguent par les comportements ci-après:
 
 - a. ils travaillent en milieu ambulatoire, hospitalier ou dans des lieux de vie et apportent un soutien aux personnes de tous âges ayant besoin d’aide dans la maîtrise de leur quotidien;
-- b.[^4] ils assument des tâches de soins et d’accompagnement selon le mandat qui leur est confié. Ils soutiennent les clients dans leurs activités quotidiennes. Ils exécutent des tâches d’intendance. Ils accomplissent des travaux administratifs et logistiques simples en relation avec leur domaine d’activité;
+- b.[^6] ils assument des tâches de soins et d’accompagnement selon le mandat qui leur est confié. Ils soutiennent les clients dans leurs activités quotidiennes. Ils exécutent des tâches d’intendance. Ils accomplissent des travaux administratifs et logistiques simples en relation avec leur domaine d’activité;
 - c. ils respectent la personnalité des clients. En s’appuyant sur les ressources des clients, ils associent ces derniers à leurs activités. Ils effectuent leur travail en fonction des valeurs et des idées directrices de l’organisation qui les emploie;
 - d. ils exercent leurs activités dans le cadre des compétences acquises, des conditions générales légales et des réglementations internes.
 
@@ -51,7 +51,7 @@ Les aides en soins et accompagnement AFP maîtrisent notamment les activités su
 
 <sup>3</sup> Tous les lieux de formation contribuent étroitement à l’acquisition des compétences opérationnelles par les personnes en formation et coordonnent leur contribution.
 
-###### Art. 4 Compétences opérationnelles[^5]
+###### Art. 4 Compétences opérationnelles[^7]
 
 La formation d’aide en soins et accompagnement AFP comprend les compétences opérationnelles ci-après relatives aux domaines correspondants.
 
@@ -72,7 +72,7 @@ La formation d’aide en soins et accompagnement AFP comprend les compétences o
   - 4. aide les clients à manger et à boire,
   - 5. prépare le petit-déjeuner et les collations pour les clients en les faisant participer,
   - 6. est centré sur la personne dans la relation et est à l’écoute dans toute situation,
-  - 7.[^6] soutient les clients par des mesures les préparant au repos et au coucher,
+  - 7.[^8] soutient les clients par des mesures les préparant au repos et au coucher,
   - 8. participe à l’accompagnement de personnes en fin de vie;
 - c.
   Assistance dans les activités d’entretien:
@@ -97,13 +97,19 @@ La formation d’aide en soins et accompagnement AFP comprend les compétences o
   - 2. décrit son comportement, l’évalue et en tire des conclusions pour son comportement futur,
   - 3. collabore avec l’équipe, connaît les rôles et les responsabilités des membres de l’équipe.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5
+###### Art. 5[^9]
 
-<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
+
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
+
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
 # Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
@@ -113,7 +119,7 @@ La formation d’aide en soins et accompagnement AFP comprend les compétences o
 
 <sup>2</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 720 périodes d’enseignement. Parmi celles-ci, 80 périodes sont consacrées à l’enseignement du sport.
 
-<sup>3</sup> Les cours interentreprises comprennent au total entre 23 et 25 jours de cours, à raison de 8 heures de cours par jour. Durant le dernier semestre de la formation professionnelle initiale, aucun cours interentreprises n’a lieu[^7].
+<sup>3</sup> Les cours interentreprises comprennent au total entre 23 et 25 jours de cours, à raison de 8 heures de cours par jour. Durant le dernier semestre de la formation professionnelle initiale, aucun cours interentreprises n’a lieu[^10].
 
 ###### Art. 7 Langue d’enseignement
 
@@ -148,7 +154,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 9 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -181,7 +187,7 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 
 <sup>3</sup> Le formateur établit à la fin de chaque semestre un rapport attestant le niveau atteint par la personne en formation.
 
-<sup>4</sup> Le formateur documente les prestations de la personne en formation relatives à la pratique professionnelle sous la forme de contrôles de compétence effectués pendant le premier, le deuxième et le troisième semestre[^9].
+<sup>4</sup> Le formateur documente les prestations de la personne en formation relatives à la pratique professionnelle sous la forme de contrôles de compétence effectués pendant le premier, le deuxième et le troisième semestre[^12].
 
 <sup>5</sup> Les contrôles de compétence sont sanctionnés par des notes qui sont prises en compte pour le calcul de la note d’expérience au sens de l’art. 17, al. 4.
 
@@ -202,20 +208,20 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 - c.
   dans un autre cadre que celui d’une filière de formation réglementée et qui:
   - 1. a acquis l’expérience nécessaire visée à l’art. 32 OFPr,
-  - 2. a effectué cette expérience professionnelle dans une occupation correspondant au minimum à 2 ans à 80 % et dans le domaine d’activité des aides en soins et accompagnement AFP[^10],
+  - 2. a effectué cette expérience professionnelle dans une occupation correspondant au minimum à 2 ans à 80 % et dans le domaine d’activité des aides en soins et accompagnement AFP[^13],
   - 3. rend crédible son aptitude à satisfaire aux exigences de l’examen final (art. 16).
 
 ###### Art. 15 Objet des procédures de qualification
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
 
-###### Art. 16 Etendue et organisation de la procédure de qualification <br>avec examen final
+###### Art. 16 Etendue et organisation de la procédure de qualification avec examen final
 
 La procédure de qualification avec examen final porte sur les domaines de qualification ci-après selon les modalités suivantes:
 
-- a. travail pratique sous la forme d’un travail pratique individuel (TPI) d’une durée de 3 à 4 heures (entretien professionnel inclus). Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides[^11];
-- b. connaissances professionnelles d’une durée de 2 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit[^12];
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^13].
+- a. travail pratique sous la forme d’un travail pratique individuel (TPI) d’une durée de 3 à 4 heures (entretien professionnel inclus). Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides[^14];
+- b. connaissances professionnelles d’une durée de 2 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit[^15];
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^16].
 
 ###### Art. 17 Conditions de réussite, calcul et pondération des notes
 
@@ -311,7 +317,7 @@ Elle est chargée des tâches suivantes:
 - a. adapter régulièrement, au moins tous les 5 ans, le plan de formation décrit à l’art. 8 aux développements économiques, technologiques, écologiques et didactiques. Intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale. Toute modification requiert, d’une part, l’approbation des représentants de la Confédération et des cantons et, d’autre part, l’approbation du SEFRI;
 - b. proposer au SEFRI toute modification de la présente ordonnance induite par des développements constatés, pour autant que ceux-ci touchent aux dispositions de la présente ordonnance, notamment à celles concernant les compétences opérationnelles décrites à l’art. 4.
 
-# Section 11 Dispositions finales[^14]
+# Section 11 Dispositions finales[^17]
 
 ###### Art. 22 Dispositions transitoires
 
@@ -325,17 +331,20 @@ Elle est chargée des tâches suivantes:
 
 <sup>2</sup> Les dispositions relatives aux procédures de qualification, au certificat et au titre (art. 14 à 20) entrent en vigueur le 1<sup>er</sup> janvier 2012.
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: Version du 15 septembre 2011
-[^5]: Version du 15 septembre 2011
+[^4]: RS 822.115
+[^5]: Nouvelle teneur selon le ch. I 111 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^6]: Version du 15 septembre 2011
-[^7]: Introduit par la modification du 15 septembre 2011, en vigueur à partir du 1er janvier 2012.
-[^8]: RS 412.101.241
-[^9]: Introduit par la modification du 15 septembre 2011, en vigueur à partir du 1er janvier 2012.
+[^7]: Version du 15 septembre 2011
+[^8]: Version du 15 septembre 2011
+[^9]: Nouvelle teneur selon le ch. II 111 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^10]: Introduit par la modification du 15 septembre 2011, en vigueur à partir du 1er janvier 2012.
-[^11]: Introduit par la modification du 15 septembre 2011, en vigueur à partir du 1er janvier 2012.
+[^11]: RS 412.101.241
 [^12]: Introduit par la modification du 15 septembre 2011, en vigueur à partir du 1er janvier 2012.
-[^13]: RS 412.101.241
+[^13]: Introduit par la modification du 15 septembre 2011, en vigueur à partir du 1er janvier 2012.
 [^14]: Introduit par la modification du 15 septembre 2011, en vigueur à partir du 1er janvier 2012.
+[^15]: Introduit par la modification du 15 septembre 2011, en vigueur à partir du 1er janvier 2012.
+[^16]: RS 412.101.241
+[^17]: Introduit par la modification du 15 septembre 2011, en vigueur à partir du 1er janvier 2012.

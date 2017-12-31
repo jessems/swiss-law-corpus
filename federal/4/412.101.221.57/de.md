@@ -4,25 +4,25 @@ sr: "412.101.221.57"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/80"
 title: "Verordnung des SBFI vom 20. Dezember 2010 über die berufliche Grundbildung Assistentin Gesundheit und Soziales/Assistent Gesundheit und Soziales mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/80/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2011-80-20130101-de-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/80/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2011-80-20180101-de-xml-2.xml"
 format: "akn"
 ---
 
 412.101.221.57
 
-Verordnung des SBFI**<sup>[^1]</sup>**<br>über die berufliche Grundbildung <br>Assistentin Gesundheit und Soziales/<br>Assistent Gesundheit und Soziales <br>mit eidgenössischem Berufsattest (EBA)
+Verordnung des SBFI<sup><br></sup>über die berufliche Grundbildung <br>Assistentin Gesundheit und Soziales/<br>Assistent Gesundheit und Soziales <br>mit eidgenössischem Berufsattest (EBA)
 
-vom 20. Dezember 2010 (Stand am 1. Januar 2013)
+vom 20. Dezember 2010 (Stand am 1. Januar 2018)
 
 | 86913 | Assistentin Gesundheit und Soziales EBA/ Assistent Gesundheit und Soziales EBA Aide en soins et accompagnement AFP Addetto alle cure sociosanitarie CFP |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG) und auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-verordnet:
+verordnet:*[^4]*
 
 # 1. Abschnitt: Gegenstand und Dauer
 
@@ -31,7 +31,7 @@ verordnet:
 Assistentinnen Gesundheit und Soziales EBA oder Assistenten Gesundheit und Soziales EBA beherrschen namentlich folgende Tätigkeiten und zeichnen sich durch folgende Haltungen aus:
 
 - a. Die Assistentin/der Assistent Gesundheit und Soziales EBA unterstützt in ambulanten und stationären Institutionen des Gesundheits- und Sozialwesens Menschen aller Altersstufen, die für die Bewältigung ihres Alltags der Assistenz bedürfen.
-- b.[^4] Die Assistentin/der Assistent Gesundheit und Soziales EBA nimmt Pflege- und Begleitungsaufgaben gemäss Auftrag wahr. Sie/er begleitet und unterstützt Klientinnen und Klienten bei Aktivitäten im Alltag. Sie/er führt Haushaltsarbeiten durch. Sie/er erledigt einfache administrative und logistische Arbeiten mit Bezug zu ihrem/seinem Tätigkeitsbereich.
+- b.[^5] Die Assistentin/der Assistent Gesundheit und Soziales EBA nimmt Pflege- und Begleitungsaufgaben gemäss Auftrag wahr. Sie/er begleitet und unterstützt Klientinnen und Klienten bei Aktivitäten im Alltag. Sie/er führt Haushaltsarbeiten durch. Sie/er erledigt einfache administrative und logistische Arbeiten mit Bezug zu ihrem/seinem Tätigkeitsbereich.
 - c. Die Assistentin/der Assistent Gesundheit und Soziales EBA respektiert die Persönlichkeit der Klientinnen und Klienten, bezieht diese in ihre/seine Tätigkeit ein und nutzt deren Ressourcen. Sie/er orientiert sich bei ihrer/seiner Arbeit an den Werten und Leitideen der Organisation.
 - d. Die Assistentin/der Assistent Gesundheit und Soziales EBA übt die Tätigkeiten im Rahmen der erworbenen Kompetenzen, der rechtlichen Rahmenbedingungen und der betrieblichen Regelungen aus.
 
@@ -51,7 +51,7 @@ Assistentinnen Gesundheit und Soziales EBA oder Assistenten Gesundheit und Sozia
 
 <sup>3</sup> Beim Aufbau der Handlungskompetenzen arbeiten alle Lernorte eng zusammen und koordinieren ihre Beiträge.
 
-###### Art. 4 Handlungskompetenzen[^5]
+###### Art. 4 Handlungskompetenzen[^6]
 
 Die Ausbildung zur Assistentin/zum Assistenten Gesundheit und Soziales EBA umfasst folgende Handlungskompetenzen in den jeweiligen Handlungskompetenzbereichen.
 
@@ -72,7 +72,7 @@ Die Ausbildung zur Assistentin/zum Assistenten Gesundheit und Soziales EBA umfas
   - 4. unterstützt Klientinnen und Klienten beim Essen und Trinken,
   - 5. bereitet mit und für Klientinnen und Klienten Frühstück und Zwischenmahlzeiten vor,
   - 6. bezieht sich in ihrem Handeln auf die Klientinnen und Klienten und ist in der Beziehungssituation aufmerksam,
-  - 7.[^6] unterstützt Klientinnen und Klienten durch vorbereitende Massnahmen beim Ruhen und Schlafen,
+  - 7.[^7] unterstützt Klientinnen und Klienten durch vorbereitende Massnahmen beim Ruhen und Schlafen,
   - 8. wirkt bei der Begleitung von Sterbenden mit;
 - c.
   Unterstützen im Haushalt:
@@ -92,17 +92,23 @@ Die Ausbildung zur Assistentin/zum Assistenten Gesundheit und Soziales EBA umfas
 - 4. wirkt bei der Bewirtschaftung von Material mit;
 - f.
   Entwickeln und Beachten der Berufsrolle und der Zusammenarbeit:
-  - 1.[^7] prüft, ob ihre/seine Ressourcen für die Ausführung eines Auftrages genügen und holt gegebenenfalls Hilfe bei Fachpersonen,
-  - 2.[^8] beschreibt das eigene Verhalten, beurteilt dieses und zieht daraus Folgerungen für ihr/sein künftiges Verhalten,
+  - 1.[^8] prüft, ob ihre/seine Ressourcen für die Ausführung eines Auftrages genügen und holt gegebenenfalls Hilfe bei Fachpersonen,
+  - 2.[^9] beschreibt das eigene Verhalten, beurteilt dieses und zieht daraus Folgerungen für ihr/sein künftiges Verhalten,
   - 3. arbeitet im Team zusammen, kennt die Rollen und Verantwortlichkeiten der Teammitglieder.
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 5
+###### Art. 5[^10]
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
 <sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
+
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
+
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 # 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 
@@ -112,7 +118,7 @@ Die Ausbildung zur Assistentin/zum Assistenten Gesundheit und Soziales EBA umfas
 
 <sup>2</sup> Die schulische Bildung im obligatorischen Unterricht erfolgt in 720 Lektionen. Davon entfallen auf den Sportunterricht 80 Lektionen.
 
-<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt 23 bis 25 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.[^9]
+<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt 23 bis 25 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.[^11]
 
 ###### Art. 7 Unterrichtssprache
 
@@ -147,7 +153,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 9 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^12] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
@@ -180,7 +186,7 @@ Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben 
 
 <sup>3</sup> Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest.
 
-<sup>4</sup> Sie oder er dokumentiert die Leistungen der Lernenden in der beruflichen Praxis während des ersten, zweiten und dritten Semesters in der Form eines Kompetenznachweises[^11].
+<sup>4</sup> Sie oder er dokumentiert die Leistungen der Lernenden in der beruflichen Praxis während des ersten, zweiten und dritten Semesters in der Form eines Kompetenznachweises[^13].
 
 <sup>5</sup> Die Kompetenznachweise werden in Noten ausgedrückt; sie fliessen ein in die Berechnung der Erfahrungsnote nach Artikel 17 Absatz 4.
 
@@ -201,7 +207,7 @@ Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung 
 - c.
   ausserhalb eines geregelten Bildungsganges und:
   - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-  - 2. von dieser beruflichen Erfahrung mindestens das Äquivalent von zwei Jahren in einer Anstellung von 80 % im Tätigkeitsbereich der Assistentin/des Assistenten Gesundheit und Soziales EBA erworben hat[^12],
+  - 2. von dieser beruflichen Erfahrung mindestens das Äquivalent von zwei Jahren in einer Anstellung von 80 % im Tätigkeitsbereich der Assistentin/des Assistenten Gesundheit und Soziales EBA erworben hat[^14],
   - 3. glaubhaft macht, den Anforderungen der Abschlussprüfung (Art. 16) gewachsen zu sein.
 
 ###### Art. 15 Gegenstand der Qualifikationsverfahren
@@ -212,9 +218,9 @@ In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen g
 
 Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
 
-- a. Praktische Arbeit, als individuelle praktische Arbeit (IPA) mit integriertem Fachgespräch im Umfang von 3 bis 4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden[^13].
-- b. Berufskenntnisse, im Umfang von 2 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich befragt[^14].
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^15] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- a. Praktische Arbeit, als individuelle praktische Arbeit (IPA) mit integriertem Fachgespräch im Umfang von 3 bis 4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden[^15].
+- b. Berufskenntnisse, im Umfang von 2 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich befragt[^16].
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^17] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 ###### Art. 17 Bestehen, Notenberechnung, Notengewichtung
 
@@ -308,7 +314,7 @@ Sie hat folgende Aufgaben:
 - a. Sie passt den Bildungsplan nach Artikel 8 den wirtschaftlichen, technologischen, ökologischen und didaktischen Entwicklungen laufend, mindestens aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone sowie der Genehmigung durch das SBFI.
 - b. Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen die Regelungen dieser Verordnung, namentlich die Handlungskompetenzen nach Artikel 4, betreffen.
 
-# 11. Abschnitt: Schlussbestimmungen[^16]
+# 11. Abschnitt: Schlussbestimmungen[^18]
 
 ###### Art. 22 Übergangsbestimmungen
 
@@ -322,19 +328,21 @@ Sie hat folgende Aufgaben:
 
 <sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 14–20) treten am 1. Januar 2012 in Kraft.
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: Fassung vom 15. September 2011
+[^1]: SR 412.10
+[^2]: SR 412.101
+[^3]: SR 822.115
+[^4]: Fassung gemäss Ziff. I 111 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^5]: Fassung vom 15. September 2011
 [^6]: Fassung vom 15. September 2011
 [^7]: Fassung vom 15. September 2011
 [^8]: Fassung vom 15. September 2011
-[^9]: Eingefügt durch die Änderung vom 15. September 2011, in Kraft ab 1. Januar 2012
-[^10]: SR 412.101.241
+[^9]: Fassung vom 15. September 2011
+[^10]: Fassung gemäss Ziff. II 111 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^11]: Eingefügt durch die Änderung vom 15. September 2011, in Kraft ab 1. Januar 2012
-[^12]: Eingefügt durch die Änderung vom 15. September 2011, in Kraft ab 1. Januar 2012
+[^12]: SR 412.101.241
 [^13]: Eingefügt durch die Änderung vom 15. September 2011, in Kraft ab 1. Januar 2012
 [^14]: Eingefügt durch die Änderung vom 15. September 2011, in Kraft ab 1. Januar 2012
-[^15]: SR 412.101.241
+[^15]: Eingefügt durch die Änderung vom 15. September 2011, in Kraft ab 1. Januar 2012
 [^16]: Eingefügt durch die Änderung vom 15. September 2011, in Kraft ab 1. Januar 2012
+[^17]: SR 412.101.241
+[^18]: Eingefügt durch die Änderung vom 15. September 2011, in Kraft ab 1. Januar 2012
