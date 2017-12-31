@@ -1,135 +1,106 @@
 ---
 jurisdiction: "GR"
 number: "850.100"
-title: "Gesetz über die amtlichen Schätzungen"
+title: "Gesetz über die amtlichen Immobilienbewertungen"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/41062/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/237988/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7872"
 format: "pdf"
 ---
 
 850.100
 
-Lescha davart las stimaziuns uffizialas (LSU)
-dals 30-08-2006 (versiun dals 01-01-2011)
+Lescha davart las valitaziuns uffizialas d'immobiglias (LVI)
+dals 07-12-2016 (versiun dals 01-01-2018)
 
-Il cussegl grond dal chantun Grischun1),
-sa basond sin l'art. 31 da la constituziun chantunala2),
-suenter avair gì invista da la missiva da la regenza dals 30 da matg 2006 3),
+Il cussegl grond dal chantun Grischun,
+sa basond sin l'art. 31 da la constituziun chantunala,
+suenter avair gì invista da la missiva da la regenza dals 6 da settember 2016,
 concluda:
 
 1. Disposiziuns generalas
 Art. 1
-Object ed incumbensas
+Object
 1
-Questa lescha regla la realisaziun da stimaziuns uffizialas en il chantun Grischun.
+Questa lescha regla la realisaziun da las valitaziuns uffizialas d'immobiglias en il
+chantun Grischun.
+Art. 2
+Cumpetenza ed incumbensa
+1
+L'uffizi per la valitaziun d'immobiglias (uffizi) è il post spezialisà per las
+valitaziuns uffizialas. El procura per ina valitaziun correcta ed unitara dals objects
+che vegnan designads en questa lescha. Per quest intent relascha el directivas.
 2
-Sco stimaziuns uffizialas valan las valurs da bains immobigliars che vegnan
-eruidas da las cumissiuns da stimaziun sin dumonda u d'uffizi sco er ils dretgs da
-giudida e las chaussas ch'èn colliads cun quai.
+Sin dumonda po l'uffizi far expertisas da valitaziun.
+Art. 3
+Obligaziun da cooperar
+1
+Las proprietarias ed ils proprietaris, en cas da proprietad en condomini er
+l'administraziun, sco er las autoritads ston cooperar sin dumonda da l'uffizi
+gratuitamain tar l'elavuraziun da las valitaziuns.
+2
+En cas d'ina inspecziun sto vegnir dada a las valitadras ed als valitaders la
+pussaivladad d'entrar en tut ils locals.
 3
-Sin dumonda po l'uffizi da stimaziun (uffizi) far giudicats da stimaziun.
-
-1)
-2)
-3)
-
-PCG 2006/2007, 167
-DG 110.100
-pagina 347
-
+Tgi che difficultescha ina valitaziun uffiziala, sto surpigliar ils custs che resultan da
+quai.
+4
+En cas da valitaziuns da revisiun e sin dumonda da l'uffizi ston las vischnancas
+metter a disposiziun gratuitamain localitads adattadas en lur vischnanca.
 * tabellas da las modificaziuns a la fin dal relasch
 
 1
 
 850.100
-Art. 2
-Objects da stimaziun
-1
-A norma da questa lescha vegnan stimads:
-a)
-ils bains immobigliars en il senn da l'art. 655 CCS1);
-b)
-ils dretgs parzials d'associaziuns dal dretg chantunal;
-c)
-ils edifizis che n'èn betg ina part integrala d'in bain immobigliar;
-d)
-ils objects ed ils indrizs che n'èn betg parts integralas d'in edifizi, ma che ston
-vegnir assicurads ensemen cun l'edifizi;
-e)
-parts integralas ed accessoris tar stabiliments commerzials ed industrials.
-
-2. Organisaziun
-Art. 3
-Organs da stimaziun
-1
-Il chantun vegn dividì en districts da stimaziun.
-2
-Mintga district da stimaziun vegn manà d'ina manadra u d'in manader da district.
-3
-Las stimaziuns vegnan fatgas da la cumissiun da stimaziun.
 Art. 4
-Cumpetenzas
+Retratga da datas
 1
-La surveglianza suprema da las stimaziuns chantunalas è chaussa da la regenza.
-Ella fixescha ils districts da stimaziun e regla la realisaziun da las stimaziuns
-uffizialas.
+Sin dumonda da l'uffizi ston vegnir messas a disposiziun gratuitamain las datas
+ch'èn necessarias per exequir questa lescha.
 2
-Il departament surveglia la realisaziun da las stimaziuns uffizialas.
+Las vischnancas infurmeschan immediatamain l'uffizi davart collaudaziuns fatgas.
 3
-L'uffizi relascha las directivas a las stimadras ed als stimaders e procura per lur
-scolaziun.
+Ils uffizis dal register funsil annunzian a l'uffizi las midadas da maun entaifer 1
+mais suenter lur inscripziun en il register principal.
 4
-Las vischnancas designeschan las stimadras ed ils stimaders communals agriculs e
-betg agriculs.
-
-3. Realisaziun da la stimaziun
+L'uffizi po retrair las datas ch'èn relevantas per ademplir sias incumbensas da
+l'assicuranza d'edifizis dal Grischun, da l'administraziun da taglia e dals uffizis dal
+register funsil.
 Art. 5
-Obligaziun da stimaziun
+Consegna da datas
 1
-Suttamess a l'obligaziun da stimaziun èn:
-1.
-edifizis novs;
-2.
-midadas da construcziun e renovaziuns, sche
-a)
-l'import che vegn impundì per mintga bain immobigliar inclusiv las
-parts integralas, ils accessoris, ils custs accessoris e las atgnas
-prestaziuns è essenzial u
-b)
-las midadas vi da l'object existent chaschunan in engrondiment dal
-volumen construì;
-
-1)
-
+L'uffizi trametta las valitaziuns a las proprietarias ed als proprietaris, a las
+vischnancas ed a l'administraziun chantunala da taglia.
 2
-
-CS 210
-
-850.100
-3.
-
-midadas d'utilisaziun d'objects agriculs e betg agriculs independentamain da
-l'import impundì e d'in engrondiment dal volumen construì;
-2
-La regenza po ordinar la dimensiun e las excepziuns d'ina obligaziun da stimaziun
-tar midadas da construcziun e tar renovaziuns.
+L'uffizi trametta a l'assicuranza d'edifizis dal Grischun, als uffizis dal register funsil
+sco er als uffizis chantunals las datas ch'èn necessarias per ademplir lur
+incumbensas.
 3
-Suenter ch'il project è terminà, sto la stimaziun uffiziala vegnir dumandada senza
-retard en scrit da la proprietaria u dal proprietari tar il district da stimaziun ch'è
-cumpetent per quel lieu.
-4
-Las stimaziuns dals bains immobigliars surbajegiads ston per regla vegnir
-revedidas mintga 10 onns, e quai vischnanca per vischnanca.
-5
-Tar implants idraulics e tar implants da transport vegnan las stimaziuns da la valur
-da rendita e da la valur commerziala fatgas per mintga unitad economica. Ellas ston
-per regla vegnir revedidas mintga tschintg onns.
+Questas valitaziuns e questas datas pon vegnir messas a disposiziun als posts
+autorisads sin palpiri u en ina procedura d'invista electronica.
 Art. 6
-Valurs da stimaziun
+Invista da las actas
 1
-Las suandantas valurs ston vegnir stimadas:
+Las adressatas ed ils adressats da la valitaziun han il dretg da prender invista da las
+actas da valitaziun, uschenavant che nagins interess publics impurtants u interess
+privats degns da vegnir protegids na s'opponan a quai.
+2
+Igl è permess da conceder invista da las actas e da dar infurmaziuns a terzas
+persunas, sche quellas pon far valair in interess giustifitgà.
+Art. 7
+Organisaziun
+1
+L'uffizi è organisà en moda decentrala. La regenza fixescha ils lieus da
+staziunament.
+
+2. Valitaziuns uffizialas
+Art. 8
+Definiziun e valurs
+1
+Valitaziuns uffizialas èn las valurs che l'uffizi dispona per ils objects da valitaziun.
+2
+Las suandantas valurs ston vegnir eruidas:
 a)
 la valur da nov;
 b)
@@ -140,223 +111,330 @@ d)
 la valur da rendita;
 e)
 la valur commerziala.
-Art. 7
-Metoda da valitaziun
-1
-Las valurs da stimaziun ston s'orientar al martgà.
 2
-Per stimar la valur da rendita da bains immobigliars agriculs vala l'instrucziun
-respectiva da la confederaziun.
-Art. 8
-Obligaziuns e dretgs da cooperar
-1
-Tar l'elavuraziun da la stimaziun ston las proprietarias ed ils proprietaris, en cas da
-proprietad en condomini l'administraziun, sco er las autoritads cooperar sin
-dumonda da las cumissiuns da stimaziun.
-2
-Las adressatas ed ils adressats da la stimaziun han il dretg da prender invista da las
-actas da stimaziun, uschenavant che nagins interess publics impurtants u interess
-privats degns da vegnir protegids na s'opponan.
-3
-Igl è permess da conceder invista da las actas e da dar infurmaziuns a terzas
-persunas, sche quellas pon far valair in interess giustifitgà.
-4
-Sch'ina proprietaria u sch'in proprietari impedescha u renda nunpussaivla ina
-stimaziun uffiziala, sto ella u el surpigliar ils custs che resultan da quai.
-
-3
 
 850.100
-Art. 9
-Communicaziun da la stimaziun e dal quint da taxas
-1
-La stimaziun ed il quint da taxas vegnan communitgads a la proprietaria u al
-proprietari – en cas da proprietad en condomini er a l'administraziun – en furma
-d'ina disposiziun.
-Art. 10
-Recusaziun
-1
-Stimadras e stimaders u expertas ed experts ston prender recusaziun, sche:
-a)
-ellas sezzas u els sezs, conjugalas u conjugals, spusas u spus, parentas u
-parents e quinadas u quinads en lingia ascendenta e descendenta u en lingia
-laterala fin il segund grad u persunas ch'èn colliadas cun las stimadras u cun
-ils stimaders tras partenadi registrà u facticamain tras ina communitad da vita
-èn participads a l'object u a la procedura da stimaziun;
-b)
-igl exista ina relaziun d'interess u da dependenza tranter ellas u els e tranter las
-proprietarias u ils proprietaris;
-c)
-i ston vegnir stimads objects, ch'ellas u ch'els han construì u transfurmà ils
-ultims trais onns sco planisadras u sco planisaders respectivamain sco
-impressarias u sco impressaris;
-d)
-autras circumstanzas las u als laschan parair implitgads.
-Art. 11
-Secret d'uffizi
-1
-Las persunas d'uffizi ch'èn participadas a la stimaziun èn obligadas a la discreziun.
-Art. 12
-Ediziun da datas
-1
-Las indicaziuns ch'èn necessarias per l'execuziun da questa lescha ston vegnir
-messas a disposiziun, sche quai vegn dumandà da l'uffizi.
-2
-L'institut d'assicuranza d'edifizis 1), l'administraziun chantunala e communala da
-taglia, l'inspecturat dal register funsil ed il register da commerzi 2), ils uffizis dal
-register funsil sco er l'uffizi d'agricultura, meglieraziun da structura e
-mesiraziun3) dastgan avair access a las datas da l'uffizi ch'èn necessarias per
-ademplir lur incumbensas, e quai cun agid d'ina procedura d'invista electronica.
+3
 
-4. Meds legals
-Art. 13
-Recurs tar la direcziun
+En cas d'objects da valitaziun che n'èn – tenor regulaziuns spezialas – betg
+suttamess ad ina taxaziun vegnan eruidas mo la valur da nov e la valur actuala.
+4
+En cas da stabiliments essenzials da la producziun, dal transport e da la repartiziun
+d'energia sco er en cas d'implants da transport vegnan eruidas las valurs da rendita e
+las valurs commerzialas per unitad economica.
+Art. 9
+Objects da valitaziun
 1
-Las proprietarias ed ils proprietaris u – en cas da proprietad en condomini –
-l'administraziun per l'immobiglia entira èn autorisads da far recurs en scrit cunter la
-stimaziun e cunter il quint da taxas tar l'uffizi, e quai entaifer 30 dis dapi la
-communicaziun.
+A norma da questa lescha vegnan valitads:
+a)
+bains immobigliars en il senn da l'artitgel 655 dal cudesch civil svizzer
+(CCS)1);
+b)
+edifizis che n'èn betg ina part integrala d'in bain immobigliar;
+c)
+objects ed indrizs che n'èn betg ina part integrala d'in edifizi, che ston dentant
+vegnir assicurads cun l'edifizi tenor l'ordinaziun tar la lescha davart
+l'assicuranza d'edifizis dal chantun Grischun2);
+d)
+parts integralas ed accessoricas da manaschis commerzials ed industrials;
+e)
+dretgs parzials vi d'associaziuns dal dretg chantunal.
+Art. 10
+Princips per eruir las valurs
+1
+Las valurs ston s'orientar al martgà. Resalvadas restan las valitaziuns tenor ils
+alineas 2 fin 4.
+2
+Las valurs da rendita e las valurs commerzialas da stabiliments essenzials da la
+producziun, dal transport e da la repartiziun d'energia sco er d'implants da transport
+vegnan eruidas sin fundament da datas posteriuras, independentamain da la valur da
+martgà actuala.
+3
+Per eruir la valur da rendita da bains immobigliars agriculs vala l'instrucziun
+respectiva da la confederaziun.
+4
+L'influenza da dretgs d'abitar e da giudida sin la valur d'objects da valitaziun na
+vegn betg resguardada per eruir las valurs.
+Art. 11
+
+Tips da valitaziun
+1. dumonda cun obligaziun da valitaziun
+1
+Las proprietarias ed ils proprietaris èn obligads d'inoltrar ina dumonda da
+valitaziun a l'uffizi immediatamain suenter ch'il project è terminà, sch'igl èn avant
+maun ils suandants causals:
+a)
+en cas d'investiziuns essenzialas;
+b)
+en cas da partiziuns da bains immobigliars, nua ch'i vegnan repartids edifizis
+sin plirs bains immobigliars;
+c)
+en cas da la transfurmaziun en proprietad en condomini u en cumproprietad
+cun in urden d'utilisaziun e d'administraziun.
 1)
 2)
-3)
 
-4
+CS 210
+DG 830.110
 
-ussa assicuranza d'edifizis dal Grischun
-correctamain: … a l'inspecturat dal register funsil e register da commerzi
-ussa uffizi d'agricultura e da geoinfurmaziun
+3
 
 850.100
 2
 
-Cunter la decisiun da l'uffizi po vegnir fatg recurs tar la dretgira administrativa
-entaifer 30 dis dapi la communicaziun.
-
-5. Custs e taxas
+Sch'i na vegn betg inoltrada ina dumonda, vegn fatga la valitaziun d'uffizi,
+incassond ils custs ordinaris e supplementars.
+Art. 12
+2. dumonda senza obligaziun da valitaziun
+1
+Las proprietarias ed ils proprietaris, l'assicuranza d'edifizis dal Grischun, las
+vischnancas sco er las autoritads chantunalas e communalas da taglia pon pretender
+da tut temp en scrit e sin agens custs ina valitaziun.
+Art. 13
+3. valitaziun da revisiun
+1
+Las valitaziuns dals objects da valitaziun surbajegiads vegnan per regla revedidas
+d'uffizi mintga 10 onns, e quai vischnanca per vischnanca. Exceptads da quai èn
+objects cun valitaziuns ch'èn main che 3 onns veglias.
 Art. 14
-Custs da la stimaziun
+Valitaziun da bains immobigliars da la confederaziun
 1
-Ils custs da las stimaziuns uffizialas vegnan cuvrids cun parts dals custs e cun taxas
-che vegnan incassadas da las utilisadras e dals utilisaders da las valurs da stimaziun
-sco er da las proprietarias e dals proprietaris.
-2
-A norma da l'interess fixescha la regenza mintga onn las tariffas per las parts dals
-custs e per las taxas, e quai sin basa d'in quint integral dals custs.
+Bains immobigliars en proprietad da la confederaziun svizra vegnan valitads mo
+sin dumonda.
 Art. 15
-Parts dals custs
+Communicaziun
 1
-Per far las stimaziuns e per duvrar las valurs da las stimaziuns uffizialas vegnan
-incassadas las suandantas parts dals custs:
-a)
-da las vischnancas maximalmain 20 raps per mintga 1000 francs da la valur
-fiscala da las stimaziuns currentas;
-b) * da l'assicuranza d'edifizis mintga onn maximalmain 30 raps per mintga 1000
-francs da las valurs da nov dals edifizis assicurads, stimadas l'onn respectiv;
-c)
-da l'administraziun chantunala da taglia maximalmain 20 raps per mintga
-1000 francs da la valur fiscala da las stimaziuns currentas;
-d)
-dals auters uffizis chantunals che surpiglian datas ils custs en l'autezza da las
-expensas proporziunalas per la registraziun e per il transferiment.
+La valitaziun e l'eventual quint da taxas tenor ils artitgels 16 e 17 vegnan
+communitgads a las proprietarias ed als proprietaris en furma d'ina disposiziun
+contestabla.
 2
-En cas da segundas stimaziuns e da stimaziuns posteriuras d'implants idraulics e
-d'implants da transport importan las parts dals custs da las vischnancas e da
-l'administraziun chantunala da taglia maximalmain 5 raps per mintga 1000 francs da
-la valur fiscala.
-Art. 16
-Taxas per proceduras da stimaziun
-1
-Il rom per la taxa che sto vegnir pajada da las proprietarias e dals proprietaris u da
-las petentas e dals petents importa 100 francs fin 20 000 francs per mintga bain
-immobigliar.
-2
-Entaifer il rom da las taxas sto la taxa da stimaziun vegnir calculada sco suonda:
+En cas da proprietad en condomini vegnan relaschadas las suandantas disposiziuns:
 a)
-en cas d'edifizis novs u en cas da novas stimaziuns maximalmain 1,2 promils
-da la valur commerziala respectivamain da la valur actuala, sch'i ston vegnir
-stimadas mo la valur da nov e la valur actuala;
+en cas da l'emprima valitaziun:
+1.
+a las proprietarias ed als proprietaris: disposiziun cun la valur da
+locaziun, cun la valur da rendita e cun la valur commerziala,
+2.
+a l'administraziun: disposiziun davart la valur da nov e davart la valur
+actuala, resumaziun da tut ils bains immobigliars sco er il quint da taxas
+davart l'entira proprietad en condomini;
 b)
-en cas da midadas da construcziun ed en cas da renovaziuns maximalmain 1,2
-promils da l'import impundì;
+en cas da proximas valitaziuns:
+1.
+a las proprietarias ed als proprietaris: disposiziun cun la valur da
+locaziun, cun la valur da rendita e cun la valur commerziala sco er
+l'eventual quint da taxas,
+2.
+a l'administraziun: disposiziun davart la valur da nov e davart la valur
+actuala, resumaziun da tut ils bains immobigliars sco er l'eventual quint
+da taxas davart la part generala.
+3
+Las valitaziuns vegnan tramessas a l'assicuranza d'edifizis dal Grischun, a las
+vischnancas, als uffizis dal register funsil, a l'administraziun chantunala da taglia sco
+er ad ulteriurs uffizis chantunals, sche quels dovran ellas per ademplir lur
+incumbensas. Eventuals quints resultan tenor ils artitgels 16 fin 18.
+
+4
+
+850.100
+3. Taxas e parts dals custs
+Art. 16
+En general
+1
+Ils custs da las valitaziuns uffizialas vegnan cuvrids tras taxas e tras parts dals
+custs.
+2
+Ils custs da las valitaziuns sin dumonda vegnan cuvrids tras taxas che van a quint
+da las proprietarias e dals proprietaris ubain da las petentas e dals petents.
+3
+Ils custs da las valitaziuns da revisiun vegnan cuvrids tras:
+a)
+parts dals custs da l'assicuranza d'edifizis dal Grischun e da l'administraziun
+chantunala da taglia;
+b)
+taxas da las vischnancas;
 c)
-en cas d'ina midada en proprietad en condomini u en cumproprietad cun urden
-da giudida e d'administraziun maximalmain 0,3 promils da la valur
-commerziala.
+taxas da las proprietarias e dals proprietaris, sch'igl èn vegnidas fatgas
+investiziuns essenzialas.
+4
+Sin basa d'in quint dals custs fixescha la regenza las tariffas per las taxas e la
+degressiun da las taxas.
+Art. 17
+
+Taxas da las proprietarias e dals proprietaris sco er da las petentas e
+dals petents
+1
+Las taxas che las proprietarias ed ils proprietaris sco er las petentas ed ils petents
+ston pajar importan minimalmain 150 francs e maximalmain 25 000 francs per
+mintga object da valitaziun. En cas da proprietad en condomini importa la taxa
+minimalmain 30 francs e maximalmain 25 000 francs per mintga object da
+valitaziun.
+2
+Las taxas vegnan calculadas sco suonda:
+a)
+maximalmain 1,7 promils da la valur da nov en cas da:
+1.
+l'emprima valitaziun,
+2.
+dumondas senza obligaziun da valitaziun;
+b)
+maximalmain 1,7 promils da l'import impundì en cas da:
+1.
+investiziuns tar dumondas cun obligaziun da valitaziun,
+2.
+valitaziuns da revisiun cun investiziuns;
+c)
+maximalmain 1,4 promils da la valur da nov:
+1.
+sche mo la valur da nov e la valur actuala vegnan eruidas (art. 9 al. 2),
+2.
+en cas da partiziuns essenzialas da bains immobigliars;
+d)
+maximalmain 0,3 promils da la valur da nov en cas d'ina transfurmaziun en:
+1.
+proprietad en condomini,
+2.
+cumproprietad cun urden d'utilisaziun e d'administraziun,
+3.
+dretg da construcziun.
+3
+En cas d'objects da valitaziun en dretg da construcziun vegn adossada a la donatura
+u al donatur dal dretg da construcziun ina taxa da 150 francs per l'emprima
+valitaziun. En cas d'ulteriuras dumondas da la donatura u dal donatur dal dretg da
+construcziun vegn incassada la taxa tenor il temp impundì. Da la retschavidra u dal
+retschavider dal dretg da construcziun vegnan incassadas las taxas tenor l'alinea 2.
+
 5
 
 850.100
-3
+4
 
-Per giudicats da stimaziun vegn fatga la facturaziun tenor las expensas.
-
-6. Disposiziuns finalas
-Art. 17
-Dretg transitoric
-1
-Proceduras ch'èn gia instradadas il mument da l'entrada en vigur da questa lescha
-vegnan manadas a fin tenor il dretg vertent.
-2
-Per decisiuns che vegnan communitgadas suenter che questa lescha è entrada en
-vigur, sa drizza la procedura tenor il dretg nov.
+Per expertisas da valitaziun sco er per valitaziuns uffizialas d'objects da valitaziun
+betg surbajegiads vegn la facturaziun fatga tenor la lavur impundida.
+5
+Sche l'obligaziun da cooperar n'è betg vegnida observada en moda suffizienta, pon
+ils custs supplementars vegnir mess a quint ultra da las taxas ordinarias.
 Art. 18
-Referendum ed entrada en vigur
+Taxas e parts dals custs d'ulteriurs retschaviders da prestaziuns
 1
-Questa lescha è suttamessa al referendum facultativ.
+Tranter ils trais retschaviders da prestaziuns che vegnan menziunads qua sutvart
+vegn prendida en mira la suandanta clav da repartiziun dals custs:
+a)
+50 pertschient per l'assicuranza d'edifizis dal Grischun;
+b)
+25 pertschient per las vischnancas;
+c)
+25 pertschient per l'administraziun chantunala da taglia.
 2
-La regenza fixescha il termin da l'entrada en vigur 1)
+En cas da valitaziuns da revisiun incassescha l'uffizi da las vischnancas ina taxa da
+maximalmain 0,15 promils da la valur da nov.
+3
+L'uffizi incassescha parts dals custs da l'assicuranza d'edifizis dal Grischun e da
+l'administraziun chantunala da taglia. Questas parts dals custs cuvran la fin da l'onn
+il saldo avert da la calculaziun dals custs da l'uffizi. La part dals custs da
+l'assicuranza d'edifizis dal Grischun per valitaziuns da revisiun na dastga en quest
+connex betg surpassar 0,3 promils da la valur da nov. La part dals custs da
+l'administraziun chantunala da taglia per valitaziuns da revisiun na dastga en quest
+connex betg surpassar 0,15 promils da la valur da nov.
 
-1)
+4. Protecziun giuridica
+Art. 19
+Protesta
+1
+Las proprietarias ed ils proprietaris u – en cas da proprietad en condomini –
+l'administraziun per l'immobiglia entira èn autorisads da far protesta en scrit cunter
+la valitaziun e cunter il quint da taxas tar l'uffizi, e quai entaifer 30 dis dapi la
+communicaziun.
+2
+La protesta sto cuntegnair ina proposta ed ina motivaziun. Ella sto vegnir
+suttascritta ed inoltrada cun agiuntar ils meds da cumprova disponibels.
+3
+Sch'ina protesta na satisfa betg a las pretensiuns legalas u sch'ella è redigida en ina
+furma incunvegnenta, sch'ella n'è betg legibla u sch'ella è senza basegn memia
+voluminusa, vegn fixà in termin adequat per rectifitgar la mancanza, e quai cun
+smanatschar ch'i na vegnia uschiglio betg entrà en l'inoltraziun.
+Art. 20
+Recurs
+1
+Cunter la decisiun da protesta da l'uffizi poi vegnir fatg recurs en scrit tar la
+dretgira administrativa, e quai entaifer 30 dis dapi sia communicaziun.
 
 6
 
-Il termin da referendum è scadì ils 13 da december 2006. Entaifer quest termin n'èn vegnids
-inoltrads nagins referendums. Messa en vigur cun CR dals 19 da december 2006 per il 1.da
-schaner 2007.
+850.100
+5. Disposiziuns finalas
+Art. 21
+Proceduras da valitaziun pendentas, taxas e parts dals custs
+1
+Per proceduras da valitaziun ch'èn gia instradadas il mument che questa lescha
+entra en vigur vala il suandant:
+a)
+valitaziuns sin dumonda vegnan manadas a fin materialmain e formalmain
+tenor il dretg vertent;
+b)
+valitaziuns da revisiun dal quart turnus da revisiun vegnan manadas a fin
+materialmain e formalmain tenor il dretg vertent.
+2
+Las taxas e las parts dals custs vegnan incassadas tenor il dretg nov er en cas da
+proceduras da valitaziun pendentas. Unicamain en cas da valitaziuns da revisiun dal
+quart turnus da revisiun vegnan las parts dals custs messas a quint a las vischnancas
+tenor il dretg vegl.
+Art. 22
+
+Communicaziun da las disposiziuns da valitaziun en cas da
+proprietad en condomini
+1
+Las disposiziuns en cas da proprietad en condomini tenor l'artitgel 15 alinea 2
+vegnan communitgadas pir cun l'introducziun da la nova software da valitaziun. Fin
+lura vegnan las disposiziuns communitgadas tenor il dretg vegl.
+Art. 23
+
+Valitaziun da revisiun en cas da stabiliments da la producziun, dal
+transport e da la repartiziun d'energia
+1
+L'emprima valitaziun da revisiun tar stabiliments da la producziun, dal transport e
+da la repartiziun d'energia tenor il dretg nov vegn fatga l'onn 2019. En quest connex
+vegni sa basà tar las datas posteriuras sin ils resultats da gestiun dals onns da gestiun
+2008/2009 fin 2017/2018 respectivamain 2009 fin 2018.
+
+7
 
 850.100
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
-30-08-2006
-15-06-2010
+07-12-2016
+
+8
 
 Entrada en vigur
-01-01-2007
-01-01-2011
+01-01-2018
 
 Element
 relasch
-Art. 15 al. 1, b)
 
 Modificaziun
 emprima versiun
-midada
 
 Publicaziun en la CUL
--
-
-7
+2017-034
 
 850.100
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
-Art. 15 al. 1, b)
-
-8
 
 Conclus
-30-08-2006
-15-06-2010
+07-12-2016
 
 Entrada en vigur
-01-01-2007
-01-01-2011
+01-01-2018
 
 Modificaziun
 emprima versiun
-midada
 
 Publicaziun en la CUL
--
+2017-034
+
+9
