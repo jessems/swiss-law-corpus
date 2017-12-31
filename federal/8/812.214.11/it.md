@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente l'emanazione della farmacopea e il riconoscimento di altre farmacopee"
 lang: "it"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20170701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20170701-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e il riconoscimento di altre farmacopee1
 
 812.214.11
 
-del 9 novembre 2001 (Stato 1° luglio 2017)
+del 9 novembre 2001 (Stato 1° gennaio 2018)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 visto l’articolo 52 capoverso 1 della legge del 15 dicembre 20002 sugli agenti
@@ -36,8 +36,9 @@ a.
 
 Pharmacopoea Europaea, 9a edizione7 (Ph. Eur. 9), del novembre 2015, il
 supplemento 9.1 alla Pharmacopoea Europaea del marzo 2016, la modifica
-urgente della monografia Eritromicina etilsuccinato alla Pharmacopoea Europaea del marzo 20178 e il supplemento 9.2 alla Pharmacopoea Europaea
-del giugno 2016;
+urgente della monografia Eritromicina etilsuccinato alla Pharmacopoea
+Europaea del marzo 20178, il supplemento 9.2 alla Pharmacopoea Europaea del giugno 2016 e il supplemento 9.3 alla Pharmacopoea Europaea del
+novembre 2016;
 
 RU 2001 3008
 1
@@ -53,8 +54,8 @@ RS 812.216
 Nuovo testo giusta il n. I dell’all. 7 all’O del 22 giu. 2006 sui medicamenti complementari
 e fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
 6
-Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 24 mar. 2017, in vigore dal
-1° lug. 2017 (RU 2017 3329).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 15 set. 2017, in vigore dal
+1° gen. 2018 (RU 2017 5233).
 7
 La versione originale della Pharmacopoea Europaea è edita dal Consiglio d’Europa.
 L’edizione originale francese può essere ottenuta presso l’Ufficio federale delle
