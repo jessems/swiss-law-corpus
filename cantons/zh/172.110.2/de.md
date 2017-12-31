@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.2"
 title: "Organisationsverordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2017-07-01"
-source: "https://zh.odat.ch/cc/172.110.2-097.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/172.110.2-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23921"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -110,13 +110,13 @@ Die Verordnung schafft die Voraussetzungen für die Erfüllung der folgenden Dir
 
 <sup>1</sup> Die Verwaltungseinheiten verfügen in den Fällen gemäss § 66 Abs. 1 VOG RR[^2] erstinstanzlich in eigenem Namen.
 
-<sup>2</sup> Erstinstanzliche Verfügungen des Generalsekretariats sowie des Bereichs Gewerbebewilligungen erfolgen im Namen der Direktion, diejenigen des Bereichs Beglaubigungen im Namen der Staatskanzlei.
+<sup>2</sup> Erstinstanzliche Verfügungen des Generalsekretariats erfolgen im Namen der Direktion, diejenigen des Bereichs Beglaubigungen im Namen der Staatskanzlei.[^5]
 
 <sup>3</sup> Die Rekursabteilung erlässt zu den bei ihr eingegangenen Geschäften die verfahrensleitenden Anordnungen, vorsorglichen Massnahmen und Entscheide im Namen der Direktion.
 
 ###### § 9 Finanzwesen
 
-<sup>1</sup> Die Ausgabenkompetenzen des Generalsekretariats und der Verwaltungseinheiten im Rahmen von § 39 der Finanzcontrollingverordnung (FCV) vom 5. März 2008[^5] richten sich nach dem Anhang dieser Verordnung. Werden die festgelegten Höchstbeträge überschritten, beschliesst der/die Direktionsvorsteher/in über die Ausgabe.
+<sup>1</sup> Die Ausgabenkompetenzen des Generalsekretariats und der Verwaltungseinheiten im Rahmen von § 39 der Finanzcontrollingverordnung (FCV) vom 5. März 2008[^6] richten sich nach dem Anhang dieser Verordnung. Werden die festgelegten Höchstbeträge überschritten, beschliesst der/die Direktionsvorsteher/in über die Ausgabe.
 
 <sup>2</sup> Vorbehalten bleiben Ausgabenkompetenzen der Verwaltungseinheiten gemäss besonderen Bestimmungen in einzelnen Sacherlassen.
 
@@ -125,7 +125,7 @@ Die Verordnung schafft die Voraussetzungen für die Erfüllung der folgenden Dir
 <sup>1</sup> Die Ämter erlassen die Personalverfügungen für ihre Angestellten, soweit gemäss Personalrecht oder sonstigem übergeordnetem Recht nicht eine Verfügung der Direktion erforderlich ist. Ausgenommen sind folgende Personalverfügungen, welche in die Zuständigkeit der Direktion (Direktionsvorsteher/in, Generalsekretariat) fallen:
 
 - a. Verfügungen über die mit einer Abfindung verbundene Entlassung,
-- b. Verfügungen gemäss § 12 Abs. 1 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999[^6] für die Angestellten ab Lohnklasse 21,
+- b. Verfügungen gemäss § 12 Abs. 1 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999[^7] für die Angestellten ab Lohnklasse 21,
 - c. Verfügungen für die Leiter/innen der Ämter.
 
 <sup>2</sup> Personalverfügungen für das Personal der übrigen Verwaltungseinheiten und des Generalsekretariats werden durch die Direktion (Direktionsvorsteher/in, Generalsekretariat) erlassen.
@@ -152,7 +152,7 @@ Die Verordnung schafft die Voraussetzungen für die Erfüllung der folgenden Dir
 
 ###### § 13 Behandlung der Gesuche um Informationszugang
 
-<sup>1</sup> Das Generalsekretariat und die Verwaltungseinheiten behandeln Gesuche um Informationszugang gemäss Gesetz über die Information und den Datenschutz (IDG) vom 12. Februar 2007[^7] in ihrem Aufgabenbereich. Die Zuständigkeit für Verfügungen richtet sich nach § 8 dieser Verordnung.
+<sup>1</sup> Das Generalsekretariat und die Verwaltungseinheiten behandeln Gesuche um Informationszugang gemäss Gesetz über die Information und den Datenschutz (IDG) vom 12. Februar 2007[^8] in ihrem Aufgabenbereich. Die Zuständigkeit für Verfügungen richtet sich nach § 8 dieser Verordnung.
 
 <sup>2</sup> Betrifft ein Gesuch Belange der gesamten Sicherheitsdirektion oder den Aufgabenbereich mehrerer Verwaltungseinheiten, ist es dem Generalsekretariat zu überweisen. In Zweifelsfällen nehmen die Verwaltungseinheiten mit diesem Rücksprache.
 
@@ -166,7 +166,7 @@ Nähere Einzelheiten zur Zusammenarbeit zwischen Direktion und Verwaltungseinhei
 
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
-# Anhang[^8]
+# Anhang[^9]
 
 # Ausgabenkompetenzen
 
@@ -176,7 +176,7 @@ Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 |---|---|
 | Neue oder gebundene einmalige Ausgaben | bis Fr. 250 000 |
 | Neue oder gebundene wiederkehrende Ausgaben | bis Fr. 50 000 pro Jahr |
-| Gebundene wiederkehrende Ausgaben, sofern sie zulasten eines der in Anhang 1 FCV<sup>[^5]</sup> aufgeführten Konten zu verbuchen sind (ohne Konten 3133, 3153, 3158) Konten 3133, 3153, 3158 | unbegrenzt bis Fr. 200 000 pro Jahr |
+| Gebundene wiederkehrende Ausgaben, sofern sie zulasten eines der in Anhang 1 FCV<sup>[^6]</sup> aufgeführten Konten zu verbuchen sind (ohne Konten 3133, 3153, 3158) Konten 3133, 3153, 3158 | unbegrenzt bis Fr. 200 000 pro Jahr |
 | Gebundene einmalige oder wiederkehrende Ausgaben, sofern sie aufgrund einer der in Anhang 2 FCV aufgeführten Bestimmungen bewilligt werden | unbegrenzt |
 
 - 2. Die Rekursabteilung und das Passbüro verfügen im Rahmen des Budgets und der erforderlichen Beschlüsse über die folgenden Ausgabenkompetenzen:
@@ -192,7 +192,8 @@ Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 [^2]: LS 172.11.
 [^3]: LS 862.1.
 [^4]: Fassung gemäss Vfg. vom 28. Januar 2014 (OS 69, 111; ABl 2014-02-07). In Kraft seit 1. März 2014.
-[^5]: LS 611.2.
-[^6]: LS 177.111.
-[^7]: LS 170.4.
-[^8]: Fassung gemäss Vfg. vom 16. Mai 2017 (OS 72, 370; ABl 2017-05-26). In Kraft seit 1. Juli 2017.
+[^5]: Fassung gemäss Vfg. vom 16. Mai 2017 (OS 72, 370; ABl 2017-05-26). In Kraft seit 1. Januar 2018.
+[^6]: LS 611.2.
+[^7]: LS 177.111.
+[^8]: LS 170.4.
+[^9]: Fassung gemäss Vfg. vom 16. Mai 2017 (OS 72, 370; ABl 2017-05-26). In Kraft seit 1. Juli 2017.
