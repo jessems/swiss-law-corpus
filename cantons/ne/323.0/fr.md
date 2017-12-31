@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "323.0"
 title: "Loi d'introduction de la loi fédérale sur la procédure pénale applicable aux mineurs"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/58719/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/58720/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11101"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ applicable aux mineurs (LI-PPMin)
 
 Etat au
 er
-1 janvier 2011
+1 janvier 2018
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la procédure pénale applicable aux mineurs (Procédure
@@ -145,44 +145,24 @@ PPMin)
 
 Art. 12 Le Conseil d'Etat est compétent pour édicter les dispositions
 complémentaires relatives à la procédure de médiation.
+Art. 13 et 146)
 
-Dispositions
-transitoires
-1. Assesseurs de
-l'autorité
-tutélaire
-
-Art. 13 1Les assesseurs de l'autorité tutélaire du district de La Chaux-deFonds gardent le bénéfice de leur élection pour exercer la fonction d'assesseur
-auprès du Tribunal pénal des mineurs, jusqu'au 30 juin 2011.
-
-2. Première
-élection
-
-Art. 14 A l'entrée en vigueur de la loi, les assesseurs du Tribunal pénal des
-mineurs et leurs suppléants sont élus pour la fin de la période de fonction des
-autorités judiciaires.
-
-2
-
-2
-
-Les assesseurs de l'autorité tutélaire du district de Neuchâtel gardent le
-bénéfice de leur élection pour exercer la fonction d'assesseur suppléant
-auprès du même tribunal, jusqu'au 30 juin 2011.
-
-323.0
 Abrogation du droit Art. 15 La loi sur la procédure pénale applicable aux mineurs (LPMin), du 31
 en vigueur
-octobre 20066), est abrogée.
+octobre 20067), est abrogée.
 
-Entrée en vigueur: 1er janvier 20117).
+Entrée en vigueur: 1er janvier 20118).
 Loi promulguée par le Conseil d'Etat le 15 décembre 2010.
 
 6)
 7)
+8)
 
+2
+
+er
+
+Abrogés par L du 21 février 2017 (FO 2017 N° 16) avec effet au 1 janvier 2018
 FO 2006 N° 85
 Chiffre III de la L portant adaptation (deuxième partie) de la législation cantonale à la réforme
 de la justice fédérale, du 2 novembre 2010 (FO 2010 N° 45).
-
-3
