@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.111.7"
 title: "Verordnung über Organisation und Verfahren der Rekurskommission der Zürcher Hochschulen"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/128909/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/128913/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22967"
 format: "pdf"
 ---
@@ -22,16 +22,14 @@ der Rekurskommission der Zürcher Hochschulen6
 Mitgliedern.
 Amtsdauer
 2 Der Universitätsrat wählt die Mitglieder sowie die Präsidentin
-oder den Präsidenten und die Vizepräsidentin oder den Vizepräsidenten auf eine Amtsdauer von vier Jahren. Wiederwahl ist höchstens
-zweimal möglich.
+oder den Präsidenten und die Vizepräsidentin oder den Vizepräsidenten auf eine Amtsdauer von vier Jahren. Wiederwahl ist möglich.8
 3 Die Mitglieder der Rekurskommission dürfen nicht in anderer
 Stellung für die Zürcher Hochschulen tätig sein.6
 4 Präsidentin oder Präsident und Vizepräsidentin oder Vizepräsident müssen über eine abgeschlossene juristische Ausbildung und über
 praktische juristische Erfahrung verfügen.
 § 2. 1 Die Rekurskommission ist in ihrer rechtsprechenden Tätig- Unabhängigkeit
 keit unabhängig und nur an das Gesetz gebunden.
-2 Der Universitätsrat übt die administrative Aufsicht über die
-Geschäftsführung der Rekurskommission aus. Diese erstattet ihm und
+2 Der Universitätsrat übt die administrative Aufsicht über die Geschäftsführung der Rekurskommission aus. Diese erstattet ihm und
 dem Fachhochschulrat alljährlich Bericht über ihre Geschäftsführung.6
 § 3. 1 Der Universitätsrat bestimmt das Sekretariat der Rekurs- Sekretariat
 kommission und deren Leiterin oder Leiter.
@@ -41,10 +39,10 @@ tätsrat.
 
 2. Teil: Verfahren
 I. Grundsatz
-§ 5.6 1 Das Verfahren der Rekurskommission richtet sich nach Grundsatz
-den Vorschriften des 2. Abschnitts des Verwaltungsrechtspflegegesetzes3.
+§ 5.6 1 Das Verfahren der Rekurskommission richtet sich nach den Grundsatz
+Vorschriften des 2. Abschnitts des Verwaltungsrechtspflegegesetzes3.
 
-1. 10. 07 - 58
+1. 4. 18 - 100
 
 1
 
@@ -52,9 +50,10 @@ den Vorschriften des 2. Abschnitts des Verwaltungsrechtspflegegesetzes3.
 
 Organisation und Verfahren der Rekurskommission – V
 
-2 Angefochtene Verfügungen über das Ergebnis von Prüfungen
-und Promotionen werden auf Rechtsverletzungen und Verletzungen
-von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
+2 Angefochtene Verfügungen über das Ergebnis von Prüfungen und
+Promotionen werden auf Rechtsverletzungen und Verletzungen von
+Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist
+ausgeschlossen.
 
 II. Zuständigkeit6
 Zuständigkeit
@@ -66,8 +65,9 @@ Ausnahme des Universitätsrates.
 Zuständigkeit
 im Fachhochschulbereich
 
-§ 7.6 Die Rekurskommission der Zürcher Hochschulen entscheidet über Rekurse gegen Entscheide der Organe staatlicher Hochschulen der Zürcher Fachhochschule sowie gegen letztinstanzliche Entscheide über Diplomprüfungen nichtstaatlicher Schulen aus dem
-Fachhochschulbereich und letztinstanzliche Entscheide über Prüfungen am Institut Unterstrass an der Pädagogischen Hochschule Zürich.
+§ 7.6 Die Rekurskommission der Zürcher Hochschulen entscheidet über Rekurse gegen Entscheide der Organe staatlicher Hochschulen
+der Zürcher Fachhochschule sowie gegen letztinstanzliche Entscheide
+über Diplomprüfungen nichtstaatlicher Schulen aus dem Fachhochschulbereich und letztinstanzliche Entscheide über Prüfungen am Institut Unterstrass an der Pädagogischen Hochschule Zürich.
 
 Zuständigkeit
 ausserhalb des
@@ -81,14 +81,13 @@ Besetzung
 
 § 8.6 1 Die Rekurskommission entscheidet in der Besetzung von
 drei Mitgliedern.
-2 Nach Eingang des Rekurses bestimmt die Präsidentin oder der
-Präsident die Referentin oder den Referenten und das weitere Mitglied. Dabei ist der fachlichen Eignung und der Geschäftslast der
-Mitglieder Rechnung zu tragen.
+2 Nach Eingang des Rekurses bestimmt die Präsidentin oder der Präsident die Referentin oder den Referenten und das weitere Mitglied.
+Dabei ist der fachlichen Eignung und der Geschäftslast der Mitglieder
+Rechnung zu tragen.
 3 Den Vorsitz übt die Präsidentin oder der Präsident aus. Sie oder
 er kann den Vorsitz für einzelne Rekursverfahren auf die Vizepräsidentin oder den Vizepräsidenten übertragen.
 4 Die Präsidentin oder der Präsident bezeichnet für den Rekurs, in
-Absprache mit der Leiterin oder dem Leiter des Sekretariats, die
-verantwortliche juristische Sekretärin oder den verantwortlichen juristischen Sekretär.
+Absprache mit der Leiterin oder dem Leiter des Sekretariats, die verantwortliche juristische Sekretärin oder den verantwortlichen juristischen Sekretär.
 
 2
 
@@ -114,8 +113,8 @@ tet.
 2 Wird bei der Zirkulation eines schriftlichen Antrags von einem
 Mitglied eine abweichende Meinung vertreten oder Beratung verlangt,
 muss eine Sitzung einberufen werden.
-3 Die Verhandlungen und Beratungen der Rekurskommission
-sowie die Eröffnung von Entscheiden sind nicht öffentlich.
+3 Die Verhandlungen und Beratungen der Rekurskommission sowie
+die Eröffnung von Entscheiden sind nicht öffentlich.
 
 IV. Verfahrensablauf6
 § 13.6 1 Kann auf den Rekurs eingetreten werden und erweist er Schriftensich nicht als offensichtlich unbegründet, so werden von der Vorins- wechsel
@@ -127,7 +126,7 @@ Gelegenheit zur schriftlichen Vernehmlassung gegeben. Die Vorinstanz kann hierzu
 auf rechtliches Gehör es erfordert oder die Feststellung des richtigen
 Rechts dadurch wesentlich erleichtert wird.
 
-1. 10. 07 - 58
+1. 4. 18 - 100
 
 3
 
@@ -145,26 +144,23 @@ zugestellt; in den übrigen Fällen genügt ein eingeschriebener Brief.
 Verfahrenskosten
 
 § 15.6 1 Zu den Verfahrenskosten gehören die Spruchgebühr sowie
-die Schreibgebühren, Barauslagen und Zustellungskosten gemäss § 7
-der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni
-19664.
+die Schreibgebühren, Barauslagen und Zustellungskosten gemäss § 7 der
+Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 19664.
 2 Die Spruchgebühr beträgt je nach dem Zeitaufwand sowie der
 finanziellen und rechtlichen Tragweite, die dem Entscheid im Einzelfall zukommt, Fr. 200 bis Fr. 1000.
-3 In besonders aufwendigen Verfahren kann die Spruchgebühr
-unter Angabe der Gründe bis auf das Doppelte des in Abs. 2 vorgesehenen Höchstansatzes erhöht werden.
+3 In besonders aufwendigen Verfahren kann die Spruchgebühr unter
+Angabe der Gründe bis auf das Doppelte des in Abs. 2 vorgesehenen
+Höchstansatzes erhöht werden.
 
 V. Übergangsbestimmungen5
 Übergangsbestimmung
 
-§ 16.5 1 Der Rechtsmittelweg richtet sich nach neuem Recht.
-Rekurse aus dem Fachhochschulbereich, welche am 31. Dezember
-2003 bei den Schulräten oder der Schulrekurskommission hängig sind,
-werden von der Rekurskommission der Zürcher Hochschulen erledigt.
+§ 16.5 1 Der Rechtsmittelweg richtet sich nach neuem Recht. Rekurse aus dem Fachhochschulbereich, welche am 31. Dezember 2003
+bei den Schulräten oder der Schulrekurskommission hängig sind, werden von der Rekurskommission der Zürcher Hochschulen erledigt.
 2 Am 31. Juli 2007 an der Hochschule Musik und Theater Zürich
 und der Hochschule für Gestaltung und Kunst Zürich hängige Rekurse
 in den Bereichen Tanz und gestalterisches Propädeutikum des Personals gegen Anordnungen der designierten Hochschulleitung ZHdK
-sowie der Studierenden sind der Rekurskommission der Zürcher
-Hochschulen zu überweisen.7
+sowie der Studierenden sind der Rekurskommission der Zürcher Hochschulen zu überweisen.7
 
 1
 
@@ -172,11 +168,12 @@ OS 54, 742.
 Vom Universitätsrat erlassen.
 3 LS 175.2.
 4 LS 682.
-5 Eingefügt durch URB vom 17. Dezember 2003 (OS 59, 13). In Kraft seit
-1. Januar 2004.
+5 Eingefügt durch URB vom 17. Dezember 2003 (OS 59, 13). In Kraft seit 1. Januar 2004.
 6 Fassung gemäss URB vom 17. Dezember 2003 (OS 59, 13). In Kraft seit 1. Januar 2004.
-7 Eingefügt durch URB vom 20. August 2007 (OS 62, 322). In Kraft seit
-1. August 2007.
+7 Eingefügt durch URB vom 20. August 2007 (OS 62, 322). In Kraft seit 1. August
+2007.
+8 Fassung gemäss URB vom 6. November 2017 (OS 73, 60; ABl 2017-11-17). In
+Kraft seit 1. Januar 2018.
 2
 
 4
