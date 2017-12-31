@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "213.500"
 title: "Zivilstandsverordnung des Kantons Graubünden"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/49024/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/49029/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9247"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sullo stato civile del Cantone dei Grigioni
 (OSCC)
-del 20 marzo 2007 (stato 1 gennaio 2016)
+del 20 marzo 2007 (stato 1 gennaio 2018)
 
 emanata dal Governo il 20 marzo 2007
 visti l'art. 45 della Costituzione cantonale1) e l'art. 20 della legge d'introduzione al
@@ -32,12 +32,11 @@ Vengono definiti circondari dello stato civile: *
 3. * Inn/En con sede dell'ufficio a Scuol, comprendente la Regione Engiadina Bassa/Val Müstair;
 4. * Landquart con sede dell'ufficio a Landquart, comprendente la Regione Landquart;
 5. * Maloja con sede dell'ufficio a St. Moritz, comprendente la Regione Maloja;
-6. * Moesano con sede dell'ufficio a Sta. Maria i.C., comprendente la Regione
-Moesa;
+6. * Moesa con sede dell'ufficio a Sta. Maria i.C., comprendente la Regione Moesa;
 7. * Plessur con sede dell'ufficio a Coira, comprendente la Regione Plessur;
 8. * Prättigau/Davos con sede dell'ufficio a Davos, comprendente la Regione Prättigau/Davos;
 9. * Surselva con sede dell'ufficio a Ilanz/Glion, comprendente la Regione Surselva;
-
+10. * Bernina con sede dell'ufficio a Poschiavo, comprendente la Regione Bernina;
 1)
 2)
 
@@ -49,7 +48,6 @@ CSC 210.100
 1
 
 213.500
-10. * Valposchiavo con sede dell'ufficio a Poschiavo, comprendente la Regione Bernina;
 11. * Viamala con sede dell'ufficio a Cazis, comprendente la Regione Viamala.
 12. * …
 13. * …
@@ -95,14 +93,12 @@ domestiche registrate, nonché locali adeguati per le altre attività dello stat
 2
 Esso stabilisce gli orari d'apertura dell'ufficio dello stato civile e gli orari nei quali
 è possibile unire in matrimonio gli sposi e documentare unioni domestiche registrate. *
-
+3
+Esso fissa un sabato al mese nel quale è possibile celebrare matrimoni e documentare unioni domestiche registrate. I locali designati vanno considerati a seconda del
+bisogno. In caso di controversie decide l'autorità di vigilanza. *
 2
 
 213.500
-3
-
-Esso fissa un sabato al mese nel quale è possibile celebrare matrimoni e documentare unioni domestiche registrate. I locali designati vanno considerati a seconda del
-bisogno. In caso di controversie decide l'autorità di vigilanza. *
 Art. 6a *
 Esenzione da tasse
 1
@@ -138,13 +134,6 @@ Art. 9
 La tariffa oraria per il trasferimento nel registro dello stato civile informatizzato di
 iscrizioni a registro grossolanamente errate ammonta a 60 franchi.
 
-1)
-
-CSC 171.200
-
-3
-
-213.500
 2. Attività
 Art. 10
 
@@ -160,6 +149,13 @@ decisioni estere,
 documenti esteri,
 3.
 decisioni amministrative della Confederazione;
+1)
+
+CSC 171.200
+
+3
+
+213.500
 4. * …
 5.
 naturalizzazioni (nel nuovo luogo di attinenza);
@@ -197,14 +193,6 @@ sottoporre altri casi all'obbligo di esame degli atti.
 2
 L'autorità cantonale di vigilanza può esonerare totalmente o parzialmente da questo
 obbligo un ufficio dello stato civile.
-
-1)
-
-4
-
-RS 211.112.2
-
-213.500
 Art. 13
 2. Fatti di stato civile all'estero
 1
@@ -214,35 +202,83 @@ della decisione di documentazione, al competente ufficio dello stato civile.
 I documenti originali vengono archiviati dall'ufficio dello stato civile competente.
 Art. 14 *
 
+1)
+
+4
+
+RS 211.112.2
+
 …
 
+213.500
+Art. 14a *
+
+Indicazione dell'origine in caso di attinenza (aggiunta tra parentesi)
+1. Richiesta
+1
+Richieste secondo l'articolo 89 capoverso 2bis della legge sui comuni del Cantone
+dei Grigioni1) devono essere presentate su modulo ufficiale, allegando una fotocopia
+del passaporto o della carta d'identità, all'ufficio dello stato civile competente per il
+luogo di attinenza. Persone non residenti nel Cantone dei Grigioni devono inoltre allegare un certificato di domicilio.
+2
+I coniugi o le persone che vivono in unione domestica registrata possono presentare richiesta congiunta, se il comune di attinenza precedente che deve essere iscritto
+tra parentesi è lo stesso.
+3
+I figli possono essere inclusi nella richiesta dei genitori o di un genitore, se:
+a)
+al momento della presentazione della richiesta sono minorenni;
+b)
+hanno la stessa attinenza dei genitori richiedenti o del genitore richiedente; e
+c)
+è dato il consenso di chi detiene l'autorità parentale.
+4
+A partire da 16 anni compiuti, i figli minorenni devono dichiarare per iscritto la
+propria volontà.
+Art. 14b *
+2. Emolumenti
+1
+L'emolumento in caso di accoglimento della richiesta ammonta a 75 franchi per
+una persona singola e a 10 franchi di supplemento per ogni persona inclusa in una richiesta congiunta.
+2
+Per il resto sono applicabili le disposizioni dell'ordinanza sulle spese nelle procedure amministrative 2).
 Art. 15
 Procedura di ricorso
 1
-La procedura di ricorso si conforma alle disposizioni della legge sulla giustizia amministrativa1) relative al ricorso amministrativo.
+La procedura di ricorso si conforma alle disposizioni della legge sulla giustizia amministrativa3) relative al ricorso amministrativo.
 
 3. Disposizioni finali
 Art. 16
 
-Modifica del diritto previgente2)
+Modifica del diritto previgente4)
 
 Art. 17
 Entrata in vigore, abrogazione del diritto previgente
 1
 La presente ordinanza entra in vigore il 1° aprile 2007.
-2
-A questa data viene abrogata l'ordinanza sullo stato civile (OSCC) del 1° febbraio
-20053).
 
 1)
 2)
 3)
+4)
 
+CSC 175.050
+CSC 370.120
 CSC 370.100
 Le modifiche del diritto previgente non vengono indicate.
-AGS 2005, FUC 354
 
 5
+
+213.500
+2
+
+A questa data viene abrogata l'ordinanza sullo stato civile (OSCC) del 1° febbraio
+20055).
+
+5)
+
+6
+
+AGS 2005, FUC 354
 
 213.500
 
@@ -285,8 +321,10 @@ Decisione
 01.12.2015
 01.12.2015
 01.12.2015
-
-6
+12.12.2017
+12.12.2017
+12.12.2017
+12.12.2017
 
 Entrata in vigore
 01.04.2007
@@ -326,6 +364,10 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Elemento
 atto normativo
@@ -365,6 +407,10 @@ Art. 10 cpv. 1, b), 3.
 Art. 10 cpv. 1, b), 4.
 Art. 10 cpv. 2
 Art. 14
+Art. 1 cpv. 2, 6.
+Art. 1 cpv. 2, 10.
+Art. 14a
+Art. 14b
 
 Cambiamento
 prima versione
@@ -404,6 +450,10 @@ modifica
 introduzione
 introduzione
 abrogazione
+modifica
+modifica
+introduzione
+introduzione
 
 Rimando AGS
 2015-043
@@ -436,6 +486,12 @@ Rimando AGS
 2015-043
 2015-043
 2015-043
+2017-044
+2017-044
+2017-044
+2017-044
+
+7
 
 213.500
 
@@ -450,9 +506,11 @@ Art. 1 cpv. 2, 3.
 Art. 1 cpv. 2, 4.
 Art. 1 cpv. 2, 5.
 Art. 1 cpv. 2, 6.
+Art. 1 cpv. 2, 6.
 Art. 1 cpv. 2, 7.
 Art. 1 cpv. 2, 8.
 Art. 1 cpv. 2, 9.
+Art. 1 cpv. 2, 10.
 Art. 1 cpv. 2, 10.
 Art. 1 cpv. 2, 11.
 Art. 1 cpv. 2, 12.
@@ -478,6 +536,10 @@ Art. 10 cpv. 2
 Art. 11
 Art. 12 cpv. 1
 Art. 14
+Art. 14a
+Art. 14b
+
+8
 
 Decisione
 20.03.2007
@@ -489,10 +551,12 @@ Decisione
 01.12.2015
 01.12.2015
 01.12.2015
+12.12.2017
 01.12.2015
 01.12.2015
 01.12.2015
 01.12.2015
+12.12.2017
 01.12.2015
 01.12.2015
 01.12.2015
@@ -517,6 +581,8 @@ Decisione
 23.02.2010
 21.12.2010
 01.12.2015
+12.12.2017
+12.12.2017
 
 Entrata in vigore
 01.04.2007
@@ -528,10 +594,12 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2018
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2018
 01.01.2016
 01.01.2016
 01.01.2016
@@ -556,9 +624,13 @@ Entrata in vigore
 01.04.2010
 01.01.2011
 01.01.2016
+01.01.2018
+01.01.2018
 
 Cambiamento
 prima versione
+modifica
+modifica
 modifica
 modifica
 modifica
@@ -595,6 +667,8 @@ introduzione
 revisione totale
 modifica
 abrogazione
+introduzione
+introduzione
 
 Rimando AGS
 2015-043
@@ -604,6 +678,12 @@ Rimando AGS
 2015-043
 2015-043
 2015-043
+2017-044
+2015-043
+2015-043
+2015-043
+2015-043
+2017-044
 2015-043
 2015-043
 2015-043
@@ -623,9 +703,5 @@ Rimando AGS
 2015-043
 2015-043
 2015-043
-2015-043
-2015-043
-2015-043
-2015-043
-
-7
+2017-044
+2017-044
