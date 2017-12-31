@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "143.51"
 title: "Verordnung über die Gebühren der Volkswirtschafts- und Gesundheitsdirektion im Gesundheitsbereich"
 lang: "de"
-version: "2016-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/143.51/versions/2016/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/143.51/versions/2473/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3152"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Gebühren der Volkswirtschafts- und Gesundheitsdirektion im Gesundheitsbereich
 
-Vom 15.12.2015 (Stand 01.01.2016)
+Vom 15.12.2015 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 der Kantonsverfassung vom 17. Mai 1984[^1] und § 83 des Gesundheitsgesetzes vom 21. Februar 2008[^2],
+gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1], § 83 des Gesundheitsgesetzes vom 21. Februar 2008[^2] und § 44 des Al<sup>ter</sup>sbetreuungs- und Pflegegesetzes vom 16. November 2017[^3], \*
 
 beschliesst:
 
@@ -36,17 +36,24 @@ beschliesst:
 - e. eines anderen nach dem Gesundheitsgesetz bewilligungspflichtigen Berufes
 - f. als Stellvertreterin oder Stellvertreter oder als Assistentin oder Assistent
 
-<sup>2</sup> Für Bewilligungen, die aufgrund des Bundesgesetzes vom 6. Oktober 1995[^3] über den Binnenmarkt ausgestellt werden, wird keine Gebühr erhoben.
+<sup>2</sup> Für Bewilligungen, die aufgrund des Bundesgesetzes vom 6. Oktober 1995[^4] über den Binnenmarkt ausgestellt werden, wird keine Gebühr erhoben.
 
-<sup>3</sup> Die Gebühr für die Bestätigung der Meldung von meldepflichtigen Tätigkeiten beträgt CHF 100.
+<sup>3</sup> Die Gebühr für die Bestätigung der Meldung von meldepflichtigen Tätigkeiten beträgt CHF 100.–.
 
 ###### § 3 Unbedenklichkeitsbescheinigungen
 
-<sup>1</sup> Für die Ausstellung von Unbedenklichkeitsbescheinigungen wird eine Gebühr von CHF 75 erhoben.
+<sup>1</sup> Für die Ausstellung von Unbedenklichkeitsbescheinigungen wird eine Gebühr von CHF 75.– erhoben.
 
 ###### § 4 Institutionen im Gesundheitsbereich
 
-<sup>1</sup> Die Gebühr für die Betriebsbewilligung für Spitex-Organisationen, Geburtshäuser, medizinische Laboratorien, nach dem Bundesgesetz vom 18. Dezember 1998[^4] über die medizinisch unterstützte Fortpflanzung bewilligungspflichtige Institutionen, Krankentransport- und Rettungsunternehmen sowie weitere bewilligungspflichtige Organisationen im Gesundheitsbereich beträgt:
+<sup>1</sup> Die Gebühr für die Betriebsbewilligung für Geburtshäuser, medizinische Laboratorien, nach dem Bundesgesetz vom 18. Dezember 1998[^5] über die medizinisch un<sup>ter</sup>stützte Fortpflanzung bewilligungspflichtige Institutionen, Krankentransport- und Rettungsunternehmen, Spitex-Organisationen, Tages- und Nachtstätten sowie weitere bewilligungspflichtige Organisationen im Gesundheitsbereich beträgt: \*
+
+- a. für die Bewilligungserteilung
+- b. für die Erneuerung der Bewilligung nach Zeitablauf
+
+###### § 4a \* Pflegeheime und Pflegewohnungen
+
+<sup>1</sup> Die Gebühr für die Betriebsbewilligung für Pflegeheime und Pflegewohnungen beträgt:
 
 - a. für die Bewilligungserteilung
 - b. für die Erneuerung der Bewilligung nach Zeitablauf
@@ -72,25 +79,25 @@ beschliesst:
 - a. für die Bewilligungserteilung
 - b. für die Erneuerung der Bewilligung nach Zeitablauf
 
-<sup>2</sup> Für den Versand von Rezeptblöcken für Betäubungsmittel wird eine Gebühr von CHF 50, inklusive Porto und Verpackung, erhoben.
+<sup>2</sup> Für den Versand von Rezeptblöcken für Betäubungsmittel wird eine Gebühr von CHF 50.–, inklusive Porto und Verpackung, erhoben.
 
 ###### § 8 Kontrollen und Inspektionen
 
-<sup>1</sup> Die Gebühr für Kontrollen und Inspektionen im Rahmen des Vollzuges der eidgenössischen Medizinalberufegesetzgebung, der Heilmittelgesetzgebung, der Betäubungsmittelgesetzgebung sowie der kantonalen Gesetzgebung im Bereich der Gesundheitsberufe wird nach Aufwand berechnet und beträgt CHF 220 pro Stunde.
+<sup>1</sup> Die Gebühr für Kontrollen und Inspektionen im Rahmen des Vollzuges der eidgenössischen Medizinalberufegesetzgebung, der Heilmittelgesetzgebung, der Betäubungsmittelgesetzgebung sowie der kantonalen Gesetzgebung im Bereich der Gesundheitsberufe wird nach Aufwand berechnet und beträgt CHF 220.– pro Stunde.
 
 ###### § 9 Mutationen von Bewilligungen
 
-<sup>1</sup> Für die Bearbeitung von Mutationen bei bestehenden Bewilligungen wird eine Gebühr von CHF 100 bis CHF 300 erhoben.
+<sup>1</sup> Für die Bearbeitung von Mutationen bei bestehenden Bewilligungen wird eine Gebühr von CHF 100–300.– erhoben.
 
-<sup>2</sup> Für die Bearbeitung von Mutationen, die nicht ordnungsgemäss gemeldet wurden, kann zusätzlich zur Gebühr gemäss Absatz 1 eine Aufwandentschädigung von bis zu CHF 100 erhoben werden.
+<sup>2</sup> Für die Bearbeitung von Mutationen, die nicht ordnungsgemäss gemeldet wurden, kann zusätzlich zur Gebühr gemäss Abs. 1 eine Aufwandentschädigung von bis zu CHF 100.– erhoben werden.
 
 ###### § 10 Begräbniswesen
 
-<sup>1</sup> Für das Ausstellen eines Leichenpasses wird eine Gebühr von CHF 50 erhoben.
+<sup>1</sup> Für das Ausstellen eines Leichenpasses wird eine Gebühr von CHF 50.– erhoben.
 
 ###### § 11 Weitere amtliche Tätigkeiten
 
-<sup>1</sup> Die Bewilligungs- und Kanzleigebühr für weitere amtliche Tätigkeiten, welche in dieser Verordnung nicht namentlich aufgeführt sind, beträgt CHF 50 bis CHF 600.
+<sup>1</sup> Die Bewilligungs- und Kanzleigebühr für weitere amtliche Tätigkeiten, welche in dieser Verordnung nicht namentlich aufgeführt sind, beträgt CHF 50–600.–.
 
 GS 2015.088
 
@@ -99,14 +106,21 @@ GS 2015.088
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 15.12.2015 | 01.01.2016 | Erlass | Erstfassung | GS 2015.088 |
+| 20.03.2018 | 01.01.2018 | Ingress | geändert | GS 2018.020 |
+| 20.03.2018 | 01.01.2018 | § 4 Abs. 1 | geändert | GS 2018.020 |
+| 20.03.2018 | 01.01.2018 | § 4a | eingefügt | GS 2018.020 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 15.12.2015 | 01.01.2016 | Erstfassung | GS 2015.088 |
+| Ingress | 20.03.2018 | 01.01.2018 | geändert | GS 2018.020 |
+| § 4 Abs. 1 | 20.03.2018 | 01.01.2018 | geändert | GS 2018.020 |
+| § 4a | 20.03.2018 | 01.01.2018 | eingefügt | GS 2018.020 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: GS 36.0808, SGS 901
-[^3]: SR 943.02
-[^4]: SR 810.11
+[^3]: GS 2018.005, SGS 941
+[^4]: SR 943.02
+[^5]: SR 810.11
