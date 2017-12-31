@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.500"
 title: "Einführungsgesetz zum Bundesgesetz über Arzneimittel und Medizinprodukte"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/52093/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/245140/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9822"
 format: "pdf"
 ---
@@ -13,12 +13,12 @@ format: "pdf"
 
 Einführungsgesetz zum Bundesgesetz über Arzneimittel
 und Medizinprodukte (Einführungsgesetz zum
-Heilmittelgesetz; EGzHMG)
-Vom 27. August 2010 (Stand 1. Januar 2011)
+Heilmittelgesetz, EGzHMG)
+Vom 27. August 2010 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 87 der Kantonsverfassung2),
-nach Einsicht in die Botschaft der Regierung vom 25. Mai 2010 3),
+nach Einsicht in die Botschaft der Regierung vom 25. Mai 20103),
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -131,8 +131,7 @@ Art. 9
 3. Zurückbehaltung und Rückgabe
 1
 Verschreibungen von Medizinalpersonen für Arzneimittel der Abgabekategorie A
-oder für solche, die aufgrund eines Vermerks auf der Verschreibung nicht wiederholt
-abgegeben werden dürfen, sind in der Apotheke zurückzubehalten oder zu entwerten.
+oder für solche, die aufgrund eines Vermerks auf der Verschreibung nicht wiederholt abgegeben werden dürfen, sind in der Apotheke zurückzubehalten oder zu entwerten.
 2
 Verschreibungen von Medizinalpersonen, die zum wiederholten Gebrauch zurückgegeben werden, sind mit dem Namen der Apotheke und dem Datum der Abgabe zu
 versehen.
@@ -193,9 +192,11 @@ fachgerechten Entsorgung.
 Art. 15
 Abgabebeschränkungen
 1
-Arzneimittel der Abgabekategorien A bis D dürfen grundsätzlich ausserhalb des bewilligten Betriebes nicht in Verkehr gebracht werden.
+Arzneimittel der Abgabekategorien A bis D dürfen grundsätzlich ausserhalb des
+bewilligten Betriebes nicht in Verkehr gebracht werden.
 2
-Die Abgabe von Arzneimitteln der Abgabekategorien C und D in Ausstellungen bedarf einer Bewilligung.
+Die Abgabe von Arzneimitteln der Abgabekategorien C und D in Ausstellungen
+bedarf einer Bewilligung.
 3
 Medizinalpersonen dürfen Arzneimittel nur den bei ihnen in Behandlung stehenden
 Patienten und Patientinnen abgeben.
@@ -236,11 +237,54 @@ Fachlich verantwortliche Person
 Die fachlich verantwortliche Person darf nur eine Apotheke führen. Mit Zustimmung des Amtes ist die Leitung eines Zweitbetriebes zulässig, wenn sichergestellt
 ist, dass gleichzeitig nur ein Betrieb geöffnet ist.
 2
-Sie muss während den Öffnungszeiten in der Apotheke in der Regel anwesend sein.
+Sie muss während den Öffnungszeiten in der Apotheke in der Regel anwesend
+sein.
 3
 Bei Abwesenheit hat sie für eine Vertretung zu sorgen. Die sie vertretende Person
 hat über eine Berufsausübungsbewilligung oder eine Stellvertreterbewilligung als
 Apotheker beziehungsweise Apothekerin zu verfügen.
+Art. 19a *
+Notfalldienst
+1
+In Ortschaften ohne selbstdispensierende Ärzte beziehungsweise Ärztinnen sind
+die öffentlichen Apotheken verpflichtet, zur Sicherstellung der pharmazeutischen
+Versorgung der Bevölkerung einen kontinuierlichen Notfalldienst rund um die Uhr
+aufrechtzuerhalten.
+2
+Nahe beieinander liegende Apotheken können den Notfalldienst mit Genehmigung
+des Amts gemeinsam gewährleisten.
+
+5
+
+500.500
+3.2.A PRIVATAPOTHEKEN VON ÄRZTEN UND ÄRZTINNEN *
+Art. 19b *
+Bewilligung
+1
+Mit Bewilligung des Amts können Ärzte und Ärztinnen eine Privatapotheke führen.
+2
+Die Bewilligung an Ärzte und Ärztinnen wird erteilt, wenn für eine fachgerechte
+Lagerung und Abgabe der Arzneimittel Gewähr besteht. Der freie Verkauf oder die
+Belieferung von Wiederverkäufern ist nicht erlaubt.
+Art. 19c *
+Privatapotheken mit Beschränkung der Abgabeberechtigung
+1
+Ärzte und Ärztinnen, welche die Praxis in einer Ortschaft führen, wo eine öffentliche Apotheke besteht, welche die pharmazeutische Versorgung der Bevölkerung
+rund um die Uhr sicherstellt, sind nur berechtigt:
+a)
+Arzneimittel während der Konsultation anzuwenden;
+b)
+nach der Konsultation pro Diagnose die kleinste Originalpackung eines Arzneimittels abzugeben.
+2
+Bei begründetem Verdacht einer Widerhandlung gegen die Einhaltung der Beschränkung der Abgabeberechtigung von Arzneimitteln haben die betreffenden
+Ärzte und Ärztinnen dem Amt Einsicht in die Rechnungen der Arzneimittellieferanten, in die Arzneimittelrechnungen an die Versicherer und in die Krankengeschichte
+zu gewähren.
+Art. 19d *
+Entzug der Abgabeberechtigung
+1
+Bei vorsätzlicher oder fahrlässiger Widerhandlung gegen die Abgabeeinschränkung von Artikel 19c Absatz 1 Litera b oder bei Verweigerung der Gewährung der
+Einsichtnahme in die Unterlagen gemäss Artikel 19c Absatz 2 kann das Amt den
+betreffenden Ärzten beziehungsweise Ärztinnen die Abgabeberechtigung von Arzneimitteln für die Dauer von einem bis fünf Jahren entziehen.
 
 3.3. PRIVATAPOTHEKEN VON ZAHNÄRZTEN UND
 ZAHNÄRZTINNEN
@@ -249,18 +293,17 @@ Bewilligungsvoraussetzungen
 1
 Die Bewilligung zum Betrieb einer Privatapotheke von Zahnärzten beziehungsweise Zahnärztinnen wird erteilt, wenn für eine fachgerechte Lagerung und Abgabe der
 Arzneimittel Gewähr besteht.
-
-5
-
-500.500
 2
-
 Zahnärzte und Zahnärztinnen sind ermächtigt, die in der Zahnheilkunde gebräuchlichen Arzneimittel abzugeben.
 3
 Der freie Verkauf oder die Belieferung von Wiederverkäufern ist nicht erlaubt.
+
+6
+
+500.500
 4
-Die bei Gruppenpraxen für den Betrieb fachlich verantwortliche Person hat über
-eine Berufsausübungsbewilligung im Bereich der Humanmedizin, Zahnmedizin oder
+
+Die bei Gruppenpraxen für den Betrieb fachlich verantwortliche Person hat über eine Berufsausübungsbewilligung im Bereich der Humanmedizin, Zahnmedizin oder
 Pharmazie zu verfügen.
 
 3.4. PRIVATAPOTHEKEN VON SPITÄLERN, KLINIKEN UND
@@ -280,7 +323,8 @@ Arzneimittelabgabe
 Arzneimittel dürfen, Notfälle ausgenommen, nur an die in der Einrichtung in stationärer Behandlung stehenden Personen abgegeben werden. Die Abgabebefugnis
 erstreckt sich auch auf den Austrittstag und die ihm folgenden drei Tage.
 2
-Unter der fachlich verantwortlichen Leitung eines Apothekers beziehungsweise einer Apothekerin stehende Privatapotheken dürfen Arzneimittel zusätzlich an das Personal der eigenen Einrichtung abgeben.
+Unter der fachlich verantwortlichen Leitung eines Apothekers beziehungsweise einer Apothekerin stehende Privatapotheken dürfen Arzneimittel zusätzlich an das
+Personal der eigenen Einrichtung abgeben.
 
 3.5. DROGERIEN
 Art. 23
@@ -296,7 +340,7 @@ und die dafür notwendige Ausrüstung in funktionstüchtigem Zustand vorhanden i
 Ist die fachlich verantwortliche Person nicht Inhaber beziehungsweise Inhaberin
 des Betriebs, ist ihre fachliche Unabhängigkeit zu gewährleisten.
 
-6
+7
 
 500.500
 Art. 24
@@ -321,6 +365,13 @@ Zustimmung der Ethikkommission
 Klinische Versuche mit Heilmitteln am Menschen dürfen nur durchgeführt werden,
 wenn sie von der vom Kanton mit der Prüfung entsprechender Gesuche beauftragten
 Ethikkommission befürwortet worden sind.
+Art. 25a *
+Gebühren
+1
+Die Gebühren richten sich nach dem Reglement der vom Kanton beauftragten
+Ethikkommission.
+2
+Soweit die Gebühren nicht kostendeckend sind, trägt der Kanton die Restkosten.
 
 5. Vollzug und Strafbestimmungen
 Art. 26
@@ -339,20 +390,25 @@ Art. 28
 Warenproben
 1
 Das Amt kann von Heilmitteln entschädigungslos Proben erheben.
-2
-Entsprechen die untersuchten Proben nicht den Vorschriften der Gesetzgebung oder
-erweisen sie sich als gesundheitsgefährdend, kann es die Heilmittel beschlagnah men, amtlich verwahren oder vernichten.
-3
-Die Kosten werden dem Eigentümer beziehungsweise der Eigentümerin der Heilmittel auferlegt.
-7
+8
 
 500.500
+2
+
+Entsprechen die untersuchten Proben nicht den Vorschriften der Gesetzgebung
+oder erweisen sie sich als gesundheitsgefährdend, kann es die Heilmittel beschlagnahmen, amtlich verwahren oder vernichten.
+3
+Die Kosten werden dem Eigentümer beziehungsweise der Eigentümerin der Heilmittel auferlegt.
 Art. 29
 Kontrolle
 1
 Das Amt ist zur Durchsetzung der Heilmittelgesetzgebung befugt, jederzeit und
 überall unangemeldet oder nach Vereinbarung Kontrollen durchzuführen sowie Beweismittel zu erheben. Zu diesem Zweck kann es Einsicht in die Geschäfts-,
 Betriebs-, Lager- und Praxisräume und die einschlägigen Unterlagen nehmen.
+Art. 29a *
+Weiterzug der Entscheide der Ethikkommission
+1
+Gegen Entscheide der von der Regierung bezeichneten kantonalen Ethikkommission kann Beschwerde an das Verwaltungsgericht erhoben werden.
 Art. 30
 Strafbestimmungen
 1
@@ -380,73 +436,141 @@ Meldung der nach eigener Formel hergestellten Arzneimittel
 1
 Sämtliche nach eigener Formel hergestellte Arzneimittel sind innert einem Jahr
 nach Inkrafttreten dieses Gesetzes dem Amt zu melden.
+9
+
+500.500
 Art. 34
 Hängige Bewilligungsgesuche
 1
 Bewilligungsgesuche, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes hängig
 sind, werden nach neuem Recht beurteilt.
 
-8
-
-500.500
 7. Schlussbestimmungen
 Art. 35
 
-Änderung bisherigen Rechts1)
+Änderung bisherigen Rechts5)
 
 Art. 36
 Inkrafttreten
 1
-Dieses Gesetz untersteht dem fakultativen Referendum 2).
+Dieses Gesetz untersteht dem fakultativen Referendum6).
 2
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 3).
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens7).
 
-1)
-2)
-3)
+5)
+6)
+7)
+
+10
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Die Referendumsfrist ist am 8. Dezember 2010 unbenutzt abgelaufen.
 Mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft gesetzt.
-
-9
 
 500.500
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 27.08.2010
-
-10
+02.09.2016
+02.09.2016
+02.09.2016
+02.09.2016
+02.09.2016
+02.09.2016
+02.09.2016
 
 Inkrafttreten
 01.01.2011
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
+Art. 19a
+Titel 3.2.a
+Art. 19b
+Art. 19c
+Art. 19d
+Art. 25a
+Art. 29a
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
--
+2017-023
+2017-023
+2017-023
+2017-023
+2017-023
+2017-023
+2017-023
+
+11
 
 500.500
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 19a
+Titel 3.2.a
+Art. 19b
+Art. 19c
+Art. 19d
+Art. 25a
+Art. 29a
+
+12
 
 Beschluss
 27.08.2010
+02.09.2016
+02.09.2016
+02.09.2016
+02.09.2016
+02.09.2016
+02.09.2016
+02.09.2016
 
 Inkrafttreten
 01.01.2011
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
--
-
-11
+2017-023
+2017-023
+2017-023
+2017-023
+2017-023
+2017-023
+2017-023

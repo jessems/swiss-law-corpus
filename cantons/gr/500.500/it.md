@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.500"
 title: "Einführungsgesetz zum Bundesgesetz über Arzneimittel und Medizinprodukte"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/52093/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/245140/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9822"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 
 Legge d'applicazione della legge federale sui medicamenti e
 i dispositivi medici (Legge d'applicazione della legge sugli
-agenti terapeutici; LAdLATer)
-del 27 agosto 2010 (stato 1 gennaio 2011)
+agenti terapeutici, LAdLATer)
+del 27 agosto 2010 (stato 1 gennaio 2018)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
+Il Gran Consiglio del Cantone dei Grigioni1),
 visto l'art. 87 della Costituzione cantonale2),
 visto il messaggio del Governo del 25 maggio 20103)
 decide:
@@ -25,7 +25,7 @@ decide:
 Art. 1
 Campo d'applicazione
 1
-La presente legge disciplina l'esecuzione della legislazione federale sui medicamenti e i dispositivi medici 4) che rientra nella competenza del Cantone nel settore
+La presente legge disciplina l'esecuzione della legislazione federale sui medicamenti e i dispositivi medici4) che rientra nella competenza del Cantone nel settore
 umano e, conformemente ai capoversi 2 e 3, nel settore animale.
 2
 Nell'esecuzione di prescrizioni di medicina veterinaria si applicano per analogia gli
@@ -65,7 +65,7 @@ a)
 la persona responsabile per la fabbricazione dispone di un'autorizzazione
 all'esercizio della professione di farmacista o droghiere;
 b)
-è presente un sistema di garanzia della qualità conforme al tipo e all'entità del la fabbricazione.
+è presente un sistema di garanzia della qualità conforme al tipo e all'entità della fabbricazione.
 2
 L'autorizzazione di fabbricazione viene integrata nell'autorizzazione d'esercizio.
 Art. 4
@@ -76,7 +76,7 @@ commercio soltanto quando l'Ufficio ne ha verificato la conformità alle disposi
 della legislazione federale.
 2
 A questo scopo, vanno notificati all'Ufficio, indicando la denominazione, la composizione, il dosaggio e la dicitura. Ad eccezione dell'indicazione dell'omologazione
-e della categoria di vendita, la dicitura deve contenere le stesse indicazioni che l'Isti tuto svizzero per gli agenti terapeutici richiede per i medicamenti da esso esaminati.
+e della categoria di vendita, la dicitura deve contenere le stesse indicazioni che l'Istituto svizzero per gli agenti terapeutici richiede per i medicamenti da esso esaminati.
 3
 La conferma dell'Ufficio relativa alla conformità alle disposizioni della legislazione
 federale ha validità limitata.
@@ -219,7 +219,7 @@ Art. 17
 Garanzia della qualità
 1
 Ogni esercizio di medicamenti che fabbrica, smercia o immagazzina medicamenti
-deve gestire un sistema di garanzia della qualità adeguato alla tipologia, all'impor tanza e all'entità dei lavori e dei servizi da svolgere.
+deve gestire un sistema di garanzia della qualità adeguato alla tipologia, all'importanza e all'entità dei lavori e dei servizi da svolgere.
 
 3.2. FARMACIE PUBBLICHE
 Art. 18
@@ -248,6 +248,51 @@ Di norma egli deve essere presente in farmacia durante gli orari d'apertura.
 In caso di assenza deve provvedere a una supplenza. Il supplente deve disporre di
 un'autorizzazione all'esercizio della professione di farmacista o di un'autorizzazione
 quale farmacista supplente.
+Art. 19a *
+Servizio di picchetto
+1
+Nelle località senza medici con facoltà di dispensazione le farmacie pubbliche sono
+tenute a garantire un servizio di picchetto permanente 24 ore su 24, onde garantire
+l'approvvigionamento farmaceutico della popolazione.
+2
+Con il consenso dell'Ufficio, farmacie che si trovano a poca distanza l'una dall'altra
+possono garantire in comune il servizio di picchetto.
+
+3.2.A FARMACIE PRIVATE DI MEDICI *
+Art. 19b *
+Autorizzazione
+1
+Con l'autorizzazione dell'Ufficio, i medici possono gestire una farmacia privata.
+
+5
+
+500.500
+2
+
+L'autorizzazione viene rilasciata ai medici se vi è garanzia dell'immagazzinamento
+e della dispensazione dei medicamenti a regola d'arte. La libera vendita oppure la
+fornitura a rivenditori non è consentita.
+Art. 19c *
+Farmacie private con limitazione del diritto di dispensazione
+1
+I medici che gestiscono uno studio in una località nella quale esiste una farmacia
+pubblica che garantisce 24 ore su 24 l'approvvigionamento della popolazione con
+prodotti farmaceutici hanno soltanto diritto di:
+a)
+utilizzare medicamenti durante la consultazione;
+b)
+consegnare per ogni diagnosi la confezione originale più piccola di un medicamento dopo la consultazione.
+2
+In caso di sospetto fondato riguardo a un'infrazione contro la limitazione del diritto
+di dispensazione di medicamenti, i medici in questione devono concedere visione
+all'Ufficio delle fatture dei fornitori di agenti terapeutici, delle fatture per gli agenti
+terapeutici presentate agli assicuratori e della cartella anamnestica.
+Art. 19d *
+Revoca del diritto di dispensazione
+1
+In caso di infrazione commessa intenzionalmente o per negligenza alla limitazione
+del diritto di dispensazione di cui all'articolo 19c capoverso 1 lettera b o in caso di
+rifiuto di concedere visione della documentazione conformemente all'articolo 19c capoverso 2, l'Ufficio può revocare ai medici interessati il diritto di dispensare agenti terapeutici per un periodo compreso tra uno e cinque anni.
 
 3.3. FARMACIE PRIVATE DI DENTISTI
 Art. 20
@@ -260,24 +305,24 @@ I dentisti sono autorizzati a dispensare i medicamenti usuali in medicina dentar
 3
 La libera vendita oppure la fornitura a rivenditori non è consentita.
 4
-La persona responsabile per la gestione di studi associati deve disporre di un'auto rizzazione all'esercizio della professione nel settore della medicina umana, della medicina dentaria o della farmacia.
+La persona responsabile per la gestione di studi associati deve disporre di un'autorizzazione all'esercizio della professione nel settore della medicina umana, della medicina dentaria o della farmacia.
 
-5
+6
 
 500.500
-3.4. FARMACIE PRIVATE DI OSPEDALI, CLINICHE E CASE DI
-CURA
+3.4. FARMACIE PRIVATE DI OSPEDALI, CLINICHE E CASE
+DI CURA
 Art. 21
 Presupposti per il rilascio dell'autorizzazione
 1
 L'autorizzazione per la gestione viene rilasciata se i locali e le infrastrutture sono
 idonei all'attività commerciale e se le attrezzature necessarie sono presenti e funzionanti.
 2
-Se lo specialista responsabile della farmacia privata non è in possesso di un diploma di farmacista riconosciuto, l'autorizzazione viene rilasciata soltanto se sono ga rantiti contrattualmente il regolare controllo della farmacia privata, nonché la consulenza farmaceutica da parte di un farmacista in possesso dell'autorizzazione all'esercizio della professione.
+Se lo specialista responsabile della farmacia privata non è in possesso di un diploma di farmacista riconosciuto, l'autorizzazione viene rilasciata soltanto se sono garantiti contrattualmente il regolare controllo della farmacia privata, nonché la consulenza farmaceutica da parte di un farmacista in possesso dell'autorizzazione all'esercizio della professione.
 Art. 22
 Dispensazione di medicamenti
 1
-Salvo in casi d'emergenza, i medicamenti possono essere dispensati soltanto a persone che si trovano in cura stazionaria presso la struttura. L'autorizzazione di dispen sazione si estende anche al giorno di dimissione e ai tre giorni seguenti.
+Salvo in casi d'emergenza, i medicamenti possono essere dispensati soltanto a persone che si trovano in cura stazionaria presso la struttura. L'autorizzazione di dispensazione si estende anche al giorno di dimissione e ai tre giorni seguenti.
 2
 Le farmacie private che si trovano sotto la direzione di un farmacista possono inoltre dispensare medicamenti al personale della propria struttura.
 
@@ -306,7 +351,7 @@ In caso di assenza deve provvedere a una supplenza. Il supplente deve disporre d
 un diploma federale di droghiere o di un diploma estero di droghiere riconosciuto in
 tutta la Svizzera oppure di un attestato federale di capacità.
 
-6
+7
 
 500.500
 4
@@ -321,6 +366,13 @@ Consenso della Commissione etica
 Esperimenti clinici con agenti terapeutici possono essere condotti sull'uomo solo se
 la Commissione etica incaricata dal Cantone di esaminare le relative domande li ha
 approvati.
+Art. 25a *
+Emolumenti
+1
+Gli emolumenti si conformano al regolamento emanato dalla Commissione etica
+incaricata dal Cantone.
+2
+Se gli emolumenti non coprono le spese, il Cantone si fa carico delle spese residue.
 
 5. Esecuzione e disposizioni penali
 Art. 26
@@ -346,22 +398,26 @@ oppure risultano essere pericolosi per la salute, può sequestrare, conservare d
 o distruggere gli agenti terapeutici.
 3
 Le spese vengono addebitate al proprietario degli agenti terapeutici.
+
+8
+
+500.500
 Art. 29
 Controllo
 1
-Per applicare la legge sugli agenti terapeutici, l'Ufficio è autorizzato, in ogni mo mento, ovunque e senza preavviso oppure previo accordo, a effettuare controlli, nonché a prelevare mezzi di prova. A tale scopo esso può ispezionare i locali commerciali, dell'esercizio, del magazzino e dello studio medico, nonché la relativa documentazione.
-
-7
-
-500.500
+Per applicare la legge sugli agenti terapeutici, l'Ufficio è autorizzato, in ogni momento, ovunque e senza preavviso oppure previo accordo, a effettuare controlli, nonché a prelevare mezzi di prova. A tale scopo esso può ispezionare i locali commerciali, dell'esercizio, del magazzino e dello studio medico, nonché la relativa documentazione.
+Art. 29a *
+Impugnazione delle decisioni della Commissione etica
+1
+Contro decisioni della Commissione etica cantonale designata dal Governo è data
+facoltà di ricorso al Tribunale amministrativo.
 Art. 30
 Disposizioni penali
 1
 Infrazioni alla presente legge o a ordinanze e decisioni basate su di essa commesse
-con intenzione o per negligenza sono punite dall'Ufficio competente con la multa
-fino a 50 000 franchi.
+con intenzione o per negligenza sono punite dall'Ufficio competente con la multa fino a 50 000 franchi.
 2
-La punizione di infrazioni a disposizioni della presente legge che riguardano la ge stione di medicamenti veterinari si conforma alla legge cantonale sulla veterinaria.
+La punizione di infrazioni a disposizioni della presente legge che riguardano la gestione di medicamenti veterinari si conforma alla legge cantonale sulla veterinaria.
 3
 Fattispecie di contravvenzione del diritto federale vengono punite dall'Ufficio competente.
 
@@ -386,73 +442,137 @@ entro un anno dall'entrata in vigore della presente legge.
 Art. 34
 Domande di autorizzazione pendenti
 1
-Le domande di autorizzazione pendenti al momento dell'entrata in vigore della pre sente legge sono valutate secondo il nuovo diritto.
+Le domande di autorizzazione pendenti al momento dell'entrata in vigore della presente legge sono valutate secondo il nuovo diritto.
 
+9
+
+500.500
 7. Disposizioni finali
 Art. 35
 
-Modifica del diritto previgente1)
+Modifica del diritto previgente5)
 
 Art. 36
 Entrata in vigore
 1
-La presente legge è soggetta a referendum facoltativo 2).
+La presente legge è soggetta a referendum facoltativo6).
+2
+Il Governo stabilisce la data dell'entrata in vigore7).
 
-1)
-2)
+5)
+6)
+7)
 
-8
+10
 
 Le modifiche del diritto previgente non vengono indicate.
 Il termine di referendum è scaduto inutilizzato l'8 dicembre 2010
-
-500.500
-2
-
-3)
-
-Il Governo stabilisce la data dell'entrata in vigore 3).
-
 Posta in vigore il 1° gennaio 2011 con DG del 21 dicembre 2010
-
-9
 
 500.500
 
 Tabella modifiche - Secondo decisione
 Decisione
 27.08.2010
-
-10
+02.09.2016
+02.09.2016
+02.09.2016
+02.09.2016
+02.09.2016
+02.09.2016
+02.09.2016
 
 Entrata in vigore
 01.01.2011
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Elemento
 atto normativo
+Art. 19a
+Titolo 3.2.a
+Art. 19b
+Art. 19c
+Art. 19d
+Art. 25a
+Art. 29a
 
 Cambiamento
 prima versione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
--
+2017-023
+2017-023
+2017-023
+2017-023
+2017-023
+2017-023
+2017-023
+
+11
 
 500.500
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 19a
+Titolo 3.2.a
+Art. 19b
+Art. 19c
+Art. 19d
+Art. 25a
+Art. 29a
+
+12
 
 Decisione
 27.08.2010
+02.09.2016
+02.09.2016
+02.09.2016
+02.09.2016
+02.09.2016
+02.09.2016
+02.09.2016
 
 Entrata in vigore
 01.01.2011
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Cambiamento
 prima versione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
--
-
-11
+2017-023
+2017-023
+2017-023
+2017-023
+2017-023
+2017-023
+2017-023
