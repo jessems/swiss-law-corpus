@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordinanza del 30 ottobre 2002 concernente l'estensione delle misure di solidarietà delle organizzazioni di categoria e delle organizzazioni di produttori (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni di produttori, OOCOP)"
 short: "OOCOP"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20160101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle organizzazioni di categoria e delle organizzazioni
 di produttori
 (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
 di produttori, OOCOP)
-del 30 ottobre 2002 (Stato 1° gennaio 2016)
+del 30 ottobre 2002 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9 e 177 capoverso 1 della legge del 29 aprile 19981 sull’agricoltura
@@ -71,7 +71,7 @@ RS 910.1
 
 919.117.72
 
-Esecuzione della legge sull’agricoltura
+Esecuzione della L sull’agricoltura
 
 b.
 
@@ -213,7 +213,7 @@ terzi.
 
 919.117.72
 
-Esecuzione della legge sull’agricoltura
+Esecuzione della L sull’agricoltura
 
 3 Un’organizzazione di categoria deve prendere decisioni a maggioranza dei due
 
@@ -319,8 +319,8 @@ la durata delle misure.
 
 Art. 11
 
-Contributi versati alle organizzazioni di categoria
-e alle organizzazioni di produttori dai non membri
+Contributi versati alle organizzazioni di categoria e alle
+organizzazioni di produttori dai non membri
 
 1 Nell’allegato 2 sono fissati:
 
@@ -352,7 +352,7 @@ Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5581).
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
 con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5581).
@@ -361,7 +361,7 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 200
 
 919.117.72
 
-Esecuzione della legge sull’agricoltura
+Esecuzione della L sull’agricoltura
 
 3 Essi non devono in alcun caso essere destinati al finanziamento di misure i cui
 
@@ -440,332 +440,20 @@ La presente ordinanza entra in vigore il 1º gennaio 2003.
 
 919.117.72
 
-Esecuzione della legge sull’agricoltura
+Esecuzione della L sull’agricoltura
 
 Allegato 110
-(art. 10)
-
-A. ...
-B.
-1.
-
-Organizzazione di categoria Interprofessione Latte
-Campo d’applicazione
-
-1.1
-
-Le disposizioni concernenti i contratti standard (contratti di acquisto di latte)
-di cui ai numeri 3–6 si applicano ai produttori di latte, ai commercianti di
-latte e ai valorizzatori di latte che non sono membri dell’Interprofessione
-Latte (IP Latte).
-
-1.2
-
-Le disposizioni concernenti la segmentazione del mercato lattiero di cui ai
-numeri 7–10 e 12 si applicano ai commercianti di latte e ai valorizzatori di
-latte che non sono membri dell’IP Latte.
-
-1.3
-
-Le disposizioni concernenti i contratti di acquisto di latte e la segmentazione
-del mercato lattiero si applicano ai non membri soltanto se l’IP Latte le
-applica ai propri membri.
-
-2.
-
-Definizioni
-a.
-
-Commerciante di latte: persona fisica o giuridica nonché società di
-persone che acquistano e rivendono latte.
-
-b.
-
-Valorizzatore di latte: valorizzatore di latte secondo l’articolo 4
-dell’ordinanza del 7 dicembre 199811 sulla terminologia agricola.
-
-3.
-
-Contratti di acquisto di latte
-
-3.1
-
-Per l’acquisto e la vendita di latte, i produttori, i valorizzatori e i commercianti di latte devono concludere un contratto di acquisto di latte scritto della
-durata di almeno un anno. È possibile concordare una proroga automatica
-del contratto di un anno o di più volte un anno allo scadere della durata
-minima fissa. Il contratto deve:
-a. contenere un accordo su quantitativo di latte e prezzi del latte;
-b. fissare l’ultimo giorno utile del mese successivo alla fornitura di latte
-per il pagamento del latte; e
-c. classificare nei seguenti segmenti i quantitativi di latte in base al loro
-scopo d’utilizzo:
 
 10
-
-11
 
 8
 
-Aggiornato dal n. II dell’O del 14 nov. 2007 (RU 2007 6465), dai n. I delle O del
-23 mag. 2012 (RU 2012 3471), del 7 giu. 2013 (RU 2013 1759), del 23 ott. 2013
-(RU 2013 4025), dal n. I dell’O del DEFR del 21 mag. 2014 (RU 2014 1713) e dal n. I
-dell’O dell’11 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5819).
-RS 910.91
-
-O sulle organizzazioni di categoria e sulle organizzazioni di produttori
-
-3.2
-
-919.117.72
-
-Segmento
-
-Latte destinato alla produzione di:
-
-A
-
-– latticini con elevato valore aggiunto (protetti o sostenuti)
-
-B
-
-– latticini con valore aggiunto limitato o esposti a una concorrenza elevata (non protetti e non sostenuti, incluso il latte ad uso
-industriale trasformato in formaggio per l’esportazione)
-
-C
-
-– prodotti di regolazione e di sgombero senza aiuto
-
-La classificazione dei singoli latticini nel segmento A, B o C si effettua in
-base alla seguente tabella:
-Segmento
-
-A
-
-Latte destinato alla produzione di:
-
-latticini con elevato valore aggiunto (protetti o sostenuti)
-– latte di consumo, panna di consumo
-– burro per il commercio al dettaglio indigeno e per l’industria
-alimentare
-– latte in polvere e concentrato per l’industria alimentare
-– latte trasformato in formaggio proveniente da animali cui non
-sono stati somministrati insilati
-– latte ad uso industriale trasformato in formaggio per il mercato
-indigeno
-– yogurt per il mercato indigeno
-– altri prodotti freschi per il mercato indigeno e per l’esportazione
-con compensazione del prezzo della materia prima
-
-B
-
-latticini con valore aggiunto limitato o esposti a una concorrenza
-elevata (non protetti e non sostenuti)
-– ricotta
-– yogurt per l’esportazione
-– bevande a base di latte per il mercato indigeno
-– latte scremato in polvere per l’esportazione
-– proteine del latte
-– altri prodotti a base di latte fresco per l’esportazione senza
-compensazione del prezzo della materia prima
-– latte ad uso industriale trasformato in formaggio per
-l’esportazione
-
-9
-
-919.117.72
-
-Esecuzione della legge sull’agricoltura
-
-Segmento
-
-Latte destinato alla produzione di:
-
-C
-
-prodotti di regolazione e di sgombero senza aiuto
-– burro e latte scremato in polvere per l’esportazione
-– latte intero in polvere per l’esportazione
-– panna per l’esportazione
-– latte (contenuto minimo di grasso 3%) per l’esportazione
-– panna per l’esportazione di burro
-
-4.
-
-Statuti o regolamenti
-
-4.1
-
-Non occorre concludere un contratto scritto se le altre esigenze di cui al
-numero 3.1 risultano da statuti o da regolamenti di una parte contraente.
-
-4.2
-
-Con riferimento al numero 3.1, gli statuti o i regolamenti devono garantire la
-consegna e il ritiro del latte per almeno un anno anche in caso di uscita o
-esclusione dall’organizzazione, a condizione che da entrambe le parti si possa ragionevolmente continuare a esigere l’adempimento degli obblighi anche
-dopo l’uscita o l’esclusione.
-
-5.
-
-Obblighi d’informazione
-
-5.1
-
-Il valorizzatore di latte deve informare, su richiesta, il rivenditore di latte sui
-segmenti e sui prodotti in cui è stato trasformato il latte da esso fornito.
-
-5.2
-
-Deve informare, su richiesta, i suoi rivenditori di latte sui segmenti e sui prodotti in cui è stato trasformato l’intero quantitativo di latte da essi fornito.
-
-5.3
-
-Il rivenditore di latte deve informare, su richiesta, l’acquirente di latte sul
-quantitativo di latte da esso fornito, per ciascun segmento, ai diversi
-acquirenti di latte.
-
-6.
-
-Applicazione
-Le disposizioni concernenti i contratti di acquisto di latte devono essere
-applicate immediatamente nel caso di nuovi contratti e alla prima scadenza
-di disdetta possibile nel caso di contratti esistenti.
-
-7.
-
-Conteggi del pagamento del latte
-Nei conteggi del pagamento del latte i quantitativi di latte e i prezzi devono
-figurare individualmente per ciascun segmento.
-
-10
+Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7179).
 
 O sulle organizzazioni di categoria e sulle organizzazioni di produttori
 
 919.117.72
-
-8.
-
-Obbligo di notifica concernente la segmentazione
-
-8.1
-
-Ogni mese devono essere notificati alla TSM Fiduciaria sagl (TSM) i
-seguenti dati:
-a. gli acquisti di latte nei singoli segmenti per ogni rivenditore di latte;
-b. le vendite di latte nei singoli segmenti per ogni acquirente di latte; e
-c. i latticini prodotti con latte dei segmenti B e C ed esportati secondo la
-struttura prevista dall’IP Latte.
-
-8.2
-
-I dati rilevati in virtù dell’articolo 43 capoverso 1 LAgr possono essere
-utilizzati dalla TSM per la plausibilizzazione delle notifiche di cui al numero
-8.1 e per il calcolo del bilancio del grasso e delle proteine del latte di cui al
-numero 9.3.
-
-8.3
-
-Su richiesta, occorre presentare alla TSM i giustificativi di vendita e di
-esportazione per i latticini prodotti ed esportati dei segmenti B e C a scopo
-di controllo.
-
-9.
-
-Controllo della congruenza dei quantitativi
-
-9.1
-
-erminato il periodo dal 1° gennaio al 31 dicembre, la TSM verifica immediatamente, per ogni commerciante e valorizzatore di latte, se i quantitativi di
-latte acquistati nei segmenti B e C coincidono con i quantitativi venduti o
-con i latticini prodotti ed esportati in questi stessi segmenti.
-
-9.2
-
-Nel periodo dal 1° gennaio al 31 dicembre, lo scarto tra il quantitativo di
-latte acquistato e quello venduto o tra il quantitativo trasformato e quello
-esportato nei segmenti B e C deve rappresentare, per ciascun segmento, il
-5 per cento massimo del quantitativo di latte acquistato nel rispettivo segmento.
-
-9.3
-
-Nel caso in cui non siano stati prodotti latticini, il controllo è eseguito sulla
-base di un confronto dei quantitativi di latte. Per il controllo della produzione di latticini nel segmento B si calcola un bilancio delle proteine del latte
-(in kg), per quello della produzione di latticini nel segmento C un bilancio
-del grasso e delle proteine del latte (in kg).
-
-9.4
-
-La TSM informa l’IP Latte nel caso in cui, nel periodo dal 1° gennaio al
-31 dicembre, risulti uno scarto superiore al 5 per cento per ciascun segmento
-o esistano fondati dubbi riguardo alla correttezza delle notifiche dei dati.
-Essa trasmette all’IP Latte i dati corrispondenti.
-
-10.
-
-Controllo dei contratti di acquisto di latte e dei conteggi
-del pagamento del latte
-Su richiesta, occorre presentare all’IP Latte i seguenti documenti a scopo di
-controllo:
-a. i contratti di acquisto di latte conclusi;
-b. i conteggi del pagamento del latte.
-11
-
-919.117.72
-
-11.
-
-Esecuzione della legge sull’agricoltura
-
-Trasmissione di dati aggregati
-La TSM trasmette ogni mese all’IP Latte i seguenti dati aggregati che devono essere notificati in virtù del numero 8.1:
-a. il totale degli acquisti di latte per ciascun segmento;
-b. il totale delle vendite di latte per ciascun segmento;
-c. il totale dei latticini prodotti con latte dei segmenti B e C ed esportati.
-
-12.
-
-Sistema di sanzioni
-
-12.1
-
-Qualora si rilevino lacune nell’applicazione delle disposizioni di cui ai
-numeri 7–9, queste devono essere colmate entro 30 giorni. In caso di colpa
-del commerciante o del valorizzatore di latte, questi è tenuto a versare un
-importo di 2000 franchi.
-
-12.2
-
-Se entro il termine stabilito le lacune non sono colmate o lo sono in maniera
-insufficiente, è concessa una proroga di 30 giorni al massimo. Oltre
-all’importo di cui al numero 12.1, può essere prelevata una somma massima
-di 10 000 franchi.
-
-12.3
-
-Se le lacune non sono state colmate allo scadere della proroga, per ogni
-chilogrammo di latte acquistato in più o venduto in meno nei segmenti B e C
-può essere riscosso un importo corrispondente al massimo alla differenza tra
-il prezzo d’acquisto e il prezzo indicativo dell’IP Latte per il segmento A,
-maggiorato di 10 centesimi.
-
-13.
-
-Esecuzione
-L’IP Latte esegue le disposizioni del presente allegato. Versa gli importi
-riscossi alla Confederazione.
-
-14.
-
-Validità
-L’obbligo per i non membri di rispettare le disposizioni è applicabile fino al
-31 dicembre 2017.
-
-12
-
-O sulle organizzazioni di categoria e sulle organizzazioni di produttori
-
-919.117.72
-Allegato 212
+Allegato 211
 (art. 11)
 
 A. Organizzazione di produttori Produttori Svizzeri di Latte
@@ -802,7 +490,9 @@ misure di marketing adottate da Switzerland Cheese Marketing (SCM) a
 favore dei formaggi svizzeri.
 
 3. Trasmissione di dati
-La TSM trasmette su richiesta alla PSL i seguenti dati:
+Il servizio d’amministrazione ai sensi dell’articolo 12 dell’ordinanza del 25 giugno
+200812 sul sostegno del prezzo del latte (OSL) trasmette alla PSL, su richiesta, i
+seguenti dati:
 a.
 
 gli indirizzi degli addetti alla valorizzazione del latte e dei commercianti
@@ -818,20 +508,24 @@ i quantitativi di latte forniti mensilmente dai singoli produttori ai singoli
 addetti alla valorizzazione del latte.
 
 4. Validità
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2017.
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2021.
+
+11
+
 12
 
 Aggiornato dal n. II dell’O del 14 nov. 2007 (RU 2007 6465), dai n. I delle O del 25 feb.
 2009 (RU 2009 883), del 18 nov. 2009 (RU 2009 5883), del 25 mag. 2011 (RU 2011
 2417), dal n. II dell’O del 26 ott. 2011 (RU 2011 5481), dai n. I delle O del 23 mag. 2012
-(RU 2012 3471) del 23 ott. 2013 (RU 2013 4025) e dell’11 dic. 2015, in vigore dal 1°
-gen. 2016 (RU 2015 5819).
+(RU 2012 3471), del 23 ott. 2013 (RU 2013 4025), dell’11 dic. 2015 (RU 2015 5819) e
+dal n. II dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7179).
+RS 916.350.2
 
-13
+9
 
 919.117.72
 
-Esecuzione della legge sull’agricoltura
+Esecuzione della L sull’agricoltura
 
 B. Organizzazione di produttori Unione svizzera dei contadini
 1. Importo dei contributi
@@ -862,7 +556,7 @@ L’Ufficio federale trasmette su richiesta all’USC gli indirizzi dei detentor
 nonché i rispettivi effettivi di bestiame.
 
 4. Validità
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2017.
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2021.
 
 C. Organizzazione di produttori GalloSuisse
 1. Importo dei contributi
@@ -879,9 +573,14 @@ b.
 1. Soltanto gli acquirenti che detengono almeno 500 galline da allevamento delle
 razze ovaiole o 500 galline ovaiole soggiacciono all’obbligo contributivo.
 
+2. Utilizzazione dei contributi
+I contributi versati conformemente al numero 1 devono essere impiegati nel settore
+marketing/comunicazione per le uova svizzere secondo l’articolo 1 dell’ordinanza
+del 7 dicembre 1998 sulla promozione dello smercio.
+
 13
 
-14
+10
 
 [RU 1998 3205, 2000 187 art. 22 cpv. 1 n. 23, 2002 4311, 2003 5415. RU 2006 2695
 art. 19]. Vedi ora l’O del 9 giu. 2006 concernente il sostegno alla promozione dello
@@ -890,11 +589,6 @@ smercio di prodotti agricoli (RS 916.010).
 O sulle organizzazioni di categoria e sulle organizzazioni di produttori
 
 919.117.72
-
-2. Utilizzazione dei contributi
-I contributi versati conformemente al numero 1 devono essere impiegati nel settore
-marketing/comunicazione per le uova svizzere secondo l’articolo 1 dell’ordinanza
-del 7 dicembre 1998 sulla promozione dello smercio.
 
 3. Trasmissione dei dati
 L’Ufficio federale trasmette a GalloSuisse, su richiesta, i seguenti dati:
@@ -910,7 +604,7 @@ gli indirizzi degli importatori di uova da cova, pulcini e pollastrelle, nonché
 rispettivi quantitativi importati.
 
 4. Validità
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2017.
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2021.
 
 D. Organizzazione di categoria Emmentaler Switzerland
 1. Importo dei contributi
@@ -936,18 +630,13 @@ c.
 fiere ed esposizioni.
 
 3. Trasmissione di dati
-Per ogni produttore di Emmentaler o di «altro formaggio a pasta dura, grasso»
-(lettera d), giusta la lista dei prodotti SAAL, la TSM trasmette all’ES, su richiesta, i
-seguenti dati:
+Il servizio d’amministrazione ai sensi dell’articolo 12 OSL trasmette all’ES, su
+richiesta, i seguenti dati di ciascuna azienda che produce Emmentaler o «altro formaggio a pasta dura, grasso» le cui forme pesano più di 70 chilogrammi:
 a.
 
 gli indirizzi dei produttori e, se disponibili, quelli degli affinatori;
-15
 
-919.117.72
 b.
-
-Esecuzione della legge sull’agricoltura
 
 i quantitativi di Emmentaler fabbricati (peso dopo la pressatura) e il numero
 di forme;
@@ -964,7 +653,13 @@ più di 70 chilogrammi (peso dopo la pressatura) e il numero di forme;
 e.
 
 il quantitativo di latte trasformato in «altro formaggio a pasta dura, grasso»,
-le cui forme pesano più di 70 chilogrammi
+le cui forme pesano più di 70 chilogrammi;
+
+11
+
+919.117.72
+
+Esecuzione della L sull’agricoltura
 
 f.
 
@@ -978,6 +673,118 @@ il quantitativo di latte trasformato in «formaggio a pasta dura, materia prima
 per formaggio fuso, grasso» le cui forme pesano di più di 70 chilogrammi.
 
 4. Validità
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2017.
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2021.
 
-16
+E. Organizzazione di categoria Interprofession du Vacherin
+Fribourgeois
+1. Importo dei contributi
+1.1 I produttori non membri devono versare all’«Interprofession du Vacherin Fribourgeois» (IPVF), quale organizzazione di categoria ai sensi dell’articolo 2 capoverso 1, un contributo di 80 centesimi per chilogrammo di Vacherin Fribourgeois
+prodotto.
+1.2 Se il contributo è calcolato in base al quantitativo di latte trasformato in Vacherin Fribourgeois, è considerato un coefficiente di rendimento pari a 11,026.
+
+2. Utilizzazione dei contributi
+Il contributo versato conformemente al numero 1 deve essere impiegato per le
+misure seguenti:
+a.
+
+pubblicità;
+
+b.
+
+relazioni pubbliche;
+
+c.
+
+fiere ed esposizioni.
+
+3. Trasmissione di dati
+Il servizio d’amministrazione ai sensi dell’articolo 12 OSL trasmette all’IPVF, su
+richiesta, i seguenti dati di ciascuna azienda che produce Vacherin Fribourgeois o
+«altro formaggio a pasta semidura, grasso» le cui forme pesano tra 5 e 12 chilogrammi:
+
+12
+
+a.
+
+gli indirizzi dei produttori e, se disponibili, quelli degli affinatori;
+
+b.
+
+i quantitativi di Vacherin Fribourgeois fabbricati (peso dopo la pressatura) e
+il numero di forme;
+
+c.
+
+il quantitativo di latte trasformato in Vacherin Fribourgeois;
+
+d.
+
+il quantitativo di «altro formaggio a pasta semidura, grasso», le cui forme
+hanno un peso compreso tra 5 e 12 chilogrammi (peso dopo la pressatura) e
+il numero di forme;
+
+e.
+
+il quantitativo di latte trasformato in «altro formaggio a pasta semidura,
+grasso» le cui forme hanno un peso compreso tra 5 e 12 chilogrammi.
+
+O sulle organizzazioni di categoria e sulle organizzazioni di produttori
+
+919.117.72
+
+4. Validità
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2021.
+
+F. Organizzazione di categoria Interprofessione della vite e del vino
+svizzeri
+1. Importo dei contributi
+1.1 I produttori non membri devono versare allʼInterprofessione della vite e del vino
+svizzeri (IVVS), quale organizzazione di categoria ai sensi dell’articolo 2 capoverso
+1, un contributo annuale di 0,455 centesimi per metro quadrato di superficie iscritta
+nel catasto viticolo. A questo scopo è determinante la superficie iscritta nel catasto
+viticolo dell’anno che precede la riscossione.
+1.2 I vinificatori che non sono membri devono versare allʼIVVS, quale organizzazione di categoria ai sensi dell’articolo 2 capoverso 1, un contributo annuale di 0,55
+centesimi per chilogrammo di uva incantinata. A questo scopo è determinante la
+dichiarazione di incantinamento di cui all’articolo 29 capoverso 6 dell’ordinanza del
+14 novembre 200714 sul vino presentata nell’anno che precede la riscossione.
+1.3 I non membri sono esentati dall’obbligo contributivo se il Cantone,
+un’organizzazione di categoria o un’organizzazione cantonale riscuote contributi
+d’incentivazione in base alle proprie disposizioni presso tutti gli attori e si prende a
+carico i contributi dei non membri.
+1.4 LʼIVVS può delegare la riscossione dei contributi alle organizzazioni di categoria cantonali o sovracantonali che sono suoi membri. Queste ultime possono delegare la riscossione dei contributi a un’organizzazione o a un fiduciario.
+1.5 Il contributo per i non membri non è riscosso qualora l’importo dovuto secondo
+i numeri 1.1 e 1.2 sia inferiore a dieci franchi.
+
+2. Utilizzazione dei contributi
+Il contributo versato conformemente al numero 1 può essere impiegato solo per le
+campagne pubblicitarie annuali di promozione dei vini svizzeri degli anni 2018 e
+2019. I fondi rimasti inutilizzati al termine di ogni anno possono essere riportati a
+nuovo per finanziare le stesse misure.
+
+3. Trasmissione di dati
+I servizi cantonali competenti della vitivinicoltura e del controllo della vendemmia
+trasmettono, su richiesta, all’IVVS o alle organizzazioni di categoria cantonali o
+sovracantonali che sono suoi membri i seguenti dati:
+
+14
+
+a.
+
+gli indirizzi dei produttori e dei vinificatori;
+
+b.
+
+i dati sulle superfici e sulle quantità incantinate per produttore o per vinificatore.
+
+RS 916.140
+
+13
+
+919.117.72
+
+Esecuzione della L sull’agricoltura
+
+4. Validità
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2019
+
+14
