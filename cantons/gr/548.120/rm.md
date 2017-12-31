@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "548.120"
 title: "Ausführungsbestimmungen zum Gesetz über die Familienzulagen"
 lang: "rm"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/44300/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/44307/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8226"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposiziuns executivas tar la lescha davart ils supplements
 da famiglia (DERtLSF)
-dals 28-10-2008 (versiun dals 01-01-2015)
+dals 28-10-2008 (versiun dals 01-01-2018)
 
 relaschadas da la regenza ils 28 d'october 2008
 
@@ -264,10 +264,13 @@ tschains da retard sin contribuziuns.
 La valitaziun da las activas e da las passivas sa drizza tenor las directivas che valan
 per las cassas da cumpensaziun da la AVS.
 3
-La taxa da gulivaziun importa 0,02 pertschient da las summas dal salari ch'èn
+La taxa da gulivaziun importa 0,07 pertschient da las summas dal salari ch'èn
 suttamessas a las contribuziuns respectivamain da las entradas ch'èn suttamessas a
 las contribuziuns da la AVS e ch'èn limitadas tenor l'artitgel 16 alinea 4 LSFam. *
 
+5
+
+548.120
 4. Giurisdicziun
 Art. 16
 Dispitas pervia da l'appartegnientscha a la cassa
@@ -282,33 +285,27 @@ Aboliziun dal dretg vertent
 1
 Las disposiziuns executivas tar la lescha davart ils supplements da famiglia dal 1.
 da zercladur 20042) vegnan abolidas.
-
-1)
-2)
-
-DG 548.100
-CUL 2004, FUC 4281; CUL 2006, FUC 4409 e CUL 2006, FUC 4410
-
-5
-
-548.120
 Art. 18 *
 Cunvegnas interchantunalas
 1
 Per la subordinaziun da filialas po la cassa da cumpensaziun per famiglias dal
 chantun Grischun fixar cun auters chantuns u cun cassas extrachantunalas da
-cumpensaziun per famiglias regulaziuns che divergeschan da la LSFam 1).
+cumpensaziun per famiglias regulaziuns che divergeschan da la LSFam 3).
 Art. 19
 Entrada en vigur
 1
 La regenza fixescha il termin da l'entrada en vigur da questas disposiziuns
-executivas2).
+executivas4).
 
 1)
 2)
+3)
+4)
 
 6
 
+DG 548.100
+CUL 2004, FUC 4281; CUL 2006, FUC 4409 e CUL 2006, FUC 4410
 CS 836.2
 messas en vigur cun CR dals 28 d'october 2008 per il 1. da schaner 2009
 
@@ -328,6 +325,7 @@ Conclus
 18-12-2012
 22-04-2014
 22-04-2014
+24-10-2017
 
 Entrada en vigur
 01-01-2009
@@ -342,6 +340,7 @@ Entrada en vigur
 01-01-2013
 01-01-2015
 01-01-2015
+01-01-2018
 
 Element
 relasch
@@ -356,6 +355,7 @@ Art. 15 al. 3
 Art. 18
 Art. 13 al. 1
 Art. 13 al. 2
+Art. 15 al. 3
 
 Modificaziun
 emprima versiun
@@ -370,9 +370,10 @@ midada
 revisiun totala
 midada
 midada
+midada
 
 Publicaziun en la CUL
--
+2017-036
 
 7
 
@@ -391,6 +392,7 @@ Art. 13 al. 1
 Art. 13 al. 2
 Art. 14
 Art. 15 al. 3
+Art. 15 al. 3
 Art. 18
 
 8
@@ -407,6 +409,7 @@ Conclus
 22-04-2014
 18-12-2012
 18-12-2012
+24-10-2017
 18-12-2012
 
 Entrada en vigur
@@ -421,6 +424,7 @@ Entrada en vigur
 01-01-2015
 01-01-2013
 01-01-2013
+01-01-2018
 01-01-2013
 
 Modificaziun
@@ -435,7 +439,9 @@ midada
 midada
 revisiun totala
 midada
+midada
 revisiun totala
 
 Publicaziun en la CUL
+2017-036
 -
