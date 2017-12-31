@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "311.1"
 title: "Gesetz über das kantonale Strafrecht und die Einführung des Schweizerischen Strafgesetzbuches"
 lang: "de"
-version: "2014-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/311.1/versions/4241/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/311.1/versions/4649/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15846"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über das kantonale Strafrecht und die Einführung des Schweizerischen Strafgesetzbuches
 
-Vom 14.09.1941 (Stand 01.01.2014)
+Vom 14.09.1941 (Stand 01.01.2018)
 
 Der Kantonsrat von Solothurn
 
@@ -306,7 +306,7 @@ beschliesst:
 
 ###### § 39<sup>bis</sup>\* Zuständigkeit des Departementes des Innern
 
-<sup>1</sup> Zum Entscheid über die Einschränkung oder Aufhebung eines Berufsverbotes nach Artikel 67a Absatz 3 StGB ist das Departement des Innern zuständig.
+<sup>1</sup> Zum Entscheid über die Einschränkung oder Aufhebung eines Tätigkeitsverbotes oder eines Kontakt- und Rayonverbotes nach Artikel 67c Absätze 4 und 5 StGB[^3] ist das Departement des Innern zuständig.\*
 
 ###### § 40 Zuständigkeit des Regierungsrates zum Erlass von Verordnungen
 
@@ -322,7 +322,7 @@ beschliesst:
 
 ###### § 41 Zuständigkeit des Regierungsrates zum Erlass einer Verordnung über die Abgabe von Waffen
 
-<sup>1</sup> Der Regierungsrat ist zuständig, auf dem Verordnungswege Bestimmungen über die Abgabe von Waffen, Munition und Sprengstoffen an Zivilpersonen, über den Besitz und das Tragen von Waffen, Munition und Sprengstoffen durch solche Personen sowie über die Konfiskation derselben zu erlassen.[^3]
+<sup>1</sup> Der Regierungsrat ist zuständig, auf dem Verordnungswege Bestimmungen über die Abgabe von Waffen, Munition und Sprengstoffen an Zivilpersonen, über den Besitz und das Tragen von Waffen, Munition und Sprengstoffen durch solche Personen sowie über die Konfiskation derselben zu erlassen.[^4]
 
 ###### § 42\*
 
@@ -330,7 +330,7 @@ beschliesst:
 
 ###### § 44\* Hinweis auf die Strafprozessordnung
 
-<sup>1</sup> Die Verfahrensvorschriften der Schweizerischen Strafprozessordnung[^4] sind anwendbar, soweit nicht in diesem oder einem andern Gesetz Sondervorschriften enthalten sind.
+<sup>1</sup> Die Verfahrensvorschriften der Schweizerischen Strafprozessordnung[^5] sind anwendbar, soweit nicht in diesem oder einem andern Gesetz Sondervorschriften enthalten sind.
 
 ## 2.2. Die Jugendrechtspflege
 
@@ -420,7 +420,7 @@ beschliesst:
 
 <sup>1</sup> Die Gebühren (Staatsgebühren, Sitzungsgelder und Reiseentschädigungen) werden durch Verordnung des Regierungsrates festgesetzt.
 
-###### § 84 [^5]
+###### § 84 [^6]
 
 ###### § 85 Übergangsbestimmung
 
@@ -428,7 +428,7 @@ beschliesst:
 
 <sup>2</sup> Ist beim Inkrafttreten des Strafgesetzbuches bei der Untersuchungsbehörde oder beim Gericht ein Verfahren wegen einer Handlung anhängig, die nach dem neuen Recht als Übertretung strafbar ist, so wird das Verfahren von den Behörden, die sich bereits damit befasst haben, zu Ende geführt.
 
-###### § 86 [^6]
+###### § 86 [^7]
 
 ###### § 87 Aufhebung gesetzlicher Bestimmungen
 
@@ -441,7 +441,7 @@ beschliesst:
 - e) das Gesetz betreffend den bedingten Straferlass vom 29. Oktober 1911;
 - f) das Gesetz über die Kompetenz des Regierungsrates betreffend Strafbestimmungen in Verordnungen vom 4. März 1865.
 
-###### § 88 [^7]
+###### § 88 [^8]
 
 ###### § 89 Inkrafttreten
 
@@ -531,6 +531,7 @@ GS 75, 300
 | 10.03.2010 | 01.01.2011 | § 44 | totalrevidiert | - |
 | 27.08.2013 | 01.01.2014 | § 12<sup>bis</sup> | eingefügt | GS 2013, 36 |
 | 27.08.2013 | 01.01.2014 | § 35 | aufgehoben | GS 2013, 36 |
+| 05.07.2017 | 01.01.2018 | § 39<sup>bis</sup> Abs. 1 | geändert | GS 2017, 36 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -570,6 +571,7 @@ GS 75, 300
 | § 39 Abs. 1a), j) | 03.03.1991 | 01.03.1992 | aufgehoben | - |
 | § 39 Abs. 1a), k) | 03.03.1991 | 01.03.1992 | aufgehoben | - |
 | § 39<sup>bis</sup> | 16.05.2006 | 01.01.2007 | totalrevidiert | - |
+| § 39<sup>bis</sup> Abs. 1 | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 36 |
 | § 40 Abs. 3 | 16.05.2006 | 01.01.2007 | geändert | - |
 | § 40 Abs. 4 | 03.03.1991 | 01.03.1992 | aufgehoben | - |
 | § 40 Abs. 5 | 16.05.2006 | 01.01.2007 | geändert | - |
@@ -617,8 +619,9 @@ GS 75, 300
 
 [^1]: SR 311.0.
 [^2]: Artikel 179<sup>septies</sup> StGB gilt nur für dem Telefonregal unterstellte Telefonanlagen.
-[^3]: BGS 512.215.
-[^4]: SR 312.0 .
-[^5]: Obsolet. Die Besoldung des Jugendanwalts richtet sich nach der Besoldungsverordnung des Kantonsrates; BGS 126.511.1.
+[^3]: SR 311.0.
+[^4]: BGS 512.215.
+[^5]: SR 312.0 .
 [^6]: Obsolet. Die Besoldung des Jugendanwalts richtet sich nach der Besoldungsverordnung des Kantonsrates; BGS 126.511.1.
-[^7]: Der Beschluss des Kleinen Rathes über die Sicherstellung der Aarebörder von Staad bis Olten vom 20. Hornung 1810 ist durch den RRB über den Schutz der Fluss- und Seeufer gegen die Verbauung mit verunstaltenden Gebäulichkeiten und Schutz der Schilfbestände vom 12. Mai 1942, das G über die Polizei an Sonn- und Feiertagen vom 13. Februar 1869 durch das Gesetz über die öffentlichen Ruhetage vom 24. Mai 1964 aufgehoben worden.
+[^7]: Obsolet. Die Besoldung des Jugendanwalts richtet sich nach der Besoldungsverordnung des Kantonsrates; BGS 126.511.1.
+[^8]: Der Beschluss des Kleinen Rathes über die Sicherstellung der Aarebörder von Staad bis Olten vom 20. Hornung 1810 ist durch den RRB über den Schutz der Fluss- und Seeufer gegen die Verbauung mit verunstaltenden Gebäulichkeiten und Schutz der Schilfbestände vom 12. Mai 1942, das G über die Polizei an Sonn- und Feiertagen vom 13. Februar 1869 durch das Gesetz über die öffentlichen Ruhetage vom 24. Mai 1964 aufgehoben worden.
