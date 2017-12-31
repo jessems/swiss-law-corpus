@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.21"
 title: "Verordnung über die Pflegefinanzierung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83751/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/83753/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16956"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Pflegefinanzierung
-vom 14. Dezember 2010 (Stand 1. Januar 2014)
+vom 14. Dezember 2010 (Stand 1. Januar 2018)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -36,53 +36,68 @@ Pflegeheime sowie für zugelassene Tages- und Nachtstrukturen.
 1
 
 Art. 2
-1
+
+Pflegekosten
+a) Höchstansätze
 
 Die Höchstansätze der Pflegekosten betragen:4
 
+1
+
 Pflegestufe
+
 1
 2
 3
 4
 5
-6
-7
-
 1
 2
 3
 4
+5
 
-Pflegekosten
-a) Höchstansätze
-Pflegebedarf in Minuten
+Pflegebedarf in Franken je Tag Produkte auf
+Minuten
+der MiGeL5 in
+Franken je
+Tag*
 bis 20
-21–40
-41–60
-61–80
-81–100
-101–120
-121–140
-
-Franken je Tag
 12.–
+1.–
+21–40
 34.–
+1.–
+41–60
 56.–
+1.–
+61–80
 78.–
+1.50
+81–100
 100.–
-122.–
-144.–
+1.50
+
+Gesamt Franken je Tag*
+13.–
+35.–
+57.–
+79.50
+101.50
 
 sGS 331.2.
 Im Amtsblatt veröffentlicht am 3. Januar 2011, ABl 2011, 21 ff.; in Vollzug ab 1. Januar 2011.
 sGS 331.2.
 Art. 6 des Gesetzes über die Pflegefinanzierung, sGS 331.2.
+Mittel- und Gegenstände-Liste des Bundesamtes für Gesundheit.
 
 nGS 46–8
 
 331.21
 Pflegestufe
+
+6
+7
 8
 9
 10
@@ -91,19 +106,41 @@ Pflegestufe
 
 Art. 3
 
-Pflegebedarf in Minuten
+Pflegebedarf in Franken je Tag Produkte auf
+Minuten
+der MiGeL in
+Franken je
+Tag*
+101–120
+122.–
+1.50
+121–140
+144.–
+2.50
 141–160
-161–180
-181–200
-201–220
-über 220
-
-Franken je Tag
 166.–
+2.50
+161–180
 188.–
+2.50
+181–200
 210.–
+2.50
+201–220
 232.–
+2.50
+über 220
 254.–
+2.50
+
+Gesamt Franken je Tag*
+123.50
+146.50
+168.50
+190.50
+212.50
+234.50
+256.50
 
 b) Bedarfsermittlungssysteme
 
@@ -132,23 +169,11 @@ a) Heimeintritt
 
 Der Leistungserbringer verlangt bei erstmaligem Heimeintritt einer versicherten
 Person die Einreichung der:
-a) Wohnsitzbescheinigung nach Art. 4 Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 20115; oder
+a) Wohnsitzbescheinigung nach Art. 4 Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 20116; oder
 b) Kostengutsprache der zuständigen Stelle des Wohnsitzkantons nach Art. 7 des
-Gesetzes über die Pflegefinanzierung vom 13. Februar 20116.
+Gesetzes über die Pflegefinanzierung vom 13. Februar 20117.
 1
 
-Art. 5
-
-abis) Antrag der versicherten Person*
-
-Die versicherte Person reicht der Sozialversicherungsanstalt den Antrag auf
-Rückerstattung der Pflegekosten nach Art. 10 Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 20117 ein.
-1
-
-Die Sozialversicherungsanstalt und die AHV-Zweigstellen können beim Leistungserbringer die Unterlagen nach Art. 4 a dieses Erlasses einholen.*
-2
-
-5
 6
 7
 
@@ -156,9 +181,19 @@ Die Sozialversicherungsanstalt und die AHV-Zweigstellen können beim Leistungser
 
 sGS 331.2.
 sGS 331.2.
-sGS 331.2.
 
 331.21
+Art. 5
+
+abis) Antrag der versicherten Person*
+
+Die versicherte Person reicht der Sozialversicherungsanstalt den Antrag auf
+Rückerstattung der Pflegekosten nach Art. 10 Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 20118 ein.
+1
+
+Die Sozialversicherungsanstalt und die AHV-Zweigstellen können beim Leistungserbringer die Unterlagen nach Art. 4 a dieses Erlasses einholen.*
+2
+
 Art. 5a*
 
 ater) Mitteilungspflicht der Sozialversicherungsanstalt
@@ -166,7 +201,7 @@ ater) Mitteilungspflicht der Sozialversicherungsanstalt
 
 Die Sozialversicherungsanstalt teilt der politischen Gemeinde bei Feststellung der
 Zuständigkeit nach Art. 10b Abs. 2 des Gesetzes über die Pflegefinanzierung vom
-13. Februar 20118 folgende Angaben über die versicherte Person mit:
+13. Februar 20119 folgende Angaben über die versicherte Person mit:
 a) Name, Vorname und Geburtsdatum;
 b) Datum des Heimeintritts;
 c) zivilrechtlicher Wohnsitz vor Heimeintritt;
@@ -178,7 +213,7 @@ Art. 5b*
 2. Angaben über die zuständige politische Gemeinde
 
 Die Sozialversicherungsanstalt teilt der versicherten Person bei der Rückerstattung der Pflegekosten nach Art. 10 Abs. 2 des Gesetzes über die Pflegefinanzierung
-vom 13. Februar 20119 die bei Erstellung der Abrechnung als zuständig geltende
+vom 13. Februar 201110 die bei Erstellung der Abrechnung als zuständig geltende
 politische Gemeinde mit.
 1
 
@@ -201,19 +236,15 @@ c) Zahlungsverkehr
 Das Departement des Innern leistet der Sozialversicherungsanstalt monatlich
 vorschüssig Akontozahlungen im Umfang des mutmasslichen Monatsbedarfs an
 Pflegekosten nach Art. 10 Abs. 2 des Gesetzes über die Pflegefinanzierung vom
-13. Februar 201110.
+13. Februar 201111.
 1
-
-Die Sozialversicherungsanstalt reicht dem Departement des Innern bis 31. Januar
-des Folgejahres die Jahresabrechnung über die tatsächlich an die versicherten Personen zurückerstatteten Pflegekosten ein. Die Jahresabrechnung enthält wenigstens folgende Angaben über die tatsächlich an die versicherten Personen zurückerstatteten Pflegekosten:*
-a)* Summe je politische Gemeinde, die für die Kostentragung im Zeitpunkt der
-Abrechnung als zuständig gilt;
-2
 
 8
 9
 10
+11
 
+sGS 331.2.
 sGS 331.2.
 sGS 331.2.
 sGS 331.2.
@@ -221,7 +252,13 @@ sGS 331.2.
 3
 
 331.21
+Die Sozialversicherungsanstalt reicht dem Departement des Innern bis 31. Januar
+des Folgejahres die Jahresabrechnung über die tatsächlich an die versicherten Personen zurückerstatteten Pflegekosten ein. Die Jahresabrechnung enthält wenigstens folgende Angaben über die tatsächlich an die versicherten Personen zurückerstatteten Pflegekosten:*
+a)* Summe je politische Gemeinde, die für die Kostentragung im Zeitpunkt der
+Abrechnung als zuständig gilt;
 b)* Übersicht je versicherte Person mit Angabe der Beträge und Rückerstattungsperiode.
+2
+
 Das Departement des Innern stellt der politischen Gemeinde die tatsächlich an
 die versicherten Personen zurückerstatteten Pflegekosten in Rechnung. Bestreitet
 die politische Gemeinde die Kostentragungspflicht zum Zeitpunkt der Abrechnung, erfolgt die Rechnungstellung im Folgejahr des rechtskräftigen Entscheids
@@ -268,6 +305,9 @@ a) Gestaltung
 Die Leistungserbringer weisen die Pflegekosten jährlich aufgrund einer Kostenrechnung aus.
 1
 
+4
+
+331.21
 Sie wenden für die Führung und den Ausweis der Kostenrechnung die Richtlinien im Handbuch «Kostenrechnung und Leistungsstatistik für Alters- und Pflegeheime» der Koordinationsgruppe Langzeitpflege Schweiz (KGL) an.
 2
 
@@ -276,9 +316,6 @@ Richtlinien im Handbuch «Anlagebuchhaltung für Alters- und Pflegeheime» der
 Koordinationsgruppe Langzeitpflege Schweiz (KGL) an.
 3
 
-4
-
-331.21
 Art. 10
 
 b) Unterlagen
@@ -327,6 +364,9 @@ Ausgenommen sind Organisationen der Hilfe und Pflege zu Hause, die auf ein
 Fachgebiet spezialisiert sind, und freiberuflich tätige Pflegefachpersonen.
 2
 
+5
+
+331.21
 Art. 13
 
 Rechnungstellung
@@ -334,18 +374,14 @@ Rechnungstellung
 Die Leistungserbringer stellen der politischen Gemeinde die von dieser zu tragenden Pflegekosten in Rechnung.
 1
 
-5
-
-331.21
-
 III. Schlussbestimmungen
 Art. 14
 
-11
+12
 
 Art. 15
 
-12
+13
 
 Art. 16
 
@@ -354,7 +390,7 @@ Aufhebung bisherigen Rechts
 (3.)
 
 Der Regierungsbeschluss über den Kantonsanteil für Leistungen der Akut- und
-Übergangspflege vom 30. März 201013 wird aufgehoben.
+Übergangspflege vom 30. März 201014 wird aufgehoben.
 1
 
 Art. 17
@@ -362,9 +398,9 @@ Art. 17
 
 Dieser Erlass wird ab 1. Januar 2011 angewendet.
 
-11
 12
 13
+14
 
 6
 
@@ -379,6 +415,11 @@ nGS 45–72 (sGS 331.20).
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 2, Abs. 1, Tabelle,
+"Produkte auf der MiGeL
+in Franken je Tag"
+Art. 2, Abs. 1, Tabelle,
+"Gesamt Franken je Tag"
 Art. 4a
 Art. 5
 Art. 5, Abs. 2
@@ -399,34 +440,48 @@ Art. 8a
 Änderungstyp
 Grunderlass
 eingefügt
-Artikeltitel geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-Artikeltitel geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
 
 nGS-Fundstelle
 46–8
-2014–029
-2014–029
+2018-020
 
-Erlassdatum
+Erlassdatum Vollzugsbeginn
 14.12.2010
+01.01.2011
+19.12.2017
+01.01.2018
+
+eingefügt
+
+2018-020
+
+19.12.2017
+
+01.01.2018
+
+eingefügt
+Artikeltitel geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+Artikeltitel geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+2014–029
+2014–029
+
 17.12.2013
 17.12.2013
 
-Vollzugsbeginn
-01.01.2011
 01.01.2014
 01.01.2014
 
@@ -488,10 +543,6 @@ eingefügt
 geändert
 eingefügt
 eingefügt
-eingefügt
-Artikeltitel geändert
-eingefügt
-geändert
 eingefügt
 
 nGS-Fundstelle
@@ -522,9 +573,7 @@ Art. 5
 17.12.2013
 17.12.2013
 17.12.2013
-17.12.2013
 
-01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
@@ -540,24 +589,7 @@ Art. 7, Abs. 2
 Art. 7, Abs. 2, a)
 Art. 7, Abs. 2, b)
 Art. 7, Abs. 3
-Art. 8
 
-17.12.2013
-17.12.2013
-17.12.2013
-
-01.01.2014
-01.01.2014
-01.01.2014
-
-Art. 8, Abs. 1bis
-Art. 8, Abs. 2
-Art. 8, Abs. 2, a)
-
-2014–029
-2014–029
-2014–029
-2014–029
 2014–029
 2014–029
 2014–029
@@ -569,29 +601,65 @@ Art. 8, Abs. 2, a)
 7
 
 331.21
-Erlassdatum
+Erlassdatum Vollzugsbeginn
 17.12.2013
-17.12.2013
-17.12.2013
-
-8
-
-Vollzugsbeginn
-01.01.2014
-01.01.2014
 01.01.2014
 
 Bestimmung
+Art. 8
+
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+19.12.2017
+
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2018
+
+19.12.2017
+
+01.01.2018
+
+Art. 8, Abs. 1bis
+Art. 8, Abs. 2
+Art. 8, Abs. 2, a)
 Art. 8, Abs. 2, b)
 Art. 8, Abs. 3
 Art. 8a
+Art. 2, Abs. 1, Tabelle,
+"Produkte auf der MiGeL
+in Franken je Tag"
+Art. 2, Abs. 1, Tabelle,
+eingefügt
+"Gesamt Franken je Tag"
+
+8
 
 Änderungstyp
+Artikeltitel geändert
 eingefügt
 geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
 eingefügt
 
 nGS-Fundstelle
 2014–029
 2014–029
 2014–029
+2014–029
+2014–029
+2014–029
+2014–029
+2018-020
+2018-020
