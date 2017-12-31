@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "772.422"
 title: "Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/81581/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/81584/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16551"
 format: "pdf-layout"
 ---
@@ -41,18 +41,17 @@ Der Fischeinsatz ist der Fischereikommission und den Kantonen vorbehalten.
 
 # B. Schutzbestimmungen
 
-###### § 4 Schonzeiten
+###### § 4[^3] Schonzeiten
 
 Es gelten folgende Schonzeiten:
 
-| - Forellen | 1. 10. - 25. 12. |
+| - Forellen | 1. Oktober bis 25. Dezember |
 |---|---|
-| - Seesaibling | 1. 10. - 25. 12. |
-| - Äsche | 1. 1. - 30. 4. |
-| - Felchen (alle Rassen) | 20. 11. - 31. 12. |
-| - Hecht | 1. 3. - 30. 4. |
+| - Seesaibling | 1. Oktober bis 25. Dezember |
+| - Äsche | 1. Januar bis 30. April |
+| - Felchen (alle Rassen) | 20. November bis 31. Dezember |
 
-###### § 5 Fangmindestmasse
+###### § 5[^4] Fangmindestmasse
 
 Die gefangenen Fische müssen von der Kopfspitze bis zum Ende der Schwanzflosse folgende Mindestlängen aufweisen:
 
@@ -61,7 +60,6 @@ Die gefangenen Fische müssen von der Kopfspitze bis zum Ende der Schwanzflosse 
 | - Seesaibling | 25 cm |
 | - Äsche | 32 cm |
 | - Felchen (alle Rassen) | 25 cm |
-| - Hecht | 45 cm |
 
 ###### § 6 Schon- und Sperrgebiete
 
@@ -85,7 +83,7 @@ Die Fischereikommission und die Kantone können für Laichfischfänge, Bestandes
 
 # C. Angelfischerei
 
-###### § 10[^3] Freiangelfischerei
+###### § 10[^5] Freiangelfischerei
 
 Vom Ufer aus darf ohne Patent mit einer Angelrute oder einer Schnur mit einem einzigen Köder mit einfachem Haken ohne Widerhaken gefischt werden. Erlaubt sind natürliche Köder, Lebensmittel sowie künstliche Fliegen. Ausgenommen sind Köderfische. Fliegen dürfen maximal Hakengrösse 8 aufweisen.
 
@@ -111,13 +109,13 @@ Für die patentpflichtige Fischerei sind folgende Fanggeräte und Hilfsmittel er
 - f) Fischortungsgeräte;
 - g) Fanggeräte für den Köderfischfang gemäss § 9.
 
-###### § 13 Beschränkung der Fanggeräte
+###### § 13[^6] Beschränkung der Fanggeräte
 
 Für die patentpflichtige Fischerei dürfen verwendet werden (pro Fischereiberechtigten):
 
 - a) Für die Uferfischerei: Zwei Ruten oder Schnüre (keine zusätzliche Freiangel).
 - b) Vom stehenden Boot: Drei Ruten oder Schnüre.
-- c) Bei der Schleppangelfischerei: Acht Köder. Der Abstand von seitlichen Auslegern (Seehunde u.ä.) zum Boot darf höchstens 40 m betragen; seitliche Ausleger dürfen vom kalendarischen Sonnenaufgang bis Sonnenuntergang eingesetzt werden. Die Verwendung von seitlichen Auslegern ist im Seegebiet unterhalb der Linie vom Schiffsteg Zürichhorn bis zur Schiffswerft Wollishofen nur vom 1. November bis 31. März erlaubt. Die Verwendung von Tiefseeschleike, Downrigger, Unterwasserseehund und in der Wirkung vergleichbaren Geräten ist gemäss Tabelle in Anhang III geregelt.
+- c) Bei der Schleppangelfischerei: Zehn Köder. Der Abstand von seitlichen Auslegern (Seehunde u.Ä.) zum Boot darf höchstens 40 m betragen; seitliche Ausleger dürfen vom kalendarischen Sonnenaufgang bis Sonnenuntergang eingesetzt werden. Die Verwendung von seitlichen Auslegern ist im Seegebiet unterhalb der Linie vom Schiffsteg Zürichhorn bis zur Schiffswerft Wollishofen nur vom 1. November bis 31. März erlaubt. Die Verwendung von Tiefseeschleike, Downrigger, Unterwasserseehund und in der Wirkung vergleichbaren Geräten ist gemäss Tabelle in Anhang III geregelt. Gemäss Art. 53 Abs. 1 und 2 lit. c der Binnenschifffahrtsverordnung dürfen Schiffe, die mit der Schleppangel fischen, in der inneren Uferzone parallel zum Ufer fahren.
 
 ###### § 14 Fangzahlbeschränkung
 
@@ -220,11 +218,11 @@ Die Berufsfischer können zur Mithilfe bei Bewirtschaftungsmassnahmen verpflicht
 
 ###### § 29 Inkraftsetzung
 
-Diese Ausführungsbestimmungen treten nach Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK[^4] auf den 1. Januar 2008 in Kraft.
+Diese Ausführungsbestimmungen treten nach Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK[^7] auf den 1. Januar 2008 in Kraft.[^8]
 
 ###### § 30 Aufhebung
 
-Mit Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee vom 5. November 1994 aufgehoben.[^5]
+Mit Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee vom 5. November 1994 aufgehoben.[^9]
 
 ###### § 31 Veröffentlichung
 
@@ -275,8 +273,12 @@ Mindestens 5-l-Schwimmkörper, rot-weiss diagonal
 
 Mittelmarkierung Bei mehr als 5 zusammengehängten Netzen: ein mindestens 5-l-Schwimmkörper, rot-weiss diagonal, in der Mitte des Satzes
 
-[^1]: GS 21-167.
+[^1]: GS 21-167 mit Änderungen vom 16. Juni 2017 (GS 25-11).
 [^2]: SRSZ 772.421.1.
-[^3]: Fassung vom 13. November 2008; in Kraft getreten am 1. Januar 2009.
-[^4]: Vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation am 18. Oktober 2007 genehmigt.
-[^5]: GS 19-12.
+[^3]: Fassung vom 16. Juni 2017.
+[^4]: Fassung vom 16. Juni 2017.
+[^5]: Fassung vom 13. November 2008; in Kraft getreten am 1. Januar 2009.
+[^6]: Bst. c in der Fassung vom 16. Juni 2017.
+[^7]: Vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation am 18. Oktober 2007 genehmigt.
+[^8]: Änderungen vom 16. Juni 2017 am 1. Januar 2018 (Abl 2017 2643) in Kraft getreten
+[^9]: GS 19-12.
