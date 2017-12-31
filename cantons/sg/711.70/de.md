@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "711.70"
 title: "Gesetz über die Strassenverkehrsabgaben"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/70027/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/238139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13810"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesetz
 über die Strassenverkehrsabgaben
-vom 5. Januar 1978 (Stand 29. November 2011)
+vom 5. Januar 1978 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 5. April 19771 Kenntnis genommen
@@ -49,9 +49,9 @@ erklärt wird.
 2
 
 ABl 1977, 537.
-Abgekürzt SVAG. nGS 13–89, nGS 25–90. Vom Grossen Rat erlassen am 23. November 1977;
-nach unbenützter Referendumsfrist rechtsgültig geworden am 5. Januar 1978; in Vollzug ab
-1. Januar 1979.
+Abgekürzt SVAG. nGS 13–89, nGS 25–90. Vom Grossen Rat erlassen am 23. November
+1977; nach unbenützter Referendumsfrist rechtsgültig geworden am 5. Januar 1978; in
+Vollzug ab 1. Januar 1979.
 
 nGS 13-89
 
@@ -66,8 +66,7 @@ Art. 3*
 
 Steuerobjekt
 
-Der Kanton erhebt jährlich eine Steuer auf Motorfahrzeugen und Motorfahrzeuganhängern, die im Kanton St.Gallen ihren Standort 3 haben und auf öffentlichen
-Strassen verkehren.
+Der Kanton erhebt jährlich eine Steuer auf Motorfahrzeugen und Motorfahrzeuganhängern, die im Kanton St.Gallen ihren Standort 3 haben und auf öffentlichen Strassen verkehren.
 1
 
 Ausgenommen sind Fahrzeuge, die weder Ausweis noch Kontrollschilder benötigen.4
@@ -75,7 +74,7 @@ Ausgenommen sind Fahrzeuge, die weder Ausweis noch Kontrollschilder benötigen.4
 
 3
 
-Die Besteuerung ausländischer Fahrzeuge richtet sich nach Bundesrecht. 5
+Die Besteuerung ausländischer Fahrzeuge richtet sich nach Bundesrecht.5
 
 Art. 4
 1
@@ -89,9 +88,11 @@ Art. 5*
 Steuerfreiheit
 
 Von der Steuer sind befreit:
-a) der Bund und seine Anstalten, soweit das Bundesrecht es vorschreibt; 6
+a) der Bund und seine Anstalten, soweit das Bundesrecht es vorschreibt;6
 b) der Kanton und die Gemeinden für Fahrzeuge, die ausschliesslich der Feuerwehr, den Polizeikräften, dem Strassenunterhalt oder dem Krankentransport
 dienen;
+c)* Halter von Raupenfahrzeugen, die ausschliesslich im Pistendienst verwendet
+werden;
 d) Postautohalter und Verkehrsunternehmen, soweit ihre Fahrzeuge dem fahrplanmässigen Linienverkehr dienen.
 1
 
@@ -124,7 +125,8 @@ Art. 7*
 
 Steuerzweck
 
-Der Reinertrag der Steuer deckt die Aufwendungen des Kantons für Bau und Unterhalt der Strassen nach Strassengesetz 7 sowie für die Kontrolle des Strassenverkehrs, soweit nicht andere Mittel zur Verfügung stehen.
+Der Reinertrag der Steuer deckt die Aufwendungen des Kantons für Bau und
+Unterhalt der Strassen nach Strassengesetz7 sowie für die Kontrolle des Strassenverkehrs, soweit nicht andere Mittel zur Verfügung stehen.
 1
 
 2
@@ -229,7 +231,7 @@ Art. 12bis*
 bbis) emissionsarme Fahrzeuge
 
 Für leichte Motorwagen, die bei ihrer ersten Inverkehrsetzung im Kanton
-St.Gallen nach den bundesrechtlichen Vorschriften 11 der besten ökologischen Kategorie zugehören, wird die einfache Steuer im Jahr der ersten Inverkehrsetzung
+St.Gallen nach den bundesrechtlichen Vorschriften11 der besten ökologischen Kategorie zugehören, wird die einfache Steuer im Jahr der ersten Inverkehrsetzung
 und in den drei folgenden Jahren erlassen. Ausgenommen sind Dieselfahrzeuge
 ohne wirkungsvollen Partikelfilter.
 1
@@ -242,6 +244,14 @@ Die Regierung regelt die Umsetzung durch Verordnung. Sie regelt Ausnahmen
 für Fahrzeuge, die einen bestimmten Emissionsgrenzwert überschreiten.
 3
 
+Art. 12ter*
+
+bter) Elektrofahrzeuge
+
+Für Elektrofahrzeuge mit eingebautem Stromspeicher wird die einfache Steuer
+im Jahr der ersten Inverkehrsetzung und in den drei folgenden Jahren erlassen.
+1
+
 11
 
 4
@@ -249,14 +259,6 @@ für Fahrzeuge, die einen bestimmten Emissionsgrenzwert überschreiten.
 Vgl. Anhang der eidg Energieverordnung vom 7. Dezember 1998, SR 730.01.
 
 711.70
-Art. 12ter*
-
-bter) Elektrofahrzeuge
-
-Für Elektrofahrzeuge mit eingebautem Stromspeicher wird die einfache Steuer im
-Jahr der ersten Inverkehrsetzung und in den drei folgenden Jahren erlassen.
-1
-
 Für Fahrzeuge, die in einem anderen Kanton oder im Ausland erstmals in Verkehr gesetzt wurden und innerhalb der Frist nach Abs. 1 dieser Bestimmung im
 Kanton St.Gallen besteuert werden, wird die einfache Steuer ab Beginn der Steuerpflicht im Kanton St.Gallen für den Rest dieser Frist erlassen.
 2
@@ -279,14 +281,15 @@ Art. 13
 c) Fahrzeuge mit Wechselschild
 
 Die Steuer des am höchsten veranlagten Fahrzeugs schliesst alle Fahrzeuge ein,
-die mit dem gleichen Wechselschild zum Verkehr zugelassen werden. 12
+die mit dem gleichen Wechselschild zum Verkehr zugelassen werden.12
 1
 
 Art. 14
 
 d) Ersatzfahrzeuge
 
-Die Steuer des ersetzten Fahrzeugs gilt auch für das Fahrzeug, das gemäss Bundesrecht ersatzweise zum Verkehr zugelassen wird. 13
+Die Steuer des ersetzten Fahrzeugs gilt auch für das Fahrzeug, das gemäss
+Bundesrecht ersatzweise zum Verkehr zugelassen wird.13
 1
 
 Art. 15*
@@ -296,6 +299,19 @@ e) Fahrzeuge mit Händlerschild
 Die einfache Steuer für Motorwagen mit Händlerschild beträgt Fr. 650.–, für
 andere Fahrzeugarten die Hälfte.
 1
+
+Art. 16*
+
+Steuerfuss
+
+Der Motorfahrzeug-Steuerfuss beträgt wenigstens 90, höchstens 110 Prozent der
+einfachen Steuer.
+1
+
+Der Kantonsrat beschliesst über den Steuerfuss mit dem Kantonsvoranschlag.
+Die Festsetzung richtet sich nach dem im Strassenbauprogramm vorgesehenen
+Rahmenkredit.
+2
 
 12
 13
@@ -307,18 +323,6 @@ Verkehrsversicherungsverordnung vom 20. November 1959, SR 741.31.
 5
 
 711.70
-Art. 16*
-
-Steuerfuss
-
-Der Motorfahrzeug-Steuerfuss beträgt wenigstens 90, höchstens 110 Prozent der
-einfachen Steuer.
-1
-
-Der Kantonsrat beschliesst über den Steuerfuss mit dem Kantonsvoranschlag. Die
-Festsetzung richtet sich nach dem im Strassenbauprogramm vorgesehenen Rahmenkredit.
-2
-
 Eine Abweichung vom im Strassenbauprogramm vorgesehenen Steuerfuss vor
 Ablauf des Strassenbauprogramms bedarf der Zustimmung der Mehrheit der Mitglieder des Kantonsrates.
 3
@@ -371,16 +375,12 @@ Art. 20*
 
 Steuerobjekt
 
-Der Kanton erhebt eine Steuer für Motorfahrräder, die im Kanton St.Gallen ihren
-Standort haben.
+Der Kanton erhebt eine Steuer für Motorfahrräder, die im Kanton St.Gallen ihren Standort haben.
 1
 
-6
-
-711.70
 2
 
-Die Motorfahrräder des Bundes sind steuerfrei. 14
+Die Motorfahrräder des Bundes sind steuerfrei.14
 
 Art. 21
 
@@ -390,12 +390,19 @@ Steuerpflichtig ist, wer im Zeitpunkt, in dem das Kontrollschild ausgegeben wird
 als Halter des Motorfahrrades gilt.
 1
 
+14
+
+6
+
+Art. 105 Abs. 4 des eidg Strassenverkehrsgesetzes vom 19. Dezember 1958, SR 741.01.
+
+711.70
 Art. 22*
-1
 
 Jahressteuer
 
 Bei der Ausgabe des Kontrollschildes wird eine Jahressteuer von Fr. 20.– erhoben.
+1
 
 Art. 23*
 
@@ -441,14 +448,6 @@ Die einzelne Gebühr muss in einem angemessenen Verhältnis zu den Kosten einer 
 
 Die Regierung regelt die Gebührenansätze im Rahmen dieser Vorschrift.*
 
-14
-
-Art. 105 Abs. 4 des eidg Strassenverkehrsgesetzes vom 19. Dezember 1958, SR 741.01.
-
-7
-
-711.70
-
 IIIbis. Einsprache*
 Art. 27bis*
 
@@ -458,10 +457,17 @@ Einsprachefälle
 
 Beim Strassenverkehrs- und Schifffahrtsamt kann innert vierzehn Tagen Einsprache erhoben werden gegen:
 a) Veranlagungsverfügungen über Strassenverkehrssteuern;
-b) Verfügungen über Strassenverkehrsgebühren 15, wenn die Hauptsache nicht
+b) Verfügungen über Strassenverkehrsgebühren15, wenn die Hauptsache nicht
 angefochten wird.
 1
 
+15
+
+VGT, sGS 718.1.
+
+7
+
+711.70
 Das Einspracheverfahren ist unentgeltlich. Vorbehalten bleibt die Kostenauflage
 bei missbräuchlicher Einspracheerhebung.
 2
@@ -495,13 +501,11 @@ Für Fahrzeuge, die bis zu drei Jahre vor Vollzugsbeginn dieses Erlasses erstmal
 Verkehr gesetzt wurden und zu diesem Zeitpunkt die Voraussetzungen für eine
 Steuerermässigung nach Art. 12bis, Art. 12ter und Art. 12quater dieses Erlasses erfüllt haben, wird die einfache Steuer für den Rest der Frist nach diesen Bestimmungen erlassen.
 
-15
 16
 17
 
 8
 
-VGT, sGS 718.1.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 44–23.
 
@@ -513,6 +517,7 @@ Erlass
 Art. 1
 Art. 3
 Art. 5
+Art. 5, Abs. 1, c)
 Art. 7
 Art. 7, Abs. 2
 Art. 7, Abs. 4
@@ -544,6 +549,7 @@ Grunderlass
 geändert
 geändert
 geändert
+eingefügt
 geändert
 aufgehoben
 eingefügt
@@ -575,6 +581,7 @@ nGS-Fundstelle
 43–38
 39–44
 39–44
+2017-067
 44–23
 23–81
 25–89
@@ -606,6 +613,7 @@ Erlassdatum
 23.09.2007
 08.01.2004
 08.01.2004
+15.08.2017
 18.11.2008
 12.06.1988
 08.11.1990
@@ -637,6 +645,7 @@ Vollzugsbeginn
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2018
 keine Angabe
 keine Angabe
 keine Angabe
@@ -727,6 +736,7 @@ Erlassdatum
 29.11.2011
 29.11.2011
 29.11.2011
+15.08.2017
 
 10
 
@@ -755,6 +765,7 @@ keine Angabe
 keine Angabe
 01.01.2013
 01.01.2013
+01.01.2018
 
 Bestimmung
 Art. 23
@@ -781,6 +792,7 @@ Art. 16
 Art. 12
 Art. 24
 Art. 25
+Art. 5, Abs. 1, c)
 
 Änderungstyp
 aufgehoben
@@ -807,6 +819,7 @@ geändert
 geändert
 aufgehoben
 geändert
+eingefügt
 
 nGS-Fundstelle
 25–89
@@ -833,6 +846,7 @@ nGS-Fundstelle
 47–23
 47–23
 47–23
+2017-067
 
 711.70
 Tarif zu Art. 11 des Gesetzes über die Strassenverkehrsabgaben1
