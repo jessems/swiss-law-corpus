@@ -4,8 +4,8 @@ sr: "814.318.142.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV)"
 lang: "en"
-version: "2017-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20170401/en/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20170401-en-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20180101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ provided for information purposes only and has no legal force.
 
 Ordinance
 on Air Pollution Control (OAPC)
-of 16 December 1985 (Status as of 1 April 2017)
+of 16 December 1985 (Status as of 1 January 2018)
 
 The Swiss Federal Council,
 on the basis of Articles 12, 13, 16 and 39 of the Federal Act of 7 October 19831 on
@@ -75,7 +75,7 @@ AS 1986 208
 1
 SR 814.01
 2
-Inserted by No I of the Ordinance of 20 Nov. 1991, in force since 1 Feb. 1992
+Inserted by No I of the O of 20 Nov. 1991, in force since 1 Feb. 1992
 (AS 1992 124).
 
 1
@@ -160,7 +160,7 @@ b.
 
 combustion installations: the requirements specified in Annex 3;
 
-Amended by No I of the Ordinance of 18 June 2010, in force since 15 July 2010
+Amended by No I of the O of 18 June 2010, in force since 15 July 2010
 (AS 2010 2965).
 
 Air Pollution Control Ordinance
@@ -182,7 +182,7 @@ far as is technically and operationally feasible and economically acceptable.
 a.
 
 have been successfully tested at comparable installations in Switzerland or
-abroad or
+abroad; or
 
 b.
 
@@ -222,11 +222,11 @@ the emission limitation requirements specified in Annexes 1–3.
 5
 6
 
-Amended by No I of the Ordinance of 18 June 2010, in force since 15 July 2016
+Amended by No I of the O of 18 June 2010, in force since 15 July 2016
 (AS 2010 2965).
-Amended by No I of the Ordinance of 20 Nov. 1991, in force since 1 Feb. 1992
+Amended by No I of the O of 20 Nov. 1991, in force since 1 Feb. 1992
 (AS 1992 124).
-Amended by No I of the Ordinance of 20 Nov. 1991, in force since 1 Feb. 1992
+Amended by No I of the O of 20 Nov. 1991, in force since 1 Feb. 1992
 (AS 1992 124).
 
 3
@@ -297,8 +297,8 @@ b.
 emissions are more than three times the value specified for the preventive
 limiting of emissions; or
 
-Second sentence inserted by No I of the Ordinance of 20 Nov. 1991, in force since
-1 Feb. 1992 (AS 1992 124).
+Second sentence inserted by No I of the O of 20 Nov. 1991, in force since 1 Feb. 1992
+(AS 1992 124).
 However, see the Final Provisions of the Amendments of 20 Nov. 1991, 15 Dec. 1997
 and 23 June 2004 at the end of this text.
 
@@ -314,7 +314,7 @@ ambient air pollution levels caused by the installation alone are excessive.
 
 a.
 
-emissions are less than one-and-a-half times the value applicable for the preventive limiting of emissions, or the provisions concerning exhaust gas losses are not complied with and
+emissions are less than one-and-a-half times the value applicable for the preventive limiting of emissions, or the provisions concerning exhaust gas losses are not complied with; and
 
 b.
 
@@ -384,12 +384,12 @@ case of combustion installations and every three years in the case of other inst
 
 Protection of the Ecological Balance
 
-tions.9 This is without prejudice to provisions to the contrary specified in Annexes
-2, 3 and 4.10
+tions.9 This is without prejudice to provisions to the contrary specified in Annexes 2,
+3 and 4.10
 4 In the case of installations which may produce significant levels of emissions, the
-
 authorities shall order continuous measurement and recording of emissions, or of
 another operating parameter which permits emission control.
+
 Art. 14
 
 Measurement procedures
@@ -429,40 +429,36 @@ shall be regarded as having been complied with if none of the mean values determ
 4 In the case of continuous measurements, emission limit values shall be regarded as
 having been complied with if, within a calendar year:
 
+a.
 9
 10
 11
-
 12
 13
 14
 
 6
 
-Amended by No I of the Ordinance of 15 Dec. 1997, in force since 1 March 1998
+none of the daily mean values exceeds the emission limit value;
+Amended by No I of the O of 15 Dec. 1997, in force since 1 March 1998
 (AS 1998 223).
-Second sentence Amended by No I of the Ordinance of 14 Oct. 2015, in force since
-16 Nov. 2015 (AS 2015 4171).
-Term in accordance with No I of the Ordinance of 18 June 2010, in force since
-15 July 2010 (AS 2010 2965). This amendment was taken into account throughout in the
-entire text.
-Second sentence Amended by No I of the Ordinance of 20 Nov. 1991, in force since
-1 Feb. 1992 (AS 1992 124).
+Second sentence Amended by No I of the O of 14 Oct. 2015, in force since 16 Nov. 2015
+(AS 2015 4171).
+Term in accordance with No I of the O of 18 June 2010, in force since 15 July 2010 (AS
+2010 2965). This amendment was taken into account throughout in the entire text.
+Second sentence Amended by No I of the O of 20 Nov. 1991, in force since 1 Feb. 1992
+(AS 1992 124).
 SR 941.210
-Third sentence inserted by No I of the Ordinance of 18 June 2010, in force since
-15 July 2010 (AS 2010 2965).
+Third sentence inserted by No I of the O of 18 June 2010, in force since 15 July 2010 (AS
+2010 2965).
 
 Air Pollution Control Ordinance
 
 814.318.142.1
 
-a.
-
-none of the daily mean values exceeds the emission limit value;
-
 b.
 
-97 % of all the hourly mean values are no more than 1.2 times the limit value;
+97 % of all the hourly mean values are no more than 1.2 times the limit value; and
 
 c.
 
@@ -509,12 +505,6 @@ If vehicles or transport infrastructure have been shown or are expected to cause
 excessive ambient air pollution levels, the procedure specified in Articles 31–34
 shall be followed.
 
-7
-
-814.318.142.1
-
-Protection of the Ecological Balance
-
 Section 4a15
 Requirements for Construction Machines and Particle Filter Systems
 Art. 19a
@@ -524,6 +514,17 @@ Requirements
 1 Machines and equipment for use on construction sites with internal combustion
 
 compression-ignition engines having a power output of more than 18 kW (construction machines) shall comply with the requirements specified in Annex 4 Number 3.
+15
+
+Inserted by No I of the O of 19 Sept. 2008, in force since 1 Jan. 2009
+(AS 2008 4639).
+
+7
+
+814.318.142.1
+
+Protection of the Ecological Balance
+
 2 New construction machines are only to be placed on the market if their conformity
 
 with the requirements specified in Annex 4 Number 3 has been demonstrated.
@@ -539,12 +540,6 @@ Art. 19b
 Proof of conformity
 
 1 Proof of conformity comprises:
-
-15
-16
-17
-
-8
 
 a.
 
@@ -570,21 +565,28 @@ for the manufacturer or importer,
 c.
 
 markings as specified in Annex 4 Number 33.
-Inserted by No I of the Ordinance of 19 Sept. 2008, in force since 1 Jan. 2009
-(AS 2008 4639).
-Inserted by No I of the Ordinance of 14 Oct. 2015, in force since 16 Nov. 2015
-(AS 2015 4171).
-SR 946.51
-
-Air Pollution Control Ordinance
-
-814.318.142.1
 
 2 The conformity assessment bodies shall send certificates of conformity, together
 
 with the relevant test reports, to the FOEN. The FOEN shall publish lists of compliant particle filter system and engine types.18
 3 The manufacturer or importer shall retain the declaration of conformity for ten
 years after placing the construction machine or particle filter system on the market.
+
+16
+17
+18
+
+8
+
+Inserted by No I of the O of 14 Oct. 2015, in force since 16 Nov. 2015
+(AS 2015 4171).
+SR 946.51
+Amended by No I of the O of 14 Oct. 2015, in force since 16 Nov. 2015
+(AS 2015 4171).
+
+Air Pollution Control Ordinance
+
+814.318.142.1
 
 Section 519
 
@@ -638,32 +640,28 @@ gas-fired instantaneous water heaters with a rated thermal input of 35 kW to
 h.21 combustion installations for fuels as specified in Annex 5 Numbers 2 and 3
 with a rated thermal input of up to 350 kW, i.e. boilers, space heaters, cookers, storage heaters, inset appliances and open fires; exempted from the requirement for proof of conformity are combustion installations produced by
 craftsmen:
+1. which were constructed using a recognised calculation method, in particular the tiled oven calculation programme of the Swiss Association
+of Stove Fitters and Tilers (VHP)22, or
+2. in which the concentration of solids in flue gas under normal operating
+conditions is reduced by at least 60 % by means of a dust removal system.
 
-18
 19
 20
 21
+22
 
-Amended by No I of the Ordinance of 14 Oct. 2015, in force since 16 Nov. 2015
-(AS 2015 4171).
-Amended by No I of the Ordinance of 23 June 2004, in force since 1 Jan. 2005
+Amended by No I of the O of 23 June 2004, in force since 1 Jan. 2005
 (AS 2004 3561).
 See also the Final Provisions of the Amendments of 23 June 2004 below.
-Inserted by No I of the Ordinance of 4 July 2007, in force since 1 Sept. 2007
+Inserted by No I of the O of 4 July 2007, in force since 1 Sept. 2007
 (AS 2007 3875). See also the Final Provisions of the Amendments of 4 July 2007 below.
+Available from: Verband Schweizerischer Hafner- and Plattengeschäfte VHP, Solothurnerstrasse 236, 4603 Olten.
 
 9
 
 814.318.142.1
-1.
-2.
 
 Protection of the Ecological Balance
-
-which were constructed using a recognised calculation method, in particular the tiled oven calculation programme of the Swiss Association
-of Stove Fitters and Tilers (VHP)22, or
-in which the concentration of solids in flue gas under normal operating
-conditions is reduced by at least 60 % by means of a dust removal system.
 
 2 …23
 3 The cantons may allow practical testing of a limited number of installations without a declaration of conformity for a period of no more than two years. Installations
@@ -691,12 +689,13 @@ certificate of conformity,
 for the manufacturer or importer;
 
 c.26 markings as specified in Annex 4 Number 23.
-1bis For equipment in terms of Annex 2.1 or 2.25 of the Energy Ordinance of 7
-December 199827, proof of conformity may also be provided in accordance numbers
-4 of these Annexes.28
+1bis For equipment in terms of Annex 1.15 or 1.16 of the Energy Efficiency Ordi-
+
+nance of 1 November 201727, proof of conformity may also be provided in accordance with the requirements in Article 5 paragraph 2 and Article 7 paragraph 2 of that
+ordinance.28
 2 The manufacturer or importer shall retain the declaration of conformity for ten
 years after placing the installation on the market.
-22
+
 23
 24
 25
@@ -706,17 +705,17 @@ years after placing the installation on the market.
 
 10
 
-Available from: Verband Schweizerischer Hafner- and Plattengeschäfte VHP, Solothurnerstrasse 236, 4603 Olten.
-Repealed by No I of the Ordinance of 18 June 2010, with effect from 15 July 2010
+Repealed by No I of the O of 18 June 2010, with effect from 15 July 2010
 (AS 2010 2965).
-Amended by No III 1 of the Ordinance of 22 June 2016, in force since 1 Aug. 2016
+Amended by No III 1 of the O of 22 June 2016, in force since 1 Aug. 2016
 (AS 2016 2479).
 SR 946.51
-Inserted by No I of the Ordinance of 22 Oct. 2008, in force since 1 Jan. 2009
+Inserted by No I of the O of 22 Oct. 2008, in force since 1 Jan. 2009
 (AS 2008 5163).
-SR 730.01
-Inserted by No III 1 of the Ordinance of 22 June 2016, in force since 1 Aug. 2016
-(AS 2016 2479).
+SR 730.02
+Inserted by No III 1 of the O of 22 June 2016 (AS 2016 2479). Amended by Annex 5 No
+3 of the Energy Efficiency Ordinance of 1 Nov. 2017, in force since 1 Jan. 2018
+(AS 2017 6951)
 
 Air Pollution Control Ordinance
 
@@ -773,9 +772,9 @@ he must also declare the quality to the customs authorities.
 31
 32
 
-Inserted by No I of the Ordinance of 18 June 2010, in force since 15 July 2010
+Inserted by No I of the O of 18 June 2010, in force since 15 July 2010
 (AS 2010 2965).
-Amended by No I of the Ordinance of 14 Oct. 2015, in force since 16 Nov. 2015
+Amended by No I of the O of 14 Oct. 2015, in force since 16 Nov. 2015
 (AS 2015 4171).
 OJ L59 of 27.02.1998, p. 1, last amended by Directive 2010/46/EU, OJ L 353 of
 06.12.2012, p. 80.
@@ -846,13 +845,13 @@ does not lead to excessive ambient air pollution levels.
 
 12
 
-Repealed by No I of the Ordinance of 4 July 2007, with effect from 1 Sept. 2007
+Repealed by No I of the O of 4 July 2007, with effect from 1 Sept. 2007
 (AS 2007 3875).
-Inserted by No I of the Ordinance of 20 Nov. 1991, in force since 1 Feb. 1992
+Inserted by No I of the O of 20 Nov. 1991, in force since 1 Feb. 1992
 (AS 1992 124).
-Amended by No I of the Ordinance of 4 July 2007, in force since 1 Sept. 2007
+Amended by No I of the O of 4 July 2007, in force since 1 Sept. 2007
 (AS 2007 3875).
-Inserted by No I of the Ordinance of 4 July 2007, in force since 1 Sept. 2007
+Inserted by No I of the O of 4 July 2007, in force since 1 Sept. 2007
 (AS 2007 3875).
 
 Air Pollution Control Ordinance
@@ -993,11 +992,11 @@ account for more than 10 % of the total pollution load.
 
 14
 
-Amended by No I of the Ordinance of 15 Dec. 1997, in force since 1 March 1998
+Amended by No I of the O of 15 Dec. 1997, in force since 1 March 1998
 (AS 1998 223).
-Amended by No I of the Ordinance of 15 Dec. 1997, in force since 1 March 1998
+Amended by No I of the O of 15 Dec. 1997, in force since 1 March 1998
 (AS 1998 223).
-Amended by No I of the Ordinance of 15 Dec. 1997, in force since 1 March 1998
+Amended by No I of the O of 15 Dec. 1997, in force since 1 March 1998
 (AS 1998 223).
 
 Air Pollution Control Ordinance
@@ -1061,13 +1060,14 @@ a.
 43
 
 methods of testing, measurement and calculation;
-Amended by No I of the Ordinance of 14 Oct. 2015, in force since 16 Nov. 2015
+Amended by No I of the O of 14 Oct. 2015, in force since 16 Nov. 2015
 (AS 2015 4171).
-Amended by No I of the Ordinance of 18. June 2010, in force since 15 July 2010
+Amended by No I of the O of 18. June 2010, in force since 15 July 2010
 (AS 2010 2965).
-Amended by No II 13 of the Ordinance of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000
-(AS 2000 703).
-The designation of the administration unit was amended by Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937).
+Amended by No II 13 of the O of 2 Feb. 2000 to the Federal Act on the Coordination and
+Simplification of Decision-Making Procedures, in force since 1 March 2000 (AS 2000
+703).
+The designation of the administration unit was amended by Art. 16 para. 3 of the Publications O of 17 Nov. 2004 (AS 2004 4937).
 
 15
 
@@ -1137,17 +1137,17 @@ applicable, the customs authorities.49
 
 16
 
-Inserted by No I of the Ordinance of 18 June 2010, in force since 15 July 2010
+Inserted by No I of the O of 18 June 2010, in force since 15 July 2010
 (AS 2010 2965).
-Amended by No I of the Ordinance of 18 June 2010, in force since 15 July 2010
+Amended by No I of the O of 18 June 2010, in force since 15 July 2010
 (AS 2010 2965).
-Amended by No I of the Ordinance of 23 June 2004, in force since 1 Jan. 2005
+Amended by No I of the O of 23 June 2004, in force since 1 Jan. 2005
 (AS 2004 3561).
-Amended by No I of the Ordinance of 23 June 2004, in force since 1 Jan. 2005
+Amended by No I of the O of 23 June 2004, in force since 1 Jan. 2005
 (AS 2004 3561).
-Amended by No I of the Ordinance of 14 Oct. 2015, in force since 16 Nov. 2015
+Amended by No I of the O of 14 Oct. 2015, in force since 16 Nov. 2015
 (AS 2015 4171).
-Inserted by No I of the Ordinance of 14 Oct. 2015 Nov, in force since 16 Nov. 2015
+Inserted by No I of the O of 14 Oct. 2015 Nov, in force since 16 Nov. 2015
 (AS 2015 4171).
 
 Air Pollution Control Ordinance
@@ -1208,11 +1208,11 @@ of this Ordinance.
 52
 53
 
-Inserted by Annex 2 No 8 of the Ordinance of 21 May 2008 on Geoinformation, in force
-since 1 July 2008 (AS 2008 2809).
+Inserted by Annex 2 No 8 of the O of 21 May 2008 on Geoinformation, in force since
+1 July 2008 (AS 2008 2809).
 SR 510.620
-Repealed by No IV 30 of the Ordinance of 22 Aug. 2007 on the Formal Revision of
-Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
+Repealed by No IV 30 of the O of 22 Aug. 2007 on the Formal Revision of Federal
+Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
 [AS 1984 1516]
 
 17
@@ -1258,15 +1258,15 @@ preventive emission limits based on the existing provisions. This is without pre
 
 18
 
-AS 1992 124. Repealed by No IV 30 of the Ordinance of 22 Aug. 2007 on the Formal
-Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
-AS 1998 223. Repealed by No IV 30 of the Ordinance of 22 Aug. 2007 on the Formal
-Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
-AS 1999 2498. Repealed by No IV 30 of the Ordinance of 22 Aug. 2007 on the Formal
-Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
+AS 1992 124. Repealed by No IV 30 of the O of 22 Aug. 2007 on the Formal Revision of
+Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
+AS 1998 223. Repealed by No IV 30 of the O of 22 Aug. 2007 on the Formal Revision of
+Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
+AS 1999 2498. Repealed by No IV 30 of the O of 22 Aug. 2007 on the Formal Revision
+of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
 AS 2003 1345
 AS 2004 3561
-Repealed by No IV of the Ordinance of 14 Oct. 2015, with effect from 16 Nov. 2015
+Repealed by No IV of the O of 14 Oct. 2015, with effect from 16 Nov. 2015
 (AS 2015 4171).
 
 Air Pollution Control Ordinance
@@ -1427,9 +1427,10 @@ Smoke number:
 The degree of filter blackening caused by exhaust gases. The grey scale used
 to determine the Bacharach smoke number ranges from 0 to 9 in unit steps.
 Revised by No II of the Ordinances of 20 Nov. 1991 (AS 1992 124), of 15 Dec. 1997
-(AS 1998 223) and of 23 June 2004 (AS 2004 3561), No II 10 of the Ordinance of
-18 May 2005 on the Repeal and Amendment of Ordinances in connection with the Commencement of the Chemicals Act (AS 2005 2695), No II of the Ordinance of 4 July 2007
-(AS 2007 3875) and of 14 Oct. 2015, in force since 16 Nov. 2015 (AS 2015 4171).
+(AS 1998 223) and of 23 June 2004 (AS 2004 3561), No II 10 of the O of 18 May 2005
+on the Repeal and Amendment of Ordinances in connection with the Commencement of
+the Chemicals Act (AS 2005 2695), No II of the O of 4 July 2007 (AS 2007 3875) and of
+14 Oct. 2015, in force since 16 Nov. 2015 (AS 2015 4171).
 
 21
 
@@ -1506,6 +1507,7 @@ a single installation.
 
 situated in close proximity to each other and if their emissions:
 a.
+
 22
 
 essentially contain the same or similar pollutants; or
@@ -2756,6 +2758,7 @@ C4H10O4S
 
 Diesel soot
 Diethyl sulphate
+
 32
 
 3
@@ -2944,24 +2947,23 @@ Cupolas
 
 Aluminium smelters
 
+44
+
+Installations for refining non-ferrous metals
+
 69
 
 34
 
-Revised by No II of the Ordinance of 20 Nov. 1991 (AS 1992 124), 15 Dec. 1997 (AS
-1998 223) Annex 2 No 5 of the Ordinance of 23 June 1999 on Plant Protection Products,
-(AS 1999 2045), No II of the Ordinance of 30 Apr. 2003 (AS 2003 1345), Annex 3 No II
-5 of the Ordinance of 22 June 2005 on Movements of Waste (AS 2005 4199), No II of the
-Ordinance of 4 July 2007 (AS 2007 3875), of the Ordinance of 18 June 2010 (AS 2010
-2965), of 14 Oct. 2015 (AS 2015 4171), Annex 6 No 7 of the Waste Ordinance of
-4 Dec. 2015 (AS 2015 5699) and No I of the Ordinance of 3 March 2017, in force since
-1 Apr. 2017 (AS 2017 715).
+Revised by No II of the O of 20 Nov. 1991 (AS 1992 124), 15 Dec. 1997 (AS 1998 223)
+Annex 2 No 5 of the O of 23 June 1999 on Plant Protection Products,
+(AS 1999 2045), No II of the O of 30 Apr. 2003 (AS 2003 1345), Annex 3 No II 5 of the
+O of 22 June 2005 on Movements of Waste (AS 2005 4199), No II of the O of
+4 July 2007 (AS 2007 3875), of the O of 18 June 2010 (AS 2010 2965), of 14 Oct. 2015
+(AS 2015 4171), Annex 6 No 7 of the Waste O of 4 Dec. 2015 (AS 2015 5699) and No I
+of the O of 3 March 2017, in force since 1 Apr. 2017 (AS 2017 715).
 
 Air Pollution Control Ordinance
-
-44
-
-Installations for refining non-ferrous metals
 
 45
 
@@ -3015,11 +3017,11 @@ Coating and printing
 
 Installations for coating and printing with organic substances
 
-814.318.142.1
-
 7
 
 Waste
+
+814.318.142.1
 
 71
 
@@ -3074,21 +3076,22 @@ Surface treatment installations
 
 Construction sites
 
-35
-
-814.318.142.1
-
 1
 11
 111
-
-Protection of the Ecological Balance
 
 Non-metallic mineral products
 Cement and lime kilns
 Fuels and waste
 
 1 Number 81 does not apply to cement kilns.
+
+35
+
+814.318.142.1
+
+Protection of the Ecological Balance
+
 2 Waste may only be used in cement kilns if it is suitable for this purpose in accord-
 
 ance with Article 24 of the Waste Ordinance of 4 December 201570.
@@ -3133,6 +3136,13 @@ Mercury and cadmium
 Emissions of mercury and cadmium and compounds, expressed as metals, must not
 exceed 0.05 mg/m3 in either case.
 
+117
+
+Lead and zinc
+
+Emissions of lead and zinc and compounds, expressed as metals, must not exceed 1
+mg/m3 in total.
+
 70
 
 36
@@ -3141,16 +3151,9 @@ SR 814.600
 
 Air Pollution Control Ordinance
 
-117
+118
 
 814.318.142.1
-
-Lead and zinc
-
-Emissions of lead and zinc and compounds, expressed as metals, must not exceed 1
-mg/m3 in total.
-
-118
 
 Dioxins and furans
 
@@ -3209,6 +3212,14 @@ Numbers 5 and 6 do not apply.
 
 ceed 250 g/h.
 
+123
+
+Nitrogen oxides
+
+Emissions of nitrogen oxides (nitrogen monoxide and nitrogen dioxide), expressed
+as nitrogen dioxide, shall be limited as far as is technically and operationally feasible
+and economically acceptable but, at a mass flow of 2000 g/h or more, at least to
+150 mg/m3.
 71
 
 This standard May be viewed free of charge at the Federal Office for the Environment,
@@ -3219,18 +3230,9 @@ Standardization, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
 
 814.318.142.1
 
-123
+124
 
 Protection of the Ecological Balance
-
-Nitrogen oxides
-
-Emissions of nitrogen oxides (nitrogen monoxide and nitrogen dioxide), expressed
-as nitrogen dioxide, shall be limited as far as is technically and operationally feasible
-and economically acceptable but, at a mass flow of 2000 g/h or more, at least to
-150 mg/m3.
-
-124
 
 Organic substances
 
@@ -3283,9 +3285,6 @@ Number 6 does not apply.
 as nitrogen dioxide, shall be limited as far as is technically and operationally feasible
 and economically acceptable, but at least so that they do not exceed the following
 limit values:
-
-38
-
 a.
 
 container glass:
@@ -3298,10 +3297,6 @@ other glass:
 
 6.5 kg per tonne of glass produced
 
-814.318.142.1
-
-Air Pollution Control Ordinance
-
 134
 
 …
@@ -3312,6 +3307,12 @@ Sulphur oxides
 
 Emissions of sulphur oxides from the raw material, expressed as sulphur dioxide,
 must not exceed 500 mg/m3.
+
+38
+
+814.318.142.1
+
+Air Pollution Control Ordinance
 
 136
 
@@ -3371,21 +3372,21 @@ more than 50 t/day
 
 0.5
 
-39
-
-814.318.142.1
-
 222
-
-Protection of the Ecological Balance
 
 Hydrogen sulphide
 
 1 The exhaust gases shall be subjected to afterburning.
 2 Emissions of hydrogen sulphide must not exceed 10 mg/m3.
 
+39
+
+814.318.142.1
+
 23
 231
+
+Protection of the Ecological Balance
 
 Installations for the production of chlorine
 Chlorine
@@ -3431,14 +3432,8 @@ Installations for the production of carbon black
 
 Particulate emissions must not exceed a total of 20 mg/m3.
 
-40
-
-Air Pollution Control Ordinance
-
 28
 281
-
-814.318.142.1
 
 Installations for the production of carbon or electrographite by
 means of heating
@@ -3449,7 +3444,13 @@ Organic substances
 emission limitation requirements specified in Numbers 282–284.
 2 The emission limitation requirements specified in Annex 1 Number 7 do not apply.
 
+40
+
+Air Pollution Control Ordinance
+
 282
+
+814.318.142.1
 
 Mixing and moulding
 
@@ -3494,18 +3495,18 @@ The provisions of this Number apply to installations for the distillation or ref
 mineral oil and mineral oil products and to other installations for the production of
 hydrocarbons.
 
-41
-
-814.318.142.1
-
-Protection of the Ecological Balance
-
 312 Refinery furnaces
 312.1 Reference values
 1 The emission limit values are based on a flue gas oxygen content of 3% v/v.
 2 The emission limitation requirements for refinery furnaces are determined by the
 
 total rated thermal input of the refinery.
+
+41
+
+814.318.142.1
+
+Protection of the Ecological Balance
 
 312.2 Sulphur oxides
 Emissions of sulphur oxides, expressed as sulphur dioxide, must not exceed the
@@ -3556,9 +3557,6 @@ Other emission sources
 
 system. They shall be reused, fed to a gas purification or afterburning system, or
 burnt off. This provision applies in particular to:
-
-42
-
 a.
 
 pressure relief and blowdown systems;
@@ -3571,17 +3569,13 @@ c.
 
 regeneration of catalysts;
 
-Air Pollution Control Ordinance
-
-814.318.142.1
-
 d.
 
 inspection and cleaning activities;
 
 e.
 
-start-up and shut-down processes;
+start-up and shut-down processes; and
 
 f.
 
@@ -3592,7 +3586,13 @@ have a vapour pressure of more than 13 mbar at a temperature of 20 °C.
 
 tion system.
 
+42
+
+Air Pollution Control Ordinance
+
 315
+
+814.318.142.1
 
 Hydrogen sulphide
 
@@ -3644,13 +3644,6 @@ Installations for transshipment of petrol
 1 The filling of road tankers, tank wagons or similar transport containers with auto-
 
 motive or aviation petrol must be carried out using bottom loading or other equivalent measures to reduce emissions.
-
-43
-
-814.318.142.1
-
-Protection of the Ecological Balance
-
 2 The emission limitation requirements specified in Annex 1 Numbers 7 and 8 do not
 
 apply to petrol stations.
@@ -3662,7 +3655,12 @@ the organic gases and vapours displaced during delivery at the petrol station
 are collected and returned to the transport container (vapour recovery); the
 vapour recovery system and connected equipment shall not have any openings to the air during vapour recovery under normal operating conditions;
 
+43
+
+814.318.142.1
 b.
+
+Protection of the Ecological Balance
 
 when vehicles with standardised fuel tank filler pipes72 are filled, no more
 than 10 % of the organic substances contained in the displaced air shall be
@@ -3704,6 +3702,12 @@ Carbon monoxide
 Emissions of carbon monoxide in exhaust gas must not exceed 1000 mg/m3 for
 hot-blast furnaces with a recuperative heat exchanger.
 
+423
+
+Relation to Number 81
+
+The provisions of Number 81 apply.
+
 72
 
 44
@@ -3715,16 +3719,10 @@ Standardization, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
 
 Air Pollution Control Ordinance
 
-423
-
-814.318.142.1
-
-Relation to Number 81
-
-The provisions of Number 81 apply.
-
 43
 431
+
+814.318.142.1
 
 Aluminium smelters
 Fluorine compounds
@@ -3783,19 +3781,19 @@ square metre of zinc bath surface area per hour.
 2 At least 80 % of emissions from the zinc bath shall be captured by enclosures,
 
 hoods, lip extraction systems or similar measures.
-45
-
-814.318.142.1
-
-Protection of the Ecological Balance
-
 3 Emissions are only to be measured during dipping. Each dipping period begins
 
 with the first and ends with the last contact of the material to be galvanised with the
 galvanising bath.
 
+45
+
+814.318.142.1
+
 46
 461
+
+Protection of the Ecological Balance
 
 Installations for the production of lead-acid batteries
 Lead
@@ -3843,14 +3841,15 @@ Nitrogen oxides
 Emissions of nitrogen oxides, expressed as nitrogen dioxide, must not exceed the
 limit values specified in the following diagram.
 
-Diagram:
 46
 
 Air Pollution Control Ordinance
 
-474
-
 814.318.142.1
+
+Diagram:
+
+474
 
 Measurements
 
@@ -5127,11 +5126,11 @@ e.
 
 coal-fired installations with a rated thermal input of less than 70 kW;
 
-Amended by No II of the Ordinance of 20 Nov. 1991 (AS 1992 124). Revised by No II of
-the Ordinances of 15 Dec. 1997 (AS 1998 223), 23 June 2004 (AS 2004 3561),
-4 July 2007 (AS 2007 3875), 22 Oct. 2008 (AS 2008 5163), the Ordinance of
-18 June 2010 (AS 2010 2965), 14 Oct. 2015 (AS 2015 4171) and No. I of the Ordinance
-of 3 March 2017, in force since 1 Apr. 2017 (AS 2017 715).
+Amended by No II of the O of 20 Nov. 1991 (AS 1992 124). Revised by No II of the
+Ordinances of 15 Dec. 1997 (AS 1998 223), 23 June 2004 (AS 2004 3561), 4 July 2007
+(AS 2007 3875), 22 Oct. 2008 (AS 2008 5163), the O of 18 June 2010 (AS 2010 2965),
+14 Oct. 2015 (AS 2015 4171) and No. I of the O of 3 March 2017, in force since
+1 Apr. 2017 (AS 2017 715).
 
 63
 
@@ -5992,8 +5991,8 @@ Type of installation
 Relevant
 European standard81
 
-Forced draught burners for «extra
 EN 267
+Forced draught burners for «extra
 light» fuel oil
 (Article 20 paragraph 1 letter a)
 Gas-fired automatic forced draught burners EN 676
@@ -6005,8 +6004,8 @@ Boilers with forced draught burners for
 EN 303 and 304
 Gas-fired boilers with forced draught
 burners (Article 20 paragraph 1 letter c)
-Gas-fired boilers and circulation heaters
 EN 297, EN 483,
+Gas-fired boilers and circulation heaters
 with atmospheric gas burners
 EN 625, EN 656,
 (Article 20 paragraph 1 letter d)
@@ -6031,13 +6030,12 @@ CO: 100 mg/kWh
 NOx class 5
 CO: 100 mg/kWh
 
-Amended by No II of the Ordinance of 23 June 2004 (AS 2004 3561). Revised by No II
-of the Ordinances of 4 July 2007 (AS 2007 3875), 19 Sept. 2008 (AS 2008 4639),
-22 Oct. 2008 (AS 2008 5163) the Ordinance of 18 June 2010 (AS 2010 2965) No I and II
-of the Ordinance of 14 Oct. 2015 (AS 2015 4171) and No III 1 of the Ordinance of
-22 June 2016, in force since 1 Aug. 2016 (AS 2016 2479). See also the Final Provisions
-and Transitional Provisions of the Amendments of 4 July 2007, 19 Sept. 2008 and
-18 June 2010 above.
+Amended by No II of the O of 23 June 2004 (AS 2004 3561). Revised by No II of the
+Ordinances of 4 July 2007 (AS 2007 3875), 19 Sept. 2008 (AS 2008 4639), 22 Oct. 2008
+(AS 2008 5163), the O of 18 June 2010 (AS 2010 2965) No I and II of the O of
+14 Oct. 2015 (AS 2015 4171) and No III 1 of the O of 22 June 2016, in force since
+1 Aug. 2016 (AS 2016 2479). See also the Final Provisions and Transitional Provisions of
+the Amendments of 4 July 2007, 19 Sept. 2008 and 18 June 2010 above.
 These standards May be viewed free of charge at the Federal Office for the Environment,
 Worblentalstr. 68, 3063 Ittigen, or obtained for a fee from the Swiss Association for
 Standardization, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
@@ -6469,11 +6467,12 @@ Lead
 5 mg/kg
 5 mg/kg
 
-Revised by No II of the Ordinance of 20 Nov. 1991 (AS 1992 124), No I of the Ordinance
-of 25 Aug. 1999 (AS 1999 2498), No II of the Ordinance of 23 June 2004 (AS 2004
-3561), of 4 July 2007 (AS 2007 3875), of 19 Sept. 2008 (AS 2008 4639), of 18 June 2010
-(AS 2010 2965), 14 Oct. 2015 (AS 2015 4171) and No I of the Ordinance of
-3 March 2017, in force since 1 Apr. 2017 (AS 2017 715). See also the Transitional Provisions of the Amendment of 19 Sept. 2008 above.
+Revised by No II of the O of 20 Nov. 1991 (AS 1992 124), No I of the O of 25 Aug. 1999
+(AS 1999 2498), No II of the O of 23 June 2004 (AS 2004 3561), of 4 July 2007 (AS
+2007 3875), of 19 Sept. 2008 (AS 2008 4639), of 18 June 2010 (AS 2010 2965),
+14 Oct. 2015 (AS 2015 4171) and No I of the O of 3 March 2017, in force since
+1 Apr. 2017 (AS 2017 715). See also the Transitional Provisions of the Amendment of
+19 Sept. 2008 above.
 
 814.318.142.1
 
@@ -7023,7 +7022,7 @@ b.
 
 the flue gas temperature is less than 55 °C.
 
-Revised by No II of the Ordinance of 15 Dec. 1997, in force since 1 March 1998
+Revised by No II of the O of 15 Dec. 1997, in force since 1 March 1998
 (AS 1998 223).
 
 Air Pollution Control Ordinance
@@ -7395,7 +7394,7 @@ Annual average
 Annual average
 (arithmetic mean)
 
-Amended by No II of the Ordinance of 14 Oct. 2015, in force since 16 Nov. 2015
+Amended by No II of the O of 14 Oct. 2015, in force since 16 Nov. 2015
 (AS 2015 4171).
 
 814.318.142.1

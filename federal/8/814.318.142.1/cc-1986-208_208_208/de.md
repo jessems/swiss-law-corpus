@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV)"
 short: "LRV"
 lang: "de"
-version: "2017-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20170401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20170401-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Luftreinhalte-Verordnung
 814.318.142.1
 
 (LRV)
-vom 16. Dezember 1985 (Stand am 1. April 2017)
+vom 16. Dezember 1985 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 12, 13, 16 und 39 des Bundesgesetzes vom 7. Oktober 19831
@@ -96,7 +96,7 @@ neue Anlagen gelten auch Anlagen, die umgebaut, erweitert oder instand
 gestellt werden, wenn:
 a.
 
-dadurch höhere oder andere Emissionen zu erwarten sind oder
+dadurch höhere oder andere Emissionen zu erwarten sind; oder
 
 b.
 
@@ -116,7 +116,7 @@ aufgrund einer Erhebung feststeht, dass sie einen wesentlichen Teil der Bevölke
 
 c.
 
-sie Bauwerke beschädigen oder
+sie Bauwerke beschädigen; oder
 
 d.
 
@@ -168,10 +168,11 @@ Vorsorgliche Emissionsbegrenzung durch die Behörde
 eine bestimmte Begrenzung als nicht anwendbar erklärt, sind von der Behörde vorsorglich so weit zu begrenzen, als dies technisch und betrieblich möglich und wirtschaftlich tragbar ist.
 2 Technisch und betrieblich möglich sind Massnahmen zur Emissionsbegrenzung,
 
-die
+die:
 a.
 
-bei vergleichbaren Anlagen im In- oder Ausland erfolgreich erprobt sind oder
+bei vergleichbaren Anlagen im In- oder Ausland erfolgreich erprobt sind;
+oder
 
 b.
 
@@ -290,7 +291,7 @@ Luftreinhalte-Verordnung
 
 b.
 
-die Emissionen mehr als das Dreifache des Wertes betragen, der für die vorsorgliche Emissionsbegrenzung gilt, oder
+die Emissionen mehr als das Dreifache des Wertes betragen, der für die vorsorgliche Emissionsbegrenzung gilt; oder
 
 c.
 
@@ -302,7 +303,7 @@ a.
 
 die Emissionen weniger als das Anderthalbfache des Wertes betragen, der für
 die vorsorgliche Emissionsbegrenzung gilt, oder die Vorschriften über die
-Abgasverluste nicht eingehalten werden und
+Abgasverluste nicht eingehalten werden; und
 
 b.
 
@@ -433,7 +434,7 @@ Luftreinhalte-Verordnung
 b.
 
 97 Prozent aller Stundenmittelwerte das 1,2-fache des Grenzwertes nicht
-überschreiten und
+überschreiten; und
 
 c.
 
@@ -503,7 +504,7 @@ tät mit den Anforderungen nach Anhang 4 Ziffer 3 nachgewiesen ist.
 
 Konformität mit den Anforderungen nach Anhang 4 Ziffern 32 und 33 nachgewiesen
 ist.
-4 Wer den Baumaschinen für Test- oder Vorführungszwecke betrieben, so kann die
+4 Werden Baumaschinen für Test- oder Vorführungszwecke betrieben, so kann die
 
 Behörde auf Gesuch hin Ausnahmen von den Anforderungen nach Anhang 4 Ziffer 3
 gewähren. Die Ausnahmen werden für höchstens 10 Tage gewährt.16
@@ -657,8 +658,9 @@ Konformitätsbescheinigung,
 den Hersteller oder Importeur unterzeichnet;
 
 c.26 eine Kennzeichnung nach Anhang 4 Ziffer 23.
-1bis Für Geräte nach Anhang 2.1 oder 2.25 der Energieverordnung vom 7. Dezember
-199827 kann der Nachweis der Konformität auch gemäss den Ziffern 4 dieser Anhänge erbracht werden.28
+1bis Für Geräte nach Anhang 1.15 oder 1.16 der Energieeffizienzverordnung vom
+1. November 201727 kann der Nachweis der Konformität auch gemäss den Vorgaben
+in Artikel 5 Absatz 2 und Artikel 7 Absatz 2 dieser Verordnung erbracht werden.28
 2 Der Hersteller oder Importeur muss die Konformitätserklärung nach dem Inver-
 
 kehrbringen der Anlage zehn Jahre lang aufbewahren.
@@ -675,6 +677,7 @@ Maschinen und Geräte mit einem Fremdzündungsmotor mit einer Leistung bis
 26
 27
 28
+
 29
 
 10
@@ -684,9 +687,10 @@ Fassung gemäss Ziff. III 1 der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
 SR 946.51
 Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5163).
-SR 730.01
-Eingefügt durch Ziff. III 1 der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016
-(AS 2016 2479).
+SR 730.02
+Eingefügt durch Ziff. III 1 der V vom 22. Juni 2016 (AS 2016 2479). Fassung gemäss
+Anhang 5 Ziff. 3 der Energieeffizienzverordnung vom 1. Nov. 2017, in Kraft seit
+1. Jan. 2018 (AS 2017 6951).
 Eingefügt durch Ziff. I der V vom 18. Juni 2010, in Kraft seit 15. Juli 2010
 (AS 2010 2965).
 
@@ -1048,7 +1052,7 @@ von Baumaschinen und deren Partikelfiltersysteme, von Feuerungsanlagen sowie
 von Arbeitsgeräten. Es kontrolliert insbesondere:
 a.
 
-ob die Angaben in der Konformitätserklärung zutreffen oder
+ob die Angaben in der Konformitätserklärung zutreffen; oder
 
 b.
 
@@ -1454,7 +1458,7 @@ Emissionsbegrenzung von der Grösse einer Anlage (z. B. Leistung oder Massenstro
 einem engen räumlichen Zusammenhang stehen und deren Emissionen:
 a.
 
-im Wesentlichen die gleichen oder ähnliche Schadstoffe enthalten oder
+im Wesentlichen die gleichen oder ähnliche Schadstoffe enthalten; oder
 
 b.
 
@@ -1473,7 +1477,7 @@ nur, wenn:
 a.
 
 dieser Massenstrom während mehr als fünf Stunden pro Woche erreicht oder
-überschritten wird oder
+überschritten wird; oder
 
 b.
 
@@ -3322,7 +3326,7 @@ wenn:
 a.
 
 Flüssigkeiten gelagert werden, die unter Lagerungsbedingungen Stoffe der
-Klasse 1 nach Anhang 1 Ziffer 7 oder Stoffe nach Anhang 1 Ziffer 8 emittieren können, und
+Klasse 1 nach Anhang 1 Ziffer 7 oder Stoffe nach Anhang 1 Ziffer 8 emittieren können; und
 
 b.
 
@@ -3358,7 +3362,7 @@ Inspektionen und Reinigungsarbeiten;
 
 e.
 
-Anfahr- und Abstellvorgänge sowie
+Anfahr- und Abstellvorgänge; sowie
 
 f.
 
@@ -3613,7 +3617,7 @@ Anhang 5 Ziffer 4 Buchstaben a–c beheizt werden.
 Bezugsgrösse
 
 Die Emissionsgrenzwerte beziehen sich auf einen Sauerstoffgehalt im Abgas von
-5 Prozent (%vol).
+5 Prozent (% vol).
 
 473
 
@@ -4041,19 +4045,19 @@ a.
 
 bei Anlagen zum Verbrennen von flüssigen Abfällen
 
-3 Prozent (%vol)
+3 Prozent (% vol)
 
 b.
 
 bei Anlagen zum Verbrennen von Abfallgasen allein
 oder zusammen mit flüssigen Abfällen
 
-3 Prozent (%vol)
+3 Prozent (% vol)
 
 c.
 
 bei Anlagen zum Verbrennen von festen Abfällen allein
-oder zusammen mit flüssigen Abfällen oder Abfallgasen 11 Prozent (%vol)
+oder zusammen mit flüssigen Abfällen oder Abfallgasen 11 Prozent (% vol)
 SR 814.610
 
 Luftreinhalte-Verordnung
@@ -4156,7 +4160,6 @@ kann die Behörde abweichend von Absatz 1 Buchstabe h einen milderen Emissionsgr
 Überwachung
 
 1 Es sind kontinuierlich zu messen und aufzuzeichnen:
-
 77
 
 Diese Norm kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos
@@ -4378,7 +4381,7 @@ bis 10 MW
 über
 10 MW
 
-%vol
+% vol
 mg/m3
 mg/m3
 
@@ -4437,7 +4440,7 @@ Stationäre Verbrennungsmotoren
 Bezugsgrösse
 
 Die Emissionsgrenzwerte beziehen sich auf einen Sauerstoffgehalt im Abgas von
-5 Prozent (%vol).
+5 Prozent (% vol).
 
 822
 
@@ -4995,23 +4998,20 @@ b. Feuerungen mit Verdampfungsbrennern mit Ventilator
 
 Luftreinhalte-Verordnung
 
-– Stickoxide (NOx), angegeben als Stickstoffdioxid
-a. bei den in Artikel 20 aufgeführten Anlagen
-b. bei Feuerungen mit einer Feuerungswärmeleistung über 350 kW:
-– bei einer Heizmediumtemperatur bis 110° C
-– bei einer Heizmediumtemperatur über 110° C
-– Ammoniak und Ammoniumverbindungen, angegeben als Ammoniak1
-1
-
 814.318.142.1
 
+– Stickoxide (NOx), angegeben als Stickstoffdioxid
+a. bei den in Artikel 20 aufgeführten Anlagen
 120 mg/m3
+b. bei Feuerungen mit einer Feuerungswärmeleistung über 350 kW:
+– bei einer Heizmediumtemperatur bis 110° C
 120 mg/m3
+– bei einer Heizmediumtemperatur über 110° C
 150 mg/m3
+– Ammoniak und Ammoniumverbindungen, angegeben als
 30 mg/m3
-
-Hinweis: Diese Emissionsbegrenzung ist nur für Feuerungsanlagen mit Entstickungseinrichtung von Bedeutung.
-
+Ammoniak1
+1 Hinweis: Diese Emissionsbegrenzung ist nur für Feuerungsanlagen mit Entstickungseinrichtung von Bedeutung.
 2 Die Emissionen von Schwefeloxiden sind durch den Grenzwert für den Schwefel-
 
 gehalt nach Anhang 5 Ziffer 11 begrenzt. Die Emissionsbegrenzungen nach Anhang 1 Ziffer 6 für Schwefeloxide gelten nicht.
@@ -5056,6 +5056,7 @@ Energetische Anforderungen
 
 Abgasverluste von Heiz- und Dampfkesseln dürfen folgende Werte nicht
 überschreiten:
+
 65
 
 814.318.142.1
@@ -5101,7 +5102,7 @@ bis 100 MW
 über
 100 MW
 
-%vol
+% vol
 
 3
 
@@ -5302,7 +5303,7 @@ bis
 Kohle, Kohlebriketts, Koks
 – Bezugsgrösse:
 Die Grenzwerte beziehen
-sich auf einen Sauerstoffge%vol
+sich auf einen Sauerstoffge% vol
 7
 halt im Abgas von
 – Feststoffe insgesamt:
@@ -5477,7 +5478,7 @@ c
 
 150
 
-%vol
+% vol
 mg/m3
 
 mg/m3
@@ -5601,7 +5602,7 @@ Die Grenzwerte beziehen sich auf einen Sauerstoffgehalt im Abgas von
 a. bei den in Artikel 20 Absatz 1 Buchstabe a–d aufgeführten Anlagen
 b. bei Feuerungen mit einer Feuerungswärmeleistung über 350 kW:
 – Stickoxide (NOx), angegeben als Stickstoffdioxid (NO2):
-a. bei den in Artikel 20 Absatz 1 Buchstabe a–d aufgeführten Anlagen
+a. bei den in Artikel 20 Absatz 1 Buchstabe a–d aufgeführten Anlagen:
 – atmosphärische Brenner mit einer Feuerungswärmeleistung
 bis 12 kW
 – übrige Anlagen
@@ -5718,9 +5719,9 @@ Etot ( 21  B2 )
 Etot ( 21  Bn )
 
 Dabei bedeuten:
-Gm
-
 = Mischgrenzwert, bezogen auf einen Sauerstoffgehalt B1
+
+Gm
 
 G1, G2 ... Gn = Emissionsgrenzwert für die verschiedenen Brennstoffe79
 E1, E2 ... En
@@ -5900,6 +5901,11 @@ Zentralheizungsherde für
 feste Brennstoffe
 Kamineinsätze und offene
 Kamine für feste Brennstoffe
+a
+
+82
+
+74
 
 Massgebende
 europäische Norm82
@@ -5962,15 +5968,9 @@ EN 12815
 EN 12815
 EN 13229
 
-a
-
 Bezugssauerstoffgehalt:
-– für Holzfeuerungen 13 %vol;
-– für Kohlefeuerungen 7 %vol.
-82
-
-74
-
+– für Holzfeuerungen 13 % vol;
+– für Kohlefeuerungen 7 % vol.
 Diese Norm kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos
 eingesehen oder gegen Entgelt bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur, www.snv.ch bezogen werden.
 
@@ -6029,10 +6029,7 @@ einhalten.
 
 1/kWh für Feststoffpartikel mit einem Durchmesser ab 23 nm im Abgas nicht übersteigen, ermittelt nach dem anerkannten Stand der Technik, namentlich nach dem
 Programm der UNECE zur Partikelmessung84 und nach den Prüfzyklen der Richtlinie 97/68/EG.
-3 Die Anforderungen nach Absatz 2 gelten als eingehalten, wenn die Baumaschine
 
-mit einem Partikelfiltersystem betrieben wird, das die Anforderungen nach Ziffer 32
-erfüllt.
 83
 84
 
@@ -6046,9 +6043,14 @@ Reduktion von gasförmigen Schadstoffemissionen von Fremdzündungsmotoren zum An
 
 814.318.142.1
 
-32
-
 Schutz des ökologischen Gleichgewichts
+
+3 Die Anforderungen nach Absatz 2 gelten als eingehalten, wenn die Baumaschine
+
+mit einem Partikelfiltersystem betrieben wird, das die Anforderungen nach Ziffer 32
+erfüllt.
+
+32
 
 Anforderungen an Partikelfiltersysteme
 
@@ -6105,24 +6107,14 @@ Kennzeichnung
 
 Partikelfiltersystem gut sichtbar, dauerhaft und deutlich lesbar ein Geräteschild
 anbringen, das folgende Angaben enthält:
-
+a.
 85
 
 86
 
 76
 
-a.
-
 Name des Herstellers oder des Importeurs;
-
-b.
-
-Seriennummer;
-
-c.
-
-Typenbezeichnung;
 Diese Norm kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos
 eingesehen oder gegen Entgelt bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur, www.snv.ch bezogen werden.
 UNECE-Reglement Nr. 132 vom 17. Juni 2014 über einheitliche Vorschriften für die Genehmigung von Nachrüst-Abgasreinigungsanlagen (REC) für schwere Nutzfahrzeuge,
@@ -6132,9 +6124,17 @@ beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos eingesehe
 
 Luftreinhalte-Verordnung
 
-d.
-
 814.318.142.1
+
+b.
+
+Seriennummer;
+
+c.
+
+Typenbezeichnung;
+
+d.
 
 Name der Konformitätsbewertungsstelle, soweit eine Bewertung vorgeschrieben ist.
 
@@ -6697,8 +6697,8 @@ Merkmal
 
 Einheit
 
-– Poly
-zyklische aromatische Kohlenwasserstoffe
+– Polyzyklische aromatische
+Kohlenwasserstoffe
 % (m/m)
 – Schwefelgehalt
 mg/kg
@@ -6786,7 +6786,7 @@ Bestimmung von H0 im Einzelfall
 nung der Kaminhöhe und der Ausbreitung von Abgasen bestimmt, wenn:
 a.
 
-die Werte Q/S oder F ausserhalb von Diagramm 1 liegen oder
+die Werte Q/S oder F ausserhalb von Diagramm 1 liegen; oder
 
 b.
 
@@ -6810,7 +6810,7 @@ Luftreinhalte-Verordnung
 
 Mindesthöhe für ebenes Gebiet ohne Hindernisse
 
-1 Die Kaminhöhe für ebenes, hindernisfreies Gebiet beträgt
+1 Die Kaminhöhe für ebenes, hindernisfreies Gebiet beträgt:
 
 H1 = f  H0
 Der Korrekturfaktor f berücksichtigt die Langzeit-Einwirkungen infolge kanalisierter

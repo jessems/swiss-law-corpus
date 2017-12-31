@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordonnance du 16 décembre 1985 sur la protection de l'air (OPair)"
 short: "OPair"
 lang: "fr"
-version: "2017-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20170401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20170401-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection de l’air
 814.318.142.1
 
 (OPair)
-du 16 décembre 1985 (Etat le 1er avril 2017)
+du 16 décembre 1985 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 12, 13, 16 et 39 de la loi du 7 octobre 1983 sur la protection de
@@ -732,8 +732,9 @@ Protection de l’air. O
 
 814.318.142.1
 
-1bis Pour les appareils visés à l’appendice 2.1 ou 2.25 de l’ordonnance du 7 décembre
-1998 sur l’énergie (OEne)29, la preuve de conformité peut aussi être apportée conformément au ch. 4 de ces appendices.30
+1bis Pour les appareils visés aux annexes 1.15 et 1.16 de l’ordonnance du 1er novembre 2017 sur les exigences relatives à l’efficacité énergétique29, la preuve de
+conformité peut aussi être apportée conformément aux exigences visées aux art. 5, al.
+2, et 7, al. 2, de la présente ordonnance.30
 2 Le fabricant ou l’importateur doivent conserver la déclaration de conformité pen-
 
 dant dix ans après la mise dans le commerce de l’installation.
@@ -770,14 +771,16 @@ nom de l’organisme d’évaluation de conformité.
 
 29
 30
+
 31
 32
 33
 34
 
-RS 730.01
-Introduit par le ch. III 1 de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016
-(RO 2016 2479).
+RS 730.02
+Introduit par le ch. III 1 de l’O du 22 juin 2016 (RO 2016 2479). Nouvelle teneur selon le
+ch. 1 3 de l’annexe 5 de l’O du 1er nov. 2017 sur les exigences relatives à l’efficacité
+énergétique, en vigueur depuis le 1er janv. 2018 (RO 2017 6951).
 Introduite par le ch. I de l’O du 18 juin 2010, en vigueur depuis le 15 juil. 2010
 (RO 2010 2965).
 Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015, en vigueur depuis le 16 nov. 2015
@@ -840,8 +843,7 @@ veiller, par d’autres mesures, qu’il ne reste pas de résidus excessifs de p
 
 12
 
-Abrogé par le ch. I de l’O du 4 juil. 2007, avec effet au 1er sept. 2007
-(RO 2007 3875)
+Abrogé par le ch. I de l’O du 4 juil. 2007, avec effet au 1er sept. 2007 (RO 2007 3875).
 
 Protection de l’air. O
 
@@ -4668,8 +4670,8 @@ au moins, avec des carburants
 – fonctionnement avec des combustibles
 ou des carburants liquides
 650
-– Oxydes d’azote (NOx), exprimés en
 mg/m3
+– Oxydes d’azote (NOx), exprimés en
 dioxyde d’azote (NO2)
 – fonctionnement avec des combustibles
 ou des carburants gazeux au sens de
@@ -5951,8 +5953,8 @@ Gm = G1 
 E1
 E ( 21  B1 )
 E ( 21  B1 )
-+ ... + Gn  n
 + G2  2
++ ... + Gn  n
 Etot
 Etot ( 21  B2 )
 Etot ( 21  Bn )
@@ -6038,11 +6040,11 @@ Type d’installation
 Norme européenne
 déterminante84
 
-Brûleur à air pulsé pour huile
 EN 267
+Brûleur à air pulsé pour huile
 «extra-légère» (art. 20, al. 1, let. a)
-Brûleur automatique à air pulsé
 EN 676
+Brûleur automatique à air pulsé
 pour combustibles gazeux (art.
 20, al. 1, let. a)
 Chaudière équipée de brûleurs à air EN 303 et 304
