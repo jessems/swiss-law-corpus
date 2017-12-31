@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/762"
 title: "Ordonnance du 24 octobre 2007 sur l'intégration des étrangers (OIE)"
 short: "OIE"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/762/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-762-20140101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/762/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-762-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’intégration des étrangers
 142.205
 
 (OIE)
-du 24 octobre 2007 (Etat le 1er janvier 2014)
+du 24 octobre 2007 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 55, al. 3, 58, al. 5 et 87, al. 1, let. a, de la loi fédérale du
@@ -35,19 +35,17 @@ Objet
 La présente ordonnance:
 a.
 
-fixe les principes et les buts de l’intégration des étrangers, ainsi que la
-contribution des étrangers au processus d’intégration;
+fixe les principes et les buts de l’intégration des étrangers, ainsi que la contribution des étrangers au processus d’intégration;
 
 b.
 
-réglemente les tâches de l’Office fédéral des migrations (ODM) en matière
-d’intégration et les tâches et la structure de la Commission fédérale pour les
-questions migratoires (commission);
+réglemente les tâches du Secrétariat d’Etat aux migrations (SEM)3 en matière d’intégration et les tâches et la structure de la Commission fédérale des
+migrations4 (commission);
 
 c.
 
 réglemente la collaboration entre les services fédéraux pour la promotion de
-l’intégration et la collaboration entre l’ODM et les services cantonaux pour
+l’intégration et la collaboration entre le SEM et les services cantonaux pour
 les questions d’intégration;
 
 d.
@@ -63,15 +61,22 @@ Principes et buts
 1 L’intégration vise à établir l’égalité des chances entre Suisses et étrangers dans la
 
 société suisse.
+
 2 L’intégration est une tâche pluridisciplinaire que les autorités au plan fédéral,
 
 cantonal ou communal se doivent de prendre en compte avec le soutien des organisations non-étatiques, partenaires sociaux et organisations d’étrangers compris.
-
 RO 2007 5551
 1
 RS 142.20
 2
 RS 142.31
+3
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dans tout le texte.
+4
+La désignation de l’unité administrative a été adaptée au 1er janv. 2016 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 
 1
 
@@ -91,7 +96,7 @@ Prise en considération de l’intégration lors de décisions
 Dans l’exercice de leur pouvoir d’appréciation, les autorités tiennent compte du
 degré d’intégration de l’étranger, en particulier lorsqu’il s’agit d’octroyer une autorisation d’établissement anticipée au sens de l’art. 62 de l’ordonnance du 24 octobre
 2007 relative à l’admission, au séjour et à l’exercice d’une activité lucrative
-(OASA)3. Pour les familles, il y a lieu de prendre en considération le degré d’intégration des membres de la famille.
+(OASA)5. Pour les familles, il y a lieu de prendre en considération le degré d’intégration des membres de la famille.
 
 Chapitre 2
 
@@ -129,13 +134,12 @@ Convention d’intégration
 sation de séjour de courte durée, les autorités compétentes sont habilitées à conclure
 des conventions d’intégration avec les intéressés.
 2 La convention d’intégration fixe, après examen du cas particulier, les objectifs, les
-
 mesures convenues ainsi que les conséquences possibles de leur inobservation.
 3 La convention d’intégration a notamment pour but l’acquisition de la langue natio-
 
 nale parlée sur le lieu de domicile et l’acquisition de connaissances sur:
 
-3
+5
 
 2
 
@@ -166,14 +170,16 @@ Participation obligatoire à des mesures d’intégration
 
 sociale peuvent être contraints à participer à des mesures d’intégration, tels que des
 cycles de formation ou des programmes d’occupation.
+
 2 Si, sans motif valable, ils ne s’acquittent pas de cette obligation, les prestations de
 
 l’aide sociale peuvent être réduites conformément au droit cantonal ou à l’art. 83,
 al. 1, let. d, LAsi.
+
 3 Le succès obtenu lors de la participation à un cycle de formation ou un programme
+
 d’occupation est pris en compte lors de l’examen d’une demande relative à l’octroi
 d’une autorisation de séjour en vertu de l’art. 84, al. 5, LEtr.
-
 Art. 7
 
 Activités d’encadrement ou d’enseignement
@@ -203,24 +209,26 @@ la demande, l’autorisation peut être accordée à titre exceptionnel pour aut
 l’intéressé s’engage, par une convention d’intégration au sens de l’art. 5, à remplir
 ces conditions avant la prolongation de son autorisation.
 3 L’autorisation est refusée ou n’est pas prolongée s’il existe un motif de révocation
-
-au sens de l’art. 62 LEtr en relation avec l’art. 80 OASA4.
+au sens de l’art. 62 LEtr en relation avec l’art. 80 OASA6.
 
 Chapitre 3
-Art. 8
 
 Tâches de la Confédération et des cantons
+
+Art. 8
+
 Coordination et échange d’informations
 (art. 57, al. 1 et 2, LEtr)
 
-1 L’ODM coordonne les mesures prises par la Confédération en matière d’intégra-
+1 Le SEM coordonne les mesures prises par la Confédération en matière d’intégra-
 
-tion. Les organes fédéraux compétents associent l’ODM à la planification de mesures relatives à l’intégration.
-2 L’ODM et les cantons associent les communes de manière appropriée à l’échange
+tion. Les organes fédéraux compétents associent le SEM à la planification de mesures relatives à l’intégration.
+
+2 Le SEM et les cantons associent les communes de manière appropriée à l’échange
 
 d’informations et d’expériences.
 
-4
+6
 
 RS 142.201
 
@@ -231,20 +239,21 @@ Art. 9
 
 Migration
 
-Service cantonal chargé des contacts avec l’ODM pour les questions
+Service cantonal chargé des contacts avec le SEM pour les questions
 d’intégration et coordination au sein des cantons
 (art. 57, al. 3, LEtr)
 
-1 L’ODM et les services cantonaux chargés des contacts avec l’ODM pour les ques-
+1 Le SEM et les services cantonaux chargés des contacts avec le SEM pour les
 
-tions d’intégration s’assistent mutuellement dans l’accomplissement de leurs tâches.
-Ils procèdent régulièrement à des échanges de vues et d’expérience.
-2 Les services cantonaux chargés des contacts avec l’ODM pour les questions
-d’intégration renseignent l’ODM sur:
+questions d’intégration s’assistent mutuellement dans l’accomplissement de leurs
+tâches. Ils procèdent régulièrement à des échanges de vues et d’expérience.
+2 Les
 
+services cantonaux chargés des contacts avec le SEM pour les questions
+d’intégration renseignent le SEM sur:
 a.
 
-l’utilisation des contributions financières octroyées par l’ODM ainsi que les
+l’utilisation des contributions financières octroyées par le SEM ainsi que les
 mesures adoptées et leur efficacité;
 
 b.
@@ -269,12 +278,15 @@ Informations
 étrangers sur l’ordre juridique et les conséquences de son inobservation, les normes
 et les règles de base à respecter en vue d’accéder à l’égalité des chances s’agissant
 de la participation à la vie sociale, économique et culturelle, ainsi que sur l’importance des connaissances linguistiques, de la formation et du travail.
+
 2 Ils informent la population de la politique migratoire, de la situation particulière
 
 des étrangers et des objectifs visés par les mesures d’intégration.
+
 3 Les autorités compétentes signalent aux étrangers les offres d’encouragement de
 
 l’intégration, notamment l’orientation professionnelle et de carrière.
+
 4 Les étrangers tenus de suivre un cours de langue ou d’intégration en vertu d’une
 
 convention d’intégration sont informés par les autorités compétentes des offres de
@@ -289,19 +301,19 @@ Intégration des étrangers. O
 Chapitre 4
 Contributions financières en faveur de la promotion de l’intégration
 Section 1
-Dispositions générales5
-Art. 116
+Dispositions générales7
+Art. 118
 
 Octroi de contributions
 
-L’ODM verse des contributions financières selon l’art. 55, al. 2 et 3, LEtr, dans la
+Le SEM verse des contributions financières selon l’art. 55, al. 2 et 3, LEtr, dans la
 limite des crédits accordés. Le montant des contributions est fixé conformément aux
 art. 17b et 18.
-Art. 127
+Art. 129
 Art. 13
 
 Domaines
-(art. 55, al. 3 et 5, LEtr)8
+(art. 55, al. 3 et 5, LEtr)10
 
 1 Des contributions financières peuvent être accordées en particulier pour:
 
@@ -328,22 +340,22 @@ entre les services responsables des questions d’intégration et des tiers.
 2 Le Département fédéral de justice et police (DFJP) peut désigner des domaines
 
 supplémentaires.
-Art. 149
+Art. 1411
 Art. 15
 
 Dépôt et examen des demandes
 
 1 Les demandes de contributions financières (art. 11) doivent être déposées, en règle
 
-générale, à l’ODM.
-2 et 3 …10
-4 L’ODM édicte des directives sur la procédure de demande.
-5
-6
+générale, au SEM.
+2 et 3 …12
+4 Le SEM édicte des directives sur la procédure de demande.
 7
 8
 9
 10
+11
+12
 
 Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 5351).
@@ -361,15 +373,15 @@ Abrogés par le ch. I de l’O du 13 déc. 2013, avec effet au 1er janv. 2014 (R
 
 Migration
 
-Art. 1611
+Art. 1613
 Art. 17
 
 Décision et modalités de versement
 
-Dans les limites des crédits autorisés, l’ODM décide de l’octroi de contributions
+Dans les limites des crédits autorisés, le SEM décide de l’octroi de contributions
 financières; il édicte des directives sur les modalités de versement.
 
-Section 1a12 Programmes d’intégration cantonaux
+Section 1a14 Programmes d’intégration cantonaux
 Art. 17a
 
 Programmes d’intégration cantonaux
@@ -379,11 +391,13 @@ Programmes d’intégration cantonaux
 
 d’encouragement de l’intégration sont mis en œuvre au moyen de programmes
 d’intégration cantonaux.
-2 L’ODM octroie les contributions financières destinées à la mise en œuvre des
+
+2 Le SEM octroie les contributions financières destinées à la mise en œuvre des
 
 programmes d’intégration cantonaux sur la base d’une convention-programme au
-sens de l’art. 20a de la loi du 5 octobre 1990 sur les subventions13. A titre exceptionnel, les contributions financières peuvent aussi être prévues dans une convention
+sens de l’art. 20a de la loi du 5 octobre 1990 sur les subventions15. A titre exceptionnel, les contributions financières peuvent aussi être prévues dans une convention
 de prestations ou octroyées par voie de décision.
+
 3 La convention-programme établit notamment les objectifs stratégiques du pro-
 
 gramme, la contribution fournie par la Confédération, ainsi que des indicateurs
@@ -392,10 +406,12 @@ tard après quatre ans.
 4 Les communes doivent être associées à l’élaboration des programmes d’intégration
 
 cantonaux dans une juste mesure.
+
 5 Les cantons statuent, dans le cadre de leurs programmes d’intégration, sur l’octroi
 
 de contributions financières à des projets individuels.
-6 L’ODM collabore étroitement avec les cantons lors de la mise en œuvre des pro-
+
+6 Le SEM collabore étroitement avec les cantons lors de la mise en œuvre des pro-
 
 grammes.
 Art. 17b
@@ -409,13 +425,12 @@ financières en faveur des programmes d’intégration cantonaux visées à l’
 al. 3, LEtr.
 
 2 Les dépenses des cantons pour financer les programmes d’intégration cantonaux
-
 selon l’art. 55, al. 3, LEtr correspondent au moins au montant de la contribution
 fédérale.
 
-11
-12
 13
+14
+15
 
 6
 
@@ -439,48 +454,50 @@ Dépenses donnant droit à une contribution
 
 contributions financières aux programmes d’intégration cantonaux sont
 octroyées en faveur de mesures d’encouragement spécifique de l'intégration réalisées dans les cantons en dehors de l’offre relevant des structures ordinaires.
-
 2 A titre exceptionnel, des contributions en faveur de mesures liées à l’offre relevant
 
 des structures ordinaires peuvent aussi être octroyées dans le cadre des programmes
 d’intégration cantonaux, notamment comme financement initial.
 3 Ne sont pas prises en compte les tâches administratives d’ordre général, notam-
 
-ment les tâches de coordination des services cantonaux chargés des contacts avec
-l’ODM pour les questions d’intégration visés à l’art. 9.
+ment les tâches de coordination des services cantonaux chargés des contacts avec le
+SEM pour les questions d’intégration visés à l’art. 9.
 Art. 17d
 
 Compte rendu et contrôle
 
-1 Les cantons rendent compte chaque année à l’ODM de l’utilisation des contribu-
+1 Les cantons rendent compte chaque année au SEM de l’utilisation des contribu-
 
 tions financières.
+
 2 Le compte rendu porte notamment sur les progrès dans la réalisation des objectifs
 
 stratégiques du programme d’intégration cantonal, établis sur la base des indicateurs
 convenus ou des prestations fournies.
+
 3 La surveillance financière est régie par les dispositions de la loi du 5 octobre 1990
+sur les subventions16.
 
-sur les subventions14.
-
-Section 1b15 Programmes et projets d’importance nationale
+Section 1b17 Programmes et projets d’importance nationale
 Art. 17e
 
 Programmes et projets
 
-1 L’ODM verse des contributions financières pour des programmes, des projets ou
+1 Le SEM verse des contributions financières pour des programmes, des projets ou
 
 des études scientifiques d’importance nationale.
-2 L’ODM peut confier à des tiers l’exécution et la coordination des activités liées
+
+2 Le SEM peut confier à des tiers l’exécution et la coordination des activités liées
 
 aux projets visés à l’al. 1.
-3 La commission peut, sur la base d’une convention conclue avec l’ODM, exécuter
+
+3 La commission peut, sur la base d’une convention conclue avec le SEM, exécuter
 
 ou coordonner des programmes, des projets ou des études scientifiques d’importance
 nationale.
 
-14
-15
+16
+17
 
 RS 616.1
 Introduite par le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er janv. 2014
@@ -492,7 +509,7 @@ Introduite par le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er janv
 
 Migration
 
-Section 216
+Section 218
 Subventions pour l’intégration des personnes admises à titre provisoire,
 des réfugiés reconnus et des personnes à protéger titulaires
 d’une autorisation de séjour
@@ -504,27 +521,22 @@ Forfait d’intégration
 1 La Confédération verse aux cantons un forfait d’intégration unique de 6000 francs
 
 par personne admise à titre provisoire, réfugié reconnu et personne à protéger titulaire d’une autorisation de séjour. Ce forfait, qui doit être affecté à des fins spécifiques et répondre aux besoins, sert notamment à encourager l’intégration professionnelle et l’acquisition d’une langue nationale.
-2 Le forfait prévu à l’al. 1 se calcule sur la base de l’indice suisse des prix à la
 
-consommation au 31 octobre 2007. A la fin de chaque année, l’ODM adapte, pour
+2 Le forfait prévu à l’al. 1 se calcule sur la base de l’indice suisse des prix à la consommation au 31 octobre 2007. A la fin de chaque année, le SEM adapte, pour
 l’année civile suivante, le forfait à cet indice.
-3 L’ODM
+3 Le
 
-peut verser le forfait prévu à l’al. 1 sur la base d’une conventionprogramme en faveur des programmes d'intégration cantonaux. Est déterminante
-pour fixer la contribution annuelle la moyenne du nombre de personnes visées à
-l’al. 1 qui ont été attribuées au canton durant la période précédente. Le montant
-calculé est augmenté d’un supplément de 10 %.
+SEM peut verser le forfait prévu à l’al. 1 sur la base d’une conventionprogramme en faveur des programmes d’intégration cantonaux. La Confédération
+verse le forfait aux cantons deux fois par année sur la base du nombre de décisions
+effectives concernant les personnes visées à l’al. 1; les chiffres de la banque de
+données sur le financement de l’asile (Finasi) au 1er juin et au 1er décembre sont
+déterminants.19
+4 …20
+5 Si aucun programme d’intégration cantonal n’a été convenu, le SEM verse le
 
-4 Au terme de la période du programme, l’ODM exige des cantons le rembourse-
-
-ment des fonds non utilisés.
-5 Si
-
-aucun programme d’intégration cantonal n’a été convenu, l’ODM verse le
-forfait prévu à l’al. 1 au service cantonal chargé des contacts avec l’ODM pour les
+forfait prévu à l’al. 1 au service cantonal chargé des contacts avec le SEM pour les
 questions d’intégration (art. 9). Celui-ci veille à ce que les mesures de promotion
 soient coordonnées avec les projets et les programmes visés aux art. 17a et 17e.
-
 6 Les cantons peuvent également utiliser le forfait d’intégration pour financer des
 
 mesures d’intégration en faveur de personnes admises à titre provisoire, de réfugiés
@@ -532,27 +544,62 @@ reconnus et de personnes à protéger titulaires d’une autorisation de séjour
 ces mesures sont mises en œuvre dans les structures ordinaires de l’aide sociale
 cantonale et qu’elles sont considérées comme des prestations d’assistance au sens de
 l’art. 3 de la loi fédérale du 24 juin 1977 sur la compétence en matière d’assistance
-des personnes dans le besoin17.
-Art. 19
-Abrogé
+des personnes dans le besoin21.
 
-16
-17
+18
+19
+20
+21
 
 8
 
 Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 5351).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6543).
+Abrogé par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6543).
 RS 851.1
 
 Intégration des étrangers. O
 
-Chapitre 5
-Art. 20
+Art. 1922
 
 142.205
 
+Remboursement des contributions financières de la Confédération
+
+1 La Confédération demande le remboursement des contributions visées à l’art. 55,
+
+al. 2 et 3, LEtr lorsque les conditions suivantes sont réunies:
+a.
+
+le canton n’a pas mis en œuvre les objectifs de prestations et d’efficacité
+convenus ou ne les a mis en œuvre que de manière insuffisante;
+
+b.
+
+il est impossible de remédier à ce manquement;
+
+c.
+
+le canton n’apporte pas la preuve qu’il n’a commis aucune faute.
+
+2 Si le canton ne remplit toujours pas les objectifs en matière de prestations et
+
+d’efficacité dans le délai supplémentaire convenu et qu’il n’est pas en mesure de
+prouver qu’il n’a commis aucune faute, il rembourse à la Confédération les contributions visées à l’art. 55, al. 2 et 3, LEtr.
+3 Si le canton a atteint les objectifs convenus et que les contributions ne sont pas
+
+épuisées, il en utilise le solde conformément à l’affectation prévue dans un délai de
+deux ans à compter de la fin du programme d’intégration cantonal. À l’expiration de
+ce délai, il rembourse à la Confédération le solde restant.
+
+Chapitre 5
+
 Commission
+
+Art. 20
+
 Champ d’activité
 (art. 58, al. 2, LEtr)
 
@@ -579,7 +626,17 @@ Art. 23
 Médiation
 
 La commission peut servir de médiateur entre les organisations s’occupant de l’intégration des étrangers et les autorités fédérales.
+22
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6543).
+
+9
+
+142.205
 Art. 24
+
+Migration
 
 Rapport d’activités
 
@@ -598,20 +655,15 @@ Structure
 
 fédéral, où une représentation adéquate des étrangers est prise en considération.
 2 La présidence est constituée d’un président ainsi que de deux vice-présidents.
-3 La commission est administrativement rattachée à l’ODM.
+3 La commission est administrativement rattachée au SEM.
 4 Elle détermine son mode d’organisation.
 
-9
-
-142.205
 Art. 27
 
-Migration
-
-Relations avec l’ODM
+Relations avec le SEM
 (art. 58, al. 4, LEtr)
 
-1 L’ODM participe aux séances de la commission avec une voix consultative.
+1 Le SEM participe aux séances de la commission avec une voix consultative.
 2 Il met un secrétariat indépendant à la disposition de la commission.
 
 Chapitre 6
@@ -622,12 +674,12 @@ Art. 28
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 13 septembre 2000 sur l’intégration des étrangers18 est abrogée.
+L’ordonnance du 13 septembre 2000 sur l’intégration des étrangers23 est abrogée.
 Art. 29
 
 Disposition transitoire
 
-L’ODM peut, en 2008, octroyer des contributions financières en vertu de l’art. 55
+Le SEM peut, en 2008, octroyer des contributions financières en vertu de l’art. 55
 LEtr, dans les limites des crédits accordés, en vue d’assurer la réussite des projets
 individuels déjà subventionnés.
 Art. 30
@@ -636,7 +688,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-18
+23
 
 10
 
