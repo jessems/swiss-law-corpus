@@ -3,453 +3,184 @@ jurisdiction: "GR"
 number: "502.100"
 title: "Verordnung über die Amtsärzte und Amtsärztinnen"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/45578/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/263961/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8501"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-502.100
+Ordinanza concernente i medici delegati \*
 
-Ordinanza concernente i medici delegati *
-del 21 dicembre 2010 (stato 1 gennaio 2016)
+del 21 dicembre 2010 (stato 1 gennaio 2018)
 
 emanata dal Governo il 21 dicembre 2010
-visto l'art. 9 cpv. 3 della legge sull'igiene pubblica del Cantone dei Grigioni (Legge
-sull'igiene pubblica) del 2 dicembre 19841)
-Art. 1
-Campo d'applicazione
-1
-A complemento dell'ordinanza per i collaboratori a titolo accessorio del Cantone
-dei Grigioni2), la presente ordinanza disciplina la nomina dei medici delegati, dei
-loro supplenti, nonché i loro compiti e l'indennizzo della loro attività. *
-Art. 2
-Procedura di nomina
-1
-Il Dipartimento nomina per ogni regione del Cantone e per un periodo di carica di
-quattro anni un medico delegato a titolo accessorio e il suo supplente. *
-2
-I medici dirigenti di medicina legale dell'Ospedale cantonale dei Grigioni sono
-d'ufficio supplenti straordinari del medico delegato della regione Plessur. *
-Art. 3
-Condizioni di nomina
-1
-Possono essere nominati medici delegati o loro supplenti i medici che: *
-a)
-sono in possesso di un diploma federale o di un diploma riconosciuto dalla
-Confederazione;
-b)
-sono in possesso dell'autorizzazione all'esercizio della professione nel Cantone e che
-c) * hanno il loro studio di norma all'interno della regione.
-Art. 4
-Sospensione temporanea dalla carica
-1
-Per motivi gravi, il Dipartimento può sospendere temporaneamente dalla carica
-medici delegati e loro supplenti. *
 
-1)
-2)
+visto l'art. 9 cpv. 3 della legge sull'igiene pubblica del Cantone dei Grigioni (Legge sull'igiene pubblica) del 2 dicembre 1984[^1]
 
-CSC 500.000
-CSC 170.420
+###### Art. 1 Campo d'applicazione
 
-* Tabelle con le modifiche in fondo all'atto normativo
+<sup>1</sup> A complemento dell'ordinanza per i collaboratori a titolo accessorio del Cantone dei Grigioni[^2], la presente ordinanza disciplina la nomina dei medici delegati, dei loro supplenti, nonché i loro compiti e l'indennizzo della loro attività. \*
 
-1
+###### Art. 2 Procedura di nomina
 
-502.100
-Art. 5
-Suddivisione territoriale
-1
-Il medico delegato e il suo supplente devono concordare tra loro l'adempimento dei
-compiti. *
-Art. 6
-Supplenza
-1
-Il medico delegato e il suo supplente devono informarsi a vicenda in merito alle assenze. *
-2
-Le assenze superiori a una settimana vanno annunciate alla Centrale per chiamate
-d'emergenza e di pronto intervento della Polizia cantonale, le assenze superiori a 90
-giorni vanno inoltre annunciate all'Ufficio.
-3
-Qualora sia il medico delegato, sia il suo supplente siano impediti nell'esercizio
-dell'attività di medico delegato, devono comunicarlo al medico delegato della regio ne limitrofa e, in caso di impedimento anche di quest'ultimo, al suo supplente, nonché alla Centrale per chiamate d'emergenza e di pronto intervento della Polizia cantonale. *
-4
-Se un medico delegato o un supplente sono impediti per oltre un anno, il rapporto
-d'ufficio va sciolto. *
-Art. 7
+<sup>1</sup> Il Dipartimento nomina per ogni regione del Cantone e per un periodo di carica di quattro anni un medico delegato a titolo accessorio e il suo supplente. \*
 
-Compiti
-1. Funzione di polizia sanitaria
-1
-I medici delegati e i loro supplenti sono gli organi di vigilanza ed esecutivi di polizia sanitaria dell'Ufficio e adempiono i compiti di medico delegato loro delegati da
-leggi, ordinanze o istruzioni dell'Ufficio e del medico cantonale. *
-2
-Essi sostengono il medico cantonale nell'attuazione delle direttive secondo la legislazione sulle epidemie.
-3
-Essi notificano senza indugio all'Ufficio le infrazioni a prescrizioni di polizia sanitaria.
-Art. 8
-2. Funzioni di medico legale
-1
-Le funzioni di medico legale dei medici delegati e dei loro supplenti si conformano
-al Codice di diritto processuale penale svizzero. *
-2
-I medici delegati e i loro supplenti sono tenuti ad acquisire le conoscenze necessarie per l'adempimento delle loro funzioni di medico legale e a seguire una formazione continua e perfezionamenti professionali adeguati. *
-Art. 9
-3. Vigilanza
-1
-Ai medici delegati e ai loro supplenti compete la vigilanza sulle persone che esercitano una professione sanitaria nella loro regione. *
+<sup>2</sup> I medici dirigenti di medicina legale dell'Ospedale cantonale dei Grigioni sono d'ufficio supplenti straordinari del medico delegato della regione Plessur. \*
 
-2
+###### Art. 3 Condizioni di nomina
 
-502.100
-Art. 10
-Conferenza dei medici delegati, formazione continua *
-1
-Su invito dell'Ufficio dell'igiene pubblica, si tengono periodicamente delle conferenze dei medici delegati che si occupano di temi inerenti al campo di attività dei
-medici delegati e che mirano alla formazione continua dei medici delegati e dei loro
-supplenti. *
-2
-L'Ufficio dell'igiene pubblica rende possibile ai medici delegati e ai loro supplenti
-la frequenza di adeguate manifestazioni di formazione continua. Esso si assume
-un'adeguata parte dei costi. *
-Art. 11
-Atti d'ufficio
-1
-Il medico delegato e il suo supplente devono conservare gli atti d'ufficio per dieci
-anni. *
-2
-In caso di cambiamento del titolare della carica, gli atti vanno consegnati al succes sore.
-Art. 12
-Rapporto annuale
-1
-Il medico delegato presenta annualmente rapporto al medico cantonale in merito
-alla propria attività e alle proprie constatazioni. *
-Art. 13
+<sup>1</sup> Possono essere nominati medici delegati o loro supplenti i medici che: \*
 
-Indennità per i medici delegati
-1. Indennità di condotta *
-1
-I medici delegati e i loro supplenti percepiscono annualmente dal Cantone
-un'indennità di condotta. I medici dirigenti di medicina legale dell'Ospedale cantonale dei Grigioni non ricevono alcuna indennità di condotta. *
-2
-L'ammontare dell'indennità di condotta annua viene fissato dal Governo nell'appendice all'ordinanza per i collaboratori a titolo accessorio del Cantone dei Grigioni.
-3
-Nell'indennità di condotta sono comprese le notifiche all'Ufficio risultanti dall'atti vità di vigilanza e l'indennizzo per la stesura del rapporto annuale.
-Art. 14
-2. Tariffe
-1
-L'indennità ammonta a:
-a)
-per il rilascio di una carta di passo per cadaveri: 30 franchi
-b)
-per la visita di controllo concernente l'idoneità alla guida di conducenti di veicoli: 120 franchi
-2
-Per gli altri compiti del medico delegato, l'indennità risulta dalle rubriche vigenti
-del TARMED e dall'applicazione del valore del punto tariffario SUVA. *
-3
-L'indennità va versata dal committente.
+- a) sono in possesso di un diploma federale o di un diploma riconosciuto dalla Confederazione;
+- b) sono in possesso dell'autorizzazione all'esercizio della professione nel Cantone e che
+- c) \* hanno il loro studio di norma all'interno della regione.
 
-3
+###### Art. 4 Sospensione temporanea dalla carica
 
-502.100
-Art. 15
-3. Indennità per conferenze
-1
-In caso di partecipazione a conferenze o a incontri di formazione continua su invito
-o con il consenso dell'Ufficio dell'igiene pubblica, ai medici delegati e ai loro sup plenti viene versata l'indennità per conferenze stabilita dal Governo nell'appendice
-all'ordinanza per i collaboratori a titolo accessorio del Cantone dei Grigioni. *
-Art. 16
-Entrata in vigore, abrogazione del diritto previgente
-1
-La presente ordinanza entra in vigore il 1° gennaio 2011.
-2
-A questa data sono abrogati il Regolamento di servizio per i medici distrettuali del
-10 dicembre 19901) e l'ordinanza sulle indennità dei medici distrettuali per l'esercizio
-di funzioni ufficiali del 12 gennaio 19762).
+<sup>1</sup> Per motivi gravi, il Dipartimento può sospendere temporaneamente dalla carica medici delegati e loro supplenti. \*
 
-1)
-2)
+###### Art. 5 Suddivisione territoriale
 
-4
+<sup>1</sup> Il medico delegato e il suo supplente devono concordare tra loro l'adempimento dei compiti. \*
 
-AGS 1990, 2415
-AGS 1976, 11
+###### Art. 6 Supplenza
 
-502.100
+<sup>1</sup> Il medico delegato e il suo supplente devono informarsi a vicenda in merito alle assenze. \*
+
+<sup>2</sup> Le assenze superiori a una settimana vanno annunciate alla Centrale per chiamate d'emergenza e di pronto intervento della Polizia cantonale, le assenze superiori a 90 giorni lavorativi vanno inoltre annunciate all'Ufficio.
+
+<sup>3</sup> Qualora sia il medico delegato, sia il suo supplente siano impediti nell'esercizio dell'attività di medico delegato, devono comunicarlo al medico delegato della regione limitrofa e, in caso di impedimento anche di quest'ultimo, al suo supplente, nonché alla Centrale per chiamate d'emergenza e di pronto intervento della Polizia cantonale. \*
+
+<sup>4</sup> Se un medico delegato o un supplente sono impediti per oltre un anno, il rapporto d'ufficio va sciolto. \*
+
+###### Art. 7 Compiti 1. Funzione di polizia sanitaria
+
+<sup>1</sup> I medici delegati e i loro supplenti sono gli organi di vigilanza ed esecutivi di polizia sanitaria dell'Ufficio e adempiono i compiti di medico delegato loro delegati da leggi, ordinanze o istruzioni dell'Ufficio e del medico cantonale. \*
+
+<sup>2</sup> Essi sostengono il medico cantonale nell'attuazione delle direttive secondo la legislazione sulle epidemie.
+
+<sup>3</sup> Essi notificano senza indugio all'Ufficio le infrazioni a prescrizioni di polizia sanitaria.
+
+<sup>4</sup> Essi rilasciano le carte di passo per cadaveri. \*
+
+###### Art. 8 2. Funzioni di medico legale
+
+<sup>1</sup> Le funzioni di medico legale dei medici delegati e dei loro supplenti si conformano al Codice di diritto processuale penale svizzero. \*
+
+<sup>2</sup> I medici delegati e i loro supplenti sono tenuti ad acquisire le conoscenze necessarie per l'adempimento delle loro funzioni di medico legale e a seguire una formazione continua e perfezionamenti professionali adeguati. \*
+
+###### Art. 9 3. Vigilanza
+
+<sup>1</sup> Ai medici delegati e ai loro supplenti compete la vigilanza sulle persone che esercitano una professione sanitaria nella loro regione. \*
+
+###### Art. 10 Conferenza dei medici delegati, formazione continua \*
+
+<sup>1</sup> Su invito dell'Ufficio della sanità, si tengono periodicamente delle conferenze dei medici delegati che si occupano di temi inerenti al campo di attività dei medici delegati e che mirano alla formazione continua dei medici delegati e dei loro supplenti. \*
+
+<sup>2</sup> L'Ufficio della sanità rende possibile ai medici delegati e ai loro supplenti la frequenza di adeguate manifestazioni di formazione continua. Esso si assume un'adeguata parte dei costi. \*
+
+###### Art. 11 Atti d'ufficio
+
+<sup>1</sup> Il medico delegato e il suo supplente devono conservare gli atti d'ufficio per dieci anni. \*
+
+<sup>2</sup> In caso di cambiamento del titolare della carica, gli atti vanno consegnati al successore.
+
+###### Art. 12 Rapporto annuale
+
+<sup>1</sup> Il medico delegato presenta annualmente rapporto al medico cantonale in merito alla propria attività e alle proprie constatazioni. \*
+
+###### Art. 13 Indennità per i medici delegati 1. Indennità di condotta \*
+
+<sup>1</sup> I medici delegati e i loro supplenti percepiscono annualmente dal Cantone un'indennità di condotta. I medici dirigenti di medicina legale dell'Ospedale cantonale dei Grigioni non ricevono alcuna indennità di condotta. \*
+
+<sup>2</sup> L'ammontare dell'indennità di condotta annua viene fissato dal Governo nell'appendice all'ordinanza per i collaboratori a titolo accessorio del Cantone dei Grigioni.
+
+<sup>3</sup> Nell'indennità di condotta sono comprese le notifiche all'Ufficio risultanti dall'attività di vigilanza e l'indennizzo per la stesura del rapporto annuale.
+
+###### Art. 14 2. Tariffe
+
+<sup>1</sup> L'indennità ammonta a:
+
+- a) per il rilascio di una carta di passo per cadaveri: 30 franchi
+- b) per la visita di controllo concernente l'idoneità alla guida di conducenti di veicoli: 120 franchi
+
+<sup>2</sup> Per gli altri compiti del medico delegato, l'indennità risulta dalle rubriche vigenti del TARMED e dall'applicazione del valore del punto tariffario SUVA. \*
+
+<sup>3</sup> L'indennità va versata dal committente.
+
+###### Art. 15 3. Indennità per conferenze
+
+<sup>1</sup> In caso di partecipazione a conferenze o a incontri di formazione continua su invito o con il consenso dell'Ufficio della sanità, ai medici delegati e ai loro supplenti viene versata l'indennità per conferenze stabilita dal Governo nell'appendice all'ordinanza per i collaboratori a titolo accessorio del Cantone dei Grigioni. \*
+
+###### Art. 16 Entrata in vigore, abrogazione del diritto previgente
+
+<sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 2011.
+
+<sup>2</sup> A questa data sono abrogati il Regolamento di servizio per i medici distrettuali del 10 dicembre 1990[^3] e l'ordinanza sulle indennità dei medici distrettuali per l'esercizio di funzioni ufficiali del 12 gennaio 1976[^4].
 
 Tabella modifiche - Secondo decisione
-Decisione
-21.12.2010
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
 
-Entrata in vigore
-01.01.2011
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-
-Elemento
-atto normativo
-titolo dell'atto normativo
-Art. 1 cpv. 1
-Art. 2 cpv. 1
-Art. 2 cpv. 2
-Art. 3 cpv. 1
-Art. 3 cpv. 1, c)
-Art. 4 cpv. 1
-Art. 5 cpv. 1
-Art. 6 cpv. 1
-Art. 6 cpv. 3
-Art. 6 cpv. 4
-Art. 7 cpv. 1
-Art. 8 cpv. 1
-Art. 8 cpv. 2
-Art. 9 cpv. 1
-Art. 10
-Art. 10 cpv. 1
-Art. 10 cpv. 2
-Art. 11 cpv. 1
-Art. 12 cpv. 1
-Art. 13
-Art. 13 cpv. 1
-Art. 14 cpv. 2
-Art. 15 cpv. 1
-
-Cambiamento
-prima versione
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica titolo
-modifica
-modifica
-modifica
-modifica
-modifica titolo
-modifica
-modifica
-modifica
-
-Rimando AGS
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-
-5
-
-502.100
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 21.12.2010 | 01.01.2011 | atto normativo | prima versione | - |
+| 23.06.2015 | 01.01.2016 | titolo dell'atto normativo | modifica | 2015-019 |
+| 23.06.2015 | 01.01.2016 | Art. 1 cpv. 1 | modifica | 2015-019 |
+| 23.06.2015 | 01.01.2016 | Art. 2 cpv. 1 | modifica | 2015-019 |
+| 23.06.2015 | 01.01.2016 | Art. 2 cpv. 2 | modifica | 2015-019 |
+| 23.06.2015 | 01.01.2016 | Art. 3 cpv. 1 | modifica | 2015-019 |
+| 23.06.2015 | 01.01.2016 | Art. 3 cpv. 1, c) | modifica | 2015-019 |
+| 23.06.2015 | 01.01.2016 | Art. 4 cpv. 1 | modifica | 2015-019 |
+| 23.06.2015 | 01.01.2016 | Art. 5 cpv. 1 | modifica | 2015-019 |
+| 23.06.2015 | 01.01.2016 | Art. 6 cpv. 1 | modifica | 2015-019 |
+| 23.06.2015 | 01.01.2016 | Art. 6 cpv. 3 | modifica | 2015-019 |
+| 23.06.2015 | 01.01.2016 | Art. 6 cpv. 4 | modifica | 2015-019 |
+| 23.06.2015 | 01.01.2016 | Art. 7 cpv. 1 | modifica | 2015-019 |
+| 23.06.2015 | 01.01.2016 | Art. 8 cpv. 1 | modifica | 2015-019 |
+| 23.06.2015 | 01.01.2016 | Art. 8 cpv. 2 | modifica | 2015-019 |
+| 23.06.2015 | 01.01.2016 | Art. 9 cpv. 1 | modifica | 2015-019 |
+| 23.06.2015 | 01.01.2016 | Art. 10 | modifica titolo | 2015-019 |
+| 23.06.2015 | 01.01.2016 | Art. 10 cpv. 1 | modifica | 2015-019 |
+| 23.06.2015 | 01.01.2016 | Art. 10 cpv. 2 | modifica | 2015-019 |
+| 23.06.2015 | 01.01.2016 | Art. 11 cpv. 1 | modifica | 2015-019 |
+| 23.06.2015 | 01.01.2016 | Art. 12 cpv. 1 | modifica | 2015-019 |
+| 23.06.2015 | 01.01.2016 | Art. 13 | modifica titolo | 2015-019 |
+| 23.06.2015 | 01.01.2016 | Art. 13 cpv. 1 | modifica | 2015-019 |
+| 23.06.2015 | 01.01.2016 | Art. 14 cpv. 2 | modifica | 2015-019 |
+| 23.06.2015 | 01.01.2016 | Art. 15 cpv. 1 | modifica | 2015-019 |
+| 20.06.2017 | 01.01.2018 | Art. 7 cpv. 4 | introduzione | 2017-024 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
-titolo dell'atto normativo
-Art. 1 cpv. 1
-Art. 2 cpv. 1
-Art. 2 cpv. 2
-Art. 3 cpv. 1
-Art. 3 cpv. 1, c)
-Art. 4 cpv. 1
-Art. 5 cpv. 1
-Art. 6 cpv. 1
-Art. 6 cpv. 3
-Art. 6 cpv. 4
-Art. 7 cpv. 1
-Art. 8 cpv. 1
-Art. 8 cpv. 2
-Art. 9 cpv. 1
-Art. 10
-Art. 10 cpv. 1
-Art. 10 cpv. 2
-Art. 11 cpv. 1
-Art. 12 cpv. 1
-Art. 13
-Art. 13 cpv. 1
-Art. 14 cpv. 2
-Art. 15 cpv. 1
 
-6
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 21.12.2010 | 01.01.2011 | prima versione | - |
+| titolo dell'atto normativo | 23.06.2015 | 01.01.2016 | modifica | 2015-019 |
+| Art. 1 cpv. 1 | 23.06.2015 | 01.01.2016 | modifica | 2015-019 |
+| Art. 2 cpv. 1 | 23.06.2015 | 01.01.2016 | modifica | 2015-019 |
+| Art. 2 cpv. 2 | 23.06.2015 | 01.01.2016 | modifica | 2015-019 |
+| Art. 3 cpv. 1 | 23.06.2015 | 01.01.2016 | modifica | 2015-019 |
+| Art. 3 cpv. 1, c) | 23.06.2015 | 01.01.2016 | modifica | 2015-019 |
+| Art. 4 cpv. 1 | 23.06.2015 | 01.01.2016 | modifica | 2015-019 |
+| Art. 5 cpv. 1 | 23.06.2015 | 01.01.2016 | modifica | 2015-019 |
+| Art. 6 cpv. 1 | 23.06.2015 | 01.01.2016 | modifica | 2015-019 |
+| Art. 6 cpv. 3 | 23.06.2015 | 01.01.2016 | modifica | 2015-019 |
+| Art. 6 cpv. 4 | 23.06.2015 | 01.01.2016 | modifica | 2015-019 |
+| Art. 7 cpv. 1 | 23.06.2015 | 01.01.2016 | modifica | 2015-019 |
+| Art. 7 cpv. 4 | 20.06.2017 | 01.01.2018 | introduzione | 2017-024 |
+| Art. 8 cpv. 1 | 23.06.2015 | 01.01.2016 | modifica | 2015-019 |
+| Art. 8 cpv. 2 | 23.06.2015 | 01.01.2016 | modifica | 2015-019 |
+| Art. 9 cpv. 1 | 23.06.2015 | 01.01.2016 | modifica | 2015-019 |
+| Art. 10 | 23.06.2015 | 01.01.2016 | modifica titolo | 2015-019 |
+| Art. 10 cpv. 1 | 23.06.2015 | 01.01.2016 | modifica | 2015-019 |
+| Art. 10 cpv. 2 | 23.06.2015 | 01.01.2016 | modifica | 2015-019 |
+| Art. 11 cpv. 1 | 23.06.2015 | 01.01.2016 | modifica | 2015-019 |
+| Art. 12 cpv. 1 | 23.06.2015 | 01.01.2016 | modifica | 2015-019 |
+| Art. 13 | 23.06.2015 | 01.01.2016 | modifica titolo | 2015-019 |
+| Art. 13 cpv. 1 | 23.06.2015 | 01.01.2016 | modifica | 2015-019 |
+| Art. 14 cpv. 2 | 23.06.2015 | 01.01.2016 | modifica | 2015-019 |
+| Art. 15 cpv. 1 | 23.06.2015 | 01.01.2016 | modifica | 2015-019 |
 
-Decisione
-21.12.2010
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-
-Entrata in vigore
-01.01.2011
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-
-Cambiamento
-prima versione
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica titolo
-modifica
-modifica
-modifica
-modifica
-modifica titolo
-modifica
-modifica
-modifica
-
-Rimando AGS
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
+[^1]: CSC 500.000
+[^2]: CSC 170.420
+[^3]: AGS 1990, 2415
+[^4]: AGS 1976, 11
