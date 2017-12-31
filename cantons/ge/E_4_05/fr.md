@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 05"
 title: "Loi pénale genevoise"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/174355/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/174356/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31323"
 format: "pdf"
 ---
@@ -67,6 +67,34 @@ Art. 11B(3) Bonneteau et jeux analogues
 Sera puni de l'amende celui qui aura organisé sur le domaine public ou en un lieu accessible au public une partie de bonneteau ou tout jeu donnant l'apparence d'offrir des chances de
 réaliser un gain en argent ou d'obtenir un autre avantage matériel, à moins que ce comportement ne tombe sous le coup d'une disposition de droit fédéral prévoyant une peine plus
 sévère.
+Art. 11C(5) Souillure
+1 Sera puni de l’amende :
+a) celui qui aura jeté ou abandonné des immondices, des liquides sales ou nauséabonds ou tout autre corps de même nature sur la voie publique, dans une promenade publique,
+contre un édifice jouxtant la voie publique, sur ou contre une installation appartenant ou contiguë à la voie publique;
+b) celui qui aura laissé un animal placé sous sa surveillance faire ses besoins aux emplacements susmentionnés et omis d’effectuer les nettoyages requis par les circonstances;
+c) celui qui, de toute autre manière, aura souillé le domaine public.
+2 Sera, sur plainte et à moins que l’alinéa 1 ne s’applique, puni de l’amende :
+a) celui qui aura jeté ou abandonné des immondices, des liquides sales ou nauséabonds ou tout autre corps de même nature sur un bien-fonds ou contre un édifice appartenant
+à autrui ou frappé d’un droit d’usage ou d’usufruit au bénéfice d’autrui;
+b) celui qui aura laissé un animal placé sous sa surveillance faire ses besoins aux emplacements susmentionnés et omis d’effectuer les nettoyages requis par les circonstances;
+c) celui qui, de toute autre manière, aura souillé un immeuble appartenant à autrui ou frappé d’un droit d’usage ou d’usufruit au bénéfice d’autrui;
+d) celui qui aura souillé une chose mobilière appartenant à autrui ou frappée d’un droit d’usage au bénéfice d’autrui.
+3 Par voie de règlement, le Conseil d’Etat peut interdire, restreindre ou soumettre à des conditions l’adoption de comportements déterminés qui souillent le domaine public. La violation
+des dispositions ainsi édictées est punie en application du présent article.
+4 La législation fédérale demeure réservée, notamment l’article 144 du code pénal suisse.
+Art. 11D(5) Trouble à la tranquillité publique
+1 Celui qui, par la voix, au moyen d’un instrument ou d’un appareil produisant ou amplifiant des sons, avec un instrument ou un appareil dont le fonctionnement ou la manipulation sont
+bruyants, ou de quelque autre manière, aura troublé la tranquillité publique, sera puni de l’amende.
+2 Par voie de règlement, le Conseil d’Etat peut interdire des comportements bruyants déterminés, en restreindre l’adoption à certains lieux, jours ou heures, ainsi que les soumettre à
+des conditions. La violation des dispositions ainsi édictées est punie en application du présent article.
+Art. 11E (5) Outrage public à la pudeur
+1 Sera puni de l’amende celui qui :
+a) aura commis l’acte sexuel, un acte analogue à l’acte sexuel ou un autre acte d’ordre sexuel en public;
+b) aura montré ses organes sexuels en public.
+2 Par voie de règlement, le Conseil d’Etat peut autoriser la baignade naturiste en des lieux déterminés, dûment signalés à cette fin.
+
+Art. 11F(5) Refus d’obtempérer
+Celui qui n’aura pas obtempéré à une injonction d’un membre de la police ou d’un agent de la police municipale agissant dans le cadre de ses attributions sera puni de l’amende.
 
 Titre III Dispositions finales et transitoires
 Art. 12 Adaptation des clauses punitives
@@ -105,14 +133,17 @@ Entrée en vigueur
 26.09.2010
 14.04.2011
 23.01.2015
+22.09.2017
 
 29.01.2008
 01.01.2011
 16.06.2011
 21.03.2015
+01.01.2018
 
 Modifications :
 1. n. : 1A, 11A
 2. a. : 1A
 3. n. : 1/2, 11B
 4. n.t. : 2/b
+5. n. : 11C, 11D, 11E, 11F
