@@ -3,19 +3,19 @@ jurisdiction: "BL"
 number: "104"
 title: "Gesetz über die Gewaltentrennung"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/15743/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/222000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3684"
 format: "pdf"
 ---
 
-1
-
 104
+
+1
 
 Gesetz
 über die Gewaltentrennung
-Vom 23. Juni 1999 (Stand 1. Juli 2015)
+Vom 23. Juni 1999 (Stand 1. Januar 2018)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 51 Absatz 3 der Kantonsverfassung1),
 beschliesst:2)
@@ -25,12 +25,14 @@ Erstinstanzliche Gerichte
 Mit Ausnahme der Friedensrichter und Friedensrichterinnen können die Mitglieder, Ersatzrichter und Ersatzrichterinnen sowie die Gerichtsschreiber und
 Gerichtsschreiberinnen der erstinstanzlichen Gerichte dem Landrat nicht angehören.
 § 2
-Selbständige kantonale Betriebe
+Beteiligungen *
 1
-Die Mitglieder des Bankrates und der Direktion der Basellandschaftlichen
-Kantonalbank, der Verwaltungskommission und der Direktion der Basellandschaftlichen Gebäudeversicherung, des Verwaltungsrates und der Geschäftsleitung der Basellandschaftlichen Pensionskasse sowie der Aufsichtskommission und der Geschäftsleitung der Sozialversicherungsanstalt Basel-Landschaft,
-der Geschäftsleitung der BLT Baselland Transport AG, der Fachhochschuldirektion sowie der Direktion des Universitäts-Kinderspitals beider Basel können
-dem Landrat nicht angehören. *
+Mitglieder der strategischen Führungsorgane von Beteiligungen im Sinne des
+Gesetzes vom 15. Juni 20173) über die Beteiligungen (PCGG) können dem
+Landrat nicht angehören. *
+2
+Mitglieder der operativen Führungsorgane der strategisch wichtigen Beteiligung im Sinne des Gesetzes vom 15. Juni 20174) über die Beteiligungen
+(PCGG) können dem Landrat nicht angehören. *
 § 3
 Kantonale Verwaltung
 1
@@ -44,9 +46,19 @@ regelmässig an Vorlagen des Regierungsrates an den Landrat mitarbeiten;
 c.
 den Parlamentsdiensten des Landrats (Landeskanzlei, Finanzkontrolle,
 Rechtsdienst von Regierungsrat und Landrat) angehören.
+2
+Insbesondere können dem Landrat nicht angehören:
+a.
+die Landschreiber und Landschreiberinnen;
+1)
+2)
+3)
+4)
 
-1) GS 29.276, SGS 100
-2) In der Volksabstimmung vom 26. September 1999 angenommen.
+GS 29.276, SGS 100
+In der Volksabstimmung vom 26. September 1999 angenommen.
+GS 2017.077, SGS 314
+GS 2017.077, SGS 314
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -56,22 +68,20 @@ GS 33.0823
 
 104
 
-Insbesondere können dem Landrat nicht angehören:
-a.
-die Landschreiber und Landschreiberinnen;
 b.
-die Staatsanwälte und Staatsanwältinnen;
 c.
+
+die Staatsanwälte und Staatsanwältinnen;
 die Leiter und Leiterinnen der Dienststellen sowie deren Stellvertreter und
 Stellvertreterinnen;
-d.
 die Leiter und Leiterinnen der Rechtsabteilungen der Direktionen sowie
 deren Stellvertreter und Stellvertreterinnen;
-e.
 der Chief Controller oder die Chief Controllerin;
-f.
 die Direktionscontroller und Direktionscontrollerinnen.
-2
+
+d.
+e.
+f.
 
 § 4
 Dekret
@@ -91,9 +101,9 @@ Schlussbestimmung
 1
 Dieses Gesetz tritt am 1. Juli 2003 in Kraft.
 2
-Das Gesetz vom 14. Februar 1977 1) über die Gewaltentrennung wird auf diesen Zeitpunkt aufgehoben.
+Das Gesetz vom 14. Februar 1977 5) über die Gewaltentrennung wird auf diesen Zeitpunkt aufgehoben.
 
-1) GS 26.450, SGS 104
+5) GS 26.450, SGS 104
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -103,8 +113,8 @@ GS 33.0823
 
 3
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -140,22 +150,61 @@ GS 38.0273
 
 Anhang 1
 
-Name und Inhalt ge-
+Name und Inhalt geändert
 
 GS 38.0273
 
-ändert
 10.04.2014
 
 01.07.2015
 
 § 3 Abs. 1, lit. c.
 
-* Änderungstabellen am Schluss des Erlasses
-
 geändert
 
 GS 2014.099
+
+15.06.2017
+
+01.01.2018
+
+§2
+
+Titel geändert
+
+2017.077
+
+15.06.2017
+
+01.01.2018
+
+§ 2 Abs. 1
+
+geändert
+
+2017.077
+
+15.06.2017
+
+01.01.2018
+
+§ 2 Abs. 2
+
+eingefügt
+
+2017.077
+
+15.06.2017
+
+01.01.2018
+
+Anhang 1
+
+Inhalt geändert
+
+2017.077
+
+* Änderungstabellen am Schluss des Erlasses
 
 GS 33.0823
 
@@ -166,7 +215,7 @@ GS 33.0823
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -184,6 +233,16 @@ Erstfassung
 
 GS 33.0823
 
+§2
+
+15.06.2017
+
+01.01.2018
+
+Titel geändert
+
+2017.077
+
 § 2 Abs. 1
 
 16.05.2013
@@ -193,6 +252,26 @@ GS 33.0823
 geändert
 
 GS 38.0273
+
+§ 2 Abs. 1
+
+15.06.2017
+
+01.01.2018
+
+geändert
+
+2017.077
+
+§ 2 Abs. 2
+
+15.06.2017
+
+01.01.2018
+
+eingefügt
+
+2017.077
 
 § 3 Abs. 1, lit. c.
 
@@ -210,11 +289,19 @@ Anhang 1
 
 01.01.2015
 
-Name und Inhalt geän-
+Name und Inhalt geändert
 
 GS 38.0273
 
-dert
+Anhang 1
+
+15.06.2017
+
+01.01.2018
+
+Inhalt geändert
+
+2017.077
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -249,6 +336,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+15.06.2017
+
+2017.077
+
+01.01.2018
+
+LRV 2016-212
 
 10.04.2014
 
