@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.11"
 title: "Verordnung zur Arbeitszeit"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/11950/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/188788/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3044"
 format: "pdf"
 ---
@@ -15,10 +15,11 @@ format: "pdf"
 
 Verordnung
 zur Arbeitszeit
-Vom 4. Januar 2000 (Stand 1. Januar 2017)
+Vom 4. Januar 2000 (Stand 1. Januar 2018)
+
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 39 Absatz 2 des Gesetzes vom 25. September 19971) über die
-Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons BaselLandschaft (Personalgesetz) und § 4 Absätze 1 und 2 des Dekrets zum Personalgesetz vom 5. Februar 19982) (Personaldekret),
+gestützt auf § 39 Abs. 2 des Gesetzes vom 25. September 19971) über die
+Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons BaselLandschaft (Personalgesetz) und § 4 Abs. 1 und 2 des Dekrets zum Personalgesetz vom 5. Februar 19982) (Personaldekret),
 beschliesst:
 
 1 Geltungsbereich, Arbeitszeit und Arbeitszeitmodelle
@@ -28,8 +29,8 @@ Geltungsbereich
 Diese Verordnung gilt für alle Mitarbeiterinnen und Mitarbeiter gemäss § 1
 des Personalgesetzes mit Ausnahme der Lehrpersonen aller Schulstufen. *
 2
-Vorbehalten bleiben abweichende Bestimmungen in Gesetzen, Dekreten oder
-anderen Verordnungen.
+Vorbehalten bleiben abweichende Bestimmungen in Gesetzen, Dekreten
+oder anderen Verordnungen.
 § 2*
 Tägliche Sollarbeitszeit
 1
@@ -46,8 +47,8 @@ Arbeitszeit sowie durch Abzug der gesetzlichen Feiertage, welche nicht auf
 einen Samstag oder Sonntag fallen, und der weiteren, bezahlten, arbeitsfreien
 Tage oder Halbtage bestimmt.
 
-1) GS 32.1008, SGS 150
-2) GS 33.0017, SGS 150.1
+1) SGS 150
+2) SGS 150.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -91,7 +92,7 @@ Aufgrund betrieblicher Anforderungen können andere Ansprechzeiten oder
 einzelne feste Arbeitseinsätze angeordnet werden.
 4
 Für die Ausübung bestimmter Funktionen kann die Anstellungsbehörde das
-Arbeitsende gemäss Absatz 1 auf 22.00 Uhr verschieben, wobei aber kein Anspruch auf eine Nachtzulage entsteht.
+Arbeitsende gemäss Abs. 1 auf 22.00 Uhr verschieben, wobei aber kein Anspruch auf eine Nachtzulage entsteht.
 § 6*
 Telearbeit
 1
@@ -109,6 +110,7 @@ GS 33.1033
 153.11
 
 3
+4
 
 Es besteht kein Rechtsanspruch auf Telearbeit noch kann diese angeordnet
 werden.
@@ -118,8 +120,6 @@ Die Anstellungsbehörde entscheidet über den Antrag auf Telearbeit.
 Die Telearbeitenden haben dafür Gewähr zu bieten, dass auch am Telearbeitsplatz das Dienstgeheimnis sowie die datenschutzrechtlichen Bestimmungen jederzeit eingehalten werden.
 7
 Das Nähere regelt das Personalamt in einer Richtlinie.
-4
-
 § 6a *
 
 …
@@ -186,7 +186,7 @@ Zulagen. *
 4
 In Organisationseinheiten mit notwendiger Betriebsbereitschaft an Samstagen, Sonntagen und gesetzlichen Feiertagen gelten auch diese als Arbeitstage.
 5
-Mitarbeiterinnen und Mitarbeiter der Organisationseinheiten gemäss Absatz 4
+Mitarbeiterinnen und Mitarbeiter der Organisationseinheiten gemäss Abs. 4
 dürfen maximal an 7 aufeinanderfolgenden Arbeitstagen eingesetzt werden.
 § 9
 Angeordnete Kompensationstage
@@ -214,12 +214,12 @@ GS 33.1033
 
 153.11
 
+3
+
 Für Auszubildende und Mitarbeiterinnen und Mitarbeiter, die das 20. Lebensjahr nicht vollendet haben, beträgt die tägliche Höchstarbeitszeit 9 Stunden.
 4
 Für Chefärztinnen und Chefärzte und für Leitende Ärztinnen und Leitende
 Ärzte besteht keine tägliche Höchstarbeitszeit. *
-3
-
 § 11
 Bezahlte Pausen
 1
@@ -241,7 +241,7 @@ Bei einer mehr als 7-stündigen Tagesarbeitszeit muss eine unbezahlte Pause
 von mindestens 30 Minuten Dauer eingehalten werden.
 2
 Wenn der Arbeitsplatz aus betrieblichen Gründen nicht verlassen werden
-kann, wird auf Anordnung der Anstellungsbehörde die Pause gemäss Absatz 1
+kann, wird auf Anordnung der Anstellungsbehörde die Pause gemäss Abs. 1
 als Arbeitszeit angerechnet.
 § 13
 Nachtdienst
@@ -299,9 +299,7 @@ Teilzeitarbeitenden die ihrem vertraglichen Beschäftigungsgrad entsprechende
 tägliche Sollarbeitszeit der Arbeitszeit angerechnet. *
 § 16a *
 
-Absenzen infolge Krankheit, Unfalls, Ferien, öffentlicher
-Dienstleistung oder bezahlten Urlaubs für Pilotanwender SAP
-Zeitwirtschaft
+Absenzen infolge Krankheit, Unfalls, Ferien, öffentlicher Dienstleistung oder bezahlten Urlaubs für Pilotanwender SAP Zeitwirtschaft
 1
 Absenzen infolge Krankheit, Unfalls, Ferien, öffentlicher Dienstleistung oder
 bezahlten Urlaubs werden für die Zeiterfassung wie Arbeitszeit behandelt.
@@ -333,7 +331,7 @@ GS 33.1033
 § 17
 Arztbesuche, Therapien
 1
-Arzt- und Zahnarztkonsultationen sowie ärztlich angeordnete Therapiesitzungen sind so zu planen, dass – wenn immer möglich – keine Arbeitszeit bean sprucht wird.
+Arzt- und Zahnarztkonsultationen sowie ärztlich angeordnete Therapiesitzungen sind so zu planen, dass – wenn immer möglich – keine Arbeitszeit beansprucht wird.
 2
 Ausnahmsweise wird die effektiv aufgewendete Zeit, maximal jedoch 1 Stunde pro Arzt- oder Zahnarztkonsultation oder pro ärztlich angeordnete Therapiesitzung an die tägliche Sollarbeitszeit angerechnet. *
 3
@@ -341,13 +339,11 @@ Ausnahmsweise wird die effektiv aufgewendete Zeit, maximal jedoch 1 Stunde pro A
 4
 ... *
 § 18 *
-Absenzen infolge von Fort- und Weiterbildung
+Absenzen infolge von Personalentwicklungsmassnahmen *
 1
-Angeordnete Fortbildung gilt als Arbeitszeit. Sowohl Voll- wie auch Teilzeitarbeitenden wird der effektive Zeitaufwand bis maximal zur Höhe der täglichen
-Sollarbeitszeit von 8,4 Stunden pro Tag angerechnet. *
+Angeordnete Personalentwicklungsmassnahmen gelten als Arbeitszeit. Sowohl Voll- wie auch Teilzeitarbeitenden wird der effektive Zeitaufwand angerechnet. *
 2
-Bei nicht angeordneter Fortbildung oder bei Weiterbildung ist die Übernahme
-von Arbeitszeit im Einzelfall zu vereinbaren.
+Bei nicht angeordneten Personalentwicklungsmassnahmen ist die Übernahme von Arbeitszeit im Einzelfall zu vereinbaren. *
 3
 Über Ausnahmen entscheidet die Anstellungsbehörde.
 § 19 *
@@ -436,10 +432,10 @@ GS 33.1033
 § 25 *
 Definition
 1
-Überzeit ist die in den Lohnklassen 8-28 über die Sollarbeitszeit hinaus im
+Überzeit ist die in den Lohnklassen 8–28 über die Sollarbeitszeit hinaus im
 Voraus angeordnete oder nachträglich innert 1 Woche genehmigte Arbeitszeit. *
 2
-In den Lohnklassen 1-7 kann, mit Ausnahme der Verpflichtung zur Leistung
+In den Lohnklassen 1–7 kann, mit Ausnahme der Verpflichtung zur Leistung
 von Pikettdienst, keine Überzeit angeordnet werden. *
 § 26 *
 Höchstdauer
@@ -468,7 +464,7 @@ kompensiert werden. In derselben Woche darf Gleitzeit nur stundenweise kompensie
 § 29
 Barvergütung
 1
-Die Barvergütung ist die Ausnahme und nur in den Lohnklassen 8-28 möglich. *
+Die Barvergütung ist die Ausnahme und nur in den Lohnklassen 8–28 möglich. *
 2
 Die Ausrichtung einer Barvergütung ist von der oder dem Vorgesetzten
 schriftlich zu beantragen. Die Anstellungsbehörde entscheidet.
@@ -496,8 +492,7 @@ Als Samstagsarbeit gilt die an Samstagen, die nicht auf einen gesetzlichen
 Feiertag fallen, von 06.00 Uhr bis 20.00 Uhr geleistete Arbeit.
 3
 Als Sonntagsarbeit gilt die an Sonn- und gesetzlichen Feiertagen von
-20.00 Uhr des Vortages bis 06.00 Uhr des folgenden Werktages geleistete
-Arbeit.
+20.00 Uhr des Vortags bis 06.00 Uhr des folgenden Werktags geleistete Arbeit.
 § 32
 Zuständigkeit
 1
@@ -505,7 +500,7 @@ Die von der Anstellungsbehörde bezeichnete Stelle ordnet die Nacht-, Samstags-,
 § 33
 Zulage
 1
-Die Zulage für die in den Lohnklassen 28 bis und mit 11 eingereihten Mitarbeiterinnen und Mitarbeitern für angeordnete Nacht- Samstags- und Sonntags arbeit beträgt je Stunde CHF 10. *
+Die Zulage für die in den Lohnklassen 28 bis und mit 11 eingereihten Mitarbeiterinnen und Mitarbeitern für angeordnete Nacht- Samstags- und Sonntagsarbeit beträgt je Stunde CHF 10.–. *
 2
 Die Zulagen werden bezogen auf die Arbeitsdauer pro rata ausbezahlt. Die
 minimale Anrechnungszeit beträgt 15 Minuten pro Stunde.
@@ -515,7 +510,7 @@ Nacht-, Samstags- und Sonntagsarbeitszulagen können nicht kumuliert werden.
 Eine Indexierung der Zulagen gemäss § 49 des Personaldekretes findet nicht
 statt. *
 5
-Für die Ausübung bestimmter Funktionen kann von der Ausrichtung der Zulage abgesehen oder diese durch eine pauschale Abgeltung pro Zeiteinheit er setzt werden. Letztere darf die Höhe des in Absatz 1 erwähnten Ansatzes pro
+Für die Ausübung bestimmter Funktionen kann von der Ausrichtung der Zula ge abgesehen oder diese durch eine pauschale Abgeltung pro Zeiteinheit ersetzt werden. Letztere darf die Höhe des in Abs. 1 erwähnten Ansatzes pro
 Einsatz nicht übertreffen.
 6
 Für dauerhaft und regelmässig bezogene Inkonvenienzzulagen besteht während der Ferien ein Anspruch ab dem 1. Tag. *
@@ -535,13 +530,13 @@ GS 33.1033
 
 153.11
 
-Die grundsätzlich dauernd bestehende Einsatzbereitschaft von Mitarbeiterinnen und Mitarbeitern für den Einsatz zur Bewältigung ausserordentlicher Ereignisse (wie Katastrophen, Behebung schwerwiegender technischer Pannen) gilt
-nicht als Pikettdienst im Sinne von Absatz 1. *
-3
-Die Einsatzbereitschaft gemäss Absatz 2 kann mit einer vertraglich zu vereinbarenden einmaligen Pauschalentschädigung abgegolten werden. Die Bestimmungen über den Pikettdienst gelten mit Ausnahme von § 36 Absätze 1 und 2
-sinngemäss.
 2
 
+Die grundsätzlich dauernd bestehende Einsatzbereitschaft von Mitarbeiterinnen und Mitarbeitern für den Einsatz zur Bewältigung ausserordentlicher Ereignisse (wie Katastrophen, Behebung schwerwiegender technischer Pannen) gilt
+nicht als Pikettdienst im Sinne von Abs. 1. *
+3
+Die Einsatzbereitschaft gemäss Abs. 2 kann mit einer vertraglich zu vereinbarenden einmaligen Pauschalentschädigung abgegolten werden. Die Bestimmungen über den Pikettdienst gelten mit Ausnahme von § 36 Abs. 1 und 2
+sinngemäss.
 § 34a * Begriff Bereitschaftsdienst
 1
 Als Bereitschaftsdienst gilt die am Arbeitsort während der Arbeitszeit geleistete Einsatzbereitschaft.
@@ -554,7 +549,7 @@ Psychiatrie Baselland
 1
 Ist entsprechend dem Einsatzplan die Anwesenheit im Spital zwingend erforderlich, gilt die gesamte Anwesenheitszeit als Arbeitszeit.
 2
-Falls die Anwesenheit im Spital aufgrund dienstfremder Gründe erfolgt, z.B.
+Falls die Anwesenheit im Spital aufgrund dienstfremder Gründe erfolgt, z. B.
 ferner Wohnort usw., gilt dies nicht als Arbeitszeit, sondern wird gleichbehandelt wie der Pikettdienst von zu Hause aus.
 § 34c *
 
@@ -575,7 +570,7 @@ schriftlich an.
 Höhe der Zulage
 1
 Die Pikettentschädigung beträgt für Mitarbeiterinnen und Mitarbeiter in den
-Lohnklassen 28 bis und mit 11 pro Stunde CHF 2. *
+Lohnklassen 28 bis und mit 11 pro Stunde CHF 2.–. *
 2
 Sie ist für die Dauer des Pikettdienstes bis zu einem allfälligen Einsatz geschuldet.
 3
@@ -591,7 +586,7 @@ GS 33.1033
 § 37
 Auszahlung
 1
-Die Abrechnung hat mindestens einmal jährlich zu erfolgen. Die Anstellungsbehörde kann abweichende Regelungen bewilligen.
+Die Abrechnung hat mindestens 1-mal jährlich zu erfolgen. Die Anstellungsbehörde kann abweichende Regelungen bewilligen.
 § 38 *
 Arbeitszeit während des Pikettdienstes
 1
@@ -615,7 +610,7 @@ Bis zum 31. Dezember 2001 ist die 170 Stunden übersteigende Arbeitszeit
 gemäss § 26 anzupassen.
 § 39a * Übergangsbestimmung zur Änderung vom 27. Januar 2015
 1
-In den Lohnklassen 1-7 bereits angeordnete Überzeit ist zu kompensieren
+In den Lohnklassen 1–7 bereits angeordnete Überzeit ist zu kompensieren
 und darf nicht vergütet werden.
 2
 Bei Auflösung des Arbeitsverhältnisses kann der Regierungsrat, resp. die Geschäftsleitung der Gerichte, im Ausnahmefall auf Antrag der oder des Vorgesetzten eine Barvergütung ausrichten.
@@ -626,9 +621,9 @@ Durch diese Verordnung werden unter Vorbehalt von § 39 Absatz 2 aufgehoben:
 a.
 Verordnung vom 22. Januar 19801) über die Einteilung der Arbeitszeit;
 b.
-Verordnung vom 21. Dezember 1973 2) über die Zulagen für unregelmässige Arbeitszeit;
-1) GS 27.360, SGS 153.11
-2) GS 25.348, SGS 157.91
+Verordnung vom 21. Dezember 19732) über die Zulagen für unregelmässige Arbeitszeit;
+1) GS 27.360
+2) GS 25.348
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -640,7 +635,7 @@ GS 33.1033
 
 c.
 
-Verordnung vom 27. Januar 1970 3) über die arbeitsfreien Tage des
+Verordnung vom 27. Januar 19703) über die arbeitsfreien Tage des
 Staatspersonals.
 
 § 41
@@ -648,7 +643,7 @@ Inkrafttreten
 1
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2000 in Kraft.
 
-3) GS 24.223, SGS 153.12
+3) GS 24.223
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1426,6 +1421,36 @@ eingefügt
 
 GS 2016.062
 
+12.12.2017
+
+01.01.2018
+
+§ 18
+
+Titel geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 18 Abs. 1
+
+geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 18 Abs. 2
+
+geändert
+
+GS 2017.076
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
@@ -1805,6 +1830,16 @@ totalrevidiert
 
 GS 37.1039
 
+§ 18
+
+12.12.2017
+
+01.01.2018
+
+Titel geändert
+
+GS 2017.076
+
 § 18 Abs. 1
 
 18.12.2012
@@ -1814,16 +1849,6 @@ GS 37.1039
 geändert
 
 GS 37.1253
-
-§ 19
-
-18.09.2012
-
-01.01.2013
-
-aufgehoben
-
-GS 37.1039
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1841,6 +1866,36 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 18 Abs. 1
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
+
+§ 18 Abs. 2
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
+
+§ 19
+
+18.09.2012
+
+01.01.2013
+
+aufgehoben
+
+GS 37.1039
 
 § 21 Abs. 1
 
