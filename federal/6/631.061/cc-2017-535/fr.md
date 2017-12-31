@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/535"
 title: "Ordonnance du 23 août 2017 sur le traitement des données personnelles dans l’Office fédéral de la douane et de la sécurité des frontières (Ordonnance sur le traitement des données dans l’OFDF, OTDD)"
 short: "OTDD"
 lang: "fr"
-version: "2017-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20171001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-535-20171001-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-535-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ l’Administration fédérale des douanes
 631.061
 
 (Ordonnance sur le traitement des données dans l’AFD, OTDD)
-du 23 août 2017 (Etat le 1er octobre 2017)
+du 23 août 2017 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 2, 110, al. 3, et 112, al. 5, de la loi du 18 mars 2005
@@ -423,7 +423,10 @@ Annexe 1
 
 Système d’information «Argos» pour la gestion des résultats
 des contrôles douaniers
-1. But
+1.
+
+But
+
 1.1
 
 Le système d’information «Argos» est utilisé pour:
@@ -437,7 +440,10 @@ d. la collecte de données nécessaires à l’établissement des rapports conce
 
 Les données personnelles peuvent être utilisées à des fins statistiques.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -456,10 +462,17 @@ valeur des marchandises, le motif du contrôle, le résultat du contrôle, les m
 
 le nom du bureau de douane ayant procédé au contrôle.
 
-3. Importation de données d’autres systèmes d’information de l’AFD
+3.
+
+Importation de données d’autres systèmes d’information de
+l’AFD
+
 L’importation de données des systèmes d’information pour le placement sous régime douanier (annexes 23, 24 et 25) est autorisée.
 
-4. Autorisations
+4.
+
+Autorisations
+
 Sont autorisés à traiter les données:
 4.1
 
@@ -479,9 +492,12 @@ les collaborateurs de l’AFD qui traitent des affaires pénales.
 
 631.061
 
+5.
+
 Régime général douanier
 
-5. Délai de conservation
+Délai de conservation
+
 Les données sont détruites au plus tard dix ans après leur saisie.
 
 8
@@ -492,7 +508,10 @@ O sur le traitement des données dans l’AFD
 Annexe 2
 
 Système d’information pour l’analyse des risques
-1. But
+1.
+
+But
+
 1.1
 
 Le système d’information est utilisé pour effectuer des analyses permettant:
@@ -507,7 +526,10 @@ contrôle douanier et des régimes douaniers.
 
 Les données personnelles peuvent être utilisées à des fins statistiques.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -535,7 +557,10 @@ marchandises considérés à risque par l’AFD;
 
 des indications concernant les analyses de risques effectuées et les éventuelles mesures prises.
 
-3. Autorisations et publication
+3.
+
+Autorisations et publication
+
 3.1
 
 Sont autorisés à traiter les données:
@@ -569,7 +594,10 @@ Annexe 3
 
 Système d’information «SAE et localisation» pour le soutien
 à la conduite
-1. But
+1.
+
+But
+
 Le système d’information «SAE et localisation» est utilisé pour:
 1.1
 
@@ -587,7 +615,10 @@ tâches de l’AFD;
 
 la représentation de tels événements.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -612,7 +643,10 @@ pour le contrôle;
 
 l’enregistrement des conversations par téléphone ou par radio avec les centrales d’engagement.
 
-3. Autorisations
+3.
+
+Autorisations
+
 Sont autorisés à traiter les données:
 3.1
 
@@ -625,22 +659,20 @@ les collaborateurs des services d’exploitation de l’AFD qui ont besoin
 d’informations provenant du système d’information pour exécuter leurs
 tâches;
 
-11
-
-631.061
-
-Régime général douanier
-
 3.3
 
 les collaborateurs des services administratifs de l’AFD qui contrôlent les
 services d’exploitation de l’AFD;
+11
 
+631.061
 3.4
+
+12
 
 les collaborateurs qui traitent des affaires pénales.
 
-12
+Régime général douanier
 
 O sur le traitement des données dans l’AFD
 
@@ -649,7 +681,10 @@ Annexe 4
 
 Système d’information «Rumaca» pour la documentation
 des activités du Corps des gardes-frontière
-1. But
+1.
+
+But
+
 Concernant les activités du Corps des gardes-frontière (Cgfr), le système
 d’information «Rumaca» est utilisé pour:
 1.1
@@ -669,7 +704,10 @@ l’établissement des analyses de risques;
 l’information des supérieurs, des autorités de police et des offices fédéraux
 délivrant des mandats.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -714,7 +752,10 @@ des indications sur le véhicule, les marchandises ainsi que la date,
 l’heure et le lieu du contrôle, le genre de trafic contrôlé, l’office, le
 genre d’engagement et le domaine juridique concerné.
 
-3. Autorisations
+3.
+
+Autorisations
+
 3.1
 
 Les données visées aux ch. 2.1 et 2.2 sont soumises aux autorisations suivantes:
@@ -751,7 +792,10 @@ Annexe 5
 
 Systèmes d’information pour les finances et la comptabilité
 (modules SAP)
-1. But
+1.
+
+But
+
 1.1
 
 Les systèmes d’information pour les finances et la comptabilité sont utilisés
@@ -767,7 +811,10 @@ d. la gestion des mesures d’encaissement fondées sur la loi fédérale du
 Les données personnelles peuvent être utilisées pour l’établissement de
 rapports et de statistiques ainsi que pour la planification des contrôles portant sur les finances et la comptabilité.
 
-2. Contenu
+2.
+
+Contenu
+
 Les systèmes d’information peuvent contenir les données suivantes:
 2.1
 
@@ -783,7 +830,10 @@ assujetties aux redevances qui font l’objet d’un régime de transit commun;
 des indications relatives aux mouvements financiers liés à la perception et à
 la gestion des recettes, des dépenses et des sûretés fournies.
 
-3. Délai de conservation
+3.
+
+Délai de conservation
+
 Les données sont détruites dix ans après leur saisie.
 
 16
@@ -799,11 +849,17 @@ Régime général douanier
 Annexe 6
 
 Système d’information pour la gestion des immeubles de l’AFD
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour la gestion des immeubles appartenant à
 l’administration et la gestion des logements de service.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -819,10 +875,13 @@ coûts de location.
 O sur le traitement des données dans l’AFD
 
 631.061
-Annexe 7
+Annexe 717
 
 Système d’information «Perizoll»
-1. But
+1.
+
+But
+
 Le système d’information «Perizoll» est utilisé pour:
 1.1
 
@@ -836,7 +895,10 @@ services en matière de personnel du Département fédéral des finances (DFF)
 des données relatives aux décomptes pour le traitement et le versement, avec
 le salaire mensuel, des allocations, indemnités et primes.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -866,14 +928,16 @@ la durée des services de permanence;
 
 le nombre de jours de travail en équipe.
 
-3. Importation de données d’autres systèmes d’information et
+3.
+
+Importation de données d’autres systèmes d’information et
 communication des données
+
 3.1
 
-L’importation de données provenant du système «BV Plus» qui concernent
-la gestion de l’organisation, l’administration du personnel, le décompte du
-salaire, la gestion du temps de travail et la gestion des rémunérations est
-autorisée.
+L’importation de données provenant du système d’information pour la
+gestion des données du personnel (IGDP) qui concernent la gestion de
+l’organisation, l’administration du personnel, le décompte du salaire, la gestion du temps de travail et la gestion des rémunérations est autorisée.
 
 3.2
 
@@ -881,6 +945,12 @@ Les données relatives au décompte des allocations, indemnités et primes des
 collaborateurs de l’AFD peuvent être communiquées à l’OFPER et au
 Centre de services en matière de personnel du DFF pour leur versement
 mensuel.
+
+17
+
+Mise à jour selon le ch. II 6 de l’annexe 8 à l’O du 22 nov. 2017 concernant la protection
+des données personnelles du personnel de la Confédération, en vigueur depuis le
+1er janv. 2018 (RO 2017 7271).
 
 17
 
@@ -892,7 +962,10 @@ Annexe 8
 
 Système d’information «Rumaca Pep» pour la planification
 des engagements du personnel du Corps des gardes-frontière
-1. But
+1.
+
+But
+
 Le système d’information «Rumaca Pep» est utilisé pour:
 1.1
 
@@ -908,7 +981,10 @@ du personnel du Cgfr;
 le décompte des allocations, des indemnités et des primes spécifiques à
 l’AFD avec le formulaire 66.34.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -936,10 +1012,16 @@ Annexe 9
 
 Système d’information «Fewo/Fewolight» pour la location des
 appartements de vacances de la caisse de prévoyance de l’AFD
-1. But
+1.
+
+But
+
 Le système d’information «Fewo/Fewolight» est utilisé pour la location d’appartements de vacances au personnel actif et retraité de l’AFD.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -957,7 +1039,11 @@ les demandes et l’attribution des appartements de location;
 
 les décomptes portant sur la location.
 
-3. Importation de données d’autres systèmes d’information de l’AFD
+3.
+
+Importation de données d’autres systèmes d’information de
+l’AFD
+
 L’importation de données provenant du système «Perizoll» (annexe 7) est autorisée.
 
 19
@@ -969,11 +1055,17 @@ Régime général douanier
 Annexe 10
 
 Système d’information «Kleiderwebshop»
-1. But
+1.
+
+But
+
 Le système d’information «Kleiderwebshop» sert à équiper les collaborateurs de
 l’AFD de tenues de service obligatoires.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -984,7 +1076,11 @@ d’organisation qui leur est attribuée et leur adresse de livraison privée;
 
 des indications sur l’article, la quantité, la commande et la livraison.
 
-3. Importation de données d’autres systèmes d’information de l’AFD
+3.
+
+Importation de données d’autres systèmes d’information de
+l’AFD
+
 L’importation de données provenant du système «Perizoll» (annexe 7) est autorisée.
 
 20
@@ -995,11 +1091,17 @@ O sur le traitement des données dans l’AFD
 Annexe 11
 
 Système d’information «e-quota» pour la gestion des contingents
-1. But
+1.
+
+But
+
 Le système d’information «e-quota» sert à la gestion des contingents tarifaires et
 permet de gérer séparément chaque genre de marchandises contingenté.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -1010,7 +1112,10 @@ l’identité des titulaires de parts de contingent tarifaire ou d’un permis g
 le genre et la quantité de marchandises importées dans les limites d’un
 contingent tarifaire, le numéro de dédouanement e-dec ou wed-dec, le numéro de tarif douanier, la clé, le numéro de PGI, la phase et l’attribution.
 
-3. Autorisations
+3.
+
+Autorisations
+
 Sont autorisés à traiter les données:
 3.1
 
@@ -1031,11 +1136,17 @@ Annexe 12
 
 Système d’information «TADOC II» pour la documentation
 tarifaire
-1. But
+1.
+
+But
+
 Le système d’information «TADOC II» sert à l’enregistrement et au traitement
 d’affaires relatives à la documentation tarifaire au sein de l’AFD.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -1075,7 +1186,10 @@ des indications relatives aux preuves d’origine;
 
 les résultats de contrôles subséquents.
 
-3. Délai de conservation
+3.
+
+Délai de conservation
+
 Les données sont détruites au plus tard vingt ans après leur saisie.
 
 22
@@ -1087,7 +1201,10 @@ Annexe 13
 
 Système d’information pour le contrôle des preuves d’origine et
 la surveillance des exportateurs agréés
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour:
 1.1
 
@@ -1098,7 +1215,10 @@ le contrôle de l’origine;
 la surveillance des exportateurs agréés en vue de répondre au devoir de
 surveillance.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -1130,7 +1250,10 @@ l’annexe 14;
 
 des remarques relatives à l’exécution.
 
-3. Publication et communication
+3.
+
+Publication et communication
+
 L’identité et le numéro d’autorisation des exportateurs agréés peuvent être publiés
 sur Internet. Ces données peuvent également être communiquées aux autorités des
 partenaires de libre-échange.
@@ -1146,11 +1269,17 @@ Annexe 14
 Système d’information pour l’échange avec la Chine
 de données concernant les déclarations d’origine établies
 par des exportateurs agréés
-1. But
-Le système d’information permet de répondre au devoir de surveillance visé dans
-l’ordonnance du 23 mai 2012 sur la délivrance des preuves d’origine17.
+1.
 
-2. Contenu
+But
+
+Le système d’information permet de répondre au devoir de surveillance visé dans
+l’ordonnance du 23 mai 2012 sur la délivrance des preuves d’origine18.
+
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -1163,7 +1292,7 @@ le numéro de série et la date de téléchargement des déclarations d’origin
 téléchargées par l’exportateur agréé, la description relative à la déclaration
 d’origine fournie volontairement par l’exportateur agréé, les données relatives à l’état du transfert ainsi que les documents téléchargés par l’exportateur agréé avec la déclaration d’origine.
 
-17
+18
 
 24
 
@@ -1176,10 +1305,16 @@ Annexe 15
 
 Système d’information concernant les demandes relatives aux
 contributions à l’exportation et au trafic de perfectionnement
-1. But
+1.
+
+But
+
 Le système d’information sert au contrôle et à la gestion du trafic de perfectionnement ainsi qu’au décompte des contributions à l’exportation.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -1203,11 +1338,17 @@ Annexe 16
 
 Système d’information concernant les engagements d’emploi
 pour les allégements douaniers fondés sur l’emploi
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour le contrôle et la gestion des marchandises
 bénéficiant d’un allégement douanier fondé sur leur emploi.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -1231,7 +1372,10 @@ le type, le motif, la date et le résultat des contrôles par entreprise;
 des indications sur l’étendue territoriale complémentaire de l’engagement, y
 compris sur l’évaluation des risques spécifiques à l’entreprise.
 
-3. Publication
+3.
+
+Publication
+
 Peuvent être publiés sur Internet:
 3.1
 
@@ -1259,12 +1403,18 @@ Annexe 17
 
 Système d’information concernant les opérateurs économiques
 agréés
-1. But
+1.
+
+But
+
 Le système d’information sur les opérateurs économiques agréés (Authorised
 Economic Operator, AEO) sert à contrôler si une personne bénéficie du statut
 d’opérateur économique agréé ou non.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -1314,7 +1464,10 @@ les données que l’AFD a reçues du requérant pour l’examen de sa demande;
 les données dont l’AFD a besoin pour l’analyse des risques et la gestion du
 statut d’AEO.
 
-3. Publication
+3.
+
+Publication
+
 Peuvent être publiés sur Internet:
 3.1
 
@@ -1343,13 +1496,19 @@ Annexe 18
 
 Système d’information concernant les stocks de produits
 agricoles
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour le contrôle et la surveillance des nouvelles
 déclarations en douane portant sur les stocks de produits agricoles importés pendant
 la période non administrée par les personnes titulaires de parts de contingent tarifaire
 qui sont assujetties à l’obligation de déclarer.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -1370,7 +1529,10 @@ O sur le traitement des données dans l’AFD
 Annexe 19
 
 Système d’information concernant les exportateurs enregistrés
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour:
 1.1
 
@@ -1384,7 +1546,10 @@ l’attribution des numéros d’enregistrement;
 
 l’accomplissement des devoirs de surveillance et de communication.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -1398,13 +1563,19 @@ l’IDE et le numéro d’enregistrement;
 
 des indications relatives à l’état et à la validité de l’enregistrement.
 
-3. Publication
+3.
+
+Publication
+
 L’identité et le numéro d’enregistrement des exportateurs enregistrés peuvent être
 publiés sur Internet.
 
-4. Échange de données avec les systèmes d’information sur
-les exportateurs enregistrés de l’Union européenne, de la Norvège
-et de la Turquie
+4.
+
+Échange de données avec les systèmes d’information sur
+les exportateurs enregistrés de l’Union européenne, de la
+Norvège et de la Turquie
+
 En vertu de l’art. 113 LD, les données peuvent être échangées avec l’Union européenne, la Norvège et la Turquie, pour autant que l’exportateur enregistré ait consenti à l’échange des données.
 
 29
@@ -1417,11 +1588,17 @@ Annexe 20
 
 Système d’information concernant les bénéficiaires de franchises
 douanières (formulaire 11.32)
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour la gestion des franchises douanières visées
 à l’art. 8 LD.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -1435,13 +1612,13 @@ la date de la demande;
 
 des données indiquant dans quelle mesure les conditions pour l’admission en
 franchise visées aux art. 19, 20 et 21 de l’ordonnance du 1er novembre 2006
-sur les douanes18 sont remplies;
+sur les douanes19 sont remplies;
 
 2.4
 
 le numéro de dossier.
 
-18
+19
 
 30
 
@@ -1455,11 +1632,17 @@ Annexe 21
 Système d’information pour l’imposition des biens importés
 sous le régime de l’admission temporaire en vue d’une exposition
 ou d’un congrès
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour l’imposition des biens importés sous le
 régime de l’admission temporaire en vue d’une exposition ou d’un congrès.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -1495,7 +1678,10 @@ Annexe 22
 
 Système d’information concernant les demandes de certificat
 de circulation des marchandises
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour:
 1.1
 
@@ -1506,7 +1692,10 @@ l’archivage électronique des demandes de certificat de circulation des marcha
 l’enregistrement des données pour l’établissement de duplicata du certificat
 de circulation des marchandises.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -1530,7 +1719,10 @@ Annexe 23
 
 Système d’information «e-dec» pour le placement sous régime
 douanier à l’importation et à l’exportation
-1. But
+1.
+
+But
+
 1.1
 
 Le système d’information «e-dec» est utilisé pour:
@@ -1553,7 +1745,10 @@ utilisés par les partenaires de la douane.
 Les données personnelles peuvent être utilisées pour l’établissement de
 rapports et de statistiques ainsi que pour la planification des contrôles.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -1582,7 +1777,11 @@ les éventuelles contestations;
 
 des remarques et des indications relatives au mode d’exécution.
 
-3. Échange de données avec d’autres systèmes d’information de l’AFD
+3.
+
+Échange de données avec d’autres systèmes d’information de
+l’AFD
+
 3.1
 
 L’échange de données avec les systèmes d’information pour les finances et
@@ -1597,13 +1796,17 @@ gestion des clients de la douane pour les applications marchandises (annexe
 33
 
 631.061
-3.3
 
 Régime général douanier
 
+3.3
+
 L’exportation de données vers les systèmes d’information pour l’établissement de la statistique du commerce extérieur (annexes 46 et 47) est autorisée.
 
-4. Délai de conservation
+4.
+
+Délai de conservation
+
 Les données sont détruites au plus tard dix ans après leur saisie.
 
 34
@@ -1615,7 +1818,10 @@ Annexe 24
 
 Systèmes d’information «NCTS» et «NCTS Export» pour le
 placement sous régime douanier dans le trafic de transit routier
-1. But
+1.
+
+But
+
 1.1
 
 Les systèmes d’information «NCTS» et «NCTS Export» sont utilisés pour:
@@ -1631,7 +1837,10 @@ d. l’information concernant les systèmes de placement sous régime douanier u
 Les données personnelles peuvent être utilisées pour l’établissement de
 rapports et de statistiques ainsi que pour la planification des contrôles.
 
-2. Contenu
+2.
+
+Contenu
+
 Les systèmes d’information peuvent contenir les données ci-après concernant le
 placement sous régime douanier:
 2.1
@@ -1660,7 +1869,11 @@ les éventuelles contestations;
 
 des remarques et des indications relatives au mode d’exécution.
 
-3. Échange de données avec d’autres systèmes d’information de l’AFD
+3.
+
+Échange de données avec d’autres systèmes d’information de
+l’AFD
+
 3.1
 
 L’importation de données provenant du système d’information pour la
@@ -1669,14 +1882,16 @@ gestion des clients de la douane (annexe 26) est autorisée.
 3.2
 
 L’exportation de données vers les systèmes d’information pour l’établissement de la statistique du commerce extérieur (annexes 46 et 47) est autorisée.
-
 35
 
 631.061
 
+4.
+
 Régime général douanier
 
-4. Délai de conservation
+Délai de conservation
+
 Les données sont détruites au plus tard dix ans après leur saisie.
 
 36
@@ -1688,7 +1903,10 @@ Annexe 25
 
 Système d’information «Railcontrol» pour le placement sous
 régime douanier dans le trafic de transit ferroviaire
-1. But
+1.
+
+But
+
 1.1
 
 Le système d’information «Railcontrol» est utilisé pour la gestion des marchandises taxées, notamment pour:
@@ -1705,7 +1923,10 @@ d. l’information concernant les systèmes de placement sous régime douanier u
 Les données personnelles peuvent être utilisées pour l’établissement de
 rapports et de statistiques ainsi que pour la planification des contrôles.
 
-2. Contenu
+2.
+
+Contenu
+
 Les systèmes d’information peuvent contenir les données ci-après concernant le
 placement sous régime douanier:
 2.1
@@ -1738,13 +1959,20 @@ des remarques et des indications relatives au mode d’exécution.
 
 631.061
 
+3.
+
 Régime général douanier
 
-3. Importation de données d’autres systèmes d’information de l’AFD
+Importation de données d’autres systèmes d’information de
+l’AFD
+
 L’importation de données provenant du système d’information pour la gestion des
 clients de la douane (annexe 26) est autorisée.
 
-4. Délai de conservation
+4.
+
+Délai de conservation
+
 Les données sont détruites au plus tard dix ans après leur saisie.
 
 38
@@ -1756,7 +1984,10 @@ Annexe 26
 
 Système d’information concernant la gestion des clients
 de la douane pour les applications marchandises
-1. But
+1.
+
+But
+
 1.1
 
 Le système d’information est utilisé pour l’enregistrement centralisé, la
@@ -1771,7 +2002,10 @@ c. l’attribution des rôles dans les différents régimes douaniers.
 Les données personnelles peuvent être utilisées pour l’établissement de
 rapports et de statistiques ainsi que pour la planification des contrôles.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -1790,7 +2024,10 @@ le lieu agréé;
 des indications relatives aux autorisations, au statut d’AEO, aux destinataires
 ou expéditeurs agréés, aux principaux obligés et aux cautions.
 
-3. Autorisations et communication
+3.
+
+Autorisations et communication
+
 3.1
 
 Le système d’information est soumis aux autorisations suivantes:
@@ -1817,7 +2054,10 @@ Annexe 27
 
 Système d’information pour la coordination des contrôles
 d’entreprises
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour:
 1.1
 
@@ -1831,7 +2071,10 @@ l’analyse des contrôles d’entreprises;
 
 le suivi.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir, pour chaque contrôle d’entreprise, les
 données suivantes:
 2.1
@@ -1875,7 +2118,10 @@ Annexe 28
 Système d’information concernant les autorisations
 exceptionnelles pour vols transfrontaliers sans utilisation d’un
 aérodrome douanier
-1. But
+1.
+
+But
+
 Le système d’information sert à:
 1.1
 
@@ -1886,7 +2132,10 @@ sans utilisation d’un aérodrome douanier;
 
 contrôler le respect des conditions d’octroi de l’autorisation.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -1914,11 +2163,17 @@ Annexe 29
 
 Système d’information concernant les interventions de l’AFD
 dans le domaine de la propriété intellectuelle
-1. But
+1.
+
+But
+
 Le système d’information est le système central de recherche utilisé par les bureaux
 de douane lorsqu’ils constatent un envoi suspect.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -1964,11 +2219,17 @@ Annexe 30
 Système d’information concernant les autorisations douanières
 pour l’utilisation et l’admission temporaires en franchise
 de véhicules routiers (formulaires 15.30 et 15.40)
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour le contrôle des placements sous régime
 douanier et l’homologation des véhicules routiers non taxés.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2007,11 +2268,17 @@ Annexe 31
 Système d’information concernant les autorisations douanières
 pour l’utilisation et l’admission temporaires en franchise
 de bateaux (formulaire 15.32)
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour le contrôle des placements sous régime
 douanier et l’homologation des bateaux non taxés.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2055,7 +2322,10 @@ O sur le traitement des données dans l’AFD
 Annexe 32
 
 Système d’information concernant le trafic rural de frontière
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour:
 1.1
 
@@ -2066,7 +2336,10 @@ frontière;
 
 le contrôle des pièces justificatives et des surfaces cultivées à l’étranger.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2089,7 +2362,10 @@ Régime général douanier
 Annexe 33
 
 Système d’information concernant les médicaments
-1. But
+1.
+
+But
+
 La banque de données est utilisée pour:
 1.1
 
@@ -2114,7 +2390,10 @@ de médicaments et de produits dopants;
 la mise en œuvre de l’ensemble de la procédure en matière d’annonce et de
 mesures.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2143,7 +2422,10 @@ Annexe 34
 
 Système d’information pour la surveillance du trajet entre
 l’entrée sur le territoire douanier et le bureau de douane
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour:
 1.1
 
@@ -2161,7 +2443,10 @@ de douane;
 la saisie de l’arrivée au bureau de douane de tous les véhicules transportant
 des marchandises.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2192,7 +2477,10 @@ Systèmes d’information concernant les autorisations pour
 le franchissement de la frontière en dehors des points de passage
 autorisés ou en dehors des heures d’ouverture des bureaux
 de douane
-1. But
+1.
+
+But
+
 Le système d’information sert au contrôle des autorisations permettant:
 1.1
 
@@ -2204,7 +2492,10 @@ autorisés, ou
 de franchir la frontière avec des véhicules en dehors des heures d’ouverture
 des bureaux de douane.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2247,7 +2538,10 @@ Annexe 36
 
 Système d’information pour le placement sous régime douanier
 des véhicules de diplomates
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour:
 1.1
 
@@ -2257,7 +2551,10 @@ le contrôle de l’utilisation des véhicules de diplomates;
 
 la gestion des cartes de carburant.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2286,7 +2583,10 @@ Annexe 37
 
 Système d’information concernant le trafic de frontière
 et de transit
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour:
 1.1
 
@@ -2296,7 +2596,10 @@ la saisie des titulaires d’autorisations pour le trafic de frontière ou de tr
 
 le contrôle du trafic de frontière et de transit.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2328,7 +2631,10 @@ Annexe 38
 
 Système d’information concernant les certificats d’agrément
 pour le transport de marchandises sous le couvert du carnet TIR
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour:
 1.1
 
@@ -2339,7 +2645,10 @@ le couvert du carnet TIR;
 
 le contrôle des scellements douaniers.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2376,7 +2685,10 @@ Annexe 39
 
 Système d’information concernant les aéronefs stationnés
 sur un aérodrome suisse
-1. But
+1.
+
+But
+
 S’agissant des aéronefs stationnés sur un aérodrome suisse, le système d’information
 est utilisé pour:
 1.1
@@ -2391,7 +2703,10 @@ la découverte de mises en péril de redevances d’entrée dues;
 
 la planification de contrôles axés sur les risques.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2412,10 +2727,16 @@ O sur le traitement des données dans l’AFD
 Annexe 40
 
 Système d’information concernant les effets de déménagement
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour la surveillance des effets de déménagement.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2439,11 +2760,17 @@ Annexe 41
 
 Système d’information concernant les fouilles corporelles
 dans le trafic aérien
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour la saisie des fouilles corporelles effectuées
 par le bureau de douane de l’aéroport de Zurich.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2467,7 +2794,10 @@ découvertes;
 
 le nom de la personne ayant procédé au contrôle.
 
-3. Délai de conservation
+3.
+
+Délai de conservation
+
 Les données sont détruites au plus tard deux ans après leur saisie.
 
 54
@@ -2479,7 +2809,10 @@ Annexe 42
 
 Système d’information du Bureau central du contrôle
 des métaux précieux et des bureaux de contrôle
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour:
 1.1
 
@@ -2496,7 +2829,10 @@ rapports d’audit, des analyses et de leur facturation;
 la saisie et l’enregistrement des envois contrôlés à des fins d’analyse des
 risques et de surveillance des marchés.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2514,7 +2850,10 @@ commerce;
 des informations relatives aux tâches de poinçonnement, d’analyse et de
 contrôle effectuées par le Bureau central du contrôle des métaux précieux.
 
-3. Autorisations
+3.
+
+Autorisations
+
 Les collaborateurs du Bureau central du contrôle des métaux précieux et des bureaux
 de contrôle sont autorisés à traiter les données.
 
@@ -2529,7 +2868,10 @@ Annexe 43
 Système d’information concernant les poinçons de maître,
 les patentes de fondeur, les autorisations d’exercer la profession
 d’essayeur du commerce et les poinçons de fondeur
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour:
 1.1
 
@@ -2541,7 +2883,10 @@ profession d’essayeur du commerce octroyées par le Bureau central du contrôl
 l’enregistrement des poinçons de maître et des poinçons de fondeur octroyés
 par le Bureau central du contrôle des métaux précieux.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2562,7 +2907,10 @@ la profession d’essayeur du commerce;
 
 la date de saisie, de modification ou de suppression.
 
-3. Autorisations et publication
+3.
+
+Autorisations et publication
+
 3.1
 
 Sont autorisés à traiter les données:
@@ -2609,12 +2957,18 @@ Annexe 44
 
 Système d’information concernant les infractions à la loi
 sur le contrôle des métaux précieux
-1. But
+1.
+
+But
+
 Le système d’information permet au Bureau central du contrôle des métaux précieux
 d’informer les bureaux de contrôle des infractions à la loi du 20 juin 1933 sur le
 contrôle des métaux précieux.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2626,7 +2980,10 @@ contrôle des métaux précieux;
 des informations relatives aux infractions à la loi sur le contrôle des métaux
 précieux.
 
-3. Autorisations
+3.
+
+Autorisations
+
 Les collaborateurs compétents du Bureau central du contrôle des métaux précieux et
 des bureaux de contrôle sont autorisés à traiter les données.
 
@@ -2638,7 +2995,10 @@ O sur le traitement des données dans l’AFD
 Annexe 45
 
 Système d’information «TabakBier»
-1. But
+1.
+
+But
+
 1.1
 
 Le système d’information «TabakBier» est utilisé pour:
@@ -2649,7 +3009,10 @@ b. la perception de l’impôt sur la bière.
 
 Les données personnelles peuvent être utilisées à des fins statistiques.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2669,7 +3032,10 @@ des indications sur les sursis;
 des informations concernant la fabrication, l’entreposage, le commerce et
 l’imposition des marchandises.
 
-3. Publication
+3.
+
+Publication
+
 Le registre des fabricants professionnels de bière est public.
 
 59
@@ -2682,13 +3048,19 @@ Annexe 46
 
 Système d’information «Banque de données détaillée pour
 l’établissement de la statistique du commerce extérieur»
-1. But
+1.
+
+But
+
 Le système d’information sert à la vérification, au traitement et à la préparation des
 données importées pour utilisation dans le système d’information «Banque de données des résultats pour l’établissement de la statistique du commerce extérieur» à
 partir des systèmes d’information pour le placement sous régime douanier de l’AFD
 (annexes 23 et 24).
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2702,7 +3074,10 @@ la date, le numéro de déclaration, la désignation des marchandises, le numér
 
 le genre de placement sous régime douanier ainsi que des indications relatives aux procédures particulières.
 
-3. Échange de données avec d’autres systèmes d’information
+3.
+
+Échange de données avec d’autres systèmes d’information
+
 3.1
 
 L’importation de données provenant du système d’information «e-dec» pour
@@ -2723,7 +3098,10 @@ Annexe 47
 
 Système d’information «Banque de données des résultats pour
 l’établissement de la statistique du commerce extérieur»
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour:
 1.1
 
@@ -2735,7 +3113,10 @@ la statistique du commerce extérieur;
 
 l’établissement de la statistique du commerce extérieur.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2758,13 +3139,19 @@ Régime général douanier
 Annexe 48
 
 Système d’information pour les procédures de report
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour contrôler si l’importateur assujetti à
 l’impôt sur le territoire suisse a obtenu, auprès de l’Administration fédérale des
 contributions, une autorisation pour le report du paiement de l’impôt à l’importation
-au sens de l’art. 63 de la loi du 12 juin 2009 sur la TVA19.
+au sens de l’art. 63 de la loi du 12 juin 2009 sur la TVA20.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2783,7 +3170,7 @@ registre des assujettis à la TVA sur le territoire suisse;
 
 la date de la délivrance et la durée de validité de l’autorisation.
 
-19
+20
 
 62
 
@@ -2797,13 +3184,19 @@ Annexe 49
 
 Système d’information pour les déclarations d’engagement
 des intermédiaires suisses
-1. But
+1.
+
+But
+
 Le système d’information sert au contrôle des intermédiaires suisses bénéficiant
 d’une autorisation de décompter volontairement la TVA auprès de l’Administration
 fédérale des contributions dans le cadre du placement sous régime douanier pour des
 opérations triangulaires et des opérations en chaîne.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2832,13 +3225,19 @@ Annexe 50
 
 Système d’information pour les déclarations d’engagement
 des fournisseurs étrangers
-1. But
+1.
+
+But
+
 Le système d’information sert au contrôle des fournisseurs étrangers bénéficiant
 d’une autorisation de décompter volontairement la TVA auprès de l’Administration
 fédérale des contributions pour les livraisons à destination du territoire douanier
 suisse.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2867,12 +3266,18 @@ Annexe 51
 Système d’information pour les déclarations d’engagement
 relatives aux livraisons sur le territoire suisse qui sont exonérées
 de la TVA et placées sous surveillance douanière
-1. But
+1.
+
+But
+
 Le système d’information sert au contrôle des fournisseurs bénéficiant d’une autorisation d’acquitter volontairement, à l’Administration fédérale des contributions,
 l’impôt sur les marchandises livrées en Suisse qui sont exonérées de la TVA et
 placées sous surveillance douanière.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2901,7 +3306,10 @@ Annexe 52
 
 Système d’information pour les importations en franchise
 d’aéronefs et de pièces d’aéronefs
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour:
 1.1
 
@@ -2912,7 +3320,10 @@ d’aéronefs;
 
 le contrôle de l’importation de ces aéronefs et pièces d’aéronefs.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2940,10 +3351,16 @@ Annexe 53
 
 Système d’information pour le contrôle de la valeur lors
 du placement d’aéronefs sous régime douanier
-1. But
+1.
+
+But
+
 Le système d’information sert au contrôle de la valeur lors de la mise en libre pratique d’aéronefs.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -2980,12 +3397,18 @@ Annexe 54
 
 Système d’information sur les valeurs moyennes
 des importations de logiciels
-1. But
+1.
+
+But
+
 Le système d’information sert à contrôler si des importateurs assujettis à l’impôt sur
 le territoire suisse ont conclu une convention avec l’AFD sur les valeurs moyennes
 des importations de logiciels.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -3013,11 +3436,17 @@ Annexe 55
 
 Système d’information concernant les biens placés sous le régime
 de l’admission temporaire
-1. But
+1.
+
+But
+
 Le système d’information sert à la perception de l’impôt pour l’utilisation de biens
 placés sous le régime de l’admission temporaire.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -3054,7 +3483,10 @@ Annexe 56
 
 Système d’information concernant les entreprises étrangères
 présentant un chiffre d’affaires imposable sur territoire suisse
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour:
 1.1
 
@@ -3064,9 +3496,12 @@ suisse dépasse 100 000 francs suisses;
 1.2
 
 fournir une assistance administrative au sens de l’art. 75a de la loi du 12 juin
-2009 sur la TVA20.
+2009 sur la TVA21.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -3084,7 +3519,7 @@ le montant du chiffre d’affaires réalisé;
 
 le bureau de douane ayant procédé à l’annonce et la date de celle-ci.
 
-20
+21
 
 70
 
@@ -3098,7 +3533,10 @@ Annexe 57
 
 Base de données concernant la taxe sur les huiles minérales
 et la taxe sur le CO2
-1. But
+1.
+
+But
+
 1.1
 
 Le système d’information est utilisé pour:
@@ -3111,7 +3549,10 @@ c. la perception de la taxe sur le CO2.
 
 Les données personnelles peuvent être utilisées à des fins statistiques.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -3126,14 +3567,17 @@ des indications relatives aux entrepôts agréés et aux marchandises soumises
 
 des indications relatives à l’entreposage, au commerce et à l’imposition des
 marchandises soumises à la loi du 21 juin 1996 sur l’imposition des huiles
-minérales21 ainsi qu’à la loi du 23 décembre 2011 sur le CO222;
+minérales22 ainsi qu’à la loi du 23 décembre 2011 sur le CO223;
 
 2.4
 
 des indications relatives aux rappels et aux intérêts sur les créances fiscales
 non acquittées dans le délai imparti.
 
-3. Publication
+3.
+
+Publication
+
 Sont publiées sur Internet les données suivantes:
 3.1
 
@@ -3148,11 +3592,14 @@ la désignation de l’entrepôt;
 
 les produits pétroliers autorisés dans l’entrepôt.
 
-4. Délai de conservation
+4.
+
+Délai de conservation
+
 Les données sont détruites au plus tard dix ans après leur saisie.
 
-21
 22
+23
 
 RS 641.61
 RS 641.71
@@ -3167,7 +3614,10 @@ Annexe 58
 
 Système d’information concernant les engagements d’emploi
 fondés sur la législation sur l’imposition des huiles minérales
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour:
 1.1
 
@@ -3178,7 +3628,10 @@ l’imposition des huiles minérales;
 
 la gestion des engagements d’emploi fondés sur la législation sur l’imposition des huiles minérales.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -3201,7 +3654,10 @@ la date du dépôt de la déclaration particulière ou de l’engagement d’emp
 
 le numéro et la date du dernier contrôle.
 
-3. Délai de conservation
+3.
+
+Délai de conservation
+
 Les données sont détruites au plus tard dix ans après leur saisie.
 
 72
@@ -3213,7 +3669,10 @@ Annexe 59
 
 Système d’information concernant les contrôles d’entreprises
 fondés sur la législation sur l’imposition des huiles minérales
-1. But
+1.
+
+But
+
 S’agissant de l’impôt sur les huiles minérales, le système d’information est utilisé
 pour:
 1.1
@@ -3228,7 +3687,10 @@ l’analyse des contrôles d’entreprises;
 
 le suivi des contrôles d’entreprises.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -3257,7 +3719,10 @@ la date du rapport relatif au contrôle de l’entreprise;
 
 le résultat du contrôle de l’entreprise, des remarques, la mention d’un contrôle subséquent et les documents présentant le résultat de celui-ci.
 
-3. Délai de conservation
+3.
+
+Délai de conservation
+
 Les données sont détruites au plus tard dix ans après leur saisie.
 
 73
@@ -3270,7 +3735,10 @@ Annexe 60
 
 Système d’information concernant les contrôles de la coloration
 et du marquage de l’huile de chauffage extra-légère
-1. But
+1.
+
+But
+
 1.1
 
 Le système d’information est utilisé pour:
@@ -3283,7 +3751,10 @@ c. la planification des contrôles de l’année suivante.
 
 Les données personnelles peuvent être utilisées à des fins statistiques.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -3298,7 +3769,10 @@ le lieu d’extraction de l’huile de chauffage extra-légère;
 
 le pourcentage de la teneur en produits de coloration et de marquage.
 
-3. Délai de conservation
+3.
+
+Délai de conservation
+
 Les données sont détruites au plus tard dix ans après leur saisie.
 
 74
@@ -3309,7 +3783,10 @@ O sur le traitement des données dans l’AFD
 Annexe 61
 
 Système d’information concernant les contrôles de l’huile diesel
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour:
 1.1
 
@@ -3323,7 +3800,10 @@ l’analyse des contrôles de l’huile diesel;
 
 le suivi des contrôles de l’huile diesel.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -3339,7 +3819,10 @@ le type du véhicule contrôlé ou de la machine contrôlée;
 des données indiquant si un abus a été constaté lors du contrôle et la mention
 d’un contrôle subséquent.
 
-3. Délai de conservation
+3.
+
+Délai de conservation
+
 Les données sont détruites au plus tard dix ans après leur saisie.
 
 75
@@ -3353,7 +3836,10 @@ Annexe 62
 Système d’information pour les remboursements de l’impôt
 grevant les carburants, de la taxe sur le CO2 et de la taxe
 d’incitation sur les COV
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour:
 1.1
 
@@ -3365,7 +3851,10 @@ sur les composés organiques volatils (COV) aux personnes, aux exploitations et 
 la gestion des adresses postales et des adresses de paiement des personnes
 ayant droit au remboursement.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -3402,7 +3891,10 @@ d’un contrôle subséquent;
 des informations permettant d’évaluer les risques liés aux personnes visées
 au ch. 2.1 concernant le paiement de la redevance concernée.
 
-3. Délai de conservation
+3.
+
+Délai de conservation
+
 Les données sont détruites au plus tard dix ans après leur saisie.
 
 76
@@ -3413,7 +3905,10 @@ O sur le traitement des données dans l’AFD
 Annexe 63
 
 Système d’information concernant les biocarburants
-1. But
+1.
+
+But
+
 S’agissant de l’octroi d’allégements fiscaux, le système d’information est utilisé
 pour:
 1.1
@@ -3426,7 +3921,10 @@ aux biocarburants;
 la gestion des documents présumant de la conformité des exigences sociales
 posées aux biocarburants.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -3447,7 +3945,7 @@ des indications concernant la provenance des matières premières et la fabricat
 2.5
 
 la date de la communication du numéro de preuve au sens de l’art. 19g, al. 4,
-de l’ordonnance du 20 novembre 1996 sur l’imposition des huiles minérales23;
+de l’ordonnance du 20 novembre 1996 sur l’imposition des huiles minérales24;
 
 2.6
 
@@ -3461,13 +3959,19 @@ le numéro et la date du dernier contrôle;
 
 le résultat du contrôle et la mention d’un contrôle subséquent.
 
-3. Communication de données
+3.
+
+Communication de données
+
 L’AFD communique régulièrement les données à l’Office fédéral de l’environnement.
 
-4. Délai de conservation
+4.
+
+Délai de conservation
+
 Les données sont détruites au plus tard dix ans après leur saisie.
 
-23
+24
 
 RS 641.611
 
@@ -3481,12 +3985,18 @@ Annexe 64
 
 Système d’information concernant les biocarburants destinés
 à la production d’électricité
-1. But
+1.
+
+But
+
 S’agissant de l’octroi d’allégements fiscaux, le système d’information est utilisé
 pour la surveillance des entreprises suisses qui fabriquent des biocarburants en vue
 de produire de l’électricité.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -3507,7 +4017,7 @@ des informations sur le procédé de fabrication et l’entreprise;
 2.5
 
 si un allégement fiscal est accordé en vertu de l’art. 19b de l’ordonnance du
-20 novembre 1996 sur l’imposition des huiles minérales24:
+20 novembre 1996 sur l’imposition des huiles minérales25:
 a. le numéro de preuve,
 b. la date de la communication du numéro de preuve au sens de l’art. 19g,
 al. 4, de l’ordonnance sur l’imposition des huiles minérales,
@@ -3521,13 +4031,19 @@ le numéro et la date du dernier contrôle;
 
 le résultat du contrôle et la mention d’un contrôle subséquent.
 
-3. Communication de données
+3.
+
+Communication de données
+
 L’AFD communique régulièrement les données à l’Office fédéral de l’énergie.
 
-4. Délai de conservation
+4.
+
+Délai de conservation
+
 Les données sont détruites au plus tard dix ans après leur saisie.
 
-24
+25
 
 78
 
@@ -3540,7 +4056,10 @@ Annexe 65
 
 Système d’information concernant les constructeurs suisses
 d’automobiles
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour:
 1.1
 
@@ -3551,7 +4070,10 @@ l’enregistrement des constructeurs suisses d’automobiles;
 la désignation des bureaux de douane responsables de la perception de
 l’impôt.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -3575,13 +4097,16 @@ Annexe 66
 
 Systèmes d’information pour l’autorisation des COV
 temporairement non soumis à la taxe
-1. But
+1.
+
+But
+
 Les systèmes d’information sont utilisés pour:
 1.1
 
 l’enregistrement et le contrôle des autorisations visées à l’art. 21, al. 1bis, de
 l’ordonnance du 12 novembre 1997 sur la taxe d’incitation sur les composés
-organiques volatils (OCOV)25;
+organiques volatils (OCOV)26;
 
 1.2
 
@@ -3592,7 +4117,10 @@ OCOV;
 
 l’enregistrement des personnes qui produisent des COV en Suisse.
 
-2. Contenu
+2.
+
+Contenu
+
 Les systèmes d’information peuvent contenir les données suivantes:
 2.1
 
@@ -3607,7 +4135,7 @@ le numéro de l’autorisation;
 la date de délivrance et la durée de validité de l’autorisation ainsi que des
 remarques relatives à l’autorisation.
 
-25
+26
 
 80
 
@@ -3621,7 +4149,10 @@ Annexe 67
 Système d’information concernant la redevance sur le trafic
 des poids lourds liée aux prestations et la redevance sur le trafic
 des poids lourds perçue de manière forfaitaire
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour:
 1.1
 
@@ -3651,7 +4182,7 @@ la gestion des appareils de saisie RPLP installés;
 
 lors de la communication d’un renseignement au sens de l’art. 36a de
 l’ordonnance du 6 mars 2000 relative à une redevance sur le trafic des poids
-lourds (ORPL)26: l’enregistrement, la gestion et le contrôle de l’identité des
+lourds (ORPL)27: l’enregistrement, la gestion et le contrôle de l’identité des
 personnes solidairement responsables;
 
 1.7
@@ -3659,7 +4190,10 @@ personnes solidairement responsables;
 l’enregistrement, la gestion et le contrôle des mesures prises en lien avec les
 personnes visées au ch. 1.6.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -3688,21 +4222,25 @@ le numéro des appareils de saisie de la RPLP;
 
 des indications concernant les taxations et les factures liées au véhicule;
 
-26
+27
 
 RS 641.811
 
 81
 
 631.061
-2.7
 
 Régime général douanier
+
+2.7
 
 l’identité des parties au contrat dans le cadre de la responsabilité solidaire
 visée à l’art. 36a ORPL.
 
-3. Échange de données avec d’autres systèmes d’information
+3.
+
+Échange de données avec d’autres systèmes d’information
+
 3.1
 
 L’importation de données des systèmes d’information pour les finances et la
@@ -3727,11 +4265,17 @@ Annexe 68
 
 Système d’information pour la centrale d’exécution
 et de sanction de la RPLP
-1. But
+1.
+
+But
+
 Le système d’information pour la centrale d’exécution et de sanction de la RPLP sert
 à l’application de la RPLP.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -3751,12 +4295,18 @@ Annexe 69
 
 Système d’information pour la liste d’adresses RPLP
 des bureaux de douane
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour l’enregistrement, la gestion et le contrôle
 de l’identité des personnes de contact de l’entreprise employant le détenteur du
 véhicule assujetti à la redevance.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -3775,7 +4325,10 @@ Annexe 70
 
 Système d’information pour le traitement des données
 signalétiques par le Corps des gardes-frontière
-1. But
+1.
+
+But
+
 1.1
 
 Le système d’information sert à:
@@ -3789,7 +4342,10 @@ sens des let. a et b.
 
 Les données personnelles peuvent être utilisées à des fins statistiques.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -3830,11 +4386,17 @@ Régime général douanier
 Annexe 71
 
 Système d’information pour les recherches
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour la saisie des avis de recherche diffusés au
 sein du Cgfr et la saisie des recherches en cours.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -3877,7 +4439,10 @@ les destinataires;
 
 la date de révocation.
 
-3. Délai de conservation
+3.
+
+Délai de conservation
+
 Les données sont détruites au plus tard deux ans après leur saisie.
 
 86
@@ -3889,7 +4454,10 @@ Annexe 72
 
 Système d’information pour les centres d’analyse et de
 renseignement
-1. But
+1.
+
+But
+
 Le système d’information est utilisé pour:
 1.1
 
@@ -3906,7 +4474,10 @@ la préparation et le regroupement de ces informations;
 
 l’établissement de tableaux de situation et d’analyses.
 
-2. Contenu
+2.
+
+Contenu
+
 Le système d’information peut contenir les données suivantes:
 2.1
 
@@ -3928,17 +4499,26 @@ Régime général douanier
 Annexe 73
 
 Recueils auxiliaires de données
-1. But
+1.
+
+But
+
 Les unités d’organisation de l’AFD sont autorisées à tenir des recueils auxiliaires de
 données nécessaires à la planification et au contrôle de leurs tâches ainsi qu’à
 l’établissement de rapports concernant ces tâches.
 
-2. Contenu
+2.
+
+Contenu
+
 Les recueils auxiliaires de données doivent traiter exclusivement les données qui
 figurent dans les systèmes d’information prévus pour la tâche en question et visés
 aux annexes 1 à 72.
 
-3. Autorisations et communication
+3.
+
+Autorisations et communication
+
 3.1
 
 Les autorisations se fondent sur l’art. 5, al. 3, ainsi que sur les dispositions
@@ -3949,7 +4529,10 @@ des annexes concernées.
 La communication aux autorités et personnes externes à l’AFD de données
 tirées des recueils auxiliaires de données n’est pas autorisée.
 
-4. Conservation des données
+4.
+
+Conservation des données
+
 Les données figurant dans les recueils auxiliaires de données ne doivent pas être
 conservées plus longtemps que ne le prescrivent les dispositions des annexes 1 à 72
 relatives aux données en question.
