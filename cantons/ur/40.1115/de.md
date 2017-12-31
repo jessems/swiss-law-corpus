@@ -1,419 +1,403 @@
 ---
 jurisdiction: "UR"
 number: "40.1115"
-title: "REGLEMENT zum Planungs- und Baugesetz"
+title: "Reglement zum Planungs- und Baugesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/90746/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/256773/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18275"
 format: "pdf"
 ---
 
+Kanton Uri
+
 40.1115
-REGLEMENT
-zum Planungs- und Baugesetz (RPBG)
-(vom 6. Dezember 2011 1 ; Stand am 1. Januar 2012)
 
+Reglement
+zum Planungs- und Baugesetz
+(RPBG)
+Vom 6. Dezember 2011 (Stand 1. Januar 2018)
 Der Regierungsrat des Kantons Uri,
-beschliesst:
 gestützt auf Artikel 124 des Planungs- und Baugesetzes vom 13. Juni 2010
-(PBG) 2 ,
-1. Kapitel:
+(PBG, RB 40.1111),
+beschliesst:
 
-GEGENSTAND
-
+1 Gegenstand
 Artikel 1
 Dieses Reglement vollzieht das PBG, soweit nicht besondere Reglemente
 diese Aufgabe übernehmen.
-2. Kapitel:
+1
 
-BAUBEGRIFFE UND MESSWEISEN
+1a Nutzungsplanung *
+Artikel 1a Rechtswirkung digitaler Daten
+Den bei der Genehmigung der Nutzungspläne und Sondernutzungspläne
+vorliegenden digitalen Daten kommt Rechtswirkung zu.
+1
 
+Artikel 1b Öffentliche Auflage
+Nutzungspläne und Sondernutzungspläne sind an einer von der Gemeinde
+bezeichneten Stelle und im amtlichen Publikationsorgan gemäss Artikel 19
+der kantonalen Geoinformationsverordnung2 öffentlich aufzulegen.
+1
+
+2
+
+Die Bekanntgabe der öffentlichen Auflage erfolgt im Amtsblatt.
+
+1
+* Änderungstabellen am Schluss des Erlasses
+
+40.1115
+
+Kanton Uri
+
+2 Baubegriffe und Messweisen
 Artikel 2
 
 Verbindlichkeit der IVHB
 
-1 Der Regierungsrat erklärt für den Kanton Uri den Beitritt zur Interkantona-
+Der Regierungsrat erklärt für den Kanton Uri den Beitritt zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB).
+1
 
-len Vereinbarung über die Harmonisierung der Baubegriffe (IVHB).
-2 Die Begriffe und Messweisen, wie sie in der IVHB und in diesem Regle-
-
-ment festgelegt sind, sind im Planungs- und Baurecht des Kantons und der
+Die Begriffe und Messweisen, wie sie in der IVHB und in diesem Reglement festgelegt sind, sind im Planungs- und Baurecht des Kantons und der
 Gemeinden verbindlich. Davon ausgenommen ist der Begriff der Nutzungsziffer. An dessen Stelle können die Gemeinden ein anderes Nutzungsmass
 beibehalten oder einführen.
-3 Die Begriffe, Messweisen und die damit verbundenen Masse, wie sie sich
-aus der IVHB und dem vorliegenden Reglement ergeben, sind im Anhang
-zu diesem Reglement enthalten. Der Anhang ist Bestandteil des Reglements.
-
-___________
-1
 2
 
-AB vom 16. Dezember 2011
-RB 40.1111
+Die Begriffe, Messweisen und die damit verbundenen Masse, wie sie sich
+aus der IVHB und dem vorliegenden Reglement ergeben, sind im Anhang zu
+diesem Reglement enthalten. Der Anhang ist Bestandteil des Reglements.
+3
 
-1
-
-40.1115
-3. Kapitel:
-
-GEWÄSSERRAUMZONE
-
+3 Gewässerraumzone
 Artikel 3
 
 Planerische Massnahmen
 
-1 Die
+Die Gemeinden legen mit der Nutzungsplanung den Raumbedarf der oberirdischen Gewässer auf ihrem Hoheitsgebiet fest.
+1
 
-Gemeinden legen mit der Nutzungsplanung den Raumbedarf der
-oberirdischen Gewässer auf ihrem Hoheitsgebiet fest.
-2 Sie beachten dabei die Mindestvorschriften nach dem Bundesrecht. In
-jedem Fall sind die Mindestabstände zu berücksichtigen, die das PBG gegenüber Fliessgewässern (Art. 91) und gegenüber dem Seeufer (Art. 94)
-vorschreibt.
+Sie beachten dabei die Mindestvorschriften nach dem Bundesrecht. In jedem Fall sind die Mindestabstände zu berücksichtigen, die das PBG gegenüber Fliessgewässern (Art. 91) und gegenüber dem Seeufer (Art. 94) vorschreibt.
+2
+
 Artikel 4
-1 Die
+1
 
 Nutzung der Gewässerraumzone
 
-Nutzung des Gewässerraums richtet sich nach dem Bundesrecht.
+Die Nutzung des Gewässerraums richtet sich nach dem Bundesrecht.
 
-2 Werden dabei die Abstandsvorschriften nach Artikel 91 oder 94 PBG un-
+Werden dabei die Abstandsvorschriften nach Artikel 91 oder 94 PBG unterschritten, bleibt die Ausnahmebewilligung der zuständigen Direktion 1) vorbehalten.
+2
 
-terschritten, bleibt die Ausnahmebewilligung der zuständigen Direktion 3 vorbehalten.
-3 Handelt es sich um eine Gewässerraumzone, die die Bauzone überlagert,
+Handelt es sich um eine Gewässerraumzone, die die Bauzone überlagert,
 ist der Gewässerraum für die Ausnützung der Bauparzelle anrechenbar.
+3
+
+1)
+
+2
+
+Baudirektion für Ausnahmen gegenüber Fliessgewässern, Justizdirektion für solche
+gegenüber dem Seeufer; siehe Organisationsreglement (RB 2.3322).
+
+40.1115
+
+Kanton Uri
 Artikel 5
 
 Fehlender Gewässerraum
 
-Bis der Gewässerraum ausgeschieden ist, gelten die Übergangsbestimmungen zur Änderung der Gewässerschutzverordnung vom 4. Mai 2011 4 .
-4. Kapitel:
+Bis der Gewässerraum ausgeschieden ist, gelten die Übergangsbestimmungen zur Änderung der Gewässerschutzverordnung vom 4. Mai 2011
+(SR 814.201).
+1
 
-GRENZ- UND GEBÄUDEABSTÄNDE
-
-1. Abschnitt:
-
-Grenzabstand
-
+4 Grenz- und Gebäudeabstände
+4.1 Grenzabstand
 Artikel 6
 
-Grundabstand
-a) Grundsatz
+Grundabstand: Grundsatz
 
-1 Der Grundabstand ist der Grenzabstand, der mindestens einzuhalten ist.
-2 Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, beträgt
+1
 
-er:
+Der Grundabstand ist der Grenzabstand, der mindestens einzuhalten ist.
+
+2
+
+Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, beträgt er:
+
 a)
-in der Kernzone
 b)
-Weilerzone
 c)
-in Wohnzonen mit einem oder zwei Vollgeschossen
 d)
-in Wohnzonen mit drei oder mehr Vollgeschossen
 e)
-in Wohn- und Gewerbezonen
-___________
-3
+f)
+
+g)
+h)
+
+in der Kernzone:
+Weilerzone:
+in Wohnzonen mit einem oder zwei Vollgeschossen:
+in Wohnzonen mit drei oder mehr Vollgeschossen:
+in Wohn- und Gewerbezonen:
+in Gewerbe- und Industriezonen:
+1.
+Grenzt die Gewerbe- oder die Industriezone an
+die Kernzone oder an eine Wohnzone, beträgt
+der Grundabstand:
+in den übrigen Zonen:
+für geringfügige Anlagen (als geringfügige Anlagen gelten solche, die weder öffentliche noch private Interessen merklich berühren):
+
+Artikel 7
 
 4m
 4m
 5m
 6m
 5m
+5m
+6m
+5m
+1 m2)
 
-Baudirektion für Ausnahmen gegenüber Fliessgewässern, Justizdirektion für solche gegenüber dem Seeufer; siehe Organisationsreglement (ORR; RB 2.3322).
-4
-GSchV; SR 814.201
+Grundabstand: Mehrlängenzuschlag
 
+Überschreitet die Gebäudelänge 20 m, erhöht sich der Grenzabstand für
+jeden zusätzlichen Meter um 30 cm, höchstens aber um insgesamt 3 m.
+1
+
+Innerhalb der Gewerbezonen und der Industriezonen sowie gegenüber öffentlichen Verkehrsflächen wird kein Mehrlängenzuschlag berechnet.
 2
 
-40.1115
-f)
-
-g)
-h)
-
-in Gewerbe- und Industriezonen
-Grenzt die Gewerbe- oder die Industriezone an die
-Kernzone oder an eine Wohnzone, beträgt der Grundabstand 6 m.
-in den übrigen Zonen
-für geringfügige Anlagen
-Als geringfügige Anlagen gelten solche, die weder
-öffentliche noch private Interessen merklich berühren.
-
-Artikel 7
-
-5m
-
-5m
-1 m5
-
-b) Mehrlängenzuschlag
-
-1 Überschreitet die Gebäudelänge 20 m, erhöht sich der Grenzabstand für
-
-jeden zusätzlichen Meter um 30 cm, höchstens aber um insgesamt 3 m.
-der Gewerbezonen und der Industriezonen sowie gegenüber
-öffentlichen Verkehrsflächen wird kein Mehrlängenzuschlag berechnet.
-3 Die Bauordnung der Gemeinde kann den Mehrlängenzuschlag verkürzen
+Die Bauordnung der Gemeinde kann den Mehrlängenzuschlag verkürzen
 oder aufheben.
-2 Innerhalb
+3
 
-Artikel 8
+2)
 
-c) Mehrhöhenzuschlag
-
-1 Überschreitet die geplante Baute oder Anlage die Gesamthöhe, die nach
-
-der Bauordnung der Gemeinde zulässig ist, hat die Baubehörde mit der
-Ausnahmebewilligung einen verhältnismässigen Mehrhöhenzuschlag zum
-Grenzabstand zu verfügen.
-2 Die Bauordnung der Gemeinde kann den Mehrhöhenzuschlag für bestimmte Zonen aufheben.
-Artikel 9
-
-Verminderter Grenzabstand
-a) bei An-, Klein- und Kleinstbauten
-
-Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, beträgt der
-Grenzabstand:
-a)
-für An- und Kleinbauten
-3,5 m
-b)
-für Kleinstbauten
-1m
-Artikel 10
-
-b) bei unterirdischen Bauten
-
-Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, beträgt der
-Grenzabstand für unterirdische Bauten 1 m.
-
-___________
-5
-
-Artikel 95 Absatz 3 PBG
+Artikel 95 Absatz 3 PBG.
 
 3
 
 40.1115
-Artikel 11
+Artikel 8
 
-c) bei Unterniveaubauten
+Kanton Uri
+Grundabstand: Mehrhöhenzuschlag
 
-Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, beträgt der
-Grenzabstand für Unterniveaubauten 3,5 m.
-Artikel 12
+Überschreitet die geplante Baute oder Anlage die Gesamthöhe, die nach
+der Bauordnung der Gemeinde zulässig ist, hat die Baubehörde mit der Ausnahmebewilligung einen verhältnismässigen Mehrhöhenzuschlag zum
+Grenzabstand zu verfügen.
+1
 
-d) bei vorspringenden Gebäudeteilen
+Die Bauordnung der Gemeinde kann den Mehrhöhenzuschlag für bestimmte Zonen aufheben.
+2
 
-1 Vorspringende Gebäudeteile dürfen in den Grenzabstand hineinragen.
-2 Wenn
+Artikel 9
 
-überwiegende öffentliche oder private Interessen das gebieten,
-kann die Baubehörde bei vorspringenden Gebäudeteilen einen angemessenen Grenzabstand verfügen.
+Verminderter Grenzabstand: bei An-, Klein- und Kleinstbauten
 
-Artikel 13
+Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, beträgt
+der Grenzabstand:
+1
 
-e) durch private Vereinbarung
+a)
+b)
 
+für An- und Kleinbauten:
+für Kleinstbauten:
+
+3.5 m
+1m
+
+Artikel 10 Verminderter Grenzabstand: bei unterirdischen Bauten
+Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, beträgt
+der Grenzabstand für unterirdische Bauten 1 m.
+1
+
+Artikel 11 Verminderter Grenzabstand: bei Unterniveaubauten
+Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, beträgt
+der Grenzabstand für Unterniveaubauten 3.5 m.
+1
+
+Artikel 12 Verminderter Grenzabstand: bei vorspringenden Gebäudeteilen
+1
+
+Vorspringende Gebäudeteile dürfen in den Grenzabstand hineinragen.
+
+Wenn überwiegende öffentliche oder private Interessen das gebieten, kann
+die Baubehörde bei vorspringenden Gebäudeteilen einen angemessenen
+Grenzabstand verfügen.
+2
+
+Artikel 13 Verminderter Grenzabstand: durch private Vereinbarung
 Der Grenzabstand kann auf schriftlichen Antrag der betroffenen Grundeigentümerinnen und Grundeigentümer und mit Zustimmung der Baubehörde
 herabgesetzt oder aufgehoben werden, sofern dadurch keine überwiegenden öffentlichen oder privaten Interessen beeinträchtigt werden.
-2. Abschnitt:
-
-Gebäudeabstand
-
-Artikel 14
-
-Grundsatz
-
-1 Der Gebäudeabstand entspricht der Summe der beiden Grenzabstände 6 .
-2 Der Abstand zwischen zwei Bauten auf dem gleichen Grundstück wird so
-
-gemessen, wie wenn eine Grenze dazwischen läge.
-Artikel 15
-
-Abstand zu bestehenden Bauten
-
-1 Gegenüber rechtmässig erstellten Bauten, die den Gebäudeabstand nach
-
-diesem Reglement nicht einhalten, ist ein Gebäudeabstand einzuhalten, der
-der Summe aus dem tatsächlichen Grenzabstand und jenem nach diesem
-Reglement entspricht.
-2 Wenn überwiegende öffentliche oder private Interessen bestehen, kann
-die Baubehörde diesen Gebäudeabstand verhältnismässig erhöhen.
-Artikel 16
-
-Verminderter Gebäudeabstand durch private Vereinbarung
-
-Der Gebäudeabstand kann auf schriftlichen Antrag der betroffenen Grundeigentümerinnen und Grundeigentümer und mit Zustimmung der Baubehörde herabgesetzt oder aufgehoben werden, sofern dadurch keine überwiegenden öffentlichen oder privaten Interessen beeinträchtigt werden.
-
-___________
-6
-
-Artikel 95 Absatz 2 PBG
+1
 
 4
 
+Kanton Uri
+
 40.1115
-Artikel 17
 
-Brandschutznormen
+4.2 Gebäudeabstand
+Artikel 14 Grundsatz
+1
 
+Der Gebäudeabstand entspricht der Summe der beiden Grenzabstände 3).
+
+Der Abstand zwischen zwei Bauten auf dem gleichen Grundstück wird so
+gemessen, wie wenn eine Grenze dazwischen läge.
+2
+
+Artikel 15 Abstand zu bestehenden Bauten
+Gegenüber rechtmässig erstellten Bauten, die den Gebäudeabstand nach
+diesem Reglement nicht einhalten, ist ein Gebäudeabstand einzuhalten, der
+der Summe aus dem tatsächlichen Grenzabstand und jenem nach diesem
+Reglement entspricht.
+1
+
+Wenn überwiegende öffentliche oder private Interessen bestehen, kann die
+Baubehörde diesen Gebäudeabstand verhältnismässig erhöhen.
+2
+
+Artikel 16 Verminderter Gebäudeabstand durch private Vereinbarung
+Der Gebäudeabstand kann auf schriftlichen Antrag der betroffenen Grundeigentümerinnen und Grundeigentümer und mit Zustimmung der Baubehörde herabgesetzt oder aufgehoben werden, sofern dadurch keine überwiegenden öffentlichen oder privaten Interessen beeinträchtigt werden.
+1
+
+Artikel 17 Brandschutznormen
 Die verbindlich erklärten Brandschutznormen und Brandschutzrichtlinien
 sind in jedem Fall einzuhalten.
-3. Abschnitt:
+1
 
-Gemeinsame Bestimmungen
+4.3 Gemeinsame Bestimmungen
+Artikel 18 Hinweis auf das kantonale Recht
+Die Abstandsvorschriften gegenüber Fliessgewässern, öffentlichen Verkehrsflächen, gegenüber dem Wald und dem See richten sich nach Artikel 91 ff. PBG, sofern nicht der Gebäudeabstand einen höheren Abstand ergibt. Vorbehalten bleiben die Bestimmungen über den Gewässerraum.
+1
 
-Artikel 18
+3)
 
-Hinweis auf das kantonale Recht
-
-1 Die
-
-Abstandsvorschriften gegenüber Fliessgewässern, öffentlichen Verkehrsflächen, gegenüber dem Wald und dem See richten sich nach Artikel
-91ff. PBG, sofern nicht der Gebäudeabstand einen höheren Abstand ergibt.
-Vorbehalten bleiben die Bestimmungen über den Gewässerraum.
-2 Der privatrechtliche Grenzabstand von einem Meter nach Artikel 73 des
-Einführungsgesetzes zum ZGB 7 bleibt in jedem Fall vorbehalten.
-Artikel 19
-
-Aussendämmungen
-
-Bestehende Bauten dürfen mit einer nachträglichen Aussenisolation den
-Grenz- und Gebäudeabstand um jenes Mass unterschreiten, das für eine
-ausreichende Wärmedämmung notwendig ist.
-5. Kapitel:
-
-KANTONSBEITRÄGE
-
-Artikel 20
-
-Grundsatz
-
-An die fachgerechte Erarbeitung und die Änderung von Nutzungsplanungen
-leistet der Kanton den Gemeinden 70 Prozent der Planungskosten, die aufgrund des kantonalen Richtplanes erforderlich werden 8 .
-Artikel 21
-
-Anrechenbare Planungskosten
-a) Nettokosten
-
-Beiträge werden nur an die Nettokosten gewährt, die der Gemeinde verbleiben.
-Artikel 22
-
-b) Qualifikation
-
-1 Beiträge werden nur an Lohn- und Honorarkosten für Arbeiten gewährt,
-
-die von qualifizierten Fachpersonen ausgeführt oder begleitet werden.
-2 Als qualifiziert gelten Personen, die über einen anerkannten Fachausweis
-
-oder entsprechende Berufserfahrung auf dem Gebiet der Raumplanung
-verfügen.
-___________
-7
-8
-
-EG/ZBG; RB 9.2111
-Artikel 7 Absatz 1 PBG
+Artikel 95 Absatz 2 PBG.
 
 5
 
 40.1115
-Artikel 23
 
-c) Lohn-, Honorarkosten
+Kanton Uri
 
-1 Als Lohn- oder Honorarkosten werden höchstens die Mittelwerte der Stun-
+Der privatrechtliche Grenzabstand von einem Meter nach Artikel 73 des
+Einführungsgesetzes zum ZGB (EG/ZBG, RB 9.2111) bleibt in jedem Fall
+vorbehalten.
+2
 
-denansätze des Zeittarifs nach der Ordnung der Koordinationskonferenz der
+Artikel 19 Aussendämmungen
+Bestehende Bauten dürfen mit einer nachträglichen Aussenisolation den
+Grenz- und Gebäudeabstand um jenes Mass unterschreiten, das für eine
+ausreichende Wärmedämmung notwendig ist.
+1
+
+5 Kantonsbeiträge
+Artikel 20 Grundsatz
+An die fachgerechte Erarbeitung und die Änderung von Nutzungsplanungen leistet der Kanton den Gemeinden 70 Prozent der Planungskosten, die
+aufgrund des kantonalen Richtplanes erforderlich werden4).
+1
+
+Artikel 21 Anrechenbare Planungskosten: Nettokosten
+Beiträge werden nur an die Nettokosten gewährt, die der Gemeinde verbleiben.
+1
+
+Artikel 22 Anrechenbare Planungskosten: Qualifikation
+Beiträge werden nur an Lohn- und Honorarkosten für Arbeiten gewährt, die
+von qualifizierten Fachpersonen ausgeführt oder begleitet werden.
+1
+
+Als qualifiziert gelten Personen, die über einen anerkannten Fachausweis
+oder entsprechende Berufserfahrung auf dem Gebiet der Raumplanung verfügen.
+2
+
+Artikel 23 Anrechenbare Planungskosten: Lohn-, Honorarkosten
+Als Lohn- oder Honorarkosten werden höchstens die Mittelwerte der Stundenansätze des Zeittarifs nach der Ordnung der Koordinationskonferenz der
 Bau- und Liegenschaftsorgane der öffentlichen Bauherren (KBOB) anerkannt.
-2 Nicht anerkannt werden Lohn- oder Honorarkosten für Arbeiten, die über
-die beitragsberechtigte Planung hinausgehen oder die zu den allgemeinen
-Verwaltungsaufgaben des beitragsberechtigten Gemeinwesens gehören.
-Artikel 24
+1
 
-Verfahren
-a) Gesuch
-
-1 Bevor die Planungsarbeiten aufgenommen werden, ist bei der Justizdirek-
-
-tion ein Beitragsgesuch einzureichen.
-2 Das Gesuch enthält:
-
-a) das Arbeitsprogramm;
-b) den Ablauf des Projekts und dessen Kontrolle;
-c) einen Kostenvoranschlag;
-d) einen Kostenteiler mit Angaben über Beiträge Dritter;
-e) eine Begründung über das Ausmass der Planungskosten, die aufgrund
-des kantonalen Richtplans erforderlich werden.
-Artikel 25
-
-b) Beitragsverfügung
-
-Gestützt auf das Gesuch und im Rahmen der bewilligten Kredite entscheidet die zuständige Instanz über den Kantonsbeitrag, und zwar:
-a) das Amt für Raumentwicklung über Beiträge bis 50 000 Franken;
-b) die Justizdirektion über Beiträge bis 100 000 Franken;
-c) der Regierungsrat über Beiträge über 100 000 Franken.
-Artikel 26
-
-c) Auszahlung
-
-1 Der Beitrag wird entsprechend dem Planungsfortschritt und im Rahmen
-
-der bewilligten Kredite ausbezahlt.
-bis 50 000 Franken können sofort und gesamthaft ausbezahlt
-werden, sofern die erforderlichen Kredite bewilligt sind.
-
-2 Beiträge
+4)
 
 6
 
+Artikel 7 Absatz 1 PBG.
+
+Kanton Uri
+
 40.1115
-6. Kapitel:
 
-SCHLUSSBESTIMMUNGEN
+Nicht anerkannt werden Lohn- oder Honorarkosten für Arbeiten, die über
+die beitragsberechtigte Planung hinausgehen oder die zu den allgemeinen
+Verwaltungsaufgaben des beitragsberechtigten Gemeinwesens gehören.
+2
 
-Artikel 27
+Artikel 24 Verfahren: Gesuch
+Bevor die Planungsarbeiten aufgenommen werden, ist bei der Justizdirektion ein Beitragsgesuch einzureichen.
+1
 
-Änderung bisherigen Rechts
+2
 
-…
+Das Gesuch enthält:
 
-9
+a)
+b)
+c)
+d)
+e)
 
-Artikel 28
+das Arbeitsprogramm
+den Ablauf des Projekts und dessen Kontrolle
+einen Kostenvoranschlag
+einen Kostenteiler mit Angaben über Beiträge Dritter
+eine Begründung über das Ausmass der Planungskosten, die aufgrund des kantonalen Richtplans erforderlich werden
 
-Inkrafttreten
+Artikel 25 Verfahren: Beitragsverfügung
+Gestützt auf das Gesuch und im Rahmen der bewilligten Kredite entscheidet die zuständige Instanz über den Kantonsbeitrag, und zwar:
+1
 
-Dieses Reglement tritt zusammen mit dem Planungs- und Baugesetz vom
-13. Juni 2010 in Kraft.
+a)
+b)
+c)
 
-Im Namen des Regierungsrats
-Der Landammann: Markus Züst
-Der Kanzleidirektor: Roman Balli
+das Amt für Raumentwicklung über Beiträge bis 50'000 Franken
+die Justizdirektion über Beiträge bis 100'000 Franken
+der Regierungsrat über Beiträge über 100'000 Franken
 
-Anhang
-- Begriffe, Messweisen und zulässige Masse
+Artikel 26 Verfahren: Auszahlung
+Der Beitrag wird entsprechend dem Planungsfortschritt und im Rahmen der
+bewilligten Kredite ausbezahlt.
+1
 
-___________
-9
+Beiträge bis 50'000 Franken können sofort und gesamthaft ausbezahlt werden, sofern die erforderlichen Kredite bewilligt sind.
+2
+
+6 Schlussbestimmungen
+Artikel 27 Änderung bisherigen Rechts5)
+
+5)
 
 Die Änderungen wurden in den entsprechenden Erlass eingefügt.
 
 7
 
 40.1115
-Anhang
-Begriffe, Messweisen und zulässige Masse
-1.
 
-Terrain
+Kanton Uri
 
-1.1
+Artikel 28 Inkrafttreten
+Dieses Reglement tritt zusammen mit dem Planungs- und Baugesetz vom
+13. Juni 2010 in Kraft.
+1
+
+A1 Anhang 1: Begriffe, Messweisen und zulässige Masse
+A1.1 Terrain
+Artikel A1-1
 
 Massgebendes Terrain
 
@@ -421,286 +405,500 @@ Als massgebendes Terrain gilt der natürlich gewachsene Geländeverlauf.
 Kann dieser infolge früherer Abgrabungen und Aufschüttungen nicht mehr
 festgestellt werden, ist vom natürlichen Geländeverlauf der Umgebung auszugehen. Aus planerischen oder erschliessungs-technischen Gründen kann
 das massgebende Terrain in einem Planungs- oder im Baubewilligungsverfahren abweichend festgelegt werden.
+1
+
 Bei besonderen Geländeverhältnissen, namentlich in topographisch ungünstigen Gebieten oder in Gebieten mit hohem Grundwasserspiegel, kann
 die Baubehörde das massgebende Terrain entsprechend den konkreten
 Verhältnissen abweichend von Ziffer 1.1 hievor verfügen.
-2.
+2
+
+A1.2 Gebäude
+Artikel A1-2
 
 Gebäude
 
-2.1
+Gebäude sind ortsfeste Bauten, die zum Schutz von Menschen, Tieren
+oder Sachen eine feste Überdachung und in der Regel weitere Abschlüsse
+aufweisen.
+1
 
-Gebäude
-
-Gebäude sind ortsfeste Bauten, die zum Schutz von Menschen, Tieren oder
-Sachen eine feste Überdachung und in der Regel weitere Abschlüsse aufweisen.
-2.2
+Artikel A1-3
 
 Kleinbauten
 
 Kleinbauten sind freistehende Gebäude, die in ihren Dimensionen die zulässigen Masse nicht überschreiten und die nur Nebennutzflächen enthalten.
+1
+
 Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, dürfen
-Kleinbauten höchstens eine Grundfläche von 45 m2, eine Fassadenhöhe
-von höchstens 3 m und eine Gesamthöhe von höchstens 5 m aufweisen.
-2.2.1 Kleinstbauten
-Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, sind
-Kleinstbauten Kleinbauten, deren Grundfläche höchstens 10 m2 beträgt und
-im Übrigen die Ausmasse einer Kleinbaute einhalten.
+Kleinbauten höchstens eine Grundfläche von 45 m², eine Fassadenhöhe von
+höchstens 3 m und eine Gesamthöhe von höchstens 5 m aufweisen.
+2
 
 8
 
 40.1115
-2.3
+
+Kanton Uri
+Artikel A1-4
+
+Kleinstbauten
+
+Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, sind
+Kleinstbauten Kleinbauten, deren Grundfläche höchstens 10 m² beträgt und
+im Übrigen die Ausmasse einer Kleinbaute einhalten.
+1
+
+Artikel A1-5
 
 Anbauten
 
-Anbauten sind mit einem anderen Gebäude zusammengebaut, überschreiten in ihren Dimensionen die zulässigen Masse nicht und enthalten nur Nebennutzflächen.
-Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, dürfen Anbauten höchstens eine Grundfläche von 45 m2, eine Fassadenhöhe von
+Anbauten sind mit einem anderen Gebäude zusammengebaut, überschreiten in ihren Dimensionen die zulässigen Masse nicht und enthalten nur
+Nebennutzflächen.
+1
+
+Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, dürfen Anbauten höchstens eine Grundfläche von 45 m², eine Fassadenhöhe von
 höchstens 3 m und eine Gesamthöhe von höchstens 5 m aufweisen. Sie
 dürfen in ihrer Grundfläche nicht grösser sein als das Hauptgebäude.
+2
 
-2.4
+3
+
+Skizze:
+
+Artikel A1-6
 
 Unterirdische Bauten
 
 Unterirdische Bauten sind Gebäude, die mit Ausnahme der Erschliessung
 sowie der Geländer und Brüstungen, vollständig unter dem massgebenden
 respektive unter dem tiefer gelegten Terrain liegen.
+1
 
-9
-
-40.1115
-2.5
+Artikel A1-7
 
 Unterniveaubauten
 
 Unterniveaubauten sind Gebäude, die höchstens bis zum zulässigen Mass
 über das massgebende, respektive über das tiefer gelegte Terrain hinausragen.
-Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, dürfen Unterniveaubauten im Durchschnitt höchstens 1 m und absolut höchstens 1,5
-m über das massgebende respektive über das tiefer gelegte Terrain hinausragen.
+1
 
-3.
+9
 
-Gebäudeteile
+40.1115
 
-3.1
+Kanton Uri
+
+Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, dürfen Unterniveaubauten im Durchschnitt höchstens 1 m und absolut höchstens
+1.5 m über das massgebende respektive über das tiefer gelegte Terrain hinausragen.
+2
+
+3
+
+Skizze:
+
+A1.3 Gebäudeteile
+Artikel A1-8
 
 Fassadenflucht
 
 Die Fassadenflucht ist die Mantelfläche, gebildet aus den lotrechten Geraden durch die äussersten Punkte des Baukörpers über dem massgebenden
 Terrain: Vorspringende und rückspringende Gebäudeteile werden nicht berücksichtigt.
-3.2
+1
+
+Artikel A1-9
 
 Fassadenlinie
 
 Die Fassadenlinie ist die Schnittlinie von Fassadenflucht und massgebendem Terrain.
+1
+
+Artikel A1-10 Projizierte Fassadenlinie
+Die projizierte Fassadenlinie ist die Projektion der Fassadenlinie auf die
+Ebene der amtlichen Vermessung.
+1
 
 10
 
+Kanton Uri
+2
+
+Skizze:
+
+3
+
+Skizze ebenes Gelände:
+
 40.1115
-3.3
-Projizierte Fassadenlinie
-Die projizierte Fassadenlinie ist die Projektion der Fassadenlinie auf die
-Ebene der amtlichen Vermessung.
 
 11
 
 40.1115
+4
 
-3.4
+Kanton Uri
 
-Vorspringende Gebäudeteile
+Skizze geneigtes Gelände:
 
-Vorspringende Gebäudeteile ragen höchstens bis zum zulässigen Mass (für
-die Tiefe) über die Fassadenflucht hinaus und dürfen – mit Ausnahme der
-Dachvorsprünge – das zulässige Mass (für die Breite), beziehungsweise
+Artikel A1-11 Vorspringende Gebäudeteile
+Vorspringende Gebäudeteile ragen höchstens bis zum zulässigen Mass
+(für die Tiefe) über die Fassadenflucht hinaus und dürfen – mit Ausnahme
+der Dachvorsprünge – das zulässige Mass (für die Breite), beziehungsweise
 den zulässigen Anteil bezüglich des zugehörigen Fassadenkapitels, nicht
 überschreiten.
+1
+
 Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, gelten als
 vorspringende Gebäudeteile:
-a) Gebäudeteile, wenn sie höchsten 1 m tief und 2 m breit sind;
-b) Dachvorsprünge (einschliesslich der Dachrinne), wenn sie höchstens
-um 1,5 m über die Fassadenflucht hinausragen.
+2
+
+a)
+b)
 
 12
 
+Gebäudeteile, wenn sie höchstens 1 m tief und 2 m breit sind
+Dachvorsprünge (einschliesslich der Dachrinne), wenn sie höchstens
+um 1.5 m über die Fassadenflucht hinausragen
+
+Kanton Uri
+3
+
+Skizze 1:
+
+4
+
+Skizze 2:
+
 40.1115
+
+Artikel A1-12 Rückspringende Gebäudeteile
+Rückspringende Gebäudeteile sind gegenüber der Hauptfassade zurückversetzt.
+1
+
+Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, gelten Gebäudeteile als unbedeutend rückspringende Gebäudeteile, wenn sie höchstens 1 m tief und 2 m breit sind.
+2
 
 13
 
 40.1115
-3.5
+3
 
-Rückspringende Gebäudeteile
+Kanton Uri
 
-Rückspringende Gebäudeteile sind gegenüber der Hauptfassade zurückversetzt.
-Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, gelten Gebäudeteile als unbedeutend rückspringende Gebäudeteile, wenn sie höchstens 1 m tief und 2 m breit sind.
+Skizze:
+
+A1.4 Längenbegriffe, Längenmasse
+Artikel A1-13 Gebäudelänge
+Die Gebäudelänge ist die längere Seite des flächenkleinsten Rechtecks,
+welches die projizierte Fassadenlinie umfasst.
+1
+
+Artikel A1-14 Gebäudebreite
+Die Gebäudebreite ist die kürzere Seite des flächenkleinsten Rechtecks,
+welches die projizierte Fassadenlinie umfasst.
+1
+
+2
 
 14
 
+Skizze:
+
+Kanton Uri
+
 40.1115
-4.
 
-Längenbegriffe, Längenmasse
+A1.5 Höhenbegriffe, Höhenmasse
+Artikel A1-15 Gesamthöhe
+Die Gesamthöhe ist der grösste Höhenunterschied zwischen dem höchsten Punkt der Dachkonstruktion und den lotrecht darunter liegenden Punkten
+auf dem massgebenden Terrain.
+1
 
-4.1
+Soweit die Bauordnung der Gemeinde nichts anderes bestimmt,dürfen
+technisch bedingte Dachaufbauten, wie Kamine, Lüftungsanlagen usw., die
+zulässige Gesamthöhe um höchstens 2 m überragen. Vorbehalten bleiben
+Mehrhöhen, die durch das Bundesrecht, namentlich durch die Luftreinhalteverordnung (LRV, SR 814.318.142.1), vorgeschrieben sind.
+2
 
-Gebäudelänge
+3
 
-Die Gebäudelänge ist die längere Seite des flächenkleinsten Rechtecks,
-welches die projizierte Fassadenlinie umfasst.
-4.2
-
-Gebäudebreite
-
-Die Gebäudebreite ist die kürzere Seite des flächenkleinsten Rechtecks,
-welches die projizierte Fassadenlinie umfasst.
+Skizze 1:
 
 15
 
 40.1115
-5.
+4
 
-Höhenbegriffe, Höhenmasse
+Kanton Uri
 
-5.1
+Skizze 2:
 
-Gesamthöhe
+Artikel A1-16 Fassadenhöhe
+Die Fassadenhöhe ist der grösste Höhenunterschied zwischen der Schnittlinie der Fassadenflucht mit der Oberkante der Dachkonstruktion und der dazugehörigen Fassadenlinie.
+1
 
-Die Gesamthöhe ist der grösste Höhenunterschied zwischen dem höchsten
-Punkt der Dachkonstruktion und den lotrecht darunter liegenden Punkten
-auf dem massgebenden Terrain.
-Soweit die Bauordnung der Gemeinde nichts anderes bestimmt,dürfen
-technisch bedingte Dachaufbauten, wie Kamine, Lüftungsanlagen usw., die
-zulässige Gesamthöhe um höchstens 2 m überragen. Vorbehalten bleiben
-Mehrhöhen, die durch das Bundesrecht, namentlich durch die Luftreinhalteverordnung (LRV; SR 814.318.142.1), vorgeschrieben sind.
-
-16
-
-40.1115
-5.2
-
-Fassadenhöhe
-
-Die Fassadenhöhe ist der grösste Höhenunterschied zwischen der Schnittlinie der Fassadenflucht mit der Oberkante der Dachkonstruktion und der
-dazugehörigen Fassadenlinie.
 Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, dürfen
 technisch bedingte Dachaufbauten, wie Kamine, Lüftungsanlagen usw., die
 zulässige Fassadenhöhe um höchstens 2 m überragen. Vorbehalten bleiben
 Mehrhöhen, die durch das Bundesrecht, namentlich durch die Luftreinhalteverordnung (LRV; SR 814.318.142.1), vorgeschrieben sind.
+2
+
+3
+
+16
+
+Skizze 1:
+
+Kanton Uri
+4
+
+40.1115
+
+Skizze 2:
+
+Artikel A1-17 Kniestockhöhe
+Die Kniestockhöhe ist der Höhenunterschied zwischen der Oberkante des
+Dachgeschossbodens im Rohbau und der Schnittlinie der Fassadenflucht
+mit der Oberkante der Dachkonstruktion.
+1
+
+Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, beträgt die
+Kniestockhöhe höchstens 0.8 m.Für asymmetrische Giebeldächer und für
+Pultdächer gilt Ziffer 6.3 hienach.
+2
+
+3
+
+Skizze:
 
 17
 
 40.1115
-5.3
 
-Kniestockhöhe
+Kanton Uri
 
-Die Kniestockhöhe ist der Höhenunterschied zwischen der Oberkante des
-Dachgeschossbodens im Rohbau und der Schnittlinie der Fassadenflucht
-mit der Oberkante der Dachkonstruktion.
-Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, beträgt die
-Kniestockhöhe höchstens 0,8 m.Für asymmetrische Giebeldächer und für
-Pultdächer gilt Ziffer 6.3 hienach.
-
-5.4
-
-Lichte Höhe
-
+Artikel A1-18 Lichte Höhe
 Die lichte Höhe ist der Höhenunterschied zwischen der Oberkante des fertigen Bodens und der Unterkante der fertigen Decke bzw. Balkenlage, wenn
 die Nutzbarkeit eines Geschosses durch die Balkenlage bestimmt wird.
+1
+
 Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, beträgt die
-lichte Höhe für Räume mit Wohnnutzung mindestens 2,30 m. In Räumen mit
+lichte Höhe für Räume mit Wohnnutzung mindestens 2.3 m. In Räumen mit
 Dachschräge muss sie auf mindestens der Hälfte der Wohnfläche eingehalten sein.
+2
 
-5.5
+3
 
-Geschosshöhe
+Skizze:
 
+Artikel A1-19 Geschosshöhe
 Die Geschosshöhe ist die Höhe von Oberkante bis Oberkante fertigem Boden.
-18
+1
 
-40.1115
-6.
-
-Geschosse
-
-6.1
-
-Vollgeschosse
-
+A1.6 Geschosse
+Artikel A1-20 Vollgeschosse
 Vollgeschosse sind alle Geschosse von Gebäuden ausser Unter-, Dachund Attikageschosse.
+1
+
 Bei zusammengebauten Gebäuden und bei Gebäuden, die in der Höhe
 oder in der Situation gestaffelt sind, wird die Vollgeschosszahl für jeden Gebäudeteil bzw. für jedes Gebäude separat ermittelt.
+2
+
+18
+
+Kanton Uri
+3
+
+40.1115
+
+Skizze:
+
+Artikel A1-21 Untergeschosse
+Untergeschosse sind Geschosse, bei denen die Oberkante des fertigen
+Bodens, gemessen in der Fassadenflucht, im Mittel höchstens bis zum zulässigen Mass über die Fassadenlinie hinausragt.
+1
+
+Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, dürfen Untergeschosse im Durchschnitt höchstens 1 m und absolut höchstens 1.5 m
+über das massgebende respektive über das tiefer gelegte Terrain hinausragen.
+2
+
+3
+
+Skizze 1:
 
 19
 
 40.1115
-6.2
+4
 
-Untergeschosse
+Skizze 2:
 
-Untergeschosse sind Geschosse, bei denen die Oberkante des fertigen Bodens, gemessen in der Fassadenflucht, im Mittel höchstens bis zum zulässigen Mass über die Fassadenlinie hinausragt.
-Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, dürfen Untergeschosse im Durchschnitt höchstens 1 m und absolut höchstens 1,5 m
-über das massgebende respektive über das tiefer gelegte Terrain hinausragen.
+5
+
+Skizze 3:
+
+Kanton Uri
+
+Artikel A1-22 Dachgeschosse
+Dachgeschosse sind Geschosse, deren Kniestockhöhen das zulässige
+Mass nicht überschreiten.
+1
+
+Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, richtet
+sich die zulässige Kniestockhöhe nach Ziffer 5.3 hievor. Bei asymmetrischen
+Giebeldächern oder bei Pultdächern, die nach Gemeinderecht zulässig sind,
+beträgt die kleine Kniestockhöhe 0.8 m und die grosse 2.3 m.
+2
 
 20
 
+Kanton Uri
+3
+
+Skizze 1:
+
+4
+
+Skizze 2:
+
+5
+
+Skizze 3:
+
 40.1115
-6.3
 
-Dachgeschosse
-
-Dachgeschosse sind Geschosse, deren Kniestockhöhen das zulässige
-Mass nicht überschreiten.
-Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, richtet sich
-die zulässige Kniestockhöhe nach Ziffer 5.3 hievor. Bei asymmetrischen
-Giebeldächern oder bei Pultdächern, die nach Gemeinderecht zulässig sind,
-beträgt die kleine Kniestockhöhe 0,8 m und die grosse 2,30 m.
+Artikel A1-23 Attikageschosse
+Attikageschosse sind auf Flachdächern aufgesetzte, zusätzliche Geschosse. Das Attikageschoss muss bei mindestens einer ganzen Fassade gegenüber dem darunter liegenden Geschoss um ein festgelegtes Mass zurückversetzt sein.
+1
 
 21
 
 40.1115
-6.4
 
-Attikageschosse
+Kanton Uri
 
-Attikageschosse sind auf Flachdächern aufgesetzte, zusätzliche Geschosse. Das Attikageschoss muss bei mindestens einer ganzen Fassade gegenüber dem darunter liegenden Geschoss um ein festgelegtes Mass zurückversetzt sein.
 Soweit die Bauordnung der Gemeinde nichts anderes bestimmt, muss das
 Attikageschoss bei mindestens einer ganzen Fassade gegenüber dem darunter liegenden Geschoss um 3 m zurückversetzt sein.
+2
+
+3
+
+Skizze 1:
+
+4
+
+Skizze 2:
+
+A1.7 Abstände und Abstandsbereiche
+Artikel A1-24 Grenzabstand
+Der Grenzabstand ist die Entfernung zwischen der projizierten Fassadenlinie und der Parzellengrenze.
+1
 
 22
 
+Kanton Uri
+
 40.1115
-7.
 
-Abstände und Abstandsbereiche
-
-7.1
-
-Grenzabstand
-
-Der Grenzabstand ist die Entfernung zwischen der projizierten Fassadenlinie und der Parzellengrenze.
-7.2
-
-Gebäudeabstand
-
+Artikel A1-25 Gebäudeabstand
 Der Gebäudeabstand ist die Entfernung zwischen den projizierten Fassadenlinien zweier Gebäude.
-7.3
+1
 
-Baulinien
+Artikel A1-26 Baulinien
+Baulinien begrenzen die Bebauung und dienen insbesondere der Sicherung bestehender und geplanter Anlagen und Flächen sowie der baulichen
+Gestaltung.
+1
 
-Baulinien begrenzen die Bebauung und dienen insbesondere der Sicherung
-bestehender und geplanter Anlagen und Flächen sowie der baulichen Gestaltung.
+2
+
+Skizze:
+
+Artikel A1-27 Baubereich
+Der Baubereich umfasst den bebaubaren Bereich, der abweichend von Abstandsvorschriften und Baulinien in einem Nutzungsplanverfahren festgelegt
+wird. IVHB – Anhang 1: Begriffe und Messweisen Seite 5.
+1
 
 23
 
 40.1115
-7.4
-
-Baubereich
-
-Der Baubereich umfasst den bebaubaren Bereich, der abweichend von Abstandsvorschriften und Baulinien in einem Nutzungsplanverfahren festgelegt
-wird. IVHB – Anhang 1: Begriffe und Messweisen Seite 5
+2
 
 24
+
+Skizze:
+
+Kanton Uri
+
+40.1115
+
+Kanton Uri
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+CRS Fundstelle
+
+06.12.2011
+
+01.01.2012
+
+Erlass
+
+Erstfassung
+
+AB 16.12.2011
+
+07.11.2017
+
+01.01.2018
+
+Titel 1a
+
+eingefügt
+
+AB 17.11.2017
+
+25
+
+40.1115
+
+Kanton Uri
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+CRS Fundstelle
+
+Erlass
+
+06.12.2011
+
+01.01.2012
+
+Erstfassung
+
+AB 16.12.2011
+
+Titel 1a
+
+07.11.2017
+
+01.01.2018
+
+eingefügt
+
+AB 17.11.2017
+
+26
