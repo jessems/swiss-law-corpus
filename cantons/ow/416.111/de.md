@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "416.111"
 title: "Ausführungsbestimmungen über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/66297/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/236799/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12871"
 format: "pdf"
 ---
@@ -12,16 +12,10 @@ format: "pdf"
 416.111
 Ausführungsbestimmungen
 über die Berufsbildung und die Weiterbildung
-vom 27. März 2007 (Stand 1. Januar 2014)
+vom 27. März 2007 (Stand 1. Januar 2018)
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung des Bundesgesetzes über die
-(Berufsbildungsgesetz, BBG) vom 13. Dezember 20021),
-
-Berufsbildung
-
-gestützt auf Artikel 41 Absatz 3, Artikel 98 Absatz 2, Artikel 104,
-Artikel 107 Absatz 2, Artikel 119, Artikel 121 Absatz 7 Buchstaben d bis g
-sowie Artikel 132 Absatz 3 Buchstabe b des Bildungsgesetzes (BiG) vom
+in Ausführung des Bundesgesetzes über die Berufsbildung (Berufsbildungsgesetz, BBG) vom 13. Dezember 20021),
+gestützt auf Artikel 41 Absatz 3, Artikel 98 Absatz 2, Artikel 104, Artikel 107 Absatz 2, Artikel 119, Artikel 121 Absatz 7 Buchstaben d bis g sowie Artikel 132 Absatz 3 Buchstabe b des Bildungsgesetzes (BiG) vom
 16. März 20062) und Artikel 25 Absatz 2 der Bildungsverordnung (BiV)
 vom 16. März 20063),
 beschliesst:
@@ -32,45 +26,26 @@ Zusammenarbeit
 
 1
 
-Der Kanton arbeitet zur Erfüllung
-Berufsbildungspartnern zusammen.
-
-der
-
-Aufgaben
-
-mit
-
-den
-
+Der Kanton arbeitet zur Erfüllung der Aufgaben mit den Berufsbildungspartnern zusammen.
 2
 
-Der Kanton wirkt in interkantonalen Gremien mit und sorgt durch
-Vereinbarungen und Absprachen für den bedarfsgerechten Zugang der
-Bevölkerung zu Bildungseinrichtungen.
+Der Kanton wirkt in interkantonalen Gremien mit und sorgt durch Vereinbarungen und Absprachen für den bedarfsgerechten Zugang der Bevölkerung zu Bildungseinrichtungen.
 Art. 2
 
 Aus- und Weiterbildungsangebote
 
 1
 
-Der
-Kanton
-führt
-folgende
-Angebote
-am
-Berufsund
-Weiterbildungszentrum (BWZ):
+Der Kanton führt folgende Angebote am Berufs- und Weiterbildungszentrum (BWZ):
 a.
 Brückenangebote gemäss den Ausführungsbestimmungen über die
 Brückenangebote4);
 b.
 Anlehren;
-1
-2
-3
-4
+1)
+2)
+3)
+4)
 
 SR 412.10
 GDB 410.1
@@ -86,20 +61,13 @@ e.
 f.
 g.
 
-zweijährige berufliche Grundbildungen mit eidgenössischem
-Berufsattest;
-drei- und vierjährige Grundbildungen mit eidgenössischem
-Fähigkeitszeugnis;
+zweijährige berufliche Grundbildungen mit eidgenössischem Berufsattest;
+drei- und vierjährige Grundbildungen mit eidgenössischem Fähigkeitszeugnis;
 Berufsmaturität gemäss den Ausführungsbestimmungen über die
 Berufsmaturitätsschule5);
 Vorbereitungsangebote für Berufs- und höhere Fachprüfungen in
 den Bereichen Hauswirtschaft und Landwirtschaft;
-Weiterbildungsangebote
-gemäss
-Art.
-36
-dieser
-Ausführungsbestimmungen.
+Weiterbildungsangebote gemäss Art. 36 dieser Ausführungsbestimmungen.
 
 Art. 3
 
@@ -111,11 +79,9 @@ Das Amt für Berufsbildung kann im Rahmen der Zuständigkeitsordnung
 und der verfügbaren Mittel Projekte durchführen oder Dritte unterstützen
 wenn:
 a.
-die Ziele des Projekts der Berufsbildung oder der Weiterbildung
-dienen;
+die Ziele des Projekts der Berufsbildung oder der Weiterbildung dienen;
 b.
-das Projekt den inhaltlichen und formalen Anforderungen zur
-Erreichung der Projektziele genügt;
+das Projekt den inhaltlichen und formalen Anforderungen zur Erreichung der Projektziele genügt;
 c.
 eine wirkungsorientierte Erfolgskontrolle gewährleistet ist.
 Art. 4
@@ -124,8 +90,7 @@ Amt für Berufsbildung
 
 1
 
-Das Amt für Berufsbildung vollzieht die Gesetzgebung über die
-Berufsbildung, soweit die Aufgaben nicht Dritten übertragen sind.
+Das Amt für Berufsbildung vollzieht die Gesetzgebung über die Berufsbildung, soweit die Aufgaben nicht Dritten übertragen sind.
 2. Berufliche Grundbildung
 2.1. Bildung in beruflicher Praxis
 Art. 5
@@ -141,7 +106,7 @@ a.
 Verbesserung des Übertritts;
 b.
 Begleitung und Beratung von Lehrbetrieben;
-5
+5)
 
 2
 
@@ -172,8 +137,7 @@ Beginn der Berufslehre
 1
 
 Die berufliche Grundbildung beginnt frühestens jeweils am 1. Juli und
-spätestens bei Unterrichtsaufnahme der Berufsfachschule im Kanton
-Obwalden. Über Ausnahmen entscheidet das Amt für Berufsbildung nach
+spätestens bei Unterrichtsaufnahme der Berufsfachschule im Kanton Obwalden. Über Ausnahmen entscheidet das Amt für Berufsbildung nach
 Anhörung der betroffenen Lernorte.
 Art. 8
 
@@ -181,9 +145,8 @@ Lehr- und Praktikumsvertrag
 
 1
 
-Der Lehrvertrag ist mit dem vom Kanton zur Verfügung gestellten
-Vertragsformular abzuschliessen und dem Amt für Berufsbildung in der
-Regel vor Beginn der Ausbildung einzureichen.
+Der Lehrvertrag ist mit dem vom Kanton zur Verfügung gestellten Vertragsformular abzuschliessen und dem Amt für Berufsbildung in der Regel
+vor Beginn der Ausbildung einzureichen.
 2
 
 Die Genehmigung des Lehr- und Praktikumsvertrags erfolgt, wenn die
@@ -194,8 +157,7 @@ Begleitung und Aufsicht
 
 1
 
-Das Amt für Berufsbildung begleitet und überwacht die Bildung in
-beruflicher Praxis. Es:
+Das Amt für Berufsbildung begleitet und überwacht die Bildung in beruflicher Praxis. Es:
 a.
 ergreift Massnahmen der Aufsicht im Sinne von Art. 24 BBG;
 b.
@@ -203,8 +165,7 @@ genehmigt und widerruft die Lehr- und Praktikumsverträge;
 c.
 berät und begleitet die Lehrvertragsparteien;
 d.
-sorgt für die Koordination zwischen den an der beruflichen
-Grundbildung beteiligten Personen und Organisationen;
+sorgt für die Koordination zwischen den an der beruflichen Grundbildung beteiligten Personen und Organisationen;
 e.
 erteilt, verweigert und entzieht die Bildungsbewilligung;
 f.
@@ -218,21 +179,15 @@ Ausbildungsverhältnisse pro Lehrbetrieb in einem Lehrberuf;
 416.111
 h.
 
-entscheidet über die Befreiung von Lernenden und über die
-Gewährung von Erleichterungen beim Qualifikationsverfahren und
-dem entsprechenden Berufsfachschulunterricht;
+entscheidet über die Befreiung von Lernenden und über die Gewährung von Erleichterungen beim Qualifikationsverfahren und dem entsprechenden Berufsfachschulunterricht;
 i.
 entscheidet über den Besuch von Freikursen und Stützkursen bei
 Uneinigkeit zwischen den Beteiligten;
-k. * entscheidet über die fachkundige individuelle Begleitung in der
-zweijährigen Grundbildung mit Attest;
-l. * sorgt für ein angemessenes Case Management gemäss Art. 9a
-dieser Ausführungsbestimmungen.
+k. * entscheidet über die fachkundige individuelle Begleitung in der zweijährigen Grundbildung mit Attest;
+l. * sorgt für ein angemessenes Case Management gemäss Art. 9a dieser Ausführungsbestimmungen.
 2
 
-Die Anbieter der Bildung in beruflicher Praxis haben dem Amt für
-Berufsbildung die erforderlichen Auskünfte zu erteilen und den Besuch
-der Lernorte zu gewähren.
+Die Anbieter der Bildung in beruflicher Praxis haben dem Amt für Berufsbildung die erforderlichen Auskünfte zu erteilen und den Besuch der Lernorte zu gewähren.
 Art. 9a *
 
 Case Management Berufsbildung Obwalden (CMBB OW)
@@ -240,9 +195,8 @@ Case Management Berufsbildung Obwalden (CMBB OW)
 1
 
 Das Amt für Berufsbildung kann im Rahmen von Case Management
-Berufsbildung Obwalden Jugendlichen mit einer Mehrfachproblematik
-eine Begleitung und Unterstützung anbieten (Hilfe zur Selbsthilfe), mit
-dem Ziel eine berufliche Grundbildung erfolgreich abzuschliessen.
+Berufsbildung Obwalden Jugendlichen mit einer Mehrfachproblematik eine Begleitung und Unterstützung anbieten (Hilfe zur Selbsthilfe), mit dem
+Ziel eine berufliche Grundbildung erfolgreich abzuschliessen.
 2
 
 Case Management Berufsbildung Obwalden beginnt frühestens mit der
@@ -250,14 +204,7 @@ Standortbestimmung im 8. Schuljahr und endet spätestens mit Erreichen
 des 20. Altersjahres.
 3
 
-Das Amt für Berufsbildung erstellt ein Vorgehenskonzept, das vom
-Bildungsund
-Kulturdepartement
-zu
-genehmigen
-ist.
-Das
-Vorgehenskonzept enthält Aussagen insbesondere:
+Das Amt für Berufsbildung erstellt ein Vorgehenskonzept, das vom Bildungs- und Kulturdepartement zu genehmigen ist. Das Vorgehenskonzept enthält Aussagen insbesondere:
 a.
 zu den beteiligten Personen wie CM-Leiterin beziehungsweise CMLeiter, CM-Manager und CM-Begleitpersonen, ihren Aufgaben und
 Kompetenzen;
@@ -273,8 +220,7 @@ f.
 zu den Kosten.
 4
 
-Case Management Berufsbildung Obwalden ist in der Regel für die
-Beteiligten kostenlos.
+Case Management Berufsbildung Obwalden ist in der Regel für die Beteiligten kostenlos.
 
 4
 
@@ -286,41 +232,27 @@ Bildungsbewilligung
 1
 
 Das Amt für Berufsbildung erteilt Anbietern der Bildung in beruflicher
-Praxis die Bildungsbewilligung, wenn die gesetzlichen Anforderungen
-erfüllt sind.
+Praxis die Bildungsbewilligung, wenn die gesetzlichen Anforderungen erfüllt sind.
 2
 
-Die Bildungsbewilligung kann mit Auflagen verbunden werden,
-insbesondere wenn der Lehrbetrieb noch nicht alle Anforderungen erfüllt.
+Die Bildungsbewilligung kann mit Auflagen verbunden werden, insbesondere wenn der Lehrbetrieb noch nicht alle Anforderungen erfüllt.
 3
 
 Sieht die vom Bundesamt erlassene Bildungsverordnung vor, dass für
 die Berufsbildnerinnen und Berufsbildner ein Abschluss der höheren
-Berufsbildung erforderlich ist, so kann die Bildungsbewilligung aus
-wichtigen
-Gründen,
-insbesondere
-bei
-einem
-Mangel
-an
-Ausbildungsplätzen in der beruflichen Praxis und nach Anhörung der
-zuständigen Organisation der Arbeitswelt, auf Gesuch hin trotz fehlendem
-Abschluss erteilt werden, wenn die für die Bildung in beruflicher Praxis
-zuständige Person:
+Berufsbildung erforderlich ist, so kann die Bildungsbewilligung aus wichtigen Gründen, insbesondere bei einem Mangel an Ausbildungsplätzen in
+der beruflichen Praxis und nach Anhörung der zuständigen Organisation
+der Arbeitswelt, auf Gesuch hin trotz fehlendem Abschluss erteilt werden,
+wenn die für die Bildung in beruflicher Praxis zuständige Person:
 a.
 über ein eidgenössisches Fähigkeitszeugnis im betreffenden Beruf
-oder einen gleichwertigen Abschluss verfügt und mindestens seit
-einem Jahr im Ausbildungsbetrieb tätig ist und
+oder einen gleichwertigen Abschluss verfügt und mindestens seit einem Jahr im Ausbildungsbetrieb tätig ist und
 b.
 mindestens eine fünfjährige einschlägige Berufserfahrung hat oder
-mindestens eine dreijährige einschlägige Berufserfahrung mit
-Führungsfunktion in einem entsprechenden Betrieb nachweist.
+mindestens eine dreijährige einschlägige Berufserfahrung mit Führungsfunktion in einem entsprechenden Betrieb nachweist.
 4
 
-Das Amt für Berufsbildung kann zur Abklärung der gesetzlichen
-Anforderungen für die Bildungsbewilligung Fachberater beiziehen. Diese
-werden analog der Prüfungsexperten entschädigt.
+Das Amt für Berufsbildung kann zur Abklärung der gesetzlichen Anforderungen für die Bildungsbewilligung Fachberater beiziehen. Diese werden analog der Prüfungsexperten entschädigt.
 Art. 11
 
 Überschreitung der bewilligten Höchstzahl
@@ -328,10 +260,8 @@ Art. 11
 1
 
 Die bewilligte Höchstzahl der Ausbildungsverhältnisse pro Lehrbetrieb in
-einem Lehrberuf kann vom Amt für Berufsbildung gegenüber den
-Vorgaben der jeweiligen Bildungsverordnung in begründeten Fällen, in
-der Regel nach Anhörung der zuständigen Organisation der Arbeitswelt,
-erhöht werden.
+einem Lehrberuf kann vom Amt für Berufsbildung gegenüber den Vorgaben der jeweiligen Bildungsverordnung in begründeten Fällen, in der Regel nach Anhörung der zuständigen Organisation der Arbeitswelt, erhöht
+werden.
 Art. 12
 
 Kurse für Berufsbildnerinnen und Berufsbildner
@@ -344,15 +274,13 @@ Kursen für Berufsbildnerinnen und Berufsbildner.
 
 Die Berufsbildnerinnen und Berufsbildner haben die Kurse gemäss den
 Vorgaben des Bundes zu besuchen.
-
-5
-
-416.111
 3
 
 Das Amt für Berufsbildung kann vollständig oder teilweise vom Besuch
-der Bildungsgänge befreien, falls die notwendigen Kompetenzen
-anderweitig erworben worden sind.
+der Bildungsgänge befreien, falls die notwendigen Kompetenzen anderweitig erworben worden sind.
+5
+
+416.111
 Art. 13
 
 Übertragung an Dritte
@@ -363,29 +291,14 @@ Das Amt für Berufsbildung kann die Durchführung von Kursen Dritten
 übertragen, sofern diese die festgelegten Qualitätsanforderungen erfüllen.
 2
 
-Die Kurse sind
-durchzuführen.
+Die Kurse sind unter Aufsicht des Amtes für Berufsbildung durchzuführen.
 Art. 14
-
-unter
-
-Aufsicht
-
-des
-
-Amtes
-
-für
-
-Berufsbildung
 
 Kursausweis
 
 1
 
-Den Teilnehmerinnen und Teilnehmern von kantonalen oder in
-kantonalem Auftrag durchgeführten Kursen für Berufsbildnerinnen und
-Berufsbildner stellt das Amt für Berufsbildung einen Kursausweis aus.
+Den Teilnehmerinnen und Teilnehmern von kantonalen oder in kantonalem Auftrag durchgeführten Kursen für Berufsbildnerinnen und Berufsbildner stellt das Amt für Berufsbildung einen Kursausweis aus.
 2.2. Überbetriebliche Kurse
 Art. 15
 
@@ -393,38 +306,26 @@ Aufgaben des Kantons
 
 1
 
-Das
-Amt
-für
-Berufsbildung
-unterstützt
-die
-Durchführung
-überbetrieblicher Kurse durch die Organisationen der Arbeitswelt mittels
-Beratung, Beiträgen und Förderung der Zusammenarbeit beim
-Kursangebot.
+Das Amt für Berufsbildung unterstützt die Durchführung überbetrieblicher Kurse durch die Organisationen der Arbeitswelt mittels Beratung,
+Beiträgen und Förderung der Zusammenarbeit beim Kursangebot.
 2
 
 Beiträge werden ausgerichtet, wenn die Angebote den Vorschriften und
-Qualitätsanforderungen der jeweiligen Bildungsverordnungen des
-Bundesamtes und den entsprechenden Bildungsplänen genügen. Für
-neue Angebote werden Beiträge nur dann ausgerichtet, wenn die
-bestehenden Angebote den ausgewiesenen Bedarf nicht decken.
+Qualitätsanforderungen der jeweiligen Bildungsverordnungen des Bundesamtes und den entsprechenden Bildungsplänen genügen. Für neue
+Angebote werden Beiträge nur dann ausgerichtet, wenn die bestehenden
+Angebote den ausgewiesenen Bedarf nicht decken.
 3
 
-Das Amt für Berufsbildung ermöglicht bei Bedarf den Besuch
-ausserkantonaler Kurse. Es kann bei fehlenden Trägerschaften in
-Zusammenarbeit mit Anbietern der Bildung in beruflicher Praxis selbst
-Kurse anbieten.
+Das Amt für Berufsbildung ermöglicht bei Bedarf den Besuch ausserkantonaler Kurse. Es kann bei fehlenden Trägerschaften in Zusammenarbeit
+mit Anbietern der Bildung in beruflicher Praxis selbst Kurse anbieten.
 4
 5
 
 Im Übrigen gelten die Bestimmungen über die Aufsicht sinngemäss.
 
-Bei Mängeln ergreift das Amt für Berufsbildung die notwendigen
-Massnahmen. Es kann im Bedarfsfall die Durchführung überbetrieblicher
-Kurse anderen Organisationen der Arbeitswelt, Berufsfachschulen oder
-Dritten übertragen.
+Bei Mängeln ergreift das Amt für Berufsbildung die notwendigen Massnahmen. Es kann im Bedarfsfall die Durchführung überbetrieblicher Kurse
+anderen Organisationen der Arbeitswelt, Berufsfachschulen oder Dritten
+übertragen.
 
 6
 
@@ -436,16 +337,12 @@ Berufsfachschulen
 
 1
 
-Die Berufsfachschulen vermitteln den Unterricht der beruflichen
-Grundbildung im Rahmen der kantonalen Bedürfnisse und der regionalen
-Absprachen.
+Die Berufsfachschulen vermitteln den Unterricht der beruflichen Grundbildung im Rahmen der kantonalen Bedürfnisse und der regionalen Absprachen.
 2
 
-Die Berufsfachschule arbeitet eng mit den Organisationen der
-überbetrieblichen Kurse zusammen und unterstützt die Durchführung der
-Kurse mittels Informationen und durch organisatorische Massnahmen.
-Die Infrastruktur der Berufsfachschule steht, sofern verfügbar, für
-überbetriebliche Kurse gegen Entschädigung zur Verfügung.
+Die Berufsfachschule arbeitet eng mit den Organisationen der überbetrieblichen Kurse zusammen und unterstützt die Durchführung der Kurse
+mittels Informationen und durch organisatorische Massnahmen. Die Infrastruktur der Berufsfachschule steht, sofern verfügbar, für überbetriebliche
+Kurse gegen Entschädigung zur Verfügung.
 Art. 17
 
 Interkantonale Fachkurse
@@ -461,41 +358,29 @@ Schulort
 1
 
 Das Amt für Berufsbildung bestimmt die Schulorte für die einzelnen
-Berufe; vorbehalten bleiben Schulorte interkantonaler Fachkurse und
-ausserkantonaler Schulorte, die durch interkantonale Absprachen
-festgelegt werden.
+Berufe; vorbehalten bleiben Schulorte interkantonaler Fachkurse und ausserkantonaler Schulorte, die durch interkantonale Absprachen festgelegt
+werden.
 Art. 19
 
 Schulbesuch
 
 1
 
-Das Amt für Berufsbildung meldet die Lernenden
-Genehmigung des Lehrvertrags bei der Berufsfachschule an.
-
-nach
-
-der
-
+Das Amt für Berufsbildung meldet die Lernenden nach der Genehmigung des Lehrvertrags bei der Berufsfachschule an.
 2
 
-Können sich die Lehrvertragsparteien über den Besuch von
-Förderangeboten oder der Berufsmaturitätsschule nicht einigen, so
-entscheidet das Amt für Berufsbildung.
+Können sich die Lehrvertragsparteien über den Besuch von Förderangeboten oder der Berufsmaturitätsschule nicht einigen, so entscheidet das
+Amt für Berufsbildung.
 Art. 20
 
 Bildungserfolg
 
 1
 
-Ist der Bildungserfolg der Lernenden gefährdet, so sorgt die
-Berufsfachschule für den notwendigen Kontakt zum Lehrbetrieb sowie zur
-gesetzlichen Vertretung minderjähriger Lernender und zieht das Amt für
-Berufsbildung bei. *
+Ist der Bildungserfolg der Lernenden gefährdet, so sorgt die Berufsfachschule für den notwendigen Kontakt zum Lehrbetrieb sowie zur gesetzlichen Vertretung minderjähriger Lernender und zieht das Amt für Berufsbildung bei. *
 2
 
-In schwerwiegenden Fällen kann das Rektorat den Widerruf der
-Genehmigung des Lehrvertrags beim Amt für Berufsbildung beantragen.
+In schwerwiegenden Fällen kann das Rektorat den Widerruf der Genehmigung des Lehrvertrags beim Amt für Berufsbildung beantragen.
 7
 
 416.111
@@ -505,31 +390,21 @@ Disziplin und Massnahmen
 
 1
 
-Das Rektorat und die Lehrpersonen benachrichtigen spätestens bei
-wiederholten disziplinarischen Verstössen den Lehrbetrieb sowie die
-Erziehungsberechtigten minderjähriger Lernender. *
+Das Rektorat und die Lehrpersonen benachrichtigen spätestens bei wiederholten disziplinarischen Verstössen den Lehrbetrieb sowie die Erziehungsberechtigten minderjähriger Lernender. *
 Art. 22
 
 Dispensation
 
 1
 
-Die Bewilligung von Dispensationsgesuchen
-Einverständnis des Lehrbetriebs.
+Die Bewilligung von Dispensationsgesuchen benötigt auch das Einverständnis des Lehrbetriebs.
 Art. 23
-
-benötigt
-
-auch
-
-das
 
 Aufgaben und Zuständigkeit des Rektorats
 
 1
 
-Die Aufgaben und die Zuständigkeit des Rektorats des Berufs- und
-Weiterbildungszentrums richten sich sinngemäss nach Art. 127 BiG.
+Die Aufgaben und die Zuständigkeit des Rektorats des Berufs- und Weiterbildungszentrums richten sich sinngemäss nach Art. 127 BiG.
 2
 
 Das Rektorat des Berufs- und Weiterbildungszentrums ist insbesondere
@@ -542,14 +417,8 @@ Zuständigkeit und Zusammenarbeit
 1
 
 Das Amt für Berufsbildung ist für die Koordination und Organisation der
-Prüfungen
-oder
-anderer
-anerkannter
-Qualifikationsverfahren
-verantwortlich. Die Koordination und Organisation erfolgen in
-Zusammenarbeit mit den Organisationen der Arbeitswelt und anderen
-Kantonen.
+Prüfungen oder anderer anerkannter Qualifikationsverfahren verantwortlich. Die Koordination und Organisation erfolgen in Zusammenarbeit mit
+den Organisationen der Arbeitswelt und anderen Kantonen.
 Art. 25
 
 Übertragung der Qualifikationsverfahren
@@ -564,10 +433,8 @@ Art. 26
 
 Organisation und Durchführung
 
-Das Amt für Berufsbildung überwacht den Vollzug der gesetzlichen
-Bestimmungen sowie die Einhaltung der Anordnungen und Weisungen.
-Es vertritt den Kanton im Zusammenhang mit Qualifikationsverfahren
-gegenüber dem Bund und anderen Kantonen.
+Das Amt für Berufsbildung überwacht den Vollzug der gesetzlichen Bestimmungen sowie die Einhaltung der Anordnungen und Weisungen. Es
+vertritt den Kanton im Zusammenhang mit Qualifikationsverfahren gegenüber dem Bund und anderen Kantonen.
 
 8
 
@@ -585,17 +452,14 @@ erlässt die notwendigen Anordnungen und Weisungen;
 d.
 erstellt jährlich das Prüfungsprogramm;
 e.
-stellt das eidgenössische Berufsattest und das eidgenössische
-Fähigkeitszeugnis sowie allfällige kantonale Ausweise aus.
+stellt das eidgenössische Berufsattest und das eidgenössische Fähigkeitszeugnis sowie allfällige kantonale Ausweise aus.
 Art. 27
 
 Benutzung der Infrastruktur
 
 1
 
-Bei Bedarf sind die verfügbaren Räume und Einrichtungen von
-überbetrieblichen Kursen und Berufsfachschulen gegen entsprechende
-Abgeltung auch für Qualifikationsverfahren zur Verfügung zu stellen.
+Bei Bedarf sind die verfügbaren Räume und Einrichtungen von überbetrieblichen Kursen und Berufsfachschulen gegen entsprechende Abgeltung auch für Qualifikationsverfahren zur Verfügung zu stellen.
 Art. 28
 
 Verhinderung
@@ -603,15 +467,13 @@ Verhinderung
 1
 
 Wer ein Qualifikationsverfahren oder Teile davon aus wichtigen Gründen
-nicht antreten oder zu Ende führen kann, hat die Prüfungsleitung
-umgehend zu informieren und gegebenenfalls ein Arztzeugnis
-beizubringen. Das Amt für Berufsbildung kann bei begründeter Absenz
-besondere Nachprüfungen anordnen.
+nicht antreten oder zu Ende führen kann, hat die Prüfungsleitung umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen.
+Das Amt für Berufsbildung kann bei begründeter Absenz besondere
+Nachprüfungen anordnen.
 2
 
-Bei unbegründeter Absenz hat die angemeldete Person die
-verursachten Kosten zu tragen. Die verpassten Teile des
-Qualifikationsverfahren gelten als nicht bestanden.
+Bei unbegründeter Absenz hat die angemeldete Person die verursachten Kosten zu tragen. Die verpassten Teile des Qualifikationsverfahren
+gelten als nicht bestanden.
 Art. 29
 
 Anrechnung von Lernleistungen
@@ -660,33 +522,18 @@ Anerkennung und Controlling
 
 1
 
-Bildungsgänge an einer höheren Fachschule bedürfen einer
-eidgenössischen Anerkennung. Entsprechende Gesuche sind gemäss
-den Vorgaben des Bundes dem Amt für Berufsbildung einzureichen.
+Bildungsgänge an einer höheren Fachschule bedürfen einer eidgenössischen Anerkennung. Entsprechende Gesuche sind gemäss den Vorgaben des Bundes dem Amt für Berufsbildung einzureichen.
 2
 
-Das Amt für Berufsbildung
-Bundesvorschriften.
+Das Amt für Berufsbildung sorgt für die Einhaltung der Bundesvorschriften.
 Art. 32
 
-sorgt
-
-für
-
-die
-
-Einhaltung
-
-der
-
-Vorbereitungsangebote für eidgenössische Berufs- und
-höhere Fachprüfungen
+Vorbereitungsangebote für eidgenössische Berufs- und höhere Fachprüfungen
 
 1
 
 Berufsverbände, weitere Bildungsinstitutionen sowie subsidiär auch
-kantonale Berufsfachschulen können Vorbereitungsangebote für
-eidgenössische Berufs- und höhere Fachprüfungen bereitstellen.
+kantonale Berufsfachschulen können Vorbereitungsangebote für eidgenössische Berufs- und höhere Fachprüfungen bereitstellen.
 4. Weiterbildung
 Art. 33
 1
@@ -698,8 +545,7 @@ Der Kanton führt eine Fachstelle für Weiterbildung.
 2
 
 Die Fachstelle für Weiterbildung fördert die Zusammenarbeit unter den
-Institutionen der Weiterbildung durch Information und Beiträge im
-Rahmen der verfügbaren Mittel.
+Institutionen der Weiterbildung durch Information und Beiträge im Rahmen der verfügbaren Mittel.
 3
 
 Die Fachstelle für Weiterbildung vertritt den Kanton in regionalen und
@@ -714,11 +560,8 @@ Anbieter
 
 1
 
-Weiterbildungsangebote können von Berufsfachschulen,
-Fachschulen oder von Dritten angeboten werden.
+Weiterbildungsangebote können von Berufsfachschulen, höheren Fachschulen oder von Dritten angeboten werden.
 Art. 35
-
-höheren
 
 Förderungs- und Beitragskriterien
 
@@ -726,8 +569,7 @@ Förderungs- und Beitragskriterien
 
 Von besonderem öffentlichen Interesse gemäss Art. 115 Abs. 2 BiG sind
 Angebote und Massnahmen, die zur Integration des Individuums in die
-Gesellschaft und in die Arbeitswelt beitragen. Gefördert werden
-insbesondere Angebote und Massnahmen:
+Gesellschaft und in die Arbeitswelt beitragen. Gefördert werden insbesondere Angebote und Massnahmen:
 a.
 für situationsbedingt benachteiligte Bevölkerungsgruppen;
 b.
@@ -738,8 +580,7 @@ zur Unterstützung von Personen, welche von tief greifenden
 wirtschaftlichen oder technologischen Veränderungen betroffen sind.
 2
 
-In der Regel werden Beiträge ausgerichtet, wenn folgende Kriterien
-erfüllt sind:
+In der Regel werden Beiträge ausgerichtet, wenn folgende Kriterien erfüllt sind:
 a.
 das Angebot oder die Massnahme den Anforderungen gemäss Art.
 35 Abs. 1 dieser Ausführungsbestimmungen entspricht;
@@ -755,9 +596,8 @@ Kantonale Angebote
 1
 
 Das Berufs- und Weiterbildungszentrum führt Weiterbildungsangebote in
-den Bereichen Sprache, Informatik und betriebswirtschaftliche
-Grundlagen. Diese Angebote ergänzen jene der Berufsverbände und der
-privaten Anbieter.
+den Bereichen Sprache, Informatik und betriebswirtschaftliche Grundlagen. Diese Angebote ergänzen jene der Berufsverbände und der privaten
+Anbieter.
 2
 
 Der Kanton kann gegen Entschädigung Räume und Einrichtungen für
@@ -781,29 +621,19 @@ Aufgaben
 
 1
 
-Die Berufs- und Weiterbildungsberatung unterstützt Jugendliche,
-Erwachsene und beteiligte Dritte beim Berufswahlprozess, der Wahl einer
+Die Berufs- und Weiterbildungsberatung unterstützt Jugendliche, Erwachsene und beteiligte Dritte beim Berufswahlprozess, der Wahl einer
 Aus- und Weiterbildung sowie bei der Laufplangestaltung durch:
 a.
 Bereitstellen und Vermitteln von neutralen Informationen,
 b.
 persönliche, vertrauliche Beratung,
 c.
-Information
-und
-Beratung
-bei
-der
-Validierung
-von
-Bildungsleistungen,
+Information und Beratung bei der Validierung von Bildungsleistungen,
 d.
 Förderung des Berufswahlprozesses innerhalb der Sekundarstufe I.
 2
 
-Die Berufs- und Weiterbildungsberatung erhebt Daten über die
-Anschlusslösungen der Schülerinnen und Schüler am Ende der
-obligatorischen Schulzeit.
+Die Berufs- und Weiterbildungsberatung erhebt Daten über die Anschlusslösungen der Schülerinnen und Schüler am Ende der obligatorischen Schulzeit.
 Art. 39
 
 Zusammenarbeit
@@ -816,22 +646,15 @@ den Arbeitsmarktbehörden sowie den Berufs- und Laufbahnberatungen
 anderer Kantone zusammen.
 2
 
-Information und Beratung zu Berufen, die ein Studium an einer
-universitären Hochschule erfordern, werden nach Möglichkeit in
-Zusammenarbeit mit dem Kanton Nidwalden sichergestellt.
+Information und Beratung zu Berufen, die ein Studium an einer universitären Hochschule erfordern, werden nach Möglichkeit in Zusammenarbeit
+mit dem Kanton Nidwalden sichergestellt.
 Art. 40
 
 Kosten
 
 1
 
-Die
-Kosten
-des
-Grundangebotes
-an
-Beratungsund
-Informationsleistungen für Personen aller Bildungsstufen trägt der Kanton.
+Die Kosten des Grundangebotes an Beratungs- und Informationsleistungen für Personen aller Bildungsstufen trägt der Kanton.
 2
 
 Erweiterte und vertiefende Angebote können kostenpflichtig sein. Diese
@@ -858,25 +681,15 @@ Art. 42
 
 1
 
-Der Regierungsrat kann Aufgaben
-Weiterbildung an Dritte übertragen.
+Der Regierungsrat kann Aufgaben der Berufsbildung und der Weiterbildung an Dritte übertragen.
 Art. 43
-
-der
-
-Berufsbildung
-
-und
-
-der
 
 Anerkennung
 
 1
 
 Abschlüsse privater Bildungsanbieter können anerkannt werden, wenn
-diese die gesetzlichen Vorgaben erfüllen und über ein anerkanntes
-Qualitätslabel verfügen.
+diese die gesetzlichen Vorgaben erfüllen und über ein anerkanntes Qualitätslabel verfügen.
 Art. 44
 
 Aufsicht
@@ -890,14 +703,12 @@ Berufsbildung.
 
 Bei Mängeln oder Verstössen ordnet das Amt für Berufsbildung nach
 vorgängiger Anhörung der privaten Bildungsanbieter gegebenenfalls
-Massnahmen an. Das Amt für Berufsbildung kann dem Regierungsrat
-Antrag stellen, die Bewilligung bzw. die Anerkennung zu entziehen, wenn
-die gesetzlichen Anforderungen nicht erfüllt sind.
+Massnahmen an. Das Amt für Berufsbildung kann dem Regierungsrat Antrag stellen, die Bewilligung bzw. die Anerkennung zu entziehen, wenn die
+gesetzlichen Anforderungen nicht erfüllt sind.
 3
 
 Private Bildungsanbieter, bei welchen Mängel festgestellt wurden, haben
-die Kosten des Aufsichtsverfahrens und notwendiger Massnahmen zu
-tragen.
+die Kosten des Aufsichtsverfahrens und notwendiger Massnahmen zu tragen.
 Art. 45
 
 Beiträge an private Bildungsanbieter
@@ -910,8 +721,7 @@ die Angebote einem öffentlichen Bedürfnis entsprechen;
 b.
 die Angebote allgemein offen stehen;
 c.
-die privaten Bildungsanbieter während mindestens vier Jahren
-erfolgreich als Bildungsinstitution tätig waren.
+die privaten Bildungsanbieter während mindestens vier Jahren erfolgreich als Bildungsinstitution tätig waren.
 7. Finanzierung
 Art. 46
 
@@ -931,36 +741,14 @@ b.
 den Berufsfachschul- und Berufsmaturitätsunterricht an kantonalen
 Schulen;
 c.
-die
-Durchführung
-von
-Prüfungen
-und
-anderen
-Qualifikationsverfahren der beruflichen Grundbildung, soweit diese
-Ausführungsbestimmungen keine abweichenden Bestimmungen
-enthalten;
+die Durchführung von Prüfungen und anderen Qualifikationsverfahren der beruflichen Grundbildung, soweit diese Ausführungsbestimmungen keine abweichenden Bestimmungen enthalten;
 d.
-die
-schulisch
-organisierte
-Grundbildung
-in
-kantonalen
-Vollzeitschulen oder kantonalen Lehrwerkstätten;
+die schulisch organisierte Grundbildung in kantonalen Vollzeitschulen oder kantonalen Lehrwerkstätten;
 e.
 die höhere Berufsbildung an kantonalen Berufsfachschulen sowie an
 kantonalen höheren Fachschulen;
-f. * die Bildung von Berufsbildungsverantwortlichen, namentlich
-Prüfungsexpertinnen und Prüfungsexperten (Art. 47 BBG);
-g. * das
-Case
-Management
-gemäss
-Art.
-9a
-dieser
-Ausführungsbestimmungen.
+f. * die Bildung von Berufsbildungsverantwortlichen, namentlich Prüfungsexpertinnen und Prüfungsexperten (Art. 47 BBG);
+g. * das Case Management gemäss Art. 9a dieser Ausführungsbestimmungen.
 2
 
 Die Finanzierung kann in Form von Pauschalen erfolgen.
@@ -970,22 +758,12 @@ Art. 47
 
 Kantonsbeiträge
 
-Der Kanton leistet Beiträge gemäss den Bundesvorgaben und den
-interkantonalen Vereinbarungen und Empfehlungen an:
+Der Kanton leistet Beiträge gemäss den Bundesvorgaben und den interkantonalen Vereinbarungen und Empfehlungen an:
 a.
-die fachkundige individuelle Begleitung von Lernenden in der
-zweijährigen beruflichen Grundbildung bis zu 100 Prozent (Art. 18
-BBG);
+die fachkundige individuelle Begleitung von Lernenden in der zweijährigen beruflichen Grundbildung bis zu 100 Prozent (Art. 18 BBG);
 b.
-überbetriebliche
-Kurse
-nach
-Massgabe
-der
-in
-den
-Bildungsverordnungen vorgeschriebenen Anzahl Kursstunden bis zu
-50 Prozent (Art. 23 BBG);
+überbetriebliche Kurse nach Massgabe der in den Bildungsverordnungen vorgeschriebenen Anzahl Kursstunden bis zu 50 Prozent
+(Art. 23 BBG);
 c.
 vorbereitende Kurse für die eidgenössischen Berufsprüfungen und
 die eidgenössischen höheren Fachprüfungen bis zu 50 Prozent (Art.
@@ -1000,23 +778,18 @@ f.
 obligatorische Kurse für Berufsbildnerinnen und Berufsbildner bis zu
 80 Prozent (Art. 45 BBG);
 g.
-Projekte gemäss Art. 3 dieser Ausführungsbestimmungen. Die
-Beiträge an Dritte decken höchstens 60 Prozent der Kosten;
+Projekte gemäss Art. 3 dieser Ausführungsbestimmungen. Die Beiträge an Dritte decken höchstens 60 Prozent der Kosten;
+h.
+private Bildungsinstitutionen in der Grundbildung, für die der Bund
+eine Pauschale pro Studierende entrichtet, mit höchstens
+Fr. 4 000.– pro Studierenden. Die kantonalen Aufwendungen müssen abgegolten sein.
 
 14
 
 416.111
-h.
-
-private Bildungsinstitutionen in der Grundbildung, für die der Bund
-eine Pauschale pro Studierende entrichtet, mit höchstens
-Fr. 4 000.– pro Studierenden. Die kantonalen Aufwendungen
-müssen abgegolten sein.
-
 2
 
-Die Kantonsbeiträge können in Form von Pauschalen ausgerichtet
-werden.
+Die Kantonsbeiträge können in Form von Pauschalen ausgerichtet werden.
 Art. 48
 
 Investitionsbeiträge
@@ -1026,8 +799,7 @@ Investitionsbeiträge
 Für Investitionen in Gebäude und Mobiliar von Organisationen der
 Arbeitswelt und privaten Anbieterinnen und Anbietern, welche im Auftrag
 des Kantons Leistungen in der beruflichen Grundbildung und der höheren
-Berufsbildung erbringen, leistet der Kanton Investitionsbeiträge. Diese
-decken höchstens 50 Prozent der Kosten.
+Berufsbildung erbringen, leistet der Kanton Investitionsbeiträge. Diese decken höchstens 50 Prozent der Kosten.
 2
 
 Gesuche um Investitionsbeiträge sind beim Amt für Berufsbildung nach
@@ -1038,10 +810,9 @@ Kostentragung im Qualifikationsverfahren
 
 1
 
-In der Regel verzichtet der Kanton auf die Weiterverrechnung der
-Kosten für Prüfungsmaterial und für Prüfungsräume an die Lehrbetriebe.
-In begründeten Fällen, insbesondere bei hohen Beträgen, kann das Amt
-für Berufsbildung von diesem Grundsatz abweichen. *
+Die Kosten für Prüfungsmaterial und für Prüfungsräume werden an die
+Lehrbetriebe weiterverrechnet. In begründeten Fällen kann das Amt für
+Berufsbildung von diesem Grundsatz abweichen. *
 2
 
 Die Entschädigung der Kommission für Qualifikationsverfahren und der
@@ -1050,9 +821,7 @@ richtet sich nach den Bestimmungen für die kantonale Verwaltung. *
 3
 
 Kandidatinnen und Kandidaten ohne Lehrvertrag wird das erforderliche
-Material sowie allfällige zusätzliche Kosten ganz oder teilweise in
-Rechnung gestellt. Die Bezahlung der Kosten ist Voraussetzung für die
-Zulassung zum Qualifikationsverfahren.
+Material sowie allfällige zusätzliche Kosten ganz oder teilweise in Rechnung gestellt. Die Bezahlung der Kosten ist Voraussetzung für die Zulassung zum Qualifikationsverfahren.
 Art. 50
 
 Beitragsverfügung und -verfahren
@@ -1062,10 +831,6 @@ Beitragsverfügung und -verfahren
 Das Bildungs- und Kulturdepartement verfügt die Höhe der Beiträge und
 legt die Auflagen fest. Die Gesuchstellenden gewähren ihm Einblick in die
 Rechnungsführung.
-
-15
-
-416.111
 8. Übergangs- und Schlussbestimmungen
 Art. 51
 
@@ -1076,6 +841,10 @@ Art. 51
 Für Bildungsangebote, die vom Bund gestützt auf Art. 73 BBG und die
 dazugehörigen Vollzugsbestimmungen finanziert werden, gelten bis Ende
 2007 die bisherigen kantonalen Finanzierungsregelungen.
+
+15
+
+416.111
 Art. 52
 
 Ablösung und Aufhebung bisherigen Rechts
@@ -1090,8 +859,7 @@ die Vollziehungsverordnung zur Bundesgesetzgebung über die
 Berufsbildung (Berufsbildungsverordnung) vom 8. September
 19956);
 b.
-die Verordnung über die Berufsbildung des Landwirts und der
-Bäuerin vom 30. Juni 19787);
+die Verordnung über die Berufsbildung des Landwirts und der Bäuerin vom 30. Juni 19787);
 c.
 die Verordnung über die hauswirtschaftliche Weiterbildung vom 13.
 November 19878).
@@ -1099,24 +867,12 @@ November 19878).
 
 Es werden aufgehoben:
 a.
-die
-Ausführungsbestimmungen
-über
-die
-Berufsbildung
-(übergangsrechtliche Bestimmungen über die Organe der
-Berufsbildung und die Zuständigkeiten) vom 4. Juli 2006 9);
+die Ausführungsbestimmungen über die Berufsbildung (übergangsrechtliche Bestimmungen über die Organe der Berufsbildung und die
+Zuständigkeiten) vom 4. Juli 20069);
 b
-die
-Ausführungsbestimmungen
-über
-Gebühren
-und
-Entschädigungen im Berufsbildungsbereich vom 14. Oktober
-199710);
+die Ausführungsbestimmungen über Gebühren und Entschädigungen im Berufsbildungsbereich vom 14. Oktober 199710);
 c.
-die Ausführungsbestimmungen über die Kostgelder an der
-landwirtschaftlichen Schule in Giswil vom 15. September 1992 11);
+die Ausführungsbestimmungen über die Kostgelder an der landwirtschaftlichen Schule in Giswil vom 15. September 199211);
 d.
 die Ausführungsbestimmungen über Kurs- und Schulgelder an der
 hauswirtschaftlichen Fachschule vom 28. Juni 199412).
@@ -1127,13 +883,13 @@ Inkrafttreten
 
 Diese Ausführungsbestimmungen treten am 1. April 2007 in Kraft.
 
-6
-7
-8
-9
-10
-11
-12
+6)
+7)
+8)
+9)
+10)
+11)
+12)
 
 16
 
@@ -1151,20 +907,18 @@ Ursprüngliche Fundstelle: OGS 2007, 15
 geändert durch
 - Nachtrag vom 19. August 2008, in Kraft rückwirkend seit 1. August 2008
 (OGS 2008, 64),
-- die Ausführungsbestimmungen über die Kantonsschule vom 25.
-November 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 100),
+- die Ausführungsbestimmungen über die Kantonsschule vom 25. November 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 100),
 - Nachtrag vom 12. Mai 2009, in Kraft seit 1. August 2009 (OGS 2009,
 25),
 - Nachtrag vom 17. März 2009, in Kraft seit 1. Januar 2010 (OGS 2009,
 16),
-- die Ausführungsbestimmungen über die Kantonsschule
-(Organisationsstatut) vom 20. Juni 2011, in Kraft seit 1. August 2011
-(OGS 2011, 35),
-- die AB zur V betreffend die Einführung des Kindes- und
-Erwachsenenschutzrechts vom 26. Juni 2012, in Kraft seit 1. Januar 2013
+- die Ausführungsbestimmungen über die Kantonsschule (Organisationsstatut) vom 20. Juni 2011, in Kraft seit 1. August 2011 (OGS 2011, 35),
+- die AB zur V betreffend die Einführung des Kindes- und Erwachsenenschutzrechts vom 26. Juni 2012, in Kraft seit 1. Januar 2013
 (OGS 2012, 48),
 - Nachtrag vom 26. März 2013, in Kraft seit 1. Januar 2014 (OGS 2013,
-22)
+22),
+- Nachtrag vom 12. September 2017, in Kraft seit 1. Januar 2018 (OGS
+2017, 46)
 
 17
 
@@ -1237,6 +991,14 @@ OGS 2013, 22
 
 01.01.2014
 
+eingefügt
+
+OGS 2013, 22
+
+12.09.2017
+
+01.01.2018
+
 Erlass
 Art. 49 Abs. 1
 Art. 23 Abs. 2
@@ -1252,10 +1014,11 @@ Art. 46 Abs. 1,
 f.
 Art. 46 Abs. 1,
 g.
+Art. 49 Abs. 1
 
-eingefügt
+geändert
 
-OGS 2013, 22
+OGS 2017, 46
 
 18
 
@@ -1285,6 +1048,7 @@ Art. 46 Abs. 1,
 f.
 Art. 46 Abs. 1,
 g.
+Art. 49 Abs. 1
 Art. 49 Abs. 1
 Art. 49 Abs. 2
 
@@ -1341,15 +1105,19 @@ eingefügt
 OGS 2013, 22
 
 19.08.2008
+12.09.2017
 17.03.2009
 
 01.08.2008
+01.01.2018
 01.01.2010
 
 geändert
 geändert
+geändert
 
 OGS 2008, 64
+OGS 2017, 46
 OGS 2009, 16
 
 19
