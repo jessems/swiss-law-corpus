@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.133"
 title: "Ausführungsbestimmungen zur Verordnung über Leistungsangebote in den Bereichen Sozialpädagogik, Sonderschulung und Förderung von Menschen mit einer Behinderung"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/70147/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/236791/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13845"
 format: "pdf"
 ---
@@ -14,25 +14,25 @@ Ausführungsbestimmungen
 zur Verordnung über Leistungsangebote in den
 Bereichen Sozialpädagogik, Sonderschulung und
 Förderung von Menschen mit einer Behinderung
-vom 30. November 2010 (Stand 1. August 2016)
+vom 30. November 2010 (Stand 1. Januar 2018)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 10 Absatz 3 der Verordnung über Leistungsangebote
 in den Bereichen Sozialpädagogik, Sonderschulung und Förderung von
-Menschen mit einer Behinderung vom 28. Oktober 2010 (Verordnung) 1),
+Menschen mit einer Behinderung vom 28. Oktober 2010 (Verordnung)1),
 beschliesst:
 1. Organisation und Zuständigkeiten
 Art. 1
 
-Sicherheits- und Justizdepartement
+Sicherheits- und Sozialdepartement2)
 
 1
 
-Das Sicherheits- und Justizdepartement ist zuständig für:
+Das Sicherheits- und Sozialdepartement ist zuständig für:
 a.
 die Antragstellung für den Erlass des Behindertenkonzepts und der
 Bedarfsplanung gemäss Bundesgesetz über die Institutionen zur
 Förderung der Eingliederung von invaliden Personen (IFEG) vom
-6. Oktober 20062);
+6. Oktober 20063);
 b.
 die Antragstellung für die Anerkennung und den Entzug der Anerkennung von Leistungsangeboten gemäss Art. 2 Abs. 1 Bst. a und d
 der Verordnung;
@@ -45,7 +45,11 @@ für Leistungsangebote gemäss Art. 2 Abs. 1 Bst. a und d der Verordnung.
 1)
 2)
 
+3)
+
 GDB 410.13
+Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2022 angepasst (OGS 2022, 20). Die
+Anpassung wurde im ganzen Erlass vorgenommen.
 SR 831.26
 
 OGS 2010, 82
@@ -72,10 +76,10 @@ Sozialamt
 
 1
 
-Dem Sozialamt obliegt als Verbindungsstelle gemäss der Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE) 3) insbesondere der
+Dem Sozialamt obliegt als Verbindungsstelle gemäss der Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE)4) insbesondere der
 Vollzug der IVSE, der unmittelbare Verkehr mit den anderen kantonalen
-Verbindungsstellen und den Leistungserbringerinnen und Leistungserbringern gemäss Art. 2 der Verordnung und, soweit diese Ausführungsbestimmungen oder die Gesetzgebung nicht ausdrücklich eine andere Stelle als
-zuständig erklären, der Vollzug der Verordnung.
+Verbindungsstellen und den Leistungserbringerinnen und Leistungserbringern gemäss Art. 2 der Verordnung und, soweit diese Ausführungsbestimmungen oder die Gesetzgebung nicht ausdrücklich eine andere Stelle
+als zuständig erklären, der Vollzug der Verordnung.
 2
 
 Die Verbindungsstelle nimmt folgende Aufgaben im Rahmen von Leistungsangeboten gemäss Art. 2 Abs. 1 Bst. a und d der Verordnung wahr:
@@ -101,7 +105,7 @@ sowie über die Qualität der Dienstleistungen;
 h.
 die Aufsicht über Angebote mit einer Betriebsbewilligung.
 
-3)
+4)
 
 2
 
@@ -187,7 +191,7 @@ anteilmässig abgerechnet.
 5
 
 Die beherbergende Institution ist beim Aufnahmeverfahren sowie mindestens einmal jährlich verpflichtet abzuklären, ob eine Anspruchsberechtigung für Hilflosenentschädigung und weitere Beiträge gemäss
-Art. 42ter Abs. 2 des Bundesgesetzes über die Invalidenversicherung 4)
+Art. 42ter Abs. 2 des Bundesgesetzes über die Invalidenversicherung 5)
 besteht und falls ja, sind diese Beiträge bei den Erziehungsberechtigten
 zusätzlich zu erheben.
 Art. 7
@@ -201,15 +205,25 @@ einer Behinderung anerkannt sind, beträgt der Selbstbehalt gemäss Art. 7
 der Verordnung pro Kalendertag Fr. 115.–.
 2
 
-Die beherbergende Institution ist beim Aufnahmeverfahren sowie mindestens einmal jährlich verpflichtet abzuklären, ob eine Anspruchsberechtigung für Hilflosenentschädigung besteht und falls ja, den entsprechenden Betrag pro Aufenthaltstag bei der betreuten Person zusätzlich zu erheben.
+Für Menschen mit einer Beeinträchtigung, welche nicht im Wohnheim
+leben, aber einer Tagesbetreuung bedürfen und im arbeitsfähigen Alter
+sind, beträgt der Selbstbehalt Fr. 45.– pro Tag und Fr. 20.–. pro Halbtag
+(bis 5 Stunden), zuzüglich Transport- und Verpflegungskosten. *
+3
 
-4)
+Für Menschen mit einer Beeinträchtigung, welche nicht im Wohnheim
+leben, aber einer Tagesbetreuung bedürfen und im AHV-Alter sind, beträgt der Selbstbehalt Fr. 85.– pro Tag und Fr. 20.– pro Halbtag (bis 5
+Stunden), zuzüglich Transport- und Verpflegungskosten. *
+5)
 
 4
 
 SR 831.20
 
 410.133
+4
+
+Die beherbergende Institution ist beim Aufnahmeverfahren sowie mindestens einmal jährlich verpflichtet abzuklären, ob eine Anspruchsberechtigung für Hilflosenentschädigung besteht und falls ja, den entsprechenden Betrag pro Aufenthaltstag bei der betreuten Person zusätzlich zu erheben. *
 3. Schlussbestimmungen
 Art. 8
 
@@ -218,7 +232,7 @@ Aufhebung bisherigen Rechts
 1
 
 Die Ausführungsbestimmungen über die Kost- und Schulgeldbeiträge für
-Kinder- und Jugendheime sowie Behinderteneinrichtungen vom 18. November 20085)werden aufgehoben.
+Kinder- und Jugendheime sowie Behinderteneinrichtungen vom 18. November 20086)werden aufgehoben.
 Art. 9
 1
 
@@ -231,9 +245,11 @@ Ursprüngliche Fundstelle: OGS 2010, 82
 Ursprüngliches Inkrattreten: 1. Januar 2011
 geändert durch:
 - Nachtrag vom 31. Mai 2016, in Kraft seit 1. August 2016 (OGS 2016,
-39)
+39),
+- Nachtrag vom 12. Juni 2017, in Kraft seit 1. Januar 2018 (OGS 2017,
+41)
 
-5)
+6)
 
 OGS 2008, 114
 5
@@ -247,27 +263,46 @@ Inkrafttreten
 
 Element
 
+Änderung
+
+Fundstelle
+
 30.11.2010
 31.05.2016
 31.05.2016
+12.06.2017
+12.06.2017
+12.06.2017
 
 01.01.2011
 01.08.2016
 01.08.2016
+01.01.2018
+01.01.2018
+01.01.2018
 
 Erlass
+Art. 6 Abs. 1, a.
+Art. 6 Abs. 1, b.
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Art. 7 Abs. 4
+
 Erstfassung
-Art. 6 Abs. 1, a. geändert
-Art. 6 Abs. 1, b. geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
-6
-
-Änderung
-
-Fundstelle
 OGS 2010, 82
 OGS 2016, 39
 OGS 2016, 39
+OGS 2017, 41
+OGS 2017, 41
+OGS 2017, 41
+
+6
 
 410.133
 
@@ -276,27 +311,45 @@ Element
 
 Beschluss
 
-Erlass
-30.11.2010
-Art. 6 Abs. 1, a. 31.05.2016
-Art. 6 Abs. 1, b. 31.05.2016
-
 Inkrafttreten
 
 Änderung
 
 Fundstelle
 
+Erlass
+Art. 6 Abs. 1, a.
+Art. 6 Abs. 1, b.
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Art. 7 Abs. 4
+
+30.11.2010
+31.05.2016
+31.05.2016
+12.06.2017
+12.06.2017
+12.06.2017
+
 01.01.2011
 01.08.2016
 01.08.2016
+01.01.2018
+01.01.2018
+01.01.2018
 
 Erstfassung
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
 
 OGS 2010, 82
 OGS 2016, 39
 OGS 2016, 39
+OGS 2017, 41
+OGS 2017, 41
+OGS 2017, 41
 
 7
