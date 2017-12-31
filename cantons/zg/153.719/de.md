@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.719"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Kindes- Erwachsenenschutz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/118526/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/118530/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21513"
 format: "pdf"
 ---
@@ -16,17 +16,17 @@ Kanton Zug
 Verfügung über die Delegation von
 Entscheidungsbefugnissen der Direktion des Innern an das
 Amt für Kindes­ Erwachsenenschutz
-Vom 24. Januar 2013 (Stand 1. Januar 2013)
+Vom 24. Januar 2013 (Stand 1. Januar 2018)
 
 Die Direktion des Innern des Kantons Zug,
 gestützt auf §§ 5 Abs. 1 und 6 Abs. 2 des Gesetzes über die Organisation
 der Staatsverwaltung vom 29. Oktober 1998 (Organisationsgesetz) 1),
 § 5 Abs. 1 Ziff. 5–7 des Gesetzes betreffend die Einführung des Schweizeri­
 schen Zivilgesetzbuches für den Kanton Zug vom 17. August 1911 (EG
-ZGB)2), § 4 Abs. 1 Bst. r) der Delegationsverordnung vom 23. November
-1999 (DelV)3) sowie § 4 Abs. 1 Bst. b)–d) und Abs. 3 der Verordnung über
+ZGB)2), § 4 Abs. 1 Ziff. 11 der Delegationsverordnung (DelV) vom 28. No­
+vember 20173) sowie § 4 Abs. 1 Bst. b)–d) und Abs. 3 der Verordnung über
 die Aufnahme von Kindern zur Pflege und zur Adoption vom 7. Mai 1985
-(Pflege­ und Adoptionskinderverordnung, PAKV)4),
+(Pflege­ und Adoptionskinderverordnung, PAKV)4), *
 verfügt:
 § 1
 1
@@ -104,18 +104,23 @@ BGS 213.41
 Änderungstabelle ­ Nach Beschluss
 Beschluss
 24.01.2013
+28.11.2017
 
 Inkrafttreten
 01.01.2013
+01.01.2018
 
 Element
 Erlass
+Ingress
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 2013/006
+GS 2017/076
 
 3
 
@@ -124,17 +129,22 @@ GS 2013/006
 Änderungstabelle ­ Nach Artikel
 Element
 Erlass
+Ingress
 
 4
 
 Beschluss
 24.01.2013
+28.11.2017
 
 Inkrafttreten
 01.01.2013
+01.01.2018
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 2013/006
+GS 2017/076
