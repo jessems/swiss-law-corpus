@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "721.115"
 title: "Kantonale Grundbuchverordnung"
 lang: "de"
-version: "2015-10-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/721.115/versions/2137/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/721.115/versions/2537/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1418"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Kantonale Grundbuchverordnung \*
 
 (KGBV)
 
-Vom 18.03.2009 (Stand 01.10.2015)
+Vom 18.03.2009 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 136, 145 und 170 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911[^1] und § 7 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^2], \*
+gestützt auf die §§ 85 und 87 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. Juni 2017[^1] und § 7 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^2], \*
 
 beschliesst:
 
@@ -115,6 +115,7 @@ Dr. Grünenfelder
 | 29.10.2014 | 01.01.2015 | § 3a | eingefügt | 2014/6-11 |
 | 06.05.2015 | 01.10.2015 | Erlasstitel | geändert | 2015/4-01 |
 | 06.05.2015 | 01.10.2015 | § 1a | eingefügt | 2015/4-01 |
+| 27.09.2017 | 01.01.2018 | Ingress | geändert | 2017/9-15 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -123,6 +124,7 @@ Dr. Grünenfelder
 | Erlass | 18.03.2009 | 01.07.2009 | Erstfassung | 2009 S. 126 |
 | Erlasstitel | 06.05.2015 | 01.10.2015 | geändert | 2015/4-01 |
 | Ingress | 29.10.2014 | 01.01.2015 | geändert | 2014/6-11 |
+| Ingress | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
 | § 1a | 06.05.2015 | 01.10.2015 | eingefügt | 2015/4-01 |
 | § 2 Abs. 1 | 26.10.2011 | 01.01.2012 | geändert | 2011/6-16 |
 | § 3 Abs. 1 | 26.10.2011 | 01.01.2012 | geändert | 2011/6-16 |
@@ -130,6 +132,6 @@ Dr. Grünenfelder
 | § 4 Abs. 1 | 26.10.2011 | 01.01.2012 | geändert | 2011/6-16 |
 | § 5 | 26.10.2011 | 01.01.2012 | aufgehoben | 2011/6-16 |
 
-[^1]: SAR 210.100
+[^1]: SAR 210.300
 [^2]: SAR 271.200
 [^3]: SR 211.432.1
