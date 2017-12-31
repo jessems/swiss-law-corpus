@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "121.3"
 title: "Gesetz betreffend Erwerb und Verlust des Gemeinde- und des Kantonsbürgerrechts"
 lang: "de"
-version: "2009-09-27"
-source: "https://www.lexfind.ch/tolv/110048/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/243405/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20610"
 format: "pdf"
 ---
@@ -17,10 +17,10 @@ Gesetz
 betreffend Erwerb und Verlust des Gemeinde- und des
 Kantonsbürgerrechts
 (Bürgerrechtsgesetz)
-Vom 3. September 1992 (Stand 27. September 2009)
+Vom 3. September 1992 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 41 Bst. b der Kantonsverfassung,
+gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung, *
 beschliesst:
 
 1. Begriffe
@@ -89,7 +89,6 @@ nachweisen kann.
 Ehegatten
 1
 Ehegatten können individuell eingebürgert werden.
-
 2
 
 121.3
@@ -166,10 +165,10 @@ allfälligen ausserordentlichen Aufwand.
 Der Bürgerrat kann das Einbürgerungsverfahren von der Leistung eines
 Kostenvorschusses abhängig machen.
 2
-Wird innert der angesetzten Frist der Vorschuss nicht geleistet, besteht kein
-Anspruch auf die Durchführung des Einbürgerungsverfahrens. Diese Folge
-ist der Partei mit der Aufforderung zur Leistung des Vorschusses schriftlich
-mitzuteilen.
+Wird innert der angesetzten Frist der Vorschuss nicht geleistet, besteht
+kein Anspruch auf die Durchführung des Einbürgerungsverfahrens. Diese
+Folge ist der Partei mit der Aufforderung zur Leistung des Vorschusses
+schriftlich mitzuteilen.
 
 4
 
@@ -181,7 +180,7 @@ Die Bürgergemeinden haben ein Reglement zu erlassen, worin im Rahmen
 dieses Gesetzes die Voraussetzungen für die Erteilung des Gemeindebürgerrechts und die Grundsätze für die Bemessung sowie die Höhe der Gebühren
 festzulegen sind. *
 2
-Das Reglement bedarf der Genehmigung des Regierungsrates.
+Das Reglement bedarf der Genehmigung des Regierungsrates.3) *
 § 16 *
 Zuständigkeit und Verfahren
 1
@@ -209,8 +208,12 @@ Adresse der eingebürgerten Personen umfassen.
 § 18
 Voraussetzungen
 1
-Bürgern anderer Kantone und Ausländern kann das Kantonsbürgerrecht erteilt werden, wenn sie die Voraussetzungen hinsichtlich Eignung nach § 5
+Bürgern anderer Kantone und Ausländern kann das Kantonsbürgerrecht
+erteilt werden, wenn sie die Voraussetzungen hinsichtlich Eignung nach § 5
 und Wohnsitzerfordernissen nach §§ 9 bis 12 erfüllen und ihnen das Bürgerrecht einer zugerischen Gemeinde erteilt worden ist. *
+3)
+
+Delegation an die Direktion des Innern für die Genehmigung von gemeindlichen Einbürgerungsreglementen, sofern diese vorbehaltlos erfolgen können (§ 4 Abs. 1 Ziff. 13 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
 
 5
 
@@ -227,10 +230,10 @@ allfälligen ausserordentlichen Aufwand.
 1
 Die Direktion des Innern kann das Einbürgerungsverfahren von der Leistung eines Kostenvorschusses abhängig machen.
 2
-Wird innert der angesetzten Frist der Vorschuss nicht geleistet, besteht kein
-Anspruch auf die Durchführung des Einbürgerungsverfahrens. Diese Folge
-ist der Partei mit der Aufforderung zur Leistung des Vorschusses schriftlich
-mitzuteilen.
+Wird innert der angesetzten Frist der Vorschuss nicht geleistet, besteht
+kein Anspruch auf die Durchführung des Einbürgerungsverfahrens. Diese
+Folge ist der Partei mit der Aufforderung zur Leistung des Vorschusses
+schriftlich mitzuteilen.
 § 20 *
 
 …
@@ -240,8 +243,8 @@ Zuständigkeit und Verfahren
 1
 Die Direktion des Innern prüft die Eignung des Bewerbers (§ 5) und die
 Erfüllung der Wohnsitzerfordernisse (§§ 9 bis 12). Erachtet sie eine oder
-mehrere Voraussetzungen als nicht erfüllt, eröffnet sie dies dem Bewerber in
-einer beschwerdefähigen Verfügung.
+mehrere Voraussetzungen als nicht erfüllt, eröffnet sie dies dem Bewerber
+in einer beschwerdefähigen Verfügung.
 2
 Sind die Voraussetzungen erfüllt, entscheidet im Übrigen der Regierungsrat über die Einbürgerung.
 3
@@ -322,15 +325,15 @@ um Erteilung der eidgenössischen Einbürgerungsbewilligung der Gemeinderat und 
 § 30 *
 Beschwerderecht
 1
-Entscheide des Bürgerrates, des Regierungsrates und der Direktion des Innern können nach Massgabe des Verwaltungsrechtspflegegesetzes1) angefochten werden.
+Entscheide des Bürgerrates, des Regierungsrates und der Direktion des Innern können nach Massgabe des Verwaltungsrechtspflegegesetzes 4) angefochten werden.
 2
 Vor dem Regierungsrat kann nur wegen Rechtsverletzung Beschwerde geführt werden. Der Regierungsrat entscheidet kassatorisch.
 3
-Wo das Beschwerderecht gemäss Art. 51 des eidgenössischen Bürgerrechtsgesetzes2) den Gemeinden zusteht, ist der Bürgerrat derjenigen Bürgergemeinde zur Beschwerdeführung berechtigt, deren Bürgerrecht in Frage
+Wo das Beschwerderecht gemäss Art. 51 des eidgenössischen Bürgerrechtsgesetzes5) den Gemeinden zusteht, ist der Bürgerrat derjenigen Bürgergemeinde zur Beschwerdeführung berechtigt, deren Bürgerrecht in Frage
 steht.
 
-1)
-2)
+4)
+5)
 
 8
 
@@ -344,7 +347,7 @@ Aufhebung und Anwendung bisherigen Rechts
 1
 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes wird das Gesetz
 betreffend Erwerb und Verlust des Gemeinde- und des Kantonsbürgerrechts
-vom 27. Oktober 19653) aufgehoben.
+vom 27. Oktober 19656) aufgehoben.
 2
 Auf hängige Bürgerrechtsgesuche findet das bisherige Recht Anwendung,
 wenn es für den Gesuchsteller günstiger ist und dem Bundesrecht nicht widerspricht.
@@ -359,7 +362,7 @@ Der Regierungsrat erlässt die notwendigen Vollzugsvorschriften.
 
 Inkrafttreten am 1. Januar 1993
 
-3)
+6)
 
 GS 19, 133
 
@@ -383,6 +386,8 @@ Beschluss
 29.01.2009
 29.01.2009
 29.01.2009
+28.11.2017
+28.11.2017
 
 10
 
@@ -401,6 +406,8 @@ Inkrafttreten
 27.09.2009
 27.09.2009
 27.09.2009
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -417,6 +424,8 @@ Erlass
 § 20
 § 21
 § 30
+Ingress
+§ 15 Abs. 2
 
 Änderung
 Erstfassung
@@ -433,6 +442,8 @@ eingefügt
 aufgehoben
 totalrevidiert
 totalrevidiert
+geändert
+geändert
 
 GS Fundstelle
 GS 24, 129
@@ -449,16 +460,20 @@ GS 30, 87
 GS 30, 87
 GS 30, 87
 GS 30, 87
+GS 2017/075
+GS 2017/075
 
 121.3
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
 § 13
 § 14
 § 14bis
 § 15 Abs. 1
+§ 15 Abs. 2
 § 16
 § 17 Abs. 1
 § 17bis
@@ -471,10 +486,12 @@ Erlass
 
 Beschluss
 03.09.1992
+28.11.2017
 29.01.2009
 29.01.2009
 29.01.2009
 29.01.2009
+28.11.2017
 29.01.2009
 29.01.2009
 29.01.2009
@@ -487,10 +504,12 @@ Beschluss
 
 Inkrafttreten
 01.01.1993
+01.01.2018
 27.09.2009
 27.09.2009
 27.09.2009
 27.09.2009
+01.01.2018
 27.09.2009
 27.09.2009
 27.09.2009
@@ -503,9 +522,11 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 aufgehoben
 totalrevidiert
 eingefügt
+geändert
 geändert
 totalrevidiert
 geändert
@@ -519,10 +540,12 @@ totalrevidiert
 
 GS Fundstelle
 GS 24, 129
+GS 2017/075
 GS 30, 87
 GS 30, 87
 GS 30, 87
 GS 30, 87
+GS 2017/075
 GS 30, 87
 GS 30, 87
 GS 30, 87
