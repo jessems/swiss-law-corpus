@@ -1,28 +1,28 @@
 ---
 jurisdiction: "NE"
 number: "821.121.33"
-title: "Arrêté fixant pour 2017 les tarifs des soins de longue durée au sens de l’article 25a LAMal dispensés par les organisations de soins à domicile et par les infirmières et infirmiers indépendants"
+title: "Arrêté fixant pour 2018 les tarifs des soins de longue durée au sens de l’article 25a LAMal dispensés par les organisations de soins à domicile et par les infirmières et infirmiers indépendants"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/64333/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/64334/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12321"
 format: "pdf"
 ---
 
 821.121.33
-30
-novembre
-2016
+4
+décembre
+2017
 
 Arrêté
-fixant pour 2017 les tarifs des soins de longue durée au
+fixant pour 2018 les tarifs des soins de longue durée au
 sens de l’article 25a LAMal dispensés par les
 organisations de soins à domicile et par les infirmières et
 infirmiers indépendants
 
 État au
 er
-1 janvier 2017
+1 janvier 2018
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur l’assurance-maladie (LAMal), du 18 mars 19941) ;
@@ -104,7 +104,7 @@ base
 
 o
 
-FO 2016 N 48
+FO 2017 N 49
 1)
 RS 832.10
 2)
@@ -182,13 +182,12 @@ Art. 2
 
 1
 
-Le présent arrêté entre en vigueur au 1er janvier 2017.
+Le présent arrêté entre en vigueur au 1er janvier 2018.
 
 2
 
-Il est valable jusqu'au 31 décembre 2017.
+Il est valable jusqu'au 31 décembre 2018.
 
-Art. 3 Le présent arrêté sera publié dans la Feuille officielle et inséré au
-Recueil de la législation neuchâteloise.
+Art. 3 Le présent arrêté sera publié dans la Feuille officielle.
 
 2
