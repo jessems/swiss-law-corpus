@@ -4,8 +4,8 @@ sr: "412.101.222.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/630"
 title: "Ordinanza della SEFRI del 25 ottobre 2016 sulla formazione professionale di base Liutaia/Liutaio con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/630/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-630-20170101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/630/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-630-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla formazione professionale di base
 
 Liutaia/Liutaio
 con attestato federale di capacità (AFC)
-del 25 ottobre 2016 (Stato 1° gennaio 2017)
+del 25 ottobre 2016 (Stato 1° gennaio 2018)
 
 54213
 
@@ -25,14 +25,12 @@ Geigenbauerin EFZ/Geigenbauer EFZ
 Luthier CFC/Luthière CFC
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
-di concerto con la Segreteria di Stato dell’economia,
-visto l’articolo 19 della legge federale del 13 dicembre 20021 sulla formazione
-professionale (LFPr);
+visto l’articolo 19 della legge del 13 dicembre 20021 sulla formazione professionale;
 visto l’articolo 12 dell’ordinanza del 19 novembre 20032 sulla formazione
 professionale (OFPr);
 visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 20073 sulla protezione
 dei giovani lavoratori (OLL 5),
-ordina:
+ordina:4
 
 Sezione 1: Oggetto e durata
 Art. 1
@@ -66,6 +64,9 @@ RS 412.10
 RS 412.101
 3
 RS 822.115
+4
+Nuovo testo giusta il n. I 167 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
 1
 
@@ -165,64 +166,40 @@ esecuzione di lavori sugli archetti:
 
 Sezione 3:
 Sicurezza sul lavoro, protezione della salute e dell’ambiente
-Art. 5
+Art. 55
 1 All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone
 
 in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro
 e alla protezione della salute e dell’ambiente, in particolare quelle relative alla
 comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
-2 Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di forma-
+2 Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e
 
-zione e considerate nelle procedure di qualificazione.
+considerate nelle procedure di qualificazione.
 3 Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo
 
 sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed
 economici.
-4 In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in
+4 In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4
 
-formazione in conformità con il loro stato di formazione per le attività qui di seguito
-elencate:
-a.
+capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità
+con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+5 L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette
 
-4
+persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato
+pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di
+formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul
+lavoro e la protezione della salute.
 
-lavori che espongono i giovani ad agenti chimici pericolosi per la salute contrassegnati con una delle seguenti frasi R secondo l’ordinanza del 18 maggio
-20054 sui prodotti chimici o da una delle seguenti frasi H secondo la ver-
+5
 
-[RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103,
-2013 201 3041 n. I 3, 2014 2073 all. 11 n. 1 3857. RU 2015 1903 art. 91]
+Nuovo testo giusta il n. II 167 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
 3
 
 412.101.222.24
 
 Istruzione professionale
-
-sione del regolamento (CE) n. 1272/20085 citata nell’allegato 2 numero 1
-dell’ordinanza del 5 giugno 20156 sui prodotti chimici:
-1. può provocare sensibilizzazione per inalazione (designazione «S»
-secondo la lista «Valori limite d’esposizione sui posti di lavoro»;
-R42 / H334),
-2. può provocare sensibilizzazione per contatto con la pelle (designazione
-«S» secondo la lista «Valori limite d’esposizione sui posti di lavoro»;
-R43 / H317);
-b.
-
-lavori con macchine, equipaggiamenti o attrezzi che comportano rischi di
-infortuni che presumibilmente i giovani, per scarsa consapevolezza della
-sicurezza o per scarsa esperienza o formazione, non possono riconoscere o
-evitare;
-
-c.
-
-lavori che comportano un notevole pericolo d’incendio, di esplosione o di
-malattia.
-
-5 L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette
-
-persone vengano formate, istruite e sorvegliate in maniera adeguata al più elevato
-pericolo d’infortunio; tali precauzioni particolari sono fissate nel piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro
-e la protezione della salute.
 
 Sezione 4:
 Durata della formazione in ciascun luogo di formazione e lingua
@@ -244,16 +221,6 @@ obbligatorio presso la scuola professionale comprende 1840
 lezioni. Dette lezioni sono suddivise secondo la tabella seguente:
 
 Insegnamento
-
-a. Conoscenze professionali
-– Preparazione e pianificazione dei lavori
-– Costruzione di strumenti ad arco
-Esecuzione di lavori di manutenzione e
-5
-
-6
-
-4
 
 1° anno
 
@@ -280,38 +247,9 @@ Totale
 570
 630
 
-Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del
-16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle
-sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e
-che reca modifica al regolamento (CE) n. 1907/2006.
-RS 813.11
-
-412.101.222.24
-
-Formazione professionale di base
-Liutaia/Liutaio con AFC. O della SEFRI
-
-Insegnamento
-
-1° anno
-
-2° anno
-
-3° anno
-
-4° anno
-
-Totale
-
 Totale conoscenze professionali
 
 290
-
-b. Cultura generale
-c. Educazione fisica
-
-120
-40
 
 290
 
@@ -320,6 +258,12 @@ c. Educazione fisica
 290
 
 1200
+
+b. Cultura generale
+c. Educazione fisica
+
+120
+40
 
 120
 40
@@ -345,6 +289,10 @@ Totale delle lezioni
 
 1840
 
+a. Conoscenze professionali
+– Preparazione e pianificazione dei lavori
+– Costruzione di strumenti ad arco
+Esecuzione di lavori di manutenzione e
 di riparazione di strumenti ad arco
 Esecuzione di lavori sugli archetti
 
@@ -356,7 +304,7 @@ il raggiungimento degli obiettivi di formazione prestabiliti.
 3 Per
 
 gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del
-27 aprile 20067 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+27 aprile 20066 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 4 La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova
 
 la scuola professionale. Oltre alla lingua nazionale del luogo in cui si trova la scuola,
@@ -370,6 +318,17 @@ Corsi interaziendali
 
 1 I corsi interaziendali comprendono 41 giornate di otto ore.
 2 Le giornate e i contenuti sono ripartiti in cinque corsi come segue:
+6
+
+4
+
+RS 412.101.241
+
+Formazione professionale di base
+Liutaia/Liutaio con AFC. O della SEFRI
+
+412.101.222.24
+
 Anno
 
 Corso
@@ -413,28 +372,6 @@ di uno strumento
 
 5 giorni
 
-7
-
-RS 412.101.241
-
-5
-
-412.101.222.24
-
-Istruzione professionale
-
-Anno
-
-Corso
-
-Campi di competenze operative/Competenze operative
-
-Durata
-
-2+3
-
-Corso 4
-
 Riparazione agli archetti
 – eseguire lavori di manutenzione
 – eseguire semplici riparazioni
@@ -442,10 +379,6 @@ Riparazione agli archetti
 e alla protezione dell’ambiente
 
 5 giorni
-
-3+4
-
-Corso 5
 
 Riparazione e restauro
 – preparazione e pianificazione dei lavori
@@ -455,6 +388,14 @@ di strumenti ad arco
 e alla protezione dell’ambiente
 
 25 giorni
+
+2+3
+
+3+4
+
+Corso 4
+
+Corso 5
 
 3 Nell’ultimo semestre della formazione professionale di base non si svolgono corsi
 
@@ -478,27 +419,21 @@ contiene il profilo di qualificazione, che comprende:
 2. la tabella delle competenze operative e dei relativi campi,
 3. il livello richiesto per la professione;
 
+5
+
+412.101.222.24
 b.
 
-riporta i contenuti della formazione di base e le disposizioni relative alla
-sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun
-luogo di formazione;
+Istruzione professionale
 
-c.
+riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina
+quali competenze operative vengono trasmesse e apprese in ciascun luogo di
+formazione;
 
-riporta le misure di accompagnamento riguardanti la sicurezza sul lavoro e la
-protezione della salute in un apposito allegato.
-
+c.7 ...
 3 Al piano di formazione è allegato l’elenco degli strumenti per la promozione della
 
 qualità della formazione professionale di base con indicazione del centro di distribuzione.
-
-6
-
-Formazione professionale di base
-Liutaia/Liutaio con AFC. O della SEFRI
-
-412.101.222.24
 
 Sezione 6:
 Requisiti per i formatori e numero massimo di persone in formazione
@@ -544,6 +479,20 @@ qualifica equivalente nel campo della persona in formazione.
 4 Nelle aziende che possono impiegare solo una persona in formazione una seconda
 
 persona può iniziare il tirocinio quando la prima arriva all’ultimo anno della formazione professionale di base.
+
+7
+
+6
+
+Abrogata dal n. V 5 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle
+ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi,
+con effetto dal 1° gen. 2018 (RU 2017 7331).
+
+Formazione professionale di base
+Liutaia/Liutaio con AFC. O della SEFRI
+
+412.101.222.24
+
 5 In casi particolari l’autorità cantonale può autorizzare il superamento del numero
 
 massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
@@ -559,13 +508,6 @@ Documentazione dell’apprendimento
 
 una documentazione dell’apprendimento in cui annota regolarmente i principali
 lavori eseguiti in relazione alle competenze operative da acquisire.
-
-7
-
-412.101.222.24
-
-Istruzione professionale
-
 2 Il formatore controlla e firma la documentazione dell’apprendimento almeno una
 
 volta al semestre. La discute con la persona in formazione almeno una volta al
@@ -606,6 +548,11 @@ formazione mediante controlli delle competenze dei corsi 2, 3, 4 e 5.
 2 I controlli delle competenze vengono espressi in note. Queste confluiscono nel
 
 calcolo della nota dei luoghi di formazione.
+7
+
+412.101.222.24
+
+Istruzione professionale
 
 Sezione 8: Procedure di qualificazione
 Art. 16
@@ -613,9 +560,6 @@ Art. 16
 Ammissione
 
 È ammesso alle procedure di qualificazione chi ha concluso la formazione professionale di base:
-
-8
-
 a.
 
 secondo le disposizioni della presente ordinanza;
@@ -630,18 +574,11 @@ al di fuori di un ciclo di formazione regolamentato se:
 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr,
 2. ha svolto almeno cinque anni di tale esperienza professionale nel campo
 del liutaio AFC, e
-
-Formazione professionale di base
-Liutaia/Liutaio con AFC. O della SEFRI
-
-3.
+3. rende verosimile il possesso dei requisiti per la rispettiva procedura di
+qualificazione.
 
 Art. 17
 
-412.101.222.24
-
-rende verosimile il possesso dei requisiti per la rispettiva procedura di
-qualificazione.
 Oggetto
 
 Nelle procedure di qualificazione occorre dimostrare di aver acquisito le competenze
@@ -652,8 +589,8 @@ Durata e svolgimento della procedura di qualificazione
 con esame finale
 
 1 Nella procedura di qualificazione con esame finale vengono esaminate, nel modo
-
 indicato, le competenze operative dei seguenti campi di qualificazione:
+
 a.
 
 «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di
@@ -690,9 +627,16 @@ Colloquio professionale
 
 4
 
-b.
+8
 
 10 %
+
+Formazione professionale di base
+Liutaia/Liutaio con AFC. O della SEFRI
+
+b.
+
+412.101.222.24
 
 «cultura generale». A questo campo di qualificazione si applica l’ordinanza
 della SEFRI del 27 aprile 20068 sulle prescrizioni minime in materia di
@@ -701,17 +645,7 @@ cultura generale nella formazione professionale di base.
 2 Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti
 
 d’esame.
-
-8
-
-RS 412.101.241
-
-9
-
-412.101.222.24
 Art. 19
-
-Istruzione professionale
 
 Superamento della procedura di qualificazione,
 calcolo e ponderazione delle note
@@ -777,6 +711,17 @@ OFPr.
 professionale, resta valida la nota conseguita in precedenza. Se si ripetono almeno
 due semestri di insegnamento professionale, per il calcolo della nota dei luoghi di
 formazione fanno stato solo le nuove note.
+
+8
+
+RS 412.101.241
+
+9
+
+412.101.222.24
+
+Istruzione professionale
+
 4 Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interazien-
 
 dali, resta valida la nota conseguita in precedenza. Se si ripetono i corsi 3 e 4, per il
@@ -789,13 +734,6 @@ regolamentato (caso particolare)
 1 Per i candidati che hanno acquisito le competenze operative necessarie al di fuori
 
 di un ciclo di formazione regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza viene meno la nota dei luoghi di formazione.
-10
-
-Formazione professionale di base
-Liutaia/Liutaio con AFC. O della SEFRI
-
-412.101.222.24
-
 2 In questo caso, per il calcolo della nota complessiva valgono le note sottoelencate
 con la seguente ponderazione:
 
@@ -850,6 +788,14 @@ almeno un rappresentante della Confederazione e uno dei Cantoni.
 
 2 Le regioni linguistiche sono adeguatamente rappresentate.
 3 La Commissione si autocostituisce.
+
+10
+
+Formazione professionale di base
+Liutaia/Liutaio con AFC. O della SEFRI
+
+412.101.222.24
+
 4 Essa svolge in particolare i seguenti compiti:
 
 a.
@@ -862,11 +808,6 @@ b.
 
 chiede alla competente organizzazione del mondo del lavoro di presentare
 alla SEFRI una domanda di modifica dell’ordinanza sulla formazione professionale di base, qualora gli sviluppi osservati lo rendano necessario;
-11
-
-412.101.222.24
-
-Istruzione professionale
 
 c.
 
@@ -905,6 +846,10 @@ Art. 25
 Abrogazione di altri atti normativi
 
 Sono abrogati:
+
+9
+10
+
 a.
 
 il regolamento del 21 dicembre 19939 concernente il tirocinio e l’esame finale di tirocinio Liutaio/Liutaia;
@@ -914,7 +859,15 @@ b.
 il programma d’insegnamento professionale del 21 dicembre 199310 Liutaio/
 Liutaia.
 
+FF 2003 6163
+FF 2003 6163
+
+11
+
+412.101.222.24
 Art. 26
+
+Istruzione professionale
 
 Disposizioni transitorie
 
@@ -929,29 +882,10 @@ che presentano un’apposita richiesta scritta vengono valutati in base al nuovo
 3 Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo
 
 (art. 16–22) si applicano per la prima volta a partire dal 1° gennaio 2021.
-9
-10
-
-12
-
-FF 2003 6163
-FF 2003 6163
-
-Formazione professionale di base
-Liutaia/Liutaio con AFC. O della SEFRI
-
 Art. 27
-
-412.101.222.24
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2017.
 
-13
-
-412.101.222.24
-
-14
-
-Istruzione professionale
+12
