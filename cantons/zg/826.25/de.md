@@ -3,355 +3,168 @@ jurisdiction: "ZG"
 number: "826.25"
 title: "Gesetz über die Ausrichtung kantonaler Mutterschaftsbeiträge"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/110129/de"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/826.25/versions/1942/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20615"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 826.25
 
-Gesetz
-über die Ausrichtung kantonaler Mutterschaftsbeiträge
-Vom 1. September 1988 (Stand 1. Januar 2013)
+Gesetz<br>über die Ausrichtung kantonaler Mutterschaftsbeiträge
+
+Vom 1. September 1988 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 41 Bst. b der Kantonsverfassung1),
+
+gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^1], \*
+
 beschliesst:
 
-1. Allgemeine Bestimmungen
-§ 1
-Grundsatz
-1
-Der Kanton Zug gewährt Frauen bei Mutterschaft während einer bestimmten Zeit Beiträge, sofern sie einer solchen Hilfe bedürfen.
-§ 2
-Anspruch
-1
-Anspruch auf Mutterschaftsbeiträge hat eine Frau, die selber oder deren
-Ehemann seit mindestens einem Jahr im Kanton Zug wohnt und welche die
-Voraussetzungen dieses Gesetzes erfüllt.
-2
-Die Karenzfrist entfällt gegenüber Zuzügerinnen aus Kantonen und aus
-Mitgliedstaaten der Europäischen Gemeinschaft oder der Europäischen
-Freihandelsassoziation, die Gegenrecht halten und vergleichbare Leistungen
-gewähren. *
-§ 3
-Zeitpunkt der Bezugsberechtigung
-1
-Mutterschaftsbeiträge werden in der Regel nach der Geburt ausgerichtet.
-2
-Besteht eine Notlage, können Beiträge schon sechs Monate vor der Geburt
-ausgerichtet werden.
+# 1. Allgemeine Bestimmungen
 
-1)
+###### § 1 Grundsatz
 
-BGS 111.1
+<sup>1</sup> Der Kanton Zug gewährt Frauen bei Mutterschaft während einer bestimmten Zeit Beiträge, sofern sie einer solchen Hilfe bedürfen.
+
+###### § 2 Anspruch
+
+<sup>1</sup> Anspruch auf Mutterschaftsbeiträge hat eine Frau, die selber oder deren Ehemann seit mindestens einem Jahr im Kanton Zug wohnt und welche die Voraussetzungen dieses Gesetzes erfüllt.
+
+<sup>2</sup> Die Karenzfrist entfällt gegenüber Zuzügerinnen aus Kantonen und aus Mitgliedstaaten der Europäischen Gemeinschaft oder der Europäischen Freihandelsassoziation, die Gegenrecht halten und vergleichbare Leistungen gewähren. \*
+
+###### § 3 Zeitpunkt der Bezugsberechtigung
+
+<sup>1</sup> Mutterschaftsbeiträge werden in der Regel nach der Geburt ausgerichtet.
+
+<sup>2</sup> Besteht eine Notlage, können Beiträge schon sechs Monate vor der Geburt ausgerichtet werden.
+
+# 2. Berechnung der Mutterschaftsbeiträge
+
+###### § 4 Höhe und Dauer der Beiträge
+
+<sup>1</sup> Der Beitrag entspricht dem Differenzbetrag zwischen dem Lebensbedarf und dem anrechenbaren Einkommen, berechnet auf einen Monat. Der Beitrag für eine alleinstehende Mutter, die zusammen mit dem Vater des Kindes in einer Wohn-, Wirtschafts- und Lebensgemeinschaft oder mit ihrer eingetragenen Partnerin lebt, wird gleich berechnet wie bei Ehepaaren. \*
+
+<sup>2</sup> Er wird in der Regel während eines Jahres ausgerichtet.
+
+<sup>3</sup> Der Differenzbetrag wird auf die nächsten 50 Franken aufgerundet. \*
+
+<sup>4</sup> Verändern sich die Einkommensverhältnisse während der Bezugszeit, ist der Beitrag entsprechend anzupassen.
+
+###### § 5 Lebensbedarf
+
+<sup>1</sup> Der Lebensbedarf wird wie folgt ermittelt:
+
+- a) \* Der Grundbetrag für eine alleinstehende Frau beträgt pro Monat Fr. 1600.– sowie für ein Ehepaar pro Monat Fr. 2401.–.[^2]
+- b) \* Für jedes im gleichen Haushalt lebende Kind wird ein Zuschlag von Fr. 342.– berechnet.[^3]
+
+<sup>2</sup> Zusätzlich werden folgende ausgewiesene Kosten im Zeitpunkt der Antragstellung aufgerechnet:
+
+- a) die Miete inkl. Nebenkosten gemäss Mietvertrag, soweit sie angemessen erscheint. Die Situation auf dem Wohnungsmarkt ist gebührend zu berücksichtigen.
+- b) \* Prämien für Kranken- und Unfallversicherungen, höchstens jedoch Fr. 317.– pro Monat für eine erwachsene Person, für junge Erwachsene Fr. 280.– und Fr. 78.– pro Monat und Kind;[^4]
+- c) ambulante Krankheits- und Hilfsmittelkosten während der Bezugszeit der Beiträge.
+
+###### § 6 Anrechenbares Einkommen
+
+<sup>1</sup> Einkommen aus Erwerb (Bar- und Naturalleistungen), Kinder- und Familienzulagen, Kapitalerträge, Alimente, Leistungen von Versicherungen und alle übrigen Einkommensteile, die in die Beitragszeit fallen, werden bei der Ermittlung des anrechenbaren Einkommens vollumfänglich berücksichtigt.
+
+<sup>2</sup> Bei alleinstehenden Müttern in Wohn-, Wirtschafts- und Lebensgemeinschaften werden zusätzlich die Hälfte des monatlichen Bruttomietzinses inklusive Nebenkosten für die Unterkunft und ein Drittel des monatlichen Bruttomietzinses für die Haushaltführung des Wohnungsmitbenützers als anrechenbares Einkommen aufgerechnet.
+
+<sup>3</sup> Als Einkommen wird 1⁄15 des nach Abzug der Schulden verbleibenden Vermögens angerechnet, soweit dieses bei Alleinstehenden Fr. 20 000.– und bei Ehepaaren oder eingetragenen Partnerschaften Fr. 30 000.– übersteigt. \*
+
+###### § 7 Vermögensgrenze
+
+<sup>1</sup> Die Vermögensgrenze, bei der kein Anspruch auf Mutterschaftsbeiträge besteht, beträgt Fr. 87'140.[^5] \*
+
+###### § 8 Anpassung an die Preisentwicklung
+
+<sup>1</sup> Der Regierungsrat kann die in den §§ 4, 5 und 7 festgesetzten Beiträge angemessen der Preisentwicklung anpassen.[^6] \*
+
+# 3. Organisation und Verfahren
+
+###### § 9 Organisation
+
+<sup>1</sup> Wer Mutterschaftsbeiträge beansprucht, hat ein Antragsformular wahrheitsgetreu auszufüllen, die notwendigen Auskünfte zu erteilen und der Volkswirtschaftsdirektion die verlangten Unterlagen bis spätestens sechs Monate nach der Geburt einzureichen.
+
+<sup>2</sup> Das Antragsformular kann bei der Volkswirtschaftsdirektion, bei den Gemeindekanzleien und bei weiteren, von der Volkswirtschaftsdirektion bezeichneten Stellen bezogen werden.
+
+<sup>3</sup> Einkommensänderungen während der Bezugsdauer sind der Volkswirtschaftsdirektion unverzüglich zu melden.
+
+###### § 10 Vollzug
+
+<sup>1</sup> Die Volkswirtschaftsdirektion hat dieses Gesetz zu vollziehen.
+
+<sup>2</sup> Die gemeindlichen Sozialdienste können zur Mitarbeit beigezogen werden.
+
+###### § 11 Auszahlung der Mutterschaftsbeiträge
+
+<sup>1</sup> Die Auszahlung der Mutterschaftsbeiträge erfolgt in der Regel einmal monatlich.
+
+<sup>2</sup> Wird die Berechtigte von einem zuständigen gemeindlichen Sozialdienst betreut, insbesondere wenn Unterstützung ausgerichtet wird, kann die Auszahlung direkt an den Sozialdienst erfolgen.
+
+###### § 12 Rückerstattung
+
+<sup>1</sup> Zu Unrecht bezogene Beiträge sind zurückzuerstatten.
+
+###### § 13 Beschwerderecht
+
+<sup>1</sup> Gegen Verfügungen der Volkswirtschaftsdirektion kann innert 20 Tagen beim Regierungsrat Beschwerde geführt werden.
+
+# 4. Schlussbestimmung
+
+###### § 14 Inkraftsetzung
+
+<sup>1</sup> Dieses Gesetz tritt unter Vorbehalt des Referendums gemäss § 34 der Kantonsverfassung auf den 1. Januar 1989 in Kraft.
 
 GS 23, 179
 
-1
+# Änderungstabelle - Nach Beschluss
 
-826.25
-2. Berechnung der Mutterschaftsbeiträge
-§ 4
-Höhe und Dauer der Beiträge
-1
-Der Beitrag entspricht dem Differenzbetrag zwischen dem Lebensbedarf
-und dem anrechenbaren Einkommen, berechnet auf einen Monat. Der Beitrag für eine alleinstehende Mutter, die zusammen mit dem Vater des Kindes
-in einer Wohn-, Wirtschafts- und Lebensgemeinschaft oder mit ihrer eingetragenen Partnerin lebt, wird gleich berechnet wie bei Ehepaaren. *
-2
-Er wird in der Regel während eines Jahres ausgerichtet.
-3
-Der Differenzbetrag wird auf die nächsten 50 Franken aufgerundet. *
-4
-Verändern sich die Einkommensverhältnisse während der Bezugszeit, ist
-der Beitrag entsprechend anzupassen.
-§ 5
-Lebensbedarf
-1
-Der Lebensbedarf wird wie folgt ermittelt:
-a) * Der Grundbetrag für eine alleinstehende Frau beträgt pro Monat
-Fr. 1600.– sowie für ein Ehepaar pro Monat Fr. 2401.–.1)
-b) * Für jedes im gleichen Haushalt lebende Kind wird ein Zuschlag von
-Fr. 342.– berechnet.2)
-2
-Zusätzlich werden folgende ausgewiesene Kosten im Zeitpunkt der Antragstellung aufgerechnet:
-a) die Miete inkl. Nebenkosten gemäss Mietvertrag, soweit sie angemessen erscheint. Die Situation auf dem Wohnungsmarkt ist gebührend zu
-berücksichtigen.
-b) * Prämien für Kranken- und Unfallversicherungen, höchstens jedoch
-Fr. 317.– pro Monat für eine erwachsene Person, für junge Erwachsene Fr. 280.– und Fr. 78.– pro Monat und Kind;3)
-c) ambulante Krankheits- und Hilfsmittelkosten während der Bezugszeit
-der Beiträge.
-§ 6
-Anrechenbares Einkommen
-1
-Einkommen aus Erwerb (Bar- und Naturalleistungen), Kinder- und Familienzulagen, Kapitalerträge, Alimente, Leistungen von Versicherungen und
-alle übrigen Einkommensteile, die in die Beitragszeit fallen, werden bei der
-Ermittlung des anrechenbaren Einkommens vollumfänglich berücksichtigt.
-1)
-2)
-3)
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 01.09.1988 | 01.01.1989 | Erlass | Erstfassung | GS 23, 179 |
+| 17.02.1998 | 01.03.1998 | § 4 Abs. 1 | geändert | GS 26, 9 |
+| 17.02.1998 | 01.03.1998 | § 4 Abs. 3 | geändert | GS 26, 9 |
+| 23.11.1999 | 01.01.2000 | § 8 Abs. 1 | geändert | GS 26, 471 |
+| 26.06.2003 | 01.06.2002 | § 2 Abs. 2 | geändert | GS 27, 811 |
+| 29.03.2007 | 01.01.2007 | § 4 Abs. 1 | geändert | GS 29, 203 |
+| 29.03.2007 | 01.01.2007 | § 6 Abs. 3 | geändert | GS 29, 203 |
+| 20.11.2010 | 01.01.2011 | § 5 Abs. 1, a) | geändert | GS 30, 827 |
+| 20.11.2010 | 01.01.2011 | § 5 Abs. 1, b) | geändert | GS 30, 827 |
+| 20.11.2010 | 01.01.2011 | § 5 Abs. 2, b) | geändert | GS 30, 827 |
+| 20.11.2010 | 01.01.2011 | § 7 Abs. 1 | geändert | GS 30, 827 |
+| 21.12.2012 | 01.01.2013 | § 5 Abs. 1, a) | geändert | GS 2013/004 |
+| 21.12.2012 | 01.01.2013 | § 5 Abs. 1, b) | geändert | GS 2013/004 |
+| 21.12.2012 | 01.01.2013 | § 5 Abs. 2, b) | geändert | GS 2013/004 |
+| 21.12.2012 | 01.01.2013 | § 7 Abs. 1 | geändert | GS 2013/004 |
+| 28.11.2017 | 01.01.2018 | Ingress | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 8 Abs. 1 | geändert | GS 2017/075 |
 
-2
+# Änderungstabelle - Nach Artikel
 
-Angepasst durch die Volkswirtschaftsdirektion am 21. Dezember 2012.
-Angepasst durch die Volkswirtschaftsdirektion am 21. Dezember 2012.
-Angepasst durch die Volkswirtschaftsdirektion am 21. Dezember 2012.
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.09.1988 | 01.01.1989 | Erstfassung | GS 23, 179 |
+| Ingress | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
+| § 2 Abs. 2 | 26.06.2003 | 01.06.2002 | geändert | GS 27, 811 |
+| § 4 Abs. 1 | 17.02.1998 | 01.03.1998 | geändert | GS 26, 9 |
+| § 4 Abs. 1 | 29.03.2007 | 01.01.2007 | geändert | GS 29, 203 |
+| § 4 Abs. 3 | 17.02.1998 | 01.03.1998 | geändert | GS 26, 9 |
+| § 5 Abs. 1, a) | 20.11.2010 | 01.01.2011 | geändert | GS 30, 827 |
+| § 5 Abs. 1, a) | 21.12.2012 | 01.01.2013 | geändert | GS 2013/004 |
+| § 5 Abs. 1, b) | 20.11.2010 | 01.01.2011 | geändert | GS 30, 827 |
+| § 5 Abs. 1, b) | 21.12.2012 | 01.01.2013 | geändert | GS 2013/004 |
+| § 5 Abs. 2, b) | 20.11.2010 | 01.01.2011 | geändert | GS 30, 827 |
+| § 5 Abs. 2, b) | 21.12.2012 | 01.01.2013 | geändert | GS 2013/004 |
+| § 6 Abs. 3 | 29.03.2007 | 01.01.2007 | geändert | GS 29, 203 |
+| § 7 Abs. 1 | 20.11.2010 | 01.01.2011 | geändert | GS 30, 827 |
+| § 7 Abs. 1 | 21.12.2012 | 01.01.2013 | geändert | GS 2013/004 |
+| § 8 Abs. 1 | 23.11.1999 | 01.01.2000 | geändert | GS 26, 471 |
+| § 8 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 
-826.25
-2
-
-Bei alleinstehenden Müttern in Wohn-, Wirtschafts- und Lebensgemeinschaften werden zusätzlich die Hälfte des monatlichen Bruttomietzinses inklusive Nebenkosten für die Unterkunft und ein Drittel des monatlichen
-Bruttomietzinses für die Haushaltführung des Wohnungsmitbenützers als
-anrechenbares Einkommen aufgerechnet.
-3
-Als Einkommen wird 1⁄15 des nach Abzug der Schulden verbleibenden
-Vermögens angerechnet, soweit dieses bei Alleinstehenden Fr. 20 000.– und
-bei Ehepaaren oder eingetragenen Partnerschaften Fr. 30 000.– übersteigt. *
-§ 7
-Vermögensgrenze
-1
-Die Vermögensgrenze, bei der kein Anspruch auf Mutterschaftsbeiträge
-besteht, beträgt Fr. 87'140.1) *
-§ 8
-Anpassung an die Preisentwicklung
-1
-Die Volkswirtschaftsdirektion passt die in den §§ 4, 5 und 7 festgesetzten
-Beiträge in der Regel alle zwei Jahre analog der vom Bundesrat vorgenommenen Anpassung der Renten an die Preisentwicklung im Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
-(AHVG)2) an. *
-
-3. Organisation und Verfahren
-§ 9
-Organisation
-1
-Wer Mutterschaftsbeiträge beansprucht, hat ein Antragsformular wahrheitsgetreu auszufüllen, die notwendigen Auskünfte zu erteilen und der
-Volkswirtschaftsdirektion die verlangten Unterlagen bis spätestens sechs
-Monate nach der Geburt einzureichen.
-2
-Das Antragsformular kann bei der Volkswirtschaftsdirektion, bei den
-Gemeindekanzleien und bei weiteren, von der Volkswirtschaftsdirektion bezeichneten Stellen bezogen werden.
-3
-Einkommensänderungen während der Bezugsdauer sind der Volkswirtschaftsdirektion unverzüglich zu melden.
-§ 10
-Vollzug
-1
-Die Volkswirtschaftsdirektion hat dieses Gesetz zu vollziehen.
-1)
-2)
-
-Angepasst durch die Volkswirtschaftsdirektion am 21. Dezember 2012.
-SR 831.10
-
-3
-
-826.25
-2
-
-Die gemeindlichen Sozialdienste können zur Mitarbeit beigezogen werden.
-§ 11
-Auszahlung der Mutterschaftsbeiträge
-1
-Die Auszahlung der Mutterschaftsbeiträge erfolgt in der Regel einmal monatlich.
-2
-Wird die Berechtigte von einem zuständigen gemeindlichen Sozialdienst
-betreut, insbesondere wenn Unterstützung ausgerichtet wird, kann die Auszahlung direkt an den Sozialdienst erfolgen.
-§ 12
-Rückerstattung
-1
-Zu Unrecht bezogene Beiträge sind zurückzuerstatten.
-§ 13
-Beschwerderecht
-1
-Gegen Verfügungen der Volkswirtschaftsdirektion kann innert 20 Tagen
-beim Regierungsrat Beschwerde geführt werden.
-
-4. Schlussbestimmung
-§ 14
-Inkraftsetzung
-1
-Dieses Gesetz tritt unter Vorbehalt des Referendums gemäss § 34 der
-Kantonsverfassung auf den 1. Januar 1989 in Kraft.
-
-4
-
-826.25
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-01.09.1988
-17.02.1998
-17.02.1998
-23.11.1999
-26.06.2003
-29.03.2007
-29.03.2007
-20.11.2010
-20.11.2010
-20.11.2010
-20.11.2010
-21.12.2012
-21.12.2012
-21.12.2012
-21.12.2012
-
-Inkrafttreten
-01.01.1989
-01.03.1998
-01.03.1998
-01.01.2000
-01.06.2002
-01.01.2007
-01.01.2007
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-Element
-Erlass
-§ 4 Abs. 1
-§ 4 Abs. 3
-§ 8 Abs. 1
-§ 2 Abs. 2
-§ 4 Abs. 1
-§ 6 Abs. 3
-§ 5 Abs. 1, a)
-§ 5 Abs. 1, b)
-§ 5 Abs. 2, b)
-§ 7 Abs. 1
-§ 5 Abs. 1, a)
-§ 5 Abs. 1, b)
-§ 5 Abs. 2, b)
-§ 7 Abs. 1
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 23, 179
-GS 26, 9
-GS 26, 9
-GS 26, 471
-GS 27, 811
-GS 29, 203
-GS 29, 203
-GS 30, 827
-GS 30, 827
-GS 30, 827
-GS 30, 827
-GS 2013/004
-GS 2013/004
-GS 2013/004
-GS 2013/004
-
-5
-
-826.25
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-§ 2 Abs. 2
-§ 4 Abs. 1
-§ 4 Abs. 1
-§ 4 Abs. 3
-§ 5 Abs. 1, a)
-§ 5 Abs. 1, a)
-§ 5 Abs. 1, b)
-§ 5 Abs. 1, b)
-§ 5 Abs. 2, b)
-§ 5 Abs. 2, b)
-§ 6 Abs. 3
-§ 7 Abs. 1
-§ 7 Abs. 1
-§ 8 Abs. 1
-
-6
-
-Beschluss
-01.09.1988
-26.06.2003
-17.02.1998
-29.03.2007
-17.02.1998
-20.11.2010
-21.12.2012
-20.11.2010
-21.12.2012
-20.11.2010
-21.12.2012
-29.03.2007
-20.11.2010
-21.12.2012
-23.11.1999
-
-Inkrafttreten
-01.01.1989
-01.06.2002
-01.03.1998
-01.01.2007
-01.03.1998
-01.01.2011
-01.01.2013
-01.01.2011
-01.01.2013
-01.01.2011
-01.01.2013
-01.01.2007
-01.01.2011
-01.01.2013
-01.01.2000
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 23, 179
-GS 27, 811
-GS 26, 9
-GS 29, 203
-GS 26, 9
-GS 30, 827
-GS 2013/004
-GS 30, 827
-GS 2013/004
-GS 30, 827
-GS 2013/004
-GS 29, 203
-GS 30, 827
-GS 2013/004
-GS 26, 471
+[^1]: BGS 111.1
+[^2]: Beträge angepasst in der Verordnung der Volkswirtschaftsdirektion über die Anpassung der Mutterschaftsbeiträge an die Preisentwicklung; BGS 826.251.
+[^3]: Betrag angepasst in der Verordnung der Volkswirtschaftsdirektion über die Anpassung der Mutterschaftsbeiträge an die Preisentwicklung; BGS 826.251.
+[^4]: Beträge angepasst in der Verordnung der Volkswirtschaftsdirektion über die Anpassung der Mutterschaftsbeiträge an die Preisentwicklung; BGS 826.251.
+[^5]: Betrag angepasst in der Verordnung der Volkswirtschaftsdirektion über die Anpassung der Mutterschaftsbeiträge an die Preisentwicklung; BGS 826.251.
+[^6]: Delegation an die Volkswirtschaftsdirektion für die Anpassung der Mutterschaftsbeiträge an die Preisentwicklung (§ 6 Abs. 1 Ziff. 1 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
