@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "913.11"
 title: "Kantonale Bodenverbesserungs-Verordnung"
 lang: "de"
-version: "2011-11-01"
-source: "https://www.lexfind.ch/tolv/128660/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/128663/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22921"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ der vollwertigen Vermögensteile ausgegangen.
 3 Vom so ermittelten ganzen Staatsbeitrag ist jener Teil grundsätzlich nicht rückzahlbar, der sich unter Berücksichtigung auch der nicht
 vollwertigen Vermögensteile als Beitrag errechnet; die Differenz gegenüber dem Staatsbeitrag als Ganzes wird als Darlehen gewährt.
 
-1. 1. 12 - 75
+1. 1. 18 - 99
 
 1
 
@@ -131,7 +131,7 @@ halb der Landwirtschaftszone sind nötigenfalls besondere Werte zu
 berücksichtigen.
 2 Bei der Bestandesbewertung im Wald ist dem Holzvorrat und den
 Abfuhrverhältnissen angemessen Rechnung zu tragen.
-1. 1. 12 - 75
+1. 1. 18 - 99
 
 3
 
@@ -191,20 +191,23 @@ D. Wege, Entwässerungen und Bewässerungen
 der Verbote
 
 § 24. 1 Der Vorstand bestimmt die mit der Überwachung der Verbote im Sinne von § 114 des Landwirtschaftsgesetzes2 betrauten Personen.
-2 Auf Antrag des Vorstandes kann der Gemeinderat die Überwachung der Gemeindepolizei übertragen.
+2 Auf Antrag des Vorstandes kann der Gemeindevorstand16 die
+Überwachung der Gemeindepolizei übertragen.
 4
 
 Bodenverbesserungs-Verordnung
 
 913.11
 
-3 Der Gemeinderat stellt den Aufsichtspersonen einen Ausweis aus
-und führt sie in geeigneter Weise in ihre Aufgabe ein.
+3 Der Gemeindevorstand16 stellt den Aufsichtspersonen einen Ausweis aus und führt sie in geeigneter Weise in ihre Aufgabe ein.
 
 § 25.14 1 Verlangen ein oder mehrere Grundeigentümer die Erstel- Zwangslung oder Verbesserung von Wegen, Entwässerungen oder Bewässe- beteiligung
 rungen und beanspruchen sie hiefür eine zwangsweise Beteiligung,
-ohne dass gemäss § 118 Abs. 1–3 des Landwirtschaftsgesetzes2 vorgegangen werden könnte, so haben sie dem Gemeinderat ein schriftliches
-Gesuch einzureichen. Das ALN bestimmt das einstweilige Beizugsgebiet. Der Gemeinderat ordnet hierauf unverzüglich eine Versammlung aller Grundeigentümer an, deren Grundstücke in das Unternehmen einbezogen werden sollen.
+ohne dass gemäss § 118 Abs. 1–3 des Landwirtschaftsgesetzes2 vorgegangen werden könnte, so haben sie dem Gemeindevorstand16 ein
+schriftliches Gesuch einzureichen. Das ALN bestimmt das einstweilige
+Beizugsgebiet. Der Gemeindevorstand16 ordnet hierauf unverzüglich
+eine Versammlung aller Grundeigentümer an, deren Grundstücke in
+das Unternehmen einbezogen werden sollen.
 2 Die Grundeigentümer beschliessen, ob für die vorgesehenen Massnahmen ein Vorprojekt ausgearbeitet werden soll.
 3 Stimmen sie zu, lässt das ALN ein Vorprojekt ausarbeiten und
 klärt ab, in welchem Verfahren die Massnahme zweckmässigerweise
@@ -229,7 +232,7 @@ Neubau des Wirtschaftsgebäudes bedingt sind, oder wenn aus betrieblichen Gründ
 In den übrigen Fällen werden lediglich an den Einbau von Altenteilen
 oder an die Verbesserung sanitärer Einrichtungen Beiträge geleistet.4 ...6
 
-1. 1. 12 - 75
+1. 1. 18 - 99
 
 5
 
@@ -315,7 +318,7 @@ rung von Zusatzbeiträgen eine räumlich beschränkte Landumlegung beschränkte
 Landumlegung
 als angezeigt, hält es dies im Vorentscheid fest.
 
-1. 1. 12 - 75
+1. 1. 18 - 99
 
 7
 
@@ -383,6 +386,8 @@ Fassung gemäss RRB vom 19. Dezember 1990 (OS 51, 388). In Kraft seit
 Kraft seit 1. November 2011.
 15 Aufgehoben durch RRB vom 24. August 2011 (OS 66, 632; ABl 2011, 2320).
 In Kraft seit 1. November 2011.
-1. 1. 12 - 75
+16 Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In
+Kraft seit 1. Januar 2018.
+1. 1. 18 - 99
 
 9
