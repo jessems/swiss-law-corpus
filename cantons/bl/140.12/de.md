@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.12"
 title: "Verordnung über die Generalsekretären-Konferenz"
 lang: "de"
-version: "2002-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.12/versions/2069/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.12/versions/2086/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3195"
 format: "lexwork"
 ---
@@ -13,9 +13,13 @@ format: "lexwork"
 
 Verordnung<br>über die Generalsekretären-Konferenz
 
-Vom 30.10.2001 (Stand 01.01.2002)
+Vom 30.10.2001 (Stand 01.01.2018)
 
-Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+
+gestützt auf § 24 des Gesetzes vom 28. September 2017[^1] über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), \*
+
+beschliesst:
 
 ###### § 1 Grundsatz
 
@@ -77,7 +81,7 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 ###### § 9 Bezeichnungsänderung
 
-<sup>1</sup> Die Bezeichnungen «Direktionssekretärin» und «Direktionssekretär» werden in folgenden Bestimmungen durch «Generalsekretärin» bzw. «Generalsekretär» ersetzt: ...[^1]
+<sup>1</sup> Die Bezeichnungen «Direktionssekretärin» und «Direktionssekretär» werden in folgenden Bestimmungen durch «Generalsekretärin» bzw. «Generalsekretär» ersetzt: ...[^2]
 
 ###### § 10 Inkrafttreten
 
@@ -90,11 +94,14 @@ GS 34.0313
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 30.10.2001 | 01.01.2002 | Erlass | Erstfassung | GS 34.0313 |
+| 19.12.2017 | 01.01.2018 | Ingress | geändert | GS 2017.086 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 30.10.2001 | 01.01.2002 | Erstfassung | GS 34.0313 |
+| Ingress | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
 
-[^1]: GS 34.315
+[^1]: GS 2017.083, SGS 140
+[^2]: GS 34.315
