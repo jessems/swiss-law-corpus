@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.411.40"
 title: "Règlement concernant la tenue du registre foncier par traitement informatique"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/60243/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/226043/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11397"
 format: "pdf"
 ---
@@ -15,12 +15,11 @@ juillet
 1996
 
 Règlement
-concernant la tenue du registre foncier
-par traitement informatique
+concernant la tenue du registre foncier par traitement
+informatique
 
 Etat au
-er
-1 août 2013
+1er janvier 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 949a du code civil suisse et 52, titre final, CC1);
@@ -47,13 +46,13 @@ d’application
 Art. 2 1Le présent règlement s’applique aussi bien aux biens-fonds et autres
 droits immatriculés au registre foncier fédéral qu’à ceux immatriculés au
 système cantonal.
-2
-
 Le registre foncier informatisé peut être utilisé pour l’épuration des droits réels
 restreints inscrits au système cantonal.
-3
+2
 
 L’article 10 est réservé.
+
+3
 
 Compétences
 a) du Département
@@ -63,20 +62,13 @@ Art. 34) Le Département du développement territorial et de l'environnement
 informatique, pourvoit à l’exécution du présent règlement et en surveille
 l’application.
 
-o
-
-FO 1996 N 51
-1)
-RS 210
-2)
-RS 211.432.1
-3)
-RSN 211.1
-4)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+FO 1996 No 51
+1) RS 210
+2) RS 211.432.1
+3) RSN 211.1
+4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
 1
 
@@ -91,9 +83,8 @@ service) est l’organe d’exécution du département.
 
 c) conservateur
 
-Art. 5 1Le conservateur du registre foncier du district intéressé dirige les
-travaux permettant la tenue du registre foncier par traitement informatique ainsi
-que sa gestion.
+Art. 56) 1Le conservateur du registre foncier dirige les travaux permettant la
+tenue du registre foncier par traitement informatique ainsi que sa gestion.
 
 2
 
@@ -111,10 +102,9 @@ Principes
 Art. 6 1Dès la fin de l’enquête prévue à l’article 14 du présent règlement et
 selon l’état d’avancement des travaux préparatoires (saisie des données) le
 registre foncier est géré par traitement informatique selon le logiciel Terris.
-2
-
 Dès qu’il est géré définitivement par traitement informatique, le registre foncier
 papier est supprimé.
+2
 
 TITRE II
 CHAPITRE PREMIER
@@ -154,10 +144,12 @@ b) pour le registre foncier fédéral:
 – aux registres accessoires.
 
 5)
+6)
 
 2
 
 Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
+Teneur selon L du 21 février 2017 (FO 2017 N° 16) avec effet au 1er janvier 2018
 
 215.411.40
 Mode de saisie
@@ -166,9 +158,9 @@ Art. 9 1Les données sont saisies telles qu’elles figurent dans les registres 
 vigueur tant au système cantonal qu’au système fédéral. Le conservateur peut
 toutefois procéder à des adaptations mineures (art. 99 ORF) qui ne touchent
 pas à la consistance du droit lui-même.
-2
-
 Les cas spéciaux sont soumis à l’appréciation du service.
+
+2
 
 Délai pour épurer
 les droits saisis
@@ -189,13 +181,10 @@ civil suisse.
 Contrôle de la
 saisie
 
-Art. 126) 1Le conservateur du registre foncier du district dans lequel les
-travaux de saisie sont effectués, ou toute personne autorisée par le service de
-la géomatique et du registre foncier, contrôle la saisie de toutes les données.
-2
+Art. 127) Le conservateur du registre foncier ou toute personne autorisée par
+le service de la géomatique et du registre foncier, contrôle la saisie de toutes
+les données.
 
-Les conservateurs des cinq autres districts sont tenus de prêter leur concours
-à cette vérification.
 Validation de la
 saisie
 
@@ -237,21 +226,21 @@ Art. 16 Faute de réclamation écrite, les intéressés sont réputés reconnaî
 que la saisie des données est exacte, complète et matériellement conforme
 aux anciens supports du registre foncier.
 
-6)
-
-Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
-
-3
-
-215.411.40
 Gestion
 informatique
 
 Art. 17 Le registre foncier est géré définitivement par traitement informatique
 dès le jour qui suit celui de l’échéance de l’enquête. Cette gestion intervient
+7)
+
+Teneur selon A du 5 mars 2008 (FO 2008 N° 16) et L du 21 février 2017 (FO 2017 N° 16)
+avec effet au 1er janvier 2018
+
+3
+
+215.411.40
 sans nouvel avis du conservateur. L’existence de cas litigieux n’empêche pas
 cette gestion.
-
 Information
 
 Art. 18 Lorsque le registre foncier est géré définitivement par traitement
@@ -265,10 +254,10 @@ de réclamation
 
 Art. 19 1Si le conservateur estime ne pas pouvoir donner suite à une
 réclamation, il rend une décision motivée.
-2
-
 Si la réclamation paraît fondée et si elle n’a pas d’effet à l’égard de tiers, le
 conservateur y donne suite.
+2
+
 3
 
 Si la réclamation présentée entraîne des changements pouvant porter
@@ -310,14 +299,14 @@ Art. 22
 
 Le département transmet les recours au service.
 
-2
-
 Celui-ci invite le conservateur à lui présenter ses observations, puis s’efforce
 de concilier les intéressés.
-3
+2
 
 Il peut citer le recourant et faire administrer les preuves qu’il juge utiles. Il fait
 rapport au département.
+3
+
 Mention du
 recours
 
@@ -350,31 +339,31 @@ sont applicables notamment les articles 111 à 111m.
 
 Journal
 
-Art. 27 1Dès que le registre foncier d’une commune ou partie de commune du
-district est géré par traitement informatique, le journal doit être informatisé pour
-l’ensemble du district.
+Art. 278) 1Dès que le registre foncier d’une commune ou partie de commune
+est géré par traitement informatique, le journal doit être informatisé pour
+l’ensemble de l’arrondissement.
+Jusqu’à ce que tous les immeubles de l’arrondissement soient gérés
+informatiquement, le journal doit être imprimé quotidiennement et ses pages
+conservées conformément à l’article 14a ORF.
 2
 
-Jusqu’à ce que tous les immeubles du district soient gérés informatiquement,
-le journal doit être imprimé quotidiennement et ses pages conservées
-conformément à l’article 14a ORF.
 Immatriculation
 des immeubles et
 des parts de
 copropriété
 
-Art. 287) 1Les immeubles sont immatriculés conformément au descriptif établi
+Art. 289) 1Les immeubles sont immatriculés conformément au descriptif établi
 par le service de la géomatique et du registre foncier.
 2
 
 Les parts de copropriété doivent être immatriculées au registre foncier comme
 immeuble. Cette règle ne s’applique toutefois pas aux immeubles possédés en
 copropriété par des conjoints.
-3
-
 Le service de la géomatique et du registre foncier peut prévoir d’autres
 exceptions pour les places de stationnement automobiles et autres cas
 semblables.
+3
+
 Réquisitions et
 attestations
 d’inscription
@@ -390,10 +379,10 @@ surplus applicables.
 
 Seules les inscriptions, radiations ou modifications dûment requises figureront
 sur le registre foncier.
-4
-
 L’attestation au terme de laquelle les opérations requises ont été faites au
 registre foncier sera donnée sur une copie de la réquisition.
+4
+
 Procédure de
 traitement
 
@@ -403,8 +392,10 @@ l’inscription au journal.
 
 Les données du grand livre qui doivent être saisies, modifiées, rectifiées ou
 radiées sur la base d’une inscription faite au journal doivent pouvoir être
-7)
+8)
+9)
 
+Teneur selon L du 21 février 2017 (FO 2017 N° 16) avec effet au 1er janvier 2018
 Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
 
 5
@@ -434,16 +425,11 @@ Enregistrement
 des données
 définitives
 
-Art. 328)
-
-1
-
-Une fois les données validées, elles ne peuvent plus être modifiées.
-
-2
-
+Art. 3210) 1Une fois les données validées, elles ne peuvent plus être
+modifiées.
 Si elles doivent l’être, il faut une réquisition ou une procédure de rectification.
 
+2
 3
 
 Le conservateur doit pouvoir appeler les données du journal:
@@ -461,19 +447,19 @@ accessoires prévus à l’article 108 ORF.
 Il tient également un registre des servitudes et un registre des personnes
 physiques ou morales qui possèdent des droits réels ou personnels inscrits,
 annotés ou mentionnés au registre foncier.
-3
-
 Les données personnelles autres que celles prévues à l’article 31 ORF qui
 sont disponibles dans la base de données et qui figurent également sur les
 extraits du registre foncier ne sont pas garanties et doivent donc être vérifiées
 par les officiers publics lors de chaque utilisation.
+3
+
 Extrait
 
 Art. 34
 
-1
-
 Seul l’extrait signé par le conservateur fait foi.
+
+1
 
 2
 
@@ -483,24 +469,17 @@ Sécurité des
 données
 a) principe
 
-Art. 359) Les données du registre foncier informatisé doivent être maintenues
+Art. 3511) Les données du registre foncier informatisé doivent être maintenues
 de manière que leur existence et leur qualité soient préservées. La sécurité
 des données doit être assurée conformément aux normes reconnues et aux
 instructions émises par le service de la géomatique et du registre foncier.
 
-b) sauvegarde des Art. 36
+b) sauvegarde des Art. 36 1Les sauvegardes de la base de données du registre foncier doivent
 données
-
-1
-
-Les sauvegardes de la base de données du registre foncier doivent
 être faites chaque jour.
-2
 
-Tous les mois, une sauvegarde sera placée dans un autre bâtiment que celui
-où se trouve le serveur de données.
-8)
-9)
+10)
+11)
 
 6
 
@@ -508,6 +487,10 @@ Teneur selon A du 11 novembre 1998 (FO 1998 N° 88)
 Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
 
 215.411.40
+2
+
+Tous les mois, une sauvegarde sera placée dans un autre bâtiment que celui
+où se trouve le serveur de données.
 3
 
 Un système de journalisation des transactions doit être activé au niveau de la
@@ -520,7 +503,7 @@ Droits d'accès
 a) accès aux
 données
 
-Art. 3710) 1Les droits d'accès en ligne (par Internet) à la base de données du
+Art. 3712) 1Les droits d'accès en ligne (par Internet) à la base de données du
 registre foncier sont délivrés par le service de la géomatique et du registre
 foncier.
 2
@@ -546,16 +529,16 @@ aux données
 c) modalités
 d’accès
 
-Art. 3811)
+Art. 3813)
 Art. 39 1Les demandes d’utilisation de la consultation en ligne doivent être
 présentées au service, si celui-ci donne suite à la demande il précise les
 conditions d’utilisation.
-2
-
 La copie et la distribution des données obtenues sont interdites, à l’exception
 de celles nécessaires aux notaires dans la préparation de leurs actes et aux
 autres personnes qui justifient d’un besoin pour les conventions sous seings
 privés.
+2
+
 3
 
 Les études comprenant plusieurs officiers publics doivent être en possession
@@ -566,11 +549,12 @@ interrogations et interrogations. Lorsqu’il constate un abus commis par l’ut
 retrait du droit
 service qui entend l’intéressé.
 d’accès
-2
 
 Si l’interrogation des données dépasse manifestement le cadre des
 renseignements nécessaires à l’accomplissement de la tâche de l’intéressé, le
 service retire l’autorisation d’accès.
+2
+
 3
 
 Restent réservées les actions de droit civil, pénal ou administratif.
@@ -580,13 +564,9 @@ l’utilisateur
 
 Art. 41 1L’utilisateur requiert l’accès aux données qu’il a le droit de consulter
 au moyen de clés informatiques.
-2
 
-L’identification n’a lieu qu’au moyen de ces clés. Seul l’utilisateur qui les utilise
-obtient un accès aux données.
-
-10)
-11)
+12)
+13)
 
 Teneur selon A du 16 février 2005 (FO 2005 N° 15) et A du 5 mars 2008 (FO 2008 N° 16)
 Abrogé par A du 16 février 2005 (FO 2005 N° 15)
@@ -594,6 +574,10 @@ Abrogé par A du 16 février 2005 (FO 2005 N° 15)
 7
 
 215.411.40
+L’identification n’a lieu qu’au moyen de ces clés. Seul l’utilisateur qui les utilise
+obtient un accès aux données.
+2
+
 3
 
 La clé informatique consiste en un mot de passe, une carte magnétique ou
@@ -613,11 +597,10 @@ aux données
 Art. 43 1La consultation par accès direct des données peut se faire pendant
 les jours et heures d’ouverture des offices du registre foncier.
 
-2
-
 Toute consultation ou impression de documents effectuée à la suite d’une
 légitimation valable et reconnue par le système est imputée à l’utilisateur
 concerné qui répond des consultations abusives.
+2
 
 2
 
@@ -629,20 +612,20 @@ l’utilisateur
 
 Art. 44 1L’utilisateur est tenu de conserver minutieusement les clés
 informatiques qui lui sont attribuées.
-2
-
 L’utilisateur doit garder secret le code des clés informatiques. Il ne peut ni le
 divulguer, ni le transmettre à un tiers, sauf en ce qui concerne ses proches
 collaborateurs.
+2
+
 3
 
 Le code des clés informatiques ne doit pas être facilement dépisté ou
 reconstitué par déduction.
-4
-
 Lorsqu’il existe des raisons de croire qu’un tiers a connaissance du code des
 clés informatiques, l’utilisateur est tenu de le modifier, de le faire annuler ou de
 le faire bloquer sans délai. Le service délivre alors un nouveau code.
+4
+
 5
 
 La perte des clés informatiques doit être annoncée immédiatement au service.
@@ -657,11 +640,11 @@ aux données.
 
 La demande peut être faite oralement. Elle doit alors être immédiatement
 confirmée par écrit. La levée du blocage doit être faite par écrit.
-3
-
 Le risque lié à l’utilisation des clés informatiques par un tiers non autorisé,
 pendant et jusqu’à l’expiration des délais usuels nécessaires à la mise en
 place d’un blocage, reste à la charge de l’utilisateur.
+3
+
 j) erreurs de
 transmissions,
 dérangements
@@ -680,22 +663,24 @@ des conditions
 
 Art. 47 1Le service a le droit de modifier, moyennant un préavis de 3 jours,
 les conditions d’utilisation de la consultation par accès direct, ainsi que les
-instructions destinées aux utilisateurs. Toutes modifications seront
-communiquées par écrit ou de toute autre manière adéquate.
 
 8
-
-2
 
 Il n’assure aucune garantie pour l’exactitude et l’intégralité des
 communications délivrées par les automates, les terminaux et autres systèmes
 informatiques (appareils téléphoniques compris).
+2
 
 215.411.40
-2
+instructions destinées aux utilisateurs. Toutes modifications
+communiquées par écrit ou de toute autre manière adéquate.
+
+seront
 
 Si l’utilisateur conteste la modification, il adresse au service, dans les 30 jours,
 une opposition écrite et motivée. Le service statue.
+2
+
 3
 
 Cependant, et dans tous les cas, ces modifications seront définitivement
@@ -703,7 +688,7 @@ acceptées à la première utilisation qui suit leur communication.
 l) fin du service
 de consultation
 
-Art. 4812) L’utilisateur et le service de la géomatique et du registre foncier
+Art. 4814) L’utilisateur et le service de la géomatique et du registre foncier
 peuvent mettre fin en tout temps, par écrit, à l’accès direct.
 
 m) recours
@@ -744,38 +729,34 @@ tanément avec
 l’introduction du remaniement parcellaire, l’enquête prévue à l’article 14 est remplacée par celle
 registre foncier prévue à l’article 33 du règlement concernant l’introduction du registre foncier
 fédéral ou
-fédéral, du 12 février 196313).
+fédéral, du 12 février 196315).
 l’immatriculation
 du nouvel état
 d’un remaniement parcellaire
 Accès direct aux
 données
 
-Art. 5414) L’accès direct aux données ne peut intervenir que lorsque tous les
+Art. 5416) L’accès direct aux données ne peut intervenir que lorsque tous les
 immeubles d'un cadastre sont gérés par traitement informatique.
 
 Modification du
 droit antérieur
 
 Art. 55 L’article 113 du règlement sur le registre foncier, du 25 septembre
-191115), est complété par l’article 113ter suivant:
-Art. 113ter16)
+191117), est complété par l’article 113ter suivant:
 
-12)
+14)
 
 Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
 RSN 215.411.4
-14)
-Teneur selon A du 11 novembre 1998 (FO 1998 N° 88)
+16) Teneur selon A du 11 novembre 1998 (FO 1998 N° 88)
+17) RSN 215.411
 15)
-RSN 215.411
-16)
-Texte inséré dans ledit R
-13)
 
 9
 
 215.411.40
+Art. 113ter18)
 Dispositions
 finales
 
@@ -786,7 +767,11 @@ Confédération.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+18)
+
 10
+
+Texte inséré dans ledit R
 
 215.411.40
 TABLE DES MATIERES
