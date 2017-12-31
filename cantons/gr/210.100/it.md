@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/49387/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/49396/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.100
 
 Legge d'introduzione al Codice civile svizzero 1) * (LICC)
-del 12 giugno 1994 (stato 1 gennaio 2017)
+del 12 giugno 1994 (stato 1 gennaio 2018)
 
 accettata dal Popolo il 12 giugno 19942)
 
@@ -1013,6 +1013,14 @@ diritto pubblico. Sono applicabili le disposizioni corrispondenti.
 19
 
 210.100
+Art. 63b *
+Spese in relazione a misure mediche
+1
+Le spese in relazione a misure mediche risultanti nella procedura di ricovero a scopo di assistenza e che non rientrano tra le spese del procedimento giudiziario oppure
+non vengono assunte dagli assicuratori malattia sono a carico della persona oggetto
+del procedimento.
+2
+Le spese irrecuperabili sono a carico del comune di domicilio.
 Art. 64
 
 4. Archiviazione
@@ -1052,6 +1060,9 @@ le spese della procedura e delle misure, segnatamente le tasse, nonché il compe
 e)
 il compenso per i membri a titolo accessorio dell'autorità.
 
+20
+
+210.100
 2.3. DEL DIRITTO SUCCESSORIO
 2.3.1. Diritto successorio legale e disposizioni testamentarie
 Art. 67
@@ -1065,12 +1076,7 @@ in ragione di metà ciascuno al comune di domicilio e di attinenza, se il testat
 2.
 per intero al comune di attinenza, se il testatore era attinente del Cantone, ma
 domiciliato all'estero;
-
-20
-
-210.100
 3.
-
 in ragione di metà ciascuno al comune di domicilio e al Cantone, se il testatore era domiciliato nel Cantone, ma non attinente dello stesso.
 2
 Se il testatore era attinente di diversi comuni grigioni, la quota spettante al comune
@@ -1102,6 +1108,10 @@ contratti successori. *
 Va tenuto un registro speciale delle entrate e delle uscite.
 3
 I testamenti e i contratti successori devono essere registrati nonché custoditi in busta chiusa in un luogo sicuro e inaccessibile ai non autorizzati.
+
+21
+
+210.100
 Art. 71
 3. Consegna
 1
@@ -1115,12 +1125,7 @@ Art. 72 *
 4. Apertura
 1
 Chi è a conoscenza di un testamento o di un contratto successorio, è tenuto a inol trare lo stesso al competente giudice unico presso il tribunale regionale per l'apertu ra, non appena è venuto a conoscenza del decesso del testatore. *
-
-21
-
-210.100
 2
-
 Se il testatore è deceduto, gli eredi conosciuti devono essere convocati dinanzi al
 tribunale regionale per l'apertura del testamento o del contratto successorio. L'aper tura deve essere annotata nel registro. *
 Art. 73
@@ -1155,6 +1160,9 @@ Nei casi elencati nel capoverso 1 cifre 1 e 2 del presente articolo gli eredi, i
 immediato avviso al giudice unico presso il tribunale regionale. *
 3
 L'apposizione dei sigilli viene eseguita dal giudice unico presso il del tribunale re gionale o da un altro dipendente del tribunale regionale. *
+22
+
+210.100
 Art. 75
 2. Inventario assicurativo
 1
@@ -1167,10 +1175,6 @@ Gli attivi e i passivi possono essere stimati; a tale scopo si può far capo ad 
 4
 Le indicazioni dell'inventario assicurativo non sono definitive per la divisione
 dell'eredità.
-
-22
-
-210.100
 Art. 76
 
 II Inventario pubblico
@@ -1206,7 +1210,12 @@ Art. 79
 1
 L'amministratore dell'eredità deve provvedere affinché l’azienda del testatore venga continuata nell'interesse degli eredi e dei creditori, se l'interruzione dell'esercizio
 dell'azienda potrebbe danneggiare l'eredità.
+
+23
+
+210.100
 2
+
 Se il giudice unico presso il tribunale regionale autorizza la continuazione
 dell'azienda del testatore da parte di un coerede, egli prenderà pure una decisione su
 eventuali istanze di garanzia dei coeredi. *
@@ -1219,12 +1228,7 @@ e, se del caso, su altri organi di pubblicazione. *
 Il termine per l'inoltro delle pretese deve essere fissato per lo meno in un mese, a
 contare dal giorno della prima pubblicazione sul Foglio Ufficiale Cantonale. Nella
 pubblicazione si deve attirare l'attenzione dei creditori sulle conseguenze della mancata notifica.
-
-23
-
-210.100
 3
-
 A ogni creditore si dovrà rilasciare su richiesta e a spese dell'eredità un'attestazione
 dell'avvenuta notifica.
 Art. 81 *
@@ -1256,6 +1260,13 @@ sensi dell'articolo 618, il giudice unico presso il tribunale regionale è compe
 la nomina dei periti; di regola egli incarica la commissione ufficiale di stima. *
 2
 L'impugnazione si conforma al Codice di procedura civile. *
+1)
+
+24
+
+CSC 219.300
+
+210.100
 Art. 85
 II. Azione di divisione dell'eredità
 1
@@ -1263,20 +1274,12 @@ Concluso lo scambio degli scritti il presidente del tribunale impartisce le disp
 2
 Egli può segnatamente invitare le parti a pronunciarsi ulteriormente per iscritto o a
 voce su determinate questioni e imporre a una delle parti di comprovare determinate
-asserzioni da essa presentate, per quanto il codice civile 2)) non prescriva diversamente in merito alla ripartizione dell'onere della prova.
+asserzioni da essa presentate, per quanto il codice civile 1)) non prescriva diversamente in merito alla ripartizione dell'onere della prova.
 3
 Il tribunale può ordinare su istanza o d'ufficio ulteriori rilievi di prove.
 4
 Il giudice decide in libero apprezzamento la ripartizione delle spese.
-1)
-2)
 
-24
-
-CSC 219.300
-RS 210
-
-210.100
 2.4. DEI DIRITTI REALI
 2.4.1. Delle parti costitutive ed accessorie
 Art. 86
@@ -1311,6 +1314,13 @@ presenti i relativi impianti, connessi con l'edificio in modo fisso e richiesti 
 4.
 piedestalli per botti, scansie e simili, come pure estintori.
 
+1)
+
+RS 210
+
+25
+
+210.100
 2.4.2. Divieto di frazionamento
 Art. 88
 Dimensione della parcella
@@ -1322,12 +1332,7 @@ Non rientrano in questo divieto di frazionamento piazze e terreni da fabbrica, g
 3
 I fondi assegnati nella procedura di raggruppamento dei terreni non possono essere
 nuovamente suddivisi in altre parcelle.
-
-25
-
-210.100
 4
-
 Il Dipartimento dell'interno e dell'economia pubblica 1) può autorizzare eccezioni
 per motivi importanti. Per l'autorizzazione al frazionamento della foresta è compe tente il Dipartimento costruzioni, trasporti e foreste.
 5
@@ -1363,6 +1368,13 @@ Art. 95 *
 
 …
 
+1)
+
+26
+
+Ora Dipartimento dell'economia pubblica e socialità
+
+210.100
 Art. 96
 
 VIII. Piante
@@ -1383,15 +1395,7 @@ un'altezza di 3 m; il vicino può pretendere che ogni anno in autunno essi venga
 0,30 m per le vigne.
 2
 Se il fondo vicino è un vigneto, queste distanze aumentano della metà della loro di mensione, fatta eccezione della distanza per le vigne.
-1)
-
-26
-
-Ora Dipartimento dell'economia pubblica e socialità
-
-210.100
 3
-
 Il diritto di sollevare opposizione contro la violazione delle norme sulle distanze si
 prescrive dopo cinque anni a contare dalla piantagione. Le disposizioni del presente
 articolo valgono per analogia per le piante e gli arbusti selvatici.
@@ -1420,7 +1424,12 @@ sullo stesso mediante il pagamento di un importo il quale, di regola, sarà ugua
 metà delle spese di costruzione; quest'importo potrà essere adeguatamente ridotto,
 qualora il muro venga usato in misura minore. Il muro diventa così comproprietà dei
 due vicini.
+
+27
+
+210.100
 4
+
 Se i muri tagliafuoco si trovano già sul confine, il vicino può usarne una parte per
 la sua costruzione. Oltre al contributo alle spese di costruzione egli deve pagare la
 metà del valore della striscia di terreno su cui sorge il muro, diventandone in tal
@@ -1431,12 +1440,7 @@ Art. 99
 Ognuno dei due comproprietari, nei limiti della legge, ha il diritto, a proprie spese,
 di innalzare il muro tagliafuoco oppure di spingerlo più profondamente nel suolo. Se
 il vicino costruisce a ridosso del nuovo muro, dovrà pagare il rispettivo importo delle spese a norma dell'articolo 98 capoverso 3 della presente legge.
-
-27
-
-210.100
 2
-
 Se le esigenze di una nuova costruzione o di una trasformazione lo richiedono, il
 proprietario che costruisce può demolire il muro tagliafuoco esistente e sostituirlo
 con uno nuovo. Egli dovrà assumersi da solo le spese e usare all'occorrenza sul proprio fondo il suolo necessario per lo spessore maggiore del muro. Egli deve risarcire
@@ -1467,6 +1471,10 @@ per analogia l'articolo 98 capoverso 3 risp. 4 della presente legge.
 Per i muri di sostegno collettivi valgono riguardo all'obbligo di manutenzione e alle
 modifiche edilizie le medesime norme come per i muri tagliafuoco (articolo 99 della
 presente legge).
+
+28
+
+210.100
 Art. 101
 XI. Recinzioni
 1
@@ -1482,9 +1490,6 @@ Si presume che le recinzioni dei fondi chiusi da ogni lato siano accessori dei m
 Riguardo alle recinzioni che racchiudono fondi dal lato delle strade, dalle piazze
 pubbliche, dei boschi e dei pascoli comunali, si presume che esse facciano parte del
 fondo recintato.
-28
-
-210.100
 Art. 102
 XII. Ciglioni e fossi
 1
@@ -1516,6 +1521,9 @@ adeguato per fare il raccolto. Se egli non osserva tale termine, la sovrastanza 
 Restano riservate le disposizioni penali dei regolamenti campestri comunali.
 6
 Chi esercita i diritti di passaggio per arare violando le disposizioni del presente articolo, è tenuto a risarcire il danno cagionato.
+29
+
+210.100
 Art. 105
 XV. Risine (vestaggi)
 1
@@ -1524,10 +1532,6 @@ risarcimento, esigere dai proprietari dei fondi inferiori di permettere il trans
 2
 L'estrazione del legname mediante risine dovrà avvenire d'inverno se fattibile e in
 modo che arrechi il minor danno possibile ai fondi inferiori.
-
-29
-
-210.100
 Art. 106
 XVI. Sentieri campestri c forestali
 1
@@ -1560,19 +1564,18 @@ Art. 109
 II. Procedura di terminazione di diritto privato
 1
 Ogni proprietario di fondi è tenuto a prestarsi, su richiesta del vicino, all'accerta mento dei rispettivi confini o a porre i termini (art. 669).
-2
-Ogni proprietario di fondi può richiedere l'intervento del giudice unico presso il tribunale regionale per l'accertamento di termini e linee di confine esistenti, come pure
-per una nuova demarcazione. Il giudice unico presso il tribunale regionale deve invi tare tutti i vicini confinanti interessati e all'occorrenza un geometra alla seduta di so pralluogo. Egli deve redigere un verbale e fissarvi in modo particolare il risultato
-della trattativa. Il verbale deve essere sottoscritto da lui e dai partecipanti alle tratta tive. L'accertamento dei confini stabiliti in tal modo è vincolante per tutti gli interessati debitamente citati, riservata la comprova della sua inesattezza anche per coloro
-che non hanno ottemperato alla citazione senza motivo sufficiente. *
 
 30
 
 210.100
+2
+
+Ogni proprietario di fondi può richiedere l'intervento del giudice unico presso il tribunale regionale per l'accertamento di termini e linee di confine esistenti, come pure
+per una nuova demarcazione. Il giudice unico presso il tribunale regionale deve invi tare tutti i vicini confinanti interessati e all'occorrenza un geometra alla seduta di so pralluogo. Egli deve redigere un verbale e fissarvi in modo particolare il risultato
+della trattativa. Il verbale deve essere sottoscritto da lui e dai partecipanti alle tratta tive. L'accertamento dei confini stabiliti in tal modo è vincolante per tutti gli interessati debitamente citati, riservata la comprova della sua inesattezza anche per coloro
+che non hanno ottemperato alla citazione senza motivo sufficiente. *
 3
-
 L'impugnazione si conforma al Codice di procedura civile 1). *
-
 Art. 110
 III. Terminazione in sede di misurazione
 1
@@ -1599,6 +1602,16 @@ considerevole.
 2
 In questo caso colui che ne fa uso è tenuto a partecipare in equa misura alla pulizia
 e in caso di uso prolungato anche alla manutenzione della fontana.
+
+1)
+2)
+
+RS 272
+CSC 490.150
+
+31
+
+210.100
 Art. 113
 II. Deviazione di sorgenti, di altre acque private e di acqua freatica
 1
@@ -1617,17 +1630,7 @@ modo rilevante;
 se la deviazione deve avvenire fuori dei confini cantonali.
 2
 Il Governo può, per motivi d'interesse pubblico, rifiutare l'autorizzazione o subordinarla a condizioni cautelari.
-1)
-2)
-
-RS 272
-CSC 490.150
-
-31
-
-210.100
 3
-
 Il presente articolo è applicabile anche alle acque pubbliche, riservate le disposizioni diverse del diritto pubblico.
 Art. 114
 III. Ruscelli privati
@@ -1656,6 +1659,10 @@ II. Oggetti naturali senza padrone e antichità
 L'attribuzione di rarità naturali e antichità senza padrone e di rilevante pregio
 scientifico si conforma alle disposizioni della legge cantonale sulla protezione della
 natura e del paesaggio (articolo 724).
+
+32
+
+210.100
 Art. 118
 III. Terre senza padrone
 1
@@ -1674,12 +1681,7 @@ le strade appartenenti allo Stato.
 3
 Ai fiumi e ai ruscelli sono parificate le sorgenti che hanno una portata tale che il
 loro deflusso dalle origini ha il carattere di un ruscello o di un fiume.
-
-32
-
-210.100
 4
-
 Se il territorio di due comuni è separato da acque o strade, si presume che la loro li nea di mezzo costituisca il confine tra il territorio e la proprietà dei due comuni.
 Art. 120
 b) Uso pubblico e godimento particolare
@@ -1709,7 +1711,12 @@ I. Diritti di pascolo
 1
 In caso di dubbio il diritto di pascolo può essere esercitato solo con il bestiame
 svernato con il prodotto del fondo dominante.
+
+33
+
+210.100
 2
+
 Il proprietario gravato può, nonostante l'esistenza della servitù, fare quanto è necessario per la coltivazione del suo fondo. Se con ciò il proprietario del fondo dominante viene considerevolmente danneggiato, egli potrà chiedere il risarcimento del danno.
 Art. 123
 2. Diritto di riscatto
@@ -1718,14 +1725,6 @@ Il proprietario gravato ha il diritto di riscattare il diritto di pascolo contro
 2
 Restano riservate le disposizioni della legislazione forestale concernenti il riscatto
 per motivi di polizia forestale.1)
-
-1)
-
-Vedi art. 21 legge forestale, CSC 920.100 e art. 17 OCFo, CSC 920.110
-
-33
-
-210.100
 Art. 124
 3. Riscatto contro cessioni di terreno
 1
@@ -1753,10 +1752,19 @@ Sono riservate le disposizioni della legislazione forestale.
 Art. 127
 III. Diritto di raccogliere strame
 1
-I diritti di raccogliere strame possono essere esercitati soltanto nei limiti delle norme della polizia forestale. 1)
+I diritti di raccogliere strame possono essere esercitati soltanto nei limiti delle norme della polizia forestale. 2)
 2
 Per il riscatto di tale diritto è applicabile per analogia l'articolo 126 della presente
 legge.
+1)
+2)
+
+34
+
+Vedi art. 21 legge forestale, CSC 920.100 e art. 17 OCFo, CSC 920.110
+Vedi art. 42 seg. legge forestale, CSC 920.100
+
+210.100
 Art. 128
 IV. Pascolo pubblico
 1
@@ -1769,15 +1777,7 @@ Il riscatto del pascolo pubblico su fondi privati è garantito.
 Ogni comune può decidere il riscatto del pascolo pubblico per il suo territorio o,
 dove ci sono motivi speciali, anche solo per una parte dello stesso. Fino a tanto che
 non è avvenuto il riscatto generale, è compito dei proprietari dei fondi riscattati pro teggerli mediante recinzione o altre opere dalla pascolazione pubblica.
-1)
-
-34
-
-Vedi art. 42 seg. legge forestale, CSC 920.100
-
-210.100
 4
-
 I proprietari i cui fondi sono stati riscattati dal pascolo pubblico, possono essere
 esclusi dal comune dalla partecipazione al traso con quella parte del loro bestiame
 che corrisponde alla diminuzione del terreno soggetto al pascolo pubblico, avvenuta
@@ -1804,6 +1804,14 @@ soltanto se il diritto cantonale lo prevede. L'ipoteca legale prevale sugli altr
 soltanto nei casi citati nella legge.
 2
 I pegni che prevalgono su tutti gli altri, tra di loro occupano lo stesso rango. Le altre ipoteche legali ottengono il rango secondo la loro costituzione. *
+
+1)
+
+RS 210
+
+35
+
+210.100
 Art. 131
 2. Le singole ipoteche
 1
@@ -1812,25 +1820,14 @@ Un'ipoteca legale sussiste:
 per le imposte relative ai fondi sull'incremento del valore, sul trapasso di pro prietà e su quella fondiaria del Cantone, dei comuni e delle ulteriori corporazioni i diritto pubblico;
 2. * per le spese dei provvedimenti sostitutivi del comune e del Cantone ai sensi
 dell'articolo 73 capoverso 3, articolo 79 capoverso 4, articolo 84 capoverso 3 e
-articolo 94 capoverso 3 della legge cantonale sulla pianificazione territoriale 2).
+articolo 94 capoverso 3 della legge cantonale sulla pianificazione territoriale 1).
 2
 Un'ipoteca legale che prevale su tutti gli altri pegni sussiste:
 1. * per i premi dell'Assicurazione fabbricati dovuti dal proprietario del fondo;
 2. * per i contributi dovuti da immobili ed edifici a imprese di utilità pubblica (correzioni di fiumi, arginamenti di torrenti, impianti viari, acquedotti, canalizzazioni, impianti elettrici, pianificazioni di quartiere, ricomposizioni particellari
 e simili) fatta eccezione per le periodiche tasse di utilizzazione;
-1)
-2)
-
-RS 210
-CSC 801.100
-
-35
-
-210.100
 3.
-
-per i contributi dovuti dal proprietario del fondo giusta l'articolo 33 della legge sulle bonifiche fondiarie.3)
-
+per i contributi dovuti dal proprietario del fondo giusta l'articolo 33 della legge sulle bonifiche fondiarie.2)
 Art. 132
 3. Costituzione e durata
 1
@@ -1854,7 +1851,18 @@ Detta decisione deve essere brevemente motivata e deve designare in modo partico
 compresi gli interessi e le spese, il debitore del credito di diritto pubblico, le basi su
 cui il credito è stato calcolato e deve contenere un'istruzione sui rimedi legali;
 all'occorrenza va disposta l'iscrizione a registro fondiario.
+
+1)
+2)
+
+36
+
+CSC 801.100
+CSC 915.100
+
+210.100
 3
+
 L'avente diritto può disporre un'annotazione per l'iscrizione provvisoria a registro
 fondiario prima di udire gli interessati. In questo caso la decisione di diritto di pegno
 deve essere emanata entro un termine di decadenza di 60 giorni dall'iscrizione provvisoria.
@@ -1870,15 +1878,9 @@ dell'avente diritto oppure su disposizione del giudice.
 Chi fa valere un interesse tutelabile, può esigere la cancellazione dell'ipoteca. Se
 l'avente diritto si rifiuta di autorizzare la totale o parziale cancellazione, entro il ter mine di 30 giorni egli deve emanare una relativa decisione impugnabile.
 Art. 135 *
-3)
-
-36
-
-CSC 915.100
 
 …
 
-210.100
 2.4.9. Del pegno mobiliare
 Art. 136
 1. Ordinanza d'esecuzione e d'attuazione
@@ -1906,7 +1908,12 @@ Il settore del registro fondiario è soggetto alla vigilanza tecnica e amministr
 del Cantone.
 2
 L'organo di vigilanza e il servizio specializzato possono impartire istruzioni nei limiti delle competenze di vigilanza.
+
+37
+
+210.100
 3
+
 Il servizio specializzato sottopone a regolari ispezioni la tenuta del registro fondia rio da parte degli uffici del registro fondiario, a spese di questi ultimi.
 Art. 139 *
 3. Ufficiale del registro fondiario
@@ -1927,10 +1934,6 @@ Art. 140 *
 4. Segretezza
 1
 Gli impiegati degli uffici del registro fondiario soggiacciono all'obbligo di discrezione.
-
-37
-
-210.100
 Art. 141 *
 5. Ricusa
 1
@@ -1959,7 +1962,15 @@ l'organo di vigilanza.
 Le decisioni su ricorso dell'organo di vigilanza possono essere impugnate entro 30
 giorni al Tribunale cantonale. Fanno eccezione le decisioni in questioni concernenti
 le tasse. La procedura si conforma al Codice di procedura civile.
+1)
+2)
 
+38
+
+CSC 210.300
+CSC 370.100
+
+210.100
 2.5. … *
 2.5.1. … *
 Art. 144 *
@@ -1978,17 +1989,7 @@ II. Tenuta del registro fondiario
 1. Intavolazione dei fondi senza padrone e di dominio pubblico
 1
 I fondi senza padrone e i fondi di dominio pubblico devono essere intavolati nel registro fondiario.
-1)
-2)
-
-38
-
-CSC 210.300
-CSC 370.100
-
-210.100
 2
-
 I fondi senza padrone e i fondi di dominio pubblico dei comuni politici possono essere intavolati nel registro fondiario sulla base di una dichiarazione di intavolazione.
 Art. 145a * 2. Restrizioni della proprietà fondate sul diritto pubblico
 1
@@ -2010,7 +2011,12 @@ L'ufficio del registro fondiario verifica insieme agli interessati l'attuale ril
 giuridica e di fatto delle servitù, nonché delle annotazioni e delle menzioni e allestisce per ogni fondo un elenco delle servitù, delle annotazioni e delle menzioni che
 vengono mantenute, con aggiornamenti o senza variazioni, nonché di quelle che
 vanno cancellate.
+
+39
+
+210.100
 3
+
 Dopo la conclusione dei lavori di aggiornamento, l'ufficio del registro fondiario decide l'elenco.
 4
 I costi della procedura di aggiornamento pubblica sono a carico dei proprietari fondiari interessati e del comune, in ragione della metà ciascuno.
@@ -2024,10 +2030,6 @@ Art. 146a * 2. Disponibilità dei dati
 1
 I circondari del registro fondiario mettono a disposizione i loro dati del registro
 fondiario per l'allestimento e l'esercizio di sistemi d'informazione elettronici ammes si.
-
-39
-
-210.100
 Art. 146b * 3. Portale d'informazione elettronico
 1
 In base a particolari accordi, il servizio specializzato rilascia alle persone o alle isti tuzioni aventi diritto in virtù del diritto federale l'autorizzazione all'accesso elettronico nella procedura di richiamo.
@@ -2052,6 +2054,10 @@ provvedimenti in caso di abuso.
 Art. 146d * 5. Comunicazione elettronica
 1
 La comunicazione elettronica per gli uffici del registro fondiario è ammessa.
+
+40
+
+210.100
 Art. 146e * 6. Salvaguardia e sicurezza dei dati
 1
 Per la salvaguardia dei dati del registro fondiario informatizzato, inclusi i documenti giustificativi elettronici, l'organo di vigilanza emana un piano per la sicurezza
@@ -2073,9 +2079,6 @@ b)
 la verifica dei diritti iscritti e il loro trasferimento nello stato aggiornato nel registro fondiario federale;
 c)
 la cancellazione di diritti non idonei all'iscrizione e di quelli decaduti.
-40
-
-210.100
 Art. 147a * 2. Disposizione
 1
 L'organo di vigilanza stabilisce l'inizio e il comprensorio della procedura d'introduzione.
@@ -2102,7 +2105,11 @@ Art. 147c * 4. Verifica, entrata in vigore
 L'ufficio del registro fondiario comunica il completamento dell'impianto del regi stro fondiario al servizio specializzato, che ne verifica la correttezza.
 2
 Su richiesta del servizio specializzato, l'organo di vigilanza pone in vigore il registro fondiario federale.
+41
+
+210.100
 3
+
 L'ufficio del registro fondiario pubblica l'entrata in vigore, rinviando alla tutela della buona fede del registro fondiario federale.
 Art. 147d * 5. Costi
 1
@@ -2117,9 +2124,6 @@ dei vigenti registri dei beni immobili e delle servitù e con la tenuta dei prot
 Per l'impianto e la tenuta delle istituzioni cantonali del registro fondiario sono applicabili per analogia le prescrizioni sull'impianto e sulla tenuta del registro fondiario federale. I registri dei beni immobili e delle servitù possono essere tenuti tramite
 supporti informatici.
 
-41
-
-210.100
 3. Titolo finale
 3.1. DISPOSIZIONI TRANSITORIE
 3.1.1. Del diritto delle persone
@@ -2139,6 +2143,9 @@ per l'incapacità del titolare della fondazione risp. della massa ereditaria di 
 Se il fedecommesso si scioglie per l'estinzione della stirpe legittima, esso si devolve, riservate disposizioni divergenti dell'atto di fondazione, agli eredi ab intestato del
 fondatore secondo i principi della successione legale.
 
+42
+
+210.100
 3.1.2. Del diritto di famiglia
 Art. 150
 
@@ -2163,9 +2170,6 @@ tribunale regionale di disporre la garanzia dei beni da essa apportati nel caso 
 marito rifiuti la stessa. *
 2
 Fanno stato le disposizioni sulla procedura per la tutela del matrimonio.
-42
-
-210.100
 Art. 153
 
 4. Revoca della comunione continuata dei beni su istanza dei creditori
@@ -2179,6 +2183,9 @@ Art. 153a * II. Uffici dei curatori professionali
 1
 Gli uffici dei curatori professionali possono continuare a essere gestiti da una corporazione regionale per al massimo due anni dopo l'entrata in vigore della suddivi sione del Cantone in regioni. *
 
+43
+
+210.100
 3.1.3. Dei diritti reali
 Art. 154
 I. Ipoteche legali
@@ -2205,10 +2212,6 @@ a) giusta l'art. 46 Titolo finale
 1
 Nei comuni dove esistono già delle prescrizioni di forma che, completate o meno,
 sono state dichiarate sufficienti dal Consiglio federale ai sensi dell'articolo 46 del Titolo finale, queste forme avranno tutti gli effetti del registro fondiario stesso.
-
-43
-
-210.100
 Art. 158
 b) giusta l'art. 48 Titolo finale
 1
@@ -2226,7 +2229,12 @@ Art. 160
 I. Diritto applicabile
 1
 Le disposizioni della presente legge vengono applicate anche alle procedure litispendenti al momento della sua entrata in vigore.
+
+44
+
+210.100
 2
+
 Fanno stato le seguenti eccezioni e restrizioni:
 1.
 la competenza dell'istanza presso la quale una procedura è litispendente alla
@@ -2251,32 +2259,26 @@ Art. 161
 I. Entrata in vigore
 1
 Il Governo fissa la data dell'entrata in vigore 1) della presente legge dopo la sua accettazione da parte del Popolo.
-1)
-
-44
-
-Dichiarata in vigore per il 1° ott. 1994 con DG del 27 giu. 1994
-
-210.100
 Art. 162
 II. Abrogazioni
 1
 A tal data sono abrogati tutti gli atti legislativi in coraddizione alla presente legge,
-segnatamente la legge del 5 marzo 19441) d'introduzione al codice civile (LICC).
+segnatamente la legge del 5 marzo 19442) d'introduzione al codice civile (LICC).
 2
 Se in atti legislativi vigenti è fatto riferimento a disposizioni abrogate dalla presen te legge, vengono applicate le relative disposizioni della presente legge o dell'ordi nanza emanata con la stessa.
 Art. 163 *
 III. Modifica di atti normativi
 1
-La modifica di leggi è disciplinata nell'appendice 2).
+La modifica di leggi è disciplinata nell'appendice 3).
 2
 Se ordinanze del Gran Consiglio che non corrispondono alle prescrizioni dell'arti colo 32 capoverso 1 della Costituzione cantonale non si trovano in accordo con la
 revisione parziale del Codice civile svizzero del 19 dicembre 2008 (Protezione degli
 adulti, diritto delle persone e diritto della filiazione), il Gran Consiglio le può modificare tramite ordinanza.
-
 1)
 2)
+3)
 
+Dichiarata in vigore per il 1° ott. 1994 con DG del 27 giu. 1994
 PDG 222
 L'appendice non è contenuta nella CSC, vedi FUC 2011, pag. 4330 segg.
 
@@ -2907,6 +2909,7 @@ Decisione
 20.10.2015
 20.10.2015
 20.10.2015
+02.09.2016
 
 48
 
@@ -2949,6 +2952,7 @@ Entrata in vigore
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
 
 Elemento
 Art. 147d
@@ -2989,6 +2993,7 @@ Art. 151 cpv. 1
 Art. 152 cpv. 1
 Art. 153 cpv. 1
 Art. 153a cpv. 1
+Art. 63b
 
 Cambiamento
 introduzione
@@ -3029,6 +3034,7 @@ modifica
 modifica
 modifica
 modifica
+introduzione
 
 Rimando AGS
 2015-005
@@ -3065,6 +3071,7 @@ Rimando AGS
 2016-001
 2016-001
 2016-001
+2017-023
 
 210.100
 
@@ -3373,6 +3380,7 @@ Art. 38 cpv. 1, c)
 Art. 38 cpv. 1, d)
 Art. 38 cpv. 1, e)
 Art. 51 cpv. 1, b)
+Art. 63b
 Art. 69
 Art. 70 cpv. 1
 Art. 72
@@ -3426,7 +3434,6 @@ Art. 130 cpv. 2
 Art. 131 cpv. 1, 2.
 Art. 131 cpv. 2, 1.
 Art. 131 cpv. 2, 2.
-Art. 132 cpv. 1
 
 50
 
@@ -3443,6 +3450,7 @@ Decisione
 13.01.2015
 13.01.2015
 13.01.2015
+02.09.2016
 16.06.2010
 16.06.2010
 16.06.2010
@@ -3496,7 +3504,6 @@ Decisione
 06.12.2004
 26.11.2000
 06.12.2004
-15.06.2010
 
 Entrata in vigore
 01.07.2007
@@ -3511,6 +3518,7 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2018
 01.01.2011
 01.01.2011
 01.01.2011
@@ -3564,7 +3572,6 @@ Entrata in vigore
 01.11.2005
 01.01.2001
 01.11.2005
-01.01.2011
 
 Cambiamento
 modifica titolo
@@ -3579,6 +3586,7 @@ modifica
 modifica
 modifica
 modifica
+introduzione
 revisione totale
 modifica
 revisione totale
@@ -3627,7 +3635,6 @@ abrogazione
 abrogazione
 abrogazione
 revisione totale
-modifica
 modifica
 modifica
 modifica
@@ -3644,6 +3651,7 @@ Rimando AGS
 2015-005
 2015-005
 2015-005
+2017-023
 2010, 2483
 2010, 2483
 2010, 2483
@@ -3680,6 +3688,7 @@ Rimando AGS
 
 210.100
 Elemento
+Art. 132 cpv. 1
 Art. 135
 Art. 137
 Art. 138
@@ -3720,6 +3729,7 @@ Art. 160a
 Art. 163
 
 Decisione
+15.06.2010
 26.11.2000
 11.06.2014
 11.06.2014
@@ -3760,6 +3770,7 @@ Decisione
 07.12.2011
 
 Entrata in vigore
+01.01.2011
 01.01.2001
 01.01.2015
 01.01.2015
@@ -3800,6 +3811,7 @@ Entrata in vigore
 01.01.2013
 
 Cambiamento
+modifica
 abrogazione
 revisione totale
 revisione totale
