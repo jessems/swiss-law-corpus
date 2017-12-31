@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "725.1"
 title: "Strassengesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/94675/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/244306/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18764"
 format: "pdf"
 ---
@@ -13,12 +13,12 @@ format: "pdf"
 
 Strassengesetz
 (StrG)
-vom 03.09.1965 (Stand 01.01.2014)
+vom 03.09.1965 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 6, 17, 30 und 69 der Kantonsverfassung;
-eingesehen das Bundesgesetz über die Nationalstrassen vom 8. März
-1960 (NSG);
+eingesehen das Bundesgesetz über die Nationalstrassen vom 8. März 1960
+(NSG);
 auf Antrag des Staatsrates,
 beschliesst:
 
@@ -54,15 +54,14 @@ Einschluss der Parkplätze und Haltestellen.
 1
 
 725.1
-Zu den Verkehrswegen gehören der darüber befindliche Luftraum sowie
-alle Anlagen innerhalb und ausserhalb des Strassengebietes, die zur Ausgestaltung, zur Benützung und zum Unterhalt der Strasse erforderlich sind.
+Zu den Verkehrswegen gehören der darüber befindliche Luftraum sowie alle Anlagen innerhalb und ausserhalb des Strassengebietes, die zur Ausgestaltung, zur Benützung und zum Unterhalt der Strasse erforderlich sind.
 2
 
 Die Verkehrswege umfassen insbesondere Banketten, Randsteine, Markierungspfosten, Beleuchtungs- und Entwässerungsanlagen; Durchlässe,
-Abzugskanäle, Sickerdohlen, Rinnschalen, Gräben; Grün-, Mittel-, Sicherheits- und Abstellstreifen; Böschungen, deren Unterhalt dem Anstösser
-nicht zugemutet werden kann; Dämme, Mauern, Treppen, Schutzanlagen
-sowie Geländer, Leitplanken und Pflanzungen, Brücken, Viadukte, Tunnels
-und andere Kunstbauten; Signaltafeln, usw.
+Abzugskanäle, Sickerdohlen, Rinnschalen, Gräben; Grün-, Mittel-, Sicherheits- und Abstellstreifen; Böschungen, deren Unterhalt dem Anstösser nicht
+zugemutet werden kann; Dämme, Mauern, Treppen, Schutzanlagen sowie
+Geländer, Leitplanken und Pflanzungen, Brücken, Viadukte, Tunnels und
+andere Kunstbauten; Signaltafeln, usw.
 3
 
 Stütz- und Futtermauern sind Bestandteil der Verkehrswege und ihr zuzumarchen, wenn sie durch die Neuanlage oder den Ausbau der Strasse bedingt sind.
@@ -145,11 +144,10 @@ b)
 
 die Verbindungsstrassen einer Hauptstrasse mit einer Nationalstrasse
 dritter Klasse;
-die Strassen, die dem motorisierten Verkehr allgemein offenstehen
-als Verbindung:
+die Strassen, die dem motorisierten Verkehr allgemein offenstehen als
+Verbindung:
 1.
-von Ortschaften unter sich, oder einer Ortschaft mit einer
-Hauptstrasse oder mit einer Bahnstation,
+von Ortschaften unter sich, oder einer Ortschaft mit einer Hauptstrasse oder mit einer Bahnstation,
 2.
 eines Kur- oder Fremdenverkehrsortes mit einer Hauptstrasse.
 
@@ -165,8 +163,8 @@ Art. 6 *
 b) Tal- und Bergstrassen
 
 Die kantonalen Strassen unterteilen sich ausserdem in Talstrassen und
-Bergstrassen. Die Strasse wird zur Bergstrasse, sobald sie die Rhoneebene zwischen Genfersee und Naters (Massabrücke) verlässt und zu steigen
-beginnt. Ihr Anfangspunkt ist im Klassierungsdekret festgelegt.
+Bergstrassen. Die Strasse wird zur Bergstrasse, sobald sie die Rhoneebene
+zwischen Genfersee und Naters (Massabrücke) verlässt und zu steigen beginnt. Ihr Anfangspunkt ist im Klassierungsdekret festgelegt.
 1
 
 3
@@ -176,8 +174,7 @@ Art. 7
 
 c) Zubringerstrassen
 
-Die Zubringerstrassen und die infolge der in Artikel 83 vorgesehenen Beschränkung der seitlichen Einmündungen in gewisse Hauptstrassen notwendig gewordenen Verbindungen sind zu Lasten dieser Hauptstrassen zu
-erstellen. Sie werden dann zu Gemeindestrassen. *
+Die Zubringerstrassen und die infolge der in Artikel 83 vorgesehenen Beschränkung der seitlichen Einmündungen in gewisse Hauptstrassen notwendig gewordenen Verbindungen sind zu Lasten dieser Hauptstrassen zu erstellen. Sie werden dann zu Gemeindestrassen. *
 1
 
 Art. 8
@@ -216,8 +213,7 @@ Art. 9b *
 
 Fuss- und Wanderwege, Fahrradrouten und Mountainbike-Pisten
 
-Das Genehmigungsverfahren für die Pläne der Fuss- und Wanderwegnetze, der Fahrradrouten sowie der Mountainbike-Pisten wird durch die
-Spezialgesetzgebung geregelt. *
+Das Genehmigungsverfahren für die Pläne der Fuss- und Wanderwegnetze, der Fahrradrouten sowie der Mountainbike-Pisten wird durch die Spezialgesetzgebung geregelt. *
 1
 
 Art. 10 *
@@ -269,17 +265,15 @@ Art. 15
 
 Konzession von Privatstrassen mit Benutzungsgebühr
 
-Der Bau und der Betrieb von Privatstrassen, die dazu bestimmt sind, gegen Entrichtung einer Gebühr von Motorfahrzeugen oder bestimmten Beförderungsmitteln benützt zu werden, bedürfen einer durch den Staatsrat
-zu erteilenden Konzession. Die Standortgemeinden sind anzuhören. *
+Der Bau und der Betrieb von Privatstrassen, die dazu bestimmt sind, gegen Entrichtung einer Gebühr von Motorfahrzeugen oder bestimmten Beförderungsmitteln benützt zu werden, bedürfen einer durch den Staatsrat zu erteilenden Konzession. Die Standortgemeinden sind anzuhören. *
 1
 
 Diese Konzession enthält namentlich die Bedingungen für den Bau, den
 Betrieb, die Benützung und Finanzierung des Werkes sowie die zu entrichtenden Gebühren und Abgaben. *
 2
 
-Das Konzessionsgesuch und das endgültige Ausführungsprojekt sind
-während 30 Tagen öffentlich aufzulegen. Die Einsprachen sind innerhalb
-dieser Frist an das zuständige Departement zu richten. *
+Das Konzessionsgesuch und das endgültige Ausführungsprojekt sind während 30 Tagen öffentlich aufzulegen. Die Einsprachen sind innerhalb dieser
+Frist an das zuständige Departement zu richten. *
 3
 
 Die Genehmigung des endgültigen Projektes durch den Staatsrat ermächtigt das Unternehmen zur Enteignung der für dessen Ausführung notwendigen dinglichen Rechte.
@@ -291,13 +285,14 @@ Die Genehmigung durch die Bundesbehörde bleibt vorbehalten.
 5
 
 725.1
-Für die Erteilung der Konzession und die Genehmigung des Projektes
-wird eine durch den Staatsrat unter Berücksichtigung der Natur und Bedeutung des Werkes festgesetzte und an den Index gebundene Gebühr im Betrage von höchstens 20'000 Franken erhoben. *
+Für die Erteilung der Konzession und die Genehmigung des Projektes wird
+eine durch den Staatsrat unter Berücksichtigung der Natur und Bedeutung
+des Werkes festgesetzte und an den Index gebundene Gebühr im Betrage
+von höchstens 20'000 Franken erhoben. *
 6
 
-Ausserdem kann vom Staat und den Gemeinden eine jährliche Abgabe
-erhoben werden. Die Höhe dieser Abgabe beträgt höchstens ein Prozent
-der Betriebseinnahmen. *
+Ausserdem kann vom Staat und den Gemeinden eine jährliche Abgabe erhoben werden. Die Höhe dieser Abgabe beträgt höchstens ein Prozent der
+Betriebseinnahmen. *
 7
 
 Der Staat und die Gemeinden können sich am Werk finanziell beteiligen.
@@ -311,12 +306,12 @@ Strasseneigentum - Vermarkung
 
 Die Nationalstrassen sind Eigentum des Bundes. *
 
-Die kantonalen Strassen und Wege, einschliesslich der Innerortsabschnitte, gehören zum Kantonsgut. Kommunale Strassen und Wege gehören
-zum Gemeindegut.
+Die kantonalen Strassen und Wege, einschliesslich der Innerortsabschnitte, gehören zum Kantonsgut. Kommunale Strassen und Wege gehören zum
+Gemeindegut.
 2
 
-Die kantonalen Strassen sowie die kommunalen Strassen und Wege müssen auf Kosten des Werkes vermarkt werden. Ihre Eintragung im Grund buch wird durch die Bundesgesetzgebung geregelt. Bei Kreuzungen wird
-die höher klassierte Strasse auf ihrer ganzen Länge vermarkt.
+Die kantonalen Strassen sowie die kommunalen Strassen und Wege müssen auf Kosten des Werkes vermarkt werden. Ihre Eintragung im Grundbuch
+wird durch die Bundesgesetzgebung geregelt. Bei Kreuzungen wird die höher klassierte Strasse auf ihrer ganzen Länge vermarkt.
 3
 
 Art. 17 *
@@ -347,14 +342,15 @@ Der Grosse Rat kann diese Kompetenzordnung mittels Beschluss abändern.
 6
 
 725.1
-Die Arbeiten für die Korrektion der Kantonsstrasse St. Gingolph - Ober wald, der interkantonalen und internationalen Strassen bilden indessen Gegenstand eines allgemeinen Beschlusses.
+Die Arbeiten für die Korrektion der Kantonsstrasse St. Gingolph - Oberwald, der interkantonalen und internationalen Strassen bilden indessen Gegenstand eines allgemeinen Beschlusses.
 4
 
 Dieser Beschluss findet dagegen keine Anwendung für den Bau neuer
 Strassen, für Strassenkorrektionen mit einer völlig neuen Linienführung sowie für die Ortsumfahrungen.
 5
 
-Die für die Ausführung der vorgenannten Bauarbeiten notwendigen Kredite sind im Voranschlag des Staatshaushaltes jährlich aufzuführen.
+Die für die Ausführung der vorgenannten Bauarbeiten notwendigen Kredite
+sind im Voranschlag des Staatshaushaltes jährlich aufzuführen.
 6
 
 Für den Neubau, die Korrektion, den Ausbau und den Unterhalt der kommunalen Verkehrswege ist die Gemeinde zuständig.
@@ -371,34 +367,28 @@ Nationalstrassen vom 8. März 1960 geregelt.
 Die Klassierung und die Deklassierung der kantonalen Verkehrswege bilden Gegenstand eines Beschlusses des Grossen Rates. Ersetzt ein kantonaler Verkehrsweg einen anderen kantonalen Verkehrsweg, so ist der bisherige grundsätzlich zu deklassieren. *
 2
 
-Für die Klassierung und Deklassierung als Folge einer Verlegung des
-Trasses ist indessen der Staatsrat zuständig, wenn die Ausführung der
-Arbeiten gemäss Artikel 17 in seine Zuständigkeit fällt.
+Für die Klassierung und Deklassierung als Folge einer Verlegung des Trasses ist indessen der Staatsrat zuständig, wenn die Ausführung der Arbeiten
+gemäss Artikel 17 in seine Zuständigkeit fällt.
 3
 
-Ein bestehender Verkehrsweg kann zu einem kantonalen klassiert werden, wenn der zu klassierende Verkehrsweg vermarcht ist und der Nachweis erbracht ist, dass der Verkehrsweg grundbuchrechtlich im Eigentum
-des Gesuchstellers steht.
+Ein bestehender Verkehrsweg kann zu einem kantonalen klassiert werden,
+wenn der zu klassierende Verkehrsweg vermarcht ist und der Nachweis erbracht ist, dass der Verkehrsweg grundbuchrechtlich im Eigentum des Gesuchstellers steht.
 4
 
 Art. 19 *
 
 Übergang kantonaler Verkehrswege an die Gemeinden
 
-Wird beschlossen, einen Verkehrsweg oder ein Teilstück davon vom
-kantonalen Strassennetz zu streichen, so geht die Anlage ohne Entgelt auf
-die Gemeinde über, wenn letztere sie als kommunalen Verkehrsweg zu benützen wünscht und ein allgemeines Interesse daran besteht. Ist dies nicht
-der Fall, so wird der Verkehrsweg ausser Betrieb gesetzt und der Boden
-verbleibt im Eigentum des Staates. Die dem Staat gemäss Artikel 69 unentgeltlich zur Verfügung gestellten Grundstücke fallen in jedem Fall an den
-früheren Eigentümer zurück.
+Wird beschlossen, einen Verkehrsweg oder ein Teilstück davon vom kantonalen Strassennetz zu streichen, so geht die Anlage ohne Entgelt auf die
+Gemeinde über, wenn letztere sie als kommunalen Verkehrsweg zu benützen wünscht und ein allgemeines Interesse daran besteht. Ist dies nicht der
+Fall, so wird der Verkehrsweg ausser Betrieb gesetzt und der Boden verbleibt im Eigentum des Staates. Die dem Staat gemäss Artikel 69 unentgeltlich zur Verfügung gestellten Grundstücke fallen in jedem Fall an den früheren Eigentümer zurück.
 1
 
 7
 
 725.1
-Wenn die Umstände es rechtfertigen, so wird der der Gemeinde übergebene Verkehrsweg vorher instandgestellt. Wenn die Deklassierung durch
-den Bau eines anderen Verkehrsweges oder einer Trasseänderung bedingt
-wurde, so gehen die Kosten dieser Instandstellung zu Lasten des neuen
-Werkes.
+Wenn die Umstände es rechtfertigen, so wird der der Gemeinde übergebene Verkehrsweg vorher instandgestellt. Wenn die Deklassierung durch den
+Bau eines anderen Verkehrsweges oder einer Trasseänderung bedingt wurde, so gehen die Kosten dieser Instandstellung zu Lasten des neuen Werkes.
 2
 
 Die Anlage einer als kantonaler Verkehrsweg benötigten Gemeindestrasse
@@ -421,8 +411,8 @@ Die Widmung und Entwidmung der kommunalen Verkehrswege obliegen
 dem Gemeinderat.
 3
 
-Die Widmung und Entwidmung der Verkehrswege sind vorgängig öffentlich aufzulegen. Diese Auflage ist im Amtsblatt auszuschreiben und durch
-öffentlichen Ausruf oder Anschlag in der Gemeinde bekanntzumachen.
+Die Widmung und Entwidmung der Verkehrswege sind vorgängig öffentlich
+aufzulegen. Diese Auflage ist im Amtsblatt auszuschreiben und durch öffentlichen Ausruf oder Anschlag in der Gemeinde bekanntzumachen.
 4
 
 5
@@ -443,7 +433,7 @@ Art. 21
 
 b) Privatstrassen und -wege *
 
-Von Privaten auf ihrem eigenen oder auf fremdem Grund und Boden erbauten Strassen und Wege sind öffentliche, sobald die zuständige Behörde
+Von Privaten auf ihrem eigenen oder auf fremdem Grund und Boden er bauten Strassen und Wege sind öffentliche, sobald die zuständige Behörde
 gemäss Artikel 14 sie im Einverständnis des Eigentümers der allgemeinen
 Benützung gewidmet hat. *
 1
@@ -478,7 +468,8 @@ Art. 23
 
 b) Verfahren
 
-Für die Streichung von kantonalen Verkehrswegen ist ein öffentliches Untersuchungsverfahren durch das zuständige Departement und für die Streichung von kommunalen Verkehrswegen ein solches durch den Gemeinderat durchzuführen. *
+Für die Streichung von kantonalen Verkehrswegen ist ein öffentliches Untersuchungsverfahren durch das zuständige Departement und für die Streichung von kommunalen Verkehrswegen ein solches durch den Gemeinderat
+durchzuführen. *
 1
 
 Das Auflage-, Einsprache- und Rechtsmittelverfahren richtet sich nach Artikel 20 Absätze 4, 5 und 6. *
@@ -568,9 +559,8 @@ zu Lasten derselben. *
 3
 
 Art. 28a * Parkplätze
-Der Neubau, der Ausbau und die Korrektion von Gemeindeparkplätzen
-fallen in den Zuständigkeitsbereich der Standortgemeinden und gehen zu
-ihren Lasten.
+Der Neubau, der Ausbau und die Korrektion von Gemeindeparkplätzen fallen in den Zuständigkeitsbereich der Standortgemeinden und gehen zu ihren
+Lasten.
 1
 
 Der Staat fördert solche Anlagen, insbesondere jene, die in der Nähe von
@@ -582,7 +572,8 @@ Art. 29
 Beleuchtungen
 
 Innerorts und, wo Ortstafeln fehlen, innerhalb geschlossener Siedlungen
-sind die kantonalen Verkehrswege nach Massgabe der Verkehrsbedürfnisse zu beleuchten. *
+sind die kantonalen Verkehrswege nach Massgabe der Verkehrsbedürfnisse
+zu beleuchten. *
 1
 
 Dasselbe gilt ausserorts, insbesondere für vielbefahrene Unterführungen
@@ -597,8 +588,8 @@ Kreuzungen öffentlicher Verkehrswege sind höhengleiche und höhenungleiche Kre
 Strassen sind höhengleiche Kreuzungen nach Möglichkeiten zu vermeiden. *
 1
 
-Die Kosten für den Bau neuer Kreuzungen fallen zu Lasten der neu hinzukommenden Verkehrswege. An die Kosten der Änderung bestehender
-Kreuzungen hat jeder Träger der Strassenbaulast in dem Umfange beizutragen, als die Änderung durch die Entwicklung des Verkehrs bedingt ist. *
+Die Kosten für den Bau neuer Kreuzungen fallen zu Lasten der neu hinzukommenden Verkehrswege. An die Kosten der Änderung bestehender Kreuzungen hat jeder Träger der Strassenbaulast in dem Umfange beizutragen,
+als die Änderung durch die Entwicklung des Verkehrs bedingt ist. *
 2
 
 3
@@ -619,7 +610,8 @@ Art. 31
 
 Brücken
 
-Wenn bei der Erstellung oder beim Wiederaufbau von Brücken die Verbesserung des Flusslaufes vermehrte Kosten erheischt, so gehen dieselben zu Lasten dieser Korrektion.
+Wenn bei der Erstellung oder beim Wiederaufbau von Brücken die Verbesserung des Flusslaufes vermehrte Kosten erheischt, so gehen dieselben zu
+Lasten dieser Korrektion.
 1
 
 Art. 32
@@ -634,16 +626,17 @@ Art. 33 *
 
 Inhalt - Zuständigkeit
 
-Die vom zuständigen Departement oder den Gemeinden beauftragten
-Personen sind berechtigt, Grundstücke zwecks Erstellung von Plänen für
-den Neubau, den Ausbau, die Korrektion und den Unterhalt von Verkehrswegen zu betreten, in denselben Verpflockungen anzubringen, sowie daselbst alle übrigen zweckdienlichen Vorbereitungsarbeiten auszuführen.
+Die vom zuständigen Departement oder den Gemeinden beauftragten Personen sind berechtigt, Grundstücke zwecks Erstellung von Plänen für den
+Neubau, den Ausbau, die Korrektion und den Unterhalt von Verkehrswegen
+zu betreten, in denselben Verpflockungen anzubringen, sowie daselbst alle
+übrigen zweckdienlichen Vorbereitungsarbeiten auszuführen.
 1
 
 Die Betroffenen werden vorgängig dieser Handlungen durch öffentlichen
 Anschlag oder persönliche Anzeige in Kenntnis gesetzt.
 2
 
-Das zuständige Departement oder die Gemeinde bestimmt, im Einverständnis mit den Eigentümern, den Betrag der Vergütung für den verur sachten Schaden. Kommt keine Einigung zustande, so werden die Entschädigungen gemäss dem Enteignungsgesetz festgesetzt.
+Das zuständige Departement oder die Gemeinde bestimmt, im Einverständnis mit den Eigentümern, den Betrag der Vergütung für den verursachten Schaden. Kommt keine Einigung zustande, so werden die Entschädigungen gemäss dem Enteignungsgesetz festgesetzt.
 3
 
 Die Wegnahme von Pflöcken, Markierungen und dergleichen wird gemäss
@@ -687,8 +680,9 @@ Verfügte Planungszonen und ihre allfällige Verlängerung sind öffentlich beka
 und die mit der Planungszone verbundene Planungsabsicht.
 1
 
-Mit schriftlicher Einsprache kann innert 30 Tagen seit der Bekanntmachung geltend gemacht werden, die verfügte Planungszone und ihre Dauer
-seien nicht notwendig oder der geplante Verkehrsweg sei nicht zweckmässig.
+Mit schriftlicher Einsprache kann innert 30 Tagen seit der Bekanntmachung
+geltend gemacht werden, die verfügte Planungszone und ihre Dauer seien
+nicht notwendig oder der geplante Verkehrsweg sei nicht zweckmässig.
 2
 
 Über unerledigte Einsprachen entscheidet der Staatsrat unter Vorbehalt
@@ -746,11 +740,11 @@ b)
 c)
 d)
 
-Angaben über die nachbarlichen Beziehungen zwischen Strasseneigentümer und den vom Strassenbau unmittelbar oder mittelbar
-betroffenen Grundeigentümern;
+Angaben über die nachbarlichen Beziehungen zwischen Strasseneigentümer und den vom Strassenbau unmittelbar oder mittelbar betroffenen Grundeigentümern;
 die Baulinien, die den gegenüber Strassen, Geleisen, Leitungen,
 Gewässern und dergleichen einzuhaltenden Abstand angeben;
-den Situationsplan, das Normalprofil, die Längs- und Querprofile sowie den Landerwerbsplan;
+den Situationsplan, das Normalprofil, die Längs- und Querprofile sowie
+den Landerwerbsplan;
 allfällige Angaben über den Bau von Fusswegen und Gehsteigen
 längs der Fahrbahn, die Errichtung von Sammelstrassen, die Beschränkung der Einmündung auf bestimmte Anschlussstellen, die Anpassung an die Verkehrs-erfordernisse, die Gestaltung der Grundstücke und dergleichen.
 
@@ -762,8 +756,7 @@ Art. 41
 
 Massstab
 
-Das Ausführungsprojekt ist generell im Massstab des Katasterplanes,
-mindestens aber im Massstab 1:1'000 zu erstellen. *
+Das Ausführungsprojekt ist generell im Massstab des Katasterplanes, mindestens aber im Massstab 1:1'000 zu erstellen. *
 1
 
 Art. 42
@@ -771,9 +764,9 @@ Art. 42
 Annahme der Pläne
 a) Öffentliche Auflage - Persönliche Anzeige *
 
-Der generelle Strassenplan und das Ausführungsprojekt werden vom zuständigen Departement oder von der Gemeinde während 30 Tagen auf
-dem Gemeindebüro öffentlich aufgelegt, wo sie jeder Beteiligte einsehen
-kann. Die Linienführung ist vorgängig im Gelände abzustecken. *
+Der generelle Strassenplan und das Ausführungsprojekt werden vom zuständigen Departement oder von der Gemeinde während 30 Tagen auf dem
+Gemeindebüro öffentlich aufgelegt, wo sie jeder Beteiligte einsehen kann.
+Die Linienführung ist vorgängig im Gelände abzustecken. *
 1
 
 14
@@ -784,8 +777,8 @@ Diese Auflage ist durch die vorgenannte Behörde im Amtsblatt und durch
 Gemeinden bekanntzugeben. *
 2
 
-Wenn es sich um ein unbedeutendes Projekt oder eine einfache Planänderung handelt, so kann auf dieses Ermittlungsverfahren unter der Voraussetzung verzichtet werden, dass die Betroffenen der Planabänderung
-schriftlich zugestimmt haben oder ihnen Gelegenheit geboten wurde, in dieselbe Einsicht zu nehmen und Einsprache zu erheben.
+Wenn es sich um ein unbedeutendes Projekt oder eine einfache Planänderung handelt, so kann auf dieses Ermittlungsverfahren unter der Voraussetzung verzichtet werden, dass die Betroffenen der Planabänderung schriftlich
+zugestimmt haben oder ihnen Gelegenheit geboten wurde, in dieselbe Einsicht zu nehmen und Einsprache zu erheben.
 3
 
 Art. 43 *
@@ -825,7 +818,8 @@ Art. 46 *
 e) Überweisung der Akten an das zuständige Departement
 
 Innerhalb von 30 Tagen nach dem Verfall der im Artikel 43 vorgesehenen
-Fristen überweist die Gemeindebehörde die Einsprachen an das zuständige Departement. Sie legt den Akten ihre Vormeinung bei sowie eine Bestätigung der gemäss Artikel 42 Absatz 2 durchgeführten Veröffentlichung.
+Fristen überweist die Gemeindebehörde die Einsprachen an das zuständige
+Departement. Sie legt den Akten ihre Vormeinung bei sowie eine Bestätigung der gemäss Artikel 42 Absatz 2 durchgeführten Veröffentlichung.
 1
 
 15
@@ -840,11 +834,11 @@ und Auflagen abhängig gemacht werden. Der Genehmigungsentscheid ist
 dem Gesuchsteller und den Einsprechern schriftlich zu eröffnen. *
 1
 
-Dieser Entscheid kann mit Beschwerde ans Kantonsgericht weitergezogen werden. *
+Dieser Entscheid kann mit Beschwerde ans Kantonsgericht weitergezogen
+werden. *
 2
 
-Bewirkt der Genehmigungsentscheid des Staatsrates eine wesentliche
-Änderung des Planes, ist ein neues Verfahren durchzuführen. *
+Bewirkt der Genehmigungsentscheid des Staatsrates eine wesentliche Änderung des Planes, ist ein neues Verfahren durchzuführen. *
 3
 
 Art. 48 *
@@ -858,15 +852,16 @@ Das zuständige Departement bringt durch Publikation im Amtsblatt der Öffentlic
 
 …
 
-Der genehmigte Strassenplan steht auf der(n) Gemeindeverwaltung(en)
-allen interessierten Personen zur Einsicht offen.
+Der genehmigte Strassenplan steht auf der(n) Gemeindeverwaltung(en) allen interessierten Personen zur Einsicht offen.
 3
 
 Art. 49 *
 
 Verzicht auf Ausführung oder Abänderung der Pläne
 
-Die vorgenannten Bestimmungen sind bei Verzicht oder Abänderung eines generellen Strassenplanes oder eines Ausführungsprojektes sinngemäss anwendbar.
+Die vorgenannten Bestimmungen sind bei Verzicht oder Abänderung eines
+generellen Strassenplanes oder eines Ausführungsprojektes sinngemäss
+anwendbar.
 1
 
 Art. 50 *
@@ -880,15 +875,15 @@ durch spezielle Baulinien festgesetzten Bauabstände untersagt.
 1
 
 Abgesehen von den durch die Aufsichtbehörde gewährten Ausnahmen,
-dürfen keine Bau-, Wiederaufbau-, Umänderungs- oder Renovationsarbeiten bzw. Werke ähnlicher Art ausgeführt werden.
+dürfen keine Bau-, Wiederaufbau-, Umänderungs- oder Renovationsarbeiten
+bzw. Werke ähnlicher Art ausgeführt werden.
 2
 
 16
 
 725.1
 Das Gleiche gilt für jede Art von Ablagerung, Wiederaufforstung, Änderung
-der Bodengestaltung bzw. Eröffnung von Kiesgruben und Steinbrüchen.
-Solche Arbeiten können bewilligt werden, wenn sie den Bau des Verkehrsweges weder erschweren noch verteuern.
+der Bodengestaltung bzw. Eröffnung von Kiesgruben und Steinbrüchen. Solche Arbeiten können bewilligt werden, wenn sie den Bau des Verkehrsweges weder erschweren noch verteuern.
 3
 
 Steht die Verwirklichung des Werkes unmittelbar bevor, so kann die zuständige Behörde auch alle Unterhaltsarbeiten verbieten, die einen Wertzuwachs des Gebäudes zur Folge haben.
@@ -903,10 +898,8 @@ Art. 52 *
 Enteignungsrecht
 a) Gegenstand und Modalitäten
 
-Alle in den genehmigten Ausführungsprojekten vorgesehenen Arbeiten
-gelten als Werk öffentlichen Nutzens. Die Genehmigung dieser Pläne begründet überdies das Recht auf Enteignung aller zur Ausführung des Werkes benötigten dinglichen Rechte an Grundstücken sowie der aus dem
-Grundeigentum hervorgehenden Nachbarrechte, ferner der persönlichen
-Rechte von Mietern und Pächtern.
+Alle in den genehmigten Ausführungsprojekten vorgesehenen Arbeiten gelten als Werk öffentlichen Nutzens. Die Genehmigung dieser Pläne begründet überdies das Recht auf Enteignung aller zur Ausführung des Werkes benötigten dinglichen Rechte an Grundstücken sowie der aus dem Grundeigentum hervorgehenden Nachbarrechte, ferner der persönlichen Rechte von
+Mietern und Pächtern.
 1
 
 Diese Rechte können dauernd oder vorübergehend übertragen, entzogen,
@@ -925,9 +918,8 @@ Realersatz zu leisten.
 5
 
 Sieht das Gemeindereglement es vor, kann bei einer Teilenteignung der
-Enteignete, bei angemessener Kürzung der Enteignungsentschädigung,
-den Transport der Ausnützung vom enteigneten Grundstückteil auf das
-Restgrundstück verlangen.
+Enteignete, bei angemessener Kürzung der Enteignungsentschädigung, den
+Transport der Ausnützung vom enteigneten Grundstückteil auf das Restgrundstück verlangen.
 6
 
 Art. 53 *
@@ -945,16 +937,16 @@ noch nicht in Ausführung begriffen ist, so kann jeder Eigentümer, der ein Inte
 17
 
 725.1
-Der Antrag ist, wenn es sich um einen kantonalen Verkehrsweg handelt,
-an das zuständige Departement, im Falle eines kommunalen Verkehrsweges an den Gemeinderat zu richten.
+Der Antrag ist, wenn es sich um einen kantonalen Verkehrsweg handelt, an
+das zuständige Departement, im Falle eines kommunalen Verkehrsweges
+an den Gemeinderat zu richten.
 2
 
 Die vorgenannte Behörde ist verpflichtet, binnen eines Jahres nach Einreichung des Antrages ihren Entscheid zu fällen. Dieser ist dem Antragsteller
 und der Öffentlichkeit zur Kenntnis zu bringen und jeder Beteiligte kann innert 30 Tagen dagegen beim Staatsrate Beschwerde erheben.
 3
 
-Neue Begehren können erst 10 Jahre nach dem Entscheide des zuständigen Departementes oder der Gemeinde, im Beschwerdefalle nach dem
-Entscheid des Staatsrates eingereicht werden.
+Neue Begehren können erst 10 Jahre nach dem Entscheide des zuständigen Departementes oder der Gemeinde, im Beschwerdefalle nach dem Entscheid des Staatsrates eingereicht werden.
 4
 
 Art. 55 *
@@ -989,8 +981,7 @@ Das kantonale Raumplanungsgesetz und das dazugehörige Ausführungsdekret betref
 Gesetz über die Bodenverbesserungen bestimmen das Umlegungsverfahren. *
 2
 
-Im Rahmen dieser Umlegungsverfahren kann die zuständige Behörde
-verfügen: *
+Im Rahmen dieser Umlegungsverfahren kann die zuständige Behörde verfügen: *
 3
 
 a)
@@ -1048,18 +1039,16 @@ Entschädigung - Vorzeitige Besitzeinweisung
 
 Die Eigentümer, welche für den Neubau, den Ausbau und die Korrektion
 von öffentlichen Verkehrswegen Rechte abzutreten haben, haben Anspruch
-auf volle Entschädigung. Das Schatzungsverfahren richtet sich, soweit dieses Gesetz nicht etwas anderes vorsieht, nach den Bestimmungen des
-Enteignungsgesetzes.
+auf volle Entschädigung. Das Schatzungsverfahren richtet sich, soweit dieses Gesetz nicht etwas anderes vorsieht, nach den Bestimmungen des Enteignungsgesetzes.
 1
 
 Der Enteigner kann nach rechtskräftiger Erteilung des Enteignungsrechtes
 jederzeit verlangen, dass der Staatsrat ihm die vorzeitige Besitzergreifung
-des zu enteignenden Rechts erlaubt, sofern er nachweist, dass die Verwirklichung des Unternehmens dringend notwendig ist. Diese Massnahme ist
-für bewohnte Gebäude ausgeschlossen.
+des zu enteignenden Rechts erlaubt, sofern er nachweist, dass die Verwirklichung des Unternehmens dringend notwendig ist. Diese Massnahme ist für
+bewohnte Gebäude ausgeschlossen.
 2
 
-Die Schätzungskommission setzt unverzüglich eine Ortsschau an und
-ordnet die für die Schätzung erforderlichen Sicherungsmassnahmen an.
+Die Schätzungskommission setzt unverzüglich eine Ortsschau an und ordnet die für die Schätzung erforderlichen Sicherungsmassnahmen an.
 3
 
 Der Enteigner hat für den aus der vorzeitigen Besitzeinweisung entstehenden Schaden vollen Ersatz zu leisten.
@@ -1073,11 +1062,9 @@ Die Enteignungsentschädigung wird innert 30 Tagen seit ihrer rechtskräftigen F
 Besitzeinweisung vom Tage der Besitzergreifung an, zu verzinsen.
 1
 
-Ist eine endgültige Vermarchung der vom Enteigner beanspruchten
-Grundflächen nicht vor Abschluss der Bauarbeiten möglich, so sind dem
-Enteigneten wenigstens 80 Prozent der voraussichtlichen Entschädigungssumme zu bezahlen. Diese Teilzahlung wird aufgrund der Masse des Landerwerbsplanes berechnet, unter Vorbehalt einer zusätzlichen Zahlung oder
-einer Teilrückzahlung. Der Restbetrag ist sofort nach der Vermarchung zu
-bezahlen. Er ist bis zu diesem Zeitpunkt zu verzinsen.
+Ist eine endgültige Vermarchung der vom Enteigner beanspruchten Grundflächen nicht vor Abschluss der Bauarbeiten möglich, so sind dem Enteigneten wenigstens 80 Prozent der voraussichtlichen Entschädigungssumme zu
+bezahlen. Diese Teilzahlung wird aufgrund der Masse des Landerwerbsplanes berechnet, unter Vorbehalt einer zusätzlichen Zahlung oder einer Teilrückzahlung. Der Restbetrag ist sofort nach der Vermarchung zu bezahlen.
+Er ist bis zu diesem Zeitpunkt zu verzinsen.
 2
 
 Mit der Ganz- oder Teilzahlung der Entschädigung erwirbt der Enteigner
@@ -1088,8 +1075,8 @@ des Enteigners eine Verfügungsbeschränkung im Grundbuch angemerkt
 werden.
 3
 
-Die Enteignungsentschädigung darf dem Berechtigten nur mit Zustimmung der Berechtigten aus beschränkten dinglichen oder vorgemerkten
-persönlichen Rechten ausbezahlt werden.
+Die Enteignungsentschädigung darf dem Berechtigten nur mit Zustimmung
+der Berechtigten aus beschränkten dinglichen oder vorgemerkten persönlichen Rechten ausbezahlt werden.
 4
 
 20
@@ -1162,15 +1149,16 @@ für die einer bestimmten Bauzone gesetzlich zugeteilten Grundstücke.
 …*
 
 Die natürlich entstandenen Wälder sind, was die Grundfläche anbelangt,
-dem der Kultur nicht fähigen Boden gleichgestellt. Das gefällte Holz verbleibt im Eigentum der Gemeinde oder Burgerschaft. Diese Körperschaften
-werden für den durch den vorzeitigen Schnitt verursachten Schaden und
-die Ersatzaufforstungen entschädigt. *
+dem der Kultur nicht fähigen Boden gleichgestellt. Das gefällte Holz verbleibt
+im Eigentum der Gemeinde oder Burgerschaft. Diese Körperschaften werden für den durch den vorzeitigen Schnitt verursachten Schaden und die
+Ersatzaufforstungen entschädigt. *
 4
 
 Die Inbesitznahme der kommunalen Verkehrswege und ihrer Nebenanlagen erfolgt wie die des der Kultur nicht fähigen Bodens. *
 5
 
-Für die öffentlichen Plätze, sofern sie nicht mit öffentlichen Verkehrswegen verbundene Parkplätze sind, ist Entschädigung zu leisten. *
+Für die öffentlichen Plätze, sofern sie nicht mit öffentlichen Verkehrswegen
+verbundene Parkplätze sind, ist Entschädigung zu leisten. *
 6
 
 Ausserdem liefern die Gemeinden aus ihrem Versorgungsnetz das zum
@@ -1185,7 +1173,8 @@ Grundregel
 
 Die Grundeigentümer, denen der Neubau, der Ausbau oder die Korrektion
 eines kantonalen oder kommunalen Verkehrsweges und seiner Nebenanlagen einen Wertzuwachs verschaffen, können im Verhältnis der Vorteile, die
-ihnen daraus erwachsen, innerhalb der Grenzen von Artikel 76 zu Beiträgen an die Kosten des Werkes herangezogen werden. *
+ihnen daraus erwachsen, innerhalb der Grenzen von Artikel 76 zu Beiträgen
+an die Kosten des Werkes herangezogen werden. *
 1
 
 2
@@ -1197,28 +1186,26 @@ Art. 71
 Zuständige Behörde
 
 Für die öffentlichen kantonalen Verkehrswege kann die Verpflichtung zur
-Beitragsleistung zugunsten des Werkes von der zuständigen Behörde gemäss Artikel 17 beschlossen werden. In diesem Falle werden Perimeter
-und Verteilungsschlüssel vom zuständigen Departement bestimmt. *
+Beitragsleistung zugunsten des Werkes von der zuständigen Behörde gemäss Artikel 17 beschlossen werden. In diesem Falle werden Perimeter und
+Verteilungsschlüssel vom zuständigen Departement bestimmt. *
 1
 
-Wenn die zuständige kantonale Behörde auf einen Beitrag verzichtet,
-kann dieser von den beteiligten Gemeinden von sich aus innerhalb der
-Grenzen von Artikel 76 Absatz 2 Buchstabe a im Verhältnis ihres Kostenanteils beschlossen werden.
+Wenn die zuständige kantonale Behörde auf einen Beitrag verzichtet, kann
+dieser von den beteiligten Gemeinden von sich aus innerhalb der Grenzen
+von Artikel 76 Absatz 2 Buchstabe a im Verhältnis ihres Kostenanteils beschlossen werden.
 2
+
+Für die kommunalen Verkehrswege erfolgt der Beschluss zur Erhebung eines Beitrages durch den Gemeinderat. *
+3
 
 22
 
 725.1
-Für die kommunalen Verkehrswege erfolgt der Beschluss zur Erhebung
-eines Beitrages durch den Gemeinderat. *
-3
-
 Art. 72 *
 
 Verfahren
 
-Das Verfahren über die Strassenbeiträge ist im kantonalen Raumplanungsgesetz und im Ausführungsdekret über die Erhebung von Grundeigentümerbeiträgen an die Erschliessungskosten und an weitere öffentliche
-Werke geregelt (Grundeigentümerbeitragsdekret).
+Das Verfahren über die Strassenbeiträge ist im kantonalen Raumplanungsgesetz und im Ausführungsdekret über die Erhebung von Grundeigentümerbeiträgen an die Erschliessungskosten und an weitere öffentliche Werke geregelt (Grundeigentümerbeitragsdekret).
 1
 
 Art. 73 *
@@ -1237,9 +1224,9 @@ Art. 76
 
 Begrenzung des Beitragsaufrufes
 
-Wenn der Beitrag zugunsten des Werkes durch den Staat verlangt wird,
-so darf die Gesamtheit der den Eigentümern auferlegten Beiträge innerorts
-25 Prozent und ausserorts 15 Prozent der Kosten der den Mehrwert bewirkenden Arbeiten nicht übersteigen.
+Wenn der Beitrag zugunsten des Werkes durch den Staat verlangt wird, so
+darf die Gesamtheit der den Eigentümern auferlegten Beiträge innerorts 25
+Prozent und ausserorts 15 Prozent der Kosten der den Mehrwert bewirkenden Arbeiten nicht übersteigen.
 1
 
 Wenn der Beitragsaufruf durch eine Gemeinde erfolgt, so darf die Gesamtheit der Beiträge nachfolgende Normen nicht übersteigen:
@@ -1255,9 +1242,8 @@ für die kommunalen Durchgangsstrassen 60 Prozent der den Mehrwert bestimmenden 
 für die Gemeindesackgassen, die Gehsteige und Quartierparkplätze
 75 Prozent dieser Kosten.
 
-Innerhalb der Grenzen des Mehrwertes und dieser Höchstsummen sind
-die Beiträge je nach dem Umfang des öffentlichen Interesses am Werk zu
-bestimmen.
+Innerhalb der Grenzen des Mehrwertes und dieser Höchstsummen sind die
+Beiträge je nach dem Umfang des öffentlichen Interesses am Werk zu bestimmen.
 3
 
 Unter Vorbehalt von Artikel 123 Absatz 2 gehen die Unterhaltskosten ausschliesslich zu Lasten des Gemeinwesens. *
@@ -1267,13 +1253,13 @@ Unter Vorbehalt von Artikel 123 Absatz 2 gehen die Unterhaltskosten ausschliessl
 
 Artikel 34 des Forstgesetzes vom 1. Februar 1985 bleibt vorbehalten. *
 
-23
-
-725.1
 Art. 77 *
 
 …
 
+23
+
+725.1
 Art. 78 *
 
 …
@@ -1302,7 +1288,7 @@ Art. 81
 Kantonale Strassen
 1. Merkmale - Breite
 
-Die Breite der kantonalen Verkehrswege hängt von der Anzahl ihrer Fahr bahnen ab. Sie wird durch den Staatsrat bestimmt. *
+Die Breite der kantonalen Verkehrswege hängt von der Anzahl ihrer Fahrbahnen ab. Sie wird durch den Staatsrat bestimmt. *
 1
 
 2
@@ -1319,25 +1305,26 @@ Massgabe der dem Staat und den Gemeinden zur Verfügung stehenden finanziellen M
 
 Art. 82 *
 
-24
-
 …
 
-725.1
 Art. 83
 
 2. Kreuzungen und Seitenanschlüsse
 
-Die neuen Abschnitte von Hauptstrassen, handle es sich dabei um Trasseänderungen von beträchtlicher Länge oder Umfahrungen von Ortschaften, sind in der Regel unter Vermeidung höhengleicher Kreuzungen und direkter Anschlüsse an die angrenzenden Grundstücke auszuführen.
+Die neuen Abschnitte von Hauptstrassen, handle es sich dabei um Trasseänderungen von beträchtlicher Länge oder Umfahrungen von Ortschaften,
+sind in der Regel unter Vermeidung höhengleicher Kreuzungen und direkter
+Anschlüsse an die angrenzenden Grundstücke auszuführen.
 1
 
+24
+
+725.1
 Art. 84
 
 3. Projekte und Kostenvoranschläge
 
-Erachten das zuständige Departement, eine oder mehrere Gemeinden
-den Neubau, den Ausbau oder die Korrektion eines öffentlichen kantonalen
-Verkehrsweges als angezeigt, so kann der Staatsrat auf Antrag des zuständigen Departementes die Ausarbeitung eines Projektes und eines Kostenvoranschlages anordnen. *
+Erachten das zuständige Departement, eine oder mehrere Gemeinden den
+Neubau, den Ausbau oder die Korrektion eines öffentlichen kantonalen Verkehrsweges als angezeigt, so kann der Staatsrat auf Antrag des zuständigen Departementes die Ausarbeitung eines Projektes und eines Kostenvoranschlages anordnen. *
 1
 
 2
@@ -1349,14 +1336,14 @@ Art. 85
 4. Ausführung der Bauarbeiten
 a) Zuständige Behörde
 
-Neubau, Ausbau und Korrektion der öffentlichen kantonalen Verkehrswege werden von der zuständigen Behörde gemäss Artikel 17 beschlossen. *
+Neubau, Ausbau und Korrektion der öffentlichen kantonalen Verkehrswege
+werden von der zuständigen Behörde gemäss Artikel 17 beschlossen. *
 1
 
 Ein Inventar über die Strassenbauarbeiten wird vom zuständigen Departement erstellt. *
 2
 
-Der Grosse Rat legt die Kriterien für die Prioritäten des Strassenbaus,
-Ausbaus und der Korrektion auf dem Dekretswege fest. *
+Der Grosse Rat legt die Kriterien für die Prioritäten des Strassenbaus, Ausbaus und der Korrektion auf dem Dekretswege fest. *
 3
 
 Art. 86
@@ -1373,26 +1360,26 @@ Art. 87 *
 5. Kostenverteilung
 a) Im Allgemeinen
 
-Nach Abzug allfälliger Beteiligungen oder Beiträge des Bundes oder Dritter werden die Kosten für den Neubau, die Korrektion und den Ausbau der
-kantonalen Verkehrswege zu 70 Prozent vom Kanton und zu 30 Prozent
-von den Gemeinden getragen. *
+Nach Abzug allfälliger Beteiligungen oder Beiträge des Bundes oder Dritter
+werden die Kosten für den Neubau, die Korrektion und den Ausbau der
+kantonalen Verkehrswege zu 70 Prozent vom Kanton und zu 30 Prozent von
+den Gemeinden getragen. *
 1
 
-25
-
-725.1
 Dagegen werden die Kosten für den Neubau, die Korrektion und den Ausbau in vollem Umfange vom Staat getragen:
 2
 
 a)
 b)
 
+für die Hauptstrassen, die aus dem Kanton hinausführen, vom Ausgang der letzten Ortschaft auf Walliser Gebiet bis zur Kantonsgrenze;
+für die Hauptstrassen über einen Pass im Innern des Kantons die Strecke zwischen dem Ausgang der beidseits durchfahrenen letzten Ortschaften;
+
+25
+
+725.1
 c)
 
-für die Hauptstrassen, die aus dem Kanton hinausführen, vom Ausgang der letzten Ortschaft auf Walliser Gebiet bis zur Kantonsgrenze;
-für die Hauptstrassen über einen Pass im Innern des Kantons die
-Strecke zwischen dem Ausgang der beidseits durchfahrenen letzten
-Ortschaften;
 für die Hauptstrassen, die durch einen Strassen- oder durch einen Eisenbahntunnel mit Verladerampe aus dem Kanton hinausführen, vom
 Ausgang der letzten Ortschaft vor dem Tunnel.
 
@@ -1437,22 +1424,22 @@ Fehlen einer Einigung unter den interessierten Gemeinden die Kostenverteilung j�
 2
 
 a)
-
-26
-
-18 Prozent der Strassenlänge auf jedem Gemeindegebiet;
-
-725.1
 b)
 c)
 d)
 e)
-f)
 
+26
+
+18 Prozent der Strassenlänge auf jedem Gemeindegebiet;
 18 Prozent der Bevölkerungszahl gemäss der Statistik des Bevölkerungsstandes;
 …
 18 Prozent der Anzahl Logiernächte;
 18 Prozent des Motorfahrzeugbestandes;
+
+725.1
+f)
+
 28 Prozent des Interesses, welches die betreffenden Gemeinden am
 Werk haben, unter Berücksichtigung folgender Kriterien:
 1.
@@ -1506,9 +1493,7 @@ Art. 96 *
 Art. 97 *
 
 …
-27
 
-725.1
 Art. 98
 
 6. Innerortsstrecken
@@ -1518,8 +1503,12 @@ auf einer Seite fortlaufend von Gebäuden mit geschlossener Bauflucht oder
 mit normalen Zwischenräumen begrenzt sind. *
 1
 
-Die Begrenzung der Innerortsstrecken wird nach Anhörung der Gemeinden vom zuständigen Departement festgelegt. Die Beschwerde an den
-Staatsrat bleibt vorbehalten. *
+27
+
+725.1
+Die Begrenzung der Innerortsstrecken wird nach Anhörung der Gemeinden
+vom zuständigen Departement festgelegt. Die Beschwerde an den Staatsrat
+bleibt vorbehalten. *
 2
 
 Art. 99 *
@@ -1531,7 +1520,8 @@ Neubau, Ausbau und Korrektion der kommunalen Verkehrswege obliegen
 den Territorialgemeinden und gehen auf ihre Kosten.
 1
 
-Allfällige Beitragsleistungen nach Massgabe der Artikel 70 und 100 bleiben vorbehalten.
+Allfällige Beitragsleistungen nach Massgabe der Artikel 70 und 100 bleiben
+vorbehalten.
 2
 
 Art. 100
@@ -1547,8 +1537,8 @@ Erfordert der Neubau, der Ausbau oder die Korrektion eines Strassenanschlusses d
 Falls ein kommunaler Verkehrsweg in besonderem Masse dazu beiträgt,
 die Verkehrsbedürfnisse anderer Gemeinden zu befriedigen, kann der
 Staatsrat diese auffordern, sich in angemessener Weise an den Kosten des
-Neubaus, des Ausbaus oder der Korrektion zu beteiligen. Das Projekt ist
-zuvor dem Staatsrat zur Genehmigung zu unterbreiten, der seinen Entscheid nach Anhören der betroffenen Gemeinden fällt. *
+Neubaus, des Ausbaus oder der Korrektion zu beteiligen. Das Projekt ist zuvor dem Staatsrat zur Genehmigung zu unterbreiten, der seinen Entscheid
+nach Anhören der betroffenen Gemeinden fällt. *
 3
 
 Art. 101
@@ -1559,21 +1549,21 @@ Unter Vorbehalt der Bestimmungen des vorliegenden Gesetzes unterstehen Privatstr
 dem Privatrecht. *
 1
 
-Diese privaten Verkehrswege müssen entsprechend ihrer Bestimmung
-und Bedeutung ausgebaut werden. *
+Diese privaten Verkehrswege müssen entsprechend ihrer Bestimmung und
+Bedeutung ausgebaut werden. *
 2
 
 3
 
-28
-
 Die allgemeinen Bestimmungen dieses Kapitels sind auf sie anwendbar.
 
-725.1
 4
 
 Die Artikel 14 und 15 bleiben vorbehalten.
 
+28
+
+725.1
 2.2 Unterhalt der öffentlichen Verkehrswege
 2.2.1 Allgemeine Bestimmungen
 Art. 102
@@ -1600,14 +1590,16 @@ Winterdienst
 a) Schneeräumung im allgemeinen und Schliessung von
 Strassen
 
-Öffentliche Verkehrswege sind, soweit dies dem Unterhalts- pflichtigen zumutbar ist, den Verkehrsbedürfnissen entsprechend auch im Winter offen zuhalten. *
+Öffentliche Verkehrswege sind, soweit dies dem Unterhalts- pflichtigen zumutbar ist, den Verkehrsbedürfnissen entsprechend auch im Winter offenzuhalten. *
 1
 
-Bei Schneefall und Glatteis werden die öffentlichen Strassen nach Massgabe der vorhandenen technischen und personellen Möglichkeiten und soweit es wirtschaftlich und ökologisch zu verantworten ist, von Schnee geräumt, gegen Schneeverwehungen geschützt und durch Glatteisbekämpfung benutzbar erhalten. *
+Bei Schneefall und Glatteis werden die öffentlichen Strassen nach Massgabe der vorhandenen technischen und personellen Möglichkeiten und soweit
+es wirtschaftlich und ökologisch zu verantworten ist, von Schnee geräumt,
+gegen Schneeverwehungen geschützt und durch Glatteisbekämpfung benutzbar erhalten. *
 2
 
-Öffentliche Strassen, auf welchen Leben und Eigentum erfahrungsgemäss oder voraussehbar durch Steinschlag, Rutschungen, Lawinen, Überschwemmungen oder andere Naturereignisse bedroht sind, müssen bei
-Gefährdung geschlossen werden. *
+Öffentliche Strassen, auf welchen Leben und Eigentum erfahrungsgemäss
+oder voraussehbar durch Steinschlag, Rutschungen, Lawinen, Überschwemmungen oder andere Naturereignisse bedroht sind, müssen bei Gefährdung geschlossen werden. *
 3
 
 Der Umfang des Winterdienstes hängt von der Strassenbreite ab. Erlaubt
@@ -1642,8 +1634,8 @@ durch Schneepflüge angehäuften Schneemassen innerorts gehen hälftig zu
 Lasten des Kantons und der Gemeinden. *
 1
 
-Ausserorts haben die Anstösser für die Freihaltung ihrer Zugänge selbst
-zu sorgen.
+Ausserorts haben die Anstösser für die Freihaltung ihrer Zugänge selbst zu
+sorgen.
 2
 
 Art. 107 * Anstösser
@@ -1655,35 +1647,35 @@ Art. 108
 
 Beleuchtung
 
-Der Unterhalt und der Betrieb der Beleuchtungsanlagen wird durch die
-Bestimmungen des Artikels 29 geregelt.
+Der Unterhalt und der Betrieb der Beleuchtungsanlagen wird durch die Bestimmungen des Artikels 29 geregelt.
 1
 
 Art. 109
 1
+
+Kreuzungen und Strasseneinmündungen
 
 Die Unterhaltskosten der Strassenkreuzungen verteilen sich wie folgt: *
 
 a)
 b)
 
-2
-
-30
-
-Kreuzungen und Strasseneinmündungen
-
-bei höhengleichen Kreuzungen trägt der höher klassierte Verkehrsweg die Kosten in der Breite seiner Fahrbahn;
+bei höhengleichen Kreuzungen trägt der höher klassierte Verkehrsweg
+die Kosten in der Breite seiner Fahrbahn;
 bei Unter- und Überführungen fällt der Unterhalt des Kreuzungsbauwerkes zu Lasten des höher klassierten Verkehrswegs. Der Unterhalt
 der übrigen Teile der Kreuzung fällt zu Lasten der Verkehrswege, dessen Bestandteil sie sind.
 
+2
+
 Die Parteien können eine abweichende Kostenverteilung vereinbaren.
 
-725.1
 3
 
 Im Streitfall entscheidet der Staatsrat. *
 
+30
+
+725.1
 4
 
 Die Gesetzgebung über die Nationalstrassen bleibt vorbehalten.
@@ -1697,8 +1689,7 @@ Der Unterhalt der Futter- und Stützmauern geht unter Vorbehalt gegenseitiger Ü
 
 Wenn der Unterhalt einer Mauer dem Anstösser obliegt und dieser, trotz
 schriftlicher Aufforderung, die Ausführung der notwendigen Arbeiten vernachlässigt, so kann das zuständige Departement, bzw., wenn es sich um
-eine kommunale Verkehrsverbindung handelt, der Gemeinderat diese
-Arbeiten anstelle des Eigentümers ausführen lassen. *
+eine kommunale Verkehrsverbindung handelt, der Gemeinderat diese Arbeiten anstelle des Eigentümers ausführen lassen. *
 2
 
 Das bestehende Strassenprofil kann je nach der Bodenbeschaffenheit und
@@ -1716,14 +1707,13 @@ Eigentümer auferlegt werden.
 2.2.2 Nationalstrassen
 Art. 111 * Leistungsvereinbarungen
 Im Bereich der Nationalstrassen kann der Staat mit dem Bund Leistungsvereinbarungen abschliessen über die Ausführung des ordentlichen Unterhalts und der Unterhaltsarbeiten, die nicht Gegenstand eines Projektes im
-Sinne von Artikel 49a Absatz 2 des Bundesgesetzes vom 8. März 1960
-über die Nationalstrassen bilden.
+Sinne von Artikel 49a Absatz 2 des Bundesgesetzes vom 8. März 1960 über
+die Nationalstrassen bilden.
 1
 
-Die Kompetenz zum Abschluss solcher Vereinbarungen mit dem Bund
-liegt beim Staatsrat, unter Vorbehalt der Genehmigung durch den Grossen
-Rat für jene Verträge, deren Bruttoausgaben zu Lasten des Kantons zehn
-Millionen Franken übersteigen.
+Die Kompetenz zum Abschluss solcher Vereinbarungen mit dem Bund liegt
+beim Staatsrat, unter Vorbehalt der Genehmigung durch den Grossen Rat
+für jene Verträge, deren Bruttoausgaben zu Lasten des Kantons zehn Millionen Franken übersteigen.
 2
 
 Der Staatsrat kann seine Kompetenzen weder an die Departemente noch
@@ -1738,8 +1728,8 @@ einhalten.
 
 725.1
 Art. 111a * Zusätzliche Leistungen
-Nebst den in den Leistungsvereinbarungen enthaltenen Aufgaben kann
-der Staat im Auftrag des Bundes zusätzliche Leistungen erbringen, deren
+Nebst den in den Leistungsvereinbarungen enthaltenen Aufgaben kann der
+Staat im Auftrag des Bundes zusätzliche Leistungen erbringen, deren
 Kosten vollumfänglich zu Lasten des Bundes gehen.
 1
 
@@ -1749,19 +1739,19 @@ Die Kompetenz zur Annahme solcher Aufträge wird gemäss den ordentlichen Vorsch
 2.2.3 kantonale Verkehrswege
 Art. 112 * Ausserortsstrecken
 1. Kostenverteilung
-Nach Abzug allfälliger Beteiligungen oder Beiträge des Bundes oder Dritter werden die Kosten für den Unterhalt der kantonalen Verkehrswege zu
-70 Prozent von Kanton und zu 30 Prozent von den Gemeinden getragen. *
+Nach Abzug allfälliger Beteiligungen oder Beiträge des Bundes oder Dritter
+werden die Kosten für den Unterhalt der kantonalen Verkehrswege zu 70
+Prozent von Kanton und zu 30 Prozent von den Gemeinden getragen. *
 1
 
 Dagegen werden die Kosten für den Unterhalt in vollem Umfange vom
 Staat getragen:
 2
 
-a) * für die Hauptstrassen, die aus dem Wallis hinausführen, vom Ausgang der letzten Ortschaft auf Walliser Gebiet bis zur Kantonsgrenze;
+a) * für die Hauptstrassen, die aus dem Wallis hinausführen, vom Ausgang
+der letzten Ortschaft auf Walliser Gebiet bis zur Kantonsgrenze;
 b)
-für die Hauptstrassen über einen Pass im Innern des Kantons die
-Strecke zwischen dem Ausgang der beidseits durchfahrenden letzten
-Ortschaften;
+für die Hauptstrassen über einen Pass im Innern des Kantons die Strecke zwischen dem Ausgang der beidseits durchfahrenden letzten Ortschaften;
 c) * für die Hauptstrassen, die durch einen Strassen- oder Eisenbahntunnel mit Verladerampe aus dem Kanton hinausführen, vom Ausgang
 der letzten Ortschaft vor dem Tunnel.
 Die Bestimmungen des Artikels 89 Absatz 1, 3, 4 und 5 sind sinngemäss
@@ -1821,8 +1811,7 @@ den Staat
 Gemeinden, die mit Hilfe des Staates Material für den Winterdienst angeschafft haben, sind gehalten, es dem zuständigen Departement zur Verfügung zu stellen. *
 1
 
-Ein Beschluss des Staatsrates legt die Bedingungen für die Benützung
-dieses Materials fest.
+Ein Beschluss des Staatsrates legt die Bedingungen für die Benützung dieses Materials fest.
 2
 
 Art. 119
@@ -1831,16 +1820,14 @@ Innerortsstrecken
 a) Pflichten der Gemeinden
 
 Innerorts obliegt, mit Ausnahme des Winterdienstes, der Unterhalt der
-Fahrbahn der kantonalen Strassen zu 50 Prozent dem Staat und zu 50
-Prozent der Gemeinde. Die Arbeiten selbst werden durch den Staat ausgeführt.
+Fahrbahn der kantonalen Strassen zu 50 Prozent dem Staat und zu 50 Pro zent der Gemeinde. Die Arbeiten selbst werden durch den Staat ausgeführt.
 1
 
 33
 
 725.1
-Unter Vorbehalt von Artikel 106 Absatz 1 ist der Unterhalt der übrigen
-Werke und Anlagen, einschliesslich der Gehsteige, der öffentlichen Kanalisationen, der Beleuchtung und aller andern Einrichtungen, sowie die Reinigung der Fahrbahn und der Gehsteige im vollen Umfang Sache der
-Gemeinde. *
+Unter Vorbehalt von Artikel 106 Absatz 1 ist der Unterhalt der übrigen Wer ke und Anlagen, einschliesslich der Gehsteige, der öffentlichen Kanalisationen, der Beleuchtung und aller andern Einrichtungen, sowie die Reinigung
+der Fahrbahn und der Gehsteige im vollen Umfang Sache der Gemeinde. *
 2
 
 3
@@ -1851,9 +1838,8 @@ Art. 120
 
 b) Mangelhafter Unterhalt
 
-Befinden sich die Anlagen, für deren Unterhalt die Gemeinde ausschliesslich aufzukommen hat, in mangelhaftem Zustand und falls sie deren Instandstellung trotz Fristansetzung vernachlässigt, so werden die nötigen
-Arbeiten zu Lasten der Gemeinde vom zuständigen Departement in Regie
-ausgeführt. *
+Befinden sich die Anlagen, für deren Unterhalt die Gemeinde ausschliesslich aufzukommen hat, in mangelhaftem Zustand und falls sie deren Instandstellung trotz Fristansetzung vernachlässigt, so werden die nötigen Arbeiten
+zu Lasten der Gemeinde vom zuständigen Departement in Regie ausgeführt. *
 1
 
 In dringenden Fällen ergreift das zuständige Departement von Amtes wegen die sich aufdrängenden Massnahmen. *
@@ -1863,9 +1849,9 @@ Art. 121
 
 Umleitung des Verkehrs
 
-Wird der Verkehr eines kantonalen Verkehrsweges vorübergehend auf
-eine Gemeindestrasse umgeleitet, so werden die Kosten für den Unterhalt
-und die allfällige Instandstellung des betreffenden kommunalen Verkehrsweges den Unterhaltskosten des kantonalen Verkehrsweges zugerechnet. *
+Wird der Verkehr eines kantonalen Verkehrsweges vorübergehend auf eine Gemeindestrasse umgeleitet, so werden die Kosten für den Unterhalt und
+die allfällige Instandstellung des betreffenden kommunalen Verkehrsweges
+den Unterhaltskosten des kantonalen Verkehrsweges zugerechnet. *
 1
 
 Art. 122 * …
@@ -1874,7 +1860,9 @@ Art. 123
 
 Pflichten der Gemeinden
 
-Die Gemeinden sind verpflichtet, die kommunalen Verkehrswege, insbesondere die dem Motorfahrzeugverkehr geöffneten, auf ihre Kosten, gemäss Artikel 102 in gutem Zustand zu erhalten. Bei grober Vernachlässigung ist Artikel 120 anwendbar. *
+Die Gemeinden sind verpflichtet, die kommunalen Verkehrswege, insbesondere die dem Motorfahrzeugverkehr geöffneten, auf ihre Kosten, gemäss
+Artikel 102 in gutem Zustand zu erhalten. Bei grober Vernachlässigung ist
+Artikel 120 anwendbar. *
 1
 
 Durch Gemeindereglement können den Eigentümern überbauter Grundstücke die Schneeräumungskosten der kommunalen Verkehrswege durch
@@ -1892,16 +1880,15 @@ Anwendbares Recht
 
 Die allgemeinen Bestimmungen des vorliegenden Kapitels und Artikels 15
 finden auf den Unterhalt der privaten Strassen und Wege Anwendung, die
-dem Gemeingebrauch gewidmet sind. Im übrigen ist ihr Unterhalt durch
-das Privatrecht geregelt.
+dem Gemeingebrauch gewidmet sind. Im übrigen ist ihr Unterhalt durch das
+Privatrecht geregelt.
 1
 
 Art. 125
 
 Mangelhafter Unterhalt
 
-Wird eine Privatstrasse, die dem Gemeingebrauch gewidmet ist, nicht
-fachgemäss unterhalten oder beleuchtet oder befindet sie sich in einem unsauberen Zustand, so kann die Aufsichtsbehörde den oder die betreffenden
+Wird eine Privatstrasse, die dem Gemeingebrauch gewidmet ist, nicht fachgemäss unterhalten oder beleuchtet oder befindet sie sich in einem unsauberen Zustand, so kann die Aufsichtsbehörde den oder die betreffenden
 Eigentümer auffordern, für den Unterhalt zu sorgen und innert bestimmter
 Frist die Instandstellungsarbeiten vorzunehmen. *
 1
@@ -1910,12 +1897,14 @@ Nach Ablauf dieser Frist kann die Behörde von Amtes wegen und auf
 Kosten der Eigentümer die angeordneten Arbeiten ausführen lassen.
 2
 
-Die Kosten sind nach Massgabe der Oberfläche der Strassenteilstücke
-und im Falle des Miteigentums, im Verhältnis der entsprechenden Anteilsquoten zu verteilen.
+Die Kosten sind nach Massgabe der Oberfläche der Strassenteilstücke und
+im Falle des Miteigentums, im Verhältnis der entsprechenden Anteilsquoten
+zu verteilen.
 3
 
 Ist die Strasse mit Durchgangsrechten belastet, so verteilen sich die
-Kosten entsprechend den Bestimmungen des Vertrages über die Errichtung der Dienstbarkeit.
+Kosten entsprechend den Bestimmungen des Vertrages über die Errichtung
+der Dienstbarkeit.
 4
 
 Die Rechte, die die Eigentümer gegenseitig unter sich geltend machen
@@ -1924,8 +1913,7 @@ können, bleiben vorbehalten.
 
 Art. 126 * Gemeindereglement
 Die Gemeinden sind befugt, auf dem Reglementswege Vorschriften und
-Bedingungen für die Erstellung und den Unterhalt der Privatstrassen und
--wege sowie für ihre Übernahme durch die Gemeinde festzulegen.
+Bedingungen für die Erstellung und den Unterhalt der Privatstrassen und wege sowie für ihre Übernahme durch die Gemeinde festzulegen.
 1
 
 35
@@ -1977,9 +1965,7 @@ Art. 130
 
 Gewinne
 
-Die Betriebsgewinne sind nach Massgabe des Betriebsreglementes, in
-erster Linie der Abschreibung und Erneuerung der technischen Ausrüstung
-zuzuwenden. Verbleibt ein Gewinnsaldo, so ist ein Reservefonds zu schaffen.
+Die Betriebsgewinne sind nach Massgabe des Betriebsreglementes, in erster Linie der Abschreibung und Erneuerung der technischen Ausrüstung zuzuwenden. Verbleibt ein Gewinnsaldo, so ist ein Reservefonds zu schaffen.
 1
 
 Art. 131 * Verluste
@@ -2012,8 +1998,7 @@ Art. 132
 Rechtsvorbehalte
 
 Die einschlägigen eidgenössischen und kantonalen Vorschriften über den
-Bau, den Betrieb und die Polizei der öffentlichen Transportmittel bleiben
-vorbehalten.
+Bau, den Betrieb und die Polizei der öffentlichen Transportmittel bleiben vorbehalten.
 1
 
 Art. 133
@@ -2049,19 +2034,18 @@ Art. 135
 Bestehende öffentliche Transportmittel
 
 Die bestehenden, vom Staate aufgrund des Gesetzes betreffend den Bau
-von Bergstrassen vom 18. Mai 1927 oder des Strassengesetzes vom 1.
-Februar 1933 an Stelle einer auszuführenden Strasse subventionierten, jedoch vom Staat bis zum heutigen Zeitpunkt nicht übernommenen öffentlichen Transportmittel verbleiben im Eigentum der Gemeinde und werden
-weiterhin von ihr unter Aufsicht des zuständigen Departementes betrieben.
-Ist jedoch das Betriebsergebnis defizitär, so wird die betreffende Anlage
-vom zuständigen Departement übernommen. In diesem Fall ist Artikel 128
-anwendbar. *
+von Bergstrassen vom 18. Mai 1927 oder des Strassengesetzes vom 1. Februar 1933 an Stelle einer auszuführenden Strasse subventionierten, jedoch
+vom Staat bis zum heutigen Zeitpunkt nicht übernommenen öffentlichen
+Transportmittel verbleiben im Eigentum der Gemeinde und werden weiterhin
+von ihr unter Aufsicht des zuständigen Departementes betrieben. Ist jedoch
+das Betriebsergebnis defizitär, so wird die betreffende Anlage vom zuständigen Departement übernommen. In diesem Fall ist Artikel 128 anwendbar. *
 1
 
 Art. 136 * Rechtliche Stellung im Falle des Baues eines Verkehrsweges
 Wurde anstelle eines Verkehrsweges ein öffentliches Transportmittel gebaut, erweist sich jedoch der Bau einer Strasse nachträglich aus Gründen
-des öffentlichen Verkehrs dennoch als notwendig, so kann die gemäss Artikel 17 zuständige Behörde nach Anhören der Gemeinde die Aufhebung
-oder den Weiterbestand des öffentlichen Transportmittels beschliessen. Im
-Fall des Weiterbestehens des öffentlichen Transportmittels sind die Bestimmungen des Gesetzes über den öffentlichen Verkehr anwendbar.
+des öffentlichen Verkehrs dennoch als notwendig, so kann die gemäss Artikel 17 zuständige Behörde nach Anhören der Gemeinde die Aufhebung oder
+den Weiterbestand des öffentlichen Transportmittels beschliessen. Im Fall
+des Weiterbestehens des öffentlichen Transportmittels sind die Bestimmungen des Gesetzes über den öffentlichen Verkehr anwendbar.
 1
 
 Im Falle des Bestehens eines kantonalen Verkehrsweges und eines im
@@ -2098,8 +2082,8 @@ Auflagen versehen und zeitlich befristet werden.
 3
 
 Bewilligungen und Konzessionen sind ohne Zustimmung der zuständigen
-Behörde nicht übertragbar, die Konzession überdies nur nach Massgabe
-der vertraglichen Bestimmungen.
+Behörde nicht übertragbar, die Konzession überdies nur nach Massgabe der
+vertraglichen Bestimmungen.
 4
 
 Bewilligungen und Konzessionen können einem Gesuchsteller verweigert
@@ -2167,8 +2151,8 @@ b)
 
 sowie
 
-für die Inanspruchnahme des öffentlichen Eigentums des Kantons
-vom Staatsrat. Die Standortgemeinde ist anzuhören;
+für die Inanspruchnahme des öffentlichen Eigentums des Kantons vom
+Staatsrat. Die Standortgemeinde ist anzuhören;
 für das öffentliche Eigentum der Gemeinde vom Gemeinderat.
 
 725.1
@@ -2193,9 +2177,9 @@ Für die Amtshandlungen aus diesem Gesetz sowie für die bewilligungsund konzess
 zuständige Behörde Gebühren, deren Höhe im einzelnen in einer Gebührenordnung festgesetzt wird.
 1
 
-Der Rahmen für die an den Landesindex für Konsumentenpreise gebundenen Gebühren beträgt 100 Franken bis 50'000 Franken. Innerhalb des
-Gebührenrahmens sind die mit der Bewilligung oder Konzession verbundenen wirtschaftlichen Vorteile, das Interesse des Gebührenpflichtigen und
-die Nachteile für das öffentliche Eigentum zu berücksichtigen.
+Der Rahmen für die an den Landesindex für Konsumentenpreise gebundenen Gebühren beträgt 100 Franken bis 50'000 Franken. Innerhalb des Gebührenrahmens sind die mit der Bewilligung oder Konzession verbundenen
+wirtschaftlichen Vorteile, das Interesse des Gebührenpflichtigen und die
+Nachteile für das öffentliche Eigentum zu berücksichtigen.
 2
 
 Die Gebühren gehören der die Bewilligung oder Konzession erteilenden
@@ -2216,7 +2200,8 @@ Art. 148 * …
 725.1
 3.1.2 Benützung öffentlicher Verkehrswege
 Art. 149 * Gemeingebrauch
-Das Recht, einen öffentlichen Verkehrsweg zu benützen, besteht innerhalb der in Artikel 137 festgelegten Grenzen für jedermann.
+Das Recht, einen öffentlichen Verkehrsweg zu benützen, besteht innerhalb
+der in Artikel 137 festgelegten Grenzen für jedermann.
 1
 
 Im Rahmen des Gemeingebrauches geniesst der fliessende Verkehr gegenüber dem ruhenden den Vorrang. Kein Gemeingebrauch liegt dann vor,
@@ -2229,8 +2214,7 @@ Verkehrs benützt wird.
 …
 
 Wenn jedoch der Anschluss eines Anstössers an einen öffentlichen Verkehrsweg infolge seiner Aufhebung oder Verlegung oder wegen Beseitigung
-des Seitenanschlusses wegfällt, so muss der Strasseneigentümer dem Anstösser einen anderen angemessenen Anschluss zum öffentlichen
-Strassennetz verschaffen oder, falls dies nicht möglich ist, ihn entsprechend entschädigen.
+des Seitenanschlusses wegfällt, so muss der Strasseneigentümer dem Anstösser einen anderen angemessenen Anschluss zum öffentlichen Strassennetz verschaffen oder, falls dies nicht möglich ist, ihn entsprechend entschädigen.
 4
 
 Art. 150
@@ -2238,19 +2222,16 @@ Art. 150
 Einschränkungen
 a) Verkehr, Gesamtgewicht und Ausmass
 
-Das zuständige Departement oder die Gemeinden können ohne Entschädigung den Verkehr auf einem Verkehrsweg vorübergehend untersagen,
-sowie das Gesamtgewicht und die Ausmasse der darauf verkehrenden
-Fahrzeuge einschränken, wenn die Bauarbeiten, der Zustand der Fahrbahn
-oder der Kunstbauten oder andere wichtige Gründe (Veranstaltungen, Unfälle und dergleichen) dies notwendig machen. *
+Das zuständige Departement oder die Gemeinden können ohne Entschädigung den Verkehr auf einem Verkehrsweg vorübergehend untersagen, sowie das Gesamtgewicht und die Ausmasse der darauf verkehrenden Fahrzeuge einschränken, wenn die Bauarbeiten, der Zustand der Fahrbahn oder
+der Kunstbauten oder andere wichtige Gründe (Veranstaltungen, Unfälle
+und dergleichen) dies notwendig machen. *
 1
 
 Art. 151
 
 b) Fahrzeugtypen und seitliche Zufahrt
 
-Wo das Vorhandensein einer Sammel- oder einer andern Strasse es erlaubt, kann der Verkehr auf einem kantonalen Verkehrsweg bestimmten
-Kategorien von Motorfahrzeugen vorbehalten und der seitliche Anschluss
-beschränkt werden. *
+Wo das Vorhandensein einer Sammel- oder einer andern Strasse es erlaubt, kann der Verkehr auf einem kantonalen Verkehrsweg bestimmten Kategorien von Motorfahrzeugen vorbehalten und der seitliche Anschluss beschränkt werden. *
 1
 
 Art. 152
@@ -2293,9 +2274,9 @@ Art. 154
 Taxis
 
 Wer berufsmässig und öffentlich Personentransporte (Taxidienste) ausführen will, bedarf einer vorgängigen Bewilligung der Behörde jener Gemeinde,
-in der er diese Tätigkeit auszuüben gedenkt. Die Behörde vergewissert
-sich, dass der Bewerber die moralischen und beruflichen Voraussetzungen
-erfüllt und ob das oder die Dienstfahrzeuge den Erfordernissen entsprechen.
+in der er diese Tätigkeit auszuüben gedenkt. Die Behörde vergewissert sich,
+dass der Bewerber die moralischen und beruflichen Voraussetzungen erfüllt
+und ob das oder die Dienstfahrzeuge den Erfordernissen entsprechen.
 1
 
 Nur Personen im Besitze dieser Bewilligung sind berechtigt, ihr Dienstfahrzeug als "Taxi" zu bezeichnen und es mit einem Fahrtschreiber auszustatten.
@@ -2310,18 +2291,17 @@ Raum, vom Verkehr und von den Bedürfnissen des Publikums ab. *
 Im Falle der Verweigerung oder des Rückzuges der Bewilligung oder Konzession ist Artikel 233 anwendbar.
 4
 
-Im Rahmen dieser Vorschriften sind die Gemeinden berechtigt, eigene
-Reglemente zu erlassen.
+Im Rahmen dieser Vorschriften sind die Gemeinden berechtigt, eigene Reglemente zu erlassen.
 5
 
 6
 
 Vorbehalten bleibt die Bundesgesetzgebung.
 
+Art. 155 * …
 43
 
 725.1
-Art. 155 * …
 Art. 156 * Fahrzeuge ohne Bereifung
 Es ist untersagt, ohne ausdrückliche Bewilligung die Verkehrswege zu benutzen:
 1
@@ -2351,16 +2331,14 @@ Art. 159
 
 Verkehrbehinderung - Missbräuchliche Benützung
 
-Es ist untersagt, die Verkehrswege und ihre Bestandteile missbräuchlich
-zu benützen, die Fahrbahnränder und ihre Bankette anzupflügen oder die
-Fahrbahn durch Ablagerungen irgendwelcher Art, die nicht dem Strassenunterhalt dienen, oder sonstwie zu beeinträchtigen, Tiere darauf weiden zu
-lassen, ohne Bewilligung Steine, Erde, Rasenstücke wegzuschaffen, ohne
-Bewilligung Wegweiser oder Reklametafeln zu errichten, Änderungen an
-Mauern, Bäumen, Zäunen, Gräben, Wasserleitungen, Signalisationen,
-Marksteinen, usw. vorzunehmen, d.h. irgendetwas zu tun, das sie beschädigen, mit Hindernissen belasten, verunreinigen oder den sich auf ihnen abwickelnden Verkehr beeinträchtigen könnte. *
+Es ist untersagt, die Verkehrswege und ihre Bestandteile missbräuchlich zu
+benützen, die Fahrbahnränder und ihre Bankette anzupflügen oder die Fahrbahn durch Ablagerungen irgendwelcher Art, die nicht dem Strassenunterhalt dienen, oder sonstwie zu beeinträchtigen, Tiere darauf weiden zu lassen, ohne Bewilligung Steine, Erde, Rasenstücke wegzuschaffen, ohne Bewilligung Wegweiser oder Reklametafeln zu errichten, Änderungen an Mauern, Bäumen, Zäunen, Gräben, Wasserleitungen, Signalisationen, Marksteinen, usw. vorzunehmen, d.h. irgendetwas zu tun, das sie beschädigen, mit
+Hindernissen belasten, verunreinigen oder den sich auf ihnen abwickelnden
+Verkehr beeinträchtigen könnte. *
 1
 
-Die diesbezüglichen Schäden, sowie die Reparatur- und Reinigungskosten gehen zu Lasten des Zuwiderhandelnden.
+Die diesbezüglichen Schäden, sowie die Reparatur- und Reinigungskosten
+gehen zu Lasten des Zuwiderhandelnden.
 2
 
 3
@@ -2371,7 +2349,8 @@ Art. 160
 
 Bewilligung zur Materialablagerung
 
-Ablagerungen für den Bau und Unterhalt von Gebäulichkeiten und anderer Werke, besonders im Innern von Ortschaften, können bewilligt werden.
+Ablagerungen für den Bau und Unterhalt von Gebäulichkeiten und anderer
+Werke, besonders im Innern von Ortschaften, können bewilligt werden.
 1
 
 44
@@ -2381,11 +2360,12 @@ Diese Ablagerungen müssen gemäss den in Kraft stehenden Vorschriften
 mittels einer Abschrankung von der Fahrbahn getrennt und dementsprechend signalisiert sein.
 2
 
-Ausnahmsweise können vorübergehende Ablagen von Holz, usw. gestattet werden, wenn der Verkehrsweg, besonders in den Bergen, für den Verkehr geschlossen ist. *
+Ausnahmsweise können vorübergehende Ablagen von Holz, usw. gestattet
+werden, wenn der Verkehrsweg, besonders in den Bergen, für den Verkehr
+geschlossen ist. *
 3
 
-Unerlaubte Ablagerungen müssen vom Eigentümer auf Verlangen der Behörde entfernt werden. Bei Nichtbefolgung dieses Befehls veranlasst die
-Behörde die Wegschaffung auf Kosten des Fehlbaren, unter Vorbehalt allfälliger Straffolgen.
+Unerlaubte Ablagerungen müssen vom Eigentümer auf Verlangen der Behörde entfernt werden. Bei Nichtbefolgung dieses Befehls veranlasst die Behörde die Wegschaffung auf Kosten des Fehlbaren, unter Vorbehalt allfälliger Straffolgen.
 4
 
 Art. 161
@@ -2400,8 +2380,9 @@ Art. 162
 
 Umleitung des Verkehrs
 
-Bei Verkehrsunterbruch auf einem öffentlichen Verkehrsweg trifft das zuständige Departement oder die Gemeindebehörde die nötigen Anordnungen zur Umleitung des Verkehrs sowie zur öffentlichen Bekanntmachung
-und Signalisierung; nötigenfalls wird ein Verkehrsweg auf einem angrenzenden Grundstück gegen volle Entschädigung zugesichert. *
+Bei Verkehrsunterbruch auf einem öffentlichen Verkehrsweg trifft das zuständige Departement oder die Gemeindebehörde die nötigen Anordnungen
+zur Umleitung des Verkehrs sowie zur öffentlichen Bekanntmachung und Signalisierung; nötigenfalls wird ein Verkehrsweg auf einem angrenzenden
+Grundstück gegen volle Entschädigung zugesichert. *
 1
 
 Ist eine Drittperson an der Behinderung des Verkehrs schuld, so hat sie
@@ -2453,11 +2434,11 @@ Die Kosten des Werkes sowie diejenigen der Wiederinstandstellung der
 Fahrbahn und des angrenzenden Bodens gehen bis zur vollständigen Stabilisierung der Aufschüttung zu Lasten des Gesuchstellers.
 2
 
-Der Ersteller des Werkes kann vom Strasseneigentümer keine Entschädigung verlangen, wenn der Verkehrsweg gesperrt oder ausser Betrieb gesetzt, das Trasse abgeändert, das Werk durch Dritte beschädigt oder in
-seiner Benützung behindert wird. *
+Der Ersteller des Werkes kann vom Strasseneigentümer keine Entschädigung verlangen, wenn der Verkehrsweg gesperrt oder ausser Betrieb gesetzt, das Trasse abgeändert, das Werk durch Dritte beschädigt oder in seiner Benützung behindert wird. *
 3
 
-Der Inhaber der Bewilligung oder Konzessionär ist gehalten, das Werk gemäss den geltenden gesetzlichen Bestimmungen, den allgemein anerkannten Regeln der Baukunst und den Weisungen der Strassenaufsichtsbehörde zu erstellen und zu unterhalten.
+Der Inhaber der Bewilligung oder Konzessionär ist gehalten, das Werk gemäss den geltenden gesetzlichen Bestimmungen, den allgemein anerkannten Regeln der Baukunst und den Weisungen der Strassenaufsichtsbehörde
+zu erstellen und zu unterhalten.
 4
 
 Er haftet nach Massgabe der gesetzlichen Bestimmungen für alle durch
@@ -2467,7 +2448,9 @@ den Bau und den Betrieb des Werkes verursachten Schäden.
 46
 
 725.1
-Im Falle der Wiederinstandstellung oder der Korrektion des Verkehrsweges gehen alle Kosten für die Wegschaffung, die Verlegung des Werkes sowie für seine Anpassung an die neuen Verhältnisse zu Lasten des Begünstigten. *
+Im Falle der Wiederinstandstellung oder der Korrektion des Verkehrsweges
+gehen alle Kosten für die Wegschaffung, die Verlegung des Werkes sowie
+für seine Anpassung an die neuen Verhältnisse zu Lasten des Begünstigten. *
 6
 
 Art. 165
@@ -2517,20 +2500,21 @@ Art. 167
 b) Unterhalt
 
 Ist eine Mauer oder Einfriedung längs eines öffentlichen Verkehrsweges in
-schlechtem Zustand, so kann die Aufsichtsbehörde nach vorausgegangener schriftlicher Mahnung dieselbe auf Kosten des Eigentümers instandstellen oder entfernen lassen. *
+schlechtem Zustand, so kann die Aufsichtsbehörde nach vorausgegangener
+schriftlicher Mahnung dieselbe auf Kosten des Eigentümers instandstellen
+oder entfernen lassen. *
 1
 
 Unter Vorbehalt einer gegenteiligen Abmachung obliegt der Unterhalt der
-Zone zwischen der Mauer oder Einfriedung und dem öffentlichen Grund
-dem Inhaber des letztern.
+Zone zwischen der Mauer oder Einfriedung und dem öffentlichen Grund dem
+Inhaber des letztern.
 2
 
 Art. 168
 
 Dorn- und Stacheldrahthäge
 
-Das Anpflanzen von Dornhägen längs der öffentlichen Verkehrswege ist
-innerhalb einer Zone von 2 Metern jenseits des Strassen-, Gehsteigrandes
+Das Anpflanzen von Dornhägen längs der öffentlichen Verkehrswege ist innerhalb einer Zone von 2 Metern jenseits des Strassen-, Gehsteigrandes
 oder vom Rande des Radstreifens untersagt. Das Ziehen von Stacheldrähten längs der öffentlichen Verkehrswege ist ohne Sondererlaubnis untersagt. *
 1
 
@@ -2563,8 +2547,7 @@ b)
 die Zweige längs vom Strassen-, Gehsteigrand oder Rande der Radpisten abstehen, und
 ihre Höhe 1.80 Meter nicht übersteigt, wenn ihr Abstand vom
 Strassen-, Gehsteigrand oder vom Rande der Radpiste mindestens 2
-Meter beträgt, und 1 Meter nicht übersteigt bei einem Abstand von
-weniger als 2 Metern vom Strassenrand. Diese Höhen bemessen sich
+Meter beträgt, und 1 Meter nicht übersteigt bei einem Abstand von weniger als 2 Metern vom Strassenrand. Diese Höhen bemessen sich
 vom Niveau des Fahrbahnrandes aus.
 
 725.1
@@ -2591,15 +2574,15 @@ die Spaliere, kurzstämmigen Bäume und Sträucher beträgt die vorgeschriebene 
 1
 
 In Kurven, Kreuzungen und im allgemeinen bei ungenügender Übersicht
-kann die Aufsichtsbehörde grössere Distanzen verlangen und das Fällen
-der zu nahen Bäume anordnen. In diesem Falle hat der Eigentümer Anrecht auf eine Entschädigung. Kommt keine Einigung zustande, so wird sie
-auf dem Expropriationswege bestimmt. *
+kann die Aufsichtsbehörde grössere Distanzen verlangen und das Fällen der
+zu nahen Bäume anordnen. In diesem Falle hat der Eigentümer Anrecht auf
+eine Entschädigung. Kommt keine Einigung zustande, so wird sie auf dem
+Expropriationswege bestimmt. *
 2
 
-Diese Bestimmungen beziehen sich nicht auf Reihenpflanzungen von
-Bäumen, welche längs der Verkehrswege durch den Staat oder die
-Gemeinden gepflanzt werden, es sei denn, diese behinderten übermässig
-die Sicht. Immerhin müssen die näher als 6 Meter von Wohnhäusern gepflanzten Bäume in einem Abstand von 1 Metern von der Hausfassade beschnitten werden.
+Diese Bestimmungen beziehen sich nicht auf Reihenpflanzungen von Bäumen, welche längs der Verkehrswege durch den Staat oder die Gemeinden
+gepflanzt werden, es sei denn, diese behinderten übermässig die Sicht. Immerhin müssen die näher als 6 Meter von Wohnhäusern gepflanzten Bäume
+in einem Abstand von 1 Metern von der Hausfassade beschnitten werden.
 3
 
 Art. 172
@@ -2616,9 +2599,6 @@ nicht vornimmt, wird es auf Veranlassung der Behörde auf seine Kosten
 durchgeführt.
 2
 
-49
-
-725.1
 Art. 173
 
 Wälder
@@ -2627,6 +2607,9 @@ Die von öffentlichen Verkehrswegen mit Motorfahrzeugverkehr durchquerten oder b
 werden, um die Verkehrssicherheit zu gewährleisten. *
 1
 
+49
+
+725.1
 3.2.2 Ablagen, Bauplätze, Bauwerke und Gräben
 Art. 174
 1
@@ -2658,9 +2641,7 @@ Das Anlegen von Misthöfen, Jauche- und Abortgruben, das Schaffen von
 Tümpeln und Teichen in der mit Bauverbot belegten Zone längs der öffentlichen Verkehrswege sind verboten. *
 1
 
-Die bereits vorhandenen Misthöfe und Gruben sind abzudichten und in
-diesem Zustande zu erhalten. Sie sind so auszubauen, dass sie weder die
-Verkehrswege noch ihre Benützer beeinträchtigen. *
+Die bereits vorhandenen Misthöfe und Gruben sind abzudichten und in diesem Zustande zu erhalten. Sie sind so auszubauen, dass sie weder die Verkehrswege noch ihre Benützer beeinträchtigen. *
 2
 
 Tümpel und Teiche sind durch einen Schutzzaun von 1.20 Metern Höhe
@@ -2673,17 +2654,16 @@ vom Strassenrand untersagt. Übersteigt ihre Höhe 2 Meter, so sind sie um
 ebensoviel zurückzuverlegen. *
 4
 
-50
-
-725.1
 Auf keinen Fall dürfen sie die Sicht auf Kurven und Einmündungen behindern. Die Stapelung ist abrutschsicher zu erstellen.
 5
 
-Unförmige und die Landschaft verunstaltende Anhäufungen von Materialien, besonders von ausser Betrieb stehenden Fahrzeugen, sind innerhalb
-eines Abstandes von 20 Metern, jenseits des Verkehrsweges untersagt und
+Unförmige und die Landschaft verunstaltende Anhäufungen von Materialien, besonders von ausser Betrieb stehenden Fahrzeugen, sind innerhalb eines Abstandes von 20 Metern, jenseits des Verkehrsweges untersagt und
 dürfen von demselben aus nicht sichtbar sein. *
 6
 
+50
+
+725.1
 Art. 177
 
 Tankstellen
@@ -2695,9 +2675,9 @@ Wo auf der Gegenseite des Verkehrsweges keine andere Tankstelle sichtbar ist, ka
 des Verkehrsweges mittels geeigneter und normal bedienter Anlagen getankt werden kann. *
 2
 
-Keine Tankstelle darf an Orten bewilligt werden, wo sie eine Gefahr für
-den Strassenverkehr, ein wesentliches Hindernis für dessen flüssige Abwicklung oder eine zu grosse Behinderung des Fussgängerverkehrs auf
-dem Gehsteig bilden würde.
+Keine Tankstelle darf an Orten bewilligt werden, wo sie eine Gefahr für den
+Strassenverkehr, ein wesentliches Hindernis für dessen flüssige Abwicklung
+oder eine zu grosse Behinderung des Fussgängerverkehrs auf dem Gehsteig bilden würde.
 3
 
 4
@@ -2708,8 +2688,10 @@ Art. 178
 
 Kioske - Warenautomaten
 
-Unter Vorbehalt von Artikel 2a müssen Frucht- und andere Verkaufsstände sowie automatische Warenverteiler längs der vielbefahrenen Verkehrswegen in angemessenem Abstand von der Fahrbahn errichtet werden. Sie
-sind mit einem der Dichte und Schnelligkeit des Verkehrs angepassten Zufahrtsstreifen sowie mit einem ausserhalb des Streifens und des Verkehrsweges befindlichen Parkraum für Fahrzeuge zu versehen. *
+Unter Vorbehalt von Artikel 2a müssen Frucht- und andere Verkaufsstände
+sowie automatische Warenverteiler längs der vielbefahrenen Verkehrswegen in angemessenem Abstand von der Fahrbahn errichtet werden. Sie sind
+mit einem der Dichte und Schnelligkeit des Verkehrs angepassten Zufahrtsstreifen sowie mit einem ausserhalb des Streifens und des Verkehrsweges
+befindlichen Parkraum für Fahrzeuge zu versehen. *
 1
 
 2
@@ -2723,9 +2705,6 @@ Verkaufsstände
 Die Errichtung von Verkaufsständen am Rand solcher Strassen ohne besondere Anlagen für das Abstellen der Fahrzeuge ist untersagt.
 1
 
-51
-
-725.1
 Art. 180
 
 Zuständigkeitsvorbehalt
@@ -2742,14 +2721,16 @@ Nötigenfalls werden die Bedingungen der Bewilligung von Fall zu Fall nach
 den örtlichen Verhältnissen festgelegt.
 3
 
+51
+
+725.1
 Art. 181
 
 Terrainveränderungen
 a) Natürliche
 
-Ist der Bestand eines öffentlichen Verkehrsweges oder die Verkehrssicherheit infolge natürlicher Veränderung auf den dem Verkehrsweg benachbarten Grundstücken gefährdet, so ist der Strasseneigentümer verpflichtet,
-die erforderlichen Sicherheitsmassnahmen zu treffen. In dringenden Fällen
-können diese Massnahmen ohne weiteres durchgeführt werden. *
+Ist der Bestand eines öffentlichen Verkehrsweges oder die Verkehrssicherheit infolge natürlicher Veränderung auf den dem Verkehrsweg benachbarten Grundstücken gefährdet, so ist der Strasseneigentümer verpflichtet, die
+erforderlichen Sicherheitsmassnahmen zu treffen. In dringenden Fällen können diese Massnahmen ohne weiteres durchgeführt werden. *
 1
 
 Wird dabei fremdes Grundeigentum in Anspruch genommen, so ist der
@@ -2760,15 +2741,17 @@ Art. 182
 
 b) Durch Drittpersonen verursachte
 
-Es darf an dem den Verkehrsweg benachbarten Grund keine Veränderung vorgenommen werden, die dessen Festigkeit und die Sicherheit des
-Verkehrs gefährden könnte. *
+Es darf an dem den Verkehrsweg benachbarten Grund keine Veränderung
+vorgenommen werden, die dessen Festigkeit und die Sicherheit des Verkehrs gefährden könnte. *
 1
 
 Art. 183
 
 Rutschungen durch Verschulden der Anstösser
 
-Wird ein Felssturz oder Erdrutsch durch einen Grundeigentümer verursacht oder droht ein solches Ereignis seines schuldhaften Verhaltens wegen, so kann dieser gezwungen werden, die nötigen Arbeiten auszuführen.
+Wird ein Felssturz oder Erdrutsch durch einen Grundeigentümer verursacht
+oder droht ein solches Ereignis seines schuldhaften Verhaltens wegen, so
+kann dieser gezwungen werden, die nötigen Arbeiten auszuführen.
 1
 
 In dringenden Fällen können die Arbeiten von Amtes wegen auf Kosten
@@ -2783,9 +2766,6 @@ Es ist untersagt, ohne Bewilligung in Strassennähe Arbeiten auszuführen.
 Ebenso sind Steinbrüche innerhalb ihrer Schutzzone untersagt.
 1
 
-52
-
-725.1
 Keinerlei Aushub bleibenden Charakters (Ausbeutung von Steinbrüchen
 usw.) darf ohne Bewilligung auf der abfallenden Strassenseite näher als 15
 Meter von ihrem Rande vorgenommen werden.
@@ -2798,6 +2778,9 @@ Aushübe im Abstand von weniger als 6 Metern von der Strassengrenze
 müssen zum Schutze des Verkehrs und zur Vermeidung von Unfällen während der Arbeiten mit Abschrankungen versehen werden.
 4
 
+52
+
+725.1
 Art. 185
 
 Unterirdischer Aushub
@@ -2819,8 +2802,7 @@ Die längs der öffentlichen Verkehrswege befindlichen Bauten und Anlagen
 sind so zu unterhalten, dass sie keine Gefahr für den Verkehrsweg und den
 Verkehr bilden. Sind diese Voraussetzungen nicht erfüllt und leistet der
 Eigentümer der schriftlichen Aufforderung, Abhilfe zu schaffen, keine Folge,
-so ordnet die Behörde auf seine Kosten die notwendigen Massnahmen
-an. *
+so ordnet die Behörde auf seine Kosten die notwendigen Massnahmen an. *
 2
 
 Art. 187
@@ -2828,9 +2810,9 @@ Art. 187
 Verbesserung der Verkehrsverhältnisse
 
 Die Strassenaufsichtsbehörde kann gegen Entschädigung die Entfernung
-von Bauten und Anlagen, deren Bestand sich auf ein wohlerworbenes
-Recht stützt, verlangen, wenn diese sich als Hindernis für die Verbesserung
-der Verkehrsverhältnisse erweisen.
+von Bauten und Anlagen, deren Bestand sich auf ein wohlerworbenes Recht
+stützt, verlangen, wenn diese sich als Hindernis für die Verbesserung der
+Verkehrsverhältnisse erweisen.
 1
 
 Kommt keine Einigung zustande, so wird die Entschädigung im Expropriationsverfahren festgesetzt.
@@ -2844,24 +2826,22 @@ Die Freilichtreklame wird durch die eidgenössische Gesetzgebung über
 den Strassenverkehr geregelt.
 1
 
-53
-
-725.1
 Überdies können vom Staatsrat zusätzliche Bestimmungen auf dem Reglementsweg erlassen werden.
 2
 
-Im Rahmen der vorgenannten Bestimmungen und unter Vorbehalt der Zuständigkeit der Baubewilligungsbehörde sind die Gemeinden frei, eigene
-Reglemente aufzustellen. *
+Im Rahmen der vorgenannten Bestimmungen und unter Vorbehalt der Zuständigkeit der Baubewilligungsbehörde sind die Gemeinden frei, eigene Reglemente aufzustellen. *
 3
 
+53
+
+725.1
 3.2.3 Wasserabfluss
 Art. 189
 
 Abwasser
 
-Es ist untersagt, Abwässer auf die Verkehrswege zu leiten oder über dieselben fliessen zu lassen. Gleichfalls ist es verboten, aus Jauchegruben,
-Aborten, Küchen, Milchhandlungen, Wäschereien, Schlachthöfen usw. herkommendes Wasser in die Gräben und Rinnen längs der Verkehrswege
-fliessen zu lassen. *
+Es ist untersagt, Abwässer auf die Verkehrswege zu leiten oder über dieselben fliessen zu lassen. Gleichfalls ist es verboten, aus Jauchegruben, Aborten, Küchen, Milchhandlungen, Wäschereien, Schlachthöfen usw. herkommendes Wasser in die Gräben und Rinnen längs der Verkehrswege fliessen
+zu lassen. *
 1
 
 2
@@ -2889,7 +2869,8 @@ Art. 191
 Zuleitung des Abwassers
 
 Die Zuleitung von Abwasser, Dach- und Vorplatzwasser in eine
-Strassenentwässerungsanlage bedarf einer Bewilligung im Sinne von Artikel 139. *
+Strassenentwässerungsanlage bedarf einer Bewilligung im Sinne von Artikel
+139. *
 1
 
 Art. 192
@@ -2901,26 +2882,25 @@ Verkehrswege müssen so unterhalten werden, dass sie am Verkehrsweg
 keinen Schaden verursachen und den Verkehr nicht stören. *
 1
 
-Die zuständige Behörde kann die Versetzung dieser Kanäle verlangen
-und alle Massnahmen ergreifen.
+Die zuständige Behörde kann die Versetzung dieser Kanäle verlangen und
+alle Massnahmen ergreifen.
 2
+
+Jeder Eigentümer ist verpflichtet, das zur Bewässerung dienende Wasser
+so zu leiten und zu überwachen, dass es sich nicht auf den Verkehrsweg ergiesst. *
+3
 
 54
 
 725.1
-Jeder Eigentümer ist verpflichtet, das zur Bewässerung dienende Wasser
-so zu leiten und zu überwachen, dass es sich nicht auf den Verkehrsweg
-ergiesst. *
-3
-
 Art. 193
 
 Abwässerkanäle
 
-Unter Vorbehalt der Gesetzgebung des Bundes über den Gewässerschutz kann der Gemeinderat vorschreiben, dass innerhalb einer bestimmten Zone sämtliches aus Häusern und Grundstücken stammende Abwasser
-in den öffentlichen Abzugskanal abgeleitet werden muss, und zudem können sie von den Grundeigentümern eine Grundtaxe für den Anschluss an
-die Kanalisation und eine periodische Benützungsgebühr fordern. Diese
-Gebühren müssen vom Staatsrat genehmigt werden. *
+Unter Vorbehalt der Gesetzgebung des Bundes über den Gewässerschutz
+kann der Gemeinderat vorschreiben, dass innerhalb einer bestimmten Zone
+sämtliches aus Häusern und Grundstücken stammende Abwasser in den öffentlichen Abzugskanal abgeleitet werden muss, und zudem können sie von
+den Grundeigentümern eine Grundtaxe für den Anschluss an die Kanalisation und eine periodische Benützungsgebühr fordern. Diese Gebühren müssen vom Staatsrat genehmigt werden. *
 1
 
 Der Verpflichtete erstellt und unterhält auf seine Kosten die Anschlussleitung zwischen seinem Grundstück und dem öffentlichen Abzugskanal.
@@ -2958,12 +2938,12 @@ Errichtung einer Wasserleitung durch ihr Grundstück verlangen.
 Der vom Verkehrsweg weggeräumte Schnee muss ebenfalls vom Nachbargrundstück aufgenommen werden. *
 3
 
-55
-
-725.1
 Vorbehalten bleibt bei Eintritt eines nennenswerten Schadens der Anspruch der Eigentümer auf Entschädigung.
 4
 
+55
+
+725.1
 Art. 197
 
 Abzugskanäle auf privaten Grundstücken
@@ -2988,8 +2968,8 @@ b)
 auf dem anstossenden Grundeigentum zur Aufnahme des Wassers
 künstliche Durchleitungsanlagen nötig wären;
 anstossende Kulturen durch verschmutztes Wasser stark befahrener
-Strassen beeinträchtigt würden und die künstliche Entwässerung
-ohne unverhältnismässigen Aufwand möglich ist.
+Strassen beeinträchtigt würden und die künstliche Entwässerung ohne
+unverhältnismässigen Aufwand möglich ist.
 
 Für die künstliche Entwässerung gilt:
 
@@ -3001,8 +2981,8 @@ die Anlagen sind Bestandteile der Strasse und vom Strasseneigentümer zu unterha
 die Durchleitung durch Privatland ist gegen volle Entschädigung des
 verursachten Schadens zu dulden;
 der Eigentümer einer allgemeinen Kanalisation ist verpflichtet, gegen
-Entschädigung das Strassenwasser zu übernehmen, wenn seine Anlage dazu geeignet ist. Der Strasseneigentümer erstellt und unterhält
-die Strasseneinlaufschächte und Ableitungen bis zur Kanalisation.
+Entschädigung das Strassenwasser zu übernehmen, wenn seine Anlage dazu geeignet ist. Der Strasseneigentümer erstellt und unterhält die
+Strasseneinlaufschächte und Ableitungen bis zur Kanalisation.
 
 Der Strasseneigentümer hat für nennenswerten Schaden aufzukommen,
 der durch abfliessendes Strassenwasser verursacht wird. Streitigkeiten entscheidet der Enteignungsrichter.
@@ -3010,21 +2990,20 @@ der durch abfliessendes Strassenwasser verursacht wird. Streitigkeiten entscheid
 
 4
 
-56
-
 Die Bestimmungen von Artikel 119 bleiben vorbehalten.
 
-725.1
 3.2.4 Bauten
 Art. 199
 
 Baulinien
 
-Die Baulinien bestimmen, bis zu welcher Grenze der Boden zu beiden
-Seiten des Verkehrsweges überbaut werden darf. Sie sind in einem vom
+Die Baulinien bestimmen, bis zu welcher Grenze der Boden zu beiden Seiten des Verkehrsweges überbaut werden darf. Sie sind in einem vom
 Staatsrat genehmigten Plan einzutragen. *
 1
 
+56
+
+725.1
 Die Baulinien müssen nicht parallel zum Verkehrsweg verlaufen. Bei ihrer
 Aufstellung ist besonders auf die Verkehrssicherheit, die Wohnhygiene sowie auf die Möglichkeit einer späteren Strassenverbreiterung Rücksicht zu
 nehmen.
@@ -3038,8 +3017,8 @@ Für die Nationalstrassen wird der Baulinienabstand gemäss dem einschlägigen B
 1
 
 Für die kantonalen Hauptstrassen in der Ebene und die Bergstrassen, die
-zu dem vom Bund festgelegten Ergänzungsnetz gehören, beträgt der Abstand für zweispurige Strassen grundsätzlich 30 Meter und grundsätzlich
-40 Meter für drei- oder vierspurig gebaute oder geplante Strassen. *
+zu dem vom Bund festgelegten Ergänzungsnetz gehören, beträgt der Abstand für zweispurige Strassen grundsätzlich 30 Meter und grundsätzlich 40
+Meter für drei- oder vierspurig gebaute oder geplante Strassen. *
 2
 
 Für die andern Bergstrassen beträgt der Abstand, im Allgemeinen nicht
@@ -3068,13 +3047,13 @@ vom Rand der Fahrbahn festgelegt werden, wenn die örtlichen Verhältnisse
 es erfordern. *
 1
 
-57
-
-725.1
 Aus wichtigen Gründen und wenn das öffentliche Interesse es erlaubt,
 kann der Abstand, namentlich in Ortschaften und ihrer unmittelbaren Umgebung, herabgesetzt werden.
 2
 
+57
+
+725.1
 Art. 202
 
 Von Baulinien nicht bestimmte Abstände
@@ -3083,8 +3062,8 @@ a) Kantonale Verkehrswege
 Ist der Abstand durch keine Baulinien bestimmt oder erweisen sich die vor
 dem Inkrafttreten dieses Gesetzes in einem Plan festgelegten Baulinien als
 ungenügend, so wird der längs der kantonalen Verkehrswege zu beobachtende Abstand für Bauten und ähnliche Werke in bezug auf die Achse der
-Fahrbahn bestimmt. Er entspricht grundsätzlich der Hälfte des im Artikel
-200 vorgesehenen Baulinienabstandes. *
+Fahrbahn bestimmt. Er entspricht grundsätzlich der Hälfte des im Artikel 200
+vorgesehenen Baulinienabstandes. *
 1
 
 Ausnahmsweise kann dieser Abstand, wenn die örtlichen Verhältnisse es
@@ -3105,9 +3084,8 @@ Reglemente bestimmt.
 1
 
 Fehlen reglementarische Vorschriften, so beträgt er für Verkehrswege mit
-Motorfahrzeugverkehr 2 Metern vom Fahrbahn- oder Gehsteigrand und
-1.50 Metern für Radwege und -streifen, die sich nicht in der Schutzzone
-des Verkehrsweges befinden. *
+Motorfahrzeugverkehr 2 Metern vom Fahrbahn- oder Gehsteigrand und 1.50
+Metern für Radwege und -streifen, die sich nicht in der Schutzzone des Verkehrsweges befinden. *
 2
 
 Art. 204
@@ -3118,25 +3096,23 @@ Die Front der Gebäude soll der Baulinie und beim Fehlen einer solchen,
 der Fahrbahnachse möglichst parallel verlaufen.
 1
 
-58
-
-725.1
 Art. 205
 
 Garagen - Reparaturwerkstätten - Karosserien
 
-Der Mindestabstand einer Garage, deren Eingang gegen die Strasse
-führt, beträgt fünf Meter vom Fahrbahn- resp. Gehsteigrand. Längs einer
+Der Mindestabstand einer Garage, deren Eingang gegen die Strasse führt,
+beträgt fünf Meter vom Fahrbahn- resp. Gehsteigrand. Längs einer
 Bergstrasse, wo das Gelände stark fällt, kann diese Distanz auf 4 Meter reduziert werden. Befindet sich der Garageausgang rechtwinklig zur Strasse
 und übersteigt seine Tiefe 5 Meter, so erhöht sich der gesetzliche Abstand
 entsprechend bis auf 11 Meter, sofern nicht besondere Verhältnisse eine
 andere gleichwertige Lösung rechtfertigen.
 1
 
-Der Mindestabstand zwischen einer Reparaturwerkstätte (Garage) oder
-einer Karosserie bis zum Fahrbahn- bzw. Gehsteigrand beträgt längs der
-kantonalen Strasse Saint-Gingolph - Oberwald 20 Meter und bei anderen
-öffentlichen Verkehrswegen 15 Meter. *
+58
+
+725.1
+Der Mindestabstand zwischen einer Reparaturwerkstätte (Garage) oder einer Karosserie bis zum Fahrbahn- bzw. Gehsteigrand beträgt längs der
+kantonalen Strasse Saint-Gingolph - Oberwald 20 Meter und bei anderen öffentlichen Verkehrswegen 15 Meter. *
 2
 
 Ist der durch die Baulinie oder gemäss Artikel 202 und 203 bestimmte Abstand grösser, so ist dieser massgebend.
@@ -3160,9 +3136,10 @@ Art. 207
 Benützung der Bauverbotszonen
 a) Grundregel
 
-Wo Strassengrenze und Baulinie zusammenfallen, dürfen keine Gebäudeteile in einer Höhe von weniger als 4.50 Metern über der Fahrbahn oder
-2.50 Metern über dem Gehweg in das Lichtraumprofil der Fahrbahn oder
-des Gehweges hineinragen. *
+Wo die Fassade eines Gebäudes und Baulinien zusammenfallen, dürfen
+keine Gebäudeteile in einer Höhe von weniger als 2.50 Meternm über dem
+Boden in das Lichtraumprofil hineinragen und sie dürfen sich nicht über dem
+öffentlichen Grund befinden. *
 1
 
 Innerhalb der in Absatz 1 genannten Höhen dürfen Türen und Tore sowie
@@ -3172,34 +3149,38 @@ Fensterläden nicht in das Lichtraumprofil öffentlicher Strassen aufgehen. *
 In der Bauverbotszone darf der Untergrund nur für das Verlegen von Leitungen und Kabeln benutzt werden.
 3
 
-59
+Vorspringende Gebäudeteile an Baulinien werden als baugesetzkonform
+anerkannt, wenn die Länge jedes einzelnen Elements nicht mehr als 3 Meter
+beträgt und die übrigen Vorschriften des Strassengesetzes eingehalten werden. *
+4
 
-725.1
 Art. 208
 
 b) Ausnahmen
 
-In dem Masse, als das öffentliche Interesse es gestattet, können jedoch
-innerhalb der Bauverbotszone Baubewilligungen erteilt werden:
+In dem Masse, als das öffentliche Interesse es gestattet, können jedoch innerhalb der Bauverbotszone Baubewilligungen erteilt werden:
 1
 
 a)
 b)
 c)
-d)
-e)
 
 für offene Terrassen;
 für Stütz- und Futtermauern;
 für Stangen und Masten von Leitungen jeder Art;
+59
+
+725.1
+d)
+e)
+
 für Brunnen, Gruben, Zisternen, Behälter;
 für leichte Bauten wie Kioske, Gartenhäuschen und dergleichen.
 
 Die Bewilligung zu diesen Einrichtungen und Anlagen wird jedoch lediglich
-auf Zusehen hin erteilt. Wenn die Verkehrssicherheit es erheischt oder
-wenn innerhalb der Bauverbotszone Landerwerb zur Strassenverbreiterung
-oder zur Anlage von Fusswegen notwendig wird, so müssen die erwähnten
-Bauten und Anlagen auf Kosten des Eigentümers entweder den neuen Verhältnissen angepasst oder entfernt werden. *
+auf Zusehen hin erteilt. Wenn die Verkehrssicherheit es erheischt oder wenn
+innerhalb der Bauverbotszone Landerwerb zur Strassenverbreiterung oder
+zur Anlage von Fusswegen notwendig wird, so müssen die erwähnten Bauten und Anlagen auf Kosten des Eigentümers entweder den neuen Verhältnissen angepasst oder entfernt werden. *
 2
 
 Art. 209
@@ -3217,7 +3198,8 @@ a) Kompetenz des Departementes
 
 Keine Baute oder Anlage irgendwelcher Art kann ohne Bewilligung des zuständigen Departementes näher als 30 Meter von einer kantonalen Strasse
 oder einer seiner Aufsicht unterstellten Privatstrasse (Art. 229 Abs. 1) und
-näher als 15 Meter vom Rand eines kantonalen Weges erstellt, wiedererstellt, abgeändert oder erneuert werden. Dasselbe gilt für die Inangriffnahme der unter Artikel 50 Absatz 3 genannten Arbeiten. *
+näher als 15 Meter vom Rand eines kantonalen Weges erstellt, wiedererstellt, abgeändert oder erneuert werden. Dasselbe gilt für die Inangriffnahme
+der unter Artikel 50 Absatz 3 genannten Arbeiten. *
 1
 
 2
@@ -3228,32 +3210,35 @@ Der Staatsrat bestimmt auf dem Reglementswege das zu befolgende Verfahren und di
 durch das zuständige Departement zu hinterlegenden Dokumente. *
 3
 
-60
-
-725.1
 Art. 211
 
 b) Kompetenzen der Gemeinden
 
 Unter Vorbehalt der vom Gesetz anderen Organen eingeräumten Kompetenzen wird in der Schutzzone der kommunalen Verkehrswege sowie der
-seiner Aufsicht unterstellten Privatstrassen die Baupolizei vom Gemeinderat ausgeübt (Art. 229 Abs. 2). *
+seiner Aufsicht unterstellten Privatstrassen die Baupolizei vom Gemeinderat
+ausgeübt (Art. 229 Abs. 2). *
 1
 
+60
+
+725.1
 Art. 212
 
 Ausnahmen
 
 Aus wichtigen Gründen und unter der Bedingung, dass weder öffentliche
-Interessen noch bedeutende Interessen des Nachbarn verletzt werden,
-kann die zuständige Behörde Ausnahmen von den vorgenannten Bestimmungen bezüglich der Errichtung von Gebäuden und Anlagen in der
-Schutzzone des Verkehrsweges gestatten. *
+Interessen noch bedeutende Interessen des Nachbarn verletzt werden, kann
+die zuständige Behörde Ausnahmen von den vorgenannten Bestimmungen
+bezüglich der Errichtung von Gebäuden und Anlagen in der Schutzzone des
+Verkehrsweges gestatten. *
 1
 
 Die Ausnahmebewilligungen können unter Bedingungen und Auflagen erteilt und als öffentlich rechtliche Eigentumsbeschränkungen im Grundbuch
 angemerkt werden.
 2
 
-Für Gebäude und ähnliche Werke kann die Bewilligung widerrufen werden, wenn dies in der Baubewilligung vorbehalten wurde.
+Für Gebäude und ähnliche Werke kann die Bewilligung widerrufen werden,
+wenn dies in der Baubewilligung vorbehalten wurde.
 3
 
 Für leichte Bauten und Anlagen sind Ausnahmebewilligungen ohne weiteres widerruflich. *
@@ -3277,9 +3262,6 @@ ihre Benützung der Verkehr auf dem öffentlichen Verkehrsweg weder gefährdet n
 nötig mit einem Belag versehen sein. *
 1
 
-61
-
-725.1
 In der Regel dürfen Garageausfahrten auf öffentliche Verkehrswege ein
 Gefälle von höchstens 15 Prozent aufweisen. Ihr Anschluss an den
 Strassenrand muss auf mindestens 3 Meter und jener an den Gehsteigrand
@@ -3288,10 +3270,13 @@ der Regel nach beiden Seiten bis auf eine Entfernung von 3 Metern von der
 Fahrbahn unter einem Winkel von 45 Grad freizuhalten. *
 2
 
-An Verkehrswegen mit allgemeinem Durchgangsverkehr kann die Aufsichtsbehörde zur Gewährleistung eines sicheren und flüssigen Verkehrs
-alle erforderlichen Massnahmen hinsichtlich Ort, Art und Ausbau der Zufahrt anordnen. *
+An Verkehrswegen mit allgemeinem Durchgangsverkehr kann die Aufsichtsbehörde zur Gewährleistung eines sicheren und flüssigen Verkehrs alle erforderlichen Massnahmen hinsichtlich Ort, Art und Ausbau der Zufahrt
+anordnen. *
 3
 
+61
+
+725.1
 Die Kosten für die Erstellung neuer Zufahrten, jener inbegriffen, die durch
 Neuanpassung an die ausgebaute Strasse, Tieferlegung oder Verstärkung
 des Gehsteigs oder der Bankette verursacht werden, gehen zu Lasten der
@@ -3304,10 +3289,11 @@ Art. 215
 Obligatorische Abstellplätze
 a) Neue Bauten
 
-Bei Neuerstellung, Zweckänderung oder Erweiterung einer baulichen Anlage, deren Benützung einen namhaften Motorfahrzeugverkehr zur Folge
-hat, muss der Bauherr, sofern es die Verhältnisse erfordern, auf privatem
-Grund, nötigenfalls ausserhalb der Bauverbotszone, die erforderlichen Abstellplätze und Zufahrten für Motorfahrzeuge der Benützer und Besucher
-der Anlage schaffen.
+Bei Neuerstellung, Zweckänderung oder Erweiterung einer baulichen Anlage, deren Benützung einen namhaften Motorfahrzeugverkehr zur Folge hat,
+muss der Bauherr, sofern es die Verhältnisse erfordern, auf privatem Grund,
+nötigenfalls ausserhalb der Bauverbotszone, die erforderlichen Abstellplätze
+und Zufahrten für Motorfahrzeuge der Benützer und Besucher der Anlage
+schaffen.
 1
 
 Diese Plätze und Zufahrten sollen so bemessen sein, dass der voraussichtliche Zubringerdienst den Verkehr auf dem öffentlichen Verkehrsweg
@@ -3318,29 +3304,29 @@ Art. 216
 
 b) Bestehende Bauten - Anlagen
 
-Der Eigentümer eines bestehenden Gebäudes oder einer bestehenden
-Anlage kann entsprechend den örtlichen Verhältnissen und den erwachsenden Kosten zur Schaffung der nötigen Abstellplätze und Zufahrten für
+Der Eigentümer eines bestehenden Gebäudes oder einer bestehenden Anlage kann entsprechend den örtlichen Verhältnissen und den erwachsenden
+Kosten zur Schaffung der nötigen Abstellplätze und Zufahrten für
 Motorfahrzeuge der Benützer und Besucher der Anlage verpflichtet werden.
 1
 
-62
-
-725.1
 Art. 217
 
 c) Ausnahmen
 
 Ausnahmen können aus triftigen Gründen bewilligt werden, namentlich
 wenn die Erstellung eines den gesetzlichen Vorschriften entsprechenden
-Abstellplatzes oder einer Zufahrt materiell unmöglich ist oder für den Eigentümer übermässige Kosten zur Folge hätte, ohne dass man billigerweise
-von ihm verlangen könnte, sein Grundstück entgegen seinem Wunsch zu
+Abstellplatzes oder einer Zufahrt materiell unmöglich ist oder für den Eigentümer übermässige Kosten zur Folge hätte, ohne dass man billigerweise von
+ihm verlangen könnte, sein Grundstück entgegen seinem Wunsch zu
 Zwecken zu benützen, die einen weniger bedeutenden Abstellplatz benötigen würden.
 1
 
 2
 
+62
+
 Die Artikel 220 und 221 bleiben vorbehalten.
 
+725.1
 Art. 218
 
 Ausmasse - Lage - Ausbau
@@ -3353,15 +3339,15 @@ Art. 219
 Hilfslösungen
 a) Abstellplätze auf fremdem Grundstück
 
-Der Eigentümer kann seiner Pflicht, Abstell- und Wendeplätze auf Privatboden zu erstellen auch genügen, indem er sie auf fremden Grundstücken
-errichten lässt oder sich an der Schaffung gemeinsamer Abstellflächen beteiligt, dies jedoch unter der Bedingung, dass sie nicht zu weit von seinem
+Der Eigentümer kann seiner Pflicht, Abstell- und Wendeplätze auf Privatboden zu erstellen auch genügen, indem er sie auf fremden Grundstücken errichten lässt oder sich an der Schaffung gemeinsamer Abstellflächen beteiligt, dies jedoch unter der Bedingung, dass sie nicht zu weit von seinem
 Grundstück entfernt sind und die Berechtigten sie zu jeder Zeit benützen
 können.
 1
 
 Das Recht, auf einem fremden Grundstück einen Abstellplatz zu errichten,
-ist im Grundbuch als Dienstbarkeit zugunsten der Bauparzelle und zu Lasten der Nachbarsparzelle eintragen zu lassen, wobei die Dienstbarkeit
-ebenfalls zugunsten der Standortgemeinde einzutragen ist. *
+ist im Grundbuch als Dienstbarkeit zugunsten der Bauparzelle und zu Lasten
+der Nachbarsparzelle eintragen zu lassen, wobei die Dienstbarkeit ebenfalls
+zugunsten der Standortgemeinde einzutragen ist. *
 2
 
 Art. 220
@@ -3377,9 +3363,6 @@ Diese Verpflichtung wird in Form einer öffentlich-rechtlichen Grundlast ins
 Grundbuch eingetragen.
 2
 
-63
-
-725.1
 Wird innert zehn Jahren seit dem Beitragsaufruf dieser Abstellplatz nicht
 erstellt, so ist dem Beitragspflichtigen der hierfür bezahlte Betrag inkl. Zins
 zurückzuerstatten. *
@@ -3395,6 +3378,9 @@ Artikel 220 verpflichtet sind, können nach Massgabe des ihnen daraus erwachsend
 oder öffentlicher Garagen in ihrem Quartier aufgerufen werden.
 1
 
+63
+
+725.1
 Die Artikel 70 und folgende und insbesondere Artikel 76 Absatz 2 Buchstabe b sind anwendbar.
 2
 
@@ -3415,7 +3401,8 @@ c)
 d)
 e)
 
-nach den durchschnittlichen Kosten privater Plätze im entsprechenden Gebiet;
+nach den durchschnittlichen Kosten privater Plätze im entsprechenden
+Gebiet;
 danach, ob die privaten Plätze offen oder gedeckt angelegt werden
 könnten oder müssten;
 nach den Wertverlusten, die für das pflichtige Grundstück ohne angemessene Abstellmöglichkeiten entstehen;
@@ -3434,11 +3421,8 @@ eingerichteten Abstell- und Wendeplätze müssen, solange ein Bedarf besteht, ih
 
 2
 
-64
-
 …*
 
-725.1
 Art. 223
 
 Zusätzliche Vorschriften für Garagen
@@ -3450,11 +3434,13 @@ Im Rahmen der kantonalen Bestimmungen können die Gemeinden ihre
 eigenen Reglemente aufstellen.
 2
 
-Ausserdem können die Gemeinden die Eigentümer neuer oder umgebauter Gebäude auf dem Reglementsweg verpflichten, eine der Bedeutung
-und Eigenart der Bauanlage entsprechende Anzahl Garagen einzurichten in
-dem Umfang, als sich die zugehörige Parkfläche auf privatem Boden als
-ungenügend erweist. In diesem Falle sind die Artikel 217, 219, 220, 221,
-222 und der Absatz 1 des vorliegenden Artikels sinngemäss anzuwenden.
+64
+
+725.1
+Ausserdem können die Gemeinden die Eigentümer neuer oder umgebauter Gebäude auf dem Reglementsweg verpflichten, eine der Bedeutung und
+Eigenart der Bauanlage entsprechende Anzahl Garagen einzurichten in dem
+Umfang, als sich die zugehörige Parkfläche auf privatem Boden als ungenügend erweist. In diesem Falle sind die Artikel 217, 219, 220, 221, 222 und
+der Absatz 1 des vorliegenden Artikels sinngemäss anzuwenden.
 3
 
 Art. 224
@@ -3470,16 +3456,14 @@ für Motorfahrzeuge sind sinngemäss anwendbar.
 
 3.3 Landerwerb und Entschädigung
 Art. 225 * Eigentumswettbewerb
-Das für den Bau und den Unterhalt der öffentlichen Verkehrswege erforderliche Grundeigentum und die übrigen Rechte werden, sofern ein freihändiger Erwerb nicht möglich ist, im Enteignungsverfahren oder im Landumlegungsverfahren nach Massgabe von Artikel 58 erworben.
+Das für den Bau und den Unterhalt der öffentlichen Verkehrswege erforderliche Grundeigentum und die übrigen Rechte werden, sofern ein freihändiger
+Erwerb nicht möglich ist, im Enteignungsverfahren oder im Landumlegungsverfahren nach Massgabe von Artikel 58 erworben.
 1
 
 Art. 226 * …
 Art. 227 * …
 Art. 227a * …
 
-65
-
-725.1
 4 Zuständige Behörden - Widerhandlungen
 4.1 Zuständige Behörde
 Art. 228
@@ -3490,6 +3474,9 @@ Die öffentlichen Verkehrswege sind unter Vorbehalt der Zuständigkeit des
 Bundes der Oberaufsicht des Staatsrates unterstellt. *
 1
 
+65
+
+725.1
 2
 
 Diese Oberaufsicht wird durch das zuständige Departement ausgeübt. *
@@ -3502,14 +3489,14 @@ Das zuständige Departement übt Aufsicht aus über die öffentlichen kantonalen
 1
 
 Der Gemeinderat ist Aufsichtsbehörde für die öffentlichen kommunalen
-Verkehrswege und die dem Gemeingebrauch dienenden Privatstrassen
-und -wege von lokalem Interesse. *
+Verkehrswege und die dem Gemeingebrauch dienenden Privatstrassen und
+-wege von lokalem Interesse. *
 2
 
 Art. 230 * Aufgaben der Behörden
 Die für den Neubau, den Ausbau, die Korrektion, den Unterhalt und die
-Aufsicht der öffentlichen Verkehrswege zuständigen Behörden sorgen dafür, dass dieselben so gebaut, unterhalten und benützt werden, dass dem
-Verkehrsweg und dem Verkehr keine Gefahren erwachsen.
+Aufsicht der öffentlichen Verkehrswege zuständigen Behörden sorgen dafür,
+dass dieselben so gebaut, unterhalten und benützt werden, dass dem Verkehrsweg und dem Verkehr keine Gefahren erwachsen.
 1
 
 Der Artikel 141 gilt für die Erteilung der im vorliegenden Gesetz vorgesehenen Bewilligungen und Konzessionen.
@@ -3523,9 +3510,6 @@ Die seitens der Gemeinden im Widerspruch zum vorliegenden Gesetz erteilten Bewil
 Departementes sowie auf Beschwerde jedes Betroffenen aufgehoben werden.
 4
 
-66
-
-725.1
 Art. 230a * Verfahrenskoordination
 Wenn ein Projekt mehrere Bewilligungen von unterschiedlichen Behörden
 erfordert, werden die einzelnen Entscheide zu einem Gesamtentscheid zusammengefasst, der von der für das massgebliche Verfahren zuständigen
@@ -3540,6 +3524,9 @@ Die Entscheide werden separat, jedoch gleichzeitig eröffnet, wenn diese
 Kompetenzattraktion nicht realisierbar ist, namentlich wenn das massgebliche Verfahren auf Gemeindeebene entschieden wird.
 3
 
+66
+
+725.1
 Art. 231
 
 Strassenbaupolizei
@@ -3559,20 +3546,18 @@ Die Anzeige und die Ahndung von Übertretungen und Vergehen obliegt
 den in der vorgenannten Gesetzgebung bezeichneten Organen.
 2
 
-Das Aufstellen und der Unterhalt der Strassensignale längs der kantonalen Verkehrswege ist Sache des zuständigen Departementes. Für die Signalisation der kommunalen Verkehrswege haben die Gemeinden zu sorgen. Diese sind verpflichtet, sie gemäss den gesetzlichen Vorschriften und
-den Weisungen des Baudepartementes instand zu halten.
+Das Aufstellen und der Unterhalt der Strassensignale längs der kantonalen
+Verkehrswege ist Sache des zuständigen Departementes. Für die Signalisation der kommunalen Verkehrswege haben die Gemeinden zu sorgen. Diese
+sind verpflichtet, sie gemäss den gesetzlichen Vorschriften und den Weisungen des Baudepartementes instand zu halten.
 3
 
-Die Aufstellung von Signaltafeln an Einmündungen der für Motorfahrzeugverkehr nicht geöffneten öffentlichen Verkehrswege hat nach den Weisungen des vorgenannten Departementes zu erfolgen. Die betroffenen
-Gemeinden sind zuvor anzuhören.
+Die Aufstellung von Signaltafeln an Einmündungen der für Motorfahrzeugverkehr nicht geöffneten öffentlichen Verkehrswege hat nach den Weisungen des vorgenannten Departementes zu erfolgen. Die betroffenen Gemeinden sind zuvor anzuhören.
 4
 
-Das Aufstellen und der Unterhalt dieser Tafeln obliegt den Organen, denen der Unterhalt dieser Verkehrswege anvertraut ist. Kommt keine Einigung zustande, so entscheidet das zuständige Departement.
+Das Aufstellen und der Unterhalt dieser Tafeln obliegt den Organen, denen
+der Unterhalt dieser Verkehrswege anvertraut ist. Kommt keine Einigung zustande, so entscheidet das zuständige Departement.
 5
 
-67
-
-725.1
 Art. 233
 
 Beschwerden
@@ -3586,6 +3571,9 @@ oder des zuständigen Departementes an den Staatsrat rekurrieren. *
 
 …*
 
+67
+
+725.1
 4.2 Widerhandlungen
 Art. 234
 
@@ -3627,9 +3615,6 @@ Strafbestimmungen auf die Personen Anwendung, die für sie gehandelt haben oder 
 Kommanditgesellschaft sind jedoch für Bussen, Gebühren und Kosten solidarisch haftbar; im Strafverfahren stehen ihnen die Rechte einer Partei zu.
 3
 
-68
-
-725.1
 Der Fehlbare ist von der Behörde gleichzeitig zur Wiederherstellung des
 gesetzlichen Zustandes zu verurteilen.
 4
@@ -3639,9 +3624,12 @@ gesetzlichen Zustandes zu verurteilen.
 Die Bestimmungen des Strafgesetzes bleiben vorbehalten.
 
 Der Staat und die beteiligten Gemeinden haben im Strafverfahren die
-Rechte einer Partei und können sich im Haupt- und im Rechtsmittelverfah ren durch ihre Organe vertreten lassen.
+Rechte einer Partei und können sich im Haupt- und im Rechtsmittelverfahren durch ihre Organe vertreten lassen.
 6
 
+68
+
+725.1
 Art. 236
 
 Ahndungsorgane
@@ -3670,8 +3658,8 @@ Art. 239
 
 Schäden
 
-Die Schäden werden, wenn nötig nach Durchführung einer Expertise
-durch die für die Beurteilung der Übertretung zuständige Behörde festgestellt.
+Die Schäden werden, wenn nötig nach Durchführung einer Expertise durch
+die für die Beurteilung der Übertretung zuständige Behörde festgestellt.
 1
 
 2
@@ -3682,28 +3670,27 @@ Art. 240 * Verfahren
 Die Anzeigen werden im Doppel der zuständigen Aufsichtsbehörde überwiesen.
 1
 
-69
-
-725.1
 Sie führt die Untersuchung durch, verhört die von ihr zuvor vereidigten
-Zeugen und setzt, wenn nötig nach Anordnung einer Expertise, die Höhe
-der Schäden fest. Die Zeugen werden nach Massgabe des Gesetzes
-betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder
-Verwaltungsbehörden (GTar) entschädigt. *
+Zeugen und setzt, wenn nötig nach Anordnung einer Expertise, die Höhe der
+Schäden fest. Die Zeugen werden nach Massgabe des Gesetzes betreffend
+den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden (GTar) entschädigt. *
 2
 
 3
 
 Der Entscheid wird den Betroffenen mit eingeschriebenem Brief eröffnet.
 
-Die Kosten der durch den Staatsrat, den Gemeinderat oder das zuständige Departement gefällten Entscheide werden gemäss dem vorgenannten
-Dekret festgesetzt.
+Die Kosten der durch den Staatsrat, den Gemeinderat oder das zuständige
+Departement gefällten Entscheide werden gemäss dem vorgenannten Dekret festgesetzt.
 4
 
 5
 
 …
 
+69
+
+725.1
 Art. 241 * …
 Art. 242 * …
 Art. 243 * …
@@ -3727,35 +3714,35 @@ stehen, werden aufgehoben, namentlich:
 a)
 b)
 
-70
+c)
 
 Artikel 5 des Gesetzes betreffend Expropriation zum Zwecke öffentlichen Nutzens vom 1. Dezember 188 wird geändert;
 Artikel 29 des Gesetzes über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle vom 24. Juni 1980 wird abgeändert;
-
-725.1
-c)
-
 Artikel 53 Absatz 2 Buchstabe c des vorgenannten Gesetzes wird aufgehoben.
 
 Art. 246
 
 Vollziehende Behörde
 
-Der Staatsrat ist mit dem Vollzug des vorliegenden Gesetzes beauftragt.
-Er erlässt zu diesem Zweck die notwendigen Verordnungen und Reglemente.
+Der Staatsrat ist mit dem Vollzug des vorliegenden Gesetzes beauftragt. Er
+erlässt zu diesem Zweck die notwendigen Verordnungen und Reglemente.
 1
 
 Er kann namentlich die technischen Vorschriften in diesem Gesetz abändern oder anpassen. *
 2
 
+70
+
+725.1
 Art. 247 * Übergangsbestimmungen
 Die beim Inkrafttreten der Gesetzesrevision vom 2. Oktober 1991 bereits
-geplanten Verkehrswege können nach bisherigem Recht ausgeführt werden, wenn dafür ein rechtskräftiger Strassenplan besteht.
+geplanten Verkehrswege können nach bisherigem Recht ausgeführt werden,
+wenn dafür ein rechtskräftiger Strassenplan besteht.
 1
 
-Enteignungsverfahren, die vor dem Inkrafttreten der Gesetzesrevision
-vom 2. Oktober 1991 hängig gewesen sind, werden nach bisherigem Recht
-zu Ende geführt.
+Enteignungsverfahren, die vor dem Inkrafttreten der Gesetzesrevision vom
+2. Oktober 1991 hängig gewesen sind, werden nach bisherigem Recht zu
+Ende geführt.
 2
 
 Enteignungsrechte, welche mehr als fünf Jahre vor Inkrafttreten der Gesetzesrevision vom 2. Oktober 1991 verliehen wurden und für welche das
@@ -3771,8 +3758,9 @@ Beschlüsse, welche vor dem 1. Januar 1993 erlassen und mit den Arbeiten
 noch nicht begonnen wurde. *
 4
 
-Auf Entschädigungsforderungen, die sich aus materieller Enteignung ergeben, findet die Gesetzesrevision Anwendung, auch wenn der Eintritt der
-die Enteignung begründenden Eigentumsbeschränkung vor ihrem Inkrafttreten erfolgt.
+Auf Entschädigungsforderungen, die sich aus materieller Enteignung ergeben, findet die Gesetzesrevision Anwendung, auch wenn der Eintritt der die
+Enteignung begründenden Eigentumsbeschränkung vor ihrem Inkrafttreten
+erfolgt.
 5
 
 71
@@ -3780,3722 +3768,2783 @@ die Enteignung begründenden Eigentumsbeschränkung vor ihrem Inkrafttreten erfo
 725.1
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-03.09.1965
-
-Inkrafttreten
-31.12.1965
-
-Element
+Beschluss Inkrafttreten Element
+03.09.1965 31.12.1965
 Erlass
 
 Änderung
 Erstfassung
 
-15.11.1988
-
-01.01.1989
+15.11.1988 01.01.1989
 
 Art. 72
 
 aufgehoben
 
-15.11.1988
-
-01.01.1989
+15.11.1988 01.01.1989
 
 Art. 73
 
 aufgehoben
 
-15.11.1988
-
-01.01.1989
+15.11.1988 01.01.1989
 
 Art. 74
 
 aufgehoben
 
-15.11.1988
-
-01.01.1989
+15.11.1988 01.01.1989
 
 Art. 75
 
 aufgehoben
 
-15.11.1988
-
-01.01.1989
+15.11.1988 01.01.1989
 
 Art. 77
 
 aufgehoben
 
-15.11.1988
-
-01.01.1989
+15.11.1988 01.01.1989
 
 Art. 78
 
 aufgehoben
 
-15.11.1988
-
-01.01.1989
+15.11.1988 01.01.1989
 
 Art. 79
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 1
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 2
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 2a
 
 eingefügt
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 3 Abs. 1, b)
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 3 Abs. 1, d)
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 3 Abs. 1, e)
 
 eingefügt
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 3 Abs. 1, f)
 
 eingefügt
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 4 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 5 Abs. 2, c)
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 5 Abs. 2, d)
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 6
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 7 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 8 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1991
+02.10.1991 01.01.1991
 
 Art. 9 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 9a
 
 eingefügt
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 9b
 
 eingefügt
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 10
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
-
-Art. 11 Abs. 1
-
-geändert
-
 72
 
 Quelle Publikation
-RO/AGS 1965, f 219,
-233 | d 216, 231
-RO/AGS 1988 f 94, 204
-| d 96, 214
-RO/AGS 1988 f 94, 204
-| d 96, 214
-RO/AGS 1988 f 94, 204
-| d 96, 214
-RO/AGS 1988 f 94, 204
-| d 96, 214
-RO/AGS 1988 f 94, 204
-| d 96, 214
-RO/AGS 1988 f 94, 204
-| d 96, 214
-RO/AGS 1988 f 94, 204
-| d 96, 214
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
+RO/AGS 1965, f 219, 233 | d
+216, 231
+RO/AGS 1988 f 94, 204 | d 96,
+214
+RO/AGS 1988 f 94, 204 | d 96,
+214
+RO/AGS 1988 f 94, 204 | d 96,
+214
+RO/AGS 1988 f 94, 204 | d 96,
+214
+RO/AGS 1988 f 94, 204 | d 96,
+214
+RO/AGS 1988 f 94, 204 | d 96,
+214
+RO/AGS 1988 f 94, 204 | d 96,
+214
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
 
 725.1
-Beschluss
-02.10.1991
-
-Inkrafttreten
-01.01.1993
-
-Element
-Art. 12
+Beschluss Inkrafttreten Element
+02.10.1991 01.01.1993
+Art. 11 Abs. 1
 
 Änderung
+geändert
+
+02.10.1991 01.01.1993
+
+Art. 12
+
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 13
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 14
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 15 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 15 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 15 Abs. 3
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 15 Abs. 6
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 15 Abs. 7
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 15 Abs. 8
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 16 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 17
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 18
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 19
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 20
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 21
 
 Titel geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 21 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 21 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 22
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 23 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 23 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 24 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 24 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 25 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 25 Abs. 2
 
 eingefügt
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 26
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 27 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 28 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
-
-Art. 28 Abs. 3
-
-geändert
-
 Quelle Publikation
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
 
 73
 
 725.1
-Beschluss
-02.10.1991
-
-Inkrafttreten
-01.01.1993
-
-Element
-Art. 28a
+Beschluss Inkrafttreten Element
+02.10.1991 01.01.1993
+Art. 28 Abs. 3
 
 Änderung
+geändert
+
+02.10.1991 01.01.1993
+
+Art. 28a
+
 eingefügt
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 29 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 29 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 30
 
 Titel geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 30 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 30 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 32 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 33
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 34
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 35
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 36
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 37
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 38
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 39
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 40
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 41 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 42
 
 Titel geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 42 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 42 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 43
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 44 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 45 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 45 Abs. 2
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 46
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 47
 
 Titel geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 47 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 47 Abs. 2
-
-eingefügt
-
-02.10.1991
-
-01.01.1993
-
-Art. 47 Abs. 3
 
 eingefügt
 
 74
 
 Quelle Publikation
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
 
 725.1
-Beschluss
-02.10.1991
-
-Inkrafttreten
-01.01.1993
-
-Element
-Art. 48
+Beschluss Inkrafttreten Element
+02.10.1991 01.01.1993
+Art. 47 Abs. 3
 
 Änderung
+eingefügt
+
+02.10.1991 01.01.1993
+
+Art. 48
+
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 49
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 50
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 51
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 52
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 53
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 54
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 55
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 56
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 57
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 58
 
 Titel geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 58 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 58 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 58 Abs. 3
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 58 Abs. 3, b)
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 59
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 60
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 61
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 62 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 62 Abs. 4
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 63
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 64
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 66
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 67
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 68 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 69 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 69 Abs. 3
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
-
-Art. 69 Abs. 4
-
-geändert
-
 Quelle Publikation
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
 
 75
 
 725.1
-Beschluss
-02.10.1991
+Beschluss Inkrafttreten Element
+02.10.1991 01.01.1993
+Art. 69 Abs. 4
+02.10.1991 01.01.1993
 
-Inkrafttreten
-01.01.1993
-
-Element
 Art. 69 Abs. 5
 
-Änderung
-geändert
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 69 Abs. 6
 
-geändert
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Titel 2.1.8
 
-geändert
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 70 Abs. 1
 
-geändert
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 70 Abs. 2
 
-aufgehoben
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 71 Abs. 1
 
-geändert
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 71 Abs. 3
 
-geändert
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 72
 
-wieder in Kraft
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 76 Abs. 4
 
-geändert
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 76 Abs. 5
 
-geändert
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 80
 
-totalrevidiert
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 81 Abs. 1
 
-geändert
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 81 Abs. 4
 
-geändert
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 82
 
-aufgehoben
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 84 Abs. 1
 
-geändert
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 84 Abs. 2
 
-eingefügt
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 85 Abs. 1
 
-geändert
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 85 Abs. 2
 
-eingefügt
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 85 Abs. 3
 
-eingefügt
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 86 Abs. 1
 
-geändert
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 87
 
-totalrevidiert
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 88
 
-aufgehoben
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 89
 
-aufgehoben
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 90
 
-aufgehoben
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 91
 
-aufgehoben
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 92
 
-aufgehoben
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 93
 
-aufgehoben
-
-02.10.1991
-
-01.01.1993
-
-Art. 94
-
-aufgehoben
-
 76
 
+Änderung
+geändert
+
 Quelle Publikation
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+wieder in Kraft RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+totalrevidiert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+eingefügt
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+eingefügt
+RO/AGS 1992 f 41, 306 | d 43,
+320
+eingefügt
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+totalrevidiert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
 
 725.1
-Beschluss
-02.10.1991
-
-Inkrafttreten
-01.01.1993
-
-Element
-Art. 95
+Beschluss Inkrafttreten Element
+02.10.1991 01.01.1993
+Art. 94
 
 Änderung
 aufgehoben
 
-02.10.1991
+02.10.1991 01.01.1993
 
-01.01.1993
+Art. 95
+
+aufgehoben
+
+02.10.1991 01.01.1993
 
 Art. 96
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 97
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 98 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 98 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 99
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 100 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 100 Abs. 3
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 101 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 101 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 102 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 102 Abs. 3
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 103 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 103 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 103 Abs. 3
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 104 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 106 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 107
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 109 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 109 Abs. 3
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 110 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 110 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 111
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 112
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 113
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 114
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 115 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
-
-Art. 116 Abs. 1
-
-geändert
-
 Quelle Publikation
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
 
 77
 
 725.1
-Beschluss
-02.10.1991
-
-Inkrafttreten
-01.01.1993
-
-Element
-Art. 116 Abs. 2
+Beschluss Inkrafttreten Element
+02.10.1991 01.01.1993
+Art. 116 Abs. 1
 
 Änderung
+geändert
+
+02.10.1991 01.01.1993
+
+Art. 116 Abs. 2
+
 eingefügt
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 117 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 117 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 117 Abs. 3
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 118 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 119 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 120 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 120 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 121 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 122
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 123 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 123 Abs. 2
 
 eingefügt
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 125 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 126
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 127
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 128 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 129
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 131
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 133 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 133 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 134 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 135 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 136
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 137
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 138
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 139
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 140
-
-totalrevidiert
-
-02.10.1991
-
-01.01.1993
-
-Art. 141
 
 totalrevidiert
 
 78
 
 Quelle Publikation
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
 
 725.1
-Beschluss
-02.10.1991
-
-Inkrafttreten
-01.01.1993
-
-Element
-Art. 142
+Beschluss Inkrafttreten Element
+02.10.1991 01.01.1993
+Art. 141
 
 Änderung
 totalrevidiert
 
-02.10.1991
+02.10.1991 01.01.1993
 
-01.01.1993
+Art. 142
+
+totalrevidiert
+
+02.10.1991 01.01.1993
 
 Art. 143
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 144
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 145
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 146
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 147
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 148
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 149
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 150 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 151 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 152 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 152 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 153 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 154 Abs. 3
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 155
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 156
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 157
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 158
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 159 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 160 Abs. 3
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 162 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 163 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 163 Abs. 3
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 164 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 164 Abs. 3
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 164 Abs. 6
 
 geändert
 
-02.10.1991
+02.10.1991 01.01.1993
 
-01.01.1993
-
-Art. 165 Abs. 2, a)
-
-geändert
-
-02.10.1991
-
-01.01.1993
-
-Art. 166
-
-totalrevidiert
+Art. 165 Abs. 2, a) geändert
 
 Quelle Publikation
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
 
 79
 
 725.1
-Beschluss
-02.10.1991
-
-Inkrafttreten
-01.01.1993
-
-Element
-Art. 167 Abs. 1
+Beschluss Inkrafttreten Element
+02.10.1991 01.01.1993
+Art. 166
 
 Änderung
+totalrevidiert
+
+02.10.1991 01.01.1993
+
+Art. 167 Abs. 1
+
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 168 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 169
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 171 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 171 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 172 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 173 Abs. 1
 
 geändert
 
-02.10.1991
+02.10.1991 01.01.1993
 
-01.01.1993
+Art. 174 Abs. 1, a) geändert
 
-Art. 174 Abs. 1, a)
+02.10.1991 01.01.1993
 
-geändert
+Art. 174 Abs. 1, b) geändert
 
-02.10.1991
-
-01.01.1993
-
-Art. 174 Abs. 1, b)
-
-geändert
-
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 175 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 176 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 176 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 176 Abs. 3
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 176 Abs. 4
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 176 Abs. 6
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 177 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 177 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 178 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 180 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 181 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 182 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 184 Abs. 3
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 186 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 186 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 188 Abs. 3
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 189 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 189 Abs. 3
 
 eingefügt
 
-02.10.1991
-
-01.01.1993
-
-Art. 191 Abs. 1
-
-geändert
-
 80
 
 Quelle Publikation
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
 
 725.1
-Beschluss
-02.10.1991
-
-Inkrafttreten
-01.01.1993
-
-Element
-Art. 192 Abs. 1
+Beschluss Inkrafttreten Element
+02.10.1991 01.01.1993
+Art. 191 Abs. 1
 
 Änderung
 geändert
 
-02.10.1991
+02.10.1991 01.01.1993
 
-01.01.1993
+Art. 192 Abs. 1
+
+geändert
+
+02.10.1991 01.01.1993
 
 Art. 192 Abs. 3
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 193 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 194 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 195 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 196 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 196 Abs. 3
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 197 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 198
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 199 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 200 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 200 Abs. 3
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 200 Abs. 6
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 201 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 202 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 203 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 205 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 206 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 207 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 207 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 208 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 209 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 210 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 210 Abs. 3
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 211 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 212 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 212 Abs. 4
 
 geändert
 
-02.10.1991
-
-01.01.1993
-
-Art. 213 Abs. 1
-
-geändert
-
 Quelle Publikation
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
 
 81
 
 725.1
-Beschluss
-02.10.1991
-
-Inkrafttreten
-01.01.1993
-
-Element
-Art. 214 Abs. 1
+Beschluss Inkrafttreten Element
+02.10.1991 01.01.1993
+Art. 213 Abs. 1
 
 Änderung
 geändert
 
-02.10.1991
+02.10.1991 01.01.1993
 
-01.01.1993
+Art. 214 Abs. 1
+
+geändert
+
+02.10.1991 01.01.1993
 
 Art. 214 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 214 Abs. 3
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 215 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 219 Abs. 2
 
 eingefügt
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 220 Abs. 3
 
 eingefügt
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 221a
 
 eingefügt
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 222 Abs. 2
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 224 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 225
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 226
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 227
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 227a
 
 eingefügt
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 228 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 228 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 229 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 229 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 230
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 231 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 232
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 233 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 233 Abs. 2
 
 aufgehoben
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 234 Abs. 4
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 235 Abs. 1
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 236 Abs. 2
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 236 Abs. 3
 
 geändert
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Art. 237
 
 totalrevidiert
 
-02.10.1991
-
-01.01.1993
-
-Art. 238
-
-aufgehoben
-
 82
 
 Quelle Publikation
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
 
 725.1
-Beschluss
-02.10.1991
-
-Inkrafttreten
-01.01.1993
-
-Element
-Art. 239 Abs. 2
+Beschluss Inkrafttreten Element
+02.10.1991 01.01.1993
+Art. 238
+02.10.1991 01.01.1993
+02.10.1991 01.01.1993
+02.10.1991 01.01.1993
+02.10.1991 01.01.1993
+02.10.1991 01.01.1993
+02.10.1991 01.01.1993
+02.10.1991 01.01.1993
+02.10.1991 01.01.1993
+02.10.1991 01.01.1993
+11.02.1998 01.01.1999
+11.02.1998 01.01.1999
+11.02.1998 01.01.1999
+11.02.1998 01.01.1999
+11.02.1998 01.01.1999
+11.02.1998 01.01.1999
+11.02.1998 01.01.1999
+11.02.1998 01.01.1999
+11.02.1998 01.01.1999
+11.02.1998 01.01.1999
+11.02.1998 01.01.1999
+11.02.1998 01.01.1999
+11.02.1998 01.01.1999
+11.02.1998 01.01.1999
+11.02.1998 01.01.1999
+28.09.1998 01.06.1999
+28.09.1998 01.06.1999
+06.12.2002 01.05.2006
+08.05.2008 01.01.2009
 
 Änderung
 aufgehoben
 
-02.10.1991
-
-01.01.1993
-
-Art. 240
-
-totalrevidiert
-
-02.10.1991
-
-01.01.1993
-
-Art. 241
-
-aufgehoben
-
-02.10.1991
-
-01.01.1993
-
-Art. 242
-
-aufgehoben
-
-02.10.1991
-
-01.01.1993
-
-Art. 243
-
-aufgehoben
-
-02.10.1991
-
-01.01.1993
-
-Art. 244 Abs. 1
-
-geändert
-
-02.10.1991
-
-01.01.1993
-
-Art. 245
-
-totalrevidiert
-
-02.10.1991
-
-01.01.1993
-
-Art. 246 Abs. 2
-
-eingefügt
-
-02.10.1991
-
-01.01.1993
-
-Art. 247
-
-totalrevidiert
-
-11.02.1998
-
-01.01.1999
-
-Art. 17
-
-totalrevidiert
-
-11.02.1998
-
-01.01.1999
-
-Art. 18 Abs. 2
-
-geändert
-
-11.02.1998
-
-01.01.1999
-
-Art. 87
-
-totalrevidiert
-
-11.02.1998
-
-01.01.1999
-
-Art. 88
-
-wieder in Kraft
-
-11.02.1998
-
-01.01.1999
-
-Art. 89
-
-wieder in Kraft
-
-11.02.1998
-
-01.01.1999
-
-Art. 106
-
-Titel geändert
-
-11.02.1998
-
-01.01.1999
-
-Art. 107
-
-totalrevidiert
-
-11.02.1998
-
-01.01.1999
-
-Art. 112 Abs. 2, a)
-
-geändert
-
-11.02.1998
-
-01.01.1999
-
-Art. 112 Abs. 2, c)
-
-geändert
-
-11.02.1998
-
-01.01.1999
-
-Art. 112 Abs. 3
-
-eingefügt
-
-11.02.1998
-
-01.01.1999
-
-Art. 114
-
-aufgehoben
-
-11.02.1998
-
-01.01.1999
-
-Art. 115 Abs. 1
-
-geändert
-
-11.02.1998
-
-01.01.1999
-
-Art. 131 Abs. 1
-
-geändert
-
-11.02.1998
-
-01.01.1999
-
-Art. 131 Abs. 4
-
-geändert
-
-11.02.1998
-
-01.01.1999
-
-Art. 247 Abs. 4
-
-geändert
-
-28.09.1998
-
-01.06.1999
-
-Art. 128 Abs. 1
-
-geändert
-
-28.09.1998
-
-01.06.1999
-
-Art. 136
-
-totalrevidiert
-
-06.12.2002
-08.05.2008
-
-01.05.2006
-01.01.2009
-
-Art. 9b Abs. 1
-Art. 52 Abs. 3
-
-geändert
-geändert
-
 Quelle Publikation
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1999 f 12, 349
-| d 12, 355
-RO/AGS 1999 f 12, 349
-| d 12, 355
+RO/AGS 1992 f 41, 306 | d 43,
+320
+Art. 239 Abs. 2
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+Art. 240
+totalrevidiert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+Art. 241
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+Art. 242
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+Art. 243
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+Art. 244 Abs. 1
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+Art. 245
+totalrevidiert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+Art. 246 Abs. 2
+eingefügt
+RO/AGS 1992 f 41, 306 | d 43,
+320
+Art. 247
+totalrevidiert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+Art. 17
+totalrevidiert
+RO/AGS 1998 f 17, 339 | d 17,
+367
+Art. 18 Abs. 2
+geändert
+RO/AGS 1998 f 17, 339 | d 17,
+367
+Art. 87
+totalrevidiert
+RO/AGS 1998 f 17, 339 | d 17,
+367
+Art. 88
+wieder in Kraft RO/AGS 1998 f 17, 339 | d 17,
+367
+Art. 89
+wieder in Kraft RO/AGS 1998 f 17, 339 | d 17,
+367
+Art. 106
+Titel geändert RO/AGS 1998 f 17, 339 | d 17,
+367
+Art. 107
+totalrevidiert
+RO/AGS 1998 f 17, 339 | d 17,
+367
+Art. 112 Abs. 2, a) geändert
+RO/AGS 1998 f 17, 339 | d 17,
+367
+Art. 112 Abs. 2, c) geändert
+RO/AGS 1998 f 17, 339 | d 17,
+367
+Art. 112 Abs. 3
+eingefügt
+RO/AGS 1998 f 17, 339 | d 17,
+367
+Art. 114
+aufgehoben
+RO/AGS 1998 f 17, 339 | d 17,
+367
+Art. 115 Abs. 1
+geändert
+RO/AGS 1998 f 17, 339 | d 17,
+367
+Art. 131 Abs. 1
+geändert
+RO/AGS 1998 f 17, 339 | d 17,
+367
+Art. 131 Abs. 4
+geändert
+RO/AGS 1998 f 17, 339 | d 17,
+367
+Art. 247 Abs. 4
+geändert
+RO/AGS 1998 f 17, 339 | d 17,
+367
+Art. 128 Abs. 1
+geändert
+RO/AGS 1999 f 12, 349 | d 12,
+355
+Art. 136
+totalrevidiert
+RO/AGS 1999 f 12, 349 | d 12,
+355
+Art. 9b Abs. 1
+geändert
 BO/Abl. 17/2006
-BO/Abl. 23/2008,
-42/2008
+Art. 52 Abs. 3
+geändert
+BO/Abl. 23/2008, 42/2008
 
 83
 
 725.1
 Beschluss
 08.05.2008
+08.05.2008
+08.05.2008
+08.05.2008
+08.05.2008
+08.05.2008
+08.05.2008
+08.05.2008
+08.05.2008
+11.02.2009
 
 Inkrafttreten
 01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2011
 
 Element
 Art. 52 Abs. 4
-
-Änderung
-aufgehoben
-
-08.05.2008
-
-01.01.2009
-
 Art. 53
-
-aufgehoben
-
-08.05.2008
-
-01.01.2009
-
 Art. 69 Abs. 2
-
-geändert
-
-08.05.2008
-
-01.01.2009
-
 Art. 69 Abs. 4
-
-geändert
-
-08.05.2008
-
-01.01.2009
-
 Art. 69 Abs. 6
-
-geändert
-
-08.05.2008
-
-01.01.2009
-
 Art. 133 Abs. 1
-
-geändert
-
-08.05.2008
-
-01.01.2009
-
 Art. 226
-
-aufgehoben
-
-08.05.2008
-
-01.01.2009
-
 Art. 227
-
-aufgehoben
-
-08.05.2008
-
-01.01.2009
-
 Art. 227a
-
-aufgehoben
-
-11.02.2009
-
-01.01.2011
-
 Art. 240 Abs. 2
-
-geändert
 
 12.11.2009
 16.06.2010
+16.06.2010
+16.06.2010
+16.06.2010
+16.06.2010
+16.06.2010
+16.06.2010
+16.06.2010
+18.11.2010
+14.09.2011
+14.09.2011
+14.09.2011
+14.09.2011
+15.09.2011
+15.09.2011
+15.09.2011
+15.12.2016
+15.12.2016
 
 01.01.2010
 01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+26.04.2011
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2018
+01.01.2018
 
 Art. 44 Abs. 1
 Art. 16
-
-geändert
-totalrevidiert
-
-16.06.2010
-
-01.01.2011
-
 Art. 17 Abs. 2
-
-geändert
-
-16.06.2010
-
-01.01.2011
-
 Art. 80
-
-totalrevidiert
-
-16.06.2010
-
-01.01.2011
-
 Art. 87 Abs. 1
-
-geändert
-
-16.06.2010
-
-01.01.2011
-
 Art. 111
-
-wieder in Kraft
-
-16.06.2010
-
-01.01.2011
-
 Art. 111a
-
-eingefügt
-
-16.06.2010
-
-01.01.2011
-
 Art. 112 Abs. 1
-
-geändert
-
-16.06.2010
-
-01.01.2011
-
 Art. 200 Abs. 2
-
-geändert
-
-18.11.2010
-
-26.04.2011
-
 Art. 230a
-
-eingefügt
-
-14.09.2011
-
-01.01.2012
-
 Art. 3 Abs. 1, g)
-
-eingefügt
-
-14.09.2011
-
-01.01.2012
-
 Art. 9b
-
-totalrevidiert
-
-14.09.2011
-
-01.01.2012
-
 Art. 87 Abs. 1
-
-geändert
-
-14.09.2011
-
-01.01.2012
-
 Art. 230a
-
-totalrevidiert
-
-15.09.2011
-
-01.01.2012
-
 Art. 89 Abs. 1
-
-geändert
-
-15.09.2011
-
-01.01.2012
-
 Art. 89 Abs. 2
-
-geändert
-
-15.09.2011
-
-01.01.2012
-
 Art. 112 Abs. 1
-
-geändert
+Art. 207 Abs. 1
+Art. 207 Abs. 4
 
 84
 
+Änderung
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+
 Quelle Publikation
-BO/Abl. 23/2008,
-42/2008
-BO/Abl. 23/2008,
-42/2008
-BO/Abl. 23/2008,
-42/2008
-BO/Abl. 23/2008,
-42/2008
-BO/Abl. 23/2008,
-42/2008
-BO/Abl. 23/2008,
-42/2008
-BO/Abl. 23/2008,
-42/2008
-BO/Abl. 23/2008,
-42/2008
-BO/Abl. 23/2008,
-42/2008
-BO/Abl. 13/2009,
-RO/AGS 2010 f 390 | d
-399
+BO/Abl. 23/2008, 42/2008
+BO/Abl. 23/2008, 42/2008
+BO/Abl. 23/2008, 42/2008
+BO/Abl. 23/2008, 42/2008
+BO/Abl. 23/2008, 42/2008
+BO/Abl. 23/2008, 42/2008
+BO/Abl. 23/2008, 42/2008
+BO/Abl. 23/2008, 42/2008
+BO/Abl. 23/2008, 42/2008
+BO/Abl. 13/2009, RO/AGS
+2010 f 390 | d 399
+geändert
 BO/Abl. 1/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 48/2010,
-17/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
+totalrevidiert
+BO/Abl. 28/2010, 51/2010
+geändert
+BO/Abl. 28/2010, 51/2010
+totalrevidiert
+BO/Abl. 28/2010, 51/2010
+geändert
+BO/Abl. 28/2010, 51/2010
+wieder in Kraft BO/Abl. 28/2010, 51/2010
+eingefügt
+BO/Abl. 28/2010, 51/2010
+geändert
+BO/Abl. 28/2010, 51/2010
+geändert
+BO/Abl. 28/2010, 51/2010
+eingefügt
+BO/Abl. 48/2010, 17/2011
+eingefügt
+BO/Abl. 38/2011, 52/2011
+totalrevidiert
+BO/Abl. 38/2011, 52/2011
+geändert
+BO/Abl. 38/2011, 52/2011
+totalrevidiert
+BO/Abl. 38/2011, 52/2011
+geändert
+BO/Abl. 38/2011, 52/2011
+geändert
+BO/Abl. 38/2011, 52/2011
+geändert
+BO/Abl. 38/2011, 52/2011
+geändert
+BO/Abl. 1/2017, 31/2017
+eingefügt
+BO/Abl. 1/2017, 31/2017
 
 725.1
 
@@ -7503,3716 +6552,2768 @@ BO/Abl. 38/2011,
 Element
 Erlass
 
-Beschluss
-03.09.1965
-
-Inkrafttreten
-31.12.1965
-
-Änderung
+Beschluss Inkrafttreten Änderung
+03.09.1965 31.12.1965
 Erstfassung
 
 Art. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 2a
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 eingefügt
 
 Art. 3 Abs. 1, b)
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 3 Abs. 1, d)
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 3 Abs. 1, e)
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 eingefügt
 
 Art. 3 Abs. 1, f)
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 eingefügt
 
 Art. 3 Abs. 1, g)
-
-14.09.2011
-
-01.01.2012
-
-eingefügt
-
 Art. 4 Abs. 1
 
-02.10.1991
+14.09.2011 01.01.2012
+02.10.1991 01.01.1993
 
-01.01.1993
-
+eingefügt
 geändert
 
 Art. 5 Abs. 2, c)
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 5 Abs. 2, d)
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 6
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 7 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 8 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 9 Abs. 1
 
-02.10.1991
-
-01.01.1991
+02.10.1991 01.01.1991
 
 geändert
 
 Art. 9a
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 eingefügt
 
 Art. 9b
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 eingefügt
 
 Art. 9b
-
-14.09.2011
-
-01.01.2012
-
-totalrevidiert
-
 Art. 9b Abs. 1
 Art. 10
 
-06.12.2002
-02.10.1991
+14.09.2011 01.01.2012
+06.12.2002 01.05.2006
+02.10.1991 01.01.1993
 
-01.05.2006
-01.01.1993
-
+totalrevidiert
 geändert
 aufgehoben
 
 Art. 11 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 12
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 13
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
 Art. 14
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 15 Abs. 1
 
-02.10.1991
+02.10.1991 01.01.1993
 
-01.01.1993
+geändert
+
+Art. 15 Abs. 2
+
+02.10.1991 01.01.1993
 
 geändert
 
 Quelle Publikation
-RO/AGS 1965, f 219,
-233 | d 216, 231
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-BO/Abl. 38/2011,
-52/2011
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-BO/Abl. 38/2011,
-52/2011
+RO/AGS 1965, f 219, 233 | d
+216, 231
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+BO/Abl. 38/2011, 52/2011
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+BO/Abl. 38/2011, 52/2011
 BO/Abl. 17/2006
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
 
 85
 
 725.1
 Element
-Art. 15 Abs. 2
-
-Beschluss
-02.10.1991
-
-Inkrafttreten
-01.01.1993
-
-Änderung
-geändert
-
 Art. 15 Abs. 3
 
-02.10.1991
-
-01.01.1993
-
+Beschluss Inkrafttreten Änderung
+02.10.1991 01.01.1993
 geändert
 
 Art. 15 Abs. 6
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 15 Abs. 7
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 15 Abs. 8
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 16
-
-16.06.2010
-
-01.01.2011
-
-totalrevidiert
-
 Art. 16 Abs. 1
 
-02.10.1991
+16.06.2010 01.01.2011
+02.10.1991 01.01.1993
 
-01.01.1993
-
+totalrevidiert
 geändert
 
 Art. 17
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 17
 
-11.02.1998
-
-01.01.1999
+11.02.1998 01.01.1999
 
 totalrevidiert
 
 Art. 17 Abs. 2
-
-16.06.2010
-
-01.01.2011
-
-geändert
-
 Art. 18
 
-02.10.1991
+16.06.2010 01.01.2011
+02.10.1991 01.01.1993
 
-01.01.1993
-
+geändert
 totalrevidiert
 
 Art. 18 Abs. 2
 
-11.02.1998
-
-01.01.1999
+11.02.1998 01.01.1999
 
 geändert
 
 Art. 19
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 20
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 21
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Titel geändert
 
 Art. 21 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 21 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 22
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 23 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 23 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 24 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 24 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 25 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 25 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 eingefügt
 
 Art. 26
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 27 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 28 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 28 Abs. 3
 
-02.10.1991
+02.10.1991 01.01.1993
 
-01.01.1993
+geändert
+
+Art. 28a
+
+02.10.1991 01.01.1993
+
+eingefügt
+
+Art. 29 Abs. 1
+
+02.10.1991 01.01.1993
 
 geändert
 
 86
 
 Quelle Publikation
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-BO/Abl. 28/2010,
-51/2010
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1998 f 17, 339
-| d 17, 367
-BO/Abl. 28/2010,
-51/2010
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+BO/Abl. 28/2010, 51/2010
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1998 f 17, 339 | d 17,
+367
+BO/Abl. 28/2010, 51/2010
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1998 f 17, 339 | d 17,
+367
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
 
 725.1
 Element
-Art. 28a
-
-Beschluss
-02.10.1991
-
-Inkrafttreten
-01.01.1993
-
-Änderung
-eingefügt
-
-Art. 29 Abs. 1
-
-02.10.1991
-
-01.01.1993
-
-geändert
-
 Art. 29 Abs. 2
 
-02.10.1991
-
-01.01.1993
-
+Beschluss Inkrafttreten Änderung
+02.10.1991 01.01.1993
 geändert
 
 Art. 30
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Titel geändert
 
 Art. 30 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 30 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 32 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 33
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 34
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 35
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 36
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 37
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
 Art. 38
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 39
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 40
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
 Art. 41 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 42
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Titel geändert
 
 Art. 42 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 42 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 43
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 44 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 44 Abs. 1
 Art. 45 Abs. 1
 
-12.11.2009
-02.10.1991
-
-01.01.2010
-01.01.1993
+12.11.2009 01.01.2010
+02.10.1991 01.01.1993
 
 geändert
 geändert
 
 Art. 45 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
 Art. 46
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 47
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Titel geändert
 
 Art. 47 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 47 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 eingefügt
 
+Art. 47 Abs. 3
+
+02.10.1991 01.01.1993
+
+eingefügt
+
+Art. 48
+
+02.10.1991 01.01.1993
+
+totalrevidiert
+
 Quelle Publikation
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
 BO/Abl. 1/2010
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
 
 87
 
 725.1
 Element
-Art. 47 Abs. 3
-
-Beschluss
-02.10.1991
-
-Inkrafttreten
-01.01.1993
-
-Änderung
-eingefügt
-
-Art. 48
-
-02.10.1991
-
-01.01.1993
-
-totalrevidiert
-
 Art. 49
 
-02.10.1991
-
-01.01.1993
-
+Beschluss Inkrafttreten Änderung
+02.10.1991 01.01.1993
 totalrevidiert
 
 Art. 50
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 51
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
 Art. 52
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 52 Abs. 3
-
-08.05.2008
-
-01.01.2009
-
-geändert
-
 Art. 52 Abs. 4
-
-08.05.2008
-
-01.01.2009
-
-aufgehoben
-
 Art. 53
 
-02.10.1991
+08.05.2008 01.01.2009
+08.05.2008 01.01.2009
+02.10.1991 01.01.1993
 
-01.01.1993
-
+geändert
+aufgehoben
 totalrevidiert
 
 Art. 53
-
-08.05.2008
-
-01.01.2009
-
-aufgehoben
-
 Art. 54
 
-02.10.1991
+08.05.2008 01.01.2009
+02.10.1991 01.01.1993
 
-01.01.1993
-
+aufgehoben
 totalrevidiert
 
 Art. 55
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 56
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
 Art. 57
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
 Art. 58
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 Titel geändert
 
 Art. 58 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 58 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 58 Abs. 3
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 58 Abs. 3, b)
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 59
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 60
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
 Art. 61
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
 Art. 62 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 62 Abs. 4
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 63
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 64
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 66
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 67
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
-88
-
-Quelle Publikation
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-BO/Abl. 23/2008,
-42/2008
-BO/Abl. 23/2008,
-42/2008
-RO/AGS 1992 f 41, 306
-| d 43, 320
-BO/Abl. 23/2008,
-42/2008
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-
-725.1
-Element
 Art. 68 Abs. 1
 
-Beschluss
-02.10.1991
+02.10.1991 01.01.1993
 
-Inkrafttreten
-01.01.1993
-
-Änderung
 geändert
 
 Art. 69 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 69 Abs. 2
-
-08.05.2008
-
-01.01.2009
-
-geändert
-
 Art. 69 Abs. 3
 
-02.10.1991
+08.05.2008 01.01.2009
+02.10.1991 01.01.1993
 
-01.01.1993
-
+geändert
 aufgehoben
 
+88
+
+Quelle Publikation
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+BO/Abl. 23/2008, 42/2008
+BO/Abl. 23/2008, 42/2008
+RO/AGS 1992 f 41, 306 | d 43,
+320
+BO/Abl. 23/2008, 42/2008
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+BO/Abl. 23/2008, 42/2008
+RO/AGS 1992 f 41, 306 | d 43,
+320
+
+725.1
+Element
 Art. 69 Abs. 4
 
-02.10.1991
-
-01.01.1993
-
-geändert
-
-Art. 69 Abs. 4
-
-08.05.2008
-
-01.01.2009
-
-geändert
-
-Art. 69 Abs. 5
-
-02.10.1991
-
-01.01.1993
-
-geändert
-
-Art. 69 Abs. 6
-
-02.10.1991
-
-01.01.1993
-
-geändert
-
-Art. 69 Abs. 6
-
-08.05.2008
-
-01.01.2009
-
-geändert
-
-Titel 2.1.8
-
-02.10.1991
-
-01.01.1993
-
-geändert
-
-Art. 70 Abs. 1
-
-02.10.1991
-
-01.01.1993
-
-geändert
-
-Art. 70 Abs. 2
-
-02.10.1991
-
-01.01.1993
-
-aufgehoben
-
-Art. 71 Abs. 1
-
-02.10.1991
-
-01.01.1993
-
-geändert
-
-Art. 71 Abs. 3
-
-02.10.1991
-
-01.01.1993
-
-geändert
-
-Art. 72
-
-15.11.1988
-
-01.01.1989
-
-aufgehoben
-
-Art. 72
-
-02.10.1991
-
-01.01.1993
-
-wieder in Kraft
-
-Art. 73
-
-15.11.1988
-
-01.01.1989
-
-aufgehoben
-
-Art. 74
-
-15.11.1988
-
-01.01.1989
-
-aufgehoben
-
-Art. 75
-
-15.11.1988
-
-01.01.1989
-
-aufgehoben
-
-Art. 76 Abs. 4
-
-02.10.1991
-
-01.01.1993
-
-geändert
-
-Art. 76 Abs. 5
-
-02.10.1991
-
-01.01.1993
-
-geändert
-
-Art. 77
-
-15.11.1988
-
-01.01.1989
-
-aufgehoben
-
-Art. 78
-
-15.11.1988
-
-01.01.1989
-
-aufgehoben
-
-Art. 79
-
-15.11.1988
-
-01.01.1989
-
-aufgehoben
-
-Art. 80
-
-02.10.1991
-
-01.01.1993
-
-totalrevidiert
-
-Art. 80
-
-16.06.2010
-
-01.01.2011
-
-totalrevidiert
-
-Art. 81 Abs. 1
-
-02.10.1991
-
-01.01.1993
-
-geändert
-
-Art. 81 Abs. 4
-
-02.10.1991
-
-01.01.1993
-
+Beschluss Inkrafttreten Änderung
+02.10.1991 01.01.1993
 geändert
 
 Quelle Publikation
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-BO/Abl. 23/2008,
-42/2008
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-BO/Abl. 23/2008,
-42/2008
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-BO/Abl. 23/2008,
-42/2008
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1988 f 94, 204
-| d 96, 214
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1988 f 94, 204
-| d 96, 214
-RO/AGS 1988 f 94, 204
-| d 96, 214
-RO/AGS 1988 f 94, 204
-| d 96, 214
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1988 f 94, 204
-| d 96, 214
-RO/AGS 1988 f 94, 204
-| d 96, 214
-RO/AGS 1988 f 94, 204
-| d 96, 214
-RO/AGS 1992 f 41, 306
-| d 43, 320
-BO/Abl. 28/2010,
-51/2010
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+BO/Abl. 23/2008, 42/2008
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+BO/Abl. 23/2008, 42/2008
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+aufgehoben
+RO/AGS 1988 f 94, 204 | d 96,
+214
+wieder in Kraft RO/AGS 1992 f 41, 306 | d 43,
+320
+aufgehoben
+RO/AGS 1988 f 94, 204 | d 96,
+214
+aufgehoben
+RO/AGS 1988 f 94, 204 | d 96,
+214
+aufgehoben
+RO/AGS 1988 f 94, 204 | d 96,
+214
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+aufgehoben
+RO/AGS 1988 f 94, 204 | d 96,
+214
+aufgehoben
+RO/AGS 1988 f 94, 204 | d 96,
+214
+aufgehoben
+RO/AGS 1988 f 94, 204 | d 96,
+214
+totalrevidiert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+totalrevidiert
+BO/Abl. 28/2010, 51/2010
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+eingefügt
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+eingefügt
+RO/AGS 1992 f 41, 306 | d 43,
+320
+
+Art. 69 Abs. 4
+Art. 69 Abs. 5
+
+08.05.2008 01.01.2009
+02.10.1991 01.01.1993
+
+Art. 69 Abs. 6
+
+02.10.1991 01.01.1993
+
+Art. 69 Abs. 6
+Titel 2.1.8
+
+08.05.2008 01.01.2009
+02.10.1991 01.01.1993
+
+Art. 70 Abs. 1
+
+02.10.1991 01.01.1993
+
+Art. 70 Abs. 2
+
+02.10.1991 01.01.1993
+
+Art. 71 Abs. 1
+
+02.10.1991 01.01.1993
+
+Art. 71 Abs. 3
+
+02.10.1991 01.01.1993
+
+Art. 72
+
+15.11.1988 01.01.1989
+
+Art. 72
+
+02.10.1991 01.01.1993
+
+Art. 73
+
+15.11.1988 01.01.1989
+
+Art. 74
+
+15.11.1988 01.01.1989
+
+Art. 75
+
+15.11.1988 01.01.1989
+
+Art. 76 Abs. 4
+
+02.10.1991 01.01.1993
+
+Art. 76 Abs. 5
+
+02.10.1991 01.01.1993
+
+Art. 77
+
+15.11.1988 01.01.1989
+
+Art. 78
+
+15.11.1988 01.01.1989
+
+Art. 79
+
+15.11.1988 01.01.1989
+
+Art. 80
+
+02.10.1991 01.01.1993
+
+Art. 80
+Art. 81 Abs. 1
+
+16.06.2010 01.01.2011
+02.10.1991 01.01.1993
+
+Art. 81 Abs. 4
+
+02.10.1991 01.01.1993
+
+Art. 82
+
+02.10.1991 01.01.1993
+
+Art. 84 Abs. 1
+
+02.10.1991 01.01.1993
+
+Art. 84 Abs. 2
+
+02.10.1991 01.01.1993
+
+Art. 85 Abs. 1
+
+02.10.1991 01.01.1993
+
+Art. 85 Abs. 2
+
+02.10.1991 01.01.1993
 
 89
 
 725.1
 Element
-Art. 82
-
-Beschluss
-02.10.1991
-
-Inkrafttreten
-01.01.1993
-
-Änderung
-aufgehoben
-
-Art. 84 Abs. 1
-
-02.10.1991
-
-01.01.1993
-
-geändert
-
-Art. 84 Abs. 2
-
-02.10.1991
-
-01.01.1993
-
-eingefügt
-
-Art. 85 Abs. 1
-
-02.10.1991
-
-01.01.1993
-
-geändert
-
-Art. 85 Abs. 2
-
-02.10.1991
-
-01.01.1993
-
-eingefügt
-
 Art. 85 Abs. 3
 
-02.10.1991
-
-01.01.1993
-
+Beschluss Inkrafttreten Änderung
+02.10.1991 01.01.1993
 eingefügt
 
 Art. 86 Abs. 1
 
-02.10.1991
-
-01.01.1993
-
-geändert
+02.10.1991 01.01.1993
 
 Art. 87
 
-02.10.1991
-
-01.01.1993
-
-totalrevidiert
+02.10.1991 01.01.1993
 
 Art. 87
 
-11.02.1998
-
-01.01.1999
-
-totalrevidiert
+11.02.1998 01.01.1999
 
 Art. 87 Abs. 1
-
-16.06.2010
-
-01.01.2011
-
-geändert
-
 Art. 87 Abs. 1
+Art. 88
 
-14.09.2011
-
-01.01.2012
-
-geändert
+16.06.2010 01.01.2011
+14.09.2011 01.01.2012
+02.10.1991 01.01.1993
 
 Art. 88
 
-02.10.1991
-
-01.01.1993
-
-aufgehoben
-
-Art. 88
-
-11.02.1998
-
-01.01.1999
-
-wieder in Kraft
+11.02.1998 01.01.1999
 
 Art. 89
 
-02.10.1991
-
-01.01.1993
-
-aufgehoben
+02.10.1991 01.01.1993
 
 Art. 89
 
-11.02.1998
-
-01.01.1999
-
-wieder in Kraft
+11.02.1998 01.01.1999
 
 Art. 89 Abs. 1
-
-15.09.2011
-
-01.01.2012
-
-geändert
-
 Art. 89 Abs. 2
-
-15.09.2011
-
-01.01.2012
-
-geändert
-
 Art. 90
 
-02.10.1991
-
-01.01.1993
-
-aufgehoben
+15.09.2011 01.01.2012
+15.09.2011 01.01.2012
+02.10.1991 01.01.1993
 
 Art. 91
 
-02.10.1991
-
-01.01.1993
-
-aufgehoben
+02.10.1991 01.01.1993
 
 Art. 92
 
-02.10.1991
-
-01.01.1993
-
-aufgehoben
+02.10.1991 01.01.1993
 
 Art. 93
 
-02.10.1991
-
-01.01.1993
-
-aufgehoben
+02.10.1991 01.01.1993
 
 Art. 94
 
-02.10.1991
-
-01.01.1993
-
-aufgehoben
+02.10.1991 01.01.1993
 
 Art. 95
 
-02.10.1991
-
-01.01.1993
-
-aufgehoben
+02.10.1991 01.01.1993
 
 Art. 96
 
-02.10.1991
-
-01.01.1993
-
-aufgehoben
+02.10.1991 01.01.1993
 
 Art. 97
 
-02.10.1991
-
-01.01.1993
-
-aufgehoben
+02.10.1991 01.01.1993
 
 Art. 98 Abs. 1
 
-02.10.1991
-
-01.01.1993
-
-geändert
+02.10.1991 01.01.1993
 
 Art. 98 Abs. 2
 
-02.10.1991
-
-01.01.1993
-
-geändert
+02.10.1991 01.01.1993
 
 Art. 99
 
-02.10.1991
+02.10.1991 01.01.1993
 
-01.01.1993
+Art. 100 Abs. 2
 
-totalrevidiert
+02.10.1991 01.01.1993
+
+Art. 100 Abs. 3
+
+02.10.1991 01.01.1993
+
+Art. 101 Abs. 1
+
+02.10.1991 01.01.1993
+
+Art. 101 Abs. 2
+
+02.10.1991 01.01.1993
+
+Art. 102 Abs. 1
+
+02.10.1991 01.01.1993
+
+Art. 102 Abs. 3
+
+02.10.1991 01.01.1993
+
+Art. 103 Abs. 1
+
+02.10.1991 01.01.1993
 
 90
 
 Quelle Publikation
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1998 f 17, 339
-| d 17, 367
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 38/2011,
-52/2011
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1998 f 17, 339
-| d 17, 367
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+totalrevidiert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+totalrevidiert
+RO/AGS 1998 f 17, 339 | d 17,
+367
+geändert
+BO/Abl. 28/2010, 51/2010
+geändert
+BO/Abl. 38/2011, 52/2011
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+wieder in Kraft RO/AGS 1998 f 17, 339 | d 17,
+367
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+wieder in Kraft RO/AGS 1998 f 17, 339 | d 17,
+367
+geändert
+BO/Abl. 38/2011, 52/2011
+geändert
+BO/Abl. 38/2011, 52/2011
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+totalrevidiert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
 
 725.1
 Element
-Art. 100 Abs. 2
-
-Beschluss
-02.10.1991
-
-Inkrafttreten
-01.01.1993
-
-Änderung
-geändert
-
-Art. 100 Abs. 3
-
-02.10.1991
-
-01.01.1993
-
-geändert
-
-Art. 101 Abs. 1
-
-02.10.1991
-
-01.01.1993
-
-geändert
-
-Art. 101 Abs. 2
-
-02.10.1991
-
-01.01.1993
-
-geändert
-
-Art. 102 Abs. 1
-
-02.10.1991
-
-01.01.1993
-
-geändert
-
-Art. 102 Abs. 3
-
-02.10.1991
-
-01.01.1993
-
-geändert
-
-Art. 103 Abs. 1
-
-02.10.1991
-
-01.01.1993
-
-geändert
-
 Art. 103 Abs. 2
 
-02.10.1991
-
-01.01.1993
-
+Beschluss Inkrafttreten Änderung
+02.10.1991 01.01.1993
 geändert
 
 Art. 103 Abs. 3
 
-02.10.1991
-
-01.01.1993
-
-geändert
+02.10.1991 01.01.1993
 
 Art. 104 Abs. 1
 
-02.10.1991
-
-01.01.1993
-
-geändert
+02.10.1991 01.01.1993
 
 Art. 106
 
-11.02.1998
-
-01.01.1999
-
-Titel geändert
+11.02.1998 01.01.1999
 
 Art. 106 Abs. 1
 
-02.10.1991
-
-01.01.1993
-
-geändert
+02.10.1991 01.01.1993
 
 Art. 107
 
-02.10.1991
-
-01.01.1993
-
-totalrevidiert
+02.10.1991 01.01.1993
 
 Art. 107
 
-11.02.1998
-
-01.01.1999
-
-totalrevidiert
+11.02.1998 01.01.1999
 
 Art. 109 Abs. 1
 
-02.10.1991
-
-01.01.1993
-
-geändert
+02.10.1991 01.01.1993
 
 Art. 109 Abs. 3
 
-02.10.1991
-
-01.01.1993
-
-geändert
+02.10.1991 01.01.1993
 
 Art. 110 Abs. 1
 
-02.10.1991
-
-01.01.1993
-
-geändert
+02.10.1991 01.01.1993
 
 Art. 110 Abs. 2
 
-02.10.1991
-
-01.01.1993
-
-geändert
+02.10.1991 01.01.1993
 
 Art. 111
 
-02.10.1991
-
-01.01.1993
-
-aufgehoben
+02.10.1991 01.01.1993
 
 Art. 111
-
-16.06.2010
-
-01.01.2011
-
-wieder in Kraft
-
 Art. 111a
-
-16.06.2010
-
-01.01.2011
-
-eingefügt
-
 Art. 112
 
-02.10.1991
-
-01.01.1993
-
-totalrevidiert
+16.06.2010 01.01.2011
+16.06.2010 01.01.2011
+02.10.1991 01.01.1993
 
 Art. 112 Abs. 1
-
-16.06.2010
-
-01.01.2011
-
-geändert
-
+16.06.2010 01.01.2011
 Art. 112 Abs. 1
-
-15.09.2011
-
-01.01.2012
-
-geändert
-
-Art. 112 Abs. 2, a)
-
-11.02.1998
-
-01.01.1999
-
-geändert
-
-Art. 112 Abs. 2, c)
-
-11.02.1998
-
-01.01.1999
-
-geändert
-
+15.09.2011 01.01.2012
+Art. 112 Abs. 2, a) 11.02.1998 01.01.1999
+Art. 112 Abs. 2, c) 11.02.1998 01.01.1999
 Art. 112 Abs. 3
 
-11.02.1998
-
-01.01.1999
-
-eingefügt
+11.02.1998 01.01.1999
 
 Art. 113
 
-02.10.1991
+02.10.1991 01.01.1993
 
-01.01.1993
+Art. 114
 
-aufgehoben
+02.10.1991 01.01.1993
+
+Art. 114
+
+11.02.1998 01.01.1999
+
+Art. 115 Abs. 1
+
+02.10.1991 01.01.1993
+
+Art. 115 Abs. 1
+
+11.02.1998 01.01.1999
+
+Art. 116 Abs. 1
+
+02.10.1991 01.01.1993
+
+Art. 116 Abs. 2
+
+02.10.1991 01.01.1993
+
+Art. 117 Abs. 1
+
+02.10.1991 01.01.1993
+
+Art. 117 Abs. 2
+
+02.10.1991 01.01.1993
+
+Art. 117 Abs. 3
+
+02.10.1991 01.01.1993
 
 Quelle Publikation
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-RO/AGS 1992 f 41, 306
-| d 43, 320
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 38/2011,
-52/2011
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1992 f 41, 306
-| d 43, 320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+Titel geändert RO/AGS 1998 f 17, 339 | d 17,
+367
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+totalrevidiert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+totalrevidiert
+RO/AGS 1998 f 17, 339 | d 17,
+367
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+wieder in Kraft BO/Abl. 28/2010, 51/2010
+eingefügt
+BO/Abl. 28/2010, 51/2010
+totalrevidiert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+BO/Abl. 28/2010, 51/2010
+geändert
+BO/Abl. 38/2011, 52/2011
+geändert
+RO/AGS 1998 f 17, 339 | d 17,
+367
+geändert
+RO/AGS 1998 f 17, 339 | d 17,
+367
+eingefügt
+RO/AGS 1998 f 17, 339 | d 17,
+367
+aufgehoben
+RO/AGS 1992 f 41, 306 | d 43,
+320
+totalrevidiert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+aufgehoben
+RO/AGS 1998 f 17, 339 | d 17,
+367
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1998 f 17, 339 | d 17,
+367
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+eingefügt
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
+geändert
+RO/AGS 1992 f 41, 306 | d 43,
+320
 
 91
 
 725.1
 Element
-Art. 114
-
-Beschluss
-02.10.1991
-
-Inkrafttreten
-01.01.1993
-
-Änderung
-totalrevidiert
-
-Art. 114
-
-11.02.1998
-
-01.01.1999
-
-aufgehoben
-
-Art. 115 Abs. 1
-
-02.10.1991
-
-01.01.1993
-
-geändert
-
-Art. 115 Abs. 1
-
-11.02.1998
-
-01.01.1999
-
-geändert
-
-Art. 116 Abs. 1
-
-02.10.1991
-
-01.01.1993
-
-geändert
-
-Art. 116 Abs. 2
-
-02.10.1991
-
-01.01.1993
-
-eingefügt
-
-Art. 117 Abs. 1
-
-02.10.1991
-
-01.01.1993
-
-geändert
-
-Art. 117 Abs. 2
-
-02.10.1991
-
-01.01.1993
-
-geändert
-
-Art. 117 Abs. 3
-
-02.10.1991
-
-01.01.1993
-
-geändert
-
 Art. 118 Abs. 1
 
-02.10.1991
-
-01.01.1993
-
+Beschluss Inkrafttreten Änderung
+02.10.1991 01.01.1993
 geändert
 
 Art. 119 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 120 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 120 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 121 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 122
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
 Art. 123 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 123 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 eingefügt
 
 Art. 125 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 126
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 127
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 128 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 128 Abs. 1
 
-28.09.1998
-
-01.06.1999
+28.09.1998 01.06.1999
 
 geändert
 
 Art. 129
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 131
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 131 Abs. 1
 
-11.02.1998
-
-01.01.1999
+11.02.1998 01.01.1999
 
 geändert
 
 Art. 131 Abs. 4
 
-11.02.1998
-
-01.01.1999
+11.02.1998 01.01.1999
 
 geändert
 
 Art. 133 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 133 Abs. 1
-
-08.05.2008
-
-01.01.2009
-
-geändert
-
-92
-
-Quelle Publikation
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1999 f 12, 349
-| d 12, 355
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1998 f 17, 339
-| d 17, 367
-RO/AGS 1992 f 41, 306
-| d 43, 320
-BO/Abl. 23/2008,
-42/2008
-
-725.1
-Element
 Art. 133 Abs. 2
 
-Beschluss
-02.10.1991
+08.05.2008 01.01.2009
+02.10.1991 01.01.1993
 
-Inkrafttreten
-01.01.1993
-
-Änderung
+geändert
 geändert
 
 Art. 134 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 135 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 136
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 136
 
-28.09.1998
-
-01.06.1999
+28.09.1998 01.06.1999
 
 totalrevidiert
 
 Art. 137
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 138
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 139
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 140
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
+92
+
+Quelle Publikation
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1999 f 12, 349 | d 12,
+355
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1998 f 17, 339 | d 17,
+367
+RO/AGS 1998 f 17, 339 | d 17,
+367
+RO/AGS 1992 f 41, 306 | d 43,
+320
+BO/Abl. 23/2008, 42/2008
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1999 f 12, 349 | d 12,
+355
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+
+725.1
+Element
 Art. 141
 
-02.10.1991
-
-01.01.1993
-
+Beschluss Inkrafttreten Änderung
+02.10.1991 01.01.1993
 totalrevidiert
 
 Art. 142
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 143
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 144
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
 Art. 145
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
 Art. 146
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
 Art. 147
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
 Art. 148
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
 Art. 149
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 150 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 151 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 152 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 152 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 153 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 154 Abs. 3
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 155
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
 Art. 156
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 157
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
 Art. 158
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
-Quelle Publikation
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1999 f 12, 349
-| d 12, 355
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-
-93
-
-725.1
-Element
 Art. 159 Abs. 1
 
-Beschluss
-02.10.1991
+02.10.1991 01.01.1993
 
-Inkrafttreten
-01.01.1993
-
-Änderung
 geändert
 
 Art. 160 Abs. 3
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 162 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 163 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 163 Abs. 3
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 164 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 164 Abs. 3
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 164 Abs. 6
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
-Art. 165 Abs. 2, a)
-
-02.10.1991
-
-01.01.1993
+Art. 165 Abs. 2, a) 02.10.1991 01.01.1993
 
 geändert
 
+Quelle Publikation
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+
+93
+
+725.1
+Element
 Art. 166
 
-02.10.1991
-
-01.01.1993
-
+Beschluss Inkrafttreten Änderung
+02.10.1991 01.01.1993
 totalrevidiert
 
 Art. 167 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 168 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 169
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 171 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 171 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 172 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 173 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
-Art. 174 Abs. 1, a)
-
-02.10.1991
-
-01.01.1993
+Art. 174 Abs. 1, a) 02.10.1991 01.01.1993
 
 geändert
 
-Art. 174 Abs. 1, b)
-
-02.10.1991
-
-01.01.1993
+Art. 174 Abs. 1, b) 02.10.1991 01.01.1993
 
 geändert
 
 Art. 175 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 176 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 176 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 176 Abs. 3
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 176 Abs. 4
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 176 Abs. 6
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 177 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 177 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 178 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
-94
-
-Quelle Publikation
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-
-725.1
-Element
 Art. 180 Abs. 1
 
-Beschluss
-02.10.1991
+02.10.1991 01.01.1993
 
-Inkrafttreten
-01.01.1993
-
-Änderung
 geändert
 
 Art. 181 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 182 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 184 Abs. 3
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 186 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 186 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 188 Abs. 3
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 189 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 189 Abs. 3
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 eingefügt
 
+94
+
+Quelle Publikation
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+
+725.1
+Element
 Art. 191 Abs. 1
 
-02.10.1991
-
-01.01.1993
-
+Beschluss Inkrafttreten Änderung
+02.10.1991 01.01.1993
 geändert
 
 Art. 192 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 192 Abs. 3
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 193 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 194 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 195 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 196 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 196 Abs. 3
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 197 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 198
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 199 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 200 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 200 Abs. 2
-
-16.06.2010
-
-01.01.2011
-
-geändert
-
 Art. 200 Abs. 3
 
-02.10.1991
+16.06.2010 01.01.2011
+02.10.1991 01.01.1993
 
-01.01.1993
-
+geändert
 geändert
 
 Art. 200 Abs. 6
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 201 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 202 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 203 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 205 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
-Quelle Publikation
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-BO/Abl. 28/2010,
-51/2010
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-
-95
-
-725.1
-Element
 Art. 206 Abs. 1
 
-Beschluss
-02.10.1991
+02.10.1991 01.01.1993
 
-Inkrafttreten
-01.01.1993
-
-Änderung
 geändert
 
 Art. 207 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
+Art. 207 Abs. 1
 Art. 207 Abs. 2
 
-02.10.1991
-
-01.01.1993
+15.12.2016 01.01.2018
+02.10.1991 01.01.1993
 
 geändert
+geändert
 
+Art. 207 Abs. 4
 Art. 208 Abs. 2
 
-02.10.1991
+15.12.2016 01.01.2018
+02.10.1991 01.01.1993
 
-01.01.1993
-
+eingefügt
 geändert
 
 Art. 209 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 210 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 210 Abs. 3
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 211 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
+Quelle Publikation
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+BO/Abl. 28/2010, 51/2010
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+BO/Abl. 1/2017, 31/2017
+RO/AGS 1992 f 41, 306 | d 43,
+320
+BO/Abl. 1/2017, 31/2017
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+
+95
+
+725.1
+Element
 Art. 212 Abs. 1
 
-02.10.1991
-
-01.01.1993
-
+Beschluss Inkrafttreten Änderung
+02.10.1991 01.01.1993
 geändert
 
 Art. 212 Abs. 4
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 213 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 214 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 214 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 214 Abs. 3
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 215 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 219 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 eingefügt
 
 Art. 220 Abs. 3
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 eingefügt
 
 Art. 221a
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 eingefügt
 
 Art. 222 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
 Art. 224 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 225
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 226
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 226
-
-08.05.2008
-
-01.01.2009
-
-aufgehoben
-
 Art. 227
 
-02.10.1991
+08.05.2008 01.01.2009
+02.10.1991 01.01.1993
 
-01.01.1993
-
+aufgehoben
 totalrevidiert
 
 Art. 227
-
-08.05.2008
-
-01.01.2009
-
-aufgehoben
-
 Art. 227a
 
-02.10.1991
+08.05.2008 01.01.2009
+02.10.1991 01.01.1993
 
-01.01.1993
-
+aufgehoben
 eingefügt
 
 Art. 227a
-
-08.05.2008
-
-01.01.2009
-
-aufgehoben
-
 Art. 228 Abs. 1
 
-02.10.1991
+08.05.2008 01.01.2009
+02.10.1991 01.01.1993
 
-01.01.1993
-
+aufgehoben
 geändert
 
-96
-
-Quelle Publikation
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-BO/Abl. 23/2008,
-42/2008
-RO/AGS 1992 f 41, 306
-| d 43, 320
-BO/Abl. 23/2008,
-42/2008
-RO/AGS 1992 f 41, 306
-| d 43, 320
-BO/Abl. 23/2008,
-42/2008
-RO/AGS 1992 f 41, 306
-| d 43, 320
-
-725.1
-Element
 Art. 228 Abs. 2
 
-Beschluss
-02.10.1991
+02.10.1991 01.01.1993
 
-Inkrafttreten
-01.01.1993
-
-Änderung
 geändert
 
 Art. 229 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 229 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 230
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 230a
-
-18.11.2010
-
-26.04.2011
-
-eingefügt
-
 Art. 230a
-
-14.09.2011
-
-01.01.2012
-
-totalrevidiert
-
 Art. 231 Abs. 1
 
-02.10.1991
+18.11.2010 26.04.2011
+14.09.2011 01.01.2012
+02.10.1991 01.01.1993
 
-01.01.1993
-
+eingefügt
+totalrevidiert
 geändert
 
 Art. 232
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 233 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 233 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
+96
+
+Quelle Publikation
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+BO/Abl. 23/2008, 42/2008
+RO/AGS 1992 f 41, 306 | d 43,
+320
+BO/Abl. 23/2008, 42/2008
+RO/AGS 1992 f 41, 306 | d 43,
+320
+BO/Abl. 23/2008, 42/2008
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+BO/Abl. 48/2010, 17/2011
+BO/Abl. 38/2011, 52/2011
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+
+725.1
+Element
 Art. 234 Abs. 4
 
-02.10.1991
-
-01.01.1993
-
+Beschluss Inkrafttreten Änderung
+02.10.1991 01.01.1993
 geändert
 
 Art. 235 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 236 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 236 Abs. 3
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 237
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 238
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
 Art. 239 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
 Art. 240
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 240 Abs. 2
 
-11.02.2009
-
-01.01.2011
+11.02.2009 01.01.2011
 
 geändert
 
 Art. 241
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
 Art. 242
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
 Art. 243
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 aufgehoben
 
 Art. 244 Abs. 1
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 geändert
 
 Art. 245
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 246 Abs. 2
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 eingefügt
 
 Art. 247
 
-02.10.1991
-
-01.01.1993
+02.10.1991 01.01.1993
 
 totalrevidiert
 
 Art. 247 Abs. 4
 
-11.02.1998
-
-01.01.1999
+11.02.1998 01.01.1999
 
 geändert
 
 Quelle Publikation
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-BO/Abl. 48/2010,
-17/2011
-BO/Abl. 38/2011,
-52/2011
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-BO/Abl. 13/2009,
-RO/AGS 2010 f 390 | d
-399
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1992 f 41, 306
-| d 43, 320
-RO/AGS 1998 f 17, 339
-| d 17, 367
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+BO/Abl. 13/2009, RO/AGS
+2010 f 390 | d 399
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1992 f 41, 306 | d 43,
+320
+RO/AGS 1998 f 17, 339 | d 17,
+367
 
 97
