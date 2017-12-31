@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "845.5"
 title: "Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/845.5/versions/833/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/845.5/versions/1745/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20465"
 format: "lexwork"
 ---
@@ -13,17 +13,17 @@ format: "lexwork"
 
 Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung
 
-Vom 29. August 1996 (Stand 1. Januar 2008)
+Vom 29. August 1996 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
 
-in Ausführung der Art. 85 b und 113 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 25. Juni 1982 (AVIG)[^1] und gestützt auf Art. 41 Bst. b der Kantonsverfassung[^2],
+in Ausführung der Art. 85 b und 113 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 25. Juni 1982 (AVIG)[^1] und gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^2], \*
 
 beschliesst:
 
 # 1. Organisation
 
-###### § 1 Zuständigkeiten[^3]
+###### § 1 Zuständigkeiten \*
 
 <sup>1</sup> Für den Vollzug des AVIG sind zuständig:
 
@@ -63,7 +63,7 @@ beschliesst:
 
 <sup>2</sup> Der Kanton wird im VAM durch die Volkswirtschaftsdirektion vertreten.
 
-<sup>3</sup> Statuten, Budget und Rechnung des VAM sind vom Regierungsrat zu genehmigen.[^4] \*
+<sup>3</sup> Statuten, Budget und Rechnung des VAM sind vom Regierungsrat zu genehmigen.[^3] \*
 
 ###### § 7 Leistungsauftrag an den VAM
 
@@ -215,7 +215,7 @@ beschliesst:
 
 ###### § 24 Übernahme der Aufwendungen
 
-<sup>1</sup> Soweit die aus dem Vollzug des AVIG und der Arbeitslosenhilfe anfallenden Kosten nicht durch den Bund oder andere Dritte übernommen werden, werden sie wie folgt getragen:
+<sup>1</sup> Soweit die aus dem Vollzug des AVIG und der Arbeitslosenhilfe anfallenden Kosten nicht durch den Bund oder andere Dritte übernommen werden, werden sie wie folgt getragen:[^4] \*
 
 - a) Der Kanton übernimmt die gesamten Aufwendungen der kantonalen Amtsstelle, der öffentlichen Arbeitsvermittlung, der Arbeitslosenkasse sowie des VAM;
 - b) die Gemeinden übernehmen nach Massgabe ihrer Einwohnerzahl (Stand: 31. Dezember des Vorjahres) die gesamten Aufwendungen für die Arbeitslosenhilfe.
@@ -269,12 +269,18 @@ GS 25, 405
 | 30.08.2007 | 01.01.2008 | § 2 Abs. 2 | aufgehoben | GS 29, 381 |
 | 30.08.2007 | 01.01.2008 | § 3 | aufgehoben | GS 29, 381 |
 | 30.08.2007 | 01.01.2008 | § 5 Abs. 1 | geändert | GS 29, 381 |
+| 28.11.2017 | 01.01.2018 | Ingress | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 1 | Titel geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 6 Abs. 3 | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 24 Abs. 1 | geändert | GS 2017/075 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.08.1996 | 01.01.1997 | Erstfassung | GS 25, 405 |
+| Ingress | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
+| § 1 | 28.11.2017 | 01.01.2018 | Titel geändert | GS 2017/075 |
 | § 1 Abs. 1, a) | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 2 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 2 Abs. 2 | 30.08.2007 | 01.01.2008 | aufgehoben | GS 29, 381 |
@@ -283,6 +289,7 @@ GS 25, 405
 | § 4 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 5 Abs. 1 | 30.08.2007 | 01.01.2008 | geändert | GS 29, 381 |
 | § 6 Abs. 3 | 23.11.1999 | 01.01.2000 | geändert | GS 26, 471 |
+| § 6 Abs. 3 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 7 Abs. 3 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 8 Abs. 2 | 23.11.1999 | 01.01.2000 | geändert | GS 26, 471 |
 | § 9 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
@@ -291,12 +298,13 @@ GS 25, 405
 | § 16 Abs. 1, c) | 26.06.2003 | 01.06.2002 | geändert | GS 27, 811 |
 | § 16 Abs. 1, d) | 26.06.2003 | 01.06.2002 | geändert | GS 27, 811 |
 | § 16 Abs. 2 | 29.03.2007 | 01.01.2007 | eingefügt | GS 29, 203 |
+| § 24 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 25 Abs. 1 | 29.08.2002 | 21.12.2002 | geändert | GS 27, 607 |
 
 [^1]: SR 837.0
 [^2]: BGS 111.1
-[^3]: Die Volkswirtschaftsdirektion unterzeichnet Vereinbarungen mit dem Staatssekretariat für Wirtschaft zum Vollzug der Arbeitslosenversicherungsgesetzgebung (vgl. § 6 Bst. t DelV; BGS 153.3).
-[^4]: Genehmigung von Budget und Rechnung durch VD; vgl. § 6 Bst. e DelV vom 23. Nov. 1999 (BGS 153.3).
+[^3]: Delegation an die Volkswirtschaftsdirektion für die Genehmigung von Budget und Rechnung des Vereins für Arbeitsmarktmassnahmen (§ 6 Abs. 1 Ziff. 4 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^4]: Delegation an die Volkswirtschaftsdirektion für die Unterzeichnung der Vereinbarungen mit dem Staatssekretariat für Wirtschaft für den Vollzug der Arbeitslosenversicherungsgesetzgebung (§ 6 Abs. 1 Ziff. 8 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
 [^5]: GS 21, 153
 [^6]: GS 24, 307
 [^7]: GS 24, 313
