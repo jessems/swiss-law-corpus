@@ -3,91 +3,97 @@ jurisdiction: "FR"
 number: "431.0.16"
 title: "Verordnung über die Einschreibegebühr der Studierenden und der Hörerinnen und Hörer der Universität Freiburg"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/32119/de"
+version: "2018-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.0.16/versions/5203/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6591"
-format: "pdf"
+format: "lexwork"
 ---
 
 431.0.16
-Verordnung
-vom 12. Januar 2010
 
-über die Einschreibegebühr der Studierenden und der
-Hörerinnen und Hörer der Universität Freiburg 1)
-1) Erlass bis 31.12.2015 unter 430.16 eingeordnet.
+Verordnung über die Einschreibegebühr der Studierenden und der Hörerinnen und Hörer der Universität Freiburg
+
+vom 07.11.2017 (Fassung in Kraft getreten am 01.01.2018)
 
 Der Staatsrat des Kantons Freiburg
+
 gestützt auf das Gesetz vom 19. November 1997 über die Universität;
+
 in Erwägung:
-Letztmals wurde im Dezember 2001 eine Erhöhung der
-Einschreibegebühren der Universität Freiburg beschlossen. Eine Erhöhung
-um 40 Franken pro Semester rechtfertigt sich durch die seither aufgelaufene
-Teuerung. Der neue Betrag bewegt sich im Mittelfeld der Beträge, die von
-einer Mehrheit der Schweizer Universitäten verlangt werden, und liegt weit
-unter den Ansätzen der Universität St. Gallen und der Universität des
-Tessins.
-Die Einschreibegebühr für die Hörerinnen und Hörer wurde ebenfalls
-entsprechend angepasst.
-Da am Beschluss vom 22. Dezember 1992, mit dem die
-Universitätsgebühren bisher festgelegt wurden, mehrere formelle
-Anpassungen nötig sind, auch was den Titel betrifft, soll er durch diese
-Verordnung ersetzt werden.
+
+Letztmals wurde im Januar 2010 eine Erhöhung der Einschreibegebühren der Universität Freiburg beschlossen, um der Teuerung Rechnung zu tragen.
+
+Seitdem haben sich im Zuge des Inkrafttretens des Bundesgesetzes über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich die gesetzlichen Rahmenbedingungen auf Bundesebene verändert. Die neue Hochschullandschaft der Schweiz legt mehr Wert auf die Autonomie der Universitäten, die es ihnen ermöglichen soll, sich stärker zu profilieren. Darüber hinaus müssen die Hochschulen neue Aufgaben übernehmen, insbesondere im Bereich der Qualitätssicherung. Für die Universität Freiburg erfordern diese Veränderungen weitere Anstrengungen, um ihre Position auf nationaler und internationaler Ebene zu festigen und auszubauen.
+
+Diese Situation impliziert auch eine Erhöhung des finanziellen Handlungsspielraums der Universität, und es erscheint angemessen, dass sich die Studierenden ebenfalls daran beteiligen. Eine Erhöhung der Einschreibegebühren ist deshalb gerechtfertigt. Im Übrigen werden die zusätzlichen Mittel, die durch diese Erhöhung generiert werden, den Studierenden in unterschiedlicher Weise zugutekommen.
+
+Angesichts des Umfangs der neuen Aufgaben und der Herausforderungen, mit denen die Universität Freiburg konfrontiert ist, drängt sich eine Erhöhung um 180 Franken pro Semester auf. Obwohl die neue Gebühr höher ist als diejenige der Universitäten Genf und Lausanne, bewegt sie sich nahe am Durchschnitt der meisten Schweizer Universitäten. Die Universität St. Gallen und die Universität des Tessins erheben deutlich höhere Gebühren.
+
+Die Einschreibegebühr für die Hörerinnen und Hörer wird ebenfalls entsprechend angepasst.
+
+Schliesslich ist es nicht mehr gerechtfertigt, die Doktorandinnen und Doktoranden von der Bezahlung der Einschreibegebühr zu befreien.
+
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
-Art. 1
-Die an der Universität Freiburg zugelassenen Studierenden und Hörerinnen
-und Hörer entrichten innert der vom Rektorat festgelegten Frist
-Semestergebühren, die sich aus einer Grund- und einer Einschreibegebühr
-zusammensetzen.
-Art. 2
-Die Grundgebühr wird vom Rektorat festgelegt.
-1
 
-Universität, Einschreibegebühr – V
+###### Art. 1
 
-431.0.16
+<sup>1</sup> Die an der Universität Freiburg zugelassenen Studierenden und Hörerinnen und Hörer entrichten innert der vom Rektorat festgelegten Frist Semestergebühren, die sich aus einer Grund- und einer Einschreibegebühr zusammensetzen.
 
-Art. 3
-Für die Studierenden beträgt die Einschreibegebühr:
-a) 540 Franken pro Semester für Studierende, die schweizerische oder
-liechtensteinische Staatsangehörige sind, für ausländische Studierende,
-deren Eltern ihren Wohnsitz in der Schweiz oder in Liechtenstein
-haben,
-und
-für
-ausländische
-Studierende
-mit
-einer
-Niederlassungsbewilligung;
-b) 690 Franken pro Semester für die übrigen Studierenden.
-Art. 4
-Doktorandinnen
-und
-Doktoranden,
-Postdoktorandinnen
-und
-Postdoktoranden sowie beurlaubte Studierende sind von der Bezahlung der
-Einschreibegebühr befreit.
-Art. 5
-Ausnahmsweise kann das Rektorat den Studierenden die Einschreibegebühr
-aus sozialen Gründen ganz oder teilweise erlassen.
-Art. 6
-1 Für die Hörerinnen und Hörer beträgt die Einschreibegebühr 22 Franken
+###### Art. 2
 
-pro gewählte Semesterwochenstunde.
-2 Ab dem Jahr, in welchem sie 65 Jahre alt werden, entrichten die
-Hörerinnen und Hörer eine pauschale Einschreibegebühr von 22 Franken.
-Art. 7
-Die Semestergebühren werden von der Universität erhoben.
-Art. 8
-Der Beschluss vom 22. Dezember 1992 über die Einschreibegebühr der
-immatrikulierten Studierenden, der regelmässigen und der freien Hörer der
-Universität Freiburg (SGF 430.16) wird aufgehoben.
-Art. 9
-Diese Verordnung wird rückwirkend auf den 1. Januar 2010 im Hinblick
-auf das akademische Jahr 2010/11 in Kraft gesetzt.
+<sup>1</sup> Die Grundgebühr wird vom Rektorat festgelegt.
 
-2
+###### Art. 3
+
+<sup>1</sup> Für Studierende beträgt die Einschreibegebühr:
+
+- a) 720 Franken pro Semester für Studierende, die schweizerische oder liechtensteinische Staatsangehörige sind, für ausländische Studierende, deren Eltern ihren Wohnsitz in der Schweiz oder in Liechtenstein haben, und für ausländische Studierende mit einer Niederlassungsbewilligung;
+- b) 870 Franken pro Semester für die übrigen Studierenden.
+
+###### Art. 4
+
+<sup>1</sup> Für Doktorandinnen und Doktoranden beträgt die Einschreibegebühr 180 Franken pro Semester.
+
+###### Art. 5
+
+<sup>1</sup> Postdoktorandinnen und Postdoktoranden sowie beurlaubte Studierende bezahlen keine Einschreibegebühr.
+
+###### Art. 6
+
+<sup>1</sup> Ausnahmsweise kann das Rektorat den Studierenden die Einschreibegebühr aus sozialen Gründen ganz oder teilweise erlassen.
+
+###### Art. 7
+
+<sup>1</sup> Für Hörerinnen und Hörer beträgt die Einschreibegebühr 25 Franken pro gewählte Semesterwochenstunde.
+
+<sup>2</sup> Ab dem Jahr, in welchem sie 65 Jahre alt werden, entrichten die Hörerinnen und Hörer eine pauschale Einschreibegebühr von 25 Franken.
+
+<sup>3</sup> In Anerkennung von besonderen Verdiensten zugunsten der Universität kann das Rektorat Hörerinnen und Hörern ausnahmsweise die Einschreibegebühr erlassen.
+
+###### Art. 8
+
+<sup>1</sup> Die Semestergebühren werden von der Universität erhoben.
+
+###### Art. 9
+
+<sup>1</sup> Die Verordnung vom 12. Januar 2010 über die Einschreibegebühr der Studierenden und der Hörerinnen und Hörer der Universität Freiburg (SGF 431.0.16) wird aufgehoben.
+
+###### Art. 10
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2018 für das akademische Jahr 2018/19 in Kraft.
+
+2017_091
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 07.11.2017 | Erlass | Grunderlass | 01.01.2018 | 2017_091 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 07.11.2017 | 01.01.2018 | 2017_091 |
