@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "751.100"
 title: "Gesetz über die National- und Kantonsstrassen und ihre Finanzierung"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/751.100/versions/1759/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/751.100/versions/2515/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/832"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die National- und Kantonsstrassen und ihre Finanzierung \*
 
 (Strassengesetz, StrG)
 
-Vom 17.03.1969 (Stand 01.08.2013)
+Vom 17.03.1969 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -67,11 +67,13 @@ beschliesst:
 <sup>1</sup> Zu Gunsten der Strassenrechnung gehen:
 
 - a) Reinertrag der Motorfahrzeugabgaben;
-- b) Kantonsanteile aus der Mineralölsteuer, der Nationalstrassenabgabe und der leistungsabhängigen Schwerverkehrsabgabe sowie andere, allgemein für Strassen bestimmte Mittel des Bundes;
+- a<sup>bis</sup>) \* drei Viertel des Kantonsanteils aus der leistungsabhängigen Schwerverkehrsabgabe;
+- b) \* Kantonsanteile aus der Mineralölsteuer und der Nationalstrassenabgabe sowie andere, allgemein für Strassen bestimmte Mittel des Bundes;
 - c) werkgebundene Beiträge des Bundes;
 - d) Gemeindebeiträge;
 - e) Beiträge Dritter;
-- f) Abgeltungen gemäss § 5 Abs. 2 und 3.
+- f) \* Abgeltungen gemäss § 5 Abs. 2 und 3;
+- g) \* jährliche Pauschalabgeltungen von Fr. 1 Mio. für den Unterhalt von Busspuren sowie für die Erstellung und den Unterhalt von Bushaltestellen auf Kantonsstrassen aus der Spezialfinanzierung öV-Infrastruktur gemäss § 8a Abs. 3 lit. c des Gesetzes über den öffentlichen Verkehr (ÖVG) vom 2. September 1975[^2].
 
 ###### § 7 \* c) Ausgaben
 
@@ -79,8 +81,8 @@ beschliesst:
 
 - a) Ausgaben für den Bau, den Unterhalt und den Betrieb von National- und Kantonsstrassen. Dazu gehören auch die für den Bau, den Unterhalt und den Betrieb der Strassen nötigen Werkhöfe, die Gebäude und Einrichtungen für die Überwachung und Lenkung des Strassenverkehrs und die Alarmierung der Einsatzdienste;
 - b) die nachfolgend genannten Ausgaben zur Vermeidung von externen Kosten des Strassenverkehrs:
-  -  Ausgaben für die Sanierung von Niveauübergängen und für Verkehrstrennungsanlagen;
-  -  Beiträge an Anlagen des öffentlichen Verkehrs, die Kantonsstrassen unmittelbar entlasten;
+  -  …
+  -  …
   -  Beiträge an Umsteigeinfrastrukturen, die den Wechsel vom Individualverkehr auf den öffentlichen Verkehr begünstigen. Sie bemessen sich nach dem Nutzen zur Entlastung der Kantonsstrassen;
   -  Ausgaben für den Bau der kantonalen Radrouten, sofern sie nicht über bestehende geeignete Gemeindestrassen führen, und Beiträge an den Bau von Radwegen, die Kantonsstrassen unmittelbar entlasten;
   -  Beiträge an den Lärmschutz;
@@ -131,15 +133,15 @@ beschliesst:
 
 ###### § 11 Aufhebung bisherigen Rechtes
 
-<sup>1</sup> Das Gesetz über den Bau und den Unterhalt der National-, Land- und Ortsverbindungsstrassen (Strassenbaugesetz) vom 17. Oktober 1961[^2] sowie die widersprechenden Bestimmungen des Gesetzes über den Strassen-, Wasser- und Hochbau vom 23. März 1859[^3] sind aufgehoben.
+<sup>1</sup> Das Gesetz über den Bau und den Unterhalt der National-, Land- und Ortsverbindungsstrassen (Strassenbaugesetz) vom 17. Oktober 1961[^3] sowie die widersprechenden Bestimmungen des Gesetzes über den Strassen-, Wasser- und Hochbau vom 23. März 1859[^4] sind aufgehoben.
 
 ###### § 11a \* Änderung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^4] wird wie folgt geändert:
+<sup>1</sup> Das Gesetz über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^5] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
-<sup>2</sup> Das Gesetz über den Öffentlichen Verkehr (ÖVG) vom 2. September 1975[^5] wird wie folgt geändert:
+<sup>2</sup> Das Gesetz über den Öffentlichen Verkehr (ÖVG) vom 2. September 1975[^6] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -148,6 +150,10 @@ beschliesst:
 ###### § 13 \* Übergangsrecht
 
 <sup>1</sup> Vorhaben, für die im Zeitpunkt des Inkrafttretens der Änderung vom 5. September 2000 der Verpflichtungskredit- beziehungsweise der Kostenteilungsbeschluss des Grossen Rates bereits vorliegt, werden nach altem Recht finanziert.
+
+###### § 13a \* Übergangsrecht zur Änderung vom 29. August 2017
+
+<sup>1</sup> Mit Inkrafttreten der Änderung vom 29. August 2017 gewährt die Strassenrechnung der Spezialfinanzierung öV-Infrastruktur ein zinsloses Darlehen von Fr. 50 Mio. Dieses ist innert 20 Jahren linear zurückzubezahlen.
 
 ###### § 14 \* NFA-Ausgleich
 
@@ -209,6 +215,13 @@ Bd. 7 S. 296
 | 05.06.2012 | 01.08.2013 | § 2 Abs. 5 | aufgehoben | 2013/1-09 |
 | 05.06.2012 | 01.08.2013 | § 5 Abs. 1 | geändert | 2013/1-09 |
 | 05.06.2012 | 01.08.2013 | § 7a | eingefügt | 2013/1-09 |
+| 29.08.2017 | 01.01.2018 | § 6 Abs. 1, lit. a<sup>bis</sup>) | eingefügt | 2017/9-12 |
+| 29.08.2017 | 01.01.2018 | § 6 Abs. 1, lit. b) | geändert | 2017/9-12 |
+| 29.08.2017 | 01.01.2018 | § 6 Abs. 1, lit. f) | geändert | 2017/9-12 |
+| 29.08.2017 | 01.01.2018 | § 6 Abs. 1, lit. g) | eingefügt | 2017/9-12 |
+| 29.08.2017 | 01.01.2018 | § 7 Abs. 1, lit. b), 1. | aufgehoben | 2017/9-12 |
+| 29.08.2017 | 01.01.2018 | § 7 Abs. 1, lit. b), 2. | aufgehoben | 2017/9-12 |
+| 29.08.2017 | 01.01.2018 | § 13a | eingefügt | 2017/9-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -235,7 +248,13 @@ Bd. 7 S. 296
 | § 5 | 05.09.2000 | 01.01.2001 | totalrevidiert | 2000 S. 308 |
 | § 5 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 | § 6 | 05.09.2000 | 01.01.2001 | totalrevidiert | 2000 S. 308 |
+| § 6 Abs. 1, lit. a<sup>bis</sup>) | 29.08.2017 | 01.01.2018 | eingefügt | 2017/9-12 |
+| § 6 Abs. 1, lit. b) | 29.08.2017 | 01.01.2018 | geändert | 2017/9-12 |
+| § 6 Abs. 1, lit. f) | 29.08.2017 | 01.01.2018 | geändert | 2017/9-12 |
+| § 6 Abs. 1, lit. g) | 29.08.2017 | 01.01.2018 | eingefügt | 2017/9-12 |
 | § 7 | 05.09.2000 | 01.01.2001 | totalrevidiert | 2000 S. 308 |
+| § 7 Abs. 1, lit. b), 1. | 29.08.2017 | 01.01.2018 | aufgehoben | 2017/9-12 |
+| § 7 Abs. 1, lit. b), 2. | 29.08.2017 | 01.01.2018 | aufgehoben | 2017/9-12 |
 | § 7 Abs. 1, lit. b), 3. | 28.06.2005 | 01.01.2006 | geändert | 2005 S. 615 |
 | § 7 Abs. 1, lit. b), 4. | 28.06.2005 | 01.01.2006 | geändert | 2005 S. 615 |
 | § 7 Abs. 1, lit. b), 5. | 28.06.2005 | 01.01.2006 | geändert | 2005 S. 615 |
@@ -249,10 +268,12 @@ Bd. 7 S. 296
 | § 11a | 05.09.2000 | 01.01.2001 | eingefügt | 2000 S. 308 |
 | § 12 | 05.09.2000 | 01.01.2001 | aufgehoben | 2000 S. 308 |
 | § 13 | 05.09.2000 | 01.01.2001 | eingefügt | 2000 S. 308 |
+| § 13a | 29.08.2017 | 01.01.2018 | eingefügt | 2017/9-12 |
 | § 14 | 26.06.2007 | 01.01.2008 | eingefügt | 2007 S. 336 |
 
 [^1]: SR 725.11
-[^2]: AGS Bd. 5 S. 249
-[^3]: AGS Bd. 1 S. 159
-[^4]: AGS Bd. 14 S. 309, 370, 454, 566; 1999 S. 14, 387 (SAR 713.100)
-[^5]: AGS Bd. 9 S. 231; Bd. 11 S. 86; 1995 S. 144; 1996 S. 152, 156; 1998 S. 75 (SAR 995.100)
+[^2]: SAR 995.100
+[^3]: AGS Bd. 5 S. 249
+[^4]: AGS Bd. 1 S. 159
+[^5]: AGS Bd. 14 S. 309, 370, 454, 566; 1999 S. 14, 387 (SAR 713.100)
+[^6]: AGS Bd. 9 S. 231; Bd. 11 S. 86; 1995 S. 144; 1996 S. 152, 156; 1998 S. 75 (SAR 995.100)
