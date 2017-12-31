@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.6"
 title: "Gesetz über die Eingliederung behinderter Menschen"
 lang: "fr"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.6/versions/2176/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.6/versions/2284/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18602"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi<br>sur l'intégration des personnes handicapées
 
-du 31.01.1991 (état 01.01.2012)
+du 31.01.1991 (état 01.01.2018)
 
 Le Grand Conseil du canton du Valais
 
@@ -195,7 +195,7 @@ arrête:
 
 <sup>3</sup> Les nouveaux immeubles d'habitation collective et les nouveaux bâtiments destinés à l'activité professionnelle doivent être conçus en tenant compte des besoins des personnes handicapées pour autant que cela n'entraîne pas de frais manifestement disproportionnés.
 
-<sup>4</sup> L'autorisation de construire ou d'exploiter est subordonnée à l'application des présentes dispositions. A cet effet, le département édicte des directives précises à l'intention des autorités compétentes communales et cantonales. Il détermine dans quelle mesure les surfaces supplémentaires dues à la construction adaptée aux personnes handicapées peuvent être déduites lors du calcul de la surface de plancher brute.
+<sup>4</sup> L'autorisation de construire ou d'exploiter est subordonnée à l'application des présentes dispositions. A cet effet, le département édicte des directives précises à l'intention des autorités compétentes communales et cantonales. \*
 
 <sup>5</sup> Pour les constructions et installations existantes, une aide financière peut être accordée afin de les adapter aux besoins des personnes handicapées.
 
@@ -355,6 +355,7 @@ RCV RO/AGS 1992 f 7 | d 9
 | 15.09.2011 | 01.01.2012 | Art. 28 al. 3 | introduit | BO/Abl. 38/2011 |
 | 15.09.2011 | 01.01.2012 | Art. 35 al. 1 | modifié | BO/Abl. 38/2011 |
 | 15.09.2011 | 01.01.2012 | Art. 35 al. 2 | abrogé | BO/Abl. 38/2011 |
+| 15.12.2016 | 01.01.2018 | Art. 22 al. 4 | modifié | BO/Abl. 1/2017, 31/2017 |
 
 # Tableau des modifications par disposition
 
@@ -363,6 +364,7 @@ RCV RO/AGS 1992 f 7 | d 9
 | Acte législatif | 31.01.1991 | 01.03.1993 | première version | RO/AGS 1992 f 7 \| d 9 |
 | Art. 3a | 13.11.1995 | 01.05.1996 | introduit | RO/AGS 1996 f 54 \| d 55 |
 | Art. 4a | 12.05.2011 | 01.01.2012 | introduit | BO/Abl. 25/2011, 45/2011 |
+| Art. 22 al. 4 | 15.12.2016 | 01.01.2018 | modifié | BO/Abl. 1/2017, 31/2017 |
 | Art. 25 al. 1, e) | 16.06.2010 | 01.01.2011 | abrogé | BO/Abl. 28/2010, 51/2010 |
 | Art. 26 al. 1, c) | 16.06.2010 | 01.01.2011 | abrogé | BO/Abl. 28/2010, 51/2010 |
 | Art. 26 al. 2 | 16.06.2010 | 01.01.2011 | abrogé | BO/Abl. 28/2010, 51/2010 |
