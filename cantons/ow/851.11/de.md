@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.11"
 title: "Verordnung zum Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/66032/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/66033/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12794"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 zum Einführungsgesetz zum
 Krankenversicherungsgesetz
-vom 28. Januar 1999 (Stand 1. April 2015)
+vom 28. Januar 1999 (Stand 1. Januar 2018)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 7 des Einführungsgesetzes zum Krankenversicherungsgesetz vom 28. Januar 19991),
 beschliesst:
@@ -38,7 +38,8 @@ d. * bei Bedarf eine Liste säumiger Prämienzahlerinnen und Prämienzahler (Art
 2
 
 Er bestimmt die für die Prämienverbilligung in der Krankenversicherung
-zuständige kantonale Amtsstelle. *
+und für die Koordination gemäss Art. 64a KVG zuständigen kantonalen
+Amtsstellen. *
 
 1)
 2)
@@ -87,7 +88,7 @@ der Erlass der Verfügungen und die Mitwirkung im Rechtsmittelverfahren;
 d. * die Rückforderung unrechtmässig ausbezahlter Prämienbeiträge
 mittels Verfügung,
 e. * die Koordination zwischen Versicherern, Kanton, Gemeinden und
-Ausgleichskassen gemäss Art. 64a und 65 KVG.
+Ausgleichskassen gemäss Art. 65 KVG.
 Art. 4
 
 Aufgaben der Einwohnergemeinden
@@ -114,12 +115,17 @@ die Mitwirkung bei der Information der Bevölkerung über die Möglichkeit der P
 
 Die Einwohnergemeinden übernehmen uneinbringliche Prämien- und
 Kostenanteile der obligatorischen Krankenpflegeversicherung. Zuständig
-ist jene Gemeinde, in der die versicherte Person ihren zivilrechtlichen
-Wohnsitz hat. *
+ist jene Gemeinde, in der die Schuldnerin oder der Schuldner den zivilrechtlichen Wohnsitz hat. *
 4
 
 Hat eine Gemeinde die uneinbringlichen Kosten gemäss Absatz 3 übernommen und erstattet der Versicherer dem Kanton nachträglich einen Teil
 zurück, so ist der Betrag der betroffenen Gemeinde weiterzuleiten. *
+5
+
+Die Gemeinden haben innert 60 Tagen ab Anhebung der Betreibung die
+Möglichkeit, das Betreibungsverfahren zu stoppen und die Forderung zu
+100 Prozent zu übernehmen. Die entsprechende Meldung muss erfolgen,
+bevor das Fortsetzungsbegehren gestellt wird. *
 2. Prämienverbilligung
 2.1. Kantonale Richtprämien *
 Art. 5 *
@@ -129,12 +135,7 @@ Festlegung *
 1
 
 Die kantonalen Richtprämien für Erwachsene und junge Erwachsene
-entsprechen 90 Prozent der vom Eidgenössischen Departement des Innern
-festgelegten
-kantonalen
-Durchschnittsprämien
-(inkl.
-Unfalldeckung). *
+entsprechen 90 Prozent der vom Eidgenössischen Departement des Innern festgelegten kantonalen Durchschnittsprämien (inkl. Unfalldeckung). *
 2
 
 Die kantonalen Richtprämien für Kinder, welche am 1. Januar des Anspruchsjahres 18 Jahre und jünger sind, entsprechen den vom Eidgenössischen Departement des Innern festgelegten kantonalen Durchschnittsprämien (inkl. Unfalldeckung). *
@@ -215,9 +216,8 @@ Fr. 50 000.– verfügen, erhalten ab dem vierten Kind die maximale Prämienverb
 Die Berechnung der Prämienverbilligung erfolgt aufgrund der letzten definitiven und rechtskräftigen Steuerveranlagung (Bemessungsperiode),
 die zum Zeitpunkt der Verfügung über die Prämienverbilligung im Kanton
 bekannt ist. Für Neuzuzüger, neu in die Steuerpflicht Eintretende und neu
-gemeinsam oder separat besteuerte Personen soll im ersten Anspruchsjahr auf die Deklaration für die erste Steuerperiode abgestellt werden.
-Nötigenfalls kann die Prämienverbilligung auch ermessensweise festgelegt werden, dabei sind insbesondere Einkommen, Vermögen und
-Lebensaufwand zu berücksichtigen. *
+gemeinsam oder separat besteuerte Personen soll im ersten Anspruchsjahr auf die Deklaration für die erste Steuerperiode abgestellt werden. Nötigenfalls kann die Prämienverbilligung auch ermessensweise festgelegt
+werden, dabei sind insbesondere Einkommen, Vermögen und Lebensaufwand zu berücksichtigen. *
 7
 
 Das Anspruchsjahr entspricht dem Jahr, für welches die Krankenkassenprämien geschuldet sind. *
@@ -265,8 +265,7 @@ unter Aufrechnung eines allfälligen Liegenschaftsverlusts (Art. 23
 abzüglich Art. 34 Abs. 2 und 3 StG);
 bestehen Einkünfte aus Liegenschaften (Art. 23 und Art. 34 Abs. 2
 bis 4 StG), so können die Schuldzinsen (Art. 35 Abs. 1 Bst. a StG)
-bis zu dem Betrag in Abzug gebracht werden, welcher diesen
-Einkünften aus Liegenschaften entspricht.
+bis zu dem Betrag in Abzug gebracht werden, welcher diesen Einkünften aus Liegenschaften entspricht.
 
 Art. 8
 
@@ -291,9 +290,8 @@ Arbeitslosigkeit in ihrer Zahlungsfähigkeit stark beeinträchtigt sind, können
 5
 
 Entsprechen die Steuerfaktoren der Bemessungsperiode offensichtlich
-nicht den wirtschaftlichen Verhältnissen im Anspruchsjahr, kann die
-zuständige kantonale Stelle die Prämienverbilligung von Amtes wegen
-oder auf Antrag ermessensweise festlegen. Dabei sind insbesondere Erfahrungszahlen, Vermögensentwicklung und Lebensaufwand zu berücksichtigen. *
+nicht den wirtschaftlichen Verhältnissen im Anspruchsjahr, kann die zuständige kantonale Stelle die Prämienverbilligung von Amtes wegen oder
+auf Antrag ermessensweise festlegen. Dabei sind insbesondere Erfahrungszahlen, Vermögensentwicklung und Lebensaufwand zu berücksichtigen. *
 6
 
 Zeigt sich, dass die definitiven und rechtskräftigen Steuerfaktoren des
@@ -343,7 +341,9 @@ Die ausgefüllten Anmelde- oder Antragsformulare sind zusammen mit
 den nötigen Unterlagen bis 31. Mai des Jahres, für das die Prämienverbilligung geltend gemacht wird, bei der zuständigen kantonalen Stelle einzureichen. *
 4
 
-Ebenfalls bis 31. Mai sind Anträge auf Prämienverbilligung nach der wirtschaftlichen Leistungsfähigkeit im Sinne von Art. 8 Abs. 4 dieser Verordnung einzureichen. Treten die genannten Ereignisse später ein, so können sie erst im Folgejahr berücksichtigt werden. *
+Ebenfalls bis 31. Mai sind Anträge auf Prämienverbilligung nach der
+wirtschaftlichen Leistungsfähigkeit im Sinne von Art. 8 Abs. 4 dieser Verordnung einzureichen. Treten die genannten Ereignisse später ein, so
+können sie erst im Folgejahr berücksichtigt werden. *
 5
 
 Personen, welche das vollständig ausgefüllte und unterschriebene Anmeldeformular gemäss Absatz 1 bis 15. Januar des Anspruchsjahres an
@@ -494,8 +494,7 @@ Rückerstattungspflicht
 
 1
 
-Unrechtmässig ausbezahlte Prämienbeiträge sind von der Person,
-Behörde oder Stelle zurückzuerstatten, welche sie bezogen hat.
+Unrechtmässig ausbezahlte Prämienbeiträge sind von der Person, Behörde oder Stelle zurückzuerstatten, welche sie bezogen hat.
 2
 
 Eine zu Unrecht ausgerichtete Prämienverbilligung gemäss Art. 8 Abs. 6
@@ -535,6 +534,34 @@ Rechtsschutz bei der Prämienverbilligung
 Gegen Einspracheentscheide gemäss Art. 13 dieser Verordnung kann
 innert 30 Tagen schriftlich und begründet beim kantonalen Verwaltungsgericht Beschwerde erhoben werden. *
 3. Schluss- und Übergangsbestimmungen
+Art. 17a *
+
+Ausführungsbestimmungen
+
+1
+
+Der Regierungsrat erlässt die zum Vollzug von Art. 64a KVG notwendigen Ausführungsbestimmungen. Er regelt darin insbesondere:
+a.
+das Verfahren und die Meldeprozesse;
+b.
+den elektronischen Datenaustausch und den Datenschutz;
+c.
+die Koordination, Verschlüsselung und Nachvollziehbarkeit der Meldungen zwischen Versicherern, Kanton und Gemeinden;
+d.
+den Beizug Dritter für die technische Umsetzung der Meldungen;
+e.
+die Grundsätze der Übernahme uneinbringlicher Prämien- und
+Kostenanteile der obligatorischen Krankenpflegeversicherung durch
+die Gemeinden;
+f.
+die Amts- und Rechtshilfe durch die Behörden und Amtsstellen des
+Kantons und der Gemeinden sowie der Ausgleichskassen;
+g.
+die unentgeltliche Auskunftserteilung durch die Versicherer.
+2
+
+Das Finanzdepartement kann Weisungen und Richtlinien über den
+Vollzug von Art. 64a KVG erlassen.
 Art. 18
 
 Aufhebung bisherigen Rechts
@@ -548,23 +575,22 @@ die Vollziehungsverordnung zum Krankenversicherungsgesetz vom
 b.
 die Ausführungsbestimmungen über die Prämienverbilligung in der
 Krankenversicherung vom 27. Februar 19968).
-Art. 19
-1
 
 7)
 8)
-9)
+
+OGS 1995, 102, OGS 1997, 53, OGS 1999, 7
+OGS 1997, 4, OGS 1997, 62, OGS 1999, 14
+11
+
+851.11
+Art. 19
+1
 
 Inkrafttreten
 
 Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 9)
 
-OGS 1995, 102, OGS 1997, 53, OGS 1999, 7
-OGS 1997, 4, OGS 1997, 62, OGS 1999, 14
-Vom Regierungsrat rückwirkend auf 1. Januar 1999 in Kraft gesetzt
-11
-
-851.11
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 1999, 65
 geändert durch
@@ -590,12 +616,17 @@ vom 27. Januar 2011, in Kraft rückwirkend seit 1. Januar 2011 (OGS
 vom 25. April 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 27 und 32),
 - Nachtrag vom 12. März 2015, Bericht und Vorlage des Regierungsrats
 vom 3. Februar 2015, Kantonsratssitzung vom 12. März 2015 (23.15.02),
-in Kraft seit 1. April 2015 (OGS 2015, 10)
+in Kraft seit 1. April 2015 (OGS 2015, 10),
+- Nachtrag vom 6. Dezember 2017 (OGS 2017, 64), Botschaft und Vorlage des Regierungsrats vom 17. Oktober 2017, Sitzung des Kantonsrats
+vom 6. Dezember 2017 (23.17.05), in Kraft seit 1. Januar 2018
 Die Änderung der Verordnung durch den Nachtrag zum Einführungsgesetz zum Krankenversicherungsgesetz vom 28. Januar 2016 (OGS 2016,
 9 und OGS 2016, 18 und 26) wurde an der Volksabstimmung vom 25.
 September 2016 (OGS 2016, 15, 52, 53 und 54) abgelehnt.
+9)
 
 12
+
+Vom Regierungsrat rückwirkend auf 1. Januar 1999 in Kraft gesetzt
 
 851.11
 
@@ -1047,30 +1078,55 @@ Fundstelle
 12.03.2015
 12.03.2015
 12.03.2015
+06.12.2017
+06.12.2017
+06.12.2017
+06.12.2017
+06.12.2017
 
 01.01.2014
 01.04.2015
 01.04.2015
 01.04.2015
 01.04.2015
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Art. 16 Abs. 5
 Art. 6 Abs. 2
 Art. 14 Abs. 1
 Art. 16 Abs. 6
 Art. 17 Abs. 1
+Art. 1 Abs. 2
+Art. 3 Abs. 1, e.
+Art. 4 Abs. 3
+Art. 4 Abs. 5
+Art. 17a
 
 eingefügt
 geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 OGS 2013, 27
 OGS 2015, 10
 OGS 2015, 10
 OGS 2015, 10
 OGS 2015, 10
+OGS 2017, 64
+OGS 2017, 64
+OGS 2017, 64
+OGS 2017, 64
+OGS 2017, 64
 
 15
 
@@ -1091,13 +1147,17 @@ Erlass
 Art. 1 Abs. 1, c.
 Art. 1 Abs. 1, d.
 Art. 1 Abs. 2
+Art. 1 Abs. 2
 Art. 3 Abs. 1, d.
+Art. 3 Abs. 1, e.
 Art. 3 Abs. 1, e.
 Art. 4 Abs. 2, b.
 Art. 4 Abs. 2, c.
 Art. 4 Abs. 3
 Art. 4 Abs. 3
+Art. 4 Abs. 3
 Art. 4 Abs. 4
+Art. 4 Abs. 5
 Titel 2.1.
 Art. 5
 Art. 5
@@ -1121,22 +1181,22 @@ Art. 7 Abs. 1, b.
 Art. 7 Abs. 2
 Art. 7 Abs. 2
 Art. 7 Abs. 3
-Art. 7 Abs. 3
-Art. 7 Abs. 4
-Art. 7 Abs. 5
-Art. 7 Abs. 6
 
 28.01.1999
 25.04.2013
 25.04.2013
 16.12.1999
+06.12.2017
 25.04.2013
 25.04.2013
+06.12.2017
 02.12.2005
 02.12.2005
 02.12.2005
 25.04.2013
+06.12.2017
 25.04.2013
+06.12.2017
 25.04.2013
 16.12.1999
 25.04.2013
@@ -1160,22 +1220,22 @@ Art. 7 Abs. 6
 25.01.2008
 25.04.2013
 02.12.2005
-25.04.2013
-25.04.2013
-25.04.2013
-25.04.2013
 
 01.01.1999
 01.01.2014
 01.01.2014
 01.01.2000
+01.01.2018
 01.01.2014
 01.01.2014
+01.01.2018
 01.01.2007
 01.01.2007
 01.01.2006
 01.01.2014
+01.01.2018
 01.01.2014
+01.01.2018
 01.01.2014
 01.01.2000
 01.01.2014
@@ -1199,21 +1259,21 @@ Art. 7 Abs. 6
 01.01.2008
 01.01.2014
 01.01.2006
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
 
 Erstfassung
 geändert
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
+geändert
 aufgehoben
 geändert
 eingefügt
 geändert
+geändert
+eingefügt
 eingefügt
 geändert
 aufgehoben
@@ -1238,22 +1298,22 @@ aufgehoben
 geändert
 geändert
 geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 
 OGS 1999, 65
 OGS 2013, 27
 OGS 2013, 27
 OGS 1999, 125
+OGS 2017, 64
 OGS 2013, 27
 OGS 2013, 27
+OGS 2017, 64
 OGS 2005, 85
 OGS 2005, 85
 OGS 2005, 85
 OGS 2013, 27
+OGS 2017, 64
 OGS 2013, 27
+OGS 2017, 64
 OGS 2013, 27
 OGS 1999, 125
 OGS 2013, 27
@@ -1277,10 +1337,6 @@ OGS 2013, 27
 OGS 2008, 13
 OGS 2013, 27
 OGS 2005, 85
-OGS 2013, 27
-OGS 2013, 27
-OGS 2013, 27
-OGS 2013, 27
 
 16
 
@@ -1296,6 +1352,10 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 7 Abs. 3
+Art. 7 Abs. 4
+Art. 7 Abs. 5
+Art. 7 Abs. 6
 Art. 7 Abs. 7
 Art. 7a
 Art. 8 Abs. 1
@@ -1333,11 +1393,11 @@ Art. 14 Abs. 5
 Art. 14 Abs. 6
 Art. 15
 Art. 15 Abs. 1
-Art. 15 Abs. 2
-Art. 15a
-Art. 15b
-Art. 16 Abs. 2
 
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
 25.04.2013
 25.04.2013
 25.04.2013
@@ -1375,11 +1435,11 @@ Art. 16 Abs. 2
 25.04.2013
 25.04.2013
 25.04.2013
-25.04.2013
-25.04.2013
-25.04.2013
-25.04.2013
 
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
@@ -1417,11 +1477,11 @@ Art. 16 Abs. 2
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
 
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -1459,11 +1519,11 @@ geändert
 eingefügt
 Titel geändert
 geändert
-geändert
-eingefügt
-eingefügt
-geändert
 
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
 OGS 2013, 27
 OGS 2013, 27
 OGS 2013, 27
@@ -1501,10 +1561,6 @@ OGS 2013, 27
 OGS 2013, 27
 OGS 2013, 27
 OGS 2013, 27
-OGS 2013, 27
-OGS 2013, 27
-OGS 2013, 27
-OGS 2013, 27
 17
 
 851.11
@@ -1519,34 +1575,59 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 15 Abs. 2
+Art. 15a
+Art. 15b
+Art. 16 Abs. 2
 Art. 16 Abs. 3
 Art. 16 Abs. 4
 Art. 16 Abs. 5
 Art. 16 Abs. 6
 Art. 17 Abs. 1
+Art. 17a
 
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
 25.04.2013
 25.04.2013
 25.04.2013
 12.03.2015
 12.03.2015
+06.12.2017
 
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
 01.04.2015
 01.04.2015
+01.01.2018
 
+geändert
+eingefügt
+eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
 
 OGS 2013, 27
 OGS 2013, 27
 OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
 OGS 2015, 10
 OGS 2015, 10
+OGS 2017, 64
 
 18
