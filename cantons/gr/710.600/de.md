@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.600"
 title: "Reglement für die Ausrichtung von Beiträgen aus der Spezialfinanzierung Landeslotterie"
 lang: "de"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/43511/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/245029/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8120"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 710.600
 
 Reglement für die Ausrichtung von Beiträgen aus der
-Spezialfinanzierung Landeslotterie * (LandeslotterieReglement; LLR)
-Vom 17. März 1998 (Stand 1. Dezember 2012)
+Spezialfinanzierung Landeslotterie * (LandeslotterieReglement, LLR)
+Vom 17. März 1998 (Stand 1. Januar 2018)
 
 Gestützt auf die Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien vom 26. Mai 1937/18. Januar 1944/4. September 1976 sowie
 Art. 34bis des Gesetzes über den Finanzhaushalt des Kantons Graubünden vom
@@ -24,7 +24,10 @@ von der Regierung erlassen am 17. März 1998
 Art. 1 *
 Mittel
 1
-Der Anteil des Kantons Graubünden am Reinertrag der Landeslotterie bildet zusammen mit den Zinsen auf dem Vermögen und den übrigen Erträgen der Spezialfinanzierung Landeslotterie. Sie wird als Spezialfinanzierung im Sinne des Finanzhaushaltsgesetzes geführt.
+70 Prozent des jährlichen Kantonsanteils am Reingewinn der Interkantonalen
+Landeslotterie bilden zusammen mit den Zinsen auf dem Vermögen und den übrigen
+Erträgen die Spezialfinanzierung Landeslotterie. Sie wird als Spezialfinanzierung im
+Sinne des Finanzhaushaltsgesetzes geführt. *
 2
 Das Vermögen wird zu dem vom Departement für Finanzen und Gemeinden festgelegten Ansatz verzinst.
 Art. 2
@@ -36,8 +39,7 @@ gemeinnützige und wohltätige Zwecke verwendet werden. *
 Der Einsatz von Mitteln zur Erfüllung öffentlich-rechtlicher Verpflichtungen ist
 ausgeschlossen. *
 3
-Mindestens je zwei Fünftel des jährlichen Anteiles vom Reinertrag stehen für die
-Förderung der Kultur sowie für den Natur- und Heimatschutz zur Verfügung.
+…*
 
 1)
 
@@ -103,7 +105,7 @@ Art. 8
 Grundsätze
 1
 Beitragsgesuche sind vor Inangriffnahme allfälliger Projekte und Massnahmen mit
-den erforderlichen Unterlagen bei der Regierung oder dem jeweils zuständigen Departement schriftlich einzureichen.
+den erforderlichen Unterlagen dem zuständigen Departement einzureichen. Bestellungen, Arbeiten sowie Massnahmen dürfen erst nach der Beitragszusicherung erfolgen. *
 2
 Bei öffentlichen Ausschreibungen können Termine für die Gesuchseinreichung gesetzt werden.
 3
@@ -123,31 +125,19 @@ sind.
 Reichen die Unterlagen zur Beurteilung eines Gesuches nicht aus, so können zusätzliche Angaben oder Dokumente verlangt werden.
 
 3. Verfahren
-Art. 10
-Natur- und Heimatschutz
-1
-Für die Ausrichtung von Beiträgen an Massnahmen des Natur- und Heimatschutzes
-gelten die besonderen Bestimmungen gemäss Artikel 9 und 10 des Gesetzes über die
-Förderung des Natur- und Heimatschutzes im Kanton Graubünden 1) sowie Artikel 2ff. des Reglements für die Ausrichtung von Beiträgen an Massnahmen des Natur- und Heimatschutzes vom 19. Februar 19912).
+Art. 10 *
+
+…
+
 Art. 11 *
 Prüfung des Gesuchs
 1
-Das Departementssekretariat prüft die Vollständigkeit der Gesuchsunterlagen sowie
-die Übereinstimmung des Gesuchs mit den Verwendungsgrundsätzen der Spezialfinanzierung Landeslotterie.
+Die zuständige Stelle prüft die Vollständigkeit der Gesuchsunterlagen sowie die
+Übereinstimmung des Gesuchs mit den Verwendungsgrundsätzen der Spezialfinanzierung Landeslotterie. *
 2
-Es kann ein Gesuch zurückweisen, wenn es unvollständig ist oder offensichtlich
-nicht den Verwendungsgrundsätzen der Spezialfinanzierung entspricht. Auf Verlangen der Gesuchstellenden entscheidet das Departement über die Rückweisung eines
-Gesuches.
-
-1)
-2)
-
-BR 496.000
-BR 496.200
-
-3
-
-710.600
+Ein Gesuch kann zurückgewiesen werden, wenn es unvollständig ist oder offensichtlich nicht den Verwendungsgrundsätzen der Spezialfinanzierung entspricht. Auf
+Verlangen der Gesuchstellenden entscheidet das Departement über die Rückweisung
+eines Gesuches. *
 Art. 12
 
 Entscheid
@@ -157,12 +147,15 @@ Beiträge an das kulturelle und wissenschaftliche Schaffen bis 50 000 Franken
 gewährt das Departement. *
 2
 Die Gewährung darüber hinausgehender Beiträge fällt in die Zuständigkeit der Regierung. *
+3
+
+710.600
 Art. 13
 2. Übrige Beiträge
 1
 Über die Verwendung der übrigen Mittel aus der Spezialfinanzierung Landeslotterie entscheidet die Regierung auf Antrag des Departementes. *
 2
-Das Departement kann im Einzelfall Beiträge bis 10 000 Franken gewähren. *
+Das Departement kann im Einzelfall Beiträge bis 50 000 Franken gewähren. *
 Art. 14
 Auszahlung des Beitrages
 1
@@ -196,6 +189,13 @@ Beschluss
 25.09.2012
 25.09.2012
 25.09.2012
+04.12.2017
+04.12.2017
+04.12.2017
+04.12.2017
+04.12.2017
+04.12.2017
+04.12.2017
 
 Inkrafttreten
 01.01.1998
@@ -211,6 +211,13 @@ Inkrafttreten
 01.12.2012
 01.12.2012
 01.12.2012
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -226,6 +233,13 @@ Art. 4 Abs. 1
 Art. 7 Abs. 1, a)
 Art. 11
 Art. 13 Abs. 1
+Art. 1 Abs. 1
+Art. 2 Abs. 3
+Art. 8 Abs. 1
+Art. 10
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 13 Abs. 2
 
 Änderung
 Erstfassung
@@ -241,9 +255,22 @@ geändert
 geändert
 totalrevidiert
 geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
 
 AGS Fundstelle
--
+2017-040
+2017-040
+2017-040
+2017-040
+2017-040
+2017-040
+2017-040
 
 5
 
@@ -254,15 +281,22 @@ Element
 Erlass
 Erlasstitel
 Art. 1
+Art. 1 Abs. 1
 Art. 2 Abs. 1
 Art. 2 Abs. 2
+Art. 2 Abs. 3
 Art. 3
 Art. 4 Abs. 1
 Art. 7 Abs. 1, a)
+Art. 8 Abs. 1
+Art. 10
 Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 2
 Art. 12 Abs. 1
 Art. 12 Abs. 2
 Art. 13 Abs. 1
+Art. 13 Abs. 2
 Art. 13 Abs. 2
 
 6
@@ -271,31 +305,45 @@ Beschluss
 17.03.1998
 25.09.2012
 25.09.2012
+04.12.2017
+25.09.2012
+25.09.2012
+04.12.2017
 25.09.2012
 25.09.2012
 25.09.2012
+04.12.2017
+04.12.2017
 25.09.2012
-25.09.2012
-25.09.2012
+04.12.2017
+04.12.2017
 28.10.2008
 28.10.2008
 25.09.2012
 28.10.2008
+04.12.2017
 
 Inkrafttreten
 01.01.1998
 01.12.2012
 01.12.2012
+01.01.2018
+01.12.2012
+01.12.2012
+01.01.2018
 01.12.2012
 01.12.2012
 01.12.2012
+01.01.2018
+01.01.2018
 01.12.2012
-01.12.2012
-01.12.2012
+01.01.2018
+01.01.2018
 01.01.2009
 01.01.2009
 01.12.2012
 01.01.2009
+01.01.2018
 
 Änderung
 Erstfassung
@@ -303,14 +351,27 @@ geändert
 totalrevidiert
 geändert
 geändert
+geändert
+aufgehoben
 totalrevidiert
 geändert
 geändert
+geändert
+aufgehoben
 totalrevidiert
+geändert
+geändert
 geändert
 eingefügt
 geändert
 geändert
+geändert
 
 AGS Fundstelle
--
+2017-040
+2017-040
+2017-040
+2017-040
+2017-040
+2017-040
+2017-040

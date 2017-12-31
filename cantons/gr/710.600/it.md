@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.600"
 title: "Reglement für die Ausrichtung von Beiträgen aus der Spezialfinanzierung Landeslotterie"
 lang: "it"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/43511/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/245029/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8120"
 format: "pdf"
 ---
@@ -14,20 +14,21 @@ format: "pdf"
 Regolamento concernente l'erogazione di sussidi dal
 finanziamento speciale lotteria intercantonale *
 (Regolamento sulla lotteria, RFL)
-del 17 marzo 1998 (stato 1 dicembre 2012)
+del 17 marzo 1998 (stato 1 gennaio 2018)
 
 emanato dal Governo il 17 marzo 1998
 in virtù dell'Accordo intercantonale concernente l'esecuzione collettiva delle lotterie
 del 26 maggio 1937/17 gennaio 1944/4 settembre 1976 nonché dell'art. 34bis della
-Legge sulla gestione finanziaria del Cantone dei Grigioni del 20 marzo 1988 1)
+Legge sulla gestione finanziaria del Cantone dei Grigioni del 20 marzo 19881)
 
 1. Disposizioni generali
 Art. 1 *
 Mezzi
 1
-L'aliquota del Cantone dei Grigioni all'utile netto della lotteria intercantonale costituisce, unitamente agli interessi dal patrimonio agli ulteriori redditi, il finanziamento
-speciale lotteria intercantonale. Esso è gestito quale finanziamento speciale ai sensi
-della legge sulla gestione finanziaria.
+Unitamente agli interessi sul patrimonio e agli ulteriori proventi, il 70 per cento
+della quota cantonale annuale dell'utile netto della lotteria intercantonale costituisce
+il finanziamento speciale lotteria intercantonale. Esso è gestito quale finanziamento
+speciale ai sensi della legge sulla gestione finanziaria. *
 2
 Il patrimonio rende un interesse relativo all'aliquota stabilita dal Dipartimento delle
 finanze e dei comuni.
@@ -38,10 +39,12 @@ Le risorse del finanziamento speciale lotteria intercantonale possono essere imp
 2
 È escluso l'impiego di risorse per l'adempimento d'impegni di diritto pubblico. *
 3
-Sono a disposizione della promozione della cultura e della protezione della natura e
-del patrimonio culturale almeno due quinti ciascuna dell'aliquota annua dell'utile
-netto.
-
+…*
+Art. 3 *
+Vigilanza, preventivo, versamento
+1
+Il finanziamento speciale lotteria intercantonale è soggetto alla vigilanza del Dipartimento dell'educazione, cultura e protezione dell'ambiente (Dipartimento) e all'alta
+vigilanza del Governo.
 1)
 
 Ora art. 15 della legge sulla gestione e sulla vigilanza finanziaria del Cantone dei Grigioni
@@ -52,12 +55,8 @@ del 30 agosto 2007; CSC 710.100
 1
 
 710.600
-Art. 3 *
-Vigilanza, preventivo, versamento
-1
-Il finanziamento speciale lotteria intercantonale è soggetto alla vigilanza del Dipartimento dell'educazione, cultura e protezione dell'ambiente (Dipartimento) e all'alta
-vigilanza del Governo.
 2
+
 Il Dipartimento è competente della stesura del preventivo e del controllo del patrimonio, nonché del pagamento dei contributi.
 Art. 4
 Concessione di sussidi
@@ -94,16 +93,17 @@ i richiedenti non soddisfano le condizioni e gli oneri;
 d)
 il sussidio non è stato impiegato per attività nell'ambito della domanda sottoposta.
 
-2
-
-710.600
 2. Domande
 Art. 8
 Principi
 1
-Le domande di sussidio devono essere sottoposte per iscritto al Governo o al dipartimento al momento competente prima della messa in opera di eventuali progetti e
-provvedimenti, unitamente alla documentazione necessaria.
+Le domande di sussidio devono essere sottoposte al Dipartimento competente prima della messa in opera di eventuali progetti e provvedimenti, unitamente alla documentazione necessaria. Ordinazioni, lavori nonché provvedimenti possono essere effettuati solo in seguito alla garanzia del sussidio. *
+
 2
+
+710.600
+2
+
 Per la messa a pubblico concorso possono essere fissati i termini per la presentazione di una domanda.
 3
 Non sono considerate le domande presentate in ritardo.
@@ -123,30 +123,17 @@ Se la documentazione non è sufficiente per la valutazione della domanda, posson
 essere richieste ulteriori informazioni o documenti.
 
 3. Procedura
-Art. 10
-Protezione della natura e del patrimonio culturale
-1
-Per l'erogazione di sussidi a provvedimenti di protezione della natura e del patri monio culturale fanno stato le disposizioni particolari giusta gli articoli 9 e 10 della
-Legge sulla promozione della natura e del patrimonio culturale nel Cantone dei Grigioni1) nonché l'articolo 2 sgg. del Regolamento per l'erogazione di sussidi a provvedimenti della protezione della natura e del patrimonio culturale del 19 febbraio
-19912).
+Art. 10 *
+
+…
+
 Art. 11 *
 Esame della domanda
 1
-Il segretariato del Dipartimento esamina la completezza dei documenti allegati alla
-domanda nonché la conformità della domanda con i principi d'impiego del finanziamento speciale lotteria intercantonale.
+Il servizio competente esamina la completezza dei documenti allegati alla domanda
+nonché la conformità della domanda con i principi d'impiego del finanziamento speciale lotteria intercantonale. *
 2
-Esso può respingere una domanda se questa è incompleta o ovviamente non corrisponde ai principi d'impiego del finanziamento speciale. Su istanza del richiedente,
-il Dipartimento decide in merito al rinvio della domanda.
-
-1)
-2)
-
-CSC 496.000
-CSC 496.200
-
-3
-
-710.600
+Una domanda può essere respinta se è incompleta o manifestamente non corrisponde ai principi d'impiego del finanziamento speciale. Su istanza del richiedente, il Dipartimento decide in merito al rinvio della domanda. *
 Art. 12
 
 Decisione
@@ -161,7 +148,11 @@ Art. 13
 1
 Il Governo decide, su proposta del Dipartimento, in merito all'impiego delle ulteriori risorse dal finanziamento speciale lotteria intercantonale. *
 2
-In singoli casi il Dipartimento può concedere sussidi fino a franchi 10 000. *
+In singoli casi il Dipartimento può concedere sussidi fino a franchi 50 000. *
+
+3
+
+710.600
 Art. 14
 Versamento del sussidio
 1
@@ -195,6 +186,13 @@ Decisione
 25.09.2012
 25.09.2012
 25.09.2012
+04.12.2017
+04.12.2017
+04.12.2017
+04.12.2017
+04.12.2017
+04.12.2017
+04.12.2017
 
 Entrata in vigore
 01.01.1998
@@ -210,6 +208,13 @@ Entrata in vigore
 01.12.2012
 01.12.2012
 01.12.2012
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Elemento
 atto normativo
@@ -225,6 +230,13 @@ Art. 4 cpv. 1
 Art. 7 cpv. 1, a)
 Art. 11
 Art. 13 cpv. 1
+Art. 1 cpv. 1
+Art. 2 cpv. 3
+Art. 8 cpv. 1
+Art. 10
+Art. 11 cpv. 1
+Art. 11 cpv. 2
+Art. 13 cpv. 2
 
 Cambiamento
 prima versione
@@ -240,9 +252,22 @@ modifica
 modifica
 revisione totale
 modifica
+modifica
+abrogazione
+modifica
+abrogazione
+modifica
+modifica
+modifica
 
 Rimando AGS
--
+2017-040
+2017-040
+2017-040
+2017-040
+2017-040
+2017-040
+2017-040
 
 5
 
@@ -253,15 +278,22 @@ Elemento
 atto normativo
 titolo dell'atto normativo
 Art. 1
+Art. 1 cpv. 1
 Art. 2 cpv. 1
 Art. 2 cpv. 2
+Art. 2 cpv. 3
 Art. 3
 Art. 4 cpv. 1
 Art. 7 cpv. 1, a)
+Art. 8 cpv. 1
+Art. 10
 Art. 11
+Art. 11 cpv. 1
+Art. 11 cpv. 2
 Art. 12 cpv. 1
 Art. 12 cpv. 2
 Art. 13 cpv. 1
+Art. 13 cpv. 2
 Art. 13 cpv. 2
 
 6
@@ -270,31 +302,45 @@ Decisione
 17.03.1998
 25.09.2012
 25.09.2012
+04.12.2017
+25.09.2012
+25.09.2012
+04.12.2017
 25.09.2012
 25.09.2012
 25.09.2012
+04.12.2017
+04.12.2017
 25.09.2012
-25.09.2012
-25.09.2012
+04.12.2017
+04.12.2017
 28.10.2008
 28.10.2008
 25.09.2012
 28.10.2008
+04.12.2017
 
 Entrata in vigore
 01.01.1998
 01.12.2012
 01.12.2012
+01.01.2018
+01.12.2012
+01.12.2012
+01.01.2018
 01.12.2012
 01.12.2012
 01.12.2012
+01.01.2018
+01.01.2018
 01.12.2012
-01.12.2012
-01.12.2012
+01.01.2018
+01.01.2018
 01.01.2009
 01.01.2009
 01.12.2012
 01.01.2009
+01.01.2018
 
 Cambiamento
 prima versione
@@ -302,14 +348,27 @@ modifica
 revisione totale
 modifica
 modifica
+modifica
+abrogazione
 revisione totale
 modifica
 modifica
+modifica
+abrogazione
 revisione totale
+modifica
+modifica
 modifica
 introduzione
 modifica
 modifica
+modifica
 
 Rimando AGS
--
+2017-040
+2017-040
+2017-040
+2017-040
+2017-040
+2017-040
+2017-040
