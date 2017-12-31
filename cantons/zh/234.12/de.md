@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "234.12"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/234.12-069.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/234.12-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22188"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -32,7 +32,7 @@ Zuständige Direktion im Sinne von § 4 lit. b EG BewG[^2] ist die Volkswirtscha
 
 <sup>3</sup> Der Bezirksrat gibt dem Grundbuchamt oder dem Handelsregisteramt Kenntnis von den eingehenden Gesuchen.
 
-<sup>4</sup> Vor der Erteilung einer Bewilligung holt der Bezirksrat in der Regel eine Stellungnahme des Gemeinderates ein.
+<sup>4</sup> Vor der Erteilung einer Bewilligung holt der Bezirksrat in der Regel eine Stellungnahme des Gemeindevorstands[^3] ein.
 
 <sup>5</sup> Entscheide des Bezirksrates sind der Volkswirtschaftsdirektion kostenlos in vierfacher Ausfertigung unter Beilage der Akten mitzuteilen.
 
@@ -48,3 +48,4 @@ Diese Verordnung tritt am 1. Juli 2010 in Kraft.
 
 [^1]: OS 65, 287; Begründung siehe ABl 2010, 1127.
 [^2]: LS 234.1.
+[^3]: Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
