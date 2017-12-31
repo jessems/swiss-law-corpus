@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "341.11"
 title: "Verordnung zum Gesetz über die Motorfahrzeugsteuer"
 lang: "de"
-version: "2014-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/341.11/versions/1841/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/341.11/versions/2822/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2726"
 format: "lexwork"
 ---
@@ -13,19 +13,19 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die Motorfahrzeugsteuer
 
-Vom 21.01.2014 (Stand 01.01.2014)
+Vom 21.01.2014 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
 
 beschliesst:
 
 ###### § 1 Bezahlung der Motorfahrzeugsteuer
 
-<sup>1</sup> In begründeten Fällen kann die Bezahlung der Motorfahrzeugsteuer für Fahrzeuge gemäss § 7 Absatz 1 Buchstaben e und f des Gesetzes über die Motorfahrzeugsteuer und deren Anhänger ausnahmsweise in halbjährlichen Raten bewilligt werden.
+<sup>1</sup> In begründeten Fällen kann die Bezahlung der Motorfahrzeugsteuer für Fahrzeuge gemäss § 7 Abs. 1 Bst. e und f des Gesetzes über die Motorfahrzeugsteuer und deren Anhänger ausnahmsweise in halbjährlichen Raten bewilligt werden.
 
-<sup>2</sup> Pro Rate ist ein Zuschlag von CHF 15 zu entrichten.
+<sup>2</sup> Pro Rate ist ein Zuschlag von CHF 15.– zu entrichten.
 
 <sup>3</sup> Gesuche um halbjährliche Ratenzahlung werden in der Regel bewilligt, wenn den bisherigen Verpflichtungen ohne Verzug nachgekommen wurde.
 
@@ -39,32 +39,47 @@ beschliesst:
 
 <sup>3</sup> Die Motorfahrzeugsteuer wird auf ganze Franken ab- oder aufgerundet.
 
-###### § 3 Steuerermässigungen für Personenwagen
+###### § 3 Steuerermässigungen für Personenwagen mit 1. In-Verkehr-Setzung ab 1. Januar 2014 \*
 
-<sup>1</sup> Für Personenwagen mit weniger als 120 g CO2-Ausstoss je Kilometer werden folgende Steuerermässigungen gewährt, wobei die jährliche Verkehrssteuer in jedem Fall mindestens CHF 60 beträgt:
+<sup>1</sup> Für Personenwagen mit 1. In-Verkehr-Setzung ab 1. Januar 2014 und mit weniger als 120 g CO₂-Ausstoss je Kilometer werden folgende Steuerermässigungen gewährt, wobei die jährliche Verkehrssteuer in jedem Fall mindestens CHF 60 beträgt: \*
 
-- a. 119 bis 110 g CO2 je Kilometer CHF 150;
-- b. weniger als 110 g CO2 je Kilometer CHF 300.
+- a. \* 119–110 g CO₂ je Kilometer
+- b. \* weniger als 110 g CO₂ je Kilometer
 
-###### § 4 Steuerzuschläge für Personenwagen
+###### § 3a \* Steuerermässigungen für Personenwagen mit 1. In-Verkehr-Setzung ab 1. Januar 2018
 
-<sup>1</sup> Für Personenwagen mit mehr als 139 g CO2-Ausstoss je Kilometer werden folgende Steuerzuschläge erhoben:
+<sup>1</sup> Für Personenwagen mit 1. In-Verkehr-Setzung ab 1. Januar 2018 und mit weniger als 105 g CO₂-Ausstoss je Kilometer werden folgende Steuerermässigungen gewährt, wobei die jährliche Verkehrssteuer in jedem Fall mindestens CHF 60 beträgt:
 
-- a. 140 bis 159 g CO2 je Kilometer CHF 75;
-- b. 160 bis 179 g CO2 je Kilometer CHF 150;
-- c. über 179 g CO2 je Kilometer CHF 300.
+- a. 104–95 g CO₂ je Kilometer
+- b. weniger als 95 g CO₂ je Kilometer
+
+###### § 4 Steuerzuschläge für Personenwagen mit 1. In-Verkehr-Setzung ab 1. Januar 2014 \*
+
+<sup>1</sup> Für Personenwagen mit 1. In-Verkehr-Setzung ab 1. Januar 2014 und mit mehr als 139 g CO₂-Ausstoss je Kilometer werden folgende Steuerzuschläge erhoben: \*
+
+- a. \* 140–159 g CO₂ je Kilometer
+- b. \* 160–179 g CO₂ je Kilometer
+- c. \* über 179 g CO₂ je Kilometer
+
+###### § 4a \* Steuerzuschläge für Personenwagen mit 1. In-Verkehr-Setzung ab 1. Januar 2018
+
+<sup>1</sup> Für Personenwagen mit 1. In-Verkehr-Setzung ab 1. Januar 2018 mit mehr als 129 g CO₂-Ausstoss je Kilometer werden folgende Steuerzuschläge erhoben:
+
+- a. 130–144 g CO₂ je Kilometer
+- b. 145–159 g CO₂ je Kilometer
+- c. über 159 g CO₂ je Kilometer
 
 ###### § 5 Steuerermässigung für Lastwagen und Sattelschlepper
 
-<sup>1</sup> Für Lastwagen und Sattelschlepper mit EURO6-Abgasnorm und besser wird eine Steuerermässigung von 25% gewährt.
+<sup>1</sup> Für Lastwagen und Sattelschlepper mit EURO6-Abgasnorm und besser wird eine Steuerermässigung von 25 % gewährt.
 
 ###### § 6 Steuerzuschläge für Lastwagen und Sattelschlepper
 
-<sup>1</sup> Für Lastwagen und Sattelschlepper, welche nicht mindestens die EURO3-Abgasnorm erfüllen, wird ein Steuerzuschlag von 25% erhoben.
+<sup>1</sup> Für Lastwagen und Sattelschlepper, welche nicht mindestens die EURO3-Abgasnorm erfüllen, wird ein Steuerzuschlag von 25 % erhoben.
 
 ###### § 7 Rückerstattung der Motorfahrzeugsteuer
 
-<sup>1</sup> Rückerstattungen der Motorfahrzeugsteuer werden nur bei Beträgen ab CHF 30 vorgenommen. Beträge unter CHF 30 werden ohne Verzinsung gutgeschrieben.
+<sup>1</sup> Rückerstattungen der Motorfahrzeugsteuer werden nur bei Beträgen ab CHF 30.– vorgenommen. Beträge unter CHF 30.– werden ohne Verzinsung gutgeschrieben.
 
 ###### § 8 Befreiung von der Motorfahrzeugsteuer
 
@@ -78,7 +93,7 @@ beschliesst:
 
 ###### § 9 Teilweise Befreiung von der Motorfahrzeugsteuer
 
-<sup>1</sup> Vom Bund konzessionierte Kursfahrzeuge des öffentlichen Verkehrs (Automobilkonzession I), mit denen konzessionierte und private Fahrten ausgeführt werden, sind zu 90% von der Motorfahrzeugsteuer befreit.
+<sup>1</sup> Vom Bund konzessionierte Kursfahrzeuge des öffentlichen Verkehrs (Automobilkonzession I), mit denen konzessionierte und private Fahrten ausgeführt werden, sind zu 90 % von der Motorfahrzeugsteuer befreit.
 
 GS 2014.007
 
@@ -87,12 +102,34 @@ GS 2014.007
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 21.01.2014 | 01.01.2014 | Erlass | Erstfassung | GS 2014.007 |
+| 20.06.2017 | 01.01.2018 | § 3 | Titel geändert | GS 2017.036 |
+| 20.06.2017 | 01.01.2018 | § 3 Abs. 1 | geändert | GS 2017.036 |
+| 20.06.2017 | 01.01.2018 | § 3 Abs. 1, Bst. a. | geändert | GS 2017.036 |
+| 20.06.2017 | 01.01.2018 | § 3 Abs. 1, Bst. b. | geändert | GS 2017.036 |
+| 20.06.2017 | 01.01.2018 | § 3a | eingefügt | GS 2017.036 |
+| 20.06.2017 | 01.01.2018 | § 4 | Titel geändert | GS 2017.036 |
+| 20.06.2017 | 01.01.2018 | § 4 Abs. 1 | geändert | GS 2017.036 |
+| 20.06.2017 | 01.01.2018 | § 4 Abs. 1, Bst. a. | geändert | GS 2017.036 |
+| 20.06.2017 | 01.01.2018 | § 4 Abs. 1, Bst. b. | geändert | GS 2017.036 |
+| 20.06.2017 | 01.01.2018 | § 4 Abs. 1, Bst. c. | geändert | GS 2017.036 |
+| 20.06.2017 | 01.01.2018 | § 4a | eingefügt | GS 2017.036 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 21.01.2014 | 01.01.2014 | Erstfassung | GS 2014.007 |
+| § 3 | 20.06.2017 | 01.01.2018 | Titel geändert | GS 2017.036 |
+| § 3 Abs. 1 | 20.06.2017 | 01.01.2018 | geändert | GS 2017.036 |
+| § 3 Abs. 1, Bst. a. | 20.06.2017 | 01.01.2018 | geändert | GS 2017.036 |
+| § 3 Abs. 1, Bst. b. | 20.06.2017 | 01.01.2018 | geändert | GS 2017.036 |
+| § 3a | 20.06.2017 | 01.01.2018 | eingefügt | GS 2017.036 |
+| § 4 | 20.06.2017 | 01.01.2018 | Titel geändert | GS 2017.036 |
+| § 4 Abs. 1 | 20.06.2017 | 01.01.2018 | geändert | GS 2017.036 |
+| § 4 Abs. 1, Bst. a. | 20.06.2017 | 01.01.2018 | geändert | GS 2017.036 |
+| § 4 Abs. 1, Bst. b. | 20.06.2017 | 01.01.2018 | geändert | GS 2017.036 |
+| § 4 Abs. 1, Bst. c. | 20.06.2017 | 01.01.2018 | geändert | GS 2017.036 |
+| § 4a | 20.06.2017 | 01.01.2018 | eingefügt | GS 2017.036 |
 
-[^1]: GS 29.276, SGS 100
+[^1]: SGS 100
 [^2]: SR 741.51
