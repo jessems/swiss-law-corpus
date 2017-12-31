@@ -1,25 +1,25 @@
 ---
 jurisdiction: "LU"
 number: "843"
-title: "Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände"
+title: "Kantonale Lebensmittelverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/843/versions/2632/show_as_json"
+version: "2018-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/843/versions/3202/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11086"
 format: "lexwork"
 ---
 
 843
 
-Vollzugsverordnung<br>zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände
+Kantonale Lebensmittelverordnung \*
 
-(kantonale Lebensmittelverordnung)
+(KLMV)
 
-vom 05.12.1995 (Stand 01.01.2016)
+vom 05.12.1995 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 39 des Lebensmittelgesetzes vom 9. Oktober 1992[^1], Artikel 21 Absatz 2 der GUB/GGA-Verordnung vom 28. Mai 1997[^2], Artikel 34 Absatz 1 der Bio-Verordnung vom 22. September 1997[^3], Artikel 13 der Berg- und Alp-Verordnung vom 8. November 2006[^4], Artikel 7 Absatz 1 der Verordnung über die Primärproduktion vom 23. November 2005[^5] und Artikel 14 der Landwirtschaftlichen Deklarationsverordnung vom 26. November 2003[^6],
+gestützt auf Artikel 50 des Lebensmittelgesetzes vom 20. Juni 2014[^1], Artikel 21c Absatz 1 der GUB/GGA-Verordnung vom 28. Mai 1997[^2], Artikel 34 Absatz 1 der Bio-Verordnung vom 22. September 1997[^3], Artikel 14 Absatz 1 der Berg- und Alp-Verordnung vom 25. Mai 2011[^4], Artikel 7 Absatz 1 der Verordnung über die Primärproduktion vom 23. November 2005[^5], Artikel 14 der Landwirtschaftlichen Deklarationsverordnung vom 26. November 2003[^6], Artikel 6 Absatz 3 der Eierverordnung vom 26. November 2003[^7] und Artikel 14 der Verordnung über das Inverkehrbringen von Produkten nach ausländischen Vorschriften vom 19. Mai 2010[^8],
 
 auf Antrag des Gesundheits- und Sozialdepartementes, \*
 
@@ -31,7 +31,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung regelt den Vollzug der Lebensmittelgesetzgebung.
 
-<sup>2</sup> Ausgenommen sind die Bereiche Primärproduktion von Lebensmitteln tierischer Herkunft, Schlachtung, Schlachttier- und Fleischuntersuchung sowie Fleischverarbeitung und -lagerung, soweit sie mit einem Schlachtbetrieb direkt verbunden sind oder losgelöst von einem Verkaufsbetrieb erfolgen. Diese Bereiche regelt die Kantonale Fleischhygieneverordnung vom 21. Juni 1996[^7]. \*
+<sup>2</sup> Ausgenommen sind die Bereiche Primärproduktion von Lebensmitteln tierischer Herkunft, Schlachtung, Schlachttier- und Fleischuntersuchung. Die Fleischverarbeitung und -lagerung sind ebenfalls ausgenommen, soweit sie mit einem Schlachtbetrieb direkt verbunden sind oder losgelöst von einem Verkaufsbetrieb erfolgen. Diese Bereiche regelt die Kantonale Fleischhygieneverordnung vom 21. Juni 1996[^9]. \*
 
 # 2 Organisation und Zuständigkeit
 
@@ -41,7 +41,7 @@ beschliesst:
 
 ###### § 3 Vollzugsbehörde
 
-<sup>1</sup> Die zuständige Vollzugsbehörde gemäss eidgenössischer Lebensmittelgesetzgebung ist der Kantonschemiker oder die Kantonschemikerin.
+<sup>1</sup> Die zuständige Vollzugsbehörde gemäss eidgenössischer Lebensmittelgesetzgebung ist die Dienststelle Lebensmittelkontrolle und Verbraucherschutz. \*
 
 ###### § 4 Kontrollorgane
 
@@ -53,9 +53,9 @@ beschliesst:
 
 <sup>2</sup> Für besondere Kontrollen kann der Kantonschemiker oder die Kantonschemikerin weitere Kontrollorgane einsetzen.
 
-<sup>3</sup> Als Kontrollorgane können nur Personen eingesetzt werden, welche die Voraussetzungen gemäss der eidgenössischen Verordnung über die Vollzugspersonen im Lebensmittelbereich vom 9. November 2011[^8] erfüllen. \*
+<sup>3</sup> Als Kontrollorgane können nur Personen eingesetzt werden, welche die Voraussetzungen gemäss der eidgenössischen Verordnung über den Vollzug der Lebensmittelgesetzgebung (LMVV) vom 16. Dezember 2016[^10] erfüllen. \*
 
-###### § 5 Dienststelle Lebensmittelkontrolle und Verbraucherschutz[^9]
+###### § 5 Dienststelle Lebensmittelkontrolle und Verbraucherschutz[^11]
 
 <sup>1</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz untersucht die zu Kontrollzwecken genommenen Proben und beurteilt sie hinsichtlich der Ziele der Lebensmittelgesetzgebung.
 
@@ -63,17 +63,17 @@ beschliesst:
 
 <sup>3</sup> Soweit es Kapazität und Infrastruktur zulassen, kann die Dienststelle Lebensmittelkontrolle und Verbraucherschutz auch Untersuchungen für andere Amtsstellen und Private durchführen. Sie erhebt dafür kostendeckende Gebühren.
 
-<sup>4</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz ist die zuständige kantonale Vollzugsbehörde im Sinn von Artikel 7 der Landwirtschaftlichen Deklarationsverordnung. \*
+<sup>4</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz ist die zuständige kantonale Vollzugsbehörde im Sinn von Artikel 14 der Landwirtschaftlichen Deklarationsverordnung[^12]. \*
 
 ###### § 6 Kantonschemiker / Kantonschemikerin
 
-<sup>1</sup> Der Kantonschemiker oder die Kantonschemikerin leitet die Lebensmittelkontrolle in seinem oder ihrem Bereich, koordiniert die Tätigkeit der übrigen Kontrollorgane und sorgt für deren Aus- und Weiterbildung. \*
+<sup>1</sup> Der Kantonschemiker oder die Kantonschemikerin leitet die Lebensmittelkontrolle in seinem oder ihrem Bereich, koordiniert die Tätigkeit der übrigen Kontrollorgane und sorgt für deren Aus- und Weiterbildung. Er oder sie ist fachlich unabhängig. \*
 
 <sup>2</sup> … \*
 
 ###### § 7 Lebensmittelinspektoren und -inspektorinnen sowie Lebensmittel- kontrolleure und -kontrolleurinnen \*
 
-<sup>1</sup> Die Lebensmittelinspektoren und -inspektorinnen sowie die Lebensmittelkontrolleure und -kontrolleurinnen kontrollieren die Betriebe in ihrem Zuständigkeitsbereich regelmässig und risikobasiert gemäss den eidgenössischen Vorschriften und den Weisungen der Dienststelle Lebensmittelkontrolle und Verbraucherschutz. \*
+<sup>1</sup> Die Lebensmittelinspektoren und -inspektorinnen sowie die Lebensmittelkontrolleure und -kontrolleurinnen erfüllen die ihnen durch die Dienststelle Lebensmittelkontrolle und Verbraucherschutz übertragenen Aufgaben. \*
 
 <sup>2</sup> … \*
 
@@ -97,15 +97,15 @@ beschliesst:
 
 ###### § 12 \* Gebühren und Auslagen
 
-<sup>1</sup> Gebühren und Auslagen werden erhoben für
+<sup>1</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz erhebt Gebühren und Auslagen für Amtshandlungen nach Artikel 58 Absatz 2 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 20. Juni 2014[^13]. \*
 
-- a. Kontrollen, die zu Beanstandungen führen,
-- b. besondere Dienstleistungen und Kontrollen, die nicht von Amtes wegen durchgeführt werden und einen Aufwand verursachen, der über die übliche Kontrolltätigkeit hinausgeht,
-- c. Bewilligungen.
+- a. \* …
+- b. \* …
+- c. \* …
 
-<sup>2</sup> Für Kontrollen, die zu Beanstandungen führen, gilt der Gebührenrahmen nach Artikel 75 der eidgenössischen Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 2005[^10].
+<sup>2</sup> Für Kontrollen, die zu Beanstandungen führen, gilt der Gebührenrahmen nach Artikel 113 LMVV. \*
 
-<sup>3</sup> Für besondere Dienstleistungen und Kontrollen nach Absatz 1b, wie beispielsweise Etiketten- und Planbeurteilungen, und für besondere Aufwendungen bei Inspektionen, wie beispielsweise Fotografien und erweiterte Abklärungen, beträgt der Stundenansatz 80 bis 170 Franken.
+<sup>3</sup> Für besondere Dienstleistungen und Kontrollen, die nicht von Amtes wegen durchgeführt werden, wie beispielsweise Etiketten- und Planbeurteilungen, sowie für besondere Aufwendungen bei Inspektionen, wie beispielsweise Fotografien und erweiterte Abklärungen, beträgt der Stundenansatz 80 bis 170 Franken. \*
 
 <sup>4</sup> Die Gebührenhöhe für Laboruntersuchungen bemisst sich nach dem vom Verband der Kantonschemiker der Schweiz erarbeiteten Gebührentarif. Der Wert eines Aufwandpunktes beträgt Fr. 2.20. \*
 
@@ -115,13 +115,13 @@ beschliesst:
 - b. erster beanstandeter Sachverhalt bei Inspektionen
 - c. jeder weitere beanstandete Sachverhalt
 
-<sup>6</sup> Im Übrigen gelten der Gebührentarif und die Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^11].
+<sup>6</sup> Im Übrigen gelten der Gebührentarif und die Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^14].
 
 # 4 Rechtsschutz
 
 ###### § 13 \* Rechtsmittel
 
-<sup>1</sup> Gegen Verfügungen der Kontrollorgane der Lebensmittelkontrolle sowie der Prüfungskommission für Lebensmittelkontrolleure und -kontrolleurinnen kann innerhalb von fünf Tagen schriftlich und begründet Einsprache bei der Dienststelle Lebensmittelkontrolle und Verbraucherschutz erhoben werden. Das Rechtsmittelverfahren gegen den Einspracheentscheid bestimmt sich nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^12], soweit das eidgenössische Recht nichts anderes vorsieht.
+<sup>1</sup> Gegen Verfügungen der Kontrollorgane der Lebensmittelkontrolle sowie der Prüfungskommission für Lebensmittelkontrolleure und -kontrolleurinnen kann innerhalb von fünf Tagen schriftlich und begründet Einsprache bei der Dienststelle Lebensmittelkontrolle und Verbraucherschutz erhoben werden. Das Rechtsmittelverfahren gegen den Einspracheentscheid bestimmt sich nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^15], soweit das eidgenössische Recht nichts anderes vorsieht.
 
 ###### § 14 Aufschiebende Wirkung
 
@@ -129,17 +129,17 @@ beschliesst:
 
 ###### § 15 Verfahren
 
-<sup>1</sup> Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^13].
+<sup>1</sup> Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^16].
 
 ###### § 16 Haftung
 
-<sup>1</sup> Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des kantonalen Haftungsgesetzes vom 13. September 1988[^14].
+<sup>1</sup> Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des kantonalen Haftungsgesetzes vom 13. September 1988[^17].
 
 # 5 Schlussbestimmungen
 
 ###### § 17 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Vollziehungsverordnung zum Bundesgesetz betreffend den Verkehr mit Lebensmitteln und Gebrauchsgegenständen vom 26. Juli 1968[^15] wird aufgehoben.
+<sup>1</sup> Die Vollziehungsverordnung zum Bundesgesetz betreffend den Verkehr mit Lebensmitteln und Gebrauchsgegenständen vom 26. Juli 1968[^18] wird aufgehoben.
 
 ###### § 18 Inkrafttreten
 
@@ -152,16 +152,24 @@ G 1995 477
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 05.12.1995 | 01.01.1996 | Erstfassung | G 1995 477 |
+| Erlasstitel | 19.12.2017 | 01.01.2018 | geändert | G 2017-117 |
 | Ingress | 24.04.2007 | 01.01.2008 | geändert | G 2007 48 |
+| Ingress | 19.12.2017 | 01.01.2018 | geändert | G 2017-117 |
 | § 1 Abs. 2 | 24.04.2007 | 01.01.2008 | geändert | G 2007 48 |
+| § 1 Abs. 2 | 19.12.2017 | 01.01.2018 | geändert | G 2017-117 |
+| § 3 Abs. 1 | 19.12.2017 | 01.01.2018 | geändert | G 2017-117 |
 | § 4 Abs. 3 | 24.04.2007 | 01.01.2008 | geändert | G 2007 48 |
 | § 4 Abs. 3 | 10.11.2015 | 01.01.2016 | geändert | G 2015 317 |
+| § 4 Abs. 3 | 19.12.2017 | 01.01.2018 | geändert | G 2017-117 |
 | § 5 Abs. 4 | 21.03.2000 | 01.04.2000 | eingefügt | G 2000 166 |
+| § 5 Abs. 4 | 19.12.2017 | 01.01.2018 | geändert | G 2017-117 |
 | § 6 Abs. 1 | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
+| § 6 Abs. 1 | 19.12.2017 | 01.01.2018 | geändert | G 2017-117 |
 | § 6 Abs. 2 | 24.04.2007 | 01.01.2008 | eingefügt | G 2007 48 |
 | § 6 Abs. 2 | 10.11.2015 | 01.01.2016 | aufgehoben | G 2015 317 |
 | § 7 | 10.11.2015 | 01.01.2016 | Titel geändert | G 2015 317 |
 | § 7 Abs. 1 | 10.11.2015 | 01.01.2016 | geändert | G 2015 317 |
+| § 7 Abs. 1 | 19.12.2017 | 01.01.2018 | geändert | G 2017-117 |
 | § 7 Abs. 2 | 10.11.2015 | 01.01.2016 | aufgehoben | G 2015 317 |
 | § 8 | 10.11.2015 | 01.01.2016 | aufgehoben | G 2015 317 |
 | § 8 Abs. 2 | 24.04.2007 | 01.01.2008 | aufgehoben | G 2007 48 |
@@ -170,6 +178,12 @@ G 1995 477
 | § 8 Abs. 5 | 24.04.2007 | 01.01.2008 | aufgehoben | G 2007 48 |
 | § 9 Abs. 1 | 24.04.2007 | 01.01.2008 | aufgehoben | G 2007 48 |
 | § 12 | 24.04.2007 | 01.01.2008 | geändert | G 2007 48 |
+| § 12 Abs. 1 | 19.12.2017 | 01.01.2018 | geändert | G 2017-117 |
+| § 12 Abs. 1, a. | 19.12.2017 | 01.01.2018 | aufgehoben | G 2017-117 |
+| § 12 Abs. 1, b. | 19.12.2017 | 01.01.2018 | aufgehoben | G 2017-117 |
+| § 12 Abs. 1, c. | 19.12.2017 | 01.01.2018 | aufgehoben | G 2017-117 |
+| § 12 Abs. 2 | 19.12.2017 | 01.01.2018 | geändert | G 2017-117 |
+| § 12 Abs. 3 | 19.12.2017 | 01.01.2018 | geändert | G 2017-117 |
 | § 12 Abs. 4 | 10.11.2015 | 01.01.2016 | geändert | G 2015 317 |
 | § 13 | 24.04.2007 | 01.01.2008 | geändert | G 2007 48 |
 
@@ -198,19 +212,36 @@ G 1995 477
 | 10.11.2015 | 01.01.2016 | § 7 Abs. 2 | aufgehoben | G 2015 317 |
 | 10.11.2015 | 01.01.2016 | § 8 | aufgehoben | G 2015 317 |
 | 10.11.2015 | 01.01.2016 | § 12 Abs. 4 | geändert | G 2015 317 |
+| 19.12.2017 | 01.01.2018 | Erlasstitel | geändert | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | Ingress | geändert | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 1 Abs. 2 | geändert | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 3 Abs. 1 | geändert | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 4 Abs. 3 | geändert | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 5 Abs. 4 | geändert | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 6 Abs. 1 | geändert | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 7 Abs. 1 | geändert | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 12 Abs. 1 | geändert | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 12 Abs. 1, a. | aufgehoben | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 12 Abs. 1, b. | aufgehoben | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 12 Abs. 1, c. | aufgehoben | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 12 Abs. 2 | geändert | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 12 Abs. 3 | geändert | G 2017-117 |
 
 [^1]: SR 817.0
 [^2]: SR 910.12
 [^3]: SR 910.18
 [^4]: SR 910.19
 [^5]: SR 916.020
-[^6]: SR 916.51. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^7]: SRL Nr. 844
-[^8]: SR 817.042
-[^9]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in den §§ 5, 8, 11 und 13 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
-[^10]: SR 817.02
-[^11]: SRL Nr. 681
-[^12]: SRL Nr. 40
-[^13]: SRL Nr. 40
-[^14]: SRL Nr. 23
-[^15]: V XVII 549 (SRL Nr. 843)
+[^6]: SR 916.51
+[^7]: SR 916.371
+[^8]: SR 946.513.8
+[^9]: SRL Nr. 844
+[^10]: SR 817.042
+[^11]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in den §§ 5, 8, 11 und 13 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
+[^12]: SR 916.51
+[^13]: SR 817.0
+[^14]: SRL Nr. 681
+[^15]: SRL Nr. 40
+[^16]: SRL Nr. 40
+[^17]: SRL Nr. 23
+[^18]: V XVII 549 (SRL Nr. 843)
