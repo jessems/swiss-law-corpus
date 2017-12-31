@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/79377/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/79380/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. Oktober 2017)
+vom 4. Januar 2011 (Stand 1. Januar 2018)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -33,18 +33,22 @@ Mitarbeiterinnen und Mitarbeiter handeln im Namen der Staatskanzlei, des Departe
 
 Vorbehalten bleibt die besondere Ermächtigung in weiteren Erlassen.
 
+Die vorgesetzte Stelle sowie die Stellvertreterin oder der Stellvertreter der nach
+Abs. 1 ermächtigten Mitarbeiterinnen oder Mitarbeiter verfügen über dieselben
+Handlungsbefugnisse.*
+3
+
 Art. 2
 
 b) Verwaltungsrechtspflege
 1. Leiterin oder Leiter des Rechtsdienstes
 
-Die Leiterin oder der Leiter des Rechtsdienstes:
-a) handelt für das Departement:
+Die Leiterin oder der Leiter des Rechtsdienstes des Departementes oder des mit
+der Angelegenheit betrauten Amtes:*
+a)* handelt, unter Vorbehalt von Art. 43 bis Abs. 2 Bst. d des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 19653, für das Departement:
 1. wenn dieses die Regierung in Verwaltungsverfahren und in Verfahren der
 Verwaltungsrechtspflege vertritt;
 2. wenn Verfügungen oder Entscheide des Departementes angefochten werden;
-b) schreibt Verfahren nach Art. 57 und Art. 96 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 19653 ab, wenn Kosten zu erheben oder zu
-verlegen sind;
 1
 
 1
@@ -58,18 +62,18 @@ sGS 951.1.
 nGS 46–2
 
 141.41
-c)
-
-erlässt für das Departement aufsichtsrechtliche Genehmigungen und Bewilligungen nach dem Gemeindegesetz vom 21. April 20094, soweit nach dem Anhang zu diesem Erlass nicht andere Mitarbeiterinnen oder Mitarbeiter dazu
+b) schreibt Verfahren nach Art. 57 und Art. 96 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 19654 ab, wenn Kosten zu erheben oder zu
+verlegen sind;
+c) erlässt für das Departement aufsichtsrechtliche Genehmigungen und Bewilligungen nach dem Gemeindegesetz vom 21. April 20095, soweit nach dem Anhang zu diesem Erlass nicht andere Mitarbeiterinnen oder Mitarbeiter dazu
 ermächtigt sind;
 d) ermächtigt zur Aussage und Aktenedition nach Art. 166 Abs. 1 Bst. c der
-Schweizerischen Zivilprozessordnung vom 19. Dezember 20085 sowie
-Art. 170 Abs. 2 und 3 und Art. 194 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007.6
+Schweizerischen Zivilprozessordnung vom 19. Dezember 20086 sowie
+Art. 170 Abs. 2 und 3 und Art. 194 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007.7
 Art. 3
 
 2. Sachbearbeiterin oder Sachbearbeiter
 
-Die Sachbearbeiterin oder der Sachbearbeiter trifft verfahrensleitende Anordnungen nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 (VRP)7,
+Die Sachbearbeiterin oder der Sachbearbeiter trifft verfahrensleitende Anordnungen nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 (VRP)8,
 insbesondere:
 a) Ermittlung des Sachverhalts und Erhebung der Beweise nach Art. 12 VRP;
 b) Fristansetzung nach Art. 17 Abs. 1, Art. 48 Abs. 2 und Art. 50 Abs. 2 VRP;
@@ -92,18 +96,6 @@ Die Staatskanzlei bescheinigt, ob bei der Regierung Verfügungen oder Entscheide
 der Vorinstanz angefochten wurden.
 2
 
-Art. 5
-
-Verfügungen im öffentlichen Beschaffungswesen
-
-Soweit nach dem Anhang zu diesem Erlass nicht andere Mitarbeiterinnen oder
-Mitarbeiter dazu ermächtigt sind, erlässt die Amtsleiterin oder der Amtsleiter für
-das Departement Verfügungen nach der Verordnung über das öffentliche Beschaffungswesen vom 21. April 19988 über:
-a) Verzeichnisse über geeignete Anbieter;
-b) Ausschreibung, Auswahl und Ausschluss von Anbieterinnen und Anbietern;
-c) den Abbruch des Verfahrens.
-1
-
 4
 5
 6
@@ -112,24 +104,58 @@ c) den Abbruch des Verfahrens.
 
 2
 
+sGS 951.1.
 sGS 151.2.
 SR 272.
 SR 312.0.
 sGS 951.1.
-sGS 841.11.
 
 141.41
+Art. 5
+
+d) besondere Ermächtigungen
+1. Verfügungen im öffentlichen Beschaffungswesen*
+
+Soweit nach dem Anhang zu diesem Erlass nicht andere Mitarbeiterinnen oder
+Mitarbeiter dazu ermächtigt sind, erlässt die Amtsleiterin oder der Amtsleiter für
+das Departement Verfügungen nach der Verordnung über das öffentliche Beschaffungswesen vom 21. April 19989 über:
+a) Verzeichnisse über geeignete Anbieter;
+b)* die Ausschreibung sowie die Auswahl und den Ausschluss von Anbieterinnen
+und Anbietern;
+c) den Abbruch des Verfahrens.
+1
+
+Art. 5a*
+
+2. Zahlungsbefehle gegen den Kanton
+
+Die Generalsekretärin oder der Generalsekretär des Departementes oder die
+Staatssekretärin oder der Staatssekretär:
+a) nimmt Zahlungsbefehle gegen den Kanton entgegen;
+b) ist ermächtigt, Rechtsvorschlag zu erheben.
+1
+
 Art. 6
 
-Vermittlungsvorstand
+3. Vermittlungsvorstand*
 
-Die Sachbearbeiterin oder der Sachbearbeiter vertritt das Departement am Vermittlungsvorstand in Verfahren nach dem Verantwortlichkeitsgesetz vom 7. Dezember 1959.9
+Die Sachbearbeiterin oder der Sachbearbeiter vertritt das Departement oder die
+Staatskanzlei am Vermittlungsvorstand in Verfahren nach dem Verantwortlichkeitsgesetz vom 7. Dezember 1959.10*
+1
+
+Art. 6a*
+
+4. Verjährungsverzicht
+
+Die Generalsekretärin oder der Generalsekretär des Departementes oder die
+Staatssekretärin oder der Staatssekretär gibt die Erklärung des Verzichts auf Erhebung der Verjährungseinrede nach Art. 4 Abs. 2 des Verantwortlichkeitsgesetzes
+vom 7. Dezember 195911 ab.
 1
 
 Art. 7
 1
 
-Die Ermächtigungsverordnung vom 22. Juni 200410 wird aufgehoben.
+Die Ermächtigungsverordnung vom 22. Juni 200412 wird aufgehoben.
 
 Art. 8
 1
@@ -142,7 +168,11 @@ Dieser Erlass wird ab 1. Februar 2011 angewendet.
 
 9
 10
+11
+12
 
+sGS 841.11.
+sGS 161.1.
 sGS 161.1.
 nGS 45–2 (sGS 141.41).
 
@@ -153,29 +183,63 @@ nGS 45–2 (sGS 141.41).
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 1, Abs. 3
+Art. 2, Abs. 1
+Art. 2, Abs. 1, a)
+Art. 5
+Art. 5, Abs. 1, b)
+Art. 5a
+Art. 6
+Art. 6, Abs. 1
+Art. 6a
 Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
+Anhang 2
+Anhang 3
+Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
 Anhang 4
+Anhang 4
+Anhang 5
 Anhang 5
 Anhang 5
 Anhang 5
 Anhang 6
 Anhang 6
+Anhang 6
+Anhang 7
 Anhang 7
 Anhang 7
 Anhang 7
 Anhang 8
 
+4
+
 Änderungstyp
 Grunderlass
+eingefügt
+geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -199,102 +263,137 @@ Inhalt geändert
 
 nGS-Fundstelle
 46–2
+2018-001
+2018-001
+2018-001
+2018-001
+
+Erlassdatum
+04.01.2011
+05.12.2017
+05.12.2017
+05.12.2017
+05.12.2017
+
+Vollzugsbeginn
+01.02.2011
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+2018-001
+2018-001
+2018-001
+
+05.12.2017
+05.12.2017
+05.12.2017
+
+01.01.2018
+01.01.2018
+01.01.2018
+
+2018-001
+2018-001
 2014-020
 2015-042
 2015-041
 2016-001
 2017-023
 2017-046
+2018-001
 2013-001
 2016-025
 2016-056
 2017-046
+2018-001
+2018-017
 2015-020
+2018-001
 2015-019
 2016-055
 2017-023
+2018-001
 2017-033
 2017-046
+2018-001
 2013-016
 2016-055
 2017-008
+2018-001
 2017-017
 
-Erlassdatum
-04.01.2011
+05.12.2017
+05.12.2017
 03.12.2013
 09.12.2014
 09.12.2014
 08.12.2015
 14.03.2017
 27.06.2017
+05.12.2017
 11.06.2013
 15.12.2015
 19.04.2016
 27.06.2017
+05.12.2017
+05.12.2017
 03.02.2015
+05.12.2017
 27.01.2015
 17.05.2016
 14.03.2017
+05.12.2017
 16.05.2017
 27.06.2017
+05.12.2017
 08.10.2013
 17.05.2016
 22.11.2016
+05.12.2017
 13.12.2016
 
-Vollzugsbeginn
-01.02.2011
+01.01.2018
+01.01.2018
 01.01.2014
 01.01.2015
 01.01.2015
 01.01.2016
 01.04.2017
 01.10.2017
+01.01.2018
 01.07.2013
 01.01.2016
 01.05.2016
 01.10.2017
+01.01.2018
+01.01.2018
 01.01.2015
+01.01.2018
 01.01.2015
 01.06.2016
 01.04.2017
+01.01.2018
 01.07.2017
 01.10.2017
+01.01.2018
 01.11.2013
 01.06.2016
 01.01.2017
+01.01.2018
 01.06.2017
 
-Änderungstyp
-Grunderlass
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
+141.41
+Bestimmung
+Anhang 8
 
-nGS-Fundstelle
-46–2
-2013-001
-2013-016
-2014-020
-2015-042
-2015-041
-2015-019
-2015-020
-2016-001
-2016-025
-2016-056
-2016-055
-2016-055
+Änderungstyp nGS-Fundstelle
+Inhalt geändert 2018-001
+
+Erlassdatum Vollzugsbeginn
+05.12.2017
+01.01.2018
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -311,8 +410,18 @@ Erlassdatum
 19.04.2016
 17.05.2016
 17.05.2016
-
-4
+22.11.2016
+13.12.2016
+14.03.2017
+14.03.2017
+16.05.2017
+27.06.2017
+27.06.2017
+27.06.2017
+05.12.2017
+05.12.2017
+05.12.2017
+05.12.2017
 
 Vollzugsbeginn
 01.02.2011
@@ -328,6 +437,18 @@ Vollzugsbeginn
 01.05.2016
 01.06.2016
 01.06.2016
+01.01.2017
+01.06.2017
+01.04.2017
+01.04.2017
+01.07.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Bestimmung
 Erlass
@@ -343,29 +464,6 @@ Anhang 3
 Anhang 3
 Anhang 5
 Anhang 7
-
-141.41
-Erlassdatum
-22.11.2016
-13.12.2016
-14.03.2017
-14.03.2017
-16.05.2017
-27.06.2017
-27.06.2017
-27.06.2017
-
-Vollzugsbeginn
-01.01.2017
-01.06.2017
-01.04.2017
-01.04.2017
-01.07.2017
-01.10.2017
-01.10.2017
-01.10.2017
-
-Bestimmung
 Anhang 7
 Anhang 8
 Anhang 2
@@ -374,11 +472,78 @@ Anhang 6
 Anhang 2
 Anhang 3
 Anhang 6
+Art. 1, Abs. 3
+Art. 2, Abs. 1
+Art. 2, Abs. 1, a)
+Art. 5
+
+05.12.2017
+05.12.2017
+05.12.2017
+
+01.01.2018
+01.01.2018
+01.01.2018
+
+Art. 5, Abs. 1, b)
+Art. 5a
+Art. 6
+
+05.12.2017
+05.12.2017
+05.12.2017
+05.12.2017
+05.12.2017
+05.12.2017
+05.12.2017
+
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+Art. 6, Abs. 1
+Art. 6a
+Anhang 2
+Anhang 3
+Anhang 3
+Anhang 4
+Anhang 5
 
 Änderungstyp
+Grunderlass
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+eingefügt
+geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -386,6 +551,19 @@ Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
+46–2
+2013-001
+2013-016
+2014-020
+2015-042
+2015-041
+2015-019
+2015-020
+2016-001
+2016-025
+2016-056
+2016-055
+2016-055
 2017-008
 2017-017
 2017-023
@@ -394,8 +572,50 @@ nGS-Fundstelle
 2017-046
 2017-046
 2017-046
+2018-001
+2018-001
+2018-001
+2018-001
+2018-001
+2018-001
+2018-001
+2018-001
+2018-001
+2018-001
+2018-017
+2018-001
+2018-001
+2018-001
 
 5
+
+141.41
+Erlassdatum
+05.12.2017
+05.12.2017
+05.12.2017
+
+6
+
+Vollzugsbeginn
+01.01.2018
+01.01.2018
+01.01.2018
+
+Bestimmung
+Anhang 6
+Anhang 7
+Anhang 8
+
+Änderungstyp
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+2018-001
+2018-001
+2018-001
 
 141.41
 Anhang
@@ -572,7 +792,7 @@ Rahmenverträgen.
 141.41
 Anhang
 Ermächtigte Mitarbeiterinnen und Mitarbeiter nach Art. 27
-des Staatsverwaltungsgesetzes vom 16. Juni 1994 1
+des Staatsverwaltungsgesetzes vom 16. Juni 19941
 Volkswirtschaftsdepartement (VD)
 Angelegenheit
 Nr.
@@ -606,10 +826,10 @@ der Hauptabteilung
 Arbeitsbedingungen
 und Leiterin oder
 Leiter der Abteilung
-Arbeitsmarkt des
-Amtes für Wirtschaft und Arbeit
+Arbeitsinspektorat
+des Amtes für Wirtschaft und Arbeit
 
-VD.A.02 3
+VD.A.023
 
 Volkswirtschaftsdepartement
 
@@ -635,7 +855,7 @@ Standortentwicklung und Tourismus des Amtes
 für Wirtschaft und
 Arbeit
 
-VD.A.03 4
+VD.A.033
 
 Volkswirtschaftsdepartement
 
@@ -662,10 +882,8 @@ Arbeit
 
 1
 sGS 140.1.
-2	Geändert durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
+2	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 3	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
-Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
-4	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
 Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
 
 141.41
@@ -683,7 +901,7 @@ Umschreibung
 
 Grundlage
 
-VD.A.04 5
+VD.A.044
 
 Volkswirtschaftsdepartement
 
@@ -709,7 +927,7 @@ Standortentwicklung und Tourismus des Amtes
 für Wirtschaft und
 Arbeit
 
-VD.A.05 6
+VD.A.054
 
 Volkswirtschaftsdepartement
 
@@ -734,7 +952,7 @@ Standortentwicklung und Tourismus des Amtes
 für Wirtschaft und
 Arbeit
 
-VD.A.06 7
+VD.A.064
 
 Volkswirtschaftsdepartement
 
@@ -771,11 +989,7 @@ Straf- und Jugendstrafprozessordnung
 Kantonsoberförsterin
 oder Kantonsoberförster
 
-5	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
-Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
-6	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
-Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
-7	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
+4	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
 Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
 
 141.41
@@ -864,7 +1078,7 @@ Abteilungsleiter des
 Amtes für Natur,
 Jagd und Fischerei
 
-VD.A.118
+VD.A.115
 
 Volkswirtschaftsdepartement
 
@@ -889,13 +1103,23 @@ Mitarbeiterinnen
 und Mitarbeiter
 des departementalen Rechtsdienstes
 
-Plan- und
-Betriebsbewilligung
+VD.B.01.016
 
-Art. 7 f. des
-eidgenössischen
-Arbeitsgesetzes
-in Verbindung mit
+Amt für
+Wirtschaft
+und Arbeit
+
+Verfügungen, Verwaltungsmass­
+nahmen,
+­Geneh­migungen,
+Bewilligungen,
+Kontrollen und
+Anzeigen
+
+Bundesgesetz über
+die Arbeit in Industrie, Gewerbe
+und Handel in
+Verbindung mit
 Art. 2 der Vollzugsverordnung zur
 Gesetzgebung über
 die Arbeit in
@@ -913,100 +1137,59 @@ Nr.
 Zuständige
 Dienststelle
 
-VD.B.01.01 9 Amt für
-Wirtschaft
-und Arbeit
-
-8	Eingefügt durch Abschnitt II Ziff. 1 des XI. Nachtrags zum Geschäftsreglement der Regierung
+5	Eingefügt durch Abschnitt II Ziff. 1 des XI. Nachtrags zum Geschäftsreglement der Regierung
 und der Staatskanzlei vom 14. März 2017, nGS 2017-023 (sGS 141.3).
-9	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
-Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
+6	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
 141.41
-Angelegenheit
+
 Nr.
 
 Zuständige
 Dienststelle
 
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
+Angelegenheit
 Umschreibung
 
 Grundlage
 
-VD.B.01.02 10 Amt für
-Wirtschaft
-und Arbeit
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
 
-Aufstellungs- und
-Inbetriebnahmebewilligung für
-Dampfkessel und
-Dampfgefässe
+VD.B.01.027
 
-Art. 32 der eidgenössischen Verordnung betreffend
-Aufstellung und
-Betrieb von Dampfkesseln und Dampfgefässen in Verbindung mit Art. 1
-der Verordnung
-über Aufstellung
-und Betrieb von
-Dampfkesseln und
-Dampfgefässen
+…
 
-Leiterin oder
-Leiter und Sachbearbeiterin oder
-Sachbearbeiter
-der Abteilung
-Arbeitsinspektorat
+…
 
-VD.B.01.03 11 Amt für
-Wirtschaft
-und Arbeit
+…
 
-Aufstellungs- und
-Inbetriebnahme­
-bewilligung für
-Druckbehälter
+…
 
-Art. 16 der eidgenössischen Verordnung betreffend
-Aufstellung und
-Betrieb von Druckbehältern in Verbindung mit Art. 1
-der Verordnung
-über Aufstellung
-und Betrieb von
-Druckbehältern
+VD.B.01.037
 
-Leiterin oder
-Leiter und Sachbearbeiterin oder
-Sachbearbeiter
-der Abteilung
-Arbeitsinspektorat
+…
 
-VD.B.01.04 12 Amt für
-Wirtschaft
-und Arbeit
+…
 
-Arbeitszeitbewilligungen
+…
 
-Art. 17 ff. des
-eidgenössischen
-Arbeitsgesetzes in
-Verbindung mit
-Art. 1 der Vollzugsverordnung zur
-Gesetzgebung
-über die Arbeit in
-Industrie, Gewerbe
-und Handel
+…
 
-Leiterin oder
-Leiter und Sachbearbeiterin oder
-Sachbearbeiter
-der Abteilung
-Arbeitsinspektorat
+VD.B.01.047
 
-VD.B.01.05 13 Amt für
+…
+
+…
+
+…
+
+…
+
+VD.B.01.058
+
+Amt für
 Wirtschaft
 und Arbeit
 
@@ -1023,34 +1206,11 @@ der Reisenden
 Leiterin oder
 Leiter und
 Sachbearbeiterin
-oder Sachbearbeiter des Bereichs
-Support
+oder Sachbearbeiter der Hauptabteilung Support
 
-10	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
-Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
-11	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
-Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
-12	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
-Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
-13	Geändert durch Art. 3 der Verordnung zur Bundesgesetzgebung über Risikoaktivitäten vom
-3. Dezember 2013, nGS 2014-020 (sGS 559.11).
+VD.B.01.068
 
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-VD.B.01.06 14 Amt für
+Amt für
 Wirtschaft
 und Arbeit
 
@@ -1065,15 +1225,12 @@ Bundesgesetz­
 gebung über den
 Konsumkredit
 
-Leiterin oder
-Leiter der
-Hauptabteilung
-Zentrale Dienste
-und Leiterin oder
-Leiter des Bereichs
-Support
+Leiterin oder Leiter
+der Hauptabteilung Support
 
-VD.B.01.07 15 Amt für
+VD.B.01.079
+
+Amt für
 Wirtschaft
 und Arbeit
 
@@ -1100,7 +1257,9 @@ vom Hauptabteilungsleiter bezeichnete Sachbearbei­
 terin oder bezeichneter Sachbearbeiter der Abteilung
 Arbeitsmarkt
 
-VD.B.01.08 16 Amt für
+VD.B.01.089
+
+Amt für
 Wirtschaft
 und Arbeit
 (als kantonale
@@ -1129,7 +1288,21 @@ Sachbearbeiter
 der Abteilung
 Arbeitsmarkt
 
-VD.B.01.09 17 Amt für
+7	Aufgehoben durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+8	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+9	Geändert durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
+
+141.41
+Angelegenheit
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+VD.B.01.0910 Amt für
 Wirtschaft
 und Arbeit
 
@@ -1147,32 +1320,10 @@ Risikoaktivitäten
 Leiterin oder
 Leiter und
 Sachbearbeiterin
-oder Sachbearbeiter des Bereichs
-Support
+oder Sachbearbeiter der Hauptab­
+teilung Support
 
-14	Geändert durch Art. 3 der Verordnung zur Bundesgesetzgebung über Risikoaktivitäten vom
-3. Dezember 2013, nGS 2014-020 (sGS 559.11).
-15	Geändert durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
-16	Geändert durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
-17	Eingefügt durch Art. 3 der Verordnung zur Bundesgesetzgebung über Risikoaktivitäten vom
-3. Dezember 2013, nGS 2014-020 (sGS 559.11).
-
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-VD.B.01.10 18 Amt für
+VD.B.01.1011 Amt für
 Wirtschaft
 und Arbeit
 
@@ -1199,7 +1350,7 @@ Sachbearbeiter
 der Abteilung
 Arbeitsmarkt
 
-VD.B.02.01 19 Amt für
+VD.B.02.0112 Amt für
 Wirtschaft
 und Arbeit
 (als kantonale
@@ -1225,15 +1376,15 @@ Leiterin oder
 Leiter und Mitarbeiterin oder
 Mitarbeiter des
 Bereichs Kurzarbeit / Schlechtwetter
-– Leiterin oder
-Leiter und Mitarbeiterin oder
-Mitarbeiter
-der Abteilung
-Logistik arbeitsmarktlicher
-Massnahmen
 
-18 Eingefügt durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
-19	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
+Nr.
+
+Zuständige
+Dienststelle
+
+10	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+11 Eingefügt durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
+12	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
 Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
 
 141.41
@@ -1254,6 +1405,12 @@ Mitarbeiterinnen
 und Mitarbeiter
 
 – Leiterin oder
+Leiter und Mitarbeiterin oder
+Mitarbeiter
+der Abteilung
+Logistik arbeitsmarktlicher
+Massnahmen
+– Leiterin oder
 Leiter und Personalberaterin oder
 Personalberater
 der regionalen
@@ -1269,7 +1426,7 @@ Rechtsdienstes
 
 (Fortsetzung)
 
-VD.B.02.02 20 Amt für
+VD.B.02.0213 Amt für
 Wirtschaft
 und Arbeit
 (als kantonale
@@ -1292,7 +1449,7 @@ Leiterin oder Leiter
 des Rechtsdienstes:
 kollektiv zu zweien
 
-VD.B.02.03 21 Amt für
+VD.B.02.0314 Amt für
 Wirtschaft
 und Arbeit
 
@@ -1301,27 +1458,27 @@ privaten Arbeitsvermittlung und
 Bewilligung zum
 Personalverleih
 
-Eidgenössisches
-Arbeitsvermittlungsgesetz
-und Art. 11 des
-Gesetzes über
-Arbeitslosenversicherung und
-Arbeitsvermittlung
+Art. 2 bis 5 und
+Art. 12 bis 16 des
+Bundesgesetzes
+über die Arbeitsvermittlung und
+den Personal­
+verleih
 
 Leiterin oder Leiter
-der Abteilung
-RAV-Koordination
-und Sachbearbei­
-terin oder Sachbearbeiter des
-Bereichs Bewilligungsstelle für
-private Vermittler
-der Abteilung
-RAV-Koordination
+sowie juristische
+Mitarbeiterinnen
+und Mitarbeiter
+des Rechtsdienstes
+sowie Sachbear­
+beiterinnen und
+Sachbearbeiter der
+Bewilligungsstelle
+für private Ver­mittler
 
-20	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
+13	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
 Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
-21	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
-Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
+14 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
 141.41
 Angelegenheit
@@ -1371,7 +1528,7 @@ Regionalförsterin
 oder
 Regionalförster
 
-VD.B.04.01 22 Landwirtschaftsamt
+VD.B.04.0115 Landwirtschaftsamt
 
 Vollzug der
 Direktzahlungsverordnung
@@ -1383,7 +1540,7 @@ Leiterin oder
 Leiter der Abteilung
 Direktzahlungen
 
-VD.B.04.02 23 Landwirtschaftsamt
+VD.B.04.0215 Landwirtschaftsamt
 
 Vollzug der Einzelkulturbeitrags­
 verordnung
@@ -1395,7 +1552,7 @@ Leiterin oder
 Leiter der Abteilung
 Direktzahlungen
 
-VD.B.04.03 24 …
+VD.B.04.0316 …
 
 …
 
@@ -1403,7 +1560,7 @@ VD.B.04.03 24 …
 
 …
 
-VD.B.04.04 25 Landwirtschaftsamt
+VD.B.04.0415 Landwirtschaftsamt
 
 Vollzug der Landwirtschaftlichen
 Begriffsverordnung
@@ -1416,6 +1573,8 @@ Leiter der Abteilung
 Direktzahlungen
 
 VD.B.04.05
+
+Landwirtschaftsamt
 
 Bewilligung von
 Ausnahmen vom
@@ -1430,28 +1589,6 @@ Sachbearbeiterin
 oder Sachbearbeiter des Bereichs
 bäuerliches
 Bodenrecht
-
-Landwirtschaftsamt
-
-22	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
-23	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
-24	Aufgehoben durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
-25	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
-
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
 
 VD.B.04.06
 
@@ -1471,6 +1608,29 @@ Bodenrecht in
 Verbindung
 mit Art. 2 der
 Landwirtschaftsverordnung
+
+Sachbearbeiterin
+oder Sachbearbeiter des Bereichs
+bäuerliches
+Bodenrecht
+
+15	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+16	Aufgehoben durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
 
 VD.B.04.07
 
@@ -1514,7 +1674,7 @@ oder Sachbearbeiter des Bereichs
 landwirtschaftliche
 Pacht
 
-VD.B.04.09 26 Landwirtschaftsamt
+VD.B.04.0917 Landwirtschaftsamt
 
 Grundbuchanmerkungen bei
 Strukturverbesserungen: Bodenverbesserungen
@@ -1528,7 +1688,7 @@ Leiterin oder Leiter
 der Abteilung
 Strukturverbesserungen und BGBB
 
-VD.B.04.10 27 Landwirtschaftsamt
+VD.B.04.1017 Landwirtschaftsamt
 
 Grundbuchanmerkungen bei
 Strukturverbesserungen: Landwirtschaftliche Gebäude
@@ -1541,13 +1701,7 @@ Art. 42 der eidgenössischen Strukturverbesserungsverordnung
 Landwirtschaftliche Kreditgenossenschaft des
 Kantons St.Gallen
 
-Sachbearbeiterin
-oder Sachbearbeiter des Bereichs
-bäuerliches
-Bodenrecht
-
-26	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
-27	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+17	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
 
 141.41
 Angelegenheit
@@ -1564,7 +1718,7 @@ Umschreibung
 
 Grundlage
 
-VD.B.04.11 28 Landwirtschaftsamt
+VD.B.04.1118 Landwirtschaftsamt
 
 Vollzug des
 Pflanzenschutzes
@@ -1585,7 +1739,7 @@ Leiter der
 Fachstelle für
 Pflanzenschutz
 
-VD.B.04.12 29 Landwirtschaftsamt
+VD.B.04.1218 Landwirtschaftsamt
 
 Vollzug des Pflanzenschutzes im Bereich
 Landwirtschaft und
@@ -1667,8 +1821,7 @@ des Amtes für
 Natur, Jagd und
 Fischerei
 
-28	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
-29	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+18	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
 
 141.41
 Angelegenheit
@@ -1685,7 +1838,7 @@ Umschreibung
 
 Grundlage
 
-VD.B.05.02 30 Amt für Natur,
+VD.B.05.0219 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -1709,7 +1862,7 @@ für Natur, Jagd und
 Fischerei
 
 VD.B.05.02.01 Amt für Natur,
-31
+20
 Jagd und
 Fischerei
 
@@ -1729,7 +1882,7 @@ sowie kantonale
 Fischereiaufseherinnen und
 Fischereiaufseher
 
-VD.B.05.03 32 Amt für Natur,
+VD.B.05.0319 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -1758,7 +1911,7 @@ und Landschaft des
 Amtes für Natur,
 Jagd und Fischerei
 
-VD.B.05.04 33 Amt für Natur,
+VD.B.05.0421 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -1780,12 +1933,10 @@ und Landschaft des
 Amtes für Natur,
 Jagd und Fischerei
 
-30	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
+19	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
 vom 9. Dezember 2014, nGS 2015-042.
-31	Geändert durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
-32	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
-vom 9. Dezember 2014, nGS 2015-042.
-33	Eingefügt durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
+20	Geändert durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+21	Eingefügt durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
 vom 9. Dezember 2014, nGS 2015-042.
 
 141.41
@@ -1803,7 +1954,7 @@ Umschreibung
 
 Grundlage
 
-VD.B.05.05 34 Amt für Natur,
+VD.B.05.0522 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -1818,7 +1969,7 @@ Baugesetz
 Leiterin oder Leiter
 Kantonsforstamt
 
-VD.B.05.06 35 Amt für Natur,
+VD.B.05.0622 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -1833,22 +1984,20 @@ der Abteilung
 Natur und
 Landschaft
 
-34
-35
+22
 
-Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
 Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
 
 141.41
 Anhang
 Ermächtigte Mitarbeiterinnen und Mitarbeiter nach Art. 27
-des Staatsverwaltungsgesetzes vom 16. Juni 1994 1
+des Staatsverwaltungsgesetzes vom 16. Juni 19941
 Departement des Innern (DI)
 Angelegenheit
+Nr.
+
 Zuständige
 Dienststelle
-
-Nr.
 
 Ermächtigte
 Mitarbeiterinnen
@@ -1924,26 +2073,167 @@ juristischer Mitarbeiter des Amtes
 für Bürgerrecht
 und Zivilstand
 
-DI.A.04
+DI.A.042
+
+…
+
+…
+
+…
+
+…
+
+DI.A.04.013
+
+Departement
+des Innern
+
+Absehen von der
+Zustimmung eines
+Elternteils zur
+Adoption
+
+Art. 265c des
+Schweizerischen
+Zivilgesetzbuches
+und Art. 4 der
+Einführungsverordnung zum
+Schweizerischen
+Zivilgesetzbuch
+
+Leiterin oder Leiter
+und juristische
+Mitarbeiterin oder
+juristischer Mitar­beiter des Amtes
+für Bürgerrecht
+und Zivilstand
+
+1
+sGS 140.1.
+2	Aufgehoben durch Abschnitt II Ziff. 2 des XI. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch vom 5. Dezember 2017, nGS 2018-017 (sGS 911.11).
+3	Eingefügt durch Abschnitt II Ziff. 2 des XI. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch vom 5. Dezember 2017, nGS 2018-017 (sGS 911.11).
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+DI.A.04.024
+
+Departement
+des Innern
+
+Verweigerung der
+Anhörung des
+urteilsfähigen
+Kindes zur
+Adoption
+
+Art. 268abis Abs. 3
+des Schweizerischen Zivilgesetzbuches und Art. 4
+der Einführungsverordnung zum
+Schweizerischen
+Zivilgesetzbuch
+
+Leiterin oder Leiter
+und juristische
+Mitarbeiterin oder
+juristischer Mitarbeiter des Amtes
+für Bürgerrecht
+und Zivilstand
+
+DI.A.04.034
+
+Departement
+des Innern
+
+Anordnung der
+Vertretung des
+Kindes und Nichtanordnung der vom
+urteilsfähigen Kind
+beantragten Vertretung
+
+Art. 268ater des
+Schweizerischen
+Zivilgesetzbuches
+und Art. 4 der
+Einführungsverordnung zum
+Schweizerischen
+Zivilgesetzbuch
+
+Leiterin oder Leiter
+und juristische
+Mitarbeiterin oder
+juristischer Mitarbeiter des Amtes
+für Bürgerrecht
+und Zivilstand
+
+DI.A.04.044
+
+Departement
+des Innern
+
+Übertragung der
+Aufgaben betreffend
+Auskunft über die
+leiblichen Eltern,
+deren direkte Nachkommen und das
+Kind (Herkunfts­
+suche) an spezialisierten Suchdienst
+
+Art. 268d Abs. 2
+und 3 des
+Schweizerischen
+Zivilgesetzbuches
+und Art. 4 der
+Einführungsverordnung zum
+Schweizerischen
+Zivilgesetzbuch
+
+Leiterin oder Leiter
+des Amtes und
+juristische Mitarbeiterin oder
+juristischer Mitarbeiter des Amtes
+für Bürgerrecht
+und Zivilstand
+
+DI.A.04.054
 
 Departement
 des Innern
 
 Aussprechung
-der Adoption
+der Adoption,
+einschliesslich
+Bewilligung zur
+Weiterführung des
+bisherigen Namens
+einer zu adoptierenden volljährigen
+Person
 
-Art. 268 des
+Art. 268 und
+Art. 267a Abs. 3 des
 Schweizerischen
 Zivilgesetzbuches
-und Art. 7bis
-des Einführungsgesetzes zum
+und Art. 4 der
+Einführungsverordnung zum
 Schweizerischen
 Zivilgesetzbuch
 
 Leiterin oder Leiter
-des Amtes
-für Bürgerrecht
-und Zivilstand
+des Amtes für
+Bürgerrecht und
+Zivilstand
 
 DI.A.05
 
@@ -1964,9 +2254,18 @@ des Amtes
 für Bürgerrecht
 und Zivilstand
 
-1
+DI.A.065
 
-sGS 140.1.
+…
+
+…
+
+…
+
+…
+
+4	Eingefügt durch Abschnitt II Ziff. 2 des XI. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch vom 5. Dezember 2017, nGS 2018-017 (sGS 911.11).
+5	Aufgehoben durch Abschnitt II Ziff. 2 des XI. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch vom 5. Dezember 2017, nGS 2018-017 (sGS 911.11).
 
 141.41
 Angelegenheit
@@ -1975,41 +2274,59 @@ Nr.
 Zuständige
 Dienststelle
 
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
 Umschreibung
 
 Grundlage
 
-DI.A.06
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+DI.A.06.016
 
 Departement
 des Innern
 
 Vertretung des
+Art. 53 des Gesetzes
 Kantons St.Gallen
-vor Bundesbehörden
-in Bürgerrechtsfragen
+über das St.Galler
+vor BundesbehörBürgerrecht
+den in Bürgerrechtsfragen und Übermittlung der Einbürgerungsgesuche
+an die zuständige
+Bundesbehörde
 
-Art. 53 des
-Gesetzes über
-das St.Galler
-Bürgerrecht
+Leiterin oder Leiter
+des Amtes für
+Bürgerrecht und
+Zivilstand, juristische Mitarbeiterin oder juristischer Mitarbeiter
+des Amtes für
+Bürgerrecht und
+Zivilstand, Leiterin
+oder Leiter und
+Sachbearbeiterin
+oder Sachbearbeiter der Abteilung
+Bürgerrecht und
+Namensänderungen
 
-Leiterin oder
-Leiter des Amtes
-für Bürgerrecht
-und Zivilstand,
-juristische Mitarbeiterin oder
-juristischer Mitarbeiter des Amtes
-für Bürgerrecht
-und Zivilstand,
-Leiterin oder
-Leiter und Sachbearbeiterin oder
-Sachbearbeiter der
-Abteilung Bürgerrecht und Namensänderungen
+DI.A.06.026
+
+Departement
+des Innern
+
+Abschreibung des
+Verfahrens bei Hinfälligkeit der Erteilung des Gemeindebürgerrechts an
+Ausländerinnen und
+Ausländer
+
+Art. 44 Abs. 2 des
+Gesetzes über das
+St.Galler Bürgerrecht
+
+Leiterin oder Leiter
+des Amtes für
+Bürgerrecht und
+Zivilstand
 
 DI.A.07
 
@@ -2068,6 +2385,22 @@ Leiter des Amtes
 für Bürgerrecht
 und Zivilstand
 
+6	Eingefügt durch Abschnitt II Ziff. 2 des XI. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch vom 5. Dezember 2017, nGS 2018-017 (sGS 911.11).
+
+141.41
+
+Zuständige
+Dienststelle
+
+Angelegenheit
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
 DI.A.10
 
 Departement
@@ -2102,21 +2435,6 @@ Gemeindevereinigungsgesetzes
 Leiterin oder
 Leiter des Amtes
 für Gemeinden
-
-141.41
-Angelegenheit
-Zuständige
-Dienststelle
-
-Nr.
-
-Umschreibung
-
-Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
 
 DI.A.12
 
@@ -2216,7 +2534,7 @@ Leiterin oder
 Leiter des Amtes
 für Gemeinden
 
-DI.A.182
+DI.A.187
 
 …
 
@@ -2226,7 +2544,9 @@ DI.A.182
 
 …
 
-2
+Nr.
+
+7
 
 Aufgehoben durch III. Nachtrag vom 11. Juni 2013, nGS 2013-001.
 
@@ -2245,7 +2565,7 @@ Umschreibung
 
 Grundlage
 
-DI.A.19 3
+DI.A.198
 
 Departement
 des Innern
@@ -2357,7 +2677,7 @@ Leiter der Abteilung Familie und
 Sozialhilfe des
 Amtes für Soziales
 
-3	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
+8	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
 Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
 
 141.41
@@ -2375,7 +2695,7 @@ Umschreibung
 
 Grundlage
 
-DI.A.244
+DI.A.249
 
 Departement
 des Innern
@@ -2399,7 +2719,7 @@ der Abteilung
 Behinderung des
 Amtes für Soziales
 
-DI.A.255
+DI.A.2510
 
 Departement
 des Innern
@@ -2425,7 +2745,7 @@ Abteilung
 Alter des Amtes
 für Soziales
 
-DI.A.266
+DI.A.2610
 
 Departement
 des Innern
@@ -2486,12 +2806,9 @@ Zivilgesetzbuch
 Leiterin oder
 Leiter Rechtsdienst
 
-4	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
+9	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
 Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
-5
-Fassung gemäss II. Nachtrag vom 10. Januar 2012, nGS 47–1.
-6
-Fassung gemäss II. Nachtrag vom 10. Januar 2012, nGS 47–1.
+10 Fassung gemäss II. Nachtrag vom 10. Januar 2012, nGS 47–1.
 
 141.41
 Angelegenheit
@@ -2535,7 +2852,7 @@ im Ausland
 Leiterin oder
 Leiter Rechtsdienst
 
-DI.A.307
+DI.A.3011
 
 Departement
 des Innern
@@ -2555,7 +2872,7 @@ Familie und
 Sozialhilfe des
 Amtes für Soziales
 
-DI.A.318
+DI.A.3112
 
 Departement
 des Innern
@@ -2576,7 +2893,7 @@ Leiterin oder Leiter
 des Amtes für
 Soziales
 
-DI.A.329
+DI.A.3212
 
 Departement
 des Innern
@@ -2596,7 +2913,7 @@ Integration von
 Menschen mit
 Behinderung
 
-DI.A.3310
+DI.A.3312
 
 Departement
 des Innern
@@ -2619,12 +2936,8 @@ der Abteilung
 Behinderung des
 Amtes für Soziales
 
-7	Geändert durch Art. 10 der V über die Entschädigung und den Spesenersatz bei Beistandschaften vom 11. Dezember 2012, nGS 48–47 (sGS 912.51).
-8	Eingefügt durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
-Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
-9	Eingefügt durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
-Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
-10	Eingefügt durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
+11	Geändert durch Art. 10 der V über die Entschädigung und den Spesenersatz bei Beistandschaften vom 11. Dezember 2012, nGS 48–47 (sGS 912.51).
+12	Eingefügt durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
 Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
 
 141.41
@@ -2642,7 +2955,7 @@ Umschreibung
 
 Grundlage
 
-DI.A.3411
+DI.A.3413
 
 Departement
 des Innern
@@ -2663,7 +2976,7 @@ der Abteilung
 Behinderung des
 Amtes für Soziales
 
-DI.A.3512
+DI.A.3514
 
 Departement
 des Innern
@@ -2753,9 +3066,9 @@ Zivilstandsverordnung)
 Sonderzivilstandsbeamtin oder
 Sonderzivilstandsbeamter der Abteilung Zivilstand
 
-11	Eingefügt durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
+13	Eingefügt durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
 Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
-12	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
+14	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
 48–37 (sGS 381.11).
 
 141.41
@@ -2870,25 +3183,6 @@ Sachbearbeiterin
 oder
 Sachbearbeiter
 
-DI.B.03.01
-
-Amt für
-Soziales
-
-Erteilung und
-Verweigerung
-von IVSE-Kostenübernahmegarantien
-
-Art. 12, 13, 14 und
-17 der Verordnung
-zur Interkantonalen Vereinbarung
-für Soziale Einrichtungen IVSE
-
-Sachbearbeiterin
-oder
-Sachbearbeiter
-der IVSE-Verbindungsstelle
-
 141.41
 Angelegenheit
 Nr.
@@ -2904,7 +3198,33 @@ Umschreibung
 
 Grundlage
 
-DI.B.03.02 13 Amt für
+DI.B.03.0115
+
+Amt für
+Soziales
+
+Erteilung und
+Verweigerung
+von IVSE-Kostenübernahmegarantien
+
+Art. 12, 13, 14 und
+17 der Verordnung
+zur Interkantonalen Vereinbarung
+für Soziale Einrichtungen IVSE
+
+Leiterin oder Leiter
+der Dienststelle
+Controlling, IVSE
+und Informatik des
+Amtes für Soziales
+sowie Sachbear­
+beiterin oder
+Sachbearbeiter der
+IVSE-Verbindungsstelle
+
+DI.B.03.0215
+
+Amt für
 Soziales
 
 Erteilung und
@@ -2930,6 +3250,9 @@ kantonalen Verordnung über die
 Aufnahme von
 Pflege- und Tagespflegekindern
 
+Leiterin oder
+Leiter der Abteilung Familie und
+Sozialhilfe sowie
 Bereichsleiterin
 oder Bereichsleiter
 Adoptiv- und
@@ -2963,7 +3286,9 @@ Abteilung Kinder
 und Jugend des
 Amtes für Soziales
 
-DI.B.03.04 14 Amt für
+DI.B.03.0416
+
+Amt für
 Soziales
 
 Befristete Verfügung
@@ -2987,27 +3312,9 @@ der Abteilung
 Behinderung des
 Amtes für Soziales
 
-DI.B.03.05 15 Amt für
-Soziales
-
-Schliessung von
-Betagten- und
-Pflegeheimen
-
-Art. 12 Abs. 1 Bst. d
-der Verordnung
-über private
-Betagten- und
-Pflegeheime
-
-Leiterin oder
-Leiter der
-Abteilung Alter
-
-13	Geändert durch VI. Nachtrag vom 19. April 2016, nGS 2016-056.
-14	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
+15	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+16	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
 Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
-15 Fassung gemäss II. Nachtrag vom 10. Januar 2012, nGS 47–1.
 
 141.41
 Angelegenheit
@@ -3024,7 +3331,21 @@ Umschreibung
 
 Grundlage
 
-DI.B.03.06 16 Amt für
+Schliessung von
+Betagten- und
+Pflegeheimen
+
+Art. 12 Abs. 1 Bst. d
+der Verordnung
+über private
+Betagten- und
+Pflegeheime
+
+Leiterin oder
+Leiter der
+Abteilung Alter
+
+DI.B.03.06 18 Amt für
 Soziales
 
 Befristete Verfügung
@@ -3043,7 +3364,9 @@ Leiterin oder Leiter
 des Amtes für
 Soziales
 
-DI.B.03.07 17 Amt für
+DI.B.03.0719
+
+Amt für
 Soziales
 
 Aufsicht über
@@ -3066,7 +3389,7 @@ der Abteilung
 Familie und
 Sozialhilfe
 
-DI.B.0418
+DI.B.0420
 
 Grundbuchinspektorat
 
@@ -3084,13 +3407,13 @@ Bst. a des Bundesgesetzes über
 den Erwerb von
 Grundstücken
 durch Personen im
-Ausland (BewG)19 ;
+Ausland (BewG)21;
 Art. 6 Abs. 1 des Einführungs­gesetzes
 zum Bundesgesetz
 über den Erwerb
 von Grundstücken
 durch Personen im
-Ausland 20
+Ausland 22
 
 Juristische
 Mitarbeiterin
@@ -3098,7 +3421,37 @@ oder juristischer
 Mitarbeiter
 des Grundbuchinspektorats
 
-DI.B.0521
+DI.B.03.0517
+
+Amt für
+Soziales
+
+17 Fassung gemäss II. Nachtrag vom 10. Januar 2012, nGS 47–1.
+18	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
+48–37 (sGS 381.11).
+19	Eingefügt durch Art. 19 der V über die Aufnahme von Pflege- und Tagespflege­kindern vom
+4. Dezember 2012, nGS 48–46 (sGS 912.3).
+20 Eingefügt durch III. Nachtrag vom 11. Juni 2013, nGS 2013-001.
+21 SR 211.412.41.
+22 sGS 914.1.
+
+141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
+
+DI.B.0523
 
 Amt für Kultur
 
@@ -3125,32 +3478,9 @@ und Leiterin oder
 Leiter der Abteilung
 Kantonsarchäologie für archäologische Denkmäler
 
-16	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
-48–37 (sGS 381.11).
-17	Eingefügt durch Art. 19 der V über die Aufnahme von Pflege- und Tagespflege­kindern vom
-4. Dezember 2012, nGS 48–46 (sGS 912.3).
-18 Eingefügt durch III. Nachtrag vom 11. Juni 2013, nGS 2013-001.
-19 SR 211.412.41.
-20 sGS 914.1.
-21	Eingefügt durch V über Kantonsbeiträge an Erhaltung und Pflege schützenswerter Kulturgüter
-vom 15. Dezember 2015, nGS 2016-025.
+DI.B.05.0124
 
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-DI.B.05.01 22 Amt für Kultur
+Amt für Kultur
 
 Massnahmen
 und Entscheide
@@ -3165,7 +3495,9 @@ Leiterin oder Leiter
 der Abteilung
 Denkmalpflege
 
-DI.B.05.02 23 Amt für Kultur
+DI.B.05.0224
+
+Amt für Kultur
 
 Massnahmen und
 Art. 10 Bst. d
@@ -3182,7 +3514,9 @@ Leiterin oder Leiter
 der Abteilung
 Archäologie
 
-DI.B.05.03 24 Amt für Kultur
+DI.B.05.0324
+
+Amt für Kultur
 
 Vereinbarungen
 über die Beteiligung
@@ -3200,14 +3534,14 @@ Art. 10 Bst. d
 der Verordnung
 zum Planungsund Baugesetz
 
-22	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
-23	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+23	Eingefügt durch V über Kantonsbeiträge an Erhaltung und Pflege schützenswerter Kulturgüter
+vom 15. Dezember 2015, nGS 2016-025.
 24	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
 
 141.41
 Anhang
 Ermächtigte Mitarbeiterinnen und Mitarbeiter nach Art. 27
-des Staatsverwaltungsgesetzes vom 16. Juni 1994 1
+des Staatsverwaltungsgesetzes vom 16. Juni 19941
 Bildungsdepartement (BLD)
 Angelegenheit
 Zuständige
@@ -3215,109 +3549,79 @@ Dienststelle
 
 Nr.
 
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
 Umschreibung
 
 Grundlage
 
-BLD.A.01
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+BLD.A.012
 
 Bildungsdepartement
 
-Wahl und
-dienstrechtliche
-Verfügungen (ohne
-Beförderung und
-Kündigung) für
+Anstellung und
+Art. 11 und 12 des
+Anordnungen zur
+Personalgesetzes
+Gestaltung des
+Arbeitsverhältnisses
+(ohne Beförderung
+und Kündigung) für
 öffentlich-rechtliche
 Angestellte des
 Bildungsdepartementes
-
-Art. 6 Abs. 3 der
-Verordnung über
-den Staatsdienst
-und Art. 92 Abs. 1
-des Staatsverwaltungsgesetzes
 
 Leiterin oder
 Leiter des Dienstes
 für Recht und
 Personal
 
-BLD.A.02
+BLD.A.022
 
 Bildungsdepartement
 
-Wahl und
-dienstrechtliche
-Verfügungen (ohne
-Beförderung und
-Kündigung) für
+Anstellung und
+Art. 11 und 12 des
+Anordnungen zur
+Personalgesetzes
+Gestaltung des
+Arbeitsverhältnisses
+(ohne Beförderung
+und Kündigung) für
 das Verwaltungsund Dienstpersonal
 der Mittelschulen
-
-Art. 6 Abs. 3 der
-Verordnung über
-den Staatsdienst
-und Art. 92 Abs. 1
-des Staatsverwaltungsgesetzes
 
 Rektorin
 oder Rektor
 der Mittelschule
 
-BLD.A.03
+BLD.A.032
 
 Bildungsdepartement
 
-Wahl und
-dienstrechtliche
-Verfügungen (ohne
-Beförderung und
-Kündigung) für das
-Verwaltungs- und
-Dienstpersonal der
-Berufsfachschulen
-
-Art. 6 Abs. 3 der
-Verordnung über
-den Staatsdienst
-und Art. 92 Abs. 1
-des Staatsverwaltungsgesetzes
+Anstellung und
+Art. 11 und 12 des
+Anordnungen zur
+Personalgesetzes
+Gestaltung des
+Arbeitsverhältnisses
+(ohne Beförderung
+und Kündigung) für
+das Verwaltungsund Dienstpersonal
+der Berufsfach­
+schulen
 
 Rektorin
 oder Rektor der
 Berufsfachschule
 
-BLD.A.04
-
-Bildungsdepartement
-
-Wahl und
-dienstrechtliche
-Verfügungen (ohne
-Beförderung und
-Kündigung) für
-die Leitungen der
-Berufs- und Laufbahnberatungen
-
-Art. 6 Abs. 3 der
-Verordnung über
-den Staatsdienst
-und Art. 92 Abs. 1
-des Staatsverwaltungsgesetzes
-
-Leiterin
-oder Leiter
-des Amtes für
-Berufsbildung
-
 1
+2
 
 sGS 140.1.
+Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
 141.41
 Angelegenheit
@@ -3326,31 +3630,48 @@ Nr.
 Zuständige
 Dienststelle
 
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
 Umschreibung
 
 Grundlage
 
-BLD.A.05
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+BLD.A.043
 
 Bildungsdepartement
 
-Wahl und
-dienstrechtliche
-Verfügungen (ohne
-Beförderung und
-Kündigung) für
-das Personal der
+An­stellung und
+Art. 11 und 12 des
+Anordnungen zur
+Personalgesetzes
+Gestaltung des
+Arbeitsverhältnisses
+(ohne Beförderung
+und Kündigung) für
+Leitungen der
 Berufs- und Laufbahnberatungen
 
-Art. 6 Abs. 3 der
-Verordnung über
-den Staatsdienst
-und Art. 92 Abs. 1
-des Staatsverwaltungsgesetzes
+Leiterin
+oder Leiter
+des Amtes für
+Berufsbildung
+
+BLD.A.053
+
+Bildungsdepartement
+
+An­stellung und
+Art. 11 und 12 des
+Anordnungen zur
+Personalgesetzes
+Gestaltung des
+Arbeitsverhältnisses
+(ohne Beförderung
+und Kündigung) für
+das Personal der
+Berufs- und Laufbahnberatungen
 
 Leiterin
 oder Leiter der
@@ -3385,7 +3706,7 @@ Leiterin oder
 Leiter des Amtes
 für Mittelschulen
 
-BLD.A.07 2
+BLD.A.074
 
 …
 
@@ -3395,7 +3716,7 @@ BLD.A.07 2
 
 …
 
-BLD.A.08 3
+BLD.A.084
 
 …
 
@@ -3405,7 +3726,7 @@ BLD.A.08 3
 
 …
 
-BLD.A.09 4
+BLD.A.094
 
 …
 
@@ -3415,7 +3736,7 @@ BLD.A.09 4
 
 …
 
-BLD.A.10 5
+BLD.A.104
 
 …
 
@@ -3424,6 +3745,21 @@ BLD.A.10 5
 …
 
 …
+
+3
+Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+4	Aufgehoben durch Abschnitt II Ziff. 1 der Sonderschulverordnung vom 3. Februar 2015,
+nGS 2015-020.
+
+141.41
+Angelegenheit
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
 
 BLD.A.11
 
@@ -3463,30 +3799,6 @@ Leiterin oder
 Leiter des Amtes
 für Mittelschulen
 
-2	Aufgehoben durch II. Abschnitt 2. der Verordnung über die Anerkennung und Finanzierung
-von privaten Sonderschulen (Sonderschulverordnung) vom 3. Februar 2015, nGS 2015-020.
-3	Aufgehoben durch II. Abschnitt 2. der Verordnung über die Anerkennung und Finanzierung
-von privaten Sonderschulen (Sonderschulverordnung) vom 3. Februar 2015, nGS 2015-020.
-4	Aufgehoben durch II. Abschnitt 2. der Verordnung über die Anerkennung und Finanzierung
-von privaten Sonderschulen (Sonderschulverordnung) vom 3. Februar 2015, nGS 2015-020.
-5	Aufgehoben durch II. Abschnitt 2. der Verordnung über die Anerkennung und Finanzierung
-von privaten Sonderschulen (Sonderschulverordnung) vom 3. Februar 2015, nGS 2015-020.
-
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
 BLD.A.13
 
 Bildungsdepartement
@@ -3504,7 +3816,7 @@ Leiterin oder
 Leiter des Amtes
 für Berufsbildung
 
-BLD.A.14 6
+BLD.A.145
 
 Bildungsdepartement
 
@@ -3523,7 +3835,7 @@ Sonderpädagogik
 des Amtes für
 Volksschule
 
-BLD.A.15 7
+BLD.A.155
 
 Bildungsdepartement
 
@@ -3541,7 +3853,7 @@ Sonderpädagogik
 des Amtes für
 Volksschule
 
-BLD.A.16 8
+BLD.A.165
 
 Bildungsdepartement
 
@@ -3560,7 +3872,261 @@ Sonderpädagogik
 des Amtes für
 Volksschule
 
-BLD.B.01.01 Stipendienabteilung
+BLD.A.176
+
+Bildungs­
+departement
+
+Kostengutsprache
+für den Kantons­
+beitrag an die
+Sonderschulung
+
+Art. 39bis des
+Volksschulgesetzes
+
+Sachbearbeiterin
+oder Sachbearbeiter der Abteilung
+Sonderpädagogik
+
+Nr.
+
+Zuständige
+Dienststelle
+
+5	Eingefügt durch Abschnitt II Ziff. 1 der Sonderschulverordnung vom 3. Februar 2015, nGS
+2015-020.
+6
+Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+
+141.41
+Angelegenheit
+Zuständige
+Dienststelle
+
+Nr.
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+BLD.A.187
+
+Amt für
+Volksschule
+
+Kostengutsprache
+für die Beschulung
+von Schülerinnen
+und Schülern in
+einer ausserkantonalen Sonderschule
+(einschliesslich
+Transport)
+
+Art. 19 der
+Interkantonalen
+Vereinbarung für
+soziale Einrichtungen IVSE
+
+Leiterin oder Leiter
+der Abteilung
+Sonderpädagogik
+
+BLD.A.197
+
+Amt für
+Volksschule
+
+Kostengutsprache
+für behinderungsbedingte Wochenendund Ferienbetreuung
+
+Kap. 4.5.1 des
+SonderpädagogikKonzepts für die
+Sonderschulung
+
+Sachbearbeiterin
+oder Sachbearbeiter der Abteilung
+Sonderpädagogik
+
+BLD.A.207
+
+Bildungs­
+departement
+
+Kostengutsprache
+für die Beschulung
+von Sonderschülerinnen und
+-schülern in einer
+Spitalschule
+
+Kap. 13.1.7 des
+SonderpädagogikKonzepts für die
+Sonderschulung
+
+Sachbearbeiterin
+oder Sachbearbeiter der Abteilung
+Sonderpädagogik
+
+BLD.A.217
+
+Bildungs­
+departement
+
+Erlass von Beiträgen
+der Unterhaltspflichtigen für
+Verpflegung,
+Betreuung und
+Pflege
+
+Kap. 13.1.6 des
+SonderpädagogikKonzepts für die
+Sonderschulung
+
+Bereichsleiterin
+oder Bereichsleiter
+Finanzen in der
+Abteilung
+Sonderpädagogik
+
+BLD.A.227
+
+Bildungs­
+departement
+
+Genehmigung von
+Entnahmen aus
+dem Infrastrukturfonds im Betrag von
+Fr. 100 000.– bis
+500 000.–
+
+Art. 35 der
+Verordnung über
+die Anerkennung
+und Finanzierung
+von privaten
+Sonderschulen
+
+Leiterin oder Leiter
+der Abteilung
+Sonderpädagogik
+
+BLD.A.237
+
+Bildungs­
+departement
+
+Entscheid über die
+Belegung von
+kantonalen
+Notfallplätzen in
+Sonderschulen
+
+Kap. 3.4.1.e und
+13.2.2 des
+SonderpädagogikKonzepts für die
+Sonderschulung
+
+Leiterin oder Leiter
+der Abteilung
+Sonderpädagogik
+
+BLD.A.247
+
+Bildungs­
+departement
+
+Festlegung der
+Pauschale Schule
+
+Art. 23 der
+Verordnung über
+die Anerkennung
+und Finanzierung
+von privaten
+Sonderschulen
+
+Leiterin oder Leiter
+der Abteilung
+Sonderpädagogik
+
+7
+
+Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+
+141.41
+Angelegenheit
+Zuständige
+Dienststelle
+
+Nr.
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+BLD.A.258
+
+Bildungs­
+departement
+
+Ausnahmebewilligung betreffend
+Ausbildungs­
+anforderungen an
+die Leitung der
+Sonderschule
+
+Kap. 10.2.1 des
+SonderpädagogikKonzepts für die
+Sonderschulung
+
+BLD.A.268
+
+Bildungs­
+departement
+
+Abschluss von
+Art. 22 des
+Verträgen im
+VolksschulBereich der Lehrgesetzes
+mittelbeschaffung
+und -herstellung bis
+zu einem Betrag von
+Fr. 50 000.–
+
+Geschäftsführerin
+oder Geschäfts­
+führer des
+Lehrmittelverlags
+
+BLD.A.278
+
+Bildungs­
+departement
+
+Abschluss von
+Verträgen im
+Bereich der Lehrmittelbeschaffung
+und -herstellung ab
+einem Betrag von
+Fr. 50 000.–
+
+Art. 22 des
+Volksschulgesetzes
+
+Geschäftsführerin
+oder Geschäftsführer des Lehrmittelverlags gemeinsam
+mit der Leiterin
+oder dem Leiter des
+Amtes für
+Volksschule
 
 Zusprache von
 Stipendien und
@@ -3572,12 +4138,15 @@ der Stipendienverordnung
 Sachbearbeiterin
 oder Sachbearbeiter der Stipendienabteilung
 
-6	Eingefügt durch II. Abschnitt 2. der Verordnung über die Anerkennung und Finanzierung
-von privaten Sonderschulen (Sonderschulverordnung) vom 3. Februar 2015, nGS 2015-020.
-7	Eingefügt durch II. Abschnitt 2. der Verordnung über die Anerkennung und Finanzierung
-von privaten Sonderschulen (Sonderschulverordnung) vom 3. Februar 2015, nGS 2015-020.
-8	Eingefügt durch II. Abschnitt 2. der Verordnung über die Anerkennung und Finanzierung
-von privaten Sonderschulen (Sonderschulverordnung) vom 3. Februar 2015, nGS 2015-020.
+BLD.B.01.01 Stipendienabteilung
+
+8
+
+Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+
+Leiterin oder Leiter
+der Abteilung
+Sonderpädagogik
 
 141.41
 Anhang
@@ -3598,7 +4167,7 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-FD.A.01 2
+FD.A.012
 
 …
 
@@ -3608,23 +4177,7 @@ FD.A.01 2
 
 …
 
-FD.A.02
-
-Finanzdepartement
-
-Vertretung in den
-Rechtsverfahren des
-Departementes und
-dessen Dienststellen
-
-Klage in Mietstreitigkeiten,
-Rechtsmittel
-gegen Urteile
-
-Leiterin oder
-Leiter des Rechtsdienstes
-
-FD.A.03 3
+FD.A.023
 
 …
 
@@ -3634,7 +4187,7 @@ FD.A.03 3
 
 …
 
-FD.A.04 4
+FD.A.034
 
 …
 
@@ -3644,7 +4197,7 @@ FD.A.04 4
 
 …
 
-FD.A.05 5
+FD.A.044
 
 …
 
@@ -3654,7 +4207,7 @@ FD.A.05 5
 
 …
 
-FD.A.06 6
+FD.A.054
 
 …
 
@@ -3664,7 +4217,7 @@ FD.A.06 6
 
 …
 
-FD.A.07 7
+FD.A.064
 
 …
 
@@ -3674,7 +4227,17 @@ FD.A.07 7
 
 …
 
-FD.A.08 8
+FD.A.074
+
+…
+
+…
+
+…
+
+…
+
+FD.A.085
 
 Finanzdepartement
 
@@ -3702,28 +4265,21 @@ rin oder Mitarbeiter des Amtes für
 Finanzdienstleistungen; jeweils
 kollektiv zu zweien
 
-1
-sGS 140.1.
+1	sGS 140.1.
 2	Aufgehoben durch Abschnitt II Ziff. 1 des XI. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 14. März 2017, nGS 2017-023 (sGS 141.3).
 3
-Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+Aufgehoben durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 4
 Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
 5
-Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-6
-Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-7
-Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-8
 Geändert durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
 
 141.41
 Angelegenheit
+Nr.
+
 Zuständige
 Dienststelle
-
-Nr.
 
 Ermächtigte
 Mitarbeiterinnen
@@ -3732,6 +4288,11 @@ und Mitarbeiter
 Umschreibung
 
 Grundlage
+
+FD.B.01.016
+
+Amt für
+Finanzdienstleistungen
 
 Begründung,
 Änderung und
@@ -3752,20 +4313,7 @@ Leiterin oder des
 Leiters des Amtes
 für Finanzdienstleistungen
 
-FD.B.01.02 10 …
-
-…
-
-…
-
-…
-
-FD.B.01.03 11
-
-FD.B.01.019
-
-Amt für
-Finanzdienstleistungen
+FD.B.01.027
 
 …
 
@@ -3775,23 +4323,7 @@ Finanzdienstleistungen
 
 …
 
-FD.B.01.04 12 …
-
-…
-
-…
-
-…
-
-FD.B.01.05 13 …
-
-…
-
-…
-
-…
-
-FD.B.01.06 14
+FD.B.01.037
 
 …
 
@@ -3801,7 +4333,37 @@ FD.B.01.06 14
 
 …
 
-FD.B.02.01
+FD.B.01.047
+
+…
+
+…
+
+…
+
+…
+
+FD.B.01.057
+
+…
+
+…
+
+…
+
+…
+
+FD.B.01.067
+
+…
+
+…
+
+…
+
+…
+
+FD.B.02.018
 
 Steueramt
 
@@ -3814,26 +4376,65 @@ des Bundesgesetzes
 über die direkte
 Bundessteuer
 
-9
-10
-11
-12
-13
-14
+Steuerkommissärin
+oder Steuerkommissär, Fachfrau
+oder Fachmann
 
-Geändert durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+FD.B.02.028
 
-Hauptabteilungsleiterin oder
-Hauptabteilungsleiter, Abteilungsleiterin oder
-Abteilungsleiter, Steuerkommissärin oder
-Steuerkommissär,
+Steueramt
+
+Verfügungen über
+Art. 210 ff. des
+Steuerrechnungen,
+Steuergesetzes;
+SteuerrückerstatArt. 160 ff. des
+tungen und Zinsen, Bundesgesetzes
+Haftungsverfügungen über die direkte
+Bundessteuer
+
+Steuer­kommissärin
+oder Steuerkommissär, Fachfrau
+oder Fachmann
+
+FD.B.02.038
+
+Steueramt
+
+Vertretung
+im Steuerbezug
+
+Art. 216 ff. des
+Steuergesetzes;
+Art. 165 ff. des
+Bundesgesetzes
+über die direkte
+Bundessteuer
+
 Fachfrau oder
-Fachmann
+Fachmann Inkasso,
+Mitarbeiterin oder
+Mitarbeiter der
+Rechts­abteilung
+
+FD.B.02.048
+
+Steueramt
+
+Verfügungen über
+Grundstückwerte
+
+Art. 178bis des
+Steuergesetzes
+
+Steuerkommissärin
+oder
+Steuerkommissär
+
+6	Geändert durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+7	Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+8
+Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
 141.41
 Angelegenheit
@@ -3851,67 +4452,7 @@ Umschreibung
 
 Grundlage
 
-FD.B.02.02
-
-Steueramt
-
-Verfügungen über
-Steuerrechnungen,
-Steuerrückerstattungen und Zinsen
-
-Art. 210 ff. des
-Steuergesetzes;
-Art. 160 ff. des
-Bundesgesetzes
-über die direkte
-Bundessteuer
-
-Hauptabteilungsleiterin oder
-Hauptabteilungsleiter, Abteilungsleiterin oder
-Abteilungsleiter, Steuer­
-kommissärin oder
-Steuerkommissär,
-Fachfrau oder
-Fachmann
-
-FD.B.02.03
-
-Steueramt
-
-Vertretung
-im Steuerbezug
-
-Art. 216 ff. des
-Steuergesetzes;
-Art. 165 ff. des
-Bundesgesetzes
-über die direkte
-Bundessteuer
-
-Hauptabteilungsleiterin oder
-Hauptabteilungsleiter Finanzen,
-Abteilungsleiterin
-oder Abteilungs­
-leiter und Sachbearbeiterin oder
-Sachbearbeiter
-Bezug, Mitarbeiterin oder Mitarbeiter der Rechts­
-abteilung
-
-FD.B.02.04
-
-Steueramt
-
-Verfügungen über
-Grundstückwerte
-
-Art. 178bis des
-Steuergesetzes
-
-Hauptabteilungsleiterin oder
-Hauptabteilungsleiter, Steuerkommissärin oder
-Steuerkommissär
-
-FD.B.02.05
+FD.B.02.05 9
 
 Steueramt
 
@@ -3931,9 +4472,6 @@ Art. 53 bis 55 des
 Gesetzes über die
 Verwaltungsrechtspflege
 
-Hauptabteilungsleiterin oder
-Hauptabteilungsleiter, Abteilungsleiterin oder
-Abteilungsleiter,
 Steuerkommissärin
 oder Steuerkommissär, Fachfrau
 oder Fachmann,
@@ -3941,23 +4479,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-141.41
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Angelegenheit
-Umschreibung
-
-Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-FD.B.02.06
+FD.B.02.069
 
 Steueramt
 
@@ -3967,7 +4489,7 @@ Beschwerden
 Art. 196 und 270
 des Steuergesetzes
 
-Chefin oder Chef
+Leiterin oder Leiter
 der Rechtsabteilung
 
 FD.B.02.07
@@ -3986,7 +4508,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.08
+FD.B.02.089
 
 Steueramt
 
@@ -4001,11 +4523,11 @@ Bundesgesetzes
 über die direkte
 Bundessteuer
 
-Hauptabteilungsleiterin oder
-Hauptabteilungsleiter, Abteilungsleiterin oder
-Abteilungsleiter,
 Steuerkommissärin
-oder Steuerkommissär
+oder Steuerkommissär,
+Mitarbeiterin oder
+Mitarbeiter der
+Rechtsabteilung
 
 FD.B.02.09
 
@@ -4039,7 +4561,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.11
+FD.B.02.119
 
 Steueramt
 
@@ -4053,33 +4575,23 @@ Bundesgesetzes
 über die direkte
 Bundessteuer
 
-Hauptabteilungsleiterin oder
-Hauptabteilungsleiter, Abteilungsleiterin oder
-Abteilungsleiter,
-Steuerkommissärin
-oder Seuerkommissär, Mitarbeiterin
-oder Mitarbeiter
-der Rechtsabteilung
+Mitarbeiterin oder
+Mitarbeiter der
+Rechtsabteilung
+
+9	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
 141.41
 Angelegenheit
+Umschreibung
+
+Grundlage
 
 Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-Nr.
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
-
-FD.B.02.12
-
-Steueramt
+FD.B.02.1210 Steueramt
 
 Berichtigungen
 
@@ -4090,17 +4602,13 @@ Bundesgesetzes
 über die direkte
 Bundessteuer
 
-Hauptabteilungsleiterin oder
-Hauptabteilungsleiter, Abteilungsleiterin oder
-Abteilungsleiter, Steuerkommissärin oder
-Steuerkommissär,
+Steuerkommissärin
+oder Steuerkommissär,
 Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.13
-
-Steueramt
+FD.B.02.1310 Steueramt
 
 Verfügungen über
 die Feststellung
@@ -4113,17 +4621,13 @@ Bundesgesetzes
 über die direkte
 Bundessteuer
 
-Hauptabteilungsleiterin oder
-Hauptabteilungsleiter, Abteilungsleiterin oder
-Abteilungsleiter, Steuerkommissärin oder
-Steuerkommissär,
+Steuerkommissärin
+oder Steuerkommissär,
 Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.14
-
-Steueramt
+FD.B.02.1410 Steueramt
 
 Verfügungen über
 die Verweigerung
@@ -4136,17 +4640,13 @@ Bundesgesetzes
 über die direkte
 Bundessteuer
 
-Hauptabteilungsleiterin oder
-Hauptabteilungsleiter, Abteilungsleiterin oder
-Abteilungsleiter, Steuerkommissärin oder
-Steuerkommissär,
+Steuerkommissärin
+oder Steuerkommissär,
 Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.15
-
-Steueramt
+FD.B.02.1510 Steueramt
 
 Verfügungen
 über Nachsteuern
@@ -4158,31 +4658,15 @@ des Bundesgesetzes
 über die direkte
 Bundessteuer
 
-Hauptabteilungsleiterin oder
-Hauptabteilungsleiter, Steuerkommissärin oder
-Steuerkommissär im
+Steuerkommissärin
+oder Steuerkommissär im
 Fachbereich
-Nachsteuern
+Nachsteuern,
+Mitarbeiterin oder
+Mitarbeiter der
+Rechtsabteilung
 
-141.41
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
-
-FD.B.02.16
-
-Steueramt
+FD.B.02.1610 Steueramt
 
 Verfügungen
 über Stundung
@@ -4190,25 +4674,15 @@ und Erlass
 
 Art. 224 des
 Steuergesetzes;
-Art. 166 und 167
+Art. 166 und 167 ff.
 des Bundesgesetzes
 über die direkte
 Bundessteuer
 
-Hauptabteilungsleiterin oder
-Hauptabteilungsleiter Finanzen,
-Abteilungsleiterin
-oder Abteilungsleiter Bezug,
-Abteilungsleiterin
-oder Abteilungsleiter und
-Sachbearbeiterin
-oder Sachbearbeiter
-Stundung und
-Erlass
+Fachfrau oder
+Fachmann Inkasso
 
-FD.B.02.17
-
-Steueramt
+FD.B.02.1710 Steueramt
 
 Verfügungen über
 Sicherstellungen
@@ -4220,22 +4694,39 @@ Bundesgesetzes
 über die direkte
 Bundessteuer
 
-Hauptabteilungsleiterin oder
-Hauptabteilungsleiter, Abteilungsleiterin oder
-Abteilungsleiter, Steuerkommissärin oder
-Steuerkommissär,
+Fachfrau oder
+Fachmann Inkasso,
+Steuerkommissärin
+oder Steuerkommissär,
 Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.18
+Nr.
 
-Steueramt
+10
+
+Zuständige
+Dienststelle
+
+Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+
+141.41
+Angelegenheit
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+FD.B.02.1811 Steueramt
 
 Eröffnung und
 Durchführung der
 Strafuntersuchung,
-Erlass von Strafbescheiden und
+Erlass von Strafbefehlen und
 Strafverfügungen
 
 Art. 257 ff. des
@@ -4250,15 +4741,13 @@ oder Mitarbeiter
 der Rechtsabteilung
 und Fachfrau oder
 Fachmann für
-Verfahrensbussen
+Steuerstrafen
 
-FD.B.02.19
+FD.B.02.1911 Steueramt
 
-Steueramt
-
-Verfügung über die
-Quellensteuerpflicht
-und die Nachzahlungen von
+Verfügungen über
+die Quellensteuerpflicht und die
+Nachzahlungen von
 Quellensteuern
 
 Art. 186 und 188
@@ -4268,32 +4757,14 @@ des Bundesgesetzes
 über die direkte
 Bundessteuer
 
-Hauptabteilungsleiterin oder
-Hauptabteilungsleiter Spezialsteuern, Abteilungsleiterin oder
-Abteilungsleiter
-und Fachfrau oder
+Fachfrau oder
 Fachmann für
-Quellensteuern
+Quellensteuern,
+Mitarbeiterin oder
+Mitarbeiter der
+Rechtsabteilung
 
-141.41
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
-
-FD.B.02.20
-
-Steueramt
+FD.B.02.2011 Steueramt
 
 Einspracheentscheide in
 Quellensteuersachen
@@ -4307,16 +4778,14 @@ Bundesgesetzes
 über die direkte
 Bundessteuer
 
-Hauptabteilungsleiterin oder
-Hauptabteilungsleiter Spezialsteuern, Abteilungsleiterin oder
-Abteilungsleiter
-und Fachfrau oder
+Fachfrau oder
 Fachmann für
-Quellensteuern
+Quellensteuern,
+Mitarbeiterin oder
+Mitarbeiter der
+Rechtsabteilung
 
-FD.B.02.21
-
-Steueramt
+FD.B.02.2111 Steueramt
 
 Verfügungen über
 den Steueraufschub
@@ -4325,16 +4794,11 @@ zufolge Ersatzbeschaffung
 Art. 190 des
 Steuergesetzes
 
-Hauptabteilungsleiterin oder
-Hauptabteilungsleiter Spezialsteuern, Abteilungsleiterin oder
-Abteilungsleiter,
 Fachfrau oder
 Fachmann für
 Grundstückgewinnsteuern
 
-FD.B.02.22
-
-Steueramt
+FD.B.02.2211 Steueramt
 
 Aufnahme
 von amtlichen
@@ -4347,18 +4811,11 @@ Bundesgesetzes
 über die direkte
 Bundessteuer
 
-Hauptabteilungsleiterin oder
-Hauptabteilungsleiter Spezialsteuern, Abteilungsleiterin oder
-Abteilungsleiter
-Erbschafts- und
-Schenkungs­
-steuern, Fachfrau
-oder Fachmann für
+Fachfrau oder
+Fachmann für
 Inventarisationen
 
-FD.B.02.23
-
-Steueramt
+FD.B.02.2311 Steueramt
 
 Siegelung
 
@@ -4369,49 +4826,105 @@ des Bundesgesetzes
 über die direkte
 Bundessteuer
 
-Hauptabteilungsleiterin oder
-Hauptabteilungsleiter Spezialsteuern, Abteilungsleiterin oder
-Abteilungsleiter
-Erbschafts- und
-Schenkungssteuern, Fachfrau
-oder Fachmann für
+Fachfrau oder
+Fachmann für
 Inventarisationen
-
-141.41
-Angelegenheit
-Umschreibung
-
-Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-FD.B.03.01 15 …
-
-…
-
-…
-
-…
-
-FD.B.03.02 16
-
-…
-
-…
-
-…
 
 Nr.
 
 Zuständige
 Dienststelle
 
+11	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+FD.B.02.2412 Steueramt
+
+Fristwiederherstellung
+
+Art. 30ter des
+Gesetzes über
+die Verwaltungsrechtspflege;
+Art. 133 Abs. 3
+des Bundesgesetzes
+über die direkte
+Bundessteuer
+
+Mitarbeiterin
+oder Mitarbeiter
+der Rechtsabteilung
+
+FD.B.02.2512 Steueramt
+
+Erhebung von
+Strafanzeigen
+
+Art. 274 des
+Steuergesetzes;
+Art. 93 Abs. 2 der
+Steuerverordnung;
+Art. 188 Abs. 1 des
+Bundesgesetzes
+über die direkte
+Bundessteuer
+
+Mitarbeiterin
+oder Mitarbeiter
+der Rechtsabteilung
+
+FD.B.02.2612 Steueramt
+
+Revision der
+Registerführung
+und des Steuer­
+bezugs in den
+Gemeindesteuerämtern
+
+Art. 158 des
+Steuergesetzes;
+Art. 4 der
+Verordnung zum
+Bundesgesetz
+über die direkte
+Bundessteuer
+
+Mitarbeiterin
+oder Mitarbeiter
+der Abteilung
+Revision
+
+FD.B.03.0113 …
+
 …
 
-15	Aufgehoben durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
-16	Aufgehoben durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
+…
+
+…
+
+FD.B.03.0213 …
+
+…
+
+…
+
+…
+
+12 Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+13	Aufgehoben durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
 
 141.41
 Anhang
@@ -5144,28 +5657,30 @@ Leiter des Amtes
 für Wasser und
 Energie
 
-BD.A.359
+BD.A.3510
 
 Baudepartement
 
 Vollzug der
-Vorschriften über
-die Sanierung von
-Fliessgewässern bei
-Wasserentnahmen
+gewässerschutzrechtlichen
+Vorschriften bei
+Verleihungen nach
+dem Gesetz über die
+Gewässernutzung
 
-Art. 4 Abs. 2 in
-Verbindung mit
-Art. 4 Abs. 1 Bst. a
-der Verordnung
-zum Vollzugsgesetz zur
+Art. 4 der
+Verordnung zum
+Vollzugsgesetz zur
 eidgenössischen
 Gewässerschutzgesetzgebung
 
 Leiterin oder
 Leiter des Amtes
 für Wasser und
-Energie
+Energie und
+Leiterin oder
+Leiter der Abteilung
+Wasserkraft
 
 BD.A.369
 
@@ -5237,8 +5752,10 @@ nutzung
 Energie
 
 9
+10
 
 Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
 Leiterin oder
 Leiter des Amtes
@@ -5282,7 +5799,7 @@ sowie Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BD.A.41.0111 Baudepartement
+BD.A.41.0112 Baudepartement
 
 Herausgabe
 amtlicher Akten
@@ -5301,7 +5818,7 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BD.B.01.0112 Amt für Raumentwicklung
+BD.B.01.0113 Amt für Raumentwicklung
 und Geoinformation
 
 Verfügungen über
@@ -5320,7 +5837,7 @@ Leiterin oder
 Leiter Abteilung
 Ortsplanung
 
-BD.B.01.0212 Amt für Raumentwicklung
+BD.B.01.0213 Amt für Raumentwicklung
 und Geoinformation
 
 Verfügungen
@@ -5337,11 +5854,11 @@ Leiter Abteilung
 Bauen ausserhalb
 der Bauzonen
 
-BD.A.4110
+BD.A.4111
 
-10
 11
 12
+13
 
 Baudepartement
 
@@ -5359,7 +5876,7 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-BD.B.01.02.01 Amt für Raum13
+BD.B.01.02.01 Amt für Raum14
 entwicklung
 und Geo­information
 
@@ -5410,7 +5927,7 @@ für Raument­
 wicklung und
 Geoinforma­tion
 
-BD.B.01.0513 Amt für Raum- Vorprüfung
+BD.B.01.0514 Amt für Raum- Vorprüfung
 kommunaler
 ent­wicklung
 Nutzungspläne
@@ -5424,7 +5941,7 @@ Baugesetz
 Kreisplanerin oder
 Kreisplaner
 
-BD.B.01.0613 Amt für Raum- Genehmigung
+BD.B.01.0614 Amt für Raum- Genehmigung
 kommunaler
 entwicklung
 Nutzungspläne
@@ -5441,7 +5958,7 @@ für Raument-­
 wicklung und
 Geoinformation
 
-BD.B.01.0713 Amt für Raumentwicklung
+BD.B.01.0714 Amt für Raumentwicklung
 und Geoinformation
 
 Art. 3 Bst. c der
@@ -5463,10 +5980,10 @@ Nr.
 Amt für Raumentwicklung
 und Geoinformation
 
-BD.B.01.0413 Amt für Raumentwicklung
+BD.B.01.0414 Amt für Raumentwicklung
 und Geoinformation
 
-13
+14
 
 Rekursvernehmlassungen in Rechtsmittelverfahren
 betreffend Genehmigungsverfahren
@@ -5490,7 +6007,7 @@ Umschreibung
 
 Grundlage
 
-BD.B.01.0814 Amt für Raumentwicklung
+BD.B.01.0815 Amt für Raumentwicklung
 und Geoinformation
 
 Veranlagung und
@@ -5512,7 +6029,7 @@ für Raument-­
 wicklung und
 Geoinformation
 
-BD.B.01.0914 Amt für Raumentwicklung
+BD.B.01.0915 Amt für Raumentwicklung
 und Geoinformation
 
 Zustimmungen zu
@@ -5532,7 +6049,7 @@ Leiterin oder Leiter
 der Abteilung
 Ortsplanung
 
-BD.B.02.0115 …
+BD.B.02.0116 …
 
 …
 
@@ -5540,7 +6057,7 @@ BD.B.02.0115 …
 
 …
 
-BD.B.02.0215 …
+BD.B.02.0216 …
 
 …
 
@@ -5548,7 +6065,7 @@ BD.B.02.0215 …
 
 …
 
-BD.B.02.0315 …
+BD.B.02.0316 …
 
 …
 
@@ -5591,12 +6108,12 @@ Umwelt
 
 Tiefbauamt
 
-BD.B.03.0116 Amt für
+BD.B.03.0117 Amt für
 Umwelt
 
-14
 15
 16
+17
 
 Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
 Aufgehoben durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
@@ -5617,7 +6134,7 @@ Umschreibung
 
 Grundlage
 
-BD.B.03.0217 Amt für
+BD.B.03.0218 Amt für
 Umwelt
 
 Stellungnahmen
@@ -5638,7 +6155,7 @@ sowie Leiterin oder
 Leiter der Sektion
 UVP und Planbeurteilung
 
-BD.B.03.0318 Amt für
+BD.B.03.0319 Amt für
 Umwelt
 
 Entscheid über
@@ -5656,7 +6173,7 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BD.B.04.0118 Amt für Wasser
+BD.B.04.0119 Amt für Wasser
 und Energie
 
 Verfügungen sowie
@@ -5675,7 +6192,7 @@ Abteilungsleiterin
 oder
 Abteilungsleiter
 
-BD.B.04.0218 Amt für Wasser
+BD.B.04.0219 Amt für Wasser
 und Energie
 
 Entscheid über
@@ -5693,7 +6210,7 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BD.B.04.0318 Amt für Wasser
+BD.B.04.0319 Amt für Wasser
 und Energie
 
 Abschluss der
@@ -5707,8 +6224,8 @@ der Abteilung
 Rhein und
 Hydrometrie
 
-17
 18
+19
 
 Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
 Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
@@ -5728,7 +6245,7 @@ Umschreibung
 
 Grundlage
 
-BD.B.04.0419 Amt für Wasser
+BD.B.04.0420 Amt für Wasser
 und Energie
 
 Sondernutzungs­
@@ -5750,7 +6267,7 @@ Leiterin oder
 Leiter der Abteilung
 Wasserbau
 
-BD.B.04.0519 Amt für Wasser
+BD.B.04.0520 Amt für Wasser
 und Energie
 
 Bewilligungen für
@@ -5773,7 +6290,7 @@ Leiterin oder
 Leiter der Abteilung
 Wasserbau
 
-BD.B.04.0620 Amt für Wasser
+BD.B.04.0621 Amt für Wasser
 und Energie
 
 Zustimmungen im
@@ -5788,8 +6305,8 @@ Leiterin oder Leiter
 der Abteilung
 Naturgefahren
 
-19
 20
+21
 
 Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
 Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
@@ -5797,13 +6314,13 @@ Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
 141.41
 Anhang
 Ermächtigte Mitarbeiterinnen und Mitarbeiter nach Art. 27
-des Staatsverwaltungsgesetzes vom 16. Juni 1994 1
+des Staatsverwaltungsgesetzes vom 16. Juni 19941
 Sicherheits- und Justizdepartement (SJD)
 Angelegenheit
+Nr.
+
 Zuständige
 Dienststelle
-
-Nr.
 
 Ermächtigte
 Mitarbeiterinnen
@@ -5905,9 +6422,7 @@ Leiterin oder
 Leiter des
 Rechtsdienstes
 
-1
-
-sGS 140.1.
+1	sGS 140.1.
 
 Sachbearbeiterin
 oder Sachbearbeiter des
@@ -6066,9 +6581,7 @@ Einwohnerdatenplattform
 Sachbearbeiterin
 oder Sachbearbeiter des Rechtsdienstes
 
-SJD.B.01.01
-
-Migrationsamt
+SJD.B.01.013 Migrationsamt
 
 Verfügungen
 betreffend Einreise
@@ -6078,13 +6591,11 @@ Bundesgesetzgebung über die
 Ausländerinnen
 und Ausländer
 
-Abteilungsleiterin
-oder Abteilungsleiter und Sachbearbeiterin oder
+Sachbearbeiterin
+oder
 Sachbearbeiter
 
-SJD.B.01.02
-
-Migrationsamt
+SJD.B.01.023 Migrationsamt
 
 Verfügungen
 im Asylbereich
@@ -6092,13 +6603,11 @@ im Asylbereich
 Bundesgesetzgebung über die
 Asylgewährung
 
-Abteilungsleiterin
-oder Abteilungsleiter und Sachbearbeiterin oder
+Sachbearbeiterin
+oder
 Sachbearbeiter
 
-SJD.B.01.03
-
-Migrationsamt
+SJD.B.01.033 Migrationsamt
 
 Zwangsmassnahmen Art. 73 ff. des
 Bundesgesetzes
@@ -6107,77 +6616,74 @@ Ausländerinnen
 und Ausländer
 
 Abteilungsleiterin
-oder Abteilungsleiter und Stellvertreterin oder
-Stellvertreter des
-Abteilungsleiters
+oder
+Abteilungsleiter
 
-SJD.B.02.01
+SJD.B.01.044 Migrationsamt
 
-Kantonspolizei
+Verfügungen Arrest
+
+Art. 49 der Verordnung über die
+Gefängnisse und
+Vollzugsanstalten
+
+Abteilungsleiterin
+oder
+Abteilungs­leiter
+
+SJD.B.02.013 Kantonspolizei
 
 Verfügungen,
 Anordnungen,
+Bewilligungen und
 Weisungen
-über Signalisation,
-Einspracheentscheide
 
 Bundesgesetzgebung über den
 Strassenverkehr
 
-Chefin oder Chef
-Verkehrstechnik
+Sachbear­beiterin
+oder Sachbearbeiter Verkehrstechnik
 
-SJD.B.02.02
+SJD.B.02.025 …
 
-Kantonspolizei
+…
 
-Verfügungen betreffend Betriebswegweiser, Hotelwegweiser, touristische
-Signalisation und
-Strassenreklamen
+…
 
-Art. 54 und 95 ff.
-der eidgenössischen Signalisationsverordnung
+…
 
-Leitende Sachbearbeiterin
-oder leitender
-Sachbearbeiter
-Verkehrstechnik
+SJD.B.02.035 …
+
+…
+
+…
+
+…
 
 2	Geändert durch Abschnitt II des Nachtrags zur V über die kantonale Einwohnerdatenplattform vom 22. November 2016, nGS 2017-008 (sGS 453.11).
+3
+Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+4
+Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+5
+Aufgehoben durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
 141.41
-
-Nr.
-
+Angelegenheit
 Zuständige
 Dienststelle
 
-Angelegenheit
-Umschreibung
-
-Grundlage
+Nr.
 
 Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-SJD.B.02.03
+Umschreibung
 
-Kantonspolizei
+Grundlage
 
-Temporäre
-Verkehrsanordnungen
-
-Art. 107 der
-eidgenössischen
-Signalisationsverordnung
-
-Sachbearbeiterin
-oder Sachbearbeiter Verkehrstechnik
-
-SJD.B.02.04
-
-Kantonspolizei
+SJD.B.02.046 Kantonspolizei
 
 Verfügungen betreffend Lagerung von
 Sprengmitteln
@@ -6185,12 +6691,12 @@ Sprengmitteln
 Bundesgesetzgebung über
 explosionsgefährliche Stoffe
 
-Chefin oder Chef
-Sicherheitspolizei
+Leiterin oder
+Leiter Abteilung
+Sicherheitsfirmen /
+Waffen / Sprengstoffe
 
-SJD.B.02.05
-
-Kantonspolizei
+SJD.B.02.056 Kantonspolizei
 
 Bewilligung
 zur Verwendung
@@ -6205,12 +6711,10 @@ des eidgenössischen Sprengstoffgesetzes
 
 Mitarbeiterin
 oder Mitarbeiter
-der Dienststelle
-Sprengstoff / Waffen
+Abteilung Sicherheitsfirmen /
+Waffen / Sprengstoffe
 
-SJD.B.02.06
-
-Kantonspolizei
+SJD.B.02.066 Kantonspolizei
 
 Verfügungen,
 Beschlagnahmen
@@ -6219,16 +6723,12 @@ Bundesgesetzgebung über
 Waffen, Waffenzubehör und
 Munition
 
-Chefin oder Chef
-Sicherheitspolizei,
 Mitarbeiterin
 oder Mitarbeiter
-der Dienststelle
-Sprengstoff / Waffen
+Abteilung Sicherheitsfirmen /
+Waffen / Sprengstoffe
 
 SJD.B.02.07
-
-Kantonspolizei
 
 Waffenhandelsbewilligung
 
@@ -6240,9 +6740,7 @@ Kommandantin
 oder Kommandant
 der Kantonspolizei
 
-SJD.B.02.08
-
-Kantonspolizei
+SJD.B.02.086 Kantonspolizei
 
 Verfügung betreffend Seriefeuerwaffe, Einzug von
 Waffen
@@ -6250,33 +6748,30 @@ Waffen
 Art. 5, 20 und 31
 des eidgenössischen Waffengesetzes
 
-Chefin oder Chef
-Sicherheitspolizei
+Leiterin oder
+Leiter Abteilung
+Sicherheitsfirmen /
+Waffen / Sprengstoffe
 
-SJD.B.02.09
+SJD.B.02.096 Kantonspolizei
 
-Kantonspolizei
+Bewilligungen
 
-Bewilligung für
-die gewerbsmässige
-Ausübung von
-Bewachungs-,
-Ordnungs- und
-Sicherheitsaufgaben
-
-Art. 51bis des
-Chefin oder Chef
-Sicherheitspolizei
-Polizeigesetzes;
+Art. 51und 51bis
+des Polizeigesetzes;
+Privatdetektivverordnung und
 Verordnung über
 die Ausübung
 von Bewachungs-,
 Ordnungs- und
 Sicherheitsaufgaben
 
-SJD.B.03.01
+Leiterin oder
+Leiter Abteilung
+Sicherheitsfirmen /
+Waffen / Sprengstoffe
 
-Strassenverkehrs- und
+SJD.B.03.016 Strassenverkehrs- und
 Schifffahrtsamt
 
 Veranlagung von
@@ -6290,11 +6785,15 @@ Strassenverkehrsabgaben; Gesetz
 über die Wasserfahrzeugsteuer;
 Schwerverkehrsabgabegesetz
 
-Abteilungsleiterin
-oder Abteilungsleiter, Fachleiterin
-oder Fachleiter
-und Sachbearbeiterin oder
+Sachbearbeiterin
+oder
 Sachbearbeiter
+
+6
+
+Kantonspolizei
+
+Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
 141.41
 Angelegenheit
@@ -6311,9 +6810,7 @@ Umschreibung
 
 Grundlage
 
-SJD.B.03.02
-
-Strassenverkehrs- und
+SJD.B.03.02 7 Strassenverkehrs- und
 Schifffahrtsamt
 
 Zulassung von
@@ -6330,17 +6827,12 @@ Binnenschifffahrt;
 Art. 13.01 ff. der
 Bodensee-Schifffahrts-Ordnung
 
-Abteilungsleiterin
-oder Abteilungsleiter, Fachleiterin
-oder Fachleiter,
 Sachbearbeiterin
 oder Sachbearbeiter, Verkehrsexpertin oder Verkehrsexperte und
 Schiffsexpertin
 oder Schiffsexperte
 
-SJD.B.03.03
-
-Strassenverkehrs- und
+SJD.B.03.037 Strassenverkehrs- und
 Schifffahrtsamt
 
 Zulassung von
@@ -6361,17 +6853,12 @@ Binnenschifffahrt;
 Art. 12.01 ff. der
 Bodensee-Schifffahrts-Ordnung
 
-Abteilungsleiterin
-oder Abteilungsleiter, Fachleiterin
-oder Fachleiter,
 Sachbearbeiterin
 oder Sachbearbeiter, Verkehrsexpertin oder Verkehrsexperte und
 Schiffsexpertin
 oder Schiffsexperte
 
-SJD.B.03.04
-
-Strassenverkehrs- und
+SJD.B.03.047 Strassenverkehrs- und
 Schifffahrtsamt
 
 Sonderbewilligungen
@@ -6382,23 +6869,41 @@ Verkehrsregelnverordnung;
 Art. 72 ff. der
 eidgenössischen
 Binnenschifffahrtsverordnung;
-Art. 6 der eidgenössischen Verordnung über die
-Personenbeförderungskonzession
+Art. 7 und 30 ff. der
+eidgenössischen
+Verordnung über
+die Personenbeförderung
 
-Abteilungsleiterin
-oder Abteilungsleiter, Fachleiterin
-oder Fachleiter
-und Sachbearbeiterin oder Sachbearbeiter
+Sachbearbeiterin
+oder
+Sachbearbeiter
 
-SJD.B.03.05
+7
 
-Strassenverkehrs- und
+Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+
+141.41
+Angelegenheit
+Zuständige
+Dienststelle
+
+Nr.
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+SJD.B.03.05 8 Strassenverkehrs- und
 Schifffahrtsamt
 
 Erteilung und Entzug von Bewilligungen für die Selbstabnahme typengeprüfter Fahrzeuge
-und CE-zertifizierter
-Schiffe sowie die
-Abgaswartung an
+und CE-zertifizierter Schiffe sowie
+die Abgasnachuntersuchung und die
+periodische Kontrolle der Partikelfiltersysteme an
 Schiffsmotoren
 
 Art. 29 ff. der
@@ -6409,7 +6914,15 @@ Anforderungen an
 Strassenfahrzeuge;
 Art. 100 a der
 eidgenössischen
-Binnenschifffahrtsverordnung
+Binnenschifffahrtsverordnung;
+Art. 10 ff. der
+Ausführungs­
+bestimmungen
+des UVEK zur
+Verordnung über
+die Anforderungen an Schiffsmotoren auf
+schweizerischen
+Gewässern
 
 Abteilungsleiterin
 oder Abteilungsleiter, Fachleiterin
@@ -6417,29 +6930,12 @@ oder Fachleiter,
 Sachbearbeiterin
 oder Sachbearbeiter, Verkehrsexpertin oder
 Verkehrsexperte
-und Schiffsexpertin
-oder Schiffsexperte
 
-141.41
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
-
-SJD.B.03.06
-
-Strassenverkehrs- und
+SJD.B.03.068 Strassenverkehrs- und
 Schifffahrtsamt
 
-Verfügung und
+Verfügung von
+Verkehrsan­ordnungen und
 Anbringung von
 Schifffahrtszeichen
 
@@ -6450,7 +6946,7 @@ Art. 5.01 ff. der
 Bodensee-Schifffahrts-Ordnung
 
 Abteilungsleiterin
-oder Abteilungsleiter
+oder Abteilungsleiter Schifffahrt
 
 SJD.B.03.07
 
@@ -6474,7 +6970,48 @@ Abteilungsleiterin
 oder Abteilungsleiter, Fachleiterin
 oder Fachleiter
 
-SJD.B.04.01 3 Amt für Militär Disziplinar­
+SJD.B.03.089 Strassenverkehrs- und
+Schifffahrtsamt
+
+Massnahmen und
+Entscheide
+betreffend Erhalt
+der Schiffbarkeit,
+Entfernen von
+Schifffahrtshindernissen sowie
+Sturmwarn- und
+Rettungsdienst
+
+Art. 5, 6 und 26 des
+Bundesgesetzes
+über die Binnenschifffahrt
+
+Abteilungsleiterin
+oder Abteilungs­
+leiter Schifffahrt
+
+8
+9
+
+Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+SJD.B.04.0110 Amt für Militär Disziplinar­
 und Zivilschutz strafverfügung
 
 Art. 195 Abs. 4 des
@@ -6488,7 +7025,7 @@ Zivilschutz und
 Kreiskommandantin oder
 Kreiskom­man­dant
 
-SJD.B.04.02 4 Amt für Militär Strafverfügung
+SJD.B.04.0210 Amt für Militär Strafverfügung
 und Zivilschutz betreffend
 Kontrollwesen
 
@@ -6505,7 +7042,7 @@ Zivilschutz und
 Kreiskommandantin oder
 Kreiskom­mandant
 
-SJD.B.04.03 5 Amt für Militär Beschwerde­
+SJD.B.04.0310 Amt für Militär Beschwerde­
 und Zivilschutz entscheide gegen
 Bussenver­fügungen
 der Sektionschefinnen und Sektionschefs
@@ -6524,14 +7061,53 @@ Kreiskomman­
 dantin oder
 Kreiskom­mandant
 
-Nr.
+SJD.B.04.0410 Amt für Militär Umwandlung von
+und Zivilschutz Bussen in Arrest
 
-3
-4
-5
+Art. 189 Abs. 6 des
+eidgenössischen
+Militärstrafgesetzes
 
-Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
-Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
+Leiterin oder
+Leiter des Amtes
+für Militär und
+Zivilschutz und
+Kreiskomman­
+dantin oder
+Kreiskommandant
+
+SJD.B.04.0510 Amt für Militär Verfügungen
+und Zivilschutz nach der Bundes­
+gesetz­gebung über
+die Wehrpflicht­
+ersatzabgabe
+
+Art. 1 der
+Verord­nung zur
+Bundesgesetz­
+gebung über
+die Wehrpflichtersatz­abgabe
+
+Leiterin oder
+Leiter
+Wehrpflichtersatz­abgabe
+
+SJD.B.04.0610 Amt für Militär Vorzeitige
+und Zivilschutz Entlassung von
+Schutzdienst­
+pflichtigen
+
+Art. 7 der Verord­
+nung zum Einführungs­gesetz zur
+Bundes­gesetzgebung über den
+Zivilschutz
+
+Leiterin oder
+Leiter Ausbildung
+Zivilschutz
+
+10
+
 Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
 
 141.41
@@ -6549,52 +7125,7 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-SJD.B.04.04 6 Amt für Militär Umwandlung von
-und Zivilschutz Bussen in Arrest
-
-Art. 189 Abs. 6 des
-eidgenössischen
-Militärstrafgesetzes
-
-Leiterin oder
-Leiter des Amtes
-für Militär und
-Zivilschutz und
-Kreiskomman­
-dantin oder
-Kreiskommandant
-
-SJD.B.04.05 7 Amt für Militär Verfügungen
-und Zivilschutz nach der Bundes­
-gesetz­gebung über
-die Wehrpflicht­
-ersatzabgabe
-
-Art. 1 der
-Verord­nung zur
-Bundesgesetz­
-gebung über
-die Wehrpflichtersatz­abgabe
-
-Leiterin oder
-Leiter
-Wehrpflichtersatz­abgabe
-
-SJD.B.04.06 8 Amt für Militär Vorzeitige
-und Zivilschutz Entlassung von
-Schutzdienst­
-pflichtigen
-
-Art. 7 der Verord­
-nung zum Einführungs­gesetz zur
-Bundes­gesetzgebung über den
-Zivilschutz
-
-Leiterin oder
-Leiter Ausbildung
-Zivilschutz
-
-SJD.B.04.07 9 Amt für Militär Verfügung über
+SJD.B.04.0711 Amt für Militär Verfügung über
 und Zivilschutz die Abkürzung von
 Ausbildungsgängen
 von Dienstpflich­
@@ -6612,7 +7143,7 @@ Leiterin oder
 Leiter Ausbildung
 Zivilschutz
 
-SJD.B.04.08 10 Amt für Militär Aufhebung von
+SJD.B.04.0811 Amt für Militär Aufhebung von
 und Zivilschutz Schutzräumen
 
 Art. 49 des
@@ -6623,7 +7154,7 @@ Zivilschutz­gesetzes
 Leiterin oder
 Leiter Infrastruktur Zivilschutz
 
-SJD.B.04.09 11 Amt für Militär Festlegung von Art,
+SJD.B.04.0911 Amt für Militär Festlegung von Art,
 und Zivilschutz Anzahl und Ort von
 Bauten
 
@@ -6636,36 +7167,7 @@ Zivilschutz
 Leiterin oder
 Leiter Infrastruktur Zivilschutz
 
-6
-7
-8
-9
-10
-11
-
-Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
-Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
-Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
-Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
-Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
-Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
-
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-SJD.B.04.10 12 Amt für Militär Anordnung von
+SJD.B.04.1011 Amt für Militär Anordnung von
 und Zivilschutz Ersatzvornahmen,
 Festlegung von
 Ausgleichsgebieten,
@@ -6682,7 +7184,7 @@ Zivilschutz
 Leiterin oder
 Leiter Infrastruktur Zivilschutz
 
-SJD.B.04.11 13 Amt für Militär Verfügung der
+SJD.B.04.1111 Amt für Militär Verfügung der
 und Zivilschutz Gebühr für ein
 Duplikat-Dienstbüchlein
 
@@ -6696,7 +7198,7 @@ Kreiskomman­
 dantin oder
 Kreiskommandant
 
-SJD.B.04.12 14 Amt für Militär Verwendung von
+SJD.B.04.1211 Amt für Militär Verwendung von
 und Zivilschutz Ersatzbeiträgen
 
 Art. 40bis Abs. 2
@@ -6707,42 +7209,8 @@ den Zivilschutz
 Leiterin oder
 Leiter Infrastruktur Zivilschutz
 
-SJD.B.04.13 15 Amt für Militär Zuweisung
-und Zivilschutz von Schutzdienst­
-pflichtigen
-zur Personalreserve
+11
 
-Art. 6bis Abs. 3
-Bst. a der Verordnung zum
-Einführungsgesetz
-zur Bundesgesetzgebung über den
-Zivilschutz
-
-Leiterin oder
-Leiter Ausbildung
-Zivilschutz
-
-SJD.B.04.14 16 Amt für Militär Freiwillige
-Art. 6 Abs. 2 der
-und Zivilschutz Schutzdienst­leistung Verordnung zum
-Einführungs­gesetz
-zur Bundesgesetzgebung über den
-Zivilschutz
-
-Leiterin oder
-Leiter Ausbildung
-Zivilschutz
-
-12
-13
-14
-15
-16
-
-Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
-Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
-Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
-Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
 Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
 
 141.41
@@ -6754,13 +7222,39 @@ Dienststelle
 
 Umschreibung
 
+SJD.B.04.1312 Amt für Militär Zuweisung
+und Zivilschutz von Schutzdienst­
+pflichtigen
+zur Personalreserve
+
 Grundlage
 
 Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-SJD.B.05.01 17 Amt für
+Art. 6bis Abs. 3
+Bst. a der Verordnung zum
+Einführungsgesetz
+zur Bundesgesetzgebung über den
+Zivilschutz
+
+Leiterin oder
+Leiter Ausbildung
+Zivilschutz
+
+SJD.B.04.1412 Amt für Militär Freiwillige
+Art. 6 Abs. 2 der
+und Zivilschutz Schutzdienst­leistung Verordnung zum
+Einführungs­gesetz
+zur Bundesgesetzgebung über den
+Zivilschutz
+
+Leiterin oder
+Leiter Ausbildung
+Zivilschutz
+
+SJD.B.05.0113 Amt für
 Feuerschutz
 
 Brandschutztech­Art. 16 Abs. 1
@@ -6782,7 +7276,7 @@ oder Bereichsleiter
 technischer
 Brandschutz
 
-SJD.B.05.02 18 Amt für
+SJD.B.05.0213 Amt für
 Feuerschutz
 
 Aufforderung zur
@@ -6803,13 +7297,13 @@ Vollzugsverordnung
 zum Gesetz über
 den Feuerschutz
 
-17	Eingefügt durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
-18	Eingefügt durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
+12 Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
+13	Eingefügt durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
 
 141.41
 Anhang
 Ermächtigte Mitarbeiterinnen und Mitarbeiter nach Art. 27
-des Staatsverwaltungsgesetzes vom 16. Juni 1994 1
+des Staatsverwaltungsgesetzes vom 16. Juni 19941
 Gesundheitsdepartement (GD)
 Angelegenheit
 Nr.
@@ -6902,7 +7396,7 @@ Dienst
 Präventivmedizinerin oder
 Präventivmediziner
 
-GD.A.06 2
+GD.A.062
 
 …
 
@@ -6910,50 +7404,61 @@ GD.A.06 2
 
 …
 
-GD.A.07
+…
+
+GD.A.073
 
 Gesundheitsdepartement
 
 Erhebung
 von Strafklagen
+
+Art. 47 Abs. 1 des
+Einführungsgesetzes zur Schweizerischen Straf- und
+Jugendstraf­prozessordnung
 
 Kantonsapothekerin oder
 Kantonsapotheker:
 Heilmittel
 
-GD.A.08
+1
+sGS 140.1.
+2	Aufgehoben durch Abschnitt II der V über die Rechtsstellung der Patientinnen und Patienten
+vom 13. Dezember 2016, nGS 2017-017 (sGS 321.12).
+3
+Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+
+141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
+
+GD.A.084
 
 Gesundheitsdepartement
 
 Erhebung
 von Strafklagen
 
+Art. 37 des
+Bundesgesetzes
+über Lebensmittel
+und Gebrauchsgegenstände
+
 Kantonschemikerin
 oder
 Kantonschemiker:
-Lebensmittel
-
-…
-
-1
-sGS 140.1.
-2	Aufgehoben durch Abschnitt II der V über die Rechtsstellung der Patientinnen und Patienten
-vom 13. Dezember 2016, nGS 2017-017 (sGS 321.12).
-
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
+Lebensmittel und
+Gebrauchsgegenstände
 
 GD.A.09
 
@@ -6977,7 +7482,7 @@ des Gesundheitsgesetzes
 Leiterin oder Leiter
 Rechtsdienst
 
-GD.A.10
+GD.A.104
 
 Gesundheitsdepartement
 
@@ -6993,6 +7498,9 @@ Straf- und Jugendstrafprozessordnung
 Kantonstierärztin
 oder
 Kantonstierarzt
+sowie amtliche
+Tierärztin oder
+amtlicher Tierarzt
 
 GD.A.11
 
@@ -7010,8 +7518,11 @@ Veterinärgesetzes
 Kantonstierärztin
 oder
 Kantonstierarzt
+sowie amtliche
+Tierärztin oder
+amtlicher Tierarzt
 
-GD.A.12
+GD.A.124
 
 Gesundheitsdepartement
 
@@ -7021,11 +7532,11 @@ Entzug von Viehhandelspatenten
 Art. 3 Bst. c des
 Veterinärgesetzes
 
-Kantonstierärztin
-oder
-Kantonstierarzt
+Amtliche
+Tierärztin oder
+amtlicher Tierarzt
 
-GD.A.13 3
+GD.A.134
 
 Gesundheitsdepartement
 
@@ -7041,9 +7552,31 @@ die Ausübung von
 Berufen der
 Gesundheitspflege
 
+Leiterin oder
 Leiter Rechtsdienst
 
-GD.A.14 4
+Nr.
+
+4
+
+Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+
+141.41
+Angelegenheit
+Zuständige
+Dienststelle
+
+Nr.
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+GD.A.145
 
 Gesundheitsdepartement
 
@@ -7057,28 +7590,83 @@ die Ausübung der
 medizinischen
 Berufe
 
+Leiterin oder
 Leiter Rechtsdienst
 
-3	Eingefügt durch Art. 63 der V über die Ausübung von Berufen der Gesundheitspflege vom
-21. Juni 2011, nGS 46–91 (sGS 312.1).
-4	Eingefügt durch Art. 63 der V über die Ausübung von Berufen der Gesundheitspflege vom
-21. Juni 2011, nGS 46–91 (sGS 312.1).
+GD.A.156
 
-141.41
-Angelegenheit
+Gesundheits­
+departement
 
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
+Verfügung von
+Verwarnung,
+Verweis oder Busse
+gegenüber
+Medizinalpersonen
 
-Zuständige
-Dienststelle
+Art. 43 des
+eidgenössischen
+Medizinalberufe­
+gesetzes
 
-Umschreibung
+Leiterin oder Leiter
+Rechtsdienst
 
-Grundlage
+GD.A.166
 
-GD.B.01.01
+Gesundheitsdepartement
+
+Verfügung von
+Verwarnung,
+Verweis oder Busse
+gegenüber
+Psychotherapeutinnen und
+Psychotherapeuten
+
+Art. 30 des
+eidgenössischen
+Psychologieberufegesetzes
+
+Leiterin oder Leiter
+Rechtsdienst
+
+GD.A.176
+
+Gesundheitsdepartement
+
+Verfügung von
+Art. 46 Abs. 3
+Verwarnung,
+des Gesundheits­
+Verweis oder Busse
+gesetzes
+gegenüber Personen,
+die selbständig
+einen Beruf der
+Gesundheitspflege
+ausüben
+
+Leiterin oder Leiter
+Rechtsdienst
+
+GD.A.186
+
+Gesundheitsdepartement
+
+Zuschlagsverfügung
+im öffentlichen
+Beschaffungswesen
+
+Art. 35 der
+Verordnung über
+das öffentliche
+Beschaffungswesen
+
+Generalsekretärin
+oder General­
+sekretär
+
+GD.B.01.015
 
 Amt für
 Verbraucherschutz und
@@ -7093,9 +7681,14 @@ des Einführungsgesetzes zur
 eidgenössischen
 Lebensmittelgesetzgebung
 
-Kantonstierärztin
-oder
-Kantonstierarzt
+Amtliche
+Tierärztin
+oder amtlicher
+Tierarzt sowie
+amtliche
+Fachassistentin
+oder amtlicher
+Fachassistent
 
 GD.B.01.02
 
@@ -7116,7 +7709,27 @@ Kantonschemikerin
 oder
 Kantonschemiker
 
-GD.B.01.03
+5
+6
+
+Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+
+141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
+
+GD.B.01.037
 
 Amt für
 Verbraucherschutz und
@@ -7134,9 +7747,12 @@ Lebensmittelgesetzgebung
 Lebensmittelinspektorin und
 Lebensmittelinspektor sowie
 Lebensmittelkontrolleurin
-und Lebensmittelkontrolleur
+und Lebensmittelkontrolleur sowie
+leitende Mitar­
+beitende des
+kantonalen Labors
 
-GD.B.01.04
+GD.B.01.047
 
 Amt für
 Verbraucherschutz und
@@ -7152,7 +7768,11 @@ eidgenössischen
 Lebensmittelgesetzgebung
 
 Trinkwasserinspektorin und
-Trinkwasserinspektor
+Trinkwasserinspektor sowie
+Badewasser­
+inspektorin und
+Badewasser­
+inspektor
 
 GD.B.01.05
 
@@ -7176,4 +7796,131 @@ oder Kantonschemiker und
 Chemikalieninspektorin
 oder Chemikalieninspektor
 
+GD.B.01.068
+
+Amt für
+Verbraucherschutz und
+Veterinär­­wesen
+
+Verfügungen im
+Rahmen der
+Tierschutzgesetz­
+gebung
+
+Art. 3 der
+Vollzugsverordnung zur
+Bundesgesetzgebung über den
+Tierschutz
+
+Amtliche Tierärztin
+oder amtlicher
+Tierarzt sowie
+amtliche Fachexpertin oder
+amtlicher Fachexperte sowie
+amtliche Fachassistentin oder
+amtlicher Fachassistent
+
+GD.B.01.078
+
+Amt für
+Verbraucherschutz und
+Veterinär­wesen
+
+Verfügungen im
+Rahmen der
+Tierarzneimittel­
+gesetzgebung
+
+Art. 2 Abs. 1 Bst. b
+der Heilmittel­
+verordnung
+
+Amtliche Tierärztin
+oder amtlicher
+Tierarzt sowie
+amtliche
+Fachassistentin
+oder amtlicher
+Fachassistent
+
 Nr.
+
+7
+8
+
+Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+
+141.41
+Angelegenheit
+Zuständige
+Dienststelle
+
+Nr.
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+GD.B.01.089
+
+Amt für
+Verbraucherschutz und
+Veterinär­wesen
+
+Verfügungen im
+Rahmen der
+Tierseuchengesetzgebung
+
+Art. 5 Abs. 1 Bst. a
+des Veterinärgesetzes
+
+Amtliche Tierärztin
+oder amtlicher
+Tierarzt sowie
+amtliche
+Fachassistentin
+oder amtlicher
+Fachassistent
+
+GD.B.01.099
+
+Amt für
+Verbraucherschutz und
+Veterinär-­
+wesen
+
+Erhebung von
+Strafklagen
+
+Art. 24 Abs. 3 und 4
+des eidgenössischen Tierschutzgesetzes; Art. 54
+Abs. 1bis und 1ter des
+eidgenössischen
+Tierseuchengesetzes; Art. 47 Abs. 1
+des Einführungs­
+gesetzes zur
+Schweizerischen
+Straf- und Jugendstrafprozessordnung; Art. 37
+des Bundesgesetzes
+über Lebensmittel
+und Gebrauchs­
+gegenstände
+
+Amtliche Tierärztin
+oder amtlicher Tierarzt sowie amtliche
+Fachexpertin
+oder amtlicher
+Fachexperte sowie
+amtliche Fachassistentin oder
+amtlicher Fachassistent: Tierschutz, Tierseuchen,
+Tierarzneimittel
+und Lebensmittel
+
+9
+
+Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
