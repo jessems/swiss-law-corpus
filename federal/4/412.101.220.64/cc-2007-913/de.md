@@ -4,343 +4,738 @@ sr: "412.101.220.64"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/913"
 title: "Verordnung des SBFI vom 17. September 2007 über die berufliche Grundbildung Tiermedizinische Praxisassistentin/Tiermedizinischer Praxisassistent mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/913/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2007-913-20130101-de-xml.xml"
-format: "akn"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/913/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-913-20180101-de-pdf-a.pdf"
+format: "pdf"
 ---
+
+Verordnung des SBFI
+über die berufliche Grundbildung
+Tiermedizinische Praxisassistentin/
+Tiermedizinischer Praxisassistent mit
+eidgenössischem Fähigkeitszeugnis (EFZ)
 
 412.101.220.64
 
-Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Tiermedizinische Praxisassistentin/<br>Tiermedizinischer Praxisassistent mit <br>eidgenössischem Fähigkeitszeugnis (EFZ)
+vom 17. September 2007 (Stand am 1. Januar 2018)
 
-vom 17. September 2007 (Stand am 1. Januar 2013)
+86908
 
-| 86908 | Tiermedizinische Praxisassistentin EFZ/ Tiermedizinischer Praxisassistent EFZ |
-|---|---|
-|  | Assistante en médecine vétérinaire CFC/ Assistant en médecine vétérinaire CFC |
-|  | Assistente di studio veterinario AFC |
+Tiermedizinische Praxisassistentin EFZ/
+Tiermedizinischer Praxisassistent EFZ
+Assistante en médecine vétérinaire CFC/
+Assistant en médecine vétérinaire CFC
+Assistente di studio veterinario AFC
 
-Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI), <br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft,
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021,
+auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20032 (BBV)
+und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung
+vom 28. September 20073 (ArGV 5),
+verordnet:4
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG), <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV) <br>und auf Artikel 50 der Verordnung 1 vom 10. Mai 2000[^4] zum Arbeitsgesetz <br>(ArGV 1),
+1. Abschnitt: Gegenstand und Dauer
+Art. 1
 
-verordnet:
+Berufsbezeichnung und Berufsbild
 
-# 1. Abschnitt: Gegenstand und Dauer
+1 Die Berufsbezeichnung ist «Tiermedizinische Praxisassistentin EFZ» oder «Tier-
 
-###### Art. 1 Berufsbezeichnung und Berufsbild
+medizinischer Praxisassistent EFZ».
+2 Tiermedizinische Praxisassistentinnen und -assistenten EFZ beherrschen nament-
 
-<sup>1</sup> Die Berufsbezeichnung ist «Tiermedizinische Praxisassistentin EFZ» oder «Tiermedizinischer Praxisassistent EFZ».
+lich folgende Tätigkeiten und zeichnen sich durch folgende Haltungen aus:
+a.
 
-<sup>2</sup>
+Sie sind verantwortlich für die Organisation und Administration der tierärztlichen Praxis und zeigen Geschick für organisatorische Aufgaben.
 
-Tiermedizinische Praxisassistentinnen und -assistenten EFZ beherrschen namentlich folgende Tätigkeiten und zeichnen sich durch folgende Haltungen aus:
+b.
 
-- a. Sie sind verantwortlich für die Organisation und Administration der tierärztlichen Praxis und zeigen Geschick für organisatorische Aufgaben.
-- b. Sie bereiten die Praxisräume vor und helfen mit bei Untersuchungen, Behandlungen, Operationen sowie bei der medizinischen Bildgebung.
-- c. Sie führen Laboranalysen durch.
-- d. Sie betreuen Kundinnen und Kunden und beraten sie umfassend.
-- e. Sie können mit Patienten (Tieren) korrekt und passend umgehen.
-- f. Sie arbeiten selbstständig und verfügen über soziales Engagement.
+Sie bereiten die Praxisräume vor und helfen mit bei Untersuchungen, Behandlungen, Operationen sowie bei der medizinischen Bildgebung.
 
-###### Art. 2 Dauer und Beginn
+c.
 
-<sup>1</sup> Die berufliche Grundbildung dauert 3 Jahre.
+Sie führen Laboranalysen durch.
 
-<sup>2</sup> Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der zuständigen Berufsfachschule.
+AS 2007 7031
+1
+SR 412.10
+2
+SR 412.101
+3
+SR 822.115
+4
+Fassung gemäss Ziff. I 43 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
-# 2. Abschnitt: Ziele und Anforderungen
+1
 
-###### Art. 3 Kompetenzen
+412.101.220.64
 
-<sup>1</sup> Die Ziele und Anforderungen der beruflichen Grundbildung werden in Form von Handlungskompetenzen nach den Artikeln 4–6 beschrieben.
+Berufsbildung
 
-<sup>2</sup> Sie gelten für alle Lernorte.
+d.
 
-###### Art. 4 Fachkompetenz
+Sie betreuen Kundinnen und Kunden und beraten sie umfassend.
+
+e.
+
+Sie können mit Patienten (Tieren) korrekt und passend umgehen.
+
+f.
+
+Sie arbeiten selbstständig und verfügen über soziales Engagement.
+
+Art. 2
+
+Dauer und Beginn
+
+1 Die berufliche Grundbildung dauert 3 Jahre.
+2 Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der
+
+zuständigen Berufsfachschule.
+
+2. Abschnitt: Ziele und Anforderungen
+Art. 3
+
+Kompetenzen
+
+1 Die Ziele und Anforderungen der beruflichen Grundbildung werden in Form von
+
+Handlungskompetenzen nach den Artikeln 4–6 beschrieben.
+2 Sie gelten für alle Lernorte.
+
+Art. 4
+
+Fachkompetenz
 
 Die Fachkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
+a.
 
-- a. Sprechstundenassistenz;
-- b. Kommunikation und Kundenbetreuung;
-- c. innerbetriebliche tiermedizinische Assistenz;
-- d. Labor;
-- e. medizinische Bildgebung;
-- f. korrekter Umgang mit Tieren;
-- g. Betriebsorganisation;
-- h. naturwissenschaftliche Grundlagen;
-- i. Unfallverhütung, Hygiene und Umweltschutz.
+Sprechstundenassistenz;
 
-###### Art. 5 Methodenkompetenz
+b.
+
+Kommunikation und Kundenbetreuung;
+
+c.
+
+innerbetriebliche tiermedizinische Assistenz;
+
+d.
+
+Labor;
+
+e.
+
+medizinische Bildgebung;
+
+f.
+
+korrekter Umgang mit Tieren;
+
+g.
+
+Betriebsorganisation;
+
+h.
+
+naturwissenschaftliche Grundlagen;
+
+i.
+
+Unfallverhütung, Hygiene und Umweltschutz.
+
+Art. 5
+
+Methodenkompetenz
 
 Die Methodenkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
 
-- a. Arbeitstechniken und Problemlösen;
-- b. prozessorientiertes, vernetztes Denken und Handeln;
-- c. Informations- und Kommunikationsstrategien;
-- d. Lernstrategien;
-- e. Beratungs- und Verkaufsmethoden;
-- f. Kreativitätstechniken;
-- g. Präsentationstechniken;
-- h. wirtschaftliches Handeln.
+2
 
-###### Art. 6 Sozial- und Selbstkompetenz
+a.
 
-Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
+Arbeitstechniken und Problemlösen;
 
-- a. eigenverantwortliches Handeln;
-- b. lebenslanges Lernen;
-- c. Kommunikationsfähigkeit;
-- d. Konfliktfähigkeit;
-- e. Teamfähigkeit;
-- f. Umgangsformen;
-- g. Belastbarkeit;
-- h. ökologisches Verhalten;
-- i. Sorgfalt.
+b.
 
-# 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz, Umweltschutz und <br>Strahlenschutz
+prozessorientiertes, vernetztes Denken und Handeln;
 
-###### Art. 7
+c.
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+Informations- und Kommunikationsstrategien;
 
-<sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
+d.
 
-<sup>3</sup> In Abweichung von Artikel 47 ArGV 1 lit. b können die Lernenden entsprechend ihrem Ausbildungsstand herangezogen werden für Tätigkeiten, bei denen eine erhebliche Brand-, Explosions-, Unfall-, Erkrankungs- oder Vergiftungsgefahr besteht. Voraussetzung dafür ist eine der erhöhten Unfallgefahr oder dem erhöhten gesundheitlichen Risiko angepasste verstärkte Ausbildung, Anleitung und Überwachung; diese müssen sich in Leistungszielen zur Arbeitssicherheit und zum Gesundheitsschutz niederschlagen.
+Lernstrategien;
 
-<sup>4</sup> Die Vorschriften zum Strahlenschutz richten sich nach der Strahlenschutzverordnung vom 22. Juni 1994[^5] (StSV) und der Strahlenschutz-Ausbildungsverordnung vom 15. September 1998[^6].
+e.
 
-# 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
+Beratungs- und Verkaufsmethoden;
 
-###### Art. 8 Anteile der Lernorte
+Berufliche Grundbildung Tiermedizinische Praxisassistentin/
+Tiermedizinischer Praxisassistent mit EFZ. V des SBFI
 
-<sup>1</sup> Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen Grundbildung im Durchschnitt an 4 Tagen pro Woche.
+f.
 
-<sup>2</sup> Die schulische Bildung im obligatorischen Unterricht erfolgt in 1080 Lektionen. Davon entfallen auf den Sportunterricht 120 Lektionen.
+Kreativitätstechniken;
 
-<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt mindestens 26 und höchstens 28 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.
+g.
 
-###### Art. 9 Unterrichtssprache
+Präsentationstechniken;
 
-<sup>1</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
+h.
 
-<sup>2</sup> Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weiteren Landessprache oder in Englisch ist empfohlen.
+wirtschaftliches Handeln.
 
-<sup>3</sup> Die Kantone können andere Unterrichtssprachen zulassen.
+Art. 6
 
-# 5. Abschnitt: Bildungsplan und Allgemeinbildung
+412.101.220.64
 
-###### Art. 10 Bildungsplan
+Sozial- und Selbstkompetenz
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der verantwortlichen Organisation der Arbeitswelt erarbeitet und vom SBFI genehmigt ist.
+Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
+Bereichen:
+a.
 
-<sup>2</sup>
+eigenverantwortliches Handeln;
 
-Der Bildungsplan führt die Handlungskompetenzen nach den Artikeln 4–6 wie folgt näher aus:
+b.
 
-- a. Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
-- b. Er bestimmt, welches Verhalten in bestimmten Handlungssituationen am Arbeitsplatz erwartet wird.
-- c. Er differenziert sie in konkrete Leistungsziele aus.
-- d. Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt deren System.
+lebenslanges Lernen;
 
-<sup>3</sup>
+c.
 
-Der Bildungsplan legt überdies fest:
+Kommunikationsfähigkeit;
 
-- a. die curriculare Gliederung der beruflichen Grundbildung;
-- b. die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung und ihre Organisation;
-- c. die Qualifikationsbereiche und die Erfahrungsnote, die im Notenausweis nach Artikel 22 Absatz 3 genannt werden und für die Wiederholungen nach Artikel 20 zählen;
-- d. die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
-- e. die vom Bundesamt für Gesundheit anerkannten Bildungsinhalte der Sachkunde nach Artikel 15 Buchstabe d der Strahlenschutzverordnung vom 22. Juni 1994[^7] (StSV) bei der Anwendung von ionisierenden Strahlen.
+d.
 
-<sup>4</sup> Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruflichen Grundbildung für tiermedizinische Praxisassistentinnen und -assistenten EFZ mit Titel, Datum und Bezugsquelle.
+Konfliktfähigkeit;
 
-###### Art. 11 Allgemeinbildung
+e.
 
-Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Teamfähigkeit;
 
-# 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten <br>Grundbildung
+f.
 
-###### Art. 12 Fachliche Mindestanforderungen an Berufsbildnerinnen <br>und Berufsbildner
+Umgangsformen;
 
-Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
+g.
 
-- a. tiermedizinische Praxisassistentin EFZ oder tiermedizinischer Praxisassistent EFZ mit eidgenössischem Fähigkeitszeugnis und mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
-- b. gelernte tiermedizinische Praxisassistentin oder gelernter tiermedizinischer Praxisassistent mit Röntgenberechtigung und mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
-- c. einschlägiger Hochschulabschluss und mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet.
+Belastbarkeit;
 
-###### Art. 13 Höchstzahl der Lernenden
+h.
 
-<sup>1</sup> Im Lehrbetrieb muss zusätzlich zu einer Tierärztin oder einem Tierarzt eine Berufsbildnerin oder ein Berufsbildner gemäss Artikel 12 beschäftigt werden.
+ökologisches Verhalten;
 
-<sup>2</sup>
+i.
 
-In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
+Sorgfalt.
 
-- a. eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
-- b. zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
+3. Abschnitt:
+Arbeitssicherheit, Gesundheitsschutz, Umweltschutz und
+Strahlenschutz
+Art. 75
+1 Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bil-
 
-<sup>3</sup> Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so kann eine weitere lernende Person ihre Bildung beginnen.
+dung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz
+und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie
+ihnen.
+2 Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in
 
-<sup>4</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von 2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
+den Qualifikationsverfahren berücksichtigt.
+3 Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung,
 
-<sup>5</sup> Als Fachkraft gilt, wer über ein eidgenössisches Fähigkeitszeugnis im Fachbereich der lernenden Person oder über eine gleichwertige Qualifikation verfügt.
+insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und
+wirtschaftlichen Interessen, vermittelt.
+4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach
 
-<sup>6</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
+Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungs5
 
-# 7. Abschnitt: Lern- und Leistungsdokumentation
+Fassung gemäss Ziff. II 43 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
-###### Art. 14 Im Betrieb
+3
 
-<sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
+412.101.220.64
 
-<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
+Berufsbildung
 
-<sup>3</sup> Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest.
+stand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen
+werden.
+5 Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entspre-
 
-###### Art. 15 In der schulischen Bildung und in der schulisch organisierten <br>Grundbildung
+chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden;
+diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
-Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
+4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
+Art. 8
 
-###### Art. 16 Im überbetrieblichen Kurs
+Anteile der Lernorte
+
+1 Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen
+
+Grundbildung im Durchschnitt an 4 Tagen pro Woche.
+2 Die schulische Bildung im obligatorischen Unterricht erfolgt in 1080 Lektionen.
+
+Davon entfallen auf den Sportunterricht 120 Lektionen.
+3 Die
+
+überbetrieblichen Kurse umfassen insgesamt mindestens 26 und höchstens
+28 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden
+keine überbetrieblichen Kurse mehr statt.
+Art. 9
+
+Unterrichtssprache
+
+1 Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
+2 Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weite-
+
+ren Landessprache oder in Englisch ist empfohlen.
+3 Die Kantone können andere Unterrichtssprachen zulassen.
+
+5. Abschnitt: Bildungsplan und Allgemeinbildung
+Art. 10
+
+Bildungsplan
+
+1 Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der
+
+verantwortlichen Organisation der Arbeitswelt erarbeitet und vom SBFI genehmigt
+ist.
+2 Der Bildungsplan führt die Handlungskompetenzen nach den Artikeln 4–6 wie
+
+folgt näher aus:
+
+4
+
+a.
+
+Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
+
+b.
+
+Er bestimmt, welches Verhalten in bestimmten Handlungssituationen am
+Arbeitsplatz erwartet wird.
+
+c.
+
+Er differenziert sie in konkrete Leistungsziele aus.
+
+d.
+
+Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt deren System.
+
+Berufliche Grundbildung Tiermedizinische Praxisassistentin/
+Tiermedizinischer Praxisassistent mit EFZ. V des SBFI
+
+412.101.220.64
+
+3 Der Bildungsplan legt überdies fest:
+
+a.
+
+die curriculare Gliederung der beruflichen Grundbildung;
+
+b.
+
+die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung
+und ihre Organisation;
+
+c.
+
+die Qualifikationsbereiche und die Erfahrungsnote, die im Notenausweis
+nach Artikel 22 Absatz 3 genannt werden und für die Wiederholungen nach
+Artikel 20 zählen;
+
+d.
+
+die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
+
+e.
+
+die vom Bundesamt für Gesundheit anerkannten Bildungsinhalte der Sachkunde nach Artikel 15 Buchstabe d der Strahlenschutzverordnung vom
+22. Juni 19946 (StSV) bei der Anwendung von ionisierenden Strahlen.
+
+4 Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruf-
+
+lichen Grundbildung für tiermedizinische Praxisassistentinnen und -assistenten EFZ
+mit Titel, Datum und Bezugsquelle.
+Art. 11
+
+Allgemeinbildung
+
+Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April
+20067 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen
+Grundbildung.
+
+6. Abschnitt:
+Anforderungen an die Anbieter der betrieblich organisierten
+Grundbildung
+Art. 12
+
+Fachliche Mindestanforderungen an Berufsbildnerinnen
+und Berufsbildner
+
+Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über
+eine der folgenden Qualifikationen verfügt:
+a.
+
+6
+7
+
+tiermedizinische Praxisassistentin EFZ oder tiermedizinischer Praxisassistent EFZ mit eidgenössischem Fähigkeitszeugnis und mit mindestens
+2 Jahren beruflicher Praxis im Lehrgebiet;
+
+SR 814.501
+SR 412.101.241
+
+5
+
+412.101.220.64
+
+Berufsbildung
+
+b.
+
+gelernte tiermedizinische Praxisassistentin oder gelernter tiermedizinischer
+Praxisassistent mit Röntgenberechtigung und mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
+
+c.
+
+einschlägiger Hochschulabschluss und mit mindestens 2 Jahren beruflicher
+Praxis im Lehrgebiet.
+
+Art. 13
+
+Höchstzahl der Lernenden
+
+1 Im Lehrbetrieb muss zusätzlich zu einer Tierärztin oder einem Tierarzt eine Be-
+
+rufsbildnerin oder ein Berufsbildner gemäss Artikel 12 beschäftigt werden.
+2 In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
+
+a.
+
+eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
+
+b.
+
+zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
+
+3 Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so
+
+kann eine weitere lernende Person ihre Bildung beginnen.
+4 Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von
+
+2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im
+Betrieb ausgebildet werden.
+5 Als Fachkraft gilt, wer über ein eidgenössisches Fähigkeitszeugnis im Fachbereich
+
+der lernenden Person oder über eine gleichwertige Qualifikation verfügt.
+6 In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren
+
+Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
+
+7. Abschnitt: Lern- und Leistungsdokumentation
+Art. 14
+
+Im Betrieb
+
+1 Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesent-
+
+lichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
+2 Die
+
+Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die
+Lerndokumentation einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
+
+3 Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person
+
+in einem Bildungsbericht fest.
+
+6
+
+Berufliche Grundbildung Tiermedizinische Praxisassistentin/
+Tiermedizinischer Praxisassistent mit EFZ. V des SBFI
+
+Art. 15
+
+412.101.220.64
+
+In der schulischen Bildung und in der schulisch organisierten
+Grundbildung
+
+Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter
+Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten
+Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
+Art. 16
+
+Im überbetrieblichen Kurs
 
 Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in der Form von Kompetenznachweisen.
 
-# 8. Abschnitt: Qualifikationsverfahren
+8. Abschnitt: Qualifikationsverfahren
+Art. 17
 
-###### Art. 17 Zulassung zum Qualifikationsverfahren
+Zulassung zum Qualifikationsverfahren
 
-<sup>1</sup>
+1 Zum Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung
 
-Zum Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung erworben hat:
+erworben hat:
+a.
 
-- a. nach den Bestimmungen dieser Verordnung;
-- b. in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
-- c. ausserhalb eines geregelten Bildungsganges und glaubhaft macht, den Anforderungen der Abschlussprüfung gewachsen zu sein.
+nach den Bestimmungen dieser Verordnung;
 
-<sup>2</sup> Von der beruflichen Praxis, die nach Artikel 32 BBV für die Zulassung zu einem Qualifikationsverfahren verlangt ist, müssen mindestens 3 Jahre im Bereich der tiermedizinischen Praxisassistentinnen und -assistenten EFZ erworben worden sein.
+b.
 
-###### Art. 18 Gegenstand, Umfang und Durchführung <br>des Qualifikationsverfahrens
+in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
 
-<sup>1</sup> Im Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen nach den Artikeln 4–6 erworben worden sind.
+c.
 
-<sup>2</sup>
+ausserhalb eines geregelten Bildungsganges und glaubhaft macht, den Anforderungen der Abschlussprüfung gewachsen zu sein.
 
-In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
+2 Von der beruflichen Praxis, die nach Artikel 32 BBV für die Zulassung zu einem
 
-- a. Praktische Arbeit im Umfang von 3½–4 Stunden. Die lernende Person muss im Rahmen einer vorgegebenen Arbeit oder in gestellten Situationen zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
-- b. Medizinische Bildgebung im Umfang von 1 Stunde. Die lernende Person wird sowohl praktisch wie schriftlich geprüft.
-- c. Berufskenntnisse im Umfang von 3–3½ Stunden. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
-- d. Allgemeinbildung. Die Abschlussprüfung richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Qualifikationsverfahren verlangt ist, müssen mindestens 3 Jahre im Bereich der
+tiermedizinischen Praxisassistentinnen und -assistenten EFZ erworben worden sein.
+Art. 18
 
-###### Art. 19 Bestehen, Notenberechnung, Notengewichtung
+Gegenstand, Umfang und Durchführung
+des Qualifikationsverfahrens
 
-<sup>1</sup>
+1 Im
 
-Die Abschlussprüfung ist bestanden, wenn:
+Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
+nach den Artikeln 4–6 erworben worden sind.
 
-- a. der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher bewertet wird;
-- b. der Qualifikationsbereich «medizinische Bildgebung» mit der Note 4 oder höher bewertet wird; und
-- c. die Gesamtnote 4 oder höher erreicht wird.
+2 In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie
 
-<sup>2</sup> Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der gewichteten Erfahrungsnote.
+folgt geprüft:
+a.
 
-<sup>3</sup> Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
+Praktische Arbeit im Umfang von 3½–4 Stunden. Die lernende Person muss
+im Rahmen einer vorgegebenen Arbeit oder in gestellten Situationen zeigen,
+dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfsund situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 
-<sup>4</sup>
+b.
 
-Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
+Medizinische Bildgebung im Umfang von 1 Stunde. Die lernende Person
+wird sowohl praktisch wie schriftlich geprüft.
 
-- a. praktische Arbeit: 30 %;
-- b. medizinische Bildgebung: 10 %;
-- c. Berufskenntnisse: 20 %;
-- d. Allgemeinbildung: 20 %;
-- e. Erfahrungsnote: 20 %.
+7
 
-###### Art. 20 Wiederholungen
+412.101.220.64
 
-<sup>1</sup> Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV. Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu wiederholen.
+Berufsbildung
 
-<sup>2</sup> Wird das Qualifikationsverfahren ohne erneuten Besuch der Berufsfachschule wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der berufskundliche Unterricht während mindestens 2 Semestern wiederholt, so zählt nur die neue Erfahrungsnote.
+c.
 
-###### Art. 21 Spezialfall
+Berufskenntnisse im Umfang von 3–3½ Stunden. Die lernende Person wird
+schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
 
-Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen Grundbildung nach dieser Verordnung erworben, so wird statt der Erfahrungsnote der Qualifikationsbereich Berufskenntnisse eingesetzt.
+d.
 
-# 9. Abschnitt: Ausweise und Titel
+Allgemeinbildung. Die Abschlussprüfung richtet sich nach der Verordnung
+des SBFI vom 27. April 20068 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
-###### Art. 22
+Art. 19
 
-<sup>1</sup> Wer das Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis EFZ.
+Bestehen, Notenberechnung, Notengewichtung
 
-<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Tiermedizinische Praxisassistentin EFZ» oder «Tiermedizinischer Praxisassistent EFZ» zu führen.
+1 Die Abschlussprüfung ist bestanden, wenn:
 
-<sup>3</sup>
+a.
 
-Im Notenausweis werden aufgeführt:
+der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher
+bewertet wird;
 
-- a. die Gesamtnote;
-- b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie die Erfahrungsnote.
+b.
 
-# 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität <br>für tiermedizinische Praxisassistentinnen und -assistenten EFZ
+der Qualifikationsbereich «medizinische Bildgebung» mit der Note 4 oder
+höher bewertet wird; und
 
-###### Art. 23
+c.
 
-<sup>1</sup>
+die Gesamtnote 4 oder höher erreicht wird.
 
-Die Schweizerische Kommission für Berufsentwicklung und Qualität für tiermedizinische Praxisassistentinnen und -assistenten EFZ setzt sich zusammen aus:
+2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten
 
-- a. 4–7 Vertreterinnen oder Vertretern der Organisation der Arbeitswelt der schweizerischen Tiermedizinischen Praxisassistenz OdA TPA[^10];
-- b. 1–2 Vertreterinnen oder Vertretern der Fachlehrerschaft;
-- c. je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
+Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der gewichteten Erfahrungsnote.
+3 Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der
 
-<sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
+Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
+4 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
 
-<sup>3</sup> Die Kommission konstituiert sich selbst[^11].
+tet:
+a.
 
-<sup>4</sup>
+praktische Arbeit: 30 %;
 
-Die Kommission hat folgende Aufgaben:
+b.
 
-- a. Sie passt den Bildungsplan nach Artikel 10 den wirtschaftlichen, technologischen, ökologischen[^12] und didaktischen Entwicklungen laufend, mindestens aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone.
-- b. Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen Regelungen dieser Verordnung, namentlich die Kompetenzen nach den Artikeln 4–6, betreffen.
+medizinische Bildgebung: 10 %;
 
-# 11. Abschnitt: Schlussbestimmungen
+c.
 
-###### Art. 24 Aufhebung bisherigen Rechts
+Berufskenntnisse: 20 %;
 
-<sup>1</sup>
+d.
 
-Es werden aufgehoben:
+Allgemeinbildung: 20 %;
 
-- a. das Reglement vom 15. August 1994[^13] über die Ausbildung und die Lehrabschlussprüfung der Tiermedizinischen Praxisassistentin/des Tiermedizinischen Praxisassistenten;
-- b. der Lehrplan vom 15. August 1994[^14] für den beruflichen Unterricht der Tiermedizinischen Praxisassistentin/des Tiermedizinischen Praxisassistenten.
+e.
 
-<sup>2</sup> Die Genehmigung des Reglements vom 10. Dezember 2002 über die Einführungskurse für Tiermedizinische Praxisassistentin/Tiermedizinischer Praxisassistent wird widerrufen.
+Erfahrungsnote: 20 %.
 
-###### Art. 25 Übergangsbestimmungen
+Art. 20
 
-<sup>1</sup> Lernende, die ihre Bildung als tiermedizinische Praxisassistentinnen und -assistenten vor dem 1. Januar 2008 begonnen haben, schliessen sie nach dem bisherigen Recht ab.
+Wiederholungen
 
-<sup>2</sup> Wer die Lehrabschlussprüfung für Tiermedizinische Praxisassistentinnen und <br>-assistenten bis zum 31. Dezember 2012 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
+1 Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
 
-###### Art. 26 Inkrafttreten
+Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu
+wiederholen.
+2 Wird
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+das Qualifikationsverfahren ohne erneuten Besuch der Berufsfachschule
+wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der berufskundliche Unterricht während mindestens 2 Semestern wiederholt, so zählt nur die neue
+Erfahrungsnote.
 
-<sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 17–22) treten am 1. Januar 2011 in Kraft.
+8
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: SR 822.111
-[^5]: SR 814.501
-[^6]: SR 814.501.261
-[^7]: SR 814.501
-[^8]: SR 412.101.241
-[^9]: SR 412.101.241
-[^10]: Fassung vom 30. November 2010
-[^11]: Fassung vom 30. November 2010
-[^12]: Fassung vom 30. November 2010
-[^13]: BBl 2003 III 3141
-[^14]: BBl 1995 I 300
+8
+
+SR 412.101.241
+
+Berufliche Grundbildung Tiermedizinische Praxisassistentin/
+Tiermedizinischer Praxisassistent mit EFZ. V des SBFI
+
+Art. 21
+
+412.101.220.64
+
+Spezialfall
+
+Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen
+Grundbildung nach dieser Verordnung erworben, so wird statt der Erfahrungsnote
+der Qualifikationsbereich Berufskenntnisse eingesetzt.
+
+9. Abschnitt: Ausweise und Titel
+Art. 22
+1 Wer das Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenös-
+
+sische Fähigkeitszeugnis EFZ.
+2 Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Tiermedizini-
+
+sche Praxisassistentin EFZ» oder «Tiermedizinischer Praxisassistent EFZ» zu führen.
+3 Im Notenausweis werden aufgeführt:
+
+a.
+
+die Gesamtnote;
+
+b.
+
+die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie die Erfahrungsnote.
+
+10. Abschnitt:
+Schweizerische Kommission für Berufsentwicklung und Qualität
+für tiermedizinische Praxisassistentinnen und -assistenten EFZ
+Art. 23
+1 Die Schweizerische Kommission für Berufsentwicklung und Qualität für tiermedi-
+
+zinische Praxisassistentinnen und -assistenten EFZ setzt sich zusammen aus:
+a.
+
+4–7 Vertreterinnen oder Vertretern der Organisation der Arbeitswelt der
+schweizerischen Tiermedizinischen Praxisassistenz OdA TPA9;
+
+b.
+
+1–2 Vertreterinnen oder Vertretern der Fachlehrerschaft;
+
+c.
+
+je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
+
+2 Die Sprachregionen müssen gebührend vertreten sein.
+3 Die Kommission konstituiert sich selbst10.
+
+9
+10
+
+Fassung vom 30. November 2010
+Fassung vom 30. November 2010
+
+9
+
+412.101.220.64
+
+Berufsbildung
+
+4 Die Kommission hat folgende Aufgaben:
+
+a.
+
+Sie passt den Bildungsplan nach Artikel 10 den wirtschaftlichen, technologischen, ökologischen11 und didaktischen Entwicklungen laufend, mindestens
+aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen
+der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone.
+
+b.
+
+Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen Regelungen dieser Verordnung, namentlich die
+Kompetenzen nach den Artikeln 4–6, betreffen.
+
+11. Abschnitt: Schlussbestimmungen
+Art. 24
+
+Aufhebung bisherigen Rechts
+
+1 Es werden aufgehoben:
+
+a.
+
+das Reglement vom 15. August 199412 über die Ausbildung und die Lehrabschlussprüfung der Tiermedizinischen Praxisassistentin/des Tiermedizinischen Praxisassistenten;
+
+b.
+
+der Lehrplan vom 15. August 199413 für den beruflichen Unterricht der
+Tiermedizinischen Praxisassistentin/des Tiermedizinischen Praxisassistenten.
+
+2 Die Genehmigung des Reglements vom 10. Dezember 2002 über die Einführungs-
+
+kurse für Tiermedizinische Praxisassistentin/Tiermedizinischer Praxisassistent wird
+widerrufen.
+Art. 25
+
+Übergangsbestimmungen
+
+1 Lernende, die ihre Bildung als tiermedizinische Praxisassistentinnen und -assi-
+
+stenten vor dem 1. Januar 2008 begonnen haben, schliessen sie nach dem bisherigen
+Recht ab.
+2 Wer
+
+die Lehrabschlussprüfung für Tiermedizinische Praxisassistentinnen und
+-assistenten bis zum 31. Dezember 2012 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
+Art. 26
+
+Inkrafttreten
+
+1 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+2 Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 17–22)
+
+treten am 1. Januar 2011 in Kraft.
+11
+12
+13
+
+10
+
+Fassung vom 30. November 2010
+BBl 2003 III 3141
+BBl 1995 I 300
