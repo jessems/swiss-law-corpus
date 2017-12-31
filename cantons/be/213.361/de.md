@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.361"
 title: "Verordnung über die Entschädigung und den Spesenersatz für die Führung einer Beistandschaft"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/121531/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/121534/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21961"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Entschädigung und den Spesenersatz für die Führung einer
 Beistandschaft (ESBV)
-vom 19.09.2012 (Stand 01.01.2013)
+vom 19.09.2012 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 404 Absatz 3 des Schweizerischen Zivilgesetzbuchs (ZGB) 1)
@@ -44,7 +44,11 @@ Entschädigung und auf Ersatz der notwendigen Spesen.
 
 Berufsbeiständinnen und Berufsbeistände sind für die Führung einer Beistandschaft durch ihr Gehalt abgegolten. Ein weitergehender Anspruch steht
 ihnen nicht zu.
-
+Art. 2a *
+Verzicht
+1
+Die Beiständin oder der Beistand kann auf die Ausrichtung der Entschädigung
+und den Spesenersatz verzichten.
 1)
 
 SR 210
@@ -60,11 +64,12 @@ BSG 213.316
 Art. 3
 Arten von Entschädigungen
 1
-Die Entschädigung erfolgt entweder durch Abgeltung des gebotenen Aufwands (Entschädigung mittels Stundenansatz) oder in Form einer Jahrespauschale.
+Die Entschädigung erfolgt in der Regel in Form einer Jahrespauschale oder
+ausnahmsweise durch Abgeltung des gebotenen Aufwands zum Stundenansatz (Aufwandentschädigung). *
 2
 
-Von der Möglichkeit der Jahrespauschale ist namentlich Gebrauch zu machen, wenn die Beiständin oder der Beistand in einer nahen Beziehung zur
-betroffenen Person steht oder aus freien Stücken bereit ist, auf eine Aufwandentschädigung zu verzichten.
+Bei der Aufwandentschädigung legt die KESB den Stundenansatz und ein
+Kostendach vor der Einsetzung der Beiständin oder des Beistands fest. *
 Art. 4
 Bemessung der Aufwandentschädigung
 1
@@ -98,22 +103,21 @@ Bemessung der Jahrespauschale
 1
 Die Jahrespauschale beträgt
 a
-b
-c
 
 1000 bis 4000 Franken für eine persönliche Betreuung mit oder ohne
 Rechnungsführung bei insgesamt grossem Aufwand,
+b
 500 bis 2000 Franken für eine persönliche Betreuung mit Rechnungsführung,
+c
 bis 1000 Franken für eine persönliche Betreuung ohne Rechnungsführung
 bei geringem Aufwand.
+2
+Bei der Festlegung der Jahrespauschale innerhalb der Tarifrahmen berücksichtigt die KESB die Kriterien nach Artikel 4 Absatz 2 Buchstaben a bis d.
 
 3
 
 213.361
 
-2
-
-Bei der Festlegung der Jahrespauschale innerhalb der Tarifrahmen berücksichtigt die KESB die Kriterien nach Artikel 4 Absatz 2 Buchstaben a bis d.
 3
 
 In begründeten Fällen kann sie von den Regeln nach den Absätzen 1 und 2
@@ -151,12 +155,7 @@ der Regel gleichzeitig mit der periodischen Berichts- und Rechnungsprüfung
 macht der KESB die dazu nötigen Angaben und reicht die erforderlichen Unterlagen ein.
 3
 
-Im Falle der Mitwirkung der Beiständin oder des Beistands an einer Inventaraufnahme werden die Entschädigung und der Spesenersatz unmittelbar nach
-der Inventaraufnahme festgelegt.
-
-213.361
-
-4
+…*
 
 Art. 8
 Akontozahlung
@@ -164,27 +163,29 @@ Akontozahlung
 Bei besonders aufwendigen Beistandschaften oder Einzelgeschäften kann die
 KESB einer privaten Beiständin oder einem privaten Beistand eine angemessene Akontozahlung zusprechen.
 
-3 Kostentragung
-Art. 9
-Kostentragung
-1
-Die Entschädigung und der Spesenersatz werden aus dem Vermögen der
-betroffenen Person bezahlt, soweit dieses mindestens dem Wert von 15 000
-Franken entspricht.
-2
+213.361
 
-Können die Mittel für die Entschädigung und den Spesenersatz nicht oder nur
-teilweise dem Vermögen der betroffenen Person entnommen werden, so werden die Kosten vom Kanton oder von der für die Sozialhilfe zuständigen Burgergemeinde vorfinanziert.
-3
-
-Bei Minderjährigen werden die Kosten für die Führung einer Beistandschaft
-oder Vormundschaft den Eltern in Rechnung gestellt, sofern diese die Voraussetzungen nach Absatz 1 erfüllen.
 4
 
-Die Entschädigung von Beiständinnen und Beiständen, die mit der Überwachung des persönlichen Verkehrs gemäss Artikel 308 Absatz 2 ZGB beauftragt
-worden sind, werden den Eltern in der Regel je zur Hälfte belastet.
+3 Kostentragung
+Art. 9
+Grundsätze *
+1
+Die Entschädigung und der Spesenersatz werden bis zu einem Freibetrag
+von 8000 Franken aus dem Vermögen der betroffenen Person bezahlt. *
+2
+
+Können die Mittel für die Entschädigung und den Spesenersatz nicht vollumfänglich dem Vermögen der betroffenen Person entnommen werden, so werden die Kosten vom Kanton oder von der für die Sozialhilfe zuständigen Burgergemeinde vorfinanziert. *
+3
+
+Den Eltern von Minderjährigen können die Kosten für die Führung einer Beistandschaft oder Vormundschaft nur und in der Regel je zur Hälfte auferlegt
+werden, wenn sie die Kosten durch einen Konflikt untereinander verursacht haben. *
+4
+
+…*
+
 Art. 10
-Berufsbeistandschaft
+Besondere Ansprüche bei der Berufsbeistandschaft *
 1
 Soweit die Entschädigung für Berufsbeiständinnen und Berufsbeistände, die
 von einer kantonalen KESB eingesetzt wurden, aus dem Vermögen der betroffenen Person bezahlt wird, tritt der Kanton in den entsprechenden Anspruch
@@ -197,12 +198,8 @@ Art. 11
 Nachzahlung
 1
 Werden die Kosten für die Entschädigung und den Spesenersatz vorfinanziert, so ist die betroffene Person zur Nachzahlung verpflichtet, wenn sich ihre
-wirtschaftlichen Verhältnisse so weit verbessert haben, dass sie die Voraussetzungen von Artikel 9 Absatz 1 erfüllt und ihr eine Nachzahlung zugemutet werden kann.
-
-5
-
-213.361
-
+wirtschaftlichen Verhältnisse so weit verbessert haben, dass ihr Vermögen mindestens dem Wert von 30'000 Franken entspricht und ihr eine Nachzahlung bis
+zum Wert von Artikel 9 Absatz 1 zugemutet werden kann. *
 2
 
 Eine Nachzahlungspflicht besteht auch dann, wenn die betroffene Person von
@@ -216,6 +213,11 @@ der Burgergemeinde für die Entschädigung und den Spesenersatz.
 Beim Tod der betroffenen Person sind die Erbinnen und Erben bis zur Höhe
 der nach dem Schuldenabzug verbleibenden Erbschaft zur Nachzahlung der
 Kosten verpflichtet.
+
+5
+
+213.361
+
 Art. 12
 Verfahren und Verjährung
 1
@@ -301,18 +303,73 @@ Der Staatsschreiber: Nuspliger
 Änderungstabelle - nach Beschluss
 Beschluss
 19.09.2012
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
 
 Inkrafttreten
 01.01.2013
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
+Art. 2a
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 7 Abs. 3
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+Art. 9 Abs. 4
+Art. 10
+Art. 11 Abs. 1
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
 
 BAG-Fundstelle
 12-79
+17-070
+17-070
+17-070
+17-070
+17-070
+17-070
+17-070
+17-070
+17-070
+17-070
+17-070
 
 213.361
 
@@ -321,15 +378,70 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 2a
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 7 Abs. 3
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+Art. 9 Abs. 4
+Art. 10
+Art. 11 Abs. 1
 
 Beschluss
 19.09.2012
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
+13.12.2017
 
 Inkrafttreten
 01.01.2013
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
 
 BAG-Fundstelle
 12-79
+17-070
+17-070
+17-070
+17-070
+17-070
+17-070
+17-070
+17-070
+17-070
+17-070
+17-070
