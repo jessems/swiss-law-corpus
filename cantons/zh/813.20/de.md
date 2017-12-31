@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.20"
 title: "Spitalplanungs- und -finanzierungsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://zh.odat.ch/cc/813.20-083.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/813.20-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23869"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -213,11 +213,26 @@ Die Direktion kann für die Bewilligung einer Hospitalisation nach §§ 14 und 1
 
 <sup>5</sup> Die Direktion kann anonymisierte Daten veröffentlichen. Veröffentlichte Daten dürfen keine Rückschlüsse auf natürliche Personen zulassen.
 
-###### § 19 KVG-Finanzierungsanteil der öffentlichen Hand
+###### § 19 KVG-Finanzierungsanteil der öffentlichen Hand – a. Allgemeines
 
 <sup>1</sup> Der Regierungsrat legt jährlich den nach KVG für alle Kantonseinwohnerinnen und -einwohner geltenden Anteil des Kantons an den Vergütungen der Leistungen von Listenspitälern gemäss § 10 fest.
 
 <sup>2</sup> Der Finanzierungsanteil der öffentlichen Hand geht zulasten des Kantons, gilt als Kostenanteil gemäss Staatsbeitragsgesetz[^7] und wird durch die Direktion ausgerichtet.
+
+###### § 19a[^8] b. Förderung ambulanter Behandlungen
+
+<sup>1</sup> Die Direktion bezeichnet Untersuchungen und Behandlungen, bei denen die ambulante Durchführung in der Regel wirksamer, zweckmässiger oder wirtschaftlicher ist als die stationäre.
+
+<sup>2</sup> Der Kanton beteiligt sich nur dann an den Kosten der stationären Durchführung von Untersuchungen und Behandlungen nach Abs. 1, wenn besondere Umstände eine stationäre Durchführung erfordern. Besondere Umstände liegen insbesondere vor, wenn die Patientin oder der Patient
+
+- a. besonders schwer erkrankt ist,
+- b. an schweren Begleiterkrankungen leidet,
+- c. einer besonderen Behandlung oder Betreuung bedarf oder
+- d. besondere soziale Umstände vorliegen.
+
+<sup>3</sup> Das Spital dokumentiert die besonderen Umstände und stellt der Direktion die Dokumentationen zur Verfügung. Die Direktion kann die Spitäler für bestimmte Untersuchungen und Behandlungen von der Dokumentationspflicht ganz oder teilweise befreien.
+
+<sup>4</sup> Die Direktion kann jederzeit umfassend Einsicht in die Patientenunterlagen nehmen.
 
 ###### § 20 Versorgungsnotstand
 
@@ -225,7 +240,7 @@ Die Direktion kann für die Bewilligung einer Hospitalisation nach §§ 14 und 1
 
 - a. Darlehen oder Subventionen bis zu 100% der für den Betriebserhalt notwendigen Mittel gewähren,
 - b. sich an der Trägerschaft privater Spitäler beteiligen,
-- c. betriebsnotwendige Infrastrukturen oder Betriebsgesellschaften nach dem Gesetz betreffend die Abtretung von Privatrechten[^8] enteignen.
+- c. betriebsnotwendige Infrastrukturen oder Betriebsgesellschaften nach dem Gesetz betreffend die Abtretung von Privatrechten[^9] enteignen.
 
 <sup>2</sup> Die Massnahmen können mit Bedingungen und Auflagen verbunden werden, wie insbesondere:
 
@@ -312,19 +327,19 @@ Das bisherige Recht wird gemäss Anhang geändert.
 
 <sup>2</sup> Die Restbuchwerte gemäss Abs. 1 lit. a und lit. b können auch als unverzinsliche Beteiligungen eingebracht werden.
 
-<sup>3</sup> §§ 28 Abs. 2 und 29 gelten sinngemäss. In Fällen von § 29 Abs. 2 oder 3 entscheidet der Gemeinderat anstelle der Direktion. Das Gesetz wird nach Art. 37 der Kantonsverfassung[^9] als dringlich erklärt und tritt auf den 1. Januar 2012 in Kraft. Wird das Referendum ergriffen, die Volksabstimmung aber erst nach dem 31. Dezember 2011 durchgeführt, tritt auf den 1. Januar 2012 die Hauptvorlage in Kraft. Wird in der Volksabstimmung die Variante gemäss Teil B der Vorlage angenommen, tritt diese rückwirkend auf den 1. Januar 2012 in Kraft ( ABl 2011, 1392).
+<sup>3</sup> §§ 28 Abs. 2 und 29 gelten sinngemäss. In Fällen von § 29 Abs. 2 oder 3 entscheidet der Gemeindevorstand[^10] anstelle der Direktion. Das Gesetz wird nach Art. 37 der Kantonsverfassung[^11] als dringlich erklärt und tritt auf den 1. Januar 2012 in Kraft. Wird das Referendum ergriffen, die Volksabstimmung aber erst nach dem 31. Dezember 2011 durchgeführt, tritt auf den 1. Januar 2012 die Hauptvorlage in Kraft. Wird in der Volksabstimmung die Variante gemäss Teil B der Vorlage angenommen, tritt diese rückwirkend auf den 1. Januar 2012 in Kraft ( ABl 2011, 1392).
 
 # Anhang
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Gemeindegesetz vom 6. Juni 1926 ( LS 131.1 ): . . .[^10]
-- b. Gesundheitsgesetz vom 2. April 2007 ( LS 810.1 ): . . .[^10]
-- c. Gesetz über die ärztlichen Zusatzhonorare vom 12. Juni 2006 ( LS 813.14 ): . . .[^10]
-- d. Gesetz über das Universitätsspital Zürich vom 19. September 2005 ( LS 813.15 ): . . .[^10]
-- e. Gesetz über das Kantonsspital Winterthur vom 19. September 2005 ( LS 813.16 ): . . .[^10]
-- f. Einführungsgesetz zum Krankenversicherungsgesetz vom 13. Juni 1999 ( LS 832.01 ): . . .[^10]
-- g. Pflegegesetz vom 27. September 2010 ( LS 855.1 ): . . .[^10]
+- a. Gemeindegesetz vom 6. Juni 1926 ( LS 131.1 ): . . .[^12]
+- b. Gesundheitsgesetz vom 2. April 2007 ( LS 810.1 ): . . .[^12]
+- c. Gesetz über die ärztlichen Zusatzhonorare vom 12. Juni 2006 ( LS 813.14 ): . . .[^12]
+- d. Gesetz über das Universitätsspital Zürich vom 19. September 2005 ( LS 813.15 ): . . .[^12]
+- e. Gesetz über das Kantonsspital Winterthur vom 19. September 2005 ( LS 813.16 ): . . .[^12]
+- f. Einführungsgesetz zum Krankenversicherungsgesetz vom 13. Juni 1999 ( LS 832.01 ): . . .[^12]
+- g. Pflegegesetz vom 27. September 2010 ( LS 855.1 ): . . .[^12]
 
 [^1]: OS 66, 513.
 [^2]: Inkrafttreten: 1. Januar 2012.
@@ -333,7 +348,9 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 [^5]: SR 832.10.
 [^6]: Eingefügt durch Einführungsgesetz zum Krankenversicherungsgesetz vom 14. Januar 2013 (OS 68, 470; ABl 2011, 3771). In Kraft seit 1. Januar 2014.
 [^7]: LS 132.2.
-[^8]: LS 781.
-[^9]: LS 101.
-[^10]: Text siehe OS 66, 513.
-[^11]: Fassung gemäss Einführungsgesetz zum Krankenversicherungsgesetz vom 14. Januar 2013 (OS 68, 470; ABl 2011, 3771). In Kraft seit 1. Januar 2014.
+[^8]: Eingefügt durch G vom 12. Juni 2017 (OS 72, 562; ABl 2016-07-08). In Kraft seit 1. Januar 2018.
+[^9]: LS 781.
+[^10]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
+[^11]: LS 101.
+[^12]: Text siehe OS 66, 513.
+[^13]: Fassung gemäss Einführungsgesetz zum Krankenversicherungsgesetz vom 14. Januar 2013 (OS 68, 470; ABl 2011, 3771). In Kraft seit 1. Januar 2014.
