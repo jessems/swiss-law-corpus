@@ -4,8 +4,8 @@ sr: "412.101.220.63"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/614"
 title: "Verordnung des SBFI vom 18. Oktober 2016 über die berufliche Grundbildung Fachfrau Textilpflege/Fachmann Textilpflege mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/614/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-614-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/614/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-614-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des SBFI
 
 Fachfrau Textilpflege/Fachmann Textilpflege
 mit eidgenössischem Fähigkeitszeugnis (EFZ)
-vom 18. Oktober 2016 (Stand am 1. Januar 2017)
+vom 18. Oktober 2016 (Stand am 1. Januar 2018)
 
 80607
 
@@ -25,12 +25,11 @@ Gestionnaire en entretien des textiles CFC
 Gestrice della cura di tessili AFC/Gestore della cura di tessili AFC
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
-im Einvernehmen mit dem Staatssekretariat für Wirtschaft,
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021 (BBG),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021,
 auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20032 (BBV)
 und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung
 vom 28. September 20073 (ArGV 5),
-verordnet:
+verordnet:4
 
 1. Abschnitt: Gegenstand, Schwerpunkte und Dauer
 Art. 1
@@ -56,11 +55,6 @@ c.
 Sie nehmen die Warenschau vor und sortieren die Textilien; dabei berücksichtigen sie Pflegekennzeichnung, Farbe, Konfektion und Art der Textilien
 und stellen entsprechende Chargen zusammen.
 
-d.
-
-Sie wählen für die Behandlung der Textilien das geeignete Verfahren aus
-und entscheiden über Fleckenentfernungsmethoden.
-
 AS 2016 3653
 1
 SR 412.10
@@ -68,12 +62,21 @@ SR 412.10
 SR 412.101
 3
 SR 822.115
+4
+Fassung gemäss Ziff. I 42 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
 1
 
 412.101.220.63
 
 Berufsbildung
+
+d.
+
+Sie wählen für die Behandlung der Textilien das geeignete Verfahren aus
+und entscheiden über Fleckenentfernungsmethoden.
 
 e.
 
@@ -143,16 +146,18 @@ Bearbeiten von Kundenaufträgen:
 b.
 
 Vorbereiten der Chargen:
-1. Textilien erfassen und kennzeichnen,
-2. Warenschau vornehmen,
 
 Berufliche Grundbildung Fachfrau Textilreinigung/
 Fachmann Textilreinigung mit EFZ. V des SBFI
 
+1.
+2.
 3.
 
 412.101.220.63
 
+Textilien erfassen und kennzeichnen,
+Warenschau vornehmen,
 Textilien sortieren und Chargen zusammenstellen;
 
 c.
@@ -183,7 +188,7 @@ b.
 die Handlungskompetenz c.2 für den Schwerpunkt Wäscherei.
 
 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
-Art. 5
+Art. 55
 1 Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bil-
 
 dung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz
@@ -195,51 +200,27 @@ den Qualifikationsverfahren berücksichtigt.
 3 Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung,
 
 insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und
-wirtschaftlichen Interessen vermittelt.
-4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die nachfolgend aufgeführten gefährlichen Arbeiten herangezogen werden:
-a.
+wirtschaftlichen Interessen, vermittelt.
+4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach
 
-Arbeiten die mit gesundheitsgefährdenden physikalischen Einwirkungen
-verbunden sind, namentlich:
-1. Arbeiten bei Überdruck,
-2. Arbeiten bei extremer Hitze, Kälte oder erheblicher Nässe;
+Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen
+werden.
+5
+
+Fassung gemäss Ziff. II 42 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
 3
 
 412.101.220.63
-b.
 
 Berufsbildung
-
-Arbeiten mit gesundheitsgefährdenden chemischen Agenzien, die mit dem
-folgenden R-Satz nach der Chemikalienverordnung vom 18. Mai 20054 bzw.
-dem folgenden H-Satz nach der in Anhang 2 Ziffer 1 der Chemikalienverordnung vom 5. Juni 20155 genannten Fassung der Verordnung (EG)
-Nr. 1272/20086 versehen sind:
-Kann Krebs erzeugen (Bezeichnung «K» gemäss der Liste «Grenzwerte am
-Arbeitsplatz»; R40 / H351, R45 / H350);
-
-c.
-
-Arbeiten mit Maschinen, Ausrüstungen oder Werkzeugen, die mit Unfallgefahren verbunden sind, von denen anzunehmen ist, dass Jugendliche sie wegen mangelnden Sicherheitsbewusstseins oder wegen mangelnder Erfahrung
-oder Ausbildung nicht erkennen oder nicht abwenden können;
-
-d.
-
-Arbeiten, bei denen eine erhebliche Brand-, Explosions-, Unfall-, Erkrankungs- oder Vergiftungsgefahr besteht;
-
-e.
-
-Sortieren von Altmaterial wie Papier und Karton, von ungereinigter und
-nicht desinfizierter Wäsche sowie von Haaren, Borsten und Fellen;
-
-f.
-
-Arbeiten, welche die physische Leistungsfähigkeit von Jugendlichen objektiv übersteigen.
 
 5 Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entspre-
 
 chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden;
-diese besonderen Vorkehrungen werden im Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
+diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 4. Abschnitt:
 Umfang der Bildung an den einzelnen Lernorten und
@@ -258,26 +239,6 @@ Berufsfachschule
 1 Der obligatorische Unterricht an der Berufsfachschule umfasst 1080 Lektionen.
 
 Diese teilen sich gemäss nachfolgender Tabelle auf:
-
-4
-5
-6
-
-4
-
-[AS 2005 2721, 2007 821, 2009 401 805 1135, 2010 5223, 2011 5227, 2012 6103, 2013
-201 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91]
-SR 813.11
-Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
-16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen
-und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und
-1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006.
-
-412.101.220.63
-
-Berufliche Grundbildung Fachfrau Textilreinigung/
-Fachmann Textilreinigung mit EFZ. V des SBFI
-
 Unterricht
 
 1. Lehrjahr
@@ -358,7 +319,7 @@ zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeit
 3 Für
 
 den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom
-27. April 20067 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+27. April 20066 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 4 Unterrichtssprache ist in der Regel die Landessprache des Schulortes. Die Kantone
 
@@ -366,7 +327,18 @@ können andere Unterrichtssprachen zulassen.
 5 Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weite-
 
 ren Landessprache oder in Englisch ist empfohlen.
+6
+
+4
+
+SR 412.101.241
+
+Berufliche Grundbildung Fachfrau Textilreinigung/
+Fachmann Textilreinigung mit EFZ. V des SBFI
+
 Art. 8
+
+412.101.220.63
 
 Überbetriebliche Kurse
 
@@ -392,8 +364,10 @@ Kurs 4 Handlungskompetenz «Fleckenentfernung bei Textilien durch- 2 Tage
 führen»
 Kurs 5 Leistungsziel «mit Chemikalien fachgerecht umgehen»
 2 Tage
-2 Tage
 Kurs 6 Leistungsziel «Anlagen warten und unterhalten»
+2 Tage
+Kurs 7 Leistungsziel «Anlagen programmieren und steuern»
+3 Tage
 
 1.
 
@@ -401,33 +375,11 @@ Kurs 6 Leistungsziel «Anlagen warten und unterhalten»
 2.
 2.
 2.
-7
-
-Handlungskompetenzbereich/Handlungskompetenz/Leistungsziel
-
-Dauer
-
-SR 412.101.241
-
-5
-
-412.101.220.63
-
-Berufsbildung
-
-Lehrjahr
-
-Kurse
-
-Handlungskompetenzbereich/Handlungskompetenz/Leistungsziel
-
 3.
 
-Kurs 7 Leistungsziel «Anlagen programmieren und steuern»
+Handlungskompetenzbereich/Handlungskompetenz/Leistungsziel
 
 Dauer
-
-3 Tage
 
 3 Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen
 
@@ -452,16 +404,15 @@ b.
 Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt
 und gelernt werden.
 
-3 Dem Bildungsplan angefügt sind:
+5
 
-a.
+412.101.220.63
 
-das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen
-Grundbildung mit Angabe der Bezugsquelle;
+Berufsbildung
 
-b.
+3 Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der
 
-die begleitenden Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes.
+Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.7
 
 6. Abschnitt:
 Anforderungen an die Berufsbildnerinnen und Berufsbildner und
@@ -472,9 +423,6 @@ Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner
 
 Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner
 erfüllt, wer über eine der folgenden Qualifikationen verfügt:
-
-6
-
 a.
 
 Fachfrau Textilpflege EFZ oder Fachmann Textilpflege EFZ mit mindestens
@@ -484,11 +432,6 @@ b.
 
 Textilpflegerin EFZ oder Textilpfleger EFZ und mit mindestens zwei Jahren
 beruflicher Praxis im Lehrgebiet;
-
-Berufliche Grundbildung Fachfrau Textilreinigung/
-Fachmann Textilreinigung mit EFZ. V des SBFI
-
-412.101.220.63
 
 c.
 
@@ -524,6 +467,18 @@ lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der ber
 5 In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren
 
 Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
+7
+
+6
+
+Fassung gemäss Ziff. III 16 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
+
+Berufliche Grundbildung Fachfrau Textilreinigung/
+Fachmann Textilreinigung mit EFZ. V des SBFI
+
+412.101.220.63
 
 7. Abschnitt:
 Lerndokumentation, Bildungsbericht und Leistungsdokumentation
@@ -547,13 +502,6 @@ Bildungsbericht
 
 Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt
 sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über
-
-7
-
-412.101.220.63
-
-Berufsbildung
-
 die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie
 oder er bespricht den Bildungsbericht mit der lernenden Person.
 2 Die Berufsbildnerin oder der Berufsbildner und die lernende Person vereinbaren
@@ -574,11 +522,243 @@ Leistungsdokumentation in der Berufsfachschule
 Die Berufsfachschulen dokumentieren die Leistungen der Lernenden in den unterrichteten Handlungskompetenzbereichen und in der Allgemeinbildung und stellen
 ihnen am Ende jedes Semesters ein Zeugnis aus.
 
-8. Abschnitt: Qualifikationsverfahren
-Art. 15–208
+8. Abschnitt:8 Qualifikationsverfahren
+Art. 15
 
-9. Abschnitt: Ausweise und Tite
-Art. 219
+Zulassung
+
+Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung
+absolviert hat:
+a.
+8
+
+nach den Bestimmungen dieser Verordnung;
+In Kraft ab 1. Jan. 2020.
+
+7
+
+412.101.220.63
+
+Berufsbildung
+
+b.
+
+in einer vom Kanton dafür anerkannten Bildungsinstitution; oder
+
+c.
+
+ausserhalb eines geregelten Bildungsganges und:
+1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
+2. von dieser beruflichen Erfahrung mindestens drei Jahre im Bereich der
+Fachfrau Textilpflege EFZ oder des Fachmanns Textilpflege EFZ erworben hat, und
+3. glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
+
+Art. 16
+
+Gegenstand
+
+In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
+nach Artikel 4 erworben worden sind.
+Art. 17
+
+Umfang und Durchführung des Qualifikationsverfahrens mit
+Abschlussprüfung
+
+1 Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompe-
+
+tenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
+a.
+
+praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von
+12 Stunden. Dafür gilt Folgendes:
+1.
+2.
+3.
+4.
+
+b.
+
+8
+
+Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
+Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen.
+Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
+Der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche mit den nachstehenden Gewichtungen:
+
+Position
+
+Handlungskompetenzbereiche
+
+1
+2
+3
+4
+
+Bearbeiten von Kundenaufträgen
+Vorbereiten der Chargen
+Behandeln der Textilien
+Finishen der Textilien
+
+Gewichtung
+
+10 %
+10 %
+50 %
+30 %
+
+Berufskenntnisse, im Umfang von 3 Stunden. Dafür gilt Folgendes:
+1. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
+2. Der Qualifikationsbereich wird schriftlich geprüft und umfasst die folgenden Handlungskompetenzbereiche mit den nachstehenden Gewichtungen:
+
+412.101.220.63
+
+Berufliche Grundbildung Fachfrau Textilreinigung/
+Fachmann Textilreinigung mit EFZ. V des SBFI
+
+c.
+
+Position
+
+Handlungskompetenzbereiche
+
+Dauer
+
+1
+2
+3
+4
+
+Bearbeiten von Kundenaufträgen
+Vorbereiten der Chargen
+Behandeln der Textilien
+Finishen der Textilien
+
+15 Min.
+15 Min.
+90 Min.
+60 Min.
+
+Gewichtung
+
+10 %
+10 %
+50 %
+30 %
+
+Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 20069 über die Mindestvorschriften für die
+Allgemeinbildung in der beruflichen Grundbildung.
+
+2 In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen
+
+oder -experten die Leistungen.
+Art. 18
+
+Bestehen, Notenberechnung, Notengewichtung
+
+1 Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
+
+a.
+
+der Qualifikationsbereich «praktische Arbeit» mindestens mit der Note 4
+bewertet wird; und
+
+b.
+
+die Gesamtnote mindestens 4 beträgt.
+
+2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der
+
+gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung und
+der gewichteten Erfahrungsnote.
+3 Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der
+
+Summe der sechs Semesterzeugnisnoten für den Unterricht in den Berufskenntnissen.
+4 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
+
+tet:
+a.
+
+praktische Arbeit: 40 %;
+
+b.
+
+Berufskenntnisse: 20 %;
+
+c.
+
+Allgemeinbildung: 20%;
+
+d.
+
+Erfahrungsnote: 20%.
+
+Art. 19
+
+Wiederholungen
+
+1 Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
+2 Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit
+
+zu wiederholen.
+3 Wird die Abschlussprüfung ohne erneuten Besuch des Unterrichts in den Berufs-
+
+kenntnissen wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der
+
+9
+
+SR 412.101.241
+
+9
+
+412.101.220.63
+
+Berufsbildung
+
+Unterricht in den Berufskenntnissen während mindestens 2 Semestern wiederholt, so
+zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+Art. 20
+
+Qualifikationen ausserhalb eines geregelten Bildungsganges
+(Spezialfall)
+
+1 Hat eine kandidierende Person die Vorbildung ausserhalb der geregelten berufli-
+
+chen Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung
+absolviert, so entfällt die Erfahrungsnote.
+2 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
+
+tet:
+a.
+
+praktische Arbeit: 40 %;
+
+b.
+
+Berufskenntnisse: 40 %;
+
+c.
+
+Allgemeinbildung: 20 %.
+
+9. Abschnitt:10 Ausweise und Titel
+Art. 21
+1 Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis (EFZ).
+2 Das
+
+Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Fachfrau
+Textilpflege EFZ» oder «Fachmann Textilpflege EFZ» zu führen.
+
+3 Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
+
+erworben worden, so werden im Notenausweis aufgeführt:
+a.
+
+die Gesamtnote;
+
+b.
+
+die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter
+dem Vorbehalt von Artikel 20 Absatz 1, die Erfahrungsnote.
 
 10. Abschnitt: Qualitätsentwicklung und Organisation
 Art. 22
@@ -589,10 +769,9 @@ Fachfrau Textilpflege EFZ und Fachmann Textilpflege EFZ
 1 Die schweizerische Kommission für Berufsentwicklung und Qualität für Fachfrau
 Textilpflege EFZ und Fachmann Textilpflege EFZ setzt sich zusammen aus:
 
-8
-9
+10
 
-8
+10
 
 a.
 
@@ -603,17 +782,17 @@ b.
 
 einer Vertreterin oder einem Vertreter der Fachlehrerschaft;
 
-c.
-
-je mindestens einer Vertreterin oder einem Vertreter des Bundes und der
-Kantone.
-In Kraft ab 1. Jan. 2020.
 In Kraft ab 1. Jan. 2020.
 
 Berufliche Grundbildung Fachfrau Textilreinigung/
 Fachmann Textilreinigung mit EFZ. V des SBFI
 
+c.
+
 412.101.220.63
+
+je mindestens einer Vertreterin oder einem Vertreter des Bundes und der
+Kantone.
 
 2 Die Sprachregionen müssen gebührend vertreten sein.
 3 Die Schwerpunkte müssen vertreten sein.
@@ -658,7 +837,7 @@ kung der zuständigen Organisationen der Arbeitswelt einer anderen Trägerschaft
 überbetrieblichen Kurse.
 4 Die zuständigen Behörden der Kantone haben jederzeit Zutritt zu den Kursen.
 
-9
+11
 
 412.101.220.63
 
@@ -670,7 +849,7 @@ Art. 24
 Aufhebung eines anderen Erlasses und Widerrufung einer
 Genehmigung
 
-1 Die Verordnung des SBFI vom 11. September 200710 über die berufliche Grund-
+1 Die Verordnung des SBFI vom 11. September 200711 über die berufliche Grund-
 
 bildung Textilpflegerin/Textilpfleger mit eidgenössischem Fähigkeitszeugnis (EFZ)
 wird aufgehoben.
@@ -696,8 +875,8 @@ Inkrafttreten
 2 Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 15–21)
 treten am 1. Januar 2020 in Kraft.
 
-10
+11
 
-10
+12
 
 [AS 2007 7029]

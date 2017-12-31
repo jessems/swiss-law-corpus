@@ -4,8 +4,8 @@ sr: "412.101.220.63"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/614"
 title: "Ordinanza della SEFRI del 18 ottobre 2016 sulla formazione professionale di base Gestrice della cura di tessili / Gestore della cura di tessili con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/614/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-614-20170101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/614/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-614-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla formazione professionale di base
 
 Gestrice della cura di tessili / Gestore della cura di tessili
 con attestato federale di capacità (AFC)
-del 18 ottobre 2016 (Stato 1° gennaio 2017)
+del 18 ottobre 2016 (Stato 1° gennaio 2018)
 
 80607
 
@@ -25,14 +25,12 @@ Fachfrau Textilpflege EFZ/Fachmann Textilpflege EFZ
 Gestionnaire en entretien des textiles CFC
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
-di concerto con la Segreteria di Stato dell’economia,
-visto l’articolo 19 della legge federale del 13 dicembre 20021 sulla
-formazione professionale (LFPr);
-visto l’articolo 12 dell’ordinanza del 19 novembre 20032 sulla
-formazione professionale (OFPr);
-visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 20073 sulla
-protezione dei giovani lavoratori (OLL 5),
-ordina:
+visto l’articolo 19 della legge del 13 dicembre 20021 sulla formazione professionale;
+visto l’articolo 12 dell’ordinanza del 19 novembre 20032 sulla formazione
+professionale (OFPr);
+visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 20073 sulla protezione
+dei giovani lavoratori (OLL 5),
+ordina:4
 
 Sezione 1: Oggetto, orientamenti e durata
 Art. 1
@@ -58,10 +56,6 @@ c.
 esaminano e smistano i tessili. Tengono in considerazione le istruzioni di
 lavaggio, il colore, la confezione e il tipo di tessile al fine di preparare i carichi;
 
-d.
-
-scelgono il trattamento più adeguato per i tessili e il metodo di smacchiatura;
-
 RU 2016 3653
 1
 RS 412.10
@@ -69,12 +63,19 @@ RS 412.10
 RS 412.101
 3
 RS 822.115
+4
+Nuovo testo giusta il n. I 42 dell’O della SEFRI del 24 nov. 2017 concernente la modifica
+delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
 1
 
 412.101.220.63
 
 Istruzione professionale
+
+d.
+
+scelgono il trattamento più adeguato per i tessili e il metodo di smacchiatura;
 
 e.
 
@@ -147,12 +148,15 @@ b.
 preparazione dei carichi:
 1. registrare ed etichettare i tessili,
 2. esaminare la merce,
-3. smistare i tessili e preparare i carichi;
 
 Formazione professionale di base Gestrice della cura di tessili /
 Gestore della cura di tessili con AFC. O della SEFRI
 
+3.
+
 412.101.220.63
+
+smistare i tessili e preparare i carichi;
 
 c.
 
@@ -184,70 +188,40 @@ artigianale/industriale.
 
 Sezione 3:
 Sicurezza sul lavoro, protezione della salute e dell’ambiente
-Art. 5
+Art. 55
 1 All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone
 
 in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro
 e alla protezione della salute e dell’ambiente, in particolare quelle relative alla
-comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi) in questi
-tre settori.
-2 Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazio-
+comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
+2 Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e
 
-ne e considerate nelle procedure di qualificazione.
+considerate nelle procedure di qualificazione.
 3 Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo
 
 sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed
 economici.
-4 In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in
+4 In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4
 
-formazione in conformità con il loro stato di formazione per le attività qui di seguito
-elencate:
-a.
+capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità
+con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+5
 
-lavori che espongono i giovani a effetti fisici pericolosi per la salute, segnatamente:
-1. lavori in condizioni di sovrappressione,
-2. lavori che espongono al freddo o al caldo o a un’umidità eccessivi;
+Nuovo testo giusta il n. II 42 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
 3
 
 412.101.220.63
-b.
 
 Istruzione professionale
 
-lavori che espongono i giovani ad agenti chimici pericolosi per la salute contrassegnati con la seguente frase R secondo l’ordinanza del 18 maggio 20054
-o la seguente frase H secondo la versione del regolamento (CE) n.
-1272/20085 citata nell’allegato 2 numero 1 dell’ordinanza del 5 giugno
-20156 sui prodotti chimici:
-può provocare il cancro (designazione «K» secondo la lista «Valori limite
-d’esposizione sui posti di lavoro»; R40 / H351, R45 / H350);
-
-c.
-
-lavori con macchine, equipaggiamenti o attrezzi che comportano rischi di
-infortuni che presumibilmente i giovani, per scarsa consapevolezza della
-sicurezza o per scarsa esperienza o formazione, non possono riconoscere o
-evitare;
-
-d.
-
-lavori che comportano un notevole pericolo d’incendio, di esplosione,
-d’infortunio, di malattia o d’intossicazione;
-
-e.
-
-cernita di materiale vecchio, come carte e cartoni, e di biancheria sporca e
-non disinfettata, di crini, di setole e di pelli;
-
-f.
-
-lavori che superano obiettivamente le capacità fisiche dei giovani.
-
 5 L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette
 
-persone vengano formate, istruite e sorvegliate in maniera adeguata al più elevato
-pericolo d’infortunio; tali precauzioni particolari sono fissate nel piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro
-e la protezione della salute.
+persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato
+pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di
+formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul
+lavoro e la protezione della salute.
 
 Sezione 4:
 Durata della formazione in ciascun luogo di formazione e lingua
@@ -267,26 +241,6 @@ Scuola professionale
 
 obbligatorio presso la scuola professionale comprende 1080
 lezioni. Dette lezioni sono suddivise secondo la tabella seguente:
-
-4
-5
-
-6
-
-4
-
-[RU 2005 2721, 2007 821, 2009 401 805 1135, 2010 5223, 2011 5227, 2012 6103, 2013
-201 3041 n. I 3, 2014 2073 all. 11 n. 1 3857. RU 2015 1903 art. 91]
-Regolamento (CE) N. 1272/2008 del Parlamento europeo e del Consiglio del 16 dicembre
-2008 relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle
-miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica
-al regolamento (CE) n. 1907/2006.
-RS 813.11
-
-412.101.220.63
-
-Formazione professionale di base Gestrice della cura di tessili /
-Gestore della cura di tessili con AFC. O della SEFRI
 
 Insegnamento
 
@@ -366,14 +320,25 @@ formazione in un campo di competenze operative.
 3 Per
 
 gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del
-27 aprile 20067 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+27 aprile 20066 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 4 La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova
 
 la scuola professionale. I Cantoni possono autorizzare altre lingue d’insegnamento.
 5 È raccomandato l’insegnamento bilingue nella lingua nazionale locale e in un’altra
 
 lingua nazionale o in inglese.
+6
+
+4
+
+RS 412.101.241
+
+Formazione professionale di base Gestrice della cura di tessili /
+Gestore della cura di tessili con AFC. O della SEFRI
+
 Art. 8
+
+412.101.220.63
 
 Corsi interaziendali
 
@@ -383,67 +348,58 @@ Anno
 
 Corsi
 
+Campo di competenze operative/comp. operative/obiettivi di valutazione
+
 1.
 
 Corso 1
 
 1.
 
+Corso 2
+
 1.
-2.
+
+Corso 3
+
 2.
 2.
 
-7
+Corso 4
+Corso 5
 
-Campo di competenze operative/comp. operative/obiettivi di valutazione
+2.
 
-Durata
+Corso 6
+
+3.
+
+Corso 7
 
 Obiettivo di valutazione «riconoscere le situazioni di pericolo e 1 giorno
 attuare le misure»
-Corso 2 Competenza operativa «lavare i tessili con le procedure e gli
+Competenza operativa «lavare i tessili con le procedure e gli
 1 giorno
 impianti adeguati» per le persone in formazione
 dell’orientamento lavanderia a secco e ad acqua;
 Competenza operativa «lavare a secco o ad acqua i tessili con le
 procedure e gli impianti adeguati» per le persone in formazione
 dell’orientamento lavanderia industriale/artigianale
-Corso 3 Obiettivo di valutazione «garantire l’igiene personale e
+Obiettivo di valutazione «garantire l’igiene personale e
 2 giorni
 aziendale»
-Corso 4 Competenza operativa «eseguire la smacchiatura dei tessili»
+Competenza operativa «eseguire la smacchiatura dei tessili»
 2 giorni
-Corso 5 Obiettivo di valutazione «utilizzare in modo professionale le
+Obiettivo di valutazione «utilizzare in modo professionale le
 2 giorni
 sostanze chimiche»
-Corso 6 Obiettivo di valutazione «effettuare i controlli e la manutenzione 2 giorni
+Obiettivo di valutazione «effettuare i controlli e la manutenzione 2 giorni
 degli impianti»
-
-RS 412.101.241
-
-5
-
-412.101.220.63
-
-Istruzione professionale
-
-Anno
-
-Corsi
-
-Campo di competenze operative/comp. operative/obiettivi di valutazione
-
-Durata
-
-3.
-
-Corso 7
-
 Obiettivo di valutazione «programmare e manovrare gli
+3 giorni
 impianti»
 
-3 giorni
+Durata
 
 3 Nell’ultimo semestre della formazione professionale di base non si svolgono corsi
 
@@ -470,16 +426,15 @@ riporta i contenuti della formazione di base e le disposizioni relative alla
 sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo
 di formazione.
 
-3 Al piano di formazione sono allegati:
+5
 
-a.
+412.101.220.63
 
-l’elenco degli strumenti per la promozione della qualità della formazione
-professionale di base con indicazione del centro di distribuzione;
+Istruzione professionale
 
-b.
+3 Al piano di formazione è allegato l’elenco degli strumenti per la promozione della
 
-le misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
+qualità della formazione professionale di base con indicazione del centro di distribuzione.7
 
 Sezione 6:
 Requisiti per i formatori e numero massimo di persone in formazione
@@ -490,9 +445,6 @@ Requisiti professionali richiesti ai formatori
 
 I requisiti professionali sono soddisfatti se il formatore possiede una delle seguenti
 qualifiche:
-
-6
-
 a.
 
 attestato federale di capacità di gestore della cura di tessili AFC e almeno
@@ -502,11 +454,6 @@ b.
 
 attestato federale di capacità di addetto alla cura di tessili AFC e almeno due
 anni di esperienza professionale nel campo d’insegnamento;
-
-Formazione professionale di base Gestrice della cura di tessili /
-Gestore della cura di tessili con AFC. O della SEFRI
-
-412.101.220.63
 
 c.
 
@@ -543,6 +490,17 @@ persona può iniziare il tirocinio quando la prima arriva all’ultimo anno dell
 5 In casi particolari l’autorità cantonale può autorizzare il superamento del numero
 
 massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
+7
+
+6
+
+Nuovo testo giusta il n. III 16 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+
+Formazione professionale di base Gestrice della cura di tessili /
+Gestore della cura di tessili con AFC. O della SEFRI
+
+412.101.220.63
 
 Sezione 7:
 Documentazione dell’apprendimento, rapporto di formazione e
@@ -568,12 +526,6 @@ Rapporto di formazione
 dalla persona in formazione. Per farlo si basa sulle prestazioni nella formazione
 professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei
 corsi interaziendali. Discute il rapporto con la persona in formazione.
-7
-
-412.101.220.63
-
-Istruzione professionale
-
 2 Se necessario, il formatore e la persona in formazione concordano misure per il
 
 raggiungimento degli obiettivi di formazione e fissano apposite scadenze. Le misure
@@ -592,11 +544,252 @@ Documentazione delle prestazioni nella scuola professionale
 Le scuole professionali documentano le prestazioni delle persone in formazione nei
 campi di competenze operative in cui è svolto l’insegnamento e nella cultura generale e consegnano alle persone in formazione una pagella alla fine di ogni semestre.
 
-Sezione 8: Procedure di qualificazione
-Art. 15 a 208
+Sezione 8:8 Procedure di qualificazione
+Art. 15
 
-Sezione 9: Attestazioni e titolo
-Art. 219
+Ammissione
+
+È ammesso alle procedure di qualificazione chi ha assolto la formazione professionale di base:
+a.
+8
+
+secondo le disposizioni della presente ordinanza;
+Entra in vigore il 1° gen. 2020.
+
+7
+
+412.101.220.63
+
+Istruzione professionale
+
+b.
+
+in un istituto di formazione riconosciuto dal Cantone; o
+
+c.
+
+al di fuori di un ciclo di formazione regolamentato, se:
+1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr,
+2. di tale esperienza professionale ha svolto almeno tre anni nel campo del
+gestore della cura di tessili AFC, e
+3. rende verosimile il possesso dei requisiti per la rispettiva procedura di
+qualificazione.
+
+Art. 16
+
+Oggetto
+
+Nelle procedure di qualificazione occorre dimostrare di aver acquisito le competenze
+operative di cui all’articolo 4.
+Art. 17
+
+Durata e svolgimento della procedura di qualificazione con esame
+finale
+
+1 Nelle procedure di qualificazione con esame finale vengono esaminate, nel modo
+
+indicato, le competenze operative dei seguenti campi di qualificazione:
+a.
+
+b.
+
+8
+
+«lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di 12
+ore. Vale quanto segue:
+1. l’esame per questo campo di qualificazione ha luogo verso la fine della
+formazione professionale di base,
+2. la persona in formazione deve dimostrare di essere in grado di svolgere
+le attività richieste in modo professionalmente corretto e adeguato alle
+necessità e alla situazione,
+3. è ammessa come ausilio la consultazione della documentazione
+dell’apprendimento e dei corsi interaziendali,
+4. il campo di qualificazione comprende i campi di competenze operative
+sottoelencati con le seguenti ponderazioni:
+Voce
+
+Campi di competenze operative
+
+1
+2
+3
+4
+
+Elaborazione degli ordini dei clienti
+Preparazione dei carichi
+Trattamento dei tessili
+Rifinitura dei tessili
+
+Ponderazione
+
+10 %
+10 %
+50 %
+30 %
+
+«conoscenze professionali», della durata di tre ore. Vale quanto segue:
+1. l’esame per questo campo di qualificazione ha luogo verso la fine della
+formazione professionale di base,
+2. l’esame del campo di qualificazione «conoscenze professionali» avviene in forma scritta e comprende i campi di competenze operative sottoelencati con le seguenti ponderazioni:
+Voce
+
+Campi di competenze operative
+
+Durata
+
+1
+
+Elaborazione degli ordini dei clienti
+
+15 Min.
+
+Ponderazione
+
+10 %
+
+Formazione professionale di base Gestrice della cura di tessili /
+Gestore della cura di tessili con AFC. O della SEFRI
+
+c.
+
+Voce
+
+Campi di competenze operative
+
+Durata
+
+2
+3
+4
+
+Preparazione dei carichi
+Trattamento dei tessili
+Rifinitura dei tessili
+
+15 Min.
+90 Min.
+60 Min.
+
+412.101.220.63
+
+Ponderazione
+
+10 %
+50 %
+30 %
+
+«cultura generale». Per questo campo di qualificazione fa stato l’ordinanza
+della SEFRI del 27 aprile 20069 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+
+2 Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti
+
+d’esame.
+Art. 18
+
+Superamento, calcolo e ponderazione delle note
+
+1 La procedura di qualificazione con esame finale è superata se:
+
+a.
+
+per il campo di qualificazione «lavoro pratico» viene attribuito almeno il 4; e
+
+b.
+
+la nota complessiva raggiunge almeno il 4.
+
+2 La nota complessiva è data dalla media, arrotondata a un decimale, della somma
+delle note ponderate dei singoli campi di qualificazione dell’esame finale e della
+nota ponderata relativa all’insegnamento professionale.
+3 Per nota relativa all’insegnamento professionale si intende la media arrotondata al
+
+punto o al mezzo punto della somma delle sei note delle pagelle semestrali relative
+all’insegnamento delle conoscenze professionali.
+4 Per il calcolo della nota complessiva valgono le note sottoelencate con la seguente
+
+ponderazione:
+a.
+
+lavoro pratico: 40 per cento;
+
+b.
+
+conoscenze professionali: 20 per cento;
+
+c.
+
+cultura generale: 20 per cento;
+
+d.
+
+nota relativa all’insegnamento professionale: 20 per cento.
+
+Art. 19
+
+Ripetizioni
+
+1 La
+
+ripetizione della procedura di qualificazione è disciplinata dall’articolo 33
+OFPr.
+
+2 Qualora si debba ripetere un campo di qualificazione, esso va ripetuto interamente.
+3 Qualora si ripeta l’esame finale senza frequentare nuovamente l’insegnamento
+
+professionale, rimane valida la nota relativa all’insegnamento professionale conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento professionale, per il calcolo della nota relativa all’insegnamento professionale fanno stato
+solo le nuove note.
+9
+
+RS 412.101.241
+
+9
+
+412.101.220.63
+Art. 20
+
+Istruzione professionale
+
+Qualifiche acquisite al di fuori di un ciclo di formazione
+regolamentato (caso particolare)
+
+1 Per i candidati che hanno assolto la formazione al di fuori di un ciclo di formazione
+
+regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza
+viene meno la nota relativa all’insegnamento professionale.
+2 Per il calcolo della nota complessiva valgono le note sottoelencate con la seguente
+
+ponderazione:
+a.
+
+lavoro pratico: 40 per cento;
+
+b.
+
+conoscenze professionali: 40 per cento;
+
+c.
+
+cultura generale: 20 per cento.
+
+Sezione 9:10 Attestazioni e titolo
+Art. 21
+1 Chi ha superato la procedura di qualificazione consegue l’attestato federale di
+
+capacità (AFC).
+2 L’attestato federale di capacità conferisce il diritto di avvalersi del titolo legalmen-
+
+te protetto di «gestrice della cura di tessili AFC»/«gestore della cura di tessili AFC».
+3 Se l’attestato federale di capacità è stato conseguito mediante procedura di qualifi-
+
+cazione con esame finale, nel certificato delle note sono riportate:
+a.
+
+la nota complessiva;
+
+b.
+
+le note di ogni campo di qualificazione dell’esame finale e, fatto salvo
+l’articolo 20 capoverso 1, la nota relativa all’insegnamento professionale.
 
 Sezione 10: Sviluppo della qualità e organizzazione
 Art. 22
@@ -621,21 +814,18 @@ almeno un rappresentante della Confederazione e uno dei Cantoni.
 
 2 Le regioni linguistiche sono adeguatamente rappresentate.
 3 Gli orientamenti devono essere rappresentati.
-4 La Commissione si autocostituisce.
+10
 
-8
-9
+10
 
-8
-
-In vigore il 1° gen. 2020.
-In vigore il 1° gen. 2020.
+Entra in vigore il 1° gen. 2020.
 
 Formazione professionale di base Gestrice della cura di tessili /
 Gestore della cura di tessili con AFC. O della SEFRI
 
 412.101.220.63
 
+4 La Commissione si autocostituisce.
 5 Essa svolge in particolare i seguenti compiti:
 
 a.
@@ -687,7 +877,7 @@ Art. 24
 
 Abrogazione di altri atti normativi e revoca di un’approvazione
 
-1 È abrogata l’ordinanza della SEFRI dell’11 settembre 200710 sulla formazione
+1 È abrogata l’ordinanza della SEFRI dell’11 settembre 200711 sulla formazione
 
 professionale di base Addetta alla cura di tessili/Addetto alla cura di tessili con
 attestato federale di capacità (AFC).
@@ -695,11 +885,11 @@ attestato federale di capacità (AFC).
 
 Addetto alla cura di tessili dell’11 settembre 2007.
 
-10
+11
 
 [RU 2007 7029]
 
-9
+11
 
 412.101.220.63
 Art. 25
@@ -724,4 +914,4 @@ Entrata in vigore
 
 (art. 15–21) entrano in vigore il 1° gennaio 2020.
 
-10
+12
