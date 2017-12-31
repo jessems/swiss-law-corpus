@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Verordnung des BAKOM vom 26. Mai 2016 über Fernmeldeanlagen (VFAV)"
 short: "VFAV"
 lang: "de"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20170601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20170601-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,13 @@ Verordnung des BAKOM
 784.101.21
 
 (VFAV)
-vom 26. Mai 2016 (Stand am 1. Juni 2017)
+vom 26. Mai 2016 (Stand am 1. Januar 2018)
 
 Das Bundesamt für Kommunikation (BAKOM),
 gestützt auf Artikel 31 Absatz 5 des Fernmeldegesetzes vom 30. April 19971 (FMG)
-und auf die Artikel 3, 7 Absatz 3, 8 Absatz 2, 17 Absatz 3, 26 Absatz 5, 27 Absatz 1,
-33 Absätze 1 und 3 und 35 der Verordnung vom 25. November 20152 über
-Fernmeldeanlagen (FAV),
+und auf die Artikel 3, 7 Absatz 3, 8 Absatz 2, 17 Absatz 4, 19 Absatz 6, 26 Absatz 5,
+27 Absatz 1, 33 Absätze 1 und 3 und 35 der Verordnung vom 25. November 20152
+über Fernmeldeanlagen (FAV),3
 verordnet:
 
 Art. 1
@@ -43,7 +43,7 @@ Schnittstellen sind in Anhang 2 aufgeführt.
 2 Die Vorschriften betreffend die Lage der vorgeschriebenen Schnittstellen sind in
 
 Anhang 1 Ziffer 4 der Verordnung des Bundesamtes für Kommunikation vom
-9. Dezember 19973 über Fernmeldedienste und Adressierungselemente aufgeführt.
+9. Dezember 19974 über Fernmeldedienste und Adressierungselemente aufgeführt.
 Art. 3
 
 Pflicht der Konformitätsbewertungsstellen
@@ -65,6 +65,9 @@ SR 784.10
 2
 SR 784.101.2
 3
+Fassung gemäss Ziff. I der V des BAKOM vom 21. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7137).
+4
 SR 784.101.113
 
 1
@@ -93,7 +96,7 @@ von Behörden betrieben zu werden
 erhalten, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit von
 Behörden betrieben zu werden (Art. 27 FAV), muss die Gesuchstellerin oder der
 Gesuchsteller über eine technische Leiterin oder einen technischen Leiter nach
-Artikel 39 Absatz 2 der Verordnung vom 9. März 20074 über Frequenzmanagement
+Artikel 39 Absatz 2 der Verordnung vom 9. März 20075 über Frequenzmanagement
 und Funkkonzessionen (FKV) verfügen.
 2 Artikel 39 Absatz 3 FKV gilt sinngemäss.
 
@@ -117,7 +120,7 @@ nahme am Amateurfunk dürfen nur abgegeben werden an:
 a.
 
 Inhaberinnen und Inhaber einer Amateurfunkkonzession nach Artikel 30
-FKV5 gegen Quittung und Vorweisung dieser Konzession;
+FKV6 gegen Quittung und Vorweisung dieser Konzession;
 
 b.
 
@@ -129,8 +132,8 @@ se und Unterschrift der Person, welcher die Funkanlagen abgegeben wurden, und
 gegebenenfalls die Nummer der vorgewiesenen Konzession enthalten. Die Quittung
 muss nicht unterzeichnet werden, wenn die Funkanlagen per Post zugestellt werden.
 
-4
 5
+6
 
 2
 
@@ -166,7 +169,7 @@ Art. 10
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung des Bundesamts für Kommunikation vom 14. Juni 20026 über
+Die Verordnung des Bundesamts für Kommunikation vom 14. Juni 20027 über
 Fernmeldeanlagen wird aufgehoben.
 Art. 11
 
@@ -174,7 +177,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 13. Juni 2016 in Kraft.
 
-6
+7
 
 [AS 2002 2111, 2005 2219 5139, 2007 1001 7081, 2008 1907 6471, 2009 4229 5839
 6543, 2010 959 3549 5067, 2011 1391 4339 5265, 2012 1921 4337 6565, 2013 2649
@@ -186,7 +189,7 @@ Diese Verordnung tritt am 13. Juni 2016 in Kraft.
 
 Fernmeldeverkehr
 
-Anhang 1
+Anhang 18
 (Art. 1)
 
 Anwendbare zusätzliche grundlegende Anforderungen nach
@@ -210,13 +213,13 @@ Absatz 3 Buchstabe e) der Richtlinie
 1999/5/EG auf Funkanlagen, die der
 Regionalen Vereinbarung über den
 Binnenschifffahrtsfunk unterliegen
-Fassung gemäss Abl. L 269 vom
+Fassung gemäss ABl. L 269 vom
 21.10.2000, S. 50
 
 Seefunkanlagen, die auf nicht
 Art. 7 Abs. 3
 dem Internationalen Übereinkom- Bst. g FAV
-7
+9
 men vom 1. November 1974 zum
 Schutz des menschlichen Lebens
 auf See (SOLAS-Übereinkommen)
@@ -230,7 +233,7 @@ Seefunkanlagen, die auf nicht dem
 SOLAS-Übereinkommen unterliegenden Schiffen eingesetzt werden und
 am weltweiten Seenot- und Sicherheitsfunksystem (GMDSS) teilnehmen
 sollen
-Fassung gemäss Abl. L 296 vom
+Fassung gemäss ABl. L 296 vom
 7.11.2013, S. 22
 
 Lawinenverschüttetensuchgeräte
@@ -245,7 +248,7 @@ Kommission vom 21. Februar 2001
 über die Anwendung von Artikel 3
 Absatz 3 Buchstabe e) der Richtlinie
 1999/5/EG auf Lawinenverschüttetensuchgeräte
-Fassung gemäss Abl. L 55 vom
+Fassung gemäss ABl. L 55 vom
 24.02.2001, S. 65
 
 Funkanlagen des automatischen Art. 7 Abs. 3
@@ -254,20 +257,22 @@ Bst. g FAV
 (AIS), die auf nicht dem
 SOLAS-Übereinkommen unterliegenden Schiffen installiert sind
 
-Entscheidung 2003/213/EG der
-Kommission vom 25. März 2003
-über die Anwendung von Artikel 3
-Absatz 3 Buchstabe e) der Richtlinie
-1999/5/EG des Europäischen Parlaments und des Rates auf Funkanlagen
-des automatischen Schiffsidentifizierungssystems (AIS), die auf nicht dem
-SOLAS-Übereinkommen unterliegenden Schiffen installiert sind
-Fassung gemäss Abl. L 81 vom
-28.03.2003, S. 46
+Entscheidung 2005/53/EG der Kommission vom 25. Januar 2005 über die
+Anwendung von Artikel 3 Absatz 3
+Buchstabe e) der Richtlinie 1999/5/EG
+des Europäischen Parlaments und des
+Rates auf Funkanlagen des automatischen Schiffsidentifizierungssystems
+(AIS)
+Fassung gemäss ABl. L 22 vom
+26.01.2005, S. 14
 
-7
+8
+9
 
 4
 
+Fassung gemäss Ziff. II Abs. 1 der V des BAKOM vom 21. Nov. 2017, in Kraft seit
+1. Jan. 2018 (AS 2017 7137).
 SR 0.747.363.33
 
 784.101.21
@@ -295,7 +300,7 @@ Europäischen Parlaments und des
 Rates zur Sicherstellung des Zugangs
 von Cospas-Sarsat-Ortungsbaken zu
 Notfalldiensten
-Fassung gemäss Abl. L 225 vom
+Fassung gemäss ABl. L 225 vom
 31.8.2005, S. 28
 
 5
@@ -304,11 +309,11 @@ Fassung gemäss Abl. L 225 vom
 
 Fernmeldeverkehr
 
-Anhang 28
+Anhang 210
 (Art. 2 Abs. 1)
 
 Anwendbare technische Vorschriften nach Artikel 3 Absatz 1
-FAV für Schnittstellen9
+FAV für Schnittstellen11
 Nr.
 
 Titel der technischen Anforderung
@@ -318,6 +323,7 @@ RIR0101
 RIR0102
 RIR0103
 RIR0104
+RIR0105
 RIR0201
 RIR0203
 RIR0301
@@ -342,14 +348,13 @@ RIR1002
 RIR1003
 RIR1004
 RIR1005
-RIR1006
-RIR1007
 
 Schnittstellen-Anforderungen: Basisdokument
 Flugfunk
 Flugnavigation
 Überwachungssysteme Luftverkehr
 Alarmsysteme Luftverkehr
+Flugtelemetrie/Flugfernwirken
 Terrestrische Rundfunksender
 Zusatzanlagen für Rundfunksender (SAP/SAB und ENG/OB)
 Punkt-zu-Multipunkt-Richtfunkanlagen
@@ -374,11 +379,10 @@ Eisenbahnanwendungen
 Suchen, verfolgen und erfassen von Daten
 Funkortung
 Induktive Anwendungen
-Drahtlose Anwendungen im Gesundheitswesen
-Modell-Fernsteuerungen
 
-8
-9
+10
+
+11
 
 6
 
@@ -389,8 +393,9 @@ Ausgabe
 6
 5
 2
+1
 11
-16
+17
 8
 22
 14
@@ -410,14 +415,13 @@ Ausgabe
 2
 10
 9
-12
-12
-10
 13
-7
+12
+11
 
-Bereinigt gemäss Ziff. I der V des BAKOM vom 15. Mai 2017, in Kraft seit 1. Juni 2017
-(AS 2017 3201).
+Bereinigt gemäss Ziff. I der V des BAKOM vom 15. Mai 2017 (AS 2017 3201) und
+Ziff. II Abs. 2 der V des BAKOM vom 21. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7137).
 Die anwendbaren Vorschriften für Schnittstellen können beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen werden und sind im Internet unter
 folgender Andresse abrufbar: www.bakom.ch > Das BAKOM > Rechtliche Grundlagen >
 Vollzugspraxis > Geräte und Anlagen > Technische Schnittstellenanforderungen (RIR).
@@ -430,6 +434,8 @@ Nr.
 
 Titel der technischen Anforderung
 
+RIR1006
+RIR1007
 RIR1008
 RIR1009
 RIR1010
@@ -442,6 +448,8 @@ RIR1101
 RIR1102
 RIR1108
 
+Drahtlose Anwendungen im Gesundheitswesen
+Modell-Fernsteuerungen
 Allgemeiner Kurzstreckenfunk
 Drahtlose Mikrofonanlagen
 Breitband-Datenübertragungssysteme
@@ -456,17 +464,19 @@ Funkortung (zivil)
 
 Ausgabe
 
-15
-20
+14
+7
+16
+21
 13
 9
-10
+11
 13
 10
 8
 10
 7
-6
+7
 
 7
 
@@ -490,9 +500,9 @@ Ohne entsprechende Konzession ist das
 Betreiben seit dem 1. Januar 2008 nicht
 mehr erlaubt.
 
-(Die Bandbreite von 25 kHz im UHFFrequenzbereich wurde infolge der Anpassung der RIR 0507 entfernt10)
+(Die Bandbreite von 25 kHz im UHFFrequenzbereich wurde infolge der Anpassung der RIR 0507 entfernt12)
 
-10
+12
 
 8
 
@@ -515,7 +525,7 @@ Zulassungsgesuch
 
 Wer eine Zulassung für eine Funkanlage erhalten will, die dazu bestimmt ist,
 zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden,
-muss diese auf dem entsprechenden Formular11 unter Beilage aller notwendigen Dokumente nach Artikel 14 FAV beim BAKOM beantragen.
+muss diese auf dem entsprechenden Formular13 unter Beilage aller notwendigen Dokumente nach Artikel 14 FAV beim BAKOM beantragen.
 
 1.2
 
@@ -556,11 +566,11 @@ dies dem BAKOM ebenfalls vorgängig gemeldet werden.
 
 3.2
 
-Zulassungsinhaberinnen und -inhaber müssen dem BAKOM alle technischen Änderungen, die sie an der Anlage ausführen möchten, auf dem entsprechenden Formular12 melden. Das BAKOM entscheidet so rasch wie
+Zulassungsinhaberinnen und -inhaber müssen dem BAKOM alle technischen Änderungen, die sie an der Anlage ausführen möchten, auf dem entsprechenden Formular14 melden. Das BAKOM entscheidet so rasch wie
 möglich, ob die geplanten Änderungen eine neue Zulassung erfordern.
 
-11
-12
+13
+14
 
 Das Formular kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach,
 2501 Biel bezogen werden.
@@ -618,7 +628,7 @@ Anhang 5
 Verschiedene technische und administrative Vorschriften
 Nr.
 
-Titel der technischen Anforderung13
+Titel der technischen Anforderung15
 
 TAV 5.1
 (Art. 6)
@@ -641,7 +651,7 @@ TAV 5.3
 TAV 5.4
 (Art. 4 Abs. 2)
 
-13
+15
 
 Ausgabe
 

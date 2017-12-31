@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordinanza dell'UFCOM sugli impianti di telecomunicazione (OOIT)"
 short: "OOIT"
 lang: "it"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20170601-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,14 @@ sugli impianti di telecomunicazione
 784.101.21
 
 (OOIT)
-del 26 maggio 2016 (Stato 1° giugno 2017)
+del 26 maggio 2016 (Stato 1° gennaio 2018)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visto l’articolo 31 capoverso 5 della legge del 30 aprile 19971 sulle
 telecomunicazioni (LTC);
-visti gli articoli 3, 7 capoverso 3, 8 capoverso 2, 17 capoverso 3, 26 capoverso 5,
-27 capoverso 1, 33 capoversi 1 e 3 e 35 dell’ordinanza del 25 novembre 20152
-sugli impianti di telecomunicazione (OIT),
+visti gli articoli 3, 7 capoverso 3, 8 capoverso 2, 17 capoverso 4, 19 capoverso 6,
+26 capoverso 5, 27 capoverso 1, 33 capoversi 1 e 3 e 35 dell’ordinanza
+del 25 novembre 20152 sugli impianti di telecomunicazione (OIT),3
 ordina:
 
 Art. 1
@@ -42,7 +42,7 @@ OIT figurano nell’allegato 2.
 2 Le prescrizioni relative all’ubicazione delle interfacce prescritte figurano nell’alle-
 
 gato 1 n. 4 dell’ordinanza dell’Ufficio federale delle comunicazioni del 9 dicembre
-19973 sui servizi di telecomunicazione e gli elementi d’indirizzo.
+19974 sui servizi di telecomunicazione e gli elementi d’indirizzo.
 Art. 3
 
 Obblighi per gli organismi di valutazione della conformità
@@ -66,6 +66,9 @@ RS 784.10
 2
 RS 784.101.2
 3
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 21 nov. 2017, in vigore dal
+1° gen. 2018 (RU 2017 7137).
+4
 RS 784.101.113
 
 1
@@ -92,7 +95,7 @@ per garantire la sicurezza pubblica
 1 Per ottenere un’autorizzazione di mettere a disposizione sul mercato impianti di
 
 radiocomunicazione destinati a essere impiegati dalle autorità per garantire la sicurezza pubblica (art. 27 OIT), il richiedente deve disporre di un dirigente tecnico ai
-sensi dell’articolo 39 capoverso 2 dell’ordinanza del 9 marzo 20074 sulla gestione
+sensi dell’articolo 39 capoverso 2 dell’ordinanza del 9 marzo 20075 sulla gestione
 delle frequenze e sulle concessioni di radiocomunicazione (OGC).
 2 L’articolo 39 capoverso 3 OGC si applica per analogia.
 
@@ -117,7 +120,7 @@ essere ceduti unicamente:
 
 a.
 
-ai titolari di una concessione per radioamatori ai sensi dell’articolo 30 OGC5
+ai titolari di una concessione per radioamatori ai sensi dell’articolo 30 OGC6
 dietro ricevuta e presentazione della concessione stessa;
 
 b.
@@ -130,8 +133,8 @@ nicazione ceduti, l’indirizzo e la firma della persona a cui sono stati ceduti
 eventualmente, il numero della concessione presentata. La ricevuta non dev’essere
 firmata se la consegna degli impianti avviene per posta.
 
-4
 5
+6
 
 2
 
@@ -166,7 +169,7 @@ Art. 10
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza dell’Ufficio federale delle comunicazioni del 14 giugno 20026 sugli
+L’ordinanza dell’Ufficio federale delle comunicazioni del 14 giugno 20027 sugli
 impianti di telecomunicazione è abrogata.
 Art. 11
 
@@ -174,7 +177,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 13 giugno 2016.
 
-6
+7
 
 [RU 2002 2111, 2005 2219 5139, 2007 1001 7081, 2008 1907 6471, 2009 4229 5839
 6543, 2010 959 3549 5067, 2011 1391 4339 5265, 2012 1921 4337 6565, 2013 2649
@@ -223,7 +226,7 @@ lett. g OIT
 installati su navi marittime non
 sottoposte alla Convenzione
 internazionale del 1° novembre
-19747 per la salvaguardia della vita
+19748 per la salvaguardia della vita
 umana in mare (convenzione
 SOLAS) per partecipare al
 sistema mondiale di soccorso e
@@ -270,7 +273,7 @@ sottostanno alla convenzione SOLAS
 Versione GU L81 del 28.3.2003,
 pag. 46
 
-7
+8
 
 4
 
@@ -303,11 +306,11 @@ pag. 28
 
 Telecomunicazioni
 
-Allegato 28
+Allegato 29
 (art. 2 cpv. 1)
 
 Prescrizioni tecniche applicabili alle interfacce di cui
-all’articolo 3 capoverso 1 OIT9
+all’articolo 3 capoverso 1 OIT10
 Numero
 
 Titolo del documento
@@ -317,6 +320,7 @@ RIR0101
 RIR0102
 RIR0103
 RIR0104
+RIR0105
 RIR0201
 RIR0203
 RIR0301
@@ -342,13 +346,13 @@ RIR1003
 RIR1004
 RIR1005
 RIR1006
-RIR1007
 
 Prescrizioni tecniche d’interfacce: documento di base
 Comunicazione aeronautica
 Navigazione aeronautica
 Sorveglianza aeronautica
 Sistemi d’emergenza aeronautica
+Telemetria/telecomando aeronautica
 Emittenti di radiodiffusione terrestre
 Impianti ausiliari di radiodiffusione (SAP/SAB e ENG/OB)
 Ponti radio punto a multipunto
@@ -374,29 +378,22 @@ Ricerca, seguito ed acquisizione di dati
 Radiodeterminazione
 Applicazioni induttive
 Applicazioni senza filo nel settore sanitario
-Telecomandi di modelli ridotti
 
-8
 9
+10
 
 6
 
 Edizione
-
-Aggiornato dal n. I dell’O dell’UFCOM del 15 mag. 2017, in vigore dal 1° giu. 2017
-(RU 2017 3201).
-Le prescrizioni applicabili alle interfacce sono ottenibili presso l’Ufficio federale delle
-comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure consultabili
-in rete al seguente indirizzo: www.ufcom.ch > L’UFCOM > Basi legali > Prassi
-d’esecuzione > Apparecchi e impianti > Prescrizioni tecniche delle interfacce (RIR).
 
 8
 6
 6
 5
 2
+1
 11
-16
+17
 8
 22
 14
@@ -416,11 +413,17 @@ d’esecuzione > Apparecchi e impianti > Prescrizioni tecniche delle interfacce 
 2
 10
 9
-12
-12
-10
 13
-7
+12
+11
+14
+
+Aggiornato dal n. I dell’O dell’UFCOM del 15 mag. 2017 (RU 2017 3201) e dal n. II cpv.
+2 dell’O dell’UFCOM del 21 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7137).
+Le prescrizioni applicabili alle interfacce sono ottenibili presso l’Ufficio federale delle
+comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure consultabili
+in rete al seguente indirizzo: www.ufcom.ch > L’UFCOM > Basi legali > Prassi
+d’esecuzione > Apparecchi e impianti > Prescrizioni tecniche delle interfacce (RIR).
 
 Impianti di telecomunicazione. O dell’UFCOM
 
@@ -428,6 +431,7 @@ Numero
 
 Titolo del documento
 
+RIR1007
 RIR1008
 RIR1009
 RIR1010
@@ -440,6 +444,7 @@ RIR1101
 RIR1102
 RIR1108
 
+Telecomandi di modelli ridotti
 Applicazioni non specifiche a corta portata
 Microfoni senza filo
 Sistemi di trasmissione dati a banda larga
@@ -456,17 +461,18 @@ Radiolocalizzazione (civile)
 
 Edizione
 
-15
-20
+7
+16
+21
 13
 9
-10
+11
 13
 10
 8
 10
 7
-6
+7
 
 7
 
@@ -491,9 +497,9 @@ dal 1° gennaio 2008.
 
 (Soppressione dell’ampiezza di banda
 di 25 kHz nelle frequenze UHF a
-seguito della modifica della RIR 050710)
+seguito della modifica della RIR 050711)
 
-10
+11
 
 8
 
@@ -515,7 +521,7 @@ Domanda di omologazione
 1.1
 
 Chi vuole ottenere l’omologazione di un impianto di radiocomunicazione
-destinato ad essere impiegato dalle autorità per garantire la sicurezza pubblica deve farne domanda all’UFCOM mediante l’apposito modulo11, corredato della documentazione tecnica di cui all’articolo 14 OIT.
+destinato ad essere impiegato dalle autorità per garantire la sicurezza pubblica deve farne domanda all’UFCOM mediante l’apposito modulo12, corredato della documentazione tecnica di cui all’articolo 14 OIT.
 
 1.2
 
@@ -554,11 +560,11 @@ sua intenzione di modificare il contrassegno (art. 18 cpv. 4 OIT) o di cambiare 
 
 3.2
 
-Deve comunicare all’UFCOM, mediante l’apposito modulo12, tutte le modifiche tecniche che intende apportare all’impianto. L’UFCOM decide quanto
+Deve comunicare all’UFCOM, mediante l’apposito modulo13, tutte le modifiche tecniche che intende apportare all’impianto. L’UFCOM decide quanto
 prima se le modifiche previste necessitano di una nuova omologazione.
 
-11
 12
+13
 
 Questo formulario è ottenibile presso l’Ufficio federale delle comunicazioni, rue de
 l’Avenir 44, casella postale, 2500 Bienne.
@@ -617,7 +623,7 @@ Allegato 5
 Prescrizioni tecniche e amministrative varie
 N.
 
-Titolo del documento13
+Titolo del documento14
 
 PTA 5.1
 (art.6)
@@ -646,7 +652,7 @@ PTA 5.3
 PTA 5.4
 (art. 4 cpv. 2)
 
-13
+14
 
 Edizione
 
