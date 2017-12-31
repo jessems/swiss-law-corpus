@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "818.41.1"
 title: "RÈGLEMENT sur les décès, les sépultures et les pompes funèbres"
 lang: "fr"
-version: "2012-10-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d1aee9c5-c415-4ce8-873b-7e72e1e8a429/html"
+version: "2018-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/818.41.1?id=ec7f3080-0015-4968-8064-e5dbf481d6ed"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20169"
 format: "portal-html"
 ---
@@ -45,7 +45,7 @@ arrête
 
 <sup>1</sup> Dans le présent règlement, on entend par :
 
-- a. la personne responsable : la personne chargée par la législation fédérale[^6] et cantonale[^7] en matière d'état civil de l'annonce des décès auprès de l'état civil et de l'administration communale ;
+- a. la personne responsable : la personne chargée par la législation fédérale[^4] et cantonale[^6] en matière d'état civil de l'annonce des décès auprès de l'état civil et de l'administration communale ;
 - b. le préposé aux sépultures (ci-après : le préposé) : la personne compétente pour délivrer le permis d'inhumer ou d'incinérer, organiser ou veiller au bon déroulement des cérémonies funèbres et exécuter les autres tâches qui lui sont attribuées par le règlement communal ou que l'autorité communale lui confie ;
 - c. la thanatopraxie : l'ensemble des procédés médicaux à caractère invasif, visant à restaurer l'aspect de la personne décédée ou à retarder la décomposition du corps en remplaçant le sang par des produits chimiques de conservation ;
 - d. les soins mortuaires : la toilette prodiguée à la personne décédée et les autres soins à caractère non invasif, destinés à lui assurer une présentation conforme aux attentes des proches ;
@@ -68,7 +68,7 @@ arrête
 
 <sup>4</sup> Le médecin établit un certificat sur un formulaire officiel, en trois exemplaires, destinés respectivement au préposé, à l'office de l'état civil et à ses propres archives ; il le conservera durant 10 ans.
 
-<sup>5</sup> Les articles 5 et 6 du présent règlement, ainsi que la législation fédérale en matière de transplantation d'organes, de tissus et de cellules sont réservés.
+<sup>5</sup> Les articles 5 et 6 du présent règlement, ainsi que la législation fédérale en matière de transplantation d'organes, de tissus et de cellules[^1] sont réservés.
 
 ###### Art. 4 Frais de constat
 
@@ -78,7 +78,7 @@ arrête
 
 <sup>3</sup> Dans les autres cas, notamment lorsque des soins auront été prodigués immédiatement avant le décès, seule l'indemnité relative au constat est à la charge de la commune.
 
-<sup>4</sup> Le tarif applicable est celui prévu par le règlement du 9 août 2006 fixant les indemnités pour les prestations et expertises médico-légales requises par les autorités judiciaires et administratives (Ri-EML)[^8] .
+<sup>4</sup> Le tarif applicable est celui prévu par le règlement du 9 août 2006 fixant les indemnités pour les prestations et expertises médico-légales requises par les autorités judiciaires et administratives (Ri-EML)[^7] .
 
 <sup>5</sup> Le remboursement de cette indemnité peut être réclamé par la commune du lieu du décès selon la procédure prévue à l'article 49.
 
@@ -112,29 +112,29 @@ arrête
 
 <sup>2</sup> L'autorité communale informe immédiatement le juge de paix.
 
-###### Art. 8 Annonce à l'état civil[^9]
+###### Art. 8 Annonce à l'état civil[^8]
 
-<sup>1</sup> Dans les deux jours au plus tard qui suivent le décès ou la découverte du corps, et pour autant que l'identité de la personne décédée soit connue, la personne responsable ou son représentant procède à la déclaration du décès à l'office de l'état civil de l'arrondissement du lieu du décès ou de la découverte du corps, en lui remettant un exemplaire du certificat médical, accompagné des pièces justificatives pour constater l'état civil exact de la personne décédée.
+<sup>1</sup> Dans les deux jours au plus tard qui suivent le décès ou la découverte du corps, et pour autant que l'identité du défunt soit connue, la personne responsable ou son représentant annonce le décès ou la découverte du corps à l'office de l'état civil du canton de Vaud, en lui remettant un exemplaire du constat de décès établi par le médecin qui l'a constaté. L'annonce du décès ou de la découverte du corps d'une personne inconnue doit se faire dans un délai de dix jours (art. 35 al. 1 de l'Ordonnance fédérale sur l'état civil du 28 avril 2004 ; OEC)[^4].
 
-<sup>2</sup> Si le conjoint, le partenaire, un proche parent ou une personne vivant sous le même toit que la personne décédée a annoncé le décès à l'autorité communale, celle-ci peut transmettre directement à l'office de l'état civil compétent l'annonce signée par son auteur.
+<sup>2</sup> Si le décès ou la découverte du corps a été annoncé à l'autorité communale par une institution (hôpital, établissement médico-social, direction d'un établissement), par le conjoint ou le partenaire survivant, les proches parents ou les personnes vivant sous le même toit, ainsi que par toute personne qui a assisté au décès ou qui a découvert le corps et par toute autorité qui en a connaissance, l'autorité communale peut transmettre directement à l'office de l'état civil du canton de Vaud l'annonce signée par son auteur, accompagnée d'un constat médical (art. 34a et 35 al. 4 et 5 OEC).
 
-<sup>3</sup> Les dispositions de la législation fédérale[^6] et cantonale[^10] sur l'état civil sont applicables pour le surplus.
+<sup>3</sup> Les dispositions de la législation fédérale[^4] et cantonale[^6] sur l'état civil sont applicables pour le surplus.
 
-###### Art. 9 Autorisation de transport et de sépulture[^11]
+###### Art. 9 Autorisation de transport et de sépulture[^9]
 
-<sup>1</sup> En règle générale, l'office de l'état civil atteste que le décès lui a été déclaré pour permettre à l'autorité communale d'autoriser le transport (chapitre IV) et la sépulture (chapitre V) de la personne décédée.
+<sup>1</sup> En règle générale, l'autorité communale autorise le transport (chapitre IV) et la sépulture (chapitre V) de la personne décédée sur présentation de l'attestation d'annonce du décès délivrée par l'office de l'état civil du canton de Vaud.
 
 <sup>2</sup> Le transport du corps peut toutefois s'effectuer dès la délivrance du certificat médical prévu à l'article 3 si les circonstances l'exigent, notamment afin de garantir le respect de la dignité de la personne décédée.
 
 <sup>3</sup> Dans des cas exceptionnels, l'autorité communale peut autoriser le transport et la sépulture de la personne décédée avant la délivrance de l'attestation par l'état civil. Elle annonce alors sans délai le décès à l'office de l'état civil compétent.
 
-<sup>4</sup> En cas d'urgence sanitaire attestée par le médecin cantonal, le transport et la sépulture peuvent avoir lieu avant l'annonce à l'état civil et sans l'autorisation de l'autorité communale. L'enregistrement du décès ne peut alors être effectué qu'avec l'autorisation du médecin cantonal.
+<sup>4</sup> En cas d'urgence sanitaire attestée par le médecin cantonal, le transport et la sépulture peuvent avoir lieu avant l'annonce à l'office de l'état civil du canton de Vaud et sans l'autorisation de l'autorité communale. L'enregistrement du décès ne peut alors être effectué qu'avec l'autorisation de l'autorité cantonale de surveillance de l'état civil (art. 36 al. 3 OEC[^4]).
 
 <sup>5</sup> Les cas visés par l'article 5, ainsi que la procédure relative aux corps non identifiés, sont réservés.
 
 ## Section III Exceptions
 
-###### Art. 10 Enfants mort-nés[^12]
+###### Art. 10 Enfants mort-nés[^10]
 
 <sup>1</sup> Un enfant est désigné en tant que mort-né s'il ne manifeste aucun signe de vie à la naissance et si son poids est d'au moins 500 grammes ou si la gestation a duré au moins 22 semaines entières.
 
@@ -142,7 +142,7 @@ arrête
 
 <sup>3</sup> Les cadavres de fœtus, qui ne remplissent pas les critères énoncés à l'alinéa 1 ci-dessus, peuvent être inhumés ou incinérés sans que les formalités mentionnées aux articles 3 et 7 à 9 soient remplies.
 
-<sup>4</sup> Si les parents en font la demande dans les deux jours qui suivent le décès, la naissance d'un foetus au sens de l'alinéa 3 peut être enregistrée à l'état civil et les démarches prévues aux articles 7 à 9 effectuées.
+<sup>4</sup> …
 
 ###### Art. 11 Fragments de corps
 
@@ -219,7 +219,7 @@ arrête
 - a. le directeur du CURML ou ses suppléants ;
 - b. le directeur de l'Institut universitaire de pathologie de Lausanne ou ses suppléants.
 
-<sup>2</sup> Le département en charge de la santé (ci-après : le département) peut, en cas de nécessité, désigner d'autres médecins.
+<sup>2</sup> Le département en charge de la santé (ci-après : le département)[^11] peut, en cas de nécessité, désigner d'autres médecins.
 
 <sup>3</sup> Sont réservées les dispositions particulières applicables aux autopsies médico-légales (art. 14, al. 7).
 
@@ -237,7 +237,7 @@ arrête
 
 ###### Art. 20 Prélèvements sur des personnes décédées
 
-<sup>1</sup> Les prélèvements sur des personnes décédées sont régis par la législation fédérale en matière de transplantation d'organes, de tissus et de cellules .
+<sup>1</sup> Les prélèvements sur des personnes décédées sont régis par la législation fédérale en matière de transplantation d'organes, de tissus et de cellules[^1] .
 
 <sup>2</sup> La législation pénale demeure réservée.
 
@@ -253,7 +253,7 @@ arrête
 
 <sup>1</sup> L'utilisation de corps ou de parties de corps de personnes décédées n'est autorisée que pour l'enseignement à la Faculté de biologie et de médecine de l'Université de Lausanne, dans les locaux aménagés à cet effet, et conformément aux exigences de l'éthique biomédicale et de la législation applicable en la matière.
 
-<sup>2</sup> Les dispositions nécessaires concernant cette utilisation sont prises conjointement par les départements en charge de la santé et de la formation .
+<sup>2</sup> Les dispositions nécessaires concernant cette utilisation sont prises conjointement par les départements en charge de la santé et de la formation[^11] .
 
 ## Section III Thanatopraxie
 
@@ -305,13 +305,13 @@ arrête
 
 ###### Art. 28 Véhicules
 
-<sup>1</sup> Les véhicules servant au transport de personnes décédées sur le territoire du canton doivent être spécialement aménagés à cet effet, selon les prescriptions du service cantonal en charge des automobiles .
+<sup>1</sup> Les véhicules servant au transport de personnes décédées sur le territoire du canton doivent être spécialement aménagés à cet effet, selon les prescriptions du service cantonal en charge des automobiles[^11] .
 
 <sup>2</sup> Des exceptions peuvent être admises par l'autorité communale uniquement pour le transport d'enfants décédés avant l'âge d'une année. Le médecin cantonal peut autoriser à titre exceptionnel d'autres dérogations.
 
 <sup>3</sup> Il est interdit d'affecter, même temporairement, ces véhicules à une autre destination.
 
-<sup>4</sup> La législation en matière de circulation routière[^13] est applicable pour le surplus.
+<sup>4</sup> La législation en matière de circulation routière[^12] est applicable pour le surplus.
 
 ###### Art. 29 Frais
 
@@ -352,7 +352,7 @@ arrête
 
 <sup>4</sup> Le préfet ne peut délivrer le laissez-passer que sur le vu d'un certificat médical attestant qu'aucun motif d'ordre sanitaire ne s'oppose au transfert, ainsi que sur le vu du certificat d'inscription du décès à l'état civil.
 
-<sup>5</sup> Il doit en outre prendre l'avis de l'autorité douanière pour le passage de la frontière. Pour le surplus, les dispositions de l'ordonnance fédérale sur le transport de cadavres sont réservées.
+<sup>5</sup> Il doit en outre prendre l'avis de l'autorité douanière pour le passage de la frontière. Pour le surplus, les dispositions de l'ordonnance fédérale sur le transport de cadavres[^3] sont réservées.
 
 <sup>6</sup> Lorsque le corps d'une personne décédée dans un autre canton a été transféré sur territoire vaudois en vue de son transport à l'étranger, le préfet du lieu de dépôt est habilité à délivrer le laissez-passer si celui-ci ne l'a pas été par l'autorité compétente du lieu du décès.
 
@@ -360,7 +360,7 @@ arrête
 
 ###### Art. 34 Transport d'un cadavre exhumé
 
-<sup>1</sup> En cas de transport d'un cadavre exhumé, le médecin qui a assisté à l'exhumation en vertu de l'article 55 veille à l'observation des dispositions de l'ordonnance fédérale sur le transport de cadavres .
+<sup>1</sup> En cas de transport d'un cadavre exhumé, le médecin qui a assisté à l'exhumation en vertu de l'article 55 veille à l'observation des dispositions de l'ordonnance fédérale sur le transport de cadavres[^3] .
 
 ###### Art. 35 En provenance d'un autre canton
 
@@ -368,7 +368,7 @@ arrête
 
 ###### Art. 36 En provenance de l'étranger
 
-<sup>1</sup> L'autorisation d'introduire dans le canton une personne décédée provenant de l'étranger est donnée conformément aux dispositions de l'ordonnance fédérale sur le transport de cadavres .
+<sup>1</sup> L'autorisation d'introduire dans le canton une personne décédée provenant de l'étranger est donnée conformément aux dispositions de l'ordonnance fédérale sur le transport de cadavres[^3] .
 
 ## Section III Contagion
 
@@ -378,7 +378,7 @@ arrête
 
 ###### Art. 38 Transport
 
-<sup>1</sup> Le transport d'une personne décédée présentant un danger de contagion est soumis aux dispositions de l'ordonnance fédérale sur le transport de cadavres .
+<sup>1</sup> Le transport d'une personne décédée présentant un danger de contagion est soumis aux dispositions de l'ordonnance fédérale sur le transport de cadavres[^3] .
 
 ###### Art. 39 Mesures et isolement
 
@@ -388,7 +388,7 @@ arrête
 
 ###### Art. 40 Mise en bière
 
-<sup>1</sup> La mise en bière est faite conformément aux prescriptions de l'ordonnance fédérale sur le transport de cadavres .
+<sup>1</sup> La mise en bière est faite conformément aux prescriptions de l'ordonnance fédérale sur le transport de cadavres[^3] .
 
 # Chapitre V Sépultures
 
@@ -480,7 +480,7 @@ arrête
 
 <sup>4</sup> Si la personne décédée était domiciliée dans un autre canton et que la législation de ce dernier le permet, le département en réclame le remboursement aux héritiers ou à l'autorité compétente du canton du dernier domicile fiscal de la personne décédée.
 
-<sup>5</sup> Les décisions du département ont force exécutoire au sens de l'article 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^14] .
+<sup>5</sup> Les décisions du département ont force exécutoire au sens de l'article 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^13] .
 
 ###### Art. 50 Frais d'obsèques
 
@@ -490,21 +490,21 @@ arrête
 
 <sup>3</sup> Le département en réclame le remboursement à l'autorité compétente du canton du dernier domicile fiscal de la personne décédée lorsque la législation de ce dernier le permet.
 
-<sup>4</sup> Les décisions du département ont force exécutoire au sens de l'article 80 LP[^14] .
+<sup>4</sup> Les décisions du département ont force exécutoire au sens de l'article 80 LP[^13] .
 
 ###### Art. 51 Monopole
 
 <sup>1</sup> Les communes peuvent se réserver le monopole des convois funèbres, des inhumations au cimetière communal et des incinérations.
 
-<sup>2</sup> Elles peuvent également concéder tout ou partie de la gestion de ce service public à une ou plusieurs entreprises privées, selon les dispositions fédérales[^15] et cantonales[^16] relatives aux marchés publics.
+<sup>2</sup> Elles peuvent également concéder tout ou partie de la gestion de ce service public à une ou plusieurs entreprises privées, selon les dispositions fédérales[^14] et cantonales[^15] relatives aux marchés publics.
 
-<sup>3</sup> L'exploitation des services publics concernant les convois funèbres et les sépultures peut faire l'objet de conventions intercommunales au sens de la loi du 28 février 1956 sur les communes[^17] .
+<sup>3</sup> L'exploitation des services publics concernant les convois funèbres et les sépultures peut faire l'objet de conventions intercommunales au sens de la loi du 28 février 1956 sur les communes[^16] .
 
 ## Section IV Incinérations
 
 ###### Art. 52 Installations
 
-<sup>1</sup> Aucune installation de crémation ne peut être construite ni mise en service sans l'autorisation du département en charge de la sécurité et de l'environnement.
+<sup>1</sup> Aucune installation de crémation ne peut être construite ni mise en service sans l'autorisation du département en charge de la sécurité et de l'environnement[^11].
 
 <sup>2</sup> Les incinérations ne peuvent avoir lieu que dans les installations officiellement autorisées.
 
@@ -538,7 +538,7 @@ arrête
 
 <sup>2</sup> La présence d'un médecin n'est pas obligatoire lorsque l'inhumation remonte à plus de vingt-cinq ans ou s'il s'agit d'une urne cinéraire.
 
-<sup>3</sup> Les frais d'exhumation et de transport, ainsi que l'indemnité due au médecin fixée par le Ri-EML[^8] , sont à la charge de la personne ou de l'autorité qui a requis cette opération.
+<sup>3</sup> Les frais d'exhumation et de transport, ainsi que l'indemnité due au médecin fixée par le Ri-EML[^7] , sont à la charge de la personne ou de l'autorité qui a requis cette opération.
 
 <sup>4</sup> Les dispositions pénales s'appliquent aux frais des exhumations motivées par une enquête judiciaire.
 
@@ -562,11 +562,11 @@ arrête
 
 ###### Art. 57 Création et modification
 
-<sup>1</sup> Toute commune qui décide de créer, d'agrandir ou de modifier un cimetière doit se conformer à la procédure de mise à l'enquête prévue par la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions[^18] .
+<sup>1</sup> Toute commune qui décide de créer, d'agrandir ou de modifier un cimetière doit se conformer à la procédure de mise à l'enquête prévue par la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions[^17] .
 
 ###### Art. 58 Cimetière intercommunal
 
-<sup>1</sup> Le département peut autoriser des communes voisines à avoir un cimetière commun, lequel est administré par les communes intéressées dans le cadre d'une forme de collaboration intercommunale conforme aux dispositions de la loi du 28 février 1956 sur les communes[^19] .
+<sup>1</sup> Le département peut autoriser des communes voisines à avoir un cimetière commun, lequel est administré par les communes intéressées dans le cadre d'une forme de collaboration intercommunale conforme aux dispositions de la loi du 28 février 1956 sur les communes[^16] .
 
 ## Section II Dispositions générales
 
@@ -797,13 +797,13 @@ arrête
 
 ###### Art. 82 Sanctions ou retrait d'autorisation
 
-<sup>1</sup> La procédure prévue au titre VI du règlement du 26 janvier 2011 sur l'exercice des professions de la santé[^20] s'applique par analogie.
+<sup>1</sup> La procédure prévue au titre VI du règlement du 26 janvier 2011 sur l'exercice des professions de la santé[^18] s'applique par analogie.
 
 ###### Art. 83 Voies de droit
 
 <sup>1</sup> Sous réserve de dispositions spéciales, les décisions prises en application du présent règlement sont susceptibles d'un recours devant la Cour de droit administratif et public du Tribunal cantonal.
 
-<sup>2</sup> La loi du 28 octobre 2008 sur la procédure administrative[^21] est applicable.
+<sup>2</sup> La loi du 28 octobre 2008 sur la procédure administrative[^19] est applicable.
 
 ###### Art. 84 Abrogation
 
@@ -818,23 +818,23 @@ arrête
 [^3]: Ordonnance du 17.06.1974 sur le transport et la sépulture de cadavres présentant un danger de contagion ainsi que le transport de cadavres en provenance ou à destination de l’étranger (RS 818.61)
 [^4]: Ordonnance du 28.04.2004 sur l’état civil (RS 211.112.2)
 [^5]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-[^6]: RS section 211.112
-[^7]: Règlement du 10.01.2007 d'application de la loi du 25.11.1987 sur l'état civil (BLV 211.11.1)
-[^8]: Règlement du 09.08.2006 fixant les indemnités pour les prestations et expertises médico-légales requises par les autorités judiciaires et administratives (BLV 312.25.1)
-[^9]: Historique: Modif. 1 du 27.09.2017 (Modification Al. 1,2; entrée en vigueur au 01.01.2018)
-[^10]: RSV section 211.100
-[^11]: Historique: Modif. 1 du 27.09.2017 (Modification Al. 1,4; entrée en vigueur au 01.01.2018)
-[^12]: Historique: Modif. 1 du 27.09.2017 (Abrogation Al. 4; entrée en vigueur au 01.01.2018)
-[^13]: RSV section 741
-[^14]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^15]: Loi fédérale du 16.12.1994 sur les marchés publics (RS 172.056.1)
-[^16]: Loi du 24.06.1996 sur les marchés publics (BLV 726.01)
-[^17]: Loi du 28.02.1958 sur les communes (BLV 175.11)
-[^18]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
-[^19]: Loi du 28.02.1956 sur les communes (BLV 175.11)
-[^20]: Règlement du 26.01.2011 sur l'exercice des professions de la santé ( BLV 811.01.1)
-[^21]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^22]: Voir l'organigramme de l'Etat de Vaud
-[^23]: Loi du 25.11.1987 sur l'état civil (BLV 211.11)
-[^24]: Loi du 25.11.1974 sur la circulation routière (BLV 741.01)
-[^25]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^6]: Loi du 25.11.1987 sur l'état civil (BLV 211.11)
+[^7]: Règlement du 09.08.2006 fixant les indemnités pour les prestations et expertises médico-légales requises par les autorités judiciaires et administratives (BLV 312.25.1)
+[^8]: Historique: Modif. 1 du 27.09.2017 (Modification Al. 1,2; entrée en vigueur au 01.01.2018)
+[^9]: Historique: Modif. 1 du 27.09.2017 (Modification Al. 1,4; entrée en vigueur au 01.01.2018)
+[^10]: Historique: Modif. 1 du 27.09.2017 (Abrogation Al. 4; entrée en vigueur au 01.01.2018)
+[^11]: Voir l'organigramme de l'Etat de Vaud
+[^12]: Loi du 25.11.1974 sur la circulation routière (BLV 741.01)
+[^13]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^14]: Loi fédérale du 16.12.1994 sur les marchés publics (RS 172.056.1)
+[^15]: Loi du 24.06.1996 sur les marchés publics (BLV 726.01)
+[^16]: Loi du 28.02.1956 sur les communes (BLV 175.11)
+[^17]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[^18]: Règlement du 26.01.2011 sur l'exercice des professions de la santé ( BLV 811.01.1)
+[^19]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^20]: Loi du 28.02.1958 sur les communes (BLV 175.11)
+[^21]: RSV section 741
+[^22]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^23]: RSV section 211.100
+[^24]: RS section 211.112
+[^25]: Règlement du 10.01.2007 d'application de la loi du 25.11.1987 sur l'état civil (BLV 211.11.1)
