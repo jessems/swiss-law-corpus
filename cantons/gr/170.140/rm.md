@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "rm"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/50175/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/50179/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.140
 
 Urden da gestiun dal cussegl grond (UGCG)
-dals 08-12-2005 (versiun dals 01-11-2016)
+dals 08-12-2005 (versiun dals 01-01-2018)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 32 al. 1 da la constituziun chantunala 2) e sin l'art. 69 da la lescha
@@ -719,7 +719,11 @@ Art. 37
 Schurnada
 1
 Las commembras ed ils commembers dal cussegl grond han il dretg d'ina
-schurnada da 300 francs per mintga di da lur preschientscha tar sesidas.
+schurnada da 300 francs per mintga di da lur preschientscha a sesidas. La schurnada
+indemnisescha la preschientscha a sesidas sco er la lavur ch'ina commembra u in
+commember dal cussegl grond impunda ordaifer la sessiun ed ordaifer las sesidas
+per la preparaziun e per l'elavuraziun posteriura al domicil, al lieu da sia occupaziun
+professiunala principala u en in auter lieu. *
 2
 La presidenta u il president dal cussegl grond survegn ultra da quai in supplement
 presidial e da represchentaziun unic da 12 000 francs, la vicepresidenta u il
@@ -754,17 +758,17 @@ sessiun a sesidas cun dretg da schurnada da vart dal chantun, ma che na tutgan b
 tar il champ d'activitads dal cussegl grond, vegn pajada la schurnada mo ina giada,
 en cas da schurnadas differentas per la tariffa pli auta. Questa regulaziun vala er per
 l'indemnisaziun da viadi.
+
+13
+
+170.140
 Art. 40
 Indemnisaziun dals custs da viadi e dal temp da viadi
 1
 Per ils viadis a las sesidas dal cussegl grond survegn mintga commembra e
 commember dal cussegl grond ina indemnisaziun dals custs da viadi da 70 raps per
 kilometer da via per la distanza davent dal domicil al lieu da la sesida ed enavos. *
-13
-
-170.140
 2
-
 Ultra da l'indemnisaziun dals custs da viadi tenor l'alinea 1 survegnan las
 commembras ed ils commembers dal cussegl grond ina indemnisaziun dal temp da
 viadi en la medema autezza. *
@@ -805,6 +809,10 @@ Art. 41a *
 Per lur preschientscha a las sesidas che han lieu ordaifer las sessiuns survegnan las
 commembras ed ils commembers da la cumissiun da redacziun dal cussegl grond ina
 schurnada da 600 francs.
+
+14
+
+170.140
 Art. 42
 3. cumissiun da gestiun *
 1
@@ -812,12 +820,7 @@ Las commembras ed ils commembers da la cumissiun da gestiun ch'èn preschents
 ad almain dus terzs da las sesidas d'in onn d'uffizi han ultra da quai il dretg d'in
 fixum da 4000 francs per onn d'uffizi. La presidenta u il president survegn ultra da
 quai 1000 francs per onn d'uffizi sco supplement presidial.
-
-14
-
-170.140
 2
-
 Areguard l'indemnisaziun da spesas e da viadi tar sesidas è applitgabla la
 reglamentaziun che vala per autras cumissiuns. Exceptadas da quai èn visitas
 ocularas ed inspecziuns, per las qualas vegnan indemnisadas las spesas effectivas.
@@ -857,18 +860,17 @@ il suentermezdi da las 14.00 fin las 18.00.
 4
 Tut tenor la glista da las fatschentas pon vegnir prolungadas las sesidas dal
 suentermezdi e fatgas sesidas da la saira.
+
+15
+
+170.140
 Art. 45
 Obligaziun da preschientscha
 1
 La preschientscha da las commembras e dals commembers dal cussegl grond vegn
 registrada al cumenzament da mintga sesida cun inscriver en la glista da
 preschientscha. Quella vegn serrada in'ura suenter il cumenzament da la sesida.
-
-15
-
-170.140
 2
-
 Commembras e commembers dal cussegl grond che n'èn betg preschents fin alura,
 perdan lur indemnisaziun da sesida, nun ch'els hajan annunzià ordavant lur absenza
 tar la presidenta u tar il president dal cussegl grond cun inditgar ils motivs.
@@ -1510,6 +1512,7 @@ Conclus
 19-10-2016
 19-10-2016
 19-10-2016
+04-12-2018
 
 Entrada en vigur
 01-08-2006
@@ -1553,6 +1556,7 @@ Entrada en vigur
 01-11-2016
 01-11-2016
 01-11-2016
+01-01-2018
 
 Element
 relasch
@@ -1596,6 +1600,7 @@ Art. 16 al. 1
 Art. 40 al. 1
 Art. 40 al. 2
 Art. 40 al. 3
+Art. 37 al. 1
 
 Modificaziun
 emprima versiun
@@ -1639,6 +1644,7 @@ midada
 midada
 midada
 midada
+midada
 
 Publicaziun en la CUL
 2007, 1043
@@ -1649,6 +1655,7 @@ Publicaziun en la CUL
 2016-024
 2016-024
 2016-024
+2018-018
 
 27
 
@@ -1672,6 +1679,7 @@ Art. 32 al. 1, b)
 Art. 32 al. 2
 Art. 32 al. 3
 Art. 36 al. 1
+Art. 37 al. 1
 Art. 38 al. 3
 Art. 40 al. 1
 Art. 40 al. 2
@@ -1717,6 +1725,7 @@ Conclus
 29-05-2007
 29-05-2007
 18-04-2012
+04-12-2018
 18-04-2012
 19-10-2016
 19-10-2016
@@ -1760,6 +1769,7 @@ Entrada en vigur
 01-01-2008
 01-01-2008
 01-08-2012
+01-01-2018
 01-08-2012
 01-11-2016
 01-11-2016
@@ -1803,6 +1813,7 @@ midada
 midada
 integraziun
 midada
+midada
 aboliziun
 midada
 midada
@@ -1834,6 +1845,7 @@ Publicaziun en la CUL
 2007, 1043
 2016-020
 2010, 4820
+2018-018
 2016-024
 2016-024
 2016-024
