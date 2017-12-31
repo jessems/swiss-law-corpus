@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "725.1"
 title: "Strassengesetz"
 lang: "fr"
-version: "2014-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/725.1/versions/2274/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/725.1/versions/2280/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18764"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur les routes
 
 (LR)
 
-du 03.09.1965 (état 01.01.2014)
+du 03.09.1965 (état 01.01.2018)
 
 Le Grand Conseil du canton du Valais
 
@@ -1525,11 +1525,13 @@ ordonne:
 
 ###### Art. 207 Utilisation de la zone d'interdiction de bâtir a) Principe
 
-<sup>1</sup> Lorsque la limite de la voie publique coïncide avec l'alignement, aucune partie de bâtiment ne peut être construite à l'intérieur du gabarit d'espace libre à moins de 4.50 mètres au-dessus de la chaussée et de 2.50 mètres au-dessus du trottoir. \*
+<sup>1</sup> Lorsque la façade d'un bâtiment coïncide avec l'alignement, aucune partie de bâtiment ne peut être construite à l'intérieur du gabarit d'espace libre à moins qu'elle soit réalisée à plus de 2.50 mètres au-dessus du sol et qu'elle n'empiète pas sur le domaine public routier. \*
 
 <sup>2</sup> Dans le cadre des hauteurs mentionnées au premier alinéa, aucune porte, aucun portail ou volet ne doit pouvoir s'ouvrir dans le gabarit d'espace libre de la voie publique. \*
 
 <sup>3</sup> En sous-sol, la zone d'interdiction de bâtir ne peut être utilisée que pour la pose de conduites et de câbles.
+
+<sup>4</sup> Des saillies à l'alignement sont admises conformément aux prescriptions de la loi sur les constructions pour autant que la longueur de chaque élément ne dépasse pas 3 mètres et sous réserve du respect des autres prescriptions de la législation sur les routes. \*
 
 ###### Art. 208 b) Exceptions
 
@@ -2192,6 +2194,8 @@ RCV RO/AGS 1965, f 219, 233 | d 216, 231
 | 15.09.2011 | 01.01.2012 | Art. 89 al. 1 | modifié | BO/Abl. 38/2011, 52/2011 |
 | 15.09.2011 | 01.01.2012 | Art. 89 al. 2 | modifié | BO/Abl. 38/2011, 52/2011 |
 | 15.09.2011 | 01.01.2012 | Art. 112 al. 1 | modifié | BO/Abl. 38/2011, 52/2011 |
+| 15.12.2016 | 01.01.2018 | Art. 207 al. 1 | modifié | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 207 al. 4 | introduit | BO/Abl. 1/2017, 31/2017 |
 
 # Tableau des modifications par disposition
 
@@ -2505,7 +2509,9 @@ RCV RO/AGS 1965, f 219, 233 | d 216, 231
 | Art. 205 al. 2 | 02.10.1991 | 01.01.1993 | modifié | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 206 al. 1 | 02.10.1991 | 01.01.1993 | modifié | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 207 al. 1 | 02.10.1991 | 01.01.1993 | modifié | RO/AGS 1992 f 41, 306 \| d 43, 320 |
+| Art. 207 al. 1 | 15.12.2016 | 01.01.2018 | modifié | BO/Abl. 1/2017, 31/2017 |
 | Art. 207 al. 2 | 02.10.1991 | 01.01.1993 | modifié | RO/AGS 1992 f 41, 306 \| d 43, 320 |
+| Art. 207 al. 4 | 15.12.2016 | 01.01.2018 | introduit | BO/Abl. 1/2017, 31/2017 |
 | Art. 208 al. 2 | 02.10.1991 | 01.01.1993 | modifié | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 209 al. 1 | 02.10.1991 | 01.01.1993 | modifié | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 210 al. 1 | 02.10.1991 | 01.01.1993 | modifié | RO/AGS 1992 f 41, 306 \| d 43, 320 |

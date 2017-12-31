@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "725.1"
 title: "Strassengesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/725.1/versions/2274/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/725.1/versions/2280/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18764"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Strassengesetz
 
 (StrG)
 
-vom 03.09.1965 (Stand 01.01.2014)
+vom 03.09.1965 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -1525,11 +1525,13 @@ beschliesst:
 
 ###### Art. 207 Benützung der Bauverbotszonen a) Grundregel
 
-<sup>1</sup> Wo Strassengrenze und Baulinie zusammenfallen, dürfen keine Gebäudeteile in einer Höhe von weniger als 4.50 Metern über der Fahrbahn oder 2.50 Metern über dem Gehweg in das Lichtraumprofil der Fahrbahn oder des Gehweges hineinragen. \*
+<sup>1</sup> Wo die Fassade eines Gebäudes und Baulinien zusammenfallen, dürfen keine Gebäudeteile in einer Höhe von weniger als 2.50 Meternm über dem Boden in das Lichtraumprofil hineinragen und sie dürfen sich nicht über dem öffentlichen Grund befinden. \*
 
 <sup>2</sup> Innerhalb der in Absatz 1 genannten Höhen dürfen Türen und Tore sowie Fensterläden nicht in das Lichtraumprofil öffentlicher Strassen aufgehen. \*
 
 <sup>3</sup> In der Bauverbotszone darf der Untergrund nur für das Verlegen von Leitungen und Kabeln benutzt werden.
+
+<sup>4</sup> Vorspringende Gebäudeteile an Baulinien werden als baugesetzkonform anerkannt, wenn die Länge jedes einzelnen Elements nicht mehr als 3 Meter beträgt und die übrigen Vorschriften des Strassengesetzes eingehalten werden. \*
 
 ###### Art. 208 b) Ausnahmen
 
@@ -2192,6 +2194,8 @@ CSW RO/AGS 1965, f 219, 233 | d 216, 231
 | 15.09.2011 | 01.01.2012 | Art. 89 Abs. 1 | geändert | BO/Abl. 38/2011, 52/2011 |
 | 15.09.2011 | 01.01.2012 | Art. 89 Abs. 2 | geändert | BO/Abl. 38/2011, 52/2011 |
 | 15.09.2011 | 01.01.2012 | Art. 112 Abs. 1 | geändert | BO/Abl. 38/2011, 52/2011 |
+| 15.12.2016 | 01.01.2018 | Art. 207 Abs. 1 | geändert | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2018 | Art. 207 Abs. 4 | eingefügt | BO/Abl. 1/2017, 31/2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -2505,7 +2509,9 @@ CSW RO/AGS 1965, f 219, 233 | d 216, 231
 | Art. 205 Abs. 2 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 206 Abs. 1 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 207 Abs. 1 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
+| Art. 207 Abs. 1 | 15.12.2016 | 01.01.2018 | geändert | BO/Abl. 1/2017, 31/2017 |
 | Art. 207 Abs. 2 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
+| Art. 207 Abs. 4 | 15.12.2016 | 01.01.2018 | eingefügt | BO/Abl. 1/2017, 31/2017 |
 | Art. 208 Abs. 2 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 209 Abs. 1 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
 | Art. 210 Abs. 1 | 02.10.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 41, 306 \| d 43, 320 |
