@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII E/21/4"
 title: "Verordnung über die wirtschaftliche Hilfe und den Zugang zum Arbeitsmarkt im Asyl- und Flüchtlingsbereich"
 lang: "de"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/34120/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/34122/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6915"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über die wirtschaftliche Hilfe und den
 Zugang zum Arbeitsmarkt im Asyl- und
 Flüchtlingsbereich
 (Asyl- und Flüchtlingsverordnung, AFV)
-Vom 20. September 2016 (Stand 1. Oktober 2016)
+Vom 20. September 2016 (Stand 1. Januar 2018)
 
 Der Regierungsrat,
 gestützt auf Artikel 12 der Bundesverfassung der Schweizerischen Eidgenossenschaft1) und Artikel 43, 75 und 80 ff. des Asylgesetzes 2) sowie auf Artikel 24a Absatz 4 des Sozialhilfegesetzes 3),
@@ -221,8 +221,8 @@ eine Arbeitsbewilligung erteilt werden. Die Bewilligung wird nur für Mangelberu
 Vorläufig aufgenommenen Personen kann eine Arbeitsbewilligung für alle
 Berufe und für maximal zwölf Monate erteilt werden. Um eine allfällige Verlängerung muss vor Ablauf der Bewilligung nachgesucht werden.
 4
-Bis zum 60. Monat seit der Einreise ist die Erteilung einer Arbeitsbewilligung von einer Einzelfallprüfung, der Arbeitsmarktlage und der Gewährleistung des Inländervorrangs abhängig zu machen. Es können damit Auflagen
-und Bedingungen verbunden werden, insbesondere hinsichtlich einer ortsund branchenüblichen Entlöhnung oder der Einhaltung anderer Arbeitsoder Anstellungsbedingungen.
+Bis zum 60. Monat seit der Einreise ist die Erteilung einer Arbeitsbewilligung zusätzlich von einer Einzelfallprüfung und der Arbeitsmarktlage abhängig zu machen. Es können damit Auflagen und Bedingungen verbunden
+werden, insbesondere hinsichtlich einer orts- und branchenüblichen Entlöhnung oder der Einhaltung anderer Arbeits- oder Anstellungsbedingungen. *
 Art. 15
 
 Erlöschen der Arbeitsbewilligung
@@ -241,9 +241,10 @@ oder die Wegweisung ausgesetzt worden ist.
 Von einem Verlust der Arbeitsstelle betroffene Asyl suchende und schutzbedürftige Personen gelten als nicht vermittlungsfähig. Sie sind namentlich
 nicht berechtigt eine andere Arbeit anzunehmen und sie haben keinen Anspruch auf Arbeitslosenentschädigung.
 Art. 16
-1
 
 Mangelberufe
+
+1
 
 Als Mangelberufe gelten Anstellungen in folgenden Branchen:
 a.
@@ -262,19 +263,18 @@ Durch die Arbeitsmarktbehörde bewilligte Beschäftigungsprogramme werden im Sin
 Im Bereich der Mangelberufe zu besetzende Stellen sind mindestens einen
 Monat bevor das Gesuch eingereicht wird beim zuständigen Regionalen
 Arbeitsvermittlungszentrum (RAV) zu melden und auszuschreiben.
-
-4
-
-VIII E/21/4
 Art. 17
+1
 
 Gesuch, Eröffnung
 
-1
-
 Der Arbeitgeber hat das Gesuch um Erteilung einer Arbeitsbewilligung der
 Arbeitsmarktbehörde einzureichen.
+4
+
+VIII E/21/4
 2
+
 Dem erstmaligen Antrag ist das Gesuchsformular Ausländerbewilligung,
 der Ausländerausweis im Original und der gegenseitig unterzeichnete
 Arbeitsvertrag beizulegen.
@@ -318,3 +318,53 @@ GS I C/23/3
 GS III G/1
 
 5
+
+VIII E/21/4
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+19.12.2017
+
+01.01.2018
+
+Art. 14 Abs. 4
+
+geändert
+
+SBE 2017 36
+
+6
+
+VIII E/21/4
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 14 Abs. 4
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+SBE 2017 36
+
+7
