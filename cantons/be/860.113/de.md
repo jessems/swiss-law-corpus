@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/102658/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/102663/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Angebote zur sozialen Integration (ASIV)
-vom 02.11.2011 (Stand 01.08.2017)
+vom 02.11.2011 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 71a Absatz 2 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)1),
@@ -78,7 +78,8 @@ Die Ermächtigung wird in der Regel für eine Dauer von vier Jahren ausgestellt.
 Art. 4
 2. Anpassung und Aufhebung
 1
-Die Ermächtigung wird von Amtes wegen oder auf Gesuch der Gemeinde angepasst oder aufgehoben, falls
+Die Ermächtigung wird von Amtes wegen oder auf Gesuch der Gemeinde
+angepasst oder aufgehoben, falls
 a
 
 das SOA feststellt, dass der Bedarf nicht mehr ausgewiesen ist oder sich
@@ -120,7 +121,8 @@ Das SOA beaufsichtigt die vom Kanton bereitgestellten Angebote und überprüft r
 Art. 6
 Zweck
 1
-Die Bestimmungen dieses Abschnitts sollen sicherstellen, dass Kinder in Angeboten der familienergänzenden Betreuung gut betreut und in ihrer Entwicklung optimal gefördert werden.
+Die Bestimmungen dieses Abschnitts sollen sicherstellen, dass Kinder in
+Angeboten der familienergänzenden Betreuung gut betreut und in ihrer Entwicklung optimal gefördert werden.
 2
 
 Sie gelten für Kindertagesstätten und Tagesfamilienorganisationen, die mit
@@ -157,7 +159,8 @@ a
 Vorrang haben Kinder von Eltern, die zur Existenzsicherung erwerbstätig
 sein müssen, und Kinder, die aufgrund der sozialen Situation im Elternhaus dringend eine familienergänzende Betreuung benötigen.
 b
-Falls darüber hinaus Plätze vorhanden sind, können Kinder aufgenommen werden, die wegen der Erwerbstätigkeit der Eltern oder für ihre soziale Integration eine familienergänzende Betreuung benötigen.
+Falls darüber hinaus Plätze vorhanden sind, können Kinder aufgenommen werden, die wegen der Erwerbstätigkeit der Eltern oder für ihre
+soziale Integration eine familienergänzende Betreuung benötigen.
 3
 Kinder aus andern Kantonen sind nur aufzunehmen, wenn die Plätze nicht mit
 Kindern aus bernischen Gemeinden besetzt werden können.
@@ -466,10 +469,10 @@ Art. 25
 1
 Vom anrechenbaren Einkommen werden die geleisteten Unterhaltsbeiträge
 abgezogen sowie pro Familienmitglied ein Pauschalbetrag von *
-a * 3800 Franken bei einer Familiengrösse von drei Personen,
-b * 5960 Franken bei einer Familiengrösse von vier Personen,
-c * 7040 Franken bei einer Familiengrösse von fünf Personen,
-d * 7580 Franken bei einer Familiengrösse von sechs oder mehr Personen.
+a * 3840 Franken bei einer Familiengrösse von drei Personen,
+b * 6020 Franken bei einer Familiengrösse von vier Personen,
+c * 7110 Franken bei einer Familiengrösse von fünf Personen,
+d * 7660 Franken bei einer Familiengrösse von sechs oder mehr Personen.
 2
 Massgebend für die abzugsberechtigten Pauschalbeträge ist die aktuelle Familiengrösse. *
 Art. 26
@@ -525,13 +528,13 @@ Die Gebühren sind auch geschuldet, wenn das Kind aus Gründen, die in seiner Pe
 Art. 29
 Minimal- und Maximaltarif
 1
-Die Minimalgebühr wird bis zu einem massgebenden Einkommen von 42‘970
-Franken erhoben und beträgt 0.76 Franken je Betreuungsstunde für Kindertagesstätten und die Betreuung durch Tagesfamilien. *
+Die Minimalgebühr wird bis zu einem massgebenden Einkommen von 43'400
+Franken erhoben und beträgt 0.77 Franken je Betreuungsstunde für Kindertagesstätten und die Betreuung durch Tagesfamilien. *
 2
 
-Die Maximalgebühr wird ab einem massgebenden Einkommen von 160‘280
+Die Maximalgebühr wird ab einem massgebenden Einkommen von 161'880
 Franken erhoben und beträgt je Betreuungsstunde für Kindertagesstätten
-12.03 Franken und für die Betreuung durch Tagesfamilien 9.25 Franken. *
+12.15 Franken und für die Betreuung durch Tagesfamilien 9.34 Franken. *
 Art. 30
 Gebührenberechnung
 1
@@ -623,10 +626,11 @@ Anrechenbar sind die Normkosten für die gemäss Ermächtigung zugelassenen und 
 
 Die Normkosten für die Betreuung je Kind und Stunde betragen bei maximal
 neun Stunden pro Tag und 240 Tagen pro Jahr *
-a * in Kindertagesstätten 12.03 Franken und
-b * in Tagesfamilien 9.25 Franken.
+a * in Kindertagesstätten 12.15 Franken und
+b * in Tagesfamilien 9.34 Franken.
 3
-Die vollen Normkosten können nur geltend gemacht werden, sofern das Angebot bei Kindertagesstätten mindestens 11,5 Stunden pro Tag und mindestens 235 Tage pro Jahr zur Verfügung steht.
+Die vollen Normkosten können nur geltend gemacht werden, sofern das
+Angebot bei Kindertagesstätten mindestens 11,5 Stunden pro Tag und mindestens 235 Tage pro Jahr zur Verfügung steht.
 4
 
 Für Angebote mit kürzeren Öffnungszeiten werden die Normkosten proportional gekürzt.
@@ -876,7 +880,7 @@ Höchstbetrag der anrechenbaren Beiträge
 Der in den Ermächtigungen festgelegte Höchstbetrag besteht aus *
 a*
 
-einem Grundbetrag von 78.20 Franken multipliziert mit der Anzahl Kinder
+einem Grundbetrag von 78.98 Franken multipliziert mit der Anzahl Kinder
 und Jugendliche bis zum vollendeten zwanzigsten Altersjahr des entsprechenden Einzugsgebiets,
 b
 einem Zusatzbetrag gemäss Soziallastenindex und
@@ -985,6 +989,11 @@ T2 Übergangsbestimmungen der Änderung vom 06.02.2017 *
 Art. T2-1 *
 1
 Die Änderungen der Artikel 25 und 29 werden erst ab 1. August 2017 anwendbar.
+
+T3 Übergangsbestimmungen der Änderung vom 09.02.2018 *
+Art. T3-1 *
+1
+Die Änderungen der Artikel 25 und 29 werden erst ab 1. August 2018 anwendbar.
 
 Bern, 2. November 2011
 
@@ -1235,6 +1244,17 @@ Beschluss
 06.02.2017
 06.02.2017
 21.06.2017
+09.02.2018
+09.02.2018
+09.02.2018
+09.02.2018
+09.02.2018
+09.02.2018
+09.02.2018
+09.02.2018
+09.02.2018
+09.02.2018
+09.02.2018
 
 860.113
 Inkrafttreten
@@ -1250,6 +1270,17 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.08.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Art. 25 Abs. 1, a
@@ -1264,6 +1295,17 @@ Art. 59 Abs. 1, a
 Titel T2
 Art. T2-1
 Art. 19a Abs. 1
+Art. 25 Abs. 1, a
+Art. 25 Abs. 1, b
+Art. 25 Abs. 1, c
+Art. 25 Abs. 1, d
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 37 Abs. 2, a
+Art. 37 Abs. 2, b
+Art. 59 Abs. 1, a
+Titel T3
+Art. T3-1
 
 Änderung
 geändert
@@ -1278,6 +1320,17 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 17-014
@@ -1292,6 +1345,17 @@ BAG-Fundstelle
 17-014
 17-014
 17-030
+18-017
+18-017
+18-017
+18-017
+18-017
+18-017
+18-017
+18-017
+18-017
+18-017
+18-017
 
 860.113
 
@@ -1310,12 +1374,16 @@ Art. 25 Abs. 1
 Art. 25 Abs. 1, a
 Art. 25 Abs. 1, a
 Art. 25 Abs. 1, a
+Art. 25 Abs. 1, a
+Art. 25 Abs. 1, b
 Art. 25 Abs. 1, b
 Art. 25 Abs. 1, b
 Art. 25 Abs. 1, b
 Art. 25 Abs. 1, c
 Art. 25 Abs. 1, c
 Art. 25 Abs. 1, c
+Art. 25 Abs. 1, c
+Art. 25 Abs. 1, d
 Art. 25 Abs. 1, d
 Art. 25 Abs. 1, d
 Art. 25 Abs. 1, d
@@ -1330,17 +1398,13 @@ Art. 29 Abs. 1
 Art. 29 Abs. 1
 Art. 29 Abs. 1
 Art. 29 Abs. 1
+Art. 29 Abs. 1
 Art. 29 Abs. 2
 Art. 29 Abs. 2
 Art. 29 Abs. 2
 Art. 29 Abs. 2
 Art. 29 Abs. 2
-Art. 35 Abs. 1
-Art. 36 Abs. 1, c
-Art. 37 Abs. 2
-Art. 37 Abs. 2
-Art. 37 Abs. 2
-Art. 37 Abs. 2, a
+Art. 29 Abs. 2
 
 Beschluss
 02.11.2011
@@ -1354,15 +1418,19 @@ Beschluss
 27.04.2015
 25.01.2016
 06.02.2017
+09.02.2018
 27.04.2015
 25.01.2016
 06.02.2017
+09.02.2018
 27.04.2015
 25.01.2016
 06.02.2017
+09.02.2018
 27.04.2015
 25.01.2016
 06.02.2017
+09.02.2018
 16.11.2016
 16.11.2016
 16.11.2016
@@ -1374,17 +1442,13 @@ Beschluss
 27.04.2015
 25.01.2016
 06.02.2017
+09.02.2018
 27.03.2012
 03.03.2014
 27.04.2015
 25.01.2016
 06.02.2017
-16.11.2016
-16.11.2016
-17.03.2012
-03.03.2014
-27.04.2015
-25.01.2016
+09.02.2018
 
 Inkrafttreten
 01.01.2012
@@ -1398,15 +1462,19 @@ Inkrafttreten
 01.08.2015
 01.08.2016
 01.01.2017
+01.01.2018
 01.08.2015
 01.08.2016
 01.01.2017
+01.01.2018
 01.08.2015
 01.08.2016
 01.01.2017
+01.01.2018
 01.08.2015
 01.08.2016
 01.01.2017
+01.01.2018
 01.01.2017
 01.01.2017
 01.01.2017
@@ -1418,22 +1486,22 @@ Inkrafttreten
 01.08.2015
 01.08.2016
 01.01.2017
+01.01.2018
 01.08.2012
 01.08.2014
 01.08.2015
 01.08.2016
 01.01.2017
-01.01.2017
-01.01.2017
-01.01.2012
-01.01.2014
-01.01.2015
-01.01.2016
+01.01.2018
 
 Änderung
 Erstfassung
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1468,10 +1536,6 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-geändert
 geändert
 
 BAG-Fundstelle
@@ -1486,15 +1550,19 @@ BAG-Fundstelle
 15-38
 16-010
 17-014
+18-017
 15-38
 16-010
 17-014
+18-017
 15-38
 16-010
 17-014
+18-017
 15-38
 16-010
 17-014
+18-017
 16-083
 16-083
 16-083
@@ -1506,21 +1574,25 @@ BAG-Fundstelle
 15-38
 16-010
 17-014
+18-017
 12-32
 14-33
 15-38
 16-010
 17-014
-16-083
-16-083
-12-32
-14-33
-15-38
-16-010
+18-017
 
 23
 Element
+Art. 35 Abs. 1
+Art. 36 Abs. 1, c
+Art. 37 Abs. 2
+Art. 37 Abs. 2
+Art. 37 Abs. 2
 Art. 37 Abs. 2, a
+Art. 37 Abs. 2, a
+Art. 37 Abs. 2, a
+Art. 37 Abs. 2, b
 Art. 37 Abs. 2, b
 Art. 37 Abs. 2, b
 Art. 47 Abs. 1, c
@@ -1528,42 +1600,68 @@ Art. 59 Abs. 1
 Art. 59 Abs. 1, a
 Art. 59 Abs. 1, a
 Art. 59 Abs. 1, a
+Art. 59 Abs. 1, a
 Titel T1
 Art. T1-1
 Titel T2
 Art. T2-1
+Titel T3
+Art. T3-1
 
 860.113
 Beschluss
-06.02.2017
+16.11.2016
+16.11.2016
+17.03.2012
+03.03.2014
+27.04.2015
 25.01.2016
 06.02.2017
+09.02.2018
+25.01.2016
+06.02.2017
+09.02.2018
 16.11.2016
 03.03.2014
 27.04.2015
 25.01.2016
 06.02.2017
+09.02.2018
 16.11.2016
 16.11.2016
 06.02.2017
 06.02.2017
+09.02.2018
+09.02.2018
 
 Inkrafttreten
 01.01.2017
+01.01.2017
+01.01.2012
+01.01.2014
+01.01.2015
 01.01.2016
 01.01.2017
+01.01.2018
+01.01.2016
+01.01.2017
+01.01.2018
 01.01.2017
 01.01.2014
 01.01.2015
 01.01.2016
 01.01.2017
+01.01.2018
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
+01.01.2018
 
 Änderung
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1571,24 +1669,45 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 
 BAG-Fundstelle
-17-014
+16-083
+16-083
+12-32
+14-33
+15-38
 16-010
 17-014
+18-017
+16-010
+17-014
+18-017
 16-083
 14-33
 15-38
 16-010
 17-014
+18-017
 16-083
 16-083
 17-014
 17-014
+18-017
+18-017
 
 1
 
