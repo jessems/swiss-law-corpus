@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "421.14"
 title: "Verordnung über den Feuerschutz in den Tankanlagen der Rheinhäfen des Kantons Basel-Landschaft"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/8916/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/212987/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2462"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ format: "pdf"
 Verordnung
 über den Feuerschutz in den Tankanlagen der Rheinhäfen
 des Kantons Basel-Landschaft
-Vom 25. Juni 1996 (Stand 1. Januar 2014)
+Vom 25. Juni 1996 (Stand 1. Januar 2018)
+
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf die §§ 6 und 10 des Gesetzes vom 12. Januar 19811) über den
-Feuerschutz sowie die §§ 41 und 46 des Rheinhafengesetzes vom 30. März
-19922),
+gestützt auf die §§ 4 und 8 des Gesetzes vom 12. Januar 20171) über die Prävention vor Schäden durch Brand- und gravitative Naturgefahren sowie auf die
+§§ 9, 10, 41 und 46 des Rheinhafengesetzes vom 30. März 19922), *
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -47,8 +47,9 @@ Rheinhäfen ist mit gezielten Massnahmen vorzubeugen.
 Eigenverantwortung, Sicherheitsbeauftragter, Löschgruppen
 und Pikettperson
 1
-Die Inhaber sind verpflichtet, entsprechend der Art und Grösse der Anlage sowie der Nachbargefährdung bauliche, technische sowie organisatorische Sicherheitsmassnahmen zu treffen und periodisch Kontrollen vorzunehmen.
-1) GS 32.426, SGS 761
+Die Inhaber sind verpflichtet, entsprechend der Art und Grösse der Anlage
+sowie der Nachbargefährdung bauliche, technische sowie organisatorische Sicherheitsmassnahmen zu treffen und periodisch Kontrollen vorzunehmen.
+1) GS 2017.043, SGS 761
 2) GS 31.323, SGS 421
 
 * Änderungstabellen am Schluss des Erlasses
@@ -58,6 +59,8 @@ GS 32.481
 2
 
 421.14
+
+2
 
 Jeder Inhaber bestimmt einen Sicherheitsbeauftragten, der für die Massnahmen gemäss Absatz 1 zuständig ist.
 3
@@ -69,8 +72,6 @@ definierten Störungsmeldungen spätestens innert 15 Minuten eine mit den
 Tankanlagen vertraute Pikettperson in der betroffenen Anlage anwesend ist.
 5
 Die Basellandschaftliche Gebäudeversicherung (BGV) ist berechtigt, den Inhabern Weisungen bezüglich der Brandschutzmassnahmen zu erteilen.
-2
-
 § 4
 Bestehende Tankanlagen
 1
@@ -81,8 +82,7 @@ den Vorschriften dieser Verordnung anzupassen.
 § 5
 Verbindliche Vorschriften
 1
-Zusätzlich zu den Brandschutz-Vorschriften der Vereinigung Kantonaler
-Feuerversicherungen (VKF), Brandschutz-Norm Ausgabe 1993, werden folgende Bestimmungen verbindlich erklärt:
+Zusätzlich zu den Brandschutzvorschriften der Vereinigung Kantonaler Feuerversicherungen (VKF) werden folgende Bestimmungen für verbindlich erklärt: *
 a.
 die jeweils gültigen Richtlinien für Tankanlagen der Schweizerischen
 Zentralstelle für die Einfuhr flüssiger Treib- und Brennstoffe, CARBURA
@@ -97,7 +97,11 @@ die zusätzlichen Blitzschutzmassnahmen bei der Einführung von elektrischen Lei
 2
 Für die Definition der Klassierung der Stoffe sind die jeweils gültigen Normen
 der VKF verbindlich.
-
+§ 6
+Tankhöhe
+1
+Die Höhe eines Tanks ist auf 25 m beschränkt; sie wird vom Bodenblech bis
+zum Dachrandwinkel des Tanks gemessen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.481
@@ -106,11 +110,6 @@ GS 32.481
 
 421.14
 
-§ 6
-Tankhöhe
-1
-Die Höhe eines Tanks ist auf 25 m beschränkt; sie wird vom Bodenblech bis
-zum Dachrandwinkel des Tanks gemessen.
 § 7
 Tankbelüftung
 1
@@ -149,7 +148,13 @@ Alle Tankbassins sind mit stationären Beschäumungseinrichtungen auszurüsten.
 2
 Das für die Beschäumung der Tankbassins erforderliche Wasser ist auf
 Kosten der Inhaber unabhängig von der öffentlichen Wasserversorgung zu beschaffen.
-
+§ 11
+Wasserbedarf für die stationären Anlagen
+1
+Für die Berechnung der Wassermenge, die für die stationären Anlagen benö tigt wird, gelten folgende Werte:
+a.
+Berieselung
+1 Liter/Minute x m² Tankmantelfläche
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.481
@@ -158,20 +163,15 @@ GS 32.481
 
 421.14
 
-§ 11
-Wasserbedarf für die stationären Anlagen
-1
-Für die Berechnung der Wassermenge, die für die stationären Anlagen benötigt wird, gelten folgende Werte:
-a.
-Berieselung
-1 Liter/Minute x m² Tankmantelfläche
 b.
+
 Tankbeschäumung:
 1.
 Festdachtank
 6,6 Liter/Minute x m² Tankquerschittfläche
 2.
-Tanks mit Schwimmdach oder innenliegender Schwimm-Memrane
+Tanks mit Schwimmdach oder innenliegender
+Schwimm-Memrane
 15 Liter/Minute x Meter des Tankumfanges
 c.
 Bassinbeschäumung
@@ -195,8 +195,7 @@ b.
 Bassin mit automatischer Beschäumung
 45 Minuten
 c.
-angrenzende Bassins (soweit für die Aufnahme von Produkten und
-Löschwasser notwendig)
+angrenzende Bassins (soweit für die Aufnahme von Produkten und Löschwasser notwendig)
 30 Minuten
 2
 Der Schaum muss alkoholbeständig sein.
@@ -220,6 +219,11 @@ c.
 mit einem Anschluss für Löschwasser und Löschschaum.
 4
 Die BGV kann weitere Feuerschutzmassnahmen anordnen.
+§ 14
+Einsatzbereitschaft der Einrichtungen
+1
+Berieselungs-, Beschäumungs- und Löscheinrichtungen müssen jederzeit
+und bei jeder Witterung betriebs- und einsatzbereit sein.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.481
@@ -227,32 +231,30 @@ GS 32.481
 421.14
 
 5
-
-§ 14
-Einsatzbereitschaft der Einrichtungen
-1
-Berieselungs-, Beschäumungs- und Löscheinrichtungen müssen jederzeit
-und bei jeder Witterung betriebs- und einsatzbereit sein.
 2
+
 Werden diese Einrichtungen zur Gewährleistung der Wintertauglichkeit elektrisch beheizt, so ist eine Notstromversorgung bereitzustellen.
 3
 Die BGV kann in besonderen Fällen weitere Massnahmen verfügen.
 
-3 Amtliche Kontrollen
+3 Kontrollen *
 § 15
-Brandschutzkontrollen
+Stationäre Anlagen *
 1
-Die Funktionsfähigkeit der Pumpwerke und der stationären Anlagen für Berieselung und Beschäumung der Tanks, Bassins und Umschlagsanlagen ist von
-der BGV periodisch zu kontrollieren.
+Die Funktionsfähigkeit der Pumpwerke und der stationären Anlagen für die
+Berieselung und Beschäumung der Tanks, Bassins und Umschlagsanlagen ist
+durch die Inhaber von Tankanlagen periodisch zu kontrollieren. Der BGV ist
+jährlich über die Kontrollergebnisse schriftlichen Bericht zu erstatten. *
 
-4 Bewilligungen
+4 Sicherheitsvorkehrungen *
 § 16
-Bewilligungen für Betriebe, die risikoreiche Arbeiten ausführen
+Risikoreiche Arbeiten *
 1
-Betriebe, die risikoreiche Arbeiten wie insbesondere Entgasen, Reinigen oder
-funkenerzeugende Tätigkeiten (wie Schweissen, Löten, Schleifen usw.) durchführen oder durchführen lassen, haben bei der BGV eine Bewilligung einzuholen.
+Risikoreiche Arbeiten, insbesondere Entgasen, Reinigen, oder Heissarbeiten
+wie Schweissen, Löten oder funkenerzeugende Schleif- und Schneidarbeiten,
+dürfen nur unter Wahrung der erforderlichen Sicherheitsvorkehrungen ausgeführt werden. *
 2
-Die BGV ist ermächtigt, die Bewilligungskompetenz zu delegieren.
+Sie bedürfen der schriftlichen Genehmigung durch die für den Betrieb verantwortliche Person. Die notwendigen Sicherheitsvorkehrungen sind auf dem Genehmigungsschein festzuhalten. *
 
 5 ... *
 § 17 *
@@ -279,7 +281,7 @@ GS 32.481
 § 20
 Aufhebung des bisherigen Rechts
 1
-Die Verordnung vom 29. Oktober 19911) über den Feuerschutz in den Rheinhäfen des Kantons Basel-Landschaft wird aufgehoben.
+Die Verordnung vom 29. Oktober 1991 1) über den Feuerschutz in den Rheinhäfen des Kantons Basel-Landschaft wird aufgehoben.
 § 21
 Inkrafttreten
 1
@@ -356,6 +358,96 @@ aufgehoben
 
 GS 38.248
 
+29.08.2017
+
+01.01.2018
+
+Ingress
+
+geändert
+
+GS 2017.045
+
+29.08.2017
+
+01.01.2018
+
+§ 5 Abs. 1
+
+geändert
+
+GS 2017.045
+
+29.08.2017
+
+01.01.2018
+
+Titel 3
+
+geändert
+
+GS 2017.045
+
+29.08.2017
+
+01.01.2018
+
+§ 15
+
+Titel geändert
+
+GS 2017.045
+
+29.08.2017
+
+01.01.2018
+
+§ 15 Abs. 1
+
+geändert
+
+GS 2017.045
+
+29.08.2017
+
+01.01.2018
+
+Titel 4
+
+geändert
+
+GS 2017.045
+
+29.08.2017
+
+01.01.2018
+
+§ 16
+
+Titel geändert
+
+GS 2017.045
+
+29.08.2017
+
+01.01.2018
+
+§ 16 Abs. 1
+
+geändert
+
+GS 2017.045
+
+29.08.2017
+
+01.01.2018
+
+§ 16 Abs. 2
+
+geändert
+
+GS 2017.045
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.481
@@ -384,6 +476,96 @@ Erlass
 Erstfassung
 
 GS 32.481
+
+Ingress
+
+29.08.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.045
+
+§ 5 Abs. 1
+
+29.08.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.045
+
+Titel 3
+
+29.08.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.045
+
+§ 15
+
+29.08.2017
+
+01.01.2018
+
+Titel geändert
+
+GS 2017.045
+
+§ 15 Abs. 1
+
+29.08.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.045
+
+Titel 4
+
+29.08.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.045
+
+§ 16
+
+29.08.2017
+
+01.01.2018
+
+Titel geändert
+
+GS 2017.045
+
+§ 16 Abs. 1
+
+29.08.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.045
+
+§ 16 Abs. 2
+
+29.08.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.045
 
 Titel 5
 
