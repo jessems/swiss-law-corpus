@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "874.151"
 title: "Direttive sull’aliquota di sussidiamento, sui costi riconosciuti delle famiglie diurne e sul contributo alle famiglie"
 lang: "it"
-version: "2017-09-01"
-source: "https://www.lexfind.ch/tolv/131880/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/131884/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23472"
 format: "pdf"
 ---
 
-6.4.2.1.1.2
+874.151
+
 Direttive
 sull’aliquota di sussidiamento, sui costi riconosciuti delle
 famiglie diurne e sul contributo alle famiglie
@@ -18,8 +19,6 @@ famiglie diurne e sul contributo alle famiglie
 LA DIVISIONE DELL’AZIONE SOCIALE E DELLE FAMIGLIE
 visti gli articoli 38 e 39a del regolamento della legge per le famiglie del 20 dicembre 2005,
 emana le seguenti direttive:
-
-1
 
 1. Aliquota di sussidiamento e salari delle famiglie diurne
 L’aliquota di sussidiamento è pari al 43%; sono riconosciuti ai fini del sussidio i salari orari
@@ -46,8 +45,7 @@ mensili. Le modalità di calcolo vengono definite dall’Ufficio del sostegno a 
 famiglie e i giovani. Il diritto a tale contributo inizia in corrispondenza al riconoscimento del diritto
 alla riduzione dei premi dell’assicurazione obbligatoria delle cure medico-sanitarie secondo la
 legge di applicazione della legge federale sull’assicurazione malattie del 26 giugno 1997
-2
-(LCAMal). I contributi percepiti in base a dati inesatti devono in ogni caso essere restituiti.
+(LCAMal).1 I contributi percepiti in base a dati inesatti devono in ogni caso essere restituiti.
 4. Entrata in vigore
 Le presenti direttive sono pubblicate sul Bollettino ufficiale delle leggi ed entrano in vigore il 1°
 settembre 2017, ad eccezione del punto 1 che entrerà in vigore il 1° gennaio 2018.
@@ -56,11 +54,11 @@ Il Direttore: Renato Bernasconi
 L’Aggiunto di Direzione e Capo staff: Roberto Sandrinelli
 
 Pubblicate nel BU 2017, 197.
-1
 
-Il presente punto entra in vigore dal 1.1.2018 - BU 2017, 197.
 Qualora la decisione di riduzione del premio non fosse ancora disponibile alla prima fatturazione
 dell’anno della retta per le prestazioni della famiglia diurna, la retta è fatturata interamente e l’eventuale
 deduzione applicata retroattivamente dall’associazione sino alla data a partire dalla quale è stato
 riconosciuto il diritto del sussidio e quindi versata all’UFaG nel conteggio successivo.
-2
+1
+
+1
