@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "840.11.1"
 title: "RÈGLEMENT d'application de la loi sur le logement du 9 septembre 1975"
 lang: "fr"
-version: "2015-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d2d9996c-bd9f-41fb-8fde-2b6583d85253/html"
+version: "2018-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5182de5c-3128-4f61-8110-b9928bd13240/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19647"
 format: "portal-html"
 ---
@@ -55,9 +55,9 @@ arrête
 
 ###### Art. 5 Société vaudoise pour le logement[^4]
 
-<sup>1</sup> La Société vaudoise pour le logement (ci-après : SVL) est investie des tâches attribuées à l'institution prévue à l'article 16 de la loi[^1] .
+<sup>1</sup> La Société vaudoise pour le logement (SVL) SA (ci-après : la SVL) est investie des tâches attribuées à l'institution prévue à l'article 16 de la loi[^1]. De plus, elle appuie les communes dans leurs projets de logements.
 
-<sup>2</sup> Son conseil d'administration se compose de trois à onze membres, dont la majorité est désignée par le Conseil d'Etat. Celui-ci nomme en outre le président et le vice-président.
+<sup>2</sup> Son conseil d'administration se compose de trois à onze membres, dont la majorité au moins est désignée directement par le Conseil d'Etat. Celui-ci nomme en outre le président et le vice-président.
 
 <sup>3</sup> Les statuts régissant la SVL sont soumis à l'approbation du Conseil d'Etat.
 
@@ -124,7 +124,7 @@ arrête
 
 <sup>1</sup> L'autorité compétente au sens de l'article 12a de la loi[^1] statue sur les demandes d'aide cantonale à la pierre pour la construction ou la rénovation de logements. La décision prévoit le montant total de l'aide cantonale accordée pour la durée, en principe, de 15 ans.
 
-<sup>2</sup> En règle générale, la participation cantonale peut contribuer à abaisser les loyers d'un immeuble de 10% au maximum. L'autorité compétente peut, exceptionnellement, la porter à 15% au plus lorsque l'abaissement normalement consenti s'avère insuffisant en raison de circonstances conjoncturelles ou de conditions de construction et de rénovation particulièrement défavorables.
+<sup>2</sup> En règle générale, la participation cantonale peut contribuer à baisser les loyers d'un immeuble de 10 % au maximum. L'autorité compétente peut, exceptionnellement, la porter jusqu'à 15 % au plus lorsque l'abaissement normalement consenti s'avère insuffisant en raison de circonstances conjoncturelles, de conditions de construction et de rénovation particulièrement défavorables ou pour compenser, en tout ou partie, les charges dues à l'investissement nécessaire pour atteindre des performances accrues d'économies d'énergies. Le service peut fixer des limites de coûts par type de standard énergétique.
 
 <sup>3</sup> L'autorité compétente peut subordonner sa décision à l'octroi d'une participation communale au moins égale à celle du canton et à l'obligation de commencer les travaux à une date déterminée.
 
@@ -302,9 +302,9 @@ arrête
 
 <sup>1</sup> Les décisions des offices communaux du logement peuvent faire l'objet d'un recours par écrit à l'autorité dont ceux-ci dépendent dans les 30 jours dès leur communication.
 
-<sup>2</sup> La loi sur la juridiction et la procédure administratives est applicable par analogie.
+<sup>2</sup> La loi sur la juridiction et la procédure administratives[^18] est applicable par analogie.
 
-###### Art. 34 Décisions du service[^18]
+###### Art. 34 Décisions du service[^19]
 
 <sup>1</sup> Les décisions du service peuvent faire l'objet d'un recours par écrit auprès du département dans les 30 jours dès leur communication.
 
@@ -335,5 +335,5 @@ arrête
 [^15]: Règlement du 24.07.1991 sur les conditions d'occupation des logements construits ou rénovés avec l'appui financier des pouvoirs publics ( BLV 840.11.2), règlement du 18.03.1988 sur les conditions de l'octroi de l'aide individuelle en matière de logement ( BLV 840.11.3), règlement du 22.05.1996 complétant les dispositions fédérales relatives à l'encouragement de la construction de logements mis en location ( BLV 840.11.4), arrêté du 26.06.1996 fixant les conditions d'occupation des logements au bénéfice des abaissements complémentaires cantonaux et le taux de ces aides ( BLV 840.11.4.1), règlement du 17.01.2007 sur les prêts au logement ( BLV 840.11.5)
 [^16]: Historique: Modif. 7 du 19.03.2025 (Modification ; entrée en vigueur au 19.03.2025)
 [^17]: Historique: Modif. 2 du 29.04.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015) / Modif. 7 du 19.03.2025 (Introduction Art. 20, Al. 1, e; entrée en vigueur au 19.03.2025; Introduction Art. 23, Al. 1, e; entrée en vigueur au 19.03.2025; Modification tArt; entrée en vigueur au 19.03.2025; Modification Al. 1; entrée en vigueur au 19.03.2025; Abrogation Al. 2; entrée en vigueur au 19.03.2025)
-[^18]: Historique: Modif. 2 du 29.04.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015) / Modif. 7 du 19.03.2025 (Introduction Art. 20, Al. 1, e; entrée en vigueur au 19.03.2025; Introduction Art. 23, Al. 1, e; entrée en vigueur au 19.03.2025; Modification Al. 1; entrée en vigueur au 19.03.2025)
-[^19]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^18]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^19]: Historique: Modif. 2 du 29.04.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015) / Modif. 7 du 19.03.2025 (Introduction Art. 20, Al. 1, e; entrée en vigueur au 19.03.2025; Introduction Art. 23, Al. 1, e; entrée en vigueur au 19.03.2025; Modification Al. 1; entrée en vigueur au 19.03.2025)
