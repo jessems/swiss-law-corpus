@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordonnance du 30 octobre 2002 sur l'extension des mesures d'entraide des interprofessions et des organisations de producteurs (Ordonnance sur les interprofessions et les organisations de producteurs, OIOP)"
 short: "OIOP"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20160101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’extension des mesures d’entraide
 des interprofessions et des organisations de producteurs
 (Ordonnance sur les interprofessions
 et les organisations de producteurs, OIOP)
-du 30 octobre 2002 (Etat le 1er janvier 2016)
+du 30 octobre 2002 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 9 et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -331,8 +331,8 @@ la durée des mesures.
 
 Art. 11
 
-Contributions versées aux interprofessions et aux organisations
-de producteurs par des non-membres
+Contributions versées aux interprofessions et aux organisations de
+producteurs par des non-membres
 
 1 Sont fixées dans l’annexe 2:
 
@@ -372,7 +372,7 @@ l’art. 13.8
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5581).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5581).
@@ -450,327 +450,18 @@ O sur les interprofessions et les organisations de producteurs
 
 919.117.72
 Annexe 110
-(art. 10)
-
-A. …
-B.
-1.
-
-Interprofession du lait
-Champ d’application
-
-1.1
-
-Les dispositions concernant les contrats-type (contrats d’achat de lait) visées
-aux ch. 3 à 6 s’appliquent aux producteurs de lait, aux marchands de lait et
-aux utilisateurs de lait non-membres de l’Interprofession du lait (IP Lait).
-
-1.2
-
-Les dispositions concernant la segmentation du marché du lait, visées aux
-ch. 7 à 10 et 12, s’appliquent aux marchands de lait et aux utilisateurs de lait
-non-membres de l’IP Lait.
-
-1.3
-
-Les dispositions concernant les contrats d’achat de lait et la segmentation du
-marché du lait s’appliquent aux non-membres uniquement dans la mesure où
-l’IP Lait les applique à ses membres.
-
-2.
-
-Définitions
-a.
-
-Marchand de lait: personne physique ou morale, ou société de personnes qui achète et revend du lait.
-
-b.
-
-Utilisateur de lait: utilisateurs de lait au sens de l’art. 4 de l’ordonnance
-du 7 décembre 1998 sur la terminologie agricole11.
-
-3.
-
-Contrats d’achat de lait
-
-3.1
-
-Pour l’achat et la vente de lait, les producteurs, les utilisateurs et les commerçants de lait doivent conclure par écrit un contrat d’une durée de validité
-minimale d’une année. Il est possible de convenir d’un ou plusieurs renouvellements automatiques du contrat, à chaque fois pour une année, après
-l’expiration de la durée contractuelle. Ce contrat doit:
-a. convenir d’une quantité de lait et de son prix;
-b. fixer le jour où la paie du lait doit être versée au plus tard concernant
-les livraisons de lait effectuées le mois précédent, et
-c. segmenter la quantité de lait selon la clé suivante, en fonction de
-l’utilisation du lait:
 
 10
 
-11
-
-Mise à jour selon le ch. II de l’O du 14 nov. 2007 (RO 2007 6465), le ch. I des O du
-23 mai 2012 (RO 2012 3471), du 7 juin 2013 (RO 2013 1759), du 23 oct. 2013
-(RO 2013 4025), le ch. I de l’O du DEFR du 21 mai 2014 (RO 2014 1713) et le ch. I de
-l’O du 11 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5819).
-RS 910.91
+Abrogée par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 7179).
 
 7
 
 919.117.72
 
-3.2
-
 Exécution de la loi sur l’agriculture
 
-Segment
-
-Utilisation du lait:
-
-A
-
-– Produits laitiers à haute valeur ajoutée (protégés ou soutenus)
-
-B
-
-– Produits laitiers à faible valeur ajoutée ou soumis à une plus
-forte concurrence (ni protégés ni soutenus, y compris le lait
-industriel transformé en fromage destiné à l’exportation)
-
-C
-
-– Produits de régulation ou produits de dégagement sans soutien
-
-Les produits laitiers sont répartis entre les segments A, B et C selon le
-tableau ci-dessous:
-Segment
-
-Utilisation du lait:
-
-A
-
-Produits laitiers à haute valeur ajoutée (protégés ou soutenus)
-– lait de consommation, crème de consommation
-– beurre pour le commerce de détail dans le pays et l’industrie
-alimentaire
-– poudre de lait et concentré pour l’industrie alimentaire
-– lait de non-ensilage transformé en fromage
-– lait industriel transformé en fromage destiné au marché du pays
-– yogourts destinés au marché du pays
-– autres produits frais pour le marché du pays et l’exportation
-avec compensation du prix des matières premières
-
-B
-
-Produits laitiers à faible valeur ajoutée ou soumis à une plus forte
-concurrence (ni protégés ni soutenus)
-– séré
-– yogourts pour l’exportation
-– boissons lactées destinées au marché du pays
-– lait écrémé en poudre pour l’exportation
-– protéines de lait
-– autres produits laitiers frais destinés à l’exportation, sans
-compensation du prix de la matière première
-– lait industriel transformé en fromage destiné à l’exportation
-
-8
-
-O sur les interprofessions et les organisations de producteurs
-
-919.117.72
-
-Segment
-
-Utilisation du lait:
-
-C
-
-Produits de régulation ou produits de dégagement sans soutien
-– beurre et poudre de lait maigre pour l’exportation
-– poudre de lait entier pour l’exportation
-– crème pour l’exportation
-– lait (plus de 3,0 % de matière grasse) pour l’exportation
-– crème pour le beurre destiné à l’exportation
-
-4.
-
-Statuts ou règlements
-
-4.1
-
-La conclusion d’un contrat d’achat de lait individuel n’est pas nécessaire si
-les exigences visées au ch. 3.1 résultent des statuts ou des règlements d’une
-partie contractante.
-
-4.2
-
-Concernant le ch. 3.1, les statuts ou les règlements doivent garantir aussi la
-livraison ou la prise en charge obligatoire pour la durée minimale d’un an en
-cas de sortie ou d’exclusion d’une organisation, pour autant que leur exécution ne représente pas une charge disproportionnée après la sortie ou
-l’exclusion.
-
-5.
-
-Obligations d’informer
-
-5.1
-
-L’utilisateur de lait doit, sur demande, informer le vendeur de lait de l’affectation du lait que celui-ci a fourni, par segment de valorisation et par produit
-fabriqué.
-
-5.2
-
-Il doit, sur demande, informer ses vendeurs de lait de l’affectation du
-volume total fourni par tous les vendeurs de lait, par segment de valorisation
-et par produit fabriqué.
-
-5.3
-
-Le vendeur de lait doit, sur demande, informer l’acheteur de lait de la quantité de lait livrée aux différents acheteurs de lait, par segment de valorisation.
-
-6.
-
-Application
-Les dispositions sur les contrats d’achat de lait doivent être appliquées
-immédiatement dans les contrats nouvellement passés et au prochain délai
-de résiliation dans les contrats en cours.
-
-7.
-
-Décompte de la paie du lait
-Les décomptes de la paie du lait doivent faire apparaître les quantités de lait
-et les prix par segment.
-9
-
-919.117.72
-
-Exécution de la loi sur l’agriculture
-
-8.
-
-Obligation de communiquer les informations relatives
-à la segmentation
-
-8.1
-
-Les données ci-après doivent être communiquées chaque mois à la TSM
-Fiduciaire Sàrl (TSM):
-a. achats de lait dans les différents segments, par vendeur de lait;
-b. ventes de lait dans les différents segments, par acheteur de lait;
-c. produits laitiers exportés fabriqués avec le lait des segments B et C,
-conformément au schéma défini par l’IP Lait.
-
-8.2
-
-TSM peut utiliser les données recueillies en vertu de l’art. 43, al. 1, LAgr
-pour vérifier la plausibilité des annonces visées au ch. 8.1 et calculer le bilan
-de matière grasse et le bilan de protéines du lait visés au ch. 9.3.
-
-8.3
-
-A la demande de TSM les justificatifs de vente et d’exportation des produits
-laitiers exportés fabriqués avec le lait des segments B et C doivent lui être
-transmis à des fins de contrôle.
-
-9.
-
-Contrôle de la concordance des quantités
-
-9.1
-
-Sitôt après la période du 1er janvier au 31 décembre, TSM vérifie pour
-chaque marchand de lait et chaque utilisateur de lait si les quantités de lait
-achetées dans les segments B et C correspondent aux quantités vendues dans
-ces mêmes segments ou aux produits exportés fabriqués avec du lait des
-segments B et C.
-
-9.2
-
-La différence entre le lait acheté et le lait vendu ou transformé et utilisé pour
-la fabrication des produits exportés dans les segments B et C ne doit pas dépasser, par segment, 5 % de la quantité de lait achetée dans le segment en
-question au cours de la période du 1er janvier au 31 décembre.
-
-9.3
-
-Si aucun produit laitier n’a été fabriqué, le contrôle a lieu sur la base d’une
-comparaison des quantités de lait. En cas de fabrication de produits laitiers
-dans le segment B, le contrôle se fonde sur le bilan de protéines du lait (en
-kilogramme) et, en cas de fabrication de produits laitiers dans le segment C,
-sur le bilan de la matière grasse et des protéines du lait.
-
-9.4
-
-TSM informe l’IP Lait lorsque des différences supérieures à 5 % par segment sont constatées au cours de la période du 1er janvier au 31 décembre ou
-lorsque les données annoncées sont manifestement inexactes. Elle transmet à
-l’IP Lait les données en cause.
-
-10.
-
-Contrôle des contrats d’achat de lait et des décomptes de paie
-du lait
-Les documents suivants doivent être transmis à l’IP Lait, à sa demande, à
-des fins de contrôle:
-a. les contrats d’achat de lait signés;
-b. les décomptes de paie du lait.
-
-10
-
-O sur les interprofessions et les organisations de producteurs
-
-11.
-
-919.117.72
-
-Transmission de données agrégées
-TSM transmet chaque mois à l’IP Lait les données agrégées suivantes, dont
-l’annonce est obligatoire en vertu du ch. 8.1:
-a. somme des achats de lait par segment;
-b. somme des ventes de lait par segment;
-c. somme des produits laitiers exportés fabriqués avec du lait des segments B et C.
-
-12.
-
-Système de sanctions
-
-12.1
-
-Si les dispositions visées aux ch. 7 à 9 ne sont pas appliquées correctement,
-les manquements doivent être corrigés dans un délai de 30 jours. En cas de
-faute d’un marchand ou d’un utilisateur de lait, un montant de 2000 francs
-sera perçu.
-
-12.2
-
-Si les manquements ne sont pas corrigés dans le délai imparti, ou si la correction n’est pas suffisante, un nouveau délai d’au maximum 30 jours est
-accordé. Le montant prévu au ch. 12.1 peut par ailleurs être porté à 10 000
-francs au maximum.
-
-12.3
-
-Si les manquements ne sont pas corrigés à l’échéance du deuxième délai,
-une pénalité peut être appliquée par kilo de lait acheté en trop ou vendu en
-moins dans les segments B et C; elle se montera au maximum à la différence
-entre le prix auquel le lait a été acheté et le prix-cible fixé par l’IP Lait pour
-le lait du segment A, majoré de 10 centimes.
-
-13.
-
-Exécution
-L’IP Lait est chargée de l’exécution des dispositions de la présente annexe.
-Elle transmet les montants perçus à la Confédération.
-
-14.
-
-Durée de validité
-L’obligation faite aux non-membres de respecter les dispositions est valable
-jusqu’au 31 décembre 2017.
-
-11
-
-919.117.72
-
-Exécution de la loi sur l’agriculture
-
-Annexe 212
+Annexe 211
 (art. 11)
 
 A. Organisation de producteurs Producteurs Suisses de Lait
@@ -808,7 +499,9 @@ les mesures marketing de Switzerland Cheese Marketing (SCM) au profit
 des fromages suisses.
 
 3. Transmission de données
-La TSM fiduciaire Sàrl transmet sur demande les données suivantes à la PSL:
+Le Service administratif visé à l’art. 12 de l’ordonnance du 25 juin 2008 sur le
+soutien du prix du lait (OSL)12 transmet sur demande les données suivantes à la
+PSL:
 a.
 
 les adresses des utilisateurs de lait et des vendeurs sans intermédiaire;
@@ -824,17 +517,21 @@ utilisateurs.
 
 4. Durée de validité
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
-31 décembre 2017.
+31 décembre 2021.
+
+11
 
 12
 
-12
+8
 
 Mise à jour selon le ch. II de l’O du 14 nov. 2007 (RO 2007 6465), le ch. I des O du 25
 fév. 2009 (RO 2009 883), du 18 nov. 2009 (RO 2009 5883), du 25 mai 2011
 (RO 2011 2417), le ch. II de l’O du 26 oct. 2011 (RO 2011 5481), le ch. I des O du
-23 mai 2012 (RO 2012 3471), du 23 oct. 2013 (RO 2013 4025) ) et du 11 déc. 2015, en
-vigueur depuis le 1er janv. 2016 (RO 2015 5819).
+23 mai 2012 (RO 2012 3471), du 23 oct. 2013 (RO 2013 4025) ), du 11 déc. 2015
+(RO 2015 5819) et le ch. II de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7179).
+RS 916.350.2
 
 O sur les interprofessions et les organisations de producteurs
 
@@ -872,7 +569,7 @@ données concernant leurs cheptels.
 
 4. Durée de validité
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
-31 décembre 2017.
+31 décembre 2019.
 
 C. Organisation de producteurs GalloSuisse
 1. Montant des contributions
@@ -896,7 +593,7 @@ des contributions.
 art. 19]. Voir actuellement l’O du 9 juin 2006 sur la promotion des ventes de produits
 agricoles (RS 916.010).
 
-13
+9
 
 919.117.72
 
@@ -921,7 +618,7 @@ ainsi que les quantités importées.
 
 4. Durée de validité
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
-31 décembre 2017.
+31 décembre 2021.
 
 D. Interprofession Emmentaler Switzerland
 1. Montant des contributions
@@ -946,11 +643,11 @@ c.
 les foires et expositions.
 
 3. Transmission de données
-La TSM transmet sur demande à ES les données suivantes par fabricant produisant
-de l’Emmentaler ou «d’autres fromages à pâte dure, gras» (let. d), selon la liste des
-produits SAAL:
+Le Service administratif visé à l’art. 12 OSL transmet sur demande à ES les données
+suivantes par fabricant produisant de l’Emmentaler ou «d’autres fromages à pâte
+dure, gras» d’un poids de meule supérieur à 70 kilos:
 
-14
+10
 
 a.
 
@@ -993,12 +690,120 @@ d’un poids de meule supérieur à 70 kilos.
 
 4. Durée de validité
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
-31 décembre 2017.
+31 décembre 2021.
 
-15
+E. Interprofession du Vacherin Fribourgeois
+1. Montant des contributions
+1.1. Les fabricants non-membres (fromagers) doivent verser à l’Interprofession du
+Vacherin Fribourgeois (IPVF), en tant qu’interprofession au sens de l’art. 2, al. 1,
+une contribution de 80 centimes/kg de Vacherin Fribourgeois fabriqué.
+1.2. Lorsque la contribution est calculée sur la base de la quantité de lait transformée en Vacherin fribourgeois, le facteur de conversion entre le poids mûr et le lait
+utilisé doit être de 11,026.
+
+2. Utilisation des contributions
+La contribution versée conformément au ch. 1 doit être utilisée pour les mesures
+suivantes:
+a.
+
+la publicité;
+
+b.
+
+les relations publiques;
+
+c.
+
+les foires et expositions.
+
+3. Transmission de données
+Le Service administratif visé à l’art. 12 OSL transmet sur demande à l’IPVF les
+données suivantes par fabricant produisant du Vacherin fribourgeois ou «d’autres
+fromages à pâte mi-dure, gras» d’un poids de meule compris entre 5 et 12 kilos:
+a.
+
+les adresses des fabricants et, le cas échéant, celles des affineurs;
+
+b.
+
+les quantités de Vacherin fribourgeois fabriquées (poids du fromage en
+blanc) et le nombre de meules;
+
+c.
+
+la quantité de lait transformée en Vacherin fribourgeois;
+11
 
 919.117.72
 
-16
+Exécution de la loi sur l’agriculture
+
+d.
+
+les quantités fabriquées «d’autres fromages à pâte dure, gras», d’un poids de
+meule compris entre 5 et 12 kilos (poids du fromage en blanc), et le nombre
+de meules;
+
+e.
+
+la quantité de lait transformée en «autres fromages à pâte mi-dure, gras»,
+d’un poids de meule compris entre 5 et 12 kilos;
+
+4. Durée de validité
+L’obligation des non-membres de payer des contributions s’applique jusqu’au
+31 décembre 2021.
+
+F. Interprofession de la vigne et des vins suisses
+1. Montant des contributions
+1.1 Les producteurs non-membres versent, par mètre carré de surface inscrit au
+cadastre viticole, une contribution annuelle de 0,455 centime à l’interprofession de
+la vigne et des vins suisses (IVVS) en tant qu’interprofession selon l’art. 2, al. 1. La
+surface inscrite au cadastre viticole de l’année qui précède l’encaissement est déterminante.
+1.2 Les encaveurs non-membres versent, par kilogramme de raisin encavé, une
+contribution annuelle de 0,55 centime à l’IVVS en tant qu’interprofession au sens de
+l’art. 1, al. 2. La déclaration d’encavage selon l’art. 29, al. 6, de l’ordonnance du
+14 novembre 2007 sur le vin14 de l’année qui précède l’encaissement est déterminante.
+1.3 Les non-membres sont libérés de l’obligation de payer la contribution lorsque le
+canton, une interprofession ou une organisation cantonale perçoit des contributions
+en faveur de la promotion selon ses propres dispositions auprès de tous les acteurs et
+prend à sa charge la contribution requise des non-membres.
+1.4 L’IVVS peut déléguer la perception de la cotisation aux interprofessions cantonales et supracantonales membres de l’IVVS. Celles-ci peuvent charger une organisation ou une fiduciaire de procéder à l’encaissement.
+1.5 Aucune cotisation n’est perçue auprès des non-membres lorsque le montant total
+des contributions visées aux ch. 1.1 et 1.2 est inférieur à dix francs.
+
+2. Utilisation des contributions
+La contribution visée au ch. 1 ne peut être utilisée que pour la campagne de promotion des vins suisses des années 2018 et 2019. Les moyens non utilisés au terme de
+chaque année peuvent être reportés sur les comptes de l’année suivante pour financer les mêmes mesures.
+
+14
+
+12
+
+RS 916.140
+
+O sur les interprofessions et les organisations de producteurs
+
+919.117.72
+
+3. Transmission des données
+Les organes cantonaux en charge de la vitiviniculture et du contrôle de la vendange
+transmettent sur demande à l’IVVS ou aux interprofessions cantonales et supracantonales membres de l’IVVS, les données suivantes:
+a.
+
+les adresses des producteurs et encaveurs;
+
+b.
+
+les données concernant les surfaces et la quantité d’encavage par producteur
+ou par encaveur.
+
+4. Durée de validité
+L’obligation des non-membres de payer des contributions s’applique jusqu’au
+31 décembre 2019.
+
+13
+
+919.117.72
+
+14
 
 Exécution de la loi sur l’agriculture
