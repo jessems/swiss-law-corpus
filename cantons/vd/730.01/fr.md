@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "730.01"
 title: "LOI sur l'énergie"
 lang: "fr"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/133737/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/133742/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23848"
 format: "pdf"
 ---
 
-Adopté le 16.05.2006, entrée en vigueur le 01.09.2006 - Etat au 01.07.2014 (en vigueur)
+Adopté le 16.05.2006, entrée en vigueur le 01.09.2006 - Etat au 01.01.2018 (en vigueur)
 
 LOI
 sur l'énergie
@@ -539,7 +539,7 @@ Les dispositions plus favorables relatives aux coefficients d'occupation et d'ut
 à la hauteur des bâtiments dans le cadre d'applications de performances énergétiques sensiblement supérieures aux normes
 en vigueur sont réglées par la législation sur l'aménagement du territoire et les constructions A.
 Art. 39
-Améliorations énergétiques et loyers
+Améliorations énergétiques et loyers2
 1
 En cas de rénovation ou transformation d'un bâtiment permettant une amélioration énergétique dont les avantages sont
 opportuns par rapport à l'investissement à consentir, l'autorisation est accordée dans le cadre de l'article 13 de la loi sur la
@@ -770,7 +770,7 @@ lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la dat
 Entrée en vigueur : 01.09.2006
 
 en vigueur
-Etat au 01.07.2014
+Etat au 01.01.2018
 
 Tableau des modifications ( LVLEne )
 
@@ -1203,6 +1203,8 @@ Art.
 Alinéa(s)
 1
 
+730.01-03
+
 modif. en
 bloc le 03.05.2016
 
@@ -1213,9 +1215,32 @@ En vigueur le
 Etat
 Modification
 
+modif. en
+bloc le 19.06.2018
+
+(RA/FAO 29.06.2018)
+
 ev le 01.01.2018
 
 (RA/FAO 21.11.2017)
+
+historique
+
+ev le 01.10.2018
+
+(RA/FAO 25.09.2018)
+Actes liés
+
+Art.
+10
+
+Alinéa(s)
+4
+
+En vigueur le
+
+Etat
+Introduction
 
 historique
 
