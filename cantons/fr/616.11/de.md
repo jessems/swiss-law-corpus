@@ -3,26 +3,29 @@ jurisdiction: "FR"
 number: "616.11"
 title: "Subventionsreglement"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/23026/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/23031/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5232"
 format: "pdf"
 ---
 
 616.11
 Subventionsreglement (SubR)
-vom 22. August 2000
+vom 22.08.2000 (Fassung in Kraft getreten am 01.01.2018)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Subventionsgesetz vom 17. November 1999 (SubG);
 auf Antrag der Finanzdirektion,
 
 beschliesst:
-1. Begriffe
+1
+
+Begriffe
+
 Art. 1
 
-Empfängerinnen und Empfänger ausserhalb der
-Kantonsverwaltung (Art. 2 SubG)
+Empfängerinnen und Empfänger ausserhalb der Kantonsverwaltung (Art. 2 SubG)
+1
 Die Anstalten nach Artikel 2 Abs. 1 und 2 des Gesetzes vom 25. November
 1994 über den Finanzhaushalt des Staates gelten nicht als Empfängerinnen
 ausserhalb der Kantonsverwaltung.
@@ -30,328 +33,671 @@ Art. 2
 
 Ausschliesslich von Dritten finanzierte Beiträge (Art. 6 Bst. a
 SubG)
-Die Beiträge, die ausschliesslich von Dritten finanziert werden, sind
-namentlich:
-a) die Beiträge, die aus dem Anteil am Gewinn der Sport-TotoGesellschaft und der Gesellschaft der Loterie Romande finanziert
-werden;
+1
+Die Beiträge, die ausschliesslich von Dritten finanziert werden, sind namentlich:
+a) die Beiträge, die aus dem Anteil am Gewinn der Sport-Toto-Gesellschaft und der Gesellschaft der Loterie Romande finanziert werden;
 b) die Beiträge, die aus dem Anteil am Alkoholzehntel finanziert werden;
 c) die Beiträge für die berufliche Weiterbildung, die mit dem Ertrag aus
 den Betriebsabgaben für öffentliche Gaststätten finanziert werden;
-d) die Beiträge an die Nutztierversicherungsanstalt, die mit dem Ertrag der
-Viehhandelspatente finanziert werden;
+d) die Beiträge an die Nutztierversicherungsanstalt, die mit dem Ertrag
+der Viehhandelspatente finanziert werden;
 e) die aus dem Spezialfonds für den Jugendschutz finanzierten Beiträge;
-f) die aus dem Fonds für das Wild finanzierten Beiträge, abgesehen von
-denjenigen, die durch Einlagen aus dem Voranschlag gedeckt sind.
+f)
+die aus dem Fonds für das Wild finanzierten Beiträge, abgesehen von
+denjenigen, die durch Einlagen aus dem Voranschlag gedeckt sind;
+g) die aus dem Mehrwertfonds finanzierten Beiträge.
 
 1
 
-Subventionsreglement
-
 616.11
+
+Subventionsreglement
 
 Art. 3
 
 Durch das Bundesrecht vorgeschriebene Beteiligungen (Art. 6
 Bst. b SubG)
-Ein im Bundesrecht vorgesehener Beitrag gilt als vorgeschriebene
-Beteiligung, wenn der Staat hinsichtlich der Modalitäten für die Gewährung
-und die Festsetzung der Höhe keinerlei Ermessensspielraum hat.
-2. Verzeichnis der Subventionen
+1
+Ein im Bundesrecht vorgesehener Beitrag gilt als vorgeschriebene Beteili gung, wenn der Staat hinsichtlich der Modalitäten für die Gewährung und
+die Festsetzung der Höhe keinerlei Ermessensspielraum hat.
+2
+
+Verzeichnis der Subventionen
+
 Art. 4
 Verzeichnis der Subventionen (Art. 7 SubG)
-Das Verzeichnis der Subventionen ist im Anhang zu diesem Reglement
+1
+Das Verzeichnis der Subventionen ist im Anhang 1 zu diesem Reglement
 angeführt und wird regelmässig den Gesetzgebungsänderungen angepasst.
-3. Grundsätze für die Rechtsetzung
+3
+
+Grundsätze für die Rechtsetzung
+
 Art. 5
 
 Übereinstimmung der Textentwürfe mit den Grundsätzen
 (Art. 8 SubG)
-1 Die zuständige Direktion prüft in Zusammenarbeit mit der Finanzdirektion
+1
+Die zuständige Direktion prüft in Zusammenarbeit mit der Finanzdirektion
 zuhanden des Staatsrates, ob die Entwürfe von rechtsetzenden Texten über
-die Subventionen mit den Grundsätzen des Subventionsgesetzes (das
-Gesetz) und dieses Reglements übereinstimmen.
-2 Die Erlassentwürfe, die zur Beschlussfassung abgeliefert werden, sowie
-die Begleittexte zu einem Gesuch um Ermächtigung, ein
-Vernehmlassungsverfahren zu eröffnen, werden mindestens zehn Tage vor
-dem Termin für die Aufnahme in die Traktandenliste des Staatsrats der
-Finanzverwaltung unterbreitet.
+die Subventionen mit den Grundsätzen des Subventionsgesetzes (das Gesetz) und dieses Reglements übereinstimmen.
+2
+Die Erlassentwürfe, die zur Beschlussfassung abgeliefert werden, sowie
+die Begleittexte zu einem Gesuch um Ermächtigung, ein Vernehmlassungsverfahren zu eröffnen, werden mindestens zehn Tage vor dem Termin für
+die Aufnahme in die Traktandenliste des Staatsrats der Finanzverwaltung
+unterbreitet.
 Art. 6
-
 Vom Staatsrat vorgesehene Finanzhilfen (Art. 9 Abs. 2 SubG)
-
+1
 Die Grenzbeträge nach Artikel 9 Abs. 2 des Gesetzes beziehen sich auf die
-Gesamthöhe der Beträge, die innerhalb eines Jahres gestützt auf dieselbe
-reglementarische Bestimmung als Finanzhilfen gewährt werden.
+Gesamthöhe der Beträge, die innerhalb eines Jahres gestützt auf dieselbe re glementarische Bestimmung als Finanzhilfen gewährt werden.
 Art. 7
-
 Darlehen zu Vorzugsbedingungen (Art. 15 Abs. 1 SubG)
-
+1
 Darlehen zu Vorzugsbedingungen sind zinslose Darlehen oder Darlehen zu
 günstigeren Bedingungen als marktüblich.
-Art. 8
 
-Finanzkraft der Empfängerin oder des Empfängers (Art. 16
-Abs. 1 SubG)
-1 Die Finanzkraft der Empfängerin oder des Empfängers bestimmt sich auf
-Grund der jeweiligen Lage zum Zeitpunkt, in dem die Behörde über das
-Subventionsgesuch
-entscheidet.
-Vorbehalten
-bleibt
-die
-Spezialgesetzgebung über die Individualbeiträge.
 2
-
-Subventionsreglement
 
 616.11
 
-2 Die Finanzkraft der natürlichen Personen wird hauptsächlich anhand ihres
+Subventionsreglement
 
+Art. 8
+
+Finanzkraft der Empfängerin oder des Empfängers (Art. 16 Abs.
+1 SubG)
+1
+Die Finanzkraft der Empfängerin oder des Empfängers bestimmt sich auf
+Grund der jeweiligen Lage zum Zeitpunkt, in dem die Behörde über das
+Subventionsgesuch entscheidet. Vorbehalten bleibt die Spezialgesetzgebung
+über die Individualbeiträge.
+2
+Die Finanzkraft der natürlichen Personen wird hauptsächlich anhand ihres
 Einkommens, ihres Vermögens und ihrer Aufwendungen, namentlich für
-den Familienunterhalt beurteilt. Rechnung getragen wird auch dem
-nutzbaren Ressourcen- und Sparpotenzial.
+den Familienunterhalt beurteilt. Rechnung getragen wird auch dem nutzbaren Ressourcen- und Sparpotenzial.
 3
-Die Finanzkraft der Gemeinden bestimmt sich nach ihrem
-Steuerpotenzialindex.
-4 Die Finanzkraft der übrigen juristischen Personen wird vor allem anhand
+Die Finanzkraft der Gemeinden bestimmt sich nach ihrem Steuerpotenzial index.
+4
+Die Finanzkraft der übrigen juristischen Personen wird vor allem anhand
 der Betriebs- und der Bestandesrechnung beurteilt. Rechnung getragen wird
 auch dem nutzbaren Ressourcen- und Sparpotenzial.
 Art. 9
 Zeitliche Beschränkung der Gewährung (Art. 19 SubG)
+1
 Die Finanzhilfen sind wenn immer möglich als Starthilfen vorzusehen.
 Art. 10
 
 Anpassung an die finanziellen Möglichkeiten des Staates
 (Art. 21 Abs. 2 SubG)
-1 Die Nettosubventionen für Funktionsausgaben entsprechen den
-Bruttosubventionen für Funktionsausgaben abzüglich:
+1
+Die Nettosubventionen für Funktionsausgaben entsprechen den Bruttosubventionen für Funktionsausgaben abzüglich:
 a) der Beträge entsprechend den Ausnahmen nach Artikel 6 des Gesetzes;
 b) der Beteiligungen der Gemeinden und des Bundes an der Finanzierung
 der Subventionen;
-c) der
-Rückerstattungen
-und
-Rückforderungen
-ausgerichteter
-Subventionen;
+c) der Rückerstattungen und Rückforderungen ausgerichteter Subventionen;
 d) der Entnahmen aus von Dritten finanzierten Fonds, sofern mit diesen
 Entnahmen Subventionen für Funktionsaufgaben finanziert werden.
-2 Sie ergeben sich aus der Summe der Beträge in den Positionen 3622.600,
+2
+Sie ergeben sich aus der Summe der Beträge in den Positionen 3622.600,
 3632, 3634, 3635, 3636 und 3637 des Kontenplans des Staates, abzüglich
 der Budgetpositionen entsprechend Absatz 1 Bst. a–d.
 3…
-4 Das kantonale Steueraufkommen entspricht dem Betrag in der
-Kontenklasse 40 des Kontenplans des Staates.
-5 Sollten die veranschlagten Nettosubventionen die in Artikel 21 Abs. 2 des
-Gesetzes festgelegte Obergrenze überschreiten, so beantragt der Staatsrat
-dem Grossen Rat vor Ende des auf den betreffenden Voranschlag folgenden
-Jahres, gesetzliche Bestimmungen über Subventionen zu ändern.
+4
+
+Das kantonale Steueraufkommen entspricht dem Betrag in der Kontenklasse 40 des Kontenplans des Staates.
 
 3
 
-Subventionsreglement
-
 616.11
 
-4. Voraussetzungen für die Gewährung und die Verwaltung der
+Subventionsreglement
+5
+
+Sollten die veranschlagten Nettosubventionen die in Artikel 21 Abs. 2 des
+Gesetzes festgelegte Obergrenze überschreiten, so beantragt der Staatsrat
+dem Grossen Rat vor Ende des auf den betreffenden Voranschlag folgenden
+Jahres, gesetzliche Bestimmungen über Subventionen zu ändern.
+4
+
+Voraussetzungen für die Gewährung und die Verwaltung der
 Subventionen
+
 Art. 11
 
 Revision und Rechnungslegung (Art. 29 Abs. 2 und 31 Abs. 2
 SubG)
-1 Ein Rechnungsprüfungsmandat darf nicht während mehr als sechs Jahren
-vom selben Organ ausgeübt werden. Es kann ein Pflichtenheft
-vorgeschrieben werden, in dem die Kontrollarbeiten der Revisionsstelle
-festgelegt sind.
-2 Die offen gelegten Jahresrechnungen müssen umfassend Aufschluss über
-die Finanzlage geben. Es kann ein Standardkontenplan vorgeschrieben
-werden.
+1
+Ein Rechnungsprüfungsmandat darf nicht während mehr als sechs Jahren
+vom selben Organ ausgeübt werden. Es kann ein Pflichtenheft vorgeschrie ben werden, in dem die Kontrollarbeiten der Revisionsstelle festgelegt sind.
+2
+Die offen gelegten Jahresrechnungen müssen umfassend Aufschluss über
+die Finanzlage geben. Es kann ein Standardkontenplan vorgeschrieben werden.
 Art. 12
 
-Einhaltung der Bestimmungen über das öffentliche
-Beschaffungswesen (Art. 30 SubG)
-Bei kantonalen Subventionen von weniger als 25 000 Franken ist die
-Anwendung der Bestimmungen über das öffentliche Beschaffungswesen
-keine besondere Bedingung für die Gewährung der Subventionen.
+Einhaltung der Bestimmungen über das öffentliche Beschaffungswesen (Art. 30 SubG)
+1
+Bei kantonalen Subventionen von weniger als 25'000 Franken ist die Anwendung der Bestimmungen über das öffentliche Beschaffungswesen keine
+besondere Bedingung für die Gewährung der Subventionen.
 Art. 13
-
 Prioritätenordnung (Art. 32 Abs. 2 SubG)
-
+1
 Für die Bearbeitung der Subventionsgesuche wird eine Prioritätenordnung
 aufgestellt, die die Zielsetzungen der Spezialgesetzgebung berücksichtigt.
 Art. 14
-
 Zinssatz (Art. 33 Abs. 3 und 37 Abs. 3 SubG)
-
+1
 Die Zinssätze nach den Artikeln 33 und 37 des Gesetzes entsprechen dem
 Satz des Verzugszinses gemäss Verordnung der Finanzdirektion über den
 Bezug der Steuerforderung.
 Art. 15
 
-Teilzahlungen (Art. 34 SubG)
-a) Subventionen für Funktionsausgaben
-1 Teilzahlungen von periodischen Subventionen für Funktionsausgaben
-werden in regelmässigen Abständen, die entsprechend den mutmasslichen
-tatsächlichen Ausgaben im Voraus bestimmt wurden, geleistet.
-2 Der Restbetrag wird nach Vorlage und Genehmigung der Jahresrechnung
-oder ausnahmsweise auf der Grundlage einer provisorischen
-Jahresendabrechnung ausgezahlt.
-Art. 16
-
-b) Subventionen für Investitionen
-
-1 Teilzahlungen
-
-von Subventionen für Investitionen werden gestützt auf
-Teilabrechnungen geleistet.
-
+Teilzahlungen (Art. 34 SubG) – Subventionen für Funktionsausgaben
+1
+Teilzahlungen von periodischen Subventionen für Funktionsausgaben werden in regelmässigen Abständen, die entsprechend den mutmasslichen tatsächlichen Ausgaben im Voraus bestimmt wurden, geleistet.
+2
+Der Restbetrag wird nach Vorlage und Genehmigung der Jahresrechnung
+oder ausnahmsweise auf der Grundlage einer provisorischen Jahresendabrechnung ausgezahlt.
 4
-
-Subventionsreglement
 
 616.11
 
-2 Der
+Subventionsreglement
 
-Teilzahlungsbetrag ist proportional zum Verhältnis zwischen den
-gemäss Teilabrechnung anrechenbaren und den gemäss genehmigtem
-Kostenvoranschlag insgesamt anrechenbaren Ausgaben.
+Art. 16
+Teilzahlungen (Art. 34 SubG) – Subventionen für Investitionen
+1
+Teilzahlungen von Subventionen für Investitionen werden gestützt auf
+Teilabrechnungen geleistet.
+2
+Der Teilzahlungsbetrag ist proportional zum Verhältnis zwischen den gemäss Teilabrechnung anrechenbaren und den gemäss genehmigtem Kostenvoranschlag insgesamt anrechenbaren Ausgaben.
 3
-Der Restbetrag wird nach Vorlage und Genehmigung der
-Schlussabrechnung ausgezahlt.
-5. Organisation der periodischen Überprüfung der Subventionen (Art.
+Der Restbetrag wird nach Vorlage und Genehmigung der Schlussabrech nung ausgezahlt.
+5
+
+Organisation der periodischen Überprüfung der Subventionen (Art.
 35 SubG)
+
 Art. 17
 Staatsrat
-Staatsrat setzt eine Koordinationskommission für die periodische
-Überprüfung der Subventionen (die Kommission) ein und ernennt ihre
-Mitglieder. Diese Kommission ist administrativ der Finanzdirektion
-angegliedert.
-2 Der Staatsrat genehmigt die von der Kommission vorgeschlagene Planung
-der Überprüfungen und legt auf Antrag der Finanzdirektion die
-Zielsetzungen fest.
-1 Der
-
+1
+Der Staatsrat setzt eine Koordinationskommission für die periodische
+Überprüfung der Subventionen (die Kommission) ein und ernennt ihre Mitglieder. Diese Kommission ist administrativ der Finanzdirektion angeglie dert.
+2
+Der Staatsrat genehmigt die von der Kommission vorgeschlagene Planung
+der Überprüfungen und legt auf Antrag der Finanzdirektion die Zielsetzun gen fest.
 Art. 18
 Betroffene Direktionen
-1 Die betroffenen Direktionen haben die Überprüfung innerhalb des in der
+1
+Die betroffenen Direktionen haben die Überprüfung innerhalb des in der
 Planung festgesetzten Zeitraums durchzuführen.
-2 Sie schaffen zu diesem Zweck die geeigneten Strukturen.
-3 Sie legen der Kommission zu jeder durchgeführten Überprüfung einen
-Bericht vor (Prüfungsbericht).
+2
+Sie schaffen zu diesem Zweck die geeigneten Strukturen.
+3
+Sie legen der Kommission zu jeder durchgeführten Überprüfung einen Bericht vor (Prüfungsbericht).
 Art. 19
-
-Kommission
-a) Zusammensetzung
-Die Kommission besteht aus höchstens 11 Mitgliedern. Zu den
-Kommissionsmitgliedern gehören namentlich:
-a) eine Präsidentin oder ein Präsident, die oder der vom Staatsrat
-bezeichnet wird;
-b) eine Vertreterin oder ein Vertreter jeder betroffenen Direktion, die oder
-der die Überprüfung auf Direktionsstufe koordiniert;
+Kommission – Zusammensetzung
+1
+Die Kommission besteht aus höchstens 11 Mitgliedern. Zu den Kommissionsmitgliedern gehören namentlich:
+a) eine Präsidentin oder ein Präsident, die oder der vom Staatsrat bezeichnet wird;
+b) eine Vertreterin oder ein Vertreter jeder betroffenen Direktion, die
+oder der die Überprüfung auf Direktionsstufe koordiniert;
 c) eine Vertreterin oder ein Vertreter der Finanzverwaltung;
 d) eine Vertreterin oder ein Vertreter des Amtes für Gemeinden.
-Art. 20
-
-b) Befugnisse
-
-Die Kommission:
 
 5
 
-Subventionsreglement
-
 616.11
 
+Subventionsreglement
+
+Art. 20
+Kommission – Befugnisse
+1
+Die Kommission:
 a) schlägt die Weisungen zur Durchführung der Überprüfungen und zur
 Vorlage der Prüfungsberichte vor;
 b) sorgt dafür, dass die Überprüfungen entsprechend diesen Weisungen
 durchgeführt werden;
-c) schlägt jedes Jahr zuhanden des Staatsrats einen aktualisierten
-Überprüfungsplan vor, der sich über vier Jahre erstreckt und angibt,
-welche Subventionen wie eingehend und zu welchem Zeitpunkt zu
-überprüfen sind;
-d) legt dem Staatsrat über die Finanzdirektion einen Jahresbericht mit den
-Ergebnissen der durchgeführten Überprüfungen vor und schlägt ihm
-Massnahmen vor.
+c) schlägt jedes Jahr zuhanden des Staatsrats einen aktualisierten Überprüfungsplan vor, der sich über vier Jahre erstreckt und angibt, welche
+Subventionen wie eingehend und zu welchem Zeitpunkt zu überprüfen
+sind;
+d) legt dem Staatsrat über die Finanzdirektion einen Jahresbericht mit
+den Ergebnissen der durchgeführten Überprüfungen vor und schlägt
+ihm Massnahmen vor.
 Art. 21
-
 Finanzverwaltung
-
-1 Die Finanzverwaltung:
-
+1
+Die Finanzverwaltung:
 a) führt das Sekretariat der Kommission;
-b) unterstützt die Direktionen beim methodischen Vorgehen zur
-Durchführung der Überprüfungen;
+b) unterstützt die Direktionen beim methodischen Vorgehen zur Durchführung der Überprüfungen;
 c) gewährleistet die Ausbildung der betroffenen Personen;
-d) begleitet und überwacht die Überprüfungen in Zusammenarbeit mit der
-Kommission.
-2 Die Finanzverwaltung kann externe Sachverständige beiziehen und sie mit
-der konzeptuellen und methodischen Unterstützung sowie mit der
-Durchführung gewisser Untersuchungen beauftragen.
-6. Schlussbestimmungen
+d) begleitet und überwacht die Überprüfungen in Zusammenarbeit mit
+der Kommission.
+2
+Die Finanzverwaltung kann externe Sachverständige beiziehen und sie mit
+der konzeptuellen und methodischen Unterstützung sowie mit der Durchführung gewisser Untersuchungen beauftragen.
+6
+
+Schlussbestimmungen
+
 Art. 22
-
 Übergangsbestimmungen (Art. 42 Abs. 2 SubG)
-
-1 Die Finanzdirektion erstellt die vollständige und detaillierte Liste aller im
-
+1
+Die Finanzdirektion erstellt die vollständige und detaillierte Liste aller im
 Rechnungsjahr 1999 ausgezahlten Subventionen.
-
-2 Der Staatsrat bestimmt nach Stellungnahme der Finanzdirektion und der
-
+2
+Der Staatsrat bestimmt nach Stellungnahme der Finanzdirektion und der
 betroffenen Direktionen, welche Subventionen nicht auf einer genügenden
 Rechtsgrundlage beruhen und welche davon beizubehalten sind.
-3 Die zuständigen Direktionen werden mit der Ausarbeitung der
-Rechtsgrundlagen für diejenigen Subventionen beauftragt, deren
-Beibehaltung vom Staatsrat bestätigt wurde.
-Art. 23
-
-Inkrafttreten und Veröffentlichung
-
-1 Dieses Reglement tritt am 1. Januar 2001 in Kraft.
+3
+Die zuständigen Direktionen werden mit der Ausarbeitung der Rechtsgrundlagen für diejenigen Subventionen beauftragt, deren Beibehaltung
+vom Staatsrat bestätigt wurde.
 
 6
 
 616.11
 
 Subventionsreglement
+
+Art. 23
+Inkrafttreten und Veröffentlichung
+1
+Dieses Reglement tritt am 1. Januar 2001 in Kraft.
 2
+Es wird im Amtsblatt veröffentlicht und in die Amtliche Gesetzessamm lung aufgenommen.
 
-Es wird im Amtsblatt veröffentlicht
-Gesetzessammlung aufgenommen.
+ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
+Anhang 1:
 
-und
+Verzeichnis der Subventionen (Art. 4)
 
-in
+7
 
-die
+616.11
 
-Amtliche
+Subventionsreglement
 
-———————
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+22.08.2000
+04.12.2001
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+04.02.2003
+15.02.2005
+24.05.2005
+30.08.2005
+14.11.2006
+27.03.2007
+11.02.2008
+11.02.2008
+04.10.2010
+23.11.2010
+30.11.2010
+21.12.2010
+21.06.2011
+21.06.2011
+27.09.2011
+06.03.2012
+06.03.2012
+02.07.2012
+11.12.2012
+04.06.2013
+08.04.2014
+27.05.2014
+19.04.2016
+21.06.2016
+21.06.2016
+11.12.2017
 
-ANHANG
-Verzeichnis der Subventionen (Art. 4 SubR)
+Berührtes Element
+Erlass
+Anhang 1
+Art. 2
+Art. 19
+Art. 21
+Anhang 1
+Art. 19
+Art. 10
+Art. 5
+Anhang 1
+Anhang 1
+Anhang 1
+Art. 10
+Anhang 1
+Art. 8
+Anhang 1
+Anhang 1
+Art. 10
+Art. 10
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Art. 2
+Anhang 1
+Art. 2
+
+Änderungstyp
+Grunderlass
+Inhalt geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+geändert
+Inhalt geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+geändert
+Inhalt geändert
+geändert
+
+Inkrafttreten
+01.01.2001
+01.01.2002
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2005
+01.01.2006
+01.10.2005
+01.01.2007
+01.03.2007
+01.01.2008
+01.01.2008
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.07.2011
+01.07.2011
+01.10.2011
+01.04.2012
+01.04.2012
+01.08.2012
+01.01.2013
+01.07.2013
+01.05.2014
+01.07.2014
+01.08.2016
+01.07.2016
+01.07.2016
+01.01.2018
+
+Quelle (ASF seit 2002)
+BL/AGS 2000 f 525 / d 500
+BL/AGS 2001 f 637 / d 648
+2002_120
+2002_120
+2002_120
+2002_120
+2003_029
+2005_015
+2005_053
+2005_080
+2006_143
+2007_044
+2008_018
+2008_018
+2010_101
+2010_129
+2010_153
+2010_161
+2011_057
+2011_057
+2011_090
+2012_021
+2012_020
+2012_058
+2012_122
+2013_041
+2014_039
+2014_052
+2016_061
+2016_088
+2016_088
+2017_114
+
+Inkrafttreten
+01.01.2001
+01.01.2003
+01.07.2016
+01.01.2018
+01.01.2006
+01.01.2011
+01.01.2005
+01.01.2008
+01.01.2011
+01.07.2011
+01.01.2003
+
+Quelle (ASF seit 2002)
+BL/AGS 2000 f 525 / d 500
+2002_120
+2016_088
+2017_114
+2005_053
+2010_101
+2005_015
+2008_018
+2010_161
+2011_057
+2002_120
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Art. 2
+Art. 2
+Art. 2
+Art. 5
+Art. 8
+Art. 10
+Art. 10
+Art. 10
+Art. 10
+Art. 19
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+22.08.2000
+14.11.2002
+21.06.2016
+11.12.2017
+24.05.2005
+04.10.2010
+15.02.2005
+11.02.2008
+21.12.2010
+21.06.2011
+14.11.2002
+
+8
+
+616.11
+
+Subventionsreglement
+Berührtes Element
+Art. 19
+Art. 21
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+
+Änderungstyp
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+Beschluss
+04.02.2003
+14.11.2002
+04.12.2001
+14.11.2002
+30.08.2005
+14.11.2006
+27.03.2007
+11.02.2008
+23.11.2010
+30.11.2010
+21.06.2011
+27.09.2011
+06.03.2012
+06.03.2012
+02.07.2012
+11.12.2012
+04.06.2013
+08.04.2014
+27.05.2014
+19.04.2016
+21.06.2016
+
+9
+
+Inkrafttreten
+01.01.2003
+01.01.2003
+01.01.2002
+01.01.2003
+01.10.2005
+01.01.2007
+01.03.2007
+01.01.2008
+01.01.2011
+01.01.2011
+01.07.2011
+01.10.2011
+01.04.2012
+01.04.2012
+01.08.2012
+01.01.2013
+01.07.2013
+01.05.2014
+01.07.2014
+01.08.2016
+01.07.2016
+
+Quelle (ASF seit 2002)
+2003_029
+2002_120
+BL/AGS 2001 f 637 / d 648
+2002_120
+2005_080
+2006_143
+2007_044
+2008_018
+2010_129
+2010_153
+2011_057
+2011_090
+2012_020
+2012_021
+2012_058
+2012_122
+2013_041
+2014_039
+2014_052
+2016_061
+2016_088
+
+616.11
+
+Subventionsreglement
+
+ANHANG 1
+Verzeichnis der Subventionen (Art. 4)
 (Subventionen in systematischer Reihenfolge nach Erlassen)
 Subventionskategorien
 FH:
+
 Finanzhilfe
+
 A:
+
 Abgeltung
+
 IB:
+
 Individualbeitrag
+
 114.22.2
-
-115.1
-115.6
-
-121.1
-
-130.5
-
-132.6
 
 Gesetz vom 24. März 2011 über die Integration der
 Migrantinnen
@@ -362,11 +708,21 @@ die
 Rassismusprävention
 Art. 12 Abs. 1: finanzielle Hilfe für Projekte in den
 Bereichen Integration und Rassismusprävention
+
+115.1
+
 …
 Gesetz vom 22. Juni 2001 über die finanzielle
 Beteiligung des Staates an den Wahlkampfkosten
 (BWKG)
+
+115.6
+
 Art. 2: Beitrag an die Wahlkampfkosten
+121.1
+
+130.5
+
 Grossratsgesetz vom 6. September 2006
 Art. 26 Abs. 4 und 169 sowie Buchstabe C des
 Anhangs: Beitrag an die Deckung der Sekretariatsund Betriebskosten der Fraktionen
@@ -376,8 +732,17 @@ Straftaten
 Art. 6 Abs. 1 und 2: Übernahme der Kosten der
 Institutionen, die Aufgaben auf dem Gebiet der Hilfe
 an Opfer von Straftaten erfüllen
+
+132.6
+
 …
 
+141.1.1
+
+…
+
+1
+
 FH
 
 FH
@@ -386,11 +751,10 @@ A
 
 A
 
-7
+616.11
 
 Subventionsreglement
 
-141.1.1
 210.1
 
 411.0.1
@@ -402,7 +766,6 @@ Subventionsreglement
 414.5
 420.1
 
-…
 Einführungsgesetz vom 10. Februar 2012 zum
 Schweizerischen Zivilgesetzbuch (EGZGB)
 Art. 6 Abs. 5: Beitrag an die Finanzierung von
@@ -439,24 +802,27 @@ Infrastrukturen für die betrieblich organisierte
 Weiterbildung
 Art. 67 Abs. 1: Beitrag des Staates für den Erwerb
 und den Bau neuer Infrastrukturen
+Art. 71 Abs. 1: Beiträge für die überbetrieblichen
+Kurse, die berufliche Weiter- und Fortbildung
+2
+
+FH
+FH
+A
+
+A
+
+FH
+
+A
+
+FH
+
+A
+A
+FH
 
 616.11
-
-FH
-FH
-A
-
-A
-
-FH
-
-A
-
-FH
-
-A
-A
-8
 
 Subventionsreglement
 
@@ -473,8 +839,6 @@ Subventionsreglement
 
 482.1
 
-Art. 71 Abs. 1: Beiträge für die überbetrieblichen
-Kurse, die berufliche Weiter- und Fortbildung
 Gesetz vom 14. Februar 2008 über die Stipendien
 und Studiendarlehen (StiG)
 Art. 1: Stipendien und Studiendarlehen für Personen
@@ -497,6 +861,17 @@ kantonsübergreifender,
 nationaler
 oder
 internationaler Bedeutung durch den Staat
+
+IB
+
+FH
+
+FH
+
+IB
+FH
+FH
+
 …
 Gesetz vom 24. Mai 1991 über die kulturellen
 Angelegenheiten
@@ -510,28 +885,19 @@ Gesetz vom 7. November 1991 über den Schutz der
 Kulturgüter
 Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
 Kosten der Erhaltung geschützter Kulturgüter
+Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
+Kosten der Restauration geschützter Kulturgüter
 
-616.11
-FH
-
-IB
-
-FH
-
-FH
-
-IB
-FH
-
-FH
+3
 
 FH
 
 FH
 
 A
+FH
 
-9
+616.11
 
 Subventionsreglement
 
@@ -539,13 +905,6 @@ Subventionsreglement
 
 514.2
 
-52.1
-616.12
-
-721.0.1
-
-Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
-Kosten der Restauration geschützter Kulturgüter
 Art. 33 Bst. d: Beteiligung des Staates an der
 Finanzierung der Einrichtung und des Baus von
 Schutzräumen, die für geschützte Kulturgüter
@@ -563,6 +922,19 @@ Erhaltung der geschützten Alphütten
 Gesetz vom 31. Dezember 1913 zur Subventionierung
 der Schiessübungen
 Art. 1: Subventionen für die Schiessübungen
+
+52.1
+616.12
+
+721.0.1
+
+A
+FH
+
+FH
+
+FH
+
 …
 Verordnung vom 10. Oktober 2006 über bestimmte
 geringfügige Subventionen
@@ -589,68 +961,53 @@ Gemeinden
 getroffene
 ökologische
 Ausgleichsmassnahmen
+Art. 42 Abs. 1 Bst. g: Subventionen für Naturpärke
+und Parkprojekte
+
+4
+
+FH
+
+A
+A
+
+FH
+FH
+FH
+FH
 
 616.11
-FH
-
-A
-FH
-
-FH
-
-FH
-
-FH
-
-A
-
-A
-
-FH
-
-FH
-
-FH
-
-10
 
 Subventionsreglement
 
-741.1
-
-743.0.1
-770.1
-
-780.1
-
-616.11
-
-Art. 42 Abs. 1 Bst. g: Subventionen für Naturpärke
-und Parkprojekte
-FH
 Art. 42 Abs. 1 Bst. h: Subventionen für Massnahmen
 zum Schutz und zur Wiederansiedlung von Arten
-FH/A
 Art. 42 Abs. 1 Bst. i: Subventionen für Information,
 Bildung, Sensibilisierung und Forschung
-FH
 Art. 42 Abs. 1 Bst. j: Subventionen für weitere
 Massnahmen von öffentlichem Interesse für den
 Natur- und Landschaftsschutz
-FH
+741.1
+
 Strassengesetz vom 15. Dezember 1967
 Art. 136 Abs. 1: Beiträge des Staates an die Kosten
 für die Sanierung von gefährlichen Bahnübergängen
-FH
+
+743.0.1
+
 …
+
+770.1
+
 Energiegesetz vom 9. Juni 2000
 Art. 23 Abs. 2: Subventionen für Massnahmen zur
 sparsamen und rationellen Energienutzung und zur
 Nutzung erneuerbarer Energien
-FH
 Art. 24 Abs. 1 und 2: Subventionen für Forschung
 und Entwicklung im Energiebereich
-FH
+
+780.1
+
 Verkehrsgesetz vom 20. September 1994
 Art. 35 Bst. a: Beiträge für die Untersuchungen, die
 für die Erstellung der Rahmenentwürfe und die
@@ -659,7 +1016,6 @@ der
 Investitionen
 im
 Verkehrsbereich notwendig sind
-FH
 Art.
 36:
 Beiträge
@@ -667,13 +1023,10 @@ für
 Investitionen
 der
 Transportunternehmen des Regionalverkehrs
-FH
 Art. 37: Beiträge für die von regionalen
 Verkehrsverbunden vorgesehenen Investitionen
-FH
 Art. 39 und 40 Abs. 1: Betriebsbeiträge an
 Transportunternehmen des Regionalverkehrs
-A
 Art.
 41
 Abs.
@@ -682,12 +1035,31 @@ Betriebsbeiträge
 an
 Transportunternehmen mit einem Leistungsauftrag
 eines Regionalverbunds
-FH
 Art. 42 Abs. 1: Beiträge an interkantonale
 Tarifverbunde
+Art. 43 Abs. 1: Beiträge zur Anschaffung von
+Spezialfahrzeugen für den Behindertentransport
+
+5
+
+FH/A
+FH
 FH
 
-11
+FH
+
+FH
+FH
+
+FH
+FH
+FH
+A
+FH
+FH
+FH
+
+616.11
 
 Subventionsreglement
 
@@ -695,14 +1067,6 @@ Subventionsreglement
 
 812.1
 
-812.18
-821.0.1
-
-822.0.1
-823.1
-
-Art. 43 Abs. 1: Beiträge zur Anschaffung von
-Spezialfahrzeugen für den Behindertentransport
 Gesetz vom 7. September 2011 über belastete
 Standorte
 Art. 28: Beiträge für die Untersuchung,
@@ -737,7 +1101,13 @@ von
 Fliessgewässern
 Art. 54: Beiträge an Bauwerke für die konzessionierte
 Schifffahrt
+
+812.18
+
 …
+
+821.0.1
+
 Gesundheitsgesetz vom 16. November 1999
 Art. 28 Abs. 2: Subventionen an Projekte zur
 Gesundheitsförderung und Prävention und an die auf
@@ -747,30 +1117,36 @@ Ausund
 Weiterbildungsprogramme
 im
 Gesundheitssektor
+
+822.0.1
+823.1
+
 …
 Gesetz vom 8. September 2005 über die Hilfe und
 Pflege zu Hause (HPflG)
+Art. 16 Abs. 2: Beiträge für die Hilfe und Pflege zu
+Hause
+Art. 17: Subventionen für weitere Massnahmen für
+den Verbleib zu Hause
+6
+
+A
+A
+A
+
+A
+FH
+FH
+FH
+FH
+
+FH
+FH
+
+A
+FH
 
 616.11
-FH
-
-A
-A
-A
-
-A
-
-FH
-FH
-
-FH
-FH
-
-FH
-
-FH
-
-12
 
 Subventionsreglement
 
@@ -780,13 +1156,6 @@ Subventionsreglement
 
 834.2.1
 
-834.2.2
-835.1
-
-Art. 16 Abs. 2: Beiträge für die Hilfe und Pflege zu
-Hause
-Art. 17: Subventionen für weitere Massnahmen für
-den Verbleib zu Hause
 Sozialhilfegesetz vom 14. November 1991
 Art. 32: Sozialhilfebeiträge an die Gemeinden für
 Personen mit Wohnsitz im Kanton
@@ -813,6 +1182,26 @@ Betagte
 Art. 22 Abs. 1: Beiträge an die Betreuungskosten in
 Pflegeheimen
 Art. 27 Abs. 3: Finanzhilfen für die Tagesstätten
+
+834.2.2
+835.1
+
+835.5
+
+7
+
+an
+
+A
+
+A
+IB
+
+FH
+
+IB
+FH
+
 ...
 Gesetz
 vom
@@ -827,45 +1216,6 @@ Art. 9 Abs. 1: Finanzieller Beitrag für vorschulische
 Betreuungseinrichtungen
 Art. 13 Abs. 1 und 2: Finanzieller Beitrag für
 besondere Betreuung
-
-616.11
-A
-FH
-
-A
-
-A
-
-A
-IB
-
-FH
-
-IB
-FH
-
-FH
-FH
-
-13
-
-Subventionsreglement
-
-835.5
-
-836.1
-
-836.3
-
-841.3.1
-
-842.1.1
-
-842.2.4
-866.1.1
-
-866.1.4
-
 Art. 14 Abs. 1 und 15 Abs.1: Beiträge für die
 Grundausbildung
 und
@@ -881,9 +1231,37 @@ Art.
 Bst.
 e:
 Subventionen
-an
-die
 Jugendorganisationen
+
+A
+
+die
+
+FH
+FH
+
+FH
+
+FH
+
+616.11
+
+Subventionsreglement
+
+836.1
+
+836.3
+
+841.3.1
+
+842.1.1
+
+842.2.4
+866.1.1
+
+866.1.4
+87.2
+
 Art. 27 Abs. 1: Finanzielle Unterstützung von
 Massnahmen der sozialpädagogischen Betreuung im
 Familienumfeld
@@ -910,57 +1288,50 @@ Ausführungsgesetz vom 24. November 1995 zum
 Bundesgesetz über die Krankenversicherung (KVGG)
 Art. 10 Abs.1: Subventionen zur Prämienverbilligung
 in der Krankenversicherung
+
+FH
+
+IB
+
+IB
+IB
+
+IB
+
+IB
+
 …
 Gesetz vom 6. Oktober 2010 über die Beschäftigung
 und den Arbeitsmarkt (BAMG)
 Art. 79 Abs. 1: Subventionen für die kantonalen
 Massnahmen zur beruflichen Eingliederung von
 Stellensuchenden und Arbeitslosen
+
+FH
+
 …
-
-616.11
-
-FH
-
-FH
-
-FH
-
-IB
-
-IB
-IB
-
-IB
-
-IB
-
-FH
-
-14
-
-Subventionsreglement
-
-87.2
-
-900.1
-
-900.3
-
-901.1
-910.1
-
-910.11
-
-Gesetz vom 26. September 1985 über die
+Gesetz vom 26. September 1985 über
 Sozialwohnbauförderung
 Art.
 5
 Abs.
 1:
 Zusatzhilfe
-zur
 Sozialwohnbauförderung
+
+FH
+
+8
+
+die
+zur
+
+616.11
+
+Subventionsreglement
+
+900.1
+
 Gesetz vom 3. Oktober 1996 über die
 Wirtschaftsförderung (WFG)
 Art. 7 Abs. 1 und 11: Finanzielle Beiträge für die
@@ -972,6 +1343,16 @@ der regionalen Attraktivität
 Art. 15 Abs. 2: Beiträge für den Erwerb und die
 Erschliessung von Grundstücken, für den Erwerb,
 den Bau und die Bereitstellung von Gebäuden
+
+900.3
+
+901.1
+910.1
+
+910.11
+
+914.10.11
+
 …
 Art. 19b Abs. 2: Finanzielle Beiträge für Initiativen,
 Programme und Projekte für die regionale Innovation
@@ -979,13 +1360,29 @@ Dekret vom 20. November 1997 über die Förderung
 von regionalen Gründerzentren
 Art. 1 Abs. 1: Beiträge für die Schaffung von
 regionalen Gründerzentren
+
+FH
+FH
+FH
+FH
+
+FH
+
+FH
+
 …
 Gesetz vom 3. Oktober 2006 über die Landwirtschaft
 (LandwG)
 Art. 16 ff.: Landwirtschaftsfonds
 Art. 23 ff.: Förderung und wirtschaftliche
 Entwicklung
+
+FH
+
 Art. 30 ff.: Sömmerungsbeiträge
+
+FH
+
 Art. 35 ff.: Anbaumethoden und -techniken
 Art.
 39:
@@ -996,35 +1393,32 @@ in
 Schwierigkeiten
 Landwirtschaftsreglement (LandwR) vom 27. März
 2007
+
+FH
+
 Art. 5: Marktentlastung
+
+FH
+
+Tierseuchenverordnung vom 8. April 2014 (TiersV)
+Art.
+18:
+finanzielle
+Unterstützung
+für
+Tiergesundheitsdienste
+
+FH
+
+9
+
+FH
+
+FH
 
 616.11
 
-FH
-
-FH
-FH
-FH
-
-FH
-
-FH
-
-FH
-
-FH
-FH
-FH
-FH
-FH
-
-FH
-
-15
-
 Subventionsreglement
-
-914.10.11
 
 914.10.6
 
@@ -1034,13 +1428,6 @@ Subventionsreglement
 
 921.1
 
-Tierseuchenverordnung vom 8. April 2014 (TiersV)
-Art.
-18:
-finanzielle
-Unterstützung
-für
-Tiergesundheitsdienste
 Ausführungsgesetz vom 22. Mai 1997 zur
 Bundesgesetzgebung über die Entsorgung tierischer
 Abfälle
@@ -1086,25 +1473,31 @@ Nichtschutzwald, die Förderung der vermehrten
 Verwendung von einheimischem Holz, die Beratung
 der Waldeigentümerinnen und Waldeigentümer und
 die Signalisation von Waldstrassen
+Art. 64b: Subventionen für den Schutz vor
+Naturereignissen
+Art. 64c: Subventionen für Schutzwälder
+
+10
+
+A
+
+A
+
+FH
+A
+A
+FH
+
+FH
+A
+A
 
 616.11
 
-FH
-
-A
-
-A
-
-FH
-A
-A
-FH
-
-FH
-16
-
 Subventionsreglement
 
+Art. 64d: Subventionen für die biologische Vielfalt
+des Waldes
 922.11
 
 923.1
@@ -1115,11 +1508,6 @@ Subventionsreglement
 
 97.1
 
-Art. 64b: Subventionen für den Schutz vor
-Naturereignissen
-Art. 64c: Subventionen für Schutzwälder
-Art. 64d: Subventionen für die biologische Vielfalt
-des Waldes
 Art. 64e: Subventionen für die Waldwirtschaft
 Gesetz vom 14. November 1996 über die Jagd sowie
 den Schutz wildlebender Säugetiere und Vögel und
@@ -1148,28 +1536,19 @@ Art. 10: Finanzhilfen zur Unterstützung von
 Projekten privater und öffentlicher Institutionen, die
 den Zielen des Gesetzes entsprechen
 
-616.11
-A
-A
-FH
-FH
-
-A
+11
 
 FH
-
 FH
 
 A
+
+FH
+
+FH
+
+A
 FH
 FH
 
 FH
-
-17
-
-Subventionsreglement
-
-616.11
-
-18
