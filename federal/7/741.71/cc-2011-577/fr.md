@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/577"
 title: "Loi fédérale du 19 mars 2010 concernant la redevance pour l'utilisation des routes nationales (Loi sur la vignette autoroutière, LVA)"
 short: "LVA"
 lang: "fr"
-version: "2011-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/577/20111201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-577-20111201-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/577/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-577-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des routes nationales*
 741.71
 
 (Loi sur la vignette autoroutière, LVA)
-du 19 mars 2010 (Etat le 1er décembre 2011)
+du 19 mars 2010 (Etat le 1er janvier 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 86, al. 2, de la Constitution1,
@@ -34,13 +34,13 @@ Objet
 
 La présente loi règle la perception de la redevance pour l’utilisation des routes
 nationales (redevance).
-Art. 2
+Art. 23
 
 Champ d’application
 
 La redevance est perçue pour l’utilisation des routes nationales de première et de
-deuxième classe (routes nationales soumises à la redevance) définies par l’arrêté
-fédéral du 21 juin 1960 sur le réseau des routes nationales3.
+deuxième classes (routes nationales soumises à la redevance) définies par l’arrêté
+fédéral du 10 décembre 2012 sur le réseau des routes nationales4.
 
 Section 2
 
@@ -54,7 +54,7 @@ Objet de la redevance
 
 en Suisse ou à l’étranger qui empruntent les routes nationales soumises à la redevance.
 2 Elle n’est pas perçue pour les véhicules soumis à la redevance prévue par la loi du
-19 décembre 1997 relative à une redevance sur le trafic des poids lourds4.
+19 décembre 1997 relative à une redevance sur le trafic des poids lourds5.
 
 RO 2011 4105
 *
@@ -64,8 +64,12 @@ RS 101
 2
 FF 2008 1215
 3
-RS 725.113.11
+Nouvelle teneur selon l’annexe ch. II 6 de la LF du 30 sept. 2016 sur le fonds pour les
+routes nationales et pour le trafic d’agglomération, en vigueur depuis le 1er janv. 2020
+(RO 2017 6825; FF 2015 1899).
 4
+FF 2017 7391
+5
 RS 641.81
 
 1
@@ -101,8 +105,7 @@ d’incendie et d’accident;
 
 d.
 
-les véhicules d’organisations intergouvernementales avec lesquelles le
-Conseil fédéral a passé un accord de siège;
+les véhicules d’organisations intergouvernementales avec lesquelles le Conseil fédéral a passé un accord de siège;
 
 e.
 
@@ -140,10 +143,10 @@ l.
 les véhicules munis de plaques professionnelles suisses pour les courses
 exécutées durant les jours ouvrables.
 
-2 La Direction générale des douanes peut exonérer de la redevance d’autres véhicu-
+2 La Direction générale des douanes peut exonérer de la redevance d’autres véhi-
 
-les lorsque cela est justifié, notamment sur la base de traités internationaux ou pour
-des raisons humanitaires.
+cules lorsque cela est justifié, notamment sur la base de traités internationaux ou
+pour des raisons humanitaires.
 3 Elle peut suspendre l’assujettissement à la redevance sur des tronçons de routes
 
 nationales lorsque la police ordonne une déviation du trafic, en tout ou partie, sur de
@@ -157,7 +160,7 @@ redevance.
 
 2
 
-Loi sur la vignette autoroutière
+L sur la vignette autoroutière
 
 Section 3
 
@@ -213,12 +216,12 @@ Utilisation du produit de la redevance
 Art. 10
 1 Le produit net de la redevance est utilisé selon les dispositions de la loi fédérale du
 
-22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire5.
+22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire6.
 2 Le produit net correspond au produit après déduction des indemnités prévues par
 
 l’art. 19.
 
-5
+6
 
 RS 725.116.2
 
@@ -245,13 +248,12 @@ b.
 
 les cantons, sur le territoire suisse.
 
-Art. 12
+Art. 127
 
 Sûreté
 
-Si une personne non domiciliée en Suisse conteste, lors d’un contrôle, l’assujettissement à la redevance ou qu’elle ne paie pas immédiatement la redevance et, le cas
-échéant, l’amende, elle doit déposer les montants correspondants ou fournir une
-autre sûreté appropriée.
+Si une personne non domiciliée en Suisse conteste, lors d’un contrôle, l’assujettissement à la redevance ou qu’elle ne paie pas immédiatement la redevance, elle doit
+déposer les montants correspondants ou fournir une autre sûreté appropriée.
 
 Section 6
 
@@ -272,27 +274,34 @@ Dispositions pénales
 
 Art. 14
 
-Contraventions
+Délits et contraventions8
 
 1 Quiconque, en violation des art. 3 à 5, 7 et 8, emprunte, intentionnellement ou par
 
 négligence, une route nationale soumise à la redevance au volant d’un véhicule ou
 utilise la vignette de manière contraire à ces dispositions est puni d’une amende de
 200 francs.
-2 Si le véhicule n’a pas pu être arrêté ou que le conducteur n’a pas pu être identifié,
+2 …9
+3 L’art. 245 du code pénal10 est applicable.
 
-l’amende d’ordre est envoyée au détenteur du véhicule.
-3 L’art. 245 du code pénal6 est applicable.
-
-6
+7
+8
+9
+10
 
 4
 
+Nouvelle teneur selon l’annexe ch. II 2 de la L du 18 mars 2016 sur les amendes d’ordre,
+en vigueur depuis le 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015 909).
+Nouvelle teneur selon l’annexe ch. II 2 de la L du 18 mars 2016 sur les amendes d’ordre,
+en vigueur depuis le 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015 909).
+Abrogé par l’annexe ch. II 2 de la L du 18 mars 2016 sur les amendes d’ordre, avec effet
+au 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015 909).
 RS 311.0
 
-Loi sur la vignette autoroutière
+L sur la vignette autoroutière
 
-Art. 15
+Art. 1511
 
 741.71
 
@@ -300,13 +309,14 @@ Poursuite pénale par l’AFD
 
 1 L’AFD poursuit et juge les contraventions qui relèvent de sa compétence (art. 11,
 
-let. a). Elle transmet au tribunal compétent les cas d’infraction à l’art. 245 du code
-pénal7.
-2 Elle peut infliger l’amende en procédure simplifiée conformément à l’art. 16, al. 2.
-3 Si le contrevenant refuse la procédure simplifiée ou qu’il ne paie pas l’amende
+let. a). Les infractions à l’art. 245 du code pénal12 sont poursuivies et jugées par les
+cantons.
+2 La procédure est régie par la loi du 18 mars 2016 sur les amendes d’ordre13.
+3 Si
 
-dans un délai de 30 jours, l’AFD poursuit et juge la contravention conformément à la
-loi fédérale du 22 mars 1974 sur le droit pénal administratif8.
+le prévenu refuse la procédure de l’amende d’ordre ou qu’il ne paie pas
+l’amende dans un délai de 30 jours, l’AFD poursuit et juge la contravention conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif14.
+
 Art. 16
 
 Poursuite pénale par les cantons
@@ -316,16 +326,7 @@ Poursuite pénale par les cantons
 cantons poursuivent les contraventions qui relèvent de leur compétence
 (art. 11, let. b).
 
-2 Les agents de police habilités à prononcer des amendes d’ordre dans le cadre de la
-
-circulation routière peuvent infliger une amende en procédure simplifiée. L’amende
-est payée immédiatement ou dans un délai de 30 jours; une fois payée, elle a force
-de chose jugée. En procédure simplifiée, aucun frais n’est mis à la charge du contrevenant. Le Conseil fédéral détermine les indications qui doivent figurer dans le
-formulaire relatif aux amendes d’ordre infligées en procédure simplifiée.
-3 Si le contrevenant refuse la procédure simplifiée ou s’il ne paie pas l’amende dans
-
-un délai de 30 jours, la procédure cantonale ordinaire prévue pour les contraventions
-est applicable.
+2 et 3 …15
 4 Le produit des amendes revient aux cantons.
 
 Art. 17
@@ -351,24 +352,36 @@ dont la vignette doit être apposée.
 lière avec des autorités étrangères en vue d’assurer la perception de la redevance.
 3 Le Département fédéral des finances peut, par contrat, transmettre à des tiers,
 
-entièrement ou partiellement, le contrôle et la poursuite pénale en procédure simplifiée.
+entièrement ou partiellement, le contrôle et la poursuite pénale dans la procédure de
+l’amende d’ordre.16
+4 L’AFD et les cantons peuvent, par contrat, transmettre à des tiers, entièrement ou
 
-7
-8
+partiellement, la perception de la redevance.
+11
 
+12
+13
+14
+15
+16
+
+Nouvelle teneur selon l’annexe ch. II 2 de la L du 18 mars 2016 sur les amendes d’ordre,
+en vigueur depuis le 1er janv. 2020, sous réserve de l’al. 1 en vigueur depuis le
+1er janv. 2018 (RO 2017 6559, 2019 527; FF 2015 909).
 RS 311.0
+RS 314.1
 RS 313.0
+Abrogés par l’annexe ch. II 2 de la L du 18 mars 2016 sur les amendes d’ordre, avec effet
+au 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015 909).
+Nouvelle teneur selon l’annexe ch. II 2 de la L du 18 mars 2016 sur les amendes d’ordre,
+en vigueur depuis le 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015 909).
 
 5
 
 741.71
+Art. 19
 
 Circulation routière
-
-4 L’AFD et les cantons peuvent, par contrat, transmettre à des tiers, entièrement ou
-
-partiellement, la perception de la redevance.
-Art. 19
 
 Indemnisation
 
@@ -380,9 +393,9 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er décembre 20119
+Date de l’entrée en vigueur: 1er décembre 201117
 
-9
+17
 
 6
 
