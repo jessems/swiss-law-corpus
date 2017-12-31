@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "161.1"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/123725/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/123732/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22254"
 format: "pdf"
 ---
@@ -28,8 +28,8 @@ Verordnung ist die Direktion der Justiz und des Innern.
 § 2. 1 Die Stimmregister werden durch die politischen Gemein- Stimmregister
 den geführt.
 a. Zuständigkeit
-2 Stimmregisterführerin oder Stimmregisterführer ist die Gemeindeschreiberin oder der Gemeindeschreiber. Der Gemeinderat kann eine
-andere Mitarbeiterin oder einen andern Mitarbeiter der Gemeindeverwaltung bezeichnen.
+2 Stimmregisterführerin oder Stimmregisterführer ist die Gemeindeschreiberin oder der Gemeindeschreiber. Der Gemeindevorstand kann
+eine andere Gemeindeangestellte oder einen anderen Gemeindeangestellten bezeichnen.21
 § 2 a.18 1 Die Stadt Zürich führt das Stimmregister für Ausland- b. Auslandschweizerinnen und Auslandschweizer, die gemäss den bundesrecht- schweizerinnen
 und Auslandlichen Bestimmungen im Kanton Zürich stimmberechtigt sind.
 schweizer
@@ -43,7 +43,7 @@ a. Schweizer Bürgerinnen oder Schweizer Bürger sind,
 b. das 18. Altersjahr zurückgelegt haben,
 c. in der Gemeinde politischen Wohnsitz gemäss Art. 3 des Bundesgesetzes über die politischen Rechte4 und Art. 1 der eidgenössischen Verordnung über die politischen Rechte5 haben und
 
-1. 10. 14 - 86
+1. 1. 18 - 99
 
 1
 
@@ -61,7 +61,7 @@ gemäss dem Recht der anerkannten kirchlichen Körperschaften
 stimm- und wahlberechtigt sind.
 d.19 Angaben
 
-§ 4. 1 Das Stimmregister enthält über jede Person folgende Angaben:
+§ 4.24 1 Das Stimmregister enthält über jede Person folgende Angaben:
 a. Name, Vorname und Geschlecht,
 b. Geburtsdatum,
 c. Adresse,
@@ -69,19 +69,15 @@ d. Heimatgemeinden und Heimatkantone,
 e.12 Umfang der Stimmberechtigung,
 f.
 Zugehörigkeit zu einem Stimmkreis gemäss § 17 GPR.
-2 Bei Auslandschweizerinnen und Auslandschweizern gibt das
-Stimmregister zudem an, wann die Anmeldung oder deren Erneuerung im Sinne von Art. 3, 7 und 16 der Verordnung über die politischen
-Rechte der Auslandschweizer7 abläuft.
-3 Das Stimmregister beruht soweit möglich auf den Daten des Einwohnerregisters.
+2 Das Stimmregister beruht soweit möglich auf den Daten des Einwohnerregisters.
 
 e.19 Eintragungen
 
 § 5. 1 Vor einer Wahl oder Abstimmung werden Eintragungen bis
 zum fünften Vortag des Wahl- oder Abstimmungstages vorgenommen,
 wenn feststeht, dass die Voraussetzungen für die Teilnahme am Abstimmungstag erfüllt sind.
-2 Für stimmberechtigte Auslandschweizerinnen und Auslandschweizer wird das Register nach den Bestimmungen des Bundesgesetzes über
-die politischen Rechte der Auslandschweizer6 und der entsprechenden
-Verordnung geführt.
+2 Für stimmberechtigte Auslandschweizerinnen und Auslandschweizer wird das Register nach den Bestimmungen des Auslandschweizergesetzes vom 26. September 20148 und der dazugehörigen Verordnung9
+geführt.24
 3 Will eine Fahrende oder ein Fahrender die politischen Rechte in
 der Heimatgemeinde ausüben, so bestätigt sie oder er schriftlich, in
 keiner andern Gemeinde politischen Wohnsitz zu haben. Die Registerführerin oder der Registerführer prüft, ob die oder der Fahrende nicht
@@ -92,15 +88,17 @@ f.19 Auskunftserteilung
 § 6. Auf Anfrage erhalten Stimmberechtigte Auskunft über die
 Stimmberechtigung und Wählbarkeit einer bestimmten Person.
 
+g.19 Mitteilungspflicht
+
+§ 7.15 Die Kindes- und Erwachsenenschutzbehörde meldet dem
+Stimmregister
+a. bei umfassenden Beistandschaften wegen dauernder Urteilsunfähigkeit der betroffenen Personen:
 2
 
 Verordnung über die politischen Rechte (VPR)
 
 161.1
 
-§ 7.15 Die Kindes- und Erwachsenenschutzbehörde meldet dem g.19 Mitteilungspflicht
-Stimmregister
-a. bei umfassenden Beistandschaften wegen dauernder Urteilsunfähigkeit der betroffenen Personen:
 1. die Anordnung, die Übertragung, die Übernahme oder die Aufhebung der Beistandschaft,
 2. die Verlegung des Wohnsitzes der betroffenen Person innerhalb des Kindes- und Erwachsenenschutzkreises;
 b. bei Vorsorgeaufträgen wegen dauernder Urteilsunfähigkeit der
@@ -126,7 +124,7 @@ schreibfähige Person eine andere stimmberechtigte Person beauftragen, für sie 
 2 Die beauftragte Person ergänzt die Erklärung mit ihrem Namen
 und ihrer Unterschrift, ferner mit einem Zusatz, der das Vertretungsverhältnis offen legt, wie «in Vertretung» oder «im Auftrag».
 
-1. 10. 14 - 86
+1. 1. 18 - 99
 
 3
 
@@ -217,7 +215,7 @@ Stimmabgabe
 len wird der Urnendienst von Mitgliedern des Wahlbüros versehen.
 im Abstimmungslokal
 
-1. 10. 14 - 86
+1. 1. 18 - 99
 
 5
 
@@ -302,28 +300,31 @@ Verordnung
 Kehrordnung
 der Erneuerungswahlen
 
-a. Nationalrat, Ständerat
+a.
+b.
+c.
+
+Nationalrat, Ständerat
 4 Jahre
 2007
-b. Kantonsrat, Regierungsrat
+Kantonsrat, Regierungsrat
 4 Jahre
 2007
-c. Bezirksbehörden sowie Staatsanwältinnen
-und Staatsanwälte
-4 Jahre
+Bezirksbehörden sowie Staats4 Jahre
 2005
+anwältinnen und Staatsanwälte
 d. Bezirksgerichte
 6 Jahre
 2008
 e. Notarinnen und Notare
 4 Jahre
 2006
-f. Gemeindebehörden,
-Grosser Gemeinderat
-4 Jahre
+f.21 Gemeindebehörden, Gemeinde4 Jahre
 2006
-g. Friedensrichterinnen und Friedensrichter 6 Jahre
+parlament
+g. Friedensrichterinnen und Friedens6 Jahre
 2009
+richter
 h. . . .14
 2 Die Erneuerungswahlen für die Zürcher Mitglieder des Nationalrates und des Ständerates finden am zweitletzten Sonntag im Oktober statt (Art. 19 Abs. 1 Bundesgesetz über die politischen Rechte vom
 17. Dezember 19764; Art. 82 Abs. 2 KV2).
@@ -346,7 +347,7 @@ c. Parteizugehörigkeit.
 Vornamen, Geburtsdatum und Adresse an und fügen ihre Unterschrift
 hinzu.
 
-1. 10. 14 - 86
+1. 1. 18 - 99
 
 7
 
@@ -436,7 +437,7 @@ b. briefliche Stimmabgabe:
 3. Information über den Zeitpunkt der letzten Leerung des Briefkastens und Postfachs der Gemeindeverwaltung, wenn der
 Zeitpunkt vorverlegt ist (§ 70 Abs. 2 GPR),
 
-1. 10. 14 - 86
+1. 1. 18 - 99
 
 9
 
@@ -472,22 +473,24 @@ Wahlen
 zur stillen Wahl noch zum Einsatz gedruckter Wahlvorschläge, so kann
 die wahlleitende Behörde beschliessen, den Wahlunterlagen ein Beiblatt beizulegen. Auf dem Beiblatt werden die nach Ablauf der zweiten Frist definitiv Vorgeschlagenen aufgeführt.
 2 Ist für die Wahl eines Gemeindeorgans kein Vorverfahren vorgesehen, so kann die wahlleitende Behörde den Einsatz eines Beiblatts
-beschliessen. Mit der Anordnung der Wahl setzt sie eine Frist von
-mindestens sieben Tagen an, innert der sich Personen melden können,
-die auf dem Beiblatt aufgeführt sein möchten. Die Personen geben die
-Angaben gemäss § 24 Abs. 1 und 2 bekannt. Die wahlleitende Behörde
-prüft diese Angaben gemäss § 25.
+beschliessen. Ist der Einsatz eines Beiblatts beschlossen oder in der
+Gemeindeordnung vorgeschrieben, setzt die wahlleitende Behörde
+mit der Anordnung der Wahl eine Frist von mindestens sieben Tagen
+an, innert der sich Personen melden können, die auf dem Beiblatt aufgeführt sein möchten. Die Personen geben die Angaben gemäss § 24
+Abs. 1 und 2 bekannt. Die wahlleitende Behörde prüft diese Angaben
+nach § 25.21
 3 Auf dem Beiblatt werden die Namen der Kandidierenden in alphabetischer Reihenfolge geordnet und mit den Angaben gemäss § 26
 Abs. 1 ergänzt.
-4 Auf dem Beiblatt wird ausdrücklich erwähnt, dass dieses nicht als
-Wahlzettel verwendet werden darf und dass die Stimme auch andern
-wahlfähigen Personen gegeben werden kann.
 
 10
 
 Verordnung über die politischen Rechte (VPR)
 
 161.1
+
+4 Auf dem Beiblatt wird ausdrücklich erwähnt, dass dieses nicht als
+Wahlzettel verwendet werden darf und dass die Stimme auch andern
+wahlfähigen Personen gegeben werden kann.
 
 § 32. Wer während der letzten vier Wochen vor einem Urnengang Wohnsitzden politischen Wohnsitz wechselt, erhält am neuen Wohnsitz die wechsel
 Wahl- und Abstimmungsunterlagen nur gegen den Nachweis, dass er
@@ -518,7 +521,7 @@ Antwortkuverts werden sicher verwahrt.
 2 Werden die Antwortkuverts ungeöffnet in die Urne gelegt, so a. Ohne Vorbearbeitung
 wird deren Zahl täglich gezählt oder geschätzt und im Protokoll festgehalten.
 
-1. 10. 14 - 86
+1. 1. 18 - 99
 
 11
 
@@ -612,7 +615,7 @@ a. die brieflich eingegangenen, gültig eingelegten Wahlzettel mit einem
 Kontrollstempel versehen;
 b. die in die Urne gelegten Wahlzettel, die keinen entsprechenden
 Kontrollstempel aufweisen, mit «ungültig eingelegt» bezeichnet.
-1. 10. 14 - 86
+1. 1. 18 - 99
 
 13
 
@@ -702,7 +705,7 @@ nicht gewählt, und die Differenz zwischen ihrer Stimmenzahl und
 dem absoluten Mehr beträgt weniger als 0,8 Prozent des absoluten
 Mehrs.
 
-1. 10. 14 - 86
+1. 1. 18 - 99
 
 15
 
@@ -797,7 +800,7 @@ c. in einer Tabelle den Sitzanspruch jedes Wahlkreises und jeder Listengruppe, d
 die Listengruppen-Divisoren und die jeder Liste zugewiesene Zahl
 von Sitzen,
 d. die Namen der gewählten Mitglieder des Kantonsrates.
-1. 10. 14 - 86
+1. 1. 18 - 99
 
 17
 
@@ -806,7 +809,12 @@ d. die Namen der gewählten Mitglieder des Kantonsrates.
 Verordnung über die politischen Rechte (VPR)
 
 10. Weitere Wahlen
-§ 59.14
+Ständerat
+
+§ 59.14, 23 Der Versand des Stimmmaterials an Auslandschweizerinnen und Auslandschweizer und deren Stimmabgabe an der Urne
+richten sich nach Art. 12 und 13 der Auslandschweizerverordnung vom
+7. Oktober 20159.
+
 Nationalrat
 
 § 60. Die Bereinigungsfrist gemäss Art. 29 Abs. 4 des Bundesgesetzes über die politischen Rechte endet am dritten Montag nach
@@ -846,23 +854,20 @@ so bildet ein jedes Gegenstand einer eigenen Unterschriftenliste. Unterschriften
 aufgeführt werden, sofern sie für die Einreichung voneinander getrennt
 werden können.
 
-Prüfung
-der Unterzeichnungen
-
-§ 65.12 1 Bei der Prüfung der Unterzeichnungen der Unterschriftenlisten verfahren die Stimmregisterführenden nach den Vorgaben
-von Art. 19 Abs. 2 und 3 der eidgenössischen Verordnung über die politischen Rechte5.
 18
 
 Verordnung über die politischen Rechte (VPR)
 
 161.1
 
+§ 65.12 1 Bei der Prüfung der Unterzeichnungen der Unterschrif- Prüfung
+tenlisten verfahren die Stimmregisterführenden nach den Vorgaben der Untervon Art. 19 Abs. 2 und 3 der eidgenössischen Verordnung über die poli- zeichnungen
+tischen Rechte5.
 2 Die Stimmregisterführenden bescheinigen die Zahl der gültigen
 Unterzeichnungen der ihnen zur Prüfung unterbreiteten Unterschriftenlisten. Sie datieren die Bescheinigung, unterschreiben sie und senden die geprüften Listen zurück.
 3 Die Stimmregisterführenden wahren das Stimmgeheimnis.
 4 Ist eine Initiative nicht zustande gekommen, erhalten die Mitglieder des Initiativkomitees und die betroffenen Unterzeichnenden Einsicht in die Unterschriftenlisten, soweit es zur Wahrung ihrer Rechte
 erforderlich ist.
-
 § 65 a.12 1 Hat der Regierungsrat beantragt, eine Initiative in der Behandlung
 Form des ausgearbeiteten Entwurfs für vollständig ungültig zu erklä- im Kantonsrat
 ren, entscheidet der Kantonsrat darüber innert der Frist nach § 130 a. Ausformulierte Initiativen
@@ -884,19 +889,20 @@ ihm der Regierungsrat innert 16 Monaten nach Einreichung der Initiative Bericht 
 Gegenvorschlag zur Umsetzungsvorlage auszuarbeiten, so unterbreitet
 ihm der Regierungsrat innert 19 Monaten nach Einreichung der Initiative Bericht und Antrag über die Umsetzungsvorlage sowie den
 Gegenvorschlag. Der Kantonsrat beschliesst darüber innert 29 Monaten nach Einreichung der Initiative.
-§ 65 c.12 1 Die Staatskanzlei teilt der zuständigen Direktion den Information und
-Beginn der Sammelfrist einer Volksinitiative mit. Die zuständige Direk- Terminplanung
-tion teilt der Staatskanzlei mit, welche Form die Initiative aufweist
-(Art. 25 Abs. 1 KV2).
 
-1. 10. 14 - 86
+1. 1. 18 - 99
 
 19
 
 161.1
+Information und
+Terminplanung
 
 Verordnung über die politischen Rechte (VPR)
 
+§ 65 c.12 1 Die Staatskanzlei teilt der zuständigen Direktion den
+Beginn der Sammelfrist einer Volksinitiative mit. Die zuständige Direktion teilt der Staatskanzlei mit, welche Form die Initiative aufweist
+(Art. 25 Abs. 1 KV2).
 2 Die Direktion der Justiz und des Innern teilt der Staatskanzlei die
 Einreichung der Unterschriftenlisten für eine Volksinitiative mit.
 3 Die Staatskanzlei erstellt für jede eingereichte Volksinitiative
@@ -906,8 +912,8 @@ Direktion über die Terminplanung in Kenntnis. Diese ist öffentlich einsehbar.
 der Geschäftsleitung des Kantonsrates eine von den vorstehenden
 Bestimmungen abweichende Terminplanung festlegen. Sie beachtet
 dabei die Fristvorgaben der Verfassung2.
-
 §§ 65 d–65 f.13
+
 Rückzug der
 Volksinitiative
 
@@ -939,17 +945,67 @@ Verordnung über die politischen Rechte (VPR)
 
 161.1
 
-V. Teil: Straf- und Schlussbestimmungen12
-§ 68 a.11 Wer eine stimmberechtigte Person durch Vorspiegelung Strafoder Unterdrückung von Tatsachen dazu veranlasst, einen Wahlvor- bestimmung
-schlag oder eine Unterschriftenliste für eine Volksinitiative oder ein
+V. Teil: Volksinitiativen in Zweckverbänden20
+§ 69.21 Für die Vorbereitung und das Zustandekommen von Volks- Zweckverbände
+initiativen gelten §§ 122–129 GPR3 unter Beachtung der folgenden Be- ohne
+Delegiertensonderheiten:
+versammlung
+a. An die Stelle des Regierungsrates und der Direktion tritt der Ver- a. Vorbereitung
+und Zustandebandsvorstand.
+kommen
+b. An die Stelle des Amtsblattes tritt das Publikationsorgan des
+Zweckverbands.
+c. Die erforderliche Unterschriftenzahl für das Zustandekommen
+richtet sich nach § 146 Abs. 3 GPR.
+d. Die Frist zur Feststellung des Zustandekommens der Initiative
+durch den Verbandsvorstand beträgt einen Monat.
+§ 70.21 1 Der Verbandsvorstand beschliesst innert dreier Monate b. Behandlung
+nach Einreichung der Volksinitiative über ihre Gültigkeit.
+2 In dem Umfang, in dem der Verbandsvorstand die Initiative für
+gültig hält, unterbreitet er sie den Stimmberechtigten innert zwölf Monaten nach ihrer Einreichung zur Abstimmung an der Urne.
+3 Der Verbandsvorstand kann den Stimmberechtigten einen Gegenvorschlag zur Initiative beantragen. In diesem Fall findet die Volksabstimmung über die Initiative und den Gegenvorschlag innert 18 Monaten nach Einreichung der Initiative statt. Für den Gegenvorschlag
+gilt § 138 a GPR.
+§ 71.13, 20 1 Die Mehrheit der Mitglieder des Initiativkomitees kann c. Rückzug
+die Volksinitiative mit schriftlicher Erklärung an den Verbandsvorstand
+zurückziehen.
+2 Der Rückzug ist nicht mehr möglich, nachdem der Verbandsvorstand die Urnenabstimmung angeordnet hat.
+§ 72.20 Wird die Volksinitiative oder der Gegenvorschlag in der d. Umsetzung
+Form der allgemeinen Anregung von den Stimmberechtigten ange- von allgemeinen
+nommen, arbeitet der Verbandsvorstand eine Umsetzungsvorlage aus Anregungen
+und bringt sie innert 18 Monaten nach der ersten Abstimmung zur Abstimmung.
+§ 73.20 Für Volksinitiativen in Zweckverbänden mit Delegierten- Zweckverbände
+versammlung gelten §§ 122–138 d GPR unter Beachtung folgender mit Delegiertenversammlung
+Besonderheiten:
+a. An die Stelle des Regierungsrates oder der Direktion tritt der Verbandsvorstand, an die Stelle des Kantonsrates die Delegiertenversammlung.
+
+1. 1. 18 - 99
+
+21
+
+161.1
+
+Verordnung über die politischen Rechte (VPR)
+
+b. An die Stelle des Amtsblattes tritt das Publikationsorgan des
+Zweckverbands.
+c. Das Referendum richtet sich nach § 159 Abs. 1 und 2 GPR.
+
+VI.22 Teil: Straf- und Schlussbestimmungen12
+Strafbestimmung
+
+§ 74.11, 22 Wer eine stimmberechtigte Person durch Vorspiegelung
+oder Unterdrückung von Tatsachen dazu veranlasst, einen Wahlvorschlag oder eine Unterschriftenliste für eine Volksinitiative oder ein
 Volksreferendum zu unterzeichnen, wird mit Busse bestraft.
-§ 69. Die Verordnung über die Wahlen und Abstimmungen vom Aufhebung bisherigen Rechts
-2. Mai 1984 wird aufgehoben.
-§ 70. Diese Verordnung tritt am 1. Januar 2005 in Kraft.
+
+Aufhebung bisherigen Rechts
+
+§ 75.22 Die Verordnung über die Wahlen und Abstimmungen
+vom 2. Mai 1984 wird aufgehoben.
+§ 76.22
 
 Inkrafttreten
 
-§ 71.13
+Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
 Übergangsbestimmungen zur Änderung vom 16. April 2014
 (OS 69, 273)17
@@ -968,24 +1024,22 @@ OS 59, 313. Vom Bund genehmigt am 24. November 2004.
 LS 101.
 3 LS 161.
 4 SR 161.1.
-5 SR 161.11.
-6 SR 161.5.
-7 SR 161.51.
-8 SR 210.
-9 SR 311.0.
 2
 
-1. 10. 14 - 86
-
-21
-
-161.1
-
-10
+22
 
 Verordnung über die politischen Rechte (VPR)
 
-Eingefügt durch RRB vom 15. August 2007 (OS 62, 344; ABl 2007, 1469). In
+161.1
+
+5
+
+SR 161.11.
+Obsolet.
+7 Obsolet.
+8 SR 195.1.
+9 SR 195.11.
+10 Eingefügt durch RRB vom 15. August 2007 (OS 62, 344; ABl 2007, 1469). In
 Kraft seit 1. Oktober 2007.
 11 Eingefügt durch RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463).
 In Kraft seit 1. Januar 2010.
@@ -1005,5 +1059,18 @@ Kraft seit 1. Juli 2014.
 Kraft seit 1. Oktober 2014.
 19 Fassung gemäss RRB vom 16. April 2014 (OS 69, 273; ABl 2014-04-25). In
 Kraft seit 1. Oktober 2014.
+20 Eingefügt durch RRB vom 29. Juni 2016 (OS 72, 308; ABl 2016-07-15). In
+Kraft seit 1. Januar 2018.
+21 Fassung gemäss RRB vom 29. Juni 2016 (OS 72, 308; ABl 2016-07-15). In
+Kraft seit 1. Januar 2018.
+22 Nummerierung gemäss RRB vom 29. Juni 2016 (OS 72, 308; ABl 2016-07-15).
+In Kraft seit 1. Januar 2018.
+23 Eingefügt durch RRB vom 13. September 2017 (OS 72, 526; ABl 2017-09-22).
+In Kraft seit 1. Januar 2018.
+24 Fassung gemäss RRB vom 13. September 2017 (OS 72, 526; ABl 2017-09-22).
+In Kraft seit 1. Januar 2018.
+6
 
-22
+1. 1. 18 - 99
+
+23
