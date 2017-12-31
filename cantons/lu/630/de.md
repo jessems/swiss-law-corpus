@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "630"
 title: "Gesetz betreffend die Erbschaftssteuern"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/51602/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/51605/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9774"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 630
 Gesetz
 betreffend die Erbschaftssteuern
 (EStG)
-vom 27. Mai 1908 (Stand 1. Juli 2014)
+vom 27. Mai 1908 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons Luzern,
 in teilweiser Abänderung des Finanzgesetzes vom 9. März 1859 1, des Armengesetzes
@@ -35,13 +35,12 @@ sie nicht der Einkommenssteuer unterliegen. *
 1
 
 Die Erbschaftssteuern werden berechnet:
-a.
-von den im Kanton befindlichen liegenden sowie dem gesamten fahrenden Vermögen des Erblassers, wenn derselbe im Kanton seinen Wohnsitz hatte;
+a. * von dem im Kanton befindlichen liegenden sowie dem gesamten fahrenden Vermögen des Erblassers, wenn derselbe im Kanton seinen Wohnsitz hatte oder der
+Erbgang im Kanton eröffnet wurde;
 b.
 von dem im Kanton befindlichen liegenden Vermögen, wenn der Erblasser auswärts wohnte;
 c.
 von dem im Kanton zur Verteilung gelangenden Vermögen eines kantonsangehörigen Erblassers, der amtlich tot erklärt wurde.
-
 1
 2
 3
@@ -204,7 +203,9 @@ d.
 Erbteile, Vermächtnisse und Schenkungen, welche den Betrag von Fr. 1000.–
 nicht übersteigen, sofern der Bedachte nicht ein Vermögen von über Fr. 10 000.–
 oder einen Erwerb von über Fr. 4000.– versteuert,
-e. * Erbteile, Vermächtnisse und Schenkungen an den Ehegatten sowie an den eingetragenen Partner.
+e. * Erbteile, Vermächtnisse und Schenkungen an den Ehegatten, an den eingetragenen
+Partner sowie an den Lebenspartner, sofern dieser mit der verstorbenen Person
+während mindestens zwei Jahren in einer eheähnlichen Beziehung zusammengelebt hat.
 2
 ... *
 
@@ -232,22 +233,22 @@ Steuerbetrages zur Folge.
 1
 
 Die Erbschaftssteuern veranlagt die Gemeinde:
-a.
-im Falle von § 2a am letzten Wohnsitz des Erblassers;
-b.
-im Falle von § 2b am Ort der gelegenen Sache;
-c.
-im Falle von § 2c am letzten luzernischen Wohnsitz des Erblassers oder, wenn dieser im Kanton Luzern keinen Wohnsitz hatte, an seinem luzernischen Bürgerort.
+a. * im Falle von § 2 Absatz 1a am letzten Wohnsitz des Erblassers oder am Ort, an
+dem der Erbgang im Kanton eröffnet wurde,
+b. * im Falle von § 2 Absatz 1b am Ort der gelegenen Sache,
+c. * im Falle von § 2 Absatz 1c am letzten luzernischen Wohnsitz des Erblassers oder,
+wenn dieser im Kanton Luzern keinen Wohnsitz hatte, an seinem luzernischen
+Heimatort.
 2
 Die Gemeinde kann zur Erfüllung von Aufgaben, die ihr übertragen werden, eine Verwaltungsstelle bezeichnen. Mehrere Gemeinden können eine gemeinsame Verwaltungsstelle bezeichnen.
-3
-
-Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für die Erbschaftssteuern zuständige Stelle der Gemeinde der Gemeinderat.
 
 Nr. 630
 
 5
 
+3
+
+Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für die Erbschaftssteuern zuständige Stelle der Gemeinde der Gemeinderat.
 4
 
 Gegen die Veranlagung der Gemeinde ist die Einsprache im Sinne des Verwaltungsrechtspflegegesetzes und gegen ihren Einspracheentscheid die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht 4 steht auch die Ermessenskontrolle zu.
@@ -328,15 +329,20 @@ Nr. 630
 Element
 Erlass
 § 1 Abs. 2
+§ 2 Abs. 1, a.
 § 9 Abs. 2
 § 9a
 § 10 Abs. 3
 § 11
 § 11 Abs. 1, e.
+§ 11 Abs. 1, e.
 § 11 Abs. 2
 § 12 Abs. 1
 § 13
 § 15
+§ 15 Abs. 1, a.
+§ 15 Abs. 1, b.
+§ 15 Abs. 1, c.
 § 15 Abs. 5
 § 16 Abs. 2
 § 16 Abs. 3
@@ -345,15 +351,20 @@ Erlass
 Beschlussdatum
 27.05.1908
 22.11.1999
+12.12.2016
 11.09.2006
 22.11.1999
 22.11.1999
 30.11.1892
 11.09.2006
+12.12.2016
 09.03.2009
 10.09.2007
 15.05.1945
 19.03.2007
+12.12.2016
+12.12.2016
+12.12.2016
 17.06.2013
 22.11.1999
 22.11.1999
@@ -362,15 +373,20 @@ Beschlussdatum
 Inkrafttreten
 01.10.1908
 01.01.2001
+01.01.2018
 01.01.2007
 01.01.2001
 01.01.2001
 27.09.1919
 01.01.2007
+01.01.2018
 01.01.2011
 01.01.2008
 01.07.1945
 01.01.2008
+01.01.2018
+01.01.2018
+01.01.2018
 01.07.2014
 01.01.2001
 01.01.2001
@@ -380,13 +396,18 @@ Inkrafttreten
 Erstfassung
 eingefügt
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 aufgehoben
 geändert
 aufgehoben
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -396,15 +417,20 @@ eingefügt
 Fundstelle G
 G IX 50
 G 2000 1
+G 2017-035
 G 2007 9
 G 2000 1
 G 2000 1
 G X 266
 G 2007 9
+G 2017-035
 G 2009 321
 G 2007 342
 G XIII 154
 G 2007 108
+G 2017-035
+G 2017-035
+G 2017-035
 G 2014 41
 G 2000 1
 G 2000 1
@@ -431,6 +457,11 @@ Beschlussdatum
 10.09.2007
 09.03.2009
 17.06.2013
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
 
 Inkrafttreten
 01.10.1908
@@ -448,6 +479,11 @@ Inkrafttreten
 01.01.2008
 01.01.2011
 01.07.2014
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -465,6 +501,11 @@ Erlass
 § 12 Abs. 1
 § 11 Abs. 2
 § 15 Abs. 5
+§ 2 Abs. 1, a.
+§ 11 Abs. 1, e.
+§ 15 Abs. 1, a.
+§ 15 Abs. 1, b.
+§ 15 Abs. 1, c.
 
 Änderung
 Erstfassung
@@ -481,6 +522,11 @@ eingefügt
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 Fundstelle G
@@ -499,3 +545,8 @@ G 2007 108
 G 2007 342
 G 2009 321
 G 2014 41
+G 2017-035
+G 2017-035
+G 2017-035
+G 2017-035
+G 2017-035
