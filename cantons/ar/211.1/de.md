@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/8343/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/8349/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2298"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetz
 über die Einführung des Schweizerischen
 Zivilgesetzbuches
 (EG zum ZGB)
-vom 27. April 1969 (Stand 1. Januar 2016)
+vom 27. April 1969 (Stand 1. Januar 2018)
 
 Die Landsgemeinde des Kantons Appenzell A.Rh.,
 gestützt auf Art. 52 des Schlusstitels zum Schweizerischen Zivilgesetzbuch
@@ -50,13 +50,15 @@ zuständige Amtsstelle:
 1.
 2.
 
-Art. 46 Abs. 2 (Entgegennahme der Anzeige von Findelkindern);
-Art. 164 Abs. 2 (Veröffentlichung der Entziehung der Vertretungsbefugnis der Ehefrau);
+Art. 46 Abs. 23)) (Entgegennahme der Anzeige von Findelkindern);
+…
 
 1)
 
 ZGB (SR 210)
-bGS 231.1
+heute Justizgesetz (bGS 145.31)
+3)
+vgl. heute Art. 38 der Zivilstandsverordnung (ZStV; SR 211.112.2)
 * vgl. Änderungstabelle am Schluss des Erlasses
 Lf. Nr. / Abl. 1176
 2)
@@ -67,16 +69,14 @@ Lf. Nr. / Abl. 1176
 3.
 4.
 5.
-6.
+6. *
 
 Ausserrhodische Gesetzessammlung
 
-Art. 167 Abs. 3 (Veröffentlichung des Verbotes der Ausübung eines
-Berufes oder Gewerbes durch die Ehefrau);
-Art. 333 Abs. 3 (Vorkehrungen betr. geisteskranke oder geistesschwache Hausgenossen);
+…
+...1)
 Art. 721 Abs. 2 (Anordnung der Versteigerung gefundener Sachen);
-Art. 857 Abs. 2 (Mitunterzeichnung von Schuldbrief und Gült neben
-dem Grundbuchverwalter).
+…
 
 Art. 3
 
@@ -84,110 +84,106 @@ II. Der Gemeinderat
 
 1
 
-Dem Gemeinderat kommen folgende, im ZGB und im Partnerschaftsgesetz1) enthaltene Obliegenheiten zu: *
+Dem Gemeinderat kommen folgende, im ZGB und im Partnerschaftsgesetz2) enthaltene Obliegenheiten zu: *
 1.
 
 Art. 84 (Aufsicht über Stiftungen, die ihrer Bestimmung nach der
 Gemeinde angehören);
 2.
-Art. 109 (Erhebung des Einspruchs gegen die Eheschliessung wegen
-eines Nichtigkeitsgrundes);
+...3);
 3.
-Art. 121 (Erhebung der Klage auf Nichtigerklärung einer Ehe);
-3bis. * Art. 9 Abs. 2 PartG (Ungültigkeit einer eingetragenen Partnerschaft);
+Art. 121 (Erhebung der Klage auf Nichtigerklärung einer Ehe)4);
+bis
+3 . * Art. 9 Abs. 2 PartG (Ungültigkeit einer eingetragenen Partnerschaft);
 3ter. * Art. 261 Abs. 2 (Vaterschaftsklage, zuständige Behörde)
 4.
-...2)
+...5)
 5.
-Art. 262 (Anfechtung der Ehelicherklärung eines ausserehelichen Kindes)3);
+Art. 262 (Anfechtung der Ehelicherklärung eines ausserehelichen Kindes)6);
 6.
-Art. 306 (Anfechtung der Anerkennung eines ausserehelichen Kindes)4);
+Art. 306 (Anfechtung der Anerkennung eines ausserehelichen Kindes)7);
 7.
-Art. 329 Abs. 35) (Feststellung der Unterstützungspflicht der Verwandten);
+Art. 329 Abs. 38) (Feststellung der Unterstützungspflicht der Verwandten);
 8.
 Art. 504 und 505 Abs. 2 (Aufbewahrung letztwilliger Verfügungen,
 Art. 72–74 dieses Gesetzes);
 9.
 Art. 550 (Amtliches Begehren um Verschollenerklärung);
-10. Art. 551 (Massregeln zur Sicherung des Erbganges);
 1)
 
+Gegenstandslos geworden durch BG vom 19. Dezember 2008 (AS 2011, S. 725)
+und Teilrevision vom 20. Februar 2012
+2)
 PartG (SR 211.231)
+3)
+Gegenstandslos geworden durch BG vom 26. Juni 1998 über die Änderung des
+ZGB (AS 1999, S. 1118)
+4)
+vgl. heute Art. 106 ZGB in der Fassung gemäss BG vom 26. Juni 1998
+(AS 1999, S. 1118)
+5)
 Gegenstandslos geworden durch BG vom 25. Juni 1976 über die Änderung des
 ZGB (AS 1977, S. 237)
-3)
+6)
 Vgl. heute Art. 259 Abs. 2/3 ZGB in der Fassung gemäss BG vom 25. Juni 1976 (AS
 1977, S. 237)
-4)
+7)
 Vgl. heute Art. 260a ZGB in der Fassung gemäss BG vom 25. Juni 1976 (AS 1977,
 S. 237)
-5)
+8)
 Art. 329 Abs. 3 wurde geändert durch das BG vom 25. Juni 1976 (AS 1977, S. 237)
-2)
 
 2
 
 Ausserrhodische Gesetzessammlung
 
-11.
-
-12.
-13.
-14.
-
-15.
-16.
-17.
-18.
-19.
-20.
-21.
-22.
-23.
-24.
-25.
-26.
-
 211.1
 
+10.
+11.
+
+Art. 551 (Massregeln zur Sicherung des Erbganges);
 Art. 517, 556–559 (Eröffnung letztwilliger Verfügungen, Ausstellung der
 Erbbescheinigung für gesetzliche und eingesetzte Erben, Bescheinigung über die Einsetzung eines Willensvollstreckers);
-Art. 570, 574–576 (Entgegennahme von Erbschaftsausschlagungen
+12. Art. 570, 574–576 (Entgegennahme von Erbschaftsausschlagungen
 und Anordnung weiterer Massnahmen);
-Art. 580 Abs. 2 (Entgegennahme von Begehren um Aufnahme eines
+13. Art. 580 Abs. 2 (Entgegennahme von Begehren um Aufnahme eines
 öffentlichen Inventars);
-Art. 585 Abs. 2 (Bewilligung zur Fortsetzung des Geschäfts des Erblassers während der Dauer des öffentlichen Inventars und eventuell Sicherstellung);
-Art. 595 (Amtliche Liquidation einer Erbschaft);
-Art. 602 Abs. 3 (Ernennung eines Erbenvertreters);
-Art. 611 Abs. 2 (Bildung von Losen bei der Erbteilung);
-Art. 612 Abs. 3 (Anordnung der Versteigerung bei der Erbteilung);
-Art. 613 Abs. 3 (Veräusserung oder Zuweisung besonderer Gegenstände bei der Erbteilung);
-Art. 621 und 625 (Zuweisung, Veräusserung oder Teilung eines landwirtschaftlichen Gewerbes);
-Art. 699 (Erlass von Verboten betreffend Wald und Weide);
-Art. 712b ZGB und Art. 33b Verordnung betreffend das Grundbuch1)
-(Bestätigung der Bauausführung gemäss Aufteilungsplan);
-Art. 861 Abs. 2 (Entgegennahme von Zahlungen des Grundpfandschuldners im Falle der Hinterlegung);
-Art. 882 Abs. 2 (Überwachung der Auslosungen bei Anleihenstiteln);
-Art. 246 Abs. 2 OR (Begehren um Vollzug einer vom Beschenkten
+14. Art. 585 Abs. 2 (Bewilligung zur Fortsetzung des Geschäfts des Erblassers während der Dauer des öffentlichen Inventars und eventuell Sicherstellung);
+15. Art. 595 (Amtliche Liquidation einer Erbschaft);
+16. Art. 602 Abs. 3 (Ernennung eines Erbenvertreters);
+17. Art. 611 Abs. 2 (Bildung von Losen bei der Erbteilung);
+18. Art. 612 Abs. 3 (Anordnung der Versteigerung bei der Erbteilung);
+19. Art. 613 Abs. 3 (Veräusserung oder Zuweisung besonderer Gegenstände bei der Erbteilung);
+20. Art. 621 und 6253) (Zuweisung, Veräusserung oder Teilung eines landwirtschaftlichen Gewerbes);
+21. Art. 699 (Erlass von Verboten betreffend Wald und Weide);
+22. * Art. 712b und Art. 68 Grundbuchverordnung4) (Bestätigung der Bauausführung gemäss Aufteilungsplan);
+23. * Art. 851 Abs. 2 (Entgegennahme von Zahlungen des Grundpfandschuldners im Falle der Hinterlegung);
+24. * …
+25. Art. 246 Abs. 2 OR (Begehren um Vollzug einer vom Beschenkten
 angenommenen Auflage, wenn sie im Interesse der Gemeinde liegt);
-Alle weiteren Obliegenheiten, für die nicht eine andere Behörde zuständig ist.
+26. Alle weiteren Obliegenheiten, für die nicht eine andere Behörde zuständig ist.
 
+3)
+
+Die Art. 621 und 625 wurden gemäss Art. 92 BGBB (SR 211.412.11) aufgehoben;
+vgl. heute Art. 7 der Verordnung zum BGBB (bGS 213.113) und Art. 11 und 21
+BGBB
+4)
+GBV (SR 211.432.1)
+
+3
+
+211.1
 Art. 4
+
+Ausserrhodische Gesetzessammlung
 
 III. Gemeinderätliche Kommissionen
 
 1
 
-Durch Gemeindereglemente können einzelne der in Art. 3 aufgeführten Obliegenheiten an besondere gemeinderätliche Kommissionen übertragen werden, doch bleibt für deren Amtshandlungen der gesamte Gemeinderat verantwortlich (Art. 79 Abs. 2 der Kantonsverfassung2)).
-1)
-2)
-
-GBV (SR 211.432.1)
-aGS I/1
-
-3
-
-211.1
+Durch Gemeindereglemente können einzelne der in Art. 3 aufgeführten Obliegenheiten an besondere gemeinderätliche Kommissionen übertragen werden, doch bleibt für deren Amtshandlungen der gesamte Gemeinderat verantwortlich (Art. 79 Abs. 2 der Kantonsverfassung1)).
 Art. 5
 1
 
@@ -199,8 +195,6 @@ Art. 5
 
 Art. 6
 1
-
-IV. Departement Sicherheit und Justiz1) *
 
 V. Der Regierungsrat
 1. Beschlüsse
@@ -219,38 +213,31 @@ Dem Regierungsrat stehen folgende, im ZGB niedergelegte Befugnisse zu:
 
 10.
 
-11.
-
 1)
 
-Ausserrhodische Gesetzessammlung
+IV. Departement Sicherheit und Justiz2) *
 
-Art. 15 und 431 Abs. 2 (Mündigerklärung vor Vollendung des 20.
-Lebensjahres);
+…
 Art. 30 (Bewilligung von Namensänderungen);
 Art. 78 (Anhebung der Klage auf Auflösung eines Vereins);
 …
-Art. 96 Abs. 2 (Erklärung der Ehemündigkeit in ausserordentlichen Fällen);
-Art. 267 (Ermächtigung zur Kindesannahme)2);
+…
+Art. 267 (Ermächtigung zur Kindesannahme)3);
 Art. 885 (Ermächtigung von Geldinstituten und Genossenschaften zur
 Annahme der Viehverpfändung);
 Art. 915 (Bewilligung zum Betriebe des Pfandleihgewerbes);
-Art. 246 Abs. 2 OR3) (Begehren um Vollzug einer vom Beschenkten
+Art. 246 Abs. 2 OR4) (Begehren um Vollzug einer vom Beschenkten
 angenommenen Auflage, wenn sie im Interesse des Kantons oder
 mehrerer Gemeinden liegt);
-Art. 7e des BG über die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter vom 25. Juni 18914) (Bewilligung zur Eheschliessung von Ausländern);
-Art. 20 und 36 lit. b des BG über die zivilrechtlichen Verhältnisse der
-Niedergelassenen und Aufenthalter vom 25. Juni 18915) (Bewilligung
-und Entgegennahme der Erklärung beider Ehegatten über die Unterstellung ihrer internen güterrechtlichen Verhältnisse unter das Recht
-des neuen Wohnsitzes).
+Art. 7e des BG über die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter vom 25. Juni 18915) (Bewilligung zur Eheschliessung von Ausländern);
 
+aGS I/1
 Gegenstandslos geworden durch Teilrevision vom 20. Februar 2012
+3)
 Die Adoption richtet sich heute nach den durch das BG vom 30. Juni 1972 geänderten Bestimmungen des ZGB (Art. 264 ff.). Die Adoption wird vom Regierungsrat ausgesprochen (Art. 268 ZGB in Verbindung mit Art. 1 V zum BG vom 30. Juni 1972
 über die Änderung des ZGB; bGS 212.31)
-3)
-SR 220
 4)
-SR 211.435.1 (aufgehoben)
+SR 220
 5)
 SR 211.435.1 (aufgehoben)
 2)
@@ -258,6 +245,15 @@ SR 211.435.1 (aufgehoben)
 4
 
 Ausserrhodische Gesetzessammlung
+
+11.
+
+211.1
+
+Art. 20 und 36 lit. b des BG über die zivilrechtlichen Verhältnisse der
+Niedergelassenen und Aufenthalter vom 25. Juni 18913) (Bewilligung
+und Entgegennahme der Erklärung beider Ehegatten über die Unterstellung ihrer internen güterrechtlichen Verhältnisse unter das Recht
+des neuen Wohnsitzes).
 
 Art. 7 *
 
@@ -281,12 +277,10 @@ Art. 10 *
 
 Art. 11
 
-...1)
+...4)
 
 B. Veröffentlichung
 Art. 12
-
-211.1
 
 (2.)
 
@@ -301,30 +295,32 @@ Art. 12
 1
 
 Die durch das ZGB und dieses Gesetz vorgeschriebenen öffentlichen Bekanntmachungen, Aufforderungen und Auskündungen erfolgen durch Publikationen in den von den Gemeinden hiefür bezeichneten Anzeigeblättern.
-2
 
-Die Auskündung eines Fundes von weniger als 50 Franken kann auch
-durch Anschlag erfolgen.
+3)
+4)
 
-1)
-
+SR 211.435.1 (aufgehoben)
 Gegenstandslos geworden durch Art. 260 Abs. 3 ZGB in der Fassung gemäss BG
 vom 25. Juni 1976 (AS 1977, S. 237)
 
 5
 
 211.1
-Art. 13
 
 Ausserrhodische Gesetzessammlung
+
+2
+
+Die Auskündung eines Fundes von weniger als 50 Franken kann auch
+durch Anschlag erfolgen.
+Art. 13
 
 2. Kantonales Amtsblatt
 
 1
 
-In den Fällen der Art. …1), 36, 140, 167, 248, 251, 351, 353, 358, 375, 377,
-386, 397, 431, 435, 440, 555, 558, 582, 662 und Schlusstitel Art. 43 ZGB hat
-die Veröffentlichung ausserdem im kantonalen Amtsblatt zu erfolgen.
+In den Fällen der Art. 36, 555, 558, 582, 662 und Schlusstitel Art. 43 ZGB
+hat die Veröffentlichung ausserdem im kantonalen Amtsblatt zu erfolgen.
 Art. 14
 
 3. Wiederholung
@@ -367,26 +363,21 @@ bürgerlichen Ehrenfähigkeit sind im öffentlichen Recht festgesetzt.
 2
 
 Das eidgenössische Recht bestimmt die strafrechtlichen und die zivilrechtlichen Folgen der Aberkennung der bürgerlichen Ehren und Rechte.
-3
-
-Für die Ausübung der aktiven Bürgerrechte in kantonalen Angelegenheiten
-ist das kantonale öffentliche Recht massgebend (Art. 19–21 der Kantonsverfassung2)).
-1)
-
-2)
 
 6
 
-Gegenstandslos geworden durch die Änderung von Art. 30 ZGB in der Fassung gemäss BG vom 25. Juni 1976 (AS 1977, S. 237)
-aGS I/1
-
 Ausserrhodische Gesetzessammlung
 
+211.1
+
+3
+
+Für die Ausübung der aktiven Bürgerrechte in kantonalen Angelegenheiten
+ist das kantonale öffentliche Recht massgebend (Art. 19–21 der Kantonsverfassung1)).
 B. Zivilstandswesen
 Art. 18 *
 1
 
-211.1
 (2.2.2.)
 
 Organisation
@@ -419,6 +410,23 @@ Der Regierungsrat regelt durch Verordnung die Grundzüge der Organisation der Zi
 
 Die Gemeinden haben auf einen vom Regierungsrat festgelegten Zeitpunkt
 hin die Zivilstandsorganisation gemäss dieser Bestimmung zu schaffen.4)
+
+1)
+
+aGS I/1
+Art. 45 ZGB
+3)
+Art. 49 Abs. 2 und 3 sowie Art. 103 ZGB
+4)
+1. Juli 2003 (RRB vom 17. Dezember 2002; Abl. 2002, S. 1222)
+2)
+
+7
+
+211.1
+
+Ausserrhodische Gesetzessammlung
+
 C. Juristische Personen des kantonalen Rechtes
 Art. 19
 
@@ -433,20 +441,6 @@ Allmendgenossenschaften und ähnliche Körperschaften, namentlich Genossenschaft
 Strassen, Wege und Gewässer gemeinschaftlich für Haus und Hof und für
 den landwirtschaftlichen Betrieb zu nutzen, zu verwalten und zu unterhalten,
 sind gemäss Art. 59 Abs. 3 ZGB Genossenschaften des kantonalen Privatrechtes.
-2)
-3)
-4)
-
-Art. 45 ZGB
-Art. 49 Abs. 2 und 3 sowie Art. 103 ZGB
-1. Juli 2003 (RRB vom 17. Dezember 2002; Abl. 2002, S. 1222)
-
-7
-
-211.1
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Sie sind, soweit sie beim Inkrafttreten dieses Gesetzes bestanden, als juristische Personen anerkannt und erlangen, wenn sie neu begründet wer
@@ -482,26 +476,26 @@ Im Übrigen ist, vorbehältlich anderer Regelung in den Statuten, das absolute M
 Ist die Mitgliedschaft mit dem Eigentum an Grundstücken verbunden, so
 haben mehrere gemeinschaftliche Eigentümer des Grundstückes nur eine
 Stimme. Sie haben ihr Stimmrecht durch einen Vertreter auszuüben.
+8
+
+Ausserrhodische Gesetzessammlung
+
+211.1
+
 4
 
 Zur Veräusserung und Belastung von unbeweglichem Genossenschaftsgut
 ist, soweit die Statuten nichts anderes vorschreiben, die Zustimmung von
 zwei Dritteln sämtlicher Stimmen aller Mitglieder erforderlich.
 Art. 22
-1
 
 4. Aufhebung von Beschlüssen
 
+1
+
 Beschlüsse, die das Gesetz oder die Statuten verletzen oder ein wohlerworbenes Recht aufheben oder beeinträchtigen, kann jedes Mitglied, das ihnen nicht zugestimmt hat, innert 30 Tagen, seitdem es von ihnen Kenntnis
 erhielt, beim Richter anfechten.
-
-8
-
-Ausserrhodische Gesetzessammlung
-
 Art. 23
-
-211.1
 
 5. Verfügung über Teilrechte
 
@@ -539,30 +533,28 @@ es sich um wesentliche Änderungen des Zweckes handelt.
 3
 
 Die übrigen Statutenänderungen bedürfen der Genehmigung des Regierungsrates.
-4
-
-Dem Kantonsrat bleibt überdies vorbehalten, einer Korporation das Recht
-einzuräumen, Steuern zu erheben.
-Art. 26
-
-2. Mitgliedschaft
-
-1
-
-Die Genossenschaft bildet sich durch freiwilligen Zusammenschluss.
-
 1)
+2)
 
 Art. 60 ff. ZGB
 Art. 828 ff. OR (SR 220)
-
-2)
 
 9
 
 211.1
 
 Ausserrhodische Gesetzessammlung
+
+4
+
+Dem Kantonsrat bleibt überdies vorbehalten, einer Korporation das Recht
+einzuräumen, Steuern zu erheben.
+Art. 26
+1
+
+2. Mitgliedschaft
+
+Die Genossenschaft bildet sich durch freiwilligen Zusammenschluss.
 
 2
 
@@ -599,19 +591,20 @@ Bestimmen sich die Mitgliedschaft und das Stimmrecht nach dem Umfang
 des beigezogenen Grundeigentums oder einer sonstigen Beteiligung, darf
 kein Mitglied das Stimmrecht zu mehr als dem vierten Teil aller Stimmen
 ausüben.
-Art. 29
-1
-
-5. Verwaltungszwang
-
-Mit der Anerkennung als juristische Personen des öffentlichen Rechts erhalten die Körperschaften innerhalb des Bereiches ihrer statutarischen Aufgaben das Recht, Verfügungen zu erlassen und zu ihrer Durchsetzung Verwaltungszwang auszuüben.
 
 10
 
 Ausserrhodische Gesetzessammlung
 
+Art. 29
+
 211.1
 
+5. Verwaltungszwang
+
+1
+
+Mit der Anerkennung als juristische Personen des öffentlichen Rechts erhalten die Körperschaften innerhalb des Bereiches ihrer statutarischen Aufgaben das Recht, Verfügungen zu erlassen und zu ihrer Durchsetzung Verwaltungszwang auszuüben.
 2
 
 Insbesondere sind sie befugt, auch von Grundeigentümern, die nicht ihre
@@ -656,7 +649,6 @@ Art. 33
 1
 
 Vorbehalten bleiben die Bestimmungen dieses Gesetzes1) sowie der übrigen kantonalen Gesetzgebung und des eidgenössischen Rechtes über Bodenverbesserungen.
-
 1)
 
 Art. 167 ff.
@@ -1400,7 +1392,7 @@ Ausserrhodische Gesetzessammlung
 Für den Vollzug des Bundesgesetzes zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen4) gilt folgende Zuständigkeit: *
 3
 
-Zentrale Behörde2) im Sinne des Haager Adoptionsübereinkommens3) ist
+Zentrale Behörde3) im Sinne des Haager Adoptionsübereinkommens4) ist
 die Kindes- und Erwachsenenschutzbehörde. Diese kann Abklärungen geeigneten Dritten übertragen und ist befugt, diesbezügliche Vereinbarungen
 mit öffentlichen oder privaten Institutionen zu treffen. *
 Art. 66
@@ -1445,10 +1437,10 @@ Art. 70 *
 
 BG-HAÜ (SR 211.211.31)
 Vgl. Art. 3 Abs. 1 BG-HAÜ, Art. 316 Abs. 1bis ZGB
-3)
+4)
 Haager Übereinkommen über den Schutz von Kindern und die Zusammenarbeit auf
 dem Gebiet der internationalen Adoption (HAÜ; SR 0.211)
-2)
+3)
 
 24
 
@@ -1876,7 +1868,7 @@ dessen Zugehör veräussert oder durch Errichtung eines Grundpfandes mitbelastet
 3
 
 Zum selbständigen Ausdruck bringt er seinen Willen, indem er die genannten Objekte als Zugehör im Grundbuch anmerken lässt (Art. 805 Abs. 2,
-Art. 946 Abs. 2 ZGB und Art. 78 Verordnung betreffend das Grundbuch1)).
+Art. 946 Abs. 2 ZGB). *
 Art. 98
 
 III. Wirkung der Bestandteils- und Zugehöreigenschaft
@@ -1899,11 +1891,8 @@ Art. 102 * …
 Art. 103 * …
 Art. 104 * …
 Art. 105 * …
-1)
 
 32
-
-GBV (SR 211.432.1)
 
 (2.5.2.)
 
@@ -2037,7 +2026,14 @@ Wachsen Bäume und Sträucher wild auf, beginnt die Frist mit dem Zeitpunkt, in 
 4
 
 Der Anspruch auf Einhaltung der Höhe von 3 m gemäss Art. 140 lit. d unterliegt keiner Verjährung.
+
+36
+
+Ausserrhodische Gesetzessammlung
+
 Art. 142
+
+211.1
 
 3. Öffentlich-rechtliche Grenzabstände
 
@@ -2074,20 +2070,7 @@ Grenzlinie gewachsen sind.
 
 Fallen wegen der Neigung des Geländes mehr Früchte auf seinen Boden,
 hat er dem Nachbarn deren Einheimsung zu gestatten.
-
-1)
-2)
-
-36
-
-bGS 731.11
-SR 742
-
-Ausserrhodische Gesetzessammlung
-
 Art. 145
-
-211.1
 
 6. Fällen von Bäumen
 
@@ -2103,6 +2086,18 @@ Benachrichtigung des Nachbarn.
 
 Das Nachbargrundstück ist ohne Verzug vollständig zu räumen und in den
 vorherigen Zustand zu setzen. Für allen Schaden, der dadurch nicht behoben wird, ist dem Nachbar Ersatz zu leisten.
+1)
+2)
+
+bGS 731.11
+SR 742
+
+37
+
+211.1
+
+Ausserrhodische Gesetzessammlung
+
 Dritter Abschnitt: Einfriedigungen
 Art. 146
 
@@ -2134,13 +2129,7 @@ Wer auf seinem Grundstück Vieh weiden lässt, hat das nachbarliche
 Grundstück durch einen Hag zu schützen oder das Vieh zu hüten. Für allen
 Schaden, der dem Nachbar aus der Viehweide entsteht, ist Schadenersatz
 zu leisten.
-
-37
-
-211.1
 Art. 148
-
-Ausserrhodische Gesetzessammlung
 
 3. Hagpflicht
 a) Der verpflichtete Nachbar
@@ -2152,16 +2141,22 @@ den Hag gemeinschaftlich zu erstellen. Eigentümer von Weiden, welche an
 Wiesen, Ackerfeld oder Waldungen stossen, sollen die nötige Hagung allein
 übernehmen.
 Art. 149
+1
 
 b) Änderung der Kulturart
-
-1
 
 Wenn eine Weide in einen Acker, in eine Wiese oder Waldung umgewandelt wird, oder umgekehrt diese Letzteren in eine Weide, so hat derjenige,
 dem bis anhin die Besorgung der Hagung oblag, noch während drei Jahren
 diese Verpflichtung zu erfüllen. Nach Ablauf dieser Zeit gilt Art. 148. Jedoch
 muss der Hag in unklagbarem Zustand übergeben werden.
+
+38
+
+Ausserrhodische Gesetzessammlung
+
 Art. 150
+
+211.1
 
 c) Betreten des Nachbargrundstückes
 
@@ -2192,19 +2187,14 @@ f) Häge gegenüber Wegen, Strassen und Eisenbahnen
 
 Bei Einfriedigungen gegenüber öffentlichen Wegen und Strassen sowie Eisenbahnen ist Art. 142 sinngemäss anwendbar.
 Art. 154
-1
 
 4. Eigentumsverhältnisse
+
+1
 
 Von Vorrichtungen, die der Einfriedigung eines Grundstückes gegenüber
 einem offenen anstossenden Grundstück dienen, wird vermutet, dass sie
 Bestandteil oder Zugehör des Ersteren sind.
-38
-
-Ausserrhodische Gesetzessammlung
-
-211.1
-
 2
 
 Dasselbe gilt für Einfriedigungen, die ein Grundstück gegen Strassen, öffentliche Plätze, Weide und Wald abschliessen.
@@ -2225,6 +2215,13 @@ errichtet wurden und sind von ihm zu unterhalten (Art. 103 Abs. 2).
 
 Ist eine Stützmauer auf der Grenze errichtet worden, gilt sie als Bestandteil
 des Grundstücks, dessen Eigentümer sie erstellt hat, sofern nicht eine andere Regelung getroffen worden ist.
+
+39
+
+211.1
+
+Ausserrhodische Gesetzessammlung
+
 3
 
 Kann weder nachgewiesen noch aus dem Zweck der Mauer geschlossen
@@ -2248,34 +2245,22 @@ Art. 157 * …
 Art. 158 * …
 Art. 159 * …
 Art. 160 * …
-39
-
-211.1
-
-Ausserrhodische Gesetzessammlung
-
 Art. 161 * …
-Art. 162
-
-7. Zuständigkeit zur Entscheidung von Rechtsstreitigkeiten
-
-1
-
-Streitigkeiten über die Öffentlichkeit, die Benutzung und den Unterhalt von
-Wegen im Sinne von Art. 156 werden von den Verwaltungsbehörden entschieden.
-2
-
-Streitigkeiten über Rechtsverhältnisse an privaten Wegen entscheidet der
-Zivilrichter.
+Art. 162 * …
 Art. 163
+1
 
 II. Privatrechtliche Vorschriften
 1. Der Winterweg
 
-1
-
 Wo ein Winterweg besteht (Recht auf einen Fahr- oder Schlittweg zur Winterszeit), darf in der Zeit vom 1. November bis zum 1. März nötigenfalls mit
 Holz, Heu, Dünger, Streue und Baumaterialien für Haus und Hof und zur Bewirtschaftung von land- und forstwirtschaftlichen Liegenschaften über fremden Boden mit Schlitten oder Wagen gefahren werden, wenn der Boden gefroren oder mit ausreichendem Schnee für eine Schlittbahn bedeckt ist.
+40
+
+Ausserrhodische Gesetzessammlung
+
+211.1
+
 2
 
 Ausnahmsweise, in Fällen besonderer Dringlichkeit, kann der Winterweg
@@ -2298,14 +2283,7 @@ besondere Grundstücke ausgemarcht sind, wird im Grundbuch als persönliche Dien
 
 Die Pflicht zum Unterhalt neuer Dienstbarkeitswege richtet sich nach den
 Bestimmungen des ZGB (Art. 741 ZGB).
-
-40
-
-Ausserrhodische Gesetzessammlung
-
 Art. 165
-
-211.1
 
 3. Private Flurwege
 
@@ -2338,6 +2316,13 @@ Fusswege dürfen nicht zum Fahren benutzt werden.
 
 Werden sie eingezäunt, sind sie bis zu einer Breite von mindestens einem
 Meter offen zu halten.
+
+41
+
+211.1
+
+Ausserrhodische Gesetzessammlung
+
 C. Bodenverbesserungen
 Art. 167
 
@@ -2356,13 +2341,6 @@ sich die beteiligten Grundeigentümer zu einer Flurgenossenschaft zusammenschlie
 
 Die lnitianten können selber das Gründerkomitee bilden, oder sie können
 verlangen, dass der Gemeinderat mitwirke, indem er eine sachkundige Persönlichkeit bezeichnet, welche die Gründung der Genossenschaft leitet.
-
-41
-
-211.1
-
-Ausserrhodische Gesetzessammlung
-
 3
 
 In diesem Falle haben die Initianten dem Gemeinderat in schriftlicher Eingabe ihr Begehren zu begründen und namentlich den Zweck, die Art der
@@ -2390,12 +2368,17 @@ Grundeigentümer gelten als zustimmend.
 Besteht Dringlichkeit, trifft der Regierungsrat nötigenfalls die erforderlichen
 Anordnungen gemäss Art. 27.
 Art. 169
+1
 
 c) Annahme der Statuten
 
-1
-
 Der Gründungsversammlung ist ein von den Initianten, gegebenenfalls unter Mitwirkung des vom Gemeinderat bestimmten Vorsitzenden, ausgearbeiteter Statutenentwurf zur Beratung und Abstimmung vorzulegen.
+42
+
+Ausserrhodische Gesetzessammlung
+
+211.1
+
 2
 
 Der Entwurf hat namentlich die erforderlichen Bestimmungen zu enthalten
@@ -2405,7 +2388,6 @@ b)
 c)
 d)
 e)
-3
 
 den Zweck der Genossenschaft und die Art und Durchführung des seiner Verwirklichung dienenden Unternehmens;
 das Einzugsgebiet, nach dem sich die Mitgliedschaft bestimmt;
@@ -2413,16 +2395,11 @@ die Kostenverteilung;
 die Organe der Genossenschaft wie Vorstand, Kontrollstelle, technische Kommission (Bauausführungs- oder Schätzungskommission);
 den Unterhalt der Anlagen, welche geschaffen werden sollen.
 
+3
+
 Zur Annahme der Statuten bedarf es der Zustimmung der Mehrheit der an
 der Versammlung anwesenden stimmberechtigten Grundeigentümer.
-
-42
-
-Ausserrhodische Gesetzessammlung
-
 Art. 170
-
-211.1
 
 d) Regierungsrätliche Genehmigung
 
@@ -2460,7 +2437,12 @@ technische Kommission bestellt, soll sie aus drei Mitgliedern bestehen.
 3
 
 Besteht das Unternehmen in der Zusammenlegung von land- oder forstwirtschaftlichen Grundstücken, ist die Bestellung der technischen Kommission (Schätzungskommission) obligatorisch.
+43
+
+211.1
 Art. 173
+
+Ausserrhodische Gesetzessammlung
 
 b) Projektierung
 
@@ -2471,13 +2453,7 @@ Projektes samt Kostenvoranschlag.
 2
 
 Mit der Projektierung ist, insbesondere wenn diese eine Güterzusammenlegung zum Gegenstand hat, die Schätzung aller Grundstücke des Einzugsgebietes (Bonitierung) durchzuführen. Zugleich ist der alte Besitzstand, einschliesslich der beschränkten dinglichen Rechte, festzustellen.
-
-43
-
-211.1
 Art. 174
-
-Ausserrhodische Gesetzessammlung
 
 c) Öffentliche Auflage und Einspracheverfahren
 
@@ -2512,7 +2488,6 @@ a)
 
 b)
 c) *
-
 44
 
 Er prüft das Projekt auf seine Zweckmässigkeit und Durchführbarkeit
@@ -2690,15 +2665,15 @@ auch die Verlegung der Grundpfandrechte und Grundlasten auf die neuzugeteilten G
 Für die grundbuchliche Behandlung der Güterzusammenlegungen wie
 auch der übrigen Bodenverbesserungen im Sinne der Bestimmungen dieses
 Abschnittes dürfen keine Gebühren erhoben werden (Art. 954 Abs. 2 ZGB).
+Art. 185
+
+6. Kostenbeiträge
 
 47
 
 211.1
-Art. 185
 
 Ausserrhodische Gesetzessammlung
-
-6. Kostenbeiträge
 
 1
 
@@ -2709,7 +2684,7 @@ Grundstücken der Mitglieder ein allen eingetragenen Pfandrechten vorgehendes Pf
 
 Ein Grundeigentümer, welcher zur Bezahlung seiner Kostenbeiträge ein
 Darlehen aufnimmt, kann dem Gläubiger ein allen eingetragenen Belastungen vorgehendes Pfandrecht durch Eintragung im Grundbuch einräumen
-(Art. 820 ZGB und Art. 49 Verordnung betreffend das Grundbuch).1)
+(Art. 820 ZGB, Art. 75 und Art. 119 Grundbuchverordnung).1) *
 Art. 186
 
 7. Bestimmungen anderer Gesetze
@@ -2906,7 +2881,7 @@ b)
 
 2
 
-für die der kantonalen Brand- und Elementarschadenversicherungsanstalt3) geschuldeten Prämien auf eine Dauer von zwei Jahren seit ihrer
+für die der kantonalen Brand- und Elementarschadenversicherungsanstalt1) geschuldeten Prämien auf eine Dauer von zwei Jahren seit ihrer
 Fälligkeit;
 für die auf Liegenschaften, Gebäulichkeiten und andere bauliche Anlagen verlegten öffentlich-rechtlichen Beiträge an die Kosten der Erstellung und des Ausbaues von Wegen und Strassen, von Bodenverbesserungen, Güterzusammenlegungen, Abwasseranlagen, Verbauungen
 von Gewässern, auf die Dauer von zehn Jahren, gerechnet von der
@@ -2921,24 +2896,11 @@ Die Dauer, für welche das Pfandrecht besteht, verlängert sich um die Dauer ein
 
 Der Gläubiger kann unbeschadet seines gesetzlichen Pfandrechtes auch
 auf Pfändung oder Konkurs betreiben.
-Art. 235
-1
+5
 
-5. Errichtung von Gülten *
-
-Für die Errichtung einer Gült ist eine amtliche Schätzung erforderlich. *
-
-2
-
-Die Belastungsgrenze für die Errichtung von Gülten richtet sich nach den
-Vorschriften von Art. 848 ZGB. *
-3
-
-Vorbehalten bleiben die Vorschriften über die Festsetzung der Belastungsgrenze landwirtschaftlicher Grundstücke. *
-4
-
-…*
-
+Vorbehalten bleibt der Schutz gutgläubiger Dritter gemäss Art. 836 Abs. 2
+ZGB für Pfandrechte im Betrag von über 1'000 Franken. *
+Art. 235 * … *
 Art. 235a * 5a. Amtliche Schätzung
 1
 
@@ -2946,7 +2908,10 @@ Der Regierungsrat regelt das amtliche Schätzungswesen.
 
 Art. 236 * …
 Art. 237 * …
-3)
+Art. 238 * …
+Art. 239 * …
+
+1)
 
 heute Assekuranz von Appenzell Ausserrhoden
 
@@ -2956,8 +2921,6 @@ heute Assekuranz von Appenzell Ausserrhoden
 
 Ausserrhodische Gesetzessammlung
 
-Art. 238 * …
-Art. 239 * …
 Art. 240 * 7. Belastungsgrenze für die Errichtung von Grundpfandrechten
 auf landwirtschaftlichen Gründstücken
 1
@@ -2971,7 +2934,7 @@ Art. 242 * 9. Kündigung von Schuldbriefen
 Die bestehenden Kündigungsbeschränkungen des kantonalen Rechts werden aufgehoben.
 2
 
-Schuldbriefe, die während der Geltungsdauer der Kündigungsbeschränkungen errichtet wurden, sind nach Art. 844 ZGB kündbar.
+Schuldbriefe, die während der Geltungsdauer der Kündigungsbeschränkungen errichtet wurden, sind nach Art. 847 ZGB kündbar. *
 Art. 243 * …
 I. Fahrnispfandrecht
 Erster Abschnitt: Viehverpfändung
@@ -2992,6 +2955,13 @@ Vieh ohne Übertragung des Besitzes (Viehverpfändung, Art. 885 ZGB) ermächtige
 
 Die einschlägigen Statuten und Reglemente dieser Institute bedürfen der
 Genehmigung des Regierungsrates.
+Art. 245
+
+2. Viehverschreibungsprotokoll
+
+1
+
+Die Viehverpfändung ohne Übertragung des Besitzes erfolgt durch Eintragung in ein vom Betreibungsamt geführtes Verschreibungs-Protokoll.
 1)
 
 54
@@ -3000,15 +2970,8 @@ BGBB (SR 211.412.11)
 
 Ausserrhodische Gesetzessammlung
 
-Art. 245
-
 211.1
 
-2. Viehverschreibungsprotokoll
-
-1
-
-Die Viehverpfändung ohne Übertragung des Besitzes erfolgt durch Eintragung in ein vom Betreibungsamt geführtes Verschreibungs-Protokoll.
 2
 
 Über die Führung des Protokolls und die Gebühren bestimmt die Verordnung des Bundesrates betreffend die Viehverpfändung1) das Nähere.
@@ -3070,10 +3033,18 @@ Ausserrhodische Gesetzessammlung
 
 1
 
-Wo das Grundbuch gemeindeweise geführt wird, ist der Gemeindeschreiber in der Regel Grundbuchverwalter, doch kann ein besonderes Grundbuchamt mit eigenem Verwalter geschaffen werden.
+Der Gemeinderat wählt einen Grundbuchverwalter und mindestens einen
+Stellvertreter, der unter eigener Verantwortung handelt, wenn der Grundbuchverwalter verhindert ist oder sich im Ausstand befindet. Die Wahl von
+Grundbuchverwalter und Stellvertretern bedarf der Genehmigung des Regierungsrates. *
 2
 
-Der Gemeinderat wählt einen Stellvertreter, der unter eigener Verantwortung amtet, wenn der Grundbuchverwalter verhindert ist oder in den Ausstand zu treten hat.
+Die fachliche Eignung der Grundbuchverwalter und Stellvertreter muss
+durch Ausbildung oder Praxis nachgewiesen sein. Der Regierungsrat regelt
+das Nähere durch Verordnung. *
+3
+
+Die Grundbuchämter sind mit genügend Fach- und Hilfspersonal auszustatten, so dass die einwandfreie Erfüllung sämtlicher Aufgaben jederzeit
+gewährleistet ist. *
 Art. 249
 
 3. Kosten der Grundbuchführung und Gebühren
@@ -3095,10 +3066,10 @@ Die Grundbuchämter stehen unter der Aufsicht des Regierungsrates.
 
 2
 
-Der Regierungsrat übt die Aufsicht aus durch die Entscheidung der allgemeinen und speziellen Grundbuchbeschwerden, durch den Erlass von
-Dienstanweisungen, die Durchführung von Inspektionen auch in den
-Gemeinden ohne eidgenössisches Grundbuch sowie durch Massnahmen
-zur Beseitigung von Übelständen in der Organisation und in der Amtsführung (Art. 956 und 957 ZGB).
+Der Regierungsrat übt die Aufsicht aus durch die Entscheidung der allgemeinen und speziellen Grundbuchbeschwerden, durch den Erlass von Verordnungen und Dienstanweisungen, die Durchführung von Inspektionen
+auch in den Gemeinden ohne eidgenössisches Grundbuch sowie durch
+Massnahmen zur Beseitigung von Übelständen in der Organisation und in
+der Amtsführung (Art. 956 - 956b ZGB). *
 Art. 251
 
 5. Haftung
@@ -3112,10 +3083,6 @@ Grundbuches entsteht.
 Er hat ein Rückgriffsrecht auf die betreffende Gemeinde und diese auf die
 Beamten und Angestellten der Grundbuchverwaltung sowie die Organe der
 unmittelbaren Aufsicht, denen ein Verschulden zur Last fällt.
-3
-
-Die Gemeinden können von den Beamten und Angestellten der Grundbuchverwaltung angemessene Sicherstellung verlangen (Art. 955 ZGB).
-
 1)
 
 56
@@ -3124,77 +3091,70 @@ Gebührentarif für die Gemeinden (bGS 153.2)
 
 Ausserrhodische Gesetzessammlung
 
-Art. 252
-
 211.1
 
-6. Löschung und Bereinigung von gegenstandslos gewordenen
-Eintragungen
-a) auf Begehren eines Beteiligten
+3
+
+Die Gemeinden können von den Beamten und Angestellten der Grundbuchverwaltung angemessene Sicherstellung verlangen (Art. 955 ZGB).
+Art. 252
+
+6. Öffentliches Bereinigungsverfahren *
 
 1
 
-Gegenstandslose Einträge sollen gemäss Art. 976 ZGB gelöscht und offensichtlich unrichtige Einträge gemäss Art. 977 richtig gestellt werden.
+Der Regierungsrat kann das öffentliche Bereinigungsverfahren nach Art.
+976c ZGB in einem bestimmten Gebiet anordnen. Er regelt das Nähere
+durch Verordnung. *
 2
 
-Entspricht der Grundbuchverwalter dem Löschungsbegehren, so kann jeder Beteiligte die Löschung innert zehn Tagen 1) beim Bezirksgerichtspräsidenten2) anfechten.
+…*
+
 3
 
-Auch das Gesuch eines Beteiligten um Anordnung der Berichtigung ist
-beim Bezirksgerichtspräsidenten3) einzureichen.
+…*
+
 4
 
-Der Bezirksgerichtspräsident4) entscheidet in beiden Fällen im summarischen Verfahren (Art. 223 ff. Zivilprozessordnung5)) unter Vorbehalt der Appellation an den Obergerichtspräsidenten (Art. 11 Zivilprozessordnung6)).
+…*
+
 Art. 253
 
-b) von Amtes wegen
+7. Zugang zu Daten des Grundbuches *
 
 1
 
-Von sich aus oder auf Weisung der Aufsichtsbehörde kann der Grundbuchverwalter gemäss Art. 976 Abs. 3 ZGB beim Bezirksgerichtspräsidenten7) die
-Anordnung der Löschung gegenstandsloser oder die Berichtigung unrichtiger Einträge verlangen.
+Die ohne Interessennachweis einsehbaren Daten des Hauptbuchs gemäss
+Art. 970 Abs. 2 ZGB werden im Internet öffentlich zugänglich gemacht. Der
+Regierungsrat regelt das Nähere durch Verordnung. *
 2
 
-Der Bezirksgerichtspräsident8) entscheidet auf Grund der ihm vom Grundbuchverwalter zu beschaffenden Unterlagen und eigener Untersuchung, gegebenenfalls nach Anhörung der Beteiligten.
+Der Regierungsrat regelt durch Verordnung den erweiterten Zugriff auf Daten des informatisierten Grundbuchs im Abrufverfahren. Der Datenzugriff ist
+kostenlos für die zugelassenen Benutzer des Kantons, der Gemeinden und
+weitere Institutionen, die öffentliche Aufgaben erfüllen. *
 3
 
-Die Kosten des Verfahrens können der Partei, die sich der Löschung oder
-Berichtigung ohne ausreichenden Grund widersetzt hat, auferlegt werden;
-im Übrigen werden sie von der Gemeinde oder vom Grundbuchkreis, oder
-wenn die Untersuchung auf Weisung der Aufsichtsbehörde durchgeführt
-wurde, vom Kanton bezahlt, der von der Gemeinde oder vom Grundbuchkreis die Rückerstattung verlangen kann.
+…*
 
-1)
+Art. 254
 
-Frist gemäss Art. 976 Abs. 2 ZGB
-Heute: Kantonsgerichtspräsident
-3)
-Heute: Kantonsgerichtspräsident
-4)
-Heute: Kantonsgerichtspräsident
-5)
-Heute: Art. 221 ff. ZPO vom 27. April 1980 (bGS 231.1)
-6)
-Heute: Art. 8 Ziff. 5 ZPO vom 27. April 1980 (bGS 231.1)
-7)
-Heute: Kantonsgerichtspräsident
-8)
-Heute: Kantonsgerichtspräsident
-2)
+8. Informatisierte Grundbuchführung und elektronischer Geschäftsverkehr *
+
+1
+
+Die Grundbuchführung mittels Informatik und der elektronische Geschäftsverkehr für die Grundbuchämter sind nach Massgabe des Bundesrechts zugelassen. Der Regierungsrat regelt das Nähere durch Verordnung. *
+Art. 254a * 9. Öffentlich-rechtliche Eigentumsbeschränkungen
+1
+
+Alle öffentlich-rechtlichen Eigentumsbeschränkungen des kantonalen
+Rechts, die dem Eigentümer eine dauerhafte Nutzungs- und Verfügungsbeschränkung oder eine grundstückbezogene Pflicht auferlegen, sind im
+Grundbuch anzumerken.
 
 57
 
 211.1
-Art. 254
 
 Ausserrhodische Gesetzessammlung
 
-7. Vorbehalt der Grundbuchberichtigungsklage
-
-1
-
-Die Grundbuchberichtigungsklage im ordentlichen Verfahren gemäss
-Art. 975 ZGB bleibt den Beteiligten in jedem der genannten Fälle vorbehalten.
 Sechster Teil: Obligationenrecht
 A. Versteigerungen
 Art. 255
@@ -3231,27 +3191,27 @@ Art. 257
 Der Veräusserer kann sofort vom Kaufe zurücktreten, wenn nicht Zahlung
 in bar oder gemäss den Versteigerungsbedingungen geleistet wird.
 Art. 258
-1
 
 4. Protokoll
 a) Erstellung und Aufbewahrung
 
+1
+
 Über jede Steigerung ist ein Protokoll aufzunehmen und amtlich zu verwahren.
+Art. 259
+1
+
+b) Inhalt
+
+Bei Versteigerungen von Liegenschaften sind alle Angebote in das Protokoll einzutragen, bei solchen von Fahrnis nur dasjenige, auf das der Zuschlag erfolgt ist.
 
 58
 
 Ausserrhodische Gesetzessammlung
 
-Art. 259
+Art. 260
 
 211.1
-
-b) Inhalt
-
-1
-
-Bei Versteigerungen von Liegenschaften sind alle Angebote in das Protokoll einzutragen, bei solchen von Fahrnis nur dasjenige, auf das der Zuschlag erfolgt ist.
-Art. 260
 
 5. Eidgenössisches Recht
 
@@ -3291,6 +3251,11 @@ Art. 263
 Haben Beamte, Angestellte oder Behördemitglieder den Schaden vorsätzlich oder grobfahrlässig verursacht, kann das Gemeinwesen auf sie in dem
 Umfang Rückgriff nehmen, in dem es Schadenersatz geleistet hat, und zwar
 auch nach Auflösung des Dienstverhältnisses.
+2
+
+Wird auf mehrere Verursacher des Schadens zurückgegriffen, ist Art. 266
+anwendbar.
+
 1)
 2)
 3)
@@ -3302,14 +3267,9 @@ BankG (SR 952.0)
 59
 
 211.1
+Art. 264
 
 Ausserrhodische Gesetzessammlung
-
-2
-
-Wird auf mehrere Verursacher des Schadens zurückgegriffen, ist Art. 266
-anwendbar.
-Art. 264
 
 3. Schädigung des Gemeinwesens
 
@@ -3345,25 +3305,27 @@ so haften sie solidarisch.
 2
 
 In allen übrigen Fällen haftet jeder von ihnen für den dem Grad seines Verschuldens entsprechenden Anteil.
-
-1)
-
-60
-
-SR 220
-
-Ausserrhodische Gesetzessammlung
-
 Art. 267
-
-211.1
 
 6. Eidgenössisches Recht
 
 1
 
-Vorbehalten bleiben die Verantwortlichkeitsbestimmungen des Bundesrechtes.1)
+Vorbehalten bleiben die Verantwortlichkeitsbestimmungen des Bundesrechtes.2)
+
+1)
+2)
+
+60
+
+SR 220
+Verantwortlichkeitsgesetz (VG; SR 170.32)
+
+Ausserrhodische Gesetzessammlung
+
 Art. 268
+
+211.1
 
 7. Durch rechtmässige Ausübung der Staatsgewalt verursachter
 Schaden
@@ -3374,7 +3336,7 @@ Wenn jemand bei rechtmässiger Ausübung der Staatsgewalt aus Gründen
 der öffentlichen Wohlfahrt ohne eigenes Verschulden Schaden erlitten hat,
 so stehen ihm gegenüber dem Staate insoweit Ersatzansprüche zu, als sich
 solche aus einer entsprechenden Anwendung der Grundsätze des Gesetzes
-über die Zwangsabtretung2) ergeben.
+über die Zwangsabtretung1) ergeben.
 
 III. Titel: Übergangsbestimmungen
 A. Eheliches Güterrecht
@@ -3400,19 +3362,6 @@ das neue Recht
 
 Die zur Zeit des Inkrafttretens des ZGB bestehenden Ehen verbleiben güterrechtlich in Bezug auf das Verhältnis der Ehegatten unter sich unter dem
 bisherigen Rechte, mit Ausnahme der Bestimmungen über den ausserordentlichen Güterstand, das Sondergut und den Ehevertrag.
-
-1)
-2)
-
-Verantwortlichkeitsgesetz (VG; SR 170.32)
-Enteignungsgesetz (bGS 711.1)
-
-61
-
-211.1
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Durch Einreichung einer gemeinsamen schriftlichen Erklärung beim Regierungsrat zuhanden des Güterrechtsregisters können die Ehegatten ihre
@@ -3424,6 +3373,16 @@ B. Grundpfandrechte
 (3.2.)
 
 Art. 271 * …
+1)
+
+Enteignungsgesetz (bGS 711.1)
+
+61
+
+211.1
+
+Ausserrhodische Gesetzessammlung
+
 Art. 272
 
 2. Gleichstellung altrechtlicher Pfandarten *
@@ -3437,7 +3396,7 @@ Art. 273 den Bestimmungen des kantonalen Zedelgesetzes vom 30. April
 2
 
 Durch freie Vereinbarung können die Beteiligten jederzeit die bestehenden
-Zedel in Pfandtitel des neuen Rechts umwandeln. *
+Zedel sowie Gülten, die gestützt auf das Bundesrecht oder früheres kantonales Recht errichtet wurden, in Pfandarten des neuen Rechts umwandeln. *
 Art. 273
 
 3. Pfandstellen von Zedeln
@@ -3448,30 +3407,20 @@ Ein Vorrücken der hinteren Zedel von Gesetzes wegen bei Abzahlung oder
 Entkräftung eines vorderen Zedels findet nicht mehr statt. Vorbehalten bleiben besondere, im Zedel ausdrücklich enthaltene Vereinbarungen.
 C. Grundbuchrecht
 Art. 274
-1
 
 (3.3.)
 
 1. Altrechtliche Formen und Tagebuch
 
+1
+
 Bis zur Einführung des Grundbuches kommen den Eintragungen und Streichungen in den bisherigen Handänderungs-, Servituten- und Pfandprotokollen auf den Gemeindekanzleien in Bezug auf Entstehung, Übertragung, Umänderung und Untergang der dinglichen Rechte Grundbuchwirkung zu
 (Art. 48 Schlusstitel ZGB).
-
-1)
-
-62
-
-bGS 213.21
-
-Ausserrhodische Gesetzessammlung
-
-211.1
-
 2
 
 Doch ist in jedem Grundbuchkreis, auch schon vor der Einführung des
 Grundbuches, das Tagebuch nach eidgenössischem Formular gemäss
-Art. 948 ZGB und den Vorschriften der Verordnung betreffend das Grundbuch1) zu führen.
+Art. 948 ZGB und den Vorschriften der Verordnung betreffend das Grundbuch2) zu führen.
 Art. 275
 1
 
@@ -3483,6 +3432,19 @@ Das Grundbuch wird auf Grund der amtlichen Vermessung eingeführt.
 2
 
 Den Zeitpunkt der Einführung für jede Gemeinde bestimmt der Regierungsrat.
+
+1)
+2)
+
+62
+
+bGS 213.21
+GBV (SR 211.432.1)
+
+Ausserrhodische Gesetzessammlung
+
+211.1
+
 Art. 276 * …
 Art. 277 * …
 Art. 278 * …
@@ -3493,7 +3455,7 @@ e) Organisatorische Massnahmen und Aufsichtsbefugnisse
 1
 
 Die weiteren zur Einführung des Grundbuches notwendigen Weisungen
-werden im Rahmen der Vorschriften des Bundes vom Regierungsrat erlassen2). *
+werden im Rahmen der Vorschriften des Bundes vom Regierungsrat erlassen1). *
 2
 
 …*
@@ -3512,11 +3474,14 @@ das Grundbuch bei seiner Einführung aufgenommen.
 Über die Aufnahme von Grundstücken im Gemeingebrauch entscheidet,
 soweit sie nicht gemäss Art. 944 Abs. 2 ZGB (Errichtung dinglicher Rechte)
 notwendig ist, der Regierungsrat.
+D. Zivilprozessordnung
+
+(3.4.)
+
+Art. 281 * …
 
 1)
-2)
 
-GBV (SR 211.432.1)
 Vgl. insbesondere V über die Einführung des Grundbuches in den Gemeinden (bGS
 213.311) sowie V über die Erstellung der Grundbuchtriangulation IV. Ordnung (bGS
 231.321)
@@ -3527,11 +3492,6 @@ Vgl. insbesondere V über die Einführung des Grundbuches in den Gemeinden (bGS
 
 Ausserrhodische Gesetzessammlung
 
-D. Zivilprozessordnung
-
-(3.4.)
-
-Art. 281 * …
 Dbis. Kindes- und Erwachsenenschutzrecht *
 
 (3.41)
@@ -3556,6 +3516,9 @@ Bestimmungen des kantonalen Rechts aufgehoben. Insbesondere sind aufgehoben:
 
 3.
 4.
+5.
+
+6.
 
 1)
 
@@ -3565,22 +3528,27 @@ Kantonale Einführungsverordnung zum Bundesgesetz über die Revision der Titel X
 Gesetz vom 29. April 1906 betreffend die Berechtigung der Gemeinden zur Aufstellung von Baureglementen3);
 Verordnung vom 27. Dezember 1917 betreffend die Ausführung der
 Wasserrechtsgesetzgebung des Bundes im Kanton Appenzell A.Rh.4);
+Einführungsverordnung vom 15. Februar 1965 zum Bundesgesetz
+vom 19. Dezember 1963 über die Änderung des vierten Teils des Zivilgesetzbuches (Miteigentum und Stockwerkeigentum)5);
+Einführungsverordnung zum Bundesgesetz über Kartelle und ähnliche
+Organisationen vom 20. Dezember 19626);
 
 a/GS I/26
 aGS I/33
-3)
 aGS II/196
 4)
 aGS II/208
+5)
+aGS III/414
+6)
+aGS III/399
 2)
+3)
 
 64
 
 Ausserrhodische Gesetzessammlung
 
-5.
-
-6.
 7.
 8.
 
@@ -3589,18 +3557,14 @@ Ausserrhodische Gesetzessammlung
 
 211.1
 
-Einführungsverordnung vom 15. Februar 1965 zum Bundesgesetz
-vom 19. Dezember 1963 über die Änderung des vierten Teils des Zivilgesetzbuches (Miteigentum und Stockwerkeigentum)5);
-Einführungsverordnung zum Bundesgesetz über Kartelle und ähnliche
-Organisationen vom 20. Dezember 19622);
 Einführungsverordnung zum Bundesgesetz über den Abzahlungs- und
-den Vorauszahlungsvertrag vom 23. März 19623);
+den Vorauszahlungsvertrag vom 23. März 19621);
 Art. 40 Abs. 1 des Gesetzes vom 27. April 1941 über die Einführung
 und Anwendung des Schweizerischen Strafgesetzbuches und über
-das kantonale Strafrecht für den Kanton Appenzell A.Rh.4);
+das kantonale Strafrecht für den Kanton Appenzell A.Rh.2);
 Art. 50k Abs. 3 des Gesetzes vom 27. April 1958 über die direkten
-Steuern für den Kanton Appenzell A.Rh.5);
-Art. 7 des Reglementes vom 22. März 1952 betreffend die Fürsorge Alkoholgefährdeter6).
+Steuern für den Kanton Appenzell A.Rh.3);
+Art. 7 des Reglementes vom 22. März 1952 betreffend die Fürsorge Alkoholgefährdeter4).
 
 F. Schlussbestimmung
 
@@ -3609,21 +3573,17 @@ F. Schlussbestimmung
 Art. 283
 1
 
-Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde7) in Kraft.
+Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde5) in Kraft.
 
-5)
+1)
 
-aGS III/414
-aGS III/399
-3)
 aGS III/400
-4)
 EG zum StGB (aGS I/38)
-5)
+3)
 bGS 621.11
-6)
+4)
 aGS II/138
-7)
+5)
 27. April 1969
 2)
 
@@ -5043,6 +5003,33 @@ Beschluss
 20.02.2012
 11.05.2015
 11.05.2015
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
 
 Inkrafttreten
 01.01.2013
@@ -5054,6 +5041,33 @@ Inkrafttreten
 01.06.2012
 01.01.2016
 01.01.2016
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Art. 66 Abs. 4
@@ -5065,6 +5079,33 @@ Titel 3.41
 Art. 281a
 Art. 18 Abs. 3
 Art. 35a Abs. 3
+Art. 2 Abs. 1, 6.
+Art. 3 Abs. 1, 22.
+Art. 3 Abs. 1, 23.
+Art. 3 Abs. 1, 24.
+Art. 97 Abs. 3
+Art. 162
+Art. 185 Abs. 2
+Art. 234 Abs. 5
+Art. 235
+Art. 242 Abs. 2
+Art. 248 Abs. 1
+Art. 248 Abs. 2
+Art. 248 Abs. 3
+Art. 250 Abs. 2
+Art. 252
+Art. 252 Abs. 1
+Art. 252 Abs. 2
+Art. 252 Abs. 3
+Art. 252 Abs. 4
+Art. 253
+Art. 253 Abs. 1
+Art. 253 Abs. 2
+Art. 253 Abs. 3
+Art. 254
+Art. 254 Abs. 1
+Art. 254a
+Art. 272 Abs. 2
 
 Änderung
 aufgehoben
@@ -5075,6 +5116,33 @@ aufgehoben
 eingefügt
 eingefügt
 geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+eingefügt
 geändert
 
 211.1
@@ -5088,6 +5156,33 @@ Lf. Nr. / Abl.
 1206 / 2012, S. 246
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
 
 71
 
@@ -5097,9 +5192,13 @@ Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
+Art. 2 Abs. 1, 6.
 Art. 3 Abs. 1
 Art. 3 Abs. 1, 3bis.
 Art. 3 Abs. 1, 3ter.
+Art. 3 Abs. 1, 22.
+Art. 3 Abs. 1, 23.
+Art. 3 Abs. 1, 24.
 Art. 5
 Art. 5 Abs. 2
 Art. 6 Abs. 1, 4.
@@ -5142,17 +5241,17 @@ Art. 41 Abs. 1
 Art. 41 Abs. 2
 Art. 42
 Art. 42 Abs. 1
-Art. 42 Abs. 2
-Art. 43
-Art. 43 Abs. 1
-Art. 43 Abs. 2
 
 72
 
 Beschluss
+20.03.2017
 20.08.2007
 20.08.2007
 13.09.2010
+20.03.2017
+20.03.2017
+20.03.2017
 12.05.2003
 12.05.2003
 12.05.2003
@@ -5190,10 +5289,6 @@ Beschluss
 20.02.2012
 20.02.2012
 28.04.1985
-20.02.2012
-20.02.2012
-20.02.2012
-20.02.2012
 20.02.2012
 20.02.2012
 20.02.2012
@@ -5201,9 +5296,13 @@ Beschluss
 20.02.2012
 
 Inkrafttreten
+01.01.2018
 30.10.2007
 30.10.2007
 01.01.2011
+01.01.2018
+01.01.2018
+01.01.2018
 01.10.2003
 01.10.2003
 01.10.2003
@@ -5241,10 +5340,6 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.1986
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -5252,9 +5347,13 @@ Inkrafttreten
 01.01.2013
 
 Änderung
+aufgehoben
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+aufgehoben
 Titel geändert
 aufgehoben
 aufgehoben
@@ -5296,16 +5395,16 @@ Titel geändert
 geändert
 eingefügt
 Titel geändert
-geändert
-eingefügt
-Titel geändert
-geändert
 geändert
 
 Lf. Nr. / Abl.
+1334 / 2017, S. 325
 1009 / 2007, S. 837
 1009 / 2007, S. 837
 1173 / 2010, S. 1124
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
 843 / 2003, S. 583
 843 / 2003, S. 583
 843 / 2003, S. 583
@@ -5348,14 +5447,14 @@ Lf. Nr. / Abl.
 1206 / 2012, S. 246
 1206 / 2012, S. 246
 1206 / 2012, S. 246
-1206 / 2012, S. 246
-1206 / 2012, S. 246
-1206 / 2012, S. 246
-1206 / 2012, S. 246
 
 Ausserrhodische Gesetzessammlung
 
 Element
+Art. 42 Abs. 2
+Art. 43
+Art. 43 Abs. 1
+Art. 43 Abs. 2
 Art. 44
 Art. 44 Abs. 1
 Art. 44 Abs. 2
@@ -5406,10 +5505,6 @@ Art. 54 Abs. 5
 Art. 54 Abs. 6
 Art. 55
 Art. 55
-Art. 55 Abs. 1
-Art. 55 Abs. 2
-Art. 56
-Art. 56
 
 Beschluss
 20.02.2012
@@ -5460,7 +5555,7 @@ Beschluss
 20.02.2012
 20.02.2012
 20.02.2012
-25.04.1993
+20.02.2012
 20.02.2012
 20.02.2012
 20.02.2012
@@ -5516,7 +5611,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.1995
+01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -5524,6 +5619,10 @@ Inkrafttreten
 01.01.2013
 
 Änderung
+eingefügt
+Titel geändert
+geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -5572,10 +5671,6 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-totalrevidiert
-Titel geändert
-geändert
-aufgehoben
 totalrevidiert
 Titel geändert
 
@@ -5629,7 +5724,7 @@ Lf. Nr. / Abl.
 1206 / 2012, S. 246
 1206 / 2012, S. 246
 1206 / 2012, S. 246
-433 / 1992, S. 948
+1206 / 2012, S. 246
 1206 / 2012, S. 246
 1206 / 2012, S. 246
 1206 / 2012, S. 246
@@ -5640,6 +5735,10 @@ Lf. Nr. / Abl.
 
 211.1
 Element
+Art. 55 Abs. 1
+Art. 55 Abs. 2
+Art. 56
+Art. 56
 Art. 56 Abs. 1
 Art. 56 Abs. 2
 Art. 57
@@ -5688,18 +5787,18 @@ Art. 69
 Art. 70
 Art. 91 Abs. 2
 Art. 92 Abs. 1
+Art. 97 Abs. 3
 Art. 99
-Art. 100
-Art. 101
-Art. 102
-Art. 103
-Art. 104
 
 74
 
 Ausserrhodische Gesetzessammlung
 
 Beschluss
+20.02.2012
+20.02.2012
+25.04.1993
+20.02.2012
 20.02.2012
 20.02.2012
 25.04.1993
@@ -5748,14 +5847,14 @@ Beschluss
 20.02.2012
 24.04.1983
 28.04.1985
-12.05.2003
-12.05.2003
-12.05.2003
-12.05.2003
-12.05.2003
+20.03.2017
 12.05.2003
 
 Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.1995
+01.01.2013
 01.01.2013
 01.01.2013
 01.01.1995
@@ -5804,14 +5903,14 @@ Inkrafttreten
 01.01.2013
 01.01.1984
 01.01.1986
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
+01.01.2018
 01.01.2004
 
 Änderung
+geändert
+aufgehoben
+totalrevidiert
+Titel geändert
 geändert
 eingefügt
 aufgehoben
@@ -5860,14 +5959,14 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
+geändert
 aufgehoben
 
 Lf. Nr. / Abl.
+1206 / 2012, S. 246
+1206 / 2012, S. 246
+433 / 1992, S. 948
+1206 / 2012, S. 246
 1206 / 2012, S. 246
 1206 / 2012, S. 246
 433 / 1992, S. 948
@@ -5916,16 +6015,17 @@ Lf. Nr. / Abl.
 1206 / 2012, S. 246
 119 / 1983, S. 95
 174 / 1985, S. 210
-860 / 2003, S. 528
-860 / 2003, S. 528
-860 / 2003, S. 528
-860 / 2003, S. 528
-860 / 2003, S. 528
+1334 / 2017, S. 325
 860 / 2003, S. 528
 
 Ausserrhodische Gesetzessammlung
 
 Element
+Art. 100
+Art. 101
+Art. 102
+Art. 103
+Art. 104
 Art. 105
 Art. 106
 Art. 107
@@ -5966,24 +6066,24 @@ Art. 158
 Art. 159
 Art. 160
 Art. 161
+Art. 162
 Art. 175 Abs. 2, c)
+Art. 185 Abs. 2
 Art. 188 Abs. 1
 Art. 189
 Art. 190
 Art. 191
 Art. 192
 Art. 193
-Art. 194
-Art. 195
-Art. 196
-Art. 197
-Art. 198
-Art. 199
-Art. 200
 
 Beschluss
 12.05.2003
 12.05.2003
+12.05.2003
+12.05.2003
+12.05.2003
+12.05.2003
+12.05.2003
 28.04.1985
 28.04.1985
 28.04.1985
@@ -6022,24 +6122,24 @@ Beschluss
 26.10.2009
 26.10.2009
 28.04.1985
+20.03.2017
 25.04.1993
+20.03.2017
 30.11.2004
 28.04.1985
 28.04.1985
 28.04.1985
 28.04.1985
 28.04.1985
-28.04.1985
-28.04.1985
-28.04.1985
-28.04.1985
-25.09.2006
-25.09.2006
-25.09.2006
 
 Inkrafttreten
 01.01.2004
 01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
 01.01.1986
 01.01.1986
 01.01.1986
@@ -6078,20 +6178,15 @@ Inkrafttreten
 01.02.2010
 01.02.2010
 01.01.1986
+01.01.2018
 01.01.1995
+01.01.2018
 01.06.2005
 01.01.1986
 01.01.1986
 01.01.1986
 01.01.1986
 01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.2007
-01.01.2007
-01.01.2007
 
 Änderung
 aufgehoben
@@ -6134,15 +6229,15 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -6151,6 +6246,11 @@ aufgehoben
 
 211.1
 Lf. Nr. / Abl.
+860 / 2003, S. 528
+860 / 2003, S. 528
+860 / 2003, S. 528
+860 / 2003, S. 528
+860 / 2003, S. 528
 860 / 2003, S. 528
 860 / 2003, S. 528
 187 / 1985, S. 221
@@ -6191,25 +6291,27 @@ Lf. Nr. / Abl.
 1131 / 2009, S. 1387
 1131 / 2009, S. 1387
 187 / 1985, S. 221
+1334 / 2017, S. 325
 433 / 1992, S. 948
+1334 / 2017, S. 325
 905 / 2004, S. 1033
 187 / 1985, S. 221
 187 / 1985, S. 221
 187 / 1985, S. 221
 187 / 1985, S. 221
 187 / 1985, S. 221
-187 / 1985, S. 221
-187 / 1985, S. 221
-187 / 1985, S. 221
-187 / 1985, S. 221
-961 / 2006, S. 814
-961 / 2006, S. 814
-961 / 2006, S. 814
 
 75
 
 211.1
 Element
+Art. 194
+Art. 195
+Art. 196
+Art. 197
+Art. 198
+Art. 199
+Art. 200
 Art. 201
 Art. 202
 Art. 203
@@ -6243,6 +6345,8 @@ Art. 228
 Art. 231
 Art. 233
 Art. 234 Abs. 2
+Art. 234 Abs. 5
+Art. 235
 Art. 235
 Art. 235
 Art. 235 Abs. 1
@@ -6255,21 +6359,19 @@ Art. 235a
 Art. 236
 Art. 237
 Art. 238
-Art. 239
-Art. 240
-Art. 241
-Art. 242
-Art. 243
-Art. 249 Abs. 2
-Art. 261 Abs. 1
-Art. 271
-Art. 272
 
 76
 
 Ausserrhodische Gesetzessammlung
 
 Beschluss
+28.04.1985
+28.04.1985
+28.04.1985
+28.04.1985
+25.09.2006
+25.09.2006
+25.09.2006
 25.09.2006
 25.09.2006
 25.09.2006
@@ -6303,29 +6405,29 @@ Beschluss
 12.09.2005
 24.04.1983
 21.05.2000
+20.03.2017
 24.04.1983
 12.09.2005
-12.09.2005
-12.09.2005
-24.04.1983
-12.09.2005
-24.04.1983
+20.03.2017
 12.09.2005
 12.09.2005
 24.04.1983
+12.09.2005
+24.04.1983
+12.09.2005
+12.09.2005
 24.04.1983
 24.04.1983
 24.04.1983
-12.09.2005
-12.09.2005
-12.09.2005
-12.09.2005
-27.04.1997
-27.04.1997
-12.09.2005
-12.09.2005
 
 Inkrafttreten
+01.01.1986
+01.01.1986
+01.01.1986
+01.01.1986
+01.01.2007
+01.01.2007
+01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
@@ -6359,27 +6461,20 @@ Inkrafttreten
 01.01.2006
 01.01.1984
 01.01.2001
+01.01.2018
 01.01.1984
 01.01.2006
-01.01.2006
-01.01.2006
-01.01.1984
-01.01.2006
-01.01.1984
+01.01.2018
 01.01.2006
 01.01.2006
 01.01.1984
+01.01.2006
+01.01.1984
+01.01.2006
+01.01.2006
 01.01.1984
 01.01.1984
 01.01.1984
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.07.1998
-27.04.1997
-01.01.2006
-01.01.2006
 
 Änderung
 aufgehoben
@@ -6415,8 +6510,17 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
 Titel geändert
 Titel geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -6427,17 +6531,15 @@ eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-totalrevidiert
-aufgehoben
-totalrevidiert
-aufgehoben
-geändert
-geändert
-aufgehoben
-Titel geändert
 
 Lf. Nr. / Abl.
+187 / 1985, S. 221
+187 / 1985, S. 221
+187 / 1985, S. 221
+187 / 1985, S. 221
+961 / 2006, S. 814
+961 / 2006, S. 814
+961 / 2006, S. 814
 961 / 2006, S. 814
 961 / 2006, S. 814
 961 / 2006, S. 814
@@ -6471,31 +6573,51 @@ Lf. Nr. / Abl.
 926 / 2005, S. 159, 835
 119 / 1983, S. 95
 736 / 1999, S. 445
+1334 / 2017, S. 325
 119 / 1983, S. 95
 926 / 2005, S. 159, 835
-926 / 2005, S. 159, 835
-926 / 2005, S. 159, 835
-119 / 1983, S. 95
-926 / 2005, S. 159, 835
-119 / 1983, S. 95
+1334 / 2017, S. 325
 926 / 2005, S. 159, 835
 926 / 2005, S. 159, 835
 119 / 1983, S. 95
+926 / 2005, S. 159, 835
+119 / 1983, S. 95
+926 / 2005, S. 159, 835
+926 / 2005, S. 159, 835
 119 / 1983, S. 95
 119 / 1983, S. 95
 119 / 1983, S. 95
-926 / 2005, S. 159, 835
-926 / 2005, S. 159, 835
-926 / 2005, S. 159, 835
-926 / 2005, S. 159, 835
-674 / 1996, S. 1010
-661 / 1996, S. 1011
-926 / 2005, S. 159, 835
-926 / 2005, S. 159, 835
 
 Ausserrhodische Gesetzessammlung
 
 Element
+Art. 239
+Art. 240
+Art. 241
+Art. 242
+Art. 242 Abs. 2
+Art. 243
+Art. 248 Abs. 1
+Art. 248 Abs. 2
+Art. 248 Abs. 3
+Art. 249 Abs. 2
+Art. 250 Abs. 2
+Art. 252
+Art. 252 Abs. 1
+Art. 252 Abs. 2
+Art. 252 Abs. 3
+Art. 252 Abs. 4
+Art. 253
+Art. 253 Abs. 1
+Art. 253 Abs. 2
+Art. 253 Abs. 3
+Art. 254
+Art. 254 Abs. 1
+Art. 254a
+Art. 261 Abs. 1
+Art. 271
+Art. 272
+Art. 272 Abs. 2
 Art. 272 Abs. 2
 Art. 276
 Art. 277
@@ -6507,7 +6629,34 @@ Titel 3.41
 Art. 281a
 
 Beschluss
+24.04.1983
 12.09.2005
+12.09.2005
+12.09.2005
+20.03.2017
+12.09.2005
+20.03.2017
+20.03.2017
+20.03.2017
+27.04.1997
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+20.03.2017
+27.04.1997
+12.09.2005
+12.09.2005
+12.09.2005
+20.03.2017
 27.04.1997
 27.04.1997
 27.04.1997
@@ -6518,7 +6667,34 @@ Beschluss
 20.02.2012
 
 Inkrafttreten
+01.01.1984
 01.01.2006
+01.01.2006
+01.01.2006
+01.01.2018
+01.01.2006
+01.01.2018
+01.01.2018
+01.01.2018
+01.07.1998
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+27.04.1997
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2018
 01.07.1998
 01.07.1998
 01.07.1998
@@ -6529,6 +6705,33 @@ Inkrafttreten
 01.06.2012
 
 Änderung
+aufgehoben
+totalrevidiert
+aufgehoben
+totalrevidiert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+Titel geändert
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -6541,7 +6744,34 @@ eingefügt
 
 211.1
 Lf. Nr. / Abl.
+119 / 1983, S. 95
 926 / 2005, S. 159, 835
+926 / 2005, S. 159, 835
+926 / 2005, S. 159, 835
+1334 / 2017, S. 325
+926 / 2005, S. 159, 835
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+674 / 1996, S. 1010
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+1334 / 2017, S. 325
+661 / 1996, S. 1011
+926 / 2005, S. 159, 835
+926 / 2005, S. 159, 835
+926 / 2005, S. 159, 835
+1334 / 2017, S. 325
 674 / 1996, S. 1010
 674 / 1996, S. 1010
 674 / 1996, S. 1010
