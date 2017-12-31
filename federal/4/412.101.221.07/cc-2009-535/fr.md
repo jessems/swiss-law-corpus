@@ -4,368 +4,811 @@ sr: "412.101.221.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/535"
 title: "Ordonnance du SEFRI du 8 juillet 2009 sur la formation professionnelle initiale d'assistante médicale/assistant médical avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/535/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-535-20130101-fr-xml.xml"
-format: "akn"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/535/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-535-20180101-fr-pdf-a.pdf"
+format: "pdf"
 ---
+
+Ordonnance du SEFRI
+sur la formation professionnelle initiale
+d’assistante médicale/assistant médical
+avec certificat fédéral de capacité (CFC)*
 
 412.101.221.07
 
-Ordonnance du SEFRI**<sup>[^1]</sup>** <br>sur la formation professionnelle initiale <br>Assistante médicale/Assistant médical <br>avec certificat fédéral de capacité (CFC)
+du 8 juillet 2009 (Etat le 1er janvier 2018)
 
-du 8 juillet 2009 (Etat le 1<sup>er</sup> janvier 2013)
+86910
 
-| 86910 | Assistante médicale CFC/Assistant médical CFC Medizinische Praxisassistentin EFZ/ Medizinischer Praxisassistent EFZ Assistente di studio medico AFC |
-|---|---|
+Assistante médicale CFC/Assistant médical CFC
+Medizinische Praxisassistentin EFZ/
+Medizinischer Praxisassistent EFZ
+Assistente di studio medico AFC
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), <br>en accord avec le Secrétariat d'Etat à l'économie,
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle1,
+vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle
+(OFPr)2,
+vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes
+travailleurs (OLT 5)3,
+arrête:4
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation <br>professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection <br>des jeunes travailleurs (OLT 5)[^4],
+Section 1
 
-arrête:
+Objet et durée
 
-# Section 1 Objet et durée
+Art. 1
 
-###### Art. 1 Profil de la profession
+Profil de la profession
 
-Les assistants médicaux de niveau CFC maîtrisent notamment les activités suivantes et se distinguent par les comportements ci-après:
+Les assistants médicaux de niveau CFC maîtrisent notamment les activités suivantes
+et se distinguent par les comportements ci-après:
+a.
 
-- a. ils reçoivent et encadrent les patients et enregistrent, documentent et transmettent les informations nécessaires. Ils communiquent de manière appropriée avec les patients et les partenaires externes dans la langue nationale locale ainsi que dans au moins une langue étrangère;
-- b. sous la responsabilité du médecin, ils effectuent des travaux et des processus diagnostiques et thérapeutiques et aident le médecin dans ces tâches. Pour ce faire, ils disposent des connaissances nécessaires en médecine et en sciences naturelles;
-- c. ils maîtrisent les processus d’entreprise dans les domaines de l’administration, de la correspondance et de l’organisation et assurent le fonctionnement du cabinet médical ainsi que la communication vers l’extérieur;
-- d. ils travaillent dans le respect des dispositions légales et des normes de l’entreprise relatives à l’hygiène, à la protection de l’environnement, à la sécurité au travail et à la protection de la santé.
+ils reçoivent et encadrent les patients et enregistrent, documentent et transmettent les informations nécessaires. Ils communiquent de manière appropriée avec les patients et les partenaires externes dans la langue nationale
+locale ainsi que dans au moins une langue étrangère;
 
-###### Art. 2 Durée et début
+b.
 
-<sup>1</sup> La formation professionnelle initiale dure 3 ans.
+sous la responsabilité du médecin, ils effectuent des travaux et des processus
+diagnostiques et thérapeutiques et aident le médecin dans ces tâches. Pour ce
+faire, ils disposent des connaissances nécessaires en médecine et en sciences
+naturelles;
 
-<sup>2</sup> Le début de la formation professionnelle initiale est coordonné avec la formation dispensée par l’école professionnelle fréquentée.
+RO 2009 4545
+* Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+1
+RS 412.10
+2
+RS 412.101
+3
+RS 822.115
+4
+Nouvelle teneur selon le ch. I 76 de l’O du SEFRI du 24 nov. 2017 concernant la mod.
+d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 
-# Section 2 Objectifs et exigences
+1
 
-###### Art. 3 Compétences opérationnelles
+412.101.221.07
 
-<sup>1</sup> Les objectifs et les exigences de la formation professionnelle initiale sont présentés en termes de compétences opérationnelles aux art. 4 à 6.
+Formation professionnelle
 
-<sup>2</sup> Ils s’appliquent à tous les lieux de formation.
+c.
 
-###### Art. 4 Compétences professionnelles
+ils maîtrisent les processus d’entreprise dans les domaines de l’administration, de la correspondance et de l’organisation et assurent le fonctionnement
+du cabinet médical ainsi que la communication vers l’extérieur;
 
-Les compétences professionnelles concernent les connaissances et les aptitudes relatives aux domaines suivants:
+d.
 
-- a. relations avec les patients;
-- b. processus diagnostiques et thérapeutiques;
-- c. processus d’entreprise;
-- d. bases médicales;
-- e. hygiène, sécurité au travail, protection de la santé et protection de l’environnement;
-- f. langue étrangère.
+ils travaillent dans le respect des dispositions légales et des normes de
+l’entreprise relatives à l’hygiène, à la protection de l’environnement, à la
+sécurité au travail et à la protection de la santé.
 
-###### Art. 5 Compétences méthodologiques
+Art. 2
 
-Les compétences méthodologiques concernent les connaissances et les aptitudes relatives aux domaines suivants:
+Durée et début
 
-- a. techniques de travail et résolution de problèmes;
-- b. approche et action interdisciplinaires axées sur les processus;
-- c. stratégies d’information et de communication;
-- d. stratégies pour un apprentissage tout au long de la vie;
-- e. techniques de conseil;
-- f. action centrée sur la qualité.
+1 La formation professionnelle initiale dure 3 ans.
+2 Le début de la formation professionnelle initiale est coordonné avec la formation
 
-###### Art. 6 Compétences sociales et personnelles
+dispensée par l’école professionnelle fréquentée.
+
+Section 2
+
+Objectifs et exigences
+
+Art. 3
+
+Compétences opérationnelles
+
+1 Les objectifs et les exigences de la formation professionnelle initiale sont présentés
+
+en termes de compétences opérationnelles aux art. 4 à 6.
+2 Ils s’appliquent à tous les lieux de formation.
+
+Art. 4
+
+Compétences professionnelles
+
+Les compétences professionnelles concernent les connaissances et les aptitudes
+relatives aux domaines suivants:
+a.
+
+relations avec les patients;
+
+b.
+
+processus diagnostiques et thérapeutiques;
+
+c.
+
+processus d’entreprise;
+
+d.
+
+bases médicales;
+
+e.
+
+hygiène, sécurité au travail, protection de la santé et protection de l’environnement;
+
+f.
+
+langue étrangère.
+
+Art. 5
+
+Compétences méthodologiques
+
+Les compétences méthodologiques concernent les connaissances et les aptitudes
+relatives aux domaines suivants:
+
+2
+
+a.
+
+techniques de travail et résolution de problèmes;
+
+b.
+
+approche et action interdisciplinaires axées sur les processus;
+
+c.
+
+stratégies d’information et de communication;
+
+d.
+
+stratégies pour un apprentissage tout au long de la vie;
+
+Formation professionnelle initiale
+d’assistante médicale/assistant médical avec CFC. O du SEFRI
+
+e.
+
+techniques de conseil;
+
+f.
+
+action centrée sur la qualité.
+
+Art. 6
+
+412.101.221.07
+
+Compétences sociales et personnelles
 
 Les compétences sociales et personnelles concernent les connaissances et les aptitudes relatives aux domaines suivants:
+a.
 
-- a. comportement éthique dans les relations avec les patients;
-- b. obligation de garder le secret professionnel et discrétion;
-- c. autonomie et responsabilité;
-- d. apprentissage tout au long de la vie;
-- e. capacité à communiquer et empathie;
-- f. capacité à gérer des conflits;
-- g. aptitude au travail en équipe;
-- h. civilité et présentation;
-- i. résistance au stress;
-- j. conscience et respect écologiques au travail.
+comportement éthique dans les relations avec les patients;
 
-# Section 3 Sécurité au travail, protection de la santé, protection <br>de l’environnement et radioprotection
+b.
 
-###### Art. 7
+obligation de garder le secret professionnel et discrétion;
 
-<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
+c.
 
-<sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
+autonomie et responsabilité;
 
-<sup>3</sup>
+d.
 
-En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux suivants:
+apprentissage tout au long de la vie;
 
-- a. les travaux qui exposent les jeunes à des influences physiques dangereuses pour la santé, notamment les rayonnements ionisants;
-- b. les travaux qui s’effectuent avec des machines, des équipements et des outils présentant des risques d’accidents dont on peut supposer que les jeunes, du fait de leur conscience insuffisante des risques ou de leur manque d’expérience ou de formation, ne peuvent ni les identifier ni les prévenir;
-- c. les travaux comportant des risques importants d’incendie, d’explosion, d’accident, de maladie ou d’empoisonnement;
-- d. les travaux exposant les jeunes à des agents biologiques dangereux pour la santé, notamment les microorganismes des groupes 3 et 4 au sens de l’ordonnance du 25 août 1999 sur la protection des travailleurs contre les risques liés aux microorganismes[^5].
+e.
 
-<sup>4</sup> Cette dérogation présuppose une formation, un encadrement ainsi qu’une surveillance étendus et adaptés aux risques élevés, qui sont définis dans les objectifs évaluateurs du plan de formation en matière de sécurité au travail et de protection de la santé.
+capacité à communiquer et empathie;
 
-<sup>5</sup> Les dispositions en matière de radioprotection sont régies par l’ordonnance du 22 juin 1994 sur la radioprotection (ORaP)[^6] et par l’ordonnance du 15 septembre 1998 sur la formation en radioprotection[^7].
+f.
 
-# Section 4 Parts assumées par les différents lieux de formation et <br>langue d’enseignement
+capacité à gérer des conflits;
 
-###### Art. 8 Parts assumées par les différents lieux de formation
+g.
 
-<sup>1</sup> La formation à la pratique professionnelle s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 3 jours et quart par semaine.
+aptitude au travail en équipe;
 
-<sup>2</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 1740 périodes d’enseignement. Parmi celles-ci, 200 périodes sont consacrées à l’enseignement du sport.
+h.
 
-<sup>3</sup> Les cours interentreprises comprennent au total 37 jours de cours au minimum et 39 au maximum[^8], à raison de 8 heures de cours par jour. Durant le dernier semestre de la formation professionnelle initiale, aucun cours interentreprises n’a lieu.
+civilité et présentation;
 
-###### Art. 9 Langue d’enseignement
+i.
 
-<sup>1</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
+résistance au stress;
 
-<sup>2</sup> L’enseignement bilingue est recommandé dans la langue nationale du lieu d’implantation de l’école et dans une autre langue nationale ou en anglais.
+j.
 
-<sup>3</sup> Les cantons peuvent admettre d’autres langues d’enseignement.
+conscience et respect écologiques au travail.
 
-# Section 5 Plan de formation et culture générale
+Section 3
+Sécurité au travail, protection de la santé, protection
+de l’environnement et radioprotection
+Art. 75
+1 Dès le début de la formation, les prestataires de la formation remettent et expli-
 
-###### Art. 10 Plan de formation
+quent aux personnes en formation les directives et les recommandations en matière
+de sécurité au travail, de protection de la santé et de protection de l’environnement,
+en particulier celles relatives à la communication des dangers (symboles de danger,
+pictogrammes, signes d’interdiction) dans ces trois domaines.
+2 Les directives et les recommandations précitées font partie intégrante de la forma-
 
-<sup>1</sup> Un plan de formation, élaboré par l’organisation compétente du monde du travail et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
+tion dispensée dans tous les lieux de formation et elles sont prises en considération
+dans les procédures de qualification.
+3 Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de
+formation, des connaissances en matière de développement durable, notamment en
+ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>2</sup>
+5
 
-Le plan de formation détaille les compétences opérationnelles décrites aux art. 4 à 6 de la manière suivante:
+Nouvelle teneur selon le ch. II 76 de l’O du SEFRI du 24 nov. 2017 concernant la mod.
+d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 
-- a. il justifie l’importance de ces compétences pour la formation professionnelle initiale;
-- b. il détermine les comportements attendus sur le lieu de travail dans des situations données;
-- c. il spécifie ces compétences sous la forme d’objectifs évaluateurs concrets;
-- d. il établit un rapport direct entre ces compétences et les procédures de qualification et décrit les modalités de ces dernières.
+3
 
-<sup>3</sup>
+412.101.221.07
 
-En outre, le plan de formation fixe:
+Formation professionnelle
 
-- a. la structure curriculaire de la formation professionnelle initiale;
-- b. la répartition et l’organisation des cours interentreprises sur toute la durée de la formation initiale;
-- c. les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
+4 En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4,
 
-<sup>4</sup> Le plan de formation énumère les contenus de la formation reconnus par l’Office fédéral de la santé publique concernant les qualifications techniques au sens de l’art. 15, al. 1, let. b, de l’ordonnance du 22 juin 1994 sur la radioprotection (ORaP)[^9] pour l’utilisation de rayons ionisants.
+al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur
+niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+5 La dérogation visée à l’al. 4 présuppose que les personnes en formation soient
 
-<sup>5</sup> Le plan de formation est assorti de la liste des documents relatifs à la mise en œuvre de la formation professionnelle initiale avec indication des titres, des dates et des organes de diffusion.
+formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces
+dispositions particulières sont définies dans l’annexe du plan de formation à titre de
+mesures d’accompagnement en matière de sécurité au travail et de protection de la
+santé.
 
-###### Art. 11 Culture générale
+Section 4
+Parts assumées par les différents lieux de formation et
+langue d’enseignement
+Art. 8
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
+Parts assumées par les différents lieux de formation
 
-# Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
+1 La formation à la pratique professionnelle s’étend sur toute la durée de la forma-
 
-###### Art. 12 Exigences minimales posées aux formateurs
+tion professionnelle initiale, en moyenne à raison de 3 jours et quart par semaine.
+2 L’enseignement
 
-Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, let. a et b, OFPr sont remplies par:
+obligatoire dispensé à l’école professionnelle comprend 1740
+périodes d’enseignement. Parmi celles-ci, 200 périodes sont consacrées à l’enseignement du sport.
 
-- a. les assistants médicaux CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
-- b. les assistants médicaux qualifiés justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
-- c. les aides médicales DFMS avec autorisation de radiographier et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
-- d. les personnes titulaires d’un titre correspondant du niveau de la formation professionnelle supérieure et justifiant de l’autorisation de radiographier et d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation.
+3 Les cours interentreprises comprennent au total 37 jours de cours au minimum
 
-###### Art. 13 Nombre maximal de personnes en formation
+et 39 au maximum6, à raison de 8 heures de cours par jour. Durant le dernier semestre de la formation professionnelle initiale, aucun cours interentreprises n’a lieu.
+Art. 9
 
-<sup>1</sup> Outre le médecin, un formateur selon l’art. 12 doit être occupé dans l’entreprise formatrice.
+Langue d’enseignement
 
-<sup>2</sup>
+1 La
 
-Une personne peut être formée dans une entreprise si:
+langue d’enseignement est en règle générale la langue nationale du lieu
+d’implantation de l’école.
 
-- a. un formateur qualifié à cette fin est occupé à 100 %, ou
-- b. deux formateurs qualifiés à cette fin sont occupés chacun au moins à 60 %.
+2 L’enseignement
 
-<sup>3</sup> Lorsqu’une personne entre dans sa dernière année de formation professionnelle initiale, une seconde personne peut commencer sa formation.
+bilingue est recommandé dans la langue nationale du lieu
+d’implantation de l’école et dans une autre langue nationale ou en anglais.
 
-<sup>4</sup> Une personne supplémentaire peut être formée pour chaque professionnel occupé à 100 % ou pour chaque groupe de deux professionnels occupés chacun au moins à 60 % dans l’entreprise.
+3 Les cantons peuvent admettre d’autres langues d’enseignement.
 
-<sup>5</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité dans le domaine de la personne en formation ou d’une qualification équivalente.
+Section 5
 
-<sup>6</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
+Plan de formation et culture générale
 
-# Section 7 Dossier de formation et dossier des prestations
+Art. 10
 
-###### Art. 14 Entreprise formatrice
+Plan de formation
 
-<sup>1</sup> La personne en formation constitue un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants accomplis ainsi que les compétences et l’expérience acquises dans l’entreprise.
+1 Un plan de formation, élaboré par l’organisation compétente du monde du travail
 
-<sup>2</sup> Une fois par trimestre, le formateur contrôle et signe le dossier de formation. Il en discute avec la personne en formation au moins une fois par semestre.
+et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la
+présente ordonnance.
 
-<sup>3</sup> Le formateur établit à la fin de chaque semestre un rapport attestant le niveau atteint par la personne en formation.
+6
 
-###### Art. 15 Formation scolaire et formation initiale en école
+4
 
-Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
+Version du 9 août 2012, en vigueur depuis le 1er septembre 2012.
 
-###### Art. 16 Cours interentreprises
+Formation professionnelle initiale
+d’assistante médicale/assistant médical avec CFC. O du SEFRI
+
+412.101.221.07
+
+2 Le plan de formation détaille les compétences opérationnelles décrites aux art. 4
+
+à 6 de la manière suivante:
+a.
+
+il justifie l’importance de ces compétences pour la formation professionnelle
+initiale;
+
+b.
+
+il détermine les comportements attendus sur le lieu de travail dans des situations données;
+
+c.
+
+il spécifie ces compétences sous la forme d’objectifs évaluateurs concrets;
+
+d.
+
+il établit un rapport direct entre ces compétences et les procédures de qualification et décrit les modalités de ces dernières.
+
+3 En outre, le plan de formation fixe:
+
+a.
+
+la structure curriculaire de la formation professionnelle initiale;
+
+b.
+
+la répartition et l’organisation des cours interentreprises sur toute la durée de
+la formation initiale;
+
+c.
+
+les directives et les recommandations en matière de sécurité au travail, de
+protection de la santé et de protection de l’environnement.
+
+4 Le plan de formation énumère les contenus de la formation reconnus par l’Office
+fédéral de la santé publique concernant les qualifications techniques au sens de
+l’art. 15, al. 1, let. b, de l’ordonnance du 22 juin 1994 sur la radioprotection (ORaP)7
+pour l’utilisation de rayons ionisants.
+5 Le plan de formation est assorti de la liste des documents relatifs à la mise en
+
+œuvre de la formation professionnelle initiale avec indication des titres, des dates et
+des organes de diffusion.
+Art. 11
+
+Culture générale
+
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du
+27 avril 2006 concernant les conditions minimales relatives à la culture générale
+dans la formation professionnelle initiale8.
+
+Section 6
+Exigences posées aux prestataires de la formation initiale en entreprise
+Art. 12
+
+Exigences minimales posées aux formateurs
+
+Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, let. a et b,
+OFPr sont remplies par:
+a.
+
+7
+8
+
+les assistants médicaux CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
+RS 814.501
+RS 412.101.241
+
+5
+
+412.101.221.07
+
+Formation professionnelle
+
+b.
+
+les assistants médicaux qualifiés justifiant d’au moins 2 ans d’expérience
+professionnelle dans le domaine de la formation;
+
+c.
+
+les aides médicales DFMS avec autorisation de radiographier et justifiant
+d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
+
+d.
+
+les personnes titulaires d’un titre correspondant du niveau de la formation
+professionnelle supérieure et justifiant de l’autorisation de radiographier et
+d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation.
+
+Art. 13
+
+Nombre maximal de personnes en formation
+
+1 Outre le médecin, un formateur selon l’art. 12 doit être occupé dans l’entreprise
+
+formatrice.
+2 Une personne peut être formée dans une entreprise si:
+
+a.
+
+un formateur qualifié à cette fin est occupé à 100 %, ou
+
+b.
+
+deux formateurs qualifiés à cette fin sont occupés chacun au moins à 60 %.
+
+3 Lorsqu’une personne entre dans sa dernière année de formation professionnelle
+
+initiale, une seconde personne peut commencer sa formation.
+4 Une personne supplémentaire peut être formée pour chaque professionnel occupé à
+
+100 % ou pour chaque groupe de deux professionnels occupés chacun au moins à
+60 % dans l’entreprise.
+5 Sont réputés professionnels les titulaires d’un certificat fédéral de capacité dans le
+
+domaine de la personne en formation ou d’une qualification équivalente.
+6 Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant
+
+formé depuis plusieurs années des personnes avec grand succès à dépasser le
+nombre maximal de personnes en formation.
+
+Section 7
+
+Dossier de formation et dossier des prestations
+
+Art. 14
+
+Entreprise formatrice
+
+1 La personne en formation constitue un dossier de formation dans lequel elle inscrit
+
+au fur et à mesure les travaux importants accomplis ainsi que les compétences et
+l’expérience acquises dans l’entreprise.
+2 Une fois par trimestre, le formateur contrôle et signe le dossier de formation. Il en
+
+discute avec la personne en formation au moins une fois par semestre.
+3 Le formateur établit à la fin de chaque semestre un rapport attestant le niveau
+
+atteint par la personne en formation.
+
+6
+
+Formation professionnelle initiale
+d’assistante médicale/assistant médical avec CFC. O du SEFRI
+
+Art. 15
+
+412.101.221.07
+
+Formation scolaire et formation initiale en école
+
+Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils
+établissent un bulletin à son intention au terme de chaque semestre.
+Art. 16
+
+Cours interentreprises
 
 Les prestataires des cours interentreprises documentent les prestations de la personne en formation sous la forme de contrôles de compétence.
 
-# Section 8 Procédures de qualification
+Section 8
 
-###### Art. 17 Admission
+Procédures de qualification
 
-Est admise aux procédures de qualification la personne qui a suivi la formation professionnelle initiale:
+Art. 17
 
-- a. conformément à la présente ordonnance;
-- b. dans une institution de formation autorisée par le canton, ou
-- c.
-  dans un cadre autre que celui d’une filière de formation réglementée et qui:
-  - 1. a acquis l’expérience nécessaire visée à l’art. 32 OFPr,
-  - 2. a effectué 3 ans au minimum de cette expérience professionnelle dans le domaine d’activité des assistants médicaux CFC,
-  - 3. rend crédible son aptitude à satisfaire aux exigences de l’examen final (art. 19).
+Admission
 
-###### Art. 18 Objet des procédures de qualification
+Est admise aux procédures de qualification la personne qui a suivi la formation
+professionnelle initiale:
+a.
+
+conformément à la présente ordonnance;
+
+b.
+
+dans une institution de formation autorisée par le canton, ou
+
+c.
+
+dans un cadre autre que celui d’une filière de formation réglementée et qui:
+1. a acquis l’expérience nécessaire visée à l’art. 32 OFPr,
+2. a effectué 3 ans au minimum de cette expérience professionnelle dans
+le domaine d’activité des assistants médicaux CFC,
+3. rend crédible son aptitude à satisfaire aux exigences de l’examen final
+(art. 19).
+
+Art. 18
+
+Objet des procédures de qualification
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites aux art. 4 à 6 ont été acquises.
+Art. 19
 
-###### Art. 19 Etendue et organisation de la procédure de qualification<br>avec examen final
+Etendue et organisation de la procédure de qualification avec
+examen final
 
-<sup>1</sup>
+1 La procédure de qualification avec examen final porte sur les domaines de qualifi-
 
-La procédure de qualification avec examen final porte sur les domaines de qualification ci-après selon les modalités suivantes:
+cation ci-après selon les modalités suivantes:
+a.
 
-- a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 3 heures et demie à 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
-- b. connaissances professionnelles d’une durée de 5 heures et demie à 6 heures et demie[^11]. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 1 heure au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
+travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une
+durée de 3 heures et demie à 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans
+les règles de l’art et en fonction des besoins et de la situation. Le dossier de
+formation et les documents relatifs aux cours interentreprises peuvent être
+utilisés comme aides;
 
-<sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
+7
 
-###### Art. 20 Conditions de réussite, calcul et pondération des notes
+412.101.221.07
 
-<sup>1</sup>
+Formation professionnelle
 
-La procédure de qualification avec examen final est réussie si:
+b.
 
-- a. la note du domaine de qualification «travail pratique» est supérieure ou égale à 4;
-- b. la moyenne de la note du domaine de qualification «connaissances professionnelles» et de la note d’expérience de l’enseignement des connaissances professionnelles est au moins égale à 4, et
-- c. la note globale est supérieure ou égale à 4.
+connaissances professionnelles d’une durée de 5 heures et demie à 6 heures
+et demie9. La personne en formation subit un examen écrit ou des examens
+écrit et oral. Si un examen oral est organisé, il dure 1 heure au maximum;
 
-<sup>2</sup> La note globale correspond à la moyenne, arrondie à la première décimale, des notes pondérées des domaines de qualification de l’examen final ainsi que de la note d’expérience pondérée.
+c.
 
-<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels.
+culture générale. Ce domaine de qualification est régi par l’ordonnance du
+SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la
+culture générale dans la formation professionnelle initiale10.
 
-<sup>4</sup>
+2 Dans
 
-Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
+chaque domaine de qualification, deux experts aux examens au moins
+évaluent les prestations.
+Art. 20
 
-- a. travail pratique: 30 %;
-- b. connaissances professionnelles: 30 %;
-- c. culture générale: 20 %;
-- d. note d’expérience: 20 %.
+Conditions de réussite, calcul et pondération des notes
 
-###### Art. 21 Répétitions
+1 La procédure de qualification avec examen final est réussie si:
 
-<sup>1</sup> La répétition de la procédure de qualification est régie par l’art. 33 OFPr. Si un domaine de qualification doit être répété, il doit l’être dans sa globalité.
+a.
 
-<sup>2</sup> Pour les personnes qui répètent l’examen final et qui ne fréquentent plus l’école professionnelle, l’ancienne note d’expérience est prise en compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances professionnelles pendant 2 semestres au minimum, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
+la note du domaine de qualification «travail pratique» est supérieure ou égale
+à 4;
 
-###### Art. 22 Cas particulier
+b.
 
-<sup>1</sup> Pour les personnes qui ont suivi la formation préalable hors du cadre de la formation professionnelle initiale réglementée et subi l’examen final régi par la présente ordonnance, il n’y a pas de note d’expérience.
+la moyenne de la note du domaine de qualification «connaissances professionnelles» et de la note d’expérience de l’enseignement des connaissances
+professionnelles est au moins égale à 4, et
 
-<sup>2</sup>
+c.
 
-Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
+la note globale est supérieure ou égale à 4.
 
-- a. travail pratique: 40 %;
-- b. connaissances professionnelles: 40 %;
-- c. culture générale: 20 %.
+2 La note globale correspond à la moyenne, arrondie à la première décimale, des
 
-# Section 9 Certificat et titre
+notes pondérées des domaines de qualification de l’examen final ainsi que de la note
+d’expérience pondérée.
+3 La note d’expérience correspond à la moyenne, arrondie à une note entière ou à
 
-###### Art. 23
+une demi-note, des notes de l’enseignement des connaissances professionnelles
+figurant dans les bulletins semestriels.
+4 Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
 
-<sup>1</sup> La personne qui a réussi une procédure de qualification reçoit le certificat fédéral de capacité (CFC).
+a.
 
-<sup>2</sup> Le CFC autorise ses titulaires à porter le titre légalement protégé d’«assistante médicale CFC»/«assistant médical CFC».
+travail pratique: 30 %;
 
-<sup>3</sup>
+b.
 
-Si le CFC a été obtenu par le biais de la procédure de qualification avec examen final, le bulletin de notes mentionne:
+connaissances professionnelles: 30 %;
 
-- a. la note globale;
-- b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 22, al. 1, la note d’expérience.
+c.
 
-# Section 10 Commission suisse pour le développement professionnel et la qualité
+culture générale: 20 %;
 
-###### Art. 24
+d.
 
-<sup>1</sup>
+note d’expérience: 20 %.
 
-La Commission suisse pour le développement professionnel et la qualité (commission) comprend:
+Art. 21
 
-- a. trois à quatre représentants de la Fédération des médecins suisses (FMH);
-- b.
-  un représentant de chacune des associations de travailleurs ci-après[^13]:
-  - 1. Fédération suisse des associations d’assistantes médicales (FSAAM),
-  - 2. Schweizerischer Verband Medizinischer Praxis-Assistentinnen (SVA),
-  - 3. Association Romande des Assistantes Médicales (ARAM)[^14];
-- c. deux représentants du corps des enseignants spécialisés;
-- d. un représentant de l’Office fédéral de la santé publique, division Radioprotection;
-- e. au moins un représentant de la Confédération et au moins un représentant des cantons.
+Répétitions
 
-<sup>2</sup> Les régions linguistiques sont représentées équitablement.
+1 La répétition de la procédure de qualification est régie par l’art. 33 OFPr. Si un
 
-<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^15]. Elle s’auto-constitue.
+domaine de qualification doit être répété, il doit l’être dans sa globalité.
+2 Pour les personnes qui répètent l’examen final et qui ne fréquentent plus l’école
 
-<sup>4</sup>
+professionnelle, l’ancienne note d’expérience est prise en compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances professionnelles
+pendant 2 semestres au minimum, seules les nouvelles notes sont prises en compte
+pour le calcul de la note d’expérience.
 
-La commission est chargée des tâches suivantes:
+9
+10
 
-- a. adapter régulièrement, au moins tous les 5 ans, le plan de formation décrit à l’art. 10 aux développements économiques, technologiques et didactiques. Intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale. Toute modification requiert, d’une part, l’approbation des représentants de la Confédération et des cantons et, d’autre part, l’approbation du SEFRI;
-- b. proposer au SEFRI toute modification de la présente ordonnance induite par des développements constatés, pour autant que ceux-ci touchent aux dispositions de la présente ordonnance, notamment à celles concernant les compétences opérationnelles décrites aux art. 4 à 6.
+8
 
-# Section 11 Dispositions finales
+Version du 9 août 2012, en vigueur depuis le 1er septembre 2012.
+RS 412.101.241
 
-###### Art. 25 Abrogation du droit en vigueur
+Formation professionnelle initiale
+d’assistante médicale/assistant médical avec CFC. O du SEFRI
 
-<sup>1</sup>
+Art. 22
 
-Sont abrogés:
+412.101.221.07
 
-- a. le règlement du 12 septembre 1994 concernant l’apprentissage et l’examen de fin d’apprentissage d’assistant médical[^16];
-- b. le programme d’enseignement professionnel du 12 septembre 1994 pour les assistants médicaux[^17].
+Cas particulier
 
-<sup>2</sup> L’approbation du règlement du 23 septembre 1994 concernant les cours d’introduction pour les assistants médicaux est révoquée.
+1 Pour les personnes qui ont suivi la formation préalable hors du cadre de la forma-
 
-###### Art. 26 Dispositions transitoires
+tion professionnelle initiale réglementée et subi l’examen final régi par la présente
+ordonnance, il n’y a pas de note d’expérience.
+2 Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
 
-<sup>1</sup> Les certificats DFMS d’aide médicale avec autorisation de radiographier, dont les titulaires ont achevé leur formation avant le 31 décembre 1998, restent équivalents au certificat fédéral de capacité selon le règlement du 12 septembre 1994 concernant l’apprentissage et l’examen de fin d’apprentissage d’assistant médical[^18] [^19].
+a.
 
-<sup>2</sup> Les personnes qui ont commencé leur formation d’assistant médical avant le 1<sup>er</sup> janvier 2010 l’achèvent selon le règlement du 12 septembre 1994 concernant l’apprentissage et l’examen de fin d’apprentissage d’assistant médical[^20] [^21].
+travail pratique: 40 %;
 
-<sup>3</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2014 l’examen de fin d’apprentissage d’assistant médical verront leurs prestations appréciées selon le règlement du 12 septembre 1994 concernant l’apprentissage et l’examen de fin d’apprentissage d’assistant médical[^22] [^23].
+b.
 
-###### Art. 27 Entrée en vigueur
+connaissances professionnelles: 40 %;
 
-<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2010.
+c.
 
-<sup>2</sup> Les dispositions relatives aux procédures de qualification, au certificat et au titre (art. 17 à 23) entrent en vigueur le 1<sup>er</sup> janvier 2013.
+culture générale: 20 %.
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: RS 832.321
-[^6]: RS 814.501
-[^7]: RS 814.501.261
-[^8]: Version du 9 août 2012, en vigueur depuis le 1er septembre 2012.
-[^9]: RS 814.501
-[^10]: RS 412.101.241
-[^11]: Version du 9 août 2012, en vigueur depuis le 1er septembre 2012.
-[^12]: RS 412.101.241
-[^13]: Version du 9 août 2012, en vigueur depuis le 1er septembre 2012.
-[^14]: Version du 9 août 2012, en vigueur depuis le 1er septembre 2012.
-[^15]: RS 172.31
-[^16]: FF 1995 III 317
-[^17]: FF 1995 III 317
-[^18]: FF 1995 III 317
-[^19]: Version du 9 août 2012, en vigueur depuis le 1er septembre 2012.
-[^20]: FF 1995 III 317
-[^21]: Version du 9 août 2012, en vigueur depuis le 1er septembre 2012.
-[^22]: FF 1995 III 317
-[^23]: Version du 9 août 2012, en vigueur depuis le 1er septembre 2012.
+Section 9
+
+Certificat et titre
+
+Art. 23
+1 La personne qui a réussi une procédure de qualification reçoit le certificat fédéral
+
+de capacité (CFC).
+2 Le CFC autorise ses titulaires à porter le titre légalement protégé d’«assistante
+
+médicale CFC»/«assistant médical CFC».
+3 Si le CFC a été obtenu par le biais de la procédure de qualification avec examen
+
+final, le bulletin de notes mentionne:
+a.
+
+la note globale;
+
+b.
+
+les notes de chaque domaine de qualification de l’examen final et, sous
+réserve de l’art. 22, al. 1, la note d’expérience.
+
+Section 10
+Commission suisse pour le développement professionnel et la qualité
+Art. 24
+1 La Commission suisse pour le développement professionnel et la qualité (commis-
+
+sion) comprend:
+
+11
+12
+
+a.
+
+trois à quatre représentants de la Fédération des médecins suisses (FMH);
+
+b.
+
+un représentant de chacune des associations de travailleurs ci-après11:
+1. Fédération suisse des associations d’assistantes médicales (FSAAM),
+2. Schweizerischer Verband Medizinischer Praxis-Assistentinnen (SVA),
+3. Association Romande des Assistantes Médicales (ARAM)12;
+
+c.
+
+deux représentants du corps des enseignants spécialisés;
+Version du 9 août 2012, en vigueur depuis le 1er septembre 2012.
+Version du 9 août 2012, en vigueur depuis le 1er septembre 2012.
+
+9
+
+412.101.221.07
+
+Formation professionnelle
+
+d.
+
+un représentant de l’Office fédéral de la santé publique, division Radioprotection;
+
+e.
+
+au moins un représentant de la Confédération et au moins un représentant
+des cantons.
+
+2 Les régions linguistiques sont représentées équitablement.
+3 La commission ne relève pas du champ d’application de l’ordonnance du 3 juin
+
+1996 sur les commissions13. Elle s’auto-constitue.
+4 La commission est chargée des tâches suivantes:
+
+a.
+
+adapter régulièrement, au moins tous les 5 ans, le plan de formation décrit à
+l’art. 10 aux développements économiques, technologiques et didactiques.
+Intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale. Toute modification requiert, d’une part, l’approbation des représentants de la Confédération et des cantons et, d’autre part,
+l’approbation du SEFRI;
+
+b.
+
+proposer au SEFRI toute modification de la présente ordonnance induite par
+des développements constatés, pour autant que ceux-ci touchent aux dispositions de la présente ordonnance, notamment à celles concernant les compétences opérationnelles décrites aux art. 4 à 6.
+
+Section 11
+
+Dispositions finales
+
+Art. 25
+
+Abrogation du droit en vigueur
+
+1 Sont abrogés:
+
+a.
+
+le règlement du 12 septembre 1994 concernant l’apprentissage et l’examen
+de fin d’apprentissage d’assistant médical14;
+
+b.
+
+le programme d’enseignement professionnel du 12 septembre 1994 pour les
+assistants médicaux15.
+
+2 L’approbation du règlement du 23 septembre 1994 concernant les cours d’intro-
+
+duction pour les assistants médicaux est révoquée.
+Art. 26
+
+Dispositions transitoires
+
+1 Les certificats DFMS d’aide médicale avec autorisation de radiographier, dont les
+
+titulaires ont achevé leur formation avant le 31 décembre 1998, restent équivalents
+au certificat fédéral de capacité selon le règlement du 12 septembre 1994 concernant
+l’apprentissage et l’examen de fin d’apprentissage d’assistant médical16 17.
+
+13
+14
+15
+16
+17
+
+10
+
+RS 172.31
+FF 1995 III 317
+FF 1995 III 317
+FF 1995 III 317
+Version du 9 août 2012, en vigueur depuis le 1er septembre 2012.
+
+Formation professionnelle initiale
+d’assistante médicale/assistant médical avec CFC. O du SEFRI
+
+412.101.221.07
+
+2 Les
+
+personnes qui ont commencé leur formation d’assistant médical avant le
+1er janvier 2010 l’achèvent selon le règlement du 12 septembre 1994 concernant
+l’apprentissage et l’examen de fin d’apprentissage d’assistant médical18 19.
+3 Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2014
+
+l’examen de fin d’apprentissage d’assistant médical verront leurs prestations appréciées selon le règlement du 12 septembre 1994 concernant l’apprentissage et
+l’examen de fin d’apprentissage d’assistant médical20 21.
+Art. 27
+
+Entrée en vigueur
+
+1 La présente ordonnance entre en vigueur le 1er janvier 2010.
+2 Les dispositions relatives aux procédures de qualification, au certificat et au titre
+
+(art. 17 à 23) entrent en vigueur le 1er janvier 2013.
+
+18
+19
+20
+21
+
+FF 1995 III 317
+Version du 9 août 2012, en vigueur depuis le 1er septembre 2012.
+FF 1995 III 317
+Version du 9 août 2012, en vigueur depuis le 1er septembre 2012.
+
+11
+
+412.101.221.07
+
+12
+
+Formation professionnelle
