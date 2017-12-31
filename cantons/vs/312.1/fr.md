@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.1"
 title: "Gesetz über die Akten der gerichtlichen Polizei"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/98165/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/187924/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19245"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 concernant les dossiers de police judiciaire
 (LDPolJ)
-du 28.06.1984 (état 01.01.2017)
+du 28.06.1984 (état 01.01.2018)
 
 Le Grand Conseil du canton du Valais
 vu l'article 4 alinéa 1 de la Constitution cantonale;
@@ -302,15 +302,14 @@ contraventions relevant du tribunal de police.
 Sous la responsabilité du commandant de la police cantonale, des renseignements peuvent être communiqués:
 2
 
-a) * au chef du service administratif et juridique du département dont relève la sécurité dans la mesure nécessaire à l'exécution des peines et
-mesures, à la mise en oeuvre de la probation et à l'instruction des recours en grâce;
+a) * au chef du service de l'application des peines et mesures dans la mesure nécessaire à l'exécution des peines et mesures, à la mise en
+oeuvre de la probation et à l'instruction des recours en grâce;
 b) * au chef du service cantonal en charge de la police des étrangers en
 exécution des prescriptions légales fédérales;
 c) * au chef du service cantonal en charge des naturalisations et en exécution des prescriptions légales fédérales;
 d) * au chef du service cantonal en charge de la circulation routière dans
 le cadre de l'admission des personnes à la circulation routière;
-e)
-au directeur des établissements pénitentiaires dans le cadre de l'exécution des peines et mesures;
+e) * …
 f)
 au directeur de la caisse cantonale de compensation en exécution
 des prescriptions légales fédérales;
@@ -1104,6 +1103,22 @@ Art. 10 al. 2, j)
 
 introduit
 
+12.05.2016
+
+01.01.2018
+
+Art. 10 al. 2, a)
+
+modifié
+
+12.05.2016
+
+01.01.2018
+
+Art. 10 al. 2, e)
+
+abrogé
+
 BO/Abl. 14/2015,
 40/2015
 BO/Abl. 14/2015,
@@ -1112,6 +1127,10 @@ BO/Abl. 14/2015,
 40/2015
 BO/Abl. 4/2016,
 39/2016
+BO/Abl. 24/2016,
+40/2017
+BO/Abl. 24/2016,
+40/2017
 
 12
 
@@ -1238,6 +1257,14 @@ Art. 10 al. 2, a)
 
 modifié
 
+Art. 10 al. 2, a)
+
+12.05.2016
+
+01.01.2018
+
+modifié
+
 Art. 10 al. 2, b)
 
 11.02.2009
@@ -1261,6 +1288,14 @@ Art. 10 al. 2, d)
 01.01.2011
 
 modifié
+
+Art. 10 al. 2, e)
+
+12.05.2016
+
+01.01.2018
+
+abrogé
 
 Art. 10 al. 2, g)
 
@@ -1302,23 +1337,6 @@ Art. 10 al. 2, k)
 
 introduit
 
-Titre 4
-
-27.06.2000
-
-01.01.2001
-
-abrogé
-
-Titre 4
-
-09.10.2003
-
-01.02.2004
-
-remis en
-vigueur
-
 RO/AGS 1984 f 23, 205
 | d 23, 217
 BO/Abl. 28/2000,
@@ -1349,12 +1367,16 @@ BO/Abl. 28/2000,
 51/2000
 BO/Abl. 13/2009,
 26/2010
+BO/Abl. 24/2016,
+40/2017
 BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
 26/2010
+BO/Abl. 24/2016,
+40/2017
 BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
@@ -1365,10 +1387,6 @@ BO/Abl. 4/2016,
 39/2016
 BO/Abl. 28/2000,
 51/2000
-BO/Abl. 28/2000,
-51/2000
-BO/Abl. 43/2003,
-5/2004
 
 Art. 3a
 
@@ -1397,10 +1415,26 @@ Entrée en
 vigueur
 01.01.2001
 
-Art. 13
-Art. 13
+Titre 4
+Titre 4
 
 abrogé
+
+09.10.2003
+
+01.02.2004
+
+Art. 13
+
+27.06.2000
+
+01.01.2001
+
+remis en
+vigueur
+abrogé
+
+Art. 13
 
 09.10.2003
 
@@ -1590,24 +1624,13 @@ Art. 17
 
 01.02.2004
 
-Art. 17 al. 1
-
-12.06.2015
-
-01.01.2016
-
 remis en
 vigueur
-modifié
 
-Art. 17 al. 2
-
-12.03.2015
-
-01.01.2016
-
-modifié
-
+BO/Abl. 28/2000,
+51/2000
+BO/Abl. 43/2003,
+5/2004
 BO/Abl. 28/2000,
 51/2000
 BO/Abl. 43/2003,
@@ -1658,10 +1681,6 @@ BO/Abl. 28/2000,
 51/2000
 BO/Abl. 43/2003,
 5/2004
-BO/Abl. 14/2015,
-40/2015
-BO/Abl. 14/2015,
-40/2015
 
 14
 
@@ -1674,16 +1693,32 @@ Modification
 
 Source publication
 
-27.06.2000
+12.06.2015
 
 Entrée en
 vigueur
+01.01.2016
+
+Art. 17 al. 1
+Art. 17 al. 2
+
+modifié
+
+12.03.2015
+
+01.01.2016
+
+modifié
+
+Art. 18
+
+27.06.2000
+
 01.01.2001
 
-Art. 18
-Art. 18
-
 abrogé
+
+Art. 18
 
 09.10.2003
 
@@ -1707,6 +1742,10 @@ Art. 20a
 
 introduit
 
+BO/Abl. 14/2015,
+40/2015
+BO/Abl. 14/2015,
+40/2015
 BO/Abl. 28/2000,
 51/2000
 BO/Abl. 43/2003,

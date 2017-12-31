@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.1"
 title: "Gesetz über die Akten der gerichtlichen Polizei"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/98165/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/187924/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19245"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Akten der gerichtlichen Polizei
 (GAgPol)
-vom 28.06.1984 (Stand 01.01.2017)
+vom 28.06.1984 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen Artikel 4 Absatz 1 der Kantonsverfassung;
@@ -299,22 +299,21 @@ Unter der Verantwortung des Kommandanten der Kantonspolizei können
 Auskünfte erteilt werden an:
 2
 
-a) * den Chef des Verwaltungs- und Rechtsdienstes des Departements für
-Sicherheit und Institutionen insoweit es erforderlich ist für den Strafund Massnahmenvollzug, die Ausführung der Schutzaufsicht und die
-Vorbehandlung der Begnadigungsgesuche;
+a) * den Chef der Dienststelle für den Straf- und Massnahmenvollzug insoweit es erforderlich ist für den Straf- und Massnahmenvollzug, die
+Ausführung der Schutzaufsicht und die Vorbehandlung der Begnadigungsgesuche;
 b) * den Chef der kantonalen mit der Fremdenpolizei beauftragten Dienststelle für den Vollzug der gesetzlichen Vorschriften des Bundes;
 c) * den Chef der kantonalen mit den Einbürgerungen beauftragten
 Dienststelle für den Vollzug der gesetzlichen Vorschriften des Bundes;
 d) * den Chef der kantonalen Dienststelle für den Strassenverkehr im
 Rahmen der Zulassung der Personen im Strassenverkehr;
-e)
-den Direktor der Strafanstalten im Rahmen des Straf- und Massnahmenvollzuges;
+e) * …
 f)
 den Direktor der kantonalen Ausgleichskasse für den Vollzug der gesetzlichen Vorschriften des Bundes;
 g) * den Chef der kantonalen mit dem Militärwesen beauftragten Dienststelle für den Vollzug der gesetzlichen Vorschriften des Bundes;
 h) * den Chef des Personalamtes für die Anstellung von Bewerbern für
 gewisse Stellen im öffentlichen Dienst. Das Reglement bezeichnet
 diese Stellen und bestimmt die Bedingungen;
+
 6
 
 312.1
@@ -1084,11 +1083,31 @@ Art. 10 Abs. 2, j)
 
 eingefügt
 
+12.05.2016
+
+01.01.2018
+
+Art. 10 Abs. 2, a)
+
+geändert
+
+12.05.2016
+
+01.01.2018
+
+Art. 10 Abs. 2, e)
+
+aufgehoben
+
 Quelle Publikation
 BO/Abl. 14/2015,
 40/2015
 BO/Abl. 4/2016,
 39/2016
+BO/Abl. 24/2016,
+40/2017
+BO/Abl. 24/2016,
+40/2017
 
 13
 
@@ -1219,6 +1238,14 @@ Art. 10 Abs. 2, a)
 
 geändert
 
+Art. 10 Abs. 2, a)
+
+12.05.2016
+
+01.01.2018
+
+geändert
+
 Art. 10 Abs. 2, b)
 
 11.02.2009
@@ -1242,6 +1269,14 @@ Art. 10 Abs. 2, d)
 01.01.2011
 
 geändert
+
+Art. 10 Abs. 2, e)
+
+12.05.2016
+
+01.01.2018
+
+aufgehoben
 
 Art. 10 Abs. 2, g)
 
@@ -1291,22 +1326,6 @@ Titel 4
 
 aufgehoben
 
-Titel 4
-
-09.10.2003
-
-01.02.2004
-
-wieder in Kraft
-
-Art. 13
-
-27.06.2000
-
-01.01.2001
-
-aufgehoben
-
 14
 
 Quelle Publikation
@@ -1340,12 +1359,16 @@ BO/Abl. 28/2000,
 51/2000
 BO/Abl. 13/2009,
 26/2010
+BO/Abl. 24/2016,
+40/2017
 BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
 26/2010
+BO/Abl. 24/2016,
+40/2017
 BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
@@ -1358,14 +1381,10 @@ BO/Abl. 28/2000,
 51/2000
 BO/Abl. 28/2000,
 51/2000
-BO/Abl. 43/2003,
-5/2004
-BO/Abl. 28/2000,
-51/2000
 
 312.1
 Element
-Art. 13
+Titel 4
 
 Beschluss
 09.10.2003
@@ -1374,6 +1393,22 @@ Inkrafttreten
 01.02.2004
 
 Änderung
+wieder in Kraft
+
+Art. 13
+
+27.06.2000
+
+01.01.2001
+
+aufgehoben
+
+Art. 13
+
+09.10.2003
+
+01.02.2004
+
 wieder in Kraft
 
 Art. 13 Abs. 1
@@ -1576,12 +1611,77 @@ Art. 17 Abs. 2
 
 geändert
 
+Quelle Publikation
+BO/Abl. 43/2003,
+5/2004
+BO/Abl. 28/2000,
+51/2000
+BO/Abl. 43/2003,
+5/2004
+BO/Abl. 14/2015,
+40/2015
+BO/Abl. 14/2015,
+40/2015
+BO/Abl. 14/2015,
+40/2015
+BO/Abl. 14/2015,
+40/2015
+BO/Abl. 14/2015,
+40/2015
+BO/Abl. 14/2015,
+40/2015
+BO/Abl. 14/2015,
+40/2015
+BO/Abl. 14/2015,
+40/2015
+BO/Abl. 14/2015,
+40/2015
+BO/Abl. 14/2015,
+40/2015
+BO/Abl. 14/2015,
+40/2015
+BO/Abl. 28/2000,
+51/2000
+BO/Abl. 43/2003,
+5/2004
+BO/Abl. 14/2015,
+40/2015
+BO/Abl. 14/2015,
+40/2015
+BO/Abl. 28/2000,
+51/2000
+BO/Abl. 43/2003,
+5/2004
+BO/Abl. 14/2015,
+40/2015
+BO/Abl. 28/2000,
+51/2000
+BO/Abl. 43/2003,
+5/2004
+BO/Abl. 14/2015,
+40/2015
+BO/Abl. 28/2000,
+51/2000
+BO/Abl. 43/2003,
+5/2004
+BO/Abl. 14/2015,
+40/2015
+BO/Abl. 14/2015,
+40/2015
+
+15
+
+312.1
+Element
 Art. 18
 
+Beschluss
 27.06.2000
 
+Inkrafttreten
 01.01.2001
 
+Änderung
 aufgehoben
 
 Art. 18
@@ -1592,77 +1692,12 @@ Art. 18
 
 wieder in Kraft
 
-Quelle Publikation
-BO/Abl. 43/2003,
-5/2004
-BO/Abl. 14/2015,
-40/2015
-BO/Abl. 14/2015,
-40/2015
-BO/Abl. 14/2015,
-40/2015
-BO/Abl. 14/2015,
-40/2015
-BO/Abl. 14/2015,
-40/2015
-BO/Abl. 14/2015,
-40/2015
-BO/Abl. 14/2015,
-40/2015
-BO/Abl. 14/2015,
-40/2015
-BO/Abl. 14/2015,
-40/2015
-BO/Abl. 14/2015,
-40/2015
-BO/Abl. 14/2015,
-40/2015
-BO/Abl. 28/2000,
-51/2000
-BO/Abl. 43/2003,
-5/2004
-BO/Abl. 14/2015,
-40/2015
-BO/Abl. 14/2015,
-40/2015
-BO/Abl. 28/2000,
-51/2000
-BO/Abl. 43/2003,
-5/2004
-BO/Abl. 14/2015,
-40/2015
-BO/Abl. 28/2000,
-51/2000
-BO/Abl. 43/2003,
-5/2004
-BO/Abl. 14/2015,
-40/2015
-BO/Abl. 28/2000,
-51/2000
-BO/Abl. 43/2003,
-5/2004
-BO/Abl. 14/2015,
-40/2015
-BO/Abl. 14/2015,
-40/2015
-BO/Abl. 28/2000,
-51/2000
-BO/Abl. 43/2003,
-5/2004
-
-15
-
-312.1
-Element
 Art. 20 Abs. 1
 
-Beschluss
 09.10.2003
 
-Inkrafttreten
 01.02.2004
 
-Änderung
 geändert
 
 Art. 20a
@@ -1676,6 +1711,10 @@ eingefügt
 16
 
 Quelle Publikation
+BO/Abl. 28/2000,
+51/2000
+BO/Abl. 43/2003,
+5/2004
 BO/Abl. 43/2003,
 5/2004
 BO/Abl. 43/2003,
