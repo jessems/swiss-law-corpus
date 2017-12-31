@@ -4,8 +4,8 @@ sr: "412.101"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Verordnung vom 19. November 2003 über die Berufsbildung (Berufsbildungsverordnung, BBV)"
 lang: "en"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20170101-en-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20180101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Ordinance
 on Vocational and Professional Education and Training
 (Vocational and Professional Education and Training Ordinance,
 VPETO)
-of 19 November 2003 (Status as of 1 January 2017)
+of 19 November 2003 (Status as of 1 January 2018)
 
 The Swiss Federal Council,
 on the basis of Article 65 paragraph 1 of the Vocational and Professional Education
@@ -39,6 +39,7 @@ tions in the area of upper-secondary level vocational education and training (VE
 and tertiary-level professional education ensures that learners receive high-level
 competences that are comparable throughout Switzerland and correspond to the
 needs of the labour market.
+
 2 The Confederation generally works with national professional organisations that
 
 carry out activities all over Switzerland. If no such professional organisation exists
@@ -60,9 +61,10 @@ SR 412.10
 412.101
 Art. 2
 
-Special Education and Training
+Vocational Education and Training
 
-Vocational and professional education and training (VPET) research
+Research in the area of vocational and professional education and
+training (VPET)
 (Art. 4 VPETA)
 
 1 The State Secretariat for Education, Research and Innovation (SERI)2 shall en-
@@ -73,16 +75,20 @@ reach a sustainable and internationally recognised scientific level.
 
 whether VPET research can be considered a branch of general education research
 and therefore included in existing national research funding structures.
-3 Federally funded VPET research shall be aligned with prevailing conditions apply-
 
-ing to general education research, the education statistics programme and the economic and business world.
+3 Federally funded VPET research shall be aligned with prevailing conditions appli-
+
+cable to general education research, the education statistics programme and the
+economic and business world.
 Art. 3
 
 Quality improvement
 (Art. 8 VPETA)
 
 1 SERI shall draft a list of methods designed to ensure improvement of quality
+
 within the VPET system. This list shall be reviewed periodically.
+
 2 Providers of upper-secondary level VET or tertiary-level professional education
 
 shall be free to choose from a list of quality improvement methods. The Cantons
@@ -184,6 +190,7 @@ These practical and work-related options are intended to prepare pupils for enro
 2 Pre-vocational courses last no more than one year and are scheduled according to
 
 the academic year.
+
 3 Pupils are assessed at the end of these preparatory courses.
 
 Art. 8
@@ -196,6 +203,7 @@ Apprenticeship contract
 of VPETA are needed to cover the various portions of workplace training, then all of
 these contracts must be signed and approved by the cantonal authorities prior to
 commencement of the first apprenticeship.
+
 2 If workplace training takes place within a host company network, then the appren-
 
 ticeship contract shall be signed by the coordinating company or organisation and
@@ -205,30 +213,35 @@ the learner.
 
 412.101
 
-Special Education and Training
+Vocational Education and Training
 
 3 The trial period shall run from the apprenticeship start date established in the
 
 corresponding apprenticeship contract. If an apprenticeship contract under paragraph
 1 has been drafted to cover only a portion of workplace training, then the trial period
 for that portion shall generally be one month in duration.
+
 4 The provisions of the apprenticeship contract shall apply to dual-track VET pro-
 
 grammes even when learners start out in a school-based VET programme for an
 extended period of time. The cantonal authorities may grant exemptions if they can
 guarantee that learners have received enough practical training while enrolled in the
 school-based VET programme to complete the dual-track VET programme.
+
 5 The host company or host company network shall submit the signed apprenticeship
 
 contract to the cantonal authorities for approval prior to commencement of the VET
 programme.
+
 6 The contracting parties shall use the standard contract forms provided to them by
+
 the Cantons. SERI shall ensure that the same contract forms are used throughout
 Switzerland.
-7 If the parties to the apprenticeship contract intend to extend or reduce the duration
 
+7 If the parties to the apprenticeship contract intend to extend or reduce the duration
 of a VET programme as described in Article 18 paragraph 1 VPETA, the cantonal
 authorities shall decide on the matter after discussion with the parties to the apprenticeship contract and the VET school.
+
 Art. 9
 
 Official location of the workplace training segment
@@ -244,6 +257,7 @@ training takes place shall be considered as the official location.
 3 For host company networks, the location used by the coordinating company or
 
 organisation shall be considered as the official location.
+
 4 If the cantonal authorities are unable to agree on the official location of the work-
 
 place training segment, then SERI shall decide.
@@ -261,6 +275,7 @@ a particularly broad range of courses and a personalised teaching approach.
 2 VET ordinances for two-year VET programmes include provisions enabling learn-
 
 ers to subsequently enrol in the three-year or four-year VET programme.
+
 3 Two-year VET programmes may be extended or shortened by no more than one
 
 year.
@@ -275,6 +290,7 @@ Vocational and Professional Education and Training Ordinance
 
 thorities shall, after listening to the learner and the VET school, decide whether
 competent individual tutoring should be provided to the learner in question.
+
 5 Competent
 
 individual tutoring not only includes classroom instruction but all
@@ -289,8 +305,8 @@ Supervision
 already issued VET accreditation if the workplace training proves unsatisfactory, if
 workplace trainers fail to adhere to legal requirements or if they fail to fulfil their
 obligations.
-2 If there is a risk that a learner will be unable to complete a VET programme, the
 
+2 If there is a risk that a learner will be unable to complete a VET programme, the
 cantonal authorities shall discuss the matter with the people involved and take such
 steps as are needed to ensure that the learner is able to undergo vocational education
 and training in accordance with his or her skills and aptitudes.
@@ -318,7 +334,7 @@ admission requirements;
 b.
 
 possible ways in which VET programmes may be structured in terms of
-course content and the level of personal maturity needed to do a given job;
+course content and the level of personal maturity required for a given activity;
 
 c.
 
@@ -351,7 +367,7 @@ occupation development and quality (CODQ), which are established for the purpose
 
 412.101
 
-Special Education and Training
+Vocational Education and Training
 
 of developing and improving the quality of VET programmes for specific occupations. The composition of each CODQ must meet the following criteria:
 a.
@@ -363,23 +379,25 @@ b.
 adequate representation of each of Switzerland’s linguistic regions.3
 
 1ter The CODQ referred to in paragraph 1bis are not extra-parliamentary committees
-as defined in Article 57a of the Government and Administration Organisation Act
-(GAOA, SR 172.10). They are established by professional organisations, which pay
-remuneration to committee members.4
+
+as defined in Article 57a of the Federal Act of 21 March 19974 on the Organisation
+of the Government and the Administration. They are established by professional
+organisations, which pay remuneration to committee members.5
 2 As a rule, learners are required to attend a foreign language course. This require-
 
 ment shall be met in accordance with the needs of the VET programme.
+
 3 Education regulations that depart from Articles 47, 48 letter b and 49 of the Federal
 
-Act of 13 March 1964 on Employment in Business, Trade and Industry (Employment Act, EmpA)5, shall require approval from the State Secretariat for Economic
+Act of 13 March 1964 on Employment in Business, Trade and Industry (Employment Act, EmpA)6, shall require approval from the State Secretariat for Economic
 Affairs (SECO).
 4 VET ordinances may include provisions regarding special offers that take into
-
 account workplace training and classroom instruction.
-5 …6
-6 Education regulations on radiation protection training to obtain the expertise or
+5 …7
+6 Education regulations on recognised radiation protection training in accordance
 
-knowledge described in the Federal Ordinance of 22 June 19947 on Radiation Protection require approval from the Federal Office of Public Health (FOPH).8
+with the Radiological Protection Ordinance of 26 April 20178 require approval from
+the Federal Office of Public Health (FOPH).9
 Art. 13
 
 Requests and enactment
@@ -388,15 +406,15 @@ Requests and enactment
 1 Professional organisations within the meaning of Article 1 paragraph 2 may re-
 
 quest that a VET ordinance be enacted.
+
 2 The request must be submitted to SERI with a written statement of the reasons.
 3 The participation of the Cantons and professional organisations shall be required in
 
 order for SERI to prepare and enact such VET ordinances.
+
 4 SERI shall ensure that there is coordination with and between the interested parties
 
 and the Cantons. If no agreement can be reached, then SERI shall decide on the
-basis of the overall need for VET programmes and any social partnership-related
-rules.
 
 3
 4
@@ -404,21 +422,29 @@ rules.
 6
 7
 8
+9
 
 6
 
 Inserted by No I 6.3 of the Ordinance of 9 Nov. 2011 (Review of Extra-Parliamentary
 Committees), in force since 1 Jan. 2012 (AS 2011 5227).
+SR 172.010
 Inserted by No I 6.3 of the Ordinance of 9 Nov. 2011 (Review of Extra-Parliamentary
 Committees), in force since 1 Jan. 2012 (AS 2011 5227).
 SR 822.11
 Repealed by Art. 82 No 3 of the Sport Promotion Ordinance of 23 May 2012, with effect
 from 1 Oct. 2012 (AS 2012 3967).
 SR 814.501
-Inserted in accordance with No II 1 of the Federal Ordinance of 24 Oct. 2007, in force
-since 1 Jan. 2008 (AS 2007 5651).
+Inserted by No II 1 of the Ordinance of 24 Oct. 2007 (AS 2007 5651). Amended by
+Annex 11 No. 1 of the Radiological Protection Ordinance of 26 April 2017, in force since
+1 Jan. 2018 (AS 2017 4261).
 
 Vocational and Professional Education and Training Ordinance
+
+412.101
+
+basis of the overall need for VET programmes and any social partnership-related
+rules.
 
 Section 3
 
@@ -427,18 +453,18 @@ Workplace Training
 Art. 14
 
 Host company network
-
-412.101
-
 (Art. 16 para. 2 let. a VPETA)
-1 The companies belonging to a host company network shall regulate their respective
 
-tasks and responsibilities in a written contract.
+1 The companies belonging to a host company network shall formalise their respec-
+
+tive tasks and responsibilities in a written contract.
+
 2 They shall appoint a member to act as the coordinating company or organisation
 
 responsible for drafting and signing apprenticeship contracts and representing the
 host company network in its dealings with third parties.
-3 The education licence for the host company network shall be given to the coordi-
+
+3 The VET accreditation for the host company network shall be given to the coordi-
 
 nating company or organisation.
 Art. 15
@@ -450,12 +476,15 @@ Traineeship places
 
 traineeship places matches the number of learners. The VET school shall provide the
 corresponding supervisory authority with proof of this.
+
 2 VET schools shall be held accountable to their supervisory authority for the quality
 
 of traineeships.
+
 3 VET schools shall sign a contract with a host company whereby the latter under-
 
 takes to provide workplace training and pay any corresponding wages to learners.
+
 4 The host company and the learner shall sign a traineeship contract. This contract
 
 must be approved by the supervisory authority if the traineeship is to last for a
@@ -466,10 +495,16 @@ Practical training provided within the framework of school-based
 VET programmes
 (Art. 16 para. 2 let. a VPETA)
 
-Before a school may obtain authorisation to provide practical training within the
-framework of a school-based VET programme, the cantonal authority shall contact
-the corresponding professional organisations to make sure that the practical training
-offered by the school corresponds to the needs of the labour market.
+Before a school may obtain VET accreditation to provide practical training within
+the framework of a school-based VET programme, the cantonal authority shall
+contact the corresponding professional organisations to make sure that the practical
+training offered by the school corresponds to the needs of the labour market.
+
+7
+
+412.101
+
+Vocational Education and Training
 
 Section 4
 
@@ -484,14 +519,8 @@ VET schools
 
 school shall structure VET programmes into coherent modules. When doing so, the
 VET school shall take account of the skills and competences required for the occupation as well as the specific needs of learners.
-7
-
-412.101
-
-Special Education and Training
 
 2 The VET school shall designate a person whom learners and, if necessary, the host
-
 company may contact.
 3 If poor performance in the classroom instruction segment compromises the learn-
 
@@ -507,8 +536,8 @@ Mandatory classroom instruction
 attend classes at the VET school at least one day per week. If learners are required to
 attend classes for more than one day per week, then these classes must be scheduled
 in a contiguous fashion.
-2 No school day may comprise more than nine lessons, including optional courses
 
+2 No school day may comprise more than nine lessons, including optional courses
 and remedial courses.
 3 VET schools shall decide whether to grant or refuse requests by learners to be
 
@@ -534,21 +563,23 @@ Optional courses and remedial courses
 
 so as not to have a negative impact on workplace training. During working hours,
 these courses should not take up more than a half a day per week on average.
+
 2 The need to attend remedial courses shall be reviewed periodically.
-3 If learner performance or conduct at the VET school or host company is unsatisfac-
-
-tory, the VET school shall, in consultation with the host company, exclude the
-learner from optional courses. In the event of disagreement, the cantonal authorities
-shall decide on the matter.
-4 VET schools shall ensure that there is a well-balanced offering of optional and
-
-remedial courses. In particular, VET schools shall offer optional language courses.
 
 8
 
 Vocational and Professional Education and Training Ordinance
 
 412.101
+
+3 If learner performance or conduct at the VET school or host company is unsatisfac-
+
+tory, the VET school shall, in consultation with the host company, exclude the
+learner from optional courses. In the event of disagreement, the cantonal authorities
+shall decide on the matter.
+
+4 VET schools shall ensure that there is a well-balanced offering of optional and
+remedial courses. In particular, VET schools shall offer optional language courses.
 
 Section 5
 Branch Courses and Similar Third-party Training Courses
@@ -558,9 +589,11 @@ Art. 21
 1 The Cantons shall provide funding to professional organisations in support of their
 
 efforts to sponsor branch courses and similar third-party training courses.
+
 2 The contribution paid by companies to cover the costs of branch courses and
 
 similar third-party training courses may not exceed the total cost of the said courses.
+
 3 The host company shall pay learner costs in relation to attendance of branch cours-
 
 es and similar third-party training courses.
@@ -570,8 +603,8 @@ Section 6
 Federal Vocational Baccalaureate (FVB)
 (Art. 25 VPETA)
 
-Art. 229
-The Federal Vocational Baccalaureate (FVB) is governed by the Vocational Baccalaureate Ordinance of 24 June 200910.
+Art. 2210
+The Federal Vocational Baccalaureate (FVB) is governed by the Vocational Baccalaureate Ordinance of 24 June 200911.
 
 Chapter 3
 
@@ -586,25 +619,13 @@ General provisions
 
 given professional field, then the requirements for the more advanced of the two
 examinations will be higher.
+
 2 Tertiary-level professional competences shall be based on internationally accepted
 
 standards.
-Art. 24
 
-Sponsorship of federal professional examinations
-(Art. 28 para. 2 VPETA)
-
-1 Professional organisations within the meaning of Article 1 paragraph 2 may re-
-
-quest approval of federal professional examinations.
-2 For this purpose, the professional organisations shall set aside the funds needed to
-
-offer and organise federal professional examinations.
-3 Organisations that offer the corresponding federal professional examinations shall
-
-have the opportunity to act as sponsors.
-9
 10
+11
 
 Amended by Art. 35 para. 2 of the Vocational Baccalaureate Ordinance of 24 June 2009,
 in force since 1 Aug. 2009 (RO 2009 3447).
@@ -613,8 +634,24 @@ SR 412.103.1
 9
 
 412.101
+Art. 24
 
-Special Education and Training
+Vocational Education and Training
+
+Sponsorship of federal professional examinations
+(Art. 28 para. 2 VPETA)
+
+1 Professional organisations within the meaning of Article 1 paragraph 2 may re-
+
+quest approval of federal professional examinations.
+
+2 For this purpose, the professional organisations shall set aside the funds needed to
+
+offer and organise federal professional examinations.
+
+3 Organisations that offer the corresponding federal professional examinations shall
+
+have the opportunity to act as sponsors.
 
 4 The sponsorship agreement shall establish the rights and obligations of the organi-
 
@@ -628,6 +665,7 @@ Prerequisites for approval of federal professional examinations
 1 SERI shall approve only one initial and one advanced federal professional exami-
 
 nation per professional field within a given economic branch.
+
 2 SERI shall verify that:
 
 a.
@@ -640,8 +678,8 @@ there is no conflict with education policy or other public interest;
 
 c.
 
-there are enough sponsors to ensure that the exams can be held all over
-Switzerland for the long-term;
+there are enough sponsors to ensure that the examinations can be held all
+over Switzerland for the long-term;
 
 d.
 
@@ -660,20 +698,31 @@ Procedure for obtaining authorisation
 1 The group of sponsors shall submit draft examination regulations to SERI for
 
 approval.
-2 SERI shall coordinate the content of examination regulations for related occupa-
 
-tions.
+2 SERI shall coordinate the content of examination regulations for related profes-
+
+sions.
+
 3 SERI may decide to consolidate examinations for specialised fields and areas of
 
 study that overlap.
+
 4 If the draft examination regulations meet established criteria, SERI shall publish
 
 the approved examination regulations in the Federal Gazette and fix a 30-day period
 for objections.
+
 5 Objections to the examination regulations must be submitted to SERI in writing
 
 and include reasons justifying the objection.
+
+10
+
+Vocational and Professional Education and Training Ordinance
+
 Art. 27
+
+412.101
 
 Supervision
 (Art. 28 para. 2 and 3 VPETA)
@@ -681,21 +730,30 @@ Supervision
 If the group of sponsors fails to adhere to examination regulations after receiving a
 warning, SERI may decide to transfer the rights to organise examinations to another
 group of sponsors or may revoke its approval of the examination regulations.
-
-10
-
-Vocational and Professional Education and Training Ordinance
-
 Art. 28
-
-412.101
 
 Professional education institutions
 (Art. 29 para. 3 VPETA)
 
 Professional education institutions shall be regulated by an ordinance of the Federal
-Department of Economic Affairs, Education and Research (EAER)11 on study
+Department of Economic Affairs, Education and Research (EAER)12 on study
 programmes at professional education institutions.
+Art. 28a13
+
+Federal Commission for Professional Education Institutions (FCPEI)
+
+1 The Federal Commission for Professional Education Institutions (FCPEI) shall be
+
+established.
+
+2 Professional organisations, training providers, the cantons and the Confederation
+
+shall be represented in the FCPEI.
+
+3 SERI shall manage the FCPEI Secretariat.
+4 The FCPEI shall advise SERI on the recognition of study programmes and con-
+
+tinuing education and training at professional education institutions.
 
 Chapter 4
 
@@ -711,7 +769,25 @@ specific linguistic region.
 2 Public-run structures and training courses shall, wherever possible, be made avail-
 
 able as labour market measures under the Unemployment Insurance Act of 25 June
-198212.
+198214.
+
+12
+
+13
+14
+
+The name of this administrative unit was amended in application of Art. 16 para. 3 of the
+Publications Ordinance of 17 Nov. 2004 (RO 2004 4937) on 1 Jan. 2013. The amendment
+has been made throughout the text.
+Inserted by No I of the Ordinance of 15 Sept 2017, in force since 1 Jan. 2018 (AS 2017
+5147).
+SR 837.0
+
+11
+
+412.101
+
+Vocational Education and Training
 
 Chapter 5
 
@@ -743,22 +819,7 @@ target group.
 
 required if the competence assessment is being performed for the purpose of issuing
 a qualification.
-
-11
-
-12
-
-The name of this administrative unit was amended in application of Art. 16 para. 3 of the
-Publications Ordinance of 17 Nov. 2004 (RO 2004 4937) on 1 Jan. 2013. The amendment
-has been made throughout the text.
-SR 837.0
-
-11
-
-412.101
 Art. 31
-
-Special Education and Training
 
 Other qualification procedures
 (Art. 33 VPETA)
@@ -766,6 +827,7 @@ Other qualification procedures
 1 Other qualification procedures include procedures that are generally not covered
 
 by VET ordinances but are nevertheless suitable for competence assessment.
+
 2 The qualification procedures referred to in paragraph 1 may be standardised for
 
 specific groups of people and regulated in corresponding VET ordinances.
@@ -796,6 +858,12 @@ Assessment
 
 gers or half-integers. 1 is considered the lowest score and 6 the highest. Scores under
 4 are considered unsatisfactory.
+12
+
+Vocational and Professional Education and Training Ordinance
+
+412.101
+
 2 Scores other than half-integers shall only be permitted for averages calculated on
 
 the basis of individual positions in corresponding VET ordinances. Averages shall
@@ -812,21 +880,17 @@ qualifications
 
 completion of VET programmes. The corresponding professional organisations shall
 have the right to propose examiners.
+
 2 During the qualification procedure, examiners shall write down the results, their
 
 observations and any objections raised by the candidates.
+
 3 Candidates with disabilities shall be given the special aids or additional time that
-
 they may reasonably require.
-
-12
-
-Vocational and Professional Education and Training Ordinance
-
-412.101
-
 4 In fields taught in two languages, all or part of the examination may be given in the
+
 second language.
+
 5 The bodies responsible for organising the examination shall decide whether the
 
 candidate may be issued the corresponding upper-secondary level vocational qualification.
@@ -840,24 +904,34 @@ qualifications
 
 candidates may be admitted to the qualification procedure and whether they may
 obtain the corresponding tertiary-level professional qualification.
+
 2 Tertiary-level professional qualifications shall be issued by SERI. Qualification
 
 holders shall be free to decide which official language they would like their qualification to be issued in.
 3 Tertiary-level professional qualifications shall be signed by the chairperson of the
 
 body responsible for organising the corresponding federal professional examination
-as well as by the Director of SERI.
+as well as by a member of SERI executive management.15
 Art. 37
 
 Register
 (Art. 43 para. 3 VPETA)
 
 1 SERI’s register of holders of tertiary-level professional qualifications shall contain
-the following information:
 
+the following information:
 a.
+15
 
 surname and first name;
+Amended by No I of the Ordinance of 15 Sept 2017, in force since 1 Jan. 2018
+(AS 2017 5147).
+
+13
+
+412.101
+
+Vocational Education and Training
 
 b.
 
@@ -876,30 +950,30 @@ e.
 year when the examination was taken.
 
 2 SERI may publish in a suitable manner the data mentioned in paragraph 1 letters a,
-
-d and e as well as the date of birth of the diploma holder.
+d and e as well as the date of birth of the qualification holder.
 3 SERI shall obtain the consent of the person concerned before the data mentioned in
 
 paragraph 2 above is published. Qualification holders shall be free to withhold their
 consent without stating their reasons or withhold this consent at a later time.
 Art. 38
 
-Titles
-(Art. 19 para. 2 let. e, Art. 28 para. 2 and 29 para. 3 VPETA)
+Titles and List of Vocational and Professional Qualifications
+(Art. 19 para. 2 let. e, Art. 28 para. 2 and 29 para. 3 VPETA)16
 
-1 SERI shall maintain a list of protected titles in the official languages. English titles
+1 SERI shall publish a list in electronic form17:
 
-may also be used if they have a single internationally recognised meaning.
+a.
 
-13
+of protected titles of upper-secondary level vocational and tertiary-level professional qualifications in the three official languages of the Confederation;
+English titles may also be used if they have a single internationally recognised meaning;
 
-412.101
+b.
 
-Special Education and Training
+of partners to which each protected title is assigned.18
 
 2 At the request of qualification holders, SERI shall issue a document in English
 
-describing the content of the training or specific competences. ...13
+describing the content of the training or specific competences. ...19
 Art. 39
 
 Cost sharing
@@ -909,17 +983,36 @@ Cost sharing
 
 mentioned in Article 41 VPETA and must be paid for in part or in full by the host
 companies themselves.
+
 2 If qualification procedures are organised for individuals who have not undergone
 
 formal vocational education and training, the authority may require that the candidates themselves pay all or part of the associated costs.
-3 The rules on sharing the costs of qualification procedures organised for individuals
 
+3 The rules on sharing the costs of qualification procedures organised for individuals
 who lack formal vocational qualifications must be submitted to SERI for approval,
 as long as the qualification procedures are not organised at the cantonal level.
-4 The income from fees charged for federal professional examinations may not
+4 The income from fees
 
+charged for federal professional examinations may not
 exceed the full costs incurred by the group of sponsors, calculated on the basis of a
 six-year average, including sums allocated to a reserve fund.
+
+16
+17
+18
+19
+
+14
+
+Amended by No I of the Ordinance of 15 Sept 2017, in force since 1 Jan. 2018
+(AS 2017 5147).
+The list is available at: www.bvz.admin.ch
+Amended by No I of the Ordinance of 15 Sept 2017, in force since 1 Jan. 2018
+(AS 2017 5147).
+Sentence repealed by Annex No 2 of the OFPET Ordinance of 16 June 2006, with effect
+from 1 Aug. 2006 (RO 2006 2639).
+
+Vocational and Professional Education and Training Ordinance
 
 Chapter 6
 Section 1
@@ -930,42 +1023,33 @@ General Provisions
 Art. 40
 
 VET professionals
-(Art. 45 para. 3 and Art. 46 para. 2 VPETA)
 
+412.101
+
+(Art. 45 para. 3 and Art. 46 para. 2 VPETA)
 1 Individuals who provide workplace training or classroom instruction within the
 
 framework of VET programmes must have an adequate level of training, as determined by the minimum requirements under Articles 44–47. This level of training
 shall be attested by means of:
 a.
 
-a federally recognised degree; or
+a federally issued or recognised degree; or
 
 b.
 
-a course certificate for workplace trainers who have undergone a 40-hour
-course.
+a certificate for workplace trainers who have undergone a 40-hour course.
 
 2 Individuals who do not meet the minimum requirements at the time they begin to
 
 carry out their activities must obtain the corresponding qualifications within five
 years.
-3 The cantonal authorities shall, after consulting with the providers of the corresponding education and training programme, decide on technical equivalences of
+3 The cantonal authorities shall, after consulting with the providers of the corre-
+
+sponding education and training programme, decide on technical equivalences of
 individual VET professionals.
-
-13
-
-14
-
-Sentence repealed under Annex No 2 of the OFPET Ordinance of 16 June 2006, with
-effect from 1 Aug. 2006 (RO 2006 2639).
-
-Vocational and Professional Education and Training Ordinance
-
-412.101
-
 4 For specific occupations, minimum education and training requirements may be
-higher than those established by this Ordinance. These requirements shall be established in corresponding VET ordinances.
 
+higher than those established by this Ordinance. These requirements shall be established in corresponding VET ordinances.
 Art. 41
 
 Teachers at professional education institutions
@@ -992,9 +1076,15 @@ Continuing training of VPET professionals
 
 Continuing training of VPET professionals shall be subject to the quality improvement measures mentioned in Article 8 VPETA.
 
+15
+
+412.101
+
+Vocational Education and Training
+
 Section 2
-Minimum Requirements for Workplace Training and
-Classroom Instruction
+Minimum Requirements for Workplace Training and Classroom
+Instruction
 Art. 44
 
 Workplace trainers in host companies
@@ -1019,13 +1109,7 @@ a vocational pedagogy qualification equivalent to 100 learning hours.
 2 Successful completion of a 40-hour course may be used instead of the learning
 
 hours mentioned in paragraph 1 letter c. A course certificate shall be issued to confirm completion of the 40-hour course.
-
-15
-
-412.101
 Art. 45
-
-Special Education and Training
 
 Branch course instructors
 (Art. 45 VPETA)
@@ -1074,10 +1158,16 @@ have six months of work experience.
 within the framework of a VET programme:
 a.
 
-a tertiary-level professional qualification or a tertiary-level higher education
-qualification;
+16
+
+a tertiary-level qualification, whether it be a professional qualification or a
+higher education qualification;
+
+Vocational and Professional Education and Training Ordinance
 
 b.
+
+412.101
 
 successful completion of vocational pedagogy training covering a total of:
 1. 1800 learning hours for full-time teachers,
@@ -1086,11 +1176,6 @@ successful completion of vocational pedagogy training covering a total of:
 3 The following requirements must be met in order to teach LCS subjects, sport or
 
 courses in fields for which higher education studies are required:
-
-14
-
-16
-
 a.
 
 obtained a teacher’s certificate for compulsory education, a teacher’s certificate for LCS subjects or sport education (in accordance with training plan
@@ -1105,15 +1190,9 @@ or
 c.
 
 successfully completed corresponding higher education studies as well as
-vocational pedagogy training covering a total of 1800 learning hours.14
-Amended by Art. 82 No 3 of the Sport Promotion Ordinance of 23 May 2012, in force
-since 1 Oct. 2012 (AS 2012 3967).
-
-Vocational and Professional Education and Training Ordinance
+vocational pedagogy training covering a total of 1800 learning hours.20
 
 Art. 47
-
-412.101
 
 Part-time training and teaching
 (Art. 45 and 46 VPETA)
@@ -1121,6 +1200,7 @@ Part-time training and teaching
 1 The part-time trainers and teachers are individuals who train and teach others in
 
 addition to their work in the corresponding field.
+
 2 The individual’s main job takes up at least half of the standard workweek.
 3 Individuals who train or teach less than an average of four hours per week shall not
 
@@ -1139,6 +1219,9 @@ Course content
 Vocational pedagogy training programmes shall be based on the context of the
 locations where workplace training and classroom instruction take place. It shall
 include the following aspects:
+
+20
+
 a.
 
 VPET system and associated context: VPET system, legal basis, guidance
@@ -1152,9 +1235,18 @@ company, school and society;
 c.
 
 teaching and learning: planning, carrying out and assessing learning activities, providing support and assistance to learners as they make their way
+
+Amended by Art. 82 No 3 of the Sport Promotion Ordinance of 23 May 2012, in force
+since 1 Oct. 2012 (AS 2012 3967).
+
+17
+
+412.101
+
+Vocational Education and Training
+
 through the training and learning process, assessing and selecting learners on
 the basis of a full range of aptitudes;
-
 d.
 
 making use of knowledge and skills gained during workplace training and
@@ -1185,16 +1277,12 @@ modules, course content as well as the practical skills and competences required
 VPET professionals.
 2 The corresponding institution shall organise courses of study. These courses of
 
-study shall combine expertise with vocational pedagogy skills.
-17
-
-412.101
+study shall combine subject matter expertise with vocational pedagogy skills.
 
 Section 4
 
-Special Education and Training
-
 Courses for Examiners
+
 (Art. 47 VPETA)
 
 Art. 50
@@ -1213,6 +1301,9 @@ Responsibilities and applications
 1 Federal recognition of qualifications relating to courses of study for VET profes-
 
 sionals shall be determined by:
+
+18
+
 a.
 
 the Cantons, for courses of study intended for workplace trainers in host
@@ -1225,6 +1316,10 @@ SERI, for courses of study intended for workplace trainers in host companies
 or other courses of study, if the courses of study are organised throughout
 Switzerland.
 
+Vocational and Professional Education and Training Ordinance
+
+412.101
+
 2 In order to obtain recognition, documents containing the following information
 
 must be submitted:
@@ -1234,7 +1329,7 @@ offer of services;
 
 b.
 
-trainer qualifications;
+teaching qualifications;
 
 c.
 
@@ -1250,9 +1345,6 @@ Requirements for the recognition of qualifications
 (Art. 45 and 46 VPETA)
 
 Qualifications shall be recognised if:
-
-18
-
 a.
 
 the intended training programme matches the core syllabuses mentioned in
@@ -1262,8 +1354,6 @@ b.
 
 the training programme can be implemented smoothly.
 
-Vocational and Professional Education and Training Ordinance
-
 Section 6
 
 Federal Commission for VET Professionals
@@ -1271,11 +1361,9 @@ Federal Commission for VET Professionals
 Art. 53
 
 Composition and structure
-
-412.101
-
 (Art. 45, 46 and 48 para. 1 VPETA)
-1 The Federal Council shall appoint a Federal Commission for VET Professionals.15
+
+1 The Federal Council shall appoint a Federal Commission for VET Professionals.21
 2 This commission shall comprise nine to eleven members. Commission members
 
 shall include representatives of the Confederation, the Cantons, professional organisations and training institutions. The Cantons shall have the right to propose three
@@ -1303,6 +1391,17 @@ selection and supervision of institutions that issue federally recognised degree
 
 professionals and submit other proposals.
 
+21
+
+Amended by No I 6.3 of the Ordinance of 9 Nov. 2011 (Review of Extra-Parliamentary
+Commissions), in force since 1 Jan. 2012 (AS 2011 5227).
+
+19
+
+412.101
+
+Vocational Education and Training
+
 Chapter 7
 
 Vocational, Educational and Career Guidance
@@ -1315,25 +1414,16 @@ Principles
 1 In collaboration with partners, vocational, educational and career guidance coun-
 
 sellors help individuals to prepare for, choose and shape their careers.
+
 2 Guidance covers the provision of general information about existing education and
 
 training programmes as well as specific information and advice based on individual
 needs.
-3 Personal advice is intended to enable persons seeking advice to make informed
 
+3 Personal advice is intended to enable persons seeking advice to make informed
 vocational, educational and career decisions based on their specific skills and aptitudes as well as on the needs of the labour market.
 
-15
-
-Amended by No I 6.3 of the Ordinance of 9 Nov. 2011 (Review of Extra-Parliamentary
-Commissions), in force since 1 Jan. 2012 (AS 2011 5227).
-
-19
-
-412.101
 Art. 56
-
-Special Education and Training
 
 Minimum requirements for specialised training of guidance
 counsellors
@@ -1358,6 +1448,7 @@ traineeships lasting a total of twelve weeks.
 
 career guidance awarded by a higher education institution or a federally recognised
 institution and must be able to certify their methodological and didactic skills.
+
 4 For other types of degrees, SERI shall decide on a case-per-case basis.
 
 Art. 57
@@ -1368,6 +1459,9 @@ Course content
 1 Specialised training for vocational, educational and career guidance counsellors
 
 shall cover the following areas:
+
+20
+
 a.
 
 people as individuals: developmental, learning and personality psychology;
@@ -1390,6 +1484,10 @@ e.
 
 understanding of tasks: professional ethics, professional identity, quality improvement.
 
+Vocational and Professional Education and Training Ordinance
+
+412.101
+
 2 Training shall cover the essential aspects of providing orientation to young people,
 
 educational guidance, career guidance to adults as well as guidance to individuals
@@ -1410,11 +1508,6 @@ consider competences obtained outside their own education and training programme
 
 qualification from the education and training institution and shall have the right to
 use the title “certified vocational, educational and career guidance counsellor”.
-20
-
-Vocational and Professional Education and Training Ordinance
-
-412.101
 
 Chapter 8
 Section 1
@@ -1432,7 +1525,6 @@ Assessment base used to determine the portion of federal funding
 Confederation’s share of VPET costs relating to the tasks mentioned in
 VPETA shall be calculated on the basis of the average net cost to the Confederation
 in the previous four calendar years.
-
 2 Net costs are determined by calculating the full costs and subtracting the revenues.
 3 Net costs shall not include the following:
 
@@ -1458,12 +1550,17 @@ paragraph 2 VPETA. The costs associated with school-based VET programmes must
 be presented separately.
 3 SERI may establish other breakdown criteria in corresponding guidelines.
 
+21
+
+412.101
 Art. 61
 
-Breakdown of federal funding
-(Art. 52 para. 2 VPETA)
+Vocational Education and Training
 
-Federal funding shall be allocated as follows:
+Breakdown of federal subsidies
+(Art. 52 VPETA)22
+
+Federal subsidies shall be allocated as follows:
 a.
 
 subsidies under Article 4 paragraph 2 and Article 48 VPETA;
@@ -1472,17 +1569,18 @@ b.
 
 subsidies under Article 54 and Article 55 VPETA;
 
-c.
+c.23
 
-subsidies under Article 56 VPETA;
+subsidies under Articles 56 and 56a VPETA;
 
 d.
 
-lump-sum funding mentioned in Article 53 VPETA.
+lump-sum subsidy mentioned in Article 53 VPETA.
 
 Section 2
 
 Lump-sum Funding
+
 (Art. 53 VPETA)
 
 Art. 62
@@ -1492,12 +1590,8 @@ be divided as follows:
 a.
 
 one portion for the costs of school-based VET programmes;
-21
 
-412.101
 b.
-
-Special Education and Training
 
 one portion for the costs of dual-track VET programmes.
 
@@ -1508,23 +1602,40 @@ the portion referred to in paragraph 1 letter b shall be distributed among the C
 on the basis of the number of learners enrolled in dual-track VET programmes. The
 frame of reference shall be the average amount of lump-sum funding granted over
 the past four years.
-3 Cantons that do not offer professional education or job-related CET shall receive a
 
+3 Cantons that do not offer professional education or job-related CET shall receive a
 commensurately smaller lump-sum payment.
-4 …16
+4 …24
 5 SERI shall make lump-sum payments twice per year.
 
+22
+23
+24
+
+22
+
+Amended by No I of the Ordinance of 15 Sept 2017, in force since 1 Jan. 2018
+(AS 2017 5147).
+Amended by No I of the Ordinance of 15 Sept 2017, in force since 1 Jan. 2018
+(AS 2017 5147).
+Repealed by No I 1 of the Ordinance of 7 Nov. 2007 on the New System of Fiscal Equalisation and Division of Tasks between the Confederation and Cantons, with effect from 1
+Jan. 2008 (AS 2007 5823).
+
+Vocational and Professional Education and Training Ordinance
+
+412.101
+
 Section 3
-
-Other Federal Subsidies
-
+Federal Subsidies for Projects to Develop the VPET System and
+Improve Quality as well as Specific Activities that Serve the Public
+Interest25
 Art. 63
 
-Federal subsidies for projects to develop the VPET system
-(Art. 4 and Art. 54 VPETA)
+Federal subsidies for projects to develop the VPET system and
+improve quality
+(Art. 4 and Art. 54 VPETA)26
 
 1 Federal subsidies for projects that seek to develop the VPET system in accordance
-
 with Article 54 VPETA shall cover no more than 60 per cent of the total corresponding expenditure. In justifiable cases, this threshold may be extended to a maximum
 of 80 per cent.
 2 Federal subsidies shall be granted as follows:
@@ -1553,21 +1664,15 @@ Federal subsidies for specific activities that serve the public interest
 with Article 55 VPETA shall cover no more than 60 per cent of the total corresponding expenditure. In justifiable cases, this threshold may be extended to a maximum
 of 80 per cent.
 
-16
+1bis Specific activities that serve the public interest also include measures and pro-
 
-22
-
-Repealed under No I 1 of the Ordinance of 7 Nov. 2007 on the New System of Fiscal
-Equalisation and Division of Tasks between the Confederation and Cantons, with effect
-from 1. Jan. 2008 (AS 2007 5823).
-
-Vocational and Professional Education and Training Ordinance
-
-412.101
-
-1bis Specific activities that serve the public interest also include measures and projects related to international VPET cooperation that serve to improve the Swiss
-VPET system.17
+jects related to international VPET cooperation that serve to improve the Swiss
+VPET system.27
 2 Subsidy amounts shall vary according to:
+
+25
+26
+27
 
 a.
 
@@ -1581,10 +1686,27 @@ c.
 
 the urgency of the measure.
 
+Amended by No I of the Ordinance of 15 Sept 2017, in force since 1 Jan. 2018
+(AS 2017 5147).
+Amended by No I of the Ordinance of 15 Sept 2017, in force since 1 Jan. 2018
+(AS 2017 5147).
+Inserted by No I of the Ordinance of 25 Sept. 2015, in force since 1 Jan. 2016
+(AS 2015 3807).
+
+23
+
+412.101
+
+Vocational Education and Training
+
 3 Activities shall be subsidised for a period not exceeding five years. This period
 
 may be extended.
-Art. 6518
+
+Section 4
+Subsidies for Federal Professional Examinations and Study
+Programmes at Professional Education Institutions28
+Art. 6529
 
 Subsidies for federal professional examinations
 (Art. 56 VPETA)
@@ -1592,11 +1714,12 @@ Subsidies for federal professional examinations
 1 The federal subsidies mentioned in Article 56 VPETA for federal professional
 
 examinations shall cover no more than 60 per cent of the corresponding expenditure.
+
 2 A special subsidy of up to 80 per cent of the corresponding expenditure may be
 
 granted for examinations that are particularly costly for technical reasons. When
 applying for a special subsidy, the reasons justifying the application must be given.
-Art. 65a19
+Art. 65a30
 
 Subsidies for study programmes at professional education
 institutions
@@ -1605,9 +1728,19 @@ institutions
 1 The subsidies mentioned in Article 56 VPETA for study programmes at profes-
 
 sional education institutions shall cover no more than 25 per cent of the corresponding expenditure.
-2 Subsidies for study programmes at professional education institutions shall be
+
+2 Subsidies for study
 
 provided if:
+
+28
+29
+30
+
+24
+
+programmes at professional education institutions shall be
+
 a.
 
 the study programmes are created by professional organisations whose activities are carried out at national level, for the whole of Switzerland; and
@@ -1616,31 +1749,30 @@ b.
 
 the study programmes do not already benefit from cantonal subsidies.
 
-Art. 66
-
-Procedure for granting subsidies
-(Art. 57 VPETA)
-
-1 SERI shall establish guidelines for funding requests, budgeting and the calculation
-
-of project costs under Articles 54–56 VPETA.
-
-17
-18
-19
-
-Inserted by No I of the Ordinance of 25 Sept. 2015, in force since 1 Jan. 2016
-(AS 2015 3807).
+Inserted by No I of the Ordinance of 15 Sept 2017, in force since 1 Jan. 2018
+(AS 2017 5147).
 Amended by No I of the Ordinance of 14 Nov. 2012, in force since 1 Jan. 2013
 (AS 2012 6473).
 Inserted by No I of the Ordinance of 14 Nov. 2012, in force since 1 Jan. 2013
 (AS 2012 6473).
 
-23
+Vocational and Professional Education and Training Ordinance
+
+Section 5
 
 412.101
 
-Special Education and Training
+Procedure for Handling Funding Requests
+
+(Art. 57 VPETA)31
+
+Art. 66
+
+…32
+
+1 SERI shall establish guidelines for funding requests, budgeting and the calculation
+
+of project costs under Articles 54–56 VPETA.
 
 2 SERI
 
@@ -1648,7 +1780,6 @@ shall submit incoming funding requests to the Federal Commission for
 Vocational and Professional Education and Training (EBBK) to obtain its opinion.
 For the projects mentioned in Article 54 VPETA, only projects whose total cost
 exceeds CHF 250,000 shall be submitted.
-
 3 For the projects mentioned in Articles 54–56 VPETA, SERI shall provide the
 
 following information in its decision regarding the subsidy:
@@ -1683,30 +1814,370 @@ c.
 
 information on results and dissemination.
 
-Section 4
+Section 633
+Subsidies for Completion of Preparatory Courses for Federal
+Professional Examinations
+(Art. 56a und 56b VPETA)
+
+Art. 66a
+
+Subsidy applications and timeframes
+
+1 Persons who complete preparatory courses for federal professional examinations
+
+may apply to SERI for a federal subsidy.
+2 As a rule, the subsidy application is submitted after the person has taken the federal
+
+professional examination.
+
+31
+32
+33
+
+Inserted by No I of the Ordinance of 15 Sept 2017, in force since 1 Jan. 2018
+(AS 2017 5147).
+Repealed by No I of the Ordinance of 15 Sept 2017, with effect since 1. Jan. 2018
+(AS 2017 5147).
+Inserted by No I of the Ordinance of 15 Sept 2017, in force since 1 Jan. 2018
+(AS 2017 5147).
+
+25
+
+412.101
+
+Vocational Education and Training
+
+3 If the prerequisites under Article 66e are met, then it is possible for the person to
+
+request that part of the subsidy be paid before he/she has taken the federal professional examination.
+Art. 66b
+
+Subsidy application submitted after person has taken a federal
+professional examination
+
+The subsidy application submitted after a person has taken a federal professional
+examination shall include the following:
+a.
+
+Information about the applicant;
+
+b.
+
+the invoices issued by the provider of the preparatory course indicating the
+course fees to be paid by the course participant;
+
+c.
+
+the certificate issued by the provider of the preparatory course confirming
+that the course participant has paid the course fees;
+
+d.
+
+the examination report indicating whether the course participant obtained a
+passing or failing score on the federal professional examination.
+
+Art. 66c
+
+Eligibility criteria for payment of a subsidy after taking the federal
+professional examination
+
+1 SERI shall pay a subsidy if:
+
+a.
+
+the person completing the preparatory course has his/her tax domicile in
+Switzerland on the date of issuance of the examination report attesting to the
+pass/fail score obtained on the federal professional examination;
+
+b.
+
+the completed preparatory course:
+1. was included in the official list of preparatory courses for federal professional examinations under Article 66g in the year in which the
+course began, and
+2. was attended not longer than seven years prior to issuance of the examination report attesting to the pass/fail score obtained on the federal professional examination;
+
+c.
+
+the eligible course fees exceed a total of CHF 1000;
+
+d.
+
+the provider of the preparatory course issues a certificate indicating that the
+person completing the preparatory course has paid the course fees and that
+this certificate has not already been submitted in relation to another application or request;
+
+e.
+
+a federal professional examination was taken;
+
+f.
+
+the application was submitted within a period of two years prior to issuance
+of the examination report attesting to the pass/fail score obtained on the federal professional examination.
+
+2 SERI shall only pay the subsidy to the person who completed the preparatory
+
+course.
+
+26
+
+Vocational and Professional Education and Training Ordinance
+
+Art. 66d
+
+412.101
+
+Application for partial payment of the subsidy to the person taking
+the federal professional examination
+
+1 The application for partial payment of the subsidy to the person taking the federal
+
+professional examination includes:
+a.
+
+information about the applicant;
+
+b.
+
+a written commitment to SERI:
+1. that the person will take the federal professional examination, and
+2. that the person will produce the examination report attesting to the
+pass/fail score obtained on the federal professional examination no later
+than five years after the first subsidy application was submitted;
+
+c.
+
+the invoice issued by the provider of the preparatory course indicating the
+course fees to be paid by the course participant;
+
+d.
+
+the confirmation issued by the provider of the preparatory course confirming
+that the course participant has paid the eligible course fees;
+
+e.
+
+proof that, according to the last legally binding tax assessment, the applicant
+was required to pay less than CHF 88 in direct federal taxation.
+
+2 Several applications may be submitted for partial payment of the subsidy. Any
+
+remaining amounts may be applied for as soon as the person submits the examination report attesting to the pass/fail score obtained on the federal professional examination.
+Art. 66e
+
+Prerequisites for partial payment of the subsidy, invoicing and
+reclaiming
+
+1 SERI shall make partial payment of the subsidy if:
+
+a.
+
+the Applicant has his/her tax domicile in Switzerland on the date when the
+application is submitted;
+
+b.
+
+a commitment within the meaning of Article 66d paragraph 1 letter b has
+been signed;
+
+c.
+
+the completed preparatory course:
+1. was included in the official list of preparatory courses for federal professional examinations under Article 66g in the year in which the
+course began, and
+2. was attended no longer than two years before the subsidy application
+was submitted;
+
+d.
+
+the eligible course fees per application exceed CHF 3500;
+
+e.
+
+the provider of the preparatory course issues a certificate indicating that the
+course participant has paid the eligible course fees and that this certificate
+has not already been submitted in relation to another application or request;
+
+f.
+
+according to the last legally binding tax assessment, the applicant was required to pay less than CHF 88 in direct federal taxation.
+
+27
+
+412.101
+
+Vocational Education and Training
+
+2 As soon as SERI receives the examination report attesting to the pass/fail score
+
+obtained on the federal professional examination as well as any other attestations,
+SERI shall issue a final account and pay all remaining amounts upon request up to
+the upper threshold.
+
+3 These subsidy payments shall be made exclusively to the course participant.
+4 If SERI does not receive the examination report attesting to the pass/fail score
+
+obtained on the federal professional examination within the timeframe mentioned in
+Article 66d paragraph 1 letter b number 2, then any subsidy amounts paid in advance
+must be paid back. The provisions of the Federal Act of 5 October 199034 on Financial Assistance and Subsidies shall apply.
+Art. 66f
+
+Subsidy amount, upper threshold and eligible course fees
+
+1 The subsidy amount for subsidy applications under Article 66b and for subsidy
+
+applications under Article 66d shall be 50 per cent of eligible course fees.
+2 The upper threshold for eligible course fees per eligible person and qualification
+shall be:
+
+a.
+
+for level-one federal professional examinations: CHF 19 000;
+
+b.
+
+for level-two federal professional examinations: CHF 21 000.
+
+3 Only the portion of the course fees that is directly used to impart knowledge re-
+
+quired for federal professional examinations is considered eligible for a subsidy.
+Expenses for travel, food and accommodation are not considered as eligible.
+
+4 Course fees that were reduced by virtue of the Intercantonal Agreement of 22
+
+March 201235 on Funding Contributions for Study Programmes at Professional
+Education Institutions (ICA-PEI) are not eligible.
+Art. 66g
+
+List of preparatory courses
+
+1 SERI shall maintain a list of preparatory courses for federal professional examina-
+
+tions. This list shall be included in the Ordinance and published by reference (Art. 5
+para. 1 let. c of the Federal Act of 18 June 200436 on the Compilations of Federal
+Legislation and the Federal Gazette). This list shall be accessible in electronic
+form37. SERI shall update this list on an annual basis.
+2 Providers wishing to have their preparatory courses included in this list must
+satisfy the following conditions:
+
+34
+35
+
+36
+37
+
+28
+
+a.
+
+their legal domicile must be in Switzerland; and
+
+b.
+
+provide guarantees that the imposed obligations (Art. 66i) have been met.
+
+SR 616.1
+May be found on the website of the Conference of Cantonal Ministers of Education
+(EDK) at www.edk.ch > Arbeiten > Finanzierungs-Vereinbarungen > Höhere Fachschulen
+SR 170.512
+This list may be found at: www.sbfi.admin.ch/hbb-finanzierung >
+
+Vocational and Professional Education and Training Ordinance
+
+412.101
+
+3 Providers shall register with SERI and provide the necessary information and
+
+supporting documents.
+
+4 SERI shall include a preparatory course in the list if the following prerequisites
+
+have been met:
+a.
+
+the course takes place in Switzerland.
+
+b.
+
+the course content prepares students directly for a federal professional examination and covers all or part of the required competences.
+
+5 In justified exceptional cases, in particular when Switzerland lacks a corresponding
+
+preparatory course, then the list may include a preparatory course that does not take
+place in Switzerland or a preparatory course offered by a provider whose legal
+domicile is outside of Switzerland.
+6 A preparatory course appearing in the list must be confirmed annually by the
+
+course provider in order to appear on the list in the following year.
+Art. 66h
+
+Spot checks
+
+SERI shall carry out spot checks to verify the provider’s information under Article 66g paragraphs 2 and 4 and Article 66i paragraph 1.
+Art. 66i
+
+Obligations of course providers and penalties
+
+1 The course provider shall issue a confirmation form to the participant using a
+
+template provided by SERI. This confirmation form shall contain an accurate representation of:
+a.
+
+total course fees;
+
+b.
+
+eligible course fees;
+
+c.
+
+the eligible course fees paid by the participant.
+
+2 The course provider shall cooperate in the case of spot checks.
+3 If a course provider makes false statements, does not use the template referred to in
+
+paragraph 1, does not follow instructions or does not deliver the supporting documents required during spot checks by the specified deadline, then SERI may remove
+the relevant course or all courses offered by the provider from the list.
+4 If a course provider intentionally provides false information, SERI may also bar
+
+the provider from being included in the list for an additional year.
+Art. 66j
+
+Delegation of tasks
+(Art. 56b and 67 VPETA)
+
+1 SERI may delegate the tasks referred to in this Section to professional organisa-
+
+tions.
+2 The said delegation of tasks shall take place by virtue of a performance agreement.
+
+29
+
+412.101
+
+Section 7
+
+Vocational Education and Training
 
 Reduction or Withholding of Federal Funding
-(Art. 58 VPETA)
+
+Art. 58 VPETA)38
 
 Art. 67
 The reduction or withholding of federal subsidies mentioned in Article 58 VPETA
 shall depend on the severity of the breach of obligations on the part of the subsidy
 recipient. The reduction may not exceed one-third of the funding granted.
 
-Section 5
+Section 8
 
-VPET Fund
+VPET Fund39
 
 Art. 68
 
 Request for mandatory status
-(Art. 60 VPETA)20
+(Art. 60 VPETA)40
 
 1 Requests to make a VPET fund mandatory may be submitted by:
-
-20
-
-24
 
 a.
 
@@ -1718,13 +2189,6 @@ b.
 
 professional organisations whose activities are carried out at regional level
 for the companies in the given economic branch in the corresponding region.
-
-Inserted by No I of the Ordinance of 3 Dec. 2010, in force since 1 Jan. 2011
-(AS 2010 6005).
-
-Vocational and Professional Education and Training Ordinance
-
-412.101
 
 2 The request shall be sent to SERI in writing and shall include the following infor-
 
@@ -1753,9 +2217,30 @@ distinction between the services to be rendered by the fund in question compared
 
 the purposes of Article 60 paragraph 4 letter b VPETA when it directly or indirectly
 offers VET, professional education and/or CET courses in the economic branch.
-4 – 7 …21
 
-Art. 68a22
+4 – 7 …41
+
+38
+39
+40
+41
+
+30
+
+Amended by No I of the Ordinance of 15 Sept 2017, in force since 1 Jan. 2018
+(AS 2017 5147).
+Amended by No I of the Ordinance of 15 Sept 2017, in force since 1 Jan. 2018
+(AS 2017 5147).
+Inserted by No I of the Ordinance of 3 Dec. 2010, in force since 1 Jan. 2011
+(AS 2010 6005).
+Repealed by No I of the Ordinance of 3 Dec. 2010, with effect from 1 Jan. 2011
+(AS 2010 6005).
+
+Vocational and Professional Education and Training Ordinance
+
+Art. 68a42
+
+412.101
 
 Collection of contributions
 (Art. 60 VPETA)
@@ -1763,19 +2248,22 @@ Collection of contributions
 1 The professional organisations shall bill affiliated companies for their contribu-
 
 tions.
+
 4 Companies that already provide services mentioned in Article 60 paragraph 6
 
 VPETA shall pay the difference between the cost of the services already rendered
 and the contribution to the mandatory VPET fund. The difference shall be calculated
 on the basis of the proportion of the contribution corresponding to the services in
 question.
+
 3 The professional organisation shall issue a formal demand for the contribution if a
 
 company so requests or does not pay.
+
 4 A legally valid demand for a contribution is equivalent to an enforceable court
 
-order in terms of Article 80 of the Federal Act of 11 April 188923 on Debt Enforcement and Bankruptcy.
-Art. 68b24
+order in terms of Article 80 of the Federal Act of 11 April 188943 on Debt Enforcement and Bankruptcy.
+Art. 68b44
 
 Checks on use, accounting and auditing
 (Art. 60 VPETA)
@@ -1784,28 +2272,7 @@ Checks on use, accounting and auditing
 2 Accounting-related matters for VPET funds declared mandatory by the Federal
 
 Council is subject to the provisions contained in Articles 957–964 of the Swiss Code
-of Obligations 25.
-21
-22
-23
-24
-25
-
-Repealed by No I of the Ordinance of 3 Dec. 2010, with effect from 1 Jan. 2011
-(AS 2010 6005).
-Inserted by No I of the Ordinance of 3 Dec. 2010, in force since 1 Jan. 2011
-(AS 2010 6005).
-SR 281.1
-Inserted by No I of the Ordinance of 3 Dec. 2010, in force since 1 Jan. 2011
-(AS 2010 6005). The previous Art. 68 Abs. 5–7 have become paras. 1–3 of this Article.
-SR 220
-
-25
-
-412.101
-
-Special Education and Training
-
+of Obligations 45.
 3 The accounts of VPET funds declared mandatory by the Federal Council shall be
 
 audited by an independent auditing firm on a yearly basis. Auditor’s Reports shall be
@@ -1813,15 +2280,40 @@ sent to SERI for information.
 
 Chapter 9
 
-Recognition of Foreign Qualifications26
+Recognition of Foreign Qualifications46
 
-Art. 6927
+Art. 6947
 
 Comparison
 (Art. 68 VPETA)
 
 On request, SERI or a third party (under Art. 67 VPETA) will compare a foreign
 qualification with a corresponding Swiss vocational or professional qualification if:
+
+42
+43
+44
+45
+46
+47
+
+Inserted by No I of the Ordinance of 3 Dec. 2010, in force since 1 Jan. 2011
+(AS 2010 6005).
+SR 281.1
+Inserted by No I of the Ordinance of 3 Dec. 2010, in force since 1 Jan. 2011
+(AS 2010 6005). The previous Art. 68 Abs. 5–7 have become paras. 1–3 of this Article.
+SR 220
+Amended by Annex No 2 of the Ordinance of 12 Nov. 2014 to the Higher Education Act,
+in force since 1 Jan. 2015 (AS 2014 4137).
+Amended by Annex No 2 of the Ordinance of 12 Nov. 2014 to the Higher Education Act,
+in force since 1 Jan. 2015 (AS 2014 4137).
+
+31
+
+412.101
+
+Vocational Education and Training
+
 a.
 
 the foreign qualification complies with national legal or governmental regulations and was issued by the corresponding authority or institution of the
@@ -1832,7 +2324,7 @@ b.
 the holder of the foreign qualification demonstrates proficiency in an official
 language of the Confederation that is required in order to work in the profession concerned in Switzerland.
 
-Art. 69a28
+Art. 69a48
 
 Regulated occupations and professions
 (Art. 68 VPETA)
@@ -1867,27 +2359,11 @@ the form of an aptitude test or a special adaptation course. If comparison shows
 the training obtained in the foreign country is largely similar to what the person
 would have obtained in Switzerland, then there is no need for such compensatory
 measures to be taken.
-26
-27
-28
-
-26
-
-Amended by Annex No 2 of the Ordinance of 12 Nov. 2014 to the Higher Education Act,
-in force since 1 Jan. 2015 (AS 2014 4137).
-Amended by Annex No 2 of the Ordinance of 12 Nov. 2014 to the Higher Education Act,
-in force since 1 Jan. 2015 (AS 2014 4137).
-Inserted by Annex No 2 of the Ordinance of 12 Nov. 2014 to the Higher Education Act,
-in force since 1 Jan. 2015 (AS 2014 4137).
-
-Vocational and Professional Education and Training Ordinance
-
-412.101
-
 3 The costs for compensatory measures are paid by the holder of the foreign qualifi-
 
 cation.
-Art. 69b29
+
+Art. 69b49
 
 Non-regulated occupations and professions
 (Art. 68 VPETA)
@@ -1896,11 +2372,27 @@ Non-regulated occupations and professions
 
 occupation or profession, SERI or a third party will determine what level the foreign
 qualification holds within the Swiss education system and will issue a level certificate.
+
 2 If all of the criteria set out in Article 69a para 1 are met, SERI or a third party shall
 
 recognise the foreign qualification.
-Art. 69c30
-Art. 7031
+
+48
+49
+
+32
+
+Inserted by Annex No 2 of the Ordinance of 12 Nov. 2014 to the Higher Education Act,
+in force since 1 Jan. 2015 (AS 2014 4137).
+Inserted by Annex No 2 of the Ordinance of 12 Nov. 2014 to the Higher Education Act,
+in force since 1 Jan. 2015 (AS 2014 4137).
+
+Vocational and Professional Education and Training Ordinance
+
+412.101
+
+Art. 69c50
+Art. 7051
 
 Chapter 10 Final Provisions
 Section 1
@@ -1916,43 +2408,20 @@ assigned elsewhere.
 2 SERI shall act as the point of contact for the mutual recognition of qualifications
 
 by virtue of the following international agreements:
-
-29
-30
-
-31
-32
-33
-
 a.
 
 Bilateral Agreement of 21 June 1999 between the Swiss Confederation and
-the European Union and its Member States on the Free Movement of Persons;32
+the European Union and its Member States on the Free Movement of Persons;52
 
 b.
 
-Convention of 4 January 196033 Establishing the European Free Trade Association (EFTA).
+Convention of 4 January 196053 Establishing the European Free Trade Association.
 
-Inserted by Annex No 2 of the Ordinance of 12 Nov. 2014 to the Higher Education Act,
-in force since 1 Jan. 2015 (AS 2014 4137).
-Originally: Art. 69a. Inserted by No II of the Ordinance of 14 Sept. 2005
-(AS 2005 4645). Repealed by Annex No 2 of the Ordinance of 21 Dec. 2016, with effect
-from 1 Jan. 2017 (AS 2016 5113).
-Repealed by Annex No 2 of the Ordinance of 12 Nov. 2014 to the Higher Education Act,
-with effect from 1 Jan. 2015 (AS 2014 4137).
-SR 0.142.112.681
-SR 0.632.31
-
-27
-
-412.101
-Art. 71a34
-
-Special Education and Training
+Art. 71a54
 
 SERI fees
 
-SERI fees charged for rendering first instance decisions and services shall be governed by the SERI Ordinance of 16 June 200635 on Fees.
+SERI fees charged for rendering first instance decisions and services shall be governed by the SERI Ordinance of 16 June 200655 on Fees.
 Art. 72
 
 Right of access and right to information
@@ -1962,11 +2431,35 @@ Right of access and right to information
 
 entrusted with implementation tasks may attend VPET-related events.
 They may obtain information and view documents relating to VPET.
-
 2 SERI may obtain information from the Cantons and third parties directly entrusted
 
 with implementation tasks.
+
+50
+
+51
+52
+53
+54
+55
+
+Originally: Art. 69a. Inserted by No II of the Ordinance of 14 Sept. 2005 (AS 2005 4645).
+Repealed by Annex No 2 of the Ordinance of 21 Dec. 2016, with effect from 1 Jan. 2017
+(AS 2016 5113).
+Repealed by Annex No 2 of the Ordinance of 12 Nov. 2014 to the Higher Education Act,
+with effect from 1 Jan. 2015 (AS 2014 4137).
+SR 0.142.112.681
+SR 0.632.31
+Inserted by Annex No 2 of the SERI Ordinance of 16 June 2006, in force since 1. Aug.
+2006 (AS 2006 2639).
+SR 412.109.3
+
+33
+
+412.101
 Art. 73
+
+Vocational Education and Training
 
 Revocation of qualifications
 (Art. 63 VPETA)
@@ -1974,6 +2467,7 @@ Revocation of qualifications
 1 SERI may withdraw qualifications that were obtained by illicit means. The right to
 
 prosecute is reserved.
+
 2 The cantons shall be notified of the legal revocation of qualifications; any entries
 
 in the public register shall be deleted.
@@ -1986,7 +2480,7 @@ Art. 74
 1 The repeal and amendment of previous legislation are set forth in the Annex.
 2 SERI is responsible for repealing training regulations based on Article 12 of the
 
-Federal Act of 19 April 197836 on Vocational Education and Training issued by the
+Federal Act of 19 April 197856 on Vocational Education and Training issued by the
 EAER.
 
 Section 3
@@ -2002,28 +2496,11 @@ Vocational qualifications subject to cantonal legislation
 
 subject to cantonal legislation shall be considered federal if an intercantonal agreement has been reached regarding said qualifications.
 
-34
-35
-36
-
-28
-
-Inserted in accordance with Annex No 2 of the SERI Ordinance of 16 June 2006, in force
-since 1. Aug. 2006 (AS 2006 2639).
-SR 412.109.3
-[AS 1979 1687, 1985 660 No I 21, 1987 600 Art. 17 No 3, 1991 857 Annex No 4,
-1992 288 Annex No 17 2521 Art. 55 No 1, 1996 2588 Art. 25 para. 2 und
-Annex No 1, 1998 1822 Art. 2, 1999 2374 No I 2, 2003 187 Annex No II 2.
-AS 2003 4557 Annex No I 1]
-
-Vocational and Professional Education and Training Ordinance
-
-412.101
-
 2 The equivalency of the qualifications mentioned in paragraph 1 with qualifications
 subject to new federal rules as well as the conditions applying to the conversion of
 qualifications shall be established in corresponding VET ordinances.
 3 Recognition of courses of study and conversion of qualifications in fields that were
+
 previously subject to intercantonal legislation shall be handled by SERI on the basis
 of previous intercantonal legislation until commencement of corresponding VET
 ordinances.
@@ -2031,14 +2508,28 @@ ordinances.
 
 qualifications and recognition of foreign qualifications shall be handled by the Swiss
 Red Cross until commencement of corresponding federal VET ordinances.
+
+56
+
+34
+
+[AS 1979 1687, 1985 660 No I 21, 1987 600 Art. 17 No 3, 1991 857 Annex No 4,
+1992 288 Annex No 17 2521 Art. 55 No 1, 1996 2588 Art. 25 para. 2 und
+Annex No 1, 1998 1822 Art. 2, 1999 2374 No I 2, 2003 187 Annex No II 2.
+AS 2003 4557 Annex No I 1]
+
+Vocational and Professional Education and Training Ordinance
+
 Art. 76
+
+412.101
 
 VET professionals outside the scope of the previous act
 (Art. 73 VPETA)
 
 1 Workplace trainers who do not fall within the scope of the Federal Act of 19 April
 
-197837 on Vocational Education and Training but who have trained learners for at
+197857 on Vocational Education and Training but who have trained learners for at
 least five years shall be considered as qualified for the purposes of Articles 44 and
 45.
 2 The Federal Commission for VET Professionals shall verify the equivalence of
@@ -2057,9 +2548,10 @@ Teachers.
 
 lencies and shall determine what further qualifications, if any, may be required.
 SERI shall decide on equivalencies and all other further qualifications.
+
 4 Any further qualifications must be obtained within five years of SERI’s decision.
 
-Art. 76a38
+Art. 76a58
 
 Qualifications required to teach sport
 
@@ -2067,24 +2559,7 @@ Holders of the following qualifications meet the requirement established in Arti
 46 paragraph 3 to teach sport: Federal Diploma I or II in Physical Education and
 Sports Instruction, UAS Degree in Sports Instruction or Bachelor of Science in
 Sports issued by the Swiss Federal Institute of Sport Magglingen (SFISM).
-
-37
-
-38
-
-[AS 1979 1687, 1985 660 No I 21, 1987 600 Art. 17 No 3, 1991 857 Annex No 4,
-1992 288 Annex No 17 2521 Art. 55 No 1, 1996 2588 Art. 25 para. 2 und
-Annex No 1, 1998 1822 Art. 2, 1999 2374 No I 2, 2003 187 Annex No II 2.
-AS 2003 4557 Annex No I 1]
-Inserted by Art. 82 No 3 of the Sport Promotion Ordinance of 23 May 2012, in Force
-since 1 Oct. 2012 (AS 2012 3967).
-
-29
-
-412.101
 Art. 77
-
-Special Education and Training
 
 Lump-sum subsidies
 (Art. 73 para. 3 and 4 VPETA)
@@ -2093,18 +2568,37 @@ Lump-sum subsidies
 
 tion’s share of funding of the cantonal tasks mentioned in Article 53 paragraph 2
 VPETA shall be provided in the form of a lump-sum payment.
+
 2 For the first four years following commencement of VPETA, the following rule
 
 shall apply:
+
+57
+
+58
+
+[AS 1979 1687, 1985 660 No I 21, 1987 600 Art. 17 No 3, 1991 857 Annex No 4,
+1992 288 Annex No 17 2521 Art. 55 No 1, 1996 2588 Art. 25 para. 2 und
+Annex No 1, 1998 1822 Art. 2, 1999 2374 No I 2, 2003 187 Annex No II 2.
+AS 2003 4557 Annex No I 1]
+Inserted by Art. 82 No 3 of the Sport Promotion Ordinance of 23 May 2012, in force
+since 1 Oct. 2012 (AS 2012 3967).
+
+35
+
+412.101
+
+Vocational Education and Training
+
 a.
 
 the cantonal tasks mentioned in Article 53 paragraph 2 VPETA, for which
 the Confederation has thus far provided subsidies by virtue of the following
 federal acts, shall continue to be funded by virtue of these acts:
-1. Federal Act of 19 April 197839 on Vocational Education and Training;
-2. Federal Act of 29 April 199840 on Agriculture;
-3. Federal Act of 4 October 199141 on Forests;
-4. Federal Act of 19 June 199242 on Financial Aid to Professional Education Institutions Specialised in Social Care;
+1. Federal Act of 19 April 197859 on Vocational Education and Training;
+2. Federal Act of 29 April 199860 on Agriculture;
+3. Federal Act of 4 October 199161 on Forests;
+4. Federal Act of 19 June 199262 on Financial Aid to Professional Education Institutions Specialised in Social Care;
 
 b.
 
@@ -2126,6 +2620,7 @@ preliminary design study or building project was submitted to SERI prior to comm
 then the corresponding subsidies shall only be granted subject to the legislation in
 force at the time the said space allocation plan was submitted if a building project is
 submitted no later than four years after commencement of VPETA.
+
 3 If a building subsidy was granted, then the final account for the procedure com-
 
 pleted thus far must be submitted no later than ten years after commencement of
@@ -2135,14 +2630,20 @@ shall be given.
 
 a preliminary lease contract and layout were submitted prior to commencement of
 VPETA, then the said request shall be assessed on the basis of previous legislation.
+The corresponding subsidy shall be maintained for no later than four years after
+commencement of VPETA.
 
-39
+5 The funds used for building projects and leases shall be drawn from the budget
 
-40
-41
-42
+mentioned in Article 59 paragraph 1 letter a VPETA.
 
-30
+59
+
+60
+61
+62
+
+36
 
 [AS 1979 1687, 1985 660 No I 21, 1987 600 Art. 17 No 3, 1991 857 Annex No 4,
 1992 288 Annex No 17 2521 Art. 55 No 1, 1996 2588 Art. 25 para. 2 und
@@ -2154,13 +2655,21 @@ SR 921.0
 
 Vocational and Professional Education and Training Ordinance
 
+Art. 78a63
+
 412.101
 
-The corresponding subsidy shall be maintained for no later than four years after
-commencement of VPETA.
-5 The funds used for building projects and leases shall be drawn from the budget
+Transitional provisions to the amendment of 15 September 2017
 
-mentioned in Article 59 paragraph 1 letter a VPETA.
+1 Subsidies under Articles 66c and 66e may be requested for preparatory courses for
+
+federal professional examinations if the said preparatory courses began after 1
+January 2017.
+
+2 SERI shall evaluate the effectiveness of the provisions of Section 6 of Chapter 8
+
+(Art. 66a–66j) three years after commencement of the amendment of 15 September
+2017 and shall report its findings to the Federal Council.
 
 Section 4
 
@@ -2169,11 +2678,16 @@ Commencement
 Art. 79
 This Ordinance comes into force on 1 January 2004.
 
-31
+63
+
+Inserted by No I of the Ordinance of 15 Sept 2017, in force since 1 Jan. 2018
+(AS 2017 5147).
+
+37
 
 412.101
 
-Special Education and Training
+Vocational Education and Training
 
 Annex
 (Art. 74)
@@ -2181,15 +2695,15 @@ Annex
 Repeal and Amendment of Current Legislation
 I
 The Federal Ordinance of 7 November 1979 on Vocational Education and Training
-(BBV)43 is repealed.
+(BBV)64 is repealed.
 II
 The following ordinances are amended as follows:
-... 44
+... 65
 
-43
-44
+64
+65
 
-32
+38
 
 [AS 1979 1712, 1985 670 No I 1, 1993 7, 1998 1822 Art. 26, 2001 979 No II]
 The amendments may be consulted under AS 2003 5047.
