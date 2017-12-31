@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.25"
 title: "Reglement über den Finanzhaushalt und den Finanzausgleich der Römisch-katholischen Körperschaft des Kantons Zürich (Finanzreglement)"
 lang: "de"
-version: "2015-11-01"
-source: "https://zh.odat.ch/cc/182.25-090.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/182.25-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23036"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -41,9 +41,9 @@ Dieses Finanzreglement regelt
 
 Zweckverbände von Kirchgemeinden mit einheitlichem Steuerfuss und zentralem Steuerbezug gelten als Kirchgemeinden im Sinne dieses Reglements.
 
-###### § 4 Finanzhaushalt der Kirchgemeinden
+###### § 4[^3] Finanzhaushalt der Kirchgemeinden
 
-Soweit die Kirchenordnung[^2], dieses Reglement und dazugehörige Beschlüsse des Synodalrates keine Regelung enthalten, ist das kantonale Recht über den Gemeindehaushalt subsidiär anwendbar.
+Soweit die Kirchenordnung[^2], dieses Reglement und dazugehörige Beschlüsse des Synodalrates keine Regelung enthalten, richtet sich der Finanzhaushalt der Kirchgemeinden sinngemäss nach den §§ 119–124, 132–138 und § 165 des Gemeindegesetzes vom 6. Juni 1926[^4].
 
 ###### § 5 Kontenplan Kirchgemeinden
 
@@ -55,21 +55,13 @@ Die kantonalen Bestimmungen zur Bildung von Rückstellungen für Finanzausgleich
 
 ###### § 7[^3] Finanzhaushalts- und Rechnungsprüfung
 
-<sup>1</sup> Die Rechnungsprüfungskommission ist zuständig für die Kontrolle des Finanzhaushaltes der Kirchgemeinde. Sie hat die Prüfung des Finanzhaushaltes und des Rechnungswesens nach finanzpolitischen und finanztechnischen Gesichtspunkten vorzunehmen.
-
-<sup>2</sup> Sie besteht aus mindestens drei Mitgliedern, einschliesslich der Präsidentin oder des Präsidenten.
-
-<sup>3</sup> Als Mitglied der Rechnungsprüfungskommission ist wählbar, wer im Zeitpunkt der Wahl stimm- und wahlberechtigtes Mitglied der Kirchgemeinde ist. Die Kirchgemeindeordnung kann den Wohnsitz in einer anderen römisch-katholischen Kirchgemeinde des Kantons Zürich vorsehen.
-
-<sup>4</sup> Die Wahl der Rechnungsprüfungskommission und der Präsidentin oder des Präsidenten findet durch die Kirchgemeindeversammlung statt, sofern die Kirchgemeindeordnung nicht die Wahl an der Urne vorsieht. Mit Ausnahme der Präsidentin oder des Präsidenten konstituiert sie sich selber.
-
-<sup>5</sup> Die finanztechnische Prüfung des Kirchgemeindehaushaltes muss durch eine Person geleitet werden, die über die notwendige Fachkunde verfügt. Erfüllt kein Mitglied der Rechnungsprüfungskommission diese Anforderung, ist eine externe Prüfstelle nach den Vorschriften des kantonalen Rechts für die politischen Gemeinden einzusetzen. Der Synodalrat legt zusammen mit der Rekurskommission in einem Merkblatt die Anforderungen an die Fachkunde fest.
+Die Prüfung der Finanzhaushalte und des Rechnungswesens der Kirchgemeinden erfolgt durch die Rechnungsprüfungskommission gemäss §§ 59–62 des Kirchgemeindereglements[^5].
 
 ###### § 8 Gesamtrechnung
 
 <sup>1</sup> Die Gesamtrechnung fasst die Aufwendungen und Erträge der Kirchgemeinden und der kantonalen Körperschaft unter Weglassung der Beiträge der Kirchgemeinden an die Zentralkasse, der Finanzausgleichsbeiträge und der Baubeiträge pauschal zusammen.
 
-<sup>2</sup> Sie bildet die Grundlage für den Nachweis, dass die Erträge der Kirchensteuern der juristischen Personen entsprechend der negativen Zweckbindung gemäss § 25 Abs. 2 des Kirchengesetzes[^4] nicht für kultische Zwecke verwendet werden.
+<sup>2</sup> Sie bildet die Grundlage für den Nachweis, dass die Erträge der Kirchensteuern der juristischen Personen entsprechend der negativen Zweckbindung gemäss § 25 Abs. 2 des Kirchengesetzes[^6] nicht für kultische Zwecke verwendet werden.
 
 <sup>3</sup> Der Synodalrat erstellt jährlich die Gesamtrechnung. Er leitet diese bis spätestens Ende Juni des auf das Rechnungsjahr folgenden Jahres an die Revisionsstelle der kantonalen Körperschaft weiter.
 
@@ -232,13 +224,13 @@ Beiträge der Zentralkasse und aus Fonds setzen ein schriftlich begründetes Ges
 
 <sup>2</sup> Für Darlehen über Fr. 50 000 ist die Zustimmung der Synode erforderlich, wobei die Darlehensbedingungen ebenfalls schriftlich festzulegen sind.
 
-###### § 34[^5]
+###### § 34[^7]
 
 # 3. Abschnitt: Ausgestaltung Tätigkeitsprogramm
 
 ###### § 35 Gliederung
 
-<sup>1</sup> Das Tätigkeitsprogramm gemäss § 19 Abs. 2 des Kirchengesetzes[^4] umfasst die Bereiche Bildung, Soziales, Kultur und weitere Tätigkeiten.
+<sup>1</sup> Das Tätigkeitsprogramm gemäss § 19 Abs. 2 des Kirchengesetzes[^6] umfasst die Bereiche Bildung, Soziales, Kultur und weitere Tätigkeiten.
 
 <sup>2</sup> Der Synodalrat kann die einzelnen Bereiche unterteilen, sofern die bereichsweise Zusammenfassung der Tätigkeiten gewahrt bleibt.
 
@@ -256,7 +248,7 @@ Beiträge der Zentralkasse und aus Fonds setzen ein schriftlich begründetes Ges
 
 ###### § 37 Berichterstattung
 
-<sup>1</sup> Die Berichterstattung über die Verwendung der Kostenbeiträge einer Beitragsperiode von sechs Jahren gemäss § 20 Abs. 1 des Kirchengesetzes[^4] und über die Wirksamkeit des Tätigkeitsprogramms folgt dessen Gliederung.
+<sup>1</sup> Die Berichterstattung über die Verwendung der Kostenbeiträge einer Beitragsperiode von sechs Jahren gemäss § 20 Abs. 1 des Kirchengesetzes[^6] und über die Wirksamkeit des Tätigkeitsprogramms folgt dessen Gliederung.
 
 <sup>2</sup> Sie gibt insbesondere Auskunft über allfällige Abweichungen zwischen beabsichtigter und tatsächlicher Wirkung der erfassten Tätigkeiten.
 
@@ -264,7 +256,7 @@ Beiträge der Zentralkasse und aus Fonds setzen ein schriftlich begründetes Ges
 
 ###### § 38 Zuständigkeit
 
-<sup>1</sup> Der Synodalrat entscheidet, welche Tätigkeiten der Kirchgemeinden und der kantonalen Körperschaft Bedeutung für die ganze Gesellschaft im Sinn von § 19 Abs. 2 des Kirchengesetzes[^4] haben.
+<sup>1</sup> Der Synodalrat entscheidet, welche Tätigkeiten der Kirchgemeinden und der kantonalen Körperschaft Bedeutung für die ganze Gesellschaft im Sinn von § 19 Abs. 2 des Kirchengesetzes[^6] haben.
 
 <sup>2</sup> Er erstellt das Tätigkeitsprogramm auf die Dauer von sechs Jahren und besorgt die Berichterstattung über die Verwendung der Kostenbeiträge einer Beitragsperiode. Er reicht Tätigkeitsprogramm und Berichterstattung der zuständigen Direktion des Regierungsrates ein.
 
@@ -274,7 +266,7 @@ Beiträge der Zentralkasse und aus Fonds setzen ein schriftlich begründetes Ges
 
 ###### § 39 Grundsatz
 
-Die Erträge aus den Kirchensteuern der juristischen Personen unterliegen gemäss § 25 Abs. 2 des Kirchengesetzes[^4] der negativen Zweckbindung. Sie dürfen nicht für kultische Zwecke verwendet werden.
+Die Erträge aus den Kirchensteuern der juristischen Personen unterliegen gemäss § 25 Abs. 2 des Kirchengesetzes[^6] der negativen Zweckbindung. Sie dürfen nicht für kultische Zwecke verwendet werden.
 
 ###### § 40 Nachweis
 
@@ -403,8 +395,8 @@ Der Synodalrat teilt den Kirchgemeinden die Normaufwandsausgleichsbeiträge bis 
 - a. um 20%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss um 0,5 bis 1,0 Prozentpunkte unterschreitet,
 - b. um 55%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss um 1,1 bis 2,0 Prozentpunkte unterschreitet,
 - c. um 100%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss um mehr als 2,0 Prozentpunkte unterschreitet,
-- d. [^6] um 50%, wenn das Eigenkapital der Kirchgemeinde in Staatssteuerprozenten gerechnet den Normsteuerfuss um das 2-Fache überschreitet,
-- e. [^6] um 100%, wenn das Eigenkapital der Kirchgemeinde in Staatssteuerprozenten gerechnet den Normsteuerfuss um das 2,5-Fache überschreitet.
+- d. [^8] um 50%, wenn das Eigenkapital der Kirchgemeinde in Staatssteuerprozenten gerechnet den Normsteuerfuss um das 2-Fache überschreitet,
+- e. [^8] um 100%, wenn das Eigenkapital der Kirchgemeinde in Staatssteuerprozenten gerechnet den Normsteuerfuss um das 2,5-Fache überschreitet.
 
 <sup>3</sup> Die Kürzung erfolgt nachträglich im Zusammenhang mit der Aufarbeitung der Rechnungswerte der Kirchgemeinden für die Publikation der Berechnungsgrundlagen für den Finanzausgleich.
 
@@ -466,7 +458,10 @@ Die kantonale Körperschaft richtet für das Jahr 2010 aus der Zentralkasse sinn
 
 [^1]: OS 64, 815.
 [^2]: LS 182.10.
-[^3]: Fassung gemäss B vom 5. Dezember 2013 (OS 69, 105; ABl 2013-12-13). In Kraft seit 1. April 2014.
-[^4]: LS 180.1.
-[^5]: Aufgehoben durch B vom 4. Dezember 2014 (OS 70, 261; ABl 2014-12-12). In Kraft seit 1. November 2015.
-[^6]: Eingefügt durch B vom 18. April 2013 (OS 68, 271; ABl 2013-05-03). In Kraft seit 1. Juli 2013.
+[^3]: Fassung gemäss B vom 29. Juni 2017 (OS 72, 481; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
+[^4]: LS 131.1.
+[^5]: LS 182.60.
+[^6]: LS 180.1.
+[^7]: Aufgehoben durch B vom 4. Dezember 2014 (OS 70, 261; ABl 2014-12-12). In Kraft seit 1. November 2015.
+[^8]: Eingefügt durch B vom 18. April 2013 (OS 68, 271; ABl 2013-05-03). In Kraft seit 1. Juli 2013.
+[^9]: Fassung gemäss B vom 5. Dezember 2013 (OS 69, 105; ABl 2013-12-13). In Kraft seit 1. April 2014.
