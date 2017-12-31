@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "323.1"
 title: "Verordnung über die Gebühren, Auslagen und Entschädigungen der Strafverfolgungsbehörden"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/121178/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/121180/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21918"
 format: "pdf"
 ---
@@ -18,9 +18,8 @@ Verordnung
 der Strafverfolgungsbehörden (GebV StrV)
 (vom 24. November 2010)1, 2
 Der Regierungsrat,
-gestützt auf § 63 Abs. 1 des Gemeindegesetzes vom 6. Juni 1926 (GG)3,
-§ 199 Abs. 2 des Gesetzes über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess vom 10. Mai 2010 (GOG)5 und Art. 424
-der Strafprozessordnung vom 5. Oktober 2007 (StPO)8,12
+gestützt auf § 199 Abs. 2 des Gesetzes über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess vom 10. Mai 2010 (GOG)5
+und Art. 424 der Strafprozessordnung vom 5. Oktober 2007 (StPO)8,13
 beschliesst:
 A. Allgemeines
 a.
@@ -46,24 +45,20 @@ bis zum Vierfachen überschritten werden.
 Erledigungen, können die Mindestansätze der Gebühren gemäss §§ 3–8
 unterschritten werden oder es kann von der Erhebung einer Gebühr
 abgesehen werden.
-
-1. 1. 12 - 75
+§ 3. Sieht diese Verordnung nichts Abweichendes vor, beträgt die Allgemeine
+Gebühr
+Gebühr für Entscheide
+a. der Jugendanwaltschaften
+Fr. 50 bis 1 000
+b. der übrigen Strafverfolgungsbehörden
+Fr. 100 bis 4 000
+1. 1. 18 - 99
 
 1
 
 323.1
 
 GebV StrV
-
-Allgemeine
-Gebühr
-
-§ 3. Sieht diese Verordnung nichts Abweichendes vor, beträgt die
-Gebühr für Entscheide
-a. der Jugendanwaltschaften
-Fr. 50 bis 1 000
-b. der übrigen Strafverfolgungsbehörden
-Fr. 100 bis 4 000
 
 Gebühren der
 Staatsanwaltschaften
@@ -111,13 +106,6 @@ begangen haben
 Fr. 80 bis 1 200
 c. die Nichtanhandnahme einer Untersuchung
 Fr. 30 bis 300
-
-2
-
-GebV StrV
-
-323.1
-
 d. mit einer Anklageerhebung abgeschlossene
 Untersuchungen gegen Jugendliche wegen
 Straftaten, die sie
@@ -127,11 +115,19 @@ Fr. 50 bis 1 600
 2. nach dem vollendeten 15. Altersjahr
 begangen haben
 Fr. 100 bis 3 000
+
+2
+
+GebV StrV
+
+323.1
+
 2 Wird die beschuldigte Person auch wegen Straftaten verfolgt, die
 sie nach Vollendung des 18. Altersjahrs verübt haben soll, richtet sich
 die Gebühr nach § 4.
 3 Die Jugendanwaltschaften setzen die Gebühr nach Abs. 1 lit. d und
 Abs. 2 in Verbindung mit § 4 Abs. 1 lit. d zuhanden des Gerichts fest.
+
 § 6.12 1 Die Gebühren der Übertretungsstrafbehörden gemäss § 1 Gebühren der
 Übertretungslit. c und d betragen für:
 strafbehörden
@@ -166,17 +162,17 @@ Fr. 20 bis 50
 Verfahrensbeteiligte oder Dritte gelten die Tarife gemäss § 35 der Verordnung über die Information und den Datenschutz vom 28. Mai 20084
 sinngemäss. Abweichend von Abs. 3 Satz 2 dieser Bestimmung, werden
 auch Kosten unter Fr. 50 in Rechnung gestellt.
-1. 1. 12 - 75
+3 Für die übrigen Verrichtungen der Kanzlei kann eine Gebühr von
+Fr. 10 bis 500 erhoben werden.
+4 Von kantonalen Amtsstellen werden keine Gebühren erhoben.
+
+1. 1. 18 - 99
 
 3
 
 323.1
 
 GebV StrV
-
-3 Für die übrigen Verrichtungen der Kanzlei kann eine Gebühr von
-Fr. 10 bis 500 erhoben werden.
-4 Von kantonalen Amtsstellen werden keine Gebühren erhoben.
 
 C. Auslagen und Entschädigungen
 Auslagen
@@ -207,16 +203,17 @@ ist ein Kostenvoranschlag einzuholen und ein Kostendach zu vereinbaren.
 4 Ist für ein Gutachten mit Kosten von mehr als Fr. 30 000 zu rechnen,
 ist die schriftliche Genehmigung der Aufsichtsbehörde einzuholen.
 
+D. Kostenbezug
+§ 12. 1 Die von den Strafverfolgungsbehörden gemäss § 1 lit. a
+und b auferlegten Gebühren und Auslagen sowie die von ihnen verfügten Ordnungsbussen nach der Strafprozessordnung8 und der Jugendstrafprozessordnung9 vom 20. März 2009 werden von der zentralen
+Inkassostelle am Obergericht bezogen.
+
 4
 
 GebV StrV
 
 323.1
 
-D. Kostenbezug
-§ 12. 1 Die von den Strafverfolgungsbehörden gemäss § 1 lit. a
-und b auferlegten Gebühren und Auslagen sowie die von ihnen verfügten Ordnungsbussen nach der Strafprozessordnung8 und der Jugendstrafprozessordnung9 vom 20. März 2009 werden von der zentralen
-Inkassostelle am Obergericht bezogen.
 2 Die Verordnung des Obergerichts über das Rechnungswesen der
 Bezirksgerichte und des Obergerichts sowie über das zentrale Inkasso
 vom 9. April 20037 gilt analog. Die gemäss § 5 der Verordnung zuständige Stelle entscheidet auch über Gesuche um nachträglichen Erlass
@@ -247,8 +244,12 @@ seit 1. Januar 2012.
 In Kraft seit 1. Januar 2012.
 12 Fassung gemäss RRB vom 21. September 2011 (OS 66, 819; ABl 2011, 2772).
 In Kraft seit 1. Januar 2012.
+12 Fassung gemäss RRB vom 21. September 2011 (OS 66, 819; ABl 2011, 2772).
+In Kraft seit 1. Januar 2012.
+13 Fassung gemäss RRB vom 29. Juni 2016 (OS 72, 314; ABl 2016-07-15). In Kraft
+seit 1. Januar 2018.
 2
 
-1. 1. 12 - 75
+1. 1. 18 - 99
 
 5
