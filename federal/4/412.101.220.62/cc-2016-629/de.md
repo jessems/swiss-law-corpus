@@ -4,8 +4,8 @@ sr: "412.101.220.62"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/629"
 title: "Verordnung des SBFI vom 18. Oktober 2016 über die berufliche Grundbildung Fleischfachfrau/Fleischfachmann mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/629/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-629-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/629/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-629-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des SBFI
 
 Fleischfachfrau/ Fleischfachmann
 mit eidgenössischem Fähigkeitszeugnis (EFZ)
-vom 18. Oktober 2016 (Stand am 1. Januar 2017)
+vom 18. Oktober 2016 (Stand am 1. Januar 2018)
 
 21808
 
@@ -33,12 +33,11 @@ Verarbeitung
 Feinkost und Veredelung
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
-im Einvernehmen mit dem Staatssekretariat für Wirtschaft,
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021 (BBG),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021,
 auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20032 (BBV)
-und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung vom
-28. September 20073 (ArGV 5),
-verordnet:
+und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung
+vom 28. September 20073 (ArGV 5),
+verordnet:4
 
 1. Abschnitt: Gegenstand, Fachrichtungen und Dauer
 Art. 1
@@ -65,6 +64,10 @@ SR 412.10
 SR 412.101
 3
 SR 822.115
+4
+Fassung gemäss Ziff. I 41 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
 1
 
@@ -208,7 +211,7 @@ oder e verbindlich.
 Berufsbildung
 
 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
-Art. 5
+Art. 55
 1 Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bil-
 
 dung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz
@@ -221,63 +224,14 @@ den Qualifikationsverfahren berücksichtigt.
 
 insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und
 wirtschaftlichen Interessen, vermittelt.
-4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entspre-
+4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach
 
-chend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden:
-a.
-
-Arbeiten, welche die physische oder psychische Leistungsfähigkeit von Jugendlichen objektiv übersteigen;
-
-b.
-
-Arbeiten mit gesundheitsgefährdenden chemischen Agenzien, die mit einem
-der folgenden R-Sätze nach der Chemikalienverordnung vom 18. Mai 20054
-bzw. einem der folgenden H-Sätze nach der in Anhang 2 Ziffer 1 der Chemikalienverordnung vom 5. Juni 20155 genannten Fassung der Verordnung
-(EG) Nr. 1272/20086 versehen sind: Sensibilisierung durch Hautkontakt
-möglich (Bezeichnung «S» gemäss der Liste «Grenzwerte am Arbeitsplatz»;
-R43 / H317);
-
-c.
-
-Arbeiten mit Maschinen, Ausrüstungen oder Werkzeugen, die mit Unfallgefahren verbunden sind, von denen anzunehmen ist, dass Jugendliche sie
-wegen mangelnden Sicherheitsbewusstseins oder wegen mangelnder Erfahrung oder Ausbildung nicht erkennen oder nicht abwenden können;
-
-d.
-
-Arbeiten, bei denen eine erhebliche Brand-, Explosions-, Unfall-, Erkrankungs- oder Vergiftungsgefahr besteht;
-
-e.
-
-Arbeiten, die mit gesundheitsgefährdenden physikalischen Einwirkungen
-verbunden sind, namentlich Arbeiten mit erheblichem Lärm;
-
-f.
-
-industrielles Schlachten von Tieren.
-
+Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen
+werden.
 5 Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entspre-
 
 chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden;
-4
-5
-6
-
-4
-
-[AS 2005 2721, 2007 821, 2009 401 805 1135, 2010 5223, 2011 5227, 2012 6103,
-2013 201 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91]
-SR 813.11
-Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
-16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen
-und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und
-1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006.
-
-412.101.220.62
-
-Berufliche Grundbildung Fleischfachfrau/Fleischfachmann mit EFZ.
-V des SBFI
-
-diese besonderen Vorkehrungen werden im Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
+diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 4. Abschnitt:
 Umfang der Bildung an den einzelnen Lernorten
@@ -296,6 +250,20 @@ Berufsfachschule
 1 Der obligatorische Unterricht an der Berufsfachschule umfasst 1080 Lektionen.
 
 Diese teilen sich gemäss nachfolgender Tabelle auf:
+
+5
+
+4
+
+Fassung gemäss Ziff. II 41 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
+
+412.101.220.62
+
+Berufliche Grundbildung Fleischfachfrau/Fleischfachmann mit EFZ.
+V des SBFI
+
 Unterricht
 
 1. Lehrjahr
@@ -379,20 +347,9 @@ zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeit
 3 Für
 
 den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom
-27. April 20067 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+27. April 20066 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 4 Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
-
-7
-
-SR 412.101.241
-
-5
-
-412.101.220.62
-
-Berufsbildung
-
 5 Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weite-
 
 ren Landessprache oder in Englisch ist empfohlen.
@@ -404,6 +361,16 @@ Art. 8
 
 1 Die überbetrieblichen Kurse umfassen neun Tage zu acht Stunden.
 2 Die Tage und die Inhalte sind wie folgt auf drei Kurse aufgeteilt:
+
+6
+
+SR 412.101.241
+
+5
+
+412.101.220.62
+
+Berufsbildung
 
 Gewinnung
 
@@ -437,8 +404,8 @@ Kurs 2
 
 2
 
-Anzahl
 Verarbeiten von Fleisch
+Anzahl
 Sicherstellen der Nachhaltigkeit und der Quali- Tage
 tätsvorgaben
 fachrichtungsspezifischer Handlungskompetenzbereich
@@ -455,6 +422,9 @@ Kurs 3
 
 fachrichtungsspezifischer Handlungskompetenzbereich
 
+Anzahl
+Tage
+
 2
 
 2
@@ -462,9 +432,6 @@ fachrichtungsspezifischer Handlungskompetenzbereich
 2
 
 Dauer
-
-Anzahl
-Tage
 
 3 Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen
 
@@ -479,33 +446,31 @@ zuständigen Organisation der Arbeitswelt erlassen und vom SBFI genehmigt ist.
 
 a.
 
-6
-
 Er enthält das Qualifikationsprofil; dieses besteht aus:
 1. dem Berufsbild;
 2. der Übersicht über die Handlungskompetenzbereiche und die Handlungskompetenzen;
 3. dem Anforderungsniveau des Berufes.
 
-Berufliche Grundbildung Fleischfachfrau/Fleischfachmann mit EFZ.
-V des SBFI
-
 b.
-
-412.101.220.62
 
 Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt
 und gelernt werden.
 
-3 Dem Bildungsplan angefügt sind:
+3 Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der
 
-a.
+Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.7
+7
 
-das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen
-Grundbildung mit Angabe der Bezugsquelle;
+6
 
-b.
+Fassung gemäss Ziff. III 15 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
-die begleitenden Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes.
+Berufliche Grundbildung Fleischfachfrau/Fleischfachmann mit EFZ.
+V des SBFI
+
+412.101.220.62
 
 6. Abschnitt:
 Mindestanforderungen an die Berufsbildnerinnen und Berufsbildner
@@ -552,19 +517,18 @@ zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäft
 zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im
 Betrieb ausgebildet werden.
 3 Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis, ein eidgenössisches Berufsattest oder über eine gleichwertige Qualifikation verfügt.
-
-7
-
-412.101.220.62
-
-Berufsbildung
-
 4 In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite
 
 lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.
 5 In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren
 
 Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
+
+7
+
+412.101.220.62
+
+Berufsbildung
 
 7. Abschnitt:
 Lerndokumentation, Bildungsbericht und Leistungsdokumentationen
@@ -607,25 +571,246 @@ Leistungsdokumentation in der Berufsfachschule
 
 Die Berufsfachschulen dokumentieren die Leistungen der Lernenden in den unterrichteten Handlungskompetenzbereichen und in der Allgemeinbildung und stellen
 ihnen am Ende jedes Semesters ein Zeugnis aus.
+Art. 15
+
+Leistungsdokumentation in den überbetrieblichen Kursen
+
+Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in Form eines Kompetenznachweises.
 
 8
 
 Berufliche Grundbildung Fleischfachfrau/Fleischfachmann mit EFZ.
 V des SBFI
 
-Art. 15
+412.101.220.62
+
+8. Abschnitt:8 Qualifikationsverfahren
+Art. 16
+
+Zulassung
+
+Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung
+absolviert hat:
+a.
+
+nach den Bestimmungen dieser Verordnung;
+
+b.
+
+in einer vom Kanton dafür anerkannten Bildungsinstitution; oder
+
+c.
+
+ausserhalb eines geregelten Bildungsganges und:
+1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
+2. von dieser beruflichen Erfahrung mindestens drei Jahre im Bereich der
+Fleischfachfrau EFZ oder des Fleischfachmanns EFZ erworben hat, und
+3. glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
+
+Art. 17
+
+Gegenstand
+
+In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
+nach Artikel 4 erworben worden sind.
+Art. 18
+
+Umfang und Durchführung des Qualifikationsverfahrens
+mit Abschlussprüfung
+
+1 Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompe-
+
+tenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
+a.
+
+Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von
+zwölf Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der
+überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden. Der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche mit
+den nachstehenden Gewichtungen:
+Position Handlungskompetenzbereiche
+
+1.
+2.
+3.
+
+b.
+
+8
+
+Verarbeiten von Fleisch
+Sicherstellen der Nachhaltigkeit und der Qualitätsvorgaben
+fachrichtungsspezifischer Handlungskompetenzbereich
+handlungskompetenzbereichübergreifendes Fachgespräch
+
+Gewichtung
+
+50 %
+30 %
+20 %
+
+Berufskenntnisse, im Umfang von drei Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Der Qualifika-
+
+In Kraft ab 1. Jan. 2020.
+
+9
 
 412.101.220.62
 
-Leistungsdokumentation in den überbetrieblichen Kursen
+Berufsbildung
 
-Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in Form eines Kompetenznachweises.
+tionsbereich Berufskenntnisse wird schriftlich geprüft; er umfasst die folgenden Handlungskompetenzbereiche mit den nachstehenden Gewichtungen:
+Position Handlungskompetenzbereiche
 
-8. Abschnitt: Qualifikationsverfahren
-Art. 16-218
+1.
+2.
+3.
 
-9. Abschnitt: Ausweise und Titel
-Art. 229
+c.
+
+Dauer
+
+Verarbeiten von Fleisch
+90 Min.
+Sicherstellen der Nachhaltigkeit und der Qualitäts- 30 Min.
+vorgaben
+fachrichtungsspezifischer Handlungskompetenz60 Min.
+bereich
+
+Gewichtung
+
+40 %
+20 %
+40 %
+
+Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 20069 über die Mindestvorschriften für die
+Allgemeinbildung in der beruflichen Grundbildung.
+
+2 In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen
+
+oder -experten die Leistungen.
+Art. 19
+
+Bestehen, Notenberechnung, Notengewichtung
+
+1 Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
+
+a.
+
+der Qualifikationsbereich «praktische Arbeit» mindestens mit der Note 4
+bewertet wird; und
+
+b.
+
+die Gesamtnote mindestens 4 beträgt.
+
+2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der
+
+gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung und
+der gewichteten Erfahrungsnote.
+3 Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der
+
+Summe der sechs Semesterzeugnisnoten für den Unterricht in den Berufskenntnissen.
+4 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
+
+tet:
+a.
+
+praktische Arbeit: 50 %;
+
+b.
+
+Berufskenntnisse: 10 %;
+
+c.
+
+Allgemeinbildung: 20 %;
+
+d.
+
+Erfahrungsnote: 20 %.
+
+Art. 20
+
+Wiederholungen
+
+1 Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
+2 Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit
+
+zu wiederholen.
+9
+
+10
+
+SR 412.101.241
+
+Berufliche Grundbildung Fleischfachfrau/Fleischfachmann mit EFZ.
+V des SBFI
+
+412.101.220.62
+
+3 Wird die Abschlussprüfung ohne erneuten Besuch des Unterrichts in den Berufs-
+
+kenntnissen wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der
+Unterricht in den Berufskenntnissen während mindestens zwei Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+4 Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen
+
+wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+Art. 21
+
+Spezialfall
+
+1 Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen
+
+Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
+2 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
+
+tet:
+a.
+
+praktische Arbeit: 60 %;
+
+b.
+
+Berufskenntnisse: 20 %;
+
+c.
+
+Allgemeinbildung: 20 %.
+
+9. Abschnitt:10 Ausweise und Titel
+Art. 22
+1 Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenös-
+
+sische Fähigkeitszeugnis (EFZ).
+2 Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Fleischfach-
+
+frau EFZ» oder «Fleischfachmann EFZ» zu führen.
+3 Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
+
+erworben worden, so werden im Notenausweis aufgeführt:
+
+10
+
+a.
+
+die Gesamtnote;
+
+b.
+
+die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter
+dem Vorbehalt von Artikel 21 Absatz 1, die Erfahrungsnote;
+
+c.
+
+die Fachrichtung.
+
+In Kraft ab 1. Jan. 2020.
+
+11
+
+412.101.220.62
+
+Berufsbildung
 
 10. Abschnitt: Qualitätsentwicklung und Organisation
 Art. 23
@@ -656,29 +841,20 @@ Kantone.
 2 Die Sprachregionen müssen gebührend vertreten sein.
 3 Die Fachrichtungen und die Schwerpunkte gemäss der Verordnung des SBFI vom
 
-18. Oktober 201610 über die berufliche Grundbildung Fleischfachassistentin/Fleischfachassistent mit eidgenössischem Berufsattest (EBA) müssen vertreten
+18. Oktober 201611 über die berufliche Grundbildung Fleischfachassistentin/Fleischfachassistent mit eidgenössischem Berufsattest (EBA) müssen vertreten
 sein.
 4 Die Kommission konstituiert sich selbst.
 5 Sie hat insbesondere folgende Aufgaben:
 
+11
+
+12
+
 a.
 
-8
-9
-10
-
 Sie überprüft die Bildungsverordnung und den Bildungsplan laufend, mindestens aber alle fünf Jahre, auf wirtschaftliche, technologische, ökologische
-In Kraft ab 1. Jan. 2019.
-In Kraft ab 1. Jan. 2019.
-SR 412.101.220.61
-
-9
-
-412.101.220.62
-
-Berufsbildung
-
 und didaktische Entwicklungen; dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
+
 b.
 
 Sie ersucht die zuständige Organisation der Arbeitswelt, dem SBFI Änderungen der Verordnung zu beantragen, sofern die beobachteten Entwicklungen eine Änderung der Verordnung erfordern.
@@ -696,7 +872,14 @@ e.
 Sie nimmt Stellung zu den Instrumenten zur Förderung der Qualität der beruflichen Grundbildung, insbesondere zu den Ausführungsbestimmungen
 über die Qualifikationsverfahren.
 
+SR 412.101.220.61
+
+Berufliche Grundbildung Fleischfachfrau/Fleischfachmann mit EFZ.
+V des SBFI
+
 Art. 24
+
+412.101.220.62
 
 Trägerschaft und Organisation der überbetrieblichen Kurse
 
@@ -716,9 +899,7 @@ Art. 25
 Aufhebung eines anderen Erlasses und Widerrufung einer
 Genehmigung
 
-1 Die Verordnung des SBFI vom 22. August 200711 über die berufliche Grund-
-
-bildung Fleischfachfrau/Fleischfachmann mit eidgenössischem Fähigkeitszeugnis
+1 Die Verordnung des SBFI vom 22. August 200712 über die berufliche Grundbildung Fleischfachfrau/Fleischfachmann mit eidgenössischem Fähigkeitszeugnis
 (EFZ) wird aufgehoben.
 2 Die Genehmigung des Bildungsplans Fleischfachfrau EFZ / Fleischfachmann EFZ
 
@@ -730,18 +911,6 @@ Art. 26
 1 Lernende, die ihre Bildung als Fleischfachfrau oder Fleischfachmann vor dem
 
 1. Januar 2017 begonnen haben, schliessen sie nach bisherigem Recht ab.
-
-11
-
-10
-
-[AS 2007 7027]
-
-Berufliche Grundbildung Fleischfachfrau/Fleischfachmann mit EFZ.
-V des SBFI
-
-412.101.220.62
-
 2 Wer das Qualifikationsverfahren mit Abschlussprüfung für Fleischfachfrau oder
 
 Fleischfachmann bis zum 31. Dezember 2021 wiederholt, kann verlangen, nach
@@ -754,10 +923,14 @@ Inkrafttreten
 2 Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 16–22)
 treten am 1. Januar 2020 in Kraft.
 
-11
+12
+
+[AS 2007 7027]
+
+13
 
 412.101.220.62
 
-12
+14
 
 Berufsbildung
