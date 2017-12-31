@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2017-11-01"
-source: "https://www.lexfind.ch/tolv/123570/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/123575/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -478,6 +478,7 @@ VOG RR
 C. Elektronischer Geschäftsverkehr34
 § 36 a.34 Der Geschäftsverkehr zwischen den Direktionen und der
 Staatskanzlei untereinander erfolgt elektronisch über die Geschäftsverwaltungssysteme.
+
 D.36 Vorbereitung von Geschäften
 § 37. 1 Die Staatskanzlei weist Eingaben an den Regierungsrat Geschäftsden Direktionen und der Staatskanzlei zur Antragstellung an den zuweisung
 Regierungsrat oder zur direkten Erledigung zu.
@@ -963,6 +964,12 @@ seit 1. Januar 2012.
 seit 1. Januar 2012.
 19 Fassung gemäss RRB vom 28. September 2011 (OS 66, 864; ABl 2011, 2945).
 In Kraft seit 1. Januar 2012.
+20 Eingefügt durch RRB vom 11. Juli 2012 (OS 67, 392; ABl 2012-07-20). In
+Kraft seit 1. November 2012.
+21 Eingefügt durch RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft
+seit 1. Januar 2013.
+22 Fassung gemäss RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft
+seit 1. Januar 2013.
 2
 
 1. 1. 18 - 99
@@ -971,17 +978,11 @@ In Kraft seit 1. Januar 2012.
 
 172.11
 
-20
+23
 
 VOG RR
 
-Eingefügt durch RRB vom 11. Juli 2012 (OS 67, 392; ABl 2012-07-20). In
-Kraft seit 1. November 2012.
-21 Eingefügt durch RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft
-seit 1. Januar 2013.
-22 Fassung gemäss RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft
-seit 1. Januar 2013.
-23 Eingefügt durch RRB vom 24. Oktober 2012 (OS 67, 588; ABl 2012-11-02). In
+Eingefügt durch RRB vom 24. Oktober 2012 (OS 67, 588; ABl 2012-11-02). In
 Kraft seit 1. Januar 2013.
 24 Eingefügt durch RRB vom 12. Dezember 2012 (OS 68, 107; ABl 2012-12-21).
 In Kraft seit 1. April 2013.
@@ -1008,6 +1009,12 @@ Kraft seit 1. November 2017.
 35 Fassung gemäss RRB vom 23. August 2017 (OS 72, 445; ABl 2017-09-01). In
 Kraft seit 1. November 2017.
 36 Nummerierung gemäss RRB vom 23. August 2017 (OS 72, 445; ABl 2017-0901). In Kraft seit 1. November 2017.
+37 Eingefügt durch RRB vom 29. Juni 2016 (OS 72, 312; ABl 2016-07-15). In
+Kraft seit 1. Januar 2018.
+38 Fassung gemäss RRB vom 1. Februar 2017 (OS 72, 146; ABl 2017-02-10). In
+Kraft seit 1. Januar 2018.
+39 Fassung gemäss RRB vom 22. März 2017 (OS 72, 423; ABl 2017-03-31). In
+Kraft seit 1. Januar 2018.
 
 22
 
@@ -1313,15 +1320,13 @@ b.11 Eichämter
 c. Gewerbebewilligungen und Beglaubigungen
 d.13 Rekursabteilung
 3. Finanzdirektion
-3.1 Verwaltungseinheiten mit Amtsstruktur
+3.1 Verwaltungseinheiten mit Amtsstruktur39
 a. Finanzverwaltung
-b. Amt für Tresorerie
-c. Steueramt
-d. Personalamt
+b. Steueramt
+c. Personalamt
+d. Amt für Informatik
 3.2 Weitere Verwaltungseinheiten
-a. KITT-Geschäftsstelle
-b. Kantonale Drucksachen- und Materialzentrale
-c. . . .33
+a.39 Kantonale Drucksachen- und Materialzentrale
 3.333
 4. Volkswirtschaftsdirektion
 4.1 Verwaltungseinheiten mit Amtsstruktur11
@@ -1386,7 +1391,9 @@ im eigenen Namen
 
 1.2 Handelsregisteramt
 
-a. Bürgerrechtswesen, soweit der Kanton
+a.
+
+Bürgerrechtswesen, soweit der Kanton
 zuständig ist,
 b. Erteilung der Ermächtigung an Banken zur
 Entgegennahme von Mündelvermögen
@@ -1396,13 +1403,20 @@ bei Banken vom 16. Dezember 1911,
 c. Namensänderungen gemäss Art. 30 ZGB,
 d. Anordnungen gegenüber Gemeinden
 gestützt auf das Finanzausgleichsgesetz,
-e. Aufsichtsrechtliche Anordnungen und Massnahmen gegenüber den Gemeinden.
+e. Aufsichtsrechtliche Anordnungen und
+Massnahmen gegenüber den Gemeinden,
+f.37 Unterstützung von Änderungen im Bestand
+von Gemeinden gemäss §§ 155–159 des
+Gemeindegesetzes.
 Ordnungsbussen gemäss Art. 943 OR.
 
 2. Sicherheitsdirektion22
-2.1 Kantonspolizei, Strassenverkehrsamt, Migrationsamt, Amt für Militär
+2.1
+
+Kantonspolizei, Strassenverkehrsamt, Migrationsamt, Amt für Militär
 und Zivilschutz, Sozialamt, Sportamt
-2.2 Passbüro, Eichämter
+2.238 Passbüro, Gewerbebewilligungen,
+Eichämter
 
 Gesamter Aufgabenbereich, unter Vorbehalt
 abweichender Regelungen in anderen
