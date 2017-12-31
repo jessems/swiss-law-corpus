@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "836.1"
 title: "Loi portant introduction à la loi fédérale sur les allocations familiales"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/47445/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/47447/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8910"
 format: "pdf"
 ---
@@ -37,10 +37,31 @@ Montants
 
 Art. 3 1 L’allocation pour enfant s’élève à 250 francs par mois.
 2 L’allocation de formation professionnelle s’élève à 300 francs par mois.
-3 L’allocation de naissance et l’allocation d’adoption s’élèvent à 850 francs.
+
+L’allocation de
+1 500 francs.13)
+3
+
+naissance
+
+et
+
+l’allocation
+
+d’adoption
+
+s’élèvent
+
+à
+
 4 Le Gouvernement adapte les montants ci-dessus au renchérissement selon
 
 le principe arrêté à l’article 5, alinéa 3, LAFam1).
+
+1
+
+836.1
+
 Allocations
 familiales aux
 non-actifs
@@ -51,10 +72,6 @@ que personnes sans activité lucrative sont considérées comme sans activité
 lucrative et ont droit aux allocations familiales indépendamment de leur
 revenu imposable. Le droit aux allocations familiales ne leur est accordé que
 si aucune prestation complémentaire à l’AVS/AI n’est perçue.
-
-1
-
-836.1
 2 Sont également considérées comme personnes sans activité lucrative au
 
 sens de la loi fédérale sur l’assurance-vieillesse et survivants (LAVS)2) :
@@ -87,6 +104,11 @@ par la loi portant introduction de la loi fédérale du 20 décembre 1946 sur
 l’assurance-vieillesse et survivants3), ainsi que par l’ordonnance d’exécution
 de la loi du 26 octobre 1978 portant introduction de la loi fédérale sur
 l’assurance-vieillesse et survivants4).
+
+2
+
+836.1
+
 Tâches
 
 Art. 6 1 Il incombe en particulier à la Caisse de contrôler l’affiliation de tous
@@ -97,11 +119,6 @@ l’article 7.
 
 La Caisse verse les allocations familiales aux personnes sans activité
 lucrative mentionnées à l’article 4.
-
-2
-
-836.1
-
 3 La Caisse présente au Département de la Santé et des Affaires sociales,
 
 pour approbation, un rapport sur son activité et sur le bouclement des
@@ -137,6 +154,11 @@ conformément aux prescriptions comptables de la législation fédérale relativ
 impartis, un rapport sur leur activité et sur le bouclement de leurs comptes,
 leurs rapports de révision, ainsi que d’autres renseignements, requis par ce
 dernier.
+
+3
+
+836.1
+
 Surveillance
 
 Art. 9 1 Le Département de la Santé et des Affaires sociales exerce la
@@ -145,11 +167,6 @@ surveillance des caisses de compensation pour allocations familiales.
 
 le Département de la Santé et des Affaires sociales ordonne les mesures
 nécessaires au rétablissement d’une gestion conforme à la loi.
-
-3
-
-836.1
-
 Responsabilité
 
 Art. 10 1 Les associations fondatrices des caisses répondent, en leur qualité
@@ -159,8 +176,9 @@ personnel.
 2 Le Département de la Santé et des Affaires sociales rend une décision sur
 
 les demandes en réparation.
-3 Les personnes agissant en tant qu’organes ou agents d’une caisse, d’un
+3 Les personnes agissant en tant qu’organes ou agents d’une
 
+caisse, d’un
 organe de révision ou de contrôle ou auxquelles sont confiées des tâches
 dans le cadre de la législation sur les allocations familiales, sont soumises à
 la même responsabilité pénale que les membres des organes d’exécution et
@@ -182,6 +200,11 @@ assujettis.12)
 4 Les caisses peuvent assumer d’autres tâches conformément à l’article 17,
 
 alinéa 2, lettre l, LAFam1).
+
+4
+
+836.1
+
 Révision
 
 Art. 12 Chaque caisse de compensation pour allocations familiales doit être
@@ -191,10 +214,6 @@ d’effectuer la révision de la caisse de compensation AVS gérant la caisse de
 compensation pour allocations familiales. Le Département de la Santé et des
 Affaires sociales peut faire procéder, en cas de besoin, à des révisions
 complémentaires à charge de la caisse.
-
-4
-
-836.1
 
 Contrôle des
 employeurs
@@ -224,9 +243,13 @@ des cotisations
 
 Art. 15 Les assujettis prennent en charge les cotisations dues à la caisse de
 compensation pour allocations familiales à laquelle ils sont affiliés.
+
+5
+
+836.1
+
 CHAPITRE V : Financement
 SECTION 1 : Personnes exerçant une activité lucrative non agricole12)
-
 Cotisations
 
 Art. 16 1 Les cotisations perçues servent uniquement au versement des
@@ -240,11 +263,6 @@ revenus soumis à cotisations dans l’AVS.
 3 Les cotisations nécessaires pour l’accomplissement d’autres tâches doivent
 
 être perçues en sus et clairement identifiées.
-
-5
-
-836.1
-
 Fonds de
 surcompensation
 
@@ -278,6 +296,10 @@ Art. 19 Les frais d’administration résultant, pour la Caisse d’allocations
 familiales du canton du Jura, de l’exécution des tâches pour les allocations
 aux personnes sans activité lucrative sont à la charge de l’Etat.
 
+6
+
+836.1
+
 Avances
 
 Art. 20 L’Etat avance à la Caisse d’allocations familiales du canton du Jura
@@ -299,10 +321,6 @@ consultative
 
 Art. 22 1 Il est institué une commission consultative en matière d’allocations
 familiales.
-
-6
-
-836.1
 2 La commission consultative est composée de sept membres nommés par le
 
 Gouvernement pour la législature.10)
@@ -334,6 +352,10 @@ Abrogation
 Art. 25 La loi du 20 avril 1989 sur les allocations familiales et la loi du 26
 octobre 1978 sur les allocations familiales dans l’agriculture sont abrogées.
 
+7
+
+836.1
+
 Modification du
 droit en vigueur
 
@@ -349,11 +371,6 @@ Article 9
 …8)
 Article 10, alinéa 1
 …8)
-
-7
-
-836.1
-
 Article 10, alinéa 2
 abrogé
 Article 11
@@ -364,9 +381,14 @@ Article 19, alinéa 2
 …8)
 Article 20
 …8)
+
 Référendum
 
 Art. 27 La présente loi est soumise au référendum facultatif.
+
+8
+
+836.1
 
 Entrée en
 vigueur
@@ -378,6 +400,7 @@ AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : François-Xavier Boillat
 Le secrétaire : Jean-Claude Montavon
+
 1)
 
 RS 836.2
@@ -392,9 +415,14 @@ RS 831.10
 Pour les autres articles : 1er janvier 2009
 10) Nouvelle teneur selon le ch. XXIII de la loi du 1 er septembre 2010 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er décembre 2010
-11) Abrogée par le ch. I de la loi du 5 septembre 2012, en vigueur depuis le 1er janvier 2013
+11) Abrogée par le ch. I de la loi du 5 septembre 2012, en vigueur depuis le 1 er janvier 2013
 12) Nouvelle teneur selon le ch. I de la loi du 5 septembre 2012, en vigueur depuis le
 1er janvier 2013
+13) Nouvelle teneur selon le ch. I de la loi du 21 juin 2017, en vigueur depuis le 1 er janvier 2018
 2)
 
-8
+9
+
+836.1
+
+10
