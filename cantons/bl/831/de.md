@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "831"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung"
 lang: "de"
-version: "2010-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/831/versions/1818/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/831/versions/2048/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3503"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenver
 
 (EG AHVG/IVG - BL)
 
-Vom 22.09.1994 (Stand 01.01.2010)
+Vom 22.09.1994 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -62,7 +62,7 @@ beschliesst:[^2]
 - c. die Revisionsstelle;
 - d. die Gemeindezweigstellen.
 
-<sup>2</sup> Die Mitglieder der Aufsichtskommission werden mit Ausnahmen der Präsidentin oder des Präsidenten vom Regierungsrat gewählt. Der Vorsteher oder die Vorsteherin der zuständigen Direktion gehört der Kommission von Amtes wegen an und führt den Vorsitz. Die Aufsichtskommission wählt die Geschäftsleitung. Das Weitere regelt die Verordnung.
+<sup>2</sup> Die Mitglieder der Aufsichtskommission werden vom Regierungsrat gewählt. Die Aufsichtskommission wählt die Geschäftsleitung. Das Weitere regelt die Verordnung. \*
 
 <sup>3</sup> Die Geschäftsleitung besteht aus den Leiterinnen oder Leitern der Ausgleichskasse und der IV-Stelle sowie dem Leiter oder der Leiterin des Verwaltungsdienstes. Den Vorsitz führt der Leiter oder die Leiterin der Ausgleichskasse oder der IV-Stelle. Das Weitere regelt die Verordnung.
 
@@ -177,7 +177,7 @@ GS 31.882
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2965)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2969)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -191,6 +191,8 @@ GS 31.882
 | 09.06.2005 | 01.01.2006 | § 2 Abs. 3, Bst. d. | geändert | GS 35.703 |
 | 24.01.2008 | 01.08.2008 | § 16 | totalrevidiert | GS 36.683 |
 | 07.05.2009 | 01.01.2010 | § 1 Abs. 2, Bst. a. | geändert | GS 36.1212 |
+| 15.06.2017 | 01.01.2018 | § 3 Abs. 2 | geändert | 2017.077 |
+| 15.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | 2017.077 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -200,10 +202,12 @@ GS 31.882
 | § 1 Abs. 2, Bst. a. | 07.05.2009 | 01.01.2010 | geändert | GS 36.1212 |
 | § 2 Abs. 3, Bst. d. | 09.06.2005 | 01.01.2006 | geändert | GS 35.703 |
 | § 2 Abs. 5 | 21.06.2001 | 01.01.2002 | geändert | GS 34.153 |
+| § 3 Abs. 2 | 15.06.2017 | 01.01.2018 | geändert | 2017.077 |
 | § 8 | 05.06.2003 | 01.08.2003 | aufgehoben | GS 34.1133 |
 | § 12 Abs. 3 | 21.06.2001 | 01.01.2002 | geändert | GS 34.153 |
 | § 15 Abs. 2 | 22.02.2001 | 01.04.2002 | geändert | GS 34.212 |
 | § 16 | 24.01.2008 | 01.08.2008 | totalrevidiert | GS 36.683 |
+| Anhang 1 | 15.06.2017 | 01.01.2018 | Inhalt geändert | 2017.077 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: In der Volksabstimmung vom 4. Dezember 1994 angenommen.
