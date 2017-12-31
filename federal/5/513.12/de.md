@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/351"
 title: "Verordnung vom 21. Mai 2008 über den Stab Bundesrat Nationale Alarmzentrale (VSBN)"
 short: "VSBN"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/351/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-351-20160701-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/351/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-351-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,11 @@ Verordnung
 
 513.12
 
-(V Stab BR NAZ)
-vom 21. Mai 2008 (Stand am 1. Juli 2016)
+(VSBN)1
+vom 21. Mai 2008 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 8 Absatz 2 der Verordnung der Bundesversammlung vom
-4. Oktober 20021 über die Organisation der Armee,
+gestützt auf Artikel 4 Absatz 2 der Armeeorganisation vom 18. März 20162,3
 verordnet:
 
 Art. 1
@@ -73,15 +72,20 @@ die Kommandantin des Stabes.
 
 AS 2008 2441
 1
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7499).
+2
 SR 513.1
+3
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7499).
 
 1
 
 513.12
+Art. 5
 
 Organisation der Armee
-
-Art. 5
 
 Kommando
 
@@ -115,10 +119,11 @@ Art. 7
 
 Einteilung
 
-1 Militärdienstpflichtige Angestellte der NAZ, deren zivile Funktion einer beson-
+1 Militärdienstpflichtige Angestellte des BABS, deren zivile Funktion einer besonde-
 
-deren Funktion des Stabes (stabseigene Funktion) entspricht, werden in der stabseigenen Funktion in den Stab eingeteilt. Sie können vertraglich verpflichtet werden,
-die dafür notwendigen Ausbildungsdienste innert zwei Jahren nach der Verpflichtung zu leisten.
+ren Funktion des Stabes (stabseigene Funktion) entspricht, werden in der stabseigenen Funktion in den Stab eingeteilt. Sie können vertraglich verpflichtet werden, die
+dafür notwendigen Ausbildungsdienste innert zwei Jahren nach der Verpflichtung zu
+leisten.4
 2 Auf Antrag des Kommandanten oder der Kommandantin des Stabes können in den
 
 Stab eingeteilt werden:
@@ -127,51 +132,56 @@ a.
 militärdienstpflichtige Personen, die über die erforderlichen Kenntnisse zur
 Übernahme stabseigener Funktionen verfügen;
 
-b.
-
-militärdienstpflichtige Angestellte der NAZ, deren zivile Funktion keiner
+b.5 militärdienstpflichtige Angestellte des BABS, deren zivile Funktion keiner
 stabseigenen Funktion entspricht;
-
 c.
 
 die für die Erreichung des Sollbestandes erforderliche Anzahl von militärdienstpflichtigen Personen in nicht stabseigenen Funktionen.
 
 3 Für die Einteilung von militärdienstpflichtigen Personen in stabseigene Funktionen
 
-müssen in Abweichung von Artikel 46 Absatz 1 Buchstabe c der Verordnung vom
-19. November 20032 über die Militärdienstpflicht (MDV) die im Anhang genannten
-Ausbildungsdienste bestanden sein.
+müssen in Abweichung von Artikel 72 Absatz 2 Buchstabe b Ziffer 1 der Verordnung vom 22. November 20176 über die Militärdienstpflicht (VMDP) die im Anhang genannten Ausbildungsdienste bestanden sein.7
+4
+5
+6
+7
+
+2
+
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7499).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7499).
+SR 512.21
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7499).
+
+Stab Bundesrat Nationale Alarmzentrale. V
+
+513.12
+
 4 Die
 
 Stabsangehörigen verbleiben bei ihrer Truppengattung oder ihrem Dienstzweig.
 
 5 Die Dauer der Einteilung von Hauptleuten und Stabsoffizieren, die nicht für eine
 
-Weiterausbildung vorgesehen sind, richtet sich in Abweichung von Artikel 50 Absatz 1 Buchstabe b MDV nach dem Bedarf des Stabes.
-2
-
-2
-
-SR 512.21
-
-Stab Bundesrat Nationale Alarmzentrale. V
-
+Weiterausbildung vorgesehen sind, richtet sich in Abweichung von Artikel 109
+Absatz 3 VMDP nach dem Bedarf des Stabes.8
 Art. 8
-
-513.12
 
 Zuteilung und Zuweisung
 
 Dem Stab zugeteilt oder zugewiesen werden können Personen nach Artikel 6 des
-Militärgesetzes vom 3. Februar 19953 ab Vollendung des 18. Altersjahres.
+Militärgesetzes vom 3. Februar 19959 ab Vollendung des 18. Altersjahres.
 Art. 9
 
 Ausbildung
 
-1 Der Kommandant oder die Kommandantin des Stabes legt für den Stab die Ausbil-
+1 Der Kommandant oder die Kommandantin des Stabes legt nach Rücksprache mit
 
-dungsdienste und deren Dauer jährlich fest und teilt die Daten den dienstpflichtigen
-Stabsangehörigen frühzeitig mit.
+dem Direktor oder der Direktorin des BABS für den Stab die Ausbildungsdienste
+und deren Dauer jährlich fest und teilt die Daten den dienstpflichtigen Stabsangehörigen frühzeitig mit.10
 2 Er oder sie führt die Ausbildungsdienste durch.
 
 Art. 10
@@ -205,6 +215,11 @@ Leistung der Ausbildungsdienste
 
 Militärdienstpflichtige Stabsangehörige leisten den Ausbildungsdienst in ihrer
 Funktion:
+
+8
+9
+10
+
 a.
 
 im Stab;
@@ -213,49 +228,53 @@ b.
 
 in einem andern Stab des Bundesrates;
 
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7499).
+SR 510.10
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7499).
+
+3
+
+513.12
 c.
+
+Organisation der Armee
 
 in Formationen der Armee, in Schulen, Kursen und Übungen, in der Vorbereitung von Übungen und in Anlässen im Rahmen der Nationalen Sicherheitskooperation.
 
-Art. 12
+Art. 1211
 
 Dienstverschiebung
 
 Dienstverschiebungsgesuche von Stabsangehörigen werden unabhängig von der
 Dienstleistung nach Artikel 11 durch den Kommandanten oder die Kommandantin
-des Stabes behandelt und entschieden. Die Weisungen des Chefs der Armee über die
-Verfahren im Dienstverschiebungswesen sind anwendbar.
-
-3
-
-SR 510.10
-
-3
-
-513.12
-Art. 13
-
-Organisation der Armee
+des Stabes behandelt und entschieden. Die Weisungen der Gruppe Verteidigung
+über die Verfahren im Dienstverschiebungswesen sind anwendbar.
+Art. 1312
 
 Beförderung
 
 Für die Beförderung von militärdienstpflichtigen Stabsangehörigen in stabseigenen
-Funktionen müssen in Abweichung von Artikel 57 Absatz 3 Buchstabe a MDV4 die
-im Anhang genannten Ausbildungsdienste bestanden sein.
-Art. 145
+Funktionen müssen in Abweichung von Artikel 72 Absatz 2 Buchstabe b Ziffer 1
+VMDP13 die im Anhang genannten Ausbildungsdienste bestanden sein.
+Art. 1414
 
 Militärisches Kontrollwesen
 
-Von den Stabsangehörigen können in Abweichung von Artikel 33 der Verordnung
-vom 10. Dezember 20046 über das militärische Kontrollwesen und von Artikel 4
-Absatz 2 und Anhang 1 Ziffer 98 der Verordnung vom 16. Dezember 20097 über die
-militärischen Informationssysteme die besonderen zivilen Kenntnisse (wie Sprachen, Spezialausbildung) ohne deren Einwilligung erfasst werden.
+Von den Stabsangehörigen können in Abweichung von Artikel 4 Absatz 2 und
+Anhang 1 Ziffer 1.8.98 der Verordnung vom 16. Dezember 200915 über die militärischen Informationssysteme die besonderen zivilen Kenntnisse, wie Sprachen und
+Spezialausbildung, ohne deren Einwilligung erfasst werden.
+Art. 15
+
+Vollzug
+
 Das VBS vollzieht diese Verordnung.
 Art. 16
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 27. November 20008 über den Stab Bundesrat Nationale
+Die Verordnung vom 27. November 200016 über den Stab Bundesrat Nationale
 Alarmzentrale wird aufgehoben.
 Art. 17
 
@@ -263,18 +282,22 @@ Inkrafttreten
 
 Diese Verordnung tritt am 15. Juni 2008 in Kraft.
 
-4
-5
-6
-7
-8
+11
+12
+13
+14
+15
+16
 
 4
 
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7499).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7499).
 SR 512.21
-Fassung gemäss Ziff. III der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016
-(AS 2016 2101).
-SR 511.22
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7499).
 SR 510.911
 [AS 2001 11]
 
@@ -282,71 +305,93 @@ SR 510.911
 
 Stab Bundesrat Nationale Alarmzentrale. V
 
-Anhang
-(Art. 7 Abs. 3 und Art. 13)
+Anhang17
+(Art. 7 Abs. 3 und 13)
 
 Einteilung und Beförderung der militärdienstpflichtigen
 Stabsangehörigen in stabseigenen Funktionen
+1
+
 Allgemeine Bestimmungen
-Für die nachfolgend nicht genannten Stabsfunktionen gelten die Beförderungs- und
-Einteilungsbedingungen der MDV9.
-Je nach Herkunft oder zukünftiger Funktion kann der Kommandant oder die Kommandantin des Stabes in Absprache mit dem Führungsstab der Armee anstelle eines
-Stabslehrgangs (SLG) einen speziellen Dienst von gleicher Dauer in der Verwaltung
-im Interesse der NAZ anordnen.
-Stabsangehörige in Funktionen mit Doppelgrad können frühestens nach drei Jahren
-im tieferen Grad zum höheren Grad befördert werden. Leutnants können bereits
-nach zwei Wiederholungskursen zum Oberleutnant befördert werden.
+
+1.1
+
+Für die nachfolgend nicht genannten Stabsfunktionen gelten die Beförderungs- und Einteilungsbedingungen der VMDP18.
+
+1.2
+
+Je nach Herkunft oder zukünftiger Funktion kann der Kommandant oder die
+Kommandantin des Stabes in Absprache mit dem Führungsstab der Armee
+anstelle eines Stabslehrgangs einen speziellen Dienst von gleicher Dauer in
+der Verwaltung im Interesse der NAZ anordnen.
+
+2
 
 Stabseigene Funktionen
-Für die folgenden Grade sind folgende Ausbildungsdienste zu bestehen:
+
+Für die folgenden Grade ist die Absolvierung folgender Ausbildungsdienste erforderlich:
 Grad
 
 Funktionen
 
-Ausbildungsdienst10
+Ausbildungsdienst
 
-1. Lt/Oblt
+1. Lt oder Oblt
 
-Sachbearbeiter
+Sachbearbeiter/in
 
 SLG I, Teil 1
 
-2. Hptm/Maj
+2. Hptm oder Maj
 
-Sachbearbeiter oder Experte
+Sachbearbeiter/in oder Experte/Expertin
 
 SLG I, Teil 2
 
-3. Major
+3. Maj
 
-Kdt Stv
+Kommandant/in Stellvertreter/in
 
 FLG II, Teil 1
 
-4. Maj/Oberstlt
-
-Sachbearbeiter, Experte oder Einsatzleiter
+4. Maj oder Oberstlt Sachbearbeiter/in, Experte/Expertin oder
+Einsatzleiter/in
 
 SLG II, Teil 1/2
 
 5. Oberstlt
 
-Kdt Stv
+Kommandant/in Stellvertreter/in
 
 FLG II, Teil 2
 
 6. Oberst
 
-Kdt
+Kommandant/in
 
 FLG II
 
-9
-10
+Legende:
+Lt
+Leutnant
+Oblt
+Oberleutnant
+Hptm
+Hauptmann
+Maj
+Major
+Oberstlt Oberstleutnant
+SLG
+Stabslehrgang
+FLG
+Führungslehrgang
 
+17
+18
+
+Fassung gemäss Ziff. II der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7499).
 SR 512.21
-Wurde dieser Ausbildungsdienst bereits für den bisherigen Grad und die bisherige
-Funktion absolviert, so gilt das Erfordernis als erfüllt.
 
 5
 
