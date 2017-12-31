@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "811.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2013-10-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/811.1/versions/2604/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/811.1/versions/2605/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20628"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Einführungsgesetz zum Bundesgesetz über den Umweltschutz
 
 (EG USG)
 
-Vom 29. Januar 1998 (Stand 1. Oktober 2013)
+Vom 29. Januar 1998 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf Art. 36 und 65 Abs. 1 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^1] sowie § 41 Bst. b und e der Kantonsverfassung[^2],
+gestützt auf Art. 36 und 65 Abs. 1 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^1] sowie § 41 Abs. 1 Bst. b und e der Kantonsverfassung[^2], \*
 
 beschliesst:
 
@@ -180,7 +180,7 @@ beschliesst:
 
 <sup>1</sup> Hinsichtlich der Siedlungsabfälle bildet der Kanton ein einziges Einzugsgebiet.
 
-<sup>2</sup> Nach Anhörung der Betroffenen kann der Regierungsrat das Einzugsgebiet von Abfallanlagen auch für andere Abfälle festlegen.
+<sup>2</sup> Nach Anhörung der Betroffenen kann der Regierungsrat das Einzugsgebiet von Abfallanlagen auch für andere Abfälle festlegen.[^30] \*
 
 <sup>3</sup> Sofern es die umweltgerechte Behandlung anderer Abfälle erfordert, ist im Einzelfall anzuordnen, welche Abfälle einer bestimmten Anlage zuzuführen sind. Einer Abfallanlage können auch Abfälle aus einem anderen Einzugsgebiet zugeordnet werden.
 
@@ -190,10 +190,10 @@ beschliesst:
 
 <sup>2</sup> Sie sorgen dafür,
 
-- a) dass Siedlungsabfälle vorschriftsgemäss entsorgt[^30] und mit kostendeckenden, verursachergerechten Gebühren belegt werden. Die Gemeinden koordinieren ihre Gebührentarife;
-- b) \* dass kleine Mengen von Sonderabfällen aus Haushalt und Kleingewerbe getrennt gesammelt und behandelt werden[^31]. Sie richten gemeindliche Sammelstellen ein. Für grössere Mengen von Sonderabfällen bleibt die kantonale Zuständigkeit vorbehalten.
+- a) dass Siedlungsabfälle vorschriftsgemäss entsorgt[^31] und mit kostendeckenden, verursachergerechten Gebühren belegt werden. Die Gemeinden koordinieren ihre Gebührentarife;
+- b) \* dass kleine Mengen von Sonderabfällen aus Haushalt und Kleingewerbe getrennt gesammelt und behandelt werden[^32]. Sie richten gemeindliche Sammelstellen ein. Für grössere Mengen von Sonderabfällen bleibt die kantonale Zuständigkeit vorbehalten.
 
-<sup>3</sup> Kann der Inhaber nicht ermittelt werden oder ist er zahlungsunfähig, tragen die Gemeinden für Siedlungsabfälle und kleine Mengen von Sonderabfällen, der Kanton für die übrigen Abfälle die Entsorgungskosten[^32]. \*
+<sup>3</sup> Kann der Inhaber nicht ermittelt werden oder ist er zahlungsunfähig, tragen die Gemeinden für Siedlungsabfälle und kleine Mengen von Sonderabfällen, der Kanton für die übrigen Abfälle die Entsorgungskosten[^33]. \*
 
 ###### § 19 Entsorgungskonzept für Bauabfälle
 
@@ -251,7 +251,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton kontrolliert die Deponie nach dem Abschluss und trifft einen Feststellungsentscheid.
 
-<sup>2</sup> Der Inhaber überwacht die Deponie nach ihrem Abschluss und prüft ihren Einfluss auf die Umwelt, insbesondere auf die Luft und das Wasser[^33].
+<sup>2</sup> Der Inhaber überwacht die Deponie nach ihrem Abschluss und prüft ihren Einfluss auf die Umwelt, insbesondere auf die Luft und das Wasser[^34].
 
 <sup>3</sup> Er ist für die ordentliche und die Störfallnachsorge auf unbestimmte Zeit verantwortlich.
 
@@ -279,10 +279,10 @@ beschliesst:
 - a) allfällige Sanierungen während der Betriebsphase;
 - b) die Abschlussarbeiten.
 
-<sup>2</sup> Der Inhaber finanziert vor dem Abschluss seiner Deponie[^34]
+<sup>2</sup> Der Inhaber finanziert vor dem Abschluss seiner Deponie[^35]
 
 - a) die von ihm auszuführende ordentliche Nachsorge;
-- b) den Selbstbehalt von Fr. 300 000.– für Sanierungsfälle innerhalb der ordentlichen Nachsorgefrist[^35]. Bei Inertstoffdeponien, in denen ausschliesslich unverschmutztes Aushubmaterial gelagert wird, kann der Selbstbehalt entsprechend dem Risiko vermindert werden.
+- b) den Selbstbehalt von Fr. 300 000.– für Sanierungsfälle innerhalb der ordentlichen Nachsorgefrist[^36]. Bei Inertstoffdeponien, in denen ausschliesslich unverschmutztes Aushubmaterial gelagert wird, kann der Selbstbehalt entsprechend dem Risiko vermindert werden.
 
 <sup>3</sup> Die Finanzierung ist nach kaufmännischen Gesichtspunkten für den Fall der Zahlungsunfähigkeit des Deponieinhabers sicherzustellen, so dass die geäufneten Gelder nicht in dessen Konkursmasse fallen können. Rückstellungen sind auf ein pfandgesichertes Sperrkonto zu zahlen, über welches der Kanton verfügt.
 
@@ -294,7 +294,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton kontrolliert die Deponie nach dem Abschluss und trifft einen Feststellungsentscheid.
 
-<sup>2</sup> Der Inhaber überwacht die Deponie nach ihrem Abschluss und prüft ihren Einfluss auf die Umwelt, insbesondere auf die Luft und das Wasser[^36].
+<sup>2</sup> Der Inhaber überwacht die Deponie nach ihrem Abschluss und prüft ihren Einfluss auf die Umwelt, insbesondere auf die Luft und das Wasser[^37].
 
 <sup>3</sup> Er führt die ordentliche Nachsorge während 15 Jahren durch.
 
@@ -343,7 +343,7 @@ beschliesst:
 
 <sup>2</sup> Der Inhaber wickelt die Störfallnachsorge entsprechend der kantonalen Sicherung der Nachsorge ab. Im Übrigen sind § 27 ff. sinngemäss anwendbar.
 
-# 9. Bodenschutz[^37]
+# 9. Bodenschutz[^38]
 
 ###### § 33 Bodenbelastung; Beobachtung und Massnahmen
 
@@ -351,7 +351,7 @@ beschliesst:
 
 - a) der Schadstoffgehalt deutlich ansteigt,
 - b) der Schadstoffgehalt über den Richtwerten liegt oder
-- c) die Fruchtbarkeit des Bodens aus anderen Gründen langfristig nicht mehr gewährleistet ist[^38],
+- c) die Fruchtbarkeit des Bodens aus anderen Gründen langfristig nicht mehr gewährleistet ist[^39],
 
 sind im Landwirtschaftsgebiet im Einvernehmen mit der Volkswirtschaftsdirektion, bei Waldgebieten mit der Direktion des Innern die erforderlichen Massnahmen zu treffen.
 
@@ -367,23 +367,23 @@ sind im Landwirtschaftsgebiet im Einvernehmen mit der Volkswirtschaftsdirektion,
 
 ###### § 35 Rechtsöffnungstitel
 
-<sup>1</sup> Öffentlich-rechtliche Verträge sowie rechtskräftige Entscheide der Verwaltungsbehörden über Abgaben, Gebühren, Auslagen, Kosten, Sicherheitsleistungen und dergleichen sind Rechtsöffnungstitel im Sinne von Art. 80 Abs. 2 Bundesgesetz über Schuldbetreibung und Konkurs[^39].
+<sup>1</sup> Öffentlich-rechtliche Verträge sowie rechtskräftige Entscheide der Verwaltungsbehörden über Abgaben, Gebühren, Auslagen, Kosten, Sicherheitsleistungen und dergleichen sind Rechtsöffnungstitel im Sinne von Art. 80 Abs. 2 Bundesgesetz über Schuldbetreibung und Konkurs[^40].
 
 ###### § 36 Gesetzliche Grundpfandrechte
 
-<sup>1</sup> Der verfügenden Behörde steht für sämtliche Forderungen auf Grund der Bestimmungen dieses Gesetzes und seiner Ausführungserlasse ein Anspruch auf Errichtung eines gesetzlichen Grundpfandrechts gemäss § 137 Abs. 1 des Einführungsgesetzes des Schweizerischen Zivilgesetzbuches[^40] zu. \*
+<sup>1</sup> Der verfügenden Behörde steht für sämtliche Forderungen auf Grund der Bestimmungen dieses Gesetzes und seiner Ausführungserlasse ein Anspruch auf Errichtung eines gesetzlichen Grundpfandrechts gemäss § 137 Abs. 1 des Einführungsgesetzes des Schweizerischen Zivilgesetzbuches[^41] zu. \*
 
 ###### § 37 \* …
 
 ###### § 38 Strafbestimmung
 
-<sup>1</sup> Wer den Vorschriften dieses Gesetzes und seiner Ausführungserlasse oder der darauf gestützten Beschlüsse und Verfügungen zuwiderhandelt, wird gemäss Übertretungsstrafgesetz[^41] bestraft. Vorbehalten bleiben die Strafbestimmungen des Umweltschutzgesetzes[^42]. \*
+<sup>1</sup> Wer den Vorschriften dieses Gesetzes und seiner Ausführungserlasse oder der darauf gestützten Beschlüsse und Verfügungen zuwiderhandelt, wird gemäss Übertretungsstrafgesetz[^42] bestraft. Vorbehalten bleiben die Strafbestimmungen des Umweltschutzgesetzes[^43]. \*
 
 # 11. Übergangs- und Schlussbestimmungen
 
 ###### § 39 Nachrüstung von Geräten, Maschinen und Fahrzeugen im stationären Einsatz im Massnahmenplangebiet \*
 
-<sup>1</sup> Geräte, Maschinen und Fahrzeuge im stationären Einsatz mit einem selbstzündenden Verbrennungsmotor mit mehr als 37 kW Leistung müssen im Massnahmenplangebiet mit einem Partikelfilter-[^43] oder einem gleichwertigen System nachgerüstet werden \*
+<sup>1</sup> Geräte, Maschinen und Fahrzeuge im stationären Einsatz mit einem selbstzündenden Verbrennungsmotor mit mehr als 37 kW Leistung müssen im Massnahmenplangebiet mit einem Partikelfilter-[^44] oder einem gleichwertigen System nachgerüstet werden \*
 
 - a) \* innert fünf Jahren nach In-Kraft-Treten der Gesetzesrevision, soweit solche Systeme bei In-Kraft-Treten der Gesetzesrevision verfügbar sind
 - b) \* innert fünf Jahren ab Verfügbarkeit solcher Systeme.
@@ -392,21 +392,21 @@ sind im Landwirtschaftsgebiet im Einvernehmen mit der Volkswirtschaftsdirektion,
 
 ###### § 40 Änderung und Aufhebung bisherigen Rechts
 
-<sup>1</sup> [^44]
+<sup>1</sup> [^45]
 
-<sup>2</sup> Der Kantonsratsbeschluss betreffend Abfälle vom 25. März 1993[^45] wird aufgehoben.
+<sup>2</sup> Der Kantonsratsbeschluss betreffend Abfälle vom 25. März 1993[^46] wird aufgehoben.
 
-<sup>3</sup> Der Kantonsratsbeschluss betreffend Einrichtung einer Kehrichtumladestation in Sihlbrugg vom 26. Juli 1980[^46] wird aufgehoben.
+<sup>3</sup> Der Kantonsratsbeschluss betreffend Einrichtung einer Kehrichtumladestation in Sihlbrugg vom 26. Juli 1980[^47] wird aufgehoben.
 
 ###### § 41 Gebühren
 
-<sup>1</sup> Bei ausserordentlich grossem Aufwand kann die zuständige Behörde entsprechend ihrem Verwaltungsaufwand von den Höchstsätzen des Verwaltungsgebührentarifs[^47] abweichen.
+<sup>1</sup> Bei ausserordentlich grossem Aufwand kann die zuständige Behörde entsprechend ihrem Verwaltungsaufwand von den Höchstsätzen des Verwaltungsgebührentarifs[^48] abweichen.
 
 ###### § 42 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung[^48].
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung[^49].
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^49]
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^50]
 
 GS 26, 45
 
@@ -445,12 +445,15 @@ GS 26, 45
 | 27.10.2011 | 01.01.2012 | § 36 Abs. 1 | geändert | GS 31, 377 |
 | 27.10.2011 | 01.01.2012 | § 37 | aufgehoben | GS 31, 377 |
 | 23.05.2013 | 01.10.2013 | § 38 Abs. 1 | geändert | GS 2013/052 |
+| 28.11.2017 | 01.01.2018 | Ingress | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 17 Abs. 2 | geändert | GS 2017/075 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.01.1998 | 01.07.1998 | Erstfassung | GS 26, 45 |
+| Ingress | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 2 Abs. 2 | 05.05.2011 | 01.01.2012 | geändert | GS 31, 181 |
 | § 2a | 05.07.2007 | 01.01.2008 | eingefügt | GS 29, 334 |
 | § 5 Abs. 2 | 05.05.2011 | 01.01.2012 | geändert | GS 31, 181 |
@@ -467,6 +470,7 @@ GS 26, 45
 | § 15a | 05.05.2011 | 01.01.2012 | eingefügt | GS 31, 181 |
 | § 16 Abs. 2 | 30.06.2011 | 01.01.2012 | aufgehoben | GS 31, 221 |
 | § 16a | 05.05.2011 | 01.01.2012 | eingefügt | GS 31, 181 |
+| § 17 Abs. 2 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 18 Abs. 2, b) | 05.05.2011 | 01.01.2012 | geändert | GS 31, 181 |
 | § 18 Abs. 3 | 05.05.2011 | 01.01.2012 | geändert | GS 31, 181 |
 | § 19 Abs. 2 | 05.05.2011 | 01.01.2012 | geändert | GS 31, 181 |
@@ -511,23 +515,24 @@ GS 26, 45
 [^27]: Art. 13 LSV
 [^28]: SR 814.600; TVA
 [^29]: Art. 7 Abs. 6<sup>bis</sup> USG
-[^30]: Art. 7 Abs. 6<sup>bis</sup> USG (SR 814.01)
-[^31]: Art. 32 Abs. 2 USG (SR 814.01)
+[^30]: Delegation an die Baudirektion für die Festlegung der Einzugsgebiete von Abfallanlagen auch für andere Abfälle (§ 7 Abs. 1 Ziff. 9 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^31]: Art. 7 Abs. 6<sup>bis</sup> USG (SR 814.01)
 [^32]: Art. 32 Abs. 2 USG (SR 814.01)
-[^33]: Art. 28 Abs. 2 TVA
-[^34]: Art. 32b Abs. 1 USG
-[^35]: § 28 Abs. 3 EG USG
-[^36]: Art. 28 Abs. 2 TVA
-[^37]: SR 814.12; VBBo
+[^33]: Art. 32 Abs. 2 USG (SR 814.01)
+[^34]: Art. 28 Abs. 2 TVA
+[^35]: Art. 32b Abs. 1 USG
+[^36]: § 28 Abs. 3 EG USG
+[^37]: Art. 28 Abs. 2 TVA
 [^38]: SR 814.12; VBBo
-[^39]: SR 281.1; SchKG
-[^40]: BGS 211.1; EG ZGB
-[^41]: BGS 312.1
-[^42]: Art. 60 ff. USG
-[^43]: Konformitätsnachweise nach Anhang 4 Ziff. 32 LRV
-[^44]: Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht dargestellt.
-[^45]: GS 24, 285
-[^46]: GS 21, 475
-[^47]: Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen vom 11. März 1974 (BGS 641.1; Verwaltungsgebührentarif)
-[^48]: BGS 111.1
-[^49]: Inkrafttreten am 1. Juli 1998 (GS 26, 61).
+[^39]: SR 814.12; VBBo
+[^40]: SR 281.1; SchKG
+[^41]: BGS 211.1; EG ZGB
+[^42]: BGS 312.1
+[^43]: Art. 60 ff. USG
+[^44]: Konformitätsnachweise nach Anhang 4 Ziff. 32 LRV
+[^45]: Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht dargestellt.
+[^46]: GS 24, 285
+[^47]: GS 21, 475
+[^48]: Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen vom 11. März 1974 (BGS 641.1; Verwaltungsgebührentarif)
+[^49]: BGS 111.1
+[^50]: Inkrafttreten am 1. Juli 1998 (GS 26, 61).
