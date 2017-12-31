@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.111"
 title: "Vollziehungsverordnung zum Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/82640/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/82646/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16755"
 format: "pdf"
 ---
@@ -14,12 +14,11 @@ Vollziehungsverordnung zum Gesetz über die Sozialhilfe (Sozialhilfeverordnung) 
 (Vom 30. Oktober 1984)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 9 Abs. 2 des Gesetzes über die Sozialhilfe vom 18. Mai 1983, 2
+gestützt auf § 9 Abs. 2 des Gesetzes über die Sozialhilfe vom 18. Mai 1983,2
 
 beschliesst:
 
 I. Organisation
-
 §13
 
 Gemeinden
@@ -63,7 +62,7 @@ a) die Fachstelle Schuldenfragen;
 b) die Paar- und Familienberatung.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.2.2018
 
 1
 
@@ -77,7 +76,7 @@ Anwendbares Recht
 
 Soweit das Gesetz oder diese Verordnung nichts anderes vorschreiben, sind die
 Bestimmungen des Bundesgesetzes vom 24. Juni 1977 über die Zuständigkeit
-für die Unterstützung Bedürftiger (ZUG) 7 sinngemäss auch im innerkantonalen
+für die Unterstützung Bedürftiger (ZUG)7 sinngemäss auch im innerkantonalen
 Verhältnis anwendbar.
 2
 Die Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe der
@@ -93,6 +92,10 @@ Art und Mass
 Art und Mass der wirtschaftlichen Hilfe richten sich nach den Vorschriften des
 Gesetzes und dieser Verordnung sowie nach den örtlichen Verhältnissen des
 Unterstützungswohnsitzes, wobei die zuständige Fürsorgebehörde nach pflichtgemässem Ermessen entscheidet.
+2
+Die Leistungskürzungen als Sanktion nach SKOS-Richtlinien können um zusätzliche zehn Prozent erhöht werden.
+1
+
 §6
 
 Eigene Mittel
@@ -166,7 +169,6 @@ verpflichtet.
 
 Ermittlung des Sachverhalts
 
-1
 Die Fürsorgebehörde kann die Ermittlung des Sachverhalts mit Leistungsauftrag an Spezialisten übertragen, wenn:
 a) der begründete Verdacht besteht, dass eine Person unrechtmässig Leistungen bezieht, bezogen hat oder zu erhalten versucht;
 b) die Fürsorgebehörde und der Sozialdienst die eigenen Mittel zur Ermittlung
@@ -174,8 +176,9 @@ des Sachverhalts ausgeschöpft haben.
 2
 Der Leistungsauftrag legt unter Berücksichtigung der Bestimmungen des Gesetzes, dieser Verordnung und des Gesetzes über die Öffentlichkeit der Verwaltung und den Datenschutz vom 23. Mai 2007 14 die Rechte und Pflichten des
 beauftragten Spezialisten fest.
+1
 
-SRSZ 1.2.2014
+SRSZ 1.2.2018
 
 3
 
@@ -187,7 +190,7 @@ SRSZ 1.2.2014
 Zuständigkeit
 
 Zuständige kantonale Stelle im Sinne von Art. 29 des Bundesgesetzes über die
-Zuständigkeit für die Unterstützung Bedürftiger 16 ist das Amt für Gesundheit
+Zuständigkeit für die Unterstützung Bedürftiger16 ist das Amt für Gesundheit
 und Soziales.
 2
 Einsprachen im Sinne von Art. 33 des Bundesgesetzes erhebt das Amt für
@@ -231,11 +234,11 @@ erhältlich, so ist die nötige wirtschaftliche Hilfe zu gewähren.
 Rückerstattung:
 a) Finanziell besonders günstige Verhältnisse
 
+1
 Finanziell besonders günstige Verhältnisse im Sinne von § 25 Abs. 1 des Gesetzes liegen vor, wenn die Hilfe suchende Person zu einem Vermögen gekommen ist, das ihr die Rückerstattung der empfangenen Hilfe ohne Einschränkung
 einer angemessenen Lebenshaltung erlaubt.
 2
 Hilfe suchende Personen, die durch eigenen Arbeitserwerb in finanziell günstige Verhältnisse gelangen, sind in der Regel nicht rückerstattungspflichtig.
-1
 
 4
 
@@ -245,7 +248,7 @@ Hilfe suchende Personen, die durch eigenen Arbeitserwerb in finanziell günstige
 b) Nicht realisierbare Vermögenswerte
 
 1
-Hat eine Hilfe suchende Person Grundeigentum oder andere erhebliche Vermögens-werte, deren Realisierung nicht möglich oder zumutbar ist, kann von ihm
+Hat eine Hilfe suchende Person Grundeigentum oder andere erhebliche Vermögenswerte, deren Realisierung nicht möglich oder zumutbar ist, kann von ihm
 eine Rückerstattungsverpflichtung verlangt werden. Darin hat sich die Hilfe
 suchende Person zu verpflichten, die bezogenen Leistungen ganz oder teilweise
 zurückzuerstatten, sobald diese Vermögenswerte realisierbar werden.
@@ -293,7 +296,7 @@ die Gemeinden betriebene Notschlafstellen.
 Die Einzelheiten sind vertraglich zu regeln.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.2.2018
 
 5
 
@@ -347,8 +350,9 @@ V. Übergangs- und Schlussbestimmungen
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 1985 in Kraft. 30
+Diese Verordnung tritt am 1. Januar 1985 in Kraft.30
 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+
 1
 2
 
@@ -357,12 +361,14 @@ Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 380.111
 1
 
-GS 17-511 mit Änderungen vom 20. Oktober 1992 (GS 18-267), vom 6. Mai 1997 (GS 19191), vom 30. März 1999 (GS 19-393), vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21-111d), vom 23. Juni 2009 (BetreuVO, GS 22-67b) und vom 26. November 2013 (GS
-23-85).
+GS 17-511 mit Änderungen vom 20. Oktober 1992 (GS 18-267), vom 6. Mai 1997 (GS 19191), vom 30. März 1999 (GS 19-393), vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21-111d), vom 23. Juni 2009 (BetreuVO, GS 22-67b), vom 26. November 2013 (GS
+23-85) und vom 12. Dezember 2017 (GS 25-13).
 2
 SRSZ 380.100.
 3
+
 Abs. 1 bis 3 in der Fassung vom und Abs. 4 aufgehoben am 23. Juni 2009.
+
 4
 
 Abs. 1 in der Fassung vom 23. Juni 2009; Abs. 2 in der Fassung vom 26 November 2013.
@@ -374,68 +380,104 @@ Abs. 1 in der Fassung vom und Abs. 3 neu eingefügt am 26. November 2013.
 6
 
 Abs. 1 in der Fassung vom und Abs. 2, 3 neu eingefügt am 26. November 2013.
-SR 851.1.
-8
-Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 26. November 2013.
+
 7
+
+SR 851.1.
+
+8
+
+Abs. 1 in der Fassung vom 26. November 2013; Abs. 2 neu eingefügt am 12. Dezember 2017.
 
 9
 
 Abs. 1 in der Fassung vom 26. November 2013.
-Abs. 1 in der Fassung vom 26. November 2013.
 
 10
+
+Abs. 1 in der Fassung vom 26. November 2013.
+
 11
 
 Abs. 1 in der Fassung vom und Abs. 2, 3 neu eingefügt am 26. November 2013.
-Neu eingefügt am 26. November 2013.
-13
-Neu eingefügt am 26. November 2013.
+
 12
 
+Neu eingefügt am 26. November 2013.
+Neu eingefügt am 26. November 2013.
+
+13
 14
-15
 
 SRSZ 140.410.
+
+15
+
 Abs. 1 und 2 in der Fassung vom 23. Juni 2009.
 
 16
 
 SR 851.1.
-Abs. 2 in der Fassung vom 23. Juni 2009.
-18
-Abs. 2 in der Fassung vom 26. November 2013.
+
 17
+
+Abs. 2 in der Fassung vom 23. Juni 2009.
+
+18
+
+Abs. 2 in der Fassung vom 26. November 2013.
 
 19
 
 Fassung vom 26. November 2013.
-Abs. 1 in der Fassung vom 26. November 2013.
-21
-Fassung vom 26. November 2013.
-22
-Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 26. November 2013.
-23
-Neu eingefügt am 20. Oktober 1992.
-24
-Fassung vom 26. November 2013.
-25
-Abs. 1 in der Fassung vom 26. November 2013.
-26
-Fassung vom 26. November 2013.
-27
-Abs. 2 und 3 in der Fassung vom 26. November 2013.
-28
-Aufgehoben am 23. Juni 2009.
-29
-Aufgehoben am 23. Juni 2009.
-30
-Änderungen vom 6. Mai 1997 am 1. Juni 1997 (Abl 1997 758), vom 30. März 1999 am 1.
-Januar 1999, vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2007 51), vom 23. Juni 2009
-am 1. Juli 2009 (Abl 2009 1463) und vom 26. November 2013 am 1. Januar 2014 (Abl 2013
-2788) in Kraft getreten.
+
 20
 
-SRSZ 1.2.2014
+Abs. 1 in der Fassung vom 26. November 2013.
+
+21
+
+Fassung vom 26. November 2013.
+
+22
+
+Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 26. November 2013.
+
+23
+
+Neu eingefügt am 20. Oktober 1992.
+
+24
+
+Fassung vom 26. November 2013.
+
+25
+
+Abs. 1 in der Fassung vom 26. November 2013.
+
+26
+
+Fassung vom 26. November 2013.
+
+27
+
+Abs. 2 und 3 in der Fassung vom 26. November 2013.
+
+28
+
+Aufgehoben am 23. Juni 2009.
+
+29
+
+Aufgehoben am 23. Juni 2009.
+
+30
+
+Änderungen vom 6. Mai 1997 am 1. Juni 1997 (Abl 1997 758), vom 30. März 1999 am 1.
+Januar 1999, vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2007 51), vom 23. Juni 2009
+am 1. Juli 2009 (Abl 2009 1463), vom 26. November 2013 am 1. Januar 2014 (Abl 2013
+2788) und vom 12. Dezember 2017 am 1. Januar 2018 (Abl 2017 2854) in Kraft getreten.
+
+SRSZ 1.2.2018
 
 7
