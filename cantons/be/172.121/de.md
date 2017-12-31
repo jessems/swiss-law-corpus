@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/122475/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/122479/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Beschluss des Regierungsrates betreffend die amtliche Schreibweise der
 Gemeindenamen
-vom 07.02.1956 (Stand 01.01.2017)
+vom 07.02.1956 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf den Bundesratsbeschluss vom 5. Februar 1954 über die Orts-,
@@ -106,10 +106,10 @@ l
 Amtsbezirk Interlaken: Beatenberg, Bönigen [Bönigen bei Interlaken], Brienz (BE), Brienzwiler, Därligen, Grindelwald, Gsteigwiler, Gündlischwand,
 Habkern, Hofstetten bei Brienz, Interlaken, Iseltwald, Lauterbrunnen, Leissigen, Lütschental, Matten bei Interlaken, Niederried bei Interlaken, Oberried am Brienzersee, Ringgenberg (BE), Saxeten, Schwanden bei Brienz,
 Unterseen, Wilderswil.
-m * Amtsbezirk Konolfingen: Allmendingen , Arni (BE) [Arni bei Biglen], Biglen,
+m * Amtsbezirk Konolfingen: Allmendingen, Arni (BE) [Arni bei Biglen], Biglen,
 Bowil, Brenzikofen, Freimettigen, Grosshöchstetten, Häutligen, Herbligen,
 Kiesen, Konolfingen, Landiswil, Linden [Linden bei Oberdiessbach], Mirchel, Münsingen, Niederhünigen, Oberdiessbach, Oberthal, Oberhünigen,
-Oppligen, Rubigen, Schlosswil, Walkringen, Wichtrach, Worb, Zäziwil.
+Oppligen, Rubigen, Walkringen, Wichtrach, Worb, Zäziwil.
 n*
 o
 Amtsbezirk Laupen: Clavaleyres, Ferenbalm, Frauenkappelen, Golaten,
@@ -133,10 +133,9 @@ v
 Amtsbezirk Saanen: Gsteig [Gsteig bei Gstaad], Lauenen [Lauenen bei
 Gstaad], Saanen.
 w * Amtsbezirk Schwarzenburg: Guggisberg, Rüschegg, Schwarzenburg.
-x * Amtsbezirk Seftigen: Belp, Burgistein, Gelterfingen, Gerzensee, Gurzelen,
-Jaberg, Kaufdorf, Kehrsatz, Kirchdorf (BE), Kirchenthurnen, Lohnstorf,
-Mühledorf (BE) [Mühledorf bei Kirchdorf], Mühlethurnen, Niedermuhlern,
-Noflen [Noflen (BE)], Riggisberg, Rüeggisberg, Rümligen, Seftigen, Toffen, Uttigen, Wald (BE), Wattenwil.
+x * Amtsbezirk Seftigen: Belp, Burgistein, Gerzensee, Gurzelen, Jaberg,
+Kaufdorf, Kehrsatz, Kirchdorf (BE), Kirchenthurnen, Lohnstorf, Mühlethurnen, Niedermuhlern, Riggisberg, Rüeggisberg, Rümligen, Seftigen, Toffen,
+Uttigen, Wald (BE), Wattenwil.
 
 172.121
 
@@ -398,19 +397,27 @@ Beschluss
 28.10.2015
 28.10.2015
 16.11.2016
+22.11.2017
+22.11.2017
 
 6
 Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2017
+01.01.2018
+01.01.2018
 
 Element
 Art. 5 Abs. 1, i
 Art. 5 Abs. 1, ab
 Art. 5 Abs. 1, m
+Art. 5 Abs. 1, m
+Art. 5 Abs. 1, x
 
 Änderung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -419,6 +426,8 @@ BAG-Fundstelle
 15-89
 15-89
 16-082
+17-063
+17-063
 
 7
 
@@ -452,6 +461,7 @@ Art. 5 Abs. 1, m
 Art. 5 Abs. 1, m
 Art. 5 Abs. 1, m
 Art. 5 Abs. 1, m
+Art. 5 Abs. 1, m
 Art. 5 Abs. 1, n
 Art. 5 Abs. 1, p
 Art. 5 Abs. 1, p
@@ -464,10 +474,9 @@ Art. 5 Abs. 1, x
 Art. 5 Abs. 1, x
 Art. 5 Abs. 1, x
 Art. 5 Abs. 1, x
+Art. 5 Abs. 1, x
 Art. 5 Abs. 1, z
 Art. 5 Abs. 1, z
-Art. 5 Abs. 1, z
-Art. 5 Abs. 1, ab
 
 Beschluss
 07.02.1956
@@ -496,6 +505,7 @@ Beschluss
 07.11.2012
 06.11.2013
 16.11.2016
+22.11.2017
 14.01.2004
 19.02.1997
 12.11.2014
@@ -508,10 +518,9 @@ Beschluss
 15.10.2008
 14.12.2011
 06.11.2013
+22.11.2017
 01.11.2006
 01.12.2010
-06.11.2013
-24.10.2007
 
 Inkrafttreten
 07.02.1956
@@ -540,6 +549,7 @@ Inkrafttreten
 01.01.2013
 01.01.2014
 01.01.2017
+01.01.2018
 01.01.2004
 01.07.1996
 01.01.2015
@@ -552,10 +562,9 @@ Inkrafttreten
 01.01.2009
 01.01.2012
 01.01.2014
+01.01.2018
 01.01.2007
 01.01.2011
-01.01.2014
-01.01.2008
 
 Änderung
 Erstfassung
@@ -628,6 +637,7 @@ GS 1993
 12-104
 13-98
 16-082
+17-063
 04-7
 97–27
 14-111
@@ -640,24 +650,29 @@ GS 1993
 08-116
 12–8
 13-98
+17-063
 06-126
 10-106
-13-98
-07-132
 
 172.121
 Element
+Art. 5 Abs. 1, z
+Art. 5 Abs. 1, ab
 Art. 5 Abs. 1, ab
 Art. 5 Abs. 1, ab
 Art. 5 Abs. 1, ab
 
 8
 Beschluss
+06.11.2013
+24.10.2007
 15.10.2008
 01.12.2010
 28.10.2015
 
 Inkrafttreten
+01.01.2014
+01.01.2008
 01.01.2009
 01.01.2011
 01.01.2016
@@ -666,8 +681,12 @@ Inkrafttreten
 geändert
 geändert
 geändert
+geändert
+geändert
 
 BAG-Fundstelle
+13-98
+07-132
 08-116
 10-106
 15-89
