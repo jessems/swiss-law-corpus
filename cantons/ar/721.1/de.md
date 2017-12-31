@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "721.1"
 title: "Gesetz über die Raumplanung und das Baurecht"
 lang: "de"
-version: "2017-01-13"
-source: "https://ar.clex.ch/api/de/texts_of_law/721.1/versions/1179/show_as_json"
+version: "2018-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/721.1/versions/1201/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2122"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Raumplanung und das Baurecht
 
 (Baugesetz)
 
-vom 12.05.2003 (Stand 13.01.2017)
+vom 12.05.2003 (Stand 01.01.2018)
 
 Die Stimmberechtigten des Kantons Appenzell A.Rh.,
 
@@ -1227,7 +1227,7 @@ Ausserhalb des Anwendungsbereichs der Direktzahlungsverordnung werden Grundbeitr
 
 <sup>3</sup> Wurden mehrere Verfügungen missachtet, erfolgt die Koordination durch das gemäss Art. 100 zuständige Koordinationsorgan.
 
-<sup>4</sup> Wird eine Wiederherstellungsanordnung nicht befolgt, kann die nach Abs. 1 zuständige Behörde auf Kosten der oder des Fehlbaren die Ersatzvornahme verfügen. Für die entstehenden Kosten besteht ein gesetzliches, allen eingetragenen Belastungen vorgehendes Grundpfandrecht ohne Eintragung im Grundbuch.
+<sup>4</sup> Wird eine Wiederherstellungsanordnung nicht befolgt, kann die nach Abs. 1 zuständige Behörde auf Kosten der oder des Fehlbaren die Ersatzvornahme verfügen. Für die entstehenden Kosten besteht ein gesetzliches, allen eingetragenen Belastungen vorgehendes Grundpfandrecht ohne Eintragung im Grundbuch. Pfandrechte im Betrag von über 1'000 Franken stehen unter dem Vorbehalt des Schutzes gutgläubiger Dritter gemäss Art. 836 Abs. 2 ZGB. \*
 
 <sup>5</sup> Diese Bestimmung ist sinngemäss auch anwendbar auf Bauruinen, welche die Sicherheit der Bevölkerung gefährden oder das Orts- und Landschaftsbild stören.
 
@@ -1440,6 +1440,7 @@ Lf. Nr. / Abl. 841
 | 31.10.2016 | 13.01.2017 | Art. 91 | aufgehoben | 1323 / 2016, S. 1477 |
 | 31.10.2016 | 13.01.2017 | Art. 91a | eingefügt | 1323 / 2016, S. 1477 |
 | 31.10.2016 | 13.01.2017 | Art. 91b | eingefügt | 1323 / 2016, S. 1477 |
+| 20.03.2017 | 01.01.2018 | Art. 108 Abs. 4 | geändert | 1334 / 2017, S. 325 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1475,6 +1476,7 @@ Lf. Nr. / Abl. 841
 | Art. 91b | 31.10.2016 | 13.01.2017 | eingefügt | 1323 / 2016, S. 1477 |
 | Art. 97 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 97 Abs. 3 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 108 Abs. 4 | 20.03.2017 | 01.01.2018 | geändert | 1334 / 2017, S. 325 |
 | Art. 110 Abs. 1, b) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 110 Abs. 1, c) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 110 Abs. 1, d) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
