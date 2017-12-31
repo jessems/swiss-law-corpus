@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordonnance de l'OFCOM du 26 mai 2016 sur les installations de télécommunication (OOIT)"
 short: "OOIT"
 lang: "fr"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20170601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20170601-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,13 @@ sur les installations de télécommunication
 784.101.21
 
 (OOIT)
-du 26 mai 2016 (Etat le 1er juin 2017)
+du 26 mai 2016 (Etat le 1er janvier 2018)
 
 L’Office fédéral de la communication (OFCOM),
 vu l’art. 31, al. 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
-vu les art. 3, 7, al. 3, 8, al. 2, 17, al. 3, 26, al. 5, 27, al. 1, 33, al. 1 et 3, et 35 de
-l’ordonnance du 25 novembre 2015 sur les installations de télécommunication
-(OIT)2,
+vu les art. 3, 7, al. 3, 8, al. 2, 17, al. 4, 19, al. 6, 26, al. 5, 27, al. 1, 33, al. 1 et 3, et 35
+de l’ordonnance du 25 novembre 2015 sur les installations de télécommunication
+(OIT)2,3
 arrête:
 
 Art. 1
@@ -41,7 +41,7 @@ al. 1, OIT, figurent à l’annexe 2.
 2 Les prescriptions concernant l’emplacement des interfaces prescrites figurent à
 
 l’annexe 1, ch. 4, de l’ordonnance de l’Office fédéral de la communication du
-9 décembre 1997 sur les services de télécommunication et les ressources d’adressage3.
+9 décembre 1997 sur les services de télécommunication et les ressources d’adressage4.
 Art. 3
 
 Obligation des organismes d’évaluation de la conformité
@@ -64,6 +64,9 @@ RS 784.10
 2
 RS 784.101.2
 3
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 21 nov. 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 7137).
+4
 RS 784.101.113
 
 1
@@ -92,7 +95,7 @@ la sécurité publique par des autorités
 de radiocommunication destinées à être exploitées pour assurer la sécurité publique
 par des autorités (art. 27 OIT), le requérant doit disposer d’un chef technique au sens
 de l’art. 39, al. 2, de l’ordonnance du 9 mars 2007 sur la gestion des fréquences et
-les concessions de radiocommunication (OGC)4.
+les concessions de radiocommunication (OGC)5.
 2 L’art. 39, al. 3, OGC s’applique par analogie.
 
 Art. 6
@@ -117,7 +120,7 @@ remise doit se faire contre quittance.
 neuves ou usagées, peuvent être remises uniquement:
 a.
 
-aux titulaires d’une concession de radioamateur au sens de l’art. 30 OGC5
+aux titulaires d’une concession de radioamateur au sens de l’art. 30 OGC6
 contre quittance et présentation de ladite concession;
 
 b.
@@ -131,8 +134,8 @@ ne doit pas être signée lorsque les installations sont envoyées par la poste.
 4 Quiconque remet une installation de radiocommunication, conformément à l’al. 2,
 
 let. a, doit conserver la quittance pendant deux ans.
-4
 5
+6
 
 2
 
@@ -166,14 +169,14 @@ Art. 10
 Abrogation d’un autre acte
 
 L’ordonnance de l’Office fédéral de la communication du 14 juin 2002 sur les
-installations de télécommunication6 est abrogée.
+installations de télécommunication7 est abrogée.
 Art. 11
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 13 juin 2016.
 
-6
+7
 
 [RO 2002 2111, 2005 2219 5139, 2007 1001 7081, 2008 1907 6471, 2009 4229 5839
 6543, 2010 959 3549 5067, 2011 1391 4339 5265, 2012 1921 4337 6565, 2013 2649
@@ -185,7 +188,7 @@ La présente ordonnance entre en vigueur le 13 juin 2016.
 
 Télécommunications
 
-Annexe 1
+Annexe 18
 (art. 1)
 
 Exigences essentielles additionnelles applicables visées à l’art. 7,
@@ -224,7 +227,7 @@ navires non soumis à la
 Convention internationale du
 1er novembre 1974 pour la
 sauvegarde de la vie humaine en
-mer (convention SOLAS)7, en
+mer (convention SOLAS)9, en
 vue de participer au système
 mondial de détresse et de
 sécurité en mer (SMDSM)
@@ -260,19 +263,22 @@ automatique (AIS)
 art. 7, al. 3, let. g,
 OIT
 
-Décision 2003/213/CE de la Commission du 25 mars 2003 relative à
-l’application de l’art. 3, par. 3, point e),
-de la directive 1999/5/CE du Parlement
-européen et du Conseil aux équipements hertziens destinés à équiper des
-navires non-SOLAS et à participer au
-système d’identification automatique
-(Automatic Identification System: AIS)
-Version du JO L81 du 28.3.2003, p. 46
+Décision 2005/53/CE de la Commission du 25 janvier 2005 relative à
+l’application de l’article 3, par. 3, point
+e), de la directive 1999/5/CE du Parlement européen et du Conseil aux
+équipements hertziens destinés à
+participer au système d’identification
+automatique (Automatic Identification
+System: AIS)
+Version du JO L 22 du 26.1.2005, p. 14
 
-7
+8
+9
 
 4
 
+Nouvelle teneur selon le ch. II al. 1 de l’O de l’OFCOM du 21 nov. 2017, en vigueur
+depuis le 1er janv. 2018 (RO 2017 7137).
 RS 0.747.363.33
 
 784.101.21
@@ -306,11 +312,11 @@ p. 28
 
 Télécommunications
 
-Annexe 28
+Annexe 210
 (art. 2, al. 1)
 
 Prescriptions techniques applicables aux interfaces,
-conformément à l’art. 3, al. 1, OIT9
+conformément à l’art. 3, al. 1, OIT11
 Nº
 
 Titre du document
@@ -320,6 +326,7 @@ RIR0101
 RIR0102
 RIR0103
 RIR0104
+RIR0105
 RIR0201
 RIR0203
 RIR0301
@@ -343,14 +350,13 @@ RIR1001
 RIR1002
 RIR1003
 RIR1004
-RIR1005
-RIR1006
 
 Prescription technique d’interface: document de base
 Communication aéronautique
 Navigation aéronautique
 Surveillance aéronautique
 Systèmes de détresse aéronautique
+Télémétrie/télécommandes aéronautiques
 Emetteurs de radiodiffusion terrestre
 Installations auxiliaires à la radiodiffusion (SAP/SAB et ENG/OB)
 Faisceaux hertziens point à multipoint
@@ -374,11 +380,10 @@ Systèmes d’alarme
 Applications ferroviaires
 Recherche, suivi et acquisition de données
 Radiorepérage
-Applications inductives
-Applications sans fil dans le domaine de la santé
 
-8
-9
+10
+
+11
 
 6
 
@@ -389,8 +394,9 @@ Edition
 6
 5
 2
+1
 11
-16
+17
 8
 22
 14
@@ -410,13 +416,12 @@ Edition
 2
 10
 9
-12
-12
-10
 13
+12
 
-Mise à jour selon le ch. I de l’O de l’OFCOM du 15 mai 2017, en vigueur depuis le
-1er juin 2017 (RO 2017 3201).
+Mise à jour selon le ch. I de l’O de l’OFCOM du 15 mai 2017 (RO 2017 3201) et
+le ch. II al. 1 de l’O de l’OFCOM du 21 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7137).
 Les prescriptions applicables aux interfaces peuvent être obtenues auprès de l’Office
 fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne, ou
 consultées sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM > Bases légales
@@ -431,6 +436,8 @@ Nº
 
 Titre du document
 
+RIR1005
+RIR1006
 RIR1007
 RIR1008
 RIR1009
@@ -444,6 +451,8 @@ RIR1101
 RIR1102
 RIR1108
 
+Applications inductives
+Applications sans fil dans le domaine de la santé
 Télécommandes de modèles réduits
 Applications à courte portée non spécifiques
 Microphones sans fil
@@ -459,18 +468,20 @@ Radiolocalisation (civil)
 
 Edition
 
+11
+14
 7
-15
-20
+16
+21
 13
 9
-10
+11
 13
 10
 8
 10
 7
-6
+7
 
 7
 
@@ -495,9 +506,9 @@ depuis le 1er janvier 2008.
 
 (Suppression de la largeur de bande de
 25 kHz dans les fréquences UHF suite
-à la modification de la RIR 050710)
+à la modification de la RIR 050712)
 
-10
+12
 
 8
 
@@ -519,7 +530,7 @@ Demande d’homologation
 1.1
 
 Toute personne qui veut obtenir l’homologation d’une installation de radiocommunication destinée à être exploitée pour assurer la sécurité publique
-par des autorités doit en faire la demande à l’OFCOM au moyen de la formule ad hoc11, accompagnée de la documentation technique prévue à
+par des autorités doit en faire la demande à l’OFCOM au moyen de la formule ad hoc13, accompagnée de la documentation technique prévue à
 l’art. 14 OIT.
 
 1.2
@@ -561,11 +572,11 @@ morale, lorsqu’elle va être dissoute.
 3.2
 
 Il doit également aviser l’OFCOM de toute modification technique qu’il
-envisage d’apporter à l’installation au moyen de la formule ad hoc12.
+envisage d’apporter à l’installation au moyen de la formule ad hoc14.
 L’OFCOM décide ensuite dans les plus brefs délais si la modification envisagée nécessite une nouvelle homologation.
 
-11
-12
+13
+14
 
 Cette formule peut être obtenue à l’Office fédéral de la communication, 44, rue de
 l’Avenir, case postale, 2501 Bienne.
@@ -624,7 +635,7 @@ Annexe 5
 Prescriptions techniques et administratives diverses
 No
 
-Titre du document13
+Titre du document15
 
 PTA 5.1
 (art. 6)
@@ -649,7 +660,7 @@ PTA 5.3
 PTA 5.4
 (art. 4, al. 2)
 
-13
+15
 
 Edition
 
