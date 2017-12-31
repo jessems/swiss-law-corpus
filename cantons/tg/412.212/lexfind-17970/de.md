@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.212"
 title: "Verordnung des Regierungsrates über die berufliche Grundbildung"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.212/versions/1312/show_as_json"
+version: "2018-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.212/versions/1471/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17970"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates über die berufliche Grundbildung
 
 (BbG)
 
-vom 25.11.2014 (Stand 01.08.2016)
+vom 25.11.2014 (Stand 01.01.2018)
 
 # 1. Unterricht an den Berufsfachschulen
 
@@ -94,13 +94,21 @@ vom 25.11.2014 (Stand 01.08.2016)
 
 ###### § 10 Disziplinarmassnahmen
 
-<sup>1</sup> Lehrpersonen können Lernende, welche den Unterricht oder den Schulbetrieb stören, Anordnungen nicht Folge leisten, sich nicht an die Schulordnung halten oder unentschuldigt dem Unterricht fern bleiben, disziplinarisch bestrafen, insbesondere mit mündlichem Verweis, zusätzlichen Aufgaben, Wegweisen aus Lektionen oder aus schulischen Veranstaltungen sowie Geldbussen bis 20 Franken.
+<sup>1</sup> Lehrpersonen können Lernende, welche den Unterricht oder den Schulbetrieb stören, Anordnungen nicht Folge leisten, sich nicht an die Schulordnung halten oder unentschuldigt dem Unterricht fern bleiben, disziplinarisch bestrafen und insbesondere folgende Strafen und Massnahmen anordnen: \*
 
-<sup>2</sup> Der Rektor oder die Rektorin kann folgende Disziplinarmassnahmen verhängen:
+- 1. \* Beschaffung fehlender Unterlagen;
+- 2. \* zusätzliche Aufgaben;
+- 3. \* Wegnahme von den Unterricht störenden Gegenständen für die Dauer des Unterrichts;
+- 4. \* Ausschluss vom laufenden Unterricht;
+- 5. \* Geldbussen bis 50 Franken.
 
-- 1. schriftlicher Verweis unter Mitteilung an die Lehrvertragsparteien;
-- 2. zusätzliche Aufgaben;
-- 3. Ausschluss von Freifächern, Exkursionen oder Schulanlässen;
+<sup>1<sup>bis</sup></sup> Nach Anordnung einer Geldbusse gemäss Absatz 1 Ziffer 5 erlässt der Rektor oder die Rektorin auf Verlangen einen anfechtbaren Entscheid. \*
+
+<sup>2</sup> Der Rektor oder die Rektorin kann folgende Disziplinarmassnahmen unter gleichzeitiger Mitteilung an die Lehrvertragsparteien verhängen: \*
+
+- 1. \* schriftlicher Verweis;
+- 2. \* vorübergehende Wegweisung aus Unterricht, Freifächern, Exkursionen oder Schulanlässen;
+- 3. \* …
 - 4. Geldbussen bis 200 Franken;
 - 5. letzte Warnung (Ultimatum);
 - 6. Antrag beim Amt auf Auflösung des Ausbildungsverhältnisses;
@@ -193,7 +201,9 @@ vom 25.11.2014 (Stand 01.08.2016)
 
 <sup>1</sup> Als Prüfungsexperten oder -expertinnen sind erfahrene, gelernte Berufsleute mit Erfahrung als Berufsbildner oder -bildnerin einzusetzen, die einen Basiskurs für Prüfungsexperten und -expertinnen besucht oder sich zum Besuch eines solchen verpflichtet haben.
 
-<sup>2</sup> In den von den Berufsfachschulen unterrichteten Prüfungsfächern sind in erster Linie Lehrpersonen für die Prüfungsabnahme einzusetzen. Der Einsatz der Lehrpersonen durch den Chefexperten oder die Chefexpertin ist der Schulleitung rechtzeitig bekannt zu geben.
+<sup>2</sup> In den in der Verantwortung der Berufsfachschulen stehenden schulischen Prüfungsfächern des Qualifikationsverfahrens sind in erster Linie Lehrpersonen für die Prüfungsausarbeitung, Prüfungsabnahme, Korrektur und Bewertung einzusetzen. \*
+
+<sup>3</sup> In den übrigen, in der Verantwortung der Chefexperten und Chefexpertinnen des jeweiligen Lehrberufs stehenden Prüfungsfächern des Qualifikationsverfahrens können Lehrpersonen dieser Fächer nach Rücksprache mit dem Rektor oder der Rektorin an den Prüfungen eingesetzt werden, namentlich bei der Erstellung der Prüfungsaufgaben, der Prüfungsabnahme und der Korrektur. \*
 
 ###### § 22 Expertenkurse
 
@@ -319,6 +329,19 @@ vom 25.11.2014 (Stand 01.08.2016)
 |---|---|---|---|---|
 | Erlass | 25.11.2014 | 01.01.2015 | Erstfassung | 48/2014 |
 | § 6 Abs. 3 | 08.08.2016 | 01.08.2016 | geändert | 32/2016 |
+| § 10 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 10 Abs. 1, 1. | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
+| § 10 Abs. 1, 2. | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
+| § 10 Abs. 1, 3. | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
+| § 10 Abs. 1, 4. | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
+| § 10 Abs. 1, 5. | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
+| § 10 Abs. 1<sup>bis</sup> | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
+| § 10 Abs. 2 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 10 Abs. 2, 1. | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 10 Abs. 2, 2. | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 10 Abs. 2, 3. | 05.12.2017 | 01.01.2018 | aufgehoben | 49/2017 |
+| § 21 Abs. 2 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 21 Abs. 3 | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
 
 [^1]: SR 412.101
 [^2]: SR 220
