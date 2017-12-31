@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/709"
 title: "Ordonnance du DEFR du 15 novembre 2016 sur l'utilisation des indications de provenance suisses pour les denrées alimentaires (OIPSD-DEFR)"
 short: "OIPSD-DEFR"
 lang: "fr"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20170701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20170701-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DEFR
 sur l’utilisation des indications de provenance suisses
 pour les denrées alimentaires
 (OIPSD-DEFR)
-du 15 novembre 2016 (Etat le 1er juillet 2017)
+du 15 novembre 2016 (Etat le 1er janvier 2018)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR),
 vu les art. 8 et 9, al. 1, de l’ordonnance du 2 septembre 2015 sur l’utilisation des
@@ -132,8 +132,8 @@ Pour utilisation dans des bonbons
 
 31.12.2018
 
-Teneur en protéines d’au moins 55 % pour utilisation dans
 Concentré de
+Teneur en protéines d’au moins 55 % pour utilisation dans
 protéines de pois des denrées alimentaires pour régime végétarien.
 
 31.12.2018
@@ -155,8 +155,8 @@ au sens du chap. 4 de l’ordonnance du DFI du 16 décembre
 pour pâtissiers-boulangers, les gels de glaçage et les sauces à
 dessert.
 
-Mise à jour selon le ch. I 1 de l’O du DEFR du 7 juin 2017, en vigueur depuis le
-1er juil. 2017 (RO 2017 3403).
+Mise à jour selon le ch. I 1 de l’O du DEFR du 7 juin 2017 (RO 2017 3403) et le ch. I de
+l’O du DEFR du 13 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6557).
 RS 817.022.17
 
 Utilisation des indications de provenance suisses pour les denrées alimentaires.
@@ -230,9 +230,12 @@ certaine sapidité
 
 Fructose
 
-Teneur en fructose: min. 99,5 %, teneur en eau: max. 0,2 %, 31.12.2018
-cendres: max. 0,1 %. Pour utilisation dans des gels de glaçage
-(articles de confiserie)
+Teneur en fructose: min. 99,5 %, teneur en eau: max. 0,2 %,
+cendres: max. 0,1 %. Pour utilisation dans les gels de
+glaçage (article de confiserie) et dans la marmelade pour
+pâtissiers-boulangers.
+
+31.12.2018
 
 Gaufres indus- Gaufres confectionnées industriellement pour les cornets de
 trielles pour les glace
@@ -247,24 +250,16 @@ Gélatine alimentaire issue de matières premières bovines ou 31.12.2018
 la fabrication de porcines selon les art. 11 et 12 de l’ordonnance du DFI du 16
 denrées alimen- décembre 2016 sur les denrées alimentaires d’origine animale
 taires contenant (ODAIAn)4. Pour utilisation dans les oursons de gomme et
-autres produits présentant une part de gélatine de 5 à 10 %
 de la gélatine
+autres produits présentant une part de gélatine de 5 à 10 %
 Germes de blé
+
+4
 
 Germes de blé destinés à la transformation en denrées alimen- 31.12.2018
 taires, fabriqués par extrusion Teneur en eau: max. 5 %, pas
 de traitements ionisants, exempts d’OGM. Pour utilisation
 dans les mélanges de céréales
-
-Gluten de blé
-
-Protéines (N x 6,25) au min. 82 % dans l’extrait sec. Pour
-utilisation dans la farine et dans les produits alimentaires
-végétariens
-
-4
-
-31.12.2018
 
 RS 817.022.108
 
@@ -278,6 +273,17 @@ Produits naturels
 
 Spécification
 
+Limitation
+de la dérogation
+
+Gluten de blé
+
+Protéines (N x 6,25) au min. 82 % dans l’extrait sec. Pour
+utilisation dans la farine et dans les produits alimentaires
+végétariens
+
+31.12.2018
+
 Granulés de
 germes de blé
 
@@ -290,9 +296,6 @@ de traitements ionisants, exempts d’OGM.
 Pour utilisation dans les mélanges de céréales
 
 Haricots blancs Pour utilisation dans des articles de boulangerie-biscuiterie
-
-Limitation
-de la dérogation
 
 31.12.2018
 
@@ -365,8 +368,31 @@ Teneur en eau: < 5,0 %, acide titrable (acide citrique monohydraté): 0,7–28,0
 boissons instantanées, de sucres de raisin, de comprimés de
 sorbitol, de comprimés de xylitol et autres confiseries
 
-Poudre pour glace constituée de sucre, de sirop de glucose, de 31.12.2018
+Poudre de
+protéine de lait
+comme stabilisant des protéines de lait
+
+Teneur en protéines: 48 à 52 %; teneur en lactose: 30 à 38 %; 31.12.2018
+teneur en matières grasses: 13 %, pour utilisation dans
+les yoghourts à faible teneur en matières grasses et autres
+produits laitiers fermentés
+
+4
+
+Utilisation des indications de provenance suisses pour les denrées alimentaires.
+O du DEFR
+
+Produits naturels
+
+Spécification
+
+232.112.11
+
+Limitation
+de la dérogation
+
 Poudre
+Poudre pour glace constituée de sucre, de sirop de glucose, de 31.12.2018
 pour glace
 graisse végétale, d’extrait de malt, de crème en poudre, de lait
 Graisse végétale maigre en poudre et d’émulsifiants. Pour une utilisation dans
@@ -375,25 +401,11 @@ Poudre
 pour glace
 Beurre
 
-4
-
 Poudre pour glace constituée de sucre, de sirop de glucose,
 de beurre, de miel, de lait entier en poudre et d’émulsifiants.
 Pour utilisation dans la biscuiterie
 
 31.12.2018
-
-Utilisation des indications de provenance suisses pour les denrées alimentaires.
-O du DEFR
-
-232.112.11
-
-Produits naturels
-
-Spécification
-
-Limitation
-de la dérogation
 
 Poudre d’œuf
 
@@ -452,8 +464,8 @@ en protéines de
 50 %, teneur en
 lactose 35 %
 
-31.12.2018
 Protéines du petit-lait en poudre
+31.12.2018
 Extrait sec au max. 85 %,
 protéines 50 %.
 Lactose 35 %. Pour utilisation dans la masse de remplissage
@@ -479,19 +491,7 @@ goût typique de sucre caramélisé. Extrait sec 99 %, valeur pH:
 3,0–4,5. Pour utilisation dans la masse claire de chocolat au
 lait.
 
-Sucre cristallisé Sucre cristallisé bio issu de betteraves sucrières. Pour utilisabio issu de
-tion dans des produits bio
-betteraves
-sucrières
-
 31.12.2018
-
-31.12.2018
-
-Vin industriel rouge ou blanc pour la fabrication de vinaigre 31.12.2018
-Vin industriel
-pour la fabrica- utilisé pour la production de légumes au vinaigre en conserve
-tion de vinaigre
 
 5
 
@@ -503,11 +503,22 @@ Propriété industrielle
 
 Spécification
 
+Sucre cristallisé Sucre cristallisé bio issu de betteraves sucrières. Pour utilisabio issu de
+tion dans des produits bio
+betteraves
+sucrières
+
 Limitation
 de la dérogation
 
-Vin industriel d’égale qualité pour utilisation dans les fondues 31.12.2018
+31.12.2018
+
 Vin industriel
+Vin industriel rouge ou blanc pour la fabrication de vinaigre 31.12.2018
+pour la fabrica- utilisé pour la production de légumes au vinaigre en conserve
+tion de vinaigre
+Vin industriel
+Vin industriel d’égale qualité pour utilisation dans les fondues 31.12.2018
 pour la fabrica- prêtes à l’emploi au sens des art. 56, 58, 59 et 60 ODAIAn.
 tion de fondue
 prête à l’emploi
@@ -552,9 +563,9 @@ Gluten humide, au min. 32 %
 Caséinate de
 potassium
 
-Préparations spéciales,
-Protéines (N x 6,38) min. 88 %.
 31.12.2018
+Protéines (N x 6,38) min. 88 %.
+Préparations spéciales,
 notamment préparations Lactose < 0,3 %.
 pour nourrissons et prépaTeneur en résidus selon les annexes
 rations de suite ainsi
@@ -565,10 +576,8 @@ maximales applicables aux résidus
 cales spéciales au sens
 de pesticides présents dans ou sur les
 des chap. 2 et 3 de
-ou
-l’ordonnance du DFI du produits d’origine végétale
-7
-16 décembre 2016 sur les animale (OPOVA) et l’art. 22
+l’ordonnance du DFI du produits d’origine végétale ou
+16 décembre 2016 sur les animale (OPOVA)7 et l’art. 22
 OBNP; paramètres microbiologiques
 denrées alimentaires
 destinées aux personnes selon l’annexe 1 de l’ordonnance du
@@ -585,8 +594,8 @@ min. 43 % de
 teneur en
 protéines
 
-Préparations pour nourris- Protéines (N x 6,38) min. 43 %
 31.12.2018
+Préparations pour nourris- Protéines (N x 6,38) min. 43 %
 sons et préparations de
 Lactose < 45,5 %
 suite ainsi qu’aliments
@@ -615,8 +624,8 @@ droit étranger.
 7
 8
 
-Protéines (N x 6,38) min. 48 %.
 31.12.2018
+Protéines (N x 6,38) min. 48 %.
 Lactose 35 %.
 Matière grasse < 6 %.
 Teneur en résidus selon les annexes
@@ -700,8 +709,8 @@ protéines de
 petit-lait,
 hypoallergénique
 
-Préparations pour nourris- Protéines min. 82,5 %
 31.12.2018
+Préparations pour nourris- Protéines min. 82,5 %
 sons et préparations de
 Lactose < 2,0 %
 suite à base de
@@ -712,27 +721,31 @@ droit étranger.
 OBNP; paramètres microbiologiques
 selon l’annexe 1 OHyg.
 
+Isolat de protéines de petitlait au min.
+92 % de teneur
+en protéines
+
+Préparations spéciales,
 Protéines (N x 6,38) au min. 92 %
-Isolat de pro- Préparations spéciales,
-téines de petit- notamment préparations dans l’extrait sec.
-lait au min.
+notamment préparations dans l’extrait sec.
 pour nourrissons et
 Lactose < 0,2 %.
-92 % de teneur préparations de suite au
+préparations de suite au
 sens du chap. 3 OBNP, ou
-en protéines
 selon le droit étranger
 
 31.12.2018
 
-Isolat de pro- Aliment spécial au sens
+Isolat de protéines de petitlait au min.
+94 % de teneur
+en protéines
+
+Aliment spécial au sens
 Protéines (N x 6,38) min. 94 %
-téines de petit- de l’art. 42 de
+de l’art. 42 de
 dans l’extrait sec
-lait au min.
 l’ordonnance du DFI du Lactose < 0,1 %
-94 % de teneur 16 décembre 2016 conceren protéines
-nant l’information sur les Matière grasse < 0,3 %
+16 décembre 2016 concernant l’information sur les Matière grasse < 0,3 %
 denrées alimentaires
 (OIDAl)9, et du chap. 3
 OBNP.
@@ -748,9 +761,16 @@ RS 817.022.16
 Utilisation des indications de provenance suisses pour les denrées alimentaires.
 O du DEFR
 
+Exigences techniques:
+
+232.112.11
+
 Produit naturel
 
 Utilisation prévue
+
+Limitation
+de la dérogation
 
 Lactose pour
 aliments spéciaux
@@ -773,23 +793,6 @@ Transformation
 industrielle en denrées
 alimentaires
 
-Petit-lait en
-Préparations pour nourpoudre au min. rissons et préparations de
-10,5 % de
-suite au sens du chap. 2,
-teneur en
-section 1 et 2, OBNP, ou
-protéines,
-selon le droit étranger.
-déminéralisé
-
-Exigences techniques:
-
-232.112.11
-
-Limitation
-de la dérogation
-
 Miel au sens de l’art. 96 de l’ordon- 31.12.2018
 nance du DFI du 16 décembre 2016
 sur les denrées alimentaires
@@ -797,6 +800,19 @@ d’origine animale10. Homogène en
 ce qui concerne la consistance et la
 saveur. Transformabilité industrielle
 (p. ex. pompabilité).
+
+Petit-lait en
+poudre au min.
+10,5 % de
+teneur en
+protéines,
+déminéralisé
+
+Préparations pour nourrissons et préparations de
+suite au sens du chap. 2,
+section 1 et 2, OBNP, ou
+selon le droit étranger.
+
 Protéines (N x 6,38) min. 10,5 %. 31.12.2018
 Lactose 80 %
 Matière grasse < 1,5 %
@@ -805,16 +821,16 @@ Teneur en résidus selon les annexes
 OBNP; paramètres microbiologiques
 selon l’annexe 1 OHyg.
 
-Préparations spéciales,
 31.12.2018
 Petit-lait en
-Petit-lait partiellement déminérapoudre déminé- notamment préparations lisé, séché par pulvérisation (à base
-ralisé, séché
+Petit-lait partiellement déminéraPréparations spéciales,
+poudre déminé- notamment préparations lisé, séché par pulvérisation (à base
 pour nourrissons et prépa- de lait de vache)
+ralisé, séché
 par pulvérisa- rations de suite au sens
 Teneur en protéines brutes
-tion
 du chap. 2, section 1 et 2, 27,5–30,0 g/100 g
+tion
 OBNP.
 Cendres < 2 g/100 g
 Teneur en résidus selon les annexes
@@ -842,26 +858,24 @@ RS 817.022.108
 
 232.112.11
 
-Produit naturel
-
 Propriété industrielle
+
+Produit naturel
 
 Utilisation prévue
 
-Exigences techniques:
-
-Limitation
-de la dérogation
-
 Protéines de
+petit-lait en
+poudre au min.
+87 % de teneur
+en protéines
+
 31.12.2018
 Préparations spéciales,
 Protéines de petit-lait en poudre
-petit-lait en
-notamment préparations obtenues par ultrafiltration et sépoudre au min. pour nourrissons et prépa- chage par pulvérisation à partir de
-87 % de teneur rations de suite au sens
+notamment préparations obtenues par ultrafiltration et sépour nourrissons et prépa- chage par pulvérisation à partir de
+rations de suite au sens
 petit-lait doux, frais et pasteurisé
-en protéines
 du chap. 2, section 1 et 2, (lait de vache).
 OBNP, ou selon le droit Teneur en protéines brutes au min.
 étranger.
@@ -876,3 +890,8 @@ OBNP; paramètres microbiologiques
 selon l’annexe 1 OHyg.
 
 10
+
+Exigences techniques:
+
+Limitation
+de la dérogation
