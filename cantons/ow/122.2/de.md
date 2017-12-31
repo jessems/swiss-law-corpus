@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "122.2"
 title: "Gesetz über die Wahl des Kantonsrates"
 lang: "de"
-version: "2001-05-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/122.2/versions/107/show_as_json"
+version: "2018-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/122.2/versions/1649/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13144"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Gesetz<br>über die Wahl des Kantonsrates
 
-vom 26.02.1984 (Stand 01.05.2001)
+(Proporzgesetz, PG)
+
+vom 26.02.1984 (Stand 01.01.2018)
 
 Das Volk des Kantons Obwalden erlässt,
 
@@ -58,7 +60,7 @@ als Gesetz:
 
 ###### Art. 6 \* b. Einreichung
 
-<sup>1</sup> Acht Wochen vor dem Wahlsonntag fordert der Regierungsrat im Amtsblatt zur Einreichung von Wahlvorschlägen auf.
+<sup>1</sup> Mindestens acht Wochen vor dem Wahlsonntag fordert der Regierungsrat im Amtsblatt zur Einreichung von Wahlvorschlägen auf. \*
 
 <sup>2</sup> Die Wahlvorschläge können bis zum 41. Tag (dem sechstletzten Montag) vor dem Wahlsonntag bei der Gemeindekanzlei des Wahlkreises schriftlich eingereicht werden. Sie sind zu ihrer Unterscheidung von andern Wahlvorschlägen mit einer Bezeichnung zu versehen.
 
@@ -74,7 +76,7 @@ als Gesetz:
 
 <sup>1</sup> Die bereinigten Wahlvorschläge heissen Listen. Die Listen werden für den ganzen Kanton einheitlich mit einer Ordnungsnummer versehen, die vom Regierungsrat auszulosen ist. \*
 
-<sup>2</sup> Zwei oder mehreren Wahlvorschlägen kann bis zum 33. Tag (dem fünftletzten Dienstag) vor dem Wahlsonntag die übereinstimmende Erklärung der unterzeichnenden oder der sie vertretenden Personen beigefügt werden, dass die Vorschläge miteinander verbunden seien (verbundene Listen). \*
+<sup>2</sup> Zwei oder mehreren Wahlvorschlägen kann bis zum 37. Tag (dem sechstletzten Freitag) vor dem Wahlsonntag die übereinstimmende Erklärung der unterzeichnenden oder der sie vertretenden Personen beigefügt werden, dass die Vorschläge miteinander verbunden seien (verbundene Listen). \*
 
 <sup>3</sup> Eine Gruppe miteinander verbundener Listen gilt gegenüber andern Listen als eine einzige Liste.
 
@@ -212,7 +214,8 @@ geändert durch
 
 - Nachtrag vom 4. Juni 1989, in Kraft seit 4. Juni 1989(OGS 1989, 120),
 - Nachtrag vom 22. April 1999, in Kraft seit 1. Juni 1999 (OGS 1999, 77),
-- Nachtrag zum Abstimmungsgesetz vom 15. März 2001, in Kraft seit 1. Mai 2001(OGS und 36)
+- Nachtrag zum Abstimmungsgesetz vom 15. März 2001, in Kraft seit 1. Mai 2001(OGS und 36),
+- Nachtrag zum Abstimmungsgesetz vom 30. Juni 2017, Botschaft und Vorlage des Regierungsrats vom 4. April 2017, Kantonsratssitzungen vom 31. Mai und 30. Juni 2017 (22.17.02), von der Bundeskanzlei genehmigt am 15. August 2017, in Kraft seit 1. Januar 2018 (OGS 2017, 42 und 56)
 
 OGS 1986, 2
 
@@ -229,6 +232,8 @@ OGS 1986, 2
 | 22.04.1999 | 01.06.1999 | Art. 10 Abs. 2 | geändert | OGS 1999, 77 |
 | 15.03.2001 | 01.05.2001 | Art. 11 Abs. 3 | geändert | OGS 2001, 20 |
 | 15.03.2001 | 01.05.2001 | Art. 13a | eingefügt | OGS 2001, 20 |
+| 30.06.2017 | 01.01.2018 | Art. 6 Abs. 1 | geändert | OGS 2017, 42 |
+| 30.06.2017 | 01.01.2018 | Art. 8 Abs. 2 | geändert | OGS 2017, 42 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -237,8 +242,10 @@ OGS 1986, 2
 | Erlass | 26.02.1984 | 01.01.1986 | Erstfassung | OGS 1986, 2 |
 | Art. 1 | 04.06.1989 | 04.06.1989 | totalrevidiert | OGS 1989, 120 |
 | Art. 6 | 22.04.1999 | 01.06.1999 | totalrevidiert | OGS 1999, 77 |
+| Art. 6 Abs. 1 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
 | Art. 8 Abs. 1 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 77 |
 | Art. 8 Abs. 2 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 77 |
+| Art. 8 Abs. 2 | 30.06.2017 | 01.01.2018 | geändert | OGS 2017, 42 |
 | Art. 9 Abs. 1 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 77 |
 | Art. 10 Abs. 2 | 22.04.1999 | 01.06.1999 | geändert | OGS 1999, 77 |
 | Art. 11 Abs. 3 | 15.03.2001 | 01.05.2001 | geändert | OGS 2001, 20 |
