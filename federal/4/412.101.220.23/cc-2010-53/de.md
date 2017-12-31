@@ -4,335 +4,675 @@ sr: "412.101.220.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/53"
 title: "Verordnung des SBFI vom 18. Dezember 2009 über die berufliche Grundbildung Seilbahnerin/Seilbahner mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/53/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2010-53-20130101-de-xml.xml"
-format: "akn"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/53/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-53-20180101-de-pdf-a.pdf"
+format: "pdf"
 ---
+
+Verordnung des SBFI
+über die berufliche Grundbildung
+Seilbahnerin/Seilbahner
+mit eidgenössischem Berufsattest (EBA)
 
 412.101.220.23
 
-Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Seilbahnerin/Seilbahner <br>mit eidgenössischem Berufsattest (EBA)
+vom 18. Dezember 2009 (Stand am 1. Januar 2018)
 
-vom 18. Dezember 2009 (Stand am 1. Januar 2013)
+56503
 
-| 56503 | Seilbahnerin EBA/Seilbahner EBA |
-|---|---|
-|  | Employée de remontées mécaniques AFP/ Employé de remontées mécaniques AFP |
-|  | Addetta degli impianti di trasporto a fune CFP/ Addetto degli impianti di trasporto a fune CFP |
+Seilbahnerin EBA/Seilbahner EBA
+Employée de remontées mécaniques AFP/
+Employé de remontées mécaniques AFP
+Addetta degli impianti di trasporto a fune CFP/
+Addetto degli impianti di trasporto a fune CFP
 
-Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI), <br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft,
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021,
+auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20032 (BBV)
+und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung
+vom 28. September 20073 (ArGV 5),
+verordnet:4
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG),<br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV)<br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007<sup>[^4]</sup> (ArGV 5),
+1. Abschnitt: Gegenstand und Dauer
+Art. 1
 
-verordnet:
+Berufsbild
 
-# 1. Abschnitt: Gegenstand und Dauer
+Seilbahnerinnen und Seilbahner auf Stufe EBA üben Tätigkeiten aus, die mit dem
+Auftritt des Seilbahnunternehmens als Ganzem sowie mit der Bedienung, Überwachung und Wartung von Seilbahnen im Zusammenhang stehen. Sie sind befähigt
+innerhalb der gültigen Sicherheitsvorschriften Tätigkeiten auszuführen. Sie stellen
+die Interessen der Gäste ins Zentrum, verstehen mit Maschinen und Anlagen fachgerecht umzugehen, bei Arbeitsprozessen mitzuwirken und die erworbenen Fertigkeiten und Kenntnisse in verschiedenen Fachgebieten unterschiedlich breit anzuwenden.
+Art. 2
 
-###### Art. 1 Berufsbild
+Dauer und Beginn
 
-Seilbahnerinnen und Seilbahner auf Stufe EBA üben Tätigkeiten aus, die mit dem Auftritt des Seilbahnunternehmens als Ganzem sowie mit der Bedienung, Überwachung und Wartung von Seilbahnen im Zusammenhang stehen. Sie sind befähigt innerhalb der gültigen Sicherheitsvorschriften Tätigkeiten auszuführen. Sie stellen die Interessen der Gäste ins Zentrum, verstehen mit Maschinen und Anlagen fachgerecht umzugehen, bei Arbeitsprozessen mitzuwirken und die erworbenen Fertigkeiten und Kenntnisse in verschiedenen Fachgebieten unterschiedlich breit anzuwenden.
+1 Die berufliche Grundbildung dauert 2 Jahre.
 
-###### Art. 2 Dauer und Beginn
+AS 2010 439 3383
+1
+SR 412.10
+2
+SR 412.101
+3
+SR 822.115
+4
+Fassung gemäss Ziff. I 16 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
-<sup>1</sup> Die berufliche Grundbildung dauert 2 Jahre.
+1
 
-<sup>2</sup> Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der zuständigen Berufsfachschule.
+412.101.220.23
 
-# 2. Abschnitt: Ziele und Anforderungen
+Berufsbildung
 
-###### Art. 3 Handlungskompetenzen
+2 Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der
 
-<sup>1</sup> Die Ziele und Anforderungen der beruflichen Grundbildung werden in Form von Handlungskompetenzen nach den Artikeln 4–6 beschrieben.
+zuständigen Berufsfachschule.
 
-<sup>2</sup> Sie gelten für alle Lernorte.
+2. Abschnitt: Ziele und Anforderungen
+Art. 3
 
-###### Art. 4 Fachkompetenz
+Handlungskompetenzen
+
+1 Die Ziele und Anforderungen der beruflichen Grundbildung werden in Form von
+
+Handlungskompetenzen nach den Artikeln 4–6 beschrieben.
+2 Sie gelten für alle Lernorte.
+
+Art. 4
+
+Fachkompetenz
 
 Die Fachkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
+a.
 
-- a. Bahnbetrieb;
-- b. Seilbahntechnik;
-- c. Betriebsabläufe (Administration) und Kundenbetreuung;
-- d. Instandhaltung.
+Bahnbetrieb;
 
-###### Art. 5 Methodenkompetenz
+b.
+
+Seilbahntechnik;
+
+c.
+
+Betriebsabläufe (Administration) und Kundenbetreuung;
+
+d.
+
+Instandhaltung.
+
+Art. 5
+
+Methodenkompetenz
 
 Die Methodenkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
+a.
 
-- a. Arbeitstechniken und Problemlösen;
-- b. systematisches Denken;
-- c. Lernstrategien;
-- d. Beratungs- und Verkaufsmethoden.
+Arbeitstechniken und Problemlösen;
 
-###### Art. 6 Sozial- und Selbstkompetenz
+b.
 
-Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
+systematisches Denken;
 
-- a. eigenverantwortliches Handeln;
-- b. Flexibilität und lebenslanges Lernen;
-- c. Kommunikationsfähigkeit;
-- d. Konfliktfähigkeit;
-- e. Teamfähigkeit;
-- f. Umgangsformen;
-- g. Belastbarkeit;
-- h. ökologisches Bewusstsein.
+c.
 
-# 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
+Lernstrategien;
 
-###### Art. 7
+d.
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+Beratungs- und Verkaufsmethoden.
 
-<sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
+Art. 6
 
-<sup>3</sup>
+Sozial- und Selbstkompetenz
 
-In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden:
+Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
+Bereichen:
 
-- a. Arbeiten mit Maschinen, Ausrüstungen, Werkzeugen, die mit Unfallgefahren verbunden sind, von denen anzunehmen ist, dass Jugendliche sie wegen mangelnden Sicherheitsbewusstseins oder wegen mangelnder Erfahrung oder Ausbildung nicht erkennen oder nicht abwenden können;
-- b. Arbeiten, bei denen eine erhebliche Brand-, Explosions-, Unfall-, Erkrankungs- oder Vergiftungsgefahr besteht.
+2
 
-<sup>4</sup> Voraussetzung ist eine den erhöhten Gefährdungen angepasste verstärkte Ausbildung, Anleitung und Überwachung; diese werden im Bildungsplan in Leistungszielen zu Arbeitssicherheit und Gesundheitsschutz festgelegt.
+a.
 
-# 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
+eigenverantwortliches Handeln;
 
-###### Art. 8 Anteile der Lernorte
+b.
 
-<sup>1</sup> Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen Grundbildung im Durchschnitt an 4 Tagen pro Woche.
+Flexibilität und lebenslanges Lernen;
 
-<sup>2</sup> Die schulische Bildung im obligatorischen Unterricht erfolgt in 720 Lektionen. Davon entfallen auf den Sportunterricht 80 Lektionen.
+c.
 
-<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt 30 Tage zu je 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.
+Kommunikationsfähigkeit;
 
-###### Art. 9 Unterrichtssprache
+d.
 
-<sup>1</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
+Konfliktfähigkeit;
 
-<sup>2</sup> Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weiteren Landessprache ist empfohlen.
+e.
 
-<sup>3</sup> Die Kantone können andere Unterrichtssprachen zulassen.
+Teamfähigkeit;
 
-# 5. Abschnitt: Bildungsplan und Allgemeinbildung
+f.
 
-###### Art. 10 Bildungsplan
+Umgangsformen;
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der verantwortlichen Organisation der Arbeitswelt erarbeitet und vom SBFI genehmigt ist.
+g.
 
-<sup>2</sup>
+Belastbarkeit;
 
-Der Bildungsplan führt die Handlungskompetenzen nach den Artikeln 4–6 wie folgt näher aus:
+h.
 
-- a. Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
-- b. Er bestimmt, welches Verhalten in bestimmten Handlungssituationen am Arbeitsplatz erwartet wird.
-- c. Er differenziert sie in konkrete Leistungsziele aus.
-- d. Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt deren System.
+ökologisches Bewusstsein.
 
-<sup>3</sup>
+Berufliche Grundbildung Seilbahnerin/Seilbahner mit EBA. V des SBFI
 
-Der Bildungsplan legt überdies fest:
+412.101.220.23
 
-- a. die curriculare Gliederung der beruflichen Grundbildung;
-- b. die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung und ihre Organisation;
-- c. die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
+3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
+Art. 75
+1 Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bil-
 
-<sup>4</sup> Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruflichen Grundbildung mit Titel, Datum und Bezugsquelle.
+dung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz
+und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie
+ihnen.
+2 Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in
 
-###### Art. 11 Allgemeinbildung
+den Qualifikationsverfahren berücksichtigt.
+3 Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung,
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^5] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und
+wirtschaftlichen Interessen, vermittelt.
+4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach
 
-# 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten <br>Grundbildung
+Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen
+werden.
+5 Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entspre-
 
-###### Art. 12 Fachliche Mindestanforderungen an Berufsbildnerinnen <br>und Berufsbildner
+chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden;
+diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
-Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
+4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
+Art. 8
 
-- a. vom Bundesamt für Verkehr anerkannte Technische Leiterinnen oder Leiter oder deren Stellvertreterinnen oder Stellvertreter;
-- b. Seilbahnfachleute mit eidgenössischem Fachausweis und mindestens 2 Jahren Praxis im technischen Dienst einer Seilbahnunternehmung;
-- c. Seilbahn-Mechatronikerinnen EFZ und Seilbahn-Mechatroniker EFZ mit mindestens 3 Jahren Praxis im technischen Dienst einer Seilbahnunternehmung;
-- d. Angehörige eines verwandten Berufs mit eidgenössischem Fähigkeitszeugnis und mit mindestens 5 Jahren Berufspraxis in der Seilbahnbranche.
+Anteile der Lernorte
 
-###### Art. 13 Höchstzahl der Lernenden
+1 Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen
 
-<sup>1</sup>
+Grundbildung im Durchschnitt an 4 Tagen pro Woche.
+2 Die schulische Bildung im obligatorischen Unterricht erfolgt in 720 Lektionen.
 
-In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
+Davon entfallen auf den Sportunterricht 80 Lektionen.
+3 Die überbetrieblichen Kurse umfassen insgesamt 30 Tage zu je 8 Stunden. Im
 
-- a. eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
-- b. zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
+letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse
+mehr statt.
 
-<sup>2</sup> Tritt eine lernende Person in das zweite Jahr der beruflichen Grundbildung ein, so kann eine weitere lernende Person ihre Bildung beginnen, sofern der Bildungserfolg der lernenden Personen insgesamt nicht beeinträchtigt wird.
+5
 
-<sup>3</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von 2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
+Fassung gemäss Ziff. II 16 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
-<sup>4</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis, ein eidgenössisches Berufsattest oder über eine gleichwertige Qualifikation verfügt.
+3
 
-<sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
+412.101.220.23
+Art. 9
 
-# 7. Abschnitt: Lern- und Leistungsdokumentation
+Berufsbildung
 
-###### Art. 14 Im Betrieb
+Unterrichtssprache
 
-<sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
+1 Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
+2 Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weite-
 
-<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation einmal pro Quartal. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
+ren Landessprache ist empfohlen.
+3 Die Kantone können andere Unterrichtssprachen zulassen.
 
-<sup>3</sup> Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest.
+5. Abschnitt: Bildungsplan und Allgemeinbildung
+Art. 10
 
-<sup>4</sup> Sie oder er dokumentiert die Leistungen der Lernenden in der beruflichen Praxis am Ende des 1., 2. und 3. Semesters in der Form von Kompetenznachweisen.
+Bildungsplan
 
-<sup>5</sup> Die Kompetenznachweise werden in Noten ausgedrückt; diese fliessen ein in die Berechnung der Erfahrungsnote nach Artikel 20 Absatz 3.
+1 Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der
 
-###### Art. 15 In der schulischen Bildung und in der schulisch organisierten Grundbildung
+verantwortlichen Organisation der Arbeitswelt erarbeitet und vom SBFI genehmigt
+ist.
+2 Der Bildungsplan führt die Handlungskompetenzen nach den Artikeln 4–6 wie
 
-Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
+folgt näher aus:
+a.
 
-###### Art. 16 Im überbetrieblichen Kurs
+Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
 
-<sup>1</sup> Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in der Form von Kompetenznachweisen nach den Ausführungen des Bildungsplans.
+b.
 
-<sup>2</sup> Die Kompetenznachweise werden in Noten ausgedrückt; diese fliessen ein in die Berechnung der Erfahrungsnote nach Artikel 20 Absatz 3.
+Er bestimmt, welches Verhalten in bestimmten Handlungssituationen am
+Arbeitsplatz erwartet wird.
 
-# 8. Abschnitt: Qualifikationsverfahren
+c.
 
-###### Art. 17 Zulassung
+Er differenziert sie in konkrete Leistungsziele aus.
 
-Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung erworben hat:
+d.
 
-- a. nach den Bestimmungen dieser Verordnung;
-- b. in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
-- c.
-  ausserhalb eines geregelten Bildungsganges und:
-  - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-  - 2. von dieser beruflichen Erfahrung mindestens 1 Jahr im Bereich der Seilbahnerin EBA/des Seilbahner EBA erworben hat,
-  - 3. glaubhaft macht, den Anforderungen der Abschlussprüfung (Artikel 19) gewachsen zu sein.
+Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt deren System.
 
-###### Art. 18 Gegenstand der Qualifikationsverfahren
+3 Der Bildungsplan legt überdies fest:
 
-In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen nach den Artikeln 4–6 erworben worden sind.
+a.
 
-###### Art. 19 Umfang und Durchführung des Qualifikationsverfahrens <br>mit Abschlussprüfung
+die curriculare Gliederung der beruflichen Grundbildung;
 
-<sup>1</sup>
+b.
 
-Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
+die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung
+und ihre Organisation;
 
-- a. Praktische Arbeit, als individuelle praktische Arbeit (IPA) im Umfang von 16 bis 40 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
-- b. Berufskenntnisse, im Umfang von 2 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+c.
 
-<sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
+die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
 
-###### Art. 20 Bestehen, Notenberechnung, Notengewichtung
+4 Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruf-
 
-<sup>1</sup>
+lichen Grundbildung mit Titel, Datum und Bezugsquelle.
+Art. 11
 
-Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
+Allgemeinbildung
 
-- a. der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher bewertet wird; und
-- b. die Gesamtnote 4 oder höher erreicht wird.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April
+20066 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen
+Grundbildung.
 
-<sup>2</sup>
+6
 
-Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der gewichteten Erfahrungsnote. Dabei gilt folgende Gewichtung:
+4
 
-- a. praktische Arbeit: 40 %;
-- b. Berufskenntnisse: 20 %;
-- c. Allgemeinbildung: 20 %;
-- d. Erfahrungsnote: 20 %.
+SR 412.101.241
 
-<sup>3</sup>
+Berufliche Grundbildung Seilbahnerin/Seilbahner mit EBA. V des SBFI
 
-Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der Note für:
+412.101.220.23
 
-- a. die Bildung in beruflicher Praxis;
-- b. den berufskundlichen Unterricht;
-- c. die überbetrieblichen Kurse.
+6. Abschnitt:
+Anforderungen an die Anbieter der betrieblich organisierten
+Grundbildung
+Art. 12
 
-<sup>4</sup> Die Note für die Bildung in beruflicher Praxis ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der benoteten Kompetenznachweise.
+Fachliche Mindestanforderungen an Berufsbildnerinnen
+und Berufsbildner
 
-<sup>5</sup> Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
+Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über
+eine der folgenden Qualifikationen verfügt:
+a.
 
-<sup>6</sup> Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der benoteten Kompetenznachweise.
+vom Bundesamt für Verkehr anerkannte Technische Leiterinnen oder Leiter
+oder deren Stellvertreterinnen oder Stellvertreter;
 
-###### Art. 21 Wiederholungen
+b.
 
-<sup>1</sup> Die Wiederholung der Qualifikationsverfahren richtet sich nach Artikel 33 BBV. Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu wiederholen.
+Seilbahnfachleute mit eidgenössischem Fachausweis und mindestens
+2 Jahren Praxis im technischen Dienst einer Seilbahnunternehmung;
 
-<sup>2</sup> Wird die Abschlussprüfung ohne erneute Bildung in beruflicher Praxis wiederholt, so wird die bisherige Note beibehalten. Wird die Bildung in beruflicher Praxis während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+c.
 
-<sup>3</sup> Wird die Abschlussprüfung ohne erneuten Besuch der Berufsfachschule wiederholt, so wird die bisherige Note beibehalten. Wird der berufskundliche Unterricht während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+Seilbahn-Mechatronikerinnen EFZ und Seilbahn-Mechatroniker EFZ mit
+mindestens 3 Jahren Praxis im technischen Dienst einer Seilbahnunternehmung;
 
-<sup>4</sup> Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+d.
 
-###### Art. 22 Spezialfälle
+Angehörige eines verwandten Berufs mit eidgenössischem Fähigkeitszeugnis und mit mindestens 5 Jahren Berufspraxis in der Seilbahnbranche.
 
-<sup>1</sup> Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
+Art. 13
 
-<sup>2</sup>
+Höchstzahl der Lernenden
 
-Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
+1 In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
 
-- a. praktische Arbeit: 40 %;
-- b. Berufskenntnisse: 40 %;
-- c. Allgemeinbildung: 20 %.
+a.
 
-# 9. Abschnitt: Ausweise und Titel
+eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
 
-###### Art. 23 Eidgenössisches Berufsattest
+b.
 
-<sup>1</sup> Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Berufsattest (EBA).
+zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
 
-<sup>2</sup> Das Berufsattest berechtigt, den gesetzlich geschützten Titel «Seilbahnerin EBA»/<br>«Seilbahner EBA» zu führen.
+2 Tritt eine lernende Person in das zweite Jahr der beruflichen Grundbildung ein, so
 
-<sup>3</sup>
+kann eine weitere lernende Person ihre Bildung beginnen, sofern der Bildungserfolg
+der lernenden Personen insgesamt nicht beeinträchtigt wird.
+3 Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von
+2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im
+Betrieb ausgebildet werden.
+4 Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössi-
 
-Ist das Berufsattest mittels Qualifikationsverfahren mit Abschlussprüfung erworben worden, so werden im Notenausweis aufgeführt:
+sches Fähigkeitszeugnis, ein eidgenössisches Berufsattest oder über eine gleichwertige Qualifikation verfügt.
+5 In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren
 
-- a. die Gesamtnote;
-- b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 22 Absatz 1, die Erfahrungsnote.
+Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-# 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität
+5
 
-###### Art. 24
+412.101.220.23
 
-<sup>1</sup>
+Berufsbildung
 
-Die Schweizerische Kommission für Berufsentwicklung und Qualität setzt sich zusammen aus:
+7. Abschnitt: Lern- und Leistungsdokumentation
+Art. 14
 
-- a. 4 Vertreterinnen oder Vertretern von Seilbahnen Schweiz (SBS);
-- b. je 1 Vertreterin oder Vertreter der Gewerkschaft des Verkehrspersonals (SEV) und der Vereinigung technisches Kader Schweizer Seilbahnen (VTK);
-- c. 2 Vertreterinnen oder Vertretern der Fachlehrerschaft;
-- d. je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
+Im Betrieb
 
-<sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
+1 Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesent-
 
-<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^7]. Sie konstituiert sich selbst.
+lichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
+2 Die
 
-<sup>4</sup>
+Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die
+Lerndokumentation einmal pro Quartal. Sie oder er bespricht sie mindestens einmal
+pro Semester mit der lernenden Person.
 
-Die Kommission hat folgende Aufgaben:
+3 Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person
 
-- a. Sie passt den Bildungsplan nach Artikel 10 den wirtschaftlichen, technologischen und didaktischen Entwicklungen laufend, mindestens aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone sowie der Genehmigung durch das SBFI.
-- b. Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen die Regelungen dieser Verordnung, namentlich die Handlungskompetenzen nach den Artikeln 4–6, betreffen.
+in einem Bildungsbericht fest.
+4 Sie oder er dokumentiert die Leistungen der Lernenden in der beruflichen Praxis
 
-# 11. Abschnitt: Schlussbestimmungen
+am Ende des 1., 2. und 3. Semesters in der Form von Kompetenznachweisen.
+5 Die Kompetenznachweise werden in Noten ausgedrückt; diese fliessen ein in die
 
-###### Art. 25 Aufhebung bisherigen Rechts
+Berechnung der Erfahrungsnote nach Artikel 20 Absatz 3.
+Art. 15
 
-Die Verordnung vom 9. Dezember 2005[^8] über die berufliche Grundbildung Seilbahnerin/Seilbahner mit eidgenössischem Berufsattest (EBA) wird aufgehoben.
+In der schulischen Bildung und in der schulisch organisierten
+Grundbildung
 
-###### Art. 26 Inkrafttreten
+Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter
+Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten
+Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
+Art. 16
 
-<sup>1</sup> Diese Verordnung tritt am 1. Februar 2010 in Kraft.
+Im überbetrieblichen Kurs
 
-<sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 17–23) treten am 1. Februar 2011 in Kraft.
+1 Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Ler-
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: SR 822.115
-[^5]: SR 412.101.241
-[^6]: SR 412.101.241
-[^7]: SR 172.31
-[^8]: AS 2006 209
+nenden in der Form von Kompetenznachweisen nach den Ausführungen des Bildungsplans.
+2 Die Kompetenznachweise werden in Noten ausgedrückt; diese fliessen ein in die
+
+Berechnung der Erfahrungsnote nach Artikel 20 Absatz 3.
+
+8. Abschnitt: Qualifikationsverfahren
+Art. 17
+
+Zulassung
+
+Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung
+erworben hat:
+
+6
+
+a.
+
+nach den Bestimmungen dieser Verordnung;
+
+b.
+
+in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
+
+Berufliche Grundbildung Seilbahnerin/Seilbahner mit EBA. V des SBFI
+
+c.
+
+412.101.220.23
+
+ausserhalb eines geregelten Bildungsganges und:
+1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
+2. von dieser beruflichen Erfahrung mindestens 1 Jahr im Bereich der
+Seilbahnerin EBA/des Seilbahner EBA erworben hat,
+3. glaubhaft macht, den Anforderungen der Abschlussprüfung (Artikel 19)
+gewachsen zu sein.
+
+Art. 18
+
+Gegenstand der Qualifikationsverfahren
+
+In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
+nach den Artikeln 4–6 erworben worden sind.
+Art. 19
+
+Umfang und Durchführung des Qualifikationsverfahrens
+mit Abschlussprüfung
+
+1 Im
+
+Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden
+Qualifikationsbereiche wie folgt geprüft:
+a.
+
+Praktische Arbeit, als individuelle praktische Arbeit (IPA) im Umfang von
+16 bis 40 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der
+überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
+
+b.
+
+Berufskenntnisse, im Umfang von 2 Stunden. Dieser Qualifikationsbereich
+wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person
+wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine
+mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
+
+c.
+
+Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 20067 über die Mindestvorschriften für die
+Allgemeinbildung in der beruflichen Grundbildung.
+
+2 In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen
+
+oder -experten die Leistungen.
+Art. 20
+
+Bestehen, Notenberechnung, Notengewichtung
+
+1 Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
+
+7
+
+a.
+
+der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher
+bewertet wird; und
+
+b.
+
+die Gesamtnote 4 oder höher erreicht wird.
+
+SR 412.101.241
+
+7
+
+412.101.220.23
+
+Berufsbildung
+
+2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der
+
+gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung
+sowie der gewichteten Erfahrungsnote. Dabei gilt folgende Gewichtung:
+a.
+
+praktische Arbeit: 40 %;
+
+b.
+
+Berufskenntnisse: 20 %;
+
+c.
+
+Allgemeinbildung: 20 %;
+
+d.
+
+Erfahrungsnote: 20 %.
+
+3 Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe
+
+der Note für:
+a.
+
+die Bildung in beruflicher Praxis;
+
+b.
+
+den berufskundlichen Unterricht;
+
+c.
+
+die überbetrieblichen Kurse.
+
+4 Die Note für die Bildung in beruflicher Praxis ist das auf eine ganze oder halbe
+
+Note gerundete Mittel aus der Summe der benoteten Kompetenznachweise.
+5 Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe
+
+Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
+6 Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note
+
+gerundete Mittel aus der Summe der benoteten Kompetenznachweise.
+Art. 21
+
+Wiederholungen
+
+1 Die Wiederholung der Qualifikationsverfahren richtet sich nach Artikel 33 BBV.
+
+Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu
+wiederholen.
+2 Wird die Abschlussprüfung ohne erneute Bildung in beruflicher Praxis wiederholt,
+
+so wird die bisherige Note beibehalten. Wird die Bildung in beruflicher Praxis
+während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der
+Erfahrungsnote nur die neuen Noten.
+3 Wird die Abschlussprüfung ohne erneuten Besuch der Berufsfachschule wieder-
+
+holt, so wird die bisherige Note beibehalten. Wird der berufskundliche Unterricht
+während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der
+Erfahrungsnote nur die neuen Noten.
+4 Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen
+
+wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+
+8
+
+Berufliche Grundbildung Seilbahnerin/Seilbahner mit EBA. V des SBFI
+
+Art. 22
+
+412.101.220.23
+
+Spezialfälle
+
+1 Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen
+
+Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
+2 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
+
+tet:
+a.
+
+praktische Arbeit: 40 %;
+
+b.
+
+Berufskenntnisse: 40 %;
+
+c.
+
+Allgemeinbildung: 20 %.
+
+9. Abschnitt: Ausweise und Titel
+Art. 23
+
+Eidgenössisches Berufsattest
+
+1 Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössi-
+
+sche Berufsattest (EBA).
+2 Das Berufsattest berechtigt, den gesetzlich geschützten Titel «Seilbahnerin EBA»/
+
+«Seilbahner EBA» zu führen.
+3 Ist das Berufsattest mittels Qualifikationsverfahren mit Abschlussprüfung erwor-
+
+ben worden, so werden im Notenausweis aufgeführt:
+a.
+
+die Gesamtnote;
+
+b.
+
+die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter
+dem Vorbehalt von Artikel 22 Absatz 1, die Erfahrungsnote.
+
+10. Abschnitt:
+Schweizerische Kommission für Berufsentwicklung und Qualität
+Art. 24
+1 Die Schweizerische Kommission für Berufsentwicklung und Qualität setzt sich
+
+zusammen aus:
+a.
+
+4 Vertreterinnen oder Vertretern von Seilbahnen Schweiz (SBS);
+
+b.
+
+je 1 Vertreterin oder Vertreter der Gewerkschaft des Verkehrspersonals
+(SEV) und der Vereinigung technisches Kader Schweizer Seilbahnen
+(VTK);
+
+c.
+
+2 Vertreterinnen oder Vertretern der Fachlehrerschaft;
+
+d.
+
+je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
+
+2 Die Sprachregionen müssen gebührend vertreten sein.
+
+9
+
+412.101.220.23
+
+Berufsbildung
+
+3 Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung
+
+vom 3. Juni 19968. Sie konstituiert sich selbst.
+4 Die Kommission hat folgende Aufgaben:
+
+a.
+
+Sie passt den Bildungsplan nach Artikel 10 den wirtschaftlichen, technologischen und didaktischen Entwicklungen laufend, mindestens aber alle 5 Jahre
+an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen der Zustimmung
+der Vertreterinnen und Vertreter des Bundes und der Kantone sowie der Genehmigung durch das SBFI.
+
+b.
+
+Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen die Regelungen dieser Verordnung, namentlich die
+Handlungskompetenzen nach den Artikeln 4–6, betreffen.
+
+11. Abschnitt: Schlussbestimmungen
+Art. 25
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 9. Dezember 20059 über die berufliche Grundbildung Seilbahnerin/Seilbahner mit eidgenössischem Berufsattest (EBA) wird aufgehoben.
+Art. 26
+
+Inkrafttreten
+
+1 Diese Verordnung tritt am 1. Februar 2010 in Kraft.
+2 Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 17–23)
+
+treten am 1. Februar 2011 in Kraft.
+
+8
+9
+
+10
+
+SR 172.31
+AS 2006 209
