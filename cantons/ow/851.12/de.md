@@ -1,10 +1,10 @@
 ---
 jurisdiction: "OW"
 number: "851.12"
-title: "Kantonsratsbeschluss über den Selbstbehalt bei der Individuellen Prämienverbilligung in der Krankenversicherung für das Jahr 2017"
+title: "Kantonsratsbeschluss über den Selbstbehalt bei der Individuellen Prämienverbilligung in der Krankenversicherung für das Jahr 2018"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/69944/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/69945/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13784"
 format: "pdf"
 ---
@@ -13,19 +13,18 @@ format: "pdf"
 Kantonsratsbeschluss
 über den Selbstbehalt bei der Individuellen
 Prämienverbilligung in der Krankenversicherung
-für das Jahr 2017
-vom 24. März 2017 (Stand 1. Januar 2017)
+für das Jahr 2018
+vom 15. März 2018 (Stand 1. Januar 2018)
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 70 Ziffer 4, 5 und 14 der Kantonsverfassung vom
-19. Mai 19681) sowie Artikel 2 Absatz 2 des Einführungsgesetzes zum
-Krankenversicherungsgesetz vom 28. Januar 19992),
+gestützt auf Artikel 70 Ziffer 4, 5 und 14 der Kantonsverfassung vom 19.
+Mai 19681) sowie Artikel 2 Absatz 2 des Einführungsgesetzes zum Krankenversicherungsgesetz vom 28. Januar 19992),
 nach Kenntnisnahme vom Bericht des Regierungsrats,
 beschliesst:
 Ziff. 1
 1
 
 Der Selbstbehalt gemäss Art. 2 Abs. 2 des Einführungsgesetzes zum
-Krankenversicherungsgesetz beträgt für 2017 bis Fr. 35 000.– anrechenbares Einkommen 11,25 Prozent, danach steigt der Selbstbehalt für jede
+Krankenversicherungsgesetz beträgt für 2018 bis Fr. 35 000.– anrechenbares Einkommen 10,50 Prozent, danach steigt der Selbstbehalt für jede
 weitere Fr. 100.– um 0,01 Prozent.
 Ziff. 2
 1
@@ -38,7 +37,7 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 GDB 101.0
 GDB 851.1
 
-OGS 2017. 13
+OGS 2018, 2
 
 851.12
 
@@ -53,15 +52,15 @@ Element
 
 Fundstelle
 
-24.03.2017
+15.03.2018
 
-01.01.2017
+01.01.2018
 
 Erlass
 
 Erstfassung
 
-OGS 2017. 13
+OGS 2018, 2
 
 2
 
@@ -80,12 +79,12 @@ Fundstelle
 
 Erlass
 
-24.03.2017
+15.03.2018
 
-01.01.2017
+01.01.2018
 
 Erstfassung
 
-OGS 2017. 13
+OGS 2018, 2
 
 3
