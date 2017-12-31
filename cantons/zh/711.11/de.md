@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "711.11"
 title: "Verordnung über den Gewässerschutz"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/122393/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/122398/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22082"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Insbesondere
 a. erfüllt es die Aufgaben der Fachstelle für Gewässerschutz im Sinne
 der Bundesgesetzgebung,
 
-1. 10. 13 - 82
+1. 1. 18 - 99
 
 1
 
@@ -124,7 +124,7 @@ die Bewilligung von Hofdüngerlageranlagen von Landwirtschaftsund Intensivtierha
 das Führen des Katasters der bewilligten Versickerungsanlagen
 und die Meldung über die erteilten Bewilligungen zur Abwassereinleitung in oberirdische Gewässer an das AWEL.
 
-1. 10. 13 - 82
+1. 1. 18 - 99
 
 3
 
@@ -220,7 +220,7 @@ der notwendigen Vorreinigungsmassnahmen,
 die chemische, biologische, hygienische und toxikologische Untersuchung und Beurteilung der Gewässer bei besonderen Verhältnissen und Vorkommnissen wie akuten und latenten Verunreinigungen, Gefährdungen von Trinkwasser sowie baulichen Eingriffen,
 die Untersuchung und Beurteilung der Deponiefähigkeit von Abfallstoffen,
 
-1. 10. 13 - 82
+1. 1. 18 - 99
 
 5
 
@@ -299,7 +299,7 @@ Betrieb der Abwasseranlagen übermässig erschweren könnten, sind
 vor ihrer Einleitung in die Kanalisation auf Kosten des Verursachers
 am Anfallort in geeigneter Weise vorzubehandeln.
 § 15.16
-1. 10. 13 - 82
+1. 1. 18 - 99
 
 7
 
@@ -388,7 +388,7 @@ genügend Auskunft geben.
 § 24.20 1 Die Bewilligung erlischt, wenn die Ausführung der An- Geltungsdauer
 lage nicht innert zweier Jahre, von der Rechtskraft der Bewilligung an einer Bewilligerechnet, begonnen und sodann ohne erhebliche Unterbrechung durch- gung
 geführt wird.
-1. 10. 13 - 82
+1. 1. 18 - 99
 
 9
 
@@ -491,7 +491,7 @@ verwendet werden, die das Wasser möglichst wenig gefährden.
 D. Anlagen zur Erdwärmenutzung20
 § 35.19
 
-1. 10. 13 - 82
+1. 1. 18 - 99
 
 Die Nutzung der Erdwärme bedarf einer Bewilligung.
 
@@ -580,7 +580,7 @@ beansprucht werden können, 75% der anrechenbaren Kosten, so wird
 sie entsprechend herabgesetzt.
 §§ 63–66.16
 § 67.13
-1. 10. 13 - 82
+1. 1. 18 - 99
 
 13
 
@@ -600,9 +600,8 @@ Gewässerschutzgesetz6 bleiben vorbehalten.
 
 Gebühren
 
-§ 69.15 Für Bewilligungen und Kontrollen aufgrund dieser Verordnung werden Staatsgebühren nach Massgabe der Gebührenordnung
-zum Vollzug des Umweltrechts vom 3. November 19935 und Schreibgebühren nach Massgabe der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 19663 bzw. der Verordnung über die Gebühren
-der Gemeindebehörden vom 8. Dezember 19662 erhoben.
+§ 69.26 Für Bewilligungen und Kontrollen aufgrund dieser Verordnung werden Staatsgebühren nach Massgabe der Gebührenverordnung
+zum Vollzug des Umweltrechts vom 3. November 19935 und Schreibgebühren nach Massgabe der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 19663 und der Gebührenordnung der Gemeinden erhoben.
 
 Inkrafttreten
 
@@ -629,7 +628,7 @@ Anhang16
 1
 
 OS 45, 460 und GS V, 333.
-LS 681.
+Obsolet.
 3 LS 682.
 4 LS 700.21.
 5 LS 710.2.
@@ -665,8 +664,10 @@ Kraft seit 1. August 2013.
 seit 1. August 2013.
 25 Änderung der Gliederungstitel gemäss RRB vom 29. Mai 2013 (OS 68, 240;
 ABl 2013-06-07). In Kraft seit 1. August 2013.
+26 Fassung gemäss RRB vom 29. Juni 2016 (OS 72, 320; ABl 2016-07-15). In Kraft
+seit 1. Januar 2018.
 2
 
-1. 10. 13 - 82
+1. 1. 18 - 99
 
 15
