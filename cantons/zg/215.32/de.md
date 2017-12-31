@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "215.32"
 title: "Verordnung über die Bereinigung der dinglichen Rechte und die Anlage des Grundbuches"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/106964/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/106966/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20290"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verordnung
 über die Bereinigung der dinglichen Rechte und die Anlage
 des Grundbuches
-Vom 29. Juni 1940 (Stand 1. Januar 2017)
+Vom 29. Juni 1940 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf das Gesetz betreffend Abänderung des Einführungsgesetzes
@@ -38,14 +38,18 @@ tement und dem Einwohnerrat mit.
 § 2
 1
 Zur Durchführung der Arbeiten ernennt die Direktion des Innern einen Be­
-reinigungsbeamten. *
+reinigungsbeamten.2) *
 2
 Der Bereinigungsbeamte steht unter der Aufsicht des Grundbuchverwal­
 ters.
 
 1)
+2)
 
 GS 14, 145 (BGS 211.1)
+Delegation an die Direktion des Innern für die Ernennung der Grundbuchverwalterin oder
+des Grundbuchverwalters (§ 4 Abs. 1 Ziff. 17 der Delegationsverordnung (DelV) vom
+28. November 2017, BGS 153.3).
 
 GS 14, 173
 
@@ -593,6 +597,7 @@ Beschluss
 14.12.2010
 25.10.2011
 13.12.2016
+28.11.2017
 
 Inkrafttreten
 22.08.1940
@@ -621,6 +626,7 @@ Inkrafttreten
 01.01.2011
 01.01.2012
 01.01.2017
+01.01.2018
 
 Element
 Erlass
@@ -649,6 +655,7 @@ Erlass
 § 28 Abs. 1
 § 27 Abs. 2
 § 2 Abs. 1
+§ 2 Abs. 1
 
 Änderung
 Erstfassung
@@ -664,6 +671,7 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -705,6 +713,7 @@ GS 30, 801
 GS 30, 801
 GS 31, 271
 GS 2016/055
+GS 2017/075
 
 13
 
@@ -713,6 +722,7 @@ GS 2016/055
 Änderungstabelle ­ Nach Artikel
 Element
 Erlass
+§ 2 Abs. 1
 § 2 Abs. 1
 § 2 Abs. 1
 § 3 Abs. 1
@@ -745,6 +755,7 @@ Beschluss
 29.06.1940
 01.12.1951
 13.12.2016
+28.11.2017
 29.08.2006
 01.12.1951
 29.08.2006
@@ -773,6 +784,7 @@ Inkrafttreten
 22.08.1940
 18.12.1951
 01.01.2017
+01.01.2018
 01.01.2007
 18.12.1951
 01.01.2007
@@ -799,6 +811,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -829,6 +842,7 @@ GS Fundstelle
 GS 14, 173
 GS 16, 563
 GS 2016/055
+GS 2017/075
 GS 28, 771
 GS 16, 563
 GS 28, 771
