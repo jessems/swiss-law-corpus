@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "910.1"
 title: "Landwirtschaftsgesetz"
 lang: "de"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/125278/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/125284/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22453"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ dienen hat; er soll in diesem Rahmen rationell bewirtschaftet werden.
 Schuldirektoren und die Hauptlehrer nach den Bestimmungen des Lehrerschaft
 Personalgesetzes7 an.
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 1
 
@@ -136,7 +136,7 @@ einen Abschluss wie bei den Bäuerinnenschulen ermöglichen.
 rung besonderer Fachprüfungen für Bäuerinnen und über die Abgabe
 eines kantonalen Fachausweises erlassen.
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 3
 
@@ -224,7 +224,7 @@ die Aufnahme ins Herdebuch und für die Prämierung an kantonalen45
 oder kantonal45 unterstützten Schauen erfolgt ausschliesslich durch
 Kommissionsmitglieder.
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 5
 
@@ -315,7 +315,7 @@ und Ausstellungsmärkte,
 c. an weitere Massnahmen und Einrichtungen zur Förderung der
 Rindviehzucht und des Viehabsatzes.
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 7
 
@@ -398,7 +398,7 @@ lungen und für ihre erstinstanzlichen Entscheide werden Genossen- des Verfahren
 schaften und Grundeigentümer nicht mit Kosten und Gebühren belastet.
 2 Für Amtshandlungen, die mit der Durchführung von Verbesserungsmassnahmen zusammenhängen, werden keine Notariats- und
 Grundbuchgebühren erhoben.
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 9
 
@@ -472,7 +472,7 @@ ihre gesetzlichen und statutarischen Aufgaben erfüllt hat und der Unterhalt ers
 3 Sie bedarf der Zustimmung der Behörde, welche die Statuten
 genehmigt hat.
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 11
 
@@ -482,11 +482,8 @@ Landwirtschaftsgesetz (LG)
 
 4 Genossenschaften, die ihre Aufgaben seit längerer Zeit nicht mehr
 erfüllen, deren Vorstand nicht mehr ordnungsgemäss bestellt ist und
-deren Mitgliederbestand unsicher ist, können durch den Gemeinderat
-mit Zustimmung der zuständigen Direktion als aufgelöst erklärt werden, sofern sich nach entsprechender Publikation keine Gläubiger und
-keine berechtigten oder verpflichteten Grundeigentümer melden oder
-diese sich ausserstande erklären, die Aufgaben der Genossenschaft
-weiterzuführen.
+deren Mitgliederbestand unsicher ist, können durch den Gemeindevorstand47 mit Zustimmung der zuständigen Direktion als aufgelöst erklärt werden, sofern sich nach entsprechender Publikation keine Gläubiger und keine berechtigten oder verpflichteten Grundeigentümer
+melden oder diese sich ausserstande erklären, die Aufgaben der Genossenschaft weiterzuführen.
 5 Nach Tilgung der Schulden vorhandenes Vermögen fällt entschädigungslos an die beteiligten Gemeinden oder an die Nachfolgeorganisation.
 
 3. Pflichten der Genossenschaftsmitglieder
@@ -557,7 +554,7 @@ chenden Vorschriften für die Gemeindebehörden.
 für die Versammlungen der beteiligten Grundeigentümer, welche vor
 oder zur Gründung einer Genossenschaft durchzuführen sind.
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 13
 
@@ -566,8 +563,7 @@ oder zur Gründung einer Genossenschaft durchzuführen sind.
 Landwirtschaftsgesetz (LG)
 
 2 Ist noch kein Vorstand bestellt, wird eine solche Versammlung
-vom Gemeinderat einberufen und von einer von ihm bezeichneten
-Person geleitet.
+vom Gemeindevorstand47 einberufen und von einer von ihm bezeichneten Person geleitet.
 3 Erstreckt sich das Beizugsgebiet über mehrere politische Gemeinden, obliegen diese Aufgaben dem Bezirksrat.
 4 Erstreckt es sich über mehrere Bezirke, ist jener Bezirksrat zuständig, in dessen Bezirk der grössere Teil liegt.
 
@@ -638,12 +634,13 @@ vertraglich zusammengeschlossenen Grundeigentümern mit Dritten,
 wie auch von einzelnen Dritten, sofern die Entscheidung bei genossenschaftlicher Durchführung in seine Zuständigkeit fiele.
 5 Bei Uneinigkeit unter den Grundeigentümern treten jene, die
 einem Mehrheitsbeschluss nicht zugestimmt haben, als Kläger gegenüber den Zustimmenden auf, bei Streitigkeiten mit Dritten die vertraglich zusammengeschlossenen Grundeigentümer oder der einzelne.
+
 6. Rechtsschutz40
 § 69.40 Gegen Beschlüsse der Grundeigentümerversammlungen Rekurs
 und des Vorstands kann beim Bezirksrat Rekurs erhoben werden,
 sofern kein anderes Verfahren vorgesehen ist.
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 15
 
@@ -723,7 +720,7 @@ eigentümer durchgeführt.
 anordnen, auch wenn ein ablehnender Beschluss der Grundeigentümer vorausgegangen ist. Dabei ist im Feld nach Möglichkeit eine
 vereinfachte Zusammenlegung durchzuführen.
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 17
 
@@ -734,8 +731,8 @@ Landwirtschaftsgesetz (LG)
 Vorprojekt
 
 § 80. Die zuständige Direktion stellt auf Antrag oder von sich
-aus, nach Anhören des Gemeinderates und nachdem sie sich von der
-Zweckmässigkeit des Vorhabens überzeugt hat, ein Vorprojekt auf.
+aus, nach Anhören des Gemeindevorstands47 und nachdem sie sich von
+der Zweckmässigkeit des Vorhabens überzeugt hat, ein Vorprojekt auf.
 
 Orientierungsversammlung
 
@@ -822,7 +819,7 @@ gemeinsame
 hinaus beschafft sich die Genossenschaft das erforderliche Land durch für
 Anlagen
 einen allgemeinen Abzug vom Wert des alten Bestands der Grundeigentümer.
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 19
 
@@ -916,7 +913,7 @@ Subventionen ausrichten:
 a. an die Kosten der Landumlegung 50% der beitragsberechtigten
 Ausgaben,
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 21
 
@@ -1000,7 +997,7 @@ die Unterhaltskosten.
 2 Die Unterhaltsorganisation regelt den Unterhalt und die Benützung der bestehenden sowie den Bau neuer Anlagen in einer Unterhaltsordnung, welche vom Regierungsrat zu genehmigen ist.
 3 . . .46
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 23
 
@@ -1071,20 +1068,20 @@ Zustimmung der Mehrheit der übrigen Eigentümer oder der Genossenschaft.
 3 Die Zustimmung ist zu erteilen, wenn der Ausbaustand des Wegs
 für den vorgesehenen Gebrauch genügt und dieser den land- oder
 forstwirtschaftlichen Verkehr nicht wesentlich beeinträchtigt. Die Auferlegung einer Entschädigung sowie der Kosten eines allfälligen Ausbaus bleiben vorbehalten.
-4 Kommt eine Einigung unter den Flurwegeigentümern nicht zustande, entscheidet der Gemeinderat.
+4 Kommt eine Einigung unter den Flurwegeigentümern nicht zustande, entscheidet der Gemeindevorstand47.
 § 111. 1 Fussgänger sind berechtigt, Flur-, Genossenschafts- und b. Dritter
 Holzabfuhrwege ohne besondere Erlaubnis zu benützen.
 2 Eigentümer, deren Grundstücke in der Nähe eines Flurwegs liegen, können verlangen, dass ihnen gegen angemessene Entschädigung
 ein land- und forstwirtschaftliches Wegrecht eingeräumt wird; es ist im
 Grundbuch anzumerken.
 3 Kommt eine Einigung unter den beteiligten Grundeigentümern
-nicht zustande, entscheidet der Gemeinderat.
+nicht zustande, entscheidet der Gemeindevorstand47.
 § 112. 1 Die Wege sind durch die Eigentümer dauernd ihrem Zweck Unterhaltspflicht
 entsprechend zu unterhalten.
 2 Die Aufsichtsbehörde wacht über den Unterhalt; sie lässt die erforderlichen Arbeiten nötigenfalls auf Kosten der Säumigen ausführen.
 3 Für Beschlüsse über den Unterhalt von Flurwegen genügt die
 Mehrheit der Beteiligten.
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 25
 
@@ -1094,7 +1091,7 @@ Landwirtschaftsgesetz (LG)
 
 Aufsicht
 
-§ 113. 1 Die Aufsicht über die Flurwege obliegt dem Gemeinderat. Er führt ein Flurwegverzeichnis ohne sachenrechtliche Wirkung.
+§ 113. 1 Die Aufsicht über die Flurwege obliegt dem Gemeindevorstand47. Er führt ein Flurwegverzeichnis ohne sachenrechtliche Wirkung.
 2 Die Aufsicht über die Genossenschafts- und die nicht ausgeschiedenen Holzabfuhrwege obliegt der zuständigen Direktion.
 
 Verbote
@@ -1109,9 +1106,8 @@ a. Flurwege
 
 § 115. 1 Flurwege sind ganz oder teilweise aufzuheben, wenn sie
 nicht mehr der land- oder forstwirtschaftlichen Nutzung dienen.
-2 Die Aufhebung erfolgt durch den Gemeinderat auf Antrag der
-Mehrheit der unmittelbar betroffenen Anstösser; die übrigen Beteiligten sind anzuhören. Sie bedarf der Genehmigung durch die zuständige
-Direktion.
+2 Die Aufhebung erfolgt durch den Gemeindevorstand47 auf Antrag der Mehrheit der unmittelbar betroffenen Anstösser; die übrigen
+Beteiligten sind anzuhören. Sie bedarf der Genehmigung durch die zuständige Direktion.
 3 In eingezonten Gebieten kann die Aufhebung im Quartierplanverfahren oder durch die zuständige Direktion von Amtes wegen erfolgen.
 4 Die Rückerstattung allfälliger Staatsbeiträge bleibt vorbehalten.
 5 Die Aufhebung des Flurwegs und die Streichung im Flurwegverzeichnis bleiben ohne Einfluss auf den tatsächlichen Bestand des
@@ -1166,7 +1162,7 @@ an die §§ 45–107.
 § 119. 1 Die Grundeigentümer im Beizugsgebiet sind gegen Ent- Landschädigung des Verkehrswerts zur Abtretung des für Wege und Grä- beschaffung
 ben erforderlichen Landes verpflichtet.
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 27
 
@@ -1248,7 +1244,7 @@ unmittelbar selbst bewirtschaften.
 übrigen Betrieb ein landwirtschaftlicher Pachtvertrag von gleicher
 Dauer abgeschlossen wird.45
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 29
 
@@ -1341,7 +1337,7 @@ durch den eidgenössischen Produktionskataster bestimmt.
 
 Bergkommission
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 31
 
@@ -1391,9 +1387,8 @@ Verfahrens
 § 139. 1 Die Einleitung des Verfahrens kann erfolgen45
 a. aufgrund eines Durchführungsbeschlusses der beteiligten Grundeigentümer gemäss § 52,
 b. auf Anordnung des Regierungsrates.
-2 Die Anordnung setzt voraus, dass die Umlegung durch mindestens einen Grundeigentümer und den Gemeinderat befürwortet wird
-oder dass sie sich im Zusammenhang mit der Unterstützung eines
-Betriebs durch Zusatzbeiträge aufdrängt.
+2 Die Anordnung setzt voraus, dass die Umlegung durch mindestens einen Grundeigentümer und den Gemeindevorstand47 befürwortet wird oder dass sie sich im Zusammenhang mit der Unterstützung
+eines Betriebs durch Zusatzbeiträge aufdrängt.
 3 In zusammenlegungsbedürftigen Gebieten setzt die Anordnung
 überdies voraus, dass sich die Umlegung nicht nachteilig auf die künftige Zusammenlegung des angrenzenden Gebiets auswirkt.
 
@@ -1433,7 +1428,7 @@ von 30 Jahren seit der Schlusszahlung.
 Bodenverbesseder Zerstörung wieder herzustellen.
 rungsanlagen
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 33
 
@@ -1523,7 +1518,7 @@ Vierter Abschnitt: Pflanzenschutz, Elementarschäden
 § 159. Der Kanton45 fördert Massnahmen gegen Schäden, welche Grundsatz
 die landwirtschaftliche Produktion bedrohen.
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 35
 
@@ -1596,8 +1591,8 @@ senschaften
 werden.
 a. Voraus2 Für diese Genossenschaften gelten unter Vorbehalt von § 165 setzungen
 sinngemäss die §§ 45–66, 69 und 70.
-§ 165. 1 Die zuständige Direktion bestimmt auf Begehren des b. Besondere
-Gemeinderates oder mehrerer Grundeigentümer das Beizugsgebiet. Vorschriften
+§ 165. 1 Die zuständige Direktion bestimmt auf Begehren des Ge- b. Besondere
+meindevorstands47 oder mehrerer Grundeigentümer das Beizugsgebiet. Vorschriften
 GenossenZum Beizugsgebiet kann beim Regierungsrat Rekurs erhoben werden. für
 schaften
 2 Gegen Beschlüsse und Verfügungen der Genossenschaft und ihrer
@@ -1618,7 +1613,7 @@ anstalten empfohlen werden,
 c. die Aufwendungen der Gemeinden bei der Durchführung und
 Überwachung der Massnahmen; die Gemeinden können die Grundeigentümer oder Pächter mit den Restkosten belasten.
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 37
 
@@ -1708,7 +1703,7 @@ menhang mit einer Bodenverbesserungsmassnahme zur Vermessung oder Beseitivon
 oder Aussteckung angebracht worden sind, vorsätzlich beschädigt oder gung
 Absteckungen
 beseitigt, wird durch das Statthalteramt mit Busse bis zu Fr. 500 bestraft.
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 39
 
@@ -1750,8 +1745,8 @@ während des im einzelnen Beitragsbeschluss genannten Zeitraums
 und nur für Siedlungen,
 d. § 149 über die Rückerstattungspflicht bei gewinnbringender Verwertung, jedoch nur insofern, als neben der Veräusserung eine anderweitige Verwertung in Betracht fällt.
 3 Die vor dem Inkrafttreten dieses Gesetzes zur Ordnung der Benützung von Bodenverbesserungsanlagen erlassenen Verbote bleiben
-bestehen; Übertretungen werden durch den Gemeinderat mit Busse
-bis zu Fr. 200 bestraft.
+bestehen; Übertretungen werden durch den Gemeindevorstand47 mit
+Busse bis zu Fr. 200 bestraft.
 
 Vollzug
 
@@ -1804,20 +1799,20 @@ seit 1. Januar 1991 (OS 51, 350).
 seit 1. Januar 1991 (OS 51, 350).
 27 Eingefügt durch G vom 8. Dezember 1991 (OS 52, 51). In Kraft seit 1. Januar
 1990.
+28 Eingefügt durch G vom 8. Dezember 1991 (OS 52, 51). In Kraft seit 1. Januar
+1990 (OS 52, 558).
 2
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 41
 
 910.1
-28
+29
 
 Landwirtschaftsgesetz (LG)
 
 Eingefügt durch G vom 8. Dezember 1991 (OS 52, 51). In Kraft seit 1. Januar
-1990 (OS 52, 558).
-29 Eingefügt durch G vom 8. Dezember 1991 (OS 52, 51). In Kraft seit 1. Januar
 1994 (OS 52, 558).
 30 Heute 30 Tage gemäss Verwaltungsrechtspflegegesetz in der Fassung vom
 8. Juni 1997 (OS 54, 268).
@@ -1851,5 +1846,6 @@ Kraft seit 1. Mai 2014.
 seit 1. Mai 2014.
 46 Aufgehoben durch G vom 28. Oktober 2013 (OS 69, 197; ABl 2012, 632). In
 Kraft seit 1. Mai 2014.
+47 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
 
 42
