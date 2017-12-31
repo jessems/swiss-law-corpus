@@ -4,27 +4,27 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Übereinkommen vom 16. November 1989 gegen Doping (mit Anhang)"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.812.122.1
 
 Übereinkommen
 gegen Doping
 Abgeschlossen in Strassburg am 16. November 1989
-Von der Bundesversammlung genehmigt am 22. September 19922
+Von der Bundesversammlung genehmigt am 22. September 19921
 Schweizerische Ratifikationsurkunde hinterlegt am 5. November 1992
 In Kraft getreten für die Schweiz am 1. Januar 1993
 
-(Stand am 1. Januar 2017)
+(Stand am 1. Januar 2018)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die anderen Vertragsstaaten
-des Europäischen Kulturabkommens3 und die anderen Staaten,
+des Europäischen Kulturabkommens2 und die anderen Staaten,
 die dieses Übereinkommen unterzeichnen –
 in der Erwägung, dass es das Ziel des Europarats ist, eine engere Verbindung zwischen seinen Mitgliedern herbeizuführen, um die Ideale und Grundsätze, die ihr
 gemeinsames Erbe sind, zu wahren und zu fördern und ihren wirtschaftlichen und
@@ -36,7 +36,7 @@ besorgt über die zunehmende Anwendung von Dopingwirkstoffen und -methoden
 durch Sportler und Sportlerinnen im gesamten Sportbereich und die sich daraus
 ergebenden Folgen für die Gesundheit der Sportler und die Zukunft des Sports;
 im Hinblick darauf, dass dieses Problem die ethischen Grundsätze und erzieherischen Werte gefährdet, die in der Olympischen Charta, in der Internationalen Charta
-der UNESCO4 für Sport und Leibeserziehung und in der Entschliessung (76) 41 des
+der UNESCO3 für Sport und Leibeserziehung und in der Entschliessung (76) 41 des
 Ministerkomitees des Europarats, auch bekannt als die «Europäische Charta des
 Sports für Alle», enthalten sind;
 eingedenk der von den internationalen Sportorganisationen angenommenen Vorschriften, Leitlinien und Erklärungen gegen Doping;
@@ -44,15 +44,13 @@ in Anbetracht dessen, dass staatliche Behörden und freiwillige Sportorganisatio
 einander ergänzende Verantwortung im Kampf gegen Doping im Sport tragen, insbesondere für die Gewähr, dass Sportveranstaltungen ordnungsgemäss und gestützt
 auf den Grundsatz des fairen Spiels durchgeführt werden, sowie für den Schutz der
 Gesundheit derjenigen, die an diesen Sportveranstaltungen teilnehmen;
+
 AS 1993 1238; BBl 1992 II 1345
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen
-Ausgabe dieser Sammlung.
-2
 AS 1993 1237
-3
+2
 SR 0.440.1
-4
+3
 Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur.
 
 1
@@ -111,7 +109,7 @@ c)
 bedeutet «Sportler und Sportlerinnen» die Personen, die regelmässig an
 Sportveranstaltungen teilnehmen.
 
-Übereink. gegen Doping
+Doping. Übereink.
 
 0.812.122.1
 
@@ -216,7 +214,7 @@ medizinischen Bereich Tätigen wird in diesen Erziehungsprogrammen die Bedeutung
 
 4
 
-Übereink. gegen Doping
+Doping. Übereink.
 
 0.812.122.1
 
@@ -338,7 +336,7 @@ auf internationaler Ebene die in Artikel 4 Absatz 1 genannten Ziele zu erreichen
 sein, die für die Einrichtung eigener Laboratorien notwendigen Erfahrungen, Kenntnisse und Techniken zu erwerben.
 6
 
-Übereink. gegen Doping
+Doping. Übereink.
 
 Art. 9
 
@@ -435,7 +433,7 @@ Vertragsparteien dem Generalsekretär ihre Annahme der Änderung mitgeteilt habe
 
 8
 
-Übereink. gegen Doping
+Doping. Übereink.
 
 0.812.122.1
 
@@ -463,7 +461,7 @@ Art. 15
 auf einen Zeitabschnitt von einem Monat nach der Unterzeichnung oder der Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunde folgt.
 Art. 16
 (1) Nach Inkrafttreten dieses Übereinkommens kann das Ministerkomitee des Europarats nach Konsultierung der Vertragsparteien durch einen mit der in Artikel 20
-Buchstabe d der Satzung des Europarats5 vorgesehenen Mehrheit und mit einhelliger
+Buchstabe d der Satzung des Europarats4 vorgesehenen Mehrheit und mit einhelliger
 Zustimmung der Vertreter der Vertragsstaaten, die Anspruch auf einen Sitz im
 Komitee haben, gefassten Beschluss jeden Nichtmitgliedstaat einladen, dem Übereinkommen beizutreten.
 (2) Für jeden beitretenden Staat tritt das Übereinkommen am ersten Tag des Monats
@@ -472,7 +470,7 @@ Art. 17
 (1) Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde einzelne oder mehrere
 Hoheitsgebiete bezeichnen, auf die dieses Übereinkommen Anwendung findet.
 
-5
+4
 
 SR 0.192.030
 
@@ -540,7 +538,7 @@ i)
 jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit
 diesem Übereinkommen.
 
-Übereink. gegen Doping
+Doping. Übereink.
 
 0.812.122.1
 
@@ -557,23 +555,23 @@ dieses Übereinkommens beteiligt waren, und allen zum Beitritt zu dem Übereinko
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
-Anhang6
+Anhang5
 
-Liste der verbotenen Wirkstoffe und Methoden 2017/Welt-AntiDoping-Code: Jeder-zeit verbotene Wirkstoffe und Methoden
+Liste der verbotenen Wirkstoffe und Methoden 2018/Welt-AntiDoping-Code: Jeder-zeit verbotene Wirkstoffe und Methoden
 (in und ausserhalb von Wettkämpfen)
 
-6
+5
 
 12
 
-Dieser Anhang wird in der AS nicht veröffentlicht. Er ist beim Bundesamt für Sport,
-2532 Magglingen, erhältlich (AS 2017 465).
+Dieser Anhang wird in der AS nicht veröffentlicht (AS 2018 33).
+Er ist beim Bundesamt für Sport, 2532 Magglingen, erhältlich.
 
 0.812.122.1
 
-Übereink. gegen Doping
+Doping. Übereink.
 
-Geltungsbereich am 19. Dezember 20117
+Geltungsbereich am 30. November 20176
 Vertragsstaaten
 
 Ratifikation
@@ -593,7 +591,7 @@ Belarus
 Belgien
 Bosnien und Herzegowina
 Bulgarien
-Dänemarka
+Dänemark a
 Deutschland
 Estland
 Finnland
@@ -613,6 +611,7 @@ Liechtenstein
 Litauen
 Luxemburg
 Malta
+Marokko
 Mazedonien
 Moldau*
 Monaco
@@ -692,6 +691,8 @@ Montenegro
 21. Juni
 1996
 3. November 2011
+19. Juni
+2013 B
 30. März
 1994 B
 27. Januar
@@ -713,12 +714,13 @@ Montenegro
 1. Juli
 1. August
 1. Januar
+1. Oktober
 1. Mai
 1. März
 1. Januar
 6. Juni
 
-7
+6
 
 1991
 2003
@@ -733,15 +735,16 @@ Montenegro
 1996
 1996
 2012
+2013
 1994
 2009
 2004
 2006
 
-AS 1995 4421, 1998 880, 1999 2857, 2000 2584, 2002 473, 2003 2371, 2004 1307,
-2005 1007, 2007 4465, 2009 1133 und 2012 433.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 1993 1238, 1995 4421, 1998 880, 1999 2857, 2000 2584, 2002 473, 2003 2371,
+2004 1307, 2005 1007, 2007 4465, 2009 1133, 2012 433 und 2018 33.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -757,7 +760,7 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-Niederlandeb
+Niederlande b
 Curaçao
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
