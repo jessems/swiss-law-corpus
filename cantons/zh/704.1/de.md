@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "704.1"
 title: "Kantonales Geoinformationsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://zh.odat.ch/cc/704.1-083.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/704.1-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23909"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -83,11 +83,11 @@ Die Geodaten gemäss § 3 Abs. 1 sind öffentlich zugänglich und können von je
 
 <sup>1</sup> Der Regierungsrat bezeichnet die frei zugänglichen Geobasisdaten des kantonalen Rechts und regelt für die übrigen dieser Daten die Zugangsberechtigung. Unter den andern Geodaten des Kantons bezeichnet er jene, die mittels Download- oder Darstellungsdienst öffentlich zugänglich sind.
 
-<sup>2</sup> Für die Geobasisdaten des kommunalen Rechts und die andern Geodaten der Gemeinde trifft der Gemeinderat die entsprechenden Festlegungen.
+<sup>2</sup> Für die Geobasisdaten des kommunalen Rechts und die andern Geodaten der Gemeinde trifft der Gemeindevorstand[^6] die entsprechenden Festlegungen.
 
 ###### § 10 Vorabkontrolle
 
-<sup>1</sup> Werden Geodaten gemäss § 3 Abs. 1 mit Download-Dienst zugänglich gemacht, ist eine Vorabkontrolle durch die Beauftragte oder den Beauftragten für den Datenschutz gemäss § 10 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)[^6] erforderlich.
+<sup>1</sup> Werden Geodaten gemäss § 3 Abs. 1 mit Download-Dienst zugänglich gemacht, ist eine Vorabkontrolle durch die Beauftragte oder den Beauftragten für den Datenschutz gemäss § 10 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)[^7] erforderlich.
 
 <sup>2</sup> Der Zugang zu Geodaten kann ohne Vorabkontrolle gewährt werden, wenn die Daten offensichtlich keine Auswirkungen auf bestimmte oder bestimmbare Personen haben, insbesondere
 
@@ -129,7 +129,7 @@ Die Geodaten gemäss § 3 Abs. 1 sind öffentlich zugänglich und können von je
 
 <sup>4</sup> Der Regierungsrat regelt die Einzelheiten.
 
-###### § 14[^7] Gebühren für Datenzugang und -nutzung durch Dritte
+###### § 14[^8] Gebühren für Datenzugang und -nutzung durch Dritte
 
 <sup>1</sup> Für den Zugang zu Geodaten des Kantons und der Gemeinden und deren Nutzung sowie für die Nutzung von Geodiensten können Gebühren erhoben werden.
 
@@ -229,7 +229,7 @@ Art. 20 GeoIG[^4] gilt sinngemäss für Geobasisdaten des kantonalen und kommuna
 - a. die Leitung, Verifikation, Überwachung und Genehmigung der amtlichen Vermessung,
 - b. das Erheben, Nachführen und Verwalten der Lage- und Höhenfixpunkte 2,
 - c. die Vermarkung und Vermessung der Staatsstrassen, der von ihm unterhaltenen öffentlichen Gewässer und der Kantonsgrenzen sowie das Verwalten der Hoheitsgrenzen,
-- d. die periodische Nachführung der Vermessungswerke, die auf der Grundlage der Verordnung vom 18. November 1992 über die amtliche Vermessung (VAV)[^8] erhoben oder aktualisiert worden sind,
+- d. die periodische Nachführung der Vermessungswerke, die auf der Grundlage der Verordnung vom 18. November 1992 über die amtliche Vermessung (VAV)[^9] erhoben oder aktualisiert worden sind,
 - e. das Bereitstellen kantonaler Kartenwerke,
 - f. die Leitung und Organisation des ÖREB-Katasters,
 - g. besondere Anpassungen des Vermessungswerks und des ÖREB-Katasters von grossem kantonalem oder nationalem Interesse,
@@ -298,7 +298,7 @@ Mit Busse bis zu Fr. 5000 wird bestraft, wer vorsätzlich
 
 ###### § 29 Änderung bisherigen Rechts
 
-Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911[^9] wird wie folgt geändert: . . .[^10]
+Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911[^10] wird wie folgt geändert: . . .[^11]
 
 ###### § 30 Umsetzung
 
@@ -313,7 +313,7 @@ Der Regierungsrat legt einen Zeitplan fest für
 
 <sup>1</sup> Die Gemeinden arbeiten ihr Vermessungswerk bis spätestens ein Jahr nach Inkrafttreten dieses Gesetzes in das Datenmodell DM01/24 um.
 
-<sup>2</sup> Gemeinden, deren Vermessungswerk nicht auf der Grundlage der VAV[^8] erhoben oder aktualisiert worden ist, aktualisieren ihr Vermessungswerk bis spätestens drei Jahre nach Inkrafttreten dieses Gesetzes.
+<sup>2</sup> Gemeinden, deren Vermessungswerk nicht auf der Grundlage der VAV[^9] erhoben oder aktualisiert worden ist, aktualisieren ihr Vermessungswerk bis spätestens drei Jahre nach Inkrafttreten dieses Gesetzes.
 
 <sup>3</sup> Soweit die Erneuerungsarbeiten innerhalb der Fristen nach Abs. 1 und 2 vorgenommen werden, richtet der Kanton Beiträge nach § 27 aus.
 
@@ -324,8 +324,9 @@ Der Regierungsrat legt einen Zeitplan fest für
 [^3]: ABl 2010, 1280.
 [^4]: SR 510.62.
 [^5]: SR 510.620.
-[^6]: LS 170.4.
-[^7]: Inkrafttreten: 1. Januar 2014 (OS 68, 429; ABl 2013-10-11).
-[^8]: SR 211.432.2.
-[^9]: LS 230.
-[^10]: Text siehe OS 67, 330.
+[^6]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
+[^7]: LS 170.4.
+[^8]: Inkrafttreten: 1. Januar 2014 (OS 68, 429; ABl 2013-10-11).
+[^9]: SR 211.432.2.
+[^10]: LS 230.
+[^11]: Text siehe OS 67, 330.
