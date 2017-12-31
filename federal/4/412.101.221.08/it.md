@@ -4,16 +4,16 @@ sr: "412.101.221.08"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/566"
 title: "Ordinanza della SEFRI dell' 8 luglio 2009 sulla formazione professionale di base Orafa/Orafo con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/566/20150201/it/xml/fedlex-data-admin-ch-eli-cc-2009-566-20150201-it-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/566/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2009-566-20180101-it-xml-1.xml"
 format: "akn"
 ---
 
 412.101.221.08
 
-Ordinanza della SEFRI**<sup>[^1]</sup>** <br>sulla formazione professionale di base <br>Orafa/Orafo <br>con attestato federale di capacità (AFC)
+Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Orafa/Orafo <br>con attestato federale di capacità (AFC)
 
-dell’8 luglio 2009 (Stato 1° febbraio 2015)
+dell’8 luglio 2009 (Stato 1° gennaio 2018)
 
 | 50003 | Orafa AFC/Orafo AFC Goldschmiedin EFZ/Goldschmied EFZ Bijoutière CFC/Bijoutier CFC |
 |---|---|
@@ -23,9 +23,9 @@ dell’8 luglio 2009 (Stato 1° febbraio 2015)
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^2] sulla formazione <br>professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione <br>professionale (OFPr),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:
+ordina:*[^4]*
 
 # Sezione 1: Oggetto, indirizzi professionali e durata
 
@@ -103,11 +103,17 @@ La competenza sociale e personale comprende conoscenze e capacità nei seguenti 
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 7
+###### Art. 7[^5]
 
-<sup>1</sup> All’inizio e durante[^4] la formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+<sup>2</sup> Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
+
+<sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
+
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+
+<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
 # Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
 
@@ -117,7 +123,7 @@ La competenza sociale e personale comprende conoscenze e capacità nei seguenti 
 
 <sup>2</sup> L’insegnamento scolastico obbligatorio comprende 1440 lezioni. Di queste, 160 sono dedicate all’insegnamento dello sport.
 
-<sup>3</sup> I corsi interaziendali hanno una durata complessiva minima di 44[^5] e massima di 72 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
+<sup>3</sup> I corsi interaziendali hanno una durata complessiva minima di 44[^6] e massima di 72 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
 
 ###### Art. 9 Lingua d’insegnamento
 
@@ -154,7 +160,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata <br>dall’azienda
 
@@ -231,7 +237,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 - a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata da 28 a 32 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata di tre ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto e orale. L’esame orale dura al massimo un’ora;
 - c. «creazione e disegno professionale», della durata di cinque ore. L’esame ha luogo verso la fine della formazione professionale di base;
-- d. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- d. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 - [tab] <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
 ###### Art. 20 Superamento dell’esame finale, calcolo e ponderazione delle note
@@ -306,19 +312,19 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 
 La Commissione svizzera per lo sviluppo professionale e la qualità ha la seguente composizione:
 
-- a. da quattro a sei rappresentanti dell’*OdA der Schmuckbranche*[^8];
+- a. da quattro a sei rappresentanti dell’*OdA der Schmuckbranche*[^9];
 - b. due rappresentanti dei docenti di materie professionali;
 - c. almeno un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
 
 <sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
 
-<sup>3</sup> La Commissione si autocostituisce.[^9]
+<sup>3</sup> La Commissione si autocostituisce.[^10]
 
 <sup>4</sup>
 
 La Commissione ha i seguenti compiti:
 
-- a. adegua costantemente, ma almeno ogni cinque anni, il piano di formazione di cui all’articolo 10 agli sviluppi economici, tecnologici, ecologici[^10] e didattici. A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Gli adeguamenti devono essere approvati dai rappresentanti della Confederazione e dei Cantoni e convalidati dalla SEFRI;
+- a. adegua costantemente, ma almeno ogni cinque anni, il piano di formazione di cui all’articolo 10 agli sviluppi economici, tecnologici, ecologici[^11] e didattici. A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Gli adeguamenti devono essere approvati dai rappresentanti della Confederazione e dei Cantoni e convalidati dalla SEFRI;
 - b. richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi osservati interessino disposizioni della stessa, segnatamente le competenze operative di cui agli articoli 4–6.
 
 # Sezione 11: Disposizioni finali
@@ -329,11 +335,11 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 25 maggio 1992[^11] concernente il tirocinio e l’esame finale di tirocinio per orafi;
-- b. il programma del 25 maggio 1992[^12] per l’insegnamento professionale degli orafi;
-- c. il regolamento del 28 ottobre 1994[^13] concernente il tirocinio e l’esame finale di tirocinio per incastonatori;
-- d. il programma del 28 ottobre 1994[^14] per l’insegnamento professionale degli incastonatori;
-- e. il regolamento del 28 ottobre 1994[^15] concernente il tirocinio e l’esame finale di tirocinio per argentieri.
+- a. il regolamento del 25 maggio 1992[^12] concernente il tirocinio e l’esame finale di tirocinio per orafi;
+- b. il programma del 25 maggio 1992[^13] per l’insegnamento professionale degli orafi;
+- c. il regolamento del 28 ottobre 1994[^14] concernente il tirocinio e l’esame finale di tirocinio per incastonatori;
+- d. il programma del 28 ottobre 1994[^15] per l’insegnamento professionale degli incastonatori;
+- e. il regolamento del 28 ottobre 1994[^16] concernente il tirocinio e l’esame finale di tirocinio per argentieri.
 
 <sup>2</sup> È revocata l’approvazione del regolamento del 12 ottobre 1987 concernente i corsi d’introduzione per orafi.
 
@@ -349,18 +355,19 @@ Sono abrogati:
 
 <sup>2</sup> Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (art. 17–23) entrano in vigore il 1° gennaio 2014.
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: Versione del 19 dicembre 2011
-[^5]: Versione del 19 dicembre 2011
-[^6]: RS 412.101.241
+[^1]: RS 412.10
+[^2]: RS 412.101
+[^3]: RS 822.115
+[^4]: Nuovo testo giusta il n. I 77 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta il n. II 77 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Versione del 19 dicembre 2011
 [^7]: RS 412.101.241
-[^8]: Versione del 10 dicembre 2014, in vigore dal 1° febbraio 2015
-[^9]: Versione del 19 dicembre 2011
+[^8]: RS 412.101.241
+[^9]: Versione del 10 dicembre 2014, in vigore dal 1° febbraio 2015
 [^10]: Versione del 19 dicembre 2011
-[^11]: FF 1992 V 892
+[^11]: Versione del 19 dicembre 2011
 [^12]: FF 1992 V 892
-[^13]: FF 1995 I 1107
+[^13]: FF 1992 V 892
 [^14]: FF 1995 I 1107
-[^15]: FF 1995 I 1108
+[^15]: FF 1995 I 1107
+[^16]: FF 1995 I 1108
