@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "175.050"
 title: "Gemeindegesetz des Kantons Graubünden"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/49592/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/49599/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9354"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 175.050
 
 Lescha da vischnancas dal chantun Grischun
-dals 28-04-1974 (versiun dals 01-01-2016)
+dals 28-04-1974 (versiun dals 01-01-2018)
 
 acceptada dal pievel ils 28 d'avrigl 19741)
 
@@ -1275,14 +1275,25 @@ Art. 89 *
 Sche duas u sche pliras vischnancas politicas fusiuneschan, ston er las vischnancas
 burgaisas fusiunar en moda congruenta. *
 2
-Il dretg da burgais sa drizza tenor la vischnanca politica. *
+Il dretg da burgais sa drizza tenor la vischnanca politica. Persunas cun dretg da
+burgais da las vischnancas fusiunantas survegnan il dretg da burgais da la nova
+vischnanca politica. *
+2bis
+Entaifer 3 onns suenter l'entrada en vigur da la fusiun pon ellas dumandar –
+cunter ina taxa – ch'il num d'ina anteriura vischnanca burgaisa vegnia inscrit en il
+register da stadi civil en parantesas davos il nov dretg da burgais sco renviament a la
+derivanza. *
 3
 Sche las vischnancas burgaisas sa schlian en il rom d'ina fusiun da las vischnancas
 politicas, po la facultad burgaisa vegnir externalisada en associaziuns burgaisas. *
 Art. 90 *
+DG 217.250
+
+22
 
 …
 
+175.050
 Art. 91 *
 5. cunvegna
 1
@@ -1292,11 +1303,6 @@ cunvegna. *
 Quella sto vegnir approvada da la regenza. La decisiun da la regenza è definitiva. *
 3
 Sche las vischnancas na pon betg sa cunvegnir, decida la regenza definitivamain.
-DG 217.250
-
-22
-
-175.050
 Art. 92 *
 6. votaziuns consultativas e votaziuns da quorum
 1
@@ -1341,16 +1347,6 @@ I. Princip
 En il senn da la constituziun chantunala 1) surveglia la regenza las vischnancas e las
 instituziuns ch'èn responsablas per la collavuraziun intercommunala sco er las
 regiuns. *
-2
-Decisiuns da la regenza tenor questa part èn definitivas cun resalva da las decisiuns
-tenor l'artitgel 100 alinea 1. *
-Art. 96
-
-II. Cumpetenzas spezialas da surveglianza
-1. approvaziun da relaschs communals
-1
-Il relasch e la midada da constituziuns communalas ston vegnir suttamess a la
-regenza per l'approvaziun. *
 1)
 
 DG 110.100
@@ -1360,14 +1356,23 @@ DG 110.100
 175.050
 2
 
+Decisiuns da la regenza tenor questa part èn definitivas cun resalva da las decisiuns
+tenor l'artitgel 100 alinea 1. *
+Art. 96
+
+II. Cumpetenzas spezialas da surveglianza
+1. approvaziun da relaschs communals
+1
+Il relasch e la midada da constituziuns communalas ston vegnir suttamess a la
+regenza per l'approvaziun. *
+2
 …*
+3
 Resalvadas restan prescripziuns spezialas da la legislaziun chantunala davart
 l'approvaziun da relaschs communals 1).
 4
 L'approvaziun n'excluda betg ch'ina prescripziun possia vegnir contestada tras in
 recurs.
-3
-
 Art. 97 *
 
 2. surveglianza da las finanzas
@@ -1407,7 +1412,15 @@ c) surveglianza speziala da las finanzas
 Sin basa dal resultat d'in scleriment da la situaziun finanziala po la regenza
 suttametter ina vischnanca, ina vischnanca burgaisa, ina regiun u ina corporaziun da
 vischnancas ad ina surveglianza speziala da las finanzas.
+1)
+
+24
+
+cf. latiers en spezial ils art. 42 e 77 da questa lescha
+
+175.050
 2
+
 Questa subordinaziun ha lieu sin trais differents stgalims d'intervenziun:
 a)
 cussegliaziun ed assistenza;
@@ -1419,13 +1432,6 @@ c)
 curatella.
 3
 La regenza fixescha ils criteris e las mesiras dals singuls stgalims d'intervenziun.
-1)
-
-24
-
-cf. latiers en spezial ils art. 42 e 77 da questa lescha
-
-175.050
 Art. 98
 3. curatella, premissa, consequenzas
 1
@@ -1468,15 +1474,6 @@ En cas che l'obligaziun d'uffizi vegn violada grevamain u en cas ch'i vegn refus
 permanentamain d'observar ordinaziuns da las instanzas chantunalas da
 surveglianza, ha la regenza il dretg da destituir commembers d'autoritads
 communalas da lur uffizi.
-Art. 101
-III. Agid d'execuziun
-1
-Sin dumonda da las vischnancas conceda il chantun – sche necessari – agid
-d'execuziun a quellas.
-2
-En spezial pon ils organs da la polizia chantunala vegnir mess a disposiziun a las
-vischnancas. *
-
 1)
 2)
 
@@ -1486,6 +1483,15 @@ CS 311.0
 25
 
 175.050
+Art. 101
+III. Agid d'execuziun
+1
+Sin dumonda da las vischnancas conceda il chantun – sche necessari – agid
+d'execuziun a quellas.
+2
+En spezial pon ils organs da la polizia chantunala vegnir mess a disposiziun a las
+vischnancas. *
+
 11. Disposiziuns finalas
 Art. 102
 I. Dretg abolì
@@ -1524,9 +1530,6 @@ III. Disposiziuns transitoricas tar la revisiun parziala dals 31 d'avust
 1
 Entaifer dus onns a partir da l'entrada en vigur da questa lescha ston ils circuls
 reglar en la constituziun la cumposiziun dal cussegl cirquital.
-Art. 103b * IV. Corporaziuns burgaisas *
-1
-Las corporaziuns burgaisas existentas suttastattan a las disposiziuns da l'artitgel 82.
 
 1)
 2)
@@ -1543,6 +1546,9 @@ vDG 260 (LItCCS vesair DG 210.100)
 CUL 1962, 186 (lescha vesair DG 150.100)
 
 175.050
+Art. 103b * IV. Corporaziuns burgaisas *
+1
+Las corporaziuns burgaisas existentas suttastattan a las disposiziuns da l'artitgel 82.
 Art. 103c *
 
 V. Disposiziuns transitoricas tar la revisiun parziala dals 23 d'avrigl
@@ -1584,18 +1590,17 @@ Art. 103f *
 1
 Ils ultims organs da las corporaziuns regiunalas èn responsabels ch'ils documents
 vegnian archivads e surdads confurm a l'urden.
+
+27
+
+175.050
 Art. 103g * 5. meds da lavur, mobigliar e bains immobigliars
 1
 Las corporaziuns regiunalas surlaschan gratuitamain a la regiun ils meds da lavur,
 il mobigliar sco er ils bains immobigliars ed ils dretgs reals limitads ch'èn avant
 maun il mument da la surdada e che vegnan duvrads da la regiun. L'inscripziun en il
 register funsil vegn fatga gratuitamain sin annunzia da la regiun.
-
-27
-
-175.050
 2
-
 Sche la corporaziun regiunala e la regiun na chattan nagina enclegientscha davart
 l'attribuziun da bains immobigliars e da dretgs reals limitads, decida la regenza
 definitivamain.
@@ -1610,8 +1615,15 @@ Ils statuts ston vegnir relaschads a norma da l'artitgel 62e.
 3
 Fin il pli tard l'ultim mais avant che la divisiun dal chantun en regiuns entra en
 vigur ston ils statuts vegnir inoltrads a la regenza per l'approvaziun.
+Art. 103i *
+VI. Dretg da burgais en cas da fusiuns da vischnancas
+1
+Persunas cun dretg da burgais da vischnancas che han fusiunà pli baud pon
+dumandar entaifer 3 onns dapi l'entrada en vigur da questa lescha – cunter ina taxa –
+che lur dretg da burgais communal vegnia inscrit en il register da stadi civil tenor il
+dretg nov.
 Art. 104
-VI. Entrada en vigur *
+VII. Entrada en vigur *
 1
 La regenza fixescha il termin da l'entrada en vigur. 1)
 
@@ -2518,6 +2530,10 @@ Conclus
 13-01-2015
 13-01-2015
 13-01-2015
+13-06-2017
+13-06-2017
+13-06-2017
+13-06-2017
 
 32
 
@@ -2549,6 +2565,10 @@ Entrada en vigur
 01-02-2015
 01-02-2015
 01-01-2016
+01-01-2018
+01-01-2018
+01-01-2018
+01-01-2018
 
 Element
 Art. 62'
@@ -2578,6 +2598,10 @@ Art. 103f
 Art. 103g
 Art. 103h
 Art. 104
+Art. 89 al. 2
+Art. 89 al. 2bis
+Art. 103i
+Art. 104
 
 Modificaziun
 integraziun
@@ -2604,6 +2628,10 @@ integraziun
 integraziun
 integraziun
 integraziun
+integraziun
+integraziun
+midada dal titel
+midada
 integraziun
 integraziun
 midada dal titel
@@ -2636,6 +2664,10 @@ Publicaziun en la CUL
 2015-005
 2015-005
 2015-005
+2017-045
+2017-045
+2017-045
+2017-045
 
 175.050
 
@@ -3272,6 +3304,8 @@ Art. 88
 Art. 89
 Art. 89 al. 1
 Art. 89 al. 2
+Art. 89 al. 2
+Art. 89 al. 2bis
 Art. 89 al. 3
 Art. 90
 Art. 90
@@ -3284,8 +3318,6 @@ Art. 93 al. 4
 Art. 94
 Art. 94 al. 3
 Titel 10.
-Art. 95
-Art. 95 al. 1
 
 Conclus
 13-01-2015
@@ -3340,6 +3372,8 @@ Conclus
 26-11-2000
 14-02-2012
 14-02-2012
+13-06-2017
+13-06-2017
 14-02-2012
 07-12-2005
 13-01-2015
@@ -3352,8 +3386,6 @@ Conclus
 07-12-2005
 31-08-2006
 07-12-2005
-07-12-2005
-13-01-2015
 
 Entrada en vigur
 01-01-2016
@@ -3408,6 +3440,8 @@ Entrada en vigur
 01-01-2001
 01-07-2012
 01-07-2012
+01-01-2018
+01-01-2018
 01-07-2012
 01-07-2006
 01-01-2016
@@ -3420,8 +3454,6 @@ Entrada en vigur
 01-07-2006
 01-01-2007
 01-07-2006
-01-07-2006
-01-01-2016
 
 Modificaziun
 integraziun
@@ -3476,6 +3508,8 @@ revisiun totala
 revisiun totala
 midada
 midada
+midada
+integraziun
 integraziun
 revisiun totala
 aboliziun
@@ -3487,8 +3521,6 @@ revisiun totala
 integraziun
 revisiun totala
 integraziun
-midada
-revisiun totala
 midada
 
 Publicaziun en la CUL
@@ -3509,16 +3541,20 @@ Publicaziun en la CUL
 2006, 3310
 2006, 3310
 2006, 3310
+2017-045
+2017-045
 2015-005
 2006, 3310
 2006, 3310
 2006, 3310
-2015-005
+-
 
 35
 
 175.050
 Element
+Art. 95
+Art. 95 al. 1
 Art. 95 al. 2
 Art. 96 al. 1
 Art. 96 al. 2
@@ -3544,12 +3580,16 @@ Art. 103e
 Art. 103f
 Art. 103g
 Art. 103h
+Art. 103i
+Art. 104
 Art. 104
 Art. 104
 
 36
 
 Conclus
+07-12-2005
+13-01-2015
 31-08-2006
 07-12-2005
 26-11-2000
@@ -3575,10 +3615,14 @@ Conclus
 13-01-2015
 13-01-2015
 13-01-2015
+13-06-2017
 31-08-2006
 13-01-2015
+13-06-2017
 
 Entrada en vigur
+01-07-2006
+01-01-2016
 01-01-2007
 01-07-2006
 01-01-2001
@@ -3604,10 +3648,14 @@ Entrada en vigur
 01-02-2015
 01-02-2015
 01-02-2015
+01-01-2018
 01-01-2007
 01-01-2016
+01-01-2018
 
 Modificaziun
+revisiun totala
+midada
 integraziun
 midada
 aboliziun
@@ -3633,10 +3681,13 @@ integraziun
 integraziun
 integraziun
 integraziun
+integraziun
+midada dal titel
 midada dal titel
 midada dal titel
 
 Publicaziun en la CUL
+2015-005
 2006, 3310
 2014-031
 2014-031
@@ -3650,5 +3701,7 @@ Publicaziun en la CUL
 2015-005
 2015-005
 2015-005
+2017-045
 2006, 3311
 2015-005
+2017-045
