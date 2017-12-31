@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2017-11-08"
-source: "https://www.lexfind.ch/tolv/169810/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/169811/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -214,10 +214,12 @@ d) l'office cantonal de la population et des migrations, qui comprend :
 4° le service asile et départ, (9)
 5° le service état civil et légalisations; (9)
 e) l'office cantonal de la protection de la population et des affaires militaires, qui comprend :
-1° le service de la protection de la population et de l’obligation de servir,
+1° le service de la protection civile et des affaires militaires, (22)
 2° le centre d’instruction feu et protection civile,
 3° le service de la sécurité incendie et technique,
-4° le centre de la logistique civile et militaire;
+4° le centre de la logistique civile et militaire,
+5° l'état-major cantonal de conduite,(22)
+6° le centre d'analyse des risques; (22)
 f) l’office cantonal de l’inspection et des relations du travail, qui comprend :
 1° le service de la main-d’œuvre étrangère,
 2° le service de l’inspection du travail,
@@ -238,8 +240,7 @@ e) la Fondation Genève Tourisme & Congrès;
 f) la Fondation d’aide aux entreprises (FAE);
 g) l’Office pour la promotion de l’industrie et des technologies (OPI);
 h) les offices communaux de l'état civil;
-i) l'état-major civil cantonal de la défense;
-j) le corps de musique officiel de Landwehr. (10)
+i) le corps de musique officiel de Landwehr. (22)
 Art. 6 Aménagement, logement et énergie (DALE)
 1 Le département de l’aménagement, du logement et de l’énergie comprend :
 a) le secrétariat général, qui comprend :
@@ -303,9 +304,9 @@ d) la direction générale des véhicules, qui comprend :
 1° le service cantonal des véhicules,
 2° le service cantonal de la fourrière des véhicules; (3)
 e) la direction générale de l’environnement, qui comprend :
+
 1° le service de l'environnement et des risques majeurs, (1)
 2° le service de géologie, sols et déchets,
-
 3° le service de l’air, du bruit et des rayonnements non ionisants;
 f) la direction générale de l’eau, qui comprend :
 1° le service de la planification de l’eau,
@@ -455,9 +456,11 @@ Entrée en vigueur
 
 26.07.2017
 01.11.2017
+06.12.2017
 
 05.08.2017
 08.11.2017
+01.01.2018
 
 Modifications :
 1. n.t. : 7/1e 1°;
@@ -493,3 +496,6 @@ a. : 5/1a 8°, 5/1f 4° ( d. : 5/1f 5° >> 5/1f 4°)
 n.t. : 3/1e, 3/1f, 6/1b 4°, 6/1c 2°, 6/1c 4°, 6/1g, 8/1a
 20. a. : 2/3b (d. : 2/3c-d >> 2/3b-c)
 21. n.t. : 5/1c 6°
+22. n. : 5/1e 5°, 5/1e 6°;
+n.t. : 5/1e 1°;
+a. : 5/2i (d. : 5/2j >> 5/2i)
