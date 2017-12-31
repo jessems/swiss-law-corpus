@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.12"
 title: "Verordnung über die Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2017-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/362.12/versions/1889/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/362.12/versions/1923/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2669"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Prämienverbilligung in der Krankenpflegeversicherung
 
 (Prämienverbilligungsverordnung, PVV)
 
-Vom 12.11.2002 (Stand 01.01.2017)
+Vom 12.11.2002 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -157,9 +157,15 @@ beschliesst:
 
 ###### § 14c \* Einkommensuntergrenzen für günstige wirtschaftliche Verhältnisse
 
-<sup>1</sup> Personen, die ein Gesuch nach § 14a stellen, haben Anspruch auf Prämienverbilligung, wenn das massgebende Jahreseinkommen ihrer Eltern höchstens um den Faktor 2,75 grösser ist als die anspruchsabschliessende Obergrenze des massgebenden Jahreseinkommens der jeweiligen Berechnungseinheit gemäss Dekret über die Einkommensobergrenzen und über den Prozentanteil in der Prämienverbilligung[^3].
+<sup>1</sup> Personen, die ein Gesuch nach § 14a stellen, haben Anspruch auf Prämienverbilligung, wenn das gemäss § 14b ermittelte massgebende Jahreseinkommen ihrer Eltern höchstens um den Faktor 2,75 grösser ist als die anspruchsabschliessende Obergrenze des massgebenden Jahreseinkommens der jeweiligen Berechnungseinheit gemäss Dekret vom 21. September 2006[^3] über die Einkommensobergrenzen und über den Prozentanteil in der Prämienverbilligung. Vorbehalten bleibt Absatz 1<sup>bis</sup>. \*
 
-<sup>2</sup> Leben die Eltern der gesuchstellenden Person nicht miteinander in ungetrennter Ehe, besteht Anspruch auf Prämienverbilligung, wenn das massgebende Jahreseinkommen beider Elternteile je einzeln die Grenze nach Absatz 1 nicht überschreitet.
+<sup>1<sup>bis</sup></sup> Bei Berechnungseinheiten ohne minderjährige Kinder erhöht sich die Einkommensgrenze gemäss Absatz 1 um einen pauschalen Unterhaltszuschlag für junge erwachsene Personen, für welche die Eltern Unterhaltsbeiträge leisten und für welche eine Ausbildungszulage nach dem Bundesgesetz vom 24. März 2006[^4] über die Familienzulagen ausgerichtet wird. Der Unterhaltszuschlag beträgt: \*
+
+- a. bei einer jungen erwachsenen Person
+- b. bei 2 jungen erwachsenen Personen
+- c. pro weitere junge erwachsene Person
+
+<sup>2</sup> Leben die Eltern der gesuchstellenden Person nicht miteinander in ungetrennter Ehe, besteht Anspruch auf Prämienverbilligung, wenn das massgebende Jahreseinkommen beider Elternteile je einzeln die Grenze nach Absatz 1 oder nach Absatz 1<sup>bis</sup> nicht überschreitet. Haben beide Elternteile Anspruch auf einen Unterhaltszuschlag gemäss Absatz 1<sup>bis</sup>, wird dieser demjenigen Elternteil zugerechnet, der überwiegend für den Unterhalt der jungen erwachsenen Person aufkommt. \*
 
 ###### § 15 \* …
 
@@ -217,7 +223,7 @@ beschliesst:
 
 <sup>4</sup> Das massgebende Jahreseinkommen für das Anspruchsjahr entspricht 70% des Bruttoeinkommens des Vor-Vorjahres. Im 1. Anspruchsjahr wird das im Zuzugsjahr erzielte Bruttoeinkommen auf 1 Jahr umgerechnet.
 
-<sup>5</sup> Die Berechnungseinheit wird analog zu § 9 Absatz 4 EG KVG[^4] bestimmt.
+<sup>5</sup> Die Berechnungseinheit wird analog zu § 9 Absatz 4 EG KVG[^5] bestimmt.
 
 # 5 Schlussbestimmungen
 
@@ -233,18 +239,18 @@ beschliesst:
 
 <sup>2</sup> Die Einsprache ist innert 30 Tagen seit Zustellung des Antragsformulars oder der Verfügung schriftlich und begründet der Ausgleichskasse einzureichen.
 
-<sup>3</sup> Das Einspracheverfahren ist parteientschädigungs- und kostenlos. Für das Verfahren gilt im Weiteren das Verwaltungsverfahrensgesetz[^5].
+<sup>3</sup> Das Einspracheverfahren ist parteientschädigungs- und kostenlos. Für das Verfahren gilt im Weiteren das Verwaltungsverfahrensgesetz[^6].
 
 ###### § 20 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a. die Verordnung vom 3. Oktober 1995[^6] über den Vollzug der Prämienverbilligung in der Krankenversicherung (Verordnung I zur Prämienverbilligung),
-- b. die Verordnung vom 3. Oktober 1995[^7] über die Zuständigkeiten beim Vollzug der Prämienverbilligung in der Krankenversicherung (Verordnung II zur Prämienverbilligung),
-- c. die Verordnung vom 24. September 1996[^8] über den Zahlungsverzug von Krankenversicherten,
-- d. die Verordnung vom 7. November 2000[^9] über die Richtprämie für die Prämienverbilligung in der Krankenpflegeversicherung,
-- e. die Verordnung vom 17. Oktober 2000[^10] über die Prämienverbilligung in der Krankenversicherung im Jahre 2002,
-- f. der Regierungsratsbeschluss Nr. 1634 vom 16. Oktober 2001[^11] über die Anpassung der Krankenversicherungsprämienverbilligung für 2002.
+- a. die Verordnung vom 3. Oktober 1995[^7] über den Vollzug der Prämienverbilligung in der Krankenversicherung (Verordnung I zur Prämienverbilligung),
+- b. die Verordnung vom 3. Oktober 1995[^8] über die Zuständigkeiten beim Vollzug der Prämienverbilligung in der Krankenversicherung (Verordnung II zur Prämienverbilligung),
+- c. die Verordnung vom 24. September 1996[^9] über den Zahlungsverzug von Krankenversicherten,
+- d. die Verordnung vom 7. November 2000[^10] über die Richtprämie für die Prämienverbilligung in der Krankenpflegeversicherung,
+- e. die Verordnung vom 17. Oktober 2000[^11] über die Prämienverbilligung in der Krankenversicherung im Jahre 2002,
+- f. der Regierungsratsbeschluss Nr. 1634 vom 16. Oktober 2001[^12] über die Anpassung der Krankenversicherungsprämienverbilligung für 2002.
 
 ###### § 21 Inkrafttreten
 
@@ -309,6 +315,9 @@ GS 34.0694
 | 05.07.2016 | 01.01.2017 | § 15 | aufgehoben | GS 2016.030 |
 | 05.07.2016 | 01.01.2017 | Titel 4<sup>bis</sup> | eingefügt | GS 2016.030 |
 | 05.07.2016 | 01.01.2017 | § 18c | eingefügt | GS 2016.030 |
+| 19.09.2017 | 01.01.2018 | § 14c Abs. 1 | geändert | GS 2017.049 |
+| 19.09.2017 | 01.01.2018 | § 14c Abs. 1<sup>bis</sup> | eingefügt | GS 2017.049 |
+| 19.09.2017 | 01.01.2018 | § 14c Abs. 2 | geändert | GS 2017.049 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -353,6 +362,9 @@ GS 34.0694
 | § 14a | 30.09.2014 | 01.01.2015 | eingefügt | GS 2014.101 |
 | § 14b | 30.09.2014 | 01.01.2015 | eingefügt | GS 2014.101 |
 | § 14c | 30.09.2014 | 01.01.2015 | eingefügt | GS 2014.101 |
+| § 14c Abs. 1 | 19.09.2017 | 01.01.2018 | geändert | GS 2017.049 |
+| § 14c Abs. 1<sup>bis</sup> | 19.09.2017 | 01.01.2018 | eingefügt | GS 2017.049 |
+| § 14c Abs. 2 | 19.09.2017 | 01.01.2018 | geändert | GS 2017.049 |
 | § 15 | 20.12.2011 | 01.01.2012 | totalrevidiert | GS 37.775 |
 | § 15 | 05.07.2016 | 01.01.2017 | aufgehoben | GS 2016.030 |
 | § 16 Abs. 1 | 20.12.2011 | 01.01.2012 | geändert | GS 37.775 |
@@ -371,11 +383,12 @@ GS 34.0694
 [^1]: GS 32.474, SGS 362
 [^2]: Aufgehoben am 21. Dezember 2004 (GS 35.436),rückwirkend ab 1. Januar 2004.
 [^3]: GS 35.1060, SGS 362.1
-[^4]: GS 32.474, SGS 362
-[^5]: GS 29.677, SGS 175
-[^6]: GS 32.257, SGS 362.12
-[^7]: GS 32.263, SGS 362.13
-[^8]: GS 32.564, SGS 362.14
-[^9]: GS 33.1405, SGS 362.15
-[^10]: GS 33.1361, SGS 362.16
-[^11]: Nicht publiziert.
+[^4]: SR 836.2
+[^5]: GS 32.474, SGS 362
+[^6]: GS 29.677, SGS 175
+[^7]: GS 32.257, SGS 362.12
+[^8]: GS 32.263, SGS 362.13
+[^9]: GS 32.564, SGS 362.14
+[^10]: GS 33.1405, SGS 362.15
+[^11]: GS 33.1361, SGS 362.16
+[^12]: Nicht publiziert.
