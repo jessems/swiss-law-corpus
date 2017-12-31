@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.53"
 title: "Kantonale Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/10898/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/184135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2897"
 format: "pdf"
 ---
@@ -15,9 +15,11 @@ format: "pdf"
 
 Kantonale Verordnung über die amtliche Vermessung
 (KVAV)
-Vom 12. Juni 2012 (Stand 1. Juli 2012)
+Vom 12. Juni 2012 (Stand 1. Januar 2018)
+
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Kantonsverfassung vom 17. Mai 19841),
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841),
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -26,16 +28,16 @@ Zweck
 1
 Diese Verordnung vollzieht:
 a.
-Das Schweizerische Zivilgesetzbuch (ZGB) vom 10. Dezember 1907 2);
+das Schweizerische Zivilgesetzbuch (ZGB) vom 10. Dezember 19072);
 b.
 das Bundesgesetz vom 5. Oktober 20073) über Geoinformation (GeoIG);
 c.
-die Verordnung vom 18. November 1992 4) über die amtliche Vermessung
+die Verordnung vom 18. November 19924) über die amtliche Vermessung
 (VAV);
 d.
-die Technische Verordnung vom 10. Juni 1994 5) über die amtliche Vermessung (TVAV);
+die Technische Verordnung vom 10. Juni 19945) über die amtliche Vermessung (TVAV);
 e.
-das Gesetz vom 16. November 2006 6) über die Einführung des Zivilgesetzbuches (EG ZGB).
+das Gesetz vom 16. November 20066) über die Einführung des Zivilgesetzbuches (EG ZGB).
 § 2
 Planung und Umsetzung
 1
@@ -45,7 +47,6 @@ Regierungsrat beschliessen.
 2
 Soweit die Gemeinden von den einzelnen Programmpunkten betroffen sind,
 werden sie vor dem Beschluss des Regierungsrats zur Vernehmlassung eingeladen.
-
 1)
 2)
 3)
@@ -53,12 +54,12 @@ werden sie vor dem Beschluss des Regierungsrats zur Vernehmlassung eingeladen.
 5)
 6)
 
-GS 29.276, SGS 100
+SGS 100
 SR 210
 SR 510.62
 SR 211.432.2
 SR 211.432.21
-GS 36.153, SGS 211
+SGS 211
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -68,9 +69,9 @@ GS 37.0925
 
 211.53
 
-Die kantonale Vermessungsaufsicht schliesst eine jährliche Leistungsvereinbarung mit der Eidgenössischen Vermessungsdirektion ab, in welcher die Programmvereinbarung umgesetzt wird.
 3
 
+Die kantonale Vermessungsaufsicht schliesst eine jährliche Leistungsvereinbarung mit der Eidgenössischen Vermessungsdirektion ab, in welcher die Programmvereinbarung umgesetzt wird.
 § 3
 Administrative und technische Vorschriften
 1
@@ -85,7 +86,8 @@ die Erneuerung von definitiv anerkannten Vermessungen auf AV93-Standard;
 c.
 die Nachführung der sich ändernden Bestandteile der amtlichen Vermessung;
 d.
-die besonderen Anpassungen von ausserordentlich hohem nationalem Interesse (BANI).
+die besonderen Anpassungen von ausserordentlich hohem nationalem
+Interesse (BANI).
 § 4
 Ausführung der Arbeiten
 1
@@ -127,10 +129,8 @@ Das Datenmodell der amtlichen Vermessung des Bundes wird durch folgende
 kantonale Mehranforderungen erweitert:
 a.
 Informationsebene «öffentliche Wegrechte»;
-b.
-Informationsebene «Baulinien»;
-c.
-Informationsebene «Waldgrenzen in Bauzonen».
+b. * …
+c. * …
 2
 Die kantonale Vermessungsaufsicht legt weitere Unterteilungen der Objekte
 und zusätzliche Attribute zu Objekten des Datenmodells fest.
@@ -170,7 +170,9 @@ Für das Einspracheverfahren und für die Genehmigung gelten die Bestimmungen ü
 § 8
 Grenzfeststellung
 1
-Die Grenzen werden in der Regel an Ort und Stelle unter Einbezug der betroffenen Grundeigentümerinnen und Grundeigentümer festgestellt.
+Die Grenzen werden in der Regel an Ort und Stelle unter Einbezug der
+betroffenen Grundeigentümerinnen und Grundeigentümer festgestellt.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0925
@@ -179,10 +181,10 @@ GS 37.0925
 
 211.53
 
-Ausserhalb der Siedlungsgebiete können die Grundstückgrenzen gestützt auf
-Pläne, Luftbilder oder andere geeignete Grundlagen festgestellt werden.
 2
 
+Ausserhalb der Siedlungsgebiete können die Grundstückgrenzen gestützt auf
+Pläne, Luftbilder oder andere geeignete Grundlagen festgestellt werden.
 § 9
 Grenzverlauf
 1
@@ -235,9 +237,10 @@ GS 37.0925
 
 211.53
 
+3
+
 Falls es die Nutzungsplanung und die Bauvorschriften erfordern, werden die
 neuen Grundstücke subjektiv-dinglich verknüpft.
-3
 
 3 Ersterhebung und Erneuerung
 § 14
@@ -255,7 +258,7 @@ Die kantonale Vermessungsaufsicht ist zuständig für:
 a.
 die Ausschreibung der Arbeiten;
 b.
-die Vergabe von Arbeiten und den Vertragsabschluss mit der Unternehmerin oder dem Unternehmer, soweit es gemäss dem Gesetz über öffentliche Beschaffungen nicht in die Zuständigkeit der Direktion oder des Regierungsrates fällt;
+die Vergabe von Arbeiten und den Vertragsabschluss mit der Unternehmerin oder dem Unternehmer, soweit es gemäss dem Gesetz über öffentliche Beschaffungen nicht in die Zuständigkeit der Direktion oder des Re gierungsrates fällt;
 c.
 den Verifikationsbericht;
 d.
@@ -533,8 +536,7 @@ die vom ARP zugestellten kommunalen Bau- und Strassenlinienpläne.
 § 29
 Nachführungsfristen
 1
-Die Nachführungsgeometerin oder der Nachführungsgeometer führt die Daten
-wie folgt nach:
+Die Nachführungsgeometerin oder der Nachführungsgeometer führt die Daten wie folgt nach:
 a.
 projektierte Gebäude innert 30 Tagen nach Erteilung der Baubewilligung;
 b.
@@ -579,10 +581,10 @@ GS 37.0925
 
 211.53
 
-Die kantonale Vermessungsaufsicht bestimmt den Grundsatz, mit welcher die
-Informationsebenen erhoben werden.
 3
 
+Die kantonale Vermessungsaufsicht bestimmt den Grundsatz, mit welcher die
+Informationsebenen erhoben werden.
 § 32
 Durchführung
 1
@@ -597,7 +599,7 @@ Für die Schlussablieferung der periodischen Nachführung gelten die Bestimmunge
 § 33
 Lage- und Höhenfixpunkte 3, Gemeindegrenze
 1
-Die Gemeinde ist verantwortlich für den Unterhalt der Lage- und Höhenfix punkte der Kategorie 3 (LFP3/HFP3) sowie der Gemeindegrenzzeichen.
+Die Gemeinde ist verantwortlich für den Unterhalt der Lage- und Höhenfixpunkte der Kategorie 3 (LFP3/HFP3) sowie der Gemeindegrenzzeichen.
 2
 Gefährdungen und festgestellte Schäden von LFP3/HFP3 und der Gemeindegrenzzeichen sind durch die Gemeinde der Nachführungsgeometerin oder dem
 Nachführungsgeometer zu melden.
@@ -628,6 +630,8 @@ GS 37.0925
 
 211.53
 
+2
+
 Sie oder er berücksichtigt dabei die folgenden Indikatoren:
 a.
 grösseres zusammenhängendes Gebiet;
@@ -637,8 +641,6 @@ c.
 Verschiebung hangabwärts;
 d.
 durchschnittliche Geschwindigkeit grösser als 1 cm im Jahr.
-2
-
 § 36
 Prüfung und Anordnung
 1
@@ -718,7 +720,7 @@ Zusatzarbeiten
 Sämtliche bei Ersterhebungen, Erneuerungen oder periodischen Nachführungen vertraglich nicht vorgesehene Zusatzarbeiten legt die Unternehmerin oder
 der Unternehmer der kantonalen Vermessungsaufsicht zur Bewilligung vor.
 2
-Übersteigen die Mehrkosten 10% der vertraglich festgelegten Unternehmerkosten, setzt die kantonale Vermessungsaufsicht die Eidgenössischen Vermessungsdirektion und die Gemeinde davon in Kenntnis.
+Übersteigen die Mehrkosten 10 % der vertraglich festgelegten Unternehmerkosten, setzt die kantonale Vermessungsaufsicht die Eidgenössischen Vermessungsdirektion und die Gemeinde davon in Kenntnis.
 § 43
 Grundbuchfläche
 1
@@ -756,17 +758,17 @@ Aufhebung bisherigen Rechts
 1
 Aufgehoben werden:
 a.
-Die kantonale Vermessungsverordnung vom 12. Dezember 1995 1);
+die kantonale Vermessungsverordnung vom 12. Dezember 1995 1);
 b.
-Die Verordnung vom 4. Dezember 2007 2) über die Nachführung der amtlichen Vermessung durch eine patentierte Ingenieur-Geometerin oder
+die Verordnung vom 4. Dezember 2007 2) über die Nachführung der amtlichen Vermessung durch eine patentierte Ingenieur-Geometerin oder
 einen patentierten Ingenieur-Geometer (Nachführungsverordnung).
 § 48
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Juli 2012 in Kraft.
 
-1) GS 32.353, SGS 211.53
-2) GS 36.411, SGS 211.54
+1) GS 32.353
+2) GS 36.411
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -797,6 +799,26 @@ Erstfassung
 
 GS 37.0925
 
+12.12.2017
+
+01.01.2018
+
+§ 6 Abs. 1, lit. b.
+
+aufgehoben
+
+GS 2017.074
+
+12.12.2017
+
+01.01.2018
+
+§ 6 Abs. 1, lit. c.
+
+aufgehoben
+
+GS 2017.074
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0925
@@ -825,6 +847,26 @@ Erlass
 Erstfassung
 
 GS 37.0925
+
+§ 6 Abs. 1, lit. b.
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.074
+
+§ 6 Abs. 1, lit. c.
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.074
 
 * Änderungstabellen am Schluss des Erlasses
 
