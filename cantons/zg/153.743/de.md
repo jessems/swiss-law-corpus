@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.743"
 title: "Verfügung über die Delegation von Zuständigkeiten der Baudirektion betreffend Erwerb und Veräusserung von Grundstücken sowie entsprechende Dienstbarkeitsgeschäfte an die Fachstelle für Landerwerb/Immobiliengeschäfte"
 lang: "de"
-version: "2011-04-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.743/versions/379/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.743/versions/1763/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20028"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfügung über die Delegation von Zuständigkeiten der Baudirektion betreffend Erwerb und Veräusserung von Grundstücken sowie entsprechende Dienstbarkeitsgeschäfte an die Fachstelle für Landerwerb/Immobiliengeschäfte
 
-Vom 16. März 2011 (Stand 1. April 2011)
+Vom 16. März 2011 (Stand 1. Januar 2018)
 
 Die Baudirektion des Kantons Zug,
 
@@ -23,7 +23,7 @@ verfügt:
 
 ###### Ziff. 1
 
-<sup>1</sup> Die der Baudirektion mit § 7 Bstn. e und f der Delegationsverordnung vom 23. November 1999[^2] gemäss Änderung vom 22. Februar 2011 jeweils bis zum Betrag von Fr. 500’000.– gewährte Kompetenz für Erwerb und Veräusserung von Grundstücken sowie entsprechende Dienstbarkeitsgeschäfte sowohl bezüglich des Finanzvermögens als auch des Verwaltungsvermögens wird bis zum Betrag von Fr. 50’000.– an die Fachstelle Landerwerb/Immobiliengeschäfte delegiert.
+<sup>1</sup> Die der Baudirektion mit § 7 Abs. 1 Ziff. 3 und 5 der Delegationsverordnung (DelV) vom 28. November 2017[^2] gemäss Änderung vom 22. Februar 2011 jeweils bis zum Betrag von Fr. 500’000.– gewährte Kompetenz für Erwerb und Veräusserung von Grundstücken sowie entsprechende Dienstbarkeitsgeschäfte sowohl bezüglich des Finanzvermögens als auch des Verwaltungsvermögens wird bis zum Betrag von Fr. 50’000.– an die Fachstelle Landerwerb/Immobiliengeschäfte delegiert. \*
 
 ###### Ziff. 2
 
@@ -44,12 +44,14 @@ GS 31, 145
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 16.03.2011 | 01.04.2011 | Erlass | Erstfassung | GS 31, 145 |
+| 28.11.2017 | 01.01.2018 | Ziff. 1 Abs. 1 | geändert | GS 2017/076 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.03.2011 | 01.04.2011 | Erstfassung | GS 31, 145 |
+| Ziff. 1 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/076 |
 
 [^1]: BGS 153.1
 [^2]: BGS 153.3
