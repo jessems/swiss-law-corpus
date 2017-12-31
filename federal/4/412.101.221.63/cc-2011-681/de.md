@@ -4,364 +4,719 @@ sr: "412.101.221.63"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/681"
 title: "Verordnung des SBFI vom 24. August 2011 über die berufliche Grundbildung Milchtechnologin/Milchtechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/681/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2011-681-20130101-de-xml.xml"
-format: "akn"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/681/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-681-20180101-de-pdf-a.pdf"
+format: "pdf"
 ---
 
 412.101.221.63
+Verordnung des SBFI
+über die berufliche Grundbildung
+Milchtechnologin/Milchtechnologe
+mit eidgenössischem Fähigkeitszeugnis (EFZ)
+vom 24. August 2011 (Stand am 1. Januar 2018)
 
-Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Milchtechnologin/Milchtechnologe <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
+21605
 
-vom 24. August 2011 (Stand am 1. Januar 2013)
+Milchtechnologin EFZ/Milchtechnologe EFZ
+Technologue du lait CFC
+Tecnologa del latte AFC/Tecnologo del latte AFC
 
-| 21605 | Milchtechnologin EFZ/Milchtechnologe EFZ Technologue du lait CFC Tecnologa del latte AFC/Tecnologo del latte AFC |
-|---|---|
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021,
+auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20032 (BBV)
+und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung
+vom 28. September 20073 (ArGV 5),
+verordnet:4
 
-Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI), <br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft,
+1. Abschnitt: Gegenstand, Schwerpunkte und Dauer
+Art. 1
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG), <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007<sup>[^4]</sup> (ArGV 5),
+Berufsbild und Schwerpunkte
 
-verordnet:
+1 Milchtechnologinnen und Milchtechnologen auf Stufe EFZ beherrschen nament-
 
-# 1. Abschnitt: Gegenstand, Schwerpunkte und Dauer
+lich folgende Tätigkeiten und zeichnen sich durch folgende Haltungen aus:
+a.
 
-###### Art. 1 Berufsbild und Schwerpunkte
+Sie führen mit der Rohmilch sorgfältig und gemäss der betrieblichen Vorgaben verschiedene Verarbeitungsprozesse durch damit sie als Verarbeitungsmilch für die Herstellung der verschiedenen Produkte die geeigneten Eigenschaften aufweist. Milch verarbeitende Betriebe arbeiten effizient und
+rationell, weil Milchtechnologen/Milchtechnologinnen die Anlagen und
+technischen Einrichtungen fachgerecht vorbereiten, bedienen und in Stand
+halten;
 
-<sup>1</sup>
+b.
 
-Milchtechnologinnen und Milchtechnologen auf Stufe EFZ beherrschen namentlich folgende Tätigkeiten und zeichnen sich durch folgende Haltungen aus:
+Sie verfügen zur Produkteherstellung in gewerblichen oder in industriellen
+Milchverarbeitungsbetrieben über ein produktspezifisches Fach- und Prozesswissen, kennen die entsprechenden Prozesse und führen sie fachgerecht
+und nach Vorgaben des Betriebes aus;
 
-- a. Sie führen mit der Rohmilch sorgfältig und gemäss der betrieblichen Vorgaben verschiedene Verarbeitungsprozesse durch damit sie als Verarbeitungsmilch für die Herstellung der verschiedenen Produkte die geeigneten Eigenschaften aufweist. Milch verarbeitende Betriebe arbeiten effizient und rationell, weil Milchtechnologen/Milchtechnologinnen die Anlagen und technischen Einrichtungen fachgerecht vorbereiten, bedienen und in Stand halten;
-- b. Sie verfügen zur Produkteherstellung in gewerblichen oder in industriellen Milchverarbeitungsbetrieben über ein produktspezifisches Fach- und Prozesswissen, kennen die entsprechenden Prozesse und führen sie fachgerecht und nach Vorgaben des Betriebes aus;
-- c. Sie vertiefen ihre Kompetenzen hinsichtlich regionaler, betrieblicher und ökologischer Anforderungen. Dabei erbringen sie produkt- und betriebsspezifische Arbeiten, kennen den Einsatz moderner Technik und umfassender Analytik und unterstützen die Entwicklung lokaler und regionaler Spezialitäten;
-- d. Sie setzen Massnahmen zur Einhaltung der Hygiene- und Qualitätsanforderungen mit fachlichem und methodischem Wissen sowie entsprechenden Haltungen gemäss den betrieblichen Vorgaben um;
-- e. Sie beachten bei allen Arbeiten die Vorgaben zur Arbeitssicherheit, zum Gesundheits- und Umweltschutz sowie zur effizienten Energienutzung.
+AS 2011 4785
+1
+SR 412.10
+2
+SR 412.101
+3
+SR 822.115
+4
+Fassung gemäss Ziff. I 116 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
-<sup>2</sup>
+1
 
-Innerhalb des Berufs der Milchtechnologin oder des Milchtechnologen auf Stufe EFZ gibt es folgende Schwerpunkte:
+412.101.221.63
 
-- 1. lokale und regionale Milchprodukte herstellen;
-- 2. Kundschaft beraten und Milchprodukte verkaufen;
-- 3. zusätzliche Analysen durchführen;
-- 4. prozessgesteuerte Produktionsanlagen führen;
-- 5. Nebenprodukte in der Schweinemast verwerten.
+Berufsbildung
 
-<sup>3</sup> Der Schwerpunkt wird vor Beginn der beruflichen Grundbildung vom Lehrbetrieb bestimmt. Er wird bei der Prüfungsanmeldung angegeben.
+c.
 
-###### Art. 2 Dauer und Beginn
+Sie vertiefen ihre Kompetenzen hinsichtlich regionaler, betrieblicher und
+ökologischer Anforderungen. Dabei erbringen sie produkt- und betriebsspezifische Arbeiten, kennen den Einsatz moderner Technik und umfassender
+Analytik und unterstützen die Entwicklung lokaler und regionaler Spezialitäten;
 
-<sup>1</sup> Die berufliche Grundbildung dauert 3 Jahre.
+d.
 
-<sup>2</sup> Inhaberinnen und Inhabern eines eidgenössischen Berufsattests Milchpraktikerin/Milchpraktiker auf Stufe EBA wird das erste Jahr der beruflichen Grundbildung angerechnet.
+Sie setzen Massnahmen zur Einhaltung der Hygiene- und Qualitätsanforderungen mit fachlichem und methodischem Wissen sowie entsprechenden
+Haltungen gemäss den betrieblichen Vorgaben um;
 
-<sup>3</sup> Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der zuständigen Berufsfachschule.
+e.
 
-# 2. Abschnitt: Ziele und Anforderungen
+Sie beachten bei allen Arbeiten die Vorgaben zur Arbeitssicherheit, zum Gesundheits- und Umweltschutz sowie zur effizienten Energienutzung.
 
-###### Art. 3 Bildungsinhalte
+2 Innerhalb des Berufs der Milchtechnologin oder des Milchtechnologen auf Stufe
 
-<sup>1</sup> Die Ziele und Anforderungen der beruflichen Grundbildung werden in Form von Handlungskompetenzen nach Artikel 4 beschrieben.
+EFZ gibt es folgende Schwerpunkte:
+1.
 
-<sup>2</sup> Die Handlungskompetenzen beinhalten Fachkompetenzen, Methodenkompetenzen, Sozial- und Selbstkompetenzen.
+lokale und regionale Milchprodukte herstellen;
 
-<sup>3</sup> Beim Aufbau der Handlungskompetenzen arbeiten alle Lernorte eng zusammen und koordinieren ihre Beiträge.
+2.
 
-###### Art. 4 Handlungskompetenzen
+Kundschaft beraten und Milchprodukte verkaufen;
 
-<sup>1</sup>
+3.
 
-Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachstehenden Handlungskompetenzen:
+zusätzliche Analysen durchführen;
 
-- a.
-  Durchführen allgemeiner Milchverarbeitungsprozesse:
-  - 1. Rohstoffe annehmen, fördern und lagern,
-  - 2. Rohstoffe mit Zentrifugalseparator trennen und standardisieren,
-  - 3. Rohstoffe mit Membrantrennanlagen aufkonzentrieren,
-  - 4. Wärmebehandlung durchführen,
-  - 5. Homogenisation durchführen,
-  - 6. Zutaten und Zusatzstoffe beimischen,
-  - 7. technische Einrichtungen bedienen, überwachen und in Stand halten,
-  - 8. Kulturen zubereiten und einsetzen;
-- b.
-  Herstellen betriebsspezifischer Milchprodukte:
-  - 1. Extrahart- und Hartkäse herstellen;
-  - 2. Halbhartkäse herstellen,
-  - 3. Weichkäse herstellen,
-  - 4. Mozzarella und Salatkäse herstellen,
-  - 5. Quark und Hüttenkäse herstellen,
-  - 6. Konsummilch und -rahm sowie Getränke auf Milch- und Milchproduktebasis herstellen,
-  - 7. Sauermilchprodukte herstellen,
-  - 8. Speiseeis herstellen,
-  - 9. Dessertprodukte herstellen,
-  - 10. Butter herstellen,
-  - 11. Milchpulver herstellen;
-- c.
-  Erbringen besonderer produkt- und betriebsspezifischer Arbeiten (Schwerpunkte):
-  - 1. lokale und regionale Milchprodukte herstellen,
-  - 2. Kundschaft beraten und Milchprodukte verkaufen,
-  - 3. zusätzliche Analysen durchführen,
-  - 4. prozessgesteuerte Produktionsanlagen führen,
-  - 5. Nebenprodukte in der Schweinemast verwerten;
-- d.
-  Umsetzen der Vorschriften zu Hygiene und Qualitätsmanagement:
-  - 1. Massnahmen der Personal-, Raum- und Produktionshygiene umsetzen,
-  - 2. Einrichtungen und Anlagen reinigen und entkeimen,
-  - 3. Basis-Analysen durchführen,
-  - 4. Qualitätsmanagement-System anwenden;
-- e.
-  Einhalten der Vorschriften zu Arbeitssicherheit, Gesundheits- und Umweltschutz:
-  - 1. Massnahmen zur Arbeitssicherheit und Gesundheitsschutz umsetzen,
-  - 2. Massnahmen zum Umweltschutz und zur effizienten Energienutzung umsetzen.
+4.
 
-<sup>2</sup> Der Aufbau der beruflichen Handlungskompetenzen in den Bereichen a, b, d und e ist für alle Lernenden verbindlich. Beim Bereich c ist vom Lehrbetrieb eine Handlungskompetenz als Schwerpunkt zu wählen.
+prozessgesteuerte Produktionsanlagen führen;
 
-# 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
+5.
 
-###### Art. 5
+Nebenprodukte in der Schweinemast verwerten.
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+3 Der Schwerpunkt wird vor Beginn der beruflichen Grundbildung vom Lehrbetrieb
 
-<sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
+bestimmt. Er wird bei der Prüfungsanmeldung angegeben.
+Art. 2
 
-<sup>3</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand herangezogen werden für Arbeiten mit Maschinen, Ausrüstungen oder Werkzeugen, die mit Unfallgefahren verbunden sind und von denen anzunehmen ist, dass Jugendliche sie wegen mangelnden Sicherheitsbewusstseins oder wegen mangelnder Erfahrung oder Ausbildung nicht erkennen oder nicht abwenden können (Artikel 1 Bst. g. der Verordnung des WBF[^5] über gefährliche Arbeiten für Jugendliche vom 4. Dezember 2007[^6]).
+Dauer und Beginn
 
-<sup>4</sup> Voraussetzung ist eine den erhöhten Gefährdungen angepasste verstärkte Ausbildung, Anleitung und Überwachung; diese werden in Leistungszielen zu Arbeitssicherheit und Gesundheitsschutz im Bildungsplan festgelegt.
+1 Die berufliche Grundbildung dauert 3 Jahre.
+2 Inhaberinnen
 
-# 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
+und Inhabern eines eidgenössischen Berufsattests Milchpraktikerin/Milchpraktiker auf Stufe EBA wird das erste Jahr der beruflichen Grundbildung
+angerechnet.
 
-###### Art. 6 Anteile der Lernorte
+3 Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der
 
-<sup>1</sup> Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen Grundbildung im Durchschnitt an 4 Tagen pro Woche.
+zuständigen Berufsfachschule.
 
-<sup>2</sup> Die schulische Bildung im obligatorischen Unterricht erfolgt in 1160 Lektionen. Davon entfallen auf den Sportunterricht 120 Lektionen.
+2. Abschnitt: Ziele und Anforderungen
+Art. 3
 
-<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt mindestens 8 und höchstens 12 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.
+Bildungsinhalte
 
-###### Art. 7 Unterrichtssprache
+1 Die Ziele und Anforderungen der beruflichen Grundbildung werden in Form von
 
-<sup>1</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
+Handlungskompetenzen nach Artikel 4 beschrieben.
+2 Die
 
-<sup>2</sup> Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weiteren Landessprache oder in Englisch ist empfohlen.
+Handlungskompetenzen beinhalten Fachkompetenzen, Methodenkompetenzen, Sozial- und Selbstkompetenzen.
 
-<sup>3</sup> Die Kantone können andere Unterrichtssprachen zulassen.
+3 Beim Aufbau der Handlungskompetenzen arbeiten alle Lernorte eng zusammen
+und koordinieren ihre Beiträge.
 
-# 5. Abschnitt: Bildungsplan und Allgemeinbildung
+2
 
-###### Art. 8 Bildungsplan
+Berufliche Grundbildung Milchtechnologin/
+Milchtechnologe mit EFZ. V des SBFI
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der verantwortlichen Organisation der Arbeitswelt erarbeitet und vom SBFI genehmigt ist.
+Art. 4
 
-<sup>2</sup>
+412.101.221.63
 
-Der Bildungsplan führt die Handlungskompetenzen nach Artikel 4 wie folgt näher aus:
+Handlungskompetenzen
 
-- a. Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
-- b. Er bestimmt, welches Verhalten in bestimmten Handlungssituationen am Arbeitsplatz erwartet wird.
-- c. Er differenziert sie in konkrete Leistungsziele aus.
-- d. Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt deren System.
+1 Die
 
-<sup>3</sup>
+Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die
+nachstehenden Handlungskompetenzen:
+a.
 
-Der Bildungsplan legt überdies fest:
+Durchführen allgemeiner Milchverarbeitungsprozesse:
+1. Rohstoffe annehmen, fördern und lagern,
+2. Rohstoffe mit Zentrifugalseparator trennen und standardisieren,
+3. Rohstoffe mit Membrantrennanlagen aufkonzentrieren,
+4. Wärmebehandlung durchführen,
+5. Homogenisation durchführen,
+6. Zutaten und Zusatzstoffe beimischen,
+7. technische Einrichtungen bedienen, überwachen und in Stand halten,
+8. Kulturen zubereiten und einsetzen;
 
-- a. die curriculare Gliederung der beruflichen Grundbildung;
-- b. die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung und ihre Organisation;
-- c. die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
+b.
 
-<sup>4</sup> Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruflichen Grundbildung mit Titel, Datum und Bezugsquelle.
+Herstellen betriebsspezifischer Milchprodukte:
+1. Extrahart- und Hartkäse herstellen;
+2. Halbhartkäse herstellen,
+3. Weichkäse herstellen,
+4. Mozzarella und Salatkäse herstellen,
+5. Quark und Hüttenkäse herstellen,
+6. Konsummilch und -rahm sowie Getränke auf Milch- und Milchproduktebasis herstellen,
+7. Sauermilchprodukte herstellen,
+8. Speiseeis herstellen,
+9. Dessertprodukte herstellen,
+10. Butter herstellen,
+11. Milchpulver herstellen;
 
-###### Art. 9 Allgemeinbildung
+c.
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Erbringen besonderer produkt- und betriebsspezifischer Arbeiten (Schwerpunkte):
+1. lokale und regionale Milchprodukte herstellen,
+2. Kundschaft beraten und Milchprodukte verkaufen,
+3. zusätzliche Analysen durchführen,
+4. prozessgesteuerte Produktionsanlagen führen,
+5. Nebenprodukte in der Schweinemast verwerten;
 
-# 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
+d.
 
-###### Art. 10 Fachliche Mindestanforderungen an Berufsbildnerinnen <br>und Berufsbildner
+Umsetzen der Vorschriften zu Hygiene und Qualitätsmanagement:
+1. Massnahmen der Personal-, Raum- und Produktionshygiene umsetzen,
+2. Einrichtungen und Anlagen reinigen und entkeimen,
+3. Basis-Analysen durchführen,
+4. Qualitätsmanagement-System anwenden;
 
-Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
+e.
 
-- a. Milchtechnologin EFZ oder Milchtechnologe EFZ; gelernte Milchtechnologin oder gelernter Milchtechnologe, gelernte Käserin oder gelernter Käser, gelernte Molkeristin oder gelernter Molkerist mit mindestens 5 Jahren beruflicher Praxis im Lehrgebiet;
-- b. Milchtechnologin oder Milchtechnologe, Käserin oder Käser, Molkeristin oder Molkerist mit eidgenössischem Fachausweis;
-- c. Milchtechnologin oder Milchtechnologe, Käserin oder Käser, Molkeristin oder Molkerist mit Diplom oder einer gleichwertigen Ausbildung;
-- d. einschlägiger Abschluss auf Hochschul- oder Fachhochschulstufe und mindestens 2 Jahren Berufspraxis im Lehrgebiet.
+Einhalten der Vorschriften zu Arbeitssicherheit, Gesundheits- und Umweltschutz:
+3
 
-###### Art. 11 Höchstzahl der Lernenden
+412.101.221.63
+1.
+2.
 
-<sup>1</sup>
+Berufsbildung
 
-In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
+Massnahmen zur Arbeitssicherheit und Gesundheitsschutz umsetzen,
+Massnahmen zum Umweltschutz und zur effizienten Energienutzung
+umsetzen.
 
-- a. eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
-- b. zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
+2 Der Aufbau der beruflichen Handlungskompetenzen in den Bereichen a, b, d und e
 
-<sup>2</sup> Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so kann eine weitere lernende Person ihre Bildung beginnen.
+ist für alle Lernenden verbindlich. Beim Bereich c ist vom Lehrbetrieb eine Handlungskompetenz als Schwerpunkt zu wählen.
 
-<sup>3</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von 2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
+3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
+Art. 55
+1 Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bil-
 
-<sup>4</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis, ein eidgenössisches Berufsattest oder eine gleichwertige Qualifikation verfügt
+dung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz
+und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie
+ihnen.
+2 Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in
 
-<sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
+den Qualifikationsverfahren berücksichtigt.
+3 Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung,
 
-# 7. Abschnitt: Lern- und Leistungsdokumentation
+insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und
+wirtschaftlichen Interessen, vermittelt.
+4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach
 
-###### Art. 12 Im Betrieb
+Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen
+werden.
+5 Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entspre-
 
-<sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
+chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden;
+diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
-<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
+4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
+Art. 6
 
-<sup>3</sup> Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest.
+Anteile der Lernorte
 
-###### Art. 13 In der schulischen Bildung und in der schulisch organisierten Grundbildung
+1 Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen
 
-Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
+Grundbildung im Durchschnitt an 4 Tagen pro Woche.
+2 Die schulische Bildung im obligatorischen Unterricht erfolgt in 1160 Lektionen.
 
-###### Art. 14 Im überbetrieblichen Kurs
+Davon entfallen auf den Sportunterricht 120 Lektionen.
+
+5
+
+4
+
+Fassung gemäss Ziff. II 116 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
+
+Berufliche Grundbildung Milchtechnologin/
+Milchtechnologe mit EFZ. V des SBFI
+
+412.101.221.63
+
+3 Die
+
+überbetrieblichen Kurse umfassen insgesamt mindestens 8 und höchstens
+12 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden
+keine überbetrieblichen Kurse mehr statt.
+Art. 7
+
+Unterrichtssprache
+
+1 Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
+2 Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weite-
+
+ren Landessprache oder in Englisch ist empfohlen.
+3 Die Kantone können andere Unterrichtssprachen zulassen.
+
+5. Abschnitt: Bildungsplan und Allgemeinbildung
+Art. 8
+
+Bildungsplan
+
+1 Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der
+
+verantwortlichen Organisation der Arbeitswelt erarbeitet und vom SBFI genehmigt
+ist.
+2 Der Bildungsplan führt die Handlungskompetenzen nach Artikel 4 wie folgt näher
+
+aus:
+a.
+
+Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
+
+b.
+
+Er bestimmt, welches Verhalten in bestimmten Handlungssituationen am
+Arbeitsplatz erwartet wird.
+
+c.
+
+Er differenziert sie in konkrete Leistungsziele aus.
+
+d.
+
+Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt deren System.
+
+3 Der Bildungsplan legt überdies fest:
+
+a.
+
+die curriculare Gliederung der beruflichen Grundbildung;
+
+b.
+
+die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung
+und ihre Organisation;
+
+c.
+
+die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
+
+4 Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruf-
+
+lichen Grundbildung mit Titel, Datum und Bezugsquelle.
+
+5
+
+412.101.221.63
+Art. 9
+
+Berufsbildung
+
+Allgemeinbildung
+
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April
+20066 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen
+Grundbildung.
+
+6. Abschnitt:
+Anforderungen an die Anbieter der betrieblich organisierten
+Grundbildung
+Art. 10
+
+Fachliche Mindestanforderungen an Berufsbildnerinnen
+und Berufsbildner
+
+Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über
+eine der folgenden Qualifikationen verfügt:
+a.
+
+Milchtechnologin EFZ oder Milchtechnologe EFZ; gelernte Milchtechnologin oder gelernter Milchtechnologe, gelernte Käserin oder gelernter Käser,
+gelernte Molkeristin oder gelernter Molkerist mit mindestens 5 Jahren beruflicher Praxis im Lehrgebiet;
+
+b.
+
+Milchtechnologin oder Milchtechnologe, Käserin oder Käser, Molkeristin
+oder Molkerist mit eidgenössischem Fachausweis;
+
+c.
+
+Milchtechnologin oder Milchtechnologe, Käserin oder Käser, Molkeristin
+oder Molkerist mit Diplom oder einer gleichwertigen Ausbildung;
+
+d.
+
+einschlägiger Abschluss auf Hochschul- oder Fachhochschulstufe und mindestens 2 Jahren Berufspraxis im Lehrgebiet.
+
+Art. 11
+
+Höchstzahl der Lernenden
+
+1 In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
+
+a.
+
+eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
+
+b.
+
+zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
+
+2 Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so
+
+kann eine weitere lernende Person ihre Bildung beginnen.
+3 Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von
+
+2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im
+Betrieb ausgebildet werden.
+
+6
+
+6
+
+SR 412.101.241
+
+Berufliche Grundbildung Milchtechnologin/
+Milchtechnologe mit EFZ. V des SBFI
+
+412.101.221.63
+
+4 Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössi-
+
+sches Fähigkeitszeugnis, ein eidgenössisches Berufsattest oder eine gleichwertige
+Qualifikation verfügt
+5 In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren
+
+Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
+
+7. Abschnitt: Lern- und Leistungsdokumentation
+Art. 12
+
+Im Betrieb
+
+1 Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesent-
+
+lichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
+2 Die
+
+Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die
+Lerndokumentation einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
+
+3 Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person
+
+in einem Bildungsbericht fest.
+Art. 13
+
+In der schulischen Bildung und in der schulisch organisierten
+Grundbildung
+
+Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter
+Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten
+Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
+Art. 14
+
+Im überbetrieblichen Kurs
 
 Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in der Form von Kompetenznachweisen nach den Ausführungen des Bildungsplans.
 
-# 8. Abschnitt: Qualifikationsverfahren
+8. Abschnitt: Qualifikationsverfahren
+Art. 15
 
-###### Art. 15 Zulassung
+Zulassung
 
-Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung erworben hat:
+Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung
+erworben hat:
+a.
 
-- a. nach den Bestimmungen dieser Verordnung;
-- b. in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
-- c.
-  ausserhalb eines geregelten Bildungsganges und:
-  - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-  - 2. von dieser beruflichen Erfahrung mindestens 3 Jahre im Bereich der Milchtechnologin/des Milchtechnologen erworben hat,
-  - 3. glaubhaft macht, den Anforderungen der Abschlussprüfung (Art. 17) gewachsen zu sein.
+nach den Bestimmungen dieser Verordnung;
 
-###### Art. 16 Gegenstand der Qualifikationsverfahren
+b.
 
-In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen nach Artikel 4 erworben worden sind.
+in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
 
-###### Art. 17 Umfang und Durchführung des Qualifikationsverfahrens <br>mit Abschlussprüfung
+c.
 
-<sup>1</sup>
+ausserhalb eines geregelten Bildungsganges und:
 
-Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
+7
 
-- a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 6–8 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
-- b. Berufskenntnisse, im Umfang von 2–4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 60 Minuten.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+412.101.221.63
+1.
+2.
+3.
 
-<sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
+Art. 16
 
-###### Art. 18 Bestehen, Notenberechnung, Notengewichtung
+Berufsbildung
 
-<sup>1</sup>
+die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
+von dieser beruflichen Erfahrung mindestens 3 Jahre im Bereich der
+Milchtechnologin/des Milchtechnologen erworben hat,
+glaubhaft macht, den Anforderungen der Abschlussprüfung (Art. 17)
+gewachsen zu sein.
+Gegenstand der Qualifikationsverfahren
 
-Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
+In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
+nach Artikel 4 erworben worden sind.
+Art. 17
 
-- a. der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher bewertet wird; und
-- b. das Mittel aus der Note des Qualifikationsbereichs «Berufskenntnisse» und der Erfahrungsnote mindestens 4.0 oder höher ergibt; und
-- c. die Gesamtnote 4 oder höher erreicht wird.
+Umfang und Durchführung des Qualifikationsverfahrens
+mit Abschlussprüfung
 
-<sup>2</sup>
+1 Im
 
-Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der gewichteten Erfahrungsnote. Dabei gilt folgende Gewichtung:
+Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden
+Qualifikationsbereiche wie folgt geprüft:
+a.
 
-- a. praktische Arbeit: 40 %;
-- b. Berufskenntnisse: 20 %;
-- c. Allgemeinbildung: 20 %;
-- d. Erfahrungsnote: 20 %.
+Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von
+6–8 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen
+Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist,
+die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 
-<sup>3</sup> Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
+b.
 
-###### Art. 19 Wiederholungen
+Berufskenntnisse, im Umfang von 2–4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende
+Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird
+eine mündliche Prüfung durchgeführt, so dauert diese höchstens 60 Minuten.
 
-<sup>1</sup> Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV. Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu wiederholen.
+c.
 
-<sup>2</sup> Wird die Abschlussprüfung ohne erneuten Besuch der Berufsfachschule wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der berufskundliche Unterricht während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 20067 über die Mindestvorschriften für die
+Allgemeinbildung in der beruflichen Grundbildung.
 
-###### Art. 20 Spezialfall
+2 In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen
 
-<sup>1</sup> Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
+oder -experten die Leistungen.
+Art. 18
 
-<sup>2</sup>
+Bestehen, Notenberechnung, Notengewichtung
 
-Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
+1 Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
 
-- a. praktische Arbeit: 40 %;
-- b. Berufskenntnisse: 40 %;
-- c. Allgemeinbildung: 20 %.
+7
 
-# 9. Abschnitt: Ausweise und Titel
+8
 
-###### Art. 21
+a.
 
-<sup>1</sup> Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis EFZ.
+der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher
+bewertet wird; und
 
-<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Milchtechnologin EFZ» oder «Milchtechnologe EFZ» zu führen.
+b.
 
-<sup>3</sup>
+das Mittel aus der Note des Qualifikationsbereichs «Berufskenntnisse» und
+der Erfahrungsnote mindestens 4.0 oder höher ergibt; und
 
-Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung erworben worden, so wird im Notenausweis aufgeführt:
+c.
 
-- a. die Gesamtnote;
-- b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 20 Absatz 1, die Erfahrungsnote.
+die Gesamtnote 4 oder höher erreicht wird.
 
-# 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität
+SR 412.101.241
 
-###### Art. 22
+Berufliche Grundbildung Milchtechnologin/
+Milchtechnologe mit EFZ. V des SBFI
 
-<sup>1</sup>
+412.101.221.63
 
-Die Schweizerische Kommission für Berufsentwicklung und Qualität setzt sich zusammen aus:
+2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten
 
-- a. 8 Vertreterinnen oder Vertretern des Schweizerischen Milchwirtschaftlichen Vereins (SMV);
-- b. eine Vertreterin oder ein Vertreter der Arbeitnehmendenorganisationen;
-- c. maximal 4 Vertreterinnen oder Vertretern der Fachlehrerschaft;
-- d. je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
+Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der gewichteten Erfahrungsnote. Dabei gilt folgende Gewichtung:
+a.
 
-<sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
+praktische Arbeit: 40 %;
 
-<sup>3</sup> Die Kommission konstituiert sich selbst.
+b.
 
-<sup>4</sup>
+Berufskenntnisse: 20 %;
 
-Die Kommission hat folgende Aufgaben:
+c.
 
-- a. Sie passt den Bildungsplan nach Artikel 8 den wirtschaftlichen, technologischen, ökologischen und didaktischen Entwicklungen laufend, mindestens aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone sowie der Genehmigung durch das SBFI.
-- b. Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen die Regelungen dieser Verordnung, namentlich die Handlungskompetenzen nach Artikel 4, betreffen.
+Allgemeinbildung: 20 %;
 
-# 11. Abschnitt: Schlussbestimmungen
+d.
 
-###### Art. 23 Aufhebung bisherigen Rechts
+Erfahrungsnote: 20 %.
 
-<sup>1</sup>
+3 Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der
 
-Es werden aufgehoben:
+Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
+Art. 19
 
-- a. das Reglement vom 12. Juni 2001[^9] über die Ausbildung und die Lehrabschlussprüfung der Milchtechnologin/des Milchtechnologen;
-- b. der Lehrplan vom 12. Juni 2001[^10] für den beruflichen Unterricht der Milchtechnologin/des Milchtechnologen;
+Wiederholungen
 
-<sup>2</sup> Die Genehmigung des Reglements vom 12. Juni 2001 über die Einführungskurs für Milchtechnologin/Milchtechnologe wird widerrufen.
+1 Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
 
-###### Art. 24 Übergangsbestimmungen
+Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu
+wiederholen.
+2 Wird die Abschlussprüfung ohne erneuten Besuch der Berufsfachschule wieder-
 
-<sup>1</sup> Lernende, die ihre Bildung als Milchtechnologin/Milchtechnologe vor dem 1. Januar 2012 begonnen haben, schliessen sie nach bisherigem Recht ab.
+holt, so wird die bisherige Erfahrungsnote beibehalten. Wird der berufskundliche
+Unterricht während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+Art. 20
 
-<sup>2</sup> Wer die Lehrabschlussprüfung für Milchtechnologin/Milchtechnologe bis zum 31. Dezember 2016 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
+Spezialfall
 
-###### Art. 25 Inkrafttreten
+1 Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
+2 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
 
-<sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 15–21) treten am 1. Januar 2015 in Kraft.
+tet:
+a.
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: SR 822.115
-[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^6]: SR 822.115.2
-[^7]: SR 412.101.241
-[^8]: SR 412.101.241
-[^9]: BBl 2001 4951
-[^10]: BBl 2001 4951
+praktische Arbeit: 40 %;
+
+b.
+
+Berufskenntnisse: 40 %;
+
+c.
+
+Allgemeinbildung: 20 %.
+
+9. Abschnitt: Ausweise und Titel
+Art. 21
+1 Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis EFZ.
+2 Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Milchtechno-
+
+login EFZ» oder «Milchtechnologe EFZ» zu führen.
+
+9
+
+412.101.221.63
+
+Berufsbildung
+
+3 Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
+
+erworben worden, so wird im Notenausweis aufgeführt:
+a.
+
+die Gesamtnote;
+
+b.
+
+die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter
+dem Vorbehalt von Artikel 20 Absatz 1, die Erfahrungsnote.
+
+10. Abschnitt:
+Schweizerische Kommission für Berufsentwicklung und Qualität
+Art. 22
+1 Die Schweizerische Kommission für Berufsentwicklung und Qualität setzt sich
+
+zusammen aus:
+a.
+
+8 Vertreterinnen oder Vertretern des Schweizerischen Milchwirtschaftlichen
+Vereins (SMV);
+
+b.
+
+eine Vertreterin oder ein Vertreter der Arbeitnehmendenorganisationen;
+
+c.
+
+maximal 4 Vertreterinnen oder Vertretern der Fachlehrerschaft;
+
+d.
+
+je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
+
+2 Die Sprachregionen müssen gebührend vertreten sein.
+3 Die Kommission konstituiert sich selbst.
+4 Die Kommission hat folgende Aufgaben:
+
+10
+
+a.
+
+Sie passt den Bildungsplan nach Artikel 8 den wirtschaftlichen, technologischen, ökologischen und didaktischen Entwicklungen laufend, mindestens
+aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen
+der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone sowie der Genehmigung durch das SBFI.
+
+b.
+
+Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen die Regelungen dieser Verordnung, namentlich die
+Handlungskompetenzen nach Artikel 4, betreffen.
+
+Berufliche Grundbildung Milchtechnologin/
+Milchtechnologe mit EFZ. V des SBFI
+
+412.101.221.63
+
+11. Abschnitt: Schlussbestimmungen
+Art. 23
+
+Aufhebung bisherigen Rechts
+
+1 Es werden aufgehoben:
+
+a.
+
+das Reglement vom 12. Juni 20018 über die Ausbildung und die Lehrabschlussprüfung der Milchtechnologin/des Milchtechnologen;
+
+b.
+
+der Lehrplan vom 12. Juni 20019 für den beruflichen Unterricht der Milchtechnologin/des Milchtechnologen;
+
+2 Die Genehmigung des Reglements vom 12. Juni 2001 über die Einführungskurs
+
+für Milchtechnologin/Milchtechnologe wird widerrufen.
+Art. 24
+
+Übergangsbestimmungen
+
+1 Lernende,
+
+die ihre Bildung als Milchtechnologin/Milchtechnologe vor dem
+1. Januar 2012 begonnen haben, schliessen sie nach bisherigem Recht ab.
+
+2 Wer
+
+die Lehrabschlussprüfung für Milchtechnologin/Milchtechnologe bis zum
+31. Dezember 2016 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu
+werden.
+Art. 25
+
+Inkrafttreten
+
+1 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+2 Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 15–21)
+
+treten am 1. Januar 2015 in Kraft.
+
+8
+9
+
+BBl 2001 4951
+BBl 2001 4951
+
+11
+
+412.101.221.63
+
+12
+
+Berufsbildung
