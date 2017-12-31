@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.111"
 title: "Reglement über die Aufnahme in die gymnasialen Maturitätsschulen"
 lang: "de"
-version: "2015-10-01"
-source: "https://www.lexfind.ch/tolv/85432/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/85434/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17369"
 format: "pdf-layout"
 ---
@@ -128,11 +128,11 @@ Für die Zulassung zum Prüfungsteil ist eine Minimalpunktzahl von 13.5 Punkten 
 
 Die Aufnahme von Schülern aus der 2. Klasse eines privaten Untergymnasiums in den Maturitätslehrgang an der gleichen Schule wird durch die entsprechende private Mittelschule separat geregelt. Die Anforderungen müssen denjenigen des Aufnahmeverfahrens gemäss § 9 entsprechen.
 
-###### § 14 Anerkennung
+###### § 14[^16] Anerkennung
 
-Ein erfolgreich durchlaufenes Aufnahmeverfahren oder eine bestandene Aufnahmeprüfung an Mittelschulen mit eidgenössisch anerkannter Matura wird anerkannt.
+Ein an Mittelschulen mit anerkannter Matura erfolgreich durchlaufenes Aufnahmeverfahren oder eine bestandene Aufnahmeprüfung von Schülern aus andern Kantonen wird anerkannt. § 12 Abs. 3 gilt sinngemäss.
 
-###### § 15[^16] Promotionsbestimmungen
+###### § 15[^17] Promotionsbestimmungen
 
 Alle aufgenommenen Schüler unterliegen nach der definitiven Aufnahme dem Reglement über die Notengebung und die Promotion an den Maturitätsschulen.
 
@@ -150,7 +150,7 @@ Schüler, die den Maturitätslehrgang unterbrochen haben, müssen bei ihrem Wied
 
 # IV. Schlussbestimmungen
 
-###### § 18[^17] Rechtsmittel
+###### § 18[^18] Rechtsmittel
 
 <sup>1</sup> Entscheide, die aufgrund dieses Reglements gefällt werden, können nach den Bestimmungen über die Verwaltungsrechtspflege beim Regierungsrat angefochten werden (§ 39 des Mittelschulgesetzes).
 
@@ -158,13 +158,13 @@ Schüler, die den Maturitätslehrgang unterbrochen haben, müssen bei ihrem Wied
 
 ###### § 19 Inkrafttreten
 
-<sup>1</sup> Die erlassenen Weisungen über die Aufnahme in die Gymnasien vom 20. März 1990[^18] werden aufgehoben.
+<sup>1</sup> Die erlassenen Weisungen über die Aufnahme in die Gymnasien vom 20. März 1990[^19] werden aufgehoben.
 
-<sup>2</sup> Diese Weisungen treten am 1. Oktober 1997 in Kraft[^19] und finden erstmals Anwendung für die Eintritte ins Schuljahr 1998/99.
+<sup>2</sup> Diese Weisungen treten am 1. Oktober 1997 in Kraft[^20] und finden erstmals Anwendung für die Eintritte ins Schuljahr 1998/99.
 
 <sup>3</sup> Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 19-219 mit Änderungen vom 16. Mai 2001 (GS 20-105), vom 4. September 2002 (GS 20-263), vom 11. September 2006 (GS 21-89), vom 11. September 2009 (Änderung erziehungsrätliche Weisungen, GS 22-75a), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98) und vom 18. Februar 2015 (GS 24-41).
+[^1]: GS 19-219 mit Änderungen vom 16. Mai 2001 (GS 20-105), vom 4. September 2002 (GS 20-263), vom 11. September 2006 (GS 21-89), vom 11. September 2009 (Änderung erziehungsrätliche Weisungen, GS 22-75a), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98), vom 18. Februar 2015 (GS 24-41) und vom 1. Dezember 2017 (ERB Änderung der Aufnahmebedingungen für die Fachmittelschulen und die gymnasialen Maturitätsschulen, GS 25-17b).
 [^2]: Titel in der Fassung vom 11. September 2009.
 [^3]: Ingress in der Fassung vom 11. September 2009.
 [^4]: SRSZ 623.110.
@@ -179,7 +179,8 @@ Schüler, die den Maturitätslehrgang unterbrochen haben, müssen bei ihrem Wied
 [^13]: Abs. 1 in der Fassung vom 11. September 2009.
 [^14]: Fassung vom 11. September 2006.
 [^15]: Abs. 2 in der Fassung vom 11. September 2009; Abs. 3 neu eingefügt am 18. Februar 2015.
-[^16]: Fassung vom 11. September 2009.
-[^17]: Abs. 1 in der Fassung vom 12. Dezember 2013.
-[^18]: GS 18-45.
-[^19]: Änderung vom 16. Mai 2001 am 1. August 2001 (Abl 2001 1012), vom 4. September 2002 am 1. Oktober 2002 (Abl 2002 1526) mit erstmaliger Anwendung für die Eintritte ins Schuljahr 2003/2004, vom 11. September 2006 am 1. Oktober 2006 (Abl 2006 1694), vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) und vom 18. Februar 2015 am 1. Oktober 2015 (Abl 2015 1187) in Kraft getreten.
+[^16]: Fassung vom 1. Dezember 2017.
+[^17]: Fassung vom 11. September 2009.
+[^18]: Abs. 1 in der Fassung vom 12. Dezember 2013.
+[^19]: GS 18-45.
+[^20]: Änderung vom 16. Mai 2001 am 1. August 2001 (Abl 2001 1012), vom 4. September 2002 am 1. Oktober 2002 (Abl 2002 1526) mit erstmaliger Anwendung für die Eintritte ins Schuljahr 2003/2004, vom 11. September 2006 am 1. Oktober 2006 (Abl 2006 1694), vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10), vom 18. Februar 2015 am 1. Oktober 2015 (Abl 2015 1187) und vom 1. Dezember 2017 am 1. Januar 2018 (Abl 2018 16) in Kraft getreten.
