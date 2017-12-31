@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.12"
 title: "Verordnung über den Volksschulunterricht"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.12/versions/2314/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.12/versions/2341/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15096"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Volksschulunterricht
 
 (VVU)
 
-vom 11.06.1996 (Stand 01.08.2017)
+vom 11.06.1996 (Stand 01.01.2018)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -86,10 +86,10 @@ als Verordnung:[^2]
 <sup>1</sup> Der Schulrat gestattet den Besuch einer Sportschule, wenn:
 
 - a) der Schüler:
-  -  nach der durch die Swiss Olympic Association[^8] anerkannten Kaderstruktur der Sportart wenigstens auf der lokalen Förderstufe von Jugend+Sport gefördert wird;
+  -  gemäss Nachwuchsförderkonzept des nationalen Sportverbandes wenigstens als Lokales Talent bei der Swiss Olympic Association registriert ist;
   -  an den Schultagen der Schulwoche wenigstens zehn Stunden trainiert;
   -  die Aufnahme- oder Promotionsbedingungen nach st.gallischem Recht für den Schultyp erfüllt, dem der besuchte Schultyp entspricht;
-- b) die Schule vom Bildungsdepartement im Rahmen der Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte vom 20. Februar 2003[^9] anerkannt ist.
+- b) die Schule vom Bildungsdepartement im Rahmen der Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte vom 20. Februar 2003[^8] anerkannt ist.
 
 <sup>2</sup> Die Schulgemeinde zahlt den vereinbarungsgemässen Beitrag an das Schulgeld.
 
@@ -100,7 +100,7 @@ als Verordnung:[^2]
 - a) der Schüler:
   -  die Empfehlung einer vom Bildungsdepartement bezeichneten Fachstelle besitzt;
   -  die Aufnahme- oder Promotionsbedingungen nach st.gallischem Recht für den Schultyp erfüllt, dem der besuchte Schultyp entspricht;
-- b) die Schule vom Bildungsdepartement im Rahmen der Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte vom 20. Februar 2003[^10] Kunst anerkannt ist.
+- b) die Schule vom Bildungsdepartement im Rahmen der Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte vom 20. Februar 2003[^9] Kunst anerkannt ist.
 
 <sup>2</sup> Das Bildungsdepartement kann ausnahmsweise eine Schule ausserhalb der Vereinbarung anerkennen.
 
@@ -142,7 +142,7 @@ als Verordnung:[^2]
 - c) Androhung des Ausschlusses von der Schule;
 - d) Ausschluss von der Schule mit Benachrichtigung der Kindes- und Erwachsenenschutzbehörde und des Bildungsdepartementes.
 
-<sup>2</sup> Anstelle einer Disziplinarmassnahme kann er den Schüler einer Kleinklasse mit einer beschränkten Aufenthaltszeit zuweisen. Das Verfahren richtet sich nach den Vorschriften des Volksschulgesetzes vom 13. Januar 1983[^11] über die Zuweisung zur Kleinklasse.
+<sup>2</sup> Anstelle einer Disziplinarmassnahme kann er den Schüler einer Kleinklasse mit einer beschränkten Aufenthaltszeit zuweisen. Das Verfahren richtet sich nach den Vorschriften des Volksschulgesetzes vom 13. Januar 1983[^10] über die Zuweisung zur Kleinklasse.
 
 ###### Art. 13<sup>bis</sup>\* Verfahren a) Grundsatz
 
@@ -152,7 +152,7 @@ als Verordnung:[^2]
 
 ###### Art. 13<sup>ter</sup>\* b) Beaufsichtigung und Transport
 
-<sup>1</sup> Wird der Schüler zu Arbeit ausserhalb der Unterrichtszeit verpflichtet, aus der Lektion oder aus der besonderen Veranstaltung weggewiesen oder für den laufenden Tag vom Unterricht ausgeschlossen, richten sich Beaufsichtigung und Transport nach Art. 20 des Volksschulgesetzes vom 13. Januar 1983.[^12]
+<sup>1</sup> Wird der Schüler zu Arbeit ausserhalb der Unterrichtszeit verpflichtet, aus der Lektion oder aus der besonderen Veranstaltung weggewiesen oder für den laufenden Tag vom Unterricht ausgeschlossen, richten sich Beaufsichtigung und Transport nach Art. 20 des Volksschulgesetzes vom 13. Januar 1983.[^11]
 
 ###### Art. 14\* c) Ausschluss von der Schule
 
@@ -170,14 +170,14 @@ als Verordnung:[^2]
 
 ###### Art. 16 Grundsätze
 
-<sup>1</sup> Voraussehbare Abwesenheit bedarf der vorgängigen Bewilligung. Vorbehalten bleibt die Befreiung vom Unterricht nach Art. 96 Abs. 2 des Volksschulgesetzes.[^13]
+<sup>1</sup> Voraussehbare Abwesenheit bedarf der vorgängigen Bewilligung. Vorbehalten bleibt die Befreiung vom Unterricht nach Art. 96 Abs. 2 des Volksschulgesetzes.[^12]
 
 <sup>2</sup> Nicht voraussehbare Abwesenheit ist durch die Eltern nachträglich zu begründen.
 
 <sup>3</sup> Der Schulrat regelt das Verfahren für:
 
 - a) vorgängige Bewilligung von Abwesenheit;
-- b) Befreiung vom Unterricht nach Art. 96 Abs. 2 des Volksschulgesetzes;[^14]
+- b) Befreiung vom Unterricht nach Art. 96 Abs. 2 des Volksschulgesetzes;[^13]
 - c) nachträgliche Begründung nicht voraussehbarer Abwesenheit.
 
 ###### Art. 17 Anmerkung im Zeugnis
@@ -211,7 +211,7 @@ als Verordnung:[^2]
 
 <sup>2</sup> Die Teilnahme ist an diesen Tagen freiwillig.
 
-# (7.) VII. Eltern[^15]
+# (7.) VII. Eltern[^14]
 
 ###### Art. 22 Information a) Lehrer an die Eltern
 
@@ -231,19 +231,19 @@ als Verordnung:[^2]
 
 # (8.) VIII. Schlussbestimmungen
 
-###### Art. 24 [^16]
+###### Art. 24 [^15]
 
-###### Art. 25 [^17]
+###### Art. 25 [^16]
 
-###### Art. 26 [^18]
+###### Art. 26 [^17]
 
-###### Art. 27 [^19]
+###### Art. 27 [^18]
 
 ###### Art. 28 Vollzugsbeginn
 
 <sup>1</sup> Diese Verordnung wird ab 1. August 1996 angewendet.
 
-**Übergangsbestimmung des V. Nachtrags vom 30. Oktober 2007**[^20]
+**Übergangsbestimmung des V. Nachtrags vom 30. Oktober 2007**[^19]
 
 II.
 
@@ -251,7 +251,7 @@ Wer im Schuljahr 2007/08 das fünfte Altersjahr vollendet und den Kindergarten n
 
 Wählen die Eltern das erste Schuljahr, besucht das Kind im Schuljahr 2009/10 das zweite Schuljahr im Kindergarten. Vorbehalten sind die Vorschriften über die Beförderung und das Überspringen einer Klasse.
 
-**Übergangsbestimmung des VI. Nachtrags vom 13. Dezember 2011**[^21]
+**Übergangsbestimmung des VI. Nachtrags vom 13. Dezember 2011**[^20]
 
 II.
 
@@ -281,6 +281,7 @@ nGS 43–88
 | Art. 11<sup>bis</sup> | eingefügt | 42-7 | 19.12.2006 | *keine Angabe* |
 | Art. 11<sup>bis</sup> | geändert | 42-101 | 30.10.2007 | *keine Angabe* |
 | Art. 11<sup>bis</sup> | geändert | 47-68 | 13.12.2011 | *keine Angabe* |
+| Art. 11<sup>bis</sup>, Abs. 1, a), 1. | geändert | 2018-004 | 05.12.2017 | 01.01.2018 |
 | Art. 11<sup>ter</sup> | eingefügt | 42-7 | 19.12.2006 | *keine Angabe* |
 | Art. 11<sup>ter</sup> | geändert | 42-101 | 30.10.2007 | *keine Angabe* |
 | Art. 11<sup>ter</sup> | geändert | 47-68 | 13.12.2011 | *keine Angabe* |
@@ -336,6 +337,7 @@ nGS 43–88
 | 03.02.2015 | 01.01.2015 | Art. 11 | aufgehoben | 2015-020 |
 | 12.09.2017 | 01.08.2017 | Art. 4, Abs. 1, a) | geändert | 2017-057 |
 | 12.09.2017 | 01.08.2017 | Art. 4, Abs. 2 | geändert | 2017-057 |
+| 05.12.2017 | 01.01.2018 | Art. 11<sup>bis</sup>, Abs. 1, a), 1. | geändert | 2018-004 |
 
 [^1]: sGS 213.1.
 [^2]: Abgekürzt VVU. nGS 31–73; nGS 40–35; nGS 42–106; nGS 43–88. Im Amtsblatt veröffentlicht am 8. Juli 1996, ABl 1996, 1547; in Vollzug ab 1. August 1996.
@@ -344,17 +346,16 @@ nGS 43–88
 [^5]: Art. 29 Abs. 1 VSG, sGS 213.1.
 [^6]: Art. 12 Bst. d Satz 2 und Art. 13 Bst. a Satz 2 dieses Erlasses.
 [^7]: Art. 30 Abs. 1 Satz 2 VSG, sGS 213.1.
-[^8]: http://www.swissolympic.ch/desktopdefault.aspx/tabid-3516/.
+[^8]: sGS 211.83.
 [^9]: sGS 211.83.
-[^10]: sGS 211.83.
+[^10]: sGS 213.1.
 [^11]: sGS 213.1.
 [^12]: sGS 213.1.
 [^13]: sGS 213.1.
-[^14]: sGS 213.1.
-[^15]: Art. 92 ff. VSG, sGS 213.1.
+[^14]: Art. 92 ff. VSG, sGS 213.1.
+[^15]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^16]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^17]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^18]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^19]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^20]: nGS 43–87.
-[^21]: nGS 47–68.
+[^19]: nGS 43–87.
+[^20]: nGS 47–68.
