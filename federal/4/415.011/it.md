@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/462"
 title: "Ordinanza del DDPS del 25 maggio 2012 su programmi e progetti per la promozione dello sport (OPPSpo)"
 short: "OPPSpo"
 lang: "it"
-version: "2015-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/462/20151201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-462-20151201-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/462/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-462-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza del DDPS
 su programmi e progetti per la promozione dello sport
 (OPPSpo)
-del 25 maggio 2012 (Stato 1° dicembre 2015)
+del 25 maggio 2012 (Stato 1° gennaio 2018)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport (DDPS),
@@ -152,12 +152,9 @@ Art. 5
 
 Numero dei partecipanti e grandezza dei gruppi
 
-1 Un corso G+S deve contare almeno tre bambini o giovani in età G+S. Per i corsi
-
-G+S del gruppo di utenti 7 l’ufficio federale dello sport (UFSPO) può autorizzare
-deroghe al numero minimo di partecipanti.
+1 Un corso G+S deve contare almeno tre bambini o giovani in età G+S. ...7
 1bis Se le attività di un corso sono svolte in sottogruppi, ciascun sottogruppo deve
-contare almeno tre bambini o giovani in età G+S.7
+contare almeno tre bambini o giovani in età G+S.8
 2 La grandezza dei gruppi è stabilita nell’allegato 2.
 
 Art. 6
@@ -168,7 +165,7 @@ Direzione
 2 Se le attività di un corso sono svolte in sottogruppi, ciascun sottogruppo deve
 
 essere diretto da un monitore G+S che dispone di tutti i riconoscimenti necessari per
-lo svolgimento delle corrispondenti attività G+S.8
+lo svolgimento delle corrispondenti attività G+S.9
 Art. 7
 
 Campi di allenamento
@@ -184,7 +181,7 @@ uno dei corsi dell’organizzatore in fase di svolgimento.
 
 attività G+S, una al mattino e una al pomeriggio, o una al mattino e una alla sera, o
 una al pomeriggio e una alla sera. In totale le attività G+S devono durare almeno
-quattro ore.9
+quattro ore.10
 4 I giorni di arrivo e partenza contano insieme come un giorno di campo di allena-
 
 mento se in questi due giorni si svolgono complessivamente almeno quattro ore di
@@ -192,7 +189,7 @@ attività G+S.
 5 I bambini e i giovani che partecipano soltanto al campo di allenamento non sono
 considerati ai fini del calcolo dei contributi.
 
-Art. 810
+Art. 811
 
 Durata dei corsi e delle attività dei gruppi di utenti 1, 4 e 5
 
@@ -200,11 +197,15 @@ Durata dei corsi e delle attività dei gruppi di utenti 1, 4 e 5
 
 durata massima di un anno.
 2 Un corso comprende almeno 15 allenamenti, suddivisi su almeno 12 settimane.
+
 7
 8
 9
 10
+11
 
+Per. abrogato dal n. I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018
+(RU 2017 6591).
 Introdotto dal n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015
 (RU 2015 4119).
 Nuovo testo giusta il n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015
@@ -233,10 +234,10 @@ discipline sportive attribuite al gruppo di utenti 2, a tale corso si applica l�
 
 un’attività di 90 minuti per corso e giorno. Nei campi di allenamento il massimo è di
 300 minuti al giorno.
-7 In casi eccezionali l’UFSPO può autorizzare corsi più brevi e un numero inferiore
+7 In casi eccezionali l’Ufficio federale dello sport (UFSPO) può autorizzare corsi più
 
-di allenamenti.
-Art. 911
+brevi e un numero inferiore di allenamenti.
+Art. 912
 
 Durata dei corsi e delle attività del gruppo di utenti 2
 
@@ -278,7 +279,7 @@ gruppo che fa vita comunitaria al campo sotto la guida di monitori G+S.
 2 La vita comunitaria al campo comprende esperienze di gruppo e il pernottamento
 
 comune in un luogo determinato.
-11
+12
 
 4
 
@@ -322,7 +323,7 @@ G+S si svolge anche un campo secondo il capoverso 1.
 3 Per ogni giorno di campo si devono svolgere almeno due unità di attività G+S, una
 
 al mattino e una al pomeriggio, o una al mattino e una alla sera, o una al pomeriggio
-e una alla sera. In totale le attività G+S devono durare almeno quattro ore.12
+e una alla sera. In totale le attività G+S devono durare almeno quattro ore.13
 4 Il giorno dell’arrivo e il giorno della partenza sono considerati insieme come un
 
 giorno intero di campo se in questi due giorni si svolgono complessivamente almeno
@@ -342,7 +343,7 @@ Contenuti dei campi
 infantile e giovanile e in funzione delle peculiarità della disciplina sportiva.
 2 L’UFSPO stabilisce i contenuti della formazione.
 
-12
+13
 
 Nuovo testo giusta il n. I dell’O del DDPS del 5 set. 2014, in vigore dal 1° ott. 2014
 (RU 2014 2843).
@@ -353,82 +354,8 @@ Nuovo testo giusta il n. I dell’O del DDPS del 5 set. 2014, in vigore dal 1° 
 
 Sport e attività fisica
 
-Sezione 4: Promozione G+S delle giovani leve
-Art. 16
-
-Piano direttivo del sostegno
-
-1 Con la promozione delle giovani leve nel quadro di G+S si sostengono le offerte
-
-G+S basate sul piano direttivo del sostegno dei talenti di una federazione sportiva
-nazionale.
-2 L’UFSPO
-
-elabora, in collaborazione con l’associazione mantello dello sport
-svizzero (Swiss Olympic), direttive riguardanti i contenuti della promozione delle
-giovani leve.
-
-3 Approva i piani direttivi del sostegno, sempre che rivestano un’importanza per la
-
-concessione dei contributi e stabilisce:
-a.
-
-il numero massimo delle ore computabili per partecipante ai fini della concessione dei contributi;
-
-b.
-
-la grandezza massima dei gruppi per ciascun allenatore delle giovani leve.
-
-Art. 17
-
-Condizioni per la partecipazione
-
-1 Sono ammessi al sostegno delle giovani leve solo partecipanti in età G+S selezio-
-
-nati dalle federazioni nazionali sulla base dei rispettivi programmi per la promozione
-dei giovani.
-2 In casi eccezionali possono partecipare alle attività della promozione G+S delle
-
-giovani leve anche bambini o giovani che non sono stati selezionati da una federazione sportiva nazionale.13
-Art. 18
-
-Livelli di sostegno
-
-1 Il sostegno delle giovani leve è articolato sui tre livelli: locale (L), regionale (R) e
-
-nazionale (N).
-2 I partecipanti vengono assegnati ai suddetti livelli di sostegno sulla base della
-
-selezione effettuata da Swiss Olympic.
-Art. 19
-
-Direzione
-
-1 Le offerte della promozione delle giovani leve G+S sono dirette da allenatori G+S
-
-per le giovani leve di livello locale (L), regionale (R) e nazionale (N).
-2 …14
-
-13
-14
-
-6
-
-Nuovo testo giusta il n. I dell’O del DDPS del 5 set. 2014, in vigore dal 1° ott. 2014
-(RU 2014 2843).
-Abrogato dal n. I dell’O del DDPS del 26 ott. 2015, con effetto dal 1° dic. 2015
-(RU 2015 4119).
-
-Programmi e progetti per la promozione dello sport. O del DDPS
-
-Art. 20
-
-415.011
-
-Amministrazione delle offerte
-
-Le offerte della promozione delle giovani leve possono essere amministrate solo da
-coach G+S con formazione e perfezionamento specifici (coach G+S PGL).
+Sezione 4: ...
+Art. 16 a 2014
 
 Sezione 5: Formazione dei quadri in generale
 (art. 14 cpv. 1 OPSpo)
@@ -448,11 +375,8 @@ b.
 
 che nell’anno in cui frequentano il corso hanno compiuto 18 anni;
 
-c.
-
-che soddisfano le condizioni di ammissione particolari per la partecipazione
-alle offerte della formazione dei quadri (art. 30, 33, 36 e 42).
-
+c.15 che soddisfano le condizioni di ammissione particolari per la partecipazione
+alle offerte della formazione dei quadri (art. 30, 33 e 42).
 1bis Sono ammessi alla formazione di monitori G+S di sport scolastico:
 
 a.
@@ -467,7 +391,7 @@ gli studenti e i diplomati presso una scuola universitaria che seguono o hanno s
 
 c.
 
-gli specialisti che hanno compiuto una formazione pedagogica e che svolgono compiti di assistenza parascolastica.15
+gli specialisti che hanno compiuto una formazione pedagogica e che svolgono compiti di assistenza parascolastica.16
 
 2 Gli stranieri non domiciliati in Svizzera sono ammessi se attivi regolarmente per
 
@@ -475,6 +399,13 @@ un organizzatore di offerte G+S o della formazione dei quadri.
 3 L’ammissione ai corsi e ai moduli della formazione dei quadri può essere subordi-
 
 nata a:
+
+14
+15
+16
+
+6
+
 a.
 
 conoscenze e capacità specifiche di una disciplina sportiva;
@@ -495,21 +426,20 @@ e.
 
 qualifiche ottenute al di fuori del programma G+S, segnatamente l’assolvimento di corsi di pronto soccorso e di nuoto di salvataggio.
 
-4 Sono ammesse alla formazione di monitore G+S nella disciplina sportiva «sport di
-campo/trekking» le persone che nell’anno in cui si tiene il corso compiono almeno
-17 anni.
-
-15
-
+Abrogati dal n. I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018
+(RU 2017 6591).
+Nuovo testo giusta il n. I dell’O del DDPS del 16 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6591).
 Introdotto dal n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015
 (RU 2015 4119).
 
-7
+Programmi e progetti per la promozione dello sport. O del DDPS
 
 415.011
 
-Sport e attività fisica
-
+4 Sono ammesse alla formazione di monitore G+S nella disciplina sportiva «sport di
+campo/trekking» le persone che nell’anno in cui si tiene il corso compiono almeno
+17 anni.
 5 Non sono ammesse alla formazione dei quadri le persone nei cui confronti sussi-
 
 stono i motivi per la sospensione o la revoca del riconoscimento quale quadro o che
@@ -542,7 +472,7 @@ Revoca e sospensione dei riconoscimenti quale quadro
 
 1 Nei casi di cui all’articolo 10 capoverso 2 della legge federale del 17 giugno
 
-201116 sulla promozione dello sport e dell’attività fisica (LPSpo) l’UFSPO, su
+201117 sulla promozione dello sport e dell’attività fisica (LPSpo) l’UFSPO, su
 denuncia o d’ufficio, sospende con effetto immediato il riconoscimento quale quadro.
 2 Nei casi di cui all’articolo 10 capoverso 3 LPSpo l’UFSPO decide se il riconosci-
 
@@ -557,9 +487,7 @@ Espulsione da un’offerta della formazione dei quadri
 
 Può essere espulso da un’offerta della formazione dei quadri chi:
 
-16
-
-8
+17
 
 a.
 
@@ -571,11 +499,12 @@ con il suo comportamento disturba notevolmente lo svolgimento del corso.
 
 RS 415.0
 
-Programmi e progetti per la promozione dello sport. O del DDPS
-
-Art. 26
+7
 
 415.011
+Art. 26
+
+Sport e attività fisica
 
 Impiego di terzi nella formazione dei quadri
 
@@ -631,12 +560,13 @@ almeno un esperto G+S nei corsi di formazione e di perfezionamento.
 
 mento o autorizzarle in casi particolari.
 
-9
+8
 
-415.011
+Programmi e progetti per la promozione dello sport. O del DDPS
+
 Art. 30
 
-Sport e attività fisica
+415.011
 
 Ammissione alla formazione e al perfezionamento
 
@@ -708,9 +638,6 @@ Art. 33
 Ammissione alla formazione e al perfezionamento
 
 Sono ammessi alla formazione e al perfezionamento i candidati che:
-
-10
-
 a.
 
 soddisfano le condizioni di cui all’articolo 21;
@@ -719,11 +646,12 @@ b.
 
 sono raccomandati dall’organizzazione presso la quale sono attivi;
 
-Programmi e progetti per la promozione dello sport. O del DDPS
-
-c.
+9
 
 415.011
+c.
+
+Sport e attività fisica
 
 una volta assolto il corso o il modulo si può presupporre che saranno in
 grado di adempiere gli obblighi di cui all’articolo 34.
@@ -763,104 +691,8 @@ f.
 garantire la conservazione per almeno cinque anni dei documenti G+S
 necessari al controllo dei conteggi e, su richiesta, inviarli all’organo di autorizzazione o all’UFSPO.
 
-Sezione 8: Allenatori G+S delle giovani leve
-(art. 18 OPSpo)
-
-Art. 35
-
-Allenatore G+S delle giovani leve locale (L): formazione e
-perfezionamento
-
-1 La formazione degli allenatori delle giovani leve di livello locale (L) e i relativi
-
-perfezionamenti sono specifici alle diverse discipline sportive e specialità e avvengono nell’ambito di corsi e moduli per allenatori delle giovani leve G+S.
-2 L’UFSPO offre a persone che dispongono di una formazione equiparabile a quella
-
-di allenatore G+S delle giovani leve una formazione abbreviata sotto forma di corsi
-di introduzione.
-3 L’UFSPO svolge la formazione e il perfezionamento degli allenatori G+S delle
-giovani leve coinvolgendo le federazioni sportive.
-
-Art. 36
-
-Allenatore G+S delle giovani leve locale (L): ammissione alla
-formazione e al perfezionamento
-
-Vengono ammessi alla formazione e al perfezionamento i candidati che:
-a.
-
-dispongono di un riconoscimento quale monitore G+S;
-
-b.
-
-possono comprovare un’attività regolare come monitori G+S;
-
-11
-
-415.011
-
-Sport e attività fisica
-
-c.
-
-sono disposti a impegnarsi in modo regolare nel sostegno G+S delle giovani
-leve (G+S-PGL);
-
-d.
-
-sono raccomandati dai capidisciplina G+S competenti;
-
-e.
-
-hanno assolto i perfezionamenti previsti nella struttura della formazione.
-
-Art. 37
-
-Allenatore G+S delle giovani leve locale (L): riconoscimento
-
-1 Sono riconosciuti quale allenatori G+S delle giovani leve di livello L (locale)
-
-persone con un riconoscimento quale monitore G+S che:
-a.
-
-hanno assolto con successo i corsi e i moduli per gli allenatori G+S delle
-giovani leve nelle relative discipline sportive e specialità;
-
-b.
-
-dispongono di una formazione considerata dall’UFSPO come equivalente.
-
-2 …17
-
-Art. 38
-
-Allenatore G+S delle giovani leve regionale (R)
-
-Sono riconosciuti quali allenatori G+S delle giovani leve di livello R (regionale):
-a.
-
-gli allenatori di sport di competizione con certificato federale di capacità e
-con un riconoscimento quale monitore G+S;
-
-b.
-
-le persone con una formazione riconosciuta come equivalente dall’UFSPO e
-con riconoscimento quale monitore G+S.
-
-Art. 39
-
-Allenatore G+S delle giovani leve nazionale ( N)
-
-Sono riconosciuti quali allenatori G+S delle giovani leve di livello N (nazionale):
-a.
-
-gli allenatori di sport di punta diplomati con esame professionale superiore
-titolari di un riconoscimento quale monitore G+S;
-
-b.
-
-le persone con una formazione riconosciuta come equivalente dall’UFSPO e
-con riconoscimento quale monitore G+S.
+Sezione 8: ...
+Art. 35 a 3918
 
 Sezione 9: Esperti G+S
 (art. 19 OPSpo)
@@ -876,20 +708,21 @@ quadri G+S avviene nell’ambito dei relativi corsi per esperti G+S.
 
 destinatari «bambini» e «giovani»; la formazione di esperti coach G+S avviene in
 corsi dedicati a temi specifici.
-17
+3 L’UFSPO svolge la formazione. Può incaricare dello svolgimento i Cantoni o le
 
-12
+federazioni sportive o associazioni giovanili.
 
-Abrogato dal n. I dell’O del DDPS del 26 ott. 2015, con effetto dal 1° dic. 2015
-(RU 2015 4119).
+18
+
+10
+
+Abrogati dal n. I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018
+(RU 2017 6591).
 
 Programmi e progetti per la promozione dello sport. O del DDPS
 
 415.011
 
-3 L’UFSPO svolge la formazione. Può incaricare dello svolgimento i Cantoni o le
-
-federazioni sportive o associazioni giovanili.
 4 Esso può offrire a persone che dispongono di una formazione equivalente a un
 
 corso per esperti formazioni abbreviate sotto forma di corsi di introduzione.
@@ -940,20 +773,20 @@ o per i relativi gruppi di destinatari.
 
 zioni di sicurezza gli esperti G+S possono essere impiegati come specialisti della
 sicurezza nella valutazione dei programmi di corsi o campi.
-3 …18
+3 …19
 4 L’UFSPO può svolgere con gli esperti G+S corsi per i quadri destinati a preparare
 
-o sviluppare la formazione dei quadri G+S.19
+o sviluppare la formazione dei quadri G+S.20
 
-18
 19
+20
 
 Abrogato dal n. I dell’O del DDPS del 26 ott. 2015, con effetto dal 1° dic. 2015
 (RU 2015 4119).
 Nuovo testo giusta il n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015
 (RU 2015 4119).
 
-13
+11
 
 415.011
 
@@ -973,24 +806,7 @@ corso. L’importo di base è stabilito secondo il numero di monitori G+S necess
 2 Per i corsi G+S con i bambini nel gruppo di utenti 5 sono versati contributi mag-
 
 giorati.
-3 I contributi per il gruppo di utenti 7 si basano su:
-
-a.
-
-numero totale delle ore di allenamento;
-
-b.
-
-livello del sostegno dato ai diversi partecipanti;
-
-c.
-
-numero degli allenatori delle giovani leve G+S impiegati e loro qualifiche.
-
-4 Se alle offerte del gruppo di utenti 7 partecipano bambini e giovani che non sono
-
-stati selezionati per il sostegno delle giovani leve sono indennizzate solo le ore/
-partecipante previste per il gruppo di utenti 1.
+3 e 4 ...21
 5 I contributi massimi sono stabiliti nell’allegato 3.
 
 Art. 45
@@ -1008,7 +824,7 @@ ridotti della metà.
 
 di fondo e salto con gli sci, i contributi possono essere al massimo raddoppiati se i
 campi sono dedicati esclusivamente a una o più di queste discipline e le organizzazioni dei settori turistico ed economico prendono misure per la promozione degli
-stessi.20
+stessi.22
 Art. 46
 
 Contributi per la partecipazione a competizioni
@@ -1021,22 +837,27 @@ che siano soddisfatti i requisiti previsti nell’allegato 4.
 
 mento se i bambini e i giovani interessati vi partecipano in aggiunta alle attività di
 cui all’articolo 9 capoverso 4.
-20
+3 ...23
+4 L’UFSPO può prevedere limitazioni alla partecipazione di bambini a competizioni.
 
-14
+21
+22
+23
 
+12
+
+Abrogati dal n. I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018
+(RU 2017 6591).
 Introdotto dal n. I dell’O del DDPS del 5 set. 2014, in vigore dal 1° ott. 2014
 (RU 2014 2843).
+Abrogato dal n. I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018
+(RU 2017 6591).
 
 Programmi e progetti per la promozione dello sport. O del DDPS
 
-415.011
-
-3 Nel gruppo di utenti 7 le competizioni contano come ore di allenamento fino al
-raggiungimento del massimo di ore computabili secondo l’articolo 16 capoverso 3.
-4 L’UFSPO può prevedere limitazioni alla partecipazione di bambini a competizioni.
-
 Art. 47
+
+415.011
 
 Contributi alle offerte del gruppo di utenti 6
 
@@ -1046,7 +867,7 @@ cutivi viene praticata da meno dell’uno per mille del totale dei partecipanti 
 offerte G+S.
 2 L’UFSPO stabilisce i contributi per ogni singolo caso.
 
-Art. 4821
+Art. 4824
 
 Contributi per le guide alpine
 
@@ -1062,7 +883,7 @@ Contributi per i partecipanti G+S disabili
 
 l’organizzatore deve per questo motivo impiegare un monitore supplementare dotato
 di un particolare perfezionamento, l’organizzatore dell’offerta G+S riceve un contributo supplementare secondo l’allegato 6.
-2 …22
+2 …25
 
 Art. 50
 
@@ -1072,30 +893,46 @@ Contributi per la formazione dei quadri G+S
 
 che hanno svolto.
 2 L’UFSPO concede i contributi secondo l’allegato 7.
+2bis Se Cantoni o federazioni sportive o giovanili svolgono su incarico dell’UFSPO
+
+moduli per la formazione e il perfezionamento di esperti G+S, l’UFSPO stipula con
+essi un accordo in cui sono stabiliti:
+a.
+
+l’indennizzo dovuto al Cantone o alla federazione per le spese da essi sostenute per l’alloggio, il vitto e l’uso di infrastrutture sportive e di trasporto che
+comunque non deve superare un massimo di 200 franchi al giorno per partecipante;
+
+b.
+
+l’eventuale partecipazione dei partecipanti ai costi per l’uso di infrastrutture
+sportive e di trasporto.26
+
 3 Non sono concessi contributi se la formazione dei quadri viene organizzata da
 
 istituzioni attive nel campo della formazione come parte integrante di un ciclo di
 formazione e la frequenza è obbligatoria per gli alunni o gli studenti.
-4 La formazione dei quadri organizzata dalle associazioni giovanili è indennizzata
 
-secondo la legge federale del 6 ottobre 198923 per la promozione delle attività giovanili extrascolastiche.
-
-21
-22
-23
+24
+25
+26
 
 Nuovo testo giusta il n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015
 (RU 2015 4119).
 Abrogato dal n. I dell’O del DDPS del 26 ott. 2015, con effetto dal 1° dic. 2015
 (RU 2015 4119).
-RS 446.1
+Introdotto dal n. I dell’O del DDPS del 16 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7377).
 
-15
+13
 
 415.011
-Art. 51
 
 Sport e attività fisica
+
+4 La formazione dei quadri organizzata dalle associazioni giovanili è indennizzata
+
+secondo la legge federale del 6 ottobre 198927 per la promozione delle attività giovanili extrascolastiche.
+Art. 51
 
 Contributi forfettari alle federazioni sportive
 
@@ -1140,7 +977,18 @@ sezione 10.
 
 G+S mancante viene fatturato. L’UFSPO dispone senza indennità del materiale non
 originale riconsegnato.
+
+27
+
+14
+
+RS 446.1
+
+Programmi e progetti per la promozione dello sport. O del DDPS
+
 Art. 55
+
+415.011
 
 Alloggio
 
@@ -1149,12 +997,6 @@ Alloggio
 locazione di infrastrutture, armasuisse mette a disposizione degli organizzatori di
 offerte G+S e della formazione dei quadri edifici dell’esercito per attività G+S.
 2 Concede uno sconto di almeno il 50 per cento sulle tariffe ufficiali di locazione.
-
-16
-
-Programmi e progetti per la promozione dello sport. O del DDPS
-
-415.011
 
 Sezione 12: Amministrazione
 Art. 56
@@ -1170,7 +1012,7 @@ Designazione di un coach G+S
 1 Gli organizzatori di offerte G+S designano per ogni offerta un coach G+S respon-
 
 sabile come rappresentante dell’organizzazione nei confronti degli uffici cantonali
-G+S e dell’UFSPO.24
+G+S e dell’UFSPO.28
 2 Il coach G+S rappresenta l’organizzazione in tutte le questioni attinenti a G+S.
 
 Art. 58
@@ -1181,9 +1023,7 @@ Annuncio di offerte G+S
 
 primo corso o campo G+S. Lo stesso termine si applica per l’aggiunta a posteriori di
 corsi e campi all’offerta già annunciata.
-2 L’annuncio di offerte del sostegno delle giovani leve avviene in maniera centraliz-
-
-zata a cura del coach G+S-PGL delle rispettive federazioni sportive nazionali.
+2 ...29
 3 L’autorità competente decide in merito all’approvazione delle offerte prima del
 
 loro inizio.
@@ -1200,7 +1040,21 @@ l’annuncio.
 un’offerta annunciata tardivamente viene tuttavia autorizzata in tempo
 dall’autorità competente prima dell’inizio previsto, ai fini del calcolo dei contributi è
 possibile conteggiare l’intera durata.
+
+28
+29
+
+Nuovo testo giusta il n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015
+(RU 2015 4119).
+Abrogato dal n. I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018
+(RU 2017 6591).
+
+15
+
+415.011
 Art. 60
+
+Sport e attività fisica
 
 Conteggio delle offerte G+S
 
@@ -1215,17 +1069,7 @@ conteggi e dispone il versamento dei contributi.
 
 dell’ultimo corso o campo autorizzato, l’UFSPO può ridurre i contributi. I conteggi
 inoltrati più tardi non danno alcun diritto al versamento di contributi.
-24
-
-Nuovo testo giusta il n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015
-(RU 2015 4119).
-
-17
-
-415.011
 Art. 61
-
-Sport e attività fisica
 
 Corsi e moduli della formazione dei quadri
 
@@ -1268,6 +1112,8 @@ candidati pari condizioni di accesso a corsi di formazione e di perfezionamento,
 indipendentemente dell’organizzazione di cui fanno parte.
 2 Sono ammessi alla formazione dei quadri i candidati che:
 
+16
+
 a.
 
 sono cittadini svizzeri o stranieri domiciliati in Svizzera;
@@ -1275,6 +1121,10 @@ sono cittadini svizzeri o stranieri domiciliati in Svizzera;
 b.
 
 hanno compiuto 18 anni nell’anno in cui si tiene il corso;
+
+Programmi e progetti per la promozione dello sport. O del DDPS
+
+415.011
 
 c.
 
@@ -1292,15 +1142,7 @@ soccorritore o di nuoto di salvataggio o di specifici corsi di perfezionamento.
 un organizzatore della formazione dei quadri ESA.
 4 Non sono ammesse ai corsi di perfezionamento le persone nei cui confronti sussi-
 
-stono motivi per la revoca del riconoscimento quale quadro o che nel corso dell’atti-
-
-18
-
-Programmi e progetti per la promozione dello sport. O del DDPS
-
-415.011
-
-vità svolta nel programma ESA fino a quel momento hanno ripetutamente violato i
+stono motivi per la revoca del riconoscimento quale quadro o che nel corso dell’attività svolta nel programma ESA fino a quel momento hanno ripetutamente violato i
 principi riconosciuti dell’etica sportiva.
 5 Gli organizzatori della formazione dei quadri possono chiedere ai partecipanti ai
 
@@ -1350,6 +1192,12 @@ monitore. Il perfezionamento ha struttura modulare.
 no assolvere un modulo di perfezionamento specifico di uno o due giorni.
 3 I singoli moduli del perfezionamento durano al massimo sei giorni.
 
+17
+
+415.011
+
+Sport e attività fisica
+
 Art. 68
 
 Ammissione alla formazione e al perfezionamento
@@ -1368,12 +1216,7 @@ b.
 sono in grado di comprovare un’attività pratica come monitori nello sport
 per gli adulti.
 
-19
-
-415.011
 Art. 69
-
-Sport e attività fisica
 
 Numero di esperti richiesto
 
@@ -1417,6 +1260,8 @@ Ammissione alla formazione e al perfezionamento
 
 1 Sono ammessi alla formazione i monitori ESA che:
 
+18
+
 a.
 
 soddisfano le condizioni di cui all’articolo 64;
@@ -1429,6 +1274,10 @@ c.
 
 svolgono regolarmente l’attività di monitori ESA.
 
+Programmi e progetti per la promozione dello sport. O del DDPS
+
+415.011
+
 2 Sono ammessi al perfezionamento gli esperti ESA che soddisfano le condizioni di
 
 cui all’articolo 64. L’ammissione può essere rifiutata alle persone che non sono in
@@ -1436,12 +1285,6 @@ grado di comprovare un’attività pratica nel campo della formazione.
 3 L’UFSPO può chiedere ai rispettivi organizzatori dei corsi per monitori ESA di
 
 comprovare l’effettiva necessità di formare come esperti un certo numero di monitori ESA.
-
-20
-
-Programmi e progetti per la promozione dello sport. O del DDPS
-
-415.011
 
 Sezione 4: Contributi e procedura
 (art. 32 cpv. 3 OPSpo)
@@ -1500,6 +1343,12 @@ Corsi di formazione e perfezionamento della formazione dei quadri
 1 L’amministrazione dei corsi di formazione e perfezionamento della formazione dei
 
 quadri è curata dall’organizzatore della formazione dei quadri.
+19
+
+415.011
+
+Sport e attività fisica
+
 2 Il
 
 conteggio dei corsi di formazione e perfezionamento deve essere inviato
@@ -1513,12 +1362,7 @@ Pagamento dei contributi
 
 I contributi vengono versati esclusivamente su un conto bancario o postale svizzero
 dell’organizzatore dei corsi di formazione o perfezionamento.
-21
-
-415.011
 Art. 77
-
-Sport e attività fisica
 
 Finanziamento dei corsi dell’UFSPO
 
@@ -1539,7 +1383,7 @@ Importanza nazionale
 
 A un impianto sportivo è attribuita importanza nazionale se:
 
-22
+20
 
 a.
 
@@ -1579,6 +1423,10 @@ gli aspetti urbanistici ed ecologici degli spazi pubblici e tutti gli spazi sono
 realizzati e curati lasciandoli per quanto possibile al naturale, nei limiti in cui
 ciò è compatibile con la sua destinazione a impianto sportivo;
 
+Programmi e progetti per la promozione dello sport. O del DDPS
+
+415.011
+
 h.
 
 nelle nuove costruzioni e nei risanamenti sono rispettati gli standard più
@@ -1592,20 +1440,13 @@ si tengono in considerazione gli obiettivi perseguiti dalla Concezione
 Paesaggio svizzero segnatamente se:
 1. sono minimizzati i danni e gli inquinamenti derivanti dalla costruzione
 e dalla gestione dell’impianto ed eliminati, nei limiti del possibile, i
-
-Programmi e progetti per la promozione dello sport. O del DDPS
-
-2.
-3.
-j.
-
-415.011
-
 danni e gli inquinamenti inevitabili, per quanto possibile secondo il
 principio di causalità,
-gli utenti degli impianti sono stimolati ad un comportamento per quanto
+2. gli utenti degli impianti sono stimolati ad un comportamento per quanto
 possibile rispettoso della natura e del paesaggio,
-è evitato l’allacciamento meccanico di paesaggi di particolare pregio;
+3. è evitato l’allacciamento meccanico di paesaggi di particolare pregio;
+
+j.
 
 sono considerate le esigenze delle persone disabili in conformità con le
 disposizioni legali vigenti.
@@ -1619,7 +1460,7 @@ Contributi federali
 tanza nazionale o alla trasformazione di un impianto sportivo allo scopo di conferirgli importanza nazionale se:
 a.
 
-l’impianto in questione è inserito nel catalogo CISIN25;
+l’impianto in questione è inserito nel catalogo CISIN30;
 
 b.
 
@@ -1641,6 +1482,9 @@ eventuali contributi federali.
 2 L’ammontare dei contributi e l’ordine di priorità delle richieste di contributi si
 
 fondano sui seguenti criteri:
+
+30
+
 a.
 
 ammontare dei crediti stanziati;
@@ -1661,8 +1505,14 @@ e.
 
 investimenti complessivi generati a favore dello sport e ulteriori effetti della
 decisione.
+Concezione degli impianti sportivi di importanza nazionale
 
+21
+
+415.011
 Art. 81
+
+Sport e attività fisica
 
 Costi computabili
 
@@ -1670,9 +1520,6 @@ Costi computabili
 
 costruzione o con il risanamento dell’impianto. Tra questi figurano segnatamente i
 costi per:
-
-25
-
 a.
 
 la progettazione;
@@ -1684,13 +1531,6 @@ le misure edilizie;
 c.
 
 l’acquisto di attrezzature adeguate indispensabili.
-Concezione degli impianti sportivi di importanza nazionale
-
-23
-
-415.011
-
-Sport e attività fisica
 
 2 Non sono considerati costi computabili segnatamente i costi per:
 
@@ -1747,60 +1587,59 @@ Diritto previgente: abrogazione
 
 Sono abrogate le seguenti ordinanze:
 
-26
-27
-28
-29
+22
 
-24
+Programmi e progetti per la promozione dello sport. O del DDPS
+
+415.011
 
 1.
 
-ordinanza del 21 gennaio 199226 che regola le indennità dei corsi delle federazioni di ginnastica e sport e altre organizzazioni sportive;
+ordinanza del 21 gennaio 199231 che regola le indennità dei corsi delle federazioni di ginnastica e sport e altre organizzazioni sportive;
 
 2.
 
-ordinanza del DDPS del 31 ottobre 200127 sui prodotti e sui metodi dopanti;
+ordinanza del DDPS del 31 ottobre 200132 sui prodotti e sui metodi dopanti;
 
 3.
 
-ordinanza del DDPS del 7 novembre 200228 concernente Gioventù e Sport;
+ordinanza del DDPS del 7 novembre 200233 concernente Gioventù e Sport;
 
 4.
 
-ordinanza del 15 dicembre 199829 concernente le prestazioni della Confederazione a favore dello sport per gli anziani;
+ordinanza del 15 dicembre 199834 concernente le prestazioni della Confederazione a favore dello sport per gli anziani;
+
+5.
+
+ordinanza dell’11 gennaio 198935 concernente l’attribuzione di sussidi
+all’Associazione Olimpica Svizzera, alle federazioni sportive e ad altre
+organizzazioni sportive.
+
+Art. 84
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° ottobre 2012.
+
+31
+32
+33
+34
+35
 
 [RU 1992 494]
 [RU 2001 3319, 2002 4033, 2003 4279, 2005 259, 2007 6711]
 [RU 2002 4040, 2004 4667, 2011 5627]
 [RU 1999 587]
-
-Programmi e progetti per la promozione dello sport. O del DDPS
-
-5.
-
-Art. 84
-
-415.011
-
-ordinanza dell’11 gennaio 198930 concernente l’attribuzione di sussidi
-all’Associazione Olimpica Svizzera, alle federazioni sportive e ad altre
-organizzazioni sportive.
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° ottobre 2012.
-
-30
-
 [RU 1989 193]
 
-25
+23
 
 415.011
 
 Sport e attività fisica
 
-Allegato 131
+Allegato 136
 (art. 3 cpv. 1)
 
 Discipline sportive G+S
@@ -1816,20 +1655,18 @@ B. Discipline sportive con disposizioni di sicurezza particolari
 Sport di montagna, canoismo, canottaggio, sport equestri, sport natatori, sci, salto
 con gli sci, snowboard, sport di campo/trekking, tavola a vela, tiro sportivo, triathlon, vela.
 
-C. Altre discipline sportive del gruppo di utenti 7 (discipline sportive C)
-Sport per disabili, biathlon, combinata nordica, pentathlon.
+36
 
-31
+24
 
-26
-
-Nuovo testo giusta il n. II cpv. 2 dell’O del DDPS del 26 ott. 2015, in vigore dal
-1° dic. 2015 (RU 2015 4119).
+Nuovo testo giusta il n. II cpv. 2 dell’O del DDPS del 26 ott. 2015 (RU 2015 4119).
+Aggiornato dal n. II dell’O del DDPS del 16 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6591).
 
 Programmi e progetti per la promozione dello sport. O del DDPS
 
 415.011
-Allegato 1a32
+Allegato 1a37
 (art. 3 cpv. 1bis)
 
 Specialità G+S
@@ -1872,18 +1709,18 @@ Tiro sportivo
 
 Balestra, tiro con l’arco, carabina, pistola
 
-32
+37
 
 Introdotto dal n. II cpv. 1 dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015
 (RU 2015 4119).
 
-27
+25
 
 415.011
 
 Sport e attività fisica
 
-Allegato 233
+Allegato 238
 (art. 5 cpv. 2, 6 cpv. 1 e 13 cpv. 2)
 
 Disposizioni specifiche concernenti l’impiego di monitori G+S
@@ -1912,9 +1749,9 @@ sportiva si svolge una delle attività di cui alla lettera B, valgono le disposi
 
 B. Disposizioni di sicurezza particolari per le discipline sportive B
 
-33
+38
 
-28
+26
 
 1.
 
@@ -1993,13 +1830,13 @@ Se nelle attività di discipline sportive di cui alla lettera B non è impiegato
 sufficiente di monitori G+S, tale attività non è considerata ai fini del calcolo dei
 contributi.
 
-29
+27
 
 415.011
 
 Sport e attività fisica
 
-Allegato 334
+Allegato 339
 (art. 44 cpv. 5 e 45 cpv. 2)
 
 Contributi massimi per le offerte G+S
@@ -2020,45 +1857,7 @@ gruppo di utenti 5 con i bambini3)
 
 100 %
 
-B. Contributi per i corsi G+S del gruppo di utenti 7
-L’importo viene calcolato utilizzando la seguente formula: ƩI = (Al / Pa + 1) ×
-(ƩO); in cui Al / Pa + 1 può dare al massimo 2
-Le abbreviazioni significano:
-I:
-
-Importo in franchi a seconda dell’attività G+S
-
-Al:
-
-Numero degli allenatori G+S delle giovani leve o monitori G+S (allenatori)
-impiegati nell’attività
-
-Pa:
-
-Numero di partecipanti secondo l’articolo 17 capoverso 1 (partecipanti)
-
-O:
-
-Importo per ora partecipante (OrPa), stabilito per il singolo partecipante
-sulla base della combinazione allenatore/partecipante sulla base dello schema seguente:
-Partecipante
-livello di sostegno L
-
-Allenatore L /
-Monitore G+S
-Allenatore R
-Allenatore N
-
-Partecipante
-livello di sostegno R
-
-Partecipante
-livello di sostegno N
-
-2 franchi per OrPa 2 franchi per OrPa 2 franchi per OrPa
-2 franchi per OrPa 4 franchi per OrPa 4 franchi per OrPa
-2 franchi per OrPa 6 franchi per OrPa 6 franchi per OrPa
-
+B. ...
 C. Contributi per la partecipazione a competizioni dei corsi G+S
 del gruppo di utenti 1
 Numero di competizioni
@@ -2072,38 +1871,14 @@ indennità forfettaria unica di
 franchi
 
 Categoria 14)
-
-100.00
-
-200.00
-
-34
-
-30
-
-Nuovo testo giusta il n. II cpv. 2 dell’O del DDPS del 26 ott. 2015, in vigore dal
-1° dic. 2015 (RU 2015 4119).
-
-Programmi e progetti per la promozione dello sport. O del DDPS
-
-415.011
-
-Numero di competizioni
-
-Se il corso dura < 30 settimane,
-indennità forfettaria unica
-di franchi
-
-Se il corso dura ≥ 30 settimane,
-indennità forfettaria unica di
-franchi
-
 Categoria 24)
 Categoria 34)
 
+100.00
 200.00
 300.00
 
+200.00
 400.00
 600.00
 
@@ -2120,11 +1895,17 @@ corso che consente il maggior numero di partecipanti per monitore G+S.
 3) Nei gruppi in cui bambini e giovani si allenano insieme il supplemento si calcola esclusivamente sulle ore/partecipante che riguardano i bambini.
 4) Categorie secondo l’all. 4.
 
-31
+39
+
+28
+
+Nuovo testo giusta il n. II cpv. 2 dell’O del DDPS del 26 ott. 2015 (RU 2015 4119).
+Aggiornato dal n. II dell’O del DDPS del 16 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6591).
 
 415.011
 
-Sport e attività fisica
+Programmi e progetti per la promozione dello sport. O del DDPS
 
 Allegato 4
 (art. 46 cpv. 1)
@@ -2143,19 +1924,19 @@ Numero di competizioni Numero di competizioni Numero di competizioni
 2–4
 4–9
 
-32
-
 5– 7
 10–15
 
 ≥8
 16
 
+29
+
 415.011
 
-Programmi e progetti per la promozione dello sport. O del DDPS
+Sport e attività fisica
 
-Allegato 535
+Allegato 540
 (art. 48)
 
 Indennità per guide alpine con attestato professionale federale
@@ -2187,17 +1968,16 @@ alpinismo della disciplina sportiva sport di montagna è corrisposta
 un’indennità forfettaria giornaliera ogni 6 partecipanti per le offerte in cui la
 guida effettivamente insegna. Le frazioni dell’unità di 6 partecipanti vengono arrotondate all’unità superiore.
 
-35
+40
+
+30
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del DDPS del 26 ott. 2015, in vigore dal
 1° dic. 2015 (RU 2015 4119).
 
-33
+Programmi e progetti per la promozione dello sport. O del DDPS
 
 415.011
-
-Sport e attività fisica
-
 Allegato 6
 (art. 49 cpv. 1)
 
@@ -2207,13 +1987,13 @@ massimo per giorno/monitore.
 Agli organizzatori di corsi è corrisposta un’indennità forfettaria del 5 per cento al
 massimo del totale calcolato secondo l’allegato 3.
 
-34
+31
 
 415.011
 
-Programmi e progetti per la promozione dello sport. O del DDPS
+Sport e attività fisica
 
-Allegato 736
+Allegato 741
 (art. 50 cpv. 2)
 
 Contributi per la formazione dei quadri G+S
@@ -2223,7 +2003,7 @@ Formazione dei quadri organizzata dalla Confederazione
 La Confederazione mette a disposizione dei partecipanti buoni per il viaggio
 di andata e di ritorno in seconda classe a prezzi ridotti dal domicilio al luogo
 del corso validi su tutti i mezzi di trasporto pubblici.
-Versa inoltre indennità secondo la legge federale del 25 settembre 195237
+Versa inoltre indennità secondo la legge federale del 25 settembre 195242
 sulle indennità di perdita di guadagno per chi presta servizio e in caso di maternità.
 
 2
@@ -2241,10 +2021,7 @@ coach G+S;
 100 franchi al massimo per giorno di corso se nei corsi di formazione e di perfezionamento oltre al numero prescritto viene impiegato almeno un esperto G+S supplementare per almeno un giorno
 intero di corso;
 2.1.3
-100 franchi al giorno al massimo per partecipante ai corsi per
-esperti o ai moduli di perfezionamento per gli esperti, a condizione
-che siano stati incaricati dello svolgimento del corso dall’UFSPO
-(art. 40 cpv. 3 e 41 cpv. 2);
+…
 2.1.4
 un’ulteriore indennità forfettaria giornaliera sulla base dell’allegato 5 per le guide alpine.
 
@@ -2264,27 +2041,26 @@ al massimo per giorno di corso.
 
 Se ai moduli di perfezionamento partecipano persone che nei due anni
 precedenti l’inizio del modulo non hanno svolto attività come monitori, per
-loro non sono corrisposti contributi. Fanno eccezione i moduli di perfezio-
+loro non sono corrisposti contributi. Fanno eccezione i moduli di perfezionamento particolari per persone con un riconoscimento quale monitore G+S
+decaduto da più di quattro anni che vogliono reinserirsi nell’attività.
 
-36
-37
+41
+42
 
-Aggiornato dal n. II dell’O del DDPS del 5 set. 2014, in vigore dal 1° ott. 2014
-(RU 2014 2843).
+32
+
+Aggiornato dal n. II dell’O del DDPS del 5 set. 2014 (RU 2014 2843) e del 16 nov. 2017,
+in vigore dal 1° gen. 2018 (RU 2017 7377).
 RS 834.1
 
-35
+Programmi e progetti per la promozione dello sport. O del DDPS
 
 415.011
 
-Sport e attività fisica
-
-namento particolari per persone con un riconoscimento quale monitore G+S
-decaduto da più di quattro anni che vogliono reinserirsi nell’attività.
 2.5
 
 La Confederazione versa le indennità secondo la legge del 25 settembre
-195238 sulle indennità di perdita di guadagno per chi presta servizio e in caso
+195243 sulle indennità di perdita di guadagno per chi presta servizio e in caso
 di maternità.
 
 3
@@ -2299,10 +2075,7 @@ La Confederazione versa agli organizzatori i seguenti contributi:
 50 franchi al massimo al giorno per ogni partecipante ai moduli di
 perfezionamento per i monitori e i coach G+S;
 3.1.2
-100 franchi al massimo al giorno per ciascun partecipante ai corsi
-di formazione e ai moduli di perfezionamento destinati agli esperti,
-a condizione che siano stati incaricati dello svolgimento del corso
-dall’UFSPO (art. 40 cpv. 3 e 41 cpv. 3);
+…
 3.1.3
 50 franchi al massimo al giorno per ogni partecipante ai corsi di
 formazione per monitori G+S organizzati da istituzioni di formazione.
@@ -2320,15 +2093,16 @@ precedenti l’inizio del modulo non hanno svolto attività come monitori, per
 loro non sono corrisposti contributi. Fanno eccezione i moduli di perfezionamento particolari per persone con un riconoscimento quale monitore G+S
 decaduto da più di quattro anni che vogliono reinserirsi nell’attività.
 
-38
-
-36
+43
 
 RS 834.1
 
-Programmi e progetti per la promozione dello sport. O del DDPS
+33
 
 415.011
+
+Sport e attività fisica
+
 Allegato 8
 (art. 51)
 
@@ -2336,10 +2110,4 @@ Indennità forfettarie alle federazioni nel quadro di G+S
 Le federazioni di discipline sportive ammesse a titolo provvisorio possono richiedere un contributo forfettario di al massimo 5000 franchi all’anno. L’ammontare del
 contributo si basa sul numero di corsi e campi svolti nelle rispettive discipline.
 
-37
-
-415.011
-
-38
-
-Sport e attività fisica
+34
