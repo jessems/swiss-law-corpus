@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "731.1"
 title: "Gesetz über die Energienutzung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/89205/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/184468/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18021"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 731.1
 
 Gesetz über die Energienutzung
-vom 10. März 2004 (Stand 1. Januar 2017)
+vom 10. März 2004 (Stand 1. Januar 2018)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -94,15 +94,25 @@ beschränkt. *
 
 G Energienutzung (ENG)
 
+§ 6a *
+
 731.1
 
-§ 6a *
 Energiefonds
-1 Der Kanton errichtet einen Fonds zur Förderung erneuerbarer Energien und der
+
+Der Kanton errichtet einen Fonds zur Förderung erneuerbarer Energien und der
 Energieeffizienz.
 2 Der Fonds wird durch Erträge aus Beteiligungen an Energiegesellschaften und allgemeine Staatsmittel geäufnet. *
-3 Der Grosse Rat legt den Staatsbeitrag im Voranschlag so fest, dass für das Budget jahr inklusive Fondsbestand eine kantonale Fördersumme von zwölf bis zweiundzwanzig Millionen Franken zur Verfügung steht. *
+3 Der Grosse Rat legt den Staatsbeitrag im Voranschlag so fest, dass für das Budgetjahr inklusive Fondsbestand eine kantonale Fördersumme von zwölf bis zweiundzwanzig Millionen Franken zur Verfügung steht. *
 4 Das Departement erlässt ein Förderprogramm.
+1
+
+§ 6b *
+Angebot von Elektrizität aus erneuerbaren Energien
+1 Die Elektrizitätsversorgungsunternehmen haben den Endverbrauchern ein Angebot
+zu unterbreiten, das ausschliesslich aus erneuerbaren Energien besteht, welche bevorzugt aus Schweizer Produktion stammen.
+2 Fur Endverbraucher, die auf den freien Netzzugang verzichten, und für feste Endverbraucher besteht das Basisangebot ausschliesslich aus erneuerbaren Energien,
+welche bevorzugt aus Schweizer Produktion stammen. Sie sind vorgängig zu informieren und können eine andere Zusammensetzung der Elektrizität bestellen.
 
 3. Energiesparmassnahmen
 § 7
@@ -118,25 +128,26 @@ Erweiterte Anforderungen an Neubauten
 1 Neubauten und Erweiterungen von bestehenden Bauten sind so zu bauen und auszurüsten, dass mindestens 20 Prozent des Standard-Wärmebedarfs für Heizung und
 Warmwasser mit erneuerbaren Energien gedeckt oder durch verbesserte Wärmedämmung eingespart werden.
 2 Der Regierungsrat regelt die Berechnung des Standard-Wärmebedarfs und die Ausnahmen.
-§ 9*
-Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
-1 Neubauten und neue Gebäudegruppen mit zentraler Wärmeversorgung für fünf
-oder mehr Nutzungseinheiten sind mit den nötigen Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
-2 Bestehende Bauten mit zentraler Wärmeversorgung für fünf oder mehr Nutzungseinheiten sind bei einer Gesamterneuerung des Heizungssystems oder des Warmwassersystems mit den Geräten zur Erfassung des individuellen Wärmeverbrauchs
-für Heizung beziehungsweise Warmwasser auszurüsten.
 
 3
 
 731.1
+§ 9*
 
 G Energienutzung (ENG)
 
-Bestehende Gebäudegruppen mit zentraler Wärmeversorgung sind pro Gebäude
+Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
+
+Neubauten und neue Gebäudegruppen mit zentraler Wärmeversorgung für fünf
+oder mehr Nutzungseinheiten sind mit den nötigen Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
+2 Bestehende Bauten mit zentraler Wärmeversorgung für fünf oder mehr Nutzungseinheiten sind bei einer Gesamterneuerung des Heizungssystems oder des Warmwassersystems mit den Geräten zur Erfassung des individuellen Wärmeverbrauchs
+für Heizung beziehungsweise Warmwasser auszurüsten.
+3 Bestehende Gebäudegruppen mit zentraler Wärmeversorgung sind pro Gebäude
 mit Geräten zur Erfassung des Wärmeverbrauchs für Heizung auszurüsten, wenn an
 einem oder mehreren Gebäuden mehr als 75 Prozent der Gebäudehülle saniert wird.
-4 Die Kosten für den Wärmeverbrauch sind zum überwiegenden Teil anhand des ge messenen Verbrauchs der einzelnen Nutzeinheiten abzurechnen.
+4 Die Kosten für den Wärmeverbrauch sind zum überwiegenden Teil anhand des gemessenen Verbrauchs der einzelnen Nutzeinheiten abzurechnen.
 5 Der Regierungsrat regelt die Ausnahmen von der Ausrüstungs- und Abrechnungspflicht für Bauten und Gebäudegruppen mit geringer installierter Wärmeerzeugerleistung, hohem Anteil erneuerbarer Energie oder niedrigem spezifischen Energieverbrauch.
-3
+1
 
 § 10 *
 Kühlung, Befeuchtung, Entfeuchtung
@@ -144,9 +155,8 @@ Kühlung, Befeuchtung, Entfeuchtung
 2 Der Regierungsrat regelt die Einzelheiten.
 § 11 *
 Grenzwerte für den Elektrizitätsbedarf
-1 Neubauten sowie erhebliche Umbauten und Umnutzungen, welche Geschossflächen von insgesamt mehr als 1 000 Quadratmetern für Dienstleistungen, gewerbliche oder öffentliche Nutzungen enthalten, haben für diese Flächen die vom Regierungsrat für verbindlich erklärten Grenzwerte für den spezifischen Elektrizitätsbe darf für Beleuchtung, Lüftung und Kälte einzuhalten.
-§ 11a *
-Ortsfeste elektrische Widerstandsheizungen
+1 Neubauten sowie erhebliche Umbauten und Umnutzungen, welche Geschossflächen von insgesamt mehr als 1 000 Quadratmetern für Dienstleistungen, gewerbliche oder öffentliche Nutzungen enthalten, haben für diese Flächen die vom Regierungsrat für verbindlich erklärten Grenzwerte für den spezifischen Elektrizitätsbedarf für Beleuchtung, Lüftung und Kälte einzuhalten.
+§ 11a * Ortsfeste elektrische Widerstandsheizungen
 1 Ortsfeste elektrische Widerstandsheizungen zur Gebäudebeheizung sind nicht zulässig, wenn sie:
 1.
 neu installiert werden,
@@ -154,12 +164,6 @@ neu installiert werden,
 als Ersatz für ortsfeste Widerstandsheizungen mit Wasserverteilsystem vorgesehen sind oder
 3.
 als Zusatzheizung eingesetzt werden.
-2 Sie sind zulässig, wenn sie im begrenzten Umfang als Notheizung oder in besonders energieeffizienten Gebäuden eingesetzt werden.
-§ 12
-Beheizte Freiluftbäder
-1 Der Bau neuer und die Sanierung bestehender beheizter Freiluftbäder sowie der
-Ersatz und die wesentliche Änderung der technischen Einrichtungen zu deren Beheizung sind nur zulässig, wenn sie mit erneuerbarer Energie oder mit nicht anderweitig
-nutzbarer Abwärme betrieben werden.
 
 4
 
@@ -167,10 +171,16 @@ G Energienutzung (ENG)
 
 731.1
 
-Elektrische Wärmepumpen dürfen eingesetzt werden, wenn eine Abdeckung der
-Wasserfläche gegen Wärmeverluste vorhanden ist.
+Sie sind zulässig, wenn sie im begrenzten Umfang als Notheizung oder in besonders energieeffizienten Gebäuden eingesetzt werden.
 2
 
+§ 12
+Beheizte Freiluftbäder
+1 Der Bau neuer und die Sanierung bestehender beheizter Freiluftbäder sowie der
+Ersatz und die wesentliche Änderung der technischen Einrichtungen zu deren Beheizung sind nur zulässig, wenn sie mit erneuerbarer Energie oder mit nicht anderweitig
+nutzbarer Abwärme betrieben werden.
+2 Elektrische Wärmepumpen dürfen eingesetzt werden, wenn eine Abdeckung der
+Wasserfläche gegen Wärmeverluste vorhanden ist.
 § 12a * Heizungen im Freien
 1 Ortsfeste Heizungen im Freien sind ausschliesslich mit erneuerbarer Energie oder
 nicht anders nutzbarer Abwärme zu betreiben.
@@ -184,7 +194,7 @@ die Heizung im Freien mit einer temperatur- und feuchteabhängigen Regelung
 ausgerüstet ist.
 § 13 *
 Elektrizitätserzeugungsanlagen
-1 Werden Elektrizitätserzeugungsanlagen mit fossilen oder erneuerbaren Brennstoffen betrieben, ist die dabei entstehende Wärme fachgerecht und weitgehend zu nut zen.
+1 Werden Elektrizitätserzeugungsanlagen mit fossilen oder erneuerbaren Brennstoffen betrieben, ist die dabei entstehende Wärme fachgerecht und weitgehend zu nutzen.
 2 Ausgenommen sind Anlagen, die keine Verbindung zum öffentlichen Elektrizitätsverteilnetz haben, Notstrom erzeugen oder für Probeläufe von höchstens 50 Stunden
 pro Jahr betrieben werden.
 § 14
@@ -194,15 +204,19 @@ Gigawattstunde sind verpflichtet, ihren Energieverbrauch im Rahmen des wirtschaf
 2 Sie können von der Einhaltung energietechnischer Vorschriften entbunden werden,
 wenn sie sich individuell oder in einer Gruppe im Rahmen von Zielvereinbarungen
 zur Reduktion des CO2-Ausstosses oder zur effizienten Energienutzung verpflichten.
-§ 14a * Gebäudeenergieausweis
-1 Der Regierungsrat erlässt Vorschriften über die Angabe des Energieverbrauchs von
-Gebäuden (Gebäudeenergieausweis).
 
 5
 
 731.1
+§ 14a *
 
 G Energienutzung (ENG)
+
+Gebäudeenergieausweis
+
+Der Regierungsrat erlässt Vorschriften über die Angabe des Energieverbrauchs von
+Gebäuden (Gebäudeenergieausweis).
+1
 
 § 14b * Auskunftspflicht
 1 Die Politischen Gemeinden sowie die Energieversorgungsunternehmen, Energieproduzenten und grossen Energieverbraucher sind verpflichtet, den für den Vollzug
@@ -223,14 +237,7 @@ Versorgung mit Fernwärme
 kann der Anschluss an das Versorgungsnetz vorgeschrieben werden.
 2 Das Verfahren richtet sich nach den Bestimmungen des Planungs- und Baugesetzes1) über die Richt- oder Nutzungsplanung. *
 3 Für bestehende Bauten oder Anlagen kann der Anschluss nur vorgeschrieben werden, wenn wesentliche Erneuerungen oder Umbauten an bestehenden Heizungsanlagen vorgenommen werden.
-§ 16
-Ausnahmebewilligungen
-1 Bei ausserordentlichen Verhältnissen, insbesondere wenn eine unzumutbare Härte,
-eine unverhältnismässige Erschwernis oder ein sinnwidriges Ergebnis entstünde,
-kann die zuständige Behörde Ausnahmen von den Vorschriften dieses Gesetzes oder
-den Ausführungsbestimmungen zulassen.
-2 Ausnahmebewilligungen können mit kompensatorischen Massnahmen verbunden
-werden.
+
 1)
 
 6
@@ -239,21 +246,31 @@ werden.
 
 G Energienutzung (ENG)
 
+§ 16
+
 731.1
+
+Ausnahmebewilligungen
+
+Bei ausserordentlichen Verhältnissen, insbesondere wenn eine unzumutbare Härte,
+eine unverhältnismässige Erschwernis oder ein sinnwidriges Ergebnis entstünde,
+kann die zuständige Behörde Ausnahmen von den Vorschriften dieses Gesetzes oder
+den Ausführungsbestimmungen zulassen.
+2 Ausnahmebewilligungen können mit kompensatorischen Massnahmen verbunden
+werden.
+1
 
 § 17
 Übertragung von Vollzugsaufgaben an Private
 1 Kanton oder Politische Gemeinden können Private oder private Organisationen
-zum Vollzug beiziehen und diesen namentlich Prüf-, Kontroll- und Überwachungs aufgaben übertragen.
+zum Vollzug beiziehen und diesen namentlich Prüf-, Kontroll- und Überwachungsaufgaben übertragen.
 § 18 *
 Ergänzendes Recht
 1 Für Vollzug und Verfahren gelten die §§ 114 bis 118 des Planungs- und Baugesetzes, soweit dieses Gesetz und seine Ausführungsbestimmungen keine besonderen
 Regelungen enthalten.
 § 19
 Strafbestimmung
-1 Wer vorsätzlich den Bestimmungen von Abschnitt 3. oder den in Ausführung dieser
-Bestimmungen erlassenen Vorschriften oder einem entsprechenden, unter Hinweis
-auf die Strafandrohung dieser Bestimmung an ihn gerichteten Entscheid zuwider handelt, wird mit Haft oder Busse bis 40 000 Franken bestraft.
+1 Wer vorsätzlich den Bestimmungen von Abschnitt 3. oder den in Ausführung dieser Bestimmungen erlassenen Vorschriften oder einem entsprechenden, unter Hinweis auf die Strafandrohung dieser Bestimmung an ihn gerichteten Entscheid zuwiderhandelt, wird mit Haft oder Busse bis 40 000 Franken bestraft.
 2 Wird die Tat fahrlässig begangen, ist die Strafe Busse bis zu 10 000 Franken.
 
 5. Übergangs- und Schlussbestimmungen
@@ -265,18 +282,29 @@ Aufhebung bisherigen Rechtes
 1 § 13a des Energiegesetzes vom 22. Dezember 1986 wird vom Regierungsrat erst
 dann ausser Kraft gesetzt, wenn eine entsprechende bundesrechtliche Lösung zur
 Anwendung kommt1).
-§ 22
-Inkrafttreten
-1 Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt
-in Kraft2).
 
 1)
-2)
 
 Ausser Kraft gesetzt mit RRB vom 11. November 2008.
-In Kraft gesetzt auf den 1. April 2005.
 
 7
+
+731.1
+§ 22
+
+G Energienutzung (ENG)
+
+Inkrafttreten
+
+Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt
+in Kraft1).
+1
+
+1)
+
+8
+
+In Kraft gesetzt auf den 1. April 2005.
 
 731.1
 
@@ -293,6 +321,7 @@ Erlass
 § 6a
 § 6a Abs. 2
 § 6a Abs. 3
+§ 6b
 §9
 § 10
 § 11
@@ -305,8 +334,6 @@ Erlass
 § 15 Abs. 2
 § 18
 
-8
-
 Beschluss
 10.03.2004
 27.10.2010
@@ -317,6 +344,7 @@ Beschluss
 10.09.2008
 08.12.2010
 08.12.2010
+04.05.2016
 27.10.2010
 27.10.2010
 27.10.2010
@@ -339,6 +367,7 @@ Inkrafttreten
 01.01.2009
 01.01.2012
 01.01.2012
+01.01.2018
 06.02.2011
 06.02.2011
 06.02.2011
@@ -361,6 +390,7 @@ eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -383,6 +413,7 @@ ABl. 11/2004
 38/2008
 3/2011
 3/2011
+19/2016
 44/2010
 44/2010
 44/2010
@@ -394,3 +425,5 @@ ABl. 11/2004
 44/2010
 19/2016
 1/2012
+
+9
