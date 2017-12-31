@@ -4,370 +4,778 @@ sr: "412.101.221.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/41"
 title: "Ordinanza della SEFRI del 15 dicembre 2010 sulla formazione professionale di base Rifinitrice di prodotti d'orologeria/Rifinitore di prodotti d'orologeria con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/41/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2011-41-20130101-it-xml.xml"
-format: "akn"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/41/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-41-20180101-it-pdf-a.pdf"
+format: "pdf"
 ---
+
+Ordinanza della SEFRI
+sulla formazione professionale di base
+Rifinitrice di prodotti d’orologeria/
+Rifinitore di prodotti d’orologeria
+con attestato federale di capacità (AFC)
 
 412.101.221.56
 
-Ordinanza della SEFRI**<sup>[^1]</sup>**<br>sulla formazione professionale di base <br>Rifinitrice di prodotti d’orologeria/<br>Rifinitore di prodotti d’orologeria <br>con attestato federale di capacità (AFC)
+del 15 dicembre 2010 (Stato 1° gennaio 2018)
 
-del 15 dicembre 2010 (Stato 1° gennaio 2013)
+49706
 
-| 49706 | Rifinitrice di prodotti d’orologeria e di gioielleria AFC/ Rifinitore di prodotti d’orologeria e di gioielleria AFC Oberflächenveredlerin Uhren EFZ/ Oberflächenveredler Uhren EFZ Termineuse en habillage horloger CFC/ Termineur en habillage horloger CFC |
-|---|---|
+Rifinitrice di prodotti d’orologeria e di gioielleria AFC/
+Rifinitore di prodotti d’orologeria e di gioielleria AFC
+Oberflächenveredlerin Uhren EFZ/
+Oberflächenveredler Uhren EFZ
+Termineuse en habillage horloger CFC/
+Termineur en habillage horloger CFC
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
+visto l’articolo 19 della legge del 13 dicembre 20021 sulla formazione professionale;
+visto l’articolo 12 dell’ordinanza del 19 novembre 20032 sulla formazione
+professionale (OFPr);
+visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 20073 sulla protezione
+dei giovani lavoratori (OLL 5),
+ordina:4
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^2] sulla formazione <br>professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione <br>professionale (OFPr),
+Sezione 1: Oggetto e durata
+Art. 1
 
-ordina:
-
-# Sezione 1: Oggetto e durata
-
-###### Art. 1 Profilo professionale
+Profilo professionale
 
 I rifinitori di prodotti d’orologeria di livello AFC svolgono, in particolare, le seguenti attività e si contraddistinguono per i seguenti comportamenti:
+a.
 
-- a. lavorano nei laboratori di lucidatura di pezzi di prodotti d’orologeria e di gioielleria nell’ambito della preparazione e della rifinitura delle superfici nonché dell’elaborazione degli strumenti. Utilizzano macchinari convenzionali e macchinari a comando numerico;
-- b. effettuano le operazioni relative alla loro professione in modo affidabile, rispettando le direttive dei responsabili di laboratorio e le procedure delle aziende. Elaborano serie operative;
-- c. eseguono i loro compiti in maniera autonoma e sono abituati a lavorare in gruppo o in isole di produzione. Controllano sistematicamente il risultato del loro lavoro sotto il profilo estetico e dimensionale;
-- d. hanno il compito di pianificare, realizzare e valutare i processi e in tal modo possono essere innovativi e perseguire uno sviluppo continuo sul piano personale e professionale;
-- e. nell’esecuzione dei loro compiti applicano in maniera ottimale le norme in materia di salute, sicurezza sul posto di lavoro ed ecologia.
+lavorano nei laboratori di lucidatura di pezzi di prodotti d’orologeria e di
+gioielleria nell’ambito della preparazione e della rifinitura delle superfici
+nonché dell’elaborazione degli strumenti. Utilizzano macchinari convenzionali e macchinari a comando numerico;
 
-###### Art. 2 Durata e inizio
+RU 2011 287
+1
+RS 412.10
+2
+RS 412.101
+3
+RS 822.115
+4
+Nuovo testo giusta il n. I 110 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
-<sup>1</sup> La formazione professionale di base dura tre anni.
+1
 
-<sup>2</sup> Ai titolari di un certificato federale di formazione pratica di politrice/politore nel campo professionale viene riconosciuto il primo anno della formazione professionale di base.
+412.101.221.56
 
-<sup>3</sup> L’inizio della formazione professionale di base segue il calendario scolastico della relativa scuola professionale.
+Istruzione professionale
 
-###### Art. 3 Formazione modulare
+b.
 
-<sup>1</sup> La formazione professionale di base di rifinitore di prodotti d’orologeria può anche essere offerta sotto forma di moduli per adulti che esercitano un’attività lavorativa.
+effettuano le operazioni relative alla loro professione in modo affidabile,
+rispettando le direttive dei responsabili di laboratorio e le procedure delle
+aziende. Elaborano serie operative;
 
-<sup>2</sup> È ammesso alla formazione modulare chiunque abbia compiuto 20 anni prima dell’inizio della formazione.
+c.
 
-# Sezione 2: Obiettivi ed esigenze
+eseguono i loro compiti in maniera autonoma e sono abituati a lavorare in
+gruppo o in isole di produzione. Controllano sistematicamente il risultato del
+loro lavoro sotto il profilo estetico e dimensionale;
 
-###### Art. 4 Contenuti formativi
+d.
 
-<sup>1</sup> Gli obiettivi e le esigenze della formazione professionale di base sono espressi sotto forma di competenze operative all’articolo 5.
+hanno il compito di pianificare, realizzare e valutare i processi e in tal modo
+possono essere innovativi e perseguire uno sviluppo continuo sul piano personale e professionale;
 
-<sup>2</sup> Le competenze operative comprendono le competenze professionali, metodologiche, sociali e personali.
+e.
 
-<sup>3</sup> Allo sviluppo delle competenze operative partecipano in stretta collaborazione tutti i luoghi di formazione coordinando i propri apporti.
+nell’esecuzione dei loro compiti applicano in maniera ottimale le norme in
+materia di salute, sicurezza sul posto di lavoro ed ecologia.
 
-###### Art. 5 Competenze operative
+Art. 2
 
-La formazione comprende le seguenti competenze operative relative a ciascun campo di competenza:
+Durata e inizio
 
-- a.
-  organizzazione, preparazione del lavoro, ambiente, salute e sicurezza sul posto di lavoro:
-  - 1. organizzare la postazione di lavoro;
-  - 2. preparare il lavoro;
-  - 3. applicare le direttive concernenti la salute, la sicurezza sul lavoro e l’ambiente;
-- b.
-  preparazione delle superfici e lavorazioni manuali:
-  - 1. effettuare operazioni di preparazione delle superfici con l’ausilio di macchinari convenzionali;
-  - 2. lavorare le superfici mediante operazioni manuali;
-  - 3. effettuare operazioni di preparazione delle superfici con l’ausilio di macchinari a comando numerico;
-- c.
-  rifinitura e decorazione delle superfici:
-  - 1. effettuare operazioni di rifinitura delle superfici con l’ausilio di macchinari;
-  - 2. effettuare operazioni di diamantatura con l’ausilio di macchinari;
-- d.
-  realizzazione di utensili e di pose:
-  - 1. realizzare pose semplici;
-  - 2. concepire pose più complesse.
+1 La formazione professionale di base dura tre anni.
+2 Ai titolari di un certificato federale di formazione pratica di politrice/politore nel
 
-###### Art. 6 Moduli
+campo professionale viene riconosciuto il primo anno della formazione professionale di base.
+3 L’inizio della formazione professionale di base segue il calendario scolastico della
 
-Nell’ambito della formazione modulare le competenze operative sono ripartite per moduli secondo lo schema seguente:
+relativa scuola professionale.
+Art. 3
 
-- a. preparazione e rifinitura di superfici piane (110 lezioni);
-- b. preparazione e rifinitura di superfici convesse (130 lezioni);
-- c. conoscenze professionali di base (120 lezioni);
-- d. preparazione delle superfici 1 (220 lezioni);
-- e. rifinitura delle superfici 1 (190 lezioni);
-- f. micromeccanica manuale (60 lezioni);
-- g. conoscenze professionali 1 (290 lezioni);
-- h. cultura generale 1 (60 lezioni);
-- i. preparazione delle superfici 2 (210 lezioni);
-- j. rifinitura delle superfici 2 (140 lezioni);
-- k. micromeccanica e politura CNC (190 lezioni);
-- l. conoscenze professionali 2 (190 lezioni);
-- m. cultura generale 2 (80 lezioni).
+Formazione modulare
 
-# Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+1 La formazione professionale di base di rifinitore di prodotti d’orologeria può anche
 
-###### Art. 7
+essere offerta sotto forma di moduli per adulti che esercitano un’attività lavorativa.
+2 È ammesso alla formazione modulare chiunque abbia compiuto 20 anni prima
 
-<sup>1</sup> All’inizio e durante la formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+dell’inizio della formazione.
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+Sezione 2: Obiettivi ed esigenze
+Art. 4
 
-# Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
+Contenuti formativi
 
-###### Art. 8 Parti svolte dai luoghi di formazione
+1 Gli obiettivi e le esigenze della formazione professionale di base sono espressi
 
-<sup>1</sup> La formazione professionale pratica si svolge in media su quattro giorni alla settimana per tutta la durata della formazione professionale di base.
+sotto forma di competenze operative all’articolo 5.
+2 Le competenze operative comprendono le competenze professionali, metodologi-
 
-<sup>2</sup> L’insegnamento scolastico obbligatorio comprende 1080 lezioni. Di queste, 120 sono dedicate all’insegnamento dello sport.
+che, sociali e personali.
+3 Allo sviluppo delle competenze operative partecipano in stretta collaborazione tutti
 
-<sup>3</sup> I corsi interaziendali hanno una durata minima di 26 e massima di 34 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
+i luoghi di formazione coordinando i propri apporti.
 
-###### Art. 9 Lingua d’insegnamento
+2
 
-<sup>1</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
+Formazione professionale di base Rifinitrice/Rifinitore
+di prodotti d’orologeria con AFC. O della SEFRI
 
-<sup>2</sup> È raccomandato l’insegnamento bilingue nella lingua nazionale locale e in un’altra lingua nazionale o in inglese.
+Art. 5
 
-<sup>3</sup> I Cantoni possono autorizzare altre lingue d’insegnamento.
+412.101.221.56
 
-# Sezione 5: Piano di formazione e cultura generale
+Competenze operative
 
-###### Art. 10 Piano di formazione
+La formazione comprende le seguenti competenze operative relative a ciascun
+campo di competenza:
+a.
 
-<sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione redatto dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
+organizzazione, preparazione del lavoro, ambiente, salute e sicurezza sul posto di lavoro:
+1. organizzare la postazione di lavoro;
+2. preparare il lavoro;
+3. applicare le direttive concernenti la salute, la sicurezza sul lavoro e
+l’ambiente;
 
-<sup>2</sup>
+b.
 
-Il piano di formazione specifica le competenze operative di cui all’articolo 5 come segue:
+preparazione delle superfici e lavorazioni manuali:
+1. effettuare operazioni di preparazione delle superfici con l’ausilio di
+macchinari convenzionali;
+2. lavorare le superfici mediante operazioni manuali;
+3. effettuare operazioni di preparazione delle superfici con l’ausilio di
+macchinari a comando numerico;
 
-- a. spiega la loro rilevanza per la formazione professionale di base;
-- b. definisce il tipo di comportamento atteso in determinate situazioni operative sul posto di lavoro;
-- c. precisa le competenze operative mediante obiettivi di valutazione concreti;
-- d. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
+c.
 
-<sup>3</sup>
+rifinitura e decorazione delle superfici:
+1. effettuare operazioni di rifinitura delle superfici con l’ausilio di macchinari;
+2. effettuare operazioni di diamantatura con l’ausilio di macchinari;
 
-Il piano di formazione stabilisce inoltre:
+d.
 
-- a. la struttura curricolare della formazione professionale di base;
-- b. l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata della formazione di base;
-- c. le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+realizzazione di utensili e di pose:
+1. realizzare pose semplici;
+2. concepire pose più complesse.
 
-<sup>4</sup> Al piano di formazione è allegato l’elenco della documentazione concernente l’attuazione della formazione professionale di base con indicazione di titolo, data e centro di distribuzione.
+Art. 6
 
-###### Art. 11 Cultura generale
+Moduli
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Nell’ambito della formazione modulare le competenze operative sono ripartite per
+moduli secondo lo schema seguente:
+a.
 
-# Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
+preparazione e rifinitura di superfici piane (110 lezioni);
 
-###### Art. 12 Requisiti professionali minimi richiesti ai formatori
+b.
 
-I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+preparazione e rifinitura di superfici convesse (130 lezioni);
 
-- a. attestato federale di capacità di rifinitore di prodotti d’orologeria con almeno due anni di esperienza professionale nel campo d’insegnamento;
-- b. attestato federale di capacità di rifinitore di prodotti d’orologeria qualificato con almeno due anni di esperienza professionale nel campo d’insegnamento;
-- c. attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo d’attività del rifinitore di prodotti d’orologeria AFC e almeno quattro anni di esperienza professionale nel campo d’insegnamento;
-- d. titolo della formazione professionale superiore in ambito pertinente.
+c.
 
-###### Art. 13 Numero massimo di persone in formazione
+conoscenze professionali di base (120 lezioni);
 
-<sup>1</sup>
+d.
 
-Una persona in formazione può svolgere il tirocinio in un’azienda se:
+preparazione delle superfici 1 (220 lezioni);
 
-- a vi è occupato al 100 per cento un formatore qualificato; oppure
-- b vi sono occupati due formatori qualificati, ciascuno almeno al 60 per cento.
+e.
 
-<sup>2</sup> Quando una persona arriva all’ultimo anno della formazione professionale di base, un’altra persona in formazione può iniziare il tirocinio.
+rifinitura delle superfici 1 (190 lezioni);
 
-<sup>3</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
+f.
 
-<sup>4</sup> È considerato specialista il titolare di un attestato federale di capacità nel campo della persona in formazione o chi dispone di una qualifica equivalente.
+micromeccanica manuale (60 lezioni);
 
-<sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
+g.
 
-# Sezione 7: Documentazione dell’apprendimento e delle prestazioni
+conoscenze professionali 1 (290 lezioni);
 
-###### Art. 14 Formazione in azienda
+h.
 
-<sup>1</sup> La persona in formazione tiene una documentazione dell’apprendimento in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
+cultura generale 1 (60 lezioni);
 
-<sup>2</sup> Il formatore controlla e firma tale documentazione una volta al semestre. La discute con la persona in formazione almeno una volta al semestre.
+i.
 
-<sup>3</sup> Alla fine di ogni semestre il formatore rileva in un rapporto scritto il livello raggiunto dalla persona in formazione.
+preparazione delle superfici 2 (210 lezioni);
 
-###### Art. 15 Formazione scolastica e formazione di base organizzata dalla scuola
+3
 
-Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
+412.101.221.56
 
-###### Art. 16 Formazione nei corsi interaziendali
+Istruzione professionale
 
-<sup>1</sup> Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in formazione mediante controlli delle competenze secondo le disposizioni del piano di formazione.
+j.
 
-<sup>2</sup> Gli esiti dei controlli delle competenze vengono espressi in note e confluiscono nel calcolo della nota dei luoghi di formazione di cui all’articolo 20 capoverso 3.
+rifinitura delle superfici 2 (140 lezioni);
 
-# Sezione 8: Procedure di qualificazione
+k.
 
-###### Art. 17 Ammissione
+micromeccanica e politura CNC (190 lezioni);
+
+l.
+
+conoscenze professionali 2 (190 lezioni);
+
+m. cultura generale 2 (80 lezioni).
+
+Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+Art. 75
+1 All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone
+
+in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro
+e alla protezione della salute e dell’ambiente, in particolare quelle relative alla
+comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
+2 Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e
+
+considerate nelle procedure di qualificazione.
+3 Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo
+
+sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed
+economici.
+4 In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4
+
+capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità
+con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+5 L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette
+
+persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato
+pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di
+formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul
+lavoro e la protezione della salute.
+
+Sezione 4:
+Parti svolte dai luoghi di formazione e lingua d’insegnamento
+Art. 8
+
+Parti svolte dai luoghi di formazione
+
+1 La formazione professionale pratica si svolge in media su quattro giorni alla setti-
+
+mana per tutta la durata della formazione professionale di base.
+2 L’insegnamento scolastico obbligatorio comprende 1080 lezioni. Di queste, 120
+
+sono dedicate all’insegnamento dello sport.
+
+5
+
+4
+
+Nuovo testo giusta il n. II 110 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+
+Formazione professionale di base Rifinitrice/Rifinitore
+di prodotti d’orologeria con AFC. O della SEFRI
+
+412.101.221.56
+
+3 I corsi interaziendali hanno una durata minima di 26 e massima di 34 giornate di
+
+otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
+Art. 9
+
+Lingua d’insegnamento
+
+1 La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova
+
+la scuola professionale.
+2 È raccomandato l’insegnamento bilingue nella lingua nazionale locale e in un’altra
+
+lingua nazionale o in inglese.
+3 I Cantoni possono autorizzare altre lingue d’insegnamento.
+
+Sezione 5: Piano di formazione e cultura generale
+Art. 10
+
+Piano di formazione
+
+1 Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano
+
+di formazione redatto dalla competente organizzazione del mondo del lavoro e
+approvato dalla SEFRI.
+2 Il piano di formazione specifica le competenze operative di cui all’articolo 5 come
+
+segue:
+a.
+
+spiega la loro rilevanza per la formazione professionale di base;
+
+b.
+
+definisce il tipo di comportamento atteso in determinate situazioni operative
+sul posto di lavoro;
+
+c.
+
+precisa le competenze operative mediante obiettivi di valutazione concreti;
+
+d.
+
+rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
+
+3 Il piano di formazione stabilisce inoltre:
+
+a.
+
+la struttura curricolare della formazione professionale di base;
+
+b.
+
+l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata
+della formazione di base;
+
+c.
+
+le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla
+protezione della salute e dell’ambiente.
+
+4 Al
+
+piano di formazione è allegato l’elenco della documentazione concernente
+l’attuazione della formazione professionale di base con indicazione di titolo, data e
+centro di distribuzione.
+
+5
+
+412.101.221.56
+Art. 11
+
+Istruzione professionale
+
+Cultura generale
+
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del
+27 aprile 20066 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+
+Sezione 6:
+Requisiti per gli operatori della formazione di base organizzata
+dall’azienda
+Art. 12
+
+Requisiti professionali minimi richiesti ai formatori
+
+I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b
+OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+a.
+
+attestato federale di capacità di rifinitore di prodotti d’orologeria con almeno
+due anni di esperienza professionale nel campo d’insegnamento;
+
+b.
+
+attestato federale di capacità di rifinitore di prodotti d’orologeria qualificato
+con almeno due anni di esperienza professionale nel campo d’insegnamento;
+
+c.
+
+attestato federale di capacità di una professione affine con le necessarie
+conoscenze professionali nel campo d’attività del rifinitore di prodotti
+d’orologeria AFC e almeno quattro anni di esperienza professionale nel
+campo d’insegnamento;
+
+d.
+
+titolo della formazione professionale superiore in ambito pertinente.
+
+Art. 13
+
+Numero massimo di persone in formazione
+
+1 Una persona in formazione può svolgere il tirocinio in un’azienda se:
+
+a
+
+vi è occupato al 100 per cento un formatore qualificato; oppure
+
+b
+
+vi sono occupati due formatori qualificati, ciascuno almeno al 60 per cento.
+
+2 Quando una persona arriva all’ultimo anno della formazione professionale di base,
+
+un’altra persona in formazione può iniziare il tirocinio.
+3 Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più
+
+occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in
+formazione in più.
+4 È considerato specialista il titolare di un attestato federale di capacità nel campo
+
+della persona in formazione o chi dispone di una qualifica equivalente.
+5 In casi particolari l’autorità cantonale può autorizzare il superamento del numero
+
+massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
+
+6
+
+6
+
+RS 412.101.241
+
+Formazione professionale di base Rifinitrice/Rifinitore
+di prodotti d’orologeria con AFC. O della SEFRI
+
+412.101.221.56
+
+Sezione 7: Documentazione dell’apprendimento e delle prestazioni
+Art. 14
+
+Formazione in azienda
+
+1 La persona in formazione tiene una documentazione dell’apprendimento in cui
+
+annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze
+fatte in azienda.
+2 Il formatore controlla e firma tale documentazione una volta al semestre. La dis-
+
+cute con la persona in formazione almeno una volta al semestre.
+3 Alla fine di ogni semestre il formatore rileva in un rapporto scritto il livello rag-
+
+giunto dalla persona in formazione.
+Art. 15
+
+Formazione scolastica e formazione di base organizzata dalla scuola
+
+Gli operatori della formazione scolastica e della formazione di base organizzata
+dalla scuola documentano le prestazioni delle persone in formazione nelle materie
+insegnate e consegnano loro una pagella alla fine di ogni semestre.
+Art. 16
+
+Formazione nei corsi interaziendali
+
+1 Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in
+
+formazione mediante controlli delle competenze secondo le disposizioni del piano di
+formazione.
+2 Gli esiti dei controlli delle competenze vengono espressi in note e confluiscono nel
+
+calcolo della nota dei luoghi di formazione di cui all’articolo 20 capoverso 3.
+
+Sezione 8: Procedure di qualificazione
+Art. 17
+
+Ammissione
 
 È ammesso alle procedure di qualificazione chi ha assolto la formazione professionale di base:
+a
 
-- a secondo le disposizioni della presente ordinanza;
-- b in un istituto di formazione autorizzato dal Cantone; o
-- c. al di fuori di un ciclo di formazione regolamentato, se
-  - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr;
-  - 2. di tale esperienza professionale ha svolto almeno tre anni nel campo del rifinitore di prodotti d’orologeria AFC;
-  - 3. rende verosimile il possesso dei requisiti per l’esame finale (art. 19).
+secondo le disposizioni della presente ordinanza;
 
-###### Art. 18 Oggetto
+b
 
-Nelle procedure di qualificazione si deve dimostrare di aver acquisito le competenze operative di cui all’articolo 5.
+in un istituto di formazione autorizzato dal Cantone; o
 
-###### Art. 19 Durata e svolgimento della procedura di qualificazione <br>con esame finale
+c.
 
-<sup>1</sup>
+al di fuori di un ciclo di formazione regolamentato, se
+1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr;
+2. di tale esperienza professionale ha svolto almeno tre anni nel campo del
+rifinitore di prodotti d’orologeria AFC;
+3. rende verosimile il possesso dei requisiti per l’esame finale (art. 19).
 
-Nella procedura di qualificazione con esame finale vengono esaminati i campi di qualificazione sotto elencati nel modo seguente:
+7
 
-- a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di 16 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di eseguire le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
-- b. «conoscenze professionali», della durata di tre ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di mezz’ora;
-- c «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+412.101.221.56
+Art. 18
 
-<sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
+Istruzione professionale
 
-<sup>3</sup> Se la formazione professionale di base è organizzata secondo il sistema modulare per adulti, ogni modulo costituisce un campo di qualificazione ed è soggetto a un esame di fine modulo. La durata e le modalità degli esami sono disciplinate nel piano di formazione.
+Oggetto
 
-###### Art. 20 Superamento dell’esame finale, calcolo e ponderazione delle note
+Nelle procedure di qualificazione si deve dimostrare di aver acquisito le competenze
+operative di cui all’articolo 5.
+Art. 19
 
-<sup>1</sup>
+Durata e svolgimento della procedura di qualificazione
+con esame finale
 
-La procedura di qualificazione con esame finale è superata se:
+1 Nella procedura di qualificazione con esame finale vengono esaminati i campi di
 
-- a. per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una nota superiore; e
-- b. la nota complessiva raggiunge o supera il 4.
+qualificazione sotto elencati nel modo seguente:
+a.
 
-<sup>2</sup>
+«lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di
+16 ore. L’esame ha luogo verso la fine della formazione professionale di
+base. La persona in formazione deve dimostrare di essere in grado di eseguire le attività richieste in modo professionalmente corretto e adeguato alle
+necessità e alla situazione. È ammessa come ausilio la consultazione della
+documentazione dell’apprendimento e dei corsi interaziendali;
 
-La nota complessiva è data dalla media, arrotondata a un decimale, delle note ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata dei luoghi di formazione. Vale la seguente ponderazione:
+b.
 
-- a. lavoro pratico: 40 per cento;
-- b. conoscenze professionali: 20 per cento;
-- c. cultura generale: 20 per cento;
-- d. nota dei luoghi di formazione: 20 per cento.
+«conoscenze professionali», della durata di tre ore. L’esame ha luogo verso
+la fine della formazione professionale di base. L’esame è scritto oppure sia
+scritto sia orale. Se si svolge un esame orale, la durata massima è di
+mezz’ora;
 
-<sup>3</sup>
+c
 
-Per nota dei luoghi di formazione si intende la media, arrotondata a un decimale, delle note relative a:
+«cultura generale». Per questo campo di qualificazione fa stato l’ordinanza
+della SEFRI del 27 aprile 20067 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
-- a. insegnamento professionale;
-- b. corsi interaziendali.
+2 Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti
 
-<sup>4</sup> Per nota relativa all’insegnamento professionale si intende la media, arrotondata al punto o al mezzo punto, di tutte le note semestrali relative all’insegnamento professionale.
+d’esame.
+3 Se la formazione professionale di base è organizzata secondo il sistema modulare
 
-<sup>5</sup> Per nota relativa ai corsi interaziendali si intende la media arrotondata al punto o al mezzo punto delle note conseguite nei controlli delle competenze.
+per adulti, ogni modulo costituisce un campo di qualificazione ed è soggetto a un
+esame di fine modulo. La durata e le modalità degli esami sono disciplinate nel
+piano di formazione.
+Art. 20
 
-<sup>6</sup> Nell’ambito della formazione modulare per adulti, una nota indica il risultato di fine modulo.
+Superamento dell’esame finale, calcolo e ponderazione delle note
 
-<sup>7</sup>
+1 La procedura di qualificazione con esame finale è superata se:
 
-Se la formazione di base è organizzata secondo il sistema modulare per adulti, la procedura di qualificazione è considerata superata se:
+a.
 
-- a. la nota di ogni modulo raggiunge o supera il 4, fatti salvi i moduli «conoscenze professionali di base», «conoscenze professionali 1 e 2» e «cultura generale 1 e 2», e
-- b. la nota complessiva raggiunge o supera il 4.
+per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una
+nota superiore; e
 
-###### Art. 21 Ripetizioni
+b.
 
-<sup>1</sup> La ripetizione della procedura di qualificazione è disciplinata dall’articolo 33 OFPr. Qualora debba essere ripetuto un campo di qualificazione o un modulo, esso va ripetuto interamente.
+la nota complessiva raggiunge o supera il 4.
 
-<sup>2</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente la scuola professionale, resta valida la nota conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento professionale, per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
+2 La nota complessiva è data dalla media, arrotondata a un decimale, delle note
 
-<sup>3</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interaziendali, resta valida la nota conseguita in precedenza. Se si ripetono i corsi interaziendali, per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
+ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata dei luoghi di formazione. Vale la seguente ponderazione:
 
-###### Art. 22 Caso particolare
+7
 
-<sup>1</sup> Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza, viene meno la nota dei luoghi di formazione.
+8
 
-<sup>2</sup>
+a.
 
-Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente ponderazione:
+lavoro pratico: 40 per cento;
 
-- a. lavoro pratico: 50 per cento;
-- b. conoscenze professionali: 30 per cento;
-- c. cultura generale: 20 per cento.
+b.
 
-# Sezione 9: Attestazioni e titolo
+conoscenze professionali: 20 per cento;
 
-###### Art. 23
+c.
 
-<sup>1</sup> Chi ha superato la procedura di qualificazione consegue l’attestato federale di capacità (AFC).
+cultura generale: 20 per cento;
+RS 412.101.241
 
-<sup>2</sup> L’attestato federale di capacità conferisce al titolare il diritto di avvalersi del titolo legalmente protetto di «rifinitrice di prodotti d’orologeria AFC»/«rifinitore di prodotti d’orologeria AFC».
+Formazione professionale di base Rifinitrice/Rifinitore
+di prodotti d’orologeria con AFC. O della SEFRI
 
-<sup>3</sup>
+d.
 
-Se l’attestato federale di capacità è stato conseguito mediante procedura di qualificazione con esame finale, nel certificato delle note sono riportate:
+412.101.221.56
 
-- a. la nota complessiva;
-- b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 22 capoverso 1, la nota dei luoghi di formazione.
+nota dei luoghi di formazione: 20 per cento.
 
-<sup>4</sup>
+3 Per nota dei luoghi di formazione si intende la media, arrotondata a un decimale,
 
-Se l’attestato federale di capacità è stato conseguito al termine della formazione modulare per adulti, nel certificato delle note sono riportate:
+delle note relative a:
+a.
 
-- a. la nota complessiva;
-- b. la nota di ogni modulo.
+insegnamento professionale;
 
-# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità
+b.
 
-###### Art. 24
+corsi interaziendali.
 
-<sup>1</sup>
+4 Per nota relativa all’insegnamento professionale si intende la media, arrotondata al
 
-La Commissione svizzera per lo sviluppo professionale e la qualità ha la seguente composizione:
+punto o al mezzo punto, di tutte le note semestrali relative all’insegnamento professionale.
+5 Per nota relativa ai corsi interaziendali si intende la media arrotondata al punto o al
 
-- a. da 5 a 7 rappresentanti dell’associazione *Convention patronale de l’industrie horlogère suisse* (CP);
-- b. da uno a due rappresentanti dei docenti di materie professionali;
-- c. da uno a due rappresentati dei sindacati;
-- d. almeno un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
+mezzo punto delle note conseguite nei controlli delle competenze.
+6 Nell’ambito della formazione modulare per adulti, una nota indica il risultato di
 
-<sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
+fine modulo.
+7 Se la formazione di base è organizzata secondo il sistema modulare per adulti, la
 
-<sup>3</sup> La Commissione si autocostituisce.
+procedura di qualificazione è considerata superata se:
+a.
 
-<sup>4</sup>
+la nota di ogni modulo raggiunge o supera il 4, fatti salvi i moduli «conoscenze professionali di base», «conoscenze professionali 1 e 2» e «cultura
+generale 1 e 2», e
 
-La Commissione ha i seguenti compiti:
+b.
 
-- a. adegua costantemente, ma almeno ogni cinque anni, il piano di formazione di cui all’articolo 10 agli sviluppi economici, tecnologici, ecologici e didattici. A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Gli adeguamenti devono essere approvati dai rappresentanti della Confederazione e dei Cantoni e convalidati dalla SEFRI;
-- b. richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi osservati interessino disposizioni della stessa, segnatamente le competenze di cui all’articolo 5.
+la nota complessiva raggiunge o supera il 4.
 
-# Sezione 11: Disposizioni finali
+Art. 21
 
-###### Art. 25 Diritto previgente: abrogazione
+Ripetizioni
 
-<sup>1</sup>
+1 La
 
-Sono abrogati:
+ripetizione della procedura di qualificazione è disciplinata dall’articolo 33
+OFPr. Qualora debba essere ripetuto un campo di qualificazione o un modulo, esso
+va ripetuto interamente.
 
-- a. il regolamento del 12 dicembre 2000[^6] concernente il tirocinio e l’esame finale di tirocinio – Rifinitore/Rifinitrice di prodotti d’orologeria;
-- b. il programma del 12 dicembre 2000[^7] d’insegnamento professionale – Rifinitore/Rifinitrice di prodotti d’orologeria.
+2 Qualora si ripeta l’esame finale senza frequentare nuovamente la scuola professio-
 
-<sup>2</sup> È revocata l’approvazione del regolamento del 18 dicembre 2000 concernente i corsi d’introduzione per rifinitori di prodotti d’orologeria.
+nale, resta valida la nota conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento professionale, per il calcolo della nota dei luoghi di formazione
+fanno stato solo le nuove note.
+3 Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interazienda-
 
-###### Art. 26 Disposizioni transitorie
+li, resta valida la nota conseguita in precedenza. Se si ripetono i corsi interaziendali,
+per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
+Art. 22
 
-<sup>1</sup> Le persone che hanno iniziato la formazione di rifinitori di prodotti d’orologeria prima del 1° gennaio 2011 la portano a termine in base al diritto anteriore.
+Caso particolare
 
-<sup>2</sup> Chi ripete l’esame finale di tirocinio per rifinitori di prodotti d’orologeria entro il 31 dicembre 2015, viene valutato, su richiesta, in base al diritto anteriore.
+1 Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione
 
-###### Art. 27 Entrata in vigore
+regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza,
+viene meno la nota dei luoghi di formazione.
+2 Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente
+ponderazione:
 
-<sup>1</sup> La presente ordinanza entra in vigore il 1° febbraio 2011.
+a.
 
-<sup>2</sup> Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo (art. 17–23) entrano in vigore il 1° gennaio 2014.
+lavoro pratico: 50 per cento;
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: RS 412.101.241
-[^5]: RS 412.101.241
-[^6]: FF 2001 628
-[^7]: FF 2001 628
+b.
+
+conoscenze professionali: 30 per cento;
+9
+
+412.101.221.56
+c.
+
+Istruzione professionale
+
+cultura generale: 20 per cento.
+
+Sezione 9: Attestazioni e titolo
+Art. 23
+1 Chi ha superato la procedura di qualificazione consegue l’attestato federale di
+
+capacità (AFC).
+2 L’attestato federale di capacità conferisce al titolare il diritto di avvalersi del titolo
+
+legalmente protetto di «rifinitrice di prodotti d’orologeria AFC»/«rifinitore di prodotti d’orologeria AFC».
+3 Se l’attestato federale di capacità è stato conseguito mediante procedura di qualifi-
+
+cazione con esame finale, nel certificato delle note sono riportate:
+a.
+
+la nota complessiva;
+
+b.
+
+le note di ogni campo di qualificazione dell’esame finale e, fatto salvo
+l’articolo 22 capoverso 1, la nota dei luoghi di formazione.
+
+4 Se l’attestato federale di capacità è stato conseguito al termine della formazione
+
+modulare per adulti, nel certificato delle note sono riportate:
+a.
+
+la nota complessiva;
+
+b.
+
+la nota di ogni modulo.
+
+Sezione 10:
+Commissione svizzera per lo sviluppo professionale e la qualità
+Art. 24
+1 La Commissione svizzera per lo sviluppo professionale e la qualità ha la seguente
+
+composizione:
+a.
+
+da 5 a 7 rappresentanti dell’associazione Convention patronale de l’industrie
+horlogère suisse (CP);
+
+b.
+
+da uno a due rappresentanti dei docenti di materie professionali;
+
+c.
+
+da uno a due rappresentati dei sindacati;
+
+d.
+
+almeno un rappresentante, rispettivamente, della Confederazione e dei
+Cantoni.
+
+2 Le regioni linguistiche devono essere adeguatamente rappresentate.
+3 La Commissione si autocostituisce.
+4 La Commissione ha i seguenti compiti:
+
+a.
+
+10
+
+adegua costantemente, ma almeno ogni cinque anni, il piano di formazione
+di cui all’articolo 10 agli sviluppi economici, tecnologici, ecologici e didat-
+
+Formazione professionale di base Rifinitrice/Rifinitore
+di prodotti d’orologeria con AFC. O della SEFRI
+
+412.101.221.56
+
+tici. A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Gli adeguamenti devono essere approvati dai
+rappresentanti della Confederazione e dei Cantoni e convalidati dalla SEFRI;
+b.
+
+richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi
+osservati interessino disposizioni della stessa, segnatamente le competenze
+di cui all’articolo 5.
+
+Sezione 11: Disposizioni finali
+Art. 25
+
+Diritto previgente: abrogazione
+
+1 Sono abrogati:
+
+a.
+
+il regolamento del 12 dicembre 20008 concernente il tirocinio e l’esame finale di tirocinio – Rifinitore/Rifinitrice di prodotti d’orologeria;
+
+b.
+
+il programma del 12 dicembre 20009 d’insegnamento professionale – Rifinitore/Rifinitrice di prodotti d’orologeria.
+
+2 È revocata l’approvazione del regolamento del 18 dicembre 2000 concernente i
+
+corsi d’introduzione per rifinitori di prodotti d’orologeria.
+Art. 26
+
+Disposizioni transitorie
+
+1 Le persone che hanno iniziato la formazione di rifinitori di prodotti d’orologeria
+
+prima del 1° gennaio 2011 la portano a termine in base al diritto anteriore.
+2 Chi ripete l’esame finale di tirocinio per rifinitori di prodotti d’orologeria entro il
+
+31 dicembre 2015, viene valutato, su richiesta, in base al diritto anteriore.
+Art. 27
+
+Entrata in vigore
+
+1 La presente ordinanza entra in vigore il 1° febbraio 2011.
+2 Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo
+
+(art. 17–23) entrano in vigore il 1° gennaio 2014.
+
+8
+9
+
+FF 2001 628
+FF 2001 628
+
+11
+
+412.101.221.56
+
+12
+
+Istruzione professionale
