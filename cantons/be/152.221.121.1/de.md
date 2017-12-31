@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121.1"
 title: "Verordnung über die Fachkommissionen"
 lang: "de"
-version: "2007-02-01"
-source: "https://www.lexfind.ch/tolv/127418/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/127422/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22760"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Fachkommissionen (Fachkommissionenverordnung, FKV)
-vom 24.10.2001 (Stand 01.02.2007)
+vom 24.10.2001 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 9 Absätze 2 und 3 des Gesundheitsgesetzes vom 2. Dezember 1984 (GesG)1),
@@ -136,20 +136,14 @@ Protokolle
 1
 Über jede Kommissionssitzung ist ein Protokoll zu führen. Das Protokoll enthält wenigstens sämtliche Beschlüsse und die wichtigsten Erwägungen.
 
-2 Fachkommission Psychotherapie
-Art. 9
-Zusammensetzung
-1
-Die Fachkommission Psychotherapie besteht aus je vier Ärztinnen und Ärzten
-sowie vier Psychotherapeutinnen und Psychotherapeuten und einer fachfremden Präsidentin oder einem fachfremden Präsidenten.
-2
+2…*
+Art. 9 *
 
-Die Ärztinnen und Ärzte müssen Spezialärztinnen und Spezialärzte für
-Psychiatrie und Psychotherapie sein. Die Psychotherapeutinnen und Psychotherapeuten müssen die fachlichen Anforderungen zur Erlangung einer Berufsausübungsbewilligung erfüllen.
-Art. 10
-Sekretariat
-1
-Das Sekretariat wird durch das Kantonsarztamt der Gesundheits- und Fürsorgedirektion geführt.
+…
+
+Art. 10 *
+
+…
 
 3. … *
 Art. 11 *
@@ -160,27 +154,18 @@ Art. 12 *
 
 …
 
-4 Fachkommission Augenoptik
-Art. 13
-Zusammensetzung
-1
-Die Fachkommission Augenoptik besteht aus fünf bis sieben Mitgliedern.
-2
+4…*
+Art. 13 *
 
-Ihr gehören zwei Augenärztinnen oder Augenärzte und mindestens drei Augenoptikerinnen oder Augenoptiker an.
+…
 
-152.221.121.1
+Art. 14 *
 
-4
+…
 
-Art. 14
-Besondere Aufgaben
-1
-Die Mitglieder der Fachkommission können mit der Inspektion von Augenoptikergeschäften beauftragt werden.
-Art. 15
-Sekretariat
-1
-Das Sekretariat wird durch das Kantonsarztamt der Gesundheits- und Fürsorgedirektion geführt.
+Art. 15 *
+
+…
 
 5 Fachkommission natürliche Heilmethoden
 Art. 16
@@ -188,13 +173,19 @@ Zusammensetzung
 1
 Der Fachkommission natürliche Heilmethoden gehören an:
 a
+b
+c
 
 je eine Fachexpertin oder ein Fachexperte der Heilpraktik, der Homöopathie, der Akupunktur, der traditionellen chinesischen Medizin, der Osteopathie,
-b
 eine Vertreterin oder ein Vertreter der Kollegialen Instanz für Komplementärmedizin der medizinischen Fakultät der Universität Bern (KIKOM),
-c
 eine fachfremde Präsidentin oder ein fachfremder Präsident.
+
+152.221.121.1
+
+4
+
 2
+
 Die Kantonsärztin oder der Kantonsarzt und die Kantonsapothekerin oder der
 Kantonsapotheker nehmen mit beratender Stimme teil.
 Art. 17
@@ -217,17 +208,15 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1.1.2002 in Kraft.
 
-5
 Bern, 24. Oktober 2001
 
-152.221.121.1
 Im Namen des Regierungsrates
 Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
 
-152.221.121.1
+5
 
-6
+152.221.121.1
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -235,21 +224,49 @@ Beschluss
 22.11.2006
 22.11.2006
 22.11.2006
+15.11.2017
+15.11.2017
+15.11.2017
+15.11.2017
+15.11.2017
+15.11.2017
+15.11.2017
 
 Inkrafttreten
 01.01.2002
 01.02.2007
 01.02.2007
 01.02.2007
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
 Titel 3.
 Art. 11
 Art. 12
+Titel 2
+Art. 9
+Art. 10
+Titel 4
+Art. 13
+Art. 14
+Art. 15
 
 Änderung
 Erstfassung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -259,38 +276,80 @@ BAG-Fundstelle
 01-80
 01-80
 01-80
-
-7
+18-009
+18-009
+18-009
+18-009
+18-009
+18-009
+18-009
 
 152.221.121.1
+
+6
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Titel 2
+Art. 9
+Art. 10
 Titel 3.
 Art. 11
 Art. 12
+Titel 4
+Art. 13
+Art. 14
+Art. 15
 
 Beschluss
 24.10.2001
+15.11.2017
+15.11.2017
+15.11.2017
 22.11.2006
 22.11.2006
 22.11.2006
+15.11.2017
+15.11.2017
+15.11.2017
+15.11.2017
 
 Inkrafttreten
 01.01.2002
+01.01.2018
+01.01.2018
+01.01.2018
 01.02.2007
 01.02.2007
 01.02.2007
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Änderung
 Erstfassung
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 BAG-Fundstelle
 01-80
+18-009
+18-009
+18-009
 01-80
 01-80
 01-80
+18-009
+18-009
+18-009
+18-009
