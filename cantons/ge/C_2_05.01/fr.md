@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05.01"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2016-08-29"
-source: "https://www.lexfind.ch/tolv/173022/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/173023/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31196"
 format: "pdf"
 ---
@@ -71,11 +71,14 @@ formation et de conditions de travail. Elles tiennent un registre des formateurs
 3 Les entreprises et les organisations principales informent immédiatement l’office de tout fait de nature à compromettre la formation d’une personne occupée au sein d’un réseau
 d’entreprises.
 Art. 7 Approbation du contrat d'apprentissage et mesures de soutien
-1 Lors de l’examen du contrat d’apprentissage en vue de son approbation, la prise en considération des aptitudes, au sens de l’article 17, alinéa 3, de la loi, porte en particulier sur le
-parcours scolaire des personnes candidates à une formation et sur leurs résultats à des évaluations organisées par les associations professionnelles.
-2 L’office s’assure de l’accord des parties au contrat d’apprentissage, s’il se justifie de proposer à la personne candidate des mesures de soutien dans le but de prévenir un échec en
-cours de formation.
-3 Les mesures de soutien proposées sont mises en place par l’office en collaboration avec l’école professionnelle et, si nécessaire, les milieux professionnels concernés.
+1 Le contrat d'apprentissage doit être soumis à l'office pour approbation au plus tard le 31 juillet. Toutefois, dans le cas où le contrat est conclu postérieurement à cette date ou dans les
+cas de force majeure, il doit être soumis, sur demande motivée, dans les meilleurs délais à l'office et approuvé par celui-ci jusqu'au 30 septembre.(13)
+2 Lors de l'examen du contrat d'apprentissage en vue de son approbation, la prise en considération des aptitudes, au sens de l'article 17, alinéa 3, de la loi, porte en particulier sur le
+parcours et les connaissances scolaires des personnes candidates à une formation et sur leurs résultats à des évaluations organisées notamment par les associations
+professionnelles.(13)
+3 L’office s’assure de l’accord des parties au contrat d’apprentissage, s’il se justifie de proposer à la personne candidate des mesures de soutien dans le but de prévenir un échec en
+cours de formation.(13)
+4 Les mesures de soutien proposées sont mises en place par l’office en collaboration avec l’école professionnelle et, si nécessaire, les milieux professionnels concernés. (13)
 Art. 8 Révocation de l'approbation du contrat d'apprentissage
 1 En cas de rupture de fait et durable de la relation de formation, l’office décide de la révocation de l’approbation donnée à un contrat d’apprentissage en application de l’article 7 du
 présent règlement.
@@ -89,11 +92,11 @@ incidence sur le déroulement de la procédure (les incidents qui ont pu surveni
 Art. 10 Attestation cantonale
 1 Une attestation cantonale peut être délivrée par l’office à :
 a) une personne en formation professionnelle initiale de deux ans ne parvenant pas à acquérir l’ensemble des compétences requises pour obtenir une attestation fédérale de
+
 formation professionnelle;
 b) une personne effectuant une procédure de reconnaissance et de validation des acquis conformément à l’article 40, alinéa 1, lettre a, de la loi.
 2 L’office tient le rôle des attestations cantonales délivrées.
 3 Les noms des personnes ayant obtenu l’attestation cantonale ainsi que les noms des prestataires de la formation sont publiés.
-
 Art. 11 Demande de congé scolaire
 1 L’école professionnelle se prononce sur la demande de congé scolaire présentée par une personne en formation ou par son représentant légal ou sa représentante légale.
 2 L’école professionnelle statue en concertation avec l’office sur les demandes de congé individuel ou collectif de plus d’une semaine.
@@ -176,6 +179,7 @@ b) les décisions prises par un établissement privé d'enseignement supérieur 
 d'illégalité ou d'arbitraire.
 3 Les décisions de l'office peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice dans un délai de 30 jours dès leur notification.
 4 Pour le surplus, la loi sur la procédure administrative, du 12 septembre 1985, s'applique.
+
 Art. 19 Délivrance des brevets cantonaux
 1 Le brevet cantonal, muni du sceau officiel, est signé par la conseillère ou le conseiller d’Etat chargé du département.
 2 L’office tient le rôle des brevets cantonaux délivrés.
@@ -263,10 +267,10 @@ immédiatement signalée à l’office.
 a) attribution de la note de 1,0 à l’épreuve concernée;
 b) attribution de la note de 1,0 à la branche dont fait partie l’épreuve concernée;
 c) invalidation de l’ensemble des examens de la session concernée.
+
 Art. 30 Cours pour experts et expertes aux examens
 Les experts et les expertes participant aux procédures de qualification doivent suivre les cours pour experts et expertes spécifiques aux formations évaluées, prévus à l’article 47 de la
 loi.
-
 Art. 31(6) Recours
 1 La décision relative au résultat de la procédure de qualification, au sens des articles 39, alinéa 1 (examens partiels), 48 ou 82, alinéa 6, de la loi, suite à une évaluation ou à une
 appréciation selon un système de notes ou par toute autre méthode, peut faire l'objet d'un recours auprès de l'office uniquement pour motif d'illégalité ou d'arbitraire.
@@ -352,7 +356,6 @@ permettre à la personne en formation de poursuivre sa formation professionnelle
 
 Titre VIII Reconnaissance de titres privés
 Chapitre I Généralités
-
 Art. 39(6) Autorité de reconnaissance et principes généraux
 1 Le département peut reconnaître, dans le domaine des professions régies par la loi, un titre délivré par une association professionnelle, une institution d'utilité publique, un organisme
 de formation privé ou un centre de formation rattaché à une collectivité publique (ci-après : institution).
@@ -433,11 +436,11 @@ conformément à l'article 83, alinéa 1, de la loi.
 2 Le délai de recours est de 30 jours à compter de la notification de la décision.
 
 Titre IX Financement et fondation(1) en faveur de la formation professionnelle et continue
+
 Chapitre I Financement
 Art. 52 Modalités de financement
 1 Le département décide de l’octroi des indemnités et des aides financières (ci-après : contributions financières).
 2 Les contributions financières sont calculées sur la base soit :
-
 a) d’une unité de prestations;
 b) d’une unité horaire;
 c) d’une indemnité journalière déterminée en fonction du nombre de personnes en formation.
@@ -514,10 +517,10 @@ Art. 64 Séances du conseil
 1 Le conseil se réunit aussi souvent qu’il est nécessaire, mais au moins une fois par trimestre. Deux de ses membres peuvent en demander la convocation.
 2 Les votes s’expriment au sein des 3 groupements représentés.
 3 L’unanimité des parties est requise pour l’acceptation, par le conseil, des requêtes présentées et la détermination de leurs budgets.
+
 Art. 65 Commission et experts
 1 Le conseil peut constituer parmi ses membres et leurs suppléants ou suppléantes autant de commissions qu’il est nécessaire.
 2 Le conseil peut faire appel à des experts.
-
 Art. 66 Indemnités
 Les personnes participant aux séances du conseil et des commissions convoquées par le secrétariat reçoivent une indemnité dont le montant est fixé par le Conseil d’Etat.
 Art. 67(9) Organe de contrôle de la comptabilité de la fondation
@@ -597,11 +600,11 @@ Les membres du conseil interprofessionnel pour la formation (ci-après : conseil
 leur mandat est renouvelable.
 Art. 80 Séances et décisions
 1 Sur convocation de son président ou de sa présidente, le conseil interprofessionnel se réunit aussi souvent qu'il est nécessaire, en principe une fois par trimestre; 10 de ses membres
+
 peuvent en demander la convocation.
 2 Les décisions sont prises à la majorité des membres présents; en cas d'égalité, la voix du président ou de la présidente est prépondérante.
 3 Les décisions ne lient pas les départements concernés.
 Art. 81 Bureau
-
 Sur convocation de son président ou de sa présidente, le bureau se réunit aussi souvent qu’il est nécessaire, mais au moins une fois par trimestre.
 Art. 82(2) Indemnités
 Les participants et participantes aux séances des groupes de travail convoqués par le secrétariat sont rémunérés selon les modalités prévues par le règlement sur les commissions
@@ -682,11 +685,11 @@ Après consultation du conseil interprofessionnel, il est institué une commissi
 l’article 1 du présent règlement.
 Art. 88 Composition de la commission
 1 Une commission comporte autant de membres que l'exige l'application de l'article 79 de la loi, mais pas moins de 18 membres.
+
 2 Elle comprend en nombre égal des personnes représentant les associations professionnelles d’employeurs et d’employeuses, de travailleurs et de travailleuses des métiers
 regroupés au sein du pôle de formation concerné, ainsi que des personnes représentant le département et les établissements de droit public concernés.
 3 Dans la composition de la commission, il est tenu compte de la structure et de l’organisation du pôle de formation.
 Art. 89 Organisation de la commission
-
 1 Une commission se réunit aussi souvent qu'il est nécessaire mais au moins une fois par an; le tiers de ses membres peut en demander la convocation.
 2 Le président ou la présidente de la commission peut convoquer une séance extraordinaire.
 3 L'office établit l'ordre du jour de la première séance de la législature et convoque les membres de la commission. Jusqu'à désignation du bureau conformément à l'article 90 du
@@ -772,3 +775,5 @@ n.t. : 16, 17/2, 18, 25/3, 28/1, 31, 39, 52/3, chap. II du titre X, 93
 20.01.2016 27.01.2016
 12. n.t. : 1/2a
 29.06.2016 29.08.2016
+13. n. : (d. : 7/1-3 >> 7/2-4) 7/1; n.t. : 7/2
+06.12.2017 01.01.2018
