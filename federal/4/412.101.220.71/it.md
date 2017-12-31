@@ -4,16 +4,16 @@ sr: "412.101.220.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/1"
 title: "Ordinanza della SEFRI del 5 dicembre 2007 sulla formazione professionale di base Agente tecnico di materie sintetiche con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/1/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2008-1-20130101-it-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/1/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2008-1-20180101-it-xml-1.xml"
 format: "akn"
 ---
 
 412.101.220.71
 
-Ordinanza della SEFRI**[^1]** <br>sulla formazione professionale di base <br>Agente tecnico/Agente tecnica di materie sintetiche <br>con attestato federale di capacità (AFC)
+Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Agente tecnico/Agente tecnica di materie sintetiche <br>con attestato federale di capacità (AFC)
 
-del 5 dicembre 2007 (Stato 1° gennaio 2013)
+del 5 dicembre 2007 (Stato 1° gennaio 2018) (Stato 1° gennaio 2018)
 
 | 38321 | Agente tecnica di materie sintetiche AFC/ Agente tecnico di materie sintetiche AFC |
 |---|---|
@@ -25,11 +25,11 @@ del 5 dicembre 2007 (Stato 1° gennaio 2013)
 | 38325 | Fabbricazione di manufatti compositi |
 | 38326 | Lavorazione di prodotti semifiniti/termoformatura |
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con il Segreteria di Stato dell’economia,
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge federale del 13 dicembre 2002[^2] sulla formazione professionale (LFPr);<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione <br>professionale (OFPr);<br>visto l’articolo 50 dell’ordinanza 1 del 10 maggio 2000[^4] concernente la legge <br>sul lavoro (OLL 1),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:
+ordina:*[^4]*
 
 # Sezione 1: Oggetto, indirizzi professionali e durata
 
@@ -117,13 +117,17 @@ La competenza sociale e personale comprende conoscenze e capacità nei seguenti 
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 7
+###### Art. 7[^5]
 
-<sup>1</sup> All’inizio della formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+<sup>2</sup> Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
 
-<sup>3</sup> In deroga all’articolo 47 lettere a e b OLL 1, le persone in formazione possono essere coinvolte, a seconda del loro stato di formazione, in attività quali il servizio e la manutenzione di impianti e la manipolazione di attrezzi che implicano un notevole pericolo d’infortunio, nonché per lavori che presentano un notevole pericolo d’incendio, esplosione, infortunio, malattia o intossicazione. Tale deroga presuppone una formazione, istruzioni e sorveglianza maggiori, adeguate al più elevato pericolo d’infortunio; esse devono riflettersi negli obiettivi di valutazione concernenti la sicurezza sul lavoro e la protezione della salute.
+<sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
+
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+
+<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
 # Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
 
@@ -171,9 +175,9 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
-# Sezione 6: Requisiti per gli operatori della formazione di base organizzata <br>dall’azienda
+# Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
 ###### Art. 12 Requisiti professionali minimi richiesti ai formatori
 
@@ -241,7 +245,7 @@ Nell’esame finale vengono esaminati i campi di qualificazione sotto elencati n
 
 - a. «lavoro pratico», della durata da 24 a 120 ore, sotto forma di lavoro pratico individuale (LPI). La persona in formazione deve dimostrare di essere in grado di eseguire le attività richieste, in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata di quattro ore. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di un’ora;
-- c. «cultura generale». Per l’esame finale nel campo di qualificazione «cultura generale» fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per l’esame finale nel campo di qualificazione «cultura generale» fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 ###### Art. 18 Superamento, calcolo e ponderazione delle note
 
@@ -291,7 +295,7 @@ Nel certificato delle note figurano:
 - b. la nota dell’esame parziale, le note di ogni campo di qualificazione dell’esame finale e la nota relativa all’insegnamento professionale;
 - c. l’indirizzo professionale.
 
-# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità <br>per agenti tecnici di materie sintetiche AFC
+# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità per agenti tecnici di materie sintetiche AFC
 
 ###### Art. 22
 
@@ -305,7 +309,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità per agenti t
 
 <sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996 sulle commissioni[^7]. Essa si autocostituisce.
+<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996 sulle commissioni[^8]. Essa si autocostituisce.
 
 <sup>4</sup>
 
@@ -322,8 +326,8 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 14 aprile 2003[^8] concernente il tirocinio e l’esame finale di tirocinio per agente tecnico di materie sintetiche;
-- b. il programma del 14 aprile 2003[^9] per l’insegnamento professionale degli agenti tecnici di materie sintetiche.
+- a. il regolamento del 14 aprile 2003[^9] concernente il tirocinio e l’esame finale di tirocinio per agente tecnico di materie sintetiche;
+- b. il programma del 14 aprile 2003[^10] per l’insegnamento professionale degli agenti tecnici di materie sintetiche.
 
 <sup>2</sup> È revocata l’approvazione del regolamento del 27 agosto 2001 concernente i corsi d’introduzione per agenti tecnici di materie sintetiche.
 
@@ -341,12 +345,13 @@ Sono abrogati:
 
 <sup>3</sup> L’esame parziale entra in vigore il 1° gennaio 2010.
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: RS 822.111
-[^5]: RS 412.101.241
+[^1]: RS 412.10
+[^2]: RS 412.101
+[^3]: RS 822.115
+[^4]: Nuovo testo giusta il n. I 47 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta il n. II 47 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^6]: RS 412.101.241
-[^7]: RS 172.31
-[^8]: FF 2004 4165
+[^7]: RS 412.101.241
+[^8]: RS 172.31
 [^9]: FF 2004 4165
+[^10]: FF 2004 4165
