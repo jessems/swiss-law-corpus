@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.15"
 title: "Verordnung zum Projekt- und Projektportfolio-Management"
 lang: "de"
-version: "2017-03-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.15/versions/1735/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.15/versions/2497/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3880"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Projekt- und Projektportfolio-Management
 
 (VPPM)
 
-Vom 24.01.2017 (Stand 01.03.2017)
+Vom 24.01.2017 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
+gestützt auf § 24 des Gesetzes vom 28. September 2017[^1] über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), \*
 
 beschliesst:
 
@@ -54,7 +54,7 @@ beschliesst:
 - b. mittleres Projekt
 - c. Grossprojekt
 
-<sup>2</sup> Die Kategorisierung gemäss Absatz 1 und die nachfolgenden Regelungen für Projekte gelten auch für Programme.
+<sup>2</sup> Die Kategorisierung gemäss Abs. 1 und die nachfolgenden Regelungen für Projekte gelten auch für Programme.
 
 # 2 Steuerung und Führung von Projekten
 
@@ -64,7 +64,7 @@ beschliesst:
 
 <sup>2</sup> Bau- und Planungsprojekte sind nach den Standards des Schweizerischen Ingenieurs- und Architektenvereins SIA abzuwickeln.
 
-<sup>3</sup> Ausnahmen zu Absatz 1 und 2 sind vom Generalsekretariat der jeweils zuständigen Direktion zu gewähren. Bei der Landeskanzlei gewährt der Landschreiber oder die Landschreiberin Ausnahmen.
+<sup>3</sup> Ausnahmen zu Abs. 1 und 2 sind vom Generalsekretariat der jeweils zuständigen Direktion zu gewähren. Bei der Landeskanzlei gewährt der Landschreiber oder die Landschreiberin Ausnahmen.
 
 <sup>4</sup> Kleinprojekte können ohne die Anwendung einer spezifischen Projektmanagement-Methode abgewickelt werden. Es sind jedoch die Grundsätze des allgemeinen Projektmanagements anzuwenden. Insbesondere ist:
 
@@ -180,11 +180,13 @@ GS 2017.010
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 24.01.2017 | 01.03.2017 | Erlass | Erstfassung | GS 2017.010 |
+| 19.12.2017 | 01.01.2018 | Ingress | geändert | GS 2017.086 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 24.01.2017 | 01.03.2017 | Erstfassung | GS 2017.010 |
+| Ingress | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
 
-[^1]: GS 29.276, SGS 100
+[^1]: GS 2017.083, SGS 140
