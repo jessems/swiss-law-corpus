@@ -4,8 +4,8 @@ sr: "951.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Verordnung vom 18. März 2004 zum Bundesgesetz über die Schweizerische Nationalbank (Nationalbankverordnung, NBV)"
 lang: "en"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20160101-en-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20180101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
