@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/755"
 title: "Verordnung vom 5. Dezember 2003 über die persönliche Ausrüstung der Armeeangehörigen (VPAA)"
 short: "VPAA"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20150101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die persönliche Ausrüstung der Armeeangehörigen
 (VPAA)
-vom 5. Dezember 2003 (Stand am 1. Januar 2015)
+vom 5. Dezember 2003 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 110 Absatz 3, 114 Absatz 3 und 150 Absatz 1
@@ -76,7 +76,7 @@ Fassung gemäss Ziff. I 12 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
 
 514.10
 
-Ausrüstung
+Militärische Ausrüstung
 
 2 Die Angehörigen der Armee müssen vor dem Einrücken:
 
@@ -208,9 +208,7 @@ das kantonale Polizeikorps beauftragen, die persönliche Waffe zu seinen Handen
 einzuziehen.
 2 Behörden des Bundes, der Kantone und der Gemeinden sowie behandelnde oder
 
-begutachtende Ärztinnen, Ärzte, Psychologinnen und Psychologen, denen in
-Absatz 1 genannte Anzeichen oder Hinweise bekannt werden, können diese dem
-Führungsstab der Armee oder dem Militärärztlichen Dienst melden. Angehörige der
+begutachtende Ärztinnen, Ärzte, Psychologinnen und Psychologen, denen in Absatz 1 genannte Anzeichen oder Hinweise bekannt werden, können diese dem Führungsstab der Armee oder dem Militärärztlichen Dienst melden. Angehörige der
 7
 8
 9
@@ -229,7 +227,7 @@ Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
 
 514.10
 
-Ausrüstung
+Militärische Ausrüstung
 
 Armee können entsprechende Kenntnisse ihrem Kommandanten melden. Dieser
 leitet in begründeten Fällen umgehend die erforderlichen Massnahmen ein.11
@@ -278,7 +276,9 @@ Nicht rückgabepflichtige Ausrüstungsgegenstände
 Dienstuntauglichkeitserklärung, Dienstbefreiung, Auslandbeurlaubung sowie bei
 Zuweisung zu den nicht eingeteilten Doppelbürgern die Ausrüstungsgegenstände zu
 Eigentum überlassen werden.
+2 Sie erhalten keine Ausrüstungsgegenstände zu Eigentum, wenn sie von der Mili-
 
+tärdienstleistung oder aus der Armee ausgeschlossen werden. Ist im Zeitpunkt der
 11
 12
 13
@@ -296,9 +296,6 @@ Persönliche Ausrüstung der Armeeangehörigen. V
 
 514.10
 
-2 Sie erhalten keine Ausrüstungsgegenstände zu Eigentum, wenn sie von der Mili-
-
-tärdienstleistung oder aus der Armee ausgeschlossen werden. Ist im Zeitpunkt der
 Entlassung ein Ausschlussverfahren hängig, entscheidet der Führungsstab der Armee über die Überlassung der Ausrüstungsgegenstände zu Eigentum.
 3 Das VBS legt fest, welche weiteren Gegenstände von der Überlassung zu Eigen-
 
@@ -316,11 +313,14 @@ sie Anrecht auf die Ausrüstung oder auf Teile davon haben (Art. 10);
 
 b.15 sie in den letzten drei Jahren zweimal das obligatorische Programm 300 m
 und zweimal das Feldschiessen 300 m absolviert haben und dies im Schiessbüchlein oder im Militärischen Leistungsausweis eintragen liessen;
+bbis.16 sie aufgrund des ab dem 1. Januar 2018 geltenden Militärrechts in den Jahren 2018–2020 ein bis drei Jahre früher aus der Armee ausscheiden und
+dadurch die Bedingung nach Artikel 11 Absatz 1 Buchstabe b nicht oder
+nicht vollständig erfüllen und ein von der Logistikbasis der Armee bewilligtes Gesuch zur Überlassung des Sturmgewehres vorlegen können;
 c.
 
 keine medizinischen Dienstuntauglichkeitsgründe vorliegen, die der Überlassung des Sturmgewehrs entgegenstehen. Das VBS bezeichnet die entsprechenden Dienstuntauglichkeitsgründe;
 
-d.16 sie einen gültigen Waffenerwerbsschein nach Artikel 8 Absatz 1 des Waffengesetzes vom 20. Juni 199717 für das Sturmgewehr vorlegen.
+d.17 sie einen gültigen Waffenerwerbsschein nach Artikel 8 Absatz 1 des Waffengesetzes vom 20. Juni 199718 für das Sturmgewehr vorlegen.
 2 Wer die Voraussetzungen nach Absatz 1 erfüllt, erhält das Sturmgewehr, mit dem
 
 er in der Rekrutenschule ausgerüstet wurde, gegen eine Entschädigung zu Eigentum.
@@ -335,16 +335,8 @@ für das Sturmgewehr 90: 100 Franken.
 
 3 Vor der Überlassung wird das Sturmgewehr durch die LBA zu einer halbauto-
 
-matischen Einzelfeuerwaffe abgeändert.18
-4 …19
-
-Art. 12
-
-Überlassung der Pistole
-
-1 Die Pistole geht ohne Schiessnachweis ins Eigentum der Angehörigen der Armee
-
-über, wenn:
+matischen Einzelfeuerwaffe abgeändert.19
+4 …20
 
 14
 15
@@ -352,11 +344,13 @@ Art. 12
 17
 18
 19
+20
 
 Fassung gemäss Ziff. I der V vom 11. März 2005, in Kraft seit 1. April 2005
 (AS 2005 1413).
 Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2010
 (AS 2006 4791).
+Eingefügt durch Anhang 7 Ziff. II 5 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
 Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6503).
 SR 514.54
@@ -368,23 +362,34 @@ Ziff. I der V vom 27. Nov. 2009, mit Wirkung seit 1. Jan. 2010 (AS 2009 6503).
 5
 
 514.10
-a.
 
-Ausrüstung
+Militärische Ausrüstung
+
+Art. 12
+
+Überlassung der Pistole
+
+1 Die Pistole geht ohne Schiessnachweis ins Eigentum der Angehörigen der Armee
+
+über, wenn:
+a.
 
 sie Anrecht auf die Ausrüstung oder auf Teile davon haben (Art. 10);
 
-b.20 keine medizinischen Dienstuntauglichkeitsgründe vorliegen, die der Überlassung der Pistole entgegenstehen. Das VBS bezeichnet die entsprechenden
+b.21
+
+keine medizinischen Dienstuntauglichkeitsgründe vorliegen, die der Überlassung der Pistole entgegenstehen. Das VBS bezeichnet die entsprechenden
 Dienstuntauglichkeitsgründe;
-c.21 sie einen gültigen Waffenerwerbsschein nach Artikel 8 Absatz 1 des Waffengesetzes vom 20. Juni 199722 für die Pistole vorlegen.
+
+c.22 sie einen gültigen Waffenerwerbsschein nach Artikel 8 Absatz 1 des Waffengesetzes vom 20. Juni 199723 für die Pistole vorlegen.
 2 Die
 
 Pistole wird den Angehörigen der Armee gegen eine Entschädigung von
-30 Franken überlassen.23
+30 Franken überlassen.24
 
-3 …24
+3 …25
 
-Art. 1325
+Art. 1326
 Art. 14
 
 Registrierung
@@ -396,10 +401,7 @@ a.
 
 Name und Vorname des Berechtigten;
 
-b.26
-
-AHV-Versichertennummer;
-
+b.27 AHV-Versichertennummer;
 c.
 
 Adresse;
@@ -415,20 +417,13 @@ e.
 2 Die Daten sind während mindestens zehn Jahren aufzubewahren.
 3 Die Waffe wird mit einem «P» als Privateigentum gekennzeichnet.
 
-Art. 15
-
-Anwendbares Recht
-
-Mit der Überlassung der persönlichen Waffe zu Eigentum werden die Bestimmungen der Waffengesetzgebung anwendbar. Die Angehörigen der Armee sind durch
-die LBA darüber zu informieren.
-
-20
 21
 22
 23
 24
 25
 26
+27
 
 6
 
@@ -448,7 +443,14 @@ Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
 
 Persönliche Ausrüstung der Armeeangehörigen. V
 
+Art. 15
+
 514.10
+
+Anwendbares Recht
+
+Mit der Überlassung der persönlichen Waffe zu Eigentum werden die Bestimmungen der Waffengesetzgebung anwendbar. Die Angehörigen der Armee sind durch
+die LBA darüber zu informieren.
 
 4. Abschnitt: Schlussbestimmungen
 Art. 16
@@ -468,10 +470,7 @@ c.
 
 die Hinterlegung der Ausrüstung;
 
-d.27
-
-…
-
+d.28 …
 e.
 
 den Verkauf von Ausrüstungsgegenständen an Angehörige der Armee.
@@ -480,7 +479,7 @@ Art. 17
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 25. Oktober 199528 über die persönliche Ausrüstung (VPAus)
+Die Verordnung vom 25. Oktober 199529 über die persönliche Ausrüstung (VPAus)
 wird aufgehoben.
 Art. 18
 
@@ -488,8 +487,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-27
 28
+29
 
 Aufgehoben durch Ziff. I der V vom 28. Nov. 2014, mit Wirkung seit 1. Jan. 2015
 (AS 2014 4493).
@@ -501,4 +500,4 @@ Aufgehoben durch Ziff. I der V vom 28. Nov. 2014, mit Wirkung seit 1. Jan. 2015
 
 8
 
-Ausrüstung
+Militärische Ausrüstung

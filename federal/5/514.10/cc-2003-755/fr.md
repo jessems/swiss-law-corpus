@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/755"
 title: "Ordonnance du 5 décembre 2003 concernant l'équipement personnel des militaires (OEPM)"
 short: "OEPM"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20150101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ concernant l’équipement personnel des militaires
 514.10
 
 (OEPM)
-du 5 décembre 2003 (Etat le 1er janvier 2015)
+du 5 décembre 2003 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
-vu les art. 110, al. 3, 114, al. 3, et 150, al. 1, de la loi fédérale du 3 février 1995
-sur l’armée et l’administration militaire (LAAM)1,2
+vu les art. 110, al. 3, 114, al. 3, et 150, al. 1, de la loi fédérale du 3 février 1995 sur
+l’armée et l’administration militaire (LAAM)1,2
 arrête:
 
 Chapitre 1
@@ -69,7 +69,7 @@ Nouvelle teneur selon le ch. I 12 de l’O du 3 déc. 2010, en vigueur depuis le
 
 514.10
 
-Equipement
+Equipement militaire
 
 Chapitre 2
 
@@ -183,8 +183,7 @@ devoirs hors du service liés à l’arme personnelle ou avant d’entrer en ser
 
 Art. 6b9
 
-Examen des motifs empêchant la remise
-de l’arme personnelle
+Examen des motifs empêchant la remise de l’arme personnelle
 
 1 L’Etat-major de conduite de l’armée examine les motifs empêchant la remise de
 
@@ -203,6 +202,7 @@ remettre.
 2 Les autorités fédérales, cantonales et communales ainsi que les médecins et psy-
 
 chologues traitants ou experts peuvent, s’ils ont connaissance d’éléments ou
+d’indications tels que ceux visés à l’al. 1, en informer l’Etat-major de conduite de
 7
 8
 9
@@ -221,9 +221,8 @@ Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1e
 
 514.10
 
-Equipement
+Equipement militaire
 
-d’indications tels que ceux visés à l’al. 1, en informer l’Etat-major de conduite de
 l’armée ou le Service médico-militaire. Les militaires qui ont connaissance d’une
 telle situation peuvent s’adresser à leur commandant. Dans les cas avérés, celui-ci
 prend immédiatement les mesures qui s’imposent.11
@@ -275,6 +274,7 @@ Effets d’équipement ne devant pas obligatoirement être rendus
 au service, qui sont exemptés du service, qui sont au bénéfice d’un congé pour
 l’étranger ou qui sont affectés à la catégorie des double nationaux non incorporés
 peuvent conserver en toute propriété les effets d’équipement.
+
 11
 12
 13
@@ -312,14 +312,19 @@ s’il a droit à tout ou partie de son équipement conformément à l’art. 10
 
 b.15 s’il a accompli deux programmes de tir obligatoire à 300 m et deux tirs en
 campagne à 300 m au cours des trois dernières années et s’il les a fait inscrire dans le livret de tir ou dans le livret de performances militaires;
+bbis.16 s’il quitte l’armée un à trois ans plus tôt que prévu entre 2018 et 2020 en
+raison du droit militaire en vigueur à partir du 1er janvier 2018 et ne remplit
+par conséquent pas intégralement les conditions posées à la let. b, et s’il est
+en mesure de présenter une autorisation émanant de la Base logistique de
+l’armée en vue de la cession du fusil d’assaut;
 c.
 
 si aucun motif médical d’inaptitude au service ne s’oppose à la cession en
 toute propriété de l’arme personnelle. Il incombe au DDPS de désigner quels
 sont les motifs médicaux d’inaptitude au service;
 
-d.16 s’il présente un permis d’acquisition valable pour le fusil d’assaut selon
-l’art. 8, al. 1, de la loi du 20 juin 1997 sur les armes17, les accessoires
+d.17 s’il présente un permis d’acquisition valable pour le fusil d’assaut selon
+l’art. 8, al. 1, de la loi du 20 juin 1997 sur les armes18, les accessoires
 d’armes et les munitions.
 2 Le militaire qui remplit les conditions mentionnées à l’al. 1 reçoit en toute pro-
 
@@ -335,16 +340,7 @@ b.
 
 3 Avant d’être cédé, le fusil d’assaut est transformé par la BLA en arme à feu semi-
 
-automatique au tir coup par coup.18
-4 ...19
-
-Art. 12
-
-Cession du pistolet
-
-1 Le pistolet est remis en toute propriété au militaire, sans présentation d’une attesta-
-
-tion de tir:
+automatique au tir coup par coup.19
 14
 15
 16
@@ -356,38 +352,48 @@ Nouvelle teneur selon le ch. I de l’O du 11 mars 2005, en vigueur depuis le 1e
 (RO 2005 1413).
 Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2010
 (RO 2006 4791).
+Introduit par le ch. II 5 de l’annexe 7 à l’O du 22 nov. 2017 sur les obligations militaires,
+en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
 Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6503).
 RS 514.54
 Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4791).
-Introduit par le ch. I de l’O du 8 nov. 2006 (RO 2006 4791). Abrogé par le ch. I de l’O du
-27 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 6503).
 
 5
 
 514.10
-a.
 
-Equipement
+Equipement militaire
+
+4 …20
+
+Art. 12
+
+Cession du pistolet
+
+1 Le pistolet est remis en toute propriété au militaire, sans présentation d’une attesta-
+
+tion de tir:
+a.
 
 si le bénéficiaire a droit à tout ou partie de son équipement conformément à
 l’art. 10;
 
-b.20 si aucun motif médical d’inaptitude au service ne s’oppose à la cession en
+b.21 si aucun motif médical d’inaptitude au service ne s’oppose à la cession en
 toute propriété du pistolet. Il incombe au DDPS de désigner quels sont les
 motifs médicaux d’inaptitude au service;
-c. 21 s’il présente un permis d’acquisition d’armes valable pour le pistolet selon
-l’art. 8, al. 1, de la loi du 20 juin 1997 sur les armes22, les accessoires
+c. 22 s’il présente un permis d’acquisition d’armes valable pour le pistolet selon
+l’art. 8, al. 1, de la loi du 20 juin 1997 sur les armes23, les accessoires
 d’armes et les munitions.
 2 Le
 
 pistolet est remis au militaire contre le versement d’une indemnité de
-30 francs.23
+30 francs.24
 
-3 ...24
+3 …25
 
-Art. 1325
+Art. 1326
 Art. 14
 
 Consignation
@@ -399,10 +405,7 @@ a.
 
 le nom et le prénom du bénéficiaire;
 
-b.26
-
-son numéro d'assuré AVS;
-
+b.27 son numéro d'assuré AVS;
 c.
 
 son adresse;
@@ -416,15 +419,6 @@ e.
 l’année de la cession.
 
 2 Les données sont conservées pendant au moins dix ans.
-3 L’arme est estampillée d’un «P» signifiant «Propriété privée».
-
-Art. 15
-
-Droit applicable
-
-Les dispositions de la législation sur les armes sont applicables dès le moment de la
-cession en toute propriété de l’arme personnelle. Les militaires en sont informés par
-la BLA.
 
 20
 21
@@ -433,9 +427,12 @@ la BLA.
 24
 25
 26
+27
 
 6
 
+Introduit par le ch. I de l’O du 8 nov. 2006 (RO 2006 4791). Abrogé par le ch. I de l’O du
+27 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 6503).
 Nouvelle teneur selon le ch. I de l’O du 11 mars 2005, en vigueur depuis le 1er avr. 2005
 (RO 2005 1413).
 Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
@@ -451,6 +448,18 @@ Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1e
 
 Equipement personnel des militaires. O
 
+514.10
+
+3 L’arme est estampillée d’un «P» signifiant «Propriété privée».
+
+Art. 15
+
+Droit applicable
+
+Les dispositions de la législation sur les armes sont applicables dès le moment de la
+cession en toute propriété de l’arme personnelle. Les militaires en sont informés par
+la BLA.
+
 Chapitre 4
 
 Dispositions finales
@@ -458,8 +467,6 @@ Dispositions finales
 Art. 16
 
 Exécution
-
-514.10
 
 Le DDPS est chargé d’édicter les prescriptions complémentaires et les prescriptions
 d’exécution concernant notamment:
@@ -476,7 +483,10 @@ c.
 
 le dépôt de l’équipement;
 
-d.27 …
+d.28
+
+…
+
 e.
 
 la vente d’effets d’équipement aux militaires.
@@ -485,7 +495,7 @@ Art. 17
 
 Abrogation du droit antérieur
 
-L’ordonnance du 25 octobre 1995 concernant l’équipement personnel (OEPers)28 est
+L’ordonnance du 25 octobre 1995 concernant l’équipement personnel (OEPers)29 est
 abrogée.
 Art. 18
 
@@ -493,8 +503,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-27
 28
+29
 
 Abrogée par le ch. I de l’O du 28 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 4493).
 [RO 1995 5194, 1997 2626, 2002 8]
@@ -505,4 +515,4 @@ Abrogée par le ch. I de l’O du 28 nov. 2014, avec effet au 1er janv. 2015 (RO
 
 8
 
-Equipement
+Equipement militaire
