@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/828"
 title: "Verordnung des EDI vom 13. November 2012 über den Datenaustausch für die Prämienverbilligung (VDPV-EDI)"
 short: "VDPV-EDI"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/828/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-828-20150701-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/828/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-828-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des EDI
 über den Datenaustausch für die Prämienverbilligung
 (VDPV-EDI)
-vom 13. November 2012 (Stand am 1. Juli 2015)
+vom 13. November 2012 (Stand am 1. Januar 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 106c Absatz 2 und 106d Absatz 2 der Verordnung
@@ -121,20 +121,22 @@ Standard für den Datenaustausch
 
 satz 1 die Struktur und Semantik der zu meldenden Daten (Meldeformat), die Aktionen, Reaktionen und Optionen der am Verbund Beteiligten (Verhalten) sowie die
 Grundlagen zur technischen Einbindung in den Verbund (Meldungsübermittlung)
-gemäss dem «Konzept Datenaustausch Prämienverbilligung», Version 2.3 vom
-31. Juli 20148 (PV-Standard) einhalten.9
+gemäss dem «Konzept Datenaustausch Prämienverbilligung», Version 2.4 vom
+9. Mai 20178, (PV-Standard) einhalten.9
 2 Ziffer 3.2.4 des PV-Standards ist nicht anwendbar, es sei denn das kantonale Recht
 
 sieht eine zeitliche Beschränkung im Sinne dieser Ziffer vor.
-
 8
+
 9
 
 2
 
-Das Dokument ist einsehbar unter www.bag.admin.ch/vdpv/.
-Fassung gemäss Ziff. I der V des EDI vom 19. Mai 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1661).
+Das Dokument ist einsehbar unter www.bag.admin.ch > Versicherungen >
+Krankenversicherung > Versicherer und Aufsicht > Datenaustausch Prämienverbilligung
+Versicherer - Kantone
+Fassung gemäss Ziff. I der V des EDI vom 20. Sept. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5527).
 
 Datenaustausch für die Prämienverbilligung. V des EDI
 
@@ -147,12 +149,12 @@ Zu meldende Daten
 1 Die Verbundsteilnehmerinnen melden die nach dem PV-Standard für die Mel-
 
 deprozesse nach Artikel 5 Absatz 1 notwendigen Daten.
-2 Sie dürfen Zusatzdaten im Sinne von Ziffer 3.2.15 des PV-Standards melden, wenn
+2 Sie dürfen Zusatzdaten im Sinne von Ziffer 3.2.17 des PV-Standards melden, wenn
 
-das kantonale Recht dies vorsieht.
+das kantonale Recht dies vorsieht.10
 3 Die kantonalen Stellen nach Artikel 106b Absatz 1 KVV dürfen Änderungen beim
 
-Betrag der jährlichen Ergänzungsleistung nach dem ELG10, die den Pauschalbetrag
+Betrag der jährlichen Ergänzungsleistung nach dem ELG11, die den Pauschalbetrag
 für die obligatorische Krankenpflegeversicherung nicht beeinflussen, nicht melden.
 Art. 8
 
@@ -164,7 +166,7 @@ die Meldeprozesse nach Artikel 5 Absatz 1 mit den Daten nach Artikel 7 Absatz 1
 zu testen.
 2 Das Testverfahren ist im «Test- und Einführungskonzept Datenaustausch Prämien-
 
-verbilligung», Version 2.1 vom 21. August 201311, festgelegt.12
+verbilligung», Version 2.1 vom 21. August 201312, festgelegt.13
 Art. 9
 
 Übergangsbestimmung
@@ -181,8 +183,14 @@ Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 11
 12
 
+13
+
+Fassung gemäss Ziff. I der V des EDI vom 20. Sept. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5527).
 SR 831.30
-Das Dokument ist einsehbar unter www.bag.admin.ch/vdpv
+Das Dokument ist einsehbar unter www.bag.admin.ch > Versicherungen >
+Krankenversicherung > Versicherer und Aufsicht > Datenaustausch Prämienverbilligung
+Versicherer - Kantone
 Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4525).
 
