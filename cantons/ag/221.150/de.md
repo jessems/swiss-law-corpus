@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "221.150"
 title: "Dekret über die Verfahrenskosten"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/3925/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/184198/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1142"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Dekret
 über die Verfahrenskosten (Verfahrenskostendekret, VKD)
-Vom 24. November 1987 (Stand 1. Januar 2016)
+Vom 24. November 1987 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 96 der Schweizerischen Zivilprozessordnung (Zivilprozessordnung,
@@ -24,16 +24,12 @@ beschliesst:
 1. Allgemeine Bestimmungen
 § 1
 1. Geltungsbereich
-Dieses Dekret gilt für alle Verfahren der Rechtspflege einschliesslich des Strafbefehlsverfahrens sowie des Vorverfahrens in Strafsachen.
-2
-Die in diesem Dekret verwendeten Personenbezeichnungen beziehen sich auf beide
+1 Dieses Dekret gilt für alle Verfahren der Rechtspflege einschliesslich des Strafbefehlsverfahrens sowie des Vorverfahrens in Strafsachen.
+2 Die in diesem Dekret verwendeten Personenbezeichnungen beziehen sich auf beide
 Geschlechter. *
-1
-
 § 2
 2. Subsidiäres Recht
-1
-Art. 95 Abs. 1 und 2 ZPO gelten für alle Verfahren, für die nichts Besonderes bestimmt ist.
+1 Art. 95 Abs. 1 und 2 ZPO gelten für alle Verfahren, für die nichts Besonderes bestimmt ist.
 
 1)
 2)
@@ -55,39 +51,30 @@ Entscheidgebühren in Zivil- und Strafsachen sowie Gerichts- und
 Staatsgebühren in Verwaltungssachen
 § 3
 1. Bemessung
-1
-Die in der Sache zuständige Instanz bemisst die Pauschale für das Schlichtungsverfahren, die Entscheidgebühr in Zivil- und Strafsachen sowie die Gerichts- oder
+1 Die in der Sache zuständige Instanz bemisst die Pauschale für das Schlichtungsverfahren, die Entscheidgebühr in Zivil- und Strafsachen sowie die Gerichts- oder
 Staatsgebühr in Verwaltungssachen innerhalb des vorgeschriebenen Rahmens nach
 dem Zeitaufwand und der Bedeutung der Sache.
-2
-In ausserordentlich zeitraubenden Fällen oder bei mutwilligem oder trölerischem
+2 In ausserordentlich zeitraubenden Fällen oder bei mutwilligem oder trölerischem
 Verhalten einer Partei kann die Pauschale für das Schlichtungsverfahren, die Entscheidgebühr in Zivil- und Strafsachen sowie die Gerichts- oder Staatsgebühr in
 Verwaltungssachen bis auf das Doppelte des vorgesehenen Höchstbetrages bemessen werden.
-3
-Bedeutet die Pauschale für das Schlichtungsverfahren, die Entscheidgebühr in
+3 Bedeutet die Pauschale für das Schlichtungsverfahren, die Entscheidgebühr in
 Zivil- und Strafsachen sowie die Gerichts- oder Staatsgebühr in Verwaltungssachen
 für die zahlungspflichtige Person eine untragbare Härte, kann sie angemessen reduziert werden.
 § 4
 2. Streitwert
 1
 Für die Berechnung des Streitwerts gilt die ZPO.
-2
-…
-3
-…
-4
-…
+2…
+3…
+4…
 § 5
 3. Gebühr für Akteneinsicht
-1
-Dritten, denen Akteneinsicht gewährt wird, kann dafür eine Gebühr von bis zu
+1 Dritten, denen Akteneinsicht gewährt wird, kann dafür eine Gebühr von bis zu
 Fr. 390.– auferlegt werden. *
-2
-Spart der Dritte durch die Akteneinsicht erhebliche Kosten, namentlich wenn er in
+2 Spart der Dritte durch die Akteneinsicht erhebliche Kosten, namentlich wenn er in
 vom Staat bezahlte Expertisen Einblick erhält, so kann die Gebühr bis auf
 Fr. 6'510.– erhöht werden. *
-3
-Vorbehalten bleiben die Bestimmungen des Bundesrechts über die Gewährung
+3 Vorbehalten bleiben die Bestimmungen des Bundesrechts über die Gewährung
 unentgeltlicher Akteneinsicht an Sozialversicherungsträger.
 
 2
@@ -96,7 +83,7 @@ unentgeltlicher Akteneinsicht an Sozialversicherungsträger.
 2.1.1. Zivilsachen
 § 6*
 1. Verfahren vor den Schlichtungsbehörden *
-Die Pauschalen für das Schlichtungsverfahren betragen
+1 Die Pauschalen für das Schlichtungsverfahren betragen
 a)
 bei Erledigung der Streitsache durch Klageanerkennung,
 Vergleich oder Klagerückzug
@@ -107,12 +94,9 @@ Fr. 50.– bis Fr. 300.–
 c)
 für ein Urteil oder einen Urteilsvorschlag
 Fr. 100.– bis Fr. 500.–
-1
-
 § 7
 2. Ordentliches und vereinfachtes Verfahren *
-1
-Der Grundansatz der Gerichtsgebühr beträgt: *
+1 Der Grundansatz der Gerichtsgebühr beträgt: *
 Streitwert in Fr.
 
 Grundansatz Fr.:
@@ -161,108 +145,82 @@ bis 6'500.–
 
 28'270.– + 0,3 % des Strw.
 
-2
+2…
+3 Erfordert das Verfahren ausserordentliche Aufwendungen, kann der Grundansatz
 
-…
-Erfordert das Verfahren ausserordentliche Aufwendungen, kann der Grundansatz
 um bis zu 50 % erhöht, bei nur geringen Aufwendungen um bis zu 50 % vermindert
 werden.
-4
-In nicht vermögensrechtlichen Streitsachen beträgt die Entscheidgebühr Fr. 500.–
+4 In nicht vermögensrechtlichen Streitsachen beträgt die Entscheidgebühr Fr. 500.–
 bis Fr. 10'000.–. *
-5
-Sind im gleichen Verfahren vermögensrechtliche und nicht vermögensrechtliche
+5 Sind im gleichen Verfahren vermögensrechtliche und nicht vermögensrechtliche
 Ansprüche zu beurteilen, so gilt der höhere der beiden Gebührenrahmen.
-3
 
 3
 
 221.150
-6
+6 Die Festsetzung familienrechtlicher Unterhalts- und Unterstützungsbeiträge sowie
 
-Die Festsetzung familienrechtlicher Unterhalts- und Unterstützungsbeiträge sowie
 partnerschaftsrechtlicher Unterhaltsbeiträge gelten ebenso wie der Vorsorgeausgleich bei Scheidung und bei Auflösung der eingetragenen Partnerschaft als nicht
 vermögensrechtliche Streitsachen. Für güterrechtliche Ansprüche gelten dagegen die
 Absätze 1, 3 und 5. *
 § 8*
 3. Summarisches Verfahren *
-1
-Die Entscheidgebühr für die Durchführung des summarischen Verfahrens beträgt
+1 Die Entscheidgebühr für die Durchführung des summarischen Verfahrens beträgt
 Fr. 500.– bis Fr. 12'000.–. *
 § 9
 
 …
 
 § 10 * 4. Revision
-Die Entscheidgebühr für die Behandlung eines Revisionsgesuches beträgt Fr. 200.–
+1 Die Entscheidgebühr für die Behandlung eines Revisionsgesuches beträgt Fr. 200.–
 bis Fr. 10'000.–.
-
-1
-
 § 11
 5. Rechtsmittelverfahren
-Die Entscheidgebühr für das Berufungsverfahren und das Beschwerdeverfahren
-vor dem Obergericht bemisst sich unter Vorbehalt von Absatz 1bis nach den für das
+1 Die Entscheidgebühr für das Berufungsverfahren und das Beschwerdeverfahren
+vor dem Obergericht bemisst sich unter Vorbehalt von Absatz 1 bis nach den für das
 erstinstanzliche Verfahren geltenden Vorschriften.
-1bis
-Die Entscheidgebühr für das Beschwerdeverfahren vor dem Obergericht gegen
+1bis Die Entscheidgebühr für das Beschwerdeverfahren vor dem Obergericht gegen
 ein Urteil der Schlichtungsbehörde beträgt Fr. 200.– bis Fr. 1'800.–.
-2
-Die Entscheidgebühr für das Beschwerdeverfahren gegen einen prozessleitenden
+2 Die Entscheidgebühr für das Beschwerdeverfahren gegen einen prozessleitenden
 Entscheid beträgt Fr. 200.– bis Fr. 1'800.–. *
-3
-Die Entscheidgebühr für das Beschwerdeverfahren gegen ein Schiedsgerichtsurteil
+3 Die Entscheidgebühr für das Beschwerdeverfahren gegen ein Schiedsgerichtsurteil
 beträgt Fr. 200.– bis Fr. 10'000.–. *
-1
-
 § 12 * 6. Urteilserläuterung und -berichtigung
-1
-Für das Verfahren der Urteilserläuterung und -berichtigung kann eine Entscheidgebühr von Fr. 200.– bis Fr. 1'000.– erhoben werden, sofern das Gesuch abgewiesen
+1 Für das Verfahren der Urteilserläuterung und -berichtigung kann eine Entscheidgebühr von Fr. 200.– bis Fr. 1'000.– erhoben werden, sofern das Gesuch abgewiesen
 wird. Wird das Gesuch gutgeheissen, so wird keine Gebühr erhoben.
 § 13
 7. Gerichtskosten, Kürzung und Verzicht
-Wird ein Verfahren nicht vollständig durchgeführt, namentlich wenn es gegenstandslos oder durch Klagerückzug oder -anerkennung oder durch Vergleich beendet
+1 Wird ein Verfahren nicht vollständig durchgeführt, namentlich wenn es gegenstandslos oder durch Klagerückzug oder -anerkennung oder durch Vergleich beendet
 wird, kann auf die Erhebung von Gerichtskosten ganz oder teilweise verzichtet werden. *
-2
-Dies gilt auch in familienrechtlichen Verfahren und in Verfahren gemäss PartG,
+2 Dies gilt auch in familienrechtlichen Verfahren und in Verfahren gemäss PartG,
 wenn eine Vereinbarung genehmigt wird. *
-3
-Wenn das Urteil nicht begründet werden muss, reduzieren sich die Entscheidgebühren um 25 %.
-1
-
+3 Wenn das Urteil nicht begründet werden muss, reduzieren sich die Entscheidgebühren um 25 %.
 4
 
 221.150
 § 14 * 8. Nichtstreitige Rechtssachen
-Für Zivilsachen, die nicht in einem in der Zivilprozessordnung vorgesehenen Verfahren erledigt werden, beträgt die Entscheidgebühr Fr. 300.– bis Fr. 2'500.–. *
-2
-Vorbehalten bleiben folgende Gebührenansätze:
+1 Für Zivilsachen, die nicht in einem in der Zivilprozessordnung vorgesehenen Verfahren erledigt werden, beträgt die Entscheidgebühr Fr. 300.– bis Fr. 2'500.–. *
+2 Vorbehalten bleiben folgende Gebührenansätze:
 a) * Behandlung von öffentlichen Inventaren:
 Fr. 200.– bis Fr. 2'000.–
-b) * Hinterlegung, Wiederaushändigung oder Übermittlung
-an eine andere Behörde einer letztwilligen Verfügung,
-eines Erbvertrages, eines Vorsorgeauftrages oder einer
-Patientenverfügung einmalig:
-Fr. 50.–
+b) * Hinterlegung einer letztwilligen Verfügung, eines Erbvertrags, eines Ehevertrags, eines Vermögensvertrags
+bei eingetragener Partnerschaft, eines Vorsorgeauftrags
+oder einer Patientenverfügung:
+Fr. 100.–
 c) * gerichtliche Aufzeichnung einer letztwilligen Verfügung:
 Fr. 100.– bis Fr. 300.–
 d) * Ausstellung eines Handlungsfähigkeitszeugnisses:
 Fr. 40.–
-3
-Bei einfachen Entscheiden und Vorkehren kann im Kindes- und Erwachsenenschutzrecht ganz oder teilweise auf die Erhebung einer Entscheidgebühr verzichtet
+3 Bei einfachen Entscheiden und Vorkehren kann im Kindes- und Erwachsenenschutzrecht ganz oder teilweise auf die Erhebung einer Entscheidgebühr verzichtet
 werden. *
-1
 
 2.1.2. Strafsachen
 § 15 * 1. Strafbefehlsverfahren und Anklagen *
-1
-Die Gebühr für das Strafbefehlsverfahren einschliesslich des Vorverfahrens beträgt
+1 Die Gebühr für das Strafbefehlsverfahren einschliesslich des Vorverfahrens beträgt
 inklusive der Kanzleiaufwendungen Fr. 200.– bis Fr. 10'000.–. *
-1bis
-Die Gebühr für Anklagen einschliesslich des Vorverfahrens und inklusive der
+1bis Die Gebühr für Anklagen einschliesslich des Vorverfahrens und inklusive der
 Kanzleiaufwendungen beträgt Fr. 300.– bis Fr. 15'000.–. *
-2
-Für die Tatbestandsaufnahme durch die Kantonspolizei bei Strassenverkehrsunfällen werden dabei pauschal berechnet:
+2 Für die Tatbestandsaufnahme durch die Kantonspolizei bei Strassenverkehrsunfällen werden dabei pauschal berechnet:
 a)
 bei Einsätzen bis drei Stunden Dauer:
 1.
@@ -277,22 +235,19 @@ am Tag (Einsatzbeginn ab 6.00 Uhr): Fr. 420.–
 in der Nacht (Einsatzbeginn ab 20.00 Uhr): Fr. 520.–
 c)
 für den Beizug der Unfallgruppe zusätzlich Fr. 520.–
-3
-Im Jugendstrafverfahren beträgt die Gebühr inklusive der Kanzleiaufwendungen
+3 Im Jugendstrafverfahren beträgt die Gebühr inklusive der Kanzleiaufwendungen
 Fr. 30.– bis Fr. 150.–. *
 § 16 * 2. Verfahren vor Zwangsmassnahmengericht *
-1
-Das Zwangsmassnahmengericht kann in Entscheiden, die es auf Antrag der angeschuldigten oder angeklagten Person oder auf Antrag Dritter fällt, eine Gebühr von
+1 Das Zwangsmassnahmengericht kann in Entscheiden, die es auf Antrag der angeschuldigten oder angeklagten Person oder auf Antrag Dritter fällt, eine Gebühr von
 Fr. 100.– bis Fr. 500.– erheben. *
 
 5
 
 221.150
 § 17 * 3. Verfahren vor Bezirksgericht *
-Die Gerichtsgebühr für das Strafverfahren vor dem Einzelgericht oder vor dem
+1 Die Gerichtsgebühr für das Strafverfahren vor dem Einzelgericht oder vor dem
 Bezirksgericht beträgt Fr. 300.– bis Fr. 20'000.–. *
-2
-Für die Tatbestandsaufnahme durch die Kantonspolizei bei Strassenverkehrsunfällen werden dabei pauschal berechnet:
+2 Für die Tatbestandsaufnahme durch die Kantonspolizei bei Strassenverkehrsunfällen werden dabei pauschal berechnet:
 a)
 bei Einsätzen bis drei Stunden Dauer:
 1.
@@ -307,30 +262,20 @@ am Tag (Einsatzbeginn ab 6.00 Uhr): Fr. 420.–
 in der Nacht (Einsatzbeginn ab 20.00 Uhr): Fr. 520.–
 c)
 für den Beizug der Unfallgruppe zusätzlich Fr. 520.–
-3
-Im Jugendstrafverfahren beträgt die Gebühr Fr. 200.– bis Fr. 5'000.–. *
-1
-
+3 Im Jugendstrafverfahren beträgt die Gebühr Fr. 200.– bis Fr. 5'000.–. *
 § 18 * 4. Verfahren vor Obergericht
-Die Gerichtsgebühr für das Berufungsverfahren und das Beschwerdeverfahren
+1 Die Gerichtsgebühr für das Berufungsverfahren und das Beschwerdeverfahren
 beträgt Fr. 200.– bis Fr. 20'000.–, im Jugendstrafverfahren Fr. 200.– bis Fr. 2'500.–
 .*
-2
-…*
-1
-
+2…*
 § 19 * 5. Verkürztes Verfahren
-1
-Wird ein Verfahren nicht vollständig durchgeführt, namentlich wenn die Einsprache gegen einen Strafbefehl oder ein Rechtsmittel zurückgezogen wird, kann die
+1 Wird ein Verfahren nicht vollständig durchgeführt, namentlich wenn die Einsprache gegen einen Strafbefehl oder ein Rechtsmittel zurückgezogen wird, kann die
 Gerichtsgebühr bis auf Fr. 200.– gesenkt werden. *
 § 20 * 6. Entscheide nach der Urteilsfällung
-Die Gebühr für richterliche Entscheide nach der Urteilsfällung beträgt Fr. 200.– bis
+1 Die Gebühr für richterliche Entscheide nach der Urteilsfällung beträgt Fr. 200.– bis
 Fr. 20'000.–. *
-1
-
 § 21 * 7. Revisionsverfahren *
-1
-Wird ein Revisionsgesuch abgewiesen, beträgt die Gerichtsgebühr Fr. 150.– bis
+1 Wird ein Revisionsgesuch abgewiesen, beträgt die Gerichtsgebühr Fr. 150.– bis
 Fr. 10'000.–, im Jugendstrafverfahren Fr. 100.– bis Fr. 800.–. *
 
 6
@@ -340,82 +285,67 @@ Fr. 10'000.–, im Jugendstrafverfahren Fr. 100.– bis Fr. 800.–. *
 2.1.3. Verwaltungsrechtspflege
 § 22
 1. Gebührenrahmen
-1
-In der Verwaltungsrechtspflege betragen die Staatsgebühren: *
+1 In der Verwaltungsrechtspflege betragen die Staatsgebühren: *
 a) * in den Beschwerdeverfahren vor Verwaltungsbehörden: Fr. 200.– bis
 Fr. 5'000.–
 b) * für das Verfahren vor dem Spezialverwaltungsgericht: Fr. 200.– bis
-Fr.15'000.–
+Fr. 15'000.–
 c) * für das Verfahren vor dem Verwaltungsgericht sowie für das sozialversicherungsrechtliche Schiedsgerichtsverfahren: Fr. 500.– bis Fr. 30'000.–
 d) * …
 e) * für das Verfahren vor dem Versicherungsgericht: Fr. 200.– bis Fr. 1'000.–
-2
-Das Verwaltungsgericht kann in den bei ihm hängigen Fällen die von der Vorinstanz festgesetzten Gebühren reduzieren. *
+2 Das Verwaltungsgericht kann in den bei ihm hängigen Fällen die von der Vorinstanz festgesetzten Gebühren reduzieren. *
 § 23
 2. Verkürztes Verfahren
-1
-Wird ein Verfahren nicht vollständig durchgeführt, namentlich wenn es ohne Sachentscheid beendet wird, kann auf die Erhebung einer Staatsgebühr verzichtet werden.
+1 Wird ein Verfahren nicht vollständig durchgeführt, namentlich wenn es ohne Sachentscheid beendet wird, kann auf die Erhebung einer Staatsgebühr verzichtet werden.
 
 2.1.4. Aufsichtsrechtliches Verfahren
 § 24
 Gebührenerhebung
-Für das aufsichtsrechtliche Verfahren kann bei mutwilliger Anzeige oder Beschwerdeführung sowie bei Ausfällung einer Disziplinarstrafe oder Anordnung einer
+1 Für das aufsichtsrechtliche Verfahren kann bei mutwilliger Anzeige oder Beschwerdeführung sowie bei Ausfällung einer Disziplinarstrafe oder Anordnung einer
 Massnahme eine Gebühr von Fr. 200.– bis Fr. 2'000.– erhoben werden. *
-2
-…
-1
+2…
 
 2.2. Kanzleigebühr
 § 25
 1. Für verwaltungsrechtliche Entscheide
-In verwaltungsrechtlichen Verfahren wird für die Ausfertigung und die Zustellung
+1 In verwaltungsrechtlichen Verfahren wird für die Ausfertigung und die Zustellung
 des Endentscheides und der gesondert weiterziehbaren Zwischenentscheide eine
 Kanzleigebühr erhoben.
-2
-Gebührenpflichtig sind die Originalausfertigung für die entscheidende Behörde
+2 Gebührenpflichtig sind die Originalausfertigung für die entscheidende Behörde
 sowie je eine Kopie für jede Partei, die Vertreter und die Vorinstanz bei Rechtsmittelverfahren, ferner die Umschläge für den Versand als Gerichtsurkunde.
-1
 
 7
 
 221.150
-3
-
-Der Regierungsrat bestimmt durch Verordnung die Gebührenansätze 1).
+3 Der Regierungsrat bestimmt durch Verordnung die Gebührenansätze 1).
 
 § 26
 2. Für andere Verrichtungen
-1
-Für die Erstellung von Abschriften, Auszügen, Duplikaten, Kopien sowie für aufwendige Nachforschungen in Registern, Akten usw. wird eine Kanzleigebühr erhoben.
-2
-Der Regierungsrat bestimmt durch Verordnung die Gebührenansätze 2).
+1 Für die Erstellung von Abschriften, Auszügen, Duplikaten, Kopien sowie für aufwendige Nachforschungen in Registern, Akten usw. wird eine Kanzleigebühr erhoben.
+2 Der Regierungsrat bestimmt durch Verordnung die Gebührenansätze 2).
 § 27
 3. Verzicht auf die Kanzleigebühr
-1
-In Verfahren der Verwaltungsrechtspflege und in aufsichtsrechtlichen Verfahren,
+1 In Verfahren der Verwaltungsrechtspflege und in aufsichtsrechtlichen Verfahren,
 für die keine Gerichts- oder Staatsgebühr erhoben wird, kann auf die Erhebung der
 Kanzleigebühren verzichtet werden.
 
 2.3. Auslagen im Verfahren der Verwaltungsrechtspflege
 § 28
 1. Barauslagen
-1
-Die Barauslagen umfassen die im Verfahren entstandenen Kosten, namentlich für
+1 Die Barauslagen umfassen die im Verfahren entstandenen Kosten, namentlich für
 Porti, Telefone, Reisen und Verpflegung, Entschädigungen an Zeugen und Sachverständige, Publikationskosten usw.
 
 2.4. Entschädigung der Zeugen, Auskunftspersonen und
 Sachverständigen
 § 29
 2. Entschädigung der Zeugen und Auskunftspersonen
-Die Zeugen erhalten für das Erscheinen vor einer Behörde folgende Entschädigungen:
+1 Die Zeugen erhalten für das Erscheinen vor einer Behörde folgende Entschädigungen:
 a) * für die Zeitversäumnis einschliesslich der Reisezeit: Fr. 13.– pro Stunde;
 b) * für nachgewiesenen Lohn- oder Verdienstausfall kann an Stelle der Entschädigung gemäss lit. a eine solche von bis zu Fr. 65.– pro Stunde ausgerichtet
 werden;
 c)
 eine Spesenentschädigung nach den für Dienstreisen des Staatspersonals geltenden Bestimmungen 3).
-2
-Auskunftspersonen erhalten eine Entschädigung nach denselben Ansätzen, in besonderen Fällen kann davon abgesehen werden.
-1
+2 Auskunftspersonen erhalten eine Entschädigung nach denselben Ansätzen, in besonderen Fällen kann davon abgesehen werden.
 
 1)
 2)
@@ -430,9 +360,8 @@ SAR 165.170; SAR 165.171
 221.150
 § 30
 3. Entschädigung der Sachverständigen und Dolmetscher
-Die entscheidende Behörde bestimmt die Entschädigung der Sachverständigen und
+1 Die entscheidende Behörde bestimmt die Entschädigung der Sachverständigen und
 Übersetzerinnen und Übersetzer.
-1
 
 3. …
 § 31
@@ -442,29 +371,24 @@ Die entscheidende Behörde bestimmt die Entschädigung der Sachverständigen und
 4. Kosten bei Einstellungs- und
 Nichtanhandnahmeverfügungen *
 § 32 * Gebühr für das Vorverfahren
-1
-Kostenpflichtigen Beschuldigten, Privatklägern oder antragstellenden Personen
+1 Kostenpflichtigen Beschuldigten, Privatklägern oder antragstellenden Personen
 kann die Staatsanwaltschaft mit dem Erlass einer Einstellungs- oder Nichtanhandnahmeverfügung eine Gebühr von Fr. 200.– bis Fr. 10'000.– inklusive der Kanzleiaufwendungen auferlegen. *
-2
-Im Jugendstrafverfahren beträgt die Gebühr inklusive der Kanzleiaufwendungen
+2 Im Jugendstrafverfahren beträgt die Gebühr inklusive der Kanzleiaufwendungen
 Fr. 30.– bis Fr. 150.–. *
 
 5. Schlussbestimmungen
 § 33
 1. Anpassung an die Teuerung
-1
-Der Regierungsrat kann die frankenmässig festgesetzten Beträge durch Verordnung der Teuerung anpassen.
+1 Der Regierungsrat kann die frankenmässig festgesetzten Beträge durch Verordnung der Teuerung anpassen.
 § 34
 2. Aufhebung bisherigen Rechts
-1
-Mit dem Inkrafttreten dieses Dekretes sind alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere das Dekret über die Gebühren in Zivil- und Strafsachen und die Entschädigung der Parteien, Zeugen und Sachverständigen vom 9.
-Januar 1968 1), sowie das Dekret über die Gebühren und Entschädigungen in den
+1 Mit dem Inkrafttreten dieses Dekretes sind alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere das Dekret über die Gebühren in Zivil- und Strafsachen und die Entschädigung der Parteien, Zeugen und Sachverständigen vom
+9. Januar 1968 1), sowie das Dekret über die Gebühren und Entschädigungen in den
 Verfahren gemäss Gesetz über die Verwaltungsrechtspflege vom 14. Oktober
 1969 2).
 § 35
 3. Übergangsbestimmung
-1
-Für Verfahren, die nach altem Verfahrensrecht durchgeführt werden, gelten die
+1 Für Verfahren, die nach altem Verfahrensrecht durchgeführt werden, gelten die
 bisherigen Bestimmungen dieses Dekretes.
 1)
 2)
@@ -475,14 +399,11 @@ AGS Bd. 7 S. 350; Bd. 8 S. 70
 9
 
 221.150
-2
-
-…
+2…
 
 § 36
 4. Inkrafttreten
-1
-Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt zusammen mit
+1 Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt zusammen mit
 dem Zivilrechtspflegegesetz vom 18. Dezember 1984 in Kraft.
 
 Aarau, den 24. November 1987
@@ -843,6 +764,7 @@ Beschluss
 08.12.2015
 08.12.2015
 08.12.2015
+27.06.2017
 
 12
 
@@ -863,6 +785,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2018
 
 Element
 § 14 Abs. 2, lit. b)
@@ -881,6 +804,7 @@ Element
 § 22 Abs. 1, lit. d)
 § 22 Abs. 1, lit. e)
 § 24 Abs. 1
+§ 14 Abs. 2, lit. b)
 
 Änderung
 geändert
@@ -897,6 +821,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 
@@ -917,6 +842,7 @@ AGS 2015/6-32
 AGS 2015/6-32
 AGS 2015/6-32
 AGS 2015/6-32
+AGS 2017/9-11
 
 221.150
 
@@ -946,6 +872,7 @@ Element
 § 14
 § 14 Abs. 1
 § 14 Abs. 2, lit. a)
+§ 14 Abs. 2, lit. b)
 § 14 Abs. 2, lit. b)
 § 14 Abs. 2, lit. b)
 § 14 Abs. 2, lit. c)
@@ -983,7 +910,6 @@ Element
 § 22 Abs. 1
 § 22 Abs. 1, lit. a)
 § 22 Abs. 1, lit. b)
-§ 22 Abs. 1, lit. b)
 
 Beschluss
 10.11.1998
@@ -1012,6 +938,7 @@ Beschluss
 08.12.2015
 06.12.2011
 08.12.2015
+27.06.2017
 08.12.2015
 06.12.2011
 08.12.2015
@@ -1047,7 +974,6 @@ Beschluss
 20.11.2002
 08.12.2015
 06.12.2011
-08.12.2015
 
 Inkrafttreten
 01.01.1999
@@ -1076,6 +1002,7 @@ Inkrafttreten
 01.01.2016
 01.01.2013
 01.01.2016
+01.01.2018
 01.01.2016
 01.01.2013
 01.01.2016
@@ -1111,7 +1038,6 @@ Inkrafttreten
 01.01.2003
 01.01.2016
 01.01.2013
-01.01.2016
 
 Änderung
 eingefügt
@@ -1136,6 +1062,7 @@ totalrevidiert
 geändert
 geändert
 totalrevidiert
+geändert
 geändert
 geändert
 geändert
@@ -1170,7 +1097,6 @@ totalrevidiert
 geändert
 totalrevidiert
 Titel geändert
-geändert
 geändert
 geändert
 geändert
@@ -1204,6 +1130,7 @@ AGS 2015/6-32
 AGS 2015/6-32
 AGS 2012/6-4
 AGS 2015/6-32
+AGS 2017/9-11
 AGS 2015/6-32
 AGS 2012/6-4
 AGS 2015/6-32
@@ -1239,12 +1166,12 @@ AGS 2015/6-32
 AGS 2002 S. 442
 AGS 2015/6-32
 AGS 2012/6-4
-AGS 2015/6-32
 
 13
 
 221.150
 Element
+§ 22 Abs. 1, lit. b)
 § 22 Abs. 1, lit. c)
 § 22 Abs. 1, lit. d)
 § 22 Abs. 1, lit. d)
@@ -1266,6 +1193,7 @@ Titel 4.
 
 Beschluss
 08.12.2015
+08.12.2015
 06.12.2011
 08.12.2015
 06.12.2011
@@ -1283,6 +1211,7 @@ Beschluss
 25.11.2014
 
 Inkrafttreten
+01.01.2016
 01.01.2016
 01.01.2013
 01.01.2016
@@ -1303,6 +1232,7 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1319,6 +1249,7 @@ geändert
 eingefügt
 
 AGS Fundstelle
+AGS 2015/6-32
 AGS 2015/6-32
 AGS 2012/6-4
 AGS 2015/6-32
