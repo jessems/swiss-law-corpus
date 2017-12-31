@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.271"
 title: "Verordnung über das Nachlassinventar"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.271/versions/1636/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.271/versions/3767/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/120"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über das Nachlassinventar
 
-Vom 22.11.2000 (Stand 01.01.2013)
+Vom 22.11.2000 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 276 Abs. 2 des Steuergesetzes (StG) vom 15. Dezember 1998[^1] und § 76 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. März 1911[^2],
+gestützt auf § 276 Abs. 2 des Steuergesetzes (StG) vom 15. Dezember 1998[^1] und § 69 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. Juni 2017[^2], \*
 
 beschliesst:
 
@@ -180,18 +180,20 @@ Pfirter
 | 30.05.2012 | 01.01.2013 | § 6 Abs. 1, lit. b) | geändert | 2012/6-07 |
 | 30.05.2012 | 01.01.2013 | § 9 Abs. 1 | geändert | 2012/6-07 |
 | 30.05.2012 | 01.01.2013 | § 16 Abs. 2 | geändert | 2012/6-07 |
+| 27.09.2017 | 01.01.2018 | Ingress | geändert | 2017/9-15 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.11.2000 | 01.01.2001 | Erstfassung | 2000 S. 322 |
+| Ingress | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
 | § 6 Abs. 1, lit. b) | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 9 Abs. 1 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 16 Abs. 2 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 18 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S.423 |
 
 [^1]: SAR 651.100
-[^2]: SAR 210.100
+[^2]: SAR 210.300
 [^3]: SR 210
 [^4]: AGS Bd. 12 S. 719; aufgehoben (AGS 2000 S. 327)
