@@ -1,92 +1,98 @@
 ---
 jurisdiction: "GR"
 number: "850.110"
-title: "Verordnung über die amtlichen Schätzungen"
+title: "Verordnung über die amtlichen Immobilienbewertungen"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/41112/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/41116/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7874"
 format: "pdf"
 ---
 
 850.110
 
-Ordinanza sulle stime ufficiali (OStim)
-del 19 dicembre 2006 (stato 1 gennaio 2016)
+Ordinanza sulle valutazioni immobiliari ufficiali (OVI)
+del 26 settembre 2017 (stato 1 gennaio 2018)
 
-emanata dal Governo il 19 dicembre 2006
-visto l'art. 4 della legge sulle stime ufficiali 1)
+emanata dal Governo il 26 settembre 2017
+visto l'art. 45 cpv. 1 della Costituzione cantonale1)
 
-1. Disposizioni generali
+1. Autorità
 Art. 1
-Campo d'applicazione
+Organizzazione
 1
-La presente ordinanza si applica a tutti gli oggetti di stima secondo l'articolo 2 della
-legge sulle stime ufficiali.
+In aggiunta all'ubicazione di Coira, l'Ufficio gestisce sedi esterne a Davos, Ilanz,
+Thusis, Samedan e Scuol.
 2
-Per i fondi i cui proprietari o usufruttuari sono esonerati dalle imposte sull'utile e
-sul capitale, nonché dall'imposta supplementare, vengono di principio stimati solo il
-valore a nuovo e quello attuale. Su richiesta vengono rilevati anche il valore reale, il
-valore di reddito e quello commerciale.
+L'Ufficio stabilisce l'ordine delle valutazioni di revisione da effettuare nei singoli
+comuni.
+
+2. Esecuzione delle valutazioni
 Art. 2
 Basi
 1
-Per la stima vanno osservati in particolare:
+In aggiunta alla legge sulle valutazioni immobiliari ufficiali è necessario tenere
+conto in particolare delle seguenti basi:
 a)
 la legge federale sul diritto fondiario rurale2) e la relativa ordinanza3);
 b)
-gli atti normativi sull'Assicurazione fabbricati;
+gli atti normativi concernenti l'Assicurazione fabbricati nonché l'accordo di
+prestazioni stipulato dall'Ufficio con l'Assicurazione fabbricati 4);
 c)
-gli atti normativi sulla polizia del fuoco;
+gli atti normativi concernenti la protezione antincendio 5);
 d)
 le prescrizioni edilizie e di pianificazione cantonali e comunali;
 e)
-la legislazione cantonale sulle imposte;
-f)
-la legislazione forestale cantonale;
-g)
-le relative raccomandazioni e norme di associazioni professionali;
-h)
-le istruzioni del Dipartimento competente concernenti la stima di fondi boschivi;
-i)
-le direttive sulle stime dell'Ufficio competente.
+la legislazione cantonale sulle imposte 6);
 
 1)
 2)
 3)
+4)
+5)
+6)
 
-CSC 850.100
+CSC 110.100
 RS 211.412.11
 RS 211.412.110
+CSC 830.100, 830.110 e disposizioni complementari all'ordinanza
+CSC 840.100, 840.110
+CSC 720.000
 
 * Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 850.110
-Art. 3
+f)
+g)
 
-Regole per la stima
-1. In generale
+la legislazione cantonale sulle foreste 1) nonché le direttive sulla stima dei valori forestali della Società forestale svizzera;
+le relative raccomandazioni e norme di associazioni professionali 2).
+
+Art. 3
+Valutazione per singolo oggetto
 1
-Ogni fondo deve essere stimato singolarmente e ogni stima deve essere notificata
-singolarmente.
+Ogni oggetto di valutazione deve essere valutato singolarmente e ogni valutazione
+deve essere notificata singolarmente.
 2
-Più fondi appartenenti agli stessi proprietari che dal profilo economico costituiscono un'unità d'esercizio, devono di regola essere stimati globalmente. Il valore globale deve essere ripartito tra i singoli fondi in ragione del loro valore, in caso di im pianti idroelettrici e di trasporto ciò deve avvenire per comune.
-3
-In caso di stime singole i risultati delle stime devono essere di regola comunicati
-entro 20 giorni dall'esecuzione.
+Più oggetti di valutazione appartenenti agli stessi proprietari che dal profilo econo mico costituiscono un'unità d'esercizio, di regola devono essere valutati nel complesso. I valori devono essere distribuiti sui singoli fondi. Fanno eccezione impianti di
+trasporto, impianti per la produzione, la trasmissione e la distribuzione di energia,
+per i quali i valori di reddito e i valori commerciali vengono ripartiti pro quota tra i
+comuni interessati.
 Art. 4
-2. Fattori determinanti
+Fattori determinanti
 1
-Per la stima si devono considerare tutti i fattori che influiscono sul valore in questione, segnatamente:
+Per la determinazione del valore conformemente all'articolo 10 capoverso 1 della
+legge devono essere tenuti in considerazione tutti i fattori che influiscono sul valore,
+in particolare:
 a)
 il genere di costruzione, l'età, lo stato e la destinazione dei fabbricati;
 b)
-il numero, le dimensioni, la sistemazione, lo stato, la funzionalità, il reddito,
-l'attrezzatura di base e l'isolamento dei singoli locali;
+il numero, la dimensione, la strutturazione, lo stato, l'isolamento termico e
+acustico, la funzionalità e il reddito dei singoli locali;
 c)
-i diritti e gli oneri di diritto privato e pubblico;
+i diritti e gli oneri di diritto privato e pubblico (restrizioni della proprietà/limitazioni d'uso e condizioni);
 d)
 il clima, la posizione e le condizioni del traffico, il grado di urbanizzazione
 grazie ad accessi, i collegamenti ferroviari e stradali, la vicinanza ad aeroporti,
@@ -98,156 +104,96 @@ f)
 l'idoneità a scopi di abitazione, di vacanza o commerciali;
 g)
 il pregiudizio causato da rumori, odori, fumo, polvere, radiazioni, materiale
-contaminato, nonché da privazione di luce e sole;
+contaminato nonché da privazione di luce e sole;
 h)
-la funzionalità di impianti e attrezzature destinati esclusivamente o prevalente mente a scopi industriali, la possibilità di alienazione o di altro uso;
+la funzionalità di impianti e attrezzature destinati esclusivamente o prevalente mente a scopi commerciali o industriali, la possibilità di alienazione o di altro
+uso;
 i)
 la forma, la topografia, l'estensione e la configurazione del terreno.
-2
-Per la valutazione è determinante lo stato degli oggetti al momento della stima.
-
-2. Organizzazione
-Art. 5 *
-
-Circondari di stima
-1. Suddivisione
-1
-Il Cantone viene suddiviso nei seguenti circondari di stima:
-a) * Circondario di stima 1: regioni Imboden (senza i Comuni di Flims e Trin),
-Landquart e Plessur;
+1)
+2)
 
 2
+
+CSC 920.100
+Società svizzera degli ingegneri e degli architetti (SIA), Unione svizzera degli esperti canto nali in materia di stime immobiliari (SVKG/USECE), Associazione svizzera dei fiduciari
+immobiliari (SVIT), Associazione svizzera dell'economia immobiliare (SVIT), Associazione svizzera valutatori immobiliari (SIV)
 
 850.110
-b) * Circondario di stima 2: regioni Moesa e Viamala, Comuni di Surses e
-Vaz/Obervaz;
-c) * Circondario di stima 3: regioni Albula (senza i Comuni di Surses e Vaz/Obervaz) e Prettigovia/Davos;
-d) * Circondario di stima 4: regione Surselva, Comuni di Flims e Trin;
-e) * Circondario di stima 5: regioni Bernina e Maloja (senza i Comuni di La PuntChamues-ch, Madulain, S-chanf e Zuoz);
-f) * Circondario di stima 6: regione Engiadina Bassa/Val Müstair, Comuni di La
-Punt-Chamues-ch, Madulain, S-chanf e Zuoz.
+2
+
+Per la determinazione del valore è decisivo lo stato degli oggetti di valutazione al
+momento della valutazione.
+Art. 5
+Investimenti essenziali
+1
+Sono considerati investimenti essenziali conformemente all'articolo 11 capoverso 1 lettera a della legge:
+a)
+nuove costruzioni a partire da 20 000 franchi;
+b)
+costruzioni annesse, trasformazioni, lavori di rinnovo o lavori di ampliamento,
+se l'importo incrementante il valore supera i 100 000 franchi per fabbricato e
+ammonta a più del 20 per cento del valore a nuovo indicizzato del fabbricato o
+se l'importo incrementante il valore per fabbricato supera i 500 000 franchi.
 Art. 6
-2. Competenza
-1
-I circondari di stima sono competenti per le stime degli oggetti situati nei loro circondari, fatta eccezione per gli impianti di trasporto e gli impianti idroelettrici.
-2
-Se un oggetto è situato in diversi circondari di stima, l'Ufficio stabilisce il circondario di stima competente.
-3
-L'Ufficio può incaricare gli organi di stima di eseguire stime anche in altri circondari.
-4
-L'Ufficio stabilisce l'ordine delle stime di revisione da effettuare per comune. *
-Art. 7
-Oggetti di stima particolari *
-1
-Per la stima di impianti di trasporto e di impianti idroelettrici è competente per tut to il territorio cantonale la Sezione per oggetti di stima particolari che è annessa
-all'Ufficio. *
-2
-Per la preparazione della stima e il rilevamento degli oggetti, l'Ufficio può disporre
-che debbano essere chiamati a consulto gli organi di stima nel cui circondario si trova l'impianto.
-Art. 8
-Commissioni di stima
-1
-Le stime vengono effettuate da una commissione cantonale di stima, composta da
-un capo commissione e di regola da uno stimatore comunale che esercita la funzione
-a titolo accessorio.
-2
-Se esistono valori di stima di fondi comparabili o se si tratta di fondi facilmente sti mabili o di scarso valore, la stima può essere effettuata da un solo membro della
-commissione.
-3
-Per le stime che richiedono cognizioni specifiche possono essere chiamati a consulto degli esperti.
-
-3
-
-850.110
-3. Esecuzione della stima
-Art. 9
-Introduzione
-1
-I proprietari, l'Assicurazione fabbricati dei Grigioni, le autorità fiscali cantonali e
-comunali possono richiedere in ogni momento, per iscritto e a proprie spese, una
-nuova stima del fondo al competente circondario di stima. *
-2
-Se i proprietari omettono di richiedere per il loro fabbricato la stima entro sei mesi
-dall'ultimazione di lavori edilizi importanti, il fondo deve essere stimato d'ufficio o
-su proposta del comune.
-3
-Sono considerati importanti i lavori di trasformazione e di rinnovo se l'importo impiegato per fabbricato: *
-a) * supera 100 000 franchi e ammonta a più del 15 per cento del valore a nuovo
-indicizzato del fabbricato;
-b) * supera 500 000 franchi.
-Art. 10
 Ispezione
 1
-La stima deve di regola essere eseguita sulla base di un'ispezione dell'oggetto di
-stima.
+In caso di valutazioni su richiesta di norma viene effettuata un'ispezione. Non vengono ispezionati oggetti di valutazione con un valore a nuovo inferiore a
+100 000 franchi.
 2
-In caso di fondi già stimati in precedenza l'ispezione ha luogo soltanto in caso di
-modifiche importanti o se nella vecchia stima il valore attuale corrisponde a meno
-del 65 percento del valore a nuovo rispettivamente la riduzione del valore ammonta
-a più del 35 percento.
-3
-Sono considerate modifiche importanti in particolare:
+In caso di valutazioni di revisione viene effettuata un'ispezione se è soddisfatta almeno una delle seguenti condizioni:
 a)
-mutamenti influenti sul valore come modifica della superficie della parcella,
-iscrizione di servitù o modifiche dell'azzonamento;
+il valore a nuovo indicizzato per oggetto di valutazione è superiore a 2 milioni
+di franchi (indice dei prezzi delle costruzioni nell'edilizia Svizzera orientale);
 b)
-passaggio dalla proprietà individuale alla comproprietà o alla proprietà per
-piani;
+nell'ultima valutazione il valore attuale di un fabbricato è inferiore al 65 per
+cento del valore a nuovo e il valore a nuovo è superiore a 100 000 franchi;
 c)
-cambiamenti di destinazione.
-4
-Nel singolo caso concreto il capo circondario decide in base alla situazione se e in
-quale misura ha luogo un'ispezione.
-5
-In caso di ispezione gli organi di stima devono avere accesso a tutti i locali.
-
-4. Valori di stima
-4.1. VALORE A NUOVO E VALORE ATTUALE
-Art. 11
-
+dall'ultima ispezione sono stati spesi più di 100 000 franchi per oggetto di valutazione;
+d)
+in occasione dell'ultima valutazione di revisione o più tardi non è stata svolta
+alcuna ispezione e il valore a nuovo dell'oggetto di valutazione è superiore a
+100 000 franchi;
+e)
+quest'ultima è necessaria per il rilevamento di dati di mercato.
+Art. 7
+Notifica della valutazione
+1
+Di norma la decisione di valutazione deve essere notificata entro 20 giorni dal momento della valutazione.
+Art. 8
 Valore a nuovo
-1. Concetto
 1
 Il valore a nuovo corrisponde alle spese necessarie per la costruzione nello stesso
-luogo di un fabbricato uguale per genere, dimensioni e strutturazione.
-4
-
-850.110
-Art. 12
-
-2. Calcolo
-a) Nuove costruzioni e trasformazioni
-1
-Per la stima di nuove costruzioni e di modifiche edilizie ci si deve basare sul conteggio dei costi di costruzione.
+luogo di un fabbricato uguale per genere, dimensione e strutturazione.
 2
+Il conteggio delle spese di costruzione costituisce la base per la valutazione di nuove costruzioni e di modifiche edilizie.
+3
 Non si tiene conto di costi eccezionalmente bassi o alti dovuti a prezzi di favore, a
 ribassi, a prestazioni proprie, a modifiche nella pianificazione e nell'esecuzione dei
 lavori e neppure dei costi di demolizione.
-3
+4
 Sono determinanti i prezzi di costo medi nell'ubicazione del fabbricato.
-Art. 13
-b) Vecchie costruzioni; edifici storici
-1
-Il valore a nuovo di vecchie costruzioni, nonché di edifici importanti dal punto di
-vista storico o della conservazione dei monumenti, corrisponde ai costi stimati per la
-ricostruzione dello stesso genere o paragonabile.
-2
+3
+
+850.110
+5
+
+Il valore a nuovo di vecchie costruzioni nonché di edifici importanti dal punto di
+vista storico o della conservazione dei monumenti corrisponde ai costi valutati per la
+ricostruzione dello stesso genere o di genere paragonabile.
+6
 Per vecchie costruzioni senza importanza storica o di conservazione dei monumenti devono essere considerate le regole vigenti dell'arte di costruire e lo stato attuale
 della tecnica.
-Art. 14
+Art. 9
 Valore attuale
 1
 Il valore attuale corrisponde al valore a nuovo, dedotto il deprezzamento tecnico
-dovuto all'età, all'usura, alle intemperie, a danni e difetti di costruzione o ad altri motivi.
-
-4.2. VALORE REALE
-Art. 15
-Concetto
+dovuto all'età, all'usura, alle intemperie, a danni di costruzione, a difetti di costruzione o ad altri motivi.
+Art. 10
+Valore effettivo
 1
-Il valore reale (valore intrinseco) serve da valore ausiliario per la stima del valore
-commerciale.
-2
-Esso si compone:
+Il valore effettivo (valore reale o valore intrinseco) funge da valore ausiliario per la
+valutazione del valore commerciale. Esso si compone:
 a)
 del valore attuale dei fabbricati;
 b)
@@ -255,200 +201,263 @@ del valore del terreno;
 c)
 dei lavori per la preparazione e lo scavo di fondazione;
 d)
-del valore attuale delle condotte all'esterno del fabbricato, in particolare per
-acqua, elettricità, gas, canalizzazioni;
+del valore attuale dei lavori di sistemazione esterna e delle condotte all'esterno
+del fabbricato, in particolare per acqua, elettricità, gas e canalizzazioni;
 e)
-delle tasse di allacciamento per acqua, elettricità, gas, canalizzazioni e simili;
+delle tasse di allacciamento per l'approvvigionamento e lo smaltimento per acqua, elettricità, gas, canalizzazioni e simili;
 f)
-del valore attuale dei lavori esterni e di sistemazione del giardino;
-g)
-del valore attuale delle parti costitutive e degli accessori se non sono stati assicurati insieme ai fabbricati.
-
-5
-
-850.110
-Art. 16
-
-Valutazione
-1. Terreno
+del valore attuale delle parti costitutive e degli accessori che non sono compresi nel valore a nuovo del fabbricato.
+Art. 11
+Deprezzamento economico
 1
-Il valore del terreno deve essere equiparato al valore commerciale di un terreno paragonabile non sovredificato che corrisponde al prezzo di acquisto realizzabile in
-condizioni normali.
+Nel valore effettivo si deve tenere conto del deprezzamento economico che può subentrare in particolare a seguito di nuove conoscenze sui materiali da costruzione,
+nel comfort o per via di nuovi metodi di fabbricazione, nonché in seguito alla perdita
+di potenziale di sfruttamento.
+Art. 12
+Valore del terreno
+1
+Il valore del terreno deve essere equiparato al valore commerciale di un terreno paragonabile non edificato che corrisponde al prezzo realizzabile sul mercato in condi zioni normali.
 2
-Rafforzamenti del terreno di fondazione e fondamenta speciali devono essere adeguatamente considerati nella stima del valore del terreno.
-Art. 17
-2. Deprezzamento economico
-1
-Si deve tenere conto del deprezzamento economico che può subentrare in particolare in seguito a nuove conoscenze sui materiali da costruzione, nel comfort o per via
-di nuovi metodi di fabbricazione, nonché in seguito alla perdita di potenziale di
-sfruttamento, se questo non è già stato dedotto dal valore a nuovo.
-
-4.3. VALORE LOCATIVO E DI REDDITO
-Art. 18
-Concetto
-1
-Il valore di reddito è il valore di un bene immobile rilevato sulla base del reddito
-locativo netto.
-2
-Per reddito locativo netto si intende di regola il reddito locativo lordo medio degli
-ultimi tre anni, dedotte le spese accessorie.
-Art. 19
-Reddito locativo netto
-1
-Il reddito locativo netto si compone dei proventi dell'utilizzo da parte di terzi e pro prio dei fabbricati, delle superfici sovredificate e delle adiacenze necessarie all'esercizio.
-2
-Se il reddito locativo netto non corrisponde al valore di mercato, ci si basa sul red dito potenziale.
+Rafforzamenti del terreno di fondazione e fondamenta speciali devono essere adeguatamente considerati nella valutazione del valore del terreno.
 3
-Non sono comprese le indennità per le spese accessorie quali riscaldamento, acqua
-calda, pulizia scale, illuminazione, ascensore, lavatrice, nonché le indennità per l'utilizzo della mobilia.
-Art. 20
-
-Calcolo
-1. Principio
-1
-Il valore di reddito risulta dalla capitalizzazione del reddito locativo netto con un
-adeguato tasso di capitalizzazione.
-Art. 21
-2. Tasso di capitalizzazione
-1
-Il tasso di capitalizzazione è l'aliquota percentuale con la quale si calcola il valore
-di reddito partendo dal reddito locativo netto.
-6
+Per determinare il valore del terreno possono essere applicati i seguenti metodi ausiliari:
+a)
+metodo di classificazione per centralità;
+b)
+calcolo a ritroso partendo dal valore di reddito o dal prezzo di vendita;
+c)
+metodo del valore attuale.
+4
 
 850.110
-2
-
-Esso si compone del tasso d'interesse sul capitale e dei supplementi percentuali dei
-costi di gestione.
-Art. 22
-3. Tasso d'interesse sul capitale
+Art. 13
+Valore locativo
 1
-Il tasso d'interesse sul capitale corrisponde al tasso indicativo medio per ipoteche
-variabili di primo grado (vecchie ipoteche) della banca cantonale o della banca di riferimento nel luogo in cui si trova l'oggetto.
+Il valore locativo corrisponde al reddito conseguibile annualmente in modo duraturo da un immobile.
 2
+Per determinare il valore locativo di norma si prende a riferimento il reddito locativo netto. Quest'ultimo risulta dal reddito locativo lordo al netto delle spese accessorie. Le spese accessorie sono le spese che possono essere fatturate separatamente al
+locatore. Tra queste rientrano spese quali riscaldamento, acqua, acqua calda, pulizia
+scale, elettricità comune, tasse di utilizzazione, spese amministrative per il conteggio. Non vi rientrano indennità per l'utilizzo del mobilio.
+3
+Il reddito locativo netto si compone dei proventi derivanti dall'utilizzo, da parte di
+terzi e proprio dei fabbricati, delle superfici edificate e delle adiacenze necessarie
+all'esercizio.
+4
+Se il reddito locativo netto non corrisponde alle condizioni di mercato, si prende a
+riferimento il reddito potenziale.
+Art. 14
+Valore di reddito
+1
+Il valore di reddito corrisponde al reddito locativo netto annuo capitalizzato.
+Art. 15
+Tasso di capitalizzazione
+1
+Il tasso di capitalizzazione si compone del tasso d'interesse sul capitale e dei supplementi percentuali dei costi di gestione.
+2
+Il tasso d'interesse sul capitale rispecchia i costi di capitale (capitale di terzi e capi tale proprio) e i rischi di capitale.
+3
 Esso varia a seconda del tipo di oggetto e viene applicato indipendentemente dalle
 possibilità individuali dei proprietari.
-3
-L'Ufficio competente rende noti agli organi di stima i tassi di interesse sul capitale
-da applicare.
-Art. 23
-4. Costi di gestione
+4
+La direzione dell'Ufficio comunica agli organi di valutazione i tassi d'interesse sul
+capitale da applicare.
+Art. 16
+Costi di gestione
 1
 I costi di gestione vanno considerati come segue:
 a)
-i costi d'esercizio come gli oneri pubblici correnti che gravano sul fondo, salvo le regolari imposte sul reddito e sulla sostanza, nonché le spese per
-l'approvvigionamento idrico, la pulizia delle strade, lo smaltimento dei rifiuti
-e l'evacuazione delle acque, le spese per il custode, la manutenzione degli
-ascensori e degli impianti meccanici di lavaggio, la cura delle adiacenze, lo
-sgombero della neve, le antenne collettive e l'illuminazione generale, i premi
-per l'Assicurazione fabbricati, l'assicurazione di responsabilità civile del proprietario e l'assicurazione delle cose con lo 0,1 fino allo 0,5 percento;
+costi d'esercizio con lo 0,1 fino allo 0,5 per cento: tra questi rientrano prestazioni che il proprietario non può addebitare come gli oneri pubblici correnti
+per l'approvvigionamento idrico, la pulizia delle strade, lo smaltimento dei rifiuti e l'evacuazione delle acque (tuttavia non imposte ordinarie sul reddito e
+sulla sostanza), le spese per il custode, la manutenzione degli ascensori e degli
+impianti meccanici di lavaggio, la cura delle adiacenze, lo sgombero della
+neve, le antenne collettive e l'illuminazione generale, i premi per l'Assicura zione fabbricati, l'assicurazione di responsabilità civile del proprietario e
+l'assicurazione di cose;
 b)
 le spese di manutenzione e di riparazione del fabbricato e delle adiacenze con
-lo 0,7 fino al 2,2 percento;
+lo 0,7 fino al 2,2 per cento;
 c)
-le spese di amministrazione con lo 0,1 fino allo 0,3 percento;
+le spese di amministrazione con lo 0,1 fino allo 0,3 per cento;
+5
+
+850.110
 d)
-il rischio di perdita delle pigioni con lo 0,1 fino allo 0,4 percento;
+il rischio di perdita delle pigioni con lo 0,1 fino allo 0,4 per cento;
 e)
-gli ammortamenti con lo 0,5 fino all'1,0 percento.
+gli ammortamenti con lo 0,5 fino all'1,0 per cento.
 2
-Le spese straordinarie devono essere considerate nel tasso di capitalizzazione.
-Art. 24
-5. Reddito netto
+In casi motivati è possibile scostarsi dai limiti prescritti dal capoverso 1.
+Art. 17
+Reddito netto
 1
 Il reddito netto corrisponde al reddito locativo netto, dedotti i costi di gestione effettivi.
 2
 Qualora sussista la comprova dei costi di gestione effettivi, il valore di reddito risulta dalla capitalizzazione del reddito netto con il relativo tasso d'interesse sul capitale.
-
-4.4. VALORE VENALE
-Art. 25
-Concetto
+Art. 18
+Valore commerciale
 1
-Il valore commerciale si orienta ai prezzi realizzati in condizioni normali con la
-vendita di fondi uguali o simili.
+Il valore commerciale si orienta al prezzo realizzato sul mercato in condizioni nor mali con la vendita di oggetti di valutazione uguali o simili. È possibile fare riferimento a oggetti paragonabili su tutto il territorio cantonale.
+
+3. Oggetti di valutazione particolari
+Art. 19
+Artigianato e industria in generale
+1
+In caso di oggetti artigianali e industriali si prendono a riferimento valori comparativi. Inoltre, per il calcolo del reddito locativo netto è possibile fare riferimento
+all'andamento degli affari, alla rendita, al grado di occupazione, alla riserva di terre no e alla prospettive future.
+Art. 20
+
+Impianti sostanziali per la produzione, la trasmissione e la distribuzione di energia
+1. Carattere sostanziale
+1
+I seguenti impianti sono considerati sostanziali ai sensi dell'articolo 10 capoverso 2
+della legge:
+a)
+produzione di energia: impianti che servono in via primaria alla produzione
+commerciale di energia elettrica non sono qualificabili quale azienda accessoria di un'impresa commerciale o di un immobile abitativo e non ricevono proventi garantiti dalla rimunerazione a copertura dei costi per l'immissione in
+rete di energia elettrica (RIC) conformemente alla legge sull'energia della
+Confederazione1) oppure altri proventi garantiti;
+b)
+trasferimento di energia: linee elettriche dei livelli di rete 1 e 2;
+c)
+distribuzione di energia: linee elettriche dei livelli di rete da 3 a 7.
+
+1)
+
+6
+
+RS 730.0
+
+850.110
+2
+
+Il valore a nuovo e il valore attuale dei fabbricati facenti parte degli impianti ven gono determinati separatamente in occasione della valutazione di revisione nei singoli comuni. Il valore di reddito e il valore commerciale vengono valutati complessi vamente come unità economica e ciò avviene all'incirca contemporaneamente per
+tutti gli impianti a livello cantonale (art. 8 cpv. 4 della legge).
+Art. 21
+2. Entità della valutazione per impianti di produzione sostanziali
+1
+Impianti edilizi e fondi che servono direttamente all'utilizzazione di un impianto
+sostanziale di produzione di energia devono essere integrati nella valutazione.
+2
+Gli esercizi accessori, come ad esempio negozi, case d'abitazione e case per il personale, devono essere valutati separatamente secondo le norme ordinarie.
+3
+È necessario tenere conto della cifra d'affari media di dieci anni, la quale è stata
+realizzata successivamente al periodo posto alla base dell'ultima valutazione.
+Art. 22
+3. Rapporti di gestione per impianti di produzione sostanziali
+1
+I gestori devono inoltrare agli organi di valutazione competenti i rapporti di gestione dettagliati e riveduti. Questi devono contenere il bilancio, il conto economico, il
+conto del flusso di fondi e l'appendice, nonché il conto d'esercizio degli esercizi accessori e il conto settoriale dettagliato.
+Art. 23
+4. Ripartizione dei valori per impianti di produzione sostanziali
+1
+Le aliquote dei valori di reddito e dei valori commerciali che ricadono sui territori
+dei singoli comuni vengono notificate ai singoli comuni. La ripartizione dei valori
+viene effettuata sulla base degli investimenti nei comuni interessati. I gestori sono
+tenuti a mettere a disposizione degli organi di valutazione i dati corrispondenti.
+Art. 24
+5. Proventi per impianti di produzione sostanziali
+1
+Per la valutazione di centrali partner è necessario stabilire il provento complessivo
+tramite il confronto con i proventi complessivi per l'energia prodotta nel Cantone dei
+Grigioni e venduta senza commercio intermediario e a condizioni di mercato agli acquirenti finali.
+2
+Per la valutazione di centrali non partner è determinante il provento complessivo
+effettivamente realizzato con la vendita di energia.
+Art. 25
+6. Costi di gestione per impianti di produzione sostanziali
+1
+Tra i costi di gestione rientrano le spese ordinarie, le tasse, l'imposta sugli immobili
+e gli investimenti sostitutivi. Le imposte sul reddito e sul capitale non sono considerate costi di gestione.
+2
+Se gli investimenti sostitutivi effettivi non possono essere presentati in maniera
+credibile dal gestore, essi vengono calcolati in percentuale dei costi di costruzione.
+
 7
 
 850.110
 Art. 26
-Mancanza di valori di confronto
+
+7. Conteggio delle spese di costruzione e investimenti sostitutivi per
+impianti di produzione sostanziali
 1
-Se mancano valori di confronto affidabili recenti, il valore commerciale deve basarsi, tenendo conto della situazione mutata, su prezzi di vendita precedenti oppure
-essere calcolato secondo il metodo del valore misto come segue:
-a)
-per fondi sovredificati quale media ponderata del valore di reddito e del valore
-reale. Devono essere ponderati una volta sia il valore di reddito con il rispetti vo coefficiente di ponderazione che il valore reale;
-b)
-per fondi non sovredificati possono essere applicati i seguenti metodi ausiliari:
-1.
-metodo di classificazione per centralità;
-2.
-calcolo a ritroso partendo dal valore di reddito o dal prezzo di vendita;
-3.
-metodo del valore attuale.
-Art. 27
-Coefficiente di ponderazione
-1
-Il coefficiente di ponderazione deve essere fissato sulla base dell'importanza economica del valore di reddito.
+Per le spese di costruzione è determinante il conteggio dettagliato delle spese di costruzione. Se mancano indicazioni attendibili, le spese di costruzione devono essere
+valutate in base alla potenza installata.
 2
-Di regola valgono i seguenti coefficienti di ponderazione:
+In caso di impianti di produzione sostanziali, gruppi sostitutivi vengono convertiti
+in percentuale delle spese di costruzione. Di norma fanno stato le seguenti aliquote:
 a)
-0 - 1 per ville, case in campagna, case unifamiliari e bifamiliari;
+per impianti di produzione con un ritmo di sostituzione di 10 anni 2 per cento,
+di 20 anni 12 per cento, di 40 anni 20 per cento e per investimenti permanenti
+66 per cento, ciò che assommato raggiunge il valore del 100 per cento;
 b)
-0.2 - 2 per case di abitazione con tre e più appartamenti;
+per impianti di trasmissione su 40 anni 100 per cento;
 c)
-1 -6 per immobili del settore alberghiero, commerciali, artigianali e industriali.
-
-5. Oggetti di stima particolari
-5.1. ARTIGIANATO E INDUSTRIA IN GENERALE
-Art. 28
-Reddito locativo netto di oggetti gestiti in proprio
+per impianti di distribuzione su 25 anni 100 per cento;
+d)
+per altri impianti su 15 anni 100 per cento.
+Art. 27
+8. Redditività della centrale per impianti di produzione sostanziali
 1
-In caso di oggetti artigianali e industriali gestiti in proprio, per il calcolo del reddito
-locativo netto si deve tenere conto in modo particolare dell'andamento degli affari,
-della rendita, del grado di occupazione, della riserva di terreno e delle prospettive future.
+I ricavi d'esercizio costituiscono la base per determinare la redditività della centrale
+per impianti di produzione sostanziali. Per determinare la redditività della centrale
+prima degli accantonamenti per investimenti sostitutivi vanno dedotte le spese per il
+personale, per le prestazioni in termini di materiale, per le prestazioni di terzi, per le
+ulteriori spese d'esercizio, per le tasse e per le imposte sugli immobili. Non sono deducibili le spese per interessi su capitale in prestito e capitale proprio, nonché i dividendi agli azionisti.
+Art. 28
+9. Accantonamenti per impianti di produzione sostanziali
+1
+Le spese per la costruzione a nuovo dell'intero impianto costituiscono la base per la
+determinazione degli accantonamenti per investimenti sostitutivi. Sono considerate
+tali tutte le spese di costruzione indicate nell'articolo 26 capoverso 1, tuttavia senza
+terreno.
 2
-Se mancano possibilità di confronto, il reddito locativo netto deve essere calcolato
-in base alla cifra d'affari degli ultimi tre anni.
-3
-In caso di esercizi nuovi o di modifiche aziendali ed edilizie importanti è determi nante la cifra d'affari attesa.
-
+L'ammontare degli accantonamenti (versamento annuo nel fondo di rinnovamento)
+viene determinato dividendo gli importi da ottenere per il coefficiente del rispettivo
+valore finale della redditività. La somma di tutti i versamenti nel fondo di rinnovamento viene dedotta dalla redditività della centrale idroelettrica. Ne risulta l'ammon tare a disposizione per la capitalizzazione (ricavo netto).
+Art. 29
+10. Determinazione del valore per impianti di produzione sostanziali
+1
+Per la valutazione vale quanto segue:
+a)
+ciclo di rinnovamento: al momento della valutazione è già trascorsa una quota
+del 20 per cento del corrispondente ciclo di rinnovamento;
+b)
+orizzonte temporale: in linea di principio è previsto un orizzonte temporale di
+100 anni;
+c)
+valore attuale / interessi capitalizzati del capitale: il valore attuale viene calcolato moltiplicando il ricavo netto per il coefficiente del valore attuale;
 8
 
 850.110
-5.2. IMPIANTI IDROELETTRICI
-Art. 29
-Oggetti di stima
-1
-Sono soggetti all'obbligo di stima tutti gli impianti idroelettrici che vengono sfrut tati sulla base di un titolo giuridico privato o di una concessione.
-2
-Impianti edilizi e fondi che servono direttamente all'utilizzazione della forza idrica,
-devono essere inclusi nella valutazione.
-3
-I valori vengono ripartiti tra i comuni interessati in proporzione agli investimenti.
-Art. 30
-Stima
-1
-La stima si orienta in particolare al reddito potenziale, nonché alla grandezza e alla
-resistenza dell'impianto.
-2
-Si deve considerare la cifra d'affari degli ultimi cinque anni.
-3
-Il tasso d'interesse sul capitale corrisponde alla rendita media degli ultimi cinque
-anni di obbligazioni federali con una scadenza di dieci anni.
+d)
 
-5.3. IMPIANTI DI TRASPORTO
+e)
+f)
+
+valore di reddito: tale valore viene calcolato deducendo il valore attuale del
+fondo medio di rinnovamento per impianti rinnovati nel lungo ciclo dagli interessi capitalizzati del capitale. Da quest'ultimo viene dedotto un supplemento
+di rischio adeguato. Se dalla valutazione del valore di reddito risulta un importo negativo, il valore di reddito viene fissato a zero;
+tasso d'interesse sul capitale: quest'ultimo corrisponde all'interesse di cassa
+delle obbligazioni federali con una scadenza di 10 anni, tuttavia almeno al
+2,5 per cento;
+valore commerciale: quest'ultimo di norma corrisponde al valore di reddito da
+notificare, tuttavia non deve essere inferiore al valore contabile degli impianti
+e non presenta alcun legame con una valutazione del valore di riversione.
+
+Art. 30
+11. Impianti di trasmissione e di distribuzione di energia
+1
+Per la valutazione degli impianti di trasmissione e di distribuzione dell'energia sono
+determinanti i proventi effettivamente realizzati. Per il resto trovano applicazione
+per analogia le disposizioni concernenti gli impianti di produzione sostanziali.
 Art. 31
-Concetto
+Impianti di trasporto
 1
 Sono considerati impianti di trasporto in particolare seggiovie, sciovie, ferrovie a
 cremagliera e telecabine, nonché funicolari e funivie.
-Art. 32
-Valore reale
-1
-Il valore reale si compone dei costi d'investimento, incluso il terreno e le costruzioni necessarie all'esercizio, come impianti di innevamento, ponti, sottopassaggi e cavalcavia, gallerie, sentieri, strade e parcheggi, nonché dei costi di urbanizzazione.
-Art. 33
-Valore di reddito
-1
+2
+Il valore effettivo si compone dei costi d'investimento, incluso il terreno e le co struzioni necessarie all'esercizio, come impianti di innevamento, ponti, sottopassaggi
+e cavalcavia, gallerie, sentieri, strade e parcheggi, nonché dei costi di urbanizzazione.
+3
 Il valore di reddito risulta dalla capitalizzazione dell'utile netto
 a)
 più:
@@ -465,44 +474,44 @@ meno:
 1.
 ammortamenti calcolatori;
 2.
-redditi rispettivamente ricavi estranei all'esercizio.
+utili rispettivamente proventi estranei all'esercizio.
+Art. 32
 
-9
-
-850.110
-5.4. ESERCIZI DEL SETTORE ALBERGHIERO
-Art. 34
-Concetto
+Esercizi del settore alberghiero e della ristorazione
+1. Definizione
 1
-Sono considerati oggetti del settore alberghiero gli esercizi che sono accessibili
-pubblicamente oppure ad un determinato gruppo di consumatori e che dietro pagamento offrono pasti e bevande o alloggio. Tra questi rientrano in particolare:
+Sono considerati oggetti del settore alberghiero e della ristorazione gli esercizi che
+sono accessibili pubblicamente oppure a un determinato gruppo di consumatori e
+che dietro pagamento offrono pasti e bevande o alloggio. Vi rientrano in particolare:
 a)
 alberghi, motel, apparthotel e garni, pensioni;
 b)
 rifugi di club alpini, dormitori pubblici, pensioni di vacanza, ostelli per la gio ventù;
 c)
 locande, bar, ristoranti, caffè;
+9
+
+850.110
 d)
 campeggi;
 e)
-sale da ballo, night club;
-f)
-pensionati, convitti, mense per il personale, cliniche.
+sale da ballo, night club.
 2
-Gli impianti che servono soltanto all'esercizio alberghiero, come case per il personale, impianti sportivi, autorimesse, piste di birilli, piscine coperte, parchi e giardini
-di alberghi, devono essere stimati quali parti dello stesso.
-Art. 35
-Esercizi accessori e fondi
+Gli impianti che servono soltanto all'esercizio alberghiero e di ristorazione, come
+case per il personale, impianti sportivi, autorimesse, piste di birilli, piscine coperte,
+parchi e giardini di alberghi, devono essere valutati quali parti dello stesso.
+Art. 33
+2. Esercizi accessori
 1
-Gli esercizi accessori e le parti di un fondo che non fanno parte dell'esercizio alberghiero devono essere stimati separatamente.
+Gli esercizi accessori e le parti di un fondo che non fanno parte dell'esercizio alberghiero e di ristorazione devono essere valutati separatamente.
 2
 Tra questi rientrano in particolare negozi, chioschi, distributori di benzina, aziende
-agricole e appartamenti in affitto.
-Art. 36
-Valore di reddito
+agricole, abitazioni per il personale e appartamenti in affitto.
+Art. 34
+3. Oggetti gestiti in proprio
 1
 In caso di oggetti gestiti in proprio, per la determinazione del valore di reddito si
-parte dalla cifra d'affari raggiunta.
+parte dalla cifra d'affari conseguita.
 2
 Devono essere dedotte le seguenti spese:
 a)
@@ -524,394 +533,130 @@ piccola manutenzione dell'immobile;
 i)
 interesse medio sul capitale aziendale;
 j)
-ammortamenti sull'inventario degli acquisti.
-
+ammortamenti sull'inventario d'acquisto.
+Art. 35
+Pozzi, cave di pietra, di ghiaia e di pietrisco
+1
+Vengono valutati i fondi sui quali sono legalmente ammessi l'estrazione, il deposito
+e il trattamento di materiale.
+2
+Il valore si compone degli edifici e degli impianti necessari per l'estrazione, il de posito e il trattamento del materiale, nonché delle riserve di estrazione e di deposito.
+3
+L'estensione e la durata dell'autorizzazione di estrazione con le relative condizioni,
+nonché eventuali diritti di estrazione contrattuali, costituiscono le basi essenziali per
+la valutazione del valore.
+Art. 36
+Bosco
+1
+Gli organi di valutazione incaricano l'Ufficio foreste e pericoli naturali di eseguire
+le valutazioni dei boschi e notificano i valori.
+2
+I fondi edificati con singoli alberi o piccoli gruppi di alberi che non sono oggetto di
+sfruttamento forestale vengono valutati direttamente dagli organi di valutazione.
 10
 
 850.110
-5.5. POZZI, CAVE DI PIETRA, DI GHIAIA E DI PIETRISCO
+4. Tasse e partecipazioni ai costi
 Art. 37
-Concetto
+Tasse per proprietari e richiedenti
 1
-Vengono stimati i fondi sui quali sono legalmente ammessi l'estrazione, il deposito
-ed il trattamento di materiale.
+Le tasse vengono calcolate come segue:
+a)
+1,4 per mille del valore a nuovo per:
+1.
+una prima valutazione;
+2.
+richieste senza obbligo di valutazione.
+b)
+1,4 per mille dell'importo impiegato per:
+1.
+investimenti nel caso di richieste con obbligo di valutazione;
+2.
+valutazioni di revisione con investimenti di 100 000 franchi e più.
+c)
+1,1 per mille del valore a nuovo per:
+1.
+una prima valutazione e richieste senza obbligo di valutazione, se vengono valutati solo il valore a nuovo e il valore attuale;
+2.
+ripartizioni di fondi con obbligo di valutazione.
+d)
+0,3 per mille del valore a nuovo in caso di trasformazione in:
+1.
+proprietà per piani;
+2.
+comproprietà con regolamento per l'uso e l'amministrazione;
+3.
+diritto di superficie.
+2
+Per tasse conformemente al capoverso 1 viene concesso uno sconto pari al 25 per
+cento per la quota della tassa eccedente 5000 franchi.
 Art. 38
-Stima
+Tasse per la consegna di atti
 1
-Il valore si compone degli edifici e degli impianti necessari per l'estrazione, il de posito ed il trattamento del materiale, nonché delle riserve di estrazione e di deposito.
+L'onere amministrativo per la consegna di copie di atti viene fatturato come segue:
+a)
+notifica di valutazione: 30 franchi per fondo;
+b)
+stampa interna B: 35 franchi per fondo;
+c)
+documenti di valutazione: 50 franchi per fondo;
+d)
+documenti dall'Archivio di Stato: 80 franchi per fondo.
 2
-L'estensione e la durata dell'autorizzazione di estrazione con le relative condizioni,
-nonché eventuali diritti di estrazione contrattuali costituiscono le basi essenziali per
-la valutazione del valore.
-
-5.6. BOSCO
+Se il medesimo proprietario richiede documenti di cui al capoverso 1 relativi a più
+di tre fondi, a partire dal quarto fondo viene fatturata solo metà tariffa. Se oltre al
+fondo principale vengono richieste anche valutazioni relative a fondi accessori, quali
+ad esempio posteggi in autorimessa in proprietà per piani, vengono meno le tasse per
+i fondi accessori.
+3
+L'Ufficio non riscuote tasse da autorità cantonali o comunali.
 Art. 39
-Procedura
+Tasse e partecipazioni ai costi per altri beneficiari di prestazioni
 1
-Gli organi di stima incaricano l'Ufficio forestale di eseguire le stime dei boschi e
-notificano i valori stimati.
+In caso di valutazioni di revisione, l'Ufficio riscuote dai comuni una tassa pari allo
+0,1475 per mille del valore a nuovo. Le tasse vengono fatturate ai comuni su base
+trimestrale. Su richiesta la fatturazione può avvenire anche su base mensile.
 2
-I fondi sovredificati con singoli alberi o piccoli gruppi di alberi che non costituiscono oggetto di sfruttamento forestale, vengono valutati direttamente dagli organi
-di stima.
-
-6. Partecipazioni ai costi e tasse
-Art. 40
-Partecipazioni ai costi
-1
-Le partecipazioni ai costi che devono essere prestate dai comuni vengono tassate
-dalle commissioni di stima sotto forma di decisione e fatturate periodicamente.
-2
-Le partecipazioni ai costi dell'Assicurazione fabbricati dei Grigioni e dell'Amministrazione cantonale delle imposte vengono fatturate ogni trimestre, quelle degli altri
-uffici cantonali a fine anno. *
-Art. 41
-Tasse per la procedura di stima
-1
-I proprietari o i richiedenti devono versare le seguenti tasse:
-a) * per la prima stima di fondi, nonché per nuove costruzioni, incluse parti costitutive e accessori: 1,0 per mille del valore commerciale;
+Le partecipazioni ai costi vengono fatturate su base trimestrale.
 
 11
-
-850.110
-b) * per la prima stima di proprietà per piani, comproprietà con regolamento per
-l'uso e l'amministrazione, incluse parti costitutive e accessori: 1,0 per mille del
-valore commerciale che viene versato dai proprietari tramite la comunione dei
-comproprietari di piani rispettivamente dai singoli comproprietari;
-c)
-per le nuove stime se dall'ultima stima il fondo non ha subito alcuna modifica:
-0,7 per mille del valore commerciale;
-d) * per le stime di revisione e le nuove stime se dall'ultima stima sono state eseguite trasformazioni o ristrutturazioni del fondo: 1,0 per mille dell'importo impiegato; la tassa non può però superare l'importo per una prima stima;
-e)
-per le stime di revisione e le nuove stime se dall'ultima stima è avvenuta una
-conversione in proprietà per piani o comproprietà con un regolamento per
-l'uso e l'amministrazione: 0,3 per mille del valore commerciale.
-2
-Se la tassa supera i 5000 franchi per fondo, l'aliquota deve essere ridotta gradualmente di al massimo il 20 percento. La tabella in appendice costituisce la base per
-determinare la riduzione1). Gli importi dei singoli livelli determinanti per la fatturazione non devono essere inferiori all'importo più elevato del livello immediatamente
-inferiore. *
-
-7. Disposizioni finali
-Art. 42
-Abrogazione del diritto previgente
-1
-Con l'entrata in vigore della presente ordinanza sono abrogati i seguenti atti normativi:
-1.
-Disposizioni di attuazione dell'ordinanza sulle stime ufficiali del 25 settembre
-20012);
-2.
-Regolamento per le stime del 25 settembre 20013);
-3.
-Tariffa delle spese e tasse delle stime ufficiali del 29 novembre 1999 4).
-Art. 43
-Entrata in vigore
-1
-La presente ordinanza entra in vigore insieme alla legge sulle stime ufficiali 5).
-
-1)
-2)
-3)
-4)
-5)
-
-12
-
-Conformemente all'art 16 cpv. 1 LStim le tasse variano dai 100 ai 20 000 franchi per fondo
-AGS 2001, FUC 2001_4191 e AGS 2004, FUC 2004_2186
-AGS 2001, FUC 2001_4180; AGS 2002, FUC 2002_3050 e AGS 2003, FUC_2003_3842
-AGS 1999, 4559; AGS 2003, FUC 2003_3843 e AGS 2003, FUC 2003_3970
-1° gennaio 2007
 
 850.110
 
 Tabella modifiche - Secondo decisione
 Decisione
-19.12.2006
-28.10.2008
-09.06.2009
-24.08.2010
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-15.11.2011
-15.11.2011
-02.12.2014
-02.12.2014
-02.12.2014
-02.12.2014
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
+26.09.2017
+
+12
 
 Entrata in vigore
-01.01.2007
-01.01.2009
-01.07.2009
-01.11.2010
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.01.2012
-01.01.2012
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
+01.01.2018
 
 Elemento
 atto normativo
-Art. 6 cpv. 4
-Art. 41 cpv. 2
-Art. 5
-Art. 9 cpv. 3
-Art. 40 cpv. 2
-Art. 41 cpv. 1, a)
-Art. 41 cpv. 1, b)
-Art. 41 cpv. 1, d)
-Art. 7
-Art. 7 cpv. 1
-Art. 9 cpv. 1
-Art. 9 cpv. 3
-Art. 9 cpv. 3, a)
-Art. 9 cpv. 3, b)
-Art. 5 cpv. 1, a)
-Art. 5 cpv. 1, b)
-Art. 5 cpv. 1, c)
-Art. 5 cpv. 1, d)
-Art. 5 cpv. 1, e)
-Art. 5 cpv. 1, f)
 
 Cambiamento
 prima versione
-modifica
-modifica
-revisione totale
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica titolo
-modifica
-modifica
-modifica
-introduzione
-introduzione
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
 
 Rimando AGS
-2014-034
-2014-034
-2014-034
-2014-034
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-
-13
+2017-035
 
 850.110
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
-Art. 5
-Art. 5 cpv. 1, a)
-Art. 5 cpv. 1, b)
-Art. 5 cpv. 1, c)
-Art. 5 cpv. 1, d)
-Art. 5 cpv. 1, e)
-Art. 5 cpv. 1, f)
-Art. 6 cpv. 4
-Art. 7
-Art. 7 cpv. 1
-Art. 9 cpv. 1
-Art. 9 cpv. 3
-Art. 9 cpv. 3
-Art. 9 cpv. 3, a)
-Art. 9 cpv. 3, b)
-Art. 40 cpv. 2
-Art. 41 cpv. 1, a)
-Art. 41 cpv. 1, b)
-Art. 41 cpv. 1, d)
-Art. 41 cpv. 2
-
-14
 
 Decisione
-19.12.2006
-24.08.2010
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-23.06.2015
-28.10.2008
-15.11.2011
-15.11.2011
-02.12.2014
-28.06.2011
-02.12.2014
-02.12.2014
-02.12.2014
-28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-09.06.2009
+26.09.2017
 
 Entrata in vigore
-01.01.2007
-01.11.2010
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2009
-01.01.2012
-01.01.2012
-01.01.2015
-01.08.2011
-01.01.2015
-01.01.2015
-01.01.2015
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.07.2009
+01.01.2018
 
 Cambiamento
 prima versione
-revisione totale
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica titolo
-modifica
-modifica
-modifica
-modifica
-introduzione
-introduzione
-modifica
-modifica
-modifica
-modifica
-modifica
 
 Rimando AGS
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2015-019
-2014-034
-2014-034
-2014-034
-2014-034
--
+2017-035
 
-850.110-A1
-
-Appendice 1: Tabella per la riduzione delle tasse
-conformemente all'articolo 41 capoverso 2
-(Stato 1° gennaio 2012)
-
-Tassa da franchi
-100
-5001
-6001
-7001
-8001
-9001
-10 001
-11 001
-12 001
-13 001
-14 001
-15 001
-16 001
-17 001
-18 001
-19 001
-20 001
-21 001
-22 001
-23 001
-24 001
-
-fino a franchi
-5000
-6000
-7000
-8000
-9000
-10 000
-11 000
-12 000
-13 000
-14 000
-15 000
-16 000
-17 000
-18 000
-19 000
-20 000
-21 000
-22 000
-23 000
-24 000
-25 000
-
-Riduzione percentuale
-0
-1.00
-2.00
-3.00
-4.00
-5.00
-6.00
-7.00
-8.00
-9.00
-10.00
-11.00
-12.00
-13.00
-14.00
-15.00
-16.00
-17.00
-18.00
-19.00
-20.00
-
-1
+13
