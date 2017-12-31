@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.143"
 title: "Verordnung der Synode über Entschädigungen in der Evangelischen Landeskirche des Kantons Thurgau"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/91716/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/184592/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18401"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung der Synode über Entschädigungen in der
 Evangelischen Landeskirche des Kantons Thurgau
-vom 27. Juni 2016 (Stand 1. Januar 2017)
+vom 27. Juni 2016 (Stand 1. Januar 2018)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -47,8 +47,8 @@ V der Synode - Entschädigungen in der Evangelischen Landeskirche
 Beiträge an Stellvertretungskosten
 1 Die anerkannten Kosten für die von Aufsichtskommission und Kirchenrat genehmigten Stellvertretungen bei einem Studienurlaub eines Pfarrers, einer Pfarrerin, eines Diakons oder einer Diakonin werden von der Landeskirche der betreffenden
 Kirchgemeinde zu 80 % erstattet.
-2 Als anerkannte Kosten gelten maximal 75 % der Grundbesoldung, Stufe Null, der
-betreffenden Pfarr- oder Diakonatsstelle.
+2 Als anerkannte Kosten gelten inkl. Sozialkosten maximal Fr. 9 500.– pro Monat
+bei einem 100%-Pfarramt beziehungsweise maximal Fr. 7 500.– pro Monat bei einem 100 %-Diakonat. *
 § 5
 Beiträge an Kurskosten
 1 Die Landeskirche leistet 30 % an die anerkannten Kurskosten während des Studienurlaubs.
@@ -177,8 +177,8 @@ Berichte, Referate
 Kommissionsbericht vor der Synode
 Fr. 150.–
 2.
-Für besondere Aufträge oder Referate, die das Synodalbüro veranlasst hat, legt
-dieses die Höhe der Entschädigung fest.
+Für besondere Aufträge oder Referate, die das Synodalbüro veranlasst hat,
+legt dieses die Höhe der Entschädigung fest.
 3.
 Für besondere Aufträge oder Referate, die der Kirchenrat veranlasst hat, legt
 dieser die Höhe der Entschädigung fest.
@@ -200,21 +200,22 @@ Fr. 150.–;
 Aktenstudium pro Stunde
 Fr. 50.–;
 4.
-Verfassen von Anträgen, Protokollen und Entscheiden pro Stunde Fr. 100.–;
+Verfassen von Anträgen, Protokollen und Entscheiden pro
+Stunde
+Fr. 100.–;
 5.
 Verfahrensleitung pro Stunde zusätzlich
 Fr. 100.–.
-3 Mitglieder der Rekurs- und Beschwerdekommission, die ihr Personal zur Verfügung stellen, dürfen sich diese Dienstleistung mit Fr. 50.– pro Stunde vergüten lassen.
 
 4
 
 V der Synode - Entschädigungen in der Evangelischen Landeskirche
 
-4
-
 187.143
 
-In diesen Ansätzen ist die Büroentschädigung inbegriffen.
+Mitglieder der Rekurs- und Beschwerdekommission, die ihr Personal zur Verfügung stellen, dürfen sich diese Dienstleistung mit Fr. 50.– pro Stunde vergüten lassen.
+4 In diesen Ansätzen ist die Büroentschädigung inbegriffen.
+3
 
 § 12
 Abrechnung
@@ -252,10 +253,17 @@ V der Synode - Entschädigungen in der Evangelischen Landeskirche
 8. Praktikumsentschädigung
 § 16
 Praktikum im Diakonat
-1 An die von Gemeinden ausgerichteten Entschädigungen zugunsten von Praktikanten und Praktikantinnen in diakonischen Diensten leistet die Landeskirche 50 %,
-höchstens jedoch Fr. 600.– pro Monat.
-2 An Gemeinden, die für berufsbegleitend Studierende am TDS Aarau Ausbildungsplätze zur Verfügung stellen, werden 50 % des AHV-pflichtigen Jahreslohns, aber
-höchstens Fr. 15 600.– pro ganzes Jahr entrichtet.
+1 An Gemeinden, die Praktikanten oder Praktikantinnen beziehungsweise Auszubildende im diakonischen Dienst beschäftigen, zahlt die Landeskirche folgenden Anteil
+an die Praktikumsentschädigungen beziehungsweise Lohnkosten: *
+1. * 50 %, höchstens jedoch Fr. 600.– pro Monat beziehungsweise maximal
+Fr. 7 200.– pro Jahr für Praktika, die in keinem direkten Zusammenhang mit
+einer kirchlichen diakonischen Ausbildung stehen;
+2. * 50 %, höchstens jedoch Fr. 800.– pro Monat beziehungsweise maximal
+Fr. 9 600.– pro Jahr für Praktika, die im Zusammenhang mit einer vollzeitlichen kirchlichen diakonischen Ausbildung stehen;
+3. * 50 %, höchstens jedoch Fr. 1 200.– pro Monat beziehungsweise maximal
+Fr. 15 600.– pro Jahr für Ausbildungsplätze von berufsbegleitend Studierenden am TDS Aarau.
+2 An die Sozialkosten der Praktikumsentschädigungen gemäss Absatz 1 Ziffer 1
+und 2 werden von der Landeskirche keine Anteile an die Gemeinden entrichtet. *
 
 9. Reiseentschädigung
 § 17
@@ -287,17 +295,47 @@ V der Synode - Entschädigungen in der Evangelischen Landeskirche
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 4 Abs. 2
+§ 16 Abs. 1
+§ 16 Abs. 1, 1.
+§ 16 Abs. 1, 2.
+§ 16 Abs. 1, 3.
+§ 16 Abs. 2
 
 Beschluss
 27.06.2016
+27.11.2017
+27.11.2017
+27.11.2017
+27.11.2017
+27.11.2017
+27.11.2017
 
 Inkrafttreten
 01.01.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 
 Amtsblatt
 43/2016
+52/2017
+52/2017
+52/2017
+52/2017
+52/2017
+52/2017
 
 7
