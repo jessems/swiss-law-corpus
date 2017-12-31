@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/414"
 title: "Ordonnance du 4 juillet 2007 concernant la protection des informations de la Confédération (Ordonnance concernant la protection des informations, OPrI)"
 short: "OPrI"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20160701-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ de la Confédération
 510.411
 
 (Ordonnance concernant la protection des informations, OPrI)
-du 4 juillet 2007 (Etat le 1er juillet 2016)
+du 4 juillet 2007 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral,
-vu les art. 8, al. 1, et 43, al. 2, de la loi du 21 mars 1997 sur l’organisation
-du gouvernement et de l’administration (LOGA)1,
+vu les art. 8, al. 1, et 43, al. 2, de la loi du 21 mars 1997 sur l’organisation du
+gouvernement et de l’administration (LOGA)1,
 vu l’art. 150, al. 3, de la loi fédérale du 3 février 1995 sur l’armée et l’administration
 militaire (LAAM)2,
 arrête:
@@ -649,11 +649,15 @@ jusqu’au 31 décembre 2011.
 3 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre
 
 2017.21
+4 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre
+
+2020.22
 
 18
 19
 20
 21
+22
 
 [RO 1990 887, 1999 2424 art. 27 ch. 3]
 Les mod. peuvent être consultées au RO 2007 3401.
@@ -661,6 +665,8 @@ Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 
 (RO 2010 3207).
 Introduit par le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 3543).
+Introduit par le ch. I de l’O du 1er déc. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7391).
 
 9
 
@@ -669,7 +675,7 @@ Introduit par le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 
 Organisation et administration militaires
 
 Annexe
-(art. 18, al. 1)22
+(art. 18, al. 1)23
 
 Prescriptions de traitement
 SECRET
@@ -699,7 +705,7 @@ l’exécution de l’O du 29 août 1990
 concernant la procédure à suivre lors
 de la passation de contrats dont le
 contenu est classifié du point de vue
-militaire23)
+militaire24)
 Mention de classification
 
 Mention SECRET sur chaque page Mention CONFIDENTIEL sur
@@ -725,8 +731,8 @@ Liste de distribution
 
 Facultatif
 
-22
 23
+24
 
 10
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/414"
 title: "Ordinanza del 4 luglio 2007 sulla protezione delle informazioni della Confederazione (Ordinanza sulla protezione delle informazioni, OPrI)"
 short: "OPrI"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20160701-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sulla protezione delle informazioni della Confederazione
 (Ordinanza sulla protezione delle informazioni, OPrI)
-del 4 luglio 2007 (Stato 1° luglio 2016)
+del 4 luglio 2007 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8 capoverso 1 e 43 capoverso 2 della legge del 21 marzo 19971
@@ -636,12 +636,16 @@ al 31 dicembre 2011.
 2014.19
 3 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
 2017.20
+4 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
+2020.21
 
 19
 20
+21
 
 Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
 Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3543).
+Introdotto dal n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7391).
 
 9
 
@@ -650,7 +654,7 @@ Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2
 Organizzazione e amministrazione militare
 
 Allegato
-(art. 18 cpv. 1)21
+(art. 18 cpv. 1)22
 
 Prescrizioni in materia di trattamento
 SEGRETO
@@ -667,7 +671,7 @@ elettronicamente: unicamente con
 coordinamento
 convenute nel quadro
 dell’esecuzione dell’O del 29 ago.
-199022 sulla procedura di tutela del
+199023 sulla procedura di tutela del
 segreto in occasione di mandati con
 contenuto classificato dal punto di
 vista militare)
@@ -709,8 +713,8 @@ facoltativa
 
 Produzione
 
-21
 22
+23
 
 10
 
