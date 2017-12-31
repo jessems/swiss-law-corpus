@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "826.25"
 title: "Gesetz über die Ausrichtung kantonaler Mutterschaftsbeiträge"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/826.25/versions/1120/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/826.25/versions/1942/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20615"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Gesetz<br>über die Ausrichtung kantonaler Mutterschaftsbeiträge
 
-Vom 1. September 1988 (Stand 1. Januar 2013)
+Vom 1. September 1988 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 41 Bst. b der Kantonsverfassung[^1],
+gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^1], \*
 
 beschliesst:
 
@@ -78,7 +78,7 @@ beschliesst:
 
 ###### § 8 Anpassung an die Preisentwicklung
 
-<sup>1</sup> Die Volkswirtschaftsdirektion passt die in den §§ 4, 5 und 7 festgesetzten Beiträge in der Regel alle zwei Jahre analog der vom Bundesrat vorgenommenen Anpassung der Renten an die Preisentwicklung im Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (AHVG)[^6] an. \*
+<sup>1</sup> Der Regierungsrat kann die in den §§ 4, 5 und 7 festgesetzten Beiträge angemessen der Preisentwicklung anpassen.[^6] \*
 
 # 3. Organisation und Verfahren
 
@@ -137,12 +137,15 @@ GS 23, 179
 | 21.12.2012 | 01.01.2013 | § 5 Abs. 1, b) | geändert | GS 2013/004 |
 | 21.12.2012 | 01.01.2013 | § 5 Abs. 2, b) | geändert | GS 2013/004 |
 | 21.12.2012 | 01.01.2013 | § 7 Abs. 1 | geändert | GS 2013/004 |
+| 28.11.2017 | 01.01.2018 | Ingress | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 8 Abs. 1 | geändert | GS 2017/075 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.09.1988 | 01.01.1989 | Erstfassung | GS 23, 179 |
+| Ingress | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 2 Abs. 2 | 26.06.2003 | 01.06.2002 | geändert | GS 27, 811 |
 | § 4 Abs. 1 | 17.02.1998 | 01.03.1998 | geändert | GS 26, 9 |
 | § 4 Abs. 1 | 29.03.2007 | 01.01.2007 | geändert | GS 29, 203 |
@@ -157,10 +160,11 @@ GS 23, 179
 | § 7 Abs. 1 | 20.11.2010 | 01.01.2011 | geändert | GS 30, 827 |
 | § 7 Abs. 1 | 21.12.2012 | 01.01.2013 | geändert | GS 2013/004 |
 | § 8 Abs. 1 | 23.11.1999 | 01.01.2000 | geändert | GS 26, 471 |
+| § 8 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 
 [^1]: BGS 111.1
-[^2]: Angepasst durch die Volkswirtschaftsdirektion am 21. Dezember 2012.
-[^3]: Angepasst durch die Volkswirtschaftsdirektion am 21. Dezember 2012.
-[^4]: Angepasst durch die Volkswirtschaftsdirektion am 21. Dezember 2012.
-[^5]: Angepasst durch die Volkswirtschaftsdirektion am 21. Dezember 2012.
-[^6]: SR 831.10
+[^2]: Beträge angepasst in der Verordnung der Volkswirtschaftsdirektion über die Anpassung der Mutterschaftsbeiträge an die Preisentwicklung; BGS 826.251.
+[^3]: Betrag angepasst in der Verordnung der Volkswirtschaftsdirektion über die Anpassung der Mutterschaftsbeiträge an die Preisentwicklung; BGS 826.251.
+[^4]: Beträge angepasst in der Verordnung der Volkswirtschaftsdirektion über die Anpassung der Mutterschaftsbeiträge an die Preisentwicklung; BGS 826.251.
+[^5]: Betrag angepasst in der Verordnung der Volkswirtschaftsdirektion über die Anpassung der Mutterschaftsbeiträge an die Preisentwicklung; BGS 826.251.
+[^6]: Delegation an die Volkswirtschaftsdirektion für die Anpassung der Mutterschaftsbeiträge an die Preisentwicklung (§ 6 Abs. 1 Ziff. 1 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
