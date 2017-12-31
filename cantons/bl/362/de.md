@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2015-03-16"
-source: "https://bl.clex.ch/api/de/texts_of_law/362/versions/1229/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/362/versions/2122/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2684"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
 
 (EG KVG)
 
-Vom 25.03.1996 (Stand 16.03.2015)
+Vom 25.03.1996 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
@@ -208,7 +208,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 15a \* Finanzierung von Pflegeleistungen durch die Gemeinde
 
-<sup>1</sup> Bei Pflegeleistungen nach der Krankenversicherungsgesetzgebung, ausgenommen bei Leistungen der Akut- und Übergangspflege, übernimmt die Wohngemeinde die Differenz zwischen den anrechenbaren Kosten der Pflegeleistungen und dem Beitrag der obligatorischen Krankenversicherung abzüglich des Anteils der versicherten Person.
+<sup>1</sup> Bei Pflegeleistungen nach der Krankenversicherungsgesetzgebung, ausgenommen bei Leistungen der Akut- und Übergangspflege, übernimmt die Niederlassungsgemeinde die Differenz zwischen den anrechenbaren Kosten der Pflegeleistungen und dem Beitrag der obligatorischen Krankenversicherung abzüglich des Anteils der versicherten Person. \*
 
 <sup>2</sup> Die Beiträge der Gemeinde werden an den Leistungserbringer ausgerichtet und können pauschaliert werden.
 
@@ -218,9 +218,20 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>2</sup> Die Gemeinde finanziert die Pflegeleistungen von:
 
-- a. Spitex-Organisationen und Pflegefachpersonen, mit welchen die Gemeinde eine Leistungsvereinbarung abgeschlossen hat oder die im Einzelfall mit Einwilligung der Gemeinde beigezogen wurden;
+- a. \* Spitex-Organisationen mit Betriebsbewilligung und Pflegefachpersonen mit Bewilligung zur selbständigen Berufsausübung des Kantons;
+- a.<sup>bis</sup> \* Spitex-Organisationen und Pflegefachpersonen mit Bewilligung eines anderen Kantons, wenn sich die versicherte Person vorübergehend dort aufhält;
 - b. Pflegeheimen und Spitälern, die auf der Pflegeheimliste des Kantons aufgeführt sind;
 - c. anderen Pflegeheimen und Spitälern, jedoch höchstens mit demjenigen Betrag, den die Gemeinde bei einem Aufenthalt in einem Pflegeheim oder Spital, welches auf der Pflegeheimliste des Kantons aufgeführt ist, ausrichten würde.
+
+<sup>3</sup> Bei Personen, die in Heimen leben, welche über eine Anerkennung nach dem Behindertenhilfegesetz verfügen, werden die Beiträge nach § 15a durch den Kanton übernommen. \*
+
+###### § 15b<sup>bis</sup> \* Pflegerischer Mehrbedarf
+
+<sup>1</sup> Übersteigt der Pflegebedarf einer Bewohnerin oder eines Bewohners eines Pflegeheims in medizinisch begründeten Einzelfällen denjenigen der höchsten Pflegestufe, wird der Mehrbedarf durch den Kanton abgegolten.
+
+<sup>2</sup> Der Pflegebedarf ist vorgängig durch die zuständige Direktion überprüfen zu lassen.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
 
 ###### § 15c \* Anrechenbare Normkosten der Pflegeleistungen
 
@@ -281,7 +292,7 @@ GS 32.474
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/650)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3726)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -340,6 +351,12 @@ GS 32.474
 | 23.10.2014 | 16.03.2015 | § 6 Abs. 2 | geändert | GS 2015.016 |
 | 23.10.2014 | 16.03.2015 | § 6 Abs. 3 | geändert | GS 2015.016 |
 | 23.10.2014 | 16.03.2015 | Anhang 1 | Inhalt geändert | GS 2015.016 |
+| 16.11.2017 | 01.01.2018 | § 15a Abs. 1 | geändert | GS 2018.005 |
+| 16.11.2017 | 01.01.2018 | § 15b Abs. 2, Bst. a. | geändert | GS 2018.005 |
+| 16.11.2017 | 01.01.2018 | § 15b Abs. 2, Bst. a.<sup>bis</sup> | eingefügt | GS 2018.005 |
+| 16.11.2017 | 01.01.2018 | § 15b Abs. 3 | eingefügt | GS 2018.005 |
+| 16.11.2017 | 01.01.2018 | § 15b<sup>bis</sup> | eingefügt | GS 2018.005 |
+| 16.11.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2018.005 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -390,7 +407,12 @@ GS 32.474
 | § 15 Abs. 3 | 06.06.2002 | 01.01.2003 | geändert | GS 34.598 |
 | Titel 5 | 09.12.2010 | 01.01.2011 | eingefügt | GS 37.481 |
 | § 15a | 09.12.2010 | 01.01.2011 | eingefügt | GS 37.481 |
+| § 15a Abs. 1 | 16.11.2017 | 01.01.2018 | geändert | GS 2018.005 |
 | § 15b | 09.12.2010 | 01.01.2011 | eingefügt | GS 37.481 |
+| § 15b Abs. 2, Bst. a. | 16.11.2017 | 01.01.2018 | geändert | GS 2018.005 |
+| § 15b Abs. 2, Bst. a.<sup>bis</sup> | 16.11.2017 | 01.01.2018 | eingefügt | GS 2018.005 |
+| § 15b Abs. 3 | 16.11.2017 | 01.01.2018 | eingefügt | GS 2018.005 |
+| § 15b<sup>bis</sup> | 16.11.2017 | 01.01.2018 | eingefügt | GS 2018.005 |
 | § 15c | 09.12.2010 | 01.01.2011 | eingefügt | GS 37.481 |
 | § 15d | 09.12.2010 | 01.01.2011 | eingefügt | GS 37.481 |
 | § 15e | 09.12.2010 | 01.01.2011 | eingefügt | GS 37.481 |
@@ -398,6 +420,7 @@ GS 32.474
 | § 17b | 01.12.2011 | 01.07.2011 | totalrevidiert | GS 37.823 |
 | Anhang 1 | 08.05.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.078 |
 | Anhang 1 | 23.10.2014 | 16.03.2015 | Inhalt geändert | GS 2015.016 |
+| Anhang 1 | 16.11.2017 | 01.01.2018 | Inhalt geändert | GS 2018.005 |
 
 [^1]: In der Volksabstimmung vom 9. Juni 1996 angenommen.
 [^2]: SR 832.10
