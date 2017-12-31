@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2017-03-01"
-source: "https://zh.odat.ch/cc/177.111-096.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/177.111-100.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21707"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -812,17 +812,41 @@ Als Lohn im Sinne der Bestimmungen des VI. Abschnitts gelten der Grundlohn zuzü
 
 <sup>2</sup> Zur Familie gemäss Abs. 3 werden diejenigen Personen gezählt, die zueinander in einem Verhältnis nach Abs. 1 stehen.
 
-| <sup>3</sup>Für familiäre Ereignisse Ereignis | wird wie folgt Urlaub gewährt: Urlaub |
-|---|---|
-| a. Eigene Hochzeit oder Eintragung der eigenen Partnerschaft | 3 Arbeitstage |
-| b. Hochzeit oder Eintragung der Partnerschaft eines eigenen Kindes, von Geschwistern, Vater oder Mutter | 1 Arbeitstag |
-| c.<sup>[^22]</sup> Geburt eines eigenen Kindes | 5 Arbeitstage für den Vater im 1. Lebensjahr des Kindes |
-| d.<sup>[^22]</sup> Aufnahme eines Kindes in ein unentgeltliches dauerhaftes Pflegeverhältnis | 5 Arbeitstage für den Vater und die Mutter in den ersten zwei Monaten seit Aufnahme des Kindes |
-| e. Krankheit oder Unfall in der Familie – wenn andere Hilfe fehlt | die notwendige Zeit, höchstens 2 Arbeitstage pro Ereignis |
-| – bei Familien mit eigenen Kleinkindern oder Kindern im schulpflichtigen Alter – wenn ein Familienmitglied im Sterben liegt | die notwendige Zeit, höchstens 5 Arbeitstage pro Ereignis 2 Arbeitstage |
-| f. Tod der Ehegattin oder des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners, eines Kindes oder der Eltern | 3 Arbeitstage |
-| g. Tod der Schwiegereltern, von Schwiegertöchtern, Schwiegersöhnen und Geschwistern | 2 Arbeitstage |
-| h. Tod von Grosseltern, Ehegatten oder eingetragenen Partnerinnen und Partnern von Geschwistern, Geschwistern der Ehegattin, des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners, Enkeln, Tanten oder Onkeln | 1 Arbeitstag, im Falle der Erledigung von Formali-täten im Zusammenhang mit dem Todesfall 2 Arbeitstage |
+| 3 a. b. | Für familiäre Ereignisse wird wie folg Ereignis Eigene Hochzeit oder Eintragung der eigenen Partnerschaft Hochzeit oder Eintragung der Partnerschaft eines eigenen Kindes, | t Urlaub gewährt: Urlaub 3 Arbeitstage 1 Arbeitstag |
+|---|---|---|
+|  | von Geschwistern, Vater oder Mutter |  |
+| c.<sup>[^22]</sup> | Geburt eines eigenen Kindes | 5 Arbeitstage für den Vater |
+|  |  | im 1. Lebensjahr des |
+|  |  | Kindes |
+| d.<sup>[^22]</sup> | Aufnahme eines Kindes in ein | 5 Arbeitstage für den Vater |
+|  | unentgeltliches dauerhaftes | und die Mutter in den |
+|  | Pflegeverhältnis | ersten zwei Monaten seit |
+|  |  | Aufnahme des Kindes |
+| e. | Krankheit oder Unfall in der Familie |  |
+|  | – wenn andere Hilfe fehlt | die notwendige Zeit, |
+|  |  | höchstens 2 Arbeitstage |
+|  |  | pro Ereignis |
+|  | – bei Familien mit eigenen | die notwendige Zeit, |
+|  | Kleinkindern oder Kindern | höchstens 5 Arbeitstage |
+|  | im schulpflichtigen Alter | pro Ereignis |
+|  | – wenn ein Familienmitglied | 2 Arbeitstage |
+|  | im Sterben liegt |  |
+| f. | Tod der Ehegattin oder des | 3 Arbeitstage |
+|  | Ehegatten, der eingetragenen |  |
+|  | Partnerin oder des eingetragenen |  |
+|  | Partners, eines Kindes oder der |  |
+|  | Eltern |  |
+| g. | Tod der Schwiegereltern, | 2 Arbeitstage |
+|  | von Schwiegertöchtern, Schwieger |  |
+|  | söhnen und Geschwistern |  |
+| h. | Tod von Grosseltern, Ehegatten | 1 Arbeitstag, im Falle der |
+|  | oder eingetragenen Partnerinnen | Erledigung von Formali- |
+|  | und Partnern von Geschwistern, | täten im Zusammenhang |
+|  | Geschwistern der Ehegattin, des | mit dem Todesfall |
+|  | Ehegatten, der eingetragenen | 2 Arbeitstage |
+|  | Partnerin oder des eingetragenen |  |
+|  | Partners, Enkeln, Tanten oder |  |
+|  | Onkeln |  |
 
 | Ereignis | Urlaub |
 |---|---|
@@ -1726,11 +1750,15 @@ Waldarbeiter/in
 
 Weibel/in
 
-# Klasse 9[^30]
+# Klasse 9[^30][^31]
+
+Bibliothekar/in
 
 Chauffeur/Chauffeuse
 
 Dokumentalist/in
+
+Fachfrau/Fachmann Betreuung
 
 Fachfrau/-mann Gesundheit
 
@@ -1753,6 +1781,8 @@ Laborant/in
 Landwirtschaftliche/r Angestellte/r
 
 Magaziner/in
+
+Medizinische/r Praxisassistent/in
 
 Medizinisch-Technische/r Angestellte/r
 
@@ -1778,7 +1808,7 @@ Wasserbauarbeiter/in
 
 Weibel/in
 
-# Klasse 10[^30]
+# Klasse 10[^30][^31]
 
 Bibliothekar/in
 
@@ -1787,6 +1817,8 @@ Chauffeur/Chauffeuse
 Dokumentalist/in
 
 Equipenchef/in
+
+Fachfrau/Fachmann Betreuung
 
 Fachfrau/-mann Gesundheit
 
@@ -1812,6 +1844,8 @@ Landwirtschaftliche/r Angestellte/r
 
 Magazinchef/in
 
+Medizinische/r Praxisassistent/in
+
 Medizinisch-Technische/r Assistent/in
 
 Notariatssekretär/in
@@ -1836,7 +1870,7 @@ Wasserbauarbeiter/in
 
 Weibel/in
 
-# Klasse 11[^30]
+# Klasse 11[^30][^31]
 
 Bibliothekar/in
 
@@ -1845,6 +1879,8 @@ Chauffeur/Chauffeuse mbA
 Dokumentalist/in
 
 Equipenchef/in
+
+Fachfrau/Fachmann Betreuung mbA
 
 Fachfrau/-mann Gesundheit mbA
 
@@ -1870,6 +1906,8 @@ Landwirtschaftliche/r Angestellte/r mbA
 
 Magazinchef/in
 
+Medizinische/r Praxisassistent/in mbA
+
 Medizinisch-Technische/r Assistent/in
 
 Notariatssekretär/in
@@ -1890,7 +1928,7 @@ Verwaltungssekretär/in
 
 Weibel/in
 
-# Klasse 12[^30]
+# Klasse 12[^30][^31]
 
 Aufseher/in
 
@@ -1901,6 +1939,8 @@ Chauffeur/Chauffeuse mbA
 Dokumentalist/in
 
 Equipenchef/in
+
+Fachfrau/Fachmann Betreuung mbA
 
 Fachfrau/-mann Gesundheit mbA
 
@@ -1930,6 +1970,8 @@ Landwirtschaftliche/r Angestellte/r mbA
 
 Magazinchef/in
 
+Medizinische/r Praxisassistent/in mbA
+
 Medizinisch-Technische/r Assistent/in
 
 Notariatssekretär/in
@@ -1954,7 +1996,9 @@ Vorarbeiter/in
 
 Weibel/in
 
-# Klasse 13[^30]
+# Klasse 13[^30][^31]
+
+Abteilungstierpfleger/in
 
 Aspirant des Polizeikorps
 
@@ -1967,6 +2011,8 @@ Chauffeur/Chauffeuse mbA
 Diplomierte/r Pflegefachfrau/-mann Diplomniveau I
 
 Dokumentalist/in mbA
+
+Fachfrau/Fachmann Betreuung mbA
 
 Fachfrau/-mann Gesundheit mbA
 
@@ -2022,7 +2068,9 @@ Verwaltungssekretär/in mbA
 
 Vorarbeiter/in
 
-# Klasse 14[^30]
+# Klasse 14[^30][^31]
+
+Abteilungstierpfleger/in
 
 Aktivierungsfachfrau/-mann HF
 
@@ -2044,7 +2092,7 @@ Fachfrau/-mann für medizinisch-technische Radiologie HF
 
 Fachfrau/-mann Operationstechnik HF
 
-Förster/in
+Förster/in HF
 
 Gefreiter des Polizeikorps
 
@@ -2108,7 +2156,7 @@ Verwaltungssekretär/in mbA
 
 Vorarbeiter/in
 
-# Klasse 15[^30][^4]
+# Klasse 15[^30][^4][^31]
 
 Aktivierungsfachfrau/-mann HF
 
@@ -2134,7 +2182,7 @@ Fachfrau/-mann Operationstechnik HF
 
 Fischereiaufseher/in
 
-Förster/in
+Förster/in HF
 
 Gruppenchef/in
 
@@ -2176,7 +2224,7 @@ Oberaufseher/in
 
 Obergärtner/in
 
-Oberpfleger/in am Tierspital
+Obertierpfleger/in
 
 Orthoptist/in HF
 
@@ -2202,7 +2250,7 @@ Verwaltungsassistent/in
 
 Verwaltungssekretär/in mbA
 
-# Klasse 16[^30][^31][^32]
+# Klasse 16[^30][^32][^33][^31]
 
 Adjunkt/in
 
@@ -2229,6 +2277,8 @@ Ernährungsberater/in FH
 Fachfrau/-mann für medizinisch-technische Radiologie HF mbA
 
 Fachfrau/-mann Operationstechnik HF mbA
+
+Förster/in HF mbA
 
 Hauswirtschaftliche/r Betriebsleiter/in mbA
 
@@ -2268,7 +2318,7 @@ Notariatssekretär/in mbA
 
 Oberaufseher/in
 
-Oberpfleger/in am Tierspital
+Obertierpfleger/in
 
 Organisator/in
 
@@ -2324,7 +2374,7 @@ Werkstattchef/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 17[^30][^4][^32]
+# Klasse 17[^30][^4][^33][^31]
 
 Adjunkt/in
 
@@ -2345,6 +2395,8 @@ Controller/in
 Ergotherapeut/in FH mbA
 
 Ernährungsberater/in FH mbA
+
+Förster/in HF mbA
 
 Gefängnisverwalter/in
 
@@ -2367,6 +2419,8 @@ Instruktor/in des Zivilschutzes
 Juristische/r Sekretär/in
 
 Küchenchef/in
+
+Leitende/r Medizinisch-Technische/r Assistent/in
 
 Leiter/in Abteilung/Bereich Pflege
 
@@ -2414,8 +2468,6 @@ Sozialarbeiter/in
 
 Sozialpädagoge/-pädagogin FH mbA
 
-Sozialpädagoge/-pädagogin HF mbA
-
 Steuerkommissär/in
 
 Stv. Jugendanwalt/-anwältin
@@ -2432,7 +2484,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 18[^30][^4][^32]
+# Klasse 18[^30][^4][^33][^31]
 
 Abteilungschef/in
 
@@ -2475,6 +2527,8 @@ Inspektor/in
 Juristische/r Sekretär/in
 
 Küchenchef/in
+
+Leitende/r Medizinisch-Technische/r Assistent/in
 
 Leiter/in Abteilung/Bereich Pflege
 
@@ -2530,7 +2584,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 19[^30][^4][^32]
+# Klasse 19[^30][^4][^33][^31]
 
 Abteilungschef/in
 
@@ -2572,6 +2626,8 @@ Inspektor/in
 
 Juristische/r Sekretär/in
 
+Leitende/r Medizinisch-Technische/r Assistent/in
+
 Leiter/in Abteilung/Bereich Pflege
 
 Leiter/in Biomedizinische Analytik
@@ -2608,6 +2664,8 @@ Sektorleiter/in
 
 Sozialarbeiter/in mbA
 
+Sozialpädagogin/Sozialpädagoge FH mbA
+
 Steuerkommissär/in
 
 Stv. Jugendanwalt/-anwältin
@@ -2618,7 +2676,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 20[^30][^4][^32]
+# Klasse 20[^30][^4][^33][^31]
 
 Abteilungschef/in
 
@@ -2657,6 +2715,8 @@ Ingenieur/in
 Juristische/r Sekretär/in
 
 Leitende/r Bezirksgerichtsschreiber/in
+
+Leitende/r Medizinisch-Technische/r Assistent/in
 
 Leiter/in Abteilung/Bereich Pflege
 
@@ -2702,7 +2762,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 21[^30][^4]
+# Klasse 21[^30][^4][^31]
 
 Abteilungschef/in
 
@@ -2731,6 +2791,8 @@ Informations- und Dokumentationsspezialist/in mbA
 Ingenieur/in mbA
 
 Juristische/r Sekretär/in mbA
+
+Kreisforstmeister/in
 
 Leitende/r Bezirksgerichtsschreiber/in
 
@@ -2774,7 +2836,7 @@ Wissenschaftliche/r Bibliothekar/in mbA
 
 Wissenschaftliche/r Mitarbeiter/in mbA
 
-# Klasse 22[^30][^4]
+# Klasse 22[^30][^4][^31]
 
 Abteilungschef/in
 
@@ -2799,8 +2861,6 @@ Informatikspezialist/in mbA
 Informations- und Dokumentationsspezialist/in mbA
 
 Ingenieur/in mbA
-
-Jugendsekretär/in
 
 Juristische/r Sekretär/in mbA
 
@@ -2836,7 +2896,7 @@ Wissenschaftliche/r Bibliothekar/in mbA
 
 Wissenschaftliche/r Mitarbeiter/in mbA
 
-# Klasse 23[^30][^4][^32]
+# Klasse 23[^30][^4][^33][^31]
 
 Abteilungschef/in
 
@@ -2857,8 +2917,6 @@ Informatikspezialist/in mbA
 Informations- und Dokumentationsspezialist/in mbA
 
 Ingenieur/in mbA
-
-Jugendsekretär/in
 
 Juristische/r Sekretär/in mbA
 
@@ -2922,7 +2980,7 @@ Statthalter/in
 
 Stellvertretende/r Kanzleichef/in des Baurekursgerichts
 
-# Klasse 25[^30][^4][^32]
+# Klasse 25[^30][^4][^33]
 
 Amtschef/in
 
@@ -2956,7 +3014,7 @@ Stellvertreter/in des/der Generalsekretärs/-sekretärin
 
 Verwaltungsdirektor/in
 
-# Klasse 26[^33][^4][^32]
+# Klasse 26[^34][^4][^33]
 
 Abteilungspräsident/in des Steuerrekursgerichts
 
@@ -2984,7 +3042,7 @@ Stellvertreter/in des/der Generalsekretärs/-sekretärin
 
 Verwaltungsdirektor/in
 
-# Klasse 27[^33][^4][^32]
+# Klasse 27[^34][^4][^33]
 
 Amtschef/in
 
@@ -3028,79 +3086,79 @@ Leitende/r Oberstaatsanwalt/-anwältin
 
 Staatsschreiber/in
 
-# Anhang 2:[^34]
+# Anhang 2:[^35]
 
 # Beträge der Lohnklassen
 
 | Lohnklasse | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Lohnstufe 29 | 66 169 | 67 048 | 68 159 | 69 527 | 71 186 | 73 161 | 75 479 | 78 166 | 81 261 | 84 785 | 88 777 | 93 271 | 97 497 | 103 086 | 109 276 |
-| Lohnstufe 28 | 65 507 | 66 374 | 67 475 | 68 831 | 70 473 | 72 427 | 74 720 | 77 380 | 80 441 | 83 932 | 87 881 | 92 328 | 96 901 | 102 036 | 108 161 |
-| Lohnstufe 27 | 64 844 | 65 700 | 66 789 | 68 135 | 69 758 | 71 692 | 73 961 | 76 594 | 79 622 | 83 076 | 86 985 | 91 385 | 96 305 | 100 985 | 107 046 |
-| Lohnstufe 26 | 64 181 | 65 030 | 66 105 | 67 437 | 69 041 | 70 956 | 73 201 | 75 808 | 78 805 | 82 222 | 86 089 | 90 443 | 95 311 | 99 933 | 105 932 |
-| Lohnstufe 25 | 63 518 | 64 358 | 65 420 | 66 737 | 68 325 | 70 219 | 72 441 | 75 020 | 77 987 | 81 366 | 85 195 | 89 501 | 94 316 | 98 882 | 104 819 |
-| Lohnstufe 24 | 62 854 | 63 686 | 64 737 | 66 041 | 67 611 | 69 484 | 71 683 | 74 233 | 77 168 | 80 513 | 84 299 | 88 561 | 93 322 | 97 831 | 103 704 |
-| Lohnstufe 23 | 62 189 | 63 013 | 64 053 | 65 342 | 66 898 | 68 748 | 70 924 | 73 446 | 76 348 | 79 658 | 83 404 | 87 618 | 92 328 | 96 779 | 102 587 |
-| Lohnstufe 22 | 61 527 | 62 340 | 63 370 | 64 644 | 66 183 | 68 013 | 70 165 | 72 661 | 75 530 | 78 804 | 82 508 | 86 676 | 91 334 | 96 125 | 101 473 |
-| Lohnstufe 21 | 60 864 | 61 668 | 62 688 | 63 944 | 65 469 | 67 279 | 69 406 | 71 875 | 74 711 | 77 949 | 81 612 | 85 735 | 90 340 | 95 471 | 100 358 |
-| Lohnstufe 20 | 60 201 | 60 995 | 62 003 | 63 246 | 64 753 | 66 544 | 68 648 | 71 087 | 73 894 | 77 094 | 80 717 | 84 792 | 89 348 | 94 421 | 99 245 |
-| Lohnstufe 19 | 59 537 | 60 322 | 61 318 | 62 547 | 64 037 | 65 808 | 67 889 | 70 298 | 73 075 | 76 238 | 79 821 | 83 849 | 88 355 | 93 371 | 98 132 |
-| Lohnstufe 18 | 58 874 | 59 650 | 60 635 | 61 851 | 63 321 | 65 074 | 67 130 | 69 512 | 72 256 | 75 383 | 78 926 | 82 907 | 87 363 | 92 320 | 97 017 |
-| Lohnstufe 17 | 58 210 | 58 977 | 59 950 | 61 154 | 62 606 | 64 338 | 66 370 | 68 726 | 71 437 | 74 529 | 78 029 | 81 965 | 86 371 | 91 270 | 95 900 |
-| Lohnstufe 16 | 57 436 | 58 193 | 59 152 | 60 340 | 61 774 | 63 480 | 65 484 | 67 809 | 70 482 | 73 532 | 76 984 | 80 866 | 85 212 | 90 043 | 94 998 |
-| Lohnstufe 15 | 56 661 | 57 408 | 58 354 | 59 525 | 60 940 | 62 621 | 64 596 | 66 892 | 69 526 | 72 535 | 75 939 | 79 767 | 84 052 | 88 816 | 94 094 |
-| Lohnstufe 14 | 55 887 | 56 624 | 57 556 | 58 711 | 60 106 | 61 763 | 63 712 | 65 973 | 68 571 | 71 538 | 74 894 | 78 669 | 82 893 | 87 591 | 92 795 |
-| Lohnstufe 13 | 55 114 | 55 838 | 56 759 | 57 895 | 59 270 | 60 905 | 62 827 | 65 056 | 67 616 | 70 541 | 73 848 | 77 571 | 81 733 | 86 365 | 91 494 |
-| Lohnstufe 12 | 54 339 | 55 055 | 55 962 | 57 081 | 58 438 | 60 048 | 61 939 | 64 137 | 66 662 | 69 543 | 72 804 | 76 471 | 80 575 | 85 139 | 90 194 |
-| Lohnstufe 11 | 53 562 | 54 271 | 55 163 | 56 266 | 57 604 | 59 189 | 61 053 | 63 219 | 65 708 | 68 545 | 71 760 | 75 371 | 79 415 | 83 912 | 88 893 |
-| Lohnstufe 10 | 52 790 | 53 485 | 54 364 | 55 451 | 56 770 | 58 332 | 60 168 | 62 301 | 64 753 | 67 549 | 70 713 | 74 273 | 78 255 | 82 686 | 87 593 |
-| Lohnstufe 9 | 52 016 | 52 699 | 53 564 | 54 636 | 55 935 | 57 474 | 59 284 | 61 384 | 63 798 | 66 552 | 69 667 | 73 174 | 77 095 | 81 459 | 86 291 |
-| Lohnstufe 8 | 51 243 | 51 915 | 52 769 | 53 822 | 55 101 | 56 618 | 58 399 | 60 466 | 62 843 | 65 555 | 68 623 | 72 077 | 75 937 | 80 234 | 84 993 |
-| Lohnstufe 7 | 50 468 | 51 129 | 51 972 | 53 009 | 54 266 | 55 760 | 57 512 | 59 546 | 61 887 | 64 557 | 67 580 | 70 977 | 74 778 | 79 008 | 83 693 |
-| Lohnstufe 6 | 49 694 | 50 346 | 51 173 | 52 195 | 53 431 | 54 902 | 56 628 | 58 630 | 60 933 | 63 559 | 66 535 | 69 879 | 73 619 | 77 782 | 82 394 |
-| Lohnstufe 5 | 48 920 | 49 563 | 50 375 | 51 382 | 52 596 | 54 044 | 55 741 | 57 713 | 59 980 | 62 561 | 65 489 | 68 779 | 72 462 | 76 556 | 81 093 |
-| Lohnstufe 4 | 48 146 | 48 778 | 49 579 | 50 567 | 51 762 | 53 184 | 54 855 | 56 795 | 59 026 | 61 564 | 64 443 | 67 680 | 71 302 | 75 330 | 79 792 |
-| Lohnstufe 3 | 47 371 | 47 994 | 48 781 | 49 752 | 50 927 | 52 324 | 53 970 | 55 876 | 58 070 | 60 566 | 63 396 | 66 581 | 70 142 | 74 104 | 78 491 |
-| Lohnstufe 2 | 46 599 | 47 210 | 47 983 | 48 938 | 50 093 | 51 467 | 53 083 | 54 960 | 57 115 | 59 569 | 62 352 | 65 483 | 68 982 | 72 878 | 77 192 |
-| Lohnstufe 1 | 45 826 | 46 425 | 47 184 | 48 123 | 49 259 | 50 611 | 52 196 | 54 043 | 56 160 | 58 571 | 61 307 | 64 383 | 67 823 | 71 651 | 75 893 |
-| Anlaufstufe 1 | 44 226 | 44 823 | 45 585 | 46 493 | 47 591 | 48 896 | 50 427 | 52 205 | 54 249 | 56 579 | 59 217 | 62 185 | 65 504 | 69 199 | 73 290 |
-| Anlaufstufe 2 | 42 621 | 43 199 | 43 932 | 44 836 | 45 923 | 47 180 | 48 655 | 50 367 | 52 338 | 54 583 | 57 125 | 59 988 | 63 185 | 66 746 | 70 690 |
+| Lohnstufe 29 | 66 500 | 67 383 | 68 500 | 69 875 | 71 542 | 73 527 | 75 856 | 78 557 | 81 667 | 85 209 | 89 221 | 93 737 | 97 984 | 103 601 | 109 822 |
+| Lohnstufe 28 | 65 835 | 66 706 | 67 812 | 69 175 | 70 825 | 72 789 | 75 094 | 77 767 | 80 843 | 84 352 | 88 320 | 92 790 | 97 386 | 102 546 | 108 702 |
+| Lohnstufe 27 | 65 168 | 66 029 | 67 123 | 68 476 | 70 107 | 72 050 | 74 331 | 76 977 | 80 020 | 83 491 | 87 420 | 91 842 | 96 787 | 101 490 | 107 581 |
+| Lohnstufe 26 | 64 502 | 65 355 | 66 436 | 67 774 | 69 386 | 71 311 | 73 567 | 76 187 | 79 199 | 82 633 | 86 519 | 90 895 | 95 788 | 100 433 | 106 462 |
+| Lohnstufe 25 | 63 836 | 64 680 | 65 747 | 67 071 | 68 667 | 70 570 | 72 803 | 75 395 | 78 377 | 81 773 | 85 621 | 89 949 | 94 788 | 99 376 | 105 343 |
+| Lohnstufe 24 | 63 168 | 64 004 | 65 061 | 66 371 | 67 949 | 69 831 | 72 041 | 74 604 | 77 554 | 80 916 | 84 721 | 89 004 | 93 789 | 98 320 | 104 223 |
+| Lohnstufe 23 | 62 500 | 63 328 | 64 373 | 65 669 | 67 232 | 69 092 | 71 279 | 73 813 | 76 730 | 80 056 | 83 821 | 88 056 | 92 790 | 97 263 | 103 100 |
+| Lohnstufe 22 | 61 835 | 62 652 | 63 687 | 64 967 | 66 514 | 68 353 | 70 516 | 73 024 | 75 908 | 79 198 | 82 921 | 87 109 | 91 791 | 96 606 | 101 980 |
+| Lohnstufe 21 | 61 168 | 61 976 | 63 001 | 64 264 | 65 796 | 67 615 | 69 753 | 72 234 | 75 085 | 78 339 | 82 020 | 86 164 | 90 792 | 95 948 | 100 860 |
+| Lohnstufe 20 | 60 502 | 61 300 | 62 313 | 63 562 | 65 077 | 66 877 | 68 991 | 71 442 | 74 263 | 77 479 | 81 121 | 85 216 | 89 795 | 94 893 | 99 741 |
+| Lohnstufe 19 | 59 835 | 60 624 | 61 625 | 62 860 | 64 357 | 66 137 | 68 228 | 70 649 | 73 440 | 76 619 | 80 220 | 84 268 | 88 797 | 93 838 | 98 623 |
+| Lohnstufe 18 | 59 168 | 59 948 | 60 938 | 62 160 | 63 638 | 65 399 | 67 466 | 69 860 | 72 617 | 75 760 | 79 321 | 83 322 | 87 800 | 92 782 | 97 502 |
+| Lohnstufe 17 | 58 501 | 59 272 | 60 250 | 61 460 | 62 919 | 64 660 | 66 702 | 69 070 | 71 794 | 74 902 | 78 419 | 82 375 | 86 803 | 91 726 | 96 380 |
+| Lohnstufe 16 | 57 723 | 58 484 | 59 448 | 60 642 | 62 083 | 63 797 | 65 811 | 68 148 | 70 834 | 73 900 | 77 369 | 81 270 | 85 638 | 90 493 | 95 473 |
+| Lohnstufe 15 | 56 944 | 57 695 | 58 646 | 59 823 | 61 245 | 62 934 | 64 919 | 67 226 | 69 874 | 72 898 | 76 319 | 80 166 | 84 472 | 89 260 | 94 564 |
+| Lohnstufe 14 | 56 166 | 56 907 | 57 844 | 59 005 | 60 407 | 62 072 | 64 031 | 66 303 | 68 914 | 71 896 | 75 268 | 79 062 | 83 307 | 88 029 | 93 259 |
+| Lohnstufe 13 | 55 390 | 56 117 | 57 043 | 58 184 | 59 566 | 61 210 | 63 141 | 65 381 | 67 954 | 70 894 | 74 217 | 77 959 | 82 142 | 86 797 | 91 951 |
+| Lohnstufe 12 | 54 611 | 55 330 | 56 242 | 57 366 | 58 730 | 60 348 | 62 249 | 64 458 | 66 995 | 69 891 | 73 168 | 76 853 | 80 978 | 85 565 | 90 645 |
+| Lohnstufe 11 | 53 830 | 54 542 | 55 439 | 56 547 | 57 892 | 59 485 | 61 358 | 63 535 | 66 037 | 68 888 | 72 119 | 75 748 | 79 812 | 84 332 | 89 337 |
+| Lohnstufe 10 | 53 054 | 53 752 | 54 636 | 55 728 | 57 054 | 58 624 | 60 469 | 62 613 | 65 077 | 67 887 | 71 067 | 74 644 | 78 646 | 83 099 | 88 031 |
+| Lohnstufe 9 | 52 276 | 52 963 | 53 832 | 54 909 | 56 215 | 57 761 | 59 580 | 61 691 | 64 117 | 66 885 | 70 015 | 73 540 | 77 480 | 81 866 | 86 722 |
+| Lohnstufe 8 | 51 499 | 52 175 | 53 033 | 54 091 | 55 377 | 56 901 | 58 691 | 60 768 | 63 157 | 65 883 | 68 966 | 72 437 | 76 317 | 80 635 | 85 418 |
+| Lohnstufe 7 | 50 720 | 51 385 | 52 232 | 53 274 | 54 537 | 56 039 | 57 800 | 59 844 | 62 196 | 64 880 | 67 918 | 71 332 | 75 152 | 79 403 | 84 111 |
+| Lohnstufe 6 | 49 942 | 50 598 | 51 429 | 52 456 | 53 698 | 55 177 | 56 911 | 58 923 | 61 238 | 63 877 | 66 868 | 70 228 | 73 987 | 78 171 | 82 806 |
+| Lohnstufe 5 | 49 165 | 49 811 | 50 627 | 51 639 | 52 859 | 54 314 | 56 020 | 58 002 | 60 280 | 62 874 | 65 816 | 69 123 | 72 824 | 76 939 | 81 498 |
+| Lohnstufe 4 | 48 387 | 49 022 | 49 827 | 50 820 | 52 021 | 53 450 | 55 129 | 57 079 | 59 321 | 61 872 | 64 765 | 68 018 | 71 659 | 75 707 | 80 191 |
+| Lohnstufe 3 | 47 608 | 48 234 | 49 025 | 50 001 | 51 182 | 52 586 | 54 240 | 56 155 | 58 360 | 60 869 | 63 713 | 66 914 | 70 493 | 74 475 | 78 883 |
+| Lohnstufe 2 | 46 832 | 47 446 | 48 223 | 49 183 | 50 343 | 51 724 | 53 348 | 55 235 | 57 401 | 59 867 | 62 664 | 65 810 | 69 327 | 73 242 | 77 578 |
+| Lohnstufe 1 | 46 055 | 46 657 | 47 420 | 48 364 | 49 505 | 50 864 | 52 457 | 54 313 | 56 441 | 58 864 | 61 614 | 64 705 | 68 162 | 72 009 | 76 272 |
+| Anlaufstufe 1 | 44 447 | 45 047 | 45 813 | 46 725 | 47 829 | 49 140 | 50 679 | 52 466 | 54 520 | 56 862 | 59 513 | 62 496 | 65 832 | 69 545 | 73 656 |
+| Anlaufstufe 2 | 42 834 | 43 415 | 44 152 | 45 060 | 46 153 | 47 416 | 48 898 | 50 619 | 52 600 | 54 856 | 57 411 | 60 288 | 63 501 | 67 080 | 71 043 |
 
 # Beträge der Lohnklassen
 
 | Lohnklasse | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Lohnstufe 29 | 115 310 | 122 809 | 131 022 | 139 980 | 149 730 | 160 302 | 171 743 | 184 094 | 197 390 | 211 679 | 227 001 | 243 402 |  |  |
-| Lohnstufe 28 | 114 126 | 121 548 | 129 676 | 138 543 | 148 191 | 158 656 | 169 980 | 182 202 | 195 362 | 209 505 | 224 671 | 240 903 |  |  |
-| Lohnstufe 27 | 112 940 | 120 285 | 128 329 | 137 106 | 146 652 | 157 010 | 168 215 | 180 311 | 193 334 | 207 331 | 222 339 | 238 402 | 255 564 |  |
-| Lohnstufe 26 | 112 152 | 119 024 | 126 983 | 135 668 | 145 113 | 155 362 | 166 449 | 178 419 | 191 306 | 205 157 | 220 008 | 235 902 | 252 884 |  |
-| Lohnstufe 25 | 111 363 | 117 763 | 125 635 | 134 228 | 143 573 | 153 714 | 164 684 | 176 526 | 189 278 | 202 981 | 217 676 | 233 401 | 250 203 | 268 122 |
-| Lohnstufe 24 | 110 180 | 116 502 | 124 290 | 132 790 | 142 037 | 152 069 | 162 922 | 174 636 | 187 251 | 200 807 | 215 342 | 230 900 | 247 522 | 265 250 |
-| Lohnstufe 23 | 108 995 | 115 239 | 122 946 | 131 351 | 140 498 | 150 421 | 161 158 | 172 744 | 185 223 | 198 632 | 213 008 | 228 399 | 244 841 | 262 377 |
-| Lohnstufe 22 | 107 811 | 113 977 | 121 599 | 129 913 | 138 960 | 148 774 | 159 393 | 170 853 | 183 195 | 196 457 | 210 677 | 225 898 | 242 162 | 259 503 |
-| Lohnstufe 21 | 106 625 | 112 715 | 120 252 | 128 474 | 137 422 | 147 127 | 157 628 | 168 963 | 181 167 | 194 282 | 208 347 | 223 397 | 239 481 | 256 630 |
-| Lohnstufe 20 | 105 442 | 111 850 | 118 906 | 127 037 | 135 884 | 145 481 | 155 864 | 167 070 | 179 139 | 192 108 | 206 014 | 220 897 | 236 800 | 253 757 |
-| Lohnstufe 19 | 104 257 | 110 984 | 117 559 | 125 600 | 134 346 | 143 834 | 154 101 | 165 179 | 177 110 | 189 932 | 203 680 | 218 397 | 234 119 | 250 885 |
-| Lohnstufe 18 | 103 073 | 109 725 | 116 214 | 124 162 | 132 808 | 142 186 | 152 335 | 163 287 | 175 083 | 187 758 | 201 349 | 215 897 | 231 438 | 248 013 |
-| Lohnstufe 17 | 101 887 | 108 464 | 114 868 | 122 723 | 131 270 | 140 538 | 150 570 | 161 396 | 173 055 | 185 583 | 199 017 | 213 397 | 228 757 | 245 142 |
-| Lohnstufe 16 | 100 505 | 106 991 | 113 695 | 121 044 | 129 475 | 138 619 | 148 512 | 159 190 | 170 689 | 183 047 | 196 297 | 210 477 | 225 631 | 241 791 |
-| Lohnstufe 15 | 99 123 | 105 519 | 112 522 | 119 366 | 127 680 | 136 697 | 146 453 | 156 982 | 168 322 | 180 508 | 193 575 | 207 559 | 222 502 | 238 439 |
-| Lohnstufe 14 | 97 741 | 104 048 | 110 951 | 117 689 | 125 885 | 134 775 | 144 393 | 154 777 | 165 957 | 177 970 | 190 855 | 204 641 | 219 375 | 235 088 |
-| Lohnstufe 13 | 96 359 | 102 574 | 109 380 | 116 010 | 124 089 | 132 852 | 142 334 | 152 571 | 163 591 | 175 432 | 188 134 | 201 724 | 216 248 | 231 735 |
-| Lohnstufe 12 | 95 375 | 101 102 | 107 810 | 114 333 | 122 294 | 130 932 | 140 276 | 150 365 | 161 225 | 172 896 | 185 413 | 198 808 | 213 118 | 228 383 |
-| Lohnstufe 11 | 94 389 | 99 629 | 106 240 | 112 655 | 120 499 | 129 011 | 138 218 | 148 157 | 158 858 | 170 359 | 182 693 | 195 891 | 209 990 | 225 032 |
-| Lohnstufe 10 | 93 007 | 98 157 | 104 669 | 111 375 | 118 705 | 127 089 | 136 160 | 145 950 | 156 494 | 167 821 | 179 971 | 192 973 | 206 864 | 221 681 |
-| Lohnstufe 9 | 91 624 | 96 687 | 103 097 | 110 095 | 116 911 | 125 169 | 134 103 | 143 744 | 154 128 | 165 284 | 177 250 | 190 056 | 203 737 | 218 329 |
-| Lohnstufe 8 | 90 243 | 95 613 | 101 527 | 108 417 | 115 117 | 123 247 | 132 045 | 141 537 | 151 761 | 162 748 | 174 527 | 187 138 | 200 610 | 214 978 |
-| Lohnstufe 7 | 88 861 | 94 536 | 99 956 | 106 739 | 113 322 | 121 325 | 129 986 | 139 331 | 149 394 | 160 211 | 171 805 | 184 220 | 197 483 | 211 625 |
-| Lohnstufe 6 | 87 478 | 93 066 | 98 387 | 105 061 | 111 925 | 119 403 | 127 926 | 137 124 | 147 029 | 157 673 | 169 084 | 181 304 | 194 354 | 208 273 |
-| Lohnstufe 5 | 86 094 | 91 595 | 96 818 | 103 382 | 110 527 | 117 482 | 125 866 | 134 918 | 144 664 | 155 137 | 166 364 | 178 387 | 191 226 | 204 922 |
-| Lohnstufe 4 | 84 713 | 90 121 | 95 644 | 101 705 | 108 732 | 115 562 | 123 807 | 132 711 | 142 297 | 152 598 | 163 644 | 175 468 | 188 100 | 201 571 |
-| Lohnstufe 3 | 83 332 | 88 648 | 94 469 | 100 028 | 106 936 | 113 641 | 121 749 | 130 504 | 139 930 | 150 060 | 160 925 | 172 550 | 184 972 | 198 220 |
-| Lohnstufe 2 | 81 950 | 87 177 | 92 898 | 98 350 | 105 143 | 112 117 | 119 691 | 128 298 | 137 565 | 147 523 | 158 204 | 169 632 | 181 845 | 194 869 |
-| Lohnstufe 1 | 80 568 | 85 705 | 91 327 | 96 672 | 103 350 | 110 590 | 117 633 | 126 091 | 135 201 | 144 987 | 155 483 | 166 713 | 178 718 | 191 516 |
-| Anlaufstufe 1 | 77 802 | 82 760 | 88 185 | 94 109 | 99 758 | 106 749 | 113 517 | 121 678 | 130 467 | 139 911 | 150 040 | 160 880 | 172 461 | 184 814 |
-| Anlaufstufe 2 | 75 038 | 79 815 | 85 047 | 90 754 | 96 168 | 102 905 | 110 193 | 117 265 | 125 735 | 134 837 | 144 596 | 155 043 | 166 208 | 178 111 |
+| Lohnstufe 29 | 115 887 | 123 423 | 131 677 | 140 680 | 150 479 | 161 104 | 172 602 | 185 014 | 198 377 | 212 737 | 228 136 | 244 619 |  |  |
+| Lohnstufe 28 | 114 697 | 122 156 | 130 324 | 139 236 | 148 932 | 159 449 | 170 830 | 183 113 | 196 339 | 210 553 | 225 794 | 242 108 |  |  |
+| Lohnstufe 27 | 113 505 | 120 886 | 128 971 | 137 792 | 147 385 | 157 795 | 169 056 | 181 213 | 194 301 | 208 368 | 223 451 | 239 594 | 256 842 |  |
+| Lohnstufe 26 | 112 713 | 119 619 | 127 618 | 136 346 | 145 839 | 156 139 | 167 281 | 179 311 | 192 263 | 206 183 | 221 108 | 237 082 | 254 148 |  |
+| Lohnstufe 25 | 111 920 | 118 352 | 126 263 | 134 899 | 144 291 | 154 483 | 165 507 | 177 409 | 190 224 | 203 996 | 218 764 | 234 568 | 251 454 | 269 463 |
+| Lohnstufe 24 | 110 731 | 117 085 | 124 911 | 133 454 | 142 747 | 152 829 | 163 737 | 175 509 | 188 187 | 201 811 | 216 419 | 232 055 | 248 760 | 266 576 |
+| Lohnstufe 23 | 109 540 | 115 815 | 123 561 | 132 008 | 141 200 | 151 173 | 161 964 | 173 608 | 186 149 | 199 625 | 214 073 | 229 541 | 246 065 | 263 689 |
+| Lohnstufe 22 | 108 350 | 114 547 | 122 207 | 130 563 | 139 655 | 149 518 | 160 190 | 171 707 | 184 111 | 197 439 | 211 730 | 227 027 | 243 373 | 260 801 |
+| Lohnstufe 21 | 107 158 | 113 279 | 120 853 | 129 116 | 138 109 | 147 863 | 158 416 | 169 808 | 182 073 | 195 253 | 209 389 | 224 514 | 240 678 | 257 913 |
+| Lohnstufe 20 | 105 969 | 112 409 | 119 501 | 127 672 | 136 563 | 146 208 | 156 643 | 167 905 | 180 035 | 193 069 | 207 044 | 222 001 | 237 984 | 255 026 |
+| Lohnstufe 19 | 104 778 | 111 539 | 118 147 | 126 228 | 135 018 | 144 553 | 154 872 | 166 005 | 177 996 | 190 882 | 204 698 | 219 489 | 235 290 | 252 139 |
+| Lohnstufe 18 | 103 588 | 110 274 | 116 795 | 124 783 | 133 472 | 142 897 | 153 097 | 164 103 | 175 958 | 188 697 | 202 356 | 216 976 | 232 595 | 249 253 |
+| Lohnstufe 17 | 102 396 | 109 006 | 115 442 | 123 337 | 131 926 | 141 241 | 151 323 | 162 203 | 173 920 | 186 511 | 200 012 | 214 464 | 229 901 | 246 368 |
+| Lohnstufe 16 | 101 008 | 107 526 | 114 263 | 121 649 | 130 122 | 139 312 | 149 255 | 159 986 | 171 542 | 183 962 | 197 278 | 211 529 | 226 759 | 243 000 |
+| Lohnstufe 15 | 99 619 | 106 047 | 113 085 | 119 963 | 128 318 | 137 380 | 147 185 | 157 767 | 169 164 | 181 411 | 194 543 | 208 597 | 223 615 | 239 631 |
+| Lohnstufe 14 | 98 230 | 104 568 | 111 506 | 118 277 | 126 514 | 135 449 | 145 115 | 155 551 | 166 787 | 178 860 | 191 809 | 205 664 | 220 472 | 236 263 |
+| Lohnstufe 13 | 96 841 | 103 087 | 109 927 | 116 590 | 124 709 | 133 516 | 143 046 | 153 334 | 164 409 | 176 309 | 189 075 | 202 733 | 217 329 | 232 894 |
+| Lohnstufe 12 | 95 852 | 101 608 | 108 349 | 114 905 | 122 905 | 131 587 | 140 977 | 151 117 | 162 031 | 173 760 | 186 340 | 199 802 | 214 184 | 229 525 |
+| Lohnstufe 11 | 94 861 | 100 127 | 106 771 | 113 218 | 121 102 | 129 656 | 138 909 | 148 898 | 159 652 | 171 211 | 183 606 | 196 870 | 211 040 | 226 157 |
+| Lohnstufe 10 | 93 472 | 98 648 | 105 192 | 111 932 | 119 299 | 127 724 | 136 841 | 146 680 | 157 276 | 168 660 | 180 871 | 193 938 | 207 898 | 222 789 |
+| Lohnstufe 9 | 92 082 | 97 170 | 103 612 | 110 645 | 117 496 | 125 795 | 134 774 | 144 463 | 154 899 | 166 110 | 178 136 | 191 006 | 204 756 | 219 421 |
+| Lohnstufe 8 | 90 694 | 96 091 | 102 035 | 108 959 | 115 693 | 123 863 | 132 705 | 142 245 | 152 520 | 163 562 | 175 400 | 188 074 | 201 613 | 216 053 |
+| Lohnstufe 7 | 89 305 | 95 009 | 100 456 | 107 273 | 113 889 | 121 932 | 130 636 | 140 028 | 150 141 | 161 012 | 172 664 | 185 141 | 198 470 | 212 683 |
+| Lohnstufe 6 | 87 915 | 93 531 | 98 879 | 105 586 | 112 485 | 120 000 | 128 566 | 137 810 | 147 764 | 158 461 | 169 929 | 182 211 | 195 326 | 209 314 |
+| Lohnstufe 5 | 86 524 | 92 053 | 97 302 | 103 899 | 111 080 | 118 069 | 126 495 | 135 593 | 145 387 | 155 913 | 167 196 | 179 279 | 192 182 | 205 947 |
+| Lohnstufe 4 | 85 137 | 90 572 | 96 122 | 102 214 | 109 276 | 116 140 | 124 426 | 133 375 | 143 008 | 153 361 | 164 462 | 176 345 | 189 041 | 202 579 |
+| Lohnstufe 3 | 83 749 | 89 091 | 94 941 | 100 528 | 107 471 | 114 209 | 122 358 | 131 157 | 140 630 | 150 810 | 161 730 | 173 413 | 185 897 | 199 211 |
+| Lohnstufe 2 | 82 360 | 87 613 | 93 362 | 98 842 | 105 669 | 112 678 | 120 289 | 128 939 | 138 253 | 148 261 | 158 995 | 170 480 | 182 754 | 195 843 |
+| Lohnstufe 1 | 80 971 | 86 134 | 91 784 | 97 155 | 103 867 | 111 143 | 118 221 | 126 721 | 135 877 | 145 712 | 156 260 | 167 547 | 179 612 | 192 474 |
+| Anlaufstufe 1 | 78 191 | 83 174 | 88 626 | 94 580 | 100 257 | 107 283 | 114 085 | 122 286 | 131 119 | 140 611 | 150 790 | 161 684 | 173 323 | 185 738 |
+| Anlaufstufe 2 | 75 413 | 80 214 | 85 472 | 91 208 | 96 649 | 103 420 | 110 744 | 117 851 | 126 364 | 135 511 | 145 319 | 155 818 | 167 039 | 179 002 |
 
 [^1]: Fassung gemäss RRB vom 23. November 2016 (OS 72, 32; ABl 2016-12-09). In Kraft seit 1. März 2017.
 [^2]: OS 55, 249.
@@ -3132,16 +3190,18 @@ Staatsschreiber/in
 [^28]: Fassung gemäss RRB vom 11. Dezember 2002 (OS 57, 352). In Kraft seit 1. Januar 2003.
 [^29]: Text siehe OS 55, 296.
 [^30]: Fassung gemäss RRB vom 2. Dezember 2009 (OS 65, 1; ABl 2009, 2421). In Kraft seit 1. Juli 2010.
-[^31]: Fassung gemäss Berichtigung vom 12. März 2010 (OS 65, 155). In Kraft seit 1. Juli 2010.
-[^32]: Fassung gemäss RRB vom 19. August 2015 (OS 70, 357; ABl 2015-08-28). In Kraft seit 1. Januar 2016.
-[^33]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 451). In Kraft seit 1. Januar 2005.
-[^34]: Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
-[^35]: Obsolet.
-[^36]: Aufgehoben; OS 48, 389.
-[^37]: LS 432.111; heute: LS 170.61.
-[^38]: Fassung gemäss RRB vom 16. Mai 2001 (OS 56, 607). In Kraft seit 1. Juli 2001.
-[^39]: Fassung gemäss RRB vom 24. Juli 2002 (OS 57, 271). In Kraft seit 1. September 2002.
-[^40]: Eingefügt durch RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
-[^41]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft seit 1. Juli 2008.
-[^42]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
-[^43]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 997; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
+[^31]: Fassung gemäss RRB vom 4. Oktober 2017 (OS 72, 574; ABl 2017-10-20). In Kraft seit 1. Januar 2018.
+[^32]: Fassung gemäss Berichtigung vom 12. März 2010 (OS 65, 155). In Kraft seit 1. Juli 2010.
+[^33]: Fassung gemäss RRB vom 19. August 2015 (OS 70, 357; ABl 2015-08-28). In Kraft seit 1. Januar 2016.
+[^34]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 451). In Kraft seit 1. Januar 2005.
+[^35]: Fassung gemäss RRB vom 1. November 2017 (OS 73, 16; ABl 2017-11-10). In Kraft seit 1. Januar 2018.
+[^36]: Obsolet.
+[^37]: Aufgehoben; OS 48, 389.
+[^38]: LS 432.111; heute: LS 170.61.
+[^39]: Fassung gemäss RRB vom 16. Mai 2001 (OS 56, 607). In Kraft seit 1. Juli 2001.
+[^40]: Fassung gemäss RRB vom 24. Juli 2002 (OS 57, 271). In Kraft seit 1. September 2002.
+[^41]: Eingefügt durch RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
+[^42]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft seit 1. Juli 2008.
+[^43]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
+[^44]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 997; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
+[^45]: Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
