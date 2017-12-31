@@ -1,19 +1,19 @@
 ---
 jurisdiction: "SG"
 number: "331.538"
-title: "Regierungsbeschluss über die Prämienverbilligung 2017 für Personen im Kanton St.Gallen"
+title: "Regierungsbeschluss über die Prämienverbilligung 2018 für Personen im Kanton St.Gallen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.538/versions/2178/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.538/versions/2345/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14408"
 format: "lexwork"
 ---
 
 331.538
 
-Regierungsbeschluss<br>über die Prämienverbilligung 2017 für Personen im Kanton St.Gallen
+Regierungsbeschluss<br>über die Prämienverbilligung 2018 für Personen im Kanton St.Gallen
 
-vom 06.12.2016 (Stand 01.01.2017)
+vom 05.12.2017 (Stand 01.01.2018)
 
 Die Regierung des Kantons St.Gallen
 
@@ -40,17 +40,17 @@ als Beschluss:[^2]
 <sup>1</sup> Die regionalen Referenzprämien betragen:
 
 - a) für eine erwachsene Person ab dem 26. Altersjahr:
-  -  Region 1: Fr. 4'402.20
-  -  Region 2: Fr. 4'099.20
-  -  Region 3: Fr. 3'912.00
+  -  Region 1: Fr. 4'699.80
+  -  Region 2: Fr. 4'343.40
+  -  Region 3: Fr. 4'157.40
 - b) für eine erwachsene Person bis zum vollendeten 25. Altersjahr:
-  -  Region 1: Fr. 4'222.80
-  -  Region 2: Fr. 3'932.40
-  -  Region 3: Fr. 3'760.80
+  -  Region 1: Fr. 4'473.60
+  -  Region 2: Fr. 4'162.80
+  -  Region 3: Fr. 3'998.40
 - c) für ein Kind:
-  -  Region 1: Fr. 1'032.00
-  -  Region 2: Fr. 940.80
-  -  Region 3: Fr. 902.40
+  -  Region 1: Fr. 1'083.60
+  -  Region 2: Fr. 996.00
+  -  Region 3: Fr. 956.40
 
 # (2.) II. Belastungsgrenzen
 
@@ -63,27 +63,27 @@ als Beschluss:[^2]
 <sup>1</sup> Die Belastungsgrenzen in Prozent betragen:
 
 - a) für Alleinstehende ohne Kinder:
-  -  massgebendes Einkommen bis Fr. 7'500.–: 13,6 Prozent
-  -  massgebendes Einkommen von Fr. 7'501.– bis Fr. 12'500: 15,6 Prozent
-  -  massgebendes Einkommen ab Fr. 12'501.–: 16,6 Prozent
+  -  massgebendes Einkommen bis Fr. 7'500.–: 15,0 Prozent
+  -  massgebendes Einkommen von Fr. 7'501.– bis Fr. 12'500.–: 17,0 Prozent
+  -  massgebendes Einkommen ab Fr. 12'501.–: 18,0 Prozent
 - b) für Verheiratete ohne Kinder:
-  -  massgebendes Einkommen bis Fr. 10'000.–: 13,6 Prozent
-  -  massgebendes Einkommen von Fr. 10'001.– bis Fr. 15'000.–: 15,6 Prozent
-  -  massgebendes Einkommen ab Fr. 15'001.–: 16,6 Prozent
+  -  massgebendes Einkommen bis Fr. 10'000.–: 15,0 Prozent
+  -  massgebendes Einkommen von Fr. 10'001.– bis Fr. 15'000.–: 17,0 Prozent
+  -  massgebendes Einkommen ab Fr. 15'001.–: 18,0 Prozent
 - c) für Alleinstehende mit Kindern:
-  -  massgebendes Einkommen bis Fr. 10'000.–: 13,6 Prozent
-  -  massgebendes Einkommen von Fr. 10'001.– bis Fr. 15'000.–: 15,6 Prozent
-  -  massgebendes Einkommen ab Fr. 15'001.–: 17,6 Prozent
+  -  massgebendes Einkommen bis Fr. 10'000.–: 15,0 Prozent
+  -  massgebendes Einkommen von Fr. 10'001.– bis Fr. 15'000.–: 17,0 Prozent
+  -  massgebendes Einkommen ab Fr. 15'001.–: 19,0 Prozent
 - d) für Verheiratete mit Kindern:
-  -  massgebendes Einkommen bis Fr. 15'000.–: 13,6 Prozent
-  -  massgebendes Einkommen von Fr. 15'001.– bis Fr. 20'000.–: 15,6 Prozent
-  -  massgebendes Einkommen ab Fr. 20'001.–: 17,6 Prozent
+  -  massgebendes Einkommen bis Fr. 15'000.–: 15,0 Prozent
+  -  massgebendes Einkommen von Fr. 15'001.– bis Fr. 20'000.–: 17,0 Prozent
+  -  massgebendes Einkommen ab Fr. 20'001.–: 19,0 Prozent
 
 # (3.) III. Obergrenze des Einkommens
 
 ###### Art. 6 Betrag a) ordentlich besteuerte Personen
 
-<sup>1</sup> Die massgebende Obergrenze des Reineinkommens zur Verbilligung der Referenzprämien nach Art. 65 Abs. 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^4] beträgt bei ordentlich besteuerten Personen:
+<sup>1</sup> Die massgebende Obergrenze des nach Art. 12 Abs. 2 Ziff. 1 bis 5<sup>quinquies</sup> der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^4] ermittelten Reineinkommens zur Verbilligung der Referenzprämien nach Art. 65 Abs. 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^5] beträgt bei ordentlich besteuerten Personen:
 
 - a) für Alleinstehende ohne Kinder Fr. 25'000.–
 - b) für Alleinstehende mit einem Kind Fr. 45'000.–
@@ -98,11 +98,11 @@ als Beschluss:[^2]
 - k) für Verheiratete mit vier Kindern Fr. 77'500.–
 - l) für Verheiratete mit fünf und mehr Kindern Fr. 80'000.–
 
-<sup>2</sup> Art. 12 Abs. 3 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^5] wird sachgemäss angewendet.
+<sup>2</sup> Art. 12 Abs. 3 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^6] wird sachgemäss angewendet.
 
 ###### Art. 7 b) quellenbesteuerte Personen
 
-<sup>1</sup> Die massgebende Obergrenze des Bruttoeinkommens zur Verbilligung der Referenzprämien nach Art. 65 Abs. 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^6] beträgt bei quellenbesteuerten Personen:
+<sup>1</sup> Die massgebende Obergrenze des Bruttoeinkommens zur Verbilligung der Referenzprämien nach Art. 65 Abs. 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^7] beträgt bei quellenbesteuerten Personen:
 
 - a) für Alleinstehende ohne Kinder Fr. 33'400.–
 - b) für Alleinstehende mit einem Kind Fr. 60'000.–
@@ -117,26 +117,27 @@ als Beschluss:[^2]
 - k) für Verheiratete mit vier Kindern Fr. 103'400.–
 - l) für Verheiratete mit fünf und mehr Kindern Fr. 106'700.–
 
-<sup>2</sup> Art. 12 Abs. 3 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^7] wird sachgemäss angewendet.
+<sup>2</sup> Art. 12 Abs. 3 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^8] wird sachgemäss angewendet.
 
-nGS 2017-006
+nGS 2018-009
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 2017-006 | 06.12.2016 | 01.01.2017 |
+| Erlass | Grunderlass | 2018-009 | 05.12.2017 | 01.01.2018 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 06.12.2016 | 01.01.2017 | Erlass | Grunderlass | 2017-006 |
+| 05.12.2017 | 01.01.2018 | Erlass | Grunderlass | 2018-009 |
 
 [^1]: sGS 331.111.
-[^2]: Im Amtsblatt veröffentlicht am 27. Dezember 2016, ABl 2016, 3673 ff.; in Vollzug ab 1. Januar 2017.
+[^2]: Im Amtsblatt veröffentlicht am 18. Dezember 2017, ABl 2017, 3703 ff.; in Vollzug ab 1. Januar 2018.
 [^3]: sGS 331.111.
-[^4]: SR 832.10.
-[^5]: sGS 331.111.
-[^6]: SR 832.10.
-[^7]: sGS 331.111.
+[^4]: sGS 331.111.
+[^5]: SR 832.10.
+[^6]: sGS 331.111.
+[^7]: SR 832.10.
+[^8]: sGS 331.111.
