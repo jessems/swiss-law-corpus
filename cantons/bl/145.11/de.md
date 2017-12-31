@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/12544/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/12547/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "pdf"
 ---
@@ -15,11 +15,10 @@ format: "pdf"
 
 Dienstordnung
 der Sicherheitsdirektion *
-Vom 23. Oktober 1984 (Stand 1. Oktober 2016)
-
+Vom 23. Oktober 1984 (Stand 1. Januar 2018)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 8 des Verwaltungsorganisationsgesetzes vom 6. Juni 19831) und
-§ 6 des Dekrets vom 6. Juni 19832) zum Verwaltungsorganisationsgesetz, *
+gestützt auf § 20 Absatz 4 und § 24 des Gesetzes vom 28. September 20171)
+über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), *
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -33,25 +32,19 @@ im Bereich des Justizwesens:
 juristische Vorbereitung der Gesetzgebung,
 2.
 Begutachtung der vom Regierungsrat zugewiesenen Rechtsfragen,
+2.bis * Vorbereitung von Beschwerdeentscheiden des Regierungsrats,
 3.
 Massnahmen staatsrechtlicher Natur im Verkehr mit anderen Kantonen, dem Bund oder dem Ausland,
-4. * Aufsicht über die Erbschafts-, Grundbuch-, Betreibungs- und Konkursämter sowie über das Notariatswesen und das Handels- und
-Güterrechtsregister;
-5. * Kindes- und Erwachsenenschutz,
-6. * die Staatsanwaltschaft,
-7.
-Aufsicht über die Stiftungen und die Einrichtungen der beruflichen
-Vorsorge,
-*
-8.
-Bürgerrechtswesen,
-9. * Aufsicht über den Datenschutz;
-10. * Zivilstandswesen
-11. * Integrationsfragen
-12. * Kindesschutz- und Familienfragen.
-
-1) GS 28.436, SGS 140
-2) GS 28.448, SGS 140.1
+4. * Aufsicht über das Erbschafts-, das Grundbuch-, das Betreibungsund Konkurswesen sowie die Handelsregisterführung;
+5. * Aufsicht über die Kindes- und Erwachsenenschutzbehörden; Aufgaben der kantonalen Zentralbehörde für internationalen Kindes- und
+Erwachsenenschutz,
+6. * die Strafverfolgung,
+7. * …
+8. * Bürgerrechtswesen,
+9. * …
+10. * Zivilstandswesen,
+11. * Integrationsfragen,
+1) GS 2017.083, SGS 140
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -60,15 +53,20 @@ GS 28.710
 145.11
 
 2
-b. *
+
+b.
+
+*
 
 c. *
 
-im Bereich des Polizeiwesens:
+12. * Kindesschutz- und Familienfragen.
+im Bereich öffentliche Sicherheit:
 1.
 Sicherheits-, Kriminal- und Verkehrspolizei,
+*
 2.
-Verfügung über die Polizei Basel-Landschaft,
+…
 3.
 Motorfahrzeugkontrolle,
 4.
@@ -77,8 +75,7 @@ kantonale Koordinationsstelle Strafregister,
 Straf- und Massnahmenvollzug sowie Bewährungshilfe,
 6.
 Gefängniswesen,
-7.
-Begutachtung von Begnadigungsgesuchen zu Handen der Begnadigungsinstanz,
+7. * …
 8.
 Opferhilfe,
 9.
@@ -91,8 +88,9 @@ Identitätskarten),
 und des Alkoholverkaufs,
 14. * Bewilligungen, Vollzug und Aufsicht im Bereich des Sammlungswesens, der Spielautomaten, der Geschicklichkeitsspiele und der Unterhaltungsspiele (Tombola, Lottospiele, andere Unterhaltungsspiele, Totalisatorwetten);
 15. Aufsicht über das Filmwesen,
-16. Verwaltung des Lotteriefonds,
-17. Vollzug zivil- und verwaltungsrechtlicher Entscheide.
+16. * Verwaltung des Swisslos-Fonds,
+17. * Vollzug zivil- und verwaltungsrechtlicher Entscheide,
+18. * Bedrohungsmanagement.
 im Bereich des Militärwesens und des Bevölkerungsschutzes:
 1.
 Vollzug der Militärgesetzgebung und der Verfügungen des Departements für Verteidigung, Bevölkerungsschutz und Sport (VBS),
@@ -103,70 +101,59 @@ Vollzug der Vorschriften über den Wehrpflichtersatz,
 4.
 Aufsicht über das Schiesswesen ausser Dienst und Ernennung der
 kantonalen Schiesskommission,
-5. * Aufsicht über den Waffenplatz Liestal,
-6.
-Vollzug der Gesetzgebung über den Bevölkerungsschutz und den
-Zivilschutz,
-7.
-Leitung und Sicherstellung der Einsatzbereitschaft des Kantonalen
-Krisenstabes,
-8.
-Sicherstellung der Einsatzbereitschaft der Schadenplatzkommandos.
+5. * Vollzug der Militärgesetzgebung,
+6. * Vollzug der Gesetzgebung über den Bevölkerungsschutz, den Zivilschutz, den Kulturgüterschutz und der wirtschaftlichen Landesversorgung,
+7. * …
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
 
-3
-
 145.11
+
+3
+8.
+
+Sicherstellung der Einsatzbereitschaft der Schadenplatzkommandos.
 
 § 2
 Dienststellen
 1
-Die Direktion umfasst folgende Dienststellen: *
-a.
-Generalsekretariat,
-b.
-Amt für Migration,
-c.
-Amt für Militär und Bevölkerungsschutz,
-d. * Massnahmezentrum für junge Erwachsene Arxhof
-e.
-Bezirksschreibereien (6),
-f.
-Jugendanwaltschaft,
-g.
-Motorfahrzeugkontrolle,
-h.
-Polizei Basel-Landschaft,
-i.
-Rechtsdienst des Regierungsrates,
-k.
-Staatsanwaltschaft.
+Die Gliederung der Direktion in Dienststellen richtet sich nach § 10 der Verordnung vom 19. Dezember 20171) zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft. *
+a. * …
+b. * …
+c. * …
+d. * …
+e. * …
+f. * …
+g. * …
+h. * …
+i. * …
+k. * …
 2
-Die Motorfahrzeugprüfstation beider Basel ist der Direktion administrativ zugeordnet. *
+…*
 3
 ... *
 § 2a *
-Bereiche
-1
-Die Dienststellen sind folgenden Bereichen zugeordnet:
-a. * Bereich Generalsekretariat: umfassend das Generalsekretariat und die
-Motorfahrzeugprüfstation beider Basel;
-b. * Bereich Polizei: umfassend die Polizei Basel-Landschaft;
-c. * Bereich Sicherheit 1: umfassend das Amt für Migration, das Amt für Militär und Bevölkerungsschutz und die Motorfahrzeugkontrolle;
-d. * Bereich Sicherheit 2: umfassend die Jugendanwaltschaft und das Massnahmenzentrum für junge Erwachsene Arxhof;
-e. * Bereich Zivilrecht: umfassend die Bezirksschreiberei Arlesheim, die Bezirksschreiberei Binningen, die Bezirksschreiberei Laufen, die Bezirksschreiberei Liestal, die Bezirksschreiberei Sissach und die Bezirksschreiberei Waldenburg;
-f. * Bereich Staatsanwaltschaft.
-2
-Der Rechtsdienst des Regierungsrates ist keinem Bereich zugeordnet.
+
+…
+
 § 3*
 Direktionsvorsteherin oder Direktionsvorsteher
 1
 Die Direktionsvorsteherin oder der Direktionsvorsteher erlässt die Stellenbeschriebe für die Bereichsleiterinnen und Bereichsleiter und regelt deren Stellvertretung. *
 2
 Sie oder er oder die Generalsekretärin oder der Generalsekretär als Beauftragte/er überweist den Bereichen die in ihren Geschäftsbereich fallenden Aufgaben.
+§ 3a *
+Bereichsleiterinnen und Bereichsleiter
+1
+Die Bereichsleiterinnen und Bereichsleiter führen als Beauftragte der Direktionsvorsteherin oder des Direktionsvorstehers ihren Bereich in betrieblicher,
+fachlicher, finanzieller und personeller Hinsicht.
+2
+…*
+
+1) GS 2017.086, SGS 140.11
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -175,13 +162,6 @@ GS 28.710
 
 145.11
 
-§ 3a *
-Bereichsleiterinnen und Bereichsleiter
-1
-Die Bereichsleiterinnen und Bereichsleiter führen als Beauftragte der Direktionsvorsteherin oder des Direktionsvorstehers ihren Bereich in betrieblicher,
-fachlicher, finanzieller und personeller Hinsicht.
-2
-Die Bereichsleiterinnen und Bereichsleiter sind zugleich Dienststellenleiterinnen und Dienststellenleiter.
 § 3b *
 Geschäftsleitung
 1
@@ -198,13 +178,14 @@ bei Geschäften des Regierungsrats und der Direktion von strategisch politischer
 Befugnisse der Dienststellen
 1
 Die Befugnis der Dienststellen, Verfügungen zu erlassen, richtet sich nach
-der Gesetzgebung und den Vorschriften dieser Verordnung (§ 8 Verwaltungsorganisationsgesetz).
+der Gesetzgebung und den Vorschriften dieser Verordnung (§ 20 Absatz 4
+RVOG BL1)). *
 2
 Die Befugnis der Abteilungen und Ressorts, Verfügungen zu erlassen, richtet
 sich nach der Gesetzgebung. Soweit ihre Abteilungen und Ressorts von der
 Dienststelle mit der selbständigen Erledigung von Aufgaben beauftragt sind, erlassen und unterzeichnen sie die Verfügungen im Namen der Dienststellen.
 3
-Die Dienststelle, welche die Verfügung erlassen hat, stellt die Rechtskraftbescheinigung gemäss § 30 Absatz 3 Buchstabe a der Verordnung vom 30. November 20041) zum Verwaltungsverfahrensgesetz Basel-Landschaft (Vo VwVG
+Die Dienststelle, welche die Verfügung erlassen hat, stellt die Rechtskraftbescheinigung gemäss § 30 Absatz 3 Buchstabe a der Verordnung vom 30. November 20042) zum Verwaltungsverfahrensgesetz Basel-Landschaft (Vo VwVG
 BL) aus. *
 § 5*
 Dienststellenleiterinnen und Dienststellenleiter
@@ -217,7 +198,14 @@ unter Vorbehalt von § 4 Absatz 2 2. Satz.
 Sie oder er erlässt die Stellenbeschriebe für die Abteilungs- und Ressortleite rinnen und -leiter. *
 4
 Die Delegation der Unterschriftsberechtigung und die Stellenbeschriebe bedürfen der Genehmigung der Direktionsvorsteherin oder des Direktionsvorstehers. *
-1) GS 35.327, SGS 175.11
+§ 5a *
+Direktionskonferenz
+1
+Zur Koordination der Aufgaben der Direktion und zum Informationsaustausch
+finden unter der Leitung der Direktionsvorsteherin oder des Direktionsvorstehers Direktionskonferenzen statt.
+
+1) GS 2017.083, SGS 140
+2) GS 35.327, SGS 175.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -227,22 +215,118 @@ GS 28.710
 
 5
 
-§ 5a *
-Direktionskonferenz
-1
-Zur Koordination der Aufgaben der Direktion und zum Informationsaustausch
-finden unter der Leitung der Direktionsvorsteherin oder des Direktionsvorstehers Direktionskonferenzen statt.
-2
 An den Direktionskonferenzen nehmen die Dienststellenleiterinnen und
 Dienststellenleiter teil. Die Direktionsvorsteherin oder der Direktionsvorsteher
 kann weitere Personen einladen.
+2
 
 2 Organisation und Befugnisse der Dienststellen
 § 6*
+
+…
+
+§ 6a *
 Generalsekretariat
 1
-Die Organisation, Aufgaben und Befugnisse des Generalsekretariats richten
-sich nach der Dienstordnung des Generalsekretariats der Sicherheitsdirektion 1).
+Das Generalsekretariat ist in folgende Einheiten gegliedert:
+a.
+Bewilligungen, Freiheitsentzug, Soziales mit den Fachbereichen:
+1.
+Pass- und Patentbüro, umfassend:
+1.1 Ausweisschriften für Schweizerbürgerinnen und -bürger;
+1.2 Bewilligungswesen (Patente);
+2.
+Bewährungshilfe, umfassend:
+2.1 Bewährungshilfe;
+2.2 Sozialdienst in den Gefängnissen;
+2.3 Beratungsstelle für gewaltausübende Personen;
+3.
+Soziales und Gefängnisse, umfassend:
+3.1 Opferhilfe, Vollzug des Frauenhausgesetzes 1), häusliche Gewalt;
+3.2 Kindes- und Jugendschutz;
+3.3 Vollzug zivil- und verwaltungsrechtlicher Entscheide;
+3.4 Gefängniswesen;
+4.
+Straf- und Massnahmenvollzug;
+5.
+Bedrohungsmanagement;
+b.
+Familien, Integration und Dienste mit den Fachbereichen:
+1.
+Familien;
+2.
+Integration;
+3.
+Dienste, umfassend:
+3.1 Parlamentarische Vorstösse;
+3.2 Fundbüro und Verwertungsdienst;
+c.
+Kommunikation;
+d.
+Rechtsetzung;
+e.
+Zentrale Dienste mit den Fachbereichen:
+1.
+Sekretariat;
+2.
+Personal;
+1) GS 29.629, SGS 856
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+6
+
+f.
+
+3.
+Organisation;
+4.
+Informatik;
+5.
+Finanzen und Controlling;
+6.
+Swisslos-Fonds;
+Administrative Aufsicht Kindes- und Erwachsenenschutzbehörde
+(KESB) / Schuldbetreibung und Konkurs (SchKG).
+
+§ 6b *
+Generalsekretariat, selbständige Aufgabenerledigung
+1
+Dem Generalsekretariat werden folgende Aufgaben der Sicherheitsdirektion
+zur selbständigen Erledigung übertragen:
+a.
+Bewilligungen, Freiheitsentzug, Soziales:
+1.
+Verfügungen betreffend Ausweisschriften für Schweizerbürgerinnen
+und -bürger;
+2.
+Verfügungen betreffend Gastgewerbe, Alkoholverkauf, Spielautomaten, Geschicklichkeits- und Unterhaltungsspiele, Totalisatorwetten,
+Reisendengewerbe, Taxiwesen, öffentliche Sammlungen, gewerbsmässige Partnerschaftsvermittlungen vom und ins Ausland,
+Konsumkreditvermittlungen und -vergaben, freiwillige Fahrnisversteigerung, öffentliche Filmvorführungen;
+3.
+Verfügungen betreffend Straf- und Massnahmenvollzug;
+4.
+Verfügungen betreffend Gefängniswesen;
+5.
+Verfügungen betreffend Bewährungshilfe;
+6.
+Verfügungen betreffend Vollzug zivil- und verwaltungsrechtlicher
+Entscheide;
+b.
+Familien, Integration und Dienste:
+1.
+Verfügungen des Fundbüros und des Verwertungsdienstes;
+2.
+Verfügungen betreffend Staatshaftung.
+c.
+Administrative Aufsicht Kindes- und Erwachsenenschutzbehörde
+(KESB) / Schuldbetreibung und Konkurs (SchKG):
+1.
+Verfügungen betreffend Aufsicht.
 § 7*
 
 …
@@ -256,160 +340,64 @@ sich nach der Dienstordnung des Generalsekretariats der Sicherheitsdirektion 1).
 …
 
 § 10 *
-Amt für Militär und Bevölkerungsschutz
-1
-Die Organisation, Aufgaben und Befugnisse des Amts für Militär und Bevölkerungsschutz richten sich nach der Dienstordnung des Amts für Militär und Bevölkerungsschutz.
-§ 11 *
-Massnahmezentrum für junge Erwachsene Arxhof
-1
-Das Massnahmenzentrum für junge Erwachsene Arxhof ist zuständig für den
-Vollzug von Massnahmen gemäss § 2 der Verordnung vom 21. Januar 20142)
-über das Massnahmenzentrum für junge Erwachsene Arxhof. *
-2
-Für die Organisation des Massnahmenzentrums für junge Erwachsene Arxhof
-gilt die Verordnung vom 21. Januar 20143) über das Massnahmenzentrum für
-junge Erwachsene Arxhof. *
 
-1) GS 33.1454, SGS 145.12
-2) GS 2014.008, SGS 266.11
-3) GS 2014.008, SGS 266.11
+…
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
-
-6
-
-145.11
-
-§ 12
-Bezirksschreibereien
-1
-Die Bezirksschreibereien haben die Befugnisse, die ihnen die Gesetzgebung
-überträgt, namentlich in folgenden Bereichen:
-a.
-Notariatswesen,
-b.
-Grundbuchführung,
-c.
-Verschreibungsprotokoll für Viehverpfändungen,
-d.
-Eigentumsvorbehaltsregister,
-e.
-Betreibungs- und Konkurswesen,
-f. * Erbschaftswesen,
-g. * Öffentliche Grundstücksversteigerungen.
-2
-Sie umfassen folgende Abteilungen:
-a.
-Grundbuchamt,
-b.
-Erbschaftsamt,
-c.
-Betreibungsamt,
-d.
-Konkursamt.
-3
-Die Bezirksschreiberei Liestal führt das Schiffsregister.
-4
-Der Bezirksschreiberei Arlesheim sind überdies zugeordnet: *
-a.
-die Zivilrechtsabteilung 1, bestehend aus den Ressorts:
-1.
-Adoptionen und Namensänderungen
-2.
-Bürgerrechtswesen
-3. * Kindes- und Erwachsenenschutz
-4.
-Zivilstandswesen, einschliesslich Zivilstandsämter
-5. * ...
-b.
-die Zivilrechtsabteilung 2, bestehend aus den Ressorts:
-1.
-Handelsregisteramt
-2. * ...
-§ 12a *
-
-Selbständige Aufgabenerledigung durch Zivilrechtsabteilungen
-1 und 2
-1
-Der Bezirksschreiberei Arlesheim werden die folgenden Aufgaben der Sicherheitsdirektion zur selbständigen Erledigung übertragen: *
-a.
-Im Bereich Zivilrechtsabteilung 1
-1.
-Bewilligungen von Adoptionen
-2.
-Auskunftsersuchen von Adoptivkindern
-3.
-Verfügungen im Bereich des Pflegekinderwesens
-4.
-Bewilligungen von Namensänderungen
-*
-5.
-...
-6. * ...
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
 
 7
-7.
 
-b. *
+145.11
 
-Von Amtes wegen zu erhebende Klagen auf Ungültigerklärung der
-Ehe und der eingetragenen Partnerschaft
-8.
-Verfügungen und Entscheide im Bereich des Zivilstandswesens gemäss Dekret vom 12. März 19981) über das Zivilstandswesen
-9.
-Verfügungen im Bereich des Erwerbs und Verlusts des Bürgerrechts
-gemäss Bürgerrechtsgesetz vom 21. Januar 19932)
-Im Bereich Zivilrechtsabteilung 2: Verfügungen betreffend die Führung
-des Handelsregisters
-
-§ 12b *
-
-Selbständige Aufgabenerledigung durch die Bereichsleitung
-Zivilrecht
+§ 10a * Amt für Militär und Bevölkerungsschutz
 1
-Der Bereichsleitung Zivilrecht werden die folgenden Aufgaben der Sicherheitsdirektion zur selbständigen Erledigung übertragen:
-1.
-Bewilligung betreffend Verlängerung der Deliberationsfrist gemäss Artikel 587 Absatz 2 ZGB3).
-2.
-Prüfung von Bewilligungen betreffend das bäuerliche Bodenrecht und
-Verfügung über den allfälligen Beschwerdeverzicht.
-3.
-Prüfung von Bewilligungen betreffend Grundstückserwerb durch Personen im Ausland und Verfügung über den allfälligen Beschwerdeverzicht.
-4.
-Weisungen über die Amtsführung der Bezirksschreibereien (Notariate,
-Grundbuchämter, Erbschaftsämter, Betreibungs- und Konkursämter) sowie der privaten Notariate.
-5.
-Genehmigung von Amtsstempeln und Amtssiegeln der privaten Notarinnen und Notare sowie Veranlassung deren Herstellung.
-§ 13 *
-Amt für Migration
-1
-Das Amt für Migration hat die Aufgaben und Befugnisse, die ihm die Gesetzgebung beim Vollzug der Bundesvorschriften über das Ausländer- und Asylwesen überträgt. Es ist auch zuständig für den Vollzug der strafrechtlichen
-Landesverweisung gemäss den Art. 66a-d des Schweizerischen Strafgesetzbuches4). *
-2
-Es umfasst folgende Abteilungen:
+Das Amt für Militär und Bevölkerungsschutz ist in folgende Einheiten gegliedert:
 a.
-Bewilligte Aufenthalte,
+Militär;
 b.
-Asylbereich / Ungeregelte Aufenthalte,
+Bevölkerungsschutz.
+2
+Die vom Bundesrecht und dem kantonalen Recht übertragenen Aufgaben umfassen insbesondere:
+a.
+die Erfassung und Orientierung der Stellungspflichtigen;
+b.
+die administrative Unterstützung der Rekrutierung;
 c.
-Zentrale Dienste.
-
-1)
-2)
-3)
-4)
-
-GS 33.140, SGS 211.1A
-GS 31.262, SGS 110
-SR 210
-SR 311.0, Stand 1. Oktober 2016.
+das Kontrollwesen der Wehr- und Schutzdienstpflichtigen;
+d.
+den Wehrpflichtersatz;
+e
+die Bewirtschaftung der kantonalen Ausbildungsinfrastrukturen für Armee
+und Bevölkerungsschutz;
+f.
+das Schiesswesen, insbesondere die Kontrolle der Schiesspflicht , die
+Anerkennung der Schiessvereine, die Betriebsbewilligung für Schiessanlagen, die Ernennung der kantonalen Schiesskommissionen und die Ausrichtung von Beiträgen an regionale Schiessanlagen;
+g.
+die Leitung der Planung, Umsetzung, Koordination und Steuerung der Belange des Bevölkerungsschutzes;
+h.
+die Leitung und Sicherstellung der Einsatzbereitschaft des Kantonalen
+Krisenstabs;
+i.
+die Sicherstellung der Einsatzbereitschaft der Schadenplatzkommandantinnen und Schadenplatzkommandanten sowie der Schadenplatzkommandos;
+j.
+die Leitung und Sicherstellung der Einsatzbereitschaft der kantonalen
+Einsatzorganisationen;
+k.
+die Sicherstellung der Einsatzbereitschaft der kantonalen spezifischen
+Stützpunktfeuerwehren für A-, B-, C-Ereignisse, Verunreinigungen auf
+Oberflächengewässer sowie der Rheinrettung;
+l.
+die Ausbildung, das Training und die Prüfung von Führungsstäben, Formationen und Fachpersonen in den zugewiesenen Bereichen;
+m. den Vollzug der eidgenössischen und kantonalen Gesetze des Zivilschutzes sowie in den zugewiesenen Bereichen;
+n.
+die Koordination der Massnahmen in den zugewiesenen Bereichen mit
+dem Bund, den benachbarten Kantonen, den Gemeinden, der Armee,
+dem benachbarten Ausland und Privaten;
+o.
+die Sicherstellung des kantonalen Delegierten der Wirtschaftlichen
+Landesversorgung.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -419,6 +407,141 @@ GS 28.710
 
 8
 
+§ 10b * Zusammenarbeit mit anderen Dienststellen
+1
+Die Dienststellen der kantonalen Verwaltung erteilen dem Amt für Militär und
+Bevölkerungsschutz
+alle
+erforderlichen
+Auskünfte
+in
+Bezug
+auf
+Grossereignisse, Katastrophen, Notlagen, schwere Mangellagen und Krisen
+und stellen ihm die nötigen Unterlagen zur Verfügung.
+§ 10c * Leitung Kantonaler Krisenstab
+1
+Der Leiter oder die Leiterin des Amts für Militär und Bevölkerungsschutz leitet
+den Kantonalen Krisenstab (KKS).
+§ 10d * Kreiskommandant oder Kreiskommandantin
+1
+Der Kreiskommandant oder die Kreiskommandantin muss einen Offiziersgrad
+der Armee bekleiden.
+§ 11 *
+Massnahmezentrum für junge Erwachsene Arxhof
+1
+Das Massnahmenzentrum für junge Erwachsene Arxhof ist zuständig für den
+Vollzug von Massnahmen gemäss § 2 der Verordnung vom 21. Januar 20141)
+über das Massnahmenzentrum für junge Erwachsene Arxhof. *
+2
+Für die Organisation des Massnahmenzentrums für junge Erwachsene Arxhof
+gilt die Verordnung vom 21. Januar 20142) über das Massnahmenzentrum für
+junge Erwachsene Arxhof. *
+§ 12
+Zivilrechtsverwaltung, Aufgaben *
+1
+Der Aufgabenbereich der Zivilrechtsverwaltung umfasst namentlich: *
+a. * Grundbuchführung;
+b. * Handelsregisterführung;
+c. * Betreibungs- und Konkurswesen;
+d. * Verschreibungsprotokoll für die Viehverpfändung;
+e. * Eigentumsvorbehaltsregister;
+f. * öffentliche Grundstücksversteigerungen;
+g. * Zivilstandswesen;
+h. * Erbschaftswesen;
+i. * Bürgerrechtswesen;
+j. * Adoptionen und Namensänderungen;
+k. * Aktuariat der Notariatskommission;
+l. * Führung des Schiffsregisters;
+m. * Aufbewahrung von Vorsorgeaufträgen.
+2
+…*
+1) GS 2014.008, SGS 266.11
+2) GS 2014.008, SGS 266.11
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+9
+3
+4
+
+…*
+…*
+
+§ 12a * Zivilrechtsverwaltung, Organisation *
+1
+Die Zivilrechtsverwaltung gliedert sich wie folgt: *
+a. * Leitung;
+1. * …
+2. * …
+3. * …
+4. * …
+5. * …
+6. * …
+7. * …
+8. * …
+9. * …
+*
+b.
+…
+c. * Abteilung Finanz und Administration, umfassend die Ressorts Finanzen,
+Namensänderungen, Adoptionen, Support- und Infrastrukturdienste;
+d. * Grundbuchamt;
+e. * Handelsregisteramt;
+f. * Zivilstandsamt;
+g. * Erbschaftsamt;
+h. * Abteilung Bürgerrechtswesen;
+i. * Abteilung Recht und Aufsicht, umfassend den Rechtsdienst der Dienststelle und die kantonale Aufsicht im Zivilstandswesen;
+j. * Hauptabteilung Betreibungs- und Konkursamt, umfassend die Abteilung
+Betreibungen und die Abteilung Konkurse.
+§ 12b * Zivilrechtsverwaltung, selbständige Aufgabenerledigung *
+1
+Der Zivilrechtsverwaltung werden folgende Aufgaben der Sicherheitsdirektion
+zur selbständigen Erledigung übertragen: *
+1. * Prüfung von Bewilligungen betreffend das bäuerliche Bodenrecht und
+Verfügung über den allfälligen Beschwerdeverzicht;
+2. * Prüfung von Bewilligungen betreffend Grundstückserwerb durch Personen im Ausland und Verfügung über den allfälligen Beschwerdeverzicht;
+3. * Verfügungen im Bereich des Adoptionswesens;
+4. * Auskunftsersuchen von adoptierten Personen;
+5. * Verfügungen im Bereich von Namensänderungsverfahren;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+10
+
+145.11
+
+6. *
+
+Verfügungen im Bereich des Erwerbs und Verlusts des Bürgerrechts gemäss kantonaler Bürgerrechtsgesetzgebung;
+7. * Entscheid über das Bestehen eines umstrittenen Schweizer- und
+Kantonsbürgerrechts;
+8. * Verfügungen und Entscheide im Bereich des Zivilstandswesens, die gemäss Bundesrecht und kantonalem Recht in die Zuständigkeit der Aufsichtsbehörde fallen;
+*
+9.
+Bewilligung betreffend Verlängerung der Deliberationsfrist gemäss Art.
+576 sowie 587 Absatz 2 ZGB1);
+10. * Verfügungen betreffend die Führung des Handelsregisters;
+11. * von Amtes wegen zu erhebende Klagen auf Ungültigkeit der Ehe und der
+eingetragenen Partnerschaft.
+§ 13 *
+Amt für Migration
+1
+Das Amt für Migration hat die Aufgaben und Befugnisse, die ihm die Gesetzgebung beim Vollzug der Bundesvorschriften über das Ausländer- und Asylwesen überträgt. Es ist auch zuständig für den Vollzug der strafrechtlichen
+Landesverweisung gemäss den Art. 66a-d des Schweizerischen Strafgesetzbuches2). *
+2
+Es umfasst folgende Abteilungen:
+a.
+Bewilligte Aufenthalte,
+b.
+Asylbereich / Ungeregelte Aufenthalte,
+c.
+Zentrale Dienste.
 § 14 *
 Jugendanwaltschaft
 1
@@ -438,6 +561,17 @@ b.
 Hauptabteilung Sicherheit und Ordnung,
 c.
 Hauptabteilung Kriminalitätsbekämpfung,
+1) SR 210
+2) SR 311.0, Stand 1. Oktober 2016.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+11
+
 d.
 Hauptabteilung Verkehrssicherheit,
 e.
@@ -471,19 +605,10 @@ f.
 Lernfahrausweise,
 g.
 Fahrzeuge.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-9
-
 § 18 *
-Rechtsdienst des Regierungsrats
+Rechtsdienst von Regierungsrat und Landrat *
 1
-Aufgaben des Rechtsdienstes des Regierungsrats sind insbesondere:
+Aufgaben des Rechtsdienstes von Regierungsrat und Landrat sind insbesondere: *
 a.
 die Beschwerdeinstruktion im Rahmen der Vorbereitung von Beschwerdeentscheiden des Regierungsrats, soweit diese Aufgabe nicht von der
 sachlich zuständigen Direktion wahrgenommen wird;
@@ -499,11 +624,19 @@ sowie die Vertretung des Regierungsrats und des Landrats vor dem
 Kantonsgericht in solchen Verfahren, soweit diese Aufgaben nicht von
 der sachlich zuständigen Dienststelle oder Direktion wahrgenommen werden.
 2
-Der Landrat, der Regierungsrat und die Direktionsvorsteherin oder der Direktionsvorsteher können dem Rechtsdienst weitere Aufgaben rechtlicher Natur
-übertragen.
+Der Landrat, der Regierungsrat und die Direktionsvorsteherin oder der Direktionsvorsteher können dem Rechtsdienst von Regierungsrat und Landrat weitere Aufgaben rechtlicher Natur übertragen. *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+12
+
+Die Sekretariatsarbeiten für den Rechtsdienst von Regierungsrat und Landrat
+besorgt das Sekretariat des Generalsekretariats der Sicherheitsdirektion. *
 3
-Die Sekretariatsarbeiten für den Rechtsdienst des Regierungsrats besorgt
-das Sekretariat des Generalsekretariats der Sicherheitsdirektion.
+
 § 19 *
 
 …
@@ -524,18 +657,6 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher bezeichnet auf Antrag
 der Ersten Staatsanwältin oder des Ersten Staatsanwalts eine Stellvertreterin
 oder einen Stellvertreter aus dem Kreis der Leitenden Staatsanwältinnen und
 Leitenden Staatsanwälte.
-
-1) SR 312.0
-2) GS 37.85, SGS 250
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-10
-
 § 19d * Organisation
 1
 Die Staatsanwaltschaft gliedert sich wie folgt:
@@ -556,10 +677,24 @@ Hauptabteilung Strafbefehle.
 § 19e * Geschäftsleitung
 1
 Die Zusammensetzung und die Aufgaben der Geschäftsleitung richten sich
-nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung 1).
-2
+nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung 3).
+
+1) SR 312.0
+2) GS 37.85, SGS 250
+3) GS 37.85, SGS 250
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+13
+
 Die Geschäftsleitung wird von der Ersten Staatsanwältin oder dem Ersten
 Staatsanwalt geleitet.
+2
+
 § 19f
 
 …
@@ -567,13 +702,13 @@ Staatsanwalt geleitet.
 § 19g * Sachliche Zuständigkeit
 1
 Die Allgemeinen Hauptabteilungen sind für alle Delikte des Schweizerischen
-Strafgesetzbuchs2), des Nebenstrafrechts des Bundes sowie gemäss den
+Strafgesetzbuchs1), des Nebenstrafrechts des Bundes sowie gemäss den
 kantonalen Gesetzen zuständig.
 2
 Die Hauptabteilung Betäubungsmitteldelikte und Organisierte Kriminalität ist,
 unter Vorbehalt der Zuständigkeit der Bundesorgane, zuständig für:
 a.
-die Verfolgung von Vergehen und Verbrechen gemäss Betäubungsmittelgesetz3);
+die Verfolgung von Vergehen und Verbrechen gemäss Betäubungsmittelgesetz2);
 b.
 die Verfolgung von Straftaten, die von einer Personenmehrheit ausgehen,
 deren Organisationsgrad jener einer blossen Bande deutlich übersteigt
@@ -586,19 +721,7 @@ Verbrechen und Vergehen, die auf dem Gebiet des kaufmännischen Verkehrs
 begangen worden sind, und
 a.
 denen umfangreiche, komplizierte oder schwerwiegende Vorgänge zugrunde liegen oder
-1) GS 37.85, SGS 250
-2) SR 311.0
-3) SR 812.121
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-11
 b.
-
 deren Untersuchung besondere wirtschaftliche oder buchhalterische
 Kenntnisse erfordert.
 4
@@ -614,20 +737,29 @@ Vergehen, sofern
 1.
 sie mit wenig Untersuchungshandlungen verbunden sind und
 2.
-voraussichtlich keine Zwangsmassnahmen (ausgenommen Vorladungen gemäss Artikel 201-205 der Schweizerischen Strafprozessordnung1)) erforderlich sind und
+voraussichtlich keine Zwangsmassnahmen (ausgenommen Vorladungen gemäss Art. 201-205 der Schweizerischen Strafprozessordnung3)) erforderlich sind und
 3.
 voraussichtlich mittels Strafbefehl, Nichtanhandnahmeverfügung
 oder Einstellungsverfügung erledigt werden können.
+1) SR 311.0
+2) SR 812.121
+3) SR 312.0
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+14
+
 § 19h * Abweichende sachliche Zuständigkeiten
 1
 Die Erste Staatsanwältin oder der Erste Staatsanwalt kann jederzeit Strafverfahren abweichend von der in dieser Verordnung festgelegten Zuständigkeit einer Hauptabteilung oder einer bestimmten Staatsanwältin oder einem bestimmten Staatsanwalt zuweisen oder zur eigenen Bearbeitung an sich ziehen.
 § 19i *
-Erlass von Strafbefehlen
-1
-Der Erlass eines Strafbefehls obliegt den Staatsanwältinnen und Staatsanwälten.
-2
-Die Erste Staatsanwältin oder der Erste Staatsanwalt kann Untersuchungsbeauftragten oder Sachbearbeiterinnen und Sachbearbeitern die Bewilligung erteilten, unter der Verantwortung einer Staatsanwältin oder eines Staatsanwalts
-Strafbefehle in Übertretungsstrafsachen zu erlassen.
+
+…
+
 § 20 *
 
 …
@@ -637,30 +769,24 @@ Strafbefehle in Übertretungsstrafsachen zu erlassen.
 Änderungen bisherigen Rechts
 1
 Die Regierungsratsverordnung über die Dienstordnung der Militärverwaltung
-vom 19. September 19782) wird wie folgt geändert: ...3)
-1) SR 312.0
-2) SGS 145.51, GS 26.779
-3) GS 28.717, SGS
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-12
-
-145.11
-
+vom 19. September 19782) wird wie folgt geändert: ... 3)
 2
-
 Die Regierungsratsverordnung über die Organisation der Kantonspolizei vom
-10. Dezember 19741) wird wie folgt geändert: ...2)
+10. Dezember 19744) wird wie folgt geändert: ... 5)
 § 22
 Inkrafttreten
 1
 Diese Ordnung tritt am 1. November 1984 in Kraft.
 
-1) SGS 145.31, GS 25.671
-2) GS 28.717
+2)
+3)
+4)
+5)
+
+SGS 145.51, GS 26.779
+GS 28.717, SGS
+SGS 145.31, GS 25.671
+GS 28.717
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -668,7 +794,7 @@ GS 28.710
 
 145.11
 
-13
+15
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1067,7 +1193,7 @@ GS 28.710
 
 145.11
 
-14
+16
 Beschluss
 
 Inkraft seit
@@ -1478,13 +1604,1044 @@ geändert
 
 GS 2016.032
 
+12.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. a., 2.bis
+
+eingefügt
+
+GS 2017.079
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
 
 145.11
 
-15
+17
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+12.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. a., 4.
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. a., 5.
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. a., 6.
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. a., 7.
+
+aufgehoben
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. a., 9.
+
+aufgehoben
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. a., 10.
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. a., 11.
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. b.
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. b., 2.
+
+aufgehoben
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. b., 7.
+
+aufgehoben
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. b., 16.
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. b., 17.
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. b., 18.
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. c., 5.
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. c., 6.
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 1 Abs. 1, lit. c., 7.
+
+aufgehoben
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§6
+
+aufgehoben
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 6a
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 6b
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 10
+
+aufgehoben
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 10a
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 10b
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 10c
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 10d
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12
+
+Titel geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12 Abs. 1
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12 Abs. 1, lit. a.
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12 Abs. 1, lit. b.
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12 Abs. 1, lit. c.
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12 Abs. 1, lit. d.
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12 Abs. 1, lit. e.
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12 Abs. 1, lit. f.
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12 Abs. 1, lit. g.
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12 Abs. 1, lit. h.
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12 Abs. 1, lit. i.
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12 Abs. 1, lit. j.
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12 Abs. 1, lit. k.
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12 Abs. 1, lit. l.
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12 Abs. 1, lit. m.
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12 Abs. 2
+
+aufgehoben
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12 Abs. 3
+
+aufgehoben
+
+GS 2017.079
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+18
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+12.12.2017
+
+01.01.2018
+
+§ 12 Abs. 4
+
+aufgehoben
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12a
+
+Titel geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12a Abs. 1
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12a Abs. 1, lit. a.
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12a Abs. 1, lit. a., 1.
+
+aufgehoben
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12a Abs. 1, lit. a., 2.
+
+aufgehoben
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12a Abs. 1, lit. a., 3.
+
+aufgehoben
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12a Abs. 1, lit. a., 4.
+
+aufgehoben
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12a Abs. 1, lit. a., 5.
+
+aufgehoben
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12a Abs. 1, lit. a., 6.
+
+aufgehoben
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12a Abs. 1, lit. a., 7.
+
+aufgehoben
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12a Abs. 1, lit. a., 8.
+
+aufgehoben
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12a Abs. 1, lit. a., 9.
+
+aufgehoben
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12a Abs. 1, lit. b.
+
+aufgehoben
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12a Abs. 1, lit. c.
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12a Abs. 1, lit. d.
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12a Abs. 1, lit. e.
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12a Abs. 1, lit. f.
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12a Abs. 1, lit. g.
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12a Abs. 1, lit. h.
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12a Abs. 1, lit. i.
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12a Abs. 1, lit. j.
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12b
+
+Titel geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12b Abs. 1
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12b Abs. 1, lit. 1.
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12b Abs. 1, lit. 2.
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12b Abs. 1, lit. 3.
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12b Abs. 1, lit. 4.
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12b Abs. 1, lit. 5.
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12b Abs. 1, lit. 6.
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12b Abs. 1, lit. 7.
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12b Abs. 1, lit. 8.
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12b Abs. 1, lit. 9.
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12b Abs. 1, lit. 10.
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 12b Abs. 1, lit. 11.
+
+eingefügt
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 18
+
+Titel geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 18 Abs. 1
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 18 Abs. 2
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 18 Abs. 3
+
+geändert
+
+GS 2017.079
+
+12.12.2017
+
+01.01.2018
+
+§ 19i
+
+aufgehoben
+
+GS 2017.079
+
+19.12.2017
+
+01.01.2018
+
+Ingress
+
+geändert
+
+GS 2017.086
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+19
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1
+
+geändert
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. a.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. b.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. c.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. d.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. e.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. f.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. g.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. h.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. i.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. k.
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 2
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 2a
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 3a Abs. 2
+
+aufgehoben
+
+GS 2017.086
+
+19.12.2017
+
+01.01.2018
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2017.086
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+20
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1527,6 +2684,16 @@ geändert
 
 GS 38.138
 
+Ingress
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.086
+
 § 1 Abs. 1
 
 27.05.2008
@@ -1546,6 +2713,16 @@ GS 36.663
 geändert
 
 GS 36.663
+
+§ 1 Abs. 1, lit. a., 2.bis
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
 
 § 1 Abs. 1, lit. a., 4.
 
@@ -1557,6 +2734,16 @@ geändert
 
 GS 33.584
 
+§ 1 Abs. 1, lit. a., 4.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
 § 1 Abs. 1, lit. a., 5.
 
 04.12.2012
@@ -1566,6 +2753,16 @@ GS 33.584
 geändert
 
 wg. GS 37.1145
+
+§ 1 Abs. 1, lit. a., 5.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
 
 § 1 Abs. 1, lit. a., 6.
 
@@ -1587,6 +2784,26 @@ geändert
 
 GS 2014.107
 
+§ 1 Abs. 1, lit. a., 6.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
+§ 1 Abs. 1, lit. a., 7.
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.079
+
 § 1 Abs. 1, lit. a., 8.
 
 17.12.2002
@@ -1607,6 +2824,16 @@ eingefügt
 
 GS 30.639
 
+§ 1 Abs. 1, lit. a., 9.
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.079
+
 § 1 Abs. 1, lit. a., 10.
 
 26.01.1999
@@ -1617,6 +2844,16 @@ eingefügt
 
 GS 33.584
 
+§ 1 Abs. 1, lit. a., 10.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
 § 1 Abs. 1, lit. a., 11.
 
 29.05.2007
@@ -1626,6 +2863,16 @@ GS 33.584
 eingefügt
 
 GS 36.125
+
+§ 1 Abs. 1, lit. a., 11.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
 
 § 1 Abs. 1, lit. a., 12.
 
@@ -1647,6 +2894,36 @@ geändert
 
 GS 34.760
 
+§ 1 Abs. 1, lit. b.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
+§ 1 Abs. 1, lit. b., 2.
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.079
+
+§ 1 Abs. 1, lit. b., 7.
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.079
+
 § 1 Abs. 1, lit. b., 14.
 
 15.06.2010
@@ -1656,6 +2933,36 @@ GS 34.760
 geändert
 
 GS 37.165
+
+§ 1 Abs. 1, lit. b., 16.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
+§ 1 Abs. 1, lit. b., 17.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
+§ 1 Abs. 1, lit. b., 18.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
 
 § 1 Abs. 1, lit. c.
 
@@ -1677,6 +2984,36 @@ geändert
 
 GS 36.663
 
+§ 1 Abs. 1, lit. c., 5.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
+§ 1 Abs. 1, lit. c., 6.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
+§ 1 Abs. 1, lit. c., 7.
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.079
+
 § 2 Abs. 1
 
 17.12.2002
@@ -1686,6 +3023,63 @@ GS 36.663
 geändert
 
 GS 34.760
+
+§ 2 Abs. 1
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.086
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+21
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 2 Abs. 1, lit. a.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 2 Abs. 1, lit. b.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 2 Abs. 1, lit. c.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
 
 § 2 Abs. 1, lit. d.
 
@@ -1697,6 +3091,76 @@ geändert
 
 GS 36.329
 
+§ 2 Abs. 1, lit. d.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 2 Abs. 1, lit. e.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 2 Abs. 1, lit. f.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 2 Abs. 1, lit. g.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 2 Abs. 1, lit. h.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 2 Abs. 1, lit. i.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
+§ 2 Abs. 1, lit. k.
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
 § 2 Abs. 2
 
 13.12.1988
@@ -1706,6 +3170,16 @@ GS 36.329
 geändert
 
 GS 29.794
+
+§ 2 Abs. 2
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
 
 § 2 Abs. 3
 
@@ -1726,6 +3200,16 @@ GS 36.329
 eingefügt
 
 GS 36.329
+
+§ 2a
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
 
 § 2a Abs. 1, lit. a.
 
@@ -1817,6 +3301,16 @@ eingefügt
 
 GS 36.329
 
+§ 3a Abs. 2
+
+19.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.086
+
 § 3b
 
 23.10.2007
@@ -1826,6 +3320,16 @@ GS 36.329
 eingefügt
 
 GS 36.329
+
+§ 4 Abs. 1
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.086
 
 § 4 Abs. 3
 
@@ -1877,23 +3381,6 @@ totalrevidiert
 
 GS 34.760
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-16
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 §6
 
 27.05.2008
@@ -1903,6 +3390,36 @@ Publiziert mit
 totalrevidiert
 
 GS 36.663
+
+§6
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.079
+
+§ 6a
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
+§ 6b
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
 
 §7
 
@@ -1944,6 +3461,73 @@ totalrevidiert
 
 GS 34.760
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+22
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 10
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.079
+
+§ 10a
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
+§ 10b
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
+§ 10c
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
+§ 10d
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
 § 11
 
 23.10.2007
@@ -1984,6 +3568,76 @@ geändert
 
 GS 2014.107
 
+§ 12
+
+12.12.2017
+
+01.01.2018
+
+Titel geändert
+
+GS 2017.079
+
+§ 12 Abs. 1
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
+§ 12 Abs. 1, lit. a.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
+§ 12 Abs. 1, lit. b.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
+§ 12 Abs. 1, lit. c.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
+§ 12 Abs. 1, lit. d.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
+§ 12 Abs. 1, lit. e.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
 § 12 Abs. 1, lit. f.
 
 17.12.2002
@@ -1993,6 +3647,16 @@ GS 2014.107
 geändert
 
 GS 34.760
+
+§ 12 Abs. 1, lit. f.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
 
 § 12 Abs. 1, lit. g.
 
@@ -2004,6 +3668,96 @@ eingefügt
 
 GS 34.760
 
+§ 12 Abs. 1, lit. g.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
+§ 12 Abs. 1, lit. h.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
+§ 12 Abs. 1, lit. i.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
+§ 12 Abs. 1, lit. j.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
+§ 12 Abs. 1, lit. k.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
+§ 12 Abs. 1, lit. l.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
+§ 12 Abs. 1, lit. m.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
+§ 12 Abs. 2
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.079
+
+§ 12 Abs. 3
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.079
+
 § 12 Abs. 4
 
 23.10.2007
@@ -2013,6 +3767,16 @@ GS 34.760
 eingefügt
 
 GS 36.329
+
+§ 12 Abs. 4
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.079
 
 § 12 Abs. 4, lit. a., 3.
 
@@ -2054,6 +3818,16 @@ eingefügt
 
 GS 36.329
 
+§ 12a
+
+12.12.2017
+
+01.01.2018
+
+Titel geändert
+
+GS 2017.079
+
 § 12a Abs. 1
 
 27.05.2008
@@ -2073,6 +3847,83 @@ GS 36.663
 geändert
 
 GS 36.663
+
+§ 12a Abs. 1
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
+§ 12a Abs. 1, lit. a.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
+§ 12a Abs. 1, lit. a., 1.
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.079
+
+§ 12a Abs. 1, lit. a., 2.
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.079
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+23
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 12a Abs. 1, lit. a., 3.
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.079
+
+§ 12a Abs. 1, lit. a., 4.
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.079
 
 § 12a Abs. 1, lit. a., 5.
 
@@ -2084,6 +3935,16 @@ aufgehoben
 
 wg. GS 37.1145
 
+§ 12a Abs. 1, lit. a., 5.
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.079
+
 § 12a Abs. 1, lit. a., 6.
 
 04.12.2012
@@ -2093,6 +3954,46 @@ wg. GS 37.1145
 aufgehoben
 
 wg. GS 37.1145
+
+§ 12a Abs. 1, lit. a., 6.
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.079
+
+§ 12a Abs. 1, lit. a., 7.
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.079
+
+§ 12a Abs. 1, lit. a., 8.
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.079
+
+§ 12a Abs. 1, lit. a., 9.
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.079
 
 § 12a Abs. 1, lit. b.
 
@@ -2104,6 +4005,96 @@ geändert
 
 GS 37.815
 
+§ 12a Abs. 1, lit. b.
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.079
+
+§ 12a Abs. 1, lit. c.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
+§ 12a Abs. 1, lit. d.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
+§ 12a Abs. 1, lit. e.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
+§ 12a Abs. 1, lit. f.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
+§ 12a Abs. 1, lit. g.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
+§ 12a Abs. 1, lit. h.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
+§ 12a Abs. 1, lit. i.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
+§ 12a Abs. 1, lit. j.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
 § 12b
 
 08.11.2011
@@ -2113,6 +4104,136 @@ GS 37.815
 eingefügt
 
 GS 37.684
+
+§ 12b
+
+12.12.2017
+
+01.01.2018
+
+Titel geändert
+
+GS 2017.079
+
+§ 12b Abs. 1
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
+§ 12b Abs. 1, lit. 1.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
+§ 12b Abs. 1, lit. 2.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
+§ 12b Abs. 1, lit. 3.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
+§ 12b Abs. 1, lit. 4.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
+§ 12b Abs. 1, lit. 5.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
+§ 12b Abs. 1, lit. 6.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
+§ 12b Abs. 1, lit. 7.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
+§ 12b Abs. 1, lit. 8.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
+§ 12b Abs. 1, lit. 9.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
+§ 12b Abs. 1, lit. 10.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
+
+§ 12b Abs. 1, lit. 11.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
 
 § 13
 
@@ -2193,6 +4314,63 @@ GS 34.760
 totalrevidiert
 
 GS 38.138
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+24
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 18
+
+12.12.2017
+
+01.01.2018
+
+Titel geändert
+
+GS 2017.079
+
+§ 18 Abs. 1
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
+§ 18 Abs. 2
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
+
+§ 18 Abs. 3
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
 
 § 19
 
@@ -2283,6 +4461,16 @@ GS 38.202
 eingefügt
 
 GS 38.138
+
+§ 19i
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.079
 
 § 20
 
