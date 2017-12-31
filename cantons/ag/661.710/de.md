@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "661.710"
 title: "Dekret über Gebühren für Amtshandlungen der Gemeinden"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/661.710/versions/1605/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/661.710/versions/2512/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/920"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Dekret<br>über Gebühren für Amtshandlungen der Gemeinden \*
 
 (Gemeindegebührendekret, GGebD)
 
-Vom 28.10.1975 (Stand 01.01.2013)
+Vom 28.10.1975 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
-gestützt auf die §§ 21 Abs. 2 und 76a des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911[^1] sowie § 41 Abs. 1 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010[^2], \*
+gestützt auf § 82 Abs. 1 lit. f der Kantonsverfassung, § 3 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. Juni 2017[^1] sowie § 41 Abs. 1 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010[^2], \*
 
 beschliesst:
 
@@ -178,6 +178,7 @@ Bd. 9 S. 221
 | 03.05.2011 | 01.07.2011 | § 14 Abs. 2 | aufgehoben | 2011/3-25 |
 | 06.12.2011 | 01.01.2013 | § 3 Abs. 1 | aufgehoben | 2012/6-04 |
 | 06.12.2011 | 01.01.2013 | § 6 Abs. 1 | aufgehoben | 2012/6-04 |
+| 27.06.2017 | 01.01.2018 | Ingress | geändert | 2017/9-11 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -187,6 +188,7 @@ Bd. 9 S. 221
 | Erlasstitel | 16.11.1999 | 01.01.2000 | geändert | 1999 S. 374 |
 | Ingress | 24.11.2009 | 01.01.2010 | geändert | 2009 S. 501 |
 | Ingress | 03.05.2011 | 01.07.2011 | geändert | 2011/3-25 |
+| Ingress | 27.06.2017 | 01.01.2018 | geändert | 2017/9-11 |
 | § 1 | 16.11.1999 | 01.01.2000 | totalrevidiert | 1999 S. 374 |
 | § 2 Abs. 1 | 03.05.2011 | 01.07.2011 | geändert | 2011/3-25 |
 | § 2a | 03.05.2011 | 01.07.2011 | eingefügt | 2011/3-25 |
@@ -219,7 +221,7 @@ Bd. 9 S. 221
 | § 16a | 16.11.1999 | 01.01.2000 | eingefügt | 1999 S. 374 |
 | § 17 | 11.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 395 |
 
-[^1]: SAR 210.100
+[^1]: SAR 210.300
 [^2]: SAR 251.200
 [^3]: SR 281.35
 [^4]: AGS Bd. 6 S. 685
