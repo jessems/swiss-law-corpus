@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.718"
 title: "Verfügung über die Delegation der Entscheidungsbefugnis der Direktion des Innern über Anträge zur Sperrung von Personenangaben aus dem Grundbuch im Internet und zum Vollzug der Sperrung an das Grundbuch- und Vermessungsamt"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.718/versions/1119/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.718/versions/1760/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21497"
 format: "lexwork"
 ---
@@ -13,17 +13,17 @@ format: "lexwork"
 
 Verfügung über die Delegation der Entscheidungsbefugnis der Direktion des Innern über Anträge zur Sperrung von Personenangaben aus dem Grundbuch im Internet und zum Vollzug der Sperrung an das Grundbuch- und Vermessungsamt
 
-Vom 19. Dezember 2012 (Stand 1. Januar 2013)
+Vom 19. Dezember 2012 (Stand 1. Januar 2018)
 
 Die Direktion des Innern des Kantons Zug,
 
-gestützt auf § 149a des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug vom 17. August 1911 (EG ZGB)[^1], § 4 Abs. 1 Bst. u der Delegationsverordnung vom 23. November 1999 (DelV)[^2],
+gestützt auf § 149a des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug vom 17. August 1911 (EG ZGB)[^1], § 4 Abs. 1 Ziff. 14 der Delegationsverordnung (DelV) vom 28. November 2017[^2], \*
 
 verfügt:
 
 ###### § 1
 
-<sup>1</sup> Die der Direktion des Innern gemäss § 4 Abs. 1 Bst. u der Delegationsverordnung zustehende Entscheidungsbefugnis über den Antrag zur Sperrung der Veröffentlichung von Personenangaben im Internet gemäss § 149a Abs. 2 EG ZGB und zum Vollzug der Sperrung werden an das Grundbuch- und Vermessungsamt delegiert.
+<sup>1</sup> Die der Direktion des Innern gemäss § 4 Abs. 1 Ziff. 14 der Delegationsverordnung (DelV) vom 28. November 2017[^3] zustehende Entscheidungsbefugnis über den Antrag zur Sperrung der Veröffentlichung von Personenangaben im Internet gemäss § 149a Abs. 2 EG ZGB und zum Vollzug der Sperrung werden an das Grundbuch- und Vermessungsamt delegiert. \*
 
 ###### § 2
 
@@ -36,12 +36,17 @@ GS 2013/003
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 19.12.2012 | 01.01.2013 | Erlass | Erstfassung | GS 2013/003 |
+| 28.11.2017 | 01.01.2018 | Ingress | geändert | GS 2017/076 |
+| 28.11.2017 | 01.01.2018 | § 1 Abs. 1 | geändert | GS 2017/076 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.12.2012 | 01.01.2013 | Erstfassung | GS 2013/003 |
+| Ingress | 28.11.2017 | 01.01.2018 | geändert | GS 2017/076 |
+| § 1 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/076 |
 
 [^1]: BGS 211.1
 [^2]: BGS 153.3
+[^3]: BGS 153.3
