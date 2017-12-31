@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.215"
 title: "Studienordnung für den Europäischen Masterstudiengang in Ergotherapie an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2014-01-01"
-source: "https://zh.odat.ch/cc/414.253.215-083.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/414.253.215-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23959"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,16 +26,16 @@ beschliesst:
 
 <sup>1</sup> Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^3] den Europäischen Masterstudiengang in Ergotherapie des Departements Gesundheit.
 
-<sup>2</sup> Der Masterstudiengang wird in Kooperation mit nachfolgenden Partnerhochschulen durchgeführt:
+<sup>2</sup> Der Masterstudiengang wird in Kooperation mit nachfolgenden Partnerhochschulen durchgeführt:[^4]
 
-- Hogeschool van Amsterdam, University of Applied Sciences, School of Occupational Therapy, Niederlande (HvA),
-- Karolinska Institutet, Division of Occupational Therapy, Schweden (KI),
+- Hogeschool van Amsterdam, Amsterdam University of Applied Sciences, School of Occupational Therapy, Niederlande,
+- Karolinska Institutet, Division of Occupational Therapy, Schweden,
 - University of Brighton, Division of Occupational Therapy, Vereinigtes Königreich,
-- University College Sjaelland, Division of Occupational Therapy, Dänemark.
+- University College Sjælland, Division of Occupational Therapy, Dänemark.
 
-###### § 2 Anhang und «Teaching and Examination Regulations»
+###### § 2[^4] Anhang und «Teaching and Examination Regulations»
 
-Einzelheiten zum Studiengang, insbesondere zum Zulassungsverfahren, zu den Modulen, zu den zu erreichenden Credits sowie zur Masterarbeit werden in einem Anhang und in «Teaching and Examination Regulations» geregelt. Die «Teaching and Examination Regulations» werden von den Kooperationspartnern gemeinsam erlassen und gelten für sämtliche Studierenden im Europäischen Masterstudiengang in Ergotherapie.
+Einzelheiten zum Studiengang, insbesondere zum Zulassungsverfahren, zu den Modulen, zu den zu erreichenden Credits sowie zur Masterarbeit, werden in einem Anhang und in «Teaching and Examination Regulations» inklusive deren Ausführungsbestimmungen geregelt. Die «Teaching and Examination Regulations» und deren Ausführungsbestimmungen werden von den Kooperationspartnern gemeinsam erlassen und gelten für sämtliche Studierenden im Europäischen Masterstudiengang in Ergotherapie.
 
 ###### § 3 Studienform und Studiendauer
 
@@ -49,45 +49,38 @@ An der ZHAW oder andernorts erworbene Credits werden während fünf Jahren ab de
 
 # B. Zulassung zum Studium
 
-###### § 5 Zulassungsbedingungen – a. Allgemein
+###### § 5[^4] Allgemeine Voraussetzungen
 
-<sup>1</sup> Zugelassen werden können Bewerberinnen und Bewerber mit einem an einer vom Weltverband der Ergotherapeutinnen und Ergotherapeuten (WFOT) anerkannten Hochschule erworbenen Bachelorabschluss in Ergotherapie.
+<sup>1</sup> Zum Masterstudium wird zugelassen, wer
 
-<sup>2</sup> Bewerberinnen und Bewerber, die diese Voraussetzungen nicht erfüllen, werden anhand schriftlich eingereichter Dokumente nach den Kriterien und dem Verfahren gemäss der «Teaching and Examination Regulations» geprüft.
+- a. über einen Bachelor-of-Science-Abschluss in Ergotherapie oder
+- b. über einen Bachelor-of-Science-Abschluss in einem verwandten Fachgebiet gemäss «Teaching and Examination Regulations» und deren Ausführungsbestimmungen verfügt.
 
-###### § 6 b. Besondere Zulassung
+<sup>2</sup> Bewerberinnen und Bewerber gemäss Abs. 1 lit. b und solche, die einen Abschluss in Ergotherapie besitzen, der die Voraussetzungen gemäss Abs. 1 lit. a nicht erfüllt, werden anhand schriftlich eingereichter Dokumente nach den Kriterien und dem Verfahren gemäss den «Teaching and Examination Regulations» und deren Ausführungsbestimmungen geprüft. Die Studiengangleitung entscheidet über die Zulassung.
 
-<sup>1</sup> Bewerberinnen und Bewerber, die in einem Verfahren anhand schriftlich eingereichter Dokumente geprüft werden, müssen im Besitz eines anerkannten berufsbefähigenden Abschlusses als diplomierte Ergotherapeutin oder diplomierter Ergotherapeut sein und zusätzlich einen nachträglichen Erwerb des Fachhochschultitels (NTE) durch das Staatssekretariat für Bildung, Forschung und Innovation (SBFI) vorweisen.
+###### § 6[^5]
 
-<sup>2</sup> Bewerberinnen und Bewerber mit einem NTE müssen bei der Anmeldung zum Studiengang Kenntnisse im Umfang von 5 Credits in «Wissenschaftlichem Arbeiten», erworben an einer Hochschule, nachweisen.
+###### § 7[^4] Ausländische Bewerberinnen und Bewerber
 
-<sup>3</sup> Die Studiengangleitung entscheidet über Ausnahmen.
+Die Zulassung von Personen mit einem ausländischen Abschluss, der die Anforderungen gemäss § 5 erfüllt, wird einzeln durch die Studiengangleitung geprüft. Die Kriterien und das Verfahren für die Prüfung schriftlich eingereichter Dokumente werden in den «Teaching and Examination Regulations» und deren Ausführungsbestimmungen geregelt. Die Studiengangleitung entscheidet über die Zulassung.
 
-###### § 7 c. Ausländische Bewerberinnen und Bewerber
+###### § 8[^4] Sprachkenntnisse
 
-Die Zulassung von Personen mit einem dem Bachelor of Science in Ergotherapie entsprechenden ausländischen Abschluss wird einzeln durch die Studiengangleitung geprüft. Die Kriterien und das Verfahren für die Prüfung schriftlich eingereichter Dokumente werden in den «Teaching and Examination Regulations» geregelt. Die Studiengangleitung entscheidet über die Zulassung.
+Bewerberinnen und Bewerber müssen Englischkenntnisse gemäss den Anforderungen in den «Teaching and Examination Regulations» und deren Ausführungsbestimmungen erfüllen oder einen der dort genannten Englischtests bestehen.
 
-###### § 8 Überprüfung der fachlichen Eignung
-
-<sup>1</sup> Die fachliche Eignung und die Motivation aller Bewerberinnen und Bewerber werden anhand schriftlich eingereichter Dokumente überprüft.
-
-<sup>2</sup> Es werden folgende Fähigkeiten überprüft:
-
-- a. Erreichen der verlangten Eintrittskompetenzen,
-- b. Motivation,
-- c. Englischkenntnisse.
-
-###### § 9 Zulassung zum Studium
-
-<sup>1</sup> Die Zulassung zum Studium setzt eine erfolgreiche Überprüfung der fachlichen Eignung voraus.
-
-<sup>2</sup> Bewerberinnen und Bewerber werden als fachlich geeignet eingestuft, wenn die Kriterien gemäss § 8 Abs. 2 lit. a–c erfüllt sind.
+###### § 9[^5]
 
 # C. Prüfungen und andere Leistungsnachweise
 
 ###### § 10 Module und Leistungsnachweise
 
 Die zu besuchenden Module für den Masterstudiengang werden im Anhang geregelt. Jedes Modul wird mit einem Leistungsnachweis abgeschlossen.
+
+###### § 10a[^6] Nachbesserung
+
+<sup>1</sup> Für Leistungsnachweise in Form einer schriftlichen Arbeit kann eine Nachbesserung erbracht werden, wenn die «Teaching and Examination Regulations» und deren Ausführungsbestimmungen und die Modulbeschreibung die Möglichkeit einer Nachbesserung vorsehen.
+
+<sup>2</sup> Eine erfolgreiche Nachbesserung wird mit «bestanden» bewertet.
 
 ###### § 11 Wiederholung
 
@@ -114,22 +107,27 @@ Der Europäische Masterstudiengang wird mit dem Titel «Europäischer Master of 
 
 Beim Abschluss des Studiums wird keine Abschlussnote bestimmt. Eine ECTS-Einstufungstabelle gemäss § 57 RPO[^3] wird nicht erstellt. Als Abschlussbewertung wird im Diplomzeugnis das Prädikat «bestanden» ausgewiesen.
 
-# Anhang zur Studienordnung für den Europäischen Masterstudiengang in Ergotherapie an der Zürcher Hochschule für Angewandte Wissenschaften
+# Anhang[^4] zur Studienordnung für den Europäischen Masterstudiengang in Ergotherapie an der Zürcher Hochschule für Angewandte Wissenschaften
 
-Der Anhang und die «Teaching and Examination Regulations» zur Studienordnung für den Europäischen Masterstudiengang in Ergotherapie an der Zürcher Hochschule für Angewandte Wissenschaften werden weder in die offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Sie können bei der
+Der Anhang zur Studienordnung für den Europäischen Masterstudiengang in Ergotherapie an der Zürcher Hochschule für Angewandte Wissenschaften, die «Teaching and Examination Regulations» und deren Ausführungsbestimmungen werden weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Sie können bei der
 
 Zürcher Hochschule für Angewandte Wissenschaften
 
-Stabstelle Ressort Lehre
+Ressort Lehre
 
 Gertrudstrasse 15
 
 Postfach
 
-8401 Winterthur
+8400 Winterthur
 
-bezogen oder unter www.zhaw.ch eingesehen werden.
+bezogen oder unter (
+
+www.zhaw.ch ) eingesehen werden.
 
 [^1]: OS 68, 440; Begründung siehe ABl 2013-10-11. Vom Fachhochschulrat genehmigt am 1. Oktober 2013.
 [^2]: Inkrafttreten: 1. Januar 2014.
 [^3]: LS 414.252.3.
+[^4]: Fassung gemäss B vom 24. August 2017 (OS 72, 618; ABl 2017-10-27). In Kraft seit 1. Januar 2018.
+[^5]: Aufgehoben durch B vom 24. August 2017 (OS 72, 618; ABl 2017-10-27). In Kraft seit 1. Januar 2018.
+[^6]: Eingefügt durch B vom 24. August 2017 (OS 72, 618; ABl 2017-10-27). In Kraft seit 1. Januar 2018.
