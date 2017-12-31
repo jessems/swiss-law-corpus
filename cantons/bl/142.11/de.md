@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.11"
 title: "Dienstordnung der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2015-10-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/142.11/versions/2075/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/142.11/versions/2838/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3172"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Dienstordnung<br>der Finanz- und Kirchendirektion
 
-Vom 21.12.1999 (Stand 01.10.2015)
+Vom 21.12.1999 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 6 des Dekrets vom 6. Juni 1983[^1] zum Verwaltungsorganisationsgesetz,
+gestützt auf § 20 Abs. 4 und § 24 des Gesetzes vom 28. September 2017[^1] über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), \*
 
 beschliesst:
 
@@ -84,16 +84,16 @@ beschliesst:
 
 ###### § 2 Gliederung
 
-<sup>1</sup> Die Direktion umfasst folgende Dienststellen:
+<sup>1</sup> Die Gliederung der Direktion in Dienststellen richtet sich nach § 9 der Verordnung vom 19. Dezember 2017[^2] zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft. \*
 
-- a. \* Generalsekretariat,
-- b. Finanzverwaltung,
-- c. Steuerverwaltung,
-- d. Personalamt,
-- e. \* ...
-- f. Statistisches Amt,
-- g. \* Kantonales Sozialamt,
-- h. \* Zentrale Informatik.
+- a. \* …
+- b. \* …
+- c. \* …
+- d. \* …
+- e. \* …
+- f. \* …
+- g. \* …
+- h. \* …
 
 <sup>2</sup> Die Direktion umfasst folgende Fachstellen: \*
 
@@ -133,7 +133,7 @@ beschliesst:
 
 ###### § 6 Anstellungsbehörden \*
 
-<sup>1</sup> Anstellungsbehörden gemäss § 2 Absatz 4 der Verordnung vom 19. Dezember 2000[^2] zum Personalgesetz sind: \*
+<sup>1</sup> Anstellungsbehörden gemäss § 2 Abs. 4 der Verordnung vom 19. Dezember 2000[^3] zum Personalgesetz sind: \*
 
 - a. für die Mitarbeitenden der 2. Führungsstufe: die Generalsekretärin oder der Generalsekretär und die Dienststellenleiterin oder der Dienststellenleiter;
 - b. für die Mitarbeitenden des Generalsekretariats: die Direktionsvorsteherin oder der Direktionsvorsteher und die Generalsekretärin oder der Generalsekretär;
@@ -162,7 +162,7 @@ beschliesst:
 
 <sup>1</sup> Die Fachstelle für Gleichstellung von Frau und Mann ist dem Generalsekretariat administrativ unterstellt. \*
 
-<sup>2</sup> Die Aufgaben der Fachstelle richten sich nach dem Einführungsgesetz vom 27. November 1997[^3] zum Gleichstellungsgesetz (EG GlG) sowie nach den dazugehörigen Verordnungen. \*
+<sup>2</sup> Die Aufgaben der Fachstelle richten sich nach dem Einführungsgesetz vom 27. November 1997[^4] zum Gleichstellungsgesetz (EG GlG) sowie nach den dazugehörigen Verordnungen. \*
 
 <sup>3</sup> Die Fachstelle tritt unter dem Namen «Gleichstellung für Frauen und Männer Kanton Basel-Landschaft», abgekürzt «Gleichstellung BL» oder «GfFM BL», auf. \*
 
@@ -260,11 +260,11 @@ beschliesst:
 
 ###### § 14 Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 17. Januar 1989[^4] über die verfahrensleitenden Instanzen im Beschwerdeverfahren wird wie folgt geändert: ...[^5]
+<sup>1</sup> Die Verordnung vom 17. Januar 1989[^5] über die verfahrensleitenden Instanzen im Beschwerdeverfahren wird wie folgt geändert: ...[^6]
 
 ###### § 15 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Dienstordnung vom 23. Oktober 1984[^6] der Finanz- und Kirchendirektion wird aufgehoben.
+<sup>1</sup> Die Dienstordnung vom 23. Oktober 1984[^7] der Finanz- und Kirchendirektion wird aufgehoben.
 
 ###### § 16 Inkrafttreten
 
@@ -338,12 +338,23 @@ GS 33.0996
 | 15.09.2015 | 01.10.2015 | § 9 Abs. 1, Bst. f., 3. | aufgehoben | GS 2015.055 |
 | 15.09.2015 | 01.10.2015 | § 9 Abs. 1, Bst. f., 4. | aufgehoben | GS 2015.055 |
 | 15.09.2015 | 01.10.2015 | § 13a | eingefügt | GS 2015.055 |
+| 19.12.2017 | 01.01.2018 | Ingress | geändert | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1 | geändert | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. a. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. b. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. c. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. d. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. e. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. f. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. g. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. h. | aufgehoben | GS 2017.086 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 21.12.1999 | 01.01.2000 | Erstfassung | GS 33.0996 |
+| Ingress | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
 | § 1 Abs. 1, Bst. a. | 11.04.2006 | 01.04.2006 | geändert | GS 35.920 |
 | § 1 Abs. 1, Bst. a., 8. | 02.11.2010 | 01.12.2010 | eingefügt | GS 37.238 |
 | § 1 Abs. 1, Bst. b. | 11.04.2006 | 01.04.2006 | geändert | GS 35.920 |
@@ -359,11 +370,20 @@ GS 33.0996
 | § 1 Abs. 1, Bst. n. | 02.06.2009 | 01.07.2009 | eingefügt | GS 36.1140 |
 | § 1 Abs. 1, Bst. o. | 02.11.2010 | 01.12.2010 | geändert | GS 37.238 |
 | § 1 Abs. 1, Bst. p. | 19.06.2012 | 01.07.2012 | eingefügt | GS 37.969 |
+| § 2 Abs. 1 | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
 | § 2 Abs. 1, Bst. a. | 20.08.2002 | 01.10.2002 | geändert | GS 34.587 |
+| § 2 Abs. 1, Bst. a. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 2 Abs. 1, Bst. b. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 2 Abs. 1, Bst. c. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 2 Abs. 1, Bst. d. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
 | § 2 Abs. 1, Bst. e. | 20.08.2002 | 01.10.2002 | aufgehoben | GS 34.587 |
+| § 2 Abs. 1, Bst. e. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 2 Abs. 1, Bst. f. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
 | § 2 Abs. 1, Bst. g. | 25.09.2001 | 01.01.2002 | geändert | GS 34.271 |
 | § 2 Abs. 1, Bst. g. | 15.09.2015 | 01.10.2015 | geändert | GS 2015.055 |
+| § 2 Abs. 1, Bst. g. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
 | § 2 Abs. 1, Bst. h. | 15.09.2015 | 01.10.2015 | eingefügt | GS 2015.055 |
+| § 2 Abs. 1, Bst. h. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
 | § 2 Abs. 2 | 11.04.2006 | 01.04.2006 | geändert | GS 35.920 |
 | § 2 Abs. 2, Bst. a. | 16.12.2014 | 01.01.2015 | geändert | GS 2014.125 |
 | § 2 Abs. 2, Bst. b. | 23.09.2008 | 01.07.2008 | aufgehoben | GS 36.781 |
@@ -406,9 +426,10 @@ GS 33.0996
 | § 13 Abs. 1, Bst. b. | 02.11.2010 | 01.12.2010 | geändert | GS 37.238 |
 | § 13a | 15.09.2015 | 01.10.2015 | eingefügt | GS 2015.055 |
 
-[^1]: SGS 140.1, GS 28.448
-[^2]: GS 33.1471, SGS 150.11
-[^3]: GS 33.0091, SGS 108
-[^4]: GS 30.6, SGS 175.15
-[^5]: GS 33.1001
-[^6]: GS 28.718, SGS 142.11
+[^1]: SGS 140
+[^2]: SGS 140.11
+[^3]: SGS 150.11
+[^4]: SGS 108
+[^5]: GS 30.6, SGS 175.15
+[^6]: GS 33.1001
+[^7]: GS 28.718, SGS 142.11
