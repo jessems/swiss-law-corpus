@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2017-05-13"
-source: "https://www.lexfind.ch/tolv/176021/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/176022/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -370,8 +370,7 @@ c) la taxe professionnelle communale;
 d) les crédits budgétaires supplémentaires et les moyens de les couvrir;
 e) les crédits d’engagement et complémentaires relatifs aux dépenses d’investissement du patrimoine administratif et les moyens de les couvrir, ainsi que les crédits relatifs aux
 placements du patrimoine financier sous réserve de l’article 48, lettre j; (9)
-f) le compte de fonctionnement, le compte d’investissement, le financement des investissements, le compte de variation de la fortune, le bilan et le compte rendu financier
-annuel;(9)
+f) les comptes annuels de la commune dans leur intégralité; (49)
 g) les emprunts et les cautionnements communaux, les mises en gage de biens communaux ainsi que les prêts en espèces qui n’ont pas un but social sous réserve de l’article
 48, lettre j;
 h) la garantie financière accordée à des entreprises privées ou à des personnes morales de droit public;
@@ -556,10 +555,9 @@ constitution et des lois :
 a) d’administrer la commune, de gérer les fonds spéciaux, de conserver les biens communaux;
 b) de soumettre au conseil municipal les projets de délibération;
 c) de présenter au conseil municipal le budget annuel 2 semaines au moins avant la délibération;
-d) de présenter au conseil municipal 2 semaines au moins avant la délibération, le compte de fonctionnement, le compte d’investissement, le compte de variation de la fortune et
-le compte rendu financier qui doit contenir le bilan et les tableaux demandés par le département chargé de la surveillance des communes (ci-après : le département);(9)
-
+d) de présenter au conseil municipal 2 semaines au moins avant la délibération, les comptes annuels de la commune dans leur intégralité; (49)
 e) de présenter au conseil municipal un rapport administratif annuel;
+
 f) d’assermenter les agents de la police municipale, les contrôleurs municipaux du stationnement ainsi que les autres personnes qui sont tenues au secret par une disposition
 légale expresse; (12)
 g) d’exécuter les délibérations du conseil municipal;
@@ -643,8 +641,8 @@ Art. 61(46) Définition
 1 Sous la dénomination de communauté de communes (ci-après : communauté), deux ou plusieurs communes peuvent unir leurs efforts en vue d'assumer en commun une ou
 plusieurs politiques publiques déterminées ou de mettre en commun des moyens relevant de leurs compétences.
 2 Le nombre de communes pouvant former une communauté est illimité.
-
 3 Ne peuvent être membres d'une même communauté que des communes formant une région géographique bien délimitée et limitrophes.
+
 4 Vu sa situation exceptionnelle, la commune de Céligny peut demander à faire partie de la communauté de communes la plus proche.
 5 Une commune ne peut être membre que d'une seule communauté de communes, sa participation à d'autres formes de collaboration restant possible.
 Art. 62(46) Constitution et adhésion
@@ -722,8 +720,8 @@ Art. 75(46) Dissolution de la communauté
 délibérations, soumises au référendum, doivent également être approuvées par le Conseil d'Etat.
 2 La dissolution peut être prononcée d'autorité par le Conseil d'Etat, notamment si la communauté ne remplit plus les buts ou les conditions prévus par la loi et les statuts.
 3 La liquidation est réalisée par les organes de la communauté; ceux-ci doivent se conformer aux modalités prévues à cet effet dans les statuts.
-
 Art. 76(46) Responsabilité civile
+
 La loi sur la responsabilité de l'Etat et des communes, du 24 février 1989, est applicable à la communauté.
 
 Chapitre III(46) Association des communes genevoises
@@ -762,7 +760,7 @@ Art. 81 Contrat de droit administratif
 1 Pour déléguer à l’une d’elles l’exécution de tâches administratives ou collaborer entre elles à cet effet, les communes peuvent conclure entre elles des contrats de droit administratif.
 2 En aucun cas, ces contrats ne peuvent instituer des structures dotées de la personnalité juridique.
 3 Ces contrats sont portés à la connaissance des conseils municipaux pour information. Ils ne peuvent d’aucune manière porter atteinte aux compétences de ces conseils.
-4 Un exemplaire de ces contrats est remis au département pour information.
+4 Un exemplaire de ces contrats est remis au département chargé de la surveillance des communes (ci-après : département) pour information. (49)
 5 Les contrats de droit administratif sont soumis par analogie aux dispositions du code des obligations, dans la mesure compatible avec la législation afférente aux tâches
 administratives concernées.
 
@@ -793,7 +791,7 @@ a) en dehors des séances légalement convoquées;
 b) en violation des lois et règlements en vigueur.
 Art. 90(46) Approbation du département
 1 Ne sont exécutoires qu’après avoir été approuvées par le département les délibérations du conseil municipal concernant :
-a) le budget de fonctionnement, le compte de fonctionnement et le compte d’investissement annuel, à l'exception de la Ville de Genève;
+a) le budget de fonctionnement et les comptes annuels, à l'exception des communes de plus de 50 000 habitants; (49)
 b) les emprunts communaux;
 c) la mise en gage des biens communaux;
 d) les cautionnements communaux;
@@ -801,8 +799,8 @@ e) les achats ou ventes d’immeubles, l’échange ou le partage des biens comm
 f) les projets de construction, de transformation ou de démolition d’immeubles communaux et de travaux publics;
 g) l’ouverture, la suppression ainsi que les changements d’assiettes de voies publiques communales;
 h) la garantie financière accordée à des entreprises privées;
-
 i) les crédits supplémentaires et les crédits d’engagement et complémentaires dont le montant excède :
+
 1° 50 000 F dans les communes jusqu’à 3 000 habitants,
 2° 300 000 F dans les communes de plus de 3 000 habitants,
 3° 1 000 000 F en Ville de Genève;
@@ -814,7 +812,7 @@ l) les donations ou legs faits à la commune avec ou sans destination, mais avec
 4 Le conseil administratif ou le maire doit en informer le conseil municipal dans un délai de 10 jours ouvrables.
 Art. 91(46) Approbation du Conseil d’Etat
 1 Ne sont exécutoires qu’après avoir été approuvées par le Conseil d’Etat les délibérations du conseil municipal concernant :
-a) le budget de fonctionnement, le compte de fonctionnement et le compte d’investissement annuel de la Ville de Genève;
+a) le budget de fonctionnement et les comptes annuels des communes de plus de 50 000 habitants; (49)
 b) les plans d’utilisation du sol et leurs règlements de quartier;
 c) l’expropriation pour cause d’utilité publique communale;
 d) l'exercice d'un droit de préemption;
@@ -834,76 +832,34 @@ Les délibérations relatives aux naturalisations sont approuvées par le Consei
 Art. 93(46) Approbation en vertu d’une loi
 La création de fondations d’intérêt public communal ne peut être autorisée qu’en vertu d’une loi.
 
-Chapitre III Contrôle budgétaire et comptable
-Art. 94(46) Comptabilité
-1 Le Conseil d’Etat statue par voie de règlement sur la tenue et le contrôle de la comptabilité des communes, sur les normes d’amortissement et l’introduction de nouvelles prescriptions
-comptables.(6)
-2 Les comptes de la Ville de Genève sont vérifiés par son service du contrôle financier.
-3 Les comptes des communes de plus de 3 000 habitants doivent être contrôlés par une fiduciaire agréée par le département.
-4 Dans les communes de 3 000 habitants et moins le contrôle fiduciaire peut être effectué pour le compte de la commune par le département.
-5 Le règlement d’application précise :
-a) à l’intention des fiduciaires, le type de contrôle financier à effectuer;
-b) que le rapport de la fiduciaire sera transmis au département par les soins de la commune, de même que le département peut demander des précisions complémentaires à la
-commune.
-Art. 95(46) Budget
-1 Le budget de fonctionnement doit être approuvé par le conseil municipal le 15 novembre au plus tard. Il est transmis au département. (9)
-2 Il est approuvé par décision du département avant le 31 décembre. (33)
-3 Le budget de fonctionnement de la Ville de Genève doit être approuvé par le conseil municipal le 31 décembre au plus tard. Il est approuvé par arrêté du Conseil d’Etat le 20 février
-au plus tard.(9)
-4 Si le budget de fonctionnement ne peut être approuvé par le département avant le 31 décembre, le conseil municipal doit voter un ou plusieurs douzièmes provisionnels. (33)
-5 Le Conseil d’Etat approuve par un arrêté le nombre des centimes additionnels communaux à percevoir pour l’exercice budgétisé.
-6 En approuvant le budget, le conseil municipal ne peut pas dépasser la somme totale des charges fixées par le maire ou le conseil administratif, sans prévoir concurremment la
-couverture financière de ce dépassement. L’emprunt ne peut être considéré comme une couverture financière. (11)
-Art. 96(46) Approbation des comptes
-1 Le compte de fonctionnement, le compte d’investissements, le financement des investissements, le compte de variation de la fortune, le bilan et le compte rendu financier doivent
-être approuvés par le conseil municipal le 15 mai au plus tard.(9)
-2 Ce délai est fixé au 30 septembre pour la Ville de Genève.
-Art. 97(46) Inscription d’office
-1 Lorsqu’une charge que la loi rend obligatoire pour une commune n’a pas été portée au budget de fonctionnement, le Conseil d’Etat invite le conseil municipal à l’y inscrire.
-2 En cas de refus, le Conseil d’Etat par arrêté inscrit d’office cette charge au budget de fonctionnement de la commune; il en prévoit la couverture, soit en réduisant lui-même les
-charges qui lui paraissent susceptibles de réduction, soit en proposant au Grand Conseil d’augmenter le nombre des centimes additionnels.
-Art. 98(46) Equilibre du budget
-1 Le budget de fonctionnement de la commune doit être équilibré. (9)
-2 Toutefois, la commune peut présenter un budget de fonctionnement comportant un excédent de charges à concurrence maximale de ses amortissements, pour autant que cet
-excédent soit couvert par sa fortune nette.(9)
-3 Le règlement fixe les conditions d’application. (6)
-4 Lorsqu’une commune refuse, sans raison valable, d’équilibrer son budget de fonctionnement, le Conseil d’Etat, par arrêté, prévoit la couverture, soit en réduisant lui-même les
-charges qui lui paraissent susceptibles de réduction, soit en proposant au Grand Conseil d’augmenter les centimes additionnels communaux.(9)
-Art. 99(46) Recours au Grand Conseil
-1 La commune qui s’estime lésée par les décisions prises par le Conseil d’Etat en vertu des articles 97 et 98 (47) peut recourir au Grand Conseil. Le recours doit être adressé dans les
-30 jours qui suivent la notification de l’arrêté et doit être porté à l’ordre du jour d’une des prochaines séances.
-2 Si le recours est renvoyé à une commission, celle-ci doit entendre deux délégués désignés par la commune intéressée.
-3 Le recours a un effet suspensif.
-
-Chapitre IV Sommation – Suspension – Administration provisoire
-Art. 100 (46) Sommation
+Chapitre III(49) Sommation – Suspension – Administration provisoire
+Art. 94(49) Sommation
 Lorsque le conseil municipal sort de ses attributions légales ou ne se conforme pas aux lois, le Conseil d’Etat le somme de respecter la légalité.
-Art. 101 (46) Suspension des débats
+Art. 95(49) Suspension des débats
 1 Si le conseil municipal ne se conforme pas à la sommation du Conseil d’Etat, celui-ci peut suspendre les débats.
-
 2 Le Conseil d’Etat saisit le Grand Conseil des motifs qui ont provoqué cette suspension.
 Dissolution
 3 Si le Grand Conseil approuve ces motifs, le Conseil d’Etat prononce la dissolution du conseil municipal.
 4 Il est, dès lors, procédé à une nouvelle élection dans les 6 mois.
 5 Pendant l’intervalle entre la dissolution du conseil municipal et la nomination d’un nouveau conseil, le conseil administratif ou le maire reste chargé de l’administration provisoire de la
 commune.
-Art. 102 (46) Administration provisoire
+Art. 96(49) Administration provisoire
 Si les autorités d’une commune ne peuvent pas être régulièrement constituées, ou sont momentanément empêchées d’exercer leurs fonctions, le Conseil d’Etat désigne un ou plusieurs
 administrateurs jusqu’à ce que la situation normale soit rétablie et fixe leurs attributions.
 
-Chapitre V Sanctions disciplinaires
-Art. 103 (46) Principe
+Chapitre IV(49) Sanctions disciplinaires
+Art. 97(49) Principe
 1 Les conseillers administratifs, maires et adjoints qui enfreignent leurs devoirs de fonction imposés par la législation, soit intentionnellement, soit par négligence ou imprudence graves,
 sont passibles de sanctions disciplinaires.
 2 L’action disciplinaire est sans effet sur l’action civile et sur les poursuites pénales.
-Art. 104 (46) Sanctions disciplinaires
+Art. 98(49) Sanctions disciplinaires
 1 Le Conseil d’Etat est compétent pour prendre les sanctions disciplinaires suivantes :
 a) le blâme;
 b) l’amende, proportionnée au traitement, jusqu’à 10 000 F;
 c) la suspension des fonctions de 1 à 6 mois assortie de la suppression du traitement;
-d) la révocation dans les cas prévus à l’article 105 (47).
+d) la révocation dans les cas prévus à l’article 99. (49)
 2 Avant de prendre sa décision, le Conseil d’Etat doit entendre les intéressés.
-Art. 105 (46) Révocation
+Art. 99(49) Révocation
 1 Le Conseil d’Etat révoque, par décision motivée, les conseillers administratifs, maires et adjoints :
 a) pour refus d’obéir aux ordres qui leur ont été adressés par le Conseil d’Etat, dans les limites constitutionnelles et légales;
 b) pour malversation constatée;
@@ -914,24 +870,203 @@ f) pour infraction grave aux lois et règlements.
 2 Les conseillers administratifs, les maires et les adjoints révoqués ne sont pas immédiatement rééligibles.
 
 Titre VI Recours
-Art. 106 (46) Délibérations
+Art. 100 (49) Délibérations
 1 Lorsqu’une délibération d’un conseil municipal fait l’objet d’un recours à la chambre administrative de la Cour de justice (36), ce recours est communiqué au Conseil d’Etat, qui a accès
 au dossier de la cause.
 2 La chambre administrative de la Cour de justice (36) peut impartir un délai convenable au Conseil d’Etat pour décider s’il entend annuler la délibération attaquée en application de
 l’article 89(47) de la présente loi.
-Art. 107 (46) (a) Personnel communal
+Art. 101 (49)(a) Personnel communal
 1 En cas de recours contre une résiliation des rapports de service, le statut du personnel peut prévoir une réglementation analogue à celle de l’article 31 de la loi générale relative au
 personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(34), du 4 décembre 1997. (29)
 2 Le statut du personnel peut également instituer une instance de recours spéciale pour connaître des litiges relatifs à son application. (29)
 
-Titre VII Dispositions finales et transitoires
-Art. 108 (46) Clause abrogatoire
+Titre VII(49) Finances communales
+
+Chapitre I(49) Principes généraux
+Art. 102 (49) Buts
+Le présent chapitre doit permettre aux entités relevant de son champ d'application :
+a) d'appliquer de manière efficace les règles constitutionnelles et légales en matière de gestion des finances;
+b) de disposer des outils de décision et des instruments nécessaires à la gestion financière;
+c) de mettre en œuvre une gestion financière équilibrée et conforme aux principes d'efficacité et d'efficience de l'action publique.
+Art. 103 (49) Champ d'application
+1 Les principes généraux énoncés par le présent chapitre sont applicables aux communes, ainsi qu’aux entités autonomes de droit public rattachées aux communes. Sont toutefois
+réservés les mécanismes décisionnels propres à ces entités.
+2 Les comptes des entités autonomes de droit public rattachées aux communes ne sont pas consolidés dans les comptes des communes.
+Art. 104 (49) Principes de gestion financière
+1 La gestion financière des communes est régie par les principes de l'équilibre du budget, de l'efficacité et l'efficience de l'action publique, de la légalité et de la non-affectation des
+impôts généraux.
+2 Les communes accomplissent leurs tâches avec diligence, efficacité et transparence.
+Equilibre du budget
+
+3 Le budget de fonctionnement d'une commune doit être équilibré.
+Performance de l'action publique
+
+4 La gestion financière doit être basée sur les principes d'efficacité, d'efficience et de qualité.
+Légalité
+
+5 Toute dépense publique doit être fondée sur une base légale matérielle ou une décision de justice.
+Délibération
+
+6 En principe, toute dépense doit être préalablement autorisée par une délibération en application de l’article 30. Le Conseil d’Etat définit les exceptions. La délibération approuvant le
+budget vaut comme base légale pour les charges de fonctionnement qu’il prévoit.
+Non-affectation des impôts généraux
+
+7 L'affectation d'une part fixe des impôts généraux pour couvrir directement le financement de dépenses déterminées n'est pas autorisée.
+Art. 105 (49) Référentiel comptable
+1 Les principes et méthodes comptables applicables en matière de présentation du budget et des comptes annuels sont définis par le modèle comptable harmonisé pour les cantons et
+les communes MCH2 publié par la Conférence des directeurs cantonaux des finances.
+2 Demeurent réservées une interprétation spécifique ou une exception résultant de la présente loi et de son règlement d'application.
+Art. 106 (49) Principes régissant l'établissement du budget et des comptes
+Le budget et les comptes sont régis par les principes suivants :
+a) Sincérité : la sincérité s’apprécie compte tenu des informations disponibles et des prévisions qui peuvent raisonnablement en découler;
+b) Annualité : l'exercice comptable coïncide avec l'année civile;
+c) Antériorité : le budget doit être voté avant l'exercice qu'il concerne;
+d) Comptabilité d'exercice : toutes les charges et les revenus doivent être comptabilisés dans la période où ils sont occasionnés;
+e) Publicité : le budget et les comptes doivent être examinés en séance publique et publiés;
+f) Clarté : les informations doivent être claires et compréhensibles;
+g) Spécialité qualitative : une dépense autorisée ne peut être attribuée que pour l'objectif visé par la rubrique budgétaire;
+h) Spécialité quantitative : tout crédit budgétaire ne peut être dépassé sans une autorisation préalable de l'organe compétent;
+i) Spécialité temporelle : un crédit budgétaire non engagé est périmé à la fin de l'exercice. Les reports de crédits sont interdits;
+j) Exhaustivité : l'ensemble des charges et revenus ainsi que des dépenses et recettes doivent être inscrits;
+k) Comparabilité : les budgets et les comptes des communes doivent être comparables entre eux et au cours des années;
+l) Continuité : dans la présentation des comptes, il y a lieu de partir du principe de la continuité des activités de la commune;
+m) Produit brut : les charges doivent être inscrites séparément des revenus, les actifs séparément des passifs et les recettes d'investissement séparément des dépenses
+d'investissement, sans aucune compensation réciproque, chacun d'entre eux y figurant pour son montant intégral;
+n) Importance : il convient de présenter toutes les informations nécessaires pour permettre une appréciation rapide et complète de l'état de la fortune, des finances et des
+revenus. L'importance économique doit déterminer la présentation des comptes (perspective économique);
+o) Fiabilité : les informations doivent refléter la réalité des faits et être fiables (exactitude). Les informations doivent exclure l'arbitraire et être objectives (neutralité). La
+représentation doit être effectuée selon le principe de prudence. Il convient de ne pas omettre d'information importante (exhaustivité);
+p) Permanence : les principes régissant la présentation des comptes doivent dans toute la mesure du possible rester inchangés sur une longue période;
+q) Ponctualité : la comptabilité doit être tenue à jour.
+
+Chapitre II(49) Comptes annuels
+Art. 107 (49) Approbation des comptes annuels
+1 Les comptes annuels doivent être approuvés par le conseil municipal le 15 mai au plus tard.
+2 Ce délai est fixé au 30 septembre pour les communes de plus de 50 000 habitants.
+Art. 108 (49) Présentation des comptes annuels
+1 Les comptes doivent fournir une image de la situation financière qui correspond à l'état effectif de la fortune, des finances et des revenus.
+2 Le Conseil d'Etat fixe par voie réglementaire les éléments devant se trouver dans les comptes annuels, les règles sur la tenue des comptes, les règles d'amortissement et
+d'évaluation des biens et les indicateurs financiers.
+Art. 109 (49) Informations des départements
+Le département des finances, de même que les autres départements concernés, transmettent aux communes les informations de nature fiscale et financière nécessaires au
+bouclement des comptes.
+Art. 110 (49) Comptes tenus par le département des finances
+1 Le département des finances tient les comptes relatifs aux opérations financières de nature fiscale que les communes effectuent avec le canton de Genève.
+2 En fin d'exercice, un relevé des comptes communaux et des avances consenties par le canton est remis aux communes.
+Art. 111 (49) Transmission au département
+1 Les comptes annuels sont transmis dans leur intégralité au département pour approbation.
+2 Un exemplaire des comptes annuels, approuvé par le Conseil d'Etat ou le département, est remis à la commune pour être conservé dans ses archives.
+
+Chapitre III(49) Budget, crédits budgétaires et plan d'investissement
+Art. 112 (49) Présentation du budget
+1 Le département fixe par voie de circulaire les règles de présentation et de contenu du budget.
+2 Le département fixe par voie réglementaire les règles de présentation et de contenu du budget, des crédits budgétaires et du plan d’investissement.
+Art. 113 (49) Approbation du budget
+1 Le budget de fonctionnement doit être approuvé par le conseil municipal le 15 novembre au plus tard. Il est transmis au département.
+2 Il est approuvé par décision du département avant le 31 décembre.
+3 Si le budget de fonctionnement ne peut être approuvé par le département avant le 31 décembre, le conseil municipal doit voter un ou plusieurs douzièmes provisionnels. Le Conseil
+d'Etat fixe par voie réglementaire les règles d'application.
+4 Dans les communes de plus de 50 000 habitants, le budget de fonctionnement doit être approuvé par le conseil municipal le 31 décembre au plus tard. Il est approuvé par arrêté du
+Conseil d’Etat le 20 février au plus tard. Dans l’intervalle, le budget tel qu’approuvé par le conseil municipal peut être mis en œuvre, à titre provisoire, sans que la commune ne doive
+voter un ou plusieurs douzièmes provisionnels.
+
+5 Le Conseil d’Etat approuve par un arrêté le nombre des centimes additionnels communaux à percevoir pour l’exercice budgétisé.
+6 En approuvant le budget, le conseil municipal ne peut pas dépasser la somme totale des charges fixées par le maire ou le conseil administratif, sans prévoir concurremment la
+couverture financière de ce dépassement. L’emprunt ne peut être considéré comme une couverture financière.
+Art. 114 (49) Inscription d’office
+1 Lorsqu’une charge que la loi rend obligatoire pour une commune n’a pas été portée au budget de fonctionnement, le Conseil d’Etat invite le conseil municipal à l’y inscrire.
+2 En cas de refus, le Conseil d’Etat, par arrêté, inscrit d’office cette charge au budget de fonctionnement de la commune; il en prévoit la couverture, soit en réduisant lui-même les
+charges qui lui paraissent susceptibles de réduction, soit en proposant au Grand Conseil d’augmenter le nombre des centimes additionnels.
+Art. 115 (49) Equilibre du budget
+1 Le budget de fonctionnement de la commune doit être équilibré.
+2 Toutefois, la commune peut présenter un budget de fonctionnement comportant un excédent de charges à concurrence maximale de ses amortissements, pour autant que cet
+excédent soit couvert par son capital propre.
+3 Le règlement fixe les conditions d’application.
+4 Lorsqu’une commune refuse, sans raison valable, d’équilibrer son budget de fonctionnement, le Conseil d’Etat, par arrêté, prévoit la couverture, soit en réduisant lui-même les
+charges qui lui paraissent susceptibles de réduction, soit en proposant au Grand Conseil d’augmenter les centimes additionnels communaux.
+Art. 116 (49) Recours au Grand Conseil
+1 La commune qui s’estime lésée par les décisions prises par le Conseil d’Etat en vertu des articles 114 et 115 peut recourir au Grand Conseil. Le recours doit être adressé dans les 30
+jours qui suivent la notification de l’arrêté et doit être porté à l’ordre du jour d’une des prochaines séances.
+2 Si le recours est renvoyé à une commission, celle-ci doit entendre 2 délégués désignés par la commune intéressée.
+3 Le recours a un effet suspensif.
+Art. 117 (49) Informations aux communes
+1 Le département des finances transmet au conseil administratif, au maire et à ses adjoints les informations de nature fiscale nécessaires à l’établissement du budget. Le conseil
+administratif, le maire et ses adjoints peuvent transmettre ces informations aux conseils municipaux.
+2 Le département et le département des finances coordonnent leurs actions d'information aux communes dans le cadre d'un centre de compétences.
+Art. 118 (49) Evaluation des recettes fiscales
+1 Les communes demeurent responsables de leurs évaluations budgétaires en matière fiscale.
+2 Aux fins de l’élaboration du budget, l’évaluation des recettes fiscales est du ressort exclusif du conseil administratif ou du maire et de ses adjoints.
+Art. 119 (49) Transmission au département
+1 Le budget est soumis au département pour approbation, avec un tableau détaillé des amortissements prévus sur les crédits en cours et terminés.
+2 Un exemplaire du budget, approuvé par le Conseil d'Etat ou le département, est remis à la commune pour être conservé dans ses archives.
+
+Chapitre IV(49) Crédits d'engagement
+Art. 120 (49) Définition
+Un crédit d’engagement est une autorisation d'investir dans un but précis un montant fixé qui ne figure pas au budget de fonctionnement. Le Conseil d'Etat fixe par voie réglementaire
+les règles liées aux crédits d'engagement.
+
+Chapitre V(49) Planification
+Art. 121 (49) Plan financier quadriennal
+1 Le conseil administratif ou le maire, après consultation de ses adjoints ou son adjoint dans le cadre de ses fonctions déléguées au sens de l'article 44, doit élaborer chaque année un
+plan financier quadriennal pour les 3 ans suivant le budget.
+2 Le plan financier contient notamment :
+a) une vue d’ensemble sur les charges et les revenus du compte de résultats;
+b) une récapitulation des investissements;
+c) une estimation des besoins financiers et des possibilités de financement;
+d) une vue d’ensemble sur l’évolution du patrimoine et de l’endettement.
+Art. 122 (49) Excédent de charges au budget
+1 Pour les communes qui présentent un budget comportant un excédent de charges, selon l’article 115, le plan financier doit en outre démontrer un retour à l’équilibre budgétaire dans
+un délai de 4 ans.
+2 Pour les communes visées à l’alinéa 1 et dont le nombre d'habitants excède 50 000, le Conseil d’Etat peut proroger le délai de retour à l’équilibre budgétaire de 4 ans au plus.
+3 Dans les cas mentionnés aux alinéas 1 et 2, le plan financier est soumis au conseil municipal pour information et transmis pour approbation au département.
+
+Chapitre VI(49) Financements spéciaux et fonds spéciaux
+Art. 123 (49) Financements spéciaux
+1 Les financements spéciaux consistent en l'affectation obligatoire de moyens à l'accomplissement d'une tâche publique définie.
+2 Les financements spéciaux doivent reposer sur une base légale formelle. Ils doivent respecter les principes de non-affectation de l'impôt général et de causalité.
+3 Les financements spéciaux sont rattachés au capital propre lorsque :
+a) la base légale peut être changée par la commune, ou
+b) la base légale appartient au droit supérieur, mais laisse à la commune une marge importante d'aménagement.
+Art. 124 (49) Fonds spéciaux
+1 Les fonds spéciaux consistent en la décision d'affecter des moyens à l'accomplissement d'une tâche publique définie.
+2 La création de fonds spéciaux doit reposer sur une décision ainsi qu'un règlement du conseil municipal.
+3 Les fonds spéciaux sont rattachés au capital propre lorsque :
+a) la base légale peut être changée par la propre collectivité, ou
+b) la base légale repose sur le droit de rang supérieur, mais que celui-ci laisse à la collectivité concernée une marge importante d'aménagement.
+4 Les fonds formés par des legs ou donations de tiers avec conditions desdits tiers sont rattachés au capital de tiers.
+
+Chapitre VII(49) Disposition sur le contrôle et système de contrôle interne
+Art. 125 (49) Définition
+1 Dans le but d’appliquer les principes de gestion mentionnés dans la présente loi, les entités assujetties doivent instaurer un système de contrôle interne, adopté par leur organe
+exécutif, adapté à leurs missions et à leur structure, sous réserve des dispositions particulières qui leur sont applicables.
+2 Le système de contrôle interne vise à :
+a) assurer la qualité des prestations fournies par une entité dans le respect des lois, règlements, directives et autres normes en vigueur;
+b) assurer la qualité des processus visant à fournir ces prestations;
+c) gérer les risques découlant de l'activité de l'entité.
+3 Le système de contrôle interne respecte les principes de la proportionnalité du contrôle et de l'efficacité des moyens administratifs alloués au contrôle au regard des résultats
+escomptés.
+Art. 126 (49) Organe de révision
+1 Les comptes de la Ville de Genève sont vérifiés par son service du contrôle financier, qui doit avoir obtenu la reconnaissance « MCH2 ».
+
+2 Les comptes des autres communes doivent être contrôlés par une entreprise de révision agréée en tant qu’expert-réviseur conformément à l’article 4 de la loi fédérale sur l’agrément
+et la surveillance des réviseurs, du 16 décembre 2005, et ayant obtenu la reconnaissance « MCH2 ».
+3 L'entreprise de révision doit être indépendante au sens des normes et pratiques en vigueur.
+4 Le règlement d’application précise :
+a) à l’intention des entreprises de révision, le type de contrôle financier à effectuer;
+b) que le rapport de l'entreprise de révision est transmis au département par les soins de l'entreprise de révision, et que le département peut demander des précisions
+complémentaires à la commune et à l'entreprise de révision;
+5 Le mandat de contrôle confié à une entreprise de révision ne peut être renouvelé que six fois au maximum.
+Art. 127 (49) Audit interne
+Les communes de plus de 50 000 habitants doivent mettre en place un organe d'audit interne.
+
+Titre VIII(49) Dispositions finales et transitoires
+Art. 128 (49) Clause abrogatoire
 La loi sur l’administration des communes, du 3 juillet 1954, est abrogée, à l’exception des articles 6 et 10 qui demeurent en vigueur jusqu’à la fin de la législature 1983-1987.
-Art. 109 (46) Entrée en vigueur
+Art. 129 (49) Entrée en vigueur
 1 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi sous réserve des articles 5, 7 et 9, alinéa 2.
 2 L’article 5 entre en vigueur par arrêté du Conseil d’Etat pour l’organisation des élections municipales prévues en 1987.
 3 Les articles 7 et 9, alinéa 2, entrent en vigueur après les élections municipales prévues en 1987.
-Art. 110 (46) Dispositions transitoires
+Art. 130 (49) Dispositions transitoires
 1 Le Conseil d’Etat fixe le délai dans lequel le règlement du conseil municipal prévu à l’article 17 doit être adopté.
 Modification du 19 novembre 2010
 
@@ -940,16 +1075,23 @@ du 25 janvier 2011.(35)
 Modification du 17 mars 2017
 
 3 La modification du 17 mars 2017 ne s’applique qu’aux délibérations adoptées après son entrée en vigueur. (52)
+Modification du 3 juin 2016 – Passage au modèle MCH2
+
+4 Lors du passage au modèle MCH2, il y a lieu de retraiter lors du bilan d'ouverture les positions du bilan suivantes :
+a) le patrimoine financier est réévalué à la juste valeur;
+b) les provisions et les comptes de régularisation sont retraités afin de correspondre aux définitions inscrites dans le modèle MCH2;
+c) les fonds et les financements spéciaux sont retraités afin de correspondre aux définitions inscrites dans le modèle MCH2. Tous les fonds doivent disposer d'un règlement établi
+par le conseil administratif, le maire et ses adjoints. Les dissolutions de fonds doivent être validées par le conseil municipal.(49)
+5 Les résultats de retraitement sont portés aux passifs dans les réserves liées aux retraitements. (49)
+6 Les biens du patrimoine administratif ne sont pas retraités. (49)
 
 RSG
 
 Intitulé
 
 Date
-d'adoption
-
 Entrée en
-vigueur
+d'adoption vigueur
 
 B 6 05
 
@@ -959,126 +1101,125 @@ L sur l’administration des communes
 
 Modifications :
 1. n.t. : 86/2
+12.09.1985 01.01.1986
 2. n.t. : 54/1
+24.02.1989 22.04.1989
 3. n.t. : 30/1p, 30/1r
+07.06.1990 11.08.1990
 4. n.t. : 71
+13.03.1992 21.07.1992
 5. n. : 30/1y, 36A-36G; n.t. : 29/2
+01.04.1993 22.05.1993
 6. n. : (d. : 77/2 >> 77/4) 77/2-3; n.t. : 73/1
+01.04.1993 22.05.1993
 7. n. : 30A, 48/w; n.t. : 29/3; a. : 30/2
+29.04.1993 26.06.1993
 8. n.t. : dénomination du département (48/d, 49/1)
+28.04.1994 25.06.1994
 9. n.t. : 30/1a, 30/1e-f, 30/1k, 30/1m, 31, 48/d, 68/1a phr. 1, 70/1a, 70/1g, 74/1, 74/3-4, 75/1, 76, 77/1-2, 77/4
+14.05.1998 11.07.1998
 10. n.t. : 30/1x
+14.05.1998 11.07.1998
 11. n. : 74/6
+23.10.1998 19.12.1998
 12. n.t. : 48/f
+05.11.1998 01.06.1999
 13. n. : 30/1z, 30A/1f
+04.12.1998 06.02.1999
 14. n.t. : 28/1-2
+20.05.1999 10.07.1999
 15. n. : 86A; n.t. : 85-86
+11.06.1999 01.01.2000
 16. n.t. : 30/1r, 48/w
+28.10.1999 01.01.2000
 17. n. : 65A; n.t. : 65
+01.12.2000 01.09.2001
 18. n. : 30/2, (d. : 48/w >> 48/x) 48/w;
+22.03.2001 19.05.2001
 n.t. : 48/v
 19. n.t. : 47/1
+23.03.2001 19.05.2001
 20. n.t. : 10/2
+05.04.2001 02.06.2003
 21. n.t. : 30/1k 3°
+06.04.2001 02.06.2001
 22. n. : 30/3, chap. VA, 37A
+28.06.2001 15.11.2001
 23. n. : 10/4, 25/5, (d. : 30/3 >> 30/4) 30/3, 48/y;
+05.10.2001 01.03.2002
 n.t. : 8/2, 18, 29/2;
 a. : 27
 24. n. : 10/5; n.t. : 25 (note), 25/5
+26.04.2002 01.03.2002
 25. n. : (d. : 30A/2 >> 30A/3) 30A/2
+29.11.2002 25.01.2003
 26. a. : 30/4, chap. VA du titre II, 37A
+02.05.2003 20.09.2003
 27. n.t. : rectification selon 7C/1, B 2 05 (49)
+28.02.2006 28.02.2006
 28. n.t. : 23
+24.01.2008 01.07.2008
 29. n. : (d. : 86A/2 >> 86A/1) 86A/2;
+18.09.2008 01.01.2009
 a. : 86A/1, 86A/3, 86A/4
 30. n.t. : 30A/2
+03.04.2009 09.06.2009
 a. rectification selon 7B/3, B 2 05 (erreur de publication dans la FAO du 03.10.2008 et du 24.11.2008)
+—
+—
 31. a. : 49/2
+27.08.2009 01.01.2011
 32. n.t. : rectification selon 7C/1, B 2 05 (49/1)
+18.05.2010 18.05.2010
 33. n.t. : 68, 70, 74/2, 74/4; a. : 69
+02.07.2010 31.08.2010
 34. n.t. : rectification selon 7C/1, B 2 05 (25/5, 86A/1)
+31.08.2010 31.08.2010
 35. n. : 2/2, chap. I du titre IV, chap. II du titre IV, 60A, 60B, 60C, 60D, 89/2;
+19.11.2010 25.01.2011
 n.t. : titre IV
 36. n.t. : rectification selon 7C/1, B 2 05 (70/5, 86/1, 86/2)
+01.01.2011 01.01.2011
 37. a. : 85
+27.05.2011 27.09.2011
 38. n.t. : rectification selon 7C/1, B 2 05 (49)
+03.09.2012 03.09.2012
 39. n.t. : 30/1s
+30.11.2012 26.01.2013
 40. n. : 36C/5;
+21.03.2013 01.06.2013
 n.t. : 4, 29/2, 32, 33/1, chap. V du titre II, 36/2, 36C/1, 36C/2, 36C/3, 36C/4, 39, 40, 47/1, 47/2;
 a. : 30/1y, 36A, 36B
 41. n. : (d. : 30/1k 4° >> 30/1k 5°) 30/1k 4°;
+14.02.2014 26.04.2014
 n.t. : 30/1k 5°, 83/1
 42. n.t. : 6, 39/2
+11.04.2014 14.06.2014
 43. n.t. : rectification selon 7C/1, B 2 05 (49)
+15.05.2014 15.05.2014
 44. n.t. : 36C/1
+14.11.2014 17.01.2015
 45. n.t. : 20/2
-46. n. : (d. : 30/1z >> 30/1y) 30/1z, ( d. : chap. II du titre IV >> chap. III du titre IV) chap. II du titre IV, ( d. : 60A-60D >> 77-80) (d. : 61-89 >> 82-110) 61, 62, 63, 64, 65, 66,
-67, 68, 69, 70, 71, 72, 73, 74, 75, 76, chap. IV du titre IV, 81, 91/1h;
+23.01.2015 21.03.2015
+46. n. : (d. : 30/1z >> 30/1y) 30/1z, ( d. : chap. II du titre IV >> chap. III du titre IV) chap. II du titre IV, ( d. : 60A-60D >> 77-80) (d. : 61-89 >> 82-110) 61, 62, 63, 64, 65, 66, 67, 24.09.2015 21.11.2015
+68, 69, 70, 71, 72, 73, 74, 75, 76, chap. IV du titre IV, 81, 91/1h;
 n.t. : 30/1u, 91/1g;
 a. : 7
-
-12.09.1985 01.01.1986
-24.02.1989 22.04.1989
-07.06.1990 11.08.1990
-13.03.1992 21.07.1992
-01.04.1993 22.05.1993
-01.04.1993 22.05.1993
-29.04.1993 26.06.1993
-28.04.1994 25.06.1994
-14.05.1998 11.07.1998
-14.05.1998 11.07.1998
-23.10.1998 19.12.1998
-05.11.1998 01.06.1999
-04.12.1998 06.02.1999
-20.05.1999 10.07.1999
-11.06.1999 01.01.2000
-28.10.1999 01.01.2000
-01.12.2000 01.09.2001
-22.03.2001 19.05.2001
-
 47. n.t. : rectification selon 7C/1, B 2 05 (88/2, 99/1, 104/1d, 106/2, 110/2)
-48. n. : 2/3; n.t. : 2/2
-49. n.t. : 79/1b
-50. n. : (d. : 10/4-5 >> 10/5-6) 10/4
-51. n. : 30/1aa, 91/1i
-52. n. : 30/4, 30/5, 33/3, 110/3
-
 27.11.2015 27.11.2015
+48. n. : 2/3; n.t. : 2/2
 22.04.2016 18.06.2016
+49. n.t. : 79/1b;
 03.06.2016 01.10.2016
+n. : (d. : titre VII >> titre VIII) titre VII, chap. I du titre VII, 102, 103, 104, 105, 106, chap. II du titre VII, 107, ( d. : 108-110 >> 128-130) 108, 109, 110, 111, chap. III du titre VII,
+01.01.2018
+112, 113, 114, 115, 116, 117, 118, 119, chap. IV du titre VII, 120, chap. V du titre VII, 121, 122, chap. VI du titre VII, 123, 124, chap. VII du titre VII, 125, 126, 127, 130/4, 130/5,
+130/6;
+n.t. : 30/1f, 48/d, 81/4, 90/1a, 91/1a, 98/1d;
+a. : chap. III du titre V ( d. : chap. IV-V du titre V >> chap. III-IV du titre V), 94, 95, 96, 97, 98, 99 ( d. : 100-107 >> 94-101)
+50. n. : (d. : 10/4-5 >> 10/5-6) 10/4
 01.09.2016 05.11.2016
+51. n. : 30/1aa, 91/1i
 23.09.2016 19.11.2016
+52. n. : 30/4, 30/5, 33/3, 110/3
 17.03.2017 13.05.2017
-
-23.03.2001 19.05.2001
-05.04.2001 02.06.2003
-06.04.2001 02.06.2001
-28.06.2001 15.11.2001
-05.10.2001 01.03.2002
-
-26.04.2002 01.03.2002
-29.11.2002 25.01.2003
-02.05.2003 20.09.2003
-28.02.2006 28.02.2006
-24.01.2008 01.07.2008
-18.09.2008 01.01.2009
-03.04.2009 09.06.2009
-—
-—
-27.08.2009 01.01.2011
-18.05.2010 18.05.2010
-02.07.2010 31.08.2010
-31.08.2010 31.08.2010
-19.11.2010 25.01.2011
-01.01.2011 01.01.2011
-27.05.2011 27.09.2011
-03.09.2012 03.09.2012
-30.11.2012 26.01.2013
-21.03.2013 01.06.2013
-
-14.02.2014 26.04.2014
-11.04.2014 14.06.2014
-15.05.2014 15.05.2014
-14.11.2014 17.01.2015
-23.01.2015 21.03.2015
-24.09.2015 21.11.2015
