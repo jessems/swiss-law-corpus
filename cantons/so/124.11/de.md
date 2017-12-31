@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "124.11"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2015-03-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/124.11/versions/4362/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/124.11/versions/4646/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15377"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Rechtsschutz in Verwaltungssachen
 
 (Verwaltungsrechtspflegegesetz)
 
-Vom 15.11.1970 (Stand 01.03.2015)
+Vom 15.11.1970 (Stand 01.01.2018)
 
 Der Kantonsrat von Solothurn
 
@@ -142,6 +142,10 @@ beschliesst:
 
 <sup>1</sup> In der Regel sind keine Protokolle über Beweiserhebungen zu führen, wenn die rechtlich erheblichen Tatsachen in die Entscheidbegründung einfliessen. Die Zeugeneinvernahme und die mündliche Erstattung von Gutachten sind zu protokollieren. Vorbehalten bleiben die Spezialgesetzgebung und § 21<sup>bis</sup>.
 
+###### § 13<sup>quater</sup>\* IX. Rechtskraftbescheinigungen
+
+<sup>1</sup> Rechtskraftbescheinigungen stellt diejenige Behörde aus, die verfügt oder entschieden hat.
+
 # 3. Das Verfahren vor den Verwaltungsbehörden
 
 ## 3.1. Stellung und Funktion der zuständigen Behörde
@@ -190,7 +194,9 @@ beschliesst:
 
 <sup>2</sup> Bei Dringlichkeit kann die Eröffnung mündlich erfolgen; sie ist ohne Verzug schriftlich zu bestätigen.
 
-<sup>3</sup> Ist die Zustellung der Verfügung nicht möglich, so kann sie amtlich publiziert werden; Artikel 141 der Schweizerischen Zivilprozessordnung ist sinngemäss anwendbar.\*
+<sup>2<sup>bis</sup></sup> Die Behörde kann Parteien mit Wohnsitz oder Sitz im Ausland anweisen, ein Zustellungsdomizil in der Schweiz zu bezeichnen.\*
+
+<sup>3</sup> Ist die Zustellung der Verfügung oder des Entscheids nicht möglich oder hat eine Partei entgegen der Anweisung der Behörde gemäss Absatz 2<sup>bis</sup> kein Zustellungsdomizil in der Schweiz bezeichnet, so kann die Verfügung oder der Entscheid amtlich publiziert werden; Artikel 141 der Schweizerischen Zivilprozessordnung (ZPO)[^2] ist sinngemäss anwendbar.\*
 
 ###### § 21<sup>bis</sup>\* 3<sup>bis</sup>. Verzicht auf eine Begründung
 
@@ -252,7 +258,7 @@ beschliesst:
 
 <sup>2</sup> Gegen den Nichteintretensentscheid kann Beschwerde geführt werden.
 
-<sup>3</sup> Die besonderen Vorschriften der Steuer- und der Finanzausgleichsgesetzgebung[^2] bleiben vorbehalten.
+<sup>3</sup> Die besonderen Vorschriften der Steuer- und der Finanzausgleichsgesetzgebung[^3] bleiben vorbehalten.
 
 ###### § 28<sup>bis</sup>\* V. Verfügung über Realakte
 
@@ -336,7 +342,7 @@ beschliesst:
 
 ###### § 36<sup>bis</sup>\* IX. Regierungsrat als Beschwerdeinstanz
 
-<sup>1</sup> Im Beschwerdeverfahren vor dem Regierungsrat stellt das instruierende Departement dem Regierungsrat Antrag. Es übt bis zum Entscheid die dem Regierungsrat als Beschwerdeinstanz zustehenden Befugnisse aus. Dieses Departement schreibt das Verfahren ab, wenn die Beschwerde zurückgezogen, von der Gegenpartei anerkannt, durch Vergleich erledigt oder gegenstandslos wird. Es entscheidet in diesen Fällen über Kosten und Parteientschädigung.\*
+<sup>1</sup> Im Beschwerdeverfahren vor dem Regierungsrat stellt das instruierende Departement dem Regierungsrat Antrag. Es übt bis zum Entscheid die dem Regierungsrat als Beschwerdeinstanz zustehenden Befugnisse aus. Dieses Departement schreibt das Verfahren ab, wenn die Beschwerde zurückgezogen, von der Gegenpartei anerkannt, durch Vergleich erledigt oder gegenstandslos wird. Es verfügt Nichteintreten wegen Nichtbezahlens des Kostenvorschusses, Nichteinhaltens der Beschwerdefrist oder fehlender Beschwerdebegründung. Es entscheidet in diesen Fällen über Kosten und Parteientschädigung.\*
 
 <sup>2</sup> Der Regierungsrat beurteilt Beschwerden gegen Verfügungen des instruierenden Departementes nach Absatz 1.
 
@@ -362,7 +368,7 @@ beschliesst:
 
 ###### § 39 III. Parteientschädigung
 
-<sup>1</sup> Im Beschwerdeverfahren vor den Gemeinderäten, den Departementen und dem Regierungsrat können Parteientschädigungen zugesprochen werden, wofür § 76bis Absatz 3 dieses Gesetzes sowie § 181 Gebührentarif sinngemäss anwendbar sind. Den am Verfahren beteiligten Behörden werden in der Regel keine Parteientschädigungen zugesprochen oder auferlegt.\*
+<sup>1</sup> Im Beschwerdeverfahren vor den Gemeinderäten, den Departementen und dem Regierungsrat können Parteientschädigungen zugesprochen werden, wofür § 76<sup>bis</sup> Absatz 3 dieses Gesetzes sowie § 161 des Gebührentarifs (GT) vom 8. März 2016[^4] sinngemäss anwendbar sind. Den am Verfahren beteiligten Behörden werden in der Regel keine Parteientschädigungen zugesprochen oder auferlegt.\*
 
 ###### § 39<sup>bis</sup>\* IV. Solidarische Haftbarkeit
 
@@ -417,7 +423,7 @@ beschliesst:
 
 ###### § 48 I. Öffentlichkeit
 
-<sup>1</sup> Die Verhandlungen vor den Verwaltungsgerichtsbehörden, ausgenommen vor dem Kantonalen Steuergericht, sind öffentlich[^3]; die Urteilsberatungen sind geheim.
+<sup>1</sup> Die Verhandlungen vor den Verwaltungsgerichtsbehörden, ausgenommen vor dem Kantonalen Steuergericht, sind öffentlich[^5]; die Urteilsberatungen sind geheim.
 
 <sup>2</sup> Die Verwaltungsgerichtsbehörden können anordnen, dass die Verhandlungen unter Ausschluss der Öffentlichkeit stattfinden, falls dies aus Gründen der öffentlichen Ordnung oder der Sittlichkeit oder des Schutzes der Persönlichkeitsrechte als notwendig erscheint.
 
@@ -464,6 +470,13 @@ beschliesst:
 ###### § 57 VI. Säumnisfolgen
 
 <sup>1</sup> Bleiben Parteien im Instruktions- oder Beweisverfahren oder an der Hauptverhandlung trotz gehöriger Vorladung aus, so wird aufgrund der Akten verfügt und entschieden.
+
+###### § 57<sup>bis</sup>\* VI<sup>bis</sup>. Unterzeichnung der gerichtlichen Entscheide
+
+<sup>1</sup> Gerichtliche Entscheide werden wie folgt unterzeichnet:
+
+- a) Endentscheide sowie selbständig anfechtbare Vor- und Zwischenentscheide: von einem Mitglied des Gerichts und vom Gerichtsschreiber;
+- b) andere Entscheide, wie verfahrensleitende Verfügungen: von einem Mitglied des Gerichts, von einem Gerichtsschreiber oder, soweit dies im Geschäftsreglement des Gerichts vorgesehen ist, vom Kanzleipersonal.
 
 ###### § 58 VII. Sinngemässe Anwendung der ZPO; Vorbehalt der Spezialgesetzgebung
 
@@ -564,7 +577,7 @@ beschliesst:
 
 ###### § 70 V. Aufschiebende Wirkung
 
-<sup>1</sup> Einer Beschwerde kommt aufschiebende Wirkung nur zu, wenn der Präsident oder der Instruktionsrichter sie verfügt. Im Steuerverfahren kommt ihr von Gesetzes wegen aufschiebende Wirkung zu. [^4]
+<sup>1</sup> Einer Beschwerde kommt aufschiebende Wirkung nur zu, wenn der Präsident oder der Instruktionsrichter sie verfügt. Im Steuerverfahren kommt ihr von Gesetzes wegen aufschiebende Wirkung zu. [^6]
 
 ###### § 71 VI. Hauptverhandlung
 
@@ -574,7 +587,7 @@ beschliesst:
 
 <sup>1</sup> Hebt die Verwaltungsgerichtsbehörde den Entscheid oder die Verfügung auf, so entscheidet sie selber in der Sache. Ausnahmsweise kann sie die Angelegenheit zur neuen Entscheidung an die Vorinstanz zurückweisen.
 
-<sup>2</sup> Der angefochtene Entscheid oder die Verfügung darf nicht zum Nachteil des Beschwerdeführers abgeändert werden. Vorbehalten bleibt die Steuergesetzgebung sowie die Bestimmungen zum Kindes- und Erwachsenenschutz im Einführungsgesetz zum Schweizerischen Zivilgesetzbuch[^5].\*
+<sup>2</sup> Der angefochtene Entscheid oder die Verfügung darf nicht zum Nachteil des Beschwerdeführers abgeändert werden. Vorbehalten bleibt die Steuergesetzgebung sowie die Bestimmungen zum Kindes- und Erwachsenenschutz im Einführungsgesetz zum Schweizerischen Zivilgesetzbuch[^7].\*
 
 ## 4.6. Revision
 
@@ -650,7 +663,7 @@ beschliesst:
 
 ###### § 80\* Verordnung des Kantonsrates
 
-<sup>1</sup> Der Kantonsrat regelt das Verfahren vor dem Versicherungsgericht in einer Verordnung[^6].
+<sup>1</sup> Der Kantonsrat regelt das Verfahren vor dem Versicherungsgericht in einer Verordnung[^8].
 
 ###### § 81\* …
 
@@ -859,6 +872,12 @@ GS 85, 244
 | 25.01.2012 | 01.01.2013 | § 72 Abs. 2 | geändert | GS 2012, 8 |
 | 29.08.2012 | 01.01.2013 | § 77 Abs. 1 | geändert | GS 2012, 52 |
 | 12.11.2014 | 01.03.2015 | § 9 Abs. 1 | geändert | GS 2014, 63 |
+| 05.07.2017 | 01.01.2018 | § 13<sup>quater</sup> | eingefügt | GS 2017, 36 |
+| 05.07.2017 | 01.01.2018 | § 21 Abs. 2<sup>bis</sup> | eingefügt | GS 2017, 36 |
+| 05.07.2017 | 01.01.2018 | § 21 Abs. 3 | geändert | GS 2017, 36 |
+| 05.07.2017 | 01.01.2018 | § 36<sup>bis</sup> Abs. 1 | geändert | GS 2017, 36 |
+| 05.07.2017 | 01.01.2018 | § 39 Abs. 1 | geändert | GS 2017, 36 |
+| 05.07.2017 | 01.01.2018 | § 57<sup>bis</sup> | eingefügt | GS 2017, 36 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -886,12 +905,15 @@ GS 85, 244
 | § 13 Abs. 5 | 04.05.1997 | 01.01.1998 | eingefügt | - |
 | § 13<sup>bis</sup> | 05.12.2007 | 01.04.2008 | eingefügt | - |
 | § 13<sup>ter</sup> | 10.03.2010 | 01.01.2011 | eingefügt | - |
+| § 13<sup>quater</sup> | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 36 |
 | § 15 | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
 | § 16 Abs. 2 | 05.12.2007 | 01.04.2008 | geändert | - |
 | § 16 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 17 Abs. 1 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 17 Abs. 2 | 04.05.1997 | 01.07.1997 | eingefügt | - |
+| § 21 Abs. 2<sup>bis</sup> | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 36 |
 | § 21 Abs. 3 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 21 Abs. 3 | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 36 |
 | § 21<sup>bis</sup> | 05.12.2007 | 01.04.2008 | eingefügt | - |
 | § 22 Abs. 1 | 05.12.2007 | 01.04.2008 | geändert | - |
 | § 24 Abs. 3 | 22.09.1996 | 01.04.1997 | eingefügt | - |
@@ -907,9 +929,11 @@ GS 85, 244
 | § 36 Abs. 4 | 05.12.2007 | 01.04.2008 | eingefügt | - |
 | § 36<sup>bis</sup> | 07.02.1999 | 01.08.1999 | eingefügt | - |
 | § 36<sup>bis</sup> Abs. 1 | 05.12.2007 | 01.04.2007 | geändert | - |
+| § 36<sup>bis</sup> Abs. 1 | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 36 |
 | § 37 Abs. 3 | 05.12.2007 | 01.04.2008 | aufgehoben | - |
 | § 38 Abs. 2 | 05.12.2007 | 01.04.2008 | geändert | - |
 | § 39 Abs. 1 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 39 Abs. 1 | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 36 |
 | § 39<sup>bis</sup> | 05.12.2007 | 01.04.2008 | eingefügt | - |
 | § 39<sup>ter</sup> | 05.12.2007 | 01.04.2008 | eingefügt | - |
 | § 39<sup>ter</sup> Abs. 1 | 10.03.2010 | 01.01.2011 | geändert | - |
@@ -927,6 +951,7 @@ GS 85, 244
 | § 53 | 05.12.2007 | 01.04.2008 | totalrevidiert | - |
 | § 55 | 05.12.2007 | 01.04.2008 | totalrevidiert | - |
 | § 56 | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
+| § 57<sup>bis</sup> | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 36 |
 | § 58 Abs. 1 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 59 | 05.12.2007 | 01.04.2008 | totalrevidiert | - |
 | § 61 | 04.05.1997 | 01.07.1997 | totalrevidiert | - |
@@ -965,8 +990,10 @@ GS 85, 244
 | § 96 | 05.12.2007 | 01.04.2008 | eingefügt | - |
 
 [^1]: Bezeichnung im ganzen Erlass Fassung nach § 260 Absatz 5 StG vom 1. Dezember 1985.
-[^2]: Fassung vom 2.12.1984; GS 89, 584.
-[^3]: Nach den Art. 17 Absatz 2 und 125 OG dürfen im Verfahren über Versicherungsleistungen und Versicherungsbeiträge nur die Parteien den Verhandlungen beiwohnen. Diese Regelung hat auch für das entsprechende kantonale Verfahren Geltung; Genehmigung des BR unter diesem Vorbehalt am 12. März 1971.
-[^4]: Nach Art. 97 Absatz 1 AHVG erwachsen die Verfügungen der Ausgleichskasse und die Entscheide der kantonalen Rekursinstanzen in Rechtskraft, sofern gegen diese keine Beschwerde erhoben oder eine solche abgewiesen worden ist. § 70 VRG ist daher in diesen Beschwerdesachen nicht anwendbar. Das gleiche gilt nach Art. 30 Absatz 4 KUVG für Streitigkeiten auf dem Gebiet der Krankenversicherung. Genehmigung des BR unter diesem Vorbehalt am 12. März 1971.
-[^5]: BGS 211.1.
-[^6]: BGS 125.922.
+[^2]: SR 272.
+[^3]: Fassung vom 2.12.1984; GS 89, 584.
+[^4]: BGS 615.11.
+[^5]: Nach den Art. 17 Absatz 2 und 125 OG dürfen im Verfahren über Versicherungsleistungen und Versicherungsbeiträge nur die Parteien den Verhandlungen beiwohnen. Diese Regelung hat auch für das entsprechende kantonale Verfahren Geltung; Genehmigung des BR unter diesem Vorbehalt am 12. März 1971.
+[^6]: Nach Art. 97 Absatz 1 AHVG erwachsen die Verfügungen der Ausgleichskasse und die Entscheide der kantonalen Rekursinstanzen in Rechtskraft, sofern gegen diese keine Beschwerde erhoben oder eine solche abgewiesen worden ist. § 70 VRG ist daher in diesen Beschwerdesachen nicht anwendbar. Das gleiche gilt nach Art. 30 Absatz 4 KUVG für Streitigkeiten auf dem Gebiet der Krankenversicherung. Genehmigung des BR unter diesem Vorbehalt am 12. März 1971.
+[^7]: BGS 211.1.
+[^8]: BGS 125.922.
