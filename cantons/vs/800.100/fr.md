@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "800.100"
 title: "Verordnung über das Spital Wallis"
 lang: "fr"
-version: "2015-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/800.100/versions/1122/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/800.100/versions/2420/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19533"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>sur l'Hôpital du Valais
 
-du 01.10.2014 (état 01.01.2015)
+du 01.10.2014 (état 01.01.2018)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -53,7 +53,7 @@ ordonne:
 
 ###### Art. 4 Médecins-cadres: volume maximal de rémunération autorisé
 
-<sup>1</sup> La somme des rémunérations des médecins-cadres, pour toutes les activités, y compris la division privée ou semi-privée, ainsi que des médecins chefs de clinique et des médecins assistants ne doit pas dépasser 19 pour cent de la masse salariale y compris les charges sociales. Sont comprises dans la somme de la rémunération des médecins-cadres et dans la masse salariale, les prestations effectuées par des tiers. Une directive du département précise les modalités de calcul.
+<sup>1</sup> La somme des rémunérations des médecins-cadres, pour toutes les activités, y compris la division privée ou semi-privée, ainsi que des médecins chefs de clinique et des médecins assistants ne doit pas dépasser 22 pour cent de la masse salariale y compris les charges sociales. Sont comprises dans la somme de la rémunération des médecins-cadres et dans la masse salariale, les prestations effectuées par des tiers. Une directive du département précise les modalités de calcul. \*
 
 <sup>2</sup> L'HVS fixe un plafond de rémunération des médecins-cadres et le soumet au Conseil d'Etat pour approbation.
 
@@ -216,9 +216,11 @@ RCV BO/Abl. 39/2014, 41/2014
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 01.10.2014 | 01.01.2015 | Acte législatif | première version | BO/Abl. 39/2014, 41/2014 |
+| 21.03.2018 | 01.01.2018 | Art. 4 al. 1 | modifié | BO/Abl. 13/2018 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 01.10.2014 | 01.01.2015 | première version | BO/Abl. 39/2014, 41/2014 |
+| Art. 4 al. 1 | 21.03.2018 | 01.01.2018 | modifié | BO/Abl. 13/2018 |
