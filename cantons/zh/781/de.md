@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "781"
 title: "Gesetz betreffend die Abtretung von Privatrechten"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/781-071.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/781-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22058"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -122,7 +122,7 @@ Wo es sich um Beiträge von grösserem Belange handelt, kann der Zahlungstermin,
 
 ###### § 20
 
-Die Festsetzung der Beitragspflicht sowie die Bestimmung der Grösse und Verfallzeit der Beiträge geschieht durch die in den §§ 32ff. vorgesehenen Schätzungskommissionen beziehungsweise das Verwaltungsgericht.
+Die Festsetzung der Beitragspflicht sowie die Bestimmung der Grösse und Verfallzeit der Beiträge geschieht durch die in den §§ 32 ff. vorgesehenen Schätzungskommissionen beziehungsweise das Verwaltungsgericht.
 
 # V. Administrativverfahren
 
@@ -146,23 +146,23 @@ Die Festsetzung der Beitragspflicht sowie die Bestimmung der Grösse und Verfall
 
 ###### § 23
 
-Der Gemeinderat hat sofort nach Empfang dieses Planes in üblicher Weise öffentlich bekannt zu machen, dass derselbe während 20 Tagen, vom Tage der Bekanntmachung an gerechnet, zu jedermanns Einsicht bereit liege. Gleichzeitig gibt er den betreffenden Grundeigentümern von dem Umfang der an sie gestellten Ansprüche Kenntnis unter Ansetzung einer Frist von 20 Tagen, binnen welcher sie diesfällige Einsprachen sowie ihre Entschädigungsforderungen und andere Rechtsansprüche bei der Gemeinderatskanzlei schriftlich anzumelden haben. Unterlässt ein Grundeigentümer diese Anmeldung, so wird angenommen, er sei mit der ihm zugemuteten Abtretung beziehungsweise der gestellten Beitragsforderung einverstanden und anerkenne mit Bezug auf seine eigenen Ansprüche zum voraus die Richtigkeit des Entscheides der Schätzungskommission.
+Der Gemeindevorstand[^3] hat sofort nach Empfang dieses Planes in üblicher Weise öffentlich bekannt zu machen, dass derselbe während 20 Tagen, vom Tage der Bekanntmachung an gerechnet, zu jedermanns Einsicht bereit liege. Gleichzeitig gibt er den betreffenden Grundeigentümern von dem Umfang der an sie gestellten Ansprüche Kenntnis unter Ansetzung einer Frist von 20 Tagen, binnen welcher sie diesfällige Einsprachen sowie ihre Entschädigungsforderungen und andere Rechtsansprüche bei der Gemeinderatskanzlei schriftlich anzumelden haben. Unterlässt ein Grundeigentümer diese Anmeldung, so wird angenommen, er sei mit der ihm zugemuteten Abtretung beziehungsweise der gestellten Beitragsforderung einverstanden und anerkenne mit Bezug auf seine eigenen Ansprüche zum voraus die Richtigkeit des Entscheides der Schätzungskommission.
 
 ###### § 24
 
 <sup>1</sup> Glaubt ein Abtretungspflichtiger, dass ohne wesentliche Änderung des Projektes und ohne Nachteil für dasselbe die Abtretung ganz oder teilweise vermieden werden könne, so ist er auch innerhalb der Frist des § 23 befugt, eine Abänderung zu beantragen.
 
-<sup>2</sup> Werden durch eine solche Abänderung die Rechte anderer Abtretungspflichtiger oder dritter Personen betroffen, so hat der Gemeinderat diesen hievon Kenntnis zu geben und sie aufzufordern, ihre allfälligen Einsprachen sowie ihre Rechtsansprüche und Forderungen für den Fall eintretender Abänderung innerhalb bestimmter Frist anzumelden.
+<sup>2</sup> Werden durch eine solche Abänderung die Rechte anderer Abtretungspflichtiger oder dritter Personen betroffen, so hat der Gemeindevorstand[^3] diesen hievon Kenntnis zu geben und sie aufzufordern, ihre allfälligen Einsprachen sowie ihre Rechtsansprüche und Forderungen für den Fall eintretender Abänderung innerhalb bestimmter Frist anzumelden.
 
 ###### § 25
 
-Dem Gemeinderat liegt ob, nach Ablauf der in den §§ 23 und 24 vorgeschriebenen Frist ungesäumt die erhobenen Einsprachen und gestellten Forderungen dem Exproprianten in Abschrift mitzuteilen.
+Dem Gemeindevorstand[^3] liegt ob, nach Ablauf der in den §§ 23 und 24 vorgeschriebenen Frist ungesäumt die erhobenen Einsprachen und gestellten Forderungen dem Exproprianten in Abschrift mitzuteilen.
 
 ###### § 26
 
 <sup>1</sup> Vom Tage der öffentlichen Bekanntmachung des Bauplanes an (§ 23) dürfen, Notfälle vorbehalten, ohne Einwilligung der Unternehmung an der äussern Beschaffenheit des Abtretungsgegenstandes keine wesentlichen, mit Beziehung auf die rechtlichen Verhältnisse desselben aber gar keine Veränderungen vorgenommen werden. Diesfällige Streitigkeiten entscheidet der Bezirksgerichtspräsident im summarischen Verfahren nach freiem Ermessen.
 
-<sup>2</sup> Der Expropriant hat für den aus dieser Einschränkung des freien Verfügungsrechtes hervorgegangenen Schaden Ersatz zu leisten. Die Ausmittlung des Schadens erfolgt nach Massgabe der §§ 32ff.
+<sup>2</sup> Der Expropriant hat für den aus dieser Einschränkung des freien Verfügungsrechtes hervorgegangenen Schaden Ersatz zu leisten. Die Ausmittlung des Schadens erfolgt nach Massgabe der §§ 32 ff.
 
 <sup>3</sup> Nach Ablauf zweier Jahre vom Tage der öffentlichen Bekanntmachung an ist der Abtretungspflichtige nicht mehr an diese Einschränkung gebunden.
 
@@ -209,15 +209,15 @@ Das Verwaltungsgericht wählt für jeden dieser Kreise je auf die Dauer von drei
 
 ###### § 35
 
-Dem Verwaltungsgericht steht die Aufsicht über die Schätzungskommissionen zu; über das Verfahren derselben wird es ein Reglement[^3] erlassen.
+Dem Verwaltungsgericht steht die Aufsicht über die Schätzungskommissionen zu; über das Verfahren derselben wird es ein Reglement[^4] erlassen.
 
 ###### § 36
 
 Die Entschädigungen für die Mitglieder der Schätzungskommissionen werden vom Regierungsrat festgesetzt.
 
-###### § 37[^4]
+###### § 37[^5]
 
-Der Ausstand der Mitglieder der Schätzungskommissionen richtet sich nach dem Verwaltungsrechtspflegegesetz[^5].
+Der Ausstand der Mitglieder der Schätzungskommissionen richtet sich nach dem Verwaltungsrechtspflegegesetz[^6].
 
 ###### § 38
 
@@ -239,33 +239,33 @@ Zur Erledigung der streitigen Fälle durch die Schätzungskommission sind die s�
 
 <sup>2</sup> Überdies liegt der Schätzungskommission ob, sich durch Auszüge aus den Grundbüchern, durch Augenschein oder anderweitige geeignete Nachforschungen über den Wert der abzutretenden Rechte ein Urteil zu bilden. Sie ist befugt, Sachkundige mit beratender Stimme beizuziehen.
 
-###### § 42[^6]
+###### § 42[^7]
 
 <sup>1</sup> Die Schätzungskommission trifft ihren Entscheid über die strittigen Ansprüche in der Regel innerhalb von vierzehn Tagen nach der letzten Verhandlung. Sie eröffnet ihn mit ihrer Begründung jedem Abtretungs- oder Beitragspflichtigen und dem Exproprianten.
 
 <sup>2</sup> Der Entscheid der Schätzungskommission stellt ein rechtskräftiges Urteil dar, soweit er nicht mit Rekurs beim Verwaltungsgericht angefochten wird.
 
-§§ 43–45.[^7]
+§§ 43–45.[^8]
 
 # VII. Gerichtliches Verfahren
 
-###### § 46[^6]
+###### § 46[^7]
 
 <sup>1</sup> Gegen Entscheide der Schätzungskommissionen kann innert 20 Tagen seit der Eröffnung von den Abtretungs- oder Beitragspflichtigen und vom Exproprianten Rekurs beim Verwaltungsgericht angemeldet werden.
 
 <sup>2</sup> Das Verwaltungsgericht setzt eine Frist zur Einreichung der Rekursschrift an und entscheidet über den Rekurs nach den Bestimmungen über die Verwaltungsrechtspflege.
 
-###### § 47[^7]
+###### § 47[^8]
 
 ###### § 48
 
-###### § 49[^7]
+###### § 49[^8]
 
 ###### § 50
 
 Wenn die Entschädigung für verschiedene Rechte, die mit Beziehung auf das gleiche Grundstück abzutreten sind, im Streite liegt oder wenn es sich um eine Entschädigung für verschiedene Grundstücke unter gleichartigen Verhältnissen handelt, so soll die Behandlung solcher Streitfälle so viel als möglich in einem Verfahren stattfinden.
 
-###### § 51[^7]
+###### § 51[^8]
 
 # VIII. Vollzug der Abtretung
 
@@ -285,7 +285,7 @@ Bevor die gütlich oder rechtlich ausgemittelte Entschädigung vollständig beza
 
 ###### § 55
 
-Übersteigt die an einen Abtretungspflichtigen zu leistende Entschädigung den in Art. 804 ZGB[^8] festgesetzten Betrag, erfolgt ihre Auszahlung durch das Grundbuchamt.
+Übersteigt die an einen Abtretungspflichtigen zu leistende Entschädigung den in Art. 804 ZGB[^9] festgesetzten Betrag, erfolgt ihre Auszahlung durch das Grundbuchamt.
 
 ###### § 56
 
@@ -334,7 +334,7 @@ Streitigkeiten über die Anwendung der §§ 58–60 sind vom Verwaltungsgericht 
 
 ###### § 64
 
-Für die Kosten des gerichtlichen Verfahrens gilt das Verwaltungsrechtspflegegesetz[^5].
+Für die Kosten des gerichtlichen Verfahrens gilt das Verwaltungsrechtspflegegesetz[^6].
 
 # Vollziehungsbestimmung
 
@@ -344,9 +344,10 @@ Dieses Gesetz tritt sofort in Kraft; Expropriationsprozesse jedoch, welche berei
 
 [^1]: OS 20, 114 und GS V, 687.
 [^2]: LS 101.
-[^3]: LS 781.2.
-[^4]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 586; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^5]: LS 175.2.
-[^6]: Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
-[^7]: Aufgehoben durch Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
-[^8]: SR 210.
+[^3]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
+[^4]: LS 781.2.
+[^5]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 586; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^6]: LS 175.2.
+[^7]: Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
+[^8]: Aufgehoben durch Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
+[^9]: SR 210.
