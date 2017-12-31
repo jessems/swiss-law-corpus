@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/218"
 title: "Bundesgesetz vom 17. Juni 2005 über das Bundesgericht (Bundesgerichtsgesetz, BGG)"
 short: "BGG"
 lang: "de"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20170601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20170601-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 173.110
 
 (Bundesgerichtsgesetz, BGG)
-vom 17. Juni 2005 (Stand am 1. Juni 2017)
+vom 17. Juni 2005 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 188–191c der Bundesverfassung1,
@@ -1939,7 +1939,10 @@ Bundesgerichtsgesetz
 
 173.110
 
-w.74 …
+w.74 Entscheide auf dem Gebiet des Elektrizitätsrechts betreffend die Plangenehmigung von Starkstromanlagen und Schwachstromanlagen und die
+Entscheide auf diesem Gebiet betreffend Enteignung der für den Bau oder
+Betrieb solcher Anlagen notwendigen Rechte, wenn sich keine Rechtsfrage
+von grundsätzlicher Bedeutung stellt;
 x.75 Entscheide betreffend die Gewährung von Solidaritätsbeiträgen nach dem
 Bundesgesetz vom 30. September 201676 über die Aufarbeitung der fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981, ausser
 wenn sich eine Rechtsfrage von grundsätzlicher Bedeutung stellt oder aus
@@ -1969,6 +1972,12 @@ Streitwertgrenzen
 
 1 In vermögensrechtlichen Angelegenheiten ist die Beschwerde unzulässig:
 
+74
+75
+
+76
+77
+
 a.
 
 auf dem Gebiet der Staatshaftung, wenn der Streitwert weniger als 30 000
@@ -1979,18 +1988,8 @@ b.
 auf dem Gebiet der öffentlich-rechtlichen Arbeitsverhältnisse, wenn der
 Streitwert weniger als 15 000 Franken beträgt.
 
-2 Erreicht der Streitwert den massgebenden Betrag nach Absatz 1 nicht, so ist die
-
-Beschwerde dennoch zulässig, wenn sich eine Rechtsfrage von grundsätzlicher
-Bedeutung stellt.
-
-74
-75
-
-76
-77
-
-Tritt zu einem späteren Zeitpunkt in Kraft.
+Eingefügt durch Anhang Ziff. II 1 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
+1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
 Eingefügt durch Art. 21 Abs. 2 des BG vom 30. Sept. 2016 über die Aufarbeitung der
 fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981, in Kraft seit
 1. April 2017 (AS 2017 753; BBl 2016 101).
@@ -2001,9 +2000,14 @@ seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
 29
 
 173.110
-Art. 86
 
 Eidgenössische richterliche Behörden
+
+2 Erreicht der Streitwert den massgebenden Betrag nach Absatz 1 nicht, so ist die
+
+Beschwerde dennoch zulässig, wenn sich eine Rechtsfrage von grundsätzlicher
+Bedeutung stellt.
+Art. 86
 
 Vorinstanzen im Allgemeinen
 
@@ -2070,8 +2074,14 @@ Beschwerderecht
 
 a.
 
+30
+
 vor der Vorinstanz am Verfahren teilgenommen hat oder keine Möglichkeit
 zur Teilnahme erhalten hat;
+
+Bundesgerichtsgesetz
+
+173.110
 
 b.
 
@@ -2082,12 +2092,6 @@ c.
 ein schutzwürdiges Interesse an dessen Aufhebung oder Änderung hat.
 
 2 Zur Beschwerde sind ferner berechtigt:
-
-30
-
-Bundesgerichtsgesetz
-
-173.110
 
 a.
 
@@ -2149,17 +2153,19 @@ Andere Vor- und Zwischenentscheide
 1 Gegen
 
 andere selbständig eröffnete Vor- und Zwischenentscheide ist die Beschwerde zulässig:
+
+31
+
+173.110
+
+Eidgenössische richterliche Behörden
+
 a.
 
 wenn sie einen nicht wieder gutzumachenden Nachteil bewirken können;
 oder
 
-31
-
-173.110
 b.
-
-Eidgenössische richterliche Behörden
 
 wenn die Gutheissung der Beschwerde sofort einen Endentscheid herbeiführen und damit einen bedeutenden Aufwand an Zeit oder Kosten für ein weitläufiges Beweisverfahren ersparen würde.
 
