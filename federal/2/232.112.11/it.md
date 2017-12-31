@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/709"
 title: "Ordinanza del DEFR del 15 novembre 2016 sull'utilizzo di indicazioni di provenienza svizzere per le derrate alimentari (OIPSDA-DEFR)"
 short: "OIPSDA-DEFR"
 lang: "it"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20170701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20170701-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DEFR
 sull’utilizzo di indicazioni di provenienza svizzere
 per le derrate alimentari
 (OIPSDA-DEFR)
-del 15 novembre 2016 (Stato 1° luglio 2017)
+del 15 novembre 2016 (Stato 1° gennaio 2018)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR),
 visti gli articoli 8 e 9 capoverso 1 dell’ordinanza del 2 settembre 20151 sull’utilizzo
@@ -116,7 +116,8 @@ per treccia al burro.
 
 Cialde
 Cialde prodotte industrialmente per cornetti da gelato
-industriali per commestibile.
+industriali per
+commestibile.
 cornetti da gelato commestibile
 
 31.12.2018
@@ -163,8 +164,8 @@ Per l’utilizzo in caramelle.
 
 2
 
-Aggiornato dal n. I cpv. 1 dell’O del DEFR del 7 giu. 2017, in vigore dal 1° lug. 2017
-(RU 2017 3403).
+Aggiornato dal n. I cpv. 1 dell’O del DEFR del 7 giu. 2017 (RU 2017 3403) e dal n. I
+dell’O del DEFR del 13 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6557).
 RS 817.022.17
 
 Utilizzo di indicazioni di provenienza svizzere
@@ -193,18 +194,17 @@ di lamponi
 Concentrato di succo di lamponi evaporato sottovuoto.
 Valore Brix 50°–70°. Per l’utilizzo in caramelle.
 
-31.12.2018
-
 Fagioli bianchi
 
 Per l’utilizzo in prodotti di panetteria.
-
-31.12.2018
 
 Fecola di patate Fecola di patate, qualità alimentare. Per l’utilizzo in prodotti
 di panetteria fine e per la produzione di prodotti da spalmare
 sul pane.
 
+31.12.2018
+
+31.12.2018
 31.12.2018
 
 Fibre di
@@ -248,8 +248,8 @@ insaporitore.
 Fruttosio
 
 Tenore di fruttosio: min. 99,5 %, tenore di acqua: max. 0,2 %, 31.12.2018
-ceneri: max. 0,1 %. Per l’utilizzo in gel per glassare (prodotto
-di pasticceria).
+ceneri: max. 0,1 %. Per l’utilizzo in gel per glassare
+(prodotto di pasticceria) e in marmellate di panetteria.
 
 Gelatina per
 la produzione
@@ -384,10 +384,19 @@ per le derrate alimentari. O del DEFR
 
 Prodotto naturale
 
-Specifica
-
 Termine
 dell’esclusione
+
+Specifica
+
+Proteina del
+Tenore di proteine: 48–52 %, tenore di lattosio: 30–38 %,
+latte in polvere tenore di grasso: 13 %, per l’utilizzo nello yogurt scremato
+come stabiliz- e in altri latticini fermentati.
+zante della
+proteina del latte
+
+31.12.2018
 
 Proteina del
 siero di latte in
@@ -472,10 +481,24 @@ di fondue
 31.12.2018
 
 Zucchero bian- Zucchero cristallizzato biologico da barbabietole da zucchero, 31.12.2018
-per l’utilizzo in prodotti biologici.
 co biologico
+per l’utilizzo in prodotti biologici.
 da barbabietole
 da zucchero
+
+5
+
+232.112.11
+
+Proprietà industriale
+
+Prodotto naturale
+
+Specifica
+
+Termine
+dell’esclusione
+
 Zucchero caramellato in
 polvere
 
@@ -485,19 +508,6 @@ Sostanza secca 99 %, valore pH: 3,0–4,5. Per l’utilizzo in
 masse di cioccolato al latte chiare.
 
 31.12.2018
-
-5
-
-232.112.11
-
-Prodotto naturale
-
-Proprietà industriale
-
-Specifica
-
-Termine
-dell’esclusione
 
 Zucchero casso- Zucchero candito chiaro da barbabietole da zucchero.
 nade chiaro
@@ -535,8 +545,8 @@ dell’esclusione
 Caseinato
 di potassio
 
-Alimenti speciali, in par- Proteine (N x 6,38) min. 88 %;
 31.12.2018
+Alimenti speciali, in par- Proteine (N x 6,38) min. 88 %;
 ticolare alimenti per lat- Lattosio < 0,3 %;
 tanti e di proseguimento
 e alimenti dietetici a fini Tenore di residui conformemente
@@ -569,9 +579,9 @@ te diritto estero.
 all’articolo 22 dell’ODPPE;
 Criteri microbiologici conformemente all’allegato 1 dell’ordinanza
 del DFI sui requisiti igienici.
+31.12.2018
 Concentrato
 Alimenti per lattanti e di Proteine (N x 6,38) min. 48 %;
-31.12.2018
 di proteine
 proseguimento conforme- Lattosio 35 %;
 di siero di latte, mente ai capitoli 2 e 3
@@ -589,8 +599,8 @@ del DFI sui requisiti igienici.
 7
 8
 
-Nuovo testo giusta il n. I cpv. 2 dell’O del DEFR del 7 giu. 2017, in vigore dal 1° lug.
-2017 (RU 2017 3403).
+Nuovo testo giusta il n. I cpv. 2 dell’O del DEFR del 7 giu. 2017, in vigore dal
+1° lug. 2017 (RU 2017 3403).
 RS 817.022.104
 RS 817.021.23
 RS 817.024.1
@@ -611,8 +621,8 @@ Termine
 dell’esclusione
 
 Galattoligosac- Alimenti per lattanti e di
-proseguimento e alimenti
 caridi
+proseguimento e alimenti
 dietetici a fini medici
 speciali conformemente
 ai capitoli 2 e 3
@@ -671,8 +681,8 @@ di latte, tenore
 di proteine
 min. 92 %
 
-Alimenti speciali, in
 Proteine (N x 6,38) min. 92 %
+Alimenti speciali, in
 particolare alimenti per
 nella sostanza secca;
 lattanti e di proseguiLattosio < 0,2 %.
@@ -701,8 +711,8 @@ Lattosio
 per alimenti
 speciali
 
-Alimenti per lattanti e di Min. 99 % m/m lattosio anidro
 31.12.2018
+Alimenti per lattanti e di Min. 99 % m/m lattosio anidro
 proseguimento e alimenti nella sostanza secca;
 dietetici a fini medici
 Tenore di residui conformemente
@@ -847,8 +857,8 @@ dell’ODPPE o secondo il
 corrispondente diritto
 estero.
 
-Proteine (N x 6,38) min. 10,5 %;
 31.12.2018
+Proteine (N x 6,38) min. 10,5 %;
 Lattosio 80 %;
 Grasso < 1,5 %;
 Tenore di residui conformemente
