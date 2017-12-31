@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.3"
 title: "Organisationsverordnung der Finanzdirektion"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/134123/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/134127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23981"
 format: "pdf"
 ---
@@ -23,16 +23,15 @@ verfügt:
 
 1. Teil: Organisation
 A. Gliederung
-§ 1. Die Finanzdirektion (FD) besteht aus der Direktionsvorste- Gliederung
+§ 1.10 Die Finanzdirektion (FD) besteht aus der Direktionsvorste- Gliederung
 herin oder dem Direktionsvorsteher und den ihr oder ihm unmittelbar
 beigeordneten Mitarbeitenden sowie den folgenden Verwaltungseinheiten:
 a. Generalsekretariat (GS),
 b. Finanzverwaltung (FV),
-c. Amt für Tresorerie (AFT),
-d. Steueramt (STA),
-e. Personalamt (PA),
-f. KITT-Geschäftsstelle (KITT-GS),
-g. Kantonale Drucksachen- und Materialzentrale (KDMZ).
+c. Steueramt (STA),
+d. Personalamt (PA),
+e. Amt für Informatik (AFI),
+f. Kantonale Drucksachen- und Materialzentrale (KDMZ).
 
 B. Direktionsvorsteherin oder Direktionsvorsteher
 § 2. 1 Die Direktionsvorsteherin oder der Direktionsvorsteher Aufgaben
@@ -42,7 +41,7 @@ Direktion und deren Aufgabenerfüllung.
 a. stellt die Umsetzung der Legislaturziele des Regierungsrates in der
 Direktion sicher,
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 1
 
@@ -133,7 +132,7 @@ a. unterstützt die Direktionsvorsteherin oder den Direktionsvorsteher bei ihren
 b. führt eine Geschäftskontrolle über die Direktionsgeschäfte,
 c. unterstützt und begleitet die Verwaltungseinheiten bei ihren Aufgaben und bringt dabei insbesondere die Sicht der Direktion ein,
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 3
 
@@ -155,7 +154,7 @@ Leitung
 a. Verwaltungseinheiten im
 Allgemeinen
 
-§ 9. 1 Die Leiterin oder der Leiter der Verwaltungseinheit trägt
+§ 9. Die Leiterin oder der Leiter der Verwaltungseinheit trägt
 die Verantwortung für die Führung, Steuerung und Aufgabenerfüllung
 in ihrer oder seiner Verwaltungseinheit. Sie oder er erfüllt insbesondere die folgenden Aufgaben:
 a. Umsetzung der Legislaturziele des Regierungsrates und der Direktion in der Verwaltungseinheit,
@@ -209,7 +208,7 @@ f. die Information und Kommunikation innerhalb der Verwaltungseinheit und nach a
 g. die nach dem übergeordneten Recht, insbesondere nach der Gesetzgebung über die Information und den Datenschutz, erforderlichen
 Regelungen für die Verwaltungseinheit.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 5
 
@@ -296,7 +295,7 @@ c. Versicherungsprämien,
 d. gesetzlich vorgeschriebene Abgaben und Gebühren,
 e. Rechnungen für Telefon (ohne Installationskosten und Gebührenablösungen) und Frankaturen,
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 7
 
@@ -372,7 +371,7 @@ waltungseinheiten, die in ihren Zuständigkeitsbereichen gemäss dem
 Anhang zu dieser Verordnung besonders betroffen sind, zur Stellungnahme unterbreitet.
 2 Die Stellungnahmen werden dem Antrag beigelegt.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 9
 
@@ -447,7 +446,8 @@ b. Geschäfte, die eine politische Komponente beinhalten,
 c. Geschäfte, die nicht eingeschätzt werden können (insbesondere
 hinsichtlich ihrer politischen oder fachlichen Bedeutung),
 d. Interviews und grössere Publikationen,
-e. Krisensituationen.
+e.9 Personalgeschäfte,
+f. Krisensituationen.
 § 31. 1 Die Verwaltungseinheiten informieren die Kommunika- Medientionsbeauftragte oder den Kommunikationsbeauftragten unverzüglich anfragen und
 über eingegangene Medienanfragen und anstehende Öffentlichkeits- Öffentlichkeitsarbeiten
 arbeiten.
@@ -455,7 +455,7 @@ arbeiten.
 Regel selber. Bei Geschäften ohne besondere Tragweite kann sie oder
 er dies im Einzelfall oder allgemein für bestimmte Fälle der zuständigen Verwaltungseinheit überlassen.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 11
 
@@ -526,9 +526,13 @@ LS 170.4.
 In Kraft seit 1. Januar 2017.
 8 Fassung gemäss Vfg. vom 30. September 2016 (OS 71, 470; ABl 2016-10-07).
 In Kraft seit 1. Januar 2017.
+9 Eingefügt durch Vfg. vom 18. August 2017 (OS 72, 448; ABl 2017-08-25). In
+Kraft seit 1. Januar 2018.
+10 Fassung gemäss Vfg. vom 18. August 2017 (OS 72, 448; ABl 2017-08-25). In
+Kraft seit 1. Januar 2018.
 2
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 13
 
@@ -557,11 +561,9 @@ Finanzverwaltung
 Generalsekretariat
 (direktionsintern)
 
-2.
+2.10 Vermögensverwaltung und Tresorerie
 
-Vermögensverwaltung und Tresorerie
-
-Amt für Tresorerie
+Finanzverwaltung
 
 3.
 
@@ -620,9 +622,7 @@ Zentrale Beschaffung von Drucksachen und Material
 
 Kantonale Drucksachenund Materialzentrale
 
-13.
-
-Querschnittdienstleistungen in den Bereichen:
+13.10 Querschnittdienstleistungen in den Bereichen:
 – Personalwesen und Personalentwicklung
 – Rechnungswesen
 – Informatik
@@ -631,14 +631,7 @@ Querschnittdienstleistungen in den Bereichen:
 
 Personalamt
 Finanzverwaltung
-KITT-Geschäftsstelle
-(direktionsübergreifend)
-Generalsekretariat
-(direktionsintern
-[Führung]; Betrieb durch
-eine von der Direktionsvorsteherin oder vom
-Direktionsvorsteher
-bestimmte Verwaltungseinheit)
+Amt für Informatik
 
 Organisationsverordnung der Finanzdirektion (OV FD)
 Bereich
@@ -666,6 +659,6 @@ gemäss besonderer
 Regelung der Direktionsvorsteherin oder des
 Direktionsvorstehers)
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 15
