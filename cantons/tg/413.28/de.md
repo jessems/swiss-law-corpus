@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.28"
 title: "Vereinbarung über die Thurgauisch-Schaffhauserische Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2017-02-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/413.28/versions/1361/show_as_json"
+version: "2018-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/413.28/versions/2378/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17661"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vereinbarung über die Thurgauisch-Schaffhauserische Maturitätsschule für Erwachsene[^1]
 
-vom 13.04.1993 (Stand 01.02.2017)
+vom 13.04.1993 (Stand 01.01.2018)
 
 Die Kantone Thurgau und Schaffhausen
 
@@ -113,7 +113,7 @@ vereinbaren:
 
 <sup>1</sup> Die beiden Vereinbarungskantone tragen die durch Schulgelder, Gebühren und Beiträge Dritter nicht gedeckten Kosten.
 
-<sup>2</sup> Die Beiträge bemessen sich nach dem Anteil der Studierenden mit zivilrechtlichem Wohnsitz in den Vereinbarungskantonen. Massgebend ist der Durchschnitt der im Rechnungsjahr beginnenden beiden Semester und der beiden diesen vorausgegangenen Semester.
+<sup>2</sup> Die Beiträge bemessen sich nach dem Anteil der Studierenden mit stipendienrechtlichem Wohnsitz in den Vereinbarungskantonen. Massgebend ist der Durchschnitt der im Rechnungsjahr beginnenden beiden Semester und der beiden diesen vorausgegangenen Semester.[^3] \*
 
 ###### § 13 Voranschlag; Jahresrechnung
 
@@ -127,13 +127,13 @@ vereinbaren:
 
 ###### § 15 Grundsatz
 
-<sup>1</sup> Die Haftung der Maturitätsschule und die vermögensrechtliche und disziplinarische Verantwortlichkeit der Organe, der Lehrer und des weiteren Personals richten sich nach dem Verantwortlichkeitsgesetz[^3] des Kantons Thurgau.
+<sup>1</sup> Die Haftung der Maturitätsschule und die vermögensrechtliche und disziplinarische Verantwortlichkeit der Organe, der Lehrer und des weiteren Personals richten sich nach dem Verantwortlichkeitsgesetz[^4] des Kantons Thurgau.
 
 # 5. Schlussbestimmungen
 
 ###### § 16 Verfahrensrecht
 
-<sup>1</sup> Das Rekursverfahren richtet sich nach den Vorschriften über die Verwaltungsrechtspflege des Kantons Thurgau[^4] des Kantons Thurgau.
+<sup>1</sup> Das Rekursverfahren richtet sich nach den Vorschriften über die Verwaltungsrechtspflege des Kantons Thurgau[^5] des Kantons Thurgau.
 
 ###### § 17 Vollstreckbarkeit
 
@@ -160,8 +160,10 @@ vereinbaren:
 | § 6 Abs. 2, b. | 26.10.2004 | 01.01.2005 | geändert | 44/2004 |
 | § 6 Abs. 2, i. | 26.10.2004 | 01.01.2005 | geändert | 44/2004 |
 | § 6 Abs. 2, i. | 17.01.2017 | 01.02.2017 | geändert | 3/2017 |
+| § 12 Abs. 2 | 17.01.2017 | 01.01.2018 | geändert | 3/2017 |
 
 [^1]: Vom RR des Kantons Thurgau am 13. April 1993, vom GR des Kantons Schaffhausen am 20. September 1993 genehmigt.
-[^2]: 177.22
-[^3]: 170.3
-[^4]: 170.1
+[^2]: RB 177.22
+[^3]: Satz 2 dieser Bestimmung fehlte aufgrund eines redaktionellen Versehens in der Fassung vom 1. Januar 2018 und wurde per 10. Februar 2020 wieder eingefügt.
+[^4]: RB 170.3
+[^5]: RB 170.1
