@@ -4,16 +4,16 @@ sr: "412.101.221.08"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/566"
 title: "Verordnung des SBFI vom 8. Juli 2009 über die berufliche Grundbildung Goldschmiedin/Goldschmied mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/566/20150201/de/xml/fedlex-data-admin-ch-eli-cc-2009-566-20150201-de-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/566/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2009-566-20180101-de-xml-1.xml"
 format: "akn"
 ---
 
 412.101.221.08
 
-Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Goldschmiedin/Goldschmied <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
+Verordnung des SBFI <br>über die berufliche Grundbildung <br>Goldschmiedin/Goldschmied <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 8. Juli 2009 (Stand am 1. Februar 2015)
+vom 8. Juli 2009 (Stand am 1. Januar 2018)
 
 | 50003 | Goldschmiedin EFZ/Goldschmied EFZ Bijoutière CFC/Bijoutier CFC Orafa AFC/Orafo AFC |
 |---|---|
@@ -23,9 +23,9 @@ vom 8. Juli 2009 (Stand am 1. Februar 2015)
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG) und auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-verordnet:
+verordnet:*[^4]*
 
 # 1. Abschnitt: Gegenstand, Fachrichtungen und Dauer
 
@@ -103,11 +103,17 @@ Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 7
+###### Art. 7[^5]
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während[^4] der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
 <sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
+
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
+
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 # 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 
@@ -117,7 +123,7 @@ Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
 
 <sup>2</sup> Die schulische Bildung im obligatorischen Unterricht erfolgt in 1440 Lektionen. Davon entfallen auf den Sportunterricht 160 Lektionen.
 
-<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt mindestens 44[^5] und höchstens 72 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.
+<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt mindestens 44[^6] und höchstens 72 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.
 
 ###### Art. 9 Unterrichtssprache
 
@@ -154,7 +160,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten <br>Grundbildung
 
@@ -232,7 +238,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 - a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 28–32 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse im Umfang von 3 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird sowohl schriftlich wie mündlich befragt. Die mündliche Prüfung dauert höchstens 1 Stunde.
 - c. Gestalten und Fachzeichnen im Umfang von 5 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
-- d. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- d. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 - [tab] <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
 ###### Art. 20 Bestehen, Notenberechnung, Notengewichtung
@@ -307,19 +313,19 @@ Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
 
 Die Schweizerische Kommission für Berufsentwicklung und Qualität setzt sich zusammen aus:
 
-- a. 4–6 Vertreterinnen oder Vertretern der OdA der Schmuckbranche[^8];
+- a. 4–6 Vertreterinnen oder Vertretern der OdA der Schmuckbranche[^9];
 - b. 2 Vertreterinnen oder Vertretern der Fachlehrerschaft;
 - c. je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
 
 <sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
-<sup>3</sup> Die Kommission konstituiert sich selbst.[^9]
+<sup>3</sup> Die Kommission konstituiert sich selbst.[^10]
 
 <sup>4</sup>
 
 Die Kommission hat folgende Aufgaben:
 
-- a. Sie passt den Bildungsplan nach Artikel 10 den wirtschaftlichen, technologischen, ökologischen[^10] und didaktischen Entwicklungen laufend, mindestens aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone sowie der Genehmigung durch das SBFI.
+- a. Sie passt den Bildungsplan nach Artikel 10 den wirtschaftlichen, technologischen, ökologischen[^11] und didaktischen Entwicklungen laufend, mindestens aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone sowie der Genehmigung durch das SBFI.
 - b. Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen die Regelungen dieser Verordnung, namentlich die Handlungskompetenzen nach den Artikeln 4–6, betreffen.
 
 # 11. Abschnitt: Schlussbestimmungen
@@ -330,11 +336,11 @@ Die Kommission hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 25. Mai 1992[^11] über die Ausbildung und die Lehrabschlussprüfung Goldschmiedin/Goldschmied;
-- b. der Lehrplan vom 25. Mai 1992[^12] für den beruflichen Unterricht Goldschmiedin/Goldschmied;
-- c. das Reglement vom 28. Oktober 1994[^13] über die Ausbildung und die Lehrabschlussprüfung Juwelenfasserin/Juwelenfasser;
-- d. der Lehrplan vom 28. Oktober 1994[^14] für den beruflichen Unterricht Juwelenfasserin/Juwelenfasser;
-- e. das Reglement vom 28. Oktober 1994[^15] über die Ausbildung und die Lehrabschlussprüfung Silberschmiedin/Silberschmied.
+- a. das Reglement vom 25. Mai 1992[^12] über die Ausbildung und die Lehrabschlussprüfung Goldschmiedin/Goldschmied;
+- b. der Lehrplan vom 25. Mai 1992[^13] für den beruflichen Unterricht Goldschmiedin/Goldschmied;
+- c. das Reglement vom 28. Oktober 1994[^14] über die Ausbildung und die Lehrabschlussprüfung Juwelenfasserin/Juwelenfasser;
+- d. der Lehrplan vom 28. Oktober 1994[^15] für den beruflichen Unterricht Juwelenfasserin/Juwelenfasser;
+- e. das Reglement vom 28. Oktober 1994[^16] über die Ausbildung und die Lehrabschlussprüfung Silberschmiedin/Silberschmied.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 12. Oktober 1987 über die Einführungskurse für Goldschmiedin/Goldschmied wird widerrufen.
 
@@ -350,18 +356,19 @@ Es werden aufgehoben:
 
 <sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 17–23) treten am 1. Januar 2014 in Kraft.
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: Fassung vom 19. Dezember 2011
-[^5]: Fassung vom 19. Dezember 2011
-[^6]: SR 412.101.241
+[^1]: SR 412.10
+[^2]: SR 412.101
+[^3]: SR 822.115
+[^4]: Fassung gemäss Ziff. I 77 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 77 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: Fassung vom 19. Dezember 2011
 [^7]: SR 412.101.241
-[^8]: Fassung vom 10. Dezember 2014, in Kraft seit dem 1. Februar 2015
-[^9]: Fassung vom 19. Dezember 2011
+[^8]: SR 412.101.241
+[^9]: Fassung vom 10. Dezember 2014, in Kraft seit dem 1. Februar 2015
 [^10]: Fassung vom 19. Dezember 2011
-[^11]: BBl 1992 5 1131
+[^11]: Fassung vom 19. Dezember 2011
 [^12]: BBl 1992 5 1131
-[^13]: BBl 1995 1 1324
+[^13]: BBl 1992 5 1131
 [^14]: BBl 1995 1 1324
-[^15]: BBl 1995 1 1325
+[^15]: BBl 1995 1 1324
+[^16]: BBl 1995 1 1325
