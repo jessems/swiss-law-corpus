@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.6"
 title: "Gesetz über die Eingliederung behinderter Menschen"
 lang: "de"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.6/versions/2176/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.6/versions/2284/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18602"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Eingliederung behinderter Menschen
 
-vom 31.01.1991 (Stand 01.01.2012)
+vom 31.01.1991 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -195,7 +195,7 @@ beschliesst:
 
 <sup>3</sup> Die neuen Mehrfamilienhäuser und die neuen Gebäude mit Arbeitsplätzen sind so zu erstellen, dass den Bedürfnissen der behinderten Menschen Rechnung getragen wird, sofern dadurch nicht offensichtlich unverhältnismässige Kosten entstehen.
 
-<sup>4</sup> Die Erteilung der Baubewilligung oder der Betriebsbewilligung ist von der Einhaltung der vorliegenden Bestimmungen abhängig. Zu diesem Zweck erlässt das Departement genaue Richtlinien zuhanden der zuständigen Gemeinde- und Kantonsbehörden. Es legt fest, welche durch das behindertengerechte Bauen bedingten Mehrflächen bei der Berechnung der Bruttogeschossfläche in Abzug gebracht werden können.
+<sup>4</sup> Die Erteilung der Baubewilligung oder der Betriebsbewilligung ist von der Einhaltung der vorliegenden Bestimmungen abhängig. Zu diesem Zweck erlässt das Departement genaue Richtlinien zuhanden der zuständigen Gemeinde- und Kantonsbehörden. \*
 
 <sup>5</sup> Für die Anpassung der bestehenden Gebäude und Anlagen an die Bedürfnisse der behinderten Menschen kann eine finanzielle Hilfe gewährt werden.
 
@@ -355,6 +355,7 @@ CSW RO/AGS 1992 f 7 | d 9
 | 15.09.2011 | 01.01.2012 | Art. 28 Abs. 3 | eingefügt | BO/Abl. 38/2011 |
 | 15.09.2011 | 01.01.2012 | Art. 35 Abs. 1 | geändert | BO/Abl. 38/2011 |
 | 15.09.2011 | 01.01.2012 | Art. 35 Abs. 2 | aufgehoben | BO/Abl. 38/2011 |
+| 15.12.2016 | 01.01.2018 | Art. 22 Abs. 4 | geändert | BO/Abl. 1/2017, 31/2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -363,6 +364,7 @@ CSW RO/AGS 1992 f 7 | d 9
 | Erlass | 31.01.1991 | 01.03.1993 | Erstfassung | RO/AGS 1992 f 7 \| d 9 |
 | Art. 3a | 13.11.1995 | 01.05.1996 | eingefügt | RO/AGS 1996 f 54 \| d 55 |
 | Art. 4a | 12.05.2011 | 01.01.2012 | eingefügt | BO/Abl. 25/2011, 45/2011 |
+| Art. 22 Abs. 4 | 15.12.2016 | 01.01.2018 | geändert | BO/Abl. 1/2017, 31/2017 |
 | Art. 25 Abs. 1, e) | 16.06.2010 | 01.01.2011 | aufgehoben | BO/Abl. 28/2010, 51/2010 |
 | Art. 26 Abs. 1, c) | 16.06.2010 | 01.01.2011 | aufgehoben | BO/Abl. 28/2010, 51/2010 |
 | Art. 26 Abs. 2 | 16.06.2010 | 01.01.2011 | aufgehoben | BO/Abl. 28/2010, 51/2010 |
