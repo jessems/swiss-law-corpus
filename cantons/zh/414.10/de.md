@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.10"
 title: "Fachhochschulgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/131834/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/131843/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23460"
 format: "pdf"
 ---
@@ -21,13 +21,13 @@ nach Einsichtnahme in die Anträge des Regierungsrates vom 22. März
 beschliesst:
 
 1. Teil: Grundlagen
-§ 1.10 Dieses Gesetz gilt für die staatlichen und, soweit es dies aus- Geltungsbereich
+§ 1.11 Dieses Gesetz gilt für die staatlichen und, soweit es dies aus- Geltungsbereich
 drücklich vorsieht, für die nichtstaatlichen Fachhochschulen im Kanton Zürich.
-§ 2.10 1 Der Kanton fördert die schweizerische und regionale Zu- Zusammenarbeit im Hochsammenarbeit im Hochschulbereich.
+§ 2.11 1 Der Kanton fördert die schweizerische und regionale Zu- Zusammenarbeit im Hochsammenarbeit im Hochschulbereich.
 schulbereich
 2 Er kann mit dem Bund, anderen Kantonen und anderen Schulträgern des öffentlichen und privaten Rechts Vereinbarungen über die
 Zusammenarbeit und Koordination abschliessen.
-§ 3.10 1 Der Kanton führt unter der Bezeichnung Zürcher Fach- Hochschulen
+§ 3.11 1 Der Kanton führt unter der Bezeichnung Zürcher Fach- Hochschulen
 hochschule (ZFH) folgende staatlichen Hochschulen:
 a. Zürcher Hochschule für Angewandte Wissenschaften (ZHAW),
 b. Zürcher Hochschule der Künste (ZHdK),
@@ -38,14 +38,14 @@ des Kantons mit eigener Rechtspersönlichkeit.
 Hochschulen zusammenlegen oder schliessen und Fachbereiche oder
 Studiengänge anderer staatlicher oder nichtstaatlicher Hochschulen in
 die ZFH integrieren.
-§ 4.10 1 Die Freiheit von Lehre und Forschung ist gewährleistet. Freiheit und
+§ 4.11 1 Die Freiheit von Lehre und Forschung ist gewährleistet. Freiheit und
 2 Wer lehrt oder forscht, beurteilt die eingesetzten Mittel und die Verantwortung
 der Wissenmöglichen Folgen der wissenschaftlichen Arbeit unter ethischen Ge- schaft
 sichtspunkten und im Hinblick auf ihre möglichen Auswirkungen auf
 Mensch und Umwelt.
 3 Die Hochschulen treffen entsprechende Vorkehrungen.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 1
 
@@ -56,12 +56,12 @@ Fachhochschulgesetz (FaHG)
 Ergänzende
 Leistungen
 
-§ 5.10 Die Hochschulen können für ihre Angehörigen soziale, kulturelle und gesundheitsfördernde Einrichtungen sowie Einrichtungen
+§ 5.11 Die Hochschulen können für ihre Angehörigen soziale, kulturelle und gesundheitsfördernde Einrichtungen sowie Einrichtungen
 des Hochschulsports führen oder unterstützen.
 
 Beteiligungen
 
-§ 6.10 1 Die Hochschulen können sich an juristischen Personen des
+§ 6.11 1 Die Hochschulen können sich an juristischen Personen des
 öffentlichen und des privaten Rechts und an Gesellschaften beteiligen.
 2 Sie dürfen in den verantwortlichen Organen dieser juristischen
 Personen und Gesellschaften keine Mehrheitsposition einnehmen, ausgenommen bei der Zusammenarbeit mit anderen Hochschulen.
@@ -75,7 +75,7 @@ Wettbewerbsverzerrungen führen.
 Bearbeitung
 von Personendaten
 
-§ 6 a.13 1 Die Hochschulen bearbeiten für die Erfüllung ihrer Aufgaben nach diesem Gesetz Daten, einschliesslich Personendaten und
+§ 6 a.14 1 Die Hochschulen bearbeiten für die Erfüllung ihrer Aufgaben nach diesem Gesetz Daten, einschliesslich Personendaten und
 besonderer Personendaten von
 a. Studierenden,
 b. Teilnehmenden an Weiterbildungsstudiengängen und -programmen,
@@ -90,7 +90,7 @@ c. Verhalten.
 
 Aufbewahrungsfristen
 
-§ 6 b.13 Der Fachhochschulrat kann von § 5 Abs. 2 des Gesetzes
+§ 6 b.14 Der Fachhochschulrat kann von § 5 Abs. 2 des Gesetzes
 über die Information und den Datenschutz vom 12. Februar 20074 abweichende Aufbewahrungsfristen festlegen für Personendaten und besondere Personendaten in
 a. Aus- und Weiterbildungsausweisen,
 b. Abschlussarbeiten.
@@ -103,7 +103,7 @@ Fachhochschulgesetz (FaHG)
 
 2. Teil: Kantonale Behörden
 1. Abschnitt: Kantonsrat und Regierungsrat
-§ 7.10 1 Der Kantonsrat übt die Oberaufsicht über die Hochschu- Kantonsrat
+§ 7.11 1 Der Kantonsrat übt die Oberaufsicht über die Hochschu- Kantonsrat
 len aus.
 2 Der Kantonsrat
 a. beschliesst die Errichtung, Zusammenlegung oder Schliessung staatlicher Hochschulen,
@@ -112,7 +112,7 @@ c. beschliesst die Globalbudgets der Hochschulen und die weiteren
 Staatsleistungen,
 d. genehmigt die Geschäftsberichte,
 e. genehmigt die Wahl des Fachhochschulrates.
-§ 8.10 1 Der Regierungsrat übt die allgemeine Aufsicht über die Regierungsrat
+§ 8.11 1 Der Regierungsrat übt die allgemeine Aufsicht über die Regierungsrat
 Hochschulen aus.
 2 Der Regierungsrat
 a. stellt dem Kantonsrat Antrag für Beschlüsse gemäss § 7 Abs. 2,
@@ -121,13 +121,13 @@ c. ordnet Zulassungsbeschränkungen und Höchststudiendauern an,
 d. trifft im Bereich der nichtstaatlichen Hochschulen die Entscheidungen gemäss §§ 34 f.
 
 2. Abschnitt: Fachhochschulrat
-§ 9.11 1 Der Fachhochschulrat setzt sich aus dem für das Bildungs- Zusammenwesen zuständigen Mitglied des Regierungsrates und sechs bis acht setzung und
+§ 9.12 1 Der Fachhochschulrat setzt sich aus dem für das Bildungs- Zusammenwesen zuständigen Mitglied des Regierungsrates und sechs bis acht setzung und
 vom Regierungsrat gewählten Persönlichkeiten aus Wissenschaft, Kul- Wahl
 tur, Wirtschaft, Sozialwesen und Politik zusammen.
 2 Die Amtsdauer der gewählten Mitglieder beträgt vier Jahre. Die
 Wiederwahl ist zweimal möglich.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 3
 
@@ -146,7 +146,7 @@ Vertretungen.
 Funktion und
 Aufgaben
 
-§ 10.10 1 Der Fachhochschulrat ist oberstes Organ der ZFH. Ihm
+§ 10.11 1 Der Fachhochschulrat ist oberstes Organ der ZFH. Ihm
 obliegt die strategische Führung der Hochschulen.
 2 Er stellt dem Regierungsrat Antrag für die Beschlüsse gemäss § 7
 Abs. 2 lit. b und c sowie § 8 Abs. 2 lit. c und d. Für die Antragsstellung
@@ -177,7 +177,7 @@ Fachhochschulgesetz (FaHG)
 414.10
 
 3. Abschnitt: Rektorenkonferenz
-§ 11.10 Die Rektorinnen und Rektoren der Hochschulen bilden Rektorendie Rektorenkonferenz. Diese koordiniert die hochschulübergreifen- konferenz
+§ 11.11 Die Rektorinnen und Rektoren der Hochschulen bilden Rektorendie Rektorenkonferenz. Diese koordiniert die hochschulübergreifen- konferenz
 den Angelegenheiten. Eine Vertreterin oder ein Vertreter des für den
 Fachhochschulbereich zuständigen Amtes nimmt an den Sitzungen mit
 beratender Stimme teil.
@@ -185,7 +185,7 @@ beratender Stimme teil.
 3. Teil: Staatliche Hochschulen
 1. Abschnitt: Angehörige der Hochschulen
 A. Hochschulpersonal
-§ 12.11 1 Angehörige des Hochschulpersonals sind:
+§ 12.12 1 Angehörige des Hochschulpersonals sind:
 Zusammensetzung
 a. die Dozierenden,
 b. die Lehrbeauftragten mit befristeter Anstellung,
@@ -194,18 +194,18 @@ d. das administrative und technische Personal.
 2 Der Regierungsrat kann weitere Personalkategorien bilden.
 3 Zum Hochschulpersonal gehören auch die mit entsprechenden
 Aufgaben betrauten Mitarbeitenden, die privatrechtlich angestellt sind.
-§ 13.11 1 Die Dozierenden sowie die Lehrbeauftragten bilden den Aufgaben
+§ 13.12 1 Die Dozierenden sowie die Lehrbeauftragten bilden den Aufgaben
 Lehrkörper und sind verantwortlich für Lehre, Weiterbildung, Forschung und Entwicklung sowie Dienstleistungen. Sie wirken bei administrativen Aufgaben mit.
 2 Die Assistierenden und die wissenschaftlichen Mitarbeitenden bilden den Mittelbau und unterstützen den Lehrkörper in seinen Aufgaben.
 3 Das administrative und technische Personal stellt den Betrieb
 sicher.
-§ 14.11 1 Das Hochschulpersonal untersteht dem Personalrecht der Rechtsstellung
+§ 14.12 1 Das Hochschulpersonal untersteht dem Personalrecht der Rechtsstellung
 Staatsangestellten. Die Verordnung kann abweichende Bestimmungen
 vorsehen, soweit es die Verhältnisse an den Hochschulen erfordern.
 2 Das Hochschulpersonal hat ein Recht auf Mitwirkung.
 3 Die Verordnung kann privatrechtliche Anstellungen vorsehen.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 5
 
@@ -215,14 +215,14 @@ Fachhochschulgesetz (FaHG)
 
 Nebentätigkeiten
 
-§ 15.11 Die Verordnung regelt:
+§ 15.12 Die Verordnung regelt:
 a. die Bewilligungspflicht für Nebentätigkeiten und öffentliche Ämter,
 b. die Abgaben für die Beanspruchung von Einrichtungen oder Personal der Hochschule bei Nebentätigkeiten.
 
 Rechte an
 Immaterialgütern
 
-§ 16.11 1 Bei Erfindungen, Designs und urheberrechtlich geschützten Werken, die das Hochschulpersonal in Ausübung seiner dienstlichen Tätigkeit geschaffen hat, gelten folgende Regelungen:
+§ 16.12 1 Bei Erfindungen, Designs und urheberrechtlich geschützten Werken, die das Hochschulpersonal in Ausübung seiner dienstlichen Tätigkeit geschaffen hat, gelten folgende Regelungen:
 a. Erfindungen und Designs stehen im Eigentum der Hochschule.
 Die Erfinderin oder der Erfinder ist angemessen am Gewinn zu
 beteiligen.
@@ -233,7 +233,7 @@ bei der Hochschule. Die Urheberin oder der Urheber ist angemessen am Gewinn zu b
 B. Studierende
 Zulassung
 
-§ 17.10 1 Studienanwärterinnen und -anwärter werden zum Studium
+§ 17.11 1 Studienanwärterinnen und -anwärter werden zum Studium
 zugelassen, wenn sie die Zulassungsvoraussetzungen des Bundesrechts
 und des kantonalen Rechts erfüllen.
 2 Eignungsabklärungen können als Zulassungsvoraussetzung für das
@@ -243,7 +243,7 @@ ausserschulischen oder ausserkantonalen Stellen übertragen werden.
 
 Zulassungsbeschränkungen
 
-§ 18.10 1 Der Regierungsrat kann auf Antrag des Fachhochschulrates für einzelne Hochschulen oder einzelne Studiengänge Zulassungsbeschränkungen anordnen, soweit dies zur Gewährleistung eines ordnungsgemässen Studienbetriebs erforderlich ist.
+§ 18.11 1 Der Regierungsrat kann auf Antrag des Fachhochschulrates für einzelne Hochschulen oder einzelne Studiengänge Zulassungsbeschränkungen anordnen, soweit dies zur Gewährleistung eines ordnungsgemässen Studienbetriebs erforderlich ist.
 2 Bei Zulassungsbeschränkungen entscheidet grundsätzlich die Eignung der Studienanwärterinnen und Studienanwärter. Die Eignungsabklärungen können ausserschulischen oder ausserkantonalen Stellen
 übertragen werden.
 3 Studienanwärterinnen und -anwärter können im Rahmen von
@@ -256,7 +256,7 @@ Fachhochschulgesetz (FaHG)
 
 414.10
 
-§ 19.10 1 Auf der Bachelorstufe entspricht der Umfang der zu er- Studiendauer
+§ 19.11 1 Auf der Bachelorstufe entspricht der Umfang der zu er- Studiendauer
 bringenden Studienleistung einem Vollzeitstudium von drei Jahren, und Studienform
 auf der Masterstufe einem solchen von eineinhalb bis zwei Jahren.
 2 Die Verordnung regelt die Höchststudiendauern. Studierende,
@@ -264,31 +264,31 @@ welche die Höchststudiendauer überschreiten, können ausgeschlossen
 werden.
 3 Das Diplomstudium und das Nachdiplomstudium können als Vollzeit- oder Teilzeitstudium, als berufsbegleitendes Studium oder in anderer Form angeboten werden. Sie können in Ausbildungsblöcke mit
 Zwischenabschlüssen gegliedert werden.
-§ 20.10 1 Die Verordnung regelt das Disziplinarrecht.
+§ 20.11 1 Die Verordnung regelt das Disziplinarrecht.
 Disziplinar2 Wer schwer oder wiederholt gegen die Disziplinarordnung ver- ordnung
 stösst, kann von der Hochschule ausgeschlossen werden.
-§ 21.10 1 Die Studierenden wählen den Studierendenrat ihrer Hoch- Organisation
+§ 21.11 1 Die Studierenden wählen den Studierendenrat ihrer Hoch- Organisation
 der Studierenschule.
 den
 2 Die Studierendenräte wählen die Vertretung der Studierenden in
 die Hochschulorgane, soweit Gesetz und Verordnung eine Vertretung
 vorsehen.
 3 Jeder Studierendenrat erlässt eine Geschäftsordnung. Diese unterliegt der Genehmigung durch die Hochschulleitung.
-§ 22.10 1 Die Verordnung regelt die Rechte und Pflichten der Stu- Rechtsstellung
+§ 22.11 1 Die Verordnung regelt die Rechte und Pflichten der Stu- Rechtsstellung
 dierenden sowie der Auditorinnen und Auditoren.
 2 § 16 gilt auch für die Studierenden, falls die Erfindung, das
 Design, das Computerprogramm oder ein anderes urheberrechtlich
 geschütztes Werk im Rahmen des Studiums an einer Hochschule entstanden ist.
 
 2. Abschnitt: Organe der Hochschulen
-§ 23.11 1 Die Rektorin oder der Rektor leitet die Hochschule. Sie Rektorin oder
+§ 23.12 1 Die Rektorin oder der Rektor leitet die Hochschule. Sie Rektorin oder
 oder er führt den Vorsitz in der Hochschulleitung und vertritt die Rektor
 Hochschule gegen aussen.
 2 Die Rektorin oder der Rektor
 a. beantragt dem Fachhochschulrat die Ernennung einer Stellvertreterin oder eines Stellvertreters aus dem Kreis der Departementsleiterinnen oder Departementsleiter,
 b. entscheidet endgültig, wenn sich die Mitglieder der Hochschulleitung über Anträge an übergeordnete Instanzen nicht einig sind,
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 7
 
@@ -312,7 +312,7 @@ e.
 f.
 g.
 
-§ 24.11 1 Die Hochschulleitung setzt sich zusammen aus
+§ 24.12 1 Die Hochschulleitung setzt sich zusammen aus
 der Rektorin oder dem Rektor,
 den Departementsleiterinnen und Departementsleitern,
 der Verwaltungsdirektorin oder dem Verwaltungsdirektor.
@@ -331,7 +331,7 @@ delegieren.
 
 Departementsleitung
 
-§ 25.11 1 Die Departementsleiterinnen und Departementsleiter
+§ 25.12 1 Die Departementsleiterinnen und Departementsleiter
 führen ihr Departement und vertreten es gegen aussen.
 2 Sie bereiten die ihr Departement betreffenden Geschäfte zuhanden der Hochschulleitung vor und nehmen zu Fragen Stellung, die für
 das Departement oder die Hochschule von grundlegender Bedeutung
@@ -341,7 +341,7 @@ Direktors.
 
 Hochschulversammlung
 
-§ 26.11 1 Die Hochschulversammlung setzt sich zusammen aus
+§ 26.12 1 Die Hochschulversammlung setzt sich zusammen aus
 Delegierten
 a. der Dozierenden und Lehrbeauftragten,
 b. der Assistierenden und wissenschaftlichen Mitarbeitenden sowie
@@ -360,39 +360,34 @@ Besetzung der Hochschulleitung.
 3 Der Fachhochschulrat regelt die Einzelheiten.
 
 3. Abschnitt: Finanzen
-§ 27.10 Jede Hochschule erstellt einen Entwicklungs- und Finanz- Entwicklungsplan mit den Zielen und Schwerpunkten von Lehre, Forschung und und Finanzplan
+§ 27.11 Jede Hochschule erstellt einen Entwicklungs- und Finanz- Entwicklungsplan mit den Zielen und Schwerpunkten von Lehre, Forschung und und Finanzplan
 Entwicklung sowie Weiterbildung und Dienstleistungen. Sie ist dabei
 an die Vorgaben des Konsolidierten Entwicklungs- und Finanzplans
 (KEF) des Regierungsrates gebunden.
-§ 28.10 1 Der Kantonsrat bewilligt für jede Hochschule mit einem Staatsmittel
+§ 28.11 1 Der Kantonsrat bewilligt für jede Hochschule mit einem Staatsmittel
 Globalbudget die Kostenbeiträge für den Betrieb der Hochschule.
-2 Der Kanton stellt den Hochschulen die Bauten gegen Verrechnung der Kapitalkosten zur Verfügung. Er erstellt die Neu-, Um- und
-Erweiterungsbauten. Die Verordnung regelt die Zuständigkeit der
-Baufachorgane.
+2 Der Kanton stellt den Hochschulen die Bauten gemäss § 40 a des
+Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 20055 zur Verfügung.15
 3 Der Kanton haftet subsidiär für die Verbindlichkeiten der Hochschulen.
-§ 29.10 1 Die finanzielle Unterstützung der Hochschulen durch Drittmittel
+§ 29.11 1 Die finanzielle Unterstützung der Hochschulen durch Drittmittel
 Dritte und die Erbringung von Dienstleistungen zugunsten Dritter und Dienstdürfen die Freiheit und Verantwortung von Lehre und Forschung nicht leistungen
 gefährden.
 2 Die Verordnung regelt die Grundsätze für den Einsatz von Drittmitteln und für die Erbringung von Dienstleistungen zugunsten Dritter.
-§ 30.11 1 Der Regierungsrat legt folgende Gebühren fest:
+§ 30.12 1 Der Regierungsrat legt folgende Gebühren fest:
 Gebühren
 a. Ordentliche
-Einschreibgebühren von Fr. 100 bis Fr. 200,
+a. Einschreibgebühren von Fr. 100 bis Fr. 200,
 Gebühren
-Studiensemestergebühren von Fr. 600 bis Fr. 1200,
-Prüfungsgebühren von Fr. 150 bis Fr. 500,
-Gebühren für Eignungsabklärungen von Fr. 600 bis Fr. 1200.
+b. Studiensemestergebühren von Fr. 600 bis Fr. 1200,
+c. Prüfungsgebühren von Fr. 150 bis Fr. 500,
+d. Gebühren für Eignungsabklärungen von Fr. 600 bis Fr. 1200.
 2 Der Regierungsrat kann den Gebührenrahmen der Teuerung
 anpassen.
 3 Für Studierende, welche die Normstudiendauer überschreiten,
 kann der Regierungsrat die Studien- und Prüfungsgebühren bis zu den
 interkantonal festgelegten Standardkostensätzen erhöhen.
-a.
-b.
-c.
-d.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 9
 
@@ -406,7 +401,7 @@ ganz oder teilweise erlassen.
 b. Zusätzliche
 Gebühr
 
-§ 31.11 1 Der Regierungsrat kann von Studierenden mit stipendienrechtlichem Wohnsitz ausserhalb des Kantons eine zusätzliche Gebühr
+§ 31.12 1 Der Regierungsrat kann von Studierenden mit stipendienrechtlichem Wohnsitz ausserhalb des Kantons eine zusätzliche Gebühr
 verlangen, sofern sich der entsprechende Wohnsitzkanton nicht im
 Rahmen einer Vereinbarung an den Kosten der Hochschulen beteiligt.
 Die Höhe der Gebühr darf die Beitragssätze der Vereinbarung nicht
@@ -419,7 +414,7 @@ Hochschulleitung
 festgesetzte
 Gebühren
 
-§ 32.11 1 Die Hochschulleitung regelt in einer Gebührenordnung:
+§ 32.12 1 Die Hochschulleitung regelt in einer Gebührenordnung:
 a. Gebühren für Weiterbildungsveranstaltungen,
 b. Gebühren für freiwillige Angebote,
 c. Gebühren für Dienstleistungen,
@@ -436,7 +431,7 @@ ganz oder teilweise erlassen.
 Finanzhaushalt
 und Rechnungsführung
 
-§ 33.10 1 Die Hochschulen sind dem Gesetz über Controlling und
+§ 33.11 1 Die Hochschulen sind dem Gesetz über Controlling und
 Rechnungslegung vom 9. Januar 2006 und den Ausführungserlassen
 des Regierungsrates zu diesem Gesetz unterstellt.
 2 Die Verordnung kann Abweichungen davon vorsehen, soweit es
@@ -445,7 +440,7 @@ die Verhältnisse an den Hochschulen erfordern.
 4. Teil: Nichtstaatliche Hochschulen
 Anerkennung
 
-§ 34.10 1 Der Regierungsrat kann Hochschulen, Fachbereiche oder
+§ 34.11 1 Der Regierungsrat kann Hochschulen, Fachbereiche oder
 Studiengänge nichtstaatlicher Trägerschaften anerkennen, wenn sie
 einem öffentlichen Bedürfnis entsprechen und die qualitativen Anforderungen für eine Akkreditierung nach Bundesrecht erfüllen.
 2 Er kann mit nichtstaatlichen Trägerschaften vereinbaren, dass sie
@@ -456,7 +451,7 @@ Fachhochschulgesetz (FaHG)
 
 414.10
 
-§ 35.10 1 Der Regierungsrat kann an die Kosten der gemäss § 34 Subventionen
+§ 35.11 1 Der Regierungsrat kann an die Kosten der gemäss § 34 Subventionen
 anerkannten Hochschulen, Fachbereiche oder Studiengänge und anderen vom Bund genehmigten Hochschulen nichtstaatlicher Trägerschaften Subventionen bis zu 80% der anrechenbaren Kosten leisten,
 wenn die Ausbildungsmöglichkeiten vom Kanton nicht oder nicht in
 einem ausreichenden Mass angeboten oder unterstützt werden.
@@ -464,16 +459,16 @@ einem ausreichenden Mass angeboten oder unterstützt werden.
 anwendbar erklärt werden.
 
 5. Teil: Rechtsschutz und Titelschutz
-§ 36.10 1 Anordnungen des Fachhochschulrates können gemäss Ver- Rechtsmittel
-waltungsrechtspflegegesetz vom 24. Mai 19595 mit Beschwerde beim
-Verwaltungsgericht angefochten werden.12
+§ 36.11 1 Anordnungen des Fachhochschulrates können gemäss Ver- Rechtsmittel
+waltungsrechtspflegegesetz vom 24. Mai 19596 mit Beschwerde beim
+Verwaltungsgericht angefochten werden.13
 2 Anordnungen staatlicher Hochschulen können mit Rekurs bei
 der Rekurskommission der Zürcher Hochschulen angefochten werden. Die Verordnung bezeichnet die Entscheide nichtstaatlicher Schulen, die dem Rekurs an die Rekurskommission unterliegen.
 3 Verfügungen über das Ergebnis von Prüfungen und Promotionen
 werden auf Rechtsverletzungen einschliesslich Verletzung von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
 4 Entscheide der Rekurskommission unterliegen nach Massgabe
-des Verwaltungsrechtspflegegesetzes5 der Beschwerde an das Verwaltungsgericht.
-§ 37.10 1 Ein zu Unrecht verliehener Titel wird durch die Instanz Titelentzug
+des Verwaltungsrechtspflegegesetzes6 der Beschwerde an das Verwaltungsgericht.
+§ 37.11 1 Ein zu Unrecht verliehener Titel wird durch die Instanz Titelentzug
 entzogen, die ihn verliehen hat.
 2 Vorbehalten bleiben die strafrechtlichen Bestimmungen über die
 unbefugte Führung akademischer Titel.
@@ -482,7 +477,7 @@ unbefugte Führung akademischer Titel.
 § 38.3 1 Der Regierungsrat erlässt für die Einführung des Geset- Übergangsregelung
 zes eine Übergangsordnung.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 11
 
@@ -490,7 +485,7 @@ zes eine Übergangsordnung.
 
 Fachhochschulgesetz (FaHG)
 
-2 Bis zum Inkrafttreten des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006 gelten die Vorschriften des Finanzhaushaltsgesetzes vom 2. September 19798 und die Ausführungserlasse
+2 Bis zum Inkrafttreten des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006 gelten die Vorschriften des Finanzhaushaltsgesetzes vom 2. September 19799 und die Ausführungserlasse
 des Regierungsrates zu diesem Gesetz.
 
 Übernahme von
@@ -516,16 +511,16 @@ dem Namen Zürcher Hochschule der Künste zusammenzuführen.
 
 Aufhebung bisherigen Rechts
 
-§ 40.11 Das Fachhochschulgesetz vom 27. September 1998 wird
+§ 40.12 Das Fachhochschulgesetz vom 27. September 1998 wird
 aufgehoben.
 
 Änderung bisherigen Rechts
 
-§ 41.10 Die nachfolgenden Gesetze werden wie folgt geändert:
+§ 41.11 Die nachfolgenden Gesetze werden wie folgt geändert:
 a. Das Gesetz über die Pädagogische Hochschule (PHG) vom
-25. Oktober 19996: . . .9
-b. Das Universitätsgesetz (UniG) vom 15. März 19987: . . .9
-c. Das Verwaltungsrechtspflegegesetz vom 24. Mai 19595: . . .9
+25. Oktober 19997: . . .10
+b. Das Universitätsgesetz (UniG) vom 15. März 19988: . . .10
+c. Das Verwaltungsrechtspflegegesetz vom 24. Mai 19596: . . .10
 
 1
 
@@ -533,11 +528,12 @@ OS 62, 189.
 ABl 2006, 268.
 3 §§ 38 und 39 in Kraft seit 1. Juni 2007 (OS 62, 203).
 4 LS 170.4.
-5 LS 175.2.
-6 LS 414.41.
-7 LS 415.11.
-8 LS 611.
-9 Text siehe OS 62, 189.
+5 LS 172.1.
+6 LS 175.2.
+7 LS 414.41.
+8 LS 415.11.
+9 LS 611.
+10 Text siehe OS 62, 189.
 2
 
 12
@@ -546,17 +542,19 @@ Fachhochschulgesetz (FaHG)
 
 414.10
 
-10
+11
 
 In Kraft seit 1. August 2007 (OS 62, 271).
 In Kraft seit 1. Januar 2008 (OS 62, 271).
-12 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+13 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
-13 Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom
+14 Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom
 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS
 71, 463; ABl 2016-10-14).
-11
+15 Fassung gemäss G über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 2. November 2015 (OS 71, 153; ABl 2015-03-27). In
+Kraft seit 1. Januar 2018.
+12
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 13
