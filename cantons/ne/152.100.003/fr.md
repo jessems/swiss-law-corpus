@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.003"
 title: "Règlement de gestion opérationnelle des services de l'administration cantonale neuchâteloise"
 lang: "fr"
-version: "2016-12-01"
-source: "https://www.lexfind.ch/tolv/64421/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/226005/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12345"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ de gestion opérationnelle des services de l'administration
 cantonale neuchâteloise (Règlement GestionNE)
 
 État au
-er
-1 décembre 2016
+1er janvier 2018
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'État et de l'administration cantonale
@@ -51,7 +50,7 @@ conduite de l'État et la délivrance des prestations des services.
 
 Principes
 
-Art. 2 1Le-la chef-fe de département signe avec ses chef-fe-s de service un
+Art. 27) 1Le-la chef-fe de département signe avec ses chef-fe-s de service un
 accord annuel (ci-après : accord GestionNE) sur les prestations, les objectifs et
 les ressources mises à sa disposition.
 2
@@ -59,32 +58,23 @@ les ressources mises à sa disposition.
 Le service entre dans le système GestionNE à la signature du premier accord.
 Dès ce moment, en respectant les règles et les limites décrites ci-après, le
 service peut bénéficier d'allégements dans les dérogations en matière de
-remplacement de personnel et de dépassement de crédit.
-
-o
-
-FO 2016 N 47
-1)
-RSN 152.100
-2)
-RSN 601
-3)
-RSN 152.510
-4)
-RSN 601.21
-5)
-RSN 601.0
-6)
-RSN 601.51
+remplacement de personnel.
+FO 2016 No 47
+1) RSN 152.100
+2) RSN 601
+3) RSN 152.510
+4) RSN 601.21
+5) RSN 601.0
+6) RSN 601.51
+7) Teneur selon A du 21 janvier 2019 (FO 2019 N° 4) avec effet rétroactif au 1 er janvier 2018
 
 1
 
 152.100.003
 3
 
-Le service financier (SFIN) et le service des ressources humaines (SRHE)
-assurent le respect des règles de gestion relatives au dépassement de crédit
-et au remplacement de personnel et informent le secrétariat général du
+Le service des ressources humaines (SRHE) assure le respect des règles de
+gestion au remplacement de personnel et informe le secrétariat général du
 département concerné en cas de non-respect.
 4
 
@@ -93,14 +83,13 @@ considérées comme des exceptions et traitées comme telles.
 Contrôle cantonal
 des finances
 
-Art. 3 1Le Contrôle cantonal des finances (CCFI), par analogie aux services
+Art. 38) 1Le Contrôle cantonal des finances (CCFI), par analogie aux services
 GestionNE, participe à la démarche GestionNE.
 2
 
 Il bénéficie des mêmes allégements en matière de remplacement de
-personnel et de dépassement de crédit que ceux accordés aux services
-répondant aux critères GestionNE sous condition que les critères suivants soit
-remplis :
+personnel que ceux accordés aux services répondant aux critères GestionNE
+sous condition que les critères suivants soient remplis:
 a) la conformité du système de gestion est attestée par l’office d’organisation
 (l'OORG) ;
 b) une description de sa mission, de son organisation et de ses prestations
@@ -120,7 +109,7 @@ b) la description tenue à jour des processus essentiels, y compris
 l'identification des risques et des contrôles, en lien avec les exigences
 fixées par le CCFI en matière de système de contrôle interne (SCI), tel que
 décrit dans l'arrêté sur la gestion des risques et le contrôle interne au sens
-de l'article 6 du règlement sur le contrôle des finances7) ;
+de l'article 6 du règlement sur le contrôle des finances9) ;
 c) des enquêtes de satisfaction auprès de ses usagers-ères (enquête externe)
 et auprès de ses collaborateurs-trices (enquête interne) ;
 d) la saisie des heures sur les prestations ;
@@ -138,21 +127,31 @@ le service établit le MOP et débute la description des processus. L'outil de
 saisie des heures est configuré sur la base du catalogue des prestations et
 paramétré en fonction des spécificités du service.
 
-7)
+8)
+9)
 
 2
 
+Teneur selon A du 21 janvier 2019 (FO 2019 N° 4) avec effet rétroactif au 1er janvier 2018
 Arrêté sur la gestion des risques et le contrôle interne – RSN 601.51
 
 152.100.003
-Art. 6 1Dans une optique d'amélioration continue, les étapes de QualitéNE
+Amélioration
+continue
+
+Art. 610) 1Dans une optique d'amélioration continue, les étapes de QualitéNE
 sont reconduites annuellement par le service.
 2
 
-En début de chaque année, le service détermine si une enquête de
-satisfaction interne doit être menée, et en informe l'OORG. Cette enquête est
-effectuée au minimum une fois tous les 4 ans.
+Des enquêtes de satisfaction internes et externes sont menées en principe au
+minimum une fois tous les quatre ans. Après discussion entre le-la chef-fe de
+département et le-la chef-fe de service, elles sont intégrées comme objectifs
+dans les accords GestionNE des exercices concernés.
+L’OORG assure la coordination des enquêtes de satisfaction externes. Il en
+informe la Conférence des secrétaires généraux.
 3
+
+4
 
 Le service organise une revue annuelle durant laquelle les résultats des
 enquêtes de satisfaction, l'atteinte des objectifs et l'utilisation des ressources
@@ -189,17 +188,28 @@ Accord GestionNE
 Éléments
 constitutifs
 
-Art. 10 L'accord GestionNE comprend :
-a) l'évolution de l'environnement du service et des impacts sur ses
-prestations ;
-b) les objectifs stratégiques et liens notamment avec le programme de
-législature et le plan financier et des tâches (PFT) ;
-c) les mesures d'économie ;
-d) les objectifs opérationnels du service et les mesures d'amélioration
-continue ;
-e) les ressources (financières et humaines) à disposition ;
+Art. 1011) L'accord GestionNE est établi sur la base du catalogue de
+prestations provenant du MOP validé et des ressources (financières et
+humaines) telles que mentionnées dans la version validée la plus récente du
+budget. Il comprend:
+a) l'évolution de l'environnement du service et des impacts sur ses prestations;
+b) les objectifs du service liés au programme de législature, à sa feuille de
+route et à son plan financier;
+c) les objectifs stratégiques du service, hors feuille de route du programme de
+législature;
+d) les mesures d’économie, hors plan financier du programme de législature;
+e) les objectifs GestionNE sur les prestations et mesures d’amélioration;
 f) le catalogue de prestations provenant du MOP validé.
 
+10)
+11)
+
+Teneur selon A du 21 janvier 2019 (FO 2019 N° 4) avec effet rétroactif au 1 er janvier 2018
+Teneur selon A du 21 janvier 2019 (FO 2019 N° 4) avec effet rétroactif au 1 er janvier 2018
+
+3
+
+152.100.003
 Conditions de
 base
 
@@ -209,10 +219,6 @@ le système de gestion QualitéNE.
 
 Pour la signature du premier accord, les conditions de base définies à l'article
 5 s'appliquent.
-
-3
-
-152.100.003
 Signatures
 
 Art. 12 1L'accord GestionNE est signé par le-la chef-fe de département et lela chef-fe de service, sauf exception, au plus tard à fin février de l'année
@@ -224,16 +230,16 @@ du SRHE.
 Rôles et
 responsabilités
 
-Art. 13 1Les secrétariats généraux coordonnent l'élaboration de l'accord
+Art. 1312) 1Les secrétariats généraux coordonnent l'élaboration de l'accord
 GestionNE.
 2
 
-Le respect de l'accord est assuré par les services qui établissent :
+Le respect de l'accord est assuré par les services qui établissent:
 
-a) un rapport de gestion annuel, conformément aux directives émises par la
-chancellerie d'État (CHAN) ;
-b) le suivi des objectifs (rapports GestionNE) aux dates des 30 avril, 31 août et
-31 décembre. Ce dernier rapport est plus complet et informe sur l'utilisation
+a) un rapport de gestion annuel, conformément aux directives émises par le
+service financier (SFIN);
+b) le suivi des objectifs (rapports GestionNE) aux dates des 30 juin et 31
+décembre. Ce dernier rapport est plus complet et informe sur l'utilisation
 réelle des ressources.
 3
 
@@ -244,26 +250,8 @@ Le service met ces rapports à la disposition de son secrétariat général.
 L'OORG met à disposition le modèle de l'accord, avant la fin du mois
 d'octobre de l'année qui précède la signature de l'accord.
 
-CHAPITRE 4
-Dérogations en matière de dépassement de crédit
-Principe
-
-Art. 14 1Le service répondant aux critères GestionNE est dispensé de
-requérir un dépassement de crédit pour le groupe de charges 31 « Biens,
-services et marchandises » lorsque le total des dépenses de ce groupe
-n'excède pas celui porté au budget comme indiqué dans l'accord de l'année en
-cours.
-2
-
-Le service informe le SFIN et le secrétariat général des modifications par
-rapport au budget initial au sein des rubriques.
-Dépassement du
-budget
-
-Art. 15 Lorsque le total des dépenses du groupe de charges 31 « Biens,
-services et marchandises » excède le budget, une demande de dépassement
-de crédit doit être présentée selon la procédure ordinaire et les règles relatives
-au dépassement de crédit s'appliquent en vertu de la législation financière.
+CHAPITRE 413)
+Art. 14 et 1514)
 
 CHAPITRE 5
 Dérogations en matière de remplacement de personnel
@@ -271,7 +259,7 @@ Principe
 
 Art. 16 En dérogation à l'arrêté fixant les conditions et les modalités de
 remplacement de personnel et de création de nouveaux postes au sein de
-l'État, du 8 mars 20068), le service GestionNE peut effectuer un engagement
+l'État, du 8 mars 200615), le service GestionNE peut effectuer un engagement
 pour un poste existant et vacant, un remplacement de personnel ou
 compenser la diminution de taux d'activité du personnel en le réaffectant dans
 la même fonction sans être soumis à l'autorisation du Conseil d'État.
@@ -280,17 +268,21 @@ Conditions
 
 Art. 17 Les conditions liées au principe d'engagement de personnel sont les
 suivantes :
-
-8)
-
-4
-
-RSN 152.511.101
-
-152.100.003
 a) le nombre de postes occupés ne dépasse pas le budget approuvé des
 effectifs du service ; un dépassement temporaire de l'effectif fait l'objet d'une
 demande de dérogation au Conseil d'État ;
+
+12)
+
+Teneur selon A du 21 janvier 2019 (FO 2019 N° 4) avec effet rétroactif au 1 er janvier 2018
+Abrogé par A du 21 janvier 2019 (FO 2019 N° 4) avec effet rétroactif au 1er janvier 2018
+14) Abrogés par A du 21 janvier 2019 (FO 2019 N° 4) avec effet rétroactif au 1 er janvier 2018
+15) RSN 152.511.101
+13)
+
+4
+
+152.100.003
 b) l'engagement, le remplacement ou la compensation du taux d'activité
 n'entraîne pas un dépassement des montants budgétaires inscrits dans le
 groupe de charges 30 « Charges du personnel » pour l'exercice budgétaire
@@ -311,9 +303,9 @@ la mobilité interne et les mesures d'insertion professionnelle puis la mise au
 concours ordinaire.
 Délai de carence
 
-Art. 18 Afin d'encourager la mobilité interne et les personnes inscrites aux
+Art. 1816) Afin d'encourager la mobilité interne et les personnes inscrites aux
 offices régionaux de placement (ORP) et à l'office de l'assurance-invalidité
-(OAI), un délai de carence de trois mois doit être respecté lorsque la mise au
+(OAI), un délai de carence de quatre mois doit être respecté lorsque la mise au
 concours ordinaire est appliquée.
 
 Recrutement à
@@ -343,13 +335,16 @@ d) départ d'un cadre supérieur (chef-fe-s de service/office ou assimilés) ;
 e) remplacement suite au départ d'un titulaire dans les 12 mois au maximum
 qui suivent son engagement, dans la mesure où le délai de carence a déjà
 été appliqué ;
+f) modification d'un taux d'activité en raison du principe « famille-égalité » pour
+autant qu'il s'agisse d'une compensation de taux et pas de la création d'un
+nouveau poste ;
+16)
+
+Teneur selon A du 21 janvier 2019 (FO 2019 N° 4) avec effet rétroactif au 1 er janvier 2018
 
 5
 
 152.100.003
-f) modification d'un taux d'activité en raison du principe « famille-égalité » pour
-autant qu'il s'agisse d'une compensation de taux et pas de la création d'un
-nouveau poste ;
 g) financement intégral assuré par des tiers.
 Compétences du
 SRHE
@@ -374,7 +369,7 @@ accord GestionNE en 2020.
 Abrogation
 
 Art. 23 L'arrêté concernant un projet pilote de gestion des services par
-enveloppe budgétaire et mandat de prestations, du 28 janvier 20139), est
+enveloppe budgétaire et mandat de prestations, du 28 janvier 201317), est
 abrogé.
 
 Notion
@@ -397,7 +392,7 @@ Le présent règlement entre en vigueur au 1er décembre 2016.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-9)
+17)
 
 6
 
