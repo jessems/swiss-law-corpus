@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "922.11"
 title: "Kantonale Jagdverordnung"
 lang: "de"
-version: "2016-08-01"
-source: "https://zh.odat.ch/cc/922.11-093.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/922.11-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22743"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -94,7 +94,7 @@ Beim Zusammenschluss mehrerer benachbarter Jagdreviere ergibt die Addition der m
 
 <sup>2</sup> Sie teilen ferner dem ALN[^8] und dem Statthalteramt die Bildung oder Aufhebung von Wildschonrevieren und Vogelschutzgehölzen unter Angabe der Grenzen mit.
 
-<sup>3</sup> Die Gemeinden geben dem ALN[^8] von den Gebietsabtretungen Kenntnis, welche die Jagdpächter mit Zustimmung des Gemeinderates vorgenommen haben.
+<sup>3</sup> Die Gemeinden geben dem ALN[^8] von den Gebietsabtretungen Kenntnis, welche die Jagdpächter mit Zustimmung des Gemeindevorstands[^10] vorgenommen haben.
 
 ###### § 18 f. Änderungen der Gesellschaft und der Bevollmächtigten
 
@@ -106,7 +106,7 @@ Beim Zusammenschluss mehrerer benachbarter Jagdreviere ergibt die Addition der m
 
 ###### § 19[^1] Jagdzeiten
 
-<sup>1</sup> Gemäss Art. 5 Abs. 4 des Bundesgesetzes vom 20. Juni 1986 über die Jagd und den Schutz wildlebender Säugetiere und Vögel[^10] gelten folgende eingeschränkte Jagdzeiten:
+<sup>1</sup> Gemäss Art. 5 Abs. 4 des Bundesgesetzes vom 20. Juni 1986 über die Jagd und den Schutz wildlebender Säugetiere und Vögel[^11] gelten folgende eingeschränkte Jagdzeiten:
 
 - a. für Rehböcke, Schmalrehe und Galtgeissen vom 2. Mai bis 31. Dezember,
 - b. für Rehgeissen und Rehkitze vom 1. September bis 31. Dezember.
@@ -222,7 +222,7 @@ Das ALN ist ermächtigt, bei Fehlabschüssen einen angemessenen Betrag in den Wi
 
 ###### § 30 Wildernde Hunde und verwilderte Hauskatzen
 
-<sup>1</sup> Zur Bewilligung des Abschusses wildernder Hunde, deren Eigentümer nicht bekannt sind, ist der Gemeinderat derjenigen Gemeinde zuständig, in deren Gebiet der Hund gewildert hat.
+<sup>1</sup> Zur Bewilligung des Abschusses wildernder Hunde, deren Eigentümer nicht bekannt sind, ist der Gemeindevorstand[^10] derjenigen Gemeinde zuständig, in deren Gebiet der Hund gewildert hat.
 
 <sup>2</sup> Verwilderte Hauskatzen dürfen nur vom Jagdpächter oder Jagdaufseher und nur in Waldungen, mindestens 300 m ausserhalb des nächsten Wohn- oder Wirtschaftsgebäudes, erlegt werden.
 
@@ -234,11 +234,11 @@ Markierungen von Wild sind nur mit Bewilligung des ALN[^8] erlaubt.
 
 # III. Wildschaden
 
-###### § 33[^11] Begriff
+###### § 33[^12] Begriff
 
 Als Wildschaden gilt der Schaden, den das Wild an Wald, landwirtschaftlichen Kulturen und Nutztieren anrichtet.
 
-§§ 34 und 35.[^12]
+§§ 34 und 35.[^13]
 
 ###### § 36[^6]
 
@@ -251,27 +251,27 @@ Die gemäss § 16 Abs. 4 des Kantonalen Jagdgesetzes[^1] für den Wildschadenfon
 | für sechs Tage | Fr. 60 |
 | für zwei Tage | Fr. 30 |
 
-###### § 38[^11] Verbesserung der Lebensräume
+###### § 38[^12] Verbesserung der Lebensräume
 
 Beiträge für die ökologische Verbesserung der Lebensräume werden dem Wildschadenfonds belastet.
 
-###### § 39[^12]
+###### § 39[^13]
 
 ###### § 40[^1] Abschussprämien
 
 Das ALN zahlt den Gemeinden aus dem Wildschadenfonds jährlich die Hälfte der Prämien zurück, die diese den Jagdgesellschaften für die Erlegung von Rabenkrähen, Elstern und Eichelhähern leisten, wenn die Prämien wenigstens Fr. 200 betragen.
 
-###### § 41 Dachsabschuss; Befugnisse des Gemeinderates
+###### § 41 Dachsabschuss; Befugnisse des Gemeindevorstands
 
-<sup>1</sup> Bei starken Wildschäden kann der Gemeinderat zum Schutze von wertvollen Kulturen den Abschuss von Dachsen während der offenen Jagdzeit auch zur Nachtzeit bewilligen.
+<sup>1</sup> Bei starken Wildschäden kann der Gemeindevorstand[^10] zum Schutze von wertvollen Kulturen den Abschuss von Dachsen während der offenen Jagdzeit auch zur Nachtzeit bewilligen.
 
-<sup>2</sup> Der Gemeinderat gibt die von ihm erteilten Bewilligungen dem ALN[^8] und dem Statthalteramt bekannt.
+<sup>2</sup> Der Gemeindevorstand[^10] gibt die von ihm erteilten Bewilligungen dem ALN[^8] und dem Statthalteramt bekannt.
 
 ###### § 42[^1] Fallen
 
 Treten schadenstiftende Rabenvögel in Überzahl auf, kann das ALN für den Lebendfang von jagdbaren Rabenvögeln mit Spezialfallen befristete Bewilligungen erteilen.
 
-###### § 43[^12]
+###### § 43[^13]
 
 # IV. Jagdaufsicht
 
@@ -297,7 +297,7 @@ Die Pächter haben die Personalien und Adressen der Jagdaufseher den zuständige
 
 <sup>2</sup> Die Fischerei- und Jagdverwaltung stellt dem Wildhüter einen Jagdpass und einen Ausweis aus.[^1]
 
-<sup>3</sup> Wildhüter, die sich als unwürdig oder als ungeeignet erwiesen haben, können vom ALN[^8] ihres Amtes enthoben werden.[^13]
+<sup>3</sup> Wildhüter, die sich als unwürdig oder als ungeeignet erwiesen haben, können vom ALN[^8] ihres Amtes enthoben werden.[^14]
 
 ###### § 48[^1] Kontrollen
 
@@ -347,7 +347,7 @@ Die Präparatoren sind verpflichtet, über die Herkunft der Tiere Auskunft zu ge
 
 Die Jagdberechtigten sind verpflichtet, die an erlegten Vögeln aufgefundenen Ringe unter Angabe von Ort und Zeit des Fundes sofort der Schweizerischen Vogelwarte in Sempach einzusenden.
 
-###### § 57[^14] Vollzug
+###### § 57[^15] Vollzug
 
 Soweit nichts anderes bestimmt ist, obliegt der Vollzug der Jagdgesetzgebung dem ALN.
 
@@ -376,8 +376,9 @@ Jagdhunde, die am 1. März 2017 das dritte Altersjahr vollendet haben, dürfen f
 [^7]: Fassung gemäss RRB vom 22. Juni 2005 (OS 60, 260). In Kraft seit 1. August 2005.
 [^8]: Fassung gemäss RRB vom 24. August 2011 (OS 66, 639; ABl 2011, 2320). In Kraft seit 1. November 2011.
 [^9]: Aufgehoben durch RRB vom 22. Juni 2005 (OS 60, 260). In Kraft seit 1. August 2005.
-[^10]: SR 922.0.
-[^11]: Fassung gemäss RRB vom 24. November 1999 (OS 55, 533). In Kraft seit 1. Januar 2000.
-[^12]: Aufgehoben durch RRB vom 24. November 1999 (OS 55, 533). In Kraft seit 1. Januar 2000.
-[^13]: Fassung gemäss RRB vom 4. Dezember 1985 (OS 49, 499).
-[^14]: Eingefügt durch RRB vom 11. Juli 2012 (OS 67, 394; ABl 2012-07-20). In Kraft seit 1. November 2012.
+[^10]: Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
+[^11]: SR 922.0.
+[^12]: Fassung gemäss RRB vom 24. November 1999 (OS 55, 533). In Kraft seit 1. Januar 2000.
+[^13]: Aufgehoben durch RRB vom 24. November 1999 (OS 55, 533). In Kraft seit 1. Januar 2000.
+[^14]: Fassung gemäss RRB vom 4. Dezember 1985 (OS 49, 499).
+[^15]: Eingefügt durch RRB vom 11. Juli 2012 (OS 67, 394; ABl 2012-07-20). In Kraft seit 1. November 2012.
