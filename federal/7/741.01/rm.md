@@ -4,8 +4,8 @@ sr: "741.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)"
 lang: "rm"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20170901/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20170901-rm-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20180101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20180101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nag
 Lescha
 davart il traffic sin via
 (LTV)1
-dals 19 da december 1958 (versiun dal 1. da settember 2017)
+dals 19 da december 1958 (versiun dal 1. da schaner 2018)
 
 L’Assamblea federala da la Confederaziun svizra,
 sa basond sin ils artitgels 82 alineas 1 e 2, 110 alinea 1 litera a, 122 alinea 1 e 123
@@ -125,7 +125,7 @@ SR 930.11
 Integrà tras l’art. 20 al. 2 cifra 2 da la LF dals 12 da zer. 2009 davart la segirezza da
 products (AS 2010 2573; BBl 2008 7407). Versiun tenor la cifra I da la LF dals
 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6291; BBl 2010 8447).
-Abolì tras la cifra I da la LF dals 22 da mars 1991, en vigur dapi ils 15 da mars 1992
+Abolì tras la cifra I da la LF dals 22 da mars 1991, con effect dapi ils 15 da mars 1992
 (AS 1992 534; BBl 1988 II 1333).
 Versiun tenor l’art. 6 cifra 2 da la LF dals 8 d’oct. 1999 davart il transferiment dal traffic,
 en vigur dapi il 1. da schan. 2001 (AS 2000 2864; BBl 1999 6128).
@@ -195,15 +195,15 @@ cunzunt en quartiers d’abitar. Las vischnancas han il dretg da far recurs, sch
 
 Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da favr. 2005
 (AS 2002 2767, 2004 5053 art. 1 al. 1; BBl 1999 4462).
-Abolì la frasa tras la cifra 73 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
-Versiun tenor la cifra 4 da l’agiunta da la LF dals 13da dec. 2002 davart l’egualitad da
+Abolì la frasa tras la cifra 73 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, con
+effect dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
+Versiun tenor la cifra 4 da l’agiunta da la LF dals 13 da dec. 2002 davart l’egualitad da
 persunas cun impediments, en vigur dapi il 1. da schan. 2004 (AS 2003 4487;
 BBl 2001 1715).
 Versiun da la frasa tenor la cifra 73 da l’agiunta da la LF dals 17 da zer. 2005 davart il
 TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
 Integrà la frasa tras la cifra I da la LF dals 6 d’oct. 1989 (AS 1991 71; BBl 1986 III 209).
-Abolì tras la cifra 73 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur
+Abolì tras la cifra 73 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, con effect
 dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
 Versiun tenor la cifra I da la LF dals 23 da mars 1984, en vigur dapi il 1. d’avust 1984
 (AS 1984 808; BBl 1982 II 871, 1983 I 801).
@@ -331,11 +331,11 @@ diever militar dals vehichels.
 24
 
 Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447), cun excepziun dals al. 1, 3 e 4 en vigur dapi il
-1.da fan. 2013.
+(AS 2012 6291; BBl 2010 8447), cun excepziun dals al. 1, 3 e 4 en vigur dapi il 1. da
+fan. 2013.
 Rectificaziun da la CdR da l’AF dals 27 da matg 2014, publitgà ils 11 da zer. 2014
 (AS 2014 1387). Concerna mo il text franzos.
-Integrà la segunda frasa tras la cifra 4 da l’agiunta da la LF dals 13da dec. 2002 davart
+Integrà la segunda frasa tras la cifra 4 da l’agiunta da la LF dals 13 da dec. 2002 davart
 l’egualitad da persunas cun impediments, en vigur dapi il 1. da schan. 2004
 (AS 2003 4487; BBl 2001 1715).
 
@@ -380,13 +380,6 @@ Art. 10
 Documents
 e permiss
 
-1 Vehichels a motor e lur chars annexs dastgan vegnir mess en circula-
-
-ziun mo cun in document dal vehichel e cun numers d’immatriculaziun.
-2 Tgi che maina in vehichel a motor, dovra in permiss da manischar,
-
-tgi che fa viadis d’emprender a manischar in permiss per emprender a
-manischar.
 25
 
 26
@@ -396,10 +389,14 @@ manischar.
 
 6
 
+1 Vehichels a motor e lur chars annexs dastgan vegnir mess en circula-
+
+ziun mo cun in document dal vehichel e cun numers d’immatriculaziun.
+
 Versiun tenor la cifra I 1 da la LF dals 8 d’oct. 1999 davart la Convenziun tranter la
 Confederaziun svizra e la Communitad europeica davart il traffic da rauba e da persunas
 sin via e cun la viafier, en vigur dapi il 1. da schan. 2001 (AS 2000 2877; BBl 1999 6128).
-Versiun tenor l’art. 7 da la LF dals 13da dec. 2013 davart il corridor da 4 meters, en vigur
+Versiun tenor l’art. 7 da la LF dals 13 da dec. 2013 davart il corridor da 4 meters, en vigur
 dapi il 1. da zer. 2014 (AS 2014 1111; BBl 2013 3823).
 Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
@@ -412,6 +409,10 @@ Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. d’
 
 Traffic sin via. L
 
+2 Tgi che maina in vehichel a motor, dovra in permiss da manischar,
+
+tgi che fa viadis d’emprender a manischar in permiss per emprender a
+manischar.
 3 …30
 4 Il manischunz ha adina da purtar cun sai ils documents e da pre-
 
@@ -467,17 +468,8 @@ dal tip
 
 a l’approvaziun dal tip. Il Cussegl federal po plinavant suttametter a
 l’approvaziun dal tip:
-a.
 
-las cumponentas ed ils accessorics per ils vehichels a motor er
-per ils velos;
-
-b.
-
-indrizs per auters vehichels, uschenavant che la segirezza dal
-traffic pretenda quai;
-
-Abolì tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1.da dec. 2005
+Abolì tras la cifra I da la LF dals 14 da dec. 2001, con effect dapi il 1. da dec. 2005
 (AS 2002 2767, 2004 5053 art. 1 al. 2; BBl 1999 4462).
 SR 641.51
 SR 641.81
@@ -492,6 +484,16 @@ Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da f
 741.01
 
 Traffic sin via
+
+a.
+
+las cumponentas ed ils accessorics per ils vehichels a motor er
+per ils velos;
+
+b.
+
+indrizs per auters vehichels, uschenavant che la segirezza dal
+traffic pretenda quai;
 
 c.
 
@@ -556,6 +558,15 @@ b.
 
 ha la capacitad da prestaziun corporala e psichica ch’è necessaria per manar en moda segira in vehichel a motor;
 
+Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da favr. 2005
+(AS 2002 2767, 2004 5053 art. 1 al. 1; BBl 1999 4462).
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+
+741.01
+
+Traffic sin via. L
+
 c.
 
 è liber d’ina dependenza che pregiuditgass da manar en moda
@@ -565,15 +576,6 @@ d.
 
 garantescha tenor ses cumportament da fin ussa d’observar sco
 manischunz d’in vehichel a motor las prescripziuns e da prender resguard dals conumans.
-
-Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da favr. 2005
-(AS 2002 2767, 2004 5053 art. 1 al. 1; BBl 1999 4462).
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-
-741.01
-
-Traffic sin via. L
 
 3 Cumpetent da manar in vehichel a motor è, tgi che:
 
@@ -623,11 +625,32 @@ dals manischunzs da
 vehichels
 a motor39
 
+37
+38
+39
+40
+
 1 Viadis d’emprender a manischar in vehichel a motor dastgan vegnir
 
 fatgs mo cun l’accumpagnament d’ina persuna che ha cumplenì il
 23avel onn da vegliadetgna e che posseda dapi almain 3 onns e betg
 pli a prova il permiss da manischar respectiv.40
+
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
+(AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+
+9
+
+741.01
+
+Traffic sin via
+
 2 L’accumpagnader procura ch’il viadi d’emprender a manischar in
 
 vehichel a motor vegnia exequì senza privel e ch’il scolar na violeschia
@@ -638,32 +661,6 @@ siun da magister d’autoscola.41
 4 Il Cussegl federal po decretar prescripziuns davart la scolaziun dals
 
 manischunzs da vehichels a motor.42 El po spezialmain prescriver
-37
-38
-39
-40
-41
-42
-
-Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
-(AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-Versiun tenor la cifra I da la LF dals 6 d’oct. 1989, en vigur dapi il 1. da favr. 1991
-(AS 1991 71; BBl 1986 III 209).
-
-9
-
-741.01
-
-Traffic sin via
-
 ch’ina part da la scolaziun stoppia vegnir absolvida tar in titular da la
 permissiun da magister d’autoscola.43 Ils chantuns pon fixar la tariffa
 maximala per l’instrucziun obligatorica per ir cun in vehichel a motor.
@@ -700,6 +697,35 @@ supplementara.47
 
 venziun, sa prolunghescha il temp d’emprova per 1 onn. Sche la privaziun dura pli ditg ch’il temp da prova, cumenza la prolungaziun il
 mument ch’il permiss da manischar vegn restituì.
+41
+42
+43
+44
+45
+46
+47
+
+10
+
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+Versiun tenor la cifra I da la LF dals 6 d’oct. 1989, en vigur dapi il 1. da favr. 1991
+(AS 1991 71; BBl 1986 III 209).
+Versiun da la segunda frasa tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il
+1. da schan. 2013 (AS 2012 6291; BBl 2010 8447).
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da dec. 2005
+(AS 2002 2767, 2004 5053 art. 1 al. 2; BBl 1999 4462).
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+
+741.01
+
+Traffic sin via. L
+
 4 Il permiss da manischar a prova scada cun la segunda cuntravenziun,
 
 pervia da la quala il permiss da manischar vegn retratg.
@@ -712,30 +738,6 @@ manà durant quest temp ina moto u in vehichel a motor.
 6 Sche l’examen da manischunz vegn fatg anc ina giada cun success,
 
 vegn concedì in nov permiss da manischar a prova.
-
-43
-44
-45
-46
-47
-
-10
-
-Versiun da la segunda frasa tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il
-1. da schan. 2013 (AS 2012 6291; BBl 2010 8447).
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1.da dec. 2005
-(AS 2002 2767, 2004 5053 art. 1 al. 2; BBl 1999 4462).
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-
-741.01
-
-Traffic sin via. L
-
 Art. 15b48
 Permiss da
 manischar
@@ -775,22 +777,34 @@ manischar u da
 la cumpetenza
 da manischar
 
-48
-49
-50
-
-51
-
 1 Sch’i dat dubis areguard l’abilitad da manischar d’ina persuna, sto
 
 quella sa suttametter ad in’examinaziun da l’abilitad da manischar,
 particularmain:
 a.
 
+48
+49
+50
+
 sch’ella ha manà in vehichel en in stadi d’alcoholisaziun cun
 ina concentraziun d’alcohol en il sang dad 1,6 promils u dapli
 u cun ina concentraziun d’alcohol en il flad da 0,8 milligrams
 u dapli per liter aria respirada;
+
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013, al. 1
+lit. a en vigur dapi il 1. da fan. 2014 (AS 2012 6291, 2013 4669; BBl 2010 8447,
+2012 5959).
+
+11
+
+741.01
+
+Traffic sin via
 
 b.
 
@@ -808,21 +822,6 @@ d.
 en cas d’ina annunzia d’in post chantunal da la AI tenor
 l’artitgel 66c da la Lescha federala dals 19 da zercladur 195951
 davart l’assicuranza d’invaliditad;
-
-Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013, al. 1
-lit. a en vigur dapi il 1.da fan. 2014 (AS 2012 6291, 2013 4669; BBl 2010 8447,
-2012 5959).
-SR 831.20
-
-11
-
-741.01
-
-Traffic sin via
 
 e.
 
@@ -853,6 +852,11 @@ bloccada suenter
 avair manischà
 senza permiss
 
+51
+52
+
+12
+
 1 Tgi che ha manà in vehichel a motor senza posseder in permiss da
 
 manischar, na survegn durant almain 6 mais suenter la cuntravenziun
@@ -860,6 +864,15 @@ ni in permiss per emprender a manischar ni in permiss da manischar.
 Sche la persuna pertutgada cuntanscha la vegliadetgna minimala pir
 suenter avair commess la cuntravenziun, cumenza il temp da bloccada
 a partir dal mument ch’ella ha cuntanschì la vegliadetgna minimala.
+
+SR 831.20
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+
+741.01
+
+Traffic sin via. L
+
 2 Sche durant quest viadi è er anc vegnì ademplì il causal da l’artitgel
 
 16c alinea 2 litera abis, importa il temp da bloccada 2 onns, en cas da
@@ -877,17 +890,6 @@ resguardadas.
 2 Suenter cuntravenziuns cunter las prescripziuns concernent il traffic
 
 sin via, tar las qualas la procedura tenor la Lescha federala dals 24 da
-52
-
-12
-
-Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-
-741.01
-
-Traffic sin via. L
-
 zercladur 197053 davart las multas disciplinaras è exclusa, vegn retratg
 il permiss per emprender a manischar u il permiss da manischar u
 pronunzià in avertiment.54
@@ -901,6 +903,12 @@ sutpassada, nun ch’il chasti saja vegnì reducì tenor l’artitgel 100 cifra
 4 terza frasa.55 56
 4 Il document dal vehichel po vegnir retratg per ina durada adequata:
 
+53
+54
+55
+56
+57
+
 a.
 
 sch’il document u ils numers d’immatriculaziun èn vegnids
@@ -910,6 +918,22 @@ b.
 
 fintant che las taglias u las taxas da traffic n’èn betg vegnidas
 pajadas per vehichels dal medem possessur.57
+
+SR 741.03
+Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
+(AS 2002 2767, 2004 2849; BBl 1999 4462).
+Versiun da la segunda frasa tenor la cifra 4 da l’agiunta da la LF dals 18 da mars 2016, en
+vigur dapi il 1. d’avust 2016 (AS 2016 2429; BBl 2015 2883).
+Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
+(AS 2002 2767, 2004 2849; BBl 1999 4462).
+Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. d’avr. 2003
+(AS 2002 2767; BBl 1999 4462).
+
+13
+
+741.01
+
+Traffic sin via
 
 5 Il document dal vehichel vegn retratg, sche:
 
@@ -934,15 +958,6 @@ da manischar
 suenter ina
 cuntravenziun
 leva
-53
-54
-55
-56
-57
-58
-59
-
-60
 
 1 Ina cuntravenziun leva commetta, tgi che :
 
@@ -950,28 +965,6 @@ a.
 
 violescha las reglas da traffic e chaschuna in pitschen privel
 per la segirezza d’autras persunas, ed al qual po vegnir adossada mo ina pitschna culpa;
-
-SR 741.03
-Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
-(AS 2002 2767, 2004 2849; BBl 1999 4462).
-Versiun da la segunda frasa tenor la cifra 4 da l’agiunta da la LF dals 18 da mars 2016, en
-vigur dapi il 1. d’avust 2016 (AS 2016 2429; BBl 2015 2883).
-Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
-(AS 2002 2767, 2004 2849; BBl 1999 4462).
-Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. d’avr. 2003
-(AS 2002 2767; BBl 1999 4462).
-SR 641.81
-Integrà tras la cifra II da la LF dals 5 d’oct. 2007 davart mesiras per meglierar las
-proceduras en il sectur da la taxa sin il traffic pesant dependenta da la prestaziun, en vigur
-dapi il 1. d’avr. 2008 (AS 2008 765; BBl 2006 9539).
-Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
-(AS 2002 2767, 2004 2849; BBl 1999 4462).
-
-13
-
-741.01
-
-Traffic sin via
 
 b.61 maina in vehichel a motor en in stadi d’alcoholisaziun, dentant
 senza ina concentraziun qualifitgada d’alcohol en il flad u en il
@@ -991,6 +984,30 @@ vegnida decretada durant ils 2 onns precedents.
 
 retratg e sche nagina autra mesira administrativa n’era vegnida decretada durant ils 2 onns precedents.
 4 En cas spezialmain levs vegni renunzià da prender mintga mesira.
+
+58
+59
+
+60
+61
+62
+
+14
+
+SR 641.81
+Integrà tras la cifra II da la LF dals 5 d’oct. 2007 davart mesiras per meglierar las
+proceduras en il sectur da la taxa sin il traffic pesant dependenta da la prestaziun, en vigur
+dapi il 1. d’avr. 2008 (AS 2008 765; BBl 2006 9539).
+Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
+(AS 2002 2767, 2004 2849; BBl 1999 4462).
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. d’oct. 2016
+(AS 2012 6291, 2015 2583; BBl 2010 8447).
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2014
+(AS 2012 6291, 2013 4669; BBl 2010 8447).
+
+741.01
+
+Traffic sin via. L
 
 Art. 16b63
 Privaziun
@@ -1027,30 +1044,7 @@ ina cuntravenziun mesauna vegn retratg il permiss per
 emprender a manischar u il permiss da manischar:
 a.
 
-61
-62
-63
-64
-65
-
-14
-
 per almain 1 mais;
-
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. d’oct. 2016
-(AS 2012 6291, 2015 2583; BBl 2010 8447).
-Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2014
-(AS 2012 6291, 2013 4669; BBl 2010 8447).
-Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
-(AS 2002 2767, 2004 2849; BBl 1999 4462).
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. d’oct. 2016
-(AS 2012 6291, 2015 2583; BBl 2010 8447).
-Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2014
-(AS 2012 6291, 2013 4669; BBl 2010 8447).
-
-741.01
-
-Traffic sin via. L
 
 b.
 
@@ -1080,6 +1074,26 @@ administrativa, durant almain 5 onns suenter che la privaziun
 dal permiss è scadida;
 
 f.66 per adina, sch’il permiss è vegnì retratg durant ils 5 onns precedents tenor la litera e u tenor l’artitgel 16c alinea 2 litera d.
+
+63
+64
+65
+66
+
+Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
+(AS 2002 2767, 2004 2849; BBl 1999 4462).
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. d’oct. 2016
+(AS 2012 6291, 2015 2583; BBl 2010 8447).
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2014
+(AS 2012 6291, 2013 4669; BBl 2010 8447).
+Vesair er las disposiziuns finalas da la midada dals 14 da dec. 2001 a la fin da quest text.
+
+15
+
+741.01
+
+Traffic sin via
+
 Art. 16c67
 Privaziun
 dal permiss
@@ -1087,10 +1101,6 @@ da manischar
 suenter ina
 cuntravenziun
 greva
-
-66
-67
-68
 
 1 Ina cuntravenziun greva commetta, tgi che:
 
@@ -1123,18 +1133,6 @@ f.
 
 maina in vehichel a motor malgrà che ses permiss da manischar è vegnì retratg.
 
-Vesair er las disposiziuns finalas da la midada dals 14 da dec. 2001 a la fin da quest text.
-Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
-(AS 2002 2767, 2004 2849; BBl 1999 4462).
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. d’oct. 2016
-(AS 2012 6291, 2015 2583; BBl 2010 8447).
-
-15
-
-741.01
-
-Traffic sin via
-
 2 Suenter
 
 ina cuntravenziun greva vegn retratg il permiss per emprender a manischar u il permiss da manischar:
@@ -1152,13 +1150,32 @@ onns precedents ina giada pervia d’ina cuntravenziun mesauna;
 c. per almain 12 mais, sch’il permiss è vegnì retratg durant ils 5
 onns precedents ina giada pervia d’ina cuntravenziun greva u
 duas giadas pervia da cuntravenziuns mesaunas;
-d. per in temp illimità, almain però per 2 onns, sch’il permiss è
+
+67
+68
+69
+
+16
+
+Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
+(AS 2002 2767, 2004 2849; BBl 1999 4462).
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. d’oct. 2016
+(AS 2012 6291, 2015 2583; BBl 2010 8447).
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+
+741.01
+
+Traffic sin via. L
+
+d.
+
+per in temp illimità, almain però per 2 onns, sch’il permiss è
 vegnì retratg durant ils 10 onns precedents duas giadas pervia
 da cuntravenziuns grevas u trais giadas pervia da cuntravenziuns almain mesaunas; a questa mesira vegni renunzià,
 sche la persuna pertutgada n’ha commess nagina cuntravenziun, per la quala è vegnida pronunziada ina mesira administrativa durant almain 5 onns suenter che la privaziun dal
 permiss è scadida;
 e.70 per adina, sch’il permiss è vegnì retratg durant ils 5 onns precedents tenor la litera d u tenor l’artitgel 16b alinea 2 litera e.
-
 3 La durada da la privaziun dal permiss pervia d’ina cuntravenziun
 
 cunter l’alinea 1 litera f remplazza la durada che resta anc da la
@@ -1175,11 +1192,6 @@ da manischar
 suenter ina
 cuntravenziun
 a l’exteriur
-69
-70
-71
-
-16
 
 1 Suenter ina cuntravenziun a l’exteriur vegn retratg il permiss per
 
@@ -1187,16 +1199,6 @@ emprender a manischar u il permiss da manischar:
 a.
 
 sch’igl è vegnì decretà in scumond da manischar a l’exteriur; e
-
-Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-Vesair er las disposiziuns finalas da la midada dals 14 da dec. 2001 a la fin da quest text.
-Integrà tras la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da sett. 2008
-(AS 2008 3939; BBl 2007 7617).
-
-741.01
-
-Traffic sin via. L
 
 b.
 
@@ -1223,6 +1225,22 @@ a. sche sia capacitad da prestaziun corporala e spiertala na basta
 manischar
 vehichels
 betg u betg pli per manar en moda segira in vehichel a motor;
+
+70
+71
+72
+
+Vesair er las disposiziuns finalas da la midada dals 14 da dec. 2001 a la fin da quest text.
+Integrà tras la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da sett. 2008
+(AS 2008 3939; BBl 2007 7617).
+Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
+(AS 2002 2767, 2004 2849; BBl 1999 4462).
+
+17
+
+741.01
+
+Traffic sin via
 
 b.
 c.
@@ -1255,30 +1273,12 @@ Reconcessiun
 dal permiss da
 manischar
 
-72
-73
-74
-
 1 Il permiss per emprender a manischar u il permiss da manischar ch’è
 
 vegnì retratg per in tschert temp po vegnir reconcedì il pli baud 3 mais
 avant la fin da la durada da la privaziun, sche la persuna pertutgada ha
 frequentà ina scolaziun posteriura renconuschida da l’autoritad. La
 durada minimala da la privaziun na dastga betg vegnir sutpassada.
-
-Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
-(AS 2002 2767, 2004 2849; BBl 1999 4462).
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
-(AS 2002 2767, 2004 2849; BBl 1999 4462).
-
-17
-
-741.01
-
-Traffic sin via
-
 2 Il permiss per emprender a manischar u il permiss da manischar ch’è
 
 vegnì retratg per almain 1 onn po vegnir reconcedì cundiziunadamain
@@ -1296,6 +1296,21 @@ la mancanza che ha exclus sia abilitad da manischar.
 reconcedì sut las cundiziuns da l’artitgel 23 alinea 3. Sche la privaziun
 è vegnida fatga sin basa da l’artitgel 16d alinea 3 litera b, po il permiss
 vegnir reconcedì il pli baud suenter 10 onns e mo sut la cundiziun che
+
+73
+74
+
+18
+
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
+(AS 2002 2767, 2004 2849; BBl 1999 4462).
+
+741.01
+
+Traffic sin via. L
+
 da l’expertisa psicologica da traffic saja resultà in giudicament positiv.75
 5 Sche la persuna pertutgada n’observa betg las cundiziuns u sch’ella
 
@@ -1322,27 +1337,6 @@ Ciclists
 
 dastgan ir cun velo sin vias principalas mo sut la surveglianza d’ina
 persuna ch’è almain 16 onns veglia.78
-
-75
-76
-77
-78
-
-18
-
-Integrà la segunda frasa tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il
-1. da schan. 2013 (AS 2012 6291; BBl 2010 8447).
-Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
-(AS 2011 4925; BBl 2010 4137 4149).
-Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
-(AS 2011 4925; BBl 2010 4137 4149).
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-
-741.01
-
-Traffic sin via. L
-
 2 Tgi che patescha d’ina malsogna corporala u spiertala u d’ina depen-
 
 denza ch’excluda l’ir cun velo en moda segira, na dastga betg ir cun
@@ -1354,6 +1348,33 @@ dal scumond d’ir cun velo importa 1 mais.80
 4 Ciclists, davart la qualificaziun dals quals existan dubis, pon vegnir
 
 suttamess ad in examen.
+
+75
+76
+77
+78
+79
+80
+
+Integrà la segunda frasa tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il
+1. da schan. 2013 (AS 2012 6291; BBl 2010 8447).
+Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
+(AS 2011 4925; BBl 2010 4137 4149).
+Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
+(AS 2011 4925; BBl 2010 4137 4149).
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
+(AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
+
+19
+
+741.01
+
+Traffic sin via
+
 Art. 2081
 Auters vehichels
 
@@ -1382,37 +1403,12 @@ Art. 22
 Autoritad
 cumpetenta
 
-79
-80
-81
-82
-83
-
 1 Ils documents ed ils permiss vegnan concedids e retratgs da las auto-
 
 ritads administrativas. Cumpetent per vehichels è il chantun da staziunament, per manischunzs il chantun da domicil. Il Cussegl federal po
 desister dal barat dal permiss da manischar en cas d’ina midada da
 domicil e prevair permiss federals per vehichels da militar e per lur
 manischunzs.83
-
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
-(AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
-Versiun tenor la cifra I da la LF dals 19da dec. 1997, en vigur dapi ils 15 da matg 1998
-(AS 1998 1438; BBl 1997 IV 1223).
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. d’avr. 2003, cun
-excepziun da la segunda part da la terza frasa en vigur dapi il 1. da favr. 2005
-(AS 2002 2767, 2004 5053 art. 1 al. 1; BBl 1999 4462).
-
-19
-
-741.01
-
-Traffic sin via
-
 2 Las medemas reglas valan per controllas da vehichels e da mani-
 
 schunzs sco er per las ulteriuras mesiras ch’èn previsas en quest titel.
@@ -1425,11 +1421,30 @@ Procedura e
 durada da la
 valaivladad
 
+81
+82
+83
+
+20
+
 1 La refusa u la privaziun d’in document dal vehichel u d’in permiss da
 
 manischar, sco er il scumond d’ir cun velo u da guidar ina manadira
 ston vegnir communitgads en scrit e ston vegnir motivads. Avant che
 privar ina persuna dal permiss da manischar u avant che decretar in
+
+Versiun tenor la cifra I da la LF dals 19 da dec. 1997, en vigur dapi ils 15 da matg 1998
+(AS 1998 1438; BBl 1997 IV 1223).
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. d’avr. 2003, cun
+excepziun da la segunda part da la terza frasa en vigur dapi il 1. da favr. 2005
+(AS 2002 2767, 2004 5053 art. 1 al. 1; BBl 1999 4462).
+
+741.01
+
+Traffic sin via. L
+
 scumond da manischar sto la persuna pertutgada vegnir tadlada per
 regla.
 2 Il chantun che survegn enconuschientscha d’in motiv per ina tala
@@ -1469,21 +1484,11 @@ d’admissiun
 
 84
 
-20
-
 1 Il Cussegl federal po excluder las spezias da vehichels qua sutvart e
 
 lur chars annexs sco er lur manischunzs per part u dal tuttafatg da las
 disposiziuns da quest titel e relaschar – sche necessari – prescripziuns
 cumplementaras per els:
-
-Versiun tenor la cifra 73 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
-
-741.01
-
-Traffic sin via. L
-
 a.
 
 velos cun motor auxiliar, charrets a maun a motor ed auters
@@ -1503,6 +1508,15 @@ annexs agriculs;
 d.
 
 maschinas da lavur e chars a motor.
+
+Versiun tenor la cifra 73 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur
+dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
+
+21
+
+741.01
+
+Traffic sin via
 
 2 Il Cussegl federal relascha prescripziuns davart:
 
@@ -1551,10 +1565,6 @@ motor sco er eventualmain per vehichels da persunas ch’èn vegnidas chastiadas
 
 3 Suenter avair consultà ils chantuns fixescha il Cussegl federal prescripziuns davart:
 
-85
-86
-87
-
 a.
 
 las pretensiuns minimalas, a las qualas ils manischunzs da
@@ -1563,19 +1573,6 @@ vehichels a motor ston satisfar en vista corporala e psichica;
 b.
 
 l’execuziun da las controllas da vehichels e da manischunzs;
-
-Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
-(AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
-Versiun tenor la cifra II 12 da la LF dals 20 da mars 2009 davart la refurma da la viafier 2,
-en vigur dapi il 1. da schan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-Abolì tras la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
-(AS 2011 4925; BBl 2010 4137 4149).
-
-21
-
-741.01
-
-Traffic sin via
 
 c.
 
@@ -1587,6 +1584,28 @@ la locaziun da vehichels a motor a persunas che guidan sezzas;
 
 e.88 il cuntegn e la dimensiun da l’examinaziun da l’abilitad da
 manischar sco er il proceder en cas da dubi;
+
+85
+86
+87
+88
+
+22
+
+Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
+(AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
+Versiun tenor la cifra II 12 da la LF dals 20 da mars 2009 davart la refurma da la viafier 2,
+en vigur dapi il 1. da schan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+Abolì tras la cifra I da la LF dal 1. d’oct. 2010, con effect dapi il 1. da schan. 2012
+(AS 2011 4925; BBl 2010 4137 4149).
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da fan. 2016
+(AS 2012 6291, 2015 2581, 2016 2307; BBl 2010 8447). Per la versiun originala da
+l’art. 25 al. 3, lit. e anc en vigur vesair la fin dal text.
+
+741.01
+
+Traffic sin via. L
+
 f.89 las pretensiuns minimalas a las persunas ch’examineschan
 l’abilitad da manischar, a la procedura d’examinaziun ed a la
 garanzia da qualitad.
@@ -1627,7 +1646,10 @@ generalas, ils signals e las marcaziuns.
 sto la via vegnir dada libra immediatamain, cur ch’ins percepescha ils
 signals d’avertiment spezials. Sche necessari ston ils vehichels sa
 fermar.92
-88
+Art. 28
+Cumportament
+avant surpassadis
+da viafier
 
 89
 90
@@ -1635,33 +1657,25 @@ fermar.92
 91
 92
 
-22
-
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1.da fan. 2016
-(AS 2012 6291, 2015 2581, 2016 2307; BBl 2010 8447). Per la versiun originala da
-l’art. 25 al. 3, lit. e anc en vigur vesair la fin dal text.
-Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1.da fan. 2016
-(AS 2012 6291, 2015 2581, 2016 2307; BBl 2010 8447).
-Integrà tras la cifra I da la LF dals 6 d’oct. 1989 (AS 1991 71; BBl 1986 III 209). Abolì
-tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1.da dec. 2005 (AS 2002 2767,
-2004 5053 art. 1 al. 2; BBl 1999 4462).
-Abolì tras la cifra I 23 da la LF dals 9 d’oct. 1992 davart la reducziun d’agids finanzials e
-d’indemnisaziuns, en vigur dapi il 1. da schan. 1993 (AS 1993 325; BBl 1992 III 394).
-Versiun tenor la cifra 14 da l’agiunta da la Lescha da duana dals 18 da mars 2005, en vigur
-dapi il 1. da matg 2007 (AS 2007 1411; BBl 2004 567).
-
-Traffic sin via. L
-
-741.01
-
-Art. 28
-Cumportament
-avant surpassadis
-da viafier
-
 Davant surpassadis da viafier ston ins sa fermar, sche las barrieras sa
 serran u sch’ils signals inditgeschan da sa fermar; nua che barrieras u
 signals mancan, ston ins sa fermar, sche trens s’avischinan.
+
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da fan. 2016
+(AS 2012 6291, 2015 2581, 2016 2307; BBl 2010 8447).
+Integrà tras la cifra I da la LF dals 6 d’oct. 1989 (AS 1991 71; BBl 1986 III 209). Abolì
+tras la cifra I da la LF dals 14 da dec. 2001, con effect dapi il 1. da dec. 2005 (AS 2002
+2767, 2004 5053 art. 1 al. 2; BBl 1999 4462).
+Abolì tras la cifra I 23 da la LF dals 9 d’oct. 1992 davart la reducziun d’agids finanzials e
+d’indemnisaziuns, con effect dapi il 1. da schan. 1993 (AS 1993 325; BBl 1992 III 349).
+Versiun tenor la cifra 14 da l’agiunta da la Lescha da duana dals 18 da mars 2005, en vigur
+dapi il 1. da matg 2007 (AS 2007 1411; BBl 2004 567).
+
+23
+
+741.01
+
+Traffic sin via
 
 2. secziun
 Reglas per il traffic da vehichels
@@ -1708,17 +1722,9 @@ privlusa regla el:
 
 93
 94
+95
 
-Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
-(AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
-Versiun tenor la cifra II 2 da l’agiunta da la LF dals 25 da sett. 2015 davart il transport da
-rauba, en vigur dapi il 1.da fan. 2016 (AS 2016 1845; BBl 2014 3827).
-
-23
-
-741.01
-
-Traffic sin via
+24
 
 a.
 
@@ -1728,6 +1734,17 @@ fundamentalas;
 b.
 
 la procedura per renconuscher posts independents ch’èn incaricads cun valitaziuns da confurmitad.95
+
+Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
+(AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
+Versiun tenor la cifra II 2 da l’agiunta da la LF dals 25 da sett. 2015 davart il transport da
+rauba, en vigur dapi il 1. da fan. 2016 (AS 2016 1845; BBl 2014 3827).
+Integrà tras la cifra II 2 da l’agiunta da la LF dals 25 da sett. 2015 davart il transport da
+rauba, en vigur dapi il 1. da fan. 2016 (AS 2016 1845; BBl 2014 3827).
+
+741.01
+
+Traffic sin via. L
 
 Art. 31
 Avair sut
@@ -1747,10 +1764,10 @@ temp sco inabel da manischar e na dastga betg manischar in vehichel.96
 a.
 
 a las persunas che fan transports da persunas transcunfinals u
-concessiunads sin via (art. 8 al. 2 da la Lescha federala dals 20
-da mars 200997 davart il transport da persunas ed art. 3 al. 1 da
-la Lescha federala dals 20 da mars 200998 davart l’admissiun
-d’interpresas al transport sin via);
+concessiunads sin via (art. 8 al. 2 da la LF dals 20 da mars
+200997 davart il transport da persunas ed art. 3 al. 1 da la LF
+dals 20 da mars 200998 davart l’admissiun d’interpresas al
+transport sin via);
 
 b.
 
@@ -1778,12 +1795,18 @@ en il sang, a partir da la quala il manischar vegn considerà sco manischar sut 
 3 Il manischunz sto procurar ch’el na vegnia impedì ni tras la chargia
 
 ni en autra moda. Ils passagiers n’al dastgan betg impedir u disturbar.
+Art. 32
+Sveltezza
 
-95
+1 La sveltezza sto adina vegnir adattada a las circumstanzas, cunzunt a
 
-Integrà tras la cifra II 2 da l’agiunta da la LF dals 25 da sett. 2015 davart il transport da
-rauba, en vigur dapi il 1.da fan. 2016 (AS 2016 1845; BBl 2014 3827).
+las particularitads dal vehichel e da la chargia, sco er a las relaziuns da
+la via, dal traffic e da la vista. Nua ch’il vehichel pudess disturbar il
+traffic èsi da charrar plaun e sche necessari da sa fermar, cunzunt avant
+lieus nunsurvesaivels, avant cruschadas betg bain survesaivlas sco er
+avant surpassadis da viafier.
 96
+
 Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
 (AS 2002 2767, 2004 2849; BBl 1999 4462).
 97
@@ -1796,22 +1819,12 @@ Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da s
 100 Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2014
 (AS 2012 6291, 2013 4669; BBl 2010 8447).
 
-24
-
-Traffic sin via. L
+25
 
 741.01
 
-Art. 32
-Sveltezza
+Traffic sin via
 
-1 La sveltezza sto adina vegnir adattada a las circumstanzas, cunzunt a
-
-las particularitads dal vehichel e da la chargia, sco er a las relaziuns da
-la via, dal traffic e da la vista. Nua ch’il vehichel pudess disturbar il
-traffic èsi da charrar plaun e sche necessari da sa fermar, cunzunt avant
-lieus nunsurvesaivels, avant cruschadas betg bain survesaivlas sco er
-avant surpassadis da viafier.
 2 Il Cussegl federal limitescha la sveltezza dals vehichels a motor sin
 
 tut las vias.101
@@ -1843,37 +1856,10 @@ Art. 34
 Circulaziun
 a dretga
 
-101
-102
-103
-104
-105
-106
-
 1 Ils vehichels ston adina charrar a dretga, sin vias ladas entaifer il vial
 
 dretg. Els ston charrar tant sco pussaivel per lung da l’ur dretg da la
 via, en spezial sch’els charreschan plaun u sin trajects nunsurvesaivels.
-
-Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. da schan. 1977
-(AS 1975 1257, 1976 2810 cifra II al. 2; BBl 1973 II 1173).
-Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2003
-(AS 2002 2767; BBl 1999 4462).
-Abolì tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1.da dec. 2005
-(AS 2002 2767; BBl 1999 4462).
-Abolì tras la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. da schan. 1977
-(AS 1975 1257, 1976 2810 cifra II al. 2; BBl 1973 II 1173).
-Versiun tenor la cifra I da la LF dals 23 da zer. 1961, en vigur dapi il 1. da schan. 1963
-(AS 1962 1362 1364 art. 99 al. 2; BBl 1961 I 405).
-Versiun tenor la cifra I da la LF dals 23 da zer. 1961, en vigur dapi il 1. da schan. 1963
-(AS 1962 1362 1364 art. 99 al. 2; BBl 1961 I 405).
-
-25
-
-741.01
-
-Traffic sin via
-
 2 Sin vias cun lingias da segirezza èsi adina da charrar a dretga da
 
 questas lingias.
@@ -1882,6 +1868,33 @@ questas lingias.
 sviar a dretga u a sanestra, per surpassar, per s’enviar u per midar il
 vial, sto prender resguard dals vehichels che vegnan encunter e dals
 vehichels che suondan.
+
+101
+102
+103
+104
+105
+106
+
+26
+
+Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. da schan. 1977
+(AS 1975 1257, 1976 2810 cifra II al. 2; BBl 1973 II 1173).
+Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2003
+(AS 2002 2767; BBl 1999 4462).
+Abolì tras la cifra I da la LF dals 14 da dec. 2001, con effect dapi il 1. da dec. 2005
+(AS 2002 2767; BBl 1999 4462).
+Abolì tras la cifra I da la LF dals 20 da mars 1975, con effect dapi il 1. da schan. 1977
+(AS 1975 1257, 1976 2810 cifra II al. 2; BBl 1973 II 1173).
+Versiun tenor la cifra I da la LF dals 23 da zer. 1961, en vigur dapi il 1. da schan. 1963
+(AS 1962 1362 1364 art. 99 al. 2; BBl 1961 I 405).
+Versiun tenor la cifra I da la LF dals 23 da zer. 1961, en vigur dapi il 1. da schan. 1963
+(AS 1962 1362 1364 art. 99 al. 2; BBl 1961 I 405).
+
+Traffic sin via. L
+
+741.01
+
 4 Envers tut ils utilisaders da la via èsi da tegnair avunda distanza, en
 
 spezial cun cruschar e cun surpassar sco er cun charrar in sper l’auter
@@ -1930,17 +1943,17 @@ polizia.
 3 Avant che sviar a sanestra èsi da dar la precedenza als vehichels che
 
 vegnan encunter.
-
-26
-
-741.01
-
-Traffic sin via. L
-
 4 Sch’il manischunz vul integrar ses vehichel en la circulaziun, vul
 
 volver u vul charrar enavos cun quel, na dastga el betg impedir ils
 auters utilisaders da la via; quels han la precedenza.
+
+27
+
+741.01
+
+Traffic sin via
+
 Art. 37
 Sa fermar, parcar 1 Il manischunz che vul sa fermar sto prender uschenavant sco pussai-
 
@@ -1995,17 +2008,17 @@ Art. 40
 Signals
 d’avertiment
 
+28
+
 Nua che la segirezza dal traffic pretenda quai, sto il manischunz avertir
 ils ulteriurs utilisaders da la via. Signals d’avertiment nunnecessaris ed
+exagerads èn da tralaschar. Signals d’appel cun l’indriz d’avertiment
+èn scumandads.
 
-27
+Traffic sin via. L
 
 741.01
 
-Traffic sin via
-
-exagerads èn da tralaschar. Signals d’appel cun l’indriz d’avertiment
-èn scumandads.
 Art. 41
 Illuminaziun
 dal vehichel
@@ -2048,12 +2061,17 @@ Art. 43
 Separaziun
 dal traffic
 
-107
-
 1 Vias che n’èn betg adattadas per il traffic da vehichels a motor u per
 
 velos u che n’èn evidentamain betg previsas per quest intent, sco vias e
 sendas da viandar, na dastgan betg vegnir duvradas da tals vehichels.
+2 Il passape è reservà als peduns, la via da velos als ciclists. Il Cussegl
+
+federal po prevair excepziuns.
+3 Sin vias reservadas als vehichels a motor dastgan charrar mo ils
+
+geners da vehichels a motor ch’èn designads dal Cussegl federal. Als
+107
 
 Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2014
 (AS 2012 6291, 2013 4669; BBl 2010 8447).
@@ -2062,18 +2080,12 @@ Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da s
 109 Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2014
 (AS 2012 6291, 2013 4669; BBl 2010 8447).
 
-28
-
-Traffic sin via. L
+29
 
 741.01
 
-2 Il passape è reservà als peduns, la via da velos als ciclists. Il Cussegl
+Traffic sin via
 
-federal po prevair excepziuns.
-3 Sin vias reservadas als vehichels a motor dastgan charrar mo ils
-
-geners da vehichels a motor ch’èn designads dal Cussegl federal. Als
 peduns è l’access scumandà; als vehichels a motor è l’access permess
 mo en ils lieus previs per quest intent. Il Cussegl federal po decretar
 prescripziuns d’utilisaziun e reglas da traffic spezialas.
@@ -2118,27 +2130,28 @@ po prevair excepziuns.110
 3 …111
 4 Ils ciclists na dastgan betg sa laschar trair da vehichels u d’animals.
 
-110
-
-Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. da schan. 1977
-(AS 1975 1257, 1976 2810 cifra II al. 2; BBl 1973 II 1173).
-111 Abolì tras la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. da schan. 1977
-(AS 1975 1257, 1976 2810 cifra II al. 2; BBl 1973 II 1173).
-
-29
-
-741.01
-
-Traffic sin via
-
 Art. 47
 Reglas per
 motociclists
+
+110
 
 1 Ils motociclists na dastgan betg charrar in sper l’auter, nun che quai
 
 saja inditgà cur ch’els charreschan en ina colonna da vehichels a
 motor.
+
+Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. da schan. 1977
+(AS 1975 1257, 1976 2810 cifra II al. 2; BBl 1973 II 1173).
+111 Abolì tras la cifra I da la LF dals 20 da mars 1975, con effect dapi il 1. da schan. 1977
+(AS 1975 1257, 1976 2810 cifra II al. 2; BBl 1973 II 1173).
+
+30
+
+741.01
+
+Traffic sin via. L
+
 2 Sch’il traffic sto sa fermar, han ils motociclists da tegnair lur plazza
 
 en la colonna da vehichels.
@@ -2189,14 +2202,14 @@ d’animals observar tenor il senn las reglas dal traffic da vehichels
 
 112
 
-30
-
 Versiun tenor la cifra I da la LF dals 23 da zer. 1961, en vigur dapi il 1. da schan. 1963
 (AS 1962 1362 1364 art. 99 al. 2; BBl 1961 I 405).
 
+31
+
 741.01
 
-Traffic sin via. L
+Traffic sin via
 
 4. secziun
 
@@ -2245,6 +2258,8 @@ quals las occurrenzas han lieu; exceptads da quai èn viadis
 d’excursiun.
 3 La permissiun dastga mo vegnir dada, sche:
 
+32
+
 a.
 
 ils organisaturs garanteschan che las occurrenzas hajan lieu en
@@ -2262,11 +2277,9 @@ d.
 
 l’assicuranza da responsabladad prescritta è vegnida concludida.
 
-31
-
 741.01
 
-Traffic sin via
+Traffic sin via. L
 
 4 L’autoritad chantunala po permetter excepziuns da las prescripziuns
 
@@ -2327,11 +2340,11 @@ incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il
 115 Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
 
-32
+33
 
 741.01
 
-Traffic sin via. L
+Traffic sin via
 
 5 Permiss da manischar confiscads da la polizia ston vegnir transmess
 
@@ -2380,14 +2393,14 @@ constatar la cuntravenziun.120
 
 voluntad da la persuna suspectada. Auters meds da cumprova per
 constatar l’inabilitad da manischar restan resalvads.
-5 …121
 
 116
 117
 118
 119
 120
-121
+
+34
 
 Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2005
 (AS 2002 2767, 2004 2849; BBl 1999 4462).
@@ -2399,15 +2412,12 @@ Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. d’
 (AS 2012 6291, 2015 2583; BBl 2010 8447).
 Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. d’oct. 2016
 (AS 2012 6291, 2015 2583; BBl 2010 8447).
-Abolì tras la cifra II 21 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007,
-en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-
-33
 
 741.01
 
-Traffic sin via
+Traffic sin via. L
 
+5 …121
 6 L’Assamblea federala fixescha en in’ordinaziun:
 
 a.
@@ -2452,17 +2462,18 @@ professiunals
 da vehichels
 a motor
 
-122
-
 1 Il Cussegl federal regla il temp da lavur e da preschientscha dals
 
 manischunzs professiunals da vehichels a motor. El als garantescha in
 temp da paus quotidian suffizient sco er dis da paus, uschia ch’els na
 vegnan betg suttamess a pretensiuns pli grondas che quellas che las
 leschas prevesan per activitads cumparegliablas. El procura ch’i vegnia
-controllà en moda efficazia che questas disposiziuns vegnian observadas.
 
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. d’oct. 2016
+121
+
+Abolì tras la cifra II 21 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007,
+con effect dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+122 Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. d’oct. 2016
 (AS 2012 6291, 2015 2583; BBl 2010 8447).
 123 Integrà tras la cifra II 12 da la LF dals 20 da mars 2009 davart la refurma da la viafier 2
 (AS 2009 5597; BBl 2005 2415, 2007 2681). Versiun tenor la cifra I da la LF dals
@@ -2471,12 +2482,13 @@ BBl 2010 8447).
 124 Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
 (AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
 
-34
+35
 
 741.01
 
-Traffic sin via. L
+Traffic sin via
 
+controllà en moda efficazia che questas disposiziuns vegnian observadas.
 2 Il Cussegl federal regla l’applicaziun da las disposiziuns davart il
 
 temp da lavur e da paus:
@@ -2536,28 +2548,28 @@ a motor da militar èn participads.
 
 a.
 
+125
+
 ils manischunzs ed ils passagiers da vehichels a motor hajan da
 duvrar indrizs da retegn (tschintas da segirezza e.u.v.);
-
-b.128 ils manischunzs ed ils passagiers da vehichels a motor a duas
-rodas sco er da vehichels a motor levs, pitschens ed a trais
-rodas hajan da purtar chapellinas da protecziun.129
-125
 
 Integrà tras la cifra I da la LF dals 6 d’oct. 1989, en vigur dapi il 1. da favr. 1991
 (AS 1991 71; BBl 1986 III 209).
 126 Versiun tenor la cifra I da la LF dals 6 d’oct. 1989, en vigur dapi il 1. da favr. 1991
 (AS 1991 71; BBl 1986 III 209).
 127 Integrà tras la cifra I da la LF dals 20 da mars 1975 (AS 1975 1257; BBl 1973 II 1173).
-Abolì tras la cifra I da la LF dals 6 d’oct. 1989, en vigur dapi il 1. da favr. 1991
+Abolì tras la cifra I da la LF dals 6 d’oct. 1989, con effect dapi il 1. da favr. 1991
 (AS 1991 71; BBl 1986 III 209).
 
-35
+36
 
 741.01
 
-Traffic sin via
+Traffic sin via. L
 
+b.128 ils manischunzs ed ils passagiers da vehichels a motor a duas
+rodas sco er da vehichels a motor levs, pitschens ed a trais
+rodas hajan da purtar chapellinas da protecziun.129
 Art. 57a130
 Polizia sin las
 autostradas
@@ -2582,12 +2594,6 @@ da mancanza d’ina enclegientscha, prenda il Cussegl federal mesiras
 preventivas.
 Art. 57b132
 
-IIIa. titel133 Gestiun dal traffic134
-Art. 57c135
-Gestiun dal
-traffic tras la
-Confederaziun
-
 128
 129
 130
@@ -2595,40 +2601,34 @@ Confederaziun
 
 132
 
-133
-134
-135
-
-36
-
-1 La Confederaziun è cumpetenta per la gestiun dal traffic sin las vias
-
-naziunalas. Ella po delegar questas incumbensas dal tuttafatg u per
-
 Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
-Integrà tras la cifra I da la LF dals 21 da mars 1980, en vigur dapi il 1.da fan. 1981
+Integrà tras la cifra I da la LF dals 21 da mars 1980, en vigur dapi il 1. da fan. 1981
 (AS 1981 505; BBl 1979 I 229).
-oriundamain art. 57bis; Integrà tras la cifra I da la LF dals 16 da mars 1967, en vigur dapi il
-1. da sett. 1967 (AS 1967 1114; BBl 1966 II 332).
+Oriundamain art. 57bis; Integrà tras la cifra I da la LF dals 16 da mars 1967, en vigur dapi
+il 1. da sett. 1967 (AS 1967 1114; BBl 1966 II 332).
 Versiun tenor la cifra II 18 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la
 gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed
 ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
 Integrà tras la cifra I da la LF dals 6 d’oct. 1989 (AS 1991 71; BBl 1986 III 209). Abolì
-tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+tras la cifra I da la LF dals 15 da zer. 2012, con effect dapi il 1. da schan. 2013
 (AS 2012 6291; BBl 2010 8447).
-Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2003
-(AS 2002 2767; BBl 1999 4462).
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-Versiun tenor la cifra II 18 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la
-gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed
-ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
+
+37
 
 741.01
 
-Traffic sin via. L
+Traffic sin via
 
+IIIa. titel133 Gestiun dal traffic134
+Art. 57c135
+Gestiun dal
+traffic tras la
+Confederaziun
+
+1 La Confederaziun è cumpetenta per la gestiun dal traffic sin las vias
+
+naziunalas. Ella po delegar questas incumbensas dal tuttafatg u per
 part als chantuns, ad instituziuns purtadras constituidas dals chantuns u
 a terzas persunas.
 2 La Confederaziun po:
@@ -2673,6 +2673,23 @@ disposiziun gratuitamain als chantuns per ademplir lur incumbensas.
 Cunter indemnisaziun pussibilitescha la Confederaziun als chantuns ed
 a terzas persunas d’extender il center da datas da traffic e da duvrar
 quel per ulteriurs intents.
+133
+
+Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da schan. 2003
+(AS 2002 2767; BBl 1999 4462).
+134 Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+135 Versiun tenor la cifra II 18 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la
+gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed
+ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
+136 SR 740.1
+
+38
+
+741.01
+
+Traffic sin via. L
+
 8 Cunter indemnisaziun po la Confederaziun surpigliar dals chantuns la
 
 preparaziun e la derasaziun da las infurmaziuns da traffic.
@@ -2681,25 +2698,10 @@ Gestiun dal
 traffic tras
 ils chantuns
 
-136
-137
-
 1 Ils chantuns fan plans da gestiun dal traffic per las vias ch’il Cussegl
 
 federal designescha sco relevantas per la gestiun dal traffic da las vias
 naziunalas. Quests plans ston vegnir approvads da la Confederaziun.
-
-SR 740.1
-Integrà tras la cifra II 18 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la
-gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed
-ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
-
-37
-
-741.01
-
-Traffic sin via
-
 2 Ils chantuns infurmeschan ils utilisaders da la via davart la situaziun
 
 dal traffic, las restricziuns dal traffic e las relaziuns stradalas sin las
@@ -2745,6 +2747,19 @@ ubain sch’el sez u ils passagiers da ses vehichel han survegnì agid.
 
 schan al diever dal vehichel è il possessur responsabel sco per l’atgna
 culpabilitad.
+
+137
+
+Integrà tras la cifra II 18 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la
+gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed
+ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
+
+39
+
+741.01
+
+Traffic sin via
+
 Art. 59
 Reducziun u
 exclusiun da la
@@ -2760,13 +2775,6 @@ qualas el è responsabel, hajan ina culpa e senza ch’in defect dal vehichel sa
 
 l’alinea 1, cumprova ch’ina culpa dal donnegià è stada ina da las
 raschuns per l’accident, fixescha il derschader l’indemnisaziun considerond tut las circumstanzas.
-
-38
-
-741.01
-
-Traffic sin via. L
-
 3 …138
 4 Tenor il Dretg d’obligaziuns139 vegn fixada:
 
@@ -2801,28 +2809,21 @@ tranter plirs
 possessurs
 da vehichels
 a motor
-
-1 Sch’in possessur vegn donnegià corporalmain tar in accident, en il
-
-qual plirs vehichels a motor èn involvids, vegn il donn repartì sin ils
-possessurs da tut ils vehichels a motor involvids en proporziun da lur
-culpa, nun che circumstanzas spezialas, en spezial las ristgas che resultan dal diever dal vehichel, giustifitgeschian in’autra repartiziun.143
-2 Per donns materials d’in possessur stat in auter possessur mo bun,
-
-sch’il donnegià cumprova ch’il donn è vegnì chaschunà tras la culpa u
-tras la perdita temporara da l’abilitad da giuditgar dal possessur accusà
-u d’ina persuna, per la quala el è responsabel, u tras in defect da ses
-vehichel.
-
 138
 139
 140
 141
 
 142
-143
 
-Abolì tras la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. da schan. 1976
+40
+
+1 Sch’in possessur vegn donnegià corporalmain tar in accident, en il
+
+qual plirs vehichels a motor èn involvids, vegn il donn repartì sin ils
+possessurs da tut ils vehichels a motor involvids en proporziun da lur
+
+Abolì tras la cifra I da la LF dals 20 da mars 1975, con effect dapi il 1. da schan. 1976
 (AS 1975 1257 1857 cifra III; BBl 1973 II 1173).
 SR 220
 Versiun tenor l’art. 54 cifra 2 da la LF dals 4 d’oct. 1985 davart il transport public, en
@@ -2832,15 +2833,18 @@ AS 2009 5597 cifra III]. Vesair ussa la Lescha federala dals 20 da mars 2009 dav
 transport da persunas (SR 745.1).
 Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
 (AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
-Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
-(AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
-
-39
 
 741.01
 
-Traffic sin via
+Traffic sin via. L
 
+culpa, nun che circumstanzas spezialas, en spezial las ristgas che resultan dal diever dal vehichel, giustifitgeschian in’autra repartiziun.143
+2 Per donns materials d’in possessur stat in auter possessur mo bun,
+
+sch’il donnegià cumprova ch’il donn è vegnì chaschunà tras la culpa u
+tras la perdita temporara da l’abilitad da giuditgar dal possessur accusà
+u d’ina persuna, per la quala el è responsabel, u tras in defect da ses
+vehichel.
 3 Plirs possessurs responsabels stattan buns en moda solidarica envers
 
 il possessur donnegià.144
@@ -2879,6 +2883,23 @@ concludida tenor las suandantas disposiziuns.
 sunas, per las qualas el è responsabel tenor questa lescha, almain en
 quels stadis, nua ch’il numer d’immatriculaziun svizzer vala sco attest
 d’assicuranza.146
+
+143
+
+Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
+(AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
+144 Integrà tras la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
+(AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
+145 SR 220
+146 Versiun tenor la cifra I da la LF dals 23 da zer. 1995, en vigur dapi il 1. da schan. 1996
+(AS 1995 5462; BBl 1995 I 49).
+
+41
+
+741.01
+
+Traffic sin via
+
 3 Da l’assicuranza pon vegnir exclusas:
 
 a.147 pretensiuns dal possessur per donns materials chaschunads da
@@ -2887,30 +2908,6 @@ b.148 pretensiuns per donns materials dal conjugal u dal partenari
 registrà dal possessur, da ses parents en lingia ascendenta e
 descendenta sco er da ses fragliuns che vivan cun el en la
 chasada cuminaivla;
-144
-145
-146
-147
-
-148
-
-40
-
-Integrà tras la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
-(AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
-SR 220
-Versiun tenor la cifra I da la LF dals 23 da zer. 1995, en vigur dapi il 1. da schan. 1996
-(AS 1995 5462; BBl 1995 I 49).
-Versiun tenor la cifra I da la LF dals 23 da zer. 1995, en vigur dapi il 1. da schan. 1996
-(AS 1995 5462; BBl 1995 I 49). Vesair er las disposiziuns finalas da questa midada a la
-fin da questa lescha.
-Versiun tenor la cifra 26 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004, en
-vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
-
-741.01
-
-Traffic sin via. L
-
 c.
 
 pretensiuns per donns materials, per ils quals il possessur na
@@ -2953,6 +2950,30 @@ sveltezza en il senn da l’artitgel 90 alinea 4, sto l’assicurader prender
 regress. La dimensiun dal regress tegna quint da la culpa e da la
 capacitad economica da la persuna, sin la quala i vegn prendì
 regress.151
+147
+
+148
+149
+150
+151
+
+42
+
+Versiun tenor la cifra I da la LF dals 23 da zer. 1995, en vigur dapi il 1. da schan. 1996
+(AS 1995 5462; BBl 1995 I 49). Vesair er las disposiziuns finalas da questa midada a la
+fin da questa lescha.
+Versiun tenor la cifra 26 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004, en
+vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
+Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. da schan. 1976
+(AS 1975 1257 1857 cifra III; BBl 1973 II 1173).
+SR 221.229.1
+Integrà la segunda e la terza frasa tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi
+il 1. da schan. 2015 (AS 2012 6291, 2013 4669; BBl 2010 8447).
+
+Traffic sin via. L
+
+741.01
+
 Art. 66
 Plirs donnegiads
 
@@ -2966,20 +2987,6 @@ garantida e la summa da las pretensiuns.
 pon pretender dal derschader appellà ch’el envidia ils ulteriurs donnegiads, inditgond a quels las consequenzas giuridicas d’ina omissiun, da
 purtar plant tar el sez entaifer in tschert termin per far valair lur
 pretensiuns. Il derschader appellà sto decider davart la repartiziun da la
-149
-
-Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. da schan. 1976
-(AS 1975 1257 1857 cifra III; BBl 1973 II 1173).
-150 SR 221.229.1
-151 Integrà la segunda e la terza frasa tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi
-il 1. da schan. 2015 (AS 2012 6291, 2013 4669; BBl 2010 8447).
-
-41
-
-741.01
-
-Traffic sin via
-
 prestaziun d’assicuranza sin ils differents donnegiads. En il rom da la
 repartiziun da la prestaziun d’assicuranza ston l’emprim vegnir cuvridas las pretensiuns ch’èn vegnidas fatgas valair entaifer il termin,
 senza resguardar las ulteriuras pretensiuns.
@@ -3014,6 +3021,19 @@ vala exclusivamain per il vehichel duvrà. L’assicurader po prender
 regress sin il possessur, sch’il diever n’era betg admess.152
 4 …153
 
+152
+
+Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da mars 2004
+(AS 2002 2767, 2004 647; BBl 1999 4462).
+153 Abolì tras la cifra I da la LF dals 14 da dec. 2001, con effect dapi il 1. da mars 2004
+(AS 2002 2767, 2004 647; BBl 1999 4462).
+
+43
+
+741.01
+
+Traffic sin via
+
 Art. 68
 Attest
 d’assicuranza,
@@ -3036,19 +3056,6 @@ ed ils numers d’immatriculaziun, uschespert ch’ella ha survegnì l’annunzi
 numers d’immatriculaziun vegnan deponids tar l’autoritad
 cumpetenta, vegnan suspendids ils effects da l’assicuranza. L’autoritad
 communitgescha quai a l’assicurader.154
-
-152
-
-Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da mars 2004
-(AS 2002 2767, 2004 647; BBl 1999 4462).
-153 Abolì tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da mars 2004
-(AS 2002 2767, 2004 647; BBl 1999 4462).
-
-42
-
-741.01
-
-Traffic sin via. L
 
 Art. 68a155
 Decleraziun
@@ -3083,7 +3090,22 @@ cun il possessur dal vehichel che tira.
 per donns che vegnan chaschunads:
 a.
 
+154
+
 dal char annex;
+
+Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
+(AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
+155 Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2014
+(AS 2012 6291, 2013 4669; BBl 2010 8447).
+156 Versiun tenor la cifra I da la LF dals 6 d’oct. 1989, en vigur dapi il 1. da favr. 1991
+(AS 1991 71; BBl 1986 III 209).
+
+44
+
+741.01
+
+Traffic sin via. L
 
 b.
 
@@ -3105,22 +3127,6 @@ corporals dals passagiers sin chars annexs sco er la responsabladad per
 donns chaschunads tranter il vehichel che tira ed il vehichel a motor
 remortgà sa drizzan tenor questa lescha. Per donns materials chaschunads vi dal char annex sto il possessur dal vehichel che tira star bun
 tenor il Dretg d’obligaziuns157.
-
-154
-
-Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
-(AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
-155 Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2014
-(AS 2012 6291, 2013 4669; BBl 2010 8447).
-156 Versiun tenor la cifra I da la LF dals 6 d’oct. 1989, en vigur dapi il 1. da favr. 1991
-(AS 1991 71; BBl 1986 III 209).
-157 SR 220
-
-43
-
-741.01
-
-Traffic sin via
 
 Art. 70158
 Velos
@@ -3152,6 +3158,22 @@ vehichels a motor e cun velos, sch’ellas vegnan valitadas principalmain sin ba
 sveltezza media da passa 50 km/h. Las disposiziuns valan er, sch’il
 traject è serrà per l’ulteriur traffic. Il Cussegl federal po suttametter
 ulteriuras occurrenzas a questas disposiziuns.
+157
+158
+
+SR 220
+Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
+(AS 2011 4925; BBl 2010 4137 4149).
+159 SR 220
+160 Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. da schan. 1976
+(AS 1975 1257 1857 cifra III; BBl 1973 II 1173).
+
+45
+
+741.01
+
+Traffic sin via
+
 2 Applitgond tenor il senn las disposiziuns davart la responsabladad
 
 dals possessurs da vehichels a motor stattan ils organisaturs buns per il
@@ -3168,22 +3190,6 @@ las persunas auxiliaras envers terzas persunas – sco aspectaturs, auters
 utilisaders da la via ed abitants per lung da la via – sto vegnir concludida in’assicuranza. L’autoritad da permissiun fixescha la summa d’assicuranza minimala tenor las circumstanzas; per cursas cun vehichels a
 motor na dastga questa summa dentant betg esser pli bassa che tar
 in’assicuranza ordinaria.161 Ils artitgels 65 e 66 valan tenor il senn.
-158
-
-Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
-(AS 2011 4925; BBl 2010 4137 4149).
-159 SR 220
-160 Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. da schan. 1976
-(AS 1975 1257 1857 cifra III; BBl 1973 II 1173).
-161 Versiun da la segunda frasa tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il
-1. da schan. 2012 (AS 2011 4925; BBl 2010 4137 4149).
-
-44
-
-741.01
-
-Traffic sin via. L
-
 5 Sch’in donn, ch’è vegnì chaschunà durant ina cursa organisada senza
 
 autorisaziun, sto vegnir cuvrì tras l’assicuranza ordinaria dal vehichel a
@@ -3210,6 +3216,24 @@ reglan la Confederaziun ed ils chantuns ils donns chaschunads tras
 vehichels a motor, tras chars annexs e tras velos, per ils quals els ston
 star buns. Els communitgeschan al post d’infurmaziun (art. 79a), tge
 posts ch’èn cumpetents per la regulaziun dals donns.164
+
+161
+
+Versiun da la segunda frasa tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il
+1. da schan. 2012 (AS 2011 4925; BBl 2010 4137 4149).
+162 Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
+(AS 2011 4925; BBl 2010 4137 4149).
+163 Abolì tras la cifra I da la LF dal 1. d’oct. 2010, con effect dapi il 1. da schan. 2012
+(AS 2011 4925; BBl 2010 4137 4149).
+164 Integrà tras la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
+(AS 2003 222; BBl 2002 4397).
+
+46
+
+741.01
+
+Traffic sin via. L
+
 Art. 74165
 Biro naziunal
 d’assicuranza
@@ -3237,23 +3261,6 @@ c.
 coordinar la conclusiun d’assicuranzas da cunfin per vehichels
 a motor ch’entran en Svizra, ma che n’han betg la garanzia
 necessaria tras assicuranzas.
-
-162
-
-Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
-(AS 2011 4925; BBl 2010 4137 4149).
-163 Abolì tras la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
-(AS 2011 4925; BBl 2010 4137 4149).
-164 Integrà tras la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
-(AS 2003 222; BBl 2002 4397).
-165 Versiun tenor la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
-(AS 2003 222; BBl 2002 4397).
-
-45
-
-741.01
-
-Traffic sin via
 
 3 Il Cussegl federal regla:
 
@@ -3290,8 +3297,21 @@ vegnì engulà per il diever.
 
 na dastga adossar naginas grevezzas finanzialas al
 possessur, sche quel n’è betg la culpa da l’enguladitsch dal vehichel.
-Art. 76167
 
+165
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
+(AS 2003 222; BBl 2002 4397).
+166 Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. da schan. 1976
+(AS 1975 1257 1857 cifra III; BBl 1973 II 1173).
+
+47
+
+741.01
+
+Traffic sin via
+
+Art. 76167
 Fond naziunal
 da garanzia
 
@@ -3308,29 +3328,11 @@ a.168 cuvrir la responsabladad per donns che vegnan chaschunads en
 Svizra tras:
 1. vehichels a motor e chars annexs betg eruids u betg assicurads, sch’igl exista in’obligaziun d’assicuranza tenor
 questa lescha,
-166
-
-Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. da schan. 1976
-(AS 1975 1257 1857 cifra III; BBl 1973 II 1173).
-167 Versiun tenor la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
-(AS 2003 222; BBl 2002 4397).
-168 Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
-(AS 2011 4925; BBl 2010 4137 4149).
-
-46
-
-741.01
-
-Traffic sin via. L
-
-2.
-
-ciclists u utilisaders d’urdains sumegliants a vehichels,
+2. ciclists u utilisaders d’urdains sumegliants a vehichels,
 sch’il donnegiader na po betg vegnir eruì u sch’il donn na
 vegn cuvrì ni dal donnegiader ni d’ina assicuranza da
 responsabladad ni d’ina persuna ch’è responsabla per el ni
 d’ina autra assicuranza;
-
 b.
 
 cuvrir la responsabladad per donns che vegnan chaschunads
@@ -3364,7 +3366,24 @@ donnegià po far valair tar in’assicuranza da donns u tar in’assicuranza
 sociala.
 5 En cas da l’alinea 2 litera a po il Cussegl federal:
 
-a.169 obligar il Fond naziunal da garanzia da far pajaments anticipads, sch’il donnegiader n’ha betg in’assicuranza da responsabladad ch’è obligada da pajar u sche la mancanza d’ina tala
+a.169 obligar il Fond naziunal da garanzia da far pajaments anticipads, sch’il donnegiader n’ha betg in’assicuranza da responsa-
+
+167
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
+(AS 2003 222; BBl 2002 4397).
+168 Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
+(AS 2011 4925; BBl 2010 4137 4149).
+169 Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
+(AS 2011 4925; BBl 2010 4137 4149).
+
+48
+
+741.01
+
+Traffic sin via. L
+
+bladad ch’è obligada da pajar u sche la mancanza d’ina tala
 assicuranza è dispitaivla;
 b.
 
@@ -3385,20 +3404,6 @@ execuziun
 
 il gener da la ristga assicurada per cuvrir ils custs tenor ils artitgels 74,
 76, 79a e 79d.171
-
-169
-
-Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
-(AS 2011 4925; BBl 2010 4137 4149).
-170 Integrà tras la cifra I da la LF dals 20 da zer. 1980, en vigur dapi il 1. da schan. 1981
-(AS 1980 1509; BBl 1980 I 477). Vesair er l’art. 108 qua sutvart.
-
-47
-
-741.01
-
-Traffic sin via
-
 2 Il
 
 Biro naziunal d’assicuranza ed il Fond naziunal da garanzia
@@ -3417,6 +3422,25 @@ da responsabladad (art. 73 al. 1) ston pajar la contribuziun, uschenavant che lu
 5 Il Cussegl federal fixescha ils detagls; el regla en spezial las basas
 
 per calcular la contribuziun e la procedura d’approvaziun.
+
+170
+
+Integrà tras la cifra I da la LF dals 20 da zer. 1980, en vigur dapi il 1. da schan. 1981
+(AS 1980 1509; BBl 1980 I 477). Vesair er l’art. 108 qua sutvart.
+171 Versiun tenor la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
+(AS 2003 222; BBl 2002 4397).
+172 Versiun tenor la cifra 10 da l’agiunta da la LF dals 22 da zer. 2007 davart la surveglianza
+dals martgads da finanzas, en vigur dapi il 1. da schan. 2009 (AS 2008 5207; BBl 2006
+2829).
+173 Versiun tenor la cifra I da la LF dals 23 da zer. 1995, en vigur dapi il 1. da schan. 1996
+(AS 1995 5462; BBl 1995 I 49).
+
+49
+
+741.01
+
+Traffic sin via
+
 Art. 76b174
 Disposiziuns
 cuminaivlas per
@@ -3444,15 +3468,6 @@ persunalitad, ch’ellas dovran per ademplir las incumbensas confidadas
 ad ellas.
 4 Il Biro naziunal d’assicuranza ed il Fond naziunal da garanzia pon:
 
-171
-172
-
-173
-174
-175
-
-48
-
 a.
 
 incumbensar lur commembers u terzas persunas d’ademplir lur
@@ -3463,25 +3478,9 @@ b.
 far cunvegnas cun auters biros naziunals d’assicuranza e cun
 auters fonds naziunals da garanzia sco er cun posts esters
 ch’adempleschan incumbensas sumegliantas per facilitar il
-
-Versiun tenor la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
-(AS 2003 222; BBl 2002 4397).
-Versiun tenor la cifra 10 da l’agiunta da la LF dals 22 da zer. 2007 davart la surveglianza
-dals martgads da finanzas, en vigur dapi il 1. da schan. 2009 (AS 2008 5207;
-BBl 2006 2829).
-Versiun tenor la cifra I da la LF dals 23 da zer. 1995, en vigur dapi il 1. da schan. 1996
-(AS 1995 5462; BBl 1995 I 49).
-Integrà tras la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
-(AS 2003 222; BBl 2002 4397).
-Expressiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447). Questa adattaziun è vegnida fatga en tut il text.
-
-741.01
-
-Traffic sin via. L
-
 traffic transcunfinal e per proteger las victimas da traffic en il
 traffic transcunfinal.
+
 5 Il Cussegl federal decretescha disposiziuns davart las incumbensas e
 
 las cumpetenzas dal Biro naziunal d’assicuranza concernent:
@@ -3498,6 +3497,8 @@ Art. 77
 Vehichels betg
 assicurads
 
+174
+
 1 Sch’in chantun consegna documents e numers d’immatriculaziun per
 
 vehichels a motor, senza che l’assicuranza prescritta saja avant maun,
@@ -3506,6 +3507,20 @@ per il donn ch’ils possessurs dals vehichels a motor ston surpigliar.176
 Da medema maniera stat el bun, sch’el tralascha da retrair il document
 dal vehichel ed ils numers d’immatriculaziun entaifer 60 suenter
 l’annunzia da l’assicurader tenor l’artitgel 68 u suenter l’annunzia dal
+
+Integrà tras la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
+(AS 2003 222; BBl 2002 4397).
+175 Expressiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447). Questa adattaziun è vegnida fatga en tut il text.
+176 Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
+(AS 2011 4925; BBl 2010 4137 4149).
+
+50
+
+Traffic sin via. L
+
+741.01
+
 possessur ch’in vehichel saja vegnì mess definitivamain ord circulaziun.177
 2 Il chantun u ses assicurader po prender regress sin il possessur che na
 
@@ -3516,29 +3531,6 @@ prescritta.
 ments da vehichels e da numers d’immatriculaziun tras la Confederaziun.178
 Art. 78179
 Art. 79180
-
-176
-177
-178
-179
-180
-
-Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
-(AS 2011 4925; BBl 2010 4137 4149).
-Versiun da la segunda frasa tenor la cifra I da la LF dals 6 d’oct. 1989, en vigur dapi il
-1. da favr. 1991 (AS 1991 71; BBl 1986 III 209).
-Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
-(AS 2011 4925; BBl 2010 4137 4149).
-Abolì tras la cifra 7 da l’agiunta da la LF dals 20 da mars 1981 davart l’assicuranza d’accidents, en vigur dapi il 1. da schan. 1984 (AS 1982 1676; BBl 1976 III 141).
-Abolì tras la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
-(AS 2003 222; BBl 2002 4397).
-
-49
-
-741.01
-
-Traffic sin via
-
 Art. 79a181
 Post
 d’infurmaziun
@@ -3576,6 +3568,31 @@ Cussegl federal po obligar las instituziuns d’assicuranza tenor
 l’alinea 1 da nominar incumbensads per la regulaziun da donns en
 auters stadis.
 
+177
+178
+179
+180
+181
+182
+
+Versiun da la segunda frasa tenor la cifra I da la LF dals 6 d’oct. 1989, en vigur dapi il
+1. da favr. 1991 (AS 1991 71; BBl 1986 III 209).
+Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
+(AS 2011 4925; BBl 2010 4137 4149).
+Abolì tras la cifra 7 da l’agiunta da la LF dals 20 da mars 1981 davart l’assicuranza d’accidents, con effect dapi il 1. da schan. 1984 (AS 1982 1676; BBl 1976 III 141).
+Abolì tras la cifra I da la LF dals 4 d’oct. 2002, con effect dapi il 1. da favr. 2003
+(AS 2003 222; BBl 2002 4397).
+Integrà tras la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
+(AS 2003 222; BBl 2002 4397).
+Integrà tras la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
+(AS 2003 222; BBl 2002 4397).
+
+51
+
+741.01
+
+Traffic sin via
+
 3 Ils incumbensads per la regulaziun da donns èn persunas natiralas u
 
 giuridicas che represchentan, en lur stadis d’activitad, las instituziuns
@@ -3600,19 +3617,6 @@ esser en cas d’elavurar ils cas en la lingua uffiziala u en las
 linguas uffizialas da lur stadis d’activitad.
 
 5 Els pon lavurar a quint d’ina u da pliras instituziuns d’assicuranza.
-
-181
-
-Integrà tras la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
-(AS 2003 222; BBl 2002 4397).
-182 Integrà tras la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
-(AS 2003 222; BBl 2002 4397).
-
-50
-
-741.01
-
-Traffic sin via. L
 
 Art. 79c183
 Regulaziun
@@ -3644,6 +3648,18 @@ post appellà dal donnegià.
 
 pajar tschains da retard. Ulteriuras pretensiuns dal donnegià restan
 resalvadas.
+
+183
+
+52
+
+Integrà tras la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
+(AS 2003 222; BBl 2002 4397).
+
+741.01
+
+Traffic sin via. L
+
 Art. 79d184
 Post
 d’indemnisaziun
@@ -3673,20 +3689,6 @@ vehichel a motor che na po betg vegnir eruì u dal qual l’assicurader na po be
 2 Naginas pretensiuns envers il post d’indemnisaziun existan, sch’il
 
 donnegià:
-
-183
-
-Integrà tras la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
-(AS 2003 222; BBl 2002 4397).
-184 Integrà tras la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
-(AS 2003 222; BBl 2002 4397).
-
-51
-
-741.01
-
-Traffic sin via
-
 a.
 
 ha instradà en Svizra u a l’exteriur pass giudizials per far valair
@@ -3701,6 +3703,7 @@ Art. 79e185
 Reciprocitad
 
 1 Ils artitgels 79a–79d èn applitgabels envers in auter stadi mo, sche
+
 quest stadis conceda la reciprocitad a la Svizra.
 2 La FINMA publitgescha ina glista dals stadis che concedan la reci-
 
@@ -3715,45 +3718,35 @@ Assicuranza
 obligatorica
 cunter accidents
 
+184
+
+Integrà tras la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
+(AS 2003 222; BBl 2002 4397).
+185 Integrà tras la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
+(AS 2003 222; BBl 2002 4397).
+186 Versiun tenor la cifra 10 da l’agiunta da la LF dals 22 da zer. 2007 davart la surveglianza
+dals martgads da finanzas, en vigur dapi il 1. da schan. 2009 (AS 2008 5207; BBl 2006
+2829).
+187 Versiun tenor la cifra 4 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal
+dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II
+185 910, 1994 V 921, 1999 4523).
+
+53
+
+741.01
+
+Traffic sin via
+
 Als donnegiads ch’èn assicurads tenor la Lescha federala dals 20 da
 mars 1981188 davart l’assicuranza d’accidents èn garantidas las pretensiuns tenor questa lescha.
 Art. 81189
-
 Assicuranza
 militara
-
-185
-186
-
-187
-
-188
-189
-190
-
-52
 
 Sch’ina persuna ch’è assicurada tar l’assicuranza militara vegn
 blessada u mazzada tras in vehichel militar, sto la Confederaziun
 cuvrir il donn exclusivamain tenor la Lescha federala dals 19 da
 zercladur 1992190 davart l’assicuranza militara.
-
-Integrà tras la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. da favr. 2003
-(AS 2003 222; BBl 2002 4397).
-Versiun tenor la cifra 10 da l’agiunta da la LF dals 22 da zer. 2007 davart la surveglianza
-dals martgads da finanzas, en vigur dapi il 1. da schan. 2009 (AS 2008 5207;
-BBl 2006 2829).
-Versiun tenor la cifra 4 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal
-dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-SR 832.20
-Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zer. 1992 davart l’assicuranza
-militara, en vigur dapi il 1. da schan. 1994 (AS 1993 3043; BBl 1990 III 201).
-SR 833.1
-
-741.01
-
-Traffic sin via. L
 
 5. secziun
 
@@ -3783,6 +3776,25 @@ civila.
 2 L’interrupziun da la surannaziun envers la persuna responsabla vala
 
 er envers l’assicurader e viceversa.
+
+188
+189
+
+SR 832.20
+Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zer. 1992 davart l’assicuranza
+militara, en vigur dapi il 1. da schan. 1994 (AS 1993 3043; BBl 1990 III 201).
+190 SR 833.1
+191 Versiun tenor la cifra I da la LF dals 18 da zer. 1993, en vigur dapi il 1. d’avr. 1994
+(AS 1993 3330, 1994 815; BBl 1993 I 805).
+192 Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
+(AS 2011 4925; BBl 2010 4137 4149).
+
+54
+
+Traffic sin via. L
+
+741.01
+
 3 Il dretg da regress tranter las persunas responsablas per in accident
 
 cun vehichels a motor, cun velos u cun urdains sumegliants a vehichels
@@ -3793,35 +3805,6 @@ suenter 2 onns dapi il di che la prestaziun è vegnida furnida cumplainamain e c
 Art. 84195
 Art. 85196
 Art. 86197
-
-191
-192
-193
-194
-195
-196
-197
-
-Versiun tenor la cifra I da la LF dals 18 da zer. 1993, en vigur dapi il 1. d’avr. 1994
-(AS 1993 3330, 1994 815; BBl 1993 I 805).
-Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
-(AS 2011 4925; BBl 2010 4137 4149).
-Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
-(AS 2011 4925; BBl 2010 4137 4149).
-SR 220
-Abolì tras la cifra 17 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en
-chaussas civilas, en vigur dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
-Abolì tras la cifra I lit. d da l’agiunta da la LF dals 18da dec. 1987 davart il dretg
-internaziunal privat, en vigur dapi il 1. da schan. 1989 (AS 1988 1776; BBl 1983 I 263).
-Abolì tras la cifra II 21 da l’agiunta 1 dal Cudesch da procedura civila dals
-19da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-
-53
-
-741.01
-
-Traffic sin via
-
 Art. 87
 Cunvegnas
 
@@ -3849,10 +3832,37 @@ e l’assicuranza
 1 Vehichels a motor cun forzas motoricas pitschnas u cun sveltezzas
 
 Art. 89
+
+193
+194
+195
+196
+197
+198
+
 minimalas e tals che vegnan duvrads darar sin vias publicas po il
 Cussegl federal excluder dal tuttafatg u per part da las disposiziuns da
 quest titel u sche necessari decretar prescripziuns cumplementaras per
 tals.198
+
+Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
+(AS 2011 4925; BBl 2010 4137 4149).
+SR 220
+Abolì tras la cifra 17 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en
+chaussas civilas, con effect dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
+Abolì tras la cifra I lit. d da l’agiunta da la LF dals 18 da dec. 1987 davart il dretg
+internaziunal privat, con effect dapi il 1. da schan. 1989 (AS 1988 1776; BBl 1983 I 263).
+Abolì tras la cifra II 21 da l’agiunta 1 dal Cudesch da procedura civila dals 19
+da dec. 2008, con effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+
+55
+
+741.01
+
+Traffic sin via
+
 2 El decretescha las prescripziuns necessarias davart l’assicuranza per
 
 vehichels cun numers d’immatriculaziun da vendiders d’autos, cun
@@ -3868,22 +3878,6 @@ IVa.200 titel Sistems d’infurmaziun
 1. secziun
 …
 Art. 89a–89h
-
-198
-
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-199 Versiun tenor la cifra 73 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
-200 Integrà tras la cifra I da la LF dals 15 da zer. 2012, secziun 2 en vigur dapi il
-1. da schan. 2013, secziun 3 en vigur dapi il 1. da schan. 2014 (AS 2012 6291, 2013 4669;
-BBl 2010 8447). La secziun 1 n’è betg anc en vigur.
-
-54
-
-741.01
-
-Traffic sin via. L
 
 2. secziun
 Sistem d’infurmaziun davart ils accidents da traffic sin via
@@ -3916,6 +3910,22 @@ vegnidas registradas en connex cun ils accidents da traffic sin via.
 
 ils accidents da traffic sin via ch’èn avant maun tar els, sche quai gida
 ad ademplir incumbensas tenor l’artitgel 89j.
+
+199
+
+Versiun tenor la cifra 73 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur
+dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
+200 Integrà tras la cifra I da la LF dals 15 da zer. 2012, secziun 2 en vigur dapi il
+1. da schan. 2013, secziun 3 en vigur dapi il 1. da schan. 2014 (AS 2012 6291, 2013 4669;
+BBl 2010 8447). La secziun 1 n’è betg anc en vigur. Guardar er las disposiziuns da
+coordinaziun dals art. 89b ed 89e per il 1. da schan. 2018 (AS 2017 6839).
+
+56
+
+741.01
+
+Traffic sin via. L
+
 Art. 89j
 Intent
 
@@ -3964,11 +3974,6 @@ ils protocols da las interrogaziuns;
 g.
 
 ils rapports da denunzia.
-55
-
-741.01
-
-Traffic sin via
 
 Art. 89l
 Elavuraziun
@@ -4007,11 +4012,15 @@ b.
 vegnir surpigliadas en u colliadas cun il sistem d’evaluaziun
 per evaluar ils accidents.
 
+57
+
+741.01
+
+Traffic sin via
+
 Art. 89n
 Organisaziun
 e realisaziun
-
-56
 
 Il Cussegl federal regla:
 a.
@@ -4057,10 +4066,6 @@ j.
 l’organisaziun e la dimensiun da la statistica dals accidents da
 traffic sin via.
 
-741.01
-
-Traffic sin via. L
-
 3. secziun
 Sistem d’infurmaziun davart las controllas
 dal traffic sin via
@@ -4088,10 +4093,23 @@ vegnidas registradas en connex cun las controllas dal traffic sin via.201
 
 trollas dal traffic sin via, sche quai gida ad ademplir incumbensas tenor
 l’artitgel 89p.
+
+201
+
+58
+
+La rectificaziun da la CdR da l’AF dals 6 da matg 2015 concerna mo il text franzos
+(AS 2015 1387).
+
+741.01
+
+Traffic sin via. L
+
 Art. 89p
+Il sistem d’infurmaziun serva ad ademplir las suandantas incumbensas:
+
 Intent
 
-Il sistem d’infurmaziun serva ad ademplir las suandantas incumbensas:
 a.
 
 il sistem da registraziun: gida las autoritads cumpetentas a realisar proceduras administrativas e penalas cunter manischunzs;
@@ -4121,18 +4139,6 @@ las datas dals vehichels participads;
 c.
 
 las datas davart il lieu da la controlla;
-
-201
-
-La rectificaziun da la CdR da l’AF dals 6 da matg 2015 concerna mo il text franzos
-(AS 2015 1387).
-202 SR 0.740.72
-
-57
-
-741.01
-
-Traffic sin via
 
 d.
 
@@ -4175,8 +4181,18 @@ Las datas d’auters sistems d’infurmaziun en il sectur dal traffic sin via
 dastgan:
 a.
 
+202
+
 vegnir surpigliadas en u colliadas cun il sistem da registraziun
 per verifitgar e per cumplettar las unitads da datas;
+
+SR 0.740.72
+
+59
+
+741.01
+
+Traffic sin via
 
 b.
 
@@ -4186,8 +4202,6 @@ per evaluar las controllas.
 Art. 89t
 Organisaziun e
 realisaziun
-
-58
 
 Il Cussegl federal regla:
 a.
@@ -4233,10 +4247,6 @@ j.
 l’organisaziun e la dimensiun da la statistica da las controllas
 dal traffic sin via.
 
-741.01
-
-Traffic sin via. L
-
 V. titel
 
 Disposiziuns penalas
@@ -4263,6 +4273,17 @@ betg resguardar massivamain la sveltezza maximala admessa, cun
 surpassar giagliardamain u cun sa participar temerariamain ad ina
 cursa betg permessa da vehichels a motor, vegn chastià cun in chasti
 da detenziun dad 1 fin 4 onns.
+
+203
+
+60
+
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+
+741.01
+
+Traffic sin via. L
 
 4 L’alinea
 
@@ -4310,20 +4331,6 @@ violaziuns da las reglas da traffic.
 
 e fixar l’utilisaziun dal retgav, main ils custs da reutilisaziun e da
 procedura.
-203
-
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-204 SR 311.0
-205 Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-
-59
-
-741.01
-
-Traffic sin via
-
 Art. 91206
 Manischar en
 in stadi inabel
@@ -4361,6 +4368,24 @@ b.
 è per auters motivs inabel da manischar e maina in vehichel a
 motor.
 
+204
+205
+
+SR 311.0
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+206 Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2014
+(AS 2012 6291, 2013 4669; BBl 2010 8447).
+207 La disp. davart la concentraziun d’alcohol en il flad è applitgabla a partir da l’entrada en
+vigur da l’art. 55 al. 3, 3bis, 6 e 6bis tenor la cifra I da la LF dals 15 da zer. 2012 e da l’O
+da l’AF dals 15 da zer. 2012 davart las limitas d’alcohol en il traffic sin via.
+
+61
+
+741.01
+
+Traffic sin via
+
 Art. 91a208
 Impediment
 da mesiras
@@ -4390,26 +4415,6 @@ en cas d’accident obligaziuns che questa lescha al adossescha.
 
 chastià, tgi che – sco manischunz – ha mazzà u blessà ina persuna en
 in accident da traffic ed è fugì.
-
-206
-
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2014
-(AS 2012 6291, 2013 4669; BBl 2010 8447).
-207 La disp. davart la concentraziun d’alcohol en il flad è applitgabla a partir da l’entrada en
-vigur da l’art. 55 al. 3, 3bis, 6 e 6bis tenor la cifra I da la LF dals 15 da zer. 2012 e da l’O
-da l’AF dals 15 da zer. 2012 davart las limitas d’alcohol en il traffic sin via.
-208 Integrà tras la cifra I da la LF dals 14 da dec. 2001 (AS 2002 2767; BBl 1999 4462).
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-209 Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-
-60
-
-741.01
-
-Traffic sin via. L
-
 Art. 93210
 Vehichels betg
 segirs per il
@@ -4422,6 +4427,8 @@ in chasti da detenziun fin 3 onns u cun in chasti pecuniar. Sch’il
 delinquent agescha per negligientscha, vegn el chastià cun ina multa.
 2 Cun ina multa vegn chastià, tgi che:
 
+208
+
 a.
 
 maina in vehichel, dal qual el sa u po savair, sch’el avess dà
@@ -4433,6 +4440,20 @@ b.
 possessur u en la medema moda sco in possessur e tolerescha
 sapientivamain u per negligientscha il diever dal vehichel che
 na correspunda betg a las prescripziuns.
+
+Integrà tras la cifra I da la LF dals 14 da dec. 2001 (AS 2002 2767; BBl 1999 4462).
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+209 Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+210 Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+
+62
+
+741.01
+
+Traffic sin via. L
 
 Art. 94211
 Enguladitsch
@@ -4468,21 +4489,6 @@ quests cas.
 Art. 95213
 Manischar senza
 autorisaziun
-210
-
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-211 Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-212 SR 311.0
-213 Versiun tenor la cifra I da la LF dal 17da dec. 2010, en vigur dapi il 1. da schan. 2012
-(AS 2011 3267; BBl 2010 3917 3927).
-
-61
-
-741.01
-
-Traffic sin via
 
 1 Cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar
 
@@ -4513,6 +4519,20 @@ e.
 surlascha in vehichel a motor ad in manischunz, dal qual el sa
 u duess savair, sch’el avess dà l’attenziun duida, ch’el n’ha
 betg il permiss necessari.
+
+211
+
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+212 SR 311.0
+213 Versiun tenor la cifra I da la LF dal 17 da dec. 2010, en vigur dapi il 1. da schan. 2012
+(AS 2011 3267; BBl 2010 3917 3927).
+
+63
+
+741.01
+
+Traffic sin via
 
 2 Cun in chasti pecuniar da fin 180 taxas per di vegn chastià, tgi che
 
@@ -4555,10 +4575,6 @@ u senza
 assicuranza da
 responsabladad
 
-214
-
-62
-
 1 Cun ina multa vegn chastià, tgi che:
 
 a.
@@ -4571,13 +4587,6 @@ b.
 
 fa senza permissiun viadis che dovran ina permissiun tenor
 questa lescha;
-
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-
-741.01
-
-Traffic sin via. L
 
 c.
 
@@ -4594,6 +4603,18 @@ collià in chasti pecuniar. En cas levs è il chasti in chasti pecuniar.
 la persuna che dispona en ses lieu dal vehichel, sche la cuntravenziun
 l’era enconuschenta u l’avess pudì esser enconuschenta, sch’ella u el
 avess dà l’attenziun duida.
+
+214
+
+64
+
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+
+741.01
+
+Traffic sin via. L
+
 Art. 97215
 Abus da
 documents
@@ -4638,21 +4659,6 @@ persunas.
 2 Las disposiziuns spezialas dal Cudesch penal svizzer217 na vegnan
 
 betg applitgadas en quests cas.
-
-215
-
-Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
-(AS 2011 4925; BBl 2010 4137 4149).
-216 Rectificaziun da la CdR da l’AF dals 10 da dec. 2013, publitgà ils 27da dec. 2013
-(AS 2013 5577).
-217 SR 311.0
-
-63
-
-741.01
-
-Traffic sin via
-
 Art. 98218
 Signals e
 marcaziuns
@@ -4675,6 +4681,22 @@ d.
 
 plazzescha senza autorisaziun d’ina autoritad in signal u ina
 marcaziun.
+
+215
+
+Versiun tenor la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
+(AS 2011 4925; BBl 2010 4137 4149).
+216 Rectificaziun da la CdR da l’AF dals 10 da dec. 2013, publitgà ils 27 da dec. 2013
+(AS 2013 5577).
+217 SR 311.0
+218 Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+
+65
+
+741.01
+
+Traffic sin via
 
 Art. 98a219
 Avertiments
@@ -4721,24 +4743,9 @@ Art. 99
 Autras
 cuntravenziuns
 
-218
-
 1. Tgi che fa commerzi cun vehichels, cun parts integralas u cun
 accessorics da tals ch’èn suttamess a l’examinaziun dal tip e che na
 correspundan betg al model approvà, vegn chastià cun ina multa.
-
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-219 Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-220 SR 311.0
-
-64
-
-Traffic sin via. L
-
-741.01
-
 2. Il possessur che – suenter avair surpiglià in vehichel a motor u in
 char annex d’in tal d’in auter possessur u suenter avair transferì il lieu
 da staziunament en in auter chantun – na dumonda betg entaifer il
@@ -4749,6 +4756,23 @@ las permissiuns necessaris, vegn chastià cun ina multa.221
 3.bis Tgi che refusa da preschentar als organs da controlla sin dumonda
 ils documents u las permissiuns necessaris, vegn chastià cun ina
 multa.222
+
+219
+
+Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+220 SR 311.0
+221 Versiun tenor la cifra II da la LF dals 6 d’oct. 1995, en vigur dapi il 1. da sett. 1996
+(AS 1996 1075; BBl 1993 III 769).
+222 Integrà tras la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
+(AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
+
+66
+
+Traffic sin via. L
+
+741.01
+
 4. …223
 5. Tgi che imitescha alarms spezials dals pumpiers, da la sanitad, da la
 polizia, da la duana, da la posta da muntogna,
@@ -4771,30 +4795,6 @@ Chastiabladad
 1. Sche questa lescha na fixescha betg explicitamain insatge auter, è
 chastiabel er il malfatg per negligientscha.
 En cas spezialmain levs poi vegnir renunzià da dar il chasti.226
-
-221
-222
-223
-224
-225
-
-Versiun tenor la cifra II da la LF dals 6 d’oct. 1995, en vigur dapi il 1. da sett. 1996
-(AS 1996 1075; BBl 1993 III 769).
-Integrà tras la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
-(AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
-Abolì tras la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
-(AS 2011 4925; BBl 2010 4137 4149).
-Versiun tenor la cifra 14 da l’agiunta da la Lescha da duana dals 18 da mars 2005, en vigur
-dapi il 1. da matg 2007 (AS 2007 1411; BBl 2004 567).
-Integrà tras la cifra I da la LF dals 6 d’oct. 1989, en vigur dapi il 1. da favr. 1991
-(AS 1991 71; BBl 1986 III 209).
-
-65
-
-741.01
-
-Traffic sin via
-
 2. Il patrun u il superiur che ha incità il manischunz dal vehichel a
 motor da commetter in malfatg tenor questa lescha u che n’ha betg
 impedì in tal tenor sias pussaivladads, è suttamess a la medema
@@ -4805,6 +4805,30 @@ sche las circumstanzas giustifitgeschan quai.
 3. Per malfatgs sin viadis d’emprender a manischar è responsabel
 l’accumpagnader, sch’el ha violà las obligaziuns ch’el aveva obtegnì
 cun surpigliar l’accumpagnament.
+
+223
+224
+225
+226
+227
+
+Abolì tras la cifra I da la LF dal 1. d’oct. 2010, con effect dapi il 1. da schan. 2012
+(AS 2011 4925; BBl 2010 4137 4149).
+Versiun tenor la cifra 14 da l’agiunta da la Lescha da duana dals 18 da mars 2005, en vigur
+dapi il 1. da matg 2007 (AS 2007 1411; BBl 2004 567).
+Integrà tras la cifra I da la LF dals 6 d’oct. 1989, en vigur dapi il 1. da favr. 1991
+(AS 1991 71; BBl 1986 III 209).
+Versiun da la segunda frasa tenor la cifra I da la LF dal 14 da dec. 2001, en vigur dapi il
+1. da schan. 2005 (AS 2002 2767, 2004 2849; BBl 1999 4462).
+Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
+(AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
+
+67
+
+741.01
+
+Traffic sin via
+
 Il scolar d’autoscola è responsabel, sch’el avess pudì evitar ina
 cuntravenziun tenor il stadi da sia scolaziun.
 4. Sch’il manischunz d’in auto da pumpiers, da sanitad, da polizia u da
@@ -4831,22 +4855,6 @@ betg a la giurisdicziun penala estra.
 
 dentant betg in chasti da detenziun, sch’il dretg dal lieu dal malfatg na
 prevesa betg in tal.
-
-226
-
-Versiun da la segunda frasa tenor la cifra I da la LF dal 14 da dec. 2001, en vigur dapi il
-1. da schan. 2005 (AS 2002 2767, 2004 2849; BBl 1999 4462).
-227 Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
-(AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
-228 Versiun tenor la cifra 4 da l’agiunta da la LF dals 18 da mars 2016, en vigur dapi il
-1. d’avust 2016 (AS 2016 2429; BBl 2015 2883).
-
-66
-
-741.01
-
-Traffic sin via. L
-
 Art. 102229
 Relaziun cun
 autras leschas
@@ -4865,10 +4873,25 @@ persecuziun
 penala, controlla
 da chastis
 
+228
+
 1 Il Cussegl federal po ordinar ina multa per surpassaments da las
 
 prescripziuns executivas ch’el ha prendì tar questa lescha.
 2 La persecuziun penala è chaussa dals chantuns.
+
+Versiun tenor la cifra 4 da l’agiunta da la LF dals 18 da mars 2016, en vigur dapi il
+1. d’avust 2016 (AS 2016 2429; BBl 2015 2883).
+229 Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
+(AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
+230 SR 311.0
+
+68
+
+741.01
+
+Traffic sin via. L
+
 3 Il Cussegl federal po decretar prescripziuns davart la controlla da
 
 chastis per decisiuns che n’èn betg inscrittas en il register penal
@@ -4902,12 +4925,6 @@ automatisà da vehichels e da possessurs da vehichels (MOFIS).
 vehichels
 2 Il register serva ad ademplir las suandantas incumbensas legalas:
 
-229
-230
-231
-232
-233
-
 a.
 
 controlla da l’admissiun al traffic, da l’assicuranza da vehichel,
@@ -4916,21 +4933,6 @@ dal pajament da dazi e dal pajament da taglia tenor LTAut233;
 b.
 
 far la statistica da vehichels;
-
-Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
-(AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
-SR 311.0
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-Integrà tras la cifra I da la LF dals 18 da zer. 1999, en vigur dapi il 1. d’oct. 2003
-(AS 2000 2795, 2003 3368; BBl 1997 IV 1293).
-SR 641.51
-
-67
-
-741.01
-
-Traffic sin via
 
 c.234 identificaziun dal possessur, protecziun da las victimas da
 traffic e retschertga da persunas u da vehichels;
@@ -4943,7 +4945,31 @@ e.235 execuziun da la reducziun da las emissiuns da CO2 tar ils autos
 da persunas.
 3 Il register cuntegna tut ils vehichels ch’èn admess actualmain e ch’èn
 
-vegnids admess pli baud en Svizra, ils nums, las datas da naschientscha, las adressas ed ils stadis d’origin dals possessurs sco er indicaziuns davart lur assicuranza da responsabladad.236
+vegnids admess pli baud en Svizra, ils nums, las datas da naschien-
+
+231
+232
+233
+234
+235
+
+Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+Integrà tras la cifra I da la LF dals 18 da zer. 1999, en vigur dapi il 1. d’oct. 2003
+(AS 2000 2795, 2003 3368; BBl 1997 IV 1293).
+SR 641.51
+Versiun tenor la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. d’oct. 2003
+(AS 2003 222 3368; BBl 2002 4397).
+Integrà tras la cifra II da la LF dals 18 da mars 2011, en vigur dapi il 1. da matg 2012
+(AS 2012 351; BBl 2010 973).
+
+69
+
+741.01
+
+Traffic sin via
+
+tscha, las adressas ed ils stadis d’origin dals possessurs sco er indicaziuns davart lur assicuranza da responsabladad.236
 4 Ultra da l’uffizi federal ch’è cumpetent per manar il register elavuran
 
 las suandantas autoritads las datas da persunas e da vehichels en il
@@ -4975,35 +5001,6 @@ uschenavant che quai è necessari per ademplir lur incumbensas. Quests dus èn a
 questa lescha da dar vinavant datas dal register a terzas persunas;
 d.238 ils organs da polizia e da duana ed il Servetsch d’infurmaziun
 da la Confederaziun (SIC)239, da las datas necessarias per la
-234
-235
-236
-237
-238
-
-239
-
-68
-
-Versiun tenor la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. d’oct. 2003
-(AS 2003 222 3368; BBl 2002 4397).
-Integrà tras la cifra II da la LF dals 18 da mars 2011, en vigur dapi il 1. da matg 2012
-(AS 2012 351; BBl 2010 973).
-Versiun tenor la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. d’oct. 2003
-(AS 2003 222 3368; BBl 2002 4397).
-Versiun tenor la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. d’oct. 2003
-(AS 2003 222 3368; BBl 2002 4397).
-Versiun tenor la cifra I 7 da l’Ordinaziun dals 12da dec. 2008 davart l’adattaziun da disp.
-legalas pervia dal transferiment da las unitads d’infurmaziun dal Servetsch d’analisa e
-prevenziun al DDPS, en vigur dapi il 1. da schan. 2009 (AS 2008 6261).
-Expressiun tenor la cifra I 8 da l’Ordinaziun dals 4da dec. 2009 davart l’adattaziun da
-disposiziuns legalas pervia da la creaziun dal Servetsch d’infurmaziun da la Confederaziun, en vigur dapi il 1. da schan. 2010 (AS 2009 6921). Questa midada è vegnida
-resguardada en l’entir decret.
-
-741.01
-
-Traffic sin via. L
-
 controlla da l’admissiun al traffic, da l’identificaziun dal possessur e da sia assicuranza sco er da la retschertga da persunas
 u da vehichels;
 e.
@@ -5016,8 +5013,35 @@ las emissiuns da CO2 tar ils autos da persunas.
 6 Il Cussegl federal fixescha ils detagls, en spezial:
 
 a.
+236
+237
+238
+
+239
+
+240
+
+70
 
 la responsabladad per l’elavuraziun da las datas;
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. d’oct. 2003
+(AS 2003 222 3368; BBl 2002 4397).
+Versiun tenor la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. d’oct. 2003
+(AS 2003 222 3368; BBl 2002 4397).
+Versiun tenor la cifra I 7 da l’O dals 12 da dec. 2008 davart l’adattaziun da disp. legalas
+pervia dal transferiment da las unitads d’infurmaziun dal Servetsch d’analisa e prevenziun
+al DDPS, en vigur dapi il 1. da schan. 2009 (AS 2008 6261).
+Expressiun tenor la cifra I 8 da l’O dals 4 da dec. 2009 davart l’adattaziun da disposiziuns
+legalas pervia da la creaziun dal Servetsch d’infurmaziun da la Confederaziun, en vigur
+dapi il 1. da schan. 2010 (AS 2009 6921). Questa midada è vegnida resguardada en l’entir
+decret.
+Integrà tras la cifra II da la LF dals 18 da mars 2011, en vigur dapi il 1. da matg 2012
+(AS 2012 351; BBl 2010 973).
+
+741.01
+
+Traffic sin via. L
 
 b.
 
@@ -5071,23 +5095,6 @@ c.
 
 far la statistica da mesiras administrativas.
 
-240
-
-Integrà tras la cifra II da la LF dals 18 da mars 2011, en vigur dapi il 1. da matg 2012
-(AS 2012 351; BBl 2010 973).
-241 Versiun tenor la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. d’oct. 2003
-(AS 2003 222 3368; BBl 2002 4397).
-242 Integrà tras la cifra I da la LF dals 18 da zer. 1999, en vigur dapi il 1. da schan. 2001
-(AS 2000 2795; BBl 1997 IV 1293).
-243 Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1.da dec. 2005
-(AS 2002 2767, 2004 5053 art. 1 al. 2; BBl 1999 4462).
-
-69
-
-741.01
-
-Traffic sin via
-
 3 Il register cuntegna tut las mesiras administrativas ch’èn vegnidas
 
 disponidas d’autoritads svizras u d’autoritads estras cunter persunas
@@ -5112,6 +5119,23 @@ abgiudicaziun da permiss da manischar esters;
 e.
 
 avertiment;
+
+241
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 2002, en vigur dapi il 1. d’oct. 2003
+(AS 2003 222 3368; BBl 2002 4397).
+242 Integrà tras la cifra I da la LF dals 18 da zer. 1999, en vigur dapi il 1. da schan. 2001
+(AS 2000 2795; BBl 1997 IV 1293).
+243 Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da dec. 2005
+(AS 2002 2767, 2004 5053 art. 1 al. 2; BBl 1999 4462).
+244 Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da favr. 2005
+(AS 2002 2767, 2004 5053 art. 1 al. 2; BBl 1999 4462).
+
+71
+
+741.01
+
+Traffic sin via
 
 f.
 
@@ -5147,14 +5171,6 @@ giudizialas prender invista dal register sin basa d’ina procedura
 d’invista.
 6 Il Cussegl federal fixescha ils detagls, en spezial:
 
-244
-245
-246
-247
-248
-
-70
-
 a.
 
 la responsabladad per l’elavuraziun da las datas;
@@ -5167,21 +5183,6 @@ da tegnair en salv quellas;
 c.
 
 la procedura da communitgar las datas;
-
-Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da favr. 2005
-(AS 2002 2767, 2004 5053 art. 1 al. 2; BBl 1999 4462).
-Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1.da dec. 2005
-(AS 2002 2767, 2004 5053 art. 1 al. 2; BBl 1999 4462).
-Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1.da dec. 2005
-(AS 2002 2767, 2004 5053 art. 1 al. 2; BBl 1999 4462).
-Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1.da dec. 2005
-(AS 2002 2767, 2004 5053 art. 1 al. 2; BBl 1999 4462).
-Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1.da dec. 2005
-(AS 2002 2767, 2004 5053 art. 1 al. 2; BBl 1999 4462).
-
-741.01
-
-Traffic sin via. L
 
 d.
 
@@ -5209,8 +5210,25 @@ la segirezza da las datas.
 Cussegl federal po permetter ad autoritads dal Principadi da
 Liechtenstein, che adempleschan incumbensas tenor ils alineas 4 e 5,
 la participaziun da manar e da duvrar il register.
-Art. 104c249
 
+245
+
+Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da dec. 2005
+(AS 2002 2767, 2004 5053 art. 1 al. 2; BBl 1999 4462).
+246 Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da dec. 2005
+(AS 2002 2767, 2004 5053 art. 1 al. 2; BBl 1999 4462).
+247 Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da dec. 2005
+(AS 2002 2767, 2004 5053 art. 1 al. 2; BBl 1999 4462).
+248 Versiun tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da dec. 2005
+(AS 2002 2767, 2004 5053 art. 1 al. 2; BBl 1999 4462).
+
+72
+
+741.01
+
+Traffic sin via. L
+
+Art. 104c249
 Register
 d’autorisaziuns
 da manischar
@@ -5260,19 +5278,8 @@ procedura d’invista:
 
 a.
 
-249
-
 las polizias da traffic ed ils organs da duana da las datas ch’èn
 necessarias per controllar l’autorisaziun da manischar;
-
-Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. d’avr. 2003
-(AS 2002 2767; BBl 1999 4462).
-
-71
-
-741.01
-
-Traffic sin via
 
 b.
 
@@ -5290,6 +5297,19 @@ b.
 
 il catalog da las datas che ston vegnir registradas ed ils termins
 da tegnair en salv quellas;
+
+249
+
+Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. d’avr. 2003
+(AS 2002 2767; BBl 1999 4462).
+250 Integrà tras la cifra II 11 da l’agiunta da la LF dals 25 da sett. 2015 davart il servetsch
+d’infurmaziun, en vigur dapi il 1. da sett. 2017 (AS 2017 4095; BBl 2014 2105).
+
+73
+
+741.01
+
+Traffic sin via
 
 c.
 
@@ -5357,20 +5377,7 @@ infurmaziun da la publicitad davart las datas da tips da vehichels.
 
 a.
 
-250
-
 ils tips da vehichels ch’èn permess en Svizra;
-
-Integrà tras la cifra II 11 da l’agiunta da la LF dals 25 da sett. 2015 davart il servetsch
-d’infurmaziun, en vigur dapi il 1. da sett. 2017 (AS 2017 4095; BBl 2014 2105).
-251 Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da favr. 2005
-(AS 2002 2767, 2004 5053 art. 1 al. 1; BBl 1999 4462).
-
-72
-
-741.01
-
-Traffic sin via. L
 
 b.
 
@@ -5392,6 +5399,17 @@ l’admissiun da vehichels sco er ils posts ch’èn designads per
 realisar las controllas uffizialas da vehichels;
 
 b.252 ils organs da polizia e da duana sco er il servetsch d’infurmaziun da la Confederaziun.
+251
+
+74
+
+Integrà tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il 1. da favr. 2005
+(AS 2002 2767, 2004 5053 art. 1 al. 1; BBl 1999 4462).
+
+741.01
+
+Traffic sin via. L
+
 5 Il Cussegl federal fixescha ils detagls, en spezial:
 
 a.
@@ -5451,19 +5469,6 @@ betg admessas.
 auter chantun, pon vegnir suttamess a la taglia en il nov chantun da
 staziunament a partir da quel di, al qual els vegnan u avessan stuì
 vegnir munids cun il document dal vehichel e cun ils numers d’immatriculaziun dal nov chantun da staziunament. L’anteriur chantun da
-
-252
-
-Versiun tenor la cifra I 7 da l’Ordinaziun dals 12da dec. 2008 davart l’adattaziun da
-disposiziuns legalas pervia dal transferiment da las unitads d’infurmaziun dal Servetsch
-d’analisa e prevenziun al DDPS, en vigur dapi il 1. da schan. 2009 (AS 2008 6261).
-
-73
-
-741.01
-
-Traffic sin via
-
 staziunament sto restituir las taglias ch’eran vegnidas incassadas per
 ina perioda posteriura a quest termin.253
 3 …254
@@ -5476,6 +5481,22 @@ Confederaziun èn libers da taglia e da taxas.
 da taxas inizialas sin vehichels a motor esters è
 resalvà a la Confederaziun. Davart l’introducziun da talas taxas decida
 il Cussegl federal.
+
+252
+
+Versiun tenor la cifra I 7 da l’O dals 12 da dec. 2008 davart l’adattaziun da disposiziuns
+legalas pervia dal transferiment da las unitads d’infurmaziun dal Servetsch d’analisa e
+prevenziun al DDPS, en vigur dapi il 1. da schan. 2009 (AS 2008 6261).
+253 Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+254 Abolì tras la cifra I da la LF dal 1. d’oct. 2010, con effect dapi il 1. da schan. 2012
+(AS 2011 4925; BBl 2010 4137 4149).
+
+75
+
+741.01
+
+Traffic sin via
 
 6 Suenter avair consultà ils chantuns fixescha il Cussegl federal las
 
@@ -5513,23 +5534,6 @@ da la reglamentaziun legala.
 po il Cussegl federal reglar la cumpetenza da las autoritads en moda
 divergenta e prevair las ulteriuras excepziuns da questa lescha, las
 qualas resultan da las usanzas da dretg internaziunal.
-253
-
-Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-254 Abolì tras la cifra I da la LF dal 1. d’oct. 2010, en vigur dapi il 1. da schan. 2012
-(AS 2011 4925; BBl 2010 4137 4149).
-255 Versiun da la segunda frasa tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il
-1. d’avr. 2003 (AS 2002 2767; BBl 1999 4462).
-256 Abolì la segunda e la terza frasa tras la cifra I da la LF dals 14 da dec. 2001, en vigur dapi
-il 1. d’avr. 2003 (AS 2002 2767; BBl 1999 4462).
-
-74
-
-741.01
-
-Traffic sin via. L
-
 7 …257
 8 Il Cussegl federal po scumandar, contingentar, suttametter a l’obli-
 
@@ -5537,6 +5541,24 @@ gaziun da dumandar ina permissiun ubain suttametter ad autras restricziuns ils v
 ordinescha talas mesiras envers vehichels svizzers e lur manischunzs u
 applitgescha prescripziuns da traffic pli rigurusas che per ses agens
 vehichels e lur manischunzs.258
+
+255
+
+Versiun da la segunda frasa tenor la cifra I da la LF dals 14 da dec. 2001, en vigur dapi il
+1. d’avr. 2003 (AS 2002 2767; BBl 1999 4462).
+256 Abolì la segunda e la terza frasa tras la cifra I da la LF dals 14 da dec. 2001, con effect
+dapi il 1. d’avr. 2003 (AS 2002 2767; BBl 1999 4462).
+257 Abolì tras la cifra I da la LF dals 15 da zer. 2012, con effect dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+258 Integrà tras la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
+(AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
+
+76
+
+741.01
+
+Traffic sin via. L
+
 9 … 259
 10 Il Cussegl federal po suttametter l’execuziun da tschertas lavurs vi
 da vehichels ad in’obligaziun da dumandar ina permissiun, uschenavant che la segirezza dal traffic u la protecziun da l’ambient pretendan
@@ -5570,32 +5592,6 @@ dals examens che stattan en connex cun quai. Il Departament federal
 per ambient, traffic, energia e communicaziun po surpigliar midadas
 da las regulaziuns tecnicas da tals contracts, sch’il dretg svizzer na sto
 betg vegnir adattà. El po er surpigliar midadas da las annexas a la
-
-257
-258
-259
-
-260
-261
-
-Abolì tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-Integrà tras la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
-(AS 1975 1257 1268 art. 1; BBl 1973 II 1173).
-Integrà tras la cifra I da la LF dals 6 d’oct. 1989 (AS 1991 71; BBl 1986 III 209). Abolì
-tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-Integrà tras la cifra I da la LF dals 18 da zer. 1993, en vigur dapi il 1. d’avr. 1994
-(AS 1993 3330, 1994 815; BBl 1993 I 805).
-Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
-(AS 2012 6291; BBl 2010 8447).
-
-75
-
-741.01
-
-Traffic sin via
-
 Convenziun europeica dals 30 da settember 1957262 davart il transport
 internaziunal da martganzia privlusa sin via.
 3 Il Cussegl federal po far contracts cun stadis esters davart il barat
@@ -5609,6 +5605,23 @@ chastis da detenziun.
 
 tenstein davart l’utilisaziun dal Sistem d’infurmaziun per l’admissiun a
 la circulaziun (SIAC).
+259
+
+Integrà tras la cifra I da la LF dals 6 d’oct. 1989 (AS 1991 71; BBl 1986 III 209). Abolì
+tras la cifra I da la LF dals 15 da zer. 2012, con effect dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+260 Integrà tras la cifra I da la LF dals 18 da zer. 1993, en vigur dapi il 1. d’avr. 1994
+(AS 1993 3330, 1994 815; BBl 1993 I 805).
+261 Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013
+(AS 2012 6291; BBl 2010 8447).
+262 SR 0.741.621
+
+77
+
+741.01
+
+Traffic sin via
+
 Art. 107
 Disposiziuns
 finalas
@@ -5635,34 +5648,6 @@ Art. 10 al. 3, 104–107: 1. d’october 1959266
 Art. 58–75, 77–89, 96, 97, 99 cifra 4: 1. da schaner 1960267
 Art. 8, 9, 93, 100, 101, 103: 1. da november 1960268
 Art. 10 al. 1, 2, 4, art. 95, 99 cifra 3: 1. da december 1960269
-
-262
-263
-264
-265
-266
-267
-268
-269
-
-76
-
-SR 0.741.621
-[CRLF 7 595 614; AS 1948 531, 1949 II 1491 art. 4, 1960 1157 art. 28 al. 1 cifra 1, 1308
-art. 4 al. 6, 1962 1364 art. 99 al. 3]
-Integrà tras la cifra I da la LF dals 20 da zer. 1980, en vigur dapi il 1. da schan. 1981
-(AS 1980 1509; BBl 1980 I 477).
-Quest art. ha ussa ina nova versiun.
-Cifra 4 dal COCF dals 25 d’avust 1959 (AS 1959 715).
-Art. 61 al. 1 da l’Ordinaziun dals 20 da nov. 1959 (SR 741.31). Vesair dentant ils art. 71
-al. 1 e 73 al. 1 da questa ordinaziun.
-Art. 29 al. 1 lit. a ed art. 30 dal COCF dals 21 d’oct. 1960 (AS 1960 1157).
-Art. 4 al. 1 dal COCF dals 8 da nov. 1960 (AS 1960 1308).
-
-Traffic sin via. L
-
-741.01
-
 Tut las ulteriuras disposiziuns senza art. 12: 1. da schaner 1963270
 Art. 12: 1. da mars 1967271
 
@@ -5674,6 +5659,37 @@ d’assicuranza n’han nagin effect.
 2 Ils contracts d’assicuranza ston vegnir adattads fin la fin da l’onn d’assicuranza a
 
 l’artitgel 63 alinea 3 litera a midà.
+
+263
+264
+265
+266
+267
+268
+269
+270
+271
+272
+
+78
+
+[CRLF 7 595 614; AS 1948 531, 1949 II 1491 art. 4, 1960 1157 art. 28 al. 1 cifra 1, 1308
+art. 4 al. 6, 1962 1364 art. 99 al. 3]
+Integrà tras la cifra I da la LF dals 20 da zer. 1980, en vigur dapi il 1. da schan. 1981
+(AS 1980 1509; BBl 1980 I 477).
+Quest art. ha ussa ina nova versiun.
+Cifra 4 dal COCF dals 25 d’avust 1959.
+Art. 61 al. 1 da l’O dals 20 da nov. 1959 (SR 741.31). Vesair dentant ils art. 71 al. 1 e 73
+al. 1 da questa O.
+Art. 29 al. 1 lit. a ed art. 30 dal COCF dals 21 d’oct. 1960 (AS 1960 1157).
+Art. 4 al. 1 dal COCF dals 8 da nov. 1960 (AS 1960 1308).
+Art. 99 al. 2 da l’O dals 13 da nov. 1962 (SR 741.11).
+Art. 14 al. 1 dal COCF dals 22 da nov. 1966 (AS 1966 1493).
+AS 1995 5462; BBl 1995 I 49.
+
+Traffic sin via. L
+
+741.01
 
 Disposiziuns finalas da la midada dals 14 da december 2001273
 1 Tenor las prescripziuns da questa midada vegni giuditgà – suenter sia entrada en
@@ -5691,26 +5707,20 @@ Versiun originala da l’art. 25 al. 3 lit. e274
 
 e.
 
-270
-271
-272
 273
 274
 
 l’instrucziun da traffic per manischunzs d’in vehichel a motor e ciclists che
 surpassan repetidamain las reglas da traffic.
 
-Art. 99 al. 2 da l’Ordinaziun dals 13 da nov. 1962 (SR 741.11).
-Art. 14 al. 1 dal COCF dals 22 da nov. 1966 (AS 1966 1493).
-AS 1995 5462; BBl 1995 I 49.
 AS 2002 2767, 2004 2849 5053; BBl 1999 4462.
 Vala fin tar l’entrada en vigur da l’artitgel 16e da la cifra I da la midada dals
 15 da zer. 2012 (AS 2016 2307).
 
-77
+79
 
 741.01
 
-78
+80
 
 Traffic sin via
