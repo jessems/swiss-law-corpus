@@ -4,8 +4,8 @@ sr: "412.101.220.80"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/866"
 title: "Ordinanza della SEFRI del 1° novembre 2013 sulla formazione professionale di base Campo professionale «Costruzione delle vie di traffico» con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/866/20140101/it/xml/fedlex-data-admin-ch-eli-cc-2013-866-20140101-it-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/866/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2013-866-20180101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Campo professionale «Costruzione delle vie di traffico» <br>con attestato federale di capacità (AFC)
 
-del 1° novembre 2013 (Stato 1° gennaio 2014)
+del 1° novembre 2013 (Stato 1° gennaio 2018)
 
 | 51416 | Costruttrice di binari AFC/Costruttore di binari AFC |
 |---|---|
@@ -40,11 +40,11 @@ del 1° novembre 2013 (Stato 1° gennaio 2014)
 |  | **Strassenbauerin EFZ/Strassenbauer EFZ** |
 |  | **Constructrice de routes CFC/Constructeur de routes CFC** |
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con la Segreteria di Stato dell’economia (SECO),
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge federale del 13 dicembre 2002[^1] sulla formazione professionale (LFPr),<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr),<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007 sulla protezione dei giovani lavoratori (OLL 5)[^3],
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:
+ordina:[^4]
 
 # Sezione 1: Oggetto e durata
 
@@ -147,25 +147,17 @@ La formazione prevede, nei seguenti campi di competenze operative, le competenze
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 5
+###### Art. 5[^5]
 
-<sup>1</sup> All’inizio e durante la formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo, pittogrammi, segnaletica) in questi tre settori.
+<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
+<sup>2</sup> Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
 
-<sup>3</sup> Tutti i luoghi di formazione educano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
+<sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup>
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
-In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività qui di seguito elencate:
-
-- a. lavori che si effettuano con macchine, equipaggiamenti o attrezzi che presentano rischi di incidenti che presumibilmente i giovani, per mancanza di sicurezza o per scarsa esperienza o formazione, non possono individuare o prevenire;
-- b. lavori che comportano un notevole pericolo d’incendio, di esplosione, di infortunio, di malattia o di intossicazione;
-- c. lavori che si effettuano sottoterra, sott’acqua, ad altezze pericolose, in spazi ristretti o che comportano il rischio di crolli;
-- d. lavori che espongono i giovani a effetti fisici pericolosi per la salute, segnatamente radiazioni ionizzanti, lavori che espongono al freddo o al caldo o a un’umidità eccessivi, lavori che espongono a forti rumori, urti, vibrazioni o scosse;
-- e. lavori che espongono i giovani ad agenti chimici pericolosi per la salute.
-
-<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone vengano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate nel piano di formazione sotto forma di obiettivi di valutazione concernenti la sicurezza sul lavoro e la protezione della salute.
+<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
 # Sezione 4: Durata della formazione in ciascun luogo di formazione e lingua d’insegnamento
 
@@ -190,7 +182,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammesse deroghe minime al numero di lezioni prescritte per anno di formazione in un campo di competenze operative.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>4</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
 
@@ -388,7 +380,7 @@ Nella procedura di qualificazione con esame finale vengono esaminate le competen
 | 1 | organizzazione del lavoro e garanzia della sicurezza sul lavoro, protezione della salute e dell’ambiente esecuzione di lavori generici nel campo «Costruzione delle vie di traffico» | 60 min. |  | 30 % |
 | 2 | esecuzione di lavori specifici per la professione | 60 min. | 30 min. | 70 % |
 
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -470,7 +462,7 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 
 # Sezione 10: Sviluppo della qualità e organizzazione
 
-###### Art. 23 Commissione svizzera per lo sviluppo professionale e la qualità della formazione del campo professionale «Costruzione delle vie di traffico».
+###### Art. 23 Commissione svizzera per lo sviluppo professionale e la qualità della formazione del campo professionale «Costruzione delle vie di traffico»
 
 <sup>1</sup>
 
@@ -514,7 +506,7 @@ Essa ha in particolare i seguenti compiti:
 
 ###### Art. 25 Diritto previgente: abrogazione
 
-<sup>1</sup> È abrogata l’ordinanza della SEFRI del 18 dicembre 2007[^6] sulla formazione professionale di base nel campo professionale «Costruzione delle vie di traffico».
+<sup>1</sup> È abrogata l’ordinanza della SEFRI del 18 dicembre 2007[^8] sulla formazione professionale di base nel campo professionale «Costruzione delle vie di traffico».
 
 <sup>2</sup> È revocata l’approvazione del piano di formazione del 18 dicembre 2007 nel campo professionale «Costruzione delle vie di traffico».
 
@@ -533,6 +525,8 @@ Essa ha in particolare i seguenti compiti:
 [^1]: RS 412.10
 [^2]: RS 412.101
 [^3]: RS 822.115
-[^4]: RS 412.101.241
-[^5]: RS 412.101.241
-[^6]: RS 412.101.220.80
+[^4]: Nuovo testo giusta il n. I 55 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta il n. II 55 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: RS 412.101.241
+[^7]: RS 412.101.241
+[^8]: RS 412.101.220.80
