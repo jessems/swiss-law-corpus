@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "221.2"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2015-03-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/221.2/versions/4366/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/221.2/versions/4648/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16432"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Zivilprozessordnung
 
 (EG ZPO)
 
-Vom 10.03.2010 (Stand 01.03.2015)
+Vom 10.03.2010 (Stand 01.01.2018)
 
 Der Kantonsrat von Solothurn
 
@@ -69,18 +69,25 @@ beschliesst:
 
 <sup>3</sup> Sie stellen die Bescheinigung über die Rechtskraft eines Urteils aus.
 
-###### § 6 3. Summarisches Verfahren[^6]
+###### § 5<sup>bis</sup>\* 2<sup>bis</sup>. Unterzeichnung der gerichtlichen Entscheide
+
+<sup>1</sup> Gerichtliche Entscheide werden wie folgt unterzeichnet:
+
+- a) Endentscheide sowie Zwischenentscheide gemäss Artikel 237 ZPO[^6]: von einem Mitglied des Gerichts und vom Gerichtsschreiber oder von der Gerichtsschreiberin;
+- b) andere Entscheide, wie verfahrensleitende Verfügungen: von einem Mitglied des Gerichts oder von einem Gerichtsschreiber oder von einer Gerichtsschreiberin.
+
+###### § 6 3. Summarisches Verfahren[^7]
 
 <sup>1</sup> In folgenden Fällen gilt das summarische Verfahren gemäss ZPO:
 
-- a) Schweizerisches Zivilgesetzbuch (ZGB)[^7]:
+- a) Schweizerisches Zivilgesetzbuch (ZGB)[^8]:
   -  Losbildung bei der Erbteilung (Art. 611 Abs. 2);
   -  Anordnung der Art der Versteigerung von Erbschaftssachen (Art. 612 Abs. 3);
   -  Anordnung der Inventaraufnahme bei der Nutzniessung (Art. 763);
   -  Hinterlegung von geschuldeten Beträgen durch den Grundpfandschuldner (Art. 861 Abs. 2);
   -  …
   -  Berichtigung von Grundbucheintragungen (Art. 977).
-- b) Obligationenrecht (OR)[^8]:
+- b) Obligationenrecht (OR)[^9]:
   -  Sicherheitsleistung bei der Schuldübernahme (Art. 175 Abs. 3);
   -  Anordnung der Untersuchung des Tieres bei Gewährsmängeln (Art. 202 Abs. 1);
   -  Feststellung des Tatbestandes und Anordnung betreffend den Verkauf bei Bemängelung übersandter Sachen (Art. 204 Abs. 2 und 3);
@@ -92,7 +99,7 @@ beschliesst:
 
 ###### § 7 4. Instruktionsrichter und Instruktionsrichterinnen
 
-<sup>1</sup> Vorsitz hat der Instruktionsrichter oder die Instruktionsrichterin. In Verfahren vor dem Obergericht gilt § 34 des Gesetzes über die Gerichtsorganisation (GO)[^9].
+<sup>1</sup> Vorsitz hat der Instruktionsrichter oder die Instruktionsrichterin. In Verfahren vor dem Obergericht gilt § 34 des Gesetzes über die Gerichtsorganisation (GO)[^10].
 
 <sup>2</sup> Er oder sie leitet den Schriftenwechsel, bereitet das Verfahren vor und entscheidet in den folgenden Fällen:
 
@@ -120,7 +127,7 @@ beschliesst:
 
 ###### § 10 c) Festsetzung der Entschädigung des unentgeltlichen Rechtsbeistands
 
-<sup>1</sup> Das zuständige Gericht setzt die Entschädigung des unentgeltlichen Rechtsbeistands nach dem Gebührentarif[^10] fest.
+<sup>1</sup> Das zuständige Gericht setzt die Entschädigung des unentgeltlichen Rechtsbeistands nach dem Gebührentarif[^11] fest.
 
 <sup>2</sup> Wird nach Gewährung der unentgeltlichen Rechtspflege auf die Einreichung einer Klage verzichtet, setzt das Gericht, das die unentgeltliche Rechtspflege bewilligt hat, die Entschädigung des unentgeltlichen Rechtsbeistands nur fest, wenn dieser innert Jahresfrist seit Bestellung darum nachsucht. Gerichtskosten werden keine erhoben.
 
@@ -184,7 +191,7 @@ beschliesst:
 
 ###### § 21 6. Rechtshilfe
 
-<sup>1</sup> Rechtshilfehandlungen auf Ersuchen ausländischer Gerichte richten nach Artikel 11 des Bundesgesetzes über das Internationale Privatrecht (IPRG)[^11].
+<sup>1</sup> Rechtshilfehandlungen auf Ersuchen ausländischer Gerichte richten nach Artikel 11 des Bundesgesetzes über das Internationale Privatrecht (IPRG)[^12].
 
 <sup>2</sup> Die Besorgung der Rechtshilfegesuche kann der Gerichtspräsident oder die Gerichtspräsidentin unter seiner bzw. ihrer Verantwortung dem Gerichtsschreiber, der Gerichtsschreiberin oder einem Mitarbeiter oder einer Mitarbeiterin mit entsprechender Ausbildung übertragen. Ergeben sich Nachteile aus der Übertragung, so kann das Obergericht diese aufheben oder einschränken.
 
@@ -216,22 +223,22 @@ beschliesst:
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a) Zivilprozessordnung vom 11. September 1966[^12];
-- b) Gesetz über die Arbeitsgerichte vom 20. Mai 1973[^13];
-- c) Beschluss vom 5. Dezember 1976 betreffend Beitritt zum Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen[^14];
-- d) Beschluss vom 6. Juni 1971 betreffend Beitritt zum Konkordat über die Schiedsgerichtsbarkeit[^15];
-- e) Gesetz betreffend den Beitritt des Kantons Solothurn zum Konkordat über die Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten vom 10. Dezember 1901[^16];
-- f) Beschluss vom 20. Mai 1979 betreffend Beitritt zum Konkordat über die Vollstreckung von Zivilurteilen[^17];
-- g) Beschluss vom 24. September 1972 betreffend Beitritt zum Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche[^18];
-- h) Einführungsverordnung zum Bundesgesetz über das Internationale Privatrecht vom 26. April 1989[^19].
+- a) Zivilprozessordnung vom 11. September 1966[^13];
+- b) Gesetz über die Arbeitsgerichte vom 20. Mai 1973[^14];
+- c) Beschluss vom 5. Dezember 1976 betreffend Beitritt zum Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen[^15];
+- d) Beschluss vom 6. Juni 1971 betreffend Beitritt zum Konkordat über die Schiedsgerichtsbarkeit[^16];
+- e) Gesetz betreffend den Beitritt des Kantons Solothurn zum Konkordat über die Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten vom 10. Dezember 1901[^17];
+- f) Beschluss vom 20. Mai 1979 betreffend Beitritt zum Konkordat über die Vollstreckung von Zivilurteilen[^18];
+- g) Beschluss vom 24. September 1972 betreffend Beitritt zum Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche[^19];
+- h) Einführungsverordnung zum Bundesgesetz über das Internationale Privatrecht vom 26. April 1989[^20].
 
 <sup>2</sup> Folgende Erlasse werden aus der Gesetzessammlung entfernt:
 
-- a) Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen vom 26. April und 8./9. November 1974[^20];
-- b) Konkordat über die Schiedsgerichtsbarkeit vom 27. März 1969[^21];
-- c) Konkordat über die Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten vom 10. Dezember 1901[^22];
-- d) Konkordat über die Vollstreckung von Zivilurteilen vom 10. März 1977[^23];
-- e) Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche vom 15./16. April und 13. Oktober 1970, 28. Oktober 1971[^24].
+- a) Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen vom 26. April und 8./9. November 1974[^21];
+- b) Konkordat über die Schiedsgerichtsbarkeit vom 27. März 1969[^22];
+- c) Konkordat über die Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten vom 10. Dezember 1901[^23];
+- d) Konkordat über die Vollstreckung von Zivilurteilen vom 10. März 1977[^24];
+- e) Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche vom 15./16. April und 13. Oktober 1970, 28. Oktober 1971[^25].
 
 ###### § 26 3. Inkrafttreten
 
@@ -256,12 +263,14 @@ GS 105, 61
 | 12.11.2014 | 01.03.2015 | § 22 | Sachüberschrift geändert | GS 2014, 63 |
 | 12.11.2014 | 01.03.2015 | § 22 Abs. 1 | geändert | GS 2014, 63 |
 | 12.11.2014 | 01.03.2015 | § 22 Abs. 2 | geändert | GS 2014, 63 |
+| 05.07.2017 | 01.01.2018 | § 5<sup>bis</sup> | eingefügt | GS 2017, 36 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.03.2010 | 01.01.2011 | Erstfassung | GS 105, 61 |
+| § 5<sup>bis</sup> | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 36 |
 | § 6 Abs. 1, a), 5. | 27.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 19 |
 | § 22 | 12.11.2014 | 01.03.2015 | Sachüberschrift geändert | GS 2014, 63 |
 | § 22 Abs. 1 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
@@ -272,22 +281,23 @@ GS 105, 61
 [^3]: SR 272.
 [^4]: BGS 125.12.
 [^5]: BGS 125.12.
-[^6]: Die Aufzählungen wurden gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
-[^7]: SR 210.
-[^8]: SR 220.
-[^9]: BGS 125.12.
-[^10]: BGS 615.11.
-[^11]: SR 291.
-[^12]: GS 83, 25 (BGS 221.1).
-[^13]: GS 86, 152 (BGS 125.61).
-[^14]: GS 87, 155 (BGS 225.32).
-[^15]: GS 85, 581(BGS 225.42).
-[^16]: GS 64, 182 (BGS 225.62).
-[^17]: GS 88, 98 (BGS 232.32).
-[^18]: GS 85, 938 (BGS 232.52).
-[^19]: GS 91, 328 (BGS 219.1).
-[^20]: GS 87, 156 (BGS 225.31).
-[^21]: GS 85, 583 (BGS 225.41).
-[^22]: GS 64, 182 (BGS 225.61).
-[^23]: GS 88, 99 (BGS 232.31).
-[^24]: GS 85, 939 (BGS 232.51).
+[^6]: SR 272.
+[^7]: Die Aufzählungen wurden gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
+[^8]: SR 210.
+[^9]: SR 220.
+[^10]: BGS 125.12.
+[^11]: BGS 615.11.
+[^12]: SR 291.
+[^13]: GS 83, 25 (BGS 221.1).
+[^14]: GS 86, 152 (BGS 125.61).
+[^15]: GS 87, 155 (BGS 225.32).
+[^16]: GS 85, 581(BGS 225.42).
+[^17]: GS 64, 182 (BGS 225.62).
+[^18]: GS 88, 98 (BGS 232.32).
+[^19]: GS 85, 938 (BGS 232.52).
+[^20]: GS 91, 328 (BGS 219.1).
+[^21]: GS 87, 156 (BGS 225.31).
+[^22]: GS 85, 583 (BGS 225.41).
+[^23]: GS 64, 182 (BGS 225.61).
+[^24]: GS 88, 99 (BGS 232.31).
+[^25]: GS 85, 939 (BGS 232.51).
