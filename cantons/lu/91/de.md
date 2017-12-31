@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "91"
 title: "Verordnung über Vergütungen im Bildungswesen"
 lang: "de"
-version: "2017-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/91/versions/2948/show_as_json"
+version: "2018-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/91/versions/3187/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10867"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über Vergütungen im Bildungswesen
 
-vom 04.12.2001 (Stand 01.01.2017)
+vom 04.12.2001 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -44,9 +44,10 @@ beschliesst:
 <sup>1</sup> Im Zusammenhang mit Diplom- und Zertifikatsprüfungen sowie Expertentätigkeit werden folgende Vergütungen ausgerichtet:
 
 - a. Expertinnen und Experten: pro Stunde Fr. 50.–
+- a.<sup>bis</sup> \* Expertinnen und Experten für die Sekundarstufe II sowie Betriebsexpertinnen und -experten: pro Stunde Fr. 45.--
 - b. Examinatorinnen und Examinatoren, Korrektorinnen und Korrektoren: pro Stunde Fr. 40.–
 
-<sup>2</sup> In der beruflichen Grundbildung beträgt der Stundenansatz für Expertentätigkeiten im Zusammenhang mit dem betrieblichen Qualifikationsverfahren sowie für Betriebsexpertinnen und -experten 45 Franken. \*
+<sup>2</sup> … \*
 
 <sup>3</sup> ... \*
 
@@ -91,8 +92,10 @@ G 2001 422
 | § 3 | 02.07.2013 | 01.08.2013 | geändert | G 2013 293 |
 | § 4 | 04.12.2012 | 01.01.2013 | aufgehoben | G 2012 347 |
 | § 5 | 16.12.2003 | 01.01.2004 | geändert | G 2003 408 |
+| § 5 Abs. 1, a.<sup>bis</sup> | 28.11.2017 | 01.01.2018 | eingefügt | G 2017-109 |
 | § 5 Abs. 2 | 03.04.2012 | 01.02.2012 | geändert | G 2012 97 |
 | § 5 Abs. 2 | 20.12.2016 | 01.01.2017 | geändert | G 2016-69 |
+| § 5 Abs. 2 | 28.11.2017 | 01.01.2018 | aufgehoben | G 2017-109 |
 | § 5 Abs. 3 | 17.01.2012 | 01.02.2012 | aufgehoben | G 2012 6 |
 | § 7 | 04.12.2012 | 01.01.2013 | geändert | G 2012 347 |
 | Titel 3 | 16.12.2003 | 01.01.2004 | aufgehoben | G 2003 408 |
@@ -117,6 +120,8 @@ G 2001 422
 | 02.07.2013 | 01.08.2013 | § 1 | geändert | G 2013 293 |
 | 02.07.2013 | 01.08.2013 | § 3 | geändert | G 2013 293 |
 | 20.12.2016 | 01.01.2017 | § 5 Abs. 2 | geändert | G 2016-69 |
+| 28.11.2017 | 01.01.2018 | § 5 Abs. 1, a.<sup>bis</sup> | eingefügt | G 2017-109 |
+| 28.11.2017 | 01.01.2018 | § 5 Abs. 2 | aufgehoben | G 2017-109 |
 
 [^1]: SRL Nr. 51
 [^2]: SRL Nr. 73a
