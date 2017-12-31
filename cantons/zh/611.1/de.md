@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.1"
 title: "Rechnungslegungsverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/132193/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/132195/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23543"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ das Handbuch für Rechnungslegung (Handbuch). Das Handbuch ist
 verbindlich.
 5 Der Regierungsrat legt den Anhang zur RLV abschliessend fest.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 1
 
@@ -120,29 +120,28 @@ der Zeitpunkt der Rückzahlung nicht festgelegt ist.
 Nutzungsdauer des finanzierten Investitionsgutes abgeschrieben bzw.
 aufgelöst. Wurde ein Investitionsbeitrag vom Kanton unter einer befristeten Bedingung oder einer Auflage gewährt, so erfolgt die Abschreibung über die entsprechend kürzere Frist. In der Erfolgsrechnung werden die Abschreibungen bzw. Auflösungen dem Transferaufwand- bzw.
 dem Transferertrag zugerechnet.
-§ 11. 1 Weichen die Marktpreise von Immobilien im Finanzvermö- Immobilien
-gen wesentlich von den bilanzierten Werten ab, werden sie neu bewer- im Finanztet. Eine Neubewertung erfolgt mindestens alle vier Jahre. Gleich- vermögen
-artige Immobilien werden gleichzeitig neu bewertet.
+§ 11. 1 Immobilien im Finanzvermögen werden neu bewertet, wenn Immobilien
+deren Markpreise wesentlich von den bilanzierten Werten abweichen.13 im Finanzvermögen
 2 Immobilien des Finanzvermögens werden zum aktuellen Buchwert in das Verwaltungsvermögen übertragen.
 § 12. Kulturgüter sowie Bio- und Geotope gelten als Verwaltungs- Kulturgüter;
 Bio- und
 vermögen.
 Geotope
 
-1. 1. 17 - 95
+§ 13. 1 Für Verpflichtungen gemäss § 55 Abs. 2 CRG, die auf dem- Rückstellungen
+selben Sachverhalt beruhen, werden ab einer Höhe von Fr. 500 000
+Rückstellungen gebildet.
+2 Rückstellungen für personalrechtliche Ansprüche werden ungeachtet ihrer Höhe gebildet.
+
+1. 1. 18 - 99
 
 3
 
 611.1
-Rückstellungen
 
 Rechnungslegungsverordnung (RLV)
 
-§ 13. 1 Für Verpflichtungen gemäss § 55 Abs. 2 CRG, die auf demselben Sachverhalt beruhen, werden ab einer Höhe von Fr. 500 000
-Rückstellungen gebildet.
-2 Rückstellungen für personalrechtliche Ansprüche werden ungeachtet ihrer Höhe gebildet.
 § 14.8
-
 Fonds
 
 § 15. 1 Fonds werden dem Fremdkapital zugerechnet, wenn
@@ -178,6 +177,15 @@ Dauernde Wertminderungen
 
 § 18. 1 Die Bilanzpositionen des Verwaltungsvermögens werden
 mindestens einmal jährlich auf dauernde Wertminderungen geprüft.
+2 Wird bei dieser Prüfung oder in anderem Zusammenhang eine
+dauernde Wertminderung festgestellt, wird eine ausserplanmässige
+Abschreibung vorgenommen.
+
+Staatssteuerertrag
+
+§ 19. 1 Der in der Jahresrechnung n ausgewiesene Staatssteuerertrag
+setzt sich zusammen aus den zu veranlagenden Staatssteuern gemäss
+Abs. 2 sowie den im Rechnungsjahr n vereinnahmten Quellensteuern.
 
 4
 
@@ -185,12 +193,6 @@ Rechnungslegungsverordnung (RLV)
 
 611.1
 
-2 Wird bei dieser Prüfung oder in anderem Zusammenhang eine
-dauernde Wertminderung festgestellt, wird eine ausserplanmässige
-Abschreibung vorgenommen.
-
-§ 19. 1 Der in der Jahresrechnung n ausgewiesene Staatssteuerertrag Staatssteuersetzt sich zusammen aus den zu veranlagenden Staatssteuern gemäss ertrag
-Abs. 2 sowie den im Rechnungsjahr n vereinnahmten Quellensteuern.
 2 Die zu veranlagenden und in der Jahresrechnung n auszuweisenden Staatssteuern setzen sich zusammen aus:
 a. den im Jahr n den natürlichen und juristischen Personen für die
 Steuerperiode n in Rechnung gestellten Steuern,
@@ -204,6 +206,7 @@ d. den tatsächlichen Nach- und Rückträgen für Steuerperioden vor
 dem Jahr n–4,
 e. den im Jahr n in Rechnung gestellten Nachsteuern und Bussen.
 3 Die in der Jahresrechnung n vorgenommene Schätzung der Nachund Rückträge aus den zu veranlagenden Staatssteuern für die Steuerperiode n in den Jahren n+1 bis n+4 kann schon vor dem Rechnungsjahr n+4 korrigiert werden.
+
 § 20. Als ausserordentlich werden Aufwand und Ertrag gemäss Ausserordent§ 50 Abs. 4 CRG ab einer Wesentlichkeitsgrenze von 10 Mio. Franken licher Aufwand
 und Ertrag
 je Sachverhalt erfasst.
@@ -214,18 +217,17 @@ wird das Jahresergebnis nach der indirekten Methode bereinigt hin- Tätigkeit
 sichtlich:
 a. nicht geldwirksamer Erfolgsbuchungen,
 b.12 Veränderungen der nicht in den flüssigen Mitteln enthaltenen Positionen des Umlaufvermögens und des kurzfristigen Fremdkapitals.
+§ 22. 1 Der die Investitionstätigkeit betreffende Teil der Geldfluss- Investitionsrechnung enthält die Investitionsrechnung, die Korrekturen ihrer nicht tätigkeit
+geldwirksamen Transaktionen sowie Zu- und Abgänge der im Anlagevermögen bilanzierten Positionen des Finanzvermögens.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 5
 
 611.1
-Investitionstätigkeit
 
 Rechnungslegungsverordnung (RLV)
 
-§ 22. 1 Der die Investitionstätigkeit betreffende Teil der Geldflussrechnung enthält die Investitionsrechnung, die Korrekturen ihrer nicht
-geldwirksamen Transaktionen sowie Zu- und Abgänge der im Anlagevermögen bilanzierten Positionen des Finanzvermögens.
 2 Die Investitionsrechnung enthält die Investitionsausgaben und -einnahmen.
 
 D. Anhang
@@ -259,28 +261,21 @@ Segmentinformation
 
 § 25. Die Segmentinformation enthält Angaben zu Aufwand, Ertrag, Investitionsausgaben und -einnahmen sowie Aktiven und Passiven.
 
+3. Abschnitt: Konsolidierte Rechnung
+Inhalt
+
+§ 26. Elemente der konsolidierten Rechnung sind:
+a. die Bilanz,
+b. die Erfolgsrechnung,
+c. der Eigenkapitalnachweis,
 6
 
 Rechnungslegungsverordnung (RLV)
 
 611.1
 
-3. Abschnitt: Konsolidierte Rechnung
-a.
-b.
-c.
-d.
-e.
-
-§ 26. Elemente der konsolidierten Rechnung sind:
-die Bilanz,
-die Erfolgsrechnung,
-der Eigenkapitalnachweis,
-die Geldflussrechnung,
-der Anhang.
-
-Inhalt
-
+d. die Geldflussrechnung,
+e. der Anhang.
 § 27. Die konsolidierte Rechnung wird nach den gleichen Rech- Rechnungslegungsnungslegungsgrundsätzen erstellt wie die Jahresrechnung.
 grundsätze
 
@@ -313,18 +308,17 @@ dierten Rechnung.12
 2 Im Beteiligungsspiegel werden alle Kapitalbeteiligungen des Kantons aufgeführt, die nicht konsolidiert werden.
 § 31 a.6 Die Vorsorgeverpflichtungen nach IPSAS 25 werden im VorsorgeAnhang der konsolidierten Rechnung ausgewiesen und mindestens verpflichtungen
 alle vier Jahre neu berechnet.
+§ 32. Die Rechnungsperiode entspricht einem Kalenderjahr.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
+
+Rechnungsperiode
 
 7
 
 611.1
 
 Rechnungslegungsverordnung (RLV)
-
-§ 32. Die Rechnungsperiode entspricht einem Kalenderjahr.
-
-Rechnungsperiode
 
 3. Teil: Rechnungsführung
 1. Abschnitt: Buchführung
@@ -401,7 +395,7 @@ Erstellung der Jahresrechnung und der konsolidierten Rechnung richtig und vollst
 5. Teil: Schlussbestimmungen
 § 43.8
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 9
 
@@ -435,6 +429,10 @@ In Kraft seit 1. Januar 2015.
 In Kraft seit 1. Januar 2015.
 12 Fassung gemäss RRB vom 29. Juni 2016 (OS 71, 408; ABl 2016-07-08). In Kraft
 seit 1. Januar 2017.
+13 Fassung gemäss RRB vom 1. Februar 2017 (OS 72, 180; ABl 2017-02-10). In
+Kraft seit 1. Januar 2018.
+14 Fassung gemäss RRB vom 13. September 2017 (OS 72, 485; ABl 2017-09-22).
+In Kraft seit 1. Januar 2018.
 2
 
 10
@@ -443,7 +441,7 @@ Rechnungslegungsverordnung (RLV)
 
 611.1
 
-Anhang7, 11
+Anhang7, 11, 14
 A. Liste der massgeblichen Standards und Abweichungen1
 1.
 
@@ -456,16 +454,16 @@ A. Liste der massgeblichen Standards und Abweichungen1
 6.
 
 7.
-
 8.
 9.
-
 10.
 11.
 12.
 13.
 14.
 15.
+
+16.
 
 IPSAS 1, Presentation of Financial Statements (Darstellung des
 Abschlusses), Stand Dezember 2006.
@@ -480,15 +478,6 @@ IPSAS 4, The Effects of Changes in Foreign Exchange Rates
 (Auswirkungen von Änderungen der Wechselkurse), Stand April
 2008.
 IPSAS 5, Borrowing Costs (Fremdkapitalkosten), Stand Mai 2000.
-IPSAS 6, Consolidated and Separate Financial Statements (Konsolidierte und Einzelabschlüsse), Stand Dezember 2006.
-Abweichung zu IPSAS 6, §§ 21 und 22: Die zu konsolidierenden
-Einheiten werden gemäss den Kriterien in § 54 CRG und § 28
-dieser Verordnung festgelegt.
-IPSAS 7, Investments in Associates (Anteile an assoziierten Einheiten), Stand Dezember 2006.
-Abweichung zu IPSAS 7, § 19: In der konsolidierten Rechnung
-erfolgt die Bewertung zu Anschaffungs- oder Marktwerten.
-IPSAS 8, Interests in Joint Ventures (Anteile an Joint Ventures),
-Stand Dezember 2006.
 IPSAS 9, Revenue from Exchange Transactions (Ertrag aus Transaktionen mit zurechenbarer Gegenleistung [Lieferungen und Leistungen]), Stand Juli 2001.
 IPSAS 10, Financial Reporting in Hyperinflationary Economies
 (Rechnungslegung in Hochinflationsländern), Stand Juli 2001.
@@ -500,8 +489,15 @@ IPSAS 14, Events after the Reporting Date (Ereignisse nach dem
 Abschlussstichtag), Stand Dezember 2006.
 IPSAS 16, Investment Property (Als Finanzinvestition gehaltene
 Immobilien), Stand Dezember 2006.
+IPSAS 17, Property, Plant and Equipment (Sachanlagen), Stand
+Dezember 2006.
+IPSAS 18, Segment Reporting (Segmentberichterstattung), Stand
+Juni 2000.
+IPSAS 19, Provisions, Contingent Liabilities and Contingent Assets (Rückstellungen, Eventualverbindlichkeiten und Eventualforderungen), Stand Oktober 2002.
+IPSAS 20, Related Party Disclosures (Angaben über Beziehungen zu nahe stehenden Einheiten und Personen), Stand Oktober
+2002.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 11
 
@@ -509,32 +505,35 @@ Immobilien), Stand Dezember 2006.
 
 Rechnungslegungsverordnung (RLV)
 
-16. IPSAS 17, Property, Plant and Equipment (Sachanlagen), Stand
-Dezember 2006.
-17. IPSAS 18, Segment Reporting (Segmentberichterstattung), Stand
-Juni 2000.
-18. IPSAS 19, Provisions, Contingent Liabilities and Contingent Assets (Rückstellungen, Eventualverbindlichkeiten und Eventualforderungen), Stand Oktober 2002.
-19. IPSAS 20, Related Party Disclosures (Angaben über Beziehungen zu nahe stehenden Einheiten und Personen), Stand Oktober
-2002.
-20. IPSAS 21, Impairment of Non-Cash-Generating Assets (Wertminderung nicht zahlungsmittelgenerierender Vermögenswerte),
+17. IPSAS 21, Impairment of Non-Cash-Generating Assets (Wertminderung nicht zahlungsmittelgenerierender Vermögenswerte),
 Stand Dezember 2004.
-21. IPSAS 23, Revenue from Non-Exchange Transactions (Taxes and
+18. IPSAS 23, Revenue from Non-Exchange Transactions (Taxes and
 Transfers) (Erträge aus Transaktionen ohne zurechenbare Gegenleistung [Steuern und Transfers]), Stand Dezember 2006.
-22. IPSAS 24, Presentation of Budget Information in Financial Statements (Darstellung von Budgetinformationen), Stand Dezember
+19. IPSAS 24, Presentation of Budget Information in Financial Statements (Darstellung von Budgetinformationen), Stand Dezember
 2006.
-23. IPSAS 25, Employee Benefits (Leistungen an Arbeitnehmer),
+20. IPSAS 25, Employee Benefits (Leistungen an Arbeitnehmer),
 Stand Februar 2008.
 Allgemeine Abweichungen: Vorsorgeverpflichtungen werden nicht
 bilanziert, sondern im Anhang ausgewiesen. Die Bilanzierung erfolgt nach Swiss GAAP FER 16. Die Bestimmungen zum Ausweis
 von langfristig fälligen Leistungen an Arbeitnehmer mit anwartschaftlichem Charakter werden nicht angewendet.
-24. IPSAS 26, Impairment of Cash-Generating Assets (Wertminderung zahlungsmittelgenerierender Vermögenswerte), Stand Februar 2008.
-25. FER 16, Swiss GAAP FER 16, Vorsorgeverpflichtungen, Stand
-2011.
-26.9 IPSAS 27, Agriculture (Landwirtschaft), Stand Dezember 2009.
-27. IPSAS 31, Intangible Assets (Immaterielle Vermögenswerte),
-Stand Januar 2010.
-28. IPSAS 28, Financial Instruments: Presentation (Finanzinstrumente:
+21. IPSAS 26, Impairment of Cash-Generating Assets (Wertminderung zahlungsmittelgenerierender Vermögenswerte), Stand Februar 2008.
+22. IPSAS 27, Agriculture (Landwirtschaft), Stand Dezember 2009.
+23. IPSAS 28, Financial Instruments: Presentation (Finanzinstrumente:
 Darstellung), Stand Januar 2010.
+24. IPSAS 29, Financial Instruments: Recognition and Measurement
+(Finanzinstrumente: Bilanzierung und Bewertung), Stand Januar
+2010.
+Abweichung zu IPSAS 29, § 48: Die Bewertung von Beteiligungen des Verwaltungsvermögens erfolgt zum Anschaffungswert
+oder dem tieferen Verkehrswert.
+25. IPSAS 30, Financial Instruments: Disclosures (Finanzinstrumente:
+Angaben), Stand Januar 2010.
+26. IPSAS 31, Intangible Assets (Immaterielle Vermögenswerte), Stand
+Januar 2010.
+27. IPSAS 32, Service Concession Arrangements: Grantor (Dienstleistungskonzessionsvereinbarungen: Konzessionsgeber), Stand
+Oktober 2011.
+28. IPSAS 33, First-time Adoption of Accrual Basis IPSASs (Erstmalige Anwendung der auf periodengerechter Abgrenzung basierenden IPSAS), Stand Januar 2015.
+29. IPSAS 34, Separate Financial Statements (Einzelabschlüsse), Stand
+Januar 2015.
 
 12
 
@@ -542,21 +541,31 @@ Rechnungslegungsverordnung (RLV)
 
 611.1
 
-29. IPSAS 29, Financial Instruments: Recognition and Measurement
-(Finanzinstrumente: Bilanzierung und Bewertung), Stand Januar
-2010.
-Abweichung zu IPSAS 29, § 48: Die Bewertung von Beteiligungen des Verwaltungsvermögens erfolgt zum Anschaffungswert
-oder dem tieferen Verkehrswert.
-30. IPSAS 30, Financial Instruments: Disclosures (Finanzinstrumente:
-Angaben), Stand Januar 2010.
-31. IPSAS 32, Service Concession Arrangements: Grantor (Dienstleistungskonzessionsvereinbarungen: Konzessionsgeber), Stand
-Oktober 2011.
-32. Improvements to IPSASs (Verbesserungen der IPSAS), Stand
-Januar 2010.
-33. Improvements to IPSASs 2010 (Verbesserungen der IPSAS 2010),
+30. IPSAS 35, Consolidated Financial Statements (Konzernabschlüsse),
+Stand Januar 2015.
+Abweichung zu IPSAS 35, §§ 5 und 39: Die zu konsolidierenden
+Einheiten werden gemäss den Kriterien in § 54 CRG und § 28 dieser Verordnung festgelegt.
+31. IPSAS 36, Investments in Associates and Joint Ventures (Anteile
+an assoziierten Einheiten und Gemeinschaftsunternehmen), Stand
+Januar 2015.
+Abweichung zu IPSAS 36, § 22: In der konsolidierten Rechnung
+erfolgt die Bewertung zu Anschaffungs- oder Marktwerten.
+32. IPSAS 37, Joint Arrangements (Gemeinschaftliche Vereinbarungen), Stand Januar 2015.
+Abweichung zu IPSAS 37, §§ 12 und 13: Es gelten sinngemäss die
+Kriterien gemäss § 54 CRG und § 28 dieser Verordnung.
+33. IPSAS 38, Disclosure of Interests in Other Entities (Angaben zu
+Beteiligungen an anderen Einheiten), Stand Januar 2015.
+34. FER 16, Swiss GAAP FER 16, Vorsorgeverpflichtungen, Stand
+2011.
+35. Improvements to IPSASs (Verbesserungen der IPSAS), Stand Januar 2010.
+36. Improvements to IPSASs 2010 (Verbesserungen der IPSAS 2010),
 Stand November 2010.
-34. Improvements to IPSASs 2011 (Verbesserungen der IPSAS 2011),
+37. Improvements to IPSASs 2011 (Verbesserungen der IPSAS 2011),
 Stand Oktober 2011.
+38. Improvements to IPSASs 2014 (Verbesserungen der IPSAS 2014),
+Stand Januar 2015.
+39. Improvements to IPSASs 2015 (Verbesserungen der IPSAS 2015),
+Stand April 2016.
 
 B. Liste der nicht verwendeten Standards1
 1.
@@ -568,6 +577,6 @@ des Sektors Staat), Stand Dezember 2006, kommt nicht zur Anwendung.
 
 Die Standards können unter www.ifac.org/public-sector oder bei der Staatskanzlei eingesehen werden.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 13
