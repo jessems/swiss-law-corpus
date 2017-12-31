@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "354.100"
 title: "Polizeigesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/71822/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/71823/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14212"
 format: "pdf"
 ---
@@ -945,10 +945,12 @@ Polizeigesetz
 1. Januar 2016 (Amtsblatt 2015, S. 1513).
 15) Fassung gemäss G vom 22. August 2016, in Kraft getreten am
 1. Januar 2017 (Amtsblatt 2016, S. 1307, S. 1899).
+16) Fassung gemäss RRB vom 5. Dezember 2017, in Kraft getreten am
+1. Januar 2018 (Amtsblatt 2017, S. 1934).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2017
+1/2018
 
 21
 
@@ -1013,7 +1015,7 @@ Beitrag in Franken
 3'612
 30'874
 3'612
-50'099
+55'099 16)
 2'445
 9'924
 
