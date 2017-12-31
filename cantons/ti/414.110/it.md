@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "414.110"
 title: "Regolamento delle scuole medie superiori"
 lang: "it"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/124763/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/124773/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22386"
 format: "pdf"
 ---
 
-5.1.7.1.1
+414.110
+
 Regolamento
 delle scuole medie superiori
 (del 15 giugno 2016)
@@ -33,16 +34,17 @@ Capitolo primo
 Direzione generale dell’insegnamento
 Principio
 1La direzione generale delle scuole medie superiori compete al Consiglio di Stato che la
-Art. 1
+Art. 11
 esercita per mezzo del Dipartimento dell’educazione, della cultura e dello sport (di seguito
 Dipartimento).
-2Nell’ambito del Dipartimento, l’Ufficio dell’insegnamento medio superiore (di seguito UIMS) della
-Divisione della scuola (di seguito Divisione) svolge in particolare le seguenti funzioni:
+2Nell’ambito del Dipartimento, la Sezione dell’insegnamento medio superiore (di seguito Sezione)
+della Divisione della scuola (di seguito Divisione) svolge in particolare le seguenti funzioni:
 a) sovrintende all’insegnamento nelle scuole medie superiori;
 b) vigila sull’insegnamento, in particolare tramite le direzioni di istituto e gli esperti di materia;
 c) studia ed esamina i problemi generali dell’insegnamento e della vita scolastica e promuove
 iniziative e innovazioni;
-d) assicura il coordinamento con gli altri ordini di scuola tramite i rispettivi uffici dipartimentali;
+d) assicura il coordinamento con gli altri ordini di scuola tramite le rispettive sezioni e i rispettivi uffici
+dipartimentali;
 e) elabora proposte per la formazione di base e continua dei docenti;
 f) propone l’apertura dei concorsi per l’assunzione di nuovi docenti;
 g) formula al Dipartimento il preavviso sulle proposte di nomina, incarico e trasferimento dei docenti
@@ -57,20 +59,29 @@ Art. 2
 direttori degli istituti.
 Compiti
 1Il collegio tratta gli aspetti generali dell’insegnamento medio superiore e coordina le
-Art. 3
-attività degli istituti d’intesa con l’UIMS, la Divisione e il Dipartimento.
+Art. 32
+attività degli istituti d’intesa con la Sezione, la Divisione e il Dipartimento.
 2In particolare il collegio:
-a) formula all’UIMS proposte o preavvisi d’ordine pedagogico-didattico, organizzativo e
-amministrativo;
-b) preavvisa o decide, secondo i casi, le modalità di applicazione delle disposizioni del Consiglio di
-Stato e del Dipartimento;
-c) cura l’informazione reciproca sui problemi dei singoli istituti;
+1
+2
 
+Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+1
+
+414.110
+a)
+b)
+c)
 d)
-
 e)
 f)
 
+formula alla Sezione proposte o preavvisi d’ordine pedagogico-didattico, organizzativo e
+amministrativo;
+preavvisa o decide, secondo i casi, le modalità di applicazione delle disposizioni del Consiglio di
+Stato e del Dipartimento;
+cura l’informazione reciproca sui problemi dei singoli istituti;
 coordina l’apertura dei concorsi per l’assunzione dei docenti, organizza le procedure
 d’assunzione d’intesa con l’UIMS e formula le proposte di incarico, nomina e trasferimento dei
 docenti all’attenzione dell’UIMS;
@@ -83,14 +94,14 @@ Art. 4
 direzione dei lavori.
 2Esso designa anche un segretario, al quale compete la redazione del verbale.
 Convocazione
-Art. 5
-Il collegio può essere convocato dal presidente, dall’UIMS, dalla Divisione o dal
+Art. 53
+Il collegio può essere convocato dal presidente, dalla Sezione, dalla Divisione o dal
 Dipartimento.
 Partecipazione
 1La partecipazione alle sedute del collegio è obbligatoria; chi non può partecipare è tenuto
 Art. 6
 a farsi sostituire da un membro della direzione di istituto.
-2Alle sedute del collegio partecipa il direttore dell’UIMS.
+2Alle sedute del collegio partecipa il direttore della Sezione.4
 Decisioni e verbale
 1Le decisioni vengono prese a maggioranza semplice dei presenti.
 Art. 7
@@ -120,24 +131,36 @@ b) promuovono incontri con i gruppi disciplinari per lo scambio di informazioni 
 il coordinamento dell’attività didattica;
 c) contribuiscono alla formazione continua dei docenti, in particolare promovendo corsi di cui
 assicurano la direzione scientifica;
-d) redigono alla fine dell’anno scolastico un rapporto sui docenti incaricati; il giudizio sui docenti al
-primo anno d’incarico deve fondarsi sulla base di almeno due visite in classe;
-e) possono redigere rapporti su docenti nominati, in particolare se richiesti dalla direzione di istituto
-o dall’UIMS;
-f) fanno parte delle commissioni preposte alle prove d’ammissione all’insegnamento;
-g) mantengono contatti con gli esperti di materia della stessa disciplina di altri istituti;
-h) partecipano agli esami finali secondo le modalità stabilite dal presente regolamento;
+3
+4
 
+2
+
+Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+
+414.110
+d)
+e)
+f)
+g)
+h)
 i)
 j)
 
+redigono alla fine dell’anno scolastico un rapporto sui docenti incaricati; il giudizio sui docenti al
+primo anno d’incarico deve fondarsi sulla base di almeno due visite in classe;
+possono redigere rapporti su docenti nominati, in particolare se richiesti dalla direzione di istituto
+o dalla Sezione;5
+fanno parte delle commissioni preposte alle prove d’ammissione all’insegnamento;
+mantengono contatti con gli esperti di materia della stessa disciplina di altri istituti;
+partecipano agli esami finali secondo le modalità stabilite dal presente regolamento;
 redigono alla fine di ogni anno scolastico un rapporto sullo stato dell’insegnamento nella propria
 disciplina;
 possono essere chiamati a pronunciarsi su contestazioni in materia di valutazioni.
 
 Rapporti
-Art. 10
-I rapporti degli esperti di materia sono inviati all’UIMS, il quale ne trasmette copia agli
+Art. 106 I rapporti degli esperti di materia sono inviati alla Sezione, il quale ne trasmette copia agli
 interessati tramite le direzioni di istituto.
 Durata della carica
 Art. 11
@@ -178,6 +201,15 @@ Allievo uditore
 1Limitatamente ai primi tre anni delle scuole medie superiori, il Dipartimento, sentita la
 Art. 16
 direzione di istituto, può concedere lo statuto di uditore ad allievi in possesso dei requisiti formali
+
+5
+6
+
+Lett. modificata dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+3
+
+414.110
 previsti per l’accesso agli esami di ammissione, ma che per il precedente curricolo scolastico non
 sono in grado di affrontarli o superarli.
 2L’allievo in possesso dei requisiti per l’iscrizione agli esami di ammissione può essere ammesso dalla
@@ -189,9 +221,7 @@ successiva a quella alla quale era stato promosso; in questo caso è ammesso l�
 IV classe.
 4L’allievo liceale ammesso quale uditore nella III o nella IV classe deve sostenere, entro fine maggio,
 un esame scritto e/o orale nelle discipline nelle quali è già stata assegnata la nota di maturità.
-
 5L’allievo uditore è tenuto agli stessi obblighi di frequenza e di lavoro scolastico previsti per gli allievi
-
 regolari e la sua prestazione è valutata nello stesso modo.
 Passaggi
 1Il consiglio di classe, nel corso dei primi mesi di scuola, considera con l’allievo uditore di
@@ -215,10 +245,10 @@ Iscrizioni
 Art. 19
 previste dalla direzione di istituto. Nel caso di allievi minorenni, la domanda di iscrizione dovrà essere
 sottoscritta dai detentori dell’autorità parentale.
-2Le iscrizioni devono pervenire all’istituto entro il termine definito dall’UIMS, di regola il 30 giugno. Tale
-termine vale anche nel caso in cui soltanto più tardi potranno essere adempiute tutte le condizioni per
-la conferma dell’iscrizione, in particolare nel caso in cui il richiedente debba presentarsi agli esami di
-ammissione di fine agosto.
+2Le iscrizioni devono pervenire all’istituto entro il termine definito dalla Sezione, di regola il 30 giugno.
+Tale termine vale anche nel caso in cui soltanto più tardi potranno essere adempiute tutte le
+condizioni per la conferma dell’iscrizione, in particolare nel caso in cui il richiedente debba presentarsi
+agli esami di ammissione di fine agosto.7
 3Le richieste motivate di cambiamento di scuola o di indirizzo ammesse dal presente regolamento
 devono essere presentate per iscritto alle direzioni di istituto di regola entro i primi quindici giorni di
 scuola per decisione.
@@ -235,7 +265,15 @@ il corso per motivi di salute; la richiesta di esonero annuale, semestrale o tem
 medico vanno presentati con congruo anticipo.
 2La direzione di istituto può autorizzare l’allievo, su richiesta scritta e motivata, a interrompere la
 frequenza dei corsi facoltativi o complementari.
+7
+
+4
+
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+
+414.110
 3La Divisione può concedere esoneri per altri motivi.
+
 Assenze
 1Le assenze devono essere annunciate il più presto possibile e giustificate per iscritto al
 Art. 22
@@ -245,7 +283,6 @@ arbitrarie.
 2Le assenze dovute a malattia vanno attestate con un certificato medico conformemente alle direttive
 del medico cantonale.
 3Per le assenze prevedibili deve essere richiesto il consenso preventivo alla direzione di istituto.
-
 Assenze ripetute o prolungate
 1Il docente di classe considera con l’allievo i problemi posti dalle assenze ripetute o
 Art. 23
@@ -291,6 +328,10 @@ azioni illecite durante le prove.
 di istituto entro l’inizio dell’anno scolastico successivo.
 3Nei casi particolarmente gravi il Dipartimento può decretare l’espulsione definitiva da tutti gli esami.
 In questo caso gli esami sono considerati non superati.
+
+5
+
+414.110
 TITOLO III
 Funzionamento dell’istituto scolastico
 Capitolo primo
@@ -299,7 +340,6 @@ Anno scolastico
 1L’anno scolastico ha la durata prevista dal calendario scolastico stabilito dal Dipartimento.
 Art. 27
 2Esso è diviso in due semestri, il primo fino a dicembre, il secondo fino a giugno.
-
 Durata dell’ora-lezione
 Art. 28
 La durata delle ore-lezione e la loro articolazione sono decise dalla Divisione nel rispetto
@@ -316,7 +356,7 @@ Progetto e scelte qualificanti
 1Gli istituti liceali elaborano il proprio piano di studio di sede in conformità con il Piano degli
 Art. 31
 studi liceali e nell’ambito degli orientamenti e delle disposizioni previsti dalle leggi e dai regolamenti.
-L’UIMS verifica la conformità del piano di studio di sede con il Piano degli studi liceali.
+La Sezione verifica la conformità del piano di studio di sede con il Piano degli studi liceali.8
 2Per la Scuola cantonale di commercio (SCC) fa stato il piano di studio approvato dal Consiglio di
 Stato di cui all’art. 83.
 3Gli istituti di scuola media superiore si caratterizzano anche attraverso l’elaborazione di un proprio
@@ -347,6 +387,13 @@ Art. 34
 uscite culturali o sportive, nonché attività culturali e speciali di approfondimento di tematiche inerenti
 alla salute, all’ambiente, all’economia e alla formazione civica della durata massima complessiva di
 cinque giorni di scuola per classe e per anno scolastico. Per l’insegnamento obbligatorio delle parti del
+8
+
+6
+
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+
+414.110
 programma di educazione fisica le cui attività devono essere svolte fuori sede sono concessi due
 giorni supplementari per classe e per anno scolastico.
 2L’onere di preparazione e di svolgimento è a carico della DOI.
@@ -357,20 +404,12 @@ studio o della particolare rilevanza culturale e tenendo conto dei crediti dispo
 docenti accompagnatori.
 5Il regolamento interno stabilisce le norme relative ai seguenti punti:
 a) modi e tempi di presentazione delle richieste;
-
-b)
-c)
-d)
-e)
-f)
-
-durata e collocazione delle uscite e attività durante l’anno scolastico e nel corso del ciclo degli
+b) durata e collocazione delle uscite e attività durante l’anno scolastico e nel corso del ciclo degli
 studi;
-concessione di eventuali dispense;
-limite massimo di spesa per ogni partecipante per tutto il ciclo di studi;
-numero dei docenti accompagnatori;
-presentazione di un rapporto consuntivo.
-
+c) concessione di eventuali dispense;
+d) limite massimo di spesa per ogni partecipante per tutto il ciclo di studi;
+e) numero dei docenti accompagnatori;
+f) presentazione di un rapporto consuntivo.
 Aiuti e sostegni
 1Per gli allievi che incontrano gravi difficoltà, le direzioni di istituto possono organizzare
 Art. 35
@@ -402,14 +441,21 @@ metodologiche e ai criteri di verifica.
 2I docenti che operano nei gruppi disciplinari di istituto applicano le disposizioni della direzione di
 istituto, considerati i piani di studio e le indicazioni del collegio dei direttori e degli esperti di materia.
 3I docenti che operano nei gruppi disciplinari cantonali rappresentano il proprio istituto e seguono le
-disposizioni dell’UIMS.
+disposizioni della Sezione.9
 4Alla fine dell’anno scolastico ogni gruppo disciplinare di istituto consegna un rapporto consuntivo
 sull’attività didattica svolta alla direzione di istituto e all’esperto di materia.
 Valutazione
 1Nel corso dell’anno il docente valuta periodicamente il profitto di ogni allievo mediante
 Art. 39
 elementi di verifica documentati, conformemente alle indicazioni contenute nei Piani di studio.
+9
+
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+7
+
+414.110
 2Ogni allievo ha diritto a una valutazione individuale; anche qualora l’oggetto della valutazione sia
+
 frutto della collaborazione di più allievi, il docente deve essere in grado di accertare l’apporto
 individuale dei singoli partecipanti.
 3Le prove di verifica devono essere tali da garantire la fondatezza del giudizio relativo al periodo
@@ -419,9 +465,7 @@ di verifica sommativa deve essere espressa sotto forma di nota tra l’1 e il 6,
 rappresenta il meglio e la nota 4 la sufficienza; sono ammessi i quarti e i mezzi punti.
 5L’allievo deve conoscere i motivi della valutazione e ricevere indicazioni utili per migliorare il proprio
 profitto.
-
 6La correzione degli elaborati scritti avviene a breve termine dal loro svolgimento, e comunque in
-
 tempo utile perché gli allievi possano tenerne conto prima delle successive prove di verifica. Il testo
 dell’elaborato scritto resta in consegna all’allievo.
 7Le prove scritte e le interrogazioni orali che comportano il riesame di interi capitoli della disciplina
@@ -450,11 +494,11 @@ Art. 41
 mense.
 
 Il Dipartimento adotta le direttive necessarie alla gestione di convitti, case dello studente e
-
 TITOLO IV
 Ammissioni, promozioni, titoli
 Capitolo primo
 Ammissioni
+
 Ammissione in I classe senza esame
 1Possono iscriversi in I classe nelle scuole medie superiori come allievi regolari senza
 Art. 42
@@ -465,6 +509,10 @@ b) gli allievi provenienti da scuole di altri cantoni o da scuole svizzere all�
 sufficientemente la lingua italiana e siano in possesso dei requisiti di ammissione ad un liceo
 riconosciuto ai sensi dell’O/RRM richiesti nel Cantone di provenienza.
 2Sono riservati gli art. 5 e 13 della legge sulle scuole medie superiori del 26 maggio 1982.
+
+8
+
+414.110
 Ammissione in I classe con esame
 1Possono iscriversi in I classe nelle scuole medie superiori come allievi regolari previo
 Art. 43
@@ -476,7 +524,6 @@ da scuole estere o da scuole private non parificate del Cantone, da scuole pubbl
 altri Cantoni o svizzere all’estero non riconosciute ai sensi dell’O/RRM.
 2Il contenuto degli esami di ammissione è definito agli art. 58 e 90.
 3Sono riservati gli art. 5 e 13 della legge sulle scuole medie superiori del 26 maggio 1982.
-
 Ammissione in II e III classe
 1Possono iscriversi in II e III classe gli allievi promossi in I rispettivamente in II classe di
 Art. 44
@@ -487,8 +534,8 @@ contenuto degli esami di ammissione e le altre condizioni sono definiti agli art
 2Possono iscriversi in III classe alla Scuola cantonale di commercio gli allievi in possesso della
 maturità professionale commerciale e gli allievi che hanno ottenuto l’attestato federale di capacità; il
 contenuto degli esami di ammissione e le altre condizioni sono definiti all’art. 90.
-3Negli altri casi l’UIMS, d’intesa con la direzione di istituto, definisce caso per caso il numero degli
-esami e le condizioni di ammissione sulla base della documentazione prodotta dall’allievo.
+3Negli altri casi la Sezione, d’intesa con la direzione di istituto, definisce caso per caso il numero degli
+esami e le condizioni di ammissione sulla base della documentazione prodotta dall’allievo.10
 4Sono riservati gli art. 5 e 13 della legge sulle scuole medie superiori del 26 maggio 1982.
 Organizzazione degli esami di ammissione e degli
 esami integrativi per cambiamento curricolare al liceo
@@ -496,7 +543,7 @@ esami integrativi per cambiamento curricolare al liceo
 Art. 45
 curricolare al liceo sono organizzati entro l’inizio di ogni anno scolastico, in uno o più istituti.
 2La domanda d’iscrizione agli esami di ammissione dev’essere presentata entro il termine stabilito
-dall’UIMS, di regola il 30 giugno, alla direzione di istituto che l’allievo intende frequentare.
+dalla Sezione, di regola il 30 giugno, alla direzione di istituto che l’allievo intende frequentare.11
 3Gli esami di ammissione in I classe vertono sul programma di IV media.
 4Gli esami sono scritti e/o orali; gli esami di ammissione scritti durano 3 ore, gli esami orali circa 15
 minuti.
@@ -519,6 +566,15 @@ concordate tenendo conto dei risultati dell’allievo.
 consigli di classe.
 5Se un docente non assegna una nota semestrale o finale deve motivarlo per iscritto. Mancando la
 nota del primo semestre, il docente per assegnare la nota finale valuta il grado di raggiungimento da
+
+10
+11
+
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+9
+
+414.110
 parte dell’allievo degli obiettivi di apprendimento di quel semestre; mancando la nota del secondo
 semestre, la nota finale non può essere assegnata.
 Condizioni per la promozione
@@ -532,27 +588,17 @@ b) sussistendo al massimo tre insufficienze, si verifica almeno la media del 4.
 3Nei casi di cui al cpv. 2:
 a) il docente di classe introduce la discussione al consiglio di classe e redige il verbale della seduta,
 che resta agli atti della scuola;
-
-b)
-
-c)
-
-d)
-
-e)
-
-ogni docente interviene presentando tutti gli elementi di giudizio a sua conoscenza, in particolare
+b) ogni docente interviene presentando tutti gli elementi di giudizio a sua conoscenza, in particolare
 quelli relativi all’evoluzione dell’allievo; possono intervenire anche i docenti dei corsi facoltativi e
 dei corsi complementari;
-la decisione è presa a maggioranza dei docenti delle discipline che contano per la promozione;
+c) la decisione è presa a maggioranza dei docenti delle discipline che contano per la promozione;
 ogni docente esprime un voto, non è ammessa l’astensione, in caso di parità la promozione è
 concessa;
-qualora per motivi di forza maggiore si verifichino assenze, la discussione sulla promozione ha
+d) qualora per motivi di forza maggiore si verifichino assenze, la discussione sulla promozione ha
 luogo solo nel caso in cui, a giudizio della direzione di istituto, sussistano le condizioni per una
 decisione;
-la decisione del consiglio di classe viene iscritta nel registro delle note e nella pagella dell’allievo;
+e) la decisione del consiglio di classe viene iscritta nel registro delle note e nella pagella dell’allievo;
 le singole note non vengono modificate.
-
 Limite alle ripetizioni
 1La ripetizione dell’anno scolastico è consentita una sola volta nei primi tre anni; l’anno
 Art. 48
@@ -585,7 +631,11 @@ Condizioni e decisione di rilascio
 Art. 50
 rispettivamente 99 e 102.
 2Alle decisioni sulle note di maturità è applicabile per analogia l’art. 46.
+10
+
+414.110
 3Il consiglio di classe che decide sul rilascio degli attestati è presieduto dal direttore.
+
 Esami di maturità liceale
 1Gli esami di maturità liceale sono organizzati annualmente nei singoli istituti,
 Art. 51
@@ -597,9 +647,7 @@ del gruppo disciplinare dell’istituto con i colleghi che insegnano in IV class
 materia e quindi trasmessi alla direzione di istituto.
 3L’esame orale è condotto dai docenti titolari coadiuvati dall’esperto di materia, o da un suo sostituto
 designato dal Dipartimento su proposta della direzione di istituto.
-
 4La durata dell’esame scritto è di quattro ore per le prove di italiano e matematica e di tre ore per le
-
 altre discipline; la durata dell’esame orale è di circa quindici minuti.
 5Le note dell’esame scritto e orale sono concordate tra gli esaminatori; in caso di disaccordo decide
 l’esperto di materia o il suo sostituto.
@@ -645,6 +693,9 @@ la filosofia;
 k) le arti (arti visive o musica, introduzione alla storia dell’arte).
 3L’opzione specifica è scelta tra le discipline o i gruppi di discipline seguenti:
 a) latino;
+11
+
+414.110
 b) greco;
 c) francese;
 d) tedesco;
@@ -658,7 +709,6 @@ economia e diritto.
 a) fisica;
 b) chimica;
 c) biologia;
-
 d) applicazioni della matematica;
 e) informatica;
 f) storia;
@@ -702,9 +752,19 @@ c) di teatro di due ore settimanali per tutti gli allievi.
 Capitolo secondo
 Contenuto degli esami di ammissione
 Casistica
+Art. 5812
+12
+
+12
+
 1Gli allievi di cui all’art. 43 cpv. 1 lett. a):
-Art. 58
-a) devono sostenere un esame di ammissione scritto e orale in italiano, tedesco e matematica;
+
+Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+
+414.110
+a)
+
+devono sostenere un esame di ammissione scritto e orale in italiano, tedesco e matematica;
 l’esame è superato con la sufficienza in tutte le discipline;
 b) se intendono seguire il latino oppure l’opzione specifica francese o spagnolo con francese
 seconda o terza lingua, devono superare un esame scritto e orale di latino rispettivamente di
@@ -715,25 +775,18 @@ matematica e in almeno altre due lingue, di cui una nazionale, e un esame orale 
 superato con la sufficienza in tutte le discipline o con al massimo un’insufficienza non inferiore al 3.
 3Gli allievi di cui all’art. 44 cpv. 1:
 a) devono superare gli esami scritti e orali definiti caso per caso dalla direzione di istituto d’intesa
-con l’UIMS a dipendenza dell’orientamento scelto e del precedente curricolo scolastico;
+con la Sezione a dipendenza dell’orientamento scelto e del precedente curricolo scolastico;
 b) per l’ammissione in III classe, devono sostenere gli esami definiti dalla direzione di istituto
-d’intesa con l’UIMS necessari per il recupero delle note di maturità.
-
+d’intesa con la Sezione necessari per il recupero delle note di maturità.
 4Gli allievi di cui all’art. 44 cpv. 3:
-
-a)
-
-b)
-
-devono superare il numero di esami ed adempiere alle condizioni di ammissione definiti caso per
-caso dalla direzione di istituto d’intesa con l’UIMS sulla base della documentazione prodotta
+a) devono superare il numero di esami ed adempiere alle condizioni di ammissione definiti caso per
+caso dalla direzione di istituto d’intesa con la Sezione sulla base della documentazione prodotta
 dall’allievo;
-per l’ammissione alla III classe, devono sostenere di regola entro la fine dell’anno scolastico e al
+b) per l’ammissione alla III classe, devono sostenere di regola entro la fine dell’anno scolastico e al
 più tardi entro la fine di agosto un esame scritto e orale nelle discipline arti, fisica, chimica e
 biologia per il recupero delle note di maturità.
 Capitolo terzo
 Lezioni settimanali
-
 Piano settimanale delle lezioni
 Art. 59
 Il piano settimanale delle ore-lezione obbligatorie è definito negli allegati.
@@ -765,7 +818,12 @@ un corso di matematica di livello approfondito e la differenziazione dell’inse
 sperimentali a partire dalla II classe.
 8La scelta definitiva tra le due opzioni specifiche del cpv. 7 deve essere fatta al momento
 dell’iscrizione alla III classe.
+
+13
+
+414.110
 9Ogni anno scolastico la direzione di istituto stabilisce quali corsi organizzare sulla base del piano di
+
 studio di sede, delle iscrizioni e della DOI.
 Opzione complementare
 1L’allievo al momento dell’iscrizione alla III classe sceglie l’opzione complementare.
@@ -777,7 +835,6 @@ Quarta lingua
 Art. 63
 obbligatoria per chi intende seguire dalla II classe un’opzione specifica nel settore delle lingue.
 2La quarta lingua può essere scelta tra francese, tedesco, inglese, spagnolo, latino e greco.
-
 Limitazioni
 Art. 64
 Una lingua studiata come disciplina fondamentale non può essere scelta come opzione
@@ -817,6 +874,10 @@ cambiare la seconda e/o la terza lingua.
 2Nelle discipline non seguite in I classe o seguite con una dotazione oraria inferiore, i cambiamenti
 sono possibili a condizione che l’allievo superi un esame integrativo scritto e orale.
 3La scelta tra arti visive e musica come disciplina fondamentale non può essere modificata.
+
+14
+
+414.110
 b) nelle classi ulteriori
 1Passando dalla II alla III classe i cambiamenti dell’opzione specifica, della seconda o della
 Art. 68
@@ -830,11 +891,10 @@ chimica e biologia per il recupero delle note di maturità.
 c) modalità
 1La domanda di cambiamento deve essere presentata alla direzione di istituto entro il
 Art. 69
-termine stabilito dall’UIMS, di regola il 30 giugno.
+termine stabilito dalla Sezione, di regola il 30 giugno.13
 2La direzione di istituto può subordinare l’accettazione del cambiamento alle possibilità organizzative
 relative alle opzioni specifiche e all’insegnamento delle lingue.
 3Gli esami integrativi hanno luogo entro l’inizio dell’anno scolastico successivo.
-
 Capitolo quinto
 Insegnamenti coordinati
 Settori di studio
@@ -872,7 +932,15 @@ c) in III classe storia, filosofia e geografia;
 d) in IV classe storia, filosofia, geografia e introduzione all’economia e al diritto.
 2Alla fine di ogni semestre e alla fine dell’anno scolastico viene assegnata una nota nelle singole
 discipline insegnate.
+
+13
+
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+15
+
+414.110
 3Nel secondo biennio, alla fine dell’anno, viene concordata dai docenti delle discipline insegnate una
+
 nota unica di scienze umane.
 4Le discipline delle scienze umane comprendono parzialmente anche l’insegnamento della civica e
 dell’educazione alla cittadinanza, per le quali la valutazione attestante il raggiungimento degli obiettivi
@@ -890,7 +958,6 @@ Art. 74
 classe, per tutti gli allievi, un’introduzione alla storia dell’arte.
 2Alla fine della II classe viene concordata dai docenti delle discipline insegnate una nota di maturità in
 arti.
-
 Opzione specifica
 1Le opzioni specifiche fisica e applicazioni della matematica, biologia e chimica, economia
 Art. 75
@@ -928,6 +995,10 @@ nota dell’esame di scienze umane indirizzo filosofia fa media con la nota di f
 3Per gli allievi che hanno scelto un’opzione specifica in lingue antiche o moderne o in economia e
 diritto, nel calcolo delle note di maturità di biologia, chimica e fisica la nota finale conseguita al termine
 della II classe nelle singole materie e la nota di scienze sperimentali, conseguita al termine della III
+
+16
+
+414.110
 classe, hanno il medesimo peso. Le note di maturità sono arrotondate verso l’alto se la loro parte
 decimale è uguale o superiore rispettivamente a 0.25 e 0.75.
 Condizioni di promozione
@@ -947,10 +1018,7 @@ condizione che la media delle note sia almeno pari al 4; nel computo del numero 
 insufficienze non conta la nota unica di scienze umane, mentre nel calcolo della media contano la
 nota di scienze sperimentali e la nota unica di scienze umane, ma non contano le singole note di
 storia, filosofia, geografia.
-
-3La
-
-nota della disciplina seguita in I classe come quarta lingua conta ai fini della promozione
+3La nota della disciplina seguita in I classe come quarta lingua conta ai fini della promozione
 unicamente per il computo della media.
 4Le note dell’insegnamento religioso cattolico o evangelico e dei corsi facoltativi non contano ai fini
 della promozione.
@@ -987,6 +1055,10 @@ Art. 83
 formazione impiegata/impiegato di commercio AFC per la formazione di base organizzata dalla
 scuola.
 2Il piano di studio della Scuola cantonale di commercio è approvato dal Consiglio di Stato.
+17
+
+414.110
+
 Discipline obbligatorie
 1L’insieme delle discipline obbligatorie è costituito dalle discipline fondamentali e da
 Art. 84
@@ -1009,9 +1081,7 @@ la geografia;
 m) l’educazione fisica;
 n) il progetto interdisciplinare;
 o) l’area di sperimentazione.
-
 2L’opzione è scelta fra le seguenti discipline:
-
 a) francese;
 b) comunicazione;
 c) matematica applicata all’economia;
@@ -1022,9 +1092,8 @@ francese e francese 2, per gli allievi che hanno concluso il corso opzionale di 
 indipendentemente dalla nota conseguita.
 4L’opzione scienze umane riunisce le discipline diritto, economia politica, geografia e storia.
 Economia aziendale
-Art. 85
-La direzione di istituto definisce d’intesa con l’UIMS il numero di corsi tematici tenuto conto
-della DOI.
+Art. 8514 La direzione di istituto definisce d’intesa con la Sezione il numero di corsi tematici tenuto
+conto della DOI.
 Progetto interdisciplinare
 1Il progetto interdisciplinare è organizzato secondo i seguenti criteri:
 Art. 86
@@ -1046,14 +1115,22 @@ Art. 88
 Insegnamento religioso e corsi complementari
 1L’insegnamento religioso cattolico o evangelico è facoltativo.
 Art. 89
+
+14
+
+18
+
+Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+
+414.110
 2A tutti gli allievi è offerto un corso complementare di teatro di due ore settimanali. La direzione di
-istituto, d’intesa con l’UIMS, può organizzare nell’ambito della DOI corsi complementari ai fini di
-estendere l’offerta formativa nei settori di studio delle scienze umane e delle lingue.
+
+istituto, d’intesa con la Sezione, può organizzare nell’ambito della DOI corsi complementari ai fini di
+estendere l’offerta formativa nei settori di studio delle scienze umane e delle lingue.15
 Capitolo secondo
 Contenuto degli esami di ammissione
 Contenuti
-1Gli allievi di cui all’art. 43 cpv. 1 lett. a):
-Art. 90
+Art. 9016 1Gli allievi di cui all’art. 43 cpv. 1 lett. a):
 a) devono sostenere un esame di ammissione scritto e orale in italiano, tedesco e matematica;
 l’esame è superato con la sufficienza in tutte le discipline;
 b) se intendono seguire il corso di francese 2 devono superare un esame scritto e orale; sono
@@ -1066,19 +1143,16 @@ in tutte le discipline o con al massimo due insufficienze non inferiori al 3, di
 nelle quattro discipline con esame scritto;
 b) se intendono seguire il corso di francese 2, devono superare un esame scritto e orale.
 3Gli allievi di cui all’art. 44 cpv. 1:
-
-a)
-
-devono superare gli esami scritti e orali e recuperare la formazione professionale pratica definiti
-caso per caso dalla direzione di istituto d’intesa con l’UIMS a dipendenza del precedente curricolo
-scolastico;
+a) devono superare gli esami scritti e orali e recuperare la formazione professionale pratica definiti
+caso per caso dalla direzione di istituto d’intesa con la Sezione a dipendenza del precedente
+curricolo scolastico;
 b) per l’ammissione in III classe, devono superare gli esami e recuperare la formazione
-professionale pratica definiti dalla direzione di istituto d’intesa con l’UIMS.
+professionale pratica definiti dalla direzione di istituto d’intesa con la Sezione.
 4Gli allievi di cui all’art. 44 cpv. 2:
 a) se sono in possesso della maturità professionale commerciale, devono superare un esame scritto
 e orale in scienze naturali se non hanno frequentato con successo fino alla III classe il corso della
 disciplina complementare scienze/ecologia/ambiente; devono pure recuperare la formazione
-professionale pratica definita caso per caso dalla direzione di istituto d’intesa con l’UIMS;
+professionale pratica definita caso per caso dalla direzione di istituto d’intesa con la Sezione;
 b) se sono in possesso di un attestato federale di capacità commerciale, devono sostenere un
 esame scritto e orale in italiano, tedesco, inglese, matematica e scienze naturali; l’esame è
 superato con la sufficienza in tutte le discipline o con al massimo una insufficienza non inferiore al
@@ -1099,12 +1173,23 @@ Art. 92
 2Ogni anno scolastico la direzione di istituto stabilisce quali corsi organizzare sulla base del piano di
 studio, delle iscrizioni e della DOI.
 3È escluso il cambiamento dell’opzione nel passaggio dalla III alla IV classe.
+
+15
+16
+
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+19
+
+414.110
 4Possono iscriversi all’opzione di francese gli allievi che hanno seguito il corso di francese 2 o che
+
 hanno superato un esame di ammissione.
 Insegnamento bilingue
 1L’allievo decide di frequentare l’insegnamento bilingue entro la fine della II classe.
 Art. 93
-2La direzione di istituto stabilisce, d’intesa con l’UIMS, il numero dei corsi e i criteri di ammissione.
+2La direzione di istituto stabilisce, d’intesa con la Sezione, il numero dei corsi e i criteri di
+ammissione.17
 3L’allievo che ha scelto l’insegnamento bilingue è tenuto a frequentarlo anche in IV classe.
 Corsi tematici
 1Nei casi in cui l’insegnamento di una disciplina preveda la possibilità di scelta fra diversi
@@ -1123,7 +1208,6 @@ primo livello di obiettivi interdisciplinari dell’insegnamento.
 l’economia politica, la geografia, la storia. Esso comprende parzialmente anche l’insegnamento della
 civica e dell’educazione alla cittadinanza, per la quale la valutazione attestante il raggiungimento degli
 obiettivi è inserita nelle note semestrali e finali:
-
 a) di economia aziendale, geografia e storia in I classe;
 b) di economia aziendale, diritto, geografia e storia in II classe;
 c) di economia aziendale, diritto, economia politica, geografia e storia in III classe;
@@ -1152,7 +1236,15 @@ Art. 98
 a) con la sufficienza in tutte le discipline obbligatorie;
 b) alla condizione che nelle discipline di cui alla lettera a) sussistano al massimo due insufficienze
 non inferiori al 3 e che la media delle note finali sia almeno pari al 4.
+17
+
+20
+
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+
+414.110
 2La promozione alla IV classe è data se le condizioni del cpv. 1 sono adempiute e se i risultati
+
 conseguiti agli esami di cui all’art. 102 permettono l’ottenimento dell’attestato federale di capacità alla
 fine della IV classe.
 3Nel computo della media contano doppio le note di italiano, tedesco, economia aziendale,
@@ -1180,13 +1272,12 @@ a) le note delle seguenti materie:
 7. economia politica
 8. matematica
 9. scienze naturali
-
-10. storia
-11. geografia
-12. educazione fisica e sportiva
-13. progetto interdisciplinare
-14. opzione
-15. area di sperimentazione;
+10.storia
+11.geografia
+12.educazione fisica e sportiva
+13.progetto interdisciplinare
+14.opzione
+15.area di sperimentazione;
 b) il titolo del progetto interdisciplinare;
 c) il titolo dei corsi tematici di economia aziendale della IV classe;
 d) la nota di francese conseguita al termine del II anno.
@@ -1207,7 +1298,12 @@ diritto di voto tutti i docenti delle materie obbligatorie le cui note figurano 
 cui insegnamento è stato impartito fino all’ultimo anno; qualora, per motivi di forza maggiore, si
 verifichino assenze, la discussione avrà luogo solo nel caso in cui, a giudizio della direzione di istituto,
 sussistano le condizioni per una decisione.
+
+21
+
+414.110
 4La discussione nel consiglio di classe è introdotta dal docente di classe, il quale redige il verbale
+
 della seduta; ogni docente avente diritto di voto deve intervenire presentando tutti gli elementi di
 giudizio a sua conoscenza.
 5Ogni docente che ne abbia diritto esprime un solo voto, indipendentemente dal numero delle materie
@@ -1234,9 +1330,7 @@ alla fine della IV classe.
 doppio rispetto alle altre note previste nell’ambito della procedura di qualificazione.
 6Per la nota di economia e società (nota scolastica) fa stato la media, arrotondata al mezzo punto per
 eccesso, delle note di maturità di diritto e di economia politica.
-
 7Per la nota della formazione aziendale fanno stato le note scolastiche conseguenti ai controlli di
-
 competenza effettuati durante il III anno e gli esami orale e scritto.
 8Per la nota dell’area ICA (informazione, comunicazione, amministrazione) fanno stato la nota
 dell’esame di dattilografia, le note semestrali di comunicazione del II anno e del primo semestre del III
@@ -1256,6 +1350,10 @@ Art. 105 Il presente regolamento unitamente ai suoi allegati è pubblicato nel B
 leggi ed entra in vigore il 1° agosto 2016.
 
 Pubblicato nel BU 2016, 282.
+
+22
+
+414.110
 
 Allegato A
 Liceo - Piano settimanale opzione specifica OS greco
@@ -1378,7 +1476,7 @@ B.
 
 C.
 
-D
+D.
 
 E.
 
@@ -1407,6 +1505,9 @@ sperimentali si svolgono nel primo biennio, di regola con metà
 classe; il totale delle ore di laboratorio per disciplina deve
 essere equivalente a 1 ora settimanale per un anno scolastico.
 
+23
+
+414.110
 Allegato B
 Liceo - Piano settimanale opzioni specifiche OS latino, OS francese, OS tedesco, OS inglese,
 OS spagnolo
@@ -1553,9 +1654,11 @@ B.
 
 C.
 
-D
+D.
 
 E.
+
+24
 
 cfr. art. 65 del regolamento delle scuole medie superiori.
 2 ore nel secondo semestre di III classe, 2 ore nel primo
@@ -1569,8 +1672,9 @@ sperimentali si svolgono nel primo biennio, di regola con metà
 classe; il totale delle ore di laboratorio per disciplina deve
 essere equivalente a 1 ora settimanale per un anno scolastico.
 
+414.110
 Allegato C
-Liceo – Piano settimanale opzioni specifiche OS fisica e applicazioni della matematica, OS
+Liceo - Piano settimanale opzioni specifiche OS fisica e applicazioni della matematica, OS
 biologia e chimica
 I
 II
@@ -1720,7 +1824,7 @@ B.
 
 C.
 
-D
+D.
 
 E.
 
@@ -1742,8 +1846,11 @@ fisica e applicazioni della matematica nonché biologia e
 chimica sono organizzate nell’ambito delle ore previste nel
 piano delle lezioni settimanali.
 
+25
+
+414.110
 Allegato D
-Liceo – Piano settimanale opzione specifica OS economia e diritto
+Liceo - Piano settimanale opzione specifica OS economia e diritto
 I
 II
 III
@@ -1842,8 +1949,7 @@ Opzione complementare
 –
 2
 2
-A
-Lavoro di maturità
+Lavoro di maturitàA
 –
 –
 1
@@ -1889,9 +1995,11 @@ B.
 
 C.
 
-D
+D.
 
 E.
+
+26
 
 cfr. art. 65 del regolamento delle scuole medie superiori.
 2 ore nel secondo semestre di III classe, 2 ore nel primo
@@ -1905,6 +2013,7 @@ sperimentali si svolgono nel primo biennio, di regola con metà
 classe; il totale delle ore di laboratorio per disciplina deve
 essere equivalente a 1 ora settimanale per un anno scolastico.
 
+414.110
 Allegato E
 Scuola cantonale di commercio – Piano settimanale
 I
@@ -1921,10 +2030,9 @@ Tedesco
 3
 3
 3
-A
 Inglese
 3
-3
+3A
 3
 Comunicazione
 3
@@ -2005,7 +2113,6 @@ F
 
 4
 3
-
 3
 5
 
@@ -2049,3 +2156,5 @@ Comprende le parti pratiche integrate (PPI).
 L’insegnamento dell’opzione comunicazione, dell’opzione
 matematica applicata all’economia e dell’opzione scienze
 umane può essere organizzato per blocchi tematici.
+
+27
