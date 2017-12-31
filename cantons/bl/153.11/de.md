@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.11"
 title: "Verordnung zur Arbeitszeit"
 lang: "de"
-version: "2017-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.11/versions/2000/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.11/versions/2693/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3044"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>zur Arbeitszeit
 
-Vom 04.01.2000 (Stand 01.01.2017)
+Vom 04.01.2000 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 39 Absatz 2 des Gesetzes vom 25. September 1997[^1] über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Landschaft (Personalgesetz) und § 4 Absätze 1 und 2 des Dekrets zum Personalgesetz vom 5. Februar 1998[^2] (Personaldekret),
+gestützt auf § 39 Abs. 2 des Gesetzes vom 25. September 1997[^1] über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Landschaft (Personalgesetz) und § 4 Abs. 1 und 2 des Dekrets zum Personalgesetz vom 5. Februar 1998[^2] (Personaldekret),
 
 beschliesst:
 
@@ -64,7 +64,7 @@ beschliesst:
 
 <sup>3</sup> Aufgrund betrieblicher Anforderungen können andere Ansprechzeiten oder einzelne feste Arbeitseinsätze angeordnet werden.
 
-<sup>4</sup> Für die Ausübung bestimmter Funktionen kann die Anstellungsbehörde das Arbeitsende gemäss Absatz 1 auf 22.00 Uhr verschieben, wobei aber kein Anspruch auf eine Nachtzulage entsteht.
+<sup>4</sup> Für die Ausübung bestimmter Funktionen kann die Anstellungsbehörde das Arbeitsende gemäss Abs. 1 auf 22.00 Uhr verschieben, wobei aber kein Anspruch auf eine Nachtzulage entsteht.
 
 ###### § 6 \* Telearbeit
 
@@ -130,7 +130,7 @@ beschliesst:
 
 <sup>4</sup> In Organisationseinheiten mit notwendiger Betriebsbereitschaft an Samstagen, Sonntagen und gesetzlichen Feiertagen gelten auch diese als Arbeitstage.
 
-<sup>5</sup> Mitarbeiterinnen und Mitarbeiter der Organisationseinheiten gemäss Absatz 4 dürfen maximal an 7 aufeinanderfolgenden Arbeitstagen eingesetzt werden.
+<sup>5</sup> Mitarbeiterinnen und Mitarbeiter der Organisationseinheiten gemäss Abs. 4 dürfen maximal an 7 aufeinanderfolgenden Arbeitstagen eingesetzt werden.
 
 ###### § 9 Angeordnete Kompensationstage
 
@@ -165,7 +165,7 @@ beschliesst:
 
 <sup>1</sup> Bei einer mehr als 7-stündigen Tagesarbeitszeit muss eine unbezahlte Pause von mindestens 30 Minuten Dauer eingehalten werden.
 
-<sup>2</sup> Wenn der Arbeitsplatz aus betrieblichen Gründen nicht verlassen werden kann, wird auf Anordnung der Anstellungsbehörde die Pause gemäss Absatz 1 als Arbeitszeit angerechnet.
+<sup>2</sup> Wenn der Arbeitsplatz aus betrieblichen Gründen nicht verlassen werden kann, wird auf Anordnung der Anstellungsbehörde die Pause gemäss Abs. 1 als Arbeitszeit angerechnet.
 
 ###### § 13 Nachtdienst
 
@@ -223,11 +223,11 @@ beschliesst:
 
 <sup>4</sup> ... \*
 
-###### § 18 \* Absenzen infolge von Fort- und Weiterbildung
+###### § 18 \* Absenzen infolge von Personalentwicklungsmassnahmen \*
 
-<sup>1</sup> Angeordnete Fortbildung gilt als Arbeitszeit. Sowohl Voll- wie auch Teilzeitarbeitenden wird der effektive Zeitaufwand bis maximal zur Höhe der täglichen Sollarbeitszeit von 8,4 Stunden pro Tag angerechnet. \*
+<sup>1</sup> Angeordnete Personalentwicklungsmassnahmen gelten als Arbeitszeit. Sowohl Voll- wie auch Teilzeitarbeitenden wird der effektive Zeitaufwand angerechnet. \*
 
-<sup>2</sup> Bei nicht angeordneter Fortbildung oder bei Weiterbildung ist die Übernahme von Arbeitszeit im Einzelfall zu vereinbaren.
+<sup>2</sup> Bei nicht angeordneten Personalentwicklungsmassnahmen ist die Übernahme von Arbeitszeit im Einzelfall zu vereinbaren. \*
 
 <sup>3</sup> Über Ausnahmen entscheidet die Anstellungsbehörde.
 
@@ -283,9 +283,9 @@ beschliesst:
 
 ###### § 25 \* Definition
 
-<sup>1</sup> Überzeit ist die in den Lohnklassen 8-28 über die Sollarbeitszeit hinaus im Voraus angeordnete oder nachträglich innert 1 Woche genehmigte Arbeitszeit. \*
+<sup>1</sup> Überzeit ist die in den Lohnklassen 8–28 über die Sollarbeitszeit hinaus im Voraus angeordnete oder nachträglich innert 1 Woche genehmigte Arbeitszeit. \*
 
-<sup>2</sup> In den Lohnklassen 1-7 kann, mit Ausnahme der Verpflichtung zur Leistung von Pikettdienst, keine Überzeit angeordnet werden. \*
+<sup>2</sup> In den Lohnklassen 1–7 kann, mit Ausnahme der Verpflichtung zur Leistung von Pikettdienst, keine Überzeit angeordnet werden. \*
 
 ###### § 26 \* Höchstdauer
 
@@ -309,7 +309,7 @@ beschliesst:
 
 ###### § 29 Barvergütung
 
-<sup>1</sup> Die Barvergütung ist die Ausnahme und nur in den Lohnklassen 8-28 möglich. \*
+<sup>1</sup> Die Barvergütung ist die Ausnahme und nur in den Lohnklassen 8–28 möglich. \*
 
 <sup>2</sup> Die Ausrichtung einer Barvergütung ist von der oder dem Vorgesetzten schriftlich zu beantragen. Die Anstellungsbehörde entscheidet.
 
@@ -325,7 +325,7 @@ beschliesst:
 
 <sup>2</sup> Als Samstagsarbeit gilt die an Samstagen, die nicht auf einen gesetzlichen Feiertag fallen, von 06.00 Uhr bis 20.00 Uhr geleistete Arbeit.
 
-<sup>3</sup> Als Sonntagsarbeit gilt die an Sonn- und gesetzlichen Feiertagen von 20.00 Uhr des Vortages bis 06.00 Uhr des folgenden Werktages geleistete Arbeit.
+<sup>3</sup> Als Sonntagsarbeit gilt die an Sonn- und gesetzlichen Feiertagen von 20.00 Uhr des Vortags bis 06.00 Uhr des folgenden Werktags geleistete Arbeit.
 
 ###### § 32 Zuständigkeit
 
@@ -333,7 +333,7 @@ beschliesst:
 
 ###### § 33 Zulage
 
-<sup>1</sup> Die Zulage für die in den Lohnklassen 28 bis und mit 11 eingereihten Mitarbeiterinnen und Mitarbeitern für angeordnete Nacht- Samstags- und Sonntagsarbeit beträgt je Stunde CHF 10. \*
+<sup>1</sup> Die Zulage für die in den Lohnklassen 28 bis und mit 11 eingereihten Mitarbeiterinnen und Mitarbeitern für angeordnete Nacht- Samstags- und Sonntagsarbeit beträgt je Stunde CHF 10.–. \*
 
 <sup>2</sup> Die Zulagen werden bezogen auf die Arbeitsdauer pro rata ausbezahlt. Die minimale Anrechnungszeit beträgt 15 Minuten pro Stunde.
 
@@ -341,7 +341,7 @@ beschliesst:
 
 <sup>4</sup> Eine Indexierung der Zulagen gemäss § 49 des Personaldekretes findet nicht statt. \*
 
-<sup>5</sup> Für die Ausübung bestimmter Funktionen kann von der Ausrichtung der Zulage abgesehen oder diese durch eine pauschale Abgeltung pro Zeiteinheit ersetzt werden. Letztere darf die Höhe des in Absatz 1 erwähnten Ansatzes pro Einsatz nicht übertreffen.
+<sup>5</sup> Für die Ausübung bestimmter Funktionen kann von der Ausrichtung der Zulage abgesehen oder diese durch eine pauschale Abgeltung pro Zeiteinheit ersetzt werden. Letztere darf die Höhe des in Abs. 1 erwähnten Ansatzes pro Einsatz nicht übertreffen.
 
 <sup>6</sup> Für dauerhaft und regelmässig bezogene Inkonvenienzzulagen besteht während der Ferien ein Anspruch ab dem 1. Tag. \*
 
@@ -351,9 +351,9 @@ beschliesst:
 
 <sup>1</sup> Als Pikettdienst gilt die angeordnete und auf die sofortige Abrufmöglichkeit beschränkte Einsatzbereitschaft, die ausserhalb des angestammten Arbeitsortes und ausserhalb der vereinbarten Sollarbeitszeit geleistet wird.
 
-<sup>2</sup> Die grundsätzlich dauernd bestehende Einsatzbereitschaft von Mitarbeiterinnen und Mitarbeitern für den Einsatz zur Bewältigung ausserordentlicher Ereignisse (wie Katastrophen, Behebung schwerwiegender technischer Pannen) gilt nicht als Pikettdienst im Sinne von Absatz 1. \*
+<sup>2</sup> Die grundsätzlich dauernd bestehende Einsatzbereitschaft von Mitarbeiterinnen und Mitarbeitern für den Einsatz zur Bewältigung ausserordentlicher Ereignisse (wie Katastrophen, Behebung schwerwiegender technischer Pannen) gilt nicht als Pikettdienst im Sinne von Abs. 1. \*
 
-<sup>3</sup> Die Einsatzbereitschaft gemäss Absatz 2 kann mit einer vertraglich zu vereinbarenden einmaligen Pauschalentschädigung abgegolten werden. Die Bestimmungen über den Pikettdienst gelten mit Ausnahme von § 36 Absätze 1 und 2 sinngemäss.
+<sup>3</sup> Die Einsatzbereitschaft gemäss Abs. 2 kann mit einer vertraglich zu vereinbarenden einmaligen Pauschalentschädigung abgegolten werden. Die Bestimmungen über den Pikettdienst gelten mit Ausnahme von § 36 Abs. 1 und 2 sinngemäss.
 
 ###### § 34a \* Begriff Bereitschaftsdienst
 
@@ -365,7 +365,7 @@ beschliesst:
 
 <sup>1</sup> Ist entsprechend dem Einsatzplan die Anwesenheit im Spital zwingend erforderlich, gilt die gesamte Anwesenheitszeit als Arbeitszeit.
 
-<sup>2</sup> Falls die Anwesenheit im Spital aufgrund dienstfremder Gründe erfolgt, z.B. ferner Wohnort usw., gilt dies nicht als Arbeitszeit, sondern wird gleichbehandelt wie der Pikettdienst von zu Hause aus.
+<sup>2</sup> Falls die Anwesenheit im Spital aufgrund dienstfremder Gründe erfolgt, z. B. ferner Wohnort usw., gilt dies nicht als Arbeitszeit, sondern wird gleichbehandelt wie der Pikettdienst von zu Hause aus.
 
 ###### § 34c \* Begriff Pikettdienst bei der Staatsanwaltschaft, der Jugendanwaltschaft und der Polizei
 
@@ -379,7 +379,7 @@ beschliesst:
 
 ###### § 36 Höhe der Zulage
 
-<sup>1</sup> Die Pikettentschädigung beträgt für Mitarbeiterinnen und Mitarbeiter in den Lohnklassen 28 bis und mit 11 pro Stunde CHF 2. \*
+<sup>1</sup> Die Pikettentschädigung beträgt für Mitarbeiterinnen und Mitarbeiter in den Lohnklassen 28 bis und mit 11 pro Stunde CHF 2.–. \*
 
 <sup>2</sup> Sie ist für die Dauer des Pikettdienstes bis zu einem allfälligen Einsatz geschuldet.
 
@@ -387,7 +387,7 @@ beschliesst:
 
 ###### § 37 Auszahlung
 
-<sup>1</sup> Die Abrechnung hat mindestens einmal jährlich zu erfolgen. Die Anstellungsbehörde kann abweichende Regelungen bewilligen.
+<sup>1</sup> Die Abrechnung hat mindestens 1-mal jährlich zu erfolgen. Die Anstellungsbehörde kann abweichende Regelungen bewilligen.
 
 ###### § 38 \* Arbeitszeit während des Pikettdienstes
 
@@ -409,7 +409,7 @@ beschliesst:
 
 ###### § 39a \* Übergangsbestimmung zur Änderung vom 27. Januar 2015
 
-<sup>1</sup> In den Lohnklassen 1-7 bereits angeordnete Überzeit ist zu kompensieren und darf nicht vergütet werden.
+<sup>1</sup> In den Lohnklassen 1–7 bereits angeordnete Überzeit ist zu kompensieren und darf nicht vergütet werden.
 
 <sup>2</sup> Bei Auflösung des Arbeitsverhältnisses kann der Regierungsrat, resp. die Geschäftsleitung der Gerichte, im Ausnahmefall auf Antrag der oder des Vorgesetzten eine Barvergütung ausrichten.
 
@@ -505,6 +505,9 @@ GS 33.1033
 | 22.12.2015 | 01.03.2016 | § 34c | eingefügt | GS 2015.093 |
 | 22.12.2015 | 01.03.2016 | § 38 Abs. 1 | geändert | GS 2015.093 |
 | 15.11.2016 | 01.01.2017 | § 16a | eingefügt | GS 2016.062 |
+| 12.12.2017 | 01.01.2018 | § 18 | Titel geändert | GS 2017.076 |
+| 12.12.2017 | 01.01.2018 | § 18 Abs. 1 | geändert | GS 2017.076 |
+| 12.12.2017 | 01.01.2018 | § 18 Abs. 2 | geändert | GS 2017.076 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -546,7 +549,10 @@ GS 33.1033
 | § 17 Abs. 3 | 18.09.2012 | 01.01.2013 | aufgehoben | GS 37.1039 |
 | § 17 Abs. 4 | 18.09.2012 | 01.01.2013 | aufgehoben | GS 37.1039 |
 | § 18 | 18.09.2012 | 01.01.2013 | totalrevidiert | GS 37.1039 |
+| § 18 | 12.12.2017 | 01.01.2018 | Titel geändert | GS 2017.076 |
 | § 18 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | GS 37.1253 |
+| § 18 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | GS 2017.076 |
+| § 18 Abs. 2 | 12.12.2017 | 01.01.2018 | geändert | GS 2017.076 |
 | § 19 | 18.09.2012 | 01.01.2013 | aufgehoben | GS 37.1039 |
 | § 21 Abs. 1 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
 | § 22 Abs. 2 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
@@ -585,8 +591,8 @@ GS 33.1033
 | § 38 Abs. 1 | 22.12.2015 | 01.03.2016 | geändert | GS 2015.093 |
 | § 39a | 27.01.2015 | 01.03.2015 | eingefügt | GS 2015.002 |
 
-[^1]: GS 32.1008, SGS 150
-[^2]: GS 33.0017, SGS 150.1
-[^3]: GS 27.360, SGS 153.11
-[^4]: GS 25.348, SGS 157.91
-[^5]: GS 24.223, SGS 153.12
+[^1]: SGS 150
+[^2]: SGS 150.1
+[^3]: GS 27.360
+[^4]: GS 25.348
+[^5]: GS 24.223
