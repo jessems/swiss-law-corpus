@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BL"
 number: "350.112"
-title: "Reglement über den Tarif für Zuschläge zu Prämien und Brandschutzabgaben"
+title: "Reglement über den Tarif für Zuschläge zu Prämien und Präventions- und Interventionsbeiträgen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/9704/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/222056/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2717"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ format: "pdf"
 350.112
 
 Reglement über den Tarif für Zuschläge zu Prämien und
-Brandschutzabgaben
-Vom 8. Februar 2011 (Stand 1. Januar 2011)
+Präventions- und Interventionsbeiträgen *
+Vom 8. Februar 2011 (Stand 1. Januar 2018)
 Die Verwaltungskommission der Basellandschaftlichen Gebäudeversicherung
 (BGV),
 gestützt auf die § 6 Absatz 3 Buchstabe g und gbis und §§ 34 sowie 34a des
@@ -27,8 +27,8 @@ beschliesst:
 § 1
 Grundsätze
 1
-Ist ein Gebäude einer erhöhten Schadengefahr ausgesetzt oder ist mit erhöhter Schadenvergütung zu rechnen, so wird zusätzlich zur Grundprämie und der
-Brandschutzabgabe jeweils ein Zuschlag erhoben.
+Ist ein Gebäude einer erhöhten Schadengefahr ausgesetzt oder ist mit erhöhter Schadenvergütung zu rechnen, so wird zusätzlich zur Grundprämie und
+dem Präventions- und Interventionsbeitrag jeweils ein Zuschlag erhoben. *
 2
 Die Zuschläge setzen sich aus einem Betriebszuschlag und einem allfälligen
 Sonderzuschlag zusammen. Für wirksame schadenverhütende Massnahmen
@@ -41,13 +41,12 @@ Die Einzelrisikobewertung nach § 4 des Reglementes bleibt vorbehalten.
 § 2
 Tarifierung
 1
-Die BGV setzt die Zuschläge zu den Prämien und Brandschutzabgaben für
-das versicherte Gebäude aufgrund dieses Reglementes fest und gibt davon
-den Gebäudeeigentümern Kenntnis.
+Die BGV setzt die Zuschläge zu den Prämien und Präventions- und Interventionsbeiträgen für das versicherte Gebäude aufgrund dieses Reglementes fest
+und gibt davon den Gebäudeeigentümern Kenntnis. *
 2
-Die Zuschläge zu den Prämien und Brandschutzabgaben werden rückwirkend
-ab Bezug des Gebäudes sowie nach jeder wesentlichen Änderung des Risikos
-erhoben.
+Die Zuschläge zu den Prämien und Präventions- und Interventionsbeiträgen
+werden rückwirkend ab Bezug des Gebäudes sowie nach jeder wesentlichen
+Änderung des Risikos erhoben. *
 3
 Der Eigentümer hat der BGV jede Gefahrenerhöhung und Gefahrenverminderung mitzuteilen.
 1) GS 27.690, SGS 350
@@ -57,19 +56,19 @@ Der Eigentümer hat der BGV jede Gefahrenerhöhung und Gefahrenverminderung mitz
 
 GS 37.0458
 
-2
-
 350.112
 
+2
 § 3
 
 Grundsätze für die Festlegung der Zuschläge zu Prämien und
-Brandschutzabgaben
+Präventions- und Interventionsbeiträgen *
 1
-Die Zuschläge zu den Prämien und Brandschutzabgaben werden grundsätzlich für jedes Gebäude als Ganzes festgesetzt.
+Die Zuschläge zu den Prämien und Präventions- und Interventionsbeiträgen
+werden grundsätzlich für jedes Gebäude als Ganzes festgesetzt. *
 2
 Besteht ein Gebäude aus verschiedenen Teilen mit unterschiedlicher Nutzung, wird in der Regel jeweils ein mittlerer Satz für Zuschläge zu den Prämien
-und Brandschutzabgaben für das gesamte Gebäude festgelegt.
+und Präventions- und Interventionsbeiträgen für das gesamte Gebäude festgelegt. *
 3
 Fehlt eine Unterteilung in F 90-Brandabschnitte (F 90 = tragende und raumabschliessende Bauteile mit einem Feuerwiderstand von mindestens 90 Minuten), sind für die Tarifierung des ganzen Gebäudes die Zuschläge massgebend, die für den Teil mit dem höchsten Risiko gelten.
 4
@@ -79,14 +78,16 @@ den Eigentumsverhältnissen aufgrund der vorhandenen Risiken für beide Gebäude
 § 4
 Einzelrisikobewertung
 1
-Für Gebäude mit Brandabschnitten von über 800 m² werden die Zuschläge zu
-den Prämien und Brandschutzabgaben in der Regel mit Hilfe der Einzelrisikobewertungsmethode berechnet.
+Für Gebäude mit Brandabschnitten von über 800 m² werden die Zuschläge
+zu den Prämien und Präventions- und Interventionsbeiträgen in der Regel mit
+Hilfe der Einzelrisikobewertungsmethode berechnet. *
 2
 Basis für die Einzelrisikobewertung bildet das Brandrisiko-Berechnungsverfahren nach der Dokumentation 81 des Schweizerischen Ingenieur- und Architektenvereins (SIA-Dokumentation 81).
 3
 In besonderen Fällen kann die Einzelrisikobewertung auch für andere Gebäude angewendet werden.
 
-2 Festsetzung der Zuschläge zu Prämien und Brandschutzabgaben
+2 Festsetzung der Zuschläge zu Prämien und Präventions- und
+Interventionsbeiträgen *
 § 5
 Betriebsklassen und Zuordnung
 1
@@ -98,11 +99,7 @@ Die Betriebszuschläge werden aufgrund der Betriebsklasse gemäss Anhang
 3
 Die Einzelrisikobewertung nach § 4 und die Tarifierung in besonderen Fällen
 bleiben vorbehalten.
-§ 6
-Betriebszuschlags-Sätze
-1
-Die Betriebszuschlags-Sätze werden je CHF 1'000 des Versicherungswertes
-festgelegt.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0458
@@ -111,12 +108,17 @@ GS 37.0458
 
 350.112
 
+§ 6
+Betriebszuschlags-Sätze
+1
+Die Betriebszuschlags-Sätze werden je CHF 1'000 des Versicherungswertes
+festgelegt.
+2
 Die Betriebszuschlags-Sätze für die Betriebsklassen 1 bis 8 werden im Anhang 2 dieses Reglementes verbindlich festgelegt.
 3
-Nach Abzug allfälliger Rabatte darf der Zuschlag zur Prämie CHF --.19 und
-der Zuschlag zur Brandschutzabgabe CHF --.08 je CHF 1'000 Versicherungswert nicht unterschreiten.
-2
-
+Nach Abzug allfälliger Rabatte dürfen der Zuschlag zur Prämie CHF --.19 und
+der Zuschlag zum Präventions- und Interventionsbeitrag CHF --.08 je
+CHF 1'000 Versicherungswert nicht unterschreiten. *
 § 7
 Rabatte
 1
@@ -132,7 +134,7 @@ Betriebszuschlägen Sonderzuschläge erhoben.
 2
 Die Sonderzuschläge werden aufgrund der vorhandenen Risiken im konkreten Einzelfall von der Verwaltung festgelegt.
 3
-Die Sonderzuschläge können für Prämien bis zu CHF 5.04 und für Brandschutzabgaben bis zu CHF 1.96 je CHF 1'000 Versicherungswert betragen.
+Die Sonderzuschläge können für Prämien bis zu CHF 5.04 und für Präventions- und Interventionsbeiträge bis zu CHF 1.96 je CHF 1'000 Versicherungswert betragen. *
 4
 Werden Sonderzuschläge erhoben, können keine Rabatte gewährt werden.
 
@@ -148,10 +150,10 @@ Das Reglement wird bei allen End-, Nach- und Revisionsschätzungen angewandt.
 § 10
 Aufhebung des bisherigen Rechts
 1
-Das Reglement vom 13. September 1990 1) über den Prämienzuschlags-Tarif
+Das Reglement vom 13. September 1990 3) über den Prämienzuschlags-Tarif
 wird aufgehoben.
 
-1) GS 30.369, SGS 350.112
+3) GS 30.369, SGS 350.112
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -161,8 +163,8 @@ GS 37.0458
 
 4
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -181,6 +183,146 @@ Erlass
 Erstfassung
 
 GS 37.0458
+
+20.09.2017
+
+01.01.2018
+
+Erlasstitel
+
+geändert
+
+Gs 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§ 1 Abs. 1
+
+geändert
+
+Gs 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§ 2 Abs. 1
+
+geändert
+
+Gs 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§ 2 Abs. 2
+
+geändert
+
+Gs 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§3
+
+Titel geändert
+
+Gs 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§ 3 Abs. 1
+
+geändert
+
+Gs 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§ 3 Abs. 2
+
+geändert
+
+Gs 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§ 4 Abs. 1
+
+geändert
+
+Gs 2017.090
+
+20.09.2017
+
+01.01.2018
+
+Titel 2
+
+geändert
+
+Gs 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§ 6 Abs. 3
+
+geändert
+
+Gs 2017.090
+
+20.09.2017
+
+01.01.2018
+
+§ 8 Abs. 3
+
+geändert
+
+Gs 2017.090
+
+20.09.2017
+
+01.01.2018
+
+Anhang 1
+
+Name und Inhalt geändert
+
+Gs 2017.090
+
+20.09.2017
+
+01.01.2018
+
+Anhang 2
+
+eingefügt
+
+Gs 2017.090
+
+20.09.2017
+
+01.01.2018
+
+Anhang 3
+
+eingefügt
+
+Gs 2017.090
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -193,7 +335,7 @@ GS 37.0458
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -211,20 +353,160 @@ Erstfassung
 
 GS 37.0458
 
+Erlasstitel
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+Gs 2017.090
+
+§ 1 Abs. 1
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+Gs 2017.090
+
+§ 2 Abs. 1
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+Gs 2017.090
+
+§ 2 Abs. 2
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+Gs 2017.090
+
+§3
+
+20.09.2017
+
+01.01.2018
+
+Titel geändert
+
+Gs 2017.090
+
+§ 3 Abs. 1
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+Gs 2017.090
+
+§ 3 Abs. 2
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+Gs 2017.090
+
+§ 4 Abs. 1
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+Gs 2017.090
+
+Titel 2
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+Gs 2017.090
+
+§ 6 Abs. 3
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+Gs 2017.090
+
+§ 8 Abs. 3
+
+20.09.2017
+
+01.01.2018
+
+geändert
+
+Gs 2017.090
+
+Anhang 1
+
+20.09.2017
+
+01.01.2018
+
+Name und Inhalt geändert
+
+Gs 2017.090
+
+Anhang 2
+
+20.09.2017
+
+01.01.2018
+
+eingefügt
+
+Gs 2017.090
+
+Anhang 3
+
+20.09.2017
+
+01.01.2018
+
+eingefügt
+
+Gs 2017.090
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0458
 
 1
 
-Anhang zu SGS 350.112, Stand 01.09.2011
+Anhang zu SGS 350.112, Stand 01.01.2018
 
-Anhang 1 zum Tarif für Zuschläge zu Prämien und Brandschutzabgaben:
+Anhang 1 zum Tarif für Zuschläge zu Prämien und Präventions- und
+Interventionsbeiträgen:
 
 Betriebsklassen und Zuordnung
-Gemäss § 5 des Reglementes über den Tarif für Zuschläge zu Prämien und
-Brandschutzabgaben vom 09. Februar 2011 werden die Gebäude folgenden
-Betriebsklassen zugeordnet:
+Gemäss § 5 des Reglements über den Tarif für Zuschläge zu Prämien und
+Präventions- und Interventionsbeiträgen vom 9. Februar 2011 werden die Gebäude folgenden Betriebsklassen zugeordnet:
 Betriebsklasse 1
 Die nicht in den Betriebsklassen 2 - 8 aufgeführten Gebäude werden in der
 Betriebsklasse 1 eingestuft und erhalten in der Regel keine Zuschläge.
@@ -258,12 +540,12 @@ Pensionen
 Restaurants, Gasthöfe, ohne Gästebetten
 Scheunen, Ställe
 Schwimmbäder, Hallenbäder, Badeanstalten, Saunas
-Spenglereien, Sanitärbetriebe
 
 2
 
-Anhang zu SGS 350.112, Stand 01.09.2011
+Anhang zu SGS 350.112, Stand 01.01.2018
 
+Spenglereien, Sanitärbetriebe
 Sporthallen, Mehrzweckgebäude, Tennishallen
 Stellwerke
 Tagesheime, Tierheime, Tierfarmen, Kleintierställe, Bienenhäuser, Ställe, Gewächshäuser
@@ -305,12 +587,12 @@ Strafanstalten
 Schützenhäuser
 Telefonzentrale
 Trafostationen
-Uhren-, Bijouterieartikel, Herstellung
 
 3
 
-Anhang zu SGS 350.112, Stand 01.09.2011
+Anhang zu SGS 350.112, Stand 01.01.2018
 
+Uhren-, Bijouterieartikel, Herstellung
 W äsche, Herstellung
 W erbezentralen
 W ohngebäude mit landwirtschaftlichem Betriebsteil, ohne Brandmauer; Nebenhöfe, mit Brandmauer ohne Löschposten oder ohne Brandmauer mit Löschposten.
@@ -347,13 +629,13 @@ Textilgewebe, Herstellung
 W ohngebäude mit landwirtschaftlichem Betriebsteil, Nebenhöfe ohne Brandmauer und ohne Löschposten
 Zement, Kalk, Gips, Herstellung
 Ziegelei, Grobkeramik
-Betriebsklasse 5
-Asphaltverarbeitung, Dachpappe, Herstellung
 
 4
 
-Anhang zu SGS 350.112, Stand 01.09.2011
+Anhang zu SGS 350.112, Stand 01.01.2018
 
+Betriebsklasse 5
+Asphaltverarbeitung, Dachpappe, Herstellung
 Bau und Reparatur von Fahrzeugen (Karossiers, Spenglereien, Spritzereien, Autoreparatur-W erkstätten)
 Chemische Fabriken, mit Verwendung oder Herstellung von Produkten der Gefährlichkeitsklasse F 3
 Fournier- und Spanplattenfabrikation
@@ -386,23 +668,68 @@ Spreng- und Feuerwerkskörper, Herstellung
 Sprengstoff, Herstellung
 Vorbehalten bleibt die Tarifierung, die bei einer Mischnutzung, bei der Einzelrisikobewertung nach SIA-Dokumentation 81 sowie bei Sonderrisiken zur Anwendung gelangt (vgl. §§ 3, 4, 5 und 8 des Reglementes über den Prämienzuschlags-Tarif).
 
-5
+1
 
-Anhang zu SGS 350.112, Stand 01.09.2011
+Anhang zu SGS 350.112, Stand 01.01.2018
 
-Anhang 2 zum Tarif für Zuschläge zu Prämien und Brandschutzabgaben
+Anhang 2 zum Tarif für Zuschläge zu Prämien und Präventions- und
+Interventionsbeiträgen
 
 Betriebszuschlags-Sätze
-
+Zuschläge zu Prämie
+Betriebs-Klasse
+1
+2
+3
+4
+5
 6
+7
+8
 
-Anhang zu SGS 350.112, Stand 01.09.2011
+Betriebszuschlagssätze je CHF 1'000
+des Versicherungswertes
+0,00
+0,19
+0,39
+0,65
+0,97
+1,94
+3,24
+4,54
 
-Anhang 3 zum Tarif für Zuschläge zu Prämien und Brandschutzabgaben
+Zuschläge zu Präventions- und Interventionsbeiträgen
+Betriebs-Klasse
+Betriebszuschlagssätze je CHF 1'000
+des Versicherungswertes
+1
+0,00
+2
+0,08
+3
+0,15
+4
+0,25
+5
+0,38
+6
+0,76
+7
+1,26
+8
+1,76
+
+1
+
+Anhang zu SGS 350.112, Stand 01.01.2018
+
+Anhang 3 zum Tarif für Zuschläge zu Prämien und Präventions- und
+Interventionsbeiträgen
 
 Rabatte für schadenverhütende Massnahmen
+1
 Für wirksame schadenverhütende Massnahmen werden für die Zuschläge zu
-Prämien und Brandschutzabgaben folgende Rabatte gewährt:
+Prämien und Präventions- und Interventionsbeiträgen folgende Rabatte gewährt:
 Massnahmen:
 Rabatt
 a. Sprinkleranlagen
@@ -427,52 +754,6 @@ f.
 Andere wirksame Massnahmen
 Rabatt je nach Nutzen
 bis 20%
-
-1
-
-Zuschläge zu Prämie
-Betriebs-Klasse
-1
-2
-3
-4
-5
-6
-7
-8
-
-Betriebszuschlagssätze je 1000 Franken
-des Versicherungswertes
-0,00
-0,19
-0,39
-0,65
-0,97
-1,94
-3,24
-4,54
-
-Zuschläge zu Brandschutzabgabe
-Betriebs-Klasse
-Betriebszuschlagssätze je 1000 Franken
-des Versicherungswertes
-1
-0,00
-2
-0,08
-3
-0,15
-4
-0,25
-5
-0,38
-6
-0,76
-7
-1,26
-8
-1,76
-
 2
 
 Die Rabatte sind kumulierbar. Maximal kann ein Rabatt von 70% gewährt
