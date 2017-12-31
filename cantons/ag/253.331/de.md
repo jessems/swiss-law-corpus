@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.331"
 title: "Verordnung über die Organisation der Justizvollzugsanstalt Lenzburg"
 lang: "de"
-version: "2017-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.331/versions/2365/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.331/versions/2549/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/124"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Organisation der Justizvollzugsanstalt Lenzburg \*
 
-Vom 21.01.2004 (Stand 01.03.2017)
+Vom 21.01.2004 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -29,9 +29,9 @@ beschliesst:
 
 <sup>2</sup> In der Strafanstalt werden vollzogen: \*
 
-- a) \* Freiheitsstrafen und stationäre Massnahmen;
+- a) \* Freiheitsstrafen, stationäre Massnahmen und Verwahrungen;
 - b) ambulante Massnahmen während des Vollzugs einer Freiheitsstrafe;
-- c) \* vorzeitiger Sanktionsantritt;
+- c) \* vorzeitiger Sanktionsvollzug;
 - d) \* Untersuchungs- und Sicherheitshaft;
 - e) \* …
 - f) andere freiheitsentziehende Sanktionen bis zum Übertritt in die geeignete Anstalt, höchstens aber für drei Monate.
@@ -103,7 +103,7 @@ beschliesst:
 
 <sup>1</sup> Die Chefin oder der Chef Sicherheitsdienst \*
 
-- a) \* leitet das für die Bewachung und Betreuung zuständige Vollzugspersonal in der Strafanstalt;
+- a) \* leitet das für die Bewachung und Betreuung zuständige Personal in der Strafanstalt;
 - b) \* sorgt zusammen mit der Leiterin oder dem Leiter Vollzug und der Leiterin oder dem Leiter Zentralgefängnis für die Gewährleistung der Anstaltssicherheit;
 - c) \* beaufsichtigt den Vollzug im Sicherheitstrakt der Strafanstalt und in der Abteilung für erhöhte Sicherheit im Zentralgefängnis;
 - d) ist zuständig für den Unterhalt aller Sicherheitseinrichtungen und der Sicherheitstechnik sowie für die laufende Schulung des im Sicherheitsdienst tätigen Personals;
@@ -113,7 +113,7 @@ beschliesst:
 
 <sup>1</sup> Die Leiterin oder der Leiter Zentralgefängnis
 
-- a) führt das für die Bewachung und Betreuung zuständige Vollzugspersonal im Zentralgefängnis;
+- a) \* führt das für die Bewachung und Betreuung zuständige Personal im Zentralgefängnis;
 - b) gewährleistet zusammen mit der Chefin oder dem Chef Sicherheitsdienst die Sicherheit im Zentralgefängnis;
 - c) ist für die vollzugstechnischen Belange im Zentralgefängnis und in Zusammenarbeit mit der Leiterin oder dem Leiter Vollzug und der Chefin oder dem Chef Sicherheitsdienst für einen den gesetzlichen Vorschriften entsprechenden Vollzug der freiheitsentziehenden Sanktionen verantwortlich;
 - d) ist zuständig für die Bearbeitung der Disziplinarfälle im Zentralgefängnis (Ausnahmen: Sicherheitsabteilung II und Abteilung 60plus) und legt diese der Direktorin oder dem Direktor zum Entscheid vor;
@@ -161,9 +161,20 @@ beschliesst:
 
 # 4. Disziplinarwesen
 
-###### § 12 1. Zuständigkeiten und Sanktionen
+###### § 11a \* 1. Tatbestände
 
-<sup>1</sup> Die Disziplinarbefugnis gegenüber Gefangenen steht der Direktorin oder dem Direktor zu. In deren oder dessen Abwesenheit übernimmt die Leiterin oder der Leiter Vollzug diese Aufgabe. \*
+<sup>1</sup> Als schuldhafte Pflichtverletzungen, die eine Disziplinierung zur Folge haben, gelten insbesondere:
+
+- a) Gewalt, Drohung oder Beschimpfung gegen das Personal, Mitgefangene oder andere Personen;
+- b) Entweichung, Flucht oder Versuche dazu;
+- c) Schmuggel und Besitz verbotener Gegenstände;
+- d) Alkohol- und Drogentatbestände, wobei die Verweigerung von Blut- und Urinproben und Atemlufttests einem Verstoss gleichgesetzt ist;
+- e) Beschädigung und Aneignung von fremdem Eigentum;
+- f) Ungehorsam gegen Anordnungen des Personals.
+
+###### § 12 2. Zuständigkeiten und Sanktionen \*
+
+<sup>1</sup> Die Disziplinarbefugnis gegenüber Gefangenen steht der Direktorin oder dem Direktor sowie deren oder dessen Stellvertretung zu. \*
 
 <sup>2</sup> Der Direktorin oder dem Direktor stehen folgende Disziplinarsanktionen zur Verfügung: \*
 
@@ -180,15 +191,17 @@ beschliesst:
 
 <sup>5</sup> Die strafrechtliche Ahndung eines Disziplinarverstosses bleibt vorbehalten.
 
-###### § 13 2. Verfahren und Rechtsmittel
+<sup>6</sup> Die Direktorin oder der Direktor kann die Disziplinarbefugnis in einem Reglement an weitere Mitarbeitende delegieren. Von der Delegation ausgenommen ist die Verfügung von Arrest oder Sicherungsmassnahmen. \*
 
-<sup>1</sup> Die Gefangenen können innert drei Tagen seit Eröffnung der Disziplinarverfügung schriftlich und begründet Beschwerde beim Departement Volkswirtschaft und Inneres erheben. Die Frist ist gewahrt, wenn die Beschwerde innert drei Tagen dem Vollzugspersonal übergeben wird. \*
+###### § 13 3. Verfahren und Rechtsmittel \*
 
-<sup>2</sup> Die Direktorin oder der Direktor überweist dem Departement Volkswirtschaft und Inneres Beschwerden der Gefangenen gegen Disziplinarverfügungen umgehend zusammen mit einer Stellungnahme. \*
+<sup>1</sup> Die Gefangenen können innert drei Tagen seit Eröffnung der Disziplinarverfügung schriftlich und begründet Beschwerde beim Amt für Justizvollzug erheben. Die Frist ist gewahrt, wenn die Beschwerde innert drei Tagen dem Personal übergeben wird. \*
 
-<sup>3</sup> Bei Gutheissung der Beschwerde kann das Departement Volkswirtschaft und Inneres eine andere Disziplinarsanktion gemäss § 12 Abs. 2 anordnen. \*
+<sup>2</sup> Die Direktorin oder der Direktor überweist dem Amt für Justizvollzug Beschwerden der Gefangenen gegen Disziplinarverfügungen umgehend zusammen mit einer Stellungnahme. \*
 
-<sup>4</sup> Beschwerdeentscheide des Departements Volkswirtschaft und Inneres in Disziplinarsachen können innert 30 Tagen seit Eröffnung mit Verwaltungsgerichtsbeschwerde angefochten werden. \*
+<sup>3</sup> Bei Gutheissung der Beschwerde kann das Amt für Justizvollzug eine andere Disziplinarsanktion gemäss § 12 Abs. 2 anordnen. \*
+
+<sup>4</sup> Beschwerdeentscheide des Amts für Justizvollzug in Disziplinarsachen können innert 30 Tagen seit Eröffnung mit Verwaltungsgerichtsbeschwerde angefochten werden. \*
 
 <sup>5</sup> Im Übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes[^7].
 
@@ -198,7 +211,7 @@ beschliesst:
 
 <sup>1</sup> Gegen Anordnungen und Verfügungen von Angestellten können die Gefangenen Beschwerde bei der Direktorin oder dem Direktor erheben. \*
 
-<sup>2</sup> Gegen Verfügungen und Beschwerdeentscheide der Direktorin oder des Direktors kann beim Departement Volkswirtschaft und Inneres Beschwerde erhoben werden. Dessen Entscheide können mit Verwaltungsgerichtsbeschwerde angefochten werden. \*
+<sup>2</sup> Gegen Verfügungen und Beschwerdeentscheide der Direktorin oder des Direktors kann beim Amt für Justizvollzug Beschwerde erhoben werden. Dessen Entscheide können mit Verwaltungsgerichtsbeschwerde angefochten werden. \*
 
 <sup>3</sup> Es gelten die Vorschriften des Verwaltungsrechtspflegegesetzes. Vorbehalten bleiben die abweichenden Bestimmungen im Disziplinarwesen.
 
@@ -303,6 +316,20 @@ Pfirter
 | 23.06.2010 | 01.01.2011 | § 14 Abs. 1 | geändert | 2010/5-12 |
 | 23.06.2010 | 01.01.2011 | § 14 Abs. 2 | geändert | 2010/5-12 |
 | 21.12.2016 | 01.03.2017 | § 9 Abs. 1 | geändert | 2017/1-10 |
+| 25.10.2017 | 01.01.2018 | § 1 Abs. 2, lit. a) | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 1 Abs. 2, lit. c) | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 7 Abs. 1, lit. a) | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 7a Abs. 1, lit. a) | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 11a | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 12 | Titel geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 12 Abs. 1 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 12 Abs. 6 | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 13 | Titel geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 13 Abs. 1 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 13 Abs. 2 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 13 Abs. 3 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 13 Abs. 4 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 14 Abs. 2 | geändert | 2017/9-21 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -315,7 +342,9 @@ Pfirter
 | § 1 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 1 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 1 Abs. 2, lit. a) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 1 Abs. 2, lit. a) | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 1 Abs. 2, lit. c) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 1 Abs. 2, lit. c) | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 1 Abs. 2, lit. d) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 1 Abs. 2, lit. e) | 23.06.2010 | 01.01.2011 | aufgehoben | 2010/5-12 |
 | § 1 Abs. 3 | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
@@ -344,10 +373,12 @@ Pfirter
 | § 7 | 23.06.2010 | 01.01.2011 | Titel geändert | 2010/5-12 |
 | § 7 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 7 Abs. 1, lit. a) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 7 Abs. 1, lit. a) | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 7 Abs. 1, lit. b) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 7 Abs. 1, lit. c) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 7 Abs. 1, lit. e) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 7a | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
+| § 7a Abs. 1, lit. a) | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 8 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 8 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 8 Abs. 3 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
@@ -359,22 +390,32 @@ Pfirter
 | § 11 Abs. 2, lit. b) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 11 Abs. 2, lit. c) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 11 Abs. 2, lit. d) | 29.06.2005 | 01.09.2005 | geändert | 2005 S. 334 |
+| § 11a | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
+| § 12 | 25.10.2017 | 01.01.2018 | Titel geändert | 2017/9-21 |
 | § 12 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 12 Abs. 1 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 12 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 12 Abs. 2, lit. b) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 12 Abs. 2, lit. c) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 12 Abs. 2, lit. d) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 12 Abs. 2, lit. e) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 12 Abs. 2, lit. f) | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
+| § 12 Abs. 6 | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
+| § 13 | 25.10.2017 | 01.01.2018 | Titel geändert | 2017/9-21 |
 | § 13 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 368 |
+| § 13 Abs. 1 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 13 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 368 |
 | § 13 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 13 Abs. 2 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 13 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 368 |
 | § 13 Abs. 3 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 13 Abs. 3 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 13 Abs. 4 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 454 |
+| § 13 Abs. 4 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 14 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 14 Abs. 2 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 454 |
 | § 14 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 14 Abs. 2 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 
 [^1]: SAR 251.200
 [^2]: SAR 271.200
