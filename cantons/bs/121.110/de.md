@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "121.110"
 title: "Verordnung zum Bürgerrechtsgesetz"
 lang: "de"
-version: "2013-11-17"
-source: "https://www.lexfind.ch/tolv/19166/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/19172/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4448"
 format: "pdf"
 ---
@@ -14,37 +14,42 @@ Bürgerrechtsgesetz: Verordnung
 121.110
 
 Verordnung zum Bürgerrechtsgesetz (BüRV)
-Vom 1. Dezember 2009 (Stand 17. November 2013)
+Vom 12. Dezember 2017 (Stand 1. Januar 2018)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf § 41 Abs. 1 des Bürgerrechtsgesetzes (BüRG) vom 29.
-April 1992 1),
+gestützt auf § 26 Abs. 1 des Bürgerrechtsgesetzes (BüRG) vom
+19. Oktober 2017 1), unter Verweis auf seine Erläuterungen
+Nr. P170632,
 beschliesst:
 
-1. Abschnitt: Erwerb und Verlust von Gesetzes wegen
-§ 1.
+1. Voraussetzungen für die Aufnahme in das Bürgerrecht
+1.1. Schweizer Bürgerinnen und Bürger
+§ 1
 
-Zuständigkeiten
+Beachten der öffentlichen Sicherheit und Ordnung
 
-Das Zivilstandsamt ist zuständig:
-a)
-Für die Feststellung des Erwerbs und des Verlustes des Bürgerrechts kraft Bundesrechts;
-b)
-für die Zustellung der in den §§ 7 und 9 BüRG vorgesehenen
-Mitteilung an die Baslerbürgerinnen und -bürger, die ein anderes Bürgerrecht erworben haben;
-c)
-für die Feststellung des Verlustes des bisherigen Bürgerrechts
-nach den §§ 7 und 9 BüRG rückwirkend auf den Zeitpunkt
-des Erwerbs des anderen Bürgerrechts, wenn nicht innert
-Frist die Beibehaltungserklärung und der Nachweis über die
-erfolgte Zahlung der Beibehaltungsgebühr eingegangen sind;
-d)
-für die Mitteilung des Erwerbs oder des Verlustes von Gesetzes wegen an die Bürgergemeinde, das Einwohneramt und
-die ausserkantonalen Zivilstandsbehörden.
+Für die Beurteilung einer erheblichen oder wiederholten Missachtung gesetzlicher Vorschriften und behördlicher Verfügungen (§ 6
+Abs. 1 Bst. a des Bürgerrechtsgesetzes [BüRG] vom 19. Oktober
+2017) gelten Art. 4 Abs. 2-5 der Verordnung über das Schweizer Bürgerrecht (Bürgerrechtsverordnung, BüV) vom 17. Juni 2016 sinngemäss.
+1
+
+§ 2
+
+Wiederaufnahme
+
+Schweizer Bürgerinnen und Bürger können ein Gesuch um Wiederaufnahme in ihr früheres Kantons- bzw. Gemeindebürgerrecht stellen, wenn sie dieses als Minderjährige durch die Entlassung der Inhaberin oder des Inhabers der elterlichen Sorge aus dem Bürgerrecht
+verloren haben.
 2
-Das Justiz- und Sicherheitsdepartement ist zuständig, bei strittigem
-Bürgerrecht und bei Erteilung des Bürgerrechts an ein Findelkind auf
-Antrag des Zivilstandsamtes dem Regierungsrat Bericht zu erstatten
-und Antrag zu stellen.
+Die Bewerberinnen und Bewerber müssen seit mindestens zwei
+Jahren ununterbrochen in einer Gemeinde des Kantons wohnen und
+die Voraussetzungen von § 13 BüRG erfüllen.
+1
+
+1.2. Ausländerinnen und Ausländer
+§ 3
+
+Sprachnachweis
+
+Die Bürgergemeinden können die Durchführung der Sprachstandanalyse an öffentliche oder private Anbieterinnen und Anbieter delegieren oder eine der Bürgergemeinden mit der Durchführung betrauen.
 1
 
 1)
@@ -57,122 +62,144 @@ SG 121.100.
 
 Bürgerrecht
 
-2. Abschnitt: Erwerb und Verlust durch behördlichen Beschluss
-I. Zuständigkeiten des Migrationsamts
-§ 2.
-
-a) Im Verfahren der ordentlichen Einbürgerung
-
-In die Zuständigkeit des Migrationsamts fallen im Verfahren der ordentlichen Einbürgerung folgende Aufgaben:
+Die folgenden Zertifikate entsprechen den allgemein anerkannten
+Qualitätsstandards für Sprachtestverfahren gemäss § 8 Abs. 2 Bst. d
+BüRG:
 a)
-Es nimmt Einbürgerungsgesuche von Ausländerinnen und
-Ausländern entgegen, stellt fest, ob die formellen Voraussetzungen erfüllt sind, klärt die Integration ab, fasst diese Ermittlungsergebnisse zuhanden der Bürgergemeinde und des
-Justiz- und Sicherheitsdepartements zusammen und holt die
-kommunale sowie die eidgenössische Einbürgerungsbewilligung ein;
+The European Language Certificates (telc);
 b)
-es lässt durch das Einwohner- und Zivilstandsamt die Personalien und den Familienbestand der Bewerberinnen und Bewerber überprüfen;
+Zertifikate des Goethe-Instituts;
 c)
-es leitet die behandelten Gesuche über das antragstellende
-Justiz- und Sicherheitsdepartement an den Regierungsrat
-weiter.
-1
-
-§ 3.
-
-b) Im Verfahren der erleichterten Einbürgerung
-
-In die Zuständigkeit des Migrationsamts fallen im Verfahren der erleichterten Einbürgerung folgende Aufgaben:
-a)
-Es bearbeitet die Gesuche im Auftrag der Bundesbehörden;
-b)
-es holt bei Gesuchen um erleichterte Einbürgerung im
-Kanton die Stellungnahme der Bürgergemeinde ein.
-1
-
-§ 4.
-
-c) Im Verfahren der Wiedereinbürgerung und Wiederaufnahme
-
-In die Zuständigkeit des Migrationsamts fallen im Verfahren der
-Wiedereinbürgerung nach Bundesrecht folgende Aufgaben:
-a)
-Es holt einen Bericht des Zivilstandsamtes darüber ein, ob
-die formellen Voraussetzungen für die Wiedereinbürgerung
-erfüllt sind;
-b)
-es prüft die Lebensumstände und den Leumund;
-c)
-es holt die Stellungnahme der betroffenen baselstädtischen
-Bürgergemeinde ein;
+Zertifikate des Österreichischen Sprachdiploms Deutsch
+(ÖSD);
 d)
-es verfasst die kantonale Stellungnahme unter Berücksichtigung der Vernehmlassung der Bürgergemeinde und leitet sie
-über das Justiz- und Sicherheitsdepartement an die Bundesbehörden weiter, bei Gesuchen von im Kanton wohnhaften
-Bewerberinnen und Bewerbern um Wiedereinbürgerung im
-Kanton zusammen mit dem Antrag des Departements.
+Sprachnachweise fide.
+3
+Persönliche Verhältnisse gemäss § 12 BüRG werden im Einzelfall
+bei der Sprachstandanalyse auf begründetes Gesuch hin berücksichtigt, indem ein Nachteilsausgleich gewährt wird, durch Herabsetzung
+der sprachlichen Anforderungen auf eine tiefere Kompetenzstufe
+oder durch die teilweise oder vollständige Befreiung vom Nachweis
+der mündlichen und schriftlichen Kenntnisse.
+4
+Allfällige Kosten für das Beibringen des Sprachnachweises gehen
+vollumfänglich zulasten der Bewerberinnen und Bewerber.
+2
+
+§ 4
+
+Irrtümlich angenommenes Schweizer Bürgerrecht
+
+Bei irrtümlicher Annahme des Schweizer Bürgerrechts erhält die
+betroffene Person das Bürgerrecht der Gemeinde, die für den Irrtum
+verantwortlich ist.
+1
+
+2. Zuständigkeiten und Verfahren
+2.1. Allgemeine Bestimmungen
+§ 5
+
+Zuständiges Departement
+
+Das Justiz- und Sicherheitsdepartement ist das zuständige Departement gemäss BüRG.
+1
+
+§ 6
+
+Auswärtiger Aufenthalt
+
+Der Aufenthalt im Ausland, in einem anderen Kanton oder einer
+anderen Gemeinde für höchstens ein Jahr im Auftrag des Arbeitgebers oder zu Aus- oder Weiterbildungszwecken unterbricht die
+Wohnsitzfristen nicht.
+1
+
+§ 7
+
+Einsichtnahme in Vorgangslisten
+
+Muss zur Bearbeitung eines bürgerrechtlichen Geschäfts geprüft
+werden, ob eine Person strafrechtlich in Erscheinung getreten ist,
+kann das Migrationsamt die Vorgangslisten der Staatsanwaltschaft
+bzw. Jugendanwaltschaft einsehen.
+2
+Das Migrationsamt gibt die erhaltenen Daten der Bürgergemeinde,
+deren Bürgerrecht betroffen ist, bekannt.
 1
 
 2
 
 Bürgerrechtsgesetz: Verordnung
 
+§ 8
+
 121.110
 
-Im Verfahren um Wiederaufnahme nach kantonalem Recht leitet es
-die behandelten Gesuche, zusammen mit dem Beschluss der Bürgergemeinde, über das antragstellende Justiz- und Sicherheitsdepartement an den Regierungsrat weiter.
+Publikation im Kantonsblatt
+
+Das Justiz- und Sicherheitsdepartement veranlasst die Veröffentlichung der Beschlüsse des Regierungsrates im Kantonsblatt.
+1
+
+§ 9
+
+Bisherige Ausweisschriften
+
+Nach erfolgter Aufnahme in das Schweizer Bürgerrecht sind die Bewerberinnen und Bewerber verpflichtet, alle bisherigen ausländerrechtlichen Ausweise beim Passamt abzugeben.
 2
+Bei Verlust des Schweizer Bürgerrechts sind Art. 36 Abs. 7 des Bundesgesetzes über das Schweizer Bürgerrecht (Bürgerrechtsgesetz,
+BüG) vom 20. Juni 2014 und Art. 7 des Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige (Ausweisgesetz, AwG) vom
+22. Juni 2001 anwendbar.
+1
 
-§ 5.
+2.2. Ordentliche Einbürgerung von Ausländerinnen und
+Ausländern
+§ 10
 
-d) Im Verfahren der Entlassung
+Verfahren
 
-In die Zuständigkeit des Migrationsamts fallen im Verfahren der
-Entlassung folgende Aufgaben:
+Gesuche um ordentliche Einbürgerung von Ausländerinnen und
+Ausländern sind beim Migrationsamt einzureichen.
+2
+Das Migrationsamt:
 a)
-Es nimmt die Gesuche entgegen und prüft aufgrund der eingereichten Unterlagen, ob die Gesuchstellerin bzw. der Gesuchsteller das Bürgerrecht eines anderen Kantons besitzen
-bzw. ob die Voraussetzungen für die Entlassung aus dem
-Schweizerbürgerrecht nach Bundesrecht erfüllt sind;
+prüft das Vorliegen der Voraussetzungen von Art. 9 und 10
+BüG, §§ 3, 4 Abs. 1 Bst. a und b sowie 5-12 BüRG;
 b)
-es holt einen Bericht des Zivilstandsamtes über den Personenstand und den Familienbestand ein;
+erstellt zuhanden der Bundesbehörden den Erhebungsbericht
+gemäss Art. 17 BüV mit der entsprechenden Empfehlung;
 c)
-es holt die Stellungnahme der Bürgergemeinde ein;
+holt die eidgenössische Einbürgerungsbewilligung ein.
+3
+Die Bürgergemeinde, deren Bürgerrecht beantragt wird:
+a)
+führt mit den Bewerberinnen und Bewerbern das Einbürgerungsgespräch;
+b)
+prüft das Vorliegen der Voraussetzungen von Abs. 2 Bst. a;
+c)
+fasst den kommunalen Aufnahmebeschluss.
+4
+Das Zivilstandsamt gibt dem Migrationsamt Auskunft über den Personenstand der Bewerberinnen und Bewerber.
+5
+Das Justiz- und Sicherheitsdepartement stellt beim Regierungsrat
+den Antrag auf Gutheissung oder Abweisung des Gesuchs.
+6
+Der Regierungsrat und der Bürgerrat der Bürgergemeinde stellen
+den Bürgerbrief aus. Dieser wird von der Bürgergemeinde ausgehändigt.
+1
+
+§ 11
+1
+
+Beizubringende Unterlagen und Angaben
+
+Von den Bewerberinnen und Bewerbern sind beizubringen:
+a)
+Passkopie;
+b)
+Steuerausweis;
+c)
+Personalien von vier Referenzpersonen;
 d)
-es leitet die behandelten Gesuche zusammen mit der Stellungnahme der Bürgergemeinde über das antragstellende
-Justiz- und Sicherheitsdepartement an den Regierungsrat
-weiter;
-e)
-es gibt dem Zivilstandsamt und der Bürgergemeinde Kenntnis davon, wenn die Entlassung aus dem Baslerbürgerrecht
-zusammen mit der Entlassung aus dem Schweizerbürgerrecht
-durch Zustellung der Entlassungsurkunde wirksam geworden
-ist;
-f)
-es führt das Entlassungsregister.
-1
-
-§ 6.
-
-e) Im Verfahren der Nichtigerklärung
-
-Im Verfahren der Nichtigerklärung erstattet das Migrationsamt nach
-Einholung einer Stellungnahme der Bürgergemeinde über das antragstellende Justiz- und Sicherheitsdepartement dem Regierungsrat Bericht, sobald die Voraussetzungen im Sinne von Art. 41 Abs. 2 des eidgenössischen Bürgerrechtsgesetzes bzw. von § 37 Abs. 1 BüRG vorliegen.
-1
-
-§ 7.
-
-f) In allen Fällen
-
-In die Zuständigkeit des Migrationsamts fallen in allen Fällen die folgenden Aufgaben:
-a)
-Es teilt die Beschlüsse des Grossen Rates bzw. des Regierungsrates den Betroffenen, dem Zivilstandsamt, dem Einwohneramt und der Bürgergemeinde mit;
-b)
-es veranlasst die Veröffentlichung der Beschlüsse des Grossen
-Rates bzw. des Regierungsrates im Kantonsblatt;
-c)
-es teilt Entscheide der Bundesbehörden dem Zivilstandsamt
-und der Bürgergemeinde sowie, bei Wohnsitz der Betroffenen
-im Kanton, dem Einwohneramt mit.
-2
-Das Migrationsamt fertigt den Bürgerbrief aus. Dieser wird den Eingebürgerten durch die Behörden der Bürgergemeinde ausgehändigt.
-1
+Nachweis für die Sprachkompetenzen gemäss § 8 Abs. 2
+Bst. a-c BüRG oder Sprachzertifikat gemäss § 3 Abs. 2;
 
 3
 
@@ -180,270 +207,390 @@ Das Migrationsamt fertigt den Bürgerbrief aus. Dieser wird den Eingebürgerten 
 
 Bürgerrecht
 
-II. Zuständigkeit der Bürgergemeinde
-§ 8.
-In die Zuständigkeit der Bürgergemeinde fallen die folgenden Aufgaben:
-a) Bei der ordentlichen Einbürgerung:
-– nimmt sie die Gesuche von Schweizerbürgerinnen und Schweizerbürgern entgegen und prüft, ob die formellen und materiellen Voraussetzungen erfüllt sind;
-– prüft sie bei Gesuchen von ausländischen Bewerberinnen und Bewerbern, ob die Voraussetzungen nach § 13 BüRG erfüllt sind;
-– fasst sie Beschluss über die Aufnahme von schweizerischen und ausländischen Bewerberinnen und Bewerbern ins Gemeindebürgerrecht
-(unter Vorbehalt der Erteilung des Kantonsbürgerrechts) und leitet
-die behandelten Geschäfte – ausser bei Einbürgerungen von Bewerberinnen und Bewerbern, die bereits ein baselstädtisches Gemeindebürgerrecht besitzen – an das Migrationsamt weiter.
-b) Bei der Wiedereinbürgerung, der erleichterten Einbürgerung und
-bei Entlassungen nimmt sie Stellung zu den Gesuchen.
-c) Sie händigt den Bürgerbrief aus.
-1
-
-III. Zuständigkeit des Zivilstandsamtes
-§ 9.
-Das Zivilstandsamt teilt die Einbürgerungen, Entlassungen und
-Nichtigerklärungen den zuständigen ausserkantonalen Zivilstandsbehörden mit.
-1
-
-IV. Erwerb
-§ 10.
-
-Von Bewerberinnen und Bewerbern mit Schweizerbürgerrecht beizubringende Dokumente
-
-Von den Bewerberinnen und Bewerbern mit Schweizerbürgerrecht
-sind beizubringen: Der Auszug aus dem Betreibungs- und Konkursregister, der Steuerausweis, sowie folgende Zivilstandsurkunden: 2)
-a)
-für Ledige mit oder ohne Kinder: Personenstandsausweis von
-jeder Person;
-b)
-für Verheiratete oder Verwitwete: Familienausweis;
-c)
-für Geschiedene: Familienausweis oder Personenstandsausweis;
-d)
-bei einer eingetragenen Partnerschaft und nach deren Auflösung: Partnerschaftsausweis oder Personenstandsausweis;
 e)
-für miteinbezogene Kinder: Nachweis des Besitzes der elterlichen Sorge sowie der Personenstandsausweis, sofern die Kinder nicht bereits im Familienausweis aufgeführt sind.
-1
 
-2)
+gemäss der eidgenössischen Zivilstandsverordnung (ZStV)
+vom 28. April 2004 für die Gesuchsbearbeitung erforderliche
+Urkunden;
+f)
+für miteinbezogene Kinder bei alleiniger elterlicher Sorge:
+Nachweis der alleinigen elterlichen Sorge sowie Personenstandsausweis, sofern die Kinder nicht bereits im Familienausweis aufgeführt sind;
+g)
+für miteinbezogene Kinder bei gemeinsamer oder fehlender
+elterlicher Sorge: schriftliche Einwilligung der (Mit-)Inhaberin bzw. des (Mit-)Inhabers der elterlichen Sorge bzw. der
+Person, welche die Vormundschaft übernommen hat, sowie
+Personenstandsausweis, sofern die Kinder nicht bereits im
+Familienausweis aufgeführt sind.
+2
+Ist es für die Gesuchsbearbeitung erforderlich, können die Bewerberinnen und Bewerber dazu aufgefordert werden, zusätzlich beizubringen:
+a)
+Auszug aus dem Betreibungs- und Verlustscheinregister;
+b)
+Auszug aus dem Strafregister;
+c)
+Angaben der Sozialhilfebehörden über allfällige bezogene finanzielle Leistungen;
+d)
+Wohnsitzbescheinigung.
+3
+Die Zivilstandsurkunden, der Steuerausweis, die Auszüge aus dem
+Betreibungs- und Verlustscheinregister bzw. aus dem Strafregister sowie die Angaben der Sozialhilfebehörden dürfen nicht älter als drei
+Monate sein.
+4
+Die Referenzpersonen müssen Schweizer Bürgerinnen bzw. Bürger
+sein und Wohnsitz in der Schweiz haben. Diese beiden Voraussetzungen gelten nicht für die Vorgesetzte bzw. den Vorgesetzten der Bewerberin bzw. des Bewerbers. Ehepaare sowie in eingetragener Partnerschaft oder im Konkubinat lebende Paare gelten als eine Referenzperson.
+
+2.3. Erleichterte Einbürgerung von Ausländerinnen und
+Ausländern
+§ 12
+
+Verfahren
+
+Die Zuständigkeit für die Entgegennahme von Gesuchen um erleichterte Einbürgerung von Ausländerinnen und Ausländern richtet
+sich nach Bundesrecht.
+2
+Das Migrationsamt erstellt zuhanden der Bundesbehörden den Erhebungsbericht gemäss Art. 18 BüV mit der entsprechenden Empfehlung.
+3
+Die Bürgergemeinde, deren Bürgerrecht beantragt wird, nimmt zuhanden des Migrationsamts Stellung zum Gesuch.
+4
+Wird das Bürgerrecht des Kantons beantragt, gibt das Zivilstandsamt den Bundesbehörden Auskunft über den Personenstand der Bewerberinnen und Bewerber.
+1
 
 4
 
-§ 10 Abs. 1 in der Fassung des RRB vom 5. 6. 2012 (wirksam seit 1. 7. 2012).
-
 Bürgerrechtsgesetz: Verordnung
+
+§ 13
 
 121.110
 
-Zivilstandsurkunden dürfen nicht älter als sechs Monate sein. Der
-Steuerausweis sowie Auszüge aus dem Betreibungs- und Konkursregister bzw. aus dem Strafregister dürfen nicht älter als sechzig Tage
-sein.
-2
+Beizubringende Unterlagen
 
-§ 11.
-
-Von ausländischen Bewerberinnen und Bewerbern beizubringende Dokumente
-
-Von den ausländischen Bewerberinnen und Bewerbern sind beizubringen: Der Auszug aus dem Betreibungs- und Konkursregister, der
-Steuerausweis, Angaben über Referenzpersonen, ein eventuell vorhandenes Telc- oder Goethe-Sprachdiplom gemäss § 14a Abs. 3 lit. b
-sowie die folgenden Zivilstandsurkunden: 3)
-a)
-für Ledige: Geburtsurkunde mit Angabe der Elternnamen;
-b)
-für Verheiratete: Geburtsurkunden für beide Eheleute mit
-Elternnamen, Heiratsurkunde sowie Geburtsurkunden der
-Kinder mit Elternnamen, Familienausweis sofern vorhanden;
-c)
-für Verwitwete: Geburtsurkunde mit Elternnamen, Heiratsurkunde, Todesurkunde der verstorbenen Person sowie Geburtsurkunden der Kinder mit Elternnamen, Familienausweis
-sofern vorhanden;
-d)
-für Geschiedene: Geburtsurkunde mit Elternnamen, Heiratsurkunde, Dispositiv des Scheidungsurteils mit Rechtskraftbescheinigung sowie Geburtsurkunden der Kinder mit Elternnamen, Familienausweis sofern vorhanden;
-e)
-bei einer eingetragenen Partnerschaft: Geburtsurkunde für
-beide Personen mit Elternnamen, Partnerschaftsurkunde,
-Partnerschaftsausweis sofern vorhanden;
-f)
-bei durch Tod aufgelöster Partnerschaft: Geburtsurkunde mit
-Elternnamen, Partnerschaftsurkunde, Todesurkunde der verstorbenen Person, Partnerschaftsausweis sofern vorhanden;
-g)
-bei durch Gerichtsurteil aufgelöster Partnerschaft: Geburtsurkunde mit Elternnamen, Partnerschaftsurkunde, Dispositiv
-des Gerichtsurteils mit Rechtskraftbescheinigung, Partnerschaftsausweis sofern vorhanden;
-h)
-für miteinbezogene Kinder: Nachweis des Besitzes der elterlichen Sorge.
-2
-Zivilstandsurkunden dürfen nicht älter als sechs Monate sein. Der
-Steuerausweis sowie Auszüge aus dem Betreibungs- und Konkursregister bzw. aus dem Strafregister dürfen nicht älter als sechzig Tage
-sein.
+Die mit dem Gesuchsformular einzureichenden Unterlagen richten
+sich nach Bundesrecht.
 1
 
-3)
+2.4. Aufnahme von Schweizer Bürgerinnen und Bürgern in das
+Kantons- bzw. Gemeindebürgerrecht
+§ 14
 
-§ 11 Abs. 1 in der Fassung des RRB vom 5. 6. 2012 (wirksam seit 1. 7. 2012).
+Verfahren
+
+Gesuche von Schweizer Bürgerinnen und Bürgern um Aufnahme in
+das Kantons- bzw. Gemeindebürgerrecht sind bei der Bürgergemeinde einzureichen, deren Bürgerrecht beantragt wird.
+2
+Die Bürgergemeinde, deren Bürgerrecht beantragt wird:
+a)
+prüft das Vorliegen der Voraussetzungen von §§ 3 und 13
+BüRG;
+b)
+fasst den Beschluss über die Aufnahme der Bewerberinnen
+und Bewerber in das Gemeindebürgerrecht;
+c)
+leitet den Beschluss über die Aufnahme in das Gemeindebürgerrecht an das Migrationsamt weiter, sofern die Bewerberinnen und Bewerber das Kantonsbürgerrecht nicht bereits
+besitzen.
+3
+Das Migrationsamt prüft bei Gesuchen von Schweizer Bürgerinnen
+und Bürgern um Aufnahme in das Kantonsbürgerrecht das Vorliegen
+der Voraussetzungen von Abs. 2 Bst. a.
+4
+Das Zivilstandsamt gibt dem Migrationsamt bzw. der Bürgergemeinde Auskunft über den Personenstand der Bewerberinnen und Bewerber.
+5
+Wird die Aufnahme in das Kantonsbürgerrecht beantragt, stellt das
+Justiz- und Sicherheitsdepartement beim Regierungsrat den Antrag
+auf Gutheissung oder Abweisung des Gesuchs.
+6
+§ 10 Abs. 6 ist sinngemäss anwendbar.
+1
+
+§ 15
+
+Beizubringende Unterlagen
+
+Von den Bewerberinnen und Bewerbern sind beizubringen:
+a)
+in § 11 Abs. 1 Bst. a, b, f und g genannte Unterlagen;
+b)
+für die Gesuchsbearbeitung erforderliche Zivilstandsurkunden.
+2
+§ 11 Abs. 2 ist anwendbar, mit Ausnahme von Bst. c und d.
+3
+§ 11 Abs. 3 ist sinngemäss anwendbar.
+1
+
+§ 16
+
+Wiederaufnahme von Schweizer Bürgerinnen und Bürgern
+
+§§ 14 und 15 sind sinngemäss anwendbar, mit Ausnahme von § 14
+Abs. 6.
+1
 
 5
 
 121.110
-§ 12.
 
 Bürgerrecht
 
-Verfahren bei Einwänden gegen die Erteilung der eidgenössischen Einbürgerungsbewilligung bei der ordentlichen Einbürgerung
+2.5. Wiedereinbürgerung von Ausländerinnen und Ausländern
+§ 17
 
-Von Kanton oder Bürgergemeinde erhobene Einwände gegen die
-Erteilung der eidgenössischen Einbürgerungsbewilligung werden den
-Bewerberinnen und Bewerbern durch das Migrationsamt mitgeteilt.
-Erheben diese innert 14 Tagen Einspruch, so haben das Justiz- und Sicherheitsdepartement bzw. die Bürgergemeinde ihre Vernehmlassungen zu ergänzen.
+Verfahren
+
+Die Zuständigkeit für die Entgegennahme von Gesuchen um Wiedereinbürgerung von Ausländerinnen und Ausländern richtet sich
+nach Bundesrecht.
 2
-Die Vorsteherin bzw. der Vorsteher des Justiz- und Sicherheitsdepartements entscheidet endgültig über die Stellungnahme des Kantons
-zum Gesuch zuhanden des Eidgenössischen Bürgerrechtsdienstes.
+Das Migrationsamt erstellt zuhanden der Bundesbehörden den Erhebungsbericht gemäss Art. 18 BüV mit der entsprechenden Empfehlung.
+3
+Die Bürgergemeinde, deren Bürgerrecht beantragt wird, nimmt zuhanden des Migrationsamts Stellung zum Gesuch.
+4
+Wird das Bürgerrecht des Kantons beantragt, gibt das Zivilstandsamt den Bundesbehörden Auskunft über den Personenstand der Bewerberinnen und Bewerber.
 1
 
-§ 13.
+§ 18
 
-Wohnsitz
+Beizubringende Unterlagen
 
-Wo Wohnsitz vorausgesetzt wird, müssen der tatsächliche Wohnsitz
-der Bewerberinnen und Bewerber sowie der einzubeziehenden Kinder in der Gemeinde während des ganzen Einbürgerungsverfahrens,
-also bis zur Erteilung des Bürgerrechts, nachgewiesen sein.
-2
-Unmündige Kinder, die zur vorübergehenden Ausbildung oder Ausübung des Berufes ortsabwesend sind, können auf Ersuchen der gesuchstellenden Eltern oder des gesuchstellenden Elternteils in die
-Einbürgerung einbezogen werden.
+Die mit dem Gesuchsformular einzureichenden Unterlagen richten
+sich nach Bundesrecht.
 1
 
-§ 14.
+2.6. Entlassung von Schweizer Bürgerinnen und Bürgern aus dem
+Schweizer bzw. Kantonsbürgerrecht
+§ 19
 
-Anforderungen an die Bewerberinnen und Bewerber
+Verfahren
 
-Die Anforderungen im Sinn von § 13 des Gesetzes erfüllt, wer integriert ist.
+Die Zuständigkeit für die Entgegennahme von Gesuchen um Entlassung von Schweizer Bürgerinnen und Bürgern aus dem Kantonsbürgerrecht in Verbindung mit der Entlassung aus dem Schweizer Bürgerrecht richtet sich nach Bundesrecht.
 2
-Eine Bewerberin oder ein Bewerber ist integriert, wenn sie oder er:
+Gesuche um Entlassung von Schweizer Bürgerinnen und Bürgern
+aus dem Kantonsbürgerrecht sind beim Migrationsamt einzureichen.
+3
+Das Justiz- und Sicherheitsdepartement:
 a)
-die schweizerische Rechtsordnung und insbesondere deren
-Grundwerte beachtet,
-b) 4) den Nachweis über die nach § 13 Abs. 1 lit. d des Gesetzes erforderlichen Sprachfertigkeiten erbringt,
+verfügt in Form einer Entlassungsurkunde die Entlassung
+von Schweizer Bürgerinnen und Bürgern aus dem Kantonsbürgerrecht in Verbindung mit der Entlassung aus dem
+Schweizer Bürgerrecht;
+b)
+verfügt die Entlassung von Schweizer Bürgerinnen und Bürgern aus dem Kantonsbürgerrecht.
+4
+Das Migrationsamt:
+a)
+prüft bei Entlassungen von Schweizer Bürgerinnen und Bürgern aus dem Kantonsbürgerrecht in Verbindung mit Entlassungen aus dem Schweizer Bürgerrecht, ob die Voraussetzungen nach Bundesrecht erfüllt sind;
+b)
+prüft bei Entlassungen von Schweizer Bürgerinnen und Bürgern aus dem Kantonsbürgerrecht, ob die Voraussetzungen
+nach kantonalem Recht erfüllt sind;
 c)
-mit den hiesigen gesellschaftlichen Verhältnissen sowie den
-wirtschaftlichen, sozialen und kulturellen Lebensbedingungen vertraut ist,
-d)
-den Willen zur Teilnahme am Wirtschaftsleben und zum Erwerb von Bildung bekundet. Ein fehlender Wille zur Teilnahme am Wirtschaftsleben wird vermutet namentlich bei Sozialhilfebezügerinnen und Sozialhilfebezügern, welche die ihnen
-durch die Sozialhilfegesetzbebung auferlegten Pflichten verletzten.
-e)
-ihre oder seine Zahlungsverpflichtungen erfüllt. Personen, die
-mit ihren Steuerzahlungen im Rückstand sind, sowie Personen, die in den Registern des Betreibungs- oder Konkursamts
-mehrere offene Einträge verzeichnen, werden bis zur Regelung ihrer Verpflichtungen nicht eingebürgert.
+gibt dem Zivilstandsamt Kenntnis davon, wenn die Entlassung aus dem Bürgerrecht wirksam geworden ist.
 1
-
-4)
 
 6
 
-§ 14 Abs. 2 lit. b in der Fassung des RRB vom 5. 6. 2012 (wirksam seit 1. 7.
-2012).
-
 Bürgerrechtsgesetz: Verordnung
 
 121.110
 
-Die zuständige Behörde nimmt bei der Prüfung der Integration gemäss lit. a und c bis e auf das Alter, das Herkommen, den Bildungsgang und den Beruf der Bewerberinnen und Bewerber Rücksicht. 5)
-3
-
-§ 14a. 6)
-
-Sprachnachweis
-
-Der Sprachnachweis wird erbracht mittels einer Bestätigung der zuständigen Bürgergemeinde, dass die Bewerberin oder der Bewerber in
-einer Sprachstandanalyse mindestens die nachfolgenden Kompetenzstufen erfüllt hat:
-a)
-im mündlichen Ausdruck die Kompetenzstufe B1 des
-Gemeinsamen Europäischen Referenzrahmens für Sprachen,
-b)
-im schriftlichen Ausdruck die Kompetenzstufe A2.1 des
-Gemeinsamen Europäischen Referenzrahmens für Sprachen,
-c)
-im Lesen die Kompetenzstufe A2.2 des Gemeinsamen Europäischen Referenzrahmens für Sprachen.
-2
-Die Bürgergemeinden können die Durchführung der Sprachstandanalyse an öffentliche oder private Anbieter delegieren oder eine der
-Bürgergemeinden mit der Durchführung betrauen.
-3
-Von der Sprachstandanalyse befreit sind Personen, die
-a)
-zum Zeitpunkt der Gesuchseinreichung unter 16 Jahre alt
-sind oder eine Bescheinigung beibringen, welche bestätigt,
-dass die Gesuchstellerin oder der Gesuchsteller während
-mindestens dreier Jahre ohne Unterbruch die staatliche oder
-staatlich bewilligte Volksschule oder einen staatlichen oder
-staatlich bewilligten Ausbildungsgang der Sekundarstufe II in
-deutscher Sprache und im deutschsprachigen Raum absolviert hat,
-b) 7) ein Telc-, Goethe- oder ÖSD-Sprachdiplom beibringen, welches bescheinigt, dass die Gesuchstellerin oder der Gesuchsteller eine Prüfung mindestens auf den in Abs. 1 genannten
-Kompetenzstufen erfolgreich bestanden hat.
-4
-Körperliche oder geistige Beeinträchtigungen, die sich erheblich und
-andauernd auf die Lern- und Leistungsfähigkeit auswirken, werden im
-Einzelfall bei der Sprachstandanalyse auf begründetes Gesuch hin berücksichtigt, indem ein Nachteilsausgleich gewährt wird, durch Herabsetzung der sprachlichen Anforderungen auf eine tiefere Kompetenzstufe oder durch die teilweise oder vollständige Befreiung vom Nachweis der mündlichen und schriftlichen Kenntnisse.
+Die Bürgergemeinde, deren Bürgerrecht betroffen ist, nimmt zuhanden des Migrationsamts Stellung zum Gesuch.
+6
+Das Zivilstandsamt gibt dem Migrationsamt Auskunft über den Personenstand der Gesuchstellerinnen und Gesuchsteller.
 5
-Allfällige Kosten für das Beibringen des Sprachnachweises gehen
-vollumfänglich zulasten der Bewerberinnen und Bewerber.
+
+§ 20
 1
 
-§ 15.
+Beizubringende Unterlagen
 
-Einbezug der Kinder
+§ 11 Abs. 1 Bst. f und g sind anwendbar.
 
-Kinder können in die Einbürgerung ihrer Eltern oder eines Elternteils einbezogen werden, wenn sie bei der Einreichung des Einbürgerungsgesuches noch unmündig sind.
+2.7. Entlassung von Schweizer Bürgerinnen und Bürgern aus dem
+Gemeindebürgerrecht
+§ 21
+
+Verfahren
+
+Gesuche um Entlassung von Schweizer Bürgerinnen und Bürgern
+aus dem Gemeindebürgerrecht sind bei der Bürgergemeinde einzureichen, deren Bürgerrecht betroffen ist.
+2
+Die Bürgergemeinde, deren Bürgerrecht betroffen ist:
+a)
+prüft, ob die Voraussetzungen nach kantonalem und kommunalem Recht erfüllt sind;
+b)
+fasst den Beschluss über die Entlassung aus dem Bürgerrecht.
+3
+Das Zivilstandsamt gibt der Bürgergemeinde Auskunft über den
+Personenstand der Gesuchstellerinnen und Gesuchsteller.
 1
 
-5)
-6)
-7)
+§ 22
+1
 
-§ 14 Abs. 3 in der Fassung des RRB vom 5. 6. 2012 (wirksam seit 1. 7. 2012).
-§ 14a eingefügt durch RRB vom 5. 6. 2012 (wirksam seit 1. 7. 2012).
-§ 14a Abs. 3 lit b in der Fassung des RRB vom 12. 11. 2013 (wirksam seit 17.
-11. 2013).
+Beizubringende Unterlagen
+
+§ 11 Abs. 1 Bst. f und g sind anwendbar.
+
+2.8. Nichtigerklärung
+§ 23
+
+Nichtigerklärung der ordentlichen Einbürgerung von
+Ausländerinnen und Ausländern oder der Aufnahme von
+Schweizer Bürgerinnen und Bürgern in das Kantonsbürgerrecht
+
+Der Regierungsrat ist zuständig für Nichtigerklärungen ordentlicher
+Einbürgerungen von Ausländerinnen und Ausländern, bei denen das
+Bürgerrecht des Kantons betroffen ist, sowie Nichtigerklärungen der
+Aufnahmen von Schweizer Bürgerinnen und Bürgern in das Kantonsbürgerrecht.
+2
+Das Migrationsamt prüft, ob die Voraussetzungen nach Bundesrecht
+bzw. kantonalem Recht erfüllt sind.
+3
+Die Bürgergemeinde, deren Bürgerrecht betroffen ist, nimmt zuhanden des Migrationsamts Stellung.
+4
+Das Zivilstandsamt gibt dem Migrationsamt Auskunft über den Personenstand der Betroffenen.
+5
+Das Justiz- und Sicherheitsdepartement stellt beim Regierungsrat
+den Antrag auf Durchführung der oder Verzicht auf die Nichtigerklärung.
+1
 
 7
 
 121.110
-§ 16.
+§ 24
 
 Bürgerrecht
 
-Verfahren bei Ablehnung der ordentlichen Einbürgerung
-durch Gemeinde oder Kanton
+Nichtigerklärung der Aufnahme von Schweizer Bürgerinnen und Bürgern in das Gemeindebürgerrecht
 
-Den Bewerberinnen und Bewerbern wird durch die das Gesuch behandelnde Stelle mitgeteilt, wenn ihr Antrag an die zuständige Behörde negativ lautet. Wird hierauf das Gesuch vor dem formellen Entscheid zurückgezogen, so werden die der Bürgergemeinde und dem
-Migrationsamt bezahlten Gebühren entsprechend dem Stand des Verfahrens zurückerstattet.
+Bei Nichtigerklärungen der Aufnahme von Schweizer Bürgerinnen
+und Bürgern in das Gemeindebürgerrecht prüft die Bürgergemeinde,
+deren Bürgerrecht betroffen ist, ob die Voraussetzungen nach kantonalem und kommunalem Recht erfüllt sind, und fasst den Beschluss
+über die Nichtigerklärung.
 2
-Mit dem definitiven Abweisungsbeschluss der Bürgergemeinde oder
-des Kantons sind auch die Kanzleigebühren verfallen.
+Das Zivilstandsamt gibt der Bürgergemeinde Auskunft über den
+Personenstand der Betroffenen.
 1
 
-§ 17.
+§ 25
 
-Abgabe der bisherigen Ausweisschriften
+Nichtigerklärung der erleichterten Einbürgerung oder der
+Wiedereinbürgerung von Ausländerinnen und Ausländern
 
-Ausländische Bewerberinnen und Bewerber haben nach erfolgter
-Einbürgerung alle bisherigen Ausweisschriften beim Einwohneramt
-des Justiz- und Sicherheitsdepartements abzugeben.
-1
-
-§ 18.
-
-Archivierung der Einbürgerungsakten
-
-Die Einbürgerungsakten werden, mit Ausnahme der vom Zivilstandsamt benötigten Urkunden, durch das Migrationsamt archiviert.
-1
-
-V. Verlust durch Entlassung
-§ 19.
-Die Entlassung aus dem Baslerbürgerrecht allein wird mit der Zustellung der Entlassungsurkunde wirksam.
+Bei Nichtigerklärungen von erleichterten Einbürgerungen oder Wiedereinbürgerungen von Ausländerinnen und Ausländern erstellt das
+Migrationsamt zuhanden der Bundesbehörden den Erhebungsbericht
+gemäss Art. 20 BüV mit der entsprechenden Empfehlung.
 2
-Erfolgt die Entlassung aus dem Baslerbürgerrecht zusammen mit der
-Entlassung aus dem Schweizerbürgerrecht, so findet Bundesrecht Anwendung.
+Ist das Bürgerrecht des Kantons betroffen, gibt das Zivilstandsamt
+dem Migrationsamt Auskunft über den Personenstand der Betroffenen.
 1
 
-3. Abschnitt: Schlussbestimmung
-§ 20.
+2.9. Erwerb und Verlust des Schweizer, Kantons- und
+Gemeindebürgerrechts von Gesetzes wegen
+§ 26
 
-Publikation und Wirksamkeit
+Grundsatz
 
-Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 2010
-wirksam. Auf den gleichen Zeitpunkt wird die Verordnung zum Bürgerrechtsgesetz (BüRV) vom 8. September 1992 aufgehoben.
+Ist das Bürgerrecht des Kantons bzw. einer seiner Gemeinden
+betroffen, überprüft das Zivilstandsamt den Personenstand der
+Betroffenen und stellt den Erwerb oder Verlust des Bürgerrechts von
+Gesetzes wegen fest.
+1
+
+§ 27
+
+Findelkinder
+
+Ist bei Findelkindern das Bürgerrecht des Kantons betroffen, stellt
+der Regierungsrat den Erwerb des Bürgerrechts von Gesetzes wegen
+fest.
+1
+
+2.10. Besondere Verfahren
+§ 28
+
+Entzug des Schweizer, Kantons- und Gemeindebürgerrechts von Doppelbürgerinnen und Doppelbürgern
+
+Das Migrationsamt erteilt den Bundesbehörden die kantonale Zustimmung zum Entzug des Bürgerrechts gemäss Art. 42 BüG.
+2
+Das Zivilstandsamt gibt dem Migrationsamt Auskunft über den Personenstand der Betroffenen.
 1
 
 8
+
+Bürgerrechtsgesetz: Verordnung
+
+§ 29
+
+121.110
+
+Feststellungsverfahren
+
+Wenn fraglich ist, ob eine Person das Bürgerrecht des Kantons bzw.
+einer seiner Gemeinden besitzt, entscheidet das Justiz- und Sicherheitsdepartement.
+2
+Die Bürgergemeinde, deren Bürgerrecht betroffen ist, wird vorgängig angehört.
+1
+
+3. Gebühren
+§ 30
+
+Kantonale Gebühren
+
+Das Migrationsamt erhebt von Ausländerinnen und Ausländern für
+die Aufnahme in das Bürgerrecht folgende Gebühren:
+a)
+Personen bis 25 Jahre:
+Fr. 600
+b)
+Personen über 25 Jahre:
+Fr. 850
+c)
+Familien:
+Fr. 950
+2
+Das Migrationsamt erhebt von Schweizer Bürgerinnen und Bürgern
+für die Aufnahme in das Bürgerrecht folgende Gebühren (Einzelpersonen und Familien): Fr. 300.
+3
+Die Gebühren können in Ausnahmefällen bis zum doppelten Betrag
+erhöht oder bis zur Hälfte reduziert werden, wenn die Behandlung
+des Geschäfts einen erheblich über oder unter dem Durchschnitt liegenden Arbeitsaufwand erfordert.
+4
+Ausländerinnen und Ausländer, die in der Schweiz geboren sind, sowie Schweizer Bürgerinnen und Bürger werden bis zur Vollendung
+des 19. Lebensjahres bei der erstmaligen Gesuchseinreichung von den
+Gebühren gemäss Abs. 1 und 2 befreit.
+5
+Ist bei verheirateten oder in eingetragener Partnerschaft lebenden
+Paaren eine Person gemäss Abs. 4 von den Gebühren befreit, so trägt
+die andere die Gebühren für Einzelpersonen.
+6
+Für den Erlass der übrigen bürgerrechtlichen Verfügungen erhebt
+das Migrationsamt je nach Zeitaufwand: Fr. 100 bis 300.
+1
+
+§ 31
+
+Vorauszahlung
+
+Das Migrationsamt bzw. die Bürgergemeinde, deren Bürgerrecht
+betroffen ist, setzt zur Vorauszahlung der Gebühren eine angemessene Frist. Wird die Vorauszahlung nicht innert Frist geleistet, so fällt
+das Gesuch dahin.
+1
+
+§ 32
+
+Rückerstattung der kantonalen Gebühren
+
+Wird ein Gesuch vor dem Erlass einer Verfügung zurückgezogen, so
+werden die dem Migrationsamt bezahlten Gebühren entsprechend
+dem Stand des Verfahrens zurückerstattet.
+1
+
+9
+
+121.110
+
+Bürgerrecht
+
+Schlussbestimmung
+Diese Verordnung ist zu publizieren; sie tritt am 1. Januar 2018 in
+Kraft. Auf den gleichen Zeitpunkt werden die Verordnung zum Bürgerrechtsgesetz vom 1. Dezember 2009 und die Gebührenverordnung
+zum Bürgerrechtsgesetz vom 8. September 1992 aufgehoben.
+
+10
