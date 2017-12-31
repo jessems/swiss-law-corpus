@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.1"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/122696/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/122703/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22116"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Richtlinien der Regierungspolitik und bringt sie dem Kantonsrat zur RegierungsKe
 angestrebten Ziele.
 2 Die rollende Planung gemäss dem Gesetz über Controlling und
 Rechnungslegung wird auf die Richtlinien der Regierungspolitik ausgerichtet.
-1. 7. 17 - 97
+1. 1. 18 - 99
 
 1
 
@@ -86,7 +86,9 @@ a. Allgemeines
 3 Der Regierungsrat schliesst im eigenen Namen ab:
 a. Abkommen über den Vollzug von Erlassen,
 b. Verträge, zu deren Abschluss er durch ein Gesetz oder den Kantonsrat ermächtigt ist,
-c. Verträge über Gegenstände, zu deren Regelung er im innerkantonalen Bereich allein zuständig wäre.
+c. Verträge über Gegenstände, zu deren Regelung er im innerkantonalen Bereich allein zuständig wäre,
+d.17 Verträge, welche die Zusammenarbeit von Gemeinden mit Gemeinden anderer Kantone gemäss § 82 des Gemeindegesetzes
+vom 20. April 20154 betreffen.
 4 Die Information und die Konsultation des Kantonsrates richten
 sich nach dem Kantonsratsgesetz vom 5. April 19815.
 
@@ -95,9 +97,6 @@ b. Verhandlungsmandate
 § 7 a.12 Der Regierungsrat erteilt der zuständigen Direktion ein
 Verhandlungsmandat für:
 a. die Aufnahme von Verhandlungen zu interkantonalen oder internationalen Verträgen von besonderer Tragweite,
-b. die Mitwirkung in interkantonalen Konferenzen oder Gremien,
-soweit diese einen Entscheid von besonderer Tragweite zu treffen
-haben.
 
 2
 
@@ -105,6 +104,9 @@ Organisationsgesetz des Regierungsrates (OG RR)
 
 172.1
 
+b. die Mitwirkung in interkantonalen Konferenzen oder Gremien,
+soweit diese einen Entscheid von besonderer Tragweite zu treffen
+haben.
 § 8. 1 Der Regierungsrat beaufsichtigt die Verwaltung. Er wird Aufsicht
 dabei durch die Staatskanzlei und die Finanzkontrolle unterstützt.
 2 Nach Massgabe der besonderen Gesetzesbestimmungen beaufsichtigt er:
@@ -135,8 +137,7 @@ ein.
 aus seiner Mitte eine Stellvertreterin oder einen Stellvertreter.
 2 Sind beide verhindert, bezeichnet der Regierungsrat aus seiner
 Mitte eine ausserordentliche Stellvertreterin oder einen ausserordentlichen Stellvertreter.
-
-1. 7. 17 - 97
+1. 1. 18 - 99
 
 3
 
@@ -224,7 +225,7 @@ den Regierungspräsidenten sowie die Vizepräsidentin oder den Vizepräsidenten 
 und im Jahr der Gesamterneuerung mit der Amtsdauer der Gesamtbehörde.
 2 Sind die Präsidentin oder der Präsident wie auch ihre oder seine
 Stellvertretung an der Amtsführung verhindert, bestimmt der Regierungsrat eine ausserordentliche Stellvertretung.
-1. 7. 17 - 97
+1. 1. 18 - 99
 
 5
 
@@ -323,7 +324,7 @@ ihrer Aufgaben, Zuständigkeiten und Organisation.
 3 Kommissionen werden administrativ einer Direktion oder der
 Staatskanzlei zugeordnet.
 
-1. 7. 17 - 97
+1. 1. 18 - 99
 
 7
 
@@ -362,6 +363,8 @@ und Massnahmen vor und erarbeitet Umsetzungsmöglichkeiten.
 B. Führungsinstrumente
 Führung und
 Steuerung
+a. im
+Allgemeinen16
 
 § 34. 1 Mit der Aufgabenplanung und der Finanzplanung stellen
 Regierungsrat und Verwaltung die Verbindung von Leistungserbringung und Finanzierung sicher.
@@ -379,6 +382,12 @@ Organisationsgesetz des Regierungsrates (OG RR)
 
 3 Die Planungen für die in Absatz 2 genannten hierarchischen Stufen sind aufeinander abzustimmen.
 
+§ 34 a.16 Der Regierungsrat erstellt jährlich eine langfristige, stra- b. Immobilientegische Planung für die Immobilien des Kantons und seiner öffent- planung
+lich-rechtlichen Anstalten und leitet sie dem Kantonsrat zur Genehmigung weiter. Ausgenommen sind die Immobilien:
+a. der Zürcher Kantonalbank,
+b. der Elektrizitätswerke des Kantons Zürich,
+c. der Sozialversicherungsanstalt des Kantons Zürich,
+d. der Gebäudeversicherung.
 § 35. Die Vorsteherin oder der Vorsteher einer Direktion erar- Leistungsbeitet zusammen mit den nachgeordneten Verwaltungseinheiten deren festlegung
 Ziele und Leistungen und legt diese fest.
 § 36. Der Regierungsrat prüft die Wirkung der Verwaltungsleis- Wirkungsprüfung
@@ -403,12 +412,7 @@ tion zu.
 zugeteilte Direktion zu übernehmen.
 3 Kein Mitglied ist verpflichtet, länger als zwei aufeinander folgende
 Amtsdauern der gleichen Direktion vorzustehen.
-§ 40. 1 Die Direktionsvorsteherin oder der Direktionsvorsteher Organisation
-bestimmt den Aufbau der Verwaltungseinheiten und legt die Geschäfts- der Verwalabläufe fest. Vorbehalten bleiben besondere Bestimmungen für ein- tungseinheiten
-und Selbsteinzelne Verwaltungseinheiten und durch die Gesetzgebung besonders tritt
-geregelte Zuständigkeiten.
-
-1. 7. 17 - 97
+1. 1. 18 - 99
 
 9
 
@@ -416,13 +420,54 @@ geregelte Zuständigkeiten.
 
 Organisationsgesetz des Regierungsrates (OG RR)
 
+Organisation
+der Verwaltungseinheiten
+und Selbsteintritt
+a. im
+Allgemeinen16
+
+§ 40. 1 Die Direktionsvorsteherin oder der Direktionsvorsteher
+bestimmt den Aufbau der Verwaltungseinheiten und legt die Geschäftsabläufe fest. Vorbehalten bleiben besondere Bestimmungen für einzelne Verwaltungseinheiten und durch die Gesetzgebung besonders
+geregelte Zuständigkeiten.
 2 Im Rahmen der Verordnung6 nach § 38 verfügt die Direktionsvorsteherin oder der Direktionsvorsteher im Einzelfall über uneingeschränkte Weisungs-, Überwachungs- und Selbsteintrittsrechte. Das
 entsprechende Recht hat die Chefin oder der Chef einer Verwaltungseinheit.
 
-Generalsekretariat
+b. bei der
+Immobilienplanung
 
-§ 41. 1 Das Generalsekretariat ist die Stabsstelle der Direktion.
-Es wird durch die Generalsekretärin oder den Generalsekretär geleitet.
+§ 40 a.16 1 Die Baudirektion ist für die Immobilien im Eigentum
+des Kantons zuständig. Sie bezeichnet hierfür eine Verwaltungseinheit. Die Baudirektion setzt die Immobilienplanung gemäss § 34 a um
+und setzt die Investitionsmittel entsprechend der Immobilienplanung
+ein. Sie erfüllt folgende Aufgaben:
+a. angemessene Versorgung der kantonalen Verwaltung und der öffentlich-rechtlichen Anstalten mit Immobilien,
+b. Projektentwicklung, Projektplanung und Projektausführung,
+c. optimale Ausschöpfung der Investitionsmittel für Immobilien,
+d. Vertretung der Eigentümerinteressen des Kantons,
+e. Sicherung der Werterhaltung der Immobilien.
+2 Der Regierungsrat kann das kaufmännische, technische und infrastrukturelle Gebäudemanagement oder Teile davon an die Nutzer delegieren.
+3 Der Regierungsrat legt für die kantonalen Immobilien Standards
+fest, welche die Grundsätze der Wirtschaftlichkeit und der Nachhaltigkeit berücksichtigen.
+4 Die Direktionen und die öffentlich-rechtlichen Anstalten legen
+ihre Raumbedürfnisse fest und melden diese im Rahmen der langfristigen, strategischen Planung der Verwaltungseinheit. Diese überlässt
+ihnen Immobilien zur entgeltlichen Nutzung. Die Kosten für die Nutzung sind auszuweisen.
+5 Abs. 1–4 sind nicht anwendbar auf:
+a. die Zürcher Kantonalbank,
+b. die Elektrizitätswerke des Kantons Zürich,
+c. die Sozialversicherungsanstalt des Kantons Zürich,
+d. die Gebäudeversicherung,
+e. die Universität Zürich.
+
+10
+
+Organisationsgesetz des Regierungsrates (OG RR)
+
+172.1
+
+6 Der Regierungsrat erlässt eine Verordnung zum Vollzug dieser
+Bestimmungen. Die Verordnung bedarf der Genehmigung des Kantonsrates.
+
+§ 41. 1 Das Generalsekretariat ist die Stabsstelle der Direktion. GeneralEs wird durch die Generalsekretärin oder den Generalsekretär gelei- sekretariat
+tet.
 2 Das Generalsekretariat
 a. unterstützt die Direktionsvorsteherin oder den Direktionsvorsteher bei der Planung, Organisation und Koordination der Tätigkeiten der Direktion sowie bei der Entscheidvorbereitung,
 b. nimmt Aufsichtsfunktionen nach den Anordnungen der Direktionsvorsteherin oder des Direktionsvorstehers wahr,
@@ -432,45 +477,42 @@ der Staatskanzlei koordiniert werden,
 d. unterstützt die Direktionsvorsteherin oder den Direktionsvorsteher bei der Vorbereitung der Geschäfte des Regierungsrates.
 3 Der Generalsekretärin oder dem Generalsekretär können auch
 andere als Stabsaufgaben übertragen werden.
-
-Bevollmächtigung
-
-§ 42. Die Direktionsvorsteherin oder der Direktionsvorsteher
-kann im eigenen Zuständigkeitsbereich einzelne Personen ermächtigen, in ihrem oder seinem Namen zu unterzeichnen.
-
-Konferenz der
-Generalsekretärinnen und der
-Generalsekretäre
-
-§ 43. 1 Die Konferenz der Generalsekretärinnen und der Generalsekretäre bearbeitet Aufgaben, welche die allgemeine Verwaltung
+§ 42. Die Direktionsvorsteherin oder der Direktionsvorsteher Bevollmächtikann im eigenen Zuständigkeitsbereich einzelne Personen ermächti- gung
+gen, in ihrem oder seinem Namen zu unterzeichnen.
+§ 43. 1 Die Konferenz der Generalsekretärinnen und der Gene- Konferenz der
+ralsekretäre bearbeitet Aufgaben, welche die allgemeine Verwaltung Generalsekretärinnen und der
 betreffen.
-2 Sie sichert den Informationsfluss zwischen den Direktionen und
+Generalsekre2 Sie sichert den Informationsfluss zwischen den Direktionen und täre
 unterstützt den Regierungsrat bei der Vorbereitung und Umsetzung
 von Beschlüssen.
 3 Die Staatsschreiberin oder der Staatsschreiber führt den Vorsitz.
-
-Führung von
-Informationsund Dokumentationssystemen
-
-§ 44. 1 Zur Registrierung, Verwaltung, Indexierung und Überwachung seines Geschäftsverkehrs und seiner Geschäfte sowie zu
-deren Kommunikation darf jedes Organ der kantonalen Verwaltung
+§ 44. 1 Zur Registrierung, Verwaltung, Indexierung und Über- Führung von
+wachung seines Geschäftsverkehrs und seiner Geschäfte sowie zu InformationsDokumenderen Kommunikation darf jedes Organ der kantonalen Verwaltung und
+tationssystemen
 nach Massgabe der kantonalen Gesetzgebung ein Informations- und
 Dokumentationssystem führen.
-
-10
-
-Organisationsgesetz des Regierungsrates (OG RR)
-
-172.1
-
 2 Dieses System darf besonders schützenswerte Daten und Persönlichkeitsprofile enthalten, soweit sich diese aus dem Geschäftsverkehr
 oder aus der Art des Geschäftes ergeben. Das betreffende Organ der
 kantonalen Verwaltung darf Personendaten nur speichern, wenn sie
 dazu dienen,
-a. seine Geschäfte zu bearbeiten,
-b. die Arbeitsabläufe zu organisieren,
-c. festzustellen, ob es Daten über eine bestimmte Person bearbeitet,
-d. den Zugang zur Dokumentation zu erleichtern.
+
+1. 1. 18 - 99
+
+11
+
+172.1
+
+Organisationsgesetz des Regierungsrates (OG RR)
+
+a.
+b.
+c.
+d.
+
+seine Geschäfte zu bearbeiten,
+die Arbeitsabläufe zu organisieren,
+festzustellen, ob es Daten über eine bestimmte Person bearbeitet,
+den Zugang zur Dokumentation zu erleichtern.
 3 Zu den Personendaten haben alle Stellen der kantonalen Verwaltung Zugang, soweit sie diese zur Erfüllung ihrer Aufgaben brauchen.
 
 D. Bezirksverwaltung
@@ -479,28 +521,32 @@ D. Bezirksverwaltung
 
 Dritter Teil: Übergangs- und Schlussbestimmungen
 A. Übergangsbestimmungen
-§ 46. 1 Der Regierungsrat kann von Organisationsbestimmungen Abweichende
-zur Verwaltung in anderen Gesetzen abweichen. Ausgenommen sind OrganisationsBestimmungen, die seine Organisationskompetenz ausdrücklich ein- bestimmungen
-schränken.
+Abweichende
+Organisationsbestimmungen
+
+§ 46. 1 Der Regierungsrat kann von Organisationsbestimmungen
+zur Verwaltung in anderen Gesetzen abweichen. Ausgenommen sind
+Bestimmungen, die seine Organisationskompetenz ausdrücklich einschränken.
 2 Weicht der Regierungsrat von einer Gesetzesbestimmung ab, beantragt er dem Kantonsrat innert vier Jahren nach Inkrafttreten dieses
 Gesetzes die Anpassung des betreffenden Erlasses.
 
 B. Schlussbestimmungen
-§ 47. Mit Inkrafttreten dieses Gesetzes wird das Gesetz betref- Aufhebung bisfend die Organisation und Geschäftsordnung des Regierungsrates und herigen Rechts
+Aufhebung bisherigen Rechts
+
+§ 47. Mit Inkrafttreten dieses Gesetzes wird das Gesetz betreffend die Organisation und Geschäftsordnung des Regierungsrates und
 seiner Direktionen vom 26. Februar 1899 aufgehoben.
 
-1. 7. 17 - 97
-
-11
-
-172.1
 Änderung geltenden Rechts
-
-Organisationsgesetz des Regierungsrates (OG RR)
 
 § 48. Die nachstehenden Gesetze werden wie folgt geändert:
 a. Das Kantonsratsgesetz vom 5. April 19815: . . .10
 b. Das Planungs- und Baugesetz vom 7. September 19759: . . .10
+
+12
+
+Organisationsgesetz des Regierungsrates (OG RR)
+
+172.1
 
 Übergangsbestimmung zur Änderung vom 2. November 201514
 (OS 71, 153)
@@ -532,6 +578,11 @@ der interkantonalen und internationalen Zusammenarbeit vom 10. September
 Kraft seit 1. Januar 2016.
 15 Eingefügt durch G vom 24. Oktober 2016 (OS 72, 148; ABl 2015-08-28). In
 Kraft seit 1. Mai 2017.
+16 Eingefügt durch G vom 2. November 2015 (OS 71, 153; ABl 2015-03-27). In
+Kraft seit 1. Januar 2018.
+17 Eingefügt durch Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
 2
 
-12
+1. 1. 18 - 99
+
+13
