@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.1"
 title: "Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/125484/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/125495/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22475"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Vorbehalt besonderer Bestimmungen auch auf das Zivil- und Straf- Zivil- und
 recht des Kantons sowie auf das Übertretungsstrafrecht der Gemein- Strafrecht
 den Anwendung.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 1
 
@@ -131,7 +131,7 @@ gerichte
 a. des Arbeitsgerichts,
 b. des Mietgerichts,
 c. des Jugendgerichts.
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 3
 
@@ -229,7 +229,7 @@ a. Streitigkeiten aus dem Arbeitsverhältnis zwischen Arbeitgebenden und Arbeitn
 b. Streitigkeiten zwischen Verleihenden und Arbeitnehmenden,
 c. Streitigkeiten aus dem Vermittlungsverhältnis zwischen Vermittlerinnen oder Vermittlern und Stellensuchenden,
 d. Klagen von Organisationen gemäss Art. 7 des Gleichstellungsgesetzes vom 24. März 199523,
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 5
 
@@ -326,7 +326,7 @@ b.46 im Anwendungsbereich
 2. des Verkehrs zwischen Verteidigung und inhaftierter Person
 (Art. 235 Abs. 4 StPO),
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 7
 
@@ -417,7 +417,7 @@ besetzung, soweit nicht dieses oder ein anderes Gesetz Fünferbesetzung vorschre
 2 Das Handelsgericht wird, unter Vorbehalt von § 45, für die Behandlung der einzelnen Rechtsstreitigkeiten mit zwei Mitgliedern des
 Obergerichts und mit drei Handelsrichterinnen oder -richtern besetzt,
 die unter Berücksichtigung ihrer Sachkunde bezeichnet werden.
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 9
 
@@ -518,7 +518,7 @@ dieses oder ein anderes Gesetz nichts anderes bestimmen.
 3 Das Obergericht ist Beschwerdeinstanz gemäss Art. 3 Abs. 4
 BÜPF38. Auf das Verfahren finden die Bestimmungen des VRG8 ergänzend Anwendung.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 11
 
@@ -542,6 +542,9 @@ Amtskreis
 § 53. 1 Jede politische Gemeinde hat mindestens eine Friedensrichterin oder einen Friedensrichter. Mehrere Gemeinden desselben
 Bezirks können die Aufgaben der Friedensrichterin oder des Friedensrichters gemeinsam besorgen lassen.
 2 Schliessen sich mehrere Gemeinden zu einem Friedensrichterkreis (Zweckverband) zusammen, holt der Regierungsrat vor der Genehmigung einen Bericht des Obergerichts ein.
+3 Besteht das Gemeindegebiet aus mehreren Verwaltungskreisen,
+kann der Regierungsrat auf Antrag des Gemeindevorstands und nach
+Anhörung des Obergerichts Friedensrichterkreise zusammenschliessen.56
 
 Wahl
 
@@ -604,7 +607,7 @@ a. aus seinen Gerichtsschreiberinnen oder -schreibern die Vorsitzenden,
 b. die weiteren Mitglieder.
 2 Die Verbände unterbreiten Wahlvorschläge für die weiteren Mitglieder.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 13
 
@@ -684,7 +687,7 @@ Bei Verhinderung der Kommissionssekretärin oder des Kommissionssekretärs besti
 obersten kantonalen Gerichte vertreten sind. Wahlen und Beschlüsse
 der Kommission bedürfen der Zustimmung der Mehrheit ihrer Mitglieder.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 15
 
@@ -770,7 +773,7 @@ c. die Paritätische Schlichtungsbehörde für Streitigkeiten nach dem
 Gleichstellungsgesetz.
 2 Es beaufsichtigt mittelbar oder unmittelbar die der Aufsicht der
 Bezirksgerichte unterstellten Behörden und Ämter. Es schafft besondere Inspektorate für die Aufsicht über die Notariate, die Grundbuchund Konkursämter sowie die Gemeindeammann- und Betreibungsämter.
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 17
 
@@ -860,7 +863,7 @@ tinnen und -anwälte.
 Staatsanwaltschaften, die Oberjugendanwaltschaft für sich und die
 Jugendanwaltschaften. Sie wachen über die Einhaltung der Offenlegungspflichten.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 19
 
@@ -953,7 +956,7 @@ in der Schweiz verfügen und
 c. sich während einer einjährigen Kandidatur bei einer Staatsanwaltschaft bewährt oder eine Fähigkeitsprüfung bestanden haben.
 2 Sie entscheidet auf Bericht und Antrag einer Prüfungskommission. Die für das Justizwesen zuständige Direktion ernennt die Mitglieder der Prüfungskommission.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 21
 
@@ -1038,7 +1041,7 @@ Zuständigkeit sowie in Gerichtsstandskonflikten vor dem Bundesstrafgericht.
 2 Sie kann die Aufgaben gemäss Abs. 1 lit. a einer Leitenden Staatsanwältin oder einem Leitenden Staatsanwalt übertragen. Die Aufgaben gemäss Abs. 1 lit. b kann sie im Einzelfall einer Staatsanwältin
 oder einem Staatsanwalt übertragen.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 23
 
@@ -1132,7 +1135,7 @@ Aufsicht der Oberstaatsanwaltschaft.
 3 Die Jugendanwältinnen und -anwälte stehen unter der Aufsicht
 der Oberjugendanwaltschaft.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 25
 
@@ -1234,7 +1237,7 @@ Ausstandsscheidet46
 begehren
 a. das Gericht, dem die betroffene Person angehört, wenn eine Gerichtsschreiberin oder ein Gerichtsschreiber betroffen ist,
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 27
 
@@ -1330,7 +1333,7 @@ liche Sorge über minderjährige Personen unentgeltlich der Gemeinde, Meldepflic
 in der diese Personen als niedergelassen gemeldet sind. Die Meldung
 umfasst Namen und Adressen der sorgeberechtigten Personen.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 29
 
@@ -1433,7 +1436,7 @@ Erklärungen
 ammann amtlich zugestellt.
 a. Zulässigkeit
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 31
 
@@ -1469,6 +1472,11 @@ b. der Vollstreckung von Anordnungen gemäss Art. 343 Abs. 1 lit. d
 und e ZPO.
 2 Er kann den Vollzug von einem Kostenvorschuss abhängig machen und nötigenfalls die Hilfe der Polizei beanspruchen.
 
+Organisation
+
+§ 147 a.56 Die Aufgaben des Gemeindeammanns werden von der
+Betreibungsbeamtin oder vom Betreibungsbeamten erfüllt.
+
 3. Abschnitt: Strafverfahren
 A. Grundsätze, Zuständigkeiten
 Strafverfahren
@@ -1485,14 +1493,16 @@ Zuständigkeitsfragen
 § 149. 1 Kommt die Zuständigkeit des Bundes oder eines anderen
 Kantons infrage und können sich die beteiligten Strafverfolgungsbehörden nicht einigen, unterbreitet
 a. die Staatsanwältin, der Staatsanwalt oder die Übertretungsstrafbehörde die Akten der Oberstaatsanwaltschaft,
-b. die Jugendanwältin oder der Jugendanwalt die Akten der Oberjugendanwaltschaft.
-2 Streitigkeiten über die Trennung von Verfahren gemäss Art. 11
-JStPO entscheidet das Obergericht als Beschwerdeinstanz.
+
 32
 
 GOG
 
 211.1
+
+b. die Jugendanwältin oder der Jugendanwalt die Akten der Oberjugendanwaltschaft.
+2 Streitigkeiten über die Trennung von Verfahren gemäss Art. 11
+JStPO entscheidet das Obergericht als Beschwerdeinstanz.
 
 B. Rechtshilfe, Datenschutz und Akteneinsicht52
 § 150. 1 Die Strafbehörden können anderen Kantonen in Straf- Interkantonale
@@ -1522,13 +1532,11 @@ b. der für den Justizvollzug zuständigen Amtsstelle,
 c. der für das Bürgerrechtswesen zuständigen kantonalen Amtsstelle.
 § 151 b.51 1 Der Zugriff ist zulässig, wenn die Daten der berechtig- b. Voraussetzungen
 ten Amtsstelle wesentliche Aufschlüsse geben können.
-und Umfang
-2 Der Regierungsrat stellt sicher, dass
-des Zugriffs
-a. der Zugriff der berechtigten Amtsstelle auf die für ihre Aufgabenerfüllung notwendigen Daten beschränkt ist und
-b. der Untersuchungszweck durch den Zugriff nicht gefährdet wird.
 
-1. 1. 17 - 95
+und Umfang
+des Zugriffs
+
+1. 1. 18 - 99
 
 33
 
@@ -1536,10 +1544,14 @@ b. der Untersuchungszweck durch den Zugriff nicht gefährdet wird.
 
 GOG
 
+2
+
+Der Regierungsrat stellt sicher, dass
+a. der Zugriff der berechtigten Amtsstelle auf die für ihre Aufgabenerfüllung notwendigen Daten beschränkt ist und
+b. der Untersuchungszweck durch den Zugriff nicht gefährdet wird.
 3 Er regelt die Einzelheiten des Zugriffs auf die Daten, erlässt
 Datensicherheitsvorschriften und regelt die Zugriffsrechte. Für Amtsstellen gemäss § 151 a Abs. 2 lit. b und c beschränkt sie den Zugriff auf
 Findmittel.
-
 Aktenaufbewahrung
 
 § 151 c.51 1 Staatsanwaltschaften und Jugendanwaltschaften bewahren ihre Akten nach Abschluss des Verfahrens während mindestens 15 Jahren auf. Längere Fristen gemäss Art. 103 StPO33 bleiben vorbehalten.
@@ -1569,22 +1581,17 @@ Beizug einer Protokollführerin oder eines Protokollführers. Bei der
 Polizei, bei den Staatsanwaltschaften und Jugendanwaltschaften sowie
 bei den Übertretungsstrafbehörden kann die oder der Einvernehmende das Protokoll selbst führen.
 
-D. Parteien und andere Verfahrensbeteiligte
-Parteirechte
-von anderen
-Behörden
-
-§ 154. Behörden und Amtsstellen, die in Wahrung der ihrem
-Schutz anvertrauten Interessen Strafanzeige erstattet haben, können
-gegen Nichtanhandnahme- und Einstellungsverfügungen Beschwerde
-erheben.
-
 34
 
 GOG
 
 211.1
 
+D. Parteien und andere Verfahrensbeteiligte
+§ 154. Behörden und Amtsstellen, die in Wahrung der ihrem Parteirechte
+Schutz anvertrauten Interessen Strafanzeige erstattet haben, können von anderen
+gegen Nichtanhandnahme- und Einstellungsverfügungen Beschwerde Behörden
+erheben.
 § 155. 1 Im Vorverfahren werden die amtliche Verteidigung und Bestellung
 die unentgeltliche Rechtsbeiständin oder der unentgeltliche Rechts- der amtlichen
 Verteidigung
@@ -1611,24 +1618,29 @@ Amtsstelle übertragen:
 a. Assistenzstaatsanwältinnen und -anwälten,
 b. stellvertretenden Jugendanwältinnen und -anwälten,
 c. sachverständigen Personen.
-2 Die Oberstaatsanwaltschaft, im Jugendstrafverfahren die Oberjugendanwaltschaft, bezeichnen im Einvernehmen mit den Polizeikommandos diejenigen Mitarbeitenden der Polizei, die Zeuginnen
-und Zeugen einvernehmen können.
-§ 157 a.51 1 Die Verwaltung, Aufbewahrung und weitere Verwen- Aufbewahrung
-dung von Beweismitteln und beschlagnahmten Gegenständen oder und Verwendung von
-Vermögenswerten können der Kantonspolizei übertragen werden.
-Beweismitteln
-2 Das Obergericht und der Regierungsrat regeln die Einzelheiten
-durch eine gemeinsame Verordnung.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 35
 
 211.1
-Ausserprozessualer
-Personenschutz
 
 GOG
+
+2 Die Oberstaatsanwaltschaft, im Jugendstrafverfahren die Oberjugendanwaltschaft, bezeichnen im Einvernehmen mit den Polizeikommandos diejenigen Mitarbeitenden der Polizei, die Zeuginnen
+und Zeugen einvernehmen können.
+
+Aufbewahrung
+und Verwendung von
+Beweismitteln
+
+§ 157 a.51 1 Die Verwaltung, Aufbewahrung und weitere Verwendung von Beweismitteln und beschlagnahmten Gegenständen oder
+Vermögenswerten können der Kantonspolizei übertragen werden.
+2 Das Obergericht und der Regierungsrat regeln die Einzelheiten
+durch eine gemeinsame Verordnung.
+
+Ausserprozessualer
+Personenschutz
 
 § 158. 1 Die zuständigen Stellen der für die Sicherheit und für das
 Justizwesen zuständigen Direktionen sowie die für die Stadtpolizei
@@ -1668,32 +1680,23 @@ Untersuchungsund Sicherheitshaft
 § 163. Der Regierungsrat erlässt die näheren Bestimmungen über
 den Vollzug der Untersuchungs- und Sicherheitshaft. Das Disziplinarrecht des Strafvollzugs ist sinngemäss anwendbar.
 
-Hausdurchsuchung
-
-§ 164. Findet eine Hausdurchsuchung in Abwesenheit der Inhaberin oder des Inhabers der zu durchsuchenden Räume statt, kann der
-Gemeindeammann als geeignete Person im Sinne von Art. 245 Abs. 2
-StPO beigezogen werden.
-
-Aussonderung
-zum Schutz
-von Berufsgeheimnissen
-
-§ 165. Die Aussonderung gemäss Art. 271 Abs. 1 StPO erfolgt
-unter der Leitung des Mitglieds des Obergerichts, das die Aufgaben
-gemäss § 47 erfüllt.
-
-Stellung von
-verdeckten
-Ermittlern
-
-§ 166. Der Regierungsrat regelt die personalrechtliche Stellung
-der verdeckten Ermittlerinnen und Ermittler in einer Verordnung.
-
 36
 
 GOG
 
 211.1
+
+§ 164. Findet eine Hausdurchsuchung in Abwesenheit der Inha- Hausberin oder des Inhabers der zu durchsuchenden Räume statt, kann der durchsuchung
+Gemeindeammann als geeignete Person im Sinne von Art. 245 Abs. 2
+StPO beigezogen werden.
+§ 165. Die Aussonderung gemäss Art. 271 Abs. 1 StPO erfolgt Aussonderung
+unter der Leitung des Mitglieds des Obergerichts, das die Aufgaben zum Schutz
+von Berufsgemäss § 47 erfüllt.
+geheimnissen
+§ 166. Der Regierungsrat regelt die personalrechtliche Stellung Stellung von
+verdeckten
+der verdeckten Ermittlerinnen und Ermittler in einer Verordnung.
+Ermittlern
 
 G. Vorverfahren
 § 167. 1 Behörden und Angestellte des Kantons und der Gemein- Anzeigepflichden zeigen strafbare Handlungen, die sie bei Ausübung ihrer Amts- ten und -rechte
@@ -1717,15 +1720,7 @@ und -anwälte, die gemäss Art. 231 Abs. 2 StPO die Fortsetzung der
 Sicherheitshaft beantragen, sind zur Berufungsanmeldung gemäss
 Art. 399 Abs. 1 StPO berechtigt.
 
-4. Abschnitt: Ordnungsbussenverfahren
-A. Bundesrechtliche Ordnungsbussen46
-§ 170. 1 Der Regierungsrat übt die Befugnisse aus, welche die
-Bundesgesetzgebung bei durch Ordnungsbussen zu ahndenden Delikten den Kantonen zuweist.46
-2 Er legt die Anforderungen fest, denen die Gemeinden und ihre
-Polizeien zu genügen haben, um neben der Kantonspolizei zur Erhebung von Ordnungsbussen im Strassenverkehr durch die Mitarbeitenden ihrer Polizei berechtigt zu sein. Er bezeichnet die Gemeinden, die
-diese Voraussetzungen erfüllen.
-
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 37
 
@@ -1733,9 +1728,15 @@ diese Voraussetzungen erfüllen.
 
 GOG
 
+4. Abschnitt: Ordnungsbussenverfahren
+A. Bundesrechtliche Ordnungsbussen46
+§ 170. 1 Der Regierungsrat übt die Befugnisse aus, welche die
+Bundesgesetzgebung bei durch Ordnungsbussen zu ahndenden Delikten den Kantonen zuweist.46
+2 Er legt die Anforderungen fest, denen die Gemeinden und ihre
+Polizeien zu genügen haben, um neben der Kantonspolizei zur Erhebung von Ordnungsbussen im Strassenverkehr durch die Mitarbeitenden ihrer Polizei berechtigt zu sein. Er bezeichnet die Gemeinden, die
+diese Voraussetzungen erfüllen.
 3 Die für das Polizeiwesen zuständige Direktion bezeichnet die
-Mitarbeitenden der Kantonspolizei, die zur Erhebung von Ordnungsbussen berechtigt sind. Die Gemeinderäte bezeichnen die Mitarbeitenden ihrer Polizei, die zur Erhebung von Ordnungsbussen berechtigt
-sind.
+Mitarbeitenden der Kantonspolizei, die zur Erhebung von Ordnungsbussen berechtigt sind. Die Gemeindevorstände57 bezeichnen die Mitarbeitenden ihrer Polizei, die zur Erhebung von Ordnungsbussen berechtigt sind.
 4 Die Ordnungsbussen fallen demjenigen Gemeinwesen zu, dessen
 Polizei sie erhoben hat. Wird das ordentliche Strafverfahren durchgeführt, gilt § 92.
 
@@ -1764,27 +1765,24 @@ werden.
 ihren Namen nicht nennt, oder innert einer Frist von 30 Tagen bezahlen.
 3 Die Busse wird mit der Bezahlung rechtskräftig.
 4 Wird die Busse nicht bezahlt, so wird das ordentliche Strafverfahren gemäss StPO bzw. JStPO eingeleitet.
-
-Verzeigung
-
-§ 174. Von einer Ordnungsbusse wird abgesehen und eine Verzeigung erstattet, wenn
-a. eine Übertretung mit einer Widerhandlung zusammentrifft, die
-nicht mit Ordnungsbusse geahndet werden kann,
-b. anzunehmen ist, dass sich wegen mehrfacher Übertretung eine
-strengere Bestrafung rechtfertigt.
-
 38
 
 GOG
 
 211.1
 
+§ 174. Von einer Ordnungsbusse wird abgesehen und eine Ver- Verzeigung
+zeigung erstattet, wenn
+a. eine Übertretung mit einer Widerhandlung zusammentrifft, die
+nicht mit Ordnungsbusse geahndet werden kann,
+b. anzunehmen ist, dass sich wegen mehrfacher Übertretung eine
+strengere Bestrafung rechtfertigt.
+
 C. Gemeinderechtliche Ordnungsbussen
 § 175. 1 Die §§ 171 ff. gelten sinngemäss für gemeinderechtliche
-Übertretungen. An die Stelle des Regierungsrates tritt der Gemeinderat. Die Bussen fallen den Gemeinden zu.
-2 Von den Gemeinderäten aufgestellte Bussenlisten werden durch
-das Statthalteramt auf ihre Recht- und Zweckmässigkeit überprüft
-und genehmigt.
+Übertretungen. An die Stelle des Regierungsrates tritt der Gemeindevorstand57. Die Bussen fallen den Gemeinden zu.
+2 Von den Gemeindevorständen57 aufgestellte Bussenlisten werden
+durch das Statthalteramt auf ihre Recht- und Zweckmässigkeit überprüft und genehmigt.
 
 5. Abschnitt: Besondere Verfahren gestützt auf das ZGB
 § 176.41 1 Gegen Entscheide der zuständigen Direktion des Regie- Entscheide
@@ -1801,25 +1799,30 @@ Gesetzes.
 dem Kantonsrat zur Genehmigung vor.
 2 Der Regierungsrat erlässt für die Oberstaatsanwaltschaft, die
 Staatsanwaltschaften, die Oberjugendanwaltschaft, die Jugendanwaltschaften und die Statthalterämter Gebührenverordnungen.
-3 Grundlagen für die Festsetzung der Gebühren sind:
-a. der Streitwert oder das tatsächliche Streitinteresse,
-b. der Zeitaufwand der entscheidenden Behörde, in Strafverfahren
-auch der Zeitaufwand der Strafverfolgungsbehörden,
-c. die Schwierigkeit des Falls.
-§ 200. Keine Gerichtskosten werden auferlegt:
-Kostenfreiheit
-a. dem Kanton in Zivilverfahren,
-b. Angestellten, wenn wegen ihrer Amtstätigkeit Aufsichtsbeschwerde
-erhoben wurde oder wenn über ihren Ausstand zu entscheiden ist.
 
-1. 1. 17 - 95
+1. 1. 18 - 99
 
 39
 
 211.1
-Rechnungswesen
 
 GOG
+
+3
+
+Grundlagen für die Festsetzung der Gebühren sind:
+a. der Streitwert oder das tatsächliche Streitinteresse,
+b. der Zeitaufwand der entscheidenden Behörde, in Strafverfahren
+auch der Zeitaufwand der Strafverfolgungsbehörden,
+c. die Schwierigkeit des Falls.
+Kostenfreiheit
+
+§ 200. Keine Gerichtskosten werden auferlegt:
+a. dem Kanton in Zivilverfahren,
+b. Angestellten, wenn wegen ihrer Amtstätigkeit Aufsichtsbeschwerde
+erhoben wurde oder wenn über ihren Ausstand zu entscheiden ist.
+
+Rechnungswesen
 
 § 201. 1 Die Gerichtskasse besorgt das Rechnungswesen für ihr
 Gericht.
@@ -1850,19 +1853,18 @@ Entscheid
 
 § 204. 1 Der Regierungsrat entscheidet über die Abweisung eines
 Begnadigungsgesuchs. Er unterrichtet die Justizkommission des Kantonsrates über die Gründe der Abweisung.
+40
+
+GOG
+
+211.1
+
 2 Über eine Begnadigung entscheidet der Kantonsrat auf Antrag
 des Regierungsrates.
 3 Entscheide über Begnadigungsgesuche werden nicht begründet.
 
-Rechtsfolgen
-
-§ 205. Eine Begnadigung hat keinen Einfluss auf die zivilrechtlichen Folgen der Straftat.
-
-40
-
-211.1
-
-GOG
+§ 205. Eine Begnadigung hat keinen Einfluss auf die zivilrecht- Rechtsfolgen
+lichen Folgen der Straftat.
 
 9. Teil: Übergangsbestimmungen
 § 206. Zivilverfahren, die bei Inkrafttreten dieses Gesetzes erst- Erstinstanzliche
@@ -1871,10 +1873,7 @@ a. Im
 Gericht fortgeführt.
 Allgemeinen
 
-1
-
-§ 207.
-Für die Beurteilung von Streitigkeiten gemäss § 20 sind b. Verfahren
+§ 207. 1 Für die Beurteilung von Streitigkeiten gemäss § 20 sind b. Verfahren
 vor den Arbeitsbis zur Wahl der Beisitzenden zuständig:
 gerichten
 a. im Bezirk Zürich und in der Stadt Winterthur die bestehenden
@@ -1900,22 +1899,23 @@ keit bis zum 30. Juni 2012 aus.
 31. Dezember 2012 im Amt, um die zur Auflösung des Gerichts noch
 notwendigen administrativen Arbeiten zu erledigen. Sie werden dafür
 nach Aufwand entschädigt.
+1. 1. 18 - 99
+
+41
+
+211.1
+
+GOG
+
 3 Die Bestimmungen über das Kassationsgericht, seine Mitglieder
 und sein Personal, insbesondere über Wahl, Organisation und Entlöhnung, bleiben bis zu den Zeitpunkten gemäss Abs. 1 und 2 anwendbar.
 4 Die Geschäftsleitung des Kantonsrates legt die Abfindungen für
 die Mitglieder und Ersatzmitglieder des Kassationsgerichts fest.
 
-1. 1. 17 - 95
-
-41
-
-211.1
 Zuständigkeit
 des Obergerichts für
 Verfahren des
 Kassationsgerichts
-
-GOG
 
 § 212. 1 Das Obergericht ist für die Weiterführung und Erledigung eines Verfahrens zuständig, wenn
 a. das Bundesgericht nach Inkrafttreten dieses Gesetzes einen Entscheid des Kassationsgerichts aufhebt und das Verfahren zur neuen
@@ -1942,12 +1942,6 @@ Inkrafttreten: 1. Januar 2011.
 6 LS 161.
 7 LS 170.4.
 8 LS 175.2.
-9 LS 177.10.
-10 LS 211.12.
-11 LS 211.15.
-12 LS 211.17.
-13 LS 211.23.
-14 LS 213.23.
 2
 
 42
@@ -1956,10 +1950,16 @@ GOG
 
 211.1
 
-15
+9
 
-LS 230.
-LS 232.3.
+LS 177.10.
+LS 211.12.
+11 LS 211.15.
+12 LS 211.17.
+13 LS 211.23.
+14 LS 213.23.
+15 LS 230.
+16 LS 232.3.
 17 LS 351.
 18 LS 550.1.
 19 LS 551.1.
@@ -1992,7 +1992,18 @@ vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 655). In Kraft seit 1. März 2013.
 44 Fassung gemäss Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012,
 655). In Kraft seit 1. März 2013.
-45 Eingefügt durch G vom 27. Oktober 2014 (OS 70, 107; ABl 2014-02-14). In
+10
+
+1. 1. 18 - 99
+
+43
+
+211.1
+45
+
+GOG
+
+Eingefügt durch G vom 27. Oktober 2014 (OS 70, 107; ABl 2014-02-14). In
 Kraft seit 1. Juni 2015.
 46 Fassung gemäss G vom 27. Oktober 2014 (OS 70, 107; ABl 2014-02-14). In
 Kraft seit 1. Juni 2015.
@@ -2000,18 +2011,7 @@ Kraft seit 1. Juni 2015.
 Kraft seit 1. Juni 2015.
 48 Eingefügt durch G vom 27. Oktober 2014 (OS 70, 110; ABl 2014-02-14). In
 Kraft seit 1. Juni 2015.
-16
-
-1. 1. 17 - 95
-
-43
-
-211.1
-49
-
-GOG
-
-Fassung gemäss G vom 27. Oktober 2014 (OS 70, 110; ABl 2014-02-14). In
+49 Fassung gemäss G vom 27. Oktober 2014 (OS 70, 110; ABl 2014-02-14). In
 Kraft seit 1. Juni 2015.
 50 Eingefügt durch G über das Meldewesen und die Einwohnerregister vom
 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
@@ -2024,5 +2024,7 @@ Kraft seit 7. November 2016 (ABl 2016-11-18).
 Kraft seit 1. Januar 2017.
 55 Fassung gemäss G vom 30. November 2015 (OS 71, 439; ABl 2015-04-24). In
 Kraft seit 1. Januar 2017.
+56 Eingefügt durch Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
+57 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
 
 44
