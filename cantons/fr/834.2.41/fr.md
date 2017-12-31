@@ -3,359 +3,360 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/23368/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/23373/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "pdf"
 ---
 
 834.2.41
-Ordonnance
-du 3 juillet 2007
+Ordonnance fixant la liste des établissements médicosociaux du canton de Fribourg
+du 30.01.2018 (version entrée en vigueur le 01.01.2018)
 
-fixant la liste des établissements médico-sociaux du canton
-de Fribourg
-
-Le Conseil d’Etat du canton de Fribourg
-Vu l’article 39 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie
-(LAMal) ;
-Vu l’article 2 de la loi du 24 novembre 1995 d’application de la LAMal
-(LALAMal) ;
-Vu la loi du 23 mars 2000 sur les établissements médico-sociaux pour
-personnes âgées (LEMS) ;
-Vu le rapport du 27 novembre 2001 de la Direction de la santé et des
-affaires sociales relatif à la modification de la liste des EMS en 2002 ;
+Le Conseil d'Etat du canton de Fribourg
+Vu l'article 39 de la loi fédérale du 18 mars 1994 sur l'assurance-maladie;
+Vu l'article 2 de la loi du 24 novembre 1995 d'application de la loi fédérale
+sur l'assurance-maladie;
+Vu la loi du 12 mai 2016 sur les prestations médico-sociales;
+Considérant:
+Les établissements médico-sociaux admis à pratiquer à la charge de l'assurance obligatoire des soins (AOS) peuvent être mis au bénéfice d'une recon naissance de l'Etat qui ouvre le droit à un subventionnement des frais d'accompagnement par les pouvoirs publics. Cette reconnaissance porte sur une
+partie ou sur l'ensemble des prestations de l'établissement médico-social
+(EMS). On distingue dès lors les lits EMS reconnus et les lits EMS AOS.
 Sur la proposition de la Direction de la santé et des affaires sociales,
 
-Arrête :
+Arrête:
 Art. 1
-La liste des établissements médico-sociaux du canton de Fribourg est la
-suivante :
-Nom de l’établissement
+Etablissements du district de la Sarine
+1
+La liste des établissements médico-sociaux du district de la Sarine est la
+suivante:
+a) Lits EMS long séjour reconnus
+1.
+Home médicalisé de la Sarine, 1752 Villars-sur-Glâne: 110 lits;
+2.
+EMS La Providence, 1700 Fribourg: 92 lits;
+3.
+Résidence des Chênes, 1700 Fribourg: 70 lits;
+4.
+Les Bonnesfontaines, Résidence bourgeoisiale, 1700 Fribourg:
+87 lits;
+5.
+Foyer Rose d'Automne, 1752 Villars-sur-Glâne: 32 lits;
+6.
+Résidence Les Martinets, 1752 Villars-sur-Glâne: 100 lits;
+7.
+Résidence Les Epinettes, 1723 Marly: 50 lits;
 
 1
 
-Nombre de lits ou places
-
-SARINE
-
-Lits longs séjours
-1.1 Home médicalisé de la Sarine, 1752 Villars-sur-Glâne
-1.2 EMS La Providence, 1700 Fribourg
-1.3 Résidence des Chênes, 1700 Fribourg
-1.4 Les Bonnesfontaines, Résidence bourgeoisiale, 1700 Fribourg
-1.5 Foyer La Rose d’Automne, 1752 Villars-sur-Glâne
-1.6 Résidence Les Martinets, 1752 Villars-sur-Glâne
-
-110
-92
-70
-87
-32
-100
-
-1
-
-Liste des établissements médico-sociaux – O
-
-834.2.41
-
-1.7 Résidence Les Epinettes, 1723 Marly
-1.8 Résidence Saint-Martin, 1741 Cottens
-1.9 Home du Gibloux, 1726 Farvagny
-1.10 Résidence Le Manoir, 1762 Givisiez
-1.11 Villa Beausite, 1700 Fribourg
-1.12 …
-Lits courts séjours
-1.2 EMS La Providence, 1700 Fribourg
-1.5 Foyer La Rose d’Automne, 1752 Villars-sur-Glâne
-1.6 Résidence Les Martinets, 1752 Villars-sur-Glâne
-1.8 Résidence Saint-Martin, 1741 Cottens
-1.11 Villa Beausite, 1700 Fribourg
-
-50
-102
-71
-87
-80
-
-19
-4
-3
-2
-5
-
-Places en foyer de jour
-1.1 Home médicalisé de la Sarine,
-1752 Villars-sur-Glâne
-1.9 Home du Gibloux, 1726 Farvagny (Foyer de jour du
-Gibloux, 1726 Farvagny)
-2
-
-8
-8
-
-SINGINE
-
-Lits longs séjours
-2.1 Pflegeheim Maggenberg, 1712 Tafers
-2.2 …
-2.3 …
-2.4 Alters- und Pflegeheim Region Aergera, 1735 Giffers
-2.5 Pflegeheim Bachmatte, 1716 Oberschrot
-2.6 Alters- und Pflegeheim St. Martin, 1712 Tafers
-2.7 …
-2.9 …
-2.10 Stiftung St. Wolfgang, 3186 Düdingen
-(Pflegeheim Sonnmatt, 3185 Schmitten ; Pflegeheim Wolfacker,
-3186 Düdingen ; Pflegeheim Auried, 3175 Flamatt ;
-Pflegeheim Bachtela, 3178 Bösingen)
-
-90
-
-34
-45
-46
-
-160
-
-2
-
-Liste des établissements médico-sociaux – O
-
-834.2.41
-
-Lits courts séjours
-2.1 Pflegeheim Maggenberg, 1712 Tafers
-2.2 …
-2.3 …
-2.4 Alters- und Pflegeheim Region Aergera, 1735 Giffers
-2.5 Pflegeheim Bachmatte, 1716 Oberschrot
-2.6 Alters- und Pflegeheim St. Martin, 1712 Tafers
-2.7 …
-2.8 La Famille au Jardin, 1717 St. Ursen
-2.10 Stiftung St. Wolfgang, 3186 Düdingen
-(Pflegeheim Sonnmatt, 3185 Schmitten ; Pflegeheim Wolfacker,
-3186 Düdingen ; Pflegeheim Auried, 3175 Flamatt ;
-Pflegeheim Bachtela, 3178 Bösingen)
-Places en foyer de jour
-2.3 …
-2.8 La Famille au Jardin, 1717 St. Ursen
-2.10 Stiftung St. Wolfgang, 3186 Düdingen (Tagesheim St. Wolfgang,
-3186 Düdingen)
-3
-
-2
-
-1
-2
-3
-2
-6
-
-11
-15
-
-GRUYÈRE
-
-Lits longs séjours
-3.1 EMS d’Humilimont, 1633 Marsens
-3.2 …
-3.3 Home de la Vallée de la Jogne, 1637 Charmey
-3.4 Foyer La Rose des Vents, 1636 Broc
-3.5 Foyer Saint-Joseph, 1634 La Roche
-3.6 …
-3.7 Home de la Vallée de l’Intyamon, 1666 Villars-sous-Mont
-3.8 Foyer Saint-Vincent, 1628 Vuadens
-3.9 Foyer Saint-Germain, 1663 Gruyères
-3.10 Foyer Saint-Joseph, 1625 Sâles
-3.11 …
-
-33
-48
-44
-47
-44
-40
-31
-31
-
-3
-
 834.2.41
 
 Liste des établissements médico-sociaux – O
 
-3.12 Foyer Saint-Joseph, 1642 Sorens
-3.13 Foyers de la Ville de Bulle, 1630 Bulle
-(Foyer de Bouleyres, 1630 Bulle ;
-Bourgeoisiale, 1630 Bulle)
+b)
 
-Maison
+c)
 
-25
-132
+d)
 
-Lits courts séjours
-3.3 Home de la Vallée de la Jogne, 1637 Charmey
-3.10 Foyer Saint-Joseph, 1625 Sâles
+8.
+Résidence Saint-Martin, 1741 Cottens: 102 lits;
+9.
+Home du Gibloux, 1726 Farvagny: 71 lits;
+10. Résidence Le Manoir, 1762 Givisiez: 87 lits;
+11. Villa Beausite, 1700 Fribourg: 80 lits.
+Lits EMS long séjour AOS
+1.
+Résidence Les Epinettes, 1723 Marly: 2 lits;
+2.
+Home du Gibloux, 1726 Farvagny: 3 lits;
+3.
+Foyer Les Peupliers, 1724 Le Mouret: 17 lits.
+Lits EMS court séjour reconnus
+1.
+Foyer Rose d'Automne, 1752 Villars-sur-Glâne: 4 lits;
+2.
+Résidence Les Martinets, 1752 Villars-sur-Glâne: 3 lits,
+3.
+Résidence Saint-Martin, 1741 Cottens: 2 lits;
+4.
+Villa Beausite, 1700 Fribourg: 5 lits.
 Places en foyer de jour
-3.3 Home de la Vallée de la Jogne, 1637 Charmey
-4
-
-2
-3
-7
-
-LAC
-
-Lits longs séjours
-4.1
-4.2
-4.3
-4.4
-4.5
-4.6
-4.7
-
-Medizinisches Pflegeheim des Seebezirks, 3280 Morat
-Pflegeheim Jeuss, 1793 Jeuss
-Home médicalisé Saint-François, 1784 Courtepin
-Home pour personnes âgées du Vully, 1786 Sugiez
-Alters- und Pflegeheim Kerzers, 3210 Kerzers
-Altersheim Ulmiz, 3214 Ulmiz
-Résidence Beaulieu, 3280 Morat
-
-65
-46
-44
-32
-34
-18
-20
-
-Lits courts séjours
-4.1 Medizinisches Pflegeheim des Seebezirks, 3280 Morat
-4.2 Pflegeheim Jeuss, 1793 Jeuss
-
-3
-3
-
-Places en foyer de jour
-4.2 Pflegeheim Jeuss, 1793 Jeuss
-(Tagesstätte « Les Platanes », 1793 Jeuss)
-5
-
-8
-
-GLÂNE
-
-Lits longs séjours
-5.1 …
-5.2 …
-5.3 …
-
-4
-
-Liste des établissements médico-sociaux – O
-
-5.4 Réseau Santé de la Glâne, 1681 Billens
-(EMS de Billens, 1681 Billens ; Foyer de Notre-Dame
-Auxiliatrice, 1678 Siviriez ; Foyer Sainte-Marguerite,
-1687 Vuisternens-devant-Romont)
-
-834.2.41
-206
-
-Lits courts séjours
-5.1 …
-5.3 …
-5.4 Réseau Santé de la Glâne, 1681 Billens
-5
-(EMS de Billens, 1681 Billens ; Foyer de Notre-Dame Auxiliatrice,
-1678 Siviriez ; Foyer Sainte-Marguerite, 1687 Vuisternens-devantRomont)
-6
-
-BROYE
-
-Lits longs séjours
-6.1 …
-6.2 …
-6.3 Les Grèves du Lac, 1544 Gletterens
-6.4 …
-6.5 Homes médicalisés de la Broye, 1470 Estavayer-le-Lac
-(Résidence Les Mouettes, 1470 Estavayer-le-Lac ;
-Résidence Les Lilas, 1564 Domdidier ; EMS Les Fauvettes,
-1776 Montagny-la-Ville)
-
-32
-162
-
-Lits courts séjours
-6.1 …
-6.4 …
-6.5 Homes médicalisés de la Broye, 1470 Estavayer-le-Lac
-(Résidence Les Mouettes, 1470 Estavayer-le-Lac ;
-Résidence Les Lilas, 1564 Domdidier ; EMS Les Fauvettes,
-1776 Montagny-la-Ville)
-Places en foyer de jour
-6.1 …
-6.5 Homes médicalisés de la Broye, 1470 Estavayer-leLac
-(Foyer de jour Les Mouettes, 1470 Estavayer-le-Lac)
-
-11
-
-5
-
-5
-
-Liste des établissements médico-sociaux – O
-
-7
-
-834.2.41
-
-VEVEYSE
-
-Lits longs séjours
-7.1 Maison Saint-Joseph, 1618 Châtel-Saint-Denis
-7.2 Le Châtelet, 1616 Attalens
-
-81
-68
-
-Lits courts séjours
-7.1 Maison Saint-Joseph, 1618 Châtel-Saint-Denis
-7.2 Le Châtelet, 1616 Attalens
-
-3
-1
-
-Places en foyer de jour
-7.1 Maison Saint-Joseph, 1618 Châtel-Saint-Denis
-(Foyer de jour Maison Saint-Joseph,
-1618 Châtel-Saint-Denis)
-
-10
-
-8 AUTRES ÉTABLISSEMENTS
-Lits longs séjours
-8.1 EMS Les Camélias, Réseau fribourgeois
-de soins en santé mentale, 1633 Marsens
-8.2 Institution de santé pour les religieuses
-et religieux, 1700 Fribourg
-
-15
-50
+1.
+Home médicalisé de la Sarine, 1752 Villars-sur-Glâne: 8 places;
+2.
+Home du Gibloux, 1726 Farvagny: 8 places.
 
 Art. 2
-L’arrêté du 4 décembre 2001 fixant la liste des établissements médicosociaux du canton de Fribourg (RSF 834.2.41) est abrogé.
-Art. 3
-1 La présente ordonnance entre en vigueur avec effet rétroactif au 1er juillet
-
-2007.
-Elle peut, dans les trente jours dès sa publication, faire l’objet d’un
-recours au Tribunal administratif fédéral.
+Etablissements du district de la Singine
+1
+La liste des établissements médico-sociaux du district de la Singine est la
+suivante:
+a) Lits EMS long séjour reconnus
+1.
+Pflegeheim Maggenberg, 1712 Tafers: 90 lits;
+2.
+Pflegeheim Aergera, 1735 Giffers: 34 lits;
+3.
+Pflegeheim Bachmatte, 1716 Oberschrot: 45 lits;
+4.
+Alters- und Pflegeheim St. Martin, 1712 Tafers: 46 lits;
+5.
+Stiftung St. Wolfgang, 3186 Düdingen: 160 lits.
+b) Lits EMS long séjour AOS: aucun lit.
+c) Lits EMS court séjour reconnus
+1.
+Pflegeheim Maggenberg, 1712 Tafers: 2 lits;
+2.
+Pflegeheim Aergera, 1735 Giffers: 1 lit;
+3.
+Pflegeheim Bachmatte, 1716 Oberschrot: 2 lits;
+4.
+Alters- und Pflegeheim St. Martin, 1712 Tafers: 3 lits;
+5.
+Stiftung St. Wolfgang, 3186 Düdingen: 6 lits.
 2
 
+834.2.41
+
+Liste des établissements médico-sociaux – O
+
+d)
+
+Places en foyer de jour
+1.
+Stiftung St. Wolfgang, 3186 Düdingen: 15 places.
+
+Art. 3
+Etablissements du district de la Gruyère
+1
+La liste des établissements médico-sociaux du district de la Gruyère est la
+suivante:
+a) Lits EMS long séjour reconnus
+1.
+EMS d'Humilimont, 1633 Marsens: 33 lits;
+2.
+Foyers de la Ville de Bulle, 1630 Bulle: 132 lits;
+3.
+Home Vallée de la Jogne, 1637 Charmey: 48 lits;
+4.
+Foyer La Rose des Vents, 1636 Broc: 44 lits;
+5.
+Foyer Saint-Joseph, 1634 La Roche: 47 lits;
+6.
+Home de la Vallée de l'Intyamon, 1666 Villars- sous-Mont: 44
+lits;
+7.
+Foyer Saint-Vincent, 1628 Vuadens: 40 lits;
+8.
+Foyer Saint-Germain, 1663 Gruyères: 31 lits;
+9.
+Foyer Saint-Joseph, 1625 Sâles: 31 lits;
+10. Foyer Saint-Joseph, 1642 Sorens: 25 lits.
+b) Lits EMS long séjour AOS
+1.
+Foyer Saint-Germain, 1663 Gruyères: 5 lits;
+2.
+Foyer Saint-Joseph, 1642 Sorens: 15 lits;
+3.
+Foyer Saint-Joseph, 1638 Morlon: 26 lits.
+c) Lits EMS court séjour reconnus
+1.
+Home Vallée de la Jogne, 1637 Charmey: 2 lits;
+2.
+Foyer Saint-Joseph, 1625 Sâles: 3 lits.
+d) Places en foyer de jour
+1.
+Home Vallée de la Jogne, 1637 Charmey: 7 places.
+Art. 4
+Etablissements du district du Lac
+1
+La liste des établissements médico-sociaux du district du Lac est la sui vante:
+a) Lits EMS long séjour reconnus
+1.
+Pflegeheim des Seebezirks, 3280 Morat: 65 lits;
+2.
+Pflegeheim Jeuss, 1793 Jeuss: 46 lits;
+3
+
+834.2.41
+
+Liste des établissements médico-sociaux – O
+
+b)
+
+c)
+
+d)
+
+3.
+Home médicalisé Saint-François, 1784 Courtepin: 44 lits;
+4.
+Home du Vully, 1786 Sugiez: 32 lits;
+5.
+Alters- und Pflegeheim Kerzers, 3210 Kerzers: 34 lits;
+6.
+Alters- und Pflegeheim Ulmiz, 3214 Ulmiz: 18 lits;
+7.
+Stiftung Résidence Beaulieu, 3280 Morat: 20 lits.
+Lits EMS long séjour AOS
+1.
+Home du Vully, 1786 Sugiez: 4 lits;
+2.
+Alters- und Pflegeheim Kerzers, 3210 Kerzers: 4 lits;
+3.
+Alters- und Pflegeheim Ulmiz, 3214 Ulmiz: 10 lits.
+Lits EMS court séjour reconnus
+1.
+Pflegeheim des Seebezirks, 3280 Morat: 3 lits;
+2.
+Pflegeheim Jeuss, 1793 Jeuss: 3 lits.
+Places en foyer de jour
+1.
+Pflegeheim Jeuss, 1793 Jeuss: 8 places.
+
+Art. 5
+Etablissements du district de la Glâne
+1
+La liste des établissements médico-sociaux du district de la Glâne est la
+suivante:
+a) Lits EMS long séjour reconnus
+1.
+Réseau Santé Glâne, 1681 Billens: 206 lits.
+b) Lits EMS long séjour AOS: Aucun lit.
+c) Lits EMS court séjour reconnus
+1.
+Réseau Santé Glâne, 1681 Billens: 5 lits.
+d) Places en foyer de jour: Aucune place.
+Art. 6
+Etablissements du district de la Broye
+1
+La liste des établissements médico-sociaux du district de la Broye est la
+suivante:
+a) Lits EMS long séjour reconnus
+1.
+EMS Les Grèves du Lac, 1544 Gletterens: 32 lits;
+2.
+Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 177 lits.
+b) Lits EMS long séjour AOS: Aucun lit.
+c) Lits EMS court séjour reconnus
+1.
+Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 11 lits.
+4
+
+834.2.41
+
+Liste des établissements médico-sociaux – O
+
+d)
+
+Places en foyer de jour
+1.
+Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 5
+places.
+
+Art. 7
+Etablissements du district de la Veveyse
+1
+La liste des établissements médico-sociaux du district de la Veveyse est la
+suivante:
+a) Lits EMS long séjour reconnus
+1.
+Maison Saint-Joseph, 1618 Châtel-Saint-Denis: 81 lits;
+2.
+EMS Le Châtelet, 1616 Attalens: 68 lits.
+b) Lits EMS long séjour AOS: Aucun lit.
+c) Lits EMS court séjour reconnus
+1.
+Maison Saint-Joseph, 1618 Châtel-Saint-Denis: 3 lits;
+2.
+EMS Le Châtelet, 1616 Attalens: 1 lit.
+d) Places en foyer de jour
+1.
+Maison Saint-Joseph, 1618 Châtel-Saint-Denis: 10 places.
+Art. 8
+Etablissements au bénéfice d'un mandat cantonal
+1
+La liste des établissements médico-sociaux au bénéfice d'un mandat cantonal est la suivante:
+a) Lits EMS long séjour reconnus
+1.
+EMS Les Camélias, 1633 Marsens: 15 lits.
+b) Lits EMS long séjour AOS
+1.
+Institution de santé pour religieux de Fribourg, 1700 Fribourg: 70
+lits.
+c) Lits EMS court séjour reconnus
+1.
+La Famille au Jardin, 1717 St. Ursen: 2 lits;
+2.
+EMS La Providence, 1700 Fribourg: 19 lits.
+d) Places en foyer de jour
+1.
+La Famille au Jardin, 1717 St. Ursen: 11 places.
+Art. 9
+Abrogation
+1
+L'ordonnance du 3 juillet 2007 fixant la liste des établissements médicosociaux du canton de Fribourg (RSF 834.2.41) est abrogée.
+
+5
+
+834.2.41
+
+Liste des établissements médico-sociaux – O
+
+Art. 10
+Entrée en vigueur
+1
+La présente ordonnance entre en vigueur avec effet rétroactif au 1 er janvier
+2018.
+2
+Elle peut, dans les trente jours dès sa publication, faire l'objet d'un recours
+au Tribunal administratif fédéral.
+
 6
+
+834.2.41
+
+Liste des établissements médico-sociaux – O
+
+Tableau des modifications – Par date d'adoption
+Adoption
+
+Elément touché
+
+30.01.2018
+
+Acte
+
+Type de
+modification
+acte de base
+
+Entrée en
+vigueur
+01.01.2018
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.01.2018
+
+Source (ROF depuis 2002)
+
+2018_007
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+
+Type de
+modification
+acte de base
+
+Adoption
+30.01.2018
+
+7
+
+2018_007
