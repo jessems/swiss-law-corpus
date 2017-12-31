@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Ordinanza del 7 marzo 2003 sull'organizzazione del Dipartimento federale della difesa, della protezione della popolazione e dello sport (OOrg-DDPS)"
 short: "OOrg-DDPS"
 lang: "it"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20170901-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sull’organizzazione del Dipartimento federale della difesa,
 della protezione della popolazione e dello sport
 (OOrg-DDPS)
-del 7 marzo 2003 (Stato 1° settembre 2017)
+del 7 marzo 2003 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoversi 2 e 3 e 47 capoverso 2 della legge federale del
@@ -105,9 +105,7 @@ Competenze particolari
 1 Il DDPS esercita i diritti spettanti alla Confederazione quale azionista nella società
 
 di partecipazione delle imprese d’armamento della Confederazione.
-2 Il
-
-DDPS emana prescrizioni per la tutela del segreto militare e per garantire
+2 Il DDPS emana prescrizioni per la tutela del segreto militare e per garantire
 l’equipaggiamento dell’esercito.7
 
 Art. 48
@@ -155,7 +153,7 @@ a.
 assiste il capodipartimento nel suo ruolo di membro del Consiglio federale e
 nella direzione del DDPS;
 
-b.9 è incaricata della strategia e della revisione interna;
+b.9 è incaricata della strategia;
 bbis.10 avvia, pianifica, coordina e controlla gli affari del Dipartimento e segue in
 particolare i principali affari sovradipartimentali;
 c.
@@ -166,6 +164,7 @@ degli aggruppamenti e degli uffici del DDPS;
 
 cbis.11 assiste il capodipartimento nell’elaborazione e nella concretizzazione della
 politica di sicurezza e di difesa;
+cter.12 vigila sulla cyberdifesa militare e fa rapporto al Consiglio federale;
 d.
 
 assicura la gestione strategica delle risorse;
@@ -174,14 +173,14 @@ e.
 
 provvede alla raccolta di informazioni e di documentazione, alla pianificazione dell’informazione e alla comunicazione;
 
-f.12 gestisce gli ambiti delle biblioteche, della documentazione e degli archivi nel
+f.13 gestisce gli ambiti delle biblioteche, della documentazione e degli archivi nel
 DDPS e nell’esercito;
 g.
 
 provvede alla legislazione, all’applicazione del diritto e alla consulenza giuridica;
 
-h.13 …
-Art. 5a14
+h.14 …
+Art. 5a15
 
 Gestione delle biblioteche dell’Amministrazione federale
 
@@ -191,18 +190,19 @@ federale.
 2 Provvede alla collaborazione in seno all’Amministrazione federale nel campo della
 
 tutela e della messa a disposizione di informazioni e documentazioni.
-
 9
 10
 11
 12
 13
 14
+15
 
-Nuovo testo giusta il n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5965).
+Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6549).
 Introdotta dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5965).
 Introdotta dal n. I dell’O del 24 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 3131).
+Introdotta dal n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6549).
 Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6405).
 Introdotta dal n. I dell’O del 12 dic. 2008 (RU 2008 6405). Abrogata dal n. I dell’O del
@@ -212,7 +212,7 @@ Introdotto dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2
 3
 
 172.214.1
-Art. 5b15
+Art. 5b16
 
 Consiglio federale e Amministrazione federale
 
@@ -221,12 +221,12 @@ Gestione della sicurezza
 1 La Segreteria generale dirige la gestione della sicurezza del DDPS e dell’esercito
 
 nonché la protezione dalle catastrofi ai sensi dell’articolo 10 della legge del
-7 ottobre 198316 sulla protezione dell’ambiente. Emana istruzioni e direttive per tali
+7 ottobre 198317 sulla protezione dell’ambiente. Emana istruzioni e direttive per tali
 settori.
-2 Assume i compiti che le sono stati assegnati dall’ordinanza del 14 dicembre 199817
-
+2 Assume i compiti che le sono stati assegnati dall’ordinanza del 14 dicembre 199818
 sulla sicurezza militare.
-Art. 618
+
+Art. 619
 
 Organi aggregati amministrativamente
 
@@ -243,21 +243,25 @@ Confederazione;
 c.
 
 il Servizio specializzato per i controlli di sicurezza relativi alle persone in
-seno al DDPS;
+seno al DDPS ;
 
-d.19 l’Autorità di vigilanza indipendente sulle attività informative.
-Art. 6a20
+d.20 l’Autorità di vigilanza indipendente sulle attività informative;
+e.21 la Revisione interna DDPS;
+f.22 il segretariato del delegato per la Rete integrata Svizzera per la sicurezza.
+Art. 6a23
 
 Sezione 2: …
-Art. 721
+Art. 724
 
-15
 16
 17
 18
 19
 20
 21
+22
+23
+24
 
 4
 
@@ -268,6 +272,8 @@ RS 513.61
 Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 1785).
 Introdotta dal n. 3 dell’all. all’O del 16 ago. 2017 concernente la vigilanza sulle attività
 informative, in vigore dal 1° set. 2017 (RU 2017 4231).
+Introdotta dal n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6549).
+Introdotta dal n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6549).
 Introdotto dal n. I dell’O del 12 dic. 2008 (RU 2008 6405). Abrogato dal n. I dell’O del
 3 dic. 2010, con effetto dal 1° gen. 2011 (RU 2010 5965).
 Abrogato dal n. I dell’O del 24 giu. 2009, con effetto dal 1° lug. 2009 (RU 2009 3131).
@@ -276,14 +282,14 @@ Organizzazione del DDPS. O
 
 172.214.1
 
-Sezione 3:22 Servizio informazioni civile
-Art. 823
+Sezione 3:25 Servizio informazioni civile
+Art. 826
 
 Servizio delle attività informative della Confederazione
 
 1 Il Servizio delle attività informative della Confederazione (SIC) adempie i compiti
 
-secondo l’articolo 1 della legge federale del 3 ottobre 200824 sul servizio informazioni civile e secondo l’ordinanza del 4 dicembre 200925 sul Servizio delle attività
+secondo l’articolo 1 della legge federale del 3 ottobre 200827 sul servizio informazioni civile e secondo l’ordinanza del 4 dicembre 200928 sul Servizio delle attività
 informative della Confederazione.
 2 Il SIC assicura il servizio informazioni interno e concernente l’estero conforme-
 
@@ -338,10 +344,10 @@ occasione di eventi intercantonali, nazionali e internazionali, alla rappresenta
 
 5 In quanto ufficio federale, è subordinato al capo del Dipartimento.
 
-22
-23
-24
 25
+26
+27
+28
 
 Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6401).
@@ -358,7 +364,7 @@ del 16 ago. 2017 sulle attività informative (RS 121.1).
 
 Consiglio federale e Amministrazione federale
 
-Art. 8a26
+Art. 8a29
 
 Sezione 4: Ufficio dell’uditore in capo
 Art. 9
@@ -375,8 +381,8 @@ crea le condizioni quadro per una giurisprudenza di alta qualità dei tribunali
 militari.
 
 2 Per perseguire gli obiettivi di cui al capoverso 1, l’Ufficio dell’uditore in capo
-assume le funzioni seguenti:
 
+assume le funzioni seguenti:
 a.
 
 esercita la vigilanza sulla Giustizia militare, salvaguardando l’indipendenza
@@ -417,7 +423,7 @@ assicura l’ulteriore evoluzione dell’esercito in vista delle esigenze future
 
 3 Per perseguire gli obiettivi di cui al capoverso 2, assume le funzioni seguenti:
 
-26
+29
 
 6
 
@@ -434,9 +440,9 @@ della Confederazione, con effetto dal 1° gen. 2010 (RU 2009 6937).
 
 Organizzazione del DDPS. O
 
-172.214.1
-
 c.
+
+172.214.1
 
 pianifica e dirige gli impieghi dell’esercito fino all’elezione del comandante
 in capo dell’esercito (generale);
@@ -453,70 +459,72 @@ f.
 
 assegna mandati all’Aggruppamento armasuisse.
 
-Art. 11
+Art. 1130
 
 Unità amministrative subordinate e loro funzioni
 
 All’Aggruppamento Difesa sono subordinati con le funzioni seguenti:
-a.27 lo Stato maggiore dell’esercito:
+
+30
+
+a.
+
+Stato maggiore dell’esercito:
 1. assiste il capo dell’esercito nella direzione dell’Aggruppamento Difesa,
-2. elabora la pianificazione strategica e militare generale, la dottrina militare e le basi per lo sviluppo dell’Aggruppamento Difesa e dell’esercito,
-3.28 ...;
-b.29 …
+2. gestisce l’attuazione delle direttive del capo del DDPS in seno
+all’Aggruppamento Difesa su mandato del capo dell’esercito,
+3. dirige lo sviluppo delle forze armate e lo sviluppo aziendale, la pianificazione dell’armamento e le risorse dell’Aggruppamento Difesa;
+
+b.
+
+Comando Operazioni:
+1. prepara gli impieghi e le operazioni dell’esercito conformemente alle
+direttive del capo dell’esercito,
+2. assicura la prontezza all’impiego dell’esercito,
+3. è responsabile del Servizio informazioni militare;
+
 c.
 
-lo Stato maggiore di condotta dell’esercito:
-1. è responsabile per la gestione della prontezza e la pianificazione degli
-impieghi dell’esercito,
-2. assiste il capo dell’esercito nella condotta degli impieghi dell’esercito;
+Base logistica dell’esercito:
+1. fornisce prestazioni logistiche e sanitarie per l’istruzione,
+2. appoggia gli impieghi dell’esercito con prestazioni logistiche e sanitarie,
+3. fornisce prestazioni logistiche e sanitarie a favore di terzi;
 
 d.
 
-l’Istruzione superiore dei quadri dell’esercito:
-è responsabile della formazione e del perfezionamento dei militari di professione e degli ufficiali di milizia;
+Base d’aiuto alla condotta:
+1. pianifica e gestisce le tecnologie dell’informazione e della comunicazione a favore dell’esercito nel quadro dell’istruzione, degli esercizi e
+degli impieghi,
+2 pianifica e gestisce le tecnologie dell’informazione e della comunicazione a favore del Governo federale e della gestione nazionale delle crisi,
+3. assicura la prontezza delle infrastrutture e delle truppe per la salvaguardia della capacità di condotta dell’esercito,
+4. fornisce prestazioni a livello di tecnologie dell’informazione e della
+comunicazione per parti dell’Amministrazione federale e per terzi,
+5. fornisce prestazioni a favore dell’infrastruttura di condotta, dei metodi di
+condotta, della sicurezza delle informazioni e della guerra elettronica
+nonché, per quanto concerne gli effetti dell’attività nel cyberspazio, per
+l’insieme dell’aiuto alla condotta dell’esercito e per il supporto tecnico
+della gestione nazionale delle crisi;
 
-e.
-
-le Forze terrestri:
-assicurano la prontezza di base e la prontezza d’impiego delle formazioni
-subordinate;
-
-f.
-
-le Forze aeree:
-assicurano la prontezza di base e la prontezza d’impiego delle formazioni
-subordinate;
-
-g.
-
-la Base logistica dell’esercito:
-adempie compiti trasversali delle Forze terrestri e delle Forze aeree e le
-appoggia nell’istruzione e nell’impiego;
-
-h.30 la Base d’aiuto alla condotta:
-fornisce, per l’insieme dell’aiuto alla condotta dell’esercito e per l’appoggio
-tecnico alla gestione delle crisi a livello nazionale, prestazioni negli ambiti
-delle tecnologie dell’informazione e della comunicazione (TIC), dell’infrastruttura di condotta, dei metodi di condotta, della condotta della guerra elet27
-28
-29
-30
-
-Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° lug. 2009
-(RU 2009 3131).
-Introdotto dal n. I dell’O del 3 dic. 2010 (RU 2010 5965). Abrogato dal n. I dell’O del
-3 giu. 2016, con effetto dal 1° lug. 2016 (RU 2016 1785).
-Abrogata dal n. I dell’O del 24 giu. 2009, con effetto dal 1° lug. 2009 (RU 2009 3131).
-Introdotta dal n. I dell’O del 10 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5257).
+Nuovo giusta il n. II 2 dell’all. 2 all’O del 29 mar. 2017 sulle strutture dell’esercito, in
+vigore dal 1° gen. 2018 (RU 2017 2307).
 
 7
 
 172.214.1
+e.
 
 Consiglio federale e Amministrazione federale
 
-tronica, della crittologia e delle reti radio d’ambasciata; fornisce parimenti
-prestazioni di base nell’ambito delle TIC a favore dell’ amministrazione del
-DDPS.
+Comando Istruzione:
+1. è responsabile dell’istruzione militare di base nelle formazioni d’addestramento e nei centri di competenza a esso subordinati, nonché
+nell’Istruzione superiore dei quadri dell’esercito,
+2. emana direttive in materia di istruzione per l’istruzione militare di base
+nell’esercito,
+3. è responsabile della gestione degli impieghi e delle carriere, nonché
+dell’istruzione degli ufficiali e dei sottufficiali di professione dell’esercito,
+4. emana direttive per le persone soggette all’obbligo di prestare servizio
+militare nell’ambito del Personale dell’esercito.
+
 Art. 11a31
 Art. 11b32
 
@@ -534,9 +542,7 @@ b.
 sull’apprezzamento medico dell’idoneità al servizio di protezione civile.
 
 2 Provvede alla protezione e alla sicurezza dei dati sanitari.
-3 È l’istanza di ricorso per le decisioni mediche prese dall’Istituto di medicina aero-
-
-nautica.
+3 È l’istanza di ricorso per le decisioni mediche prese dall’Istituto di medicina aeronautica.
 4 È competente per l’apprezzamento dell’idoneità medica degli alti ufficiali superiori
 
 nonché di altre persone, nella misura in cui un simile apprezzamento sia prescritto o
@@ -550,19 +556,29 @@ Art. 12
 politiche, un approvvigionamento tempestivo, fondato su principi economici e
 orientato alla sostenibilità con prodotti e prestazioni nei settori dei sistemi d’arma, dei
 sistemi informatici e del materiale.
+
+31
+32
+33
+
+8
+
+Introdotto dal n. I dell’O del 10 dic. 2004 (RU 2004 5257). Abrogato dal n. I dell’O del
+3 giu. 2016, con effetto dal 1° lug. 2016 (RU 2016 1785).
+Introdotto dal n. 1 dell’all. 2 all’O del 14 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6493).
+Nuovo testo giusta il n. I dell’O del 28 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 423).
+
+Organizzazione del DDPS. O
+
+172.214.1
+
 2 Per perseguire gli obiettivi di cui al capoverso 1, armasuisse adempie, in quanto
 
 servizio centrale d’acquisto conformemente all’ordinanza del 24 ottobre 2012 34
 concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale
 (OOAPub), i compiti seguenti:
-
-31
-32
-33
-34
-
-8
-
 a.
 
 appoggia l’esercito e il DDPS nella pianificazione dei sistemi e del materiale;
@@ -572,18 +588,6 @@ b.
 garantisce la valutazione preliminare e la valutazione, i primi acquisti e gli
 acquisti successivi nonché l’introduzione di sistemi tecnicamente complessi
 nel settore della difesa e della sicurezza;
-
-Introdotto dal n. I dell’O del 10 dic. 2004 (RU 2004 5257). Abrogato dal n. I dell’O del
-3 giu. 2016, con effetto dal 1° lug. 2016 (RU 2016 1785).
-Introdotto dal n. 1 dell’all. 2 all’O del 14 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6493).
-Nuovo testo giusta il n. I dell’O del 28 gen. 2015, in vigore dal 1° mar. 2015
-(RU 2015 423).
-RS 172.056.15
-
-Organizzazione del DDPS. O
-
-172.214.1
 
 c.
 
@@ -607,6 +611,7 @@ Unità subordinate e loro compiti
 1 A armasuisse sono subordinate le unità amministrative armasuisse Scienza e tec-
 
 nologia e armasuisse Immobili.
+
 2 Armasuisse Scienza e tecnologia assume i compiti seguenti:
 
 a.
@@ -631,12 +636,24 @@ Art. 13
 1 L’Ufficio federale di topografia (swisstopo) è, conformemente alle opzioni politi-
 
 che, il centro di competenza nazionale della Confederazione Svizzera per la descrizione, la rappresentazione e l’archiviazione di dati georeferenziati (geoinformazione).
-2 Per perseguire gli obiettivi secondo la legge del 5 ottobre 200737 sulla geoinformazione (LGI), swisstopo assume in particolare i compiti seguenti:
-
+34
 35
 36
-37
 
+RS 172.056.15
+RS 172.010.21
+Introdotto dal n. I dal n. I dell’O del 28 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 423).
+
+9
+
+172.214.1
+
+Consiglio federale e Amministrazione federale
+
+2 Per perseguire gli obiettivi secondo la legge del 5 ottobre 200737 sulla geoinfor-
+
+mazione (LGI), swisstopo assume in particolare i compiti seguenti:
 a.
 
 esegue una misurazione nazionale moderna e tridimensionale con il grado di
@@ -647,17 +664,6 @@ b.
 garantisce l’approvvigionamento conforme alle necessità dei clienti civili e
 militari con prodotti e prestazioni di servizi geodetici, topografici, cartografici
 e geologici;
-
-RS 172.010.21
-Introdotto dal n. I dal n. I dell’O del 28 gen. 2015, in vigore dal 1° mar. 2015
-(RU 2015 423).
-RS 510.62
-
-9
-
-172.214.1
-
-Consiglio federale e Amministrazione federale
 
 c.
 
@@ -708,6 +714,8 @@ contribuisce, unitamente ai suoi partner, a far fronte a detti eventi.
 
 della popolazione assume le funzioni seguenti:
 
+37
+
 10
 
 a.
@@ -720,9 +728,16 @@ b.
 
 è responsabile delle misurazioni e dell’allarme in caso di eventi straordinari,
 segnatamente in caso di aumento della radioattività, di incidenti con sostanze
-chimiche o organismi oppure in caso di inondazioni e, unitamente alla Centrale nazionale d’allarme, costituisce il nucleo di un’organizzazione centrale
-d’intervento a livello di Confederazione;
+chimiche o organismi oppure in caso di inondazioni e, unitamente alla Cen-
 
+RS 510.62
+
+Organizzazione del DDPS. O
+
+172.214.1
+
+trale nazionale d’allarme, costituisce il nucleo di un’organizzazione centrale
+d’intervento a livello di Confederazione;
 c.
 
 elabora le basi per l’organizzazione e l’amministrazione della protezione
@@ -733,10 +748,6 @@ d.
 
 sorveglia l’esecuzione da parte dei Cantoni delle prescrizioni federali concernenti la protezione civile e fornisce loro assistenza nell’istruzione e
 nell’impiego delle organizzazioni della protezione della popolazione;
-
-Organizzazione del DDPS. O
-
-172.214.1
 
 e.38 rende possibile la diffusione di informazioni in situazioni straordinarie mettendo a disposizione le infrastrutture tecniche necessarie nel caso di mancato
 funzionamento dei mezzi civili ordinari.
@@ -750,6 +761,7 @@ politiche, uno sviluppo duraturo dello sport e dell’attività fisica come elem
 attitudini fisiche, della salute, dell’istruzione, dell’integrazione e della coesione
 sociali.
 2 Per perseguire tali obiettivi l’Ufficio federale dello sport assume in particolare le
+
 funzioni seguenti:
 
 38
@@ -786,6 +798,17 @@ f.
 sostiene la progettazione e la costruzione di impianti sportivi di importanza
 nazionale;
 
+Nuovo testo giusta il n. I dell’O del 10 dic. 2004, in vigore dal 1° gen. 2005
+(RU 2004 5257).
+Nuovo testo giusta l’art. 82 n. 2 dell’O del 23 mag. 2012 sulla promozione dello sport, in
+vigore dal 1° ott. 2012 (RU 2012 3967).
+
+11
+
+172.214.1
+
+Consiglio federale e Amministrazione federale
+
 g.
 
 gestisce la Scuola universitaria federale dello sport di Macolin che si occupa
@@ -811,16 +834,6 @@ acquista il materiale sportivo per la Confederazione;
 l.
 
 gestisce un centro di documentazione nel campo dello sport;
-Nuovo testo giusta il n. I dell’O del 10 dic. 2004, in vigore dal 1° gen. 2005
-(RU 2004 5257).
-Nuovo testo giusta l’art. 82 n. 2 dell’O del 23 mag. 2012 sulla promozione dello sport, in
-vigore dal 1° ott. 2012 (RU 2012 3967).
-
-11
-
-172.214.1
-
-Consiglio federale e Amministrazione federale
 
 m. fornisce prestazioni commerciali nel suo settore d’attività;
 n.
