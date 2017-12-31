@@ -4,16 +4,16 @@ sr: "412.101.221.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/691"
 title: "Verordnung des SBFI vom 28. September 2009 über die berufliche Grundbildung Zeichnerin/Zeichner mit eidgenössischem Fähigkeitszeugnis (EFZ) im Berufsfeld Raum- und Bauplanung"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/691/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2009-691-20130101-de-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/691/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2009-691-20180101-de-xml-2.xml"
 format: "akn"
 ---
 
 412.101.221.15
 
-Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Zeichnerin/Zeichner <br>mit eidgenössischem Fähigkeitszeugnis (EFZ) <br>im Berufsfeld Raum- und Bauplanung
+Verordnung des SBFI <br>über die berufliche Grundbildung <br>Zeichnerin/Zeichner <br>mit eidgenössischem Fähigkeitszeugnis (EFZ) <br>im Berufsfeld Raum- und Bauplanung
 
-vom 28. September 2009 (Stand am 1. Januar 2013)
+vom 28. September 2009 (Stand am 1. Januar 2018)
 
 |  | Zeichnerin EFZ/Zeichner EFZ Dessinatrice CFC/Dessinateur CFC Disegnatrice AFC/Disegnatore AFC |
 |---|---|
@@ -21,9 +21,9 @@ vom 28. September 2009 (Stand am 1. Januar 2013)
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG) <br>und auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-verordnet:
+verordnet:*[^4]*
 
 # 1. Abschnitt: Gegenstand, Fachrichtungen und Dauer
 
@@ -98,11 +98,17 @@ Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-**Art. 7**
+###### Art. 7[^5]
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
 <sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
+
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
+
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 # 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 
@@ -151,7 +157,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
@@ -223,7 +229,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit im Umfang von 40–120 Stunden als individuelle praktische Arbeit (IPA) oder 12–20 Stunden als vorgegebene praktische Arbeit (VPA). Die zuständige kantonale Behörde entscheidet über die Prüfungsform. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation, die Unterlagen der überbetrieblichen Kurse sowie die zugelassene Fachliteratur dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse im Umfang von 4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^5] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -300,7 +306,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität setzt sich zu
 
 <sup>3</sup> Alle Fachrichtungen müssen vertreten sein.
 
-<sup>4</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^6]. Sie konstituiert sich selbst.
+<sup>4</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^8]. Sie konstituiert sich selbst.
 
 <sup>5</sup>
 
@@ -318,16 +324,16 @@ Die Kommission hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 29. November 1995[^7] über die Ausbildung und die Lehrabschlussprüfung Bauzeichner/Bauzeichnerin;
-- b. der Lehrplan vom 29. November 1995[^8] für den beruflichen Unterricht Bauzeichner/Bauzeichnerin;
-- c. das Reglement vom 12. Juli 1994[^9] über die Ausbildung und die Lehrabschlussprüfung Hochbauzeichner/Hochbauzeichnerin;
-- d. der Lehrplan vom 12. Juli 1994[^10] für den beruflichen Unterricht Hochbauzeichner/Hochbauzeichnerin;
-- e. das Reglement vom 29. Oktober 1998[^11] über die Ausbildung und die Lehrabschlussprüfung Innenausbauzeichner/Innenausbauzeichnerin;
-- f. der Lehrplan vom 29. Oktober 1998[^12] für den beruflichen Unterricht Innenausbauzeichner/Innenausbauzeichnerin;
-- g. das Reglement vom 14. September 2001[^13] über die Ausbildung und die Lehrabschlussprüfung Landschaftsbauzeichner/Landschaftsbauzeichnerin;
-- h. der Lehrplan vom 14. September 2001[^14] für den beruflichen Unterricht Landschaftsbauzeichner/Landschaftsbauzeichnerin;
-- i. das Reglement vom 21. März 2000[^15] über die Ausbildung und die Lehrabschlussprüfung Raumplanungszeichner/Raumplanungszeichnerin;
-- j. der Lehrplan vom 21. März 2000[^16] für den beruflichen Unterricht Raumplanungszeichner/Raumplanungszeichnerin.
+- a. das Reglement vom 29. November 1995[^9] über die Ausbildung und die Lehrabschlussprüfung Bauzeichner/Bauzeichnerin;
+- b. der Lehrplan vom 29. November 1995[^10] für den beruflichen Unterricht Bauzeichner/Bauzeichnerin;
+- c. das Reglement vom 12. Juli 1994[^11] über die Ausbildung und die Lehrabschlussprüfung Hochbauzeichner/Hochbauzeichnerin;
+- d. der Lehrplan vom 12. Juli 1994[^12] für den beruflichen Unterricht Hochbauzeichner/Hochbauzeichnerin;
+- e. das Reglement vom 29. Oktober 1998[^13] über die Ausbildung und die Lehrabschlussprüfung Innenausbauzeichner/Innenausbauzeichnerin;
+- f. der Lehrplan vom 29. Oktober 1998[^14] für den beruflichen Unterricht Innenausbauzeichner/Innenausbauzeichnerin;
+- g. das Reglement vom 14. September 2001[^15] über die Ausbildung und die Lehrabschlussprüfung Landschaftsbauzeichner/Landschaftsbauzeichnerin;
+- h. der Lehrplan vom 14. September 2001[^16] für den beruflichen Unterricht Landschaftsbauzeichner/Landschaftsbauzeichnerin;
+- i. das Reglement vom 21. März 2000[^17] über die Ausbildung und die Lehrabschlussprüfung Raumplanungszeichner/Raumplanungszeichnerin;
+- j. der Lehrplan vom 21. März 2000[^18] für den beruflichen Unterricht Raumplanungszeichner/Raumplanungszeichnerin.
 
 <sup>2</sup>
 
@@ -351,19 +357,21 @@ Es werden widerrufen:
 
 <sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 16–22) treten am 1. Januar 2014 in Kraft.
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: SR 412.101.241
-[^5]: SR 412.101.241
-[^6]: SR 172.31
-[^7]: BBl 1996 I 375
-[^8]: BBl 1996 I 375
-[^9]: BBl 1994 III 1899
-[^10]: BBl 1994 III 1899
-[^11]: BBl 1999 II 1742
-[^12]: BBl 1999 II 1742
-[^13]: BBl 2001 6391
-[^14]: BBl 2001 6391
-[^15]: BBl 2000 3690
-[^16]: BBl 2000 3690
+[^1]: SR 412.10
+[^2]: SR 412.101
+[^3]: SR 822.115
+[^4]: Fassung gemäss Ziff. I 83 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 83 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: SR 412.101.241
+[^7]: SR 412.101.241
+[^8]: [AS 1996 1651, 2000 1157, 2008 5949 Ziff. II. AS 2009 6137 Ziff. II 1]
+[^9]: BBl 1996 I 375
+[^10]: BBl 1996 I 375
+[^11]: BBl 1994 III 1899
+[^12]: BBl 1994 III 1899
+[^13]: BBl 1999 II 1742
+[^14]: BBl 1999 II 1742
+[^15]: BBl 2001 6391
+[^16]: BBl 2001 6391
+[^17]: BBl 2000 3690
+[^18]: BBl 2000 3690
