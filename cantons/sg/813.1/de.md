@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "813.1"
 title: "Finanzausgleichsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/72171/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/72173/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14277"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 813.1
 
 Finanzausgleichsgesetz
-vom 23. September 2007 (Stand 1. Januar 2017)
+vom 23. September 2007 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 24. und 31. Oktober 20061 Kenntnis genommen und
@@ -319,7 +319,7 @@ von:*
 a)* dem Nettoaufwand der jeweiligen Gemeinde und dem Nettoaufwand im
 kantonalen Durchschnitt je Einwohnerin und Einwohner für:
 1.* finanzielle Sozialhilfe;
-2.* Mutterschaftsbeiträge;
+2.* Elternschaftsbeiträge;
 3.* Vorschüsse für Unterhaltsbeiträge;
 4.* arbeitsmarktliche Projekte der Sozialhilfe von gemeinnützigen Trägern
 für die berufliche Wiedereingliederung schwer vermittelbarer Arbeitsloser;
@@ -1205,6 +1205,7 @@ Art. 17e, Abs. 1
 Art. 17e, Abs. 1, a)
 Art. 17e, Abs. 1, a), 1.
 Art. 17e, Abs. 1, a), 2.
+Art. 17e, Abs. 1, a), 2.
 Art. 17e, Abs. 1, a), 3.
 Art. 17e, Abs. 1, a), 4.
 Art. 17e, Abs. 1, b)
@@ -1235,7 +1236,6 @@ Art. 19, Abs. 1, a)
 Art. 19, Abs. 1, b)
 Art. 19, Abs. 1, b)
 Art. 19a
-Art. 19b
 
 18
 
@@ -1250,6 +1250,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -1279,7 +1280,6 @@ eingefügt
 geändert
 eingefügt
 geändert
-eingefügt
 eingefügt
 
 nGS-Fundstelle
@@ -1310,6 +1310,7 @@ Vollzugsbeginn
 2017-020
 2017-020
 2017-020
+2017-064
 2017-020
 2017-020
 2017-020
@@ -1326,6 +1327,7 @@ Vollzugsbeginn
 31.01.2017
 31.01.2017
 31.01.2017
+25.04.2017
 31.01.2017
 31.01.2017
 31.01.2017
@@ -1342,6 +1344,7 @@ Vollzugsbeginn
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
 01.01.2017
 01.01.2017
 01.01.2017
@@ -1373,7 +1376,6 @@ Vollzugsbeginn
 2014-037
 2017-020
 2017-020
-2017-020
 
 31.01.2017
 31.01.2017
@@ -1394,7 +1396,6 @@ Vollzugsbeginn
 28.01.2014
 31.01.2017
 31.01.2017
-31.01.2017
 
 01.01.2017
 01.01.2017
@@ -1413,12 +1414,12 @@ Vollzugsbeginn
 01.01.2014
 01.01.2017
 01.01.2014
-01.01.2017
 01.01.2017
 01.01.2017
 
 813.1
 Bestimmung
+Art. 19b
 Art. 20
 Art. 20
 Art. 20, Abs. 1
@@ -1457,9 +1458,9 @@ Art. 23, Abs. 2
 Art. 24, Abs. 1, b)
 Art. 25, Abs. 1
 Art. 25, Abs. 2
-Art. 25, Abs. 2, a)
 
 Änderungstyp
+eingefügt
 Artikeltitel geändert
 Artikeltitel geändert
 geändert
@@ -1498,12 +1499,14 @@ geändert
 aufgehoben
 geändert
 geändert
-aufgehoben
 
 nGS-Fundstelle
+2017-020
 2014-037
 
 Erlassdatum Vollzugsbeginn
+31.01.2017
+01.01.2017
 28.01.2014
 01.01.2014
 
@@ -1593,7 +1596,6 @@ Erlassdatum Vollzugsbeginn
 2014-037
 2017-020
 2017-020
-2017-020
 
 28.01.2014
 31.01.2017
@@ -1612,7 +1614,6 @@ Erlassdatum Vollzugsbeginn
 28.01.2014
 31.01.2017
 31.01.2017
-31.01.2017
 
 01.01.2014
 01.01.2017
@@ -1629,7 +1630,6 @@ Erlassdatum Vollzugsbeginn
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2017
 01.01.2017
 01.01.2017
 
@@ -1637,6 +1637,7 @@ Erlassdatum Vollzugsbeginn
 
 813.1
 Bestimmung
+Art. 25, Abs. 2, a)
 Art. 25, Abs. 2, b)
 Art. 25, Abs. 3
 Art. 28
@@ -1677,12 +1678,12 @@ Art. 50, Abs. 1
 Art. 50, Abs. 2
 Art. 51
 Art. 51, Abs. 1
-Art. 51, Abs. 2
 
 20
 
 Änderungstyp
 aufgehoben
+aufgehoben
 geändert
 aufgehoben
 aufgehoben
@@ -1721,10 +1722,10 @@ Artikeltitel geändert
 geändert
 aufgehoben
 Artikeltitel geändert
-geändert
 geändert
 
 nGS-Fundstelle
+2017-020
 2017-020
 2017-020
 2014-037
@@ -1765,6 +1766,7 @@ nGS-Fundstelle
 Erlassdatum
 31.01.2017
 31.01.2017
+31.01.2017
 28.01.2014
 28.01.2014
 28.01.2014
@@ -1803,6 +1805,7 @@ Erlassdatum
 Vollzugsbeginn
 01.01.2017
 01.01.2017
+01.01.2017
 01.01.2014
 01.01.2014
 01.01.2014
@@ -1851,16 +1854,14 @@ Vollzugsbeginn
 01.01.2014
 
 2014-037
-2014-037
 
 28.01.2014
-28.01.2014
 
-01.01.2014
 01.01.2014
 
 813.1
 Bestimmung
+Art. 51, Abs. 2
 Art. 51, Abs. 2
 Art. 52
 Art. 52, Abs. 1
@@ -1880,6 +1881,7 @@ Anhang 1 - 5
 Anhang 1 - 5
 
 Änderungstyp
+geändert
 aufgehoben
 Artikeltitel geändert
 geändert
@@ -1899,13 +1901,18 @@ Name und Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
+2014-037
 2017-020
 2014-037
 
-Erlassdatum Vollzugsbeginn
-31.01.2017
-01.01.2017
+Erlassdatum
 28.01.2014
+31.01.2017
+28.01.2014
+
+Vollzugsbeginn
+01.01.2014
+01.01.2017
 01.01.2014
 
 2014-037
@@ -1980,7 +1987,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
 
 nGS-Fundstelle
 43–38
@@ -1994,7 +2000,6 @@ nGS-Fundstelle
 48–75
 48–75
 48–75
-2014-037
 2014-037
 2014-037
 2014-037
@@ -2021,7 +2026,6 @@ Erlassdatum
 28.01.2014
 28.01.2014
 28.01.2014
-28.01.2014
 
 Vollzugsbeginn
 01.01.2008
@@ -2035,7 +2039,6 @@ Vollzugsbeginn
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
@@ -2061,12 +2064,12 @@ Art. 17b
 Art. 17c
 Art. 17d
 Art. 17e
-Art. 17f
 
 21
 
 813.1
 Erlassdatum
+28.01.2014
 28.01.2014
 28.01.2014
 28.01.2014
@@ -2083,8 +2086,10 @@ Vollzugsbeginn
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2014
 
 Bestimmung
+Art. 17f
 Art. 17g
 Art. 17h
 Art. 17i
@@ -2185,9 +2190,7 @@ Art. 52
 28.01.2014
 28.01.2014
 28.01.2014
-28.01.2014
 
-01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
@@ -2199,7 +2202,6 @@ Art. 52, Abs. 2
 Art. 52, Abs. 2, a)
 Art. 52, Abs. 2, b)
 Art. 52, Abs. 2, c)
-Art. 52, Abs. 3
 
 22
 
@@ -2207,31 +2209,32 @@ Art. 52, Abs. 3
 eingefügt
 eingefügt
 eingefügt
-geändert
-eingefügt
-eingefügt
-Artikeltitel geändert
-geändert
-geändert
-geändert
 eingefügt
 geändert
 eingefügt
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
 eingefügt
 Artikeltitel geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
 aufgehoben
 Artikeltitel geändert
 geändert
@@ -2242,9 +2245,9 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-aufgehoben
 
 nGS-Fundstelle
+2014-037
 2014-037
 2014-037
 2014-037
@@ -2283,14 +2286,16 @@ nGS-Fundstelle
 2014-037
 2014-037
 2014-037
-2014-037
 
 813.1
 Erlassdatum Vollzugsbeginn
 28.01.2014
 01.01.2014
+28.01.2014
+01.01.2014
 
 Bestimmung
+Art. 52, Abs. 3
 Art. 53
 
 28.01.2014
@@ -2388,9 +2393,7 @@ Art. 17c
 31.01.2017
 31.01.2017
 31.01.2017
-31.01.2017
 
-01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -2414,9 +2417,9 @@ Art. 17c, Abs. 1, d)
 Art. 17c, Abs. 1bis
 Art. 17c, Abs. 2
 Art. 17d
-Art. 17e
 
 Änderungstyp
+aufgehoben
 Artikeltitel geändert
 geändert
 geändert
@@ -2455,7 +2458,6 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
-Artikeltitel geändert
 
 nGS-Fundstelle
 2014-037
@@ -2464,7 +2466,7 @@ nGS-Fundstelle
 2014-037
 2014-037
 2014-037
-2017-020
+2014-037
 2017-020
 2017-020
 2017-020
@@ -2501,37 +2503,41 @@ nGS-Fundstelle
 23
 
 813.1
-Erlassdatum
+Erlassdatum Vollzugsbeginn
 31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-
-Vollzugsbeginn
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
 01.01.2017
 
 Bestimmung
+Art. 17e
+
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
 Art. 17e, Abs. 1
 Art. 17e, Abs. 1, a)
 Art. 17e, Abs. 1, a), 1.
@@ -2625,20 +2631,15 @@ Art. 20, Abs. 3
 Art. 20a
 
 31.01.2017
-31.01.2017
-31.01.2017
 
-01.01.2017
-01.01.2017
 01.01.2017
 
 Art. 20a, Abs. 1
-Art. 20a, Abs. 1, a)
-Art. 20a, Abs. 1, b)
 
 24
 
 Änderungstyp
+Artikeltitel geändert
 geändert
 geändert
 eingefügt
@@ -2676,12 +2677,9 @@ eingefügt
 eingefügt
 eingefügt
 Artikeltitel geändert
-geändert
-geändert
 geändert
 
 nGS-Fundstelle
-2017-020
 2017-020
 2017-020
 2017-020
@@ -2728,14 +2726,20 @@ Erlassdatum
 31.01.2017
 31.01.2017
 31.01.2017
+31.01.2017
+31.01.2017
 
 Vollzugsbeginn
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2017
+01.01.2017
 
 Bestimmung
+Art. 20a, Abs. 1, a)
+Art. 20a, Abs. 1, b)
 Art. 20a, Abs. 1, c)
 Art. 20a, Abs. 1, d)
 Art. 20a, Abs. 2
@@ -2854,6 +2858,8 @@ Anhang 1 - 5
 
 Änderungstyp
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 Artikeltitel geändert
@@ -2935,8 +2941,26 @@ nGS-Fundstelle
 2017-020
 2017-020
 2017-020
+2017-020
+2017-020
 
 25
+
+813.1
+Erlassdatum Vollzugsbeginn
+25.04.2017
+01.01.2018
+
+26
+
+Bestimmung
+Art. 17e, Abs. 1, a), 2.
+
+Änderungstyp
+geändert
+
+nGS-Fundstelle
+2017-064
 
 813.1
 Anhang 1: Berechnung des Ressourcenausgleichs 1
