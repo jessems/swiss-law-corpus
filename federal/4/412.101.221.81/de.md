@@ -4,680 +4,344 @@ sr: "412.101.221.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/565"
 title: "Verordnung des SBFI vom 11. Juli 2012 über die berufliche Grundbildung Büchsenmacherin/Büchsenmacher mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/565/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-565-20130101-de-pdf-a.pdf"
-format: "pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/565/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2012-565-20180101-de-xml-2.xml"
+format: "akn"
 ---
 
 412.101.221.81
-Verordnung des SBFI1
-über die berufliche Grundbildung
-Büchsenmacherin/Büchsenmacher
-mit eidgenössischem Fähigkeitszeugnis (EFZ)
-vom 11. Juli 2012 (Stand am 1. Januar 2013)
 
-43102
+Verordnung des SBFI<br>über die berufliche Grundbildung <br>Büchsenmacherin/Büchsenmacher <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-Büchsenmacherin EFZ/Büchsenmacher EFZ
-Armurière CFC/Armurier CFC
-Armaiola AFC/Armaiolo AFC
+vom 11. Juli 2012 (Stand am 1. Januar 2018)
 
-43103
-43104
-
-Profil G
-Profil E
+| 43102 | Büchsenmacherin EFZ/Büchsenmacher EFZ Armurière CFC/Armurier CFC Armaiola AFC/Armaiolo AFC |
+|---|---|
+| 43103 43104 | Profil G Profil E |
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
-im Einvernehmen mit dem Staatssekretariat für Wirtschaft,
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20022 (BBG),
-auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20033 (BBV) und
-auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung vom 28. September 20074
-(ArGV 5),
-verordnet:
 
-1. Abschnitt: Gegenstand, Profile und Dauer
-Art. 1
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1],<br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-Berufsbild und schulische Profile
+verordnet:*[^4]*
 
-1 Büchsenmacherinnen und Büchsenmacher auf Stufe EFZ beschäftigen sich mit
+# 1. Abschnitt: Gegenstand, Profile und Dauer
 
-dem Herstellen und Reparieren von Privatwaffen und dem Reparieren von Handund Faustfeuerwaffen schweizerischer Ordonnanz. Sie beherrschen namentlich
-folgende Tätigkeiten und zeichnen sich durch folgende Haltungen aus:
-a.
+###### Art. 1 Berufsbild und schulische Profile
 
-Sie führen Servicearbeiten, Reparaturen und Restaurierungs- und Konservierungsarbeiten an Waffen aus.
+<sup>1</sup>
 
-b.
+Büchsenmacherinnen und Büchsenmacher auf Stufe EFZ beschäftigen sich mit dem Herstellen und Reparieren von Privatwaffen und dem Reparieren von Hand- und Faustfeuerwaffen schweizerischer Ordonnanz. Sie beherrschen namentlich folgende Tätigkeiten und zeichnen sich durch folgende Haltungen aus:
 
-Sie führen Änderungs-, Austausch-, Ergänzungs- und Montagearbeiten an
-Waffen aus.
+- a. Sie führen Servicearbeiten, Reparaturen und Restaurierungs- und Konservierungsarbeiten an Waffen aus.
+- b. Sie führen Änderungs-, Austausch-, Ergänzungs- und Montagearbeiten an Waffen aus.
+- c. Sie stellen Teile für Waffen mit geeigneten Verfahren, Materialien, Werkzeugen und Maschinen her.
+- d. Sie übergeben die Waffen den Kundinnen und Kunden gemäss Sicherheitsvorschriften und instruieren sie gemäss waffengesetzlichen Grundlagen über wichtige Handhabungen und Manipulationen.
+- e. Sie verkaufen Waffen und weitere Artikel und beraten die Kundinnen und Kunden bei Arbeiten an Waffen.
+- f. In all ihren Tätigkeiten arbeiten sie fachgerecht, wirtschaftlich und ökologisch.
+- g. Sie setzen bei ihren Arbeiten die Vorschriften des Umweltschutzes, des Gesundheitsschutzes und der Arbeitssicherheit pflichtbewusst um.
 
-c.
+<sup>2</sup>
 
-Sie stellen Teile für Waffen mit geeigneten Verfahren, Materialien, Werkzeugen und Maschinen her.
+Innerhalb des Berufs der Büchsenmacherin und des Büchsenmachers EFZ gibt es die folgenden schulischen Profile:
 
-AS 2012 4621
-1
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-2
-SR 412.10
-3
-SR 412.101
-4
-SR 822.115
+- a. Basis-Grundbildung (Profil G);
+- b. erweiterte Grundbildung (Profil E).
 
-1
+###### Art. 2 Dauer und Beginn
 
-412.101.221.81
+<sup>1</sup> Die berufliche Grundbildung dauert vier Jahre.
 
-Berufsbildung
+<sup>2</sup> Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der zuständigen Berufsfachschule.
 
-d.
+# 2. Abschnitt: Ziele und Anforderungen
 
-Sie übergeben die Waffen den Kundinnen und Kunden gemäss Sicherheitsvorschriften und instruieren sie gemäss waffengesetzlichen Grundlagen über
-wichtige Handhabungen und Manipulationen.
+###### Art. 3 Bildungsinhalte
 
-e.
+<sup>1</sup> Die Ziele und die Anforderungen der beruflichen Grundbildung werden in Form von Handlungskompetenzen nach Artikel 4 beschrieben.
 
-Sie verkaufen Waffen und weitere Artikel und beraten die Kundinnen und
-Kunden bei Arbeiten an Waffen.
+<sup>2</sup> Die Handlungskompetenzen umfassen Fach-, Methoden-, Sozial- und Selbstkompetenzen.
 
-f.
+<sup>3</sup> Beim Aufbau der Handlungskompetenzen arbeiten alle Lernorte eng zusammen und koordinieren ihre Beiträge.
 
-In all ihren Tätigkeiten arbeiten sie fachgerecht, wirtschaftlich und ökologisch.
-
-g.
-
-Sie setzen bei ihren Arbeiten die Vorschriften des Umweltschutzes, des
-Gesundheitsschutzes und der Arbeitssicherheit pflichtbewusst um.
-
-2 Innerhalb des Berufs der Büchsenmacherin und des Büchsenmachers EFZ gibt es
-
-die folgenden schulischen Profile:
-a.
-
-Basis-Grundbildung (Profil G);
-
-b.
-
-erweiterte Grundbildung (Profil E).
-
-Art. 2
-
-Dauer und Beginn
-
-1 Die berufliche Grundbildung dauert vier Jahre.
-2 Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der
-
-zuständigen Berufsfachschule.
-
-2. Abschnitt: Ziele und Anforderungen
-Art. 3
-
-Bildungsinhalte
-
-1 Die Ziele und die Anforderungen der beruflichen Grundbildung werden in Form
-
-von Handlungskompetenzen nach Artikel 4 beschrieben.
-2 Die Handlungskompetenzen umfassen Fach-, Methoden-, Sozial- und Selbstkom-
-
-petenzen.
-3 Beim Aufbau der Handlungskompetenzen arbeiten alle Lernorte eng zusammen
-
-und koordinieren ihre Beiträge.
-Art. 4
-
-Handlungskompetenzen
+###### Art. 4 Handlungskompetenzen
 
 Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachstehenden Handlungskompetenzen:
-a.
 
-2
+- a.
+  fachgerechter Umgang mit Waffen:
+  - 1. gesetzliche Vorschriften umsetzen,
+  - 2. Montagearbeiten an Waffen vornehmen,
+  - 3. Munition einsetzen,
+  - 4. Grundlagen der Optik umsetzen,
+  - 5. Fachrechnen und Fachzeichnen anwenden;
+- b.
+  fachgerechtes Arbeiten an Waffen:
+  - 1. Kontrollarbeiten an Waffen vornehmen,
+  - 2. Arbeiten planen,
+  - 3. Materialien, Verfahren, Werkzeuge und Maschinen einsetzen,
+  - 4. Waffenteile anfertigen und Restaurierungs- und Konservierungsarbeiten vornehmen;
+- c.
+  Verkauf und Beratung von Kundinnen und Kunden:
+  - 1. Waffen und Zubehörteile verkaufen,
+  - 2. Kundinnen und Kunden beraten;
+- d.
+  Sicherstellung von Arbeitssicherheit, Gesundheits- und Umweltschutz:
+  - 1. Arbeitssicherheit und Gesundheitsschutz sicherstellen,
+  - 2. Umweltschutz sicherstellen.
 
-fachgerechter Umgang mit Waffen:
-1. gesetzliche Vorschriften umsetzen,
-2. Montagearbeiten an Waffen vornehmen,
-3. Munition einsetzen,
-4. Grundlagen der Optik umsetzen,
-5. Fachrechnen und Fachzeichnen anwenden;
+# 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-Berufliche Grundbildung Büchsenmacherin/
-Büchsenmacher mit EFZ. V des SBFI
+###### Art. 5[^5]
 
-412.101.221.81
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
-b.
+<sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-fachgerechtes Arbeiten an Waffen:
-1. Kontrollarbeiten an Waffen vornehmen,
-2. Arbeiten planen,
-3. Materialien, Verfahren, Werkzeuge und Maschinen einsetzen,
-4. Waffenteile anfertigen und Restaurierungs- und Konservierungsarbeiten vornehmen;
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-c.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
-Verkauf und Beratung von Kundinnen und Kunden:
-1. Waffen und Zubehörteile verkaufen,
-2. Kundinnen und Kunden beraten;
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
-d.
+# 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 
-Sicherstellung von Arbeitssicherheit, Gesundheits- und Umweltschutz:
-1. Arbeitssicherheit und Gesundheitsschutz sicherstellen,
-2. Umweltschutz sicherstellen.
+###### Art. 6 Anteile der Lernorte
 
-3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
-Art. 5
-1 Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bil-
+<sup>1</sup>
 
-dung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz
-und zum Umweltschutz ab und erklären sie ihnen.
-2 Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in
+Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen Grundbildung:
 
-den Qualifikationsverfahren berücksichtigt.
-3 In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entspre-
+- a. im Durchschnitt an 3,75 Tagen pro Woche im Profil G;
+- b. im Durchschnitt an 3,5 Tagen pro Woche im Profil E.
 
-chend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden:
-a.
+<sup>2</sup>
 
-Arbeiten, die mit erheblichen Stössen, erheblichem Lärm oder Erschütterungen verbunden sind;
+Die schulische Bildung im obligatorischen Unterricht umfasst:
 
-b.
+- a. 1960 Lektionen im Profil G bei Beschulung mit den Polymechanikerinnen und Polymechanikern EFZ; davon entfallen auf den Sportunterricht 200 Lektionen;
+- b. 2320 Lektionen im Profil E bei Beschulung mit den Polymechanikerinnen und Polymechanikern EFZ; davon entfallen auf den Sportunterricht 240 Lektionen.
 
-Arbeiten mit Waffen, Maschinen, Ausrüstungen oder Werkzeugen, die mit
-Unfallgefahren verbunden sind, von denen anzunehmen ist, dass Jugendliche
-sie wegen mangelnden Sicherheitsbewusstseins oder wegen mangelnder
-Erfahrung oder Ausbildung nicht erkennen oder nicht abwenden können;
+<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt mindestens 32 und höchstens 36 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.
 
-c.
+###### Art. 7 Unterrichtssprache
 
-Arbeiten, bei denen eine erhebliche Brand-, Explosions-, Unfall-, Erkrankungs- oder Vergiftungsgefahr besteht.
+<sup>1</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 
-4 Voraussetzung für einen Einsatz nach Absatz 3 ist, dass die Lernenden entspre-
+<sup>2</sup> Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weiteren Landessprache oder in Englisch ist empfohlen.
 
-chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden;
-diese besonderen Vorkehrungen werden im Bildungsplan in Leistungszielen zu
-Arbeitssicherheit und zum Gesundheitsschutz festgelegt.
+<sup>3</sup> Die Kantone können andere Unterrichtssprachen zulassen.
 
-3
+# 5. Abschnitt: Bildungsplan und Allgemeinbildung
 
-412.101.221.81
+###### Art. 8 Bildungsplan
 
-Berufsbildung
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der verantwortlichen Organisation der Arbeitswelt erarbeitet und vom SBFI genehmigt ist.
 
-4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
-Art. 6
+<sup>2</sup>
 
-Anteile der Lernorte
+Der Bildungsplan führt die Handlungskompetenzen nach Artikel 4 wie folgt näher aus:
 
-1 Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen
+- a. Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
+- b. Er bestimmt, welches Verhalten in bestimmten Handlungssituationen am Arbeitsplatz erwartet wird.
+- c. Er differenziert sie in konkrete Leistungsziele aus.
+- d. Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt deren System.
 
-Grundbildung:
-a.
+<sup>3</sup>
 
-im Durchschnitt an 3,75 Tagen pro Woche im Profil G;
+Der Bildungsplan legt überdies fest:
 
-b.
+- a. die curriculare Gliederung der beruflichen Grundbildung;
+- b. die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung und ihre Organisation;
+- c. die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
 
-im Durchschnitt an 3,5 Tagen pro Woche im Profil E.
+<sup>4</sup> Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruflichen Grundbildung mit Titel, Datum und Bezugsquelle.
 
-2 Die schulische Bildung im obligatorischen Unterricht umfasst:
+###### Art. 9 Allgemeinbildung
 
-a.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
-1960 Lektionen im Profil G bei Beschulung mit den Polymechanikerinnen
-und Polymechanikern EFZ; davon entfallen auf den Sportunterricht
-200 Lektionen;
+# 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
-b.
+###### Art. 10 Fachliche Mindestanforderungen an Berufsbildnerinnen <br>und Berufsbildner
 
-2320 Lektionen im Profil E bei Beschulung mit den Polymechanikerinnen
-und Polymechanikern EFZ; davon entfallen auf den Sportunterricht
-240 Lektionen.
+Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
 
-3 Die
+- a. Büchsenmacherin oder Büchsenmacher EFZ mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
+- b. Gelernte Büchsenmacherin oder gelernter Büchsenmacher mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
+- c. eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Büchsenmacherin und des Büchsenmachers EFZ und mit mindestens vier Jahren beruflicher Praxis im Lehrgebiet.
 
-überbetrieblichen Kurse umfassen insgesamt mindestens 32 und höchstens
-36 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden
-keine überbetrieblichen Kurse mehr statt.
-Art. 7
+###### Art. 11 Höchstzahl der Lernenden
 
-Unterrichtssprache
+<sup>1</sup>
 
-1 Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
-2 Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weite-
+In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
 
-ren Landessprache oder in Englisch ist empfohlen.
-3 Die Kantone können andere Unterrichtssprachen zulassen.
+- a. eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
+- b. zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
 
-5. Abschnitt: Bildungsplan und Allgemeinbildung
-Art. 8
+<sup>2</sup> Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so kann eine weitere lernende Person ihre Bildung beginnen.
 
-Bildungsplan
+<sup>3</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
 
-1 Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der
+<sup>4</sup> Als Fachkraft gilt, wer über ein eidgenössisches Fähigkeitszeugnis im Fachbereich der lernenden Person oder über eine gleichwertige Qualifikation verfügt.
 
-verantwortlichen Organisation der Arbeitswelt erarbeitet und vom SBFI genehmigt
-ist.
-2 Der Bildungsplan führt die Handlungskompetenzen nach Artikel 4 wie folgt näher
+<sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-aus:
+# 7. Abschnitt: Lern- und Leistungsdokumentation
 
-4
+###### Art. 12 Im Betrieb
 
-a.
+<sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
 
-Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
+<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
 
-b.
+<sup>3</sup> Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest.
 
-Er bestimmt, welches Verhalten in bestimmten Handlungssituationen am
-Arbeitsplatz erwartet wird.
+###### Art. 13 In der schulischen Bildung und in der schulisch organisierten Grundbildung
 
-c.
+Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
 
-Er differenziert sie in konkrete Leistungsziele aus.
+# 8. Abschnitt: Qualifikationsverfahren
 
-d.
+###### Art. 14 Zulassung
 
-Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt
-deren System.
+Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung erworben hat:
 
-Berufliche Grundbildung Büchsenmacherin/
-Büchsenmacher mit EFZ. V des SBFI
+- a. nach den Bestimmungen dieser Verordnung;
+- b. in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
+- c.
+  ausserhalb eines geregelten Bildungsganges und:
+  - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
+  - 2. von dieser beruflichen Erfahrung mindestens drei Jahre im Bereich der Büchsenmacherin und des Büchsenmachers EFZ erworben hat,
+  - 3. glaubhaft macht, den Anforderungen der Abschlussprüfung (Art. 16) gewachsen zu sein.
 
-412.101.221.81
+###### Art. 15 Gegenstand der Qualifikationsverfahren
 
-3 Der Bildungsplan legt überdies fest:
+In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen nach Artikel 4 erworben worden sind.
 
-a.
+###### Art. 16 Umfang und Durchführung des Qualifikationsverfahrens <br>mit Abschlussprüfung
 
-die curriculare Gliederung der beruflichen Grundbildung;
+<sup>1</sup>
 
-b.
+Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
 
-die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung
-und ihre Organisation;
+- a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 24 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
+- b. Berufskenntnisse, im Umfang von drei bis vier Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens ¾ Stunden.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
-c.
+<sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
-die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
+###### Art. 17 Bestehen, Notenberechnung, Notengewichtung
 
-4 Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruf-
+<sup>1</sup>
 
-lichen Grundbildung mit Titel, Datum und Bezugsquelle.
-Art. 9
+Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
 
-Allgemeinbildung
+- a. der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher bewertet wird; und
+- b. die Gesamtnote 4 oder höher erreicht wird.
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April
-20065 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen
-Grundbildung.
+<sup>2</sup> Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der gewichteten Erfahrungsnote.
 
-6. Abschnitt:
-Anforderungen an die Anbieter der betrieblich organisierten
-Grundbildung
-Art. 10
+<sup>3</sup> Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
 
-Fachliche Mindestanforderungen an Berufsbildnerinnen
-und Berufsbildner
+<sup>4</sup>
 
-Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über
-eine der folgenden Qualifikationen verfügt:
+Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
 
-5
+- a. praktische Arbeit: 40 %;
+- b. Berufskenntnisse: 30 %;
+- c. Allgemeinbildung: 20 %;
+- d. Erfahrungsnote: 10 %.
 
-a.
+###### Art. 18 Wiederholungen
 
-Büchsenmacherin oder Büchsenmacher EFZ mit mindestens drei Jahren
-beruflicher Praxis im Lehrgebiet;
+<sup>1</sup> Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV. Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu wiederholen.
 
-b.
+<sup>2</sup> Wird die Abschlussprüfung ohne erneuten Besuch der Berufsfachschule wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der berufskundliche Unterricht während mindestens zwei Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
 
-Gelernte Büchsenmacherin oder gelernter Büchsenmacher mit mindestens
-drei Jahren beruflicher Praxis im Lehrgebiet;
+###### Art. 19 Spezialfall
 
-c.
+<sup>1</sup> Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
 
-eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Büchsenmacherin und des
-Büchsenmachers EFZ und mit mindestens vier Jahren beruflicher Praxis im
-Lehrgebiet.
+<sup>2</sup>
 
-SR 412.101.241
+Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
 
-5
+- a. praktische Arbeit: 40 %;
+- b. Berufskenntnisse: 40 %;
+- c. Allgemeinbildung: 20 %.
 
-412.101.221.81
-Art. 11
+# 9. Abschnitt: Ausweise und Titel
 
-Berufsbildung
+###### Art. 20
 
-Höchstzahl der Lernenden
+<sup>1</sup> Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis EFZ.
 
-1 In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
+<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Büchsenmacherin EFZ» oder «Büchsenmacher EFZ» zu führen.
 
-a.
+<sup>3</sup>
 
-eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
+Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung erworben worden, so werden im Notenausweis aufgeführt:
 
-b.
+- a. die Gesamtnote;
+- b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 19 Absatz 1, die Erfahrungsnote;
+- c. das Profil der schulischen Bildung.
 
-zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
+# 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität <br>für Büchsenmacherinnen und Büchsenmacher EFZ
 
-2 Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so
+###### Art. 21
 
-kann eine weitere lernende Person ihre Bildung beginnen.
-3 Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei
+<sup>1</sup>
 
-Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im
-Betrieb ausgebildet werden.
-4 Als Fachkraft gilt, wer über ein eidgenössisches Fähigkeitszeugnis im Fachbereich
+Die Schweizerische Kommission für Berufsentwicklung und Qualität für Büchsenmacherinnen und Büchsenmacher EFZ setzt sich zusammen aus:
 
-der lernenden Person oder über eine gleichwertige Qualifikation verfügt.
-5 In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren
+- a. zwei bis vier Vertreterinnen oder Vertretern des Schweizerischen Büchsenmacher- und Waffenfachhändler Verbands;
+- b. einer oder zwei Vertreterinnen oder Vertretern der Fachlehrerschaft;
+- c. je mindestens einer Vertreterin oder einem Vertreter des Bundes und der Kantone.
 
-Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
+<sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
-7. Abschnitt: Lern- und Leistungsdokumentation
-Art. 12
+<sup>3</sup> Die Kommission konstituiert sich selbst.
 
-Im Betrieb
+<sup>4</sup>
 
-1 Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesent-
+Die Kommission hat folgende Aufgaben:
 
-lichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
-2 Die
+- a. Sie passt den Bildungsplan nach Artikel 8 den wirtschaftlichen, technologischen, ökologischen und didaktischen Entwicklungen laufend, mindestens aber alle fünf Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone sowie der Genehmigung durch das SBFI.
+- b. Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen die Regelungen dieser Verordnung, namentlich die Handlungskompetenzen nach Artikel 4, betreffen.
 
-Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die
-Lerndokumentation einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
+# 11. Abschnitt: Schlussbestimmungen
 
-3 Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person
+###### Art. 22 Aufhebung bisherigen Rechts
 
-in einem Bildungsbericht fest.
-Art. 13
+<sup>1</sup>
 
-In der schulischen Bildung und in der schulisch organisierten
-Grundbildung
+Es werden aufgehoben:
 
-Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter
-Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten
-Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
+- a. das Reglement vom 4. Oktober 1982[^8] über die Ausbildung und die Lehrabschlussprüfung der Büchsenmacherinnen/Büchsenmacher;
+- b. der Lehrplan vom 4. Oktober 1982[^9] für den beruflichen Unterricht der Büchsenmacherinnen/Büchsenmacher.
 
-6
+<sup>2</sup> Die Genehmigung des Reglements vom 10. Juni 1988 über die Einführungskurse für Büchsenmacherinnen/Büchsenmacher wird widerrufen.
 
-Berufliche Grundbildung Büchsenmacherin/
-Büchsenmacher mit EFZ. V des SBFI
+###### Art. 23 Übergangsbestimmungen
 
-412.101.221.81
+<sup>1</sup> Lernende, die ihre Bildung als Büchsenmacherin oder Büchsenmacher vor dem 1. Januar 2013 begonnen haben, schliessen sie nach bisherigem Recht ab.
 
-8. Abschnitt: Qualifikationsverfahren
-Art. 14
+<sup>2</sup> Wer die Lehrabschlussprüfung als Büchsenmacherin oder Büchsenmacher bis zum 31. Dezember 2018 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
 
-Zulassung
+###### Art. 24 Inkrafttreten
 
-Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung
-erworben hat:
-a.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
-nach den Bestimmungen dieser Verordnung;
+<sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 14–20) treten am 1. Januar 2017 in Kraft.
 
-b.
-
-in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
-
-c.
-
-ausserhalb eines geregelten Bildungsganges und:
-1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-2. von dieser beruflichen Erfahrung mindestens drei Jahre im Bereich der
-Büchsenmacherin und des Büchsenmachers EFZ erworben hat,
-3. glaubhaft macht, den Anforderungen der Abschlussprüfung (Art. 16)
-gewachsen zu sein.
-
-Art. 15
-
-Gegenstand der Qualifikationsverfahren
-
-In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
-nach Artikel 4 erworben worden sind.
-Art. 16
-
-Umfang und Durchführung des Qualifikationsverfahrens
-mit Abschlussprüfung
-
-1 Im
-
-Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden
-Qualifikationsbereiche wie folgt geprüft:
-a.
-
-Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von
-24 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen
-Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist,
-die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
-
-b.
-
-Berufskenntnisse, im Umfang von drei bis vier Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die
-lernende Person wird schriftlich oder sowohl schriftlich wie mündlich
-befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens ¾ Stunden.
-
-c.
-
-Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 20066 über die Mindestvorschriften für die
-Allgemeinbildung in der beruflichen Grundbildung.
-
-2 In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen
-
-oder -experten die Leistungen.
-
-6
-
-SR 412.101.241
-
-7
-
-412.101.221.81
-Art. 17
-
-Berufsbildung
-
-Bestehen, Notenberechnung, Notengewichtung
-
-1 Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
-
-a.
-
-der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher
-bewertet wird; und
-
-b.
-
-die Gesamtnote 4 oder höher erreicht wird.
-
-2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten
-
-Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der
-gewichteten Erfahrungsnote.
-3 Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der
-
-Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
-4 Für
-
-die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt
-gewichtet:
-a.
-
-praktische Arbeit: 40 %;
-
-b.
-
-Berufskenntnisse: 30 %;
-
-c.
-
-Allgemeinbildung: 20 %;
-
-d.
-
-Erfahrungsnote: 10 %.
-
-Art. 18
-
-Wiederholungen
-
-1 Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
-
-Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu
-wiederholen.
-2 Wird die Abschlussprüfung ohne erneuten Besuch der Berufsfachschule wieder-
-
-holt, so wird die bisherige Erfahrungsnote beibehalten. Wird der berufskundliche
-Unterricht während mindestens zwei Semestern wiederholt, so zählen für die
-Berechnung der Erfahrungsnote nur die neuen Noten.
-Art. 19
-
-Spezialfall
-
-1 Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen
-
-Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
-2 Für
-
-die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt
-gewichtet:
-
-8
-
-a.
-
-praktische Arbeit: 40 %;
-
-b.
-
-Berufskenntnisse: 40 %;
-
-c.
-
-Allgemeinbildung: 20 %.
-
-Berufliche Grundbildung Büchsenmacherin/
-Büchsenmacher mit EFZ. V des SBFI
-
-412.101.221.81
-
-9. Abschnitt: Ausweise und Titel
-Art. 20
-1 Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenös-
-
-sische Fähigkeitszeugnis EFZ.
-2 Das
-
-Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Büchsenmacherin EFZ» oder «Büchsenmacher EFZ» zu führen.
-
-3 Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
-
-erworben worden, so werden im Notenausweis aufgeführt:
-a.
-
-die Gesamtnote;
-
-b.
-
-die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter
-dem Vorbehalt von Artikel 19 Absatz 1, die Erfahrungsnote;
-
-c.
-
-das Profil der schulischen Bildung.
-
-10. Abschnitt:
-Schweizerische Kommission für Berufsentwicklung und Qualität
-für Büchsenmacherinnen und Büchsenmacher EFZ
-Art. 21
-1 Die Schweizerische Kommission für Berufsentwicklung und Qualität für Büch-
-
-senmacherinnen und Büchsenmacher EFZ setzt sich zusammen aus:
-a.
-
-zwei bis vier Vertreterinnen oder Vertretern des Schweizerischen Büchsenmacher- und Waffenfachhändler Verbands;
-
-b.
-
-einer oder zwei Vertreterinnen oder Vertretern der Fachlehrerschaft;
-
-c.
-
-je mindestens einer Vertreterin oder einem Vertreter des Bundes und der
-Kantone.
-
-2 Die Sprachregionen müssen gebührend vertreten sein.
-3 Die Kommission konstituiert sich selbst.
-4 Die Kommission hat folgende Aufgaben:
-
-a.
-
-Sie passt den Bildungsplan nach Artikel 8 den wirtschaftlichen, technologischen, ökologischen und didaktischen Entwicklungen laufend, mindestens
-aber alle fünf Jahre an. Dabei trägt sie allfälligen neuen organisatorischen
-Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen der Zustimmung der Vertreterinnen und Vertreter des Bundes und der
-Kantone sowie der Genehmigung durch das SBFI.
-
-b.
-
-Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen die Regelungen dieser Verordnung, namentlich die
-Handlungskompetenzen nach Artikel 4, betreffen.
-
-9
-
-412.101.221.81
-
-Berufsbildung
-
-11. Abschnitt: Schlussbestimmungen
-Art. 22
-
-Aufhebung bisherigen Rechts
-
-1 Es werden aufgehoben:
-
-a.
-
-das Reglement vom 4. Oktober 19827 über die Ausbildung und die Lehrabschlussprüfung der Büchsenmacherinnen/Büchsenmacher;
-
-b.
-
-der Lehrplan vom 4. Oktober 19828 für den beruflichen Unterricht der Büchsenmacherinnen/Büchsenmacher.
-
-2 Die Genehmigung des Reglements vom 10. Juni 1988 über die Einführungskurse
-
-für Büchsenmacherinnen/Büchsenmacher wird widerrufen.
-Art. 23
-
-Übergangsbestimmungen
-
-1 Lernende, die ihre Bildung als Büchsenmacherin oder Büchsenmacher vor dem
-
-1. Januar 2013 begonnen haben, schliessen sie nach bisherigem Recht ab.
-2 Wer die Lehrabschlussprüfung als Büchsenmacherin oder Büchsenmacher bis zum
-
-31. Dezember 2018 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu
-werden.
-Art. 24
-
-Inkrafttreten
-
-1 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
-2 Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 14–20)
-
-treten am 1. Januar 2017 in Kraft.
-
-7
-8
-
-10
-
-BBl 1982 III 1014
-BBl 1982 III 1014
+[^1]: SR 412.10
+[^2]: SR 412.101
+[^3]: SR 822.115
+[^4]: Fassung gemäss Ziff. I 131 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 131 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: SR 412.101.241
+[^7]: SR 412.101.241
+[^8]: BBl 1982 III 1014
+[^9]: BBl 1982 III 1014
