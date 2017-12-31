@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "311.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/311.1/versions/1401/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/311.1/versions/2321/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15469"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-vom 28.06.1979 (Stand 01.01.2014)
+vom 28.06.1979 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -317,7 +317,7 @@ als Gesetz:[^4]
 
 ###### Art. 41\* Begriff a) medizinische Berufe
 
-<sup>1</sup> Medizinische Berufe sind die universitären Medizinalberufe nach der Bundesgesetzgebung über die Medizinalberufe.[^17]
+<sup>1</sup> Medizinische Berufe sind die universitären Medizinalberufe nach der Bundesgesetzgebung über die Medizinalberufe.[^17] Wer einen medizinischen Beruf ausübt, ist Medizinalperson.\*
 
 ###### Art. 42\* b) andere Berufe der Gesundheitspflege
 
@@ -365,9 +365,41 @@ als Gesetz:[^4]
 
 ###### Art. 49\* …
 
-###### Art. 50\* Beistandspflicht und Notfalldienst
+###### Art. 50\* Beistandspflicht\*
 
-<sup>1</sup> Personen, die einen medizinischen Beruf ausüben, haben in dringenden Fällen Beistand zu leisten und für eine zweckmässige Organisation des Notfalldienstes zu sorgen.
+<sup>1</sup> Medizinalpersonen leisten in dringenden Fällen Beistand.\*
+
+###### Art. 50<sup>bis</sup>\* Notfalldienst a) Grundsatz
+
+<sup>1</sup> Die kantonalen Standesorganisationen der Medizinalberufe nach Art. 41 dieses Erlasses[^20] sorgen soweit nötig für eine zweckmässige Organisation des Notfalldienstes.
+
+<sup>2</sup> Medizinalpersonen mit einer Berufsausübungsbewilligung nach Art. 44 dieses Erlasses sind unabhängig von einer persönlichen Mitgliedschaft in ihrer Standesorganisation zur Beteiligung an deren Notfalldienst verpflichtet. Davon ausgenommen sind Amtsärzte, die amtsärztlichen Notfalldienst leisten.
+
+<sup>3</sup> Wer Notfalldienst leistet, wählt seinen Aufenthaltsort während dieser Zeit so, dass der Notfalldienst gewährleistet ist.
+
+###### Art. 50<sup>ter</sup>\* b) Dispensation und Ersatzabgabe
+
+<sup>1</sup> Die Standesorganisation kann eine zum Notfalldienst verpflichtete Medizinalperson auf Gesuch hin oder von sich aus von dieser Pflicht befreien. Sie kann die von der Dienstpflicht befreite Medizinalperson zur Leistung einer Ersatzabgabe verpflichten und dazu Ausnahmeregelungen vorsehen.
+
+<sup>2</sup> Die Ersatzabgabe beträgt höchstens 2,5 Prozent des AHV-pflichtigen Jahreseinkommens aus medizinischer Tätigkeit der betroffenen Medizinalperson, höchstens jedoch Fr. 5'000.– je Jahr.
+
+<sup>3</sup> Die Ersatzabgaben werden zur Organisation und Sicherstellung des Notfalldienstes verwendet und fliessen zu diesem Zweck an den Notfalldienstfonds der Standesorganisation.
+
+###### Art. 50<sup>quater</sup>\* c) Reglement der Standesorganisation und Delegation an die regionalen Organisationen
+
+<sup>1</sup> Die Standesorganisation regelt die sich aus dem Notfalldienst ergebenden Rechte und Pflichten, insbesondere Dispensation und Ersatzabgabe, durch Reglement und bringt dieses dem zuständigen Departement zur Kenntnis.
+
+<sup>2</sup> Die kantonale Standesorganisation kann die Regelung und den Vollzug des Notfalldienstes an ihre regionalen Organisationen delegieren. Die Entscheide der regionalen Standesorganisationen betreffend die Notfalldienstpflicht und die Leistung von Ersatzabgaben können im Streitfall der kantonalen Standesorganisation unterbreitet werden. Kommt keine Einigung zustande, erlässt die kantonale Standesorganisation eine Verfügung.
+
+###### Art. 50<sup>quinquies</sup>\* d) Rechtsmittel
+
+<sup>1</sup> Verfügungen der kantonalen Standesorganisation betreffend die Notfalldienstpflicht und die Leistung von Ersatzabgaben können beim zuständigen Departement mit Rekurs angefochten werden.
+
+<sup>2</sup> Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^21].
+
+###### Art. 50<sup>sexies</sup>\* e) Leistungsvereinbarung
+
+<sup>1</sup> Das zuständige Departement kann mit der Standesorganisation eine Leistungsvereinbarung über den Notfalldienst abschliessen.
 
 ## (3.2.) 2. Private Einrichtungen
 
@@ -429,7 +461,7 @@ als Gesetz:[^4]
 
 ###### Art. 52<sup>quinquies</sup>\* …
 
-###### Art. 52<sup>sexies</sup>\* b) Rauchzimmer[^20]
+###### Art. 52<sup>sexies</sup>\* b) Rauchzimmer[^22]
 
 <sup>1</sup> Rauchzimmer sind abgeschlossene Nebenräume des Betriebs ohne eigene Ausschankeinrichtung wie Buffet oder Bar.
 
@@ -444,7 +476,7 @@ als Gesetz:[^4]
 
 ###### Art. 53<sup>bis</sup>\* Schutz vor Schall und Laser
 
-<sup>1</sup> Die politische Gemeinde vollzieht die Bundesgesetzgebung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen.[^21]
+<sup>1</sup> Die politische Gemeinde vollzieht die Bundesgesetzgebung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen.[^23]
 
 ###### Art. 54 Örtliche Vorkehren
 
@@ -454,23 +486,23 @@ als Gesetz:[^4]
 
 ###### Art. 54<sup>bis</sup>\* Vollzug
 
-<sup>1</sup> Die eidgenössische Heilmittelgesetzgebung[^22] wird vollzogen durch:
+<sup>1</sup> Die eidgenössische Heilmittelgesetzgebung[^24] wird vollzogen durch:
 
 - a) die Kantonsapotheke;
-- b) das Amt für Gesundheits- und Verbraucherschutz, soweit dies die eidgenössische Heilmittelgesetzgebung vorsieht.[^23]
+- b) das Amt für Gesundheits- und Verbraucherschutz, soweit dies die eidgenössische Heilmittelgesetzgebung vorsieht.[^25]
 
 <sup>2</sup> Das zuständige Departement kann Vollzugsaufgaben regionalen oder anderen kantonalen Inspektoraten übertragen.
 
 ###### Art. 54<sup>ter</sup>\* Verordnungsrecht
 
-<sup>1</sup> Die Regierung regelt durch Verordnung den Vollzug der eidgenössischen Heilmittelgesetzgebung[^24], namentlich:
+<sup>1</sup> Die Regierung regelt durch Verordnung den Vollzug der eidgenössischen Heilmittelgesetzgebung[^26], namentlich:
 
-- a) Abgabe von Arzneimitteln im Detailhandel;[^25]
-- b) Abgabe und Anwendung bei der Berufsausübung;[^26]
-- c) Abgabe von Tierarzneimitteln;[^27]
-- d) Herstellung von Arzneimitteln in kleinen Mengen;[^28]
-- e) Lagerung von Blut und Blutprodukten;[^29]
-- f) klinische Versuche mit Heilmitteln.[^30]
+- a) Abgabe von Arzneimitteln im Detailhandel;[^27]
+- b) Abgabe und Anwendung bei der Berufsausübung;[^28]
+- c) Abgabe von Tierarzneimitteln;[^29]
+- d) Herstellung von Arzneimitteln in kleinen Mengen;[^30]
+- e) Lagerung von Blut und Blutprodukten;[^31]
+- f) klinische Versuche mit Heilmitteln.[^32]
 
 <sup>2</sup> Zum Detailhandel gehören:
 
@@ -494,7 +526,7 @@ als Gesetz:[^4]
 
 <sup>1</sup> Die Kontrollorgane können jederzeit und ohne Voranmeldung Proben erheben sowie in Bestell- und Lieferscheine, Buchhaltungen, Anbau- und Abnahmeverträge und weitere Unterlagen, die im Zusammenhang mit dem Hanfanbau stehen, Einsicht nehmen.
 
-<sup>2</sup> Unabhängig von einem Strafverfahren nach Art. 55 Bst. d dieses Erlasses oder wegen Verstössen gegen das eidgenössische Betäubungsmittelgesetz vom 3. Oktober 1951[^31] kann die zuständige Behörde den angepflanzten Hanf bei einer Verletzung der Meldepflicht:
+<sup>2</sup> Unabhängig von einem Strafverfahren nach Art. 55 Bst. d dieses Erlasses oder wegen Verstössen gegen das eidgenössische Betäubungsmittelgesetz vom 3. Oktober 1951[^33] kann die zuständige Behörde den angepflanzten Hanf bei einer Verletzung der Meldepflicht:
 
 - a) beschlagnahmen;
 - b) vernichten, wenn keine oder keine sofortige gesetzeskonforme Verwertung möglich ist.
@@ -520,29 +552,29 @@ als Gesetz:[^4]
 
 ###### Art. 56 Beschlagnahme
 
-<sup>1</sup> Das zuständige Departement[^32] kann bei Gefahr für die öffentliche Gesundheit beschlagnahmen:
+<sup>1</sup> Das zuständige Departement[^34] kann bei Gefahr für die öffentliche Gesundheit beschlagnahmen:
 
 - a) Einrichtungen oder Geräte, die einer verbotenen Tätigkeit dienen oder gedient haben;
 - b) Stoffe, die unrechtmässig abgegeben worden oder zur unrechtmässigen Abgabe bestimmt sind.
 
 <sup>2</sup> Es verfügt die Rückgabe, sobald keine Gefahr mehr besteht. Ist mit einer dauernden Gefahr zu rechnen, so verfügt es die Verwertung oder die Vernichtung. Der Eigentümer erhält den Verwertungserlös nach Abzug der Kosten.
 
-<sup>3</sup> Die Gesetzgebung über die Strafrechtspflege[^33] bleibt vorbehalten.
+<sup>3</sup> Die Gesetzgebung über die Strafrechtspflege[^35] bleibt vorbehalten.
 
 ###### Art. 57 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a) das Gesetz über das Sanitätswesen vom 1. Januar 1894;[^34]
-- b) das Nachtragsgesetz zum Gesetz über das Sanitätswesen vom 27. Dezember 1926;[^35]
-- c) das Gesetz betreffend Schutzpockenimpfung vom 4. Januar 1886;[^36]
-- d) der Grossratsbeschluss betreffend Einteilung der Physikatsbezirke vom 14. Mai 1945.[^37]
+- a) das Gesetz über das Sanitätswesen vom 1. Januar 1894;[^36]
+- b) das Nachtragsgesetz zum Gesetz über das Sanitätswesen vom 27. Dezember 1926;[^37]
+- c) das Gesetz betreffend Schutzpockenimpfung vom 4. Januar 1886;[^38]
+- d) der Grossratsbeschluss betreffend Einteilung der Physikatsbezirke vom 14. Mai 1945.[^39]
 
-###### Art. 58 [^38]
+###### Art. 58 [^40]
 
-###### Art. 59 [^39]
+###### Art. 59 [^41]
 
-###### Art. 60 [^40]
+###### Art. 60 [^42]
 
 ###### Art. 61 Übergangsbestimmungen a) Privatapotheken
 
@@ -606,6 +638,7 @@ nGS 15–33
 | Art. 36<sup>ter</sup> | geändert | 46–7 | 14.12.2010 | *keine Angabe* |
 | Art. 36<sup>quater</sup> | aufgehoben | 46–71 | 13.02.2011 | *keine Angabe* |
 | Art. 41 | geändert | 44–81 | 28.07.2009 | *keine Angabe* |
+| Art. 41, Abs. 1 | geändert | 2017-060 | 27.06.2017 | 01.01.2018 |
 | Art. 42 | geändert | 44–81 | 28.07.2009 | *keine Angabe* |
 | Art. 43 | geändert | 44–81 | 28.07.2009 | *keine Angabe* |
 | Art. 44 | geändert | 44–81 | 28.07.2009 | *keine Angabe* |
@@ -615,6 +648,13 @@ nGS 15–33
 | Art. 48 | aufgehoben | 44–81 | 28.07.2009 | *keine Angabe* |
 | Art. 49 | aufgehoben | 44–81 | 28.07.2009 | *keine Angabe* |
 | Art. 50 | geändert | 44–81 | 28.07.2009 | *keine Angabe* |
+| Art. 50 | Artikeltitel geändert | 2017-060 | 27.06.2017 | 01.01.2018 |
+| Art. 50, Abs. 1 | geändert | 2017-060 | 27.06.2017 | 01.01.2018 |
+| Art. 50<sup>bis</sup> | eingefügt | 2017-060 | 27.06.2017 | 01.01.2018 |
+| Art. 50<sup>ter</sup> | eingefügt | 2017-060 | 27.06.2017 | 01.01.2018 |
+| Art. 50<sup>quater</sup> | eingefügt | 2017-060 | 27.06.2017 | 01.01.2018 |
+| Art. 50<sup>quinquies</sup> | eingefügt | 2017-060 | 27.06.2017 | 01.01.2018 |
+| Art. 50<sup>sexies</sup> | eingefügt | 2017-060 | 27.06.2017 | 01.01.2018 |
 | Art. 51 | geändert | 44–81 | 28.07.2009 | *keine Angabe* |
 | Art. 52<sup>bis</sup> | geändert | 43–56 | 22.01.2008 | *keine Angabe* |
 | Art. 52<sup>ter</sup> | eingefügt | 41–51 | 01.08.2006 | *keine Angabe* |
@@ -704,6 +744,14 @@ nGS 15–33
 | 19.11.2013 | 01.01.2014 | Art. 3, Abs. 2 | geändert | 2014-011 |
 | 19.11.2013 | 01.01.2014 | Art. 52<sup>quater</sup>, Abs. 3 | aufgehoben | 2014-011 |
 | 19.11.2013 | 01.01.2014 | Art. 52<sup>sexies</sup> | eingefügt | 2014-011 |
+| 27.06.2017 | 01.01.2018 | Art. 41, Abs. 1 | geändert | 2017-060 |
+| 27.06.2017 | 01.01.2018 | Art. 50 | Artikeltitel geändert | 2017-060 |
+| 27.06.2017 | 01.01.2018 | Art. 50, Abs. 1 | geändert | 2017-060 |
+| 27.06.2017 | 01.01.2018 | Art. 50<sup>bis</sup> | eingefügt | 2017-060 |
+| 27.06.2017 | 01.01.2018 | Art. 50<sup>ter</sup> | eingefügt | 2017-060 |
+| 27.06.2017 | 01.01.2018 | Art. 50<sup>quater</sup> | eingefügt | 2017-060 |
+| 27.06.2017 | 01.01.2018 | Art. 50<sup>quinquies</sup> | eingefügt | 2017-060 |
+| 27.06.2017 | 01.01.2018 | Art. 50<sup>sexies</sup> | eingefügt | 2017-060 |
 
 [^1]: ABl 1978, 747.
 [^2]: Aufgehoben, nGS 25–61 (sGS 111.1).
@@ -724,24 +772,26 @@ nGS 15–33
 [^17]: BG über die universitären Medizinalberufe vom 23. Juni 2006, SR 811.11.
 [^18]: Art. 30 Abs. 2 des BG über Arzneimittel und Medizinprodukte vom 1. Dezember 2000, SR 812.21.
 [^19]: BG über die universitären Medizinalberufe vom 23. Juni 2006, SR 811.11.
-[^20]: Im ursprünglichen Erlasstext des XII. Nachtrags zum Gesundheitsgesetz (nGS 214-011) war diese Bestimmung mit Art. 52quinquies bezeichnet. Da die erneute Verwendung einer aufgehobenen Bestimmung aus technischen Gründen seit Oktober 2013 nicht mehr möglich ist, wird sie hier als Art. 52sexies bezeichnet und mit einem nächsten Nachtrag formell umbenannt.
-[^21]: EidgV über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen vom 28. Februar 2007, SR 814.49.
-[^22]: SR 812.2.
-[^23]: Art. 30 und 37 der eidg Tierarzneimittelverordnung vom 18. August 2004, SR 812.212.27.
+[^20]: Siehe auch Art. 2 des BG über die universitären Medizinalberufe vom 23. Juni 2006, SR 811.11.
+[^21]: sGS 951.1.
+[^22]: Im ursprünglichen Erlasstext des XII. Nachtrags zum Gesundheitsgesetz (nGS 214-011) war diese Bestimmung mit Art. 52quinquies bezeichnet. Da die erneute Verwendung einer aufgehobenen Bestimmung aus technischen Gründen seit Oktober 2013 nicht mehr möglich ist, wird sie hier als Art. 52sexies bezeichnet und mit einem nächsten Nachtrag formell umbenannt.
+[^23]: EidgV über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen vom 28. Februar 2007, SR 814.49.
 [^24]: SR 812.2.
-[^25]: Art. 30 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21; Art. 6 der eidg Arzneimittelbewilligungsverordnung vom 17. Oktober 2001, SR 812.212.1.
-[^26]: Art. 27a der eidg Arzneimittelverordnung vom 17. Oktober 2001, SR 812.212.21.
-[^27]: SR 812.212.27.
-[^28]: Art. 9 Abs. 2 Bst. a, b und c des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21.
-[^29]: Art. 34 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21.
-[^30]: Art. 57 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21.
-[^31]: SR 812.121.
-[^32]: Gesundheitsdepartement; Art. 26<sup>bis</sup> GeschR, sGS 141.3.
-[^33]: sGS 962.
-[^34]: bGS 2, 3 (sGS 311.1).
-[^35]: bGS 2, 14 (sGS 311.11).
-[^36]: bGS 2, 55 (sGS 313.3).
-[^37]: bGS 2, 15 (sGS 311.15).
-[^38]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^39]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^25]: Art. 30 und 37 der eidg Tierarzneimittelverordnung vom 18. August 2004, SR 812.212.27.
+[^26]: SR 812.2.
+[^27]: Art. 30 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21; Art. 6 der eidg Arzneimittelbewilligungsverordnung vom 17. Oktober 2001, SR 812.212.1.
+[^28]: Art. 27a der eidg Arzneimittelverordnung vom 17. Oktober 2001, SR 812.212.21.
+[^29]: SR 812.212.27.
+[^30]: Art. 9 Abs. 2 Bst. a, b und c des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21.
+[^31]: Art. 34 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21.
+[^32]: Art. 57 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21.
+[^33]: SR 812.121.
+[^34]: Gesundheitsdepartement; Art. 26<sup>bis</sup> GeschR, sGS 141.3.
+[^35]: sGS 962.
+[^36]: bGS 2, 3 (sGS 311.1).
+[^37]: bGS 2, 14 (sGS 311.11).
+[^38]: bGS 2, 55 (sGS 313.3).
+[^39]: bGS 2, 15 (sGS 311.15).
 [^40]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^41]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^42]: Änderungen bisherigen Rechts werden nicht aufgeführt.
