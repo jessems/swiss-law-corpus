@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "fr"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/127572/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/127575/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction de la santé publique et de
 la prévoyance sociale (Ordonnance d'organisation SAP, OO SAP)
-du 29.11.2000 (état au 01.05.2017)
+du 29.11.2000 (état au 01.01.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, 25, 28 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) 1),
@@ -105,14 +105,14 @@ Commissions
 Les commissions permanentes suivantes instituées par la législation spéciale
 sont rattachées à la Direction de la santé publique et de la prévoyance sociale: *
 a*
-b
-c
+b*
+c*
 d
 1)
 
 …
-Commission spécialisée pour l'optique,
-Commission spécialisée pour la psychothérapie,
+…
+…
 Commission spécialisée pour les médecines douces,
 
 RSB 811.05
@@ -1261,6 +1261,8 @@ Décision
 26.04.2017
 26.04.2017
 26.04.2017
+15.11.2017
+15.11.2017
 
 152.221.121
 Entrée en vigueur
@@ -1280,6 +1282,8 @@ Entrée en vigueur
 01.05.2017
 01.05.2017
 01.05.2017
+01.01.2018
+01.01.2018
 
 Elément
 
@@ -1303,6 +1307,8 @@ Art. 16 al. 3, f
 Art. 16 al. 3, g
 Art. 16 al. 3, h
 Art. 16 al. 5
+Art. 4 al. 1, b
+Art. 4 al. 1, c
 
 modifié
 introduit
@@ -1320,6 +1326,8 @@ modifié
 modifié
 modifié
 introduit
+abrogé
+abrogé
 
 15-69
 15-69
@@ -1337,6 +1345,8 @@ introduit
 17-019
 17-019
 17-019
+18-009
+18-009
 
 152.221.121
 
@@ -1355,6 +1365,8 @@ Art. 3 al. 2
 Art. 3 al. 3
 Art. 4 al. 1
 Art. 4 al. 1, a
+Art. 4 al. 1, b
+Art. 4 al. 1, c
 Art. 4 al. 1, e
 Art. 4 al. 1, f
 Art. 4 al. 1, h
@@ -1386,8 +1398,6 @@ Art. 11 al. 3
 Art. 12 al. 2
 Art. 12 al. 2, a
 Art. 12 al. 2, b
-Art. 12 al. 2, d
-Art. 12 al. 2, e
 
 29.11.2000
 26.10.2005
@@ -1397,6 +1407,8 @@ Art. 12 al. 2, e
 20.08.2014
 20.08.2014
 19.12.2007
+15.11.2017
+15.11.2017
 01.06.2011
 20.08.2014
 19.12.2007
@@ -1428,8 +1440,6 @@ Art. 12 al. 2, e
 01.06.2011
 01.06.2011
 01.06.2011
-01.06.2011
-01.06.2011
 
 Entrée en vigueur
 01.02.2001
@@ -1440,6 +1450,8 @@ Entrée en vigueur
 01.09.2014
 01.09.2014
 01.01.2008
+01.01.2018
+01.01.2018
 01.07.2011
 01.09.2014
 01.01.2008
@@ -1471,8 +1483,6 @@ Entrée en vigueur
 01.07.2011
 01.07.2011
 01.07.2011
-01.07.2011
-01.07.2011
 
 Modification
 
@@ -1486,6 +1496,8 @@ modifié
 introduit
 modifié
 abrogé
+abrogé
+abrogé
 modifié
 abrogé
 modifié
@@ -1513,8 +1525,6 @@ modifié
 modifié
 abrogé
 introduit
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -1528,6 +1538,8 @@ modifié
 14-75
 14-75
 08-6
+18-009
+18-009
 11-56
 14-75
 08-6
@@ -1559,8 +1571,6 @@ modifié
 11-56
 11-56
 11-56
-11-56
-11-56
 
 19
 
@@ -1570,6 +1580,8 @@ Elément
 
 Décision
 
+Art. 12 al. 2, d
+Art. 12 al. 2, e
 Art. 12 al. 2, h
 Art. 12 al. 2, l
 Art. 12 al. 2, m
@@ -1612,9 +1624,9 @@ Art. 16 al. 3, g
 Art. 16 al. 3, g
 Art. 16 al. 3, h
 Art. 16 al. 3, h
-Art. 16 al. 3, i
-Art. 16 al. 5
 
+01.06.2011
+01.06.2011
 22.10.2014
 24.10.2012
 01.06.2011
@@ -1657,10 +1669,10 @@ Art. 16 al. 5
 26.04.2017
 23.10.2002
 26.04.2017
-22.11.2006
-26.04.2017
 
 Entrée en vigueur
+01.07.2011
+01.07.2011
 01.01.2015
 01.01.2013
 01.07.2011
@@ -1703,8 +1715,6 @@ Entrée en vigueur
 01.05.2017
 01.01.2003
 01.05.2017
-01.02.2007
-01.05.2017
 
 Modification
 
@@ -1715,6 +1725,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -1752,9 +1764,9 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-introduit
 
+11-56
+11-56
 14-95
 12-97
 11-56
@@ -1797,8 +1809,6 @@ introduit
 17-019
 02-75
 17-019
-07-11
-17-019
 
 152.221.121
 
@@ -1808,6 +1818,8 @@ Elément
 
 Décision
 
+Art. 16 al. 3, i
+Art. 16 al. 5
 Art. 17
 Art. 17
 Art. 17
@@ -1825,6 +1837,8 @@ Art. 20 al. 1, d
 Art. 20 al. 1, e
 Annexe 1
 
+22.11.2006
+26.04.2017
 03.07.2002
 19.12.2007
 26.10.2016
@@ -1843,6 +1857,8 @@ Annexe 1
 01.06.2011
 
 Entrée en vigueur
+01.02.2007
+01.05.2017
 01.08.2002
 01.01.2008
 01.01.2017
@@ -1864,6 +1880,8 @@ Modification
 
 Référence ROB
 
+abrogé
+introduit
 modifié
 titre modifié
 abrogé
@@ -1881,6 +1899,8 @@ abrogé
 modifié
 Contenu modifié
 
+07-11
+17-019
 02-49
 08-6
 16-070

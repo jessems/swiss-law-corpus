@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/127572/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/127575/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Gesundheits- und
 Fürsorgedirektion (Organisationsverordnung GEF, OrV GEF)
-vom 29.11.2000 (Stand 01.05.2017)
+vom 29.11.2000 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, 25, 28 und 50 Buchstabe b des Gesetzes vom 20. Juni
@@ -101,8 +101,8 @@ Kommissionen
 1
 Der Gesundheits- und Fürsorgedirektion sind folgende, durch besondere Gesetzgebung eingesetzte ständige Kommissionen zugeordnet: *
 a*
-b
-c
+b*
+c*
 d
 e*
 f*
@@ -115,8 +115,8 @@ m
 1)
 
 …
-Fachkommission Augenoptik,
-Fachkommission Psychotherapie,
+…
+…
 Fachkommission natürliche Heilmethoden,
 Heimkommissionen der kantonalen pädagogischen und sozialpädagogischen Institutionen der Gesundheits- und Fürsorgedirektion,
 …
@@ -1234,6 +1234,8 @@ Beschluss
 26.04.2017
 26.04.2017
 26.04.2017
+15.11.2017
+15.11.2017
 
 152.221.121
 Inkrafttreten
@@ -1251,6 +1253,8 @@ Inkrafttreten
 01.05.2017
 01.05.2017
 01.05.2017
+01.01.2018
+01.01.2018
 
 Element
 Art. 16 Abs. 3, a
@@ -1267,6 +1271,8 @@ Art. 16 Abs. 3, f
 Art. 16 Abs. 3, g
 Art. 16 Abs. 3, h
 Art. 16 Abs. 5
+Art. 4 Abs. 1, b
+Art. 4 Abs. 1, c
 
 Änderung
 geändert
@@ -1283,6 +1289,8 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
+aufgehoben
 
 BAG-Fundstelle
 15-91
@@ -1299,6 +1307,8 @@ BAG-Fundstelle
 17-019
 17-019
 17-019
+18-009
+18-009
 
 152.221.121
 
@@ -1314,6 +1324,8 @@ Art. 3 Abs. 2
 Art. 3 Abs. 3
 Art. 4 Abs. 1
 Art. 4 Abs. 1, a
+Art. 4 Abs. 1, b
+Art. 4 Abs. 1, c
 Art. 4 Abs. 1, e
 Art. 4 Abs. 1, f
 Art. 4 Abs. 1, h
@@ -1346,8 +1358,6 @@ Art. 12 Abs. 2
 Art. 12 Abs. 2, a
 Art. 12 Abs. 2, b
 Art. 12 Abs. 2, d
-Art. 12 Abs. 2, e
-Art. 12 Abs. 2, h
 
 Beschluss
 29.11.2000
@@ -1358,6 +1368,8 @@ Beschluss
 20.08.2014
 20.08.2014
 19.12.2007
+15.11.2017
+15.11.2017
 01.06.2011
 20.08.2014
 19.12.2007
@@ -1390,8 +1402,6 @@ Beschluss
 01.06.2011
 01.06.2011
 01.06.2011
-01.06.2011
-22.10.2014
 
 Inkrafttreten
 01.02.2001
@@ -1402,6 +1412,8 @@ Inkrafttreten
 01.09.2014
 01.09.2014
 01.01.2008
+01.01.2018
+01.01.2018
 01.07.2011
 01.09.2014
 01.01.2008
@@ -1434,8 +1446,6 @@ Inkrafttreten
 01.07.2011
 01.07.2011
 01.07.2011
-01.07.2011
-01.01.2015
 
 Änderung
 Erstfassung
@@ -1446,6 +1456,8 @@ geändert
 eingefügt
 geändert
 aufgehoben
+aufgehoben
+aufgehoben
 geändert
 aufgehoben
 geändert
@@ -1473,8 +1485,6 @@ geändert
 geändert
 aufgehoben
 eingefügt
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1490,6 +1500,8 @@ BAG-Fundstelle
 14-75
 14-75
 08-6
+18-009
+18-009
 11-56
 14-75
 08-6
@@ -1522,11 +1534,11 @@ BAG-Fundstelle
 11-56
 11-56
 11-56
-11-56
-14-95
 
 19
 Element
+Art. 12 Abs. 2, e
+Art. 12 Abs. 2, h
 Art. 12 Abs. 2, l
 Art. 12 Abs. 2, m
 Art. 12 Abs. 2, n
@@ -1570,11 +1582,11 @@ Art. 16 Abs. 3, h
 Art. 16 Abs. 3, h
 Art. 16 Abs. 3, i
 Art. 16 Abs. 5
-Art. 17
-Art. 17
 
 152.221.121
 Beschluss
+01.06.2011
+22.10.2014
 24.10.2012
 01.06.2011
 01.06.2011
@@ -1618,10 +1630,10 @@ Beschluss
 26.04.2017
 22.11.2006
 26.04.2017
-03.07.2002
-19.12.2007
 
 Inkrafttreten
+01.07.2011
+01.01.2015
 01.01.2013
 01.07.2011
 01.07.2011
@@ -1665,14 +1677,14 @@ Inkrafttreten
 01.05.2017
 01.02.2007
 01.05.2017
-01.08.2002
-01.01.2008
 
 Änderung
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1712,10 +1724,10 @@ geändert
 geändert
 aufgehoben
 eingefügt
-geändert
-Titel geändert
 
 BAG-Fundstelle
+11-56
+14-95
 12-97
 11-56
 11-56
@@ -1759,11 +1771,11 @@ BAG-Fundstelle
 17-019
 07-11
 17-019
-02-49
-08-6
 
 152.221.121
 Element
+Art. 17
+Art. 17
 Art. 17
 Art. 17 Abs. 1
 Art. 17 Abs. 2
@@ -1781,6 +1793,8 @@ Anhang 1
 
 20
 Beschluss
+03.07.2002
+19.12.2007
 26.10.2016
 19.12.2007
 19.12.2007
@@ -1797,6 +1811,8 @@ Beschluss
 01.06.2011
 
 Inkrafttreten
+01.08.2002
+01.01.2008
 01.01.2017
 01.01.2008
 01.01.2008
@@ -1813,6 +1829,8 @@ Inkrafttreten
 01.07.2011
 
 Änderung
+geändert
+Titel geändert
 aufgehoben
 geändert
 geändert
@@ -1829,6 +1847,8 @@ geändert
 Inhalt geändert
 
 BAG-Fundstelle
+02-49
+08-6
 16-070
 08-6
 08-6
