@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/538"
 title: "Verordnung vom 27. Juni 2007 über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen (Medizinalberufeverordnung, MedBV)"
 short: "MedBV"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-538-20150101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-538-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,13 +18,13 @@ universitären Medizinalberufen
 811.112.0
 
 (Medizinalberufeverordnung, MedBV)1
-vom 27. Juni 2007 (Stand am 1. Januar 2015)
+vom 27. Juni 2007 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absätze 2 und 3, 18 Absatz 3, 25 Absatz 2, 33 Absatz 3,
-35 Absatz 1, 36 Absatz 3, 39, 47 Absatz 1, 48 Absatz 2, 50 Absatz 2 und 60
-des Medizinalberufegesetzes vom 23. Juni 20062 (MedBG)
-und auf Artikel 46a Absatz 1 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19973,
+33a Absatz 4, 35 Absatz 1, 36 Absatz 3, 39, 47 Absatz 1, 48 Absatz 2, 50 Absatz 2,
+60 und 65 Absatz 2 des Medizinalberufegesetzes vom 23. Juni 20062 (MedBG)
+sowie auf Artikel 46a Absatz 1 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19973,4
 verordnet:
 
 1. Abschnitt: Diplome und Weiterbildungstitel
@@ -41,12 +41,35 @@ tements des Innern (EDI) und von der Präsidentin oder dem Präsidenten der jewe
 3 Das Diplom wird ausgestellt in Form einer Urkunde und eines Ausweises (Plastik-
 
 karte).
-4 Bei Verlust des Diploms oder Änderungen des Zivilstandes wird kein neues Dip-
+4 Bei
 
-lom ausgestellt. Bei der Geschäftsstelle der Medizinalberufekommission, Ressort
-Ausbildung, kann ein Duplikat oder ein Faksimile beantragt werden. Das Duplikat
-und das Faksimile tragen die Unterschrift der Direktorin beziehungsweise des Direktors des BAG.
+Verlust des Diploms oder Änderungen des Zivilstandes wird kein neues
+Diplom ausgestellt. Bei der Geschäftsstelle der Medizinalberufekommission
+(MEBEKO), Ressort Ausbildung, kann ein Duplikat oder ein Faksimile beantragt
+werden. Das Duplikat und das Faksimile tragen die Unterschrift der Direktorin oder
+des Direktors des BAG.5
+
+AS 2007 4055
+1
+Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5419).
+2
+SR 811.11
+3
+SR 172.010
+4
+Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 2705).
+5
+Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 2705).
+
+1
+
+811.112.0
 Art. 2
+
+Medizinalberufe
 
 Eidgenössische Weiterbildungstitel
 
@@ -60,21 +83,6 @@ b.
 
 Fachärztin oder Facharzt in einem Bereich nach Anhang 1;
 
-AS 2007 4055
-1
-Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5419).
-2
-SR 811.11
-3
-SR 172.010
-
-1
-
-811.112.0
-
-Medizinalpersonen
-
 c.
 
 Fachzahnärztin oder Fachzahnarzt nach Anhang 2;
@@ -83,7 +91,7 @@ d.
 
 Fachchiropraktorin oder Fachchiropraktor nach Anhang 3;
 
-e.4 Fachapothekerin oder Fachapotheker nach Anhang 3a.
+e.6 Fachapothekerin oder Fachapotheker nach Anhang 3a.
 2 Von Seiten des Bundes werden die eidgenössischen Weiterbildungstitel von der
 
 Direktorin oder dem Direktor des BAG unterzeichnet.
@@ -103,35 +111,25 @@ EU und der EFTA
 ten der EU und der EFTA sind festgelegt in:
 a.
 
-Anhang III des Abkommens vom 21. Juni 19995 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und
+Anhang III des Abkommens vom 21. Juni 19997 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und
 ihren Mitgliedstaaten andererseits über die Freizügigkeit;
 
 b.
 
-Anlage III Anhang K des Übereinkommens vom 4. Januar 19606 zur Errichtung der Europäischen Freihandelsassoziation.7
+Anlage III Anhang K des Übereinkommens vom 4. Januar 19608 zur Errichtung der Europäischen Freihandelsassoziation.9
 
-2 Diplome werden von der Medizinalberufekommission, Ressort Ausbildung, Wei-
+2 Diplome werden von der MEBEKO, Ressort Ausbildung, Weiterbildungstitel von
 
-terbildungstitel von der Medizinalberufekommission, Ressort Weiterbildung, anerkannt.
-3–4 …8
+der MEBEKO, Ressort Weiterbildung, anerkannt.10
+3–4 …11
 
-Art. 59
-
-Datenbank der MEBEKO
-
-1 Die MEBEKO hält die relevanten Daten zu den eidgenössischen und den aner-
-
-kannten Diplomen, den eidgenössischen und den anerkannten Weiterbildungstiteln
-sowie den Gleichwertigkeitsbescheinigungen in einer Datenbank fest.
-
-4
-5
 6
 7
-
 8
-
 9
+
+10
+11
 
 2
 
@@ -142,22 +140,60 @@ SR 0.632.31
 Fassung gemäss Anhang 2 Ziff. 2 der V vom 26. Juni 2013 über die Meldepflicht
 und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und
 -erbringern in reglementierten Berufen, in Kraft seit 1. Sept. 2013 (AS 2013 2421).
+Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 2705).
 Aufgehoben durch Anhang 2 Ziff. 2 der V vom 26. Juni 2013 über die Meldepflicht
 und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und
 -erbringern in reglementierten Berufen, mit Wirkung seit 1. Sept. 2013 (AS 2013 2421).
-Fassung gemäss Anhang 2 Ziff. 2 der Prüfungsverordnung MedBG vom 26. Nov. 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 6007).
 
 Medizinalberufeverordnung
 
+Art. 512
+
 811.112.0
+
+Datenbank der MEBEKO
+
+1 Die MEBEKO trägt in einer Datenbank die relevanten Daten ein zu:
+
+a.
+
+den eidgenössischen Diplomen nach Artikel 5 Absatz 1 MedBG;
+
+b.
+
+den anerkannten ausländischen Diplomen nach Artikel 15 Absatz 1 MedBG;
+
+c.
+
+den Diplomen nach Artikel 33a Absatz 2 Buchstabe a MedBG;
+
+d.
+
+den nachgeprüften Diplomen nach Artikel 35 Absatz 1 MedBG;
+
+e.
+
+den gleichwertigen Diplomen nach Artikel 36 Absatz 3 MedBG;
+
+f.
+
+den anerkannten ausländischen Weiterbildungstiteln nach Artikel 21 Absatz 1 MedBG;
+
+g.
+
+den nachgeprüften Weiterbildungstiteln nach Artikel 35 Absatz 1 MedBG;
+
+h.
+
+den gleichwertigen Weiterbildungstiteln nach Artikel 36 Absatz 3 MedBG.
 
 2 Das Sekretariat des Ressorts Ausbildung der MEBEKO erfasst folgende Daten zu
 
-den Personen, die ein eidgenössisches Diplom, ein anerkanntes ausländisches Diplom oder ein gleichwertiges Diplom nach Artikel 36 Absatz 3 MedBG innehaben:
+den Inhaberinnen und Inhabern eines Diploms nach Absatz 1 Buchstaben a–e:
 a.
 
-Name und Vorname(n), frühere Name(n);
+Name und Vornamen, frühere Namen;
 
 b.
 
@@ -169,15 +205,16 @@ Korrespondenzsprache;
 
 d.
 
-Heimatort(e) und Nationalität(en);
+Heimatorte und Nationalitäten;
 
 e.
 
-Versichertennummer der AHV;
+Versichertennummer nach Artikel 50e Absatz 1 des Bundesgesetzes vom
+20. Dezember 194613 über die Alters- und Hinterlassenenversicherung;
 
 f.
 
-eine eindeutige Identifikationsnummer für die Medizinalpersonen (GLN10);
+eine eindeutige Identifikationsnummer für die Medizinalpersonen (GLN14);
 
 g.
 
@@ -185,57 +222,80 @@ Adresse, Telefonnummer und E-Mail-Adresse;
 
 h.
 
-die eidgenössischen Diplome mit Ausstellungsdatum und Ort der Diplomerteilung;
+die vorhandenen Sprachkenntnisse.
 
-i.
+3 Zusätzlich erfasst es zu Inhaberinnen und Inhabern:
 
-die anerkannten ausländischen Diplome gemäss Artikel 15 Absatz 1 MedBG
-mit Ausstellungsdatum, Ort und Land der Diplomerteilung sowie Datum der
-Anerkennung durch die Medizinalberufekommission;
+12
+13
+14
+15
 
-j.
-
-Gleichwertigkeitsbescheinigungen für Diplome gemäss Artikel 36 Absatz 3
-MedBG mit Ausstellungsdatum, Ort und Land der Diplomerteilung sowie
-Datum der Gleichwertigkeitsbescheinigung durch die Medizinalberufekommission.
-
-3 Das Sekretariat des Ressorts Weiterbildung erfasst folgende Daten zu den Perso-
-
-nen, die einen eidgenössischen, einen anerkannten oder einen gleichwertigen Weiterbildungstitel nach Artikel 36 Absatz 3 MedBG innehaben:
 a.
 
-die anerkannten Weiterbildungstitel gemäss Artikel 21 Absatz 1 MedBG mit
-Ausstellungsdatum, Ort und Land der Erteilung sowie Datum der Anerkennung durch die Medizinalberufekommission;
+eines eidgenössischen Diploms nach Artikel 5 Absatz 1 MedBG: dieses Diplom mit Ausstellungsdatum und Ort der Diplomerteilung;
 
 b.
 
-Gleichwertigkeitsbescheinigung für Weiterbildungstitel gemäss Artikel 36
-Absatz 3 MedBG mit Ausstellungsdatum, Ort und Land der Erteilung des
-Weiterbildungstitels sowie Datum der Gleichwertigkeitsbescheinigung durch
-die Medizinalberufekommission.
+eines anerkannten ausländischen Diploms nach Artikel 15 Absatz 1 MedBG:
+dieses Diplom mit Ausstellungsdatum, Ort und Land der Diplomerteilung
+sowie Datum der Anerkennung durch die MEBEKO;
 
-4 Die Daten nach den Absätzen 1 und 2 werden dem EDI für die Führung des Regis-
+c.
 
-ters der universitären Medizinalberufe gemäss den Artikeln 51–54 MedBG laufend
-und kostenlos zur Verfügung gestellt.
-5 Die für die Vergabe der GLN notwendigen Daten gemäss Absatz 2 werden der
-
-dafür zuständigen Organisation vom Sekretariat des Ressorts Ausbildung der
-MEBEKO zur Verfügung gestellt.11
-
-10
-11
-
+eines Diploms nach Artikel 33a Absatz 2 Buchstabe a MedBG: dieses
+Diplom mit Ausstellungsdatum, Ort und Land der Diplomerteilung sowie
+Datum der Eintragung im Register der universitären Medizinalberufe nach
+der Registerverordnung MedBG vom 5. April 201715 (Medizinalberuferegister) durch die MEBEKO;
+Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 2705).
+SR 831.10
 GLN steht für Global Location Number.
-Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5419).
+SR 811.117.3
 
 3
 
 811.112.0
-Art. 6
 
-Medizinalpersonen
+Medizinalberufe
+
+d.
+
+eines nachgeprüften Diploms nach Artikel 35 Absatz 1 MedBG: dieses Diplom mit Ausstellungsdatum, Ort und Land der Erteilung sowie Datum der
+Nachprüfung durch die MEBEKO;
+
+e.
+
+eines gleichwertigen Diploms nach Artikel 36 Absatz 3 MedBG: dieses
+Diplom mit Ausstellungsdatum, Ort und Land der Diplomerteilung sowie
+Datum der Gleichwertigkeitsbescheinigung durch die MEBEKO.
+
+4 Das Sekretariat des Ressorts Weiterbildung der MEBEKO erfasst zu den Inha-
+
+berinnen und Inhabern:
+a.
+
+eines anerkannten ausländischen Weiterbildungstitels nach Artikel 21 Absatz 1 MedBG: den entsprechenden Titel mit Ausstellungsdatum, Ort und
+Land der Erteilung sowie Datum der Anerkennung durch die MEBEKO;
+
+b.
+
+eines nachgeprüften Weiterbildungstitels nach Artikel 35 Absatz 1 MedBG:
+diesen Weiterbildungstitel mit Ausstellungsdatum, Ort und Land der Erteilung sowie Datum der Nachprüfung durch die MEBEKO;
+
+c.
+
+eines gleichwertigen Weiterbildungstitels nach Artikel 36 Absatz 3 MedBG:
+diesen Weiterbildungstitel mit Ausstellungsdatum, Ort und Land der Erteilung des Weiterbildungstitels sowie Datum der Gleichwertigkeitsbescheinigung durch die MEBEKO.
+
+5 Die Daten nach den Absätzen 1–4 werden laufend und kostenlos ins Medizinalbe-
+
+ruferegister eingetragen.
+6 Die für die Vergabe der GLN notwendigen Daten gemäss den Absätzen 2 und 3
+
+werden der dafür zuständigen Organisation vom Sekretariat des Ressorts Ausbildung
+der MEBEKO zur Verfügung gestellt.
+Art. 6
 
 Richtlinien-Konformitätsbescheinigungen
 
@@ -249,28 +309,35 @@ Periodische Prüfung der anerkannten Studiengänge in Chiropraktik
 
 rung der anerkannten Studiengänge in Chiropraktik zugrunde liegen, den Qualitätsanforderungen des MedBG entsprechen. Dazu vergleicht es die internationalen
 Qualitätsstandards mit den Standards, welche die Schweizerische Akkreditierungsagentur nach Artikel 22 des Hochschulförderungs- und -koordinationsgesetzes vom
-30. September 201112 gemäss den Vorgaben des MedBG erarbeitet hat.13
+30. September 201116 gemäss den Vorgaben des MedBG erarbeitet hat.17
 2 Die Überprüfung findet mindestens alle sieben Jahre statt.
 
-2. Abschnitt: Ausbildung
-International anerkannte Akkreditierungsinstitution für
-Studiengänge14
-Art. 815
-Art. 9
-
-…16
-
-Eine Akkreditierungsagentur gilt als international anerkannte Akkreditierungsinstitution gemäss Artikel 48 Absatz 1 MedBG, wenn sie namentlich folgende Kriterien
-erfüllt:
-
-12
-13
-14
-15
 16
+17
 
 4
 
+SR 414.20
+Fassung gemäss Anhang Ziff. 3 der V vom 12. Nov. 2014 zum Hochschulförderungs- und
+-koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
+
+Medizinalberufeverordnung
+
+811.112.0
+
+2. Abschnitt: Universitäre Ausbildung18
+Art. 819
+
+Qualitätsstandards
+
+Das EDI erlässt die Qualitätsstandards, welche die spezifischen Akkreditierungskriterien für jeden universitären Medizinalberuf konkretisieren.
+Art. 9
+
+International anerkannte Akkreditierungsinstitution für
+Studiengänge20
+
+Eine Akkreditierungsagentur gilt als international anerkannte Akkreditierungsinstitution gemäss Artikel 48 Absatz 1 MedBG, wenn sie namentlich folgende Kriterien
+erfüllt:
 a.
 
 Sie muss von der zuständigen Behörde des Sitzstaates zugelassen sein;
@@ -287,41 +354,51 @@ d.
 
 Sie muss über Kenntnisse des sie betreffenden schweizerischen Medizinalberufes und des schweizerischen Hochschulsystems verfügen;
 
-SR 414.20
-Fassung gemäss Anhang Ziff. 3 der V vom 12. Nov. 2014 zum Hochschulförderungs- und
--koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
-Fassung gemäss Anhang Ziff. 3 der V vom 12. Nov. 2014 zum Hochschulförderungs- und
--koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
-Aufgehoben durch Anhang Ziff. 3 der V vom 12. Nov. 2014 zum Hochschulförderungsund -koordinationsgesetz, mit Wirkung seit 1. Jan. 2015 (AS 2014 4137).
-Aufgehoben durch Anhang Ziff. 3 der V vom 12. Nov. 2014 zum Hochschulförderungsund -koordinationsgesetz, mit Wirkung seit 1. Jan. 2015 (AS 2014 4137).
-
-Medizinalberufeverordnung
-
 e.
-
-811.112.0
 
 Sie muss die im nationalen und internationalen Raum gängigen und anerkannten Standards zur Überprüfung der Qualität von Akkreditierungsagenturen erfüllen, sofern diese nicht den Bestimmungen des MedBG widersprechen.
 
 3. Abschnitt: Weiterbildung
-Art. 1017
+Art. 1021
 
 Dauer
 
 Die Dauer der Weiterbildung für jeden einzelnen Weiterbildungstitel richtet sich
 nach den Anhängen 1–3a.
+
+18
+19
+20
+21
+
+Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 2705).
+Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 2705).
+Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 2705).
+Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5419).
+
+5
+
+811.112.0
 Art. 11
+
+Medizinalberufe
 
 Akkreditierung der Weiterbildungsgänge
 
 1 Das Akkreditierungsorgan gemäss Artikel 48 Absatz 2 MedBG ist die Schweizeri-
 
 sche Akkreditierungsagentur nach Artikel 22 des Hochschulförderungs- und
--koordinationsgesetzes vom 30. September 201118.19
-2 Das Akkreditierungsgesuch muss spätestens zwei Jahre vor Ablauf der Geltungs-
+-koordinationsgesetzes vom 30. September 201122.23
+2 Die
 
-dauer der Akkreditierung eingereicht werden.
-3 …20
+verantwortliche Weiterbildungsorganisation hat das Akkreditierungsgesuch
+spätestens zwei Jahre vor Ablauf der Geltungsdauer der Akkreditierung einzureichen.24
+
+3 …25
 4 Sobald das Akkreditierungsgesuch vorliegt, nimmt das Akkreditierungsorgan die
 
 Fremdevaluation auf.
@@ -332,6 +409,135 @@ ditierungsorgans werden von der Akkreditierungsinstanz im Abrufverfahren publizi
 
 kel 25 Absatz 1 Buchstabe b MedBG Qualitätsstandards in einer Verordnung.
 
+3a. Abschnitt:26 Sprachkenntnisse nach Artikel 33a MedBG
+Art. 11a
+
+Notwendige Sprachkenntnisse nach Artikel 33a Absatz 1
+Buchstabe b MedBG
+
+Die universitäre Medizinalperson muss in der Sprache, in der sie den Beruf ausübt,
+mindestens die Hauptinhalte komplexer Texte zu konkreten und abstrakten Themen
+verstehen. Sie muss an Diskussionen im eigenen Fachgebiet teilnehmen und sich
+dazu spontan und fliessend äussern können, sodass ein Gespräch mit Hauptsprachlerinnen und -sprachlern ohne grössere Anstrengungen auf beiden Seiten gut möglich
+ist.
+Art. 11b
+
+Ausnahme betreffend die Sprachkenntnisse nach Artikel 33a
+MedBG
+
+1 Vorübergehend können universitäre Medizinalpersonen ihren Beruf im öffentli-
+
+chen Dienst oder privatwirtschaftlich unter fachlicher Aufsicht ausüben, ohne die
+Sprachkenntnisse nach Artikel 11a nachzuweisen, wenn:
+a.
+22
+23
+24
+25
+26
+
+6
+
+die Sicherstellung der Patientenversorgung es erfordert;
+SR 414.20
+Fassung gemäss Anhang Ziff. 3 der V vom 12. Nov. 2014 zum Hochschulförderungs- und
+-koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
+Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 2705).
+Aufgehoben durch Ziff. I der V vom 28. Nov. 2014, mit Wirkung seit 1. Jan. 2015
+(AS 2014 4651).
+Eingefügt durch Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 2705).
+
+Medizinalberufeverordnung
+
+811.112.0
+
+b.
+
+keine universitäre Medizinalperson gefunden werden konnte, welche diese
+Sprachkenntnisse nachweisen kann; und
+
+c.
+
+die Patientensicherheit gewährleistet ist.
+
+2 Diese Personen müssen innerhalb eines Jahres die erforderlichen Sprachkenntnisse
+
+nachweisen.
+Art. 11c
+
+Eintragung und Nachweis der vorhandenen Sprachkenntnisse
+
+1 Die MEBEKO trägt die Sprachkenntnisse ins Medizinalberuferegister ein, wenn
+
+die universitäre Medizinalperson nachweist, dass sie die Anforderungen nach Artikel 11a erfüllt.
+2 Die Sprachkenntnisse können nachgewiesen werden mit:
+
+a.
+
+einem international anerkannten Sprachdiplom, das nicht älter als sechs Jahre ist;
+
+b.
+
+einem in der entsprechenden Sprache erworbenen Aus- oder Weiterbildungsabschluss des universitären Medizinalberufs; oder
+
+c.
+
+Arbeitserfahrung in der entsprechenden Sprache im betreffenden universitären Medizinalberuf von drei Jahren innerhalb der letzten zehn Jahre.
+
+3 Es wird grundsätzlich davon ausgegangen, dass die mündlichen und schriftlichen
+
+Kenntnisse der Hauptsprache der universitären Medizinalperson für die Eintragung
+ausreichend sind. Im Zweifelsfall kann die MEBEKO einen Nachweis für die Beherrschung der Sprache verlangen.
+
+3b. Abschnitt:27
+Mindestanforderungen an die einem Diplom nach Artikel 33a Absatz 2
+Buchstabe a MedBG zugrunde liegende Ausbildung
+Art. 11d
+Ein im Ausland erworbenes Diplom, das im Ausstellungsstaat zur Ausübung eines
+universitären Medizinalberufs im Sinne des MedBG unter fachlicher Aufsicht berechtigt, wird nur ins Medizinalberuferegister eingetragen, wenn es auf einer Ausbildung beruht, die folgende Mindestanforderungen erfüllt:
+
+27
+
+a.
+
+für Ärztinnen und Ärzte: eine Ausbildungsdauer von mindestens sechs Jahren Vollzeitstudium oder 5500 Stunden theoretischen und praktischen
+Unterrichts an einer Universität oder Hochschule mit anerkannt gleichwertigem Niveau;
+
+b.
+
+für Zahnärztinnen und Zahnärzte: eine Ausbildungsdauer von mindestens
+fünf Jahren oder 5000 Stunden theoretischen und praktischen Unterrichts an
+einer Universität oder Hochschule mit anerkannt gleichwertigem Niveau;
+
+Eingefügt durch Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 2705).
+
+7
+
+811.112.0
+
+Medizinalberufe
+
+c.
+
+für Chiropraktorinnen und Chiropraktoren: eine Ausbildungsdauer von mindestens sechs Jahren Vollzeitstudium oder 5500 Stunden theoretischen und
+praktischen Unterrichts an einer Universität oder Hochschule mit anerkannt
+gleichwertigem Niveau;
+
+d.
+
+für Apothekerinnen und Apotheker: eine Ausbildungsdauer von mindestens
+fünf Jahren oder 4500 Stunden theoretischen und praktischen Unterrichts an
+einer Universität oder Hochschule mit anerkannt gleichwertigem Niveau;
+
+e.
+
+für Tierärztinnen und Tierärzte: eine Ausbildungsdauer von mindestens fünf
+Jahren oder 4500 Stunden theoretischen und praktischen Unterrichts an einer
+Universität oder Hochschule mit anerkannt gleichwertigem Niveau.
+
 4. Abschnitt: Berufsbezeichnung und Berufsausübung
 Art. 12
 
@@ -341,29 +547,9 @@ Berufsbezeichnung
 
 arztberufes sind eidgenössische Diplome entsprechend ihrem offiziellen Wortlaut
 und anerkannte ausländische Diplome gemäss Umschreibung in der Richtlinie
-
-17
-18
-19
-20
-
-Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5419).
-SR 414.20
-Fassung gemäss Anhang Ziff. 3 der V vom 12. Nov. 2014 zum Hochschulförderungs- und
--koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
-Aufgehoben durch Ziff. I der V vom 28. Nov. 2014, mit Wirkung seit 1. Jan. 2015
-(AS 2014 4651).
-
-5
-
-811.112.0
-
-Medizinalpersonen
-
-2005/36/EG21 zu verwenden. Anerkannte ausländische Diplome dürfen auch im
+2005/36/EG28 zu verwenden. Anerkannte ausländische Diplome dürfen auch im
 Wortlaut und in der Landessprache des Ausstellungsstaates unter Beifügung des
-Herkunftslandes verwendet werden.22
+Herkunftslandes verwendet werden.29
 2 Eidgenössische und anerkannte ausländische Weiterbildungstitel müssen für die
 
 folgenden Berufe nach den in den nachstehenden Anhängen aufgelisteten Bezeichnungen verwendet werden:
@@ -381,41 +567,20 @@ für den Chiropraktorenberuf: nach Anhang 3;
 
 d.
 
-für den Apothekerberuf: nach Anhang 3a.23
+für den Apothekerberuf: nach Anhang 3a.30
 
 2bis Sie dürfen auch mit einem praxisüblichen Synonym verwendet werden, soweit
 dieses nicht irreführend ist. Anerkannte ausländische Weiterbildungstitel dürfen
 auch im Wortlaut und in der Landessprache des Ausstellungsstaates unter Beifügung
-des Herkunftslandes verwendet werden.24
-3 Nicht gemäss der Richtlinie 2005/36/EG anerkannte ausländische Diplome und
+des Herkunftslandes verwendet werden.31
 
-Weiterbildungstitel dürfen nicht als Berufsbezeichnung verwendet werden.25
-4 Personen gemäss Artikel 36 Absatz 3 MedBG dürfen ihr Diplom und ihren Weiterbildungstitel im Wortlaut und in der Landessprache ihres Ausstellungsstaates
-unter Beifügung des Herkunftslandes sowie einer Übersetzung in eine schweizerische Landessprache verwenden.
-5 Die Kantone treffen die nötigen Massnahmen.
+28
 
-Art. 1326
+29
+30
+31
 
-Dienstleistungserbringer
-
-Art. 14
-
-Berufsausübung für Inhaberinnen und Inhaber von Diplomen und
-Weiterbildungstiteln aus Nicht EU- bzw. EFTA-Staaten
-
-1 Personen gemäss Artikel 36 Absatz 3 MedBG mit einem Diplom oder Weiterbil-
-
-dungstitel aus einem Staat, mit dem die Schweiz keinen Vertrag über die gegen-
-
-21
-
-22
-23
-24
-25
-26
-
-6
+8
 
 Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. Sept. 2005
 über die Anerkennung von Berufsqualifikationen, in der für die Schweiz gemäss
@@ -427,27 +592,39 @@ Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5419).
 Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5419).
-Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4651).
-Aufgehoben durch Anhang 2 Ziff. 2 der V vom 26. Juni 2013 über die Meldepflicht
-und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und
--erbringern in reglementierten Berufen, mit Wirkung seit 1. Sept. 2013 (AS 2013 2421).
 
 Medizinalberufeverordnung
 
 811.112.0
 
-seitige Anerkennung abgeschlossen hat, können ihren Beruf selbstständig ausüben,
-wenn sie:
+3 Nicht gemäss der Richtlinie 2005/36/EG anerkannte ausländische Diplome und
+
+Weiterbildungstitel dürfen nicht als Berufsbezeichnung verwendet werden.32
+4 Personen gemäss Artikel 36 Absatz 3 MedBG dürfen ihr Diplom und ihren Weiterbildungstitel im Wortlaut und in der Landessprache ihres Ausstellungsstaates
+unter Beifügung des Herkunftslandes sowie einer Übersetzung in eine schweizerische Landessprache verwenden.
+5 Die Kantone treffen die nötigen Massnahmen.
+
+Art. 1333
+Art. 14
+
+Berufsausübung für Inhaberinnen und Inhaber von Diplomen
+und Weiterbildungstiteln aus Nicht-EU-Staaten und
+aus Nicht-EFTA-Staaten34
+
+1 Personen
+
+nach Artikel 36 Absatz 3 MedBG mit einem Diplom oder Weiterbildungstitel aus einem Staat, mit dem die Schweiz keinen Vertrag über die gegenseitige Anerkennung abgeschlossen hat, können ihren Beruf privatwirtschaftlich in
+eigener fachlicher Verantwortung ausüben, wenn sie:
 a.
 
 eine Lehrverantwortung in einem akkreditierten Studien- oder Weiterbildungsgang in einem Spital übernehmen und ihren Beruf innerhalb dieses
-Spitals selbstständig ausüben; oder
+Spitals privatwirtschaftlich in eigener fachlicher Verantwortung ausüben;
+oder
 
 b.
 
-ihren Beruf in einer Praxis ausüben in einem Gebiet, in dem nachweislich
-medizinische Unterversorgung besteht, sowie eine Landessprache beherrschen.
+ihren Beruf ausüben in einem Gebiet, in dem nachweislich medizinische
+Unterversorgung besteht.35
 
 2 Zum
 
@@ -458,6 +635,28 @@ oder Weiterbildungstitel vor.
 3 Die Bewilligung beschränkt sich auf die konkrete Tätigkeit in einem bestimmten
 
 Spital oder in einer bestimmten Praxis.
+
+32
+33
+
+34
+35
+
+Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4651).
+Aufgehoben durch Anhang 2 Ziff. 2 der V vom 26. Juni 2013 über die Meldepflicht
+und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und
+-erbringern in reglementierten Berufen, mit Wirkung seit 1. Sept. 2013 (AS 2013 2421).
+Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 2705).
+Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 2705).
+
+9
+
+811.112.0
+
+Medizinalberufe
 
 5. Abschnitt: Gebühren
 Art. 15
@@ -472,91 +671,142 @@ Gebührenrahmen festgelegt sind, bemisst sich die Gebühr nach Zeitaufwand. Der 
 vorschuss verlangen.
 4 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
 
-mungen der Allgemeinen Gebührenverordnung vom 8. September 200427.
+mungen der Allgemeinen Gebührenverordnung vom 8. September 200436.
 
 6. Abschnitt: Schlussbestimmungen
 Art. 16
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 17. Oktober 200128 über die Weiterbildung und die Anerkennung der Diplome und Weiterbildungstitel der medizinischen Berufe wird aufgehoben.
-
-27
-28
-
-SR 172.041.1
-[AS 2002 1189 1403, 2004 3869]
-
-7
-
-811.112.0
+Die Verordnung vom 17. Oktober 200137 über die Weiterbildung und die Anerkennung der Diplome und Weiterbildungstitel der medizinischen Berufe wird aufgehoben.
 Art. 17
-
-Medizinalpersonen
 
 Änderung bisherigen Rechts
 
-…29
+…38
 Art. 18
 
 Übergangsbestimmungen
 
-1–8 …30
+1–8 …39
 9 Die bestandene erste interkantonale Prüfung in Chiropraktik entspricht für die
 
 Zulassung zur Weiterbildung gemäss Artikel 19 Absatz 1 MedBG einem entsprechenden eidgenössischen Diplom.
-Art. 18a31
+Art. 18a40
 
 Übergangsbestimmungen zur Änderung vom 17. November 2010
 
-1 Personen, die vor Inkrafttreten der Änderung vom 17. November 2010 dieser
-
-Verordnung den Weiterbildungsgang in Allgemeinmedizin oder Innerer Medizin
-begonnen haben, können ihre Weiterbildung entweder bis zum 31. Dezember 2015
-gemäss den bisherigen Weiterbildungsgängen abschliessen oder in den neuen Weiterbildungsgang in Allgemeiner Innerer Medizin wechseln. Diese Personen erhalten
-den neuen eidgenössischen Weiterbildungstitel in Allgemeiner Innerer Medizin.
+1 …41
 2 Personen, die vor Inkrafttreten der Änderung vom 17. November 2010 dieser
 
 Verordnung einen eidgenössischen Weiterbildungstitel in Allgemeinmedizin oder
-Innerer Medizin erworben haben, können entweder den bisherigen eidgenössischen
-Weiterbildungstitel weiter verwenden oder den neuen eidgenössischen Weiterbildungstitel in Allgemeiner Innerer Medizin auf Antrag hin voraussetzungslos erwerben.
-3 Die eidgenössischen Weiterbildungstitel in Spital- bzw. Offizinpharmazie können
+36
+37
+38
+39
+40
+41
 
-erst nach Akkreditierung der entsprechenden Weiterbildungsgänge erteilt werden.
-4 Personen, die vor der Schaffung der eidgenössischen Weiterbildungstitel in Spital-
+10
 
-bzw. Offizinpharmazie einen entsprechenden privatrechtlichen Weiterbildungstitel
-erworben haben, dürfen sich als Fachapothekerin/Fachapotheker in Spital- bzw.
-Offizinpharmazie bezeichnen.
-Art. 19
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. September 2007 in Kraft.
-
-29
-30
-31
-
-8
-
+SR 172.041.1
+[AS 2002 1189 1403, 2004 3869]
 Die Änderung kann unter AS 2007 4055 konsultiert werden.
 Aufgehoben durch Ziff. I der V vom 17. Nov. 2010, mit Wirkung seit 1. Jan. 2011
 (AS 2010 5419).
 Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5419).
+Aufgehoben durch Ziff. I der V vom 5. April 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 2705).
+
+Medizinalberufeverordnung
+
+811.112.0
+
+Innerer Medizin erworben haben, können entweder den bisherigen eidgenössischen
+Weiterbildungstitel weiter verwenden oder den neuen eidgenössischen Weiterbildungstitel in Allgemeiner Innerer Medizin auf Antrag hin voraussetzungslos erwerben.
+3 …42
+4 Personen, die vor der Schaffung der eidgenössischen Weiterbildungstitel in Spital-
+
+bzw. Offizinpharmazie einen entsprechenden privatrechtlichen Weiterbildungstitel
+erworben haben, dürfen sich als Fachapothekerin/Fachapotheker in Spital- bzw.
+Offizinpharmazie bezeichnen.
+Art. 18b43
+
+Übergangsbestimmungen zur Änderung vom 5. April 2017
+
+1 Inhaberinnen
+
+und Inhaber eines eidgenössischen Apothekerdiploms, die vor
+Inkrafttreten der Änderung vom 5. April 2017 über eine kantonale Bewilligung zur
+Berufsausübung als Apothekerin oder Apotheker verfügten und bis zu diesem Zeitpunkt keinen eidgenössischen Weiterbildungstitel erworben hatten, können während
+drei Jahren nach Inkrafttreten dieser Änderung einen eidgenössischen Weiterbildungstitel in Offizinpharmazie beantragen, sofern sie:
+a.
+
+Inhaberinnen und Inhaber eines privatrechtlichen Weiterbildungstitels in
+Offizinpharmazie sind; oder
+
+b.
+
+vor 2001 eine theoretische Weiterbildung in Offizinpharmazie abgeschlossen und in den letzten fünf Jahren vor der Einreichung des Gesuchs um
+Erteilung des eidgenössischen Weiterbildungstitels mindestens zwei Jahre
+lang die Offizintätigkeit ausgeübt haben.
+
+2 Inhaberinnen
+
+und Inhaber eines eidgenössischen Apothekerdiploms, die vor
+Inkrafttreten der Änderung vom 5. April 2017 über eine kantonale Bewilligung zur
+Berufsausübung als Apothekerin oder Apotheker verfügten und bis zu diesem Zeitpunkt keinen eidgenössischen Weiterbildungstitel erworben hatten, können während
+drei Jahren nach Inkrafttreten dieser Änderung einen eidgenössischen Weiterbildungstitel in Spitalpharmazie beantragen, sofern sie Inhaberinnen und Inhaber eines
+privatrechtlichen Weiterbildungstitels in Spitalpharmazie sind.
+
+3 Die eidgenössischen Weiterbildungstitel in Gefäss- oder Thoraxchirurgie können
+
+erst nach Akkreditierung der entsprechenden Weiterbildungsgänge erteilt werden.
+4 Von der Nachweispflicht nach Artikel 11c sowie der Gebührenpflicht nach Zif-
+
+fer 3b des Anhangs 5 befreit sind im Zeitpunkt des Inkrafttretens der Änderung vom
+5. April 2017 bereits im Medizinalberuferegister eingetragene:
+a.
+
+42
+43
+
+Inhaberinnen und Inhaber von eidgenössischen Diplomen und Weiterbildungstiteln für die Eintragung der Sprachen, in denen sie die Aus- oder die
+Weiterbildung abgeschlossen haben; und
+
+Aufgehoben durch Ziff. I der V vom 5. April 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 2705).
+Eingefügt durch Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 2705).
+
+11
+
+811.112.0
+b.
+
+Art. 19
+
+Medizinalberufe
+
+Inhaberinnen und Inhaber von anerkannten ausländischen Diplomen und
+Weiterbildungstiteln für die Eintragung der im Rahmen des Anerkennungsverfahrens gegenüber der MEBEKO nachgewiesenen Landessprache.
+Inkrafttreten
+
+Diese Verordnung tritt am 1. September 2007 in Kraft.
+
+12
 
 811.112.0
 
 Medizinalberufeverordnung
 
-Anhang 132
+Anhang 144
 (Art. 2 Abs. 1 Bst. a und b sowie Art. 10)
 
 Weiterbildung für Ärztinnen und Ärzte
-
 1. Weiterbildungsbereiche und -dauer nach Artikel 25
-der Richtlinie 2005/36/EG33
+der Richtlinie 2005/36/EG45
 Anästhesiologie
 
 5 Jahre
@@ -645,27 +895,27 @@ Kardiologie
 
 6 Jahre
 
-32
+Mund-, Kiefer- und Gesichtschirurgie
 
-33
+6 Jahre
+
+44
+
+45
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 17. Nov. 2010 (AS 2010 5419). Bereinigt
-gemäss Ziff. II Abs. 1 der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4651).
+gemäss Ziff. II Abs. 1 der V vom 28. Nov. 2014 (AS 2014 4651) und vom 5. April 2017,
+in Kraft seit 1. Jan. 2018 (AS 2017 2705).
 Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. Sept. 2005
 über die Anerkennung von Berufsqualifikationen, in der für die Schweiz gemäss Anhang
 III Abschnitt A Ziffer 1 des Freizügigkeitsabkommens (SR 0.142.112.681) jeweils
 verbindlichen Fassung.
 
-9
+13
 
 811.112.0
 
-Medizinalpersonen
-
-Mund-, Kiefer- und Gesichtschirurgie
-
-6 Jahre
+Medizinalberufe
 
 Kinder- und Jugendpsychiatrie und -psychotherapie
 
@@ -719,6 +969,14 @@ Infektiologie
 
 6 Jahre
 
+Medizinische Genetik
+
+5 Jahre
+
+Medizinische Onkologie
+
+6 Jahre
+
 2. Weiterbildungsbereich und -dauer nach Artikel 28
 der Richtlinie 2005/36/EG
 Praktische Ärztin oder Praktischer Arzt
@@ -730,19 +988,15 @@ Angiologie
 
 6 Jahre
 
+Gefässchirurgie
+
+6 Jahre
+
 Handchirurgie
 
 6 Jahre
 
 Intensivmedizin
-
-6 Jahre
-
-Medizinische Genetik
-
-5 Jahre
-
-Medizinische Onkologie
 
 6 Jahre
 
@@ -754,19 +1008,22 @@ Rechtsmedizin
 
 5 Jahre
 
-10
+Thoraxchirurgie
+
+6 Jahre
+
+14
 
 811.112.0
 
 Medizinalberufeverordnung
 
-Anhang 234
+Anhang 246
 (Art. 2 Abs. 1 Bst. c und Art. 10)
 
 Weiterbildung für Zahnärztinnen und Zahnärzte
-
 1. Weiterbildungsbereiche und -dauer nach Artikel 35
-der Richtlinie 2005/36/EG35
+der Richtlinie 2005/36/EG47
 Kieferorthopädie
 
 4 Jahre
@@ -784,32 +1041,31 @@ Rekonstruktive Zahnmedizin
 
 3 Jahre
 
-34
-35
+46
+47
 
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4651).
 Siehe Fussnote zu Anhang 1 Ziff. 1.
 
-11
+15
 
 811.112.0
 
-Medizinalpersonen
+Medizinalberufe
 
-Anhang 336
+Anhang 348
 (Art. 2 Abs. 1 Bst. d und Art. 10)
 
 Weiterbildung für Chiropraktorinnen und Chiropraktoren
-
 Weiterbildungsbereiche und -dauer in Chiropraktik
-nach den Artikeln 10–15 der Richtlinie 2005/36/EG37
+nach den Artikeln 10–15 der Richtlinie 2005/36/EG49
 Fachchiropraktik
 
-36
-37
+48
+49
 
-12
+16
 
 2½ Jahre
 
@@ -821,12 +1077,12 @@ Siehe Fussnote zu Anhang 1 Ziff. 1.
 
 Medizinalberufeverordnung
 
-Anhang 3a38
+Anhang 3a50
 (Art. 2 Abs. 1 Bst. e und Art. 10)
 
 Weiterbildung für Apothekerinnen und Apotheker
-
-Weiterbildungsbereiche und Weiterbildungsdauer in Pharmazie
+Weiterbildungsbereiche und -dauer in Pharmazie nach
+den Artikeln 10–15 der Richtlinie 2005/36/EG51
 Offizinpharmazie
 
 2 Jahre
@@ -835,50 +1091,58 @@ Spitalpharmazie
 
 3 Jahre
 
-38
+50
+51
 
-Eingefügt durch Ziff. II Abs. 2 der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5419).
+Eingefügt durch Ziff. II Abs. 2 der V vom 17. Nov. 2010 (AS 2010 5419). Fassung gemäss Ziff. II Abs. 2 der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
+Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. Sept. 2005
+über die Anerkennung von Berufsqualifikationen, in der für die Schweiz gemäss Anhang
+III Abschnitt A Ziffer 1 des Freizügigkeitsabkommens (SR 0.142.112.681) jeweils verbindlichen Fassung.
 
-13
+17
 
 811.112.0
 
-Medizinalpersonen
+Medizinalberufe
 
-Anhang 439
+Anhang 452
 
-39
+52
 
-14
+18
 
 Aufgehoben durch Ziff. II Abs. 3 der V vom 28. Nov. 2014, mit Wirkung seit
 1. Jan. 2015 (AS 2014 4651).
 
+811.112.0
+
 Medizinalberufeverordnung
 
-811.112.0
-Anhang 540
+Anhang 553
 (Art. 15)
 
 Gebühren
 Es werden folgende Gebühren festgelegt:
-1. für das eidgenössische Diplom und den Eintrag in die DatenFranken
-bank der MEBEKO:
+1. für das eidgenössische Diplom und den Eintrag in die Datenbank
+der MEBEKO:
 a. Erteilung inklusive Ausweis
-500
 b. Duplikat
-150
 c. Faksimile
-500
 d. Diplombestätigung
-50
 e. separate Ausweiserteilung
+
+Franken
+
+500
+150
+500
 50
-2. für die Anerkennung ausländischer Diplome und den Eintrag
-in die Datenbank der MEBEKO:
-a. Verfahren gemäss Artikel 15 Absatz 1 MedBG
-inklusive Ausweis
+50
+
+2. für die Anerkennung ausländischer Diplome und den Eintrag in die
+Datenbank der MEBEKO:
+a. Verfahren gemäss Artikel 15 Absatz 1 MedBG inklusive
+Ausweis
 800–1000
 b. Verfahren gemäss Artikel 15 Absatz 4 MedBG
 800–1000
@@ -888,42 +1152,56 @@ d. Faksimile
 500
 e. separate Ausweiserteilung
 50
+2a. für die Prüfung von Diplomen und den Eintrag in die Datenbank
+der MEBEKO gemäss Artikel 33a Absatz 2 MedBG
 3. für die Anerkennung ausländischer Weiterbildungstitel und
 den Eintrag in die Datenbank der MEBEKO:
 a. Verfahren gemäss Artikel 21 Absatz 1 MedBG
-800–1000
-b. Verfahren gemäss Artikel 21 Absatz 4 MedBG
-800–1000
+b. …
 c. Duplikat
-150
 d. Faksimile
+
+800–1200
+
+800–1000
+150
 500
-3a.für die Nachprüfung der Berufsqualifikation der Dienstleistungserbringer gemäss Artikel 35 Absatz 1 MedBG
+
+3a. für die Nachprüfung der Berufsqualifikation der Dienstleistungserbringer gemäss Artikel 35 Absatz 1 MedBG
 a. Erste Meldung
 800–1000
 b. Erneuerung der Meldung
 150
-4. Ausstellen von Richtlinien-Konformitätsbescheinigungen
-für eidgenössische Diplome und eidgenössische Weiterbildungstitel
-150
-5. für das Ausstellen von Gleichwertigkeitsbescheinigungen
-nach Artikel 36 Absatz 3 MedBG und den Eintrag in die Datenbank der MEBEKO
-680–790
-6. Verfügungen gemäss Artikel 28 in Verbindung mit
-10 000–
-Artikel 47 Absatz 2 MedBG
-50 000
+3b.für die Prüfung der vorhandenen Sprachkenntnisse und deren
+Eintrag ins Medizinalberuferegister gemäss Artikel 11c
 
-40
+50–100
+
+4. Ausstellen von Richtlinien-Konformitätsbescheinigungen für
+eidgenössische Diplome und eidgenössische Weiterbildungstitel
+
+150
+
+5. für das Ausstellen von Gleichwertigkeitsbescheinigungen nach
+Artikel 36 Absatz 3 MedBG und den Eintrag in die Datenbank der
+680–790
+MEBEKO
+53
 
 Fassung gemäss Anhang 2 Ziff. 2 der Prüfungsverordnung MedBG vom 26. Nov. 2008
-(AS 2008 6007). Bereinigt gemäss Ziff. II Abs. 1 der V vom 28. Nov. 2014, in Kraft seit
-1. Jan. 2015 (AS 2014 4651).
+(AS 2008 6007). Bereinigt gemäss Ziff. II Abs. 1 der V vom 28. Nov. 2014 (AS 2014
+4651) und vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
 
-15
+19
 
 811.112.0
 
-16
+Medizinalberufe
 
-Medizinalpersonen
+6. Verfügungen gemäss Artikel 28 in Verbindung mit Artikel 47
+Absatz 2 MedBG
+
+10 000–
+50 000
+
+20
