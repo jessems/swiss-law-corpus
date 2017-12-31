@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.15"
 title: "Verordnung zum Projekt- und Projektportfolio-Management"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/16803/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/16804/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3880"
 format: "pdf"
 ---
@@ -15,10 +15,9 @@ format: "pdf"
 
 Verordnung
 zum Projekt- und Projektportfolio-Management (VPPM)
-Vom 24. Januar 2017 (Stand 1. März 2017)
+Vom 24. Januar 2017 (Stand 1. Januar 2018)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
-17. Mai 19841),
+gestützt auf § 24 des Gesetzes vom 28. September 20171) über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), *
 beschliesst:
 
 1 Allgemeines
@@ -44,8 +43,6 @@ d.
 
 e.
 
-f.
-
 Definition
 ein in sich geschlossenes, zeitlich befristetes und nicht wiederkehrendes Vorhaben mit
 definierten Zielen, dessen Umsetzung aufgrund der damit verbundenen Komplexität
@@ -60,11 +57,8 @@ sind;
 eine punktuelle Prüfung eines Projektes durch Expertinnen und Experten, die vom
 Projekt unabhängig sind und die den Stand eines Projektes und dessen Einbettung in
 die Linienorganisation einschätzen, ein fundiertes Urteil über die Erfolgschancen erstellen und bei Bedarf korrigierende Massnahmen empfehlen;
-«Gesamtausgaben»:
-die Summe aller in Zusammenhang mit einem Projekt stehenden einmaligen Ausgaben
-über die ganze Projektdauer sowie die Folgeausgaben für die Nutzung der Projektergebnisse über deren voraussichtliche Nutzungsdauer. Ist diese nicht bekannt, so ist von einer 4-jährigen Nutzungsdauer auszugehen;
 
-1) GS 29.276, SGS 100
+1) GS 2017.083, SGS 140
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -74,13 +68,20 @@ GS 2017.010
 
 2
 Bst. Begriff
-g. «Informatikprojekt»:
+f.
+«Gesamtausgaben»:
+
+g.
+
+«Informatikprojekt»:
 
 h.
 
 «Schlüsselprojekt»:
 
 Definition
+die Summe aller in Zusammenhang mit einem Projekt stehenden einmaligen Ausgaben
+über die ganze Projektdauer sowie die Folgeausgaben für die Nutzung der Projektergebnisse über deren voraussichtliche Nutzungsdauer. Ist diese nicht bekannt, so ist von einer 4-jährigen Nutzungsdauer auszugehen;
 ein Projekt, dessen Hauptziel darin besteht, Geschäftsprozesse zu digitalisieren, Datensammlungen aufzubauen oder zu nutzen, eine Fachanwendung einzuführen respektive
 anzupassen oder Informatikinfrastrukturen aufzubauen oder zu verbessern;
 ein Projekt, das für den Kanton von strategischer Bedeutung und vom Regierungsrat als
@@ -123,15 +124,12 @@ c.
 eine Projektplanung zu erarbeiten;
 d.
 eine Rechtsgrundlagenanalyse durchzuführen,
-f.
-für die schriftliche Festhaltung von Projektentscheiden zu sorgen;
 e.
 eine Schutzbedarfsanalyse und abhängig davon eine Risikobeurteilung
 vorzunehmen,
-g.
-der Projektstand hinsichtlich Ergebnisse, Termine und Kosten regelmässig zu prüfen;
-h.
-eine Projektschlussbeurteilung vorzulegen.
+f.
+für die schriftliche Festhaltung von Projektentscheiden zu sorgen;
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.010
@@ -139,6 +137,13 @@ GS 2017.010
 3
 
 140.15
+
+g.
+
+der Projektstand hinsichtlich Ergebnisse, Termine und Kosten regelmässig zu prüfen;
+eine Projektschlussbeurteilung vorzulegen.
+
+h.
 
 § 5
 Projektverantwortung
@@ -188,9 +193,6 @@ Qualitäts- und Risikomanagement
 Der Auftraggeber oder die Auftraggeberin setzt bei Grossprojekten eine Person in der HERMES-Rolle des Qualitäts- und Risikomanagers ein. Diese darf
 nicht aus demselben Generalsekretariat oder derselben Dienststelle wie der
 Auftraggeber oder die Auftraggeberin stammen.
-2
-Der Qualitäts- und Risikomanager oder die Qualitäts- und Risikomanagerin
-von Grossprojekten muss über eine Zertifizierung der Stufe HERMES Foundation und über nachweisbare Erfahrungen bei der Abwicklung von Grossprojekten verfügen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -199,6 +201,10 @@ GS 2017.010
 4
 
 140.15
+
+Der Qualitäts- und Risikomanager oder die Qualitäts- und Risikomanagerin
+von Grossprojekten muss über eine Zertifizierung der Stufe HERMES Foundation und über nachweisbare Erfahrungen bei der Abwicklung von Grossprojekten verfügen.
+2
 
 3 Projektportfolio-Management
 § 8
@@ -234,14 +240,7 @@ die Schlüsselprojekte zuständigen Direktionen erstatten dazu der Finanzverwalt
 2
 Die Finanzverwaltung kann beim Regierungsrat Antrag auf die Aufnahme
 neuer Grossprojekte auf die Liste der Schlüsselprojekte stellen oder im Rahmen der periodischen Berichterstattung Massnahmen für einzelne Schüsselprojekte vorschlagen.
-3
-Die Finanzverwaltung hört vor der Antragstellung für neue Schlüsselprojekte
-und vor der halbjährlichen Berichterstattung an den Regierungsrat den Planungs- und Strategieausschuss an.
-§ 11
-Informatikprojekte
-1
-Informatikprojekte der Kategorie mittleres oder Grossprojekt werden in einem
-zentralen Informatik-Projektportfolio geführt.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.010
@@ -250,6 +249,16 @@ GS 2017.010
 
 140.15
 
+Die Finanzverwaltung hört vor der Antragstellung für neue Schlüsselprojekte
+und vor der halbjährlichen Berichterstattung an den Regierungsrat den Planungs- und Strategieausschuss an.
+3
+
+§ 11
+Informatikprojekte
+1
+Informatikprojekte der Kategorie mittleres oder Grossprojekt werden in einem
+zentralen Informatik-Projektportfolio geführt.
+2
 Die Führung des Informatik-Projektportfolios erfolgt gemäss separater Fachweisung zum Informatik-Projektportfolio-Management.
 3
 Die Prozessverantwortung für das Informatik-Projektportfolio-Management
@@ -257,7 +266,6 @@ liegt bei der Zentralen Informatik.
 4
 Die Zentrale Informatik erstellt periodisch führungsrelevante Auswertungen
 aus dem Informatik-Projektportfolio zuhanden der Informatik- und Organisationsrates, der Direktionen und der Landeskanzlei.
-2
 
 4 Projektmanagementkompetenz
 § 12
@@ -281,16 +289,6 @@ c.
 tauscht sich mit anderen Anspruchsgruppen über Fragen im Zusammenhang mit der Projektabwicklung aus (z.B. Beschaffungsstelle, Aufsichtsstelle Datenschutz, Finanzkontrolle);
 d.
 stellt Anleitungen, Vorlagen und Beispiele sowie kantonsspezifische Ergänzungen zur Verfügung;
-e.
-organisiert ein Unterstützungsangebot für weniger erfahrene Projektleiter
-und Projektleiterinnen;
-f.
-pflegt ein Verzeichnis der in den Direktionen und bei der Landeskanzlei
-tätigen Projektleiterinnen und Projektleitern;
-g.
-verfolgt die Entwicklung und Trends im Bereich Projektmanagement und
-HERMES.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.010
@@ -299,13 +297,23 @@ GS 2017.010
 
 140.15
 
+e.
+
+organisiert ein Unterstützungsangebot für weniger erfahrene Projektleiter
+und Projektleiterinnen;
+f.
+pflegt ein Verzeichnis der in den Direktionen und bei der Landeskanzlei
+tätigen Projektleiterinnen und Projektleitern;
+g.
+verfolgt die Entwicklung und Trends im Bereich Projektmanagement und
+HERMES.
+2
 Die Direktionen und die Landeskanzlei stellen jeweils mindestens 1 HERMES-zertifizierte Projektleiterin oder 1 HERMES-zertifizierten Projektleiter als
 Mitglied der Fachgruppe.
 3
 Die Generalsekretärenkonferenz erlässt eine Geschäftsordnung und ernennt
 den Leiter oder die Leiterin der Fachgruppe. Er oder sie erstattet zuhanden der
 Generalsekretärenkonferenz einmal jährlich Bericht zum Stand des Projektmanagements.
-2
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -336,6 +344,16 @@ Erstfassung
 
 GS 2017.010
 
+19.12.2017
+
+01.01.2018
+
+Ingress
+
+geändert
+
+GS 2017.086
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.010
@@ -364,6 +382,16 @@ Erlass
 Erstfassung
 
 GS 2017.010
+
+Ingress
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.086
 
 * Änderungstabellen am Schluss des Erlasses
 
