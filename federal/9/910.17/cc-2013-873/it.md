@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/873"
 title: "Ordinanza del 23 ottobre 2013 concernente i contributi per singole colture nella produzione vegetale e il supplemento per i cereali (Ordinanza sui contributi per singole colture, OCSC)"
 short: "OCSC"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/873/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-873-20170101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/873/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-873-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nella produzione vegetale
 910.17
 
 (Ordinanza sui contributi per singole colture, OCSC)
-del 23 ottobre 2013 (Stato 1° gennaio 2017)
+del 23 ottobre 2013 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 54 capoverso 2, 170 capoverso 3 e 177 capoverso 1 della legge
@@ -289,22 +289,20 @@ se la domanda deve essere inoltrata in forma cartacea o elettronicamente;
 b.16 se le domande presentate elettronicamente possono essere munite di firma
 elettronica qualificata secondo l’articolo 2 lettera e della legge del 18 marzo
 201617 sulla firma elettronica.
-Art. 8
+Art. 818
 
 Termini di domanda e scadenze
 
 1 La domanda per ottenere contributi per singole colture va inoltrata all’autorità
 
-designata dal Cantone di domicilio tra il 15 gennaio e il 28 febbraio.
-
-2 I Cantoni possono fissare un termine di domanda nell’ambito delle scadenze di cui
-
-al capoverso 1.
+designata dal Cantone competente tra il 15 gennaio e il 15 marzo. In caso di adeguamenti dei sistemi informatici o in altre situazioni particolari il Cantone può
+prorogare il termine al 1° maggio.
 
 14
 15
 16
 17
+18
 
 4
 
@@ -313,25 +311,37 @@ RS 919.117.71
 Nuovo testo giusta il n. II 10 dell’all all’O del 23 nov. 2016 sulla firma elettronica, in
 vigore dal 1° gen. 2017 (RU 2016 4667).
 RS 943.03
+Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6079).
 
 O sui contributi per singole colture
 
-Art. 9
-
 910.17
 
-Obbligo di notifica
+2 Il Cantone può fissare un termine di domanda entro il termine di cui al capoverso 1.
+
+Art. 9
+
+Modifiche della domanda19
 
 1 Se, dopo la presentazione della domanda, i dati della domanda devono essere
 
 modificati, il gestore deve darne notifica per scritto all’autorità designata dal Cantone di domicilio. La notifica deve avvenire prima di procedere ad adeguamenti
 nella gestione.
-1bis Se il gestore non può adempiere le esigenze per i contributi per singole colture
-
-che ha richiesto nella domanda, deve darne notifica tempestivamente al servizio
-cantonale competente.18
+1bis ...20
 2 Variazioni successive delle superfici e delle colture principali nonché i cambi di
 gestore vanno notificati entro il 1° maggio.
+3 Se il gestore non può adempiere le esigenze per i contributi per singole colture che
+
+ha richiesto nella domanda, deve darne notifica tempestivamente al servizio cantonale competente. La notifica viene tenuta in considerazione se è effettuata al più
+tardi:
+a.
+
+il giorno prima della ricezione dell’annuncio di un controllo;
+
+b.
+
+il giorno prima del controllo per i controlli senza preavviso.21
 
 Art. 10
 
@@ -340,7 +350,6 @@ Determinazione dei contributi
 1 Il Cantone verifica il diritto ai contributi e determina i contributi in base ai dati
 
 rilevati.
-
 2 Il Cantone registra i dati concernenti l’azienda, il gestore, le superfici e le colture
 
 tra il 15 gennaio e il 28 febbraio. I Cantoni registrano le variazioni entro il 1° maggio.
@@ -359,6 +368,23 @@ Versamento dei contributi al Cantone
 1 Il Cantone calcola i contributi entro il 10 ottobre. Richiede il rispettivo importo
 
 totale all’UFAG entro il 15 ottobre indicando i singoli tipi di contributi. Sono possibili ulteriori trattamenti fino al 20 novembre.
+
+19
+20
+21
+
+Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6079).
+Introdotto dal n. I dell’O del 29 ott. 2014 (RU 2014 3963). Abrogato dal n. I dell’O del 18
+ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6079).
+Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6079).
+
+5
+
+910.17
+
+Promovimento dell’agricoltura in generale
+
 2 Il Cantone calcola i contributi risultanti da ulteriori trattamenti di cui al capoverso 1 entro il 20 novembre. Richiede il rispettivo importo totale all’UFAG entro il
 25 novembre indicando i singoli tipi di contributi.
 3 Il Cantone fornisce all’UFAG entro il 31 dicembre i dati elettronici concernenti i
@@ -367,16 +393,7 @@ versamenti dei contributi per singole colture. Essi devono corrispondere ai vers
 4 L’UFAG controlla le distinte di pagamento del Cantone e gli versa l’importo
 totale.
 
-18
-
-Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3963).
-
-5
-
-910.17
 Art. 13
-
-Promovimento dell’agricoltura in generale
 
 Notifica delle decisioni
 
@@ -397,21 +414,16 @@ e valuta, prima del raccolto, lo stato delle colture.
 
 2 La frequenza e il coordinamento dei controlli sono retti dall’ordinanza del 23
 
-ottobre 201319 sul coordinamento dei controlli.
+ottobre 201322 sul coordinamento dei controlli.
 
 3 I controlli sono in parte eseguiti senza preavviso.
 
-Art. 15
+Art. 1523
 
 Ricorso a terzi
 
-1 Il Cantone può affidare l’esecuzione a organizzazioni che garantiscono un con-
-
-trollo competente e indipendente.
-
-2 Il Cantone verifica per campionatura l’attività di controllo delle organizzazioni
-coinvolte.
-
+Il Cantone può delegare i lavori necessari giusta l’articolo 14. Disciplina l’indennizzo dei lavori delegati e vigila sull’attività di controllo eseguendo verifiche per
+campionatura.
 Art. 16
 
 Procedura in caso di constatazione di irregolarità
@@ -422,45 +434,42 @@ stato insoddisfacente delle colture oppure l’inosservanza del tipo di gestione
 utilizzazione notificato, o se gli acquirenti gli segnalano tali fattispecie, il servizio di
 controllo lo comunica senza indugio al gestore.
 
-2 Se contesta i risultati del controllo, il gestore può chiedere, entro i tre giorni feriali
+2 e 3 ...24
 
-seguenti, che il Cantone effettui, nel giro di 48 ore, un ulteriore controllo dell’azienda o dei campi.
-3 Il raccolto del campo oggetto della contestazione non può essere effettuato prima
+22
+23
+24
 
-del nuovo controllo.
+6
+
+RS 910.15
+Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6079).
+Abrogati dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6079).
+
+O sui contributi per singole colture
+
 Art. 17
+
+910.17
 
 Registrazione e rapporto
 
 1 Le competenti autorità cantonali provvedono affinché i dati relativi ai controlli
 
 vengano registrati o trasferiti nel sistema d’informazione centrale ai sensi dell’articolo 165d della legge del 29 aprile 1998 sull’agricoltura.
-
-2 Su indicazione dell’UFAG, il Cantone redige ogni anno un rapporto sui controlli
-
-eseguiti sul suo territorio e sulla sua attività di vigilanza.
-
-19
-
-6
-
-RS 910.15
-
-O sui contributi per singole colture
-
-910.17
+2 Su indicazione dell’UFAG, il Cantone redige ogni anno un rapporto sulla sua
+attività di vigilanza giusta l’articolo 15.25
 
 Sezione 5: Sanzioni amministrative
-Art. 1820
+Art. 1826
 
 Riduzione e diniego dei contributi
 
 1 I Cantoni riducono o negano i contributi conformemente all’allegato.
-2 Redigono ogni anno un rapporto sulle riduzioni e sui dinieghi di contributi da loro
+2 ...27
 
-decisi. La registrazione completa nel sistema d’informazione centrale per i dati sui
-controlli conformemente all’articolo 165d LAgr è considerata un rapporto.
-Art. 1921
+Art. 1928
 
 Forza maggiore
 
@@ -491,7 +500,28 @@ forza maggiore, allegando le corrispondenti prove, entro dieci giorni da quando 
 viene a conoscenza.
 4 I Cantoni disciplinano la procedura.
 
-Art. 20 a 2422
+Art. 20 a 2429
+
+25
+26
+27
+28
+29
+
+Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6079).
+Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3963).
+Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6079).
+Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3963).
+Abrogati dal n. I dell’O del 29 ott. 2014, con effetto dal 1° gen. 2015 (RU 2014 3963).
+
+7
+
+910.17
+
+Promovimento dell’agricoltura in generale
 
 Sezione 6: Disposizioni finali
 Art. 25
@@ -501,35 +531,21 @@ Esecuzione
 1 L’UFAG esegue la presente ordinanza, nella misura in cui i Cantoni non siano stati
 
 incaricati della sua esecuzione.
+
 2 Vigila sull’esecuzione nei Cantoni
 
-20
-21
-22
-
-Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
-(RU 2014 3963).
-Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
-(RU 2014 3963).
-Abrogati dal n. I dell’O del 29 ott. 2014, con effetto dal 1° gen. 2015 (RU 2014 3963).
-
-7
-
-910.17
 Art. 26
-
-Promovimento dell’agricoltura in generale
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 7 dicembre 199823 sui contributi nella campicoltura è abrogata.
+L’ordinanza del 7 dicembre 199830 sui contributi nella campicoltura è abrogata.
 Art. 27
 
 Disposizioni transitorie
 
 1 Per i termini della rilevazione dei dati e i giorni di riferimento nel 2014 si appli-
 
-cano le disposizioni dell’ordinanza del 7 dicembre 199824 sui contributi nella campicoltura.
+cano le disposizioni dell’ordinanza del 7 dicembre 199831 sui contributi nella campicoltura.
 2 Per le società di persone che nel 2013 hanno ricevuto contributi secondo
 l’ordinanza del 7 dicembre 1998 sui contributi nella campicoltura, fino alla fine del
 2015 è determinante l’età del gestore più giovane.
@@ -540,8 +556,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2014.
 
-23
-24
+30
+31
 
 8
 
@@ -553,7 +569,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2014.
 O sui contributi per singole colture
 
 910.17
-Allegato25
+Allegato32
 (art. 18 cpv. 1)
 
 Riduzione dei contributi per singole colture
@@ -595,7 +611,8 @@ essere considerati adempiuti a causa dell’informazione mancante.
 
 1.5
 
-Il Cantone o il servizio di controllo può fatturare al gestore le spese supplementari dovute all’inoltro successivo di documenti.
+Il Cantone o il servizio di controllo può fatturare al gestore le spese supplementari dovute all’inoltro successivo di documenti e insorte conformemente
+ai numeri 2.4 e 2.7.
 
 1.6
 
@@ -609,11 +626,11 @@ del 25 per cento. Esso comunica tali decisioni all’UFAG.
 Se le infrazioni sono intenzionali o ripetute i Cantoni possono negare la
 concessione di contributi per cinque anni al massimo.
 
-25
+32
 
 Introdotto dal n. II dell’O del 29 ott. 2014 (RU 2014 3963). Aggiornato dai n. II delle O
-del 20 mag. 2015 (RU 2015 1745) e del 18 ott. 2017, in vigore dal 1° gen. 2017 (RU 2017
-6079).
+del 20 mag. 2015 (RU 2015 1745) e del 18 ott. 2017, in vigore dal 1° gen. 2018, il n. 2.1
+entra in vigore il 1° gen. 2017 (RU 2017 6079).
 
 9
 
@@ -628,7 +645,7 @@ Riduzioni dei contributi
 2.1
 
 Le disposizioni di cui all’allegato 8 numeri 2.2.1–2.2.6 dell’ordinanza del
-23 ottobre 201326 sui pagamenti diretti (OPD) sono applicabili nei casi in cui
+23 ottobre 201333 sui pagamenti diretti (OPD) sono applicabili nei casi in cui
 le riduzioni non possono essere effettuate o possono essere effettuate solo
 parzialmente nell’ambito dei pagamenti diretti. Se i punti in caso di recidiva
 di cui all’allegato 8 numero 2.2 o 2.3 OPD sono uguali o superiori a 110,
@@ -658,7 +675,7 @@ domanda; il controllo può
 essere effettuato
 regolarmente
 
-26
+33
 
 10
 
@@ -727,20 +744,15 @@ zucchero
 
 Mancanza del contratto
 
+100 % dei contributi per
+singole colture per
+barbabietole da zucchero
+
 c. Superficie contrattuale
 relativa alla produzione di
 sementi
 
 Valore troppo basso
-
-100 % dei contributi per
-singole colture per
-barbabietole da zucchero
-Quantitativo contrattuale Correzione tenendo conto
-dell’indicazione corretta
-discrepante
-
-Valore troppo alto
 
 Correzione tenendo conto
 dell’indicazione corretta
@@ -751,6 +763,8 @@ all’ammontare della
 differenza di contributo
 (valore dichiarato meno
 valore esatto)
+
+Valore troppo alto
 
 Indicazioni sulle dimensioni delle superfici con contributi per singole colture
 Lacuna per il punto di controllo

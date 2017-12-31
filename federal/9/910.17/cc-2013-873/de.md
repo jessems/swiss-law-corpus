@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/873"
 title: "Verordnung vom 23. Oktober 2013 über Einzelkulturbeiträge im Pflanzenbau und die Zulage für Getreide (Einzelkulturbeitragsverordnung, EKBV)"
 short: "EKBV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/873/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-873-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/873/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-873-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 910.17
 
 (Einzelkulturbeitragsverordnung, EKBV)
-vom 23. Oktober 2013 (Stand am 1. Januar 2017)
+vom 23. Oktober 2013 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 54 Absatz 2, 170 Absatz 3 und 177 Absatz 1
@@ -315,7 +315,7 @@ SR 943.03
 
 Einzelkulturbeitragsverordnung
 
-Art. 8
+Art. 818
 
 910.17
 
@@ -323,27 +323,33 @@ Gesuchstermine und Fristen
 
 1 Das Gesuch für Einzelkulturbeiträge ist bei der vom zuständigen Kanton bezeich-
 
-neten Behörde zwischen dem 15. Januar und dem 28. Februar einzureichen.
-
-2 Die Kantone können innerhalb der Frist nach Absatz 1 einen Gesuchstermin fest-
-
-legen.
+neten Behörde zwischen dem 15. Januar und dem 15. März einzureichen. Der Kanton kann die Frist bei Anpassungen der Informatiksysteme oder in anderen besonderen Situationen bis zum 1. Mai verlängern.
+2 Der Kanton kann innerhalb der Frist nach Absatz 1 einen Gesuchstermin festlegen.
 
 Art. 9
 
-Meldepflicht
+Änderungen des Gesuchs19
 
 1 Der Bewirtschafter oder die Bewirtschafterin hat der vom zuständigen Kanton
 
 bezeichneten Behörde schriftlich zu melden, wenn sich nach der Gesuchseinreichung herausstellt, dass die Angaben im Gesuch geändert werden müssen. Die
 Meldung hat vor den Anpassungen der Bewirtschaftung zu erfolgen.
-1bis Kann der Bewirtschafter oder die Bewirtschafterin die Anforderungen für Ein-
-
-zelkulturbeiträge, die er oder sie im Gesuch beantragt hat, nicht erfüllen, so hat er
-oder sie dies umgehend der zuständigen kantonalen Stelle zu melden.18
+1bis …20
 2 Nachträgliche Veränderungen von Flächen und Hauptkulturen sowie Bewirtschaf-
 
-terwechsel sind bis zum 1. Mai nachzumelden.
+terwechsel sind bis zum 1. Mai zu melden.21
+3 Kann der Bewirtschafter oder die Bewirtschafterin die Anforderungen für Einzelkulturbeiträge, die er oder sie im Gesuch beantragt hat, nicht erfüllen, so hat er oder
+sie dies umgehend der zuständigen kantonalen Stelle zu melden. Die Meldung wird
+berücksichtigt, wenn sie spätestens erfolgt:
+
+a.
+
+am Tag vor Erhalt der Ankündigung einer Kontrolle;
+
+b.
+
+am Tag vor der Kontrolle bei unangekündigten Kontrollen.22
+
 Art. 10
 
 Festsetzung der Beiträge
@@ -351,7 +357,6 @@ Festsetzung der Beiträge
 1 Der Kanton überprüft die Beitragsberechtigung und setzt die Beiträge aufgrund der
 
 erhobenen Daten fest.
-
 2 Der Kanton erfasst die Angaben zu Betrieb, Bewirtschafter und Bewirtschafterin-
 
 nen, Flächen und Kulturen zwischen dem 15. Januar und 28. Februar. Die Kantone
@@ -362,6 +367,30 @@ Auszahlung der Beiträge an die Bewirtschafter und
 Bewirtschafterinnen
 
 1 Der Kanton zahlt die Beiträge bis zum 10. November des Beitragsjahrs aus.
+
+18
+19
+20
+21
+22
+
+Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6079).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6079).
+Eingefügt durch Ziff. I der V vom 29. Okt. 2014 (AS 2014 3963). Aufgehoben durch
+Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6079).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6079).
+Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6079).
+
+5
+
+910.17
+
+Förderung der Landwirtschaft im Allgemeinen
+
 2 Beiträge, die nicht zugestellt werden können, verfallen nach fünf Jahren. Der
 Kanton muss sie dem Bundesamt für Landwirtschaft (BLW) zurückerstatten.
 
@@ -378,17 +407,6 @@ möglich.
 Kanton berechnet die Beiträge aus Nachbearbeitungen spätestens am
 20. November. Er fordert den entsprechenden Gesamtbetrag bis am 25. November
 mit Angabe der einzelnen Beiträge beim BLW an.
-18
-
-Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3963).
-
-5
-
-910.17
-
-Förderung der Landwirtschaft im Allgemeinen
-
 3 Der Kanton liefert dem BLW bis zum 31. Dezember die elektronischen Auszahlungsdaten über die Einzelkulturbeiträge. Diese müssen mit den Beträgen nach den
 Absätzen 1 und 2 übereinstimmen.
 4 Das BLW kontrolliert die Auszahlungslisten des Kantons und überweist diesem
@@ -411,21 +429,30 @@ Grundsatz
 kontrolliert die Bewirtschaftungsart und beurteilt vor der Ernte den Stand der Kulturen.
 2 Die Häufigkeit und die Koordination der Kontrollen richten sich nach der Verord-
 
-nung vom 23. Oktober 201319 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.
+nung vom 23. Oktober 201323 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.
 3 Die Kontrollen werden teilweise ohne Voranmeldung durchgeführt.
 
-Art. 15
+Art. 1524
 
 Beizug Dritter
 
-1 Der Kanton kann für den Vollzug Organisationen beiziehen, die für eine sach-
+Der Kanton kann die nach Artikel 14 erforderlichen Arbeiten delegieren. Er regelt
+die Abgeltung der delegierten Arbeiten und überwacht die Kontrolltätigkeit stichprobenmässig.
 
-gemässe und unabhängige Kontrolle Gewähr bieten.
+23
+24
 
-2 Die Kontrolltätigkeit der beigezogenen Organisationen wird vom Kanton stichpro-
+6
 
-benweise überprüft.
+SR 910.15
+Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6079).
+
+Einzelkulturbeitragsverordnung
+
 Art. 16
+
+910.17
 
 Verfahren bei Feststellung von Unregelmässigkeiten
 
@@ -435,21 +462,9 @@ digenden Stand der Kulturen oder das Nichteinhalten der gemeldeten Bewirtschaftu
 den Abnehmern gemeldet, so gibt sie dem Bewirtschafter oder der Bewirtschafterin
 unverzüglich davon Kenntnis.
 
-2 Bestreitet der Bewirtschafter oder die Bewirtschafterin die Ergebnisse der Kontrolle, so kann er oder sie innerhalb der drei folgenden Werktage verlangen, dass der
-Kanton innerhalb von 48 Stunden eine weitere Betriebs- oder Feldkontrolle durchführt.
-3 Das beanstandete Feld darf vor der Überprüfung nicht abgeerntet werden.
-
-19
-
-6
-
-SR 910.15
-
-Einzelkulturbeitragsverordnung
+2 und 3 … 25
 
 Art. 17
-
-910.17
 
 Erfassung und Bericht
 
@@ -457,20 +472,19 @@ Erfassung und Bericht
 
 zentralen Informationssystem nach Artikel 165d des Landwirtschaftsgesetzes vom
 29. April 1998 erfasst oder dahin übermittelt werden.
-2 Der Kanton erstellt jährlich nach den Vorgaben des BLW einen Bericht über die in
+2 Der Kanton erstellt jährlich nach Vorgabe des BLW einen Bericht über seine
 
-seinem Kantonsgebiet durchgeführten Kontrollen und seine Überwachungstätigkeit.
+Überwachungstätigkeit nach Artikel 15.26
 
 5. Abschnitt: Verwaltungssanktionen
-Art. 1820
+Art. 1827
 
 Kürzung und Verweigerung der Beiträge
 
 1 Die Kantone kürzen oder verweigern die Beiträge gemäss Anhang.
-2 Sie erstellen jährlich einen Bericht über die von ihnen verfügten Kürzungen und
-Verweigerungen von Beiträgen. Die vollständige Erfassung im zentralen Informationssystem für Kontrolldaten nach dem Artikel 165d LwG gilt als Bericht.
+2 …28
 
-Art. 1921
+Art. 1929
 
 Höhere Gewalt
 
@@ -481,6 +495,12 @@ eingereicht, so kann der Kanton auf die Kürzung oder Verweigerung der Einzelkul
 
 2 Als höhere Gewalt gelten insbesondere:
 
+25
+26
+27
+28
+29
+
 a.
 
 der Tod des Bewirtschafters oder der Bewirtschafterin;
@@ -489,7 +509,23 @@ b.
 
 die Enteignung eines grösseren Teils der Betriebsfläche, wenn die Enteignung bei Einreichung des Beitragsgesuchs nicht vorhersehbar war;
 
+Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 6079).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6079).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3963).
+Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 6079).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3963).
+
+7
+
+910.17
 c.
+
+Förderung der Landwirtschaft im Allgemeinen
 
 eine schwerwiegende Naturkatastrophe oder eine Katastrophe, deren Ursache nicht im Einflussbereich des Bewirtschafters oder der Bewirtschafterin
 liegt und die auf der Betriebsfläche grössere Schäden anrichtet.
@@ -498,24 +534,7 @@ liegt und die auf der Betriebsfläche grössere Schäden anrichtet.
 von zehn Tagen nach Bekanntwerden der zuständigen kantonalen Behörde schriftlich melden und der Meldung die entsprechenden Beweise beilegen.
 4 Die Kantone regeln das Verfahren.
 
-Art. 20–2422
-
-20
-21
-22
-
-Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3963).
-Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3963).
-Aufgehoben durch Ziff. I der V vom 29. Okt. 2014, mit Wirkung seit 1. Jan. 2015
-(AS 2014 3963).
-
-7
-
-910.17
-
-Förderung der Landwirtschaft im Allgemeinen
+Art. 20–2430
 
 6. Abschnitt: Schlussbestimmungen
 Art. 25
@@ -532,15 +551,14 @@ Art. 26
 
 Aufhebung eines anderen Erlasses
 
-Die Ackerbaubeitragsverordnung vom 7. Dezember 199823 wird aufgehoben.
+Die Ackerbaubeitragsverordnung vom 7. Dezember 199831 wird aufgehoben.
 Art. 27
 
 Übergangsbestimmungen
 
 1 Für die Fristen der Datenerhebung und die Stichtage im Jahr 2014 gelten die Best-
 
-immungen der Ackerbaubeitragsverordnung vom 7. Dezember 199824.
-
+immungen der Ackerbaubeitragsverordnung vom 7. Dezember 199832.
 2 Bei Personengesellschaften, die im Jahr 2013 Beiträge nach der Ackerbaubei-
 
 tragsverordnung vom 7. Dezember 1998 erhalten haben, ist bis Ende 2015 das Alter
@@ -551,11 +569,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
-23
-24
+30
+31
+32
 
 8
 
+Aufgehoben durch Ziff. I der V vom 29. Okt. 2014, mit Wirkung seit 1. Jan. 2015
+(AS 2014 3963).
 [AS 1999 393 1698, 2001 250 2507, 2003 5345, 2006 885 4829, 2007 6175, 2008 3809
 5821, 2009 2575 Ziff. II 2, 2010 5855 Ziff. II 2, 2011 5297 Anhang 2 Ziff. 5]
 [AS 1999 393 1698, 2001 250 2507, 2003 5345, 2006 885 4829, 2007 6175, 2008 3809
@@ -564,7 +585,7 @@ Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 Einzelkulturbeitragsverordnung
 
 910.17
-Anhang25
+Anhang33
 (Art. 18 Abs. 1)
 
 Kürzungen der Einzelkulturbeiträge
@@ -601,8 +622,9 @@ beurteilt werden können.
 
 1.5
 
-Der Kanton oder die Kontrollstelle kann dem Bewirtschafter oder der Bewirtschafterin die Mehraufwände, die das Nachreichen von Dokumenten
-verursachen, in Rechnung stellen.
+Der Kanton oder die Kontrollstelle kann dem Bewirtschafter oder der
+Bewirtschafterin die Mehraufwände, die das Nachreichen von Dokumenten
+verursacht und die nach den Ziffern 2.4 und 2.7 anfallen, in Rechnung stellen.
 
 1.6
 
@@ -610,16 +632,11 @@ Der Kanton kann bei begründeten speziellen betrieblichen Situationen und
 wenn die Summe aller Kürzungen mehr als 20 Prozent der gesamten Einzelkulturbeiträge des betreffenden Jahres ausmacht, die Kürzungen um maximal 25 Prozent erhöhen oder reduzieren. Er eröffnet solche Entscheide dem
 BLW.
 
-1.7
-
-Erfolgen Widerhandlungen vorsätzlich oder wiederholt, so können die
-Kantone die Gewährung von Beiträgen während höchstens fünf Jahren verweigern.
-
-25
+33
 
 Eingefügt durch Ziff. II der V vom 29. Okt. 2014 (AS 2014 3963). Bereinigt gemäss
 Ziff. II der V vom 20. Mai 2015 (AS 2015 1745) und vom 18. Okt. 2017, in Kraft seit
-1. Jan. 2017 (AS 2017 6079).
+1. Jan. 2018, Ziff. 2.1 in Kraft seit 1. Jan. 2017 (AS 2017 6079).
 
 9
 
@@ -627,13 +644,18 @@ Ziff. II der V vom 20. Mai 2015 (AS 2015 1745) und vom 18. Okt. 2017, in Kraft s
 
 Förderung der Landwirtschaft im Allgemeinen
 
+1.7
+
+Erfolgen Widerhandlungen vorsätzlich oder wiederholt, so können die
+Kantone die Gewährung von Beiträgen während höchstens fünf Jahren verweigern.
+
 2
 
 Kürzungen der Beiträge
 
 2.1
 
-Die Bestimmungen nach Anhang 8 Ziffern 2.2.1–2.2.6 der Direktzahlungsverordnung vom 23. Oktober 201326 (DZV) sind anwendbar, soweit die
+Die Bestimmungen nach Anhang 8 Ziffern 2.2.1–2.2.6 der Direktzahlungsverordnung vom 23. Oktober 201334 (DZV) sind anwendbar, soweit die
 Kürzungen nicht oder nicht vollständig bei den Direktzahlungen vorgenommen werden können. Betragen die Punkte aus Wiederholungsfällen nach
 Anhang 8 Ziffer 2.2 oder 2.3 DZV 110 oder mehr, so werden im Beitragsjahr keine Einzelkulturbeiträge ausgerichtet.
 
@@ -657,19 +679,17 @@ Mangel beim Kontrollpunkt
 a. Verspätete Gesuchseinreichung: Kontrolle kann
 ordnungsgemäss durchgeführt werden
 
-26
-
-10
+2.5
 
 Kürzung oder Massnahme
 
-100 Fr.
 erste Feststellung
+100 Fr.
 erster und zweiter Wie- 200 Fr.
 derholungsfall
 ab dem dritten Wiederho- 100 % der betreffenden
-Einzelkulturbeiträge
 lungsfall
+Einzelkulturbeiträge
 
 b. Verspätete Gesuchseinreichung: Kontrolle kann
 nicht ordnungsgemäss durchgeführt werden
@@ -683,41 +703,48 @@ mangelhaft
 Frist für Ergänzung oder
 Korrektur
 
-SR 910.13
-
-910.17
-
-Einzelkulturbeitragsverordnung
-
-2.5
-
 Spezifische Angaben, Kulturen, Ernte und Verwertung
 Mangel beim Kontrollpunkt
 
 a. Kulturen mit Einzelkulturbeiträgen
 
+34
+
+10
+
+SR 910.13
+
 Kürzung
 
-Vorhandene Sorten und Korrektur auf richtige
-Kulturen stimmen nicht Angaben und zusätzlich
-500 Fr.
+Vorhandene Sorten und
+Kulturen stimmen nicht
 mit der Deklaration
 überein
-Kultur wurde nicht oder 120 % der betreffenden
-Einzelkulturbeiträge
+Kultur wurde nicht oder
 nicht im ordentlichen
 Reifezustand geerntet
+
+Korrektur auf richtige
+Angaben und zusätzlich
+500 Fr.
+120 % der betreffenden
+Einzelkulturbeiträge
+
+910.17
+
+Einzelkulturbeitragsverordnung
+
+Mangel beim Kontrollpunkt
+
+Kürzung
+
 oder es fand keine ordentliche Verwertung der
 Ernte statt (landwirtschaftliche, technische
 oder industrielle Verwertung)
-
 b. Vertrag für Zuckerlieferung Fehlender Vertrag für
 Zuckerlieferung
-Abweichende Vertragsmenge
 
 100 % der Einzelkulturbeiträge für Zuckerrüben
-Korrektur auf richtige
-Angaben
 
 c. Vertragsfläche Saatgutproduktion
 
@@ -745,6 +772,8 @@ Kürzung
 Zu tiefe Angabe
 Zu hohe Angabe
 
+2.7
+
 Korrektur auf richtige
 Angabe
 Korrektur auf richtige
@@ -753,17 +782,8 @@ Kürzung in der Höhe der
 Beitragsdifferenz (deklarierte minus richtige
 Angaben)
 
-11
-
-910.17
-2.7
-
-Förderung der Landwirtschaft im Allgemeinen
-
 Kontrolle auf dem Betrieb
 Mangel beim Kontrollpunkt
-
-2.8
 
 Kürzung
 
@@ -794,14 +814,20 @@ Andere Bereiche für
 Einzelkulturbeiträge
 
 100 % aller Einzelkulturbeiträge
+120 % der betreffenden
+Einzelkulturbeiträge
+
+11
+
+910.17
+2.8
+
+Förderung der Landwirtschaft im Allgemeinen
 
 Bewirtschaftung auf dem Betrieb
 Mangel beim Kontrollpunkt
 
 12
-
-120 % der betreffenden
-Einzelkulturbeiträge
 
 Kürzung
 
