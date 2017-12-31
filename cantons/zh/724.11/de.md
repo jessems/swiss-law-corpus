@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "724.11"
 title: "Wasserwirtschaftsgesetz"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/128458/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/128463/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22896"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ dauernd oder regelmässig von Wasser überdeckten Landoberfläche.
 zur Quelle im Sinne von Art. 704 ZGB5, sobald es auf natürliche Weise
 an die Oberfläche tritt.
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 1
 
@@ -130,7 +130,7 @@ Ersatzvornahme auf Kosten der Pflichtigen an.
 4 Die Direktion koordiniert die Hochwasserschutz- und Sanierungsmassnahmen aufgrund eines Gesamtkonzeptes, das auf die Gegebenheiten der einzelnen Gewässer, ihrer Zuflüsse und Vorfluter Rücksicht
 nimmt.13
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 3
 
@@ -174,8 +174,8 @@ Zuständigkeit
 § 17.13 1 Wasserbaubehörde des Kantons ist die Direktion.
 2 Der Regierungsrat kann einzelne Befugnisse und Aufgaben den
 Gemeinden übertragen.
-3 Wasserbaubehörde der Gemeinde ist der Gemeinderat, sofern
-die Gemeinde nicht ein anderes Organ als zuständig erklärt.
+3 Wasserbaubehörde der Gemeinde ist der Gemeindevorstand22,
+sofern die Gemeinde nicht ein anderes Organ als zuständig erklärt.
 
 Wasserbaupolizeiliche
 Bewilligung
@@ -200,9 +200,9 @@ Interesse erheblich verletzt würde.
 zuständig, wenn die Kreditbewilligung in ihrer Kompetenz liegt. Sie
 setzt überdies Projekte von Gemeinden fest. Mit der Projektfestsetzung ist das Enteignungsrecht erteilt.9
 
-§ 18 a.9 1 Der Gemeinderat legt staatliche und kommunale Pro- abis. Verfahren
-jekte für bauliche Veränderungen von Oberflächengewässern vor ihrer
-Festsetzung während 30 Tagen öffentlich auf und macht die Planauflage öffentlich bekannt. Die Projekte sind soweit darstellbar auszustecken.
+§ 18 a.9 1 Der Gemeindevorstand22 legt staatliche und kommunale abis. Verfahren
+Projekte für bauliche Veränderungen von Oberflächengewässern vor
+ihrer Festsetzung während 30 Tagen öffentlich auf und macht die Planauflage öffentlich bekannt. Die Projekte sind soweit darstellbar auszustecken.
 2 Gegen das Projekt kann innerhalb der Auflagefrist Einsprache
 erhoben werden. Die Legitimation bestimmt sich nach der Rekursund Beschwerdelegitimation gemäss Verwaltungsrechtspflegegesetz2.
 In ihren schutzwürdigen Interessen berührte Gemeinden haben ein
@@ -224,7 +224,7 @@ Einspracheverfahren verzichtet werden. In diesen Fällen sind Begehren um Projek
 7 Der Regierungsrat kann die Einzelheiten des Verfahrens durch
 Verordnung regeln.
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 5
 
@@ -303,7 +303,7 @@ die Direktion13.
 § 28. 1 Die Aufgaben der Gemeinden gemäss § 27 Abs. 1 und 2 Private Wasserkönnen von privaten Wasserversorgungsunternehmen wahrgenommen versorgungsunternehmen
 werden.
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 7
 
@@ -381,7 +381,7 @@ sind, können Vorentscheide eingeholt werden. Mit dem Gesuch sind
 die Unterlagen einzureichen, die zur Beurteilung der gestellten Fragen
 nötig sind.
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 9
 
@@ -400,9 +400,9 @@ und Planauflage
 erforderlichen Unterlagen der Direktion13 zur Vorprüfung einzureichen.
 2 Das Gesuch wird abgewiesen, wenn die Bewilligung offensichtlich
 öffentliche Interessen in untragbarer Weise beeinträchtigen würde.
-3 Nach der Vorprüfung legt der Gemeinderat auf Anordnung der
-Direktion13 das Gesuch während 30 Tagen öffentlich auf und macht die
-Planauflage öffentlich bekannt.
+3 Nach der Vorprüfung legt der Gemeindevorstand22 auf Anordnung
+der Direktion13 das Gesuch während 30 Tagen öffentlich auf und macht
+die Planauflage öffentlich bekannt.
 4 Soweit möglich kennzeichnet der Gesuchsteller das Vorhaben
 während der Dauer der Planauflage.
 5 Erfährt das Projekt durch die Gutheissung von Einsprachen eine
@@ -482,7 +482,7 @@ Anlage während der Konzessionsdauer ist die einmalige Verleihungsgebühr nur f�
 6 Bei erheblichen öffentlichen Interessen können Gebühren reduziert oder es kann ganz darauf verzichtet werden.
 7 Gebühren verjähren innert fünf Jahren seit ihrer Fälligkeit.
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 11
 
@@ -585,7 +585,7 @@ Interessen eingeschränkt werden.
 von Nutzungsrechten
 a. Im öffentlichen Interesse
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 13
 
@@ -677,7 +677,7 @@ ausgenommen sind Nutzungen für die Wasserversorgung.
 3. Übrige Nutzungen
 § 73. Die Nutzung von Wasser zu Wärme- oder Kühlzwecken, zur KonzessionsWasserversorgung, für Bewässerungen, zur Speisung von Weihern und und Bewilliweiteren Nutzungen bedarf je nach Art einer Konzession oder einer gungspflicht
 Bewilligung der Direktion13.
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 15
 
@@ -770,7 +770,7 @@ d. Das Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB) vom
 mungen dieses Gesetzes widersprechen, so lange in Kraft, bis sie durch a. Verordnungen
 neue Verordnungen ersetzt oder aufgehoben werden.
 
-1. 7. 14 - 85
+1. 1. 18 - 99
 
 17
 
@@ -852,6 +852,7 @@ ABl 2011, 1119). In Kraft seit 1. Juli 2014.
 ABl 2011, 1119). In Kraft seit 1. Juli 2014.
 21 Aufgehoben durch Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69,
 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
-1. 7. 14 - 85
+22 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
+1. 1. 18 - 99
 
 19
