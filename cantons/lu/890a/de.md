@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "890a"
 title: "Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 lang: "de"
-version: "2015-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/890a/versions/2739/show_as_json"
+version: "2018-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/890a/versions/3178/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10969"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds
 
-vom 05.11.2002 (Stand 01.01.2015)
+vom 05.11.2002 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -79,7 +79,7 @@ beschliesst:
 
 ###### § 6 \* Arbeitgeberbeitrag
 
-<sup>1</sup> Der jährlich zu entrichtende Arbeitgeberbeitrag beträgt 0,07 Promille der jährlichen AHV-pflichtigen Lohnsumme, die für die Erhebung der Beiträge für die Familienzulagen massgebend ist.
+<sup>1</sup> Der jährlich zu entrichtende Arbeitgeberbeitrag beträgt 0,05 Promille der jährlichen AHV-pflichtigen Lohnsumme, die für die Erhebung der Beiträge für die Familienzulagen massgebend ist. \*
 
 ###### § 6a \* Überweisung der Beiträge
 
@@ -120,6 +120,7 @@ G 2002 548
 | § 3 Abs. 2, d. | 23.03.2004 | 01.04.2004 | geändert | G 2004 250 |
 | Titel 2 | 23.09.2014 | 01.01.2015 | eingefügt | G 2014 354 |
 | § 6 | 23.09.2014 | 01.01.2015 | eingefügt | G 2014 354 |
+| § 6 Abs. 1 | 14.11.2017 | 01.01.2018 | geändert | G 2017-102 |
 | § 6a | 23.09.2014 | 01.01.2015 | eingefügt | G 2014 354 |
 | § 6b | 23.09.2014 | 01.01.2015 | eingefügt | G 2014 354 |
 
@@ -144,6 +145,7 @@ G 2002 548
 | 23.09.2014 | 01.01.2015 | § 6 | eingefügt | G 2014 354 |
 | 23.09.2014 | 01.01.2015 | § 6a | eingefügt | G 2014 354 |
 | 23.09.2014 | 01.01.2015 | § 6b | eingefügt | G 2014 354 |
+| 14.11.2017 | 01.01.2018 | § 6 Abs. 1 | geändert | G 2017-102 |
 
 [^1]: SRL Nr. 890
 [^2]: SR 837.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
