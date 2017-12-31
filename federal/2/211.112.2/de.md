@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Zivilstandsverordnung vom 28. April 2004 (ZStV)"
 short: "ZStV"
 lang: "de"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20170701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20170701-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zivilstandsverordnung
 211.112.2
 
 (ZStV)
-vom 28. April 2004 (Stand am 1. Juli 2017)
+vom 28. April 2004 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 40, 43a, 44 Absatz 2, 45a Absatz 3, 48, 103 und Schlusstitel
@@ -1872,8 +1872,8 @@ Erwerb und Verlust des Schweizer Bürgerrechts;
 
 c.113 Namensänderung (Art. 30 Abs. 1 ZGB);
 d.114 Namensänderung mit Bürgerrechtsänderung (Art. 271 Abs. 2 ZGB);
-e.115 Bürgerrechtsfeststellung (Art. 49 Abs. 1 des Bürgerrechtsgesetzes vom
-29. Sept. 1952116).
+e.115 Bürgerrechtsfeststellung (Art. 43 Abs. 1 des Bürgerrechtsgesetzes vom
+20. Juni 2014116).
 
 109
 110
@@ -1882,6 +1882,7 @@ e.115 Bürgerrechtsfeststellung (Art. 49 Abs. 1 des Bürgerrechtsgesetzes vom
 113
 114
 115
+
 116
 
 Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
@@ -1896,8 +1897,9 @@ Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6463).
 Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6463).
-Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3061).
+Eingefügt durch Ziff. I der V vom 4. Juni 2010 (AS 2010 3061). Fassung gemäss Anhang
+Ziff. II 4 der Bürgerrechtsverordnung vom 17. Juni 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 2577).
 SR 141.0
 
 27
