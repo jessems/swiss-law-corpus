@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "702.422"
 title: "Verordnung zum Schutze des Lützelsees, des Seeweidsees und des Uetzikerrietes"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/702.422-071.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/702.422-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21805"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -155,11 +155,13 @@ In diese Zone fallen alle Waldparzellen ohne Rücksicht auf die Eigentumsverhäl
 
 ###### § 18
 
-Bewilligungsgesuche sind mit den nötigen Unterlagen, bei Bauten unter Beilage eines Situationsplanes, der Grundriss- und Fassadenpläne sowie eines Beschriebes der für die äussere Gestaltung zur Verwendung kommenden Materialien und Farben, dem Gemeinderat Hombrechtikon einzureichen, der sie mit seiner Stellungnahme an die Direktion der öffentlichen Bauten weiterleitet.
+Bewilligungsgesuche sind mit den nötigen Unterlagen, bei Bauten unter Beilage eines Situationsplanes, der Grundriss- und Fassadenpläne sowie eines Beschriebes der für die äussere Gestaltung zur Verwendung kommenden Materialien und Farben, dem Gemeindevorstand[^4]
+
+Hombrechtikon einzureichen, der sie mit seiner Stellungnahme an die Direktion der öffentlichen Bauten weiterleitet.
 
 ###### § 19
 
-Die geplanten Massnahmen dürfen erst in Angriff genommen werden, wenn die schriftliche Zustimmung der Direktion der öffentlichen Bauten, bzw. eine Rodungsbewilligung des Regierungsrates vorliegt.
+Die geplanten Massnahmen dürfen erst in Angriff genommen werden, wenn die schriftliche Zustimmung der Direktion der öffentlichen Bauten bzw. eine Rodungsbewilligung des Regierungsrates vorliegt.
 
 # VII. Schlussbestimmungen
 
@@ -175,7 +177,7 @@ Gegen alle gestützt auf diese Verordnung erlassenen Verfügungen der Direktion 
 
 <sup>1</sup> Bei Übertretung der Vorschriften dieser Verordnung kann die Direktion der öffentlichen Bauten Wiederherstellung des früheren Zustandes verlangen. Wird einem solchen Befehl keine Folge gegeben, so ist die Direktion der öffentlichen Bauten berechtigt, die notwendigen Massnahmen auf Kosten des Fehlbaren durchführen zu lassen.
 
-<sup>2</sup> Daneben können Übertretungen der Vorschriften dieser Verordnung mit Busse[^4] bis auf Fr. 1000 bestraft werden, sofern nicht die Bestimmungen des Strafgesetzbuches[^5] zur Anwendung gelangen.
+<sup>2</sup> Daneben können Übertretungen der Vorschriften dieser Verordnung mit Busse[^5] bis auf Fr. 1000 bestraft werden, sofern nicht die Bestimmungen des Strafgesetzbuches[^6] zur Anwendung gelangen.
 
 ###### § 23
 
@@ -188,5 +190,6 @@ Diese Verordnung tritt mit ihrer Veröffentlichung im Amtsblatt in Kraft.
 [^1]: OS 42, 565 und GS V, 219.
 [^2]: LS 230.
 [^3]: Fassung gemäss RRB vom 8. Juli 1998 (OS 54, 638). In Kraft seit 1. August 1998.
-[^4]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 809; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^5]: SR 311.0.
+[^4]: Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
+[^5]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 809; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^6]: SR 311.0.
