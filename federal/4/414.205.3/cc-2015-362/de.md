@@ -4,33 +4,33 @@ sr: "414.205.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/362"
 title: "Verordnung des Hochschulrates vom 28. Mai 2015 für die Akkreditierung im Hochschulbereich (Akkreditierungsverordnung HFKG)"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-362-20150701-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-362-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Richtlinien des Hochschulrates
-für die Akkreditierung im Hochschulbereich
+Verordnung des Hochschulrates
+über die Akkreditierung im Hochschulbereich
 
 414.205.3
 
-(Akkreditierungsrichtlinien HFKG)
-vom 28. Mai 2015 (Stand am 1. Juli 2015)
+(Akkreditierungsverordnung HFKG)1
+vom 28. Mai 2015 (Stand am 1. Januar 2018)
 
 Der Hochschulrat,
 gestützt auf Artikel 30 Absatz 2 des Hochschulförderungs- und
--koordinationsgesetzes vom 30. September 20111 (HFKG)
+-koordinationsgesetzes vom 30. September 20112 (HFKG)
 und auf Artikel 2 Absatz 2 Buchstabe b Ziffer 1 der Vereinbarung vom
-26. Februar 20152 zwischen dem Bund und den Kantonen über die Zusammenarbeit
+26. Februar 20153 zwischen dem Bund und den Kantonen über die Zusammenarbeit
 im Hochschulbereich,
-erlässt folgende Richtlinien:
+verordnet:4
 
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 1
 
 Gegenstand
 
-Diese Richtlinien konkretisieren die Voraussetzungen für die institutionelle Akkreditierung nach Artikel 30 HFKG und für die Programmakkreditierung nach Artikel 31 HFKG. Sie legen fest:
+Diese Verordnung5 konkretisiert die Voraussetzungen für die institutionelle Akkreditierung nach Artikel 30 HFKG und für die Programmakkreditierung nach Artikel 31 HFKG. Sie legt fest:
 a.
 
 die Voraussetzungen für die Zulassung zum Akkreditierungsverfahren;
@@ -39,22 +39,43 @@ b.
 
 die Voraussetzungen für die institutionelle Akkreditierung und die Programmakkreditierung und die Wirkungen der institutionellen Akkreditierung;
 
-c.
-
-das Akkreditierungsverfahren;
-
+c.6 das Verfahren der erstmaligen Akkreditierung;
 d.
-
-die in den Verfahren anzuwendenden Qualitätsstandards.
-
 Art. 2
 
+die in den Verfahren anzuwendenden Qualitätsstandards.
 Studienprogramme
 
-Als Studienprogramme im Sinne dieser Richtlinien gelten:
+Als Studienprogramme im Sinne dieser Verordnung gelten:
 a.
 
-Bachelor-Studienprogramme im Umfang von 180 ECTS3-Punkten;
+Bachelor-Studienprogramme im Umfang von 180 ECTS7-Punkten;
+
+AS 2015 1877
+1
+Fassung gemäss Ziff. I der V des Hochschulrats vom 23. Nov. 2017, in Kraft seit
+1. Jan. 2018 (AS 2017 7375).
+2
+SR 414.20
+3
+SR 414.205
+4
+Fassung gemäss Ziff. I der V des Hochschulrats vom 23. Nov. 2017, in Kraft seit
+1. Jan. 2018 (AS 2017 7375).
+5
+Ausdruck gemäss Ziff. I der V des Hochschulrats vom 23. Nov. 2017, in Kraft seit
+1. Jan. 2018 (AS 2017 7375). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+6
+Fassung gemäss Ziff. I der V des Hochschulrats vom 23. Nov. 2017, in Kraft seit
+1. Jan. 2018 (AS 2017 7375).
+7
+ECTS = European Credit Transfer System
+
+1
+
+414.205.3
+
+Hochschule
 
 b.
 
@@ -68,24 +89,11 @@ d.
 
 Studienprogramme, deren Akkreditierung nach HFKG in einem Spezialgesetz vorgesehen ist.
 
-AS 2015 1877
-1
-SR 414.20
-2
-SR 414.205
-3
-ECTS = European Credit Transfer System
-
-1
-
-414.205.3
 Art. 3
-
-Hochschule
 
 Akkreditierungsagenturen
 
-1 Als Akkreditierungsagentur im Sinne dieser Richtlinien gelten die Schweizerische
+1 Als Akkreditierungsagentur im Sinne dieser Verordnung gelten die Schweizerische
 
 Agentur für Akkreditierung und Qualitätssicherung sowie weitere vom Schweizerischen Akkreditierungsrat (Akkreditierungsrat) anerkannte in- oder ausländische
 Agenturen.
@@ -108,6 +116,9 @@ Institutionelle Akkreditierung
 Hochschule oder eine andere Institution des Hochschulbereichs wird zur
 institutionellen Akkreditierung zugelassen, wenn sie die folgenden Voraussetzungen
 erfüllt:
+
+2
+
 a.
 
 Sie gewährleistet die Freiheit und die Einheit von Lehre und Forschung.
@@ -143,6 +154,10 @@ g.
 
 Eine Kohorte ihrer Studierenden hat ein Studienprogramm absolviert.
 
+Akkreditierungsverordnung HFKG
+
+414.205.3
+
 h.
 
 Sie verfügt über die Ressourcen, ihre Tätigkeit langfristig aufrechtzuerhalten
@@ -157,12 +172,6 @@ Sie ist eine juristische Person in der Schweiz.
 
 Prüfung der Voraussetzungen nach Absatz 1 zum Verfahren der institutionellen
 Akkreditierung zugelassen, wenn sie eine der folgenden Voraussetzungen erfüllt:
-2
-
-Akkreditierungsrichtlinien HFKG
-
-414.205.3
-
 a.
 
 Sie ist gestützt auf das HFKG bereits institutionell akkreditiert.
@@ -173,8 +182,8 @@ Sie ist vor Inkrafttreten des HFKG durch Bundesrecht geschaffen worden.
 
 c.
 
-Sie war nach dem Universitätsförderungsgesetz vom 8. Oktober 19994
-(UFG) oder nach dem Fachhochschulgesetzes vom 6. Oktober 19955
+Sie war nach dem Universitätsförderungsgesetz vom 8. Oktober 19998
+(UFG) oder nach dem Fachhochschulgesetzes vom 6. Oktober 19959
 (FHSG) als beitragsberechtigt anerkannt (Art. 75 Abs. 2 HFKG).
 
 d.
@@ -202,6 +211,10 @@ Eine Kohorte ihrer Studierenden hat das Studienprogramm absolviert.
 
 Standards wie für andere Studienprogramme. Sie werden zur Programmakkreditierung zugelassen, wenn die beantragende Hochschule oder andere Institution des
 Hochschulbereichs:
+
+8
+9
+
 a.
 
 den Titel verleiht; und
@@ -209,6 +222,17 @@ den Titel verleiht; und
 b.
 
 die Verantwortung für die Qualität des Studienprogramms übernimmt.
+
+[AS 2000 948, 2003 187 Anhang Ziff. II 3, 2004 2013, 2007 5779 Ziff. II 5, 2008 307
+3437 Ziff. II 18, 2012 3655 Ziff. I 10, 2011 5871. AS 2014 4103 Anhang Ziff. I 1]
+[AS 1996 2588, 2002 953, 2005 4635, 2006 2197 Anhang Ziff. 37, 2012 3655 Ziff. I 11.
+AS 2014 4103 Anhang Ziff. I 2]
+
+3
+
+414.205.3
+
+Hochschule
 
 3. Abschnitt:
 Voraussetzungen für die institutionelle Akkreditierung und die
@@ -225,22 +249,9 @@ Programmakkreditierung
 Studienprogramme akkreditierter Hochschulen oder anderer Institutionen des Hochschulbereichs nach HFKG werden akkreditiert, wenn sie:
 a.
 
-4
-5
-
 die Qualitätsstandards nach Artikel 23 erfüllen; und
 
-[AS 2000 948, 2003 187 Anhang Ziff. II 3, 2004 2013, 2007 5779 Ziff. II 5, 2008 307
-3437 Ziff. II 18, 2012 3655 Ziff. I 10, 2011 5871. AS 2014 4103 Anhang Ziff. I 1]
-[AS 1996 2588, 2002 953, 2005 4635, 2006 2197 Anhang Ziff. 37, 2012 3655 Ziff. I 11.
-AS 2014 4103 Anhang Ziff. I 2]
-
-3
-
-414.205.3
 b.
-
-Hochschule
 
 gegebenenfalls die in einem Spezialgesetz festgelegten weiteren Voraussetzungen erfüllen.
 
@@ -254,7 +265,9 @@ Antrag entsprechend akkreditiert als Universität, universitäres Institut, Fach
 
 Fachhochschule das Bezeichnungsrecht für die pädagogische Hochschule im Rahmen der institutionellen Akkreditierung der Fachhochschule.
 
-5. Abschnitt: Akkreditierungsverfahren
+5. Abschnitt: Verfahren der erstmaligen Akkreditierung10
+Art. 8a11
+Die Bestimmungen dieses Abschnitts regeln das Verfahren der erstmaligen Akkreditierung.
 Art. 9
 
 Allgemeine Bestimmungen
@@ -262,6 +275,20 @@ Allgemeine Bestimmungen
 1 Gegenstand des Akkreditierungsverfahrens ist das Qualitätssicherungssystem der
 
 Hochschule oder der anderen Institution des Hochschulbereichs.
+10
+11
+
+4
+
+Fassung gemäss Ziff. I der V des Hochschulrats vom 23. Nov. 2017, in Kraft seit
+1. Jan. 2018 (AS 2017 7375).
+Eingefügt durch Ziff. I der V des Hochschulrats vom 23. Nov. 2017, in Kraft seit
+1. Jan. 2018 (AS 2017 7375).
+
+Akkreditierungsverordnung HFKG
+
+414.205.3
+
 2 Die Hochschule oder die andere Institution des Hochschulbereichs bezieht unter
 
 Berücksichtigung ihrer organisatorischen Eigenheiten alle ihre repräsentativen
@@ -277,7 +304,7 @@ terstudienprogramm im gleichen Verfahren akkreditiert werden.
 
 der Akkreditierung nach HFKG können zusammen mit Verfahren
 anderer Akkreditierungsagenturen oder -organisationen durchgeführt werden, wenn
-dabei alle Qualitätsstandards dieser Richtlinien berücksichtigt werden.
+dabei alle Qualitätsstandards dieser Verordnung berücksichtigt werden.
 
 6 Die
 
@@ -291,13 +318,7 @@ Eingabe des Gesuchs und Entscheid auf Eintreten
 1 Für die institutionelle Akkreditierung reicht die Hochschule oder die andere Insti-
 
 tution des Hochschulbereichs ein begründetes Gesuch beim Akkreditierungsrat ein.
-Sind die Voraussetzungen nach Artikel 4 erfüllt, so entscheidet der Akkreditierungsrat auf Eintreten und leitet die Unterlagen zur Prüfung an die Akkreditierungsagen4
-
-Akkreditierungsrichtlinien HFKG
-
-414.205.3
-
-tur weiter. Sind sie nicht erfüllt, so trifft der Akkreditierungsrat einen Nichteintretensentscheid.
+Sind die Voraussetzungen nach Artikel 4 erfüllt, so entscheidet der Akkreditierungsrat auf Eintreten und leitet die Unterlagen zur Prüfung an die Akkreditierungsagentur weiter. Sind sie nicht erfüllt, so trifft der Akkreditierungsrat einen Nichteintretensentscheid.
 2 Für die Programmakkreditierung reicht die Hochschule oder die andere Institution
 
 des Hochschulbereichs ein begründetes Gesuch bei der Akkreditierungsagentur ein.
@@ -327,6 +348,12 @@ Externe Begutachtung
 1 Eine Gutachtergruppe prüft auf der Grundlage des Selbstbeurteilungsberichts und
 
 einer Vor-Ort-Visite, ob die Hochschule oder die andere Institution des Hochschulbereichs oder der Studiengang die Qualitätsstandards erfüllt.
+5
+
+414.205.3
+
+Hochschule
+
 2 Sie führt anlässlich der Vor-Ort-Visite Gespräche mit allen repräsentativen Grup-
 
 pen, die durch das Verfahren betroffen sind.
@@ -356,17 +383,12 @@ gruppe ein.
 
 des Akkreditierungsgesuchs notwendigen nationalen und internationalen Erfahrungen und Fachkenntnisse verfügt. Der Typ, das Profil, die Grösse und weitere spezifische Merkmale der Hochschule oder der anderen Institution des Hochschulbereichs
 sind dabei zu berücksichtigen.
-
-5
-
-414.205.3
-
-Hochschule
-
 3 In der Zusammensetzung der Gutachtergruppe werden das Geschlecht, das Alter
 
 und die Herkunft berücksichtigt. Die Gutachterinnen und Gutachter müssen unabhängig und unbefangen sein.
 4 Für die Zusammensetzung der Gutachtergruppe gilt überdies Folgendes:
+
+6
 
 a.
 
@@ -392,12 +414,16 @@ von grundständigen Studiengängen (Bachelor- und Masterstudiengänge)
 muss ein Mitglied der Gutachtergruppe aus dem Kreis der Studierenden
 kommen.
 
+Akkreditierungsverordnung HFKG
+
+414.205.3
+
 5 Die Akkreditierungsagentur hört die Hochschule oder die andere Institution des
 
 Hochschulbereichs bezüglich der Zusammensetzung und des Profils der Gutachtergruppe an, bevor sie die Gutachtergruppe einsetzt.
 6 Für die Mitglieder der Gutachtergruppe gilt Artikel 10 des Verwaltungsverfahrens-
 
-gesetzes vom 20. Dezember 19686 über den Ausstand.
+gesetzes vom 20. Dezember 196812 über den Ausstand.
 Art. 14
 
 Akkreditierungsantrag der Akkreditierungsagentur und
@@ -413,20 +439,9 @@ Bericht der Gutachtergruppe und zum Akkreditierungsantrag der Akkreditierungsage
 3 Die
 
 Akkreditierungsagentur unterbreitet ihren Akkreditierungsantrag zusammen
-mit dem Selbstbeurteilungsbericht, dem Bericht der Gutachtergruppe und der Stel-
-
-6
-
-6
-
-SR 172.021
-
-Akkreditierungsrichtlinien HFKG
-
-414.205.3
-
-lungnahme der Hochschule oder der anderen Institution des Hochschulbereichs dem
+mit dem Selbstbeurteilungsbericht, dem Bericht der Gutachtergruppe und der Stellungnahme der Hochschule oder der anderen Institution des Hochschulbereichs dem
 Akkreditierungsrat zur Entscheidung.
+
 4 Der Akkreditierungsrat prüft, ob der Antrag als Entscheidgrundlage geeignet ist;
 
 gegebenenfalls weist er den Antrag an die Akkreditierungsagentur zurück.
@@ -463,7 +478,17 @@ sowie die Akkreditierungsagentur über seinen Entscheid.
 Akkreditierungsentscheide sind gemäss Artikel 65 Absatz 2 HFKG nicht
 anfechtbar. Die Hochschule oder die andere Institution des Hochschulbereichs kann
 ein Wiedererwägungsgesuch beim Akkreditierungsrat einreichen.
+
+12
+
+SR 172.021
+
+7
+
+414.205.3
 Art. 16
+
+Hochschule
 
 Rückzug des Gesuchs
 
@@ -487,13 +512,7 @@ Verwaltungsmassnahmen
 Sind die Voraussetzungen für die Akkreditierung nicht mehr erfüllt oder werden die
 mit dem Entscheid verknüpften Auflagen nicht innerhalb der festgelegten Frist
 erfüllt, so trifft der Akkreditierungsrat Massnahmen nach Artikel 64 HFKG.
-
-7
-
-414.205.3
 Art. 19
-
-Hochschule
 
 Geltungsdauer der Akkreditierung
 
@@ -525,7 +544,14 @@ einem angemessenen Verhältnis zu den angestrebten Zielen stehen.
 
 Qualitätssicherungssystem sieht die Überprüfung seiner Wirkung und die
 Umsetzung von Korrekturmassnahmen vor.
+
+8
+
+Akkreditierungsverordnung HFKG
+
 Art. 22
+
+414.205.3
 
 Qualitätsstandards für die institutionelle Akkreditierung
 
@@ -543,30 +569,24 @@ Qualitätsstandards für die Programmakkreditierung
 Die Qualitätsstandards für die Programmakkreditierung umfassen die Standards,
 gruppiert in vier Bereiche, nach Anhang 2.
 
-8
-
-Akkreditierungsrichtlinien HFKG
-
-414.205.3
-
 7. Abschnitt: Schlussbestimmungen
 Art. 24
 
 Übergangsbestimmung
 
 Die Hochschulen und die anderen Institutionen des Hochschulbereichs, die nach
-UFG7 oder FHSG8 als beitragsberechtigt anerkannt waren, können die Studienprogramme, deren Akkreditierung nach HFKG im Medizinalberufegesetz vom 23. Juni
-20069 vorgesehen ist, oder die Fachhochschulstudiengänge im Fachbereich Gesundheit längstens bis zum 31. Dezember 2022 akkreditieren lassen, auch wenn sie die
-Voraussetzungen nach Artikel 5 Absatz 1 Buchstabe a nicht erfüllen.
+UFG13 oder FHSG14 als beitragsberechtigt anerkannt waren, können die Studienprogramme, deren Akkreditierung nach HFKG im Medizinalberufegesetz vom 23. Juni
+200615 vorgesehen ist, oder die Fachhochschulstudiengänge im Fachbereich Gesundheit längstens bis zum 31. Dezember 2022 akkreditieren lassen, auch wenn sie
+die Voraussetzungen nach Artikel 5 Absatz 1 Buchstabe a nicht erfüllen.
 Art. 25
 
 Inkrafttreten
 
-Diese Richtlinien treten am 1. Juli 2015 in Kraft.
+Diese Verordnung tritt am 1. Juli 2015 in Kraft.
 
-7
-8
-9
+13
+14
+15
 
 [AS 2000 948, 2003 187 Anhang Ziff. II 3, 2004 2013, 2007 5779 Ziff. II 5, 2008 307
 3437 Ziff. II 18, 2012 3655 Ziff. I 10, 2011 5871. AS 2014 4103 Anhang Ziff. I 1]
@@ -630,19 +650,18 @@ auf die sich die Hochschule oder die andere Institution des Hochschulbereichs st
 
 Das Qualitätssicherungssystem erlaubt sicherzustellen, dass die repräsentativen Gruppen der Hochschule oder der anderen Institution des Hochschulbereichs ein angemessenes Mitwirkungsrecht haben und über Rahmenbedingungen verfügen, die ihnen ein unabhängiges Funktionieren ermöglichen.
 
-2.4
-
-Die Hochschule oder die andere Institution des Hochschulbereichs berücksichtigt, dass die Aufgaben im Einklang mit einer wirtschaftlich, sozial und
-ökologisch nachhaltigen Entwicklung erfüllt werden. Das Qualitätssiche-
-
 10
 
-Akkreditierungsrichtlinien HFKG
+Akkreditierungsverordnung HFKG
 
 414.205.3
 
-rungssystem erlaubt sicherzustellen, dass sich die Hochschule oder die andere Institution des Hochschulbereichs in diesem Bereich Ziele setzt und diese
+2.4
+
+Die Hochschule oder die andere Institution des Hochschulbereichs berücksichtigt, dass die Aufgaben im Einklang mit einer wirtschaftlich, sozial und
+ökologisch nachhaltigen Entwicklung erfüllt werden. Das Qualitätssicherungssystem erlaubt sicherzustellen, dass sich die Hochschule oder die andere Institution des Hochschulbereichs in diesem Bereich Ziele setzt und diese
 auch umsetzt.
+
 2.5
 
 Zur Erfüllung ihrer Aufgaben fördert die Hochschule oder die andere Institution des Hochschulbereichs für das Personal und die Studierenden die Chancengleichheit und die tatsächliche Gleichstellung von Mann und Frau. Das
@@ -689,17 +708,16 @@ Das Qualitätssicherungssystem erlaubt sicherzustellen, dass das gesamte
 Personal entsprechend dem Typ und den spezifischen Merkmalen der Hochschule oder der anderen Institution des Hochschulbereichs qualifiziert ist. Es
 sieht zu diesem Zweck eine regelmässige Evaluation des Personals vor.
 
+11
+
+414.205.3
 4.3
+
+Hochschule
 
 Das Qualitätssicherungssystem erlaubt sicherzustellen, dass die Hochschule
 oder die andere Institution des Hochschulbereichs die Laufbahnentwicklung
 des gesamten Personals und insbesondere des wissenschaftlichen Nachwuchses unterstützt.
-
-11
-
-414.205.3
-
-Hochschule
 
 5. Bereich: Interne und externe Kommunikation
 5.1
@@ -715,7 +733,7 @@ den von ihr angebotenen Studienprogrammen und Abschlüssen.
 
 12
 
-Akkreditierungsrichtlinien HFKG
+Akkreditierungsverordnung HFKG
 
 414.205.3
 Anhang 2

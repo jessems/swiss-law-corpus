@@ -4,8 +4,8 @@ sr: "414.205.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/362"
 title: "Verordnung des Hochschulrates vom 28. Mai 2015 für die Akkreditierung im Hochschulbereich (Akkreditierungsverordnung HFKG)"
 lang: "en"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20150701/en/pdf-a/fedlex-data-admin-ch-eli-cc-2015-362-20150701-en-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2015-362-20180101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,24 +13,27 @@ format: "pdf"
 English is not an official language of the Swiss Confederation. This translation is
 provided for information purposes only and has no legal force.
 
-Guidelines of the Higher Education Council
-for accreditation within the higher education sector
-(HEdA Accreditation Guidelines)
-of 28 May 2015 (status on 1 July 2015)
+Ordinance of the Higher Education Council on
+Accreditation within the Higher Education Sector
+(HEdA Accreditation Ordinance)1
+of 28 May 2015 (status on 1 January 2018)
 
 The Higher Education Council,
 on the basis of Article 30 paragraph 2 of the Higher Education Act of 30 September
-20111 (HEdA) and Article 2 paragraph 2 letter b number 1 of the Federal-Cantonal
-Agreement of 26 February 20152 on Cooperation in Higher Education
-issues the following guidelines:
+20112 (HEdA) and Article 2 paragraph 2 letter b number 1 of the Federal-Cantonal
+Agreement of 26 February 20153 on Cooperation in Higher Education
+ordains;4
 
-Section 1: General Provisions
+Section 1
+
+General Provisions
+
 Art. 1
 
 Object
 
-These Guidelines specify the conditions for institutional accreditation under Article
-30 HEdA and programme accreditation under Article 31 HEdA. They establish:
+This Ordinance5 specifies the conditions for institutional accreditation under Article
+30 HEdA and programme accreditation under Article 31 HEdA. It establishes:
 a.
 
 the admission requirements for accreditation procedures;
@@ -39,58 +42,66 @@ b.
 
 the conditions for institutional accreditation and programme accreditation;
 
-c.
-
-the accreditation procedure;
-
+c.6 the procedure for first-time accreditation;
 d.
-
-the quality standards to be applied in the procedures.
-
 Art. 2
 
+the quality standards to be applied in the procedures.
 Study programmes
 
-The following are considered study programmes under these Guidelines:
-a.
-
-Bachelor’s study programmes ranging up to 180 ECTS3 points;
-
-b.
-
-Master’s study programmes ranging from 90 to 120 ECTS points;
-
+The following are considered study programmes under this Ordinance:
 c.
 
-continuing education study programmes ranging up to at least 60 ECTS
-points;
-
-d.
-
-study programmes whose accreditation under HEdA is provided for in a special act.
+Bachelor’s study programmes ranging up to 180 ECTS7 points;
 
 AS 2015 1877
 1
-SR 414.20
+Amended by No. I of the Ordinance of 23 Nov. 2017 of the Higher Education Council, in
+force since 1 Jan. 2018 (AS 2017 7375).
 2
-SR 414.205
+SR 414.20
 3
+SR 414.205
+4
+Amended by No. I of the Ordinance of 23 Nov. 2017 of the Higher Education Council, in
+force since 1 Jan. 2018 (AS 2017 7375).
+5
+Term in accordance with No. I of the Ordinance of 23 Nov. 2017 of the Higher Education
+Council, in force since 1 Jan. 2018 (AS 2017 7375). The new term is used throughout the
+Ordinance.
+6
+Amended by No. I of the Ordinance of 23 Nov. 2017 of the Higher Education Council, in
+force since 1 Jan. 2018 (AS 2017 7375).
+7
 ECTS = European Credit Transfer System
 
 1
 
 414.205.3
-Art. 3
 
 University
 
+d.
+
+Master’s study programmes ranging from 90 to 120 ECTS points;
+
+e.
+
+continuing education study programmes ranging up to at least 60 ECTS
+points;
+
+f.
+
+study programmes whose accreditation under HEdA is provided for in a special act.
+
+Art. 3
+
 Accreditation agencies
 
-1 An
+1 An accreditation agency under this Ordinance is considered to be the Swiss Agency
 
-accreditation agency under these Guidelines is considered to be the Swiss
-Agency of Accreditation and Quality Assurance as well as other Swiss or foreign
-agencies recognised by the Swiss Accreditation Council.
+of Accreditation and Quality Assurance as well as other Swiss or foreign agencies
+recognised by the Swiss Accreditation Council.
 2
 
 Accreditation agencies implement accreditation procedures under Article 32
@@ -98,7 +109,10 @@ HEdA.
 
 3 The requirements and procedure for recognising other Swiss and foreign accreditation agencies is defined by the Accreditation Council in its own guidelines.
 
-Section 2: Admission Requirements for the Accreditation Procedure
+Section 2
+
+Admission Requirements for the Accreditation Procedure
+
 Art. 4
 
 Institutional accreditation
@@ -108,6 +122,9 @@ Institutional accreditation
 education institutions or other institutions within the higher education
 sector shall be admitted for institutional accreditation if they meet the following
 requirements:
+
+2
+
 a.
 
 they respect the principles of freedom and the unity of teaching and research;
@@ -152,13 +169,13 @@ i.
 
 they are legal entities in Switzerland.
 
-2 Higher
+HEdA Accreditation Ordinance
 
-education institutions or other institutions within the higher education
+414.205.3
+
+2 Higher education institutions or other institutions within the higher education
 sector shall be admitted for the institutional accreditation procedure without an
 examination under paragraph 1 if they meet one of following requirements:
-
-2
 
 a.
 
@@ -168,15 +185,11 @@ b.
 
 they were created under federal law before HEdA came into force; or
 
-HEdA Accreditation Guidelines
-
-414.205.3
-
 c.
 
 they were recognised as authorised for contributions based on the University
-Funding Act of 8 October 19994 (UFundA) and the Universities of Applied
-Sciences Act of 6 October 19955 (UASA) before HEdA came into force
+Funding Act of 8 October 19998 (UFundA) and the Universities of Applied
+Sciences Act of 6 October 19959 (UASA) before HEdA came into force
 (Art. 75 para. 2 HEdA); or
 
 d.
@@ -212,7 +225,8 @@ b.
 
 assumes responsibility for the quality of the study programme.
 
-Section 3: Requirements for Institutional Accreditation and
+Section 3
+Requirements for Institutional Accreditation and
 Programme Accreditation
 Art. 6
 
@@ -225,17 +239,8 @@ Art. 7
 Programme accreditation
 
 The study programme of an accredited higher education institution or other institution within the higher education sector under HEdA is accredited if it fulfils:
-
-4
-5
-
-a.
-
-the quality standards under Article 23; and
-
-b.
-
-any other standards that may be set by special acts.
+8
+9
 
 AS 2000 948, 2003 187 Annex No II 3, 2004 2013, 2007 5779 No II 5, 2008 307 3437
 No II 18, 2012 3655 No I 10, 2011 5871. AS 2014 4103 Annex No I 1]
@@ -248,7 +253,18 @@ AS 2014 4103 Annex No I 2]
 
 University
 
-Section 4: Effects of Institutional Accreditation
+a.
+
+the quality standards under Article 23; and
+
+b.
+
+any other standards that may be set by special acts.
+
+Section 4
+
+Effects of Institutional Accreditation
+
 Art. 8
 1 The higher education institution or other institution within the higher education
 
@@ -256,7 +272,6 @@ sector shall be accredited in accordance with its application as a university, a
 institute within a university, a university of applied sciences, an institute within a
 university of applied sciences or a university of teacher education.
 2 The accredited higher education institution or other institution within the higher
-
 education sector shall comply with the right to use reserved designations in accordance with Article 29 HEdA.
 3 If a university of teacher education is part of a university of applied sciences, the
 
@@ -264,7 +279,12 @@ university of applied sciences is entitled to use the reserved designation for t
 university of teacher education in the context of institutional accreditation of the
 university of applied sciences.
 
-Section 5: Accreditation Procedure
+Section 5
+
+Procedure for First-time Accreditation10
+
+Art. 8a11
+The provisions of this Section set out the procedure for first-time accreditation.
 Art. 9
 
 General provisions
@@ -282,10 +302,24 @@ more than three years old.
 4 A Bachelor’s study programme may be accredited with the corresponding consecu-
 
 tive Master’s study programme in the same procedure.
-5 Accreditation procedures under HEdA may be carried out with the procedures of
 
-other accreditation agencies or organisations if all the quality standards of these
-guidelines are thereby taken into consideration.
+10
+11
+
+4
+
+Amended by No. I of the Ordinance of 23 Nov. 2017 of the Higher Education Council, in
+force since 1 Jan. 2018 (AS 2017 7375).
+Inserted by No. I of the Ordinance of 23 Nov. 2017 of the Higher Education Council, in
+force since 1 Jan. 2018 (AS 2017 7375).
+
+HEdA Accreditation Ordinance
+
+414.205.3
+
+5 Accreditation procedures under HEdA may be carried out with the procedures of
+other accreditation agencies or organisations if all the quality standards of this
+Ordinance are thereby taken into consideration.
 6 The higher education institution or other institution within the higher education
 
 sector selects an agency from agencies recognised by the Accreditation Council to
@@ -298,13 +332,6 @@ Filing of the application and decision on admission
 
 within the higher education sector shall file a well-founded application to the Accreditation Council. If the requirements are fulfilled in accordance with Article 4,
 the Accreditation Council decides on admission and transmits the application to the
-
-4
-
-HEdA Accreditation Guidelines
-
-414.205.3
-
 accreditation agency for the assessment. If the requirements are not fulfilled, the
 Accreditation Council makes a non-admission decision.
 2 For programme accreditation, the higher education institution or other institution
@@ -346,6 +373,12 @@ a.
 an assessment of the quality assurance system of the higher education institution or other institution within the higher education sector, on the basis of
 the quality standards;
 
+5
+
+414.205.3
+
+University
+
 b.
 
 if required, suggestions for recommendations and conditions for further development of the quality assurance system;
@@ -366,12 +399,6 @@ assessment.
 national and international experience and expertise to assess the accreditation application. The type, profile, size and other specific features of the higher education
 institution or other institution within the higher education sector are thereby taken
 into account.
-5
-
-414.205.3
-
-University
-
 3 Gender, age and origins shall be taken into account in the composition of the group
 
 of experts. Experts must be independent and impartial.
@@ -403,10 +430,22 @@ student body.
 5 Before it sets up the group of experts, the accreditation agency shall listen to the
 
 views of the higher education institution or other institution within the higher education sector regarding the composition and profile of the group of experts.
-6 The rules in Article 10 of the Administrative Procedure Act of 20 December 19686
+6
 
-on recusal apply to members of the group of experts.
+The rules in Article 10 of the Administrative Procedure Act of 20 December
+196812 on recusal apply to members of the group of experts.
+
+12
+
+6
+
+SR 172.021
+
+HEdA Accreditation Ordinance
+
 Art. 14
+
+414.205.3
 
 The accreditation proposal of the accreditation agency and statement
 of the higher education institution or other institution within the
@@ -424,16 +463,6 @@ agency’s accreditation proposal.
 
 accreditation agency shall submit its accreditation proposal with the selfassessment report, report of the group of experts and statement of the higher education institution or other institution within the higher education sector to the Accreditation Council for a decision.
 
-6
-
-6
-
-SR 172.021
-
-HEdA Accreditation Guidelines
-
-414.205.3
-
 4 The Accreditation Council shall check whether the proposal is suitable as the basis
 
 for a decision. If necessary the proposal shall be returned to the accreditation agency.
@@ -446,8 +475,9 @@ Accreditation decision
 programme accreditation on the accreditation agency’s proposal, the self-assessment
 report, the report of the group of experts and the statement of the higher education
 institution or other institution within the higher education sector.
-2 The Accreditation Council may:
+2
 
+The Accreditation Council may:
 a.
 
 grant accreditation unconditionally;
@@ -481,7 +511,13 @@ sector may withdraw the accreditation application at any time.
 
 sector withdraws its application, it may not file another application until at least 24
 months have elapsed.
+
+7
+
+414.205.3
 Art. 17
+
+University
 
 Disclosure requirement of the higher education institution or other
 institution within the higher education sector
@@ -496,13 +532,7 @@ Administrative measures
 If the accreditation requirements are no longer met or the requirements stated in the
 decision are not met within the deadline, the Accreditation Council shall take
 measures in accordance with Article 64 HEdA.
-
-7
-
-414.205.3
 Art. 19
-
-University
 
 Period of validity of the accreditation
 
@@ -516,7 +546,10 @@ with the right to use reserved designations, as well as accredited study program
 The list of accredited higher education institutions or other institutions within the
 higher education sector shall also include integrated universities of teacher education.
 
-Section 6: Quality Standards
+Section 6
+
+Quality Standards
+
 Art. 21
 
 Principles
@@ -544,37 +577,41 @@ Article 30 HEdA.
 
 When checking the quality standards, the guidelines of the Higher Education
 Council regarding the characteristics of different types of higher education institution must be taken into account.
+
+8
+
+HEdA Accreditation Ordinance
+
 Art. 23
+
+414.205.3
 
 Quality standards for programme accreditation
 
 The quality standards for accreditation of study programmes include standards
 grouped into four areas in accordance with Annex 2.
 
-8
+Section 7
 
-HEdA Accreditation Guidelines
+Final Provisions
 
-414.205.3
-
-Section 7: Final Provisions
 Art. 24
 
 Transitional provision
 
 Higher education institutions or other institutions within the higher education sector
-that were recognised under the UFundA7 or UASA8 as being entitled to contributions before HEdA came into force, may have the study programmes whose accreditation under HEdA is provided for in the Medical Professions Act9 or courses of
+that were recognised under the UFundA13 or UASA14 as being entitled to contributions before HEdA came into force, may have the study programmes whose accreditation under HEdA is provided for in the Medical Professions Act15 or courses of
 universities of applied sciences in health accredited at the latest by 31 December
 2022, even if they do not fulfil the requirements of Article 5 paragraph 1 letter a.
 Art. 25
 
 Commencement
 
-These guidelines come into force on 1 July 2015.
+This Ordinance comes into force on 1 July 2015.
 
-7
-8
-9
+13
+14
+15
 
 [AS 2000 948, 2003 187 Annex No II 3, 2004 2013, 2007 5779 No II 5, 2008 307 3437
 No II 18, 2012 3655 No I 10, 2011 5871. AS 2014 4103 Annex No I 1]
@@ -592,7 +629,10 @@ Annex 1
 (Art. 22 para. 1)
 
 Quality standards for institutional accreditation
-Area 1: Quality assurance strategy
+Area 1
+
+Quality assurance strategy
+
 1.1
 
 The higher education institution or other institution within the higher education sector shall define its quality assurance strategy. This strategy shall contain the essential elements of an internal quality assurance system aimed at
@@ -618,7 +658,10 @@ clearly assigned.
 The higher education institution or other institution within the higher education sector shall periodically analyse the relevance of its quality assurance
 system and make the necessary adjustments.
 
-Area 2: Governance
+Area 2
+
+Governance
+
 2.1
 
 The quality assurance system shall ensure that the organisational structure
@@ -645,7 +688,7 @@ The higher education institution or other institution within the higher educatio
 
 10
 
-HEdA Accreditation Guidelines
+HEdA Accreditation Ordinance
 
 414.205.3
 
@@ -659,7 +702,10 @@ shall ensure that the higher education institution or other institution within
 the higher education sector sets objectives in this area and also implements
 them.
 
-Area 3: Teaching, research and services
+Area 3
+
+Teaching, research and services
+
 3.1
 
 The activities of the higher education institution or other institution within
@@ -684,7 +730,10 @@ admission, for the assessment of the student performance and for issuing final d
 other institution within the higher education sector. These criteria shall be
 defined, communicated and applied systematically, transparently and consistently.
 
-Area 4: Resources
+Area 4
+
+Resources
+
 4.1
 
 With its competent authorities, the higher education institution or other
@@ -706,9 +755,12 @@ The quality assurance system shall ensure that the higher education institution 
 
 414.205.3
 
+Area 5
+
 University
 
-Area 5: Internal and external communication
+Internal and external communication
+
 5.1
 
 The higher education institution or other institution within the higher education sector shall make public its quality assurance strategy and ensure that
@@ -722,14 +774,17 @@ its study programmes and the qualifications awarded.
 
 12
 
-HEdA Accreditation Guidelines
+HEdA Accreditation Ordinance
 
 414.205.3
 Annex 2
 (Art. 23)
 
 Quality standards for programme accreditation
-Area 1: Educational objectives
+Area 1
+
+Educational objectives
+
 1.1
 
 The study programme shall show clear objectives, clarifying its special
@@ -741,7 +796,10 @@ The study programme shall pursue educational objectives corresponding to
 the mission and strategic planning of the higher education institution or other
 institution within the higher education sector.
 
-Area 2: Conception
+Area 2
+
+Conception
+
 2.1
 
 The content of the study programme and the methods applied shall allow
@@ -758,7 +816,10 @@ The methods of assessing the performance of students shall be adapted to the
 learning objectives. The admission requirements and requirements for being
 awarded a qualification shall be regulated and published.
 
-Area 3: Implementation
+Area 3
+
+Implementation
+
 3.1
 
 The study programme shall be regularly carried out.
@@ -773,7 +834,10 @@ students to attain their learning objectives.
 The teaching staff shall have the competence appropriate to the special
 features of the study programme and its objectives.
 
-Area 4: Quality assurance
+Area 4
+
+Quality assurance
+
 4.1
 
 Managing the study programme shall take into consideration the interests of

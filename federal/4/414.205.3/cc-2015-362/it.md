@@ -4,31 +4,33 @@ sr: "414.205.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/362"
 title: "Ordinanza del Consiglio delle scuole universitarie del 28 maggio 2015 per l'accreditamento nel settore universitario svizzero (Ordinanza per l'accreditamento LPSU)"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-362-20150701-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-362-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+Ordinanza del Consiglio delle scuole universitarie
+per l’accreditamento nel settore universitario
+
 414.205.3
-Direttive del Consiglio delle scuole universitarie
-per l’accreditamento nel settore universitario svizzero
-(Direttive per l’accreditamento LPSU)
-del 28 maggio 2015 (Stato 1° luglio 2015)
+
+(Ordinanza per l’accreditamento LPSU)1
+del 28 maggio 2015 (Stato 1° gennaio 2018)
 
 Il Consiglio delle scuole universitarie,
-visto l’articolo 30 capoverso 2 della legge del 30 settembre 20111 sulla promozione
+visto l’articolo 30 capoverso 2 della legge del 30 settembre 20112 sulla promozione
 e sul coordinamento del settore universitario svizzero (LPSU);
 visto l’articolo 2 capoverso 2 lettera b numero 1 della Convenzione
-del 26 febbraio 20152 tra la Confederazione e i Cantoni sulla cooperazione
+del 26 febbraio 20153 tra la Confederazione e i Cantoni sulla cooperazione
 nel settore universitario,
-emana le seguenti direttive:
+ordina:4
 
 Sezione 1: Disposizioni generali
 Art. 1
 
 Oggetto
 
-Le presenti direttive specificano le condizioni per l’accreditamento istituzionale
+La presente ordinanza5 specifica le condizioni per l’accreditamento istituzionale
 secondo l’articolo 30 LPSU e per l’accreditamento di programmi secondo l’articolo 31 LPSU. Esse stabiliscono:
 a.
 
@@ -38,22 +40,44 @@ b.
 
 le condizioni per l’accreditamento istituzionale e l’accreditamento di programmi, nonché gli effetti dell’accreditamento istituzionale;
 
-c.
-
-la procedura di accreditamento;
-
+c.6 la procedura dell’accreditamento iniziale;
 d.
-
-gli standard di qualità da applicare nelle procedure.
-
 Art. 2
 
+gli standard di qualità da applicare nelle procedure.
 Programmi di studio
 
-Sono considerati programmi di studio ai sensi delle presenti direttive:
+Sono considerati programmi di studio ai sensi della presente ordinanza:
 a.
 
-programmi di studio bachelor di 180 ECTS3;
+programmi di studio bachelor di 180 ECTS7;
+
+RU 2015 1877
+1
+Nuovo testo giusta il n. I dell’O del Consiglio delle scuole universitarie del
+23 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7375).
+2
+RS 414.20
+3
+RS 414.205
+4
+Nuovo testo giusta il n. I dell’O del Consiglio delle scuole universitarie del
+23 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7375).
+5
+Nuova espr. giusta il n. I dell’O del Consiglio delle scuole universitarie del
+23 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7375). Di detta mod. é tenuto conto in
+tutto il presente testo.
+6
+Nuovo testo giusta il n. I dell’O del Consiglio delle scuole universitarie del
+23 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7375).
+7
+ECTS = European Credit Transfer System
+
+1
+
+414.205.3
+
+Scuola universitaria
 
 b.
 
@@ -68,29 +92,15 @@ d.
 programmi di studio il cui accreditamento secondo la LPSU è previsto in
 una legge speciale.
 
-RU 2015 1877
-1
-RS 414.20
-2
-RS 414.205
-3
-ECTS = European Credit Transfer System
-
-1
-
-414.205.3
 Art. 3
-
-Scuola universitaria
 
 Agenzie di accreditamento
 
 1 Sono
 
-considerate agenzie di accreditamento ai sensi delle presenti direttive
+considerate agenzie di accreditamento ai sensi della presente ordinanza
 l’Agenzia svizzera di accreditamento e garanzia della qualità e altre agenzie svizzere
 o estere riconosciute dal Consiglio svizzero di accreditamento (Consiglio di accreditamento).
-
 2 Le
 
 agenzie di accreditamento svolgono la procedura di accreditamento di cui
@@ -108,6 +118,11 @@ Accreditamento istituzionale
 1 Una scuola universitaria o un altro istituto accademico può accedere all’accredi-
 
 tamento istituzionale se soddisfa le seguenti condizioni:
+
+8
+
+2
+
 a.
 
 garantisce la libertà e l’unità dell’insegnamento e della ricerca;
@@ -115,7 +130,7 @@ garantisce la libertà e l’unità dell’insegnamento e della ricerca;
 b.
 
 corrisponde a uno dei tipi seguenti di scuola universitaria:
-1. università cantonale o politecnico federale,
+1.8 università o politecnico,
 2. scuola universitaria professionale o alta scuola pedagogica;
 
 c.
@@ -145,7 +160,14 @@ h.
 dispone delle risorse atte a mantenere le sue attività per un periodo prolungato (art. 30 cpv. 1 lett. c LPSU) e ha preso le misure atte a permettere agli
 studenti di concludere il programma di studio intrapreso;
 
+Nuovo testo giusta il n. I dell’O del Consiglio delle scuole universitarie del
+23 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7375).
+
+O per l’accreditamento LPSU
+
 i.
+
+414.205.3
 
 è una persona giuridica in Svizzera.
 
@@ -153,9 +175,6 @@ i.
 
 di accreditamento istituzionale senza esame delle condizioni di cui al capoverso 1 se
 soddisfa una delle seguenti condizioni:
-
-2
-
 a.
 
 ha già ottenuto un accreditamento istituzionale in virtù della LPSU;
@@ -164,14 +183,10 @@ b.
 
 è stata istituita dal diritto federale prima dell’entrata in vigore della LPSU;
 
-Direttive per l’accreditamento LPSU
-
-414.205.3
-
 c.
 
-è stata riconosciuta come avente diritto ai sussidi secondo la legge dell’8 ottobre 19994 sull’aiuto alle università (LAU) o la legge federale del 6 ottobre
-19955 sulle scuole universitarie professionali (LSUP) (art. 75 cpv. 2 LPSU);
+è stata riconosciuta come avente diritto ai sussidi secondo la legge dell’8 ottobre 19999 sull’aiuto alle università (LAU) o la legge federale del 6 ottobre
+199510 sulle scuole universitarie professionali (LSUP) (art. 75 cpv. 2 LPSU);
 
 d.
 
@@ -214,23 +229,9 @@ Accreditamento istituzionale
 
 La scuola universitaria o un altro istituto accademico è accreditato se soddisfa gli
 standard di qualità di cui all’articolo 22.
-Art. 7
 
-Accreditamento di programmi
-
-I programmi di studio di scuole universitarie o di altri istituti accademici accreditati
-secondo la LPSU sono accreditati se:
-
-4
-5
-
-a.
-
-soddisfano gli standard di qualità di cui all’articolo 23; e
-
-b.
-
-soddisfano eventualmente altre condizioni contemplate da una legge speciale.
+9
+10
 
 [RU 2000 948, 2003 187 all. n. II 3, 2004 2013, 2007 5779 n. II 5, 2008 307 3437 n. II
 18, 2011 5871, 2012 3655 n. 10. RU 2014 4103 all. n. I 1]
@@ -240,8 +241,21 @@ soddisfano eventualmente altre condizioni contemplate da una legge speciale.
 3
 
 414.205.3
+Art. 7
 
 Scuola universitaria
+
+Accreditamento di programmi
+
+I programmi di studio di scuole universitarie o di altri istituti accademici accreditati
+secondo la LPSU sono accreditati se:
+a.
+
+soddisfano gli standard di qualità di cui all’articolo 23; e
+
+b.
+
+soddisfano eventualmente altre condizioni contemplate da una legge speciale.
 
 Sezione 4: Effetti dell’accreditamento istituzionale
 Art. 8
@@ -254,7 +268,10 @@ sua richiesta, come università, istituto universitario, scuola universitaria pr
 quest’ultima acquisisce il diritto alla denominazione per l’alta scuola pedagogica
 nell’ambito dell’accreditamento istituzionale della scuola universitaria professionale.
 
-Sezione 5: Procedura di accreditamento
+Sezione 5: Procedura di accreditamento iniziale11
+Art. 8a12
+Le disposizioni di questa sezione disciplinano la procedura dell’accreditamento
+iniziale.
 Art. 9
 
 Disposizioni generali
@@ -273,8 +290,21 @@ sempre che non risalgano a più di tre anni prima.
 4 Un programma di studio bachelor può essere accreditato con il corrispondente
 
 programma di studio master consecutivo nell’ambito della stessa procedura.
-5 Se sono osservati tutti gli standard di qualità definiti nelle presenti direttive, la
+11
+12
 
+4
+
+Nuovo testo giusta il n. I dell’O del Consiglio delle scuole universitarie del
+23 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7375).
+Introdotto dal n. I dell’O del Consiglio delle scuole universitarie del 23 nov. 2017, in
+vigore dal 1° gen. 2018 (RU 2017 7375).
+
+O per l’accreditamento LPSU
+
+414.205.3
+
+5 Se sono osservati tutti gli standard di qualità definiti nella presente ordinanza, la
 procedura di accreditamento secondo la LPSU può essere svolta insieme alla procedura di altre agenzie di accreditamento o organizzazioni.
 6 La scuola universitaria o l’altro istituto accademico sceglie l’agenzia che effettuerà
 
@@ -295,12 +325,6 @@ entrare nel merito.
 
 istituto accademico presenta all’agenzia di accreditamento una domanda motivata.
 Se le condizioni di cui all’articolo 5 sono soddisfatte, l’agenzia di accreditamento
-4
-
-Direttive per l’accreditamento LPSU
-
-414.205.3
-
 entra nel merito della domanda. Se le condizioni non sono soddisfatte, l’agenzia di
 accreditamento decide di non entrare nel merito. Essa informa in entrambi i casi il
 Consiglio di accreditamento.
@@ -337,7 +361,12 @@ b.
 
 se necessario, proposte per raccomandazioni e condizioni per l’ulteriore sviluppo del sistema di garanzia della qualità;
 
+5
+
+414.205.3
 c.
+
+Scuola universitaria
 
 una proposta relativa all’accreditamento destinata all’agenzia di accreditamento.
 
@@ -365,15 +394,10 @@ a.
 
 per un accreditamento istituzionale il gruppo di esperti è costituito da almeno cinque persone. Il gruppo dispone, nell’insieme, dell’esperienza attuale e
 internazionale necessaria a livello di direzione o gestione di una scuola universitaria o di un altro istituto accademico, garanzia della qualità all’interno
-5
-
-414.205.3
-
-Scuola universitaria
-
 di una scuola universitaria o di un altro istituto accademico, insegnamento e
 ricerca nonché, secondo i casi, di esperienza nella pratica professionale o da
 un punto di vista extra-accademico;
+
 b.
 
 se nella scuola universitaria da accreditare è integrata un’alta scuola pedagogica, le competenze richieste devono essere rappresentate nel gruppo di
@@ -395,9 +419,20 @@ deve provenire dalla cerchia degli studenti;
 mico in merito alla composizione e al profilo del gruppo di esperti prima di costituirlo.
 6 Ai membri del gruppo di esperti si applicano le disposizioni relative alla ricusazio-
 
-ne di cui all’articolo 10 della legge federale del 20 dicembre 19686 sulla procedura
+ne di cui all’articolo 10 della legge federale del 20 dicembre 196813 sulla procedura
 amministrativa.
+
+13
+
+6
+
+RS 172.021
+
+O per l’accreditamento LPSU
+
 Art. 14
+
+414.205.3
 
 Proposta di accreditamento dell’agenzia di accreditamento e parere
 della scuola universitaria o dell’altro istituto accademico
@@ -424,16 +459,6 @@ Decisione relativa all’accreditamento
 accreditamento, del rapporto di autovalutazione, del rapporto del gruppo di esperti e
 del parere della scuola universitaria o dell’altro istituto accademico, in merito
 all’accreditamento istituzionale o all’accreditamento di programmi.
-6
-
-6
-
-RS 172.021
-
-Direttive per l’accreditamento LPSU
-
-414.205.3
-
 2 Il Consiglio di accreditamento può:
 
 a.
@@ -468,10 +493,16 @@ accreditamento in qualsiasi momento.
 2 Se la scuola universitaria o l’altro istituto accademico ritira la sua domanda, non
 
 può presentarne una nuova prima di 24 mesi.
+
+7
+
+414.205.3
 Art. 17
 
-Obbligo di informazione della scuola universitaria o
-dell’altro istituto accademico
+Scuola universitaria
+
+Obbligo di informazione della scuola universitaria o dell’altro
+istituto accademico
 
 La scuola universitaria o l’altro istituto accademico deve notificare immediatamente
 al Consiglio di accreditamento ogni cambiamento che impedisce l’osservanza delle
@@ -498,12 +529,6 @@ altri istituti accademici accreditati che hanno acquisito il diritto alla denomi
 nonché dei programmi di studio accreditati. L’elenco delle scuole universitarie e
 degli altri istituti accademici accreditati designa anche le alte scuole pedagogiche
 integrate.
-
-7
-
-414.205.3
-
-Scuola universitaria
 
 Sezione 6: Standard di qualità
 Art. 21
@@ -532,7 +557,13 @@ prescrizioni secondo l’articolo 30 LPSU.
 2 La verifica degli standard di qualità deve tener conto delle prescrizioni del Consi-
 
 glio delle scuole universitarie sulle caratteristiche dei diversi tipi di scuola universitaria.
+8
+
+O per l’accreditamento LPSU
+
 Art. 23
+
+414.205.3
 
 Standard di qualità per l’accreditamento di programmi
 
@@ -545,33 +576,26 @@ Art. 24
 Disposizione transitoria
 
 Le scuole universitarie e gli altri istituti accademici riconosciuti come aventi diritto
-ai sussidi secondo la LAU7 o la LSUP8 possono fare accreditare i programmi di
-studio, di cui la legge del 23 giugno 20069 sulle professioni mediche prevede
+ai sussidi secondo la LAU14 o la LSUP15 possono fare accreditare i programmi di
+studio, di cui la legge del 23 giugno 200616 sulle professioni mediche prevede
 l’accreditamento secondo la LPSU, o i cicli di studio delle scuole universitarie
 professionali nel settore sanitario al più tardi entro il 31 dicembre 2022 senza dover
 soddisfare le condizioni previste nell’articolo 5 capoverso 1 lettera a.
+Art. 25
 
-7
-8
-9
+Entrata in vigore
 
-8
+La presente ordinanza entra in vigore il 1° luglio 2015.
+
+14
+15
+16
 
 [RU 2000 948, 2003 187 all. n. II 3, 2004 2013, 2007 5779 n. II 5, 2008 307 3437 n. II
 18, 2011 5871, 2012 3655 n. 10. RU 2014 4103 all. n. I 1]
 [RU 1996 2588, 2002 953, 2005 4635, 2006 2197 all. n. 37, 2012 3655 n. I 11. RU 2014
 4103 all. n. I 2]
 RS 811.11
-
-Direttive per l’accreditamento LPSU
-
-Art. 25
-
-414.205.3
-
-Entrata in vigore
-
-Le presenti direttive entrano in vigore il 1° luglio 2015.
 
 9
 
@@ -643,7 +667,7 @@ economico, sociale ed ecologico. Il sistema di garanzia della qualità permet-
 
 10
 
-Direttive per l’accreditamento LPSU
+O per l’accreditamento LPSU
 
 414.205.3
 
@@ -722,7 +746,7 @@ titoli offerti.
 
 12
 
-Direttive per l’accreditamento LPSU
+O per l’accreditamento LPSU
 
 414.205.3
 Allegato 2
