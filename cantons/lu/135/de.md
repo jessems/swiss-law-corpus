@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "135"
 title: "Reglement der Luzerner Pensionskasse"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/62656/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/62658/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11857"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 135
 Reglement
 der Luzerner Pensionskasse
 (LUPK-Reglement)
-vom 12. Dezember 2013 (Stand 1. Januar 2017)
+vom 12. Dezember 2013 (Stand 1. Januar 2018)
 
 1 Allgemeine Bestimmungen
 Art. 1
@@ -1211,7 +1211,7 @@ unter 90 Prozent setzt der Vorstand Sanierungsbeiträge fest, die total mindeste
 Prozent der versicherten Besoldung betragen und höchstens dem maximalen Sanierungsbeitrag gemäss § 63a Abs. 2 des Gesetzes über das öffentlich-rechtliche
 Arbeitsverhältnis (Personalgesetz) vom 26. Juni 20018 entsprechen.
 2
-Der Stichtag ist der 30. Juni jeden Jahres.
+Der Stichtag ist der 31. März jeden Jahres. *
 1
 
 3
@@ -1571,7 +1571,8 @@ Art. 67
 
 Verfahren
 
-Das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 12 wird sinngemäss angewendet.
+Das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 12 wird sinngemäss
+angewendet.
 1
 
 Art. 68
@@ -1640,6 +1641,7 @@ Titel 2.3.2
 Art. 45
 Art. 45 Abs. 1, c.
 Art. 45 Abs. 4
+Art. 48 Abs. 2
 
 Beschlussdatum
 12.12.2013
@@ -1647,6 +1649,7 @@ Beschlussdatum
 02.11.2016
 02.11.2016
 02.11.2016
+13.12.2017
 
 Inkrafttreten
 01.01.2014
@@ -1654,6 +1657,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
 
 Änderung
 Erstfassung
@@ -1661,6 +1665,7 @@ geändert
 Titel geändert
 geändert
 eingefügt
+geändert
 
 Fundstelle G
 G 2013 648
@@ -1668,6 +1673,7 @@ G 2016-57
 G 2016-57
 G 2016-57
 G 2016-57
+G 2017-116
 
 Nr. 135
 
@@ -1680,6 +1686,7 @@ Beschlussdatum
 02.11.2016
 02.11.2016
 02.11.2016
+13.12.2017
 
 Inkrafttreten
 01.01.2014
@@ -1687,6 +1694,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
 
 Element
 Erlass
@@ -1694,6 +1702,7 @@ Titel 2.3.2
 Art. 45
 Art. 45 Abs. 1, c.
 Art. 45 Abs. 4
+Art. 48 Abs. 2
 
 Änderung
 Erstfassung
@@ -1701,6 +1710,7 @@ geändert
 Titel geändert
 geändert
 eingefügt
+geändert
 
 Fundstelle G
 G 2013 648
@@ -1708,6 +1718,7 @@ G 2016-57
 G 2016-57
 G 2016-57
 G 2016-57
+G 2017-116
 
 Anhang 1
 01.01.2014
