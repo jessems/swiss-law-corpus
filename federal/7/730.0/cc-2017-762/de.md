@@ -1,0 +1,2230 @@
+---
+jurisdiction: "CH"
+sr: "730.0"
+eli: "https://fedlex.data.admin.ch/eli/cc/2017/762"
+title: "Energiegesetz vom 30. September 2016 (EnG)"
+short: "EnG"
+lang: "de"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-762-20180101-de-pdf-a.pdf"
+format: "pdf"
+---
+
+Energiegesetz
+
+730.0
+
+(EnG)
+vom 30. September 2016 (Stand am 1. Januar 2018)
+
+Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
+gestützt auf die Artikel 64, 74–76, 89 und 91 der Bundesverfassung1,
+nach Einsicht in die Botschaft des Bundesrates vom 4. September 20132,
+beschliesst:
+
+1. Kapitel: Zweck, Richtwerte und Grundsätze
+Art. 1
+
+Zweck
+
+1 Dieses Gesetz soll zu einer ausreichenden, breit gefächerten, sicheren, wirtschaft-
+
+lichen und umweltverträglichen Energieversorgung beitragen.
+2 Es bezweckt:
+
+a.
+
+die Sicherstellung einer wirtschaftlichen und umweltverträglichen Bereitstellung und Verteilung der Energie;
+
+b.
+
+die sparsame und effiziente Energienutzung;
+
+c.
+
+den Übergang hin zu einer Energieversorgung, die stärker auf der Nutzung
+erneuerbarer Energien, insbesondere einheimischer erneuerbarer Energien,
+gründet.
+
+Art. 2
+
+Richtwerte für den Ausbau der Elektrizität aus erneuerbaren
+Energien
+
+1 Bei der Produktion von Elektrizität aus erneuerbaren Energien, ausgenommen aus
+
+Wasserkraft, ist ein Ausbau anzustreben, mit dem die durchschnittliche inländische
+Produktion im Jahr 2020 bei mindestens 4400 GWh und im Jahr 2035 bei mindestens 11 400 GWh liegt.
+2 Bei der Produktion von Elektrizität aus Wasserkraft ist ein Ausbau anzustreben,
+
+mit dem die durchschnittliche inländische Produktion im Jahr 2035 bei mindestens
+37 400 GWh liegt. Bei Pumpspeicherkraftwerken ist nur die Produktion aufgrund
+von natürlichen Zuflüssen in diesen Richtwerten enthalten.
+3 Der Bundesrat kann gesamthaft oder für einzelne Technologien weitere Zwischen-
+
+richtwerte festlegen.
+
+AS 2017 6839
+1
+SR 101
+2
+BBl 2013 7561
+
+1
+
+730.0
+Art. 3
+
+Energie im Allgemeinen
+
+Verbrauchsrichtwerte
+
+1 Beim durchschnittlichen Energieverbrauch pro Person und Jahr ist gegenüber dem
+
+Stand im Jahr 2000 eine Senkung um 16 Prozent bis zum Jahr 2020 und eine Senkung um 43 Prozent bis zum Jahr 2035 anzustreben.
+2 Beim durchschnittlichen Elektrizitätsverbrauch pro Person und Jahr ist gegenüber
+
+dem Stand im Jahr 2000 eine Senkung um 3 Prozent bis zum Jahr 2020 und eine
+Senkung um 13 Prozent bis zum Jahr 2035 anzustreben.
+Art. 4
+
+Zusammenarbeit mit den Kantonen und der Wirtschaft
+
+1 Bund und Kantone koordinieren ihre Energiepolitik und berücksichtigen die An-
+
+strengungen der Wirtschaft und der Gemeinden.
+2 Der
+
+Bund und, im Rahmen ihrer Zuständigkeit, die Kantone und Gemeinden
+arbeiten für den Vollzug dieses Gesetzes mit den Organisationen der Wirtschaft
+zusammen.
+
+3 Vor dem Erlass von Ausführungsvorschriften prüfen sie freiwillige Massnahmen
+
+der Wirtschaft. Soweit möglich und notwendig, übernehmen sie Vereinbarungen
+ganz oder teilweise in das Ausführungsrecht.
+Art. 5
+
+Grundsätze
+
+1 Behörden, Unternehmen der Energieversorgung, Planerinnen und Planer, Herstel-
+
+ler und Importeure von energieverbrauchenden Anlagen, Fahrzeugen und Geräten
+sowie Verbraucherinnen und Verbraucher beachten die nachstehenden Grundsätze:
+a.
+
+Jede Energie ist möglichst sparsam und effizient zu verwenden.
+
+b.
+
+Der Gesamtenergieverbrauch ist zu einem wesentlichen Anteil aus kosteneffizienten erneuerbaren Energien zu decken; dieser Anteil ist kontinuierlich
+zu erhöhen.
+
+c.
+
+Die Kosten der Energienutzung sind möglichst nach dem Verursacherprinzip
+zu tragen.
+
+2 Massnahmen und Vorgaben nach diesem Gesetz müssen technisch und betrieblich
+
+möglich und wirtschaftlich tragbar sein. Die Betroffenen sind vorgängig zu konsultieren.
+
+2. Kapitel: Energieversorgung
+1. Abschnitt: Allgemeine Bestimmungen
+Art. 6
+
+Begriff und Zuständigkeit
+
+1 Die Energieversorgung umfasst Gewinnung, Umwandlung, Lagerung und Speiche-
+
+rung, Bereitstellung, Transport, Übertragung sowie Verteilung von Energieträgern
+und Energie bis zur Endverbraucherin und zum Endverbraucher, einschliesslich der
+Ein-, Aus- und Durchfuhr.
+2
+
+730.0
+
+Energiegesetz
+
+2 Sie ist Sache der Energiewirtschaft. Bund und Kantone sorgen für die Rahmenbe-
+
+dingungen, die erforderlich sind, damit die Energiewirtschaft diese Aufgabe im
+Gesamtinteresse optimal erfüllen kann.
+Art. 7
+
+Leitlinien
+
+1 Eine sichere Energieversorgung umfasst die jederzeitige Verfügbarkeit von ausrei-
+
+chend Energie, ein breit gefächertes Angebot sowie technisch sichere und leistungsfähige Versorgungs- und Speichersysteme. Zu einer sicheren Energieversorgung
+gehört auch der Schutz der kritischen Infrastrukturen einschliesslich der zugehörigen
+Informations- und Kommunikationstechnik.
+2 Eine wirtschaftliche Energieversorgung beruht auf den Marktregeln, der Integrati-
+
+on in den europäischen Energiemarkt, der Kostenwahrheit, auf internationaler Konkurrenzfähigkeit und auf einer international koordinierten Politik im Energiebereich.
+3 Eine umweltverträgliche Energieversorgung bedeutet den schonenden Umgang mit
+
+den natürlichen Ressourcen, den Einsatz erneuerbarer Energien, insbesondere der
+Wasserkraft, und hat das Ziel, die schädlichen oder lästigen Einwirkungen auf
+Mensch und Umwelt möglichst gering zu halten.
+Art. 8
+
+Sicherung der Energieversorgung
+
+1 Zeichnet
+
+sich ab, dass die Energieversorgung der Schweiz längerfristig nicht
+genügend gesichert ist, so schaffen Bund und Kantone im Rahmen ihrer Zuständigkeiten rechtzeitig die Voraussetzungen, damit Produktions-, Netz- und Speicherkapazitäten bereitgestellt werden können.
+
+2 Bund
+
+und Kantone arbeiten mit der Energiewirtschaft zusammen und stellen
+sicher, dass die Abläufe effizient sind und die Verfahren rasch durchgeführt werden.
+
+3 Soweit unter den jeweiligen Umständen möglich, achten Bund und Kantone da-
+
+rauf, dass bei ihren Planungen, Bauten, Einrichtungen und Anlagen sowie bei der
+Finanzierung von Vorhaben diejenigen Erzeugungstechnologien bevorzugt werden,
+die wirtschaftlich, möglichst umweltverträglich und für den betreffenden Standort
+geeignet sind.
+4 Sofern nötig, stellt der Bund die Zusammenarbeit mit dem Ausland sicher.
+
+Art. 9
+
+Herkunftsnachweis, Elektrizitätsbuchhaltung und Kennzeichnung
+
+1 Elektrizität muss hinsichtlich der Menge, des Produktionszeitraums, des eingesetz-
+
+ten Energieträgers und der Anlagedaten mittels Herkunftsnachweis erfasst werden.
+2 Herkunftsnachweise dürfen nur einmal für die Deklaration einer entsprechenden
+
+Menge Elektrizität verwendet werden. Sie dürfen gehandelt und übertragen werden;
+ausgenommen davon sind Herkunftsnachweise für Elektrizität, für die die Einspeisevergütung nach dem 4. Kapitel entrichtet wird.
+3 Wer Endverbraucherinnen und Endverbraucher beliefert, muss:
+
+a.
+
+eine Elektrizitätsbuchhaltung führen; und
+
+3
+
+730.0
+
+Energie im Allgemeinen
+
+b.
+
+die Endverbraucherinnen und Endverbraucher über die Menge, die eingesetzten Energieträger und den Produktionsort der gelieferten Elektrizität informieren (Kennzeichnung).
+
+4 In der Elektrizitätsbuchhaltung sind insbesondere die Menge, die eingesetzten
+Energieträger und der Produktionsort der gelieferten Elektrizität auszuweisen. Dies
+ist in geeigneter Form zu belegen, in der Regel mit Herkunftsnachweisen.
+5 Der Bundesrat kann Ausnahmen von der Kennzeichnungs- und Herkunftsnach-
+
+weispflicht zulassen und auch für andere Bereiche einen Herkunftsnachweis und
+eine Kennzeichnung vorsehen, insbesondere für Biogas. Er kann ferner regeln, wie
+die mit dem Herkunftsnachweissystem verbundenen Kosten zu decken sind.
+
+2. Abschnitt: Raumplanung und Ausbau erneuerbarer Energien
+Art. 10
+
+Richtpläne der Kantone und Nutzungspläne
+
+1 Die Kantone sorgen dafür, dass insbesondere die für die Nutzung der Wasser- und
+
+Windkraft geeigneten Gebiete und Gewässerstrecken im Richtplan festgelegt werden (Art. 8b Raumplanungsgesetz vom 22. Juni 19793). Sie schliessen bereits genutzte Standorte mit ein und können auch Gebiete und Gewässerstrecken bezeichnen, die grundsätzlich freizuhalten sind.
+2 Soweit nötig, sorgen sie dafür, dass Nutzungspläne erstellt oder bestehende Nut-
+
+zungspläne angepasst werden.
+Art. 11
+
+Aufgaben des Bundes
+
+1 Der Bund erarbeitet zur Unterstützung der Kantone methodische Grundlagen und
+
+stellt die Gesamtsicht, Einheitlichkeit und Koordination sicher.
+2 Diese Grundlagen werden durch das Eidgenössische Departement für Umwelt,
+
+Verkehr, Energie und Kommunikation (UVEK) erarbeitet. Dieses bezieht die anderen betroffenen Departemente angemessen ein.
+Art. 12
+
+Nationales Interesse an der Nutzung erneuerbarer Energien
+
+1 Die Nutzung erneuerbarer Energien und ihr Ausbau sind von nationalem Interesse.
+2 Einzelne Anlagen zur Nutzung erneuerbarer Energien, namentlich auch Speicher-
+
+kraftwerke, sowie Pumpspeicherkraftwerke sind ab einer bestimmten Grösse und
+Bedeutung von einem nationalen Interesse, das insbesondere demjenigen nach
+Artikel 6 Absatz 2 des Bundesgesetzes vom 1. Juli 19664 über den Natur- und Heimatschutz (NHG) entspricht. In Biotopen von nationaler Bedeutung nach Artikel 18a NHG und in Wasser- und Zugvogelreservaten nach Artikel 11 des Jagdge-
+
+3
+4
+
+4
+
+SR 700
+SR 451
+
+730.0
+
+Energiegesetz
+
+setzes vom 20. Juni 19865 sind neue Anlagen zur Nutzung erneuerbarer Energien
+ausgeschlossen.
+3 Hat eine Behörde über die Bewilligung des Baus, der Erweiterung oder Erneue-
+
+rung oder über die Konzessionierung einer Anlage oder eines Pumpspeicherkraftwerks nach Absatz 2 zu entscheiden, so ist das nationale Interesse an der Realisierung dieser Vorhaben bei der Interessenabwägung als gleichrangig zu betrachten mit
+anderen nationalen Interessen. Betrifft das Vorhaben ein Objekt, das in einem Inventar nach Artikel 5 NHG aufgeführt ist, so darf ein Abweichen von der ungeschmälerten Erhaltung in Erwägung gezogen werden.
+4 Der Bundesrat legt für die Wasser- und für die Windkraftanlagen die erforderliche
+
+Grösse und Bedeutung fest. Er tut dies sowohl für neue Anlagen als auch für Erweiterungen und Erneuerungen bestehender Anlagen. Er kann nötigenfalls auch für die
+anderen Technologien und für Pumpspeicherkraftwerke die erforderliche Grösse und
+Bedeutung festlegen.
+5 Er berücksichtigt bei der Festlegung nach Absatz 4 Kriterien wie Leistung oder
+
+Produktion sowie die Fähigkeit, zeitlich flexibel und marktorientiert zu produzieren.
+Art. 13
+
+Zuerkennung des nationalen Interesses in weiteren Fällen
+
+1 Der Bundesrat kann einer Anlage zur Nutzung erneuerbarer Energien oder einem
+
+Pumpspeicherkraftwerk trotz Nichterreichens der erforderlichen Grösse und Bedeutung ausnahmsweise ein nationales Interesse im Sinne von Artikel 12 zuerkennen,
+wenn:
+a.
+
+sie oder es einen zentralen Beitrag zur Erreichung der Ausbaurichtwerte leistet; und
+
+b.
+
+der Standortkanton einen entsprechenden Antrag stellt.
+
+2 Bei der Beurteilung des Antrags berücksichtigt der Bundesrat, ob, wie viele und
+
+welche Alternativstandorte es gibt.
+Art. 14
+
+Bewilligungsverfahren und Begutachtungsfrist
+
+1 Die Kantone sehen für den Bau, die Erweiterung und die Erneuerung von Anlagen
+
+zur Nutzung erneuerbarer Energien rasche Bewilligungsverfahren vor.
+2 Der Bundesrat kann vorsehen, dass Bauten und Anlagen, die vorübergehend und
+
+zur Prüfung der Standorteignung von Vorhaben nach Absatz 1 gebaut werden sollen,
+ohne Baubewilligung errichtet oder geändert werden dürfen.
+3 Die Kommissionen und Fachstellen nach Artikel 25 NHG6 reichen ihre Gutachten
+innert dreier Monate nach der Aufforderung der Bewilligungsbehörde bei dieser ein.
+Wird innerhalb der gesetzten Fristen kein Gutachten eingereicht, so entscheidet die
+Bewilligungsbehörde aufgrund der Akten.
+
+5
+6
+
+SR 922.0
+SR 451
+
+5
+
+730.0
+
+Energie im Allgemeinen
+
+4 Für andere Stellungnahmen und Bewilligungen, für die der Bund zuständig ist,
+
+bezeichnet der Bundesrat eine Verwaltungseinheit, die für die Koordination dieser
+Stellungnahmen und der Bewilligungsverfahren sorgt. Er gibt Ordnungsfristen vor,
+innert welchen die Stellungnahmen an die Koordinationsstelle einzureichen und die
+Bewilligungsverfahren abzuschliessen sind.
+
+3. Kapitel: Einspeisung netzgebundener Energie und Eigenverbrauch
+Art. 15
+
+Abnahme- und Vergütungspflicht
+
+1 Netzbetreiber haben in ihrem Netzgebiet abzunehmen und angemessen zu vergü-
+
+ten:
+a.
+
+die ihnen angebotene Elektrizität aus erneuerbaren Energien und aus fossil
+und teilweise fossil befeuerten Wärme-Kraft-Kopplungsanlagen;
+
+b.
+
+das ihnen angebotene Biogas.
+
+2 Die Pflicht zur Abnahme und Vergütung von Elektrizität gilt nur, wenn diese aus
+
+Anlagen stammt mit einer Leistung von höchstens 3 MW oder einer jährlichen
+Produktion, abzüglich eines allfälligen Eigenverbrauchs, von höchstens 5000 MWh.
+3 Können sich Netzbetreiber und Produzent über die Vergütung nicht einigen, so gilt
+
+für diese Folgendes:
+a.
+
+Bei Elektrizität aus erneuerbaren Energien richtet sie sich nach den vermiedenen Kosten des Netzbetreibers für die Beschaffung gleichwertiger Elektrizität.
+
+b.
+
+Für Elektrizität aus fossil und teilweise fossil befeuerten Wärme-KraftKopplungsanlagen richtet sie sich nach dem Marktpreis im Zeitpunkt der
+Einspeisung.
+
+c.
+
+Bei Biogas orientiert sie sich am Preis, den der Netzbetreiber für den Kauf
+bei einem Dritten zu bezahlen hätte.
+
+4 Dieser Artikel gilt auch, wenn die Produzenten eine Einmalvergütung (Art. 25)
+
+oder einen Investitionsbeitrag nach Artikel 26 oder 27 in Anspruch nehmen. Er gilt
+nicht, solange die Produzenten am Einspeisevergütungssystem (Art. 19) teilnehmen.
+Art. 16
+
+Eigenverbrauch
+
+1 Die Betreiber von Anlagen dürfen die selbst produzierte Energie am Ort der Pro-
+
+duktion ganz oder teilweise selber verbrauchen. Sie dürfen die selbst produzierte
+Energie auch zum Verbrauch am Ort der Produktion ganz oder teilweise veräussern.
+Beides gilt als Eigenverbrauch. Der Bundesrat erlässt Bestimmungen zur Definition
+und Eingrenzung des Orts der Produktion.
+2 Absatz 1 gilt auch für Betreiber von Anlagen, die am Einspeisevergütungssystem
+
+(Art. 19) teilnehmen, eine Einmalvergütung (Art. 25) oder einen Investitionsbeitrag
+nach Artikel 26 oder 27 in Anspruch nehmen.
+
+6
+
+730.0
+
+Energiegesetz
+
+Art. 17
+
+Zusammenschluss zum Eigenverbrauch
+
+1 Sind am Ort der Produktion mehrere Grundeigentümerinnen und Grundeigentümer
+
+Endverbraucherinnen und Endverbraucher, so können sie sich zum gemeinsamen
+Eigenverbrauch zusammenschliessen, sofern die gesamte Produktionsleistung im
+Verhältnis zur Anschlussleistung am Messpunkt (Art. 18 Abs. 1) erheblich ist. Dazu
+treffen sie mit dem Anlagebetreiber und unter sich eine Vereinbarung.
+2 Grundeigentümerinnen und Grundeigentümer können einen gemeinsamen Eigen-
+
+verbrauch am Ort der Produktion auch für Endverbraucherinnen und Endverbraucher vorsehen, die zu ihnen in einem Miet- oder Pachtverhältnis stehen. Sie sind für
+die Versorgung der am Zusammenschluss Beteiligten verantwortlich. Artikel 6 oder
+7 des Stromversorgungsgesetzes vom 23. März 20077 (StromVG) gilt sinngemäss.
+Der Bundesrat kann in Bezug auf die Rechte und Pflichten nach den Artikeln 6 und
+7 StromVG Ausnahmen vorsehen.
+3 Mieterinnen oder Mieter oder Pächterinnen oder Pächter haben bei der Einführung
+
+des gemeinsamen Eigenverbrauchs durch die Grundeigentümerin oder den Grundeigentümer die Möglichkeit, sich für die Grundversorgung durch den Netzbetreiber
+nach Artikel 6 oder 7 StromVG zu entscheiden. Sie können diesen Anspruch zu
+einem späteren Zeitpunkt nur noch geltend machen, wenn die Grundeigentümerin
+oder der Grundeigentümer den Pflichten nach Absatz 2 nicht nachkommt. Sie behalten grundsätzlich ihren Anspruch auf Netzzugang nach Artikel 13 StromVG.
+4 Die Grundeigentümerinnen und Grundeigentümer haben die mit der Einführung
+
+des gemeinsamen Eigenverbrauchs verbundenen Kosten selber zu tragen, soweit sie
+nicht durch das Netznutzungsentgelt gedeckt sind (Art. 14 StromVG). Sie dürfen
+diese Kosten nicht auf Mieterinnen und Mieter oder Pächterinnen und Pächter überwälzen.
+Art. 18
+
+Verhältnis zum Netzbetreiber und weitere Einzelheiten
+
+1 Nach dem Zusammenschluss verfügen die Endverbraucherinnen und die Endver-
+
+braucher gegenüber dem Netzbetreiber gemeinsam über einen einzigen Messpunkt
+wie eine Endverbraucherin oder ein Endverbraucher. Sie sind gemeinsam, auch in
+Bezug auf die Messeinrichtung, die Messung oder den Anspruch auf Netzzugang
+nach den Artikeln 6 und 13 StromVG8, wie eine einzige Endverbraucherin oder ein
+einziger Endverbraucher zu behandeln.
+2 Der Bundesrat kann Bestimmungen erlassen, insbesondere:
+
+7
+8
+
+a.
+
+zur Prävention von Missbräuchen gegenüber Mieterinnen und Mietern sowie
+Pächterinnen und Pächtern;
+
+b.
+
+zu den Bedingungen, unter denen Mieterinnen und Mieter sowie Pächterinnen und Pächter Ansprüche, die sie aufgrund des StromVG haben, geltend
+machen können;
+
+c.
+
+zu den Bedingungen und dem Messverfahren beim Einsatz von Elektrizitätsspeichern im Rahmen des Eigenverbrauchs.
+SR 734.7
+SR 734.7
+
+7
+
+730.0
+
+Energie im Allgemeinen
+
+4. Kapitel:
+Vergütung der Einspeisung von Elektrizität aus erneuerbaren Energien
+(Einspeisevergütungssystem)
+Art. 19
+
+Teilnahme am Einspeisevergütungssystem
+
+1 Am Einspeisevergütungssystem können die Betreiber von Neuanlagen teilnehmen,
+
+die sich für den entsprechenden Standort eignen und Elektrizität aus den folgenden
+erneuerbaren Energien erzeugen:
+a.
+
+Wasserkraft;
+
+b.
+
+Sonnenenergie;
+
+c.
+
+Windenergie;
+
+d.
+
+Geothermie;
+
+e.
+
+Biomasse.
+
+2 Eine Teilnahme ist nur möglich, soweit die Mittel reichen (Art. 35 und 36).
+3 Als Neuanlagen gelten Anlagen, die nach dem 1. Januar 2013 in Betrieb genom-
+
+men worden sind.
+4 Nicht am Einspeisevergütungssystem teilnehmen können die Betreiber von:
+
+a.
+
+Wasserkraftanlagen mit einer Leistung von weniger als 1 MW oder von
+mehr als 10 MW;
+
+b.
+
+Photovoltaikanlagen mit einer Leistung von weniger als 30 kW;
+
+c.
+
+Verbrennungsanlagen für Siedlungsabfälle (Kehrichtverbrennungsanlagen);
+
+d.
+
+Schlammverbrennungs-, Klärgas- und Deponiegasanlagen;
+
+e.
+
+Anlagen, die teilweise fossile Brenn- oder Treibstoffe nutzen.
+
+5 Die Betreiber von Wasserkraftanlagen, die mit Trinkwasserversorgungs- oder Ab-
+
+wasseranlagen verbunden sind, können auch am Einspeisevergütungssystem9 teilnehmen, wenn die Leistung der Anlage kleiner ist als 1 MW. Der Bundesrat kann
+für weitere Wasserkraftanlagen Ausnahmen von dieser Untergrenze vorsehen, sofern
+sie:
+a.
+
+innerhalb von bereits genutzten Gewässerstrecken liegen; oder
+
+b.
+
+mit keinen neuen Eingriffen in natürliche Gewässer verbunden sind.
+
+6 Der Bundesrat kann die Leistungsgrenze nach Absatz 4 Buchstabe b zusammen
+
+mit derjenigen für die Einmalvergütung erhöhen (Art. 24 Abs. 1 Bst. a). Gibt es eine
+Überschneidung, so können die Anlagebetreiber zwischen Einspeisevergütungssystem und Einmalvergütung wählen.
+7 Er regelt die weiteren Einzelheiten zum Einspeisevergütungssystem, insbesondere:
+
+a.
+9
+
+8
+
+das Antragsverfahren;
+Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+
+730.0
+
+Energiegesetz
+
+b.
+
+die Vergütungsdauer;
+
+c.
+
+energetische, ökologische und andere Mindestanforderungen;
+
+d.
+
+das vorzeitige Erlöschen des Anspruchs auf Teilnahme am Einspeisevergütungssystem;
+
+e.
+
+den Austritt sowie die Bedingungen für einen vorübergehenden Austritt aus
+dem Einspeisevergütungssystem;
+
+f.
+
+die rechnerische Weiterverteilung der eingespeisten Elektrizität durch die als
+Mess- und Abrechnungseinheiten tätigen Bilanzgruppen;
+
+g.
+
+weitere Aufgaben der Bilanzgruppen und der Netzbetreiber, insbesondere
+eine Pflicht zur Abnahme und Vergütung im Rahmen von Artikel 21 sowie
+eine allfällige damit zusammenhängende Vorleistungspflicht.
+
+Art. 20
+
+Teilweise Teilnahme
+
+1 Der Bundesrat kann vorsehen, dass der Betreiber einer Anlage nur mit einem Teil
+
+der produzierten Elektrizität, die er nicht selber verbraucht (Art. 16 und 17), am
+Einspeisevergütungssystem teilnehmen kann, insbesondere wenn es sich um eine
+grosse Anlage handelt und diese einen erheblichen Teil der Produktion einspeist.
+2 Er regelt die Voraussetzungen.
+
+Art. 21
+
+Direktvermarktung
+
+1 Die Betreiber verkaufen ihre Elektrizität selber am Markt.
+2 Für einzelne Anlagetypen, insbesondere für kleine Anlagen, kann der Bundesrat
+
+vorsehen, dass deren Betreiber die Elektrizität nicht direkt vermarkten müssen,
+sondern sie zum Referenz-Marktpreis (Art. 23) einspeisen können, sofern der Aufwand der Betreiber für die Direktvermarktung unverhältnismässig gross wäre. Der
+Bundesrat kann dieses Recht befristen.
+3 Die Einspeisevergütung setzt sich bei der Direktvermarktung für den einzelnen
+
+Betreiber aus dem von ihm am Markt erzielten Erlös und der Einspeiseprämie für
+die eingespeiste Elektrizität zusammen. In den Fällen nach Absatz 2 setzt sie sich
+aus dem Referenz-Marktpreis und der Einspeiseprämie zusammen.
+4 Die Einspeiseprämie ergibt sich aus der Differenz zwischen dem Vergütungssatz
+
+und dem Referenz-Marktpreis.
+5 Übersteigt der Referenz-Marktpreis den Vergütungssatz, so steht der übersteigende
+
+Teil dem Netzzuschlagsfonds (Art. 37) zu.
+Art. 22
+
+Vergütungssatz
+
+1 Der Vergütungssatz orientiert sich an den bei der Inbetriebnahme einer Anlage
+
+massgeblichen Gestehungskosten von Referenzanlagen. Die Referenzanlagen entsprechen der jeweils effizientesten Technologie; diese muss langfristig wirtschaftlich sein.
+2 Der Vergütungssatz bleibt während der ganzen Vergütungsdauer gleich.
+
+9
+
+730.0
+
+Energie im Allgemeinen
+
+3 Der Bundesrat erlässt Ausführungsbestimmungen, insbesondere über:
+
+a.
+
+die Vergütungssätze je Erzeugungstechnologie, Kategorie und Leistungsklasse;
+
+b.
+
+ein allfälliges einzelfallweises Festlegen des Vergütungssatzes durch das
+Bundesamt für Energie (BFE) für Anlagen, die nicht sinnvoll einer Referenzanlage zugewiesen werden können;
+
+c.
+
+eine periodische Überprüfung der Vergütungssätze, unter anderem anhand
+der jeweiligen Kapitalkosten;
+
+d.
+
+die Anpassung der Vergütungssätze;
+
+e.
+
+Ausnahmen vom Grundsatz nach Absatz 2, insbesondere über die Anpassung der Vergütungssätze für bereits am Einspeisevergütungssystem teilnehmende Anlagen, wenn bei der jeweiligen Referenzanlage übermässige
+Gewinne oder übermässige Verluste erzielt werden.
+
+Art. 23
+
+Referenz-Marktpreis
+
+1 Der Referenz-Marktpreis ist ein für einen bestimmten Zeitraum gemittelter Markt-
+
+preis.
+2 Der Bundesrat regelt die Festlegung des Referenz-Marktpreises für die einzelnen
+
+Anlagetypen. Der für die Mittelung massgebliche Zeitraum soll umso länger sein, je
+besser die Produktion zeitlich steuerbar ist.
+
+5. Kapitel:
+Investitionsbeitrag für Photovoltaik-, Wasserkraft- und
+Biomasseanlagen
+Art. 24
+
+Allgemeine Voraussetzungen und Zahlungsmodalitäten
+
+1 Die Betreiber der folgenden Anlagen können, sofern die Mittel reichen (Art. 35
+
+und 36), einen Investitionsbeitrag in Anspruch nehmen:
+a.
+
+Photovoltaikanlagen: für neue Anlagen mit einer Leistung von weniger als
+30 kW und für erhebliche Erweiterungen oder Erneuerungen solcher Anlagen; der Bundesrat kann eine höhere Leistungsobergrenze festlegen;
+
+b.
+
+Wasserkraftanlagen, ausgenommen Pumpspeicherkraftwerke:
+1. für Neuanlagen mit einer Leistung von mehr als 10 MW,
+2. für erhebliche Erweiterungen oder Erneuerungen von bestehenden Anlagen mit einer Leistung von mindestens 300 kW;
+
+c.
+
+Biomasseanlagen: für neue Kehrichtverbrennungs- und neue Klärgasanlagen
+sowie für neue Holzkraftwerke von regionaler Bedeutung und für erhebliche
+Erweiterungen oder Erneuerungen solcher Anlagen.
+
+2 Die Ausnahmen für Wasserkraftanlagen nach Artikel 19 Absatz 5 gelten auch im
+
+Rahmen dieses Kapitels.
+10
+
+730.0
+
+Energiegesetz
+
+3 Die Betreiber können nur einen Investitionsbeitrag in Anspruch nehmen, wenn die
+
+neue Anlage oder die erheblich erweiterte oder erneuerte Anlage nach dem 1. Januar
+2013 in Betrieb genommen worden ist.
+4 Die Betreiber von Photovoltaikanlagen erhalten den Investitionsbeitrag als einmalige Zahlung (Einmalvergütung). Für die Betreiber von Wasserkraft- und Biomasseanlagen kann der Bundesrat eine gestaffelte Auszahlung vorsehen.
+
+Art. 25
+
+Einmalvergütung für Photovoltaikanlagen
+
+1 Die
+
+Einmalvergütung für Photovoltaikanlagen nach Artikel 24 Absatz 1 Buchstabe a beträgt höchstens 30 Prozent der bei der Inbetriebnahme massgeblichen
+Investitionskosten von Referenzanlagen.
+
+2 Der Bundesrat legt die Ansätze fest; er kann Kategorien bilden.
+
+Art. 26
+
+Investitionsbeitrag für Wasserkraftanlagen
+
+1 Der Investitionsbeitrag für Wasserkraftanlagen nach Artikel 24 Absatz 1 Buch-
+
+stabe b wird im Einzelfall bestimmt. Er beträgt für Wasserkraftanlagen mit einer
+Leistung von bis zu 10 MW höchstens 60 Prozent der anrechenbaren Investitionskosten, für Wasserkraftanlagen mit einer Leistung von mehr als 10 MW höchstens
+40 Prozent.
+2 Der Bundesrat legt die Bemessungskriterien und Ansätze fest. Er kann für erheb-
+
+liche Erweiterungen oder Erneuerungen unterhalb einer bestimmten Schwelle Ansätze nach dem Referenzanlagenprinzip festlegen.
+Art. 27
+
+Investitionsbeitrag für Biomasseanlagen
+
+1 Der Investitionsbeitrag für Biomasseanlagen nach Artikel 24 Absatz 1 Buchstabe c
+
+wird im Einzelfall bestimmt. Er beträgt höchstens 20 Prozent der anrechenbaren
+Investitionskosten.
+2 Der Bundesrat legt die Bemessungskriterien und Ansätze fest. Er kann für Investi-
+
+tionen in Klärgasanlagen unterhalb einer bestimmten Schwelle Ansätze nach dem
+Referenzanlagenprinzip festlegen.
+Art. 28
+
+Baubeginn
+
+1 Wer einen Investitionsbeitrag nach Artikel 26 oder 27 in Anspruch nehmen will,
+
+darf mit den Bau-, Erweiterungs- oder Erneuerungsarbeiten erst beginnen, nachdem
+das BFE eine Zusicherung abgegeben hat. Das BFE kann einen früheren Baubeginn
+bewilligen.
+2 Wer ohne Zusicherung oder ohne Bewilligung eines früheren Baubeginns mit den
+
+Bau-, Erweiterungs- oder Erneuerungsarbeiten einer Wasserkraft- oder einer Biomasseanlage beginnt, erhält keinen Investitionsbeitrag nach Artikel 26 oder 27.
+3 Der Bundesrat kann diese Regeln auf die Einmalvergütung für Photovoltaikanla-
+
+gen ab einer bestimmten Leistung ausdehnen.
+
+11
+
+730.0
+Art. 29
+
+Energie im Allgemeinen
+
+Bedingungen und Einzelheiten
+
+1 Der Bundesrat regelt die Einzelheiten für die Einmalvergütung und für die Investi-
+
+tionsbeiträge nach den Artikeln 26 und 27, insbesondere:
+a.
+
+das Antragsverfahren;
+
+b.
+
+die Ansätze für die Einmalvergütung und für die Investitionsbeiträge, einschliesslich der anrechenbaren Kosten, wobei er für die verschiedenen
+Technologien unterschiedliche Berechnungsmethoden vorsehen kann;
+
+c.
+
+die periodische Überprüfung und Anpassung dieser Ansätze;
+
+d.
+
+die Kriterien, anhand derer beurteilt wird, ob eine Erweiterung oder Erneuerung einer Anlage erheblich ist;
+
+e.
+
+die Kriterien, anhand derer Neuanlagen von erheblichen Erweiterungen oder
+Erneuerungen unterschieden werden.
+
+2 Bei der Festlegung der Ansätze und bei deren allfälliger Anpassung ist sicherzustellen, dass die Einmalvergütung und die Investitionsbeiträge die nicht amortisierbaren Mehrkosten nicht übersteigen. Die nicht amortisierbaren Mehrkosten ergeben
+sich aus der Differenz zwischen den kapitalisierten Gestehungskosten für die Elektrizitätsproduktion und dem erzielbaren kapitalisierten Marktpreis.
+3 Der Bundesrat kann ausserdem vorsehen:
+
+a.
+
+energetische, ökologische und andere Mindestanforderungen;
+
+b.
+
+die Anforderungen an den Betrieb und die Betriebstüchtigkeit der Anlagen;
+
+c.
+
+eine Rückforderung der Einmalvergütung oder der Investitionsbeiträge, namentlich wenn die Bedingungen des Energiemarktes zu einer übermässigen
+Rentabilität führen;
+
+d.
+
+die für eine Einmalvergütung nötige Mindestgrösse einer Anlage;
+
+e.
+
+Höchstbeiträge;
+
+f.
+
+einen Ausschluss oder eine Kürzung der Einmalvergütung oder der Investitionsbeiträge, wenn anderweitig eine Finanzhilfe ausgerichtet wurde;
+
+g.
+
+eine Mindestdauer, während der ein Betreiber für eine Anlage, für die er
+schon eine Einmalvergütung oder einen Investitionsbeitrag erhalten hat,
+nicht erneut eine solche oder einen solchen in Anspruch nehmen kann.
+
+6. Kapitel: Besondere Unterstützungsmassnahmen
+Art. 30
+1 Die
+
+Marktprämie für Elektrizität aus Grosswasserkraftanlagen
+
+Betreiber von Grosswasserkraftanlagen mit einer Leistung von mehr als
+10 MW können für die Elektrizität aus diesen Anlagen, die sie am Markt unter den
+Gestehungskosten verkaufen müssen, eine Marktprämie in Anspruch nehmen,
+soweit die Mittel reichen (Art. 35 und 36). Die Marktprämie soll die nicht gedeckten
+Gestehungskosten ausgleichen, beträgt aber höchstens 1,0 Rappen/kWh.
+
+12
+
+730.0
+
+Energiegesetz
+
+2 Müssen nicht die Betreiber selbst das Risiko nicht gedeckter Gestehungskosten
+
+tragen, sondern ihre Eigner, so steht diesen anstelle der Betreiber die Marktprämie
+zu, sofern die Betreiber diese Risikotragung bestätigen. Müssen nicht die Eigner
+ihrerseits das Risiko nicht gedeckter Gestehungskosten tragen, sondern Elektrizitätsversorgungsunternehmen, weil sie vertraglich zum Bezug der Elektrizität zu
+Gestehungskosten oder ähnlichen Konditionen verpflichtet sind, so steht diesen
+Unternehmen anstelle der Eigner die Marktprämie zu, sofern die Eigner diese Risikotragung bestätigen.
+3 Die Berechtigten stellen im gleichen Gesuch Antrag für sämtliche zur Marktprämie
+
+berechtigende Elektrizität in ihrem Portfolio, auch wenn diese von verschiedenen
+Anlagen oder Betreibern stammt.
+4 Der Bundesrat regelt die Einzelheiten, insbesondere:
+
+a.
+
+die Ermittlung von Referenzpreisen, die als Marktpreis heranzuziehen sind
+und die auch für ausserbörslich gehandelte Elektrizität gelten;
+
+b.
+
+eine allfällige Berücksichtigung weiterer relevanter Erlöse;
+
+c.
+
+die anrechenbaren Kosten und deren Ermittlung;
+
+d.
+
+eine allfällige Delegation an das BFE zur näheren Bestimmung der gesamten
+Erlöse und Kosten, einschliesslich der Kapitalkosten;
+
+e.
+
+die Abgrenzung zum Investitionsbeitrag für erhebliche Erweiterungen oder
+Erneuerungen (Art. 24 Abs. 1 Bst. b Ziff. 2);
+
+f.
+
+das Verfahren, einschliesslich der einzureichenden Unterlagen, die Auszahlungsmodalitäten und die Zusammenarbeit zwischen dem BFE und der Eidgenössischen Elektrizitätskommission (ElCom);
+
+g.
+
+Offenlegungspflichten von nicht selber anspruchsberechtigten Betreibern
+und Eignern;
+
+h.
+
+die spätere ganze oder teilweise Rückforderung der Marktprämie, insbesondere wegen unrichtiger oder unvollständiger Angaben.
+
+5 Der Bundesrat unterbreitet der Bundesversammlung bis 2019 einen Erlassentwurf
+
+für die Einführung eines marktnahen Modells bis spätestens zum Zeitpunkt des
+Auslaufens der Unterstützungen für das Einspeisevergütungssystem.
+Art. 31
+
+Marktprämie und Grundversorgung
+
+1 Berechtigte, die mit der Grundversorgung nach Artikel 6 StromVG10 betraut sind,
+
+müssen für die Bestimmung der zur Marktprämie berechtigenden Menge Elektrizität
+rechnerisch diejenige Menge abziehen, die sie in der Grundversorgung maximal
+verkaufen könnten.
+2 Die abzuziehende Menge reduziert sich im Umfang anderer Elektrizität aus erneu-
+
+erbaren Energien in der Grundversorgung.
+
+10
+
+SR 734.7
+
+13
+
+730.0
+
+Energie im Allgemeinen
+
+3 Die Berechtigten dürfen die Gestehungskosten der abgezogenen Menge bei ihren
+
+Verkäufen in der Grundversorgung in die dortigen Tarife einrechnen. Das darf auch
+tun, wer infolge des Abzugs keine Marktprämie erhält.
+4 Der Bundesrat kann Vorgaben für die Grundversorgungstarife machen.
+
+Art. 32
+
+Wettbewerbliche Ausschreibungen für Effizienzmassnahmen
+
+Der Bundesrat sieht wettbewerbliche Ausschreibungen für Effizienzmassnahmen
+vor, insbesondere für Massnahmen:
+a.
+
+zur Förderung des sparsamen und effizienten Umgangs mit Elektrizität in
+Gebäuden, Anlagen, Unternehmen und Fahrzeugen;
+
+b.
+
+zur Reduktion von Umwandlungsverlusten bei elektrischen Anlagen zur
+Elektrizitätsproduktion und -verteilung;
+
+c.
+
+zur Nutzung nicht anders nutzbarer Abwärme für die Elektrizitätsproduktion.
+
+Art. 33
+
+Geothermie-Erkundungsbeiträge und Geothermie-Garantien
+
+1 An die Kosten für die Erkundung von geothermischen Ressourcen zur Produktion
+
+von Elektrizität können Beiträge geleistet werden. Deren Höhe beträgt höchstens
+60 Prozent der anrechenbaren Investitionskosten.
+2 Zur Risikoabsicherung von Investitionen im Rahmen der Erkundung von geother-
+
+mischen Ressourcen und der Errichtung von Geothermie-Anlagen zur Produktion
+von Elektrizität können Garantien geleistet werden. Deren Höhe beträgt höchstens
+60 Prozent der anrechenbaren Investitionskosten.
+3 Für die Erkundung von geothermischen Ressourcen kann entweder der Beitrag
+
+oder die Garantie in Anspruch genommen werden.
+4 Der Bundesrat regelt die Einzelheiten, insbesondere die anrechenbaren Investi-
+
+tionskosten und das Verfahren.
+Art. 34
+
+Entschädigung nach Gewässerschutz- und Fischereigesetzgebung
+
+Dem Inhaber einer Wasserkraftanlage (Wasserkraftwerk im Sinne der Gewässerschutzgesetzgebung) sind die vollständigen Kosten für die Massnahmen nach Artikel 83a des Gewässerschutzgesetzes vom 24. Januar 199111 oder nach Artikel 10 des
+Bundesgesetzes vom 21. Juni 199112 über die Fischerei zu erstatten.
+
+11
+12
+
+14
+
+SR 814.20
+SR 923.0
+
+730.0
+
+Energiegesetz
+
+7. Kapitel: Netzzuschlag
+1. Abschnitt: Erhebung, Verwendung und Netzzuschlagsfonds
+Art. 35
+
+Erhebung und Verwendung
+
+1 Die Vollzugsstelle gemäss Artikel 64 erhebt von den Netzbetreibern einen Zu-
+
+schlag auf dem Netznutzungsentgelt für das Übertragungsnetz (Netzzuschlag) und
+legt ihn in den Netzzuschlagsfonds (Art. 37) ein. Die Netzbetreiber können den
+Netzzuschlag auf die Endverbraucherinnen und Endverbraucher überwälzen.
+2 Mit dem Netzzuschlag werden finanziert:
+
+a.
+
+die Einspeiseprämie nach Artikel 21 im Einspeisevergütungssystem und die
+damit verbundenen Abwicklungskosten;
+
+b.
+
+die nicht durch Marktpreise gedeckten Kosten für Einspeisevergütungen
+nach bisherigem Recht;
+
+c.
+
+die nicht durch Marktpreise gedeckten Kosten für die Mehrkosten-Vergütungen nach Artikel 73 Absatz 4;
+
+d.
+
+die Einmalvergütung nach Artikel 25 und die Investitionsbeiträge nach den
+Artikeln 26 und 27;
+
+e.
+
+die Marktprämie für Elektrizität aus Grosswasserkraftanlagen nach Artikel 30;
+
+f.
+
+die Kosten der wettbewerblichen Ausschreibungen nach Artikel 32;
+
+g.
+
+die Geothermie-Erkundungsbeiträge und die Verluste aus GeothermieGarantien nach Artikel 33;
+
+h.
+
+die Entschädigung nach Artikel 34;
+
+i.
+
+die jeweiligen Vollzugskosten, insbesondere die notwendigen Kosten der
+Vollzugsstelle;
+
+j.
+
+die Kosten des BFE, die diesem aus seinen Aufgaben gegenüber der Vollzugsstelle entstehen.
+
+3 Der
+
+Netzzuschlag beträgt höchstens 2,3 Rappen/kWh. Der Bundesrat legt ihn
+bedarfsgerecht fest.
+Art. 36
+
+Begrenzung für einzelne Verwendungen und Warteliste
+
+1 Beim Einsatz der Mittel für die einzelnen Verwendungen sind die folgenden Höch-
+
+stanteile zu beachten:
+a.
+
+ein Höchstanteil von je 0,1 Rappen/kWh für die:
+1. wettbewerblichen Ausschreibungen,
+2. Geothermie-Erkundungsbeiträge und -Garantien,
+3. Entschädigung nach Artikel 34;
+
+15
+
+730.0
+
+Energie im Allgemeinen
+
+b.
+
+ein über die letzten fünf Jahre gemittelter Höchstanteil von je 0,1 Rappen/kWh für die Investitionsbeiträge nach Artikel 26 für Wasserkraftanlagen
+mit einer Leistung von mehr als 10 MW;
+
+c.
+
+ein Höchstanteil von 0,2 Rappen/kWh für die Marktprämie für Elektrizität
+aus Grosswasserkraftanlagen.
+
+2 Das BFE legt jährlich die Mittel fest, die für die Betreiber von Photovoltaikanlagen
+
+eingesetzt werden, die am Einspeisevergütungssystem teilnehmen (PhotovoltaikKontingent). Es strebt dabei einen kontinuierlichen Zubau an und trägt der Kostenentwicklung bei der Photovoltaik einerseits und bei den übrigen Technologien
+andererseits Rechnung. Es berücksichtigt überdies die Belastung der Elektrizitätsnetze sowie die Speichermöglichkeiten.
+3 Es kann auch für die Einmalvergütung für Photovoltaikanlagen ab einer bestimm-
+
+ten Leistung, für die Investitionsbeiträge für erhebliche Erweiterungen oder Erneuerungen an Wasserkraftanlagen mit einer Leistung von bis zu 10 MW und für die
+Investitionsbeiträge für sämtliche Biomasseanlagen die zur Verfügung stehenden
+Mittel festlegen (Kontingente), wenn dies nötig ist, um ein Missverhältnis zwischen
+diesen Kosten und denjenigen für das Einspeisevergütungssystem zu vermeiden.
+4 Der Bundesrat regelt die Folgen der Begrenzungen nach diesem Artikel. Er kann
+
+für das Einspeisevergütungssystem, für die Einmalvergütung für Photovoltaikanlagen ab einer bestimmten Leistung und für die Investitionsbeiträge nach den
+Artikeln 26 und 27 Wartelisten vorsehen. Für deren Abbau kann er auch andere
+Kriterien als das Anmeldedatum vorsehen.
+Art. 37
+
+Netzzuschlagsfonds
+
+1 Der Bundesrat errichtet für den Netzzuschlag einen Spezialfonds nach Artikel 52
+
+des Finanzhaushaltsgesetzes vom 7. Oktober 200513 (Netzzuschlagsfonds).
+2 Der Netzzuschlagsfonds wird im UVEK verwaltet. Die zuständigen Bundesämter
+
+und die Vollzugsstelle sind so mit Mitteln zu versorgen, dass sie in ihrem Vollzugszuständigkeitsbereich (Art. 62) die nötigen Zahlungen leisten können.
+3 Die Eidgenössische Finanzverwaltung legt die Mittel des Netzzuschlagsfonds an.
+Sie werden in der Jahresrechnung des Bundes unter dem Fremdkapital bilanziert.
+4 Der Netzzuschlagsfonds darf sich nicht verschulden. Seine Mittel sind zu verzin-
+
+sen.
+5 Die
+
+Eidgenössische Finanzkontrolle prüft jährlich die Rechnung des Netzzuschlagsfonds.
+
+6 Über die Einlagen und Entnahmen sowie den Stand des Fondsvermögens ist jähr-
+
+lich ein Bericht zu erstellen.
+
+13
+
+16
+
+SR 611.0
+
+730.0
+
+Energiegesetz
+
+Art. 38
+
+Auslaufen der Unterstützungen
+
+1 Neue
+
+Verpflichtungen werden nicht mehr eingegangen spätestens ab dem
+1. Januar:
+a.
+
+des sechsten Jahres nach Inkrafttreten dieses Gesetzes: im Einspeisevergütungssystem;
+
+b.
+
+des Jahres 2031 für:
+1. Einmalvergütung nach Artikel 25,
+2. Investitionsbeiträge nach den Artikeln 26 und 27,
+3. wettbewerbliche Ausschreibungen nach Artikel 32,
+4. Geothermie-Erkundungsbeiträge und -Garantien nach Artikel 33.
+
+2 Ab dem 1. Januar des sechsten Jahres nach Inkrafttreten dieses Gesetzes können
+
+für Grosswasserkraftanlagen keine Marktprämien nach Artikel 30 mehr ausgerichtet
+werden.
+
+2. Abschnitt: Rückerstattung
+Art. 39
+
+Anspruchsberechtigte
+
+1 Endverbraucherinnen und Endverbraucher, deren Elektrizitätskosten mindestens
+
+10 Prozent der Bruttowertschöpfung ausmachen, erhalten den bezahlten Netzzuschlag vollumfänglich zurückerstattet.
+2 Endverbraucherinnen und Endverbraucher, deren Elektrizitätskosten mindestens 5,
+
+aber weniger als 10 Prozent der Bruttowertschöpfung ausmachen, erhalten den
+bezahlten Netzzuschlag teilweise zurückerstattet; der Betrag richtet sich dabei nach
+dem Verhältnis zwischen Elektrizitätskosten und Bruttowertschöpfung.
+3 Keinen Anspruch auf Rückerstattung haben Endverbraucherinnen oder Endver-
+
+braucher des öffentlichen oder privaten Rechts, die überwiegend eine ihnen gesetzlich oder vertraglich übertragene öffentlich-rechtliche Aufgabe wahrnehmen. In
+Ausnahme dazu erhalten solche Endverbraucherinnen oder Endverbraucher unabhängig von ihrer Stromintensität den Netzzuschlag zurückerstattet, den sie für den
+Betrieb von Grossforschungsanlagen in Forschungseinrichtungen mit nationaler
+Bedeutung bezahlt haben; der Bundesrat bezeichnet diese Grossforschungsanlagen.
+Art. 40
+
+Voraussetzungen
+
+Der Netzzuschlag wird nur zurückerstattet, wenn:
+a.
+
+sich die Endverbraucherin oder der Endverbraucher in einer Zielvereinbarung mit dem Bund dazu verpflichtet hat, die Energieeffizienz zu steigern;
+
+b.
+
+die Endverbraucherin oder der Endverbraucher dem Bund regelmässig darüber Bericht erstattet;
+
+c.
+
+die Endverbraucherin oder der Endverbraucher für das betreffende Geschäftsjahr ein Gesuch stellt;
+17
+
+730.0
+
+Energie im Allgemeinen
+
+d.
+
+der Rückerstattungsbetrag im betreffenden Geschäftsjahr mindestens 20 000
+Franken beträgt.
+
+Art. 41
+
+Zielvereinbarung
+
+1 Die Zielvereinbarung muss spätestens in dem Geschäftsjahr abgeschlossen worden
+
+sein, für das die Rückerstattung beantragt wird.
+2 Die Zielvereinbarung orientiert sich an den Grundsätzen der sparsamen und effi-
+
+zienten Energienutzung, am Stand der Technik und umfasst die wirtschaftlichen
+Massnahmen. Diese müssen wirtschaftlich tragbar sein und andere, bereits getroffene Effizienzmassnahmen angemessen berücksichtigen.
+3 Endverbraucherinnen und Endverbraucher, die die mit der Zielvereinbarung einge-
+
+gangene Verpflichtung nicht vollständig einhalten, haben keinen Anspruch auf
+Rückerstattung. Unberechtigterweise erhaltene Rückerstattungen müssen zurückbezahlt werden.
+4 Das BFE überprüft die Einhaltung der Zielvereinbarung. Die Endverbraucherinnen
+
+und Endverbraucher müssen ihm die dazu erforderlichen Unterlagen zur Verfügung
+stellen und während der üblichen Arbeitszeit Zutritt zu den Einrichtungen gewähren.
+5 Der Bundesrat regelt insbesondere:
+
+a.
+
+die Mindestdauer und die Eckpunkte der Zielvereinbarung;
+
+b.
+
+allfällige bei der Erarbeitung der Zielvereinbarung geltende Fristen und Modalitäten;
+
+c.
+
+die Periodizität für die Rückerstattung sowie deren Abwicklung.
+
+Art. 42
+
+Härtefall
+
+Der Bundesrat kann in Härtefällen auch für andere Endverbraucherinnen und Endverbraucher als diejenigen nach Artikel 39, die durch den Netzzuschlag in ihrer
+Wettbewerbsfähigkeit erheblich beeinträchtigt würden, eine teilweise Rückerstattung des bezahlten Netzzuschlags vorsehen.
+Art. 43
+
+Verfahren
+
+Der Bundesrat regelt das Verfahren; insbesondere legt er die Frist fest, innert der das
+Gesuch eingereicht werden muss.
+
+8. Kapitel: Sparsame und effiziente Energienutzung
+Art. 44
+1 Zur
+
+Serienmässig hergestellte Anlagen, Fahrzeuge und Geräte
+
+Reduktion des Energieverbrauchs erlässt der Bundesrat für serienmässig
+hergestellte Anlagen, Fahrzeuge, Geräte und für deren serienmässig hergestellte
+Bestandteile Vorschriften über:
+
+18
+
+730.0
+
+Energiegesetz
+
+a.
+
+einheitliche und vergleichbare Angaben des spezifischen Energieverbrauchs,
+der Energieeffizienz sowie der energieverbrauchsrelevanten Eigenschaften;
+
+b.
+
+das energietechnische Prüfverfahren;
+
+c.
+
+die Anforderungen an das Inverkehrbringen, bei Elektrogeräten einschliesslich des Standby-Verbrauchs.
+
+2 Statt Vorschriften über die Anforderungen an das Inverkehrbringen zu erlassen,
+
+kann der Bundesrat marktwirtschaftliche Instrumente einführen.
+3 Sofern für bestimmte Produkte keine Vorschriften gemäss Absatz 1 bestehen, kann
+
+das BFE mit Herstellern und Importeuren entsprechende Vereinbarungen treffen.
+4 Der Bundesrat und das BFE orientieren sich an der Wirtschaftlichkeit und an den
+
+besten verfügbaren Technologien und berücksichtigen internationale Normen und
+Empfehlungen anerkannter Fachorganisationen. Die Anforderungen an das Inverkehrbringen und die Ziele marktwirtschaftlicher Instrumente sind dem Stand der
+Technik und den internationalen Entwicklungen anzupassen.
+5 Der Bundesrat kann die Vorschriften über die Anforderungen an das Inverkehr-
+
+bringen auch für den Eigengebrauch anwendbar erklären.
+6 Werden serienmässig hergestellte Anlagen, Geräte oder deren serienmässig herge-
+
+stellte Bestandteile von einer harmonisierten Norm nach dem Bauproduktegesetz
+vom 21. März 201414 (BauPG) erfasst oder ist für diese eine Europäische Technische Bewertung nach dem BauPG ausgestellt worden, so treten an die Stelle der
+Absätze 1–5 die Vorschriften über die Verwendung, Inbetriebnahme, Anwendung
+oder Installation.
+Art. 45
+
+Gebäude
+
+1 Die Kantone schaffen im Rahmen ihrer Gesetzgebung günstige Rahmenbedingun-
+
+gen für die sparsame und effiziente Energienutzung sowie die Nutzung erneuerbarer
+Energien. Sie unterstützen die Umsetzung von Verbrauchsstandards zur sparsamen
+und effizienten Energienutzung. Dabei vermeiden sie ungerechtfertigte technische
+Handelshemmnisse.
+2 Sie
+
+erlassen Vorschriften über die sparsame und effiziente Energienutzung in
+Neubauten und in bestehenden Gebäuden. Sie geben bei ihren Vorschriften den
+Anliegen der sparsamen und effizienten Energienutzung sowie der Nutzung erneuerbarer Energien und von Abwärme nach Möglichkeit den Vorrang. Die Kantone
+tragen den Anliegen des Ortsbild-, Heimat- und Denkmalschutzes angemessen
+Rechnung.
+
+3 Sie erlassen insbesondere Vorschriften über:
+
+a.
+
+14
+
+den maximal zulässigen Anteil nicht erneuerbarer Energien zur Deckung des
+Wärmebedarfs für Heizung und Warmwasser; beim erneuerbaren Anteil
+kann Abwärme angerechnet werden;
+
+SR 933.0
+
+19
+
+730.0
+
+Energie im Allgemeinen
+
+b.
+
+die Neuinstallation und über den Ersatz von ortsfesten elektrischen Widerstandsheizungen;
+
+c.
+
+die verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung bei Neubauten und bei wesentlichen Erneuerungen bestehender Gebäude;
+
+d.
+
+die Produktion erneuerbarer Energien und über die Energieeffizienz.
+
+4 Beim Erlass der Vorschriften nach Absatz 3 Buchstabe d beachten sie, dass bei
+
+beheizten Gebäuden, die mindestens den Minergie-, den MuKEn-Standard oder
+einen vergleichbaren Baustandard erreichen, eine durch die Wärmedämmung oder
+durch Anlagen zur besseren Nutzung einheimischer erneuerbarer Energien verursachte Überschreitung von maximal 20 cm bei der Berechnung insbesondere der
+Gebäudehöhe, der Gebäude-, Grenz-, Gewässer-, Strassen- oder Parkplatzabstände
+und bei Baulinien nicht mitgezählt wird.
+5 Sie erlassen einheitliche Vorschriften über die Angabe des Energieverbrauchs von
+
+Gebäuden (Gebäudeenergieausweis). Sie können für ihr Kantonsgebiet festlegen,
+dass der Energieausweis obligatorisch ist; sehen sie ein Obligatorium vor, so legen
+sie fest, in welchen Fällen der Ausweis obligatorisch ist.
+Art. 46
+
+Energieverbrauch in Unternehmen
+
+1 Bund und Kantone setzen sich ein für eine sparsame und effiziente Nutzung der
+
+Energie in Unternehmen.
+2 Der Bund kann zu diesem Zweck Vereinbarungen mit Unternehmen über Ziele zur
+
+Steigerung der Energieeffizienz abschliessen. Diese Zielvereinbarungen müssen
+wirtschaftlich tragbar sein. Der Bund setzt sich im Weiteren ein für die Verbreitung
+und die Akzeptanz der Zielvereinbarungen und der damit verbundenen Massnahmen. Er sorgt für ein koordiniertes Vorgehen mit den Kantonen.
+3 Die Kantone erlassen Vorschriften über den Abschluss von Vereinbarungen zwi-
+
+schen ihnen und Grossverbrauchern über Ziele zur Steigerung der Energieeffizienz
+und sehen Vorteile bei Abschluss und Einhaltung dieser Zielvereinbarungen vor. Sie
+harmonisieren ihre Vorschriften mit denjenigen des Bundes über Zielvereinbarungen. Diese Zielvereinbarungen müssen wirtschaftlich tragbar sein.
+
+9. Kapitel: Förderung
+1. Abschnitt: Massnahmen
+Art. 47
+
+Information und Beratung
+
+1 Der Bund und die Kantone informieren und beraten die Öffentlichkeit und die
+
+Behörden über die Sicherstellung einer wirtschaftlichen und umweltverträglichen
+Energieversorgung, über die Möglichkeiten einer sparsamen und effizienten Energienutzung sowie über die Nutzung erneuerbarer Energien. Sie koordinieren ihre
+Tätigkeiten. Dem Bund obliegt vorwiegend die Information, den Kantonen hauptsächlich die Beratung.
+
+20
+
+730.0
+
+Energiegesetz
+
+2 Bund und Kantone können im Rahmen ihrer Aufgaben zusammen mit Privaten
+
+Informations- und Beratungsorganisationen schaffen. Der Bund kann Kantone und
+private Organisationen bei ihrer Informations- und Beratungstätigkeit unterstützen.
+Art. 48
+
+Aus- und Weiterbildung
+
+1 Der Bund fördert in Zusammenarbeit mit den Kantonen die Aus- und Weiterbil-
+
+dung von Personen, die mit Aufgaben nach diesem Gesetz betraut sind.
+2 Er
+
+kann die Aus- und Weiterbildung von Energiefachleuten, insbesondere im
+Baubereich, unterstützen.
+Art. 49
+
+Forschung, Entwicklung und Demonstration
+
+1 Der Bund fördert die Grundlagenforschung, die anwendungsorientierte Forschung
+
+und die forschungsnahe Entwicklung neuer Energietechnologien, insbesondere im
+Bereich der sparsamen und effizienten Energienutzung, der Energieübertragung und
+-speicherung sowie der Nutzung erneuerbarer Energien. Er berücksichtigt dabei die
+Anstrengungen der Kantone und der Wirtschaft.
+2 Er kann nach Anhörung des Standortkantons unterstützen:
+
+a.
+
+Pilot- und Demonstrationsanlagen sowie Pilot- und Demonstrationsprojekte;
+
+b.
+
+Feldversuche und Analysen, die der Erprobung und Beurteilung von Energietechniken, der Evaluation energiepolitischer Massnahmen oder der Erfassung der erforderlichen Daten dienen.
+
+3 Pilot- und Demonstrationsanlagen mit ausländischem Standort sowie Pilot- und
+
+Demonstrationsprojekte, die im Ausland durchgeführt werden, können ausnahmsweise unterstützt werden, wenn durch sie in der Schweiz eine Wertschöpfung generiert wird.
+4 Der Bund kann die Pilot- und Demonstrationsanlagen sowie die Pilot- und Demonstrationsprojekte, die unterstützt werden sollen, teilweise mittels eines wettbewerblichen Verfahrens auswählen. Zu diesem Zweck kann das BFE Aufrufe zur
+Einreichung von Gesuchen zu bestimmten Themen und innerhalb einer bestimmten
+Frist veröffentlichen. Gesuche zu den in den Aufrufen enthaltenen Themen können
+im betreffenden Jahr nur berücksichtigt werden, wenn sie im Rahmen des wettbewerblichen Verfahrens und fristgerecht gestellt werden.
+
+Art. 50
+
+Energie- und Abwärmenutzung
+
+Der Bund kann im Bereich der Energie- und Abwärmenutzung Massnahmen unterstützen zur:
+a.
+
+sparsamen und effizienten Energienutzung;
+
+b.
+
+Nutzung erneuerbarer Energien;
+
+c.
+
+Nutzung der Abwärme, insbesondere von Kraftwerken, von Abfallverbrennungs-, Abwasserreinigungs-, Dienstleistungs- und von Industrieanlagen,
+sowie zur Verteilung der Abwärme in Nah- und Fernwärmenetzen.
+21
+
+730.0
+
+Energie im Allgemeinen
+
+2. Abschnitt: Finanzierung
+Art. 51
+
+Grundsätze
+
+1 Der Bund kann die Massnahmen nach den Artikeln 47, 48 und 50 entweder in der
+
+Form von jährlichen Globalbeiträgen an die Kantone oder von Finanzhilfen an
+Einzelprojekte fördern. Für Einzelprojekte zur Umsetzung der Massnahmen nach
+Artikel 50 gewährt er nur in Ausnahmefällen Finanzhilfen, insbesondere wenn:
+a.
+
+das Einzelprojekt von exemplarischer Bedeutung ist; oder
+
+b.
+
+das Einzelprojekt Teil eines Programms des Bundes ist, mit dem die Markteinführung neuer Technologien gefördert werden soll.
+
+2 Massnahmen nach den Artikeln 47, 48 und 50 können im Rahmen von Global-
+
+beiträgen nach Artikel 34 des CO2-Gesetzes vom 23. Dezember 201115 finanziert
+werden, sofern die dort genannten Voraussetzungen erfüllt sind.
+3 Die Förderung nach Artikel 49 Absatz 1 richtet sich auch für Einzelprojekte nach
+
+dem Bundesgesetz vom 14. Dezember 201216 über die Förderung der Forschung und
+der Innovation.
+4 Die Unterstützung nach Artikel 49 Absatz 2 erfolgt in der Form von Finanzhilfen
+
+nach Artikel 53.
+Art. 52
+
+Globalbeiträge
+
+1 Globalbeiträge werden nur gewährt, sofern ein Kanton über ein Förderprogramm
+
+im jeweiligen Bereich verfügt. Sie dürfen den vom Kanton zur Durchführung des
+Förderprogramms bewilligten jährlichen Kredit nicht überschreiten.
+2 Im Bereich Information und Beratung (Art. 47) sowie Aus- und Weiterbildung
+
+(Art. 48) werden insbesondere Programme zur Förderung der sparsamen und effizienten Energienutzung unterstützt.
+3 Im Bereich Energie- und Abwärmenutzung (Art. 50) sind mindestens 50 Prozent
+
+des einem Kanton zugesprochenen Globalbeitrags zur Förderung von Massnahmen
+Privater, einschliesslich des Anschlusses an bestehende oder neue Nah- und Fernwärmenetze, einzusetzen. Massnahmen im Gebäudebereich werden zudem nur
+unterstützt, sofern das kantonale Förderprogramm die Erstellung eines Gebäudeenergieausweises mit Beratungsbericht vorschreibt; der Bundesrat regelt die Ausnahmen,
+namentlich für Fälle, in denen eine solche Beitragsvoraussetzung unverhältnismässig
+ist.
+4 Die Höhe der Globalbeiträge an die einzelnen Kantone bemisst sich nach der
+
+Wirksamkeit des kantonalen Förderprogramms und der Höhe des kantonalen Kredits. Die Kantone erstatten dem BFE jährlich Bericht.
+
+15
+16
+
+22
+
+SR 641.71
+SR 420.1
+
+730.0
+
+Energiegesetz
+
+5 Die in einem Jahr nicht verwendeten finanziellen Mittel sind dem Bund zurück-
+
+zuerstatten. Anstelle einer Rückerstattung kann das BFE den Übertrag zugunsten des
+Folgejahrs bewilligen.
+6 Der Bundesrat regelt die Einzelheiten, insbesondere die Voraussetzungen, die die
+
+Kantone erfüllen müssen, damit ihnen Globalbeiträge gewährt werden.
+Art. 53
+
+Finanzhilfen an Einzelprojekte
+
+1 Finanzhilfen an Einzelprojekte werden in der Regel in Form von nicht rückzahlba-
+
+ren Geldleistungen gewährt. Betriebsbeiträge werden nur ausnahmsweise gewährt.
+Die rückwirkende Unterstützung ist ausgeschlossen.
+2 Die Finanzhilfen dürfen 40 Prozent der anrechenbaren Kosten nicht übersteigen.
+
+Ausnahmsweise können die Finanzhilfen auf 60 Prozent der anrechenbaren Kosten
+erhöht werden. Massgeblich für die Ausnahme sind die Qualität des Projektes, das
+besondere Interesse des Bundes und die finanzielle Situation der Finanzhilfeempfängerin oder des Finanzhilfeempfängers.
+3 Als anrechenbare Kosten gelten:
+
+a.
+
+bei den Finanzhilfen nach Artikel 49 Absatz 2: die nicht amortisierbaren
+Mehrkosten gegenüber den Kosten für konventionelle Techniken;
+
+b.
+
+bei den Finanzhilfen nach Artikel 50: die Mehrinvestitionen gegenüber den
+Kosten für konventionelle Techniken;
+
+c.
+
+bei den übrigen Finanzhilfen: die Aufwendungen, die tatsächlich entstanden
+und für die effiziente Erfüllung der Aufgabe unbedingt erforderlich sind.
+
+4 Wird mit einem geförderten Projekt ein erheblicher Gewinn erwirtschaftet, so kann
+
+der Bund die Finanzhilfe ganz oder teilweise zurückfordern.
+5 Der Bundesrat regelt die Einzelheiten; insbesondere legt er die Kriterien für die
+
+Gewährung von Finanzhilfen an Einzelprojekte fest.
+
+10. Kapitel: Internationale Vereinbarungen
+Art. 54
+1 Der Bundesrat kann internationale Vereinbarungen abschliessen, die in den An-
+
+wendungsbereich dieses Gesetzes fallen und nicht dem Referendum unterliegen.
+2 Er setzt sich dafür ein, dass Systeme von Drittstaaten den Binnenenergiemarkt
+
+nicht verzerren und den Betrieb einheimischer Produktionsanlagen nicht gefährden.
+
+23
+
+730.0
+
+Energie im Allgemeinen
+
+11. Kapitel: Untersuchung der Wirkungen und Datenbearbeitung
+Art. 55
+
+Monitoring
+
+1 Das BFE untersucht regelmässig, wie weit die Massnahmen dieses Gesetzes zur
+
+Erreichung der Richtwerte nach den Artikeln 2 und 3 beigetragen haben, und erstellt
+in Zusammenarbeit mit dem Staatssekretariat für Wirtschaft und weiteren Bundesstellen ein detailliertes Monitoring.
+2 Die Ergebnisse der Untersuchungen sind zu veröffentlichen.
+3 Der Bundesrat beurteilt alle fünf Jahre die Auswirkungen und die Wirksamkeit der
+
+Massnahmen nach diesem Gesetz und erstattet der Bundesversammlung Bericht
+über die Ergebnisse sowie über den Stand der Erreichung der Richtwerte nach den
+Artikeln 2 und 3. Zeichnet sich ab, dass die Richtwerte nicht erreicht werden können, so beantragt er gleichzeitig die zusätzlich notwendigen Massnahmen.
+Art. 56
+
+Bereitstellung von Daten
+
+1 Die für die Untersuchungen und das Monitoring nach Artikel 55 sowie für statisti-
+
+sche Auswertungen benötigten Informationen und Personendaten sind dem BFE auf
+Anfrage hin zu liefern durch:
+a.
+
+das Bundesamt für Umwelt (BAFU);
+
+b.
+
+das Bundesamt für Verkehr;
+
+c.
+
+das Bundesamt für Strassen;
+
+d.
+
+das Bundesamt für Raumentwicklung;
+
+e.
+
+das Bundesamt für Zivilluftfahrt;
+
+f.
+
+die ElCom;
+
+g.
+
+die nationale Netzgesellschaft (Art. 18 StromVG17);
+
+h.
+
+die Vollzugsstelle;
+
+i.
+
+die Unternehmen der Energieversorgung;
+
+j.
+
+die Kantone und Gemeinden.
+
+2 Der Bundesrat legt die notwendigen Informationen und Daten fest.
+
+Art. 57
+
+Auskunftspflicht
+
+1 Wer energieverbrauchende Anlagen, Fahrzeuge und Geräte herstellt, einführt, in
+
+Verkehr bringt oder betreibt, muss den Bundesbehörden die Auskünfte erteilen, die
+sie für die Vorbereitung, die Durchführung und die Untersuchung der Wirksamkeit
+der Massnahmen benötigen.
+
+17
+
+24
+
+SR 734.7
+
+730.0
+
+Energiegesetz
+
+2 Den Behörden sind die notwendigen Unterlagen zur Verfügung zu stellen, und es
+
+ist ihnen während der üblichen Arbeitszeit der Zutritt zu den Einrichtungen zu
+ermöglichen.
+Art. 58
+
+Bearbeitung von Personendaten
+
+1 Die zuständigen Bundesbehörden und die Vollzugsstelle nach Artikel 64 können
+
+im Rahmen der Zweckbestimmung dieses Gesetzes Personendaten, einschliesslich
+besonders schützenswerter Daten über Sanktionen und die entsprechenden Verfahren, bearbeiten.
+2 Sie können diese Daten elektronisch aufbewahren.
+3 Der Bundesrat legt fest, welche Personendaten bearbeitet werden dürfen und wie
+
+lange sie aufzubewahren sind.
+Art. 59
+
+Bekanntgabe von Personendaten
+
+1 Der Bundesrat kann aus Gründen der Transparenz und der Information der End-
+
+verbraucherinnen und -verbraucher die Unternehmen der Energiewirtschaft verpflichten, anonymisierte Personendaten zu veröffentlichen oder den zuständigen
+Bundesbehörden weiterzugeben. Sie können insbesondere dazu verpflichtet werden,
+folgende Angaben zu veröffentlichen oder weiterzugeben:
+a.
+
+Stromverbrauch und Wärmekonsum der Gesamtheit der Kundinnen und
+Kunden oder einzelner Kundengruppen;
+
+b.
+
+Angebote im Bereich der erneuerbaren Energien und der sparsamen und effizienten Energienutzung;
+
+c.
+
+getroffene oder geplante Massnahmen zur Förderung des sparsamen und effizienten Elektrizitätsverbrauchs sowie der Nutzung einheimischer und erneuerbarer Energien.
+
+2 Die zuständigen Bundesbehörden können diese anonymisierten Personendaten in
+
+geeigneter Form veröffentlichen, wenn:
+a.
+
+dies einem öffentlichen Interesse entspricht; und
+
+b.
+
+die Daten weder Geschäfts- noch Fabrikationsgeheimnisse enthalten.
+
+12. Kapitel: Vollzug, Zuständigkeiten und Verfahren
+Art. 60
+
+Vollzug
+
+1 Der Bundesrat vollzieht dieses Gesetz.
+2 Die Kantone vollziehen die Artikel 44 Absatz 6 und 45; sie vollziehen die Arti-
+
+kel 5, 10, 12, 14, 47 und 48, soweit diese Bestimmungen es vorsehen. Sind diese
+Bestimmungen im Rahmen des einer Bundesbehörde zugewiesenen Vollzugs eines
+anderen Bundesgesetzes anzuwenden, so ist dafür nicht die kantonale Behörde
+
+25
+
+730.0
+
+Energie im Allgemeinen
+
+zuständig, sondern die nach dem betreffenden Bundesgesetz für den Vollzug zuständige Bundesbehörde. Sie hört vor ihrem Entscheid die betroffenen Kantone an.
+3 Der Bundesrat erlässt die Ausführungsbestimmungen. Er kann den Erlass techni-
+
+scher oder administrativer Vorschriften dem BFE übertragen.
+4 Die Kantone informieren das UVEK regelmässig über ihre Vollzugsmassnahmen.
+
+Art. 61
+
+Gebühren
+
+1 Die
+
+Erhebung von Gebühren richtet sich nach Artikel 46a des Regierungsund Verwaltungsorganisationsgesetzes vom 21. März 199718. Der Bundesrat sieht
+namentlich Gebühren vor für Dienstleistungen, die im Zusammenhang mit der
+Rückerstattung des Netzzuschlags nach den Artikeln 39–43 des vorliegenden Gesetzes stehen.
+2 Er kann zudem Gebühren vorsehen für Untersuchungen und Kontrollen.
+3 Ausgenommen von der Gebührenerhebung sind insbesondere die Informations-
+
+und Beratungstätigkeiten des BFE nach Artikel 47 Absatz 1.
+Art. 62
+
+Zuständigkeiten von Bundesbehörden und Zivilgerichten
+
+1 Das BFE trifft die Massnahmen und Verfügungen nach diesem Gesetz, soweit der
+
+Bund zuständig ist und dieses Gesetz die Zuständigkeit keiner anderen Behörde
+zuweist.
+2 Das BAFU entscheidet im Einvernehmen mit dem betroffenen Kanton über die
+
+Entschädigung nach Artikel 34.
+3 Die ElCom entscheidet, vorbehältlich Absatz 4, bei Streitigkeiten aufgrund der
+
+Artikel 15, 16–18 und 73 Absätze 4 und 5.
+4 Die Zivilgerichte beurteilen:
+
+a.
+
+Streitigkeiten aus Vereinbarungen nach Artikel 17 Absatz 1;
+
+b.
+
+Streitigkeiten aus dem Rechtsverhältnis zwischen Grundeigentümerinnen
+und Grundeigentümern einerseits und Mieterinnen und Mietern oder Pächterinnen und Pächtern andererseits im Zusammenhang mit dem Zusammenschluss zum Eigenverbrauch.
+
+Art. 63
+
+Besondere Zuständigkeiten
+
+1 Für den Vollzug in den folgenden Bereichen ist die Vollzugsstelle gemäss Arti-
+
+kel 64 zuständig:
+
+18
+
+26
+
+a.
+
+Herkunftsnachweiswesen (Art. 9);
+
+b.
+
+Einspeisevergütungssystem (Art. 19);
+
+c.
+
+Einspeisevergütung nach bisherigem Recht;
+
+d.
+
+Einmalvergütung für Photovoltaikanlagen (Art. 25);
+
+SR 172.010
+
+730.0
+
+Energiegesetz
+
+e.
+
+Erstattung der Mehrkosten aus Verträgen nach Artikel 73 Absatz 4.
+
+f.
+
+weitere, ihr vom Bundesrat übertragene Aufgaben, die die Verwendung der
+Mittel aus dem Netzzuschlag betreffen oder mit dem Herkunftsnachweiswesen zusammenhängen.
+
+2 Die Vollzugsstelle trifft die nötigen Massnahmen und Verfügungen.
+3 Über Geschäfte, die im Einzelfall oder generell von grosser Tragweite sind, ent-
+
+scheidet die Vollzugsstelle in Absprache mit dem BFE.
+Art. 64
+
+Vollzugsstelle
+
+1 Die Vollzugsstelle ist eine Tochtergesellschaft der nationalen Netzgesellschaft, an
+
+der diese sämtliche Anteile hält. Sie hat die Rechtsform einer privatrechtlichen
+Aktiengesellschaft mit Sitz in der Schweiz, eine eigene Firma und schlanke Strukturen.
+2 Die Mitglieder von Verwaltungsrat und Geschäftsleitung müssen von der Elektrizi-
+
+tätswirtschaft unabhängig sein, dürfen aber, wenn sie dieses Unabhängigkeitserfordernis erfüllen, auch für die nationale Netzgesellschaft tätig sein. Die Vollzugsstelle
+darf keine Anteile an anderen Gesellschaften halten und richtet keine Dividenden
+und vergleichbare geldwerte Leistungen an die nationale Netzgesellschaft aus. Sie
+darf diese und deren Aktionärinnen und Aktionäre bei ihrer Vollzugstätigkeit gegenüber anderen Gesuchstellerinnen und Gesuchstellern nicht bevorzugt behandeln.
+3 Das BFE genehmigt die Statuten der Vollzugsstelle und übt die Aufsicht über diese
+
+aus. Es genehmigt ausserdem das Budget und die Abrechnung über die Vollzugsausgaben.
+4 Die Vollzugsstelle unterliegt der ordentlichen Revision. Die Revisionsstelle erstat-
+
+tet nebst der Vollzugsstelle auch dem BFE umfassend Bericht.
+5 Die Vollzugsstelle ist nicht in die konsolidierte Jahresrechnung der nationalen
+
+Netzgesellschaft einzubeziehen. Der Bundesrat kann weitere Bestimmungen zur
+Rechnungslegung erlassen.
+6 Die Vollzugsstelle ist von allen direkten Steuern von Bund, Kantonen und Ge-
+
+meinden befreit.
+Art. 65
+
+Tätigkeit der Vollzugsstelle
+
+1 Zweck und Aufgabe der Vollzugsstelle ist einzig die Vollzugstätigkeit nach Arti-
+
+kel 63.
+2 Die Vollzugsstelle informiert das BFE regelmässig über ihre Tätigkeit und liefert
+
+ihm die für die Erfüllung seiner Aufgaben nötigen Informationen.
+3 Die
+
+nationale Netzgesellschaft stellt der Vollzugsstelle, gegen angemessenes
+Entgelt und soweit nötig, gesamtbetriebliche Dienstleistungen zur Verfügung und
+gewährt ihr Zugang zu allen für die Erhebung des Netzzuschlags und den Vollzug
+benötigten Daten und Informationen.
+
+27
+
+730.0
+
+Energie im Allgemeinen
+
+Art. 66
+
+Einsprache, Rechtsschutz und Behördenbeschwerde
+
+1 Bei der Vollzugsstelle kann gegen deren Verfügungen betreffend das Einspeise-
+
+vergütungssystem (Art. 19), die Einspeisevergütung nach bisherigem Recht und die
+Einmalvergütung für Photovoltaikanlagen (Art. 25) innert 30 Tagen nach Eröffnung
+Einsprache erhoben werden. Das Einspracheverfahren ist in der Regel kostenlos.
+Parteientschädigungen werden nicht ausgerichtet; in stossenden Fällen kann davon
+abgewichen werden.
+2 Die Verfügungen des BFE, des BAFU, der ElCom und der Vollzugsstelle sowie, in
+
+den Fällen nach Absatz 1, deren Einspracheentscheide können nach den allgemeinen
+Bestimmungen über die Bundesrechtspflege beim Bundesverwaltungsgericht angefochten werden.
+3 Das BFE ist berechtigt, gegen Verfügungen der kantonalen Behörden in Anwen-
+
+dung dieses Gesetzes und seiner Ausführungserlasse Rechtsmittel zu ergreifen.
+Art. 67
+
+Beizug Dritter zum Vollzug
+
+1 Die für die jeweiligen Aufgaben zuständigen Bundesstellen können Dritte zum
+
+Vollzug beiziehen, dies insbesondere im Zusammenhang mit:
+a.
+
+der Marktprämie für Elektrizität aus Grosswasserkraftanlagen gemäss Artikel 30;
+
+b.
+
+der Rückerstattung des Netzzuschlages (Art. 39–43);
+
+c.
+
+der Umsetzung von marktwirtschaftlichen Instrumenten (Art. 44 Abs. 2);
+
+d.
+
+der Erarbeitung von Zielvereinbarungen (Art. 46);
+
+e.
+
+der Konzeptionierung, Durchführung und Koordination von Programmen
+zur Förderung der sparsamen und effizienten Energienutzung sowie der Nutzung einheimischer und erneuerbarer Energien (Art. 47, 48 und 50).
+
+2 Die beigezogenen Dritten können ermächtigt werden, für ihre im Rahmen der
+
+Vollzugsaufgaben ausgeführten Tätigkeiten zu ihren Gunsten Gebühren zu erheben.
+Der Bundesrat erlässt die Gebührenordnung.
+3 Der Bund schliesst mit den beigezogenen Dritten einen Leistungsauftrag ab. Darin
+
+ist insbesondere Folgendes festzulegen:
+a.
+
+Art, Umfang und Abgeltung von Leistungen, die von den Dritten zu erbringen sind;
+
+b.
+
+die Modalitäten für eine periodische Berichterstattung, Qualitätskontrolle,
+Budgetierung und Rechnungslegung;
+
+c.
+
+die allfällige Erhebung von Gebühren.
+
+4 Die Dritten unterstehen für die ihnen übertragenen Aufgaben der Aufsicht des
+
+Bundes.
+5 Das BFE kann für Prüf-, Kontroll- und Überwachungsaufgaben Dritte beiziehen.
+
+28
+
+730.0
+
+Energiegesetz
+
+Art. 68
+
+Amtsgeheimnis
+
+Alle Personen, die mit dem Vollzug dieses Gesetzes betraut sind, unterliegen dem
+Amtsgeheimnis.
+Art. 69
+
+Enteignung
+
+1 Für das Erstellen von Anlagen, die der Gewinnung von Geothermie und Kohlen-
+
+wasserstoffen, der Speicherung von Energie oder der Nutzung und Verteilung von
+Abwärme dienen und im öffentlichen Interesse liegen, können die Kantone enteignen oder dieses Recht an Dritte übertragen.
+2 Die Kantone können in ihren Vorschriften das Bundesgesetz vom 20. Juni 193019
+
+über die Enteignung für anwendbar erklären. Sie sehen vor, dass die Präsidentin
+oder der Präsident der eidgenössischen Schätzungskommission das abgekürzte
+Verfahren bewilligen kann, wenn sich die von der Enteignung Betroffenen genau
+bestimmen lassen.
+3 Für Anlagen nach Absatz 1, die auf dem Gebiet mehrerer Kantone liegen, kann das
+
+Enteignungsrecht nach dem Bundesgesetz vom 20. Juni 1930 über die Enteignung
+beansprucht werden.
+
+13. Kapitel: Strafbestimmungen
+Art. 70
+
+Übertretungen
+
+1 Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
+
+19
+
+a.
+
+Vorschriften über den Herkunftsnachweis, die Elektrizitätsbuchhaltung und
+die Kennzeichnung von Elektrizität verletzt (Art. 9);
+
+b.
+
+im Rahmen des Einspeisevergütungssystems (Art. 19) oder der Einmalvergütung (Art. 25) oder der Investitionsbeiträge (Art. 26 und 27) unrichtige
+oder unvollständige Angaben macht;
+
+c.
+
+im Zusammenhang mit der Marktprämie für Elektrizität aus Grosswasserkraftanlagen (Art. 30 und 31) unrichtige oder unvollständige Angaben
+macht;
+
+d.
+
+im Rahmen der Erhebung des Netzzuschlags (Art. 35) oder der Rückerstattung des Netzzuschlags (Art. 39–43) oder im Zusammenhang mit der für
+die Rückerstattung des Netzzuschlags abgeschlossenen Zielvereinbarung
+(Art. 40 Bst. a und 41) unrichtige oder unvollständige Angaben macht;
+
+e.
+
+Vorschriften über serienmässig hergestellte Anlagen, Fahrzeuge und Geräte
+verletzt (Art. 44);
+
+f.
+
+von der zuständigen Behörde verlangte Auskünfte verweigert oder unrichtige oder unvollständige Angaben macht (Art. 57);
+
+SR 711
+
+29
+
+730.0
+
+Energie im Allgemeinen
+
+g.
+
+gegen eine Ausführungsvorschrift, deren Übertretung für strafbar erklärt
+wird, oder gegen eine unter Hinweis auf die Strafandrohung dieses Artikels
+an ihn gerichtete Verfügung verstösst.
+
+2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 20 000 Franken.
+
+Art. 71
+
+Verfolgung und Beurteilung
+
+1 Die Verfolgung und Beurteilung von Widerhandlungen gegen dieses Gesetz richtet
+
+sich nach dem Bundesgesetz vom 22. März 197420 über das Verwaltungsstrafrecht
+(VStrR). Zuständige Behörde ist das BFE.
+2 Fällt eine Busse von höchstens 20 000 Franken in Betracht und würde die Ermitt-
+
+lung der nach Artikel 6 VStrR strafbaren Personen Untersuchungsmassnahmen
+bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so
+kann die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle
+den Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.
+
+14. Kapitel: Schlussbestimmungen
+Art. 72
+
+Übergangsbestimmungen zum Einspeisevergütungssystem und
+zum Netzzuschlag
+
+1 Betreibern von Anlagen, die beim Inkrafttreten dieses Gesetzes bereits eine Vergütung nach bisherigem Recht (Art. 7a Energiegesetz vom 26. Juni 199821) erhalten,
+steht diese weiterhin zu. Für den laufenden Betrieb gilt das neue Recht; der Bundesrat kann abweichende Regelungen vorsehen, soweit dies aufgrund von schützenswerten Interessen der Betreiber angezeigt ist.
+2 Für Betreiber, denen die Vergütung vor dem Inkrafttreten dieses Gesetzes zuge-
+
+sichert wurde (positiver Bescheid), gelten die folgenden Neuerungen nicht:
+a.
+
+die Ausschlüsse nach Artikel 19 Absatz 4 von:
+1. Wasserkraftanlagen mit einer Leistung von weniger als 1 MW,
+2. Photovoltaikanlagen mit einer Leistung von weniger als 30 kW,
+3. gewissen Biomasseanlagen;
+
+b.
+
+die Beschränkung der Teilnahme am Einspeisevergütungssystem auf Neuanlagen und damit der Ausschluss von erheblichen Anlageerweiterungen
+oder -erneuerungen;
+
+c.
+
+der 1. Januar 2013 als Stichdatum für die Neuanlage.
+
+3 Für Betreiber und Projektanten, die bis zum Inkrafttreten dieses Gesetzes keinen
+
+positiven Bescheid erhalten haben, insbesondere für diejenigen, denen mitgeteilt
+wurde, ihre Anlage sei auf der Warteliste (Wartelistenbescheid), gilt das neue Recht,
+auch wenn ihre Anlage beim Inkrafttreten dieses Gesetzes schon in Betrieb ist. Sie
+20
+21
+
+30
+
+SR 313.0
+AS 2007 3425
+
+730.0
+
+Energiegesetz
+
+können nicht am Einspeisevergütungssystem teilnehmen, wenn Artikel 19 sie davon
+ausschliesst. Die nach den Artikeln 25, 26 oder 27 Berechtigten können stattdessen
+eine Einmalvergütung oder einen anderen Investitionsbeitrag in Anspruch nehmen.
+4 Die nach Artikel 19 Berechtigten, denen bis zum 31. Juli 2013 ein Wartelistenbe-
+
+scheid ausgestellt wurde, können am Einspeisevergütungssystem teilnehmen, auch
+wenn ihre Anlage vor dem 1. Januar 2013 in Betrieb genommen wurde.
+5 Den
+
+Betreibern, die bereits eine Vergütung nach bisherigem Recht erhalten
+(Abs. 1), steht frei, ob sie an der Direktvermarktung nach Artikel 21 teilnehmen oder
+nicht. Denjenigen, die nicht daran teilnehmen, ist der Referenz-Marktpreis zuzüglich
+der Einspeiseprämie zu vergüten. Der Bundesrat kann dieses Wahlrecht und damit
+diese Art von Vergütung befristen.
+
+6 Der Netzzuschlag steigt im Jahr nach dem Inkrafttreten dieses Gesetzes auf das
+
+Maximum von 2,3 Rappen/kWh und bleibt so lange auf dieser Höhe, bis der Mittelbedarf infolge des Auslaufens der Unterstützungen nach Artikel 38 abnimmt. Danach ist wieder der Bundesrat für die bedarfsgerechte Festlegung des Netzzuschlages zuständig (Art. 35 Abs. 3). Tritt dieses Gesetz nach dem 1. Juli eines Jahres in
+Kraft, so steigt der Netzzuschlag nicht im Folgejahr, sondern erst ein Jahr später auf
+das Maximum von 2,3 Rappen/kWh.
+Art. 73
+
+Übergangsbestimmungen zu anderen Netzzuschlags-Verwendungen
+
+1 Für Berechtigte nach den Artikeln 26 und 27, die vor dem Inkrafttreten dieses
+
+Gesetzes einen Wartelistenbescheid erhalten haben, gilt die Vorschrift zum Baubeginn nach Artikel 28 nicht, sofern die Anlage schon gebaut ist.
+2 Für Berechtigte nach den Artikeln 25, 26 und 27, denen bis zum 31. Juli 2013 ein
+
+Wartelistenbescheid ausgestellt wurde, gilt Artikel 24 Absatz 3 nicht.
+3 Wer zwischen dem 1. August 2013 und dem Inkrafttreten dieses Gesetzes einen
+
+verbindlichen Grundsatzbescheid betreffend Gewährung einer Bürgschaft zur Risikoabsicherung von Geothermie-Anlagen in der Höhe von 50 Prozent der Investitionskosten erhalten hat, kann beim BFE bis sechs Monate nach Inkrafttreten dieses
+Gesetzes eine Neubeurteilung des Grundsatzbescheids nach neuem Recht beantragen. Es besteht kein Rechtsanspruch auf Erhöhung der Garantie.
+4 Für bestehende Verträge zwischen Netzbetreibern und unabhängigen Produzenten
+
+für die Abnahme von Elektrizität aus Anlagen, die erneuerbare Energien nutzen
+(Mehrkostenfinanzierung), gelten die Anschlussbedingungen nach Artikel 7 des
+bisherigen Rechts in der Fassung vom 26. Juni 199822:
+a.
+
+für Wasserkraftanlagen bis zum 31. Dezember 2035;
+
+b.
+
+für alle übrigen Anlagen bis zum 31. Dezember 2025.
+
+5 Die ElCom kann bei Verträgen nach Absatz 4, die die Abnahme von Elektrizität
+
+aus Wasserkraftanlagen regeln, in Einzelfällen die Vergütung angemessen reduzieren, wenn zwischen Übernahmepreis und Produktionskosten ein offensichtliches
+Missverhältnis besteht.
+22
+
+AS 1999 197
+
+31
+
+730.0
+Art. 74
+
+Energie im Allgemeinen
+
+Übergangsbestimmungen zum Netzzuschlagsfonds und
+zur Vollzugsstelle sowie zu den Zuständigkeiten
+
+1 Der Netzzuschlagsfonds ist bis ein Jahr nach Inkrafttreten dieses Gesetzes nach
+
+Artikel 37 zu errichten. Die bisherige Trägerin ist aufzulösen und die geäufneten
+Mittel sind vollständig in den neuen Netzzuschlagsfonds zu überführen.
+2 Die Bundesbehörden, soweit sie mit diesem Gesetz neu zuständig werden, nehmen
+
+ihre Aufgaben sofort nach dem Inkrafttreten dieses Gesetzes auf und werden dabei
+von der nationalen Netzgesellschaft unterstützt, soweit diese nach bisherigem Recht
+zuständig war.
+3 Die Vollzugsstelle ist bis ein Jahr nach Inkrafttreten dieses Gesetzes nach Arti-
+
+kel 64 zu errichten. Die nationale Netzgesellschaft überträgt ihr im Bereich Herkunftsnachweiswesen die Vertretung in den entsprechenden Gremien und überlässt
+ihr im Bereich Vollzug kostenlos die Geräte, Arbeitsinstrumente und mobile Infrastruktur der vormaligen Vollzugseinheit. Der Übergang der Rechte, Pflichten und
+Werte sowie die Eintragungen in das Grundbuch, in das Handelsregister und in
+andere öffentliche Register im Zusammenhang mit der Errichtung erfolgen steuerund gebührenfrei. Der Bundesrat kann weitere Bestimmungen zum Abspaltungsund Errichtungsvorgang erlassen. Die mit diesem Vorgang verbundenen Ausgaben
+unterliegen der Genehmigung durch das BFE.
+4 Die Vollzugsstelle übt ihre Zuständigkeiten (Art. 63) ab ihrer Errichtung aus. Bis
+
+dahin gilt die Zuständigkeitsordnung nach bisherigem Recht.
+5 Streitigkeiten, die aus Verfahren entstanden sind, bei denen die Zuständigkeits-
+
+ordnung nach bisherigem Recht galt, beurteilt die ElCom, sofern sie nach der bisherigen Ordnung zuständig war.
+Art. 75
+
+Übergangsbestimmung zur Rückerstattung des Netzzuschlags
+
+Für Endverbraucherinnen und Endverbraucher, die eine Zielvereinbarung nach bisherigem Recht eingegangen sind, entfällt für die Rückerstattungsperioden nach
+Inkrafttreten dieses Gesetzes die Pflicht zur Einsetzung von mindestens 20 Prozent
+des Rückerstattungsbetrages für Energieeffizienzmassnahmen.
+Art. 76
+
+Aufhebung und Änderung anderer Erlasse
+
+Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
+Art. 77
+
+Referendum und Inkrafttreten
+
+1 Dieses Gesetz untersteht dem fakultativen Referendum.
+2 Der Bundesrat bestimmt das Inkrafttreten.
+
+Datum des Inkrafttretens: 1. Januar 201823
+
+23
+
+32
+
+BRB vom 1. Nov. 2017
+
+Energiegesetz
+
+730.0
+Anhang
+(Art. 76)
+
+Aufhebung und Änderung anderer Erlasse
+I
+Das Energiegesetz vom 26. Juni 199824 wird aufgehoben.
+II
+Die nachstehenden Erlasse werden wie folgt geändert:
+…25
+
+24
+
+25
+
+[AS 1999 197, 2004 4719 Anhang Ziff. II 6, 2006 2197 Anhang Ziff. 69, 2007 3425
+Anhang Ziff. 2, 2010 4285 Ziff. II 2 5061 Ziff. I 2 5065, 2012 3231, 2013 4505,
+2014 899 Ziff. II]
+Die Änderungen können unter AS 2017 6839 konsultiert werden.
+
+33
+
+730.0
+
+34
+
+Energie im Allgemeinen
