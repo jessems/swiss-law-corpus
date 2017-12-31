@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "831.305"
 title: "Reglement über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/99078/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/99081/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19389"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ relatif au remboursement des frais de maladie
 et des frais résultant de l'invalidité en matière
 de prestations complémentaires
 (RMPC)
-du 27.02.2008 (état 01.01.2014)
+du 27.02.2008 (état 01.01.2018)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur les prestations complémentaires à l'AVS/AI du 6 octobre 2006 (LPC) et l'ordonnance y relatives (OPC);
@@ -236,6 +236,18 @@ prévue à l'article 5 alinéa 3 LALPC s'applique par analogie aussi en cas de
 placement temporaire dans des lits de court séjour.
 2
 
+Art. 12b * Frais de séjour en lit d'attente en établissements médico-sociaux (EMS)
+Les frais pour le séjour dans un lit d’attente en EMS reconnu par le canton
+sont remboursés sous déduction d'un montant approprié pour l'entretien.
+1
+
+5
+
+831.305
+La limitation des coûts lors de séjours en home ou dans un hôpital prévue
+à l'article 5 alinéa 3 LALPC s'applique par analogie aussi en cas de placement dans un lit d'attente en EMS.
+2
+
 Art. 13 *
 
 Frais se rapportant à des cures
@@ -244,15 +256,10 @@ Les frais afférents à des cures prescrites par le médecin sont remboursés, a
 1
 
 a)
+b)
 
 pour un séjour de convalescence si la cure s'est déroulée dans un
 home ou dans un hôpital, ou
-
-5
-
-831.305
-b)
-
 pour une cure balnéaire si, durant la cure, la personne assurée était
 sous contrôle médical.
 
@@ -267,7 +274,7 @@ Frais d'aide, de soins et de tâches d'assistance à domicile
 
 Les frais d'aide, de soins et de tâches d'assistance rendus nécessaires en
 raison de l'âge, de l'invalidité, d'un accident ou de la maladie et dispensés
-par des services publics ou reconnus d'utilité publique sont remboursés.
+par les institutions reconnues par le canton sont remboursés. *
 1
 
 En présence d'un tarif échelonné selon les conditions de revenu et de fortune, seul le tarif le plus bas est pris en compte.
@@ -277,8 +284,8 @@ Les prestations d'aide, de soins et d'assistance fournies par des tiers
 peuvent être remboursées seulement sur la base d'un certificat médical détaillé. *
 3
 
-Les frais d'aide ainsi que les frais découlant de soins et de tâches d'assistance dispensés par des institutions privées sont remboursés dans la mesure où ils correspondent aux frais encourus dans un établissement public
-ou reconnu d'utilité publique.
+Les frais d'aide ainsi que les frais découlant de soins et de tâches d'assistance dispensés par des institutions privées sont remboursés dans la mesure où ils correspondent aux frais encourus dans une institution reconnue
+par le canton. *
 4
 
 Pour les personnes vivant à domicile au bénéfice d'une allocation pour impotent, les frais, dûment établis, inhérents à l'aide nécessaire ainsi qu'aux
@@ -287,7 +294,11 @@ jusqu'à concurrence de 4'800 francs par année civile au plus si les prestation
 5
 
 a) * ne vivant pas dans le même ménage, ou
-b) * engagée par une organisation Spitex non reconnue.
+b) * qui n'est pas engagée par une institution reconnue par le canton.
+
+6
+
+831.305
 Lors d'un remboursement au sens de l'alinéa 5, les frais facturés peuvent
 être pris en compte jusqu'à concurrence de 25 francs l'heure au maximum.
 6
@@ -298,19 +309,14 @@ Frais pour le personnel soignant engagé directement
 
 Les frais pour le personnel soignant engagé directement ne sont remboursés aux bénéficiaires d'une allocation pour impotent de degré moyen ou
 grave vivant à domicile que jusqu'à concurrence des frais pour des soins et
-des tâches d'assistance qui ne peuvent être assumés par une organisation
-Spitex reconnue au sens de l'article 51 OAMal.
+des tâches d'assistance qui ne peuvent être assumés par une institution reconnue par le canton au sens de l'article 51 OAMal. *
 1
 
-6
-
-831.305
 Le service de l'action sociale est l'organe compétent désigné par le canton
 pour déterminer la part des soins et des tâches d'assistance qui ne peut,
-dans un cas concret, être assumée par une organisation Spitex reconnue,
-ainsi que le profil de la personne à engager. Si l'organe compétent n'est
-pas consulté ou si ses directives ne sont pas respectées, les frais ne sont
-pas remboursés.
+dans un cas concret, être assumée par une institution reconnue par le canton, ainsi que le profil de la personne à engager. Si l'organe compétent
+n'est pas consulté ou si ses directives ne sont pas respectées, les frais ne
+sont pas remboursés. *
 2
 
 Les frais selon l'alinéa 1 sont remboursés uniquement si la personne soignante: *
@@ -338,6 +344,10 @@ c) * est engagée par la personne assurée ou son représentant légal sur la
 base d'un contrat de travail, et
 d) * est mariée avec l'assuré, vit avec lui sous le régime du partenariat enregistré ou mène de fait une vie de couple avec lui ou est un parent
 en ligne directe avec elle.
+
+7
+
+831.305
 Les frais peuvent être remboursés jusqu'à concurrence de la perte de
 gain maximum subie par la personne soignante. *
 2
@@ -348,9 +358,6 @@ place pour le cas donné et susceptibles d'être remboursés. L'organe compéten
 respectées, les frais ne sont pas remboursés. *
 3
 
-7
-
-831.305
 Art. 17 *
 
 Frais d'aide, de soins et de tâches d'assistance afférents à des
@@ -362,15 +369,13 @@ d'occupation ou une structure de jour analogue sont remboursés:
 1
 
 a)
-b)
-c)
 
 si la personne rentière y séjourne une demi-journée, soit de deux à
 cinq heures par jour;
+b)
 si la personne rentière y séjourne une journée complète, soit plus de
 cinq heures par jour, et
-si la structure de jour relève d'une institution publique ou d'une institution privée reconnue d'utilité publique.
-
+c) * si la structure de jour relève d'une institution reconnue par le canton.
 Pour les personnes rentières AI, les frais pris en compte sont limités à 45
 francs au plus par journée complète passée dans la structure de jour et à
 15 francs au plus pour la demi-journée.
@@ -390,6 +395,9 @@ Aucuns frais ne sont remboursés en cas de séjour dans un home faisant
 l'objet d'un calcul PC selon l'article 10 alinéa 2 LPC.
 5
 
+8
+
+831.305
 Art. 17a * Frais pour les soins médicaux des pieds (podologie)
 Les frais dûment établis pour les soins médicaux des pieds (podologie)
 sont remboursés dans la mesure où ils sont dispensés par un ou une podologue. Le podologue doit disposer d'une autorisation de pratique selon l'ordonnance sur l'exercice des professions de la santé et leur surveillance et
@@ -407,9 +415,6 @@ Frais de transport
 Les frais de transport dûment établis sont remboursés s'ils ont été occasionnés en Suisse et résultent d'une urgence ou d'un transfert indispensable.
 1
 
-8
-
-831.305
 Sont également pris en compte les frais de transport dûment établis jusqu'au lieu de traitement médical le plus proche. Sont remboursés les frais
 correspondant aux tarifs des transports publics pour le trajet le plus direct.
 Si le handicap oblige la personne assurée à recourir à un autre moyen de
@@ -440,6 +445,9 @@ invalide et pour lesquelles des prestations complémentaires sont calculées con
 aux personnes qui obtiennent un revenu dans la structure de jour, pris
 en compte dans le calcul de la prestation complémentaire.
 
+9
+
+831.305
 3 Moyens auxiliaires et appareils auxiliaires
 Art. 19
 
@@ -464,9 +472,7 @@ b)
 qui figurent dans l'annexe de l'ordonnance concernant la remise de
 moyens auxiliaires par l'assurance-vieillesse du 28 août 1978, et
 pour lesquels l'AVS a fourni une contribution.
-9
 
-831.305
 Sont en outre remboursés les frais d'endoprothèses anatomiques ou fonctionnelles, qui sont mises en place lors d'une intervention chirurgicale.
 3
 
@@ -498,6 +504,9 @@ nécessaire ou qu'il s'agisse d'un modèle simple et adéquat, l'assuré doit
 produire une attestation d'un médecin, d'un service social de l'aide aux invalides ou d'un service d'ergothérapie.
 1
 
+10
+
+831.305
 Pour ce qui est des appareils acoustiques, un expert reconnu par l'assurance-invalidité attestera que l'assuré en a besoin et qu'il s'agit d'un modèle
 simple et adéquat.
 2
@@ -519,9 +528,6 @@ Les moyens et appareils auxiliaires remis à titre de prêts sont à retirer aup
 Si le moyen ou l'appareil auxiliaire à remettre à titre de prêt n'est pas disponible auprès d'un fournisseur contractuel, l'assuré peut prétendre à l'obtention d'un appareil neuf.
 3
 
-10
-
-831.305
 La reprise, l'entreposage et la réutilisation des moyens et appareils auxiliaires remis en prêt sont régis par les prescriptions de l'assurance-invalidité.
 4
 
@@ -552,7 +558,9 @@ est propriétaire de l'appartement modifié, ou
 dispose d'un usufruit sur cet appartement, inscrit au registre foncier,
 ou
 dispose d'un droit d'habitation en sa faveur pour cet appartement, inscrit au registre foncier.
+11
 
+831.305
 4 Versement
 Art. 23 *
 
@@ -569,9 +577,6 @@ Directives
 Le département en charge des affaires sociales établit des directives d'application au présent règlement.
 1
 
-11
-
-831.305
 Art. 25 *
 1
 
@@ -591,14 +596,6 @@ a)
 
 2
 
-retouches orthopédiques coûteuses/éléments orthopédiques incorporés aux chaussures de confection.
-
-Lunettes ou verres de contact:
-
-a)
-
-4
-
 orthèses du tronc: en cas d'insuffisance fonctionnelle de la colonne
 vertébrale se traduisant par d'importantes douleurs dorsales et par
 des altérations de la colonne vertébrale révélées par l'examen clinique et radiologique, si cette insuffisance ne peut être palliée par des
@@ -607,9 +604,21 @@ mesures médicales, ou ne peut l'être qu'insuffisamment.
 Chaussures:
 
 a)
-3
+
+12
 
 Moyens auxiliaires
+
+retouches orthopédiques coûteuses/éléments orthopédiques incorporés aux chaussures de confection.
+
+831.305
+3
+
+Lunettes ou verres de contact:
+
+a)
+
+4
 
 lunettes ou verres de contact après opération de la cataracte: pour
 les lunettes ou les verres de contact utilisés directement après l'opération de la cataracte un montant maximum de 500 francs est remboursé. Ce montant maximum est appliqué par personne et par paire
@@ -624,17 +633,11 @@ s'occuper d'un chien-guide et que, grâce à celui-ci, il sera capable de
 se déplacer seul hors de son domicile. Dans le cadre de l'article 19
 RMPC, les frais de location sont remboursés selon la convention tarifaire des écoles pour chiens-guides avec l'assurance-invalidité;
 c)** machines à écrire en braille;
-
-12
-
-831.305
 d)
-
 appareils d'écoute pour supports sonores permettant aux aveugles et
 aux personnes gravement handicapées de la vue d'écouter des
 textes enregistrés sur supports sonores. La contribution maximale
 s'élève à 200 francs.
-
 ** Appareils à remettre à titre de prêt
 5
 
@@ -653,6 +656,10 @@ aux personnes gravement handicapées de la vue d'écouter des
 textes enregistrés sur supports sonores. La contribution maximale
 s'élève à 200 francs.
 ** Appareils à remettre à titre de prêt
+
+13
+
+831.305
 Art. A1-2
 1
 
@@ -673,9 +680,6 @@ g)
 potences;
 ** Appareils à remettre à titre de prêt
 
-13
-
-831.305
 A2 Annexe 2 aux articles 19 et 22
 Art. A2-1
 1
@@ -690,14 +694,34 @@ e)
 f)
 2
 
-b)
-c)
+Liste des moyens auxiliaires favorisant le maintien à domicile
 
-lift d’escalier: seuls sont pris en compte les frais pour le matériel et le
-montage d'un lift d'escalier, dans la mesure où la personne, suite à
-son handicap, n'est pas en mesure d'utiliser l'escalier;
+barre d’appuis;
+main courante;
+lift pour baignoire;
+planche de bain;
+rehausse WC + accessoires;
+siège de douche.
+
+Adaptations d'appartement:
+
+a) * lift d'escalier: seuls sont pris en compte les frais pour le matériel et le
+montage d'un lift d'escalier, dans la mesure où la personne suite, à
+son handicap, n'est pas en mesure d'utiliser l'escalier. Ces frais pour
+l'adaptation d'un appartement peuvent être remboursés seulement s'il
+n'y a pas un monte-escaliers électrique disponible et si aucun frais n'a
+été payé pour un monte-escaliers électrique dans le cadre des prestations complémentaires, dans le 5 dernières années;
+b)
 main courante: seuls sont pris en compte les frais pour le matériel et
 pour le montage de la main courante;
+
+14
+
+831.305
+c)
+
+3
+
 douche: seuls sont pris en compte les frais pour le matériel et le montage d'une douche, dans la mesure où la baignoire existante est remplacée et qu'elle ne peut plus être utilisée par la personne suite à son
 handicap.
 
@@ -711,24 +735,8 @@ e)
 f)
 g)
 h)
-i)
-
-14
-
-barre d’appuis;
-main courante;
-lift pour baignoire;
-planche de bain;
-rehausse WC + accessoires;
-siège de douche.
-
-Adaptations d'appartement:
-
-a)
-
-3
-
-Liste des moyens auxiliaires favorisant le maintien à domicile
+i) *
+j) *
 
 coussin anti-escarres;
 matelas pour prévenir les escarres;
@@ -739,6 +747,12 @@ téléalarm (location ou achat);
 soulève drap;
 voyant lumineux pour malentendants;
 coussin ergonomique;
+monte-escalier électrique: les frais pour ce moyen auxiliaire peuvent
+être remboursés seulement s'il n'y a pas un lift d'escalier déjà installé
+et si aucun frais n'a été payé pour un lift d'escaliers dans le cadre des
+prestations complémentaires.
+
+15
 
 831.305
 
@@ -956,6 +970,8 @@ totalement
 révisé
 totalement
 
+16
+
 BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 45/2013
@@ -995,7 +1011,72 @@ BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 45/2013
 
-15
+831.305
+Décision
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+11.04.2018
+
+Entrée en
+vigueur
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+Elément
+
+Modification
+
+Source publication
+
+Art. 14 al. 1
+Art. 14 al. 4
+Art. 14 al. 5, b)
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 17 al. 1, c)
+Art. A2-1 al. 2, a)
+Art. A2-1 al. 3, i)
+Art. A2-1 al. 3, j)
+Art. 12b
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 16/2018
+
+17
 
 831.305
 
@@ -1041,6 +1122,7 @@ Art. 10 al. 2
 Art. 11 al. 1
 Art. 12 al. 1
 Art. 12a
+Art. 12b
 Art. 13
 
 30.10.2013
@@ -1048,6 +1130,7 @@ Art. 13
 30.10.2013
 30.10.2013
 30.10.2013
+11.04.2018
 30.10.2013
 
 01.01.2014
@@ -1055,12 +1138,18 @@ Art. 13
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2018
 01.01.2014
 
+Art. 14 al. 1
 Art. 14 al. 3
+Art. 14 al. 4
 Art. 14 al. 5
 Art. 14 al. 5, a)
 Art. 14 al. 5, b)
+Art. 14 al. 5, b)
+Art. 15 al. 1
+Art. 15 al. 2
 Art. 15 al. 3
 Art. 15 al. 3, a)
 Art. 15 al. 3, b)
@@ -1073,10 +1162,15 @@ Art. 16 al. 2
 Art. 16 al. 3
 Art. 17
 
+20.12.2017
+30.10.2013
+20.12.2017
 30.10.2013
 30.10.2013
 30.10.2013
-30.10.2013
+20.12.2017
+20.12.2017
+20.12.2017
 30.10.2013
 30.10.2013
 30.10.2013
@@ -1089,10 +1183,15 @@ Art. 17
 30.10.2013
 30.10.2013
 
+01.01.2018
+01.01.2014
+01.01.2018
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2014
 01.01.2014
 01.01.2014
@@ -1105,10 +1204,13 @@ Art. 17
 01.01.2014
 01.01.2014
 
+Art. 17 al. 1, c)
 Art. 17a
 
+20.12.2017
 30.10.2013
 
+01.01.2018
 01.01.2014
 
 Art. 18 al. 3
@@ -1132,31 +1234,7 @@ Art. 21
 01.01.2014
 01.01.2014
 
-Art. 22
-
-30.10.2013
-
-01.01.2014
-
-Art. 23
-
-30.10.2013
-
-01.01.2014
-
-Art. 24
-
-30.10.2013
-
-01.01.2014
-
-Art. 25
-
-30.10.2013
-
-01.01.2014
-
-16
+18
 
 Modification
 
@@ -1177,6 +1255,7 @@ modifié
 modifié
 modifié
 introduit
+introduit
 révisé
 totalement
 modifié
@@ -1193,8 +1272,14 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 révisé
 totalement
+modifié
 révisé
 totalement
 abrogé
@@ -1202,14 +1287,6 @@ introduit
 modifié
 modifié
 modifié
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
 révisé
 totalement
 
@@ -1225,6 +1302,17 @@ BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 45/2013
+BO/Abl. 16/2018
+BO/Abl. 45/2013
+BO/Abl. 52/2017
+BO/Abl. 45/2013
+BO/Abl. 52/2017
+BO/Abl. 45/2013
+BO/Abl. 45/2013
+BO/Abl. 45/2013
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
 BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 45/2013
@@ -1236,15 +1324,7 @@ BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 45/2013
-BO/Abl. 45/2013
-BO/Abl. 45/2013
-BO/Abl. 45/2013
-BO/Abl. 45/2013
-BO/Abl. 45/2013
-BO/Abl. 45/2013
-BO/Abl. 45/2013
-BO/Abl. 45/2013
-BO/Abl. 45/2013
+BO/Abl. 52/2017
 BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 45/2013
@@ -1254,5 +1334,70 @@ BO/Abl. 45/2013
 BO/Abl. 45/2013
 
 831.305
+Elément
 
-17
+Décision
+
+Art. 22
+
+30.10.2013
+
+Entrée en
+vigueur
+01.01.2014
+
+Art. 23
+
+30.10.2013
+
+01.01.2014
+
+Art. 24
+
+30.10.2013
+
+01.01.2014
+
+Art. 25
+
+30.10.2013
+
+01.01.2014
+
+Art. A2-1 al. 2, a)
+Art. A2-1 al. 3, i)
+Art. A2-1 al. 3, j)
+
+20.12.2017
+20.12.2017
+20.12.2017
+
+01.01.2018
+01.01.2018
+01.01.2018
+
+Modification
+
+Source publication
+
+révisé
+totalement
+révisé
+totalement
+révisé
+totalement
+révisé
+totalement
+modifié
+modifié
+introduit
+
+BO/Abl. 45/2013
+BO/Abl. 45/2013
+BO/Abl. 45/2013
+BO/Abl. 45/2013
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+
+19

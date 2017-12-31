@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "831.305"
 title: "Reglement über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/99078/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/99081/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19389"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Reglement
 Behinderungskosten bei den
 Ergänzungsleistungen
 (RKEL)
-vom 27.02.2008 (Stand 01.01.2014)
+vom 27.02.2008 (Stand 01.01.2018)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz über Ergänzungsleistungen zur AHV/IV vom
@@ -234,6 +234,16 @@ Die Begrenzung der Kosten für den Aufenthalt in einem Heim oder Spital
 laut Artikel 5 Absatz 3 AGELG gilt sinngemäss auch für den vorübergehenden Aufenthalt in einem Kurzaufenthaltsbett.
 2
 
+Art. 12b * Kosten bei Aufenthalt in einem Wartebett in Alters- und Pflegeheimen (APH)
+Die Kosten für den Aufenthalt in einem vom Kanton bewilligten Wartebett
+in einem APH werden, nach Abzug eines angemessenen Betrages für den
+Lebensunterhalt, vergütet.
+1
+
+Die Begrenzung der Kosten für den Aufenthalt in einem Heim oder Spital
+laut Artikel 5 Absatz 3 AGELG gilt sinngemäss auch für den Aufenthalt in einem Wartebett eines APH.
+2
+
 Art. 13 *
 
 Kosten für Erholungskuren
@@ -249,7 +259,9 @@ bei einem Rekonvaleszenzaufenthalt die Kur in einem Heim oder
 Spital durchgeführt wurde, oder
 bei einer Badekur, die versicherte Person während der Kur ärztlicher
 Kontrolle untersteht.
+5
 
+831.305
 Die Begrenzung der Kosten für den Aufenthalt in einem Heim oder Spital
 laut Artikel 5 Absatz 3 AGELG gilt sinngemäss auch für Erholungskuren.
 2
@@ -258,23 +270,20 @@ Art. 14
 
 Kosten für Hilfe, Pflege und Betreuung zu Hause
 
-Kosten für Hilfe, Pflege und Betreuung, die infolge Alter, Invalidität, Unfall
-oder Krankheit notwendig ist und von öffentlichen oder gemeinnützigen Trägern erbracht wird, werden vergütet.
+Vergütet werden Kosten für Hilfe, Pflege und Betreuung, die infolge Alter,
+Invalidität, Unfall oder Krankheit notwendig ist und von den vom Kanton anerkannten Institutionen erbracht wird. *
 1
 
 Bei einem nach den Einkommens- oder Vermögensverhältnissen abgestuften Tarif wird nur der tiefste Tarif angerechnet.
 2
 
-5
-
-831.305
 Die Kosten für durch Dritte geleistete Hilfe, Pflege und Betreuung können
 nur auf der Basis einer ausführlichen Bescheinigung des Arztes vergütet
 werden. *
 3
 
 Kosten für Leistungen privater Träger werden vergütet, soweit sie den
-Kosten öffentlicher oder gemeinnütziger Träger entsprechen.
+Kosten einer vom Kanton anerkannten Institution entsprechen. *
 4
 
 Zu Hause wohnenden Bezügern einer Hilflosenentschädigung werden
@@ -284,7 +293,7 @@ einer Person erbracht wird, welche: *
 5
 
 a) * nicht im gleichen Haushalt lebt, oder
-b) * nicht über eine anerkannte Spitex-Organisation eingesetzt wird.
+b) * nicht von einer vom Kanton anerkannten Institution eingesetzt wird.
 Bei einer Vergütung nach Absatz 5 werden Kosten bis höchstens 25 Franken pro Stunde berücksichtigt.
 6
 
@@ -294,16 +303,20 @@ Kosten für direkt angestelltes Pflegepersonal
 
 Kosten für direkt angestelltes Pflegepersonal werden zu Hause wohnenden Bezügern einer Hilflosenentschädigung für schwere oder mittelschwere
 Hilflosigkeit nur für den Teil der Pflege und Betreuung vergütet, der nicht
-durch eine anerkannte Spitex-Organisation im Sinne von Artikel 51 KVV erbracht werden kann.
+durch eine vom Kanton anerkannte Institution im Sinne von Artikel 51 KVV
+erbracht werden kann. *
 1
 
 Eine vom Kanton bezeichnete Stelle legt die Pflege und Betreuung, die im
-konkreten Fall nicht von einer anerkannten Spitex-Organisation erbracht
+konkreten Fall nicht von einer vom Kanton anerkannten Institution erbracht
 werden kann, und das Anforderungsprofil der anzustellenden Person fest.
 Wird die zuständige Stelle nicht beigezogen oder werden deren Vorgaben
-nicht eingehalten, so werden die Kosten nicht vergütet.
+nicht eingehalten, so werden die Kosten nicht vergütet. *
 2
 
+6
+
+831.305
 3
 
 Kosten nach Absatz 1 werden nur vergütet, wenn die pflegende Person: *
@@ -322,9 +335,6 @@ oder betreuen, werden nur vergütet, wenn die pflegende Person: *
 1
 
 a) * nicht in der EL-Berechnung eingeschlossen ist; und
-6
-
-831.305
 b) * durch die Pflege und Betreuung eine länger dauernde, wesentliche
 Erwerbseinbusse erleidet; und
 c) * von der versicherten Person oder ihrer gesetzlichen Vertretung im
@@ -350,14 +360,16 @@ Kosten für Hilfe, Pflege und Betreuung von AHV-/IV-Rentnerinnen und
 
 a)
 b)
-c)
 
 sich die Rentnerin oder der Rentner halbtags, das heisst zwischen
 zwei und fünf Stunden pro Tag dort aufhält;
 sich die Rentnerin oder der Rentner den ganzen Tag, das heisst mehr
 als fünf Stunden pro Tag dort aufhält; und
-die Tagesstruktur von einem öffentlichen oder gemeinnützigen privaten Träger betrieben wird.
+7
 
+831.305
+c) * die Tagesstruktur von einer vom Kanton anerkannten Institution
+betrieben wird.
 Für IV-Rentnerinnen und -Rentner werden Kosten bis höchstens 45 Franken pro Tag bei einem ganztätigen Aufenthalt und höchstens 15 Franken
 bei einem halbtätigen Aufenthalt in der Tagesstruktur angerechnet.
 2
@@ -372,9 +384,6 @@ abzuziehen. Der Naturallohnansatz wird gemäss den für die Alters- und
 Hinterlassenenversicherung geltenden Vorschriften bewertet.
 4
 
-7
-
-831.305
 Keine Kosten werden vergütet bei Heimaufenthalt mit EL-Berechnung
 nach Artikel 10 Absatz 2 ELG.
 5
@@ -409,8 +418,11 @@ Kosten vergütet.
 
 3
 
+8
+
 …*
 
+831.305
 Art. 18a * Transportkosten bei Tagesheimen, Beschäftigungsstätten und
 Tagesstrukturen
 Tagesheime, Beschäftigungsstätten und ähnliche Tagesstrukturen nach
@@ -426,13 +438,10 @@ a)
 
 b)
 
-8
-
 bei Personen, die sich in einem Heim oder einer Institution für Behinderte aufhalten und für die die Ergänzungsleistungen gemäss Artikel
 10 Absatz 2 ELG berechnet wurden;
 bei Personen, die in der Tagesstruktur ein in der Ergänzungsleistungsberechnung zu berücksichtigendes Einkommen erzielen.
 
-831.305
 3 Hilfsmittel und Hilfsgeräte
 Art. 19
 
@@ -459,6 +468,9 @@ nicht aufgrund der Bestimmungen der AHV, der IV oder der Krankenversicherung abg
 Artikel A1-2 des Anhanges 1 werden nur für die Hauspflege leihweise abgegeben.
 4
 
+9
+
+831.305
 Die Anschaffungs-, Montage- oder Mietkosten werden vergütet, sofern
 die Ausführung des Hilfsmittels einfach und zweckmässig ist. Die Montagekosten dürfen die ortsüblichen Ansätze nicht übersteigen. *
 5
@@ -480,9 +492,6 @@ die Bescheinigung eines Arztes, einer Spezialstelle für Invalidenhilfe oder
 einer Beschäftigungstherapiestelle beizubringen.
 1
 
-9
-
-831.305
 Bei Hörapparaten muss die Notwendigkeit und Zweckmässigkeit des Gerätes von einem von der Invalidenversicherung für die Begutachtung von
 Hörmitteln anerkannten Experten bescheinigt sein.
 2
@@ -507,6 +516,9 @@ Ist das leihweise abzugebende Hilfsmittel oder Hilfsgerät bei keinem vertraglic
 Für die Rücknahme, Einlagerung und Weiterverwendung leihweise abgegebener Hilfsmittel oder Hilfsgeräte sind die Vorschriften der Invalidenversicherung massgebend.
 4
 
+10
+
+831.305
 Art. 22 *
 
 Hilfsmittel für den Verbleib zu Hause
@@ -533,14 +545,11 @@ a)
 b)
 c)
 
-10
-
 Eigentümerin der angepassten Wohnung ist, oder
 über ein im Grundbuch zu ihren Gunsten eingetragenes Nutzniessungsrecht für diese Wohnung verfügt, oder
 über ein im Grundbuch zu ihren Gunsten eingetragenes Wohnrecht
 für diese Wohnung verfügt.
 
-831.305
 4 Auszahlung
 Art. 23 *
 
@@ -559,6 +568,9 @@ Das mit dem Sozialwesen betraute Departement erstellt Weisungen über
 die Anwendung des vorliegenden Reglements.
 1
 
+11
+
+831.305
 Art. 25 *
 1
 
@@ -577,7 +589,13 @@ a)
 
 2
 
-Hilfsmittel
+Kostspielige orthopädische Änderungen/Schuhzurichtungen an Konfektionsschuhen.
+
+Brillen und Kontaktlinsen:
+
+a)
+
+4
 
 Rumpforthesen: sofern eine funktionelle Insuffizienz der Wirbelsäule
 mit erheblichen Rückenbeschwerden sowie klinisch und radiologisch
@@ -587,19 +605,9 @@ medizinische Massnahmen nicht oder nur ungenügend zu beeinflussen ist.
 Schuhwerk:
 
 a)
-
-Kostspielige orthopädische Änderungen/Schuhzurichtungen an Konfektionsschuhen.
-
-11
-
-831.305
 3
 
-Brillen und Kontaktlinsen:
-
-a)
-
-4
+Hilfsmittel
 
 Brillen oder Kontaktlinsen nach Staroperationen: Für Brillen oder Kontaktlinsen direkt nach der Staroperation wird ein Betrag von höchstens 500 Franken vergütet. Dieser Höchstbetrag kommt pro Person
 und Augenpaar zur Anwendung. Er wird pro Person zeitlebens nur
@@ -613,9 +621,15 @@ b)** Blindenführhunde sofern die Eignung des Versicherten als Führhundehalter 
 Hauses selbständig fortbewegen kann. Es werden im Rahmen von
 Art. 19 RKEL die monatlichen Mietkosten gemäss dem für die Invalidenversicherung gültigen Tarifvertrag mit den Führhundeschulen vergütet;
 c)** Punktschriftschreibmaschinen;
+
+12
+
+831.305
 d)
+
 Abspielgeräte für Tonträger: für Blinde und hochgradig Sehbehinderte
 zum Abspielen von auf Tonträger gesprochener Literatur. Der Höchstbeitrag beträgt 200 Franken.
+
 ** Leihweise abzugebende Geräte
 5
 
@@ -637,10 +651,6 @@ schwerstgelähmter Versicherter, der nicht in einem Spital oder einer
 spezialisierten Institution für Chronischkranke untergebracht ist, nur
 durch diese Vorrichtung mit der Umwelt in Kontakt treten kann.
 ** Leihweise abzugebende Geräte
-
-12
-
-831.305
 Art. A1-2
 1
 
@@ -661,7 +671,9 @@ Nachtstuhl;
 g)
 Aufzugständer (Bettgalgen).
 ** Leihweise abzugebende Geräte
+13
 
+831.305
 A2 Anhang 2 zu den Artikeln 19 und 22
 Art. A2-1
 1
@@ -687,20 +699,17 @@ Duschstuhl.
 
 Anpassungen der Wohnung:
 
-a)
-
+a) * Treppenlift: Berücksichtigt werden nur die Kosten für das Material und
+die Montage eines Treppenlifts, sofern es der behinderten Person infolge der Behinderung nicht mehr möglich ist, die Treppe zu benutzten. Eine Kostenübernahme für diese Wohnungsanpassung darf nur
+erfolgen, sofern nicht bereits ein elektrischer Treppensteiger vorhanden ist oder Kosten für einen elektrischen Treppensteiger, in den letzten 5 Jahren, im Rahmen der Ergänzungsleistungen vergütet wurden;
 b)
-
-Treppenlift: Berücksichtigt werden nur die Kosten für das Material und
-die Montage eines Treppenlifts, sofern es der behinderten Person infolge der Behinderung nicht mehr möglich ist, die Treppe zu benutzten;
 Handlauf: Berücksichtigt werden nur die Kosten für das Material und
 die Montage des Handlaufs;
-
-13
-
-831.305
 c)
-
+Dusche: Berücksichtigt werden nur die Kosten für das Material und
+die Montage einer Dusche, sofern damit eine vorhandene Badewanne
+ersetzt wird und die Badewanne von der behinderten Person infolge
+der Behinderung nicht mehr genutzt werden konnte.
 3
 
 Andere Hilfsmittel:
@@ -713,14 +722,10 @@ e)
 f)
 g)
 h)
-i)
+i) *
 
 14
 
-Dusche: Berücksichtigt werden nur die Kosten für das Material und
-die Montage einer Dusche, sofern damit eine vorhandene Badewanne
-ersetzt wird und die Badewanne von der behinderten Person infolge
-der Behinderung nicht mehr genutzt werden konnte.
 Antidekubitus-Kissen;
 Antidekubitus-Matratze;
 Rollator und Gehbock;
@@ -729,7 +734,15 @@ Inkontinenz-Schutz (Betteinlagen, Hosen, Einlagen usw.);
 Telealarm (Miete oder Kauf);
 Bettbogen;
 Lichtsignalanlage für Schwerhörige;
-Lagerungskissen.
+Lagerungskissen;
+
+831.305
+j) *
+
+Elektrischer Treppensteiger: Eine Kostenübernahme für dieses Hilfsmittel darf nur erfolgen, sofern nicht bereits ein Treppenlift vorhanden
+ist oder Kosten für einen Treppenlift bereits früher im Rahmen der Ergänzungsleistungen vergütet wurden.
+
+15
 
 831.305
 
@@ -774,6 +787,18 @@ Beschluss
 30.10.2013
 30.10.2013
 30.10.2013
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+20.12.2017
+11.04.2018
+
+16
 
 Inkrafttreten
 01.01.2008
@@ -815,6 +840,16 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -856,6 +891,16 @@ Art. 22
 Art. 23
 Art. 24
 Art. 25
+Art. 14 Abs. 1
+Art. 14 Abs. 4
+Art. 14 Abs. 5, b)
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 17 Abs. 1, c)
+Art. A2-1 Abs. 2, a)
+Art. A2-1 Abs. 3, i)
+Art. A2-1 Abs. 3, j)
+Art. 12b
 
 Änderung
 Erstfassung
@@ -897,6 +942,16 @@ totalrevidiert
 totalrevidiert
 totalrevidiert
 totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 15/2008
@@ -938,8 +993,16 @@ BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 45/2013
-
-15
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 16/2018
 
 831.305
 
@@ -957,11 +1020,17 @@ Art. 10 Abs. 2
 Art. 11 Abs. 1
 Art. 12 Abs. 1
 Art. 12a
+Art. 12b
 Art. 13
+Art. 14 Abs. 1
 Art. 14 Abs. 3
+Art. 14 Abs. 4
 Art. 14 Abs. 5
 Art. 14 Abs. 5, a)
 Art. 14 Abs. 5, b)
+Art. 14 Abs. 5, b)
+Art. 15 Abs. 1
+Art. 15 Abs. 2
 Art. 15 Abs. 3
 Art. 15 Abs. 3, a)
 Art. 15 Abs. 3, b)
@@ -973,6 +1042,7 @@ Art. 16 Abs. 1, d)
 Art. 16 Abs. 2
 Art. 16 Abs. 3
 Art. 17
+Art. 17 Abs. 1, c)
 Art. 17a
 Art. 18 Abs. 3
 Art. 18a
@@ -984,8 +1054,9 @@ Art. 22
 Art. 23
 Art. 24
 Art. 25
-
-16
+Art. A2-1 Abs. 2, a)
+Art. A2-1 Abs. 3, i)
+Art. A2-1 Abs. 3, j)
 
 Beschluss
 27.02.2008
@@ -1000,6 +1071,17 @@ Beschluss
 30.10.2013
 30.10.2013
 30.10.2013
+11.04.2018
+30.10.2013
+20.12.2017
+30.10.2013
+20.12.2017
+30.10.2013
+30.10.2013
+30.10.2013
+20.12.2017
+20.12.2017
+20.12.2017
 30.10.2013
 30.10.2013
 30.10.2013
@@ -1011,6 +1093,7 @@ Beschluss
 30.10.2013
 30.10.2013
 30.10.2013
+20.12.2017
 30.10.2013
 30.10.2013
 30.10.2013
@@ -1022,11 +1105,9 @@ Beschluss
 30.10.2013
 30.10.2013
 30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
+20.12.2017
+20.12.2017
+20.12.2017
 
 Inkrafttreten
 01.01.2008
@@ -1041,6 +1122,17 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2018
+01.01.2014
+01.01.2018
+01.01.2014
+01.01.2018
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2014
 01.01.2014
 01.01.2014
@@ -1052,6 +1144,7 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2018
 01.01.2014
 01.01.2014
 01.01.2014
@@ -1063,11 +1156,9 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
+01.01.2018
+01.01.2018
+01.01.2018
 
 Änderung
 Erstfassung
@@ -1082,6 +1173,7 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
 totalrevidiert
 geändert
 geändert
@@ -1097,7 +1189,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 totalrevidiert
+geändert
 totalrevidiert
 aufgehoben
 eingefügt
@@ -1109,6 +1207,9 @@ totalrevidiert
 totalrevidiert
 totalrevidiert
 totalrevidiert
+geändert
+geändert
+eingefügt
 
 Quelle Publikation
 BO/Abl. 15/2008
@@ -1123,6 +1224,17 @@ BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 45/2013
+BO/Abl. 16/2018
+BO/Abl. 45/2013
+BO/Abl. 52/2017
+BO/Abl. 45/2013
+BO/Abl. 52/2017
+BO/Abl. 45/2013
+BO/Abl. 45/2013
+BO/Abl. 45/2013
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
 BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 45/2013
@@ -1134,6 +1246,7 @@ BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 45/2013
+BO/Abl. 52/2017
 BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 45/2013
@@ -1145,8 +1258,8 @@ BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 45/2013
-BO/Abl. 45/2013
-BO/Abl. 45/2013
-BO/Abl. 45/2013
-BO/Abl. 45/2013
-BO/Abl. 45/2013
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+BO/Abl. 52/2017
+
+17
