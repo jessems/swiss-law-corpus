@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "170"
 title: "Gesetz über die Organisation der Gerichte"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/11624/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/11627/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2998"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation der Gerichte *
 (Gerichtsorganisationsgesetz, GOG)
-Vom 22. Februar 2001 (Stand 1. Januar 2015)
+Vom 22. Februar 2001 (Stand 1. Januar 2018)
 Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 
 1 Gerichte
@@ -80,9 +80,11 @@ seinem Einverständnis präsidiale Funktionen übertragen. *
 2
 Jedem Gericht ist eine Gerichtskanzlei beigegeben.
 3
-Der Landrat legt auf Antrag des Kantonsgerichts die Zahl der Präsidien und
+Der Landrat legt auf Antrag der Gerichtskonferenz die Zahl der Präsidien und
 deren maximales Gesamtpensum sowie die Zahl der Richterinnen und Richter
-fest. *
+fest. Im Übrigen konstituieren sich die Gerichte selbst. Vorbehalten bleiben die
+Bestimmungen des Dekrets über die Organisation und die Spruchkörper der
+Gerichte. *
 § 5
 Ausserordentliche Mitglieder der Gerichte
 1
@@ -112,7 +114,6 @@ Zuständigkeit
 1
 Die örtliche und die sachliche Zuständigkeit der Gerichte bestimmen sich
 nach den Prozessordnungen und nach den anderen Gesetzen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0161
@@ -205,9 +206,7 @@ b.
 sie reiht nach vorgängiger Anhörung die erstinstanzlichen Gerichtspräsidien gestützt auf den Einreihungsplan und die Modellumschreibungen in
 eine Lohnklasse ein und weist ihnen eine Anlauf- oder Erfahrungsstufe
 zu;
-c.
-sie erstellt den Voranschlag der Gerichte zu Handen des Regierungsrates
-und des Landrates und erstellt die Stellenpläne;
+c. * sie erstellt den Aufgaben- und Finanzplan der Gerichte zuhanden des Regierungsrates und des Landrates und erstellt die Stellenpläne;
 d.
 sie erlässt bei Uneinigkeit Regeln über die Zuweisung der Geschäfte in nerhalb der Gerichte;
 e.
@@ -229,12 +228,11 @@ g. *
 
 sie erlässt das Geschäfts- und Organisationsreglement sowie die Stellenpläne der Gerichte und richterlichen Behörden und kann an den erstinstanzlichen Gerichten ein vorsitzendes Präsidium bezeichnen, sofern sich
 ein erstinstanzliches Gericht auf kein solches einigt;
-h.
-sie verabschiedet jährlich den Amtsbericht der Gerichte zuhanden des
-Landrates;
-i.
-sie wählt die Mitglieder der Anwaltsaufsichtskommission und erlässt auf
-deren Antrag das Prüfungsreglement sowie die Verordnung über die Gebühren zum Anwaltsgesetz.
+h. * sie verabschiedet jährlich den Bericht der Gerichte zuhanden des Landrates;
+i. * sie wählt die Mitglieder der Anwaltsaufsichtskommission und erlässt auf
+deren Antrag das Prüfungsreglement sowie die Verordnung über die Gebühren zum Anwaltsgesetz;
+j. * sie sorgt im Rahmen ihrer Führungsverantwortung für ein zweckmässiges
+Controlling.
 4
 Sie hört vorgängig die betroffenen Gerichte an.
 5
@@ -248,7 +246,7 @@ und eine Erste Gerichtsschreiberin oder ein Erster Gerichtsschreiber unterstellt
 Diese nehmen mit beratender Stimme und Antragsrecht in der Regel an den
 Sitzungen der Geschäftsleitung und der Gerichtskonferenz teil.
 3
-Die Gerichtsverwaltung
+Die Gerichtsverwaltung:
 a.
 bereitet die Geschäfte der Gerichtskonferenz und der Geschäftsleitung
 vor und amtet als deren Sekretariat;
@@ -265,15 +263,6 @@ verfasst insbesondere Vernehmlassungs- und Mitberichtsvorlagen sowie Vorlagen an
 
 …
 
-1.4 Zivilkreisgerichte *
-§ 16 *
-Zivilgerichtskreise
-1
-Der Kanton ist wie folgt in Zivilgerichtskreise eingeteilt:
-a.
-Zivilgerichtskreis Basel-Landschaft Ost, umfassend die Gemeinden der
-Bezirke Liestal, Sissach und Waldenburg;
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0161
@@ -282,8 +271,15 @@ GS 34.0161
 
 170
 
+1.4 Zivilkreisgerichte *
+§ 16 *
+Zivilgerichtskreise
+1
+Der Kanton ist wie folgt in Zivilgerichtskreise eingeteilt:
+a.
+Zivilgerichtskreis Basel-Landschaft Ost, umfassend die Gemeinden der
+Bezirke Liestal, Sissach und Waldenburg;
 b.
-
 Zivilgerichtskreis Basel-Landschaft West, umfassend die Gemeinden der
 Bezirke Arlesheim und Laufen.
 2
@@ -295,9 +291,8 @@ Die Zivilkreisgerichte gliedern sich in die Dreierkammern und das Präsidium. *
 2
 Die Dreierkammern tagen mit dem Präsidium und 2 Richterinnen oder Richtern.
 3
-Die Dreierkammern sowie die Präsidien werden in erster Linie aus Mitgliedern
-des selben Zivilkreisgerichts und in zweiter Linie aus Mitgliedern des anderen
-Zivilkreisgerichts ergänzt. *
+Die Dreierkammern sowie die Präsidien werden in 1. Linie aus Mitgliedern
+desselben Zivilkreisgerichts und in 2. Linie aus Mitgliedern des anderen Zivilkreisgerichts ergänzt. *
 1.5 Friedensrichterinnen und Friedensrichter
 § 18 *
 Friedensrichterkreise
@@ -326,10 +321,6 @@ Liestal, umfassend die Gemeinden Lausen und Liestal,
 10 Bubendorf, umfassend die Gemeinden Bubendorf, Lupsingen, Ramlinsburg, Seltisberg und Ziefen,
 11 Frenkendorf, umfassend die Gemeinden Arisdorf, Frenkendorf, Füllinsdorf, Giebenach und Hersberg,
 12 Pratteln, umfassend die Gemeinden Augst und Pratteln,
-13 Sissach, umfassend die Gemeinden Böckten, Buckten, Diepflingen, Häfelfingen, Itingen, Känerkinden, Läufelfingen, Nusshof, Rümlingen,
-Sissach, Tenniken, Thürnen, Wintersingen, Wittinsburg und Zunzgen,
-14 Gelterkinden, umfassend die Gemeinden Anwil, Buus, Gelterkinden,
-Hemmiken, Kilchberg, Maisprach, Oltingen, Ormalingen, Rickenbach, Rothenfluh, Rünenberg, Tecknau, Wenslingen und Zeglingen,
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0161
@@ -338,10 +329,17 @@ GS 34.0161
 
 170
 
-15
+13
 
+Sissach, umfassend die Gemeinden Böckten, Buckten, Diepflingen, Häfelfingen, Itingen, Känerkinden, Läufelfingen, Nusshof, Rümlingen,
+Sissach, Tenniken, Thürnen, Wintersingen, Wittinsburg und Zunzgen,
+Gelterkinden, umfassend die Gemeinden Anwil, Buus, Gelterkinden,
+Hemmiken, Kilchberg, Maisprach, Oltingen, Ormalingen, Rickenbach, Rothenfluh, Rünenberg, Tecknau, Wenslingen und Zeglingen,
 Waldenburg, umfassend die Gemeinden Arboldswil, Bennwil, Bretzwil,
 Diegten, Eptingen, Hölstein, Lampenberg, Langenbruck, Lauwil, Liedertswil, Niederdorf, Oberdorf, Reigoldswil, Titterten und Waldenburg.
+
+14
+15
 
 § 19
 Friedensrichterinnen und Friedensrichter
@@ -367,15 +365,10 @@ Richterinnen und Richter.
 1.7 Jugendgericht *
 § 20a * Organisation und Zusammensetzung
 1
-Das Jugendgericht besteht aus einer Gerichtskammer mit einem Präsidium
-und 4 Richterinnen und Richtern.
+Das Jugendgericht besteht aus 1 Gerichtskammer mit 1 Präsidium und
+4 Richterinnen und Richtern.
 2
 Das Präsidium des Jugendgerichts wird den Präsidien des Strafgerichts übertragen; diese Funktion wird als zur Aufgabe gehörend bezeichnet.
-1.8 Zwangsmassnahmengericht *
-§ 21 *
-Organisation und Zusammensetzung
-1
-Das Zwangsmassnahmengericht besteht aus einem Präsidium.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -385,11 +378,15 @@ GS 34.0161
 
 170
 
+1.8 Zwangsmassnahmengericht *
+§ 21 *
+Organisation und Zusammensetzung
+1
+Das Zwangsmassnahmengericht besteht aus einem Präsidium.
+2
 Die Präsidien des Strafgerichts üben die Funktion des Zwangsmassnahmen gerichts gemäss Art. 18 der Schweizerischen Strafprozessordnung1) im jährlichen Turnus aus. Diese Funktion wird als zur Aufgabe gehörend bezeichnet.
 3
 Die Präsidien sowie die Vizepräsidien des Strafgerichts können das Präsidium des Zwangsmassnahmengerichts vertreten. *
-2
-
 1.9 Steuer- und Enteignungsgericht
 § 22
 Organisation, Zusammensetzung, Verfahren
@@ -402,7 +399,7 @@ dem Enteignungsgericht.
 2
 Jede Abteilung behandelt ihre Fälle selbständig.
 3
-Für das Verfahren des Steuer- und Enteignungsgerichts gelten die Bestimmungen des Steuergesetzes vom 7. Februar 19742) beziehungsweise des Gesetzes vom 19. Juni 19503) über die Enteignung.
+Für das Verfahren des Steuer- und Enteignungsgerichts gelten die Bestimmungen des Steuer- und Finanzgesetzes vom 7. Februar 19742) beziehungsweise des Gesetzes vom 19. Juni 19503) über die Enteignung.
 4
 Die Abteilungen des Steuer- und Enteignungsgerichts ergänzen sich aus den
 Richterinnen und Richtern der anderen Abteilung.
@@ -421,13 +418,6 @@ a.
 die Anstellung der Mitarbeiterinnen und Mitarbeiter des Gerichts;
 b.
 die Geschäfts- und Personalführung innerhalb des Gerichts;
-c.
-die Einteilung der Kammern und Abteilungen, deren Besetzung sowie die
-Zuweisung der Geschäfte;
-d.
-die Erstellung des Voranschlags und der Rechnung des Gerichts;
-e.
-die Aufgaben der Gerichtskanzlei.
 1) SR 312.0
 2) GS 25.427, SGS 331
 3) GS 20.169, SGS 410
@@ -439,23 +429,49 @@ GS 34.0161
 170
 
 9
+c.
 
+die Einteilung der Kammern und Abteilungen, deren Besetzung sowie die
+Zuweisung der Geschäfte;
+d. * die Erstellung des Aufgaben- und Finanzplanes und der Jahresrechnung
+des Gerichts;
+e.
+die Aufgaben der Gerichtskanzlei.
+2
 Die Gerichte nehmen die Justizverwaltung selbständig wahr, soweit nicht
 andere Organe zuständig sind.
-2
-
 § 25
 
 Voranschlag und Nachtragskreditbegehren, Teilnahme an
 Landratssitzungen
 1
-Das Kantonsgericht leitet den Voranschlag für die richterlichen Behörden und
-die Nachtragskreditbegehren an den Regierungsrat weiter.
+Für die Haushaltsführung der richterlichen Behörden gilt die Finanzhaushaltsgesetzgebung, soweit dieses Gesetz keine besonderen Vorschriften enthält. *
 2
-Stimmen die Anträge des Regierungsrats und des Kantonsgerichts nicht überein, legt der Regierungsrat dem Landrat beide Anträge vor.
+Die richterlichen Behörden: *
+a. * verfügen in eigener Kompetenz über die vom Landrat beschlossenen
+Budgetkredite;
+*
+b.
+beschliessen in eigener Kompetenz über Kreditüberschreitungen und
+Kreditübertragungen;
+*
+c.
+bewilligen in eigener Kompetenz die Ausgaben, für die nicht der Landrat
+zuständig ist.
 3
-Das Präsidium des Kantonsgerichts nimmt von Amtes wegen an den Sitzungen des Landrates zum Voranschlag, zur Rechnung und zum Amtsbericht der
-Gerichte teil. Es hat beratende Stimme und das Recht, Anträge zu stellen. *
+Nachtragskreditbegehren des Kantonsgerichts werden dem Landrat unverändert unterbreitet. *
+4
+Der Regierungsrat kann dem Landrat Antrag auf Änderung der Nachtragkreditbegehren des Kantonsgerichts stellen. *
+§ 25a * Aufgaben- und Finanzplan
+1
+Das Kantonsgericht leitet den Aufgaben- und Finanzplan für die richterlichen
+Behörden an den Regierungsrat weiter.
+2
+Der Regierungsrat übernimmt den Aufgaben- und Finanzplan der Gerichte
+unverändert in denjenigen des Kantons.
+3
+Er kann dem Landrat Antrag auf Änderung des Aufgaben- und Finanzplans
+der Gerichte stellen.
 
 2 ... *
 § 26 *
@@ -470,6 +486,13 @@ Gerichte teil. Es hat beratende Stimme und das Recht, Anträge zu stellen. *
 
 …
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+170
+
+10
 § 29 *
 
 …
@@ -485,42 +508,30 @@ Interessenbindungen
 Zuständigkeit für Wahlen
 1
 Das Volk wählt:
-a. * die Präsidien und die Mitglieder der Zivilkreisgerichte.
+a. * die Präsidien und die Mitglieder der Zivilkreisgerichte;
 b.
 die Friedensrichterinnen und Friedensrichter.
 2
 Der Landrat wählt:
 a.
 das Präsidium und das Vizepräsidium des Kantonsgerichts;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-10
-
-170
-
 b.
-
 die Abteilungspräsidien, die Abteilungsvizepräsidien und die Mitglieder
 des Kantonsgerichts;
-die Präsidien, die Vizepräsidien des Strafgerichts und des Steuer- und
-Enteignungsgerichts sowie die Mitglieder des Strafgerichts, des Jugendgerichts, und des Steuer- und Enteignungsgerichts.
+c. * die Präsidien, die Vizepräsidien des Strafgerichts und des Steuer- und
+Enteignungsgerichts sowie die Mitglieder des Strafgerichts, des Jugendgerichts, und des Steuer- und Enteignungsgerichts;
+d.
 die ausserordentlichen Präsidien, die ausserordentlichen Vizepräsidien
-und die ausserordentlichen Mitglieder der Gerichte.
+und die ausserordentlichen Mitglieder der Gerichte;
+*
+e.
 auf Vorschlag der Geschäftsleitung des Kantonsgerichts die Einzelrichterinnen und Einzelrichter gemäss § 3 Absatz 2 des kantonalen Gesetzes
 über Zwangsmassnahmen im Ausländerrecht aus dem Kreis der Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts.
-
-c. *
-d.
-e. *
-
+3
 ... *
+4
 Die Zivilkreisgerichte wählen aus ihrer Mitte die Vizepräsidien für die Dauer
 einer Amtsperiode. *
-3
-4
-
 § 32 *
 Zuständigkeit für Anstellungen
 1
@@ -531,9 +542,18 @@ die Gerichtsschreiberinnen und Gerichtsschreiber sowie die weiteren Mitarbeiteri
 c.
 die Gerichtsschreiberinnen und Gerichtsschreiber sowie die weiteren Mitarbeiterinnen und Mitarbeiter der erstinstanzlichen Gerichte auf Antrag
 des betroffenen Gerichts.
-2
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+11
+
+170
+
 Die Geschäftsleitung des Kantonsgerichts kann die Zuständigkeit zur Anstellung der in Absatz 1 Buchstaben b-c genannten Personen auf das betreffende
 Gericht übertragen.
+2
+
 § 33
 Wahl- und Anstellungsvoraussetzungen
 1
@@ -546,19 +566,10 @@ b.
 die Gerichtsschreiberinnen und Gerichtsschreiber;
 c. * die Jugendanwältinnen und Jugendanwälte
 § 34
+Unvereinbarkeit
 1
 ... *
-
-Unvereinbarkeit
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-11
-
-170
-
+2
 Die Mitglieder des Steuergerichts dürfen nicht gleichzeitig dem Landrat, dem
 Regierungsrat, einer Abteilung des Kantonsgerichts, die Verfassungs- und Verwaltungssachen zu beurteilen hat, oder einem Gemeinderat angehören oder
 ein Vollamt in der Staats-, Bezirks- oder Gemeindeverwaltung bekleiden.
@@ -574,8 +585,6 @@ Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber
 können vor dem Gericht, dem sie angehören, keine Parteivertretung wahrnehmen.
 5
 Die Unvereinbarkeitsvorschriften anderer Gesetze bleiben vorbehalten.
-2
-
 § 35
 Offenlegung der Interessenbindungen
 1
@@ -593,11 +602,20 @@ d.
 die Ausübung politischer Ämter in Bund, Kanton und Gemeinden.
 2
 Änderungen sind dem Gericht laufend bekannt zu geben.
-3
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+12
+
+170
+
 Das Gericht erstellt ein Register über die Angaben der Richterinnen und Richter sowie der Gerichtsschreiberinnen und Gerichtsschreiber. Das Register ist
 öffentlich.
 4
 Die Offenlegungspflicht gilt nicht für die Friedensrichterinnen und Friedensrichter.
+3
+
 3.2 Ausstand
 § 36 *
 Ausschlussgründe
@@ -608,16 +626,7 @@ der Ausübung ihres Amtes ausgeschlossen: *
 a.
 bei eigener Beteiligung, das heisst in eigener Sache oder in einer Sache,
 von deren Behandlung oder Entscheid die betreffende Person einen Vorteil oder Nachteil zu erwarten hat;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-12
-
-170
-
 b.
-
 in Sachen der Ehegattin oder des Ehegatten sowie der eingetragenen
 Partnerin oder des eingetragenen Partners, auch wenn die Ehe oder die
 eingetragene Partnerschaft durch Tod oder Scheidung bzw. gerichtlich
@@ -635,25 +644,12 @@ wenn sie in der Streitsache als Zeuginnen oder Zeugen einvernommen
 worden sind, über die Streitsache ein Gutachten ausgestellt haben, in der
 Streitsache an einem Entscheid unterer Instanzen mitgewirkt haben oder
 als Vertreterinnen, Vertreter oder Bevollmächtigte in der Streitsache gehandelt haben;
-*
-f.
-wenn sie als Verantwortungsträgerinnen oder Verantwortungsträger im
+f. * wenn sie als Verantwortungsträgerinnen oder Verantwortungsträger im
 Kindes- und Erwachsenenschutz oder in anderer Eigenschaft die Handlung, deren Gültigkeit bestritten wird, vorgenommen haben.
 2
 Für Strafverfahren gelten die Vorschriften der Schweizerischen Strafprozessordnung1).
 3
 Für Zivilverfahren gelten die Vorschriften der Schweizerischen Zivilprozessordnung2). *
-§ 37
-Ablehnungsgründe
-1
-Die in § 36 genannten Personen können von einer Partei abgelehnt werden
-oder selber den Ausstand verlangen:
-a. * in Sachen einer juristischen Person, deren Mitglied sie selbst, ihre Ehegattin oder ihr Ehegatte, ihre eingetragene Partnerin oder ihr eingetragener Partner, ihre Lebenspartnerin oder ihr Lebenspartner sind;
-b.
-wenn zwischen ihnen und einer Partei Freundschaft, Feindschaft oder ein
-Pflicht- oder Abhängigkeitsverhältnis besteht;
-c.
-wenn andere Umstände vorliegen, die geeignet sind, sie als befangen erscheinen zu lassen.
 
 1) SR 312.0
 2) SR 272
@@ -666,11 +662,22 @@ GS 34.0161
 
 170
 
+§ 37
+Ablehnungsgründe
+1
+Die in § 36 genannten Personen können von einer Partei abgelehnt werden
+oder selber den Ausstand verlangen:
+a. * in Sachen einer juristischen Person, deren Mitglied sie selbst, ihre Ehegattin oder ihr Ehegatte, ihre eingetragene Partnerin oder ihr eingetragener Partner, ihre Lebenspartnerin oder ihr Lebenspartner sind;
+b.
+wenn zwischen ihnen und einer Partei Freundschaft, Feindschaft oder ein
+Pflicht- oder Abhängigkeitsverhältnis besteht;
+c.
+wenn andere Umstände vorliegen, die geeignet sind, sie als befangen erscheinen zu lassen.
 § 38
 Entscheid über den Ausstand
 1
 Ist streitig, ob ein Ausschlussgrund besteht, oder wird ein Ablehnungsgrund
-geltend gemacht, entscheidet
+geltend gemacht, entscheidet:
 a.
 der betreffende Spruchkörper des Gerichts über den Ausstand von Richterinnen und Richtern sowie von Gerichtsschreiberinnen und Gerichtsschreibern, unter Ausschluss der betroffenen Gerichtsperson;
 a.bis * sofern der Ausstand des ganzen Spruchkörpers in Frage steht:
@@ -688,14 +695,25 @@ Hauptsache zuständige Spruchkörper.
 b.
 das Vizepräsidium über den Ausstand des Präsidiums als Einzelrichterin
 oder Einzelrichter;
-c. * ...
-d. * das Präsidium der Abteilung Zivilrecht des Kantonsgerichts über den Ausstand von Friedensrichterinnen und Friedensrichtern;
 *
-e.
+c.
 ...
+d. * das Präsidium der Abteilung Zivilrecht des Kantonsgerichts über den Ausstand von Friedensrichterinnen und Friedensrichtern;
+e. * ...
 2
 Gegen den Entscheid über den Ausstand in einem erstinstanzlichen Verfahren kann innert 10 Tagen seit Eröffnung beim Kantonsgericht Beschwerde erhoben werden. Die Beschwerde hat keine aufschiebende Wirkung. Für Zivilverfahren gilt ergänzend die Schweizerische Zivilprozessordnung 1). Zuständig für
 die Beurteilung ist die Abteilung Verfassungs- und Verwaltungsrecht. *
+
+1) SR 272
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+14
+
+170
+
 § 39
 Ersetzung eines Gerichts infolge Ausstands
 1
@@ -709,23 +727,11 @@ Reichen zur vollständigen Besetzung des Strafgerichts, des Jugendgerichts
 oder des Steuer- und Enteignungsgerichts in einem bestimmten Verfahren die
 Mitglieder des betreffenden Gerichts nicht aus, wählt der Landrat die weiteren
 Richterinnen und Richter. *
-
-1) SR 272
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-14
-
-170
-
+4
 Befinden sich sämtliche Mitglieder des Kantonsgerichts im Ausstand, wählt
 der Landrat aus den Präsidien und Vizepräsidien und, soweit erforderlich, aus
 den übrigen Mitgliedern der erstinstanzlichen Gerichte ein besonderes
 Kantonsgericht.
-4
-
 3.3 Verhandlungen vor den Gerichten
 § 40
 Öffentlichkeit der Parteiverhandlungen, Ausnahmen
@@ -755,19 +761,6 @@ Für Verfahren vor Jugendgericht sind die Bestimmungen der Schweizerischen Jugen
 Öffentliche Urteilsberatungen finden unter Vorbehalt von Absatz 2 in folgenden Verfahren statt:
 a.
 in Zivilsachen;
-b.
-in Verfassungs- und Verwaltungssachen.
-2
-In Verfahren gemäss § 40 Absatz 2 sind nur die Parteien zu den Urteilsberatungen zugelassen.
-3
-Nicht öffentlich und unter Ausschluss der Parteien finden die Urteilsberatungen in folgenden Verfahren statt:
-a.
-in Strafsachen;
-*
-b.
-auf dem Gebiet der fürsorgerischen Unterbringung, in Sachen Nachbetreuung und ambulante Massnahmen sowie Massnahmen des Kindesund Erwachsenenschutzes;
-c.
-in Sozialversicherungssachen nach Massgabe des Bundesrechts.
 1) SR 312.1
 
 * Änderungstabellen am Schluss des Erlasses
@@ -778,14 +771,24 @@ GS 34.0161
 
 170
 
+b.
+in Verfassungs- und Verwaltungssachen.
+2
+In Verfahren gemäss § 40 Absatz 2 sind nur die Parteien zu den Urteilsberatungen zugelassen.
+3
+Nicht öffentlich und unter Ausschluss der Parteien finden die Urteilsberatungen in folgenden Verfahren statt:
+a.
+in Strafsachen;
+b. * auf dem Gebiet der fürsorgerischen Unterbringung, in Sachen Nachbetreuung und ambulante Massnahmen sowie Massnahmen des Kindesund Erwachsenenschutzes;
+c.
+in Sozialversicherungssachen nach Massgabe des Bundesrechts.
+4
 Das Gericht kann in Einzelfällen durch besonderen Beschluss in weiteren
 Verfahren die Urteilsberatung nicht öffentlich und unter Ausschluss der Parteien durchführen, sofern wichtige Gründe dies gebieten.
 5
 In Zivilsachen werden die schriftlich eröffneten Entscheide der Öffentlichkeit
 zugänglich gemacht. Die Geschäftsleitung des Kantonsgerichts regelt die Art
 und Weise der Zugänglichmachung. *
-4
-
 § 42
 Unzulässige Beeinflussung der Gerichtsmitglieder
 1
@@ -812,17 +815,7 @@ Entscheide gemäss den Absätzen 2 und 3 sind endgültig.
 5
 Für Angeklagte in Strafverfahren, die von der Sitzung ausgeschlossen werden, gelten die Bestimmungen der Schweizerischen Strafprozessordnung 1)
 über das verschuldete Fernbleiben von der Hauptverhandlung. *
-6
-Für Zivilverfahren gelten die Vorschriften der Schweizerischen Zivilprozessordnung2). *
-§ 44
-Zurückweisung von Eingaben
-1
-Die Präsidien weisen schriftliche Eingaben mit ungebührlichem Inhalt unter
-Ansetzung einer kurzen Nachfrist zur Änderung zurück, verbunden mit der
-Androhung der Sanktion für den Widerhandlungsfall. Erfolgen innert der Nachfrist die verlangten Änderungen nicht, gilt die Eingabe als zurückgezogen.
-
 1) SR 312.0
-2) SR 272
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -832,6 +825,15 @@ GS 34.0161
 
 170
 
+Für Zivilverfahren gelten die Vorschriften der Schweizerischen Zivilprozessordnung2). *
+6
+
+§ 44
+Zurückweisung von Eingaben
+1
+Die Präsidien weisen schriftliche Eingaben mit ungebührlichem Inhalt unter
+Ansetzung einer kurzen Nachfrist zur Änderung zurück, verbunden mit der
+Androhung der Sanktion für den Widerhandlungsfall. Erfolgen innert der Nachfrist die verlangten Änderungen nicht, gilt die Eingabe als zurückgezogen.
 3.5 Medien
 § 45
 Berichtigung
@@ -861,14 +863,7 @@ anwesend sein.
 2
 In Zivilsachen kann mit Einwilligung aller Parteien ein rechtsgültiges Urteil
 auch dann erlassen werden, wenn das Gericht nicht vollzählig anwesend ist.
-3
-An Verhandlungen der Einzelrichterinnen und Einzelrichter für Zwangsmassnahmen im Ausländerrecht ist die Teilnahme einer Gerichtsschreiberin oder eines Gerichtsschreibers nicht zwingend erforderlich. *
-§ 48
-
-Äusserungs- und Stimmpflicht, Reihenfolge der Wortmeldungen
-1
-Jede Richterin und jeder Richter ist verpflichtet, sich zur Sache zu äussern
-und das Stimmrecht auszuüben.
+2) SR 272
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -878,13 +873,21 @@ GS 34.0161
 
 17
 
+An Verhandlungen der Einzelrichterinnen und Einzelrichter für Zwangsmassnahmen im Ausländerrecht ist die Teilnahme einer Gerichtsschreiberin oder eines Gerichtsschreibers nicht zwingend erforderlich. *
+3
+
+§ 48
+
+Äusserungs- und Stimmpflicht, Reihenfolge der Wortmeldungen
+1
+Jede Richterin und jeder Richter ist verpflichtet, sich zur Sache zu äussern
+und das Stimmrecht auszuüben.
+2
 Bei den Beratungen erteilt die Präsidentin oder der Präsident einer Richterin
 oder einem Richter das Wort. Anschliessend findet freies Wortbegehren statt,
 wobei in erster Linie denjenigen das Wort zu erteilen ist, die einen Gegenan trag stellen wollen.
 3
 Die Präsidentin oder der Präsident äussert ihre beziehungsweise seine Meinung zuletzt, ausser sie oder er will einen Gegenantrag stellen.
-2
-
 § 49
 Mehrheitsbeschluss und Stichentscheid
 1
@@ -897,7 +900,7 @@ Schriftliche Urteilsbegründung
 1
 Die Prozessordnungen legen fest, unter welchen Voraussetzungen Urteile
 schriftlich zu begründen sind.
-3. 8 *
+3.8 … *
 § 51 *
 
 …
@@ -916,6 +919,14 @@ Die Gebühren können ausnahmsweise bis auf CHF 500'000 erhöht werden,
 wenn: *
 a.
 die Akten umfangreich sind,
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+18
+
+170
+
 b.
 komplizierte rechtliche oder tatsächliche Verhältnisse vorliegen,
 c.
@@ -926,15 +937,6 @@ Strafsachen mit zivilen Adhäsionsklagen verbunden werden.
 Das Kantonsgericht erlässt einen Gebührentarif.
 5
 Jedes Gericht bestimmt im Einzelfall selbständig die Entschädigung der Zeuginnen, Zeugen, Sachverständigen und Auskunftspersonen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-18
-
-170
-
 § 53
 Kostenrechnungen abgeschlossener Verfahren
 1
@@ -1606,7 +1608,7 @@ GS 37.98
 
 01.01.2011
 
-Titel 3.
+Titel 3.8
 
 aufgehoben
 
@@ -1983,6 +1985,16 @@ GS 37.1049
 
 01.01.2013
 
+§ 4 Abs. 3
+
+geändert
+
+GS 37.1049
+
+21.06.2012
+
+01.01.2013
+
 Titel 1.3
 
 geändert
@@ -2099,16 +2111,6 @@ geändert
 
 GS 37.1049
 
-21.06.2012
-
-01.01.2013
-
-§ 34 Abs. 2 bis
-
-eingefügt
-
-GS 37.1049
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0161
@@ -2125,6 +2127,16 @@ Element
 Wirkung
 
 Publiziert mit
+
+21.06.2012
+
+01.01.2013
+
+§ 34 Abs. 2 bis
+
+eingefügt
+
+GS 37.1049
 
 21.06.2012
 
@@ -2175,6 +2187,146 @@ Anhang 1
 Name und Inhalt geändert
 
 GS 2014.045
+
+01.06.2017
+
+01.01.2018
+
+§ 12 Abs. 3, lit. c.
+
+geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 12 Abs. 3, lit. h.
+
+geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 12 Abs. 3, lit. i.
+
+geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 12 Abs. 3, lit. j.
+
+eingefügt
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 24 Abs. 1, lit. d.
+
+geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 25 Abs. 1
+
+geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 25 Abs. 2
+
+geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 25 Abs. 2, lit. a.
+
+eingefügt
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 25 Abs. 2, lit. b.
+
+eingefügt
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 25 Abs. 2, lit. c.
+
+eingefügt
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 25 Abs. 3
+
+geändert
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 25 Abs. 4
+
+eingefügt
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+§ 25a
+
+eingefügt
+
+GS 2017.063
+
+01.06.2017
+
+01.01.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.063
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2295,6 +2447,16 @@ geändert
 
 GS 38.37
 
+§ 4 Abs. 3
+
+21.06.2012
+
+01.01.2013
+
+geändert
+
+GS 37.1049
+
 Titel 1.3
 
 21.06.2012
@@ -2375,6 +2537,16 @@ geändert
 
 GS 38.37
 
+§ 12 Abs. 3, lit. c.
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.063
+
 § 12 Abs. 3, lit. g.
 
 22.03.2012
@@ -2384,6 +2556,36 @@ GS 38.37
 geändert
 
 GS 38.37
+
+§ 12 Abs. 3, lit. h.
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.063
+
+§ 12 Abs. 3, lit. i.
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.063
+
+§ 12 Abs. 3, lit. j.
+
+01.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.063
 
 § 13
 
@@ -2525,6 +2727,23 @@ totalrevidiert
 
 GS 37.98
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+170
+
+28
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 21 Abs. 3
 
 16.01.2014
@@ -2535,6 +2754,66 @@ eingefügt
 
 GS 2014.045
 
+§ 24 Abs. 1, lit. d.
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.063
+
+§ 25 Abs. 1
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.063
+
+§ 25 Abs. 2
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.063
+
+§ 25 Abs. 2, lit. a.
+
+01.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.063
+
+§ 25 Abs. 2, lit. b.
+
+01.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.063
+
+§ 25 Abs. 2, lit. c.
+
+01.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.063
+
 § 25 Abs. 3
 
 12.03.2009
@@ -2554,6 +2833,36 @@ GS 37.98
 aufgehoben
 
 GS 37.98
+
+§ 25 Abs. 3
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.063
+
+§ 25 Abs. 4
+
+01.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.063
+
+§ 25a
+
+01.06.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.063
 
 Titel 2
 
@@ -2574,23 +2883,6 @@ GS 37.98
 aufgehoben
 
 GS 37.98
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-170
-
-28
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 27
 
@@ -2862,6 +3154,23 @@ aufgehoben
 
 GS 37.98
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0161
+
+170
+
+29
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 38 Abs. 2
 
 23.09.2010
@@ -2982,7 +3291,7 @@ eingefügt
 
 GS 37.1049
 
-Titel 3.
+Titel 3.8
 
 12.03.2009
 
@@ -3001,23 +3310,6 @@ GS 37.98
 aufgehoben
 
 GS 37.98
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0161
-
-170
-
-29
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 Titel 3.9
 
@@ -3069,6 +3361,16 @@ Name und Inhalt geändert
 
 GS 2014.045
 
+Anhang 1
+
+01.06.2017
+
+01.01.2018
+
+Inhalt geändert
+
+GS 2017.063
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0161
@@ -3104,13 +3406,37 @@ In Kraft seit
 
 Bemerkungen
 
+01.06.2017
+
+2017.063
+
+01.01.2018
+
+LRV 2015-435
+
+03.12.2015
+
+2016.031
+
+01.04.2018
+
+LRV 2015-382
+
 16.01.2014
 
 2014.045
 
-01/01/2015
+01.01.2015
 
 LRV 2012-227
+
+21.06.2012
+
+37.1049
+
+01.01.2013
+
+LRV 2012-014
 
 22.03.2012
 
@@ -3119,12 +3445,6 @@ LRV 2012-227
 01.04.2014
 
 wg. Entlastungspaket
-
-21.06.2012
-
-37.1049
-
-01.01.2013
 
 08.03.2012
 
