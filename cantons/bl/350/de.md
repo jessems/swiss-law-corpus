@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "350"
 title: "Gesetz über die Versicherung von Gebäuden und Grundstücken"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/9732/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/221748/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2722"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Versicherung von Gebäuden und Grundstücken *
 (Sachversicherungsgesetz)
-Vom 12. Januar 1981 (Stand 1. Januar 2011)
+Vom 12. Januar 1981 (Stand 1. Januar 2018)
 Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 
 1 Zweck und Organisation
@@ -42,17 +42,17 @@ Die BGV versichert Gebäude und Grundstücke gegen die im Gesetz genann ten Gefa
 § 4
 Landrat
 1
-Dem Landrat sind jährlich der Geschäftsbericht und die Rechnung zur Genehmigung vorzulegen.
+Dem Landrat obliegt die Oberaufsicht über die Beteiligungen gemäss Gesetz
+vom 15. Juni 20172) über die Beteiligungen (PCGG). *
 2
-Er wählt 4 Mitglieder der Verwaltungskommission.
+…*
 § 5
 Regierungsrat
 1
 Der Regierungsrat erlässt die erforderlichen allgemeinen Bestimmungen zum
 Vollzug dieses Gesetzes.
-2
-Er wählt 4 Mitglieder der Verwaltungskommission und die Kontrollstelle.
 1) In der Volksabstimmung vom 5. April 1981 angenommen.
+2) GS 2017.077, SGS 314
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -62,25 +62,29 @@ GS 27.690
 
 350
 
-Er kann kantonale Ämter zur Mitwirkung beim Vollzug dieses Gesetzes verpflichten.
+Er wählt die Mitglieder der Verwaltungskommission, den Präsidenten bzw. die
+Präsidentin der Verwaltungskommission und die Kontrollstelle. *
 3
+Er kann kantonale Ämter zur Mitwirkung beim Vollzug dieses Gesetzes verpflichten.
+4
+Er bestimmt die Höhe der jährlichen Beiträge, die die privaten Versicherungs gesellschaften der BGV zur Förderung der Schadenverhütung und -bekämpfung zu leisten haben. *
+2
 
 § 6
 Verwaltungskommission
 1
-Die Verwaltungskommission besteht aus 9 Mitgliedern. Sie wird auf eine
-Amtsdauer von 4 Jahren gewählt.
+Die Verwaltungskommission besteht aus 7 Mitgliedern, darin eingeschlossen
+der Präsident bzw. die Präsidentin. Sie wird auf eine Amtsdauer von 4 Jahren
+gewählt. *
 2
-Der Vorsteher der zuständigen Direktion des Regierungsrates ist von Amtes
-wegen Mitglied und Präsident der Kommission.
+…*
 3
 Die Verwaltungskommission:
 a.
 beaufsichtigt die Geschäftsführung der Direktion;
 b.
 genehmigt den jährlichen Voranschlag;
-c.
-erstattet Geschäftsberichte und Jahresrechnungen zuhanden des Landrates;
+c. * erstattet Geschäftsberichte und Jahresrechnungen zuhanden des Regierungsrates;
 d.
 wählt die Direktion, das erforderliche Personal sowie die nebenamtlichen
 Schätzer;
@@ -88,12 +92,9 @@ e.
 entscheidet über die Zeichnungsberechtigung;
 f.
 setzt den massgebenden Versicherungsindex fest;
-*
-g.
-bestimmt im Rahmen der gesetzlichen Vorschriften die Grundprämien
+g. * bestimmt im Rahmen der gesetzlichen Vorschriften die Grundprämien
 und die Prämienzuschläge (kurz: Versicherungsprämien);
-bis *
-g . legt die Brandschutzabgaben fest;
+gbis. * legt die Präventions- und Interventionsbeiträge fest,
 h.
 genehmigt die Rückversicherungsverträge;
 i.
@@ -114,16 +115,16 @@ regelt den Einbezug ausgeschlossener Gefahren in die Versicherung.
 Direktion
 1
 Die Direktion besteht aus dem Direktor und dessen Stellvertreter.
-2
-Sie leitet die BGV, vertritt sie nach aussen und führt die Beschlüsse der Verwaltungskommission aus.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 27.690
 
+3
+
 350
 
-3
+Sie leitet die BGV, vertritt sie nach aussen und führt die Beschlüsse der Verwaltungskommission aus.
+2
 
 § 8
 Kontrollstelle
@@ -131,7 +132,7 @@ Kontrollstelle
 Die Kontrollstelle besteht aus 3 fachkundigen Mitgliedern. Diese werden für
 eine Amtsdauer von 4 Jahren gewählt.
 2
-Die Kontrollstelle hat die Betriebsrechnung und die Bilanz auf deren Richtig keit zu prüfen und zu untersuchen, ob die Darstellung des Geschäftsergebnisses und der Vermögenslage den tatsächlichen Verhältnissen entspricht.
+Die Kontrollstelle hat die Betriebsrechnung und die Bilanz auf deren Richtigkeit zu prüfen und zu untersuchen, ob die Darstellung des Geschäftsergebnisses und der Vermögenslage den tatsächlichen Verhältnissen entspricht.
 
 2 Gebäudeversicherung
 2.1 Versicherungspflicht und -werte
@@ -152,19 +153,12 @@ Versicherungswerte
 1
 Die Gebäude sind zum Neuwert versichert.
 2
-Die BGV kann, solange wichtige Gründe vorliegen, ein Gebäude zum Zeitwert
-versichern oder mit dem Eigentümer eine feste Versicherungssumme vereinbaren.
+Die BGV kann, solange wichtige Gründe vorliegen, ein Gebäude zum Zeitwert versichern oder mit dem Eigentümer eine feste Versicherungssumme vereinbaren.
 § 12
 Baukostenänderung
 1
 Die Verwaltungskommission hat wesentliche Änderungen der Baukosten jährlich durch eine allgemeine Erhöhung oder Ermässigung der Versicherungswerte zu berücksichtigen. Ausgenommen sind feste Versicherungssummen gemäss § 11 Absatz 2.
-2.2 Versicherte Gefahren
-§ 13
-Feuerschäden
-1
-Die Gebäude sind versichert gegen Schäden, die entstanden sind durch:
-a.
-Feuer, Rauch oder Hitze,
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 27.690
@@ -173,6 +167,13 @@ GS 27.690
 
 350
 
+2.2 Versicherte Gefahren
+§ 13
+Feuerschäden
+1
+Die Gebäude sind versichert gegen Schäden, die entstanden sind durch:
+a.
+Feuer, Rauch oder Hitze,
 b.
 Blitzschlag,
 c.
@@ -218,11 +219,7 @@ Die BGV vergütet ferner:
 a.
 notwendige Abbruch- und Räumungskosten, soweit sie das Gebäude
 betreffen, höchstens jedoch bis 10% der Entschädigung,
-b.
-die Kosten der zum Schutze noch vorhandener Gebäudeteile erforderlichen Vorkehren; dienen diese Vorkehren nicht nur dem Schutz der Überreste des Gebäudes oder eines Gebäudeteils, vergütet die BGV den ihrem Interesse entsprechenden Kostenanteil,
-c.
-für unbenützbar gewordene Wohnräume den Mietzins während längstens
-12 Monaten; massgebend ist der Mietzins für den Wohnraum in unmöbliertem Zustand.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 27.690
@@ -230,6 +227,14 @@ GS 27.690
 5
 
 350
+
+b.
+
+die Kosten der zum Schutze noch vorhandener Gebäudeteile erforderlichen Vorkehren; dienen diese Vorkehren nicht nur dem Schutz der Überreste des Gebäudes oder eines Gebäudeteils, vergütet die BGV den ihrem Interesse entsprechenden Kostenanteil,
+für unbenützbar gewordene Wohnräume den Mietzins während längstens
+12 Monaten; massgebend ist der Mietzins für den Wohnraum in unmöbliertem Zustand.
+
+c.
 
 § 16
 Ausschlüsse
@@ -258,13 +263,22 @@ den doppelten Zeitwert.
 Die Frist zur Wiederherstellung des Gebäudes beträgt 3 Jahre. Sie kann in
 besonderen Fällen von der BGV um höchstens 2 Jahre verlängert werden.
 4
-Wird das Gebäude nicht wieder hergestellt, ist bei Vollschaden dessen Verkehrswert zu vergüten. Die Entschädigung bei Nichtwiederherstellung darf diejenige für Wiederherstellung nicht übersteigen.
+Wird das Gebäude nicht wieder hergestellt, ist bei Vollschaden dessen Ver kehrswert zu vergüten. Die Entschädigung bei Nichtwiederherstellung darf diejenige für Wiederherstellung nicht übersteigen.
 § 18
 Schaden an unvollendeten Gebäuden
 1
 Bei unvollendeten Gebäuden sind nur die zur Zeit des Schadenereignisses
 eingebauten und mit dem Gebäude zu versichernden Teile und Einrichtungen
 zu entschädigen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 27.690
+
+6
+
+350
+
 § 19
 Sonderfälle
 1
@@ -276,23 +290,15 @@ beschränkt sich die Entschädigung bei Vollschaden auf diese Summe.
 Teilschäden
 1
 Bei Teilschäden gelten die §§ 15–18 sinngemäss.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 27.690
-
-6
-
-350
-
+2
 Sind die Wiederherstellungskosten im Vergleich zum entstandenen Schaden
 unverhältnismässig hoch, kann die BGV eine Minderwertentschädigung ausrichten.
-2
-
 § 21
 Abbruchobjekte
 1
-Bei Gebäuden, die zum Abbruch bestimmt oder wegen Zerfalls nicht mehr benützbar sind, beschränkt sich die Entschädigung auf den Abbruchwert, selbst
-wenn die Gebäude neu erstellt werden.
+Bei Gebäuden, die zum Abbruch bestimmt oder wegen Zerfalls nicht mehr
+benützbar sind, beschränkt sich die Entschädigung auf den Abbruchwert,
+selbst wenn die Gebäude neu erstellt werden.
 2
 Bei Teilschaden an solchen Objekten vergütet die BGV die Kosten einer behelfsmässigen Reparatur, sofern sich eine solche lohnt, höchstens jedoch den
 Abbruchwert.
@@ -316,7 +322,8 @@ Ende eines Kalenderjahres schriftlich zu kündigen. Die Kündigungsfrist beträg
 2
 Aus wichtigen Gründen kann die BGV den Abschluss einer freiwilligen Versicherung ablehnen.
 3
-Im übrigen gelten für freiwillige Versicherungen die Bestimmungen dieses Gesetzes und das eidgenössische Privatversicherungsrecht sinngemäss.
+Im übrigen gelten für freiwillige Versicherungen die Bestimmungen dieses
+Gesetzes und das eidgenössische Privatversicherungsrecht sinngemäss.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -348,8 +355,7 @@ Naturereignisse entstanden sind: Hochwasser, Überschwemmung, Überführung von 
 2
 Nicht versichert sind:
 a.
-Schäden, die nicht auf eine Einwirkung von aussergewöhnlicher Heftigkeit
-zurückzuführen sind,
+Schäden, die nicht auf eine Einwirkung von aussergewöhnlicher Heftigkeit zurückzuführen sind,
 b.
 Schäden, die durch fortgesetztes Einwirken verursacht worden sind,
 c.
@@ -382,8 +388,7 @@ Die Versicherung erstreckt sich auf:
 a.
 Blitzschlagschäden an Wald-, Obst- und Zierbäumen,
 b.
-Kulturschäden als Folge von Feuerschäden an Gebäuden oder Fahrhabe,
-soweit hiefür nicht ein Dritter haftbar ist,
+Kulturschäden als Folge von Feuerschäden an Gebäuden oder Fahrhabe, soweit hiefür nicht ein Dritter haftbar ist,
 *
 c.
 ...
@@ -417,7 +422,7 @@ Auszahlung der Entschädigung
 1
 Die Entschädigung wird erst ausbezahlt, wenn der Schaden sachgemäss behoben ist. Bei Duftbruch und Sturm sowie in besonderen Fällen kann die Entschädigung nach rechtskräftiger Feststellung des Schadens ausbezahlt werden.
 2
-Erfolgt die Behebung des Schadens nicht innert 1 Jahr, verliert der Eigentümer den Anspruch auf Entschädigung. Aus wichtigen Gründen kann diese Frist
+Erfolgt die Behebung des Schadens nicht innert 1 Jahr, verliert der Eigentü mer den Anspruch auf Entschädigung. Aus wichtigen Gründen kann diese Frist
 um höchstens 1 Jahr verlängert werden.
 3
 Eine Minderwertentschädigung kann ausgerichtet werden, wenn:
@@ -488,39 +493,38 @@ den Prämienzuschlag vom Verursacher zurückfordern, sofern vertraglich nicht
 etwas anderes vereinbart ist.
 2
 
-§ 34a * Brandschutzabgabe
+§ 34a * Präventions- und Interventionsbeiträge *
 1
 Die Gebäudeeigentümerinnen und Gebäudeeigentümer entrichten nebst der
-Versicherungsprämie für die Gebäudeversicherung eine zweckgebundene Abgabe zur Finanzierung von Beiträgen für den hoheitlichen Brandschutz (kurz:
-Brandschutzabgabe).
+Versicherungsprämie zweckgebundene Beiträge zur Finanzierung von Beiträgen für den hoheitlichen, präventiven und interventiven Schutz von Personen
+vor Feuerschäden sowie von Gebäuden und Anlagen vor Feuer- und Elementarschäden (kurz: Präventions- und Interventionsbeiträge). *
 2
-Die Brandschutzabgabe muss in einem angemessenen Verhältnis zur Versicherungsprämie stehen.
+Die Präventions- und Interventionsbeiträge müssen in einem angemessenen
+Verhältnis zur Versicherungsprämie stehen. *
 § 35
 Gefahrenerhöhung und -verminderung
 1
 Der Eigentümer hat der BGV jede wesentliche Gefahrenerhöhung innert Monatsfrist zu melden.
 2
-Hat die Eigentümerin oder der Eigentümer die wesentliche Gefahrenerhöhung
-nicht angezeigt, fordert die BGV die entgangenen Versicherungsprämien und
-Brandschutzabgaben nach. *
+Hat die Eigentümerin oder der Eigentümer die wesentliche Gefahrenerhöhung nicht angezeigt, fordert die BGV die entgangenen Versicherungsprämien
+und Präventions- und Interventionsbeiträge nach. *
 3
-Bei Gefahrenverminderung sind die Versicherungsprämie und die Brandschutzabgabe von dem Zeitpunkt an zu berichtigen, da die Eigentümerin oder
-der Eigentümer der BGV die Änderung schriftlich mitgeteilt hat. *
+Bei Gefahrenverminderung sind die Versicherungsprämie und der Präventions- und Interventionsbeitrag von dem Zeitpunkt an zu berichtigen, da die
+Eigentümerin oder der Eigentümer der BGV die Änderung schriftlich mitgeteilt
+hat. *
 § 36 *
 Verjährung
 1
-Der BGV entgangene oder von ihr zu Unrecht bezogene Versicherungsprämien und Brandschutzabgaben können höchstens für das laufende Jahr und die
-vorangegangenen 5 Jahre nach- oder zurückgefordert werden.
+Der BGV entgangene oder von ihr zu Unrecht bezogene Versicherungsprämien und Präventions- und Interventionsbeiträge können höchstens für das laufende Jahr und die vorangegangenen 5 Jahre nach- oder zurückgefordert werden. *
 § 37 *
 Fälligkeit und Bezug
 1
-Die Versicherungsprämie und die Brandschutzabgabe werden jährlich erhoben. Sie sind innert 30 Tagen nach Rechnungsstellung zu bezahlen.
+Die Versicherungsprämie und der Präventions- und Interventionsbeitrag werden jährlich erhoben. Sie sind innert 30 Tagen nach Rechnungsstellung zu bezahlen. *
 2
-Ändert der Versicherungswert oder die Schadengefahr während des Kalenderjahres, sind die Versicherungsprämie und die Brandschutzabgabe den neuen Verhältnissen anzupassen. Für angebrochene Monate werden sie voll berechnet.
+Ändert der Versicherungswert oder die Schadengefahr während des Kalenderjahres, sind die Versicherungsprämie und der Präventions- und Interventionsbeitrag den neuen Verhältnissen anzupassen. Für angebrochene Monate
+werden sie voll berechnet. *
 3
-Im Schadenfall sind die Versicherungsprämie und die Brandschutzabgabe für
-das laufende Jahr voll geschuldet.
-
+Im Schadenfall sind die Versicherungsprämie und der Präventions- und Interventionsbeitrag für das laufende Jahr voll geschuldet. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 27.690
@@ -533,25 +537,29 @@ GS 27.690
 Haftung
 1
 Die Erwerberin oder der Erwerber und die Veräussererin oder der Veräusserer eines Gebäudes oder Grundstückes haften der BGV solidarisch für noch
-ausstehende Versicherungsprämien und Brandschutzabgaben.
+ausstehende Versicherungsprämien und Präventions- und Interventionsbeiträge. *
 2
-Für die Versicherungsprämien und die Brandschutzabgaben sowie für die
-Schätzungskosten besteht ohne Eintragung in das Grundbuch das gesetzliche
-Grundpfandrecht gemäss § 148 des Gesetzes vom 16. November 2006 1) über
-die Einführung des Zivilgesetzbuches (EG ZGB).
+Für die Versicherungsprämien und die Präventions- und Interventionsbeiträge
+sowie für die Schätzungskosten besteht ohne Eintragung in das Grundbuch
+das gesetzliche Grundpfandrecht gemäss § 148 des Gesetzes vom 16. November 20063) über die Einführung des Zivilgesetzbuches (EG ZGB). *
 3
-Die Versicherungsprämien-, die Brandschutzabgaben- und die Schätzungskostenrechnung sind einem vollstreckbaren Urteil im Sinne des Artikels 80 des
-Bundesgesetzes über Schuldbetreibung und Konkurs gleichgestellt.
+Die Versicherungsprämien-, die Präventions- und Interventionsbeiträge- und
+die Schätzungskostenrechnung sind einem vollstreckbaren Urteil im Sinne des
+Artikels 80 des Bundesgesetzes über Schuldbetreibung und Konkurs gleichgestellt. *
 4.2 Ausschluss
 § 39
 Ausschluss, Vorbehalt
 1
-Ist die Schadengefahr besonders gross und durch zumutbare Abwehrmassnahmen nicht angemessen gemindert worden, kann die BGV ein Gebäude
-oder ein Grundstück teilweise im Sinne eines Deckungsvorbehaltes oder ganz
-von der Versicherung ausschliessen. Bei teilweisem Ausschluss ist die Versicherungsprämie und die Brandschutzabgabe voll zu entrichten. *
+Die BGV kann ein Gebäude oder ein Grundstück teilweise im Sinne eines Deckungsvorbehalts oder ganz von der Versicherung ausschliessen, wenn: *
+a. * die Schadengefahr besonders gross und durch zumutbare Abwehrmassnahmen nicht angemessen gemindert worden ist oder
+b. * eine angeordnete Schutzmassnahme gemäss der Gesetzgebung über
+die Brand- und Naturgefahrenprävention nicht oder nicht vollständig umgesetzt worden ist.
+1bis
+Bei teilweisem Ausschluss ist die Versicherungsprämie und der Präventions- und Interventionsbeitrag vollständig zu entrichten. *
 2
-Derartige Verfügungen dürfen erst erlassen werden, wenn die Abwehrmassnahmen nicht fristgerecht getroffen worden sind. In ausserordentlichen Fällen
-kann ein Ausschluss oder ein Vorbehalt sofort verfügt werden.
+Derartige Verfügungen dürfen erst erlassen werden, wenn die Massnahmen
+nicht fristgerecht getroffen worden sind. In ausserordentlichen Fällen kann ein
+Ausschluss oder ein Vorbehalt sofort verfügt werden. *
 3
 Sobald der Eigentümer den Nachweis erbracht hat, dass der Gefahrenzustand beseitigt ist, hat die BGV das Gebäude oder das Grundstück wieder in
 die Versicherung aufzunehmen bzw. den Vorbehalt aufzuheben.
@@ -562,6 +570,17 @@ Der Ausschluss und die Wiederaufnahme sind dem Eigentümer, dem Grundbuchamt, de
 Anzeigepflicht
 1
 Ein Schaden ist der BGV unverzüglich zu melden.
+
+3) GS 36.153, SGS 211
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 27.690
+
+12
+
+350
+
 § 41
 Säumnisfolge
 1
@@ -572,20 +591,8 @@ die Anzeige so spät eingereicht wird, dass Schadenursache oder -umfang
 nicht mehr festgestellt werden kann,
 b.
 die Meldung erst nach Behebung des Schadens erfolgt,
-1) GS 36.153, SGS 211
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 27.690
-
-12
-
-350
-
 c.
-
 der Entschädigungsanspruch nicht innert 1 Jahr nach dem Schadenereignis geltend gemacht wird.
-
 § 42
 Pflicht zur Schadenminderung
 1
@@ -620,15 +627,6 @@ Verbot der Bereicherung
 1
 Die Entschädigung darf den Betrag des wirklich erlittenen Schadens nicht
 übersteigen. In keinem Fall darf sich der Eigentümer bereichern.
-§ 46
-Allgemeiner Selbstbehalt
-1
-Die Verwaltungskommission kann für bestimmte Schadenereignisse einen allgemeinen Selbstbehalt festsetzen. Dieser ist massvoll festzulegen und hat sich
-im branchenüblichen Rahmen zu halten.
-§ 47
-Verwirkung und Kürzung
-1
-Hat der Eigentümer den Schaden vorsätzlich herbeigeführt, besteht kein Anspruch auf Entschädigung.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -638,9 +636,17 @@ GS 27.690
 
 350
 
-Bei grober Fahrlässigkeit kann die Entschädigung dem Grad des Verschuldens entsprechend gekürzt werden.
+§ 46
+Allgemeiner Selbstbehalt
+1
+Die Verwaltungskommission kann für bestimmte Schadenereignisse einen allgemeinen Selbstbehalt festsetzen. Dieser ist massvoll festzulegen und hat sich
+im branchenüblichen Rahmen zu halten.
+§ 47
+Verwirkung und Kürzung
+1
+Hat der Eigentümer den Schaden vorsätzlich herbeigeführt, besteht kein Anspruch auf Entschädigung.
 2
-
+Bei grober Fahrlässigkeit kann die Entschädigung dem Grad des Verschuldens entsprechend gekürzt werden.
 § 48
 Zahlung der Entschädigung
 1
@@ -668,22 +674,13 @@ teilweise verlustig geht.
 4
 Der Eigentümer hat der BGV die Leistungen an die Grundpfandgläubiger zurückzuerstatten.
 5
-Bei einem vollständigen Ausschluss von der Versicherung ist die BGV gemäss Absatz 3 bis zur Rückzahlung der Grundpfandschulden entschädigungspflichtig, längstens jedoch während 2 Jahren. Für diese Zeit hat die Eigentümerin oder der Eigentümer die Versicherungsprämie und die Brandschutzabgabe
-uneingeschränkt zu entrichten. *
+Bei einem vollständigen Ausschluss von der Versicherung ist die BGV gemäss Absatz 3 bis zur Rückzahlung der Grundpfandschulden entschädigungspflichtig, längstens jedoch während 2 Jahren. Für diese Zeit hat die Eigentümerin oder der Eigentümer die Versicherungsprämie und den Präventions- und Interventionsbeitrag uneingeschränkt zu entrichten. *
 § 50
 Rückgriff
 1
 Ist ein Dritter für den Schaden haftbar, gehen die Schadenersatzansprüche
 des Eigentümers auf die BGV über, soweit sie Entschädigung leistet. Die BGV
 ist nach den Bestimmungen des Obligationenrechts zum Rückgriff auf den Verantwortlichen berechtigt.
-2
-Der Eigentümer ist für jede Handlung, durch die er dieses Recht der BGV
-schmälert, verantwortlich.
-4.4 Rechtspflege
-§ 51
-Verfahren
-1
-Gegen Verfügungen der Direktion der BGV kann innert 10 Tagen bei der Verwaltungskommission Beschwerde erhoben werden. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 27.690
@@ -692,6 +689,16 @@ GS 27.690
 
 14
 
+Der Eigentümer ist für jede Handlung, durch die er dieses Recht der BGV
+schmälert, verantwortlich.
+2
+
+4.4 Rechtspflege
+§ 51
+Verfahren
+1
+Gegen Verfügungen der Direktion der BGV kann innert 10 Tagen bei der Verwaltungskommission Beschwerde erhoben werden. *
+2
 Zur Behandlung von Beschwerden kann die Verwaltungskommission fachkundige Experten beiziehen. *
 3
 Gegen Verfügungen der Verwaltungskommission kann innert 10 Tagen beim
@@ -699,7 +706,6 @@ Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) Beschwerde
 erhoben werden. *
 4
 Rückgriffsansprüche sind beim Zivilrichter geltend zu machen.
-2
 
 5 ... *
 § 52 *
@@ -723,22 +729,6 @@ Recht, unter dem sie entstanden sind.
 2
 Die aufgrund des bisherigen Gesetzes rechtskräftigen Versicherungswerte
 gelten bis zu einer Neuschätzung weiter; sie sind auch massgebend für die Bestimmung des Neuwertes.
-§ 56
-Aufhebung bisherigen Rechts
-1
-Es werden aufgehoben:
-a.
-die §§ 1–65 des Gesetzes vom 26. August 1963 1) über die Versicherung
-von Schäden an Gebäuden, Land, Kulturen und Mobilien sowie über die
-Förderung der Brandverhütung und des Löschwesens (Versicherungsgesetz),
-b.
-die §§ 1–15 der Vollziehungsverordnung vom 19. Dezember 1963 2) zum
-Gesetz über die Versicherung von Schäden an Gebäuden, Land, Kulturen
-und Mobilien sowie über die Förderung der Brandverhütung und des
-Löschwesens (Versicherungsgesetz).
-
-1) GS 22.526
-2) GS 22.576
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -748,12 +738,26 @@ GS 27.690
 
 350
 
+§ 56
+Aufhebung bisherigen Rechts
+1
+Es werden aufgehoben:
+a.
+die §§ 1–65 des Gesetzes vom 26. August 1963 4) über die Versicherung
+von Schäden an Gebäuden, Land, Kulturen und Mobilien sowie über die
+Förderung der Brandverhütung und des Löschwesens (Versicherungsgesetz),
+b.
+die §§ 1–15 der Vollziehungsverordnung vom 19. Dezember 1963 5) zum
+Gesetz über die Versicherung von Schäden an Gebäuden, Land, Kulturen und Mobilien sowie über die Förderung der Brandverhütung und des
+Löschwesens (Versicherungsgesetz).
 § 57
 Inkrafttreten
 1
-Der Landrat beschliesst das Inkrafttreten dieses Gesetzes. 3)
+Der Landrat beschliesst das Inkrafttreten dieses Gesetzes.6)
 
-3) Durch LRB vom 30. April 1981 auf den 1. Januar 1982 in Kraft gesetzt.
+4) GS 22.526
+5) GS 22.576
+6) Durch LRB vom 30. April 1981 auf den 1. Januar 1982 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -763,8 +767,8 @@ GS 27.690
 
 16
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1073,6 +1077,86 @@ GS 37.345
 geändert
 
 GS 37.345
+
+12.01.2017
+
+01.01.2018
+
+§ 5 Abs. 4
+
+eingefügt
+
+GS 2017.043
+
+12.01.2017
+
+01.01.2018
+
+§ 6 Abs. 3, lit. gbis.
+
+geändert
+
+GS 2017.043
+
+12.01.2017
+
+01.01.2018
+
+§ 34a
+
+Titel geändert
+
+GS 2017.043
+
+12.01.2017
+
+01.01.2018
+
+§ 34a Abs. 1
+
+geändert
+
+GS 2017.043
+
+12.01.2017
+
+01.01.2018
+
+§ 34a Abs. 2
+
+geändert
+
+GS 2017.043
+
+12.01.2017
+
+01.01.2018
+
+§ 35 Abs. 2
+
+geändert
+
+GS 2017.043
+
+12.01.2017
+
+01.01.2018
+
+§ 35 Abs. 3
+
+geändert
+
+GS 2017.043
+
+12.01.2017
+
+01.01.2018
+
+§ 36 Abs. 1
+
+geändert
+
+GS 2017.043
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1081,11 +1165,228 @@ GS 27.690
 350
 
 17
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+12.01.2017
+
+01.01.2018
+
+§ 37 Abs. 1
+
+geändert
+
+GS 2017.043
+
+12.01.2017
+
+01.01.2018
+
+§ 37 Abs. 2
+
+geändert
+
+GS 2017.043
+
+12.01.2017
+
+01.01.2018
+
+§ 37 Abs. 3
+
+geändert
+
+GS 2017.043
+
+12.01.2017
+
+01.01.2018
+
+§ 38 Abs. 1
+
+geändert
+
+GS 2017.043
+
+12.01.2017
+
+01.01.2018
+
+§ 38 Abs. 2
+
+geändert
+
+GS 2017.043
+
+12.01.2017
+
+01.01.2018
+
+§ 38 Abs. 3
+
+geändert
+
+GS 2017.043
+
+12.01.2017
+
+01.01.2018
+
+§ 39 Abs. 1
+
+geändert
+
+GS 2017.043
+
+12.01.2017
+
+01.01.2018
+
+§ 39 Abs. 1, lit. a.
+
+eingefügt
+
+GS 2017.043
+
+12.01.2017
+
+01.01.2018
+
+§ 39 Abs. 1, lit. b.
+
+eingefügt
+
+GS 2017.043
+
+12.01.2017
+
+01.01.2018
+
+§ 39 Abs. 1bis
+
+eingefügt
+
+GS 2017.043
+
+12.01.2017
+
+01.01.2018
+
+§ 39 Abs. 2
+
+geändert
+
+GS 2017.043
+
+12.01.2017
+
+01.01.2018
+
+§ 49 Abs. 5
+
+geändert
+
+GS 2017.043
+
+12.01.2017
+
+01.01.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.043
+
+15.06.2017
+
+01.01.2018
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2017.077
+
+15.06.2017
+
+01.01.2018
+
+§ 4 Abs. 2
+
+aufgehoben
+
+GS 2017.077
+
+15.06.2017
+
+01.01.2018
+
+§ 5 Abs. 2
+
+geändert
+
+GS 2017.077
+
+15.06.2017
+
+01.01.2018
+
+§ 6 Abs. 1
+
+geändert
+
+GS 2017.077
+
+15.06.2017
+
+01.01.2018
+
+§ 6 Abs. 2
+
+aufgehoben
+
+GS 2017.077
+
+15.06.2017
+
+01.01.2018
+
+§ 6 Abs. 3, lit. c.
+
+geändert
+
+GS 2017.077
+
+15.06.2017
+
+01.01.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.077
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 27.690
+
+350
+
+18
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1133,6 +1434,76 @@ aufgehoben
 
 GS 34.820
 
+§ 4 Abs. 1
+
+15.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.077
+
+§ 4 Abs. 2
+
+15.06.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.077
+
+§ 5 Abs. 2
+
+15.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.077
+
+§ 5 Abs. 4
+
+12.01.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.043
+
+§ 6 Abs. 1
+
+15.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.077
+
+§ 6 Abs. 2
+
+15.06.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.077
+
+§ 6 Abs. 3, lit. c.
+
+15.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.077
+
 § 6 Abs. 3, lit. g.
 
 14.10.2010
@@ -1152,6 +1523,16 @@ GS 37.345
 eingefügt
 
 GS 37.345
+
+§ 6 Abs. 3, lit. gbis.
+
+12.01.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.043
 
 § 26 Abs. 2, lit. d.
 
@@ -1243,6 +1624,36 @@ eingefügt
 
 GS 37.345
 
+§ 34a
+
+12.01.2017
+
+01.01.2018
+
+Titel geändert
+
+GS 2017.043
+
+§ 34a Abs. 1
+
+12.01.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.043
+
+§ 34a Abs. 2
+
+12.01.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.043
+
 § 35 Abs. 2
 
 14.10.2010
@@ -1252,6 +1663,16 @@ GS 37.345
 geändert
 
 GS 37.345
+
+§ 35 Abs. 2
+
+12.01.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.043
 
 § 35 Abs. 3
 
@@ -1263,6 +1684,16 @@ geändert
 
 GS 37.345
 
+§ 35 Abs. 3
+
+12.01.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.043
+
 § 36
 
 14.10.2010
@@ -1272,6 +1703,16 @@ GS 37.345
 totalrevidiert
 
 GS 37.345
+
+§ 36 Abs. 1
+
+12.01.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.043
 
 § 37
 
@@ -1283,6 +1724,36 @@ totalrevidiert
 
 GS 37.345
 
+§ 37 Abs. 1
+
+12.01.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.043
+
+§ 37 Abs. 2
+
+12.01.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.043
+
+§ 37 Abs. 3
+
+12.01.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.043
+
 § 38
 
 14.10.2010
@@ -1293,6 +1764,53 @@ totalrevidiert
 
 GS 37.345
 
+§ 38 Abs. 1
+
+12.01.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.043
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 27.690
+
+350
+
+19
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 38 Abs. 2
+
+12.01.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.043
+
+§ 38 Abs. 3
+
+12.01.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.043
+
 § 39 Abs. 1
 
 14.10.2010
@@ -1302,6 +1820,56 @@ GS 37.345
 geändert
 
 GS 37.345
+
+§ 39 Abs. 1
+
+12.01.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.043
+
+§ 39 Abs. 1, lit. a.
+
+12.01.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.043
+
+§ 39 Abs. 1, lit. b.
+
+12.01.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.043
+
+§ 39 Abs. 1bis
+
+12.01.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.043
+
+§ 39 Abs. 2
+
+12.01.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.043
 
 § 43 Abs. 1
 
@@ -1322,6 +1890,16 @@ GS 37.107
 geändert
 
 GS 37.345
+
+§ 49 Abs. 5
+
+12.01.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.043
 
 § 51 Abs. 1
 
@@ -1392,6 +1970,26 @@ GS 34.820
 aufgehoben
 
 GS 34.820
+
+Anhang 1
+
+12.01.2017
+
+01.01.2018
+
+Inhalt geändert
+
+GS 2017.043
+
+Anhang 1
+
+15.06.2017
+
+01.01.2018
+
+Inhalt geändert
+
+GS 2017.077
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1426,6 +2024,22 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+15.06.2017
+
+2017.077
+
+01.01.2018
+
+LRV 2016-212
+
+12.01.2017
+
+2017.043
+
+01.01.2018
+
+LRV 2015-434 (BNPG)
 
 14.10.2010
 
