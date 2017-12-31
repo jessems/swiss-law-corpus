@@ -4,8 +4,8 @@ sr: "412.101.220.96"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/522"
 title: "Verordnung des SBFI vom 5. August 2016 über die berufliche Grundbildung Fachfrau Gesundheit/Fachmann Gesundheit mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/522/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-522-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/522/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-522-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des SBFI
 
 Fachfrau Gesundheit/Fachmann Gesundheit
 mit eidgenössischem Fähigkeitszeugnis (EFZ)
-vom 5. August 2016 (Stand am 1. Januar 2017)
+vom 5. August 2016 (Stand am 1. Januar 2018)
 
 86914
 
@@ -27,12 +27,11 @@ Operatrice sociosanitaria AFC/
 Operatore sociosanitario AFC
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
-im Einvernehmen mit dem Staatssekretariat für Wirtschaft (SECO),
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021 (BBG),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021,
 auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20032 (BBV)
-und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung vom
-28. September 20073 (ArGV 5),
-verordnet:
+und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung
+vom 28. September 20073 (ArGV 5),
+verordnet:4
 
 1. Abschnitt: Gegenstand und Dauer
 Art. 1
@@ -64,6 +63,10 @@ SR 412.10
 SR 412.101
 3
 SR 822.115
+4
+Fassung gemäss Ziff. I 66 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
 1
 
@@ -202,7 +205,7 @@ Durchführen administrativer und logistischer Aufgaben:
 
 3. Abschnitt:
 Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
-Art. 5
+Art. 55
 1 Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bil-
 
 dung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz
@@ -214,71 +217,28 @@ den Qualifikationsverfahren berücksichtigt.
 3 Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung,
 
 insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und
-wirtschaftlichen Interessen vermittelt.
-4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entspre-
+wirtschaftlichen Interessen, vermittelt.
+4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach
 
-chend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden:
+Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen
+werden.
+5 Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entspre-
 
-4
+chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden;
+diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
+
 5
 
 4
 
-a.
-
-Arbeiten, welche die physische oder psychische Leistungsfähigkeit von Jugendlichen objektiv übersteigen;
-
-b.
-
-Arbeiten mit dem Risiko physischen, psychischen, moralischen oder sexuellen Missbrauchs;
-
-c.
-
-Arbeiten, die mit gesundheitsgefährdenden physikalischen Einwirkungen
-verbunden sind, namentlich Arbeiten bei Überdruck;
-
-d.
-
-Arbeiten mit gesundheitsgefährdenden biologischen Agenzien, namentlich
-Mikroorganismen der Gruppen 3 und 4 nach der Verordnung vom 25. August 19994 über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor
-Gefährdung durch Mikroorganismen;
-
-e.
-
-Arbeiten mit gesundheitsgefährdenden chemischen Agenzien, die mit einem
-der folgenden R-Sätze nach der Chemikalienverordnung vom 18. Mai 20055
-SR 832.321
-[AS 2005 2721, 2007 821, 2009 401 805 1135, 2010 5223, 2011 5227, 2012 6103,
-2013 201 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91]
+Fassung gemäss Ziff. II 66 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
 Berufliche Grundbildung Fachfrau Gesundheit/Fachmann Gesundheit
 mit EFZ. V des SBFI
 
 412.101.220.96
-
-bzw. der folgenden H-Sätze nach der in Anhang 2 Ziffer 1 der Chemikalienverordnung vom 5 Juni 20156 genannten Fassung der Verordnung (EG)
-Nr. 1272/20087 versehen sind:
-1. Sensibilisierung durch Einatmen möglich (Bezeichnung «S» gemäss
-der Liste «Grenzwerte am Arbeitsplatz»; R42 / H334),
-2. Sensibilisierung durch Hautkontakt möglich (Bezeichnung «S» gemäss
-Liste «Grenzwerte am Arbeitsplatz»; R43 / H317);
-f.
-
-Arbeiten, bei denen eine erhebliche Unfall-, Erkrankungs- oder Vergiftungsgefahr besteht;
-
-g.
-
-Arbeiten mit gefährlichen Tieren;
-
-h.
-
-Sortieren von Altmaterial wie Papier und Karton sowie von ungereinigter
-und nicht desinfizierter Wäsche.
-
-5 Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entspre-
-
-chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden;
-diese besonderen Vorkehrungen werden im Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 4. Abschnitt:
 Umfang der Bildung an den einzelnen Lernorten und
@@ -298,10 +258,6 @@ bildung statt, ist die Vermittlung der beruflichen Praxis mit der zuständigen O
 
 Praxis in betrieblichen Praktika vermittelt. Sie dauert gesamthaft zwischen 65 und
 87 Wochen und wird wie folgt auf die Dauer der beruflichen Grundbildung verteilt:
-
-6
-7
-
 a.
 
 1. Lehrjahr: 20–30 Wochen;
@@ -314,18 +270,7 @@ c.
 
 3. Lehrjahr: 25–35 Wochen.
 
-SR 813.11
-Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
-16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen
-und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und
-1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006.
-
-5
-
-412.101.220.96
 Art. 7
-
-Berufsbildung
 
 Berufsfachschule
 
@@ -447,6 +392,12 @@ und Hygiene
 Aufgaben
 – Durchführen administrativer und logistischer Aufgaben
 
+5
+
+412.101.220.96
+
+Berufsbildung
+
 2 Geringfügige
 
 Abweichungen von der vorgegebenen Anzahl der Lektionen pro
@@ -457,7 +408,7 @@ möglich.
 3 Für
 
 den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom
-27. April 20068 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+27. April 20066 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 4 Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 5 Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weite-
@@ -472,16 +423,9 @@ Art. 8
 1 Die überbetrieblichen Kurse umfassen 34 Tage zu 8 Stunden.
 2 Die Tage und die Inhalte sind wie folgt auf 3 Kurse aufgeteilt:
 
-8
-
 6
 
-SR 412.101.241
-
-Berufliche Grundbildung Fachfrau Gesundheit/Fachmann Gesundheit
-mit EFZ. V des SBFI
-
-412.101.220.96
+6
 
 a.
 
@@ -510,7 +454,16 @@ c.
 Kurs III findet im 5. Semester statt, umfasst 4 Tage und beinhaltet folgende
 Handlungskompetenzbereiche:
 1. Umsetzen von Professionalität und Klientenzentrierung;
-2. Pflegen und Betreuen in anspruchsvollen Situationen.
+SR 412.101.241
+
+Berufliche Grundbildung Fachfrau Gesundheit/Fachmann Gesundheit
+mit EFZ. V des SBFI
+
+2.
+
+412.101.220.96
+
+Pflegen und Betreuen in anspruchsvollen Situationen.
 
 3 Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen
 
@@ -531,32 +484,17 @@ a.
 
 Er enthält das Qualifikationsprofil; dieses besteht aus:
 1. dem Berufsbild;
+2. der Übersicht der Handlungskompetenzbereiche und der Handlungskompetenzen;
+3. dem Anforderungsniveau des Berufes.
 
-7
-
-412.101.220.96
-2.
-3.
 b.
-
-Berufsbildung
-
-der Übersicht der Handlungskompetenzbereiche und der Handlungskompetenzen;
-dem Anforderungsniveau des Berufes.
 
 Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, wie die Handlungskompetenzen im Verbund der Lernorte vermittelt
 und gelernt werden.
 
-3 Dem Bildungsplan angefügt sind:
+3 Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der
 
-a.
-
-das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen
-Grundbildung mit Angabe der Bezugsquelle;
-
-b.
-
-die begleitenden Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes.
+Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.7
 
 6. Abschnitt:
 Mindestanforderungen an die Berufsbildnerinnen und Berufsbildner
@@ -568,6 +506,19 @@ Berufsbildner
 
 Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über
 eine der folgenden Qualifikationen verfügt:
+
+7
+
+Fassung gemäss Ziff. III 24 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
+
+7
+
+412.101.220.96
+
+Berufsbildung
+
 a.
 
 Fachfrau/Fachmann Gesundheit EFZ mit mindestens 2 Jahren beruflicher
@@ -598,14 +549,6 @@ zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 50 Prozent beschäft
 
 Fachkräften zu je mindestens 50 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
 3 Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis oder über eine gleichwertige Qualifikation verfügt.
-
-8
-
-Berufliche Grundbildung Fachfrau Gesundheit/Fachmann Gesundheit
-mit EFZ. V des SBFI
-
-412.101.220.96
-
 4 In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite
 
 lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.
@@ -630,7 +573,15 @@ den zu erwerbenden Handlungskompetenzen festhält.
 
 Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die
 Lerndokumentation mindestens einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
+
+8
+
+Berufliche Grundbildung Fachfrau Gesundheit/Fachmann Gesundheit
+mit EFZ. V des SBFI
+
 Art. 13
+
+412.101.220.96
 
 Bildungsbericht
 
@@ -658,12 +609,6 @@ Leistungsdokumentation über die Bildung in beruflicher Praxis
 1 Die Berufsbildnerin oder der Berufsbildner hält die Leistungen der Lernenden in
 
 der Form von Kompetenznachweisen am Ende jedes Semesters fest.
-9
-
-412.101.220.96
-
-Berufsbildung
-
 2 Die Kompetenznachweise werden in Noten ausgedrückt. Diese fliessen ein in die
 
 Berechnung der Erfahrungsnote.
@@ -685,11 +630,227 @@ Leistungsdokumentation in der Berufsfachschule
 Die Berufsfachschulen dokumentieren die Leistungen der Lernenden in den unterrichteten Handlungskompetenzbereichen und in der Allgemeinbildung und stellen
 ihnen am Ende jedes Semesters ein Zeugnis aus.
 
-8. Abschnitt: …
-Art. 16-219
+8. Abschnitt:8 Qualifikationsverfahren
+Art. 16
 
-9. Abschnitt: …
-Art. 2210
+Zulassung
+
+Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung
+absolviert hat:
+
+8
+
+In Kraft ab 1. Jan. 2020.
+
+9
+
+412.101.220.96
+
+Berufsbildung
+
+a.
+
+nach den Bestimmungen dieser Verordnung;
+
+b.
+
+in einer vom Kanton dafür anerkannten Bildungsinstitution; oder
+
+c.
+
+ausserhalb eines geregelten Bildungsganges und:
+1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
+2. von dieser beruflichen Erfahrung mindestens 3 Jahre im Bereich der
+Fachfrau Gesundheit EFZ oder des Fachmanns Gesundheit EFZ erworben hat, und
+3. glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
+
+Art. 17
+
+Gegenstand
+
+In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
+nach Artikel 4 erworben worden sind.
+Art. 18
+
+Umfang und Durchführung des Qualifikationsverfahrens mit
+Abschlussprüfung
+
+1 Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompe-
+
+tenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
+a.
+
+9
+
+10
+
+Praktische Arbeit als individuelle praktische Arbeit (IPA) im Umfang von
+4–6 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen
+Grundbildung geprüft. Die lernende Person muss im Rahmen von im beruflichen Alltag eingebetteten Situationen zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen
+Kurse dürfen als Hilfsmittel verwendet werden. Dieser Qualifikationsbereich
+beinhaltet mindestens vier berufliche Handlungskompetenzbereiche gemäss
+Artikel 4 und umfasst die folgenden Positionen mit den nachstehenden Gewichtungen:
+Position
+
+Beschreibung
+
+Gewichtung
+
+1
+
+Ausführung, Resultat und Dokumentation der Arbeit
+
+2/3
+
+2
+
+Präsentation und Fachgespräch
+
+1/3
+
+b.
+
+Berufskenntnisse, im Umfang von 3 Stunden. Dieser Qualifikationsbereich
+wird gegen Ende der beruflichen Grundbildung schriftlich geprüft. Dieser
+Qualifikationsbereich umfasst alle Handlungskompetenzbereiche gemäss
+Artikel 4.
+
+c.
+
+Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 20069 über die Mindestvorschriften für die
+Allgemeinbildung in der beruflichen Grundbildung.
+SR 412.101.241
+
+Berufliche Grundbildung Fachfrau Gesundheit/Fachmann Gesundheit
+mit EFZ. V des SBFI
+
+412.101.220.96
+
+2 In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen
+
+oder -experten die Leistungen.
+Art. 19
+
+Bestehen, Notenberechnung, Notengewichtung
+
+1 Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
+
+a.
+
+der Qualifikationsbereich «praktische Arbeit» mindestens mit der Note 4
+bewertet wird; und
+
+b.
+
+die Gesamtnote mindestens 4 beträgt.
+
+2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der
+
+gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung und
+der gewichteten Erfahrungsnote.
+3 Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe
+
+der gewichteten Noten für:
+a.
+
+die Bildung in beruflicher Praxis: 50 Prozent;
+
+b.
+
+den Unterricht in den Berufskenntnissen: 50 Prozent.
+
+4 Die Note für die Bildung in beruflicher Praxis ist das auf eine ganze oder halbe
+
+Note gerundete Mittel aus der Summe der 5 benoteten Kompetenznachweise nach
+Artikel 14 Absatz 3.
+5 Die Note für den Unterricht in den Berufskenntnissen ist das auf eine ganze oder
+
+halbe Note gerundete Mittel aus der Summe der 6 Semesterzeugnisnoten.
+6 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
+
+tet:
+a.
+
+praktische Arbeit: 30 Prozent;
+
+b.
+
+Berufskenntnisse: 30 Prozent;
+
+c.
+
+Allgemeinbildung: 20 Prozent;
+
+d.
+
+Erfahrungsnote: 20 Prozent.
+
+Art. 20
+
+Wiederholungen
+
+1 Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
+2 Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit
+
+zu wiederholen.
+3 Wird die Abschlussprüfung ohne erneute Bildung in beruflicher Praxis wiederholt,
+
+so wird die bisherige Note beibehalten. Wird die Bildung in beruflicher Praxis
+während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der
+Erfahrungsnote nur die neuen Noten.
+4 Wird die Abschlussprüfung ohne erneuten Besuch des Unterrichts in den Berufs-
+
+kenntnissen wiederholt, so wird die bisherige Note beibehalten. Wird der Unterricht
+in den Berufskenntnissen während mindestens 2 Semestern wiederholt, so zählen für
+die Berechnung der Erfahrungsnote nur die neuen Noten.
+11
+
+412.101.220.96
+Art. 21
+
+Berufsbildung
+
+Spezialfall
+
+1 Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen
+
+Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
+2 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
+
+tet:
+a.
+
+praktische Arbeit: 40 Prozent;
+
+b.
+
+Berufskenntnisse: 40 Prozent;
+
+c.
+
+Allgemeinbildung: 20 Prozent.
+
+9. Abschnitt:10 Ausweise und Titel
+Art. 22
+1 Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenös-
+
+sische Fähigkeitszeugnis (EFZ).
+2 Das
+
+Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Fachfrau
+Gesundheit EFZ» oder «Fachmann Gesundheit EFZ» zu führen.
+
+3 Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
+
+erworben worden, so werden im Notenausweis aufgeführt:
+a.
+
+die Gesamtnote;
+
+b.
+
+die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter
+dem Vorbehalt von Artikel 21 Absatz 1, die Erfahrungsnote.
 
 10. Abschnitt: Qualitätsentwicklung und Organisation
 Art. 23
@@ -716,14 +877,11 @@ Kantone.
 
 2 Die Sprachregionen müssen gebührend vertreten sein.
 3 Die Kommission konstituiert sich selbst.
-
-9
 10
 
-10
+12
 
-In Kraft seit 1. Jan. 2020 (siehe Art. 27 Abs. 2).
-In Kraft seit 1. Jan. 2020 (siehe Art. 27 Abs. 2).
+In Kraft ab 1. Jan. 2020.
 
 Berufliche Grundbildung Fachfrau Gesundheit/Fachmann Gesundheit
 mit EFZ. V des SBFI
@@ -789,9 +947,12 @@ den Bildungsplan für Fachfrau Gesundheit EFZ oder Fachmann Gesundheit
 EFZ vom 13. November 2008;
 [AS 2008 5963]
 
-11
+13
 
 412.101.220.96
+
+Berufsbildung
+
 b.
 
 das Qualifikationsprofil für Fachfrau Gesundheit EFZ oder Fachmann Gesundheit EFZ vom 23. Mai 2011;
@@ -801,10 +962,23 @@ c.
 die Bestehensregeln für Fachfrau Gesundheit EFZ oder Fachmann Gesundheit EFZ vom 23. Mai 2011.
 
 Art. 26
-1
-
-12
-
-Berufsbildung
 
 Übergangsbestimmungen
+
+1 Lernende, die ihre Bildung als Fachfrau Gesundheit EFZ oder Fachmann Gesund-
+
+heit EFZ vor dem 1. Januar 2017 begonnen haben, schliessen sie nach bisherigem
+Recht ab.
+2 Wer das Qualifikationsverfahren mit Abschlussprüfung für Fachfrau Gesundheit
+
+EFZ oder Fachmann Gesundheit EFZ bis zum 31. Dezember 2021 wiederholt, kann
+verlangen, nach altem Recht beurteilt zu werden.
+Art. 27
+
+Inkrafttreten
+
+1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2017 in Kraft.
+2 Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 16–22)
+treten am 1. Januar 2020 in Kraft.
+
+14
