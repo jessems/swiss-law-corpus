@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "935.11"
 title: "Gastgewerbegesetz"
 lang: "de"
-version: "2010-05-01"
-source: "https://zh.odat.ch/cc/935.11-068.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/935.11-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22460"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -138,15 +138,22 @@ Den Kontrollorganen ist jederzeit Zugang zu allen Betriebsräumen zu gewähren. 
 
 Der Patentinhaber oder die Patentinhaberin ist für das Verhalten der im Betrieb tätigen Personen verantwortlich.
 
-###### § 20 Amtsblatt
+###### § 20[^2] Sicherheitspersonal
 
-In Gastwirtschaften ist das kantonale Amtsblatt im Ausschankraum aufzulegen. Dieses wird unentgeltlich zur Verfügung gestellt.
+<sup>1</sup> Personen, die Sicherheitsdienstleistungen erbringen, namentlich Türsteherinnen und Türsteher, müssen folgende Voraussetzungen erfüllen:
+
+- a. Sie verfügen über die Schweizer Staatsangehörigkeit, die Staatsangehörigkeit eines Mitgliedstaates der Europäischen Union oder der Europäischen Freihandelsassoziation oder über eine Niederlassungsbewilligung.
+- b. Sie sind handlungsfähig.
+- c. Es erscheint keine Verurteilung wegen eines Verbrechens oder Vergehens in ihrem Strafregisterauszug für Privatpersonen.
+- d. Sie verfügen über eine für die Aufgaben notwendige Grundausbildung im Sicherheitsbereich und absolvieren während des Anstellungsverhältnisses regelmässige Weiterbildungen.
+
+<sup>2</sup> Die Patentinhaberin oder der Patentinhaber ist dafür verantwortlich, dass das Sicherheitspersonal diese Voraussetzungen erfüllt.
 
 ###### § 21 Preisanschrift
 
 Art und Endpreise der Speisen und Getränke sowie anderer Leistungen sind den Gästen in geeigneter Weise bekanntzugeben.
 
-###### § 22[^2] Rauchen in Innenräumen
+###### § 22[^3] Rauchen in Innenräumen
 
 <sup>1</sup> Das Rauchen in Innenräumen von Gastwirtschaftsbetrieben ist verboten.
 
@@ -160,7 +167,7 @@ Alkoholführende Gastwirtschaften haben eine Auswahl alkoholfreier Getränke nic
 
 Den Gästen und den in der Gastwirtschaft tätigen Personen dürfen keine alkoholhaltigen Getränke aufgedrängt werden.
 
-###### § 25 Alkoholabgabeverbot
+###### § 25 Alkohol-abgabeverbot
 
 <sup>1</sup> Die Abgabe von alkoholhaltigen Getränken an Betrunkene, Psychischkranke, Alkohol- oder Drogenabhängige ist verboten.
 
@@ -250,7 +257,7 @@ Bei vorübergehend bestehenden Betrieben ist die Abgabe in der Bewilligungsgebü
 
 ###### § 39 Strafbestimmungen
 
-<sup>1</sup> Mit Busse wird bestraft:[^3]
+<sup>1</sup> Mit Busse wird bestraft:[^4]
 
 - a. wer als verantwortliche Person eine gastgewerbliche Tätigkeit oder den Handel mit alkoholhaltigen Getränken im Klein- und Mittelverkauf ohne Patent ausübt,
 - b. wer als verantwortliche Person die Patentbefugnisse überschreitet, die Schliessungsstunde nicht beachtet oder die gesetzlichen Anforderungen an die Betriebsführung verletzt,
@@ -272,21 +279,22 @@ Der Gastgewerbefonds wird drei Jahre nach Inkrafttreten dieses Gesetzes aufgelö
 
 ###### § 43 Änderung bisherigen Rechts
 
-Das Gemeindegesetz vom 6. Juni 1926[^4] wird wie folgt geändert: . . .[^5]
+Das Gemeindegesetz vom 6. Juni 1926[^5] wird wie folgt geändert: . . .[^6]
 
 ###### § 44 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^6].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^7].
 
 <sup>3</sup> Auf den gleichen Zeitpunkt wird das Gastgewerbegesetz vom 9. Juni 1985 aufgehoben.
 
 <sup>4</sup> Der Regierungsrat wird ermächtigt, die Bestimmungen des Gastgewerbegesetzes vom 9. Juni 1985 betreffend Betriebsbewilligungen für Gastwirtschaften und Kleinverkaufsbetriebe sowie betreffend fachliche Voraussetzungen vor Inkrafttreten des Gesetzes ausser Kraft zu setzen.
 
 [^1]: OS 54, 18.
-[^2]: Fassung gemäss G vom 28. September 2008 (OS 65, 19; ABl 2007, 1298). In Kraft seit 1. Mai 2010.
-[^3]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^4]: LS 131.1.
-[^5]: Text siehe OS 54, 18.
-[^6]: § 44 Abs. 4 in Kraft seit 1. Januar 1997 (OS 54, 24); übrige §§ in Kraft seit 1. Januar 1998 (OS 54, 156).
+[^2]: Fassung gemäss G über die Anforderungen an private Sicherheitsdienstleistungen vom 4. April 2016 (OS 72, 141; ABl 2015-11-13). In Kraft seit 1. Januar 2018.
+[^3]: Fassung gemäss G vom 28. September 2008 (OS 65, 19; ABl 2007, 1298). In Kraft seit 1. Mai 2010.
+[^4]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^5]: LS 131.1.
+[^6]: Text siehe OS 54, 18.
+[^7]: § 44 Abs. 4 in Kraft seit 1. Januar 1997 (OS 54, 24); übrige §§ in Kraft seit 1. Januar 1998 (OS 54, 156).
