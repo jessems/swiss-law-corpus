@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100"
 title: "Loi sur l'organisation du Conseil d'Etat et de l'administration cantonale"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/58555/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/58557/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11072"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ cantonale (LCE)
 
 Etat au
 er
-1 août 2013
+1 janvier 2018
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission législative,
@@ -240,8 +240,8 @@ c) répond aux consultations fédérales, en tenant compte de l'avis du Grand
 Conseil si celui-ci en a donné un;
 d) conclut les concordats avec les Eglises et les autres communautés
 religieuses reconnues, sous réserve de l'approbation du Grand Conseil;
-e) statue sur les demandes de naturalisation, conformément à la loi sur le droit
-de cité neuchâtelois, du 7 novembre 1955;
+e) statue sur les demandes de naturalisation, conformément à la législation
+fédérale et cantonale;
 f) veille à la sécurité et à l'ordre publics et, lorsque ceux-ci sont sérieusement
 et directement menacés ou troublés, prend, même en l'absence de loi, les
 mesures qu'il faut pour les rétablir;
@@ -264,7 +264,9 @@ er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 14)
 er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002 et L du 27
+er
+mars 2017 (RSN 131.0; FO 2017 N° 14) avec effet au 1 janvier 2018
 
 3
 
