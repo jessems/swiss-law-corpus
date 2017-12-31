@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "514.211"
 title: "Gesamtarbeitsvertrag für die Tankstellen-Shops des Kantons St.Gallen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/84102/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/84103/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17027"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesamtarbeitsvertrag
 für die Tankstellen-Shops des Kantons St.Gallen
-vom 1. Januar 20111 (Stand 1. Januar 2016)
+vom 1. Januar 20111 (Stand 1. Januar 2018)
 
 (Die Wahl der weiblichen und männlichen Form in den einzelnen GAV-Kapiteln
 erfolgt alternierend. Es sind immer sowohl Frauen als auch Männer gemeint.)
@@ -50,7 +50,7 @@ Friedenspflicht
 
 1
 
-In Vollzug vom 1. Januar 2011 bis 31. Dezember 2017.
+In Vollzug vom 1. Januar 2011 bis 31. Dezember 2019.
 
 nGS 46–116
 
@@ -413,12 +413,13 @@ d. h. bis zum 31. Dezember 2013.1
 auf 31. Dezember 2013 kündigen. Wird der Vertrag nicht drei Monate vor Ablauf
 schriftlich gekündigt, so gilt er jeweils für ein weiteres Jahr.
 
-1	Die Vertragsdauer wurde durch die Verlängerungen vom 29. Oktober 2013 und 17. November
-2015 der Allgemeinverbindlicherklärung der überarbeiteten Fassung vom 1. Januar 2011 des
-Gesamtarbeitsvertrags für die Tankstellen-Shops des Kantons St.Gallen vom 1. Juli 2004 wie
-folgt verlängert:
+1	Die Vertragsdauer wurde durch die Verlängerungen vom 29. Oktober 2013, 17. November 2015
+und 24. Oktober 2017 der Allgemeinverbindlicherklärung der überarbeiteten Fassung vom
+1. Januar 2011 des Gesamtarbeitsvertrags für die Tankstellen-Shops des Kantons St.Gallen
+vom 1. Juli 2004 wie folgt verlängert:
 – bis 31. Dezember 2015, nGS 2014-019 (sGS 514.21);
-– bis 31. Dezember 2017, nGS 2016-026 (sGS 514.21).
+– bis 31. Dezember 2017, nGS 2016-026 (sGS 514.21);
+– bis 31. Dezember 2019, nGS 2018-013 (sGS 514.21).
 
 10
 
