@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/127300/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/127305/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Justiz-, Gemeinde- und
 Kirchendirektion (Organisationsverordnung JGK; OrV JGK)
-vom 18.10.1995 (Stand 01.03.2014)
+vom 18.10.1995 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, Artikel 25, Artikel 29 und Artikel 50 Buchstabe b des Ge setzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
@@ -48,8 +48,7 @@ i
 der Verwaltungsrechtspflege,
 j
 der beruflichen Vorsorge,
-k
-der Stiftungsaufsicht,
+k* …
 l
 der Sozialversicherung (ohne Unfall- und Arbeitslosenversicherung),
 m * der Aufsicht über die Kindes- und Erwachsenenschutzbehörden,
@@ -179,16 +178,16 @@ einem Amt oder einer anderen Organisationseinheit übertragen ist.
 
 Sie oder er erlässt eine Geschäftsordnung und regelt die Organisation der Direktion im einzelnen, insbesondere
 a
-b
+b*
 c
 d
-e
+e*
 
 die Gliederung des Generalsekretariats und der Ämter in Stäbe und Abteilungen,
-die Zuweisung der einzelnen Aufgabenbereiche an die Stäbe und Abteilungen,
+die Zuweisung der einzelnen Aufgabenbereiche an die Ämter,
 die Vertretungsbefugnisse und Unterschriftenberechtigung,
 die Information nach innen und aussen,
-das Beratungskonzept der Direktion.
+…
 
 152.221.131
 
@@ -211,7 +210,8 @@ Sie legen Aufgaben, Kompetenzen und Verantwortung der Mitarbeiterinnen
 und Mitarbeiter schriftlich fest und umschreiben die Organisation und die wichtigsten Abläufe ihrer Organisationseinheit in einem Reglement, soweit die Geschäftsordnung der Ergänzung bedarf.
 3
 
-Diese Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher von Stäben und Abteilungen und von dezentralisierten Zweigstellen.
+Diese Bestimmungen gelten sinngemäss für die Geschäftsleitungen der dezentralisierten Amtsstellen gemäss Artikel 3 Absatz 3 sowie für die Vorsteherinnen und Vorsteher von Stäben und Abteilungen und von dezentralisierten
+Zweigstellen. *
 
 4 Aufgaben des Generalsekretariats und der Ämter
 Art. 8
@@ -227,7 +227,6 @@ d
 e
 f
 g
-h
 
 berät und unterstützt die Direktorin oder den Direktor bei der Erfüllung ihrer beziehungsweise seiner Aufgaben;
 koordiniert die Tätigkeit innerhalb der Direktion, namentlich auch die Gesetzgebung und das Mitberichtsverfahren und legt für alle Gechäfte, die
@@ -238,17 +237,24 @@ Fragen, die für die Direktion von grundsätzlicher Bedeutung sind;
 behandelt alle Geschäfte, für die kein Amt innerhalb der Direktion zuständig ist, oder weist sie einem Amt zu;
 koordiniert die Information der Öffentlichkeit über die Tätigkeit der Direktion;
 betreut die Vorbereitung der parlamentarischen Geschäfte;
-stellt die Kanzlei-, die Übersetzungs-, die Registratur- und die Archivdienste sicher.
 
 5
 
 152.221.131
 
+h
+
+stellt die Kanzlei-, die Übersetzungs-, die Registratur- und die Archivdienste sicher.
+2
+Diese Bestimmungen gelten sinngemäss für die dezentrale Verwaltung der
+Direktion. *
 Art. 9
 2. Kirchliche Angelegenheiten
 1
 Dem Generalsekretariat ist eine Beauftragte oder ein Beauftragter für kirchliche Angelegenheiten zugeordnet.
 2
+
+Sie oder er
 
 a
 b
@@ -256,7 +262,6 @@ c
 d
 e
 
-Sie oder er
 bereitet sämtliche Geschäfte in kirchlichen Angelegenheiten vor, soweit
 dafür nicht ein anderes Amt zuständig ist;
 ist verfügende kantonale Behörde in kirchlichen Angelegenheiten, soweit
@@ -270,8 +275,10 @@ Art. 10
 Amt für Betriebswirtschaft und Aufsicht (ABA)
 1. Ämterübergreifende Aufgaben
 1
-Das Amt für Betriebswirtschaft und Aufsicht betreut die Bereiche Finanz und
-Rechnungswesen, Personal, Organisation und Informatik der Direktion.
+Das Amt für Betriebswirtschaft und Aufsicht unterstützt die Direktion. Es
+betreut die Bereiche Finanz- und Rechnungswesen, Informations- und Kommunikationstechnologie (ICT), Personal und Logistik. Dazu gehören im Rahmen
+der Zuständigkeit des Amtes auch Raum- und Beschaffungsfragen, die es für
+alle Ämter sowie die dezentrale Verwaltung der Direktion zentral wahrnimmt. *
 2
 
 Die Geschäftsordnung kann diese Aufgaben anderen Organisationseinheiten
@@ -280,30 +287,25 @@ Art. 11 *
 2. Einzelaufgaben
 1
 Das Amt für Betriebswirtschaft und Aufsicht
-a
-
+a*
 b
-c
+c*
 d
-e
-f
+e*
 
-1)
-
-nimmt durch seine Abteilung Aufsicht die Aufgaben wahr, welche die Verordnung vom 9. September 2009 über die Organisation und Steuerung
-der dezentralen Verwaltung der Justiz-, Gemeinde- und Kirchendirektion
-(OSDV)1) nicht ausdrücklich einer anderen Verwaltungseinheit zuweist;
+…
 betreut das Notariatswesen;
-bearbeitet das Gebiet der Handänderungssteuern;
+…
 unterstützt das Rechtsamt bei der Gesetzgebung;
-erfüllt Controllingaufgaben für die Direktion;
-besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel.
-
-BSG 152.322.1
+ist in seinem Aufgabenbereich zuständig für das Controlling der Direktion
+und ihren Ämtern sowie der dezentralen Verwaltung der Direktion;
 
 152.221.131
+f
 
 6
+
+besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel.
 
 Art. 12
 Amt für Gemeinden und Raumordnung (AGR)
@@ -361,99 +363,98 @@ Die Buchstaben i bis l entsprechen den bisherigen Buchstaben h bis k
 152.221.131
 
 Art. 13
-Kantonales Jugendamt(KJA)
+Kantonales Jugendamt (KJA) *
 1
 Das Kantonale Jugendamt *
 a
 
-b
-c*
-
-d*
-
-e*
-f
-g*
-h
-i
-k*
-l
-m
-n*
-o*
-p*
-
-7)
-
 fördert und koordiniert die Bestrebungen und Einrichtungen der öffentlichen und privaten Jugend- und Familienhilfe, arbeitet zu diesem Zweck
 mit andern Organisationen zusammen und sichert die Zusammenarbeit in
 der Jugendhilfe gemäss Artikel 317 ZGB7);
+b
 übt die Oberaufsicht im Pflegekinderwesen aus;
-ist Bewilligungs- und Aufsichtsbehörde im Pflegekinderwesen für
+c * ist Bewilligungs- und Aufsichtsbehörde im Pflegekinderwesen für
 1. Kinder, die im Ausland gelebt haben,
 2. Institutionen zur Betreuung von Kindern und Jugendlichen, soweit
 keine andere Direktion zuständig ist,
 3. Dienstleistungsangebote in der Familienpflege.
-ist einzige kantonale Behörde gemäss Artikel 316 Absatz 1bis ZGB zur
+d * ist einzige kantonale Behörde gemäss Artikel 316 Absatz 1bis ZGB zur
 Bewilligung der Aufnahme von Pflegekindern zum Zweck der späteren Adoption, instruiert das Adoptionsverfahren und führt das Nachforschungsverfahren Adoptierter nach ihren leiblichen Eltern gemäss Artikel 268c
 ZGB;
-…
+e* …
+f
 ist für die Führung und den Betrieb der Kantonalen Beobachtungsstation
 Bolligen verantwortlich;
-erfüllt die Aufgaben auf dem Gebiet der Aufsicht über die Kindes- und Erwachsenenschutzbehörden,
+g * erfüllt die Aufgaben auf dem Gebiet der Aufsicht über die Kindes- und Erwachsenenschutzbehörden;
+g1 * nimmt für die Kindes- und Erwachsenenschutzbehörden das Controlling
+über die Einhaltung der Leistungsvereinbarungen wahr, wozu es insbesondere ein geeignetes Audit vornehmen kann;
+g2 * unterstützt die Geschäftsleitung sowie den Ausschuss der Kindes- und Erwachsenenschutzbehörden durch Beratung;
+h
 übt die Aufsicht über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen für Kinder aus;
+i
 übermittelt die Gesuche betreffend das Übereinkommen über die Geltendmachung von Unterhaltsansprüchen im Ausland;
-führt das Sekretariat der Kommission zum Schutz und zur Förderung von
-Kindern und Jugendlichen (KKJ);
+k* …
+l
 bereitet die Gesetzgebung in seinem Aufgabenbereich vor;
-besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel;
-…
-…
-ist Zentrale Behörde gemäss Artikel 2 Absatz 1 des Bundesgesetzes über
-internationale Kindesentführungen und die Haager Übereinkommen zum
-Schutz von Kindern und Erwachsenen (BG-KKE) und einzige kantonale
-Behörde gemäss Artikel 12 Absatz 1 BG-KKE bei Kindesrückführungen;
+m besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel;
+n* …
+o* …
+7)
 
 SR 210
 
 152.221.131
+p*
+
 q*
 
 8
 
-entscheidet über die Ausgaben zulasten des kantonalen Jugend-Förderungskredits, des Ella Ganz-Murkowsky-Fonds und des Vroni-KappelerFonds.
+ist Zentrale Behörde gemäss Artikel 2 Absatz 1 des Bundesgesetzes über
+internationale Kindesentführungen und die Haager Übereinkommen zum
+Schutz von Kindern und Erwachsenen (BG-KKE) und einzige kantonale
+Behörde gemäss Artikel 12 Absatz 1 BG-KKE bei Kindesrückführungen;
+entscheidet über die Ausgaben zulasten des Ella Ganz-MurkowskyFonds.
 
 Art. 14
 Rechtsamt (RA JGK) *
 1
 Das Rechtsamt
 a
-b*
-
-c
-d
-e
-f
-g
-h*
 
 instruiert die Beschwerdeverfahren zuhanden des Regierungsrates und
 der Direktion;
-bereitet in Zusammenarbeit mit den betroffenen Stellen die Verfügungen
-der Direktion über streitige Ansprüche gegen den Kanton auf Schadenersatz oder Genugtuung vor (Art. 104 des Personalgesetzes vom 16. September 2004, PG1));
+b * bereitet in Zusammenarbeit mit den betroffenen Stellen die Verfügungen
+der Direktion über streitige Ansprüche gegen den Kanton auf Schadenersatz oder Genugtuung vor (Art. 104 des Personalgesetzes vom 16. September 2004 [PG]1));
+b1 * bereitet die Verfügungen der Direktion vor, die im Bereich der dezentralisierten Amtsstellen notwendig und nicht einer anderen Amtsstelle zugewiesen sind;
+c
 bereitet die Gesetzgebung vor, soweit sie nicht in den Aufgabenbereich eines andern Amtes fällt;
+d
 bereitet die Regierungsratsbeschlüsse bei Meinungsverschiedenheiten
 zwischen einer andern Direktion und der Finanzkontrolle vor;
+e
 steht dem Regierungsrat für rechtliche Begutachtungen zur Verfügung,
 soweit dafür nicht andere Amtsstellen zuständig sind;
+f
 führt die rechtliche Begutachtung von Geschäften aus dem Fachbereich
 anderer Direktionen durch;
+g
 besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel;
-…
-
+h* …
+i * vertritt den Regierungsrat oder die Direktion im Geschäftsbereich der Justiz-, Gemeinde- und Kirchendirektion vor kantonalen und eidgenössischen
+Verwaltungsjustizbehörden und Gerichten;
+k * leistet den Ämtern rechtliche Unterstützung, soweit dies nicht in den Aufgabenbereich eines andern Amtes fällt.
 Art. 15 *
 
+1)
+
+BSG 153.01
+
 …
+
+9
+
+152.221.131
 
 Art. 16
 Amt für Sozialversicherungen (ASV) *
@@ -465,38 +466,25 @@ c*
 d
 
 e*
-
-1)
-2)
+f
+g
+h
+i
 
 …
 …
 …
 vollzieht das Versicherungsobligatorium in der Krankenversicherung nach
-Artikel 6 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung [SR 832.10] (KVG) und die Verbilligung von Krankenkassenprämien nach Artikel 65 KVG;2)
+Artikel 6 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung [SR 832.10] (KVG) und die Verbilligung von Krankenkassenprämien nach Artikel 65 KVG;1)
 …
-
-BSG 153.01
-Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
-
-9
-
-152.221.131
-
-f
-
 bereitet die Geschäfte im Bereich Sozialversicherung für die Direktion
-vor;1)
-bereitet die Gesetzgebung in seinem Aufgabenbereich vor; 2)
-besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel;3)
+vor;2)
+bereitet die Gesetzgebung in seinem Aufgabenbereich vor; 3)
+besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel;4)
 vollzieht die Aufgaben des Kantons im Bereich der Alters-, Hinterlassenen- und Invalidenversicherung, der Ergänzungsleistungen zur AHV und
 zur IV sowie der landwirtschaftlichen Familienzulagen, soweit die Aufgaben nicht durch die Gesetzgebung der Ausgleichskasse des Kantons Bern
 oder der IV-Stelle des Kantons Bern übertragen worden sind, und stellt
-die Mittel bereit, um der Ausgleichskasse des Kantons Bern die ihr übertragenen Aufgaben zu entschädigen.4)
-
-g
-h
-i
+die Mittel bereit, um der Ausgleichskasse des Kantons Bern die ihr übertragenen Aufgaben zu entschädigen.5)
 
 5 Personal
 Art. 17
@@ -504,19 +492,42 @@ Art. 17
 Die Direktion verfügt über folgende Kaderstellen:
 a
 b*
+c
+d
+e*
+f*
+1)
+2)
+3)
+4)
+5)
 
 eine Generalsekretärin oder einen Generalsekretär,
 zwei stellvertretende Generalsekretärinnen oder stellvertretende Generalsekretäre,
-c
 eine Beauftragte oder einen Beauftragten für kirchliche Angelegenheiten,
-d
 fünf Amtsvorsteherinnen oder Amtsvorsteher,
-e* …
-f* …
+…
+…
+
+Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
+Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
+Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
+Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
+Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
+
+152.221.131
+
+10
+
 g
+
 eine Direktorin oder einen Direktor der Kantonalen Beobachtungsstation
 Bolligen.
+1a
+Sie verfügt über fünf Vorsitzende der Geschäftsleitungen der dezentralen
+Verwaltung der Direktion. *
 2
+
 Die Geschäftsordnung bezeichnet die übrigen Kaderstellen.
 
 6 Schlussbestimmungen
@@ -528,20 +539,9 @@ Art. 19
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
-1)
-2)
-3)
-4)
 
-Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
-Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
-Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
-Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
-
-152.221.131
 Bern, 18. Oktober 1995
 
-10
 Im Namen des Regierungsrates
 Die Präsidentin: Schaer
 Der Staatsschreiber: Nuspliger
@@ -772,6 +772,9 @@ BAG-Fundstelle
 12-97
 
 152.221.131
+
+12
+
 Beschluss
 24.10.2012
 18.12.2013
@@ -782,8 +785,26 @@ Beschluss
 19.02.2014
 19.02.2014
 19.02.2014
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
 
-12
 Inkrafttreten
 01.01.2013
 01.03.2014
@@ -794,6 +815,25 @@ Inkrafttreten
 01.03.2014
 01.03.2014
 01.03.2014
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Art. 13 Abs. 1, o
@@ -805,6 +845,34 @@ Art. 14
 Art. 15
 Art. 17 Abs. 1, b
 Art. 17 Abs. 1, f
+Art. 1 Abs. 1, k
+Art. 6 Abs. 2, b
+Art. 6 Abs. 2, e
+Art. 7 Abs. 3
+Art. 8 Abs. 2
+Art. 10 Abs. 1
+Art. 11 Abs. 1, a
+Art. 11 Abs. 1, c
+Art. 11 Abs. 1, e
+Art. 13
+Art. 13 Abs. 1, g
+Art. 13 Abs. 1, g1
+Art. 13 Abs. 1, g2
+Art. 14 Abs. 1, b
+Art. 14 Abs. 1, b1
+Art. 14 Abs. 1, i
+Art. 14 Abs. 1, k
+Art. 17 Abs. 1a
+Anhang 1
+
+13.12.2017
+13.12.2017
+
+01.01.2018
+01.01.2018
+
+Art. 13 Abs. 1, k
+Art. 13 Abs. 1, q
 
 Änderung
 aufgehoben
@@ -816,6 +884,28 @@ Titel geändert
 aufgehoben
 geändert
 aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Name und Inhalt
+geändert
+aufgehoben
+geändert
 
 BAG-Fundstelle
 12-97
@@ -827,6 +917,27 @@ BAG-Fundstelle
 14-28
 14-28
 14-28
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-069
+17-069
 
 13
 
@@ -837,6 +948,7 @@ Element
 Erlass
 Art. 1 Abs. 1, d
 Art. 1 Abs. 1, f
+Art. 1 Abs. 1, k
 Art. 1 Abs. 1, m
 Art. 1 Abs. 1, p
 Art. 2
@@ -853,7 +965,15 @@ Art. 5 Abs. 1, f
 Art. 5 Abs. 1, g
 Art. 5 Abs. 1, h
 Art. 5 Abs. 2
+Art. 6 Abs. 2, b
+Art. 6 Abs. 2, e
+Art. 7 Abs. 3
+Art. 8 Abs. 2
+Art. 10 Abs. 1
 Art. 11
+Art. 11 Abs. 1, a
+Art. 11 Abs. 1, c
+Art. 11 Abs. 1, e
 Art. 12 Abs. 1, a
 Art. 12 Abs. 1, b
 Art. 12 Abs. 1, d
@@ -861,26 +981,18 @@ Art. 12 Abs. 1, e
 Art. 12 Abs. 1, f
 Art. 12 Abs. 1, g
 Art. 12 Abs. 1, h
+Art. 13
 Art. 13 Abs. 1
 Art. 13 Abs. 1, c
 Art. 13 Abs. 1, d
 Art. 13 Abs. 1, e
 Art. 13 Abs. 1, g
-Art. 13 Abs. 1, k
-Art. 13 Abs. 1, n
-Art. 13 Abs. 1, o
-Art. 13 Abs. 1, p
-Art. 13 Abs. 1, q
-Art. 14
-Art. 14 Abs. 1, b
-Art. 14 Abs. 1, h
-Art. 15
-Art. 16
 
 Beschluss
 18.10.1995
 19.02.2014
 25.08.2010
+08.11.2017
 24.10.2012
 27.10.2010
 27.10.2010
@@ -897,7 +1009,15 @@ Beschluss
 16.11.2011
 17.09.2008
 16.11.2011
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
 19.02.2014
+08.11.2017
+08.11.2017
+08.11.2017
 25.08.2010
 25.08.2010
 25.05.2005
@@ -905,26 +1025,18 @@ Beschluss
 25.05.2005
 24.06.2009
 25.08.2010
+08.11.2017
 09.04.2008
 18.12.2013
 09.04.2008
 27.10.2010
 24.10.2012
-19.02.2014
-24.10.2012
-24.10.2012
-08.04.2009
-16.11.2011
-19.02.2014
-29.10.2008
-18.10.2000
-19.02.2014
-26.10.2011
 
 Inkrafttreten
 01.01.1996
 01.03.2014
 01.11.2010
+01.01.2018
 01.01.2013
 01.01.2011
 01.01.2011
@@ -941,7 +1053,15 @@ Inkrafttreten
 01.03.2012
 01.01.2009
 01.03.2012
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 01.03.2014
+01.01.2018
+01.01.2018
+01.01.2018
 01.11.2010
 01.11.2010
 01.08.2005
@@ -949,41 +1069,17 @@ Inkrafttreten
 01.08.2005
 01.09.2009
 01.11.2010
+01.01.2018
 01.07.2008
 01.03.2014
 01.07.2008
 01.01.2011
 01.01.2013
-01.03.2014
-01.01.2013
-01.01.2013
-01.07.2009
-01.03.2012
-01.03.2014
-01.01.2009
-01.01.2001
-01.03.2014
-01.01.2012
 
 Änderung
 Erstfassung
 aufgehoben
 aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
 aufgehoben
 geändert
 geändert
@@ -991,28 +1087,44 @@ aufgehoben
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
 aufgehoben
 eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
 eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 Titel geändert
 geändert
+geändert
+geändert
 aufgehoben
-aufgehoben
-Titel geändert
+geändert
 
 BAG-Fundstelle
 95-92
 14-28
 10-68
+17-053
 12-97
 10-108
 10-108
@@ -1029,7 +1141,15 @@ BAG-Fundstelle
 12-2
 08-107
 12-2
+17-053
+17-053
+17-053
+17-053
+17-053
 14-28
+17-053
+17-053
+17-053
 10-68
 10-68
 05-58
@@ -1037,24 +1157,34 @@ BAG-Fundstelle
 05-58
 09-71
 10-68
+17-053
 08-45
 14-17
 08-45
 10-108
 12-97
-14-28
-12-97
-12-97
-09-47
-12-2
-14-28
-08-122
-00-90
-14-28
-11-129
 
 152.221.131
 Element
+Art. 13 Abs. 1, g
+Art. 13 Abs. 1, g1
+Art. 13 Abs. 1, g2
+Art. 13 Abs. 1, k
+Art. 13 Abs. 1, k
+Art. 13 Abs. 1, n
+Art. 13 Abs. 1, o
+Art. 13 Abs. 1, p
+Art. 13 Abs. 1, q
+Art. 13 Abs. 1, q
+Art. 14
+Art. 14 Abs. 1, b
+Art. 14 Abs. 1, b
+Art. 14 Abs. 1, b1
+Art. 14 Abs. 1, h
+Art. 14 Abs. 1, i
+Art. 14 Abs. 1, k
+Art. 15
+Art. 16
 Art. 16 Abs. 1
 Art. 16 Abs. 1, a
 Art. 16 Abs. 1, b
@@ -1063,10 +1193,31 @@ Art. 16 Abs. 1, e
 Art. 17 Abs. 1, b
 Art. 17 Abs. 1, e
 Art. 17 Abs. 1, f
+Art. 17 Abs. 1a
+Anhang 1
 Anhang 1
 
 14
 Beschluss
+08.11.2017
+08.11.2017
+08.11.2017
+19.02.2014
+13.12.2017
+24.10.2012
+24.10.2012
+08.04.2009
+16.11.2011
+13.12.2017
+19.02.2014
+29.10.2008
+08.11.2017
+08.11.2017
+18.10.2000
+08.11.2017
+08.11.2017
+19.02.2014
+26.10.2011
 26.10.2011
 26.10.2011
 26.10.2011
@@ -1075,9 +1226,30 @@ Beschluss
 19.02.2014
 22.10.2008
 19.02.2014
+08.11.2017
 26.10.2011
+08.11.2017
 
 Inkrafttreten
+01.01.2018
+01.01.2018
+01.01.2018
+01.03.2014
+01.01.2018
+01.01.2013
+01.01.2013
+01.07.2009
+01.03.2012
+01.01.2018
+01.03.2014
+01.01.2009
+01.01.2018
+01.01.2018
+01.01.2001
+01.01.2018
+01.01.2018
+01.03.2014
+01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1086,10 +1258,31 @@ Inkrafttreten
 01.03.2014
 01.01.2009
 01.03.2014
+01.01.2018
 01.01.2012
+01.01.2018
 
 Änderung
 geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+Titel geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1097,9 +1290,31 @@ aufgehoben
 geändert
 aufgehoben
 aufgehoben
+eingefügt
 Inhalt geändert
+Name und Inhalt
+geändert
 
 BAG-Fundstelle
+17-053
+17-053
+17-053
+14-28
+17-069
+12-97
+12-97
+09-47
+12-2
+17-069
+14-28
+08-122
+17-053
+17-053
+00-90
+17-053
+17-053
+14-28
+11-129
 11-129
 11-129
 11-129
@@ -1108,10 +1323,56 @@ BAG-Fundstelle
 14-28
 08-119
 14-28
+17-053
 11-129
+17-053
 
 1
-Anhang 1 zu Artikel 3
-(Stand 01.01.2012)
 
 152.221.131-A1
+
+Anhang 1 zu Artikel 3
+(Stand 01.01.2018)
+
+Justiz-, Gemeinde- und Kirchendirektion (JGK)
+Organigramm
+Ämter und gleichgestellte Organisationseinheiten
+inkl. dezentrale Verwaltung
+
+Justiz-, Gemeinde- und Kirchendirektorin /
+Justiz-, Gemeinde- und Kirchendirektor
+
+Generalsekretariat (GS JGK)
+
+Beauftragte/r für kirchliche
+Angelegenheiten (BKA)
+
+Amt für Betriebswirtschaft und
+Aufsicht (ABA)
+
+Betreibungs- und Konkursämter *
+
+Amt für Gemeinde und Raumordnung
+(AGR)
+
+Grundbuchämter *
+
+Amt für Sozialversicherungen (ASV)
+
+Handelsregisteramt *
+
+Rechtsamt (RA JGK)
+
+Regierungsstatthalterämter *
+
+Kantonales Jugendamt (KJA)
+
+Kindes- und
+Erwachsenenschutzbehörden *
+
+unterstellt
+administrativ unterstellt / zugeordnet
+
+*
+
+dezentrale Verwaltung
