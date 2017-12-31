@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordonnance du 19 mai 2010 réglant la mise sur le marché de produits fabriqués selon des prescriptions techniques étrangères et la surveillance du marché de ceux-ci (Ordonnance sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, OPPEtr)"
 short: "OPPEtr"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20170501-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ selon des prescriptions techniques étrangères et la
 surveillance du marché de ceux-ci
 (Ordonnance sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères, OPPEtr)
-du 19 mai 2010 (Etat le 1er mai 2017)
+du 19 mai 2010 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
-vu les art. 16a, al. 2, let. e, et 31, al. 1, de la loi fédérale du 6 octobre 1995
-sur les entraves techniques au commerce (LETC)1,
+vu les art. 16a, al. 2, let. e, et 31, al. 1, de la loi fédérale du 6 octobre 1995 sur les
+entraves techniques au commerce (LETC)1,
 arrête:
 
 Section 1
@@ -111,6 +111,7 @@ b.
 8
 9
 10
+11
 
 2
 
@@ -118,9 +119,8 @@ les denrées alimentaires suivantes:
 1.5 les boissons alcoolisées sucrées dont l’étiquette ne fait pas mention de
 la teneur en alcool conformément à l’art. 62, al. 1, de l’ordonnance du
 DFI du 16 décembre 2016 sur les boissons6,
-2. les boissons distillées destinées à la consommation dont l’étiquette ne
-mentionne pas, comme le prévoit l’art. 46 de l’ordonnance du 12 mai
-1999 sur l’alcool7, le nom du producteur suisse ou de l’importateur,
+7
+2. …
 3. les produits du tabac et les produits contenant des succédanés de tabac
 dont l’emballage de vente au détail n’indique pas, comme le prévoit
 l’art. 16, al. 1, let. a et b, de la loi fédérale du 21 mars 1969 sur
@@ -131,24 +131,26 @@ en Suisse ou de l’importateur,
 4.10 les produits du tabac et les produits contenant des succédanés de tabac
 destinés à être fumés dont l’emballage ne comporte pas les illustrations
 complétant les mises en garde, comme le prévoit l’art. 12, al. 5, de
+l’ordonnance du 27 octobre 2004 sur le tabac11, en relation avec
 
 Nouvelle teneur selon le ch. 9 de l’annexe 6 à l’O du 5 juin 2015 sur les produits chimiques, en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
 RS 813.11
 Nouvelle teneur selon le ch. I de l’O du 12 avr. 2017, en vigueur depuis le 1er mai 2017
 (RO 2017 2631).
 RS 817.022.12
-RS 680.11
+Abrogé par le ch. II 12 de l’annexe 2 à l’O du 15 sept. 2017 sur l’alcool, avec effet au
+1er janv. 2018 (RO 2017 5161).
 RS 641.31
 RS 641.311
 Nouvelle teneur selon le ch. I de l’O du 12 avr. 2017, en vigueur depuis le 1er mai 2017
 (RO 2017 2631).
+RS 817.06
 
 O sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères
 
 946.513.8
 
-l’ordonnance du 27 octobre 2004 sur le tabac11, en relation avec
 l’ordonnance du DFI du 10 décembre 2007 concernant les mises en
 garde combinées sur les produits du tabac12; ne font pas exception au
 principe fixé à l’art. 16a, al. 1, LETC les cigarettes, le tabac à rouler et
@@ -159,13 +161,15 @@ ainsi que les œufs cuits écalés (contenus dans des préparations gastronomiqu
 ne sont pas assortis d’une déclaration conforme aux art. 2, 4 et 5 de
 l’ordonnance agricole du 26 novembre 2003 sur la déclaration
 (OAgrD)14,
-7.15 les denrées alimentaires qui ne sont pas assorties d’une déclaration relative aux mélanges involontaires de substances allergènes conformément
+15
+7. les denrées alimentaires qui ne sont pas assorties d’une déclaration relative aux mélanges involontaires de substances allergènes conformément
 à l’art. 11, al. 5, de l’ordonnance du DFI du 16 décembre 2016 concernant l’information sur les denrées alimentaires16,
 8. les denrées alimentaires portant l’indication «produit sans recours au
 génie génétique» qui ne satisfont pas aux exigences formulées à l’art. 7,
 al. 8 et 9, de l’ordonnance du DFI du 23 novembre 2005 sur les denrées
 alimentaires génétiquement modifiées17,
-9.18 les denrées alimentaires fabriquées selon des procédés soumis à autorisation en vertu de l’art. 28, al. 1, de l’ordonnance du 16 décembre 2016
+18
+9. les denrées alimentaires fabriquées selon des procédés soumis à autorisation en vertu de l’art. 28, al. 1, de l’ordonnance du 16 décembre 2016
 sur les denrées alimentaires et les objets usuels19, ainsi que les denrées
 alimentaires, les additifs et les auxiliaires technologiques qui sont des
 OGM, qui contiennent de tels organismes ou qui en sont issus, et qui
@@ -177,7 +181,6 @@ admis en Suisse et qui ne sont pas assortis d’une déclaration conforme
 aux art. 2, 3 et 5 OAgrD;
 c.
 
-11
 12
 13
 14
@@ -191,7 +194,7 @@ c.
 
 les autres produits suivants:
 1.21 …
-RS 817.06
+
 RS 817.064
 Abrogé par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5821).
 RS 916.51
@@ -279,16 +282,16 @@ les ouvrages soumis à la loi du 20 juin 1933 sur le contrôle des métaux
 précieux31 qui ne sont pas conformes aux prescriptions concernant les
 titres et à celles concernant la désignation, le marquage et la composition matérielle énumérées aux art. 1 à 3 et 5 à 21 de ladite loi,
 5.32 les appareils suivants qui ne respectent pas les prescriptions techniques
-prévues aux art. 7, 10 et 11 et aux appendices 2.1, 2.2, 2.5, 2.7, 2.9 et
-3.9 de l’ordonnance du 7 décembre 1998 sur l’énergie33:
-– les réservoirs d’eau chaude et les accumulateurs de chaleur ayant
-une contenance ≤ 500 litres
+prévues aux art. 3 à 8 et aux annexes 1.1, 1.3, 1.6, 1.15, 2.4 et 3.2 de
+l’ordonnance du 1er novembre 2017 sur les exigences relatives à
+l’efficacité énergétique33:
 – les réfrigérateurs et les congélateurs alimentés par le secteur et les
 combinaisons de tels appareils
-– les sèche-linge à tambour alimentés par le secteur
+– les sèche-linge domestiques à tambour alimentés par le secteur
 – les fours alimentés par le secteur
-– les décodeurs complexes alimentés par le secteur (set-top-box)
-– les machines à café domestiques alimentées par le secteur,
+– les ballons d’eau chaude ayant un volume de stockage ≤500 litres
+– les décodeurs (set-top-box) complexes alimentés par le secteur
+– les machines à café domestiques alimentées par le secteur
 6.34 les bois et les produits en bois soumis à l’ordonnance du 4 juin 2010 sur
 la déclaration concernant le bois et les produits en bois35 qui ne satisfont pas aux prescriptions relatives à la déclaration énoncées aux art. 2
 à 4 de ladite ordonnance,
@@ -317,9 +320,9 @@ courbe de charge,
 41
 
 RS 941.31
-Nouvelle teneur selon le ch. III 2 de l’O du 22 juin 2016, en vigueur depuis le
-1er août 2016 (RO 2016 2479).
-RS 730.01
+Nouvelle teneur selon le ch. I 1 de l’annexe 5 à l’O du 1er nov. 2017 sur les exigences
+relatives à l’efficacité énergétique, en vigueur depuis le 1er janv. 2018 (RO 2017 6951).
+RS 730.02
 Introduit par l’art. 10 de l’O du 4 juin 2010 sur la déclaration concernant le bois et les
 produits en bois, en vigueur depuis le 1er oct. 2010 (RO 2010 2873).
 RS 944.021
@@ -751,6 +754,12 @@ fédérale.
 concerné, ainsi que le SECO et la Commission de la concurrence, d’une décision de
 portée générale et de son entrée en force.
 
+11
+
+946.513.8
+
+Commerce extérieur
+
 Section 5
 
 Dispositions finales
@@ -762,12 +771,6 @@ Mise à jour des listes visées à l’art. 31, al. 2, LETC
 1 Les autorités fédérales compétentes pour la préparation, l’adoption ou la modifi-
 
 cation de prescriptions techniques signalent au SECO toutes les nouveautés liées:
-11
-
-946.513.8
-
-Commerce extérieur
-
 a.
 
 aux produits soumis à homologation;
@@ -809,17 +812,12 @@ conformément à l’art. 16a, al. 1, LETC sont régies par les prescriptions de
 1quater La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2013.56
 1quinquies La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2015.57
 1sexies La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2017.58
-2 Jusqu’au 30 juin 2011, les exigences relatives à l’efficacité énergétique des mo-
-
-teurs électriques standard alimentés par le secteur d’une puissance nominale oscillant entre 0,75 kW et 375 kW sont celles fixées aux art. 7, 10 et 11 ainsi qu’à
-l’appendice 2.10 de l’ordonnance du 7 décembre 1998 sur l’énergie59.
 
 54
 55
 56
 57
 58
-59
 
 12
 
@@ -833,13 +831,16 @@ Introduit par le ch. III de l’O du 23 oct. 2013, en vigueur depuis le 1er janv
 (RO 2013 3669).
 Introduit par le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er janv. 2016
 (RO 2016 2701).
-RS 730.01
 
 O sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères
 
 946.513.8
 
+2 Jusqu’au 30 juin 2011, les exigences relatives à l’efficacité énergétique des mo-
+
+teurs électriques standard alimentés par le secteur d’une puissance nominale oscillant entre 0,75 kW et 375 kW sont celles fixées aux art. 7, 10 et 11 ainsi qu’à
+l’appendice 2.10 de l’ordonnance du 7 décembre 1998 sur l’énergie59.
 3 Après l’entrée en vigueur de l’art. 6a, les denrées alimentaires qui ont été étique-
 
 tées selon le droit en vigueur peuvent encore être distribuées au consommateur
@@ -851,8 +852,10 @@ Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er juillet 2010, sous réserve de l’al. 2.
 2 L’art. 2, let. b, ch. 11, entre en vigueur le 1er janvier 2012.
 
+59
 60
 
+RS 730.01
 Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4421).
 
