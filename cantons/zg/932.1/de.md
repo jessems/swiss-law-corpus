@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "932.1"
 title: "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/932.1/versions/310/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/932.1/versions/1754/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20684"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>über die Jagd und den Schutz wildlebender Säugetiere und Vögel
 
 (Jagdgesetz)
 
-Vom 25. Oktober 1990 (Stand 1. Januar 2012)
+Vom 25. Oktober 1990 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
 
-in Vollziehung des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG) vom 20. Juni 1986[^1] sowie gestützt auf § 41 Bst. b der Kantonsverfassung[^2],
+in Vollziehung des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG) vom 20. Juni 1986[^1] sowie gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^2], \*
 
 beschliesst:
 
@@ -69,15 +69,15 @@ beschliesst:
 
 <sup>4</sup> Wer für fünf oder mehr Jahre von der Jagdausübung ausgeschlossen worden ist, hat die Jagdprüfung zu wiederholen.
 
-###### § 6 Jagdprüfung
+###### § 6 Jagdprüfung[^3] \*
 
-<sup>1</sup> Der Regierungsrat erlässt Vorschriften über die Jagdprüfung, die Direktion des Innern wählt die Mitglieder der Prüfungskommission. \*
+<sup>1</sup> Der Regierungsrat erlässt Vorschriften über die Jagdprüfung und wählt die Mitglieder der Prüfungskommission.[^4] \*
 
 <sup>2</sup> Er kann mit anderen Kantonen Vereinbarungen über die gegenseitige Anerkennung der Jagdprüfung abschliessen.
 
 ###### § 7 Jagdeinschränkung
 
-<sup>1</sup> Der Regierungsrat kann die Zahl der Jagdpatente im Interesse einer geordneten und massvollen Jagd beschränken.
+<sup>1</sup> Der Regierungsrat kann die Zahl der Jagdpatente im Interesse einer geordneten und massvollen Jagd beschränken.[^5] \*
 
 ###### § 8 Patentarten und Gebühren
 
@@ -135,7 +135,7 @@ beschliesst:
 - e) Jagd auf Dachs: 1. September bis 15. Januar
 - f) Jagd auf Wasserwild: 1. Oktober bis 31. Januar
 
-<sup>2</sup> Der Regierungsrat kann die Jagdzeiten zur Regulierung von örtlichen Überbeständen im Rahmen des Bundesgesetzes verlängern.
+<sup>2</sup> Der Regierungsrat kann die Jagdzeiten zur Regulierung von örtlichen Überbeständen im Rahmen des Bundesgesetzes verlängern.[^6] \*
 
 ###### § 14 Schontage
 
@@ -155,21 +155,21 @@ beschliesst:
 
 ###### § 17 Grundsatz
 
-<sup>1</sup> Der Kanton sorgt im Rahmen des ökologischen Ausgleichs dafür, dass die Artenvielfalt und die Lebensräume der einheimischen und ziehenden wildlebenden Säugetiere und Vögel erhalten bleiben. Das Bundesgesetz über den Natur- und Heimatschutz[^3] sowie das Gesetz über den Natur- und Landschaftsschutz[^4] sind anwendbar. \*
+<sup>1</sup> Der Kanton sorgt im Rahmen des ökologischen Ausgleichs dafür, dass die Artenvielfalt und die Lebensräume der einheimischen und ziehenden wildlebenden Säugetiere und Vögel erhalten bleiben. Das Bundesgesetz über den Natur- und Heimatschutz[^7] sowie das Gesetz über den Natur- und Landschaftsschutz[^8] sind anwendbar. \*
 
-<sup>2</sup> Der Direktion des Innern obliegt der Vollzug von Massnahmen zur Erhaltung und Förderung der Artenvielfalt und der Lebensräume des Wildes im Waldareal. Die Baudirektion vollzieht entsprechende Massnahmen in den übrigen Gebieten. Vorbehalten bleibt die abweichende Zuständigkeitsregelung gemäss §§ 3, 6 und 7 des Gesetzes über den Natur- und Landschaftsschutz[^5]. \*
+<sup>2</sup> Der Direktion des Innern obliegt der Vollzug von Massnahmen zur Erhaltung und Förderung der Artenvielfalt und der Lebensräume des Wildes im Waldareal. Die Baudirektion vollzieht entsprechende Massnahmen in den übrigen Gebieten. Vorbehalten bleibt die abweichende Zuständigkeitsregelung gemäss §§ 3, 6 und 7 des Gesetzes über den Natur- und Landschaftsschutz[^9]. \*
 
 <sup>3</sup> Die Gemeindebehörden weisen die zuständige kantonale Behörde auf mögliche Pflegemassnahmen und notwendige Schutzvorkehren hin. In dringenden Fällen ergreifen die Gemeindebehörden selbstständig vorsorgliche Schutzmassnahmen.
 
 ###### § 18 Kantonsbeiträge
 
-<sup>1</sup> Der Regierungsrat kann Beiträge an die ausgewiesenen Aufwändungen von Institutionen gewähren, die sich der Förderung geschützter Tierarten im Sinne von Art. 7 des Bundesgesetzes[^6] und dem Vogelschutz widmen.
+<sup>1</sup> Der Regierungsrat kann Beiträge an die ausgewiesenen Aufwändungen von Institutionen gewähren, die sich der Förderung geschützter Tierarten im Sinne von Art. 7 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG) vom 20. Juni 1986[^10] und dem Vogelschutz widmen.[^11] \*
 
 ###### § 19 Bauten und Anlagen, Bodenverbesserungen
 
 <sup>1</sup> Wenn durch die Bewilligung einer Baute oder Anlage ausserhalb einer Bauzone die Lebensräume des Wildes gefährdet erscheinen, hört die zuständige Direktion das Amt für Wald und Wild an, bevor sie der Bewilligung zustimmt oder diese erteilt. \*
 
-<sup>2</sup> Besteht die Gefahr, dass durch Bodenverbesserungen aufgrund des Meliorationsgesetzes[^7] Lebensräume des Wildes beeinträchtigt werden könnten, hört das Landwirtschaftsamt vor der Ausführung das Amt für Wald und Wild an. \*
+<sup>2</sup> Besteht die Gefahr, dass durch Bodenverbesserungen aufgrund des Meliorationsgesetzes[^12] Lebensräume des Wildes beeinträchtigt werden könnten, hört das Landwirtschaftsamt vor der Ausführung das Amt für Wald und Wild an. \*
 
 ###### § 20 Einzäunungen
 
@@ -203,13 +203,13 @@ beschliesst:
 
 ###### § 26 Wildkrankheiten
 
-<sup>1</sup> Die Direktion des Innern ordnet nötigenfalls Massnahmen zur Verhütung und Bekämpfung von Wildkrankheiten an. \*
+<sup>1</sup> Der Regierungsrat ordnet nötigenfalls Massnahmen zur Verhütung und Bekämpfung von Wildkrankheiten an.[^13] \*
 
 ###### § 27 Fallwild
 
 <sup>1</sup> Die durch Wildwechsel gefährdeten Strassenstrecken sind zu signalisieren und in Absprache mit der Direktion des Innern mit Blenden, Zäunen oder anderen geeigneten Vorrichtungen zu versehen. \*
 
-<sup>2</sup> Die Zuständigkeit richtet sich nach den §§ 19 ff. der Verordnung über den Strassenverkehr und die Strassensignalisation vom 22. Februar 1977[^8].
+<sup>2</sup> Die Zuständigkeit richtet sich nach den §§ 19 ff. der Verordnung über den Strassenverkehr und die Strassensignalisation vom 22. Februar 1977[^14].
 
 <sup>3</sup> Um Wildtiere vor Unfällen zu schützen, kann die Direktion des Innern weitere Massnahmen verfügen. \*
 
@@ -259,7 +259,7 @@ beschliesst:
 
 ###### § 34 Zuständigkeiten
 
-<sup>1</sup> Der Regierungsrat ist zuständig für den Abschluss von Programmvereinbarungen im Sinne des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 20. Juni 1986[^9]. \*
+<sup>1</sup> Der Regierungsrat ist zuständig für den Abschluss von Programmvereinbarungen im Sinne des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 20. Juni 1986[^15]. \*
 
 <sup>2</sup> Die Direktion des Innern wacht über den Vollzug dieses Gesetzes sowie der gestützt darauf erlassenen Ausführungsbestimmungen. \*
 
@@ -269,7 +269,7 @@ beschliesst:
 
 ###### § 35 Jagdkommission
 
-<sup>1</sup> Die Direktion des Innern wählt eine Jagdkommission, die den Jagdbehörden beratend zur Seite steht. \*
+<sup>1</sup> Der Regierungsrat wählt eine Jagdkommission, die den Jagdbehörden beratend zur Seite steht.[^16] \*
 
 <sup>2</sup> Diese besteht aus fünf Mitgliedern. Den interessierten Kreisen steht ein Vorschlagsrecht zu. Der Vorsteher oder die Vorsteherin der Direktion des Innern führt von Amtes wegen den Vorsitz. \*
 
@@ -316,11 +316,11 @@ beschliesst:
 
 ###### § 41 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz über Jagd und Vogelschutz vom 26. November 1945[^10], geändert am 23. Dezember 1957[^11], sowie die weiteren widersprechenden Bestimmungen aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz über Jagd und Vogelschutz vom 26. November 1945[^17], geändert am 23. Dezember 1957[^18], sowie die weiteren widersprechenden Bestimmungen aufgehoben.
 
 ###### § 42 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die Erhaltung und Pflege von Naturschutzgebieten vom 2. September 1982 (Naturschutzgesetz) wird wie folgt geändert:[^12]
+<sup>1</sup> Das Gesetz über die Erhaltung und Pflege von Naturschutzgebieten vom 2. September 1982 (Naturschutzgesetz) wird wie folgt geändert:[^19]
 
 ###### § 43 Inkrafttreten
 
@@ -368,20 +368,34 @@ GS 23, 813
 | 08.03.2011 | 01.01.2012 | § 29 Abs. 2 | geändert | GS 31, 77 |
 | 08.03.2011 | 01.01.2012 | § 34 Abs. 3 | geändert | GS 31, 77 |
 | 08.03.2011 | 01.01.2012 | § 34 Abs. 4 | geändert | GS 31, 77 |
+| 28.11.2017 | 01.01.2018 | Ingress | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 6 | Titel geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 6 Abs. 1 | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 7 Abs. 1 | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 13 Abs. 2 | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 18 Abs. 1 | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 26 Abs. 1 | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 35 Abs. 1 | geändert | GS 2017/075 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.10.1990 | 01.01.1991 | Erstfassung | GS 23, 813 |
+| Ingress | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 4 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 6 | 28.11.2017 | 01.01.2018 | Titel geändert | GS 2017/075 |
 | § 6 Abs. 1 | 23.11.1999 | 01.01.2000 | geändert | GS 26, 471 |
+| § 6 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
+| § 7 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 12 Abs. 3 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 12 Abs. 4 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 13 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 13 Abs. 2 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 14 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 17 Abs. 1 | 01.07.1993 | 01.01.1994 | geändert | GS 24, 273 |
 | § 17 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 18 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 19 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 19 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 77 |
 | § 19 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
@@ -390,6 +404,7 @@ GS 23, 813
 | § 23 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 24 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 26 Abs. 1 | 23.11.1999 | 01.01.2000 | geändert | GS 26, 471 |
+| § 26 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 27 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 27 Abs. 3 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 28 Abs. 2 | 17.12.1998 | 01.04.1999 | geändert | GS 26, 311 |
@@ -405,18 +420,26 @@ GS 23, 813
 | § 34 Abs. 4 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 34 Abs. 4 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 77 |
 | § 35 Abs. 1 | 23.11.1999 | 01.01.2000 | geändert | GS 26, 471 |
+| § 35 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 35 Abs. 2 | 22.12.2005 | 01.01.2007 | geändert | GS 28, 635 |
 | § 37 Abs. 1 | 22.12.2005 | 01.01.2007 | geändert | GS 28, 635 |
 
 [^1]: SR 922.0
 [^2]: BGS 111.1
-[^3]: SR 451
-[^4]: BGS 432.1
-[^5]: BGS 432.1
-[^6]: SR 922.0
-[^7]: BGS 923.1
-[^8]: BGS 751.21
-[^9]: SR 922.0
-[^10]: GS 15, 333
-[^11]: GS 17, 429
-[^12]: Gegenstandslose Übergangsbestimmung; das Naturschutzgesetz wurde aufgehoben durch das G über den Natur- und Landschaftsschutz vom 1. Juli 1993.
+[^3]: Delegation an die Direktion des Innern für den Erlass von Vorschriften über die Jagdprüfung sowie Abschluss von Vereinbarungen mit anderen Kantonen über die gegenseitige Anerkennung der Jagdprüfungen (§ 4 Abs. 1 Ziff. 2 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^4]: Delegation an die Direktion des Innern für die Wahl der Prüfungskommission für Jägerinnen und Jäger (§ 12 Abs. 1 Ziff. 1 Bst. c der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^5]: Delegation an die Direktion des Innern für die Beschränkung der Zahl der Jagdpatente (§ 4 Abs. 1 Ziff. 7 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^6]: Delegation an die Direktion des Innern für Jagdzeitanpassungen zur Regulierung von Überbeständen (§ 4 Abs. 1 Ziff. 8 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^7]: SR 451
+[^8]: BGS 432.1
+[^9]: BGS 432.1
+[^10]: SR 922.0
+[^11]: Delegation an die Direktion des Innern für Beiträge an die ausgewiesenen Aufwändungen von Institutionen, die sich der Förderung geschützter Tierarten im Sinne von Art. 7 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG) vom 20. Juni 1986 (SR 922.0) widmen, sofern die Beiträge im Einzelfall Fr. 10'000.– und insgesamt pro Jahr Fr. 200'000.– nicht übersteigen (§ 4 Abs. 1 Ziff. 12 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^12]: BGS 923.1
+[^13]: Delegation an die Direktion des Innern für Anordnungen von Massnahmen zur Verhütung und Bekämpfung von Wildkrankheiten (§ 4 Abs. 1 Ziff. 2 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^14]: BGS 751.21
+[^15]: SR 922.0
+[^16]: Delegation an die Direktion des Innern für die Wahl der Jagdkommission (§ 12 Abs. 1 Ziff. 1 Bst. b der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^17]: GS 15, 333
+[^18]: GS 17, 429
+[^19]: Gegenstandslose Übergangsbestimmung; das Naturschutzgesetz wurde aufgehoben durch das G über den Natur- und Landschaftsschutz vom 1. Juli 1993.
