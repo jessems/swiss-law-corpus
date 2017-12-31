@@ -4,16 +4,16 @@ sr: "412.101.221.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/550"
 title: "Ordonnance du SEFRI du 8 juillet 2009 sur la formation professionnelle initiale de gardienne d'animaux/gardien d'animaux avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/550/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-550-20130101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/550/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-550-20180101-fr-xml-5.xml"
 format: "akn"
 ---
 
 412.101.221.09
 
-Ordonnance du SEFRI**<sup>[^1]</sup>** <br>sur la formation professionnelle initiale <br>Gardienne d’animaux/Gardien d’animaux <br>avec certificat fédéral de capacité (CFC)
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale de gardienne d’animaux/gardien d’animaux avec certificat fédéral de capacité (CFC)[^1]*
 
-du 8 juillet 2009 (Etat le 1<sup>er</sup> janvier 2013)
+du 8 juillet 2009 (État le 1<sup>er</sup> janvier 2018)
 
 | 18110 | Gardienne d’animaux CFC/Gardien d’animaux CFC Tierpflegerin EFZ/Tierpfleger EFZ Guardiana di animali AFC/Guardiano di animali AFC |
 |---|---|
@@ -21,11 +21,11 @@ du 8 juillet 2009 (Etat le 1<sup>er</sup> janvier 2013)
 | 18112 | Animaux de laboratoire |
 | 18113 | Animaux sauvages |
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), <br>en accord avec le Secrétariat d'Etat à l'économie,
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^2], <br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection <br>des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:
+arrête:[^5]
 
 # Section 1 Objet, orientations et durée
 
@@ -106,23 +106,21 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 - h. aptitude au travail en équipe;
 - i. apprentissage tout au long de la vie.
 
-# Section 3 Sécurité au travail et protection de la santé, de l’environnement <br>et des animaux
+# Section 3 Sécurité au travail et protection de la santé, de l’environnement et des animaux
 
-###### Art. 7
+###### Art. 7[^6]
 
-<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail et de protection de la santé, de l’environnement et des animaux.
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup>
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux suivants:
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
-- – travaux avec des animaux dangereux.
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
-<sup>4</sup> Cette dérogation présuppose une formation, un encadrement ainsi qu’une surveillance étendus et adaptés aux risques élevés, qui sont définis dans les objectifs évaluateurs du plan de formation en matière de sécurité au travail et de protection de la santé.
-
-# Section 4 Parts assumées par les différents lieux de formation et langue <br>d’enseignement
+# Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
 ###### Art. 8 Parts assumées par les différents lieux de formation
 
@@ -167,7 +165,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 11 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -230,7 +228,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites aux art. 4 à 6 ont été acquises.
 
-###### Art. 18 Etendue et organisation de la procédure de qualification <br>avec examen final
+###### Art. 18 Etendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
@@ -239,7 +237,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 - a. examen partiel Connaissances professionnelles d’une durée de 1 heure et demie. Ce domaine de qualification est évalué vers la fin de la deuxième année de formation;
 - b. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - c. examen final Connaissances professionnelles d’une durée de 1 heure et demie. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 30 minutes au maximum;
-- d. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+- d. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -315,7 +313,7 @@ La Commission suisse pour le développement professionnel et la qualité (commis
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^7]. Elle s’auto-constitue.
+<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^9]. Elle s’auto-constitue.
 
 <sup>4</sup>
 
@@ -332,8 +330,8 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 1<sup>er</sup> décembre 2000 concernant l’apprentissage et l’examen de fin d’apprentissage de gardien d’animaux qualifié[^8];
-- b. le programme d’enseignement professionnel du 1<sup>er</sup> décembre 2000 pour les gardiens d’animaux qualifiés[^9].
+- a. le règlement du 1<sup>er</sup> décembre 2000 concernant l’apprentissage et l’examen de fin d’apprentissage de gardien d’animaux qualifié[^10];
+- b. le programme d’enseignement professionnel du 1<sup>er</sup> décembre 2000 pour les gardiens d’animaux qualifiés[^11].
 
 <sup>2</sup> L’approbation du règlement du 1<sup>er</sup> décembre 2000 concernant les cours d’introduction pour les gardiens d’animaux qualifié est révoquée.
 
@@ -351,12 +349,14 @@ Sont abrogés:
 
 <sup>3</sup> Les dispositions relatives à l’examen partiel entrent en vigueur le 1<sup>er</sup> janvier 2012.
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
 [^4]: RS 822.115
-[^5]: RS 412.101.241
-[^6]: RS 412.101.241
-[^7]: RS 172.31
-[^8]: FF 2001 1238
-[^9]: FF 2001 1238
+[^5]: Nouvelle teneur selon le ch. I 78 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^6]: Nouvelle teneur selon le ch. II 78 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: RS 412.101.241
+[^8]: RS 412.101.241
+[^9]: [RO 1996 1651, 2000 1157, 2008 5949 ch. II. RO 2009 6137 ch. II 1]
+[^10]: FF 2001 1238
+[^11]: FF 2001 1238
