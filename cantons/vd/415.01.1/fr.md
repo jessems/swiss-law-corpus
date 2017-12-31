@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "415.01.1"
 title: "RÈGLEMENT d'application de la loi du 18 décembre 2012 sur l'éducation physique et le sport"
 lang: "fr"
-version: "2015-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5f9c33cc-2865-4a56-b4c1-968c6ea199e5/html"
+version: "2018-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/415.01.1?id=8721c648-187c-4ca2-8afb-f40e8f8b8fe1"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19896"
 format: "portal-html"
 ---
@@ -21,9 +21,9 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
 vu la loi fédérale du 17 juin 2011 sur l'encouragement du sport et de l'activité physique (LESp)[^1]
 
-vu la loi du 18 décembre 2012 sur l'éducation physique et le sport (LEPS)
+vu la loi du 18 décembre 2012 sur l'éducation physique et le sport (LEPS)[^2]
 
-vu la loi du 7 juin 2011 sur l'enseignement obligatoire (LEO)[^2]
+vu la loi du 7 juin 2011 sur l'enseignement obligatoire (LEO)[^3]
 
 vu le préavis du Département de l'économie et du sport
 
@@ -35,7 +35,7 @@ arrête
 
 ###### Art. 1 But et champ d'application
 
-<sup>1</sup> Le présent règlement régit les modalités d'exécution de la loi sur l'éducation physique et le sport (ci-après : LEPS) .
+<sup>1</sup> Le présent règlement régit les modalités d'exécution de la loi sur l'éducation physique et le sport (ci-après : LEPS)[^2] .
 
 ###### Art. 2 Commission consultative (art. 4 LEPS)
 
@@ -45,7 +45,7 @@ arrête
 
 <sup>3</sup> La commission a pour mission notamment :
 
-- a. d'appuyer le département en charge de l'éducation physique et du sport (ci-après : le département) dans l'application de la LEPS ;
+- a. d'appuyer le département en charge de l'éducation physique et du sport (ci-après : le département) dans l'application de la LEPS[^2] ;
 - b. de répondre aux préavis qui lui sont demandés par le Conseil d'Etat ou le département ;
 - c. d'examiner de sa propre initiative des questions d'ordre fondamental.
 
@@ -73,7 +73,7 @@ arrête
 
 ###### Art. 5 Analyse des demandes et fixation des montants (art. 39 LEPS)
 
-<sup>1</sup> Le service procède à l'analyse des demandes au regard des critères définis à l'article 39 de la LEPS .
+<sup>1</sup> Le service procède à l'analyse des demandes au regard des critères définis à l'article 39 de la LEPS[^2] .
 
 <sup>2</sup> Il fixe le montant de l'aide en fonction notamment de l'impact attendu pour le canton et la région et des subventions octroyées par les autorités locales.
 
@@ -83,7 +83,7 @@ arrête
 
 <sup>1</sup> Les modalités d'octroi, d'usage et de suivi de l'aide financière ainsi que ses conditions et charges sont fixées dans une décision motivée communiquée par écrit ou au moyen d'une convention avec l'organisateur.
 
-<sup>2</sup> La subvention ou l'aide individuelle s'élève au plus à 50% des coûts reconnus au sens de l'article 41 de la LEPS . Les dispositions particulières des articles 60 et 61 sont réservées.
+<sup>2</sup> La subvention ou l'aide individuelle s'élève au plus à 50% des coûts reconnus au sens de l'article 41 de la LEPS[^2] . Les dispositions particulières des articles 60 et 61 sont réservées.
 
 <sup>3</sup> Le bénéficiaire doit faire mention du soutien de l'Etat sous une forme tangible, déterminée en accord avec le service.
 
@@ -95,7 +95,7 @@ arrête
 
 <sup>3</sup> Le service s'assure que le montant accordé est utilisé conformément à la décision d'octroi ou à la convention.
 
-<sup>4</sup> L'obligation de renseigner du requérant subsiste pour le bénéficiaire jusqu'à la fin du délai de prescription prévu par la loi sur les subventions (LSubv)[^3] .
+<sup>4</sup> L'obligation de renseigner du requérant subsiste pour le bénéficiaire jusqu'à la fin du délai de prescription prévu par la loi sur les subventions (LSubv)[^4] .
 
 # Chapitre II Encouragement à la pratique sportive
 
@@ -107,7 +107,7 @@ arrête
 
 ###### Art. 9 Soutien financier (art. 6, al. 2 et 9 LEPS)
 
-<sup>1</sup> L'autorité compétente, définie à l'article 51 de la LEPS , peut octroyer une aide financière à des programmes et actions de sensibilisation ou de prévention visant l'ensemble ou des catégories déterminées de la population.
+<sup>1</sup> L'autorité compétente, définie à l'article 51 de la LEPS[^2] , peut octroyer une aide financière à des programmes et actions de sensibilisation ou de prévention visant l'ensemble ou des catégories déterminées de la population.
 
 <sup>2</sup> Elle peut aussi octroyer une telle aide pour l'organisation de manifestations assurant la promotion des activités physiques et sportives qui :
 
@@ -190,7 +190,7 @@ arrête
 
 <sup>1</sup> Un élève peut être dispensé totalement ou partiellement d'EPS par le directeur de l'établissement scolaire, sur présentation du certificat médical prévu à cet effet par le service et ses partenaires.
 
-<sup>2</sup> Un enseignement adapté peut être mis en place conformément à l'article 104, alinéa 2 de la loi sur l'enseignement obligatoire (LEO)[^2] .
+<sup>2</sup> Un enseignement adapté peut être mis en place conformément à l'article 104, alinéa 2 de la loi sur l'enseignement obligatoire (LEO)[^3] .
 
 ###### Art. 20 Evaluation de l'EPS (art. 14, al. 2 LEPS)
 
@@ -504,7 +504,7 @@ arrête
 
 ###### Art. 56 Participation aux frais d'exploitation (art. 29, al. 2 LEPS)
 
-<sup>1</sup> Le service en charge des bâtiments de l'Etat[^4] édicte un barème unifié fixant les éléments de calcul des frais de location dus par le bénéficiaire, couvrant une partie des frais d'exploitation. A cet effet, il collabore avec les services concernés.
+<sup>1</sup> Le service en charge des bâtiments de l'Etat[^5] édicte un barème unifié fixant les éléments de calcul des frais de location dus par le bénéficiaire, couvrant une partie des frais d'exploitation. A cet effet, il collabore avec les services concernés.
 
 <sup>2</sup> La part des frais d'exploitation mis à la charge des bénéficiaires doit rester modeste.
 
@@ -546,7 +546,7 @@ arrête
 
 <sup>5</sup> En cas d'acquisition des locaux, le montant de l'aide est fixé selon les mêmes critères et ne peut excéder Fr. 250'000.-.
 
-###### Art. 61 Aide partielle (art. 31, al. 3 LEPS)[^5]
+###### Art. 61[^6]
 
 <sup>1</sup> Une aide financière réduite peut également être versée à une organisation internationale reconnue par le Comité international olympique et/ou affiliée à SportAccord qui :
 
@@ -561,7 +561,40 @@ arrête
 - d. elles sont susceptibles d'apporter des compétences particulières ou un rayonnement supplémentaire au canton ;
 - e. leurs buts, structures, modalités de financement et de fonctionnement sont compatibles avec les objectifs de la politique de soutien au sport international.
 
-<sup>3</sup> Le montant de l'aide est calculé selon les mêmes critères et conditions que ceux fixés à l'article 60. Il ne peut excéder Fr. 125'000.- par organisation internationale, y compris en cas d'implantations échelonnées. Additionné à l'aide éventuellement octroyée au titre de l'article 60, le montant total ne peut excéder Fr. 250'000.-.
+<sup>3</sup> L'aide financière correspond en principe à un semestre de location, y compris les locaux annexes, à l'exclusion des charges.
+
+<sup>4</sup> Le montant de l'aide peut être réduit si les surfaces et annexes louées sont disproportionnées par rapport au nombre de collaborateurs ou si le montant du loyer dépasse dans une large mesure les coûts moyens de location de locaux similaires.
+
+<sup>5</sup> Dans tous les cas, ce montant ne peut excéder Fr. 125'000.-. Le versement est en principe échelonné.
+
+<sup>6</sup> En cas d'acquisition des locaux, le montant de l'aide est fixé selon les mêmes critères et ne peut excéder Fr. 125'000.-. Additionné à l'aide éventuellement octroyée au titre de l'article 60, le montant total ne peut excéder Fr. 250'000.-.
+
+###### Art. 61a Aide particulière (art. 31, al. 2, 3 LEPS)[^7]
+
+<sup>1</sup> Une aide financière réduite peut également être versée à des organisations internationales si elles remplissent les conditions suivantes :
+
+- a. installation de leur siège ou d'une partie significative de leur organisation du point de vue de leurs activités, du nombre de collaborateurs ou de son rayonnement dans le canton ;
+- b. leur installation sur territoire vaudois représente un intérêt stratégique ou économique important pour le canton ;
+- c. leurs buts ont des liens très étroits avec le sport ;
+- d. leurs activités sont déployées de manière effective dans le canton ;
+- e. leurs buts, structures, modalités de financement et de fonctionnement sont compatibles avec les objectifs de la politique de soutien au sport international.
+
+<sup>2</sup> L'aide financière correspond en principe :
+
+- a. au loyer annuel des locaux loués, y compris les locaux annexes, à l'exclusion des charges si l'organisation internationale installe son siège dans le canton ou
+- b. à un semestre de location, y compris les locaux annexes, à l'exclusion des charges si l'organisation internationale installe une partie significative de son organisation du point de vue de ses activités, du nombre de collaborateurs ou de son rayonnement dans le canton.
+
+<sup>3</sup> Le montant de l'aide peut être réduit si les surfaces et annexes louées sont disproportionnées par rapport au nombre de collaborateurs ou si le montant du loyer dépasse dans une large mesure les coûts moyens de location de locaux similaires.
+
+<sup>4</sup> Dans tous les cas, ce montant ne peut excéder :
+
+- a. Fr. 250'000.- si l'organisation internationale installe son siège dans le canton ou
+- b. Fr. 125'000.- si l'organisation internationale installe une partie significative de son organisation du point de vue de ses activités, du nombre de collaborateurs ou de son rayonnement dans le canton.
+
+<sup>5</sup> En cas d'acquisition des locaux, le montant de l'aide est fixé selon les mêmes critères et ne peut excéder :
+
+- a. Fr. 250'000.- si l'organisation internationale installe son siège dans le canton ou
+- b. Fr. 125'000.- si l'organisation internationale installe une partie significative de son organisation du point de vue de ses activités, du nombre de collaborateurs ou de son rayonnement dans le canton.
 
 ## Section III Manifestations et congrès internationaux
 
@@ -622,8 +655,9 @@ arrête
 <sup>1</sup> Le Département de l'économie et du sport est chargé de l'exécution du présent règlement qui entre en vigueur le 1<sup>er</sup>août 2015.
 
 [^1]: Loi fédérale du 17.06.2011 sur l'encouragement du sport et de l'activité physique (RS 415.0)
-[^2]: Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
-[^3]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
-[^4]: Service du développement territorial et Service immeubles, patrimoine et logistique
-[^5]: Historique: Modif. 1 du 26.04.2017 (Modification Al. 3; entrée en vigueur au 01.01.2018; Introduction Al. 4-6; entrée en vigueur au 01.01.2018; Introduction Art. 61a; entrée en vigueur au 01.01.2018)
-[^6]: Loi du 18.12.2012 sur l'éducation physique et les sports (BLV 415.01)
+[^2]: Loi du 18.12.2012 sur l'éducation physique et les sports (BLV 415.01)
+[^3]: Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
+[^4]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^5]: Service du développement territorial et Service immeubles, patrimoine et logistique
+[^6]: Historique: Modif. 1 du 26.04.2017 (Modification Al. 3; entrée en vigueur au 01.01.2018; Introduction Al. 4-6; entrée en vigueur au 01.01.2018)
+[^7]: Historique: Modif. 1 du 26.04.2017 (Introduction Art. 61a; entrée en vigueur au 01.01.2018)
