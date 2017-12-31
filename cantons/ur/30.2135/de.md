@@ -1,199 +1,76 @@
 ---
 jurisdiction: "UR"
 number: "30.2135"
-title: "VERORDNUNG über das Hebammenwesen"
+title: "Verordnung über die Bereitschaftsentschädigung für Hebammen"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/87566/de"
+version: "2018-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/30.2135/versions/1017/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17761"
-format: "pdf"
+format: "lexwork"
 ---
 
 30.2135
-VERORDNUNG
-über das Hebammenwesen 1
-(vom 21. April 1999 2 ; Stand am 1. Januar 2007)
+
+Verordnung<br>über die Bereitschaftsentschädigung für Hebammen
+
+Vom 15.11.2017 (Stand 01.01.2018)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 90 Absatz 2 der Kantonsverfassung 3 sowie Artikel 35
-des Gesetzes über das Gesundheitswesen vom 27. September 1970 4 ,
+
+gestützt auf Artikel 18d Gesundheitsgesetz (RB 30.2111),
+
 beschliesst:
-I.
 
-Organisatorische Bestimmungen
+###### Artikel 1 Grundsatz
 
-Artikel 1
+<sup>1</sup> Der Kanton richtet den freipraktizierenden Hebammen, die über eine Berufsausübungsbewilligung nach Artikel 19 Gesundheitsgesetz im Kanton Uri verfügen, eine Bereitschaftsentschädigung aus.
 
-Geltungsbereich
+###### Artikel 2 Voraussetzungen
 
-Diese Verordnung regelt die selbstständige Tätigkeit der Hebammen.
-Artikel 2
+<sup>1</sup> Eine freipraktizierende Hebamme hat Anspruch auf Bereitschaftsentschädigung, sofern sie:
 
-Aufsicht
+- a) die gebärende Frau mit zivilrechtlichem Wohnsitz im Kanton Uri während einer Hausgeburt oder einer Beleghebammen-Geburt in einem Spital oder Geburtshaus mit entsprechendem Leistungsauftrag auf der Spitalliste des Kantons Uri (RB 20.3235) betreut
+- b) die gebärende Frau mit zivilrechtlichem Wohnsitz im Kanton Uri im Anschluss an die Geburt im Wochenbett zu Hause pflegt
 
-In fachlicher Hinsicht unterstehen die Hebammen der Aufsicht der Kantonsärztin bzw. des Kantonsarztes, in administrativer Hinsicht jener der zuständigen Direktion 5 .
+###### Artikel 3 Erlöschen
 
-___________
-1
+<sup>1</sup> Der Anspruch erlischt, sobald vertraglich oder gesetzlich eine gleichwertige Entschädigung geleistet wird.
 
-Aufgehoben durch LRB vom 20. Februar 2008, in Kraft gesetzt auf den 1. September
-2008 (AB vom 7. März 2008), mit folgender Übergangsbestimmung (AB vom 7. März
-2008):
-Artikel 2
-Übergangsbestimmung zu den Ruhegehältern von Hebammen
-1
-Für Hebammen, die am 1. Juli 1999 die Voraussetzungen nach Artikel 9 Absatz 4 der
-Verordnung vom 12. Dezember 1973 über das Hebammenwesen erfüllten, bleibt diese
-Bestimmung anwendbar.
-2
-Im Rahmen des Absatz 1 unterstützt der Kanton die Ruhegehälter der Hebammen
-nach Artikel 12 Buchstabe b der Verordnung vom 12. Dezember 1973 über das Hebammenwesen.
-2
-AB vom 30. April 1999
-3
-RB 1.1101
-4
-RB 30.2111
-5
-Gesundheits- und Fürsorgedirektion vgl. Art. 1 und 6 Organisationsreglement
-(RB 2.3322)
+###### Artikel 4 Höhe
 
-1
+<sup>1</sup> Die Bereitschaftsentschädigung beträgt:
 
-30.2135
-II. Berufsausbildung und -ausübung
-Artikel 3
+- a) 400 Franken für eine Hausgeburt
+- b) 400 Franken für eine Beleghebammen-Geburt
+- c) 200 Franken für eine Wochenbettbetreuung
 
-Bewilligungspflicht
+###### Artikel 5 Antragstellung
 
-1 Zur selbstständigen Tätigkeit als Hebamme bedarf es einer Bewilligung
+<sup>1</sup> Hebammen mit Anspruch auf Bereitschaftsentschädigung reichen ihre Gesuche zusammen mit den erforderlichen Nachweisen spätestens ein halbes Jahr nach der Geburt der zuständigen Direktion[^1] ein.
 
-der zuständigen Direktion 6 .
-2 Eine Bewilligung erhält, wer die Voraussetzungen nach der Verordnung
-über die Krankenversicherung 7 erfüllt.
-3 Hebammen, die ihren Beruf während dreier Jahre nicht mehr ausgeübt haben, wird die Bewilligung erst nach einer von der zuständigen Direktion 8
-festgelegten Fortbildung erteilt.
-4 Der Entzug der Bewilligung richtet sich nach dem Gesetz über das Gesundheitswesen 9 .
-Artikel 4
+###### Artikel 6 Vollzug
 
-Tätigkeitsbereich
+<sup>1</sup> Die zuständige Direktion[^2] wird mit dem Vollzug beauftragt.
 
-1 Der Tätigkeitsbereich der Hebammen umfasst:
+###### Artikel 7 Inkrafttreten
 
-a) die Leistungen der Hebammen nach der Krankenpflege-Leistungsverordnung 10 ;
-b) die Beratung und Betreuung von Schwangeren;
-c) die Vorbereitung von Schwangeren auf die Geburt;
-d) die Leitung der Geburt;
-e) die Pflege der Wöchnerinnen und Neugeborenen;
-f) die Still-, Mütter- und Väterberatung.
-2 Hebammen dürfen die von der Kantonsärztin bzw. vom Kantonsarzt bezeichneten Arzneimittel ohne ärztliche Verordnung anwenden.
-Artikel 5
+<sup>1</sup> Die Verordnung untersteht dem fakultativen Referendum.
 
-Besondere Pflichten
+<sup>2</sup> Sie tritt am 1. Januar 2018 in Kraft.
 
-Hebammen haben:
-a) bei Komplikationen während der Schwangerschaft, der Geburt oder des
-Wochenbettes unverzüglich eine Ärztin oder einen Arzt beizuziehen oder
-notfalls Mutter und Kind in ein Spital einzuweisen;
-b) bis zum Eintreffen der Ärztin oder des Arztes Notfallmassnahmen zu ergreifen;
-c) unverzüglich die Kantonsärztin bzw. den Kantonsarzt zu benachrichtigen
-bei Anzeichen von anzeigepflichtigen oder übertragbaren Krankheiten.
-___________
-6
+AB 24.11.2017
 
-Gesundheits- und Fürsorgedirektion vgl. Art. 1 und 6 Organisationsreglement
-(RB 2.3322)
-SR 832.102
-8
-Gesundheits- und Fürsorgedirektion vgl. Art. 1 und 6 Organisationsreglement
-(RB 2.3322)
-9
-RB 30.2111
-10
-SR 832.112.31
-7
+# Änderungstabelle - Nach Beschluss
 
-2
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 15.11.2017 | 01.01.2018 | Erlass | Erstfassung | AB 24.11.2017 |
 
-30.2135
-Artikel 6
+# Änderungstabelle - Nach Artikel
 
-Fortbildung
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.11.2017 | 01.01.2018 | Erstfassung | AB 24.11.2017 |
 
-Die Hebammen haben sich periodisch fortzubilden. Soweit nötig kann die
-zuständige Direktion 11 einen entsprechenden Nachweis verlangen.
-Artikel 7
-
-Aufzeichnungspflicht
-
-1 Die Hebammen haben über die beruflichen Tätigkeiten Aufzeichnungen zu
-
-machen. Diese haben Angaben zur behandelten Person sowie über die
-Dauer und Art der Behandlung zu enthalten.
-2 Die Aufzeichnungen sind während zehn Jahren aufzubewahren.
-3 Die von ihr geleiteten Geburten sind jährlich der zuständigen Direktion 12
-zu melden.
-III. Bereitschaftsdienstentschädigung
-Artikel 8
-1 Hebammen, die nach dieser Verordnung zugelassen sind, erhalten eine
-
-von der zuständigen Direktion festgesetzte Bereitschaftsdienstentschädigung.
-2 Sie richtet sich nach der Anzahl geleiteter Geburten im Kanton Uri und im
-Kantonsspital Nidwalden sowie nach den Anzahl Wochenbettbetreuungen
-zu Hause.
-3 Der Kanton und die Wohnsitzgemeinde der gebärenden Frau tragen die
-Kosten je zur Hälfte.
-Übergangsbestimmung
-Diese Bereitschaftsdienstentschädigung wird nur solange ausbezahlt, als nicht vertraglich oder gesetzlich eine gleichwertige Entschädigung geleistet wird.
-
-IV. Vollzugs-, Übergangs- und Schlussbestimmungen
-Artikel 9
-
-Aufhebung des bisherigen Rechts
-
-Die Verordnung über das Hebammenwesen vom 12. Dezember 1973 13 wird
-aufgehoben.
-
-___________
-11
-
-Gesundheits- und Fürsorgedirektion vgl. Art. 1 und 6 Organisationsreglement
-(RB 2.3322)
-12
-Gesundheits- und Fürsorgedirektion vgl. Art. 1 und 6 Organisationsreglement
-(RB 2.3322)
-13
-RB 30.2135
-
-3
-
-30.2135
-Artikel 10
-
-Übergangsbestimmung
-
-1 Für Hebammen, die im Zeitpunkt der Inkraftsetzung dieser Verordnung die
-
-Voraussetzungen nach Artikel 9 Absatz 4 der Verordnung vom 12. Dezember 1973 über das Hebammenwesen 14 erfüllen, bleibt diese Bestimmung
-anwendbar.
-2 Im Rahmen des Absatz 1 unterstützt der Kanton die Ruhegehälter der
-Hebammen nach Artikel 12 Buchstabe b der Verordnung vom 12. Dezember 1973 über das Hebammenwesen 15 .
-Artikel 11
-
-Inkrafttreten
-
-1 Diese Verordnung unterliegt dem fakultativen Referendum.
-2 Sie tritt auf den 1. Juli 1999 in Kraft.
-
-Im Namen des Landrates
-Der Präsident: Oskar Epp
-Der Kanzleidirektor: Dr. Peter Huber
-
-___________
-14
-15
-
-4
-
-RB 30.2135
-RB 30.2135
+[^1]: Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+[^2]: Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
