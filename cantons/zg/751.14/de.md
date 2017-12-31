@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.14"
 title: "Gesetz über Strassen und Wege"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/106162/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/106163/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20208"
 format: "pdf"
 ---
@@ -16,12 +16,13 @@ Kanton Zug
 Gesetz
 über Strassen und Wege
 (GSW)
-Vom 30. Mai 1996 (Stand 1. Oktober 2013)
+Vom 30. Mai 1996 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf Art. 61 Bundesgesetz vom 8. März 1960 über die Nationalstras­
 sen1), auf Art. 16 Abs. 2 Bundesgesetz vom 4. Oktober 1985 über Fuss­ und
-Wanderwege (FWG)2), sowie gestützt auf § 41 Bst. b Kantonsverfassung3),
+Wanderwege (FWG)2), sowie gestützt auf § 41 Abs. 1 Bst. b Kantonsverfas­
+sung3), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -60,7 +61,7 @@ GS 25, 319
 d)
 
 Fuss­ und Wanderwege nach dem Bundesgesetz vom 4. Oktober 1986
-über Fuss­ und Wanderwege4).
+über Fuss­ und Wanderwege1).
 2
 Im Hinblick auf die Zuständigkeit werden unterschieden:
 a) Kantonsstrassen: überregional oder regional bedeutende Verbindun­
@@ -87,29 +88,34 @@ b) das Gemeinwesen über die entsprechenden Wegrechte verfügt, oder
 c) im Verfahren der Öffentlicherklärung dem Gemeingebrauch gewidmet
 worden sind.
 2
-Über die Öffentlichkeit entscheidet die Baudirektion oder der Gemeinde­
+Über die Öffentlichkeit entscheidet der Regierungsrat oder der Gemeinde­
 rat. Der Entscheid ist unter Hinweis auf das Einsprache­ und Beschwerde­
 recht im Amtsblatt zu publizieren. Die Betroffenen sind soweit möglich di­
 rekt zu benachrichtigen. Für die Gewährleistung des rechtlichen Gehörs ist
-die Amtsblattpublikation massgebend. *
+die Amtsblattpublikation massgebend.2) *
 3
 In einfachen Fällen kann die Publikation im Amtsblatt entfallen, doch sind
 die Betroffenen direkt zu benachrichtigen. Ihr Einspracherecht ist zu
 gewährleisten.
+
+1)
+2)
+
+2
+
+SR 704
+Delegation an die Baudirektion für den Entscheid über die Öffentlichkeit von kantonalen
+Strassen und Wegen (§ 7 Abs. 1 Ziff. 5 der Delegationsverordnung (DelV) vom 28. No­
+vember 2017, BGS 153.3).
+
+751.14
 4
+
 Private Eigentümer öffentlicher Strassen und Wege müssen Bau­ und Un­
 terhaltsarbeiten durch das Gemeinwesen dulden. Sie können öffentlich er­
 klärte Strassen gegen Entschädigung an das zuständige Gemeinwesen abtre­
 ten. Für das Verfahren gelten die Vorschriften über den Heimschlag gemäss
 § 55 PBG. *
-
-4)
-
-2
-
-SR 704
-
-751.14
 § 5
 Verzeichnisse der öffentlichen Strassen und Wege
 1
@@ -148,12 +154,6 @@ Zusätzlich plant und baut der Kanton
 a) kantonale Radstrecken und Wanderwege;
 b) * Anpassungen von Kantonsstrassen für den öffentlichen Verkehr und
 Bushaltestellen an Kantonsstrassen.
-3
-Der Kanton sorgt für den Bestand der Wanderwege. Er markiert und si­
-gnalisiert die Wanderwege und die Radstrecken.
-4
-Fachstelle nach Art. 13 FWG ist das Amt für Raumplanung.
-
 1)
 
 SR 725.11
@@ -161,6 +161,12 @@ SR 725.11
 3
 
 751.14
+3
+
+Der Kanton sorgt für den Bestand der Wanderwege. Er markiert und si­
+gnalisiert die Wanderwege und die Radstrecken.
+4
+Fachstelle nach Art. 13 FWG ist das Amt für Raumplanung.
 § 8
 Einwohnergemeinden
 1
@@ -202,17 +208,17 @@ Die technischen und finanziellen Rahmenbedingungen sind zu berücksich­
 tigen.
 § 11 *
 
+4
+
 ...
 
+751.14
 § 12
 Strassenbauprogramm des Kantons
 1
 Der Regierungsrat erstellt das Strassenbauprogramm für Neu­ und Umbau­
 ten sowie für die Erneuerung von Strassen und Wegen. Er nennt die mut­
 masslichen Planungs­ und Baukosten aufgrund von generellen Studien.
-4
-
-751.14
 § 13
 
 Sicherung des Raums für den Neu­ und Ausbau von Strassen
@@ -252,21 +258,21 @@ und Unterhaltsarbeiten an Strassen und Wegen privates Grundeigentum be­
 anspruchen, wenn sich die Arbeiten anders nicht oder nur mit unverhältnis­
 mässigem Mehraufwand ausführen lassen. Nach Abschluss der Arbeiten ist
 der ursprüngliche Zustand möglichst wieder herzustellen.
-2
-Verbleibende Schäden und solche aus dem vorübergehenden Entzug priva­
-ter Rechte sind nach den enteignungsrechtlichen Grundsätzen zu ersetzen.
-Im Streitfall kommt das Schätzungsverfahren nach der Spezialgesetzge­
-bung2) zur Anwendung.
 
 1)
-2)
 
-BGS 721.11
 BGS 721.11
 
 5
 
 751.14
+2
+
+Verbleibende Schäden und solche aus dem vorübergehenden Entzug priva­
+ter Rechte sind nach den enteignungsrechtlichen Grundsätzen zu ersetzen.
+Im Streitfall kommt das Schätzungsverfahren nach der Spezialgesetzge­
+bung2) zur Anwendung.
+
 4. Strassenbaupolizeiliche Vorschriften
 § 17
 Strassenabstand von Gebäuden
@@ -305,16 +311,25 @@ Weitere Vorschriften
 Der Regierungsrat erlässt in der Verordnung weitere Vorschriften über
 a) Lichtraumprofile, Erker und Auskragungen von Gebäuden an Strassen
 und Wegen;
-b) Pflanzungen, Einfriedungen und Mauern, Bauarbeiten und Grabun­
-gen, welche den Strassenraum berühren;
-c) Massnahmen für die Verkehrssicherheit, wie Beleuchtungsanlagen,
-Sichtzonen, Abstände bei Radstrecken;
-d) Entwässerungen;
-e) bauliche Massnahmen für Behinderte und Betagte.
+2)
 
 6
 
+BGS 721.11
+
 751.14
+b)
+c)
+d)
+e)
+
+Pflanzungen, Einfriedungen und Mauern, Bauarbeiten und Grabun­
+gen, welche den Strassenraum berühren;
+Massnahmen für die Verkehrssicherheit, wie Beleuchtungsanlagen,
+Sichtzonen, Abstände bei Radstrecken;
+Entwässerungen;
+bauliche Massnahmen für Behinderte und Betagte.
+
 5. Benutzung der Strassen und Wege
 § 20
 Gemeingebrauch
@@ -351,7 +366,12 @@ Benutzung einer Strasse oder eines Weges.
 Die Bewilligung wird erteilt, wenn nicht überwiegende öffentliche oder
 private Interessen entgegenstehen. Sie ist befristet und kann mit Auflagen
 und Bedingungen versehen werden.
+
+7
+
+751.14
 3
+
 Die Bewilligung kann entschädigungslos entzogen werden, wenn sich die
 Verhältnisse geändert haben oder wenn Vorschriften, Bedingungen oder
 Auflagen nicht erfüllt werden.
@@ -361,12 +381,7 @@ Sondernutzung
 Sondernutzung ist eine intensive, auf Dauer angelegte Nutzung, insbeson­
 dere durch Bauten oder Anlagen auf, über oder in der Strasse oder dem
 Weg.
-
-7
-
-751.14
 2
-
 Die Sondernutzung bedarf einer Konzession, welche für eine bestimmte
 Zeit erteilt wird. Die Konzession wird erteilt, wenn keine überwiegenden
 öffentlichen oder privaten Interessen entgegenstehen. Sie kann mit Aufla­
@@ -402,6 +417,9 @@ erhoben werden.
 2
 Der Kantonsrat erlässt für die Kantonsstrassen den Gebührentarif.
 
+8
+
+751.14
 6. Unterhalt der Strassen und Wege
 § 26
 Umfang des Unterhalts
@@ -411,10 +429,6 @@ gewährleisten.
 2
 Er erfolgt im Rahmen des zeitlich, technisch und wirtschaftlich Möglichen
 und kann nach der Verkehrsbedeutung der Anlage abgestuft werden.
-
-8
-
-751.14
 § 27
 Baulicher und betrieblicher Unterhalt
 1
@@ -447,6 +461,9 @@ geltlich auszuführen.
 Kanton und Einwohnergemeinden übernehmen für die von ihnen verwalte­
 ten Strassen und Wege die Werkeigentümerhaftung.
 
+9
+
+751.14
 7. Träger der Kosten
 § 31
 Grundsatz
@@ -461,9 +478,6 @@ Betrieb und betrieblichen Unterhalt der Beleuchtung von Kantons­
 strassen, ferner die vollen Kosten für den Betrieb und den betriebli­
 chen Unterhalt der Beleuchtung von Kantonsstrassen, welche im Na­
 tionalstrassen­Unterhaltsperimeter liegen.
-9
-
-751.14
 § 32
 Kostenbeteiligung anderer Gemeinwesen
 1
@@ -493,6 +507,9 @@ Das für die über­ oder untergeordnete Strasse zuständige Gemeinwesen
 kann sich an den Kosten für Anlagen gemäss Abs.1 beteiligen, wenn ver­
 kehrstechnische Verbesserungen im öffentlichen Interesse liegen.
 
+10
+
+751.14
 8. Finanzierung
 § 35
 Baukosten für die Kantonsstrassen *
@@ -510,12 +527,7 @@ an Kantonsstrassen.
 2
 Bei ausserordentlichen Bauinvestitionen können überdies Beiträge aus der
 Verwaltungsrechnung zugewiesen werden.
-
-10
-
-751.14
 3
-
 Investitionen für die regionalen Buslinien gehen zu Lasten der Verwal­
 tungsrechnung, soweit sie nicht anteilmässig dem Privatverkehr dienen und
 aus der Spezialfinanzierung gedeckt werden.
@@ -543,7 +555,12 @@ Kosten der Gemeindestrassen und ­wege
 1
 Die Einwohnergemeinden erlassen Vorschriften über die Finanzierung der
 Strassen und Wege in ihrer Zuständigkeit.
+
+11
+
+751.14
 2
+
 Sie erheben für Erschliessungs­ und andere Sondervorteile Beiträge, na­
 mentlich Perimeterbeiträge.
 
@@ -555,10 +572,6 @@ Der Vollzug dieses Gesetzes nimmt Rücksicht auf die Umwelt, auf die
 Ortsbilder und die Landschaft.
 2
 Der Regierungsrat erlässt die Vollzugsbestimmungen.
-
-11
-
-751.14
 § 41
 Strafbestimmungen
 1
@@ -585,11 +598,24 @@ Nachführung bzw. Erstellung von Verzeichnissen der
 öffentlichen Strassen und Wege
 1
 Der Regierungsrat führt nach Massgabe des kantonalen Richtplanes und
-im Zuge des Strassenbauprogramms die Anhänge I, II und III zum Gesetz
-nach. *
+im Zuge des Strassenbauprogramms die Anhänge 1, 2 und 3 zum Gesetz
+nach.3) *
 2
 Die Einwohnergemeinden erstellen das Verzeichnis ihrer Strassen und
 Wege innert fünf Jahren seit Inkrafttreten dieses Gesetzes.
+1)
+2)
+3)
+
+12
+
+BGS 312.1
+GS 19, 463 (BGS 751.12)
+Delegation an die Baudirektion für die Nachführung der Anhänge 1, 2 und 3 mit den Ver­
+zeichnissen der Kantonsstrassen, der Radstrecken und der Wanderwege (§ 7 Abs. 1 Ziff. 7
+der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+
+751.14
 § 44
 Vorschriften der Einwohnergemeinden
 1
@@ -597,20 +623,8 @@ Die Einwohnergemeinden erlassen innert fünf Jahren seit Inkrafttreten die­
 ses Gesetzes und gestützt darauf Vorschriften für ihre Strassen und Wege.
 § 45
 
-1)
-2)
-3)
+Änderung bisherigen Rechts1)
 
-12
-
-Änderung bisherigen Rechts3)
-
-BGS 312.1
-GS 19, 463 (BGS 751.12)
-Die Änderungen sind in den entsprechenden Erlassen aufgenommen und werden hier nicht
-abgedruckt.
-
-751.14
 § 46
 Aufgehobene Erlasse
 1
@@ -632,6 +646,8 @@ Dieses Gesetz tritt unter Vorbehalt des Referendums gemäss § 34 der
 Kantonsverfassung in Kraft. Der Regierungsrat bestimmt den Zeitpunkt des
 Inkrafttretens.8)
 
+1)
+
 2)
 3)
 4)
@@ -640,6 +656,8 @@ Inkrafttretens.8)
 7)
 8)
 
+Die Änderungen sind in den entsprechenden Erlassen aufgenommen und werden hier nicht
+abgedruckt.
 GS 4, 257
 GS 4, 321
 GS 11, 73
@@ -653,11 +671,21 @@ Inkrafttreten am 1. Januar 1997
 751.14
 
 Änderungstabelle ­ Nach Beschluss
+
+14
+
 Beschluss
 30.05.1996
 23.11.1999
 22.02.2007
 22.02.2007
+
+Inkrafttreten
+01.01.1997
+01.01.2000
+09.12.2007
+09.12.2007
+
 22.02.2007
 05.07.2007
 05.07.2007
@@ -670,14 +698,10 @@ Beschluss
 30.06.2011
 30.06.2011
 23.05.2013
+28.11.2017
+28.11.2017
+28.11.2017
 
-14
-
-Inkrafttreten
-01.01.1997
-01.01.2000
-09.12.2007
-09.12.2007
 09.12.2007
 01.01.2008
 01.01.2008
@@ -690,12 +714,16 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.10.2013
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
 § 4 Abs. 2
 § 6 Abs. 4
-§ 7 Abs. 2, b)
+§ 7 Abs. 2,
+b)
 § 8 Abs. 1
 § 6 Abs. 3
 § 7 Abs. 1
@@ -708,12 +736,22 @@ Erlass
 § 18a
 § 43 Abs. 1
 § 41 Abs. 1
+Ingress
+§ 4 Abs. 2
+§ 43 Abs. 1
 
 Änderung
 Erstfassung
 geändert
 eingefügt
 geändert
+
+GS Fundstelle
+GS 25, 319
+GS 26, 471
+GS 29, 187
+GS 29, 187
+
 geändert
 eingefügt
 geändert
@@ -726,12 +764,10 @@ aufgehoben
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
 
-GS Fundstelle
-GS 25, 319
-GS 26, 471
-GS 29, 187
-GS 29, 187
 GS 29, 187
 GS 29, 333
 GS 29, 333
@@ -744,12 +780,17 @@ GS 31, 221
 GS 31, 221
 GS 31, 221
 GS 2013/052
+GS 2017/075
+GS 2017/075
+GS 2017/075
 
 751.14
 
 Änderungstabelle ­ Nach Artikel
 Element
 Erlass
+Ingress
+§ 4 Abs. 2
 § 4 Abs. 2
 § 4 Abs. 4
 § 6 Abs. 3
@@ -765,10 +806,13 @@ Erlass
 § 37 Abs. 1
 § 41 Abs. 1
 § 43 Abs. 1
+§ 43 Abs. 1
 
 Beschluss
 30.05.1996
+28.11.2017
 23.11.1999
+28.11.2017
 30.06.2011
 05.07.2007
 22.02.2007
@@ -783,10 +827,13 @@ Beschluss
 05.07.2007
 23.05.2013
 30.06.2011
+28.11.2017
 
 Inkrafttreten
 01.01.1997
+01.01.2018
 01.01.2000
+01.01.2018
 01.01.2012
 01.01.2008
 09.12.2007
@@ -801,9 +848,12 @@ Inkrafttreten
 01.01.2008
 01.10.2013
 01.01.2012
+01.01.2018
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -819,10 +869,13 @@ totalrevidiert
 geändert
 geändert
 geändert
+geändert
 
 GS Fundstelle
 GS 25, 319
+GS 2017/075
 GS 26, 471
+GS 2017/075
 GS 31, 221
 GS 29, 333
 GS 29, 187
@@ -837,5 +890,6 @@ GS 29, 333
 GS 29, 333
 GS 2013/052
 GS 31, 221
+GS 2017/075
 
 15
