@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Verordnung vom 21. Mai 2008 über Geoinformation (Geoinformationsverordnung, GeoIV)"
 short: "GeoIV"
 lang: "de"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20170701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20170701-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.620
 
 (Geoinformationsverordnung, GeoIV)
-vom 21. Mai 2008 (Stand am 1. Juli 2017)
+vom 21. Mai 2008 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 2, 5, 6, 9 Absatz 2, 12 Absatz 2, 13 Absätze 1–4,
@@ -837,16 +837,16 @@ Geltungsbereich des Abschnitts
 1 Dieser Abschnitt findet auf alle Verfügungen und Dienstleistungen Anwendung,
 
 für die nach dieser Verordnung Gebühren erhoben werden.
-2 Er gilt nicht für den Austausch unter Behörden nach Artikel 14 GeoIG und für die
+2 Er gilt nicht für den Austausch unter Behörden und die Nutzung durch Behörden
 
-Nutzung durch Behörden im Rahmen ihres gesetzlichen Auftrags. Vorbehalten
-bleibt Artikel 41.
-Art. 43a9
+im Rahmen ihres gesetzlichen Auftrags, wenn eine vertragliche Regelung nach
+Artikel 14 Absatz 3 GeoIG besteht. Vorbehalten bleibt Artikel 41.9
+Art. 43a10
 
 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200410.
-Art. 4411
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200411.
+Art. 4412
 
 Gebührenbemessung
 
@@ -894,11 +894,14 @@ vorlegt, schuldet die Grundgebühr nach Absatz 2 Buchstabe a.
 9
 10
 11
+12
 
 12
 
 Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6189).
+Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6653).
 Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6189).
 SR 172.041.1
@@ -907,7 +910,7 @@ Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 
 Geoinformationsverordnung
 
-Art. 4512
+Art. 4513
 
 510.620
 
@@ -939,7 +942,7 @@ der Umsätze.
 
 berechnet. Sie können kumuliert werden, ausser es handle sich um mehrere Rabatte
 aufgrund verschiedener besonderer Arten der Nutzung.
-Art. 45a13
+Art. 45a14
 
 Rabatte für die Nutzung zum Eigengebrauch
 
@@ -949,7 +952,7 @@ ihrer Nutzung zum Eigengebrauch oder durch ihre Umarbeitung vermindert, so wird
 ein Rabatt gewährt.
 2 Für Abonnentinnen und Abonnenten wird ein besonderer Rabattfaktor angewendet.
 
-Art. 45b14
+Art. 45b15
 
 Rabatte für die gewerbliche Nutzung
 
@@ -960,9 +963,9 @@ produkt durch die Intensität ihrer gewerblichen Nutzung oder durch ihre Umarbei
 
 Rabattfaktoren. Die Nutzerin oder der Nutzer:
 
-12
 13
 14
+15
 
 a.
 
@@ -996,7 +999,7 @@ Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 13
 
 510.620
-Art. 45c15
+Art. 45c16
 
 Militärische Organisation und Verwaltung
 
@@ -1021,7 +1024,7 @@ der Anzahl Transaktionen.
 Umsatzes pro Kalenderjahr gewährt.
 3 Rabatte nach Absatz 1 Buchstaben a und c dürfen nicht kumuliert werden.
 
-Art. 45d16
+Art. 45d17
 
 Feste Bereitstellungskosten
 
@@ -1037,7 +1040,7 @@ netzgebundene Bereitstellung (online) in digitaler Form: entweder höchstens
 30 Franken für jede eingegangene Bestellung oder höchstens 3000 Franken
 pro Jahr für jeden Anschluss.
 
-Art. 45e17
+Art. 45e18
 
 Variable Bereitstellungskosten
 
@@ -1065,9 +1068,9 @@ kann vertraglich eine Pauschale für eine bestimmte oder unbeschränkte Anzahl
 Informationseinheiten oder Anzahl Benutzungen eines Geodienstes vereinbart
 werden.
 
-15
 16
 17
+18
 
 14
 
@@ -1080,7 +1083,7 @@ Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 
 Geoinformationsverordnung
 
-Art. 45f18
+Art. 45f19
 
 510.620
 
@@ -1093,7 +1096,7 @@ gestellt.
 
 oder des Bestellers mit anderen Anbieterinnen und Anbietern von Transportdiensten,
 so werden die effektiven Transportkosten in Rechnung gestellt.
-Art. 4619
+Art. 4620
 
 Pauschalgebühren
 
@@ -1151,16 +1154,16 @@ die Transportkosten nach Artikel 45f.
 
 3 Die übrigen Bestimmungen der Artikel 44–45f sind nicht anwendbar.
 
-Art. 46a20
+Art. 46a21
 
 Gebührentarife
 
 Das zuständige Departement erlässt einen Gebührentarif. Darin legt es die Ansätze
 für die Grundgebühr, die Rabattfaktoren, die Bereitstellungskosten und die Pauschalgebühren fest.
 
-18
 19
 20
+21
 
 Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6189).
@@ -1203,7 +1206,7 @@ oder
 
 b.
 
-im Ausland tiefgreifend umgearbeitet und vertrieben werden.21
+im Ausland tiefgreifend umgearbeitet und vertrieben werden.22
 
 2 In den Fällen nach Absatz 1 kann eine Gebühr erhoben werden, wenn die Gesuche
 
@@ -1224,7 +1227,7 @@ Koordinationsorgan
 
 1 Für die Koordination im Bereich der Geoinformation des Bundes wird ein Koor-
 
-dinationsorgan nach Artikel 55 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199722 eingesetzt.
+dinationsorgan nach Artikel 55 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199723 eingesetzt.
 2 Das Koordinationsorgan hat folgende Aufgaben:
 
 a.
@@ -1249,8 +1252,8 @@ Beratung von kantonalen Stellen.
 
 3 Es ist gegenüber den Stellen des Bundes weisungsberechtigt.
 
-21
 22
+23
 
 16
 
@@ -1332,8 +1335,8 @@ mitgeteilt werden.
 Militärische Organisation und Verwaltung
 
 1bis Für die Geobasisdaten, die öffentlich-rechtliche Eigentumsbeschränkungen
-abbilden, gelten die Artikel 25–30 der Verordnung vom 2. September 200923 über
-den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen.24
+abbilden, gelten die Artikel 25–30 der Verordnung vom 2. September 200924 über
+den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen.25
 2 Für den Wechsel des Lagebezugssystems und -rahmens von CH1903/LV03 zu
 
 CH1903+/LV95 werden folgende Übergangsfristen festgelegt:
@@ -1347,7 +1350,7 @@ für den Wechsel bei den übrigen Geobasisdaten bis zum 31. Dezember 2020.
 
 3 Artikel 4 Absatz 1 Buchstabe a tritt am 1. Januar 2021 ausser Kraft.
 
-Art. 53a25
+Art. 53a26
 
 Übergangsbestimmungen zur Änderung vom 18. November 2009
 
@@ -1364,9 +1367,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 
-23
 24
 25
+26
 
 18
 
@@ -1379,7 +1382,7 @@ Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 
 Geoinformationsverordnung
 
-Anhang 126
+Anhang 127
 (Art. 1 Abs. 2)
 
 Zuständige
@@ -1471,7 +1474,7 @@ Luftfahrtdaten
 Grundbuch: Grundstücksbezeichnung, Grundstücksbeschreibung,
 Eigentümer, Eigentumsform, Erwerbsdatum
 
-26
+27
 
 ÖREB Kataster
 
@@ -1491,13 +1494,15 @@ Ziff. II 2 der V vom 27. Juni 2012 (AS 2012 3683 4169), Art. 30 Ziff. 2 der V vo
 Anhang Ziff. II 2 der V vom 29. Okt. 2014 über den Schutz der Kulturgüter bei bewaffneten Konfikten, bei Katastrophen und in Notlagen (AS 2014 3555), Ziff. III der V
 vom 28. Okt. 2015 (AS 2015 4581), Anhang 6 Ziff. 1 der Abfallverordnung vom
 4. Dez. 2015 (AS 2015 5699), Anhang Ziffer II 1 der V vom 17. Aug. 2016
-(AS 2016 3215) und Anhang 2 Ziff. II 3 der V vom 9. Juni über das eidgenössische Gebäude- und Wohnungsregister, in Kraft seit 1. Juli 2017 (AS 2017 3459).
+(AS 2016 3215), Anhang 2 Ziff. II 3 der V vom 9. Juni über das eidgenössische Gebäudeund Wohnungsregister (AS 2017 3459) und Ziff. II der V vom 15. Nov. 2017, in Kraft
+seit 1. Jan. 2018 (AS 2017 6653).
 
 19
 
 510.620
 
-Eidg. Betriebszählungen
+Betriebszählungen und
+Statistik der Unternehmensstruktur
 Arealstatistik der Schweiz
 Strassenverkehrszählung
 übergeordnetes Netz
@@ -1518,33 +1523,6 @@ Landschaften und Naturdenkmäler von nationaler
 Bedeutung (BLN)
 
 20
-
-SR 431.01 Art. 10
-SR 431.903
-Art. 1 ff.
-SR 431.012.1
-Anhang
-SR 431.012.1
-Anhang
-SR 431.012.1
-Anhang
-SR 431.012.1
-Anhang
-SR 431.112
-Art. 1 ff.
-SR 451 Art. 5
-SR 451.1 Art. 23
-Abs. 1 Bst. c
-SR 451.13
-SR 451 Art. 5
-SR 451.1 Art. 23
-Abs. 1 Bst. c
-SR 172.217.1
-Art. 10 Abs. 3
-Bst. a
-SR 451 Art. 5
-SR 451.11
-Art. 1 ff.
 
 B
 
@@ -1601,15 +1579,18 @@ X
 
 9
 
+SR 431.01 Art. 10 BFS
+SR 431.903
+Art. 1 ff.
+SR 431.012.1
 BFS
+Anhang
 
 B
 
 X
 
 10
-
-BFS
 
 B
 
@@ -1675,13 +1656,35 @@ X
 
 18
 
+SR 431.012.1
+Anhang
+SR 431.012.1
+Anhang
+SR 431.012.1
+Anhang
+SR 431.112
+Art. 1 ff.
+SR 451 Art. 5
+SR 451.1 Art. 23
+Abs. 1 Bst. c
+SR 451.13
+SR 451 Art. 5
+SR 451.1 Art. 23
+Abs. 1 Bst. c
+SR 172.217.1
+Art. 10 Abs. 3
+Bst. a
+SR 451 Art. 5
+SR 451.11
+Art. 1 ff.
+
 510.620
 
 Geoinformationsverordnung
 
-Identifikator
+Download-Dienst
 
-BAFU
+Identifikator
 
 A
 
@@ -1734,6 +1737,10 @@ BAK
 
 A
 
+SR 451
+Art. 18a, 18b
+SR 451.31 Art. 3
+
 Kantone
 [BAFU]
 
@@ -1742,6 +1749,10 @@ A
 X
 
 26
+
+SR 451
+Art. 18a, 18b
+SR 451.32 Art. 3
 
 Kantone
 [BAFU]
@@ -1752,6 +1763,10 @@ X
 
 27
 
+SR 451
+Art. 18a, 18b
+SR 451.33 Art. 3
+
 Kantone
 [BAFU]
 
@@ -1760,6 +1775,10 @@ A
 X
 
 28
+
+SR 451
+Art. 18a, 18b
+SR 451.34 Art. 5
 
 Kantone
 [BAFU]
@@ -1770,6 +1789,8 @@ X
 
 29
 
+SR 454 Art. 1 ff.
+
 BAFU
 
 A
@@ -1777,19 +1798,6 @@ A
 X
 
 31
-
-VBS
-[ARE]
-
-A
-
-X
-
-32
-
-ÖREB Kataster
-
-Download-Dienst
 
 SR 451 Art. 18a
 SR 451.31
@@ -1808,12 +1816,12 @@ SR 451 Art. 18a
 Amphibienlaichgebiete
 SR 451.34
 von nationaler Bedeutung Art. 1 ff.
-Übrige Biotope von
 SR 451 Art. 18b
+Übrige Biotope von
 regionaler und lokaler
 Bedeutung
-Bundesinventar der
 SR 451 Art. 23b
+Bundesinventar der
 Moorlandschaften von
 SR 451.35
 besonderer Schönheit und Art. 1 ff.
@@ -1821,38 +1829,34 @@ nationaler Bedeutung
 Bundesinventar der
 SR 451.12
 schützenswerten OrtsbilArt. 1 ff.
-der der Schweiz (ISOS)
+der der Schweiz von
+nationaler Bedeutung
+(ISOS)
+
+ÖREB Kataster
+
+BAFU
+
+Bundesinventar der
+Auengebiete von nationaler Bedeutung
+
 Kantonales Inventar der
-SR 451
 Auengebiete von
-Art. 18a, 18b
-nationaler, regionaler und SR 451.31 Art. 3
+nationaler, regionaler und
 lokaler Bedeutung
 Kantonales Inventar der
-SR 451
-Hoch- und ÜbergangsArt. 18a, 18b
-moore von nationaler,
-SR 451.32 Art. 3
+Hoch- und Übergangsmoore von nationaler,
 regionaler und lokaler
 Bedeutung
-SR 451
 Kantonales Inventar der
-Art. 18a, 18b
-Flachmoore von nationaler, regionaler und lokaler SR 451.33 Art. 3
+Flachmoore von nationaler, regionaler und lokaler
 Bedeutung
 Kantonales Inventar der
-SR 451
 Amphibienlaichgebiete
-Art. 18a, 18b
-von nationaler, regionaler SR 451.34 Art. 5
+von nationaler, regionaler
 und lokaler Bedeutung
 Schweizerischer
-SR 454 Art. 1 ff.
 Nationalpark
-Sachplan Militär
-SR 510.51 Art. 6
-SR 700.1
-Art. 14 ff.
 
 Zuständige
 Stelle
@@ -1862,9 +1866,6 @@ Art. 8 Abs. 1)
 Bundes]
 
 Zugangsberechtigungsstufe
-
-Bundesinventar der
-Auengebiete von nationaler Bedeutung
 
 Rechtsgrundlage
 
@@ -1878,21 +1879,9 @@ Bezeichnung
 
 510.620
 
-Zuständige
-Stelle
-(SR 510.62
-Art. 8 Abs. 1)
-[Fachstelle des
-Bundes]
-
-Download-Dienst
-
-Identifikator
-
-Geodätische
-Bezugssysteme
-(Landesvermessung)
-
+SR 510.51 Art. 6
+SR 700.1
+Art. 14 ff.
 SR 510.62
 Art. 22 ff.
 SR 510.626
@@ -1914,6 +1903,10 @@ SR 510.626 Art. 7
 SR 510.62
 Art. 22 ff.
 SR 510.626 Art. 7
+
+VBS
+[ARE]
+
 SR 510.62
 Art. 22 ff.
 SR 510.626 Art. 7
@@ -1929,9 +1922,62 @@ Art. 22 ff.
 SR 510.626 Art. 7
 SR 748.131.1
 Art. 58b Abs. 3
-SR 510.62
-Art. 22 ff.
-SR 510.626 Art. 8
+
+Geodätische
+Bezugssysteme
+(Landesvermessung)
+
+Geodätische Bezugsrahmen (Fixpunkt- und
+Permanentnetzdaten
+Landesvermessung)
+
+Orthofotos
+(Landesvermessung)
+Luftbilder
+(Landesvermessung)
+Satellitenbilder (Landesvermessung)
+Topografisches Landschaftsmodell
+(Landesvermessung)
+Hoheitsgrenzen
+(Landesvermessung)
+
+Geografische Namen
+(Landesvermessung)
+Höhendaten
+(Landesvermessung)
+
+22
+
+Identifikator
+
+Sachplan Militär
+
+Download-Dienst
+
+Zuständige
+Stelle
+(SR 510.62
+Art. 8 Abs. 1)
+[Fachstelle des
+Bundes]
+
+Zugangsberechtigungsstufe
+
+Rechtsgrundlage
+
+ÖREB Kataster
+
+Bezeichnung
+
+Georeferenzdaten
+
+Militärische Organisation und Verwaltung
+
+A
+
+X
+
+32
 
 swisstopo
 
@@ -1969,13 +2015,13 @@ X
 
 A
 
+36
+
 swisstopo
 
 X
 
 A
-
-X
 
 37
 
@@ -2019,128 +2065,9 @@ X
 
 41
 
-swisstopo
-
-X
-
-A
-
-X
-
-42
-
-Geodätische Bezugsrahmen (Fixpunkt- und
-Permanentnetzdaten
-Landesvermessung)
-
-Orthofotos
-(Landesvermessung)
-Luftbilder
-(Landesvermessung)
-Satellitenbilder
-(Landesvermessung)
-Topografisches Landschaftsmodell
-(Landesvermessung)
-Hoheitsgrenzen
-(Landesvermessung)
-
-Geografische Namen
-(Landesvermessung)
-Höhendaten
-(Landesvermessung)
-
-Landeskartenwerk
-1:25 000 bis 1:1 Mio.
-
-22
-
-ÖREB Kataster
-
-Rechtsgrundlage
-
-Georeferenzdaten
-
-Bezeichnung
-
-Zugangsberechtigungsstufe
-
-Militärische Organisation und Verwaltung
-
-36
-
 510.620
 
-Geoinformationsverordnung
-
-ETH Zürich
-
-A
-
-43
-
-BAFU
-
-A
-
-44
-
-swisstopo
-
-A
-
-swisstopo
-
-A
-
-47
-
-swisstopo
-
-A
-
-48
-
-A
-
-49
-
-A
-
-50
-
-Hydrologischer Atlas
-
-Geologisches Kartenwerk
-
-Geophysikalisches
-Kartenwerk
-
-Geotechnisches
-Kartenwerk
-
-Historische Karten
-
-Landesgeologie
-(Grundlagendaten)
-
-Plan für das Grundbuch
-(amtliche Vermessung)
-
-Basisplan-AV-CH
-(amtliche Vermessung)
-
-Fixpunkte LFP1, HFP1
-(Landesvermessung)
-
-swisstopo
-
-X
-
-swisstopo
-
-X
-
-Identifikator
+Atlas der Schweiz
 
 SR 510.62
 Art. 22 ff.
@@ -2180,16 +2107,40 @@ SR 510.62
 Art. 29 ff.
 SR 211.432.2
 Art. 5
+
+Geologisches Kartenwerk
+
+Geophysikalisches
+Kartenwerk
+
+Geotechnisches
+Kartenwerk
+
+Historische Karten
+
+Landesgeologie
+(Grundlagendaten)
+
+Plan für das Grundbuch
+(amtliche Vermessung)
+
+Basisplan-AV-CH
+(amtliche Vermessung)
+
+X
+
+Identifikator
+
 SR 510.62
+swisstopo
 Art. 22 ff.
-SR 510.626
-Art. 2
+SR 510.626 Art. 8
 
 Download-Dienst
 
-Atlas der Schweiz
+Landeskartenwerk
 
-Zugangsberechtigungsstufe
+Hydrologischer Atlas
 
 Zuständige
 Stelle
@@ -2198,13 +2149,67 @@ Art. 8 Abs. 1)
 [Fachstelle des
 Bundes]
 
-ÖREB Kataster
+Zugangsberechtigungsstufe
 
 Rechtsgrundlage
 
-Georeferenzdaten
+ÖREB Kataster
 
 Bezeichnung
+
+Georeferenzdaten
+
+Geoinformationsverordnung
+
+A
+
+X
+
+42
+
+ETH Zürich
+
+A
+
+43
+
+BAFU
+
+A
+
+44
+
+swisstopo
+
+A
+
+swisstopo
+
+A
+
+47
+
+swisstopo
+
+A
+
+48
+
+A
+
+49
+
+A
+
+50
+
+swisstopo
+
+X
+
+swisstopo
+
+X
 
 46
 
@@ -2230,16 +2235,6 @@ X
 
 52
 
-swisstopo
-
-X
-
-A
-
-X
-
-53
-
 23
 
 510.620
@@ -2255,14 +2250,13 @@ Download-Dienst
 
 Identifikator
 
-Fixpunkte LFP2, HFP2,
-LFP3, HFP3
-(amtliche Vermessung)
+Fixpunkte LFP1, HFP1
+(Landesvermessung)
 
 SR 510.62
-Art. 29 ff.
-SR 211.432.2
-Art. 6
+Art. 22 ff.
+SR 510.626
+Art. 2
 SR 510.62
 Art. 29 ff.
 SR 211.432.2
@@ -2299,6 +2293,16 @@ SR 510.62
 Art. 29 ff.
 SR 211.432.2
 Art. 6
+
+swisstopo
+
+X
+
+A
+
+X
+
+53
 
 Kantone
 [V+D]
@@ -2399,17 +2403,9 @@ X
 
 62
 
-Kantone
-[V+D]
-
-X
-
-A
-
-X
-
-63
-
+Fixpunkte LFP2, HFP2,
+LFP3, HFP3
+(amtliche Vermessung)
 Bodenbedeckung
 (amtliche Vermessung)
 
@@ -2433,10 +2429,6 @@ Dauernde Bodenverschiebungen
 Hoheitsgrenzen
 (amtliche Vermessung)
 
-Administrative
-Einteilungen
-(amtliche Vermessung)
-
 24
 
 ÖREB Kataster
@@ -2453,78 +2445,25 @@ Militärische Organisation und Verwaltung
 
 510.620
 
-Geoinformationsverordnung
+Zuständige
+Stelle
+(SR 510.62
+Art. 8 Abs. 1)
+[Fachstelle des
+Bundes]
 
-Kantone
-[V+D]
-
-BABS
-
-A
-
-65
-
-SR 531.32
-Art. 8
-SR 700 Art. 3
-Abs. 3 Bst. c,
-Art. 6 Abs. 3
-SR 172.217.1
-Art. 10 Abs. 3
-Bst. a
-Fruchtfolgeflächen gemäss SR 700 Art. 6
-Sachplan FFF
-Abs. 2 Bst. a
-SR 700.1
-Art. 26 ff.
-SR 700.1 Art. 28
-Abs. 2
-Richtpläne der Kantone
-SR 700 Art. 6 ff.
-SR 700.1
-Art. 4 ff.
-Sachplan Verkehr Teil
-SR 700 Art. 13
-Infrastruktur Schiene
-SR 700.1
-Art. 14 ff.
-SR 742.104
-Sachplan Verkehr Teil
-SR 700 Art. 13
-Strasse
-Nutzungsplanung
-SR 700
-(kantonal/kommunal)
-Art. 14, 26
-Stand der Erschliessung
-SR 700 Art. 19
-SR 700.1
-Art. 31 f.
-Planungszonen
-SR 700 Art. 27
-
-Kantone
-[BAFU]
-Kantone
-[ASTRA]
-
-C
-
-66
-
-Kulturgüterschutzinventar
-mit Objekten von nationaler Bedeutung
-Inventar Trinkwasserversorgung in Notlagen
-Velowegnetze
-
-Landwirtschaft (Grundlagendaten)
-
-SR 700.1 Art. 14
-
-X
+Download-Dienst
 
 Identifikator
 
+Administrative
+Einteilungen
+(amtliche Vermessung)
+
+SR 510.62
+Art. 29 ff.
+SR 211.432.2
+Art. 6
 SR 510.62
 Art. 29 ff.
 SR 211.432.2
@@ -2532,19 +2471,34 @@ Art. 6
 SR 746.1 Art. 1
 SR 520.31 Art. 2
 
-Download-Dienst
+Kantone
+[V+D]
+
+X
+
+A
+
+X
+
+63
+
+Kantone
+[V+D]
+
+X
+
+A
+
+X
+
+64
 
 Rohrleitungen
 (amtliche Vermessung)
 
-Zugangsberechtigungsstufe
-
-Zuständige
-Stelle
-(SR 510.62
-Art. 8 Abs. 1)
-[Fachstelle des
-Bundes]
+Kulturgüterschutzinventar
+mit Objekten von nationaler Bedeutung
+Inventar Trinkwasserversorgung in Notlagen
 
 ÖREB Kataster
 
@@ -2554,11 +2508,36 @@ Georeferenzdaten
 
 Bezeichnung
 
+Zugangsberechtigungsstufe
+
+Geoinformationsverordnung
+
 A
 
-X
+65
 
-64
+SR 531.32 Art. 8 Kantone
+SR 814.20 Art. 58 [BAFU]
+
+B
+
+66
+
+SR 700 Art. 3
+Abs. 3 Bst. c,
+Art. 6 Abs. 3
+SR 172.217.1
+Art. 10 Abs. 3
+Bst. a
+SR 700 Art. 6
+Abs. 2 Bst. a
+SR 700.1
+Art. 26 ff.
+SR 700.1
+Art. 28 Abs. 2
+
+Kantone
+[ASTRA]
 
 A
 
@@ -2580,33 +2559,51 @@ Kantone
 
 A
 
+Sachplan Verkehr Teil
+Infrastruktur Schiene
+
+SR 700 Art. 6 ff.
+SR 700.1
+Art. 4 ff.
+SR 742.101
+Art. 18 Abs. 5
+SR 742.104
+Art. 8bis
+SR 700.1
+Art. 14 ff.
+
 BAV
 [ARE]
 
 A
 
-ASTRA
-[ARE]
-Kantone
-[ARE]
-Kantone
-[ARE]
-
-A
-
-Kantone
-[ARE]
-BLW
-
-X
-
-69
-
 X
 
 71
 
+Sachplan Verkehr Teil
+Infrastruktur Strasse
+
+SR 700.1
+Art. 14 ff.
+
+ASTRA
+[ARE]
+
+A
+
+X
+
 72
+
+Nutzungsplanung
+(kantonal/kommunal)
+
+SR 700
+Art. 14, 26
+
+Kantone
+[ARE]
 
 A
 
@@ -2614,23 +2611,17 @@ X
 
 73
 
-A
+Velowegnetze
+
+Fruchtfolgeflächen
+
+Richtpläne der Kantone
+
+BABS
 
 X
 
-74
-
-A
-
-X
-
-76
-
-A
-
-X
-
-77
+69
 
 25
 
@@ -2647,13 +2638,41 @@ Download-Dienst
 
 Identifikator
 
-Sachplan geologische
-Tiefenlager
+Stand der Erschliessung
 
+SR 700 Art. 19
+SR 700.1
+Art. 31 f.
+SR 700 Art. 27
+
+Kantone
+[ARE]
+
+A
+
+X
+
+74
+
+Kantone
+[ARE]
+BLW
+
+A
+
+X
+
+76
+
+A
+
+X
+
+77
+
+SR 732.11 Art. 5
 SR 700.1
 Art. 14 ff.
-SR 732.11 Art. 5
-SR 704 Art. 4, 16
 
 BFE
 [ARE]
@@ -2663,6 +2682,11 @@ A
 X
 
 78
+
+Fuss- und Wanderwegnetze
+Hochwasserschutz (Erhebungen von gesamtschweizerischem Interesse)
+
+SR 704 Art. 4, 16
 
 Kantone
 [ASTRA]
@@ -2678,49 +2702,43 @@ A
 
 80
 
+Schutz vor Naturereignissen (weitere Erhebungen)
+
+SR 721.100
 Kantone
+Art. 14
 [BAFU]
+SR 721.100.1
+Art. 24, 27 Abs. 1
+Bst. a, d und f
+SR 921.0 Art. 36
+SR 921.01 Art. 15
+Abs. 1 Bst. a,
+Art. 16 Abs. 1
 
 A
 
 81
 
-BFE
+Planungszonen
+Landwirtschaft (Grundlagendaten)
+Sachplan geologische
+Tiefenlager
 
-A
+Übersicht Wasserkraftanlagen (WASTA)
+VAEW-Gebiete
+Nationalstrassen
 
-X
-
-82
-
-A
-A
-
-X
-X
-
-85
-86
-
-Fuss- und Wanderwegnetze
-Hochwasserschutz und sicherheit (Grundlagendaten)
+SR 700.1 Art. 14
 
 SR 721.100
 Art. 13
 SR 721.100.1
 Art. 26
-Hochwasserschutz und SR 721.100
-sicherheit (weitere
-Art. 14
-Erhebungen)
-SR 721.100.1
-Art. 27
-Übersicht WasserkraftSR 721.80
-anlagen (WASTA)
+
+SR 721.80
 Art. 29a
-VAEW-Gebiete
 SR 721.821 Art. 5
-Nationalstrassen
 SR 725.11 Art. 11
 SR 725.113.11
 Anhang
@@ -2736,23 +2754,8 @@ Art. 16, Anhang 2
 Kernkraftwerke
 SR 732.1
 Art. 1 ff.
-Werkpläne elektrische
-SR 734.0 Art. 3
-Kabelleitungen
-SR 734.31 Art. 62
-Übersichtsplan elektrische
-Anlagen
-Sachplan Übertragungsleitungen
-
-Strassenverkehrsunfallorte
-Projektierungszonen
-Eisenbahnanlagen
-Baulinien Eisenbahnanlagen
 
 26
-
-BFE
-ASTRA
 
 ÖREB Kataster
 
@@ -2766,7 +2769,26 @@ Zugangsberechtigungsstufe
 
 Militärische Organisation und Verwaltung
 
+BFE
+BFE
+ASTRA
+
 X
+
+A
+
+X
+
+82
+
+A
+A
+
+X
+X
+
+85
+86
 
 ASTRA
 
@@ -2789,19 +2811,64 @@ X
 88
 
 ASTRA
+BFE
 
 X
 
 A
+A
 
-BFE
+90
+X
 
-Werksbetreiber
+91
+
+Baulinien Eisenbahnanlagen
+
+SR 742.101
+Art. 18q
+
+Schienennetz und Haltestellen des öffentlichen
+Verkehrs
+
+SR 510.625
+BAV
+Art. 28
+SR 742.12028
+Art. 4
+SR 745.1 Art. 13
+Abs. 2
+SR 743.011,
+BAV
+Art. 10
+SR 747.201 Art. 3 Kantone
+[BAV]
+SR 747.219.1
+BAV
+Art. 5
+[ARE]
+SR 700.1
+Art. 14 ff.
+
+Seilbahnen mit Bundeskonzession
+Einschränkungen für die
+Binnenschifffahrt
+Sachplan Verkehr, Teil
+Infrastruktur Schifffahrt
+
+BAV
+
+B
+
+Identifikator
+
+Strassenverkehrsunfallorte
+Projektierungszonen
+Eisenbahnanlagen
+
+SR 734.0 Art. 3
+WerksSR 734.31 Art. 62 betreiber
 [BFE]
-SR 734.0 Art. 3,
-Werks16
-betreiber
-SR 734.25 Art. 14 [BFE]
 SR 734.0 Art. 16 BFE
 Abs. 5
 [ARE]
@@ -2812,24 +2879,35 @@ ASTRA
 SR 742.101
 BAV
 Art. 18n
-SR 742.101
-BAV
-Art. 18q
 
-A
+Zugangsberechtigungsstufe
 
-90
-X
+Werkpläne elektrische
+Kabelleitungen
+Sachplan Übertragungsleitungen
 
-91
+Zuständige
+Stelle
+(SR 510.62
+Art. 8 Abs. 1)
+[Fachstelle des
+Bundes]
 
-B
+ÖREB Kataster
+
+Rechtsgrundlage
+
+Georeferenzdaten
+
+Bezeichnung
+
+Download-Dienst
+
+510.620
+
+Geoinformationsverordnung
 
 92
-
-B
-
-93
 
 A
 
@@ -2854,94 +2932,6 @@ A
 X
 
 97
-
-510.620
-
-Identifikator
-
-SR 510.625
-BAV
-Art. 28
-SR 742.12027
-Art. 4
-SR 745.1 Art. 13
-Abs. 2
-Seilbahnen mit BundesSR 743.011,
-BAV
-konzession
-Art. 10
-Einschränkungen für die
-SR 747.201 Art. 3 Kantone
-Binnenschifffahrt
-[BAV]
-Sachplan Verkehr Teil
-SR 747.219.1
-BAV
-Schifffahrt
-Art. 5
-[ARE]
-Sachplan Verkehr Teil
-SR 748.0
-BAZL
-Luftfahrt (Sachplan
-Art. 8 Abs. 3,
-[ARE]
-Infrastruktur der Luftfahrt) 36c Abs. 2,
-37 Abs. 5,
-40a
-SR 748.131.1
-Art. 3a, 25, 27d,
-54
-SR 700.1
-Art. 14 ff.
-Projektierungszonen
-SR 748.0
-BAZL
-Flughafenanlagen
-Art. 37n–37p
-SR 748.131.1
-Art. 27h
-SR 748.0
-Baulinien FlughafenBAZL
-Art. 37q–37s
-anlagen
-HindernisbegrenzungsSR 748.131.1
-BAZL
-flächen-Kataster
-Art. 62
-VermessungsflächenSR 748.131.1
-BAZL
-Kataster
-Art. 62a
-Sicherheitszonenplan
-SR 748.0 Art. 42 BAZL
-SR 748.131.1
-Art. 71–73
-Sendernetzpläne Radio
-SR 784.10,
-BAKOM
-und Fernsehen
-Art. 13, 24 f.
-Standorte Funkanlagen
-SR 784.10
-BAKOM
-(Betriebsdaten)
-Art. 13a
-SR 784.102.1
-Art. 13, 17
-
-Download-Dienst
-
-Zuständige
-Stelle
-(SR 510.62
-Art. 8 Abs. 1)
-[Fachstelle des
-Bundes]
-
-Zugangsberechtigungsstufe
-
-Rechtsgrundlage
 
 A
 
@@ -2973,6 +2963,27 @@ X
 
 102
 
+Sachplan Verkehr, Teil
+Infrastruktur Luftfahrt
+(Sachplan Infrastruktur der
+Luftfahrt)
+
+SR 748.131.1
+Art. 3a
+SR 700.1
+Art. 14 ff.
+
+BAZL
+[ARE]
+
+Projektierungszonen
+Flughafenanlagen
+
+SR 748.0
+Art. 37n–37p
+
+BAZL
+
 X
 
 A
@@ -2980,6 +2991,13 @@ A
 X
 
 103
+
+Baulinien Flughafenanlagen
+
+SR 748.0
+Art. 37q–37s
+
+BAZL
 
 X
 
@@ -2989,42 +3007,19 @@ X
 
 104
 
-ÖREB Kataster
+Hindernisbegrenzungsflächen-Kataster für zivile
+Flugplätze
 
-Bezeichnung
+SR 748.131.1
+Art. 62
 
-Georeferenzdaten
+BAZL
 
-Geoinformationsverordnung
-
-Schienennetz und Haltestellen des öffentlichen
-Verkehrs
-
-27
-
-X
+28
 
 A
 
 106
-
-A
-
-107
-
-A
-
-X
-
-108
-
-A
-
-109
-
-B
-
-110
 
 [AS 1999 689, 2009 5981 Art. 26 Bst. c].
 
@@ -3032,7 +3027,77 @@ B
 
 510.620
 
+SR 748.131.1
+Art. 62a
+SR 748.0 Art. 42
+SR 748.131.1
+Art. 72
+
+BAZL
+
+Sendernetzpläne Radio
+und Fernsehen
+Standorte Funkanlagen
+(Betriebsdaten)
+
+SR 784.10,
+Art. 13, 24 f.
+SR 784.10
+Art. 13a
+SR 784.102.1
+Art. 13, 17
+SR 784.10
+Art. 24 f.
+
+BAZL
+
+A
+X
+
+A
+
+Identifikator
+
+VermessungsflächenKataster
+Sicherheitszonenplan
+
+Download-Dienst
+
+Zuständige
+Stelle
+(SR 510.62
+Art. 8 Abs. 1)
+[Fachstelle des
+Bundes]
+
+Zugangsberechtigungsstufe
+
+Rechtsgrundlage
+
+ÖREB Kataster
+
+Bezeichnung
+
+Georeferenzdaten
+
 Militärische Organisation und Verwaltung
+
+107
+X
+
+108
+
+BAKOM
+
+A
+
+109
+
+BAKOM
+
+B
+
+110
 
 BAKOM
 
@@ -3040,12 +3105,27 @@ A
 
 111
 
-SR 814.01 Art. 10
+SR 814.01 Art. 10 BAFU
 SR 814.012
-Art. 17
-SR 814.01 Art. 10
+Art. 16, 17
+
+B
+
+112
+
+Risikokataster (Erhebungen der Kantone)
+
+SR 814.01 Art. 10 Kantone
+[BAFU]
 SR 814.012
-Art. 16
+Art. 13, 16, 17
+
+B
+
+113
+
+Abfallanlagen
+
 SR 814.01 Art. 31
 SR 814.600
 Art. 4, 6
@@ -3066,29 +3146,6 @@ Art. 5
 SR 814.41
 Art. 45a
 SR 814.01 Art. 44
-SR 814.01 Art. 44
-SR 814.318.142.1
-Art. 39
-SR 814.01 Art. 44
-SR 814.318.142.1
-Art. 27
-SR 814.01 Art. 44
-
-BAFU
-
-B
-
-112
-
-Kantone
-[BAFU]
-
-B
-
-113
-
-Kantone
-[BAFU]
 
 A
 
@@ -3096,9 +3153,12 @@ X
 
 114
 
-Risikokataster
-(Erhebungen der Kantone)
-Abfallanlagen
+Antennenkataster der
+Anlagen der öffentlichen
+Mobilfunknetze
+Gesamtschweizerische
+Datensammlung zur
+Störfallverordnung
 
 Kataster der belasteten
 Standorte
@@ -3113,47 +3173,11 @@ Standorte im Bereich
 des öffentlichen Verkehrs
 Lärmbelastungskarten –
 nationale Übersicht
-Nationales Beobachtungsnetz für Luftfremdstoffe
-(NABEL)
-Kantonale Erhebungen der
-Luftbelastung (Messnetze)
-Nationale Karten über die
-Luftbelastung
-Ergebnisse Nationale
-Beobachtung Bodenbelastung (NABO)
 
 28
 
-Identifikator
-
-SR 784.10
-Art. 24 f.
-
-Download-Dienst
-
-Antennenkataster der
-Anlagen der öffentlichen
-Mobilfunknetze
-Datensammlung des
-Bundesamtes zur Störfallverordnung
-
-Zugangsberechtigungsstufe
-
-Zuständige
-Stelle
-(SR 510.62
-Art. 8 Abs. 1)
-[Fachstelle des
-Bundes]
-
-ÖREB Kataster
-
-Rechtsgrundlage
-
-Georeferenzdaten
-
-Bezeichnung
-
+Kantone
+[BAFU]
 Kantone
 [BAFU]
 
@@ -3204,6 +3228,48 @@ A
 
 120
 
+510.620
+
+Geoinformationsverordnung
+
+Download-Dienst
+
+Identifikator
+
+SR 814.01 Art. 44
+SR 814.318.142.1
+Art. 39
+Kantonale Erhebungen der SR 814.01 Art. 44
+Luftbelastung (Messnetze) SR 814.318.142.1
+Art. 27
+Nationale Karten über die SR 814.01 Art. 44
+Luftbelastung
+SR 814.01 Art. 44
+Ergebnisse Nationale
+Beobachtung BodenSR 814.12 Art. 3
+belastung (NABO)
+SR 814.01 Art. 44
+Ergebnisse Kantonale
+Überwachung BodenSR 814.12 Art. 4
+belastung
+Lärmbelastungskataster
+SR 814.01 Art. 44
+für Eisenbahnanlagen
+SR 814.41
+Art. 37, 45
+
+Zugangsberechtigungsstufe
+
+Nationales Beobachtungsnetz für Luftfremdstoffe
+(NABEL)
+
+Zuständige
+Stelle
+(SR 510.62
+Art. 8 Abs. 1)
+[Fachstelle des
+Bundes]
+
 BAFU
 
 A
@@ -3227,21 +3293,39 @@ A
 
 123
 
-SR 814.01 Art. 44 BAFU
-SR 814.12 Art. 3
+BAFU
 
 A
 
 124
 
-510.620
-
-Geoinformationsverordnung
-
-SR 814.01 Art. 44 BAV
+Kantone
 [BAFU]
-SR 814.41
-Art. 37, 45
+
+A
+
+125
+
+BAV
+[BAFU]
+
+A
+
+126
+
+ÖREB Kataster
+
+Rechtsgrundlage
+
+Georeferenzdaten
+
+Bezeichnung
+
+Register über die Freisetzung von Schadstoffen
+sowie den Transfer von
+Abfällen und von Schadstoffen in Abwasser
+Regionale Entwässerungsplanung REP
+
 SR 814.01 Art. 46 BAFU
 Abs. 2
 SR 814.017 Art. 8
@@ -3250,18 +3334,30 @@ A
 
 X
 
-126
+127
+
+SR 814.20 Art. 7 Kantone
+SR 814.201 Art. 4 [BAFU]
 
 A
 
 X
 
-127
+128
 
-SR 814.20 Art. 7
-SR 814.201 Art. 4
-SR 814.20 Art. 7
-SR 814.201 Art. 5
+Kommunale Entwässerungsplanung GEP
+
+SR 814.20 Art. 7 Kantone
+SR 814.201 Art. 5 [BAFU]
+
+A
+
+X
+
+129
+
+Gewässerschutzbereiche
+
 SR 814.20 Art. 19
 SR 814.201
 Art. 29, 30,
@@ -3276,25 +3372,6 @@ Art. 21
 SR 814.201
 Art. 29, 30
 Anhang 4
-SR 814.20 Art. 57
-
-Kantone
-[BAFU]
-
-A
-
-X
-
-128
-
-Kantone
-[BAFU]
-
-A
-
-X
-
-129
 
 Kantone
 [BAFU]
@@ -3305,60 +3382,9 @@ X
 
 130
 
-Kommunale Entwässerungsplanung GEP
-Gewässerschutzbereiche
-
 Grundwasserschutzzonen
 
 Grundwasserschutzareale
-
-Wasserqualität
-(Erhebungen von
-gesamtschweizerischem
-Interesse)
-Wasserqualität (weitere
-Erhebungen)
-Hydrologische Verhältnisse (Erhebungen von
-gesamtschweizerischem
-Interesse)
-Hydrologische Verhältnisse (weitere Erhebungen)
-
-Identifikator
-
-A
-
-Download-Dienst
-
-SR 814.01 Art. 44 Kantone
-SR 814.12 Art. 4 [BAFU]
-
-Zugangsberechtigungsstufe
-
-Ergebnisse Kantonale
-Überwachung Bodenbelastung
-Lärmbelastungskataster
-für Eisenbahnanlagen
-Register über die Freisetzung von Schadstoffen
-sowie den Transfer von
-Abfällen und von Schadstoffen in Abwasser
-Regionale Entwässerungsplanung REP
-
-Zuständige
-Stelle
-(SR 510.62
-Art. 8 Abs. 1)
-[Fachstelle des
-Bundes]
-
-ÖREB Kataster
-
-Rechtsgrundlage
-
-Georeferenzdaten
-
-Bezeichnung
-
-125
 
 Kantone
 [BAFU]
@@ -3382,36 +3408,6 @@ X
 
 132
 
-A
-
-X
-
-133
-
-BAFU
-
-SR 814.20 Art. 58 Kantone
-[BAFU]
-SR 814.20 Art. 57 BAFU
-SR 721.100
-Art. 13
-SR 814.20 Art. 58 Kantone
-[BAFU]
-SR 721.100
-Art. 14
-
-B
-A
-
-A
-
-134
-X
-
-135
-
-136
-
 29
 
 510.620
@@ -3420,16 +3416,16 @@ Download-Dienst
 
 Identifikator
 
-Trinkwasserversorgung
+Wasserqualität
 (Erhebungen von
 gesamtschweizerischem
 Interesse)
-Trinkwasserversorgung
-(weitere Erhebungen)
-Inventar über Grundwasservorkommen und
-Wasserversorgungsanlagen
-Inventar der bestehenden
-Wasserentnahmen
+Wasserqualität (weitere
+Erhebungen)
+Hydrologische Verhältnisse (Erhebungen von
+gesamtschweizerischem
+Interesse)
+Hydrologische Verhältnisse (weitere Erhebungen)
 
 SR 814.20 Art. 57 BAFU
 
@@ -3437,14 +3433,25 @@ A
 
 X
 
-137
+133
 
 SR 814.20 Art. 58 Kantone
 [BAFU]
-SR 814.20 Art. 58 Kantone
-[BAFU]
+SR 814.20 Art. 57 BAFU
+SR 721.100
+Art. 13
 
 B
+
+Trinkwasserversorgung
+(Erhebungen von
+gesamtschweizerischem
+Interesse)
+Trinkwasserversorgung
+(weitere Erhebungen)
+Grundwasservorkommen
+Inventar der bestehenden
+Wasserentnahmen
 
 Grundwasseraustritte,
 -fassungen und
@@ -3458,40 +3465,8 @@ für Haupt- und übrige
 Strassen
 Lärmempfindlichkeitsstufen (in Nutzungszonen)
 Verzeichnis der bewilligten Freisetzungsversuche
-Landwirtschaftlicher
-Produktionskataster
-
-Register Ursprungsbezeichnungen (GUB) und
-geografische Angaben
-(GGA)
-Rebbaukataster
 
 30
-
-SR 721.80
-Art. 29a
-SR 814.20 Art. 82
-SR 814.201
-Art. 36, 40
-SR 814.201
-Art. 30
-SR 814.41
-Art. 37, 45
-SR 814.01 Art. 41
-SR 814.41
-Art. 37, 45
-SR 814.01 Art. 44
-SR 814.41
-Art. 37, 45
-SR 814.01 Art. 44
-SR 814.41
-Art. 43
-SR 814.911
-Art. 56 Abs. 1
-SR 910.1 Art. 4
-und 178 Abs. 5
-SR 912.1 Art. 1
-und 5
 
 Zuständige
 Stelle
@@ -3514,6 +3489,50 @@ Militärische Organisation und Verwaltung
 
 A
 
+SR 814.20 Art. 58 Kantone
+[BAFU]
+SR 721.100
+Art. 14
+SR 814.20 Art. 57 BAFU
+
+A
+
+SR 814.20 Art. 58 Kantone
+[BAFU]
+SR 814.20 Art. 58 Kantone
+[BAFU]
+
+B
+
+SR 721.80
+Art. 29a
+SR 814.20 Art. 82
+SR 814.201
+Art. 36, 40
+SR 814.20 Art. 58
+SR 814.201
+Art. 30
+
+A
+
+A
+
+134
+X
+
+135
+
+136
+
+X
+
+137
+
+138
+X
+
+139
+
 Kantone
 [BAFU]
 
@@ -3523,21 +3542,42 @@ Kantone
 [BAFU]
 
 A
+
+SR 814.41
+Art. 37, 45
+SR 814.01 Art. 41
+SR 814.41
+Art. 37, 45
+SR 814.01 Art. 44
 
 ASTRA
 [BAFU]
 
 A
 
+142
+
 VBS
 [BAFU]
 
 A
 
+143
+
+SR 814.41
+Art. 37, 45
+SR 814.01 Art. 44
+SR 814.41
+Art. 43
+SR 814.911
+Art. 56 Abs. 1
+
 Kantone
 [BAFU]
 
 A
+
+144
 
 Kantone
 [BAFU]
@@ -3546,31 +3586,39 @@ BAFU
 X
 
 A
-
-138
-X
-
-139
+A
 
 140
 
 X
 
+X
+
 141
-142
-
-X
-
-143
-
-144
-
-X
-
-A
 
 145
 147
+
+510.620
+
+Zuständige
+Stelle
+(SR 510.62
+Art. 8 Abs. 1)
+[Fachstelle des
+Bundes]
+
+Download-Dienst
+
+Identifikator
+
+Landwirtschaftlicher
+Produktionskataster
+
+SR 910.1 Art. 4
+und 178 Abs. 5
+SR 912.1 Art. 1
+und 5
 
 BLW
 
@@ -3579,6 +3627,11 @@ A
 X
 
 149
+
+Register Ursprungsbezeichnungen (GUB) und
+geografische Angaben
+(GGA)
+Rebbaukataster
 
 SR 910.1 Art. 16 BLW
 SR 910.12 Art. 13
@@ -3593,21 +3646,6 @@ SR 910.1 Art. 61, Kantone
 178 Abs. 5
 [BLW]
 SR 916.140 Art. 4
-
-A
-
-X
-
-151
-
-510.620
-
-Download-Dienst
-
-Identifikator
-
-Hanglagen
-
 SR 910.1 Art. 178 BLW
 Abs. 5
 SR 910.13
@@ -3617,10 +3655,13 @@ A
 
 X
 
-152
+151
 
-Landwirtschaftliche
-Kulturflächen
+A
+
+X
+
+152
 
 SR 910.1
 Art. 178 Abs. 5
@@ -3638,22 +3679,6 @@ SR 921.0
 Art. 10 Abs. 2, 13
 SR 921.01
 Art. 12a
-SR 921.0
-Art. 17
-SR 921.0 Art. 20
-Abs. 4
-SR 921.01 Art. 41
-SR 921.0 Art. 20
-SR 921.01 Art. 18
-Abs. 2
-SR 921.0
-Art. 33, 34
-SR 921.01
-Art. 37a
-SR 921.0
-Art. 33, 34
-SR 921.01
-Art. 37a
 
 Kantone
 [BLW]
@@ -3666,7 +3691,7 @@ X
 
 Kantone
 [BLW]
-BLV28
+BLV29
 
 A
 
@@ -3674,31 +3699,57 @@ X
 
 154
 
+Kantone
+[BAFU]
+
+X
+
+A
+
+X
+
+157
+
+Waldabstandslinien
+
+SR 921.0 Art. 17
+
+Kantone
+[BAFU]
+
+X
+
+A
+
+X
+
+159
+
+Waldreservate
+
+SR 921.0 Art. 20 Kantone
+Abs. 4
+[BAFU]
+SR 921.01 Art. 41
+
+A
+
+X
+
+160
+
+Hanglagen
+
+Landwirtschaftliche
+Kulturflächen
+
 Gebietsüberwachung
 Schadorganismen
 Meldepflichtige
 Tierseuchen
-statische Waldgrenze
+Statische Waldgrenzen
 
-Waldabstandslinien
-Waldreservate
-
-Forstliche Planung
-(Standortverhältnisse,
-Waldfunktionen)
-Schweizerisches Landesforstinventar
-(Grundlagen)
-Schweizerisches Landesforstinventar
-(Ergebnisbericht)
-
-28
-
-Zuständige
-Stelle
-(SR 510.62
-Art. 8 Abs. 1)
-[Fachstelle des
-Bundes]
+29
 
 ÖREB Kataster
 
@@ -3716,35 +3767,50 @@ A
 
 155
 
-Kantone
-[BAFU]
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst.
 
-X
+31
 
-A
+510.620
 
-X
+Zuständige
+Stelle
+(SR 510.62
+Art. 8 Abs. 1)
+[Fachstelle des
+Bundes]
 
-157
+Download-Dienst
 
-Kantone
-[BAFU]
-Kantone
-[BAFU]
+Identifikator
 
-X
+Forstliche Planung
+(Standortverhältnisse,
+Waldfunktionen)
 
-A
-
-X
-
-159
-
-A
-
-X
-
-160
+SR 921.0 Art. 20
+SR 921.01 Art. 18
+Abs. 2
+SR 921.0
+Art. 33, 34
+SR 921.01
+Art. 37a
+SR 921.0
+Art. 33, 34
+SR 921.01
+Art. 37a
+SR 921.0
+Art. 33, 34
+SR 921.01
+Art. 37a
+SR 921.0 Art. 36
+SR 721.100 Art. 6
+SR 921.01 Art. 15
+Abs. 1 Bst. c
+SR 721.100.1
+Art. 21, 27 Abs. 1
+Bst. c
 
 Kantone
 [BAFU]
@@ -3769,15 +3835,6 @@ A
 
 164
 
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst.
-
-31
-
-510.620
-
-Militärische Organisation und Verwaltung
-
 WSL
 [BAFU]
 
@@ -3792,12 +3849,28 @@ A
 
 166
 
-Kantone
-[BAFU]
+SR 921.0 Art. 36 Kantone
+SR 721.100 Art. 6 [BAFU]
+SR 921.01 Art. 15
+Abs. 1 Bst. b
+SR 721.100.1
+Art. 21, 27 Abs. 1
+Bst. b
 
 A
 
 167
+
+SR 922.0
+Art. 3, 11
+SR 922.0 Art. 7
+Abs. 3
+SR 922.27
+Art. 1, 2
+SR 922.0
+Art. 11
+SR 922.31
+Art. 1 ff
 
 Kantone
 [BAFU]
@@ -3823,6 +3896,60 @@ X
 
 170
 
+Schweizerisches Landesforstinventar
+(Grundlagen)
+Schweizerisches Landesforstinventar
+(Ergebnisbericht)
+Langfristige WaldÖkosystemforschung und
+Sanasilva-Inventur
+Gefahrenkarten
+
+Gefahrenkataster
+(Ereigniskataster)
+
+Jagdbanngebiete kantonal
+Steinbockkolonien
+
+Bundesinventar der
+Eidg. Jagdbanngebiete
+(inkl. Routennetz)
+
+32
+
+ÖREB Kataster
+
+Rechtsgrundlage
+
+Georeferenzdaten
+
+Bezeichnung
+
+Zugangsberechtigungsstufe
+
+Militärische Organisation und Verwaltung
+
+510.620
+
+Zuständige
+Stelle
+(SR 510.62
+Art. 8 Abs. 1)
+[Fachstelle des
+Bundes]
+
+Download-Dienst
+
+Identifikator
+
+Bundesinventar der
+Wasser- und Zugvogelreservate von internationaler und nationaler
+Bedeutung
+Vogelreservate kantonal
+
+SR 922.0 Art. 11
+SR 922.32
+Art. 1 ff.
+
 BAFU
 
 A
@@ -3835,7 +3962,8 @@ Kantone
 [BAFU]
 Kantone
 [BAFU]
-BABS
+BAZL
+[BAFU]
 
 A
 
@@ -3849,191 +3977,9 @@ X
 
 174
 
-C
-
-X
-
-175
-
-BAZL
-[BAFU]
-
 A
 
-Gefahrenkarten
-
-Gefahrenkataster
-
-Jagdbanngebiete kantonal
-Steinbockkolonien
-
-Bundesinventar der
-Eidg. Jagdbanngebiete
-(inkl. Routennetz)
-Bundesinventar der
-Wasser- und Zugvogelreservate von internationaler und nationaler
-Bedeutung
-Vogelreservate kantonal
-Fischschongebiete
-Netzwerkstrukturen
-POLYCOM
-Lärmbelastungskataster
-für zivile Flugplätze
-
-32
-
-SR 922.0 Art. 11
-Abs. 4
-SR 923 Art. 4
-Abs. 3
-SR 520.19,
-Art. 4
-SR 814.41
-Art. 37, 45
-SR 814.01 Art. 44
-
-Identifikator
-
-SR 921.0
-Art. 33, 34
-SR 921.01
-Art. 37a
-SR 921.0 Art. 36
-SR 721.100 Art. 6
-SR 921.01
-Art. 15 ff.
-SR 721.100.1
-Art. 21, 27
-SR 921.0 Art. 36
-SR 721.100 Art. 6
-SR 921.01
-Art. 15 ff.
-SR 721.100.1
-Art. 21, 27
-SR 922.0
-Art. 3, 11
-SR 922.0 Art. 7
-Abs. 3
-SR 922.27
-Art. 1, 2
-SR 922.0
-Art. 11
-SR 922.31
-Art. 1 ff
-SR 922.0 Art. 11
-SR 922.32
-Art. 1 ff.
-
-Download-Dienst
-
-Langfristige WaldÖkosystemforschung und
-Sanasilva-Inventur
-
-Zugangsberechtigungsstufe
-
-Zuständige
-Stelle
-(SR 510.62
-Art. 8 Abs. 1)
-[Fachstelle des
-Bundes]
-
-ÖREB Kataster
-
-Rechtsgrundlage
-
-Georeferenzdaten
-
-Bezeichnung
-
 176
-
-Lärmbelastungskataster
-SR 814.41
-für militärische Waffen-,
-Art. 37, 45
-Schiess- und Übungsplätze SR 814.01 Art. 44
-Zonenpläne für die NotSR 732.2
-fallplanung in der UmgeArt. 1 ff.
-bung der Kernanlagen
-Übereinkommen zum
-SR 0.451.41
-Schutz des Kultur- und
-Naturgutes der Welt
-(UNESCO-Welterbe
-Kulturstätten)
-Statistischer Atlas der
-SR 510.62 Art. 22
-Schweiz
-SR 510.626
-Art. 23
-Amtliches Ortschaftenver- SR 510.625
-zeichnis mit Postleitzahl
-Art. 24
-und Perimeter
-Radondatenbank
-SR 814.501
-Art. 118a
-StromversorgungsSR 734.7
-sicherheit: Netzgebiete
-Art. 5 Abs. 1
-Kantonale AusnahSR 741.11
-metransportrouten
-Art. 78 ff.
-Rodungen und RodungsSR 921.0
-ersatz
-Art. 5, 7
-SR 921.01
-Art. 7, 8
-Bundesinventar der
-SR 451
-Trockenwiesen und
-Art. 18a
--weiden von nationaler
-SR 451.37
-Bedeutung
-Art. 1 ff.
-Pärke von nationaler
-SR 451
-Bedeutung
-Art. 23e–23h
-Kantonales Inventar der
-SR 520.31 Art. 2
-Kulturgüter von regionaler
-und lokaler Bedeutung
-SR 451
-Kantonales Inventar der
-Art. 18a, 18b
-Trockenwiesen und
--weiden von nationaler,
-SR 451.37 Art. 4
-regionaler und lokaler
-Bedeutung
-
-Identifikator
-
-Zugangsberechtigungsstufe
-
-Zuständige
-Stelle
-(SR 510.62
-Art. 8 Abs. 1)
-[Fachstelle des
-Bundes]
-
-ÖREB Kataster
-
-Rechtsgrundlage
-
-Georeferenzdaten
-
-Bezeichnung
-
-Download-Dienst
-
-510.620
-
-Geoinformationsverordnung
 
 VBS
 [BAFU]
@@ -4050,6 +3996,8 @@ X
 
 178
 
+SR 0.451.41
+
 BAK
 
 A
@@ -4057,6 +4005,13 @@ A
 X
 
 179
+
+SR 510.62
+Art. 22 ff.
+SR 510.626
+Art. 23
+SR 510.625
+Art. 24
 
 BFS
 
@@ -4066,16 +4021,74 @@ swisstopo
 
 A
 
+SR 814.501
+Art. 118a
+SR 734.7
+Art. 5 Abs. 1
+SR 741.11
+Art. 78 ff.
+
 Kantone
 [BAG]
 Kantone
 [ElCom]
 Kantone
 [ASTRA]
+
+B
+
+SR 921.0
+Art. 5, 7
+SR 921.01
+Art. 7, 8
+
 Kantone
 [BAFU]
 
-B
+SR 922.0 Art. 11
+Abs. 4
+Fischschongebiete
+SR 923 Art. 4
+Abs. 3
+Lärmbelastungskataster
+SR 814.41
+für zivile Flugplätze
+Art. 37, 45
+SR 814.01 Art. 44
+Lärmbelastungskataster
+SR 814.41
+für militärische Waffen-,
+Art. 37, 45
+Schiess- und Übungsplätze SR 814.01 Art. 44
+Zonenpläne für die NotSR 732.33
+fallplanung in der UmgeArt. 3–5, Anbung der Kernanlagen
+hang 2
+Übereinkommen zum
+Schutz des Kultur- und
+Naturgutes der Welt
+(UNESCO-Welterbe
+Kulturstätten)
+Statistischer Atlas der
+Schweiz
+
+Amtliches Ortschaftenverzeichnis mit Postleitzahl
+und Perimeter
+Radondatenbank
+Stromversorgungssicherheit: Netzgebiete
+Kantonale Ausnahmetransportrouten
+Rodungen und Rodungsersatz
+
+ÖREB Kataster
+
+Rechtsgrundlage
+
+Georeferenzdaten
+
+Bezeichnung
+
+Zugangsberechtigungsstufe
+
+Geoinformationsverordnung
 
 180
 
@@ -4100,36 +4113,6 @@ A
 
 185
 
-BAFU
-
-A
-
-Kantone
-[BAFU]
-Kantone
-[BABS]
-
-A
-
-187
-
-A
-
-188
-
-Kantone
-[BAFU]
-
-A
-
-X
-
-X
-
-186
-
-189
-
 33
 
 510.620
@@ -4145,34 +4128,76 @@ Download-Dienst
 
 Identifikator
 
+Bundesinventar der
+Trockenwiesen und
+-weiden von nationaler
+Bedeutung
+
+SR 451
+Art. 18a
+SR 451.37
+Art. 1 ff.
+SR 451
+Art. 23e–23h
+SR 520.31 Art. 2
+
+BAFU
+
+A
+
+X
+
+186
+
+Kantone
+[BAFU]
+Kantone
+[BABS]
+
+A
+
+187
+
+A
+
+188
+
+Pärke von nationaler
+Bedeutung
+Kantonales Inventar der
+Kulturgüter von regionaler
+und lokaler Bedeutung
+Kantonales Inventar der
+Trockenwiesen und
+-weiden von nationaler,
+regionaler und lokaler
+Bedeutung
 Gewässerraum
 
-SR 814.20
-Art. 36a
-SR 814.201
-Art. 41a, 41b
-SR 814.20
-Art. 38a
-SR 814.201
-Art. 41d
-SR 814.20
-Art. 83b
-SR 814.201
-Art. 41f, 42b
-SR 923.01 Art. 9b
-SR 721.101
-Art. 2, 3 Abs. 2,
-22, 24
-SR 721.101.1
-Art. 2929
-SR 721.101
-Art. 2, 23, 2430
-SR 922.01
-Art. 4bis
-SR 510.625
-Art. 26a
-SR 510.625
-Art. 26c
+ÖREB Kataster
+
+Rechtsgrundlage
+
+Georeferenzdaten
+
+Bezeichnung
+
+Zugangsberechtigungsstufe
+
+Militärische Organisation und Verwaltung
+
+SR 451
+Art. 18a, 18b
+SR 451.37 Art. 4
+
+Kantone
+[BAFU]
+
+A
+
+X
+
+189
 
 Kantone
 [BAFU]
@@ -4205,11 +4230,38 @@ X
 
 193
 
+Stauanlagen unter
+kantonaler Aufsicht
+Ruhezonen für Wildtiere
+(inkl. Routennetz)
+
+SR 814.20
+Art. 36a
+SR 814.201
+Art. 41a, 41b
+SR 814.20
+Art. 38a
+SR 814.201
+Art. 41d
+SR 814.20
+Art. 83b
+SR 814.201
+Art. 41f, 42b
+SR 923.01 Art. 9b
+SR 721.101
+Art. 2, 3 Abs. 2,
+22, 24
+SR 721.101.1
+Art. 2930
+SR 721.101
+Art. 2, 23, 2431
+SR 922.01
+Art. 4ter
+
 Kantone
 [BFE]
 Kantone
 [BAFU]
-swisstopo
 
 A
 
@@ -4223,23 +4275,17 @@ X
 
 195
 
-X
+Amtliches Verzeichnis
+der Strassen
+
+SR 510.625
+Art. 26a
 
 A
 
 X
 
 196
-
-swisstopo
-
-X
-
-A
-
-X
-
-197
 
 Planung der Revitalisierungen von Gewässern
 
@@ -4248,19 +4294,344 @@ Wasserkraft
 
 Stauanlagen unter Bundesaufsicht
 
-Stauanlagen unter
-kantonaler Aufsicht
-Ruhezonen für Wildtiere
-(inkl. Routennetz)
-Amtliches Verzeichnis
-der Strassen
-Amtliches Verzeichnis
-der Gebäudeadressen
-
-29
 30
+31
 
 34
+
+swisstopo
+
+X
+
+192
+
+Die Verweise wurden in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) angepasst.
+Die Verweise wurden in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) angepasst.
+
+510.620
+
+Geoinformationsverordnung
+
+Amtliches Verzeichnis
+der Gebäudeadressen
+Sachplan Asyl
+
+SR 510.625
+Art. 26c
+SR 142.31
+Art. 95a ff.
+SR 700.1
+Art. 14 ff.
+
+swisstopo
+
+Nutzungseinschränkungen
+bei belasteten Böden
+
+X
+
+197
+
+SEM
+[ARE]
+
+A
+
+X
+
+198
+
+SR 814.01
+Art. 34 Abs. 2
+SR 814.12
+Art. 9 Abs. 2,
+Art. 10 Abs. 1
+
+Kantone
+[BAFU]
+
+A
+
+X
+
+199
+
+Landeskarten mit Schneesportthematik
+
+SR 922.01
+Art. 4ter Abs. 4
+
+swisstopo
+[BAFU]
+
+A
+
+X
+
+200
+
+Hindernisbegrenzungsflächen-Kataster für
+Militärflugplätze
+
+SR 510.10
+Art. 126
+
+VBS
+
+A
+
+Wohnungsinventar und
+Zweitwohnungsanteil
+
+SR 702.1 Art. 2
+Abs. 4
+
+ARE
+
+A
+
+Richtfunkverbindungen
+
+SR 784.10
+Art. 24f, Art 25
+Abs. 1
+
+BAKOM
+
+A
+
+203
+
+Datensammlung zur
+Störfallverordnung im
+Bereich Nationalstrassen
+
+SR 814.01 Art. 10 ASTRA
+[BAFU]
+SR 814.012
+Art. 16, 17
+
+B
+
+204
+
+Datensammlung zur
+Störfallverordnung im
+Bereich Eisenbahnanlagen
+
+SR 814.01 Art. 10 BAV
+[BAFU]
+SR 814.012
+Art. 16, 17
+
+B
+
+205
+
+Datensammlung zur
+Störfallverordnung im
+Bereich Rohrleitungsanlagen
+
+SR 814.01 Art. 10 BFE
+[BAFU]
+SR 814.012
+Art. 16, 17
+
+B
+
+206
+
+Datensammlung zur
+Störfallverordnung im
+Bereich militärische
+Anlagen
+
+SR 814.01 Art. 10 VBS
+[BAFU]
+SR 814.012
+Art. 16, 17
+
+B
+
+207
+
+X
+
+ÖREB Kataster
+
+A
+
+Georeferenzdaten
+
+Identifikator
+
+Zuständige
+Stelle
+(SR 510.62
+Art. 8 Abs. 1)
+[Fachstelle des
+Bundes]
+
+Download-Dienst
+
+Rechtsgrundlage
+
+Zugangsberechtigungsstufe
+
+Bezeichnung
+
+201
+
+X
+
+202
+
+35
+
+510.620
+
+Militärische Organisation und Verwaltung
+
+208
+
+Datensammlung zur
+Störfallverordnung im
+Bereich ziviler Flugplätze
+
+SR 814.01 Art. 10 BAZL
+[BAFU]
+SR 814.012
+Art. 16, 17
+
+B
+
+209
+
+Lage und angrenzende
+Bereiche gemäss Störfallverordnung (Erhebungen
+der Kantone)
+
+SR 814.01 Art. 10 Kantone
+[BAFU]
+SR 814.012
+Art. 13
+
+A
+
+210
+
+Lage und angrenzende
+Bereiche gemäss Störfallverordnung im Bereich
+Nationalstrassen
+
+SR 814.01 Art. 10 ASTRA
+[BAFU]
+SR 814.012
+Art. 20
+
+A
+
+211
+
+Lage und angrenzende
+Bereiche gemäss Störfallverordnung im Bereich
+Eisenbahnanlagen
+
+SR 814.01 Art. 10 BAV
+[BAFU]
+SR 814.012
+Art. 20
+
+A
+
+212
+
+Lage und angrenzende
+Bereiche gemäss Störfallverordnung im Bereich
+Rohrleitungsanlagen
+
+SR 814.01 Art. 10 BFE
+[BAFU]
+SR 814.012
+Art. 20
+
+A
+
+213
+
+Lage und angrenzende
+Bereiche gemäss Störfallverordnung im Bereich
+militärische Anlagen
+
+SR 814.01 Art. 10 VBS
+[BAFU]
+SR 814.012
+Art. 20
+
+A
+
+214
+
+Lage und angrenzende
+Bereiche gemäss Störfallverordnung im Bereich
+geschützte militärische
+Anlagen im Sinne des
+Bundesgesetzes über den
+Schutz militärischer
+Anlagen
+
+SR 510.518 Art. 1 VBS
+SR 814.01 Art. 10 [BAFU]
+SR 814.012
+Art. 20
+
+C
+
+215
+
+Lage und angrenzende
+Bereiche gemäss Störfallverordnung im Bereich
+ziviler Flugplätze
+
+SR 814.01 Art. 10 BAZL
+[BAFU]
+SR 814.012
+Art. 20
+
+A
+
+216
+
+Identifikator
+
+C
+
+Download-Dienst
+
+SR 510.518 Art. 1 VBS
+SR 814.01 Art. 10 [BAFU]
+SR 814.012
+Art. 16, 17
+
+Zugangsberechtigungsstufe
+
+Datensammlung zur
+Störfallverordnung im
+Bereich geschützte militärische Anlagen im Sinne
+des Bundesgesetzes über
+den Schutz militärischer
+Anlagen
+
+36
+
+Zuständige
+Stelle
+(SR 510.62
+Art. 8 Abs. 1)
+[Fachstelle des
+Bundes]
 
 ÖREB Kataster
 
@@ -4270,17 +4641,6 @@ Georeferenzdaten
 
 Bezeichnung
 
-Zugangsberechtigungsstufe
-
-Militärische Organisation und Verwaltung
-
-192
-
-Die Verweise wurden in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
-18. Juni 2004 (SR 170.512) angepasst.
-Die Verweise wurden in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
-18. Juni 2004 (SR 170.512) angepasst.
-
 Geoinformationsverordnung
 
 510.620
@@ -4289,16 +4649,16 @@ Anhang 2
 
 Änderungen bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…31
+…32
 
-31
+32
 
 Die Änderungen können unter AS 2008 2809 konsultiert werden.
 
-35
+37
 
 510.620
 
-36
+38
 
 Militärische Organisation und Verwaltung
