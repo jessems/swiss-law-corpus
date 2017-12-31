@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/125118/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/125126/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.04.2017)
+vom 22.02.1995 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -1243,8 +1243,8 @@ Inkrafttreten
 01.02.2001
 01.01.2002
 01.01.2002
-01.01.2002
 01.08.2001
+01.01.2002
 01.01.2001
 01.01.2002
 01.01.2002
@@ -1557,8 +1557,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 aufgehoben
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2442,6 +2442,8 @@ Beschluss
 08.02.2017
 08.02.2017
 15.02.2017
+20.09.2017
+13.12.2017
 
 154.21
 Inkrafttreten
@@ -2480,6 +2482,8 @@ Inkrafttreten
 01.04.2017
 01.04.2017
 01.04.2017
+01.01.2018
+01.01.2018
 
 Element
 Anhang 02C
@@ -2517,8 +2521,12 @@ Anhang 04A
 Anhang 07
 Anhang 09
 Anhang 10
+Anhang 05A
+Anhang 03
 
 Änderung
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2591,6 +2599,8 @@ BAG-Fundstelle
 17-006
 17-006
 17-011
+17-046
+17-071
 
 154.21
 
@@ -3232,8 +3242,8 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2014
-01.01.2016
 01.03.2016
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.1996
@@ -3580,6 +3590,7 @@ BAG-Fundstelle
 31
 Element
 Anhang 03
+Anhang 03
 Anhang 04A
 Anhang 04A
 Anhang 04A
@@ -3614,8 +3625,7 @@ Anhang 05A
 Anhang 05A
 Anhang 05A
 Anhang 05A
-Anhang 05B
-Anhang 05B
+Anhang 05A
 Anhang 05B
 Anhang 05B
 Anhang 05B
@@ -3628,6 +3638,7 @@ Anhang 05B
 154.21
 Beschluss
 04.11.2015
+13.12.2017
 25.10.1995
 20.10.1999
 25.10.2000
@@ -3662,6 +3673,7 @@ Beschluss
 23.05.2012
 11.12.2013
 11.12.2013
+20.09.2017
 20.12.1995
 24.04.1996
 20.11.1996
@@ -3670,11 +3682,10 @@ Beschluss
 22.01.2003
 26.02.2003
 20.10.2004
-17.05.2006
-25.10.2006
 
 Inkrafttreten
 01.01.2016
+01.01.2018
 01.01.1996
 01.01.2000
 01.01.2001
@@ -3709,6 +3720,7 @@ Inkrafttreten
 01.08.2012
 01.03.2014
 01.03.2014
+01.01.2018
 01.03.1996
 01.07.1996
 01.01.1997
@@ -3717,8 +3729,6 @@ Inkrafttreten
 01.04.2003
 01.05.2003
 01.01.2005
-01.01.2007
-01.11.2006
 
 Änderung
 Inhalt geändert
@@ -3769,6 +3779,7 @@ Inhalt geändert
 
 BAG-Fundstelle
 15-91
+17-071
 95-102
 99-90
 00-110
@@ -3803,6 +3814,7 @@ BAG-Fundstelle
 12-45
 14-15
 14-15
+17-046
 96-10
 96-35
 97-1
@@ -3811,8 +3823,6 @@ BAG-Fundstelle
 03-19
 03-31
 04-84
-06-66
-06-114
 
 154.21
 Element
@@ -3822,6 +3832,8 @@ Anhang 05B
 Anhang 05B
 Anhang 05B
 Anhang 05B
+Anhang 05B
+Anhang 05B
 Anhang 05C
 Anhang 05C
 Anhang 05C
@@ -3855,8 +3867,6 @@ Anhang 07
 Anhang 07
 Anhang 07
 Anhang 07
-Anhang 08
-Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -3864,6 +3874,8 @@ Anhang 08
 
 32
 Beschluss
+17.05.2006
+25.10.2006
 20.08.2008
 12.08.2009
 11.01.2012
@@ -3907,10 +3919,10 @@ Beschluss
 21.01.1998
 24.06.1998
 14.10.1998
-17.03.2004
-20.10.2004
 
 Inkrafttreten
+01.01.2007
+01.11.2006
 01.11.2008
 01.11.2009
 01.04.2012
@@ -3954,10 +3966,10 @@ Inkrafttreten
 01.04.1998
 01.10.1998
 28.12.1998
-01.07.2004
-01.01.2005
 
 Änderung
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4001,10 +4013,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+06-66
+06-114
 08-94
 09-91
 12-15
@@ -4048,11 +4060,11 @@ BAG-Fundstelle
 98-7
 98-45
 98-74
-04-24
-04-86
 
 33
 Element
+Anhang 08
+Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -4091,6 +4103,8 @@ Anhang 10
 
 154.21
 Beschluss
+17.03.2004
+20.10.2004
 26.01.2005
 24.08.2005
 26.10.2005
@@ -4128,6 +4142,8 @@ Beschluss
 15.02.2017
 
 Inkrafttreten
+01.07.2004
+01.01.2005
 01.04.2005
 01.11.2005
 01.01.2006
@@ -4187,6 +4203,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 aufgehoben
 eingefügt
 Inhalt geändert
@@ -4202,6 +4220,8 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+04-24
+04-86
 05-11
 05-104
 05-129
@@ -5795,8 +5815,7 @@ nach Aufwand
 154.21-A3
 
 Anhang 3: Gebührentarif der Gesundheits- und Fürsorgedirektion
-(Stand 01.01.2016)
-
+(Stand 01.01.2018)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -5822,8 +5841,11 @@ Taxpunkte
 3.2
 3.3
 3.4
+3.4.1
 3.5
 3.6
+3.6.1
+3.6.2
 3.7
 3.7.1
 
@@ -5852,46 +5874,47 @@ Bewilligungen für Stellvertreterinnen und Stellvertreter von Inhaberinnen und
 Inhabern einer Berufsausübungsbewilligung
 Betriebsbewilligungen
 Bewilligungen im Heilmittelbereich
-...
+Überprüfung der gemeldeten Arzneimittel nach eigener Formel, pro Arzneimittel
+…
 Bewilligungen im Betäubungsmittelbereich
+Betäubungsmittel-Rezeptblöcke, pro Stück
+Betäubungsmittel-Rezeptblöcke, pro Versand
 Inspektionen
 Ordentliche Inspektionen
 a Öffentliche Apotheken
-b Spitalapotheken
-c Privatapotheken
-d Drogerien
 
-200 bis 600
+300 bis 700
 200 bis 2000
 50 bis 200
 300 bis 600
 
-200 bis 600
+300 bis 1000
 
 50 bis 200
 200 bis 600
-300 bis 600
+300 bis 700
 100 bis 250
 gebührenfrei
 30
 gebührenfrei
 200 bis 12’000
-200 bis 600
+300 bis 700
 50 bis 200
+300 bis 700
+300 bis 700
+200
 300 bis 600
-300 bis 600
-300 bis 600
+5
+20
 
-300 bis 600
-nach Zeitaufwand
-300 bis 400
-200 bis 400
+300 bis 700
 
 2
 
 154.21-A3
 
 3.7.2
+3.7.3
 4.
 4.1
 5.
@@ -5907,8 +5930,27 @@ nach Zeitaufwand
 6.2
 
 6.3
+6.4
+6.5
+6.5.1
+bis
+6.5.6
+6.6
+bis
+6.6.3
+6.7
 
+1
+2
+3
+4
+
+b Spitalapotheken und Blutlager
+c Privatapotheken
+d Drogerien
 Ausserordentliche Inspektionen
+Analyse beanstandeter Untersuchungsmuster gemäss Artikel 65 Absatz 4 der
+Verordnung vom 24. Oktober 2001 über die beruflichen Tätigkeiten im Gesundheitswesen (Gesundheitsverordnung, GesV) 1, pauschal
 Spitalamt
 Betriebsbewilligungen für Erbringer von Spital- und Rettungsleistungen
 Sozialamt
@@ -5918,37 +5960,53 @@ im Suchtbereich
 Auskünfte im Bereich der Sozialgesetzgebung gegenüber Sozialbehörden, öffentlichen und privaten Einrichtungen des Sozialwesens sowie Privatpersonen
 Entscheide über Gesuche um materielle Hilfe im Sinn von Artikel 3 Absatz 4 des
 Bundesgesetzes vom 4. Oktober 1991 über die Hilfe an Opfer von Straftaten
-(Opferhilfegesetz, OHG) 1
+2
+(Opferhilfegesetz, OHG)
 Abrechnung der Sozialhilfeaufwendungen im Lastenausgleich
 Zulassung von Besoldungskosten im Lastenausgleich
 Kantonales Laboratorium
 ...
 Kontrollen beim Vollzug des Bundesgesetzes vom 7. Oktober 1983 über den
-Umweltschutz (Umweltschutzgesetz, USG 2) sowie Beanstandungen nach der
+Umweltschutz (Umweltschutzgesetz, USG 3) sowie Beanstandungen nach der
 eidgenössischen Chemikaliengesetzgebung und der Verordnung des Bundesrates
 vom 15. Juni 2001 über Gefahrgutbeauftragte für die Beförderung gefährlicher
 Güter auf Strasse, Schiene und Gewässern (Gefahrgutbeauftragtenverordnung,
-GGBV 3)
+GGBV 4)
 Für die Lebensmittelkontrolle werden Gebühren in dem von der eidgenössischen
 Lebensmittelgesetzgebung festgesetzten Rahmen erhoben.
 ...
 …
-
-6.4
-6.5
-6.5.1
-bis
-6.5.6
-6.6
-bis
-6.6.3
-
 ...
 
-6.7
-
+...
 Kontrollgebühr für die Weinhandelskontrolle der Selbsteinkellererinnen und
 Selbsteinkellerer
+
+BSG 811.111
+SR 312.5
+SR 814.01
+SR 741.622
+
+Taxpunkte
+nach Zeitaufwand
+300 bis 500
+200 bis 500
+nach Zeitaufwand
+200
+
+300 bis 3000
+200 bis 2000
+250
+gebührenfrei
+gebührenfrei
+gebührenfrei
+gebührenfrei
+
+nach Zeitaufwand
+
+3
+
+154.21-A3
 
 6.7.1
 
@@ -5963,57 +6021,6 @@ Zusatzgebühr für ausserordentliche Kontrollen
 Nachkontrollen bei festgestellten Mängeln
 ...
 Rechtsamt
-
-1
-2
-3
-
-Taxpunkte
-nach Zeitaufwand
-300 bis 3000
-200 bis 2000
-250
-gebührenfrei
-gebührenfrei
-gebührenfrei
-gebührenfrei
-
-nach Zeitaufwand
-
-...
-
-SR 312.5
-SR 814.01
-SR 741.622
-
-100 plus 1 Rp. pro
-Liter eingekellerten
-Wein, max. CHF
-800
-100
-nach Zeitaufwand
-
-3
-
-154.21-A3
-Taxpunkte
-
-7.1
-8.
-8.1
-8.2
-8.3
-8.4
-8.5
-9.
-9.1
-9.2
-9.3
-9.4
-
-1
-2
-
 Rechtskraftbescheinigungen gegenüber Privaten, die in Erfüllung ihnen übertragener kantonaler Aufgaben verfügt haben
 Diverses
 Mitberichte und Gutachten des Sanitätskollegiums oder der Fachkommissionen
@@ -6033,8 +6040,32 @@ vorgeschrieben sind, sind von der inspizierten Person oder dem Betrieb zu tragen
 Sie bemessen sich grundsätzlich nach Zeit- und Arbeitsaufwand und können für
 die einzelnen Bereiche pauschaliert werden.
 
+7.1
+8.
+8.1
+8.2
+8.3
+8.4
+8.5
+9.
+9.1
+9.2
+9.3
+9.4
+
+1
+2
+
 BSG 860.1
 SR 943.02
+
+Taxpunkte
+100 plus 1 Rp. pro
+Liter eingekellerten
+Wein, max. CHF
+800
+100
+nach Zeitaufwand
 
 gebührenfrei
 
@@ -6626,8 +6657,7 @@ BSG 215.326.2
 
 Anhang 5A: Gebührentarif der Polizei- und Militärdirektion
 (ohne SVSA und Kapo)
-(Stand 01.03.2014)
-
+(Stand 01.01.2018)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -6637,27 +6667,9 @@ Taxpunkte
 3.
 3.1
 3.1.1
-3.1.1.1
-3.1.1.2
 
-3.1.1.3
-
-3.1.1.4
-3.1.1.5
-3.1.1.6
-3.1.1.7
 3.1.1.8
-3.1.2
-3.1.2.1
-3.1.2.2
-
-1
-2
-3
-4
-5
-6
-7
+3.1.1.9
 
 Generalsekretariat
 ...
@@ -6666,51 +6678,80 @@ Amt für Migration und Personenstand
 Abteilung Zivilstands- und Bürgerrechtsdienst
 Bürgerrechtsdienst
 Erteilung des Kantonsbürgerrechts an Schweizerinnen und Schweizer pro Gesuch
-(Art. 13 Abs.1 KBüG 1)
-Erteilung des Kantonsbürgerrechts und damit des Schweizer Bürgerrechts an ausländische Einzelpersonen mit oder ohne minderjährige Kinder pro Gesuch (Art. 13
-Abs. 1 KBüG)
-Erteilung des Kantonsbürgerrechts und damit des Schweizer Bürgerrechts an ausländische Ehepaare mit oder ohne minderjährige Kinder pro Gesuch (Art. 13 Abs. 1
+(Art. 8 Abs. 2 KBüG 1)
+Prüfung und Beurkundung des kommunalen Einbürgerungsentscheids bei bestehendem Kantonsbürgerrecht pro Gesuch (Art. 8 Abs. 1 KBüG)
+Erteilung des Kantonsbürgerrechts und damit des Schweizer Bürgerrechts an ausländische Einzelpersonen mit oder ohne minderjährige Kinder pro Gesuch (Art. 16
 KBüG)
-Erteilung des Kantonsbürgerrechts und damit des Schweizer Bürgerrechts an Ausländerinnen und Ausländer, die das Gesuch in Anwendung von Artikel 4 Absatz 2
-EbüV 2 stellen (Art. 13 Abs. 1 KBüG 3)
-...
-Entlassung aus dem Schweizer Bürgerrecht
-(Art. 42 BüG 4)
-Feststellungsverfahren Schweizer Bürgerrecht
-(Art. 49 BüG)
-Abweisung eines Einbürgerungsgesuches
-Zivilstandsdienst
-Behandlung eines Gesuches um Namensänderung (Art. 30 Abs. 1 ZGB 5)
-Bekanntgabe von Personendaten an die Behörden der Heimatgemeinde (Art. 49 Abs.
-1 ZStV 6 sowie Art. 16 Abs. 1 ZV 7)
-a auf Anfrage im Einzelfall
+Erteilung des Kantonsbürgerrechts und damit des Schweizer Bürgerrechts an ausländische Personen, die miteinander verheiratet sind oder in eingetragener Partnerschaft leben, mit oder ohne minderjährige Kinder pro Gesuch (Art. 16 KBüG)
+Erteilung des Kantonsbürgerrechts und damit des Schweizer Bürgerrechts an minderjährige Ausländerinnen und Ausländer, die sich ohne ihre Eltern einbürgern lassen
+(Art. 16 KBüG)
+Nichtigerklärung der ordentlichen Einbürgerung (Art. 36 Abs. 3 BüG 2)
+Entlassung aus dem Schweizer Bürgerrecht pro Gesuch
+(Art. 37 Abs. 1 BüG)
+Entlassung aus dem Gemeindebürgerrecht pro Gesuch (Art. 23 Abs. 1 KBüG)
+Feststellungsverfahren Schweizer Bürgerrecht pro Gesuch (Art. 44 BüG)
 
-BSG 121.1
-BSG 121.111
+3.1.1.10
+
+Abweisung des Einbürgerungsgesuchs
+
+3.1.1.11
+
+Sistierung oder Trennung des Einbürgerungsgesuchs
+Nichteintreten auf das Einbürgerungsgesuch oder Abschreibung des Einbürgerungsverfahrens
+Zivilstandsdienst
+Behandlung eines Gesuches um Namensänderung (Art. 30 Abs. 1 ZGB 3)
+
+3.1.1.1
+3.1.1.2
+3.1.1.3
+
+3.1.1.4
+
+3.1.1.5
+3.1.1.6
+3.1.1.7
+
+3.1.1.12
+3.1.2
+3.1.2.1
+
+1
+2
+3
+
 BSG 121.1
 SR 141.0
 SR 210
-SR 211.112.2
-SR 212.121
 
-275
-1100
+120
+80
+1150
 
-1650
+1725
 
-550
-
-100 bis 200
-bis 400
-200 bis 400
-100 bis 1000
-
+575
+480
+120
+120
+bis 480
+Gleiche
+Gebühr wie
+Ziff. 3.1.1.1
+bis 3.1.1.5
 kostenfrei
+240
+
+100 bis 1000
 
 2
 
 154.21-A5A
+Taxpunkte
 
+3.1.2.2
+
+3.1.2.3
 3.1.3
 3.2
 3.2.1
@@ -6718,11 +6759,17 @@ kostenfrei
 5.
 5.1
 
+Bekanntgabe von Personendaten an die Behörden der Heimatgemeinde (Art. 49 Abs.
+1 ZStV 1 sowie Art. 16 Abs. 1 ZV 2)
+a auf Anfrage im Einzelfall
 b systematische Ereignismitteilung, pro Ereignis
 c Bestandeslisten, pro Liste
+Bearbeitung von Anträgen zum Bürgerrecht nach Gemeindezusammenschlüssen pro
+Antrag (Art. 3 Abs. 2 und Art. 31 Abs. 1 KBüG)
 Die übrigen Gebühren des Zivilstandsdienstes richten sich nach der Gebührenverordnung des Bundes
 Abteilung Pass- und Identitätskartendienst
-Anbringen einer Richtigkeitsbescheinigung auf einer Ausweiskopie (Art. 15 EV AwG 1)
+3
+Anbringen einer Richtigkeitsbescheinigung auf einer Ausweiskopie (Art. 15 EV AwG )
 Erstellung einer Ausweiskopie (Art. 15 EV AwG)
 Amt für Bevölkerungsschutz, Sport und Militär
 Prüfung von Schutzraum-Baubewilligungsgesuchen nach den «Technischen Weisungen für den privaten Schutzraumbau, TWP 1984»
@@ -6772,24 +6819,22 @@ Prüfung von Schutzraum-Aufhebungsgesuchen, pro Gesuch
 5.8
 Prüfung von Schutzraumanpassungsgesuchen, pro Gesuch
 Keine Gebühren werden erhoben für den baulichen Zivilschutz betreffend Gesuche
-5.9
 von Bund, Kanton, Gemeinden, Landeskirchen, Stiftungen und privaten Heimen mit
+5.9
 mehrheitlich öffentlicher Beteiligung sowie für freiwillige Massnahmen.
-Abnahme und Betriebsgenehmigung, Kontrolle, Sperrung, teilweise Sperrung und
-5.10
-Aufhebung von stationären Sportschiessanlagen, pro Anlage
-5.11
-Betriebsgenehmigung von temporären Sportschiessanlagen, pro Anlage
-Bearbeitung von Plausibilitätsprüfungen, ab dem dritten Fall pro Zivilschutzorganisa5.12
-tion und Jahr, pro Stellungnahme
 
 1
+2
+3
 
+SR 211.112.2
+SR 212.121
 BSG 123.22
 
-Taxpunkte
+kostenfrei
 5
 100
+75
 
 15
 2
@@ -6809,6 +6854,20 @@ Taxpunkte
 180
 210
 210
+
+3
+
+154.21-A5A
+Taxpunkte
+
+5.10
+5.11
+5.12
+
+Abnahme und Betriebsgenehmigung, Kontrolle, Sperrung, teilweise Sperrung und
+Aufhebung von stationären Sportschiessanlagen, pro Anlage
+Betriebsgenehmigung von temporären Sportschiessanlagen, pro Anlage
+Bearbeitung von Plausibilitätsprüfungen, ab dem dritten Fall pro Zivilschutzorganisation und Jahr, pro Stellungnahme
 
 200
 50
@@ -8131,7 +8190,7 @@ Erwachsener ausgerichtet sind
 Mittelschulen, schriftlicher Verweis
 Berufsmaturitätsschulen für gelernte Berufsleute
 Einschreibung
-Abschlussprüfung
+…
 Duplikate von Diplomen und Ausweisen
 Berufsfachschulen, schriftlicher Verweis
 Aufnahmeverfahren Schule für Gestaltung Bern und Biel
@@ -8158,7 +8217,6 @@ Diplomprüfung
 150
 50 bis 100
 150
-250
 50 bis 100
 50 bis 100
 150

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/125118/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/125126/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.04.2017)
+du 22.02.1995 (état au 01.01.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -1294,8 +1294,8 @@ Entrée en vigueur
 01.02.2001
 01.01.2002
 01.01.2002
-01.01.2002
 01.08.2001
+01.01.2002
 01.01.2001
 01.01.2002
 01.01.2002
@@ -1609,8 +1609,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
 abrogé
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -2536,6 +2536,8 @@ Décision
 08.02.2017
 08.02.2017
 15.02.2017
+20.09.2017
+13.12.2017
 
 154.21
 Entrée en vigueur
@@ -2569,6 +2571,8 @@ Entrée en vigueur
 01.04.2017
 01.04.2017
 01.04.2017
+01.01.2018
+01.01.2018
 
 Elément
 
@@ -2606,7 +2610,11 @@ Annexe 04A
 Annexe 07
 Annexe 09
 Annexe 10
+Annexe 05A
+Annexe 03
 
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -2668,6 +2676,8 @@ Contenu modifié
 17-006
 17-006
 17-011
+17-046
+17-071
 
 154.21
 
@@ -3363,8 +3373,8 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2014
-01.01.2016
 01.03.2016
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.1996
@@ -3525,7 +3535,7 @@ Annexe 03
 Annexe 03
 Annexe 03
 Annexe 03
-Annexe 04A
+Annexe 03
 Annexe 04A
 Annexe 04A
 Annexe 04A
@@ -3570,12 +3580,12 @@ Annexe 04A
 15.12.2010
 09.11.2011
 04.11.2015
+13.12.2017
 25.10.1995
 20.10.1999
 25.10.2000
 18.09.2002
 25.06.2003
-17.09.2008
 
 Entrée en vigueur
 01.01.1997
@@ -3616,12 +3626,12 @@ Entrée en vigueur
 01.03.2011
 01.01.2012
 01.01.2016
+01.01.2018
 01.01.1996
 01.01.2000
 01.01.2001
 22.08.2002
 01.09.2003
-01.01.2009
 
 Modification
 
@@ -3710,12 +3720,12 @@ Contenu modifié
 11-5
 11-134
 15-91
+17-071
 95-102
 99-90
 00-110
 02-58
 03-70
-08-107
 
 31
 
@@ -3731,6 +3741,7 @@ Annexe 04A
 Annexe 04A
 Annexe 04A
 Annexe 04A
+Annexe 04A
 Annexe 04B
 Annexe 04B
 Annexe 04B
@@ -3753,8 +3764,7 @@ Annexe 05A
 Annexe 05A
 Annexe 05A
 Annexe 05A
-Annexe 05B
-Annexe 05B
+Annexe 05A
 Annexe 05B
 Annexe 05B
 Annexe 05B
@@ -3770,6 +3780,7 @@ Annexe 05B
 Annexe 05B
 Annexe 05B
 
+17.09.2008
 24.06.2009
 21.10.2009
 25.08.2010
@@ -3798,6 +3809,7 @@ Annexe 05B
 23.05.2012
 11.12.2013
 11.12.2013
+20.09.2017
 20.12.1995
 24.04.1996
 20.11.1996
@@ -3812,10 +3824,9 @@ Annexe 05B
 12.08.2009
 11.01.2012
 19.02.2014
-03.12.2014
-10.02.2016
 
 Entrée en vigueur
+01.01.2009
 01.09.2009
 01.01.2010
 01.11.2010
@@ -3844,6 +3855,7 @@ Entrée en vigueur
 01.08.2012
 01.03.2014
 01.03.2014
+01.01.2018
 01.03.1996
 01.07.1996
 01.01.1997
@@ -3858,8 +3870,6 @@ Entrée en vigueur
 01.11.2009
 01.04.2012
 01.05.2014
-01.02.2015
-01.04.2016
 
 Modification
 
@@ -3910,6 +3920,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+08-107
 09-71
 09-127
 10-68
@@ -3938,6 +3949,7 @@ Contenu modifié
 12-45
 14-15
 14-15
+17-046
 96-10
 96-35
 97-1
@@ -3952,8 +3964,6 @@ Contenu modifié
 09-91
 12-15
 14-29
-15-4
-16-016
 
 154.21
 
@@ -3963,6 +3973,8 @@ Elément
 
 Décision
 
+Annexe 05B
+Annexe 05B
 Annexe 05C
 Annexe 05C
 Annexe 05C
@@ -3996,8 +4008,6 @@ Annexe 07
 Annexe 07
 Annexe 07
 Annexe 07
-Annexe 08
-Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
@@ -4008,6 +4018,8 @@ Annexe 08
 Annexe 08
 Annexe 08
 
+03.12.2014
+10.02.2016
 26.02.1997
 17.09.2003
 23.03.2005
@@ -4050,10 +4062,10 @@ Annexe 08
 26.01.2005
 24.08.2005
 26.10.2005
-16.08.2006
-20.06.2007
 
 Entrée en vigueur
+01.02.2015
+01.04.2016
 01.05.1997
 01.01.2004
 01.06.2005
@@ -4096,13 +4108,13 @@ Entrée en vigueur
 01.04.2005
 01.11.2005
 01.01.2006
-01.11.2006
-01.09.2007
 
 Modification
 
 Référence ROB
 
+Contenu modifié
+Contenu modifié
 Titre modifié
 Contenu modifié
 Contenu modifié
@@ -4145,9 +4157,9 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
 
+15-4
+16-016
 97-28
 03-88
 05-25
@@ -4190,8 +4202,6 @@ Contenu modifié
 05-11
 05-104
 05-129
-06-91
-07-75
 
 33
 
@@ -4218,6 +4228,8 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
+Annexe 08
+Annexe 08
 Annexe 09
 Annexe 09
 Annexe 09
@@ -4232,6 +4244,8 @@ Annexe 09
 Annexe 10
 Annexe 10
 
+16.08.2006
+20.06.2007
 29.10.2008
 29.10.2008
 14.10.2009
@@ -4264,6 +4278,8 @@ Annexe 10
 15.02.2017
 
 Entrée en vigueur
+01.11.2006
+01.09.2007
 01.01.2009
 01.01.2009
 01.01.2010
@@ -4316,6 +4332,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
+Contenu modifié
 abrogé
 introduit
 Contenu modifié
@@ -4330,6 +4348,8 @@ Contenu modifié
 introduit
 Contenu modifié
 
+06-91
+07-75
 08-124
 08-125
 09-118
@@ -5991,8 +6011,7 @@ selon les charges
 
 Annexe 3: Emoluments de la Direction de la santé publique et de la
 prévoyance sociale
-(état au 01.01.2016)
-
+(état au 01.01.2018)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs
 est obtenu en multipliant le nombre de points par la valeur du point indiquée à
 l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
@@ -6021,25 +6040,27 @@ et
 3.2
 3.3
 3.4
+3.4.1
 3.5
 3.6
+3.6.1
+3.6.2
 3.7
-3.7.1
 
 Office des personnes âgées et handicapées
 Autorisation d'exercer des professions des soins infirmiers
 Autorisation d'exploiter délivrée aux foyers
 Autorisation d'exercer en qualité de remplaçant(e) d'une personne titulaire d'une
 autorisation d'exercer
-Autorisation d'exploiter délivrée aux organisations d'aide et de soins à domicile
+Autorisation d'exploiter délivrée aux services d'aide et de soins à domicile
 Office du médecin cantonal
 Autorisation d'exercer
 
-200 à 600
+300 à 700
 200 à 2000
 50 à 200
 300 à 600
-200 à 600
+300 à 1000
 
 ...
 Autorisation d'exercer en qualité de remplaçant(e) d'une personne titulaire d'une
@@ -6058,37 +6079,41 @@ Autorisation d'exercer en qualité de remplaçant(e) d'une personne titulaire d'
 autorisation d'exercer
 Autorisation d'exploiter
 Autorisation délivrée dans le domaine des médicaments
-...
+Contrôle des médicaments annoncés et fabriqués selon une formule propre, par
+médicament
+…
 Autorisation délivrée dans le domaine des stupéfiants
+Carnet à souches pour la prescription de stupéfiants, par pièce
+Carnet à souches pour la prescription de stupéfiants, par envoi
 Inspections
-Inspections ordinaires
-a Pharmacies publiques
-b Pharmacies d'hôpitaux
-c Pharmacies privées
 
 50 à 200
 200 à 600
-300 à 600
+300 à 700
 100 à 250
 gratuit
 30
 gratuit
 200 à 12‘000
-200 à 600
+300 à 700
 50 à 200
-300 à 600
-300 à 600
-300 à 600
+300 à 700
+300 à 700
+200
 
 300 à 600
-selon le temps requis
-300 à 400
+5
+20
 
 2
 
 154.21-A3
+Points
+
+3.7.1
 
 3.7.2
+3.7.3
 4.
 4.1
 5.
@@ -6112,8 +6137,20 @@ selon le temps requis
 6.6 à
 6.6.3
 
+1
+2
+3
+4
+
+Inspections ordinaires
+a Pharmacies publiques
+b Pharmacies d'hôpitaux et entreprises de stockage de sang
+c Pharmacies privées
 d Drogueries
 Inspections extraordinaires
+Analyse des échantillons contestés conformément à l’article 65, alinéa 4 de
+l’ordonnance du 24 octobre 2001 sur les activités professionnelles dans le
+secteur sanitaire (ordonnance sur la santé publique, OSP) 1, forfait
 Office des hôpitaux
 Autorisation d'exploiter délivrée aux fournisseurs de soins hospitaliers et aux
 fournisseurs de prestations de sauvetage
@@ -6123,21 +6160,54 @@ Autorisation d'exploiter délivrée aux ménages privés prenant en charge et so
 Renseignements fournis aux autorités sociales, aux institutions sociales publiques et privées et aux particuliers dans les domaines relevant de la législation
 sur l'aide sociale
 Décision concernant les demandes d'aide matérielle au sens de l'article 3, alinéa
-1
-4 de la loi fédérale du 4 octobre 1991 sur l'aide aux victimes d'infractions (LAVI)
-Décompte des dépenses de l'aide sociale admises à la compensation des charges
+4 de la loi fédérale du 4 octobre 1991 sur l'aide aux victimes d'infractions (LAVI) 2
+Décompte des dépenses de l'aide sociale admises à la compensation des
+charges
 Admission des frais de traitement à la compensation des charges
 Laboratoire cantonal
 Contrôles en application de la loi fédérale du 7 octobre 1983 sur la protection de
-2
-l'environnement (loi sur la protection de l'environnement, LPE) et contestations
+l'environnement (loi sur la protection de l'environnement, LPE) 3 et contestations
 relevant de la législation fédérale sur les produits chimiques et de l'ordonnance
 du 15 juin 2001 sur les conseillers à la sécurité pour le transport de marchandises dangereuses par route, par rail ou par voie navigable (ordonnance sur les
-conseillers à la sécurité,OCS)3
+conseillers à la sécurité, OCS) 4
 Les émoluments perçus pour le contrôle des denrées alimentaires sont régis par
 la législation fédérale sur les denrées alimentaires.
 ...
 …
+...
+...
+
+RSB 811.111
+RS 312.5
+RS 814.01
+RS 741.622
+
+300 à 700
+selon le temps requis
+300 à 500
+200 à 500
+selon le temps requis
+200
+
+300 à 3000
+
+200 à 2000
+250
+gratuit
+gratuit
+gratuit
+gratuit
+
+selon le temps requis
+
+3
+
+154.21-A3
+Points
+
+6.7
+
+Emolument de contrôle pour le contrôle du commerce des vins des vigneronsencaveurs et des vigneronnes-encaveuses
 
 6.7.1
 
@@ -6152,48 +6222,33 @@ Emolument supplémentaire en cas de contrôle extraordinaire
 Contrôle supplémentaire suite à la constatation de défauts
 ...
 Office juridique
-
-3
-
-200 à 2000
-250
+Attestation d'entrée en force délivrée aux particuliers prenant des décisions dans
 gratuit
-gratuit
-gratuit
-gratuit
-
-selon le temps requis
-
-...
-Emolument de contrôle pour le contrôle du commerce des vins des vigneronsencaveurs et des vigneronnes-encaveuses
-
-2
-
-300 à 3000
-
-...
-
-6.7
-
+l'exécution des tâches cantonales qui leur sont confiées
+Divers
+Corapports et expertises du Collège de santé ou des commissions spécialisées
+100 à 10’000
+Autorisations, contrôles et autres mesures prises dans le domaine de la protec50 à 1000
+tion de l'environnement
+Corapports et expertises dans le domaine de la protection de l'environnement
+100 à 10’000
+Autorisations, mesures de contrôle et autres dispositions de la Commission
+200 à 10’000
+cantonale d'éthique de la recherche
+Autorisation pour la mise sur pied de prestations relevant de l'aide sociale institugratuit
 1
-
-Points
-200 à 400
+tionnelle (art. 60 de la loi du 11 juin 2001 sur l'aide sociale [LASoc] )
+Dispositions communes
+Reconnaissance d'autorisations extracantonales d'exercer la profession selon les
+gratuit
+dispositions de la loi fédérale du 6 octobre 1995 sur le marché intérieur (LMI) 2
+Les émoluments perçus pour le renouvellement ou la modification d'autorisations
+se situent dans les mêmes limites que celles de leur octroi.
+Révocation et retrait d'autorisations
 selon le temps requis
-
-RS 312.5
-RS 814.01
-RS 741.622
-
-100 plus 1 centime
-par litre de vin encavé (max. CHF 800.–)
-100
-selon le temps requis
-
-3
-
-154.21-A3
-Points
+Les émoluments perçus pour les inspections prescrites par la législation spéciale
+sont à la charge de la personne ou de l'établissement inspecté. Ils sont fonction
+du temps et du travail investis et peuvent être forfaitaires.
 
 7.1
 8.
@@ -6211,40 +6266,12 @@ Points
 1
 2
 
-Attestation d'entrée en force délivrée aux particuliers prenant des décisions dans
-l'exécution des tâches cantonales qui leur sont confiées
-Divers
-Corapports et expertises du Collège de santé ou des commissions spécialisées
-Autorisations, contrôles et autres mesures prises dans le domaine de la protection de l'environnement
-Corapports et expertises dans le domaine de la protection de l'environnement
-Autorisations, mesures de contrôle et autres dispositions de la Commission
-d'éthique
-Autorisation pour la mise sur pied de prestations relevant de l'aide sociale institu1
-tionnelle (art. 60 de la loi du 11 juin 2001 sur l'aide sociale [LASoc] )
-Dispositions communes
-Reconnaissance d'autorisations extracantonales d'exercer la profession selon les
-2
-dispositions de la loi fédérale du 6 octobre 1995 sur le marché intérieur (LMI)
-Les émoluments perçus pour le renouvellement ou la modification d'autorisations
-se situent dans les mêmes limites que celles de leur octroi.
-Révocation et retrait d'autorisations
-Les émoluments perçus pour les inspections prescrites par la législation spéciale
-sont à la charge de la personne ou de l'établissement inspecté. Ils sont fonction
-du temps et du travail investis et peuvent être forfaitaires.
-
 RSB 860.1
 RS 943.02
 
-gratuit
-
-100 à 10’000
-50 à 1000
-100 à 10’000
-200 à 10’000
-gratuit
-
-gratuit
-
+100 plus 1 centime
+par litre de vin encavé (max. CHF 800.–)
+100
 selon le temps requis
 
 1
@@ -6855,10 +6882,9 @@ RSB 215.326.2
 
 154.21-A5A
 
-Annexe 5A: Emoluments de la Direction de la police et des affaires
+Annexe 5A: Émoluments de la Direction de la police et des affaires
 militaires (sans l'OCRN et la Police cantonale)
-(état au 01.03.2014)
-
+(état au 01.01.2018)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs
 est obtenu en multipliant le nombre de points par la valeur du point indiquée à
 l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
@@ -6870,26 +6896,11 @@ Points
 3.
 3.1
 3.1.1
-3.1.1.1
-3.1.1.2
 
-3.1.1.3
-
-3.1.1.4
-3.1.1.5
 3.1.1.6
 3.1.1.7
 3.1.1.8
-3.1.2
-3.1.2.1
-3.1.2.2
-
-1
-2
-3
-4
-5
-6
+3.1.1.9
 
 Secrétariat général
 ...
@@ -6897,54 +6908,78 @@ Secrétariat général
 Office de la population et des migrations
 Service de l'état civil et des naturalisations
 Naturalisations
-Admission de ressortissants et ressortissantes suisses au droit de cité cantonal,
-par demande (art. 13, al. 1 LDC 1)
+Admission de personnes suisses au droit de cité cantonal, par demande (art. 8,
+al. 2 LDC 1)
+Examen et enregistrement de la décision communale d'admission au droit de
+cité de personnes déjà titulaires du droit de cité cantonal, par demande (art. 8,
+al. 1 LDC)
 Octroi du droit de cité cantonal et de la nationalité suisse qui en découle à des
-particuliers étrangers, avec ou sans enfants mineurs, par demande (art. 13, al. 1
-LDC)
+personnes étrangères seules, avec ou sans enfants mineurs, par demande
+(art. 16 LDC)
 Octroi du droit de cité cantonal et de la nationalité suisse qui en découle à des
-conjoints étrangers, avec ou sans enfants mineurs, par demande (art. 13, al. 1
-LDC)
+couples étrangers mariés ou liés par un partenariat enregistré, avec ou sans
+enfants mineurs, par demande (art. 16 LDC)
 Octroi du droit de cité cantonal et de la nationalité suisse qui en découle à des
-ressortissants et ressortissantes étrangers qui en font la demande en application
-de l'article 4, alinéa 2 ONat 2 (art. 13, al. 1 LDC)
-...
-Libération de la nationalité suisse (art. 42 LN 3)
-Procédure de constatation de la nationalité suisse (art. 49 LN)
+personnes étrangères mineures naturalisées sans leurs parents (art. 16 LDC)
+Annulation de la naturalisation ordinaire (art. 36, al. 3 LN 2)
+Libération de la nationalité suisse, par demande (art. 37, al. 1 LN)
+Libération d'un droit de cité communal, par demande (art. 23, al. 1 LDC)
+Procédure de constatation de la nationalité suisse, par demande (art. 44 LN)
+
+3.1.1.10
+
 Rejet d'une demande de naturalisation
-Etat civil
-Traitement d'une requête en changement de nom (art. 30, al. 1 CC 4)
-Communication de données personnelles aux autorités de la commune d'origine
-(art. 49a, al. 2 OEC 5 et art. 16, al. 1 OCEC 6)
-a sur demande, dans un cas particulier
-b communication systématique d'événements, par événement
+
+3.1.1.11
+
+Suspension ou disjonction d'une demande de naturalisation
+Refus d'entrer en matière sur une demande de naturalisation ou radiation du
+rôle d'une procédure de naturalisation
+État civil
+
+3.1.1.1
+3.1.1.2
+
+3.1.1.3
+
+3.1.1.4
+3.1.1.5
+
+3.1.1.12
+3.1.2
+
+1
+2
 
 RSB 121.1
-RSB 121.111
 RS 141.0
-RS 210
-RS 211.112.2
-RSB 212.121
 
-275
-1100
+120
+80
 
-1650
+1150
 
-550
-
-100 à 200
-0 à 400
-200 à 400
-100 à 1000
-
+1725
+575
+480
+120
+120
+max. 480
+même montant que pour
+les
+chiffres 3.1.1.1
+à 3.1.1.5
 gratuit
-5
+240
 
 2
 
 154.21-A5A
 
+3.1.2.1
+3.1.2.2
+
+3.1.2.3
 3.1.3
 3.2
 3.2.1
@@ -6969,31 +7004,37 @@ gratuit
 5.4
 5.4.1
 5.4.2
-5.5
 
-5.6
-5.7
-5.8
-
-5.9
+1
+2
+3
+4
 
 1
 
+Traitement d'une requête en changement de nom (art. 30, al. 1 CC )
+Communication de données personnelles aux autorités de la commune d'origine (art. 49a, al. 2 OEC 2 et art. 16, al. 1 OCEC 3)
+a sur demande, dans un cas particulier
+b communication systématique d'événements, par événement
 c liste d'effectifs, par liste
-Les autres émoluments du service de l'état civil sont régis par l'ordonnance fédérale sur les émoluments en matière d'état civil (OEEC 1)
+Traitement de demandes relatives au droit de cité suite à une fusion de communes, par demande (art. 3, al. 2 et 31, al. 1 LDC)
+Les autres émoluments du service de l'état civil sont régis par l'ordonnance
+fédérale sur les émoluments en matière d'état civil (OEEC 4)
 Service des documents d'identité
-Apposition d'un certificat de conformité sur une copie de document d'identité (art.
-15 OiLDI)
-Etablissement d'une copie d'un document d'identité (art. 15 OiLDI)
+Apposition d'un certificat de conformité sur une copie de document d'identité
+(art. 15 OiLDI)
+Établissement d'une copie d'un document d'identité (art. 15 OiLDI)
 ...
 Office de la sécurité civile, du sport et des affaires militaires
-Etude des demandes de permis de construire des abris, conformément aux «Instructions techniques pour la construction d'abris privés, ITAP 1984»
+Étude des demandes de permis de construire des abris, conformément aux
+«Instructions techniques pour la construction d'abris privés, ITAP 1984»
 Par abri, pour des abris contenant:
 jusqu'à 100 places
 ...
 101 places et plus
 ...
-Etude de demandes de permis de construire des abris, conformément aux «Instructions techniques abris privés spéciaux, ITAS 1982», par abri
+Étude de demandes de permis de construire des abris, conformément aux
+«Instructions techniques abris privés spéciaux, ITAS 1982», par abri
 ...
 ...
 Réception d'abris construits et équipés, conformément aux «Instructions techniques pour la construction d'abris privés, ITAP 1984»
@@ -7005,21 +7046,19 @@ jusqu'à 100 places
 Réception d'abris construits et équipés, conformément aux «Instructions techniques pour abris spéciaux, ITAS 1982», par abri
 ...
 ...
-Pour les modifications de projet intervenues après coup ou les demandes de
-modification d'abris existants, soit pour des demandes de réception exceptionnelles, les tarifs des chiffres 5.1 à 5.4 peuvent être augmentés jusqu'à concurrence du double de ces montants.
-Examen des demandes de libération de l'obligation de construire des abris, par
-demande
-Examen des demandes de désaffectation d'abris, par demande
-Etude de demandes d'adaptation d'abri, par demande
-Il n'est pas perçu d'émoluments pour des constructions de protection civile faisant
-l'objet de demandes émanant de la Confédération, du canton, de communes,
-d'Eglises nationales, de fondations et de homes privés dont la participation des
-collectivités publiques est majoritaire ainsi que lorsqu'il s'agit de mesures volontaires.
 
+RS 210
+RS 211.112.2
+RSB 212.121
 RS 172.042.110
 
 Points
+100 à 1000
+
+gratuit
+5
 100
+75
 
 15
 2
@@ -7034,23 +7073,41 @@ Points
 
 800
 
-180
-210
-210
-
 3
 
 154.21-A5A
 Points
 
+5.5
+
+5.6
+5.7
+5.8
+
+5.9
+
 5.10
 5.11
 5.12
 
+Pour les modifications de projet intervenues après coup ou les demandes de
+modification d'abris existants, soit pour des demandes de réception exceptionnelles, les tarifs des chiffres 5.1 à 5.4 peuvent être augmentés jusqu'à concurrence du double de ces montants.
+Examen des demandes de libération de l'obligation de construire des abris, par
+demande
+Examen des demandes de désaffectation d'abris, par demande
+Étude de demandes d'adaptation d'abri, par demande
+Il n'est pas perçu d'émoluments pour des constructions de protection civile
+faisant l'objet de demandes émanant de la Confédération, du canton, de communes, d'Églises nationales, de fondations et de homes privés dont la participation des collectivités publiques est majoritaire ainsi que lorsqu'il s'agit de
+mesures volontaires.
 Réception et autorisation d'exploiter, contrôle, fermeture, fermeture partielle et
 suppression d'installations de tir sportif permanentes, par installation
-Autorisation d'exploiter pour installations de tir sportif non permanentes, par installation
+Autorisation d'exploiter pour installations de tir sportif non permanentes, par
+installation
 Traitement de contrôles de plausibilité, à partir du troisième contrôle par organisation de protection civile et par année, par prise de position
+
+180
+210
+210
 
 200
 50
@@ -8431,7 +8488,7 @@ besoins des adultes
 Ecoles moyennes, réprimande écrite
 Ecoles de maturité professionnelle pour les professionnels qualifiés
 Inscription
-Examen final
+…
 Duplicata de diplômes et de certificats
 Ecoles professionnelles, réprimande écrite
 Procédure d'admission à l'École d'Arts Visuels Berne et Bienne
@@ -8457,7 +8514,6 @@ de 600 à 2400
 150
 50 à 100
 150
-250
 50 à 100
 50 à 100
 150
@@ -8588,9 +8644,8 @@ Cession de droits de reproduction à des fins non scientifiques, par photo
 Consultation du service de documentation à des fins non scientifiques (tarif
 5.2
 horaire)
-e
 5.3
-Sommations et rappels à partir de la 2 fois
+Sommations et rappels à partir de la 2e fois
 Traitement des demandes préalables, rapports techniques, rapports officiels,
 5.4
 autorisations dans les domaines de l’archéologie et de la conservation des
