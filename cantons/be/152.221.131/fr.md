@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "fr"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/127300/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/127305/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordonnance
 sur l'organisation et les tâches de la Direction de la justice, des affaires
 communales et des affaires ecclésiastiques (Ordonnance d'organisation
 JCE, OO JCE)
-du 18.10.1995 (état au 01.03.2014)
+du 18.10.1995 (état au 01.01.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, 25, 29 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) 1),
@@ -50,8 +50,7 @@ i
 justice administrative,
 j
 prévoyance professionnelle,
-k
-surveillance des fondations,
+k* …
 l
 assurance sociale (sans l'assurance-accidents ni l'assurance-chômage),
 m * surveillance des autorités de protection de l’enfant et de l’adulte,
@@ -175,23 +174,21 @@ pas été déléguée au Secrétariat général, à un office ou à une autre un
 
 Il ou elle édicte le règlement de la Direction et règle les détails de l'organisation de celle-ci, en particulier
 a
-b
+b*
 
 la subdivision du Secrétariat général et des offices en états-majors et en
 sections,
-l'attribution des tâches aux états-majors et aux sections,
+l'attribution des tâches aux offices,
 
 152.221.131
 
 4
 
 c
-d
-e
-
 les pouvoirs de représentation et le droit de signature,
+d
 la communication d'informations à l'intérieur et à l'extérieur de la Direction,
-le concept de l'activité consultative de la Direction.
+e* …
 3
 Le directeur ou la directrice édicte les descriptifs des postes des collaborateurs et collaboratrices qui lui sont directement subordonnés et approuve les
 règlements au sens de l'article 7, 2e alinéa.
@@ -209,8 +206,8 @@ affaires de leur unité administrative dans un règlement qui complète dans la
 mesure requise celui de la Direction.
 3
 
-Les présentes dispositions s'appliquent par analogie aux chefs d'état-major,
-aux chefs de section et aux chefs des agences décentralisées.
+Les présentes dispositions s'appliquent par analogie aux membres des directoires des unités décentralisées au sens de l'article 3, alinéa 3, aux chefs
+d'état-major, aux chefs de section et aux chefs des agences décentralisées. *
 
 4 Tâches du Secrétariat général et des offices
 Art. 8
@@ -225,7 +222,6 @@ c
 d
 e
 f
-g
 
 conseille et seconde le directeur ou la directrice dans l'accomplissement
 de ses tâches;
@@ -238,16 +234,18 @@ questions revêtant une importance fondamentale pour la Direction;
 traite toutes les affaires qui ne relèvent de la compétence d'aucun office
 de la Direction ou les attribue à l'un d'eux;
 coordonne l'information du public concernant l'activité de la Direction;
-prépare les affaires parlementaires;
 
 5
 
 152.221.131
 
+g
 h
 
+prépare les affaires parlementaires;
 dirige la chancellerie, les services de traduction, du classement et des archives.
-
+2
+Les présentes dispositions s'appliquent par analogie à l'administration décentralisée de la Direction. *
 Art. 9
 2. Affaires ecclésiastiques
 1
@@ -255,13 +253,14 @@ Un délégué ou une déléguée aux affaires ecclésiastiques est rattaché(e) 
 Secrétariat général.
 2
 
+Il ou elle
+
 a
 b
 c
 d
 e
 
-Il ou elle
 prépare toutes les affaires ecclésiastiques si aucun autre office n'est compétent en la matière;
 est l'autorité cantonale de décision pour les affaires ecclésiastiques dans
 la mesure où recours peut être formé devant la Direction;
@@ -275,7 +274,9 @@ Art. 10
 Office de gestion et de surveillance (OGS)
 1. Tâches concernant tous les offices
 1
-L'Office de gestion et de surveillance s'occupe des finances, de la comptabilité, du personnel, de l'organisation et de l'informatique.
+L'Office de gestion et de surveillance soutient la Direction. Il s'occupe des finances, de la comptabilité, des technologies de l'information et de la communication (TIC), du personnel et de la logistique. L’office est aussi compétent pour
+gérer de manière centralisée les questions liées aux locaux et aux achats pour
+tous les autres offices et l'administration décentralisée. *
 2
 
 Le règlement de la Direction peut déléguer ces tâches à d'autres unités administratives.
@@ -283,31 +284,25 @@ Art. 11 *
 2. Tâches spécifiques
 1
 L'Office de gestion et de surveillance
-a
-
+a*
 b
-c
+c*
 d
-e
-f
-1)
+e*
 
-assume, par l'intermédiaire de son Service de surveillance, les tâches qui
-ne sont pas expressément attribuées à une autre unité administrative
-dans l'ordonnance du 9 septembre 2009 sur l'organisation et le pilotage
-de l'administration décentralisée de la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques (OOPAD)1);
+…
 encadre l'activité des notaires;
-traite le domaine des impôts sur les mutations;
+…
 soutient l'Office juridique pour les questions législatives;
-assume des tâches de contrôle de gestion pour la Direction;
-s'occupe, dans son domaine d'activité, de la planification des tâches et
-des ressources, de leur exécution et des rapports y relatifs.
-RSB 152.322.1
+est compétent dans son domaine d’activité pour le controlling de la Direction, de ses offices ainsi que de son administration décentralisée;
 
 152.221.131
+f
 
 6
+
+s'occupe, dans son domaine d'activité, de la planification des tâches et
+des ressources, de leur exécution et des rapports y relatifs.
 
 Art. 12
 
@@ -366,69 +361,64 @@ Anciennes lettres h à k
 152.221.131
 
 Art. 13
-Office des mineurs du canton de Berne (OM)
+Office des mineurs du canton de Berne (OM) *
 1
 L’Office cantonal des mineurs *
 a
 
-b
-c*
-
-d*
-
-e*
-f
-g*
-h
-i
-k*
-l
-m
-n*
-o*
-p*
-
-3)
-
 promeut les institutions et coordonne les activités de l'aide à la jeunesse
 et à la famille, qu'elle soit publique ou privée, collabore à cet effet avec
 d'autres organisations et assure l'aide à la jeunesse conformément à l'article 317 CCS3);
+b
 exerce la haute surveillance sur le placement d'enfants;
-est l’autorité délivrant les autorisations et assurant la surveillance dans le
+c * est l’autorité délivrant les autorisations et assurant la surveillance dans le
 domaine du placement d’enfants pour
 1. les enfants ayant vécu jusqu’alors à l’étranger;
 2. les institutions de prise en charge d’enfants et d’adolescents, dans la
 mesure où aucune autre Direction n’est compétente;
 3. les prestations fournies dans le cadre du placement chez des parents nourriciers;
-est l’autorité cantonale unique au sens de l’article 316, alinéa 1bis CCS
+d * est l’autorité cantonale unique au sens de l’article 316, alinéa 1bis CCS
 chargée de délivrer l’autorisation d’accueillir des enfants en vue de leur
 adoption, d’instruire les procédures d’adoption et de conduire la procédure de recherche de ses parents biologiques initiée par un enfant adopté
 au sens de l’article 268c CCS;
-…
+e* …
+f
 est responsable de la direction et de l'exploitation de la station d'observation pour adolescents de Bolligen;
-accomplit les tâches relevant de la surveillance des autorités de protection de l’enfant et de l’adulte;
+g * accomplit les tâches relevant de la surveillance des autorités de protection de l’enfant et de l’adulte;
+g1 * assure le controlling du respect, par les autorités de protection de l'enfant
+et de l'adulte, de la convention de prestations et peut notamment réaliser
+un audit à cet égard;
+g2 * soutient le Directoire des autorités de protection de l'enfant et de l'adulte,
+de même que son comité, en les conseillant;
+h
 exerce la surveillance sur l'aide au recouvrement et l'avance de contributions d'entretien pour enfants;
+i
 transmet les requêtes relatives à la convention sur le recouvrement des
 aliments à l'étranger;
-tient le secrétariat de la Commission pour l'enfance et la jeunesse (CEJ),
+k* …
+l
 prépare la législation dans son domaine;
-s'occupe, dans son domaine d'activité, de la planification des tâches et
+m s'occupe, dans son domaine d'activité, de la planification des tâches et
 des ressources, de leur exécution et des rapports y relatifs;
-…
+n* …
+3)
+
+RS 210
+
+152.221.131
+o*
+p*
+
+q*
+
+8
+
 …
 est l’autorité centrale au sens de l’article 2, alinéa 1 de la loi fédérale sur
 l’enlèvement international d’enfants et les conventions de La Haye sur la
 protection des enfants et des adultes (LF-EEA); il est l’autorité cantonale
 unique au sens de l’article 12, alinéa 1 LF-EEA lors de retours d’enfants;
-
-RS 210
-
-152.221.131
-q*
-
-8
-
-décide des dépenses prélevées sur le crédit à l’encouragement de projets, le fonds Ella Ganz-Murkowsky et le fonds Vroni Kappeler.
+décide des dépenses prélevées sur le fonds Ella Ganz-Murkowsky.
 
 Art. 14
 Office juridique (OJ JCE) *
@@ -437,32 +427,43 @@ L'Office juridique
 a
 b*
 
-c
-d
-e
-f
-g
-h*
-
 instruit les recours à l'intention du Conseil-exécutif et de la Direction;
 prépare en collaboration avec les services concernés les décisions de la
 Direction sur les prétentions contestées qui sont dirigées contre le canton
-et concernent des dommages-intérêts ou une indemnité à titre de réparation morale (art. 104 de la loi du 16 septembre 2004 sur le personnel,
-LPers1));
+et concernent des dommages-intérêts ou une indemnité à titre de réparation morale (art. 104 de la loi du 16 septembre 2004 sur le personnel
+[LPers]1));
+b1 * prépare les décisions de la Direction qui sont nécessaires dans le domaine des unités décentralisées pour autant que cette activité ne relève
+pas du domaine d'un autre office;
+c
 prépare la législation pour autant que cette activité ne relève pas du domaine d'un autre office;
+d
 prépare les arrêtés du Conseil-exécutif statuant sur des divergences
 d'opinion entre une autre Direction et le Contrôle des finances;
+e
 est à la disposition du Conseil-exécutif pour des expertises juridiques,
 pour autant qu'aucun autre service ne soit compétent;
+f
 procède à l'expertise juridique d'affaires relevant du domaine de spécialité
 d'autres Directions;
+g
 s'occupe, dans son domaine d'activité, de la planification des tâches et
 des ressources, de leur exécution et des rapports y relatifs;
-…
-
+h* …
+i * représente le Conseil-exécutif ou la Direction dans les affaires qui sont du
+ressort de celle-ci devant les autorités de justice administrative et les tribunaux aux niveaux cantonal et fédéral;
+k * fournit une assistance juridique aux offices pour autant que cette activité
+ne relève pas du domaine d’un autre office.
 Art. 15 *
 
+1)
+
+RSB 153.01
+
 …
+
+9
+
+152.221.131
 
 Art. 16
 Office des assurances sociales (OAS) *
@@ -473,34 +474,20 @@ d
 met en œuvre le régime de l'assurance-maladie obligatoire selon l'article
 6 de la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal) [RS
 832.10] et la réduction des primes des caisses-maladie selon l'article 65
-LAMal;2)
+LAMal;1)
 e* …
 f
-prépare les affaires relevant des assurances sociales à l'intention de la Direction;3)
-1)
-2)
-3)
-
-RSB 153.01
-Ancienne lettre c
-Anciennes lettres e à h
-
-9
-
-152.221.131
-
+prépare les affaires relevant des assurances sociales à l'intention de la Direction;2)
 g
+prépare la législation dans son domaine;3)
 h
-
-prépare la législation dans son domaine;4)
 s'occupe, dans son domaine d'activité, de la planification des tâches et
 des ressources, de leur exécution et des rapports y relatifs; 4)
+i
 exécute les tâches du canton dans les domaines de l'assurance-vieillesse
 et survivants (AVS), de l'assurance-invalidité (AI), des prestations complémentaires à l'AVS et à l'AI ainsi que des allocations familiales dans l'agri culture pour autant que la législation ne confie pas ces tâches à la Caisse
 de compensation du canton de Berne ou à l'Office AI du canton de Berne,
 et met à disposition les moyens destinés à indemniser la Caisse de compensation du canton de Berne pour les tâches qui lui sont déléguées. 5)
-
-i
 
 5 Personnel
 Art. 17
@@ -508,20 +495,43 @@ Art. 17
 La Direction dispose des postes de cadre suivants:
 a
 b*
+c
+d
+e*
+f*
+g
+1)
+2)
+3)
+4)
+5)
 
 un secrétaire général ou une secrétaire générale,
 deux suppléants ou suppléantes du secrétaire général ou de la secrétaire
 générale,
-c
 un délégué ou une déléguée aux affaires ecclésiastiques,
-d
 cinq chefs d'office,
-e* …
-f* …
-g
+…
+…
 un directeur ou une directrice de la Station d'observation pour adolescents
 de Bolligen.
+
+Ancienne lettre c
+Anciennes lettres e à h
+Anciennes lettres e à h
+Anciennes lettres e à h
+Anciennes lettres e à h
+
+152.221.131
+
+10
+
+1a
+
+Elle compte cinq présidents ou présidentes des directoires de l’administration
+décentralisée. *
 2
+
 Le règlement de la Direction énumère les autres postes de cadre.
 
 6 Dispositions finales
@@ -534,18 +544,8 @@ Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
-4)
-4)
-5)
-
-Anciennes lettres e à h
-Anciennes lettres e à h
-Anciennes lettres e à h
-
-152.221.131
 Berne, 18 octobre 1995
 
-10
 Au nom du Conseil-exécutif,
 la présidente: Schaer
 le chancelier: Nuspliger
@@ -775,6 +775,14 @@ modifié
 
 152.221.131
 Décision
+
+12
+Elément
+
+Modification
+
+Référence ROB
+
 24.10.2012
 24.10.2012
 18.12.2013
@@ -785,8 +793,26 @@ Décision
 19.02.2014
 19.02.2014
 19.02.2014
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
 
-12
 Entrée en vigueur
 01.01.2013
 01.01.2013
@@ -798,12 +824,25 @@ Entrée en vigueur
 01.03.2014
 01.03.2014
 01.03.2014
-
-Elément
-
-Modification
-
-Référence ROB
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Art. 13 al. 1, n
 Art. 13 al. 1, o
@@ -815,17 +854,25 @@ Art. 14
 Art. 15
 Art. 17 al. 1, b
 Art. 17 al. 1, f
-
-abrogé
-abrogé
-modifié
-abrogé
-modifié
-modifié
-titre modifié
-abrogé
-modifié
-abrogé
+Art. 1 al. 1, k
+Art. 6 al. 2, b
+Art. 6 al. 2, e
+Art. 7 al. 3
+Art. 8 al. 2
+Art. 10 al. 1
+Art. 11 al. 1, a
+Art. 11 al. 1, c
+Art. 11 al. 1, e
+Art. 13
+Art. 13 al. 1, g
+Art. 13 al. 1, g1
+Art. 13 al. 1, g2
+Art. 14 al. 1, b
+Art. 14 al. 1, b1
+Art. 14 al. 1, i
+Art. 14 al. 1, k
+Art. 17 al. 1a
+Annexe 1
 
 12-97
 12-97
@@ -837,6 +884,70 @@ abrogé
 14-28
 14-28
 14-28
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+17-053
+
+13.12.2017
+13.12.2017
+
+01.01.2018
+01.01.2018
+
+Art. 13 al. 1, k
+Art. 13 al. 1, q
+
+abrogé
+abrogé
+modifié
+abrogé
+modifié
+modifié
+titre modifié
+abrogé
+modifié
+abrogé
+abrogé
+modifié
+abrogé
+modifié
+introduit
+modifié
+abrogé
+abrogé
+modifié
+titre modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+Titre et contenu
+modifiés
+abrogé
+modifié
+
+17-069
+17-069
 
 13
 
@@ -850,6 +961,7 @@ Décision
 Texte législatif
 Art. 1 al. 1, d
 Art. 1 al. 1, f
+Art. 1 al. 1, k
 Art. 1 al. 1, m
 Art. 1 al. 1, p
 Art. 2
@@ -866,7 +978,15 @@ Art. 5 al. 1, f
 Art. 5 al. 1, g
 Art. 5 al. 1, h
 Art. 5 al. 2
+Art. 6 al. 2, b
+Art. 6 al. 2, e
+Art. 7 al. 3
+Art. 8 al. 2
+Art. 10 al. 1
 Art. 11
+Art. 11 al. 1, a
+Art. 11 al. 1, c
+Art. 11 al. 1, e
 Art. 12 al. 1, a
 Art. 12 al. 1, b
 Art. 12 al. 1, d
@@ -874,24 +994,16 @@ Art. 12 al. 1, e
 Art. 12 al. 1, f
 Art. 12 al. 1, g
 Art. 12 al. 1, h
+Art. 13
 Art. 13 al. 1
 Art. 13 al. 1, c
 Art. 13 al. 1, d
 Art. 13 al. 1, e
-Art. 13 al. 1, g
-Art. 13 al. 1, k
-Art. 13 al. 1, n
-Art. 13 al. 1, o
-Art. 13 al. 1, p
-Art. 13 al. 1, q
-Art. 14
-Art. 14 al. 1, b
-Art. 14 al. 1, h
-Art. 15
 
 18.10.1995
 19.02.2014
 25.08.2010
+08.11.2017
 24.10.2012
 27.10.2010
 27.10.2010
@@ -908,7 +1020,15 @@ Art. 15
 16.11.2011
 17.09.2008
 16.11.2011
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
 19.02.2014
+08.11.2017
+08.11.2017
+08.11.2017
 25.08.2010
 25.08.2010
 25.05.2005
@@ -916,25 +1036,17 @@ Art. 15
 25.05.2005
 24.06.2009
 25.08.2010
+08.11.2017
 09.04.2008
 18.12.2013
 09.04.2008
 27.10.2010
-24.10.2012
-19.02.2014
-24.10.2012
-24.10.2012
-08.04.2009
-16.11.2011
-19.02.2014
-29.10.2008
-18.10.2000
-19.02.2014
 
 Entrée en vigueur
 01.01.1996
 01.03.2014
 01.11.2010
+01.01.2018
 01.01.2013
 01.01.2011
 01.01.2011
@@ -951,7 +1063,15 @@ Entrée en vigueur
 01.03.2012
 01.01.2009
 01.03.2012
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 01.03.2014
+01.01.2018
+01.01.2018
+01.01.2018
 01.11.2010
 01.11.2010
 01.08.2005
@@ -959,20 +1079,11 @@ Entrée en vigueur
 01.08.2005
 01.09.2009
 01.11.2010
+01.01.2018
 01.07.2008
 01.03.2014
 01.07.2008
 01.01.2011
-01.01.2013
-01.03.2014
-01.01.2013
-01.01.2013
-01.07.2009
-01.03.2012
-01.03.2014
-01.01.2009
-01.01.2001
-01.03.2014
 
 Modification
 
@@ -981,21 +1092,6 @@ Référence ROB
 première version
 abrogé
 abrogé
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-abrogé
-introduit
-abrogé
-modifié
-modifié
-abrogé
-modifié
-abrogé
-modifié
 abrogé
 modifié
 modifié
@@ -1003,26 +1099,42 @@ abrogé
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-abrogé
 abrogé
 introduit
+abrogé
+modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+modifié
 introduit
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
 titre modifié
 modifié
-abrogé
+modifié
+modifié
 abrogé
 
 95-92
 14-28
 10-68
+17-053
 12-97
 10-108
 10-108
@@ -1039,7 +1151,15 @@ abrogé
 12-2
 08-107
 12-2
+17-053
+17-053
+17-053
+17-053
+17-053
 14-28
+17-053
+17-053
+17-053
 10-68
 10-68
 05-58
@@ -1047,20 +1167,11 @@ abrogé
 05-58
 09-71
 10-68
+17-053
 08-45
 14-17
 08-45
 10-108
-12-97
-14-28
-12-97
-12-97
-09-47
-12-2
-14-28
-08-122
-00-90
-14-28
 
 152.221.131
 
@@ -1070,6 +1181,25 @@ Elément
 
 Décision
 
+Art. 13 al. 1, g
+Art. 13 al. 1, g
+Art. 13 al. 1, g1
+Art. 13 al. 1, g2
+Art. 13 al. 1, k
+Art. 13 al. 1, k
+Art. 13 al. 1, n
+Art. 13 al. 1, o
+Art. 13 al. 1, p
+Art. 13 al. 1, q
+Art. 13 al. 1, q
+Art. 14
+Art. 14 al. 1, b
+Art. 14 al. 1, b
+Art. 14 al. 1, b1
+Art. 14 al. 1, h
+Art. 14 al. 1, i
+Art. 14 al. 1, k
+Art. 15
 Art. 16
 Art. 16 al. 1
 Art. 16 al. 1, a
@@ -1079,8 +1209,29 @@ Art. 16 al. 1, e
 Art. 17 al. 1, b
 Art. 17 al. 1, e
 Art. 17 al. 1, f
+Art. 17 al. 1a
+Annexe 1
 Annexe 1
 
+24.10.2012
+08.11.2017
+08.11.2017
+08.11.2017
+19.02.2014
+13.12.2017
+24.10.2012
+24.10.2012
+08.04.2009
+16.11.2011
+13.12.2017
+19.02.2014
+29.10.2008
+08.11.2017
+08.11.2017
+18.10.2000
+08.11.2017
+08.11.2017
+19.02.2014
 26.10.2011
 26.10.2011
 26.10.2011
@@ -1090,9 +1241,30 @@ Annexe 1
 19.02.2014
 22.10.2008
 19.02.2014
+08.11.2017
 26.10.2011
+08.11.2017
 
 Entrée en vigueur
+01.01.2013
+01.01.2018
+01.01.2018
+01.01.2018
+01.03.2014
+01.01.2018
+01.01.2013
+01.01.2013
+01.07.2009
+01.03.2012
+01.01.2018
+01.03.2014
+01.01.2009
+01.01.2018
+01.01.2018
+01.01.2001
+01.01.2018
+01.01.2018
+01.03.2014
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1102,12 +1274,33 @@ Entrée en vigueur
 01.03.2014
 01.01.2009
 01.03.2014
+01.01.2018
 01.01.2012
+01.01.2018
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+introduit
+introduit
+modifié
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+modifié
+titre modifié
+modifié
+modifié
+introduit
+abrogé
+introduit
+introduit
+abrogé
 titre modifié
 modifié
 abrogé
@@ -1117,8 +1310,30 @@ abrogé
 modifié
 abrogé
 abrogé
+introduit
 Contenu modifié
+Titre et contenu
+modifiés
 
+12-97
+17-053
+17-053
+17-053
+14-28
+17-069
+12-97
+12-97
+09-47
+12-2
+17-069
+14-28
+08-122
+17-053
+17-053
+00-90
+17-053
+17-053
+14-28
 11-129
 11-129
 11-129
@@ -1128,10 +1343,12 @@ Contenu modifié
 14-28
 08-119
 14-28
+17-053
 11-129
+17-053
 
 1
 Annexe 1 à l'article 3
-(état au 01.01.2012)
+(état au 01.01.2018)
 
 152.221.131-A1
