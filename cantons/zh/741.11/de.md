@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "741.11"
 title: "Verkehrsabgabenverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/128074/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/128079/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22843"
 format: "pdf"
 ---
@@ -36,7 +36,7 @@ Meistbietenden ab.
 in direkter Linie verwandt sind, unter Geschwistern, Ehegatten, eingetragenen Partnerinnen oder Partnern sowie unter Personen, die in
 faktischer Lebensgemeinschaft leben. Es gilt der ordentliche Gebührenansatz.10
 
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 1
 
@@ -146,7 +146,7 @@ g. übrige Sattelsachentransport-Anhänger
 Anhänger
 rädern sind abgabefrei.
 
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 3
 
@@ -240,7 +240,8 @@ e. Motoreinachser mit Anhänger
 Fr. 30
 f. landwirtschaftliche Ausnahme-Anhänger
 abgabefrei
-§ 17.15
+§ 17.16 Die jährliche Verkehrsabgabe berechnet sich bei Vetera- Veteranennenfahrzeugen nach den Ansätzen für die betreffende Fahrzeugkate- fahrzeuge
+gorie gemäss Anhang Ziff. 1–3 VAG2. Sie beträgt höchstens Fr. 400.
 § 18.14 1 Die Abgaskategorien gemäss Anhang Ziff. 1 lit. b VAG für AbgasLastwagen, schwere Sattelschlepper und Gesellschaftswagen bestim- kategorien
 men sich nach der Verordnung vom 6. März 2000 über eine leistungsabhängige Schwerverkehrsabgabe3.
 2 Die Abgaskategorien gemäss Anhang Ziff. 3 lit. b VAG für Motorräder bestimmen sich nach den durch das Bundesamt für Strassen
@@ -265,8 +266,7 @@ der Ermässigung kann weder unterbrochen noch verlängert werden. Motorwagen
 Dauer der Ermässigung im Kanton Zürich in Verkehr gesetzt, werden
 die Verkehrsabgaben ab diesem Zeitpunkt für den Rest der Frist
 ermässigt.
-
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 5
 
@@ -348,7 +348,7 @@ pflichtungen und Gepflogenheiten abgabefrei.
 und Kontrollschildern des Bundes, daneben jedoch zeitweise auch ausserdienstlich mit Fahrzeugausweis und Kontrollschildern des Kantons
 verwendet werden, kann die Verkehrsabgabe ermässigt werden.
 
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 7
 
@@ -444,7 +444,7 @@ reichung persönlich vorsprechen.
 suchsformular an das Strassenverkehrsamt des Kantons Zürich weiter. Weiterleitung
 des Gesuchs
 
-1. 1. 14 - 83
+1. 1. 18 - 99
 
 9
 
@@ -491,6 +491,8 @@ Kraft seit 1. Januar 2014.
 Kraft seit 1. Januar 2014.
 15 Aufgehoben durch RRB vom 13. März 2013 (OS 68, 463; ABl 2013-03-22). In
 Kraft seit 1. Januar 2014.
+16 Eingefügt durch RRB vom 6. September 2017 (OS 72, 453; ABl 2017-09-15).
+In Kraft seit 1. Januar 2018.
 2
 
 10
