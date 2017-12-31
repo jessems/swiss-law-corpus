@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Legge federale del 13 dicembre 2002 sulla formazione professionale (Legge sulla formazione professionale, LFPr)"
 short: "LFPr"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20170101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla formazione professionale
 412.10
 
 (Legge sulla formazione professionale, LFPr)
-del 13 dicembre 2002 (Stato 1° gennaio 2017)
+del 13 dicembre 2002 (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 63 della Costituzione federale1;
@@ -1128,8 +1128,9 @@ c.
 
 terzi per l’organizzazione degli esami federali di professione e degli esami
 professionali federali superiori nonché per cicli di formazione nelle scuole
-specializzate superiori (art. 56).
+specializzate superiori (art. 56):
 
+d.19 persone che hanno seguito i corsi di preparazione agli esami federali di professione e agli esami professionali federali superiori (art. 56a).
 Art. 53
 
 Contributi forfettari ai Cantoni
@@ -1138,12 +1139,13 @@ Contributi forfettari ai Cantoni
 
 mero di persone che seguono una formazione professionale di base. Tengono inoltre
 adeguatamente conto dell’ampiezza e del genere della formazione di base, nonché
-dell’offerta di formazione professionale superiore. Il Consiglio federale può considerare altri criteri.19
+dell’offerta di formazione professionale superiore. Il Consiglio federale può considerare altri criteri.20
 2 I contributi forfettari sono versati per i compiti seguenti:
 
-19
-
 a.
+
+19
+20
 
 l’offerta di:
 1. sostegno individuale speciale delle persone in formazione professionale
@@ -1158,24 +1160,26 @@ sede (art. 23 cpv. 1),
 7. cicli di formazione in scuole specializzate superiori (art. 29),
 8. formazione professionale continua (art. 30 a 32),
 9. corsi di formazione per formatori (art. 45),
-10. qualifica dei consulenti in orientamento professionale, negli studi e
-nella carriera (art. 50).
 
-b.
-
-lo svolgimento di esami e altre procedure di qualificazione (art. 40 cpv. 1),
-fatto salvo l’articolo 52 capoverso 3 lettera c.
-
+Introdotta dal n. I della LF del 16 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 5143;
+FF 2016 2701).
 Nuovo testo giusta il n. II 4 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
 dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 
 17
 
 412.10
-Art. 54
 
 Istruzione professionale
 
+10. qualifica dei consulenti in orientamento professionale, negli studi e
+nella carriera (art. 50).
+b.
+
+Art. 54
+
+lo svolgimento di esami e altre procedure di qualificazione (art. 40 cpv. 1),
+fatto salvo l’articolo 52 capoverso 3 lettera c.
 Contributi per progetti di sviluppo della formazione professionale e
 della qualità
 
@@ -1242,7 +1246,13 @@ speciali.
 quali possono essere concessi contributi.
 4 Stabilisce i criteri per la concessione dei contributi.
 
+18
+
+L sulla formazione professionale
+
 Art. 56
+
+412.10
 
 Contributi per esami federali di professione ed esami professionali
 federali
@@ -1250,14 +1260,82 @@ federali
 La Confederazione può concedere contributi per l’organizzazione degli esami federali di professione e degli esami professionali federali superiori, nonché per i cicli di
 formazione nelle scuole specializzate superiori offerti da organizzazioni del mondo
 del lavoro.
+Art. 56a21
 
-18
+Contributi alle persone che hanno seguito i corsi di preparazione
 
-L sulla formazione professionale
+1 La Confederazione può versare contributi alle persone che hanno seguito i corsi di
 
-Art. 57
+preparazione agli esami federali di professione e agli esami professionali federali
+superiori (art. 28).
+2 I contributi coprono al massimo il 50 per cento dei costi computabili dei corsi.
+3 Il Consiglio federale stabilisce le condizioni per il diritto ai contributi, il tasso di
+
+contribuzione e i costi computabili dei corsi.
+4 Alle persone che frequentano corsi di preparazione agli esami federali di profes-
+
+sione e agli esami professionali federali superiori la Confederazione può accordare
+contributi parziali su domanda. Il Consiglio federale disciplina i dettagli.
+Art. 56b22
+
+Sistema d’informazione
+
+1 La SEFRI gestisce un sistema d’informazione per controllare il versamento dei
+
+contributi di cui all’articolo 56a nonché per elaborare e valutare le relative statistiche.
+2 Nel sistema d’informazione la SEFRI tratta i dati seguenti:
+
+21
+22
+23
+
+a.
+
+informazioni per l’identificazione dei beneficiari dei contribuiti di cui
+all’articolo 56a capoversi 1 e 4;
+
+b.
+
+informazioni per l’identificazione delle persone che hanno sostenuto gli
+esami federali di professione e gli esami professionali federali superiori di
+cui all’articolo 28;
+
+c.
+
+numero di assicurato delle persone di cui alle lettere a e b secondo l’articolo 50c della legge federale del 20 dicembre 194623 sull’assicurazione per
+la vecchiaia e per i superstiti;
+
+d.
+
+informazioni sui contribuiti ricevuti secondo l’articolo 56a capoversi 1 e 4;
+
+e.
+
+informazioni sui corsi di preparazione seguiti;
+
+f.
+
+informazioni sugli esami federali di professione e sugli esami professionali
+federali superiori sostenuti.
+
+Introdotto dal n. I della LF del 16 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 5143;
+FF 2016 2701).
+Introdotto dal n. I della LF del 16 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 5143;
+FF 2016 2701).
+RS 831.10
+
+19
 
 412.10
+
+Istruzione professionale
+
+3 Il Consiglio federale emana disposizioni sull’organizzazione e sulla gestione del
+
+sistema d’informazione, nonché su sicurezza, durata di conservazione e cancellazione dei dati.
+4 Può affidare a terzi la gestione del sistema d’informazione e il trattamento dei dati.
+
+Art. 57
 
 Condizioni e oneri
 
@@ -1286,7 +1364,7 @@ Riduzione e rifiuto dei contributi
 La Confederazione riduce i contributi già assegnati o rifiuta nuovi contributi qualora
 il beneficiario trascuri o leda in modo grave i propri compiti e obblighi previsti nella
 presente legge.
-Art. 59
+Art. 5924
 
 Finanziamento e partecipazione della Confederazione
 
@@ -1295,20 +1373,38 @@ Finanziamento e partecipazione della Confederazione
 per un periodo pluriennale di sovvenzionamento:
 a.
 
-il limite di spesa per i contributi forfettari ai Cantoni conformemente all’articolo 53;
+il limite di spesa per:
+1. i contributi forfettari ai Cantoni secondo l’articolo 53,
+2. i contributi di cui all’articolo 56 per l’organizzazione degli esami federali di professione e degli esami professionali federali superiori nonché
+per i cicli di formazione nelle scuole specializzate superiori,
+3. i contributi di cui all’articolo 56a alle persone che hanno seguito i corsi
+di preparazione;
 
 b.
 
-il credito d’impegno per i contributi a progetti conformemente all’articolo 54, a prestazioni particolari di interesse pubblico secondo l’articolo 55,
-all’organizzazione degli esami federali di professione e degli esami professionali federali superiori e a cicli di formazione nelle scuole specializzate
-superiori conformemente all’articolo 56.
+il credito d’impegno per:
+1. i contributi di cui all’articolo 54 per progetti di sviluppo della formazione professionale e di sviluppo della qualità,
+2. i contributi di cui all’articolo 55 per prestazioni particolari di interesse
+pubblico.
 
 2 Un quarto delle spese dell’ente pubblico per la formazione professionale confor-
 
 memente alla presente legge rappresenta il valore indicativo per la partecipazione
-alle spese della Confederazione. La Confederazione versa un importo pari al 10 per
-cento di questa partecipazione come contributo ai progetti e alle prestazioni di cui
-agli articoli 54 e 55.
+alle spese da parte della Confederazione. La Confederazione versa un importo pari al
+
+24
+
+20
+
+Nuovo testo giusta il n. I della LF del 16 dic. 2016, in vigore dal 1° gen. 2018
+(RU 2017 5143; FF 2016 2701).
+
+L sulla formazione professionale
+
+412.10
+
+massimo al 10 per cento di questa partecipazione come contributo per progetti e
+prestazioni secondo gli articoli 54 e 55.
 
 Sezione 2: Fondo per la formazione professionale
 Art. 60
@@ -1317,20 +1413,14 @@ Art. 60
 promuovere la formazione professionale, le organizzazioni del mondo del
 lavoro competenti in materia di formazione, di formazione continua e di esami, possono istituire e alimentare propri fondi a favore della formazione professionale.
 
-19
-
-412.10
-
-Istruzione professionale
-
 2 Le organizzazioni delineano l’obiettivo di promozione del loro fondo a favore della
 
 formazione professionale. Esse devono segnatamente sostenere le aziende del loro
-ramo nella formazione specifica al settore professionale.20
+ramo nella formazione specifica al settore professionale.25
 3 Su richiesta dell’organizzazione competente, il Consiglio federale può dichiarare
 
 obbligatoria la partecipazione a un fondo a favore della formazione professionale per
-le tutte le aziende del ramo e obbligare queste ultime a versare contributi di formazione. Le disposizioni della legge federale del 28 settembre 195621 concernente il
+le tutte le aziende del ramo e obbligare queste ultime a versare contributi di formazione. Le disposizioni della legge federale del 28 settembre 195626 concernente il
 conferimento del carattere obbligatorio generale al contratto collettivo di lavoro si
 applicano per analogia.
 4 Il Consiglio federale può procedere in questo senso a condizione che:
@@ -1365,23 +1455,24 @@ professionale o che possono fornire la prova della fornitura di adeguate prestaz
 di formazione o di formazione continua, non possono essere obbligate a effettuare
 ulteriori versamenti a un fondo a favore della formazione professionale dichiarato di
 obbligatorietà generale.
-7 La
 
-SEFRI esercita la vigilanza sui fondi dichiarati di obbligatorietà generale.
-L’ordinanza disciplina i dettagli della presentazione dei conti e della revisione.
-
-20
-21
-
-20
+25
+26
 
 Nuovo testo del per. giusta il n. 13 dell’all. alla LF del 20 giu. 2014 sulla formazione
 continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 RS 221.215.311
 
-L sulla formazione professionale
+21
 
 412.10
+
+Istruzione professionale
+
+7 La
+
+SEFRI esercita la vigilanza sui fondi dichiarati di obbligatorietà generale.
+L’ordinanza disciplina i dettagli della presentazione dei conti e della revisione.
 
 Capitolo 9: Rimedi giuridici, disposizioni penali, esecuzione
 Sezione 1: Rimedi giuridici
@@ -1392,9 +1483,9 @@ a.
 
 l’autorità cantonale designata dal Cantone, per le decisioni di autorità cantonali e di operatori con mandato cantonale;
 
-b.22 la SEFRI, per altre decisioni di organizzazioni estranee all’amministrazione
+b.27 la SEFRI, per altre decisioni di organizzazioni estranee all’amministrazione
 federale;
-c. e d. ...23
+c. e d. ...28
 2 Per il rimanente, la procedura è retta dalle disposizioni generali sulla procedura
 
 amministrativa federale.
@@ -1432,17 +1523,14 @@ b.
 utilizza un titolo atto a suscitare l’impressione che egli abbia superato
 l’esame corrispondente o seguito con successo una procedura di qualificazione equivalente.
 
-2 Sono fatte salve le disposizioni penali della legge federale del 19 dicembre 198624
+2 Sono fatte salve le disposizioni penali della legge federale del 19 dicembre 198629
 
 contro la concorrenza sleale.
-Art. 64
+27
+28
+29
 
-Procedimento penale
-
-Il procedimento penale spetta ai Cantoni.
 22
-23
-24
 
 Nuovo testo giusta il n. 35 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
@@ -1450,11 +1538,15 @@ Abrogate dal n. 35 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrat
 con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 RS 241
 
-21
+L sulla formazione professionale
+
+Art. 64
 
 412.10
 
-Istruzione professionale
+Procedimento penale
+
+Il procedimento penale spetta ai Cantoni.
 
 Sezione 3: Esecuzione
 Art. 65
@@ -1489,7 +1581,7 @@ Delega di compiti a terzi
 
 La Confederazione e i Cantoni possono affidare a organizzazioni del mondo del
 lavoro compiti d’esecuzione. Queste organizzazioni possono riscuotere emolumenti
-per le loro decisioni e per i servizi da loro prestati.25
+per le loro decisioni e per i servizi da loro prestati.30
 Art. 68
 
 Riconoscimento di diplomi e certificati esteri; cooperazione e
@@ -1509,25 +1601,22 @@ Commissione federale della formazione professionale
 1 Il Consiglio federale nomina una Commissione federale della formazione profes-
 
 sionale.
-2 La Commissione è composta di al massimo 15 rappresentanti della Confedera-
 
-zione, dei Cantoni, delle organizzazioni del mondo del lavoro e delle cerchie scientifiche. I Cantoni possono proporre tre membri.
-3 La Commissione è presieduta dal segretario di Stato della SEFRI26.
-
-25
-26
-
-22
+30
 
 Per. introdotto dal n. II della LF del 17 dic. 2004, in vigore dal 5 ott. 2005
 (RU 2005 4635; FF 2004 113).
-Nuova espr. giusta il n. I 7 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in
-vigore dal 1° gen. 2013 (RU 2012 3655).
 
-L sulla formazione professionale
+23
 
 412.10
 
+Istruzione professionale
+
+2 La Commissione è composta di al massimo 15 rappresentanti della Confedera-
+
+zione, dei Cantoni, delle organizzazioni del mondo del lavoro e delle cerchie scientifiche. I Cantoni possono proporre tre membri.
+3 La Commissione è presieduta dal segretario di Stato della SEFRI31.
 4 La SEFRI gestisce la segreteria.
 
 Art. 70
@@ -1558,7 +1647,7 @@ Art. 71
 
 Commissione federale di maturità professionale
 
-Il Consiglio federale istituisce una Commissione federale di maturità professionale.27 La Commissione è organo consultivo per le questioni inerenti alla maturità
+Il Consiglio federale istituisce una Commissione federale di maturità professionale.32 La Commissione è organo consultivo per le questioni inerenti alla maturità
 professionale, in particolare per quelle relative al riconoscimento delle procedure di
 qualificazione.
 
@@ -1575,23 +1664,25 @@ Disposizioni transitorie
 1 Le vigenti ordinanze cantonali e federali in materia di formazione professionale
 
 devono essere sostituite o adeguate entro cinque anni dall’entrata in vigore della presente legge.
+31
+32
+
+24
+
+Nuova espr. giusta il n. I 7 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in
+vigore dal 1° gen. 2013 (RU 2012 3655).
+Nuovo testo giusta il n. I 6.2 dell’O del 9 nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+
+L sulla formazione professionale
+
+412.10
+
 2 I titoli protetti acquisiti conformemente al diritto previgente continuano ad essere
 
 tutelati.
 3 Il passaggio ai contributi forfettari ai sensi dell’articolo 53 capoverso 2 avviene in
 
 modo progressivo entro quattro anni.
-
-27
-
-Nuovo testo giusta il n. I 6.2 dell’O del 9 nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
-
-23
-
-412.10
-
-Istruzione professionale
-
 4 La partecipazione alle spese della Confederazione è adeguata progressivamente
 
 alla quota stabilita nell’articolo 59 capoverso 2 entro quattro anni.
@@ -1602,17 +1693,18 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200428
+Data dell’entrata in vigore: 1° gennaio 200433
 
-28
-
-24
+33
 
 DCF del 19 nov. 2003
 
-L sulla formazione professionale
+25
 
 412.10
+
+Istruzione professionale
+
 Allegato
 (art. 72)
 
@@ -1621,31 +1713,25 @@ I
 Le seguenti leggi sono abrogate:
 1.
 
-legge federale del 19 aprile 197829 sulla formazione professionale;
+legge federale del 19 aprile 197834 sulla formazione professionale;
 
 2.
 
-legge federale del 19 giugno 199230 sugli aiuti finanziari alle scuole superiori di lavoro sociale.
+legge federale del 19 giugno 199235 sugli aiuti finanziari alle scuole superiori di lavoro sociale.
 
 II
 Gli atti legislativi seguenti sono modificati come segue:
-...31
+...36
 
-29
+34
 
-30
-31
+35
+36
+
+26
 
 [RU 1979 1687, 1985 660 I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all. n.
 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 all. n. 1, 1998 1822 art. 2, 1999 2374 I 2,
 2003 187 n. II 2]
 [RU 1992 1973]
 Le mod. possono essere consultate alla RU 2003 4557.
-
-25
-
-412.10
-
-26
-
-Istruzione professionale
