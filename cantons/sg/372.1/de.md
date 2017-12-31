@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SG"
 number: "372.1"
-title: "Gesetz über Mutterschaftsbeiträge"
+title: "Gesetz über Elternschaftsbeiträge"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/372.1/versions/1336/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/372.1/versions/2326/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14777"
 format: "lexwork"
 ---
 
 372.1
 
-Gesetz<br>über Mutterschaftsbeiträge
+Gesetz<br>über Elternschaftsbeiträge\*
 
-(GMB)
+(GEB)
 
-vom 05.12.1985 (Stand 23.01.2007)
+vom 05.12.1985 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -25,22 +25,27 @@ erlässt
 
 als Gesetz:[^2]
 
-###### Art. 1 Grundsatz
+###### Art. 1 Grundsätze\*
 
-<sup>1</sup> Die Mutter hat bei der Geburt eines Kindes Anspruch auf Mutterschaftsbeiträge ihrer Wohnsitzgemeinde[^3], wenn:
+<sup>1</sup> Eltern haben bei der Geburt eines Kindes Anspruch auf Elternschaftsbeiträge, wenn:\*
 
-- a) sie sich persönlich der Pflege und der Erziehung des Kindes widmet und
+- a)\* sich wenigstens ein Elternteil persönlich der Pflege und der Erziehung des Kindes widmet und
 - b)\* der Lebensbedarf das anrechenbare Einkommen übersteigt.
+
+<sup>1<sup>bis</sup></sup> Anspruchsberechtigt ist derjenige Elternteil, der das Kind hauptsächlich betreut.\*
 
 <sup>2</sup> Die Mehrfachgeburt ist der Einzelgeburt gleichgestellt.
 
 ###### Art. 2\* Lebensbedarf
 
-<sup>1</sup> Der Lebensbedarf entspricht bei der alleinstehenden Mutter dem Betrag des für Alleinstehende, bei der verheirateten oder mit der eingetragenen Partnerin[^4] oder mit dem Vater zusammenlebenden Mutter dem Betrag des für Ehepaare oder eingetragene Partner massgebenden allgemeinen Lebensbedarfs für ordentliche Ergänzungsleistungen.
+<sup>1</sup> Der Lebensbedarf entspricht:\*
 
-<sup>2</sup> Leben Kinder, für die eine Unterhaltspflicht der Eltern besteht, mit der Mutter im gleichen Haushalt, wird der Lebensbedarf erhöht für das erste Kind um einen Viertel, für das zweite Kind um einen Fünftel und für jedes weitere Kind um einen Sechstel des Betrages des für Alleinstehende massgebenden allgemeinen Lebensbedarfs für ordentliche Ergänzungsleistungen, erhöht um einen Zwanzigstel. Dem Lebensbedarf werden hinzugerechnet:
+- a)\* beim alleinstehenden Elternteil dem Betrag des für Alleinstehende massgebenden allgemeinen Lebensbedarfs für ordentliche Ergänzungsleistungen;
+- b)\* beim Elternteil, der mit dem anderen Elternteil zusammenlebt oder mit einer anderen Person verheiratet ist und zusammenlebt oder mit einer Person in eingetragener Partnerschaft[^3] zusammenlebt, dem Betrag des für Ehepaare oder eingetragene Partner massgebenden allgemeinen Lebensbedarfs für ordentliche Ergänzungsleistungen.
 
-- a) Mietzinsausgaben für die Wohnung, höchstens bis zum Betrag der nach den Bestimmungen über die ausserordentlichen Ergänzungsleistungen höchstzulässigen Mietzinsausgaben;
+<sup>2</sup> Leben Kinder, für die eine Unterhaltspflicht der Eltern besteht, im gleichen Haushalt, wird der Lebensbedarf erhöht für das erste Kind um einen Viertel, für das zweite Kind um einen Fünftel und für jedes weitere Kind um einen Sechstel des Betrages des für Alleinstehende massgebenden allgemeinen Lebensbedarfs für ordentliche Ergänzungsleistungen, erhöht um einen Zwanzigstel. Dem Lebensbedarf werden hinzugerechnet:\*
+
+- a)\* Mietzinsausgaben für die Wohnung, höchstens bis zum Betrag der nach den Bestimmungen über die ordentlichen Ergänzungsleistungen höchstzulässigen Mietzinsausgaben;
 - b) Hypothekarzins und Gebäudeunterhaltskosten nach den Bestimmungen über die ordentlichen Ergänzungsleistungen;
 - c) Prämien für Kranken- und Unfallversicherung für die Behandlung in der allgemeinen Abteilung;
 - d) ungedeckte Kosten aus Krankheit;
@@ -48,12 +53,15 @@ als Gesetz:[^2]
 
 ###### Art. 3\* Anrechenbares Einkommen a) Grundsatz
 
-<sup>1</sup> Anrechenbar ist das Einkommen der Mutter und des mit ihr verheirateten oder zusammenlebenden Vaters oder ihres Ehegatten oder ihrer eingetragenen Partnerin.[^5]
+<sup>1</sup> Anrechenbar ist das Einkommen:\*
+
+- a)\* des anspruchsberechtigten Elternteils und
+- b)\* des mit ihm zusammenlebenden anderen Elternteils oder der mit ihm verheirateten und zusammenlebenden anderen Person oder der mit ihm in eingetragener Partnerschaft[^4] zusammenlebenden Person.
 
 <sup>2</sup> Als Einkommen werden angerechnet:
 
 - a) Nettoerwerbseinkommen;
-- b) Nettoerwerbseinkommen, das der freiwillig nicht oder teilweise erwerbstätige Vater oder Ehemann oder die eingetragene Partnerin aus einer zumutbaren Erwerbstätigkeit erzielen würde;
+- b)\* Nettoerwerbseinkommen, das die freiwillig nicht oder teilweise erwerbstätige Person nach Abs. 1 Bst. b dieser Bestimmung aus einer zumutbaren Erwerbstätigkeit erzielen würde;
 - c) Kinder- und Familienzulagen;
 - d) Unterhalts- und Unterstützungsbeiträge;
 - e) Kapitalerträge;
@@ -63,12 +71,12 @@ als Gesetz:[^2]
 
 <sup>3</sup> Der Betrag wird herabgesetzt um:
 
-- 1. die um die Stipendien verminderten Aus- und Weiterbildungskosten der Mutter und des mit ihr verheirateten oder zusammenlebenden Vaters oder Ehemannes oder ihrer eingetragenen Partnerin;
-- 2. die Unterhaltsbeiträge, welche die Mutter und der mit ihr verheiratete oder zusammenlebende Vater oder Ehegatte oder die eingetragene Partnerin an Dritte bezahlen.
+- 1.\* die um die Stipendien verminderten Aus- und Weiterbildungskosten des anspruchsberechtigten Elternteils und der Person nach Abs. 1 Bst. b dieser Bestimmung;
+- 2.\* die Unterhaltsbeiträge, welche der anspruchsberechtigte Elternteil und die Person nach Abs. 1 Bst. b dieser Bestimmung an Dritte bezahlen.
 
 ###### Art. 3<sup>bis</sup>\* b) Globaleinkommen
 
-<sup>1</sup> Lebt die Mutter mit dem Kind in Wohn- und Wirtschaftsgemeinschaft mit Dritten zusammen und trifft die Wohnpartner keine familienrechtliche Leistungspflicht, so sind wenigstens drei Fünftel des nach den Bestimmungen über die Alters- und Hinterlassenenversicherung[^6] für alleinstehende Familienglieder massgebenden Globaleinkommens anzurechnen.
+<sup>1</sup> Lebt der anspruchsberechtigte Elternteil mit dem Kind in Wohn- und Wirtschaftsgemeinschaft mit Dritten zusammen und trifft die Wohnpartner keine familienrechtliche Leistungspflicht, so sind wenigstens drei Fünftel des nach den Bestimmungen über die Alters- und Hinterlassenenversicherung[^5] für alleinstehende Familienmitglieder massgebenden Globaleinkommens anzurechnen.\*
 
 ###### Art. 4\* Bemessungsperiode
 
@@ -94,36 +102,41 @@ als Gesetz:[^2]
 
 ###### Art. 8\* Zuständigkeit
 
-<sup>1</sup> Die Wohnsitzgemeinde[^7] der Mutter richtet die Beiträge aus.[^8]
+<sup>1</sup> Die Wohnsitzgemeinde[^6] des anspruchsberechtigten Elternteils richtet die Beiträge aus.[^7]\*
 
-<sup>2</sup> Die politische Gemeinde kann diese Aufgabe einer öffentlichen oder privaten sozialen Beratungsstelle[^9] übertragen.
+<sup>2</sup> Die politische Gemeinde kann diese Aufgabe einer öffentlichen oder privaten sozialen Beratungsstelle[^8] übertragen.
 
 ###### Art. 8<sup>bis</sup>\* Auszahlung an Dritte
 
-<sup>1</sup> Die zuständige Gemeindebehörde kann die Auszahlung an Dritte vornehmen, wenn die Mutter die Beiträge nicht für die Deckung des Lebensbedarfs verwendet oder dazu nicht in der Lage ist.
+<sup>1</sup> Die zuständige Gemeindebehörde kann die Auszahlung an Dritte vornehmen, wenn die Beiträge nicht für die Deckung des Lebensbedarfs verwendet werden oder der anspruchsberechtigte Elternteil dazu nicht in der Lage ist.\*
 
 ###### Art. 9 Anmeldung und Meldepflicht
 
-<sup>1</sup> Die Mutter hat den Anspruch spätestens ein Jahr nach der Geburt anzumelden.\*
+<sup>1</sup> Der anspruchsberechtigte Elternteil hat den Anspruch spätestens ein Jahr nach der Geburt anzumelden.\*
 
-<sup>2</sup> Sie hat Änderungen der persönlichen oder der finanziellen Verhältnisse während der Beitragsdauer unverzüglich zu melden.
+<sup>2</sup> Er hat Änderungen der persönlichen oder der finanziellen Verhältnisse während der Beitragsdauer unverzüglich zu melden.\*
 
 ###### Art. 10 Ausschluss
 
-<sup>1</sup> Kein Anspruch auf Beiträge besteht, wenn die Mutter:
+<sup>1</sup> Kein Anspruch auf Beiträge besteht, wenn der anspruchsberechtigte Elternteil:\*
 
 - a)\* bei der Geburt den Wohnsitz nicht im Kanton St.Gallen hatte;
-- b) die erforderlichen Auskünfte[^10] vorenthält.
+- b)\* die erforderlichen Auskünfte[^9] vorenthält;
+- c)\* Sozialhilfe bezieht.
 
 ###### Art. 11 Rückerstattung
 
 <sup>1</sup> Wer durch unwahre oder unvollständige Angaben Beiträge erwirkt oder entscheidende Änderungen der Verhältnisse nicht meldet, hat die zu Unrecht bezogenen Beiträge zurückzuerstatten.
 
-###### Art. 12 [^11]
+###### Art. 11a\* Freiwillige Beiträge
+
+<sup>1</sup> Die Wohnsitzgemeinde kann den Eltern nach Ablauf der Beitragsdauer auf Gesuch hin und bis zur Schulpflicht des Kindes weitere Beiträge zur Verhinderung einer Notlage ausrichten.
+
+###### Art. 12 [^10]
 
 ###### Art. 13 Vollzugsvorschriften
 
-<sup>1</sup> Der Regierungsrat erlässt durch Verordnung[^12] Vorschriften über das Verfahren.
+<sup>1</sup> Der Regierungsrat erlässt durch Verordnung[^11] Vorschriften über das Verfahren.
 
 ###### Art. 14 Anpassung an veränderte Verhältnisse
 
@@ -133,7 +146,7 @@ als Gesetz:[^2]
 
 ###### Art. 15 Vollzugsbeginn
 
-<sup>1</sup> Der Regierungsrat bestimmt den Vollzugsbeginn dieses Gesetzes.[^13]
+<sup>1</sup> Der Regierungsrat bestimmt den Vollzugsbeginn dieses Gesetzes.[^12]
 
 nGS 34–108
 
@@ -142,18 +155,43 @@ nGS 34–108
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 34–108 | 05.12.1985 | 01.07.1986 |
+| Erlasstitel | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 1 | Artikeltitel geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 1, Abs. 1 | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 1, Abs. 1, a) | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 1, Abs. 1, b) | geändert | 27–85 | 12.11.1992 | *keine Angabe* |
+| Art. 1, Abs. 1<sup>bis</sup> | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 2 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
+| Art. 2, Abs. 1 | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 2, Abs. 1, a) | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 2, Abs. 1, b) | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 2, Abs. 2 | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 2, Abs. 2, a) | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 3 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
+| Art. 3, Abs. 1 | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 3, Abs. 1, a) | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 3, Abs. 1, b) | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 3, Abs. 2, b) | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 3, Abs. 3, 1. | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 3, Abs. 3, 2. | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 3<sup>bis</sup> | eingefügt | 27–85 | 12.11.1992 | *keine Angabe* |
 | Art. 3<sup>bis</sup> | geändert | 34–107 | 11.11.1999 | *keine Angabe* |
+| Art. 3<sup>bis</sup>, Abs. 1 | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 4 | geändert | 27–85 | 12.11.1992 | *keine Angabe* |
 | Art. 5 | geändert | 27–85 | 12.11.1992 | *keine Angabe* |
 | Art. 7, Abs. 2 | geändert | 27–85 | 12.11.1992 | *keine Angabe* |
 | Art. 8 | aufgehoben | 35–49 | 01.06.2000 | *keine Angabe* |
+| Art. 8, Abs. 1 | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 8<sup>bis</sup> | eingefügt | 27–85 | 12.11.1992 | *keine Angabe* |
+| Art. 8<sup>bis</sup>, Abs. 1 | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 9, Abs. 1 | geändert | 27–85 | 12.11.1992 | *keine Angabe* |
+| Art. 9, Abs. 1 | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 9, Abs. 2 | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 10, Abs. 1 | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 10, Abs. 1, a) | geändert | 27–85 | 12.11.1992 | *keine Angabe* |
+| Art. 10, Abs. 1, b) | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 10, Abs. 1, c) | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 11a | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 14, Abs. 1 | aufgehoben | 27–85 | 12.11.1992 | *keine Angabe* |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -174,17 +212,41 @@ nGS 34–108
 | 01.06.2000 | *keine Angabe* | Art. 8 | aufgehoben | 35–49 |
 | 23.01.2007 | *keine Angabe* | Art. 2 | geändert | 42–55 |
 | 23.01.2007 | *keine Angabe* | Art. 3 | geändert | 42–55 |
+| 25.04.2017 | 01.01.2018 | Erlasstitel | geändert | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 1 | Artikeltitel geändert | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 1, Abs. 1 | geändert | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 1, Abs. 1, a) | geändert | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 1, Abs. 1<sup>bis</sup> | eingefügt | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 2, Abs. 1 | geändert | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 2, Abs. 1, a) | eingefügt | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 2, Abs. 1, b) | eingefügt | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 2, Abs. 2 | geändert | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 2, Abs. 2, a) | geändert | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 3, Abs. 1 | geändert | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 3, Abs. 1, a) | eingefügt | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 3, Abs. 1, b) | eingefügt | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 3, Abs. 2, b) | geändert | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 3, Abs. 3, 1. | geändert | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 3, Abs. 3, 2. | geändert | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 3<sup>bis</sup>, Abs. 1 | geändert | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 8, Abs. 1 | geändert | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 8<sup>bis</sup>, Abs. 1 | geändert | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 9, Abs. 1 | geändert | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 9, Abs. 2 | geändert | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 10, Abs. 1 | geändert | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 10, Abs. 1, b) | geändert | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 10, Abs. 1, c) | eingefügt | 2017-064 |
+| 25.04.2017 | 01.01.2018 | Art. 11a | eingefügt | 2017-064 |
 
 [^1]: ABl 1985, 259.
-[^2]: Abgekürzt GMB. Vom Grossen Rat erlassen am 23. Oktober 1985; nach unbenützter Referendumsfrist rechtsgültig geworden am 5. Dezember 1985; in Vollzug ab 1. Juli 1986.
-[^3]: Vgl. Art. 4 und 5 der VV zum GMB vom 28. Mai 1986, sGS 372.11; Art. 23 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+[^2]: Abgekürzt GEB. Vom Grossen Rat erlassen am 23. Oktober 1985; nach unbenützter Referendumsfrist rechtsgültig geworden am 5. Dezember 1985; in Vollzug ab 1. Juli 1986.
+[^3]: Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni 2004, SR 211.231.
 [^4]: Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni 2004, SR 211.231.
-[^5]: Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni 2004, SR 211.231.
-[^6]: eidgV über die Alters- und Hinterlassenenversicherung vom 31. Oktober 1947, SR 831.101.
-[^7]: Vgl. Art. 4 und 5 der VV zum GMB, sGS 372.11; Art. 23 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-[^8]: Vgl. Art. 1 Abs. 1 der VV zum GMB, sGS 372.11.
-[^9]: Vgl. Art. 1 Abs. 2 der VV zum GMB, sGS 372.11.
-[^10]: Vgl. Art. 2 der VV zum GMB, sGS 372.11.
-[^11]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^12]: VV zum GMB, sGS 372.11.
-[^13]: 1. Juli 1986; vgl. Art. 6 VV zum GMB, sGS 372.11.
+[^5]: eidgV über die Alters- und Hinterlassenenversicherung vom 31. Oktober 1947, SR 831.101.
+[^6]: Vgl. Art. 4 und 5 der VV zum GEB, sGS 372.11; Art. 23 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+[^7]: Vgl. Art. 1 Abs. 1 der VV zum GEB, sGS 372.11.
+[^8]: Vgl. Art. 1 Abs. 2 der VV zum GMB, sGS 372.11.
+[^9]: Vgl. Art. 2 der VV zum GEB, sGS 372.11.
+[^10]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^11]: VV zum GMB, sGS 372.11.
+[^12]: 1. Juli 1986; vgl. Art. 6 VV zum GMB, sGS 372.11.
