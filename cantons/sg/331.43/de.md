@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.43"
 title: "Regierungsbeschluss über die Spitalliste Rehabilitation"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/85076/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/85077/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17249"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Spitalliste Rehabilitation
-vom 23. Dezember 2014 (Stand 1. Juli 2016)
+vom 23. Dezember 2014 (Stand 1. Januar 2018)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -61,9 +61,11 @@ Bestimmung
 Erlass
 Anhang –
 Anhang –
+Anhang –
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -71,19 +73,23 @@ nGS-Fundstelle
 2015-084
 2015-085
 2016-080
+2018-021
 
 Erlassdatum
 23.12.2014
 05.05.2015
 31.05.2016
+19.12.2017
 
 Vollzugsbeginn
 01.01.2015
 01.04.2015
 01.07.2016
+01.01.2018
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -91,12 +97,14 @@ nGS-Fundstelle
 2015-084
 2015-085
 2016-080
+2018-021
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 23.12.2014
 05.05.2015
 31.05.2016
+19.12.2017
 
 2
 
@@ -104,9 +112,11 @@ Vollzugsbeginn
 01.01.2015
 01.04.2015
 01.07.2016
+01.01.2018
 
 Bestimmung
 Erlass
+Anhang –
 Anhang –
 Anhang –
 
@@ -176,7 +186,7 @@ RehaClinic Zollikerberg
 RehaClinic Kilchberg
 Rehazentrum Affoltern a. A.
 
-Leistungsauftrag gültig bis 31. Dezember 2017
+Leistungsauftrag gültig bis 31. März 2018 3
 MS: Muskuloskelettale Rehabilitation
 Q: Paraplegiologische Rehabilitation
 PS: Psychosomatisch-sozialmedizinische
@@ -198,6 +208,8 @@ b:	Der Leistungsauftrag an das REHAB Basel beschränkt sich auf Wachkomapatient
 c:	Der Leistungsauftrag in Frührehabilitation an das Schweizer Paraplegikerzentrum Nottwil beschränkt sich auf das in der paraplegiologischen Rehabilitation definierte Leistungsspektrum.
 1
 2
+3
 
 Geändert durch II. Nachtrag vom 31. Mai 2016, nGS 2016-080.
 Geändert durch Nachtrag vom 5. Mai 2015, nGS 2015-085.
+Geändert durch IV. Nachtrag vom 19. Dezember 2017, nGS 2018-021.
