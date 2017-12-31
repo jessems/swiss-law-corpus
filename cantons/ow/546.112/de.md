@@ -1,293 +1,122 @@
 ---
 jurisdiction: "OW"
 number: "546.112"
-title: "Ausführungsbestimmungen über die Stützpunktaufgaben der Feuerwehr der Gemeinde Sarnen"
+title: "Ausführungsbestimmungen über die Stützpunktaufgaben der Feuerwehren der Gemeinden Sarnen und Engelberg"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/68651/de"
+version: "2018-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/546.112/versions/1268/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13396"
-format: "pdf"
+format: "lexwork"
 ---
 
 546.112
-Ausführungsbestimmungen
-über die Stützpunktaufgaben der Feuerwehr der
-Gemeinde Sarnen
-vom 17. Mai 2004 1
+
+Ausführungsbestimmungen<br>über die Stützpunktaufgaben der Feuerwehren der Gemeinden Sarnen und Engelberg
+
+vom 05.12.2017 (Stand 01.01.2018)
+
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 16 Absatz 2 Buchstabe a des Feuerwehrgesetzes vom
-23. Oktober 2008 2 sowie Artikel 5 Buchstabe b der Verordnung über den
-Koordinierten Sanitätsdienst vom 27. Januar 2006 3, 4
+
+gestützt auf Artikel 16 Absatz 2 Buchstabe a des Feuerwehrgesetzes vom 23. Oktober 2008[^1],
+
 beschliesst:
-I. Allgemeine Bestimmungen
-Art. 1
 
-Grundsatz
+# 1. Allgemeine Bestimmungen
 
-Der Feuerwehr Sarnen werden im Rahmen dieser Ausführungsbestimmungen kantonale Stützpunktaufgaben übertragen.
+###### Art. 1 Grundsatz
 
-1
+<sup>1</sup> Die Feuerwehren Sarnen und Engelberg erfüllen die kantonalen Stützpunktaufgaben im Rahmen dieser Ausführungsbestimmungen.
 
-Sie
-untersteht
-dabei
-Feuerwehrinspektorates.
+# 2. Aufgaben und Ausrüstung
 
-2
+###### Art. 2 Aufgaben a. Feuerwehr Sarnen
 
-der
+<sup>1</sup> Die Feuerwehr Sarnen übernimmt folgende Aufgaben:
 
-Aufsicht
+- a. alle Einsätze, welche die Feuerwehr erfordern im Bereich der Anlagen der Zentralbahn, der Pilatus Zahnradbahn und in den Strassentunnels;
+- b. die Personenrettung und -bergung aus verunfallten Fahrzeugen im ganzen Sarneraatal;
+- c. Einsätze mit dem Hubretter und den schweren Löschpumpen zugunsten der Gemeinde- und Betriebsfeuerwehren und des Sanitätsdienstes;
+- d. Einsätze im ganzen Kantonsgebiet mit Spezialgeräten wie Wärmebildkamera, Rettungswinde usw.
 
-des
+###### Art. 3 b. Feuerwehr Engelberg
 
-kantonalen
+<sup>1</sup> Die Feuerwehr Engelberg übernimmt im ganzen Gemeindegebiet die Personenrettung und -bergung aus verunfallten Fahrzeugen, ausgenommen aus Schienenfahrzeugen und Seilbahnanlagen.
 
-II. Aufgaben, Ausbildung und Ausrüstung
-Art. 2
+###### Art. 4 Ausrüstung
 
-Aufgaben
+<sup>1</sup> Die Feuerwehren Sarnen und Engelberg verfügen über Stützpunkteinsatzmittel, welche der Kanton finanziert.
 
-Die Feuerwehr Sarnen übernimmt folgende Aufgaben:
-a. alle Einsätze, welche die Feuerwehr erfordern im Bereich der
-Bahnanlage und der Nationalstrasse, in den Strassentunnels sowie
-auf den Kantonsstrassen;
-b. die Personenrettung und -bergung aus verunfallten Fahrzeugen im
-ganzen Sarneraatal;
-1
+# 3. Alarmierung und Pikettdienst
 
-2
-3
-4
+###### Art. 5 Alarmierung
 
-OGS 2004, 43; geändert durch die Ausführungsbestimmungen zum
-Feuerwehrgesetz vom 2. Dezember 2008, in Kraft seit 1. Januar 2009 (OGS 2008,
-103)
-GDB 546.1
-GDB 540.21
-Geändert durch AB zum Feuerwehrgesetz (Anhang, Ziff. 2.)
+<sup>1</sup> Die Alarmierung erfolgt über die Einsatzleitzentrale der Kantonspolizei Obwalden.
 
-OGS 2004, 43
+###### Art. 6 Pikettdienst
 
-546.112
-c. unterstützt den Einsatz der mobilen Sanitätshilfsstelle; 5
-d. Einsätze mit dem Hubretter und den schweren Löschpumpen zu
-Gunsten der Gemeinde- und Betriebsfeuerwehren und des Sanitätsdienstes;
-e. Einsätze im ganzen Kantonsgebiet mit Spezialgeräten wie Wärmebildkamera und Rettungswinde.
-Art. 3
+<sup>1</sup> Pikettdienst wird nur in Ausnahmefällen durch das Feuerwehrkommando angeordnet und vom Feuerwehrinspektorat bewilligt.
 
-Ausbildung
+# 4. Kosten
 
-Das Feuerwehrkommando Sarnen regelt und organisiert in Absprache mit
-dem kantonalen Feuerwehrinspektorat die entsprechende Ausbildung.
-Art. 4
+###### Art. 7 Investitionen
 
-Ausrüstung
+<sup>1</sup> Der Regierungsrat legt die Kostenbeteiligung des Kantons an Fahrzeugen, Gebäulichkeiten und Gerätschaften für Stützpunktaufgaben im Einzelfall fest, welche auch für weitere Aufgaben genutzt werden.
 
-Die Feuerwehr Sarnen verfügt über Stützpunkteinsatzmittel, welche
-überwiegend vom Kanton finanziert worden sind. Sie sind im Anhang I zu
-diesen Ausführungsbestimmungen aufgeführt.
-III. Alarmierung und Pikettdienst
-Art. 5
+###### Art. 8 Betriebskosten a. Allgemein
 
-Alarmierung
+<sup>1</sup> Die Gemeinden Sarnen und Engelberg erfassen die Betriebskosten für Stützpunktaufgaben in einer gesonderten Rechnung, schliessen diese jeweils per 31. Dezember ab und übergeben sie bis spätestens 15. Januar dem kantonalen Feuerwehrinspektorat.
 
-Die Alarmierung erfolgt über die Einsatzzentrale der Kantonspolizei
-Obwalden.
-Art. 6
+<sup>2</sup> Als Betriebskosten gelten die Ausbildungs- und die Materialkosten sowie Wartung und Unterhalt des Stützpunktmaterials, der Gerätschaften und der Fahrzeuge.
 
-Pikettdienst
+###### Art. 9 b. Feuerwehr Sarnen
 
-Ein Pikettdienst wird nur in Ausnahmefällen auf Antrag des Feuerwehrkommandos oder des kantonalen Feuerwehrinspektorates angeordnet.
+<sup>1</sup> Die Personal- und Betriebskosten werden wie folgt entschädigt (Beträge in Fr.):
 
-1
+- a. Ausbildungskosten (Proben) pro AdF[^2] und Std.
+- b. Ausbildungskosten (Kurse) pro AdF und Tag
+- c. Garagierung pauschal pro Jahr für alle Fahrzeuge
+- d. Pauschalentschädigung für Administration pro Jahr
+- e. Materialverwalter pro Std.
 
-Die Erreichbarkeit der Angehörigen der Feuerwehr Sarnen wird über
-Telefon und Rufempfänger sichergestellt.
+###### Art. 10 c. Feuerwehr Engelberg
 
-2
+<sup>1</sup> Die Personal- und Betriebskosten werden wie folgt entschädigt (Beträge in Fr.):
 
-5
+- a. Ausbildungskosten (Proben) pro AdF und Std.
+- b. Ausbildungskosten (Kurse) pro AdF und Tag
+- c. Garagierung pauschal pro Jahr für alle Fahrzeuge
+- d. Pauschalentschädigung für Administration pro Jahr
+- e. Pauschalentschädigung für Materialverwalter pro Jahr
 
-2
+###### Art. 11 Einsatzkosten
 
-Geändert durch AB zum Feuerwehrgesetz (Anhang, Ziff. 2.)
+<sup>1</sup> Die Kostenverrechnung richtet sich nach den Ausführungsbestimmungen über die Kosten der Feuerwehr-, Ölwehr-, Chemiewehr- und Strahlschutzeinsätze[^3].
 
-546.112
-IV. Kosten
-Art. 7
+**Informationen zum Erlass**
 
-Betriebskosten
+Ursprüngliche Fundstelle OGS 2017, 66
 
-Die
-Gemeinde
-Sarnen
-erfasst
-die
-Betriebskosten
-für
-Stützpunktaufgaben in einer gesonderten Rechnung, schliesst diese
-jeweils per 31. Dezember ab und übergibt sie bis spätestens 15. Januar
-dem kantonalen Feuerwehrinspektorat.
-
-1
-
-Als Betriebskosten gelten die Ausbildungskosten sowie die
-Materialkosten für die Ausbildung, die Pauschalentschädigung für die
-administrativen Aufwendungen, Pauschalentschädigungen für Fahrzeuge
-(samt Garagierung) sowie die Entschädigung für Wartung und Unterhalt
-der Fahrzeuge und Gerätschaften.
-
-2
-
-Diese Betriebskosten werden nach den in Anhang II aufgeführten
-Ansätzen entschädigt.
-
-3
-
-Art. 8
-
-Einsatzkosten
-
-Die Einsatzkosten werden durch die Gemeinde Sarnen pro Einsatz
-erfasst und dem kantonalen Feuerwehrinspektorat jeweils gesondert in
-Rechnung gestellt. Die Rechnungsstellung an am Schadenereignis
-betroffene Drittpersonen bzw. an weitere Kostenträger ist Sache des
-Feuerwehrinspektorates.
-
-1
-
-Der Kostenersatz eines Einsatzes zur Unterstützung einer Gemeindefeuerwehr richtet sich nach Art. 18 Abs. 2 des Feuerwehrgesetzes 6. 7 Die
-Abrechnung erfolgt ebenfalls über das kantonale Feuerwehrinspektorat,
-das für die Weiterverrechnung zulasten der unterstützten Feuerwehr
-zuständig ist.
-2
-
-Art. 9 8
-
-Investitionen
-
-Die Kostenbeteiligung des Kantons an Fahrzeugen, Gebäulichkeiten
-und Gerätschaften für Stützpunktaufgaben wird vom Regierungsrat im
-Einzelfall festgelegt.
-
-1
-
-Für alle weiteren Anschaffungen gelten die Ansätze gemäss Art. 20 der
-Ausführungsbestimmungen zum Feuerwehrgesetz 9.
-
-2
-
-6
-7
-8
-9
-
-GDB 546.1
-Satz 1 geändert durch AB zum Feuerwehrgesetz (Anhang, Ziff. 2.)
-Fassung gemäss AB zum Feuerwehrgesetz (Anhang, Ziff. 2.)
-GDB 546.111
-3
-
-546.112
-V. Übergangs- und Schlussbestimmungen
-Art. 10 10
-Art. 11
-
-Inkrafttreten
-
-Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar
-2004 in Kraft.
-
-10
-
-4
-
-Aufgehoben durch AB zum Feuerwehrgesetz (Anhang, Ziff. 2.)
-
-546.112
-Anhang I
-Ausrüstung nach Art. 4
-1. Stützpunktfahrzeuge
-–
-–
-–
-–
-–
-–
-–
-
-Schweres Rettungsfahrzeug (Hubretter),
-Tanklöschfahrzeug MAN,
-Wechselladefahrzeug (WELAB), 11
-Atemschutzfahrzeug,
-Kommandofahrzeug,
-Einsatzleitfahrzeug Mercedes Sprinter kombiniert mit Chemiewehr,
-Vorauslösch-/Rettungsfahrzeug Mercedes mit Rettungsmaterial.
-
-2. Weitere Stützpunkt-Einsatzmittel
-–
-–
-–
-–
-–
-–
-–
-–
-
-Tiefenrettungsgerät,
-Wärmebildkamera,
-WELAB-Tunnellüfter, 12
-WELAB-Schlauchverleger, 13
-WELAB-Brückenaufbau mit Kran, 14
-drei Löschpumpen (Typ 4) auf 1-Achs-Anhänger, 15
-ein schwerer Pionier-Anhänger mit Strassenrettungsmaterial, 16
-zwei Beleuchtungsballone inkl. zwei Notstromaggregate (Honda). 17
-
-11
-
-Geändert durch AB zum Feuerwehrgesetz (Anhang, Ziff. 2.)
-Eingefügt durch AB zum Feuerwehrgesetz (Anhang, Ziff. 2.)
-Eingefügt durch AB zum Feuerwehrgesetz (Anhang, Ziff. 2)
-Eingefügt durch AB zum Feuerwehrgesetz (Anhang, Ziff. 2)
-Geändert durch AB zum Feuerwehrgesetz (Anhang, Ziff. 2)
-Geändert durch AB zum Feuerwehrgesetz (Anhang, Ziff. 2)
-Eingefügt durch AB zum Feuerwehrgesetz (Anhang, Ziff. 2)
-
-12
-13
-14
-15
-16
-17
-
-5
-
-546.112
-Anhang II
-Ansätze der Betriebskosten nach Art. 7 Abs. 2
-1. Ausbildungskosten
-Es gelten dieselben Stunden-/Tagesansätze wie bei der Feuerwehr
-Sarnen.
-2. Administrative Aufwendungen
-Stundenansatz für Materialverwalter
-
-Fr. 65.60/Std.
-
-Pauschalentschädigung für Administration
-/Jahr
-
-Fr.
-
-2 000.–
-
-3. Fahrzeugentschädigung, sofern nicht bereits über die Chemieund Strahlenwehr abgerechnet
-Fahrzeugbetriebskosten nach effektivem Aufwand unter Berücksichtigung
-des Eigenbedarfs für die Feuerwehr Sarnen für:
-– Motorfahrzeug- und Versicherungsgebühren,
-– Betriebsstoff, Wartung und Unterhalt,
-– Reparaturen.
-Garagierung pauschal für alle Fahrzeuge gemäss Anhang I Fr. 9 000.–
-/Jahr.
-
-6
+Ursprüngliches Inkrafttretensdatum 1. Januar 2018
+
+Aufgehobene Erlasse
+
+- Ausführungsbestimmungen über die Stützpunktaufgaben der Feuerwehr der Gemeinde Sarnen vom 17. Mai 2004 (OGS 2004, 43, OGS 2008, 103),
+- Ausführungsbestimmungen über die Stützpunktaufgaben der Feuerwehr der Gemeinde Engelberg vom 17. Mai 2004 (OGS 2004, 40, OGS 2008, 103)
+
+OGS 2017, 66
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 05.12.2017 | 01.01.2018 | Erlass | Erstfassung | OGS 2017, 66 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 05.12.2017 | 01.01.2018 | Erstfassung | OGS 2017, 66 |
+
+[^1]: GDB 546.1
+[^2]: Angehöriger der Feuerwehr
+[^3]: GDB 546.116
