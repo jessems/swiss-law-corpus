@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "913.11"
 title: "Kantonale Bodenverbesserungs-Verordnung"
 lang: "de"
-version: "2011-11-01"
-source: "https://zh.odat.ch/cc/913.11-075.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/913.11-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22921"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -148,13 +148,13 @@ Die Rekursfrist von 30 Tagen[^8] gemäss § 102 Abs. 4 des Landwirtschaftsgesetz
 
 <sup>1</sup> Der Vorstand bestimmt die mit der Überwachung der Verbote im Sinne von § 114 des Landwirtschaftsgesetzes[^2] betrauten Personen.
 
-<sup>2</sup> Auf Antrag des Vorstandes kann der Gemeinderat die Überwachung der Gemeindepolizei übertragen.
+<sup>2</sup> Auf Antrag des Vorstandes kann der Gemeindevorstand[^9] die Überwachung der Gemeindepolizei übertragen.
 
-<sup>3</sup> Der Gemeinderat stellt den Aufsichtspersonen einen Ausweis aus und führt sie in geeigneter Weise in ihre Aufgabe ein.
+<sup>3</sup> Der Gemeindevorstand[^9] stellt den Aufsichtspersonen einen Ausweis aus und führt sie in geeigneter Weise in ihre Aufgabe ein.
 
 ###### § 25[^3] Zwangsbeteiligung
 
-<sup>1</sup> Verlangen ein oder mehrere Grundeigentümer die Erstellung oder Verbesserung von Wegen, Entwässerungen oder Bewässerungen und beanspruchen sie hiefür eine zwangsweise Beteiligung, ohne dass gemäss § 118 Abs. 1–3 des Landwirtschaftsgesetzes[^2] vorgegangen werden könnte, so haben sie dem Gemeinderat ein schriftliches Gesuch einzureichen. Das ALN bestimmt das einstweilige Beizugsgebiet. Der Gemeinderat ordnet hierauf unverzüglich eine Versammlung aller Grundeigentümer an, deren Grundstücke in das Unternehmen einbezogen werden sollen.
+<sup>1</sup> Verlangen ein oder mehrere Grundeigentümer die Erstellung oder Verbesserung von Wegen, Entwässerungen oder Bewässerungen und beanspruchen sie hiefür eine zwangsweise Beteiligung, ohne dass gemäss § 118 Abs. 1–3 des Landwirtschaftsgesetzes[^2] vorgegangen werden könnte, so haben sie dem Gemeindevorstand[^9] ein schriftliches Gesuch einzureichen. Das ALN bestimmt das einstweilige Beizugsgebiet. Der Gemeindevorstand[^9] ordnet hierauf unverzüglich eine Versammlung aller Grundeigentümer an, deren Grundstücke in das Unternehmen einbezogen werden sollen.
 
 <sup>2</sup> Die Grundeigentümer beschliessen, ob für die vorgesehenen Massnahmen ein Vorprojekt ausgearbeitet werden soll.
 
@@ -170,28 +170,28 @@ Die Rekursfrist von 30 Tagen[^8] gemäss § 102 Abs. 4 des Landwirtschaftsgesetz
 
 <sup>3</sup> Zum Betriebsareal gehören das Eigenland und die als gesichert erscheinenden Pachtlandflächen. In der Bauzone gelegenes Land zählt zum Betriebsareal, wenn es als Baugrundstück für die Sanierung oder Erstellung der landwirtschaftlichen Hochbauten dient.
 
-###### § 27[^9]
+###### § 27[^10]
 
 ###### § 28 Gebäuderationalisierungen
 
 <sup>1</sup> Mit Gebäuderationalisierungen sollen vor allem Wirtschaftsgebäude verbessert werden.
 
-<sup>2</sup> Bauliche Massnahmen an Wohngebäuden können im Flachland nur mit Beiträgen unterstützt werden, wenn sie durch den Um- oder Neubau des Wirtschaftsgebäudes bedingt sind, oder wenn aus betrieblichen Gründen eine Betriebsverlegung vorgenommen werden muss. In den übrigen Fällen werden lediglich an den Einbau von Altenteilen oder an die Verbesserung sanitärer Einrichtungen Beiträge geleistet.[^10]...[^11]
+<sup>2</sup> Bauliche Massnahmen an Wohngebäuden können im Flachland nur mit Beiträgen unterstützt werden, wenn sie durch den Um- oder Neubau des Wirtschaftsgebäudes bedingt sind, oder wenn aus betrieblichen Gründen eine Betriebsverlegung vorgenommen werden muss. In den übrigen Fällen werden lediglich an den Einbau von Altenteilen oder an die Verbesserung sanitärer Einrichtungen Beiträge geleistet.[^11]...[^12]
 
 ###### § 29[^5] Staatliche Leistungen – a. Hochbauten
 
 <sup>1</sup> An die beitragsberechtigten Ausgaben für landwirtschaftliche Hochbauten werden folgende Subventionen ausgerichtet:
 
-- im Talgebiet[^12] 10–40%
-- im Berggebiet und in der voralpinen Hügelzone sowie bei gemeinschaftlicher Erstellung von Wirtschaftsgebäuden[^12] 10–45%
+- im Talgebiet[^13] 10–40%
+- im Berggebiet und in der voralpinen Hügelzone sowie bei gemeinschaftlicher Erstellung von Wirtschaftsgebäuden[^13] 10–45%
 
 <sup>2</sup> Das ALN[^3] bestimmt die beitragsberechtigten Ausgaben für die Hochbauten und für die Erschliessung.
 
-<sup>3</sup> Die Subventionen sind nach der Vermögenslage der Gesuchsteller abzustufen, wobei der Ertragswert des Betriebs vor Durchführung der Verbesserung mit zu berücksichtigen ist.[^13]
+<sup>3</sup> Die Subventionen sind nach der Vermögenslage der Gesuchsteller abzustufen, wobei der Ertragswert des Betriebs vor Durchführung der Verbesserung mit zu berücksichtigen ist.[^14]
 
-<sup>4</sup> ...[^14]
+<sup>4</sup> ...[^15]
 
-###### § 29a[^9]
+###### § 29a[^10]
 
 # F. Weitere Massnahmen
 
@@ -201,9 +201,9 @@ Die Rekursfrist von 30 Tagen[^8] gemäss § 102 Abs. 4 des Landwirtschaftsgesetz
 
 <sup>2</sup> Bestehen in einer Gemeinde mehrere öffentlichrechtliche Genossenschaften mit Unterhaltspflichten, können sie sich zusammenschliessen; sie können aber auch den Unterhalt und die Anlagen auf die Gemeinde übertragen und sich auflösen, indem alle Genossenschaften wie die Gemeinde entsprechende Beschlüsse fassen.
 
-# G. Zusätzliche Massnahmen im Berggebiet und in der voralpinen Hügelzone[^10]
+# G. Zusätzliche Massnahmen im Berggebiet und in der voralpinen Hügelzone[^11]
 
-§§ 31 und 32.[^9]
+§§ 31 und 32.[^10]
 
 ###### § 33 Zusatzbeiträge – a. Detailprojekt
 
@@ -211,13 +211,13 @@ Die Rekursfrist von 30 Tagen[^8] gemäss § 102 Abs. 4 des Landwirtschaftsgesetz
 
 <sup>2</sup> Ist der Gesuchsteller mit dem Betriebsvoranschlag oder dem Finanzierungsplan nicht einverstanden, so sind zur Beurteilung der strittigen Fragen fachkundige Dritte beizuziehen.
 
-###### § 34[^9]
+###### § 34[^10]
 
 ###### § 35 c. Betriebsverbessernde Massnahmen nach der Sanierung
 
 <sup>1</sup> Betriebsverbessernde Massnahmen werden nach Massgabe ihres Wertes für den Betrieb und ihrer Lebensdauer im Selbstkostenpreis berücksichtigt.[^6]
 
-<sup>2</sup> ...[^9]
+<sup>2</sup> ...[^10]
 
 ###### § 36 d. Veräusserung des verbesserten Betriebes
 
@@ -267,7 +267,7 @@ Bei gemeinschaftlich durchzuführenden Massnahmen kann ein Zusatzbeitrag nur an 
 
 ###### § 44 Inkrafttreten
 
-Diese Verordnung tritt nach der Genehmigung durch den Bundesrat und der Veröffentlichung im Amtsblatt mit Wirkung auf den Zeitpunkt des Inkrafttretens des Landwirtschaftsgesetzes in Kraft[^15].
+Diese Verordnung tritt nach der Genehmigung durch den Bundesrat und der Veröffentlichung im Amtsblatt mit Wirkung auf den Zeitpunkt des Inkrafttretens des Landwirtschaftsgesetzes in Kraft[^16].
 
 [^1]: OS 47, 329 und GS VII, 72.
 [^2]: LS 910.1.
@@ -277,10 +277,11 @@ Diese Verordnung tritt nach der Genehmigung durch den Bundesrat und der Veröffe
 [^6]: Fassung gemäss RRB vom 11. Juni 2003 (OS 58, 140). In Kraft seit 1. August 2003.
 [^7]: Fassung gemäss RRB vom 8. Juli 1998 (OS 54, 647). In Kraft seit 1. August 1998.
 [^8]: Fassung gemäss RRB vom 22. April 1998 (OS 54, 553).
-[^9]: Aufgehoben durch RRB vom 11. Juni 2003 (OS 58, 140). In Kraft seit 1. August 2003.
-[^10]: Fassung gemäss RRB vom 23. Dezember 1987 (OS 50, 292). In Kraft seit 1. Januar 1988.
-[^11]: Aufgehoben durch RRB vom 19. Dezember 1990 (OS 51, 388). In Kraft seit 1. Januar 1991.
-[^12]: Fassung gemäss RRB vom 30. Januar 1991 (OS 51, 376). In Kraft seit 1. Februar 1991.
-[^13]: Fassung gemäss RRB vom 9. Februar 2000 (OS 56, 76). In Kraft seit 1. März 2000.
-[^14]: Aufgehoben durch RRB vom 9. Februar 2000 (OS 56, 76). In Kraft seit 1. März 2000.
-[^15]: Vom Bundesrat genehmigt am 26. Februar 1980. In Kraft seit 1. Januar 1980.
+[^9]: Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
+[^10]: Aufgehoben durch RRB vom 11. Juni 2003 (OS 58, 140). In Kraft seit 1. August 2003.
+[^11]: Fassung gemäss RRB vom 23. Dezember 1987 (OS 50, 292). In Kraft seit 1. Januar 1988.
+[^12]: Aufgehoben durch RRB vom 19. Dezember 1990 (OS 51, 388). In Kraft seit 1. Januar 1991.
+[^13]: Fassung gemäss RRB vom 30. Januar 1991 (OS 51, 376). In Kraft seit 1. Februar 1991.
+[^14]: Fassung gemäss RRB vom 9. Februar 2000 (OS 56, 76). In Kraft seit 1. März 2000.
+[^15]: Aufgehoben durch RRB vom 9. Februar 2000 (OS 56, 76). In Kraft seit 1. März 2000.
+[^16]: Vom Bundesrat genehmigt am 26. Februar 1980. In Kraft seit 1. Januar 1980.
