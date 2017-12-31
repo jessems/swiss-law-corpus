@@ -4,27 +4,27 @@ sr: "412.101.220.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/42"
 title: "Ordonnance du SEFRI du 20 décembre 2006 sur la formation professionnelle initiale de dessinatrice-constructrice sur métal/dessinateur-constructeur sur métal avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/42/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-42-20130101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/42/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-42-20180101-fr-xml-5.xml"
 format: "akn"
 ---
 
 412.101.220.42
 
-Ordonnance du SEFRI**<sup>[^1]</sup>**<br>sur la formation professionnelle initiale<br>Dessinatrice-constructrice sur métal/<br>Dessinateur-constructeur sur métal <br>avec certificat fédéral de capacité (CFC)
+Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>de dessinatrice‑constructrice sur métal/ <br>dessinateur‑constructeur sur métal avec certificat fédéral de capacité (CFC)[^1]*
 
-du 20 décembre 2006 (Etat le 1<sup>er</sup> janvier 2013)
+du 20 décembre 2006 (État le 1<sup>er</sup> janvier 2018)
 
 | 64404 | Dessinatrice-constructrice sur métal CFC/ Dessinateur-constructeur sur métal CFC |
 |---|---|
 |  | Metallbaukonstrukteurin EFZ/Metallbaukonstrukteur EFZ |
 |  | Disegnatrice-metalcostruttrice AFC/ Disegnatore-metalcostruttore AFC |
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), <br>en accord avec le Secrétariat d'Etat à l'économie,
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^2],<br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^3],<br>vu l’art. 50 de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail (OLT 1)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:
+arrête:[^5]
 
 # Section 1 Objet et durée
 
@@ -96,15 +96,19 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 - f. civilité;
 - g. résistance physique et psychique.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 7
+###### Art. 7[^6]
 
-<sup>1</sup> Dès le début de la formation, les prestataires de la formation donnent aux personnes en formation des directives et des recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et ils les leur expliquent.
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup> En dérogation à l’art. 47, let. a et d, OLT 1, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, au service et à l’entretien d’installations telles que machines, dispositifs de mise en marche, outils et engins de transport et au maniement d’appareils qui comportent un risque élevé d’accident, ainsi qu’au service et à l’entretien de récipients sous pression dont le contenu est nocif ou présente des risques d’incendie ou d’explosion. Cette dérogation présuppose une formation, un encadrement ainsi qu’une surveillance étendus et adaptés au risque élevé pour la santé.
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
+
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
 # Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
@@ -159,7 +163,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 11 Culture générale
 
-Pour l’enseignement de la culture générale, l’ordonnance du 27 avril 2006 du SEFRI concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5] est applicable.
+Pour l’enseignement de la culture générale, l’ordonnance du 27 avril 2006 du SEFRI concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7] est applicable.
 
 # Section 6 Exigences posées aux prestataires de la formation dans l’entreprise formatrice
 
@@ -277,7 +281,7 @@ Le bulletin de notes mentionne:
 - a. la note globale;
 - b. les notes de chaque domaine de qualification ainsi que la note d’expérience de l’enseignement des connaissances professionnelles.
 
-# Section 10 Commission suisse pour le développement professionnel et la qualité <br>de la formation dans la branche de la construction métallique
+# Section 10 Commission suisse pour le développement professionnel et la qualité de la formation dans la branche de la construction métallique
 
 ###### Art. 22
 
@@ -292,7 +296,7 @@ La Commission suisse pour le développement professionnel et la qualité de la f
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> La commission ne tombe pas dans le champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^6]. Elle s’auto-constitue.
+<sup>3</sup> La commission ne tombe pas dans le champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^8]. Elle s’auto-constitue.
 
 <sup>4</sup>
 
@@ -309,8 +313,8 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 27 novembre 1998 concernant l’apprentissage et l’examen de fin d’apprentissage de dessinateur-constructeur sur métal[^7];
-- b. le programme d’enseignement professionnel du 27 novembre 1998 pour les dessinateurs-constructeurs sur métal[^8].
+- a. le règlement du 27 novembre 1998 concernant l’apprentissage et l’examen de fin d’apprentissage de dessinateur-constructeur sur métal[^9];
+- b. le programme d’enseignement professionnel du 27 novembre 1998 pour les dessinateurs-constructeurs sur métal[^10].
 
 <sup>2</sup> L’approbation du règlement du 1<sup>er</sup> décembre 1998 concernant les cours d’introduction pour les dessinateurs-constructeurs sur métal est révoquée.
 
@@ -326,11 +330,13 @@ Sont abrogés:
 
 <sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 16 à 21) entrent en vigueur le 1<sup>er</sup> janvier 2011.
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 822.111
-[^5]: RS 412.101.241
-[^6]: RS 172.31
-[^7]: FF 1999 2291
-[^8]: FF 1999 2291
+[^4]: RS 822.115
+[^5]: Nouvelle teneur selon le ch. I 30 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^6]: Nouvelle teneur selon le ch. II 30 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: RS 412.101.241
+[^8]: RS 172.31
+[^9]: FF 1999 2291
+[^10]: FF 1999 2291
