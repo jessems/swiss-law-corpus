@@ -4,8 +4,8 @@ sr: "172.010"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (RVOG)"
 lang: "en"
-version: "2017-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20170530/en/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20170530-en-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20180101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ provided for information purposes only and has no legal force.
 
 Government and Administration Organisation Act
 (GAOA)
-of 21 March 1997 (Status as of 1 January 2016)
+of 21 March 1997 (Status as of 1 January 2018)
 
 The Federal Assembly of the Swiss Confederation,
 based on Article 173 paragraph 2 of the Federal Constitution1,2
@@ -57,7 +57,8 @@ AS 1997 2022
 1
 SR 101
 2
-Amended by No I of the Federal Act of 1 Oct. 2010 (Data Protection in the Use of Electronic Infrastructure), in force since 1 April 2012 (AS 2012 941; BBl 2009 8513).
+Amended by No I of the FA of 1 Oct. 2010 (Data Protection in the Use of Electronic
+Infrastructure), in force since 1 April 2012 (AS 2012 941; BBl 2009 8513).
 3
 BBl 1996 V 1
 
@@ -196,14 +197,16 @@ particular urgency.
 
 Inserted by Annex No II 3 of the Parliament Act of 13 Dec. 2002, in force since
 1 Dec. 2003 (AS 2003 3543; BBl 2001 3467 5428).
-Amended by No I 1 of the Federal Act of 26 Sept. 2014 on the Power to conclude International Treaties of Limited Scope and the Provisional Application of International Treaties,
-in force since 1 May 2015 (AS 2015 969; BBl 2012 7465).
-Inserted by No I 1 of the Federal Act of 26 Sept. 2014 on the Power to conclude International Treaties of Limited Scope and the Provisional Application of International Treaties,
-in force since 1 May 2015 (AS 2015 969; BBl 2012 7465).
-Inserted by No I 1 of the Federal Act of 26 Sept. 2014 on the Power to conclude International Treaties of Limited Scope and the Provisional Application of International Treaties,
-in force since 1 May 2015 (AS 2015 969; BBl 2012 7465).
-Inserted by No I 1 of the Federal Act of 8 Oct. 2004 on the Provisional Application of
-International Treaties, in force since 1 April 2005 (AS 2005 1245; BBl 2004 761 1017).
+Amended by No I 1 of the FA of 26 Sept. 2014 on the Power to conclude International
+Treaties of Limited Scope and the Provisional Application of International Treaties, in
+force since 1 May 2015 (AS 2015 969; BBl 2012 7465).
+Inserted by No I 1 of the FA of 26 Sept. 2014 on the Power to conclude International
+Treaties of Limited Scope and the Provisional Application of International Treaties, in
+force since 1 May 2015 (AS 2015 969; BBl 2012 7465).
+Inserted by No I 1 of the FA of 26 Sept. 2014 on the Power to conclude International
+Treaties of Limited Scope and the Provisional Application of International Treaties, in
+force since 1 May 2015 (AS 2015 969; BBl 2012 7465).
+Inserted by No I 1 of the FA of 8 Oct. 2004 on the Provisional Application of International Treaties, in force since 1 April 2005 (AS 2005 1245; BBl 2004 761 1017).
 
 3
 
@@ -268,14 +271,15 @@ six months after its commencement if the Federal Council fails to submit to
 the Federal Assembly:
 1. a bill establishing a legal basis for the content of the ordinance, or
 
-Inserted by No I 1 of the Federal Act of 26 Sept. 2014 on the Power to conclude International Treaties of Limited Scope and the Provisional Application of International Treaties,
-in force since 1 May 2015 (AS 2015 969; BBl 2012 7465).
-Inserted by No I 1 of the Federal Act of 17 Dec. 2010 on Safeguarding Democracy, the
-Rule of Law and the Capacity to Act in Extraordinary Situations, in force since
-1 May 2011 (AS 2011 1381; BBl 2010 1563 2803).
-Inserted by No I 1 of the Federal Act of 17 Dec. 2010 on Safeguarding Democracy, the
-Rule of Law and the Capacity to Act in Extraordinary Situations, in force since
-1 May 2011 (AS 2011 1381; BBl 2010 1563 2803).
+Inserted by No I 1 of the FA of 26 Sept. 2014 on the Power to conclude International
+Treaties of Limited Scope and the Provisional Application of International Treaties, in
+force since 1 May 2015 (AS 2015 969; BBl 2012 7465).
+Inserted by No I 1 of the FA of 17 Dec. 2010 on Safeguarding Democracy, the Rule of
+Law and the Capacity to Act in Extraordinary Situations, in force since 1 May 2011 (AS
+2011 1381; BBl 2010 1563 2803).
+Inserted by No I 1 of the FA of 17 Dec. 2010 on Safeguarding Democracy, the Rule of
+Law and the Capacity to Act in Extraordinary Situations, in force since 1 May 2011 (AS
+2011 1381; BBl 2010 1563 2803).
 
 Government and Administration Organisation Act
 
@@ -340,14 +344,12 @@ units:
 
 14
 
-Inserted by No I 1 of the Federal Act of 17 Dec 2010 on Safeguarding Democracy, the
-Rule of Law and the Capacity to Act in Extraordinary Situations, in force since
-1 May 2011 (AS 2011 1381; BBl 2010 1563 2803).
-Amended by No I of the Federal Act of 22 March 2002 on the Revision of Organisational
-Provisions of Federal Legislation, in force since 1 February 2003 (AS 2003 187;
+Inserted by No I 1 of the FA of 17 Dec 2010 on Safeguarding Democracy, the Rule of
+Law and the Capacity to Act in Extraordinary Situations, in force since 1 May 2011
+(AS 2011 1381; BBl 2010 1563 2803).
+Amended by No I of the FA of 22 March 2002 on the Revision of Organisational Provisions of Federal Legislation, in force since 1 February 2003 (AS 2003 187;
 BBl 2001 3845).
-Amended by No I of the Federal Act of 22 March 2002 on the Revision of Organisational
-Provisions of Federal Legislation, in force since 1 February 2003 (AS 2003 187;
+Amended by No I of the FA of 22 March 2002 on the Revision of Organisational Provisions of Federal Legislation, in force since 1 February 2003 (AS 2003 187;
 BBl 2001 3845).
 
 5
@@ -425,12 +427,12 @@ informed of the opinions and concerns discussed in the public domain.
 
 6
 
-Inserted by No I 2 of the Federal Act of 17 Dec. 2010 on the Participation of the Federal
-Assembly in the Supervision of Autonomous Bodies, in force since 1 January 2012
+Inserted by No I 2 of the FA of 17 Dec. 2010 on the Participation of the Federal Assembly
+in the Supervision of Autonomous Bodies, in force since 1 January 2012
 (AS 2011 5859; BBl 2010 3377 3413).
-Inserted by No I of the Federal Act of 24 March 2000 (AS 2000 2095; BBl 1997 III 1568,
-1999 2538). Amended by No I of the Federal Act of 28 Sept. 2012, in force since
-1 Jan. 2014 (AS 2013 4549; BBl 2002 2095, 2010 7811).
+Inserted by No I of the FA of 24 March 2000 (AS 2000 2095; BBl 1997 III 1568, 1999
+2538). Amended by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2014 (AS 2013
+4549; BBl 2002 2095, 2010 7811).
 
 Government and Administration Organisation Act
 
@@ -496,10 +498,12 @@ Convening
 17
 18
 
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Jan. 2014
+Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2014
 (AS 2013 4549; BBl 2002 2095, 2010 7811).
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Jan. 2014
-(AS 2013 4549; BBl 2002 2095, 2010 7811).
+Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2014
+(AS 2013 4549; BBl 2002 2095, 2010 7811). The correction by the Federal Assembly
+Drafting Committee (Art. 58 Abs. 1 ParlA - SR 171.10) of 22 May 2017, published on
+30 May 2017 relates to the French text only (AS 2017 3259).
 
 7
 
@@ -563,8 +567,8 @@ recuse themselves if they have an immediate personal interest in the matter at h
 
 8
 
-Second sentence amended by No I of the Federal Act of 28 Sept. 2012, in force since
-1 Jan. 2014 (AS 2013 4549; BBl 2002 2095, 2010 7811).
+Second sentence amended by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2014
+(AS 2013 4549; BBl 2002 2095, 2010 7811).
 
 Government and Administration Organisation Act
 
@@ -631,9 +635,9 @@ Functions within the Federal Council
 22
 
 SR 172.021
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 Jan. 2014
+Amended by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2014
 (AS 2013 4549; BBl 2002 2095, 2010 7811).
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 Jan. 2014
+Amended by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2014
 (AS 2013 4549; BBl 2002 2095, 2010 7811).
 
 9
@@ -701,11 +705,11 @@ The President represents the Federal Council in Switzerland and abroad.
 
 10
 
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Jan. 2014
+Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2014
 (AS 2013 4549; BBl 2002 2095, 2010 7811).
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 Jan. 2014
+Amended by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2014
 (AS 2013 4549; BBl 2002 2095, 2010 7811).
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Jan. 2014
+Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2014
 (AS 2013 4549; BBl 2002 2095, 2010 7811).
 
 Government and Administration Organisation Act
@@ -778,7 +782,7 @@ b.
 
 creates and supervises work plans and business rosters for the Federal President;
 
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Jan. 2015
+Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2015
 (AS 2013 4549; BBl 2002 2095, 2010 7811).
 
 11
@@ -816,10 +820,10 @@ Coordination
 1 The Federal Chancellor ensures the coordination of interdepartmental affairs.
 1bis He or she carries out cross-departmental coordination tasks aimed at recognising
 and responding to crises in good time.31
-2 He or she ensures coordination with the parliamentary administration.
+2 He or she ensures coordination with the parliamentary administration. In particular,
 
-In particular, he or she consults the Secretary General of the Federal Assembly if the business
-of the Federal Council or its subordinate offices directly affects the procedure and
+he or she consults the Secretary General of the Federal Assembly if the business of
+the Federal Council or its subordinate offices directly affects the procedure and
 organisation of the Federal Assembly or Parliamentary Services. He or she may take
 part in the meetings of the Administration Committee of the Federal Assembly in an
 advisory capacity.32
@@ -833,17 +837,17 @@ advisory capacity.32
 
 12
 
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 Jan. 2014
+Amended by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2014
 (AS 2013 4549; BBl 2002 2095, 2010 7811).
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Jan. 2015
+Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2015
 (AS 2013 4549; BBl 2002 2095, 2010 7811).
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Jan. 2015
+Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2015
 (AS 2013 4549; BBl 2002 2095, 2010 7811).
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Jan. 2015
+Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2015
 (AS 2013 4549; BBl 2002 2095, 2010 7811).
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Jan. 2015
+Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2015
 (AS 2013 4549; BBl 2002 2095, 2010 7811).
-Inserted by Annex No 3 of the Federal Act of 8 Oct. 1999, in force since 1 Jan. 2000
+Inserted by Annex No 3 of the FA of 8 Oct. 1999, in force since 1 Jan. 2000
 (AS 2000 273; BBl 1999 4809 5979).
 
 Government and Administration Organisation Act
@@ -909,9 +913,9 @@ ployees.
 33
 34
 
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Jan. 2014
+Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2014
 (AS 2013 4549; BBl 2002 2095, 2010 7811).
-Amended by No I of the Federal Act of 24 March 2000, in force since 1 Sept. 2000
+Amended by No I of the FA of 24 March 2000, in force since 1 Sept. 2000
 (AS 2000 2095; BBl 1997 III 1568, 1999 2538).
 
 13
@@ -994,8 +998,8 @@ The heads of department may employ personal staff and assign tasks to them.
 
 14
 
-Inserted by Annex No 2 of the Federal Act of 26 Sept. 2014 (New Management Model for
-the Federal Administration), in force since 1 Jan. 2016 (AS 2015 1583; BBl 2014 767).
+Inserted by Annex No 2 of the FA of 26 Sept. 2014 (New Management Model for the
+Federal Administration), in force since 1 Jan. 2016 (AS 2015 1583; BBl 2014 767).
 
 Government and Administration Organisation Act
 
@@ -1121,17 +1125,17 @@ b.
 
 the level of the fees;
 
-Repealed by Annex No 2 of the Federal Act of 26 Sept. 2014 (New Management Model
-for the Federal Administration), with effect from 1 Jan. 2016 (AS 2015 1583;
+Repealed by Annex No 2 of the FA of 26 Sept. 2014 (New Management Model for the
+Federal Administration), with effect from 1 Jan. 2016 (AS 2015 1583;
 BBl 2014 767).
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Jan. 2014
+Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2014
 (AS 2013 4549; BBl 2002 2095, 2010 7811).
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Jan. 2014
+Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2014
 (AS 2013 4549; BBl 2002 2095, 2010 7811).
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 Jan. 2014
+Amended by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2014
 (AS 2013 4549; BBl 2002 2095, 2010 7811).
-Inserted by No I 3 of the Federal Act of 19 Dec. 2003 on the 2003 Budgetary Relief
-Programme, in force since 1 Jan. 2005 (AS 2004 1633; BBl 2003 5615).
+Inserted by No I 3 of the FA of 19 Dec. 2003 on the 2003 Budgetary Relief Programme,
+in force since 1 Jan. 2005 (AS 2004 1633; BBl 2003 5615).
 
 Government and Administration Organisation Act
 
@@ -1239,9 +1243,17 @@ c.
 further persons in the general secretariat in relation to the department’s responsibilities as an appeal authority.
 
 2 They may also authorise these persons to sign rulings.46
-3 The directors of the groups and offices determine who is to have signature authori-
+3 The directors of the groups and offices and the secretaries general determine who
 
-sation in their domain.
+is to have signature authorisation in their domain. Contracts, rulings or other formal
+commitments by the Confederation for sums of more than 100,000 francs require
+two signatures.47
+4 The opening of bank or postal accounts in Switzerland requires an additional
+
+signature from the Federal Finance Administration.48
+5 The Federal Council may permit exceptions to the requirement for two signatures
+
+in special cases.49
 Art. 50
 
 Official business
@@ -1249,38 +1261,47 @@ Official business
 1 The Federal Council sets out the principles for maintaining international relations
 
 in the Federal Administration.
-2 Dealings with the cantonal governments are the responsibility of the Federal Council and the heads of department.
-3 The directors of the groups and offices deal directly with other federal, cantonal
-
-and communal authorities and public offices as well as with private individuals,
-according to their responsibilities.
-
 43
 44
 45
 46
+47
+48
+49
 
 18
 
 Inserted by Annex No II 3 of the Parliament Act of 13 Dec. 2002, in force since
 1 Dec. 2003 (AS 2003 3543; BBl 2001 3467 5428).
 SR 170.512
-Amended by Annex No 1 of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
-(AS 2015 3977; BBl 2013 7057).
-Amended by No II 5 of the Federal Act of 20 March 2008 on the Formal Revision of
-Federal Legislation, in force since 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+Amended by Annex No 1 of the FA of 26 Sept. 2014, in force since 1 Jan. 2016 (AS 2015
+3977; BBl 2013 7057).
+Amended by No II 5 of the FA of 20 March 2008 on the Formal Revision of Federal
+Legislation, in force since 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+Amended by No I 1 of the FA of 17 March 2017 on the Stabilisation Programme 2017–
+2019, in force since 1 Jan. 2018 (AS 2017 5205; BBl 2016 4691).
+Inserted by No I 1 of the FA of 17 March 2017 on the Stabilisation Programme 2017–
+2019, in force since 1 Jan. 2018 (AS 2017 5205; BBl 2016 4691).
+Inserted by No I 1 of the FA of 17 March 2017 on the Stabilisation Programme 2017–
+2019, in force since 1 Jan. 2018 (AS 2017 5205; BBl 2016 4691).
 
 Government and Administration Organisation Act
 
+172.010
+
+2 Dealings with the cantonal governments are the responsibility of the Federal Council and the heads of department.
+3 The directors of the groups and offices deal directly with other federal, cantonal
+
+and communal authorities and public offices as well as with private individuals,
+according to their responsibilities.
+
 Chapter 2
 
-Planning and Coordination47
+Planning and Coordination50
 
 Art. 51
 
 Planning
-
-172.010
 
 The departments, groups and offices plan their activities as part of the Federal Council’s general planning. The departments shall bring their plans to the attention of the
 Federal Council.
@@ -1305,7 +1326,7 @@ the Conference is responsible for these coordination activities, in particular i
 prepare these for the Federal Council.
 4 The Secretary General of the Federal Assembly may take part in the Conference of
 
-Secretaries General in an advisory capacity.48
+Secretaries General in an advisory capacity.51
 Art. 54
 
 Information Conference
@@ -1313,35 +1334,29 @@ Information Conference
 1 The Information Conference comprises the Federal Council Spokesperson and the
 
 persons responsible for information in the departments. A representative from the
-Parliamentary Services may with take part in an advisory role.49
+Parliamentary Services may with take part in an advisory role.52
 2 The Information Conference deals with current information problems in the de-
 
-partments and Federal Council; it coordinates and plans information.50
-3 The Federal Council Spokesperson holds the chair.51
-
-47
-48
-49
+partments and Federal Council; it coordinates and plans information.53
 50
 51
+52
 
-Amended by No I of the Federal Act of 20 March 2008 (Revision of extra-parliamentary
-committees), in force since 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
-Inserted by Annex No 3 of the Federal Act of 8 Oct. 1999, in force since 1 Jan. 2000
+Amended by No I of the FA of 20 March 2008 (Revision of extra-parliamentary committees), in force since 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
+Inserted by Annex No 3 of the FA of 8 Oct. 1999, in force since 1 Jan. 2000
 (AS 2000 273; BBl 1999 4809 5979).
-Amended by No I of the Federal Act of 24 March 2000, in force since 1 Sept. 2000
-(AS 2000 2095; BBl 1997 III 1568, 1999 2538).
-Amended by No I of the Federal Act of 8 Oct. 1999, in force since 1 Jan. 2000
-(AS 2000 273; BBl 1999 4809 5979).
-Amended by No I of the Federal Act of 24 March 2000, in force since 1 Sept. 2000
+Amended by No I of the FA of 24 March 2000, in force since 1 Sept. 2000
 (AS 2000 2095; BBl 1997 III 1568, 1999 2538).
 
 19
 
 172.010
-Art. 55
 
 Organisation of the Federal Administration
+
+3 The Federal Council Spokesperson holds the chair.54
+
+Art. 55
 
 Other standing staff office, planning and coordination bodies
 
@@ -1356,18 +1371,18 @@ The Federal Council may form project organisations to process important interdep
 Chapter 3
 Section 1
 
-External Advice and Extra-Parliamentary Committees52
-External Advice53
+External Advice and Extra-Parliamentary Committees55
+External Advice56
 
 Art. 57
 
-…54
+…57
 
 1 The Federal Council and departments may consult organisations and persons which
 are not part of the Federal Administration.
-2 …55
+2 …58
 
-Section 256
+Section 259
 
 Extra-Parliamentary Committees
 
@@ -1380,37 +1395,38 @@ Purpose
 and the Federal Administration on accomplishing their tasks.
 2 They make decisions insofar as they are authorised to by a federal act.
 
+53
+54
+55
+56
+57
+58
+59
+
+20
+
+Amended by No I of the FA of 8 Oct. 1999, in force since 1 Jan. 2000
+(AS 2000 273; BBl 1999 4809 5979).
+Amended by No I of the FA of 24 March 2000, in force since 1 Sept. 2000
+(AS 2000 2095; BBl 1997 III 1568, 1999 2538).
+Amended by No I of the FA of 20 March 2008 (Revision of Extra-Parliamentary Committees), in force since 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
+Inserted by No I of the FA of 20 March 2008 (Revision of Extra-Parliamentary Committees), in force since 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
+Repealed by No I of the FA of 20 March 2008 (Revision of Extra-Parliamentary Committees), with effect from 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
+Repealed by No I of the FA of 20 March 2008 (Revision of Extra-Parliamentary Committees), with effect from 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
+Inserted by No I of the FA of 20 March 2008 (Revision of Extra-Parliamentary Committees), in force since 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
+
+Government and Administration Organisation Act
+
 Art. 57b
+
+172.010
 
 Requirements
 
 Extra-parliamentary committees may be established when tasks:
 a.
 
-52
-53
-54
-55
-56
-
-20
-
 require specialist knowledge that is not available in the Federal Administration;
-
-Amended by No I of the Federal Act of 20 March 2008 (Revision of Extra-Parliamentary
-Committees), in force since 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
-Inserted by No I of the Federal Act of 20 March 2008 (Revision of Extra-Parliamentary
-Committees), in force since 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
-Repealed by No I of the Federal Act of 20 March 2008 (Revision of Extra-Parliamentary
-Committees), with effect from 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
-Repealed by No I of the Federal Act of 20 March 2008 (Revision of Extra-Parliamentary
-Committees), with effect from 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
-Inserted by No I of the Federal Act of 20 March 2008 (Revision of Extra-Parliamentary
-Committees), in force since 1 Jan. 2009 (AS 2008 5941; BBl 2007 6641).
-
-Government and Administration Organisation Act
-
-172.010
 
 b.
 
@@ -1462,7 +1478,13 @@ Council shall issue the relevant implementing provisions.
 2 Any person who refuses to disclose their interests is not eligible for election to a
 
 committee.
-Art. 57g57
+
+21
+
+172.010
+Art. 57g60
+
+Organisation of the Federal Administration
 
 Remuneration
 
@@ -1471,21 +1493,11 @@ Remuneration
 members.
 2 The amount of remuneration is made public.
 
-57
-
-In force since 1 Jan. 2010 (AS 2009 6135).
-
-21
-
-172.010
-
-Organisation of the Federal Administration
-
-Chapter 458 Data Processing
+Chapter 461 Data Processing
 Section 1
-Documenting Correspondence and Items of Business59
-Art. 57h60
-1 Under the Federal Act of 19 June 199261 on Data Protection, any federal authority
+Documenting Correspondence and Items of Business62
+Art. 57h63
+1 Under the Federal Act of 19 June 199264 on Data Protection, any federal authority
 
 may run an information and documentation system to register, administer, index and
 monitor its correspondence and business. This system may contain data and personality profiles particularly worthy of protection, depending on the correspondence and
@@ -1516,7 +1528,29 @@ Federal Council issues implementing provisions on the organisation and
 operation of this information and documentation system and on the protection of the
 personal data recorded in it.
 
-Section 262
+60
+61
+
+62
+63
+64
+
+22
+
+In force since 1 Jan. 2010 (AS 2009 6135).
+Originally Chapter 3. Inserted by No I of the FA of 24 March 2000 on the Creation and
+Amendment of Statutory Principles for the Processing of Personal Data, in force since 1
+Sept. 2000 (AS 2000 1891; BBl 1999 9005).
+Inserted by No I of the FA of 1 Oct. 2010 (Data Protection in the Use of Electronic
+Infrastructure), in force since 1 April 2012 (AS 2012 941; BBl 2009 8513).
+Originally Art. 57a.
+SR 235.1
+
+Government and Administration Organisation Act
+
+172.010
+
+Section 265
 Processing Personal Data when Using Electronic Infrastructure
 Art. 57i
 
@@ -1527,33 +1561,9 @@ Art. 57j
 
 Principles
 
-1 Under the Federal Act of 19 June 199263 on Data Protection, federal bodies may
+1 Under the Federal Act of 19 June 199266 on Data Protection, federal bodies may
 
-not record and evaluate personal data linked to the use of their electronic infrastruc-
-
-58
-
-59
-60
-61
-62
-63
-
-22
-
-Originally Chapter 3. Inserted by No I of the Federal Act of 24 March 2000 on the Creation and Amendment of Statutory Principles for the Processing of Personal Data, in force
-since 1 Sept. 2000 (AS 2000 1891; BBl 1999 9005).
-Inserted by No I of the Federal Act of 1 Oct. 2010 (Data Protection in the Use of Electronic Infrastructure), in force since 1 April 2012 (AS 2012 941; BBl 2009 8513).
-Originally Art. 57a.
-SR 235.1
-Inserted by No I of the Federal Act of 1 Oct. 2010 (Data Protection in the Use of Electronic Infrastructure), in force since 1 April 2012 (AS 2012 941; BBl 2009 8513).
-SR 235.1
-
-Government and Administration Organisation Act
-
-172.010
-
-ture or any electronic infrastructure operated by them unless this is necessary for any
+not record and evaluate personal data linked to the use of their electronic infrastructure or any electronic infrastructure operated by them unless this is necessary for any
 of the purposes set out in Articles 57l–57o.
 2 Data processing as described in this section may also relate to personal data and
 
@@ -1598,6 +1608,10 @@ Recording personal data
 
 The federal bodies may record personal data associated with the use of electronic
 infrastructure for the following purposes:
+
+65
+66
+
 a.
 
 all data, including of the content of electronic correspondence: for back-up
@@ -1608,9 +1622,23 @@ b.
 data linked to the use of electronic infrastructure:
 1. to ensure the security of information and services,
 2. to ensure that electronic infrastructure is maintained on a technical level,
-3. to verify compliance with licensing regulations,
-4. to trace access to data collections,
-5. to record any costs arising from the use of electronic infrastructure;
+
+Inserted by No I of the FA of 1 Oct. 2010 (Data Protection in the Use of Electronic
+Infrastructure), in force since 1 April 2012 (AS 2012 941; BBl 2009 8513).
+SR 235.1
+
+23
+
+172.010
+3.
+4.
+5.
+
+Organisation of the Federal Administration
+
+to verify compliance with licensing regulations,
+to trace access to data collections,
+to record any costs arising from the use of electronic infrastructure;
 
 c.
 
@@ -1626,13 +1654,7 @@ Data evaluation not relating to persons
 
 Evaluation of recorded data which does not relate to persons is permitted for the
 purposes stated in Article 57l.
-
-23
-
-172.010
 Art. 57n
-
-Organisation of the Federal Administration
 
 Data evaluation not relating to named persons
 
@@ -1698,8 +1720,13 @@ Implementing provisions
 1 The Federal Council regulates in particular:
 
 a.
+24
 
 the recording, safeguarding and destruction of data;
+
+Government and Administration Organisation Act
+
+172.010
 
 b.
 
@@ -1719,10 +1746,6 @@ the technical and the organisational measures to guarantee data security.
 these implementing provisions where appropriate apply to data relating to members
 of the Federal Assembly and the staff of the Parliamentary Services.
 
-24
-
-Government and Administration Organisation Act
-
 Title 5
 Chapter 1
 
@@ -1732,8 +1755,6 @@ Legal Status
 Art. 58
 
 Official seat
-
-172.010
 
 The official seat of the Federal Council, the departments and the Federal Chancellery is the City of Bern.
 Art. 59
@@ -1757,8 +1778,8 @@ supervisory body or auditing body of organisations that pursue an economic activ
 3 The members of the Federal Council and the Federal Chancellor may not exercise
 
 an official function for a foreign state or accept a title or decoration from a foreign
-authority.64
-Art. 6165
+authority.67
+Art. 6168
 
 Personal incompatibility
 
@@ -1766,8 +1787,21 @@ Personal incompatibility
 
 a.
 
+67
+68
+
 two persons married to each other or who live in a registered partnership or
 as cohabitees;
+
+Inserted by No I 2 of the FA of 23 June 2000 on Titles and Decorations of Foreign Authorities, in force since 1 Feb. 2001 (AS 2001 114; BBl 1999 7922).
+Amended by Annex No 4 of the Same-Sex Partnership Act of 18 June 2004, in force since
+1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+
+25
+
+172.010
+
+Organisation of the Federal Administration
 
 b.
 
@@ -1780,28 +1814,13 @@ two persons whose spouses or registered partners are siblings.
 2 This provision applies by analogy to the degree of relationship between the Federal
 
 Chancellor and members of the Federal Council.
-
-64
-65
-
-Inserted by No I 2 of the Federal Act of 23 June 2000 on Titles and Decorations of
-Foreign Authorities, in force since 1 Feb. 2001 (AS 2001 114; BBl 1999 7922).
-Amended by Annex No 4 of the Same-Sex Partnership Act of 18 June 2004, in force since
-1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-
-25
-
-172.010
-
-Organisation of the Federal Administration
-
-Art. 61a66
+Art. 61a69
 
 Chapter 2
 
-Approval of Cantonal Enactments67
+Approval of Cantonal Enactments70
 
-Art. 61b68
+Art. 61b71
 1 Where required by a federal act, the cantons submit their acts and ordinances to the
 
 Confederation for approval; approval is a condition of validity.
@@ -1812,8 +1831,8 @@ reservation.
 
 Chapter 3
 Information on Agreements between the Cantons or between a Canton
-and an Institution Abroad69
-Art. 61c70
+and an Institution Abroad72
+Art. 61c73
 
 Duty to provide information
 
@@ -1822,16 +1841,34 @@ Duty to provide information
 themselves or with institutions abroad. They shall inform the Confederation of any
 agreements with an institution abroad before they are concluded. The Confederation
 and the cantons shall seek amicable solutions.
-2 Agreements are exempted from the duty to provide information if they:
 
-66
-
-67
-68
 69
+
 70
+71
+72
+73
 
 26
+
+Inserted by Annex No II 3 of the Parliament Act of 13 Dec. 2002 (AS 2003 3543;
+BBl 2001 3467 5428). Repealed by Annex No 2 of the FA of 17 June 2011 (Applications
+to repeal immunity), with effect from 5 Dec. 2011 (AS 2011 4627;
+BBl 2010 7345 7385).
+Originally before Art. 62. Amended by No I of the FA of 7 Oct. 2005, in force since 1
+June 2006 (AS 2006 1265; BBl 2004 7103).
+Originally Art. 62, thereafter Art. 61a. Amended by No I of the FA of 7 Oct. 2005, in
+force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
+Inserted by No I of the FA of 7 Oct. 2005, in force since 1 June 2006
+(AS 2006 1265; BBl 2004 7103).
+Inserted by No I of the FA of 7 Oct. 2005, in force since 1 June 2006
+(AS 2006 1265; BBl 2004 7103).
+
+Government and Administration Organisation Act
+
+172.010
+
+2 Agreements are exempted from the duty to provide information if they:
 
 a.
 
@@ -1841,24 +1878,7 @@ b.
 
 principally concern the authorities or regulate administrative issues.
 
-Inserted by Annex No II 3 of the Parliament Act of 13 Dec. 2002 (AS 2003 3543;
-BBl 2001 3467 5428). Repealed by Annex No 2 of the Federal Act of 17 June 2011
-(Applications to repeal immunity), with effect from 5 Dec. 2011 (AS 2011 4627;
-BBl 2010 7345 7385).
-Originally before Art. 62. Amended by No I of the Federal Act of 7 Oct. 2005, in force
-since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
-Originally Art. 62, thereafter Art. 61a. Amended by No I of the Federal Act of
-7 Oct. 2005, in force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
-Inserted by No I of the Federal Act of 7 Oct. 2005, in force since 1 June 2006
-(AS 2006 1265; BBl 2004 7103).
-Inserted by No I of the Federal Act of 7 Oct. 2005, in force since 1 June 2006
-(AS 2006 1265; BBl 2004 7103).
-
-Government and Administration Organisation Act
-
-Art. 6271
-
-172.010
+Art. 6274
 
 Procedure
 
@@ -1880,7 +1900,7 @@ amicable solution with the cantons that are party to the agreement.
 formal objection with the Federal Assembly within six months following publication
 of the information in terms of paragraph 1.
 
-Chapter 472 Concentrated Decision-Making Process
+Chapter 475 Concentrated Decision-Making Process
 Art. 62a
 
 Hearing
@@ -1898,7 +1918,24 @@ statement; the deadline is normally two months.
 4 The principal authority and the specialist authorities shall agree amicably on the
 
 cases in which exceptionally no statement needs to be provided.
+
+74
+
+75
+
+Inserted by No I of the FA of 8 Oct. 1999 (AS 2000 289; BBl 1999 7922). Amended by
+No I of the FA of 7 Oct. 2005, in force since 1 June 2006
+(AS 2006 1265; BBl 2004 7103).
+Originally Chapter 2bis. Inserted by No I 1 of the FA of 18 June 1999 on the Coordination
+and Simplification of the Decision-Making Process, in force since 1 Jan. 2000 (AS 1999
+3071; BBl 1998 2591).
+
+27
+
+172.010
 Art. 62b
+
+Organisation of the Federal Administration
 
 Elimination of differences
 
@@ -1907,23 +1944,6 @@ Elimination of differences
 the principal authority does not agree with the statements, it conducts a discussion
 with the specialist authorities within 30 days in order to eliminate any differences. In
 this it may call on further authorities or specialists.
-71
-
-72
-
-Inserted by No I of the Federal Act of 8 Oct. 1999 (AS 2000 289; BBl 1999 7922).
-Amended by No I of the Federal Act of 7 Oct. 2005, in force since 1 June 2006
-(AS 2006 1265; BBl 2004 7103).
-Originally Chapter 2bis. Inserted by No I 1 of the Federal Act of 18 June 1999 on the
-Coordination and Simplification of the Decision-Making Process, in force since
-1 Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-
-27
-
-172.010
-
-Organisation of the Federal Administration
-
 2 If the differences are successfully eliminated, the result is binding for the principal
 
 authority.
@@ -1947,7 +1967,7 @@ each procedure to approve plans for buildings and installations.
 
 cant when the decision is likely to be made, with reasons given.
 
-Chapter 573 Tax Exemption and Protection of Federal Property
+Chapter 576 Tax Exemption and Protection of Federal Property
 Art. 62d
 
 Tax exemption
@@ -1965,7 +1985,7 @@ disruption to public order.
 
 Confederation.
 
-73
+76
 
 28
 
@@ -1976,19 +1996,19 @@ Government and Administration Organisation Act
 
 172.010
 
-Chapter 674 Domiciliary Rights
+Chapter 677 Domiciliary Rights
 Art. 62f
 The Confederation exercises domiciliary rights in its buildings.
 
-Chapter 775 Final Provisions
+Chapter 778 Final Provisions
 Art. 63
 
 Repeal of the Administration Organisation Act
 
-The Federal Act of 19 September 197876 on the Organisation and Management of
+The Federal Act of 19 September 197879 on the Organisation and Management of
 the Federal Council and the Federal Administration is repealed.
-Art. 6477
-Art. 6578
+Art. 6480
+Art. 6581
 Art. 66
 
 Referendum and commencement
@@ -1996,16 +2016,16 @@ Referendum and commencement
 1 This Act is subject to an optional referendum.
 2 The Federal Council shall determine the commencement date.
 
-Commencement date: 1 October 199779
-
-74
-75
-76
+Commencement date: 1 October 199782
 
 77
-
 78
 79
+
+80
+
+81
+82
 
 Originally Chapter 2quater. Inserted by Annex No II 3 of the Parliament Act of
 13 Dec. 2002, in force since 1 Dec. 2003 (AS 2003 3543; BBl 2001 3467 5428).
@@ -2014,9 +2034,8 @@ Originally Chapter 3.
 1989 2116, 1990 3 Art. 1 1530 Sec. II 1 1587 Art. 1, 1991 362 Sec. I, 1992 2 Art. 1 288
 Annex No 2 510 581 Annex No 2, 1993 1770, 1995 978 4093 Annex No 2 4362
 Art. 1 5050 Annex No 1, 1996 546 Annex No 1 1486 1498 Annex No 1]
-Repealed by No I of the Federal Act of 22 March 2002 on the Revision of Organisational
-Provisions of Federal Legislation, with effect from 1 February 2003 (AS 2003 187; BBl
-2001 3845).
+Repealed by No I of the FA of 22 March 2002 on the Revision of Organisational Provisions of Federal Legislation, with effect from 1 February 2003 (AS 2003 187; BBl 2001
+3845).
 Repealed by Art. 65 Sec. 2 of the Financial Budget Act of 7 Oct. 2005, with effect from
 1 May 2006 (AS 2006 1275; BBl 2005 5).
 Federal Council Decree of 3 Sept. 1997
@@ -2030,9 +2049,9 @@ Organisation of the Federal Administration
 Annex
 
 Amendments to other Federal Acts
-…80
+…83
 
-80
+83
 
 30
 
