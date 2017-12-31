@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "854.351.2"
 title: "Ausführungsbestimmungen über die Fischerei im Linthkanal"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/71784/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/185241/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14205"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 854.351.2
 
 Ausführungsbestimmungen über die Fischerei im Linthkanal
-vom 14. Juni 2010 (Stand 1. Januar 2011)
+vom 14. Juni 2010 (Stand 1. Januar 2018)
 
 Die Fischereikommission für den Zürichsee, Linthkanal und Walensee,
 gestützt auf die Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und
@@ -77,8 +77,7 @@ b) in einem anderen Kanton: Jahrespatent Fr. 250.–, Tagespatent Fr. 30.–
 c) im Ausland: Jahrespatent Fr. 300.–, Tagespatent Fr. 30.–
 1
 
-Jugendliche bis 16 Jahre bezahlen für das Jahrespatent die halben Patentgebühren.
-Massgebend ist das Kalenderjahr, in dem das 16. Altersjahr vollendet wird.
+Jugendliche bis 16 Jahre bezahlen für das Jahrespatent die halben Patentgebühren. Massgebend ist das Kalenderjahr, in dem das 16. Altersjahr vollendet wird.
 2
 
 Die Ausgabestellen für Tagespatente können zusätzlich zu den Patentgebühren
@@ -136,7 +135,7 @@ nur Fische verwendet werden, die aus dem Linthkanal, Zürichsee oder Walensee
 stammen.
 1
 
-Das Verwenden von Köderfischreuse oder Köderfischflasche sowie einem Senknetz mit einer maximalen Netzfläche von 1 m2 ist nur Inhabern von Jahrespatenten erlaubt.
+Das Verwenden von Köderfischreuse oder Köderfischflasche sowie einem Senknetz mit einer maximalen Netzfläche von 1 m2 ist nur Inhabern von Jahrespaten ten erlaubt.
 2
 
 3
@@ -152,7 +151,7 @@ Schonzeiten
 
 Es gelten folgende Schonzeiten:
 a) Forelle: 1. Oktober bis 31. Januar;
-b) Äsche: 1. Februar bis 31. Mai;
+b)* Äsche: 1. Januar bis 31. Mai;
 c) Felchen: 1. Dezember bis 31. Januar.
 1
 
@@ -162,7 +161,7 @@ Schonmasse
 
 Die gefangen Fische müssen von der Kopfspitze bis zum Ende der natürlich ausgebreiteten Schwanzflosse folgende Mindestmasse aufweisen:
 a) Forelle: 32 cm;
-b) Äsche: 32 cm;
+b)* Äsche: 35 cm;
 c) Felchen: 25 cm.
 1
 
@@ -310,29 +309,53 @@ nGS 29–95 (sGS 854.351.2).
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+§ 8, Abs. 1, b)
+§ 9, Abs. 1, b)
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
 nGS-Fundstelle
 46–65
+2017-068
+2017-068
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 14.06.2010
+16.06.2017
+16.06.2017
+
+Vollzugsbeginn
 01.01.2011
+01.01.2018
+01.01.2018
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+
+nGS-Fundstelle
+46–65
+2017-068
+2017-068
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 14.06.2010
-01.01.2011
+16.06.2017
+16.06.2017
 
 6
 
+Vollzugsbeginn
+01.01.2011
+01.01.2018
+01.01.2018
+
 Bestimmung
 Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-46–65
+§ 8, Abs. 1, b)
+§ 9, Abs. 1, b)
