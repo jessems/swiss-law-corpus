@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.1"
 title: "Polizeiorganisationsgesetz"
 lang: "de"
-version: "2013-03-01"
-source: "https://www.lexfind.ch/tolv/130840/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/130843/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23258"
 format: "pdf"
 ---
@@ -31,11 +31,12 @@ untersteht der zuständigen Direktion des Regierungsrates.
 § 3. 1 Die Gemeinden können eine eigene kommunale Polizei Gemeinden
 schaffen, sich dafür zusammenschliessen oder mit anderen Gemeinden
 zusammenarbeiten, die über eine eigene Polizei verfügen.
-2 Nimmt eine Gemeinde ihre polizeilichen Aufgaben nicht oder
+2 Der Gemeindevorstand ist für die Ortspolizei zuständig. Die Gemeinde regelt ihr Polizeirecht in einem Gemeindeerlass.20
+3 Nimmt eine Gemeinde ihre polizeilichen Aufgaben nicht oder
 nicht umfassend wahr, erfüllt die Kantonspolizei an ihrer Stelle jene
 kommunalen polizeilichen Aufgaben, für die es einer polizeilichen Ausbildung bedarf. Die Gemeinden zahlen der Kantonspolizei dafür eine
 Entschädigung gemäss § 31.
-3 Die Gemeinden können im Rahmen ihrer polizeilichen Aufgaben
+4 Die Gemeinden können im Rahmen ihrer polizeilichen Aufgaben
 mit der zuständigen Direktion eine Vereinbarung über die von der
 Kantonspolizei zu erbringenden Leistungen abschliessen. Die Entschädigung für diese Leistungen darf nicht tiefer sein als die Entschädigung
 gemäss § 31 Abs. 1 und 2.
@@ -43,8 +44,7 @@ gemäss § 31 Abs. 1 und 2.
 gen ihrer Polizei über eine ihren Aufgaben entsprechende Ausbildung der Polizei
 verfügen.
 2 Die Angehörigen der Polizei werden vereidigt.
-
-1. 4. 13 - 80
+1. 1. 18 - 99
 
 1
 
@@ -133,7 +133,7 @@ Aufgaben
 derlichen Massnahmen an.
 2 Die Kantonspolizei betreibt die Polizeigefängnisse.
 
-1. 4. 13 - 80
+1. 1. 18 - 99
 
 3
 
@@ -229,7 +229,7 @@ Winterthur können der Stadtpolizei Winterthur weitere kriminalpolizeiliche Aufg
 4 Sobald die polizeilichen Erhebungen ergeben, dass ein Fall nach
 § 13 Abs. 2 vorliegt, ist das Verfahren umgehend an den zuständigen
 Spezialdienst der Kantonspolizei abzutreten.
-1. 4. 13 - 80
+1. 1. 18 - 99
 
 5
 
@@ -326,7 +326,7 @@ Einsätze
 Polizeikommando die unaufschiebbaren Massnahmen.
 2 Die Mitwirkung von kommunalen Polizeikräften erfolgt nach Absprache mit den betroffenen Behörden.
 
-1. 4. 13 - 80
+1. 1. 18 - 99
 
 7
 
@@ -347,7 +347,7 @@ wird separat nach Aufwand in Rechnung gestellt.
 Entschädigungsumfang fest. Er berücksichtigt dabei namentlich die
 Aufwendungen der Kantonspolizei und die Kosten der Gemeinden,
 die ihre Aufgaben selber wahrnehmen.
-3 Vorbehalten bleibt die Entschädigung aufgrund einer Leistungsvereinbarung gemäss § 3 Abs. 3.
+3 Vorbehalten bleibt die Entschädigung aufgrund einer Leistungsvereinbarung gemäss § 3 Abs. 4.21
 
 Kosten
 bei ausserkantonalen
@@ -418,14 +418,25 @@ In Kraft seit 1. Januar 2011.
 Kraft seit 1. Januar 2011.
 16 Eingefügt durch G vom 28. März 2011 (OS 67, 102; ABl 2010, 74). In Kraft seit
 1. April 2012.
-17 Eingefügt durch Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012,
+2
+
+1. 1. 18 - 99
+
+9
+
+551.1
+
+17
+
+Polizeiorganisationsgesetz (POG)
+
+Eingefügt durch Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012,
 655). In Kraft seit 1. März 2013.
 18 Fassung gemäss Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012,
 655). In Kraft seit 1. März 2013.
 19 Aufgehoben durch Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012,
 655). In Kraft seit 1. März 2013.
-2
+20 Eingefügt durch Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
+21 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
 
-1. 4. 13 - 80
-
-9
+10
