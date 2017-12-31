@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.185"
 title: "Reglement über die Brückenangebote"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/116599/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/116604/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21265"
 format: "pdf"
 ---
@@ -15,14 +15,15 @@ Kanton Zug
 
 Reglement
 über die Brückenangebote
-Vom 15. März 2017 (Stand 1. Januar 2017)
+Vom 15. März 2017 (Stand 1. Januar 2018)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 gestützt auf Art. 12 des Bundesgesetzes über die Berufsbildung vom 13.
 Dezember 20021), Art. 7 der Verordnung über die Berufsbildung vom 19.
 November 20032), § 3a des Einführungsgesetzes zu den Bundesgesetzen
 über die Berufsbildung und die Fachhochschulen vom 30. August 20013)
-und § 6 Abs. 1 Bst. c der Delegationsverordnung vom 23. November 19994),
+und § 6 Abs. 1 Ziff. 3 der Delegationsverordnung (DelV) vom 28. Novem­
+ber 20174), *
 verfügt:
 
 1. Allgemeines
@@ -129,10 +130,10 @@ gefällt.
 § 10
 Aufnahme in das I­B­A
 1
-Lernende der Sekundarstufe II können bis Ende März des laufenden Ange­
-botsjahres aufgenommen werden. Nach Ablauf einer zweimonatigen Probe­
-zeit entscheidet das zuständige Mitglied der Angebotsleitung über die defi­
-nitive Aufnahme gemäss den in § 11 genannten Kriterien.
+Lernende der Sekundarstufe II können bis Ende März des laufenden
+Angebotsjahres aufgenommen werden. Nach Ablauf einer zweimonatigen
+Probezeit entscheidet das zuständige Mitglied der Angebotsleitung über die
+definitive Aufnahme gemäss den in § 11 genannten Kriterien.
 2
 Jugendliche der Sekundarstufe I können auf Antrag der betreffenden
 Gemeinde aufgenommen werden, sofern es die Platzverhältnisse zulassen.
@@ -166,10 +167,8 @@ S­B­A K­B­A I­B­A
 
 •
 
-Fähigkeit der Unterrichtssprache Deutsch folgen zu kön­
+Fähigkeit der Unterrichtssprache Deutsch folgen zu kön­ • B1
 nen, Sprachreferenzniveau
-
-• B1
 
 • B1
 
@@ -239,9 +238,9 @@ Als Verstösse, die nach den Richtlinien dieser Disziplinarordnung zu be­
 handeln sind, gelten insbesondere:
 a) Nichteinhalten des Lern­ bzw. Praktikumsvertrags und der dazugehö­
 renden Reglemente und Hausordnungen;
-b) Verstösse gegen Vereinbarungen und Bestimmungen, welche Ange­
-botsanlässe betreffen, die ausserhalb des regulären Betriebs stattfinden
-(Schulverlegungen, auswärtige Projekttage und dgl.);
+b) Verstösse gegen Vereinbarungen und Bestimmungen, welche
+Angebotsanlässe betreffen, die ausserhalb des regulären Betriebs statt­
+finden (Schulverlegungen, auswärtige Projekttage und dgl.);
 4
 
 414.185
@@ -283,8 +282,8 @@ Das Kollegium sowie Lernende sind angemessen zu informieren.
 4
 Bei Verstössen gemäss § 14 Bst. b kann die zuständige Lernbegleiterin
 bzw. der zuständige Lernbegleiter die Wegweisung aus dem Anlass (Schul­
-verlegung, Projekttag und dgl.) anordnen. Das zuständige Mitglied der An­
-gebotsleitung ist umgehend zu informieren. Zudem werden Massnahmen
+verlegung, Projekttag und dgl.) anordnen. Das zuständige Mitglied der
+Angebotsleitung ist umgehend zu informieren. Zudem werden Massnahmen
 gemäss Abs. 1–3 ergriffen.
 
 5
@@ -374,37 +373,47 @@ BGS 154.21
 Änderungstabelle ­ Nach Beschluss
 Beschluss
 15.03.2017
+28.11.2017
 
 8
 
 Inkrafttreten
 01.01.2017
+01.01.2018
 
 Element
 Erlass
+Ingress
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 2017/016
+GS 2017/076
 
 414.185
 
 Änderungstabelle ­ Nach Artikel
 Element
 Erlass
+Ingress
 
 Beschluss
 15.03.2017
+28.11.2017
 
 Inkrafttreten
 01.01.2017
+01.01.2018
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 2017/016
+GS 2017/076
 
 9
