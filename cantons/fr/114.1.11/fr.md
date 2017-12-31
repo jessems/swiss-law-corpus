@@ -3,299 +3,329 @@ jurisdiction: "FR"
 number: "114.1.11"
 title: "Reglement über das freiburgische Bürgerrecht"
 lang: "fr"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/20506/fr"
+version: "2018-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.1.11/versions/5424/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4698"
-format: "pdf"
+format: "lexwork"
 ---
 
 114.1.11
-Règlement
-du 19 mai 2009
 
-sur le droit de cité fribourgeois (RDCF)
+Règlement sur le droit de cité fribourgeois
 
-Le Conseil d’Etat du canton de Fribourg
-Vu l’article 45 de la loi du 15 novembre 1996 sur le droit de cité
-fribourgeois (LDCF) ;
-Sur la proposition de la Direction des institutions, de l’agriculture et des
-forêts,
+(RDCF)
 
-Arrête :
-Art. 1
+du 19.03.2018 (version entrée en vigueur le 01.01.2018)
 
-Dépôt de la demande
+Le Conseil d'Etat du canton de Fribourg
 
-1 La personne requérant la naturalisation introduit sa demande auprès du
+Vu la loi fédérale du 20 juin 2014 sur la nationalité suisse (LN);
 
-Service des affaires institutionnelles, des naturalisations et de l’état civil
-(SAINEC) (ci-après : le Service) au moyen de la formule de demande
-d’autorisation fédérale de naturalisation, complétée des documents
-suivants :
-a) une lettre exposant les motifs de la demande de naturalisation ;
-b) une photographie récente de la personne requérante et des membres de
-sa famille compris dans la demande ;
-c) un acte de naissance de chaque membre de la famille compris dans la
-demande ;
-d) un acte d’état civil attestant de son état civil au jour du dépôt de la
-demande ;
-e) un certificat de domicile pour tous les membres de la famille compris
-dans la demande ;
-f) un extrait original de l’office des poursuites du domicile de la personne
-requérante et de ses précédents lieux de domicile en Suisse pour les
-cinq années précédant le dépôt de la demande ; si la personne
-requérante est mariée ou partenaire enregistrée, elle produira les mêmes
-extraits pour son conjoint ou sa conjointe ou pour son ou sa partenaire
-enregistré-e, même si cette personne-ci ne demande pas la
-naturalisation ; les personnes mineures sont dispensées de produire
-pareil document ;
-1
+Vu l'ordonnance fédérale du 17 juin 2016 sur la nationalité suisse (OLN);
 
-Droit de cité fribourgeois – R
+Vu la loi du 14 décembre 2017 sur le droit de cité fribourgeois (LDCF);
 
-114.1.11
+Sur la proposition de la Direction des institutions, de l'agriculture et des forêts,
 
-g) un avis de taxation de la dernière période fiscale ou une attestation de
-salaire indiquant les prélèvements fiscaux à la source des six derniers
-mois ; au besoin, une attestation du service des contributions peut
-suffire, notamment pour les personnes récemment assujetties à l’impôt ;
-h) une photocopie du livret pour étranger et du passeport ;
-i) un extrait du casier judiciaire de la personne requérante et, le cas
-échéant, de son conjoint ou sa conjointe ou de son ou sa partenaire
-enregistré-e, même si cette personne-ci ne demande pas la
-naturalisation ;
-j) soit une copie des carnets scolaires pour les enfants ayant effectué tout
-ou partie de leur scolarité en Suisse, soit des attestations de scolarité de
-l’autorité scolaire ;
-k) une procuration du conjoint ou de la conjointe, ou du ou de la partenaire
-enregistré-e, ne demandant pas la naturalisation et autorisant le Service
-à prendre des renseignements éventuels à son sujet ;
-l) d’autres documents que le Service peut requérir en cas de besoin.
-2 La personne confédérée requérant la naturalisation fribourgeoise introduit
-en principe sa demande au moyen de la formule officielle établie à cet effet,
-accompagnée des documents suivants :
-a) un certificat individuel d’état civil ou un certificat de famille attestant
-son origine et son état civil au jour du dépôt de la demande ;
-b) une photocopie de son passeport ou de sa carte d’identité ;
-c) un avis de taxation de la dernière période fiscale ;
-d) un curriculum vitæ ;
-e) un extrait du casier judiciaire.
-3 Les documents qui ne sont pas établis dans une langue officielle de la
-Confédération doivent être traduits par un bureau d’interprète.
-4 La demande de naturalisation mentionne la commune dont le droit de cité
-est demandé.
-Art. 2
-Rapport d’enquête
-1 Le rapport d’enquête établi par le Service ou par la Police cantonale porte
-sur les conditions générales et les conditions d’intégration telles qu’elles
-sont définies par les articles 6 et 6a de la loi du 15 novembre 1996 sur le
-droit de cité fribourgeois (LDCF).
-2 Si la personne requérante est mariée ou partenaire enregistrée, le rapport
-d’enquête fait également état de la situation de son conjoint ou sa conjointe
+Arrête:
 
-2
+###### Art. 1 Objet
 
-Droit de cité fribourgeois – R
+<sup>1</sup> Le présent règlement a pour objet l'exécution des dispositions de la législation fédérale sur la nationalité ainsi que de la loi sur le droit de cité fribourgeois.
 
-114.1.11
+###### Art. 2 Dépôt de la demande – Personnes de nationalité étrangère (art. 4 à 9 OLN; art. 12, 13 et 15 al. 1 LDCF)
 
-ou de son ou sa partenaire enregistré-e, même si cette personne-ci ne
-demande pas la naturalisation.
-3 Si la personne requérante se marie ou conclut un partenariat une année
-avant le dépôt de la demande ou en cours de procédure, le rapport
-d’enquête porte uniquement sur les conditions d’intégration au sens de
-l’article 6a LDCF.
-Art. 3
+<sup>1</sup> Chaque personne requérant la naturalisation suisse introduit sa demande, individuelle ou conjointe, auprès du Service des affaires institutionnelles, des naturalisations et de l'état civil (ci-après: le Service) au moyen de la formule de demande d'autorisation fédérale de naturalisation, complétée des documents suivants:
 
-Exceptions pour justes motifs au principe de l’extension des
-conditions de naturalisation
+- a) la communication relative à son enregistrement dans le registre suisse de l'état civil (Infostar);
+- b) une lettre exposant sa motivation à acquérir la nationalité suisse;
+- c) une photographie récente au format passeport;
+- d) si la preuve de ses compétences linguistiques n'est pas réputée fournie conformément à l'article 6 al. 2 OLN:
+  -  une attestation officielle relative à ses compétences linguistiques (p. ex: examens de langue répondant aux critères internationaux de l'«Association of Language Testers in Europe ALTE» tels que FIDE) au sens de l'article 6 al. 1 OLN;
+  -  le cas échéant, une attestation d'analphabétisme ou d'illettrisme au sens de l'article 6 du présent règlement;
+- e) un certificat de domicile délivré par la commune;
+- f) une attestation de ses séjours en Suisse délivrée par les autorités migratoires compétentes;
+- g) un extrait original récent de l'office des poursuites de ses lieux de domicile pour les cinq années précédant le dépôt de la demande;
+- h) un avis de taxation de la dernière période fiscale; si un tel avis n'est pas disponible, une attestation du Service cantonal des contributions peut suffire, notamment pour les personnes récemment assujetties à l'impôt;
+- i) une copie de son autorisation d'établissement et de son passeport ou de sa carte d'identité;
+- j) si possible, un extrait du casier judiciaire ou d'un document équivalent émanant des autorités compétentes de son pays d'origine ou des pays dans lesquels elle a précédemment vécu;
+- k) pour la personne ayant été scolarisée en Suisse, une copie de ses bulletins scolaires, ou une copie d'attestations de scolarité ou d'études délivrées par l'autorité compétente;
+- l) un curriculum vitæ.
 
-…
-Art. 4
+<sup>2</sup> Si une personne requérante, mariée ou en partenariat enregistré, introduit une demande individuelle, elle doit produire en sus:
 
-Convention de réciprocité sur les conditions cantonales requises
-pour la naturalisation des jeunes étrangers
-En application de la convention du 16 décembre 1994 de réciprocité sur les
-conditions cantonales requises pour la naturalisation des jeunes étrangers,
-sont reconnues comme passées dans le canton de Fribourg les années de
-résidence dans les cantons suivants :
-1. Berne
-2. Vaud
-3. Neuchâtel
-4. Genève
-5. Jura
-6. Zurich.
-Art. 5
+- a) un extrait original au sens de l'alinéa 1 let. g relatif à la situation de son conjoint ou sa conjointe ou de son ou sa partenaire enregistré–e;
+- b) une déclaration signée de son conjoint ou sa conjointe ou de son ou sa partenaire enregistré–e, autorisant le Service à requérir des renseignements à son sujet.
 
-Acquisition du droit de cité communal
+<sup>3</sup> La personne mineure est dispensée de produire les documents prévus à l'alinéa 1 let. g et h. Ces documents sont toutefois requis si elle devient majeure en cours de procédure.
 
-1
+###### Art. 3 Dépôt de la demande – Personnes confédérées ou fribourgeoises
 
-Le droit de cité communal que la commune accorde à une personne
-étrangère ou confédérée est octroyé en principe à la requête du Service.
-2 La décision d’octroi du droit de cité communal à une personne déjà
-originaire d’une commune fribourgeoise est communiquée en copie au
-Service, qui procède aux mises à jour nécessaires dans le registre
-informatisé de l’état civil.
-Art. 6
+<sup>1</sup> La personne confédérée ou la personne fribourgeoise requérant respectivement le droit de cité cantonal fribourgeois ou le droit de cité d'une commune fribourgeoise introduit en principe sa demande au moyen de la formule officielle établie à cet effet, accompagnée des documents suivants:
 
-Contrôle des données personnelles
+- a) une copie de son passeport ou de sa carte d'identité;
+- b) un avis de taxation de la dernière période fiscale; si un tel avis n'est pas disponible, une attestation du Service cantonal des contributions peut suffire, notamment pour les personnes récemment assujetties à l'impôt;
+- c) un extrait original récent de l'office des poursuites de ses lieux de domicile pour les cinq années précédant le dépôt de la demande;
+- d) un curriculum vitæ.
 
-Avant de soumettre un dossier à l’examen du Conseil d’Etat, le Service
-vérifie que les données personnelles de la personne candidate n’ont pas
-changé depuis le début de la procédure, notamment son état civil, son
-domicile, sa profession ou la naissance d’enfants en cours de procédure. Le
-concours de la personne requérante est sollicité.
+<sup>2</sup> La personne mineure est dispensée de produire les documents prévus à l'alinéa 1 let. b et c. Ces documents sont toutefois requis si elle devient majeure en cours de procédure.
 
-3
+###### Art. 4 Dépôt de la demande – Disposition commune
 
-Droit de cité fribourgeois – R
+<sup>1</sup> Les actes dressés dans une autre langue que les langues officielles du canton peuvent être refusés s'ils ne sont pas accompagnés d'une traduction en langue française ou allemande légalisée.
 
-Art. 7
+<sup>2</sup> En cas de besoin, le Service requiert tout autre moyen de preuve propre à permettre l'établissement des faits.
 
-114.1.11
+<sup>3</sup> Une demande de naturalisation est considérée comme déposée auprès du Service lorsqu'elle contient les documents requis pour la conduite de la procédure et la prise de décision.
 
-Emoluments de naturalisation
+###### Art. 5 Exceptions aux conditions de naturalisation en raison de circonstances personnelles (art. 12 al. 2 LN; art. 9 OLN; art. 8 al. 4 LDCF) – En général
 
-1 Les émoluments de la procédure de naturalisation sont fixés sur la base
+<sup>1</sup> La personne requérante peut invoquer des circonstances personnelles et justifier une prise en compte particulière de sa situation en produisant notamment:
 
-d’un tarif adopté par acte séparé par le Conseil d’Etat.
-2 Au moment du dépôt de la demande de naturalisation, une avance de frais
-est requise. En cas de retrait, de renvoi ou de rejet, l’émolument reste dû
-pour les étapes de la procédure effectuées.
-3 Le Service peut librement renoncer à percevoir des émoluments ou en
-réduire le montant, notamment pour des motifs d’indigence.
-4 Les communes peuvent prélever des émoluments selon un tarif arrêté dans
-un règlement de portée générale.
-Art. 8
+- a) un certificat médical attestant un handicap physique, mental ou psychique;
+- b) un certificat médical attestant une maladie grave ou de longue durée;
+- c) des renseignements suffisants sur l'état de ses ressources et de ses charges:
+  -  lorsqu'elle se trouve dans une situation de pauvreté malgré un emploi
+  -  ou lorsqu'elle assume de grandes charges d'assistance familiale
+  -  ou lorsqu'elle dépend de l'aide sociale.
 
-Réception officielle
+###### Art. 6 Exceptions aux conditions de naturalisation en raison de circonstances personnelles (art. 12 al. 2 LN; art. 9 OLN; art. 8 al. 4 LDCF) – Analphabétisme et illettrisme
 
-1 Les réceptions officielles sont organisées au moins deux fois par année.
-2
+<sup>1</sup> Dans des cas d'analphabétisme ou d'illettrisme, une attestation peut être délivrée par l'association «Lire et Ecrire», ou toute autre institution spécialisée disposant des compétences requises en la matière et dont le but statutaire principal consiste, en substance, à contribuer à donner une réponse à ces questions spécifiques.
 
-Avant chaque réception officielle, le Conseil d’Etat désigne son
-représentant ou sa représentante, sur requête de la Direction des
-institutions, de l’agriculture et des forêts (ci-après : la Direction).
-3 La Direction règle les détails des réceptions officielles, en particulier leur
-déroulement. Elle veille aussi à ce qu’elles soient régulièrement organisées
-dans différents lieux du canton.
-4 Les nouveaux citoyens et citoyennes sont tenus de participer à la
-réception officielle.
-Art. 9
-Fiche de naturalisation et projet de décret
-1 En communiquant le dossier de naturalisation au Conseil d’Etat, le
-Service établit une fiche de naturalisation et un projet de décret à l’attention
-du Grand Conseil.
-2 La fiche de naturalisation comprend les indications suivantes :
-a) l’identité de la personne et ses filiations paternelle et maternelle ;
-b) la date et le lieu de naissance ;
-c) la nationalité ;
-d) l’état civil ;
-e) la profession ;
-f) le domicile ;
-g) les personnes comprises dans le dossier de naturalisation ;
-h) la date de l’autorisation fédérale et sa référence ;
-i) le droit de cité communal et la date de son octroi ;
-4
+<sup>2</sup> Une telle attestation ne peut être délivrée que moyennant le suivi régulier d'un cours de langue d'une durée minimale de trois mois et à la condition que, au terme de ce cours, l'impossibilité pour la personne concernée d'acquérir les connaissances minimales requises par le droit fédéral puisse être constatée.
 
-Droit de cité fribourgeois – R
+###### Art. 7 Personnes en charge des enquêtes (art. 34 LN; art. 15 LDCF)
 
-114.1.11
+<sup>1</sup> Les collaborateurs et collaboratrices en charge des enquêtes prêtent serment ou font la promesse solennelle devant le conseiller d'Etat-Directeur ou la conseillère d'Etat-Directrice.
 
-j) le numéro AVS ;
-k) les émoluments administratifs.
-3 Le projet de décret comprend pour chaque personne les indications
-suivantes :
-a) l’identité ;
-b) la nationalité ;
-c) le domicile ;
-d) la date et le lieu de naissance ;
-e) l’état civil ;
-f) la profession ;
-g) le droit de cité communal ;
-h) les personnes comprises dans le dossier de naturalisation.
-Art. 10
+<sup>2</sup> Le Service veille à ce que les personnes en charge des enquêtes disposent des compétences nécessaires, en particulier pour procéder aux entretiens avec des enfants et des adultes.
 
-Acte de naturalisation et diplôme
+###### Art. 8 Rapport d'enquête (art. 34 LN; art. 15 LDCF) – En général
 
-1 L’acte de naturalisation est établi par le Service et remis à la Chancellerie
+<sup>1</sup> Le rapport d'enquête établi par le Service porte sur les conditions formelles et matérielles ainsi que sur les critères d'intégration prévus par les législations fédérale et cantonale.
 
-d’Etat pour signature, impression et distribution.
-2 Il comprend les indications personnelles contenues dans la fiche de
-naturalisation.
-3 Il est remis en main propre par la personne représentant le Conseil d’Etat
-à chaque personne ayant acquis la nationalité suisse et le droit de cité
-fribourgeois, lors de la réception officielle. Le Service le remet aux
-personnes empêchées de participer à la réception officielle.
-4 Un diplôme de naturalisation est adressé aux personnes naturalisées ayant
-exprimé le souhait d’en recevoir un exemplaire. Sur réquisition du Service,
-il est imprimé par la Chancellerie d’Etat qui se charge de son expédition.
-Art. 11
+<sup>2</sup> Le recours à l'audition de témoins ne peut se faire que dans les limites fixées à l'article 46 al. 2 du code du 23 mai 1991 de procédure et de juridiction administrative.
 
-Communications
+<sup>3</sup> Si la personne requérante se marie ou conclut un partenariat en cours de procédure, le rapport d'enquête doit être complété au sens de l'article 8 al. 2 let. f LDCF.
 
-1
+###### Art. 9 Rapport d'enquête (art. 34 LN; art. 15 LDCF) – Entretien individuel avec les enfants de plus de 12 ans (art. 30 LN; art. 17 al. 4 et 19 al. 4 OLN)
 
-Les décisions de naturalisation, de réintégration ou de libération
-prononcées par l’autorité cantonale sont communiquées notamment :
-a) au Service de la protection de la population et des affaires militaires ;
-b) au Service de la population et des migrants ;
-c) à la préfecture du lieu de domicile ou du lieu d’origine ;
-d) à la commune de domicile ;
-e) aux autorités d’état civil compétentes.
-2 Les décisions d’octroi ou de libération du droit de cité communal
-prononcées par l’autorité communale sont communiquées au Service, qui
-5
+<sup>1</sup> Le Service examine si les conditions et critères d'intégration d'un ou d'une enfant de plus de 12 ans sont remplis, en réalisant un entretien en principe individuel. Les modalités de l'entretien sont adaptées à l'âge et au degré de maturité de l'enfant.
 
-Droit de cité fribourgeois – R
+<sup>2</sup> L'entretien avec l'enfant est filmé et enregistré sur un support numérique. L'enregistrement est détruit dans l'année suivant la clôture de la procédure.
 
-114.1.11
+###### Art. 10 Décision d'irrecevabilité ou de non-entrée en matière (art. 16 al. 1 et 2 LDCF)
 
-procède ensuite aux mises à jour nécessaires dans le registre informatisé de
-l’état civil.
-3 A réception d’une décision de naturalisation facilitée, de réintégration,
-d’annulation ou de retrait prononcée par l’autorité fédérale, le Service en
-prend acte et en communique la teneur aux autorités désignées à l’alinéa 1.
-Art. 12
+<sup>1</sup> Le Service rend une décision d'irrecevabilité lorsque, le jour du dépôt de la demande:
 
-Réintégration de personnes confédérées dans le droit de cité
-fribourgeois
-La personne requérant sa réintégration dans le droit de cité fribourgeois
-introduit sa demande en principe au moyen de la formule officielle établie à
-cet effet, accompagnée des documents suivants :
-a) un acte d’état civil attestant son ancienne origine fribourgeoise et son
-actuelle origine confédérée (acte de naissance, de mariage, certificat
-individuel d’état civil ou certificat de famille) ;
-b) une photocopie de son passeport ou de sa carte d’identité ;
-c) une lettre exposant les motifs de la demande de réintégration.
-Art. 13
+- a) la personne requérante n'est pas titulaire d'une autorisation d'établissement (Permis C);
+- b) les conditions de résidence ne sont pas remplies.
 
-Libération du droit de cité fribourgeois
+<sup>2</sup> La Direction des institutions, de l'agriculture et des forêts (ci-après: la Direction) rend une décision de non-entrée en matière lorsqu'il s'avère, au plus tard avant la transmission du dossier à l'autorité communale:
 
-1 La personne requérant sa libération du droit de cité fribourgeois introduit
+- a) que la personne requérante est sous le coup d'une condamnation pénale au sens de l'article 4 al. 2 et 4 OLN;
+- b) que la personne requérante ne respecte manifestement pas la sécurité et l'ordre public au sens de l'article 4 al. 1 OLN;
+- c) que la personne requérante, dont la preuve des compétences linguistiques n'est pas réputée fournie conformément à l'article 6 al. 2 OLN, ne produit ni une attestation officielle relative à ses compétences linguistiques (p. ex: examens de langue répondant aux critères internationaux de l'«Association of Language Testers in Europe ALTE» tels que FIDE) au sens de l'article 6 al. 1 OLN, ni, le cas échéant, une attestation d'analphabétisme ou d'illettrisme au sens de l'article 6 du présent règlement.
 
-en principe sa déclaration de renonciation au moyen de la formule
-officielle.
-2 Un acte d’état civil attestant de la double origine fribourgeoise et
-confédérée est joint à la déclaration de renonciation, pour toutes les
-personnes comprises dans la requête.
-Art. 14
+###### Art. 11 Convention de réciprocité sur les conditions cantonales requises pour la naturalisation des jeunes étrangers et étrangères (art. 10 al. 1 LDCF)
 
-Libération du droit de cité communal
+<sup>1</sup> En application de la convention du 16 décembre 1994 de réciprocité sur les conditions cantonales requises pour la naturalisation des jeunes étrangers de la deuxième génération, sont reconnues dans le canton de Fribourg les années de résidence passées dans les cantons suivants:
 
-1 La personne requérant sa libération d’un ou de plusieurs droits de cité de
+- a) Berne
+- b) Vaud
+- c) Neuchâtel
+- d) Genève
+- e) Jura
+- f) Zurich.
 
-communes fribourgeoises introduit en principe sa déclaration de
-renonciation au moyen de la formule officielle.
-2 Est joint à la déclaration de renonciation un certificat de famille ou un
-certificat individuel d’état civil.
-Art. 15
-Abrogation
-Le règlement du 8 juillet 1997 d’exécution de la loi sur le droit de cité
-fribourgeois (RDCF) (RSF 114.1.11) est abrogé.
-Art. 16
-Entrée en vigueur
-Le présent règlement entre en vigueur le 1er juin 2009.
+###### Art. 12 Acquisition du droit de cité (art. 17 et 41ss LDCF) par une personne étrangère au canton
 
-6
+<sup>1</sup> Le dossier de demande de naturalisation transmis à la commune pour la procédure d'octroi du droit de cité communal à une personne de nationalité étrangère comprend les pièces suivantes:
+
+- a) la formule de demande d'autorisation fédérale de naturalisation avec procuration;
+- b) la lettre exposant la motivation de la personne à acquérir la nationalité suisse, avec une photographie récente au format passeport;
+- c) la copie de son autorisation d'établissement et de son passeport ou de sa carte d'identité;
+- d) pour la personne requérante dont la preuve des compétences linguistiques n'est pas réputée fournie conformément à l'article 6 al. 2 OLN, l'attestation officielle relative à ses compétences linguistiques (p. ex: examens de langue répondant aux critères internationaux de l'«Association of Language Testers in Europe ALTE» tels que FIDE) au sens de l'article 6 al. 1 OLN ou, le cas échéant, l'attestation d'analphabétisme ou d'illettrisme au sens de l'article 6 du présent règlement;
+- e) la copie du rapport d'enquête, avec fiche de police et annexes éventuelles;
+- f) le certificat de domicile délivré par la commune et l'attestation de ses séjours en Suisse délivrée par les autorités migratoires compétentes;
+- g) l'extrait de l'office des poursuites;
+- h) l'avis de taxation ou une attestation fiscale;
+- i) la copie de la fiche d'état civil;
+- j) le cas échéant, l'extrait du casier judiciaire ou d'un document équivalent émanant des autorités compétentes du pays d'origine de la personne requérante;
+- k) le curriculum vitæ;
+- l) d'autres documents le cas échéant.
+
+<sup>2</sup> Le dossier de demande de naturalisation transmis à la commune pour la procédure d'octroi du droit de cité communal à une personne confédérée comprend les pièces suivantes:
+
+- a) la formule de demande de naturalisation;
+- b) la copie du passeport ou de la carte d'identité;
+- c) l'avis de taxation ou une attestation fiscale;
+- d) l'extrait de l'office des poursuites;
+- e) le curriculum vitæ.
+
+<sup>3</sup> La décision d'octroi du droit de cité communal à une personne étrangère au canton est communiquée en copie au Service, accompagnée des pièces suivantes:
+
+- a) le dossier transmis par le Service;
+- b) une copie du procès-verbal de l'audition de la personne requérante effectuée par la commission communale des naturalisations.
+
+###### Art. 13 Acquisition du droit de cité (art. 17 et 41ss LDCF) par une personne fribourgeoise
+
+<sup>1</sup> La décision d'octroi du droit de cité communal à une personne déjà originaire d'une commune fribourgeoise est communiquée en copie au Service, qui procède aux mises à jour nécessaires dans le registre informatisé de l'état civil.
+
+###### Art. 14 Transmission du dossier au Conseil d'Etat (art. 19 al. 1 LDCF)
+
+<sup>1</sup> Avant de soumettre un dossier à l'examen du Conseil d'Etat, le Service met à jour les éléments de fait relatifs aux conditions de naturalisation ainsi que les données personnelles de la personne requérante.
+
+<sup>2</sup> Le concours de la personne requérante peut être sollicité. De même, elle est tenue d'informer l'autorité compétente de tout changement dans sa situation personnelle.
+
+###### Art. 15 Audition par la Commission des naturalisations du Grand Conseil (art. 20 al. 1 et 42 al. 4 LDCF)
+
+<sup>1</sup> La Commission des naturalisations du Grand Conseil peut renoncer à l'audition de la personne requérante lorsque le procès-verbal d'audition de l'autorité communale révèle une intégration parfaitement aboutie.
+
+###### Art. 16 Emoluments de naturalisation (art. 27 LDCF)
+
+<sup>1</sup> Les émoluments de la procédure cantonale de naturalisation figurent dans le tableau annexé au présent règlement.
+
+<sup>2</sup> Au moment du dépôt de la demande de naturalisation, une avance de frais est requise. En cas de retrait, de renvoi ou de rejet, l'émolument reste dû pour les étapes de la procédure effectuées.
+
+<sup>3</sup> Le Service peut librement renoncer à percevoir des émoluments ou en réduire le montant, notamment pour des motifs d'indigence.
+
+<sup>4</sup> Les communes peuvent prélever des émoluments selon un tarif arrêté dans un règlement communal de portée générale. Dans ce cadre, elles respectent les principes de l'équivalence et de la couverture des frais.
+
+###### Art. 17 Réception officielle (art. 26 LDCF)
+
+<sup>1</sup> Des réceptions officielles sont organisées au moins deux fois par année.
+
+<sup>2</sup> Avant chaque réception officielle, le Conseil d'Etat, sur requête de la Direction, désigne son représentant ou sa représentante.
+
+<sup>3</sup> Le Service organise les réceptions officielles. En particulier, il veille à ce qu'elles soient régulièrement organisées dans différentes régions du canton.
+
+<sup>4</sup> Les nouveaux citoyens et citoyennes sont tenus de participer à la réception officielle.
+
+###### Art. 18 Transmission des dossiers de naturalisation au Conseil d'Etat (art. 19 LDCF)
+
+<sup>1</sup> Le Service, par l'intermédiaire de la Direction, communique les dossiers de naturalisation au Conseil d'Etat. Sa communication est accompagnée d'un projet de décret ainsi que d'une fiche de naturalisation.
+
+<sup>2</sup> Le projet de décret propose l'octroi ou le refus du droit de cité aux personnes requérantes.
+
+<sup>3</sup> La fiche de naturalisation comprend les indications suivantes:
+
+- a) l'identité de la personne et ses filiations paternelle et maternelle;
+- b) la date et le lieu de naissance;
+- c) la nationalité;
+- d) l'état civil;
+- e) la profession;
+- f) le domicile;
+- g) les personnes comprises dans le dossier de naturalisation;
+- h) la date de l'autorisation fédérale et sa référence;
+- i) le droit de cité communal et la date de son octroi;
+- j) le numéro AVS;
+- k) les émoluments administratifs.
+
+<sup>4</sup> Le projet de décret comprend pour chaque personne les indications suivantes:
+
+- a) l'identité;
+- b) la nationalité;
+- c) le domicile;
+- d) la date et le lieu de naissance;
+- e) l'état civil;
+- f) le droit de cité communal;
+- g) les personnes comprises dans le dossier de naturalisation.
+
+###### Art. 19 Acte de naturalisation (art. 25 LDCF)
+
+<sup>1</sup> L'acte de naturalisation est établi par le Service et remis à la Chancellerie d'Etat en vue de sa signature, de son impression et de sa distribution.
+
+<sup>2</sup> Il comprend les indications contenues dans le décret de naturalisation.
+
+<sup>3</sup> Il est remis en main propre à chaque personne ayant acquis la nationalité suisse et le droit de cité fribourgeois, à l'occasion de la réception officielle. Les personnes empêchées pour de justes motifs de participer à la réception officielle peuvent l'obtenir auprès du Service, selon les modalités fixées par ce dernier.
+
+###### Art. 20 Réintégration de personnes confédérées dans le droit de cité fribourgeois (art. 29ss LDCF)
+
+<sup>1</sup> La personne requérant sa réintégration dans le droit de cité fribourgeois introduit sa demande en principe au moyen de la formule officielle établie à cet effet, accompagnée des documents suivants:
+
+- a) un acte d'état civil attestant son ancienne origine fribourgeoise et son actuelle origine confédérée (acte de naissance, de mariage, certificat individuel d'état civil ou certificat de famille);
+- b) une copie du passeport ou de la carte d'identité;
+- c) une lettre exposant les motifs de la demande de réintégration.
+
+###### Art. 21 Libération du droit de cité fribourgeois (art. 37 LDCF)
+
+<sup>1</sup> La personne requérant sa libération du droit de cité fribourgeois introduit en principe sa déclaration de renonciation au moyen de la formule officielle.
+
+<sup>2</sup> Un acte d'état civil attestant de ses origines fribourgeoise et confédérée est joint à la déclaration de renonciation, pour toutes les personnes comprises dans la requête.
+
+###### Art. 22 Libération du droit de cité communal (art. 46ss LDCF)
+
+<sup>1</sup> La personne requérant sa libération d'un ou de plusieurs droits de cité de communes fribourgeoises introduit en principe sa déclaration de renonciation au moyen de la formule officielle.
+
+<sup>2</sup> Est joint à la déclaration de renonciation un certificat de famille ou un certificat individuel d'état civil.
+
+###### Art. 23 Communications
+
+<sup>1</sup> Les décisions de naturalisation, de réintégration ou de libération prononcées par l'autorité cantonale sont communiquées notamment:
+
+- a) au Service de la protection de la population et des affaires militaires;
+- b) au Service de la population et des migrants;
+- c) à la commune de domicile;
+- d) aux autorités d'état civil compétentes.
+
+<sup>2</sup> Les décisions d'octroi ou de libération du droit de cité communal prononcées par l'autorité communale sont communiquées au Service, qui procède ensuite aux mises à jour nécessaires dans le registre informatisé de l'état civil.
+
+<sup>3</sup> A réception d'une décision de naturalisation facilitée, de réintégration, d'annulation ou de retrait prononcée par l'autorité fédérale, le Service en prend acte et en communique la teneur aux autorités désignées à l'alinéa 1.
+
+###### Art. 24 Abrogations
+
+<sup>1</sup> Sont abrogés:
+
+- a) le règlement du 19 mai 2009 sur le droit de cité fribourgeois (RSF 114.1.11);
+- b) l'ordonnance du 19 mai 2009 fixant les émoluments en matière de naturalisation (RSF 114.1.16).
+
+###### Art. 25 Entrée en vigueur
+
+<sup>1</sup> Le présent règlement entre en vigueur avec effet rétroactif au 1<sup>er</sup> janvier 2018.
+
+# A1 ANNEXE 1 – Tarif des émoluments (art. 16)
+
+###### Art. A1-1
+
+<sup>1</sup> En application de l'article 16 RDCF, les émoluments à percevoir en application de la loi sur le droit de cité fribourgeois sont fixés comme il suit:
+
+- a) Naturalisation ordinaire des personnes étrangères et confédérées
+  -  Dépôt de la requête, examen préalable et constitution du dossier: Fr. 100 à 250
+  -  Décision d'irrecevabilité: Fr. 50
+  -  Décision de non-entrée en matière: Fr. 80 à 150
+  -  Etablissement du rapport d'enquête: Fr. 150 à 250
+  -  Enquête complémentaire: Fr. 50 à 200
+  -  Contrôle des données d'état civil: Fr. 50 à 150
+  -  Transmission du dossier à la commune: Fr. 50 à 100
+  -  Préavis cantonal et transmission du dossier au Secrétariat d'Etat aux migrations: Fr. 100 à 200
+  -  Projet de décret et travaux y relatifs, constitution du dossier en vue de sa transmission au Conseil d'Etat et à la Commission des naturalisations du Grand Conseil: Fr. 50
+  -  Examen du dossier et audition par la Commission des naturalisations du Grand Conseil: Fr. 100 à 200
+  -  Bouclement de la procédure de naturalisation, enregistrement dans le registre Infostar, délivrance de l'acte de naturalisation: Fr. 80 à 100
+  -  Forfait de base pour envois postaux, téléphones, fax, non-présentation sans avis préalable à une convocation, etc.: Fr. 20 à 50
+  -  Cours d'instruction civique organisé par le Service des affaires institutionnelles, des naturalisations et de l'état civil: Fr. 30 à 50
+  -  Audition, établissement de faits particuliers, analyse juridique particulière: Fr. 150/heure
+- b) Réintégration de personnes confédérées dans le droit de cité fribourgeois: Fr. 100 à 200
+- c) Libération du droit de cité fribourgeois liée à celle de la nationalité suisse: Fr. 100 à 250
+- d) Libération du droit de cité fribourgeois pour une personne confédérée: Fr. 50 à 100
+- e) Constatation de droit: Fr. 100 à 300
+- f) Déclarations et divers
+  -  Etablissement d'une attestation de nationalité, de naturalisation en cours de procédure, etc.: Fr. 10 à 25
+  -  Délivrance de copies certifiées conformes et d'extraits de procès-verbaux: Fr. 3 à 5
+  -  Photocopie, par page de format A4: Fr. 0.50
+  -  Démarches entreprises par le Service des affaires institutionnelles, des naturalisations et de l'état civil en faveur de personnes et avis de droit: Fr. 150/heure
+
+2018_018
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 19.03.2018 | Acte | acte de base | 01.01.2018 | 2018_018 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 19.03.2018 | 01.01.2018 | 2018_018 |
