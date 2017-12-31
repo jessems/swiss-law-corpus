@@ -4,14 +4,14 @@ sr: "0.641.295.142.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/486"
 title: "Accord du 12 juillet 2012 entre la Confédération suisse et la Principauté de Liechtenstein concernant le Traité relatif à la taxe sur la valeur ajoutée dans la Principauté de Liechtenstein (avec appendices)"
 lang: "fr"
-version: "2016-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20161011/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-486-20161011-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-486-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.641.295.142.1
 
-Traduction1
+Traduction
 
 Accord
 entre la Confédération suisse et la Principauté de
@@ -20,13 +20,13 @@ valeur ajoutée dans la Principauté de Liechtenstein
 Conclu le 12 juillet 2012
 Entré en vigueur par échange de notes le 17 août 2012
 
-(Etat le 11 octobre 2016)
+(Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse
 et
 le Gouvernement de la Principauté de Liechtenstein,
 désireux de compléter le Traité du 28 octobre 1994 entre la Confédération suisse et
-la Principauté de Liechtenstein relatif à la taxe sur la valeur ajoutée dans la Principauté de Liechtenstein2, (Traité),
+la Principauté de Liechtenstein relatif à la taxe sur la valeur ajoutée dans la Principauté de Liechtenstein1, (Traité),
 sont convenus de ce qui suit:
 
 Art. 1
@@ -50,24 +50,22 @@ Domaine d’application
 Les territoires désignés comme territoire suisse dans la loi suisse régissant la TVA
 constituent l’ensemble du territoire commun sur lequel la TVA est applicable pour
 les Etats contractants.
-
-RO 2012 4147
-1
-Texte original allemand.
-2
-RS 0.641.295.142
-
-1
-
-0.641.295.142.1
 Art. 3
-
-Impôts indirects
 
 Imposition de groupe et établissements stables
 
 (1) L’imposition de groupe n’est pas applicable au-delà de la frontière qui sépare les
 Etats contractants.
+RO 2012 4147
+1
+RS 0.641.295.142
+
+1
+
+0.641.295.142.1
+
+Impôts indirects
+
 (2) L’acquittement et la perception de la TVA frappant les succursales et les établissements stables exploités par des assujettis sont imputés au siège principal. Dans des
 cas motivés, les administrations fiscales des Etats contractants peuvent convenir
 d’une dérogation à cette règle.
@@ -107,14 +105,7 @@ Les recettes de la TVA comptabilisées par les administrations fiscales des Etat
 contractants et par l’Administration fédérale des douanes sont versées selon des
 critères uniformes dans une caisse commune constituée et tenue par le Département
 fédéral des finances.
-
-2
-
-Taxe sur la valeur ajoutée. Ac. avec le Liechtenstein
-
 Art. 8
-
-0.641.295.142.1
 
 Garantie des moyens de trésorerie de l’Administration fiscale du
 Liechtenstein
@@ -123,7 +114,13 @@ En cas de difficultés de trésorerie en fin de mois, l’Administration fiscale
 commune. Lorsqu’en fin de mois elle réalise un excédent de trésorerie, elle le verse
 dans la caisse commune. L’Appendice III au présent Accord règle les détails de ces
 transactions.
+2
+
+Taxe sur la valeur ajoutée. Ac. avec le Liechtenstein
+
 Art. 9
+
+0.641.295.142.1
 
 Répartition des recettes provenant de la TVA
 
@@ -159,13 +156,6 @@ Protection des données
 
 (1) Les Etats contractants s’échangent les données nécessaires à l’application du
 présent Accord.
-
-3
-
-0.641.295.142.1
-
-Impôts indirects
-
 (2) Les données échangées entre les Etats contractants en vertu du présent Accord
 sont traitées et sécurisées conformément aux dispositions sur la protection des données en vigueur dans les Etats contractants.
 Subséquemment:
@@ -178,8 +168,12 @@ b)
 
 l’Etat qui reçoit des données informe l’autre Etat, si celui-ci le demande, sur
 l’utilisation des données transmises;
+3
 
+0.641.295.142.1
 c)
+
+Impôts indirects
 
 les données transmises ne peuvent être traitées que par les autorités compétentes pour l’application du présent Accord.
 
@@ -197,7 +191,7 @@ instruction pénale ou une autre procédure d’instruction. Les renseignements 
 fournis par les administrations fiscales des Etats contractants dès que les motifs
 justifiant le refus, la restriction ou l’ajournement disparaissent, pour autant que cela
 ne s’avère pas impossible ou ne nécessite pas un travail disproportionné.
-Art. 123
+Art. 122
 
 Compétence du Tribunal fédéral suisse
 
@@ -213,16 +207,6 @@ Commission mixte
 différends relevant de l’interprétation ou de l’application du Traité ou du présent
 Accord.
 (2) La commission mixte se compose de trois représentants suisses et de trois représentants liechtensteinois, qui peuvent se faire accompagner de spécialistes.
-3
-
-4
-
-Erratum du 11 oct. 2016 (RO 2016 3415).
-
-Taxe sur la valeur ajoutée. Ac. avec le Liechtenstein
-
-0.641.295.142.1
-
 (3) Elle se réunit en cas de nécessité, mais au moins une fois par an. Le chef d’une
 délégation de représentants peut demander au chef de l’autre délégation la convocation de la commission, qui doit se réunir dans les deux mois suivant la réception de
 la demande.
@@ -232,6 +216,16 @@ Art. 14
 Tribunal arbitral
 
 (1) Le Tribunal arbitral est constitué, au cas par cas, à la demande d’un Etat contractant. Pour ce faire, chaque Etat contractant désigne un arbitre, qui désigne,
+2
+
+4
+
+Erratum du 11 oct. 2016 (RO 2016 3415).
+
+Taxe sur la valeur ajoutée. Ac. avec le Liechtenstein
+
+0.641.295.142.1
+
 d’entente avec l’autre arbitre, un troisième arbitre de nationalité différente. Celui-ci
 exerce la présidence du tribunal et doit être mandaté par les gouvernements des Etats
 contractants. Les arbitres des Etats contractants sont désignés dans les deux mois et
@@ -252,22 +246,13 @@ Art. 15
 
 Entrée en vigueur et durée de validité
 
-(1) Le présent Accord remplace l’Accord du 28 novembre 19944. Il entre en vigueur
+(1) Le présent Accord remplace l’Accord du 28 novembre 19943. Il entre en vigueur
 30 jours après la date à laquelle chaque Etat contractant a communiqué à l’autre que
 les conditions internes pour l’entrée en vigueur sont remplies. La date qui fait foi est
 celle de la réception de la dernière communication.
 (2) Le présent Accord reste en vigueur aussi longtemps que le Traité.
 En foi de quoi, les plénipotentiaires apposent leur signature au bas du présent Accord.
 Fait à Berne, en double exemplaire, en langue allemande, le 12 juillet 2012.
-4
-
-[RO 1996 1217, 2009 7107]
-
-5
-
-0.641.295.142.1
-
-Impôts indirects
 
 Pour le
 Conseil fédéral suisse:
@@ -279,46 +264,80 @@ Samuel Tanner
 
 Hubert Büchel
 
+3
+
+[RO 1996 1217, 2009 7107]
+
+5
+
+0.641.295.142.1
+
+Impôts indirects
+
+Appendice I4
+
+Droit suisse régissant la TVA déterminant
+Les art. 1, al. 1, 2, let. a et b, et 3; art. 3; art. 5 à 14; art. 15, al. 1, 2, 4 et 5; art. 16 et
+17; art. 18, al. 1, 2, let. a, b et d à l; art. 19 et 20; art. 21, al. 1, 2, ch. 1 à 24 et 26 à
+30, et al. 3 à 7; art. 22 et 23; art. 24, al. 1 à 5, 6, let. a à c; art. 24a à 36; art. 37, al. 1,
+2, 3, 1re phrase, 4 et 5; art. 38 à 49; art. 63; art. 107 et 108; art. 112, al. 1, 2, 1re partie
+de phrase, et 3; art. 113 à 115a; art. 116, al. 2 de la loi du 12 juin 2009 sur la TVA5,
+y compris les ordonnances d’exécution y relatives.
+
+4
+5
+
 6
+
+Nouvelle teneur selon la D approuvée par la Commission mixte le 8 mai 2017, en vigueur
+depuis le 1er janv. 2018 (RO 2017 7227).
+RS 641.20
 
 Taxe sur la valeur ajoutée. Ac. avec le Liechtenstein
 
 0.641.295.142.1
-
-Appendice I
-Droit suisse régissant la TVA déterminant
-Les art. 1, al. 1, 2, let. a et b, et 3; art. 3; art. 5 à 14; art. 15, al. 1, 2, 4 et 5; art. 16
-et 17; art. 18, al. 1, 2, let. a, b et d à l; art. 19 et 20; art. 21, al. 1, 2, ch. 1 à 24 et
-26 à 29, et al. 3 à 5; art. 22 et 23; art. 24, al. 1 à 5, 6, let. a à c; art. 25 à 36; art. 37,
-al. 1, 2, 3, 1re phrase, 4 et 5; art. 38 à 49; art. 63; art. 107 et 108; art. 112, al. 1, 2,
-1re partie de phrase, et 3; art. 113 à 115; art. 116, al. 2 de la loi du 12 juin 2009 sur la
-TVA5 , y compris les ordonnances d’exécution y relatives.
-
 Appendice II
+
 Dispositions relatives à l’impôt sur les importations
 Les art. 50 à 62 et 64 de la loi du 12 juin 2009 sur la TVA6.
 
-Appendice III7
-Réglementation des versements à la caisse
-Appendice IV8
-Répartition des recettes de la TVA
-
-5
 6
-7
-8
 
 RS 641.20
-RS 641.20
-N’est pas publié. Le texte peut être consulté à l’Administration fédérale des contributions,
-Division principale de la TVA, Etat-major Législation, Schwarztorstrasse 50, 3003 Berne.
-N’est pas publié. Le texte peut être consulté à l’Administration fédérale des contributions,
-Division principale de la TVA, Etat-major Législation, Schwarztorstrasse 50, 3003 Berne.
 
 7
 
 0.641.295.142.1
 
+Impôts indirects
+
+Appendice III7
+
+Réglementation des versements à la caisse
+
+7
+
 8
+
+Cet app. n’est pas publié au RO. Consultation: Administration fédérale des contributions,
+Division principale de la TVA, Etat-major Législation, Schwarztorstrasse 50, 3003 Berne.
+
+Taxe sur la valeur ajoutée. Ac. avec le Liechtenstein
+
+0.641.295.142.1
+Appendice IV8
+
+Répartition des recettes de la TVA
+
+8
+
+Cet app. n’est pas publié au RO. Consultation: Administration fédérale des contributions,
+Division principale de la TVA, Etat-major Législation, Schwarztorstrasse 50, 3003 Berne.
+
+9
+
+0.641.295.142.1
+
+10
 
 Impôts indirects
