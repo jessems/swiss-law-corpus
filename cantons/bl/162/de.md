@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "162"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/162/versions/1740/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/162/versions/1968/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3003"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Information und den Datenschutz
 
 (Informations- und Datenschutzgesetz, IDG)
 
-Vom 10.02.2011 (Stand 01.01.2015)
+Vom 10.02.2011 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -369,11 +369,30 @@ beschliesst:[^2]
 
 ###### § 38 Personal
 
-<sup>1</sup> Die oder der Datenschutzbeauftragte ist im Rahmen des vom Landrat genehmigten Voranschlags für Anstellungen und Beförderungen der weiteren Mitarbeitenden der Aufsichtsstelle zuständig.
+<sup>1</sup> Die oder der Datenschutzbeauftragte ist im Rahmen des vom Landrat beschlossenen Budgetkredits für Anstellungen und Beförderungen der weiteren Mitarbeitenden der Aufsichtsstelle zuständig. \*
 
-###### § 39 Voranschlag
+###### § 38a \* Haushaltführung
 
-<sup>1</sup> Die Aufsichtsstelle erstellt ihren eigenen Voranschlag. Der Regierungsrat leitet ihn unverändert an den Landrat weiter.
+<sup>1</sup> Für die Haushaltführung der Aufsichtsstelle gilt die Finanzhaushaltgesetzgebung, soweit dieses Gesetz keine besonderen Vorschriften enthält.
+
+<sup>2</sup> Die oder der Datenschutzbeauftragte:
+
+- a. verfügt in eigener Kompetenz über die vom Landrat beschlossenen Budgetkredite;
+- b. beschliesst in eigener Kompetenz über Kreditüberschreitungen und Kreditübertragungen;
+- c. bewilligt in eigener Kompetenz die Ausgaben, für die nicht der Landrat zuständig ist;
+- d. sorgt für ein zweckmässiges Controlling.
+
+<sup>3</sup> Nachtragskreditbegehren der Aufsichtsstelle werden dem Landrat unverändert unterbreitet.
+
+<sup>4</sup> Der Regierungsrat kann dem Landrat Antrag auf Änderung der Nachtragkreditbegehren der Aufsichtsstelle stellen.
+
+###### § 39 Aufgaben- und Finanzplan \*
+
+<sup>1</sup> Die Aufsichtsstelle erstellt ihren eigenen Aufgaben- und Finanzplan. \*
+
+<sup>2</sup> Der Regierungsrat übernimmt den Aufgaben- und Finanzplan der Aufsichtsstelle unverändert in denjenigen des Kantons. \*
+
+<sup>3</sup> Er kann dem Landrat Antrag auf Änderung des Aufgaben- und Finanzplans der Aufsichtsstelle stellen. \*
 
 ###### § 40 Aufgaben
 
@@ -487,7 +506,7 @@ GS 37.1165
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2511)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2551)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -497,6 +516,13 @@ GS 37.1165
 | 18.09.2014 | 01.01.2015 | § 36 Abs. 4 | geändert | GS 2014.120 |
 | 18.09.2014 | 01.01.2015 | § 41 Abs. 3 | eingefügt | GS 2014.120 |
 | 18.09.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.120 |
+| 01.06.2017 | 01.01.2018 | § 38 Abs. 1 | geändert | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 38a | eingefügt | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 39 | Titel geändert | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 39 Abs. 1 | geändert | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 39 Abs. 2 | eingefügt | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 39 Abs. 3 | eingefügt | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.063 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -504,8 +530,15 @@ GS 37.1165
 |---|---|---|---|---|
 | Erlass | 10.02.2011 | 01.01.2013 | Erstfassung | GS 37.1165 |
 | § 36 Abs. 4 | 18.09.2014 | 01.01.2015 | geändert | GS 2014.120 |
+| § 38 Abs. 1 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.063 |
+| § 38a | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.063 |
+| § 39 | 01.06.2017 | 01.01.2018 | Titel geändert | GS 2017.063 |
+| § 39 Abs. 1 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.063 |
+| § 39 Abs. 2 | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.063 |
+| § 39 Abs. 3 | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.063 |
 | § 41 Abs. 3 | 18.09.2014 | 01.01.2015 | eingefügt | GS 2014.120 |
 | Anhang 1 | 18.09.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.120 |
+| Anhang 1 | 01.06.2017 | 01.01.2018 | Inhalt geändert | GS 2017.063 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 14. April 2011.
