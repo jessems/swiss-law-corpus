@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "642.21"
 title: "LOI sur l'estimation fiscale des immeubles"
 lang: "fr"
-version: "2016-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0a219d5e-a19b-41aa-9547-bab50806667a/html"
+version: "2018-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/642.21?id=56c4fbf5-6c89-4adf-b81e-5d43190a58d9"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21673"
 format: "portal-html"
 ---
@@ -87,49 +87,49 @@ décrète
 
 ###### Art. 7[^9]
 
-<sup>1</sup> Le département en charge du Registre foncier (ci-après : le département) veille à la coordination des estimations dans tout le canton.
+<sup>1</sup> Le département en charge du Registre foncier (ci-après : le département)[^10] veille à la coordination des estimations dans tout le canton.
 
-###### Art. 8 …[^10]
+###### Art. 8 …[^11]
 
-###### Art. 9 …[^11]
+###### Art. 9 …[^12]
 
-###### Art. 10[^12]
+###### Art. 10[^13]
 
 <sup>1</sup> Les membres des commissions de district et de la commission des installations techniques sont nommés pour une période de cinq ans.
 
 # Chapitre IV Notification
 
-###### Art. 11 …[^13]
+###### Art. 11 …[^14]
 
-# Chapitre V Réclamation[^14]
+# Chapitre V Réclamation[^15]
 
-###### Art. 12[^15]
+###### Art. 12[^16]
 
 <sup>1</sup> Le propriétaire peut former une réclamation contre la décision du conservateur, de la commission de district ou de la commission des installations techniques.
 
 <sup>2</sup> La commission de district est compétente pour examiner les réclamations contre ses propres décisions et celles du conservateur.
 
-###### Art. 13[^16]
+###### Art. 13[^17]
 
 <sup>1</sup> La commission convoque le propriétaire si elle le juge nécessaire ou s'il le demande.
 
-###### Art. 14[^17]
+###### Art. 14[^18]
 
-###### Art. 15[^18]
+###### Art. 15[^19]
 
-<sup>1</sup> Le recours au Tribunal cantonal contre les décisions sur réclamation rendues par la commission s'exerce conformément à la loi sur la procédure administrative[^19] .
+<sup>1</sup> Le recours au Tribunal cantonal contre les décisions sur réclamation rendues par la commission s'exerce conformément à la loi sur la procédure administrative[^20] .
 
 <sup>2</sup> …
 
-###### Art. 16[^20]
+###### Art. 16[^21]
 
-###### Art. 17[^21]
+###### Art. 17[^22]
 
-###### Art. 18[^22]
+###### Art. 18[^23]
 
 # Chapitre VI Inscription
 
-###### Art. 19[^23]
+###### Art. 19[^24]
 
 <sup>1</sup> Une fois la décision entrée en force, le conservateur du registre foncier procède à l'inscription définitive des estimations.
 
@@ -137,11 +137,13 @@ décrète
 
 # Chapitre VII Mise à jour
 
-###### Art. 20[^24]
+###### Art. 20[^25]
 
 <sup>1</sup> Le conservateur ou la commission de district procède périodiquement à la mise à jour des estimations. Cette opération a pour but de revoir l'estimation des immeubles lorsqu'il est constaté notamment par demande motivée des propriétaires, par mutations, réunion ou division de biens-fonds, construction ou démolition de bâtiments, constitution ou radiation de servitudes, ou par d'autres opérations que la valeur fiscale de ces immeubles a notablement augmenté ou diminué.
 
-###### Art. 21[^25]
+<sup>2</sup> Les autorités du canton et des communes communiquent d'office ou sur demande les informations utiles pour l'application de l'alinéa 1.
+
+###### Art. 21[^26]
 
 <sup>1</sup> Les estimations faites par le conservateur ou la commission de district pour la mise à jour sont communiquées par écrit aux intéressés.
 
@@ -157,7 +159,7 @@ décrète
 
 <sup>3</sup> Les articles 11 à 19 sont applicables.
 
-###### Art. 23[^26]
+###### Art. 23[^27]
 
 <sup>1</sup> Tout propriétaire peut demander la révision de l'estimation de son immeuble, s'il rend vraisemblable que la valeur fiscale de celui-ci s'écarte de l'estimation portée au registre.
 
@@ -167,7 +169,7 @@ décrète
 
 <sup>4</sup> Les frais de révisions opérées à la requête du propriétaire, en dehors des opérations périodiques de mise à jour, sont supportés par le requérant.
 
-###### Art. 24[^27]
+###### Art. 24[^28]
 
 <sup>1</sup> Les estimations résultant de la révision prévue à l'article 23 sont communiquées par écrit aux propriétaires intéressés.
 
@@ -194,7 +196,7 @@ décrète
 
 ###### Art. 27
 
-<sup>1</sup> La loi du 27 novembre 1911 sur la perception du droit de mutation[^28] sera révisée pour être mise en harmonie avec la présente loi.
+<sup>1</sup> La loi du 27 novembre 1911 sur la perception du droit de mutation[^29] sera révisée pour être mise en harmonie avec la présente loi.
 
 ###### Art. 28
 
@@ -213,23 +215,23 @@ décrète
 [^7]: Historique: Modif. 7 du 17.12.2008 (Modification Al. 1-5; entrée en vigueur au 01.01.2009; Introduction Al. 6; entrée en vigueur au 01.01.2009) / Modif. 8 du 08.12.2015 (Modification Al. 3,4; entrée en vigueur au 01.01.2016)
 [^8]: Historique: Modif. 7 du 17.12.2008 (Modification Art. 6; entrée en vigueur au 01.01.2009) / Modif. 8 du 08.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016)
 [^9]: Historique: Modif. 7 du 17.12.2008 (Modification Art. 7; entrée en vigueur au 01.01.2009)
-[^10]: Historique: Modif. 7 du 17.12.2008 (Abrogation Art. 8; entrée en vigueur au 01.01.2009)
-[^11]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 2; entrée en vigueur au 01.01.1990; Abrogation Al. 3; entrée en vigueur au 01.01.1990) / Modif. 2 du 18.12.1989 (Abrogation Art. 9; entrée en vigueur au 01.07.1991)
-[^12]: Historique: Modif. 2 du 18.12.1989 (Modification Art. 10; entrée en vigueur au 01.07.1991) / Modif. 4 du 21.03.2006 (Modification Art. 10; entrée en vigueur au 01.07.2006) / Modif. 7 du 17.12.2008 (Modification Art. 10; entrée en vigueur au 01.01.2009)
-[^13]: Historique: Modif. 3 du 04.07.2000 (Modification Art. 11; entrée en vigueur au 01.01.2001) / Modif. 7 du 17.12.2008 (Abrogation Art. 11; entrée en vigueur au 01.01.2009)
-[^14]: Historique: Modif. 6 du 28.10.2008 (Modification ; entrée en vigueur au 01.01.2009)
-[^15]: Historique: Modif. 3 du 04.07.2000 (Modification Art. 12; entrée en vigueur au 01.01.2001) / Modif. 6 du 28.10.2008 (Modification Art. 12; entrée en vigueur au 01.01.2009) / Modif. 7 du 17.12.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Introduction Al. 2; entrée en vigueur au 01.01.2009)
-[^16]: Historique: Modif. 3 du 04.07.2000 (Modification Art. 13; entrée en vigueur au 01.01.2001) / Modif. 6 du 28.10.2008 (Modification Art. 13; entrée en vigueur au 01.01.2009)
-[^17]: Historique: Modif. 2 du 18.12.1989 (Abrogation Art. 14; entrée en vigueur au 01.07.1991)
-[^18]: Historique: Modif. 2 du 18.12.1989 (Modification Al. 2; entrée en vigueur au 01.07.1991) / Modif. 3 du 04.07.2000 (Modification Art. 15; entrée en vigueur au 01.01.2001) / Modif. 5 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 6 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
-[^19]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^20]: Historique: Modif. 2 du 18.12.1989 (Abrogation Art. 16; entrée en vigueur au 01.07.1991)
-[^21]: Historique: Modif. 2 du 18.12.1989 (Abrogation Art. 17; entrée en vigueur au 01.07.1991)
-[^22]: Historique: Modif. 2 du 18.12.1989 (Abrogation Art. 18; entrée en vigueur au 01.07.1991)
-[^23]: Historique: Modif. 3 du 04.07.2000 (Modification Al. 1; entrée en vigueur au 01.01.2001)
-[^24]: Historique: Modif. 7 du 17.12.2008 (Modification Art. 20; entrée en vigueur au 01.01.2009) / Modif. 9 du 13.12.2017 (Introduction Al. 2; entrée en vigueur au 01.01.2018)
-[^25]: Historique: Modif. 2 du 18.12.1989 (Modification Al. 2; entrée en vigueur au 01.07.1991) / Modif. 3 du 04.07.2000 (Modification Art. 21; entrée en vigueur au 01.01.2001) / Modif. 6 du 28.10.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 7 du 17.12.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
-[^26]: Historique: Modif. 7 du 17.12.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
-[^27]: Historique: Modif. 2 du 18.12.1989 (Modification Al. 2; entrée en vigueur au 01.07.1991) / Modif. 3 du 04.07.2000 (Modification Art. 24; entrée en vigueur au 01.01.2001)
-[^28]: Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations ( BLV 648.11)
-[^29]: Voir l'organigramme de l'Etat de Vaud
+[^10]: Voir l'organigramme de l'Etat de Vaud
+[^11]: Historique: Modif. 7 du 17.12.2008 (Abrogation Art. 8; entrée en vigueur au 01.01.2009)
+[^12]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 2; entrée en vigueur au 01.01.1990; Abrogation Al. 3; entrée en vigueur au 01.01.1990) / Modif. 2 du 18.12.1989 (Abrogation Art. 9; entrée en vigueur au 01.07.1991)
+[^13]: Historique: Modif. 2 du 18.12.1989 (Modification Art. 10; entrée en vigueur au 01.07.1991) / Modif. 4 du 21.03.2006 (Modification Art. 10; entrée en vigueur au 01.07.2006) / Modif. 7 du 17.12.2008 (Modification Art. 10; entrée en vigueur au 01.01.2009)
+[^14]: Historique: Modif. 3 du 04.07.2000 (Modification Art. 11; entrée en vigueur au 01.01.2001) / Modif. 7 du 17.12.2008 (Abrogation Art. 11; entrée en vigueur au 01.01.2009)
+[^15]: Historique: Modif. 6 du 28.10.2008 (Modification ; entrée en vigueur au 01.01.2009)
+[^16]: Historique: Modif. 3 du 04.07.2000 (Modification Art. 12; entrée en vigueur au 01.01.2001) / Modif. 6 du 28.10.2008 (Modification Art. 12; entrée en vigueur au 01.01.2009) / Modif. 7 du 17.12.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Introduction Al. 2; entrée en vigueur au 01.01.2009)
+[^17]: Historique: Modif. 3 du 04.07.2000 (Modification Art. 13; entrée en vigueur au 01.01.2001) / Modif. 6 du 28.10.2008 (Modification Art. 13; entrée en vigueur au 01.01.2009)
+[^18]: Historique: Modif. 2 du 18.12.1989 (Abrogation Art. 14; entrée en vigueur au 01.07.1991)
+[^19]: Historique: Modif. 2 du 18.12.1989 (Modification Al. 2; entrée en vigueur au 01.07.1991) / Modif. 3 du 04.07.2000 (Modification Art. 15; entrée en vigueur au 01.01.2001) / Modif. 5 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 6 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
+[^20]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^21]: Historique: Modif. 2 du 18.12.1989 (Abrogation Art. 16; entrée en vigueur au 01.07.1991)
+[^22]: Historique: Modif. 2 du 18.12.1989 (Abrogation Art. 17; entrée en vigueur au 01.07.1991)
+[^23]: Historique: Modif. 2 du 18.12.1989 (Abrogation Art. 18; entrée en vigueur au 01.07.1991)
+[^24]: Historique: Modif. 3 du 04.07.2000 (Modification Al. 1; entrée en vigueur au 01.01.2001)
+[^25]: Historique: Modif. 7 du 17.12.2008 (Modification Art. 20; entrée en vigueur au 01.01.2009) / Modif. 9 du 13.12.2017 (Introduction Al. 2; entrée en vigueur au 01.01.2018)
+[^26]: Historique: Modif. 2 du 18.12.1989 (Modification Al. 2; entrée en vigueur au 01.07.1991) / Modif. 3 du 04.07.2000 (Modification Art. 21; entrée en vigueur au 01.01.2001) / Modif. 6 du 28.10.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 7 du 17.12.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
+[^27]: Historique: Modif. 7 du 17.12.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
+[^28]: Historique: Modif. 2 du 18.12.1989 (Modification Al. 2; entrée en vigueur au 01.07.1991) / Modif. 3 du 04.07.2000 (Modification Art. 24; entrée en vigueur au 01.01.2001)
+[^29]: Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations ( BLV 648.11)
