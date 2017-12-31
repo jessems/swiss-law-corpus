@@ -4,288 +4,176 @@ sr: "811.113.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/379"
 title: "Ordinanza del DFI del 1° giugno 2011 concernente la procedura degli esami federali per le professioni mediche universitarie (Ordinanza concernente le procedure d'esame)"
 lang: "it"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/379/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-379-20110701-it-pdf-a.pdf"
-format: "pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/379/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2011-379-20180101-it-xml-5.xml"
+format: "akn"
 ---
 
-Ordinanza del DFI
-concernente la procedura degli esami federali
-per le professioni mediche universitarie
-
 811.113.32
+
+Ordinanza del DFI <br>concernente la procedura degli esami federali per le professioni mediche universitarie
 
 (Ordinanza concernente le procedure d’esame)
-del 1° giugno 2011 (Stato 1° luglio 2011)
+
+del 1° giugno 2011 (Stato 1° gennaio 2018)
 
 Il Dipartimento federale dell’interno (DFI),
-visto l’articolo 4 capoverso 1 dell’ordinanza del 26 novembre 20081 concernente
-gli esami federali per le professioni mediche (ordinanza sugli esami LPMed),
+
+visto l’articolo 3 capoverso 2[^1] dell’ordinanza del 26 novembre 2008[^2] concernente gli esami federali per le professioni mediche (ordinanza sugli esami LPMed),
+
 ordina:
 
-Capitolo 1: Disposizioni generali
-Art. 1
+# Capitolo 1: Disposizioni generali
 
-Principi
+###### Art. 1 Principi
 
-1 L’esame, nonché la sua verifica e valutazione, devono avvenire secondo una pro-
+<sup>1</sup> L’esame, nonché la sua verifica e valutazione, devono avvenire secondo una procedura strutturata o standardizzata.
 
-cedura strutturata o standardizzata.
-2 L’esame deve essere strutturato in modo tale da comprendere un numero suffi-
+<sup>2</sup> L’esame deve essere strutturato in modo tale da comprendere un numero sufficiente di elementi misurabili e tra loro il più possibile indipendenti, che forniscono chiarimenti sulle strategie risolutive, sulle varie fasi della risoluzione, sulle prestazioni fornite e sui comportamenti adottati.
 
-ciente di elementi misurabili e tra loro il più possibile indipendenti, che forniscono
-chiarimenti sulle strategie risolutive, sulle varie fasi della risoluzione, sulle prestazioni fornite e sui comportamenti adottati.
-Art. 2
-
-Contenuto e forma
+###### Art. 2 Contenuto e forma
 
 Le domande, gli esercizi e le stazioni devono essere corrette dal punto di vista contenutistico, formale e linguistico e conformi al catalogo degli obiettivi della formazione.
-Art. 3
 
-Sede d’esame
+###### Art. 3[^3]
 
-Ogni candidato deve sostenere l’esame federale presso la sede in cui ha concluso gli
-studi.
-Art. 4
+###### Art. 4 Lingua d’esame
 
-Lingua d’esame
+<sup>1</sup> …[^4]
 
-1 La lingua d’esame è il tedesco o il francese a dipendenza della sede scelta.
-2 Se le diverse sedi utilizzano i medesimi questionari per lo svolgimento degli esami
+<sup>2</sup> Se le diverse sedi utilizzano i medesimi questionari per lo svolgimento degli esami scritti secondo il procedimento della scelta fra più risposte (MC) o secondo il procedimento che prevede domande e risposte brevi (DRB), i candidati possono richiedere, prima dell’esame, il questionario scritto nell’altra lingua rispetto a quella della sede d’esame.
 
-scritti secondo il procedimento della scelta fra più risposte (MC) o secondo il procedimento che prevede domande e risposte brevi (DRB), i candidati possono richie-
+###### Art. 5 Durata dell’esame
 
-RU 2011 2917
-1
-RS 811.113.3
+<sup>1</sup>
 
-1
+La durata dell’esame è stabilita come segue:
 
-811.113.32
+- a. per gli esami scritti MC e DRB, ogni singola prova deve durare almeno quattro ore e ogni prova parziale al massimo quattro ore e mezza;
+- b. per l’esame pratico, ogni singola prova deve durare almeno due ore e mezza;
+- c. per l’esame orale e l’esame pratico strutturato, ogni singola prova deve durare almeno due ore.
 
-Professioni mediche
+<sup>2</sup> Il tempo necessario per trasmettere le istruzioni ai candidati non è compreso nella durata d’esame.
 
-dere, prima dell’esame, il questionario scritto nell’altra lingua rispetto a quella della
-sede d’esame.
-Art. 5
+<sup>3</sup> La MEBEKO, sezione «Formazione», stabilisce per ogni esame la durata dello stesso e il contenuto delle istruzioni.
 
-Durata dell’esame
+###### Art. 6 Utilizzo di questionari ed esercizi identici
 
-1 La durata dell’esame è stabilita come segue:
+<sup>1</sup> Se le diverse sedi d’esame utilizzano i medesimi questionari o assegnano i medesimi esercizi, l’esame è svolto lo stesso giorno alla stessa ora in tutte le sedi d’esame.
 
-a.
+<sup>2</sup>
 
-per gli esami scritti MC e DRB, ogni singola prova deve durare almeno
-quattro ore e ogni prova parziale al massimo quattro ore e mezza;
+La durata degli esami basati su questionari ed esercizi identici può estendersi a diversi giorni se:
 
-b.
+- a. è necessario in ragione del numero di candidati e della procedura d’esame; e
+- b. è garantito che non favorisce i candidati che sostengono l’esame più tardi durante la medesima sessione.
 
-per l’esame pratico, ogni singola prova deve durare almeno due ore e mezza;
+###### Art. 7[^5] Mezzi ausiliari
 
-c.
+La MEBEKO, sezione «Formazione», designa nelle direttive sullo svolgimento dell’esame federale da essa emanate i mezzi ausiliari ammessi all’esame federale.
 
-per l’esame orale e l’esame pratico strutturato, ogni singola prova deve
-durare almeno due ore.
+# Capitolo 2: Procedure d’esame
 
-2 Il tempo necessario per trasmettere le istruzioni ai candidati non è compreso nella
+## Sezione 1: Esame scritto secondo il procedimento della scelta fra più risposte (MC)
 
-durata d’esame.
-3 La MEBEKO, sezione «Formazione», stabilisce per ogni esame la durata dello
+###### Art. 8 Tipi di domande
 
-stesso e il contenuto delle istruzioni.
-Art. 6
+Possono essere utilizzate esclusivamente domande scientificamente comprovate e dimostratesi adeguate.
 
-Utilizzo di questionari ed esercizi identici
+###### Art. 9 Forma
 
-1 Se le diverse sedi d’esame utilizzano i medesimi questionari o assegnano i mede-
+<sup>1</sup> Ogni singola prova deve comprendere almeno 120 domande.
 
-simi esercizi, l’esame è svolto lo stesso giorno alla stessa ora in tutte le sedi
-d’esame.
-2 La durata degli esami basati su questionari ed esercizi identici può estendersi a
+<sup>2</sup> Le prove parziali non possono comprendere più di 150 domande.
 
-diversi giorni se:
-a.
+## Sezione 2: Esame scritto secondo il procedimento che prevede domande e risposte brevi (DRB)
 
-è necessario in ragione del numero di candidati e della procedura d’esame; e
+###### Art. 10 Tipi di domande
 
-b.
+<sup>1</sup> Gli esami scritti secondo il procedimento DRB si compongono di domande o esercizi aperti che richiedono risposte o soluzioni brevi.
 
-è garantito che non favorisce i candidati che sostengono l’esame più tardi
-durante la medesima sessione.
+<sup>2</sup> La scomposizione in domande o esercizi parziali è ammessa.
 
-Art. 7
+###### Art. 11 Forma
 
-Mezzi ausiliari
+L’estensione totale dell’esame deve essere mantenuta costante nel corso degli anni. Il numero di domande ed esercizi può variare in funzione del tempo previsto per la risposta o risoluzione.
 
-Il presidente della commissione d’esame determina, d’intesa con la MEBEKO,
-sezione «Formazione», i mezzi ausiliari ammessi.
+## Sezione 3: Esame pratico strutturato
 
-Capitolo 2: Procedure d’esame
-Sezione 1:
-Esame scritto secondo il procedimento della scelta fra più risposte
-(MC)
-Art. 8
+###### Art. 12 Definizione
 
-Tipi di domande
+L’esame pratico strutturato è composto da diverse stazioni organizzate secondo un percorso. Una stazione può comprendere uno o più esercizi.
 
-Possono essere utilizzate esclusivamente domande scientificamente comprovate e
-dimostratesi adeguate.
+###### Art. 13 Tipi di esercizi
 
-2
+<sup>1</sup> L’esame pratico strutturato consiste in esercizi pratici, per esempio con pazienti reali o standardizzati oppure con modelli.
 
-Ordinanza concernente le procedure d’esame
+<sup>2</sup> Gli esaminatori possono richiedere un rapporto scritto od orale, a cui può eventualmente seguire un’interrogazione orale.
 
-Art. 9
+<sup>3</sup> L’impiego di supporti mediatici per la presentazione delle domande e degli esercizi è ammesso.
 
-811.113.32
+###### Art. 14 Forma
 
-Forma
+<sup>1</sup> Un esame pratico strutturato comprende almeno dieci stazioni. Devono esservi integrate pause adeguate.
 
-1 Ogni singola prova deve comprendere almeno 120 domande.
-2 Le prove parziali non possono comprendere più di 150 domande.
+<sup>2</sup> Per ogni stazione un esaminatore valuta la prestazione, durante o dopo l’esame, mediante criteri predeterminati sotto forma di una lista di controllo. A ogni stazione la valutazione è effettuata da un altro esaminatore.
 
-Sezione 2:
-Esame scritto secondo il procedimento che prevede domande
-e risposte brevi (DRB)
-Art. 10
+<sup>3</sup> Le commissioni d’esame stabiliscono per ogni esame la struttura della lista di controllo.
 
-Tipi di domande
+## Sezione 4: Esame pratico
 
-1 Gli esami scritti secondo il procedimento DRB si compongono di domande o
+###### Art. 15 Tipi di esercizi
 
-esercizi aperti che richiedono risposte o soluzioni brevi.
-2 La scomposizione in domande o esercizi parziali è ammessa.
+L’esame pratico consiste in particolare in un caso concreto, un lavoro di laboratorio o la valutazione di un fascicolo concreto.
 
-Art. 11
+###### Art. 16 Forma
 
-Forma
+<sup>1</sup> La struttura dell’esame è stabilita sotto forma di una lista di controllo.
 
-L’estensione totale dell’esame deve essere mantenuta costante nel corso degli anni.
-Il numero di domande ed esercizi può variare in funzione del tempo previsto per la
-risposta o risoluzione.
+<sup>2</sup> Due esaminatori esperti nella materia esaminata preparano l’esercizio, accompagnano l’esaminando e ne valutano le prestazioni.
 
-Sezione 3: Esame pratico strutturato
-Art. 12
+<sup>3</sup> Gli esaminatori possono richiedere un rapporto scritto od orale, a cui può eventualmente seguire un’interrogazione orale.
 
-Definizione
+<sup>4</sup> Gli esaminatori allestiscono un protocollo d’esame in modo da poterne ricostruire a posteriori lo svolgimento.
 
-L’esame pratico strutturato è composto da diverse stazioni organizzate secondo un
-percorso. Una stazione può comprendere uno o più esercizi.
-Art. 13
+<sup>5</sup> La scomposizione in esami parziali è possibile. A tal scopo devono essere impiegati esaminatori differenti.
 
-Tipi di esercizi
+###### Art. 17 Analisi dell’esame
 
-1 L’esame pratico strutturato consiste in esercizi pratici, per esempio con pazienti
+Gli specialisti o gli istituti incaricati dalla Confederazione analizzano le liste di controllo compilate e allestiscono un rapporto a destinazione della commissione d’esame.
 
-reali o standardizzati oppure con modelli.
-2 Gli esaminatori possono richiedere un rapporto scritto od orale, a cui può even-
+## Sezione 5: Esame orale
 
-tualmente seguire un’interrogazione orale.
-3 L’impiego di supporti mediatici per la presentazione delle domande e degli esercizi
+###### Art. 18 Tipi di domande
 
-è ammesso.
-Art. 14
+<sup>1</sup> Gli esami orali consistono in domande aperte.
 
-Forma
+<sup>2</sup> Le domande sono attribuite mediante estrazione a sorte.
 
-1 Un esame pratico strutturato comprende almeno dieci stazioni. Devono esservi
+<sup>3</sup> Devono essere poste domande relative ad almeno cinque tematiche indipendenti e ponderate nella medesima maniera.
 
-integrate pause adeguate.
-2 Per ogni stazione un esaminatore valuta la prestazione, durante o dopo l’esame,
+###### Art. 19 Forma
 
-mediante criteri predeterminati sotto forma di una lista di controllo. A ogni stazione
-la valutazione è effettuata da un altro esaminatore.
+<sup>1</sup> Il colloquio d’esame è condotto da due esaminatori.
 
-3
+<sup>2</sup> Gli esaminatori allestiscono un protocollo d’esame in modo da poterne ricostruire a posteriori lo svolgimento.
 
-811.113.32
+<sup>3</sup> La scomposizione in esami parziali è possibile. A tal scopo devono essere impiegati esaminatori differenti.
 
-Professioni mediche
+###### Art. 20 Analisi d’esame
 
-3 Le commissioni d’esame stabiliscono per ogni esame la struttura della lista di
+<sup>1</sup> Gli specialisti o gli istituti incaricati dalla Confederazione analizzano le liste di controllo compilate e allestiscono un rapporto a destinazione della commissione d’esame.
 
-controllo.
+<sup>2</sup> Sulla base di questo rapporto la commissione d’esame verifica le sue direttive e, se del caso, le adegua.
 
-Sezione 4: Esame pratico
-Art. 15
+# Capitolo 3: Entrata in vigore
 
-Tipi di esercizi
+###### Art. 21
 
-L’esame pratico consiste in particolare in un caso concreto, un lavoro di laboratorio
-o la valutazione di un fascicolo concreto.
-Art. 16
-
-Forma
-
-1 La struttura dell’esame è stabilita sotto forma di una lista di controllo.
-2 Due esaminatori esperti nella materia esaminata preparano l’esercizio, accompa-
-
-gnano l’esaminando e ne valutano le prestazioni.
-3 Gli esaminatori possono richiedere un rapporto scritto od orale, a cui può even-
-
-tualmente seguire un’interrogazione orale.
-4 Gli esaminatori allestiscono un protocollo d’esame in modo da poterne ricostruire a
-
-posteriori lo svolgimento.
-5 La scomposizione in esami parziali è possibile. A tal scopo devono essere impie-
-
-gati esaminatori differenti.
-Art. 17
-
-Analisi dell’esame
-
-Gli specialisti o gli istituti incaricati dalla Confederazione analizzano le liste di
-controllo compilate e allestiscono un rapporto a destinazione della commissione
-d’esame.
-
-Sezione 5: Esame orale
-Art. 18
-
-Tipi di domande
-
-1 Gli esami orali consistono in domande aperte.
-2 Le domande sono attribuite mediante estrazione a sorte.
-3 Devono essere poste domande relative ad almeno cinque tematiche indipendenti e
-
-ponderate nella medesima maniera.
-Art. 19
-
-Forma
-
-1 Il colloquio d’esame è condotto da due esaminatori.
-2 Gli esaminatori allestiscono un protocollo d’esame in modo da poterne ricostruire a
-
-posteriori lo svolgimento.
-
-4
-
-Ordinanza concernente le procedure d’esame
-
-811.113.32
-
-3 La scomposizione in esami parziali è possibile. A tal scopo devono essere impie-
-
-gati esaminatori differenti.
-Art. 20
-
-Analisi d’esame
-
-1 Gli specialisti o gli istituti incaricati dalla Confederazione analizzano le liste di
-
-controllo compilate e allestiscono un rapporto a destinazione della commissione
-d’esame.
-2 Sulla base di questo rapporto la commissione d’esame verifica le sue direttive e, se
-
-del caso, le adegua.
-
-Capitolo 3: Entrata in vigore
-Art. 21
 La presente ordinanza entra in vigore il 1° luglio 2011.
 
-5
-
-811.113.32
-
-6
-
-Professioni mediche
+[^1]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2018.
+[^2]: RS 811.113.3
+[^3]: Abrogato dal n. I dell’O del DFI del 5 apr. 2017, con effetto dal 1° gen. 2018 (RU 2017 2723).
+[^4]: Abrogato dal n. I dell’O del DFI del 5 apr. 2017, con effetto dal 1° gen. 2018 (RU 2017 2723).
+[^5]: Nuovo testo giusta il n. I dell’O del DFI del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2723).
