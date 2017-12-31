@@ -3,25 +3,25 @@ jurisdiction: "GL"
 number: "VIII A/211/1"
 title: "Verordnung über das Kantonsspital Glarus"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/211/1/versions/952/show_as_json"
+version: "2018-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/211/1/versions/1999/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7147"
 format: "lexwork"
 ---
 
 VIII A/211/1
 
-Verordnung über das Kantonsspital Glarus
+Verordnung über das Kantonsspital Glarus \*
 
-(Spitalverordnung)
+(Spitalverordnung, SpitalV)
 
-Vom 18.08.2010 (Stand 01.01.2012)
+Vom 18.08.2010 (Stand 01.01.2018)
 
-Der Landrat des Kantons Glarus,
+Der Landrat,
 
-gestützt auf die Artikel 16, 16a und 16b des Gesetzes vom 6. Mai 2007 über das Gesundheitswesen (Gesundheitsgesetz),[^1]
+gestützt auf die Artikel 16, 16a und 16b des Gesetzes vom 6. Mai 2007 über das Gesundheitswesen (Gesundheitsgesetz, GesG)[^1], \*
 
-verordnet:
+erlässt:
 
 # 1. Allgemeine Bestimmung
 
@@ -33,7 +33,7 @@ verordnet:
 
 ###### Art. 2 Rechtsform
 
-<sup>1</sup> Das Kantonsspital ist eine privatrechtliche Aktiengesellschaft des Schweizerischen Obligationenrechts (OR) mit Sitz in Glarus. Es wird unter der Firma «Kantonsspital Glarus AG» geführt.
+<sup>1</sup> Das Kantonsspital ist eine privatrechtliche Aktiengesellschaft des Schweizerischen Obligationenrechts (OR)[^2] mit Sitz in Glarus. Es wird unter der Firma «Kantonsspital Glarus AG» geführt. \*
 
 ###### Art. 3 Rechte des Kantons
 
@@ -41,7 +41,7 @@ verordnet:
 
 <sup>2</sup> Der Regierungsrat übt die Aktionärsrechte des Kantons am Kantonsspital aus.
 
-<sup>3</sup> Der Landrat übt im Rahmen und nach Massgabe der öffentlich-rechtlichen Vorschriften die Oberaufsicht über den Regierungsrat aus. Seine Kompetenzen richten sich nach der Landratsverordnung[^2].
+<sup>3</sup> Der Landrat übt im Rahmen und nach Massgabe der öffentlich-rechtlichen Vorschriften die Oberaufsicht über den Regierungsrat aus. Seine Kompetenzen richten sich nach der Landratsverordnung[^3].
 
 <sup>4</sup> Ihm sind Beschlüsse der Generalversammlung zu Wahlen und Statutenänderungen sowie der Geschäftsbericht und der Bericht der Revisionsstelle zur Kenntnisnahme zu unterbreiten.
 
@@ -63,6 +63,8 @@ verordnet:
 
 <sup>1</sup> Soweit diese Verordnung keine Vorschriften enthält, richtet sich die Organisation des Kantonsspitals nach den Statuten.
 
+<sup>2</sup> Das Kantonsspital richtet weder Dividenden noch Tantiemen aus. \*
+
 # 3. Leistungen des Kantonsspitals
 
 ## 3.1. Leistungsauftrag
@@ -81,7 +83,7 @@ verordnet:
 
 <sup>3</sup> Im Auftrag mit eingeschlossen sind Begleitung und Betreuung sterbender Patientinnen und Patienten und ihrer Bezugspersonen.
 
-<sup>4</sup> Das Kantonsspital betreibt einen Rettungsdienst rund um die Uhr nach den einschlägigen Richtlinien der Fachgesellschaft sowie die Notrufzentrale 144.
+<sup>4</sup> … \*
 
 ## 3.2. Leistungen im Einzelnen; Leistungsermittlung, Kostenerfassung; Leistungsvereinbarung
 
@@ -89,8 +91,8 @@ verordnet:
 
 <sup>1</sup> Das Kantonsspital hat Leistungen in nachfolgenden Pflichtleistungsbereichen im Rahmen der medizinischen Grundversorgung anzubieten. Der Regierungsrat regelt die Einzelheiten in der Leistungsvereinbarung:
 
-- a. Chirurgie insbesondere Traumatologie, Viszeral-, Gefäss-, Thorax-, Handchirurgie, Orthopädie, Urologie, ORL und Ophtalmologie;
-- b. Medizin insbesondere Kardiologie, Gastroenterologie, Nephrologie, Akutgeriatrie, Onkologie;
+- a. \* Chirurgie, insbesondere Traumatologie, Viszeral-, Gefäss-, Thorax-, Handchirurgie, Orthopädie, Urologie, Oto-Rhino-Laryngologie und Ophthalmologie;
+- b. \* Medizin, insbesondere Kardiologie, Gastroenterologie, Nephrologie inklusive Dialyse, Akutgeriatrie, Onkologie/Hämatologie und Neurologie;
 - c. Gynäkologie und Geburtshilfe;
 - d. Pädiatrie;
 - e. Psychiatrie;
@@ -105,19 +107,20 @@ verordnet:
 - c. Operationssäle;
 - d. Radiologie (insbesondere MRI, CT, Röntgen, Ultraschall);
 - e. Labor;
-- f. Schockraum.
+- f. \* Notfallstation mit Schockraum;
+- g. \* Anästhesie.
 
-###### Art. 10 Gemeinwirtschaftliche Leistungen (Service public)
+###### Art. 10 Gemeinwirtschaftliche Leistungen \*
 
-<sup>1</sup> Bei den gemeinwirtschaftlichen Leistungen handelt es sich insbesondere um:
+<sup>1</sup> Gemeinwirtschaftliche Leistungen sind insbesondere: \*
 
-- a. Vorhalteleistungen in Pflichtleistungsbereichen;
-- b. fallunabhängige Vorhalteleistungen wie der Betrieb einer Intensivpflegestation, eines Rettungsdienstes oder eines Notfalldienstes und der Notrufzentrale rund um die Uhr.
+- a. \* Vorhalteleistungen in Pflichtleistungsbereichen gemäss Artikel 9, sofern deren Kosten nicht in die Berechnung der Tarife gemäss Bundesgesetz über die Krankenversicherung (KVG)[^4] einfliessen;
+- b. \* Beiträge für Rettungsdienste gemäss Artikel 17 GesG;
+- c. \* die universitäre Lehre und Forschung.
 
-<sup>2</sup> Das Kantonsspital ist verpflichtet, die Leistungen nach Absatz 1 Buchstabe a bereitzuhalten. Diese sind gemäss Artikel 49 Absatz 3 des Bundesgesetzes über die Krankenversicherung (KVG) nicht den Krankenversicherern belastbar. Es sind dies insbesondere Vorhalteleistungen für:
+<sup>1a</sup> Der Regierungsrat regelt die Einzelheiten in der Leistungsvereinbarung. \*
 
-- a. die Geburtshilfe;
-- b. die Pädiatrie.
+<sup>2</sup> … \*
 
 ###### Art. 11 Zusammenarbeit mit Dritten
 
@@ -129,31 +132,27 @@ verordnet:
 
 ###### Art. 13 Leistungsvereinbarung
 
-<sup>1</sup> Der Regierungsrat schliesst namens des Kantons mit dem Kantonsspital eine Vereinbarung über die gemäss den Artikeln 9 und 10 zu erbringenden Leistungen ab (Leistungsvereinbarung). Diese detailliert den Leistungsauftrag. In der Leistungsvereinbarung werden mindestens festgelegt:
+<sup>1</sup> Der Regierungsrat schliesst namens des Kantons mit dem Kantonsspital eine Vereinbarung über die zu erbringenden Leistungen ab (Leistungsvereinbarung). In der Leistungsvereinbarung werden mindestens festgelegt: \*
 
-- a. Inhalt und Umfang der zu erbringenden Leistungen (Leistungsprogramm nach Leistungsgruppen) gestützt auf Artikel 9 und die kantonale Versorgungsplanung (Art. 39 Abs. 1 Bst. d und e KVG);
+- a. \* Inhalt und Umfang der zu erbringenden Leistungen gestützt auf Artikel 9 und auf die kantonale Spitalplanung (Art. 39 Abs. 1 Bst. d und e KVG; Art. 26 EG KVG[^5]);
 - b. Art, Inhalt, Umfang und Abgeltung im Detail der zu erbringenden gemeinwirtschaftlichen Leistungen gemäss Artikel 10;
 - c. die Unterlagen, die das Kantonsspital für die Budgetierung des Kantons und das Reporting bereit zu stellen hat;
 - d. Einzelheiten bezüglich der Qualitätsmessungen;
 - e. die Verfügbarkeitsziele.
 
-<sup>2</sup> Die Leistungsvereinbarung gilt unbefristet, eine angemessene Kündigungsfrist per Ende jeden Jahres ist vorzusehen.
+<sup>2</sup> … \*
 
 # 4. Abgeltung der Leistungen und Investitionen des Kantonsspitals
 
 ###### Art. 14 Abgeltung von Leistungen
 
-<sup>1</sup> Für die Abgeltung der Leistungen zu Lasten der obligatorischen Krankenpflegeversicherung gelten die Bestimmungen über die Spitalfinanzierung gemäss Bundesgesetzgebung über die Krankenversicherung sinngemäss.
+<sup>1</sup> Für die Abgeltung der Leistungen zulasten der obligatorischen Krankenpflegeversicherung gelten die Bestimmungen des KVG. \*
 
-<sup>2</sup> Die Abgeltung für gemeinwirtschaftliche Leistungen erfolgt pauschal im Voraus. Sie ist in der Leistungsvereinbarung festzulegen. Der Landrat entscheidet mit dem Budget über die kantonale Abgeltung der gemeinwirtschaftlichen Leistungen gemäss Artikel 10.
+<sup>2</sup> Die Abgeltung für gemeinwirtschaftliche Leistungen gemäss Artikel 10 richtet sich nach der Leistungsvereinbarung gemäss Artikel 13. \*
 
 <sup>3</sup> Der Verwaltungsrat regelt die Abgeltung für privatärztliche Tätigkeit im Kantonsspital.
 
-###### Art. 15 Abgeltung von Investitionen
-
-<sup>1</sup> Die Investitionen in Immobilien und Mobilien werden dem Kantonsspital gemäss Bundesgesetzgebung über die Krankenversicherung (Anteil an den leistungsbezogenen Pauschalen) abgegolten.
-
-<sup>2</sup> Der Landrat entscheidet im Rahmen des Budgets über die kantonale Abgeltung von Investitionen für die Erbringung von gemeinwirtschaftlichen Leistungen gemäss Artikel 10.
+###### Art. 15 \* …
 
 # 5. Berichtswesen und Controlling
 
@@ -167,7 +166,7 @@ verordnet:
 
 ###### Art. 17
 
-<sup>1</sup> Die Haftung des Kantonsspitals richtet sich unter Vorbehalt der nachfolgenden Verfahrensbestimmungen sinngemäss nach Artikel 20 des Gesundheitsgesetzes und dem Staatshaftungsgesetz[^3].
+<sup>1</sup> Die Haftung des Kantonsspitals richtet sich unter Vorbehalt der nachfolgenden Verfahrensbestimmungen sinngemäss nach Artikel 20 des Gesundheitsgesetzes und dem Staatshaftungsgesetz[^6].
 
 <sup>2</sup> Die Geltendmachung von Haftungsbegehren im Sinne von Artikel 11 Absatz 1 des Staatshaftungsgesetzes gegen das Kantonsspital muss beim Verwaltungsrat erfolgen. Das Kantonsspital trifft die nötigen Abklärungen so rasch als möglich.
 
@@ -218,13 +217,60 @@ SBE XI/7 461
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 18.08.2010 | 01.01.2012 | Erlass | Erstfassung | SBE XI/7 461 |
+| 06.12.2017 | 01.01.2018 | Erlasstitel | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Ingress | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 2 Abs. 1 | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 6 Abs. 2 | eingefügt | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 8 Abs. 4 | aufgehoben | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 9 Abs. 1, a. | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 9 Abs. 1, b. | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 9 Abs. 3, f. | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 9 Abs. 3, g. | eingefügt | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 10 | Sachüberschrift geänd. | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 10 Abs. 1 | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 10 Abs. 1, a. | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 10 Abs. 1, b. | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 10 Abs. 1, c. | eingefügt | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 10 Abs. 1a | eingefügt | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 10 Abs. 2 | aufgehoben | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 13 Abs. 1 | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 13 Abs. 1, a. | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 13 Abs. 2 | aufgehoben | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 14 Abs. 1 | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 14 Abs. 2 | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 15 | aufgehoben | SBE 2017 31 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.08.2010 | 01.01.2012 | Erstfassung | SBE XI/7 461 |
+| Erlasstitel | 06.12.2017 | 01.01.2018 | geändert | SBE 2017 31 |
+| Ingress | 06.12.2017 | 01.01.2018 | geändert | SBE 2017 31 |
+| Art. 2 Abs. 1 | 06.12.2017 | 01.01.2018 | geändert | SBE 2017 31 |
+| Art. 6 Abs. 2 | 06.12.2017 | 01.01.2018 | eingefügt | SBE 2017 31 |
+| Art. 8 Abs. 4 | 06.12.2017 | 01.01.2018 | aufgehoben | SBE 2017 31 |
+| Art. 9 Abs. 1, a. | 06.12.2017 | 01.01.2018 | geändert | SBE 2017 31 |
+| Art. 9 Abs. 1, b. | 06.12.2017 | 01.01.2018 | geändert | SBE 2017 31 |
+| Art. 9 Abs. 3, f. | 06.12.2017 | 01.01.2018 | geändert | SBE 2017 31 |
+| Art. 9 Abs. 3, g. | 06.12.2017 | 01.01.2018 | eingefügt | SBE 2017 31 |
+| Art. 10 | 06.12.2017 | 01.01.2018 | Sachüberschrift geänd. | SBE 2017 31 |
+| Art. 10 Abs. 1 | 06.12.2017 | 01.01.2018 | geändert | SBE 2017 31 |
+| Art. 10 Abs. 1, a. | 06.12.2017 | 01.01.2018 | geändert | SBE 2017 31 |
+| Art. 10 Abs. 1, b. | 06.12.2017 | 01.01.2018 | geändert | SBE 2017 31 |
+| Art. 10 Abs. 1, c. | 06.12.2017 | 01.01.2018 | eingefügt | SBE 2017 31 |
+| Art. 10 Abs. 1a | 06.12.2017 | 01.01.2018 | eingefügt | SBE 2017 31 |
+| Art. 10 Abs. 2 | 06.12.2017 | 01.01.2018 | aufgehoben | SBE 2017 31 |
+| Art. 13 Abs. 1 | 06.12.2017 | 01.01.2018 | geändert | SBE 2017 31 |
+| Art. 13 Abs. 1, a. | 06.12.2017 | 01.01.2018 | geändert | SBE 2017 31 |
+| Art. 13 Abs. 2 | 06.12.2017 | 01.01.2018 | aufgehoben | SBE 2017 31 |
+| Art. 14 Abs. 1 | 06.12.2017 | 01.01.2018 | geändert | SBE 2017 31 |
+| Art. 14 Abs. 2 | 06.12.2017 | 01.01.2018 | geändert | SBE 2017 31 |
+| Art. 15 | 06.12.2017 | 01.01.2018 | aufgehoben | SBE 2017 31 |
 
-[^1]: GS VIII A /1/1
-[^2]: GS II A/2/3
-[^3]: GS II F/2
+[^1]: GS VIII A/1/1
+[^2]: SR 220
+[^3]: GS II A/2/3
+[^4]: SR 832.10
+[^5]: GS VIII D/21/1
+[^6]: GS II F/2
