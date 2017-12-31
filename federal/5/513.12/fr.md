@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/351"
 title: "Ordonnance du 21 mai 2008 relative à l'état-major Centrale nationale d'alarme du Conseil fédéral (OEMCN)"
 short: "OEMCN"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/351/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-351-20160701-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/351/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-351-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,11 @@ du Conseil fédéral
 
 513.12
 
-(O EM CF CENAL)
-du 21 mai 2008 (Etat le 1er juillet 2016)
+(OEMCN)1
+du 21 mai 2008 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
-vu l’art. 8, al. 2, de l’ordonnance de l’Assemblée fédérale du 4 octobre 2002 sur
-l’organisation de l’armée1,
+vu l’art. 4, al. 2, de l’organisation de l’armée du 18 mars 20162,3
 arrête:
 
 Art. 1
@@ -64,20 +63,27 @@ c.
 inscrit à son budget les moyens financiers nécessaires à l’engagement de
 l’état-major, dans la mesure où ils ne sont pas imputés sur les crédits militaires;
 
-d.
-
-tient le contrôle de corps de l’état-major;
-
 RO 2008 2441
 1
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7499).
+2
 RS 513.1
+3
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7499).
 
 1
 
 513.12
-e.
 
 Organisation de l’armée
+
+d.
+
+tient le contrôle de corps de l’état-major;
+
+e.
 
 met à disposition le commandant de l’état-major, à condition qu’une personne qualifiée soit disponible.
 
@@ -114,11 +120,11 @@ Art. 7
 
 Incorporation
 
-1 Les employés de la CENAL astreints au service militaire et dont la fonction civile
+1 Les employés de l’OFPP astreints au service militaire et dont la fonction civile
 
 correspond à une fonction spéciale de l’état-major (fonction propre à l’état-major)
 sont incorporés dans cette fonction. Ils peuvent être astreints par contrat à effectuer
-les services d’instruction requis dans les deux ans à compter de leur incorporation.
+les services d’instruction requis dans les deux ans à compter de leur incorporation.4
 2 Peuvent être incorporés dans l’état-major sur demande du commandant de l’état-
 
 major:
@@ -127,11 +133,8 @@ a.
 les personnes astreintes au service militaire qui disposent des connaissances
 requises pour remplir des fonctions spécifiques de l’état-major;
 
-b.
-
-les employés de la CENAL astreints au service militaire dont la fonction
-civile ne correspond à aucune fonction propre à l’état-major;
-
+b.5 les employés de l’OFPP astreints au service militaire dont la fonction civile
+ne correspond à aucune fonction propre à l’état-major;
 c.
 
 le nombre de personnes astreintes au service militaire qui sont nécessaires
@@ -141,39 +144,45 @@ l’état-major.
 3 Pour être incorporées dans des fonctions propres à l’état-major, les personnes
 
 astreintes au service militaire doivent avoir accompli les services d’instruction cités
-dans l’appendice, en dérogation à l’art. 46, al. 1, let. c, de l’ordonnance du
-19 novembre 2003 concernant les obligations militaires (OOMi)2.
-4 Les membres de l’état-major restent rattachés à leur arme ou à leur service auxi-
 
-liaire.
-2
+4
+5
 
 2
 
-RS 512.21
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7499).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7499).
 
 Etat-major Centrale nationale d’alarme du Conseil fédéral. O
 
 513.12
 
+dans l’appendice, en dérogation à l’art. 72, al. 2, let. b, ch. 1, de l’ordonnance du 22
+novembre 2017 concernant les obligations militaires (OMi)6.7
+4 Les membres de l’état-major restent rattachés à leur arme ou à leur service auxi-
+
+liaire.
 5 La durée d’incorporation des capitaines et des officiers supérieurs d’état-major qui
 
 ne sont pas destinés à suivre une formation complémentaire dépend des besoins de
-l’état-major, en dérogation à l’art. 50, al. 1, let. b, OOMi.
+l’état-major, en dérogation à l’art. 109, al. 3, OMi.8
 Art. 8
 
 Attribution et affectation
 
 Les personnes mentionnées à l’art. 6 de la loi fédérale du 3 février 1995 sur l’armée
-et l’administration militaire3 peuvent être attribuées ou affectées à l’état-major dès
+et l’administration militaire9 peuvent être attribuées ou affectées à l’état-major dès
 qu’elles ont atteint l’âge de 18 ans révolus.
 Art. 9
 
 Instruction
 
-1 Le commandant de l’état-major fixe pour l’état-major les services d’instruction et
+1 Le commandant de l’état-major fixe pour celui-ci les services d’instruction et leur
 
-leur durée par année et en communique les dates à temps aux membres de l’étatmajor astreints au service militaire.
+durée par année en accord avec le directeur de l’OFPP et en communique les dates à
+temps aux membres de l’état-major astreints au service militaire.10
 2 Il organise les services d’instruction.
 
 Art. 10
@@ -198,15 +207,34 @@ tout moyen de communication qui s’y prête.
 4 Le commandant de l’état-major peut ordonner, si nécessaire, l’accomplissement du
 
 service en tenue civile.
+
+6
+7
+8
+9
+10
+
+RS 512.21
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7499).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7499).
+RS 510.10
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7499).
+
+3
+
+513.12
+
+Organisation de l’armée
+
 Art. 11
 
 Accomplissement des services d’instruction
 
 Les membres de l’état-major astreints au service militaire accomplissent leur service
 d’instruction dans leur fonction:
-
-3
-
 a.
 
 au sein de l’état-major;
@@ -221,35 +249,27 @@ au sein de formations de l’armée, dans le cadre d’écoles, de cours ou
 d’exercices, de préparations d’exercices et en particulier de cours relevant de
 la coopération nationale pour la sécurité.
 
-RS 510.10
-
-3
-
-513.12
-Art. 12
-
-Organisation de l’armée
+Art. 1211
 
 Report du service
 
-Conformément à l’art. 11, les demandes de report de services des membres de l’étatmajor sont examinées indépendamment de la prestation par le commandant de l’étatmajor qui se prononce à leur sujet. Les directives du chef de l’armée concernant les
-procédures d’octroi des dispenses du service sont applicables.
-Art. 13
+Conformément à l’art. 11, les demandes de report de services des membres de l’étatmajor sont examinées indépendamment de la prestation par le commandant de l’étatmajor, qui se prononce à leur sujet. Les directives du Groupement de la défense
+concernant les procédures d’octroi des reports du service sont applicables.
+Art. 1312
 
 Promotion
 
-Pour obtenir une promotion, les membres de l’état-major astreints au service militaire qui exercent des fonctions propres à l’état-major doivent avoir accompli, en
-dérogation à l’art. 57, al. 3, let. a, OOMi4, les services d’instruction mentionnés dans
-l’appendice.
-Art. 145
+Pour obtenir une promotion, les membres de l’état-major astreints au service militaire qui exercent des fonctions propres à l’état-major doivent avoir accompli les
+services d’instruction mentionnés dans l’appendice, en dérogation à l’art. 72, al. 2,
+let. b, ch. 1, OMi13.
+Art. 1414
 
 Contrôles militaires
 
-En dérogation à l’art. 33 de l’ordonnance du 10 décembre 2004 sur les contrôles
-militaires6 ainsi qu’à l’art. 4, al. 2, et à l’annexe 1, ch. 98, de l’ordonnance du
-16 décembre 2009 sur les systèmes d’information de l’armée7, les connaissances
-civiles spéciales (par ex. langues, formations spéciales) des membres de l’état-major
-peuvent être enregistrées sans leur accord.
+En dérogation à l’art. 4, al. 2, et à l’annexe 1, ch. 1.8.98 de l’ordonnance du
+16 décembre 2009 sur les systèmes d’information de l’armée15, les connaissances
+civiles particulières, comme les langues et les formations spéciales des membres de
+l’état-major, peuvent être enregistrées sans leur accord.
 Art. 15
 
 Exécution
@@ -259,65 +279,84 @@ Art. 16
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 27 novembre 2000 relative à l’état-major du Conseil fédéral Centrale nationale d’alarme8 est abrogée.
+L’ordonnance du 27 novembre 2000 relative à l’état-major du Conseil fédéral Centrale nationale d’alarme16 est abrogée.
+11
+12
+13
+14
+15
+16
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7499).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7499).
+RS 512.21
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7499).
+RS 510.911
+[RO 2001 11]
+
+Etat-major Centrale nationale d’alarme du Conseil fédéral. O
+
 Art. 17
+
+513.12
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 juin 2008.
 
-4
 5
-6
-7
-8
-
-4
-
-RS 512.21
-Nouvelle teneur selon le ch. III de l’O du 10 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 2101).
-RS 511.22
-RS 510.911
-[RO 2001 11]
 
 513.12
 
-Etat-major Centrale nationale d’alarme du Conseil fédéral. O
+Organisation de l’armée
 
-Appendice
-(art. 7, al. 3, et art. 13)
+Appendice17
+(art. 7, al. 3, et 13)
 
 Incorporation et promotion des membres de l’état-major
-astreints au service militaire dans des fonctions propres à
-l’état-major
+astreints au service militaire dans des fonctions propres
+à l’état-major
+1
+
 Dispositions générales
-Les fonctions de l’état-major qui ne sont pas mentionnées ci-dessous sont soumises
-aux conditions de promotion et d’incorporation fixées dans l’OOMi9.
-Suivant la provenance ou la future fonction du titulaire, le commandant de l’étatmajor peut ordonner, d’entente avec l’état-major de conduite de l’armée, un service
-spécial de même durée dans l’administration au profit de la CENAL en lieu et place
-d’un stage de formation d’état-major (SFEM).
-Les membres de l’état-major titulaires de fonctions avec double grade peuvent être
-promus au grade supérieur au plus tôt après avoir porté le grade inférieur pendant
-trois ans. Les lieutenants peuvent être promus au grade de premier-lieutenant déjà
-après avoir effectué deux cours de répétition.
+
+1.1
+
+Les fonctions de l’état-major qui ne sont pas mentionnées ci-dessous sont
+soumises aux conditions de promotion et d’incorporation fixées dans
+l’OMi18.
+
+1.2
+
+Suivant la provenance ou la future fonction du titulaire, le commandant de
+l’état-major peut ordonner, en accord avec l’état-major de conduite de
+l’armée, un service spécial de même durée dans l’administration au profit de
+la CENAL en lieu et place d’un stage de formation d’état-major.
+
+2
 
 Fonctions propres à l’état-major
+
 Les services d’instruction suivants doivent être accomplis pour pouvoir obtenir les
 grades suivants:
 Grade
 
 Fonction
 
-Service d’instruction10
+Service d’instruction
 
-1. lt/plt
+1. lt ou plt
 
 collab spéc
 
 SFEM I, partie 1
 
-2. cap/maj
+2. cap ou maj
 
 collab spéc ou expert
 
@@ -329,7 +368,7 @@ cdt rempl
 
 SFC II, partie 1
 
-4. maj/lt col
+4. maj ou lt col
 
 collab spéc, expert ou chef d’intervention
 
@@ -347,17 +386,28 @@ cdt
 
 SFC II
 
-9
-10
+Légende:
+lt
+lieutenant
+plt
+premier-lieutenant
+cap
+capitaine
+maj
+major
+lt col
+lieutenant-colonel
+col
+colonel
+SFEM stage de formation d’état-major
+SFC
+stage de formation de commandement
 
-RS 512.21
-Si ce service d’instruction a déjà été accompli pour le grade et la fonction actuels, cette
-condition est considérée comme étant remplie.
-
-5
-
-513.12
+17
+18
 
 6
 
-Organisation de l’armée
+Nouvelle teneur selon le ch. II de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7499).
+RS 512.21
