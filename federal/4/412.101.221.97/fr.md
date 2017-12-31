@@ -4,25 +4,25 @@ sr: "412.101.221.97"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/650"
 title: "Ordonnance du SEFRI du 15 juillet 2013 sur la formation professionnelle initiale de calorifugeuse-tôlière/calorifugeur-tôlier avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/650/20140101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-650-20140101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/650/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-650-20180101-fr-xml-1.xml"
 format: "akn"
 ---
 
 412.101.221.97
 
-Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>Calorifugeuse-tôlière/Calorifugeur-tôlier <br>avec certificat fédéral de capacité (CFC)
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de calorifugeuse‑tôlière/calorifugeur-tôlier avec certificat fédéral de capacité (CFC)**[^1]***
 
-du 15 juillet 2013 (Etat le 1<sup>er</sup> janvier 2014)
+du 15 juillet 2013 (Etat le 1<sup>er</sup> janvier 2018)
 
 | 52203 | Calorifugeuse-tôlière CFC/Calorifugeur-tôlier CFC Isolierspenglerin EFZ/Isolierspengler EFZ Lattoniera isolatrice AFC/Lattoniere isolatore AFC |
 |---|---|
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), <br>en accord avec le Secrétariat d’Etat à l’économie (SECO),
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^1], <br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^2] <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection <br>des jeunes travailleurs (OLT 5)[^3]
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:
+arrête:*[^5]*
 
 # Section 1 Objet et durée
 
@@ -81,26 +81,19 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
   - 1. assurer la sécurité au travail, la protection de la santé et la protection incendie,
   - 2. garantir la protection de l’environnement.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5
+###### Art. 5[^6]
 
-<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé, de protection de l’environnement, d’efficience énergétique et d’efficacité des matériaux et des ressources.
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup>
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux suivants:
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
-- a. les travaux qui dépassent objectivement les capacités physiques des jeunes;
-- b. les travaux qui exposent les jeunes à des influences physiques dangereuses pour la santé, notamment les travaux en cas de chaleur, de froid ou d’humidité extrêmes;
-- c. les travaux exposant les jeunes à des agents chimiques dangereux pour la santé signalés par une phrase R conformément à l’ordonnance du 18 mai 2005 sur les produits chimiques[^4];
-- d. les travaux qui s’effectuent avec des machines, des équipements et des outils présentant des risques d’accidents dont on peut supposer que les jeunes, du fait de leur conscience insuffisante des risques ou de leur manque d’expérience ou de formation, ne peuvent ni les identifier ni les prévenir;
-- e. les travaux comportant des risques importants d’incendie, d’explosion, d’accident, de maladie ou d’empoisonnement;
-- f. les travaux qui s’effectuent sous terre, à des hauteurs dangereuses ou dans des espaces confinés.
-
-<sup>4</sup> Cette dérogation, qui s’applique à une occupation selon l’al. 3, présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques élevés; ces dispositions particulières sont définies dans le plan de formation sous la forme d’objectifs évaluateurs en matière de sécurité au travail et de protection de la santé.
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
 # Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
@@ -147,7 +140,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 9 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -216,7 +209,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
 
-###### Art. 17 Etendue et organisation de la procédure de qualification <br>avec examen final
+###### Art. 17 Etendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
@@ -224,7 +217,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 20 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 3 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 1 heure au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -292,7 +285,7 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 - a. la note globale;
 - b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 20, al. 1, la note d’expérience.
 
-# Section 10 Commission suisse pour le développement professionnel et la qualité <br>de la formation des calorifugeurs-tôliers CFC
+# Section 10 Commission suisse pour le développement professionnel et la qualité de la formation des calorifugeurs-tôliers CFC
 
 ###### Art. 22
 
@@ -326,14 +319,14 @@ La commission est notamment chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 17 janvier 1978 concernant l’apprentissage et l’examen de fin d’apprentissage de calorifugeur-tôlier[^7];
-- b. le programme-cadre d’enseignement du 17 janvier 1978 pour les classes spécialisées de calorifugeurs-tôliers[^8];
+- a. le règlement du 17 janvier 1978 concernant l’apprentissage et l’examen de fin d’apprentissage de calorifugeur-tôlier[^9];
+- b. le programme-cadre d’enseignement du 17 janvier 1978 pour les classes spécialisées de calorifugeurs-tôliers[^10];
 
 <sup>2</sup> L’approbation du règlement du 24 février 1978 sur l’organisation de cours d’introduction destinés aux apprentis calorifugeurs-tôliers est révoquée.
 
 ###### Art. 24 Dispositions transitoires
 
-<sup>1</sup> Les personnes qui ont commencé leur formation de calorifugeur-tôlier avant le <br>1<sup>er</sup> janvier 2014 l’achèvent selon l’ancien droit.
+<sup>1</sup> Les personnes qui ont commencé leur formation de calorifugeur-tôlier avant le 1<sup>er</sup> janvier 2014 l’achèvent selon l’ancien droit.
 
 <sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2018 l’examen de fin d’apprentissage de calorifugeur-tôlier verront leurs prestations appréciées selon l’ancien droit.
 
@@ -343,11 +336,13 @@ Sont abrogés:
 
 <sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 15 à 21) entrent en vigueur le 1<sup>er</sup> janvier 2017.
 
-[^1]: RS 412.10
-[^2]: RS 412.101
-[^3]: RS 822.115
-[^4]: RS 813.11
-[^5]: RS 412.101.241
-[^6]: RS 412.101.241
-[^7]: FF 1978 I 1520
-[^8]: FF 1978 I 1530
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: RS 822.115
+[^5]: Nouvelle teneur selon le ch. I 145 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^6]: Nouvelle teneur selon le ch. II 145 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: RS 412.101.241
+[^8]: RS 412.101.241
+[^9]: FF 1978 I 1520
+[^10]: FF 1978 I 1530
