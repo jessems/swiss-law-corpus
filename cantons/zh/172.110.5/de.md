@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.5"
 title: "Organisationsverordnung der Gesundheitsdirektion"
 lang: "de"
-version: "2016-01-01"
-source: "https://zh.odat.ch/cc/172.110.5-092.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/172.110.5-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23844"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -154,13 +154,17 @@ Die Generalsekretärin oder der Generalsekretär sowie die Stellvertretenden Gen
 
 ###### § 15 b. Im Zuständigkeitsbereich der Verwaltungseinheiten
 
-<sup>1</sup> Unter Vorbehalt von § 14 sind die Leiterinnen und Leiter der Geschäftsfelder, der Abteilungen sowie der Betriebe und Ämter und die oder der Personalbeauftragte bzw. bei deren Abwesenheit deren Stellvertreterinnen und Stellvertreter für die in ihren Zuständigkeitsbereich fallenden Geschäfte unterschriftsberechtigt. Im Kantonsärztlichen und im Kantonszahnärztlichen Dienst sowie in den Betrieben und Ämtern erfolgt die Unterzeichnung in deren Namen. In den übrigen Fällen erfolgt die Unterzeichnung im Namen der Direktion.
+<sup>11</sup>
 
-<sup>2</sup> Die Leiterinnen und Leiter regeln die Unterschriftsberechtigung im Geschäftsfeld, im Betrieb oder im Amt schriftlich.
+<sup>1</sup> Unter Vorbehalt von § 14 sind die Leiterinnen und Leiter der Geschäftsfelder, der Abteilungen sowie der Betriebe und Ämter und die oder der Personalbeauftragte bzw. bei deren Abwesenheit deren Stellvertreterinnen und Stellvertreter für die in ihren Zuständigkeitsbereich fallenden Geschäfte unterschriftsberechtigt.
 
-<sup>3</sup> Verträge bedürfen der Doppelunterschrift.
+<sup>2</sup> Im Kantonsärztlichen und im Kantonszahnärztlichen Dienst, in der Abteilung Gesundheitsberufe und Bewilligungen (Kernaufgaben Bewilligungswesen und Aufsicht) sowie in den Betrieben und Ämtern erfolgt die Unterzeichnung in deren Namen. In den übrigen Fällen erfolgt die Unterzeichnung im Namen der Direktion.
 
-<sup>4</sup> Sind administrativ angegliederte Einheiten gemäss den Bestimmungen des eidgenössischen oder kantonalen Rechts oder ihren Organisationsreglementen zum Erlass von Beschlüssen oder Verfügungen berechtigt, so unterzeichnet die Präsidentin oder der Präsident gemeinsam mit einem anderen Mitglied. Vorbehalten bleiben abweichende Spezialbestimmungen oder Regelungen im Organisationsreglement.
+<sup>3</sup> Die Leiterinnen und Leiter regeln die Unterschriftsberechtigung im Geschäftsfeld, im Betrieb oder im Amt schriftlich.
+
+<sup>4</sup> Verträge bedürfen der Doppelunterschrift.
+
+<sup>5</sup> Sind administrativ angegliederte Einheiten gemäss den Bestimmungen des eidgenössischen oder kantonalen Rechts oder ihren Organisationsreglementen zum Erlass von Beschlüssen oder Verfügungen berechtigt, so unterzeichnet die Präsidentin oder der Präsident gemeinsam mit einem anderen Mitglied. Vorbehalten bleiben abweichende Spezialbestimmungen oder Regelungen im Organisationsreglement.
 
 ###### § 16 Ausgabenkompetenz
 
@@ -182,7 +186,7 @@ Die Generalsekretärin oder der Generalsekretär sowie die Stellvertretenden Gen
 
 <sup>1</sup> Zu Sachverhalten von grosser politischer Tragweite, insbesondere zu Gesetzesvorhaben, Grossprojekten und zu besonderen Vorkommnissen äussern sich gegenüber den Medien die Direktionsvorsteherin oder der Direktionsvorsteher, die Generalsekretärin oder der Generalsekretär sowie die Mitarbeiterinnen und Mitarbeiter der Kommunikationsabteilung der Direktion. Vorbehalten bleibt die ausdrückliche Delegation durch die Vorgenannten an weitere Personen im Einzelfall.
 
-<sup>2</sup> Ohne ausdrückliche Delegation im Einzelfall äussern sich die Leiterinnen und Leiter der Verwaltungseinheiten sowie die Präsidentinnen und Präsidenten der administrativ angegliederten Einheiten gegenüber Medien zu reinen Fachfragen im jeweiligen Zuständigkeitsbereich. Die Delegation an Mitarbeitende der Verwaltungseinheit ist zulässig. Gleiches gilt für die Kantonszahnärztin oder den Kantonszahnarzt, das Institut für Sozial- und Präventivmedizin und die Beratungsstelle für präventive Zahnmedizin.
+<sup>2</sup> Ohne ausdrückliche Delegation im Einzelfall äussern sich die Leiterinnen und Leiter der Verwaltungseinheiten sowie die Präsidentinnen und Präsidenten der administrativ angegliederten Einheiten gegenüber Medien zu reinen Fachfragen im jeweiligen Zuständigkeitsbereich. Die Delegation an Mitarbeitende der Verwaltungseinheit ist zulässig. Gleiches gilt für die Kantonszahnärztin oder den Kantonszahnarzt, das Institut für Epidemiologie, Biostatistik und Prävention (EBPI) der Universität Zürich<sup>11</sup> und die Beratungsstelle für präventive Zahnmedizin.
 
 <sup>3</sup> Die Kommunikation mit dem Kantonsrat und den politischen Parteien erfolgt grundsätzlich über die Direktionsvorsteherin oder den Direktionsvorsteher bzw. in ihrem oder seinem Auftrag. Soweit es sich nicht um reine Fachfragen handelt, sind entsprechende Kontakte an die Direktionsvorsteherin oder den Direktionsvorsteher weiterzuleiten.
 
@@ -234,15 +238,41 @@ OS 71, 59;
 
 ABl 2015-12-18 ). In Kraft seit 1. Januar 2016.
 
+<sup>10</sup> Eingefügt durch Vfg. vom 24. Oktober 2017 (
+
+OS 72, 570;
+
+ABl 2017-11-10 ). In Kraft seit 1. Januar 2018.
+
+<sup>11</sup> Fassung gemäss Vfg. vom 24. Oktober 2017 (
+
+OS 72, 570;
+
+ABl 2017-11-10 ). In Kraft seit 1. Januar 2018.
+
+# (KLZ) (KHZ) (KAZ) (VETA) Veterinäramt Kantonales Labor Kantonale Heilmittelkontrolle Kantonsapotheke Kantonszahnärztl. Dienst Controlling & Logistik
+
+*Controlling & Logistik (CL)*
+
+# Rechtsmittel Dienstleistung (DL) Recht (RA) (RM) (KZD) Kantonsärztl. Dienst Gesundheitsberufe & Bewilligungen Medizin (MED) Prävention (PRÄV) (KAD) (GEB)
+
 Gesundheitsdirektion
 
-<sup>8</sup>
+## Direktionsvorsteher (DV) Geschäftsleitung (GL) Versorgungsplanung Datenanalyse Finanzierung Gesundheitsversorgung (GV) (VP) (DA) (FI)
 
-<sup>7</sup>
+<sup>11</sup>
 
 (§ 2)
 
+## Projekte & Entwicklung Politik & Aufsicht Kommunikation Generalsekretariat (GS) Personal
+
+*Kommunikation (KOM)*
+
+## (POL) (PE) (HR)
+
 ## Anhang 1: Organigramm
+
+## Integrierte Psychiatrie
 
 ## Anhang 2: Übersicht über die administrativ angegliederten Einheiten (Kommissionen des Regierungsrates und Konsultativorgane der Gesundheitsdirektion)
 
@@ -252,17 +282,20 @@ Gesundheitsdirektion
 |---|---|
 | Tierschutzkommission | Veterinäramt |
 | Tierversuchskommission | Veterinäramt |
-| Schätzungskommission<sup>8</sup>nach § 8 Abs. 4 des Kantonalen Tierseuchengesetzes vom 24. September 2012<sup>6</sup> | Veterinäramt |
+| Schadenskommission nach § 8 Abs. 4 des Kantonalen Tierseuchengesetzes vom 24. September 2012<sup>11</sup> | Veterinäramt |
 | Kommission HIV und andere übertragbare Krankheiten<sup>8</sup> | Medizin |
 | Kantonale Ethikkommission | Generalsekretariat |
 | Fachkommission nichtärztliche Psychotherapie | Medizin |
 
 | Konsultativorgane der Gesundheitsdirektion | Geschäftsfeld/Amt |
 |---|---|
-| Prüfungskommission für Zahnprothetikerinnen Dienstleistung und Zahnprothetiker |  |
+| Prüfungskommission für Zahnprothetikerinnen und Zahnprothetiker | Dienstleistung |
 | BK MTTB | Medizin |
 | Pflegedienstkommission | Medizin |
 | KoSal-Kommission | Medizin |
+| Regionale Psychiatriekommissionen (RPK)<sup>10</sup> | Gesundheitsversorgung |
+| – RPK Nord – RPK Zürich – RPK Horgen-Affoltern |  |
+| – RPK Zürcher Oberland |  |
 
 ## Anhang 3: Kernauftrag der Geschäftsfelder und ihrer Untereinheiten
 
@@ -283,12 +316,12 @@ Gesundheitsdirektion
 | Datenanalyse | – Datenerhebung und Datenmanagement – Bedarfsprognosen – Datenanalysen – Versorgungsmonitoring und Kenndaten – SPLG-Grouper |
 | Finanzierung | – Investitionen und Kredite – Abrechnung und Kontrolle Kantonsanteil der stationären IV- und KVG-Leistungen (Listenspitäler) – Erfassung und Abrechnung Gemeinwirtschaftlicher Leistungen – Eigentümerbeiträge |
 
-## Medizin
+## Medizin <sup>11</sup>
 
-| Kantonsärztlicher Dienst | – Übertragbare Krankheiten inkl. Impfwesen – Bewilligungswesen Personen/Institutionen –Aufsicht – Besondere und ausserordentliche Lagen |
+| Kantonsärztlicher Dienst | – Übertragbare Krankheiten inkl. Impfwesen – Besondere und ausserordentliche Lagen |
 |---|---|
-| Gesundheitsberufe | – Tätigkeitsbereich der Berufe – Bedarfsübersicht der Berufe |
-| Prävention | – Prävention und Gesundheitsförderung (delegiert an ISPMZ) |
+| Gesundheitsberufe und Bewilligungen | – Tätigkeitsbereich der Berufe – Bewilligungswesen Personen/Institutionen –Aufsicht – Sicherung beruflicher Nachwuchs |
+| Prävention | – Prävention und Gesundheitsförderung (delegiert an EBPI) |
 
 ## Verwaltungseinheit Kernaufgaben Dienstleistung <sup>8</sup>
 
@@ -296,7 +329,7 @@ Gesundheitsdirektion
 |---|---|
 | Rechtsmittel | – Verwaltungsinterne Rechtspflege |
 | Kantonszahnärztlicher Dienst | – Bewilligungswesen Personen/Institutionen –Aufsicht |
-| Controlling und Logistik | – Finanz- und Entwicklungsplanung – Rechnungswesen – Rechnungs- und Kodierrevision –Registratur –Informatik – Infrastruktur |
+| Controlling und Logistik | – Finanz- und Entwicklungsplanung – Rechnungswesen – Rechnungs- und Kodierrevision – Registratur –Informatik – Infrastruktur |
 
 ## Anhang 4: Kernauftrag der Ämter
 
@@ -322,5 +355,3 @@ Die Leitungen der Geschäftsfelder, der Abteilungen sowie der Betriebe und Ämte
 | Gebundene wiederkehrende Ausgaben, sofern sie zulasten eines der in Anhang 1 FCV aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind | unbegrenzt |
 | Gebundene einmalige oder wiederkehrende Ausgaben, sofern sie aufgrund einer der in Anhang 2 FCV aufgeführten Bestimmungen bewilligt werden | unbegrenzt |
 | Ausgaben, deren Höhe sich aus einem Vertrag exakt ergibt | unbegrenzt |
-
-[^1]:
