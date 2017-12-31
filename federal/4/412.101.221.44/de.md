@@ -4,333 +4,756 @@ sr: "412.101.221.44"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/781"
 title: "Verordnung des SBFI vom 1. Oktober 2010 über die berufliche Grundbildung Orthopädieschuhmacherin/Orthopädieschuhmacher mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/781/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2010-781-20130101-de-xml.xml"
-format: "akn"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/781/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-781-20180101-de-pdf-a.pdf"
+format: "pdf"
 ---
 
 412.101.221.44
+Verordnung des SBFI1
+über die berufliche Grundbildung
+Orthopädieschuhmacherin/Orthopädieschuhmacher
+mit eidgenössischem Fähigkeitszeugnis (EFZ)
+vom 1. Oktober 2010 (Stand am 1. Januar 2018)
 
-Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Orthopädieschuhmacherin/Orthopädieschuhmacher <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
+36105
 
-vom 1. Oktober 2010 (Stand am 1. Januar 2013)
+Orthopädieschuhmacherin EFZ/
+Orthopädieschuhmacher EFZ
+Bottière-orthopédiste CFC/
+Bottier-orthopédiste CFC
+Calzolaia ortopedica AFC/
+Calzolaio ortopedico AFC
 
-| 36105 | Orthopädieschuhmacherin EFZ/ Orthopädieschuhmacher EFZ Bottière-orthopédiste CFC/ Bottier-orthopédiste CFC Calzolaia ortopedica AFC/ Calzolaio ortopedico AFC |
-|---|---|
-
-Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI), <br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft,
-
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG), <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV),
-
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
+im Einvernehmen mit dem Staatssekretariat für Wirtschaft,
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20022 (BBG),
+auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20033 (BBV),
 verordnet:
 
-# 1. Abschnitt: Gegenstand und Dauer
+1. Abschnitt: Gegenstand und Dauer
+Art. 1
 
-###### Art. 1 Berufsbild
+Berufsbild
 
-Orthopädieschuhmacherinnen auf Stufe EFZ/Orthopädieschuhmacher auf Stufe EFZ beherrschen namentlich folgende Tätigkeiten und zeichnen sich durch folgende Haltungen aus:
+Orthopädieschuhmacherinnen auf Stufe EFZ/Orthopädieschuhmacher auf Stufe EFZ
+beherrschen namentlich folgende Tätigkeiten und zeichnen sich durch folgende
+Haltungen aus:
+a.
 
-- a. Sie stellen orthopädieschuhtechnische Hilfsmittel wie Schuhzurichtungen, Schuheinlagen, orthopädische Mass- und Serienschuhe, Orthesen und Prothesen her und nehmen Reparaturen an diesen Produkten vor.
-- b. Sie verarbeiten die Materialien und Halbfabrikate fachgerecht zu qualitativ hochstehenden Produkten und nutzen ihre grundlegenden Kenntnisse in Anatomie, Pathologie und Biomechanik.
-- c. Sie setzen die geeigneten Techniken, Werkzeuge, Apparate und Maschinen gemäss Vorgaben ein und gestalten ihre Arbeitsprozesse effizient.
-- d. Sie gehen mit den Betriebseinrichtungen wirtschaftlich, sorgfältig und umweltschonend um.
-- e. Sie setzen Kundenwünsche beziehungsweise Werkstattvorlagen fachgerecht um.
-- f. Sie arbeiten gemäss den Vorschriften zur Arbeitssicherheit sowie zum Gesundheits- und Umweltschutz.
+Sie stellen orthopädieschuhtechnische Hilfsmittel wie Schuhzurichtungen,
+Schuheinlagen, orthopädische Mass- und Serienschuhe, Orthesen und Prothesen her und nehmen Reparaturen an diesen Produkten vor.
 
-###### Art. 2 Dauer und Beginn
+b.
 
-<sup>1</sup> Die berufliche Grundbildung dauert 4 Jahre.
+Sie verarbeiten die Materialien und Halbfabrikate fachgerecht zu qualitativ
+hochstehenden Produkten und nutzen ihre grundlegenden Kenntnisse in
+Anatomie, Pathologie und Biomechanik.
 
-<sup>2</sup> Inhaberinnen und Inhabern eines eidgenössischen Berufsattest Schuhreparateurin EBA/Schuhreparateur EBA wird das erste Jahr der beruflichen Grundbildung angerechnet.
+c.
 
-<sup>3</sup> Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der zuständigen Berufsfachschule.
+Sie setzen die geeigneten Techniken, Werkzeuge, Apparate und Maschinen
+gemäss Vorgaben ein und gestalten ihre Arbeitsprozesse effizient.
 
-# 2. Abschnitt: Ziele und Anforderungen
+AS 2010 5455
+1
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
+2
+SR 412.10
+3
+SR 412.101
 
-###### Art. 3 Handlungskompetenzen
+1
 
-<sup>1</sup> Die Ziele und Anforderungen der beruflichen Grundbildung werden in Form von Handlungskompetenzen nach den Artikeln 4 bis 6 beschrieben.
+412.101.221.44
 
-<sup>2</sup> Sie gelten für alle Lernorte.
+Berufsbildung
 
-###### Art. 4 Fachkompetenz
+d.
+
+Sie gehen mit den Betriebseinrichtungen wirtschaftlich, sorgfältig und umweltschonend um.
+
+e.
+
+Sie setzen Kundenwünsche beziehungsweise Werkstattvorlagen fachgerecht
+um.
+
+f.
+
+Sie arbeiten gemäss den Vorschriften zur Arbeitssicherheit sowie zum Gesundheits- und Umweltschutz.
+
+Art. 2
+
+Dauer und Beginn
+
+1 Die berufliche Grundbildung dauert 4 Jahre.
+2 Inhaberinnen und Inhabern eines eidgenössischen Berufsattests Schuhreparateurin
+
+EBA / Schuhreparateur EBA wird das erste Jahr der beruflichen Grundbildung
+angerechnet; Inhaberinnen und Inhabern eines eidgenössischen Fähigkeitsausweises
+Schuhmacherin EFZ / Schuhmacher EFZ werden die ersten zwei Jahre der beruflichen Grundbildung angerechnet.4
+3 Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der
+
+zuständigen Berufsfachschule.
+
+2. Abschnitt: Ziele und Anforderungen
+Art. 3
+
+Handlungskompetenzen
+
+1 Die Ziele und Anforderungen der beruflichen Grundbildung werden in Form von
+
+Handlungskompetenzen nach den Artikeln 4 bis 6 beschrieben.
+2 Sie gelten für alle Lernorte.
+
+Art. 4
+
+Fachkompetenz
 
 Die Fachkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
+a.
 
-- a. Handwerk und Technologie;
-- b. Kundenberatung;
-- c. Arbeitssicherheit, Gesundheitsschutz, Umweltschutz, Werterhaltung.
+Handwerk und Technologie;
 
-###### Art. 5 Methodenkompetenz
+b.
+
+Kundenberatung;
+
+c.
+
+Arbeitssicherheit, Gesundheitsschutz, Umweltschutz, Werterhaltung.
+
+Art. 5
+
+Methodenkompetenz
 
 Die Methodenkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
 
-- a. Arbeitstechniken und Problemlösen;
-- b. prozessorientiertes, vernetztes Denken und Handeln;
-- c. Informations- und Kommunikationsstrategien;
-- d. Lernstrategien für das lebenslange Lernen;
-- e. Kreativitätstechniken;
-- f. Präsentationstechniken.
+4
 
-###### Art. 6 Sozial- und Selbstkompetenz
+2
 
-Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
+a.
 
-- a. eigenverantwortliches Handeln;
-- b. Kommunikationsfähigkeit;
-- c. Konfliktfähigkeit;
-- d. Teamfähigkeit;
-- e. Umgangsformen und Auftreten;
-- f. Belastbarkeit;
-- g. ökologisches Verantwortungsbewusstsein und Handeln.
+Arbeitstechniken und Problemlösen;
 
-# 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
+b.
 
-###### Art. 7
+prozessorientiertes, vernetztes Denken und Handeln;
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+c.
 
-<sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
+Informations- und Kommunikationsstrategien;
+Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 4833).
 
-# 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
+Berufliche Grundbildung Orthopädieschuhmacherin/
+Orthopädieschuhmacher mit EFZ. V des SBFI
 
-###### Art. 8 Anteile der Lernorte
+d.
 
-<sup>1</sup> Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen Grundbildung im Durchschnitt an 4 Tagen pro Woche.
+Lernstrategien für das lebenslange Lernen;
 
-<sup>2</sup> Die schulische Bildung im obligatorischen Unterricht erfolgt in 1280 Lektionen. Davon entfallen auf den Sportunterricht 160 Lektionen.
+e.
 
-<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt mindestens 19 und höchstens 21 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.
+Kreativitätstechniken;
 
-###### Art. 9 Unterrichtssprache
+f.
 
-<sup>1</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
+Präsentationstechniken.
 
-<sup>2</sup> Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weiteren Landessprache oder in Englisch ist empfohlen.
+Art. 6
 
-<sup>3</sup> Die Kantone können andere Unterrichtssprachen zulassen.
+412.101.221.44
 
-# 5. Abschnitt: Bildungsplan und Allgemeinbildung
+Sozial- und Selbstkompetenz
 
-###### Art. 10 Bildungsplan
+Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
+Bereichen:
+a.
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der verantwortlichen Organisation der Arbeitswelt erarbeitet und vom SBFI genehmigt ist.
+eigenverantwortliches Handeln;
 
-<sup>2</sup>
+b.
 
-Der Bildungsplan führt die Handlungskompetenzen nach den Artikeln 4 bis 6 wie folgt näher aus:
+Kommunikationsfähigkeit;
 
-- a. Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
-- b. Er bestimmt, welches Verhalten in bestimmten Handlungssituationen am Arbeitsplatz erwartet wird.
-- c. Er differenziert sie in konkrete Leistungsziele aus.
-- d. Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt deren System.
+c.
 
-<sup>3</sup>
+Konfliktfähigkeit;
 
-Der Bildungsplan legt überdies fest:
+d.
 
-- a. die curriculare Gliederung der beruflichen Grundbildung;
-- b. die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung und ihre Organisation;
-- c. die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
+Teamfähigkeit;
 
-<sup>4</sup> Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruflichen Grundbildung mit Titel, Datum und Bezugsquelle.
+e.
 
-###### Art. 11 Allgemeinbildung
+Umgangsformen und Auftreten;
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+f.
 
-# 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
+Belastbarkeit;
 
-###### Art. 12 Fachliche Mindestanforderungen an Berufsbildnerinnen <br>und Berufsbildner
+g.
 
-Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
+ökologisches Verantwortungsbewusstsein und Handeln.
 
-- a. Orthopädieschuhmacherin EFZ/Orthopädieschuhmacher EFZ mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
-- b. gelernte Orthopädieschuhmacherin/gelernter Orthopädieschuhmacher mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
-- c. eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Orthopädieschuhmacherin EFZ/des Orthopädieschuhmachers EFZ und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
-- d. einschlägiger Abschluss der höheren Berufsbildung.
+3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
+Art. 7
+1 Die Anbieter der Bildung geben den Lernenden zu Beginn der Bildung Vorschrif-
 
-###### Art. 13 Höchstzahl der Lernenden
+ten und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum
+Umweltschutz ab und erklären sie ihnen.
+2 Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in
 
-<sup>1</sup>
+den Qualifikationsverfahren berücksichtigt.
 
-In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
+4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
+Art. 8
 
-- a. eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
-- b. zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
+Anteile der Lernorte
 
-<sup>2</sup> Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so kann eine weitere lernende Person ihre Bildung beginnen.
+1 Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen
 
-<sup>3</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
+Grundbildung im Durchschnitt an 4 Tagen pro Woche.
+2 Die schulische Bildung im obligatorischen Unterricht erfolgt in 1280 Lektionen.
 
-<sup>4</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
+Davon entfallen auf den Sportunterricht 160 Lektionen.
+3 Die
 
-# 7. Abschnitt: Lern- und Leistungsdokumentation
+überbetrieblichen Kurse umfassen insgesamt mindestens 19 und höchstens
+21 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden
+keine überbetrieblichen Kurse mehr statt.
 
-###### Art. 14 Im Betrieb
+3
 
-<sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
+412.101.221.44
+Art. 9
 
-<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
+Berufsbildung
 
-<sup>3</sup> Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest.
+Unterrichtssprache
 
-###### Art. 15 In der schulischen Bildung und in der schulisch organisierten Grundbildung
+1 Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
+2 Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weite-
 
-Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
+ren Landessprache oder in Englisch ist empfohlen.
+3 Die Kantone können andere Unterrichtssprachen zulassen.
 
-###### Art. 16 Im überbetrieblichen Kurs
+5. Abschnitt: Bildungsplan und Allgemeinbildung
+Art. 10
 
-<sup>1</sup> Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in der Form von Kompetenznachweisen nach den Ausführungen des Bildungsplans.
+Bildungsplan
 
-<sup>2</sup> Diese Kompetenznachweise werden in Noten ausgedrückt und fliessen ein in die Berechnung der Erfahrungsnote nach Artikel 20 Absatz 3.
+1 Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der
 
-# 8. Abschnitt: Qualifikationsverfahren
+zuständigen Organisation der Arbeitswelt erlassen und vom SBFI genehmigt ist.5
+2 Der Bildungsplan hat folgenden Inhalt:
 
-###### Art. 17 Zulassung
+a.
 
-Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung erworben hat:
+Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt
+und gelernt werden.
 
-- a. nach den Bestimmungen dieser Verordnung;
-- b. in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
-- c.
-  ausserhalb eines geregelten Bildungsganges und:
-  - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-  - 2. von dieser beruflichen Erfahrung mindestens 3 Jahre im Bereich der Orthopädieschuhmacherin EFZ/des Orthopädieschuhmachers EFZ erworben hat,
-  - 3. glaubhaft macht, den Anforderungen der Abschlussprüfung (Artikel 19) gewachsen zu sein.
+b.
 
-###### Art. 18 Gegenstand der Qualifikationsverfahren
+Er beinhaltet die Lektionentafel der Berufsfachschule.
 
-In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen nach den Artikeln 4 bis 6 erworben worden sind.
+c.
 
-###### Art. 19 Umfang und Durchführung des Qualifikationsverfahrens <br>mit Abschlussprüfung
+Er bezeichnet die Trägerschaft der überbetrieblichen Kurse und legt deren
+Organisation und Aufteilung über die Dauer der beruflichen Grundbildung
+fest.
 
-<sup>1</sup>
+d.
 
-Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
+Er bezieht die Handlungskompetenzen konsistent auf das Qualifikationsverfahren und beschreibt dessen System.6
 
-- a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 20 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs-, situations- und umweltgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
-- b. Berufskenntnisse, im Umfang von 4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 60 Minuten.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^5] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+3 …7
+4 Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruf-
 
-<sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
+lichen Grundbildung mit Titel, Datum und Bezugsquelle.
+Art. 11
 
-###### Art. 20 Bestehen, Notenberechnung, Notengewichtung
+Allgemeinbildung
 
-<sup>1</sup>
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April
+20068 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen
+Grundbildung.
 
-Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
+5
+6
+7
+8
 
-- a. der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher bewertet wird; und
-- b. die Gesamtnote 4 oder höher erreicht wird.
+4
 
-<sup>2</sup>
+Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 4833).
+Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 4833).
+Aufgehoben durch Ziff. I der V des SBFI vom 14. Aug. 2017, mit Wirkung seit
+1. Jan. 2018 (AS 2017 4833).
+SR 412.101.241
 
-Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten Noten aus der Summe der Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der gewichteten Erfahrungsnote. Dabei gilt folgende Gewichtung:
+Berufliche Grundbildung Orthopädieschuhmacherin/
+Orthopädieschuhmacher mit EFZ. V des SBFI
 
-- a. praktische Arbeit: 40 %;
-- b. Berufskenntnisse: 20 %;
-- c. Allgemeinbildung: 20 %;
-- d. Erfahrungsnote: 20 %.
+412.101.221.44
 
-<sup>3</sup>
+6. Abschnitt:
+Anforderungen an die Anbieter der betrieblich organisierten
+Grundbildung
+Art. 12
 
-Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der Noten für:
+Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner9
 
-- a. den berufskundlichen Unterricht;
-- b. die überbetrieblichen Kurse.
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner
+erfüllt, wer über eine der folgenden Qualifikationen verfügt:10
+a.
 
-<sup>4</sup> Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
+Orthopädieschuhmacherin EFZ/Orthopädieschuhmacher EFZ mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
 
-<sup>5</sup> Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der benoteten Kompetenznachweise.
+b.
 
-###### Art. 21 Wiederholungen
+gelernte Orthopädieschuhmacherin/gelernter Orthopädieschuhmacher mit
+mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
 
-<sup>1</sup> Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV. Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu wiederholen.
+c.
 
-<sup>2</sup> Wird die Abschlussprüfung ohne erneuten Besuch der Berufsfachschule wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der berufskundliche Unterricht während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Orthopädieschuhmacherin
+EFZ/des Orthopädieschuhmachers EFZ und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
 
-<sup>3</sup> Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+d.
 
-###### Art. 22 Spezialfall
+einschlägiger Abschluss der höheren Berufsbildung.
 
-<sup>1</sup> Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
+Art. 1311
 
-<sup>2</sup>
+Höchstzahl der Lernenden
 
-Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
+1 Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder
 
-- a. praktische Arbeit: 40 %;
-- b. Berufskenntnisse: 40 %;
-- c. Allgemeinbildung: 20 %.
+zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
+2 Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei
 
-# 9. Abschnitt: Ausweise und Titel
+Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
+3 Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössi-
 
-###### Art. 23
+sches Fähigkeitszeugnis oder über eine gleichwertige Qualifikation verfügt.
+4 In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite
 
-<sup>1</sup> Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis EFZ.
+lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.
+5 In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren
 
-<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Orthopädieschuhmacherin EFZ/Orthopädieschuhmacher EFZ» zu führen.
+Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-<sup>3</sup>
+9
+10
+11
 
-Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung erworben worden, so wird im Notenausweis aufgeführt:
+Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 4833).
+Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 4833).
+Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 4833).
 
-- a. die Gesamtnote;
-- b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 22 Absatz 1, die Erfahrungsnote.
+5
 
-# 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität
+412.101.221.44
 
-###### Art. 24
+Berufsbildung
 
-<sup>1</sup>
+7. Abschnitt:
+Lerndokumentation, Bildungsbericht und Leistungsdokumentationen12
+Art. 14
 
-Die Schweizerische Kommission für Berufsentwicklung und Qualität setzt sich zusammen aus:
+Lerndokumentation13
 
-- a. 4–5 Vertreterinnen oder Vertretern des Verbandes Fuss & Schuh SSOMV;
-- b. 2 Vertreterinnen oder Vertretern der Fachlehrerschaft;
-- c. je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
+1 Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesent-
 
-<sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
+lichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
+2 Die
 
-<sup>3</sup> Die Kommission konstituiert sich selbst.
+Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die
+Lerndokumentation einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
 
-<sup>4</sup>
+3 …14
 
-Die Kommission hat folgende Aufgaben:
+Art. 14a15
 
-- a. Sie passt den Bildungsplan nach Artikel 10 den wirtschaftlichen, technologischen, ökologischen und didaktischen Entwicklungen laufend, mindestens aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone sowie der Genehmigung durch das SBFI.
-- b. Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen die Regelungen dieser Verordnung, namentlich die Handlungskompetenzen nach den Artikeln 4 bis 6, betreffen.
+Bildungsbericht
 
-# 11. Abschnitt: Schlussbestimmungen
+1 Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den
 
-###### Art. 25 Aufhebung bisherigen Rechts
+Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt
+sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über
+die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie
+oder er bespricht den Bildungsbericht mit der lernenden Person.
+2 Die Berufsbildnerin oder der Berufsbildner und die lernende Person vereinbaren
 
-<sup>1</sup>
+wenn nötig Massnahmen zum Erreichen der Bildungsziele und setzen dafür Fristen.
+Sie halten die getroffenen Entscheide und Massnahmen schriftlich fest.
+3 Die Berufsbildnerin oder der Berufsbildner überprüft die Wirkung der vereinbarten
 
-Es werden aufgehoben:
+Massnahmen nach der gesetzten Frist und hält den Befund im nächsten Bildungsbericht fest.
+4 Werden trotz der vereinbarten Massnahmen die Ziele nicht erreicht oder ist der
 
-- a. das Reglement vom 23. Februar 2001[^6] über die Ausbildung und die Lehrabschlussprüfung der Orthopädieschuhmacherin/des Orthopädieschuhmachers;
-- b. der Lehrplan vom 23. Februar 2001[^7] für den beruflichen Unterricht der Orthopädieschuhmacherin/des Orthopädieschuhmachers.
+Ausbildungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies
+den Vertragsparteien und der kantonalen Behörde schriftlich mit.
+Art. 15
 
-<sup>2</sup> Die Genehmigung des Reglements vom 23. Februar 2001 über die Einführungskurse für Orthopädieschuhmacherinnen/Orthopädieschuhmacher wird widerrufen.
+Leistungsdokumentation in der Berufsfachschule16
 
-###### Art. 26 Übergangsbestimmungen
+Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter
+Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten
+Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
 
-<sup>1</sup> Lernende, die ihre Bildung als Orthopädieschuhmacherin/Orthopädieschuhmacher vor dem 1. Januar 2011 begonnen haben, schliessen sie nach bisherigem Recht ab.
+12
+13
+14
+15
+16
 
-<sup>2</sup> Wer die Lehrabschlussprüfung für Orthopädieschuhmacherin/Orthopädieschuhmacher bis zum 31. Dezember 2016 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
+6
 
-###### Art. 27 Inkrafttreten
+Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 4833).
+Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 4833).
+Aufgehoben durch Ziff. I der V des SBFI vom 14. Aug. 2017, mit Wirkung seit
+1. Jan. 2018 (AS 2017 4833).
+Eingefügt durch Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 4833).
+Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 4833).
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+Berufliche Grundbildung Orthopädieschuhmacherin/
+Orthopädieschuhmacher mit EFZ. V des SBFI
 
-<sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 17 bis 23) treten am 1. Januar 2015 in Kraft.
+Art. 16
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: SR 412.101.241
-[^5]: SR 412.101.241
-[^6]: BBl 2001 1632
-[^7]: BBl 2001 1632
+412.101.221.44
+
+Leistungsdokumentation in den überbetrieblichen Kursen17
+
+1 Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Ler-
+
+nenden in der Form von Kompetenznachweisen nach den Ausführungen des Bildungsplans.
+2 Diese Kompetenznachweise werden in Noten ausgedrückt und fliessen ein in die
+
+Berechnung der Erfahrungsnote nach Artikel 20 Absatz 3.
+
+8. Abschnitt: Qualifikationsverfahren
+Art. 17
+
+Zulassung
+
+Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung
+erworben hat:
+a.
+
+nach den Bestimmungen dieser Verordnung;
+
+b.
+
+in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
+
+c.
+
+ausserhalb eines geregelten Bildungsganges und:
+1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
+2. von dieser beruflichen Erfahrung mindestens 3 Jahre im Bereich der
+Orthopädieschuhmacherin EFZ/des Orthopädieschuhmachers EFZ erworben hat,
+3. glaubhaft macht, den Anforderungen der Abschlussprüfung (Artikel 19)
+gewachsen zu sein.
+
+Art. 18
+
+Gegenstand der Qualifikationsverfahren
+
+In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
+nach den Artikeln 4 bis 6 erworben worden sind.
+Art. 19
+
+Umfang und Durchführung des Qualifikationsverfahrens
+mit Abschlussprüfung
+
+1 Im
+
+Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden
+Qualifikationsbereiche wie folgt geprüft:
+a.
+
+17
+
+Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von
+20 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen
+Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist,
+die geforderten Tätigkeiten fachlich korrekt sowie bedarfs-, situations- und
+umweltgerecht auszuführen. Die Lerndokumentation und die Unterlagen der
+überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
+
+Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 4833).
+
+7
+
+412.101.221.44
+
+Berufsbildung
+
+b.
+
+Berufskenntnisse, im Umfang von 4 Stunden. Dieser Qualifikationsbereich
+wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person
+wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine
+mündliche Prüfung durchgeführt, so dauert diese höchstens 60 Minuten.
+
+c.
+
+Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 200618 über die Mindestvorschriften für die
+Allgemeinbildung in der beruflichen Grundbildung.
+
+2 In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen
+
+oder -experten die Leistungen.
+Art. 20
+
+Bestehen, Notenberechnung, Notengewichtung
+
+1 Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
+
+a.
+
+der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher
+bewertet wird; und
+
+b.
+
+die Gesamtnote 4 oder höher erreicht wird.
+
+2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten
+
+Noten aus der Summe der Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der gewichteten Erfahrungsnote. Dabei gilt folgende Gewichtung:
+a.
+
+praktische Arbeit: 40 %;
+
+b.
+
+Berufskenntnisse: 20 %;
+
+c.
+
+Allgemeinbildung: 20 %;
+
+d.
+
+Erfahrungsnote: 20 %.
+
+3 Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe
+
+der Noten für:
+a.
+
+den berufskundlichen Unterricht;
+
+b.
+
+die überbetrieblichen Kurse.
+
+4 Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe
+
+Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
+5 Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note
+
+gerundete Mittel aus der Summe der benoteten Kompetenznachweise.
+Art. 21
+
+Wiederholungen
+
+1 Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
+
+Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu
+wiederholen.
+
+18
+
+8
+
+SR 412.101.241
+
+Berufliche Grundbildung Orthopädieschuhmacherin/
+Orthopädieschuhmacher mit EFZ. V des SBFI
+
+412.101.221.44
+
+2 Wird die Abschlussprüfung ohne erneuten Besuch der Berufsfachschule wieder-
+
+holt, so wird die bisherige Erfahrungsnote beibehalten. Wird der berufskundliche
+Unterricht während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+3 Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen
+
+wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+Art. 22
+
+Spezialfall
+
+1 Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen
+
+Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
+2 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
+
+tet:
+a.
+
+praktische Arbeit: 40 %;
+
+b.
+
+Berufskenntnisse: 40 %;
+
+c.
+
+Allgemeinbildung: 20 %.
+
+9. Abschnitt: Ausweise und Titel
+Art. 23
+1 Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis EFZ.
+2 Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Orthopädie-
+
+schuhmacherin EFZ/Orthopädieschuhmacher EFZ» zu führen.
+3 Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
+
+erworben worden, so wird im Notenausweis aufgeführt:
+a.
+
+die Gesamtnote;
+
+b.
+
+die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter
+dem Vorbehalt von Artikel 22 Absatz 1, die Erfahrungsnote.
+
+9
+
+412.101.221.44
+
+Berufsbildung
+
+10. Abschnitt: Qualitätsentwicklung und Organisation19
+Art. 24
+1 Die Schweizerische Kommission für Berufsentwicklung und Qualität für Schuh-
+
+berufe setzt sich zusammen aus:20
+a.21 4–5 Vertreterinnen oder Vertretern des Verbands Fuss & Schuh;
+b.
+
+2 Vertreterinnen oder Vertretern der Fachlehrerschaft;
+
+c.
+
+je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
+
+2 Die Sprachregionen müssen gebührend vertreten sein.
+3 Die Kommission konstituiert sich selbst.
+4 Sie hat insbesondere folgende Aufgaben:
+
+a.
+
+Sie überprüft die Bildungsverordnung und den Bildungsplan mindestens alle
+fünf Jahre auf wirtschaftliche, technologische, ökologische und didaktische
+Entwicklungen; dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
+
+b.
+
+Sie ersucht die zuständige Organisation der Arbeitswelt, dem SBFI Änderungen der Verordnung zu beantragen, sofern die beobachteten Entwicklungen eine Änderung der Verordnung erfordern.
+
+c.
+
+Sie stellt der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans, sofern die beobachteten Entwicklungen eine Anpassung des Bildungsplans erfordern.
+
+d.
+
+Sie nimmt Stellung zu den Instrumenten für die Validierung von Bildungsleistungen.
+
+e.
+
+Sie nimmt Stellung zu Instrumenten zur Förderung der Qualität der beruflichen Grundbildung, insbesondere zu den Ausführungsbestimmungen über
+die Qualifikationsverfahren.22
+
+11. Abschnitt: Schlussbestimmungen
+Art. 25
+
+Aufhebung bisherigen Rechts
+
+1 Es werden aufgehoben:
+
+19
+20
+21
+22
+
+10
+
+Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 4833).
+Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 4833).
+Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 4833).
+Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 4833).
+
+Berufliche Grundbildung Orthopädieschuhmacherin/
+Orthopädieschuhmacher mit EFZ. V des SBFI
+
+412.101.221.44
+
+a.
+
+das Reglement vom 23. Februar 200123 über die Ausbildung und die Lehrabschlussprüfung der Orthopädieschuhmacherin/des Orthopädieschuhmachers;
+
+b.
+
+der Lehrplan vom 23. Februar 200124 für den beruflichen Unterricht der Orthopädieschuhmacherin/des Orthopädieschuhmachers.
+
+2 Die Genehmigung des Reglements vom 23. Februar 2001 über die Einführungs-
+
+kurse für Orthopädieschuhmacherinnen/Orthopädieschuhmacher wird widerrufen.
+Art. 26
+
+Übergangsbestimmungen
+
+1 Lernende, die ihre Bildung als Orthopädieschuhmacherin/Orthopädieschuhmacher
+
+vor dem 1. Januar 2011 begonnen haben, schliessen sie nach bisherigem Recht ab.
+2 Wer
+
+die Lehrabschlussprüfung für Orthopädieschuhmacherin/Orthopädieschuhmacher bis zum 31. Dezember 2016 wiederholt, kann verlangen, nach bisherigem
+Recht beurteilt zu werden.
+Art. 27
+
+Inkrafttreten
+
+1 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+2 Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 17–23)
+
+treten am 1. Januar 2015 in Kraft.
+
+23
+24
+
+BBl 2001 1632
+BBl 2001 1632
+
+11
+
+412.101.221.44
+
+12
+
+Berufsbildung
