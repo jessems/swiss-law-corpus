@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.318"
 title: "Verordnung über die Zusammenarbeit der kommunalen Dienste mit den Kindes- und Erwachsenenschutzbehörden und die Abgeltung der den Gemeinden anfallenden Aufwendungen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/133356/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/133358/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23764"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Zusammenarbeit der kommunalen Dienste mit den Kindes- und
 Erwachsenenschutzbehörden und die Abgeltung der den Gemeinden
 anfallenden Aufwendungen (ZAV)
-vom 19.09.2012 (Stand 01.01.2017)
+vom 19.09.2012 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 22 Absatz 4, 35 Absatz 4 und Artikel 75 des Gesetzes
@@ -162,23 +162,23 @@ Pauschalbeträge *
 Der Kanton entschädigt die Aufwendungen der Gemeinden durch Fallpauschalen. Es werden folgende Pauschalen ausgerichtet: *
 a*
 
-2646 Franken pro Person und Jahr für jeden von der KESB erteilten Auftrag im Bereich des Kindesschutzes (Art. 3 Abs. 1 Bst. a, c, g, h und i),
-b * 1053 Franken pro Person und Jahr für jeden von der KESB erteilten Auftrag im Bereich des Erwachsenenschutzes (Art. 3 Abs. 1 Bst. a, d, e, f und
+2940 Franken pro Person und Jahr für jeden von der KESB erteilten Auftrag im Bereich des Kindesschutzes (Art. 3 Abs. 1 Bst. a, c, g, h und i),
+b * 1170 Franken pro Person und Jahr für jeden von der KESB erteilten Auftrag im Bereich des Erwachsenenschutzes (Art. 3 Abs. 1 Bst. a, d, e, f und
 g),
-c * jährlich 3105 Franken für das Führen einer Beistandschaft oder Vormundschaft für Minderjährige (Art. 3 Abs. 1 Bst. b),
-d * jährlich 2862 Franken für das Führen einer Beistandschaft für Erwachsene (Art. 3 Abs. 1 Bst. b),
-e * jährlich 648 Franken pro Pflegekind im Zuständigkeitsbereich des kommunalen Dienstes, soweit dieser Tätigkeiten gemäss Artikel 3 Absatz 1 Buchstabe k oder l wahrnimmt,
-f * jährlich 432 Franken für jedes beaufsichtigte Tagesfamilienangebot (Art. 3
+c * jährlich 3450 Franken für das Führen einer Beistandschaft oder Vormundschaft für Minderjährige (Art. 3 Abs. 1 Bst. b),
+d * jährlich 3180 Franken für das Führen einer Beistandschaft für Erwachsene (Art. 3 Abs. 1 Bst. b),
+e * jährlich 720 Franken pro Pflegekind im Zuständigkeitsbereich des kommunalen Dienstes, soweit dieser Tätigkeiten gemäss Artikel 3 Absatz 1 Buchstabe k oder l wahrnimmt,
+f * jährlich 480 Franken für jedes beaufsichtigte Tagesfamilienangebot (Art. 3
 Abs. 1 Bst. m),
-g * jährlich 648 Franken für die Zusammenarbeit mit einer Tageselternorganisation, soweit diese die Aufgaben gemäss Artikel 3 Absatz 1 Buchstabe m
+g * jährlich 720 Franken für die Zusammenarbeit mit einer Tageselternorganisation, soweit diese die Aufgaben gemäss Artikel 3 Absatz 1 Buchstabe m
 im Auftrag des kommunalen Dienstes wahrnimmt,
-h * 324 Franken für die einmalige Beratung unverheirateter Eltern gemäss Artikel 3 Absatz 1 Buchstabe n,
-i * einmalig 600 Franken für die Ernennung einer privaten Beiständin oder eines privaten Beistands auf Vorschlag des kommunalen Dienstes (Rekrutierungspauschale),
-k * jährlich 600 Franken für jede private Beiständin oder jeden privaten Beistand, soweit der Sozialdienst für diese oder diesen mindestens zweimal
+h * 360 Franken für die einmalige Beratung unverheirateter Eltern gemäss Artikel 3 Absatz 1 Buchstabe n,
+i * einmalig 666 Franken für die Ernennung einer privaten Beiständin oder eines privaten Beistands auf Vorschlag des kommunalen Dienstes (Rekrutierungspauschale),
+k * jährlich 666 Franken für jede private Beiständin oder jeden privaten Beistand, soweit der Sozialdienst für diese oder diesen mindestens zweimal
 beratend oder begleitend tätig geworden ist,
-l * 300 Franken, soweit der kommunale Dienst im Auftrag der privaten Beiständin oder des privaten Beistands die Rechnungsführung übernommen
+l * 333 Franken, soweit der kommunale Dienst im Auftrag der privaten Beiständin oder des privaten Beistands die Rechnungsführung übernommen
 hat (Art. 6 Abs. 2).
-m * 567 Franken für die Erfüllung von Aufgaben gemäss Artikel 3 Absatz 1
+m * 630 Franken für die Erfüllung von Aufgaben gemäss Artikel 3 Absatz 1
 Buchstabe o.
 2
 Die Pauschalen gemäss Absatz 1 Buchstaben a und b werden nicht ausgerichtet, wenn für die betroffenen Personen zum Zeitpunkt der Abklärung eine
@@ -309,13 +309,10 @@ die diesen durch die Erfüllung von Aufgaben im Auftrag der burgerlichen KESB
 anfallen.
 2
 
-Die Entschädigung erfolgt nach Aufwand. Der Stundenansatz beträgt
+Die Entschädigung erfolgt gestützt auf Artikel 7. *
 
-a
-b
-
-80 Franken für Tätigkeiten von Sozialarbeiterinnen und Sozialarbeitern,
-65 Franken für Tätigkeiten des Administrativpersonals.
+a* …
+b* …
 3
 Die Aufwendungen sind der burgerlichen KESB in Rechnung zu stellen.
 
@@ -358,7 +355,18 @@ Art. T1-1 * Festlegung der Abgeltung für das Jahr 2017
 Für die Berechnung des gemäss Artikel 8 Absatz 2 im Jahre 2017 zur Auszahlung gelangenden Geldbetrags berücksichtigt das KJA die gestützt auf diese Verordnung berechneten Besoldungskostenanteile der JGK aus dem Jahr
 2016.
 
+T2 Übergangsbestimmungen der Änderungen vom 18.10.2017 *
+Art. T2-1 * Finanz- und Lastenausgleich
+1
+Die Lastenverschiebung zwischen dem Kanton und den Gemeinden von 5,9
+Millionen Franken als Folge der Erhöhung der Fallpauschalen gemäss Artikel 7
+Absatz 1 wird ab dem Zeitpunkt dieser Verordnungsänderung dem Lastenausgleich gemäss Artikel 29b des Gesetzes vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG)1) angerechnet.
+
 Bern, 19. September 2012
+
+1)
+
+BSG 631.1
 
 Im Namen des Regierungsrates
 Der Präsident: Rickenbacher
@@ -596,6 +604,23 @@ Beschluss
 19.10.2016
 19.10.2016
 19.10.2016
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
+18.10.2017
 
 10
 Inkrafttreten
@@ -604,6 +629,23 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Art. 13 Abs. 2
@@ -611,10 +653,44 @@ Art. 13 Abs. 3
 Art. 14
 Titel T1
 Art. T1-1
+Art. 7 Abs. 1, a
+Art. 7 Abs. 1, b
+Art. 7 Abs. 1, c
+Art. 7 Abs. 1, d
+Art. 7 Abs. 1, e
+Art. 7 Abs. 1, f
+Art. 7 Abs. 1, g
+Art. 7 Abs. 1, h
+Art. 7 Abs. 1, i
+Art. 7 Abs. 1, k
+Art. 7 Abs. 1, l
+Art. 7 Abs. 1, m
+Art. 17 Abs. 2
+Art. 17 Abs. 2, a
+Art. 17 Abs. 2, b
+Titel T2
+Art. T2-1
 
 Änderung
 geändert
 geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 aufgehoben
 eingefügt
 eingefügt
@@ -625,6 +701,23 @@ BAG-Fundstelle
 16-062
 16-062
 16-062
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
+17-051
 
 11
 
@@ -642,16 +735,28 @@ Art. 3 Abs. 1, o
 Art. 7
 Art. 7 Abs. 1
 Art. 7 Abs. 1, a
+Art. 7 Abs. 1, a
+Art. 7 Abs. 1, b
 Art. 7 Abs. 1, b
 Art. 7 Abs. 1, c
+Art. 7 Abs. 1, c
+Art. 7 Abs. 1, d
 Art. 7 Abs. 1, d
 Art. 7 Abs. 1, e
+Art. 7 Abs. 1, e
+Art. 7 Abs. 1, f
 Art. 7 Abs. 1, f
 Art. 7 Abs. 1, g
+Art. 7 Abs. 1, g
+Art. 7 Abs. 1, h
 Art. 7 Abs. 1, h
 Art. 7 Abs. 1, i
+Art. 7 Abs. 1, i
+Art. 7 Abs. 1, k
 Art. 7 Abs. 1, k
 Art. 7 Abs. 1, l
+Art. 7 Abs. 1, l
+Art. 7 Abs. 1, m
 Art. 7 Abs. 1, m
 Art. 7 Abs. 2
 Art. 7 Abs. 3
@@ -662,18 +767,6 @@ Art. 8 Abs. 1
 Art. 8 Abs. 2
 Art. 8 Abs. 3
 Art. 8 Abs. 4
-Art. 9
-Art. 9 Abs. 1
-Art. 9 Abs. 2
-Art. 9 Abs. 3
-Art. 10
-Art. 10 Abs. 1
-Art. 10 Abs. 2
-Art. 10 Abs. 3
-Art. 11
-Art. 12
-Art. 13
-Art. 13 Abs. 1
 
 Beschluss
 19.09.2012
@@ -686,29 +779,29 @@ Beschluss
 19.10.2016
 19.10.2016
 19.10.2016
+18.10.2017
 19.10.2016
+18.10.2017
 19.10.2016
+18.10.2017
 19.10.2016
+18.10.2017
 19.10.2016
+18.10.2017
 19.10.2016
+18.10.2017
 19.10.2016
+18.10.2017
 19.10.2016
+18.10.2017
 19.10.2016
+18.10.2017
 19.10.2016
+18.10.2017
 19.10.2016
+18.10.2017
 19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
-19.10.2016
+18.10.2017
 19.10.2016
 19.10.2016
 19.10.2016
@@ -730,29 +823,29 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
 01.01.2017
+01.01.2018
 01.01.2017
+01.01.2018
 01.01.2017
+01.01.2018
 01.01.2017
+01.01.2018
 01.01.2017
+01.01.2018
 01.01.2017
+01.01.2018
 01.01.2017
+01.01.2018
 01.01.2017
+01.01.2018
 01.01.2017
+01.01.2018
 01.01.2017
+01.01.2018
 01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
+01.01.2018
 01.01.2017
 01.01.2017
 01.01.2017
@@ -777,14 +870,26 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
 eingefügt
+geändert
 eingefügt
+geändert
 eingefügt
+geändert
 eingefügt
+geändert
 eingefügt
+geändert
 eingefügt
+geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -794,18 +899,6 @@ geändert
 geändert
 eingefügt
 eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
 
 BAG-Fundstelle
 12-78
@@ -818,29 +911,29 @@ BAG-Fundstelle
 16-062
 16-062
 16-062
+17-051
 16-062
+17-051
 16-062
+17-051
 16-062
+17-051
 16-062
+17-051
 16-062
+17-051
 16-062
+17-051
 16-062
+17-051
 16-062
+17-051
 16-062
+17-051
 16-062
+17-051
 16-062
-16-062
-16-062
-16-062
-16-062
-16-062
-16-062
-16-062
-16-062
-16-062
-16-062
-16-062
-16-062
+17-051
 16-062
 16-062
 16-062
@@ -853,11 +946,28 @@ BAG-Fundstelle
 
 213.318
 Element
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 11
+Art. 12
+Art. 13
+Art. 13 Abs. 1
 Art. 13 Abs. 2
 Art. 13 Abs. 3
 Art. 14
+Art. 17 Abs. 2
+Art. 17 Abs. 2, a
+Art. 17 Abs. 2, b
 Titel T1
 Art. T1-1
+Titel T2
+Art. T2-1
 
 12
 Beschluss
@@ -866,6 +976,23 @@ Beschluss
 19.10.2016
 19.10.2016
 19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+19.10.2016
+18.10.2017
+18.10.2017
+18.10.2017
+19.10.2016
+19.10.2016
+18.10.2017
+18.10.2017
 
 Inkrafttreten
 01.01.2017
@@ -873,11 +1000,45 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2017
+01.01.2017
+01.01.2018
+01.01.2018
 
 Änderung
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
 geändert
 geändert
 aufgehoben
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
@@ -887,3 +1048,20 @@ BAG-Fundstelle
 16-062
 16-062
 16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+16-062
+17-051
+17-051
+17-051
+16-062
+16-062
+17-051
+17-051
