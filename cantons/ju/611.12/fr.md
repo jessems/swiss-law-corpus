@@ -3,240 +3,179 @@ jurisdiction: "JU"
 number: "611.12"
 title: "Ordonnance concernant la délégation de compétences financières"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/49413/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/49414/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9320"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-611.12
+Ordonnance concernant la délégation de compétences financières
 
-Ordonnance
-concernant la délégation de compétences financières
 du 23 novembre 2010
 
 Le Gouvernement de la République et Canton du Jura,
-vu les articles 10 et 11 de la loi d'organisation du Gouvernement et de
-l'administration cantonale du 26 octobre 19781),
-vu les articles 44, 46, alinéa 2, et 60, alinéa 2, de la loi du 18 octobre 2000 sur
-les finances cantonales2),
+
+vu les articles 10 et 11 de la loi d'organisation du Gouvernement et de l'administration cantonale du 26 octobre 1978[^1],
+
+vu les articles 44, 46, alinéa 2, et 60, alinéa 2, de la loi du 18 octobre 2000 sur les finances cantonales[^2],
+
 arrête :
 
-SECTION 1 : Dispositions générales
-Objet
+# SECTION 1 : Dispositions générales
 
-Article premier La présente ordonnance fixe la délégation des compétences
-financières du Gouvernement aux départements et aux unités administratives.
+###### Article premier Objet
 
-Terminologie
+La présente ordonnance fixe la délégation des compétences financières du Gouvernement aux départements et aux unités administratives.
 
-Art. 2 Les termes utilisés dans la présente ordonnance pour désigner des
-personnes s’appliquent indifféremment aux femmes et aux hommes.
+###### Art. 2 Terminologie
 
-Cadre du budget
+Les termes utilisés dans la présente ordonnance pour désigner des personnes s’appliquent indifféremment aux femmes et aux hommes.
 
-Art. 3 La délégation au sens de la présente ordonnance s'applique si la
-rubrique comptable arrêtée par le Parlement comporte une allocation
-budgétaire suffisante.
+###### Art. 3 Cadre du budget
 
-Objet de la
-dépense
+La délégation au sens de la présente ordonnance s'applique si la rubrique comptable arrêtée par le Parlement comporte une allocation budgétaire suffisante.
 
-Art. 4 Une dépense effectuée sur la base de la délégation ne doit concerner
-qu'un objet, de sorte que plusieurs objets ne doivent pas être réunis et un
-même objet ne doit pas être scindé.
+###### Art. 4 Objet de la dépense
 
-Autres
-délégations
+Une dépense effectuée sur la base de la délégation ne doit concerner qu'un objet, de sorte que plusieurs objets ne doivent pas être réunis et un même objet ne doit pas être scindé.
 
-Art. 5 Les délégations de compétences financières qui sont contraires à la
-présente ordonnance et qui s'appuient en particulier sur des arrêtés ou des
-décisions sectoriels sont nulles.
+###### Art. 5 Autres délégations
 
-Préavis
+Les délégations de compétences financières qui sont contraires à la présente ordonnance et qui s'appuient en particulier sur des arrêtés ou des décisions sectoriels sont nulles.
 
-Art. 6 Les préavis de la Trésorerie générale et du Service juridique sont
-requis pour toutes les décisions soumises au Gouvernement.
+###### Art. 6 Préavis
 
-1
+Les préavis de la Trésorerie générale et du Service juridique sont requis pour toutes les décisions soumises au Gouvernement.
 
-611.12
+###### Art. 7 Forme de la décision
 
-Forme de la
-décision
+<sup>1</sup> Les décisions au sens de la présente ordonnance sont prises par écrit.
 
-Art. 7
-écrit.
+<sup>2</sup> Celles qui relèvent de la compétence du Gouvernement ou d'un chef de département revêtent la forme d'un arrêté.
 
-1 Les décisions au sens de la présente ordonnance sont prises par
+# SECTION 2 : Compétences du Gouvernement
 
-2 Celles
+###### Art. 8
 
-qui relèvent de la compétence du Gouvernement ou d'un chef de
-département revêtent la forme d'un arrêté.
-SECTION 2 : Compétences du Gouvernement
-Art. 8 1 Le Gouvernement est compétent pour décider des dépenses que la
-présente ordonnance ne délègue pas à une autre autorité.
-2 En particulier, il est seul compétent pour :
+<sup>1</sup> Le Gouvernement est compétent pour décider des dépenses que la présente ordonnance ne délègue pas à une autre autorité.
 
-a) accomplir les actes d'administration importants (art. 10 LOGA);
-b) autoriser l'utilisation anticipée de crédits supplémentaires urgents (art. 57,
-al. 3 et 4, de la loi sur les finances cantonales, LFin);
-c) autoriser les dépassements de crédits (art. 58 LFin);
-d) autoriser des crédits complémentaires (art. 56 LFin);
-e) engager les dépenses du fonds LORO et du fonds pour la promotion du
-sport;
-f) engager les dépenses de personnel;
-g) fixer les modalités d'amortissement du patrimoine administratif.
-3
+<sup>2</sup> En particulier, il est seul compétent pour :
 
-Il est également compétent pour décider des dépenses qu'un chef de
-département ou d'unité administrative compétent selon la présente
-ordonnance lui soumet.
-SECTION 3 : Délégation de compétences
-Dépense
-nouvelle
+- a) accomplir les actes d'administration importants (art. 10 LOGA);
+- b) autoriser l'utilisation anticipée de crédits supplémentaires urgents (art. 57, al. 3 et 4, de la loi sur les finances cantonales, LFin);
+- c) autoriser les dépassements de crédits (art. 58 LFin);
+- d) autoriser des crédits complémentaires (art. 56 LFin);
 
-Art. 9 1 Sont compétents pour décider une dépense nouvelle unique :
-a) le chef de l'unité administrative jusqu'à 10 000 francs;
-b) le chef du département jusqu'à 100 000 francs.
-2 Sont compétents pour décider une dépense nouvelle périodique :
+e)[^3] sous réserve de décisions particulières, engager les dépenses du fonds d'utilité publique du Gouvernement et du fonds pour la promotion du sport;
 
-a) le chef de l'unité administrative jusqu'à 1 000 francs;
-b) le chef du département jusqu'à 10 000 francs.
+- f) engager les dépenses de personnel;
+- g) fixer les modalités d'amortissement du patrimoine administratif;
 
-Dépense liée de
-fonctionnement
+h)[^4] engager les dépenses relatives à des projets pilotes susceptibles de déboucher sur une dépense périodique.
 
-Art. 10 1 Sont compétents pour décider une dépense liée unique en matière
-de fonctionnement :
-a) le chef de l'unité administrative jusqu'à 10 000 francs;
-2
+<sup>3</sup> Il est également compétent pour décider des dépenses qu'un chef de département ou d'unité administrative compétent selon la présente ordonnance lui soumet.
 
-611.12
-b) le chef de département jusqu'à 100 000 francs.
-2 Sont compétents pour décider une dépense liée périodique en matière de
+# SECTION 3 : Délégation de compétences
 
-fonctionnement :
-a) le chef de l'unité administrative jusqu'à 1 000 francs;
-b) le chef de département jusqu'à 10 000 francs.
-Dépense liée
-d'investissement
+###### Art. 9[^3] Dépense nouvelle
 
-Art. 11 1 Sont compétents pour décider une dépense liée en matière
-d'investissement :
-a) le chef d'unité administrative jusqu'à 50 000 francs;
-b) le chef de département jusqu'à 100 000 francs.
+<sup>1</sup> Sont compétents pour décider une dépense nouvelle unique :
 
-Dépense
-absolument liée
+- a) le chef de l'unité administrative jusqu'à 12 000 francs;
+- b) le chef du département jusqu'à 150 000 francs.
 
-Art. 12 1 Le chef d'unité administrative est compétent pour décider une
-dépense absolument liée (art. 41, al. 2, et 58, al. 2, LFin).
-2 Si celle-ci excède l'allocation budgétaire de la rubrique comptable arrêtée
+<sup>2</sup> Sont compétents pour décider une dépense nouvelle périodique :
 
-par le Parlement, il en informe son chef de département, le chef du
-Département des Finances, la Trésorerie générale et le Contrôle des
-finances.
-Préavis
+- a) le chef de l'unité administrative jusqu'à 1 200 francs;
+- b) le chef du département jusqu'à 15 000 francs.
 
-Art. 13 Les compétences de préavis des commissions ou des groupes de
-travail institués par le Gouvernement à cet effet, en particulier en matière
-d'acquisition de véhicules et de transactions immobilières, sont réservées.
-SECTION 4 : Adjudication de marchés publics
+###### Art. 10[^3] Dépense liée de fonctionnement
 
-Autorités
-adjudicatrices
+<sup>1</sup> Sont compétents pour décider une dépense liée unique en matière de fonctionnement :
 
-Art. 14 Sont réputées autorités adjudicatrices en matière de constructions, de
-fournitures et de services :
-a) le chef d'unité administrative jusqu'à 50 000 francs par adjudication;
-b) le chef de département jusqu'à 300 000 francs par adjudication;
-c) le Gouvernement dans les autres cas.
-SECTION 5 : Droit de signature
+- a) le chef de l'unité administrative jusqu'à 12 000 francs;
+- b) le chef de département jusqu'à 150 000 francs.
 
-Principe
+<sup>2</sup> Sont compétents pour décider une dépense liée périodique en matière de fonctionnement :
 
-Art. 15 1 Les factures et les ordres de paiement sont signés par le chef de
-l'unité administrative; la référence à la décision au sens de l'article 7 y est
-mentionnée.
+- a) le chef de l'unité administrative jusqu'à 1 200 francs;
+- b) le chef de département jusqu'à 15 000 francs.
 
-3
+###### Art. 11[^3] Dépense liée d'investissement
 
-611.12
+Sont compétents pour décider une dépense liée en matière d'investissement :
 
-2 Par sa signature, le chef de l'unité administrative confirme que les contrôles
+- a) le chef d'unité administrative jusqu'à 60 000 francs;
+- b) le chef de département jusqu'à 150 000 francs.
 
-formels et matériels, en particulier s'agissant de l'autorité compétente, ont été
-effectués.
-3
+###### Art. 12 Dépense absolument liée
 
-S'il est absent, il peut désigner un suppléant. Celui-ci ne peut alors pas
-effectuer l'opération comptable correspondante.
-Inventaire
+<sup>1</sup> Le chef d'unité administrative est compétent pour décider une dépense absolument liée (art. 41, al. 2, et 58, al. 2, LFin).
 
-Art. 16 1 Les personnes habilitées à signer remettent un spécimen de leur
-signature au Contrôle des finances.
-2 Un inventaire des signatures est tenu par le Contrôle des finances et mis à la
+<sup>2</sup> Si celle-ci excède l'allocation budgétaire de la rubrique comptable arrêtée par le Parlement, il en informe son chef de département, le chef du Département des Finances, la Trésorerie générale et le Contrôle des finances.
 
-disposition de la Trésorerie générale.
-SECTION 6 : Contrôle
-Principe
+###### Art. 13 Préavis
 
-Art. 17 Le Gouvernement, chaque chef de département et le Contrôle des
-finances veillent au respect des compétences déléguées.
+Les compétences de préavis des commissions ou des groupes de travail institués par le Gouvernement à cet effet, en particulier en matière d'acquisition de véhicules et de transactions immobilières, sont réservées.
 
-Limite et retrait
-de la délégation
+# SECTION 4 : Adjudication de marchés publics
 
-Art. 18 Si les circonstances l'exigent, le Gouvernement limite ou retire les
-compétences qu'il a déléguées en application de la présente ordonnance à
-une unité administrative.
-SECTION 7 : Dispositions transitoires et finales
+###### Art. 14 Autorités adjudicatrices
 
-Préavis de la
-Trésorerie
-générale
+Sont réputées autorités adjudicatrices en matière de constructions, de fournitures et de services :
 
-Art. 19 Durant une année dès l'entrée en vigueur de la présente ordonnance,
-les décisions financières déléguées en application de la présente ordonnance
-sont soumises pour préavis à la Trésorerie générale. En cas de doute, celle-ci
-consulte le Service juridique.
+- a) le chef d'unité administrative jusqu'à 50 000 francs par adjudication;
+- b) le chef de département jusqu'à 300 000 francs par adjudication;
+- c) le Gouvernement dans les autres cas.
 
-Abrogation
+# SECTION 5 : Droit de signature
 
-Art. 20 Les ordonnances suivantes sont abrogées :
-a) ordonnance du 29 mars 1983 concernant la délégation de compétences
-financières du Gouvernement aux départements, services, offices et
-autres organes de l'administration cantonale;
-b) ordonnance du 11 janvier 2005 portant délégation de la compétence
-d'octroyer des prestations particulières selon le décret concernant le
-financement de l'aménagement au Département de l'Environnement et de
-l'Equipement.
+###### Art. 15 Principe
 
-4
+<sup>1</sup> Les factures et les ordres de paiement sont signés par le chef de l'unité administrative; la référence à la décision au sens de l'article 7 y est mentionnée.
 
-611.12
+<sup>2</sup> Par sa signature, le chef de l'unité administrative confirme que les contrôles formels et matériels, en particulier s'agissant de l'autorité compétente, ont été effectués.
 
-Entrée en
-vigueur
+<sup>3</sup> S'il est absent, il peut désigner un suppléant. Celui-ci ne peut alors pas effectuer l'opération comptable correspondante.
 
-Art. 21 La présente ordonnance entre en vigueur le 1er janvier 2011.
+###### Art. 16 Inventaire
+
+<sup>1</sup> Les personnes habilitées à signer remettent un spécimen de leur signature au Contrôle des finances.
+
+<sup>2</sup> Un inventaire des signatures est tenu par le Contrôle des finances et mis à la disposition de la Trésorerie générale.
+
+# SECTION 6 : Contrôle
+
+###### Art. 17 Principe
+
+Le Gouvernement, chaque chef de département et le Contrôle des finances veillent au respect des compétences déléguées.
+
+###### Art. 18 Limite et retrait de la délégation
+
+Si les circonstances l'exigent, le Gouvernement limite ou retire les compétences qu'il a déléguées en application de la présente ordonnance à une unité administrative.
+
+# SECTION 7 : Dispositions transitoires et finales
+
+###### Art. 19 Préavis de la Trésorerie générale
+
+Durant une année dès l'entrée en vigueur de la présente ordonnance, les décisions financières déléguées en application de la présente ordonnance sont soumises pour préavis à la Trésorerie générale. En cas de doute, celle-ci consulte le Service juridique.
+
+###### Art. 20 Abrogation
+
+Les ordonnances suivantes sont abrogées :
+
+- a) ordonnance du 29 mars 1983 concernant la délégation de compétences financières du Gouvernement aux départements, services, offices et autres organes de l'administration cantonale;
+- b) ordonnance du 11 janvier 2005 portant délégation de la compétence d'octroyer des prestations particulières selon le décret concernant le financement de l'aménagement au Département de l'Environnement et de l'Equipement.
+
+###### Art. 21 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2011.
+
 Delémont, le 23 novembre 2010
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Charles Juillard
-Le chancelier : Sigismond Jacquod
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Charles Juillard Le chancelier : Sigismond Jacquod
 
-1)
-2)
-
-RSJU 172.11
-RSJU 611
-
-5
-
-611.12
-
-6
+[^1]: RSJU 172.11
+[^2]: RSJU 611
+[^3]: Nouvelle teneur selon le ch. I de l'ordonnance du 21 novembre 2017, en vigueur depuis le 1er janvier 2018
+[^4]: Introduite par le ch. I de l'ordonnance du 21 novembre 2017, en vigueur depuis le 1er janvier 2018
