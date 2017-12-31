@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "621"
 title: "Steuerverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/51797/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/51799/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9794"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 621
 Steuerverordnung
 (StV)
-vom 12. Dezember 2000 (Stand 1. Januar 2017)
+vom 12. Dezember 2000 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 6 Unterabsatz e, 21 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 125 Absatz
@@ -198,7 +198,8 @@ Abzug von Berufskosten der unselbständigen Erwerbstätigkeit bei der direkten B
 
 2
 
-Das Finanzdepartement berücksichtigt bei der Festlegung der Pauschalansätze die Pauschalansätze der direkten Bundessteuer.
+Das Finanzdepartement berücksichtigt bei der Festlegung der Pauschalansätze die
+Pauschalansätze der direkten Bundessteuer.
 
 § 12 *
 
@@ -253,43 +254,15 @@ Berücksichtigung der entsprechenden Vollzugsbestimmungen des Bundesrechts.
 
 § 12b *
 
-Aus- und Weiterbildungskosten
-Die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich der Umschulungskosten, sind bis zum Gesamtbetrag von 12 000 Franken abziehbar, sofern
-a.
-ein erster Abschluss auf der Sekundarstufe II vorliegt oder
-b.
-das 20. Lebensjahr vollendet ist und es sich nicht um die Ausbildungskosten bis
-zum ersten Abschluss auf der Sekundarstufe II handelt.
-1
+…
 
 § 12c *
 
-Gewinne aus Lotterien
-Die einzelnen Gewinne bis zu einem Betrag von 1000 Franken aus Lotterien oder lotterieähnlichen Veranstaltungen sind steuerfrei.
-1
-
-2
-
-Von den einzelnen Gewinnen aus Lotterien oder lotterieähnlichen Veranstaltungen werden 5 Prozent, jedoch höchstens 5000 Franken, als Einsatzkosten abgezogen.
+…
 
 § 12d *
 
-Sold der Milizfeuerwehrleute
-Der Sold der Milizfeuerwehrleute für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr, namentlich Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenabwehr, Elementarschadenbewältigung und dergleichen, ist bis zum Betrag von jährlich
-5000 Franken steuerfrei.
-1
-
-6
-
-SR 151.3
-
-6
-
-Nr. 621
-
-2
-
-Zu versteuern sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt.
+…
 
 § 13
 
@@ -308,6 +281,13 @@ Erwerbseinkommen gleichgestellt.
 Liegt das kleinere der beiden Erwerbseinkommen der Ehegatten oder der eingetragenen Partner nach Abzug der Berufsauslagen und allfälliger Beiträge an die berufliche
 Vorsorge (2. Säule) und die anerkannten Formen der gebundenen Selbstvorsorge (Säule 3a) unter dem in § 40 Absatz 2 StG vorgesehenen Betrag, kann nur der verbleibende
 Betrag abgezogen werden. *
+6
+
+SR 151.3
+
+6
+
+Nr. 621
 
 § 14
 
@@ -324,19 +304,15 @@ Steuerfreibetrages für Kinder
 Bei getrennter Besteuerung der Eltern werden der Versicherungsabzug für Kinder nach
 § 40 Absatz 1g StG, der Kinderabzug nach § 42 Absatz 1a StG und der steuerfreie Betrag nach § 52 Absatz 1c StG hälftig geteilt, wenn das Kind unter gemeinsamer elterlicher Sorge steht und keine Unterhaltsbeiträge nach § 40 Absatz 1c StG für das Kind geltend gemacht werden.
 
-Nr. 621
-
-7
-
 § 14b *
 
-Kinderbetreuungskosten
-Erfüllen beide Elternteile die Voraussetzungen für den Abzug von Kinderbetreuungskosten, kann jeder Elternteil 1000 Franken für die eigene Betreuung abziehen; der
-Abzug erhöht sich auf höchstens 3350 Franken für Fremdbetreuungskosten, die infolge
-Berufstätigkeit der steuerpflichtigen Person entstehen. Eine andere Aufteilung der
-Fremdbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Fremdbetreuungskosten beider Elternteile zusammen mehr als 4700
-Franken, werden die Abzüge im Verhältnis der nachgewiesenen Kosten auf diesen
-Höchstbetrag gekürzt.
+Kosten für die Drittbetreuung von Kindern *
+Erfüllen bei getrennter Besteuerung beide Elternteile die Voraussetzungen für den
+Abzug von Kinderbetreuungskosten, kann jeder Elternteil 500 Franken für die eigene
+Betreuung abziehen; der Abzug jedes Elternteils erhöht sich auf höchstens 2850 Franken
+für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem Zusammenhang mit der Erwerbstätigkeit oder der Ausbildung des Elternteils stehen. Eine andere Aufteilung der Drittbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Drittbetreuungskosten beider Elternteile
+zusammen mehr als 4700 Franken, werden die Abzüge der Elternteile im Verhältnis der
+nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt. *
 1
 
 § 15
@@ -365,6 +341,10 @@ namentlich Kleider, Schmuck, Sportgeräte, Foto- und Filmapparate.
 
 Nicht zum Hausrat oder zu den persönlichen Gebrauchsgegenständen zählen namentlich Motorfahrzeuge, Boote, Flugzeuge, Reitpferde und wertvolle Sammlungen.
 
+Nr. 621
+
+7
+
 § 17
 
 Schuldenabzug
@@ -378,10 +358,6 @@ wirkliche Gläubigerin nicht bekannt gibt.
 3
 
 Der Abzug von Schulden ist ohne Rücksicht auf deren Fälligkeit zulässig.
-
-8
-
-Nr. 621
 
 § 18
 
@@ -427,6 +403,10 @@ Für die Bewertung der Beteiligungen nach § 82 Absatz 1 und § 85 Absatz 1 StG 
 
 ... *
 
+8
+
+Nr. 621
+
 § 23
 
 Verlegung des Geschäftsabschlusses
@@ -437,10 +417,6 @@ wirtschaftlich vertretbaren Gründen verschoben werden.
 2
 
 Die Kapitalsteuer ist bei Verlegung des Geschäftsabschlusses anteilsmässig geschuldet.
-
-Nr. 621
-
-9
 
 § 24 *
 
@@ -483,14 +459,15 @@ Person als Veranlagungsbehörde. Sie bestimmt, inwieweit bestimmte Personenkateg
 Die Einwohnergemeinden leisten die Vorbereitungsarbeiten im Einspracheverfahren
 und arbeiten einen Erledigungsvorschlag aus. Sie stellen für Einspracheverhandlungen
 geeignete Räumlichkeiten samt Infrastruktur kostenlos zur Verfügung.
+
+Nr. 621
+
+9
+
 4
 
 Betreiben mehrere Einwohnergemeinden zusammen ein regionales Steueramt, gelten
 die Bestimmungen der Absätze 1–3 sinngemäss.
-
-10
-
-Nr. 621
 
 § 26
 
@@ -538,6 +515,10 @@ Einsprachen ohne einen bestimmten Antrag sind unter Ansetzung einer Frist von mi
 Kann den in der Einsprache gestellten Anträgen schon aufgrund der Einspracheschrift
 entsprochen werden, findet keine mündliche Einspracheverhandlung statt.
 
+10
+
+Nr. 621
+
 § 29
 
 Einigung
@@ -549,11 +530,6 @@ Person und der Steuerbehörde eine Einigung zustande, ist darüber ein Protokoll
 
 Das Protokoll hat die Steuerfaktoren und den anwendbaren Steuertarif zu enthalten und
 ist von der Steuerbehörde und der steuerpflichtigen Person zu unterzeichnen.
-
-Nr. 621
-
-11
-
 3
 
 Die Veranlagung wird mit der Unterzeichnung rechtskräftig. Das Einspracherecht nach
@@ -599,6 +575,14 @@ Bezahlte Beträge, die den definitiven Rechnungsbetrag übersteigen, sind ab Fä
 oder späterem Zahlungseingang bis zur Rückzahlung zu verzinsen.
 1
 
+7
+
+SR 642.113
+
+Nr. 621
+
+11
+
 § 35
 
 Verzinsung zu wenig bezahlter Beträge
@@ -607,14 +591,6 @@ Tage nach Zustellung der Rechnung in den Fällen von § 191 Absatz 2 StG nicht b
 ist, ist er ab diesem Zeitpunkt bis zum Eingang der ausstehenden Zahlung oder bis zur
 früheren Ausstellung der Schlussrechnung zu verzinsen.
 1
-
-7
-
-SR 642.113
-
-12
-
-Nr. 621
 
 § 36
 
@@ -659,6 +635,10 @@ Die Bezugsbehörde kann die für eine bestimmte Steuerperiode eingegangene Zahlu
 mit offenen Forderungen aus anderen Steuerperioden verrechnen.
 1
 
+12
+
+Nr. 621
+
 § 39
 
 Mahngebühren
@@ -670,10 +650,6 @@ Für die erste Mahnung wird keine Gebühr erhoben.
 
 Mahngebühren werden zusammen mit den Staats- und Gemeindesteuern in Rechnung
 gestellt und bezogen. Sie fallen der Bezugsbehörde zu.
-
-Nr. 621
-
-13
 
 § 40
 
@@ -721,9 +697,9 @@ Ein Erlass ist für alle beteiligten Gemeinwesen im gleichen Verhältnis auszusp
 
 Der Entscheid über den Erlass kann an Bedingungen (Abschlagszahlungen, Sicherheitsleistungen usw.) geknüpft werden.
 
-14
-
 Nr. 621
+
+13
 
 2 Gemeindesteuern
 2.1 Steuerausscheidung
@@ -778,9 +754,9 @@ Führt eine natürliche Person ausserhalb ihrer Wohnsitzgemeinde einen Geschäft
 Übersteigt der nach den Grundsätzen des interkantonalen Doppelbesteuerungsrechts ermittelte Anteil einer Betriebsstätte, die sich am Wohnsitz der steuerpflichtigen Person
 befindet, 25 Prozent am Gesamteinkommen des Geschäftsbetriebes, ist der Wohnsitzgemeinde anstelle des pauschalen Anteils von 25 Prozent der höhere Anteil zuzuweisen.
 
-Nr. 621
+14
 
-15
+Nr. 621
 
 § 47
 
@@ -838,9 +814,9 @@ auf elektronischem Weg zu eröffnen. *
 Eine Einsprache ist den übrigen Einspracheberechtigten unter Ansetzung einer Frist
 von 30 Tagen zur Vernehmlassung zuzustellen.
 
-16
-
 Nr. 621
+
+15
 
 2.2 … *
 § 51 *
@@ -906,9 +882,12 @@ wurde (G 2000 448). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses 
 den Erlassänderungen verzichtet.
 SRL Nr. 210
 
+16
+
 Nr. 621
 
-17
+b.
+c.
 
 Verordnung zum Stipendiengesetz vom 4. September 199217,
 Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsverordnung) vom 24. Juli 196718,
@@ -921,8 +900,6 @@ Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherun
 Verordnung über die berufliche Vorsorge vom 11. Juni 199623,
 Sozialhilfeverordnung vom 13. Juli 199024.
 
-b.
-c.
 d.
 e.
 f.
@@ -959,9 +936,9 @@ SRL Nr. 866a
 SRL Nr. 875
 SRL Nr. 892a
 
-18
-
 Nr. 621
+
+17
 
 Änderungstabelle - nach Paragraf
 Element
@@ -975,11 +952,16 @@ Ingress
 § 12
 § 12a
 § 12b
+§ 12b
 § 12c
+§ 12c
+§ 12d
 § 12d
 § 13 Abs. 3
 § 14a
 § 14b
+§ 14b
+§ 14b Abs. 1
 § 19
 § 20
 Titel 1.2.4
@@ -1020,11 +1002,16 @@ Beschlussdatum
 07.12.2004
 07.12.2004
 03.03.2015
+14.03.2017
 03.03.2015
+14.03.2017
 03.03.2015
+14.03.2017
 01.12.2006
 08.06.2010
 08.06.2010
+14.03.2017
+14.03.2017
 03.04.2007
 03.04.2007
 07.12.2004
@@ -1065,11 +1052,16 @@ Inkrafttreten
 01.01.2005
 01.01.2005
 01.01.2016
+01.01.2018
 01.01.2016
+01.01.2018
 01.01.2015
+01.01.2018
 01.01.2007
 01.01.2011
 01.01.2011
+01.01.2018
+01.01.2018
 01.01.2007
 01.01.2007
 01.01.2005
@@ -1110,11 +1102,16 @@ geändert
 geändert
 eingefügt
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 geändert
 eingefügt
 eingefügt
+Titel geändert
+geändert
 aufgehoben
 aufgehoben
 eingefügt
@@ -1155,11 +1152,16 @@ G 2012 321
 G 2004 580
 G 2004 580
 G 2015 89
+G 2017-051
 G 2015 89
+G 2017-051
 G 2015 89
+G 2017-051
 G 2006 377
 G 2010 101
 G 2010 101
+G 2017-051
+G 2017-051
 G 2007 42
 G 2007 42
 G 2004 580
@@ -1189,9 +1191,9 @@ G 2014 249
 G 2007 42
 G 2007 42
 
-Nr. 621
+18
 
-19
+Nr. 621
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1238,6 +1240,11 @@ Beschlussdatum
 15.11.2016
 15.11.2016
 15.11.2016
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
 
 Inkrafttreten
 01.01.2001
@@ -1283,6 +1290,11 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -1328,6 +1340,11 @@ Titel 2.2
 § 33 Abs. 1
 § 33 Abs. 2
 § 33 Abs. 3
+§ 12b
+§ 12c
+§ 12d
+§ 14b
+§ 14b Abs. 1
 
 Änderung
 Erstfassung
@@ -1373,6 +1390,11 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
 
 Fundstelle G
 G 2000 430
@@ -1418,3 +1440,8 @@ G 2015 89
 G 2016-51
 G 2016-51
 G 2016-51
+G 2017-051
+G 2017-051
+G 2017-051
+G 2017-051
+G 2017-051
