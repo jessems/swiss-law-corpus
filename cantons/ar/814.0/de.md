@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "814.0"
 title: "Gesetz über die Einführung der Bundesgesetze über den Umweltschutz und über den Schutz der Gewässer"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/8882/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/191412/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2454"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetz
 den Umweltschutz und über den Schutz der
 Gewässer
 (Umwelt- und Gewässerschutzgesetz; UGsG)
-vom 16. Februar 2004 (Stand 1. Januar 2016)
+vom 16. Februar 2004 (Stand 1. Januar 2018)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 36 und 65 Abs. 1 des Bundesgesetzes vom 7. Oktober 1983
@@ -98,13 +98,13 @@ darauf,
 a)
 b)
 
-die Emissionen bei Projektierung, Errichtung und Betrieb eigener Bauten und Anlagen gering zu halten, und
+Art. 4
+
+die Emissionen bei Projektierung, Errichtung und Betrieb eigener
+Bauten und Anlagen gering zu halten, und
 Produkte, Geräte, Maschinen, Fahrzeuge und Anlagen zu beschaffen
 und zu benützen, welche in Herstellung, Benützung und Entsorgung
 die Ressourcen möglichst wenig belasten (ökologische Beschaffung).
-
-Art. 4
-
 Information
 
 1
@@ -139,7 +139,7 @@ Er kann im Rahmen seiner Finanzkompetenzen den Entscheid über die
 Gewährung von Kantonsbeiträgen nach diesem Gesetz1) an das Departement Bau und Volkswirtschaft delegieren. *
 5
 
-Der Regierungsrat vereinbart mit dem Bund mehrjährige Programmvereinbarungen im Bereich von Lärm- und Schallschutzmassnahmen bei Sanierungenvon Strassen. Beträgt der Kantonsanteil an den Programmmkosten
+Der Regierungsrat vereinbart mit dem Bund mehrjährige Programmvereinbarungen im Bereich von Lärm- und Schallschutzmassnahmen bei Sanierungen von Strassen. Beträgt der Kantonsanteil an den Programmkosten
 mehr als 1,2 Mio. Franken, ist die Genehmigung des Kantonsrates erforderlich. *
 6
 
@@ -280,11 +280,9 @@ Massnahmen, die ein umweltgerechtes Verhalten der Bevölkerung
 zum Ziel haben;
 die Aus- und Weiterbildung;
 die Forschung, Entwicklung und Einführung neuer Technologien;
-Projekte und Massnahmen, die eine nachhaltige Entwicklung zum Ziel
-haben, insbesondere an kommunale Konzepte und Sachplanungen
-auf dem Gebiete des Umwelt- und des Gewässerschutzes sowie an
-Projekte, deren Zielsetzung darin liegt, die kommunale Entwicklung
-nach den Grundsätzen der Nachhaltigkeit auszurichten;
+Projekte und Massnahmen, die eine nachhaltige Entwicklung zum
+Ziel haben, insbesondere an kommunale Konzepte und Sachplanungen auf dem Gebiete des Umwelt- und des Gewässerschutzes sowie
+an Projekte, deren Zielsetzung darin liegt, die kommunale Entwicklung nach den Grundsätzen der Nachhaltigkeit auszurichten;
 Vereinigungen und Organisationen, deren Zielsetzungen sich mit den
 Zielen dieses Gesetzes decken.
 
@@ -419,33 +417,34 @@ Art. 17 Finanzhaushaltsgesetz (bGS 612.0)
 814.0
 4
 
-Ausserrhodische Gesetzessammlung
-
 Die Mittel des Fonds werden insbesondere verwendet für:
 
 a)
+b)
+c)
+d)
+e)
+f)
+g) *
+h) *
+
+5
+
+Ausserrhodische Gesetzessammlung
 
 Aufwendungen des Kantons für Fördermassnahmen gemäss Art. 13
 im Bereich der Abfallbewirtschaftung;
-b)
 Erarbeitung und Umsetzung von kantonalen Konzepten, Planungen
 und Förderprogrammen im Bereich der Abfallbewirtschaftung;
-c)
 Sonderabfall- und Giftentsorgung aus Haushalten und Kleingewerbe;
-d)
 Kantonsbeiträge an die Erarbeitung und Umsetzung regionaler Konzepte und Planungen im Bereiche der Abfallbewirtschaftung;
-e)
-allfällige Kantonsbeiträge an Abfallanlagen und Massnahmen gemäss
-Art. 14;
-f)
-Beiträge an Massnahmen Privater, welche den Zielen dieses Gesetzes
-im Bereich der Abfallbewirtschaftung entsprechen;
-g) * Ausfallkosten, Altlastensanierung und allfällige Untersuchungskosten
+allfällige Kantonsbeiträge an Abfallanlagen und Massnahmen gemäss Art. 14;
+Beiträge an Massnahmen Privater, welche den Zielen dieses Gesetzes im Bereich der Abfallbewirtschaftung entsprechen;
+Ausfallkosten, Altlastensanierung und allfällige Untersuchungskosten
 gemäss Art. 50;
-h) * Kosten für die Altlastensanierung von Schiessanlagen sowie für die
+Kosten für die Altlastensanierung von Schiessanlagen sowie für die
 Rekultivierung des Bodens ausserhalb des Kugelfangs gemäss
 Art. 50a.
-5
 
 Die Verordnung regelt die Einzelheiten.
 
@@ -490,8 +489,7 @@ e)
 
 Kantonsbeiträge an die Erarbeitung und Umsetzung regionaler Konzepte und Planungen im Bereiche des Gewässerschutzes;
 allfällige Kantonsbeiträge an Gewässerschutzanlagen und Massnahmen gemäss Art. 14;
-Beiträge an Massnahmen Privater, welche den Zielen dieses Gesetzes
-im Bereich des Gewässerschutzes entsprechen.
+Beiträge an Massnahmen Privater, welche den Zielen dieses Gesetzes im Bereich des Gewässerschutzes entsprechen.
 
 Die Verordnung regelt die Einzelheiten.
 
@@ -597,10 +595,10 @@ der Luftreinhalte-Verordnung2) über stationäre Anlagen.
 1)
 2)
 
-10
-
 Art. 14 StFV (SR 814.012)
 LRV (SR 814.318.142.1)
+
+10
 
 Ausserrhodische Gesetzessammlung
 
@@ -616,10 +614,12 @@ b)
 
 Feuerungsanlagen zur Raum- und Brauchwassererwärmung:
 1.
-Mit Erdgas, Flüssiggas oder Heizöl-EL betriebene Anlagen bis zu
-einer Feuerungswärmeleistung von 350 kW;
+Mit Erdgas, Flüssiggas oder Heizöl-EL betriebene Anlagen bis
+zu einer Feuerungswärmeleistung von 350 kW;
 2.
-mit ausschliesslich naturbelassenem Holz oder mit Kohle betriebene Anlagen bis zu einer Feuerungswärmeleistung von 70 kW.
+mit ausschliesslich naturbelassenem Holz oder mit Kohle
+betriebene Anlagen bis zu einer Feuerungswärmeleistung von
+70 kW.
 Abluftanlagen von:
 1.
 Tiefgaragen ohne gewerbliche Nutzung bis 50 Plätze;
@@ -676,32 +676,33 @@ b) Emissionskontrolle bei Fahrzeugen
 
 1
 
-Für die Kontrolle der Emissionsbegrenzungen bei Fahrzeugen 1) ist das Departement Inneres und Sicherheit zuständig. *
+Für die Kontrolle der Emissionsbegrenzungen bei Fahrzeugen1) ist das Departement Inneres und Sicherheit zuständig. *
 Art. 31
 
 c) Vollzug Lärmschutz durch die Gemeinden
 
 1
 
-Müssen bei beweglichen Geräten und Maschinen betriebliche oder bauliche Massnahmen oder Massnahmen für einen sachgerechten Unterhalt angeordnet werden2), sind dafür die Gemeinden zuständig.
+Müssen bei beweglichen Geräten und Maschinen betriebliche oder bauliche Massnahmen oder Massnahmen für einen sachgerechten Unterhalt
+angeordnet werden2), sind dafür die Gemeinden zuständig.
 2
 
 Sie prüfen im Rahmen des Baubewilligungsverfahrens, ob die Vorschriften
 betreffend Emissionsbegrenzungen für neue und geänderte ortsfeste Anlagen eingehalten werden.3)
 3
 
-Bei bestehenden ortsfesten Anlagen ordnen sie die erforderlichen Sanierungen und Schallschutzmassnahmen an und kontrollieren deren Vollzug. 4)
+Bei bestehenden ortsfesten Anlagen ordnen sie die erforderlichen Sanierungen und Schallschutzmassnahmen an und kontrollieren deren Vollzug.4)
 Die Zuständigkeit nach Art. 32 bleibt vorbehalten.
 4
 
 Wenn bei Gemeindestrassen Grund zur Annahme besteht, dass die
 massgebenden Belastungsgrenzwerte für Aussenlärm überschritten sind
 oder ihre Überschreitung zu erwarten ist, erstellen die Gemeinden den
-Lärmbelastungskataster und die Sanierungsprojekte gemäss Lärmschutz-Verordnung.5)
+Lärmbelastungskataster und die Sanierungsprojekte gemäss LärmschutzVerordnung.5)
 5
 
 Die Gemeinden vollziehen die Bestimmungen der Lärmschutz-Verordnung
-für die Ausscheidung und Erschliessung von Bauzonen6) und die Erteilung
+für die Ausscheidung und Erschliessung von Bauzonen 6) und die Erteilung
 von Baubewilligungen in lärmbelasteten Gebieten7) sowie für den Schallschutz an neuen Gebäuden8).
 Art. 32
 
@@ -851,8 +852,7 @@ b)
 
 die Sammlung der brennbaren, nicht verwertbaren Siedlungsabfälle
 und deren Transport in eine Abfallanlage;
-die separate Sammlung der verwertbaren Abfälle und deren Transport
-in die Verwertung.
+die separate Sammlung der verwertbaren Abfälle und deren Transport in die Verwertung.
 
 2
 
@@ -937,7 +937,7 @@ a) Festlegung von Einzugsgebieten
 
 Das Departement Bau und Volkswirtschaft legt für Siedlungsabfälle sowie
 für Abfälle aus dem öffentlichen Strassenunterhalt und aus der öffentlichen
-Abwasserreinigung nach Anhörung der Gemeinden Einzugsgebiete fest. 1)
+Abwasserreinigung nach Anhörung der Gemeinden Einzugsgebiete fest.1)
 Sie kann bestimmen, mit welchen Transportmitteln die Abfälle den Anlagen
 zugeführt werden dürfen und bei überkommunalen Anlagen nach Anhörung
 der Gemeinden den Kostenteiler festlegen. *
@@ -964,7 +964,8 @@ c)
 
 eine andere Anlage überlastet oder ausgefallen ist;
 die Abfälle sinnvoller behandelt oder
-die Kapazitäten wirtschaftlicher und ökologischer genutzt werden können.
+die Kapazitäten wirtschaftlicher und ökologischer genutzt werden
+können.
 
 Art. 48
 
@@ -982,9 +983,9 @@ die Einzelheiten.
 
 1)
 
-16
-
 Art. 31b USG
+
+16
 
 Ausserrhodische Gesetzessammlung
 
@@ -1024,8 +1025,9 @@ b)
 
 der Kostenanteil der Verursacherinnen oder Verursacher, die nicht ermittelt werden können oder zahlungsunfähig sind
 (Art. 32d Abs. 3 USG2));
-die Kosten für die notwendigen Untersuchungsmassnahmen für im Kataster der belasteten Standorte eingetragene oder dafür vorgesehene
-Standorte, wenn die Untersuchung ergibt, dass keine Belastung vorliegt (Art. 32d Abs. 5 USG)
+die Kosten für die notwendigen Untersuchungsmassnahmen für im
+Kataster der belasteten Standorte eingetragene oder dafür vorgesehene Standorte, wenn die Untersuchung ergibt, dass keine Belastung
+vorliegt (Art. 32d Abs. 5 USG)
 
 Art. 50a * Sanierung von Schiessanlagen3)
 1
@@ -1099,15 +1101,15 @@ VI. Gefährliche Güter: Beförderung
 Art. 55
 1
 
-Für den Vollzug der Verordnung über Gefahrengutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern 2) ist das Amt
+Für den Vollzug der Verordnung über Gefahrengutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern2) ist das Amt
 für Umwelt zuständig.
 1)
 2)
 
-18
-
 Anhang 2.5 Chemikalien-Risikoreduktions-Verordnung (ChemRRV; SR 814.81)
 Gefahrengutbeauftragtenverordnung (GGBV; SR 741.622)
+
+18
 
 Ausserrhodische Gesetzessammlung
 
@@ -1246,8 +1248,8 @@ c)
 d)
 e)
 
-Die Verbauung, die Korrektion, das Überdecken und das Eindolen von
-Fliessgewässern;3)
+Die Verbauung, die Korrektion, das Überdecken und das Eindolen
+von Fliessgewässern;3)
 das Spülen und Entleeren von Stauräumen sowie die Rückgabe von
 Treibgut ins Gewässer;4)
 das Ausbeuten von Kies, Sand und anderem Material in Fliessgewässern;5)
@@ -1454,9 +1456,9 @@ werden kann. Ist dies nicht möglich, so ist unverzüglich das für einen defini
 
 1)
 
-24
-
 Art. 54 f. (bGS 721.1)
+
+24
 
 Ausserrhodische Gesetzessammlung
 
@@ -1472,11 +1474,7 @@ Tankkataster
 
 Das Amt für Umwelt führt einen Kataster der bewilligungspflichtigen und
 der meldepflichtigen Lagerbehälter (Tankkataster). *
-Art. 77 *
-
-…
-
-Art. 78 *
+Art. 77–78 *
 
 …
 
@@ -1511,23 +1509,23 @@ Bewilligungen durch den Kanton
 Bei folgenden Vorhaben ist für die Bewilligung nach Art. 79 das Amt für
 Umwelt zuständig:
 a)
+b)
+c)
 1)
 
 öffentliche Abwasserreinigungsanlagen;
+Industrie-, Gewerbe- und Dienstleistungsbetriebe mit abwasserproduzierenden Anlagen;
+landwirtschaftliche Bauvorhaben;
 
 Art. 17 f. GSchG
 
 25
 
 814.0
-b)
-c)
 d)
 
 Ausserrhodische Gesetzessammlung
 
-Industrie-, Gewerbe- und Dienstleistungsbetriebe mit abwasserproduzierenden Anlagen;
-landwirtschaftliche Bauvorhaben;
 Bohrungen und erhebliche Grabungen.
 
 2
@@ -1539,8 +1537,8 @@ c)
 
 in den besonders gefährdeten Bereichen (Gewässerschutzbereiche
 A_u und A_o, Zuströmbereiche Z_u und Z_o);
-in den zur Ausscheidung vorgesehenen Grundwasserschutzzonen und
--arealen;
+in den zur Ausscheidung vorgesehenen Grundwasserschutzzonen
+und -arealen;
 in den rechtskräftig ausgeschiedenen Grundwasserschutzzonen und
 -arealen (Schutzzone S).
 
@@ -1574,32 +1572,36 @@ Wenn die Versickerung des Meteorwassers über die Strassenschulter erfolgt, ist 
 ein Strassenstück in einem Gebiet gemäss Art. 80 Abs. 2, ist das Amt für
 Umwelt zuständig.
 
-1)
-
-26
-
-Vgl. die Definition des Begriffs «verschmutztes Abwasser» in Art. 56 dieses Gesetzes
-
-Ausserrhodische Gesetzessammlung
-
 4. Abschnitt: Schluss- und Übergangsbestimmungen
 Art. 82
 
-814.0
 (4.)
 
 Rechtsschutz
 
 1
 
-Der Rechtsschutz richtet sich unter Vorbehalt der bundesrechtlichen Bestimmungen nach dem Gesetz über die Verwaltungsrechtspflege.1)
+Der Rechtsschutz richtet sich unter Vorbehalt der bundesrechtlichen Bestimmungen nach dem Gesetz über die Verwaltungsrechtspflege.2)
+1)
+
+2)
+
+Vgl. die Definition des Begriffs «verschmutztes Abwasser» in Art. 56 dieses Gesetzes
+VRPG (bGS 143.1)
+
+26
+
+Ausserrhodische Gesetzessammlung
+
+814.0
+
 2
 
 Gegen Beschlüsse der Gemeinderäte kann beim Departement Bau
 und Volkswirtschaft Rekurs erhoben werden. *
 3
 
-Die Koordination im Rechtsmittelverfahren richtet sich nach dem Baugesetz.2)
+Die Koordination im Rechtsmittelverfahren richtet sich nach dem Baugesetz.1)
 Art. 83
 
 Ersatzvornahme
@@ -1612,6 +1614,8 @@ zuständige Behörde die erforderlichen Massnahmen auf Kosten der Pflichtigen er
 2
 
 Für die Kosten der Ersatzvornahme besteht ohne Eintragung im Grundbuch ein Grundpfandrecht, das allen eingetragenen Belastungen vorgeht.
+Pfandrechte im Betrag von über 1'000 Franken stehen unter dem Vorbehalt
+des Schutzes gutgläubiger Dritter gemäss Art. 836 Abs. 2 ZGB. *
 3
 
 Wenn nicht Gefahr im Verzug liegt, muss die Ersatzvornahme unter Ansetzung einer angemessenen Frist und unter Angabe der zu erwartenden
@@ -1634,9 +1638,7 @@ Auf Kosten des Kantons werden im Grundbuch ferner angemerkt die im
 Kataster der belasteten Standorte aufgeführten sowie die in einer rechtskräftigen Grundwasserschutzzone S liegenden Grundstücke.
 
 1)
-2)
 
-VRPG (bGS 143.1)
 Art. 98 f. (bGS 721.1)
 
 27
@@ -1688,8 +1690,8 @@ Die Kommission hat namentlich folgende Aufgaben und Befugnisse:
 a)
 b)
 
-Behandlung wichtiger umweltpolitischer Fragen sowie von Fragen des
-Vollzugs dieses Gesetzes;
+Behandlung wichtiger umweltpolitischer Fragen sowie von Fragen
+des Vollzugs dieses Gesetzes;
 Mitwirkung bei der Erarbeitung rechtlicher Grundlagen.
 
 Art. 87
@@ -2023,16 +2025,20 @@ Ausserrhodische Gesetzessammlung
 Beschluss
 11.05.2015
 11.05.2015
+20.03.2017
 
 Inkrafttreten
 01.01.2016
 01.01.2016
+01.01.2018
 
 Element
 Art. 86 Abs. 2
 Art. 86 Abs. 3
+Art. 83 Abs. 2
 
 Änderung
+geändert
 geändert
 geändert
 
@@ -2040,6 +2046,7 @@ geändert
 Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1334 / 2017, S. 325
 
 31
 
@@ -2233,24 +2240,24 @@ Art. 78
 aufgehoben
 
 Art. 82 Abs. 2
+Art. 83 Abs. 2
 Art. 85 Abs. 1
 Art. 85 Abs. 3
-Art. 85 Abs. 4
 
 11.05.2015
-26.06.2006
+20.03.2017
 26.06.2006
 26.06.2006
 
 01.01.2016
-01.01.2007
+01.01.2018
 01.01.2007
 01.01.2007
 
 geändert
 geändert
 geändert
-aufgehoben
+geändert
 
 32
 
@@ -2301,30 +2308,35 @@ Lf. Nr. / Abl.
 1087 / 2007, S. 1280;
 2008, S. 395
 1287 / 2015, S. 588
-950 / 2006, S. 541
+1334 / 2017, S. 325
 950 / 2006, S. 541
 950 / 2006, S. 541
 
 Ausserrhodische Gesetzessammlung
 
 Element
+Art. 85 Abs. 4
 Art. 86 Abs. 2
 Art. 86 Abs. 3
 
 Beschluss
+26.06.2006
 11.05.2015
 11.05.2015
 
 Inkrafttreten
+01.01.2007
 01.01.2016
 01.01.2016
 
 Änderung
+aufgehoben
 geändert
 geändert
 
 814.0
 Lf. Nr. / Abl.
+950 / 2006, S. 541
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 
