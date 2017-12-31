@@ -4,24 +4,24 @@ sr: "414.205.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/362"
 title: "Ordonnance du Conseil des hautes écoles du 28 mai 2015 pour l'accréditation dans le domaine des hautes écoles (Ordonnance d'accréditation LEHE)"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-362-20150701-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-362-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 414.205.3
-Directives du Conseil des hautes écoles
+Ordonnance du Conseil des hautes écoles
 pour l’accréditation dans le domaine des hautes écoles
-(Directives d’accréditation LEHE)
-du 28 mai 2015 (Etat le 1er juillet 2015)
+(Ordonnance d’accréditation LEHE)1
+du 28 mai 2015 (Etat le 1er janvier 2018)
 
 Le Conseil des hautes écoles,
 vu l’art. 30, al. 2, de la loi du 30 septembre 2011 sur l’encouragement et
-la coordination des hautes écoles (LEHE)1,
+la coordination des hautes écoles (LEHE)2,
 vu l’art. 2, al. 2, let. b, ch. 1, de la Convention du 26 février 2015
 entre la Confédération et les cantons sur la coopération dans le domaine
-des hautes écoles2,
-édicte les directives suivantes:
+des hautes écoles3,
+arrête:4
 
 Section 1
 
@@ -31,9 +31,9 @@ Art. 1
 
 Objet
 
-Les présentes directives précisent les conditions de l’accréditation institutionnelle
-selon l’art. 30 LEHE et de l’accréditation de programmes selon l’art. 31 LEHE.
-Elles définissent:
+La présente ordonnance5 précise les conditions de l’accréditation institutionnelle
+selon l’art. 30 LEHE et de l’accréditation de programmes selon l’art. 31 LEHE. Elle
+définit:
 a.
 
 les conditions de l’admission à la procédure d’accréditation;
@@ -42,22 +42,44 @@ b.
 
 les conditions pour l’accréditation institutionnelle et l’accréditation de programmes et les effets de l’accréditation institutionnelle;
 
-c.
-
-les règles de procédure;
-
+c.6 la procédure de l’accréditation initiale;
 d.
-
-les standards de qualité devant être appliqués dans les procédures.
-
 Art. 2
 
+les standards de qualité devant être appliqués dans les procédures.
 Programmes d’études
 
-Sont considérés comme programmes d’études aux termes de ces directives:
+Sont considérés comme programmes d’études aux termes de cette ordonnance:
 a.
 
-les programmes d’études de bachelor comprenant 180 crédits ECTS3;
+les programmes d’études de bachelor comprenant 180 crédits ECTS7;
+
+RO 2015 1877
+1
+Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles 23 nov. 2017, en
+vigueur depuis le 1er janv. 2018 (RO 2017 7375).
+2
+RS 414.20
+3
+RS 414.205
+4
+Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles 23 nov. 2017, en
+vigueur depuis le 1er janv. 2018 (RO 2017 7375).
+5
+Nouvelle expression selon le ch. I de l’O du Conseil des hautes écoles 23 nov. 2017, en
+vigueur depuis le 1er janv. 2018 (RO 2017 7375). Il a été tenu compte de cette mod. dans
+tout le texte.
+6
+Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles 23 nov. 2017, en
+vigueur depuis le 1er janv. 2018 (RO 2017 7375).
+7
+ECTS = European Credit Transfer System
+
+1
+
+414.205.3
+
+Haute école
 
 b.
 
@@ -73,30 +95,15 @@ d.
 les programmes d’études dont l’accréditation selon la LEHE est prévue dans
 une loi spéciale.
 
-RO 2015 1877
-1
-RS 414.20
-2
-RS 414.205
-3
-ECTS = European Credit Transfer System
-
-1
-
-414.205.3
 Art. 3
-
-Haute école
 
 Agences d’accréditation
 
-1 Sont
+1 Sont considérées comme agences d’accréditation aux termes de cette ordonnance
 
-considérées comme agences d’accréditation aux termes de ces directives
 l’Agence suisse d’accréditation et d’assurance de la qualité, tout comme d’autres
 agences suisses et étrangères reconnues par le Conseil suisse d’accréditation (conseil
 d’accréditation).
-
 2 Les agences d’accréditation conduisent les procédures d’accréditation en vertu de
 
 l’art. 32 LEHE.
@@ -116,6 +123,9 @@ Accréditation institutionnelle
 1 Une haute école ou une autre institution du domaine des hautes écoles est admise à
 
 l’accréditation institutionnelle lorsqu’elle remplit les conditions suivantes:
+
+2
+
 a.
 
 elle respecte le principe de liberté et d’unité de l’enseignement et de la recherche;
@@ -151,6 +161,10 @@ g.
 
 une cohorte de ses étudiants a terminé un programme d’études;
 
+O d’accréditation LEHE
+
+414.205.3
+
 h.
 
 elle dispose des ressources nécessaires pour maintenir durablement ses activités (art. 30, al. 1, let. c, LEHE) et a pris des mesures pour permettre aux
@@ -165,13 +179,8 @@ elle est une personne morale en Suisse.
 dans la procédure d’accréditation institutionnelle sans vérification des conditions
 visées à l’al. 1 si elle remplit une des conditions suivantes:
 a.
-2
 
 elle est déjà au bénéfice d’une accréditation institutionnelle selon la LEHE;
-
-Directives d’accréditation LEHE
-
-414.205.3
 
 b.
 
@@ -179,7 +188,7 @@ elle a été créée par le droit fédéral avant l’entrée en vigueur de la L
 
 c.
 
-elle était reconnue comme ayant droit aux subventions en vertu de la loi fédérale du 8 octobre 1999 sur l’aide aux universités (LAU)4 ou de la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées (LHES)5 (art. 75, al.
+elle était reconnue comme ayant droit aux subventions en vertu de la loi fédérale du 8 octobre 1999 sur l’aide aux universités (LAU)8 ou de la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées (LHES)9 (art. 75, al.
 2, LEHE);
 
 d.
@@ -206,6 +215,10 @@ une cohorte de ses étudiants a terminé le programme d’études.
 que les autres programmes d’études. Ils sont admis à l’accréditation de programmes
 si les hautes écoles ou les autres institutions du domaine des hautes écoles déposant
 la demande:
+
+8
+9
+
 a.
 
 décernent le titre; et
@@ -214,9 +227,20 @@ b.
 
 sont responsables de la qualité du programme d’études.
 
+[RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5, 2008 307 3437
+ch. II 18, 2011 5871, 2012 3655 I 10. RO 2014 4103 annexe ch. I 1]
+[RO 1996 2588, 2002 953, 2005 4635, 2006 2197 annexe ch. 37, 2012 3655 ch. I 11.
+RO 2014 4103 annexe ch. I 2]
+
+3
+
+414.205.3
+
+Haute école
+
 Section 3
-Conditions de l’accréditation institutionnelle et de l’accréditation de
-programmes
+Conditions de l’accréditation institutionnelle et
+de l’accréditation de programmes
 Art. 6
 
 Accréditation institutionnelle
@@ -229,10 +253,6 @@ Accréditation de programmes
 
 Les programmes d’études de hautes écoles ou d’autres institutions du domaine des
 hautes écoles accréditées selon la LEHE sont accrédités lorsqu’ils remplissent:
-
-4
-5
-
 a.
 
 les standards de qualité fixés à l’art. 23; et
@@ -241,18 +261,7 @@ b.
 
 le cas échéant, d’autres standards fixés dans des lois spéciales.
 
-[RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5, 2008 307 3437
-ch. II 18, 2011 5871, 2012 3655 I 10. RO 2014 4103 annexe ch. I 1]
-[RO 1996 2588, 2002 953, 2005 4635, 2006 2197 annexe ch. 37, 2012 3655 ch. I 11.
-RO 2014 4103 annexe ch. I 2]
-
-3
-
-414.205.3
-
 Section 4
-
-Haute école
 
 Effets de l’accréditation institutionnelle
 
@@ -269,9 +278,27 @@ pédagogique dans le cadre de l’accréditation institutionnelle de la haute é
 
 Section 5
 
-Procédure d’accréditation
+Procédure de l’accréditation initiale10
+
+Art. 8a11
+Les dispositions de la présente section règlent la procédure de l’accréditation initiale.
+
+10
+11
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles 23 nov. 2017, en
+vigueur depuis le 1er janv. 2018 (RO 2017 7375).
+Introduit par le ch. I de l’O du Conseil des hautes écoles 23 nov. 2017, en vigueur depuis
+le 1er janv. 2018
+(RO 2017 7375).
+
+O d’accréditation LEHE
 
 Art. 9
+
+414.205.3
 
 Dispositions générales
 
@@ -292,7 +319,8 @@ avec le programme d’études de master consécutif correspondant.
 5 Les procédures d’accréditation selon la LEHE peuvent être conduites en même
 
 temps que des procédures d’autres agences ou organisations d’accréditation pour
-autant que tous les standards de qualité des présentes directives soient pris en considération.
+autant que tous les standards de qualité de la présente ordonnance soient pris en
+considération.
 6 La haute école ou l’autre institution du domaine des hautes écoles choisit l’agence
 d’accréditation qui conduira la procédure d’accréditation institutionnelle ou
 d’accréditation de programme parmi les agences d’accréditation reconnues par le
@@ -309,12 +337,6 @@ motivée. Si les conditions prévues à l’art. 4 sont remplies, le conseil d�
 décide de l’entrée en matière et transmet les documents à l’agence d’accréditation
 pour examen. Si les conditions ne sont pas remplies, le conseil d’accréditation
 décide la non-entrée en matière.
-4
-
-Directives d’accréditation LEHE
-
-414.205.3
-
 2 Pour l’accréditation de programmes, la haute école ou l’autre institution du do-
 
 maine des hautes écoles dépose auprès de l’agence d’accréditation une demande
@@ -335,7 +357,12 @@ auto-évaluation dont elle récapitule les résultats dans un rapport écrit (ra
 d’auto-évaluation).
 2 Elle remet le rapport d’auto-évaluation à l’agence d’accréditation.
 
+5
+
+414.205.3
 Art. 12
+
+Haute école
 
 Evaluation externe
 
@@ -378,21 +405,19 @@ nance. Les experts doivent être indépendants et pouvoir juger de manière impa
 4 Pour la composition du groupe d’experts, les règles suivantes s’appliquent au
 
 surplus:
+
+6
+
 a.
 
 pour une accréditation institutionnelle, le groupe d’experts se compose d’au
-moins cinq personnes. Le groupe dispose globalement d’une expérience ac5
-
-414.205.3
-
-Haute école
-
-tuelle et internationale dans la direction ou dans le pilotage d’une haute
+moins cinq personnes. Le groupe dispose globalement d’une expérience actuelle et internationale dans la direction ou dans le pilotage d’une haute
 école ou d’une autre institution du domaine des hautes écoles, dans
 l’assurance de la qualité interne d’une haute école ou d’une autre institution
 du domaine des hautes écoles et dans l’enseignement et la recherche ainsi
 que, selon la haute école ou l’autre institution du domaine des hautes écoles,
 d’une expérience dans la pratique professionnelle ou d’une perspective extra-académique;
+
 b.
 
 si la haute école à accréditer dispose d’une haute école pédagogique intégrée, les compétences correspondantes doivent être représentées au sein du
@@ -406,7 +431,11 @@ d’études et la pratique professionnelle. Pour les professions réglementées,
 les exigences supplémentaires des lois spéciales doivent être prises en
 compte;
 
+O d’accréditation LEHE
+
 d.
+
+414.205.3
 
 pour l’accréditation institutionnelle et l’accréditation de programmes
 d’études des filières de base (bachelor et master), un membre du groupe
@@ -418,7 +447,7 @@ des hautes écoles au sujet de la composition et du profil du groupe d’experts
 de le constituer.
 6 Les règles prévues à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procé-
 
-dure administrative6 concernant les motifs de récusation s’appliquent aux membres
+dure administrative12 concernant les motifs de récusation s’appliquent aux membres
 du groupe d’experts.
 Art. 14
 
@@ -442,18 +471,7 @@ prise de position de la haute école ou de l’autre institution du domaine des 
 4 Le conseil d’accréditation examine si la proposition se prête comme base de déci-
 
 sion; le cas échéant, elle renvoie la proposition à l’agence d’accréditation.
-
-6
-
-6
-
-RS 172.021
-
-Directives d’accréditation LEHE
-
 Art. 15
-
-414.205.3
 
 Décision d’accréditation
 
@@ -484,6 +502,16 @@ de contrôle de la réalisation des conditions.
 4 Il informe la haute école ou l’autre institution du domaine des hautes écoles et
 
 l’agence d’accréditation de sa décision.
+12
+
+RS 172.021
+
+7
+
+414.205.3
+
+Haute école
+
 5 Les décisions du conseil d’accréditation concernant l’accréditation ne sont pas
 
 sujettes à recours en vertu de l’art. 65, al. 2, LEHE. La haute école ou l’autre institution du domaine des hautes écoles peut déposer une demande de reconsidération
@@ -516,13 +544,7 @@ Art. 19
 Durée de validité de l’accréditation
 
 L’accréditation est valable sept ans à partir de la décision d’accréditation.
-
-7
-
-414.205.3
 Art. 20
-
-Haute école
 
 Publication
 
@@ -547,6 +569,13 @@ de la mise en œuvre et du maintien d’un système d’assurance de la qualité
 école ou de l’autre institution du domaine des hautes écoles dans le respect de ses
 spécificités. Les moyens engagés pour le système d’assurance de la qualité sont
 proportionnés aux buts recherchés.
+
+8
+
+O d’accréditation LEHE
+
+414.205.3
+
 3 Le système d’assurance de la qualité prévoit l’évaluation de ses effets et la mise en
 
 œuvre de mesures correctrices.
@@ -577,38 +606,25 @@ Art. 24
 Disposition transitoire
 
 Les hautes écoles ou les autres institutions du domaine des hautes écoles qui étaient
-reconnues comme ayant droit aux subventions en vertu de la LAU7 ou de la LHES8
-peuvent faire accréditer jusqu’au 31 décembre 2022 les programmes d’études dont
-l’accréditation selon la LEHE est prévue dans la loi du 23 juin 2006 sur les
-7
-8
+reconnues comme ayant droit aux subventions en vertu de la LAU13 ou de la
+LHES14 peuvent faire accréditer jusqu’au 31 décembre 2022 les programmes
+d’études dont l’accréditation selon la LEHE est prévue dans la loi du 23 juin 2006
+sur les professions médicales15, et les filières des hautes écoles spécialisées dans le
+domaine d’études Santé, sans remplir les exigences visées à l’art. 5, al. 1, let. a.
+Art. 25
 
-8
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er juillet 2015.
+
+13
+14
+15
 
 [RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5, 2008 307 3437
 ch. II 18, 2011 5871, 2012 3655 I 10. RO 2014 4103 annexe ch. I 1]
 [RO 1996 2588, 2002 953, 2005 4635, 2006 2197 annexe ch. 37, 2012 3655 ch. I 11.
 RO 2014 4103 annexe ch. I 2]
-
-414.205.3
-
-Directives d’accréditation LEHE
-
-professions médicales9, et les filières des hautes écoles spécialisées dans le domaine
-d’études Santé, sans remplir les exigences visées à l’art. 5, al. 1, let. a.
-Art. 25
-
-Entrée en vigueur
-
-Les présentes directives entrent en vigueur le 1er juillet 2015.
-
-28 mai 2015
-
-Au nom du Conseil des hautes écoles
-Le président: Johann N. Schneider-Ammann
-
-9
-
 RS 811.11
 
 9
@@ -681,7 +697,7 @@ hautes écoles ont un droit de participation approprié et disposent des conditi
 
 10
 
-Directives d’accréditation LEHE
+O d’accréditation LEHE
 
 414.205.3
 
@@ -778,7 +794,7 @@ d’études et les diplômes qu’elle offre.
 
 12
 
-Directives d’accréditation LEHE
+O d’accréditation LEHE
 
 414.205.3
 Annexe 2
