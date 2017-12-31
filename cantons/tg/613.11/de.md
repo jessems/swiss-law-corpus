@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "613.11"
 title: "Verordnung des Regierungsrates zum Gesetz über den Finanzausgleich der Politischen Gemeinden"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/88499/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/88501/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17914"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz über den
 Finanzausgleich der Politischen Gemeinden
-vom 4. März 2003 (Stand 1. Januar 2017)
+vom 4. März 2003 (Stand 1. Januar 2018)
 
 1. Zweck und Gegenstand
 § 1*
@@ -237,12 +237,15 @@ Inkrafttreten
 
 Anhang 1
 Anhang 1
+Anhang 1
 
 29.09.2015
 04.10.2016
+06.02.2018
 
 01.10.2015
 01.01.2017
+01.01.2018
 
 Änderung
 Erstfassung
@@ -271,6 +274,7 @@ geändert
 geändert
 Name und Inhalt
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -302,11 +306,12 @@ Amtsblatt
 38/2013
 40/2015
 40/2016
+6/2018
 
 5
 
 613.11
-Anhang1)
+Anhang
 1. Mindestausstattung ab Beitragsjahr 2014
 (§ 4 Finanzausgleichsgesetz; FAG)
 Die Mindestausstattung nach § 4 FAG wird auf 82 % belassen.
@@ -338,10 +343,8 @@ Abschöpfung in % der Überschreitung des Durchschnitts
 
 Massgebend ist der Durchschnitt der Steuerkraft der letzten drei Jahre. Die Steuerkräfte werden in den Berechnungstabellen gerundet ausgewiesen. Die Berechnungen
 basieren indessen auf den effektiven (ungerundeten) Werten.
-Die kantonalen Zentren werden wie die übrigen Gemeinden behandelt: Der Abschöpfungssatz wird ausgehend von der effektiven (unbereinigten) Steuerkraft berechnet, d.h. die Abgeltung für die Zentrumsfunktion in Form einer Reduktion der
-Steuerkraft wirkt sich lediglich auf den Abschöpfungsbetrag aus.
-
-1) Fassung gemäss RRB vom 4. Oktober 2016, in Kraft gesetzt auf den 1. Januar 2017.
+Die kantonalen Zentren werden wie die übrigen Gemeinden behandelt: Der Abschöpfungssatz wird ausgehend von der effektiven (unbereinigten) Steuerkraft berechnet, das heisst die Abgeltung für die Zentrumsfunktion in Form einer Reduktion
+der Steuerkraft wirkt sich lediglich auf den Abschöpfungsbetrag aus.
 
 1
 
@@ -478,6 +481,7 @@ Durchschnitt
 235
 240
 245
+250
 
 Index
 1.0
@@ -506,6 +510,7 @@ Index
 12.5
 13.0
 13.5
+14.0
 
 zusätzlicher
 Punktwert
@@ -535,6 +540,7 @@ Punktwert
 7
 7
 7
+8
 
 Bewertung in
 Fr./Einwohner
@@ -564,42 +570,148 @@ Fr./Einwohner
 124
 131
 138
+146
 
 613.11
 ab
 
-250
 255
 260
 265
 270
+275
+280
+285
+290
+295
+300
+305
+310
+315
+320
+325
+330
+335
+340
+345
+350
+355
+360
+365
+370
+375
+380
+385
+390
+395
+400
 
-14.0
 14.5
 15.0
 15.5
 16.0
+16.5
+17.0
+17.5
+18.0
+18.5
+19.0
+19.5
+20.0
+20.5
+21.0
+21.5
+22.0
+22.5
+23.0
+23.5
+24.0
+24.5
+25.0
+25.5
+26.0
+26.5
+27.0
+27.5
+28.0
+28.5
+29.0
 
-8
 8
 9
 9
 10
+10
+10
+10
+10
+10
+10
+10
+10
+10
+10
+10
+5
+5
+5
+5
+5
+5
+5
+5
+5
+5
+5
+5
+5
+5
+5
 
-146
 154
 163
 172
 182
+192
+202
+212
+222
+232
+242
+252
+262
+272
+282
+292
+297
+302
+307
+312
+317
+322
+327
+332
+337
+342
+347
+352
+357
+362
+367
 
 Die den Prozentsätzen entsprechenden Sozialhilfekosten pro Einwohner werden
 jährlich aufgrund der aktuellen Zahlen auf zwei Kommastellen berechnet in den
 Index für die Berechnung der aktuellen Beiträge aufgenommen.
 
+5
+
+613.11
 6. Index für Verzichtsausgleich (§ 2 Absatz 3 FAG)
 
 bis
 ab
+
+6
 
 Steuerfuss
 Durchschnitt von drei Jahren
@@ -628,5 +740,3 @@ Beitrag Verzichtsausgleich in %
 90
 95
 100
-
-5
