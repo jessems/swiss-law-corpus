@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.402"
 title: "Verordnung über das Pfarramt in der Landeskirche"
 lang: "de"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/134135/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/134140/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23985"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ A. Grundlagen
 § 4. 1 §§ 5–24 sind anwendbar auf die Wahl von Pfarrerinnen und Geltungsbereich
 Pfarrern auf eine ordentliche, gemeindeeigene oder Ergänzungspfarrstelle.
 
-1. 10. 16 - 94
+1. 1. 18 - 99
 
 1
 
@@ -124,7 +124,7 @@ kann stattdessen die Zahl der zugewählten Mitglieder der Pfarrwahlkommission he
 § 13. 1 Die Pfarrwahlkommission konstituiert sich mit Ausnahme d. Konstituierung
 der Präsidentin oder des Präsidenten auf dessen oder deren Einladung
 selber.
-1. 10. 16 - 94
+1. 1. 18 - 99
 
 3
 
@@ -211,7 +211,7 @@ Sie können mit Ja oder Nein antworten oder sich der Stimme enthalten. Stimmen f
 und die Wiederholung des gleichen Namens sind ungültig. Die vorgeschlagene Person ist gewählt, wenn sie mehr Ja-Stimmen als NeinStimmen erhalten hat.
 4 Die Kirchenpflege veröffentlicht das Ergebnis der Wahl mit einer
 Rechtsmittelbelehrung im amtlichen Publikationsorgan der Kirchgemeinde.
-1. 10. 16 - 94
+1. 1. 18 - 99
 
 5
 
@@ -299,7 +299,7 @@ b. die rechtskräftig erfolgte Wahl in der betreffenden Kirchgemeinde
 oder die rechtskräftige Anstellung in einem pfarramtlichen Dienst
 der betreffenden Institution, für die gemäss §§ 25–27 die Wählbarkeit erteilt wurde.
 
-1. 10. 16 - 94
+1. 1. 18 - 99
 
 7
 
@@ -386,7 +386,7 @@ zuständigen Stellen des Konkordats betreffend die gemeinsame Ausbildung der eva
 Zulassung zum Kirchendienst. Der Kirchenrat kann die Aufgaben der
 Stelle gemäss Abs. 1 ganz oder teilweise dem Konkordat übertragen.
 
-1. 10. 16 - 94
+1. 1. 18 - 99
 
 9
 
@@ -441,9 +441,7 @@ Verordnung über das Pfarramt in der Landeskirche
 
 181.402
 
-f.
-
-Bestehen des Ekklesiologisch-praktischen Semesters gemäss dem
+f. Bestehen des Ekklesiologisch-praktischen Semesters gemäss dem
 Konkordat betreffend die gemeinsame Ausbildung der evangelischreformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum
 Kirchendienst10 oder Nachweis von gleichwertigen Leistungen,
 g. Bestehen einer Eignungsabklärung.
@@ -477,7 +475,7 @@ und Bewerber mit deren Einverständnis weitere Auskünfte und Referenzen ein.
 § 37. 1 Der Kirchenrat teilt seinen Entscheid den Bewerberinnen Entscheid
 und Bewerbern schriftlich begründet und mit einer Rechtsmittelbelehrung versehen mit.
 
-1. 10. 16 - 94
+1. 1. 18 - 99
 
 11
 
@@ -559,7 +557,7 @@ der Gottesdienstordnung, des Diakoniekonzepts und des Religionspädagogischen Ge
 Kolloquium zusätzlich:
 a. eine Probepredigt,
 b. eine Probelektion im Bereich der verbindlichen religionspädagogischen Module.
-1. 10. 16 - 94
+1. 1. 18 - 99
 
 13
 
@@ -644,7 +642,7 @@ Basel oder Bern oder an einer universitären Hochschule, deren
 Studienordnung vom Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer
 und ihre Zulassung zum Kirchendienst10 als gleichwertig anerkannt
 ist,
-1. 10. 16 - 94
+1. 1. 18 - 99
 
 15
 
@@ -733,7 +731,7 @@ B. Verfahren
 § 56. 1 Die Pfarrwahlkommission oder die Kirchenpflege im Ver- Pfarrwahlfahren ohne Pfarrwahlkommission gemäss § 23 fasst zuhanden der kommission und
 Kirchgemeindeversammlung Beschluss über die Aufteilung der Pfarr- Kirchenpflege
 stelle und setzt die Stellenpensen der für die aufgeteilte Pfarrstelle vorgeschlagenen Personen im Einvernehmen mit diesen fest.
-1. 10. 16 - 94
+1. 1. 18 - 99
 
 17
 
@@ -820,7 +818,7 @@ der Aufgaben und Amtspflichten gemäss Abs. 1 nicht beeinträchtigen.
 § 63. 1 Die Stellvertretung von Pfarrerinnen und Pfarrern in auf- Stellvertretung
 geteilten Pfarrstellen richtet sich nach § 89 Abs. 2 PVO.
 
-1. 10. 16 - 94
+1. 1. 18 - 99
 
 19
 
@@ -903,7 +901,7 @@ Bedingungen weiter zu benutzen.
 so steht ihnen das Benutzungsrecht gemäss Abs. 1 während längstens
 sechs Monaten ab dem Zeitpunkt zu, in dem die Aufteilung der Pfarrstelle endet. Verzichten sie von sich aus auf die Übernahme der Stellvertretung, so endet das Benutzungsrecht gemäss § 64 Abs. 3 in dem Zeitpunkt, in dem sie ihren Dienst in der aufgeteilten Pfarrstelle beenden.
 
-1. 10. 16 - 94
+1. 1. 18 - 99
 
 21
 
@@ -987,7 +985,7 @@ sind und in einem bestimmten Umfang Bereitschaftsdienst leisten oder
 im Rahmen der Notfallseelsorge besondere Aufgaben wahrnehmen,
 erhalten eine Funktionszulage. Der Kirchenrat regelt die Einzelheiten.
 
-1. 10. 16 - 94
+1. 1. 18 - 99
 
 23
 
@@ -1004,23 +1002,26 @@ Entschädigungen für die Erfüllung von Aufgaben gemäss § 73 lit. a und f.
 Begriff
 
 § 76. 1 Sind Pfarrerinnen und Pfarrer kurzzeitig an der Ausübung
-der pfarramtlichen Aufgaben verhindert und ist eine gegenseitige Stellvertretung gemäss § 89 Abs. 2 PVO sowie §§ 88 Abs. 1 und 88 a Abs. 1
-und 2 VVO PVO nicht möglich, so ersuchen sie den Kirchenrat um
-eine Einzelvertretung.16
+der pfarramtlichen Aufgaben verhindert und ist eine gegenseitige Stellvertretung gemäss § 89 Abs. 2 PVO und §§ 88 Abs. 1, 88 a Abs. 1 und 2
+sowie 157 a Abs. 1 VVO PVO nicht möglich, so ersuchen sie den Kirchenrat um eine Einzelvertretung.17
 2 Die Einzelvertretung erfolgt als Übernahme eines einzelnen Gottesdienstes oder einer anderen pfarramtlichen Aufgabe im Einzelfall
 oder als Amtswochenvertretung.
 3 Eine Einzelvertretung wird insbesondere zur Verfügung gestellt
 bei Verhinderung wegen:
 a. Ferien,
-b. bezahltem Urlaub gemäss § 69 Abs. 2 PVO und §§ 92–99 VVO PVO,
+b. bezahltem Urlaub gemäss § 69 Abs. 2 PVO und §§ 92–99 VVO
+PVO,
 c. Abordnung gemäss § 103 VVO PVO,
 d. Vaterschaftsurlaub gemäss § 105 VVO PVO,
 e. Militär-, Bevölkerungsschutz- und Zivildienstleistung,
-f. Krankheit und Unfall,
+f.
+Krankheit und Unfall,
 g. Bezug eines Freisonntags gemäss § 132 Abs. 1–3 VVO PVO,
-h. Fort- und Weiterbildung gemäss § 163 VVO PVO,
-i. Retraite des Pfarrkapitels,
-j. Veranstaltungen der Kirchgemeinde.
+h.17 Weiterbildung gemäss § 155 Abs. 1 VVO PVO,
+i.
+Retraite des Pfarrkapitels,
+j.
+Veranstaltungen der Kirchgemeinde.
 
 Dauer
 
@@ -1035,39 +1036,32 @@ Amtswochenvertretung
 § 78. Ist eine Einzelvertretung ununterbrochen für mindestens
 fünf Tage erforderlich, so erfolgt sie als Amtswochenvertretung.
 
-Entschädigung
-
-§ 79. 1 Pfarrerinnen und Pfarrer, die eine Einzelvertretung leisten,
-erhalten eine Tagespauschale und die Reisekosten vergütet.
-
 24
 
 Verordnung über das Pfarramt in der Landeskirche
 
 181.402
 
+§ 79.17 1 Pfarrerinnen und Pfarrer, die eine Einzelvertretung leis- Entschädigung
+ten, erhalten eine Pauschalentschädigung.
 2 Nehmen sie eine Amtswochenvertretung wahr, so wird ihnen für
 die Tage der Amtswochenvertretung, an denen sie keinen Gottesdienst
 halten und keine andere pfarramtliche Aufgabe ausüben, ein Amtswochengeld ausgerichtet.
-3 Der Kirchenrat setzt die Tagespauschale fest. Das Amtswochengeld beträgt einen Fünftel der Tagespauschale.
-4 Als Reisekosten werden Billette zweiter Klasse für die Benützung
-öffentlicher Verkehrsmittel zwischen dem Wohnort und dem Ort, an dem
-die Einzelvertretung geleistet wird, zur vollen Taxe vergütet.
-
+3 Der Kirchenrat setzt die Entschädigungen gemäss Abs. 1 und 2 fest.
+4 Als Reisekosten wird eine Tageskarte zweiter Klasse für alle Zonen des Zürcher Verkehrsverbundes zur vollen Taxe vergütet.
 § 80. 1 Die Landeskirche übernimmt die Kosten einer Einzelver- Kostentragung
-tretung bei:
+tretung bei:17
 a. Ferien gemäss § 88 Abs. 3 VVO PVO, soweit es sich um eine Kirchgemeinde mit nur einer Pfarrstelle handelt,
 b. bezahltem Urlaub gemäss §§ 92–99 VVO PVO,
 c. Abordnung gemäss § 103 VVO PVO,
 d. Vaterschaftsurlaub gemäss § 105 VVO PVO,
 e. Militär-, Bevölkerungsschutz- und Zivildienstleistung,
 f. Krankheit und Unfall,
-g. Fort- und Weiterbildung gemäss § 163 VVO PVO,
-h. Retraiten des Pfarrkapitels, sofern der Kirchenrat die Teilnahme
+g. Retraiten des Pfarrkapitels, sofern der Kirchenrat die Teilnahme
 an diesen als verbindlich erklärt,
-i. Dekaninnen und Dekanen im Rahmen der Entlastung gemäss
+h. Dekaninnen und Dekanen im Rahmen der Entlastung gemäss
 § 123,
-j. Verhinderung von Vizedekaninnen und Vizedekanen wegen Inanspruchnahme durch ihr Amt.
+i. Verhinderung von Vizedekaninnen und Vizedekanen wegen Inanspruchnahme durch ihr Amt.
 2 Im Übrigen trägt die Kirchgemeinde, die eine Einzelvertretung in
 Anspruch nimmt, die Kosten dieser Einzelvertretung.15
 
@@ -1078,7 +1072,7 @@ Stufe 1 der massgebenden Lohnklasse gemäss Anhang 3 VVO PVO.
 2 Die Anrechnung von nutzbarer Erfahrung richtet sich nach
 §§ 82–85.
 
-1. 10. 16 - 94
+1. 1. 18 - 99
 
 25
 
@@ -1160,6 +1154,7 @@ Zusatzausbildung in der Lohnklasse 16 gemäss Anhang 3 VVO PVO
 eingereiht.
 2 Die Einreihung in der Lohnklasse 17 gemäss Anhang 3 VVO PVO
 erfolgt auf Beginn des ersten Monats nach Erwerb der Zusatzausbildung.
+
 B. Stellvertreterinnen und Stellvertreter
 § 88. Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Lohnklasse 15
 Stellvertreter gemäss Art. 121 Abs. 1 KO tätig sind, werden in der
@@ -1174,7 +1169,7 @@ Lohnklasse 16 gemäss Anhang 3 VVO PVO eingereiht bei:
 a. Stellvertretung in einer Kirchgemeinde mit nur einer Pfarrstelle,
 b. Stellvertretung von mehr als sechs Monaten Dauer,
 
-1. 10. 16 - 94
+1. 1. 18 - 99
 
 27
 
@@ -1260,7 +1255,7 @@ Verfügung zu stellenden Wohnräume können deren persönliche Verhältnisse ber
 aus einem Raum bestehen.
 § 95. 1 Zum Pfarrhaus oder zur Pfarrwohnung gehört mindestens Abstellplätze
 ein Autoabstellplatz.
-1. 10. 16 - 94
+1. 1. 18 - 99
 
 29
 
@@ -1345,7 +1340,7 @@ gemäss § 100 Abs. 2 geregelt, so bedürfen die unentgeltliche Überlassung und
 Autoabstellplätze oder einzelner Räume einer Bewilligung durch die
 Kirchenpflege.
 
-1. 10. 16 - 94
+1. 1. 18 - 99
 
 31
 
@@ -1436,7 +1431,7 @@ Raum ganz abgestellt werden.
 gängige Haustiere handelt, die Nachbarschaft nicht belästigt wird und
 keine anderen wichtigen Gründe dagegensprechen. Im Übrigen entscheidet die Kirchenpflege.
 
-1. 10. 16 - 94
+1. 1. 18 - 99
 
 33
 
@@ -1527,7 +1522,7 @@ bei der Rückgabe des Pfarrhauses oder der Pfarrwohnung.
 so trägt die Kirchgemeinde den 3000 Franken übersteigenden Teil der
 Heizkosten.
 
-1. 10. 16 - 94
+1. 1. 18 - 99
 
 35
 
@@ -1616,7 +1611,7 @@ und Vorrichtungen vorgängig eine Bewilligung der Kirchenpflege.
 des Ersatzes der von ihnen getätigten Erneuerungen und Änderungen
 selber.
 
-1. 10. 16 - 94
+1. 1. 18 - 99
 
 37
 
@@ -1700,7 +1695,7 @@ c. 7500 Franken in den Pfarrkapiteln Winterthur und Zürich.
 3 Dekaninnen und Dekane erhalten die Funktionszulage für die
 Dauer der Ausübung ihres Amtes. Sie wird pro Kalenderjahr ausgerichtet.
 
-1. 10. 16 - 94
+1. 1. 18 - 99
 
 39
 
@@ -1784,7 +1779,7 @@ den mit weniger als 1000 Mitgliedern werden erstmals auf Beginn der
 Amtsdauer 2016–2020 der Pfarrerinnen und Pfarrer gemäss §§ 70 und 71
 festgesetzt.
 
-1. 10. 16 - 94
+1. 1. 18 - 99
 
 41
 
@@ -1811,7 +1806,7 @@ Aufhebung
 bisherigen
 Rechts
 
-§ 136. 1 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
+§ 136. Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 a. Verordnung über die Neuwahl von Pfarrern vom 1. Dezember 1976,
 b. Satzungen für Kolloquien vom 18. August 1982,
 c. Verordnung zur Regelung der Fortbildung von Pfarrern und Pfarrerinnen vom 24. Oktober 1984,
@@ -1868,8 +1863,10 @@ seit 1. September 2016.
 seit 1. September 2016.
 16 Fassung gemäss B vom 1. Juni 2016 (OS 71, 277; ABl 2016-06-10). In Kraft seit
 1. September 2016.
+17 Fassung gemäss B vom 20. September 2017 (OS 72, 615; ABl 2017-10-06). In
+Kraft seit 1. Januar 2018.
 2
 
-1. 10. 16 - 94
+1. 1. 18 - 99
 
 43
