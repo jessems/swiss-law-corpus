@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.900"
 title: "Gesetz über die Psychiatrischen Dienste Graubünden"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/45653/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/45658/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8518"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.900
 
 Legge sui Servizi psichiatrici dei Grigioni
-del 23 ottobre 2012 (stato 1 gennaio 2013)
+del 23 ottobre 2012 (stato 1 gennaio 2018)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visto l'art. 87 della Costituzione cantonale2),
@@ -32,9 +32,9 @@ La denominazione "Servizi psichiatrici dei Grigioni" è riferita a un istituto a
 Art. 3
 Mandato
 1
-I Servizi psichiatrici dei Grigioni garantiscono un'assistenza psichiatrica sicura, efficace, riferita ai pazienti, moderna ed efficiente per adulti e, in via sussidiaria per
-adolescenti e bambini nel Cantone, a livello stazionario e, in via complementare, a
-livello ambulatoriale, con pari opportunità di accedere alle prestazioni.
+I Servizi psichiatrici dei Grigioni garantiscono un'assistenza psichiatrica sicura, efficace, riferita ai pazienti, moderna ed efficiente per adulti, adolescenti e bambini nel
+Cantone, a livello stazionario e, in via complementare, a livello ambulatoriale, con
+pari opportunità di accedere alle prestazioni. *
 2
 A questo scopo gestiscono cliniche psichiatriche, posti abitativi, lavorativi e in
 strutture diurne protetti per persone con disabilità psichica e forniscono un servizio
@@ -267,37 +267,45 @@ Posta in vigore con DG dell'11 febbraio 2013 con effetto retroattivo al 1° genn
 Tabella modifiche - Secondo decisione
 Decisione
 23.10.2012
+30.08.2017
 
 6
 
 Entrata in vigore
 01.01.2013
+01.01.2018
 
 Elemento
 atto normativo
+Art. 3 cpv. 1
 
 Cambiamento
 prima versione
+modifica
 
 Rimando AGS
--
+2017-050
 
 500.900
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 3 cpv. 1
 
 Decisione
 23.10.2012
+30.08.2017
 
 Entrata in vigore
 01.01.2013
+01.01.2018
 
 Cambiamento
 prima versione
+modifica
 
 Rimando AGS
--
+2017-050
 
 7

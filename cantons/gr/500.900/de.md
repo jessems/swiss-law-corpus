@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.900"
 title: "Gesetz über die Psychiatrischen Dienste Graubünden"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/45653/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/45658/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8518"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.900
 
 Gesetz über die Psychiatrischen Dienste Graubünden
-Vom 23. Oktober 2012 (Stand 1. Januar 2013)
+Vom 23. Oktober 2012 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 87 der Kantonsverfassung2),
@@ -28,14 +28,12 @@ Dienste Graubünden.
 Art. 2
 Rechtsform, Name und Sitz
 1
-Unter der Bezeichnung "Psychiatrische Dienste Graubünden" besteht eine
-selbstständige Anstalt des kantonalen öffentlichen Rechts mit Sitz in Chur.
+Unter der Bezeichnung "Psychiatrische Dienste Graubünden" besteht eine selbstständige Anstalt des kantonalen öffentlichen Rechts mit Sitz in Chur.
 Art. 3
 Auftrag
 1
 Die Psychiatrischen Dienste Graubünden stellen stationär und ergänzend ambulant
-eine sichere, wirksame, patientenbezogene, zeitgerechte und effiziente psychiatrische Versorgung der Erwachsenen und subsidiär der Jugendlichen und Kinder im
-Kanton mit chancengleichem Zugang zu den Leistungen sicher.
+eine sichere, wirksame, patientenbezogene, zeitgerechte und effiziente psychiatrische Versorgung der Erwachsenen, Jugendlichen und Kinder im Kanton mit chancengleichem Zugang zu den Leistungen sicher. *
 2
 Sie führen dazu psychiatrische Kliniken, geschützte Wohn-, Arbeits- und Tages strukturplätze für Menschen mit psychischer Behinderung und erbringen den Konsiliardienst für die öffentlichen Spitäler im Kanton.
 
@@ -54,8 +52,8 @@ Seite 535
 500.900
 3
 
-Sie bieten Aus- und Weiterbildungsplätze für Assistenzärztinnen und -ärzte, für Berufe der Gesundheits- und Krankenpflege, für andere Berufe des Gesundheitswesens
-wie auch für sozialpädagogische Berufe an.
+Sie bieten Aus- und Weiterbildungsplätze für Assistenzärztinnen und -ärzte, für
+Berufe der Gesundheits- und Krankenpflege, für andere Berufe des Gesundheitswesens wie auch für sozialpädagogische Berufe an.
 4
 Die Psychiatrischen Dienste Graubünden können mit weiteren Aufgaben betraut
 werden.
@@ -178,8 +176,7 @@ Entgelte für Dienstleistungen;
 b)
 Beiträge der Krankenversicherer und der Kantone gemäss Krankenversicherungs- und Krankenpflegegesetzgebung;
 c)
-Beiträge der Kantone und die Kostenbeteiligung der betreuten Personen
-gemäss Behindertenintegrationsgesetzgebung;
+Beiträge der Kantone und die Kostenbeteiligung der betreuten Personen gemäss Behindertenintegrationsgesetzgebung;
 d)
 Beiträge des Kantons in seiner Eigenschaft als Träger der Psychiatrischen
 Dienste Graubünden;
@@ -263,37 +260,45 @@ Mit RB vom 11. Februar 2013 rückwirkend auf den 1. Januar 2013 in Kraft gesetzt
 Änderungstabelle - Nach Beschluss
 Beschluss
 23.10.2012
+30.08.2017
 
 6
 
 Inkrafttreten
 01.01.2013
+01.01.2018
 
 Element
 Erlass
+Art. 3 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 AGS Fundstelle
--
+2017-050
 
 500.900
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 3 Abs. 1
 
 Beschluss
 23.10.2012
+30.08.2017
 
 Inkrafttreten
 01.01.2013
+01.01.2018
 
 Änderung
 Erstfassung
+geändert
 
 AGS Fundstelle
--
+2017-050
 
 7
