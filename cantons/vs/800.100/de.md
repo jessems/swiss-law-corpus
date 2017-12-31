@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "800.100"
 title: "Verordnung über das Spital Wallis"
 lang: "de"
-version: "2015-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/800.100/versions/1122/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/800.100/versions/2420/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19533"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Spital Wallis
 
-vom 01.10.2014 (Stand 01.01.2015)
+vom 01.10.2014 (Stand 01.01.2018)
 
 Der Staatsrat des Kantons Wallis
 
@@ -53,7 +53,7 @@ verordnet:
 
 ###### Art. 4 Kaderärztinnen und Kaderärzte: maximal zugelassene Besoldungen
 
-<sup>1</sup> Die Gesamtbesoldung für Kaderärzte für alle Tätigkeiten, unter Einschluss der Privat- oder Halbprivatabteilung, sowie der Oberärzte und Assistenzärzte darf 19 Prozent der Lohnmasse, einschliesslich der Soziallasten, nicht übersteigen. In der Gesamtbesoldung für Kaderärzte und in der Lohnmasse sind die von Dritten erbrachten Leistungen inbegriffen. Eine Richtlinie des Departements präzisiert die Berechnungsmodalitäten.
+<sup>1</sup> Die Gesamtbesoldung für Kaderärzte für alle Tätigkeiten, unter Einschluss der Privat- oder Halbprivatabteilung, sowie der Oberärzte und Assistenzärzte darf 22 Prozent der Lohnmasse, einschliesslich der Soziallasten, nicht übersteigen. In der Gesamtbesoldung für Kaderärzte und in der Lohnmasse sind die von Dritten erbrachten Leistungen inbegriffen. Eine Richtlinie des Departements präzisiert die Berechnungsmodalitäten. \*
 
 <sup>2</sup> Spital Wallis legt eine Gehaltshöchstgrenze für Kaderärztinnen und Kaderärzte fest, die dem Staatsrat zur Genehmigung vorgelegt wird.
 
@@ -216,9 +216,11 @@ CSW BO/Abl. 39/2014, 41/2014
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 01.10.2014 | 01.01.2015 | Erlass | Erstfassung | BO/Abl. 39/2014, 41/2014 |
+| 21.03.2018 | 01.01.2018 | Art. 4 Abs. 1 | geändert | BO/Abl. 13/2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 01.10.2014 | 01.01.2015 | Erstfassung | BO/Abl. 39/2014, 41/2014 |
+| Art. 4 Abs. 1 | 21.03.2018 | 01.01.2018 | geändert | BO/Abl. 13/2018 |
