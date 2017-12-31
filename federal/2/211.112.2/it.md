@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Ordinanza del 28 aprile 2004 sullo stato civile (OSC)"
 short: "OSC"
 lang: "it"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20170701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20170701-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sullo stato civile
 211.112.2
 
 (OSC)
-del 28 aprile 2004 (Stato 1° luglio 2017)
+del 28 aprile 2004 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 40, 43a, 44 capoverso 2, 45a capoverso 3, 48, 103 e, titolo finale,
@@ -1893,7 +1893,7 @@ l’acquisto e la perdita della cittadinanza svizzera;
 c.112 il cambiamento del nome (art. 30 cpv. 1 CC);
 d. 113 il cambiamento del cognome con cambiamento del diritto di cittadinanza e
 di attinenza (art. 271 cpv. 2 CC);
-e.114 l’accertamento della cittadinanza (art. 49 cpv. 1 della L del 29 set. 1952115
+e.114 l’accertamento della cittadinanza (art. 43 cpv. 1 della L del 20 giu. 2014115
 sulla cittadinanza).
 Art. 42
 
@@ -1930,10 +1930,10 @@ luogo in cui ha sede la prima istanza, le decisioni amministrative della Confede
 3 Se il diritto cantonale designa internamente un’altra autorità (art. 2), le comuni-
 
 cazioni sono da trasmettere direttamente a quest’ultima conformemente ai capoversi 1 e 2.
-
 112
 113
 114
+
 115
 116
 117
@@ -1943,7 +1943,9 @@ Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6463).
 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6463).
-Introdotta dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+Introdotta dal n. I dell’O del 4 giu. 2010 (RU 2010 3061). Nuovo testo giusta il
+n. II 4 dell’all. all’O del 17 giu. 2016 sulla cittadinanza, in vigore dal 1° gen. 2018
+(RU 2016 2577).
 RS 141.0
 Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6463).
