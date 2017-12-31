@@ -4,8 +4,8 @@ sr: "412.101.220.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/656"
 title: "Verordnung des SBFI vom 10. September 2015 über die berufliche Grundbildung Fachfrau/Fachmann Hauswirtschaft mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/656/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2015-656-20160101-de-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/656/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2015-656-20180101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Verordnung des SBFI<br>über die berufliche Grundbildung <br>Fachfrau/Fachmann Hauswirtschaft<br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 10. September 2015 (Stand am 1. Januar 2016)
+vom 10. September 2015 (Stand am 1. Januar 2018)
 
 | 79615 | Fachfrau/Fachmann Hauswirtschaft EFZ Gestionnaire en intendance CFC Impiegata/Impiegato d'economia domestica AFC |
 |---|---|
 
-Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI), <br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft (SECO),
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1] (BBG) <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV), und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-verordnet:
+verordnet:*[^4]*
 
 # 1. Abschnitt: Gegenstand und Dauer
 
@@ -105,24 +105,17 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 5
+###### Art. 5[^5]
 
 <sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
 <sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen vermittelt.
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-<sup>4</sup>
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
-In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden:
-
-- a. Arbeiten mit gesundheitsgefährdenden biologischen Agenzien, namentlich Mikroorganismen der Gruppen 3 und 4 nach der Verordnung vom 25. August 1999[^4] über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen;
-- b. Arbeiten mit gesundheitsgefährdenden chemischen Agenzien, die mit einem der folgenden R-Sätze nach der Chemikalienverordnung vom 18. Mai 2005[^5] versehen sind: R42 und R43;
-- c. Arbeiten mit Maschinen, Ausrüstungen oder Werkzeugen, die mit Unfallgefahren verbunden sind, von denen anzunehmen ist, dass Jugendliche sie wegen mangelnden Sicherheitsbewusstseins oder wegen mangelnder Erfahrung oder Ausbildung nicht erkennen oder nicht abwenden können;
-- d. Sortieren von Altmaterial, wie Papier und Karton, von ungereinigter und nicht desinfizierter Wäsche sowie von Haaren, Borsten und Fellen;
-
-<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 # 4. Abschnitt: Umfang der Bildung an den einzelnen Lernorten und Unterrichtssprache
 
@@ -206,12 +199,7 @@ Der Bildungsplan hat folgenden Inhalt:
   - 3. dem Anforderungsniveau des Berufes.
 - b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
 
-<sup>3</sup>
-
-Dem Bildungsplan angefügt sind:
-
-- a. das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle;
-- b. die begleitenden Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes.
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^7]
 
 # 6. Abschnitt: Mindestanforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
 
@@ -302,7 +290,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3. | Ausführen der Arbeiten im Wäschekreislauf | 45 Min. | 25 % |
 | 4. | Zusammenstellen, Zubereiten und Verteilen von Menus | 45 Min. | 25 % |
 
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -403,7 +391,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 24 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung des SBFI vom 20. Dezember 2004[^8] über die berufliche Grundbildung Fachfrau/Fachmann Hauswirtschaft mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+<sup>1</sup> Die Verordnung des SBFI vom 20. Dezember 2004[^9] über die berufliche Grundbildung Fachfrau/Fachmann Hauswirtschaft mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 <sup>2</sup> Die Genehmigung des Bildungsplans Fachfrau/Fachmann Hauswirtschaft vom 20. Dezember 2004 wird widerrufen.
 
@@ -422,8 +410,9 @@ Sie hat insbesondere folgende Aufgaben:
 [^1]: SR 412.10
 [^2]: SR 412.101
 [^3]: SR 822.115
-[^4]: SR 832.321
-[^5]: SR 813.11
+[^4]: Fassung gemäss Ziff. I 6 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 6 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^6]: SR 412.101.241
-[^7]: SR 412.101.241
-[^8]: AS 2005 1097
+[^7]: Fassung gemäss Ziff. III 1 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^8]: SR 412.101.241
+[^9]: AS 2005 1097

@@ -4,8 +4,8 @@ sr: "412.101.220.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/656"
 title: "Ordinanza della SEFRI del 10 settembre 2015 sulla formazione professionale di base Impiegata/Impiegato d'economia domestica con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/656/20160101/it/xml/fedlex-data-admin-ch-eli-cc-2015-656-20160101-it-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/656/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2015-656-20180101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,16 +13,16 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Impiegata/Impiegato d’economia domestica<br>con attestato federale di capacità (AFC)
 
-del 10 settembre 2015 (Stato 1° gennaio 2016)
+del 10 settembre 2015 (Stato 1° gennaio 2018) (Stato 1° gennaio 2018)
 
 | 79615 | Impiegata/Impiegato d’economia domestica AFC Fachfrau/Fachmann Hauswirtschaft EFZ Gestionnaire en intendance CFC |
 |---|---|
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con la Segreteria di Stato dell’economia (SECO),
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge federale del 13 dicembre 2002[^1] sulla formazione professionale (LFPr), <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr), <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla <br>protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:
+ordina:*[^4]*
 
 # Sezione 1: Oggetto e durata
 
@@ -105,24 +105,17 @@ La formazione prevede, nei seguenti campi di competenze operative, le competenze
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 5
+###### Art. 5[^5]
 
-<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi) in questi tre settori.
+<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
+<sup>2</sup> Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
 
 <sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-<sup>4</sup>
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
-In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività qui di seguito elencate:
-
-- a. lavori che espongono i giovani ad agenti biologici pericolosi per la salute, segnatamente microorganismi dei gruppi 3 e 4 ai sensi dell’ordinanza del 25 agosto 1999[^4] sulla protezione dei lavoratori dal pericolo derivante da microorganismi;
-- b. lavori che espongono i giovani ad agenti chimici pericolosi per la salute contrassegnati con una delle seguenti frasi R secondo l’ordinanza del 18 maggio 2005[^5] sui prodotti chimici: R42 e R43;
-- c. lavori con macchine, equipaggiamenti o attrezzi che comportano rischi di infortuni che presumibilmente i giovani, per scarsa consapevolezza della sicurezza o per scarsa esperienza o formazione, non possono riconoscere o evitare;
-- d. cernita di materiale vecchio, come carte e cartoni, e di biancheria sporca e non disinfettata, di crini, di setole e di pelli.
-
-<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone vengano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate nel piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
+<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
 # Sezione 4: Durata della formazione in ciascun luogo di formazione e lingua d’insegnamento
 
@@ -206,12 +199,7 @@ Il piano di formazione:
   - 3. il livello richiesto per la professione;
 - b. riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo di formazione.
 
-<sup>3</sup>
-
-Al piano di formazione sono allegati:
-
-- a. l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione;
-- b. le misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^7]
 
 # Sezione 6: Requisiti minimi per i formatori e numero massimo di persone in formazione in azienda
 
@@ -301,7 +289,7 @@ Nella procedura di qualificazione con esame finale vengono esaminate, nel modo i
 | 3. | Svolgimento delle attività del circuito biancheria | 45 min. | 25 % |
 | 4. | Composizione, preparazione e distribuzione dei menù | 45 min. | 25 % |
 
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -402,7 +390,7 @@ Essa svolge in particolare i seguenti compiti:
 
 ###### Art. 24 Abrogazione di altri atti normativi
 
-<sup>1</sup> È abrogata l’ordinanza della SEFRI del 20 dicembre 2004[^8] sulla formazione professionale di base Impiegato di economia domestica con attestato federale di capacità (AFC).
+<sup>1</sup> È abrogata l’ordinanza della SEFRI del 20 dicembre 2004[^9] sulla formazione professionale di base Impiegato di economia domestica con attestato federale di capacità (AFC).
 
 <sup>2</sup> È revocata l’approvazione del piano di formazione del 20 dicembre 2004 Impiegato di economia domestica AFC.
 
@@ -421,8 +409,9 @@ Essa svolge in particolare i seguenti compiti:
 [^1]: RS 412.10
 [^2]: RS 412.101
 [^3]: RS 822.115
-[^4]: RS 832.321
-[^5]: RS 813.11
+[^4]: Nuovo testo giusta il n. I 6 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta il n. II 6 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^6]: RS 412.101.241
-[^7]: RS 412.101.241
-[^8]: RU 2005 1097
+[^7]: Nuovo testo giusta il n. III 1 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^8]: RS 412.101.241
+[^9]: RU 2005 1097
