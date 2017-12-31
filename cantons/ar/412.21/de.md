@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "412.21"
 title: "Verordnung über die Anstellung der Lehrenden an den Volksschulen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/7902/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/7904/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2166"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die Anstellung der Lehrenden an den
 Volksschulen
 (Anstellungsverordnung Volksschule)
-vom 2. Juni 2008 (Stand 1. Januar 2016)
+vom 2. Juni 2008 (Stand 1. Januar 2017)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 30 des Gesetzes vom 24. September 2000 über Schule und
@@ -105,7 +105,7 @@ Beendigung des Arbeitsverhältnisses
 Das Arbeitsverhältnis endet:
 
 a)
-b)
+b) *
 c)
 d)
 e)
@@ -113,7 +113,7 @@ f)
 g)
 
 mit Erreichen des ordentlichen Rentenalters;
-mit der vorzeitigen Pensionierung;
+…
 durch Aufhebung im gegenseitigen Einvernehmen;
 bei vollständiger Invalidität der oder des Lehrenden;
 mit Ablauf der vereinbarten Dauer;
@@ -294,9 +294,8 @@ Kommt keine Einigung zustande, kann jede Partei die einseitige Änderung
 des Arbeitsverhältnisses beantragen (Änderungskündigung). Die Änderungskündigung richtet sich nach Art. 6 ff.
 3
 
-Der geänderte Arbeitsvertrag tritt spätestens mit Ablauf der Kündigungsfrist
-in Kraft, sofern er nicht innert 30 Kalendertagen nach Erhalt der Kündigung
-abgelehnt wird. Auf diese Vorschrift ist ausdrücklich hinzuweisen.
+…*
+
 Art. 12
 
 Grundloses Nichtantreten oder Verlassen des Arbeitsplatzes
@@ -334,22 +333,11 @@ Art. 14
 Das Arbeitsverhältnis endet ohne Kündigung auf Ende des Monats, in welchem das ordentliche Rentenalter nach dem Bundesgesetz über die Altersund Hinterlassenenversicherung1) erreicht wird.
 2
 
-Lehrende können im Einvernehmen mit dem Arbeitgeber das Arbeitsverhältnis bis zum Ende des Semesters weiterführen, in dem sie ordentlicherweise pensioniert werden.
-Art. 15
+In begründeten Fällen kann das Arbeitsverhältnis im gegenseitigen Einvernehmen vertraglich bis zum vollendeten 70. Altersjahr verlängert werden. *
+Art. 15 *
 
-Vorzeitige Pensionierung
+…
 
-1
-
-Die vorzeitige Pensionierung ist ab dem vollendeten 60. Altersjahr auf Gesuch der oder des Lehrenden auf Ende eines Schuljahres möglich.
-2
-
-Das Gesuch ist mindestens sechs Monate im Voraus beim Arbeitgeber einzureichen. Der Gemeinderat entscheidet nach Rücksprache mit der Schulkommission und der Schulleitung. Der Gemeinderat kann die Kompetenz an
-die Schulkommission oder die Schulleitung delegieren.
-3
-
-Die Leistungen richten sich nach der Verordnung über die Pensionskasse
-von Appenzell Ausserrhoden2).
 Art. 16
 
 Invalidität
@@ -358,20 +346,9 @@ Invalidität
 
 Das Arbeitsverhältnis endet bei vollständiger Invalidität der oder des Lehrenden ohne Kündigung mit Rechtskraft der IV-Verfügung.
 
-1)
-2)
-
-6
-
-AHVG (SR 831.10)
-bGS 142.213
-
-Ausserrhodische Gesetzessammlung
-
 III. Arbeitszeit
 Art. 17
 
-412.21
 (3.)
 
 Netto-Gesamtarbeitszeit
@@ -379,7 +356,18 @@ Netto-Gesamtarbeitszeit
 1
 
 Die jährliche Netto-Gesamtarbeitszeit der Lehrenden an öffentlichen Schulen beträgt bei vollem Pensum 1940 Stunden.
+
+1)
+
+6
+
+AHVG (SR 831.10)
+
+Ausserrhodische Gesetzessammlung
+
 Art. 18
+
+412.21
 
 Aufteilung der Arbeitszeit
 
@@ -387,7 +375,7 @@ Aufteilung der Arbeitszeit
 
 Die jährliche Netto-Gesamtarbeitszeit teilt sich für Lehrpersonen auf allen
 Stufen der Volksschule wie folgt auf die verschiedenen Aufgabenbereiche
-des Berufsauftrags gemäss Art. 28 Schulverordnung1) auf:
+des Berufsauftrags gemäss Art. 28 Schulverordnung2) auf:
 a)
 b)
 c)
@@ -431,8 +419,16 @@ die Rahmenbedingungen und Interessen der Schule.
 Zeitintensive Aufgaben, die über den Berufsauftrag hinausgehen, können
 auf der Basis einer schriftlichen Vereinbarung separat entschädigt werden.
 Die Schulkommission entscheidet auf Antrag der Schulleitung.
+6
 
-1)
+Lehrende können für Arbeitsbereiche ausserhalb des Unterrichtens zu
+durchschnittlich höchstens fünf Stunden Präsenz pro Woche und während
+den Schulferien für insgesamt höchstens zehn Tage pro Jahr verpflichtet
+werden. Für Weiterbildungen gilt ergänzend Art. 28. Die Schulleitung legt die
+Präsenzverpflichtung während den Schulferien fest und gibt diese jeweils
+am Anfang des Schuljahres bekannt.
+
+2)
 
 bGS 411.1
 
@@ -442,14 +438,6 @@ bGS 411.1
 
 Ausserrhodische Gesetzessammlung
 
-6
-
-Lehrende können für Arbeitsbereiche ausserhalb des Unterrichtens zu
-durchschnittlich höchstens fünf Stunden Präsenz pro Woche und während
-den Schulferien für insgesamt höchstens zehn Tage pro Jahr verpflichtet
-werden. Für Weiterbildungen gilt ergänzend Art. 28. Die Schulleitung legt die
-Präsenzverpflichtung während den Schulferien fest und gibt diese jeweils
-am Anfang des Schuljahres bekannt.
 7
 
 Für Lehrende mit Teilpensen werden die Abs. 1–6 sachgemäss angewendet. Die Präsenzpflicht gemäss Abs. 6 gilt auch für Teilpensen über 75%. Bei
@@ -487,14 +475,9 @@ durch Dritte mit Kostenfolgen, sind sie mit der Schulleitung abzusprechen.
 Die Schulleitung kann Beratungen bei den pädagogischen Fachstellen
 empfehlen oder anordnen. In solchen Fällen wird sie informiert, ob die Beratung stattgefunden hat.
 
-8
-
-Ausserrhodische Gesetzessammlung
-
 V. Besoldung
 Art. 21
 
-412.21
 (5.)
 
 Einreihung und Lohnklassen
@@ -506,11 +489,19 @@ Lohnkategorien gemäss Art. 22 eingereiht:
 1.
 2.
 
+8
+
 Kategorie I: Lehrpersonen der Primarstufe sowie Lehrpersonen im Kindergarten;
 Kategorie II:
 a)
 Lehrpersonen auf der Sekundarstufe I;
+
+Ausserrhodische Gesetzessammlung
+
 b)
+
+412.21
+
 Förderlehrpersonen aller Stufen mit Lehrdiplom in Schulischer
 Heilpädagogik und einem Stufendiplom.
 
@@ -582,23 +573,6 @@ B4
 
 116'094
 
-1)
-
-Stand per 1. Januar 2015 (RRB vom 9. Dezember 2014, gestützt auf Art. 22 Abs. 4;
-Abl. 2014, S. 1354)
-
-9
-
-412.21
-
-Ausserrhodische Gesetzessammlung
-
-Stufe
-
-I.
-
-II.
-
 B5
 
 95'729
@@ -646,6 +620,23 @@ C4
 106'531
 
 132'157
+
+1)
+
+Stand per 1. Januar 2015 (RRB vom 9. Dezember 2014, gestützt auf Art. 22 Abs. 4;
+Abl. 2014, S. 1354)
+
+9
+
+412.21
+
+Ausserrhodische Gesetzessammlung
+
+Stufe
+
+I.
+
+II.
 
 C5
 
@@ -718,13 +709,6 @@ Entwicklung der Lebenshaltungskosten anpassen.
 
 Der Gehaltsanspruch für das 1. Semester eines Schuljahres erstreckt sich
 vom 1. August bis zum 31. Januar, derjenige für das 2. Semester vom 1. Februar bis zum 31. Juli.
-
-10
-
-Ausserrhodische Gesetzessammlung
-
-412.21
-
 6
 
 Lehrende mit einer kantonalen Anerkennung der Ausbildung Schulische
@@ -744,7 +728,13 @@ Höhe der zu unterrichtenden Stufe.
 
 Ändern sich die Ausbildungsvoraussetzungen für einzelne Kategorien von
 Lehrenden wesentlich, kann der Regierungsrat die Besoldungen anpassen.
+10
+
+Ausserrhodische Gesetzessammlung
+
 Art. 23
+
+412.21
 
 Besoldungseinstufung
 
@@ -776,13 +766,6 @@ hauptberufliche Erwerbstätigkeit oder Kindererziehung in der Familie anrechenba
 Die Lehrenden werden im folgenden Kalenderjahr auf der nächsten Stufe
 der Klasse besoldet. Der Regierungsrat kann diesen Stufenanstieg ausnahmsweise aussetzen, wenn es die Finanzlage des Kantons oder der
 Gemeinden erfordert.
-
-11
-
-412.21
-
-Ausserrhodische Gesetzessammlung
-
 6
 
 Werden Lehrende auf der höchsten Stufe einer Klasse besoldet und erbringen sie gute Leistungen, werden sie im folgenden Kalenderjahr auf der tiefsten Stufe der nächsten Klasse besoldet. Die Schulleitung beurteilt die Leistung und stellt der Schulkommission Antrag betreffend Klassenwechsel. Der
@@ -803,12 +786,17 @@ Die individuelle Höhe des Dienstaltersgeschenkes bemisst sich nach dem
 durchschnittlichen Beschäftigungsgrad der letzten zehn Jahre.
 3
 
-Dienstaltersgeschenke werden nur an Lehrende in ungekündigter Stellung
-ausgerichtet.
+…*
+
 4
 
 Andere als die gesetzlich vorgesehenen Zulagen zu den Besoldungen dürfen nicht ausgerichtet werden. Ausgenommen sind Besoldungsabweichungen gemäss Art. 25 Abs. 1.
+11
+
+412.21
 Art. 25
+
+Ausserrhodische Gesetzessammlung
 
 Besoldungsabweichung
 
@@ -820,7 +808,7 @@ Stufenanstieg bewilligen.
 
 Der Gemeinderat kann im Rahmen des Budgetprozesses jährlich eine
 Summe für Anerkennungsprämien beschliessen. Diese darf maximal
-0.5 Prozent der Lohnsumme für alle Lehrenden des Arbeitgebers nicht übersteigen. Die Prämie beträgt maximal Fr. 2 000.- pro Jahr und Person.
+0.5 Prozent der Lohnsumme für alle Lehrenden des Arbeitgebers nicht übersteigen. Die Prämie beträgt maximal Fr. 3 000.- pro Jahr und Person. *
 3
 
 Erbringen Lehrende ungenügende Leistungen, können sie im folgenden
@@ -829,14 +817,9 @@ werden; die Schulkommission entscheidet auf Antrag der Schulleitung. In
 solchen Fällen sind Massnahmen zu treffen, um die Situation zu verbessern
 (Weiterbildung, Beratung).
 
-12
-
-Ausserrhodische Gesetzessammlung
-
 VI. Fort- und Weiterbildung
 Art. 26
 
-412.21
 (6.)
 
 Grundsätze
@@ -861,6 +844,8 @@ d)
 e)
 f)
 
+12
+
 in gemeinde- oder schulinternen Fort- und Weiterbildungen;
 durch individuelle Fort- und Weiterbildung in Kursen öffentlicher oder
 privater Anbieterinnen und Anbieter;
@@ -868,6 +853,10 @@ an Arbeitstagungen oder Kursen, welche die Schule oder das Departement Bildung u
 in der Intensivweiterbildung;
 an Veranstaltungen der Organisationen von Lehrenden;
 in der Mitarbeit an Projekten der Schulentwicklung oder in Arbeitsgruppen.
+
+Ausserrhodische Gesetzessammlung
+
+412.21
 
 4
 
@@ -889,12 +878,7 @@ auch einen Teil der Spesen selber zu tragen. *
 3
 
 Das Departement Bildung und Kultur kann Zusatz- oder Kaderausbildungen im Schulbereich mit Beiträgen unterstützen. *
-13
-
-412.21
 Art. 28
-
-Ausserrhodische Gesetzessammlung
 
 Angebote der Arbeitgeber
 
@@ -920,7 +904,13 @@ Die Angebote gemäss Art. 27 und 28 gelten grundsätzlich auch für Lehrende mit
 
 Bei der Verpflichtung zur Weiterbildung, bei der Bewilligung von freiwilligen
 Weiterbildungen und bei der Kostenbeteiligung der Lehrenden wird das Teilpensum angemessen berücksichtigt. Der Regierungsrat erlässt dazu Weisungen.
+
+13
+
+412.21
 Art. 30
+
+Ausserrhodische Gesetzessammlung
 
 Intensivweiterbildung
 a) Dauer, Programm, Zeitpunkt
@@ -947,13 +937,7 @@ den Zeitpunkt und stellt die Stellvertretung sicher.
 
 Das Programm der Intensivweiterbildung soll im Zusammenhang mit dem
 Berufsauftrag stehen. Der Regierungsrat erlässt Richtlinien zur Programmgestaltung.
-14
-
-Ausserrhodische Gesetzessammlung
-
 Art. 31
-
-412.21
 
 b) Kosten
 
@@ -977,7 +961,14 @@ Stelle innerhalb des Kantons, hat der neue Arbeitgeber dem früheren die Besoldu
 
 Der Regierungsrat regelt Einzelheiten zur Kostenbeteiligung der Lehrenden
 und der Kostenteilung unter den Arbeitgebern gemäss Abs. 3.
+
+14
+
+Ausserrhodische Gesetzessammlung
+
 Art. 32
+
+412.21
 
 Weiterbildungsveranstaltungen der Organisationen von Lehrenden
 
@@ -998,28 +989,19 @@ Familienzulagen
 1
 
 Die Familienzulagen richten sich nach dem Einführungsgesetz zum Bundesgesetz über die Familienzulagen1).
-
-1)
-
-EG zum FamZG (bGS 822.41)
-
-15
-
-412.21
 Art. 34
-
-Ausserrhodische Gesetzessammlung
 
 Pensionskasse
 
 1
 
-Der Beitritt zur Pensionskasse von Appenzell Ausserrhoden ist für alle der
-beruflichen Vorsorge unterstehenden Lehrenden obligatorisch. Über Ausnahmen entscheidet bei Lehrenden der Volksschulen der Gemeinden der
-Gemeinderat.
+Die der obligatorischen beruflichen Vorsorge unterstehenden Lehrenden
+sind bei der Pensionskasse AR versichert. Über Ausnahmen entscheidet der
+Gemeinderat. *
 2
 
-Die Verordnung über die Pensionskasse von Appenzell Ausserrhoden 1) regelt das Nähere.
+…*
+
 Art. 35
 
 Krankheit, Unfall
@@ -1037,6 +1019,17 @@ Der Arbeitgeber schliesst eine Krankentaggeldversicherung ab. Die Prämien werde
 
 Der Arbeitgeber versichert die Lehrenden gegen Unfall. Die Prämien der
 Berufsunfallversicherung trägt der Arbeitgeber. Die Prämien der Nichtberufsunfallversicherung tragen die Lehrenden.
+
+1)
+
+EG zum FamZG (bGS 822.41)
+
+15
+
+412.21
+
+Ausserrhodische Gesetzessammlung
+
 4
 
 Die Familienzulagen werden bis zur allfälligen Auflösung des Anstellungsverhältnisses voll ausbezahlt. Zulagen für ausserfamiliäre Kinderbetreuung
@@ -1049,19 +1042,9 @@ oder der Lehrende:
 a)
 b)
 
-1)
-
-16
-
 die Krankheit oder den Unfall absichtlich oder grobfahrlässig herbeiführte;
 sich bewusst einer aussergewöhnlichen Gefahr oder einem Wagnis
 aussetzte.
-
-bGS 142.231
-
-Ausserrhodische Gesetzessammlung
-
-412.21
 
 6
 
@@ -1089,14 +1072,22 @@ Tod
 Im Todesfall einer oder eines Lehrenden richtet der Arbeitgeber den Lohn
 während drei Monaten weiter aus und zwar an:
 a)
-b)
-c)
-
 die hinterbliebene Ehegattin oder den hinterbliebenen Ehegatten;
-hinterbliebene minderjährige Kinder, sofern keine Auszahlung nach
-lit. a erfolgt;
-hinterbliebene Personen in eingetragener Partnerschaft.1)
+b) * hinterbliebene Kinder, welche zum Anspruch auf Kinder- und Ausbildungszulagen nach dem Bundesgesetz über die Familienzulagen berechtigen, sofern keine Auszahlung nach lit. a und c erfolgt;
 
+16
+
+Ausserrhodische Gesetzessammlung
+
+412.21
+
+c)
+hinterbliebene Personen in eingetragener Partnerschaft;1)
+d) * die hinterbliebene Konkubinatspartnerin oder den hinterbliebenen
+Konkubinatspartner, wenn mit der verstorbenen Person unmittelbar vor
+deren Ableben nachweisbar mindestens fünf Jahre eine eheähnliche
+Gemeinschaft bestanden hat und sofern keine Auszahlung nach lit. a,
+b oder c erfolgt.
 2
 
 Führt der Todesfall bei den anspruchsberechtigten Hinterbliebenen zu einer
@@ -1113,18 +1104,6 @@ Die Lohnfortzahlung bei Mutterschaft richtet sich nach dem Erwerbsersatzgesetz2)
 
 Die Lohnfortzahlung beträgt 100 Prozent des Lohnes und dauert 112 Kalendertage. Der Mutterschaftsurlaub beginnt frühestens 14 Kalendertage vor
 der voraussichtlichen Geburt des Kindes und ist zusammenhängend zu beziehen.
-1)
-2)
-
-Partnerschaftsgesetz (PartG; SR 211.231)
-EOG (SR 834.1)
-
-17
-
-412.21
-
-Ausserrhodische Gesetzessammlung
-
 3
 
 Der Arbeitgeber schliesst für den Teil der Lohnfortzahlung, welcher die
@@ -1141,7 +1120,26 @@ Lohnfortzahlung für einen Monat nach Ende des Austrittsmonats.
 
 Für Lehrerinnen mit Teilpensen gelten diese Bestimmungen sachgemäss.
 
+Art. 38a * Vaterschaftsurlaub
+1
+
+Der Vaterschaftsurlaub richtet sich nach dem Personalgesetz3) und dessen
+Ausführungsbestimmungen.
+
+1)
+2)
+3)
+
+Partnerschaftsgesetz (PartG; SR 211.231)
+EOG (SR 834.1)
+PG (bGS 142.21)
+
+17
+
+412.21
 Art. 39
+
+Ausserrhodische Gesetzessammlung
 
 Militärische und ähnliche Dienstleistungen
 
@@ -1150,7 +1148,7 @@ Militärische und ähnliche Dienstleistungen
 Bei militärischen und ähnlichen Dienstleistungen (Zivilschutz, Zivildienst,
 Rotkreuzdienste) erhalten Lehrende während höchstens drei Monaten pro
 Jahr eine Lohnfortzahlung in der Höhe von 100 Prozent des Lohnes. Nach
-Ablauf dieser Frist erhalten sie die Leistungen nach dem Erwerbsersatzgesetz1).
+Ablauf dieser Frist erhalten sie die Leistungen nach dem Erwerbsersatzgesetz2).
 2
 
 Die Lohnausfallentschädigung fällt an den Arbeitgeber, auch wenn die
@@ -1169,8 +1167,8 @@ Arbeitsverhinderungen und Veränderungen in den persönlichen Verhältnissen, so
 vorgesetzten Stelle gemeldet werden.
 2
 
-Der Arbeitgeber kann bei Arbeitsunfähigkeit infolge Krankheit oder Unfall
-jederzeit ein ärztliches Zeugnis verlangen. Dauert die Arbeitsunfähigkeit länger als drei Arbeitstage, muss unaufgefordert ein ärztliches Zeugnis eingereicht werden, sofern der Arbeitgeber nicht ausdrücklich darauf verzichtet.
+Dauert eine krankheits- oder unfallbedingte Arbeitsverhinderung länger als
+drei Arbeitstage, ist in der Regel ein ärztliches Zeugnis zu verlangen; in jedem Fall aber, wenn die Arbeitsverhinderung länger als fünf Arbeitstage dauert. *
 Art. 41
 
 Öffentliche Ämter und Nebentätigkeiten
@@ -1178,16 +1176,6 @@ Art. 41
 1
 
 Die Annahme oder Ausübung eines öffentlichen Amtes oder einer Nebentätigkeit muss dem Arbeitgeber in jedem Fall gemeldet werden.
-1)
-
-18
-
-EOG (SR 834.1)
-
-Ausserrhodische Gesetzessammlung
-
-412.21
-
 2
 
 Eine Nebenerwerbstätigkeit oder eine zeitraubende Nebenbeschäftigung
@@ -1200,6 +1188,17 @@ Art. 17 durch das Lehrpensum und die Nebenbeschäftigung zusammen
 Der Arbeitgeber kann die Bewilligung mit Auflagen, wie namentlich der
 Kompensation beanspruchter Arbeitszeit, der Abgabe von Nebeneinkommen
 oder der Reduktion des Beschäftigungsgrades, verknüpfen.
+
+2)
+
+18
+
+EOG (SR 834.1)
+
+Ausserrhodische Gesetzessammlung
+
+412.21
+
 4
 
 Für die Ausübung eines öffentlichen Amtes wird in der Regel ein bezahlter
@@ -1208,15 +1207,21 @@ Festlegung der Dauer des Urlaubes sowie für den entsprechenden Besoldungsanspru
 Entschädigung, die der Amtsperson ausgerichtet wird, zu berücksichtigen.
 Zusätzliche Urlaubstage für öffentliche Ämter werden nicht besoldet.
 Art. 42
+
+Datenschutz und Datenbearbeitung *
+
 1
 
-Datenschutz
-
-Die Bearbeitung von Daten richtet sich nach dem Datenschutzgesetz1).
-
+Der Arbeitgeber bearbeitet Personendaten, soweit diese für Begründung,
+Durchführung und Beendigung des Arbeitsverhältnisses notwendig sind. Das
+Datenschutzgesetz1) findet Anwendung. *
 2
 
-Bei einem Versicherungsverhältnis des Arbeitgebers mit privaten Versicherungsgesellschaften ist er befugt, die für die Bearbeitung der Versicherungsfälle erforderlichen Daten der Gesellschaft bekanntzugeben. Diese hat sicherzustellen, dass die Daten nicht zweckentfremdet werden.
+Der Arbeitgeber ist berechtigt, den im Versicherungsverhältnis mit ihm stehenden Versicherungsgesellschaften, die für die Bearbeitung der Versicherungsfälle notwendigen Personendaten zu melden. *
+3
+
+Der Arbeitgeber ist befugt, Personendaten für die Personal-, Lohn- und
+Versicherungsbewirtschaftung auf Informationssystemen zu bearbeiten. *
 
 IX. Massnahmen bei ungenügender Leistung oder
 Pflichtverletzung
@@ -1226,38 +1231,39 @@ Pflichtverletzung
 Art. 43
 1
 
-Genügen Leistung oder Verhalten der oder des Lehrenden nicht, oder werden Pflichten aus dem Arbeitsverhältnis verletzt, trifft der Arbeitgeber die zur
-Sicherung eines geordneten Aufgabenvollzuges erforderlichen Massnahmen.
+Genügen Leistung oder Verhalten der oder des Lehrenden den Anforderungen nicht oder werden Pflichten aus dem Arbeitsverhältnis verletzt, so trifft
+der Arbeitgeber die erforderlichen Massnahmen zur Sicherung eines geordneten Aufgabenvollzuges. *
 2
 
 In erheblichen Fällen kann der Arbeitgeber insbesondere:
 
-a)
+a) *
 b)
 c)
-1)
-
-einen schriftlichen Verweis erteilen;
-die Zuweisung anderer Aufgaben oder die Versetzung verfügen;
-eine Lohnkürzung verfügen;
-
-bGS 146.1
-
-19
-
-412.21
 d)
 e)
 f)
-3
 
-Ausserrhodische Gesetzessammlung
-
+eine schriftliche Verwarnung aussprechen;
+die Zuweisung anderer Aufgaben oder die Versetzung verfügen;
+eine Lohnkürzung verfügen;
 die Kündigung androhen;
 eine definitive oder vorübergehende Freistellung anordnen;
 eine ordentliche oder fristlose Kündigung aussprechen.
 
+3
+
 Mehrere Massnahmen können miteinander verbunden werden.
+
+1)
+
+Datenschutzgesetz (bGS 146.1)
+
+19
+
+412.21
+
+Ausserrhodische Gesetzessammlung
 
 X. Rechtsschutz
 
@@ -1301,6 +1307,7 @@ Besitzstandwahrung Turnunterricht
 
 Die Besitzstandwahrung betreffend die altrechtliche Dispensation von zwei
 Lektionen Turnunterricht für Lehrende über dem 55. Altersjahr gilt weiterhin.3)
+
 1)
 
 VRPG (bGS 143.1)
@@ -1308,6 +1315,7 @@ Art. 47 Abs. 2 Schulgesetz
 3)
 Art. 9 Abs. 4 Verordnung vom 15. März 1982 über die Besoldung der Lehrer an den
 Schulen der Gemeinden (lf. Nr. 457) i.V.m. Art. 26 Abs. 3 Anstellungsverordnung
+Volksschule vom 26. März 2001 (lf. Nr. 753)
 2)
 
 20
@@ -1328,6 +1336,8 @@ nachfolgender Regelung:
 a)
 b)
 
+2
+
 Übertritt in den Ruhestand am Ende des Semesters, in dem das 63.
 Altersjahr vollendet wird.
 Sofern das Anstellungsverhältnis zum Zeitpunkt der Pensionierung
@@ -1337,10 +1347,8 @@ AHV-Altersrente entsprechende Überbrückungsrente. Die individuell
 berechnete Überbrückungsrente ergibt sich aus der mutmasslichen
 einfachen AHV-Altersrente im Verhältnis zum durchschnittlichen Beschäftigungsgrad der letzten fünf Jahre.
 
-2
+…*
 
-Eine vorzeitige Pensionierung ist mit Inkrafttreten dieser Verordnung nur
-noch nach neuem Recht (Art. 15) möglich.
 Art. 48
 
 Neues Recht
@@ -1376,7 +1384,6 @@ den Volksschulen1);
 Art. 29 der Verordnung vom 26. März 2001 zum Gesetz über Schule
 und Bildung2).
 
-Volksschule vom 26. März 2001 (lf. Nr. 753)
 Anstellungsverordnung Volksschule (bGS 412.21; lf. Nr. 753)
 Schulverordnung (bGS 411.1)
 
@@ -1463,6 +1470,25 @@ Beschluss
 11.05.2015
 11.05.2015
 11.05.2015
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
 
 Inkrafttreten
 01.01.2016
@@ -1474,6 +1500,25 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Art. 3 Abs. 3
@@ -1485,6 +1530,25 @@ Art. 27 Abs. 1
 Art. 27 Abs. 2
 Art. 27 Abs. 3
 Art. 32 Abs. 1
+Art. 5 Abs. 1, b)
+Art. 11 Abs. 3
+Art. 14 Abs. 2
+Art. 15
+Art. 24 Abs. 3
+Art. 25 Abs. 2
+Art. 34 Abs. 1
+Art. 34 Abs. 2
+Art. 37 Abs. 1, b)
+Art. 37 Abs. 1, d)
+Art. 38a
+Art. 40 Abs. 2
+Art. 42
+Art. 42 Abs. 1
+Art. 42 Abs. 2
+Art. 42 Abs. 3
+Art. 43 Abs. 1
+Art. 43 Abs. 2, a)
+Art. 47 Abs. 2
 
 Änderung
 geändert
@@ -1496,6 +1560,25 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
 
 Lf. Nr. / Abl.
 1287 / 2015, S. 588
@@ -1507,6 +1590,25 @@ Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
 
 23
 
@@ -1517,7 +1619,13 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Artikel
 Element
 Art. 3 Abs. 3
+Art. 5 Abs. 1, b)
+Art. 11 Abs. 3
+Art. 14 Abs. 2
+Art. 15
 Art. 19 Abs. 3
+Art. 24 Abs. 3
+Art. 25 Abs. 2
 Art. 26 Abs. 2
 Art. 26 Abs. 3, c)
 Art. 27
@@ -1525,11 +1633,31 @@ Art. 27 Abs. 1
 Art. 27 Abs. 2
 Art. 27 Abs. 3
 Art. 32 Abs. 1
+Art. 34 Abs. 1
+Art. 34 Abs. 2
+Art. 37 Abs. 1, b)
+Art. 37 Abs. 1, d)
+Art. 38a
+Art. 40 Abs. 2
+Art. 42
+Art. 42 Abs. 1
+Art. 42 Abs. 2
+Art. 42 Abs. 3
+Art. 43 Abs. 1
+Art. 43 Abs. 2, a)
+Art. 47 Abs. 2
 
 24
 
 Beschluss
 11.05.2015
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+11.05.2015
+26.09.2016
+26.09.2016
 11.05.2015
 11.05.2015
 11.05.2015
@@ -1537,10 +1665,29 @@ Beschluss
 11.05.2015
 11.05.2015
 11.05.2015
-11.05.2015
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
 
 Inkrafttreten
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2016
+01.01.2017
+01.01.2017
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1548,10 +1695,28 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Änderung
 geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1560,9 +1725,29 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
 
 Lf. Nr. / Abl.
 1287 / 2015, S. 588
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1287 / 2015, S. 588
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
@@ -1570,4 +1755,16 @@ Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
-1287 / 2015, S. 588
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
