@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zur Steuergesetzgebung"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/43131/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/43141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ausführungsbestimmungen zur Steuergesetzgebung
 (ABzStG)
-Vom 27. November 2007 (Stand 1. Juli 2016)
+Vom 27. November 2007 (Stand 1. Januar 2018)
 
 Gestützt auf Art. 182 Abs. 4 des Bundesgesetzes über die direkte Bundessteuer vom
 14. Dezember 1990 (DBG)1) sowie Art. 72 Abs. 3 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember
@@ -24,12 +24,21 @@ Verordnung zum schweizerisch-amerikanischen Doppelbesteuerungsabkommen
 vom 2. Oktober 19965) sowie Art. 45 Abs. 1 der Verfassung des Kantons Graubünden vom 18. Mai 2003 / 14. September 20036)
 von der Regierung erlassen am 27. November 2007
 
+1. Die Steuern der natürlichen Personen
+1.1. STEUERPFLICHT
+Art. 1
+1. Steuerfaktoren des Kindes (Art. 10 Abs. 6 StG)
+1
+Bei getrennt besteuerten Pflichtigen mit gemeinsamer elterlicher Sorge werden die
+Steuerfaktoren des Kindes im Sinne von Artikel 10 Absatz 5 StG7) dem Elternteil zugerechnet, welchem die Entlastung gemäss Artikel 39 Absatz 3 StG gewährt wird.
+
 1)
 2)
 3)
 4)
 5)
 6)
+7)
 
 SR 642.11
 SR 642.14
@@ -37,29 +46,23 @@ SR 642.21
 SR 672.201
 SR 672.933.61
 BR 110.100
+BR 720.000
 
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 720.015
-1. Die Steuern der natürlichen Personen
-1.1. STEUERPFLICHT
-Art. 1
-1. Steuerfaktoren des Kindes (Art. 10 Abs. 6 StG)
-1
-Bei getrennt besteuerten Pflichtigen mit gemeinsamer elterlicher Sorge werden die
-Steuerfaktoren des Kindes im Sinne von Artikel 10 Absatz 5 StG1) dem Elternteil zugerechnet, welchem die Entlastung gemäss Artikel 39 Absatz 3 StG gewährt wird.
 Art. 2
 2. Personengemeinschaften
 1
-Personengemeinschaften ohne juristische Persönlichkeit, die nach Artikel 11 Absatz 2 StG2) als Ganzes besteuert werden, sind am Orte des Sitzes, der tatsächlichen
+Personengemeinschaften ohne juristische Persönlichkeit, die nach Artikel 11 Absatz 2 StG1) als Ganzes besteuert werden, sind am Orte des Sitzes, der tatsächlichen
 Verwaltung oder des letzten Wohnsitzes des Erblassers steuerpflichtig.
 Art. 2a *
 Besteuerung nach dem Aufwand (Art. 15 Abs. 1 lit. a StG)
 1
 Der Mindestbetrag gemäss Artikel 15 Absatz 1 Litera a StG entspricht jenem von
-Artikel 14 Absatz 3 Litera a DBG3).
+Artikel 14 Absatz 3 Litera a DBG2).
 
 1.2. EINKOMMENSSTEUER
 Art. 3
@@ -85,20 +88,7 @@ a) Begriff
 1
 Der Eigenmietwert für eine offensichtlich untergenutzte Liegenschaft wird anteilig
 gekürzt.
-1)
-2)
-3)
-
 2
-
-BR 720.000
-BR 720.000
-SR 642.11 Die Bestimmung von Art. 14 DBG tritt per 1. Januar 2016 in Kraft; vgl. BBl
-2012 8251
-
-720.015
-2
-
 Der Unternutzungsabzug kann nur für die am Wohnsitz dauernd selbst bewohnte
 Liegenschaft gewährt werden.
 3
@@ -111,7 +101,18 @@ b) Berechtigte Personen
 1
 Der Unternutzungsabzug kann nur denjenigen Steuerpflichtigen gewährt werden,
 die ungewollt über eine zu grosse Liegenschaft verfügen.
+1)
+2)
+
 2
+
+BR 720.000
+SR 642.11 Die Bestimmung von Art. 14 DBG tritt per 1. Januar 2016 in Kraft; vgl. BBl
+2012 8251
+
+720.015
+2
+
 Wer eine Liegenschaft mit einer Vielzahl von Zimmern erwirbt und diese allein
 oder mit seinem Partner bewohnt, kann den Unternutzungsabzug nicht beanspruchen.
 3
@@ -141,10 +142,6 @@ werden:
 Abzug = (Mietwert ohne Garage x Anzahl nicht genutzter Räume) / (Anzahl Zimmer
 + 2 oder 3 [Nebenräume]). Für Wohnungen gelangt grundsätzlich der Faktor 2, für
 Einfamilienhäuser der Faktor 3 zur Anwendung.
-
-3
-
-720.015
 Art. 9
 e) Beweislast
 1
@@ -157,6 +154,10 @@ Art. 10 *
 3. Reduktion Eigenmietwert (Art. 22 Abs. 4 StG)
 1
 Bei einem steuerbaren Vermögen von weniger als 600 000 Franken darf der steuerbare Eigenmietwert höchstens 30 Prozent der Bareinkünfte betragen.
+
+3
+
+720.015
 Art. 10a *
 
 4. Mehrkosten für Verpflegung und Unterkunft (Art. 31 Abs. 1 lit. b
@@ -189,15 +190,15 @@ Sitzungsgelder und ähnliche Einkünfte von insgesamt 1000 Franken pro Kalenderj
 b)
 Für darüber hinausgehende Beträge gelten 50 Prozent, höchstens aber 1000
 Franken als pauschale Gewinnungskosten. Höhere effektive Gewinnungskosten sind insgesamt nachzuweisen.
-
-4
-
-720.015
 Art. 11a *
 6. Abschreibungen und Rückstellungen
 1
 Die Abschreibungen gemäss Artikel 32 Absatz 1 Litera a beziehungsweise Artikel 81 Absatz 1 Litera b StG und die Rückstellungen gemäss Artikel 32 Absatz 1 Litera b beziehungsweise Artikel 81 Absatz 1 Litera c StG werden in den Anhängen
 dieses Erlasses geregelt.
+
+4
+
+720.015
 Art. 12
 
 7. Rücklagen für Forschungs- und Entwicklungskosten
@@ -216,8 +217,7 @@ c) Auflösung
 Die Rücklagen sind erfolgswirksam aufzulösen, wenn innerhalb des genannten
 Zeitraumes keine Aufwendungen für Forschung und Entwicklung getätigt werden.
 2
-Forschungs- und Entwicklungskosten für Produkte oder Projekte, für die eine
-Rücklage gebildet wurde, sind zulasten der Rücklage zu verbuchen und dürfen nicht
+Forschungs- und Entwicklungskosten für Produkte oder Projekte, für die eine Rücklage gebildet wurde, sind zulasten der Rücklage zu verbuchen und dürfen nicht
 dem Aufwand belastet werden.
 Art. 15
 8. Ersatzbeschaffungen *
@@ -228,16 +228,6 @@ darüber innert 60 Tagen zu entscheiden. Der Entscheid ist mit einer Verfügung 
 2
 Gesuche, denen nicht entsprochen wird, hemmen den Lauf der zweijährigen Frist
 nach Artikel 33 Absatz 3 beziehungsweise Artikel 84 Absatz 3 StG nicht.
-
-1)
-2)
-
-BR 720.000
-BR 720.000
-
-5
-
-720.015
 Art. 16
 
 9. Liegenschaftenunterhalt (Art. 35 Abs. 2 StG)
@@ -249,6 +239,16 @@ a)
 das Gebäude bis 10 Jahre alt ist oder
 b)
 20 Prozent des Bruttomietertrages beziehungsweise Eigenmietwertes für ältere Gebäude.
+
+1)
+2)
+
+BR 720.000
+BR 720.000
+
+5
+
+720.015
 Art. 17
 b) Unternutzung
 1
@@ -395,7 +395,8 @@ Für die Satzbestimmung werden die ordentlichen Einkünfte auf ein Jahr umgerech
 wobei die Kantonale Steuerverwaltung das Ehegatteneinkommen plafoniert. *
 4
 Auf Gesuch von Steuerpflichtigen mit dem Tarifcode A, B, C, F oder H, die Unter haltsbeiträge leisten, kann die Kantonale Steuerverwaltung zur Milderung von Härtefällen bei der Anwendung der Tarife dem Schuldner der steuerbaren Leistung gestatten, Kinderabzüge bis maximal zur Höhe der Unterhaltsbeiträge zu gewähren. Im
-Folgejahr wird die effektive Steuerschuld im Rahmen einer Tarifkorrektur von Amtes wegen ermittelt. *
+Folgejahr wird die effektive Steuerschuld im Rahmen einer Tarifkorrektur von
+Amtes wegen ermittelt. *
 Art. 26
 2. Ermittlung des Steuerabzuges
 1
@@ -729,7 +730,7 @@ erlassen werden, sofern das massgebende Vermögen weniger als 25 000 Franken
 (Alleinstehende) beziehungsweise 40 000 Franken (Verheiratete) beträgt. *
 2
 Das massgebende Vermögen setzt sich zusammen aus dem Reinvermögen plus der
-Differenz zwischen dem Steuerwert von Liegenschaften und deren Verkehrswert gemäss letzter amtlicher Schätzung.
+Differenz zwischen dem Steuerwert von Liegenschaften und deren Verkehrswert gemäss letzter amtlicher Bewertung. *
 3
 Mit dem Antrag gemäss Absatz 1 verzichtet der Steuerpflichtige auf die Geltendmachung seines Verrechnungssteueranspruchs.
 
@@ -1286,6 +1287,7 @@ Beschluss
 15.02.2016
 15.02.2016
 15.02.2016
+26.09.2017
 
 24
 
@@ -1322,6 +1324,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2018
 
 Element
 Art. 61a
@@ -1356,6 +1359,7 @@ Art. 60 Abs. 3
 Art. 61b
 Anhang 1
 Anhang 2
+Art. 51 Abs. 2
 
 Änderung
 eingefügt
@@ -1390,6 +1394,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 AGS Fundstelle
 2014-019
@@ -1423,6 +1428,7 @@ AGS Fundstelle
 2016-002
 2016-002
 2016-002
+2017-035
 
 720.015
 
@@ -1708,6 +1714,7 @@ Art. 50
 Art. 50 Abs. 2
 Art. 51
 Art. 51 Abs. 1
+Art. 51 Abs. 2
 Art. 52
 Art. 52 Abs. 1, a)
 Art. 52 Abs. 1, b)
@@ -1744,6 +1751,7 @@ Beschluss
 15.02.2016
 18.12.2012
 22.12.2009
+26.09.2017
 15.10.2013
 15.10.2013
 22.12.2009
@@ -1778,6 +1786,7 @@ Inkrafttreten
 01.07.2016
 01.01.2013
 01.01.2010
+01.01.2018
 01.01.2014
 01.01.2014
 01.01.2010
@@ -1812,6 +1821,7 @@ Titel geändert
 geändert
 Titel geändert
 geändert
+geändert
 Titel geändert
 geändert
 aufgehoben
@@ -1843,6 +1853,7 @@ eingefügt
 
 AGS Fundstelle
 2016-002
+2017-035
 2016-002
 2016-002
 2016-002
