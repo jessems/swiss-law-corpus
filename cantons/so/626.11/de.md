@@ -1,780 +1,491 @@
 ---
 jurisdiction: "SO"
 number: "626.11"
-title: "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
+title: "Jagdgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/79027/de"
+version: "2018-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/626.11/versions/4672/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15890"
-format: "pdf"
+format: "lexwork"
 ---
 
 626.11
-Gesetz über die Jagd und den Schutz
-wildlebender Säugetiere und Vögel
-(Kantonales Jagdgesetz)
-Vom 25. September 1988 (Stand 1. Januar 2009)
 
-Der Kantonsrat von Solothurn
-gestützt auf Artikel 126 der Kantonsverfassung vom 8. Juni 1986 und Artikel 25 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG)1)
-nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
-26. Januar 19882)
+Jagdgesetz
+
+(JaG)
+
+Vom 09.11.2016 (Stand 01.01.2018)
+
+der Kantonsrat von Solothurn
+
+gestützt auf Artikel 25 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (JSG) vom 20. Juni 1986[^1] und Artikel 126 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986[^2],
+
+nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 11. Juli 2016 (RRB Nr. 2016/1280)
+
 beschliesst:
 
-1. Allgemeines
-§ 1
-Zweck
-1
-Dieses Gesetz regelt die Jagd und den Schutz wildlebender Säugetiere
-und Vögel im Kanton Solothurn. Es enthält die Ausführungsgesetzgebung
-zu den einschlägigen bundesrechtlichen Erlassen.
-2
-Der Kanton sorgt im Sinne der bundesrechtlichen Vorschriften für ganzheitliche Erhaltung und Schutz der Artenvielfalt und der Lebensräume einheimischer und ziehender wildlebender Säugetiere und Vögel sowie für
-den Schutz bedrohter Tierarten.
-3
-Diese Lebensräume können insbesondere durch Ausscheidung von
-Schutzgebieten und Erlass von Schutzverfügungen nach den Bestimmungen der Baugesetzgebung sowie durch Massnahmen der Raumplanung gesichert oder neu geschaffen werden.
-§ 2
-Grundsätze
-1
-Das Jagdregal steht dem Kanton zu.
-2
-Der Kanton verleiht das Recht zur Ausübung der Jagd durch Verpachtung
-von Revieren und gewährleistet die angemessene jagdliche Nutzung der
-Wildbestände.
-3
-Er erlässt die notwendigen Bestimmungen zur Verhütung und Entschädigung von Wildschaden.
+# 1. Allgemeines
 
-1)
-2)
+###### § 1 Zweck
 
-SR 922.0.
-KRV 1988 S. 532.
+<sup>1</sup> Dieses Gesetz regelt nach Massgabe der Bundesgesetzgebung den Schutz der freilebenden Wildtiere, die Jagd sowie die Begrenzung und Abgeltung von Wildschaden.
 
-GS 91, 180
+<sup>2</sup> Es bezweckt:
 
-1
+- a) die Artenvielfalt der einheimischen und ziehenden Wildtiere zu erhalten;
+- b) die Lebensräume von Wildtieren zu erhalten und mittels Wildtierkorridoren die Vernetzung von Wildtierpopulationen zu sichern;
+- c) bedrohte Wildtierarten zu schützen und zu fördern;
+- d) eine nachhaltige Nutzung der Wildtierbestände durch die Jagd zu gewährleisten;
+- e) durch Wildtiere verursachte Konflikte und Schäden auf ein tragbares Mass zu begrenzen;
+- f) Wildtiere vor Störung durch Freizeitaktivitäten ausreichend zu schützen.
 
-626.11
-2. Reviere
-§ 3
-Einteilung
-1
-Das Gebiet einer Einwohnergemeinde bildet in der Regel ein Jagdrevier.
-2
-Gemeindegebiete mit kleinem Flächeninhalt werden zu einem Jagdrevier
-zusammengelegt. Grosse Gemeindegebiete können in mehrere Jagdreviere
-aufgeteilt werden.
-3
-Über Zusammenlegung und Teilung von Gemeindegebieten in Jagdreviere entscheidet der Regierungsrat nach Anhören der Gemeinden und der
-kantonalen Jagdkommission.
-4
-Kleinere Grenzbereinigungen zwischen benachbarten Revieren können
-von den interessierten Pachtgesellschaften mit Zustimmung des zuständigen Departementes vereinbart werden.
-§ 4
-Einschätzung
-1
-Der für die Verpachtung massgebliche Wert der Reviere wird vom Regierungsrat auf Antrag einer Schätzungskommission festgelegt.
-2
-Bei der Festsetzung der Revierwerte sind Reviergrösse, Wald- und Feldanteil, geographische und topographische Lage, Besiedlung, Wildbestand,
-Schutzgebiete, Umweltfaktoren wie Verkehrsverhältnisse, Lärmeinwirkungen sowie andere wertvermehrende und wertvermindernde Umstände zu
-berücksichtigen.
-3
-Die Schätzungskommission besteht aus 5 Mitgliedern. Sie wird vom Regierungsrat vor jeder Versteigerung neu gewählt. Die von der Verpachtung betroffenen Kreise sind bei der Wahl der Kommission angemessen zu
-berücksichtigen.
+# 2. Revierjagd
 
-3. Verpachtung der Reviere
-§ 5
-Pachtdauer und Vergabe der Reviere
-1
-Die Reviere werden durch das zuständige Departement auf dem Wege
-der öffentlichen Versteigerung für eine Dauer von 8 Jahren verpachtet. Die
-Verpachtung erfolgt durch öffentlich-rechtlichen Vertrag.
-2
-Das zuständige Departement kann nach Anhören der beteiligten Einwohnergemeinden ein Revier für höchstens eine Pachtperiode von 8 Jahren
-von der Versteigerung ausnehmen und den bisherigen Pächtern freihändig
-vergeben.
-3
-Das zuständige Departement setzt die Pachtbedingungen fest.
-4
-Erlischt eine Pacht vor Ablauf der vollen Pachtperiode, verpachtet das zuständige Departement das Revier für den Rest der Periode freihändig.
+## 2.1. Allgemeines
 
-2
+###### § 2 Jagdsystem
 
-626.11
-§ 6
-Pächter und Pachtgesellschaften
-1
-Reviere werden nur an Personen verpachtet, die sich zu einer Pachtgesellschaft nach den Bestimmungen der einfachen Gesellschaft im Sinne von
-Artikel 530 ff des Schweizerischen Obligationenrechtes1) zusammenschliessen. Die Mitpächter haften dem Kanton gegenüber solidarisch für alle aus
-der Pacht hervorgehenden Verpflichtungen.
-2
-Die Pachtgesellschaft besteht für Reviere von weniger als 1000 ha aus
-mindestens 4 und höchstens 8, für Reviere von mehr als 1000 ha aus mindestens 5 und höchstens 10 Personen. Hievon müssen mindestens 4 bzw. 5
-Pächter Wohnsitz im Kanton haben. Personen, welche das siebzigste Altersjahr überschritten haben, werden an die Höchstpächterzahlen nicht angerechnet.
-3
-Die Beteiligung einer Person als Pächter an mehreren Jagdrevieren ist
-nicht zulässig. Für Reviere von geringem Flächeninhalt können Ausnahmen
-gestattet werden. Der Regierungsrat regelt die Voraussetzungen.
-4
-Die Pachtgesellschaft hat einen Bevollmächtigten mit Rechtsdomizil im
-Kanton Solothurn zu bezeichnen, der sie gegenüber Behörden und Privaten rechtsgültig vertritt.
-5
-Unterpacht ist nicht gestattet. Die Übertragung der Pacht und die nachträgliche Aufnahme von weiteren Mitpächtern bedarf der Zustimmung des
-zuständigen Departementes.
-6
-Die Jagdberechtigung im Kanton ist Voraussetzung für die Mitpacht.
-§ 7
-Versteigerung
-1
-Das zuständige Departement setzt die Steigerungsbedingungen fest und
-führt die Versteigerung durch.
-2
-Wer bei der Steigerung ein Angebot macht, hat anzugeben, für wen er
-steigert. Er hat zudem den Nachweis zu erbringen, dass die vorgeschriebene Mindestpächterzahl hinter dem Steigerungsangebot steht.
-3
-Wenn der vom Regierungsrat festgelegte Wert des Reviers um mehr als
-50% übersteigert wird, sind alle bei diesem Angebot verbliebenen Bewerber festzustellen. Befinden sich darunter die bisherigen Pächter, erfolgt
-der Zuschlag zu einer Pachtsumme von 150% des Schätzungswertes an die
-bisherigen Revierinhaber. Bei Verzicht der bisherigen Pächter wird das Revier an andere im Kanton wohnhafte Interessenten zur gleichen Pachtsumme zugeschlagen. Bewerben sich mehrere Interessentengruppen aus dem
-Kanton, entscheidet das Los.
-§ 8
-Pachtzins
-1
-Die sich aus Versteigerung oder freihändiger Vergabe ergebende Pachtsumme (einschliesslich Zuschlag gemäss Abs. 2) ist von den Pachtgesellschaften alljährlich bis 15. Dezember für das nachfolgende Pachtjahr (= Kalenderjahr) zu entrichten.
-2
-Ausserkantonale Pächter haben einen Zuschlag zur Pachtsumme zu entrichten, dessen Höhe vom Regierungsrat vor den Reviersteigerungen festgelegt wird.
-3
-Das zuständige Departement kann den Pachtzins innerhalb einer Pachtperiode in besonderen Fällen ermässigen.
+<sup>1</sup> Der Kanton überträgt das Recht zur Ausübung der Jagd und die damit verbundenen Pflichten durch revierweise Verpachtung an Jagdvereine, soweit er die Jagd nicht selber ausübt.
 
-1)
+###### § 3 Jagdreviere
 
-SR 220.
+<sup>1</sup> Das Kantonsgebiet wird in Jagdreviere eingeteilt. Dabei sind insbesondere jagdliche und wildbiologische Kriterien zu berücksichtigen.
 
-3
+<sup>2</sup> Die Reviergrenzen werden nach Anhörung der Jagdvereine durch das Departement festgelegt.
 
-626.11
-Bei behördlich angeordneter Verlängerung der Schonzeiten oder Einschränkung der Liste der jagdbaren Arten (Art. 5 Abs. 4 und 6 JSG) sowie
-bei kantonal verfügter Reduktion oder Regulierungen von Wildbeständen
-(§§ 17 Abs. 2, und 32 Abs. 1) besteht kein Anspruch auf Ermässigung oder
-Erlass des Pachtzinses.
-4
+###### § 4 Jagdvereine
 
-§ 9
-Ende der Pacht
-1
-Die Pacht eines Jagdreviers endet mit dem Ablauf der Pachtdauer.
-2
-Sie erlischt ausserdem durch Verfügung des zuständigen Departements
-nach erfolgter Mahnung
-a)
-wenn der Pachtzins nicht entrichtet wird oder andere finanzielle
-Verpflichtungen seitens der Pachtgesellschaft nicht erfüllt werden;
-b)
-wenn eine Pachtgesellschaft die vorgeschriebene Mindestpächterzahl nicht mehr erreicht oder andere, in Gesetz und Pachtvertrag
-umschriebene Voraussetzungen nicht erfüllt;
-c)*
-wenn eine Pachtgesellschaft nicht mehr Gewähr für einen an den
-Lebensraum angepassten, die forstlichen, landwirtschaftlichen und
-naturschützerischen Anliegen respektierenden Jagdbetrieb bietet.
-d)*
-wenn eine Pachtgesellschaft Verfügungen, Weisungen und Auflagen des zuständigen Departementes oder der Abteilung Jagd und
-Fischerei wiederholt missachtet.
+<sup>1</sup> Jagdreviere werden an Jagdberechtigte verpachtet, welche sich in der Rechtsform eines Vereins im Sinne von Artikel 60 ff. des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907[^3] zusammengeschlossen haben.
 
-4. Jagdberechtigung
-§ 10
-Jägerprüfung und Jagdausweise
-1
-Jagdberechtigt ist, wer sich auf Grund einer abgelegten Prüfung über die
-erforderlichen Kenntnisse ausgewiesen hat und Gewähr für eine weidgerechte Jagdausübung bietet. Der Regierungsrat erlässt die Prüfungsbestimmungen.
-2
-Ausweis für die Jagdberechtigung im Kanton ist der vom zuständigen Departement nach bestandener Prüfung ausgestellte Jagdpass. Er ist unübertragbar und wird wie folgt abgegeben:
-a)
-Jahresjagdpass an Revierpächter und Jagdgäste; er berechtigt die
-Pächter zur Jagdausübung im eigenen Revier und sie und die Jagdgäste zur Teilnahme an der Jagd in allen Revieren des Kantons;
-b)
-Wochenjagdpass und Tagesjagdpass an Jagdgäste; er berechtigt zur
-Jagdausübung im Revier, für das er ausgestellt ist;
-c)
-Jahresjagdpass an Jagdaufseher; er berechtigt zur Teilnahme, an der
-Jagd nach Anordnung der Jagdpächter, in deren Revier der Jagdaufseher bestellt ist, und zur Jagdausübung als Gast in allen Revieren
-des Kantons.
-3
-Jagdgäste haben sich für das Revier, in dem sie die Einzeljagd ausüben,
-von den Pächtern eine Jagdkarte ausstellen zu lassen. Darauf ist die Zeitperiode zu vermerken, während welcher die Jagd ausgeübt werden darf.
-4
-Die Jagdberechtigten sind verpflichtet, die Ausweise bei der Jagdausübung auf sich zu tragen und auf Verlangen den Jagdpolizeiorganen vorzuweisen.
+<sup>2</sup> Die Mitglieder eines Jagdvereins müssen für die Dauer der Pachtperiode im Besitz eines solothurnischen Jagdpasses sein.
 
-4
+<sup>3</sup> Die Mindestanzahl von Mitgliedern eines Jagdvereins wird aufgrund der bejagdbaren Waldfläche festgelegt. Mindestens die Hälfte dieser Mitglieder muss Wohnsitz im Kanton Solothurn haben.
 
-626.11
-Die Abgabe der Jagdausweise ist gebührenpflichtig. Der Kantonsrat bestimmt die Gebühren. Gebührenfrei ist die Abgabe von Jahresjagdpässen
-an Mitarbeiter der Abteilung Jagd und Fischerei zur Ausübung der Jagdaufsicht sowie die Abgabe von Tagesjagdpässen für grossräumige Jagden
-zur Regulation von Wildschweinbeständen.*
-5
+<sup>4</sup> Ein Jagdverein kann nur ein Jagdrevier pachten und eine Person kann sich bei höchstens zwei Jagdvereinen als Mitglied beteiligen, zählt aber nur in einem Jagdrevier seiner Wahl zur Mindestanzahl.
 
-§ 11
-Weitere Voraussetzungen für die Jagdberechtigung
-1
-Jagdberechtigt ist im weiteren nur,
-a)*
-wer handlungsfähig ist;
-b)
-wer keinen Ausschlussgrund erfüllt (§ 13 Abs. 1);
-c)
-wer sich über den Abschluss der gesetzlich vorgeschriebenen Versicherungen ausgewiesen hat (§ 14 Abs. 1).
-2
-Das zuständige Departement befindet über die Anerkennung von ausserkantonalen und ausländischen Jagdpässen und Fähigkeitsausweisen. Für
-den Abschluss von Gegenrechtsvereinbarungen ist der Regierungsrat zuständig.
-§ 12
-Jagdgäste
-1
-Die Pachtgesellschaften können Jagdgäste zur Teilnahme an der Jagd unter ihrer Aufsicht einladen.
-2
-…*
-3
-Jagdgästen werden höchstens drei Tagesjagdpässe abgegeben, ohne dass
-sie sich über die bestandene Jägerprüfung auszuweisen haben.
-4
-Der Regierungsrat kann für Jagdgäste einen Wildschadenzuschlag von
-höchstens 250 Franken zur Jagdpassgebühr festlegen; dieser fliesst dem
-kantonalen Jagdfonds zu.
-§ 13
-Ausschlussgründe
-1
-Von der Jagdberechtigung sind ausgeschlossen:
-a)*
-…
-b)* …
-c)
-Personen, denen gemäss Artikel 20 JSG vom Richter die Jagdberechtigung für die ganze Schweiz entzogen oder verweigert worden ist;
-d)
-Personen, die wegen fahrlässigen Vergehen (Art. 17 JSG), oder Übertretungen (Art. 18 JSG) wiederholt bestraft worden sind.
-2
-Bei Missachtung von gesetzlichen Vorschriften in Jagdsachen kann das
-zuständige Departement die Jagdberechtigung administrativ entziehen.
-3
-Entzug oder Verweigerung der Jagdberechtigung erfolgt durch Verfügung des zuständigen Departements auf die Dauer von mindestens einem
-Jahr und höchstens zehn Jahren.
-§ 14
-Haftpflicht- und weitere Versicherungen
-1
-Jeder Jagdberechtigte hat für die gesetzliche Haftpflicht, die ihm aus
-durch Jagdausübung verursachtem Schaden erwächst, eine Versicherung
-abzuschliessen.
-2
-Die Pachtgesellschaften versichern Jagdaufseher und Gehilfen für Unfälle
-aus Jagdbetrieb sowie Ausübung der Jagdaufsicht, Wildhut und Hege, soweit sie nicht anderweitig versichert sind.
-3
-Für Schäden, die zufolge Missachtung der Versicherungspflicht nicht gedeckt sind, haften die Mitpächter solidarisch.
-5
+<sup>5</sup> Die Mitglieder eines Jagdvereins haften solidarisch und unbeschränkt für die sich aus dem Pachtverhältnis und der kantonalen Jagdgesetzgebung ergebenden Verpflichtungen des Jagdvereins.
 
-626.11
-Der Regierungsrat regelt die Mindestleistungen und die wichtigsten Bedingungen der abzuschliessenden Versicherungen.
-5
-Im übrigen gelten Artikel 15 und 16 JSG und die Bestimmungen des Obligationenrechts über die unerlaubten Handlungen.
-4
+<sup>6</sup> Der Regierungsrat erlässt weitergehende Vorschriften zu den Jagdvereinen in einer Verordnung.
 
-5. Ausübung der Jagd
-§ 15
-Jagdbetrieb
-1
-Die Jagdberechtigten sind zur weidgerechten Ausübung der Jagd und zu
-einem geordneten Jagdbetrieb im Rahmen der gesetzlichen Vorschriften
-und der überlieferten Jagdregeln verpflichtet.
-2
-Die Jagdberechtigten nehmen Rücksicht auf die Kreatur und die Anliegen
-der Forst- und Landwirtschaft sowie des Naturschutzes.
-3
-Über die Verwendung von Transportmitteln zur Ausübung der Jagd erlässt der Regierungsrat einschränkende Vorschriften.
-§ 16
-Jagdaufsicht
-1
-Jagdaufsicht, Wildhut und Hege werden von Revierpächtern und vereidigten Jagdaufsehern ausgeübt.
-2
-Die Pachtgesellschaften sind verpflichtet, auf ihre Kosten einen oder
-mehrere Jagdaufseher zu bestellen, die Schweizerbürger und jagdberechtigt sein müssen.
-3
-Die Jagdaufseher haben in ihrem Revier die Befolgung der bundes- und
-kantonalrechtlichen Jagdvorschriften zu überwachen. Sie werden in diesen
-Aufgaben unterstützt durch die Polizei- und Forstorgane des Staates und
-der Gemeinden sowie durch die eidgenössischen Grenzwächter.
-4
-Die einzelnen Befugnisse und Pflichten der mit der Jagdaufsicht betrauten Organe werden durch den Regierungsrat geregelt.
-§ 17
-Jagdbare Tierarten und Schonzeiten
-1
-Als im Kanton jagdbare Arten und als verbindliche Schonzeiten gelten die
-in Artikel 5 Absätzen 1 und 3 JSG aufgeführten Tiere und Zeitperioden.
-Der Regierungsrat regelt die kantonalen Besonderheiten für die einzelnen
-jagdbaren Wild- und Vogelarten.
-2
-Zur Verminderung übersetzter Bestände oder zur Erhaltung der Artenvielfalt kann das zuständige Departement mit Zustimmung des Bundes die
-gesetzlichen Schonzeiten vorübergehend verkürzen; es kann in einzelnen
-oder allen Revieren vermehrten Abschuss jagdbarer Tiere anordnen.
-§ 18
-Jagdwaffen
-1
-Die zur Jagdausübung erlaubten Methoden, Waffen, Hilfsmittel und
-Fanggeräte werden vom Regierungsrat bestimmt. Er kann über die bundesrechtlich untersagten Methoden und Hilfsmittel hinaus weitere Einschränkungen festlegen wie auch den Jagdaufsichtsorganen die Verwendung verbotener Hilfsmittel gestatten, sofern dies aus jagdlichen, seuchenpolizeilichen oder wissenschaftlichen Gründen angezeigt erscheint.
-2
-Die Verwendung der erlaubten Jagdwaffen und -geräte hat nach weidmännischen Grundsätzen zu erfolgen.
-6
+## 2.2. Verpachtung
 
-626.11
-§ 19
-Hundehaltung
-1
-Jede Pachtgesellschaft ist verpflichtet, einen zur Nachsuche geeigneten,
-mit Prüfungsausweis versehenen Jagdhund zu halten.
-2
-Der Regierungsrat erlässt die erforderlichen Vorschriften über die zur
-Jagd zugelassenen Hunde, sowie Verhaltensregeln für Hundeeigentümer
-und Jagdaufsichtsorgane während der offenen und geschlossenen Jagdzeit.
-§ 20
-Jagdstatistik
-1
-Die Pachtgesellschaften haben dem zuständigen Departement jährlich die
-für die Jagdstatistik verlangten Angaben zu machen.
-2
-Die von Revierpächtern und Jagdaufsehern ausserhalb der Jagdzeit erlegten verletzten oder kranken Tiere sind der Jagdverwaltung unverzüglich
-zu melden.
-3
-Der Regierungsrat kann Richtlinien für die Bestandeserfassung wildlebender Tiere erlassen.
+###### § 5 Öffentliche Versteigerung
 
-6. Einschränkungen in der Jagdausübung
-§ 21
-Schutz bedrohter Tierarten
-1
-Der Regierungsrat kann die gemäss § 17 Absatz 1 festgelegte Liste der
-jagdbaren Arten einschränken oder die Schonzeiten verlängern, wenn dies
-zum Schutz einzelner Wild- oder Vogelarten angezeigt erscheint.
-2
-Das zuständige Departement ist befugt, zum gleichen Zweck Vorschriften
-über die Hege des Wildes und den Vogelschutz zu erlassen.
-§ 22
-Jagdbanngebiete und Vogelreservate
-1
-Zur Schaffung bzw. Erhaltung genügender Lebensräume für wildlebende
-Säugetiere und Vögel oder zum Schutz bedrohter Tierarten kann der Regierungsrat nach Anhören der interessierten Kreise Jagdbanngebiete und
-Vogelreservate ausscheiden.
-2
-In Jagdbanngebieten und Vogelreservaten ist die Ausübung der Jagd verboten. Das zuständige Departement kann jedoch bei Vorliegen der bundesrechtlichen Voraussetzungen (Art. 11, Abs. 5 JSG) den Abschuss jagdbarer und geschützter Tiere in diesen Gebieten zulassen oder anordnen. Es
-regelt die Jagdaufsicht und Wildschadenvergütung.
-3
-Die bundesrechtlichen Vorschriften über eidgenössische Jagdbanngebiete
-sowie über Wasser- und Zugvogelreservate von nationaler und internationaler Bedeutung bleiben vorbehalten.
-§ 23
-Schutz vor Störung
-1
-Der Regierungsrat erlässt Vorschriften über den ausreichenden Schutz
-wildlebender Säugetiere und Vögel vor Störung. Er kann zu diesem Zweck
-Ruhezonen ausscheiden und andere Massnahmen anordnen, insbesondere
-für den Schutz der Mutter- und Jungtiere .
+<sup>1</sup> Jagdreviere werden durch das Departement auf dem Weg der öffentlichen Versteigerung für die Dauer von acht Jahren an Jagdvereine verpachtet. Die Verpachtung erfolgt durch öffentlich-rechtlichen Vertrag.
 
-7
+<sup>2</sup> Das Departement legt die Steigerungs- und Pachtbedingungen fest.
 
-626.11
-§ 24
-Verfolgung von Wild und Anrecht
-1
-Die Jagd ist innerhalb der Reviergrenzen auszuüben. Die Verfolgung von
-Wild über die Reviergrenzen hinaus ist dann erlaubt, wenn zwischen benachbarten Pachtgesellschaften entsprechende Abmachungen bestehen.
-Aufjagen und Anlocken von Wild ausserhalb des Reviers ist untersagt.
-2
-Fallwild, sonstwie verendetes oder verletztes Wild gehört der Pachtgesellschaft desjenigen Reviers, in welchem es ergriffen wird; vorbehalten sind
-abweichende Vereinbarungen zwischen Pachtgesellschaften.
-3
-In Jagdbanngebieten und Vogelreservaten ergriffenes Wild sowie verendete geschützte Tiere gehören dem Staat.
-§ 25
-Einfangen, Haltung und Aussetzen jagdbarer Tiere
-1
-Einfangen und Haltung jagdbarer Tiere bedürfen der Bewilligung der zuständigen kantonalen Behörde unter Orientierung der örtlichen Pachtgesellschaften.
-2
-Das zuständige Departement kann im Rahmen der Artikel 6 und 9, Absatz
-1, litera c JSG jagdbare Tiere aussetzen oder aussetzen lassen.
-3
-Die Bedingungen für die Haltung und Verwendung jagdbarer Tiere für
-wissenschaftliche Zwecke regelt das zuständige Departement .
-4
-Die Vorschriften der eidgenössischen und kantonalen Tierschutzgesetzgebung sind vorbehalten.
-§ 26
-Verbot der Sonntags- und Nachtjagd
-1
-An Sonn- und staatlich anerkannten Feiertagen ist die Jagdausübung im
-ganzen Kanton, an Gemeinde-Feiertagen auf dem Gebiet der betreffenden Gemeinden verboten. Vorbehalten bleiben Verfolgen und Erlegen
-kranker oder verletzter Tiere durch Organe der Jagdaufsicht sowie vom zuständigen Departement bewilligte Ausnahmen.*
-2
-Die Jagdausübung zur Nachtzeit ist untersagt; die Ausnahmen regelt das
-zuständige Departement.
+<sup>3</sup> Der Höchstpreis bei der Steigerung beträgt 150 Prozent des Mindestpachtzinses.
 
-7. Geschützte Tiere
-§ 27
-Definition
-1
-Alle wildlebenden Säugetiere und Vögel, die gemäss bundes- und kantonalrechtlichen Vorschriften (§ 17 Abs. 1) nicht unter den jagdbaren Arten
-aufgeführt sind, gelten als geschützt.
-§ 28
-Vorbehalt von Bundesrecht
-1
-Einfangen, Handel, Ein-, Durch- und Ausfuhr, Haltung, Aussetzen und
-Präparation geschützter Tiere richten sich nach den einschlägigen bundesrechtlichen Vorschriften. Soweit kantonale Bewilligungen vorgesehen sind,
-werden sie vom zuständigen Departement erteilt.
+<sup>4</sup> Steigern mehrere Jagdvereine bis zum Höchstpreis auf ein Jagdrevier, erhält derjenige Jagdverein den Zuschlag, welcher:
 
-8
+- a) mehr Mitglieder des bisherigen Jagdvereins hat;
+- b) bei gleicher Anzahl Mitglieder des bisherigen Jagdvereins mehr Mitglieder mit Wohnsitz im betreffenden Jagdrevier hat;
+- c) bei gleicher Anzahl Mitglieder des bisherigen Jagdvereins und im Jagdrevier, durch das Los bestimmt wird.
 
-626.11
-§ 29
-Abschuss geschützter Tiere
-1
-Das zuständige Departement kann mit Zustimmung des Bundes den Abschuss geschützter Tiere anordnen, soweit der Schutz der Lebensräume, die
-Erhaltung der Artenvielfalt oder grosser Wildschaden bzw. erhebliche Gefährdung wegen zu hohen Beständen (Art. 7 Abs. 2, und 12 Abs. 4 JSG)
-eine solche Massnahme im Kanton erfordern.
-2
-Es betraut damit die Pachtgesellschaften und regelt die Durchführung.
-§ 30
-Vogelschutz
-1
-Der Kanton sorgt für die Arterhaltung und Hege geschützter Vögel sowie
-für weitere zweckdienliche Vogelschutzmassnahmen. Er richtet hiefür Beiträge aus.
+<sup>5</sup> Unterpacht ist nicht erlaubt.
 
-8. Verhütung von Wildschaden
-§ 31
-Grundsätze
-1
-Die Verhütung von Wildschaden dient der naturnahen Waldbewirtschaftung, insbesondere dem Schutz der Naturverjüngungen, sowie dem Schutz
-von Liegenschaften, landwirtschaftlichen Kulturen und Nutztieren.
-2
-Der Regierungsrat erlässt zu diesem Zweck Vorschriften über die vom
-Staat selbst, von Grundeigentümern, Forst- und Jagdaufsichtsorganen und
-Pachtgesellschaften zu treffenden Massnahmen.
-§ 32
-Jagdliche Eingriffe
-1
-Das zuständige Departement kann auf Antrag oder von Amtes wegen die
-Pachtgesellschaften zu Regulierungen übersetzter Wildbestände oder zum
-Abschuss einzelner jagdbarer Tiere, die erheblichen Schaden anrichten,
-verpflichten.*
-2
-Ausserhalb der Jagdzeit und bei geschützten Tieren (§ 29) hat der Abschuss ohne Einsatz von Jagdhunden zu erfolgen.
-§ 33
-Schutz von Kulturen, Viehbeständen und Wald
-1
-Die Grundeigentümer sind verpflichtet, zum Schutze ihrer Kulturen und
-Haustiere gegen Wildschaden die zumutbaren Verhütungsmassnahmen zu
-treffen. Hiezu gehört insbesondere das fachgerechte und wirksame Einzäunen von Obst- und Gemüsekulturen , Beerenpflanzungen, Baumschulen, Zierpflanzenanlagen, Gärtnereien usw.
-2
-An Einzäunungskosten bei Obstertragsanlagen können Beiträge aus dem
-Jagdfonds entrichtet werden. Die näheren Bedingungen regelt der Regierungsrat.
-3
-Die Durchführung von Schutzmassnahmen für die Verhütung von Wildschaden im Wald obliegt den Forstorganen unter Mitwirkung der Pachtgesellschaften; diese haben Beiträge an die Schutzmassnahmen zu leisten.
-4
-Der Regierungsrat bezeichnet die Forstorgane, die für die Anordnung
-und Durchführung von zweckdienlichen waldbaulichen Vorkehren und
-von Verhütungsmassnahmen zuständig sind, und regelt die Einzelheiten
-für die Beitragsleistungen der Pachtgesellschaften.
+###### § 6 Freihändige Vergabe
 
-9
+<sup>1</sup> Nachfolgende Jagdreviere können vom Departement für maximal eine Pachtperiode freihändig verpachtet werden:
 
-626.11
-§ 34
-Selbsthilfemassnahmen
-1
-Grundeigentümer sind berechtigt, jagdbare Tiere in ihren Gebäulichkeiten ohne und in Kulturen der näheren Umgebung mit Bewilligung des zuständigen Departementes abzuschiessen oder durch Revierpächter oder
-Jagdaufseher abschiessen zu lassen, sofern dies zum Schutz von Haustieren, Liegenschaften und landwirtschaftlichen Kulturen erforderlich erscheint und ein eingetretener oder unmittelbar drohender Schaden nachgewiesen ist .
-2
-Der Regierungsrat bezeichnet die jagdbaren Tierarten, gegen welche die
-Selbsthilfemassnahmen zulässig sind, und bestimmt die Hilfsmittel und den
-Umkreis, in welchem sie angewendet werden dürfen.
-3
-Erlegte jagdbare Tiere sind gegen Entrichtung eines Schussgeldes den
-Pachtgesellschaften herauszugeben; erlegte geschützte Tiere gehören dem
-Staat.
+- a) Jagdreviere, welche nicht durch öffentliche Versteigerung verpachtet werden konnten;
+- b) Jagdreviere, für welche das Pachtverhältnis vor Ablauf der Pachtperiode beendet wurde.
 
-9. Entschädigung von Wildschaden
-§ 35
-Entschädigungspflicht im allgemeinen
-1
-Der Schaden, den jagdbare Tiere an landwirtschaftlichen Kulturen, Wald
-und Nutztieren anrichten, ist angemessen zu entschädigen.
-2
-Die Entschädigungspflicht entfällt,
-a)
-wenn der Geschädigte die ihm zumutbaren Verhütungsmassnahmen
-(nach § 33) unterlassen oder getroffene Schutzvorkehren nicht ordnungsgemäss unterhalten hat;
-b)
-bei Schäden durch Tiere, gegen welche Selbsthilfemassnahmen im
-Sinne von § 34 zulässig sind;
-c)
-bei Schäden in Parkanlagen und anderen Gebieten und Örtlichkeiten, wo die Jagd nicht ausgeübt werden kann;
-d)
-wenn der Wildschaden einen bestimmten, vom Regierungsrat festgelegten Betrag nicht übersteigt.
-§ 36
-Entschädigungspflicht von Kanton und Pachtgesellschaften
-1
-Der Kanton entschädigt unter Vorbehalt der Ausschlussgründe gemäss §
-35 Absatz 2 den in den Jagdrevieren durch jagdbare Tierarten nachweisbar
-angerichteten Schaden aus dem kantonalen Jagdfonds. Die Beteiligung
-der Pachtgesellschaften, in deren Revieren der Schaden entstanden ist, beträgt bei Wildschweinschäden generell 50%, bei Schäden verursacht durch
-andere jagdbare Tierarten kann der Kanton im Einzelfall bis zu maximal
-50% der Schadenhöhe auf die Pachtgesellschaften Rückgriff nehmen. Dabei sind die von den Pachtgesellschaften erbrachten Aufwendungen für
-Verhütungsmassnahmen zu berücksichtigen.*
-2
-An Schäden, die durch geschützte Tiere oder in Schutzgebieten verursacht werden, kann der Kanton Beiträge ausrichten. Bei Schäden durch
-bundesrechtlich bestimmte, geschützte Tiere und in eidgenössischen Jagdbanngebieten ist die Entschädigungspflicht des Bundes (Art. 13 Abs. 3 und
-4 JSG) einzubeziehen.*
-3
-Der Regierungsrat regelt die Einzelheiten der Entschädigungspflicht.
+<sup>2</sup> Bei der freihändigen Vergabe eines Jagdreviers kann auf die Wohnsitzpflicht für Mitglieder eines Jagdvereins gemäss § 4 Absatz 3 verzichtet werden.
 
-10
+###### § 7 Pachtzins
 
-626.11
-§ 37
-Ermittlung der Entschädigung
-1
-Entschädigungsansprüche für eingetretenen Wildschaden sind sofort
-nach Feststellung dem zuständigen Departement zu unterbreiten. Dieses
-erledigt entweder den Schadenfall selbst oder nimmt, wenn ein Rückgriff
-auf die Pachtgesellschaft in Frage kommt, unter Zuzug eines Vertreters der
-Pachtgesellschaft die Schadenabschätzung vor.
-2
-Kommt mit dem Geschädigten keine Einigung über Berechtigung oder
-Höhe der Schadenersatzforderung zustande, setzt das zuständige Departement durch Verfügung die Wildschadenvergütung und den allfällig daran
-zu erbringenden Anteil der Pachtgesellschaft fest.
-3
-Gegen solche Verfügungen steht dem Geschädigten und der Pachtgesellschaft innert 10 Tagen die Beschwerde an das Kantonale Verwaltungsgericht offen.
+<sup>1</sup> Der Regierungsrat legt auf Beginn einer Pachtperiode die jährlichen minimalen Pachtzinseinnahmen fest.
 
-10. Information, Ausbildung und Forschung
-§ 38
-Massnahmen
-1
-Der Regierungsrat legt die kantonalen Massnahmen fest, durch welche
-die Bevölkerung, insbesondere die heranwachsende Jugend in Schulen,
-über die Lebensweise der wildlebenden Tiere, ihre Bedürfnisse und ihren
-Schutz informiert wird. Er bewilligt hiefür und für ihm angezeigt erscheinende wissenschaftliche Untersuchungen und Forschungsarbeiten, insbesondere in Wildbiologie, Ornithologie und Oekologie, die notwendigen finanziellen Mittel.
-2
-Das zuständige Departement erlässt die für die Aus- und Weiterbildung
-der Jagdpolizeiorgane, Jagdleiter, Revierpächter und Jungjäger erforderlichen Weisungen und kann einschlägige Kurse durchführen oder fachkundige Organisationen damit betrauen und daran Beiträge leisten.
+<sup>2</sup> Für ausserkantonale Mitglieder eines Jagdvereins wird ein Zuschlag zum Pachtzins erhoben. Die Höhe des Zuschlags wird vom Regierungsrat vor der Versteigerung der Jagdreviere festgelegt.
 
-11. Finanzielles
-§ 39* Kantonaler Jagd- und Fischereifonds
-1
-Die dem Kanton aus dem Jagdregal, den Wildschadenzuschlägen sowie
-den zweckgebundenen Mitteln des Bundes zustehenden Einnahmen und
-die Einnahmen gemäss § 20 des Fischereigesetzes fliessen in den kantonalen Jagd- und Fischereifonds.
-§ 40* Verwendung des Jagd- und Fischereifonds
-1
-Der Jagd- und Fischereifonds wird zur Erfüllung der Aufgaben im Bereich
-Jagd und Fischerei eingesetzt.
-2
-Leistungen welche für den Vollzug notwendig sind, können teilweise
-oder ganz mittels Leistungsauftrag an Dritte übertragen werden.
-3
-Beiträge aus dem kantonalen Jagd- und Fischereifonds sind grundsätzlich
-an einen Leistungsauftrag zu binden.
+<sup>3</sup> Das Departement legt die Mindestpachtzinse für die einzelnen Jagdreviere auf Antrag einer, vom Regierungsrat gewählten, Revierschätzungskommission fest.
 
-11
+<sup>4</sup> Der Pachtzins kann bei wesentlichen und mehrjährigen Einschränkungen der bejagdbaren Waldfläche im Lauf der Pachtperiode auf Antrag des Jagdvereins vom Regierungsrat ermässigt werden.
 
-626.11
-12. Strafbestimmungen
-§ 41
-Anwendbares Recht
-1
-Widerhandlungen gegen die Jagdgesetzgebung werden im Kanton nach
-den Strafbestimmungen von Artikel 17 und 18 JSG verfolgt. Administrative
-Massnahmen seitens des zuständigen Departements wie Entzug der Jagdberechtigung bleiben vorbehalten.
-§ 42
-Strafverfolgung
-1
-Jagdaufseher, Polizeiorgane des Staates und eidgenössische Grenzwächter sind berechtigt und verpflichtet, Widerhandlungen gegen die kantonale und Bundes-Jagdgesetzgebung nachzugehen, Verdächtige anzuhalten
-und gegebenenfalls Strafanzeige einzureichen.
-2
-Die Durchsuchung von Räumen und Einrichtungen sowie die Beschlagnahme von Gegenständen im Zusammenhang mit Jagdvergehen und
--übertretungen richten sich nach den Vorschriften der solothurnischen
-Strafprozessordnung.
+<sup>5</sup> Kein Anspruch auf Ermässigung besteht insbesondere bei:
 
-13. Vollzug des Gesetzes
-§ 43
-Ausführungsbestimmungen
-1
-Der Regierungsrat erlässt die notwendigen Ausführungsbestimmungen.
-Soweit dieses Gesetz den Erlass von Verfügungen und die Erteilung von
-Bewilligungen nicht dem Regierungsrat vorbehält, ist hiezu das zuständige
-Departement befugt. Vorbehalten bleiben die bundesrechtlichen Bewilligungsvorschriften in JSG und JSV.
-2
-Gegen Verfügungen der zuständigen Departemente steht innert 10 Tagen die Beschwerde an das Kantonale Verwaltungsgericht offen.
-§ 44
-Jagdkommission
-1
-Der Regierungsrat ernennt eine kantonale Jagdkommission, die ihn und
-das zuständige Departement in allen fachtechnischen Fragen bei der
-Durchführung dieses Gesetzes berät. Er regelt Zusammensetzung und
-Pflichten dieser Kommission.
+- a) behördlich angeordneten Verlängerungen der Schonzeiten;
+- b) Einschränkungen der Liste der jagdbaren Wildtierarten;
+- c) verfügten Reduktionen von Wildtierbeständen.
 
-14. Übergangs- und Schlussbestimmungen
-§ 45
-Befreiung von der Jägerprüfung
-1
-Revierpächtern, Jagdgästen und Jagdaufsehern, denen vor Einführung
-der Jägerprüfung (29. Mai 1964) drei Jahresjagdpässe abgegeben worden
-sind, steht die Jagdberechtigung im ganzen Kanton ohne Ablegung der Jägerprüfung zu; sie unterliegen nicht der Beschränkung von § 12 Absatz 3.
-§ 46
-Weiterführung von Mehrfachpachten
-1
-Jagdberechtigte, die während der Pachtperiode 1981-1988 an zwei Revierpachten beteiligt sind, können die bisherigen Revierpachten noch für
-die Jagdpachtperiode 1989-1997 weiterführen.
-12
+###### § 8 Ende der Pacht
 
-626.11
-§ 47
-Inkrafttreten und Aufhebung bisherigen Rechts
-1
-Dieses Gesetz tritt auf den 1. Januar 1989 in Kraft. Die Bestimmungen der
-Abschnitte 2 und 3 (Reviere, Verpachtung der Reviere) treten nach Annahme durch das Volk für die Durchführung der Verpachtung der Periode
-1989-1996 vorzeitig in Kraft.
-2
-Mit dem Inkrafttreten dieses Gesetzes sind das Gesetz über Jagd und Vogelschutz vom 6. Dezember 19311) mit den seitherigen Änderungen sowie
-alle kantonalen Verordnungen, Reglemente, Instruktionen und Regierungsratsbeschlüsse, soweit sie mit dem vorliegenden Gesetz im Widerspruch stehen, aufgehoben.
-3
-Mit dem Inkrafttreten werden die Fonds zur Vergütung von Wildschäden,
-zur Hebung der Revierjagd und aus Jagdpachtertrag der Privatwaldbesitzer im kantonalen Jagdfonds zusammengelegt.
+<sup>1</sup> Die Pacht endet mit Ablauf der Pachtperiode.
 
-1)
+<sup>2</sup> Sie erlischt ausserdem nach erfolgloser Mahnung durch Verfügung des Departements, wenn:
 
-GS 72, 168; 75, 106; 77, 323; 83, 57, 258; 87, 298; 88, 683. 89 195.
+- a) der Jagdverein seinen gesetzlichen und finanziellen Verpflichtungen nicht nachkommt;
+- b) der Jagdverein wiederholt Verfügungen des Departements missachtet;
+- c) die erforderliche Mindestmitgliederzahl während mehr als zwölf Monaten unterschritten wird;
+- d) ein Jagdverein nicht mehr Gewähr für einen an den Lebensraum angepassten, die forstlichen, landwirtschaftlichen und naturschützerischen Anliegen respektierenden Jagdbetrieb bietet.
 
-13
+<sup>3</sup> Der dem Kanton aus einer vorzeitigen Beendigung der Pacht entstehende Schaden hat der betroffene Jagdverein zu tragen.
 
-626.11
-Änderungstabelle - Nach Beschluss
-Beschluss
-16.03.2004
-16.03.2004
-16.03.2004
-16.03.2004
-16.03.2004
-16.03.2004
-16.03.2004
-16.03.2004
-16.03.2004
-16.03.2004
-16.03.2004
-12.03.2008
-12.03.2008
+# 3. Jagdberechtigung
 
-14
+## 3.1. Jagdprüfung
 
-Inkrafttreten
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2009
-01.01.2009
+###### § 9 Jagdprüfung und Jagdfähigkeitsausweis
 
-Element
-§ 9 Abs. 2, c)
-§ 9 Abs. 2, d)
-§ 10 Abs. 5
-§ 11 Abs. 1, a)
-§ 12 Abs. 2
-§ 13 Abs. 1, a)
-§ 13 Abs. 1, b)
-§ 26 Abs. 1
-§ 32 Abs. 1
-§ 36 Abs. 1
-§ 36 Abs. 2
-§ 39
-§ 40
+<sup>1</sup> Der Regierungsrat regelt die Prüfungsbestimmungen zur Erlangung des solothurnischen Jagdfähigkeitsausweises und die Anerkennung ausserkantonaler und ausländischer Jagdfähigkeitsausweise in einer Verordnung.
 
-Änderung
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
+## 3.2. Jagdberechtigung und Jagdpässe
 
-GS Fundstelle
--
+###### § 10 Jagdberechtigung
 
-626.11
-Änderungstabelle - Nach Artikel
-Element
-§ 9 Abs. 2, c)
-§ 9 Abs. 2, d)
-§ 10 Abs. 5
-§ 11 Abs. 1, a)
-§ 12 Abs. 2
-§ 13 Abs. 1, a)
-§ 13 Abs. 1, b)
-§ 26 Abs. 1
-§ 32 Abs. 1
-§ 36 Abs. 1
-§ 36 Abs. 2
-§ 39
-§ 40
+<sup>1</sup> Jagdberechtigt ist, wer einen gültigen, vom Kanton Solothurn anerkannten Jagdpass oder ein anerkanntes Jagdpatent besitzt.
 
-Beschluss
-16.03.2004
-16.03.2004
-16.03.2004
-16.03.2004
-16.03.2004
-16.03.2004
-16.03.2004
-16.03.2004
-16.03.2004
-16.03.2004
-16.03.2004
-12.03.2008
-12.03.2008
+<sup>2</sup> Der Regierungsrat regelt die Voraussetzungen für den Bezug eines Jagdpasses und die Anerkennung ausserkantonaler Jagdpässe und Jagdpatente in einer Verordnung.
 
-Inkrafttreten
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2009
-01.01.2009
+###### § 11 Ausschluss von der Jagd
 
-Änderung
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
+<sup>1</sup> Von der Jagdberechtigung ausgeschlossen sind Personen, welche:
 
-GS Fundstelle
--
+- a) die Voraussetzungen für den Bezug eines Jagdpasses nicht mehr erfüllen;
+- b) keine Waffen besitzen, erwerben oder tragen dürfen;
+- c) durch richterlichen Entzug gemäss Artikel 20 JSG[^4] die Jagdberechtigung für die ganze Schweiz verloren haben;
+- d) durch administrativen Entzug die Jagdberechtigung für den Kanton Solothurn verloren haben.
 
-15
+<sup>2</sup> Der Ausschluss von der Jagd begründet keinen Schadenersatzanspruch.
+
+###### § 12 Jagdpassgebühren
+
+<sup>1</sup> Jagdpässe sind gebührenpflichtig, ausgenommen sind die Jahresjagdpässe für Jagdaufsichtsorgane.
+
+<sup>2</sup> Der Regierungsrat kann für Jagdgäste einen Wildschadenzuschlag von höchstens 300 Franken zur Jagdpassgebühr festlegen.
+
+<sup>3</sup> Für nicht oder nur teilweise benützte Jagdpässe besteht kein Anspruch auf Rückvergütung der Gebühren.
+
+# 4. Planung, Betrieb und Aufsicht der Jagd
+
+###### § 13 Aufgaben und Befugnisse des Kantons
+
+<sup>1</sup> Der Kanton überwacht die Wildtierbestände und die durch Wildtiere verursachten Auswirkungen auf die Artenvielfalt und die Lebensräume, insbesondere ihren Einfluss auf Wald, landwirtschaftliche Kulturen und Nutztiere. Er legt die kantonsweiten Massnahmen und Vorgehensweisen zur nachhaltigen Nutzung der Wildtierbestände fest.
+
+<sup>2</sup> Der Regierungsrat regelt die nachhaltige Nutzung der Wildtierbestände in einer Verordnung, insbesondere:
+
+- a) die jagdbaren Wildtierarten und deren Jagdzeiten;
+- b) die revierweise und revierübergreifende Jagd- und Abschussplanung;
+- c) die jagdbetrieblichen Vorschriften und Grundsätze;
+- d) die jagdlichen Massnahmen und den Einsatz jagdberechtigter Dritter in Gebieten mit grossem Wildschaden, in Seuchenfällen und zugunsten des Artenschutzes.
+
+###### § 14 Aufgaben und Befugnisse der Jagdvereine
+
+<sup>1</sup> Die Jagdvereine sind für die Jagd- und Abschussplanung, den Jagdbetrieb und die Jagdaufsicht in ihren Jagdrevieren zuständig. Sie nehmen Rücksicht auf berechtigte Anliegen der Bevölkerung, der Land- und Waldwirtschaft sowie des Natur-, Vogel- und Tierschutzes.
+
+<sup>2</sup> Die Jagdvereine erfassen die Wildtierbestände und -abgänge in ihren Jagdrevieren und melden der Fachstelle die benötigten Angaben für die Jagdstatistik sowie eine für die Jagdstatistik verantwortliche Person.
+
+<sup>3</sup> Die Jagdvereine sind dafür verantwortlich, dass die Wildtierbestände in ihrem Jagdrevier durch eine effiziente Regulation den örtlichen Verhältnissen angepasst sind.
+
+<sup>4</sup> Die Jagdvereine können Jagdgäste zur Teilnahme an der Jagd unter ihrer Aufsicht einladen. Sie sind zudem berechtigt, für die Gewährleistung des Jagdbetriebes Jagdgehilfen ohne Jagdberechtigung beizuziehen.
+
+<sup>5</sup> Das Departement kann Jagdvereine verpflichten, in Gebieten mit grossem Wildschaden, in Seuchenfällen und bei der Regulation bestimmter Wildtierarten, revierübergreifend zusammenzuarbeiten.
+
+###### § 15 Jagdaufsicht
+
+<sup>1</sup> Die Jagdaufsicht im Jagdrevier wird durch den betreffenden Jagdverein sichergestellt.
+
+<sup>2</sup> Jagdvereine sind verpflichtet, auf ihre Kosten einen Jagdaufseher oder eine Jagdaufseherin sowie eine Stellvertretung zu bestellen.
+
+<sup>3</sup> Jagdaufseher oder Jagdaufseherinnen müssen im Kanton Solothurn jagdberechtigt sein und das Jagdrevier innert nützlicher Frist erreichen können.
+
+<sup>4</sup> Jagdaufseher oder Jagdaufseherinnen üben die zum Schutz der Wildtiere und zur Gewährleistung der Jagd nötigen Aufsichts-, Vollzugs- und Kontrollaufgaben aus, soweit diese nicht einem anderen Organ oder einer Behörde obliegen.
+
+<sup>5</sup> Das Departement setzt insbesondere für die Aufsicht in eidgenössischen und kantonalen Wildtierschutzgebieten staatliche Jagdaufsichtsorgane ein.
+
+<sup>6</sup> Der Regierungsrat regelt die einzelnen Befugnisse und Pflichten der Jagdaufseher und Jagdaufseherinnen in einer Verordnung.
+
+###### § 16 Anrecht auf Wildtiere
+
+<sup>1</sup> Anrecht auf Wildtiere besteht für die Jagdvereine bei jagdbaren Wildtieren, welche in ihrem Jagdrevier erlegt, verendet oder verletzt aufgefunden wurden.
+
+<sup>2</sup> Anrecht auf Wildtiere besteht für den Kanton bei:
+
+- a) Wildtieren, welche in Wildtierschutzgebieten oder in nicht verpachteten Gebieten erlegt, verendet oder verletzt aufgefunden wurden;
+- b) allen geschützten Wildtieren;
+- c) jagdbaren Wildtieren, welche nicht nach den gesetzlichen Vorschriften oder den vom Kanton festgelegten Abschussplänen erlegt wurden.
+
+# 5. Arten- und Lebensraumschutz
+
+## 5.1. Artenschutz
+
+###### § 17 Artenschutz
+
+<sup>1</sup> Der Regierungsrat regelt in einer Verordnung insbesondere:
+
+- a) die Massnahmen bei schädlichen oder störenden Einwirkungen auf Wildtiere;
+- b) den Schutz der Mutter- und Jungtiere während der Jagd;
+- c) den Schutz der Vögel während der Brutzeit;
+- d) den Schutz einzelner Wildtiere von besonderer Bedeutung;
+- e) die Einschränkung oder das Verbot zur Fütterung von Wildtieren;
+- f) die Haltung bestimmter Wildtierarten, wenn diese die natürliche Lebensweise freilebender Wildtiere gefährden oder negativ beeinflussen kann.
+
+<sup>2</sup> Das Departement erlässt Massnahmen gegen die Ausbreitung von Neozoen. Es kann Jagdvereine zur Umsetzung dieser Massnahmen verpflichten oder die Massnahmen selber ausführen.
+
+###### § 18 Geschützte Wildtiere
+
+<sup>1</sup> Für Einfang, Haltung, Abschuss und Präparation bundesrechtlich geschützter Wildtiere gelten die bundesrechtlichen Vorschriften.
+
+###### § 19 Aussetzen und Entweichen von Wildtieren
+
+<sup>1</sup> Wildtiere dürfen nicht ausgesetzt werden.
+
+<sup>2</sup> Das Departement kann Ausnahmen bewilligen. Vorbehalten bleibt die Zuständigkeit des Bundes.
+
+<sup>3</sup> Werden Wildtiere unbewilligt ausgesetzt, trifft das Departement auf Kosten des Verursachers oder der Verursacherin Massnahmen, damit sich diese Wildtiere nicht ausbreiten und vermehren können.
+
+<sup>4</sup> Aus privater oder gewerblicher Haltung entwichene Wildtiere müssen der Fachstelle vom Halter oder von der Halterin umgehend gemeldet werden. Absatz 3 ist analog anwendbar.
+
+## 5.2. Lebensraumschutz
+
+###### § 20 Lebensraumschutz
+
+<sup>1</sup> Der Regierungsrat regelt den Schutz und die Vernetzung der Lebensräume von Wildtieren in einer Verordnung, insbesondere durch:
+
+- a) das Ausscheiden von Wildtierschutzgebieten, Vogelschutzreservaten und Wildruhezonen;
+- b) das Ausscheiden von Wildtierkorridoren;
+- c) örtliche und zeitliche Einschränkung von Freizeitaktivitäten, wenn diese erheblich störende Auswirkungen auf Lebensraum oder Lebensgemeinschaften von Wildtieren haben.
+
+<sup>2</sup> Das Ausscheiden von Wildtierschutzgebieten, Vogelschutzreservaten, Wildruhezonen und Wildtierkorridoren erfolgt im Nutzungsplanverfahren gemäss Planungs- und Baugesetzgebung.
+
+# 6. Wildschaden
+
+## 6.1. Verhütung von Wildschaden
+
+###### § 21 Verhütungsmassnahmen
+
+<sup>1</sup> Grundeigentümer und Grundeigentümerinnen sowie Bewirtschafter und Bewirtschafterinnen treffen zum Schutz des Waldes, der landwirtschaftlichen Kulturen und der Nutztiere auf eigene Kosten die zumutbaren Verhütungsmassnahmen gegen Wildschaden und sprechen diese mit den zuständigen Jagdvereinen ab.
+
+<sup>2</sup> Der Regierungsrat erlässt zu diesem Zweck Vorschriften über die vom Kanton selbst, von Grundeigentümern und Grundeigentümerinnen sowie von Bewirtschaftern und Bewirtschafterinnen zu treffenden Massnahmen in einer Verordnung.
+
+<sup>3</sup> Der Kanton kann Massnahmen für die Verhütung von Wildschaden unterstützen, insbesondere:
+
+- a) bei der Beschaffung von Grundlagen zum Beurteilen der Wildschadensituation;
+- b) beim Vorkommen von geschützten Wildtieren, die Wildschaden verursachen;
+- c) bei der Verbesserung der natürlichen Lebensräume im Wald;
+- d) bei Schaden in Schutzwäldern oder in wichtigen Wintereinstandsgebieten der Wildtiere;
+- e) bei der Förderung natürlicher Verhütungsmassnahmen.
+
+<sup>4</sup> Verhütungsmassnahmen gegen Wildschaden im Wald können gestützt auf das kantonale Waldgesetz vom 29. Januar 1995[^5] unterstützt werden.
+
+###### § 22 Jagdliche Verhütungsmassnahmen
+
+<sup>1</sup> Jagdvereine sorgen mit jagdlichen Massnahmen dafür, dass die Wildtierbestände auf einem für den Wald und die Landwirtschaft erträglichen Mass gehalten werden.
+
+<sup>2</sup> Bei grossem Wildschaden durch Wildschweine an landwirtschaftlichen Nutzflächen kann das Departement in Abhängigkeit von der Höhe des Schadens im Verhältnis zum Mindestpachtzins eines Jagdrevieres, folgende Massnahmen verfügen:
+
+- a) Anordnen von Verhütungsmassnahmen;
+- b) Vorgaben an die Bejagungsintensität und den Abschuss weiblicher Wildtiere;
+- c) Zulassung jagdberechtigter Dritter, wenn der Wildschaden den Mindestpachtzins übertroffen hat.
+
+<sup>3</sup> Werden die Abschussvorgaben von einem Jagdrevier wiederholt nicht erfüllt oder werden zur Jagd zugelassene jagdberechtigte Dritte an ihrem jagdlichen Einsatz behindert und übersteigt der Wildschaden wiederholt die zweifache Mindestpachtsumme, wird das Pachtverhältnis nach § 8 Absatz 2 beendet.
+
+<sup>4</sup> Das Departement kann Jagdvereine zum Abschuss einzelner geschützter oder jagdbarer Wildtiere, die erheblichen Schaden anrichten, verpflichten.
+
+###### § 23 Selbsthilfemassnahmen gegen Wildtiere
+
+<sup>1</sup> Selbsthilfemassnahmen gegen Wildtiere sind zulässig, wenn dies zum Schutz von Haus- und Nutztieren, Liegenschaften und landwirtschaftlichen Kulturen erforderlich erscheint und ein eingetretener oder unmittelbar drohender Schaden nachgewiesen ist.
+
+<sup>2</sup> Selbsthilfemassnahmen dürfen die Sicherheit von Personen und das Eigentum anderer nicht gefährden.
+
+<sup>3</sup> Grundeigentümer und Grundeigentümerinnen sowie Bewirtschafter und Bewirtschafterinnen haften für den von ihnen bei der Ausübung der Selbsthilfemassnahmen verursachten Schaden.
+
+<sup>4</sup> Der Regierungsrat erlässt in einer Verordnung die notwendigen Vorschriften und regelt die Bewilligungspflicht.
+
+## 6.2. Entschädigung von Wildschaden
+
+###### § 24 Grundsatz
+
+<sup>1</sup> Der Schaden, den jagdbare Wildtiere an Wald, landwirtschaftlichen Kulturen und Nutztieren anrichten, ist angemessen zu entschädigen.
+
+<sup>2</sup> Anstelle einer Schadenabgeltung können auch Beiträge an Verhütungsmassnahmen geleistet werden, wenn diese eine gute Wirkung erzielen und die Kosten in einem angemessenen Verhältnis zur möglichen Schadensumme stehen.
+
+<sup>3</sup> An Schaden, der durch geschützte Wildtiere oder in Schutzgebieten verursacht wird, kann der Kanton Beiträge ausrichten. Bei Schaden durch geschützte Wildtiere gemäss Artikel 10 der Jagdverordnung (JSV) vom 29. Februar 1988[^6] und in eidgenössischen Wildtierschutzgebieten oder Wasser- und Zugvogelreservaten richtet sich die Entschädigungspflicht nach Artikel 13 Absatz 3 und 4 JSG.[^7]
+
+<sup>4</sup> Der Regierungsrat regelt in einer Verordnung die Einzelheiten über die Entschädigung von Wildschaden.
+
+###### § 25 Entschädigungspflicht des Kantons
+
+<sup>1</sup> Der Kanton entschädigt, unter Vorbehalt von Absatz 3, den in den Jagdrevieren durch jagdbare Wildtiere nachweisbar angerichteten Schaden.
+
+<sup>2</sup> Für besonders wildschadengefährdete Wiesen und Weiden, in welchen wiederholt Schaden durch Wildschweine verursacht worden ist, kann in Absprache mit dem Bewirtschafter oder der Bewirtschafterin ein zeitlich befristeter pauschaler Flächenbeitrag ausgerichtet werden.
+
+<sup>3</sup> Die Entschädigungspflicht entfällt:
+
+- a) wenn der oder die Geschädigte die ihm oder ihr zumutbaren Verhütungsmassnahmen unterlassen oder getroffene Schutzvorkehrungen nicht ordnungsgemäss unterhalten hat;
+- b) wenn der oder die Geschädigte die Jagdausübung auf den geschädigten Flächen behindert oder verunmöglicht hat;
+- c) bei Schaden durch Tiere, gegen welche Selbsthilfemassnahmen im Sinne von § 23 zulässig sind;
+- d) bei Schaden in Gebieten und Örtlichkeiten, wo die Jagd nicht ausgeübt werden kann oder darf;
+- e) bei Schaden, welche den vom Regierungsrat in einer Verordnung festgelegten Bagatellbetrag nicht übersteigen;
+- f) wenn die Kulturen vor der Abschätzung geerntet wurden oder der Wildschaden vor der Abschätzung behoben wurde;
+- g) wenn für die betroffenen Wiesen oder Weiden bereits ein pauschaler Flächenbeitrag gemäss § 25 Absatz 2 ausgerichtet wurde;
+- h) wenn der Schaden anderweitig gedeckt wurde;
+- i) bei Schaden an Baumarten, die nicht den Empfehlungen der forstlichen Standortkartierung entsprechen.
+
+###### § 26 Beteiligung der Jagdvereine am Wildschweinschaden
+
+<sup>1</sup> Der Jagdverein beteiligt sich generell mit 35 Prozent an den Kosten, die dem Kanton gemäss § 24 Absatz 2 und § 25 Absatz 1 und 2 in ihrem Jagdrevier durch Wildschweine entstehen.
+
+<sup>2</sup> Die Beteiligung der Jagdvereine ist pro Kalenderjahr bis zum Betrag von 100 Prozent des Mindestpachtzinses ihres Jagdrevieres beschränkt.
+
+###### § 27 Ermittlung der Entschädigung
+
+<sup>1</sup> Entschädigungsansprüche für eingetretenen Wildschaden sind sofort nach dessen Feststellung dem zuständigen Jagdverein oder in Wildtierschutzgebieten der Fachstelle zur Ermittlung der Schadenhöhe zu melden.
+
+<sup>2</sup> Das Departement bezeichnet die Schadenhöhe, bis zu welcher Jagdvereine mit den Geschädigten den Wildschaden selber abschätzen. Übersteigt der Wildschaden diese Schadenhöhe oder will der Jagdverein den Schaden selber beheben, muss eine von der Fachstelle bestimmte sachverständige Person beigezogen werden.
+
+<sup>3</sup> Kommt mit dem Geschädigten oder der Geschädigten keine Einigung über die Berechtigung oder die Höhe der Schadenersatzforderung zustande, setzt das Departement durch Verfügung die Wildschadenvergütung und den allfällig daran zu erbringenden Anteil des Jagdvereins fest.
+
+# 7. Information, Ausbildung und Forschung
+
+###### § 28 Information und Forschung
+
+<sup>1</sup> Das Departement legt die Massnahmen fest, durch welche die Bevölkerung über die Lebensweise der wildlebenden Tiere, ihre Bedürfnisse und ihren Schutz informiert wird. Es veranlasst dazu wissenschaftliche Untersuchungen und Forschungsarbeiten, insbesondere in Wildtierbiologie, Ornithologie und Ökologie.
+
+###### § 29 Aus- und Weiterbildung
+
+<sup>1</sup> Das Departement erlässt die für die Aus- und Weiterbildung der Jagdaufsichtsorgane, Jagdberechtigten und Auszubildenden erforderlichen Weisungen. Es kann einschlägige Kurse durchführen oder fachkundige Organisationen damit betrauen und Beiträge daran leisten.
+
+# 8. Finanzielles
+
+###### § 30 Leistungsaufträge
+
+<sup>1</sup> Leistungen, welche für den Vollzug notwendig sind, können vom Departement teilweise oder ganz mittels Leistungsauftrag an Dritte übertragen werden.
+
+###### § 31 Entschädigung bei Vorkommen von Grossraubtieren
+
+<sup>1</sup> Jagdvereine können entschädigt werden, wenn Grossraubtiere in ihrem Jagdrevier regelmässig nachgewiesen werden.
+
+<sup>2</sup> Die Entschädigungssumme ist pro Kalenderjahr begrenzt auf maximal 10 Prozent des Gesamtpachtzinses im Kanton und pro Jagdrevier auf maximal 25 Prozent des Mindestpachtzinses für das betreffende Jagdrevier.
+
+###### § 32 Entschädigung bei Wildunfällen im Strassenverkehr
+
+<sup>1</sup> Der Verursacher oder die Verursacherin beteiligt sich am Aufwand, der dem Departement für die Bergung und Entsorgung von Fallwild sowie für das Ausfüllen des Unfallprotokolls bei Wildunfällen im Strassenverkehr entsteht, mit einem Pauschalbetrag gemäss Gebührentarif (GT) vom 8. März 2016[^8].
+
+<sup>2</sup> Jagdvereine haben gegenüber dem Verursacher oder der Verursacherin für die Bergung und Entsorgung von Fallwild sowie für das Ausfüllen des Unfallprotokolls bei Wildunfällen im Strassenverkehr dieselben Entschädigungsansprüche wie das Departement gemäss Absatz 1.
+
+<sup>3</sup> Bei Streitigkeiten zwischen den Jagdvereinen und dem Verursacher oder der Verursacherin legt das Departement die Entschädigung fest.
+
+# 9. Strafbestimmungen
+
+###### § 33 Übertretungen
+
+<sup>1</sup> Widerhandlungen gegen die Bestimmungen der § 5 Absatz 5, § 10, § 13, § 17 Absatz 1, § 19, § 20 und § 23 dieses Gesetzes oder gegen gestützt darauf ergangene Ausführungsbestimmungen werden mit Busse bis 20‘000 Franken bestraft. Bei fahrlässigem Handeln wird eine Busse bis 10‘000 Franken ausgesprochen.
+
+<sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
+
+<sup>3</sup> Vorbehalten sind Artikel 17 und 18 des JSG[^9] sowie die Bestimmungen über den administrativen Entzug der Jagdberechtigung.
+
+<sup>4</sup> Der Regierungsrat kann durch Verordnung das Departement ermächtigen, bei geringfügigen Übertretungen des kantonalen Jagdgesetzes Bussen zu erheben, sofern der oder die Fehlbare damit einverstanden ist. Der Regierungsrat bezeichnet die Übertretungstatbestände und stellt den Tarif auf.
+
+###### § 34 Administrativer Entzug der Jagdberechtigung
+
+<sup>1</sup> Das Departement kann die Jagdberechtigung für die Dauer von mindestens einem Jahr und höchstens zehn Jahren entziehen oder verweigern, bei:
+
+- a) Missachten von jagdbetrieblichen Vorschriften und Grundsätzen;
+- b) Missachten von Verfügungen des Departements;
+- c) Erschleichen einer Jagdberechtigung mit unwahren Angaben;
+- d) Verletzung von Pflichten bei der Ausübung der Jagdaufsicht.
+
+<sup>2</sup> Der administrative Entzug der Jagdberechtigung begründet in keinem Fall eine Schadenersatzpflicht des Kantons.
+
+###### § 35 Mitteilungspflicht
+
+<sup>1</sup> Urteile der Strafbehörden sowie Einstellungsverfügungen, welche die eidgenössische und kantonale Jagdgesetzgebung betreffen, sind der Fachstelle zu melden.
+
+###### § 36 Strafverfolgung
+
+<sup>1</sup> Jagdaufsichtsorgane sind verpflichtet, Widerhandlungen gegen die kantonale und eidgenössische Jagdgesetzgebung nachzugehen, Verdächtige anzuhalten und gegebenenfalls Strafanzeige einzureichen.
+
+<sup>2</sup> Die Durchsuchung von Fahrzeugen, Räumen und Einrichtungen sowie die Sicherstellung von Gegenständen im Zusammenhang mit Jagdvergehen und -übertretungen richten sich nach den Vorschriften der eidgenössischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^10]. Diese Massnahmen sind den Strafverfolgungsbehörden gemäss § 3 Buchstaben a und c des Einführungsgesetzes zur eidgenössischen Strafprozessordnung (EG StPO) vom 10. März 2010[^11] vorbehalten.
+
+###### § 37 Wertersatz
+
+<sup>1</sup> Jagdvereine können für widerrechtlich erlegte oder getötete jagdbare Wildtiere in ihrem Jagdrevier von der verursachenden Person Wertersatz verlangen.
+
+<sup>2</sup> Das Departement kann für widerrechtlich erlegte oder getötete Wildtiere in Schutzgebieten und nicht verpachteten Gebieten sowie für widerrechtlich erlegte oder getötete geschützte Wildtiere von der verursachenden Person Wertersatz verlangen.
+
+<sup>3</sup> Für widerrechtlich getötete jagdbare oder geschützte Wildtiere, welche für wissenschaftliche Zwecke mit einem Halsband markiert worden sind, kann das Departement einen Zuschlag für den Fang- und Markierungsaufwand verlangen.
+
+<sup>4</sup> Der zivilrechtliche Anspruch auf Wertersatz nach den Absätzen 1 bis 3 ist im Klageverfahren geltend zu machen.
+
+<sup>5</sup> Der Regierungsrat legt die Höhe des Wertersatzes pro Wildtierart und den Zuschlag für den Fang- und Markierungsaufwand fest.
+
+# 10. Ausführungsbestimmungen und Rechtsschutz
+
+###### § 38 Ausführungsbestimmungen
+
+<sup>1</sup> Der Regierungsrat erlässt die notwendigen Ausführungsbestimmungen durch Verordnung.
+
+<sup>2</sup> Das Departement erlässt die notwendigen Weisungen.
+
+###### § 39 Rechtsschutz
+
+<sup>1</sup> Soweit dieses Gesetz keine andere Regelung vorsieht, werden Verfügungen vom Departement erlassen. Vorbehalten bleiben die bundesrechtlichen Bewilligungsvorschriften in JSG[^12] und JSV[^13].
+
+<sup>2</sup> Gegen Verfügungen des Departements steht innert zehn Tagen die Beschwerde an das Kantonale Verwaltungsgericht offen.
+
+###### § 40 Jagdkommission
+
+<sup>1</sup> Der Regierungsrat ernennt eine kantonale Jagdkommission, die ihn und das Departement in fachtechnischen Fragen beim Vollzug dieses Gesetzes berät.
+
+<sup>2</sup> Der Regierungsrat regelt die Zusammensetzung und die Aufgaben dieser Kommission in einer Verordnung.
+
+# 11. Übergangs- und Schlussbestimmungen
+
+###### § 41 Vereinsgründung
+
+<sup>1</sup> Die bestehenden Pachtgesellschaften haben sich bis spätestens ein Jahr nach Inkrafttreten dieses Gesetzes als Jagdvereine im Sinne von § 4 zu konstituieren.
+
+<sup>2</sup> Kommt eine Pachtgesellschaft der Verpflichtung gemäss Absatz 1 nicht innert Frist nach, wird das Pachtverhältnis analog zu § 8 Absatz 2 und 3 vorzeitig beendet.
+
+<sup>3</sup> Bis zur vollzogenen Vereinsgründung haben die Pachtgesellschaften die gleichen Rechte und Pflichten wie die Jagdvereine.
+
+<sup>4</sup> Das Departement kann in begründeten Fällen jeweils für ein Kalenderjahr, längstens aber bis zum Ende der aktuellen, bis 31. Dezember 2020 laufenden Pachtperiode die Unterschreitung der Mindestmitgliederanzahl bewilligen.
+
+###### § 42 Pachtverträge
+
+<sup>1</sup> Die Bestimmungen dieses Gesetzes und seiner Ausführungsbestimmungen gehen den Bestimmungen der geltenden Pachtverträge vor. Die Pachtverträge sind vom Departement von Amtes wegen auf 1. Januar 2018 entsprechend anzupassen.
+
+KRB Nr. RG 0121a/2016 vom 9. November 2016.
+
+Dieser Beschluss unterliegt dem fakultativen Referendum.
+
+Die Referendumsfrist ist am 3. März 2017 unbenutzt abgelaufen.
+
+Vom Bund genehmigt am 3. März 2017.
+
+Inkrafttreten am 1. Januar 2018.
+
+Publiziert im Amtsblatt vom 5. Mai 2017.
+
+GS 2016, 38
+
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 09.11.2016 | 01.01.2018 | Erlass | Erstfassung | GS 2016, 38 |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 09.11.2016 | 01.01.2018 | Erstfassung | GS 2016, 38 |
+
+[^1]: SR 922.0.
+[^2]: BGS 111.1.
+[^3]: SR 210.
+[^4]: SR 922.0.
+[^5]: BGS 931.11.
+[^6]: SR 922.01.
+[^7]: SR 922.0.
+[^8]: BGS 615.11.
+[^9]: SR 922.0.
+[^10]: SR 312.0.
+[^11]: BGS 321.3.
+[^12]: SR 922.0.
+[^13]: SR 922.01.
