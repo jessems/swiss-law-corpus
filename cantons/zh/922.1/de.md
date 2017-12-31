@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "922.1"
 title: "Gesetz über Jagd und Vogelschutz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/128740/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/128742/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22938"
 format: "pdf"
 ---
@@ -36,16 +36,14 @@ Pachtjahres nicht zustande, entscheidet die Direktion.29
 oder eines Teiles desselben verzichten und das nicht verpachtete
 Gebiet als Wildschongebiet erklären. Sie können ferner kleinere
 Flächen als Vogelschutzgebiete oder Naturschutz-Reservate erklären.
-Unter Zustimmung des Gemeinderates steht das Recht auf Schaffung
-von Vogelschutzgebieten und Naturschutz-Reservaten auch Privaten
-zu.
+Unter Zustimmung des Gemeindevorstands33 steht das Recht auf Schaffung von Vogelschutzgebieten und Naturschutz-Reservaten auch Privaten zu.
 2 Wildschongebiete sind für die Jagd gesperrt. Die Gemeinden sind
 befugt, die Jagd auf Wild in Vogelschutzgebieten ganz oder für gewisse
 Zeiten zu verbieten.
 3 Für Wildschaden in diesen Gebieten haftet die Gemeinde.
 4 Die Gemeinde sorgt in ihren Wildschongebieten für die Wildhut.
 
-1. 1. 13 - 79
+1. 1. 18 - 99
 
 1
 
@@ -113,7 +111,7 @@ Pächter erstrecken sich in diesem Fall auf das ganze Gebiet.
 Schongebiete. Die Direktion kann geeignete Personen mit dem Abschuss schädlicher Vögel betrauen.
 2 Sie trifft die nötigen Anordnungen für den Wildschutz auf diesen
 Seen.
-1. 1. 13 - 79
+1. 1. 18 - 99
 
 3
 
@@ -145,8 +143,7 @@ worden sind.
 im Einzelfall eine ein- bis zehnjährige administrative Sperrfrist zu verfügen, welche in den Fällen gemäss lit. i und k vom Datum des Strafurteils an läuft.
 § 12. Die Weiterverpachtung eines Reviers oder einzelner Teile
 desselben ist untersagt; dagegen kann der Jagdpächter für die Dauer
-der Pacht einzelne Revierteile mit Zustimmung des Gemeinderates an
-benachbarte Pächter abtreten.
+der Pacht einzelne Revierteile mit Zustimmung des Gemeindevorstands33 an benachbarte Pächter abtreten.
 § 13.26
 § 14. 1 Pächter, Jagdgast und Jagdaufseher sind verpflichtet, einen
 Jagdpass zu lösen.
@@ -187,7 +184,7 @@ er nicht hätte verabfolgt werden dürfen.
 Schaden, den er oder die von ihm dabei verwendeten Hunde verursachen. Er ist verpflichtet, sich für den Schaden bei einer in der
 Schweiz konzessionierten Versicherungsgesellschaft zu versichern.
 
-1. 1. 13 - 79
+1. 1. 18 - 99
 
 5
 
@@ -218,7 +215,8 @@ ein Anspruch auf Rückerstattung des Pachtzinses steht ihm nicht zu.
 das Jagdrecht, so setzen die übrigen Mitglieder das Pachtverhältnis
 fort.
 5 Die Gesellschaft ist berechtigt, sich für den Rest der Pachtdauer
-zu ergänzen, sofern der Gemeinderat gegen die Person des neuen Mitgliedes keine Einwendungen erhebt.
+zu ergänzen, sofern der Gemeindevorstand33 gegen die Person des
+neuen Mitgliedes keine Einwendungen erhebt.
 § 25. Bei Vorkommen von Tierseuchen oder aus anderen wichtigen Gründen kann die zuständige Direktion25 die Jagd für den ganzen
 Kanton oder für einzelne Teile desselben für kürzere oder längere Zeit
 einschränken oder ganz verbieten oder den Abschuss bestimmter
@@ -267,7 +265,7 @@ ist die Jagd verboten.
 2 Bei der Jagd darf die Schussabgabe nicht aus einem Motorfahrzeug erfolgen. Das Fahrzeug darf auch nicht als Deckung oder als Auflage für das Gewehr benützt werden.
 3 Die Jagd auf Wasservögel aus einem Boot mit laufendem Motor
 ist untersagt.17
-1. 1. 13 - 79
+1. 1. 18 - 99
 
 7
 
@@ -314,7 +312,8 @@ Gesetz über Jagd und Vogelschutz
 2 Hunde, die beim Wildern getroffen werden, können von den
 Jagdpächtern und von den mit der Jagdpolizei betrauten Personen
 getötet werden, sofern ihr Eigentümer vom Pächter schriftlich verwarnt worden ist. Ist der Eigentümer eines wildernden Hundes nicht
-bekannt, so kann der zuständige Gemeinderat den Abschuss des Hundes durch Jagdpächter oder Jagdpolizeiorgane bewilligen.
+bekannt, so kann der zuständige Gemeindevorstand33 den Abschuss
+des Hundes durch Jagdpächter oder Jagdpolizeiorgane bewilligen.
 3 Die Gemeinden können bestimmen, dass im ganzen Gebiet oder
 in Gebietsteilen ihrer Wildschonreviere und Vogelschutzgehölze die
 für das Wild gefährlichen Hunde an der Leine zu führen sind. Die
@@ -338,7 +337,7 @@ im Innern von Gebäuden, unter Vordächern und in eingefriedigten
 Geflügelhöfen und Kleintierhaltungen unter Verwendung von Kastenfallen gestattet. Sie können dieses Recht jagdberechtigten Personen
 des betreffenden Reviers übertragen.
 
-1. 1. 13 - 79
+1. 1. 18 - 99
 
 9
 
@@ -347,9 +346,8 @@ des betreffenden Reviers übertragen.
 Gesetz über Jagd und Vogelschutz
 
 § 36bis. Das Legen von Gift und Betäubungsmitteln, das Anbringen von Selbstschüssen, der Gebrauch von explodierenden Geschossen und von Sprengstoffen, das Ausräuchern, Vergasen, Ausschwemmen und Anbohren von Fuchs und Dachs sowie die Anwendung von
-Schlingen, Drahtschnüren, Netzen und anderen Fangvorrichtungen
-sind verboten. Das Graben nach Fuchs und Dachs darf nur mit
-Bewilligung des Grundbesitzers erfolgen.
+Schlingen, Drahtschnüren, Netzen und anderen Fangvorrichtungen sind
+verboten. Das Graben nach Fuchs und Dachs darf nur mit Bewilligung des Grundbesitzers erfolgen.
 § 36ter. 1 Die Treibjagd ist nur in der beschränkten Form der
 Gemeinschaftsjagd gestattet.
 2 Bei Gemeinschaftsjagden hat einer der Revierpächter die Jagdleitung zu übernehmen. Die Beteiligten haben seinen Weisungen Folge
@@ -407,7 +405,7 @@ kann den Gemeinden das Recht einräumen, den Bestand an verwilderten Haustauben 
 Schäden an Bauwerken oder im Interesse der Hygiene erforderlich
 ist.
 2 Für den bei der Ausübung dieser Befugnisse entstehenden Schaden sind die Grundbesitzer haftbar.
-1. 1. 13 - 79
+1. 1. 18 - 99
 
 11
 
@@ -432,13 +430,13 @@ Pächters.
 3 Als Abwehrmittel sind nur Waffen zulässig, die bei der Jagd von
 den Revierpächtern und Jagdaufsichtsorganen verwendet werden dürfen. Vorbehalten bleibt die Verwendung von Kastenfallen gemäss § 36
 Abs. 4.
-§ 43. Hat sich in einem Revier der Bestand einer jagdbaren Wildart über das tragbare Mass hinaus vermehrt, kann der Gemeinderat
-vom Pächter deren Verminderung im Rahmen der nach § 28 Abs. 2
-erlassenen Vorschriften verlangen. Das Begehren muss vor dem 1. Oktober gestellt werden. Kommt der Pächter diesem Verlangen nicht
-oder ungenügend nach, kann der Gemeinderat den Pachtvertrag vor
-dem 1. Februar auf Ende des Pachtjahres kündigen. Gegen die Kündigung kann der Pächter an die zuständige Direktion21 rekurrieren.
-§ 44. Das Aussetzen von Wild ist nur mit Erlaubnis der zuständigen Direktion21 zulässig. Diese setzt sich mit dem Gemeinderat und
-nötigenfalls mit den Bundesbehörden ins Einvernehmen.
+§ 43. Hat sich in einem Revier der Bestand einer jagdbaren Wildart über das tragbare Mass hinaus vermehrt, kann der Gemeindevorstand33 vom Pächter deren Verminderung im Rahmen der nach § 28
+Abs. 2 erlassenen Vorschriften verlangen. Das Begehren muss vor dem
+1. Oktober gestellt werden. Kommt der Pächter diesem Verlangen nicht
+oder ungenügend nach, kann der Gemeindevorstand33 den Pachtvertrag
+vor dem 1. Februar auf Ende des Pachtjahres kündigen. Gegen die Kündigung kann der Pächter an die zuständige Direktion21 rekurrieren.
+§ 44. Das Aussetzen von Wild ist nur mit Erlaubnis der zuständigen Direktion21 zulässig. Diese setzt sich mit dem Gemeindevorstand33
+und nötigenfalls mit den Bundesbehörden ins Einvernehmen.
 § 45. 1 Der Pächter vergütet dem Geschädigten den durch das
 Wild angerichteten Schaden6. Schäden unter Fr. 300 werden nicht vergütet.27
 2 Die Mitglieder einer Pachtgesellschaft haften solidarisch.
@@ -479,7 +477,7 @@ Beitrag geleistet werden.
 einen Wildschaden nicht einigen, entscheidet die zuständige Direktion.
 §§ 47 und 48.31
 
-1. 1. 13 - 79
+1. 1. 18 - 99
 
 13
 
@@ -526,7 +524,7 @@ Gesetz über Jagd und Vogelschutz
 2 Die Revierpächter sind berechtigt, Jagdaufseher anzustellen. Diese
 müssen im Besitz eines amtlichen Ausweises und einer Jagdkarte sein.
 Hinsichtlich ihrer Person bedarf es der Zustimmung des für das Revier
-zuständigen Gemeinderats.
+zuständigen Gemeindevorstands33.
 3 Als Jagdaufseher und Wildhüter dürfen nur Schweizerbürger angestellt werden. Sie sind vom Statthalter ins Handgelübde zu nehmen.
 § 11 gilt auch für die Wildhüter.30
 
@@ -554,7 +552,7 @@ den Statthalterämtern.
 unerlaubter Jagd gebrauchten Waffen und Fanggeräte sind zu beschlagnahmen. Die zuständige Direktion21 bestimmt, was mit den beschlagnahmten Gegenständen zu geschehen hat. Der Jagdfrevler hat in
 Pachtrevieren dem Jagdpächter, in Schongebieten dem Staate beziehungsweise der Gemeinde den Wert des gefrevelten Wildes zu vergüten.
 § 58.
-1. 1. 13 - 79
+1. 1. 18 - 99
 
 15
 
@@ -633,6 +631,7 @@ Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 587; ABl 2009,
 1489). In Kraft seit 1. Januar 2011.
 32 Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht
 vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
-1. 1. 13 - 79
+33 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
+1. 1. 18 - 99
 
 17
