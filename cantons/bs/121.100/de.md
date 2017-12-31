@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "121.100"
 title: "Bürgerrechtsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/14896/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/240178/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3542"
 format: "pdf"
 ---
@@ -13,640 +13,448 @@ Bürgerrechtsgesetz
 
 121.100
 
-Bürgerrechtsgesetz 1) (BüRG)
-Vom 29. April 1992 (Stand 1. Januar 2017)
+Bürgerrechtsgesetz
+(BüRG)
+Vom 19. Oktober 2017 (Stand 1. Januar 2018)
 Der Grosse Rat des Kantons Basel-Stadt,
-auf Antrag des Regierungsrates, beschliesst aufgrund des § 24 der
-Verfassung vom 2. Dezember 1889 2):
+gestützt auf Art. 3 und 38 der Bundesverfassung der Schweizerischen Eidgenossenschaft (BV) vom
+18. April 1999 1) sowie § 39 der Verfassung des Kantons Basel-Stadt vom 23. März 2005 2), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 16.1642.02 vom 25. April 2017 sowie in den Bericht der Justiz-, Sicherheits- und Sportkommission Nr. 16.1642.03 vom 13. September 2017,
+beschliesst:
 
-1. Abschnitt: Allgemeines
+1. Allgemeines
 § 1
 
-Gesetzliche Grundlagen
+Geltungsbereich
 
-Das baselstädtische Bürgerrecht wird nach den Vorschriften der
-kantonalen und eidgenössischen Gesetzgebung erworben oder verloren:
-von Gesetzes wegen oder
-durch behördlichen Beschluss.
+Dieses Gesetz regelt den Erwerb und Verlust des Kantons- und Gemeindebürgerrechts, soweit nicht
+Bundesrecht zur Anwendung kommt.
 1
 
-2. Abschnitt: Erwerb und Verlust von Gesetzes wegen
-2.I. Erwerb
-2.I.A. Familienrechtliche Vorgänge
 § 2
-Der Erwerb des Bürgerrechts durch Abstammung oder Standesänderung richtet sich nach Bundesrecht.
+
+Findelkinder
+
+Das im Kanton aufgefundene Findelkind erwirbt das Bürgerrecht derjenigen Gemeinde, in der es gefunden worden ist.
 1
 
-2.I.B Findelkind
+2. Voraussetzungen für die Aufnahme in das Bürgerrecht
+2.1. Allgemeine Bestimmungen
 § 3
-Das Bürgerrecht des Findelkindes richtet sich nach Bundesrecht;
-eserwirbt das Bürgerrecht derjenigen Gemeinde, in der es gefundenworden ist.
+
+Formelle Voraussetzungen
+
+Bewerberinnen und Bewerber können ein Gesuch um Aufnahme in das Bürgerrecht ihrer Wohnsitzgemeinde einreichen, wenn sie seit mindestens zwei Jahren ununterbrochen in dieser Gemeinde wohnen.
 2
-Die Feststellung des Bürgerrechts erfolgt durch den Regierungsrat.
+Das Mindestalter für das Einreichen eines selbstständigen Gesuchs um Aufnahme in das Bürgerrecht
+beträgt zwölf Jahre.
+1
+
+2.2. Ausländerinnen und Ausländer
+§ 4
+1
+
+Materielle Voraussetzungen
+
+Die Aufnahme in das Bürgerrecht setzt voraus, dass die Bewerberinnen oder Bewerber:
+a)
+erfolgreich integriert sind;
+b)
+mit den schweizerischen und örtlichen Lebensverhältnissen vertraut sind; und
+c)
+keine Gefährdung der inneren oder äusseren Sicherheit der Schweiz darstellen.
+
+§ 5
 1
 
 1)
 2)
 
-Kurztitel beigefügt durch GRB vom 24. 1. 2001 (wirksam seit 11. 3. 2001).
-SG 111.100.
+Integrationskriterien
+
+Eine erfolgreiche Integration zeigt sich insbesondere:
+a)
+im Beachten der öffentlichen Sicherheit und Ordnung;
+SR 101
+SG 111.100
 
 1
-
-121.100
-
-Bürgerrecht
-
-2.II. Verlust
-2.II.A. Familienrechtliche Vorgänge
-1. Verlust des Schweizerbürgerrechts
-§ 4
-Der Verlust des Schweizerbürgerrechts infolge Standesänderung
-oder Verwirkung bei Geburt im Ausland richtet sich nach Bundesrecht.
-1
-
-2. Verlust des Kantons- oder eines Gemeindebürgerrechts
-§ 5
-
-a) Standesänderung
-
-Der Verlust des Kantons- oder Gemeindebürgerrechts infolge Standesänderung richtet sich nach Bundesrecht.
-1
-
-§ 6
-
-b) Findelkind
-
-Das unmündige Findelkind verliert das gemäss § 3 erworbene
-Kantons- oder Gemeindebürgerrecht, wenn seine Abstammung festgestellt ist; der Verlust des Schweizerbürgerrechts richtet sich nach
-Bundesrecht.
-1
-
-2.II.B. Erwerb eines andern Kantonsbürgerrechts
-§ 7 3)
-
-1. Einbürgerung einer Baslerbürgerin oder eines Baslerbürgers in einem andern Kanton
-
-Baslerbürgerinnen oder Baslerbürger, die ein anderes Kantonsbürgerrecht erwerben, behalten ihr bisheriges Bürgerrecht. Sie können jedoch innert zwei Monaten nach der Einbürgerung schriftlich gegenüber dem Zivilstandsamt erklären, auf dieses zu verzichten.
-1
-
-§ 8 4)
-
-3)
-
-4)
-
-2
-
-2. Einbürgerung von Kindern in einem andern Kanton
-
-§ 7 in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012; Geschäfts nr. 08.2131).
-§ 8 aufgehoben durch GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012; Geschäftsnr. 08.2131).
 
 Bürgerrechtsgesetz
 
+b)
+c)
+d)
+e)
+
+§ 6
+1
+
+in der Respektierung der Werte der Bundes- und der Kantonsverfassung;
+in der Fähigkeit, sich im Alltag in Wort und Schrift in der deutschen Sprache zu verstän digen;
+in der aktiven Teilnahme am Wirtschaftsleben oder am Erwerb von Bildung; und
+in der Förderung und Unterstützung der Integration der Ehefrau oder des Ehemannes, der
+eingetragenen Partnerin oder des eingetragenen Partners oder der minderjährigen Kinder,
+über welche die elterliche Sorge ausgeübt wird.
+Beachten der öffentlichen Sicherheit und Ordnung
+
+Die öffentliche Sicherheit und Ordnung beachtet nicht, wer:
+a)
+gesetzliche Vorschriften und behördliche Verfügungen erheblich oder wiederholt missachtet;
+b)
+öffentlich-rechtliche oder wichtige privatrechtliche Verpflichtungen finanzieller Natur
+nicht erfüllt;
+c)
+nachweislich Verbrechen oder Vergehen gegen den öffentlichen Frieden, Völkermord,
+Verbrechen gegen die Menschlichkeit, oder Kriegsverbrechen öffentlich billigt oder dafür
+wirbt.
+
+§ 7
+1
+
 121.100
 
-2.II.C. Erwerb eines andern Gemeindebürgerrechts innerhalb des
-Kantons
-§ 9 5)
-Baslerbürgerinnen und Baslerbürger, die innerhalb des Kantons ein
-anderes Gemeindebürgerrecht erwerben, behalten ihr bisheriges Bürgerrecht. Sie können jedoch innert zwei Monaten nach der Einbürgerung schriftlich gegenüber dem Zivilstandsamt erklären, auf dieses zu
-verzichten.
+Respektierung der Werte der Bundes- und der Kantonsverfassung
+
+Als Werte der Bundes- und der Kantonsverfassung gelten namentlich:
+a)
+die rechtsstaatlichen Prinzipien sowie die freiheitlich demokratische Grundordnung;
+b)
+die Grundrechte.
+
+§ 8
+
+Sprachnachweis
+
+Die Bewerberinnen oder Bewerber müssen in der deutschen Sprache mündliche Sprachkompetenzen
+mindestens auf dem Referenzniveau B1 und schriftliche Sprachkompetenzen mindestens auf dem Re ferenzniveau A2 des in Europa allgemein anerkannten Referenzrahmens für Sprachen nachweisen.
+2
+Der Nachweis für die Sprachkompetenzen nach Abs. 1 gilt als erbracht, wenn die Bewerberinnen
+oder Bewerber:
+a)
+die deutsche Sprache als Muttersprache sprechen und schreiben;
+b)
+während mindestens fünf Jahren die obligatorische Schule in deutscher Sprache und im
+deutschsprachigen Raum besucht haben;
+c)
+eine Ausbildung auf Sekundarstufe II oder Tertiärstufe in deutscher Sprache und im
+deutschsprachigen Raum abgeschlossen haben; oder
+d)
+über einen Sprachnachweis verfügen, der die Sprachkompetenzen nach Abs. 1 bescheinigt und der sich auf einen Sprachtest abstützt, der den allgemein anerkannten Qualitätsstandards für Sprachtestverfahren entspricht.
 1
 
-2.III. Feststellungsverfahren
+§ 9
+
+Teilnahme am Wirtschaftsleben oder am Erwerb von Bildung
+
+Die Bewerberinnen oder Bewerber nehmen am Wirtschaftsleben teil, wenn sie die Lebenshaltungskosten und Unterhaltsverpflichtungen im Zeitpunkt der Gesuchstellung und der Aufnahme in das Bürgerrecht decken durch Einkommen, Vermögen oder Leistungen Dritter, auf die ein Rechtsanspruch besteht.
+2
+Die Bewerberinnen oder Bewerber nehmen am Erwerb von Bildung teil, wenn sie im Zeitpunkt der
+Gesuchstellung oder der Aufnahme in das Bürgerrecht in Aus- oder Weiterbildung sind.
+3
+Wer in den drei Jahren unmittelbar vor der Gesuchstellung oder während des Verfahrens um Aufnahme in das Bürgerrecht Sozialhilfe bezieht, erfüllt nicht das Erfordernis der Teilnahme am Wirtschaftsleben oder des Erwerbs von Bildung, ausser die bezogene Sozialhilfe wird vollständig zurückerstattet.
+1
+
+2
+
+Bürgerrechtsgesetz
+
 § 10
-Zur Feststellung, ob eine Person das Schweizerbürgerrecht (Art. 49
-BG), das Kantonsbürgerrecht oder ein Gemeindebürgerrecht besitzt,
-ist der Regierungsrat zuständig.
+
+121.100
+
+Förderung der Integration der Familienmitglieder
+
+Die Bewerberinnen oder Bewerber fördern die Integration der Familienmitglieder, wenn sie diese unterstützen:
+a)
+beim Erwerb von Sprachkompetenzen in der deutschen Sprache;
+b)
+bei der aktiven Teilnahme am Wirtschaftsleben oder am Erwerb von Bildung;
+c)
+bei der Teilnahme am sozialen und kulturellen Leben der Gesellschaft in Kanton und
+Gemeinde; oder
+d)
+bei anderen Aktivitäten, die zu ihrer Integration in der Schweiz beitragen.
 1
 
-3. Abschnitt: Erwerb und Verlust durch behördlichen Beschluss
-3.I. Erwerb
-3.I.A. Ordentliche Einbürgerung
-Erstes Kapitel Allgemeine Vorschriften
 § 11
 
-1. Bundesrecht
+Vertrautsein mit den schweizerischen und örtlichen Lebensverhältnissen
 
-Ausländerinnen und Ausländer bedürfen zur Einbürgerung im
-Kanton der eidgenössischen Einbürgerungsbewilligung.
+Die Bewerberinnen oder Bewerber sind mit den schweizerischen und örtlichen Lebensverhältnissen
+vertraut, wenn sie namentlich:
+a)
+über Grundkenntnisse der geografischen, historischen, politischen und gesellschaftlichen
+Verhältnisse in Bund, Kanton und Gemeinde verfügen;
+b)
+am sozialen und kulturellen Leben der hiesigen Gesellschaft teilnehmen; und
+c)
+Kontakte zu Schweizerinnen und Schweizern pflegen.
 1
+
+Der Nachweis für Abs. 1 Bst. a gilt als erbracht, wenn die Bewerberinnen und Bewerber die obligatorische Schule vollständig in der Schweiz, davon die gesamte Sekundarstufe I im Kanton Basel-Stadt
+besucht haben.
+2
 
 § 12
 
-2. Wohnsitz
+Berücksichtigung der persönlichen Verhältnisse
 
-Das Bürgerrecht in einer Gemeinde kann nur erwerben, wer in dieser Gemeinde wohnt.
+Der Situation von Personen, welche die Integrationskriterien von § 5 Abs. 1 Bst. c und d in Verbin dung mit §§ 8 und 9 aufgrund einer Behinderung oder Krankheit oder anderen gewichtigen persönlichen Umständen nicht oder nur unter erschwerten Bedingungen erfüllen können, ist angemessen
+Rechnung zu tragen.
+2
+Als andere gewichtige persönliche Umstände gelten namentlich:
+a)
+eine ausgeprägte Lern-, Lese- oder Schreibschwäche;
+b)
+Erwerbsarmut;
+c)
+die Wahrnehmung von Betreuungsaufgaben;
+d)
+Sozialhilfeabhängigkeit aufgrund einer erstmaligen formalen Bildung in der Schweiz, sofern die Sozialhilfeabhängigkeit nicht durch persönliches Verhalten herbeigeführt wurde.
 1
 
+2.3. Schweizer Bürgerinnen und Bürger
 § 13
 
-3. Anforderungen an Bewerberinnen und Bewerber
+Materielle Voraussetzungen
 
-Die Aufnahme in das Bürgerrecht setzt voraus, dass die Bewerberinnen oder Bewerber
-a)
-einen guten Leumund besitzen;
+Die Aufnahme in das kantonale und kommunale Bürgerrecht setzt voraus, dass die Bewerberinnen
+oder Bewerber die öffentliche Sicherheit und Ordnung gemäss § 6 Abs. 1 Bst. a und b beachten.
 1
 
-5)
+3. Entlassung aus dem Bürgerrecht
+§ 14
 
-§ 9 in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012; Geschäfts nr. 08.2131).
+Entlassung aus dem Schweizer Bürgerrecht
 
-3
-
-121.100
-
-Bürgerrecht
-
-b)
-
-mit allgemeinen Lebensgewohnheiten und wichtigen öffentlichen Institutionen in Gemeinde, Kanton und Bund vertraut
-sind, die schweizerische Demokratie bejahen und die geltende Rechtsordnung respektieren;
-c)
-ihren privaten und öffentlich-rechtlichen Verpflichtungen
-nachkommen.
-d) 6) nachweislich über Kenntnisse der deutschen Sprache in Wort
-und Schrift verfügen, um sich über allgemeine Themen auszutauschen und behördliche Informationen in der Hauptsache zu verstehen. Auf erhebliche Lern- und Leistungsschwierigkeiten sowie Behinderungen wird Rücksicht genommen.
-2
-Die Einbürgerungsbehörden führen die notwendigen Erhebungen
-durch. Die Bewerberinnen und Bewerber haben wahrheitsgemäss
-Auskunft zu erteilen und die erforderlichen Unterlagen vorzulegen.
-3
-Gerichte und Verwaltungsbehörden sind verpflichtet, den zuständigen Behörden die verlangten Auskünfte zu erteilen.
-§ 14 7)
-
-4. Eheleute und eingetragene Partnerinnen und Partner
-
-Eheleute und eingetragene Partnerinnen und Partner können sich
-gemeinsam oder einzeln um Einbürgerung bewerben. Bundesrecht
-bleibt vorbehalten, wenn ausländische Eheleute an verschiedenen Orten eingebürgert werden.
+Die Entlassung aus dem Kantonsbürgerrecht in Verbindung mit der Entlassung aus dem Schweizer
+Bürgerrecht richtet sich nach Bundesrecht. Sie wird vom zuständigen Departement verfügt.
 1
 
 § 15
 
-5. In die Einbürgerung der Eltern einbezogene Kinder
+Entlassung aus dem Kantonsbürgerrecht
 
-Kinder, die im Zeitpunkt der Einreichung des Gesuches noch unmündig sind, werden in der Regel in die Einbürgerung der Eltern
-oder eines Elternteils einbezogen.
-2
-Sind die Bewerberinnen oder Bewerber nicht oder nicht allein Inhaberinnen oder Inhaber der elterlichen Sorge, ist die Einwilligung der
-(Mit-)Inhaberin bzw. des (Mit-)Inhabers der elterlichen Sorge bzw.
-der Person, welche die Vormundschaft übernommen hat, und der Kindes- und Erwachsenenschutzbehörde (Art. 265 Abs. 3 ZGB) erforderlich. 8)
-3
-Über 16 Jahre alte Kinder haben zudem ihren Willen auf Erwerb des
-Kantons- und Gemeindebürgerrechts schriftlich zu erklären.
-4
-Kann ein unmündiges Kind nicht einbezogen werden, weil es die Anforderungen von § 13 Abs. 1 nicht erfüllt, so hindert dies die gemeinsame Einbürgerung der Eltern oder die individuelle Einbürgerung des
-gesuchstellenden Elternteils nicht.
-5
-Mündigkeit und Unmündigkeit im Sinne dieses Gesetzes richten sich
-nach Bundesrecht.
+Bürgerinnen oder Bürger des Kantons werden auf schriftliches Gesuch hin aus dem Kantonsbürgerrecht entlassen, wenn sie ein anderes Kantonsbürgerrecht besitzen. Die Entlassung aus dem Kantonsbürgerrecht hat ohne Weiteres auch den Verlust der Gemeindebürgerrechte zur Folge.
 1
 
-§ 13 Abs. 1 lit. d eingefügt durch GRB vom 8. 6. 2011, angenommen in der
-Volksabstimmung vom 27. 11. 2011 (wirksam seit 1. 7. 2012; Geschäftsnr.
-09.1821).
-7)
-§ 14 samt Titel in der Fassung von Abschnitt II. 1. des GRB vom 18. 10. 2006
-(wirksam seit 1. 1. 2007; Geschäftsnr. 05.1156).
-8)
-§ 15 Abs. 2 in der Fassung von § 27 Abs. 2 lit. a des Kindes- und Er wachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
-212.400; Geschäftsnr. 11.8011).
-6)
+3
+
+Bürgerrechtsgesetz
+
+121.100
+
+Die Entlassung erfolgt durch das zuständige Departement. Sie wird mit der Zustellung des Entlas sungsbeschlusses wirksam.
+2
+
+§ 16
+
+Entlassung aus einem Gemeindebürgerrecht
+
+Bürgerinnen oder Bürger einer Gemeinde des Kantons werden auf schriftliches Gesuch hin aus dem
+Gemeindebürgerrecht entlassen, wenn sie das Bürgerrecht einer anderen Gemeinde des Kantons besitzen.
+2
+Die Entlassung erfolgt durch die zuständige Bürgergemeinde.
+1
+
+4. Nichtigerklärung der Aufnahme in das Bürgerrecht
+§ 17
+
+Nichtigerklärung der Aufnahme in das Bürgerrecht
+
+Die Aufnahme in das Bürgerrecht des Kantons bzw. in das Bürgerrecht einer seiner Gemeinden kann
+durch Beschluss des Regierungsrates bzw. der zuständigen Bürgergemeinde nichtig erklärt werden,
+wenn sie durch falsche Angaben oder Verheimlichung erheblicher Tatsachen erschlichen worden ist.
+2
+Die Nichtigerklärung der Aufnahme in das Bürgerrecht ist nicht möglich, wenn sie zur Folge hätte,
+dass die betroffene Person kein Kantons- bzw. Gemeindebürgerrecht mehr besitzt.
+3
+Im Übrigen gelten Art. 36 Abs. 2, Abs. 4 Bst. a sowie Abs. 5 und 6 des Bundesgesetzes über das
+Schweizer Bürgerrecht (Bürgerrechtsgesetz, BüG) vom 20. Juni 2014 sinngemäss.
+1
+
+5. Verfahren
+§ 18
+
+Erteilung des Bürgerrechts
+
+Der Erwerb des Kantonsbürgerrechts setzt die Aufnahme in das Bürgerrecht einer der Gemeinden des
+Kantons voraus.
+2
+Für die Erteilung des Kantonsbürgerrechts ist der Regierungsrat zuständig.
+3
+Die Bürgergemeinden legen die Zuständigkeit für die Erteilung des Gemeindebürgerrechts in der
+Gemeindeordnung fest und regeln das Verfahren.
+1
+
+§ 19
+1
+2
+
+Wirksamkeit der Bürgerrechtserteilung
+
+Der Beschluss des Regierungsrates macht die Bürgerrechtserteilung wirksam.
+Er wird im Kantonsblatt veröffentlicht.
+
+§ 20
+
+Ablehnung des Gesuchs
+
+Sind die Voraussetzungen für die Bürgerrechtserteilung nicht erfüllt, wird den Bewerberinnen oder
+Bewerbern vor einem behördlichen Entscheid das rechtliche Gehör gewährt.
+2
+Der Regierungsrat und die Bürgergemeinden erlassen ablehnende Entscheide in Form einer anfechtbaren Verfügung.
+1
+
+§ 21
+
+Gesuche von Minderjährigen
+
+In die Aufnahme in das oder die Entlassung aus dem Bürgerrecht werden auf Antrag der Inhaberin
+oder des Inhabers der elterlichen Sorge die Kinder einbezogen, wenn sie zum Zeitpunkt der Einreichung des Gesuches noch minderjährig sind.
+2
+Selbstständige Gesuche von Minderjährigen um Aufnahme in das oder Entlassung aus dem Bürgerrecht sind von der gesetzlichen Vertreterin oder dem gesetzlichen Vertreter einzureichen.
+3
+Über 16 Jahre alte Kinder haben zudem ihren Willen auf Erwerb oder Verlust des Bürgerrechts
+schriftlich zu erklären.
+4
+Bei Kindern ab dem zwölften Altersjahr sind bei einer Aufnahme in das Bürgerrecht die Voraussetzungen nach den §§ 4-11 bzw. 13 eigenständig und altersgerecht zu prüfen.
+1
 
 4
 
 Bürgerrechtsgesetz
 
-§ 16
-
-121.100
-
-6. Selbständige Einbürgerung Unmündiger
-
-Unmündige Bewerberinnen oder Bewerber können ohne ihre Eltern
-eingebürgert werden, auch wenn ihr Auskommen nicht gesichert ist.
-Im übrigen sind die §§ 13 und 15 sinngemäss anzuwenden.
-1
-
-Zweites Kapitel: Besondere Vorschriften
-§ 17 9)
-
-Wohnsitzfristen
-
-Bewerberinnen und Bewerber können die Aufnahme in das Bürgerrecht ihrer Wohnsitzgemeinde beantragen, wenn sie seit mindestens
-zwei Jahren in dieser Gemeinde wohnen.
-2
-… 10)
-1
-
-§ 17a 11)
-
-Gebühren
-
-Die Aufnahme in das Bürgerrecht erfolgt gegen Entrichtung kommunaler und kantonaler Gebühren.
-2
-Ausländerinnen und Ausländer, die in der Schweiz geboren sind, sowie Schweizer Bürgerinnen und Bürger werden bis zur Vollendung
-des 19. Lebensjahres bei der erstmaligen Gesuchseinreichung von den
-Gebühren nach Abs. 1 befreit. Der Kanton trägt die Kosten.
-1
-
-§ 18 12)
-§ 19 13)
-
-2. Ohne Anspruch auf Bürgerrechtserteilung
-
-§ 20 14)
-
-3. Abwesenheit
-
-§ 21 15)
-
-4. Verzicht auf die bisherigen Bürgerrechte bei Einbürgerung
-
-§ 17: Titel und Abs. 1 in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1.
-7. 2012; Geschäftsnr. 08.2131).
-Aufgehoben am 21. September 2016, wirksam seit 1. Januar 2017 (KB
-24.09.2016)
-11)
-Eingefügt am 21. September 2016, wirksam seit 1. Januar 2017 (KB
-24.09.2016)
-12)
-§ 18 aufgehoben durch GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012; Geschäftsnr. 08.2131).
-13)
-§ 19 aufgehoben durch GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012; Geschäftsnr. 08.2131).
-14)
-§ 20 aufgehoben durch GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012; Ge schäftsnr. 08.2131).
-15)
-§ 21 aufgehoben durch GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012; Ge schäftsnr. 08.2131).
-9)
-
-10)
-
-5
-
-121.100
-
-Bürgerrecht
-
-3.I.B. Wiederaufnahme
 § 22
 
-1. Bei Verlust durch Heirat
+121.100
 
-Ein Anspruch auf unentgeltliche Wiederaufnahme in das Baslerbürgerrecht und das frühere Gemeindebürgerrecht steht binnen zehn
-Jahren der Baslerbürgerin zu, die das Bürgerrecht durch Abstammung
-oder durch Einbürgerung vor der Eheschliessung erworben und es
-durch Heirat mit einem Schweizerbürger verloren hat, sofern die Ehe
-durch Tod, Scheidung oder Ungültigerklärung aufgelöst wurde oder
-gerichtlich dauernd getrennt ist.
-2
-Wohnsitz in einer der Gemeinden des Kantons ist nicht erforderlich;
-§ 13 Abs. 1 lit. a und c kommen zur Anwendung. 16)
-3
-Die Wiedereinbürgerung einer Baslerbürgerin, die das Schweizerbürgerrecht verloren hat, richtet sich nach Bundesrecht.
+Wechsel des Wohnsitzes während des Verfahrens
+
+Liegt die Zusicherung der Aufnahme in das kommunale Bürgerrecht vor, bleibt die bisherige Zuständigkeit auch bei einem Wegzug in eine andere Gemeinde oder einen anderen Kanton bestehen. In allen
+anderen Fällen wird das Verfahren gegenstandslos.
 1
 
 § 23
 
-2. Bei Verlust durch Entlassung mit den Eltern
+Mitwirkungs- und Auskunftspflicht
 
-Ein Anspruch auf unentgeltliche Wiederaufnahme in das Baslerbürgerrecht und das frühere Gemeindebürgerrecht steht gegen Entrichtung der Kanzleigebühr nach erlangter Mündigkeit Kindern zu, die
-während ihrer Unmündigkeit durch die Entlassung der Eltern das
-Baslerbürgerrecht verloren haben.
+Die Bewerberinnen und Bewerber haben wahrheitsgetreu Auskunft zu erteilen und die erforderlichen
+Unterlagen vorzulegen.
 2
-Wohnsitz in einer der Gemeinden des Kantons ist erforderlich; § 13
-kommt zur Anwendung. 17)
+Die Bewerberinnen und Bewerber sind bis zum Abschluss des Verfahrens um Aufnahme in das Bürgerrecht verpflichtet, unverzüglich alle Änderungen mitzuteilen, von denen sie wissen oder wissen
+müssten, dass sie für den Entscheid massgeblich sein können.
 3
-Erklären die Bewerberinnen oder Bewerber bei der Einreichung des
-Gesuches, auf ihre bisherigen Kantons- und Gemeindebürgerrechte
-zu verzichten, so reduziert sich die Höhe der kantonalen Kanzleigebühr.
-4
-Die Wiedereinbürgerung von Kindern, die mit der Inhaberin oder
-dem Inhaber der elterlichen Sorge 18) aus dem Schweizerbürgerrecht
-entlassen worden sind, richtet sich nach Bundesrecht.
+Die kantonalen und kommunalen Behörden sind auf begründetes und schriftliches Gesuch hin verpflichtet, den mit dem Vollzug dieses Gesetzes betrauten Behörden die erforderlichen Daten bekanntzugeben.
 1
 
-3.I.C. Verfahren
+6. Gebühren
 § 24
 
-1. Anmeldung
+Gebühren
 
-Schweizerbürgerinnen und Schweizerbürger
-1
-Bürgerinnen und Bürger eines andern Kantons, die sich um das Basler Kantonsbürgerrecht bewerben, haben sich bei der Bürgergemeinde ihres Wohnorts anzumelden.
-a)
-
-§ 22 Abs. 2 in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012;
-Geschäftsnr. 08.2131).
-§ 23 Abs. 2 in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012;
-Geschäftsnr. 08.2131).
-18)
-§ 23 Abs. 4: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
-16)
-
-17)
-
-6
-
-Bürgerrechtsgesetz
-
-121.100
-
-Das Gesuch ist persönlich und gegebenenfalls auch von der gesetzlichen Vertreterin oder dem gesetzlichen Vertreter zu unterzeichnen. Es
-ist nach Behandlung durch die bürgerlichen Behörden an das zuständige Departement zuhanden des Regierungsrates weiterzuleiten.
-3
-Mit der Einreichung des Gesuches gilt die Anmeldung als erfolgt.
-Das Datum der Unterzeichnung gilt als Stichtag für die Behandlung
-des Gesuches und den Fristenlauf.
-b)
-Ausländerinnen und Ausländer
-4
-Ausländische Bewerberinnen und Bewerber reichen ihr Gesuch
-beim kantonalen Bürgerrechtsdienst ein. Das weitere Verfahren wird
-durch Verordnung geregelt.
-5
-Für die Behandlung des Gesuches und den Fristenlauf ist als Stichtag
-der Tag massgebend, an dem das Gesuch eingereicht worden ist.
+Die Aufnahme in das Bürgerrecht erfolgt gegen Vorauszahlung der kantonalen und kommunalen Gebühren.
 2
+Ausländerinnen und Ausländer, die in der Schweiz geboren sind, sowie Schweizer Bürgerinnen und
+Bürger werden bis zur Vollendung des 19. Lebensjahres bei der erstmaligen Gesuchseinreichung von
+den Gebühren nach Abs. 1 befreit. Der Kanton trägt die Kosten.
+1
 
+7. Rechtsmittel
 § 25
 
-2. Tod einer Bewerberin oder eines Bewerbers
+Rechtsmittel
 
-Stirbt eine Bewerberin oder ein Bewerber während des Verfahrens,
-so fällt das Gesuch dahin.
+Gegen auf dieses Gesetz gestützte Entscheide der Bürgergemeinden oder des zuständigen Departements kann gemäss den Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates
+und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz, OG) vom 22. April 1976 Rekurs
+an den Regierungsrat ergriffen werden.
 2
-Stellt ein Ehepaar gemeinsam ein Gesuch und stirbt die Ehegattin
-oder der Ehegatte, so wird das Verfahren für den Ehepartner bzw. die
-Ehepartnerin weitergeführt, wie wenn die bzw. der Verstorbene noch
-leben würde. Dasselbe gilt sinngemäss für eine eingetragene Partnerschaft. 19)
+Gegen Entscheide des Regierungsrates kann Rekurs an das Verwaltungsgericht ergriffen werden.
 1
 
+8. Ausführungs-, Übergangs- und Schlussbestimmungen
 § 26
 
-3. Erteilung des Gemeindebürgerrechts
+Ausführungsbestimmungen
 
-Die Bürgergemeinde legt die Zuständigkeit für die Erteilung des
-Gemeindebürgerrechts in der Gemeindeordnung fest und regelt das
-Verfahren.
+Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen und setzt die Gebühren für
+das zuständige Departement durch Verordnung fest.
+2
+Die Bürgergemeinden erlassen im Rahmen ihrer Kompetenzen die erforderlichen Ausführungsbestimmungen und setzen die von ihnen zu erhebenden Gebühren selbst fest.
 1
 
 § 27
 
-4. Erteilung des Kantonsbürgerrechts
+Übergangsregelung
 
-Die Verleihung des Gemeindebürgerrechts bedarf, ausser im Falle
-der Aufnahme einer Kantonsbürgerin oder eines Kantonsbürgers in
-ein weiteres Gemeindebürgerrecht, der Bestätigung durch die kantonalen Behörden. Diese schliesst die Verleihung des Kantonsbürgerrechts in sich.
+Erwerb und Verlust des Bürgerrechts richten sich nach dem Recht, das bei Eintritt des massgebenden
+Tatbestandes in Kraft steht.
 2
-Für die Erteilung des Kantonsbürgerrechts ist der Regierungsrat zuständig. 20)
-3
-… 21)
+Vor dem Inkrafttreten dieses Gesetzes eingereichte Gesuche werden bis zum Entscheid über das Gesuch nach den Bestimmungen des bisherigen Rechts behandelt.
 1
 
-§ 28
+5
 
-5. Wiedereinbürgerung und erleichterte Einbürgerung
+Bürgerrechtsgesetz
 
-Bei Wiedereinbürgerung und erleichterter Einbürgerung (Art. 18ff.
-und 26ff. BG) besorgt das zuständige Departement die Vernehmlassung an die Bundesbehörden.
-1
+121.100
 
-§ 25 Abs. 2 in der Fassung von Abschnitt II. 1. des GRB vom 18. 10. 2006
-(wirksam seit 1. 1. 2007; Geschäftsnr. 05.1156).
-§ 27 Abs. 2 in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012;
-Geschäftsnr. 08.2131).
-21)
-§ 27 Abs. 3 aufgehoben durch GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012;
-Geschäftsnr. 08.2131).
-19)
+Schlussbestimmung
+Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum und tritt am 1. Januar 2018 in Kraft.
+Auf den gleichen Zeitpunkt wird das Bürgerrechtsgesetz (BüRG) vom 29. April 1992 aufgehoben.
 
-20)
+6
+
+121.100
+
+Bürgerrechtsgesetz
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+19.10.2017
+
+01.01.2018
+
+Erlass
+
+Erstfassung
+
+KB 11.11.2017
 
 7
 
 121.100
-2
 
-Bürgerrecht
+Bürgerrechtsgesetz
 
-Die Bürgergemeinde wird angehört.
+Änderungstabelle - Nach Artikel
+Element
 
-§ 29
+Beschluss
 
-6. Auskunft an die Bewerberin oder den Bewerber
+Inkrafttreten
 
-Auskünfte über Bewerberinnen und Bewerber und ihre Angehörigen sind vertraulich zu behandeln.
-2
-Kann ein Gesuch nicht empfohlen werden, so sind der Bewerberin
-oder dem Bewerber vor einem behördlichen Entscheid die der Einbürgerung entgegenstehenden Tatsachen bekannt zu geben, soweit dadurch nicht schutzwürdige Interessen des Gemeinwesens oder von
-Privatpersonen beeinträchtigt werden.
-3
-Beharrt die Bewerberin oder der Bewerber auf einem Entscheid und
-wird das Gesuch in der Folge tatsächlich abgewiesen, so ist der Abweisungsgrund schriftlich mitzuteilen. Die Eröffnung erfolgt durch das
-zuständige Departement. 22)
-4
-Der Name einer Auskunftsperson ist nur bekannt zu geben, wenn
-sich die Auskunft als bewusst wahrheitswidrig oder böswillig übertrieben erweist.
-1
+Änderung
 
-§ 30
+Fundstelle
 
-7. Wirksamkeit
+Erlass
 
-Der Beschluss des Regierungsrates macht die Bürgerrechtserteilung
-wirksam. 23)
-2
-Er wird im Kantonsblatt veröffentlicht. 24)
-3
-Der Bürgerbrief wird vom Regierungsrat und vom zuständigen Bürgerrat ausgestellt.
-1
+19.10.2017
 
-§ 31
+01.01.2018
 
-8. Namen von Bewerberinnen und Bewerbern
+Erstfassung
 
-Nicht einer Landessprache zuzuordnende Namen von Bewerberinnen und Bewerbern können auf Gesuch hin dem Schriftbild der deutschen Sprache angeglichen werden.
-2
-Solche Gesuche sind dem zuständigen Departement einzureichen.
-Dessen Entscheid wird mit der Einbürgerung wirksam.
-1
-
-3.II. Verlust
-§ 32
-
-1. Entlassung aus dem Schweizerbürgerrecht
-
-Die Entlassung aus dem Kantonsbürgerrecht in Verbindung mit der
-Entlassung aus dem Schweizerbürgerrecht richtet sich nach Bundesrecht.
-1
-
-§ 29 Abs. 3 in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012;
-Geschäftsnr. 08.2131).
-§ 30 Abs. 1 in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012;
-Geschäftsnr. 08.2131).
-24)
-§ 30 Abs. 2 in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012;
-Geschäftsnr. 08.2131).
-22)
-
-23)
+KB 11.11.2017
 
 8
-
-Bürgerrechtsgesetz
-
-§ 33
-
-121.100
-
-2. Entlassung aus dem Kantonsbürgerrecht
-
-Baslerbürgerinnen und Baslerbürger, die das Bürgerrecht eines
-anderen Kantons besitzen, haben einen Anspruch auf Entlassung aus
-dem Kantonsbürgerrecht. Die Entlassung aus dem Kantonsbürgerrecht hat ohne weiteres auch den Verlust der Gemeindebürgerrechte
-zur Folge. Für Unmündige gilt § 16 sinngemäss.
-2
-Eheleute und eingetragene Partnerinnen und Partner werden
-gemeinsam oder einzeln entlassen. 25)
-3
-In die Entlassung werden die unter der elterlichen Sorge 26) der Gesuchstellerin oder des Gesuchstellers stehenden Kinder einbezogen,
-über 16 Jahre alte Kinder jedoch nur mit ihrer Zustimmung.
-1
-
-§ 34
-
-3. Verfahren, Wirksamkeit
-
-Die Entlassung erfolgt durch den Regierungsrat. Sie wird mit der
-Zustellung der Entlassungsurkunde wirksam.
-2
-Das Verfahren wird durch Verordnung geregelt.
-1
-
-§ 35
-
-4. Entlassung aus einem Gemeindebürgerrecht
-
-Die Bürgergemeinden haben Baslerbürgerinnen und Baslerbürger,
-die das Bürgerrecht einer weiteren Gemeinde des Kantons besitzen,
-auf Gesuch hin aus dem Bürgerrecht zu entlassen. § 33 Abs. 2 und 3
-finden entsprechende Anwendung.
-1
-
-3.III. Nichtigkeit
-§ 36
-
-1. Nach Bundesrecht
-
-Für die Nichtigerklärung des Schweizerbürgerrechts (Art. 41 Abs. 2
-BG) ist der Regierungsrat zuständig.
-2
-Die Vernehmlassung oder Antragstellung bei Nichtigerklärung und
-Entzug des Schweizerbürgerrechts gegenüber Doppelbürgerinnen
-und Doppelbürgern (Art. 41 und 48 BG) fällt in die Kompetenz des
-zuständigen Departements.
-1
-
-§ 37
-
-2. Nach kantonalem Recht
-
-Haben Schweizerbürgerinnen oder Schweizerbürger das Baslerbürgerrecht durch wissentlich unwahre Angaben oder Verheimlichung erheblicher Tatsachen erschlichen, so kann die Einbürgerung nichtig erklärt werden. Das Verfahren muss gegenüber den Betreffenden innert
-fünf Jahren seit der Einbürgerung eröffnet werden.
-2
-Die Bürgergemeinde wird angehört.
-1
-
-25)
-
-26)
-
-§ 33 Abs. 2 in der Fassung von Abschnitt II. 1. des GRB vom 18. 10. 2006
-(wirksam seit 1. 1. 2007; Geschäftsnr. 05.1156).
-§ 33 Abs. 3: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
-
-9
-
-121.100
-
-Bürgerrecht
-
-Die Nichtigerklärung erfolgt durch Beschluss des Regierungsrates.
-Dieser kann die Nichtigkeit des Bürgerrechtserwerbs auch auf Angehörige ausdehnen.
-3
-
-4. Abschnitt: Rechtsmittel
-A. Rekursfähige Entscheide
-§ 38 27)
-Gegen letztinstanzliche Einbürgerungsentscheide der Bürgergemeinden kann gemäss den Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) Rekurs an den Regierungsrat ergriffen werden.
-2
-Gegen Entscheide des Regierungsrates steht den Betroffenen der
-Rekurs an das Verwaltungsgericht zu.
-1
-
-B. Verfahren
-§ 39
-
-1. Frist und Form
-
-Für Rekurse an den Regierungsrat und an das Verwaltungsgericht
-gelten die allgemeinen Bestimmungen.
-1
-
-§ 40
-
-2. Rückweisung an die Bürgergemeinde
-
-Der Rekurs gegen Entscheide der Bürgergemeinden wird vom Regierungsrat nach schriftlicher Vernehmlassung der Bürgergemeinde
-entschieden.
-2
-Im Falle der Gutheissung weist der Regierungsrat das Bürgerrechtsbegehren zur Aufnahme der Bewerberin oder des Bewerbers an die
-Bürgergemeinde zurück.
-1
-
-5. Abschnitt: Ausführungs-, Übergangs- und Schlussvorschriften
-5.I. Ausführungsvorschriften
-§ 41
-Der Regierungsrat erlässt die erforderlichen Vollziehungsvorschriften und setzt die Kanzleigebühren für den kantonalen Bürgerrechtsdienst durch Verordnung fest.
-1
-
-27)
-
-§ 38 in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012; Ge schäftsnr. 08.2131).
-
-10
-
-Bürgerrechtsgesetz
-
-121.100
-
-Die Bürgergemeinden sind ermächtigt, die von ihnen zu erhebenden
-Kanzleigebühren und Abgaben selbst festzusetzen.
-2
-
-5.II. Übergangs- und Schlussvorschriften
-5.II.A. Aufhebung des bisherigen Rechts
-§ 42
-Durch dieses Gesetz wird das Bürgerrechtsgesetz vom 19. März 1964
-aufgehoben.
-1
-
-5.II.B. Anwendung des bisherigen und des neuen Rechts
-§ 43
-Die bei Eintritt der Wirksamkeit dieses Gesetzes noch nicht erledigten Gesuche werden nach dem bisherigen Recht behandelt. Sofern die
-Bestimmungen des neuen Rechts günstiger sind, sind diese anzuwenden.
-1
-
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
-wird nach Eintritt der Rechtskraft rückwirkend auf den 1. Januar 1992
-wirksam. 28)
-
-28)
-
-Publiziert am 6. 5. 1992.
-
-11
