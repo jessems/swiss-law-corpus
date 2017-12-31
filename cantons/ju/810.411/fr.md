@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "810.411"
 title: "Ordonnance sur l'organisation gérontologique"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/50959/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/50961/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9635"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ du 14 décembre 2010
 
 Le Gouvernement de la République et Canton du Jura,
 vu les articles 9, alinéa 4, 10, alinéa 3, 25, alinéa 3, 36, alinéa 3, 39, alinéa 2,
-et 41, alinéa 2, de la loi du 16 juin 2010 sur l'organisation gérontologique1),
+et 41, alinéa 2, de la loi du 16 juin 2010 sur l'organisation gérontologique 1),
 arrête :
 
 CHAPITRE PREMIER : Dispositions générales
@@ -52,9 +52,9 @@ personnes s'appliquent indifféremment aux femmes et aux hommes.
 Définition des
 institutions
 
-Art. 3 Le Département de la Santé et des Affaires sociales (ci-après : "le
-Département") arrête la définition des différentes institutions dans le catalogue
-des prestations de la planification médico-sociale.
+Art. 311) Le département auquel est rattaché le Service de la santé publique
+(ci-après : "le Département") arrête la définition des différentes institutions
+dans le catalogue des prestations de la planification médico-sociale.
 CHAPITRE II : Autorisation d'exploiter
 SECTION 1 : Généralités
 
@@ -97,7 +97,7 @@ et informations
 
 Service de la santé instruit le dossier.
 
-Art. 6 La demande est accompagnée des informations et documents
+Art. 611) 1 La demande est accompagnée des informations et documents
 suivants :
 a) la dénomination de l'institution;
 b) l'acte constitutif et les statuts de l'institution;
@@ -107,24 +107,48 @@ d) les données précises sur la capacité de prise en charge;
 e) la description et les plans des locaux affectés à l'exploitation de
 l'institution;
 f) le dossier personnel du responsable de l'institution comprenant son
-curriculum vitae, des copies de ses diplômes et autres titres, un extrait du
-casier judiciaire, une attestation de l'Office des poursuites et faillites, un
-certificat de bonne vie et mœurs;
-g) la liste du personnel avec l'indication de ses qualifications professionnelles
-ainsi qu'un organigramme;
-h) le descriptif du système de gestion globale de la qualité;
-i) le règlement interne de l'institution et la procédure de gestion des plaintes
-des patients;
+curriculum vitae, des copies de ses diplômes et autres titres, un extrait de
+son casier judiciaire au sens de l’article 371 du Code pénal suisse12) ainsi
+qu’un extrait spécial de son casier judiciaire au sens de l’article 371a du
+Code pénal suisse12), une attestation de l'Office des poursuites et faillites,
+un certificat de bonne vie et mœurs;
+g) la liste des membres du personnel, avec l'indication de leurs qualifications
+professionnelles, la confirmation que l’extrait de leur casier judiciaire au
+sens de l’article 371 du Code pénal suisse12) et l’extrait spécial de leur
+casier judiciaire au sens de l’article 371a du Code pénal suisse 12) sont en
+possession du responsable de l’institution, ainsi qu'un organigramme;
 
 2
 
 810.411
-
+h) le descriptif du système de gestion globale de la qualité;
+i) le règlement interne de l'institution et la procédure de gestion des plaintes
+des patients;
 j) une attestation d'assurance en responsabilité civile;
 k) un plan financier et un bilan;
 l) pour les centres de jour, l'accord des communes concernées et
 l'engagement financier de ces dernières;
-m) les autres renseignements et documents requis par le Service de la santé.
+m) les autres renseignements et documents requis par le Service de la santé
+publique.
+2 Les documents mentionnés à l’alinéa 1, lettre f, doivent en outre être remis à
+
+chaque changement du responsable de l’institution.
+Les extraits du casier judiciaire mentionnés à l’alinéa 1, lettre g, doivent être
+en possession du responsable de l’institution pour tout employé, tant au
+moment de la requête pour les personnes déjà en poste qu’au moment d’un
+engagement ultérieur. Il en va de même pour chaque personne en formation
+engagée pour une durée d’un mois au minimum ou pour une durée inférieure
+si elle est amenée à être seule en présence des bénéficiaires de l’institution.
+3
+
+4 Les extraits, attestations et certificats requis aux alinéas précédents doivent
+
+être récents.
+5 Tout employé ou toute personne en formation qui fait l'objet d'une poursuite
+
+pénale pour un crime ou un délit susceptible de porter préjudice à l'activité de
+l’institution en informe sans délai sa hiérarchie, à moins que l'infraction ne soit
+de peu de gravité et sans aucun rapport avec la fonction exercée.
 Obligation de
 renseigner
 
@@ -148,6 +172,11 @@ délivrée pour une durée plus courte, si toutes les conditions pour son octroi
 sont pas remplies. Il ne peut cependant être délivré d'autorisation lorsque les
 conditions de sécurité et d'hygiène ou d'autres conditions nécessaires pour
 une prise en charge adéquate des usagers ne sont pas remplies.
+
+3
+
+810.411
+
 3
 
 Les dispositions spécifiques découlant de la présente ordonnance pour
@@ -168,10 +197,6 @@ préalablement une requête au Service de la santé à l'intention du
 Département. La requête comporte la description détaillée des modifications
 et les pièces justificatives qui s'y rapportent.
 2 Le Département modifie l'autorisation d'exploiter en conséquence.
-
-3
-
-810.411
 
 CHAPITRE III : Reconnaissance d'utilité publique
 SECTION 1 : Conditions
@@ -195,8 +220,12 @@ des données;
 h) s'engager à suivre les recommandations du bureau d'information et
 d'orientation, en regard de sa mission et de ses possibilités
 d'hébergement.
-SECTION 2 : Procédure
 
+4
+
+810.411
+
+SECTION 2 : Procédure
 Requête
 
 Art. 13 1 L'institution qui entend obtenir sa reconnaissance d'utilité publique
@@ -212,17 +241,15 @@ Art. 14 L'institution joint à sa requête les informations et documents suivant
 a) un plan financier équilibré et un plan de trésorerie portant sur une durée
 minimum de trois ans, le budget et, le cas échéant, le bilan et les comptes
 de l'institution;
-b)8) les documents attestant le respect de la convention collective de la
+8)
+b) les documents attestant le respect de la convention collective de la
 branche ou l'offre des conditions de travail usuelles dans la région et le
 respect de l'égalité entre hommes et femmes;
 c) la désignation de l'organe de révision et, le cas échéant, le dernier rapport
 de révision;
 d) la stratégie de l'institution;
-
-4
-
-810.411
 e) les autres renseignements requis par le Service de la santé.
+
 Obligation de
 renseigner
 
@@ -248,6 +275,11 @@ ans. Elle prend fin au plus tard en même temps que l'autorisation d'exploiter.
 
 l'échéance, pour autant que les conditions de son octroi soient toujours
 remplies.
+
+5
+
+810.411
+
 Modifications
 
 Art. 18 1 L'institution qui entend procéder à des modifications sur des
@@ -273,11 +305,6 @@ sous réserve des dispositions légales sur la protection des données.
 2 Le personnel ainsi que les patients, résidants ou bénéficiaires peuvent être
 
 entendus.
-
-5
-
-810.411
-
 Visites
 
 Art. 20 1 Le Service de la santé ou le mandataire désigné procède, s'il y a
@@ -301,8 +328,12 @@ le Service de la santé en informe l'institution et invite cette dernière à pr
 les mesures correctrices nécessaires dans un délai raisonnable, sous peine
 de limitation ou de retrait de l'autorisation d'exploiter ou de la reconnaissance
 d'utilité publique.
-SECTION 2 : Sanctions
 
+6
+
+810.411
+
+SECTION 2 : Sanctions
 Autorisation
 d'exploiter
 
@@ -329,11 +360,6 @@ régulariser la situation.
 3 Si l'institution ne prend pas les mesures exigées dans le délai imparti, le
 
 Département lui retire la reconnaissance d'utilité publique.
-
-6
-
-810.411
-
 CHAPITRE V : Normes de qualité
 Système de
 qualité
@@ -355,6 +381,11 @@ Formation
 Art. 25 1 Les institutions encouragent la formation continue correspondant
 aux fonctions et aux responsabilités de leur personnel, notamment en matière
 de soins palliatifs, de gérontologie et de prévention de la maltraitance.
+
+7
+
+810.411
+
 2 Les différents niveaux de formation ainsi que les équivalences peuvent être
 
 évalués en tout temps par le Département.
@@ -377,10 +408,6 @@ présente à cette fin une requête motivée au Service de la santé, à l'inten
 du Gouvernement.
 2 La demande peut être présentée en tout temps.
 3 Le Service de la santé instruit le dossier.
-
-7
-
-810.411
 
 Pièces requises
 et information
@@ -407,6 +434,11 @@ Modalités
 Art. 30 1 En règle générale, le subventionnement intervient sur la base d'un
 contrat de prestations conclu entre l'institution et l'Etat ou, pour les centres de
 jour, les communes concernées.
+
+8
+
+810.411
+
 2
 
 Le contrat précise notamment les missions et les prestations
@@ -439,11 +471,6 @@ sur plusieurs années.
 
 pour les dépenses d'investissements. Le cas échéant, l’autorisation du
 Service de la santé est nécessaire.
-
-8
-
-810.411
-
 3 Les intérêts et amortissements relatifs aux investissements préalablement
 
 admis par le Département peuvent être pris en compte dans le cadre du
@@ -463,6 +490,11 @@ représentation de ce dernier dans son organe de gestion.
 2 Le Gouvernement désigne les représentants de l'Etat au sein de l'organe de
 
 gestion et en informe l'institution. Il arrête leur cahier des charges.
+
+9
+
+810.411
+
 3 L'institution transmet au Service de la santé la convocation de chacune des
 
 séances de l'organe de gestion avec l'ordre du jour, ainsi que les procèsverbaux des séances.
@@ -482,11 +514,6 @@ incluses dans ces tarifs.
 4 L'institution perçoit l'allocation pour impotence dévolue à l'usager dans la
 
 mesure où les prestations fournies correspondent au but de celle-ci.
-
-9
-
-810.411
-
 CHAPITRE VII : Dispositions particulières
 SECTION 1 : Services d'aide ou de soins liés au maintien à domicile
 Généralités
@@ -508,18 +535,15 @@ atteintes dans leur santé ou dépendantes.
 Champ d'activité
 
 Art. 38 L'institution délimite son champ d'activité ainsi que les conditionscadres de son exploitation en ce qui concerne :
-
-
-
-
-
+ le type de patients;
+ le type de prestations;
 
-le type de patients;
-le type de prestations;
-la région couverte;
-les horaires d'intervention;
-les normes de qualité.
+10
 
+810.411
+ la région couverte;
+ les horaires d'intervention;
+ les normes de qualité.
 SECTION 2 : Services de soins liés au maintien à domicile
 Prestations
 
@@ -531,11 +555,6 @@ thérapeutiques.
 
 le Département. Elle comprend l'appréciation de l'état général du patient,
 l'évaluation de son environnement ainsi que celle des soins dont il a besoin.
-
-10
-
-810.411
-
 3
 
 Les soins prodigués relèvent des types de prestations suivants,
@@ -568,6 +587,11 @@ Art. 41 1 Chaque institution dispose de l'équivalent d'au moins deux postes à
 plein temps de personnel infirmier diplômé au bénéfice d'une autorisation de
 pratiquer sur le territoire cantonal ou, à titre exceptionnel, sur le territoire d'un
 autre canton.
+
+11
+
+810.411
+
 2 Le personnel infirmier diplômé représente au minimum 20 % du total des
 
 postes du personnel soignant.
@@ -583,11 +607,6 @@ Lorsque l'institution est organisée en services régionaux, chaque service
 dispose d'au moins l'équivalent d'un poste à plein temps d'infirmier diplômé au
 bénéfice d'une autorisation de pratiquer sur le territoire cantonal ou, à titre
 exceptionnel, sur le territoire d'un autre canton.
-
-11
-
-810.411
-
 6
 
 Chaque institution ou service régional dispose d'au moins un infirmier,
@@ -623,6 +642,11 @@ médicaux en lien avec le fonctionnement institutionnel.
 
 Les médecins traitants des patients répondent des ordres médicaux
 délégués au personnel soignant.
+
+12
+
+810.411
+
 3. Infirmier
 responsable
 
@@ -638,11 +662,6 @@ Buts
 Art. 45 1 Les prestataires d'aide liée au maintien à domicile ont pour objectifs
 de permettre aux personnes atteintes dans leur santé ou dépendantes de
 résider à leur domicile et d'apporter un soutien à leur entourage.
-
-12
-
-810.411
-
 2 Lorsqu'une institution fournit uniquement des prestations d'aide, à l'exclusion
 
 de tout soin, elle peut renoncer à demander une autorisation d'exploiter au
@@ -674,6 +693,11 @@ lectures, devoirs scolaires;
 8. le soutien aux proches aidants;
 9. les autres formes de prestations d'aide telles qu'auxiliaire de vie,
 bénévolat, lecture, veille, etc.
+
+13
+
+810.411
+
 2
 
 L'institution dispose d'un responsable de l'aide à domicile chargé de la
@@ -694,10 +718,6 @@ l'usager
 
 Art. 47 Dans la mesure du possible, le personnel fait participer l'usager aux
 différentes activités.
-
-13
-
-810.411
 
 Dotation
 
@@ -734,6 +754,11 @@ agit sous sa responsabilité.
 
 avec les services de soins à domicile ainsi que les autres partenaires qui
 participent à la prise en charge de la personne.
+
+14
+
+810.411
+
 Financement
 
 Art. 51 Les subventions accordées pour les prestations d'aide à domicile
@@ -749,11 +774,6 @@ personnes âgées dont le maintien à domicile est possible.
 
 leur vie sociale, de conserver leur autonomie et leur indépendance et de
 retarder leur entrée dans une institution de prise en charge stationnaire.
-
-14
-
-810.411
-
 3 Ils offrent également un soutien aux familles et à l'entourage et permettent
 
 de les soulager temporairement.
@@ -788,7 +808,11 @@ thérapeutiques peuvent également être offertes.
 
 paramédicales
 
+15
+
 et
+
+810.411
 
 Si des prestations de soins au sens de la loi fédérale sur l’assurance
 maladie3) sont fournies, une autorisation d'exploiter spécifique est nécessaire.
@@ -800,7 +824,7 @@ de formation du personnel.
 
 Lorsque le centre de jour est rattaché à une institution existante, les
 exigences analogues à celles de l'institution-mère s'appliquent.
-6 Si des prestations de soins au sens la loi fédérale sur l’assurance maladie3)
+6 Si des prestations de soins au sens la loi fédérale sur l’assurance maladie 3)
 
 sont fournies, les règles de remboursement par les assureurs-maladie
 s'appliquent selon le type de prestations.
@@ -809,11 +833,6 @@ Personnel
 
 Art. 55 1 La personne responsable du centre de jour dispose d'une formation
 de niveau tertiaire ou jugée équivalente.
-
-15
-
-810.411
-
 2 Le Département peut préciser les exigences de formation en fonction de la
 
 capacité de l'institution et des prestations fournies.
@@ -845,6 +864,11 @@ espace pour le repos aménagé avec des fauteuils relaxants ou des lits.
 
 Pour le surplus, les centres de jour veillent à respecter les normes
 architecturales reconnues.
+
+16
+
+810.411
+
 SECTION 2 : Lits d'accueil de nuit
 Généralités
 
@@ -863,11 +887,6 @@ rattachés.
 2 L'accueil est assuré tous les jours et, dans la mesure du possible, un service
 
 de transport est organisé par l'institution.
-
-16
-
-810.411
-
 3 L'institution fixe les horaires d'arrivée et de sortie ainsi que les prestations
 
 offertes.
@@ -902,9 +921,13 @@ du séjour
 Art. 648) La durée maximale d'un séjour en lit d'accueil temporaire est fixée à
 30 jours consécutifs. Si justifiée, la durée du séjour peut être renouvelée une
 fois pour 30 jours supplémentaires.
+
+17
+
+810.411
+
 CHAPITRE IX : Lieux de vie
 SECTION 1 : Dispositions communes
-
 Infrastructures
 
 Art. 65 1 Les lieux de vie sont dépourvus de barrières architecturales; ils
@@ -917,11 +940,6 @@ répondent aux normes reconnues en matière de constructions adaptées.
 nombre de bâtiments;
 4. un système d'appel du personnel, fixe dans les chambres ou mobile,
 installé également dans tous les sanitaires et les locaux communs.
-
-17
-
-810.411
-
 3
 
 Les infrastructures respectent les prescriptions légales et les normes en
@@ -956,6 +974,10 @@ l'institution, dont le contenu prévoit au moins les éléments suivants :
 courrier, etc.);
 2. les règles communautaires (circulation, fermeture des portes, participation
 à la vie communautaire, directives anticipées du résidant, etc.);
+
+18
+
+810.411
 3. le mobilier et les objets personnels (inventaire, valeurs, clés, responsabilité
 civile, etc.);
 4. l’entretien du linge;
@@ -970,11 +992,6 @@ Généralités
 Art. 67 1 Les appartements protégés sont des structures intermédiaires
 offrant un cadre sécurisant permettant de maintenir l'autonomie des
 personnes âgées.
-
-18
-
-810.411
-
 2
 
 Ils se situent de préférence dans une zone urbaine ou villageoise,
@@ -1006,6 +1023,11 @@ formation de niveau tertiaire ou jugée équivalente.
 2 Le Département peut préciser les exigences de formation en fonction de la
 
 capacité de l'institution et des prestations fournies.
+
+19
+
+810.411
+
 Autre personnel
 
 Art. 70 1 Les qualifications du personnel sont en lien avec les prestations
@@ -1019,10 +1041,6 @@ Art. 71 1 Les appartements protégés comptent en général deux ou trois
 pièces et une salle de bain. Les usagers disposent en outre d'un espace
 communautaire.
 2 Demeurent réservés les appartements protégés de type communautaire.
-
-19
-
-810.411
 
 SECTION 3 : Etablissements médico-sociaux
 Généralités
@@ -1063,6 +1081,11 @@ formations.
 3 Les apprentis, les stagiaires et les étudiants ne sont pas compris dans la
 
 dotation.
+
+20
+
+810.411
+
 4 Le personnel d'animation n'est en principe pas compris dans la dotation du
 
 personnel soignant; des dispositions particulières sont toutefois possibles en
@@ -1070,21 +1093,21 @@ fonction de la formation suivie par les intéressés.
 5 La dotation en personnel exigée dans les établissements médico-sociaux est
 
 la suivante :
-a) personnel socio-hôtelier, technique et d'administration, direction et
+a)
+b)8)
+
+c)8)
+
+personnel socio-hôtelier, technique et d'administration, direction et
 personnel d'animation compris : au minimum 0.25 poste par personne
 hébergée, mais au minimum 0.04 poste par résidant pour l'animation;
-
-20
-
-810.411
-b)8) infirmiers diplômés et assistants en soins et santé communautaire
+infirmiers diplômés et assistants en soins et santé communautaire
 (ASSC) : au minimum 30 % de la dotation requise, dont au minimum
 15 % d'infirmiers diplômés et 15 % d'assistants en soins et santé
 communautaire (ASSC);
-8)
-c)
 auxiliaires de santé : au maximum 20 % de la dotation requise du
 personnel soignant.
+
 6 Il
 
 est tenu compte, dans les dotations, des prestations fournies par des
@@ -1117,6 +1140,11 @@ diplômé, désigné par la direction, bénéficiant d'une formation continue en
 psychogériatrie, en principe niveau certificat d'études avancées (CAS).
 L’établissement encourage la sensibilisation de l'ensemble de son personnel
 à ce domaine.9)
+
+21
+
+810.411
+
 4. Présence du
 personnel
 infirmier et
@@ -1132,11 +1160,6 @@ Art. 77 1 En dehors des heures de présence du personnel infirmier diplômé,
 un service de piquet est organisé par l'institution. Ce service est assuré par un
 infirmier diplômé atteignable en tout temps et capable d'intervenir sur le site
 dans les 45 minutes.8)
-
-21
-
-810.411
-
 2
 
 Les établissements médico-sociaux rédigent à cet effet un protocole de
@@ -1171,6 +1194,11 @@ médicale
 
 Art. 80 1 Les établissements médico-sociaux disposent d'un médecin
 répondant en charge de l'organisation médicale générale de l'institution.
+
+22
+
+810.411
+
 2 Le médecin répondant est au bénéfice d'une autorisation de pratiquer sur le
 
 territoire cantonal ou, à titre exceptionnel, sur le territoire d'un autre canton, et
@@ -1190,10 +1218,6 @@ répondant
 Art. 80a9) Les établissements médico-sociaux disposent d'un pharmacien
 répondant. Un contrat est signé entre l'institution et le pharmacien répondant
 respectant le cahier des charges spécifiques établi par le Département.
-
-22
-
-810.411
 
 3. Responsabilité
 des soins
@@ -1235,6 +1259,11 @@ d'un responsable, la direction de l’établissement désigne ce dernier.
 
 Les responsables des différents domaines figurent dans l'organigramme
 transmis au Département.
+
+23
+
+810.411
+
 Infrastructures
 
 Art. 83 1 Les chambres à un seul lit comportent une surface utile minimale de
@@ -1250,11 +1279,6 @@ personnes handicapées;
  un lavabo par chambre;
  un local de nettoyage avec vidoir par unité de soins et par étage;
  un local destiné à la consultation des patients.
-
-23
-
-810.411
-
 SECTION 4 : Unités de vie de psychogériatrie
 Généralités
 
@@ -1290,6 +1314,11 @@ continue en psychogériatrie régulière.8)
 La responsabilité des soins infirmiers est assurée par un infirmier chef
 d'unité de soins disposant d'une spécialisation en gestion ainsi que d'une
 formation en psychogériatrie.
+
+24
+
+810.411
+
 Veille
 
 Art. 85a9) 1 L'établissement dispose d'au minimum un veilleur disposant d'un
@@ -1311,11 +1340,6 @@ personnel.
 
 Les issues des unités de vie de psychogériatrie sont sécurisées en
 permanence.
-
-24
-
-810.411
-
 3
 
 Chaque institution développe un concept de sécurité respectant la dignité
@@ -1334,9 +1358,13 @@ Voies de droit
 Art. 88 Les décisions prises en vertu de la présente ordonnance sont sujettes
 à opposition et à recours, conformément au Code de procédure
 administrative4).
+
+25
+
+810.411
+
 CHAPITRE XII : Dispositions transitoires et finales
 SECTION 1 : Dispositions transitoires
-
 Autorisations et
 reconnaissances
 d'utilité publique
@@ -1363,11 +1391,6 @@ Travaux
 Art. 91 1 Lorsqu'une institution doit réaliser des travaux importants pour
 satisfaire aux exigences de la nouvelle législation, le Département lui fixe un
 délai adéquat. Le Département peut imposer certaines mesures provisoires.
-
-25
-
-810.411
-
 2
 
 Le Département peut différer la mise en conformité lorsque celle-ci
@@ -1386,6 +1409,10 @@ Directives
 
 Art. 93 Le Département édicte les directives nécessaires à l'application de la
 présente ordonnance.
+
+26
+
+810.411
 
 Modification de
 l'ordonnance
@@ -1413,11 +1440,6 @@ Article 18, alinéa 2
 Abrogé.
 Article 20, alinéa 2
 …6)
-
-26
-
-810.411
-
 Article 21, alinéa 2
 …6)
 Article 23
@@ -1428,6 +1450,11 @@ Article 25, lettre b
 …6)
 Article26
 …6)
+
+27
+
+810.411
+
 Article 27
 Abrogé.
 Modification de
@@ -1454,12 +1481,8 @@ Article 17, alinéa 3
 …6)
 Article 18, alinéa 1
 …6)
-
-27
-
-810.411
-
 SECTION 2 : Disposition finale
+
 Entrée en
 vigueur
 
@@ -1469,6 +1492,10 @@ AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Charles Juillard
 Le chancelier : Sigismond Jacquod
+
+28
+
+810.411
 
 Disposition transitoire de la modification du 28 octobre 2014
 Un délai de six mois dès l'entrée en vigueur de la présente modification est
@@ -1490,6 +1517,13 @@ RS 832.112.31
 2015
 10) Abrogé par le ch. I de l'ordonnance du 28 octobre 2014, en vigueur depuis le 1 er janvier
 2015
+11) Nouvelle teneur selon le ch. I de l'ordonnance du 14 novembre 2017, en vigueur depuis le
+1er janvier 2018
+12) RS 311.0
 2)
 
-28
+29
+
+810.411
+
+30
