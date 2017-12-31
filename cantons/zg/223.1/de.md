@@ -3,1891 +3,740 @@ jurisdiction: "ZG"
 number: "223.1"
 title: "Gesetz über die öffentliche Beurkundung und die Beglaubigung in Zivilsachen"
 lang: "de"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/110927/de"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/223.1/versions/1722/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20677"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 223.1
 
-Gesetz
-über die öffentliche Beurkundung und die Beglaubigung in
-Zivilsachen
+Gesetz<br>über die öffentliche Beurkundung und die Beglaubigung in Zivilsachen
+
 (Beurkundungsgesetz; BeurkG)
-Vom 3. Juni 1946 (Stand 1. April 2015)
+
+Vom 3. Juni 1946 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung1) und in Vollzug von
-Art. 55 des Schlusstitels des Schweizerischen Zivilgesetzbuches2), *
+
+gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^1] und in Vollzug von Art. 55 des Schlusstitels des Schweizerischen Zivilgesetzbuches[^2], \*
+
 beschliesst:
 
-1. Die Urkundspersonen
-1.1. Aufzählung
-§ 1
-1
-Urkundspersonen sind:
-a) * die Gemeindeschreiberin und der Gemeindeschreiber sowie deren
-Stellvertretungen gemäss §§ 4 und 53);
-b) die Grundbuchverwalterin und der Grundbuchverwalter sowie deren
-bzw. dessen Stellvertretung;
-c) die zur öffentlichen Beurkundung ermächtigten Rechtsanwältinnen
-und Rechtsanwälte.
-2
-Urkundspersonen dürfen sich als «Notarin» oder «Notar» bezeichnen. *
+# 1. Die Urkundspersonen
 
-1)
-2)
-3)
+## 1.1. Aufzählung
 
-BGS 111.1
-SR 210
-Gemeindeschreiber und Gemeindeschreiber-Stellvertreter, denen im Zeitpunkt des Inkrafttretens des Gemeindegesetzes vom 4. Sept. 1980 die Beurkundungsbefugnis in Zivilsachen
-nach dem bisherigen Recht zusteht, bleiben im bisherigen Umfange beurkundungsberechtigt (GS 22, 135).
+###### § 1
+
+<sup>1</sup> Urkundspersonen sind:
+
+- a) \* die Gemeindeschreiberin und der Gemeindeschreiber sowie deren Stellvertretungen gemäss §§ 4 und 5[^3];
+- b) die Grundbuchverwalterin und der Grundbuchverwalter sowie deren bzw. dessen Stellvertretung;
+- c) die zur öffentlichen Beurkundung ermächtigten Rechtsanwältinnen und Rechtsanwälte.
+
+<sup>2</sup> Urkundspersonen dürfen sich als «Notarin» oder «Notar» bezeichnen. \*
+
+## 1.2. Ermächtigung der Rechtsanwältinnen und Rechtsanwälte
+
+###### § 2
+
+<sup>1</sup> Die im kantonalen Anwaltsregister eingetragenen Rechtsanwältinnen und Rechtsanwälte, die das zugerische Anwaltspatent besitzen und im Kanton Zug Wohnsitz haben, werden auf Gesuch hin von der Aufsichtskommission zur öffentlichen Beurkundung ermächtigt. \*
+
+<sup>2</sup> Mitarbeiterinnen und Mitarbeitern des Kantons und der Gemeinden darf die Ermächtigung nicht erteilt werden. \*
+
+<sup>3</sup> Die Ermächtigung wird auch an eine Rechtsanwältin oder einen Rechtsanwalt erteilt, die bzw. der das Patent eines andern schweizerischen Kantons besitzt und im Anwaltsregister des Kantons Zug eingetragen ist, sofern sie oder er im Kanton Zug Wohnsitz hat, sich über hinreichende praktische Befähigung zur Beurkundung ausweist und der betreffende Kanton Gegenrecht hält. \*
+
+<sup>4</sup> … \*
+
+## 1.3. Örtliche Zuständigkeit
+
+###### § 3
+
+<sup>1</sup> Alle Urkundspersonen dürfen im Rahmen ihrer sachlichen Zuständigkeit öffentliche Beurkundungen im ganzen Kantonsgebiet vornehmen.
+
+## 1.4. Sachliche Zuständigkeit
+
+###### § 4 Gemeindeschreiberinnen und Gemeindeschreiber \*
+
+<sup>1</sup> Die Gemeindeschreiberin und der Gemeindeschreiber sind mit der Einschränkung gemäss Abs. 2 zu allen öffentlichen Beurkundungen in Zivilsachen befugt, sofern sie das zugerische Anwaltspatent oder ein gleichwertiges Patent auf dem Gebiete des Beurkundungsrechtes besitzen oder sich gegenüber der Aufsichtsbehörde in einer Prüfung über hinreichende theoretische und praktische Kenntnisse im Beurkundungsrecht ausgewiesen haben.[^4] \*
+
+<sup>2</sup> Für die öffentliche Beurkundung von Verträgen über dingliche Rechte erstreckt sich ihre Zuständigkeit nur auf die in ihrer Gemeinde gelegenen Grundstücke. Bezieht sich jedoch der nämliche Vertrag nicht nur auf dingliche Rechte an Grundstücken ihrer eigenen Gemeinde, sondern auch auf solche anderer Gemeinden, ist die Zuständigkeit zur Beurkundung des ganzen Vertrages gegeben; die Gemeindeschreiberin oder der Gemeindeschreiber hat in diesem Falle von Amtes wegen je ein Vertragsexemplar den Gemeindekanzleien[^5] der andern beteiligten Gemeinden zur Kenntnisnahme zuzustellen. \*
+
+<sup>3</sup> Die Zulassung zur Prüfung erfolgt auf Antrag des Gemeinderates. \*
+
+<sup>4</sup> … \*
+
+###### § 5 Stellvertretungen der Gemeindeschreiberin oder des Gemeindeschreibers \*
+
+<sup>1</sup> Den vom Gemeinderat bezeichneten Stellvertretungen der Gemeindeschreiberin und des Gemeindeschreibers steht die vollumfängliche Beurkundungsbefugnis in Zivilsachen unter den in § 4 Abs. 1 genannten Voraussetzungen und mit der dort erwähnten Einschränkung zu.
+
+<sup>2</sup> Zur öffentlichen Beurkundung von öffentlichen letztwilligen Verfügungen und von Verträgen über dingliche Rechte können Stellvertretungen der Gemeindeschreiberin oder des Gemeindeschreibers von der Aufsichtsbehörde ermächtigt werden, sofern sie sich in einer Prüfung über hinreichende theoretische und praktische Kenntnisse auf den entsprechenden Gebieten des Beurkundungsrechtes ausgewiesen haben.[^6] \*
+
+<sup>3</sup> Die Zulassung zu den Prüfungen gemäss Abs. 1 oder Abs. 2 erfolgt auf Antrag des Gemeinderates.
+
+<sup>4</sup> … \*
+
+###### § 6 Grundbuchverwalterin oder Grundbuchverwalter
+
+<sup>1</sup> Die Grundbuchverwalterin oder der Grundbuchverwalter sowie deren bzw. dessen Stellvertretung sind zur öffentlichen Beurkundung von Verträgen über dingliche Rechte zuständig, unabhängig davon, in welcher Gemeinde das fragliche Grundstück liegt.[^7] \*
+
+<sup>2</sup> Beurkundungen von Verträgen auf Eigentumsübertragung dürfen sie jedoch nur ausnahmsweise vornehmen, sofern sie im einzelnen Fall von der Gemeindepräsidentin oder vom Gemeindepräsidenten[^8] der Gemeinde, deren Gemeindeschreiberin oder Gemeindeschreiber zur Beurkundung sachlich zuständig wäre, hiezu schriftlich ermächtigt werden. \*
+
+<sup>3</sup> Die gleiche Beurkundungsbefugnis steht während der Dauer der Bereinigung der Bereinigungsbeamtin oder dem Bereinigungsbeamten zu.
+
+###### § 7 Rechtsanwältinnen und Rechtsanwälte
+
+<sup>1</sup> Die zur öffentlichen Beurkundung ermächtigten Rechtsanwältinnen und Rechtsanwälte können unter Vorbehalt von Abs. 2 sämtliche zivilrechtlichen Rechtsgeschäfte öffentlich beurkunden. \*
+
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
+- e) \* …
+- f) \* …
+- g) \* …
+- h) \* …
+- i) \* …
+- k) \* …
+- l) \* …
+- m) \* …
+
+<sup>2</sup> Rechtsgeschäfte im Zusammenhang mit in der Schweiz gelegenen Grundstücken können sie beurkunden im Rahmen von: \*
+
+- a) Eheverträgen;
+- b) Verfügungen von Todes wegen;
+- c) Sacheinlage- und Sachübernahmeverträgen;
+- d) Rechtsgeschäften gemäss dem Bundesgesetz über Fusion, Spaltung, Umwandlung und Vermögensübertragung vom 3. Oktober 2003 (Art. 20, 44, 65, 70 Abs. 2, 79 Abs. 3, 104 Abs. 3 FusG)[^9].
+
+###### § 7<sup>bis</sup> \* …
+
+## 1.5. Unabhängigkeit und Ausstand \*
+
+###### § 8 Unabhängigkeit \*
+
+<sup>1</sup> Die Urkundsperson darf keine dauernde oder gelegentliche Tätigkeit ausüben, die mit einer unabhängigen und einwandfreien Amtsausübung unvereinbar ist. \*
+
+- a) \* …
+- b) \* …
+- c) \* …
+
+<sup>2</sup> … \*
+
+###### § 8a \* Ausstand – Ausstandsgründe
+
+<sup>1</sup> Die Urkundsperson befindet sich im Ausstand bei einer Beurkundung, an der als Partei oder als Vertreterin oder Vertreter einer Partei mitwirken:
+
+- a) die Urkundsperson selbst, ihre Ehegattin oder ihr Ehegatte, ihre Partnerin oder ihr Partner in eingetragener Partnerschaft oder dauernder Lebensgemeinschaft oder eine mit den Genannten in gerader Linie oder im zweiten Grad der Seitenlinie verwandte oder verschwägerte Person;
+- b) eine Gesellschafterin oder ein Gesellschafter einer Personengesellschaft, an der die Urkundsperson, ihre Ehegattin oder ihr Ehegatte, ihre Partnerin oder ihr Partner in eingetragener Partnerschaft oder in dauernder Lebensgemeinschaft beteiligt ist;
+- c) die Arbeitgeberin oder der Arbeitgeber der freiberuflichen Urkundsperson;
+- d) eine juristische Person, der die Urkundsperson, ihre Ehegattin oder ihr Ehegatte, ihre Partnerin oder ihr Partner in eingetragener Partnerschaft oder in dauernder Lebensgemeinschaft als Organ angehören oder an deren Geschäftsleitung sie beteiligt sind;
+- e) eine Person, zu der die Urkundsperson, ihre Ehegattin oder ihr Ehegatte, ihre Partnerin oder ihr Partner in eingetragener Partnerschaft oder in dauernder Lebensgemeinschaft in einem rechtlichen oder faktischen Abhängigkeitsverhältnis steht.
+
+<sup>2</sup> Die Ausstandsvorschriften gelten auch, wenn die Urkundsperson mit einer Person verheiratet war, in eingetragener Partnerschaft lebte oder eine dauernde Lebensgemeinschaft führte. Sie gelten weiter für Personen, die bei einer Beurkundung als Zeuginnen oder Zeugen und als Übersetzerinnen oder Übersetzer mitwirken.
+
+###### § 9 Ausstand – Folgen \*
+
+<sup>1</sup> Bei Verletzung der Ausstandsvorschriften kann die öffentliche Beurkundung durch eine Partei oder ihre Rechtsnachfolgerinnen bzw. Rechtsnachfolger im Klageweg angefochten und vom Gericht nach freiem Ermessen, wenn nicht schwerwiegende Gründe die Aufrechterhaltung empfehlen, ganz oder teilweise ungültig erklärt werden.
+
+<sup>2</sup> Die Klage verjährt mit Ablauf eines Jahres von dem Zeitpunkt an gerechnet, da die Klägerin oder der Kläger von dem Anfechtungsgrund Kenntnis erhalten hat, in jedem Fall mit Ablauf von zehn Jahren seit dem Tage der Beurkundung.
+
+<sup>3</sup> Die Anerkennung des Geschäftes schliesst die Anfechtung aus.
+
+## 1.6. Pflichten der Urkundspersonen \*
+
+###### § 9a \* Beurkundungspflicht
+
+<sup>1</sup> Die Urkundsperson ist im Rahmen ihrer Zuständigkeit verpflichtet, die von ihr verlangten Berufsfunktionen zu erfüllen. Sie kann die Beurkundung aus wichtigen Gründen ablehnen.
+
+<sup>2</sup> Die Urkundsperson lehnt eine Beurkundung ab,
+
+- a) wenn ein Ausstandsgrund besteht;
+- b) wenn der Inhalt der Beurkundung offensichtlich rechtlich unmöglich, rechts- oder sittenwidrig ist;
+- c) wenn eine Urkundspartei die erforderliche Mitwirkung verweigert oder der verlangte Kostenvorschuss nicht geleistet wird.
+
+<sup>3</sup> Die Gemeinden bestimmen, ob sie gesellschaftsrechtliche Rechtsgeschäfte und Vorgänge durch ihre Urkundspersonen beurkunden lassen.
+
+###### § 10 Schweigepflicht \*
+
+<sup>1</sup> Die Urkundspersonen sind verpflichtet, über die von ihnen vorgenommenen öffentlichen Beurkundungen Stillschweigen zu bewahren.
+
+<sup>2</sup> Die Schweigepflicht gilt auch für die Hilfspersonen, Übersetzerinnen oder Übersetzer und Zeuginnen oder Zeugen. \*
+
+###### § 10a \* Pflicht zur Interessenwahrung
+
+<sup>1</sup> Die Urkundsperson wahrt die Interessen der Beteiligten unparteilich.
+
+<sup>2</sup> Sie übt die notarielle Tätigkeit unabhängig und auf eigene Verantwortung aus.
+
+###### § 10b \* Sorgfaltspflichten
+
+<sup>1</sup> Die Urkundsperson hat die Beurkundung mit Sorgfalt vorzubereiten und auszuführen.
+
+<sup>2</sup> Sie darf nur beurkunden, was sie mit eigenen Sinnen wahrgenommen hat.
+
+<sup>3</sup> Sie hat den wahren Willen der Parteien zu ermitteln und in der Urkunde klar und vollständig zum Ausdruck zu bringen. Zu diesem Zweck hat sie die Parteien über die rechtliche Tragweite des Geschäfts zu belehren, ihnen die für die Willensbildung erforderlichen Auskünfte zu erteilen und auf die Beseitigung von Widersprüchen und Unklarheiten hinzuwirken.
+
+<sup>4</sup> Diese Pflichten gelten auch dann, wenn der Urkundsperson eine vorbereitete Urkunde vorgelegt wird.
+
+###### § 10c \* Anmeldepflicht
+
+<sup>1</sup> Sofern gesetzlich oder rechtsgeschäftlich nichts anderes angeordnet ist, meldet die gemeindliche Urkundsperson die von ihr beurkundeten eintragungsbedürftigen Rechtsgeschäfte unverzüglich beim Grundbuch- und Vermessungsamt zur Eintragung an (Art. 963 Abs. 3 ZGB).
+
+###### § 10d \* Verantwortlichkeit
+
+<sup>1</sup> Die Urkundspersonen, mit Ausnahme der Rechtsanwältinnen und Rechtsanwälte, unterstehen in Bezug auf die Beurkundungstätigkeit dem kantonalen Verantwortlichkeitsgesetz.[^10]
+
+<sup>2</sup> Die Rechtsanwältinnen und Rechtsanwälte haften für ihre Beurkundungstätigkeit gemäss den Bestimmungen des Schweizerischen Obligationenrechts.[^11]
+
+## 1.7. … \*
+
+###### § 11 \* …
+
+## 1.8. … \*
+
+###### § 12 \* …
+
+# 2. Die öffentliche Beurkundung
+
+## 2.1. Beurkundung von Willenserklärungen
+
+###### § 13 Prüfungspflicht
+
+<sup>1</sup> Die Urkundsperson hat sich über Identität und Handlungsfähigkeit der vor ihr erscheinenden Personen zu vergewissern. Sie hat die Vollmacht allfälliger Vertreterinnen und Vertreter zu prüfen.
+
+<sup>2</sup> Die Beurkundung ist zu verweigern, wenn die Urkundsperson die Überzeugung gewinnt, dass eine Partei nicht urteilsfähig ist.
+
+<sup>3</sup> Bestehen hinsichtlich der Urteilsfähigkeit einer Urkundspartei Zweifel, nimmt die Urkundsperson die Beurkundung auf deren Verlangen vor und hält diesen Umstand in der Urkunde fest. \*
+
+###### § 14 Wahrung der Form
+
+<sup>1</sup> Die Urkundsperson hat für die Anwendung der gesetzlich vorgeschriebenen Form der zu beurkundenden Willenserklärungen zu sorgen.
+
+###### § 15 Erstellung der Urkunde
+
+<sup>1</sup> Die Parteien können die Schriftstücke über die zu beurkundenden Willenserklärungen entweder selbst schreiben oder deren Abfassung der Urkundsperson übertragen.
+
+###### § 16 Feststellung des Parteiwillens – im allgemeinen
+
+<sup>1</sup> Die Urkundsperson hat sich durch eigene Wahrnehmung davon zu überzeugen, dass die Urkunde dem Parteiwillen entspricht. Zu diesem Zwecke hat die Urkundsperson den Parteien die Urkunde vorzulesen oder zu lesen zu geben. Erklären sich die Parteien mit dem Inhalt der Urkunde einverstanden, so lässt sie diese von ihnen unterzeichnen.
+
+<sup>2</sup> Können von mehreren Parteien ausnahmsweise nicht alle gleichzeitig vor der Urkundsperson erscheinen, muss dieser Vorgang mit jeder Partei wiederholt werden. In diesem Fall ist von der Urkundsperson in der Beurkundungsformel anzugeben, an welchem Tage die einzelnen Personen unterzeichnet haben. \*
+
+###### § 17 Feststellung des Parteiwillens – bei einseitigen Verträgen
+
+<sup>1</sup> Bei der Beurkundung von einseitig verpflichtenden Verträgen, insbesondere bei der Bestellung eines Grundpfandes und bei der Eingehung einer Bürgschaft, genügt es, wenn nur die verpflichtete Partei vor der Urkundsperson erscheint, sofern die Zustimmung der berechtigten Partei schriftlich beigebracht wird.
+
+###### § 18 Feststellung des Parteiwillens – bei Unmöglichkeit der Unterzeichnung
+
+<sup>1</sup> Ist eine Partei ausserstande, zu unterzeichnen oder ein Handzeichen zu setzen, so hat eine Zeugin oder ein Zeuge mitzuwirken. Die Zeugin oder der Zeuge hat auf der Urkunde zu bestätigen, dass die Partei nach ihrer bzw. seiner Wahrnehmung dem Inhalt der Urkunde zugestimmt habe.
+
+###### § 19 Beurkundungserklärung
+
+<sup>1</sup> Die öffentliche Urkunde wird durch die Beurkundungserklärung der Urkundsperson hergestellt.
+
+<sup>2</sup> Die Urkundsperson hat unter Angabe ihres Namens auf der Urkunde zu erklären, sie beurkunde öffentlich, dass die Urkunde dem ihr mitgeteilten Willen der Parteien entspreche und von den Parteien unterzeichnet bzw. in Gegenwart einer Zeugin oder eines Zeugen ausdrücklich genehmigt worden sei.
+
+<sup>3</sup> Die Urkundsperson unterzeichnet diese Erklärung unter Angabe von Ort und Datum. Die Urkunde muss den Stempel oder das Siegel der Urkundsperson tragen. \*
+
+###### § 20 Urkunde in fremder Sprache
+
+<sup>1</sup> Versteht eine Partei die deutsche Sprache nicht, so ist neben dem deutschen Text eine Übersetzung zu erstellen und ihr diese zur Kenntnis zu bringen. Ist die Urkundsperson nicht selbst der fremden Sprache mächtig, so hat sie hiefür eine geeignete Übersetzerin oder einen geeigneten Übersetzer beizuziehen.
+
+<sup>2</sup> Die Urkundsperson oder die beigezogene Übersetzerin bzw. der beigezogene Übersetzer hat auf der Urkunde zu bestätigen, dass die Übersetzung gewissenhaft erfolgt sei.
+
+<sup>3</sup> Wenn die Parteien und die Urkundsperson der gleichen fremden Sprache mächtig sind, kann der fremdsprachige Text ohne deutsche Übersetzung beurkundet werden.
+
+<sup>4</sup> Eine beigezogene Übersetzerin bzw. ein beigezogener Übersetzer kann zugleich Zeugin oder Zeuge sein.
+
+## 2.2. Beurkundung der übrigen Rechtshandlungen
+
+###### § 21 Sinngemässe Anwendung
+
+<sup>1</sup> Für die öffentliche Beurkundung der übrigen Rechtshandlungen, wie Versammlungsbeschlüsse usw., kommen die vorstehenden Regeln sinngemäss zur Anwendung.
+
+<sup>2</sup> Die öffentliche Beurkundung erfolgt in der Weise, dass die Urkundsperson unter Angabe ihres Namens auf der Urkunde erklärt, sie beurkunde öffentlich, die Urkunde stimme mit den von ihr gemachten Wahrnehmungen überein.
+
+<sup>3</sup> Die Urkundsperson hat diese Erklärung unter Angabe von Ort und Datum zu unterzeichnen. Die Urkunde muss den Stempel oder das Siegel der Urkundsperson tragen. \*
+
+## 2.3. Besondere Vorschriften
+
+###### § 22 \* …
+
+###### § 23 Geschäftsprotokoll und Urkundenabschriften
+
+<sup>1</sup> Die Urkundspersonen, mit Ausnahme der Grundbuchverwalterin oder des Grundbuchverwalters, haben über die öffentlichen Beurkundungen ein gebundenes Geschäftsprotokoll zu führen, in welches fortlaufend einzutragen sind: \*
+
+- a) Geschäftsnummer;
+- b) Ort und Datum der Beurkundung;
+- c) Gegenstand und Parteien;
+- d) \* Betrag der erhobenen Gebühr, soweit die zuständige Aufsichtsbehörde keine abweichende Regelung zulässt.
+
+<sup>2</sup> Die Urkundspersonen, mit Ausnahme der Grundbuchverwalterin oder des Grundbuchverwalters, haben ein Original oder eine beglaubigte Kopie der von ihnen errichteten öffentlichen Urkunden aufzubewahren. \*
+
+<sup>3</sup> Die Aufsichtsbehörde ist jederzeit befugt, Einsicht in das Geschäftsprotokoll und die Urkundenabschriften zu nehmen.
+
+<sup>4</sup> Die zur öffentlichen Beurkundung ermächtigten Rechtsanwältinnen und Rechtsanwälte haben das Geschäftsprotokoll und die Originale oder beglaubigte Kopien der Urkunden nach Erlöschen der Beurkundungsbefugnis dem Staatsarchiv auszuhändigen. Bei vorübergehender Niederlegung der notariellen Tätigkeit kann die zuständige Aufsichtsbehörde eine Ausnahmeregelung treffen. \*
+
+###### § 24 Stempel und Siegel
+
+<sup>1</sup> Urkundspersonen, welche die Beurkundungsbefugnis als Trägerin oder Träger eines Amtes besitzen, haben den Amtsstempel oder das Amtssiegel zu verwenden.
+
+<sup>2</sup> Stempel und Siegel der Rechtsanwältinnen und Rechtsanwälte haben den Namen, die Bezeichnung «Urkundsperson» oder «Notarin» bzw. «Notar» und das Kantonswappen zu enthalten. \*
+
+<sup>3</sup> Die Urkundspersonen haben ihre Unterschrift nebst Abdruck der von ihnen verwendeten Stempel und Siegel auf der Staatskanzlei[^12] zu hinterlegen.
+
+###### § 25 Mehrteilige Urkunden
+
+<sup>1</sup> Besteht die öffentliche Urkunde aus mehreren Blättern oder Bogen, so sind diese entweder mit einer durch das Siegel zusammengehaltenen Schnur zu heften, oder es sind alle Blätter von der Urkundsperson einzeln zu unterzeichnen.
+
+###### § 26 Verzeichnis der Urkundspersonen
+
+<sup>1</sup> Die Staatskanzlei[^13] führt ein Verzeichnis sämtlicher Urkundspersonen, getrennt nach der sachlichen Zuständigkeit.
+
+<sup>2</sup> Diese liegt zur öffentlichen Einsichtnahme auf und ist im Staatskalender zu veröffentlichen.
+
+<sup>2a</sup> Der Regierungsrat regelt in Absprache mit dem Obergericht die Einführung des elektronischen Registers der Urkundspersonen in einer Verordnung. \*
+
+<sup>3</sup> … \*
+
+###### § 26a \* Publikation
+
+<sup>1</sup> Die zuständige Aufsichtsbehörde publiziert die Erteilung, den dauernden, den befristeten und den vorsorglichen Entzug sowie das Erlöschen der Beurkundungsbefugnis.
+
+<sup>2</sup> Die Publikation der Erteilung der Beurkundungsbefugnis hat konstitutive Wirkung. In den übrigen Fällen wirkt die Publikation deklaratorisch.
+
+###### § 26b \* Elektronische öffentliche Beurkundung und Beglaubigung
+
+<sup>1</sup> Die Urkundspersonen sind zur Erstellung von elektronischen Ausfertigungen der von ihnen errichteten öffentlichen Urkunden ermächtigt (Art. 55a Abs. 1 SchlT ZGB).[^14]
+
+<sup>2</sup> Die Urkundspersonen sind ermächtigt, die Übereinstimmung der von ihnen erstellten elektronischen Kopien mit den Originaldokumenten auf Papier sowie die Echtheit von Unterschriften elektronisch zu beglaubigen (Art. 55a Abs. 2 SchlT ZGB).[^15]
+
+<sup>3</sup> Der Regierungsrat bestimmt in Absprache mit dem Obergericht den Zeitpunkt, ab dem Ausfertigungen öffentlicher Urkunden und Beglaubigungen in elektronischer Form erstellt werden dürfen, und regelt die Einzelheiten.
+
+###### § 27 Bescheinigung über formell richtige Beurkundung
+
+<sup>1</sup> Die Staatskanzlei bescheinigt auf Begehren einer Partei auf der Urkunde, dass eine formell richtige öffentliche Urkunde nach dem Recht des Kantons Zug vorliegt. \*
+
+###### § 28 Gebühren
+
+<sup>1</sup> Die Gebühren für die öffentliche Beurkundung richten sich nach dem Verwaltungsgebührentarif[^16].
+
+<sup>2</sup> Das Obergericht erlässt einen Tarif für die öffentlichen Beurkundungen und Beglaubigungen der hierzu ermächtigten Rechtsanwältinnen und Rechtsanwälte. \*
+
+<sup>3</sup> Die Urkundsperson ist berechtigt, die von ihr errichteten und die ihr anvertrauten Urkunden und Akten bis zur Bezahlung der Gebühren und Auslagen zurückzubehalten. Bei Streitigkeiten entscheidet die Aufsichtsbehörde. \*
+
+<sup>4</sup> … \*
+
+# 3. Die Beglaubigung
+
+###### § 29 Zuständigkeit
+
+<sup>1</sup> Die Staatskanzlei[^17], die Urkundspersonen sowie die Gerichtsschreiberinnen und Gerichtsschreiber sind zur Beglaubigung von Unterschriften, Handzeichen, Kopien usw. zuständig. \*
+
+<sup>2</sup> Der Gemeinderat kann besonders befähigte Mitarbeiterinnen und Mitarbeiter bezeichnen, die unter der Aufsicht der Gemeindeschreiberin oder des Gemeindeschreibers oder deren Stellvertretungen Unterschriften, Handzeichen und Kopien beglaubigen können. Er teilt den Beschluss der Aufsichtsbehörde mit. \*
+
+###### § 30 Voraussetzung
+
+<sup>1</sup> Bei der Beglaubigung von Unterschriften überprüft die beglaubigende Person die Identität der unterzeichnenden Person. Sie darf die Beglaubigung einer Unterschrift nur vornehmen, wenn die Unterschrift in ihrer Gegenwart vollzogen oder von der unterzeichneten Person in ihrer Gegenwart als echt anerkannt wird. \*
+
+<sup>2</sup> Wo es die Umstände rechtfertigen, kann die beglaubigende Person eine von ihr bereits zu einem früheren Zeitpunkt beglaubigte und bei ihr hinterlegte Unterschrift einer ihr bekannten Person im Abwesenheitsverfahren beglaubigen, sofern diese der Fernbeglaubigung im Einzelfall zugestimmt hat. \*
+
+<sup>3</sup> Bei der Beglaubigung von Kopien hat sich die beglaubigende Person persönlich von der Übereinstimmung mit dem Original zu überzeugen. \*
+
+###### § 31 Form
+
+<sup>1</sup> Die Beglaubigung wird durch einen Vermerk vorgenommen, der von der beglaubigenden Person unter Angabe von Ort und Datum zu unterzeichnen ist. Der Unterschrift ist der Stempel oder das Siegel der beglaubigenden Person beizufügen.
+
+<sup>2</sup> Bei der Beglaubigung von Unterschriften sind ferner der Name und der Vorname, das Geburtsdatum, das Geschlecht, der Heimatort oder die Staatsangehörigkeit der Person, deren Unterschrift beglaubigt wird, anzugeben. \*
+
+<sup>3</sup> Bei der Beglaubigung mehrseitiger Dokumente ist jede Seite zu unterzeichnen, oder es sind die mehreren Blätter gemäss § 25 zusammenzuhalten. \*
+
+# 4. Aufsicht und Disziplinarverfahren \*
+
+## 4.1. Aufsicht \*
+
+###### § 32 Aufsichtsbehörden
+
+<sup>1</sup> Die Aufsicht über die Beurkundungstätigkeit der zur öffentlichen Beurkundung ermächtigten Rechtsanwältinnen und Rechtsanwälte wird von der Aufsichtskommission über die Rechtsanwältinnen und Rechtsanwälte und vom Obergericht ausgeübt. \*
+
+<sup>2</sup> Die übrigen Urkundspersonen stehen unter der Aufsicht der Direktion des Innern. \*
+
+<sup>3</sup> … \*
+
+###### § 33 Aufgaben der Aufsichtsbehörden
+
+<sup>1</sup> Die zuständigen Aufsichtsbehörden werden von Amtes wegen oder auf Anzeige hin tätig. \*
+
+<sup>1<sup>bis</sup></sup> Die zuständigen Aufsichtsbehörden \*
+
+- a) wachen über die Einhaltung der Amtspflichten der Urkundsperson;
+- b) können, falls Hinweise auf Unregelmässigkeiten bestehen, selber Inspektionen durchführen;
+- c) erteilen den Urkundspersonen allgemein und für den Einzelfall verbindliche Weisungen;
+- d) üben bei Amtspflichtverletzungen die Disziplinargewalt aus;
+- e) entbinden die Urkundspersonen vom Amtsgeheimnis;
+- f) überwachen die Einhaltung der Vorschrift über die Aushändigung des Geschäftsprotokolls und der Urkundenoriginale bzw. der beglaubigten Kopien an das Staatsarchiv;
+- g) sind besorgt für die Publikationen gemäss § 26a;
+- h) erstatten dem Regierungsrat bzw. dem Obergericht jährlich einen schriftlichen Bericht über ihre Tätigkeit.
+
+<sup>1<sup>ter</sup></sup> Die Inspektionskosten können den freiberuflichen Urkundspersonen in Rechnung gestellt werden. \*
+
+<sup>2</sup> Das Obergericht ist zur Erreichung einer einheitlichen Praxis befugt, Weisungen formeller Natur an alle Urkundspersonen zu erteilen. Die Direktion des Innern kann diesbezüglich Anträge stellen. \*
+
+<sup>3</sup> Das Obergericht erlässt das Prüfungsreglement für die Prüfungen der Rechtsanwältinnen und Rechtsanwälte mit ausserkantonalem Patent und die Direktion des Innern dasjenige für die Gemeindeschreiberinnen und Gemeindeschreiber sowie deren Stellvertretungen. \*
+
+###### § 33a \* Anzeige
+
+<sup>1</sup> Wer sich durch das Verhalten einer Urkundsperson im Zusammenhang mit einer Beurkundung verletzt fühlt, kann bei der zuständigen Aufsichtsbehörde Anzeige erstatten.
+
+<sup>2</sup> Wer in Ausübung seiner Amts- oder seiner hoheitlichen Tätigkeit Feststellungen macht, die disziplinarische Folgen für eine Urkundsperson haben könnten, hat der Aufsichtsbehörde unverzüglich Mitteilung zu machen.
+
+###### § 33b \* Auskunftspflicht
+
+<sup>1</sup> Die Urkundspersonen sind gegenüber der Aufsichtsbehörde auskunftspflichtig.
+
+<sup>2</sup> Sie haben dieser alle zweckdienlichen Auskünfte über ihre Beurkundungstätigkeit zu erteilen und auf Verlangen ihre Akten vorzulegen.
+
+## 4.2. Disziplinarverfahren \*
+
+###### § 33c \* Disziplinarmassnahmen
+
+<sup>1</sup> Disziplinarmassnahmen sind:
+
+- a) die Verwarnung;
+- b) der Verweis;
+- c) die Busse bis Fr. 20'000.–;
+- d) der befristete Entzug der Beurkundungsbefugnis für längstens zwei Jahre;
+- e) der dauernde Entzug der Beurkundungsbefugnis.
+
+<sup>2</sup> Eine Busse kann zusätzlich zum befristeten oder dauernden Entzug der Beurkundungsbefugnis ausgesprochen werden.
+
+<sup>3</sup> Die zuständige Aufsichtsbehörde trägt die Disziplinarmassnahmen im Disziplinarregister ein.
+
+###### § 33d \* Disziplinarverfahren
+
+<sup>1</sup> Die Aufsichtsbehörde stellt den Sachverhalt von Amtes wegen fest.
+
+<sup>2</sup> Die Aufsichtsbehörde oder eine von ihr bezeichnete Person kann Beweise erheben. Für das Verfahren finden die entsprechenden Vorschriften der Schweizerischen Strafprozessordnung[^18] sinngemäss Anwendung. Ausgeschlossen sind die Verhaftung, Durchsuchung und Beschlagnahme. Die Urkundspersonen sind verpflichtet, in Disziplinarfällen der Aufsichtsbehörde auf Verlangen Bücher und Belege vorzulegen.
+
+<sup>3</sup> Für das Disziplinarverfahren gelten die strafprozessualen Verfahrensgarantien sinngemäss.
+
+<sup>4</sup> Das Verfahren ist nicht öffentlich. Auf Verlangen der betroffenen Urkundsperson findet eine öffentliche Schlussverhandlung statt.
+
+###### § 33e \* Vorsorgliche Massnahmen
+
+<sup>1</sup> Wenn schwerwiegende Gründe es rechtfertigen, insbesondere wenn ein Verbot der Berufsausübung von über einem Jahr zu erwarten ist, kann die Aufsichtsbehörde der Urkundsperson die Berufsausübung schon während der Dauer des Disziplinarverfahrens vorsorglich entziehen.
+
+<sup>2</sup> Die Dauer des vorsorglichen Verbotes der Berufsausübung wird auf ein befristetes Verbot angerechnet.
+
+###### § 33f \* Verjährung
+
+<sup>1</sup> Die disziplinarische Verfolgung verjährt innert eines Jahres, nachdem die Aufsichtsbehörde vom beanstandeten Vorfall Kenntnis hatte.
+
+<sup>2</sup> Die Frist wird durch jede Untersuchungshandlung unterbrochen.
+
+<sup>3</sup> Die disziplinarische Verfolgung verjährt in jedem Fall zehn Jahre nach dem beanstandeten Vorfall.
+
+<sup>4</sup> Stellt die Verletzung der Amtspflicht eine strafbare Handlung dar, gilt die vom Strafrecht vorgesehene Verjährungsfrist, falls diese länger ist.
+
+###### § 33g \* Löschung der Disziplinarmassnahmen
+
+<sup>1</sup> Verwarnungen, Verweise und Bussen werden fünf Jahre nach ihrer Anordnung im Register gelöscht.
+
+<sup>2</sup> Ein befristetes Berufsausübungsverbot wird zehn Jahre nach seiner Aufhebung im Register gelöscht.
+
+###### § 33h \* Rechtsschutz
+
+<sup>1</sup> Gegen Verfügungen der zuständigen Direktion kann innert 20 Tagen seit der Zustellung beim Regierungsrat Beschwerde erhoben werden.
+
+<sup>2</sup> Entscheide über Prüfungsergebnisse der gemeindlichen Urkundspersonen werden nur auf Ermessensmissbrauch und die Verletzung wesentlicher Form- oder Verfahrensvorschriften überprüft.
+
+<sup>3</sup> Der Rechtsschutz gegen Entscheide der Aufsichtskommission und des Obergerichts richtet sich nach dem Einführungsgesetz zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (EG BGFA) vom 25. April 2002[^19].
+
+<sup>4</sup> Der Weiterzug von Entscheiden des Obergerichts richtet sich nach dem Bundesgesetz über das Bundesgericht (Bundesgerichtsgesetz, BGG) vom 17. Juni 2005[^20].
+
+# 5. Schlussbestimmungen \*
+
+###### § 34 Erweiterung der Anwaltsprüfung
+
+<sup>1</sup> Die Anwaltsprüfung ist auf die Feststellung der praktischen Befähigung zur Beurkundung auszudehnen.
+
+###### § 34a \* Änderung bisherigen Rechts
+
+<sup>1</sup> Das Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches für den Kanton Zug vom 17. August 1911[^21] wird wie folgt geändert:[^22]
+
+<sup>2</sup> Der Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen (Verwaltungsgebührentarif) vom 11. März 1974[^23] wird wie folgt geändert:[^24]
+
+###### § 35 Aufhebung widersprechender Bestimmungen
+
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden die widersprechenden Vorschriften aufgehoben, insbesondere:
+
+- a) § 15 Ziff. 1, §§ 20, 21 und 153 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug vom 17. August 1911[^25];
+- b) von Ziff. II Abs. 2 des Gesetzes betreffend Abänderung des Einführungsgesetzes zum Zivilgesetzbuch vom 7. März 1940[^26] die Worte: «und im Bereinigungsverfahren wie der Grundbuchverwalter zur öffentlichen Beurkundung befugt ist»;
+- c) § 4 des Gesetzes betreffend die Ausübung des Rechtsanwaltsberufes im Kanton Zug vom 12. Juli 1928[^27];
+- d) § 6 Abs. 1 des Gesetzes betreffend die Einführung des Schweizerischen Obligationenrechtes für den Kanton Zug vom 30. Juni 1938[^28];
+- e) §§ 2 und 3 der Vollziehungsverordnung zum Bundesgesetz über die Revision des XX. Titels des Obligationenrechts: Die Bürgschaft vom 30. Mai 1942[^29].
+
+###### § 36 Vollzug und Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat ist mit dem Vollzug dieses Gesetzes beauftragt, soweit es nicht das Obergericht als zuständig erklärt.
+
+<sup>2</sup> Das Gesetz untersteht dem fakultativen Referendum und der Genehmigung durch den Bundesrat[^30].
+
+<sup>3</sup> Der Regierungsrat setzt dessen Inkrafttreten[^31] fest.
 
 GS 15, 387
 
-1
-
-223.1
-1.2. Ermächtigung der Rechtsanwältinnen und Rechtsanwälte
-§ 2
-1
-Die im kantonalen Anwaltsregister eingetragenen Rechtsanwältinnen und
-Rechtsanwälte, die das zugerische Anwaltspatent besitzen und im Kanton
-Zug Wohnsitz haben, werden auf Gesuch hin von der Aufsichtskommission
-zur öffentlichen Beurkundung ermächtigt. *
-2
-Mitarbeiterinnen und Mitarbeitern des Kantons und der Gemeinden darf
-die Ermächtigung nicht erteilt werden. *
-3
-Die Ermächtigung wird auch an eine Rechtsanwältin oder einen Rechtsanwalt erteilt, die bzw. der das Patent eines andern schweizerischen Kantons
-besitzt und im Anwaltsregister des Kantons Zug eingetragen ist, sofern sie
-oder er im Kanton Zug Wohnsitz hat, sich über hinreichende praktische Befähigung zur Beurkundung ausweist und der betreffende Kanton Gegenrecht
-hält. *
-4
-…*
-
-1.3. Örtliche Zuständigkeit
-§ 3
-1
-Alle Urkundspersonen dürfen im Rahmen ihrer sachlichen Zuständigkeit
-öffentliche Beurkundungen im ganzen Kantonsgebiet vornehmen.
-
-1.4. Sachliche Zuständigkeit
-§ 4
-Gemeindeschreiberinnen und Gemeindeschreiber *
-1
-Die Gemeindeschreiberin und der Gemeindeschreiber sind mit der Einschränkung gemäss Abs. 2 zu allen öffentlichen Beurkundungen in Zivilsachen befugt, sofern sie das zugerische Anwaltspatent oder ein gleichwertiges Patent auf dem Gebiete des Beurkundungsrechtes besitzen oder sich gegenüber der Aufsichtsbehörde in einer Prüfung über hinreichende theoretische und praktische Kenntnisse im Beurkundungsrecht ausgewiesen haben. *
-
-2
-
-223.1
-2
-
-Für die öffentliche Beurkundung von Verträgen über dingliche Rechte erstreckt sich ihre Zuständigkeit nur auf die in ihrer Gemeinde gelegenen
-Grundstücke. Bezieht sich jedoch der nämliche Vertrag nicht nur auf dingliche Rechte an Grundstücken ihrer eigenen Gemeinde, sondern auch auf solche anderer Gemeinden, ist die Zuständigkeit zur Beurkundung des ganzen
-Vertrages gegeben; die Gemeindeschreiberin oder der Gemeindeschreiber
-hat in diesem Falle von Amtes wegen je ein Vertragsexemplar den Gemeindekanzleien1) der andern beteiligten Gemeinden zur Kenntnisnahme zuzustellen. *
-3
-Die Zulassung zur Prüfung erfolgt auf Antrag des Gemeinderates. *
-4
-…*
-§ 5
-
-Stellvertretungen der Gemeindeschreiberin oder des
-Gemeindeschreibers *
-1
-Den vom Gemeinderat bezeichneten Stellvertretungen der Gemeindeschreiberin und des Gemeindeschreibers steht die vollumfängliche Beurkundungsbefugnis in Zivilsachen unter den in § 4 Abs. 1 genannten Voraussetzungen und mit der dort erwähnten Einschränkung zu.
-2
-Zur öffentlichen Beurkundung von öffentlichen letztwilligen Verfügungen
-und von Verträgen über dingliche Rechte können Stellvertretungen der
-Gemeindeschreiberin oder des Gemeindeschreibers von der Aufsichtsbehörde ermächtigt werden, sofern sie sich in einer Prüfung über hinreichende
-theoretische und praktische Kenntnisse auf den entsprechenden Gebieten
-des Beurkundungsrechtes ausgewiesen haben.
-3
-Die Zulassung zu den Prüfungen gemäss Abs. 1 oder Abs. 2 erfolgt auf
-Antrag des Gemeinderates.
-4
-…*
-§ 6
-Grundbuchverwalterin oder Grundbuchverwalter
-1
-Die Grundbuchverwalterin oder der Grundbuchverwalter sowie deren bzw.
-dessen Stellvertretung sind zur öffentlichen Beurkundung von Verträgen
-über dingliche Rechte zuständig, unabhängig davon, in welcher Gemeinde
-das fragliche Grundstück liegt.
-
-1)
-
-Terminologie in Anpassung an Gemeindegesetz vom 4. Sept. 1980.
-
-3
-
-223.1
-2
-
-Beurkundungen von Verträgen auf Eigentumsübertragung dürfen sie jedoch nur ausnahmsweise vornehmen, sofern sie im einzelnen Fall von der
-Gemeindepräsidentin oder vom Gemeindepräsidenten1) der Gemeinde, deren Gemeindeschreiberin oder Gemeindeschreiber zur Beurkundung sachlich zuständig wäre, hiezu schriftlich ermächtigt werden. *
-3
-Die gleiche Beurkundungsbefugnis steht während der Dauer der Bereinigung der Bereinigungsbeamtin oder dem Bereinigungsbeamten zu.
-§ 7
-Rechtsanwältinnen und Rechtsanwälte
-1
-Die zur öffentlichen Beurkundung ermächtigten Rechtsanwältinnen und
-Rechtsanwälte können unter Vorbehalt von Abs. 2 sämtliche zivilrechtlichen
-Rechtsgeschäfte öffentlich beurkunden. *
-a) * …
-b) * …
-c) * …
-d) * …
-e) * …
-f) * …
-g) * …
-h) * …
-i) * …
-k) * …
-l) * …
-m) * …
-2
-Rechtsgeschäfte im Zusammenhang mit in der Schweiz gelegenen Grundstücken können sie beurkunden im Rahmen von: *
-a) Eheverträgen;
-b) Verfügungen von Todes wegen;
-c) Sacheinlage- und Sachübernahmeverträgen;
-d) Rechtsgeschäften gemäss dem Bundesgesetz über Fusion, Spaltung,
-Umwandlung und Vermögensübertragung vom 3. Oktober 2003
-(Art. 20, 44, 65, 70 Abs. 2, 79 Abs. 3, 104 Abs. 3 FusG)2).
-§ 7bis *
-
-1)
-2)
-
-4
-
-…
-
-Terminologie in Anpassung an Gemeindegesetz vom 4. Sept. 1980.
-SR 221.301
-
-223.1
-1.5. Unabhängigkeit und Ausstand *
-§ 8
-Unabhängigkeit *
-1
-Die Urkundsperson darf keine dauernde oder gelegentliche Tätigkeit ausüben, die mit einer unabhängigen und einwandfreien Amtsausübung unvereinbar ist. *
-a) * …
-b) * …
-c) * …
-2
-…*
-§ 8a *
-Ausstand – Ausstandsgründe
-1
-Die Urkundsperson befindet sich im Ausstand bei einer Beurkundung, an
-der als Partei oder als Vertreterin oder Vertreter einer Partei mitwirken:
-a) die Urkundsperson selbst, ihre Ehegattin oder ihr Ehegatte, ihre Partnerin oder ihr Partner in eingetragener Partnerschaft oder dauernder
-Lebensgemeinschaft oder eine mit den Genannten in gerader Linie
-oder im zweiten Grad der Seitenlinie verwandte oder verschwägerte
-Person;
-b) eine Gesellschafterin oder ein Gesellschafter einer Personengesellschaft, an der die Urkundsperson, ihre Ehegattin oder ihr Ehegatte,
-ihre Partnerin oder ihr Partner in eingetragener Partnerschaft oder in
-dauernder Lebensgemeinschaft beteiligt ist;
-c) die Arbeitgeberin oder der Arbeitgeber der freiberuflichen Urkundsperson;
-d) eine juristische Person, der die Urkundsperson, ihre Ehegattin oder ihr
-Ehegatte, ihre Partnerin oder ihr Partner in eingetragener Partnerschaft
-oder in dauernder Lebensgemeinschaft als Organ angehören oder an
-deren Geschäftsleitung sie beteiligt sind;
-e) eine Person, zu der die Urkundsperson, ihre Ehegattin oder ihr Ehegatte, ihre Partnerin oder ihr Partner in eingetragener Partnerschaft oder
-in dauernder Lebensgemeinschaft in einem rechtlichen oder faktischen
-Abhängigkeitsverhältnis steht.
-2
-Die Ausstandsvorschriften gelten auch, wenn die Urkundsperson mit einer
-Person verheiratet war, in eingetragener Partnerschaft lebte oder eine dauernde Lebensgemeinschaft führte. Sie gelten weiter für Personen, die bei einer Beurkundung als Zeuginnen oder Zeugen und als Übersetzerinnen oder
-Übersetzer mitwirken.
-
-5
-
-223.1
-§ 9
-Ausstand – Folgen *
-1
-Bei Verletzung der Ausstandsvorschriften kann die öffentliche Beurkundung durch eine Partei oder ihre Rechtsnachfolgerinnen bzw. Rechtsnachfolger im Klageweg angefochten und vom Gericht nach freiem Ermessen,
-wenn nicht schwerwiegende Gründe die Aufrechterhaltung empfehlen, ganz
-oder teilweise ungültig erklärt werden.
-2
-Die Klage verjährt mit Ablauf eines Jahres von dem Zeitpunkt an gerechnet, da die Klägerin oder der Kläger von dem Anfechtungsgrund Kenntnis
-erhalten hat, in jedem Fall mit Ablauf von zehn Jahren seit dem Tage der
-Beurkundung.
-3
-Die Anerkennung des Geschäftes schliesst die Anfechtung aus.
-
-1.6. Pflichten der Urkundspersonen *
-§ 9a *
-Beurkundungspflicht
-1
-Die Urkundsperson ist im Rahmen ihrer Zuständigkeit verpflichtet, die
-von ihr verlangten Berufsfunktionen zu erfüllen. Sie kann die Beurkundung
-aus wichtigen Gründen ablehnen.
-2
-Die Urkundsperson lehnt eine Beurkundung ab,
-a) wenn ein Ausstandsgrund besteht;
-b) wenn der Inhalt der Beurkundung offensichtlich rechtlich unmöglich,
-rechts- oder sittenwidrig ist;
-c) wenn eine Urkundspartei die erforderliche Mitwirkung verweigert
-oder der verlangte Kostenvorschuss nicht geleistet wird.
-3
-Die Gemeinden bestimmen, ob sie gesellschaftsrechtliche Rechtsgeschäfte
-und Vorgänge durch ihre Urkundspersonen beurkunden lassen.
-§ 10
-Schweigepflicht *
-1
-Die Urkundspersonen sind verpflichtet, über die von ihnen vorgenommenen öffentlichen Beurkundungen Stillschweigen zu bewahren.
-2
-Die Schweigepflicht gilt auch für die Hilfspersonen, Übersetzerinnen oder
-Übersetzer und Zeuginnen oder Zeugen. *
-§ 10a *
-Pflicht zur Interessenwahrung
-1
-Die Urkundsperson wahrt die Interessen der Beteiligten unparteilich.
-2
-Sie übt die notarielle Tätigkeit unabhängig und auf eigene Verantwortung
-aus.
-6
-
-223.1
-§ 10b *
-Sorgfaltspflichten
-1
-Die Urkundsperson hat die Beurkundung mit Sorgfalt vorzubereiten und
-auszuführen.
-2
-Sie darf nur beurkunden, was sie mit eigenen Sinnen wahrgenommen hat.
-3
-Sie hat den wahren Willen der Parteien zu ermitteln und in der Urkunde
-klar und vollständig zum Ausdruck zu bringen. Zu diesem Zweck hat sie die
-Parteien über die rechtliche Tragweite des Geschäfts zu belehren, ihnen die
-für die Willensbildung erforderlichen Auskünfte zu erteilen und auf die Beseitigung von Widersprüchen und Unklarheiten hinzuwirken.
-4
-Diese Pflichten gelten auch dann, wenn der Urkundsperson eine vorbereitete Urkunde vorgelegt wird.
-§ 10c *
-Anmeldepflicht
-1
-Sofern gesetzlich oder rechtsgeschäftlich nichts anderes angeordnet ist,
-meldet die gemeindliche Urkundsperson die von ihr beurkundeten eintragungsbedürftigen Rechtsgeschäfte unverzüglich beim Grundbuch- und Vermessungsamt zur Eintragung an (Art. 963 Abs. 3 ZGB).
-§ 10d *
-Verantwortlichkeit
-1
-Die Urkundspersonen, mit Ausnahme der Rechtsanwältinnen und Rechtsanwälte, unterstehen in Bezug auf die Beurkundungstätigkeit dem kantonalen Verantwortlichkeitsgesetz.1)
-2
-Die Rechtsanwältinnen und Rechtsanwälte haften für ihre Beurkundungstätigkeit gemäss den Bestimmungen des Schweizerischen Obligationenrechts.2)
-
-1.7. … *
-§ 11 *
-
-…
-
-1.8. … *
-§ 12 *
-
-1)
-2)
-
-…
-
-BGS 154.11
-SR 220
-
-7
-
-223.1
-2. Die öffentliche Beurkundung
-2.1. Beurkundung von Willenserklärungen
-§ 13
-Prüfungspflicht
-1
-Die Urkundsperson hat sich über Identität und Handlungsfähigkeit der vor
-ihr erscheinenden Personen zu vergewissern. Sie hat die Vollmacht allfälliger Vertreterinnen und Vertreter zu prüfen.
-2
-Die Beurkundung ist zu verweigern, wenn die Urkundsperson die Überzeugung gewinnt, dass eine Partei nicht urteilsfähig ist.
-3
-Bestehen hinsichtlich der Urteilsfähigkeit einer Urkundspartei Zweifel,
-nimmt die Urkundsperson die Beurkundung auf deren Verlangen vor und
-hält diesen Umstand in der Urkunde fest. *
-§ 14
-Wahrung der Form
-1
-Die Urkundsperson hat für die Anwendung der gesetzlich vorgeschriebenen Form der zu beurkundenden Willenserklärungen zu sorgen.
-§ 15
-Erstellung der Urkunde
-1
-Die Parteien können die Schriftstücke über die zu beurkundenden Willenserklärungen entweder selbst schreiben oder deren Abfassung der Urkundsperson übertragen.
-§ 16
-Feststellung des Parteiwillens – im allgemeinen
-1
-Die Urkundsperson hat sich durch eigene Wahrnehmung davon zu überzeugen, dass die Urkunde dem Parteiwillen entspricht. Zu diesem Zwecke
-hat die Urkundsperson den Parteien die Urkunde vorzulesen oder zu lesen
-zu geben. Erklären sich die Parteien mit dem Inhalt der Urkunde einverstanden, so lässt sie diese von ihnen unterzeichnen.
-2
-Können von mehreren Parteien ausnahmsweise nicht alle gleichzeitig vor
-der Urkundsperson erscheinen, muss dieser Vorgang mit jeder Partei wiederholt werden. In diesem Fall ist von der Urkundsperson in der Beurkundungsformel anzugeben, an welchem Tage die einzelnen Personen unterzeichnet haben. *
-
-8
-
-223.1
-§ 17
-Feststellung des Parteiwillens – bei einseitigen Verträgen
-1
-Bei der Beurkundung von einseitig verpflichtenden Verträgen, insbesondere bei der Bestellung eines Grundpfandes und bei der Eingehung einer
-Bürgschaft, genügt es, wenn nur die verpflichtete Partei vor der Urkundsperson erscheint, sofern die Zustimmung der berechtigten Partei schriftlich
-beigebracht wird.
-§ 18
-
-Feststellung des Parteiwillens – bei Unmöglichkeit der
-Unterzeichnung
-1
-Ist eine Partei ausserstande, zu unterzeichnen oder ein Handzeichen zu setzen, so hat eine Zeugin oder ein Zeuge mitzuwirken. Die Zeugin oder der
-Zeuge hat auf der Urkunde zu bestätigen, dass die Partei nach ihrer bzw.
-seiner Wahrnehmung dem Inhalt der Urkunde zugestimmt habe.
-§ 19
-Beurkundungserklärung
-1
-Die öffentliche Urkunde wird durch die Beurkundungserklärung der Urkundsperson hergestellt.
-2
-Die Urkundsperson hat unter Angabe ihres Namens auf der Urkunde zu erklären, sie beurkunde öffentlich, dass die Urkunde dem ihr mitgeteilten Willen der Parteien entspreche und von den Parteien unterzeichnet bzw. in Gegenwart einer Zeugin oder eines Zeugen ausdrücklich genehmigt worden
-sei.
-3
-Die Urkundsperson unterzeichnet diese Erklärung unter Angabe von Ort
-und Datum. Die Urkunde muss den Stempel oder das Siegel der Urkundsperson tragen. *
-§ 20
-Urkunde in fremder Sprache
-1
-Versteht eine Partei die deutsche Sprache nicht, so ist neben dem deutschen Text eine Übersetzung zu erstellen und ihr diese zur Kenntnis zu bringen. Ist die Urkundsperson nicht selbst der fremden Sprache mächtig, so hat
-sie hiefür eine geeignete Übersetzerin oder einen geeigneten Übersetzer beizuziehen.
-2
-Die Urkundsperson oder die beigezogene Übersetzerin bzw. der beigezogene Übersetzer hat auf der Urkunde zu bestätigen, dass die Übersetzung
-gewissenhaft erfolgt sei.
-3
-Wenn die Parteien und die Urkundsperson der gleichen fremden Sprache
-mächtig sind, kann der fremdsprachige Text ohne deutsche Übersetzung beurkundet werden.
-9
-
-223.1
-4
-
-Eine beigezogene Übersetzerin bzw. ein beigezogener Übersetzer kann zugleich Zeugin oder Zeuge sein.
-
-2.2. Beurkundung der übrigen Rechtshandlungen
-§ 21
-Sinngemässe Anwendung
-1
-Für die öffentliche Beurkundung der übrigen Rechtshandlungen, wie Versammlungsbeschlüsse usw., kommen die vorstehenden Regeln sinngemäss
-zur Anwendung.
-2
-Die öffentliche Beurkundung erfolgt in der Weise, dass die Urkundsperson
-unter Angabe ihres Namens auf der Urkunde erklärt, sie beurkunde öffentlich, die Urkunde stimme mit den von ihr gemachten Wahrnehmungen überein.
-3
-Die Urkundsperson hat diese Erklärung unter Angabe von Ort und Datum
-zu unterzeichnen. Die Urkunde muss den Stempel oder das Siegel der Urkundsperson tragen. *
-
-2.3. Besondere Vorschriften
-§ 22 *
-
-…
-
-§ 23
-Geschäftsprotokoll und Urkundenabschriften
-1
-Die Urkundspersonen, mit Ausnahme der Grundbuchverwalterin oder des
-Grundbuchverwalters, haben über die öffentlichen Beurkundungen ein gebundenes Geschäftsprotokoll zu führen, in welches fortlaufend einzutragen
-sind: *
-a) Geschäftsnummer;
-b) Ort und Datum der Beurkundung;
-c) Gegenstand und Parteien;
-d) * Betrag der erhobenen Gebühr, soweit die zuständige Aufsichtsbehörde
-keine abweichende Regelung zulässt.
-2
-Die Urkundspersonen, mit Ausnahme der Grundbuchverwalterin oder des
-Grundbuchverwalters, haben ein Original oder eine beglaubigte Kopie der
-von ihnen errichteten öffentlichen Urkunden aufzubewahren. *
-3
-Die Aufsichtsbehörde ist jederzeit befugt, Einsicht in das Geschäftsprotokoll und die Urkundenabschriften zu nehmen.
-
-10
-
-223.1
-4
-
-Die zur öffentlichen Beurkundung ermächtigten Rechtsanwältinnen und
-Rechtsanwälte haben das Geschäftsprotokoll und die Originale oder beglaubigte Kopien der Urkunden nach Erlöschen der Beurkundungsbefugnis dem
-Staatsarchiv auszuhändigen. Bei vorübergehender Niederlegung der notariellen Tätigkeit kann die zuständige Aufsichtsbehörde eine Ausnahmeregelung treffen. *
-§ 24
-Stempel und Siegel
-1
-Urkundspersonen, welche die Beurkundungsbefugnis als Trägerin oder
-Träger eines Amtes besitzen, haben den Amtsstempel oder das Amtssiegel
-zu verwenden.
-2
-Stempel und Siegel der Rechtsanwältinnen und Rechtsanwälte haben den
-Namen, die Bezeichnung «Urkundsperson» oder «Notarin» bzw. «Notar»
-und das Kantonswappen zu enthalten. *
-3
-Die Urkundspersonen haben ihre Unterschrift nebst Abdruck der von ihnen verwendeten Stempel und Siegel auf der Staatskanzlei1) zu hinterlegen.
-§ 25
-Mehrteilige Urkunden
-1
-Besteht die öffentliche Urkunde aus mehreren Blättern oder Bogen, so sind
-diese entweder mit einer durch das Siegel zusammengehaltenen Schnur zu
-heften, oder es sind alle Blätter von der Urkundsperson einzeln zu unterzeichnen.
-§ 26
-Verzeichnis der Urkundspersonen
-1
-Die Staatskanzlei2) führt ein Verzeichnis sämtlicher Urkundspersonen, getrennt nach der sachlichen Zuständigkeit.
-2
-Diese liegt zur öffentlichen Einsichtnahme auf und ist im Staatskalender
-zu veröffentlichen.
-2a
-Der Regierungsrat regelt in Absprache mit dem Obergericht die Einführung des elektronischen Registers der Urkundspersonen in einer Verordnung. *
-3
-…*
-
-1)
-
-2)
-
-Bezeichnung gemäss § 143 Ziff. 3 des Gemeindegesetzes vom 4. Sept. 1980 (BGS 171.1),
-angenommen in der Volksabstimmung vom 30. Nov. 1980 (GS 22, 137).
-Bezeichnung gemäss § 6 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
-
-11
-
-223.1
-§ 26a *
-Publikation
-1
-Die zuständige Aufsichtsbehörde publiziert die Erteilung, den dauernden,
-den befristeten und den vorsorglichen Entzug sowie das Erlöschen der Beurkundungsbefugnis.
-2
-Die Publikation der Erteilung der Beurkundungsbefugnis hat konstitutive
-Wirkung. In den übrigen Fällen wirkt die Publikation deklaratorisch.
-§ 26b *
-Elektronische öffentliche Beurkundung und Beglaubigung
-1
-Die Urkundspersonen sind zur Erstellung von elektronischen Ausfertigungen der von ihnen errichteten öffentlichen Urkunden ermächtigt (Art. 55a
-Abs. 1 SchlT ZGB).1)
-2
-Die Urkundspersonen sind ermächtigt, die Übereinstimmung der von ihnen erstellten elektronischen Kopien mit den Originaldokumenten auf Papier sowie die Echtheit von Unterschriften elektronisch zu beglaubigen
-(Art. 55a Abs. 2 SchlT ZGB).2)
-3
-Der Regierungsrat bestimmt in Absprache mit dem Obergericht den Zeitpunkt, ab dem Ausfertigungen öffentlicher Urkunden und Beglaubigungen
-in elektronischer Form erstellt werden dürfen, und regelt die Einzelheiten.
-§ 27
-Bescheinigung über formell richtige Beurkundung
-1
-Die Staatskanzlei bescheinigt auf Begehren einer Partei auf der Urkunde,
-dass eine formell richtige öffentliche Urkunde nach dem Recht des Kantons
-Zug vorliegt. *
-§ 28
-Gebühren
-1
-Die Gebühren für die öffentliche Beurkundung richten sich nach dem Verwaltungsgebührentarif3).
-2
-Das Obergericht erlässt einen Tarif für die öffentlichen Beurkundungen
-und Beglaubigungen der hierzu ermächtigten Rechtsanwältinnen und
-Rechtsanwälte. *
-3
-Die Urkundsperson ist berechtigt, die von ihr errichteten und die ihr anvertrauten Urkunden und Akten bis zur Bezahlung der Gebühren und Auslagen
-zurückzubehalten. Bei Streitigkeiten entscheidet die Aufsichtsbehörde. *
-4
-…*
-
-1)
-2)
-3)
-
-12
-
-SR 210
-SR 210
-BGS 641.1
-
-223.1
-3. Die Beglaubigung
-§ 29
-Zuständigkeit
-1
-Die Staatskanzlei4), die Urkundspersonen sowie die Gerichtsschreiberinnen
-und Gerichtsschreiber sind zur Beglaubigung von Unterschriften, Handzeichen, Kopien usw. zuständig. *
-2
-Der Gemeinderat kann besonders befähigte Mitarbeiterinnen und Mitarbeiter bezeichnen, die unter der Aufsicht der Gemeindeschreiberin oder des
-Gemeindeschreibers oder deren Stellvertretungen Unterschriften, Handzeichen und Kopien beglaubigen können. Er teilt den Beschluss der Aufsichtsbehörde mit. *
-§ 30
-Voraussetzung
-1
-Bei der Beglaubigung von Unterschriften überprüft die beglaubigende Person die Identität der unterzeichnenden Person. Sie darf die Beglaubigung einer Unterschrift nur vornehmen, wenn die Unterschrift in ihrer Gegenwart
-vollzogen oder von der unterzeichneten Person in ihrer Gegenwart als echt
-anerkannt wird. *
-2
-Wo es die Umstände rechtfertigen, kann die beglaubigende Person eine
-von ihr bereits zu einem früheren Zeitpunkt beglaubigte und bei ihr hinterlegte Unterschrift einer ihr bekannten Person im Abwesenheitsverfahren beglaubigen, sofern diese der Fernbeglaubigung im Einzelfall zugestimmt
-hat. *
-3
-Bei der Beglaubigung von Kopien hat sich die beglaubigende Person persönlich von der Übereinstimmung mit dem Original zu überzeugen. *
-§ 31
-Form
-1
-Die Beglaubigung wird durch einen Vermerk vorgenommen, der von der
-beglaubigenden Person unter Angabe von Ort und Datum zu unterzeichnen
-ist. Der Unterschrift ist der Stempel oder das Siegel der beglaubigenden
-Person beizufügen.
-2
-Bei der Beglaubigung von Unterschriften sind ferner der Name und der
-Vorname, das Geburtsdatum, das Geschlecht, der Heimatort oder die Staatsangehörigkeit der Person, deren Unterschrift beglaubigt wird, anzugeben. *
-
-4)
-
-Bezeichnung gemäss § 6 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
-
-13
-
-223.1
-3
-
-Bei der Beglaubigung mehrseitiger Dokumente ist jede Seite zu unterzeichnen, oder es sind die mehreren Blätter gemäss § 25 zusammenzuhalten. *
-
-4. Aufsicht und Disziplinarverfahren *
-4.1. Aufsicht *
-§ 32
-Aufsichtsbehörden
-1
-Die Aufsicht über die Beurkundungstätigkeit der zur öffentlichen Beurkundung ermächtigten Rechtsanwältinnen und Rechtsanwälte wird von der
-Aufsichtskommission über die Rechtsanwältinnen und Rechtsanwälte und
-vom Obergericht ausgeübt. *
-2
-Die übrigen Urkundspersonen stehen unter der Aufsicht der Direktion des
-Innern. *
-3
-…*
-§ 33
-Aufgaben der Aufsichtsbehörden
-1
-Die zuständigen Aufsichtsbehörden werden von Amtes wegen oder auf
-Anzeige hin tätig. *
-1bis
-Die zuständigen Aufsichtsbehörden *
-a) wachen über die Einhaltung der Amtspflichten der Urkundsperson;
-b) können, falls Hinweise auf Unregelmässigkeiten bestehen, selber Inspektionen durchführen;
-c) erteilen den Urkundspersonen allgemein und für den Einzelfall verbindliche Weisungen;
-d) üben bei Amtspflichtverletzungen die Disziplinargewalt aus;
-e) entbinden die Urkundspersonen vom Amtsgeheimnis;
-f)
-überwachen die Einhaltung der Vorschrift über die Aushändigung des
-Geschäftsprotokolls und der Urkundenoriginale bzw. der beglaubigten
-Kopien an das Staatsarchiv;
-g) sind besorgt für die Publikationen gemäss § 26a;
-h) erstatten dem Regierungsrat bzw. dem Obergericht jährlich einen
-schriftlichen Bericht über ihre Tätigkeit.
-1ter
-Die Inspektionskosten können den freiberuflichen Urkundspersonen in
-Rechnung gestellt werden. *
-
-14
-
-223.1
-2
-
-Das Obergericht ist zur Erreichung einer einheitlichen Praxis befugt, Weisungen formeller Natur an alle Urkundspersonen zu erteilen. Die Direktion
-des Innern kann diesbezüglich Anträge stellen. *
-3
-Das Obergericht erlässt das Prüfungsreglement für die Prüfungen der
-Rechtsanwältinnen und Rechtsanwälte mit ausserkantonalem Patent und die
-Direktion des Innern dasjenige für die Gemeindeschreiberinnen und
-Gemeindeschreiber sowie deren Stellvertretungen. *
-§ 33a *
-Anzeige
-1
-Wer sich durch das Verhalten einer Urkundsperson im Zusammenhang mit
-einer Beurkundung verletzt fühlt, kann bei der zuständigen Aufsichtsbehörde Anzeige erstatten.
-2
-Wer in Ausübung seiner Amts- oder seiner hoheitlichen Tätigkeit Feststellungen macht, die disziplinarische Folgen für eine Urkundsperson haben
-könnten, hat der Aufsichtsbehörde unverzüglich Mitteilung zu machen.
-§ 33b *
-Auskunftspflicht
-1
-Die Urkundspersonen sind gegenüber der Aufsichtsbehörde auskunftspflichtig.
-2
-Sie haben dieser alle zweckdienlichen Auskünfte über ihre Beurkundungstätigkeit zu erteilen und auf Verlangen ihre Akten vorzulegen.
-
-4.2. Disziplinarverfahren *
-§ 33c *
-Disziplinarmassnahmen
-1
-Disziplinarmassnahmen sind:
-a) die Verwarnung;
-b) der Verweis;
-c) die Busse bis Fr. 20'000.–;
-d) der befristete Entzug der Beurkundungsbefugnis für längstens zwei
-Jahre;
-e) der dauernde Entzug der Beurkundungsbefugnis.
-2
-Eine Busse kann zusätzlich zum befristeten oder dauernden Entzug der
-Beurkundungsbefugnis ausgesprochen werden.
-3
-Die zuständige Aufsichtsbehörde trägt die Disziplinarmassnahmen im Disziplinarregister ein.
-
-15
-
-223.1
-§ 33d *
-Disziplinarverfahren
-1
-Die Aufsichtsbehörde stellt den Sachverhalt von Amtes wegen fest.
-2
-Die Aufsichtsbehörde oder eine von ihr bezeichnete Person kann Beweise
-erheben. Für das Verfahren finden die entsprechenden Vorschriften der
-Schweizerischen Strafprozessordnung1) sinngemäss Anwendung. Ausgeschlossen sind die Verhaftung, Durchsuchung und Beschlagnahme. Die Urkundspersonen sind verpflichtet, in Disziplinarfällen der Aufsichtsbehörde
-auf Verlangen Bücher und Belege vorzulegen.
-3
-Für das Disziplinarverfahren gelten die strafprozessualen Verfahrensgarantien sinngemäss.
-4
-Das Verfahren ist nicht öffentlich. Auf Verlangen der betroffenen Urkundsperson findet eine öffentliche Schlussverhandlung statt.
-§ 33e *
-Vorsorgliche Massnahmen
-1
-Wenn schwerwiegende Gründe es rechtfertigen, insbesondere wenn ein
-Verbot der Berufsausübung von über einem Jahr zu erwarten ist, kann die
-Aufsichtsbehörde der Urkundsperson die Berufsausübung schon während
-der Dauer des Disziplinarverfahrens vorsorglich entziehen.
-2
-Die Dauer des vorsorglichen Verbotes der Berufsausübung wird auf ein befristetes Verbot angerechnet.
-§ 33f *
-Verjährung
-1
-Die disziplinarische Verfolgung verjährt innert eines Jahres, nachdem die
-Aufsichtsbehörde vom beanstandeten Vorfall Kenntnis hatte.
-2
-Die Frist wird durch jede Untersuchungshandlung unterbrochen.
-3
-Die disziplinarische Verfolgung verjährt in jedem Fall zehn Jahre nach
-dem beanstandeten Vorfall.
-4
-Stellt die Verletzung der Amtspflicht eine strafbare Handlung dar, gilt die
-vom Strafrecht vorgesehene Verjährungsfrist, falls diese länger ist.
-§ 33g *
-Löschung der Disziplinarmassnahmen
-1
-Verwarnungen, Verweise und Bussen werden fünf Jahre nach ihrer Anordnung im Register gelöscht.
-2
-Ein befristetes Berufsausübungsverbot wird zehn Jahre nach seiner Aufhebung im Register gelöscht.
-
-1)
-
-16
-
-SR 312.0
-
-223.1
-§ 33h *
-Rechtsschutz
-1
-Gegen Verfügungen der zuständigen Direktion kann innert 20 Tagen seit
-der Zustellung beim Regierungsrat Beschwerde erhoben werden.
-2
-Entscheide über Prüfungsergebnisse der gemeindlichen Urkundspersonen
-werden nur auf Ermessensmissbrauch und die Verletzung wesentlicher
-Form- oder Verfahrensvorschriften überprüft.
-3
-Der Rechtsschutz gegen Entscheide der Aufsichtskommission und des
-Obergerichts richtet sich nach dem Einführungsgesetz zum Bundesgesetz
-über die Freizügigkeit der Anwältinnen und Anwälte (EG BGFA) vom
-25. April 20021).
-4
-Der Weiterzug von Entscheiden des Obergerichts richtet sich nach dem
-Bundesgesetz über das Bundesgericht (Bundesgerichtsgesetz, BGG) vom
-17. Juni 20052).
-
-5. Schlussbestimmungen *
-§ 34
-Erweiterung der Anwaltsprüfung
-1
-Die Anwaltsprüfung ist auf die Feststellung der praktischen Befähigung
-zur Beurkundung auszudehnen.
-§ 34a *
-Änderung bisherigen Rechts
-1
-Das Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches für den Kanton Zug vom 17. August 19113) wird wie folgt geändert:4)
-2
-Der Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen (Verwaltungsgebührentarif) vom 11. März 19745) wird wie folgt geändert:6)
-
-1)
-2)
-3)
-4)
-5)
-6)
-
-BGS 163.1
-SR 173.110
-BGS 211.1
-Die Änderungen sind im entsprechenden Erlass publiziert und werden hier nicht publiziert.
-BGS 641.1
-Die Änderungen sind im entsprechenden Erlass publiziert und werden hier nicht publiziert.
-
-17
-
-223.1
-§ 35
-Aufhebung widersprechender Bestimmungen
-1
-Mit dem Inkrafttreten dieses Gesetzes werden die widersprechenden Vorschriften aufgehoben, insbesondere:
-a) § 15 Ziff. 1, §§ 20, 21 und 153 des Gesetzes betreffend die Einführung
-des Schweizerischen Zivilgesetzbuches für den Kanton Zug vom 17.
-August 19111);
-b) von Ziff. II Abs. 2 des Gesetzes betreffend Abänderung des Einführungsgesetzes zum Zivilgesetzbuch vom 7. März 1940 2) die Worte:
-«und im Bereinigungsverfahren wie der Grundbuchverwalter zur öffentlichen Beurkundung befugt ist»;
-c) § 4 des Gesetzes betreffend die Ausübung des Rechtsanwaltsberufes
-im Kanton Zug vom 12. Juli 19283);
-d) § 6 Abs. 1 des Gesetzes betreffend die Einführung des Schweizerischen Obligationenrechtes für den Kanton Zug vom 30. Juni 19384);
-e) §§ 2 und 3 der Vollziehungsverordnung zum Bundesgesetz über die
-Revision des XX. Titels des Obligationenrechts: Die Bürgschaft vom
-30. Mai 19425).
-§ 36
-Vollzug und Inkrafttreten
-1
-Der Regierungsrat ist mit dem Vollzug dieses Gesetzes beauftragt, soweit
-es nicht das Obergericht als zuständig erklärt.
-2
-Das Gesetz untersteht dem fakultativen Referendum und der Genehmigung durch den Bundesrat6).
-3
-Der Regierungsrat setzt dessen Inkrafttreten7) fest.
-
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-18
-
-GS 10, 21
-GS 14, 145
-GS 12, 353
-GS 13, 577
-GS 14, 527; heute ganzer Erlass materiell aufgehoben.
-Vom Bundesrat genehmigt am 18. Juni 1946 (GS 15, 398).
-In Kraft seit 1. Jan. 1947 (GS 15, 398).
-
-223.1
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-03.06.1946
-04.09.1980
-04.09.1980
-04.09.1980
-04.09.1980
-04.09.1980
-04.09.1980
-04.09.1980
-04.09.1980
-04.09.1980
-28.11.1996
-22.12.1998
-22.12.1998
-22.12.1998
-22.12.1998
-25.04.2002
-25.04.2002
-28.08.2003
-29.08.2006
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-
-Inkrafttreten
-01.01.1947
-01.01.1982
-01.01.1982
-01.01.1982
-01.01.1982
-01.01.1982
-01.01.1982
-01.01.1982
-01.01.1982
-01.01.1982
-01.03.1997
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.06.2002
-01.06.2002
-01.01.2004
-01.01.2007
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-
-Element
-Erlass
-§ 1 Abs. 1, a)
-§4
-§ 4 Abs. 1
-§ 4 Abs. 2
-§ 4 Abs. 3
-§ 4 Abs. 4
-§5
-§ 6 Abs. 2
-§ 33 Abs. 3
-§ 28 Abs. 2
-§ 32 Abs. 2
-§ 32 Abs. 3
-§ 33 Abs. 2
-§ 33 Abs. 3
-§ 2 Abs. 1
-§ 32 Abs. 1
-§ 7bis
-§ 22 Abs. 1
-Ingress
-§ 1 Abs. 2
-§ 2 Abs. 2
-§ 2 Abs. 3
-§ 2 Abs. 4
-§ 4 Abs. 4
-§ 5 Abs. 4
-§ 7 Abs. 1
-§ 7 Abs. 1, a)
-§ 7 Abs. 1, b)
-§ 7 Abs. 1, c)
-§ 7 Abs. 1, d)
-§ 7 Abs. 1, e)
-§ 7 Abs. 1, f)
-§ 7 Abs. 1, g)
-§ 7 Abs. 1, h)
-§ 7 Abs. 1, i)
-
-Änderung
-Erstfassung
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-
-GS Fundstelle
-GS 15, 387
-GS 22, 137
-GS 22, 95
-GS 22, 95
-GS 22, 95
-GS 22, 95
-GS 22, 95
-GS 22, 95
-GS 22, 95
-GS 22, 95
-GS 25, 487
-GS 26, 191
-GS 26, 191
-GS 26, 191
-GS 26, 191
-GS 27, 413
-GS 27, 413
-GS 27, 837
-GS 28, 779
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-
-19
-
-223.1
-Beschluss
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-
-20
-
-Inkrafttreten
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-
-Element
-§ 7 Abs. 1, k)
-§ 7 Abs. 1, l)
-§ 7 Abs. 1, m)
-§ 7 Abs. 2
-§ 7bis
-Titel 1.5.
-§8
-§ 8 Abs. 1
-§ 8 Abs. 1, a)
-§ 8 Abs. 1, b)
-§ 8 Abs. 1, c)
-§ 8 Abs. 2
-§ 8a
-§9
-Titel 1.6.
-§ 9a
-§ 10
-§ 10 Abs. 2
-§ 10a
-§ 10b
-§ 10c
-§ 10d
-Titel 1.7.
-§ 11
-Titel 1.8.
-§ 12
-§ 13 Abs. 3
-§ 16 Abs. 2
-§ 19 Abs. 3
-§ 21 Abs. 3
-§ 22
-§ 23 Abs. 1
-§ 23 Abs. 1, d)
-§ 23 Abs. 2
-§ 23 Abs. 4
-§ 24 Abs. 2
-§ 26 Abs. 2a
-§ 26 Abs. 3
-§ 26a
-
-Änderung
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-Titel geändert
-geändert
-eingefügt
-Titel geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-
-GS Fundstelle
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-
-223.1
-Beschluss
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-
-Inkrafttreten
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-
-Element
-§ 26b
-§ 27 Abs. 1
-§ 28 Abs. 3
-§ 28 Abs. 4
-§ 29 Abs. 1
-§ 29 Abs. 2
-§ 30 Abs. 1
-§ 30 Abs. 2
-§ 30 Abs. 3
-§ 31 Abs. 2
-§ 31 Abs. 3
-Titel 4.
-Titel 4.1.
-§ 32 Abs. 3
-§ 33 Abs. 1
-§ 33 Abs. 1bis
-§ 33 Abs. 1ter
-§ 33a
-§ 33b
-Titel 4.2.
-§ 33c
-§ 33d
-§ 33e
-§ 33f
-§ 33g
-§ 33h
-Titel 5.
-§ 34a
-
-Änderung
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-GS Fundstelle
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-
-21
-
-223.1
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Ingress
-§ 1 Abs. 1, a)
-§ 1 Abs. 2
-§ 2 Abs. 1
-§ 2 Abs. 2
-§ 2 Abs. 3
-§ 2 Abs. 4
-§4
-§ 4 Abs. 1
-§ 4 Abs. 2
-§ 4 Abs. 3
-§ 4 Abs. 4
-§ 4 Abs. 4
-§5
-§ 5 Abs. 4
-§ 6 Abs. 2
-§ 7 Abs. 1
-§ 7 Abs. 1, a)
-§ 7 Abs. 1, b)
-§ 7 Abs. 1, c)
-§ 7 Abs. 1, d)
-§ 7 Abs. 1, e)
-§ 7 Abs. 1, f)
-§ 7 Abs. 1, g)
-§ 7 Abs. 1, h)
-§ 7 Abs. 1, i)
-§ 7 Abs. 1, k)
-§ 7 Abs. 1, l)
-§ 7 Abs. 1, m)
-§ 7 Abs. 2
-§ 7bis
-§ 7bis
-Titel 1.5.
-§8
-§ 8 Abs. 1
-
-22
-
-Beschluss
-03.06.1946
-11.12.2014
-04.09.1980
-11.12.2014
-25.04.2002
-11.12.2014
-11.12.2014
-11.12.2014
-04.09.1980
-04.09.1980
-04.09.1980
-04.09.1980
-04.09.1980
-11.12.2014
-04.09.1980
-11.12.2014
-04.09.1980
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-28.08.2003
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-
-Inkrafttreten
-01.01.1947
-01.04.2015
-01.01.1982
-01.04.2015
-01.06.2002
-01.04.2015
-01.04.2015
-01.04.2015
-01.01.1982
-01.01.1982
-01.01.1982
-01.01.1982
-01.01.1982
-01.04.2015
-01.01.1982
-01.04.2015
-01.01.1982
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.01.2004
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-
-Änderung
-Erstfassung
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-Titel geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-geändert
-Titel geändert
-geändert
-
-GS Fundstelle
-GS 15, 387
-GS 2015/006
-GS 22, 137
-GS 2015/006
-GS 27, 413
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 22, 95
-GS 22, 95
-GS 22, 95
-GS 22, 95
-GS 22, 95
-GS 2015/006
-GS 22, 95
-GS 2015/006
-GS 22, 95
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 27, 837
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-
-223.1
-Element
-§ 8 Abs. 1, a)
-§ 8 Abs. 1, b)
-§ 8 Abs. 1, c)
-§ 8 Abs. 2
-§ 8a
-§9
-Titel 1.6.
-§ 9a
-§ 10
-§ 10 Abs. 2
-§ 10a
-§ 10b
-§ 10c
-§ 10d
-Titel 1.7.
-§ 11
-Titel 1.8.
-§ 12
-§ 13 Abs. 3
-§ 16 Abs. 2
-§ 19 Abs. 3
-§ 21 Abs. 3
-§ 22
-§ 22 Abs. 1
-§ 23 Abs. 1
-§ 23 Abs. 1, d)
-§ 23 Abs. 2
-§ 23 Abs. 4
-§ 24 Abs. 2
-§ 26 Abs. 2a
-§ 26 Abs. 3
-§ 26a
-§ 26b
-§ 27 Abs. 1
-§ 28 Abs. 2
-§ 28 Abs. 3
-§ 28 Abs. 4
-§ 29 Abs. 1
-§ 29 Abs. 2
-
-Beschluss
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-29.08.2006
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-28.11.1996
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-
-Inkrafttreten
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.01.2007
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.03.1997
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-
-Änderung
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-Titel geändert
-geändert
-eingefügt
-Titel geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-
-GS Fundstelle
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 28, 779
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 25, 487
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-
-23
-
-223.1
-Element
-§ 30 Abs. 1
-§ 30 Abs. 2
-§ 30 Abs. 3
-§ 31 Abs. 2
-§ 31 Abs. 3
-Titel 4.
-Titel 4.1.
-§ 32 Abs. 1
-§ 32 Abs. 2
-§ 32 Abs. 3
-§ 32 Abs. 3
-§ 33 Abs. 1
-§ 33 Abs. 1bis
-§ 33 Abs. 1ter
-§ 33 Abs. 2
-§ 33 Abs. 3
-§ 33 Abs. 3
-§ 33a
-§ 33b
-Titel 4.2.
-§ 33c
-§ 33d
-§ 33e
-§ 33f
-§ 33g
-§ 33h
-Titel 5.
-§ 34a
-
-24
-
-Beschluss
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-25.04.2002
-22.12.1998
-22.12.1998
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-22.12.1998
-04.09.1980
-22.12.1998
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-11.12.2014
-
-Inkrafttreten
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.06.2002
-01.01.1999
-01.01.1999
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.01.1999
-01.01.1982
-01.01.1999
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-01.04.2015
-
-Änderung
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-GS Fundstelle
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 27, 413
-GS 26, 191
-GS 26, 191
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 26, 191
-GS 22, 95
-GS 26, 191
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
-GS 2015/006
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 03.06.1946 | 01.01.1947 | Erlass | Erstfassung | GS 15, 387 |
+| 04.09.1980 | 01.01.1982 | § 1 Abs. 1, a) | geändert | GS 22, 137 |
+| 04.09.1980 | 01.01.1982 | § 4 | Titel geändert | GS 22, 95 |
+| 04.09.1980 | 01.01.1982 | § 4 Abs. 1 | geändert | GS 22, 95 |
+| 04.09.1980 | 01.01.1982 | § 4 Abs. 2 | geändert | GS 22, 95 |
+| 04.09.1980 | 01.01.1982 | § 4 Abs. 3 | eingefügt | GS 22, 95 |
+| 04.09.1980 | 01.01.1982 | § 4 Abs. 4 | eingefügt | GS 22, 95 |
+| 04.09.1980 | 01.01.1982 | § 5 | Titel geändert | GS 22, 95 |
+| 04.09.1980 | 01.01.1982 | § 6 Abs. 2 | geändert | GS 22, 95 |
+| 04.09.1980 | 01.01.1982 | § 33 Abs. 3 | geändert | GS 22, 95 |
+| 28.11.1996 | 01.03.1997 | § 28 Abs. 2 | geändert | GS 25, 487 |
+| 22.12.1998 | 01.01.1999 | § 32 Abs. 2 | geändert | GS 26, 191 |
+| 22.12.1998 | 01.01.1999 | § 32 Abs. 3 | geändert | GS 26, 191 |
+| 22.12.1998 | 01.01.1999 | § 33 Abs. 2 | geändert | GS 26, 191 |
+| 22.12.1998 | 01.01.1999 | § 33 Abs. 3 | geändert | GS 26, 191 |
+| 25.04.2002 | 01.06.2002 | § 2 Abs. 1 | geändert | GS 27, 413 |
+| 25.04.2002 | 01.06.2002 | § 32 Abs. 1 | geändert | GS 27, 413 |
+| 28.08.2003 | 01.01.2004 | § 7<sup>bis</sup> | eingefügt | GS 27, 837 |
+| 29.08.2006 | 01.01.2007 | § 22 Abs. 1 | geändert | GS 28, 779 |
+| 11.12.2014 | 01.04.2015 | Ingress | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 1 Abs. 2 | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 2 Abs. 2 | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 2 Abs. 3 | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 2 Abs. 4 | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 4 Abs. 4 | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 5 Abs. 4 | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 7 Abs. 1 | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 7 Abs. 1, a) | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 7 Abs. 1, b) | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 7 Abs. 1, c) | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 7 Abs. 1, d) | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 7 Abs. 1, e) | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 7 Abs. 1, f) | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 7 Abs. 1, g) | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 7 Abs. 1, h) | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 7 Abs. 1, i) | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 7 Abs. 1, k) | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 7 Abs. 1, l) | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 7 Abs. 1, m) | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 7 Abs. 2 | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 7<sup>bis</sup> | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | Titel 1.5. | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 8 | Titel geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 8 Abs. 1 | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 8 Abs. 1, a) | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 8 Abs. 1, b) | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 8 Abs. 1, c) | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 8 Abs. 2 | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 8a | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 9 | Titel geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | Titel 1.6. | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 9a | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 10 | Titel geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 10 Abs. 2 | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 10a | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 10b | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 10c | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 10d | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | Titel 1.7. | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 11 | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | Titel 1.8. | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 12 | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 13 Abs. 3 | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 16 Abs. 2 | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 19 Abs. 3 | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 21 Abs. 3 | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 22 | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 23 Abs. 1 | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 23 Abs. 1, d) | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 23 Abs. 2 | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 23 Abs. 4 | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 24 Abs. 2 | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 26 Abs. 2a | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 26 Abs. 3 | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 26a | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 26b | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 27 Abs. 1 | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 28 Abs. 3 | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 28 Abs. 4 | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 29 Abs. 1 | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 29 Abs. 2 | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 30 Abs. 1 | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 30 Abs. 2 | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 30 Abs. 3 | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 31 Abs. 2 | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 31 Abs. 3 | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | Titel 4. | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | Titel 4.1. | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 32 Abs. 3 | aufgehoben | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 33 Abs. 1 | geändert | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 33 Abs. 1<sup>bis</sup> | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 33 Abs. 1<sup>ter</sup> | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 33a | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 33b | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | Titel 4.2. | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 33c | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 33d | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 33e | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 33f | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 33g | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 33h | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | Titel 5. | eingefügt | GS 2015/006 |
+| 11.12.2014 | 01.04.2015 | § 34a | eingefügt | GS 2015/006 |
+| 28.11.2017 | 01.01.2018 | § 4 Abs. 1 | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 5 Abs. 2 | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 6 Abs. 1 | geändert | GS 2017/075 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.06.1946 | 01.01.1947 | Erstfassung | GS 15, 387 |
+| Ingress | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 1 Abs. 1, a) | 04.09.1980 | 01.01.1982 | geändert | GS 22, 137 |
+| § 1 Abs. 2 | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 2 Abs. 1 | 25.04.2002 | 01.06.2002 | geändert | GS 27, 413 |
+| § 2 Abs. 2 | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 2 Abs. 3 | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 2 Abs. 4 | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 4 | 04.09.1980 | 01.01.1982 | Titel geändert | GS 22, 95 |
+| § 4 Abs. 1 | 04.09.1980 | 01.01.1982 | geändert | GS 22, 95 |
+| § 4 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
+| § 4 Abs. 2 | 04.09.1980 | 01.01.1982 | geändert | GS 22, 95 |
+| § 4 Abs. 3 | 04.09.1980 | 01.01.1982 | eingefügt | GS 22, 95 |
+| § 4 Abs. 4 | 04.09.1980 | 01.01.1982 | eingefügt | GS 22, 95 |
+| § 4 Abs. 4 | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 5 | 04.09.1980 | 01.01.1982 | Titel geändert | GS 22, 95 |
+| § 5 Abs. 2 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
+| § 5 Abs. 4 | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 6 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
+| § 6 Abs. 2 | 04.09.1980 | 01.01.1982 | geändert | GS 22, 95 |
+| § 7 Abs. 1 | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 7 Abs. 1, a) | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 7 Abs. 1, b) | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 7 Abs. 1, c) | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 7 Abs. 1, d) | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 7 Abs. 1, e) | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 7 Abs. 1, f) | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 7 Abs. 1, g) | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 7 Abs. 1, h) | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 7 Abs. 1, i) | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 7 Abs. 1, k) | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 7 Abs. 1, l) | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 7 Abs. 1, m) | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 7 Abs. 2 | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 7<sup>bis</sup> | 28.08.2003 | 01.01.2004 | eingefügt | GS 27, 837 |
+| § 7<sup>bis</sup> | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| Titel 1.5. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 8 | 11.12.2014 | 01.04.2015 | Titel geändert | GS 2015/006 |
+| § 8 Abs. 1 | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 8 Abs. 1, a) | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 8 Abs. 1, b) | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 8 Abs. 1, c) | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 8 Abs. 2 | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 8a | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 9 | 11.12.2014 | 01.04.2015 | Titel geändert | GS 2015/006 |
+| Titel 1.6. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 9a | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 10 | 11.12.2014 | 01.04.2015 | Titel geändert | GS 2015/006 |
+| § 10 Abs. 2 | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 10a | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 10b | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 10c | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 10d | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| Titel 1.7. | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 11 | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| Titel 1.8. | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 12 | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 13 Abs. 3 | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 16 Abs. 2 | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 19 Abs. 3 | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 21 Abs. 3 | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 22 | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 22 Abs. 1 | 29.08.2006 | 01.01.2007 | geändert | GS 28, 779 |
+| § 23 Abs. 1 | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 23 Abs. 1, d) | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 23 Abs. 2 | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 23 Abs. 4 | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 24 Abs. 2 | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 26 Abs. 2a | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 26 Abs. 3 | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 26a | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 26b | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 27 Abs. 1 | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 28 Abs. 2 | 28.11.1996 | 01.03.1997 | geändert | GS 25, 487 |
+| § 28 Abs. 3 | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 28 Abs. 4 | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 29 Abs. 1 | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 29 Abs. 2 | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 30 Abs. 1 | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 30 Abs. 2 | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 30 Abs. 3 | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 31 Abs. 2 | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 31 Abs. 3 | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| Titel 4. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| Titel 4.1. | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 32 Abs. 1 | 25.04.2002 | 01.06.2002 | geändert | GS 27, 413 |
+| § 32 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 32 Abs. 3 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 32 Abs. 3 | 11.12.2014 | 01.04.2015 | aufgehoben | GS 2015/006 |
+| § 33 Abs. 1 | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 33 Abs. 1<sup>bis</sup> | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 33 Abs. 1<sup>ter</sup> | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 33 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 33 Abs. 3 | 04.09.1980 | 01.01.1982 | geändert | GS 22, 95 |
+| § 33 Abs. 3 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 33a | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 33b | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| Titel 4.2. | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 33c | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 33d | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 33e | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 33f | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 33g | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 33h | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| Titel 5. | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 34a | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+
+[^1]: BGS 111.1
+[^2]: SR 210
+[^3]: Gemeindeschreiber und Gemeindeschreiber-Stellvertreter, denen im Zeitpunkt des Inkrafttretens des Gemeindegesetzes vom 4. Sept. 1980 die Beurkundungsbefugnis in Zivilsachen nach dem bisherigen Recht zusteht, bleiben im bisherigen Umfange beurkundungsberechtigt (GS 22, 135).
+[^4]: Delegation an die Direktion des Innern für die Wahl der Kommission für die Prüfung der Gemeindeschreiberinnen und Gemeindeschreiber und deren Stellvertreterinnen und Stellvertreter im Beurkundungsrecht (§ 12 Abs. 1 Ziff. 1 Bst. a der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^5]: Terminologie in Anpassung an Gemeindegesetz vom 4. Sept. 1980.
+[^6]: Delegation an die Direktion des Innern für die Wahl der Kommission für die Prüfung der Gemeindeschreiberinnen und Gemeindeschreiber und deren Stellvertreterinnen und Stellvertreter im Beurkundungsrecht (§ 12 Abs. 1 Ziff. 1 Bst. a der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^7]: Delegation an die Direktion des Innern für die Ernennung der Grundbuchverwalterin oder des Grundbuchverwalters (§ 4 Abs. 1 Ziff. 17 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^8]: Terminologie in Anpassung an Gemeindegesetz vom 4. Sept. 1980.
+[^9]: SR 221.301
+[^10]: BGS 154.11
+[^11]: SR 220
+[^12]: Bezeichnung gemäss § 143 Ziff. 3 des Gemeindegesetzes vom 4. Sept. 1980 (BGS 171.1), angenommen in der Volksabstimmung vom 30. Nov. 1980 (GS 22, 137).
+[^13]: Bezeichnung gemäss § 6 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
+[^14]: SR 210
+[^15]: SR 210
+[^16]: BGS 641.1
+[^17]: Bezeichnung gemäss § 6 des G vom 10. April 1967 über die Organisation der Staatsverwaltung (BGS 153.1).
+[^18]: SR 312.0
+[^19]: BGS 163.1
+[^20]: SR 173.110
+[^21]: BGS 211.1
+[^22]: Die Änderungen sind im entsprechenden Erlass publiziert und werden hier nicht publiziert.
+[^23]: BGS 641.1
+[^24]: Die Änderungen sind im entsprechenden Erlass publiziert und werden hier nicht publiziert.
+[^25]: GS 10, 21
+[^26]: GS 14, 145
+[^27]: GS 12, 353
+[^28]: GS 13, 577
+[^29]: GS 14, 527; heute ganzer Erlass materiell aufgehoben.
+[^30]: Vom Bundesrat genehmigt am 18. Juni 1946 (GS 15, 398).
+[^31]: In Kraft seit 1. Jan. 1947 (GS 15, 398).
