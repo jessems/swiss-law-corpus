@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "156.11"
 title: "Verordnung über Schulvergütungen an den Schulen des Kantons Basel-Landschaft"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/11841/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/11842/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3029"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über Schulvergütungen an den Schulen des Kantons
 Basel-Landschaft
-Vom 15. März 2005 (Stand 1. August 2017)
+Vom 15. März 2005 (Stand 1. Januar 2018)
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 1 Allgemeines
@@ -133,7 +133,7 @@ Berechnungen
 Die Stundenlöhne werden wie folgt berechnet:
 a.
 über das Vollpensum hinausgehende Unterrichtslektion = Jahresgehalt / (Pflichtlektionen * 52);
-b. * ordentliche Unterrichtslektion = Jahresgehalt / (Pflichtlektionenzahl * 39);
+b. * ordentliche Unterrichtslektion = Jahresgehalt / (Pflichtlektionenzahl * 38);
 c.
 Verwaltungsstunde = Jahresbesoldung / 2'192,4 Stunden.
 § 8
@@ -596,6 +596,16 @@ eingefügt
 
 GS 2017.038
 
+16.01.2018
+
+01.01.2018
+
+§ 7 Abs. 1, lit. b.
+
+geändert
+
+GS 2018.002
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0478
@@ -634,6 +644,16 @@ GS 35.0478
 geändert
 
 GS 37.721
+
+§ 7 Abs. 1, lit. b.
+
+16.01.2018
+
+01.01.2018
+
+geändert
+
+GS 2018.002
 
 § 9 Abs. 2
 
