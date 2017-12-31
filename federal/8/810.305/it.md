@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/643"
 title: "Ordinanza del 20 settembre 2013 sulle sperimentazioni cliniche ad eccezione delle sperimentazioni cliniche con dispositivi medici (Ordinanza sulle sperimentazioni cliniche, OSRUm)"
 short: "OSRUm"
 lang: "it"
-version: "2017-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20171126/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-643-20171126-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-643-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle sperimentazioni cliniche nella ricerca umana
 810.305
 
 (Ordinanza sulle sperimentazioni cliniche, OSRUm)
-del 20 settembre 2013 (Stato 26 ottobre 2017)
+del 20 settembre 2013 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 vista la legge del 30 settembre 20111 sulla ricerca umana (LRUm);
@@ -820,7 +820,8 @@ rispetto della legislazione sulla radioprotezione e la stima delle dosi;
 
 k.
 
-negli esami con sorgenti radioattive, inoltre, il rispetto della legislazione sulla radioprotezione e la stima delle dosi, ove non sia necessario ottenere un
+negli esami con sorgenti di radiazioni10, inoltre, il rispetto della legislazione
+sulla radioprotezione e la stima delle dosi, ove non sia necessario ottenere un
 parere dell’UFSP conformemente all’articolo 28;
 
 l.
@@ -867,27 +868,32 @@ formalmente corretta.
 esemplari necessari dei documenti richiesti ai sensi dell’allegato 3 alle commissioni
 d’etica competenti per gli ulteriori luoghi di svolgimento (commissioni d’etica
 interessate). Queste ultime verificano se sono adempiute le condizioni locali e comunicano la loro valutazione alla commissione direttiva entro 15 giorni.
-5 La commissione direttiva decide entro 45 giorni dalla conferma del ricevimento
-della domanda formalmente corretta. Comunica la sua decisione alle commissioni
+10
 
 12
+
+Nuova espr. giusta il n. 6 dell’all. 11 all’O del 26 apr. 2017 sulla radioprotezione, in
+vigore dal 1° gen. 2018 (RU 2017 4261). Di detta mod. é tenuto conto in tutto il presente
+testo.
 
 O sulle sperimentazioni cliniche
 
 810.305
 
+5 La commissione direttiva decide entro 45 giorni dalla conferma del ricevimento
+della domanda formalmente corretta. Comunica la sua decisione alle commissioni
 d’etica interessate e, per le sperimentazioni cliniche delle categorie B e C,
 all’Istituto.
+
 Art. 28
 
-Procedura per gli esami con sorgenti radioattive
+Procedura per gli esami con sorgenti di radiazioni
 
-1 Per gli esami con sorgenti radioattive, lo sperimentatore deposita presso la com-
+1 Per gli esami con sorgenti di radiazioni, lo sperimentatore deposita presso la com-
 
 missione d’etica competente anche i documenti di cui all’allegato 3 numero 5. La
 procedura di autorizzazione è retta dagli articoli 24–27 e 29, fatti salvi i capoversi
 qui appresso.
-
 2 Lo sperimentatore fornisce inoltre all’UFSP la documentazione di cui all’allegato 3
 
 numero 6 e informa contemporaneamente la commissione d’etica nel caso in cui la
@@ -904,7 +910,7 @@ esame di routine di medicina nucleare; oppure
 
 c.
 
-viene utilizzata un’altra sorgente radioattiva sigillata o non sigillata.
+viene utilizzata un’altra sorgente radioattiva11.
 
 3 L’UFSP formula un parere all’attenzione della commissione d’etica in merito al
 
@@ -939,20 +945,25 @@ modifica.
 
 a.
 
+11
+
 le modifiche che si ripercuotono sulla sicurezza e sulla salute delle persone
 partecipanti alla sperimentazione, nonché sui loro diritti e obblighi;
 
-b.
-
-le modifiche del protocollo della sperimentazione, segnatamente modifiche
-dovute a nuove conoscenze scientifiche che concernono la prescrizione della
-sperimentazione, il metodo d’esame, i criteri orientati all’obiettivo o il concetto di analisi statistica;
+Nuova espr. giusta il n. 6 dell’all. 11 all’O del 26 apr. 2017 sulla radioprotezione, in
+vigore dal 1° gen. 2018 (RU 2017 4261).
 
 13
 
 810.305
 
 Medicina e dignità umana
+
+b.
+
+le modifiche del protocollo della sperimentazione, segnatamente modifiche
+dovute a nuove conoscenze scientifiche che concernono la prescrizione della
+sperimentazione, il metodo d’esame, i criteri orientati all’obiettivo o il concetto di analisi statistica;
 
 c.
 
@@ -995,6 +1006,8 @@ Ambiti di verifica
 
 1 Per le sperimentazioni cliniche con medicamenti, l’Istituto verifica:
 
+14
+
 a.
 
 la completezza della domanda;
@@ -1018,17 +1031,14 @@ e.
 altri ambiti, ove necessario per la valutazione della sicurezza o della qualità
 del medicamento.
 
-2 Per le sperimentazioni cliniche della categoria B con medicamenti che possono
-
-emettere radiazioni ionizzanti verifica inoltre il rispetto della legislazione sulla
-radioprotezione e la stima delle dosi.
-
-14
-
 O sulle sperimentazioni cliniche
 
 810.305
 
+2 Per le sperimentazioni cliniche della categoria B con medicamenti che possono
+
+emettere radiazioni ionizzanti verifica inoltre il rispetto della legislazione sulla
+radioprotezione e la stima delle dosi.
 3 Per le sperimentazioni cliniche con dispositivi medici, l’Istituto verifica:
 
 a.
@@ -1049,6 +1059,7 @@ gli comunica eventuali lacune formali nella documentazione a corredo della doman
 2 Esso decide entro 30 giorni dalla conferma del ricevimento della documentazione
 
 formalmente corretta.
+
 3 Se un agente terapeutico viene utilizzato per la prima volta sulle persone o se viene
 
 prodotto con una nuova procedura, l’Istituto può prorogare il termine di 30 giorni al
@@ -1072,6 +1083,7 @@ persone partecipanti.
 2 Il promotore presenta all’Istituto i documenti di cui all’allegato 4 che sono interes-
 
 sati dalla modifica. Nel contempo, informa circa i motivi della modifica.
+
 3 Per modifiche essenziali si intendono:
 
 a.
@@ -1091,7 +1103,6 @@ le modifiche concernenti la fabbricazione dell’agente terapeutico che possono 
 4 L’Istituto decide entro 30 giorni dal ricevimento dei documenti completi interessati
 
 dalla modifica. L’articolo 33 si applica per analogia.
-
 5 Le altre modifiche che concernono i documenti presentati all’Istituto devono essere
 notificate quanto prima all’Istituto.
 
@@ -1121,6 +1132,7 @@ nell’allegato 4 numero 4.
 
 federale di esperti per la sicurezza biologica (CFSB), dell’Ufficio federale
 dell’ambiente (UFAM) e dell’UFSP.
+
 3 Oltre agli ambiti di verifica di cui all’articolo 32, l’Istituto esamina se la qualità e
 
 la sicurezza biologica del preparato riguardo alla persona partecipante e agli esseri
@@ -1144,6 +1156,7 @@ federali e cantonali competenti.
 6 L’autorizzazione è valida per la durata della sperimentazione clinica, ma al massi-
 
 mo per cinque anni dal rilascio della stessa.
+
 7 L’Istituto, l’UFSP e l’UFAM emanano congiuntamente direttive sulla valutazione
 
 dei rischi per gli esseri umani e l’ambiente.
@@ -1327,7 +1340,7 @@ promotore conformemente all’articolo 59 capoversi 1 e 2 LATer.
 5 La definizione del sospetto di reazione avversa grave e inattesa a un medicamento
 
 è retta dalle norme della Buona prassi clinica di cui all’allegato 1 numero 2.
-Art. 4210
+Art. 4212
 
 Eventi indesiderati gravi (Serious Adverse Events, SAE) e vizi di
 un prodotto sopraggiunti durante sperimentazioni cliniche
@@ -1356,7 +1369,7 @@ d’etica partecipante.
 
 devono essere presentate anche all’Istituto. Tale obbligo incombe al promotore. Egli
 
-10
+12
 
 Nuovo testo giusta il n. 1 dell’all. all’O del 25 ott. 2017, in vigore dal 26 nov. 2017
 (RU 2017 5935).
@@ -1370,7 +1383,7 @@ Medicina e dignità umana
 notifica all’Istituto anche gli eventi sopraggiunti all’estero e i vizi constatati di un
 prodotto. Per una sperimentazione clinica della categoria A, l’obbligo di notifica
 incombe al promotore conformemente all’articolo 15 capoverso 1 dell’ordinanza del
-17 ottobre 200111 relativa ai dispositivi medici.
+17 ottobre 200113 relativa ai dispositivi medici.
 4 La definizione degli eventi indesiderati gravi e dei vizi di un prodotto è retta dalle
 
 norme della Buona prassi clinica di cui all’allegato 1 numero 2.
@@ -1381,43 +1394,36 @@ sperimentazione
 
 1 Lo sperimentatore sottopone una volta all’anno alla commissione d’etica competente un elenco degli eventi, dei vizi di un prodotto e delle reazioni avverse ai medicamenti di cui agli articoli 40–42 e su questa base le presenta un rapporto sul grado
 di gravità di tali eventi e reazioni, sul relativo nesso di causalità con l’intervento e
-sulla sicurezza delle persone partecipanti (Annual Safety Report, ASR).12
+sulla sicurezza delle persone partecipanti (Annual Safety Report, ASR).14
 2 Per le sperimentazioni cliniche che sono condotte anche all’estero sulla base dello
 stesso protocollo della sperimentazione, nell’elenco e nel rapporto devono inoltre
 figurare gli eventi, i vizi di un prodotto e le reazioni avverse sopraggiunti
-all’estero.13
+all’estero.15
 3 Per le sperimentazioni cliniche delle categorie B e C occorre presentare anche
 
 all’Istituto un rapporto conformemente ai capoversi 1 e 2. Tale obbligo incombe al
 promotore.
-Art. 44
+Art. 4416
 
-Rapporto per esami con sorgenti radioattive
+Monitoraggio, notifica e rapporto in caso di impiego di sorgenti
+di radiazioni
 
-1 Entro un anno dalla conclusione o dall’interruzione di una sperimentazione clinica
+1 Nel caso di sperimentazioni cliniche con agenti terapeutici che possono emettere
+radiazioni ionizzanti e di esami con sorgenti di radiazioni, lo sperimentatore monitora il rispetto del vincolo di dose di cui all’articolo 45 dell’ordinanza sulla radioprotezione del 26 aprile 201717.
+2 Notifica alla commissione d’etica competente il superamento del vincolo di dose
+ammesso entro sette giorni lavorativi dal momento in cui ne ha conoscenza.
+3 Per le sperimentazioni cliniche delle categorie B e C con agenti terapeutici che
 
-comprendente esami con sorgenti radioattive sigillate o non sigillate, lo sperimentatore trasmette all’UFSP un rapporto finale contenente tutte le indicazioni rilevanti ai
-fini della radioprotezione, in particolare una stima retrospettiva delle dosi relative
-alle persone partecipanti.
-2 Non sussiste alcun obbligo di fare rapporto nel caso di esami di routine di medicina
+emettono radiazioni ionizzanti occorre dare notifica anche all’Istituto conformemente al capoverso 2. Tale obbligo incombe al promotore.
+4 La commissione d’etica competente e l’Istituto possono richiedere la consulenza
 
-nucleare con radiofarmaci omologati.
-
-3 Nell’ambito del parere di cui all’articolo 28 o su domanda, l’UFSP può prevedere
-
-ulteriori deroghe all’obbligo di fare rapporto.
-Art. 45
-
-Obbligo di conservazione
-
-1 Il promotore conserva tutti i dati relativi alla sperimentazione clinica fino alla data
-
-di scadenza dell’ultimo lotto fornito del medicamento esaminato o dell’ultimo
-dispositivo medico fabbricato, ma almeno per dieci anni dalla conclusione o
-
-11
-12
+tecnica dell’UFSP per valutare il calcolo o la stima della dose nonché per definire
+ulteriori misure.
 13
+14
+15
+16
+17
 
 20
 
@@ -1426,13 +1432,35 @@ Nuovo testo giusta il n. 1 dell’all. all’O del 25 ott. 2017, in vigore dal 2
 (RU 2017 5935).
 Nuovo testo giusta il n. 1 dell’all. all’O del 25 ott. 2017, in vigore dal 26 nov. 2017
 (RU 2017 5935).
+Nuovo testo giusta il n. 6 dell’all. 11 all’O del 26 apr. 2017 sulla radioprotezione, in
+vigore dal 1° gen. 2018 (RU 2017 4261).
+RS 814.501
 
 O sulle sperimentazioni cliniche
 
 810.305
 
+5 Entro un anno dalla conclusione o dall’interruzione di una sperimentazione clinica
+comprendente esami con sorgenti radioattive, lo sperimentatore trasmette all’UFSP
+un rapporto finale contenente tutte le indicazioni rilevanti ai fini della radioprotezione, in particolare una stima retrospettiva delle dosi per le persone partecipanti.
+6 Non sussiste alcun obbligo di fare rapporto secondo il capoverso 5 nel caso di
+
+esami di routine di medicina nucleare con radiofarmaci omologati.
+
+7 Nell’ambito del parere di cui all’articolo 28 o su domanda, l’UFSP può prevedere
+ulteriori deroghe all’obbligo di fare rapporto di cui al capoverso 5.
+
+Art. 45
+
+Obbligo di conservazione
+
+1 Il promotore conserva tutti i dati relativi alla sperimentazione clinica fino alla data
+
+di scadenza dell’ultimo lotto fornito del medicamento esaminato o dell’ultimo
+dispositivo medico fabbricato, ma almeno per dieci anni dalla conclusione o
 dall’arresto della sperimentazione clinica. Per i dispositivi medici impiantabili, il
 termine di conservazione è di almeno 15 anni.
+
 2 Lo sperimentatore conserva tutta i documenti necessari all’identificazione e alla
 
 cura successiva delle persone partecipanti alla sperimentazione, nonché tutti gli altri
@@ -1458,7 +1486,8 @@ possono partecipare all’ispezione.
 
 3 Le competenze dell’Istituto sono rette dall’articolo 43 dell’ordinanza del 17 ottobre
 
-200114 sull’autorizzazione dei medicamenti.
+200118 sull’autorizzazione dei medicamenti.
+
 4 L’Istituto
 
 può inoltre svolgere ispezioni all’estero a spese del promotore, ove
@@ -1466,15 +1495,21 @@ necessario per la verifica delle sperimentazioni cliniche svolte in Svizzera. Il
 5 L’Istituto informa la commissione d’etica competente, nonché altre autorità com-
 
 petenti del Cantone e della Confederazione, in merito ai risultati dell’ispezione.
+18
+
+RS 812.212.1
+
+21
+
+810.305
 Art. 47
+
+Medicina e dignità umana
 
 Misure amministrative dell’Istituto
 
 L’Istituto può revocare l’autorizzazione, sospenderla o vincolare il prosieguo della
 sperimentazione clinica a ulteriori oneri, segnatamente se:
-
-14
-
 a.
 
 la sicurezza o la salute delle persone partecipanti sono in pericolo, segnatamente a causa di lacune a livello di sicurezza o fabbricazione del prodotto;
@@ -1492,21 +1527,13 @@ d.
 
 gli obblighi di autorizzazione e di notifica non sono stati rispettati.
 
-RS 812.212.1
-
-21
-
-810.305
 Art. 48
-
-Medicina e dignità umana
 
 Coordinamento e informazione
 
 1 La commissione d’etica competente, l’Istituto e le altre autorità cantonali compe-
 
 tenti coordinano previamente le misure amministrative da adottare.
-
 2 Sono fatte salve le misure che devono essere ordinate senza indugio a tutela della
 
 sicurezza e della salute di tali persone. Le commissioni d’etica e le altre autorità
@@ -1525,6 +1552,7 @@ Classificazione
 
 rientra nella categoria A se il trapianto in esame è considerato un intervento standard
 in una direttiva redatta secondo criteri qualitativi riconosciuti a livello internazionale.
+
 2 Una sperimentazione clinica di trapianti d’organi, tessuti e cellule di origine umana
 
 rientra nella categoria C se il trapianto in esame non è considerato un intervento
@@ -1534,13 +1562,18 @@ standard conformemente al capoverso 1.
 
 rientrano nella categoria C.
 Art. 50
+1 Lo
 
 Informazione e coordinamento nella procedura di autorizzazione
 
-1 Lo
-
 sperimentatore e il promotore possono presentare contemporaneamente le
 domande alla commissione d’etica competente e all’UFSP.
+
+22
+
+O sulle sperimentazioni cliniche
+
+810.305
 
 2 La commissione d’etica competente e l’UFSP si informano reciprocamente su
 
@@ -1550,12 +1583,6 @@ Sezione 2: Procedura presso la commissione d’etica competente
 Art. 51
 Per la procedura di autorizzazione delle sperimentazioni cliniche di trapianti presso
 la commissione d’etica competente sono applicabili per analogia gli articoli 24–29.
-
-22
-
-O sulle sperimentazioni cliniche
-
-810.305
 
 Sezione 3: Procedura presso l’UFSP
 Art. 52
@@ -1606,9 +1633,16 @@ Modifiche
 essere autorizzate dall’UFSP prima del loro svolgimento. Sono eccettuate da tale
 obbligo le misure che devono essere adottate senza indugio per la protezione delle
 persone partecipanti.
+23
+
+810.305
+
+Medicina e dignità umana
+
 2 Il promotore presenta all’UFSP i documenti di cui all’allegato 4 che sono interes-
 
 sati dalla modifica. Nel contempo, informa circa i motivi della modifica.
+
 3 Sono considerate modifiche essenziali:
 
 a.
@@ -1624,16 +1658,10 @@ le modifiche concernenti l’origine, i test da eseguire o il deposito degli org
 
 considerate essenziali le modifiche che possono ripercuotersi sulla sicurezza delle
 persone partecipanti.
-23
-
-810.305
-
-Medicina e dignità umana
 
 5 L’UFSP decide entro 30 giorni dal ricevimento dei documenti completi interessati
 
 dalla modifica. L’articolo 33 si applica per analogia.
-
 6 Le altre modifiche che riguardano i documenti presentati all’UFSP devono essere
 
 notificate all’UFSP quanto prima.
@@ -1644,10 +1672,12 @@ tessuti e cellule embrionali o fetali
 
 1 L’UFSP rilascia l’autorizzazione se, oltre all’articolo 53, sono adempite le condi-
 
-zioni di cui all’articolo 34 dell’ordinanza del 16 marzo 200715 sui trapianti.
+zioni di cui all’articolo 34 dell’ordinanza del 16 marzo 200719 sui trapianti.
+
 2 Rilascia l’autorizzazione entro 60 giorni dal ricevimento dei documenti completi,
 
 ma entro 30 giorni nel caso delle modifiche essenziali.
+
 3 Per le sperimentazioni cliniche di trapianti di tessuti e cellule embrionali o fetali
 
 sono inoltre applicabili gli articoli 35, 36 e 38 dell’ordinanza del 16 marzo 2007 sui
@@ -1656,15 +1686,28 @@ trapianti.
 Sezione 4: Notifiche e rapporti
 Art. 57
 1 Gli articoli 37–41, 43 e 44 sono applicabili per analogia alle notifiche e ai rapporti
-relativi alle sperimentazioni cliniche di trapianti.16
+relativi alle sperimentazioni cliniche di trapianti.20
 2 Gli obblighi che, conformemente a tali disposizioni, sono da osservare nei confron-
 
 ti dell’Istituto vanno adempiuti nei confronti dell’UFSP per le sperimentazioni
 cliniche di trapianti.
+
 3 Per le sperimentazioni cliniche di trapianti, l’obbligo di registrazione, la tracciabili-
 
 tà e l’obbligo di conservazione del promotore e dello sperimentatore sono retti dagli
 articoli 34 e 35 della legge sui trapianti.
+
+19
+20
+
+24
+
+RS 810.211
+Correzione del 27 dic. 2013 (RU 2013 5579).
+
+O sulle sperimentazioni cliniche
+
+810.305
 
 Sezione 5: Ispezioni e misure amministrative
 Art. 58
@@ -1675,24 +1718,10 @@ Ispezioni dell’UFSP
 
 menti e dati concernenti una sperimentazione clinica di trapianti. Esso può incaricare
 i Cantoni o terzi di eseguire le ispezioni.
-
 2 Le altre competenze e l’obbligo di collaborazione sono retti dagli articoli 63 capo-
 
 versi 2 e 3 e 64 della legge sui trapianti.
-
-15
-16
-
-24
-
-RS 810.211
-Correzione del 27 dic. 2013 (RU 2013 5579).
-
-O sulle sperimentazioni cliniche
-
 Art. 59
-
-810.305
 
 Misure amministrative
 
@@ -1747,6 +1776,11 @@ comporta rischi e incomodi maggiori rispetto a quelli minimi; e
 b.
 
 non è considerato un intervento standard secondo il capoverso 1 lettera b.
+25
+
+810.305
+
+Medicina e dignità umana
 
 Sezione 2:
 Procedura di autorizzazione e notifica presso la commissione d’etica
@@ -1756,13 +1790,7 @@ Art. 62
 Disposizioni applicabili
 
 Sono applicabili per analogia:
-
-25
-
-810.305
 a.
-
-Medicina e dignità umana
 
 per la procedura d’autorizzazione delle sperimentazioni cliniche, gli articoli 24–29;
 
@@ -1826,18 +1854,9 @@ o notificati.
 
 indesiderati gravi in uno dei luoghi di svolgimento, lo sperimentatore coordinatore
 presenta la notifica conformemente ai capoversi 1 e 3 entro lo stesso termine anche
-alla commissione d’etica competente.17
+alla commissione d’etica competente.21
 
-Capitolo 5: Registrazione
-Art. 64
-
-Registri ammessi e dati da iscrivere
-
-1 Per una sperimentazione clinica autorizzata, il promotore deve iscrivere i dati di
-
-cui all’allegato 5 numero 1:
-
-17
+21
 
 26
 
@@ -1847,15 +1866,24 @@ O sulle sperimentazioni cliniche
 
 810.305
 
+Capitolo 5: Registrazione
+Art. 64
+
+Registri ammessi e dati da iscrivere
+
+1 Per una sperimentazione clinica autorizzata, il promotore deve iscrivere i dati di
+
+cui all’allegato 5 numero 1:
 a.
 
-in un registro primario riconosciuto dall’Organizzazione mondiale della sanità (OMS)18; oppure
+in un registro primario riconosciuto dall’Organizzazione mondiale della sanità (OMS)22; oppure
 
 b.
 
-nel registro della Biblioteca medica nazionale degli Stati Uniti d’America19.
+nel registro della Biblioteca medica nazionale degli Stati Uniti d’America23.
 
 2 Inoltre egli registra in una banca dati complementare della Confederazione i dati di
+
 cui all’allegato 5 numero 2 formulati in una lingua nazionale della Svizzera.
 3 I dati devono essere registrati nella versione autorizzata dalla commissione d’etica
 
@@ -1867,12 +1895,10 @@ Momento della registrazione
 1 La registrazione di cui all’articolo 64 deve essere effettuata al più tardi prima dello
 
 svolgimento della sperimentazione clinica; è fatto salvo il capoverso 2.
-
 2 Le sperimentazioni cliniche in cui il medicamento in esame è somministrato per la
 
 prima volta a persone adulte (sperimentazioni cliniche della fase I) devono essere
 registrate al più tardi entro un anno dalla loro conclusione.
-
 3 Il promotore deve aggiornare i dati registrati secondo le prescrizioni del relativo
 
 registro di cui all’articolo 64 capoverso 1, ma almeno una volta all’anno.
@@ -1903,11 +1929,10 @@ cercare le sperimentazioni cliniche mediante parole chiavi.
 3 La gestione del portale e della banca dati complementare della Confederazione è
 
 garantita dall’organo di coordinamento di cui all’articolo 10 dell’ordinanza del 20
-settembre 201320 sull’organizzazione relativa alla LRUm.
-
-18
-19
-20
+settembre 201324 sull’organizzazione relativa alla LRUm.
+22
+23
+24
 
 I registri possono essere consultati all’indirizzo: www.who.int > programmes and projects
 > clinical trials international registry platform.
@@ -1936,17 +1961,17 @@ Abrogazione di altri atti normativi
 Sono abrogate:
 1.
 
-l’ordinanza del 14 giugno 199321 concernente l’autorizzazione a togliere il
+l’ordinanza del 14 giugno 199325 concernente l’autorizzazione a togliere il
 segreto professionale in materia di ricerca medica,
 
 2.
 
-l’ordinanza del 17 ottobre 200122 sulle sperimentazioni cliniche con agenti
+l’ordinanza del 17 ottobre 200126 sulle sperimentazioni cliniche con agenti
 terapeutici,
 
 3.
 
-l’ordinanza del 30 giugno 199323 sugli studi HIV.
+l’ordinanza del 30 giugno 199327 sugli studi HIV.
 
 Art. 70
 
@@ -1976,13 +2001,13 @@ retti dal nuovo diritto.
 4 La commissione d’etica competente prende la decisione di cui al capoverso 3
 
 secondo la procedura semplificata prevista all’articolo 6 dell’ordinanza del 20
-settembre 201324 sull’organizzazione relativa alla LRUm.
+settembre 201328 sull’organizzazione relativa alla LRUm.
 5 La verifica delle modifiche essenziali è retta dal nuovo diritto.
 
-21
-22
-23
-24
+25
+26
+27
+28
 
 28
 
@@ -2022,45 +2047,45 @@ La presente ordinanza entra in vigore il 1° gennaio 2014.
 
 Medicina e dignità umana
 
-Allegato 125
+Allegato 129
 (art. 3, 5, 19, 39–42)
 
 Regole e classificazione
 1. Regole in materia di integrità scientifica
 Sono applicabili i principi e le regole procedurali in materia di integrità scientifica
-delle Accademie svizzere delle scienze nella versione del 28 febbraio 200826.
+delle Accademie svizzere delle scienze nella versione del 28 febbraio 200830.
 
 2. Regole della Buona prassi clinica
 Quali regole della Buona prassi clinica sono applicabili:
 
-25
-26
-
-27
-
-28
-
 29
-
 30
 
 31
+
+32
+
+33
+
+34
+
+35
 
 30
 
 1.
 
 per le sperimentazioni cliniche con medicamenti ed espianti standardizzati,
-la direttiva sulla Buona prassi clinica della Conferenza internazionale di armonizzazione nella versione del 9 novembre 201627 (Linea guida ICH);
+la direttiva sulla Buona prassi clinica della Conferenza internazionale di armonizzazione nella versione del 9 novembre 201631 (Linea guida ICH);
 
 2.
 
 per le sperimentazioni cliniche con dispositivi medici, gli allegati VIII e X
-della direttiva 93/42/CEE28 nonché gli allegati 6 e 7 della direttiva
-90/385/CEE29 e la concretizzazione mediante la norma EN ISO 14155:
-201130. La definizione di «Serious Adverse Event» di cui all’articolo 42 è
+della direttiva 93/42/CEE32 nonché gli allegati 6 e 7 della direttiva
+90/385/CEE33 e la concretizzazione mediante la norma EN ISO 14155:
+201134. La definizione di «Serious Adverse Event» di cui all’articolo 42 è
 retta dalle Guidelines on Medical Devices (MEDDEV 2.7/3) del maggio
-201531;
+201535;
 
 3.
 
@@ -2096,10 +2121,10 @@ O sulle sperimentazioni cliniche
 
 3. Classificazione internazionale delle malattie
 È applicabile l’International Classification of Diseases dell’OMS nella versione del
-2010 (ICD-10)32; è determinante il gruppo di malattie definito da un codice a tre
+2010 (ICD-10)36; è determinante il gruppo di malattie definito da un codice a tre
 caratteri.
 
-32
+36
 
 Il testo della Classificazione può essere ottenuto dietro fattura, o consultato gratuitamente,
 presso l’Ufficio federale della sanità pubblica, 3003 Berna, o scaricato dai siti
@@ -2464,7 +2489,7 @@ O sulle sperimentazioni cliniche
 
 Ulteriori documenti per le sperimentazioni cliniche della
 categoria A con agenti terapeutici che possono emettere
-radiazioni ionizzanti e per gli esami con sorgenti radioattive
+radiazioni ionizzanti e per gli esami con sorgenti di radiazioni
 
 5.1
 
@@ -2475,12 +2500,12 @@ agli organi e delle dosi tumorali;
 5.2
 
 le licenze richieste conformemente all’articolo 28 della legge del 22 marzo
-199133 sulla radioprotezione.
+199137 sulla radioprotezione.
 
 6
 
 Ulteriori documenti per le sperimentazioni cliniche che
-comprendono esami con sorgenti radioattive e richiedono un
+comprendono esami con sorgenti di radiazioni e richiedono un
 parere dell’UFSP conformemente all’articolo 28 capoverso 2
 
 6.1
@@ -2505,10 +2530,10 @@ nomi delle persone responsabili dell’utilizzazione del radiofarmaco sull’ess
 6.5
 
 indicazioni secondo il modulo dell’UFSP per sperimentazioni cliniche con
-radiofarmaci o con sostanze contrassegnate come radioattive34.
+radiofarmaci o con sostanze contrassegnate come radioattive38.
 
-33
-34
+37
+38
 
 RS 814.50
 Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, Divisione
@@ -2653,16 +2678,16 @@ b. l’elenco delle norme applicabili ai dispositivi medici e la descrizione di
 tutte le divergenze,
 c. la documentazione e la motivazione di eventuali divergenze rispetto alla norma ISO 14155,
 d. l’assicurazione o la liberazione del fabbricante conformemente
-all’allegato VIII della direttiva 93/42/CEE35 o all’allegato 6 della direttiva 90/385/CEE36,
+all’allegato VIII della direttiva 93/42/CEE39 o all’allegato 6 della direttiva 90/385/CEE40,
 e. conferma della disponibilità dei documenti conformemente all’allegato
 VIII della direttiva 93/42/CEE o all’allegato 6 della direttiva
 90/385/CEE,
 f. se il promotore della sperimentazione clinica e il fabbricante del prodotto non coincidono: il contratto concluso tra il promotore e il fabbricante
 in materia di gestione dei rischi;
 
-35
+39
 
-36
+40
 
 Direttiva 93/42/CEE del Consiglio del 14 giugno 1993 concernente i dispositivi medici,
 GU L 169 del 12.7.1993, pag. 1; modificata dalla direttiva 2007/47/CE, GU L 247 del
@@ -2748,7 +2773,7 @@ O sulle sperimentazioni cliniche
 5.2
 
 le licenze richieste conformemente all’articolo 28 della legge del 22 marzo
-199137 sulla radioprotezione;
+199141 sulla radioprotezione;
 
 5.3
 
@@ -2763,7 +2788,7 @@ persone responsabili e indicazioni sulle loro qualifiche specifiche,
 d. nomi delle persone responsabili dell’utilizzazione del radiofarmaco
 sull’essere umano e indicazioni sulle loro qualifiche specifiche,
 e. indicazioni secondo il modulo dell’UFSP per sperimentazioni cliniche
-con radiofarmaci o con sostanze contrassegnate come radioattive38.
+con radiofarmaci o con sostanze contrassegnate come radioattive42.
 
 6
 
@@ -2810,8 +2835,8 @@ eventuali decisioni delle autorità di vigilanza di altri Paesi sulle sperimenta
 informazioni su eventuali domande pendenti presso le commissioni d’etica
 in Svizzera o su eventuali decisioni delle stesse.
 
-37
-38
+41
+42
 
 RS 814.50
 Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, Divisione
@@ -2828,13 +2853,13 @@ Allegato 5
 
 Contenuti della registrazione
 1. Dati da iscrivere a registro
-Vanno iscritti a registro conformemente all’articolo 64 capoverso 1 i dati corrispondenti alla serie minima di dati fissata dall’OMS nella versione 1.2.139.
+Vanno iscritti a registro conformemente all’articolo 64 capoverso 1 i dati corrispondenti alla serie minima di dati fissata dall’OMS nella versione 1.2.143.
 
 2. Dati da iscrivere nella banca dati complementare
 Nella banca dati complementare di cui all’articolo 64 capoverso 2 vanno iscritti, in
 una lingua nazionale della Svizzera, i seguenti dati:
 
-39
+43
 
 42
 
@@ -2875,9 +2900,9 @@ Allegato 6
 (art. 70)
 
 Modifica di altri atti normativi
-…40
+…44
 
-40
+44
 
 Le mod. possono essere consultate alla RU 2013 3407.
 

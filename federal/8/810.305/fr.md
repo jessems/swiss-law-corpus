@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/643"
 title: "Ordonnance du 20 septembre 2013 sur les essais cliniques hors essais cliniques de dispositifs médicaux (Ordonnance sur les essais cliniques, OClin)"
 short: "OClin"
 lang: "fr"
-version: "2017-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20171126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-643-20171126-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-643-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur l’être humain
 810.305
 
 (Ordonnance sur les essais cliniques, OClin)
-du 20 septembre 2013 (Etat le 26 novembre 2017)
+du 20 septembre 2013 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
 vu la loi du 30 septembre 2011 relative à la recherche sur l’être humain (LRH)1,
@@ -859,7 +859,7 @@ catégorie A susceptibles d’émettre des rayonnements ionisants, la conformit�
 
 k.
 
-en outre, pour les examens de sources de rayonnements, la conformité à la
+en outre, pour les examens de sources de rayonnement10, la conformité à la
 législation sur la radioprotection ainsi que l’estimation de la dose, sauf si un
 avis de l’OFSP doit être sollicité en application de l’art. 28;
 
@@ -900,6 +900,18 @@ l’art. 24, al. 3, est applicable par analogie.
 
 coordination des investigateurs compétents pour les différents lieux de réalisation
 des essais cliniques.
+
+10
+
+12
+
+Nouvelle expression selon le ch. 6 de l’annexe 11 à l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le 1er janv. 2018 (RO 2017 4261). Il a été tenu compte de cette
+mod. dans tout le texte.
+
+O sur les essais cliniques
+
+810.305
+
 3 La
 
 commission directrice atteste la réception de la demande à l’investigateur
@@ -908,13 +920,6 @@ exigences formelles.
 4 Sur demande de la commission directrice, l’investigateur coordinateur fournit les
 
 documents requis au sens de l’annexe 3 en nombre suffisant aux commissions
-
-12
-
-O sur les essais cliniques
-
-810.305
-
 d’éthique compétentes pour les différents lieux de réalisation des essais cliniques
 (commissions d’éthique concernées). Celles-ci examinent si les exigences locales
 sont remplies et transmettent leur avis à la commission directrice dans les quinze
@@ -926,9 +931,9 @@ l’attestation de la réception du dossier de demande conforme aux exigences fo
 pour les essais cliniques de catégories B et C, à l’institut.
 Art. 28
 
-Procédure applicable aux examens de sources de rayonnements
+Procédure applicable aux examens de sources de rayonnement
 
-1 Pour les examens de sources de rayonnements, l’investigateur fournit à la com-
+1 Pour les examens de sources de rayonnement, l’investigateur fournit à la com-
 
 mission d’éthique compétente les documents supplémentaires requis au sens de
 l’annexe 3, ch. 5. La procédure d’autorisation est régie par les art. 24 à 27 et 29, sous
@@ -948,7 +953,7 @@ s’agit pas d’un examen de routine de médecine nucléaire; ou
 
 c.
 
-qu’une autre source radioactive scellée ou non scellée est utilisée.
+qu’une autre source radioactive11 est utilisée.
 
 3 L’OFSP émet un avis à l’intention de la commission d’éthique sur le respect de la
 
@@ -957,7 +962,7 @@ législation en matière de radioprotection ainsi que sur l’évaluation de la 
 
 a.
 
-les exigences visées à l’art. 25 sont respectées; et que
+les exigences visées à l’art. 25 sont respectées, et que
 
 b.
 
@@ -974,18 +979,22 @@ Modifications
 1 Les modifications essentielles apportées à un essai clinique autorisé doivent être
 
 autorisées par la commission d’éthique avant leur mise en œuvre. Les mesures qui
-doivent être prises immédiatement pour la protection de la personne participant à
-l’essai clinique sont exemptées de cette obligation.
-2 L’investigateur fournit à la commission d’éthique compétente les documents requis
+11
 
-au sens de l’annexe 3 qui sont concernés par la modification. En même temps, il
-l’informe sur les raisons de la modification.
+Nouvelle expression selon le ch. 6 de l’annexe 11 à l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le 1er janv. 2018 (RO 2017 4261).
 
 13
 
 810.305
 
 Médecine et dignité humaine
+
+doivent être prises immédiatement pour la protection de la personne participant à
+l’essai clinique sont exemptées de cette obligation.
+2 L’investigateur fournit à la commission d’éthique compétente les documents requis
+
+au sens de l’annexe 3 qui sont concernés par la modification. En même temps, il
+l’informe sur les raisons de la modification.
 
 3 Sont considérées comme des modifications essentielles:
 
@@ -1015,7 +1024,6 @@ les 30 jours. L’art. 26 est applicable par analogie.
 
 compétence de la commission d’éthique qui a délivré l’autorisation, la procédure est
 régie par analogie par l’art. 27.
-
 6 Les autres modifications doivent être annoncées à la commission d’éthique dans le
 
 rapport annuel sur la sécurité selon l’art. 43.
@@ -1035,6 +1043,7 @@ Demande
 1 Le promoteur fournit les documents de la demande requis au sens de l’annexe 4 à
 
 l’institut pour examen.
+
 2 L’institut peut exiger des informations supplémentaires.
 
 Art. 32
@@ -1043,11 +1052,15 @@ Domaines de vérification
 
 1 Pour les essais cliniques de médicaments, l’institut vérifie:
 
-14
-
 a.
 
+14
+
 que le dossier de demande est complet;
+
+O sur les essais cliniques
+
+810.305
 
 b.
 
@@ -1057,10 +1070,6 @@ et l’indication prévus;
 c.
 
 l’évaluation et la gestion des risques basées sur les données relatives à la sécurité du médicament;
-
-O sur les essais cliniques
-
-810.305
 
 d.
 
@@ -1092,6 +1101,7 @@ Procédure et délais
 1 L’institut confirme la réception de la demande au promoteur dans les sept jours et
 
 lui indique les éléments du dossier qui ne sont pas conformes aux exigences formelles.
+
 2 Il rend une décision dans les 30 jours à compter de la confirmation de la réception
 
 du dossier conforme aux exigences formelles.
@@ -1119,6 +1129,12 @@ sont concernés par la modification. En même temps, il l’informe sur les rais
 modification.
 3 Sont considérées comme des modifications essentielles:
 
+15
+
+810.305
+
+Médecine et dignité humaine
+
 a.
 
 les modifications apportées au produit thérapeutique ou encore à l’administration, respectivement l’utilisation de celui-ci;
@@ -1132,11 +1148,6 @@ c.
 
 les modifications dans la fabrication du produit thérapeutique qui peuvent
 avoir un effet sur la sécurité du produit.
-15
-
-810.305
-
-Médecine et dignité humaine
 
 4 L’institut rend une décision dans les 30 jours à compter de la réception de
 l’ensemble des documents concernés par la modification. L’art. 33 est applicable par
@@ -1170,7 +1181,7 @@ participant à l’essai clinique que des êtres humains et de l’environnement
 
 4 Il accorde l’autorisation lorsque:
 
-a.10 la CFSB a confirmé la qualité et la sécurité biologique du produit aussi bien
+a.12 la CFSB a confirmé la qualité et la sécurité biologique du produit aussi bien
 à l’égard des personnes participant à l’essai clinique que des êtres humains
 et de l’environnement; et que
 b.
@@ -1182,14 +1193,7 @@ l’OFSP et l’OFEV n’ont pas formulé d’objections à l’égard de l’es
 réception du dossier conforme aux exigences formelles. L’institut communique sa
 décision aux autorités fédérales et cantonales compétentes.
 
-6 L’autorisation est valable pour la durée de l’essai clinique, mais au maximum
-pendant cinq ans après avoir été octroyée.
-7 L’institut,
-
-l’OFSP et l’OFEV édictent conjointement des directives relatives à
-l’évaluation des risques pour l’être humain et l’environnement.
-
-10
+12
 
 16
 
@@ -1197,9 +1201,15 @@ Erratum du 27 déc. 2013 (RO 2013 5579).
 
 O sur les essais cliniques
 
-Art. 36
-
 810.305
+
+6 L’autorisation est valable pour la durée de l’essai clinique, mais au maximum
+pendant cinq ans après avoir été octroyée.
+7 L’institut,
+
+l’OFSP et l’OFEV édictent conjointement des directives relatives à
+l’évaluation des risques pour l’être humain et l’environnement.
+Art. 36
 
 Essais cliniques de produits thérapeutiques susceptibles d’émettre
 des rayonnements ionisants
@@ -1208,7 +1218,6 @@ des rayonnements ionisants
 
 tibles d’émettre des rayonnements ionisants, les documents supplémentaires requis
 au sens de l’annexe 4, ch. 5, doivent être fournis à l’institut.
-
 2 Pour les essais cliniques de catégorie C, l’institut sollicite l’avis de l’OFSP avant
 d’octroyer l’autorisation. L’OFSP vérifie la conformité à la législation sur la radioprotection ainis que l’estimation de la dose.
 3 L’institut octroie l’autorisation si:
@@ -1257,7 +1266,13 @@ deux jours.
 3 Pour les essais cliniques de catégories B et C, les annonces au sens des al. 1 et 2
 
 sont effectuées auprès de l’institut. Cette obligation incombe au promoteur.
+
+17
+
+810.305
 Art. 38
+
+Médecine et dignité humaine
 
 Annonce et rapport à la fin ou en cas d’arrêt ou d’interruption
 de l’essai clinique
@@ -1267,11 +1282,6 @@ de l’essai clinique
 Suisse dans les 90 jours. L’essai clinique est réputé terminé après la dernière visite
 de suivi de la dernière personne participant à l’essai clinique (follow-up visit), sauf si
 le protocole de recherche en dispose autrement.
-17
-
-810.305
-
-Médecine et dignité humaine
 
 2 Il annonce à la commission d’éthique l’arrêt ou l’interruption de l’essai clinique
 
@@ -1282,11 +1292,11 @@ l’annonce.
 
 d’une année à compter de la fin ou de l’arrêt de l’essai clinique, à moins que le
 protocole de recherche ne prévoie un délai plus long.
+
 4 Si un essai clinique multicentrique sur un lieu de réalisation est arrêté ou inter-
 
 rompu, l’investigateur coordinateur remet l’annonce selon l’al. 2 également à la
 commission d’éthique compétente concernée.
-
 5 Pour les essais cliniques de catégories B et C, les annonces et les rapports selon les
 
 al. 1 à 3 doivent être remis à l’institut. Ces obligations incombent au promoteur.
@@ -1307,7 +1317,6 @@ l’exigent.
 3 Il n’y a pas d’obligation de documenter les événements indésirables pour les essais
 
 cliniques de catégorie A.
-
 4 La définition des événements indésirables obéit aux règles de bonnes pratiques
 
 cliniques selon l’annexe 1, ch. 2.
@@ -1323,11 +1332,16 @@ doit les documenter de manière standardisée et les annoncer au promoteur dans 
 24 heures suivant la constatation de l’événement. Sont exceptés les événements qui
 ne doivent pas être annoncés en vertu du protocole de recherche.
 
+18
+
+O sur les essais cliniques
+
+810.305
+
 2 Sauf si le protocole de recherche en dispose autrement, l’investigateur annonce
 
 dans les sept jours à la commission d’éthique compétente un événement indésirable
 grave survenu sur un lieu de réalisation en Suisse et ayant entraîné un décès.
-
 3 S’agissant d’un essai clinique multicentrique, l’investigateur coordinateur annonce
 
 en outre dans le même délai l’événement indésirable visé à l’al. 2 à la commission
@@ -1335,14 +1349,7 @@ d’éthique compétente concernée.
 4 La définition des événements indésirables graves obéit aux règles de bonnes pra-
 
 tiques cliniques selon l’annexe 1, ch. 2.
-
-18
-
-O sur les essais cliniques
-
 Art. 41
-
-810.305
 
 Suspicion d’effets indésirables graves inattendus du médicament
 (Suspected Unexpected Serious Adverse Reaction, SUSAR) au cours
@@ -1372,7 +1379,7 @@ incombe au promoteur.
 5 La définition de la suspicion d’événements indésirables graves inattendus obéit aux
 règles de bonnes pratiques cliniques selon l’annexe 1, ch. 2.
 
-Art. 4211
+Art. 4213
 
 Événements indésirables graves (Serious Adverse Events, SAE) et
 défectuosités des dispositifs au cours d’essais cliniques de dispositifs
@@ -1382,12 +1389,21 @@ médicaux
 
 a.
 
+13
+
 tout événement indésirable grave qui s’est produit sur des personnes participant à l’essai clinique en Suisse au cours d’un essai clinique de catégorie C
 de dispositifs médicaux et dont on ne peut pas exclure qu’il soit imputable:
 1. au produit soumis à l’essai clinique, ou
 2. à une intervention effectuée au cours de l’essai clinique;
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 25 oct. 2017, en vigueur depuis le
+26 nov. 2017 (RO 2017 5935).
 
+19
+
+810.305
 b.
+
+Médecine et dignité humaine
 
 toute défectuosité des dispositifs qui aurait pu déboucher sur un événement
 indésirable grave en l’absence de mesures appropriées ou d’une intervention
@@ -1401,20 +1417,9 @@ compétente concernée.
 3 Pour un essai clinique de catégorie C, les annonces visées à l’al. 1 sont aussi re-
 
 mises à l’institut. Cette obligation incombe au promoteur. Il annonce de surcroît à
-11
-
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 25 oct. 2017, en vigueur depuis le
-26 nov. 2017 (RO 2017 5935).
-
-19
-
-810.305
-
-Médecine et dignité humaine
-
 l’institut les événements survenus à l’étranger et les défectuosités des dispositifs
 constatés. Pour un essai clinique de catégorie A, l’obligation de déclarer visée à
-l’art. 15, al. 1, de l’ordonnance du 17 octobre 2001 sur les dispositifs médicaux12
+l’art. 15, al. 1, de l’ordonnance du 17 octobre 2001 sur les dispositifs médicaux14
 incombe au promoteur.
 4 La définition des événements indésirables graves et des défectuosités des disposi-
 
@@ -1429,30 +1434,69 @@ au projet de recherche
 liste des événements, défectuosités des dispositifs et effets du médicament au sens
 des art. 40 à 42, avec un rapport sur leur degré de gravité, le lien de causalité avec
 l’intervention et la sécurité des personnes participant à l’essai clinique (Annual
-Safety Report, ASR).13
+Safety Report, ASR).15
 2 Pour les essais cliniques qui sont aussi réalisés à l’étranger sur la base du même
 
 protocole de recherche, les événements, défectuosités des dispositifs et effets du
-médicament observés à l’étranger doivent figurer en sus dans la liste et le rapport.14
+médicament observés à l’étranger doivent figurer en sus dans la liste et le rapport.16
 
 3 Pour les essais cliniques de catégories B et C, le rapport visé aux al. 1 et 2 est
 
 également remis à l’institut. Cette obligation incombe au promoteur.
-Art. 44
+Art. 4417
 
-Rapport sur les examens à l’aide de sources de rayonnements
+Contrôle, annonce et rapport sur les examens à l’aide de sources
+de rayonnement
 
-1 L’investigateur transmet à l’OFSP, dans un délai d’une année à compter de la fin
+1 Lors
 
-ou de l’arrêt de l’essai clinique qui comporte des examens à l’aide de sources
-radioactives scellées ou non scellées, un rapport final avec toutes les indications
-pertinentes sur la radioprotection, en particulier l’estimation a posteriori de la dose à
-laquelle ont été exposées les personnes ayant participé à l’essai clinique.
-2 Aucun rapport n’est exigé sur les examens de routine de médecine nucléaire avec
-des produits radiopharmaceutiques autorisés.
-3 Dans le cadre de sa prise de position au sens de l’art. 28 ou sur demande, l’OFSP
+des essais cliniques de produits thérapeutiques qui peuvent émettre des
+rayonnements ionisants ainsi que lors d’examens avec des sources de rayonnement,
+l’investigateur contrôle le respect de la contrainte de dose visée à l’art. 45 de
+l’ordonnance du 26 avril 2017 sur la radioprotection18.
 
-peut prévoir d’autres exceptions à l’obligation d’établir un rapport.
+14
+15
+16
+17
+18
+
+20
+
+RS 812.213
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 25 oct. 2017, en vigueur depuis le
+26 nov. 2017 (RO 2017 5935).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 25 oct. 2017, en vigueur depuis le
+26 nov. 2017 (RO 2017 5935).
+Nouvelle teneur selon le ch. 6 de l’annexe 11 à l’O du 26 avr. 2017 sur la radioprotection,
+en vigueur depuis le 1er janv. 2018 (RO 2017 4261).
+RS 814.501
+
+O sur les essais cliniques
+
+810.305
+
+2 Il annonce un dépassement de la contrainte de dose dans un délai de sept jours
+
+ouvrables suivant la constatation de l’événement à la commission d’éthique.
+
+3 Pour les essais cliniques de catégories B et C de produits thérapeutiques émettant
+
+des rayonnements ionisants, l’annonce visée à l’al. 2 doit aussi être envoyée à
+l’Institut. Cette obligation incombe au sponsor.
+4 La commission d’éthique et l’Institut peuvent solliciter l’expertise technique de
+
+l’OFSP pour l’appréciation du calcul ou de l’estimation des doses ainsi que la détermination des mesures à prendre.
+5 L’investigateur transmet à l’OFSP, dans un délai d’une année à compter de la fin
+ou de l’arrêt de l’essai clinique qui comporte des examens à l’aide de sources radioactives, un rapport final avec toutes les indications pertinentes sur la radioprotection, en particulier l’estimation a posteriori de la dose à laquelle ont été exposées les
+personnes ayant participé à l’essai clinique.
+6 Aucun rapport visé à l’al. 5 n’est exigé sur les examens de routine de médecine
+
+nucléaire avec des produits radiopharmaceutiques autorisés.
+
+7 Dans le cadre de sa prise de position au sens de l’art. 28 ou sur demande, l’OFSP
+
+peut prévoir d’autres exceptions à l’obligation d’établir un rapport visé à l’al. 5.
 Art. 45
 
 Obligation de conservation
@@ -1463,23 +1507,6 @@ jusqu’à la date de péremption du dernier lot livré du médicament testé ou
 dispositif médical fabriqué, mais au moins pendant dix ans à compter de la fin ou de
 l’arrêt de l’essai clinique. Pour les dispositifs médicaux implantables, le délai est de
 quinze ans au moins.
-
-12
-13
-14
-
-20
-
-RS 812.213
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 25 oct. 2017, en vigueur depuis le
-26 nov. 2017 (RO 2017 5935).
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 25 oct. 2017, en vigueur depuis le
-26 nov. 2017 (RO 2017 5935).
-
-O sur les essais cliniques
-
-810.305
-
 2 L’investigateur est tenu de conserver tous les documents nécessaires à l’identifi-
 
 cation et au suivi médical des personnes participant à l’essai clinique ainsi que toutes
@@ -1507,12 +1534,19 @@ et de transplants standardisés.
 
 d’éthique ainsi que les autorités cantonales et fédérales compétentes. Celles-ci
 peuvent prendre part à l’inspection.
+21
+
+810.305
+
+Médecine et dignité humaine
+
 3 Les compétences de l’institut sont réglées par l’art. 43 de l’ordonnance du
-17 octobre 2001 sur les autorisations dans le domaine des médicaments15.
+17 octobre 2001 sur les autorisations dans le domaine des médicaments19.
 4 L’institut peut de surcroît faire des inspections à l’étranger aux frais du promoteur,
 
 lorsqu’une telle mesure est nécessaire pour vérifier l’essai clinique mis en œuvre en
 Suisse. Le sponsor doit être informé au préalable.
+
 5 L’institut informe la commission d’éthique et les autorités cantonales et fédérales
 
 compétentes des résultats de l’inspection.
@@ -1522,9 +1556,6 @@ Mesures administratives prises par l’institut
 
 L’institut peut révoquer l’autorisation, la suspendre ou soumettre la poursuite de
 l’essai clinique à des charges supplémentaires, notamment lorsque:
-
-15
-
 a.
 
 la sécurité ou la santé des personnes participant à l’essai clinique sont mises
@@ -1544,14 +1575,7 @@ d.
 
 les obligations d’autorisation et d’annonce ne sont pas respectées.
 
-RS 812.212.1
-
-21
-
-810.305
 Art. 48
-
-Médecine et dignité humaine
 
 Coordination et information
 
@@ -1577,10 +1601,20 @@ Classification
 1 Un essai clinique de transplantation d’organes, de tissus ou de cellules d’origine
 
 humaine est de catégorie A lorsqu’une directive dont l’élaboration obéit à des critères de qualité reconnus internationalement établit le caractère standard de la transplantation soumise à l’essai clinique.
+
+19
+
+22
+
+RS 812.212.1
+
+O sur les essais cliniques
+
+810.305
+
 2 Un essai clinique de transplantation d’organes, de tissus ou de cellules d’origine
 
 humaine est de catégorie C lorsque le caractère standard de la transplantation soumise à l’essai clinique n’est pas établi selon l’al. 1.
-
 3 Les essais cliniques de transplantation de tissus ou de cellules issus d’embryons ou
 
 de fœtus sont de catégorie C.
@@ -1592,7 +1626,6 @@ Information et coordination lors de la procédure d’autorisation
 
 et le promoteur peuvent déposer leur demande simultanément
 auprès de la commission d’éthique et de l’OFSP.
-
 2 La
 
 commission d’éthique compétente et l’OFSP s’échangent les informations
@@ -1607,10 +1640,6 @@ Art. 51
 Les art. 24 à 29 sont applicables par analogie à la procédure d’autorisation des essais
 cliniques de transplantation auprès de la commission d’éthique compétente.
 
-22
-
-O sur les essais cliniques
-
 Section 3
 
 Procédure auprès de l’OFSP
@@ -1618,8 +1647,6 @@ Procédure auprès de l’OFSP
 Art. 52
 
 Exceptions au régime de l’autorisation
-
-810.305
 
 Les essais cliniques de la catégorie A ne sont pas soumis au régime de l’autorisation
 de l’OFSP selon l’art. 36, al. 1, de la loi sur la transplantation.
@@ -1649,7 +1676,12 @@ e.
 d’autres domaines dans la mesure où cela est nécessaire pour évaluer la
 sécurité et la qualité des organes, des tissus et des cellules utilisés.
 
+23
+
+810.305
 Art. 54
+
+Médecine et dignité humaine
 
 Procédure d’autorisation
 
@@ -1673,6 +1705,7 @@ exemptées de cette obligation.
 
 sont concernés par la modification. En même temps, il l’informe sur les raisons de la
 modification.
+
 3 Sont considérées comme des modifications essentielles:
 
 a.
@@ -1688,15 +1721,9 @@ des organes, des tissus ou des cellules utilisés.
 4 Sont également considérées commes essentielles les modifications pour les essais
 
 cliniques de transplantation de tissus ou de cellules issus d’embryons ou de fœtus
-
-23
-
-810.305
-
-Médecine et dignité humaine
-
 qui peuvent avoir une influence sur la sécurité des personnes participant au projet de
 recherche.
+
 5 L’OFSP
 
 rend une décision dans les 30 jours à compter de la réception de
@@ -1712,30 +1739,35 @@ transplantation de tissus ou de cellules issus d’embryons ou de fœtus
 
 1 L’OFSP octroie l’autorisation lorsqu’en sus de l’art. 53, les conditions posées par
 
-l’art. 34 de l’ordonnance du 16 mars 2007 sur la transplantation16 sont remplies.
-
+l’art. 34 de l’ordonnance du 16 mars 2007 sur la transplantation20 sont remplies.
 2 Il octroie l’autorisation dans les 60 jours à compter de la réception de l’intégralité
 
 des documents requis; pour les modifications essentielles, le délai est de 30 jours.
-
 3 Au surplus, les art. 35, 36 et 38 de l’ordonnance sur la transplantation sont appli-
 
 cables aux essais cliniques de transplantation de tissus ou de cellules issus
 d’embryons ou de fœtus.
+20
+
+24
+
+RS 810.211
+
+O sur les essais cliniques
 
 Section 4
+
+810.305
 
 Annonces et rapports
 
 Art. 57
 1 Les art. 37 à 41, 43 et 44 sont applicables par analogie aux annonces et aux rap-
 
-ports relatifs aux essais cliniques de transplantation.17
-
+ports relatifs aux essais cliniques de transplantation.21
 2 Les obligations qui doivent être observées selon ces dispositions à l’égard de
 
 l’institut sont à observer à l’égard de l’OFSP pour les essais cliniques de transplantation.
-
 3 Pour les essais cliniques de transplantation, les obligations en matière de documen-
 
 tation, de traçabilité et de conservation qui incombent au promoteur et à
@@ -1753,19 +1785,6 @@ Inspections de l’OFSP
 
 documents et des données qui concernent un essai clinique de transplantation. Il peut
 charger les cantons ou des tiers d’effectuer des inspections.
-
-16
-17
-
-24
-
-RS 810.211
-Erratum du 27 déc. 2013 (RO 2013 5579).
-
-O sur les essais cliniques
-
-810.305
-
 2 Les autres compétences et les obligations de coopérer sont réglées aux art. 63, al. 2
 
 et 3, et 64 de la loi sur la transplantation.
@@ -1791,6 +1810,16 @@ scientifique le requièrent.
 
 commission d’éthique compétente et d’autres autorités cantonales compétentes,
 l’art. 48 est applicable par analogie.
+
+21
+
+Erratum du 27 déc. 2013 (RO 2013 5579).
+
+25
+
+810.305
+
+Médecine et dignité humaine
 
 Chapitre 4
 Section 1
@@ -1832,12 +1861,6 @@ b.
 
 le caractère standard de l’intervention n’est pas établi selon l’al. 1, let. b.
 
-25
-
-810.305
-
-Médecine et dignité humaine
-
 Section 2
 Procédures d’autorisation et d’annonce auprès de la commission
 d’éthique compétente
@@ -1877,6 +1900,13 @@ Documentation et annonce des événements indésirables graves
 participant à l’essai clinique en Suisse des événements indésirables graves dont on
 ne peut pas exclure qu’ils soient imputables à l’intervention soumise à l’essai clinique, l’investigateur doit les documenter de manière standardisée. Il annonce en
 outre ces événements:
+
+26
+
+O sur les essais cliniques
+
+810.305
+
 a.
 
 au promoteur dans les 24 heures suivant la constatation de l’événement; et
@@ -1909,21 +1939,12 @@ entraînent une anomalie ou une malformation congénitales.
 à l’essai clinique, d’autres événements indésirables sont à désigner comme devant
 être documentés et annoncés dans le protocole de recherche ou à la demande de la
 commission d’éthique compétente.
-
 4 Si,
 
 au cours d’un essai clinique multicentrique, des événements indésirables
 graves se produisent sur un lieu de réalisation, l’investigateur coordinateur remet
 l’annonce selon les al. 1 et 3 dans le même délai à la commission d’éthique
-compétente concernée.18
-
-18
-
-26
-
-Erratum du 27 déc. 2013 (RO 2013 5579).
-
-O sur les essais cliniques
+compétente concernée.22
 
 Chapitre 5
 
@@ -1933,19 +1954,17 @@ Art. 64
 
 Registres admis et données enregistrées
 
-810.305
-
 1 Le promoteur doit enregistrer pour un essai clinique autorisé les données mention-
 
 nées dans l’annexe, 5 ch. 1, dans:
 a.
 
 un registre primaire reconnu par l’Organisation mondiale de la santé
-(OMS)19; ou
+(OMS)23; ou
 
 b.
 
-le registre de la bibliothèque médicale nationale des Etats-Unis d’Amérique20.
+le registre de la bibliothèque médicale nationale des Etats-Unis d’Amérique24.
 
 2 Il enregistre de plus les données mentionnées dans l’annexe 5, ch. 2, formulées
 
@@ -1961,6 +1980,20 @@ Moment de l’enregistrement
 1 L’enregistrement selon l’art. 64 doit être effectué au plus tard avant la réalisation
 
 de l’essai clinique, sous réserve de l’al. 2.
+22
+23
+24
+
+Erratum du 27 déc. 2013 (RO 2013 5579).
+Les registres peuvent être consultés sous www.who.int > programmes and projects >
+clinical trials international registry platform.
+Le registre peut être consulté sous www.clinicaltrials.gov.
+
+27
+
+810.305
+
+Médecine et dignité humaine
 
 2 Les essais cliniques d’un médicament administré pour la première fois à des per-
 
@@ -1984,9 +2017,6 @@ Portail
 garanti par un accès informatique à un registre ou à plusieurs registres (portail).
 2 Le portail permet notamment:
 
-19
-20
-
 a.
 
 de relier les données de la banque de données complémentaire de la Confédération à celles des registres admis visés à l’art. 64, al. 1;
@@ -1995,20 +2025,10 @@ b.
 
 de rechercher des essais cliniques par mot-clé.
 
-Les registres peuvent être consultés sous www.who.int > programmes and projects >
-clinical trials international registry platform.
-Le registre peut être consulté sous www.clinicaltrials.gov.
-
-27
-
-810.305
-
-Médecine et dignité humaine
-
 3 L’exploitation du portail et de la banque de données complémentaire de la Confé-
 
 dération est assurée par le service de coordination selon l’art. 10 de l’ordonnance
-d’organisation concernant la LRH du 20 septembre 201321.
+d’organisation concernant la LRH du 20 septembre 201325.
 
 Chapitre 6
 
@@ -2026,18 +2046,34 @@ Art. 69
 Abrogation d’autres actes
 
 Sont abrogées:
+
+25
+26
+27
+
+28
+
 1.
 
 l’ordonnance du 14 juin 1993 concernant les autorisations de lever le secret
-professionnel en matière de recherche médicale22;
+professionnel en matière de recherche médicale26;
 
 2.
 
-l’ordonnance du 17 octobre 2001 sur les essais cliniques de produits thérapeutiques23;
+l’ordonnance du 17 octobre 2001 sur les essais cliniques de produits thérapeutiques27;
+
+RS 810.308
+[RO 1993 1983]
+[RO 2001 3511, 2004 4037 ch. I 6, 2007 5651 ch. II 3, 2010 1215 annexe 7 4043,
+2012 2777 annexe 5 ch. 4]
+
+O sur les essais cliniques
 
 3.
 
-l’ordonnance du 30 juin 1993 sur les études VIH24.
+810.305
+
+l’ordonnance du 30 juin 1993 sur les études VIH28.
 
 Art. 70
 
@@ -2055,32 +2091,15 @@ transplantation autorisés avant le 1er janvier 2014 sont réputés être des es
 2 Les autres essais cliniques autorisés sont réputés être des essais cliniques de caté-
 
 gorie B.
+
 3 L’autorité qui a autorisé un essai clinique avant le 1er janvier 2014 peut classer un
 essai clinique dans une autre catégorie sur demande. En pareil cas, les obligations en
 matière de responsabilité, de garantie, d’annonces, de rapports et de documentation
 sont régies par le nouveau droit.
-
-21
-22
-23
-24
-
-28
-
-RS 810.308
-[RO 1993 1983]
-[RO 2001 3511, 2004 4037 ch. I 6, 2007 5651 ch. II 3, 2010 1215 annexe 7 4043,
-2012 2777 annexe 5 ch. 4]
-[RO 1993 2294]
-
-O sur les essais cliniques
-
-810.305
-
 4 La commission d’éthique compétente rend une décision selon l’al. 3 en procédure
 
 simplifiée selon l’art. 6 de l’ordonnance d’organisation concernant la LRH du
-20 septembre 201325.
+20 septembre 201329.
 5 L’examen des modifications essentielles est régi par le nouveau droit.
 
 Art. 72
@@ -2104,8 +2123,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2014.
 
-25
+28
+29
 
+[RO 1993 2294]
 RS 810.308
 
 29
@@ -2114,30 +2135,30 @@ RS 810.308
 
 Médecine et dignité humaine
 
-Annexe 126
+Annexe 130
 (art. 3, 5, 19 et 39 à 42)
 
 Règles et classification
 1. Règles relatives à l’intégrité scientifique
 Les principes de base et procédures des Académies suisses des sciences relatives à
 l’intégrité dans la recherche scientifique sont applicables en leur version du 28
-février 200827.
+février 200831.
 
 2. Règles de bonnes pratiques cliniques
 Les règles de bonnes pratiques cliniques suivantes sont applicables:
 
-26
-27
-
-28
-
-29
-
 30
-
 31
 
 32
+
+33
+
+34
+
+35
+
+36
 
 30
 
@@ -2146,14 +2167,14 @@ Les règles de bonnes pratiques cliniques suivantes sont applicables:
 pour les essais cliniques de médicaments et de transplants standardisés, la
 directive de la Conférence internationale sur l’harmonisation relative aux
 bonnes pratiques cliniques, dans sa version du 9 novembre 2016 (directive
-ICH)28;
+ICH)32;
 
 2.
 
 pour les essais cliniques de dispositifs médicaux, les annexes VIII et X de la
-directive 93/42/CEE29 et les annexes 6 et 7 de la directive 90/385/CEE30
-concrétisée par la norme EN ISO 14155: 201131; la définition de
-l’événement indésirable grave (Serious Adverse Event) visé à l’art. 42 est régie par les Guidelines on Medical Devices (MEDDEV 2.7/3) de mai 201532;
+directive 93/42/CEE33 et les annexes 6 et 7 de la directive 90/385/CEE34
+concrétisée par la norme EN ISO 14155: 201135; la définition de
+l’événement indésirable grave (Serious Adverse Event) visé à l’art. 42 est régie par les Guidelines on Medical Devices (MEDDEV 2.7/3) de mai 201536;
 
 Mise à jour selon le ch. I de l’O du DFI du 24 mars 2017 (RO 2017 2439) et le ch. 1 de
 l’annexe à l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
@@ -2192,9 +2213,9 @@ pour les essais cliniques au sens des chapitres 3 et 4 de la présente ordonnanc
 3. Classification internationale des maladies
 La classification internationale des maladies de l’Organisation mondiale de la santé
 (International Classification of Diseases) est applicable en sa version de 2010
-(ICD-10)33. Est déterminant le groupe de maladies défini par un code à trois caractères.
+(ICD-10)37. Est déterminant le groupe de maladies défini par un code à trois caractères.
 
-33
+37
 
 Cette classification peut être obtenue contre paiement ou consultée gratuitement auprès de
 l’Office fédéral de la santé publique, 3003 Berne, ou être consultée sur les sites suivants:
@@ -2232,7 +2253,7 @@ c. 10 millions de francs pour l’ensemble de l’essai clinique.
 O sur les essais cliniques
 
 810.305
-Annexe 334
+Annexe 338
 (art. 24 et 27 à 29)
 
 Documents requis pour la procédure auprès de la commission
@@ -2308,7 +2329,7 @@ notamment en ce qui concerne le financement de l’essai clinique, la rémunéra
 certificat d’assurance ou autre attestation de garantie d’éventuels dommages,
 y compris les accords y relatifs entre le promoteur, ou les tiers qu’il a mandatés, et l’investigateur;
 
-34
+38
 
 Erratum du 27 déc. 2013 (RO 2013 5579).
 
@@ -2559,7 +2580,7 @@ O sur les essais cliniques
 Documents supplémentaires requis pour les essais cliniques de
 produits thérapeutiques susceptibles d’émettre des
 rayonnements ionisants entrant dans la catégorie A et pour les
-examens de sources de rayonnements
+examens de sources de rayonnement
 
 5.1
 
@@ -2569,12 +2590,12 @@ calcul ou une estimation de la dose effective, des doses délivrées aux organes
 5.2
 
 les autorisations nécessaires en vertu de l’art. 28 de la loi du 22 mars 1991
-sur la radioprotection35.
+sur la radioprotection39.
 
 6
 
 Documents supplémentaires requis pour les essais cliniques
-comportant des examens à l’aide de sources de rayonnements et
+comportant des examens à l’aide de sources de rayonnement et
 nécessitant un avis de l’OFSP selon l’art. 28, al. 2
 
 6.1
@@ -2597,10 +2618,10 @@ le nom des personnes responsables de l’utilisation du produit radiopharmaceuti
 
 6.5
 
-les données selon le formulaire de l’OFSP pour les essais cliniques de produits radiopharmaceutiques ou de substances radiomarquées36.
+les données selon le formulaire de l’OFSP pour les essais cliniques de produits radiopharmaceutiques ou de substances radiomarquées40.
 
-35
-36
+39
+40
 
 RS 814.50
 Ce formulaire peut être obtenu auprès de l’Office fédéral de la santé publique, Division de
@@ -2755,14 +2776,14 @@ b. la liste des normes applicables aux dispositifs médicaux et la description d
 c. la documentation et la motivation des éventuels écarts par rapport à la
 norme ISO 14155,
 d. la déclaration, respectivement la libération du fabricant au sens de
-l’annexe VIII de la directive 93/42/CEE37 ou de l’annexe 6 de la directive 90/385/CEE38,
+l’annexe VIII de la directive 93/42/CEE41 ou de l’annexe 6 de la directive 90/385/CEE42,
 e. déclaration de mise à disposition des documents mentionnés dans
 l’annexe VIII de la directive 93/42/CEE ou de l’annexe 6 de la directive
 90/385/CEE,
 
-37
+41
 
-38
+42
 
 Directive 93/42/CEE du Conseil du 14 juin 1993 relative aux dispositifs médicaux,
 JO L 169 du 12.7.1993, p. 1; modifiée en dernier lieu par la directive 2007/47/CEE,
@@ -2854,11 +2875,11 @@ calcul ou une estimation de la dose effective, des doses délivrées aux organes
 5.2
 
 les autorisations nécessaires en vertu de l’art. 28 de la loi du 22 mars 1991
-sur la radioprotection39;
+sur la radioprotection43;
 
 5.3
 
-pour les produits thérapeutiques qui contiennent des sources de rayonnements:
+pour les produits thérapeutiques qui contiennent des sources radioactives44:
 a. les données relatives aux propriétés radiopharmaceutiques, notamment
 la pharmacocinétique, la qualité, la stabilité, la pureté radiochimique et
 l’unité d’activité du radionucléide,
@@ -2869,7 +2890,7 @@ des personnes responsables et des informations sur leurs qualifications
 professionnelles,
 d. les noms des personnes responsables de l’utilisation du produit radiopharmaceutique sur l’être humain et des informations sur leurs qualifications professionnelles,
 e. les données selon le formulaire de l’OFSP pour les essais cliniques de
-produits radiopharmaceutiques ou de substances radiomarquées40.
+produits radiopharmaceutiques ou de substances radiomarquées45.
 
 6
 
@@ -2903,10 +2924,12 @@ documentation du respect des devoirs de diligence, en particulier la déterminat
 
 documentation de la conformité à l’étiquetage correct;
 
-39
-40
+43
+44
+45
 
 RS 814.50
+Nouvelle expression selon le ch. 6 de l’annexe 11 à l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le 1er janv. 2018 (RO 2017 4261).
 Ce formulaire peut être obtenu auprès de l’Office fédéral de la santé publique, Division de
 la radioprotection, 3003 Berne, ou être consulté auprès de l’office à l’adresse suivante:
 www.bag.admin.ch > Thèmes > Rayonnement, radioactivité et son > Publications.
@@ -2944,13 +2967,13 @@ Annexe 5
 Contenu du registre
 1. Données à inscrire dans un registre
 Les données correspondant à la série minimale de données fixée par l’OMS dans la
-version 1.2.141 doivent être inscrites dans un registre selon l’art. 64, al. 1.
+version 1.2.146 doivent être inscrites dans un registre selon l’art. 64, al. 1.
 
 2. Données à enregistrer dans la banque de données complémentaire
 Les données suivantes, rédigées dans une langue nationale, doivent être enregistrées
 dans la banque de données complémentaire visée à l’art. 64, al. 2:
 
-41
+46
 
 a.
 
@@ -2981,9 +3004,8 @@ les lieux de réalisation.
 
 La série minimale de données peut être consultée gratuitement auprès de l’Office fédéral
 de la santé publique, 3003 Berne, ou sur les sites suivants: www.bag.admin.ch > Thèmes
-> Maladies et médecine > Recherche sur l’être humain et www.who.int >
-Programmes and projects > Clinical trial international registry platform > Registry
-network.
+> Maladies et médecine > Recherche sur l’être humain et www.who.int > Programmes
+and projects > Clinical trial international registry platform > Registry network.
 
 43
 
@@ -2995,9 +3017,9 @@ Annexe 6
 (art. 70)
 
 Modification d’autres actes
-…42
+…47
 
-42
+47
 
 44
 
