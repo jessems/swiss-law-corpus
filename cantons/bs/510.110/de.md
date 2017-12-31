@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.110"
 title: "Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/180670/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/180673/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32082"
 format: "pdf"
 ---
@@ -14,14 +14,14 @@ Polizeiverordnung
 510.110
 
 Verordnung betreffend die Kantonspolizei des Kantons BaselStadt 1) (Polizeiverordnung, PolV)
-Vom 3. Juni 1997 (Stand 1. Juli 2016)
+Vom 3. Juni 1997 (Stand 1. Januar 2018)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf die §§ 63 Abs. 4, 67 Abs. 2, 71 Abs. 4 und 72 Abs. 1 des
 Gesetzes betreffend die Kantonspolizei des Kantons Basel-Stadt (Polizeigesetz, PolG) vom 13. November 1996 2),
 beschliesst:
 
 I. Organisation und Dienstrecht
-§ 1.
+§ 1
 
 Zivilpersonal mit polizeilichen Befugnissen
 
@@ -32,7 +32,7 @@ Die mit der Rheinpolizei sowie der Jagd- und Tierpolizei betrauten
 Personen sind befugt, die nötigen Anordnungen zu treffen und entsprechende Kontrollen durchzuführen.
 1
 
-§ 1a. 3)
+§ 1a 3)
 
 Zuständige Polizeiorgane zur Erhebung von Ordnungsbussen
 
@@ -59,7 +59,7 @@ SR 812.121
 1
 
 510.110
-§ 2.
+§ 2
 
 Polizei
 
@@ -73,7 +73,7 @@ Die Vorsteherin oder der Vorsteher des zuständigen Departementes
 entscheidet über die Aufnahme von Polizeibeamtinnen und Polizeibeamten in das Polizeikorps.
 1
 
-§ 3.
+§ 3
 
 Wohnsitzpflicht
 
@@ -85,7 +85,7 @@ Minuten erreicht werden kann.
 Für Pikettdienstleistende können weitere Auflagen festgelegt werden.
 1
 
-§ 4.
+§ 4
 
 Pflichten ausser Dienst
 
@@ -108,7 +108,7 @@ zur Unterstützung im Dienst befindlicher Polizeibeamtinnen
 oder Polizeibeamten, welche Hilfe benötigen.
 1
 
-§ 5.
+§ 5
 
 Kein Anspruch auf Beförderung
 
@@ -119,7 +119,7 @@ Ein Ausbildungskurs gilt als bestanden, wenn die vorgeschriebenen
 Prüfungen erfolgreich abgelegt wurden.
 1
 
-§ 6.
+§ 6
 
 Probezeit und Lohnzahlung bei Entlassung oder Austritt
 aus der Grundausbildung
@@ -135,16 +135,16 @@ dem Tag des Austritts.
 
 Polizeiverordnung
 
-§ 7.
+§ 7
 1
 
 510.110
 
 Erstattung der Ausbildungskosten
 
-Die maximale Rückerstattungssumme beträgt 20'000 Franken.
+Die maximale Rückerstattungssumme beträgt 30'000 Franken. 6)
 
-§ 8.
+§ 8
 
 Bewaffnung
 
@@ -152,7 +152,7 @@ Die Kantonspolizei bestimmt, wann der Dienst von Polizeibeamtinnen und Polizeibe
 1
 
 II. Polizeiliche Massnahmen und polizeilicher Zwang
-§ 9.
+§ 9
 
 Kennzeichnung
 
@@ -164,7 +164,7 @@ individualisierende Kennzeichnung getragen.
 Der geführte Einsatz von Sondereinheiten erfolgt ohne Namensschild und ohne individualisierende Kennzeichnung.
 1
 
-§ 10.
+§ 10
 
 Vernichtung erkennungsdienstlicher Unterlagen
 
@@ -183,7 +183,7 @@ Landesverweisung oder Einreisesperre entfallen ist;
 nachdem der Grund für die erkennungsdienstliche Behandlung entfallen ist und diese auf einer anderen Rechtsgrundlage beruhte.
 1
 
-§ 11.
+§ 11
 
 Einsatzmittel
 
@@ -192,17 +192,21 @@ als Schusswaffen im Sinne von § 48 des Polizeigesetzes; ihre Verwendung erfolgt
 (§ 46 PolG).
 1
 
-§ 12.
+§ 12
 
 Sicherstellung von Tieren
 
 Die §§ 52–56 des Polizeigesetzes finden sinngemäss auch auf die Sicherstellung von Tieren Anwendung.
 1
 
+6)
+
+Fassung vom 22. August 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017)
+
 3
 
 510.110
-§ 13.
+§ 13
 
 Polizei
 
@@ -211,7 +215,7 @@ Publikation
 Kann die berechtigte Person nicht erreicht werden, wird die Abholungsaufforderung mit Androhung der Verwertungsfolge im Kantonsblatt publiziert.
 1
 
-§ 13a. 6)
+§ 13a 7)
 
 Kaution
 
@@ -221,7 +225,7 @@ Wohnsitz in der Schweiz hat.
 1
 
 III. Rechte und Pflichten Privater
-§ 14.
+§ 14
 
 Privatdetektivin/Privatdetektiv
 
@@ -229,7 +233,7 @@ Als Privatdetektivin oder Privatdetektiv ist tätig, wer gewerbsmässig
 Ermittlungen aller Art anstellt.
 1
 
-§ 15.
+§ 15
 
 Dienstleistungen im Sicherheitsbereich
 
@@ -243,7 +247,7 @@ Die Mindesthaftungssumme der Haftpflichtversicherung beträgt drei
 Millionen Franken, beim bewaffneten Schutz von Personen fünf Millionen Franken.
 1
 
-§ 16.
+§ 16
 
 Uniformen und ähnliche Erkennungszeichen
 
@@ -253,12 +257,12 @@ oder Schriftzüge zu verwenden, die denjenigen der Kantonspolizei
 ähnlich sehen.
 1
 
-§ 17.
+§ 17
 
 Private Alarmanlagen
 
 Die Berechtigung für eine Aufschaltung ins Alarmsystem der
-Kantonspolizei setzt voraus, dass: 7)
+Kantonspolizei setzt voraus, dass: 8)
 1.
 das Schutzobjekt höchste Werte materieller oder ideeller Art
 vereinigt;
@@ -266,8 +270,8 @@ vereinigt;
 die Kantonspolizei über ausreichende personelle Einsatzmöglichkeiten verfügt;
 1
 
-6)
 7)
+8)
 
 4
 
@@ -283,20 +287,19 @@ Polizeiverordnung
 
 die Empfangsanlage genügende Kapazität aufweist; Objekte
 mit hohem Gefährdungsgrad haben Priorität;
-4. 8)
+4. 9)
 ein Alarmeinsatzdispositiv erarbeitet wird, das den polizeitaktischen Gegebenheiten Rechnung trägt;
-5. 9)
-...
+5. 10) ...
 6.
 die Alarme still erfolgen; Ausnahmen können bewilligt werden:
 a)
 wenn die Alarmierung zur Kantonspolizei gestört
-ist, 10)
+ist, 11)
 b)
 für abgelegene Objekte mit langer Anfahrtszeit,
 c)
 für speziell gefährdete Objekte, um die Aufmerksamkeit von Passanten zu erhöhen;
-7. 11) der Zutritt grundsätzlich durch eine Kontaktperson, welche
+7. 12) der Zutritt grundsätzlich durch eine Kontaktperson, welche
 mit den örtlichen Gegebenheiten und spezifischen Eigenheiten vertraut ist, innerhalb von 15 Minuten gewährleistet werden kann.
 8.
 zwischen den verschiedenen Alarmursachen:
@@ -314,8 +317,8 @@ Gebührenansatz progressiv ausgestaltet werden.
 3
 Die Gebühren sind in § 18 (Gebühren) aufgeführt.
 
-IIIbis. Unterstützung 12)
-§ 17a. 13)
+IIIbis. Unterstützung 13)
+§ 17a 14)
 
 Unterstützung Polizeivereine
 
@@ -329,20 +332,20 @@ Dienstvorschrift.
 
 § 17 Abs. 1 Ziff. 4 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22. 5.
 2011).
-9)
+10)
 § 17 Abs. 1 Ziff. 5 aufgehoben durch RRB vom 17. 5. 2011 (wirksam seit 22. 5.
 2011).
-10)
+11)
 Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
 -ziffern.
-11)
+12)
 § 17 Abs. 1 Ziff. 7 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22. 5.
 2011).
-12)
-Titel IIIbis eingefügt durch RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
 13)
+Titel IIIbis eingefügt durch RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
+14)
 § 17a eingefügt durch RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
-8)
+9)
 
 5
 
@@ -351,7 +354,7 @@ Titel IIIbis eingefügt durch RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
 Polizei
 
 IV. Kostenersatz
-§ 17b. 14)
+§ 17b 15)
 
 Tarif für Polizeieinsätze
 
@@ -376,17 +379,17 @@ Dieser Tarif wie auch die indexierte Anpassung gelten ebenso
 für allfällig pauschalierte Beträge in § 18.
 1
 
-§ 18.
+§ 18
 
-Gebühren und Aufwendungsersatz 15)
+Gebühren und Aufwendungsersatz 16)
 
 Die Kantonspolizei erhebt in der Regel die folgenden polizeilichen
 Gebühren:
 1.
 Abgabe von Adressen von Inhaberinnen oder Inhabern polizeilicher Bewilligungen: CHF 1 pro Adresse, mindestens aber
 CHF 30;
-2. 16) Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen in § 14 b der Verordnung zum Verwaltungsgebührengesetz.
-3. 17)
+2. 17) Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen in § 14 b der Verordnung zum Verwaltungsgebührengesetz.
+3. 18)
 a)
 Abschuss-, Schiess-, Spreng- und Feuerwerkbewilligungen (§ 93 ÜStG): CHF 30 bis 400, je nach Aufwand;
 b)
@@ -404,12 +407,12 @@ CHF 30 bis 400, je nach Aufwand;
 § 18 Titel in der Fassung des RRB vom 3. 8. 1999 (wirksam seit 8. 8. 1999).
 § 18 Abs. 1 Ziff. 2 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14.
 12. 2006).
-17)
+18)
 § 18 Abs. 1 Ziff. 3 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22. 5.
 2011).
-14)
 15)
 16)
+17)
 
 6
 
@@ -418,13 +421,13 @@ Polizeiverordnung
 e)
 f)
 
-4. 18)
+4. 19)
 
 a)
 b)
 c)
 
-5. 19)
+5. 20)
 
 a)
 aa)
@@ -436,9 +439,9 @@ b)
 c)
 d)
 
-18)
-
 19)
+
+20)
 
 510.110
 Bewilligung für Dienstleistungen im Sicherheitsbereich (§ 62 Abs. 5 PolG): CHF 300 bis 500, je nach
@@ -481,9 +484,9 @@ Polizei
 
 da)
 
-6. 20)
+6. 21)
 
-7. 21)
+7. 22)
 
 beeinträchtigte Personen, welche für medizinische
 Abklärungen des Rauschzustandes (z. Bsp. durch Sanität, Ärztinnen und Ärzte oder Spitäler) polizeilich
@@ -522,9 +525,9 @@ a)
 
 b)
 
-20)
-
 21)
+
+22)
 
 8
 
@@ -546,7 +549,7 @@ ba)
 bb)
 
 bc)
-8. 22)
+8. 23)
 
 Messeveranstaltungen der MCH Messe Schweiz (Basel) AG sowie der MCH Group AG erhalten eine
 Kostenreduktion von maximal 50%. Der Umfang der
@@ -574,10 +577,10 @@ Für verkehrspolizeiliche Leistungen gelten die in der Strassenverkehrsordnung a
 Der Regierungsrat kann bei der Festsetzung der Kosten für die allgemeinen staatlichen Dienstleistungen ausnahmsweise von den Ansätzen gemäss Abs. 1 Ziff. 7 lit. a und b hiervor abweichen und über Gesuche um Ermässigung oder Erlass entscheiden. Dieser Entscheid
 steht der Departementsvorsteherin oder dem Departementsvorsteher
 zu, sofern ausserhalb des Justiz- und Sicherheitsdepartements keine
-oder nur geringe Kosten anfallen. 23)
+oder nur geringe Kosten anfallen. 24)
 
 V. Schlussbestimmungen
-§ 19.
+§ 19
 1
 
 Aufhebung bisherigen Rechts
@@ -597,24 +600,24 @@ Verordnung betreffend die Privatdetektive vom 9. Januar
 
 § 18 Abs. 1 Ziff. 8 (eingefügt durch RRB vom 20. 11. 2001) in der Fassung des
 RRB vom 22. 11. 2005 (wirksam seit 4. 12. 2005).
-23)
+24)
 § 18 Abs. 3 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
-22)
+23)
 
 9
 
 510.110
-§ 20.
+§ 20
 
 Polizei
 
 Wirksamkeit
 
 Diese Verordnung ist zu publizieren; sie wird auf den 1. Juli 1997
-wirksam. 24)
+wirksam. 25)
 1
 
-24)
+25)
 
 § 20: § 9 infolge staatsrechtlicher Beschwerde gleichzeitig mit § 33 des Polizeigesetzes auf den 1. 7. 1999 wirksam erklärt.
 
