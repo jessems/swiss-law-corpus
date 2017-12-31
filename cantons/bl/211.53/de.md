@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.53"
 title: "Kantonale Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2012-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/211.53/versions/2028/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/211.53/versions/2605/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2897"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Kantonale Verordnung über die amtliche Vermessung
 
 (KVAV)
 
-Vom 12.06.2012 (Stand 01.07.2012)
+Vom 12.06.2012 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Absatz 2 der Kantonsverfassung vom 17. Mai 1984[^1],
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
 
 beschliesst:
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung vollzieht:
 
-- a. Das Schweizerische Zivilgesetzbuch (ZGB) vom 10. Dezember 1907[^2];
+- a. das Schweizerische Zivilgesetzbuch (ZGB) vom 10. Dezember 1907[^2];
 - b. das Bundesgesetz vom 5. Oktober 2007[^3] über Geoinformation (GeoIG);
 - c. die Verordnung vom 18. November 1992[^4] über die amtliche Vermessung (VAV);
 - d. die Technische Verordnung vom 10. Juni 1994[^5] über die amtliche Vermessung (TVAV);
@@ -77,8 +77,8 @@ beschliesst:
 <sup>1</sup> Das Datenmodell der amtlichen Vermessung des Bundes wird durch folgende kantonale Mehranforderungen erweitert:
 
 - a. Informationsebene «öffentliche Wegrechte»;
-- b. Informationsebene «Baulinien»;
-- c. Informationsebene «Waldgrenzen in Bauzonen».
+- b. \* …
+- c. \* …
 
 <sup>2</sup> Die kantonale Vermessungsaufsicht legt weitere Unterteilungen der Objekte und zusätzliche Attribute zu Objekten des Datenmodells fest.
 
@@ -432,7 +432,7 @@ beschliesst:
 
 <sup>1</sup> Sämtliche bei Ersterhebungen, Erneuerungen oder periodischen Nachführungen vertraglich nicht vorgesehene Zusatzarbeiten legt die Unternehmerin oder der Unternehmer der kantonalen Vermessungsaufsicht zur Bewilligung vor.
 
-<sup>2</sup> Übersteigen die Mehrkosten 10% der vertraglich festgelegten Unternehmerkosten, setzt die kantonale Vermessungsaufsicht die Eidgenössischen Vermessungsdirektion und die Gemeinde davon in Kenntnis.
+<sup>2</sup> Übersteigen die Mehrkosten 10 % der vertraglich festgelegten Unternehmerkosten, setzt die kantonale Vermessungsaufsicht die Eidgenössischen Vermessungsdirektion und die Gemeinde davon in Kenntnis.
 
 ###### § 43 Grundbuchfläche
 
@@ -458,8 +458,8 @@ beschliesst:
 
 <sup>1</sup> Aufgehoben werden:
 
-- a. Die kantonale Vermessungsverordnung vom 12. Dezember 1995[^7];
-- b. Die Verordnung vom 4. Dezember 2007[^8] über die Nachführung der amtlichen Vermessung durch eine patentierte Ingenieur-Geometerin oder einen patentierten Ingenieur-Geometer (Nachführungsverordnung).
+- a. die kantonale Vermessungsverordnung vom 12. Dezember 1995[^7];
+- b. die Verordnung vom 4. Dezember 2007[^8] über die Nachführung der amtlichen Vermessung durch eine patentierte Ingenieur-Geometerin oder einen patentierten Ingenieur-Geometer (Nachführungsverordnung).
 
 ###### § 48 Inkrafttreten
 
@@ -472,18 +472,22 @@ GS 37.0925
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 12.06.2012 | 01.07.2012 | Erlass | Erstfassung | GS 37.0925 |
+| 12.12.2017 | 01.01.2018 | § 6 Abs. 1, Bst. b. | aufgehoben | GS 2017.074 |
+| 12.12.2017 | 01.01.2018 | § 6 Abs. 1, Bst. c. | aufgehoben | GS 2017.074 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 12.06.2012 | 01.07.2012 | Erstfassung | GS 37.0925 |
+| § 6 Abs. 1, Bst. b. | 12.12.2017 | 01.01.2018 | aufgehoben | GS 2017.074 |
+| § 6 Abs. 1, Bst. c. | 12.12.2017 | 01.01.2018 | aufgehoben | GS 2017.074 |
 
-[^1]: GS 29.276, SGS 100
+[^1]: SGS 100
 [^2]: SR 210
 [^3]: SR 510.62
 [^4]: SR 211.432.2
 [^5]: SR 211.432.21
-[^6]: GS 36.153, SGS 211
-[^7]: GS 32.353, SGS 211.53
-[^8]: GS 36.411, SGS 211.54
+[^6]: SGS 211
+[^7]: GS 32.353
+[^8]: GS 36.411
