@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TG"
 number: "413.141"
-title: "Verordnung des Regierungsrates über die Rechtsstellung der Lehrpersonen an den Berufs- und Mittelschulen"
+title: "Verordnung des Regierungsrates über die Rechtsstellung der Lehrpersonen an den Berufsfach- und Mittelschulen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/89407/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/89415/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18051"
 format: "pdf"
 ---
@@ -12,8 +12,9 @@ format: "pdf"
 413.141
 
 Verordnung des Regierungsrates über die Rechtsstellung
-der Lehrpersonen an den Berufs- und Mittelschulen *
-vom 2. März 2004 (Stand 1. Januar 2016)
+der Lehrpersonen an den Berufsfach- und Mittelschulen *
+(RSV BM)
+vom 2. März 2004 (Stand 1. Januar 2018)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -23,7 +24,8 @@ oder Rektorinnen sowie Prorektoren oder Prorektorinnen unterstehen dieser Verord
 Weiterbildung und höherer Berufsbildung sowie für Praxislehrpersonen gelten je
 nach Ausgestaltung des Anstellungsverhältnisses die Bestimmungen dieser Verordnung oder des Obligationenrechts1). *
 2 Als Berufsfachschullehrperson gilt, wer an einer öffentlichen Berufsfachschule in
-einem Brückenangebot oder in Bildungsgängen der Grundbildung, der Berufsmaturität oder der höheren Fachschule in selbstverantwortlicher Weise unterrichtet. *
+Bildungsgängen der beruflichen Grundbildung, der Berufsmaturität oder der höheren Fachschule Pflege sowie in einem Brückenangebot oder dem niederschwelligen
+Ausbildungsangebot in selbstverantwortlicher Weise unterrichtet. *
 3 Als Mittelschullehrperson gilt, wer an einer öffentlichen Mittelschule in selbstverantwortlicher Weise unterrichtet. *
 4 Lehrpersonen am Bildungs- und Beratungszentrum Arenenberg ohne oder nur mit
 einem geringen landwirtschaftlichen Beratungsauftrag unterstehen der vorliegenden
@@ -35,12 +37,7 @@ Ergänzendes Recht
 1.
 Abgangsentschädigung gemäss § 27;
 1a. * Mehrfachanstellungen gemäss § 4a;
-2.
-Einvernehmliche Auflösung gemäss § 29;
-3.
-Untertitel Schutz der Persönlichkeit gemäss den §§ 35, 36;
-4.
-Untertitel Datenschutz gemäss den §§ 37, 38;
+1b. * Sozialplan gemäss § 28;
 1)
 2)
 
@@ -53,8 +50,14 @@ SR 220
 
 413.141
 
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
 
+2.
+Einvernehmliche Auflösung gemäss § 29;
+3.
+Untertitel Schutz der Persönlichkeit gemäss den §§ 35, 36;
+4.
+Untertitel Datenschutz gemäss den §§ 37, 38;
 5.
 Untertitel Personalvorsorge gemäss den §§ 40, 41;
 6.
@@ -66,10 +69,7 @@ Untertitel Nebenbeschäftigungen, öffentliche Ämter gemäss den §§ 74, 75;
 Amtsgeheimnis § 76 Absätze 1 bis 4;
 10. Verbot zur Annahme von Geschenken und anderen Vorteilen gemäss § 78;
 11. Meldepflicht gemäss § 79.
-2 Für Lehrpersonen der Höheren Fachschule des Bildungszentrums für Gesundheit
-und Soziales gelten in Abweichung zu dieser Verordnung die §§ 42 bis 46, 65 bis 67
-und 70 bis 72 der Verordnung des Regierungsrates über die Rechtsstellung des
-Staatspersonals. *
+2 … *
 3 … *
 4 Im Übrigen sind die Bestimmungen der Verordnung über die Rechtsstellung des
 Staatspersonals nicht anwendbar. *
@@ -85,30 +85,27 @@ Hauptlehrperson
 1 Als Hauptlehrperson kann eingesetzt werden, wer über die folgenden Voraussetzungen verfügt: *
 1.
 Lehrerfahrung;
-2.
-ein Lizenziat, ein gleichwertiges Diplom oder eine abgeschlossene Ausbildung für bestimmte Funktionen;
-3.
-in der Regel das Diplom für das höhere Lehramt oder einen gleichwertigen
-Ausweis.
-2 Das Amt entscheidet über die Anerkennung von Ausbildung oder Ausweis.
+2. * ein anerkanntes Lehrdiplom für den Einsatz auf der entsprechenden Stufe;
+3. * einen Beschäftigungsgrad von in der Regel mindestens 50 %.
+2 Das Amt entscheidet über die Anerkennung des Lehrdiploms sowie über Ausnahmen von Absatz 1. *
 
 2
 
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
 
 413.141
 
 § 5
 Berufsschullehrbeauftragte
-1 Lehrbeauftragte 2 haben sich über ein Patent für Lehrpersonen oder über ein abge schlossenes akademisches Studium oder Fachstudium, eine Berufs- oder Höhere
-Fachprüfung auszuweisen. *
-2 Das Amt kann ausnahmsweise den Einsatz von Personen als Lehrbeauftragte 1 zulassen, die den Anforderungen gemäss Absatz 1 nicht entsprechen.
+1 Lehrpersonen mit wenig Unterrichtserfahrung oder ohne anerkanntes Lehrdiplom
+für den Einsatz auf der entsprechenden Stufe werden als Lehrbeauftragte 1 angestellt. Über Ausnahmen befindet das Amt im Einzelfall. *
+2 Lehrbeauftragte 2 verfügen über Unterrichtserfahrung sowie ein anerkanntes Lehrdiplom für den Einsatz auf der entsprechenden Stufe. *
 § 6
 Mittelschullehrbeauftragte
-1 Lehrbeauftragte 2 verfügen über eine abgeschlossene akademische Ausbildung
-oder Fachausbildung und Berufserfahrung an einer Mittelschule.
-2 Lehrbeauftragte 1 verfügen in der Regel über eine abgeschlossene akademische
-Ausbildung oder Fachausbildung. Über Ausnahmen befindet das Amt im Einzelfall.
+1 Lehrbeauftragte 1 verfügen in der Regel über eine abgeschlossene akademische
+Ausbildung oder Fachausbildung. Über Ausnahmen befindet das Amt im Einzelfall. *
+2 Lehrbeauftragte 2 verfügen über eine abgeschlossene akademische Ausbildung
+oder Fachausbildung und Berufserfahrung an einer Mittelschule. *
 § 7
 Stellvertretungen
 1 Ist eine Lehrperson verhindert, ihre Aufgabe zu erfüllen, setzt der Rektor oder die
@@ -132,7 +129,7 @@ Ausnahmen bewilligt werden.
 
 413.141
 
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
 
 2. Entstehung des Arbeitsverhältnisses
 § 9
@@ -159,12 +156,9 @@ im Voraus dem zuständigen Amt vor, das die Anstellungsvoraussetzungen prüft un
 die Besoldungseinstufung festlegt. Ausgenommen sind die Entscheide für Stellvertretungen.
 § 13
 Anstellung Hauptlehrpersonen
-1 Hauptlehrpersonen werden in der Regel unbefristet angestellt. *
-§ 14
-Anstellung Lehrbeauftragte
-1 Lehrbeauftragte im Berufsschulbereich werden in der Regel für ein Schuljahr angestellt, wobei der Beschäftigungsumfang für jedes Semester individuell festgelegt
-wird.
-2 Lehrbeauftragte 1 im Mittelschulbereich werden semesterweise angestellt. Die Anstellung kann um höchstens drei Semester verlängert werden.
+1 Hauptlehrpersonen werden unbefristet angestellt. *
+2 Eine Anstellung als Hauptlehrperson setzt in der Regel ein erfolgreich durchlaufenes Qualifikationsverfahren einer Schule voraus. *
+
 1)
 2)
 
@@ -173,28 +167,27 @@ wird.
 170.1
 SR 220
 
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
 
 413.141
 
-Lehrbeauftragte 2 im Mittelschulbereich werden semesterweise angestellt, verbunden mit einer Absichtserklärung über die Weiterbeschäftigung während mindestens
-einem Jahr.
-4 Nach vier Jahren ununterbrochener Anstellung als Lehrbeauftragte an einer Berufsoder Mittelschule kann in begründeten Fällen eine unbefristete Anstellung vorgenommen werden.
-3
+§ 14
+Anstellung Lehrbeauftragte
+1 Lehrbeauftragte 1 im Berufsfachschulbereich werden in der Regel für ein Schuljahr
+angestellt, wobei der Beschäftigungsumfang für jedes Semester individuell festgelegt wird. Lehrbeauftragte 2 im Berufsfachschulbereich werden semesterweise angestellt. *
+2 Lehrbeauftragte im Mittelschulbereich werden semesterweise angestellt. Anstellungen als Lehrbeauftragte 1 können um höchstens drei Semester verlängert werden. *
+3 … *
+4 Nach vier Jahren ununterbrochener Anstellung als Lehrbeauftragte oder Lehrbeauftragter kann eine unbefristete Anstellung vorgenommen werden. *
+§ 15 *
 
-§ 15
-Berufseinführung für Berufsfachschullehrpersonen *
-1 Neu eingestellte Lehrpersonen durchlaufen eine obligatorische Berufseinführung
-von einem bis höchstens fünf Jahren. Erfahrene Lehrpersonen können davon ausgenommen werden. *
-2 Während der Zeit der Berufseinführung werden die Lehrpersonen ein Lohnband
-tiefer besoldet und durch eine Mentoratsperson betreut. *
-3 Das Departement erlässt ergänzende Richtlinien.
+…*
+
 § 16
-Berufseinführung für Mittelschullehrpersonen
+Berufseinführung *
 1 Neu eingestellte Lehrpersonen durchlaufen eine obligatorische Berufseinführung.
 Davon ausgenommen werden können erfahrene Lehrpersonen, die bereits an einer
 anderen Schule unterrichtet haben. *
-2 Das Departement erlässt die notwendigen Richtlinien.
+2 … *
 § 17
 Beginn
 1 Hält der Anstellungsentscheid nichts anderes fest oder ergibt sich nichts anderes
@@ -210,7 +203,8 @@ mit Fristablauf bei einer befristeten Anstellung;
 mit Ablauf der maximalen Lohnfortzahlung infolge von Unfall oder Krankheit
 im Sinne von § 20 der Verordnung des Grossen Rates über die Besoldung des
 Staatspersonals1) unter Beachtung der Wiederherstellung;
-
+3.
+bei voraussichtlich andauernder voller oder teilweiser Arbeitsunfähigkeit aufgrund von Krankheit oder Unfall in der Regel auf Ende des Semesters, in welchem das 64. Altersjahr vollendet wurde, sofern während eines Jahres Leistungen zufolge Krankheit oder Unfall ausbezahlt wurden;
 1)
 
 177.22
@@ -218,20 +212,17 @@ Staatspersonals1) unter Beachtung der Wiederherstellung;
 5
 
 413.141
-3.
-
-4.
+4. *
 5.
 6.
 7.
 8. *
 9. *
 
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
 
-bei voraussichtlich andauernder voller oder teilweiser Arbeitsunfähigkeit aufgrund von Krankheit oder Unfall in der Regel auf Ende des Semesters, in welchem das 64. Altersjahr vollendet wurde, sofern während eines Jahres Leistungen zufolge Krankheit oder Unfall ausbezahlt wurden;
-mit Ablauf des Semesters, während welchem das 65. Altersjahr vollendet wurde; es kann ausnahmsweise weitergeführt werden, wenn dies im Interesse der
-Schule liegt, wobei es zu befristen ist;
+mit Ablauf des Semesters, während welchem das 65. Altersjahr vollendet wurde; es kann weitergeführt werden, wenn dies im Interesse der Schule liegt,
+wobei es zu befristen ist;
 bei gegenseitiger Absprache mit dem vereinbarten Termin;
 bei ordentlicher Kündigung mit dem Eintritt des gesetzlich vorgesehenen oder
 vereinbarten Termins;
@@ -250,7 +241,7 @@ werden. Bei Wiedererlangung der Arbeitsfähigkeit ist diesfalls der Mitarbeiteri
 oder dem Mitarbeiter nach Möglichkeit eine andere, zumutbare Stelle zuzuweisen. *
 § 20
 Altersrücktritt
-1 Die Lehrperson hat das Recht, zwischen dem vollendeten 60. Altersjahr und dem
+1 Die Lehrperson hat das Recht, zwischen dem vollendeten 58. Altersjahr und dem
 vollendeten 65. Altersjahr zurückzutreten. Die Altersleistungen richten sich nach
 dem Reglement der Pensionskasse, welcher die Lehrperson angeschlossen ist. *
 2 Die Erklärung des Altersrücktrittes erfolgt in Form einer Kündigung und unter Beachtung der Kündigungsfristen.
@@ -265,7 +256,7 @@ Anspruch auf berufliche Beratung durch den Kanton.
 
 6
 
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
 
 413.141
 
@@ -317,7 +308,7 @@ SR 151.1
 
 413.141
 
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
 
 § 25
 Fristlose Kündigung
@@ -354,7 +345,7 @@ die rechtzeitige Kündigung auf ein Semesterende verhindert hat.
 
 8
 
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
 
 413.141
 
@@ -392,14 +383,14 @@ Schule liegender Weiterbildung. *
 
 413.141
 
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
 
 § 31
 Bildungssemester
 1 Das Departement kann einer Lehrperson auf Gesuch hin unter folgenden Voraussetzungen ein einmalig besoldetes Bildungssemester gewähren: *
 1. * sie muss mindestens zehn Jahre mit einem durchschnittlichen Pensum von wenigstens 50 % als Hauptlehrperson an einer kantonalen Schule unterrichtet haben, davon die letzten fünf Jahre ohne Unterbruch und unmittelbar vor dem
-Urlaub; nach einer Tätigkeit in einer thurgauischen Schulleitung kann von den
-letzten beiden Voraussetzungen abgesehen werden;
+Bildungssemester; nach einer Tätigkeit in einer thurgauischen Schulleitung
+kann von den letzten beiden Voraussetzungen abgesehen werden;
 2.
 sie muss den Nachweis erbringen, dass sie sich schon bisher ausreichend in
 der unterrichtsfreien Zeit fortgebildet hat;
@@ -420,8 +411,7 @@ Pädagogische Hochschule Thurgau und das Verfahren. *
 § 32
 Finanzierung und Rückzahlung
 1 Die Besoldung richtet sich nach dem durchschnittlichen Beschäftigungsgrad als
-Hauptlehrperson während der letzten zehn geleisteten Unterrichtsjahre vor dem Bildungssemester. Funktionszuschläge werden nicht berücksichtigt. Die Spesen für das
-Bildungssemester trägt die Lehrperson. *
+Hauptlehrperson während der letzten zehn geleisteten Unterrichtsjahre vor dem Bildungssemester. Die Spesen für das Bildungssemester trägt die Lehrperson. *
 2 Für die Rückzahlung gilt § 47 sinngemäss.
 § 33
 Urlaub aus persönlichen und familiären Gründen
@@ -437,21 +427,21 @@ Hochzeit eines eignen Kindes oder Stiefkindes
 3.
 Geburt eines eigenen Kindes
 2 Tage
+4.
+Adoption eines Kindes
+2 Tage
 
 10
 
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
 
 413.141
 
-4.
 5.
 6.
 7.
 8.
 
-Adoption eines Kindes
-2 Tage
 Wohnungswechsel
 1 Tag
 Orientierungstag über Militär-, Schutz- und Zivildienst
@@ -502,16 +492,19 @@ Rektor oder die Rektorin im Einverständnis mit der Lehrerin den Beginn des
 Schwangerschaftsurlaubs zur Abgleichung mit dem Schulferienbeginn oder -ende
 um höchstens zwei Wochen vorverlegen oder um eine Woche Richtung Niederkunftstermin verschieben.
 3 Unterrichtsfreie Zeit, Ausfälle wegen Krankheit oder Unfall, Urlaube sowie Feierund Ruhetage führen nicht zu einer Unterbrechung des Schwangerschafts- und Mutterschaftsurlaubs und geben keinen Anspruch auf Abgeltung oder Nachgewährung.
+4 Im Übrigen richten sich Schwangerschafts- und Mutterschaftsurlaub nach der Besoldungsverordnung des Grossen Rates1) und der Verordnung des Regierungsrates
+zur Besoldungsverordnung2).
+1)
+2)
+
+177.22
+177.223
 
 11
 
 413.141
 
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
-
-Im Übrigen richten sich Schwangerschafts- und Mutterschaftsurlaub nach der Besoldungsverordnung des Grossen Rates1) und der Verordnung des Regierungsrates
-zur Besoldungsverordnung2).
-4
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
 
 § 34
 Altersentlastung
@@ -541,28 +534,23 @@ Voraus über grundlegende Veränderungen, Entscheide und Massnahmen im Bereich
 des Personalrechts, die sich auf grosse Teile von ihr oder ihre Gesamtheit auswirken.
 2 Über inhaltliche Belange personalrechtlicher Verfahren muss nicht informiert werden.
 3 Die Information erfolgt über die Rektoren und Rektorinnen.
-
-1)
-2)
-
-12
-
-177.22
-177.223
-
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
-
-413.141
-
 § 37
 Mitwirkung
 1 Unter Vorbehalt abweichender Regelungen in anderen Erlassen gibt der Kanton vor
 Erlass, materieller Änderung oder Aufhebung von personalrechtlichen Bestimmungen sowie in grundlegenden Personal-, Führungs- und Organisationsfragen, die sich
 auf grosse Teile der Lehrerschaft oder ihre Gesamtheit auswirken, den Rektorenkonferenzen sowie dem Verband Bildung Thurgau Gelegenheit zur Vernehmlassung. *
-2 Die genannten Partner können in ihrem Bereich Anträge auf Erlass und Vollzug
+
+12
+
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+
+413.141
+
+Die genannten Partner können in ihrem Bereich Anträge auf Erlass und Vollzug
 personalrechtlicher Bestimmungen stellen.
 3 In Fragen der Arbeitssicherheit und des Gesundheitsschutzes zieht der Kanton sie
 zur Mitwirkung bei.
+2
 
 5. Besoldung und weitere finanzielle Leistungen
 § 38
@@ -578,15 +566,9 @@ Einstufung
 § 40
 Bedeutung der Grundbesoldung
 1 Die Grundbesoldung umfasst die Unterrichtstätigkeit im Rahmen des Pflichtpensums, die damit zusammenhängenden Aufgaben gemäss Berufsauftrag sowie weitere Aufträge, für die keine separate Entschädigung eingeräumt ist.
-§ 41
-Funktionszulagen
-1 Die Funktionszulage für Hauptlehrpersonen in leitenden Stellungen wird vom Regierungsrat festgesetzt. *
+§ 41 *
 
-13
-
-413.141
-
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+…
 
 § 42
 Beginn und Ende des Besoldungsanspruches
@@ -594,9 +576,18 @@ Beginn und Ende des Besoldungsanspruches
 2 Der Besoldungsanspruch einer Lehrperson endet am 31. Januar, wenn sie die Stelle
 auf Ende des Herbstsemesters verlässt, am 31. Juli, wenn sie die Stelle auf Ende des
 Frühlingssemesters verlässt. *
-3 Bei Beginn oder Ende des Arbeitsverhältnisses während des Semesters bemisst sich
+
+13
+
+413.141
+
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+
+Bei Beginn oder Ende des Arbeitsverhältnisses während des Semesters bemisst sich
 der Besoldungsanspruch nach den bis zum Beginn oder Ende tatsächlich erteilten
 beziehungsweise noch zu erteilenden Unterrichtswochen. Die Regelung gilt für unbezahlte Urlaube analog. *
+3
+
 § 43
 Besoldung von Stellvertretern und Stellvertreterinnen
 1 Stellvertreter und Stellvertreterinnen ohne anrechenbaren Abschluss werden im
@@ -618,6 +609,12 @@ Arbeitsverhinderung den Lohn für längstens sechs, im zweiten Semester für lä
 Richtlinien. *
 3 Im Übrigen gelten die Bestimmungen dieses Titels und die Verordnung des
 Grossen Rates über die Besoldung der Lehrpersonen1). *
+§ 45
+Weiterbildungskosten
+1 Der Kanton trägt die Kosten für die interne und die obligatorisch erklärte externe
+Weiterbildung.
+2 Auf vorgängiges Gesuch beim Rektor oder bei der Rektorin kann sich der Kanton
+an den Kosten der im Interesse der Schule liegenden freiwilligen externen Weiterbildung beteiligen.
 
 1)
 
@@ -625,29 +622,25 @@ Grossen Rates über die Besoldung der Lehrpersonen1). *
 
 177.250
 
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
 
 413.141
 
-§ 45
-Weiterbildungskosten
-1 Der Kanton trägt die Kosten für die interne und die obligatorisch erklärte externe
-Weiterbildung.
-2 Auf vorgängiges Gesuch beim Rektor oder bei der Rektorin kann sich der Kanton
-an den Kosten der im Interesse der Schule liegenden freiwilligen externen Weiterbildung beteiligen.
-3 Die Beteiligung kann Kurskosten, Prüfungsgebühren, Spesen sowie Lohnkosten
+Die Beteiligung kann Kurskosten, Prüfungsgebühren, Spesen sowie Lohnkosten
 für ausfallende Arbeitszeit umfassen. Die Lohnkosten berechnen sich aufgrund der
-Grundbesoldung und allfälliger Funktionszulagen.
+Grundbesoldung. *
 4 Im Falle von Weiterbildung, die mit einem bezahlten Urlaub ab zwei Wochen verbunden ist, entscheidet das Amt über eine Kostenbeteiligung, ansonsten der Rektor
 oder die Rektorin. *
+3
+
 § 46
 Folgen einer Beteiligung
 1 Die Lehrperson ist verpflichtet, nach Abschluss des Schuljahres, während welchem
 die Weiterbildung abgeschlossen wurde, für eine bestimmte Zeit im Schuldienst des
 Kantons zu verbleiben. *
-2 Die Pflichtzeit beginnt nach Abschluss der Weiterbildung und beträgt bei einer
-Kostenbeteiligung des Kantons von Fr. 5 000.– bis 15 000.– ein Schuljahr, von
-Fr. 15 001.– bis 30 000.– zwei Schuljahre und ab Fr. 30 001.– drei Schuljahre.
+2 Die Pflichtzeit beträgt bei einer Kostenbeteiligung des Kantons von Fr. 5 000.– bis
+Fr. 15 000.– ein Schuljahr, von Fr. 15 001.– bis Fr. 30 000.– zwei Schuljahre und ab
+Fr. 30 001.– drei Schuljahre. *
 3 Bei einer Änderung des Beschäftigungsgrades wird die Pflichtzeit bis auf maximal
 vier Schuljahre proportional verlängert, wobei der Schuldienst für angebrochene Semester vollständig zu leisten ist.
 4 Unbezahlte Urlaube von über 30 Tagen führen zu einer Verlängerung der Pflichtzeit bis auf maximal vier Schuljahre, wobei der Schuldienst für angebrochene Semester vollständig zu leisten ist. *
@@ -658,20 +651,23 @@ zurückzuzahlen.
 2 Bei Auflösung des Dienstverhältnisses vor Ablauf der Weiterbildung sind die Beiträge vollständig zurückzuzahlen, danach bei Bestehen einer Pflichtzeit anteilsmässig für die nicht geleistete Zeit. *
 3 Aus wichtigen Gründen, namentlich wenn das Arbeitsverhältnis aufgrund betrieblicher Gründe aufgelöst wurde, kann das Departement den Rückzahlungsbetrag kürzen oder erlassen.
 
-15
-
-413.141
-
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
-
 6. Qualifikation und Besoldungsanpassung
 § 48
 Besoldungsanpassung
 1 Besoldungserhöhungen setzen in der Beurteilung der Leistungen der Lehrperson
 das Qualifikationsprädikat «gut» voraus.
-2 Wurde das Qualifikationsprädikat «ungenügend» erteilt, erfolgt keine Besoldungserhöhung. Fällt die Qualifikation bei einer nächsten Standortbestimmung mit dem
+
+15
+
+413.141
+
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+
+Wurde das Qualifikationsprädikat «ungenügend» erteilt, erfolgt keine Besoldungserhöhung. Fällt die Qualifikation bei einer nächsten Standortbestimmung mit dem
 Prädikat «gut» aus, erfolgt der Lohnaufstieg auf der Basis der zuletzt bezogenen Besoldung.
 3 Die lohnwirksame Qualifikation gilt bis zur nächsten Standortbestimmung.
+2
+
 § 49
 Standortbestimmungen
 1 Standortbestimmungen sind bei einer Änderung des Anstellungsstatus und bei unbefristet angestellten Lehrpersonen zusätzlich vorzunehmen, wenn *
@@ -701,17 +697,15 @@ anderen hierzu bestimmten Fachpersonen;
 2. * dem von der Lehrperson erstellten Dossier;
 3.
 Beurteilungen durch Schüler und Schülerinnen;
+4.
+den allgemeinen Feststellungen des Rektors oder der Rektorin, insbesondere
+solche über die Gesamttätigkeit oder das Umfeld.
 
 16
 
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
-
-4.
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
 
 413.141
-
-den allgemeinen Feststellungen des Rektors oder der Rektorin, insbesondere
-solche über die Gesamttätigkeit oder das Umfeld.
 
 § 51
 Beurteilung und Folgen
@@ -728,7 +722,9 @@ Die Kosten gehen zu Lasten der Lehrperson. *
 Kündigung auszusprechen.
 § 52
 Anhörungsverfahren
-1 Bei einer ungenügenden Beurteilung kann die Lehrperson innert 10 Tagen das Gespräch mit einem Ausschuss der Aufsichts- oder Berufsschulkommission verlangen. *
+1 Bei einer ungenügenden Beurteilung kann die Lehrperson innert zehn Tagen das
+Gespräch mit einem Ausschuss unter der Leitung des Chefs oder der Chefin des
+Amts für Mittel- und Hochschulen beziehungsweise mit der Berufsfachschulkommission verlangen. *
 2 Der Ausschuss prüft das eingereichte Begehren. Er kann die Lehrperson, Mitglieder der Schulleitung oder ausnahmsweise aussenstehende Fachpersonen anhören. *
 3 Er erlässt eine schriftliche Empfehlung zu Handen des Rektors oder der Rektorin,
 die auch der Lehrperson mitgeteilt wird. *
@@ -742,25 +738,25 @@ Grundsatz
 1 Die Pflichten der Lehrpersonen richten sich nach den gesetzlichen Zielen und werden konkretisiert durch diese Verordnung, Lehrpläne, Berufsaufträge, Leitbilder in
 den Schulen, Pflichtenhefte, Leistungsvorgaben und Weisungen der zuständigen Organe. *
 2 Das Departement erlässt Berufsaufträge sowie Pflichtenhefte für besondere Aufgaben.
+§ 55
+Pflichtlektionenzahl Berufsfachschulen *
+1 Das Pflichtpensum an Lektionen zu 45 Minuten beträgt *
+1.
+29 an Brückenangeboten;
 
 17
 
 413.141
 
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
 
-§ 55
-Pflichtlektionenzahl Berufsschullehrpersonen
-1 Das Pflichtpensum an Lektionen zu 45 Minuten beträgt *
-1.
-29 an Brückenangeboten;
-2.
-26 an Berufsfachschulen;
-3.
-23 an Berufsmaturitätsschulen.
-2 Das Pflichtpensum kann in Form von Berufsschulunterricht oder Weiterbildungskursen erteilt werden.
+2. *
+
+26 in der beruflichen Grundbildung und im niederschwelligen Ausbildungsangebot;
+3. * 23 an Berufsmaturitätsschulen und an der Höheren Fachschule Pflege.
+2 Das Pflichtpensum kann auf allen Stufen der Berufsbildung erteilt werden. *
 § 56
-Pflichtlektionenzahl Mittelschullehrpersonen
+Pflichtlektionenzahl Mittelschulen *
 1 Das Pflichtpensum an Lektionen zu 45 Minuten beträgt
 1. * 23 für Deutsch, Alte Sprachen, moderne Fremdsprachen, Mathematik, naturwissenschaftliche sowie geistes- und sozialwissenschaftliche Fächer, Religion,
 Lebenskunde, Informatik, Allgemeine Didaktik, Schwerpunkt- und Ergänzungsfächer ohne Anteil Instrumentalunterricht;
@@ -770,7 +766,7 @@ Bürokommunikation, Schreiben;
 28 für Instrumentalunterricht an der Pädagogischen Maturitätsschule;
 4.
 29 für Instrumentalunterricht an den übrigen Mittelschulen, für Hauswirtschaft und Bürotechnik.
-2 Für den Unterricht an der Übungsschule Kreuzlingen gelten auf Primar- und Realschulstufe die gleichen Pflichtpensen wie an der Volksschule.
+2 … *
 3 Für andere Unterrichtsbereiche legt die Rektorin oder der Rektor die Pflichtstundenzahl fest.
 4 Für Lektionenanrechnungen wird von einem Pflichtpensum von 23 Lektionen ausgegangen.
 § 57
@@ -780,18 +776,16 @@ ermittelt. *
 § 58
 Klassenlehrpersonen
 1 Mittelschullehrpersonen mit Klassenlehrerfunktion wird eine Lektion an das Pensum angerechnet. *
-
-18
-
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
-
-413.141
-
-Berufsschullehrpersonen mit Klassenlehrerfunktion für drei Klassen oder mit erweitertem Auftrag für fachkundige individuelle Begleitung (FiB) wird in der Regel
+2 Berufsschullehrpersonen mit Klassenlehrerfunktion für drei Klassen oder mit erweitertem Auftrag für fachkundige individuelle Begleitung (FiB) wird in der Regel
 eine Lektion an das Pensum angerechnet; das Departement erlässt ergänzende Richtlinien, insbesondere für die Anrechnung bei Klassen mit mehr als einem Schultag
 pro Woche. Klassenlehrpersonen an Brückenangeboten erhalten eine Anrechnung
 von drei Lektionen. *
-2
+
+18
+
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+
+413.141
 
 § 59
 Pensenfestlegung
@@ -818,16 +812,16 @@ unter Berücksichtigung der Altersentlastung;
 2.
 während der Zeit der Altersentlastung angeordnete Mehrlektionen müssen
 kompensiert werden.
+§ 62
+Anrechnung für leitende Funktionen
+1 Für leitende Funktionen wird einer Hauptlehrperson eine vom Departement zu bestimmende Anzahl von Wochenlektionen an ihr Pflichtpensum angerechnet. *
 
 19
 
 413.141
 
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
 
-§ 62
-Anrechnung für leitende Funktionen
-1 Für leitende Funktionen wird einer Hauptlehrperson eine vom Departement zu bestimmende Anzahl von Wochenlektionen an ihr Pflichtpensum angerechnet. *
 § 63
 Zusatzleistungen
 1 Für schulische Aufträge ausserhalb von Unterrichtstätigkeit und Berufsauftrag, die
@@ -855,13 +849,6 @@ Weiterbildung
 im Beruf und den Vorgaben im Berufsauftrag weiterzubilden. *
 2 Die Weiterbildung hat in erster Linie in der unterrichtsfreien Zeit stattzufinden.
 3 Der Rektor oder die Rektorin kann den Besuch von Kursen und anderen der Weiterbildung dienenden Veranstaltungen in der unterrichtsfreien Zeit anordnen.
-
-20
-
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
-
-413.141
-
 § 65 *
 Urheberrecht
 1 Bei Werken, die im Rahmen des Arbeitsverhältnisses geschaffen wurden, steht dem
@@ -871,13 +858,27 @@ für seine Schulen zu.
 die Materialkosten aufgekommen ist. Andernfalls kann er auf seine Kosten Kopien
 erstellen.
 
+20
+
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+
+413.141
+
 8. … *
 8a. Übergangs- und Schlussbestimmung *
 § 66a * Übergangsbestimmung Einreihung und Einstufung
 1 Führt die Anwendung der Verordnung des Grossen Rates über die Besoldung der
 Lehrpersonen1) zu einer tieferen Besoldung als im Vormonat, wird in diejenige
 Lohnposition des massgebenden Lohnbandes eingestuft, welche mindestens der bisherigen Besoldung entspricht. Der Stufenanstieg wird solange ausgesetzt, bis die ordentliche Anrechnung der Berufserfahrung erreicht ist. Liegt die bisherige Einstufung über dem Maximum des Lohnbandes, wird die bisherige Besoldung als eine separate, nicht veränderbare Lohnposition weitergeführt.
-2 Die Besitzstandswahrung nach Absatz 1 gilt nur bei gleicher Tätigkeit und ununterbrochener Anstellung im thurgauischen Schuldienst.
+1bis Führt die Anwendung der Anhänge 1 und 2 dieser Verordnung zu einer tieferen
+Besoldung als im Vormonat, wird in diejenige Lohnposition des massgebenden
+Lohnbandes eingestuft, welche mindestens der bisherigen Besoldung entspricht. Der
+Stufenanstieg wird solange ausgesetzt, bis die ordentliche Anrechnung der Berufserfahrung erreicht ist. Liegt die bisherige Einstufung über dem Maximum des Lohn bandes, wird die bisherige Besoldung als eine separate, nicht veränderbare Lohnposition weitergeführt. *
+2 Die Besitzstandswahrung nach den Absätzen 1 und 1bis gilt nur bei gleicher Tätigkeit und ununterbrochener Anstellung im thurgauischen Schuldienst. *
+§ 66b * Übergangsbestimmung Altersentlastung2)
+1 Lehrpersonen, welche im ersten Semester des Schuljahres 2018/19 das 58. Altersjahr vollenden, haben bis zum 31. Januar 2020 Anspruch auf Altersentlastung gemäss bisheriger Regelung.
+2 Der Besitzstand gemäss Absatz 1 gilt nur bei unverändertem Beschäftigungsgrad
+und ununterbrochener Anstellung im Thurgauer Schuldienst.
 § 66 *
 
 …
@@ -894,19 +895,21 @@ Lohnposition des massgebenden Lohnbandes eingestuft, welche mindestens der bishe
 
 …
 
-§ 70 *
-
-…
-
 1)
+2)
 
 177.250
+Betrifft Revision von § 34, Inkraftsetzung per 1. August 2019.
 
 21
 
 413.141
 
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+
+§ 70 *
+
+…
 
 9. … *
 § 71
@@ -937,7 +940,7 @@ Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
 Aufhebung bisherigen Rechtes, ABl. 2004, Seite 568.
 Änderung bisherigen Rechtes, ABl. 2004, Seite 570 f. und ABl. 2006, Seite 1200 ff.
 
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
 
 413.141
 
@@ -945,17 +948,21 @@ Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
 Element
 Erlass
 Erlasstitel
+Erlasstitel
 §1
 § 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 2
 § 1 Abs. 2
+§ 1 Abs. 2
 § 1 Abs. 3
 § 1 Abs. 3
 § 1 Abs. 4
 § 2 Abs. 1, 1a.
+§ 2 Abs. 1, 1b.
 § 2 Abs. 1, 7.
+§ 2 Abs. 2
 § 2 Abs. 2
 § 2 Abs. 2
 § 2 Abs. 3
@@ -966,7 +973,14 @@ Erlasstitel
 § 3 Abs. 1
 § 3 Abs. 3
 § 4 Abs. 1
+§ 4 Abs. 1, 2.
+§ 4 Abs. 1, 3.
+§ 4 Abs. 2
 § 5 Abs. 1
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 6 Abs. 1
+§ 6 Abs. 2
 § 7 Abs. 1
 §8
 § 8 Abs. 1
@@ -975,34 +989,27 @@ Erlasstitel
 § 9 Abs. 2
 § 10 Abs. 3
 § 10 Abs. 3
-§ 10 Abs. 3
-§ 11 Abs. 1
-§ 11 Abs. 3
-§ 13 Abs. 1
-§ 15
-§ 15 Abs. 1
-§ 15 Abs. 2
-§ 16 Abs. 1
-§ 18 Abs. 1, 8.
-§ 18 Abs. 1, 9.
-§ 19 Abs. 2
 
 Beschluss
 02.03.2004
 16.08.2011
+03.10.2017
 10.11.2015
 28.06.2005
 16.08.2011
 10.11.2015
 16.08.2011
 10.11.2015
+03.10.2017
 16.05.2006
 10.11.2015
 10.11.2015
 10.11.2015
+03.10.2017
 10.11.2015
 16.08.2011
 14.01.2014
+03.10.2017
 07.03.2006
 16.08.2011
 10.11.2015
@@ -1011,7 +1018,14 @@ Beschluss
 10.11.2015
 16.08.2011
 16.08.2011
+03.10.2017
+03.10.2017
+03.10.2017
 16.08.2011
+03.10.2017
+03.10.2017
+03.10.2017
+03.10.2017
 16.08.2011
 16.05.2006
 16.08.2011
@@ -1020,34 +1034,27 @@ Beschluss
 16.08.2011
 16.05.2006
 16.08.2011
-10.11.2015
-16.08.2011
-10.11.2015
-16.08.2011
-10.11.2015
-16.08.2011
-16.08.2011
-16.08.2011
-16.08.2011
-16.08.2011
-16.01.2006
 
 Inkrafttreten
 01.06.2004
 01.08.2011
+01.01.2018
 01.01.2016
 01.08.2005
 01.08.2011
 01.01.2016
 01.08.2011
 01.01.2016
+01.01.2018
 01.08.2006
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2018
 01.01.2016
 01.08.2011
 01.02.2014
+01.01.2018
 01.01.2007
 01.08.2011
 01.01.2016
@@ -1056,7 +1063,14 @@ Inkrafttreten
 01.01.2016
 01.08.2011
 01.08.2011
+01.01.2018
+01.01.2018
+01.01.2018
 01.08.2011
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 01.08.2011
 01.08.2006
 01.08.2011
@@ -1065,34 +1079,27 @@ Inkrafttreten
 01.08.2011
 01.08.2006
 01.08.2011
-01.01.2016
-01.08.2011
-01.01.2016
-01.08.2011
-01.01.2016
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.01.2006
 
 Änderung
 Erstfassung
 geändert
+geändert
 Titel geändert
 geändert
 geändert
 geändert
 geändert
 geändert
-eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 aufgehoben
@@ -1106,18 +1113,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-Titel geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1125,19 +1128,23 @@ geändert
 Amtsblatt
 ABl. 10/2004
 33/2011
+40/2017
 46/2015
 26/2005
 33/2011
 46/2015
 33/2011
 46/2015
+40/2017
 22/2006
 46/2015
 46/2015
 46/2015
+40/2017
 46/2015
 33/2011
 3/2014
+40/2017
 10/2006
 33/2011
 46/2015
@@ -1146,7 +1153,14 @@ ABl. 10/2004
 46/2015
 33/2011
 33/2011
+40/2017
+40/2017
+40/2017
 33/2011
+40/2017
+40/2017
+40/2017
+40/2017
 33/2011
 22/2006
 33/2011
@@ -1155,25 +1169,36 @@ ABl. 10/2004
 33/2011
 22/2006
 33/2011
-46/2015
-33/2011
-46/2015
-33/2011
-46/2015
-33/2011
-33/2011
-33/2011
-33/2011
-33/2011
-3/2006
 
 23
 
 413.141
 
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
 
 Element
+§ 10 Abs. 3
+§ 11 Abs. 1
+§ 11 Abs. 3
+§ 13 Abs. 1
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 14 Abs. 1
+§ 14 Abs. 2
+§ 14 Abs. 3
+§ 14 Abs. 4
+§ 15
+§ 15
+§ 15 Abs. 1
+§ 15 Abs. 2
+§ 16
+§ 16 Abs. 1
+§ 16 Abs. 2
+§ 18 Abs. 1, 4.
+§ 18 Abs. 1, 8.
+§ 18 Abs. 1, 9.
+§ 19 Abs. 2
+§ 20 Abs. 1
 § 20 Abs. 1
 § 21 Abs. 2
 § 22 Abs. 3
@@ -1184,10 +1209,12 @@ Titel 4.
 § 31 Abs. 1
 § 31 Abs. 1, 1.
 § 31 Abs. 1, 1.
+§ 31 Abs. 1, 1.
 § 31 Abs. 1, 3.
 § 31 Abs. 1, 5.
 § 31 Abs. 2
 § 31 Abs. 4
+§ 32 Abs. 1
 § 32 Abs. 1
 § 32 Abs. 1
 § 33 Abs. 1
@@ -1195,82 +1222,80 @@ Titel 4.
 § 33a
 § 34 Abs. 3, 1.
 § 35 Abs. 1
-§ 37 Abs. 1
-§ 37 Abs. 1
-§ 38 Abs. 1
-§ 38 Abs. 2
-§ 38 Abs. 3
-§ 41 Abs. 1
-§ 42 Abs. 2
-§ 42 Abs. 3
-§ 43 Abs. 2
-§ 43 Abs. 4
-§ 44 Abs. 1
-§ 44 Abs. 2
-§ 44 Abs. 3
-§ 45 Abs. 4
-§ 46 Abs. 1
-§ 46 Abs. 4
-§ 47 Abs. 2
-§ 49 Abs. 1
-§ 49 Abs. 2
-§ 50 Abs. 2
-§ 50 Abs. 3, 1.
-§ 50 Abs. 3, 2.
-§ 51 Abs. 3
-§ 52 Abs. 1
-
-Beschluss
-16.08.2011
-16.08.2011
-28.06.2005
-16.08.2011
-16.01.2006
-16.08.2011
-16.08.2011
-16.08.2011
-16.05.2006
-16.08.2011
-16.08.2011
-16.08.2011
-16.08.2011
-16.08.2011
-16.08.2011
-10.11.2015
-16.08.2011
-16.08.2011
-28.06.2005
-16.08.2011
-16.08.2011
-16.05.2006
-10.11.2015
-16.08.2011
-16.08.2011
-16.08.2011
-16.08.2011
-16.08.2011
-16.05.2006
-18.11.2008
-16.08.2011
-16.08.2011
-10.11.2015
-10.11.2015
-10.11.2015
-16.08.2011
-27.11.2007
-16.01.2006
-16.08.2011
-16.08.2011
-16.08.2011
-10.11.2015
-16.08.2011
-16.08.2011
-16.08.2011
 
 24
 
+Beschluss
+10.11.2015
+16.08.2011
+10.11.2015
+16.08.2011
+03.10.2017
+03.10.2017
+03.10.2017
+03.10.2017
+03.10.2017
+03.10.2017
+10.11.2015
+03.10.2017
+16.08.2011
+16.08.2011
+03.10.2017
+16.08.2011
+03.10.2017
+28.11.2017
+16.08.2011
+16.08.2011
+16.01.2006
+16.08.2011
+03.10.2017
+16.08.2011
+28.06.2005
+16.08.2011
+16.01.2006
+16.08.2011
+16.08.2011
+16.08.2011
+16.05.2006
+16.08.2011
+03.10.2017
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+16.08.2011
+10.11.2015
+03.10.2017
+16.08.2011
+16.08.2011
+28.06.2005
+16.08.2011
+16.08.2011
+
 Inkrafttreten
+01.01.2016
 01.08.2011
+01.01.2016
+01.08.2011
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2016
+01.01.2018
+01.08.2011
+01.08.2011
+01.01.2018
+01.08.2011
+01.01.2018
+01.01.2018
+01.08.2011
+01.08.2011
+01.01.2006
+01.08.2011
+01.01.2018
 01.08.2011
 01.07.2005
 01.08.2011
@@ -1280,43 +1305,45 @@ Inkrafttreten
 01.08.2011
 01.08.2006
 01.08.2011
+01.01.2018
 01.08.2011
 01.08.2011
 01.08.2011
 01.08.2011
 01.08.2011
 01.01.2016
+01.01.2018
 01.08.2011
 01.08.2011
 01.07.2005
-01.08.2011
-01.08.2011
-01.08.2006
-01.01.2016
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2006
-01.01.2009
-01.08.2011
-01.08.2011
-01.01.2016
-01.01.2016
-01.01.2016
-01.08.2011
-01.01.2008
-01.01.2006
-01.08.2011
-01.08.2011
-01.08.2011
-01.01.2016
-01.08.2011
 01.08.2011
 01.08.2011
 
 Änderung
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1338,33 +1365,31 @@ geändert
 eingefügt
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 Amtsblatt
+46/2015
 33/2011
+46/2015
+33/2011
+40/2017
+40/2017
+40/2017
+40/2017
+40/2017
+40/2017
+46/2015
+40/2017
+33/2011
+33/2011
+40/2017
+33/2011
+40/2017
+48/2017
+33/2011
+33/2011
+3/2006
+33/2011
+40/2017
 33/2011
 26/2005
 33/2011
@@ -1374,22 +1399,219 @@ Amtsblatt
 33/2011
 22/2006
 33/2011
+40/2017
 33/2011
 33/2011
 33/2011
 33/2011
 33/2011
 46/2015
+40/2017
 33/2011
 33/2011
 26/2005
 33/2011
 33/2011
+
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+
+Element
+§ 37 Abs. 1
+§ 37 Abs. 1
+§ 38 Abs. 1
+§ 38 Abs. 2
+§ 38 Abs. 3
+§ 41
+§ 41 Abs. 1
+§ 42 Abs. 2
+§ 42 Abs. 3
+§ 43 Abs. 2
+§ 43 Abs. 4
+§ 44 Abs. 1
+§ 44 Abs. 2
+§ 44 Abs. 3
+§ 45 Abs. 3
+§ 45 Abs. 4
+§ 46 Abs. 1
+§ 46 Abs. 2
+§ 46 Abs. 4
+§ 47 Abs. 2
+§ 49 Abs. 1
+§ 49 Abs. 2
+§ 50 Abs. 2
+§ 50 Abs. 3, 1.
+§ 50 Abs. 3, 2.
+§ 51 Abs. 3
+§ 52 Abs. 1
+§ 52 Abs. 1
+§ 52 Abs. 2
+§ 52 Abs. 3
+§ 53
+Titel 7.
+§ 54 Abs. 1
+§ 55
+§ 55 Abs. 1
+§ 55 Abs. 1, 2.
+§ 55 Abs. 1, 3.
+§ 55 Abs. 2
+§ 56
+§ 56 Abs. 1, 1.
+§ 56 Abs. 1, 2.
+§ 56 Abs. 2
+§ 57 Abs. 1
+§ 58 Abs. 1
+§ 58 Abs. 2
+
+Beschluss
+16.05.2006
+10.11.2015
+16.08.2011
+16.08.2011
+16.08.2011
+03.10.2017
+16.08.2011
+16.08.2011
+16.05.2006
+18.11.2008
+16.08.2011
+16.08.2011
+10.11.2015
+10.11.2015
+03.10.2017
+10.11.2015
+16.08.2011
+03.10.2017
+27.11.2007
+16.01.2006
+16.08.2011
+16.08.2011
+16.08.2011
+10.11.2015
+16.08.2011
+16.08.2011
+16.08.2011
+03.10.2017
+16.11.2011
+16.08.2011
+16.05.2006
+16.08.2011
+16.08.2011
+03.10.2017
+03.04.2007
+03.10.2017
+03.10.2017
+03.10.2017
+03.10.2017
+15.03.2005
+15.03.2005
+03.10.2017
+16.08.2011
+16.08.2011
+03.04.2007
+
+Inkrafttreten
+01.08.2006
+01.01.2016
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2018
+01.08.2011
+01.08.2011
+01.08.2006
+01.01.2009
+01.08.2011
+01.08.2011
+01.01.2016
+01.01.2016
+01.01.2018
+01.01.2016
+01.08.2011
+01.01.2018
+01.01.2008
+01.01.2006
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2016
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2018
+01.08.2011
+01.08.2011
+01.08.2006
+01.08.2011
+01.08.2011
+01.01.2018
+01.08.2007
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.08.2005
+01.08.2005
+01.01.2018
+01.08.2011
+01.08.2011
+01.08.2007
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+
+413.141
+
+Amtsblatt
 22/2006
 46/2015
 33/2011
 33/2011
 33/2011
+40/2017
 33/2011
 33/2011
 22/2006
@@ -1398,8 +1620,10 @@ Amtsblatt
 33/2011
 46/2015
 46/2015
+40/2017
 46/2015
 33/2011
+40/2017
 48/2007
 3/2006
 33/2011
@@ -1409,21 +1633,32 @@ Amtsblatt
 33/2011
 33/2011
 33/2011
+40/2017
+33/2011
+33/2011
+22/2006
+33/2011
+33/2011
+40/2017
+15/2007
+40/2017
+40/2017
+40/2017
+40/2017
+11/2005
+11/2005
+40/2017
+33/2011
+33/2011
+15/2007
 
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+25
+
+413.141
+
+Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
 
 Element
-§ 52 Abs. 2
-§ 52 Abs. 3
-§ 53
-Titel 7.
-§ 54 Abs. 1
-§ 55 Abs. 1
-§ 56 Abs. 1, 1.
-§ 56 Abs. 1, 2.
-§ 57 Abs. 1
-§ 58 Abs. 1
-§ 58 Abs. 2
 § 58 Abs. 2
 § 59 Abs. 1
 § 60 Abs. 1
@@ -1437,6 +1672,9 @@ Titel 8.
 Titel 8.
 Titel 8a.
 § 66a
+§ 66a Abs. 1bis
+§ 66a Abs. 2
+§ 66b
 § 66
 § 66 Abs. 1
 § 66 Abs. 2, 1.
@@ -1456,19 +1694,12 @@ Titel 9.
 § 74
 § 74 Abs. 1
 § 74 Abs. 2
+Anhang 1
+Anhang 2
+
+26
 
 Beschluss
-16.11.2011
-16.08.2011
-16.05.2006
-16.08.2011
-16.08.2011
-03.04.2007
-15.03.2005
-15.03.2005
-16.08.2011
-16.08.2011
-03.04.2007
 16.08.2011
 16.08.2011
 16.08.2011
@@ -1482,6 +1713,9 @@ Beschluss
 14.01.2014
 16.09.2014
 16.09.2014
+03.10.2017
+03.10.2017
+03.10.2017
 14.01.2014
 16.08.2011
 16.08.2011
@@ -1501,19 +1735,10 @@ Beschluss
 14.01.2014
 16.08.2011
 16.08.2011
+03.10.2017
+03.10.2017
 
 Inkrafttreten
-01.08.2011
-01.08.2011
-01.08.2006
-01.08.2011
-01.08.2011
-01.08.2007
-01.08.2005
-01.08.2005
-01.08.2011
-01.08.2011
-01.08.2007
 01.08.2011
 01.08.2011
 01.08.2011
@@ -1527,6 +1752,9 @@ Inkrafttreten
 01.02.2014
 01.01.2015
 01.01.2015
+01.01.2018
+01.01.2018
+01.01.2018
 01.02.2014
 01.08.2011
 01.08.2011
@@ -1546,21 +1774,12 @@ Inkrafttreten
 01.02.2014
 01.08.2011
 01.08.2011
+01.01.2018
+01.01.2018
 
 Änderung
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1571,6 +1790,9 @@ geändert
 geändert
 aufgehoben
 eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -1591,20 +1813,10 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+Inhalt geändert
+Inhalt geändert
 
-413.141
 Amtsblatt
-33/2011
-33/2011
-22/2006
-33/2011
-33/2011
-15/2007
-11/2005
-11/2005
-33/2011
-33/2011
-15/2007
 33/2011
 33/2011
 33/2011
@@ -1618,6 +1830,9 @@ Amtsblatt
 3/2014
 38/2014
 38/2014
+40/2017
+40/2017
+40/2017
 3/2014
 33/2011
 33/2011
@@ -1637,277 +1852,32 @@ Amtsblatt
 3/2014
 33/2011
 33/2011
-
-25
-
-413.141
-Anhang 11):
-Einreihung der Lehrpersonen2) an den Thurgauer Berufsschulen
-Stufe
-
-Berufsmaturitätsschule, Kaufmännische Berufsfachschule (exklusive Turnen und
-IKA), Detailhandel
-(Handelsrecht und
-Rechnungswesen)
-
-Ausbildung
-
-Erforderlicher Abschluss:
- Diplom als Wirtschaftslehrperson
- Lizentiat und Höheres
-Lehramt oder gleichwertige Abschlüsse
-
-Lehrpersonen mit Lizentiat
-oder gleichwertigem Diplom vor Erlangung des höheren Lehramtes oder eines
-gleichwertigen Abschlusses
-Sekundarlehrdiplom sprachlich-historischer Richtung
-Ohne anrechenbaren Abschluss
-
-Hauptlehrper-
-
-Lehrbeauf-
-
-Lehrbeauf-
-
-sonen
-
-tragte 2
-
-tragte 1
-
-8
-
-7
-
-7
-
-7
-
-6
-5
-
-1) Fassung gemäss RRV vom 3. April 2007 betreffend die Änderung der RRV über die Berufs-
-
-bildung, in Kraft gesetzt auf den 1. August 2007.
-
-2) Fassung gemäss RRV vom 16. August 2011, in Kraft gesetzt auf den 1. August 2011.
-
-1
+40/2017
+40/2017
 
 413.141
+Anhang 1
+Einreihung der Lehrpersonen an den Thurgauer Berufsfachschulen
+Hauptlehrpersonen
 
-Stufe
+Lehrbeauftragte 2
 
-Berufsfachschulen,
-Kaufmännische
-Berufsfachschule
-(Turnen und IKA)
+Lehrbeauftragte 1
 
-Ausbildung
+Studenten /
+Studentinnen
 
-Haupt-
-
-Lehr-
-
-Lehr-
-
-lehrper-
-
-beauf-
-
-beauf-
-
-sonen
-
-tragte 2
-
-tragte 1
-
-Erforderlicher Abschluss:
- Lehrdiplom des
-Schweizerischen Instituts für Berufspädagogik (SIBP)
- Lehrdiplom der Universität Zürich für das
-Lehramt in den allgemeinbildenden Fächern
- Für Detailhandelskenntnisse und allgemeine Branchenkunde höhere Fachprüfung im Detailhandel
-und pädagogischdidaktische Ausbildung
- Diplom als Fachlehrperson für Information,
-Kommunikation u. Administration (IKA)
- Sekundarlehrdiplom
-sprachlich-historischer
-Richtung (für Sprachunterricht)
+Berufsfachschulunterricht
 
 7
 
 6
 
-Abschluss Fachhochschule
-oder höhere Fachschule
-ohne SIBP-Diplom
-
-6
-
-5
-
-Ohne anrechenbaren Abschluss
-
-2
-
-4
-
-413.141
-
-Stufe
-
-Ausbildung
-
-Lehrpersonen am
-Erforderlicher Abschluss:
-Bildungszentrum für Lehrdiplom des WeiterGesundheit
-bildungszentrums für Gesundheitsberufe Aarau
-(WEG), Diplom der Akademie für Erwachsenenbildung Luzern (AEB)
-oder gleichwertiger Abschluss
-
-Haupt-
-
-Lehr-
-
-Lehr-
-
-lehrper-
-
-beauf-
-
-beauf-
-
-sonen
-
-tragte 2
-
-tragte 1
-
-6–7
-
-5–6
-
-Ohne anrechenbaren Abschluss
-Brückenangebote
-
-4
-
-Patent als Oberstufenlehrperson
-
-6
-
-5
-
-SIBP-Lehrdiplom für
-Hauswirtschaft
-
-6
-
-5
-
-Patent als Lehrperson für
-Hauswirtschaft
-
 5
 
 4
 
-Patent als Primarlehrperson,
-Abschluss Fachhochschule
-oder höhere Fachschule
-ohne SIBP-Diplom
-
-4
-
-Ohne anrechenbaren Abschluss
-
-1–3
-
-3
-
-413.141
-
-Stufe
-
-Turnen alle Stufen
-
-Ausbildung
-
-Haupt-
-
-Lehr-
-
-Lehr-
-
-lehrper-
-
-beauf-
-
-beauf-
-
-sonen
-
-tragte 2
-
-tragte 1
-
-Erforderlicher Abschluss:
-Eidgenössisches Turn- und
-Sportlehrerdiplom II
-
-7
-
-6
-
-Eidgenössisches Turn- und
-Sportlehrerdiplom I
-
-6
-
-5
-
-Ohne anrechenbaren Abschluss
-
-4
-
-3
-
-413.141
-Anhang 21):
-Einreihung der Lehrpersonen2) an den Thurgauer Mittelschulen
-Ausbildung/Stufe
-
-Haupt-
-
-Lehr-
-
-Lehr-
-
-Studentinnen/
-
-lehrper-
-
-beauf-
-
-beauf-
-
-Studenten
-
-sonen
-
-tragte 2
-
-tragte 1
-
-Hochschulabschluss
-Diplom Zeichenlehrperson
-Diplom Zeichenlehr- und Werklehrperson
-Diplom II Turn- und Sportlehrperson
-Diplom Musiklehrperson für
-Mittelschulen (Schulmusik II
-oder gleichwertiger Abschluss)
+Berufsmaturitätsunterricht
 
 8
 
@@ -1917,9 +1887,7 @@ oder gleichwertiger Abschluss)
 
 5
 
-Lehrpersonen aus obiger Stufe vor
-Erlangung des höheren Lehramtes
-oder eines gleichwertigen Abschlusses
+HF Pflege
 
 7
 
@@ -1929,71 +1897,60 @@ oder eines gleichwertigen Abschlusses
 
 4
 
-
-
-
-
-
+Brückenangebot (Lehrdiplom
+Sekundarstufe I / Hauswirtschaft)
 
-
+6
 
-
-
+5
 
-Lehrdiplom für Instrumentaloder Werkunterricht und pädagogische Ausbildung mindestens als Primarlehrperson
-Diplom I Turn- und Sportlehrperson
-Patent Sekundar-/Reallehrperson
+4
 
-7
+Ausbildung / Stufe
 
-1) Fassung gemäss RRV vom 15. März 2005, in Kraft gesetzt auf den 1. August 2005.
-2) Fassung gemäss RRV vom 16. August 2011, in Kraft gesetzt auf den 1. August 2011.
+Brückenangebot (Lehrdiplom
+Primarstufe)
+
+4
+
+Brückenangebot (ohne Lehrdiplom)
+
+1-3
 
 1
 
 413.141
+Anhang 2
+Einreihung der Lehrpersonen an den Thurgauer Mittelschulen
 
-Ausbildung/Stufe
+Ausbildung / Stufe
 
-
-
-
-
-
-
-
-
-
-2
-
-Haupt-
-
-Lehr-
-
-Lehr-
-
-Studentinnen/
-
-lehrper-
-
-beauf-
-
-beauf-
-
-Studenten
-
-sonen
-
+Studenten /
+Hauptlehr- Lehrbeauf- LehrbeaufStudentinpersonen
 tragte 2
-
 tragte 1
+nen
+
+Lehrdiplom für Maturitätsschulen (EDK anerkannt)
+
+8
+
+7
+
+6
+
+Lehrpersonen aus obiger Stufe
+vor Erlangung des Lehrdiploms für Maturitätsschulen
+
+7
+
+7
+
+6
+
+4
 
 Lehrdiplom für Instrumentalunterricht
-Lehrdiplom für Werkunterricht
-Patent Primarlehrperson (mit
-Auftrag in der Berufsbildung)
-Übungslehrpersonen Primarstufe
-Übungslehrpersonen in Fachbereichen
 
 6
 
@@ -2003,17 +1960,23 @@ Auftrag in der Berufsbildung)
 
 3
 
-Lehrpatent für Textilarbeit/
-Werken und Hauswirtschaft
-Fähigkeitsausweis für Berufe
+Lehrdiplom für die Sekundarstufe I (EDK anerkannt) mit
+Auftrag in der Lehrerbildung
+(PMS)
+
+6
+
+5
+
+Lehrdiplom für Lehrpersonen
+an Primarschulen und im Kindergarten mit Auftrag in der
+Lehrerbildung (PMS)
 
 5
 
 4
 
-3
-
-2
+1
 
 413.141
 Anhang 3:
