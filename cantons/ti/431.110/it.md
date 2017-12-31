@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "431.110"
 title: "Regolamento della legge sugli aiuti allo studio"
 lang: "it"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/130664/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/130668/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23220"
 format: "pdf"
 ---
@@ -57,13 +57,13 @@ Art. 3
 Gli aiuti allo studio per formazioni del secondario II possono essere erogati per
 formazioni in altri Cantoni o all’estero solo in presenza dell’autorizzazione alla frequenza e al
 riconoscimento delle spese da parte del Cantone rilasciati dall’autorità competente.
-
 Capitolo secondo
 Calcolo e criteri determinanti
 Costi di formazione
 Art. 4
 I costi di formazione di cui all’art. 7 della legge sono determinati sommando i seguenti
 fattori:
+
 1
 
 Denominazione modificata come da RG del 23 febbraio 2016; in vigore dal 1.5.2016.
@@ -158,7 +158,6 @@ La convivenza è considerata stabile se, alternativamente:
 a) vi sono figli in comune;
 b) la convivenza procura gli stessi vantaggi di un matrimonio;
 c) la convivenza dura da almeno sei mesi.
-
 Capitolo terzo
 Sostegni della formazione professionale
 Criteri di calcolo per l’assegno
@@ -167,15 +166,15 @@ Art. 10
 Oltre ai parametri di cui all’art. 5 cpv. 1, le spese per l’esercizio professionale
 dell’eventuale coniuge, partner registrato o partner convivente sono quelle definite dalla
 tassazione determinante.
-
 Capitolo quarto
 Aiuti particolari
 Preavvisi vincolanti
 1Per la concessione dell’aiuto sociale speciale di cui all’art. 24 della legge è necessario
 Art. 11
-il preavviso positivo di una commissione composta dai direttori dell’Ufficio delle scuole comunali,
-dell’Ufficio dell’insegnamento medio e dell’Ufficio dell’aiuto e della protezione del Dipartimento
-sanità e socialità.
+il preavviso positivo di una commissione composta dai direttori dalla Sezione delle scuole
+comunali, dalla Sezione dell’insegnamento medio e dell’Ufficio dell’aiuto e della protezione del
+3
+Dipartimento sanità e socialità.
 2Per l’accertamento della necessità di uno studio fuori Cantone per gli sportivi d’élite e i talenti
 artistici è necessario il preavviso positivo del Dipartimento.
 Decisione provvisoria per l’aiuto
@@ -197,12 +196,14 @@ Minimo vitale per il calcolo dell’aiuto
 al perfezionamento professionale
 Art. 13
 Il minimo vitale e il supplemento d’integrazione sono definiti dalle direttive DSS.
-
 Capitolo quinto
 Procedura
+
 2
+3
 
 Art. introdotto dal R 1.7.2015; in vigore dal 3.7.2015 - BU 2015, 384.
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
 
 Richiesta
 Art. 14
@@ -220,7 +221,6 @@ compiti. Essi possono essere resi accessibili anche mediante una procedura di ri
 realizzata dal Centro sistemi informativi secondo le indicazioni della Divisione delle contribuzioni.
 3Con l’inoltro della richiesta l’ufficio è autorizzato a consultare i dati fiscali necessari a determinare
 il diritto alla prestazione.
-
 Capitolo sesto
 Disposizioni finali e transitorie
 Commissione
