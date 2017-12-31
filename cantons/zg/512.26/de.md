@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "512.26"
 title: "Verordnung über den Kostenersatz für polizeiliche Leistungen"
 lang: "de"
-version: "2016-07-02"
-source: "https://bgs.zg.ch/api/de/texts_of_law/512.26/versions/1553/show_as_json"
+version: "2018-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/512.26/versions/1700/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21134"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Kostenersatz für polizeiliche Leistungen
 
-Vom 11. Dezember 2007 (Stand 2. Juli 2016)
+Vom 11. Dezember 2007 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung konkretisiert die Stundenpauschalen als Berechnungsgrundlage für die Geltendmachung der Kosten für polizeiliche Leistungen, setzt die Pauschalen für die Polizei-Einsätze bei Fehlalarmen fest, bestimmt den Kostenersatz für subsidiäre Polizei-Einsätze und regelt das Verfahren der Rechnungsstellung.
+<sup>1</sup> Diese Verordnung konkretisiert die Stunden- und die Aufwandpauschalen als Berechnungsgrundlage für die Geltendmachung der Kosten für polizeiliche Leistungen, bestimmt den Kostenersatz für subsidiäre Polizei-Einsätze und regelt das Verfahren der Rechnungsstellung. \*
 
 ###### § 2 Stundenpauschalen
 
@@ -61,11 +61,40 @@ beschliesst:
 - a) erstmaligem Fehlalarm in einem Kalenderjahr wird mit einer Pauschale von Fr. 400.– in Rechnung gestellt;
 - b) jedem weiteren Fehlalarm innerhalb eines Kalenderjahres wird mit einer Pauschale von Fr. 500.– in Rechnung gestellt.
 
+###### § 3a \* Pauschalen für den Polizeiaufwand bei Verkehrsunfällen
+
+<sup>1</sup> Die Polizei verrechnet für sicherheitspolizeiliche Massnahmen bei Verkehrsunfällen mit einem polizeilichen Aufwand von
+
+- a) über vier bis und mit acht Stunden Fr. 600.– ;
+- b) über acht bis und mit zwanzig Stunden Fr. 1000.–;
+- c) über zwanzig bis und mit fünfzig Stunden Fr. 2500.–;
+- d) über fünfzig Stunden Fr. 6000.–.
+
+###### § 3b \* Kostenersatz für das Wegschaffen und Aufbewahren von Tieren, Fahrzeugen und Gegenständen
+
+<sup>1</sup> Die Polizei verrechnet für
+
+- a) das Aufbewahren pro Monat Fr. 10.– bis Fr. 200.–;
+- b) die übrigen Leistungen die Stundenpauschale pro eingesetzte Person.
+
+###### § 3c \* Pauschale für Wegfahrsperren
+
+<sup>1</sup> Die Polizei verrechnet für das Anbringen und Entfernen einer Wegfahrsperre pro Fall Fr. 100.–.
+
+###### § 3d \* Kostenersatz für polizeiliche Leistungen wegen Trunkenheit
+
+<sup>1</sup> Die Polizei verrechnet für
+
+- a) die Begleitung zu medizinischen Abklärungen ohne Polizeigewahrsam die Stundenpauschale pro eingesetzte Person;
+- b) den Polizeigewahrsam ohne Begleitung zu medizinischen Abklärungen für jede in Gewahrsam genommene Person Fr. 590.–;
+- c) die Begleitung zu medizinischen Abklärungen und Polizeigewahrsam für jede begleitete und in Gewahrsam genommene Person Fr. 780.–;
+- d) die Betreuung und Begleitung Unmündiger, deren Obhutsberechtigte den fürsorglichen Pflichten nicht nachkommen, die Stundenpauschale pro eingesetzte Person.
+
 ###### § 4 Teuerung
 
-<sup>1</sup> Die Stundenpauschalen und die Pauschalen für den Polizei-Einsatz bei Fehlalarmen basieren auf dem Landesindex der Konsumentenpreise Stand August 2007: 101.0 Punkte, Basis Dezember 2005 = 100 Punkte.
+<sup>1</sup> Die Stunden- und die Aufwandpauschalen basieren auf dem Landesindex der Konsumentenpreise Stand August 2007: 101.0 Punkte, Basis Dezember 2005 = 100 Punkte. \*
 
-<sup>2</sup> Die Polizei passt die Beträge gemäss den §§ 2 und 3 dieser Verordnung jährlich der Teuerung an.
+<sup>2</sup> Die Polizei passt die Stunden- und die Aufwandpauschalen dieser Verordnung jährlich der Teuerung an. \*
 
 ###### § 5 Kostenersatz für subsidiäre Polizei-Einsätze
 
@@ -115,12 +144,20 @@ GS 29, 549
 | 25.08.2015 | 01.01.2016 | § 2 Abs. 2, a) | geändert | GS 2015/055 |
 | 25.08.2015 | 01.01.2016 | § 2 Abs. 2, d) | aufgehoben | GS 2015/055 |
 | 21.06.2016 | 02.07.2016 | § 2 Abs. 2, e) | eingefügt | GS 2016/022 |
+| 28.11.2017 | 01.01.2018 | § 1 Abs. 1 | geändert | GS 2017/074 |
+| 28.11.2017 | 01.01.2018 | § 3a | eingefügt | GS 2017/074 |
+| 28.11.2017 | 01.01.2018 | § 3b | eingefügt | GS 2017/074 |
+| 28.11.2017 | 01.01.2018 | § 3c | eingefügt | GS 2017/074 |
+| 28.11.2017 | 01.01.2018 | § 3d | eingefügt | GS 2017/074 |
+| 28.11.2017 | 01.01.2018 | § 4 Abs. 1 | geändert | GS 2017/074 |
+| 28.11.2017 | 01.01.2018 | § 4 Abs. 2 | geändert | GS 2017/074 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | GS 29, 549 |
+| § 1 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/074 |
 | § 2 Abs. 1 | 18.09.2012 | 01.01.2013 | aufgehoben | GS 31, 629 |
 | § 2 Abs. 2 | 18.09.2012 | 01.01.2013 | geändert | GS 31, 629 |
 | § 2 Abs. 2, a) | 18.09.2012 | 01.01.2013 | geändert | GS 31, 629 |
@@ -138,6 +175,12 @@ GS 29, 549
 | § 2 Abs. 2a | 18.09.2012 | 01.01.2013 | eingefügt | GS 31, 629 |
 | § 2 Abs. 2b | 18.09.2012 | 01.01.2013 | eingefügt | GS 31, 629 |
 | § 2 Abs. 3 | 18.09.2012 | 01.01.2013 | geändert | GS 31, 629 |
+| § 3a | 28.11.2017 | 01.01.2018 | eingefügt | GS 2017/074 |
+| § 3b | 28.11.2017 | 01.01.2018 | eingefügt | GS 2017/074 |
+| § 3c | 28.11.2017 | 01.01.2018 | eingefügt | GS 2017/074 |
+| § 3d | 28.11.2017 | 01.01.2018 | eingefügt | GS 2017/074 |
+| § 4 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/074 |
+| § 4 Abs. 2 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/074 |
 
 [^1]: BGS 111.1
 [^2]: BGS 512.2
