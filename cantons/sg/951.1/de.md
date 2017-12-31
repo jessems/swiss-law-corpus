@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "951.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/74063/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/74066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14652"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesetz
 über die Verwaltungsrechtspflege
-vom 16. Mai 1965 (Stand 1. Juni 2017)
+vom 16. Mai 1965 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrats vom 26. April 19631 Kenntnis genommen
@@ -401,6 +401,13 @@ Verfahrensleitung bei Kollegialbehörden
 Für Kollegialbehörden kann der Vorsitzende oder ein beauftragtes Organ 9 verfahrensleitende Anordnungen treffen.
 1
 
+9
+
+Art. 23 lit. c StVG, sGS 140.1; ErmV, sGS 141.41.
+
+7
+
+951.1
 Art. 21
 
 Beschlussfassung
@@ -424,15 +431,6 @@ b) von Kollegialbehörden10
 Kollegialbehörden sind beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist. Sind Ersatzmitglieder gesetzlich vorgesehen, so muss die Behörde vollzählig besetzt sein.
 1
 
-9
-10
-
-Art. 23 lit. c StVG, sGS 140.1; ErmV, sGS 141.41.
-Vgl. auch Art. 101 GG, sGS 151.2.
-
-7
-
-951.1
 Zur gültigen Beschlussfassung ist die Zustimmung der Mehrheit der Anwesenden
 erforderlich. Der Vorsitzende stimmt mit. Bei Stimmengleichheit ist der Antrag
 angenommen, für den der Vorsitzende stimmt.
@@ -474,6 +472,13 @@ ein ordentliches Rechtsmittel offensteht, Abweichungen gegenüber Abs. 1 Bst. a 
 Angelegenheiten, in denen gleichartige Verfügungen in grosser Zahl ergehen.
 2
 
+10
+
+8
+
+Vgl. auch Art. 101 GG, sGS 151.2.
+
+951.1
 Art. 25
 
 b) Eröffnung
@@ -499,9 +504,6 @@ Wohnsitz oder Sitz in der Schweiz hat oder wenn er im Ausland Wohnsitz oder
 Sitz hat und keine Zustelladresse bezeichnet.
 1
 
-8
-
-951.1
 Ist die gleiche Verfügung an eine grössere Zahl von Personen oder an nicht einzeln bestimmte Personen gerichtet, ist sie durch öffentliche Bekanntmachung zu
 eröffnen.
 2
@@ -540,6 +542,9 @@ er Anspruch auf billige Entschädigung, wenn ihn am Widerruf kein Verschulden
 trifft. Der Anspruch richtet sich gegen das Gemeinwesen, dessen Organ die widerrufene Verfügung getroffen hat.
 2
 
+9
+
+951.1
 Verfügungen in Abgabesachen, die mit ordentlichen Rechtsmitteln nicht oder
 nicht mehr anfechtbar sind, können nicht widerrufen werden. Vorbehalten bleiben
 Änderungen der Verfügung bei schuldhafter Nichtentrichtung einer Abgabe oder
@@ -556,13 +561,6 @@ anderen Sachen, die zum Nachweis von Rechten aus der Verfügung oder zu deren
 Ausübung bestimmt waren, ohne Entschädigung zurückfordern.
 1
 
-11
-
-sGS 811.1.
-
-9
-
-951.1
 Wird an solchen Urkunden oder anderen Sachen ein schutzwürdiges Interesse
 glaubhaft gemacht, so können sie wieder ausgehändigt werden, nachdem die Behörde sie als ungültig gekennzeichnet hat.
 2
@@ -592,8 +590,21 @@ Die Beteiligten werden auf die Ausnahmen nach Abs. 2 Bst. b bis f dieser Bestimm
 
 Art. 30bis*
 
+11
+12
+13
+14
+
+10
+
+sGS 811.1.
+SR 272.
+sGS 912.5.
+sGS 811.1.
+
 Gesetzliche Fristen
 
+951.1
 Gesetzliche Fristen haben bei Nichtbeachtung Verwirkungsfolge, wenn das Gesetz nichts anderes bestimmt.
 1
 
@@ -613,19 +624,6 @@ b) der Entscheid über die Wiederherstellung einer Rechtsmittelfrist nach den
 Vorschriften, die für den Entscheid über das Rechtsmittel gelten.
 2
 
-12
-13
-14
-15
-
-10
-
-SR 272.
-sGS 912.5.
-sGS 811.1.
-SR 272.
-
-951.1
 Art. 31*
 
 Ordnungsstrafen
@@ -665,13 +663,20 @@ Organe
 In Verwaltungsstreitsachen entscheiden:
 a) die oberste Verwaltungsbehörde einer öffentlich-rechtlichen Körperschaft
 oder einer selbstständigen öffentlich-rechtlichen Anstalt;
+1
+
+15
+
+SR 272.
+
+11
+
+951.1
 b) die Verwaltungsrekurskommission und das Versicherungsgericht;
 c) die Regierung;
 cbis) das Departement;
 d) das Verwaltungsgericht;
 e) der Einzelrichter des Kreisgerichtes, das Kreisgericht und das Kantonsgericht.
-1
-
 Abis. Allgemeine Vorschriften für das Verfahren vor Gerichten*
 Art. 33*
 1
@@ -691,9 +696,6 @@ Ist der Präsident verhindert und kein Stellvertreter verfügbar, wird er durch 
 amtsältesten Richter, wenn notwendig durch einen Ersatzrichter, vertreten.
 3
 
-11
-
-951.1
 Art. 34*
 
 b) Übertragung von Befugnissen
@@ -734,6 +736,9 @@ Mängel nicht innert gesetzter Frist behoben werden.
 
 Vorbehalten bleibt die Auflage von Kosten oder einer Ordnungsstrafe.
 
+12
+
+951.1
 Art. 37*
 
 Beschlussfassung
@@ -768,9 +773,6 @@ a)* …
 b)* …
 1
 
-12
-
-951.1
 Zirkulationsbeschlüsse bedürfen der Einstimmigkeit der Richter und sind als solche zu kennzeichnen.
 2
 
@@ -799,6 +801,9 @@ Präsident und Gerichtsschreiber unterzeichnen die Entscheide des Gerichtes.
 Ist der Präsident oder der Gerichtsschreiber verhindert, unterzeichnet stellvertretend ein Richter, der beim Entscheid mitgewirkt hat.
 2
 
+13
+
+951.1
 3
 
 Für die elektronische Zustellung genügt die elektronische Signatur des Gerichtes.
@@ -827,9 +832,6 @@ Verfügungen unterer Instanzen einer öffentlich-rechtlichen Körperschaft oder 
 Verwaltungsbehörde einer Körperschaft oder einer Anstalt weitergezogen werden.
 1
 
-13
-
-951.1
 Gemeinden können durch rechtsetzendes Reglement bestimmen, dass Verfügungen und Entscheide unterer Instanzen unmittelbar an die kantonale Rekursinstanz
 weitergezogen werden können.
 2
@@ -840,7 +842,7 @@ b) Verwaltungsrekurskommission
 1. als ordentliches Rekursgericht*
 
 Bei der Verwaltungsrekurskommission können mit Rekurs angefochten werden:
-a) Sozialhilfe: Verfügungen auf Rückerstattung finanzieller Sozialhilfe;
+a)* …
 b) Arbeitnehmerschutz:
 1. Verfügungen der zum Vollzug des eidgenössischen Arbeitsgesetzes zuständigen Stellen betreffend die Anwendbarkeit des Gesetzes, die Arbeitsund Ruhezeit, den Sonderschutz der jugendlichen und weiblichen Arbeitnehmer und die Betriebsordnung;
 2. Verfügungen der zum Vollzug des Bundesgesetzes über die Heimarbeit
@@ -850,7 +852,14 @@ d) Landwirtschaft:
 1. Verfügungen und Einspracheentscheide der für den Vollzug des Bundesgesetzes über die landwirtschaftliche Pacht zuständigen Behörde;
 2. Verfügungen nach Art. 80 und 86 des Bundesgesetzes über das bäuerliche
 Bodenrecht;
-3. Verfügungen der für den Vollzug der Vorschriften über Investitionskredite, Strukturverbesserungsbeiträge und Betriebshilfe in der Landwirtschaft zuständigen Stellen;
+1
+
+14
+
+951.1
+3.
+
+Verfügungen der für den Vollzug der Vorschriften über Investitionskredite, Strukturverbesserungsbeiträge und Betriebshilfe in der Landwirtschaft zuständigen Stellen;
 4. Einspracheentscheide der Meliorationskommission nach Art. 47 des Meliorationsgesetzes;
 e) Schätzungen:
 1. Entscheide der zuständigen Gemeindebehörde oder der Schätzungskommission im Kostenverlegungsverfahren nach Strassengesetz;
@@ -863,14 +872,7 @@ Art. 122 Abs. 2 des Baugesetzes;
 f)* …
 g) öffentliche Dienstpflichten:
 1. Verfügungen der Feuerschutzkommission betreffend die Feuerwehrdienstpflicht oder die Ersatzsteuerpflicht;
-1
-
-14
-
-951.1
-2.
-
-Verfügungen der Feuerschutzkommission betreffend die Wind- und
+2. Verfügungen der Feuerschutzkommission betreffend die Wind- und
 Feuerwachpflicht;
 3. Verfügungen der für die Festlegung der Wasserwehrpflicht zuständigen
 Behörde;
@@ -885,7 +887,13 @@ sowie Verzugszinsen;
 5. selbständige Verfügungen und Entscheide der obersten Verwaltungsbehörde einer öffentlich-rechtlichen Körperschaft oder einer selbständigen
 öffentlich-rechtlichen Anstalt über Gebühren, Taxen, Beiträge und andere
 öffentlich-rechtliche Geldleistungen Privater sowie über öffentlich-rechtliche Sicherheitsleistungen und Rückerstattungen Privater;
-6. Verfügungen des zuständigen Departementes über Perimeterbeiträge an
+
+15
+
+951.1
+6.
+
+Verfügungen des zuständigen Departementes über Perimeterbeiträge an
 das Rheinunternehmen;
 7.* Verfügungen des zuständigen Departementes über die Beiträge der
 Gemeinden nach dem Linthgesetz.
@@ -902,13 +910,6 @@ Gegen Verfügungen der Kindes- und Erwachsenenschutzbehörde sowie Verfügungen 
 190716 kann bei der Verwaltungsrekurskommission Beschwerde erhoben werden.
 1
 
-16
-
-SR 210.
-
-15
-
-951.1
 Art. 41quater* 3. als Rekursgericht in besonderen Fällen
 Bei der Verwaltungsrekurskommission können mit Rekurs angefochten werden:
 a) erstinstanzliche Verfügungen der Departemente in folgenden Angelegenheiten:
@@ -930,36 +931,38 @@ a) Verfügungen und Einspracheentscheide, gegen die nach dem Bundesgesetz
 über den Allgemeinen Teil des Sozialversicherungsrechts 18 Beschwerde erhoben werden kann;
 abis) Einspracheentscheide der Sozialversicherungsanstalt über ausserordentliche
 Ergänzungsleistungen;
-ater) Verfügungen und Entscheide des Gemeinderates über Mutterschaftsbeiträge
+ater)* Verfügungen und Entscheide des Gemeinderates über Elternschaftsbeiträge
 und Bevorschussung von Unterhaltsbeiträgen;
 b) ...
 bbis) ...
-bter) Einspracheentscheide der Sozialversicherungsanstalt des Kantons St.Gallen
-über Prämienverbilligungen für Versicherte in bescheidenen wirtschaftlichen
-Verhältnissen;
-c) Einspracheentscheide der Durchführungsstellen der Kinderzulagengesetzgebung;
-d) …
-e) Verfügungen und Entscheide, für welche die Regierung, wenn nicht besondere
-gesetzliche Vorschriften entgegenstehen, durch Verordnung die Möglichkeit
-des Weiterzugs an das Versicherungsgericht vorsieht.
 1
 
-Es ist oberes Gericht, wenn das Bundesrecht eine einzige kantonale Gerichtsinstanz vorschreibt.
-2
-
-Art. 43*
-
+16
 17
 18
 
 16
 
+SR 210.
 sGS 140.2.
 SR 830.1.
 
+951.1
+bter) Einspracheentscheide der Sozialversicherungsanstalt des Kantons St.Gallen
+über Prämienverbilligungen für Versicherte in bescheidenen wirtschaftlichen
+Verhältnissen;
+c)* …
+d) …
+e) Verfügungen und Entscheide, für welche die Regierung, wenn nicht besondere
+gesetzliche Vorschriften entgegenstehen, durch Verordnung die Möglichkeit
+des Weiterzugs an das Versicherungsgericht vorsieht.
+Es ist oberes Gericht, wenn das Bundesrecht eine einzige kantonale Gerichtsinstanz vorschreibt.
+2
+
+Art. 43*
+
 …
 
-951.1
 Art. 43bis*
 
 e) Departement
@@ -985,6 +988,9 @@ Führung von Fallstatistiken sowie zur einheitlichen Anwendung der Vorschriften
 über den Ausstand nach Art. 7 dieses Gesetzes.*
 3
 
+17
+
+951.1
 Art. 43ter*
 
 f) Sprungbeschwerde
@@ -1005,9 +1011,6 @@ Für die Regierung entscheidet das zuständige Departement, für die übrigen
 Kollegialbehörden der Vorsitzende.
 2
 
-17
-
-951.1
 3
 
 Entscheide über Vollstreckungsmassnahmen sind endgültig.
@@ -1028,8 +1031,9 @@ Art. 46
 
 Rekursgründe
 
-Mit dem Rekurs können alle Mängel der angefochtenen Verfügung oder des angefochtenen Entscheides geltend gemacht werden, besonders die Unzuständigkeit
-der erlassenden Behörde, der Verstoss gegen wesentliche Form- und Verfahrensvorschriften, die unrichtige oder unvollständige Feststellung des Sachverhaltes sowie die Rechtswidrigkeit und die Unangemessenheit des Inhaltes der Verfügung
+Mit dem Rekurs können alle Mängel der angefochtenen Verfügung oder des
+angefochtenen Entscheides geltend gemacht werden, besonders die Unzuständigkeit der erlassenden Behörde, der Verstoss gegen wesentliche Form- und Verfahrensvorschriften, die unrichtige oder unvollständige Feststellung des Sachverhaltes
+sowie die Rechtswidrigkeit und die Unangemessenheit des Inhaltes der Verfügung
 oder des Entscheides.
 1
 
@@ -1043,6 +1047,13 @@ Entscheides berufen. Ausgenommen sind Angelegenheiten, in denen eine Körperscha
 
 Neue Begehren sind zulässig.
 
+19
+
+18
+
+Art. 89 KV, sGS 111.1; Art. 155 Abs. 4 GG, sGS 151.2.
+
+951.1
 Art. 47
 
 Rekursfristen
@@ -1059,13 +1070,6 @@ Aus einer unrichtigen Rechtsmittelbelehrung erwächst den Betroffenen kein
 Nachteil.*
 3
 
-19
-
-18
-
-Art. 89 KV, sGS 111.1; Art. 155 Abs. 4 GG, sGS 151.2.
-
-951.1
 Art. 48
 
 Einreichung des Rekurses
@@ -1108,6 +1112,15 @@ Mit der Aufforderung zur nachträglichen Beibringung ist anzudrohen, dass nach
 unbenützter Frist aufgrund der Akten entschieden werde.
 3
 
+20
+21
+
+Art. 23 lit. c StVG, sGS 140.1; ErmV, sGS 141.41.
+Art. 23 lit. c StVG, sGS 140.1; ErmV, sGS 141.41.
+
+19
+
+951.1
 Art. 51*
 
 Aufschiebende Wirkung
@@ -1120,15 +1133,6 @@ Die Rekursinstanz kann eine gegenteilige Verfügung treffen. Für die Regierung
 verfügt das zuständige Departement, für die übrigen Kollegialbehörden der Vorsitzende.*
 2
 
-20
-21
-
-Art. 23 lit. c StVG, sGS 140.1; ErmV, sGS 141.41.
-Art. 23 lit. c StVG, sGS 140.1; ErmV, sGS 141.41.
-
-19
-
-951.1
 Art. 51bis*
 
 Teilrechtskraft
@@ -1184,6 +1188,9 @@ Der Verhandlungsleiter sorgt für den ungestörten Gang der Verhandlungen. Er
 kann Dritte und im Fall grober oder wiederholter Ordnungsstörungen auch Beteiligte oder ihre Vertreter aus der Verhandlung wegweisen.
 1
 
+20
+
+951.1
 Erscheint die Sicherheit von Personen oder Sachen gefährdet, veranlasst er polizeilichen Schutz und wenn nötig die Durchsuchung von Personen und Sachen.
 2
 
@@ -1195,9 +1202,6 @@ Die Rekursinstanz entscheidet, ohne an die Anträge der Beteiligten gebunden zu
 sein.
 1
 
-20
-
-951.1
 Sie kann die Sache zu neuer Entscheidung an die Vorinstanz zurückweisen. Diese
 ist an die Rechtsauffassung gebunden, die dem Rückweisungsentscheid zugrunde
 liegt.
@@ -1237,13 +1241,13 @@ a) gegen Entscheide der Verwaltungsrekurskommission im Kindes- und Erwachsenensc
 b) wenn das Versicherungsgericht als oberes Gericht entschieden hat.
 1
 
+21
+
+951.1
 Ein hauptamtliches oder ein teilamtliches Mitglied des Verwaltungsgerichtes beurteilt Beschwerden gegen Verfügungen der Verwaltungsrekurskommission
 und, soweit dieses nicht als oberes Gericht zuständig ist, des Versicherungsgerichtes über die unentgeltliche Rechtspflege und Rechtsverbeiständung sowie die amtliche Verteidigung. Die Beschwerde ist unzulässig gegen Verfügungen der Verwaltungsrekurskommission über die unentgeltliche Rechtspflege und Rechtsverbeiständung im Kindes- und Erwachsenenschutzrecht.*
 2
 
-21
-
-951.1
 Art. 59bis*
 
 b) gegen Verwaltungsbehörden
@@ -1276,6 +1280,9 @@ Ein hauptamtliches oder ein teilamtliches Mitglied des Verwaltungsgerichtes beur
 unentgeltliche Rechtspflege und Rechtsverbeiständung.*
 3
 
+22
+
+951.1
 Art. 60*
 
 c) vorsorgliche und Vollstreckungsmassnahmen sowie Anordnungen
@@ -1286,9 +1293,6 @@ a)* Beschwerden gegen vorsorgliche Massnahmen, gegen Anordnungen betreffend aufs
 b)* Anträge über die Anordnung der aufschiebenden Wirkung.
 1
 
-22
-
-951.1
 Art. 60bis*
 
 Beschwerdeberechtigung der Regierung
@@ -1334,6 +1338,9 @@ Soweit dieser Abschnitt nichts anderes bestimmt, richtet sich die Beschwerde
 sachgemäss nach den Vorschriften über den Rekurs und ergänzend nach den Vorschriften des zweiten Teils dieses Gesetzes über das Verfahren vor den Verwaltungsbehörden.
 1
 
+23
+
+951.1
 D. Öffentlich-rechtliche Klage
 1. Klage vor dem Versicherungsgericht
 Art. 65*
@@ -1346,11 +1353,6 @@ Klagefälle
 Das Versicherungsgericht beurteilt:
 a) Streitigkeiten nach Art. 57 Abs. 3 und 6 sowie Art. 59 und 89 des Bundesgesetzes über die Krankenversicherung;
 abis) Streitigkeiten nach Art. 55 und 57 des Bundesgesetzes über die Unfallversicherung;
-1
-
-23
-
-951.1
 b) Streitigkeiten nach Art. 26 Abs. 4 des Bundesgesetzes über die Invalidenversicherung;
 c) Streitigkeiten nach Art. 27 des Bundesgesetzes über die Militärversicherung;
 d) Streitigkeiten zwischen Familienausgleichskassen;
@@ -1359,6 +1361,8 @@ ebis) Streitigkeiten nach Art. 73 des Bundesgesetzes über die berufliche Alters
 Hinterlassenen- und Invalidenvorsorge;
 f) weitere Streitigkeiten, für welche die Regierung, wenn nicht besondere gesetzliche Vorschriften entgegenstehen, durch Verordnung die Möglichkeit der
 Klage vor dem Versicherungsgericht vorsieht.
+1
+
 Es ist oberes Gericht, wenn das Bundesrecht eine einzige kantonale Gerichtsinstanz vorschreibt.
 2
 
@@ -1393,6 +1397,9 @@ Art. 70*
 
 …
 
+24
+
+951.1
 Art. 71*
 
 Rechtsmittel
@@ -1403,13 +1410,8 @@ Entscheide des Versicherungsgerichtes können innert vierzehn Tagen mit Beschwer
 1bis.Klage vor der Verwaltungsrekurskommission*
 Art. 71a*
 
-24
-
 …
 
-(3.4.1bis.)
-
-951.1
 Art. 71b*
 
 …
@@ -1425,6 +1427,8 @@ Art. 71d*
 Art. 71e*
 
 Klagefälle
+
+(3.4.1bis.)
 
 Die Verwaltungsrekurskommission beurteilt:
 a) Ansprüche aus öffentlich-rechtlichen Verträgen sowie personalrechtliche Klagen nach Art. 79 und 80 des Personalgesetzes vom 25. Januar 201122;
@@ -1456,6 +1460,13 @@ Rechtsmittel
 Entscheide der Verwaltungsrekurskommission in Klagefällen können innert vierzehn Tagen mit Beschwerde an das Verwaltungsgericht weitergezogen werden.
 1
 
+22
+
+sGS 143.1.
+
+25
+
+951.1
 2. Klage vor dem Zivilrichter*
 Art. 72*
 
@@ -1466,18 +1477,8 @@ Klagefälle
 Der Zivilrichter beurteilt:
 a) öffentlich-rechtliche Entschädigungsansprüche gegenüber Staat, öffentlichrechtlichen Körperschaften oder Anstalten;
 b) …
+c) andere öffentlich-rechtliche Streitigkeiten, die durch besondere Gesetzesbestimmung dem Zivilrichter zugewiesen sind.
 1
-
-22
-
-sGS 143.1.
-
-25
-
-951.1
-c)
-
-andere öffentlich-rechtliche Streitigkeiten, die durch besondere Gesetzesbestimmung dem Zivilrichter zugewiesen sind.
 
 Art. 73*
 
@@ -1513,15 +1514,24 @@ Art. 78*
 Art. 79*
 1
 
-(3.4.3.)
+…*
 
-(3.4.4.)
+23
+24
+
+26
+
+SR 272.
+sGS 961.2.
 
 Klagefälle
 a) im allgemeinen
 
-…*
+(3.4.3.)
 
+(3.4.4.)
+
+951.1
 Das Verwaltungsgericht beurteilt öffentlich-rechtliche Streitigkeiten, für deren
 Beurteilung das Bundesrecht eine einzige kantonale Gerichtsbehörde vorschreibt.
 Die Zuweisung an das Versicherungsgericht gemäss Art. 65 Bst. f dieses Gesetzes
@@ -1537,15 +1547,6 @@ Verfügung begründeten Angestelltenverhältnis in Gemeinden; ausgenommen sind
 Ansprüche von Angestellten aus öffentlich-rechtlichen Versicherungen.
 1
 
-23
-24
-
-26
-
-SR 272.
-sGS 961.2.
-
-951.1
 Art. 79ter*
 
 c) Gestaltung des Arbeitsvertrags
@@ -1584,6 +1585,17 @@ c) die Behörde habe wesentliche Tatsachen oder Beweismittel, die zur Zeit des
 Erlasses der Verfügung oder des Entscheides bestanden hätten, nicht gekannt.
 1
 
+25
+26
+27
+
+sGS 143.1.
+sGS 941.1.
+sGS 962.1.
+
+27
+
+951.1
 Auf Wiederaufnahmebegehren wird nur eingetreten, wenn die Gründe mit einem
 ordentlichen Rechtsmittel nicht geltend gemacht werden können und das auch bei
 zumutbarer Sorgfalt unmöglich war.
@@ -1601,17 +1613,6 @@ Ihr Entscheid kann innert vierzehn Tagen an die zuständige Rechtsmittelinstanz
 weitergezogen werden.
 2
 
-25
-26
-27
-
-sGS 143.1.
-sGS 941.1.
-sGS 962.1.
-
-27
-
-951.1
 Art. 83
 
 Frist
@@ -1653,8 +1654,11 @@ Art. 28 Abs. 2 dieses Gesetzes findet sachgemässe Anwendung.
 
 Art. 86
 
+28
+
 Ergänzende Vorschriften
 
+951.1
 Soweit dieser Abschnitt nichts anderes bestimmt, finden auf die Wiederaufnahmebegehren und auf die Anfechtung von Entscheiden darüber die Vorschriften
 über den Rekurs bzw. über die Beschwerde sachgemässe Anwendung.
 1
@@ -1668,13 +1672,6 @@ die Wiederaufnahme des Verfahrens nach den Vorschriften der Schweizerischen
 Zivilprozessordnung vom 19. Dezember 2008 betreffend die Revision. 28
 1
 
-28
-
-28
-
-Art. 328 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
-
-951.1
 F. Rechtsverweigerungsbeschwerde
 Art. 88
 
@@ -1707,9 +1704,16 @@ d)* …
 
 Weitergezogen werden können:*
 a)* der Entscheid nach Abs. 1 Bst. a dieser Bestimmung mit Rekurs an das zuständige Departement;
-b)* der Entscheid nach Abs. 1 Bst. b und Abs. 2 Bst. a dieser Bestimmung mit Beschwerde an das Verwaltungsgericht.
 2
 
+28
+
+Art. 328 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
+
+29
+
+951.1
+b)* der Entscheid nach Abs. 1 Bst. b und Abs. 2 Bst. a dieser Bestimmung mit Beschwerde an das Verwaltungsgericht.
 Art. 90
 
 Frist
@@ -1722,9 +1726,6 @@ Die Beschwerde, mit der die ungerechtfertigte Verzögerung einer Amtshandlung
 geltend gemacht wird, ist an keine Frist gebunden.
 2
 
-29
-
-951.1
 Art. 91
 
 Aufschiebende Wirkung
@@ -1768,6 +1769,15 @@ Behörde für Zwangsmassnahmen im Ausländerrecht.30
 
 Er kann Fälle Mitgliedern der Verwaltungsrekurskommission zuteilen.
 
+29
+30
+
+30
+
+Art. 319 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
+Art. 73 ff. des BG über Ausländerinnen und Ausländer vom 16. Dezember 2005, SR 142.20.
+
+951.1
 Art. 93ter*
 
 a) Verfahren
@@ -1786,15 +1796,6 @@ Ist der Rechtsspruch unklar, unvollständig oder widersprüchlich, erläutert ih
 Behörde oder das Gericht auf Antrag oder von Amtes wegen.
 1
 
-29
-30
-
-30
-
-Art. 319 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
-Art. 73 ff. des BG über Ausländerinnen und Ausländer vom 16. Dezember 2005, SR 142.20.
-
-951.1
 Art. 93quinquies* b) Verfahren
 Das Erläuterungsgesuch ist schriftlich einzureichen. Es bezeichnet die beanstandeten Punkte des Rechtsspruchs.
 1
@@ -1831,6 +1832,9 @@ Wer eine Amtshandlung zum eigenen Vorteil oder durch sein Verhalten veranlasst, 
 der Barauslagen der Behörde verpflichtet werden.
 1
 
+31
+
+951.1
 Die Kostenverfügung wird von der in der Hauptsache zuständigen Behörde getroffen.
 2
 
@@ -1842,9 +1846,6 @@ In Streitigkeiten hat jener Beteiligte die Kosten zu tragen, dessen Begehren gan
 oder teilweise abgewiesen werden.
 1
 
-31
-
-951.1
 Kosten, die ein Beteiligter, sein Rechtsbeistand oder sein Vertreter durch Trölerei
 oder anderes ungehöriges Verhalten oder durch Verletzung wesentlicher Verfahrensvorschriften veranlasst, gehen zu seinen Lasten. Ferner hat jeder Beteiligte,
 sein Rechtsbeistand oder sein Vertreter die Kosten zu übernehmen, die durch
@@ -1894,6 +1895,9 @@ Fr. 30'000.–;
 c)* im Bewilligungsverfahren betreffend die Errichtung von Anlagen zur Erzeugung neuer erneuerbarer Energie.
 1
 
+32
+
+951.1
 2
 
 Vorbehalten bleiben die Bestimmungen von Art. 95 Abs. 2 dieses Gesetzes.
@@ -1906,9 +1910,6 @@ a) Anspruch
 In Klagefällen und im Beschwerdeverfahren vor Verwaltungsgericht besteht Anspruch auf Ersatz der ausseramtlichen Kosten.
 1
 
-32
-
-951.1
 Im Rekursverfahren werden ausseramtliche Kosten entschädigt, soweit sie aufgrund der Sach- oder Rechtslage notwendig und angemessen erscheinen.
 2
 
@@ -1951,6 +1952,15 @@ Im Verfahren vor Verwaltungsbehörden bewilligt das zuständige Departement
 die unentgeltliche Rechtspflege und die unentgeltliche Rechtsverbeiständung.
 3
 
+31
+32
+
+Art. 95 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
+Art. 117 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
+
+33
+
+951.1
 Art. 100
 
 Ergänzende Vorschriften
@@ -1962,20 +1972,6 @@ Kosten.*
 Sie regelt insbesondere die Gebührenansätze34 sowie die Entschädigungen an
 Zeugen und Sachverständige.*
 2
-
-31
-32
-33
-34
-
-Art. 95 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
-Art. 117 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
-VGV, sGS 821.1.
-GebT, sGS 821.5; siehe im übrigen Spezialgesetzgebung.
-
-33
-
-951.1
 
 Fünfter Teil: Vollstreckung
 Art. 101
@@ -2023,6 +2019,17 @@ a) Geld- und Sicherheitsleistungen
 Ist die Verfügung oder der Entscheid auf eine Geld- oder Sicherheitsleistung gerichtet, so erfolgt die Zwangsvollstreckung nach den Vorschriften über die Schuldbetreibung.35
 1
 
+33
+34
+35
+
+34
+
+VGV, sGS 821.1.
+GebT, sGS 821.5; siehe im übrigen Spezialgesetzgebung.
+BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1; EG zum BG über
+
+951.1
 Art. 105
 
 b) Handlungen, Duldungen, Unterlassungen
@@ -2031,14 +2038,6 @@ Ist die Verfügung oder der Entscheid auf Vornahme einer Handlung, auf Duldung o
 nötig mit polizeilicher Hilfe, auf dem Wege der Ersatzvornahme durch die Behörde oder einen von ihr beauftragten Dritten oder durch unmittelbaren Zwang.
 1
 
-35
-
-34
-
-BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1; EG zum BG über
-Schuldbetreibung und Konkurs, sGS 971.1,
-
-951.1
 Sofern nicht Gefahr im Verzug liegt, muss das Zwangsmittel unter Ansetzung einer angemessenen Frist angedroht werden.
 2
 
@@ -2087,6 +2086,22 @@ Art. 111
 
 d) Verantwortlichkeitsgesetz40
 
+36
+37
+38
+39
+40
+
+Schuldbetreibung und Konkurs, sGS 971.1,
+Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
+Art. 335 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Überholt durch Art. 106 lit. a StVG, sGS 140.1.
+Überholt durch II. NG zum VG, nGS 35–35 (sGS 161.1).
+
+35
+
+951.1
 Art. 112
 
 e) Erziehungsgesetz41
@@ -2095,23 +2110,6 @@ Art. 113*
 
 …
 
-36
-37
-38
-39
-40
-41
-
-Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
-Art. 335 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Überholt durch Art. 106 lit. a StVG, sGS 140.1.
-Überholt durch II. NG zum VG, nGS 35–35 (sGS 161.1).
-Überholt durch Art. 139 lit. a VSG, sGS 213.1
-
-35
-
-951.1
 Art. 114
 
 g) EG zum BG über die AHV42
@@ -2162,14 +2160,7 @@ Art. 125*
 
 …
 
-Art. 126*
-
-…
-
-Art. 127
-
-51
-
+41
 42
 43
 44
@@ -2179,10 +2170,10 @@ Art. 127
 48
 49
 50
-51
 
 36
 
+Überholt durch Art. 139 lit. a VSG, sGS 213.1
 Überholt durch Art. 20 lit. a des EG zur Bundesgesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung, sGS 350.1.
 Überholt durch Art. 18 lit. a des GRB über die Arbeitslosenhilfe vom 13. Januar 1994, nGS
 29–16 (sGS 361.12; aufgehoben).
@@ -2194,9 +2185,16 @@ Juni 1968, sGS 385.1 (aufgehoben).
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Überholt durch Art. 120 lit. a StrG, sGS 732.1.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
 
 951.1
+Art. 126*
+
+…
+
+Art. 127
+
+51
+
 Art. 128
 
 u) Gebäudeversicherungsgesetz 52
@@ -2251,6 +2249,7 @@ Finanzreferendum
 Dieses Gesetz ist gemäss Art. 10 des Gesetzes über den kantonalen Finanzhaushalt und das Finanzreferendum vom 17. Juni 1929 58 der Volksabstimmung zu unterstellen.
 1
 
+51
 52
 53
 54
@@ -2259,6 +2258,7 @@ Dieses Gesetz ist gemäss Art. 10 des Gesetzes über den kantonalen Finanzhausha
 57
 58
 
+Änderungen bisherigen Rechts werden nicht aufgeführt.
 Überholt durch Art. 63 MelG, sGS 633.1.
 Überholt durch Art. 31 DG, sGS 161.3.
 Überholt durch Art. 46 AnwG, sGS 963.70.
@@ -2522,6 +2522,7 @@ Art. 39quater
 Art. 40
 Art. 41
 Art. 41
+Art. 41, Abs. 1, a)
 Art. 41, Abs. 1, f)
 Art. 41, Abs. 1, h), 7.
 Art. 41, Abs. 1, i)
@@ -2530,6 +2531,8 @@ Art. 41ter
 Art. 41ter
 Art. 41quater
 Art. 42
+Art. 42, Abs. 1, ater)
+Art. 42, Abs. 1, c)
 Art. 43
 Art. 43bis
 Art. 43bis, Abs. 1, a)
@@ -2537,9 +2540,6 @@ Art. 43bis, Abs. 1, b)
 Art. 43bis, Abs. 2
 Art. 43bis, Abs. 3
 Art. 43ter
-Art. 43ter, Abs. 1
-Art. 44
-Art. 45
 
 40
 
@@ -2567,6 +2567,7 @@ geändert
 geändert
 Artikeltitel geändert
 aufgehoben
+aufgehoben
 geändert
 aufgehoben
 aufgehoben
@@ -2574,6 +2575,8 @@ eingefügt
 Artikeltitel geändert
 eingefügt
 geändert
+geändert
+aufgehoben
 aufgehoben
 geändert
 geändert
@@ -2581,9 +2584,6 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
 45–99
@@ -2660,6 +2660,7 @@ keine Angabe
 keine Angabe
 01.06.2017
 
+2017-064
 2015-063
 2017-032
 2017-032
@@ -2667,6 +2668,7 @@ keine Angabe
 47–149
 2017-032
 
+25.04.2017
 18.11.2014
 31.01.2017
 31.01.2017
@@ -2674,6 +2676,7 @@ keine Angabe
 24.04.2012
 31.01.2017
 
+01.01.2018
 01.04.2016
 01.06.2017
 01.06.2017
@@ -2683,6 +2686,8 @@ keine Angabe
 
 2017-032
 42–55
+2017-064
+2017-063
 42–55
 42–55
 2016-053
@@ -2690,12 +2695,11 @@ keine Angabe
 2017-032
 2017-032
 31–27
-2017-032
-47–149
-42–99
 
 31.01.2017
 23.01.2007
+25.04.2017
+27.06.2017
 23.01.2007
 23.01.2007
 04.08.2015
@@ -2703,25 +2707,24 @@ keine Angabe
 31.01.2017
 31.01.2017
 09.11.1995
-31.01.2017
-24.04.2012
-17.06.2007
 
 01.06.2017
 keine Angabe
+01.01.2018
+01.01.2018
 keine Angabe
 keine Angabe
 01.06.2016
 01.06.2016
 01.06.2017
 01.06.2017
-keine Angabe
-01.06.2017
-01.01.2013
 keine Angabe
 
 951.1
 Bestimmung
+Art. 43ter, Abs. 1
+Art. 44
+Art. 45
 Art. 46, Abs. 2
 Art. 47, Abs. 3
 Art. 49
@@ -2761,11 +2764,11 @@ Gliederungstitel 3.4.1bis.
 Art. 71a
 Art. 71b
 Art. 71c
-Art. 71d
-Art. 71e
-Art. 71f
 
 Änderungstyp
+geändert
+geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -2805,11 +2808,11 @@ eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
-eingefügt
-eingefügt
 
 nGS-Fundstelle
+2017-032
+47–149
+42–99
 44–102
 31–27
 42–55
@@ -2835,6 +2838,9 @@ nGS-Fundstelle
 2017-032
 
 Erlassdatum
+31.01.2017
+24.04.2012
+17.06.2007
 17.02.2009
 09.11.1995
 23.01.2007
@@ -2860,6 +2866,9 @@ Erlassdatum
 31.01.2017
 
 Vollzugsbeginn
+01.06.2017
+01.01.2013
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2900,9 +2909,6 @@ keine Angabe
 47–149
 47–149
 47–149
-47–149
-2017-032
-2017-032
 
 31.01.2017
 31.01.2017
@@ -2920,9 +2926,6 @@ keine Angabe
 24.04.2012
 24.04.2012
 24.04.2012
-24.04.2012
-31.01.2017
-31.01.2017
 
 01.06.2017
 01.06.2017
@@ -2940,14 +2943,14 @@ keine Angabe
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.06.2017
-01.06.2017
 
 41
 
 951.1
 Bestimmung
+Art. 71d
+Art. 71e
+Art. 71f
 Art. 71g
 Gliederungstitel 3.4.2.
 Art. 72
@@ -2988,13 +2991,13 @@ Art. 93sexies
 Art. 93septies
 Art. 95, Abs. 2
 Art. 95, Abs. 3
-Art. 96bis
-Art. 97bis
-Art. 97bis, Abs. 1, b)
 
 42
 
 Änderungstyp
+geändert
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
@@ -3032,14 +3035,14 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-geändert
-geändert
 eingefügt
 geändert
 geändert
 
 nGS-Fundstelle
+47–149
+2017-032
+2017-032
 2017-032
 35–35
 35–35
@@ -3080,11 +3083,11 @@ nGS-Fundstelle
 45–99
 2017-032
 34–54
-23–81
-47–149
-2017-032
 
 Erlassdatum
+24.04.2012
+31.01.2017
+31.01.2017
 31.01.2017
 26.05.2000
 26.05.2000
@@ -3125,11 +3128,11 @@ Erlassdatum
 15.06.2010
 31.01.2017
 01.04.1999
-12.06.1988
-24.04.2012
-31.01.2017
 
 Vollzugsbeginn
+01.01.2013
+01.06.2017
+01.06.2017
 01.06.2017
 keine Angabe
 keine Angabe
@@ -3170,12 +3173,12 @@ keine Angabe
 keine Angabe
 01.06.2017
 keine Angabe
-keine Angabe
-01.01.2013
-01.06.2017
 
 951.1
 Bestimmung
+Art. 96bis
+Art. 97bis
+Art. 97bis, Abs. 1, b)
 Art. 97bis, Abs. 1, c)
 Art. 98
 Art. 98bis
@@ -3196,6 +3199,9 @@ Art. 134, Abs. 1
 Änderungstyp
 eingefügt
 geändert
+geändert
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -3212,6 +3218,9 @@ eingefügt
 geändert
 
 nGS-Fundstelle
+23–81
+47–149
+2017-032
 2017-032
 45–99
 19–91
@@ -3230,6 +3239,9 @@ nGS-Fundstelle
 31–27
 
 Erlassdatum
+12.06.1988
+24.04.2012
+31.01.2017
 31.01.2017
 15.06.2010
 31.05.1984
@@ -3248,6 +3260,9 @@ Erlassdatum
 09.11.1995
 
 Vollzugsbeginn
+keine Angabe
+01.01.2013
+01.06.2017
 01.06.2017
 keine Angabe
 keine Angabe
@@ -3285,9 +3300,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
 3, 477
@@ -3303,9 +3315,6 @@ nGS-Fundstelle
 29–44
 29–44
 29–68
-31–27
-31–27
-31–27
 31–27
 31–27
 31–27
@@ -3334,15 +3343,9 @@ Erlassdatum
 09.11.1995
 09.11.1995
 09.11.1995
-09.11.1995
-09.11.1995
-09.11.1995
 
 Vollzugsbeginn
 01.07.1966
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -3382,14 +3385,14 @@ Art. 47, Abs. 3
 Art. 60bis
 Art. 60bis, Abs. 1
 Art. 61, Abs. 1
-Gliederungstitel 3.4.3.
-Art. 76, Abs. 1
-Art. 77, Abs. 1
 
 43
 
 951.1
 Erlassdatum
+09.11.1995
+09.11.1995
+09.11.1995
 09.11.1995
 09.11.1995
 09.11.1995
@@ -3429,9 +3432,6 @@ Erlassdatum
 01.06.2008
 17.02.2009
 17.02.2009
-15.06.2010
-15.06.2010
-15.06.2010
 15.06.2010
 
 44
@@ -3472,16 +3472,19 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 01.01.2013
 01.10.2008
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 
 Bestimmung
+Gliederungstitel 3.4.3.
+Art. 76, Abs. 1
+Art. 77, Abs. 1
 Art. 78
 Art. 79, Abs. 1
 Art. 79, Abs. 1, b)
@@ -3522,9 +3525,6 @@ Art. 93bis
 Art. 1, Abs. 1, a)
 Art. 46, Abs. 2
 Art. 7bis
-Art. 8
-Art. 10bis
-Art. 11bis
 
 Änderungstyp
 geändert
@@ -3535,6 +3535,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -3564,14 +3567,14 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
-geändert
-eingefügt
 geändert
 geändert
 eingefügt
 
 nGS-Fundstelle
+31–27
+31–27
+31–27
 31–27
 31–27
 31–27
@@ -3612,9 +3615,6 @@ nGS-Fundstelle
 44–102
 44–102
 45–99
-45–99
-45–99
-45–99
 
 951.1
 Erlassdatum
@@ -3654,13 +3654,13 @@ Erlassdatum
 15.06.2010
 15.06.2010
 15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
 25.01.2011
 25.01.2011
 25.01.2011
 25.01.2011
-25.01.2011
-19.04.2011
-24.04.2012
 
 Vollzugsbeginn
 keine Angabe
@@ -3705,9 +3705,12 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-01.01.2013
+keine Angabe
 
 Bestimmung
+Art. 8
+Art. 10bis
+Art. 11bis
 Art. 13
 Art. 15bis
 Art. 24
@@ -3748,11 +3751,11 @@ Art. 7
 Art. 65
 Art. 79bis
 Art. 79ter
-Art. 80
-Art. 41
-Art. 9
 
 Änderungstyp
+geändert
+geändert
+eingefügt
 geändert
 eingefügt
 geändert
@@ -3793,9 +3796,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
 45–99
@@ -3834,18 +3834,21 @@ nGS-Fundstelle
 45–99
 45–99
 45–99
+45–99
+45–99
+45–99
 47–31
 47–31
 47–31
 47–31
-47–31
-47–21
-47–149
 
 45
 
 951.1
 Erlassdatum
+25.01.2011
+19.04.2011
+24.04.2012
 24.04.2012
 24.04.2012
 24.04.2012
@@ -3885,6 +3888,9 @@ Erlassdatum
 31.01.2017
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -3924,6 +3930,9 @@ Vollzugsbeginn
 01.06.2017
 
 Bestimmung
+Art. 80
+Art. 41
+Art. 9
 Art. 11
 Art. 30
 Art. 41ter
@@ -3964,25 +3973,19 @@ Art. 39bis
 
 31.01.2017
 31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
 
-01.06.2017
-01.06.2017
-01.06.2017
 01.06.2017
 01.06.2017
 
 Art. 39bis, Abs. 1, a)
 Art. 39bis, Abs. 1, a), 1.
-Art. 39bis, Abs. 1, a), 2.
-Art. 39bis, Abs. 1, a), 3.
-Art. 39bis, Abs. 2
 
 46
 
 Änderungstyp
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -4022,11 +4025,11 @@ aufgehoben
 Artikeltitel geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-geändert
 
 nGS-Fundstelle
+47–31
+47–21
+47–149
 47–149
 47–149
 47–149
@@ -4066,16 +4069,24 @@ nGS-Fundstelle
 2017-032
 2017-032
 2017-032
-2017-032
-2017-032
-2017-032
 
 951.1
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+
+Vollzugsbeginn
+01.06.2017
+01.06.2017
+01.06.2017
 01.06.2017
 
 Bestimmung
+Art. 39bis, Abs. 1, a), 2.
+Art. 39bis, Abs. 1, a), 3.
+Art. 39bis, Abs. 2
 Art. 41
 
 31.01.2017
@@ -4133,6 +4144,9 @@ Art. 60
 31.01.2017
 31.01.2017
 31.01.2017
+25.04.2017
+25.04.2017
+27.06.2017
 
 01.06.2017
 01.06.2017
@@ -4153,6 +4167,9 @@ Art. 60
 01.06.2017
 01.06.2017
 01.06.2017
+01.01.2018
+01.01.2018
+01.01.2018
 
 Art. 60, Abs. 1
 Art. 60, Abs. 1, a)
@@ -4173,8 +4190,14 @@ Art. 89, Abs. 2, b)
 Art. 95, Abs. 2
 Art. 97bis, Abs. 1, b)
 Art. 97bis, Abs. 1, c)
+Art. 41, Abs. 1, a)
+Art. 42, Abs. 1, ater)
+Art. 42, Abs. 1, c)
 
 Änderungstyp
+eingefügt
+eingefügt
+geändert
 Artikeltitel geändert
 geändert
 aufgehoben
@@ -4205,6 +4228,9 @@ eingefügt
 geändert
 geändert
 eingefügt
+aufgehoben
+geändert
+aufgehoben
 
 nGS-Fundstelle
 2017-032
@@ -4237,5 +4263,11 @@ nGS-Fundstelle
 2017-032
 2017-032
 2017-032
+2017-032
+2017-032
+2017-032
+2017-064
+2017-064
+2017-063
 
 47
