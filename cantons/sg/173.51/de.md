@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "173.51"
 title: "Dekret über den Finanzhaushalt des Katholischen Konfessionsteils"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/80913/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/80917/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16383"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Dekret
 über den Finanzhaushalt des Katholischen Konfessionsteils
 (Finanzdekret)
-vom 17. November 2015 (Stand 1. Januar 2016)
+vom 17. November 2015 (Stand 1. Januar 2018)
 
 Das Katholische Kollegium des Kantons St.Gallen
 erlässt
@@ -34,7 +34,7 @@ Geltungsbereich und Zweck
 Dieses Dekret regelt die Grundsätze des Finanzhaushalts des Katholischen Konfessionsteils.
 1
 
-Zwecke des Dekretes sind die Gesamtsteuerung des Haushaltes, die Ausgabenbewilligung und die Rechnungslegung.
+Zwecke des Dekretes sind die Gesamtsteuerung des Haushaltes, die Ausgaben bewilligung und die Rechnungslegung.
 2
 
 Art. 2
@@ -45,10 +45,9 @@ Die Rechnung des Katholischen Konfessionsteils wird nach den anerkannten
 Grundsätzen der ordnungsmässigen Rechnungslegung erstellt.
 1
 
-Die Rechnungslegung zeigt ein Bild des Finanzhaushalts, das möglichst weitgehend der tatsächlichen Vermögens-, Finanz- und Ertragslage entspricht. Sie richtet
-sich nach den Grundsätzen der Bruttodarstellung, der Periodenabgrenzung, der
-Fortführung, der Wesentlichkeit, der Verständlichkeit, der Zuverlässigkeit, der
-Vergleichbarkeit und der Stetigkeit.
+Die Rechnungslegung zeigt ein Bild des Finanzhaushalts, das möglichst weitgehend der tatsächlichen Vermögens-, Finanz- und Ertragslage entspricht. Sie richtet sich nach den Grundsätzen der Bruttodarstellung, der Periodenabgrenzung,
+der Fortführung, der Wesentlichkeit, der Verständlichkeit, der Zuverlässigkeit,
+der Vergleichbarkeit und der Stetigkeit.
 2
 
 Der Administrationsrat legt nähere Bestimmungen über die Anforderungen an
@@ -65,14 +64,16 @@ nGS 2016-042
 
 173.51
 Art. 3
-1
 
 Haushaltsgleichgewicht
 
-Das kumulierte Ergebnis der Erfolgsrechnung soll mittelfristig ausgeglichen sein.
+Das kumulierte Ergebnis der Erfolgsrechnung soll mittelfristig ausgeglichen
+sein.
+1
 
 Weist die Bilanz einen Bilanzfehlbetrag aus, ist dieser jährlich um mindestens 20
-Prozent des Restbuchwertes abzutragen; die entsprechenden Beträge sind im Budget zu berücksichtigen.
+Prozent des Restbuchwertes abzutragen; die entsprechenden Beträge sind im
+Budget zu berücksichtigen.
 2
 
 2. Gesamtsteuerung des Haushaltes
@@ -83,7 +84,8 @@ Art. 4
 Grundsätze der Haushaltsführung
 
 Die Haushaltsführung richtet sich nach den Grundsätzen der Gesetzmässigkeit
-und des Haushaltsgleichgewichts. Dabei sind insbesondere auch ethische und ökologische Aspekte zu berücksichtigen.
+und des Haushaltsgleichgewichts. Dabei sind insbesondere auch ethische und
+ökologische Aspekte zu berücksichtigen.
 1
 
 Der Administrationsrat legt Einzelheiten über Haushaltsgrundsätze durch Reglement fest.
@@ -113,14 +115,16 @@ Kollegium zur Beschlussfassung vor.
 Grundsätzlich hat der Ertrag den Aufwand zu decken.
 
 Das Kollegium legt das Budget jeweils bis zum 31. Dezember des dem Rechnungsjahr vorausgehenden Jahres fest. Liegt am 1. Januar noch kein genehmigtes
-Budget vor, ist der Administrationsrat ermächtigt, die für die ordentliche Tätigkeit
-notwendigen Ausgaben zu tätigen.
+Budget vor, ist der Administrationsrat ermächtigt, die für die ordentliche Tätig keit notwendigen Ausgaben zu tätigen.
 3
 
-Die Budgetierung richtet sich nach den Grundsätzen der Jährlichkeit, der Spezifkation, der Vollständigkeit, der Vergleichbarkeit und der Bruttodarstellung. Der
+Die Budgetierung richtet sich nach den Grundsätzen der Jährlichkeit, der Spezi fikation, der Vollständigkeit, der Vergleichbarkeit und der Bruttodarstellung. Der
 Administrationsrat regelt die Einzelheiten für die Budgetierung durch Reglement.
 4
 
+2
+
+173.51
 Art. 7
 
 Zentralsteuer: Steuerfuss und Einzug
@@ -129,9 +133,6 @@ Der Administrationsrat beantragt dem Kollegium jährlich mit der Vorlage über
 den Budgetentwurf die Höhe des Zentralsteuerfusses.
 1
 
-2
-
-173.51
 2
 
 Er erlässt Weisungen über den Vollzug des Zentralsteuereinzuges.
@@ -147,7 +148,8 @@ Der Jahresrechnung werden die Zahlen der Bilanz, der Erfolgsrechnung und der
 Investitionsrechnung des Vorjahres beigefügt.
 2
 
-Der Administrationsrat legt nähere Bestimmungen zur Jahresrechnung durch Reglement fest.
+Der Administrationsrat legt nähere Bestimmungen zur Jahresrechnung durch
+Reglement fest.
 3
 
 Art. 9
@@ -167,17 +169,16 @@ Art. 10
 
 (3.)
 
-Begrif
+Begriff
 
-Ein Kredit ist die Ermächtigung, für einen bestimmten Zweck bis zu einem bestimmten Betrag fnanzielle Verpflichtungen einzugehen.
+Ein Kredit ist die Ermächtigung, für einen bestimmten Zweck bis zu einem bestimmten Betrag finanzielle Verpflichtungen einzugehen.
 1
 
 2
 
 Kredite sind vor dem Eingehen neuer Verpflichtungen einzuholen.
 
-Kredite sind in Form von Verpflichtungskrediten, Zusatzkrediten, Budgetkrediten
-oder Nachtragskrediten zu beantragen.
+Kredite sind in Form von Verpflichtungskrediten, Zusatzkrediten, Budgetkrediten oder Nachtragskrediten zu beantragen.
 3
 
 4
@@ -188,10 +189,12 @@ Kredite sind für jenen Zweck zu verwenden, für den sie bewilligt wurden.
 
 Nicht beanspruchte Kredite verfallen grundsätzlich.
 
-Kredite werden aufgrund sorgfältiger Schätzungen des voraussichtlichen Bedarfs
-festgelegt.
+Kredite werden aufgrund sorgfältiger Schätzungen des voraussichtlichen Bedarfs festgelegt.
 6
 
+3
+
+173.51
 Art. 11
 
 Verpflichtungskredit
@@ -202,13 +205,10 @@ besonders zu beschliessen.
 
 Verpflichtungskredite sind notwendig für:
 a) einmalige neue Ausgaben von mehr als zwei Prozent des Zentralsteuerertrages;
+b) während mindestens zehn Jahren wiederkehrende neue Ausgaben von jährlich mehr als einem Prozent des Zentralsteuerertrages. Ausgenommen sind
+Personalaufwendungen.
 2
 
-3
-
-173.51
-b) während mindestens zehn Jahren wiederkehrende neue Ausgaben von jährlich
-mehr als einem Prozent des Zentralsteuerertrages. Ausgenommen sind Personalaufwendungen.
 Massgebend für die Berechnung ist der gesamte Zentralsteuerertrag des letzten
 Rechnungsjahres, aufgerundet auf die nächsten tausend Franken.
 3
@@ -221,13 +221,10 @@ Art. 12
 
 Zusatzkredit
 
-Der Zusatzkredit ist die Ergänzung eines nicht ausreichenden Verpflichtungskredites.
+Der Zusatzkredit ist die Ergänzung eines nicht ausreichenden Verpflichtungs kredites.
 1
 
-Zeigt sich vor oder während der Ausführung eines Vorhabens, dass der bewilligte
-Verpflichtungskredit erheblich überschritten wird, muss der Administrationsrat
-sobald als möglich den erforderlichen Zusatzkredit einholen. Ausgenommen sind
-teuerungsbedingte Kreditüberschreitungen.
+Zeigt sich vor oder während der Ausführung eines Vorhabens, dass der bewil ligte Verpflichtungskredit erheblich überschritten wird, muss der Administrationsrat sobald als möglich den erforderlichen Zusatzkredit einholen. Ausgenommen sind teuerungsbedingte Kreditüberschreitungen.
 2
 
 3
@@ -242,50 +239,51 @@ Mit dem Budgetkredit ermächtigt das Kollegium den Administrationsrat, die
 Jahresrechnung für den angegebenen Zweck bis zum beschlossenen Betrag zu belasten.
 1
 
-Reicht der Budgetkredit nicht aus, beantragt der Administrationsrat dem Kollegium vor dem Eingehen neuer Verpflichtungen, einen Nachtragskredit zu beschliessen. Unumgängliche Ausgaben, für die kein Nachtragskredit eingeholt werden konnte, sind als Kreditüberschreitung dem Kollegium mit der Jahresrechnung
-zur Genehmigung zu unterbreiten.
+Reicht der Budgetkredit nicht aus, beantragt der Administrationsrat dem Kollegium vor dem Eingehen neuer Verpflichtungen, einen Nachtragskredit zu beschliessen. Unumgängliche Ausgaben, für die kein Nachtragskredit eingeholt
+werden konnte, sind als Kreditüberschreitung dem Kollegium mit der Jahresrechnung zur Genehmigung zu unterbreiten.
 2
 
 Nicht beanspruchte Budget- und Nachtragskredite verfallen am Ende des Rechnungsjahres.
 3
 
 Der Administrationsrat kann im Fall von zeitlichen Verzögerungen bei der Verwirklichung von Investitionsvorhaben, Einzelmassnahmen oder Projekten nicht
-vollständig beanspruchte Budget- und Nachtragskredite, die bereits bewilligt wurden, auf das Folgejahr übertragen.
+vollständig beanspruchte Budget- und Nachtragskredite, die bereits bewilligt
+wurden, auf das Folgejahr übertragen.
 4
 
+4
+
+173.51
 Art. 14
 
 Kredite für unvorhergesehene Ausgaben
 
 Der Administrationsrat verfügt für unvorhergesehene, im Budget nicht enthaltene Ausgaben über folgende Kredite:
 a) für einmalige neue Ausgaben bis zu einem Prozent des Zentralsteuerertrages;
-1
-
-4
-
-173.51
 b) für während mindestens zehn Jahren wiederkehrende neue Ausgaben bis zu
 einem halben Prozent des Zentralsteuerertrages.
+1
+
 Ohne Kredit kann der Administrationsrat Ausgaben zur Abwendung drohender
-Gefahr oder zur Wahrung erheblicher Interessen des Konfessionsteils beschliessen.
-Über solche Beschlüsse ist das Kollegium so bald als möglich zu orientieren.
+Gefahr oder zur Wahrung erheblicher Interessen des Konfessionsteils beschliessen. Über solche Beschlüsse ist das Kollegium so bald als möglich zu orientieren.
 2
 
 Art. 15
 
 Spezialfinanzierungen
 
-Spezialfnanzierungen liegen vor, wenn Mittel zur Erfüllung bestimmter öffentlicher Aufgaben zweckgebunden sind. Die Errichtung einer Spezialfnanzierung bedarf der Grundlage in einem Dekret. Zentralsteuern dürfen nicht zweckgebunden
-werden.
+Spezialfinanzierungen liegen vor, wenn Mittel zur Erfüllung bestimmter öffentlicher Aufgaben zweckgebunden sind. Die Errichtung einer Spezialfinanzierung
+bedarf der Grundlage in einem Dekret. Zentralsteuern dürfen nicht zweckgebunden werden.
 1
 
-Aufwand und Ertrag der Spezialfnanzierungen werden in der Erfolgsrechnung
-verbucht, Investitionsausgaben und -einnahmen in der Investitionsrechnung. Saldi
-von Spezialfnanzierungen werden bilanziert.
+Aufwand und Ertrag der Spezialfinanzierungen werden in der Erfolgsrechnung
+verbucht, Investitionsausgaben und -einnahmen in der Investitionsrechnung.
+Saldi von Spezialfinanzierungen werden bilanziert.
 2
 
-Der Spezialfnanzierung sind in der Regel im Sinne einer Vollkostenrechnung alle
-direkten und kalkulatorischen Aufwände und Ausgaben bzw. Erträge und Einnahmen zu belasten bzw. gutzuschreiben.
+Der Spezialfinanzierung sind in der Regel im Sinne einer Vollkostenrechnung
+alle direkten und kalkulatorischen Aufwände und Ausgaben bzw. Erträge und
+Einnahmen zu belasten bzw. gutzuschreiben.
 3
 
 Art. 16
@@ -300,13 +298,16 @@ Art. 17
 Handänderungskompetenz
 
 Folgende Handänderungen bedürfen der Zustimmung des Kollegiums:
-a) der Erwerb von Grundeigentum zu einem Preis von mehr als acht Prozent des
-Zentralsteuerertrages;
-b) die Veräusserung von Grundeigentum oder Begründung von Baurechten,
-wenn die amtliche Verkehrswertschätzung oder die Anlagekosten den Betrag
-von vier Prozent des Zentralsteuerertrages übersteigen.
+a) der Erwerb von Grundeigentum zu einem Preis von mehr als acht Prozent
+des Zentralsteuerertrages;
+b)* die Veräusserung von Grundeigentum, wenn die amtliche Verkehrswertschätzung oder die Anlagekosten den Betrag von vier Prozent des Zentral steuerertrages übersteigen;
+c)* die Begründung von selbständigen und dauernden Baurechten auf Grundstücken des Verwaltungsvermögens oder für Bauten des Verwaltungsvermögens, wenn die amtliche Verkehrswertschätzung oder die Anlagekosten den
+Betrag von vier Prozent des Zentralsteuerertrages übersteigen.
 1
 
+5
+
+173.51
 Art. 18
 
 Fakultatives Finanzreferendum
@@ -319,9 +320,6 @@ b) während mindestens zehn Jahren wiederkehrende neue Ausgaben von mehr
 als vier Prozent des Zentralsteuerertrages.
 1
 
-5
-
-173.51
 Die Unterstellung unter das fakultative Finanzreferendum ist im Beschluss festzuhalten.
 2
 
@@ -332,11 +330,12 @@ Art. 19
 
 Zweck
 
-Der Konfessionsteil unterhält als Spezialfnanzierung eine Beitragsreserve zur
+Der Konfessionsteil unterhält als Spezialfinanzierung eine Beitragsreserve zur
 Förderung von besonderen Kirchgemeindeaufgaben.
 1
 
-Das Kollegium beschliesst unter Vorbehalt des Finanzreferendums über die Ausrichtung von Beiträgen von mehr als einem Prozent des Zentralsteuerertrages.
+Das Kollegium beschliesst unter Vorbehalt des Finanzreferendums über die
+Ausrichtung von Beiträgen von mehr als einem Prozent des Zentralsteuerertrages.
 2
 
 Der Administrationsrat entscheidet abschliessend über die Ausrichtung der zur
@@ -366,46 +365,75 @@ Fakultatives Referendum
 Dieser Erlass untersteht nach Art. 13bis Abs. 1 Bst. a der Verfassung des Katholischen Konfessionsteils des Kantons St.Gallen vom 18. September 1979 dem fakultativen Referendum.
 1
 
-Art. 23
-
 3
-4
 
 6
 
+Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
+
+173.51
+Art. 23
+
 4
 
-Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
+4
+
 Der Vollzugsbeginn wird nicht aufgeführt.
+
+7
 
 173.51
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 17, Abs. 1, b)
+Art. 17, Abs. 1, c)
 
 Änderungstyp
 Grunderlass
+geändert
+eingefügt
 
 nGS-Fundstelle
 2016-042
+2018-032
+2018-032
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 17.11.2015
+21.11.2017
+21.11.2017
+
+Vollzugsbeginn
 01.01.2016
+01.01.2018
+01.01.2018
+
+Änderungstyp
+Grunderlass
+geändert
+eingefügt
+
+nGS-Fundstelle
+2016-042
+2018-032
+2018-032
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 17.11.2015
+21.11.2017
+21.11.2017
+
+8
+
+Vollzugsbeginn
 01.01.2016
+01.01.2018
+01.01.2018
 
 Bestimmung
 Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-2016-042
-
-7
+Art. 17, Abs. 1, b)
+Art. 17, Abs. 1, c)
