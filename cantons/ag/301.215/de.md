@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.215"
 title: "Pflegeverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/6072/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/6075/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1596"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 301.215
 
 Pflegeverordnung (PflV)
-Vom 21. November 2012 (Stand 1. Januar 2017)
+Vom 21. November 2012 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 4, 6 Abs. 8, 12 Abs. 3, 12c Abs. 3, 13 Abs. 4, 14a Abs. 5,
@@ -187,9 +187,10 @@ Die bau-, feuer- und lebensmittelpolizeilichen Anforderungen müssen erfüllt se
 Es muss ein Vertrag zur pharmazeutischen Betreuung inklusive Notfallkonzept und
 Pensenplan vorliegen.
 7
-Das Gebäude und die Ausstattung müssen derart sein, dass eine einwandfreie Pflege und Betreuung jederzeit gewährleistet ist. Die Anforderungen sind im Reglement
-über die bauliche und betriebliche Infrastruktur in Pflegeeinrichtungen beschrieben
-(Anhang 1). *
+Baute, Anlage und Ausstattung müssen derart sein, dass eine einwandfreie Pflege
+und Betreuung jederzeit gewährleistet ist. Sie sind nach Massgabe der Norm SIA 500 «Hindernisfreie Bauten», Ausgabe 2009, des Schweizerischen Ingenieur- und
+Architektenvereins (SIA) 1) hindernisfrei zu erstellen und haben zudem die
+baulichen und betrieblichen Vorgaben für stationäre Pflegeeinrichtungen sowie Tages- oder Nachtstrukturen mit Pflegeangebot (Anhang 1) zu erfüllen. Enthalten sowohl die Norm SIA 500 als auch der Anhang 1 Bestimmungen über einen Regelungsgegenstand, gehen die Bestimmungen des Anhangs 1 der Norm SIA 500 vor. *
 § 9
 Gesuch
 1
@@ -212,20 +213,23 @@ f)
 Bestätigungen über die Erfüllung der bau-, feuer- und lebensmittelpolizeilichen Anforderungen,
 g)
 Angaben zur ärztlichen, pharmazeutischen und pflegerischen Betreuung inklusive Notfallkonzept,
+1)
+
+4
+
+Die SIA-Normen können bezogen werden bei www.webnorm.ch
+
+301.215
 h)
 Angaben zu weiteren Dienstleistungen der stationären Pflegeeinrichtung,
 i)
 Angaben zur Qualitätssicherung,
 j)
 Tarife und Taxen.
-
-4
-
-301.215
 2
-
-Bei geplanten Neu-, Um- oder Anbauten muss ein Gesuch auf Vorprüfung der
-Einhaltung des Reglements über die bauliche und betriebliche Infrastruktur in Pflegeeinrichtungen gestellt werden. Das Departement hält das Resultat in einem verbindlichen Entscheid fest.
+Bei geplanten Neu-, Um- oder Anbauten kann ein Gesuch auf Vorprüfung der
+Einhaltung von § 8 Abs. 7 eingereicht werden. Das Departement hält das Resultat in
+einem verbindlichen Entscheid fest. *
 
 3.2. Spezialisierte Angebote gemäss § 4 Abs. 4 PflG
 § 10
@@ -281,6 +285,7 @@ Restkostenanspruch generieren.
 Für die Bedarfsberechnung und die Angebotsplanung können sich Regionalplanungsgruppen gemäss § 16 zu einer Versorgungsregion zusammenschliessen.
 § 14
 Gesuch
+1
 Das Gesuch um Aufnahme auf die Pflegeheimliste ist dem Departement schriftlich
 einzureichen und muss folgende Angaben und Unterlagen enthalten:
 a)
@@ -303,8 +308,6 @@ schriftlich zu informieren.
 Bestehen Anzeichen, dass das Projekt nicht oder nur mit erheblicher Verzögerung
 realisiert wird oder unterbleibt die Information gemäss Absatz 3, trifft das Departement geeignete Massnahmen. Insbesondere kann es die provisorische Zusicherung
 widerrufen.
-1
-
 § 15
 Zuständigkeit
 1
@@ -313,7 +316,6 @@ erstellten Pflegeheimkonzeption.
 2
 Das Departement wird damit beauftragt, dem Regierungsrat ein Mal im Jahr über
 Änderungen der Pflegeheimliste Bericht zu erstatten.
-
 6
 
 301.215
@@ -438,8 +440,7 @@ die Stellvertretung der Leitung muss über die in Litera a genannte Ausbildung
 verfügen,
 c)
 die Stellenprozente und die beruflichen Qualifikationen des Fach- und Assistenzpersonals müssen auf den Betreuungs- und Pflegebedarf der anspruchsberechtigten Personen abgestimmt sein,
-d)
-das Reglement über die bauliche und betriebliche Infrastruktur in Pflegeeinrichtungen (Anhang 1) muss eingehalten sein,
+d) * § 8 Abs. 7 muss eingehalten sein,
 e)
 die bau-, feuer- und lebensmittelpolizeilichen Anforderungen müssen erfüllt
 sein.
@@ -480,8 +481,9 @@ Angaben zur Pflege- und Betreuungsqualität,
 i)
 Tarife und Taxen.
 3
-Bei geplanten Neu-, Um- oder Anbauten muss ein Gesuch auf Vorprüfung der
-Einhaltung des Reglements über die bauliche und betriebliche Infrastruktur in Pflegeeinrichtungen gestellt werden. Das Departement hält das Resultat in einem verbindlichen Entscheid fest.
+Bei geplanten Neu-, Um- oder Anbauten kann ein Gesuch auf Vorprüfung der
+Einhaltung von § 8 Abs. 7 eingereicht werden. Das Departement hält das Resultat in
+einem verbindlichen Entscheid fest. *
 1
 
 4.2. Finanzierung und Controlling
@@ -493,17 +495,14 @@ Es gelten die Regelungen für stationäre Pflegeeinrichtungen gemäss den §§ 1
 Zahlungsverkehr
 Die Restkosten gemäss der kantonalen Tarifordnung in Anhang 2 werden den Leistungserbringern auf Rechnung hin direkt von der kantonalen Clearingstelle vergütet,
 die diese ihrerseits der zuständigen Gemeinde weiterverrechnet (Forderungsabtretung).
-
+2
+Die Leistungserbringer sind verpflichtet, der Clearingstelle die monatliche Abrechnung der Restkosten bis zum Ende des jeweils folgenden Monats gemäss den
+Vorgaben des Departements einzureichen. Verspätete Abrechnungen sind zu begründen. *
 1
 
 10
 
 301.215
-2
-
-Die Leistungserbringer sind verpflichtet, der Clearingstelle die monatliche Abrechnung der Restkosten bis zum Ende des jeweils folgenden Monats gemäss den
-Vorgaben des Departements einzureichen. Verspätete Abrechnungen sind zu begründen. *
-
 5. Krankenpflege und Hilfe zu Hause
 5.1. Leistungsumfang
 § 28
@@ -515,7 +514,7 @@ Umfeld realisierbar und ihre Sicherheit gewährleistet ist.
 Das Angebot orientiert sich am Bedarf und umfasst sowohl Langzeit- als auch
 Akutsituationen.
 3
-Das Angebot muss im Weiteren spezialisierte Pflegeangebote in den Bereichen Kinder-, Onkologie- und Psychiatriepflege umfassen.
+Das Angebot muss im Weiteren spezialisierte Pflegeangebote in den Bereichen Kinder-, Onkologie- und Psychiatriepflege sowie Palliative Care umfassen. *
 4
 Schliessen Leistungserbringer mit Leistungsvereinbarung gemäss § 12 Abs. 1 lit. a
 und c PflG mit Organisationen für spezialisierte Pflegeangebote Leistungsvereinbarungen ab, gelten die entsprechenden Organisationen als Leistungserbringer mit
@@ -524,6 +523,7 @@ Leistungsvereinbarung gemäss § 12b PflG.
 
 § 29
 Inhaltliches Mindestangebot
+1
 Das Mindestangebot im Bereich Hilfe zu Hause umfasst
 a)
 Hilfe und Unterstützung im Haushalt (hauswirtschaftliche Leistungen),
@@ -542,12 +542,6 @@ Krankheiten und deren Therapien,
 c)
 Beratung und Begleitung pflegender Angehöriger sowie Koordination der
 notwendigen Leistungen.
-1
-
-11
-
-301.215
-
 § 30
 Zeitliches Mindestangebot
 1
@@ -562,6 +556,10 @@ a)
 tagsüber während mindestens 12 Stunden an allen Wochentagen,
 b)
 abends und nachts ausschliesslich bei bestehenden Betreuungsverhältnissen.
+
+11
+
+301.215
 § 31
 Gemeinwirtschaftliche Leistungen
 1
@@ -594,12 +592,9 @@ Die ambulanten Leistungserbringer führen eine Leistungserfassung sowie eine
 Kostenrechnung, welche die Kostenarten, die Kostenstellen und die Kostenträger
 umfasst. Für die Rechnungslegung ist das Finanzmanual 2011 des Spitex Verbands
 Schweiz massgebend. Bei Bedarf kann das Departement konkretisierende Erläuterungen dazu erlassen.
-
-12
-
-301.215
 § 34
 Zahlungsverkehr für Leistungserbringer ohne Leistungsvereinbarung
+1
 Die Restkosten gemäss der kantonalen Tarifordnung in Anhang 3 werden den Leistungserbringern auf Rechnung hin direkt von der kantonalen Clearingstelle vergütet,
 welche diese ihrerseits der zuständigen Gemeinde weiterverrechnet (Forderungsabtretung).
 2
@@ -608,7 +603,11 @@ a) * dezentraler Leistungserbringung durch Organisationen der Krankenpflege und
 Hilfe zu Hause,
 b) * räumlich begrenzter Leistungserbringung durch Organisationen der Krankenpflege und Hilfe zu Hause,
 c) * Leistungserbringung durch selbständig tätige Pflegefachpersonen.
+12
+
+301.215
 2bis
+
 Das Departement nimmt die Zuordnung in die Tarifkategorien gemäss Absatz
 2 lit. a und b vor. *
 2ter
@@ -617,8 +616,6 @@ Pflegeleistungen gemäss § 28 Abs. 3. *
 3
 Die Leistungserbringer sind verpflichtet, der Clearingstelle die monatliche Abrechnung der Restkosten bis zum Ende des jeweils folgenden Monats gemäss den
 Vorgaben des Departements einzureichen. Verspätete Abrechnungen sind zu begründen. *
-1
-
 § 35
 Rechnungsstellung für Leistungserbringer ohne Leistungsvereinbarung
 1
@@ -643,16 +640,8 @@ b)
 zu den Stellenprozenten und zur beruflichen Qualifikation des Fachpersonals,
 c)
 zum Notfall- und Verfügbarkeitsmanagement.
-
-1)
-
-SR 832.102
-
-13
-
-301.215
 § 35b * Tarifverfahren
-Die Bestimmungen zum Tarifverfahren für Spitäler und Kliniken gemäss Spitalverordnung (SpiV) vom 2. November 2011 1) kommen analog zu Anwendung.
+Die Bestimmungen zum Tarifverfahren für Spitäler und Kliniken gemäss Spitalverordnung (SpiV) vom 2. November 2011 2) kommen analog zu Anwendung.
 1
 
 § 35c * Rechnungslegung und Rechnungsstellung
@@ -661,6 +650,15 @@ Für die Rechnungslegung gelten die Regelungen der entsprechenden Leistungserbri
 Die Leistungserbringer stellen detaillierte, nach Kostenträgern gegliederte, verständliche Rechnungen aus.
 1
 
+1)
+2)
+
+SR 832.102
+SAR 331.212
+
+13
+
+301.215
 6. … *
 § 36 *
 
@@ -691,17 +689,7 @@ gegeben.
 Gemeindegremium gemäss § 14c Abs. 5 PflG
 Das Gemeindegremium setzt sich aus je einem Vertreter aus den Verbänden der
 Gemeindeammänner, der Gemeindeschreiber und der Leiter Finanzen zusammen.
-1
-
-1)
-
-14
-
-SAR 331.212
-
-301.215
 2
-
 Es prüft im Rahmen einer Revision insbesondere die Geschäftsführung der Clearingstelle, die Abrechnungen zwischen Leistungserbringern und den Gemeinden und
 den verrechneten Aufwand der Clearingstelle gegenüber den Gemeinden.
 3
@@ -710,13 +698,20 @@ beauftragen. In diesem Fall hat es die Revisorin beziehungsweise den Revisor zu
 instruieren und den Revisionsbericht abzunehmen.
 4
 Die Revision erfolgt jährlich im ersten Quartal des Folgejahres.
+1
+
 § 39
 Forum für Altersfragen gemäss § 8 PflG
 1
 Das Forum für Altersfragen umfasst maximal 20 Mitglieder.
 2
 Die Mitglieder werden vom Departement berufen.
+
+14
+
+301.215
 3
+
 Bei der Zusammensetzung ist eine ausgewogene Vertretung der Interessengruppen
 (wie zum Beispiel Seniorenorganisationen, Institutionen der Langzeitpflege, Gemeinden, Verwaltung und Politik) und der Regionen zu gewährleisten.
 
@@ -744,13 +739,9 @@ einzureichen.
 Das Departement kann weitere Informationen und Daten einholen, soweit diese zur
 Erfüllung seiner Aufgaben notwendig sind. Diese Daten dürfen ausschliesslich zur
 Erfüllung dieser Aufgaben verwendet werden.
-
-15
-
-301.215
-
 § 41
 Veröffentlichung von Listen und Daten
+1
 Das Departement veröffentlicht *
 a) * die nach Leistungsaufträgen in Kategorien gegliederte Pflegeheimliste,
 b) * Listen mit den zugelassenen Anbietern von Akut- und Übergangspflege und
@@ -764,23 +755,26 @@ Es sorgt für die Veröffentlichung von Tarifen und Taxen und stellt diese so da
 dass ein Vergleich zwischen den Leistungserbringern möglich ist. Es kann gegenüber den Leistungserbringern Standards, Indikatoren und Kriterien für die Benchmark-Vergleiche vorgeben.
 3
 Das Departement teilt den betroffenen Leistungserbringern Vorgaben und Richtlinien sowie allfällige Änderungen rechtzeitig in geeigneter Form mit. *
+15
+
+301.215
 4
+
 Es stellt den Gemeinden die für deren Aufgabenerfüllung erforderlichen Daten in
 geeigneter Form zur Verfügung. Vorbehalten bleiben die in Leistungsvereinbarungen getroffenen Abmachungen über die Auskunftspflicht der Leistungserbringer
 gegenüber den Gemeinden.
-1
-
 § 42
 Anerkannte Tagestaxen gemäss § 2 Abs. 1 lit. a Ziff. 1 ELG-AG
 1
 Bei Personen, die dauernd oder längere Zeit in einem Heim oder Spital leben (in
-Heimen oder Spitälern lebende Personen), wird gemäss § 2 Abs.1 lit. a Ziff. 1 ELGAG als Ausgabe eine Tagestaxe von maximal Fr. 160.– anerkannt.
+Heimen oder Spitälern lebende Personen), wird gemäss § 2 Abs.1 lit. a Ziff. 1
+ELG-AG als Ausgabe eine Tagestaxe von maximal Fr. 160.– anerkannt.
 2
 Personen, bei denen der anrechenbare Betrag gemäss Absatz 1 zur Begleichung der
 Kosten für Pension und Betreuung nicht ausreicht und deshalb eine Sozialhilfeabhängigkeit droht, können bei der Wohnsitzgemeinde einen begründeten Antrag auf
 Anerkennung einer Tagestaxe von maximal Fr. 200.– stellen. Der geprüfte Antrag
-und die entsprechend ermittelte Tagestaxe werden an die SVA Aargau weitergeleitet. Die Wohnsitzgemeinde kann auch von sich einen Antrag auf Erhöhung der anerkannten Tagestaxe stellen. Nach Gutheissung des Antrags durch die SVA erfolgt die
-Anpassung der Tagestaxe im Folgemonat. Sie gilt für mindestens 12 Monate.
+und die entsprechend ermittelte Tagestaxe werden an die SVA Aargau weitergeleitet. Die Wohnsitzgemeinde kann auch von sich aus einen Antrag auf Erhöhung der
+anerkannten Tagestaxe stellen. Nach Gutheissung des Antrags durch die SVA erfolgt die Anpassung der Tagestaxe auf den Zeitpunkt der drohenden Sozialhilfeabhängigkeit. Sie gilt für mindestens 12 Monate. *
 3
 Relevant bei der Prüfung des Antrags gemäss Absatz 2 sind namentlich:
 a)
@@ -789,13 +783,8 @@ b)
 das aktuelle Pflegeangebot,
 c)
 das Betreutenwohl.
-
-16
-
-301.215
 § 43
 Massnahmen
-1
 Das Departement kann nach Verwarnung namentlich folgende Massnahmen anordnen:
 a)
 Beschwerung der Bewilligung mit Auflagen oder Bedingungen,
@@ -812,17 +801,22 @@ Zahlungsaufschub bei Verweigerung der Bekanntgabe der Kostenrechnungen;
 die vorübergehend ungedeckten Kosten dürfen nicht der anspruchsberechtigten Person verrechnet werden,
 g)
 Auditierung bei Verweigerung der Einreichung des Qualitäts-Reportings.
+1
+
 § 44 *
+
+16
 
 …
 
+301.215
 10. Übergangs- und Schlussbestimmungen
 § 45
 Übergangsrecht
 Die vor Inkrafttreten dieser Verordnung erteilten Bewilligungen bleiben grundsätzlich gültig.
 2
-Für die vor dem 1. Januar 2013 bewilligten Institutionsleitungen sind § 8 Abs. 1 lit.
-a–c nicht anwendbar. Bei einem späteren Wechsel der Leitung müssen die Voraussetzungen gemäss § 8 Abs. 1 lit. a–c jedoch vollständig erfüllt sein. *
+Für die vor dem 1. Januar 2013 bewilligten Institutionsleitungen sind § 8 Abs. 1
+lit. a–c nicht anwendbar. Bei einem späteren Wechsel der Leitung müssen die Voraussetzungen gemäss § 8 Abs. 1 lit. a–c jedoch vollständig erfüllt sein. *
 3
 Bei bestehenden bewilligten stationären Pflegeeinrichtungen gilt für die Erfüllung
 der Voraussetzungen gemäss § 8 Abs. 1 lit. d eine Übergangsfrist von einem Jahr ab
@@ -841,7 +835,17 @@ verfügen, haben innert Jahresfrist beim Departement um eine Bewilligung gemäss
 Pflegegesetz beziehungsweise gemäss dieser Verordnung nachzusuchen. Absatz 5
 gilt auch für diese Institutionen.
 *
+7
+…*
 1
+
+§ 45a * …
+§ 45b * Übergangsrecht zur Änderung vom 8. November 2017
+1
+Für bestehende stationäre Pflegeeinrichtungen, die im Zeitpunkt des Inkrafttretens
+von § 8 Abs. 7 in der Fassung vom 8. November 2017 in Bezug auf die bauliche
+oder betriebliche Infrastruktur über eine befristete Bewilligung mit Auflagen verfügen, gilt für die Erfüllung des Anhangs 1 in der Fassung vom 8. November 2017
+eine Übergangsfrist von zwei Jahren ab Inkrafttreten.
 
 1)
 
@@ -850,19 +854,12 @@ SAR 851.200
 17
 
 301.215
-7
 
-Per 1. Januar 2013 gelten für alle Leistungserbringer die Pflegetarife gemäss
-Art. 7a KLV mit Ausnahme der Organisation der Krankenpflege und Hilfe zu Hause
-mit räumlich begrenzter Leistungserbringung. Hier kommt ein reduzierter KLVTarif gemäss Tarifordnung in Anhang 3 zur Anwendung.
-§ 45a * Übergangsrecht zur Änderung vom 4. November 2015
-1
-Der kantonale Anteil zur Vergütung der Akut- und Übergangspflege für das Jahr
-2016 beträgt 55%.
 § 46
 Inkrafttreten
-1
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
+
+1
 
 Aarau, 21. November 2012
 
@@ -922,6 +919,16 @@ Beschluss
 04.11.2015
 10.08.2016
 10.08.2016
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
 
 Inkrafttreten
 01.01.2014
@@ -968,6 +975,16 @@ Inkrafttreten
 01.01.2016
 01.01.2017
 01.01.2017
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 § 8 Abs. 2
@@ -1014,6 +1031,25 @@ Titel 5bis
 § 45a
 Anhang 2
 Anhang 3
+§ 8 Abs. 7
+§ 9 Abs. 2
+§ 24 Abs. 2, lit. d)
+§ 25 Abs. 3
+§ 28 Abs. 3
+§ 42 Abs. 2
+§ 45 Abs. 7
+§ 45a
+§ 45b
+Anhang 1
+
+08.11.2017
+08.11.2017
+
+01.01.2018
+01.01.2018
+
+Anhang 3
+Anhang 3
 
 Änderung
 geändert
@@ -1058,6 +1094,19 @@ aufgehoben
 geändert
 geändert
 eingefügt
+Inhalt geändert
+Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+Name und Inhalt
+geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -1106,6 +1155,18 @@ AGS 2015/6-21
 AGS 2015/6-21
 AGS 2016/6-6
 AGS 2016/6-6
+AGS 2017/9-24
+AGS 2017/9-24
+AGS 2017/9-24
+AGS 2017/9-24
+AGS 2017/9-24
+AGS 2017/9-24
+AGS 2017/9-24
+AGS 2017/9-24
+AGS 2017/9-24
+AGS 2018/1-8
+AGS 2017/9-24
+AGS 2018/1-8
 
 19
 
@@ -1118,10 +1179,15 @@ Ingress
 § 8 Abs. 1, lit. a)
 § 8 Abs. 2
 § 8 Abs. 7
+§ 8 Abs. 7
+§ 9 Abs. 2
 § 19 Abs. 6
 § 24 Abs. 1, lit. b)
 § 24 Abs. 2, lit. a)
+§ 24 Abs. 2, lit. d)
+§ 25 Abs. 3
 § 27 Abs. 2
+§ 28 Abs. 3
 § 32 Abs. 2
 § 34 Abs. 2, lit. a)
 § 34 Abs. 2, lit. b)
@@ -1146,19 +1212,15 @@ Titel 6.
 § 41 Abs. 1, lit. d)
 § 41 Abs. 1bis
 § 41 Abs. 3
+§ 42 Abs. 2
 § 44
 § 45 Abs. 2
 § 45 Abs. 6
+§ 45 Abs. 7
 § 45a
-Anhang 2
-Anhang 2
-Anhang 2
-Anhang 2
-Anhang 3
-Anhang 3
-Anhang 3
-
-20
+§ 45a
+§ 45b
+Anhang 1
 
 Beschluss
 28.10.2015
@@ -1166,10 +1228,15 @@ Beschluss
 04.11.2015
 06.11.2013
 04.11.2015
+08.11.2017
+08.11.2017
 04.11.2015
 06.11.2013
 06.11.2013
+08.11.2017
+08.11.2017
 04.11.2015
+08.11.2017
 04.11.2015
 06.11.2013
 06.11.2013
@@ -1194,17 +1261,15 @@ Beschluss
 04.11.2015
 04.11.2015
 04.11.2015
+08.11.2017
 04.11.2015
 04.11.2015
 04.11.2015
+08.11.2017
 04.11.2015
-06.11.2013
-10.09.2014
-12.08.2015
-10.08.2016
-06.11.2013
-12.08.2015
-10.08.2016
+08.11.2017
+08.11.2017
+08.11.2017
 
 Inkrafttreten
 01.01.2016
@@ -1212,15 +1277,22 @@ Inkrafttreten
 01.01.2016
 01.01.2014
 01.01.2016
+01.01.2018
+01.01.2018
 01.01.2016
+01.01.2014
+01.01.2014
+01.01.2018
+01.01.2018
+01.01.2016
+01.01.2018
+01.01.2016
+01.01.2014
+01.01.2014
 01.01.2014
 01.01.2014
 01.01.2016
 01.01.2016
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1238,12 +1310,36 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2018
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2018
 01.01.2016
-01.01.2016
-01.01.2016
+01.01.2018
+01.01.2018
+01.01.2018
+
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 3
+Anhang 3
+Anhang 3
+Anhang 3
+Anhang 3
+
+06.11.2013
+10.09.2014
+12.08.2015
+10.08.2016
+06.11.2013
+12.08.2015
+10.08.2016
+08.11.2017
+08.11.2017
+
 01.01.2014
 01.01.2015
 01.01.2016
@@ -1251,6 +1347,10 @@ Inkrafttreten
 01.01.2014
 01.01.2016
 01.01.2017
+01.01.2018
+01.01.2018
+
+20
 
 Änderung
 geändert
@@ -1266,6 +1366,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1286,10 +1391,18 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
 aufgehoben
 geändert
 geändert
+aufgehoben
 eingefügt
+aufgehoben
+eingefügt
+Name und Inhalt
+geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1304,10 +1417,15 @@ AGS 2015/6-19
 AGS 2015/6-21
 AGS 2013/7-24
 AGS 2015/6-21
+AGS 2017/9-24
+AGS 2017/9-24
 AGS 2015/6-21
 AGS 2013/7-24
 AGS 2013/7-24
+AGS 2017/9-24
+AGS 2017/9-24
 AGS 2015/6-21
+AGS 2017/9-24
 AGS 2015/6-21
 AGS 2013/7-24
 AGS 2013/7-24
@@ -1332,10 +1450,15 @@ AGS 2015/6-21
 AGS 2015/6-21
 AGS 2015/6-21
 AGS 2015/6-21
+AGS 2017/9-24
 AGS 2015/6-21
 AGS 2015/6-21
 AGS 2015/6-21
+AGS 2017/9-24
 AGS 2015/6-21
+AGS 2017/9-24
+AGS 2017/9-24
+AGS 2018/1-8
 AGS 2013/7-24
 AGS 2014/5-7
 AGS 2015/5-3
@@ -1343,631 +1466,256 @@ AGS 2016/6-6
 AGS 2013/7-24
 AGS 2015/5-3
 AGS 2016/6-6
+AGS 2017/9-24
+AGS 2018/1-8
 
 301.215
 
-V.20
-30.08.2011
+Anhang 1 1 (Stand 1. Januar 2018)
+Bauliche und betriebliche Vorgaben für stationäre Pflegeeinrichtungen
+sowie Tages- oder Nachtstrukturen mit Pflegeangebot
 
-Departement
-Gesundheit und Soziales
-Gesundheitsversorgung
+1. Allgemeine Vorgaben
+1.1 Anwendungsbereich
+Der Anhang 1 findet Anwendung auf stationäre Pflegeeinrichtungen wie namentlich
+Pflegeheime und Pflegewohnungen (§ 13 Abs. 2 PflG) sowie auf Tages- oder
+Nachtstrukturen mit Pflegeangebot (§ 24 PflV).
 
-Anhang 1 1 (Stand: 1. Januar 2013)
+1.2 Neubaute
+Bauten und Anlagen, die nach Inkrafttreten von § 8 Abs. 7 PflV in der Fassung vom
+1. Januar 2018 (RRB 8. November 2017) neu erstellt werden, halten die genannte
+Bestimmung ein.
 
-REGLEMENT ÜBER DIE BAULICHE UND BETRIEBLICHE INFRASTRUKTUR
-IN PFLEGEEINRICHTUNGEN
-
-Dieses Reglement beschreibt den Standard der baulichen und betrieblichen Infrastruktur in Pflegeeinrichtungen und gilt als Planungsgrundlage für den Neu- und Umbau, sowie für bauliche Erneuerungen von stationären Pflegeeinrichtungen und Tages- oder Nachtstrukturen.
-Die Einhaltung der Vorgaben dieses Reglements bildet, nebst der Umsetzung und
-Befolgung anderer gesetzlichen Vorgaben, eine Voraussetzung für die Erteilung der
-Betriebsbewilligung.
-Das Reglement ist als Ergänzung zur SIA Norm 500 (Hindernisfreies Bauen) und den
-Merkblättern der Schweizerischen Fachstelle (behindertengerechtes Bauen für Sonderbauten) sowie den Normen und Empfehlungen anderer thematisch involvierter
-Fachstellen (AGV, AWA, BfU, SUVA, usw.), zu verstehen und schliesst Lücken.
-Für Trägerschaften, Institutionen und Planer von Pflegeeinrichtungen wird seitens
-Departements Gesundheit und Soziales (DGS) sachkundige Beratung und individuelle Hilfestellung bei spezifischen Fragen zum Reglement oder bei der Planung von
-Um- und Neubauten angeboten. Dies kann anlässlich eines Besuchs vor Ort in der
-Institution und / oder anhand von Plänen im DGS stattfinden. Bei der Ermittlung der
-Raumbedürfnisse und Festlegung der Raumgrössen kann bei bereits bestehenden
-und (nach Pflegesgesetz) bewilligten Pflegeeinrichtungen situativ und im Einzelfall
-den örtlichen und betrieblichen Verhältnissen Rechnung getragen und von den im
-Reglement beschriebenen Parametern abgewichen werden. Die Sicherheit der Bewohnerinnen und Bewohner steht bei der Beurteilung jedoch immer an erster Stelle.
-Die Beratung erfolgt unentgeltlich, beinhaltet jedoch keine eigentliche Planung im
-Sinne einer Architekturleistung.
-Kontakt Beratungsplattform:
-E-Mail:
-Telefon:
+1.3 Bereits bestehende stationäre Pflegeeinrichtung
+Ist die Einhaltung von § 8 Abs. 7 PflV in der Fassung vom 1. Januar 2018 (RRB
+8. November 2017) innert der Übergangsfrist gemäss § 45b PflV nicht möglich, sind
+Abweichungen zulässig, wenn
+a) die betroffene bereits bestehende stationäre Pflegeeinrichtung über eine
+Betriebsbewilligung verfügt,
+b) sachliche Gründe bestehen, die schwerer wiegen als das Interesse an der
+Einhaltung von § 8 Abs. 7 PflV in der Fassung vom 1. Januar 2018 (RRB
+8. November 2017), und
+c) geeignete Massnahmen die Abweichungen kompensieren.
+Die betroffene Pflegeeinrichtung informiert die zuständige kantonale Behörde
+frühzeitig. Diese prüft die Zulässigkeit der Abweichungen und entscheidet, ob die
+Voraussetzungen einer Betriebsbewilligung weiterhin gegeben sind, die Betriebsbewilligung anzupassen oder aufzuheben ist.
 
 1
 
-dgs.reglement.infrastruktur@ag.ch
-062 835 29 30 (Sekretariat Abteilung Gesundheitsversorgung)
-
 Anhang 1 zur Pflegeverordnung (PflV) vom 21. November 2012 (SAR 301.215)
 
--2-
-
-Inhaltsverzeichnis
-1.
-1.1
-1.2
-1.3
-2.
-2.1
-2.2
-2.3
-2.4
-2.5
-2.6
-3.
-3.1
-3.2
-4.
-5.
-6.
-7.
-8.
-8.1
-9.
-
-Allgemeine Grundlagen ............................................................................................3
-Rechtliche Grundlagen .............................................................................................3
-Normen und Richtlinien ............................................................................................5
-Ämter und Fachstellen..............................................................................................6
-Raumbedürfnisse und Raumgrössen in stationären Pflegeeinrichtungen................7
-Bewohnerinnen und Bewohner ................................................................................7
-Gemeinschaftsbereich / Aufenthaltsbereich .............................................................9
-Betrieb ....................................................................................................................10
-Personal .................................................................................................................10
-Versorgung / Entsorgung........................................................................................11
-Verschiedenes ........................................................................................................11
-Anforderungen für spezialisierte Demenzstationen................................................11
-Pflegestation ...........................................................................................................11
-Aussenräume .........................................................................................................13
-Anforderungen für Tages- oder Nachtstrukturen....................................................13
-Anforderungen für spezialisierte Palliative Care-Institutionen ................................13
-Anforderungen für spezialisierte Gerontopsychiatrie und komparable Diagnosen.14
-Anforderungen für zeitlich begrenzte Provisorien...................................................14
-Planunterlagen .......................................................................................................14
-Bewilligungserteilung / Verknüpfung mit Baubewilligung und -Abnahme ...............14
-Beratungsplattform .................................................................................................15
-
--3-
-
-1.
-
-Allgemeine Grundlagen
-
-Unter den Ziffern 1.1 sowie 1.2 werden die massgebenden Rechtsgrundlagen, Normen und
-Richtlinien, welche die Ausgangslage dieses Reglements bilden, aufgeführt. Die Inhalte dieser Gesetze, Normen und Richtlinien sind in den entsprechenden Grundlagen nachzuschlagen und werden im Reglement nicht mehr explizit beschrieben.
-Die unter Ziffer 1.3 aufgeführten Ämter und Fachstellen sind üblicherweise in einem Bewilligungsprozess involviert.
-1.1
-
-Rechtliche Grundlagen
-
-1.1.1 Behindertengleichstellungsgesetz und -verordnung
-Das Bundesgesetz über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen (Behindertengleichstellungsgesetz, BehiG) vom 13. Dezember 2002 (SR 151.3) und
-die dazugehörige Verordnung über die Beseitigung von Benachteiligungen von Menschen
-mit Behinderungen (Behindertengleichstellungsverordnung, BehiV) vom 19. November 2003
-(SR 151.31) bilden die rechtliche Grundlage für hindernisfreies und behindertengerechtes
-Bauen (vgl. dazu die Ziffern 1.2.1 und 1.2.2, SIA Norm 500).
-www.admin.ch
-1.1.2 Bundesgesetz über die Krankenversicherung
-Das Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994 (SR 832.10)
-regelt in Art. 39 unter anderem die Zulassung von Anstalten und Einrichtungen, welche der
-stationären Pflege von Langzeitpatienten dienen und beschreibt die Rolle des Kantons.
-www.admin.ch
-1.1.3 Betäubungsmittelkontrollverordnung
-Die eidgenössische Verordnung über die Betäubungsmittelkontrolle (Betäubungsmittelkontrollverordnung, BetmKV) vom 25. Mai 2011 (SR 812.121.1) beschreibt den Umgang mit
-kontrollierten Substanzen.
-www.admin.ch
-1.1.4 Baugesetz
-Das Baugesetz des Kantons Aargau (BauG) vom 19. Januar 1993 (Stand 1. Januar 2011)
-(SAR 713.100) weist unter § 53 auf das behindertengerechte Bauen und die BauV hin.
-www.ag.ch
-1.1.5 Bauverordnung
-Die Verordnung zum BauG vom 25. Mai 2011 (Stand 1. September 2011) (SAR 713.121)
-definiert unter Kap. 6. § 37, Hindernisfreies Bauen, die Anwendung der SIA Norm 500.
-www.ag.ch
-1.1.6 Pflegegesetz
-Pflegegesetz (PflG) des Kantons Aargau vom 1. Januar 2008 (SAR 301.200).
-www.ag.ch
-
--4-
-
-1.1.7 Pflegeverordnung
-Pflegeverordnung (PflV) des Kantons Aargau vom 21. November 2012 (SAR 301.215)
-www.ag.ch
-Auszüge aus der Pflegeverordnung PflV (kursiv) mit Erläuterung über deren Anwendung und
-Umsetzung
-§ 8 PflV Abs. 7
-Die Gebäude und die Ausstattung müssen derart konzipiert sein, dass eine einwandfreie Pflege
-und Betreuung jederzeit gewährleistet ist. Die Anforderungen sind im Reglement über die bauliche
-und betriebliche Infrastruktur in Pflegeeinrichtungen beschrieben (Anhang 1).
-
-Sonderfall Pflegeeinrichtungen in historische Bauten
-Ausnahmen von den im Reglement beschriebenen Parametern kann das Departement Gesundheit und Soziales (DGS) im Speziellen für historische Bauten gewähren, dies auf begründeten Antrag hin. Voraussetzung ist jedoch, dass die Gesamtsituation der Pflegeeinrichtung im Kontext, also über das gesamte Raum- und Leistungsangebot, trotzdem positiv gewertet werden kann. Beispielsweise können fehlende Nasszellen für jedes Zimmer mit nahen
-gemeinsamen Nasszellen für zwei oder drei Zimmer kompensiert werden. Die Sicherheit der
-Bewohnerinnen und Bewohner bleibt vorrangig.
-Sonderfall bestehende Pflegeeinrichtungen
-Aufgrund besonderer baulicher Umstände in bestehenden Strukturen mit aktueller Betriebsbewilligung können sich bei Anpassungsnot Härtefälle ergeben. Auch hier können Ausnahmen von den im Reglement beschriebenen Parametern gewährt werden. Voraussetzung ist
-jedoch, dass die Gesamtsituation der Pflegeeinrichtung im Kontext, wie oben beschrieben,
-trotzdem positiv gewertet wird und zusätzlich, im Sinne einer Kompensation, andere zweckdienliche Aspekte besser positioniert, allenfalls auch neu erstellt werden, z.Bsp. ein zusätzlicher Aufenthaltsraum oder Wintergarten bei zu kleinen Zimmern. Die Sicherheit der Bewohnerinnen und Bewohner bleibt vorrangig.
-§ 9 Abs. 2
-Bei geplanten Neu-, Um- oder Anbauten muss ein Gesuch auf Vorprüfung der Einhaltung des
-Reglements über die bauliche und betriebliche Infrastruktur in Pflegeeinrichtungen gestellt
-werden. Das Departement hält das Resultat in einem verbindlichen Entscheid fest.
-
-Das Bauprojekt wird durch die Planer oder die Institution vor Abgabe des eigentlichen Baugesuchs beim DGS zur Prüfung eingereicht. Das DGS formuliert in einem verbindlichen Entscheid das Resultat der Prüfung. Dieses ist als Bestandteil des Baugesuchs bei der örtlichen
-Baubehörde einzureichen. Im Rahmen des Bewilligungverfahrens muss das Projekt nochmals beim DGS zur Stellungnahme vorgelegt werden, wenn durch Verfügungen anderer involvierter Fachstellen Änderungen gegenüber der Baugesuchseingabe vorgenommen werden müssen.
-Es wird den Planern und Institutionen empfohlen, bereits in der Vorprojektphase des Bauvorhabens eine erste Vorbesprechung mit dem DGS zu führen. Zu diesem Zeitpunkt erfolgende Anpassungen führen kaum zu zusätzlichen Kosten. Ebenso kann das Bauvorhaben
-
--5-
-
-auch in der weiteren Projektentwicklung dem DGS zur Beurteilung vorgelegt werden, um
-eine grössere Planungssicherheit zu erhalten.
-§ 45 Abs. 5
-Für bestehende Einrichtungen, die im Zeitpunkt des Inkrafttretens dieser Verordnung entweder
-über eine Bewilligung verfügen oder bereits ein Bewilligungsgesuch eingereicht haben, gilt für die
-Erfüllung des Reglements über die bauliche und betriebliche Infrastruktur eine Übergangsfrist von
-fünf Jahren.
-
-Für bestehende stationäre Pflegeeinrichtungen gilt bis zum Vollzug des Reglements eine
-Übergangsfrist von fünf Jahren. Innerhalb dieser Frist muss eine Bestandesaufnahme der
-Ist-Situation, welche die Defizite und Mängel aufzeigt, erstellt werden. Diese Bestandesaufnahme wird initiiert durch eine koordinierte Besichtigung der Institution durch das DGS. Im
-Anschluss daran ist mit geeigneter Konzept- und Projektarbeit ein Massnahmenkatalog zu
-erarbeiten, der die notwendigen Anpassungen beschreibt. Dieser ist, zusammen mit einer
-verbindlichen Terminplanung für die Umsetzung, dem DGS zur Beurteilung vorzulegen.
-Nach positiver Beurteilung sind die entsprechenden Massnahmen umzusetzen. Dieser vorstehend beschriebene Ablauf wird innerhalb der fünfjährigen Übergangsfrist abgewickelt. Die
-Institutionen können während der Konzept- und Projektphase auf die Beratung bezüglich
-Fragen zur Infrastruktur und baulicher Situation durch das DGS abstellen (siehe Ziff. 9, Beratungsplattform). Für neue Gesuche gilt das Reglement ab sofort.
-1.2
-
-Normen und Richtlinien
-
-1.2.1 SIA 500
-Die SIA Norm 500 (521 500 - 2009) "Hindernisfreie Bauten" definiert, wie im Hochbaubereich
-das Postulat der Gleichstellung zu erfüllen ist. Die Norm deckt die Minimalanforderungen für
-öffentliche Bauten ab und ist explizit nicht hinreichend für Bauten zur Pflege und Betreuung
-von Personen. Für diese Sonderbauten gelten weitergehende Anforderungen; so u.a. die
-Merkblätter der Schweizerischen Fachstelle für behindertengerechtes Bauen. Die SIA Norm
-500 ist im Kanton Aargau in der Verordnung BauV zum Baugesetz BauG verankert.
-www.sia.ch
-1.2.2 Sonderbauten
-Stationäre Pflegeeinrichtungen gehören grundsätzlich zur Baukategorie I Öffentliche Bauten.
-Unter Verweis auf Ziff. 0.1.5 der SIA Norm 500 gelten für diese Institutionen vorrangig die
-erhöhten Anforderungen für Sonderbauten gemäss Merkblatt 7/10 „Rollstuhlgängigkeit bei
-Sonderbauten“ der Schweizerischen Fachstelle für behindertengerechtes Bauen, sowie die
-weiteren für diese spezielle Nutzung geschaffenen Richtlinien und Empfehlungen.
-1.2.3 BfU
-Schweizerische Beratungsstelle für Unfallverhütung (BfU), Publikationen mit Schwerpunkt
-Sturzprävention.
-www.bfu.ch
-1.2.4 SUVA
-Schweizerische Unfallversicherungsanstalt (SUVA) mit Publikationen für Sicherheit und Gesundheitsschutz primär der Arbeitnehmer, aber auch für die Bewohnerinnen und Bewohner.
-www.suva.ch
-
--6-
-
-1.2.5 VSS-Normen
-Schweizerischer Verband der Strassen- und Verkehrsfachleute (VSS); Normen zu fliessendem und ruhendem Verkehr, insbesondere (IV-) Parkplätze.
-www.vss.ch
-1.2.6 Lifte
-Treppenlifte sind nicht zugelassen. Für Lifte gilt die Norm SN EN 81-70 und die diesbezüglichen Merkblätter der eidgenössischen Fachstelle für hindernisfreies Bauen. Ausnahmen
-kann das DGS nur in Einzelfällen, unter speziellen und dauerhaften Auflagen sowie Einschränkungen bezüglich Nutzung und Bewohnende, erteilen.
-1.2.7 Tages- oder Nachtstrukturen
-Tages- oder Nachtstrukturen müssen die geltenden Voraussetzungen erfüllen und über eine
-Betriebsbewilligung verfügen.
-1.2.8 Spezialisierte Palliative Care-Institution
-Die Anforderungen bei spezialisierten Palliative Care-Institutionen orientieren sich an den
-speziellen Vorgaben der Palliative Schweiz: "Versorgungsstrukturen Palliative Care Schweiz"
-vom Januar 2010.
-1.3
-
-Ämter und Fachstellen
-
-1.3.1 Schweizerische Fachstelle für behindertengerechtes Bauen
-Die zentrale, vom Bund beauftragte Fachstelle ist die Herausgeberin der Merkblätter zu Spezialthemata für behindertengerechtes Bauen und zugleich Koordinatorin der regionalen
-Fachstellen. Im Falle des Kantons Aargau ist dies die Procap in Olten.
-www.hindernisfrei-bauen.ch
-1.3.2 Procap Olten
-Zuständige regionale Fachstelle und Anlaufstelle für Fragen und Beratung zum hindernisfreien und behindertengerechten Bauen für die Kantone Aargau und Solothurn. Diese Fachstelle prüft die Einhaltung der Vorgaben aus der SIA Norm 500 sowie der Merkblätter der
-Schweizerischen Fachstelle für behindertengerechtes Bauen.
-www.procap.ch
-1.3.3 AGV
-Die Aargauische Gebäudeversicherung (AGV) ist zuständig für die Erteilung der kantonalen
-Brandschutzbewilligung bei Pflegeeinrichtungen mit mehr als 9 Betten. Es empfiehlt sich
-zugunsten der Sicherheit der Pflegebedürftigen die Inanspruchnahme einer Beratung auch
-für Pflegeeinrichtungen mit weniger als 10 Betten.
-www.agv-ag.ch
-1.3.4 AWA
-Das Kantonale Amt für Wirtschaft und Arbeit (AWA) vollzieht das Arbeitsgesetz von Bund
-und Kanton und überprüft die Planunterlagen bezüglich Arbeitssicherheit und Gesundheitsschutz (Personal-Garderoben, -Duschen, Besucher- und Personal-WC u.a.).
-www.ag.ch
-
--7-
-
-1.3.5 Abteilung für Baubewilligungen Aargau BVUAFB
-Die Abteilung für Baubewilligungen des Departments Bau, Verkehr und Umwelt verteilt die
-via kommunale Baubehörde eingegangenen Baugesuche zur Stellungnahme an die betroffenen Amtsstellen und koordiniert den Rückfluss der Stellungnahmen und Auflagen zuhanden der Gemeinde. Die Baubewilligung stellt kein Präjudiz für die Erteilung einer Betriebsbewilligung gemäss PflG und PflV dar.
-1.3.6 Kommunale Vorgaben, Gesetze
-Die kommunalen Behörden sind zuständig für die Einhaltung der Gemeindegesetzgebung,
-die Einhaltung der Zonenplanung usw. Die kommunale Behörde leitet das Baubewilligungsgesuch zur Einholung kantonaler Stellungnahmen an die Abteilung für Baubewilligung weiter.
-Die kommunale Baubewilligung (und die erfolgreiche Bauabnahme) ist u.a. eine Voraussetzung für die Erteilung einer Betriebsbewilligung gemäss PflG und PflV.
-1.3.7 Medikamente
-Die Betäubungsmittelkontrollverordnung BetmKV regelt den Umgang und die Aufbewahrung
-von kontrollierten Substanzen. Die Vertragsapotheke der Institution kontrolliert deren Einhaltung (vgl. § 19 der Heilmittel- und Betäubungsmittelverordnung [HBV] vom 11. November
-2009; SAR 351.115).
-1.3.8 Lebensmittelkontrolle
-Im Zentrum der Lebensmittelkontrolle steht der Vollzug der eidgenössischen Lebensmittelgesetzgebung. Diese bezweckt, die Konsumenten vor Lebensmitteln, welche die Gesundheit
-gefährden können, zu schützen und den hygienischen Umgang mit Lebensmitteln sicherzustellen. Die wichtigsten Instrumente der Lebensmittelkontrolle sind regelmässige und risikobasierte Betriebsinspektionen sowie Laboruntersuchungen.
-www.ag.ch
-1.3.9 Hygiene / Infektionsprophylaxe
-Bei der Bestimmung von Materialien und Oberflächen ist auch dieser passiven Seite der Hygiene eine grosse Bedeutung zuzurechnen. Der aktive Umgang wird u.a. vom Amt für
-Verbraucherschutz (AVS) beschrieben.
-www.ag.ch/dgs
-Infektionsprophylaxe: www.swissnoso.ch
-
-2.
-
-Raumbedürfnisse und Raumgrössen in stationären Pflegeeinrichtungen
-
-2.1
-
-Bewohnerinnen und Bewohner
-
-2.1.1 Allgemein
-Bei der Ermittlung der Raumbedürfnisse und Festlegung der Raumgrössen kann bei bereits
-bestehenden und (nach PflG) bewilligten Pflegeeinrichtungen situativ und im Einzelfall den
-örtlichen und betrieblichen Verhältnissen Rechnung getragen und von den nachfolgend beschriebenen Parametern abgewichen werden. Die Sicherheit der Bewohnerinnen und Bewohner steht bei der Beurteilung jedoch immer an erster Stelle. Das diesbezügliche Vorgehen ist unter Punkt 1.1.7 des Reglements erläutert.
-
--8-
-
-Bei Neubauten, An- und Erweiterungsbauten sowie auch bei umfassenden Umbauten sind
-die angegebenen Mindestmasse der Nutzflächen, die beschriebenen Raumstrukturen und
-der damit definierte Standard einzuhalten.
-Die nachfolgend eingetragenen Flächenangaben (von...bis…m2) beschreiben eine durchschnittliche Raumgrösse, wobei der untere Wert die Minimalfläche darstellt.
-Je nach Betriebskonzept werden die Zimmer (10-30) in Gruppen (Organisationseinheiten)
-angeordnet und die entsprechenden Infrastrukturräume für Bewohnende, Personal und Betrieb darauf hin ausgerichtet.
-2.1.2 Zimmer
--
-
-1-Bettzimmer Grundfläche (Nutzfläche)
-2-Bettzimmer Grundfläche (Nutzfläche)
-Zimmerbreite min. 3.40 m
-
-16 - 19 m2
-24 - 30 m2
-
-Die minimale Zimmerbreite ermöglicht ein Querstellen des Bettes im Raum bei intensiver
-Pflegebedürftigkeit der Bewohnenden; sie ist jedoch auch abhängig von der Anordnung eines ggf. 2. Bettes im Zimmer.
-Bei Neu- und Annexbauten werden ausschliesslich 1- und 2-Bett-Zimmer bewilligt.
-Pflege-Zimmer sollten nicht ausschliesslich nach Norden ausgerichtet resp. belichtet sein;
-eine Kompensation ist mit Einsatz von Tageslicht imitierenden Hoch-Lux-Leuchten möglich
-(Zusammenhang Lichtstärke /-Farbe und Depression)
-Die nachfolgende Raumbeschreibung weist auf einige zentrale Anforderungen hin und ist
-nicht abschliessend. Wesentliche Vorgaben sind bereits durch die eingangs aufgelisteten
-Richtlinien gegeben:
--
-
--
-
-Pro Bewohnerin und Bewohner steht eine abschliessbare Schrankanlage (mobil oder
-Festeinbau) mit separat abschliessbarem Fach für die Aufbewahrung von Wertsachen
-zur Verfügung (platziert im Zimmer oder in dessen Vorraum).
-Pro Pflegeplatz steht ein Pflegebett zur Verfügung.
-Eine zusätzliche Sitz-/Essgelegenheit ist in jedem Zimmer gewährleistet.
-Die Raumbeleuchtung muss hell, d.h. min. 500 Lux, warm und teilweise indirekt und frei
-von Schattenwurf sein.
-Die Zimmer sind beschriftet und abschliessbar.
-Alle Zimmer verfügen über Radio, Fernseh-, Telefon- und ggf. Internetzugang.
-Pro Bett ist jeweils ein Patientenruf installiert.
-Es wird eine Zimmertürenbreite >1.00 m empfohlen (Mobilität Pflegebetten).
-Das höhere Wärmebedürfnis der Bewohnerinnen und Bewohner wird bei der Dimensionierung der Wärmeverteilung berücksichtigt.
-Alle Bewohnerinnen und Bewohner haben entweder einen eigenen Briefkasten, oder es
-liegt ein zweckdienliches Postverteil-Konzept vor, welches den Persönlichkeitsschutz
-gewährleistet.
-
--9-
-
-2.1.3 Nassraum
-In jedem Zimmer integriert ist ein behindertengerechter Nassraum mit Dusche, Lavabo, WC.
-Notwendige Raumfläche:
-
-4 - 5 m2
-
-Die Nassräume sind auszustatten mit:
-- Stauraum für persönliche Hygieneartikel
-- Patientenruf bei WC/Lavabo und in der Dusche
-- Zugang über Schiebetüren oder nach Aussen öffnende Flügeltüren
-- Nach innen öffnende Türen müssen im Notfall zwingend von aussen zu entriegeln und
-nach aussen zu öffnen sein
-- Lavabo mit Rollstuhl unterfahrbar (mit UP-Siphon oder wandnahem Siphon)
-- Einhebelarmatur mit mechanischer Begrenzung der Maximaltemperatur (Verbrühschutz)
-- Haltegriffe sind fest in Wand verschraubt und kontrastreich gestaltet (SaugnapfKonstruktionen sind nicht zugelassen)
-- Trittsicherheit Boden mind. R 10
-2.2
-
-Gemeinschaftsbereich / Aufenthaltsbereich
-
-2.2.1 Allgemein
-Pro Zimmergruppe (Organisationseinheit) ist je ein Aufenthaltsbereich vorzusehen, geschlossen als Raum oder als Korridorerweiterung; ev. mit Teeküche, je nach Betriebs- und
-Therapiekonzept.
-Flächenbedarf (ohne Verkehrsfläche) pro Bettenplatz
-ev. mit Aussensitzplatz oder gesichertem Balkon
-
-2 - 4 m2
-
-2.2.2 Essraum
-Raumbedarf pro zu verpflegende Person, ev. multifunktional genutzt:
-
-1 - 2 m2
-
-2.2.3 Allgemein
-Mehrzweckraum, Aktivierungstherapie, Aktionsraum, Freizeit, ev. kombiniert mit Eingangshalle: Räume einzeln und kombiniert verwendbar, optimal mit flexibler Unterteilung. Nutzungsüberlagerungen / Synergien mit Ziffern 2.2.1 und 2.2.2 bei kleinen Institutionen sinnvoll.
-Flächenbedarf pro Bewohnerplatz
-
-3 - 4,5 m2
-
-2.2.4 Raucherzonen
-Rauchenden Bewohnerinnen und Bewohner ist ein behindertengerechter, gut belüfteter
-Raum zur Verfügung zu stellen.
-
-- 10 -
-
-2.3
-
-Betrieb
-
-2.3.1 Stations-Dienstzimmer
-Ein prioritär gelegenes separates Stations-/Dienstzimmer pro Organisationseinheit ist als
-Stützpunkt der Pflege einzuplanen; Arbeitsplatz mit PC für Dokumentationsbearbeitung, Medikamentenschrank, separat abschliessbarer Bereich für Betäubungsmittel, MedikamentenKühlschrank mit Temperaturanzeige und Alarm, geschützter Arbeitsbereich für Medikamenten-Bereitstellung, genügend Ablage- und Arbeitsflächen.
-Flächenbedarf
-
-12 - 20 m2
-
-Eine Unterschreitung der Minimalfläche kann in besonderen Fällen zugestanden werden.
-2.3.2 Empfang, Büro Heimleitung, Administration
-Die Anforderungen ergeben sich aus der Betriebsgrösse, sie müssen adäquat sein.
-2.3.3 Betriebsküche
-Erfordert die Betriebsgrösse eine professionelle Gastroküche, ist für die Aktivierungstherapie
-zusätzlich eine Teeküche im Wohnbereich, in guter Beziehung zum Essraum einzuplanen.
-2.3.4 Besprechungsraum (Sitzungszimmer)
-Für interne Besprechungen, Gespräche mit Angehörigen, Weiterbildung; auch mit anderen
-Funktionen kombinierbar (ev. Synergie mit Ziffer 2.4.2).
-Flächenbedarf
-
-15 - 25 m2
-
-2.3.5 Personal-/Besuchertoiletten
-Pro Zimmergeschoss oder Organisationseinheit ist mindestens ein WC vorzusehen, ebenfalls im Eingangsgeschoss; jeweils ein WC muss behindertengerecht gestaltet und ausgestattet sein. Je nach Grösse der Institution sind die Toilettenanlagen für das Personal geschlechtergetrennt und für Besucherinnen und Besucher separat zu erstellen.
-2.4
-
-Personal
-
-2.4.1 Allgemein
-Erforderlich sind geschlechtergetrennte Personalgarderoben mit Nassraum (Dusche / WC /
-Lavabo), abschliessbare Garderobenschränke; abschliessbare, persönliche Effektenfächer,
-in Arbeitsnähe, z.B. Stations- oder Dienstzimmer.
-Platzbedarf pro Mitarbeiterin / Mitarbeiter
-Massgebend ist die meistbesetzte Schicht.
-
-ca. 1 m2
-
-2.4.2 Aufenthaltsraum
-Für Arbeitspausen, interne Besprechungen, Weiterbildung; ev. auch als Essraum für das
-Personal; mögliche Synergie mit Ziffer 2.3.4.
-Platzbedarf pro Person
-Massgebend ist die meistbesetzte Schicht.
-
-ca. 1,5 m2/min. 15 m2
-
-- 11 -
-
-2.5
-
-Versorgung / Entsorgung
-
-2.5.1 Réduit; Wäsche-Materialraum
-Pro Zimmergeschoss oder Organisationseinheit ist ein Raum für Sauberwäsche, Pflegematerial usw. vorzusehen; abhängig von Betriebsgrösse und -konzept.
-Flächenbedarf
-
-ca. 6 - 8 m2
-
-2.5.2 Ausgussraum
-Ein Ausgussraum pro Organisationseinheit, mit Steckbeckenspülapparat / Ausguss und
-Schmutzwäsche-Ablage ist vorzusehen.
-Flächenbedarf
-
-ca. 6 - 8 m2
-
-2.5.3 Putzraum
-Es ist ein separater Putzraum mit Ausguss, für Abfall-Trennung und -Entsorgung, Sonderabfälle usw. vorzusehen
-Flächenbedarf
-
-ca. 6 - 8 m2
-
-2.5.4 Wäscherei / Lingerie
-Für den ganzen Heimbetrieb; Einrichtung je nach Betriebskonzept und Betriebsgrösse. Annahme der Schmutzwäsche; Triage: Bewohnerwäsche, Betriebswäsche, Berufswäsche;
-Waschküche, sep. Tröckneraum. Bügel- und Flickraum mit Tageslicht, Wäscheausgabe usw.
-Notwendiger Raumbedarf pro Bewohnerin und Bewohner
-2.6
-
-ca. 1 -1,5 m2
-
-Verschiedenes
-
-2.6.1 Brandschutz
-Stationäre Pflegeeinrichtungen, welche gemäss Bau- resp. Brandschutzbewilligung über
-keine Brandmeldeanlage verfügen müssen, sind in allen Räumen mit fotoelektrischen
-Rauchmeldern auszurüsten (einzelne, batteriebetriebene Geräte mit integriertem AlarmSummer; nur offiziell zugelassene Geräte).
-2.6.2 Parkplätze
-Die Zufahrt und das Parkfeld für Ambulanz, Notarzt und Feuerwehr sind zu definieren (unter
-Einbezug der örtlichen Feuerwehr). Parkplätze für Behinderte sind ausserhalb der Gehzone
-anzuordnen.
-
-3.
-
-Anforderungen für spezialisierte Demenzstationen
-
-3.1
-
-Pflegestation
-
-3.1.1 Allgemein
-Je nach Betriebskonzept und der Besonderheit der Anspruchsgruppen sind die Zimmer in
-Gruppen von ca. 10-14 Pflegeplätzen (Organisationseinheit) anzuordnen und die entspre-
-
-- 12 -
-
-chenden Infrastrukturräume für Bewohnende, Personal und Betrieb darauf auszurichten. Die
-Vorgaben über die bauliche und betriebliche Infrastruktur entsprechen denjenigen für Bewohnerinnen und Bewohnern von stationären Pflegeeinrichtungen, beinhalten aber zusätzlich die nachfolgend beschriebenen Elemente. Generell darf der Wohnbereich keine horizontalen Barrieren (Engpässe) oder andere räumlichen Hindernisse aufweisen.
-3.1.2 Raumkonzept
--
-
-Das Raumkonzept muss auf einfach zu erfassenden Strukturen basieren.
-Funktion der Räume muss klar ersichtlich sein.
-Der Wohnbereich muss mehrere, beieinanderliegende Räume umfassen, welche unterschiedliche Tätigkeiten ermöglichen: Kochen, Spielen, Singen, Fernsehen, Ruhen usw.
-Gemeinsame Küche als Zentrum des Wohnbereichs gestalten (elektrische Geräte sind
-mit separatem Hauptschalter und Timer zu sichern).
-Als Rückzugsmöglichkeit für die Bewohnerinnen und Bewohner sind Nischen vorzusehen.
-Flurflächen dienen der Bewegung, diese sind als Endlosschlaufe anzulegen.
-Der Wohnbereich muss ein separates behindertengerechtes WC beinhalten.
-Transparente Glastüren sind gemäss SIA 500 zu markieren.
-
-3.1.3 Zimmer
-- 1-Bettzimmer (ohne Nassraum und Vorzone)
-- 2-Bettzimmer (ohne Nassraum und Vorzone)
-Details analog Ziffer 2.1.2
-
-16 - 19 m2
-24 - 30 m2
-
-Mehrbett-Zimmer können zugelassen werden, wenn ein entsprechendes, bewilligungsfähiges Pflegekonzept zu Grunde gelegt ist. Ein geeignetes Rufsystem mit Schallüberwachung
-oder Trittmatten (bei Bewegungen oder bei betreten automatisch ausgelöster Ruf) ist vorgeschrieben.
-3.1.4 Nassraum
-analog Ziffer 2.1.3
-3.1.5 Licht
-Das Licht muss hell (mindestens 500 Lux), warm, teilweise indirekt und schattenwurffrei sein;
-es ist dem Tages-/Nacht-Rhythmus anzupassen.
-Gedämpfte Nachtbeleuchtung in den Korridoren und Bewegungszonen; ev. farbiges Licht als
-Markierung in der Toilette.
-3.1.6 Farben
-Das Farbkonzept orientiert sich an den neuesten Erkenntnissen der Forschung.
-3.1.7 Sicherheitsschliessung
-Eine modular aufgebaute Sicherheitsschliessung tagsüber/nachts mit entsprechendem Nutzungskonzept ist vorgeschrieben. Fensterflügel in den Zimmern und allgemein zugänglichen
-Räumen sind zu sichern (abschliessbarer Griff, Drehsperre, u.a.). Das Schliesskonzept muss
-mit den Vorgaben der Brandschutzbewilligung vereinbar sein (Fluchtwege). Balkone und
-Terrassen sind zu sichern (Verglasung, Sicherheitsnetze o.ä., Höhe 1.50 m).
-
-- 13 -
-
-3.1.8 Evakuation
-Für den Fall einer Evakuation muss ein geeigneter, geschützter Platz definiert sein, wo die
-Pflegebedürftigen sicher und behütet gepflegt werden können. Dieser Platz ist in genügendem Abstand zur Immobilie, mit guter Zugänglichkeit, insbesondere für Rettungsfahrzeuge
-zu planen und muss wettergeschützt sein. Diese Situation muss im Evakuationsplan explizit
-definiert werden.
-3.2
-
-Aussenräume
-
-3.2.1 Garten-, Sitzplatz- und Aussenanlage
-Ein geschützter Erlebnisgarten, geschaffen mit natürlichen Elementen, ist zwingender Bestandteil einer spezialisierten Demenzstation. Wege als Endlosschleifen einplanen. Hochbeete sind dabei so anzulegen, dass Rollstuhlfahrende frontal nahe genug heranfahren können. Die Aussenanlage ist mit direktem Zugang vom Wohntrakt anzulegen und, als Sicherheitsmassnahme, mit einer Einfriedung von mindestens 1.50 m Höhe zu versehen. Ein Tor
-als Zugang von Aussen ist entsprechend zu sichern. Keine giftigen Pflanzen verwenden.
-
-4.
-
-Anforderungen für Tages- oder Nachtstrukturen
-
-Die Tagesstruktur umfasst nebst einem Tagesaufenthaltsraum weitere Räume für individuelle Aktivitäten (z.B. eine Therapieküche) sowie Liegemöglichkeiten; ein separater Raum für
-medizinal-technische Verrichtungen muss zur Verfügung stehen; ebenfalls ein Nassraum mit
-Dusche und min. ein separates WC für die Tagesgäste. Ein Notrufsystem muss in allen
-Räumen zur Verfügung stehen, in denen sich die Bewohnerinnen und Bewohner aufhalten
-dürfen. Für alle Tagesgäste sind persönliche, abschliessbare Garderobenschränke vorzusehen.
-Nutzfläche pro Gast
-
-min. 10 m2
-
-Bewohnerzimmer in Nachtstrukturen basieren auf den Vorgaben der Pflegeeinrichtungen.
-Ein Notrufsystem muss in allen Räumen zur Verfügung stehen, in denen sich die Bewohnerinnen und Bewohner aufhalten dürfen. Für alle Gäste sind persönliche, abschliessbare Garderobenschränke vorzusehen.
-
-5.
-
-Anforderungen für spezialisierte Palliative Care-Institutionen
-
-Grundlage für die Anforderungen an Palliativstrukturen in der Schweiz ist das Qualitätslabel
-von palliative.ch. Für die verschiedenen Bereiche wurden im Rahmen der Nationalen Strategie Palliative Care 2010–2012 zusätzlich Kriterien für die Strukturqualität gemäss internationalen Vorlagen aufgestellt. Die Anforderungen bei spezialisierten Palliative Care-Institutionen
-orientieren sich an den speziellen Vorgaben der Palliative Schweiz: "Versorgungsstrukturen
-Palliative Care Schweiz" vom Januar 2010.
-
-- 14 -
-
-6.
-
-Anforderungen für spezialisierte Gerontopsychiatrie und komparable Diagnosen
-
-Für die Pflege von gerontopsychiatrischen Langzeitpatientinnen und -patienten (mit ärztlicher
-Diagnose ü65 / F1+) sowie anderen Anspruchsgruppen mit komparablen, vorstehend nicht
-explizit genannten Krankheitsbildern, gelten spezielle Anforderungen. Diese Besonderheiten
-werden individuell, vor Inangriffnahme von planerisch-baulichen Tätigkeiten, in Leistungsvereinbarungen geregelt.
-
-7.
-
-Anforderungen für zeitlich begrenzte Provisorien
-
-Provisorien sind nur als Übergangslösung bei Ersatzbauten, Umbauten oder Sanierungen
-von bereits in Betrieb stehenden, bewilligten stationären Pflegeeinrichtungen zugelassen und
-müssen grundsätzlich im Minimum die selben Bedingungen und Anforderungen erfüllen wie
-der bestehende Status Quo der Institution oder diesem Reglement entsprechen. Sie sind
-ausnahmslos baubewilligungspflichtig und in ihrer Laufzeit resp. der Aufenthaltsdauer der
-Bewohnerinnen und Bewohner limitiert, d.h. die Verweildauer korrespondiert mit der Dauer
-der Bautätigkeit.
-
-8.
-
-Planunterlagen
-
-Bestandteil des Gesuchs um Vorprüfung sowie um Erteilung einer Betriebsbewilligung sind
-aktuelle Planunterlagen, welche den Gesuchsinhalt abbilden. Diese Pläne bilden die Grundlage für die Prüfung gemäss diesem Reglement. Die geforderten Pläne entsprechen den
-allgemeinen Vorgaben an Baugesuchspläne im Massstab 1:100 und sind mit folgenden Elementen zu ergänzen:
--
-
-8.1
-
-Definitive Bettenstellplätze verbindlich eingetragen.
-Ferienbetten sind also solche zu bezeichnen.
-Vermassung von relevanten Türen, Korridoren und Sanitärbereichen.
-Raumbezeichnung mit der vorgesehenen Nutzung.
-Raumhöhen im Grundriss, bei Schrägdächern Stehhöhe 1.80 m eintragen oder Gebäudeschnitt beilegen. Die Raumfläche reduziert sich auf Zimmerbereiche mit Stehhöhe.
-Umgebungsplan mit eingetragenen Koten (Höhen), Gefällsverhältnissen, Gartengestaltung und Einfriedungen.
-Bei der Bauabnahme sind die aktualisierten, der tatsächlichen Bauausführung entsprechenden, Planunterlagen (revidierte Baugesuchspläne im Masstab 1:100) abzugeben.
-
-Bewilligungserteilung / Verknüpfung mit Baubewilligung und -Abnahme
-
-Eine Erteilung der Betriebsbewilligung (BBW) setzt eine erfolgreiche Bauabnahme der kommunalen Behörde, sowie der weiteren involvierten Stellen voraus (DGS, AGV, AWA, usw.).
-
-- 15 -
-
-9.
-
-Beratungsplattform
-
-Für Trägerschaften, Institutionen und Planer besteht im DGS eine Informations- und Beratungsplattform. Sachkundige Mitarbeiter bieten eine individuelle Hilfestellung bei Fragen zur
-Umsetzung des Reglements bei der Planung von Renovationen, Um- und Neubauten. Dies
-kann anlässlich eines Besuchs vor Ort in der Institution und / oder anhand von Plänen im
-DGS stattfinden. Die Beratung erfolgt unentgeltlich, beinhaltet jedoch keine eigentliche Planung im Sinne einer Architekturleistung.
-Kontakt Beratungsplattform:
-E-Mail:
-Telefon:
-
-dgs.reglement.infrastruktur@ag.ch
-062 835 29 30 (Sekretariat Abteilung Gesundheitsversorgung)
-
-Aarau, 21. November 2012
-
-Departement Gesundheit und Soziales
-Abteilung Gesundheitsversorgung
+1
+
+301.215
+
+1.4 Bereits bestehende Baute und Anlage
+Soll eine stationäre Pflegeeinrichtung in einer bereits bestehenden Baute und Anlage
+eröffnet und betrieben werden, sind Abweichungen von § 8 Abs. 7 PflV in der
+Fassung vom 1. Januar 2018 (RRB 8. November 2017) zulässig, wenn die
+Voraussetzungen gemäss Ziffer 1.3 lit. b und c erfüllt sind.
+
+1.5 Umbaute, Erneuerung oder Anbaute
+Werden bereits bestehende stationäre Pflegeeinrichtungen mit Betriebsbewilligung
+ganz oder teilweise umgebaut oder erneuert oder werden solche Pflegeeinrichtungen
+mit Anbauten ergänzt, so halten die umgebauten, erneuerten und/oder angebauten
+Gebäude oder Gebäudeteile § 8 Abs. 7 PflV in der Fassung vom 1. Januar 2018
+(RRB 8. November 2017) ein.
+Abweichungen von § 8 Abs. 7 PflV in der Fassung vom 1. Januar 2018 (RRB
+8. November 2017) sind zulässig, wenn die Voraussetzungen gemäss Ziffer 1.3 lit. b
+und c erfüllt sind.
+
+1.6 Provisorium
+Ein bei Umbauten, Erneuerungen, Anbauten oder aus anderem Anlass
+vorübergehend als Pflegeeinrichtung dienendes Provisorium ist zeitlich auf die
+Realisierungsdauer befristet und entspricht im Wesentlichen mindestens dem
+Standard der bestehenden Baute und Anlage.
+
+1.7 Planunterlagen
+Mit dem Gesuch gemäss §§ 9 Abs. 2 und 25 Abs. 3 PflV auf Vorprüfung der
+Einhaltung von § 8 Abs. 7 PflV in der Fassung vom 1. Januar 2018 (RRB
+8. November 2017) sind die Planunterlagen einzureichen. Diese beinhalten das
+Bauprojekt mit dem Detaillierungsgrad eines Baugesuchs, die nummerierten
+Bettenstellplätze sowie die relevanten Raummasse. Die Einreichung weiterer
+Angaben bleibt vorbehalten.
+
+2
+
+301.215
+
+1.8 Versorgung und Entsorgung
+Die Bereiche Versorgung ("Sauber") und Entsorgung ("Unsauber") sind
+durchgehend baulich oder konzeptionell getrennt.
+
+1.9 Brandschutz
+Pflegeeinrichtungen, die über keine Brandmeldeanlage verfügen müssen, verfügen
+über funkvernetzte fotoelektrische Rauchwarnmelder. Anstelle von Rauchwarnmeldern können auch weitergehende Brandschutzmassnahmen angebracht werden.
+Zugelassen sind geprüfte Rauchwarnmelder mit fix verbauter Batterie, die nach
+Ablauf der Batterielebensdauer komplett zu ersetzen sind. Wartung und Ersetzen der
+Geräte sind zu dokumentieren.
+
+1.10 Notruf
+In den Pflegezimmern und Sanitärräumen ist der Notruf sichergestellt.
+
+2. Zusätzliche Vorgaben für Pflegeheime
+2.1 Anzahl Plätze
+Pflegeeinrichtungen mit mindestens 21 Pflegebetten (inklusive zeitlich befristet
+genutzte Ferienbetten) gelten als Pflegeheime.
+
+2.2 Raumgrössen (Nutzflächen)
+2.2.1 Pflegezimmer
+a) Einzelzimmer: ohne individuellem Sanitärraum mindestens 16 m2
+b) Doppelzimmer: ohne individuellem Sanitärraum mindestens 24 m2
+c) Pflegezimmer für mehr als zwei Personen sind möglich. Sie benötigen ein
+zeitgemässes Konzept, das den eingeschränkten räumlichen Verhältnissen
+genügend Rechnung trägt.
+2.2.2 Sanitärraum
+Pro Pflegezimmer ist ein individueller Sanitärraum mit Dusche, Toilette und Lavabo
+sowie einer nach aussen öffnenden Tür oder einer Schiebetür vorzusehen.
+3
+
+301.215
+Das Mindestmass beträgt 1.80 m x 2.00 m. Das Lavabo ist mit dem Rollstuhl
+unterfahrbar. Der Sanitärraum ist mit Einhebelarmaturen jeweils mit Verbrühschutz
+ausgestattet.
+
+2.3 Pflegebett
+Die Pflegezimmer sind in der Regel mit Pflegebetten ausgestattet.
+
+2.4 Türe
+Türen im Bewohnerbereich weisen ein Durchgangsmass von mindestens 0.9 m und
+maximal 1.10 m auf.
+Türen mit einem Durchgangsmass von über 1.10 m sind zulässig, wenn sie entweder
+zweiflüglig oder durch technische Massnahmen automatisiert sind.
+Auf der Türöffnungsseite ist eine mindestens 0.60 m breite Freifläche gegeben
+(rollstuhl- und rollatorengerecht).
+
+2.5 Ausgussraum
+Das Pflegeheim verfügt pro Organisationseinheit über einen Ausgussraum mit
+Steckbeckenreinigungsgerät als definierte Schmutzzone. Die Kombination mit
+Schmutzwäsche und Entsorgung ist möglich.
+
+2.6 Stationsbüro und Aufbewahrung der Medikamente
+Das Pflegeheim verfügt über ein Stationsbüro und einen abschliessbaren
+Medikamentenschrank und Medikamentenkühlschrank.
+
+2.7 Lift
+Das Pflegeheim verfügt in der Regel über einen Lift mit Kabine für die Fahrliege
+sowie einen weiteren Lift mit behindertengerechter Kabine. Ausnahmen für bereits
+bestehende Pflegeheime, Neubauten, bereits bestehende Bauten und Anlagen,
+Umbauten, Erneuerungen oder Anbauten sowie Provisorien sind möglich.
+Das Mindestmass des Liftes beträgt 1.40 m (Kabinentiefe) x 1.10 m (Kabinenbreite).
+Vor den Kabinentüren ist eine gefällefreie Fläche von 1.40 m x 1.70 m Breite frei
+nutzbar.
+
+4
+
+301.215
+3. Zusätzliche Vorgaben für geschützte Demenzabteilungen in
+Pflegeheimen oder Pflegewohnungen
+3.1 Grundriss
+Geschützte Demenzabteilungen weisen einen Grundriss auf, der den Bedürfnissen
+von Demenzbetroffenen entspricht. Sie verfügen über mindestens zwei voneinander
+getrennte Aufenthaltszonen, eine Bewegungszone innerhalb des Gebäudes sowie
+einen geschützten Aussenbereich. Der Aussenbereich entspricht den Bedürfnissen
+von Demenzbetroffenen und verfügt beispielsweise über eine Endloswegschlaufe.
+
+3.2 Verweis auf Vorgaben für Pflegeheime oder Pflegewohnungen
+Im Übrigen erfüllen geschützte Demenzabteilungen in Pflegeheimen die Vorgaben
+gemäss Ziffer 2 beziehungsweise geschützte Demenzabteilungen in Pflegewohnungen die Vorgaben gemäss Ziffer 4. In Abweichung von Ziffer 2.1.2 und
+Ziffer 4.2.4 ist mindestens ein individueller Sanitärraum für je zwei Pflegezimmer
+vorzusehen.
+
+4. Zusätzliche Vorgaben für Pflegewohnungen
+4.1 Anzahl Plätze
+Pflegeeinrichtungen mit höchstens 20 Pflegebetten (inklusive zeitlich befristet
+genutzte Ferienbetten) gelten als Pflegewohnungen.
+
+4.2 Raumgrössen (Nutzflächen)
+4.2.1 Pflegezimmer
+a) Einzelzimmer: mindestens 12 m2 nutzbare Fläche.
+b) Doppelzimmer: mindestens 18 m2 nutzbare Fläche
+c) Pflegezimmer für mehr als zwei Personen sind ausnahmsweise möglich.
+Sie benötigen ein zeitgemässes Konzept, das den eingeschränkten
+räumlichen Verhältnissen genügend Rechnung trägt.
+
+5
+
+301.215
+4.2.2 Aufenthaltsbereich
+Die Fläche des Aufenthaltsbereichs zur gemeinschaftlichen Nutzung beträgt
+mindestens 25 m2.
+4.2.3 Mindestnutzfläche pro Pflegebett
+Die Nutzfläche pro Pflegebett beträgt gesamthaft mindestens 16 m2.
+Der Mindestflächenbedarf (total nutzbare Flächen in Pflegezimmern sowie
+Aufenthaltsbereichen) ergibt sich aus der Multiplikation der Anzahl Pflegeplätze mit
+16 m2 wobei pro Doppelzimmer 6 m2 in Abzug gebracht werden, da die Differenz
+der Mindestzimmergrösse zwischen Einzel- und Doppelzimmer lediglich einmal pro
+Doppelzimmer berücksichtigt wird.
+4.2.4 Sanitärraum und Toilette
+Pflegewohnungen mit bis zu 12 Pflegeplätzen verfügen über mindestens einen
+separaten Sanitärraum mit je einer Dusche oder einem Pflegebad, einem Lavabo und
+einer Toilette sowie mindestens einer zusätzlichen separaten Toilette mit Lavabo.
+Pflegewohnungen mit mindestens 13 Pflegeplätzen verfügen über mindestens einen
+separaten Sanitärraum mit je einer Dusche oder einem Pflegebad, einem Lavabo und
+einer Toilette sowie mindestens zwei zusätzlichen separaten Toiletten mit Lavabo.
+Pflegewohnungen mit mindestens 17 Pflegeplätzen verfügen über mindestens zwei
+separate Sanitärräume mit je einer Dusche oder einem Pflegebad, einem Lavabo und
+einer Toilette sowie mindestens zwei zusätzlichen separaten Toiletten mit Lavabo.
+Das Mindestmass eines Sanitärraums beträgt 1.80 m x 2.00 m. Das Lavabo im
+Sanitärraum ist mit dem Rollstuhl unterfahrbar. Der Sanitärraum ist mit
+Einhebelarmaturen jeweils mit Verbrühschutz ausgestattet.
+
+4.3 Ausgussraum, Stationsbüro und Aufbewahrung der Medikamente
+Die Pflegewohnung verfügt über einen Ausgussraum entsprechend Ziffer 2.5.
+Weiter gilt Ziffer 2.6 sinngemäss.
+
+6
+
+301.215
+4.4 Aufenthaltsbereich im Freien
+Die Pflegewohnung verfügt über einen Aufenthaltsbereich im Freien.
+
+4.5 Lift
+Die Pflegewohnung verfügt in der Regel über einen Lift.
+
+5. Zusätzliche Vorgaben für die vom stationären Bereich
+getrennt geführten Tages- oder Nachtstrukturen mit
+Pflegeangebot
+5.1 Mindestnutzfläche pro Gast
+Die Nutzfläche pro Gast beträgt mindestens 10 m2.
+
+5.2 Tagesstruktur
+Die Tagesstruktur verfügt mindestens über einen Aufenthaltsraum und einen
+Rückzugsraum mit Liegemöglichkeiten.
+
+5.3 Nachtstruktur
+Die Nachtstruktur verfügt mindestens über Pflegezimmer gemäss Ziffer 2.2.1 und
+2.3.
+
+5.4 Sanitärraum
+Tages- und Nachtstrukturen verfügen über mindestens einen Sanitärraum mit
+Dusche oder Pflegebad, Toilette und Lavabo.
+Das Mindestmass beträgt 1.80 m x 2.00 m. Das Lavabo ist mit dem Rollstuhl
+unterfahrbar. Der Sanitärraum ist mit Einhebelarmaturen jeweils mit Verbrühschutz
+ausgestattet.
+
+7
+
+301.215
+5.5 Raum für medizinaltechnische Verrichtungen
+Tages- und Nachtstrukturen verfügen über einen separaten Raum für
+medizinaltechnische Verrichtungen.
+
+6. Zusätzliche Vorgaben für gerontopsychiatrische
+Einrichtungen beziehungsweise Abteilungen in Pflegeheimen
+oder Pflegewohnungen
+6.1 Leistungsvertrag
+Die baulichen und betrieblichen Vorgaben an eine gerontopsychiatrische Abteilung
+werden im Rahmen des zwischen Departement und stationäre Pflegeeinrichtung
+abgeschlossenen Leistungsvertrags festgelegt (§ 4 Abs. 4 PflG in Verbindung mit
+§§ 10 f. PflV).
+
+8
 
 301.215
 
@@ -2152,7 +1900,7 @@ Seite 2 von 2
 
 1
 
-Anhang 3 (Stand 1. Januar 2017)
+ANHANG 3 (Stand 1. Januar 2017)
 Kantonale Tarifordnung für Leistungserbringer der Pflege zu Hause ohne Leistungsvereinbarung mit Gemeinde (gültig ab 1. Januar 2017)
 
 Dezentrale Leistungserbringung durch Organisationen der Krankenpflege und Hilfe zu Hause
