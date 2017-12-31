@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.11"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/11997/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/12000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3049"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Personalgesetz * (Personalverordnung)
-Vom 19. Dezember 2000 (Stand 1. August 2016)
+Vom 19. Dezember 2000 (Stand 1. Januar 2018)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 5, § 6 Buchstaben b, c und e, § 13 Absatz 2, § 16 Absatz 2,
 § 19 Absatz 4, § 41 Absatz 4 und § 42 Absatz 3 des Gesetzes vom 25. September 19971) über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter
@@ -38,15 +38,14 @@ Lohnzahlung bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls die Bestimmun
 Anstellungsbehörden
 1
 Der Regierungsrat ist die Anstellungsbehörde:
-a.
-der Bereichsleitungen, der Dienststellenleitungen und der Leitungen der
-Anstalten und Vereinigungen des Kantons Basel-Landschaft gemäss Dekret vom 6. Juni 19832) zum Verwaltungsorganisationsgesetz;
+a. * der Bereichsleitungen, der Dienststellenleitungen und der Leitungen der
+Anstalten und Vereinigungen des Kantons Basel-Landschaft;
 b.
 der 2. Landschreiberin oder des 2. Landschreibers;
 c.
 der Staatsarchivarin oder des Staatsarchivars.
+
 1) GS 32.1008, SGS 150
-2) GS 28.448, SGS 140.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -233,18 +232,19 @@ Das Personalamt wertet die Beurteilungsergebnisse der Mitarbeitendengespräche a
 § 14 *
 Schriftliche Verwarnung
 1
-Liegen bei einer Mitarbeiterin oder einem Mitarbeiter Mängel in der Leistung
-oder im Verhalten vor, ist durch die Anstellungsbehörde eine begründete
-schriftliche Verwarnung auszusprechen.
+Eine Verwarnung ist insbesondere dann auszusprechen, wenn bei einer Mit arbeiterin oder einem Mitarbeiter Mängel in der Leistung oder im Verhalten vorliegen. *
+2
+Zuständig für das Aussprechen einer schriftlichen Verwarnung ist die Anstellungsbehörde. *
+3
+Die Verwarnung muss schriftlich und begründet sein. *
 § 15 *
 Inhalt der Verwarnung
 1
-Zur Behebung der Mängel ist im Rahmen der Verwarnung in der Regel eine
-Frist anzusetzen, bis zu welcher die Leistung oder das Verhalten verbessert
-werden muss.
+Zur Behebung der Mängel oder des Fehlverhaltens ist im Rahmen der Verwarnung in der Regel eine Frist anzusetzen, bis zu welcher eine Verbesserung
+zu erfolgen hat. *
 2
-Die Leistungsverbesserung beziehungsweise Verhaltensänderung hat auch
-über die angesetzte Frist hinaus anzudauern.
+Die Verbesserung der Mängel oder des Fehlverhaltens hat auch über die
+angesetzte Frist hinaus anzudauern. *
 3
 Eine Verwarnung ist nicht anfechtbar.
 1.4 Beendigung
@@ -252,14 +252,7 @@ Eine Verwarnung ist nicht anfechtbar.
 Kündigung
 1
 Die von der Anstellungsbehörde in Form einer Verfügung ergehende Kündigung ist mit eingeschriebenem Brief zuzustellen oder gegen schriftliche Erhaltsbestätigung zu übergeben.
-§ 17 *
-Fristlose Kündigung
-1
-Die von der Anstellungsbehörde in Form einer Verfügung ergehende fristlose
-Kündigung ist mit eingeschriebenem Brief zuzustellen oder gegen schriftliche
-Erhaltsbestätigung zu übergeben.
-2
-Das Personalamt ist vor der fristlosen Kündigung anzuhören.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
@@ -268,6 +261,14 @@ GS 33.1471
 
 6
 
+§ 17 *
+Fristlose Kündigung
+1
+Die von der Anstellungsbehörde in Form einer Verfügung ergehende fristlose
+Kündigung ist mit eingeschriebenem Brief zuzustellen oder gegen schriftliche
+Erhaltsbestätigung zu übergeben.
+2
+Das Personalamt ist vor der fristlosen Kündigung anzuhören.
 § 18 *
 Beendigung im gegenseitigen Einvernehmen
 1
@@ -308,7 +309,15 @@ beruflichen und ausserberuflichen Erfahrungsanteils sind verbindlich.
 3
 Die Lohnklasse ermittelt sich aus der für die Stelle zutreffenden
 Modellumschreibungen bzw. Richtposition. *
-4
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+7
+
 Die Modellumschreibung bzw. Richtposition ist dann zutreffend, wenn die
 Stellenanforderungen
 die
@@ -318,13 +327,7 @@ tiefer
 eingereihten Modellumschreibungen niveaumässig überschreiten und mit den Anforderungen der entsprechenden Modellumschreibungen übereinstimmen. *
 5
 Für die Ermittlung der Anforderungen aus dem Stelleninhalt wird auf die tatsächlich wahrgenommenen Aufgaben abgestellt, die zum langfristigen Stellenauftrag zählen und einen massgeblichen Anteil an der Gesamtaufgabe ausmachen. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-150.11
-
-7
+4
 
 § 23
 Funktionsbezogene Zulagen
@@ -362,28 +365,26 @@ Anstellungsbehörde, für Lehrpersonen die Bildungs-, Kultur- und Sportdirektion
 zuständig. *
 2
 Eine Änderung der Lohnklasse innerhalb der Probezeit ist nicht zulässig.
-§ 27 *
-Erfahrungsstufenanstieg
-1
-Hat die Mitarbeiterin oder der Mitarbeiter den Stellenauftrag oder die Stellenanforderungen nicht erfüllt, erfolgt kein Erfahrungsstufenanstieg.
-2
-Für Mitarbeitende, welche eine nachhaltig ausserordentlich gute Leistung erbringen, kann in einem Kalenderjahr maximal 1 zusätzliche lohnwirksame Stufe gewährt werden.
-
 1) GS 33.1248, SGS 150.1
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
 
-150.11
-
 8
 
+150.11
+
+§ 27 *
+Erfahrungsstufenanstieg
+1
+Hat die Mitarbeiterin oder der Mitarbeiter den Stellenauftrag oder die Stellenanforderungen nicht erfüllt, erfolgt kein Erfahrungsstufenanstieg.
+2
+Für Mitarbeitende, welche eine nachhaltig ausserordentlich gute Leistung erbringen, kann in einem Kalenderjahr maximal 1 zusätzliche lohnwirksame Stufe gewährt werden.
+3
 Die Anstellungsbehörde, für Lehrpersonen auf Antrag der Anstellungsbehörde
 die Bildungs-, Kultur- und Sportdirektion, teilt den betroffenen Mitarbeitenden
 ihrem Entscheid über die Beschleunigung oder Nichtgewährung des Erfahrungsstufenanstiegs in Form einer Verfügung schriftlich mit.
-3
-
 § 28 *
 Einreihungsüberprüfung
 1
@@ -419,6 +420,14 @@ für Lehrpersonen durch die Bildungs-, Kultur- und Sportdirektion, vorgenommenen
 3
 Bei Bedarf beantragt das Personalamt dem Regierungsrat Massnahmen zur
 Verbesserung der Anwendungspraxis der Bestimmungen im Lohnwesen zu ergreifen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+9
 1.6 Beschwerdewesen
 § 31 *
 
@@ -429,19 +438,50 @@ Verbesserung der Anwendungspraxis der Bestimmungen im Lohnwesen zu ergreifen.
 Kompetenzen
 1
 Das Personalamt verkehrt mit den Anstellungsbehörden direkt.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-9
-
-150.11
-
+2
 Das Personalamt kann gegenüber den dezentralen Personalstellen Richtlinien zur Handhabung des Personalrechts erlassen.
 3
 Für die Besetzung von offenen Stellen durch Mitarbeitende, denen aufgrund
 von § 19 Absatz 3 Buchstabe b des Gesetzes gekündigt worden ist oder werden müsste, steht dem Personalamt ein Mitspracherecht zu.
+1.8 Meldung von Missständen *
+§ 32a * Definition
+1
+Ein Missstand liegt vor, wenn gegen rechtliche Bestimmungen oder gegen
+das öffentliche Interesse verstossen wird.
+§ 32b * Verfahren
+1
+Das Verfahren richtet sich nach den Bestimmungen der §§ 8-11 des Gesetzes vom 23. Juni 19881) über den Ombudsman.
+§ 32c * Meldung an die Öffentlichkeit
+1
+Die Meldung eines Missstands an die Öffentlichkeit darf erst dann erfolgen,
+wenn eine Frist von 30 Kalendertagen ohne Reaktion seitens Ombudsman abgelaufen ist.
 2
+Unzulässig ist eine Meldung an die Öffentlichkeit insbesondere dann, wenn
+die Meldung eines Missstands an den Ombudsman anonym erfolgt ist.
+3
+Im guten Glauben bedeutet, dass Meldung erstattende Mitarbeitende aus objektiver Sicht davon ausgehen dürfen, dass tatsächlich ein Missstand vorliegt
+und die Meldung nicht der Erlangung persönlicher Vorteile dienen soll.
+4
+Im öffentlichen Interesse bedeutet, dass die Allgemeinheit als solche ein Interesse an der Beseitigung des Missstandes hat.
+
+1) GS 29.704, SGS 160
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+10
+
+150.11
+
+§ 32d * Keine Benachteiligung im Anstellungsverhältnis
+1
+Als Benachteiligung gelten insbesondere Kündigung, Zurücksetzung in der
+Hierarchie und alle weiteren Laufbahnhemmnisse sowie bewusste Beeinträchtigung psychischer Art und deren Duldung.
+2
+Wer aufgrund einer zulässigen Meldung von einer Benachteiligung betroffen
+ist, kann an den Ombudsman gelangen oder direkt bei der Anstellungsbehörde
+beantragen, diese zu beseitigen.
 
 2 Ausbildung; Personalentwicklung
 2.1 Ausbildung
@@ -453,83 +493,25 @@ Das Personalamt koordiniert die Ausbildung bei den handwerklich-technischen und 
 § 34
 Grundsatz
 1
-Der Kanton unterstützt und fördert die Fort- und Weiterbildung seiner Mitarbeiterinnen und Mitarbeiter.
+Der Kanton unterstützt und fördert die Personalentwicklung seiner Mitarbeiterinnen und Mitarbeiter im Rahmen seiner Bedürfnisse. *
 2
-Er sorgt dafür, dass die Mitarbeiterinnen und Mitarbeiter in ihren Tätigkeitsbereichen unabhängig vom Beschäftigungsgrad auf dem zur Ausübung ihrer
-Funktion erforderlichen Ausbildungsstand sind.
+Er sorgt dafür, dass die Mitarbeiterinnen und Mitarbeiter in ihren bisherigen
+oder zukünftigen Tätigkeitsbereichen unabhängig vom Beschäftigungsgrad
+über das zur Ausübung ihrer Funktion erforderliche Wissen sowie über die zur
+Ausübung ihrer Funktion erforderlichen Fähigkeiten und Fertigkeiten verfügen. *
+3
+Die Mitarbeitenden tragen gemeinsam mit ihren Vorgesetzten die Verantwortung für ihre berufliche und persönliche Entwicklung. *
+4
+Spezielle Regelungen für die Lehrpersonen, die Gerichte, die Staatsanwaltschaft, die Jugendanwaltschaft und die Polizei bleiben vorbehalten. *
 § 35
 Definitionen
 1
-Funktionsbezogene Fortbildung umfasst die Vermittlung von Fähigkeiten, die
-zur Ausübung der Arbeitstätigkeit notwendig sind.
+Personalentwicklung umfasst die Vermittlung und Aneignung von Wissen, Fähigkeiten und Fertigkeiten, die zur Ausübung der bisherigen oder zur Ausübung
+einer neuen, veränderten oder qualifizierteren Funktion oder Tätigkeit notwendig sind. *
 2
-Generelle Fortbildung umfasst die Vermittlung von Fähigkeiten, die sich nicht
-nur am persönlichen Arbeitsplatz orientieren, sondern allgemein anerkanntes,
-notwendiges Wissen darstellen.
+…*
 3
-Weiterbildung bedeutet die Aneignung von Fertigkeiten, Kenntnissen und Fähigkeiten, die für die Ausübung einer neuen, qualifizierteren Funktion oder Tätigkeit notwendig sind.
-§ 36
-Funktionsbezogene Fortbildung
-1
-Die Anstellungsbehörden stellen den Bedarf an funktionsbezogener Fortbildung fest.
-2
-Sie sind für die funktionsbezogene Fortbildung verantwortlich.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-150.11
-
-10
-
-Die Kosten sind durch die Anstellungsbehörde, für Lehrpersonen durch die
-Bildungs-, Kultur- und Sportdirektion, zu budgetieren. *
-3
-
-§ 37
-Generelle Fortbildung
-1
-Das Personalamt organisiert die generellen Fortbildungsveranstaltungen sowie die Führungsseminare gemäss Mehrjahresplänen.
-2
-Die Auswahl und Zuteilung der Teilnehmerinnen und Teilnehmer wird vom
-Personalamt in Zusammenarbeit mit den Anstellungsbehörden vorgenommen.
-3
-Das Personalamt verwaltet das Budget der generellen Fortbildung.
-4
-Die speziellen Regelungen für die Lehrpersonen, die Gerichte und die Strafverfolgungsbehörden bleiben vorbehalten. *
-§ 38
-Pflicht zur Fortbildung
-1
-Alle Mitarbeiterinnen und Mitarbeiter sind zur Fortbildung verpflichtet.
-§ 39
-Arbeitszeit
-1
-In der Regel findet die Fortbildung der Mitarbeitenden während der Arbeitszeit
-statt, diejenige der Lehrpersonen ausserhalb der Unterrichtszeit. *
-2
-Angeordnete Fortbildung gilt als Arbeitszeit. Es besteht jedoch kein Anspruch
-auf besondere Zulagen. Es wird die effektiv aufgewendete Zeit, maximal aber
-die Sollarbeitszeit einer Vollzeitstelle angerechnet.
-3
-Die Verpflichtung der Lehrpersonen aller Schulstufen zur Fort- und Weiterbildung während der Schulferien bestimmt sich nach der Bildungsgesetzgebung. *
-4
-Für den Besuch nicht angeordneter Fortbildung oder Weiterbildung kann der
-Kanton Arbeitszeit zur Verfügung stellen. Zuständig sind die Anstellungsbehörden.
-§ 40
-Finanzierung
-1
-Der Kanton trägt die Kosten für die von ihm angeordnete Fortbildung der Mitarbeitenden sowie der Inhaberinnen und Inhaber kantonaler Nebenämter. *
-2
-Für den Besuch nicht angeordneter Fortbildung oder Weiterbildung kann der
-Kanton Beiträge an die Kosten leisten. Zuständig sind die Anstellungsbehörden.
-§ 41
-Inhaberinnen und Inhaber kantonaler Nebenämter
-1
-Entsteht den Inhaberinnen und Inhabern von kantonalen Nebenämtern durch
-den Besuch von Fortbildungsveranstaltungen ein Verdienstausfall, so haben
-sie Anspruch auf ein Taggeld in der Höhe der für das Nebenamt entrichteten
-Vergütung.
+…*
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -539,76 +521,248 @@ GS 33.1471
 
 150.11
 
+§ 36
+Personalentwicklungsmassnahmen *
+1
+Der Kanton fördert und unterstützt die Personalentwicklung seiner Mitarbeiterinnen und Mitarbeiter insbesondere mit folgenden Personalentwicklungsmassnahmen: *
+a. * Weiterbildung;
+b. * Seminarprogramm;
+c. * Führungsentwicklung;
+d. * Coaching;
+e. * externe Stages;
+f. * Projektarbeit;
+g. * Erweiterung des Tätigkeitsfelds durch job enrichment, job enlargement
+oder job rotation;
+h. * interne Stages;
+i. * E-Learning und Blended Learning.
+2
+Personalentwicklungsmassnahmen können angeordnet oder nicht angeordnet sein. *
+3
+…*
+§ 37
+Personalentwicklungsmassnahmen des Personalamtes *
+1
+Das Personalamt stellt Personalentwicklungsmassnahmen bereit, welche
+Führungskräfte und Mitarbeitende in ihrer beruflichen oder persönlichen Entwicklung fördern. *
+2
+Die Personalentwicklungsmassnahmen des Personalamtes umfassen insbesondere: *
+a. * Seminarprogramm;
+b. * Führungsentwicklung;
+c. * Coaching für Führungskräfte
+3
+Die Auswahl und Zuteilung der Teilnehmerinnen und Teilnehmer wird vom
+Personalamt in Zusammenarbeit mit den Anstellungsbehörden vorgenommen. *
+4
+Das Personalamt verwaltet das Budget der von ihr bereitgestellten Personalentwicklungsmassnahmen und verrechnet die anfallenden Kosten den Anstellungsbehörden entsprechend den Anmeldezahlen weiter. *
+§ 37a * Personalentwicklungsmassnahmen der Anstellungsbehörden
+1
+Die Anstellungsbehörden können weitere bedarfsgerechte Personalentwicklungsmassnahmen bereitstellen, welche Führungskräfte und Mitarbeitende in
+ihrer beruflichen oder persönlichen Entwicklung fördern.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+12
+
+Die Personalentwicklungsmassnahmen der Anstellungsbehörden umfassen
+insbesondere:
+a.
+Weiterbildung;
+b.
+externe Stages;
+c.
+Projektarbeit;
+d:
+Erweiterung des Tätigkeitsfelds durch job enrichment, job enlargement
+oder job rotation;
+e.
+interne Stages;
+f.
+E-Learning und Blended Learning.
+3
+Die Auswahl und Zuteilung der Teilnehmerinnen und Teilnehmer wird von den
+Anstellungsbehörden vorgenommen.
+4
+Die Anstellungsbehörden, für Lehrpersonen die Bildungs-, Kultur- und Sportdirektion, budgetieren die Kosten der von ihnen bereitgestellten Personalentwicklungsmassnahmen.
+2
+
+§ 38
+1
+…*
+
+Pflicht zur Fortbildung
+
+§ 39
+Angeordnete Personalentwicklungsmassnahmen *
+1
+Die Anstellungsbehörden oder die direkten Vorgesetzten ordnen diejenigen
+Personalentwicklungsmassnahmen an, welche nötig sind, damit die Mitarbeitenden unabhängig vom Beschäftigungsgrad auf dem zur Ausübung ihrer
+Funktion erforderlichen Stand sind. *
+2
+In der Regel finden die Personalentwicklungsmassnahmen der Mitarbeitenden während der Arbeitszeit statt, diejenige der Lehrpersonen ausserhalb der
+Unterrichtszeit. *
+3
+Angeordnete Personalentwicklungsmassnahmen gelten als Arbeitszeit, wobei kein Anspruch auf besondere Zulagen besteht. *
+3bis
+Für angeordnete Personalentwicklungsmassnahmen wird die effektiv aufgewendete Zeit angerechnet. *
+4
+Die Verpflichtung der Lehrpersonen aller Schulstufen zur Personalentwicklung
+während der Schulferien bestimmt sich nach der Bildungsgesetzgebung. *
+5
+Der Kanton trägt die Kosten für die von ihm angeordneten Personalentwicklungsmassnahmen der Mitarbeitenden sowie der Inhaberinnen und Inhaber
+kantonaler Nebenämter. *
+§ 40
+Nicht angeordnete Personalentwicklungsmassnahmen *
+1
+Der Kanton kann nicht angeordnete Personalentwicklungsmassnahmen unterstützen, indem er Arbeitszeit zur Verfügung stellt und/oder finanzielle Beiträge an die Kosten leistet. *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+13
+
+150.11
+
+Ganz oder teilweise übernommen werden können insbesondere: *
+a. * Kursgeld und Prüfungsgebühren;
+b. * Anzahl Kurstage und/oder Zeit für E-Learning oder Blended Learning;
+c. * Reise, Verpflegungs- und Übernachtungsspesen;
+d. * Lehrmittel.
+3
+Die Anstellungsbehörden entscheiden auf Antrag der Vorgesetzten über Art
+und Umfang der Unterstützung. *
+4
+Massgebend für die Unterstützung sind das Interesse und der Nutzen des
+Arbeitgebers an der Teilnahme der Mitarbeitenden an der Personalentwicklungsmassnahme. *
+2
+
+§ 41
+Inhaberinnen und Inhaber kantonaler Nebenämter
+1
+Entsteht den Inhaberinnen und Inhabern von kantonalen Nebenämtern durch
+den Besuch von angeordneten Personalentwicklungsmassnahmen ein Verdienstausfall, so haben sie Anspruch auf ein Taggeld in der Höhe der für das
+Nebenamt entrichteten Vergütung. *
 § 42
 Pflichten
 1
-Mit der Teilnahme an Fort- und Weiterbildungsveranstaltungen kann die Verpflichtung zu mündlicher oder schriftlicher Berichterstattung verbunden werden. *
+*
+…
+1bis
+Die Mitarbeitenden sind verpflichtet, an Personalentwicklungsmassnahmen
+teilzunehmen, wenn diese angeordnet sind oder wenn diese nicht angeordnet
+sind und der Kanton sie mit Geld und/oder Zeit unterstützt. *
 2
-Mitarbeiterinnen und Mitarbeiter, die dem Besuch angeordneter Fortbildungsveranstaltungen ganz oder teilweise ohne sachlichen Grund, wie ärztlich bestätigte Krankheit oder Unfall fern bleiben, haben einen angemessenen Anteil der
-entstandenen Kosten zurückzuerstatten.
+Mitarbeiterinnen und Mitarbeiter, die dem Besuch angeordneter Personalentwicklungsmassnahmen teilweise oder vollumfänglich ohne sachlichen Grund,
+wie ärztlich bestätigte Krankheit oder Unfall fern bleiben, haben einen angemessenen Anteil der entstandenen Kosten zurückzuerstatten. *
+3
+Mitarbeiterinnen und Mitarbeiter, die dem Besuch nicht angeordneter Personalentwicklungsmassnahmen teilweise oder vollumfänglich ohne sachlichen
+Grund fernbleiben, haben im Falle eines teilweisen Fernbleibens einen angemessenen Anteil der entstandenen Kosten, im Falle des vollumfänglichen
+Fernbleibens den gesamten Unterstützungsbeitrag zurückzuerstatten. *
+4
+Mitarbeiterinnen und Mitarbeiter, die eine nicht angeordnete, vom Arbeitgeber
+mit weniger als CHF 7‘000 unterstützte Personalentwicklungsmassnahme ohne
+sachlichen Grund definitiv nicht bestehen, haben einen angemessenen Anteil
+der entstandenen Kosten zurückzuerstatten. *
 § 43 *
 Erfolgskontrolle
 1
-Die Anstellungsbehörde, für Lehrpersonen die Bildungs-, Kultur- und Sportdirektion, können während oder nach Fort- und Weiterbildungsveranstaltungen
-Erfolgskontrollen durchführen.
-§ 44 *
+Die Anstellungsbehörden, für Lehrpersonen die Bildungs-, Kultur- und Sportdirektion, können während oder nach Personalentwicklungsmassnahmen Erfolgskontrollen durchführen. *
+* Änderungstabellen am Schluss des Erlasses
 
-Arbeits- und Rückzahlungsverpflichtung bei Fort- und Weiterbildung
+GS 33.1471
+
+14
+
+150.11
+
+§ 44 *
+Verpflichtung bei nicht angeordneter Weiterbildung *
 1
-Unterstützt der Arbeitgeber eine nicht angeordnete Fortbildung oder eine Weiterbildung einer Mitarbeiterin oder eines Mitarbeiters mit mehr als CHF 3'000
-für Kurskosten und Spesen, ist eine Arbeits- und Rückzahlungsverpflichtung
-abzuschliessen.
+Unterstützt der Arbeitgeber eine nicht angeordnete Weiterbildung einer Mitarbeiterin oder eines Mitarbeiters mit Geld und/oder mit Zeit im Gegenwert von
+CHF 7‘000 oder mehr, ist eine Arbeits- und Rückzahlungsverpflichtung abzuschliessen. *
 2
-Mit der Arbeits- und Rückzahlungsverpflichtung bindet sich die Mitarbeiterin
-oder der Mitarbeiter während maximal 3 Jahre nach Beendigung der nicht
-angeordneten Fortbildung oder der Weiterbildung im Arbeitsverhältnis mit dem
-Kanton zu verbleiben.
+…*
 3
-Vorzeitige Kündigung durch die Mitarbeiterin oder den Mitarbeiter sowie die
-Auflösung des Arbeitsverhältnisses durch die Anstellungsbehörde gemäss
-§ 19 Absatz 3 Buchstaben c, d und e oder § 20 des Personalgesetzes 1) bewirken eine Rückerstattungspflicht.
+…*
 4
-Der rückzahlbare Betrag ermittelt sich aus der Summe der effektiven Kurskosten, Prüfungsgebühren, Spesen, bezahlter Arbeitszeit, welche für die nicht
-angeordnete Fortbildung oder die Weiterbildung zur Verfügung gestellt worden
-ist und allfällig weiterer gewährter Kostenbeteiligung abzüglich CHF 3'000.
+…*
 5
-Der Fristenlauf beginnt mit dem letzten, offiziellen Tag der nicht angeordneten
-Fortbildung oder Weiterbildung.
+…*
 6
-Die Rückzahlung des CHF 3'000 übersteigenden Teils der gesamten vom
-Kanton übernommenen Kosten beträgt bei Auflösung des Arbeitsverhältnisses
-je nach Nutzen, den der Arbeitgeber aus der nicht angeordneten Fortbildung
-oder der Weiterbildung ziehen kann:
+…*
+7
+…*
+8
+…*
+§ 44a * Arbeitsverpflichtung
+1
+Mit der Arbeitsverpflichtung bindet sich die Mitarbeiterin oder der Mitarbeiter
+während maximal 3 Jahren nach Beendigung der Weiterbildung im Arbeitsverhältnis mit dem Kanton zu verbleiben.
+2
+Die Arbeitsverpflichtung berechnet sich entsprechend der Höhe der Unterstützung wie folgt:
 a.
-im 1. Jahr
-zwischen 80 und 100%;
+ab CHF 7'000
+1 Jahr;
 b.
-nach 1 und bis zu 2 Jahren
-zwischen 60 und 80%;
+ab CHF 10'000
+2 Jahre;
 c.
-nach 2 Jahren und bis zu 3 Jahren
-zwischen 20 und 40%.
+ab CHF 15'000
+3 Jahre.
+3
+Die Verpflichtungszeit beginnt ab dem Abschlussdatum der Weiterbildung,
+d.h. ab der letzten Prüfung oder bei fehlender Prüfung ab dem letzten Kurstag
+der Weiterbildung.
+4
+Weiterbildungen, die aus mehreren Modulen bestehen, gelten als 1 Weiterbildung.
+§ 44b * Rückzahlungsverpflichtung
+1
+Vorzeitige Kündigung durch die Mitarbeiterin oder den Mitarbeiter sowie die
+Auflösung des Arbeitsverhältnisses durch die Anstellungsbehörde aus Gründen, die bei der Mitarbeiterin oder dem Mitarbeiter liegen, wie insbesondere
+gemäss § 19 Absatz 3 Buchstaben c, d und e oder § 20 des Personalgesetzes1) bewirken eine Rückzahlungspflicht, wenn es sich nicht um einen direkten
+kantonsinternen Wechsel handelt.
+2
+Der rückzahlbare Betrag ermittelt sich aus dem gesamten Unterstützungsbetrag, welcher für die Weiterbildung zur Verfügung gestellt worden ist, abzüglich
+eines allfälligen pro-rata-Anteils für jeden abgeschlossenen Monat der Verpflichtungszeit.
 1) GS 32.1008, SGS 150
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
 
-12
+15
 
 150.11
 
-Der konkrete Umfang der Arbeits- und Rückzahlungsverpflichtung ist zwischen der Anstellungsbehörde, bei Lehrpersonen der Bildungs-, Kultur- und
-Sportdirektion, und der Mitarbeiterin oder dem Mitarbeiter vertraglich zu regeln..
-8
-In Härtefällen kann die Anstellungsbehörde, bei Lehrpersonen die Bildungs-,
-Kultur- und Sportdirektion, auf eine Rückforderung ganz oder teilweise verzichten.
-7
+In Härtefällen kann die Anstellungsbehörde, bei Lehrpersonen die
+Bildungs-,Kultur- und Sportdirektion, auf eine Rückforderung ganz oder teilweise verzichten.
+3
 
+§ 44c * Weiterbildungsvereinbarung
+1
+Die Arbeits- und Rückzahlungsverpflichtung ist mittels einer vom Personalamt
+als Vorlage erstellten Weiterbildungsvereinbarung abzuschliessen.
+2
+Die Weiterbildungsvereinbarung beinhaltet die Höhe der Unterstützung in Zeit
+und/oder Geld, die Dauer der Arbeitsverpflichtung und die Rückzahlungsverpflichtung bei Austritt während der Verpflichtungszeit.
+3
+Die Unterstützung des Arbeitgebers setzt sich zusammen aus:
+a.
+finanzielle Beiträge und/oder
+b.
+zur Verfügung gestellte Arbeitszeit, zum Lohnansatz im Zeitpunkt des Abschlusses der Weiterbildungsvereinbarung.
 § 45 *
 Statistische Aufbereitung
 1
-Das Personalamt führt die Statistik über die Art und Anzahl der Fort- und Weiterbildungstage.
+Das Personalamt stellt das Controlling für Personalentwicklungsmassnahmen
+gemäss § 37 sicher. *
+2
+Für das Controlling von Personalentwicklungsmassnahmen, welche in der
+Verantwortung der Anstellungsbehörden liegen, sind die Anstellungsbehörden
+zuständig. *
 
 3 Ferien
 § 46
@@ -627,6 +781,13 @@ Haben Mitarbeiterinnen und Mitarbeiter mehr Ferien bezogen, als ihnen zustehen, 
 Kürzung des Ferienanspruches im folgenden Kalenderjahr.
 6
 Die Anstellungsbehörde kontrolliert den Ferienbezug.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+16
+
+150.11
 
 4 Bezahlter und unbezahlter Urlaub
 4.1 Allgemeines
@@ -636,14 +797,6 @@ Grundsatz
 Jeder Urlaub bedarf einer Bewilligung.
 2
 Auf die Bedürfnisse des Betriebes oder der Schule ist Rücksicht zu nehmen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-13
-
-150.11
-
 4.2 Bezahlter Kurzurlaub
 § 48
 Anspruch
@@ -685,8 +838,17 @@ maximal aber 1 Arbeitstag;
 f.
 eigener Wohnungswechsel: effektiv benötigte Zeit, maximal aber 1
 Arbeitstag;
-*
-g.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+17
+
+150.11
+
+g. *
+
 Aufgebote im Rahmen des Schweizerischen Militär- oder Zivilschutzdienstes (Öffentlichkeitsdienst), für welche keine Entschädigung der Erwerbsersatzordnung ausgerichtet wird, wie Orientierungstag, sanitarische
 Untersuchung, Inspektion, Entlassung aus der Dienstpflicht: 1 Arbeitstag;
 h.
@@ -696,23 +858,12 @@ i. * ...
 k.
 Dienstjubiläum: ab dem 25-jährigen Dienstjubiläum im Sinne von § 46 des
 Personaldekrets vom 8. Juni 20001): 1 Arbeitstag.
-1) GS 33.1248, SGS 150.1
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-14
-
-150.11
-
+2
 Soweit das Ereignis gemäss Absatz 1 Buchstaben a-i in die Ferien, auf Freioder Feiertage fällt, besteht kein Anspruch auf Nachholung des Urlaubs. Der
 Kurzurlaub gemäss Buchstabe k ist innerhalb eines Jahres nachholbar.
 3
 Für Bewilligungen dieser Kurzurlaube sind die direkten Vorgesetzten und bei
 Lehrpersonen die Schulleitungen zuständig. *
-2
-
 § 49
 Weiterer bezahlter Kurzurlaub
 1
@@ -738,21 +889,26 @@ die Direktionsvorsteherinnen und Direktionsvorsteher, die Vorsteherinnen
 bzw. die Vorsteher der besonderen Behörden, die Präsidentin oder der
 Präsident des Kantonsgerichts für Urlaub bis zu 1 Monat innerhalb eines
 Kalenderjahres;
-b.
-der Regierungsrat, die Vorsteherinnen bzw. die Vorsteher der besonderen Behörden, und die Geschäftsleitung des Kantonsgerichts für Urlaub
-von mehr als 1 Monat;
-c.
-bei Lehrpersonen im Volksschulbereich auf Antrag der Anstellungsbehörde das Amt für Volksschulen im Rahmen des budgetierten Urlaubkontingentes;
-d.
-bei Lehrpersonen der weiterführenden Schulen auf Antrag der Schulleitung die Anstellungsbehörde im Rahmen des budgetierten Urlaubskontingentes.
+
+1) GS 33.1248, SGS 150.1
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
 
-15
+18
 
 150.11
+
+b.
+
+der Regierungsrat, die Vorsteherinnen bzw. die Vorsteher der besonderen Behörden, und die Geschäftsleitung des Kantonsgerichts für Urlaub
+von mehr als 1 Monat;
+bei Lehrpersonen im Volksschulbereich auf Antrag der Anstellungsbehörde das Amt für Volksschulen im Rahmen des budgetierten Urlaubkontingentes;
+bei Lehrpersonen der weiterführenden Schulen auf Antrag der Schulleitung die Anstellungsbehörde im Rahmen des budgetierten Urlaubskontingentes.
+
+c.
+d.
 
 § 51 *
 
@@ -789,6 +945,17 @@ Mitarbeiterin oder dem Mitarbeiter vertraglich zu regeln.
 7
 In Härtefällen kann die Anstellungsbehörde, bei Lehrpersonen die Bildungs-,
 Kultur- und Sportdirektion, auf eine Rückforderung ganz oder teilweise verzichten.
+
+1) GS 32.1008, SGS 150
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+19
+
+150.11
+
 4.4 Unbezahlter Urlaub
 § 52
 Unbezahlter Urlaub
@@ -803,20 +970,9 @@ Sportdirektion. *
 Die Leistung von Prämien für die Versicherungen im Zusammenhang mit der
 Anstellung ist Sache der Mitarbeiterin oder des Mitarbeiters. Vorbehalten bleibt
 Absatz 4. *
-
-1) GS 32.1008, SGS 150
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-16
-
-150.11
-
+4
 Bei unbezahltem Urlaub bis zu 1 Monat beteiligt sich der Arbeitgeber im bisherigen Umfang an den Beiträgen an die Basellandschaftliche Pensionskasse.
 Bei längerem unbezahltem Urlaub gilt für die ganze Urlaubsdauer Absatz 3 Satz 1. *
-4
 
 5 Nebenbeschäftigungen
 § 53
@@ -841,29 +997,27 @@ zu widerrufen oder zu beschränken. *
 Werden zur Ausübung der Nebenbeschäftigung Einrichtungen der Anstellungsbehörde in Anspruch genommen, kann diese hierfür eine kostendeckende
 Entschädigung verlangen.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+20
+
+150.11
+
 6 Ausübung öffentlicher Ämter
 § 55 *
 Erteilung der Bewilligung
 1
 Mitarbeitende haben Gesuche um Ausübung eines öffentlichen Amtes vor der
 Übernahme bei der Anstellungsbehörde einzureichen. Findet ein Nominationsverfahren statt, ist das grundsätzliche Einverständnis nach Möglichkeit vorgängig einzuholen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-17
-
-150.11
-
+2
 Führt die Ausübung eines öffentlichen Amtes dazu, dass die Mitarbeitenden
 den betrieblichen Erfordernissen nicht mehr im geforderten Mass nachkommen, ist die Bewilligung, nachdem sich die Leistung oder das Verhalten nach
 Ansetzung einer schriftlichen Verwarnung nicht verbessert hat, zu widerrufen
 oder zu beschränken.
 3
 Werden zur Ausübung des öffentlichen Amtes Einrichtungen der Anstellungsbehörde in Anspruch genommen, kann diese hierfür eine kostendeckende Entschädigung verlangen.
-2
-
 § 55a * Unvereinbarkeit mit Gemeindeämtern
 1
 Mitarbeiterinnen und Mitarbeiter des Kantons können nicht in Gemeindebehörden oder Kontrollorganen Einsitz nehmen, wenn deren Aufgaben mit den
@@ -878,9 +1032,7 @@ die Leiterin oder der Leiter der Stabsstelle Gemeinden,
 die Vorsteherin oder der Vorsteher des Statistischen Amtes,
 4.
 die Leiterin oder der Leiter der Abteilung Gemeinderechnungswesen;
-*
-b.
-Schulräte der Volksschulen:
+b. * Schulräte der Volksschulen:
 1.
 die Generalsekretärin oder der Generalsekretär der Bildungs-, Kultur- und Sportdirektion,
 2.
@@ -892,14 +1044,25 @@ Sozialhilfebehörde:
 die Vorsteherin oder der Vorsteher des Kantonalen Sozialamtes,
 2.
 die Leiterin oder der Leiter der Abteilung Unterstützungen;
-*
-d.
-Kindes- und Erwachsenenschutzbehörde:
+d. * Kindes- und Erwachsenenschutzbehörde:
 1.
 die Generalsekretärin oder der Generalsekretär der Sicherheitsdirektion,
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+21
 2.
-die Leiterin oder der Leiter des Bereichs Zivilrecht der Sicherheitsdirektion;
 e.
+
+f.
+
+g.
+
+die Leiterin oder der Leiter des Bereichs Zivilrecht der Sicherheitsdirektion;
 Baubewilligungsbehörde:
 1.
 die Generalsekretärin oder der Generalsekretär der Bau- und Umweltschutzdirektion,
@@ -907,17 +1070,6 @@ die Generalsekretärin oder der Generalsekretär der Bau- und Umweltschutzdirekt
 die Vorsteherin oder der Vorsteher des Bauinspektorats,
 3.
 die Leiterinnen und Leiter der Bauabteilungen;
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-18
-
-150.11
-
-f.
-
 Rechnungsprüfungskommission:
 1.
 die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion,
@@ -930,8 +1082,6 @@ Geschäftsprüfungskommission:
 die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion,
 2.
 die Leiterin oder der Leiter der Stabsstelle Gemeinden.
-
-g.
 
 7 Geschützte Arbeitsplätze
 § 56 *
@@ -953,7 +1103,7 @@ Der Übertritt in einen integrativen Arbeitsplatz erfordert eine Funktionsänder
 
 GS 33.1471
 
-19
+22
 
 150.11
 
@@ -1006,7 +1156,7 @@ GS 33.1471
 
 150.11
 
-20
+23
 8.2 Aufhebung und Inkrafttreten
 
 § 63
@@ -1045,7 +1195,7 @@ GS 33.1471
 
 150.11
 
-21
+24
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1444,7 +1594,7 @@ GS 33.1471
 
 150.11
 
-22
+25
 Beschluss
 
 Inkraft seit
@@ -1845,13 +1995,827 @@ Inhalt geändert
 
 GS 2016.058
 
+12.12.2017
+
+01.01.2018
+
+§ 14 Abs. 1
+
+geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 14 Abs. 2
+
+eingefügt
+
+GS 2017.076
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
 
 150.11
 
-23
+26
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+12.12.2017
+
+01.01.2018
+
+§ 14 Abs. 3
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 15 Abs. 1
+
+geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 15 Abs. 2
+
+geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+Titel 1.8
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 32a
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 32b
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 32c
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 32d
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 34 Abs. 1
+
+geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 34 Abs. 2
+
+geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 34 Abs. 3
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 34 Abs. 4
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 35 Abs. 1
+
+geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 35 Abs. 2
+
+aufgehoben
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 35 Abs. 3
+
+aufgehoben
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 36
+
+Titel geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 36 Abs. 1
+
+geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 36 Abs. 1, lit. a.
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 36 Abs. 1, lit. b.
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 36 Abs. 1, lit. c.
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 36 Abs. 1, lit. d.
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 36 Abs. 1, lit. e.
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 36 Abs. 1, lit. f.
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 36 Abs. 1, lit. g.
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 36 Abs. 1, lit. h.
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 36 Abs. 1, lit. i.
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 36 Abs. 2
+
+geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 36 Abs. 3
+
+aufgehoben
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 37
+
+Titel geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 37 Abs. 1
+
+geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 37 Abs. 2
+
+geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 37 Abs. 2, lit. a.
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 37 Abs. 2, lit. b.
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 37 Abs. 2, lit. c.
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 37 Abs. 3
+
+geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 37 Abs. 4
+
+geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 37a
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 38 Abs. 1
+
+aufgehoben
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 39
+
+Titel geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 39 Abs. 1
+
+geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 39 Abs. 2
+
+geändert
+
+GS 2017.076
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+27
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+12.12.2017
+
+01.01.2018
+
+§ 39 Abs. 3
+
+geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 39 Abs. 3bis
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 39 Abs. 4
+
+geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 39 Abs. 5
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 40
+
+Titel geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 40 Abs. 1
+
+geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 40 Abs. 2
+
+geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 40 Abs. 2, lit. a.
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 40 Abs. 2, lit. b.
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 40 Abs. 2, lit. c.
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 40 Abs. 2, lit. d.
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 40 Abs. 3
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 40 Abs. 4
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 41 Abs. 1
+
+geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 42 Abs. 1
+
+aufgehoben
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 42 Abs. 1bis
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 42 Abs. 2
+
+geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 42 Abs. 3
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 42 Abs. 4
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 43 Abs. 1
+
+geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 44
+
+Titel geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 44 Abs. 1
+
+geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 44 Abs. 2
+
+aufgehoben
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 44 Abs. 3
+
+aufgehoben
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 44 Abs. 4
+
+aufgehoben
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 44 Abs. 5
+
+aufgehoben
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 44 Abs. 6
+
+aufgehoben
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 44 Abs. 7
+
+aufgehoben
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 44 Abs. 8
+
+aufgehoben
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 44a
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 44b
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 44c
+
+eingefügt
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 45 Abs. 1
+
+geändert
+
+GS 2017.076
+
+12.12.2017
+
+01.01.2018
+
+§ 45 Abs. 2
+
+eingefügt
+
+GS 2017.076
+
+19.12.2017
+
+01.01.2018
+
+§ 2 Abs. 1, lit. a.
+
+geändert
+
+GS 2017.086
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+28
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1913,6 +2877,16 @@ GS 36.1162
 totalrevidiert
 
 GS 37.1213
+
+§ 2 Abs. 1, lit. a.
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.086
 
 §3
 
@@ -2094,6 +3068,36 @@ totalrevidiert
 
 GS 37.1213
 
+§ 14 Abs. 1
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
+
+§ 14 Abs. 2
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 14 Abs. 3
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
 § 15
 
 11.12.2012
@@ -2103,6 +3107,26 @@ GS 37.1213
 totalrevidiert
 
 GS 37.1213
+
+§ 15 Abs. 1
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
+
+§ 15 Abs. 2
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
 
 § 17
 
@@ -2184,6 +3208,23 @@ eingefügt
 
 GS 37.1213
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+29
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 22 Abs. 5
 
 11.12.2012
@@ -2243,23 +3284,6 @@ GS 37.1213
 eingefügt
 
 GS 37.480
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-150.11
-
-24
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 25a Abs. 1
 
@@ -2321,6 +3345,56 @@ aufgehoben
 
 GS 34.706
 
+Titel 1.8
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 32a
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 32b
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 32c
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 32d
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
 § 33
 
 11.12.2012
@@ -2330,6 +3404,196 @@ GS 34.706
 totalrevidiert
 
 GS 37.1213
+
+§ 34 Abs. 1
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
+
+§ 34 Abs. 2
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
+
+§ 34 Abs. 3
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 34 Abs. 4
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 35 Abs. 1
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
+
+§ 35 Abs. 2
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.076
+
+§ 35 Abs. 3
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.076
+
+§ 36
+
+12.12.2017
+
+01.01.2018
+
+Titel geändert
+
+GS 2017.076
+
+§ 36 Abs. 1
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
+
+§ 36 Abs. 1, lit. a.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 36 Abs. 1, lit. b.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 36 Abs. 1, lit. c.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 36 Abs. 1, lit. d.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 36 Abs. 1, lit. e.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 36 Abs. 1, lit. f.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 36 Abs. 1, lit. g.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 36 Abs. 1, lit. h.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 36 Abs. 1, lit. i.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 36 Abs. 2
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
 
 § 36 Abs. 3
 
@@ -2341,6 +3605,103 @@ geändert
 
 GS 35.47
 
+§ 36 Abs. 3
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.076
+
+§ 37
+
+12.12.2017
+
+01.01.2018
+
+Titel geändert
+
+GS 2017.076
+
+§ 37 Abs. 1
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+30
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 37 Abs. 2
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
+
+§ 37 Abs. 2, lit. a.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 37 Abs. 2, lit. b.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 37 Abs. 2, lit. c.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 37 Abs. 3
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
+
 § 37 Abs. 4
 
 11.12.2012
@@ -2350,6 +3711,46 @@ GS 35.47
 geändert
 
 GS 37.1213
+
+§ 37 Abs. 4
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
+
+§ 37a
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 38 Abs. 1
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.076
+
+§ 39
+
+12.12.2017
+
+01.01.2018
+
+Titel geändert
+
+GS 2017.076
 
 § 39 Abs. 1
 
@@ -2361,6 +3762,26 @@ geändert
 
 GS 37.1213
 
+§ 39 Abs. 1
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
+
+§ 39 Abs. 2
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
+
 § 39 Abs. 3
 
 11.12.2012
@@ -2370,6 +3791,56 @@ GS 37.1213
 geändert
 
 GS 37.1213
+
+§ 39 Abs. 3
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
+
+§ 39 Abs. 3bis
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 39 Abs. 4
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
+
+§ 39 Abs. 5
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 40
+
+12.12.2017
+
+01.01.2018
+
+Titel geändert
+
+GS 2017.076
 
 § 40 Abs. 1
 
@@ -2381,6 +3852,96 @@ geändert
 
 GS 37.1213
 
+§ 40 Abs. 1
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
+
+§ 40 Abs. 2
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
+
+§ 40 Abs. 2, lit. a.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 40 Abs. 2, lit. b.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 40 Abs. 2, lit. c.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 40 Abs. 2, lit. d.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 40 Abs. 3
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 40 Abs. 4
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 41 Abs. 1
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
+
 § 42 Abs. 1
 
 11.12.2012
@@ -2390,6 +3951,56 @@ GS 37.1213
 geändert
 
 GS 37.1213
+
+§ 42 Abs. 1
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.076
+
+§ 42 Abs. 1bis
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 42 Abs. 2
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
+
+§ 42 Abs. 3
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 42 Abs. 4
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
 
 § 43
 
@@ -2401,6 +4012,16 @@ totalrevidiert
 
 GS 37.1213
 
+§ 43 Abs. 1
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
+
 § 44
 
 11.12.2012
@@ -2411,6 +4032,143 @@ totalrevidiert
 
 GS 37.1213
 
+§ 44
+
+12.12.2017
+
+01.01.2018
+
+Titel geändert
+
+GS 2017.076
+
+§ 44 Abs. 1
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
+
+§ 44 Abs. 2
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.076
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+31
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 44 Abs. 3
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.076
+
+§ 44 Abs. 4
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.076
+
+§ 44 Abs. 5
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.076
+
+§ 44 Abs. 6
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.076
+
+§ 44 Abs. 7
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.076
+
+§ 44 Abs. 8
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.076
+
+§ 44a
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 44b
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
+§ 44c
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
+
 § 45
 
 11.12.2012
@@ -2420,6 +4178,26 @@ GS 37.1213
 totalrevidiert
 
 GS 37.1213
+
+§ 45 Abs. 1
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.076
+
+§ 45 Abs. 2
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
 
 § 48 Abs. 1
 
