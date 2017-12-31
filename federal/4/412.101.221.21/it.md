@@ -4,398 +4,841 @@ sr: "412.101.221.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/817"
 title: "Ordinanza della SEFRI del 6 ottobre 2009 sulla formazione professionale di base campo professionale «Progettazione nella tecnica della costruzione» con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/817/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2009-817-20130101-it-xml.xml"
-format: "akn"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/817/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-817-20180101-it-pdf-a.pdf"
+format: "pdf"
 ---
 
 412.101.221.21
+Ordinanza della SEFRI
+sulla formazione professionale di base
+campo professionale «Progettazione nella tecnica della
+costruzione» con attestato federale di capacità (AFC)
+del 6 ottobre 2009 (Stato 1° gennaio 2018)
 
-Ordinanza della SEFRI**<sup>[^1]</sup>** <br>sulla formazione professionale di base <br>campo professionale «Progettazione nella tecnica della <br>costruzione» con attestato federale di capacità (AFC)
+64616
 
-del 6 ottobre 2009 (Stato 1° gennaio 2013)
+Progettista nella tecnica della costruzione riscaldamento AFC
+Gebäudetechnikplanerin Heizung EFZ/
+Gebäudetechnikplaner Heizung EFZ
+Projeteuse en technique du bâtiment chauffage CFC/
+Projeteur en technique du bâtiment chauffage CFC
 
-| 64616 | Progettista nella tecnica della costruzione riscaldamento AFC Gebäudetechnikplanerin Heizung EFZ/ Gebäudetechnikplaner Heizung EFZ Projeteuse en technique du bâtiment chauffage CFC/ Projeteur en technique du bâtiment chauffage CFC |
-|---|---|
-| 64617 | Progettista nella tecnica della costruzione ventilazione AFC Gebäudetechnikplanerin Lüftung EFZ/ Gebäudetechnikplaner Lüftung EFZ Projeteuse en technique du bâtiment ventilation CFC/ Projeteur en technique du bâtiment ventilation CFC |
-| 64618 | Progettista nella tecnica della costruzione impianti sanitari AFC Gebäudetechnikplanerin Sanitär EFZ/ Gebäudetechnikplaner Sanitär EFZ Projeteuse en technique du bâtiment sanitaire CFC/ Projeteur en technique du bâtiment sanitaire CFC |
+64617
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con il Segreteria di Stato dell’economia,
+Progettista nella tecnica della costruzione ventilazione AFC
+Gebäudetechnikplanerin Lüftung EFZ/
+Gebäudetechnikplaner Lüftung EFZ
+Projeteuse en technique du bâtiment ventilation CFC/
+Projeteur en technique du bâtiment ventilation CFC
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^2] sulla formazione <br>professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione <br>professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^4] sulla <br>protezione dei giovani lavoratori (OLL 5),
+64618
 
-ordina:
+Progettista nella tecnica della costruzione impianti sanitari AFC
+Gebäudetechnikplanerin Sanitär EFZ/
+Gebäudetechnikplaner Sanitär EFZ
+Projeteuse en technique du bâtiment sanitaire CFC/
+Projeteur en technique du bâtiment sanitaire CFC
 
-# Sezione 1: Oggetto e durata
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
+visto l’articolo 19 della legge del 13 dicembre 20021 sulla formazione professionale;
+visto l’articolo 12 dell’ordinanza del 19 novembre 20032 sulla formazione
+professionale (OFPr);
+visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 20073 sulla protezione
+dei giovani lavoratori (OLL 5),
+ordina:4
 
-###### Art. 1 Denominazione e profilo professionale
+RU 2009 6597
+1
+RS 412.10
+2
+RS 412.101
+3
+RS 822.115
+4
+Nuovo testo giusta il n. I 89 dell’O della SEFRI del 24 nov. 2017 concernente la modifica
+delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
-<sup>1</sup>
+1
 
-I progettisti nella tecnica della costruzione riscaldamento di livello AFC, i progettisti nella tecnica della costruzione ventilazione di livello AFC e i progettisti nella tecnica della costruzione impianti sanitari di livello AFC svolgono, in particolare, le seguenti attività e si contraddistinguono per i seguenti comportamenti:
+412.101.221.21
 
-- a. progettano ed effettuano calcoli per impianti edili tecnici a efficienza energetica. Tengono in considerazione principi sostenibili;
-- b. collaborano al coordinamento dei lavori specialistici, al controllo nell’ambito del montaggio e alla messa in funzione degli impianti;
-- c. svolgono il loro lavoro principalmente in ufficio, ove si avvalgono di software per il calcolo e la progettazione. Eseguono singoli schizzi per costruzioni e impianti, anche a mano libera;
-- d. lavorano in maniera autonoma, competente ed efficiente. Sanno come organizzarsi e pianificare al meglio. Lavorano in maniera orientata al cliente e sono flessibili.
+Istruzione professionale
 
-<sup>2</sup> La professione viene riportata nel contratto di tirocinio prima dell’inizio della formazione professionale di base.
+Sezione 1: Oggetto e durata
+Art. 1
 
-###### Art. 2 Durata e inizio
+Denominazione e profilo professionale
 
-<sup>1</sup> La formazione professionale di base dura quattro anni.
+1 I progettisti nella tecnica della costruzione riscaldamento di livello AFC, i progetti-
 
-<sup>2</sup> L’inizio della formazione professionale di base segue il calendario scolastico della relativa scuola professionale.
+sti nella tecnica della costruzione ventilazione di livello AFC e i progettisti nella
+tecnica della costruzione impianti sanitari di livello AFC svolgono, in particolare, le
+seguenti attività e si contraddistinguono per i seguenti comportamenti:
+a.
 
-# Sezione 2: Obiettivi ed esigenze
+progettano ed effettuano calcoli per impianti edili tecnici a efficienza energetica. Tengono in considerazione principi sostenibili;
 
-###### Art. 3 Competenze operative
+b.
 
-<sup>1</sup> Gli obiettivi e le esigenze della formazione professionale di base sono espressi sotto forma di competenze operative agli articoli 4–6.
+collaborano al coordinamento dei lavori specialistici, al controllo nell’ambito del montaggio e alla messa in funzione degli impianti;
 
-<sup>2</sup> Tali obiettivi ed esigenze valgono per tutti i luoghi di formazione.
+c.
 
-###### Art. 4 Competenza professionale
+svolgono il loro lavoro principalmente in ufficio, ove si avvalgono di
+software per il calcolo e la progettazione. Eseguono singoli schizzi per
+costruzioni e impianti, anche a mano libera;
 
-<sup>1</sup>
+d.
 
-La competenza professionale per tutte le professioni del campo professionale «progettazione nella tecnica della costruzione» comprende conoscenze e capacità nei seguenti ambiti:
+lavorano in maniera autonoma, competente ed efficiente. Sanno come organizzarsi e pianificare al meglio. Lavorano in maniera orientata al cliente e
+sono flessibili.
 
-- a. organizzazione dell’azienda;
-- b. sostenibilità (ecologia ed economia);
-- c. sicurezza sul lavoro e protezione antincendio;
-- d. matematica;
-- e. materiali;
-- f. fondamenti di chimica;
-- g. fondamenti di fisica;
-- h. termodinamica;
-- i. dinamica dei fluidi;
-- j. elettrotecnica;
-- k. misurazione, comando, regolazione;
-- l. tecnica edilizia e impianti tecnici;
-- m. progettazione;
-- n. lavoro pratico in officina e sul cantiere.
+2 La professione viene riportata nel contratto di tirocinio prima dell’inizio della
 
-<sup>2</sup>
+formazione professionale di base.
+Art. 2
 
-La competenza professionale nelle professioni specifiche comprende inoltre le seguenti conoscenze e capacità:
+Durata e inizio
 
-- a. per progettisti nella tecnica della costruzione riscaldamento AFC: impianti di riscaldamento, altri impianti termotecnici e impianti dell’acqua fredda;
-- b. per progettisti nella tecnica della costruzione ventilazione AFC: impianti di ventilazione e di climatizzazione;
-- c. per progettisti nella tecnica della costruzione impianti sanitari AFC: impianti per l’acqua calda e fredda, per le acque d’evacuazione e per il gas.
+1 La formazione professionale di base dura quattro anni.
+2 L’inizio della formazione professionale di base segue il calendario scolastico della
 
-###### Art. 5 Competenza metodologica
+relativa scuola professionale.
+
+Sezione 2: Obiettivi ed esigenze
+Art. 3
+
+Competenze operative
+
+1 Gli obiettivi e le esigenze della formazione professionale di base sono espressi
+
+sotto forma di competenze operative agli articoli 4–6.
+2 Tali obiettivi ed esigenze valgono per tutti i luoghi di formazione.
+
+Art. 4
+
+Competenza professionale
+
+1 La
+
+competenza professionale per tutte le professioni del campo professionale
+«progettazione nella tecnica della costruzione» comprende conoscenze e capacità nei
+seguenti ambiti:
+
+2
+
+a.
+
+organizzazione dell’azienda;
+
+b.
+
+sostenibilità (ecologia ed economia);
+
+c.
+
+sicurezza sul lavoro e protezione antincendio;
+
+Formazione professionale di base Campo professionale
+«Progettazione nella tecnica della costruzione» con AFC. O della SEFRI
+
+d.
+
+matematica;
+
+e.
+
+materiali;
+
+f.
+
+fondamenti di chimica;
+
+g.
+
+fondamenti di fisica;
+
+h.
+
+termodinamica;
+
+i.
+
+dinamica dei fluidi;
+
+j.
+
+elettrotecnica;
+
+k.
+
+misurazione, comando, regolazione;
+
+l.
+
+tecnica edilizia e impianti tecnici;
+
+412.101.221.21
+
+m. progettazione;
+n.
+
+lavoro pratico in officina e sul cantiere.
+
+2 La competenza professionale nelle professioni specifiche comprende inoltre le
+
+seguenti conoscenze e capacità:
+a.
+
+per progettisti nella tecnica della costruzione riscaldamento AFC: impianti di
+riscaldamento, altri impianti termotecnici e impianti dell’acqua fredda;
+
+b.
+
+per progettisti nella tecnica della costruzione ventilazione AFC: impianti di
+ventilazione e di climatizzazione;
+
+c.
+
+per progettisti nella tecnica della costruzione impianti sanitari AFC: impianti
+per l’acqua calda e fredda, per le acque d’evacuazione e per il gas.
+
+Art. 5
+
+Competenza metodologica
 
 La competenza metodologica comprende conoscenze e capacità nei seguenti ambiti:
+a.
 
-- a. gestione delle informazioni;
-- b. strategie d’apprendimento;
-- c. capacità di risolvere i problemi;
-- d. comportamento ecologico.
+gestione delle informazioni;
 
-###### Art. 6 Competenza sociale e personale
+b.
 
-La competenza sociale e personale comprende conoscenze e capacità nei seguenti ambiti:
+strategie d’apprendimento;
 
-- a. capacità di comunicare;
-- b. capacità di gestire i conflitti;
-- c. capacità di lavorare in gruppo;
-- d. responsabilità personale;
-- e. autonomia;
-- f. capacità di valutazione e decisione;
-- g. forme comportamentali.
+c.
 
-# Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+capacità di risolvere i problemi;
 
-###### Art. 7
+d.
 
-<sup>1</sup> All’inizio della formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+comportamento ecologico.
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+Art. 6
 
-<sup>3</sup>
+Competenza sociale e personale
 
-In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività qui di seguito elencate:
+La competenza sociale e personale comprende conoscenze e capacità nei seguenti
+ambiti:
+a.
 
-- – lavori che si effettuano con macchine, equipaggiamenti o attrezzi che presentano rischi di incidenti, che presumibilmente i giovani, per mancanza di sicurezza o per scarsa esperienza o formazione, non possono individuare o prevenire.
+capacità di comunicare;
 
-<sup>4</sup> Tale deroga presuppone una formazione, istruzioni e sorveglianza maggiori, adeguate al più elevato pericolo d’infortunio; esse devono riflettersi negli obiettivi di valutazione concernenti la sicurezza sul lavoro e la protezione della salute riportati nel piano di formazione.
+b.
 
-# Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
+capacità di gestire i conflitti;
 
-###### Art. 8 Parti svolte dai luoghi di formazione
+c.
 
-<sup>1</sup>
+capacità di lavorare in gruppo;
 
-La formazione professionale pratica si svolge:
+d.
 
-- a. durante il primo e il secondo anno, in media su 3,5 giorni alla settimana;
-- b. durante il terzo e il quarto anno, in media su 4 giorni alla settimana.
+responsabilità personale;
 
-<sup>2</sup> L’insegnamento scolastico obbligatorio comprende 1530 lezioni. Di queste, 170 sono dedicate all’insegnamento dello sport.
+3
 
-<sup>3</sup> I corsi interaziendali hanno una durata complessiva minima di 28 e massima di 36 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
+412.101.221.21
 
-###### Art. 9 Lingua d’insegnamento
+Istruzione professionale
 
-<sup>1</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
+e.
 
-<sup>2</sup> È raccomandato l’insegnamento bilingue nella lingua nazionale locale e in un’altra lingua nazionale o in inglese.
+autonomia;
 
-<sup>3</sup> I Cantoni possono autorizzare altre lingue d’insegnamento.
+f.
 
-# Sezione 5: Piano di formazione e cultura generale
+capacità di valutazione e decisione;
 
-###### Art. 10 Piano di formazione
+g.
 
-<sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione redatto dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
+forme comportamentali.
 
-<sup>2</sup>
+Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+Art. 75
+1 All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone
 
-Il piano di formazione specifica le competenze operative di cui agli articoli 4–6 come segue:
+in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro
+e alla protezione della salute e dell’ambiente, in particolare quelle relative alla
+comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
+2 Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e
 
-- a. spiega la loro rilevanza per la formazione professionale di base;
-- b. definisce il tipo di comportamento atteso in determinate situazioni operative sul posto di lavoro;
-- c. precisa le competenze operative mediante obiettivi di valutazione concreti;
-- d. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
+considerate nelle procedure di qualificazione.
+3 Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo
 
-<sup>3</sup>
+sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed
+economici.
+4 In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4
 
-Il piano di formazione stabilisce inoltre:
+capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità
+con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+5 L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette
 
-- a. la struttura curricolare della formazione professionale di base;
-- b. l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata della formazione di base;
-- c. le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato
+pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di
+formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul
+lavoro e la protezione della salute.
 
-<sup>4</sup> Al piano di formazione è allegato l’elenco della documentazione concernente l’attuazione della formazione professionale di base con indicazione di titolo, data e centro di distribuzione.
+Sezione 4:
+Parti svolte dai luoghi di formazione e lingua d’insegnamento
+Art. 8
 
-###### Art. 11 Cultura generale
+Parti svolte dai luoghi di formazione
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+1 La formazione professionale pratica si svolge:
 
-# Sezione 6: Requisiti per gli operatori della formazione di base organizzata <br>dall’azienda
+a.
 
-###### Art. 12 Requisiti professionali minimi richiesti ai formatori
+durante il primo e il secondo anno, in media su 3,5 giorni alla settimana;
 
-I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+b.
 
-- a.
-  per gli ambiti riscaldamento e ventilazione:
-  - 1. attestato federale di capacità di progettista nella tecnica della costruzione riscaldamento e di progettista nella tecnica della costruzione ventilazione;
-  - 2. attestato federale di capacità di progettista nella tecnica della costruzione qualificato rispettivamente negli indirizzi professionali riscaldamento e ventilazione;
-  - 3. diploma SSS di tecnico o diploma di una scuola specializzata superiore nel relativo ambito;
-- b.
-  per l’ambito impianti sanitari:
-  - 1. attestato federale di capacità di progettista nella tecnica della costruzione impianti sanitari;
-  - 2. attestato federale di capacità di progettista nella tecnica della costruzione qualificato nell’indirizzo professionale impianti sanitari;
-  - 3. diploma SSS di tecnico o diploma di una scuola specializzata superiore nel relativo ambito;
-  - 4. diploma di progettista nella tecnica degli impianti sanitari EPS o diploma di progettista in impianti sanitari EPS;
-- c.
-  per tutti gli ambiti:
-  - 1. diploma di formazione professionale superiore in ambito pertinente e almeno un anno di esperienza professionale nel campo d’insegnamento;
-  - 2. diploma di una scuola universitaria professionale in ambito pertinente e almeno tre anni di esperienza professionale nel campo d’insegnamento;
-  - 3. i formatori che all’entrata in vigore della presente ordinanza non sono in possesso di un titolo della formazione professionale superiore possono continuare l’attività di formazione se soddisfano i requisiti di cui all’articolo 44 OFPr.
+durante il terzo e il quarto anno, in media su 4 giorni alla settimana.
 
-###### Art. 13 Numero massimo di persone in formazione
+2 L’insegnamento scolastico obbligatorio comprende 1530 lezioni. Di queste, 170
 
-<sup>1</sup>
+sono dedicate all’insegnamento dello sport.
 
-Una persona in formazione può svolgere il tirocinio in un’azienda se:
+5
 
-- a. vi è occupato al 100 per cento un formatore qualificato; oppure
-- b. vi sono occupati due formatori qualificati, ciascuno almeno al 60 per cento.
+4
 
-<sup>2</sup> Quando una persona arriva all’ultimo anno della formazione professionale di base, un’altra persona in formazione può iniziare il tirocinio.
+Nuovo testo giusta il n. II 89 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
+pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 
-<sup>3</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
+Formazione professionale di base Campo professionale
+«Progettazione nella tecnica della costruzione» con AFC. O della SEFRI
 
-<sup>4</sup> È considerato specialista il titolare di un attestato federale di capacità nel campo della persona in formazione o chi dispone di una qualifica equivalente.
+412.101.221.21
 
-<sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
+3 I corsi interaziendali hanno una durata complessiva minima di 28 e massima di
 
-# Sezione 7: Documentazione dell’apprendimento e delle prestazioni
+36 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base
+non si svolgono corsi interaziendali.
+Art. 9
 
-###### Art. 14 Formazione in azienda
+Lingua d’insegnamento
 
-<sup>1</sup> La persona in formazione tiene una documentazione dell’apprendimento, in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
+1 La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova
 
-<sup>2</sup> Il formatore controlla e firma tale documentazione una volta al semestre. La discute con la persona in formazione almeno una volta al semestre.
+la scuola professionale.
+2 È raccomandato l’insegnamento bilingue nella lingua nazionale locale e in un’altra
 
-<sup>3</sup> Alla fine di ognuno dei primi sette semestri, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione.
+lingua nazionale o in inglese.
+3 I Cantoni possono autorizzare altre lingue d’insegnamento.
 
-<sup>4</sup> Il formatore documenta alla fine di ognuno dei primi sette semestri le prestazioni della persona in formazione nella formazione professionale pratica mediante controlli delle competenze.
+Sezione 5: Piano di formazione e cultura generale
+Art. 10
 
-<sup>5</sup> I controlli delle competenze vengono espressi in note e confluiscono nel calcolo della nota dei luoghi di formazione di cui all’articolo 20 capoverso 3.
+Piano di formazione
 
-###### Art. 15 Formazione scolastica e formazione di base organizzata dalla scuola
+1 Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano
 
-Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
+di formazione redatto dalla competente organizzazione del mondo del lavoro e
+approvato dalla SEFRI.
+2 Il piano di formazione specifica le competenze operative di cui agli articoli 4–6
 
-###### Art. 16 Formazione nei corsi interaziendali
+come segue:
+a.
 
-<sup>1</sup> Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in formazione mediante controlli delle competenze dopo ogni corso interaziendale.
+spiega la loro rilevanza per la formazione professionale di base;
 
-<sup>2</sup> I controlli delle competenze vengono espressi in note e confluiscono nel calcolo della nota dei luoghi di formazione di cui all’articolo 20 capoverso 3.
+b.
 
-# Sezione 8: Procedure di qualificazione
+definisce il tipo di comportamento atteso in determinate situazioni operative
+sul posto di lavoro;
 
-###### Art. 17 Ammissione
+c.
+
+precisa le competenze operative mediante obiettivi di valutazione concreti;
+
+d.
+
+rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
+
+3 Il piano di formazione stabilisce inoltre:
+
+a.
+
+la struttura curricolare della formazione professionale di base;
+
+b.
+
+l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata
+della formazione di base;
+
+c.
+
+le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla
+protezione della salute e dell’ambiente.
+
+4 Al
+
+piano di formazione è allegato l’elenco della documentazione concernente
+l’attuazione della formazione professionale di base con indicazione di titolo, data e
+centro di distribuzione.
+
+5
+
+412.101.221.21
+Art. 11
+
+Istruzione professionale
+
+Cultura generale
+
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del
+27 aprile 20066 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+
+Sezione 6:
+Requisiti per gli operatori della formazione di base organizzata
+dall’azienda
+Art. 12
+
+Requisiti professionali minimi richiesti ai formatori
+
+I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b
+OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+
+6
+
+6
+
+a.
+
+per gli ambiti riscaldamento e ventilazione:
+1. attestato federale di capacità di progettista nella tecnica della costruzione riscaldamento e di progettista nella tecnica della costruzione ventilazione;
+2. attestato federale di capacità di progettista nella tecnica della costruzione qualificato rispettivamente negli indirizzi professionali riscaldamento e ventilazione;
+3. diploma SSS di tecnico o diploma di una scuola specializzata superiore
+nel relativo ambito;
+
+b.
+
+per l’ambito impianti sanitari:
+1. attestato federale di capacità di progettista nella tecnica della costruzione impianti sanitari;
+2. attestato federale di capacità di progettista nella tecnica della costruzione qualificato nell’indirizzo professionale impianti sanitari;
+3. diploma SSS di tecnico o diploma di una scuola specializzata superiore
+nel relativo ambito;
+4. diploma di progettista nella tecnica degli impianti sanitari EPS o
+diploma di progettista in impianti sanitari EPS;
+
+c.
+
+per tutti gli ambiti:
+1. diploma di formazione professionale superiore in ambito pertinente e
+almeno un anno di esperienza professionale nel campo d’insegnamento;
+2. diploma di una scuola universitaria professionale in ambito pertinente e
+almeno tre anni di esperienza professionale nel campo d’insegnamento;
+3. i formatori che all’entrata in vigore della presente ordinanza non sono
+in possesso di un titolo della formazione professionale superiore
+possono continuare l’attività di formazione se soddisfano i requisiti di
+cui all’articolo 44 OFPr.
+
+RS 412.101.241
+
+Formazione professionale di base Campo professionale
+«Progettazione nella tecnica della costruzione» con AFC. O della SEFRI
+
+Art. 13
+
+412.101.221.21
+
+Numero massimo di persone in formazione
+
+1 Una persona in formazione può svolgere il tirocinio in un’azienda se:
+
+a.
+
+vi è occupato al 100 per cento un formatore qualificato; oppure
+
+b.
+
+vi sono occupati due formatori qualificati, ciascuno almeno al 60 per cento.
+
+2 Quando una persona arriva all’ultimo anno della formazione professionale di base,
+
+un’altra persona in formazione può iniziare il tirocinio.
+3 Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più
+
+occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in
+formazione in più.
+4 È considerato specialista il titolare di un attestato federale di capacità nel campo
+
+della persona in formazione o chi dispone di una qualifica equivalente.
+5 In casi particolari l’autorità cantonale può autorizzare il superamento del numero
+
+massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
+
+Sezione 7: Documentazione dell’apprendimento e delle prestazioni
+Art. 14
+
+Formazione in azienda
+
+1 La persona in formazione tiene una documentazione dell’apprendimento, in cui
+
+annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze
+fatte in azienda.
+2 Il
+
+formatore controlla e firma tale documentazione una volta al semestre. La
+discute con la persona in formazione almeno una volta al semestre.
+
+3 Alla fine di ognuno dei primi sette semestri, il formatore rileva in un rapporto il
+
+livello raggiunto dalla persona in formazione.
+4 Il formatore documenta alla fine di ognuno dei primi sette semestri le prestazioni
+
+della persona in formazione nella formazione professionale pratica mediante controlli delle competenze.
+5 I controlli delle competenze vengono espressi in note e confluiscono nel calcolo
+della nota dei luoghi di formazione di cui all’articolo 20 capoverso 3.
+
+Art. 15
+
+Formazione scolastica e formazione di base organizzata dalla scuola
+
+Gli operatori della formazione scolastica e della formazione di base organizzata
+dalla scuola documentano le prestazioni delle persone in formazione nelle materie
+insegnate e consegnano loro una pagella alla fine di ogni semestre.
+Art. 16
+
+Formazione nei corsi interaziendali
+
+1 Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in
+
+formazione mediante controlli delle competenze dopo ogni corso interaziendale.
+7
+
+412.101.221.21
+
+Istruzione professionale
+
+2 I controlli delle competenze vengono espressi in note e confluiscono nel calcolo
+della nota dei luoghi di formazione di cui all’articolo 20 capoverso 3.
+
+Sezione 8: Procedure di qualificazione
+Art. 17
+
+Ammissione
 
 È ammesso alle procedure di qualificazione chi ha assolto la formazione professionale di base:
+a.
 
-- a. secondo le disposizioni della presente ordinanza;
-- b. in un istituto di formazione autorizzato dal Cantone; o
-- c.
-  al di fuori di un ciclo di formazione regolamentato, se:
-  - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr;
-  - 2. di tale esperienza professionale ha svolto almeno quattro anni nella rispettiva professione del campo professionale «progettazione nella tecnica della costruzione»; e
-  - 3. rende verosimile il possesso dei requisiti per l’esame finale (art. 19).
+secondo le disposizioni della presente ordinanza;
 
-###### Art. 18 Oggetto
+b.
 
-Nelle procedure di qualificazione si deve dimostrare di aver acquisito le competenze operative di cui agli articoli 4–6.
+in un istituto di formazione autorizzato dal Cantone; o
 
-###### Art. 19 Durata e svolgimento della procedura di qualificazione <br>con esame finale
+c.
 
-<sup>1</sup>
+al di fuori di un ciclo di formazione regolamentato, se:
+1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr;
+2. di tale esperienza professionale ha svolto almeno quattro anni nella
+rispettiva professione del campo professionale «progettazione nella tecnica della costruzione»; e
+3. rende verosimile il possesso dei requisiti per l’esame finale (art. 19).
 
-Nella procedura di qualificazione con esame finale vengono esaminati i campi di qualificazione sotto elencati nel modo seguente:
+Art. 18
 
-- a. «lavoro pratico», sotto forma di lavoro pratico individuale della durata da 40 a 70 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
-- b. «conoscenze professionali», della durata di quattro ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto e orale. L’esame orale dura al massimo un’ora.
-- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Oggetto
 
-<sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
+Nelle procedure di qualificazione si deve dimostrare di aver acquisito le competenze
+operative di cui agli articoli 4–6.
+Art. 19
 
-###### Art. 20 Superamento dell’esame finale, calcolo e ponderazione delle note
+Durata e svolgimento della procedura di qualificazione con esame
+finale
 
-<sup>1</sup>
+1 Nella procedura di qualificazione con esame finale vengono esaminati i campi di
 
-La procedura di qualificazione con esame finale è superata se:
+qualificazione sotto elencati nel modo seguente:
 
-- a. per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una nota superiore e
-- b. la nota complessiva raggiunge o supera il 4.
+7
 
-<sup>2</sup>
+8
 
-La nota complessiva è data dalla media, arrotondata a un decimale, delle note ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata dei luoghi di formazione. Vale la seguente ponderazione:
+a.
 
-- a. lavoro pratico: 30 per cento;
-- b. conoscenze professionali: 20 per cento;
-- c. cultura generale: 20 per cento;
-- d. nota dei luoghi di formazione: 30 per cento.
+«lavoro pratico», sotto forma di lavoro pratico individuale della durata da 40
+a 70 ore. L’esame ha luogo verso la fine della formazione professionale di
+base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle
+necessità e alla situazione. È ammessa come ausilio la consultazione della
+documentazione dell’apprendimento e dei corsi interaziendali;
 
-<sup>3</sup>
+b.
 
-Per nota dei luoghi di formazione si intende la media arrotondata a un decimale delle note relative a:
+«conoscenze professionali», della durata di quattro ore. L’esame ha luogo
+verso la fine della formazione professionale di base. L’esame è scritto e
+orale. L’esame orale dura al massimo un’ora.
 
-- a. formazione professionale pratica: 20 per cento;
-- b. insegnamento professionale: 50 per cento;
-- c. corsi interaziendali: 30 per cento.
+c.
 
-<sup>4</sup> Per nota relativa alla formazione professionale pratica si intende la media arrotondata alla nota intera o alla mezza nota dei controlli delle competenze valutati.
+«cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del
+27 aprile 20067 sulle prescrizioni minime in materia di cultura generale nella
+formazione professionale di base.
 
-<sup>5</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto di tutte le note semestrali ottenute per l’insegnamento professionale.
+RS 412.101.241
 
-<sup>6</sup> Per nota relativa ai corsi interaziendali si intende la media arrotondata al punto o al mezzo punto delle note conseguite nei controlli delle competenze.
+Formazione professionale di base Campo professionale
+«Progettazione nella tecnica della costruzione» con AFC. O della SEFRI
 
-###### Art. 21 Ripetizioni
+412.101.221.21
 
-<sup>1</sup> La ripetizione della procedura di qualificazione è disciplinata dall’articolo 33 OFPr. Qualora debba essere ripetuto un campo di qualificazione, esso va ripetuto interamente.
+2 Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti
 
-<sup>2</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente la formazione professionale pratica, resta valida la nota conseguita in precedenza. Se si ripetono almeno due semestri di formazione professionale pratica, per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
+d’esame.
+Art. 20
 
-<sup>3</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente la scuola professionale, resta valida la nota conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento professionale, per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
+Superamento dell’esame finale, calcolo e ponderazione delle note
 
-<sup>4</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interaziendali, resta valida la nota conseguita in precedenza. Se si ripetono gli ultimi due corsi interaziendali valutati, per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
+1 La procedura di qualificazione con esame finale è superata se:
 
-###### Art. 22 Caso particolare
+a.
 
-<sup>1</sup> Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza, viene meno la nota dei luoghi di formazione.
+per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una
+nota superiore e
 
-<sup>2</sup>
+b.
 
-Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente ponderazione:
+la nota complessiva raggiunge o supera il 4.
 
-- a. lavoro pratico: 50 per cento;
-- b. conoscenze professionali: 30 per cento;
-- c. cultura generale: 20 per cento.
+2 La nota complessiva è data dalla media, arrotondata a un decimale, delle note
 
-# Sezione 9: Attestazioni e titolo
+ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata dei luoghi di formazione. Vale la seguente ponderazione:
+a.
 
-###### Art. 23
+lavoro pratico: 30 per cento;
 
-<sup>1</sup> Chi ha superato una procedura di qualificazione consegue l’attestato federale di capacità (AFC).
+b.
 
-<sup>2</sup>
+conoscenze professionali: 20 per cento;
 
-L’attestato federale di capacità conferisce al titolare il diritto di avvalersi della designazione legalmente protetta corrispondente al proprio ambito:
+c.
 
-- a. progettista nella tecnica della costruzione riscaldamento AFC;
-- b. progettista nella tecnica della costruzione ventilazione AFC;
-- c. progettista nella tecnica della costruzione impianti sanitari AFC.
+cultura generale: 20 per cento;
 
-<sup>3</sup>
+d.
 
-Se l’attestato federale di capacità è stato conseguito mediante procedura di qualificazione con esame finale, nel certificato delle note sono riportate:
+nota dei luoghi di formazione: 30 per cento.
 
-- a. la nota complessiva;
-- b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 22 capoverso 1, la nota dei luoghi di formazione.
+3 Per nota dei luoghi di formazione si intende la media arrotondata a un decimale
 
-# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità <br>delle professioni della tecnica della costruzione
+delle note relative a:
+a.
 
-###### Art. 24
+formazione professionale pratica: 20 per cento;
 
-<sup>1</sup>
+b.
 
-La Commissione svizzera per lo sviluppo professionale e la qualità delle professioni della tecnica della costruzione ha la seguente composizione:
+insegnamento professionale: 50 per cento;
 
-- a. da cinque a sette rappresentanti di suissetec;
-- b. un rappresentante dei docenti di materie professionali e un rappresentante degli operatori dei corsi interaziendali;
-- c. almeno un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
+c.
 
-<sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
+corsi interaziendali: 30 per cento.
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^7] sulle commissioni. Essa si autocostituisce.
+4 Per nota relativa alla formazione professionale pratica si intende la media arroton-
 
-<sup>4</sup>
+data alla nota intera o alla mezza nota dei controlli delle competenze valutati.
+5 Per nota relativa all’insegnamento professionale si intende la media arrotondata al
 
-La Commissione ha i seguenti compiti:
+punto o al mezzo punto di tutte le note semestrali ottenute per l’insegnamento professionale.
+6 Per nota relativa ai corsi interaziendali si intende la media arrotondata al punto o al
 
-- a. adegua costantemente, ma almeno ogni cinque anni, il piano di formazione di cui all’articolo 10 agli sviluppi economici, tecnologici e didattici. A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Gli adeguamenti devono essere approvati dai rappresentanti della Confederazione e dei Cantoni e convalidati dalla SEFRI;
-- b. richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi osservati interessino disposizioni della stessa, segnatamente le competenze operative di cui agli articoli 4–6.
+mezzo punto delle note conseguite nei controlli delle competenze.
+Art. 21
 
-# Sezione 11: Disposizioni finali
+Ripetizioni
 
-###### Art. 25 Diritto previgente: abrogazione
+1 La
 
-<sup>1</sup>
+ripetizione della procedura di qualificazione è disciplinata dall’articolo 33
+OFPr. Qualora debba essere ripetuto un campo di qualificazione, esso va ripetuto
+interamente.
 
-Sono abrogati:
+2 Qualora si ripeta l’esame finale senza frequentare nuovamente la formazione
+professionale pratica, resta valida la nota conseguita in precedenza. Se si ripetono
+almeno due semestri di formazione professionale pratica, per il calcolo della nota dei
+luoghi di formazione fanno stato solo le nuove note.
+3 Qualora si ripeta l’esame finale senza frequentare nuovamente la scuola profes-
 
-- a. il regolamento del 30 settembre 1999[^8] concernente il tirocinio e l’esame finale di tirocinio – Progettista nella tecnica della costruzione, indirizzi professionali riscaldamento (64611), ventilazione (64613) e impianti sanitari (64614);
-- b. il programma del 30 settembre 1999[^9] d’insegnamento professionale – Progettista nella tecnica della costruzione, indirizzi professionali riscaldamento (64611), ventilazione (64613) e impianti sanitari (64614).
+sionale, resta valida la nota conseguita in precedenza. Se si ripetono almeno due
 
-<sup>2</sup> È revocata l’approvazione del regolamento del 22 agosto 2000 concernente i corsi d’introduzione per progettisti nella tecnica della costruzione negli indirizzi professionali riscaldamento (64611), ventilazione (64613) e impianti sanitari (64614).
+9
 
-###### Art. 26 Disposizioni transitorie
+412.101.221.21
 
-<sup>1</sup> Le persone che hanno iniziato la formazione di progettista nella tecnica della costruzione prima del 1<sup>o</sup> gennaio 2010 la portano a termine in base al diritto anteriore.
+Istruzione professionale
 
-<sup>2</sup> Chi ripete l’esame finale di tirocinio per progettista nella tecnica della costruzione entro il 31 dicembre 2015 viene valutato, su richiesta, in base al diritto anteriore.
+semestri di insegnamento professionale, per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
+4 Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interazien-
 
-###### Art. 27 Entrata in vigore
+dali, resta valida la nota conseguita in precedenza. Se si ripetono gli ultimi due corsi
+interaziendali valutati, per il calcolo della nota dei luoghi di formazione fanno stato
+solo le nuove note.
+Art. 22
 
-<sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 2010.
+Caso particolare
 
-<sup>2</sup> Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo (art. da 17 a 23) entrano in vigore il 1° gennaio 2014.
+1 Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: RS 412.101.241
-[^6]: RS 412.101.241
-[^7]: RS 172.31
-[^8]: FF 1999 8168
-[^9]: FF 1999 8168
+regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza,
+viene meno la nota dei luoghi di formazione.
+2 Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente
+ponderazione:
+
+a.
+
+lavoro pratico: 50 per cento;
+
+b.
+
+conoscenze professionali: 30 per cento;
+
+c.
+
+cultura generale: 20 per cento.
+
+Sezione 9: Attestazioni e titolo
+Art. 23
+1 Chi ha superato una procedura di qualificazione consegue l’attestato federale di
+
+capacità (AFC).
+2 L’attestato federale di capacità conferisce al titolare il diritto di avvalersi della
+
+designazione legalmente protetta corrispondente al proprio ambito:
+a.
+
+progettista nella tecnica della costruzione riscaldamento AFC;
+
+b.
+
+progettista nella tecnica della costruzione ventilazione AFC;
+
+c.
+
+progettista nella tecnica della costruzione impianti sanitari AFC.
+
+3 Se l’attestato federale di capacità è stato conseguito mediante procedura di qualifi-
+
+cazione con esame finale, nel certificato delle note sono riportate:
+
+10
+
+a.
+
+la nota complessiva;
+
+b.
+
+le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 22 capoverso 1, la nota dei luoghi di formazione.
+
+Formazione professionale di base Campo professionale
+«Progettazione nella tecnica della costruzione» con AFC. O della SEFRI
+
+412.101.221.21
+
+Sezione 10:
+Commissione svizzera per lo sviluppo professionale e la qualità delle
+professioni della tecnica della costruzione
+Art. 24
+1 La Commissione svizzera per lo sviluppo professionale e la qualità delle professioni della tecnica della costruzione ha la seguente composizione:
+
+a.
+
+da cinque a sette rappresentanti di suissetec;
+
+b.
+
+un rappresentante dei docenti di materie professionali e un rappresentante
+degli operatori dei corsi interaziendali;
+
+c.
+
+almeno un rappresentante, rispettivamente, della Confederazione e dei
+Cantoni.
+
+2 Le regioni linguistiche devono essere adeguatamente rappresentate.
+3 La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno
+
+19968 sulle commissioni. Essa si autocostituisce.
+4 La Commissione ha i seguenti compiti:
+
+a.
+
+adegua costantemente, ma almeno ogni cinque anni, il piano di formazione
+di cui all’articolo 10 agli sviluppi economici, tecnologici e didattici. A tal
+fine tiene conto di eventuali nuovi aspetti organizzativi della formazione
+professionale di base. Gli adeguamenti devono essere approvati dai rappresentanti della Confederazione e dei Cantoni e convalidati dalla SEFRI;
+
+b.
+
+richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi
+osservati interessino disposizioni della stessa, segnatamente le competenze
+operative di cui agli articoli 4–6.
+
+Sezione 11: Disposizioni finali
+Art. 25
+
+Diritto previgente: abrogazione
+
+1 Sono abrogati:
+
+8
+9
+10
+
+a.
+
+il regolamento del 30 settembre 19999 concernente il tirocinio e l’esame
+finale di tirocinio – Progettista nella tecnica della costruzione, indirizzi professionali riscaldamento (64611), ventilazione (64613) e impianti sanitari
+(64614);
+
+b.
+
+il programma del 30 settembre 199910 d’insegnamento professionale – Progettista nella tecnica della costruzione, indirizzi professionali riscaldamento
+(64611), ventilazione (64613) e impianti sanitari (64614).
+
+[RU 1996 1651, 2000 1157, 2008 5949 n. II. RU 2009 6137 n. II 1]
+FF 1999 8168
+FF 1999 8168
+
+11
+
+412.101.221.21
+
+Istruzione professionale
+
+2 È revocata l’approvazione del regolamento del 22 agosto 2000 concernente i corsi
+
+d’introduzione per progettisti nella tecnica della costruzione negli indirizzi professionali riscaldamento (64611), ventilazione (64613) e impianti sanitari (64614).
+Art. 26
+
+Disposizioni transitorie
+
+1 Le persone che hanno iniziato la formazione di progettista nella tecnica della
+
+costruzione prima del 1o gennaio 2010 la portano a termine in base al diritto anteriore.
+
+2 Chi ripete l’esame finale di tirocinio per progettista nella tecnica della costruzione
+
+entro il 31 dicembre 2015 viene valutato, su richiesta, in base al diritto anteriore.
+Art. 27
+
+Entrata in vigore
+
+1 La presente ordinanza entra in vigore il 1° gennaio 2010.
+2 Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo
+
+(art. da 17 a 23) entrano in vigore il 1° gennaio 2014.
+
+12
