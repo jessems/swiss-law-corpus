@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "854.2"
 title: "Taxtarif für die Fischerei"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/70598/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/70600/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13983"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 854.2
 
 Taxtarif für die Fischerei
-vom 8. November 1977 (Stand 1. Januar 2011)
+vom 8. November 1977 (Stand 1. Januar 2018)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
@@ -59,7 +59,8 @@ vom 5. November 1991, nGS 26–143; Abschnitt II Ziff. 3 des IV. Nachtrags zur F
 29. August 1995, nGS 30–100 (sGS 854.11); V. Nachtrag vom 4. Dezember 2001, nGS 37–16;
 VI. Nachtrag vom 12. August 2003, nGS 38–112; VII. Nachtrag vom 11. Dezember 2007, nGS
 43– 41; Art. 32 der Fischereiverordnung vom 2. Dezember 2008, nGS 44–32 (sGS 854.11);
-VIII. Nachtrag vom 21. Dezember 2010, nGS 46–33.
+VIII. Nachtrag vom 21. Dezember 2010, nGS 46–33; IX. Nachtrag vom 5. Dezember 2017,
+nGS 2018-015.
 5
 Geändert durch IV. Nachtrag zur FV.
 6
@@ -92,27 +93,38 @@ Fr.
 Berufsfischereipatente
 
 12115
-12217
-12318
-12420
 
-Berufsfischerpatent  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  775.–16
-Trappnetzpatent . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  125.–19
-Gehilfenpatent  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  45.–21
+Hochseepatent  . . . . . . . . . . . . . . . . . . . . . . . . . . . .  je Kalenderjahr
 
-222
+750.–
+
+12216
+12317
+12418
+12519
+12620
+
+Ausbildungspatent . . . . . . . . . . . . . . . . . . . . . . . . .  je Kalenderjahr
+Haldenpatent  . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  je Kalenderjahr
+Alterspatent  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  je Kalenderjahr
+
+40.–
+350.–
+250.–
+
+221
 
 St.Gallischer Rhein
 
 21
 22
-2323
+2322
 
 Jahrespatent  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Patent für dreissig Tage  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Jugendpatent für ein Kalenderjahr (12- bis 16-Jährige) . . . . . . . . .
 
-324
+323
 
 Zürichsee und Obersee
 
@@ -126,22 +138,20 @@ Uferpatente:
 311.2		Jugend-Uferpatent Zürichsee+ (10- bis 16-Jährige, Ufer im ganzen Zürichsee und Obersee) . .  je Kalenderjahr
 311.3		 Uferpatent-SG, nur SG-Seeteile  . . . . . . . . . . . .  je Kalenderjahr
 311.4		Uferpatent Zürichsee+ (Ufer im ganzen Zürichund Obersee) . . . . . . . . . . . . . . . . . . . . . . . . . . .  je Kalenderjahr
-
 10	Geändert durch Fischereiverordnung.
 11	Aufgehoben durch Fischereiverordnung.
 12	Geändert durch Fischereiverordnung.
 13	Geändert durch Fischereiverordnung.
 14 Geändert durch V über die Fischerei im Bodensee-Obersee.
-15 Fassung gemäss II. Nachtrag.
-16 Fassung gemäss IV. Nachtrag.
-17 Aufgehoben durch V über die Fischerei im Bodensee-Obersee.
-18 Fassung gemäss Nachtrag.
-19 Fassung gemäss IV. Nachtrag.
-20 Eingefügt durch Nachtrag; Fassung gemäss II. Nachtrag.
-21 Fassung gemäss IV. Nachtrag.
-22 Fassung gemäss V. Nachtrag.
-23	Eingefügt durch Fischereiverordnung.
-24 Geändert durch VII. Nachtrag.
+15 Geändert durch IX. Nachtrag.
+16 Aufgehoben durch V über die Fischerei im Bodensee-Obersee.
+17 Aufgehoben durch IX. Nachtrag.
+18 Geändert durch IX. Nachtrag.
+19 Eingefügt durch IX. Nachtrag.
+20 Eingefügt durch IX. Nachtrag.
+21 Fassung gemäss V. Nachtrag.
+22	Eingefügt durch Fischereiverordnung.
+23 Geändert durch VII. Nachtrag.
 
 2
 
@@ -199,15 +209,15 @@ Gehilfenpatent  . . . . . . . . . . . . . . . . . . . . . . . . . . . .  je Kale
 
 40.–
 
-425
+424
 
 St.Gallischer Teil des Walensees
 
-4126
+4125
 
 Angelfischereipatente
 
-41127
+41126
 
 Jugendpatent
 	Personen vom vollendeten 10. bis zum vollen­
@@ -215,7 +225,7 @@ deten 16. Altersjahr erhalten Patente aller Kate­
 gorien (ohne Gästepatent) zum halben Preis.
 Massgebend ist das Kalenderjahr, in dem das
 ­Altersjahr erreicht wird.
-41228
+41227
 
 Uferpatent . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  je Kalenderjahr
 
@@ -229,13 +239,13 @@ Bootspatent
 180.–
 40.–
 
-41329
+41328
 
+24
 25
 26
 27
 28
-29
 
 Geändert durch IV. Nachtrag zur FV.
 Geändert durch IV. Nachtrag zur FV.
@@ -263,49 +273,49 @@ Taxe.
 
 50.–
 
-41430
-4231
+41429
+4230
 
 Gewerbepatente
 
-42132
+42131
 
 Berufsfischerpatent  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 580.–
 
-42233
+42232
 
 Land- und Klusgarn . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 260.–
 
-42334
+42333
 
 Gehilfenpatent . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 50.–
 
-5 bis 5235
-6 36
+5 bis 5234
+6 35
 Zuschläge
 	Personen mit Wohnsitz in einem anderen Kanton oder im Ausland bezahlen
 die doppelte Taxe. Hält ihr Wohnsitzkanton Gegenrecht, so bezahlen sie die
 einfache Taxe.
 II.
 1. Es werden aufgehoben:
-a)	Art. 6 Abs. 1, Art. 7 Abs. 1 und die Ansätze gemäss Art. 16 Abs. 1 der Verordnung über die Fischerei vom 29. Dezember 195237;
+a)	Art. 6 Abs. 1, Art. 7 Abs. 1 und die Ansätze gemäss Art. 16 Abs. 1 der Verordnung über die Fischerei vom 29. Dezember 195236;
 b)	Art. 15 und Art. 19bis Abs. 1 der Verordnung über die Fischerei im Bodensee
-vom 15. November 195538.
+vom 15. November 195537.
 2. Dieser Taxtarif wird ab 1. Januar 1978 angewendet.
-30 Aufgehoben durch VIII. Nachtrag.
+29 Aufgehoben durch VIII. Nachtrag.
+30 Fassung gemäss VIII. Nachtrag.
 31 Fassung gemäss VIII. Nachtrag.
 32 Fassung gemäss VIII. Nachtrag.
 33 Fassung gemäss VIII. Nachtrag.
-34 Fassung gemäss VIII. Nachtrag.
-35	Aufgehoben durch Fischereiverordnung.
-36	Geändert durch Fischereiverordnung.
-37 nGS 6, 145 (aufgehoben).
-38 bGS 4, 380; nGS 1, 199 und 256; nGS 3, 566 (aufgehoben).
+34	Aufgehoben durch Fischereiverordnung.
+35	Geändert durch Fischereiverordnung.
+36 nGS 6, 145 (aufgehoben).
+37 bGS 4, 380; nGS 1, 199 und 256; nGS 3, 566 (aufgehoben).
 
 4
