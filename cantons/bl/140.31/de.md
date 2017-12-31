@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.31"
 title: "Verordnung über das Mitberichtsverfahren und das Vernehmlassungsverfahren"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/12924/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/12926/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3188"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über das Mitberichtsverfahren und das
 Vernehmlassungsverfahren
-Vom 16. Mai 2006 (Stand 1. Juni 2016)
+Vom 16. Mai 2006 (Stand 1. Januar 2018)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -125,7 +125,7 @@ Der Mitbericht kann auch im Vernehmlassungsverfahren abschliessend erfolgen, wen
 Erstattung des Mitberichts
 1
 Der Mitbericht ist kurz und klar zu fassen.
-1.1
+1bis
 Fragen und Meinungsverschiedenheiten zwischen den teilnehmenden Stellen und der Antrag stellenden Direktion werden vor Verfassen eines schriftli chen Mitberichts im direkten Kontakt geklärt. *
 2
 Wird der Antrag abgelehnt, ist anzugeben, in welcher modifizierten Form er
@@ -142,12 +142,15 @@ entscheidet die Antrag stellende Direktion, ob sie an ihrem ursprünglichen Antr
 Allfällige Differenzen zwischen der Antrag stellenden Direktion und der teilnehmenden Stelle sind bilateral zu bereinigen, bevor der Antrag an den Regierungsrat gestellt wird. Bleiben Differenzen bestehen bzw. lassen sich diese bilateral nicht bereinigen, so sind diese in der Vorlage zu begründen und auf das
 durchgeführte Bereinigungsverfahren hinzuweisen.
 3
-Nach der Auswertung des Mitberichtsverfahrens unterbreitet die Antrag stellende Direktion definitive Vorlagen mit finanziellen Auswirkungen, zu welchen
-ein Vernehmlassungsverfahren durchgeführt werden soll oder welche an den
-Landrat überwiesen werden, der Finanz- und Kirchendirektion zur abschliessenden finanzrechtlichen Prüfung.
+Nach der Auswertung des Mitberichtsverfahrens unterbreitet die Antrag stellende Direktion die Landratsvorlagen mit finanziellen Auswirkungen vor deren
+Weiterleitung zur Vernehmlassung sowie vor deren Überweisung an den Landrat der Finanz- und Kirchendirektion zwecks Ausstellung des finanzhaushaltsrechtlichen Prüfergebnisses. *
 4
-Die Finanz- und Kirchendirektion hält das Ergebnis der finanzrechtlichen Prüfung in einem Formular schriftlich fest und erstattet dieses der Antrag stellenden Direktion innert 5 Arbeitstagen.
-
+Die Finanz- und Kirchendirektion stellt der Antrag stellenden Direktion das
+Prüfergebnis schriftlich innert 5 Arbeitstagen zu. *
+5
+Die Antrag stellende Direktion fügt das Prüfergebnis in den Erläuterungen
+zum Antrag im Anschluss an das Kapitel über die finanziellen Auswirkungen
+ein. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0929
@@ -155,9 +158,6 @@ GS 35.0929
 4
 
 140.31
-
-Die Antrag stellende Direktion fügt das Ergebnis der finanzrechtlichen Prüfung am Schluss des Kapitels zu den finanziellen Auswirkungen in die Landratsvorlage ein.
-5
 
 § 5*
 Antrag an den Regierungsrat
@@ -169,9 +169,9 @@ a.
 die Mitberichte und allfällige Unterlagen im Wortlaut;
 b.
 eine kurze schriftliche Begründung, warum im Mitberichtsverfahren gestellte Anträge nicht berücksichtigt worden sind;
+*
 c.
-bei Landratsvorlagen mit finanziellen Auswirkungen: das Formular mit
-dem Ergebnis der finanzrechtlichen Prüfung der Finanz- und Kirchendirektion.
+das Ergebnis der finanzhaushaltsrechtlichen Prüfung der Finanz- und Kirchendirektion bei Landratsvorlagen mit finanziellen Auswirkungen.
 § 6
 Kontrolle
 1
@@ -199,15 +199,6 @@ Inhalt.
 2
 Der Regierungsrat kann zu weiteren Vorlagen ein Vernehmlassungsverfahren
 durchführen lassen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0929
-
-5
-
-140.31
-
 § 8
 Durchführung des Vernehmlassungsverfahrens
 1
@@ -220,8 +211,17 @@ Eine kürzere Frist kann insbesondere bei Dringlichkeit, oder wenn sich nur
 einzelne Grundsatzfragen stellen, angesetzt werden.
 4
 Die Stellungnahme erfolgt schriftlich.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0929
+
 5
+
+140.31
+
 Aus wichtigen Gründen, namentlich bei dringenden Vorlagen, kann der Regierungsrat ausnahmsweise statt des schriftlichen Verfahrens eine konferenzielle Anhörung anordnen.
+5
+
 § 9
 Auswertung des Vernehmlassungsverfahrens
 1
@@ -303,7 +303,7 @@ GS 38.260
 
 01.11.2013
 
-§ 4 Abs. 1.1
+§ 4 Abs. 1bis
 
 eingefügt
 
@@ -338,6 +338,46 @@ GS 2014.086
 eingefügt
 
 GS 2016.013
+
+14.11.2017
+
+01.01.2018
+
+§ 4a Abs. 3
+
+geändert
+
+GS 2017.064
+
+14.11.2017
+
+01.01.2018
+
+§ 4a Abs. 4
+
+geändert
+
+GS 2017.064
+
+14.11.2017
+
+01.01.2018
+
+§ 4a Abs. 5
+
+geändert
+
+GS 2017.064
+
+14.11.2017
+
+01.01.2018
+
+§ 5 Abs. 2, lit. c.
+
+geändert
+
+GS 2017.064
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -398,7 +438,7 @@ geändert
 
 GS 38.260
 
-§ 4 Abs. 1.1
+§ 4 Abs. 1bis
 
 24.09.2013
 
@@ -418,6 +458,36 @@ eingefügt
 
 GS 2014.086
 
+§ 4a Abs. 3
+
+14.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.064
+
+§ 4a Abs. 4
+
+14.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.064
+
+§ 4a Abs. 5
+
+14.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.064
+
 §5
 
 19.08.2014
@@ -427,6 +497,16 @@ GS 2014.086
 totalrevidiert
 
 GS 2014.086
+
+§ 5 Abs. 2, lit. c.
+
+14.11.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.064
 
 * Änderungstabellen am Schluss des Erlasses
 
