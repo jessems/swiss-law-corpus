@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
 title: "Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)"
 short: "BWIS"
 lang: "de"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20170901-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der inneren Sicherheit
 120
 
 (BWIS)
-vom 21. März 1997 (Stand am 1. September 2017)
+vom 21. März 1997 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 54 Absatz 1 und 57 Absatz 2 der Bundesverfassung1
@@ -348,8 +348,9 @@ Bundes nach diesem Gesetz mitwirken, ebenfalls eine Sicherheitsprüfung durchfü
 
 3 Die Sicherheitsprüfung wird durchgeführt, bevor das Amt oder die Funktion über-
 
-tragen oder der Auftrag erteilt wird; im Falle von Ernennungen durch den Bundesrat,
-bevor die Person für die Ernennung oder die Übertragung der Funktion vorgeschlagen wird. Die zu prüfende Person muss der Durchführung der Prüfung zustimmen;
+tragen oder der Auftrag erteilt wird. Die Prüfung darf nur durchgeführt werden,
+wenn die betreffende Person ihre Einwilligung gegeben hat. Angehörige der Armee
+dürfen auch ohne Einwilligung überprüft werden, sofern die Prüfung für die Aus-
 
 22
 
@@ -373,8 +374,8 @@ Fassung gemäss Ziff. II 1 des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012
 
 Sicherheit der Eidgenossenschaft
 
-vorbehalten bleibt Artikel 113 Absatz 1 Buchstabe d des Militärgesetzes vom
-3. Februar 199526. Der Bundesrat kann die periodische Wiederholung vorsehen.27
+übung der aktuellen oder vorgesehenen militärischen Funktion erforderlich ist. Der
+Bundesrat kann die periodische Wiederholung vorsehen.26
 4 Der Bundesrat erlässt eine Liste der Ämter in der Bundesverwaltung und der
 
 Funktionen der Armee, für die eine Sicherheitsprüfung durchgeführt werden muss.
@@ -402,9 +403,8 @@ b.
 aus den Registern der Betreibungs- und Konkursbehörden der Kantone und
 der Einwohnerkontrollen;
 
-c.28 im Auftrag der Prüfbehörden (Art. 21 Abs. 1) durch Erhebung der zuständigen kantonalen Polizei über die zu prüfende Person;
-d.29 durch Einholen von Auskünften bei den zuständigen Strafverfolgungsorganen über laufende, abgeschlossene oder eingestellte Strafverfahren sowie
-die sich darauf beziehenden Gerichts- und Untersuchungsakten;
+c.27 im Auftrag der Prüfbehörden (Art. 21 Abs. 1) durch Erhebung der zuständigen kantonalen Polizei über die zu prüfende Person;
+d.28 durch Einholen von Auskünften und Akten bei den zuständigen Strafverfolgungsbehörden, Gerichten und Strafvollzugsbehörden über laufende, abgeschlossene oder eingestellte Strafverfahren sowie Strafvollzüge;
 e.
 
 durch Befragung von Drittpersonen, wenn die betroffene Person zugestimmt
@@ -420,23 +420,23 @@ Durchführung der Prüfung
 
 1 Der Bundesrat bezeichnet die Prüfbehörden, welche die Sicherheitsprüfungen in
 
-Zusammenarbeit mit dem NDB durchführen. Die Prüfbehörden sind weisungsungebunden.30
+Zusammenarbeit mit dem NDB durchführen. Die Prüfbehörden sind weisungsungebunden.29
+2 Die Prüfbehörde teilt der geprüften Person das Ergebnis der Abklärungen und ihre
 
+Beurteilung des Sicherheitsrisikos mit. Die geprüfte Person kann innert zehn Tagen
 26
 27
 28
 29
-30
 
 6
 
-SR 510.10
+Fassung gemäss Anhang Ziff. 1 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
 Fassung gemäss Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
 (AS 2012 3745; BBl 2007 5037, 2010 7841).
-Fassung gemäss Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
-Fassung gemäss Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
+Fassung gemäss Anhang Ziff. 1 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018
+(AS 2016 4277, 2017 2297; BBl 2014 6955).
 Fassung gemäss Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
 (AS 2012 3745; BBl 2007 5037, 2010 7841).
 
@@ -444,31 +444,28 @@ Massnahmen zur Wahrung der inneren Sicherheit. BG
 
 120
 
-2 Die Prüfbehörde teilt der geprüften Person das Ergebnis der Abklärungen und ihre
-
-Beurteilung des Sicherheitsrisikos mit. Die geprüfte Person kann innert zehn Tagen
 Einsicht in die Prüfungsunterlagen nehmen und die Berichtigung falscher Daten
 verlangen sowie bei Akten des Bundes die Entfernung überholter Daten verlangen
-oder einen Bestreitungsvermerk anbringen lassen. Für die Einschränkung der Auskunft gilt Artikel 9 des Bundesgesetzes vom 19. Juni 199231 über den Datenschutz
-(DSG).32
+oder einen Bestreitungsvermerk anbringen lassen. Für die Einschränkung der Auskunft gilt Artikel 9 des Bundesgesetzes vom 19. Juni 199230 über den Datenschutz
+(DSG).31
 3 Wird die Sicherheitserklärung nicht erteilt oder mit Vorbehalten versehen, so kann
 
-die betroffene Person Beschwerde beim Bundesverwaltungsgericht führen.33
+die betroffene Person Beschwerde beim Bundesverwaltungsgericht führen.32
 4 Die Prüfbehörde unterbreitet ihre Beurteilung des Sicherheitsrisikos schriftlich der
 
 entscheidenden Instanz, die für die Wahl oder die Übertragung der Funktion zuständig ist. Die entscheidende Instanz ist an die Beurteilung der Prüfbehörde nicht
 gebunden. Der Bundesrat regelt die Zuständigkeiten bei den Sicherheitsprüfungen
-nach Artikel 19 Absatz 1 Buchstabe d.34
+nach Artikel 19 Absatz 1 Buchstabe d.33
 5 Der Bundesrat regelt die Einzelheiten der Sicherheitsprüfung, insbesondere die
 
-Einsichtsrechte der Betroffenen und der ernennenden Behörde, sowie Aufbewahrung, weitere Verwendung und Löschung der Daten.35
+Einsichtsrechte der Betroffenen und der ernennenden Behörde, sowie Aufbewahrung, weitere Verwendung und Löschung der Daten.34
 
 5. Abschnitt: Aufgaben zum Schutz von Personen und Gebäuden
 Art. 22
 
 Grundsätze
 
-1 Fedpol36 sorgt in Zusammenarbeit mit den kantonalen Behörden für den Schutz der
+1 Fedpol35 sorgt in Zusammenarbeit mit den kantonalen Behörden für den Schutz der
 
 Behörden und der Gebäude des Bundes sowie der Personen und Gebäude, für welche der Bund völkerrechtliche Schutzpflichten erfüllen muss.
 2 Der Bundesrat kann für diese Aufgaben staatliche oder private Schutzdienste ein-
@@ -479,13 +476,13 @@ setzen.
 sonderem Bedarf oder bei erhöhter Bedrohung nach Absprache mit den kantonalen
 Regierungen den zuständigen kantonalen Behörden zur Verfügung stellen.
 
+30
 31
 32
 33
 34
-35
 
-36
+35
 
 SR 235.1
 Fassung gemäss Anhang Ziff. II 1 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in
@@ -511,7 +508,7 @@ Sicherheit der Eidgenossenschaft
 
 nach diesem Gesetz zum Schutz von Personen, Behörden und Gebäuden
 eingesetzte Personal darf zur Erfüllung seines Auftrags und, soweit die zu schützenden Rechtsgüter es rechtfertigen, polizeilichen Zwang und polizeiliche Massnahmen
-anwenden. Das Zwangsanwendungsgesetz vom 20. März 200837 ist anwendbar.38
+anwenden. Das Zwangsanwendungsgesetz vom 20. März 200836 ist anwendbar.37
 
 Art. 23
 
@@ -519,28 +516,29 @@ Schutz der Bundesbehörden
 
 1 Der Bundesrat bestimmt:
 
-a.39 die Personen, die im Auftrag des Bundes eine öffentliche Funktion ausüben
+a.38 die Personen, die im Auftrag des Bundes eine öffentliche Funktion ausüben
 und zu deren Gunsten nach Massgabe der mit dieser Funktion verbundenen
 Gefährdungslage Schutzmassnahmen getroffen werden;
 b.
 
 die Gebäude des Bundes, in denen zum Schutz der Personen und Einrichtungen das Personal von fedpol eingesetzt wird;
 
-c.40 …
-1bis In begründeten Fällen kann der Bundesrat eine Verlängerung von Schutzmassnahmen zugunsten von Personen nach Absatz 1 Buchstabe a auch nach dem Ausscheiden aus ihrer Funktion vorsehen.41
+c.39 …
+1bis In begründeten Fällen kann der Bundesrat eine Verlängerung von Schutzmassnahmen zugunsten von Personen nach Absatz 1 Buchstabe a auch nach dem Ausscheiden aus ihrer Funktion vorsehen.40
 2 Für alle Gebäude, in denen Bundesbehörden untergebracht sind, wird das Haus-
 
 recht nach Artikel 62f des Regierungs- und Verwaltungsorganisationsgesetzes vom
-21. März 199742 (RVOG) in seinen Gebäuden vom Bund ausgeübt. Er trifft die
-geeigneten Schutzmassnahmen in Absprache mit fedpol.43
+21. März 199741 (RVOG) in seinen Gebäuden vom Bund ausgeübt. Er trifft die
+geeigneten Schutzmassnahmen in Absprache mit fedpol.42
 3 Die Kantone gewährleisten den Schutz des übrigen Eigentums des Bundes nach
 
-Massgabe von Artikel 62e Absatz 1 RVOG.44
+Massgabe von Artikel 62e Absatz 1 RVOG.43
 3bis Bestehen konkrete Gründe zur Annahme, dass eine bestimmte Person gegenüber
 
 Personen oder Gebäuden, die nach Absatz 1 unter Schutz stehen, eine Straftat begehen wird, so kann die für den Schutz zuständige Behörde diese Person aufsuchen, sie
-auf ihr Verhalten ansprechen und sie auf die Folgen allfälliger Straftaten hinweisen.45
+auf ihr Verhalten ansprechen und sie auf die Folgen allfälliger Straftaten hinweisen.44
 
+36
 37
 38
 39
@@ -549,7 +547,6 @@ auf ihr Verhalten ansprechen und sie auf die Folgen allfälliger Straftaten hinw
 42
 43
 44
-45
 
 8
 
@@ -578,9 +575,9 @@ Massnahmen zur Wahrung der inneren Sicherheit. BG
 
 gebrachten Departementen, Gruppen und Ämtern und andern Bundesbehörden die
 baulichen und technischen Schutzmassnahmen fest.
-5 …46
+5 …45
 
-Art. 23a47
+Art. 23a46
 
 Informations- und Dokumentationssystem
 
@@ -596,8 +593,8 @@ vante Ereignisse und damit in Verbindung stehende Personen.
 gegeben ist, vernichtet.
 4 Das Auskunftsrecht und das Recht, Daten berichtigen zu lassen, richten sich nach
 
-den Artikeln 5 und 8 DSG48.
-Art. 23b49
+den Artikeln 5 und 8 DSG47.
+Art. 23b48
 
 Daten, Datenkategorien und Schranken der Datenbearbeitung
 
@@ -632,10 +629,10 @@ Organisationen und Institutionen sowie Angaben über deren leitende Organe.
 3 Informationen über die politische Betätigung und über die Ausübung der Mei-
 
 nungs-, der Versammlungs- und der Vereinigungsfreiheit dürfen nicht bearbeitet
-werden. Die Bearbeitung ist ausnahmsweise zulässig, wenn begründete Anhaltspunkte bestehen, dass eine Organisation oder ihr angehörende Personen die Aus46
+werden. Die Bearbeitung ist ausnahmsweise zulässig, wenn begründete Anhaltspunkte bestehen, dass eine Organisation oder ihr angehörende Personen die Aus45
+46
 47
 48
-49
 
 Aufgehoben durch Anhang Ziff. II 1 des Nachrichtendienstgesetzes vom 25. Sept. 2015,
 mit Wirkung seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
@@ -652,7 +649,7 @@ Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
 Sicherheit der Eidgenossenschaft
 
 übung der politischen Rechte oder der Grundrechte als Vorwand nehmen, um strafbare Handlungen vorzubereiten oder durchzuführen.
-Art. 23c50
+Art. 23c49
 
 Zugriffsrechte und Datenweitergabe
 
@@ -709,7 +706,7 @@ wenn nötig arbeiten sie mit den Sicherheitsdiensten der auf ihrem Gebiet nieder
 Polizeibehörden zusammen, die für die Sicherheitsfragen im Grenzgebiet zuständig
 sind.
 
-50
+49
 
 10
 
@@ -720,7 +717,7 @@ Massnahmen zur Wahrung der inneren Sicherheit. BG
 
 120
 
-Abschnitt 5a:51
+Abschnitt 5a:50
 Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
 Art. 24a
 
@@ -733,7 +730,7 @@ aufgenommen werden, die sich anlässlich von Sportveranstaltungen im In- und
 Ausland gewalttätig verhalten haben.
 2 In das Informationssystem dürfen Informationen über Personen, gegen die Aus-
 
-reisesperren, Massnahmen nach kantonalem Recht im Zusammenhang mit Gewalttätigkeiten anlässlich von Sportveranstaltungen oder andere Massnahmen wie Stadionverbote verhängt worden sind, aufgenommen werden, wenn:52
+reisesperren, Massnahmen nach kantonalem Recht im Zusammenhang mit Gewalttätigkeiten anlässlich von Sportveranstaltungen oder andere Massnahmen wie Stadionverbote verhängt worden sind, aufgenommen werden, wenn:51
 a.
 
 die Massnahme von einer richterlichen Behörde ausgesprochen oder bestätigt worden ist;
@@ -770,8 +767,8 @@ Stellen von fedpol sowie den Polizeibehörden der Kantone, der Schweizerischen
 Zentralstelle für Hooliganismus (Zentralstelle) und den Zollbehörden über ein Abrufverfahren zur Verfügung. Der Bundesrat legt die Voraussetzungen für die Aufbewahrung und Löschung der Daten fest. Er bestimmt den Anschluss der kantonalen
 Sicherheitsorgane im Einzelnen und regelt die Zugriffsrechte.
 
+50
 51
-52
 
 Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 3703; BBl 2005 5613).
@@ -795,11 +792,11 @@ werden, wenn der Empfänger garantiert, dass sie ausschliesslich der Anordnung v
 Massnahmen zur Verhinderung von Gewalttätigkeiten anlässlich von Sportveranstaltungen dienen. Der Quellenschutz ist zu wahren.
 10 Das Recht, Auskünfte über die Daten im Informationssystem zu bekommen, und
 das Recht, die Daten berichtigen zu lassen, richten sich nach den Artikeln 5 und 8
-des Bundesgesetzes vom 19. Juni 199253 über den Datenschutz. Fedpol teilt der
+des Bundesgesetzes vom 19. Juni 199252 über den Datenschutz. Fedpol teilt der
 betroffenen Person die Erfassung und Löschung ihrer Daten im Informationssystem
 mit.
 
-Art. 24b54
+Art. 24b53
 Art. 24c
 
 Ausreisebeschränkung
@@ -807,7 +804,7 @@ Ausreisebeschränkung
 1 Einer Person kann die Ausreise aus der Schweiz in ein bestimmtes Land für eine
 
 bestimmte Zeitdauer untersagt werden, wenn:
-a.55 gegen sie ein Rayonverbot besteht, weil sie sich anlässlich von Sportveranstaltungen nachweislich an Gewalttätigkeiten gegen Personen oder Sachen
+a.54 gegen sie ein Rayonverbot besteht, weil sie sich anlässlich von Sportveranstaltungen nachweislich an Gewalttätigkeiten gegen Personen oder Sachen
 beteiligt hat; und
 b.
 
@@ -824,9 +821,9 @@ dauert längstens bis einen Tag nach deren Ende.
 
 enthalt im Bestimmungsland angestrebt wird. Ausnahmen können von fedpol bewil-
 
+52
 53
 54
-55
 
 12
 
@@ -850,33 +847,33 @@ können Ausreisebeschränkungen beantragen.
 6 Die
 
 Ausreisebeschränkung wird im automatisierten Polizeifahndungssystem
-(RIPOL; Art. 15 des BG vom 13. Juni 200856 über die polizeilichen Informationssysteme des Bundes) ausgeschrieben.57
-Art. 24d und 24e58
-Art. 24f59
+(RIPOL; Art. 15 des BG vom 13. Juni 200855 über die polizeilichen Informationssysteme des Bundes) ausgeschrieben.56
+Art. 24d und 24e57
+Art. 24f58
 
 Untere Altersgrenze
 
 Massnahmen nach Artikel 24c können nur gegen Personen verfügt werden, die das
 12. Altersjahr vollendet haben.
-Art. 24g60
+Art. 24g59
 
 Aufschiebende Wirkung
 
 Einer Beschwerde gegen eine Verfügung über Massnahmen nach Artikel 24c kommt
 aufschiebende Wirkung zu, wenn dadurch der Zweck der Massnahme nicht gefährdet wird und wenn die Beschwerdeinstanz oder das Gericht diese in einem Zwischenentscheid ausdrücklich gewährt.
-Art. 24h61
+Art. 24h60
 
 6. Abschnitt: Organisatorische Bestimmungen
-Art. 25–2762
+Art. 25–2761
 
+55
 56
-57
 
+57
 58
 59
 60
 61
-62
 
 SR 361
 Fassung gemäss Anhang 1 Ziff. 1 des BG vom 13. Juni 2008 über die polizeilichen
@@ -903,7 +900,7 @@ Art. 28
 
 Finanzielle Leistungen an die Kantone
 
-1 …63
+1 …62
 2 Der Bund leistet an Kantone, die in grossem Ausmass Schutzaufgaben nach dem
 
 fünften Abschnitt erfüllen müssen, sowie bei ausserordentlichen Ereignissen eine
@@ -928,7 +925,7 @@ Art. 31
 
 Änderung bisherigen Rechts
 
-…64
+…63
 Art. 32
 
 Referendum und Inkrafttreten
@@ -936,13 +933,13 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:65
+Datum des Inkrafttretens:64
 4. Abschnitt: 1. Januar 1999
 alle übrigen Bestimmungen: 1. Juli 1998
 
+62
 63
 64
-65
 
 14
 

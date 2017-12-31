@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
 title: "Loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)"
 short: "LMSI"
 lang: "fr"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20170901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20170901-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la sûreté intérieure
 120
 
 (LMSI)
-du 21 mars 1997 (Etat le 1er septembre 2017)
+du 21 mars 1997 (Etat le 1er janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 54, al. 1, et 57, al. 2, de la Constitution1,
@@ -60,9 +60,7 @@ contenu incite à la violence;
 
 d.
 
-la mise sous séquestre d’objets dangereux au sens de l’art. 13f, dans la
-mesure où l’accomplissement des tâches définies par la présente loi le
-requiert;
+la mise sous séquestre d’objets dangereux au sens de l’art. 13f, dans la mesure où l’accomplissement des tâches définies par la présente loi le requiert;
 
 RO 1998 1546
 1
@@ -113,8 +111,7 @@ des autorités fédérales;
 
 b.
 
-des personnes jouissant d’une protection en vertu du droit international
-public;
+des personnes jouissant d’une protection en vertu du droit international public;
 
 c.
 
@@ -145,8 +142,8 @@ collaborent directement avec les autorités fédérales, au même titre que les 
 
 2
 
-Abrogé par le ch. II 1 de l’annexe à la LF du 25 sept. 2015 sur le renseignement, avec
-effet au 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+Abrogé par le ch. II 1 de l’annexe à la LF du 25 septembre 2015 sur le renseignement,
+avec effet au 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
 RS 101
 Nouvelle teneur selon le ch. II 1 de l’annexe à la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
 RS 192.12
@@ -375,12 +372,15 @@ Nouvelle teneur selon le ch. II 1 de la LF du 17 juin 2011, en vigueur depuis le
 
 Sécurité de la Confédération
 
-3 Le contrôle de sécurité est effectué avant la nomination à la fonction ou l’attri-
+3 Le
 
-bution du mandat; dans le cas des nominations par le Conseil fédéral, avant la proposition de nomination ou d’attribution de la fonction. La personne assujettie au
-contrôle doit consentir à l’exécution de celui-ci; l’art. 113, al. 1, let. d, de la loi du
-3 février 1995 sur l’armée27 est réservé. Le Conseil fédéral peut prévoir la répétition
-périodique du contrôle.28
+contrôle de sécurité est effectué avant la nomination à la fonction ou
+l’attribution du mandat. Le contrôle ne peut être effectué qu’avec le consentement de
+la personne concernée. Toutefois, les militaires peuvent être assujettis au contrôle
+même sans leur consentement si cette formalité est requise pour l’exercice de la
+fonction militaire actuelle ou prévue. Le Conseil fédéral peut prévoir la répétition
+périodique du contrôle.27
+
 4 Le Conseil fédéral arrête la liste des fonctions qui, au sein de l’administration fédé-
 
 rale et de l’armée, impliquent l’assujettissement de leur titulaire à un contrôle de
@@ -408,11 +408,20 @@ b.
 
 à partir des registres des offices cantonaux des poursuites et des faillites, ainsi que des contrôles de l’habitant;
 
-c.29 par des enquêtes sur les personnes soumises au contrôle effectuées par les
+c.28 par des enquêtes sur les personnes soumises au contrôle effectuées par les
 polices cantonales compétentes sur mandat des autorités de contrôle (art. 21,
 al. 1);
-d.30 en demandant aux organes de poursuite pénale compétents des renseignements relatifs à des procédures pénales en cours, closes ou classées ainsi que
-les dossiers judiciaires et d’instruction concernant ces procédures;
+d.29 en demandant aux tribunaux, autorités de poursuite pénale et autorités
+d’exécution des peines compétents des renseignements ou des dossiers sur
+des procédures pénales ou des exécutions de sanction en cours, closes ou
+classées;
+
+27
+28
+29
+
+6
+
 e.
 
 par le biais de l’audition de tiers, si la personne concernée y a consenti;
@@ -421,50 +430,42 @@ f.
 
 par le biais de l’audition de la personne concernée.
 
+Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
+1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+Nouvelle teneur selon le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012
+(RO 2012 3745; FF 2007 4773, 2010 7147).
+Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
+1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+
+Mesures visant au maintien de la sûreté intérieure. LF
+
 Art. 21
+
+120
 
 Exécution du contrôle de sécurité
 
 1 Le Conseil fédéral désigne les autorités de contrôle qui procèdent aux contrôles de
 
-sécurité en collaboration avec le SRC. Elles ne reçoivent pas d’instructions.31
-27
-28
-29
-30
-
-6
-
-RS 510.10
-Nouvelle teneur selon le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012
-(RO 2012 3745; FF 2007 4773, 2010 7147).
-Nouvelle teneur selon le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012
-(RO 2012 3745; FF 2007 4773, 2010 7147).
-Nouvelle teneur selon le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012
-(RO 2012 3745; FF 2007 4773, 2010 7147).
-
-Mesures visant au maintien de la sûreté intérieure. LF
-
-120
-
+sécurité en collaboration avec le SRC. Elles ne reçoivent pas d’instructions.30
 2 L’autorité de contrôle informe la personne soumise au contrôle du résultat des
 investigations et de l’appréciation du risque pour la sécurité. La personne soumise au
 contrôle peut consulter dans les dix jours les documents relatifs au contrôle et demander la rectification des données erronées; pour les dossiers de la Confédération,
 elle peut en outre demander la suppression de données obsolètes ou l’apposition
 d’une remarque de contestation. La restriction de la communication des renseignements est régie par l’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des
-données (LPD)32.33
+données (LPD)31.32
 3 Lorsque la déclaration de sécurité n’est pas délivrée ou qu’elle est assortie de
 
 réserves, la personne concernée peut se pourvoir auprès du Tribunal administratif
-fédéral.34
+fédéral.33
 4 L’autorité de contrôle soumet par écrit son appréciation du risque pour la sécurité à
 
 l’instance de décision compétente pour la nomination ou l’attribution du mandat.
 L’instance de décision n’est pas liée par l’appréciation de l’autorité chargée du
-contrôle. Le Conseil fédéral règle les compétences en matière de contrôles de sécurité au sens de l’art. 19, al. 1, let. d.35
+contrôle. Le Conseil fédéral règle les compétences en matière de contrôles de sécurité au sens de l’art. 19, al. 1, let. d.34
 5 Le Conseil fédéral fixe les modalités du contrôle de sécurité, notamment les droits
 de consultation des personnes concernées et de l’autorité de nomination ainsi que la
-conservation, l’utilisation ultérieure et l’élimination des données. …36
+conservation, l’utilisation ultérieure et l’élimination des données. …35
 
 Section 5
 Tâches relatives à la protection des personnes et des bâtiments
@@ -472,21 +473,17 @@ Art. 22
 
 Principes
 
-1 Fedpol37 assure, en collaboration avec les autorités cantonales, la protection des
+1 Fedpol36 assure, en collaboration avec les autorités cantonales, la protection des
 
 autorités et des bâtiments de la Confédération, ainsi que celle des personnes et des
 bâtiments dont la Confédération doit garantir la sécurité en vertu du droit international public.
-2 Le Conseil fédéral peut confier des tâches de protection à des services de l’Etat ou
-
-à des services privés.
-
+30
 31
 32
 33
 34
 35
 36
-37
 
 Nouvelle teneur selon le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012
 (RO 2012 3745; FF 2007 4773, 2010 7147).
@@ -507,6 +504,9 @@ de cette mod. dans tout le texte.
 
 Sécurité de la Confédération
 
+2 Le Conseil fédéral peut confier des tâches de protection à des services de l’Etat ou
+
+à des services privés.
 3 Il peut engager d’autres agents spécialement formés pour ces tâches ou, en cas de
 
 besoin ou de menace accrue, les mettre à la disposition des autorités cantonales,
@@ -514,37 +514,38 @@ après concertation avec les gouvernements cantonaux.
 4 Les personnes chargées de la protection des personnes, des autorités et des bâti-
 
 ments en vertu de la présente loi peuvent, si leur mandat l’exige et dans la mesure où
-les intérêts à protéger le justifient, faire usage de la contrainte et de mesures policières. La loi du 20 mars 2008 sur l’usage de la contrainte38 est applicable.39
+les intérêts à protéger le justifient, faire usage de la contrainte et de mesures policières. La loi du 20 mars 2008 sur l’usage de la contrainte37 est applicable.38
 Art. 23
 
 Protection des autorités fédérales
 
 1 Le Conseil fédéral désigne:
 
-a.40 les personnes qui exercent une fonction publique pour le compte de la Confédération et au profit desquelles des mesures de protection sont prises en
+a.39 les personnes qui exercent une fonction publique pour le compte de la Confédération et au profit desquelles des mesures de protection sont prises en
 fonction du risque lié à cette fonction;
 b.
 
 les bâtiments de la Confédération dans lesquels la protection des personnes
 et des installations est assurée par le personnel de fedpol;
 
-c.41 …
+c.40 …
 1bis Dans des cas dûment justifiés, le Conseil fédéral peut prévoir une prolongation
 
 de mesures de protection au profit des personnes visées à l’al. 1, let. a, également
-après qu’elles ont quitté leur fonction.42
+après qu’elles ont quitté leur fonction.41
 2 La Confédération exerce son droit de domicile au sens de l’art. 62f de la loi du
 
-21 mars 1997 sur l’organisation du gouvernement et de l’administration43 (LOGA)
+21 mars 1997 sur l’organisation du gouvernement et de l’administration42 (LOGA)
 dans tous ses bâtiments qui abritent des autorités fédérales. Elle prend les mesures de
-protection adéquates après entente avec fedpol.44
+protection adéquates après entente avec fedpol.43
 3 Les cantons assurent la protection des autres biens de la Confédération dans la
 
-mesure prévue à l’art. 62e, al. 1, LOGA.45
+mesure prévue à l’art. 62e, al. 1, LOGA.44
 3bis S’il y a des raisons concrètes laissant supposer qu’une personne donnée va
 commettre un délit à l’encontre de personnes ou de bâtiments protégés au titre de
 l’al. 1, l’autorité chargée de la protection peut rechercher la personne en question, la
 
+37
 38
 39
 40
@@ -552,7 +553,6 @@ l’al. 1, l’autorité chargée de la protection peut rechercher la personne e
 42
 43
 44
-45
 
 8
 
@@ -573,15 +573,15 @@ Mesures visant au maintien de la sûreté intérieure. LF
 120
 
 questionner sur son comportement et attirer son attention sur les conséquences
-d’éventuels délits.46
+d’éventuels délits.45
 4 Les autorités de la Confédération compétentes en matière de construction fixent les
 
 mesures de protection architectoniques et techniques d’entente avec fedpol et les
 départements, groupements, offices et autres autorités fédérales qui occupent les
 locaux.
-5 …47
+5 …46
 
-Art. 23a48
+Art. 23a47
 
 Système d’information et de documentation
 
@@ -598,8 +598,8 @@ informations nécessaires pour prendre les mesures de protection envers les pers
 ments concernés n’ont plus besoin d’être protégés.
 4 Le droit d’accès et le droit de faire rectifier les données sont régis par les art. 5 et 8
 
-LPD49.
-Art. 23b50
+LPD48.
+Art. 23b49
 
 Données, catégories de données et limites du traitement des données
 
@@ -616,11 +616,11 @@ Confédération.
 
 2 Seules les données suivantes peuvent être traitées dans le système:
 
+45
 46
 47
 48
 49
-50
 
 a.
 
@@ -634,9 +634,7 @@ les enregistrements visuels ou sonores;
 c.
 
 les données sensibles et les profils de la personnalité, dans la mesure où ils
-sont nécessaires pour évaluer la menace que des personnes représentent,
-notamment les données concernant l’état de santé, les condamnations ou
-procédures en cours, l’appartenance à un parti, une société, une association,
+sont nécessaires pour évaluer la menace que des personnes représentent, notamment les données concernant l’état de santé, les condamnations ou procédures en cours, l’appartenance à un parti, une société, une association, une
 Introduit par le ch. II 1 de l’annexe à la LF du 25 sept. 2015 sur le renseignement, en
 vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
 Abrogé par le ch. II 1 de l’annexe à la LF du 25 sept. 2015 sur le renseignement, avec
@@ -653,7 +651,8 @@ vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
 
 Sécurité de la Confédération
 
-une organisation ou une institution et des informations sur les organes dirigeants de ces derniers.
+organisation ou une institution et des informations sur les organes dirigeants
+de ces derniers.
 3 Les informations relatives aux activités politiques ou à l’exercice de la liberté
 
 d’opinion, d’association et de réunion ne peuvent pas être traitées. Le traitement de
@@ -661,7 +660,7 @@ telles informations est exceptionnellement permis lorsque des indices concrets
 laissent présumer qu’une organisation ou des personnes qui en font partie se servent
 des droits politiques ou des droits fondamentaux pour dissimuler la préparation ou
 l’exécution d’actes punissables.
-Art. 23c51
+Art. 23c50
 
 Droit d’accès et communication de données
 
@@ -682,8 +681,7 @@ ordonner et mettre en œuvre des mesures de protection personnelle.
 peuvent être communiquées aux services et personnes suivants:
 a.
 
-les départements, les offices et les organes de sûreté de l’administration
-civile et militaire, pour la protection des autorités, des bâtiments et des installations ainsi que pour l’exécution de mesures de protection des personnes;
+les départements, les offices et les organes de sûreté de l’administration civile et militaire, pour la protection des autorités, des bâtiments et des installations ainsi que pour l’exécution de mesures de protection des personnes;
 
 b.
 
@@ -702,8 +700,7 @@ protéger les personnes bénéficiant d’une protection en vertu du droit inter
 
 e.
 
-les organes de police suisses et étrangers, pour accomplir leurs tâches de
-sécurité;
+les organes de police suisses et étrangers, pour accomplir leurs tâches de sécurité;
 
 f.
 
@@ -720,7 +717,7 @@ nécessaires à l’exécution des obligations de protection qui incombent à la
 vertu du droit international public; au besoin, ils collaborent avec les services de
 sécurité des organisations internationales ou des missions diplomatiques établies sur
 
-51
+50
 
 10
 
@@ -733,7 +730,7 @@ Mesures visant au maintien de la sûreté intérieure. LF
 
 leur territoire ou avec les autorités de police étrangères compétentes pour les questions de la sécurité dans les régions frontalières.
 
-Section 5a52
+Section 5a51
 Mesures contre la violence lors de manifestations sportives
 Art. 24a
 
@@ -749,7 +746,7 @@ manifestations sportives organisées en Suisse ou à l’étranger.
 rendre dans un pays donné, une mesure découlant du droit cantonal et liée à des
 actes de violence commis lors de manifestations sportives ou d’autres mesures telles
 que des interdictions de pénétrer dans des stades ont été prononcées peuvent être
-saisies dans le système d’information dans les cas suivants:53
+saisies dans le système d’information dans les cas suivants:52
 a.
 
 la mesure a été prononcée ou confirmée par une autorité judiciaire;
@@ -779,8 +776,8 @@ tantes au sens de l’al. 2. Il détruit celles qui sont inexactes ou qui ne son
 
 chargés de l’exécution de la présente loi, par les autorités de police des cantons, par
 l’Observatoire suisse du hooliganisme (observatoire) et par les autorités douanières.
+51
 52
-53
 
 Introduite par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3703; FF 2005 5285).
@@ -809,11 +806,11 @@ communiquées que si le destinataire garantit qu’elles serviront exclusivement
 ordonner des mesures visant à empêcher les violences lors de manifestations sportives. La protection des sources doit être garantie.
 10 Le droit d’obtenir des renseignements sur les données figurant dans le système
 d’information et le droit de faire rectifier les données sont régis par les art. 5 et 8 de
-la loi fédérale du 19 juin 1992 sur la protection des données54. Fedpol informe la
+la loi fédérale du 19 juin 1992 sur la protection des données53. Fedpol informe la
 personne visée de l’enregistrement et de l’effacement des données la concernant
 dans le système d’information.
 
-Art. 24b55
+Art. 24b54
 Art. 24c
 
 Interdiction de se rendre dans un pays donné
@@ -821,7 +818,7 @@ Interdiction de se rendre dans un pays donné
 1 Une personne peut être soumise pendant une période déterminée à une interdiction
 
 de quitter la Suisse pour se rendre dans un pays donné aux conditions suivantes:
-a.56 une interdiction de périmètre a été prononcée à son encontre parce qu’elle a,
+a.55 une interdiction de périmètre a été prononcée à son encontre parce qu’elle a,
 lors de manifestations sportives, pris part de façon avérée à des actes de violence dirigés contre des personnes ou des objets;
 b.
 
@@ -836,9 +833,9 @@ violence dans le pays de destination.
 
 avant et prend fin au plus tard un jour après la manifestation sportive.
 
+53
 54
 55
-56
 
 12
 
@@ -862,29 +859,29 @@ l’observatoire peuvent demander que de telles interdictions soient prononcées
 6 L’interdiction de se rendre dans un pays donné est inscrite dans le système de
 
 recherche informatisé de police (RIPOL; art. 15 de la LF du 13 juin 2008 sur les
-systèmes d’information de police de la Confédération57).58
-Art. 24d et 24e59
-Art. 24f60
+systèmes d’information de police de la Confédération56).57
+Art. 24d et 24e58
+Art. 24f59
 
 Age
 
 Les mesures prévues à l’art. 24c ne peuvent être ordonnées qu’à l’encontre de personnes âgées d’au moins douze ans.
-Art. 24g61
+Art. 24g60
 
 Effet suspensif
 
 Le recours contre une décision portant sur les mesures visées à l’art. 24c a un effet
 suspensif lorsqu’il ne compromet pas le but de la mesure et lorsque l’autorité de
 recours ou le juge accepte expressément l’effet suspensif dans une décision incidente.
-Art. 24h62
+Art. 24h61
 
+56
 57
-58
 
+58
 59
 60
 61
-62
 
 RS 361
 Nouvelle teneur selon le ch. 1 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes
@@ -909,12 +906,12 @@ Section 6
 
 Dispositions relatives à l’organisation
 
-Art. 25 à 2763
+Art. 25 à 2762
 Art. 28
 
 Prestations financières allouées aux cantons
 
-1 …64
+1 …63
 2 La Confédération accorde une indemnité équitable aux cantons qui doivent dans
 
 une large mesure accomplir des tâches de protection au sens de la section 5, ou en
@@ -942,7 +939,7 @@ Art. 31
 
 Modification du droit en vigueur
 
-…65
+…64
 Art. 32
 
 Référendum et entrée en vigueur
@@ -950,14 +947,14 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:66
+Date de l’entrée en vigueur:65
 Section 4: 1er janvier 1999
 Toutes les autres dispositions: 1er juillet 1998
 
+62
 63
 64
 65
-66
 
 14
 
