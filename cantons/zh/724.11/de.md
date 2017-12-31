@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "724.11"
 title: "Wasserwirtschaftsgesetz"
 lang: "de"
-version: "2014-07-01"
-source: "https://zh.odat.ch/cc/724.11-085.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/724.11-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22896"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -136,7 +136,7 @@ Der Kantonsrat bewilligt einen Rahmenkredit, aus dem die zuständige Direktion S
 
 <sup>2</sup> Der Regierungsrat kann einzelne Befugnisse und Aufgaben den Gemeinden übertragen.
 
-<sup>3</sup> Wasserbaubehörde der Gemeinde ist der Gemeinderat, sofern die Gemeinde nicht ein anderes Organ als zuständig erklärt.
+<sup>3</sup> Wasserbaubehörde der Gemeinde ist der Gemeindevorstand[^7], sofern die Gemeinde nicht ein anderes Organ als zuständig erklärt.
 
 ###### § 18 Wasserbaupolizeiliche Bewilligung – a. Allgemein
 
@@ -146,13 +146,13 @@ Der Kantonsrat bewilligt einen Rahmenkredit, aus dem die zuständige Direktion S
 
 <sup>3</sup> Bewilligungen, die grössere Veränderungen an Oberflächengewässern zur Folge haben, können mit Auflagen zur Ausweitung des Abflussprofils verbunden werden. Es können auch andere Hochwasserschutzmassnahmen gemäss § 12 oder anteilmässige Kosten auferlegt werden.
 
-<sup>4</sup> Projekte des Staates für bauliche Veränderungen von Oberflächengewässern werden vom Regierungsrat festgesetzt. Die Direktion[^1] ist zuständig, wenn die Kreditbewilligung in ihrer Kompetenz liegt. Sie setzt überdies Projekte von Gemeinden fest. Mit der Projektfestsetzung ist das Enteignungsrecht erteilt.[^7]
+<sup>4</sup> Projekte des Staates für bauliche Veränderungen von Oberflächengewässern werden vom Regierungsrat festgesetzt. Die Direktion[^1] ist zuständig, wenn die Kreditbewilligung in ihrer Kompetenz liegt. Sie setzt überdies Projekte von Gemeinden fest. Mit der Projektfestsetzung ist das Enteignungsrecht erteilt.[^8]
 
-###### § 18a[^7] a . Verfahren
+###### § 18a[^8] a . Verfahren
 
-<sup>1</sup> Der Gemeinderat legt staatliche und kommunale Projekte für bauliche Veränderungen von Oberflächengewässern vor ihrer Festsetzung während 30 Tagen öffentlich auf und macht die Planauflage öffentlich bekannt. Die Projekte sind soweit darstellbar auszustecken.
+<sup>1</sup> Der Gemeindevorstand[^7] legt staatliche und kommunale Projekte für bauliche Veränderungen von Oberflächengewässern vor ihrer Festsetzung während 30 Tagen öffentlich auf und macht die Planauflage öffentlich bekannt. Die Projekte sind soweit darstellbar auszustecken.
 
-<sup>2</sup> Gegen das Projekt kann innerhalb der Auflagefrist Einsprache erhoben werden. Die Legitimation bestimmt sich nach der Rekurs- und Beschwerdelegitimation gemäss Verwaltungsrechtspflegegesetz[^8]. In ihren schutzwürdigen Interessen berührte Gemeinden haben ein selbstständiges Einspracherecht.
+<sup>2</sup> Gegen das Projekt kann innerhalb der Auflagefrist Einsprache erhoben werden. Die Legitimation bestimmt sich nach der Rekurs- und Beschwerdelegitimation gemäss Verwaltungsrechtspflegegesetz[^9]. In ihren schutzwürdigen Interessen berührte Gemeinden haben ein selbstständiges Einspracherecht.
 
 <sup>3</sup> Mit der Einsprache können alle Mängel des Projekts gerügt werden. Mit der Bekanntmachung der Auflage kann unter persönlicher Anzeige angeordnet werden, dass Einsprachen gegen die Enteignung sowie Entschädigungsbegehren, Bestreitungen von Beitragsforderungen und Begehren um Durchführung von Anpassungsarbeiten innert der Auflagefrist eingereicht werden müssen; die zusätzlich nötigen Projektunterlagen sind mit aufzulegen.
 
@@ -161,7 +161,7 @@ Der Kantonsrat bewilligt einen Rahmenkredit, aus dem die zuständige Direktion S
 - a. gegen das Projekt,
 - b. gegen die Enteignung, sofern sie innert der Auflagefrist hätten erhoben werden müssen.
 
-<sup>5</sup> Über Einsprachen wird mit der Festsetzung entschieden. Wer es unterlassen hat, Einsprache zu erheben, kann den Entscheid nicht anfechten.[^9]
+<sup>5</sup> Über Einsprachen wird mit der Festsetzung entschieden. Wer es unterlassen hat, Einsprache zu erheben, kann den Entscheid nicht anfechten.[^10]
 
 <sup>6</sup> Bei Bauvorhaben von untergeordneter Bedeutung kann auf das Einspracheverfahren verzichtet werden. In diesen Fällen sind Begehren um Projektänderung im Enteignungsverfahren zulässig.
 
@@ -201,7 +201,7 @@ Der Kantonsrat bewilligt einen Rahmenkredit, aus dem die zuständige Direktion S
 
 <sup>4</sup> Die örtlichen Baubehörden ordnen die im Einzelfall notwendigen Massnahmen im baurechtlichen Verfahren an, welche der Genehmigung durch die Direktion[^1] bedürfen.
 
-§§ 23 und 24.[^10]
+§§ 23 und 24.[^11]
 
 # III. Wasserversorgung
 
@@ -239,9 +239,9 @@ Trinkwasser ist haushälterisch zu verwenden. Es ist in der Regel nur über Mess
 
 <sup>3</sup> Es können anstelle von Erschliessungsbeiträgen auch nur Anschluss- und Benützungsgebühren oder Benützungsgebühren allein erhoben werden.
 
-<sup>4</sup> Im Übrigen finden die Bestimmungen des Einführungsgesetzes zum Gewässerschutzgesetz[^11] über die Beiträge und Gebühren Anwendung.
+<sup>4</sup> Im Übrigen finden die Bestimmungen des Einführungsgesetzes zum Gewässerschutzgesetz[^12] über die Beiträge und Gebühren Anwendung.
 
-###### § 29a[^12] Kostenbeteiligung von Gemeinwesen
+###### § 29a[^13] Kostenbeteiligung von Gemeinwesen
 
 Das kostenpflichtige Gemeinwesen kann von einem anderen Gemeinwesen, das von Wasserversorgungsanlagen von regionaler oder überregionaler Bedeutung einen besonderen Nutzen hat, angemessene Beiträge an seine Kosten verlangen.
 
@@ -278,7 +278,7 @@ Die Eigentümer von Grundstücken im Einzugsbereich öffentlicher oder privater 
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
 
-###### § 35[^13]
+###### § 35[^14]
 
 # IV. Nutzung der Gewässer im allgemeinen
 
@@ -302,7 +302,7 @@ Die Eigentümer von Grundstücken im Einzugsbereich öffentlicher oder privater 
 
 <sup>2</sup> Das Gesuch wird abgewiesen, wenn die Bewilligung offensichtlich öffentliche Interessen in untragbarer Weise beeinträchtigen würde.
 
-<sup>3</sup> Nach der Vorprüfung legt der Gemeinderat auf Anordnung der Direktion[^1] das Gesuch während 30 Tagen öffentlich auf und macht die Planauflage öffentlich bekannt.
+<sup>3</sup> Nach der Vorprüfung legt der Gemeindevorstand[^7] auf Anordnung der Direktion[^1] das Gesuch während 30 Tagen öffentlich auf und macht die Planauflage öffentlich bekannt.
 
 <sup>4</sup> Soweit möglich kennzeichnet der Gesuchsteller das Vorhaben während der Dauer der Planauflage.
 
@@ -440,7 +440,7 @@ Nutzungsrechte können zur Wahrung wichtiger öffentlicher Interessen eingeschr�
 
 <sup>1</sup> Ein Konzessionär kann bei Vorliegen wichtiger Bedürfnisse eines anderen Berechtigten in der Ausübung seines Rechts eingeschränkt werden, wenn dies gesamthaft im öffentlichen Interesse liegt.
 
-<sup>2</sup> ...[^14]
+<sup>2</sup> ...[^15]
 
 ###### § 61 c. Arbeiten im öffentlichen Interesse
 
@@ -454,7 +454,7 @@ Der Konzessionär duldet die Einleitung von Abwasser in die Zu- und Ablaufkanäl
 
 Das Recht der Fischerei in den Wasserkraft- und Speicheranlagen steht dem Staate zu, soweit nicht Privatrechte nachgewiesen werden können. Die Eigentümer der Kanäle und Speicheranlagen dulden die Ausübung der Fischerei durch die Pächter. Sie treffen nach Anweisung der Direktion[^1] die zum Schutz und zum freien Durchgang der Fische nötigen Vorkehrungen.
 
-###### § 64[^10]
+###### § 64[^11]
 
 # V. Nutzung der Gewässer im einzelnen
 
@@ -546,31 +546,31 @@ Als Inanspruchnahme der Oberflächengewässer gilt deren räumliche Nutzung. Daz
 
 <sup>2</sup> Die durch Bauten und Anlagen beanspruchten Gewässer bleiben öffentlicher Grund.
 
-# VI. Rechtsschutz[^15]
+# VI. Rechtsschutz[^16]
 
-###### § 78a[^15] Rekursinstanz
+###### § 78a[^16] Rekursinstanz
 
 <sup>1</sup> Anordnungen, die in Anwendung dieses Gesetzes ergehen, können mit Rekurs beim Baurekursgericht angefochten werden.
 
 <sup>2</sup> Ausgenommen sind Akte des Regierungsrates.
 
-###### § 78b[^15] Rechtsmittellegitimation
+###### § 78b[^16] Rechtsmittellegitimation
 
-<sup>1</sup> Die Legitimation zur Erhebung von Rekurs und Beschwerde bestimmt sich nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^8].
+<sup>1</sup> Die Legitimation zur Erhebung von Rekurs und Beschwerde bestimmt sich nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^9].
 
 <sup>2</sup> Rekurs- und beschwerdeberechtigt gegen Massnahmen im Sinne von § 12 und Bewilligungen in Anwendung von § 18 sind sodann Natur-, Heimat-, Umwelt- und Fischereiorganisationen sowie andere Vereinigungen, die sich statutengemäss seit wenigstens zehn Jahren gesamtkantonal mit dem Gewässerschutz und der Gewässernutzung befassen.
 
 <sup>3</sup> Gegen Rekursentscheide, welche die Anordnung einer kantonalen Instanz ganz oder teilweise aufheben, kann die zuständige Direktion zur Wahrung öffentlicher Interessen Beschwerde erheben.
 
-# VII.[^9] Strafbestimmungen
+# VII.[^10] Strafbestimmungen
 
 ###### § 79
 
-<sup>1</sup> Wer die Pflicht zur Einholung einer Konzession oder Bewilligung oder Nebenbestimmungen von Konzessionen und Bewilligungen verletzt, wird mit Busse bis Fr. 50 000, bei Gewinnsucht mit Busse in unbeschränkter Höhe, bestraft.[^16]
+<sup>1</sup> Wer die Pflicht zur Einholung einer Konzession oder Bewilligung oder Nebenbestimmungen von Konzessionen und Bewilligungen verletzt, wird mit Busse bis Fr. 50 000, bei Gewinnsucht mit Busse in unbeschränkter Höhe, bestraft.[^17]
 
 <sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu Fr. 5000.
 
-# VIII.[^9] Schluss- und Übergangsbestimmungen
+# VIII.[^10] Schluss- und Übergangsbestimmungen
 
 ###### § 80 Aufhebung bisherigen Rechts
 
@@ -580,10 +580,10 @@ Das Gesetz über die Gewässer (Wassergesetz) vom 15. Dezember 1901 wird aufgeho
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Planungs- und Baugesetz vom 7. September 1975: . . .[^17]
-- b. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^17]
-- c. Das Einführungsgesetz zum Gewässerschutzgesetz vom 8. Dezember 1974: . . .[^17]
-- d. Das Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB) vom 2. April 1911: . . .[^17]
+- a. Das Planungs- und Baugesetz vom 7. September 1975: . . .[^18]
+- b. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^18]
+- c. Das Einführungsgesetz zum Gewässerschutzgesetz vom 8. Dezember 1974: . . .[^18]
+- d. Das Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB) vom 2. April 1911: . . .[^18]
 
 ###### § 82 Übergangsbestimmungen – a. Verordnungen
 
@@ -597,11 +597,11 @@ Mit Inkrafttreten dieses Gesetzes sind alle konzessions- oder bewilligungsbedür
 
 Dieses Gesetz findet auf bestehende Konzessionen oder Bewilligungen Anwendung, soweit dadurch nicht wohlerworbene Rechte verletzt werden.
 
-# IX.[^9] Inkrafttreten
+# IX.[^10] Inkrafttreten
 
 ###### § 85 Inkrafttreten
 
-Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^18].
+Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^19].
 
 # Übergangsbestimmung zur Änderung vom 28. Oktober 2013
 
@@ -615,18 +615,19 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^4]: LS 781.
 [^5]: SR 711.
 [^6]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
-[^7]: Eingefügt durch Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
-[^8]: LS 175.2.
-[^9]: Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
-[^10]: Aufgehoben durch Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
-[^11]: LS 711.1.
-[^12]: Eingefügt durch Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
-[^13]: Aufgehoben durch Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
-[^14]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^15]: Eingefügt durch Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
-[^16]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^17]: Text siehe OS 51, 719.
-[^18]: In Kraft seit 1. Januar 1993 (OS 52, 255).
-[^19]: Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
-[^20]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^21]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
+[^7]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
+[^8]: Eingefügt durch Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
+[^9]: LS 175.2.
+[^10]: Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+[^11]: Aufgehoben durch Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+[^12]: LS 711.1.
+[^13]: Eingefügt durch Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
+[^14]: Aufgehoben durch Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
+[^15]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^16]: Eingefügt durch Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+[^17]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^18]: Text siehe OS 51, 719.
+[^19]: In Kraft seit 1. Januar 1993 (OS 52, 255).
+[^20]: Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
+[^21]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^22]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
