@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/4/1"
 title: "Verordnung über den Vollzug der eidgenössischen Heil- und Betäubungsmittelgesetzgebung"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/4/1/versions/1541/show_as_json"
+version: "2018-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/4/1/versions/1987/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7540"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Vollzug der eidgenössischen Heil- und Betäubungsmittelges
 
 (Vollzugsverordnung zu HMG und BetmG)
 
-Vom 24.03.2009 (Stand 01.09.2014)
+Vom 24.03.2009 (Stand 01.01.2018)
 
 Der Regierungsrat,
 
@@ -198,7 +198,7 @@ verordnet:
 
 ###### Art. 21 Anwesenheit der fachtechnisch verantwortlichen Person
 
-<sup>1</sup> Die fachtechnisch verantwortliche Person hat während den Öffnungszeiten im Betrieb anwesend zu sein. Wenn sie dieser Verpflichtung nicht persönlich nachkommen kann, ist diese einer Stellvertretung zu übertragen, welche die Anforderungen gemäss Artikel 11 der Verordnung über Berufe und Einrichtungen der Gesundheitsversorgung erfüllt.
+<sup>1</sup> Die fachtechnisch verantwortliche Person hat während den Öffnungszeiten im Betrieb anwesend zu sein. Wenn sie dieser Verpflichtung nicht persönlich nachkommen kann, ist diese einer Stellvertretung zu übertragen, welche die Anforderungen gemäss Artikel 10 der Verordnung über Berufe und Einrichtungen der Gesundheitsversorgung erfüllt. \*
 
 ###### Art. 22 Räumlichkeiten und Einrichtungen
 
@@ -538,6 +538,7 @@ SBE XI/2 116
 | 24.03.2009 | 01.05.2009 | Erlass | Erstfassung | SBE XI/2 116 |
 | 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 23 |
 | 22.04.2014 | 01.09.2014 | Art. 59 Abs. 1 | geändert | SBE 2014 23 |
+| 19.12.2017 | 01.01.2018 | Art. 21 Abs. 1 | geändert | SBE 2017 34 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -545,6 +546,7 @@ SBE XI/2 116
 |---|---|---|---|---|
 | Erlass | 24.03.2009 | 01.05.2009 | Erstfassung | SBE XI/2 116 |
 | Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
+| Art. 21 Abs. 1 | 19.12.2017 | 01.01.2018 | geändert | SBE 2017 34 |
 | Art. 59 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
 
 [^1]: GS VIII A/1/1
