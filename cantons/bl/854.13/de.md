@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BL"
 number: "854.13"
-title: "Verordnung über die Pflegeheimliste"
+title: "Verordnung über die Pflegeheimliste --> 941.13"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/14148/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/14150/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3408"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Pflegeheimliste
-Vom 5. Dezember 1995 (Stand 1. Januar 2016)
+Vom 5. Dezember 1995 (Stand 1. Januar 2018)
 Der Regierungsrat,
 gestützt auf § 2 Absatz 3 des Spitalgesetzes vom 24. Juni 19761),
 beschliesst:
@@ -100,6 +100,26 @@ Inhalt geändert
 
 GS 2016.008
 
+19.12.2017
+
+01.01.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.082
+
+19.12.2017
+
+01.01.2018
+
+Anhang 2
+
+Inhalt geändert
+
+GS 2017.082
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.345
@@ -149,6 +169,16 @@ Inhalt geändert
 
 GS 2016.008
 
+Anhang 1
+
+19.12.2017
+
+01.01.2018
+
+Inhalt geändert
+
+GS 2017.082
+
 Anhang 2
 
 15.03.2016
@@ -159,13 +189,23 @@ Inhalt geändert
 
 GS 2016.008
 
+Anhang 2
+
+19.12.2017
+
+01.01.2018
+
+Inhalt geändert
+
+GS 2017.082
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.345
 
 1
 
-Anhang zu SGS 854.13, Stand 01.01.2016
+Anhang zu SGS 854.13, Stand 01.01.2018
 
 Anhang I1
 
@@ -186,15 +226,11 @@ Aesch
 
 24
 
-Alterszentrum Am Bachgraben2
-
 Allschwil
 
 290
 
-136
-
-Adullam-Stiftung Basel
+197
 
 Basel
 
@@ -210,18 +246,23 @@ Stiftung Obesunne
 
 Arlesheim
 
-117
+122
+
+29
 
 Stiftung Alters- und Pflegeheime Binningen /
-Langmatten - Zentrum für Wohnen und Pflege
+Zentrum Langmatten
 
 Binningen
 
 103
 
+23
+
 Stiftung Alters- und Pflegeheime Binningen /
+Zentrum Schlossacker4
+
 Binningen
-Schlossacker - Zentrum für Wohnen und Pflege
 
 72
 
@@ -243,7 +284,7 @@ Birsfelden
 
 26
 
-Wohn- und Pflegeheim am Weiher
+Wohn- und Pflegeheim Am Weiher
 
 Bubendorf
 
@@ -257,7 +298,7 @@ Frenkendorf
 
 13
 
-Seniorenzentrum Schönthal4
+Seniorenzentrum Schönthal
 
 Füllinsdorf
 
@@ -265,13 +306,13 @@ Füllinsdorf
 
 26
 
-Altersheimstiftung Bürgergemeinde Gelterkinden «zum Eibach»
+Altersheimstiftung Bürgergemeinde Gelterkinden «zum eibach»
 
 Gelterkinden
 
 84
 
-Rosengarten, Seniorenzentrum Laufental
+Rosengarten Seniorenzentrum Laufental
 
 Laufen
 
@@ -291,7 +332,7 @@ Alters- und Pflegeheim Homburg
 
 Läufelfingen
 
-54
+56
 
 8
 
@@ -312,9 +353,9 @@ Liestal
 
 24
 
-Tertianum AG5
-
+Wohn- und Pflegezentrum Rebgarten/Tertianum
 Liestal
+AG5
 
 40
 
@@ -325,8 +366,6 @@ Münchenstein
 165
 
 74
-
-Alters- und Pflegeheim Zum Park6
 
 Muttenz
 
@@ -340,23 +379,15 @@ Muttenz
 
 67
 
-18
-
-Pflegewohnungen Birshöhe und Seminarstrasse, SPITEX Muttenz
-
-Muttenz
-
-23
-
-4
-
 Gritt Seniorenzentrum Waldenburgertal
 
 Niederdorf
 
 140
 
-22
+26
+
+DREILINDEN, leben und wohnen im Alter7
 
 Oberwil
 
@@ -364,15 +395,11 @@ Oberwil
 
 28
 
-Zentrum Ergolz8
-
 Ormalingen
 
 107
 
 35
-
-Alters- und Pflegeheim Madle
 
 Pratteln
 
@@ -380,18 +407,33 @@ Pratteln
 
 14
 
-Alters- und Pflegeheim Naegelin-Stiftung9
-
 Pratteln
 
 59
 
 9
 
+Pratteln
+
+48
+
+24
+
+Alterszentrum Am Bachgraben2
+Adullam Spital und Pflegezentren
+
 3
 
-DREILINDEN, Leben und Wohnen im Alter
+Alters- und Pflegeheim Zum Park
+6
 
+8
+
+Zentrum Ergolz
+
+Alters- und Pflegeheim Madle
+Alters- und Pflegeheim Nägelin-Stiftung
+Senevita Sonnenpark AG
 1
 2
 3
@@ -402,29 +444,21 @@ DREILINDEN, Leben und Wohnen im Alter
 8
 9
 
-7
+9
 
-Fassung vom 15. März 2016 (GS 2016.008), rückwirkend in Kraft seit 1. Januar 2016.
-200 Betten in Betrieb.
+Fassung vom 19. Dezember 2017 (GS 2017.082), in Kraft seit 1. Januar 2018.
+216 Betten in Betrieb.
 Gemäss Leistungsvereinbarung mit Gemeinde Allschwil.
-Nach Umbau Ende 2016.
-Nimmt Betrieb 2018 auf.
-Umbau ca. Juni 2016 beendet.
+24 Betten Psychogeriatrie (ehemals Psychiatrie Baselland).
+Nimmt Betrieb 2019 auf.
+Durchmischte Abteilungen, Demenz nicht mehr separat.
 Theoretisch weitere 40 Betten als Demenzbetten nutzbar.
 105 Betten davon 45 Demenzbetten in Betrieb.
-Zwei Betten davon sind Entlastungs- und Ferienbetten.
-
-24
+Inkl. 2 Ferienbetten.
 
 2
 
-Anhang zu SGS 854.13, Stand 01.01.2016
-
-Senevita AG
-
-Pratteln
-
-48
+Anhang zu SGS 854.13, Stand 01.01.2018
 
 Alters- und Pflegeheim Moosmatt
 
@@ -450,7 +484,7 @@ Sissach
 
 24
 
-Stiftung Blumenrain
+Stiftung Blumenrain2
 
 Therwil
 
@@ -466,19 +500,21 @@ Thürnen
 
 13
 
-3294
+3278
 
-714
+809
 
 Total
 
 1
+2
 
 142 Betten in Betrieb.
+42 Demenzbetten ab 1. September 2018
 
 1
 
-Anhang zu SGS 854.13, Stand 01.01.2016
+Anhang zu SGS 854.13, Stand 01.01.2018
 
 Anhang II1
 Kliniken und Spitäler
@@ -497,7 +533,7 @@ Kantonsspital Baselland
 
 Bruderholz, Laufen, Liestal
 
-20
+10
 
 Arlesheim
 
@@ -512,7 +548,7 @@ Total
 1
 2
 
-Fassung vom 15. März 2016 (GS 2016.008), rückwirkend in Kraft seit 1. Januar 2016.
-Zwei Betten in Betrieb.
+Fassung vom 19. Dezember 2017 (GS 2017.082), in Kraft seit 1. Januar 2018.
+2 Betten in Betrieb.
 
-47
+37
