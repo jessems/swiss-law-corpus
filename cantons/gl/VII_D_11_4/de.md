@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII D/11/4"
 title: "Verordnung zum Strassenverkehrsrecht und zu den Strassenverkehrsabgaben"
 lang: "de"
-version: "2015-10-01"
-source: "https://www.lexfind.ch/tolv/34880/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/34882/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7028"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VII D/11/4
 Verordnung zum Strassenverkehrsrecht und zu den
 Strassenverkehrsabgaben *
-Vom 16. Dezember 1985 (Stand 1. Oktober 2015)
+Vom 16. Dezember 1985 (Stand 1. Januar 2018)
 
 Der Regierungsrat,
 gestützt auf das Einführungsgesetz vom 5. Mai 1985 zum Bundesgesetz
@@ -28,6 +28,9 @@ Strassenverkehrs- und Schifffahrtsamt
 
 Das Strassenverkehrs- und Schifffahrtsamt (Amt) ist die kantonale
 Strassenverkehrsbehörde.
+2
+Bei Ausnahmen für das Befahren von Waldstrassen bleiben die Zuständigkeiten gemäss Artikel 11 des Einführungsgesetzes zum Bundesgesetz über
+den Wald vorbehalten. *
 Art. 1b *
 
 Kantonspolizei als Ausnahmebewilligungsbehörde
@@ -54,7 +57,6 @@ Pauschale Besteuerung
 
 Bei Fahrzeugkategorien, für die eine Pauschalsteuer zu entrichten ist,
 deckt sich die Steuerperiode mit dem Kalenderjahr. Bei Beginn der Steuerpflicht vor dem 1. Juli ist die ganze, nachher die halbe Jahressteuer zu entrichten.
-
 1)
 2)
 
@@ -187,8 +189,7 @@ Kaution
 Ausländer, die ein Motorfahrzeug im Kanton Glarus immatrikulieren und
 noch keine Niederlassung besitzen, haben für den Bezug der Schilder eine
 Kaution zu entrichten. Diese wird bei einer Deponierung der Kontrollschilder
-oder bei der Erteilung der Niederlassung auf entsprechendes Gesuch hin
-zurückerstattet.
+oder bei der Erteilung der Niederlassung auf entsprechendes Gesuch hin zurückerstattet.
 Art. 13
 1
 
@@ -573,6 +574,16 @@ geändert
 
 SBE IX/7 376
 
+03.05.2015
+
+01.01.2018
+
+Art. 1a Abs. 2
+
+eingefügt
+
+SBE 2017 32
+
 15.09.2015
 
 01.10.2015
@@ -637,6 +648,16 @@ Art. 1a
 eingefügt
 
 SBE IX/7 376
+
+Art. 1a Abs. 2
+
+03.05.2015
+
+01.01.2018
+
+eingefügt
+
+SBE 2017 32
 
 Art. 1b
 
