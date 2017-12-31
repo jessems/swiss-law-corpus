@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "143.12"
 title: "Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion"
 lang: "de"
-version: "2016-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/143.12/versions/2076/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/143.12/versions/2097/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3164"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Dienstordnung<br>der Volkswirtschafts- und Gesundheitsdirektion
 
-Vom 15.12.2015 (Stand 01.01.2016)
+Vom 15.12.2015 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 8 des Verwaltungsorganisationsgesetzes vom 6. Juni 1983[^1] und § 6 des Dekrets vom 6. Juni 1983[^2] zum Verwaltungsorganisationsgesetz,
+gestützt auf § 20 Absatz 4 und § 24 des Gesetzes vom 28. September 2017[^1] über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), \*
 
 beschliesst:
 
@@ -33,16 +33,16 @@ beschliesst:
 
 ###### § 2 Gliederung
 
-<sup>1</sup> Die Direktion gliedert sich in folgende Dienststellen:
+<sup>1</sup> Die Gliederung der Direktion in Dienststellen richtet sich nach § 11 der Verordnung vom 19. Dezember 2017[^2] zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft. \*
 
-- a. Generalsekretariat;
-- b. Standortförderung Baselland;
-- c. Amt für Industrie, Gewerbe und Arbeit;
-- d. Amt für Geoinformation;
-- e. Amt für Wald beider Basel;
-- f. Landwirtschaftliches Zentrum Ebenrain;
-- g. Amt für Lebensmittelsicherheit und Veterinärwesen;
-- h. Amt für Gesundheit.
+- a. \* …
+- b. \* …
+- c. \* …
+- d. \* …
+- e. \* …
+- f. \* …
+- g. \* …
+- h. \* …
 
 ###### § 3 Führung
 
@@ -266,13 +266,33 @@ GS 2015.089
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 15.12.2015 | 01.01.2016 | Erlass | Erstfassung | GS 2015.089 |
+| 19.12.2017 | 01.01.2018 | Ingress | geändert | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1 | geändert | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. a. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. b. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. c. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. d. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. e. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. f. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. g. | aufgehoben | GS 2017.086 |
+| 19.12.2017 | 01.01.2018 | § 2 Abs. 1, Bst. h. | aufgehoben | GS 2017.086 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 15.12.2015 | 01.01.2016 | Erstfassung | GS 2015.089 |
+| Ingress | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
+| § 2 Abs. 1 | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
+| § 2 Abs. 1, Bst. a. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 2 Abs. 1, Bst. b. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 2 Abs. 1, Bst. c. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 2 Abs. 1, Bst. d. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 2 Abs. 1, Bst. e. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 2 Abs. 1, Bst. f. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 2 Abs. 1, Bst. g. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
+| § 2 Abs. 1, Bst. h. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
 
-[^1]: SGS 140, GS 28.436
-[^2]: SGS 140.1, GS 28.448
+[^1]: GS 2017.083, SGS 140
+[^2]: GS 2017.086, SGS 140.11
 [^3]: SR 916.401
