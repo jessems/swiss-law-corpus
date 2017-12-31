@@ -3,23 +3,23 @@ jurisdiction: "LU"
 number: "3"
 title: "Kantonale Bürgerrechtsverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/3/versions/2575/show_as_json"
+version: "2018-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/3/versions/3154/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10324"
 format: "lexwork"
 ---
 
 3
 
-Verordnung<br>zum Bürgerrechtsgesetz
+Kantonale Bürgerrechtsverordnung \*
 
-(kBüV)
+(KBüV)
 
-vom 09.05.1995 (Stand 01.01.2016)
+vom 09.05.1995 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 6 Absatz 3, 11 Absatz 2, 27 Absatz 3, 33 und 36 des Bürgerrechtsgesetzes vom 21. November 1994[^1] sowie auf § 148 des Stimmrechtsgesetzes vom 25. Oktober 1988[^2],
+gestützt auf die §§ 6 Absatz 3, 11 Absatz 2, 32 und 36 des Kantonalen Bürgerrechtsgesetzes (KBüG) vom 15. Mai 2017[^1] sowie auf § 148 des Stimmrechtsgesetzes vom 25. Oktober 1988[^2],
 
 auf Antrag des Justizdepartementes, \*
 
@@ -31,11 +31,11 @@ beschliesst:
 
 ###### § 1 \* Zuständigkeit
 
-<sup>1</sup> Sofern das Bürgerrechtsgesetz oder diese Verordnung und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für das Bürgerrechtswesen zuständige Stelle der Gemeinde der Gemeinderat.
+<sup>1</sup> Sofern das Kantonale Bürgerrechtsgesetz oder diese Verordnung und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für das Bürgerrechtswesen zuständige Stelle der Gemeinde der Gemeinderat. \*
 
 ###### § 2 Gesuchsunterlagen
 
-<sup>1</sup> Dem Gesuch um Einbürgerung nach § 11 des Bürgerrechtsgesetzes sind die erforderlichen Auszüge aus dem Schweizerischen Personenstandsregister, ein Auszug aus dem eidgenössischen Strafregister, ein Auszug aus dem Betreibungsregister der Wohnsitzgemeinde sowie der Ausweis über den Wohnsitz oder den Aufenthalt beizulegen. Ausländische Personen haben sich zu diesem Zweck vor der Gesuchseinreichung beim zuständigen Zivilstandsamt in das Schweizerische Personenstandsregister aufnehmen zu lassen. \*
+<sup>1</sup> Dem Gesuch um Einbürgerung nach § 11 des Kantonalen Bürgerrechtsgesetzes sind die erforderlichen Auszüge aus dem Schweizerischen Personenstandsregister, ein Auszug aus dem eidgenössischen Strafregister, ein Auszug aus dem Betreibungsregister der Wohnsitzgemeinde sowie der Ausweis über den Wohnsitz oder den Aufenthalt beizulegen. Ausländische Personen haben sich zu diesem Zweck vor der Gesuchseinreichung beim zuständigen Zivilstandsamt in das Schweizerische Personenstandsregister aufnehmen zu lassen. \*
 
 <sup>2</sup> Für Gesuchsteller und Gesuchstellerinnen der gleichen Familie genügt ein einziger Familienausweis. \*
 
@@ -77,7 +77,7 @@ beschliesst:
 
 <sup>1</sup> Sind die Gesuchsteller oder die Gesuchstellerinnen vor der Einbürgerung in mehr als einer Gemeinde Bürger, teilt ihnen die Gemeinde vor dem Einbürgerungsentscheid mit, dass jede Person höchstens zwei Bürgerrechte haben kann. \*
 
-<sup>2</sup> Sie gibt ihnen zugleich Gelegenheit, innert 30 Tagen den Nachweis zu erbringen, dass sie den Verzicht auf die überzähligen Bürgerrechte erklärt haben, und macht sie auf die Konsequenzen gemäss den §§ 16 und 20 des Bürgerrechtsgesetzes aufmerksam.
+<sup>2</sup> Sie gibt ihnen zugleich Gelegenheit, innert 30 Tagen den Nachweis zu erbringen, dass sie den Verzicht auf die überzähligen Bürgerrechte erklärt haben, und macht sie auf die Konsequenzen gemäss den §§ 14 und 27 des Kantonalen Bürgerrechtsgesetzes aufmerksam. \*
 
 <sup>3</sup> Verzichtet ein Gesuchsteller oder eine Gesuchstellerin bei der Einbürgerung in eine luzernische Gemeinde nicht nur auf die überzähligen, sondern auf weitere bisherige luzernische Bürgerrechte, so stellt der Gemeinderat der Einbürgerungsgemeinde zusammen mit dem Einbürgerungsentscheid auch den Verlust der betreffenden luzernischen Bürgerrechte fest und teilt diesen den betroffenen Heimatgemeinden mit. \*
 
@@ -85,7 +85,7 @@ beschliesst:
 
 ###### § 10 Rechtswirksamkeit der Einbürgerung
 
-<sup>1</sup> Haben die Gesuchsteller oder Gesuchstellerinnen mehr als ein ausserkantonales Bürgerrecht und weisen sie innert 30 Tagen nach der Einbürgerung nicht nach, dass sie den Verzicht auf die überzähligen ausserkantonalen Bürgerrechte erklärt haben, wird das erworbene luzernische Gemeindebürgerrecht nicht rechtskräftig (§ 16 Bürgerrechtsgesetz).
+<sup>1</sup> Haben die Gesuchsteller oder Gesuchstellerinnen mehr als ein ausserkantonales Bürgerrecht und weisen sie innert 30 Tagen nach der Einbürgerung nicht nach, dass sie den Verzicht auf die überzähligen ausserkantonalen Bürgerrechte erklärt haben, wird das erworbene luzernische Gemeindebürgerrecht nicht rechtskräftig (§ 14 Kantonales Bürgerrechtsgesetz). \*
 
 ###### § 11 Einbürgerung in einem andern Kanton
 
@@ -164,10 +164,14 @@ G 1995 147
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 09.05.1995 | 01.06.1995 | Erstfassung | G 1995 147 |
+| Erlasstitel | 22.08.2017 | 01.01.2018 | geändert | G 2017-090 |
 | Ingress | 19.12.2006 | 01.01.2007 | geändert | G 2006 466 |
+| Ingress | 22.08.2017 | 01.01.2018 | geändert | G 2017-090 |
 | § 1 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 1 Abs. 1 | 22.08.2017 | 01.01.2018 | geändert | G 2017-090 |
 | § 2 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | G 2006 466 |
 | § 2 Abs. 1 | 22.09.2015 | 01.01.2016 | geändert | G 2015 233 |
+| § 2 Abs. 1 | 22.08.2017 | 01.01.2018 | geändert | G 2017-090 |
 | § 2 Abs. 2 | 19.12.2006 | 01.01.2007 | geändert | G 2006 466 |
 | § 2 Abs. 3 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
 | § 2 Abs. 3 | 22.09.2015 | 01.01.2016 | geändert | G 2015 233 |
@@ -179,8 +183,10 @@ G 1995 147
 | § 8 | 19.12.2006 | 01.01.2007 | aufgehoben | G 2006 466 |
 | Titel 1.3 | 23.01.1998 | 01.03.1998 | geändert | G 1998 43 |
 | § 9 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 9 Abs. 2 | 22.08.2017 | 01.01.2018 | geändert | G 2017-090 |
 | § 9 Abs. 3 | 19.08.2008 | 01.08.2008 | geändert | G 2008 356 |
 | § 9 Abs. 4 | 19.08.2008 | 01.08.2008 | geändert | G 2008 356 |
+| § 10 Abs. 1 | 22.08.2017 | 01.01.2018 | geändert | G 2017-090 |
 | § 11 Abs. 1 | 19.08.2008 | 01.08.2008 | geändert | G 2008 356 |
 | § 11 Abs. 3 | 19.08.2008 | 01.08.2008 | geändert | G 2008 356 |
 | Titel 1.4 | 19.12.2006 | 01.01.2007 | aufgehoben | G 2006 466 |
@@ -222,6 +228,12 @@ G 1995 147
 | 19.08.2008 | 01.08.2008 | § 11 Abs. 3 | geändert | G 2008 356 |
 | 22.09.2015 | 01.01.2016 | § 2 Abs. 1 | geändert | G 2015 233 |
 | 22.09.2015 | 01.01.2016 | § 2 Abs. 3 | geändert | G 2015 233 |
+| 22.08.2017 | 01.01.2018 | Erlasstitel | geändert | G 2017-090 |
+| 22.08.2017 | 01.01.2018 | Ingress | geändert | G 2017-090 |
+| 22.08.2017 | 01.01.2018 | § 1 Abs. 1 | geändert | G 2017-090 |
+| 22.08.2017 | 01.01.2018 | § 2 Abs. 1 | geändert | G 2017-090 |
+| 22.08.2017 | 01.01.2018 | § 9 Abs. 2 | geändert | G 2017-090 |
+| 22.08.2017 | 01.01.2018 | § 10 Abs. 1 | geändert | G 2017-090 |
 
 [^1]: SRL Nr. 2. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
