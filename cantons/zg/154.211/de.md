@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.211"
 title: "Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/101964/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/101969/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19814"
 format: "pdf"
 ---
@@ -16,25 +16,28 @@ Kanton Zug
 Vollziehungsverordnung zum Gesetz über das
 Arbeitsverhältnis des Staatspersonals
 (Personalverordnung)
-Vom 12. Dezember 1994 (Stand 1. Januar 2016)
+Vom 12. Dezember 1994 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Zug,
-gestützt auf § 73 des Gesetzes über das Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 1. September 19941),
+gestützt auf § 73 des Gesetzes über das Arbeitsverhältnis des Staatsperso­
+nals (Personalgesetz) vom 1. September 19941),
 beschliesst:
 
 1. Allgemeine Bestimmungen
 § 1
-Öffentlich-rechtliches Arbeitsverhältnis
+Öffentlich­rechtliches Arbeitsverhältnis
 1
 Mitarbeiterinnen und Mitarbeiter, die im Sinne des Personalgesetzes und
-dieser Verordnung in einem öffentlich-rechtlichen Arbeitsverhältnis stehen,
+dieser Verordnung in einem öffentlich­rechtlichen Arbeitsverhältnis stehen,
 sind *
 a) * das Verwaltungspersonal einschliesslich der Landschreiberin, des
 Landschreibers;
 b) * das Lehrpersonal der kantonalen Schulen;
-c) * das Justizpersonal einschliesslich der vom Volk gewählten hauptamtlichen Richterinnen und Richter;
+c) * das Justizpersonal einschliesslich der vom Volk gewählten hauptamt­
+lichen Richterinnen und Richter;
 d) * die Datenschutzbeauftragte, der Datenschutzbeauftragte, deren bzw.
-dessen Stellvertretung sowie die Mitarbeiterinnen, Mitarbeiter der Datenschutzstelle;
+dessen Stellvertretung sowie die Mitarbeiterinnen, Mitarbeiter der Da­
+tenschutzstelle;
 e) * die Ombudsperson, deren Stellvertretung sowie die Mitarbeiterinnen
 und Mitarbeiter der Ombudsstelle;
 f) * Praktikantinnen und Praktikanten sowie Auditorinnen und Auditoren;
@@ -57,9 +60,12 @@ die personalrechtlichen Bestimmungen nur insoweit anwendbar, als es mit
 den entsprechenden spezialgesetzlichen Regelungen1) vereinbar ist. *
 3
 Beim Aushilfspersonal handelt es sich um Personen, die stellvertretend die
-Arbeit vorübergehend ausfallender Mitarbeiterinnen und Mitarbeiter übernehmen (z. B. bei Krankheit, Militärdienst, Beurlaubung). *
+Arbeit vorübergehend ausfallender Mitarbeiterinnen und Mitarbeiter über­
+nehmen (z. B. bei Krankheit, Militärdienst, Beurlaubung). *
 4
-Hilfskräfte sind Personen, die zur Erledigung eines vorübergehenden ausserordentlichen Arbeitsanfalls oder im Büroreinigungsdienst und dgl. befristet und/oder stundenweise angestellt sind. *
+Hilfskräfte sind Personen, die zur Erledigung eines vorübergehenden aus­
+serordentlichen Arbeitsanfalls oder im Büroreinigungsdienst und dgl. be­
+fristet und/oder stundenweise angestellt sind. *
 § 2
 Zivilrechtliches Arbeitsverhältnis
 1
@@ -80,39 +86,58 @@ Obergerichts bzw. des Verwaltungsgerichts.
 2
 Der Regierungsrat, das Obergericht und das Verwaltungsgericht können
 ihre gesetzlichen Zuständigkeiten an Direktionen sowie an die Ämter und
-Abteilungen gemäss Gesetz über die Organisation der Staatsverwaltung delegieren. Eine weitergehende Delegation ist nur mit dem Einverständnis des
+Abteilungen gemäss Gesetz über die Organisation der Staatsverwaltung de­
+legieren. Eine weitergehende Delegation ist nur mit dem Einverständnis des
 Regierungsrates, im Bereich der Justizverwaltung mit dem Einverständnis
-des Obergerichts bzw. des Verwaltungsgerichts zulässig.
-3
-Die Leiterinnen und Leiter der Ämter sind verantwortlich für die ordnungsgemässe Führung und Aufbewahrung der Personaldossiers ihrer Mitarbeiterinnen und Mitarbeiter. Für die Personaldossiers der Amtsleiterinnen
-und Amtsleiter ist die zuständige Direktionsvorsteherin bzw. der zuständige
-Direktionsvorsteher verantwortlich. Die Verantwortlichen können die damit
-zusammenhängenden Aufgaben delegieren. *
+des Obergerichts bzw. des Verwaltungsgerichts zulässig.3) 4) *
 
 1)
 2)
+3)
+
+4)
 
 2
 
 vgl. BGS 161.1, 162.1, 157.1, 156.1
 SR 220
+Delegation an die Direktionen und die Staatskanzlei für individuelle Personalgeschäfte
+(§ 2 Abs. 1 und 2 der Delegationsverordnung (DelV) vom 28. November 2017, BGS
+153.3). Davon ausgenommene Personalkategorien in § 2 Abs. 2 und 3 der Delegationsver­
+ordnung (DelV).
+Delegation an die Direktionen und die Staatskanzlei für Beförderungen im Rahmen der
+Richtlinien des Regierungsrats. Keine Delegation ausserordentlicher Gehaltserhöhungen
+und Zuwendungen. Keine Delegation bei der Anstellung und Entlassung bei den Amtsleite­
+rinnen und Amtsleitern sowie bei den Mitgliedern der Kindes­ und Erwachsenenschutzbe­
+hörde (§ 2 Abs. 2 der Delegationsverordnung (DelV) vom 28. November 2017, BGS
+153.3).
 
 154.211
-4
+3
 
+Die Leiterinnen und Leiter der Ämter sind verantwortlich für die ord­
+nungsgemässe Führung und Aufbewahrung der Personaldossiers ihrer Mit­
+arbeiterinnen und Mitarbeiter. Für die Personaldossiers der Amtsleiterinnen
+und Amtsleiter ist die zuständige Direktionsvorsteherin bzw. der zuständige
+Direktionsvorsteher verantwortlich. Die Verantwortlichen können die da­
+mit zusammenhängenden Aufgaben delegieren. *
+4
 Die zuständigen Stellen führen die Personaldossiers nach den Vorgaben
-und Grundsätzen der Verordnung über die Aktenführung 1). Die Dossiers
-werden entweder unter Verwendung des hierfür vom Personalamt zur Verfügung gestellten Systems vollständig elektronisch oder vollständig physisch
-geführt. *
+und Grundsätzen der Verordnung über die Aktenführung1). Die Dossiers
+werden entweder unter Verwendung des hierfür vom Personalamt zur Ver­
+fügung gestellten Systems vollständig elektronisch oder vollständig phy­
+sisch geführt. *
 5
-Das Personalamt führt eine Datensammlung mit Kopien der ihm zugestellten gehaltsrelevanten Personalakten. *
+Das Personalamt führt eine Datensammlung mit Kopien der ihm zugestell­
+ten gehaltsrelevanten Personalakten. *
 § 3a *
 Koordination
 1
 Der Regierungsrat erlässt Weisungen, die für den rechtsgleichen Vollzug
 des Personalrechts nötig sind. *
 2
-Die Direktionen, die Staatskanzlei und die Ämter treffen die personalrelevanten Entscheide nach Rücksprache mit dem Personalamt. Es sind dies
+Die Direktionen, die Staatskanzlei und die Ämter treffen die personalrele­
+vanten Entscheide nach Rücksprache mit dem Personalamt. Es sind dies
 insbesondere *
 a) * Festlegung der Anstellungsbedingungen und Besoldungseinreihungen;
 b) * Beförderungen;
@@ -124,17 +149,17 @@ Von der Pflicht zur Rücksprache ausgenommen sind personalrelevante
 Entscheide im Bereich der Justizverwaltung, der Datenschutzstelle sowie
 der Ombudsstelle. *
 3
-Stellt das Personalamt im Einzelfall fest, dass personalrechtliche Bestimmungen verletzt oder nicht einheitlich angewendet werden, versucht es, eine
-Einigung zu erzielen. Gelingt dies nicht, erstattet das Personalamt der Finanzdirektion Bericht. Die Finanzdirektion legt das Geschäft dem Regierungsrat zum Entscheid vor. Zudem entscheidet der Regierungsrat in Fragen
+Stellt das Personalamt im Einzelfall fest, dass personalrechtliche Bestim­
+mungen verletzt oder nicht einheitlich angewendet werden, versucht es, eine
+Einigung zu erzielen. Gelingt dies nicht, erstattet das Personalamt der Fi­
+nanzdirektion Bericht. Die Finanzdirektion legt das Geschäft dem Regie­
+rungsrat zum Entscheid vor. Zudem entscheidet der Regierungsrat in Fragen
 grundsätzlicher personalrechtlicher Bedeutung. *
 4
 Das Personalamt führt ein Personalhandbuch sowie eine Sammlung der
-wichtigsten personalrechtlichen Entscheide und berichtet der Finanzdirektion zuhanden des Regierungsrats regelmässig über die Einhaltung und die
+wichtigsten personalrechtlichen Entscheide und berichtet der Finanzdirekti­
+on zuhanden des Regierungsrats regelmässig über die Einhaltung und die
 einheitliche Anwendung der personalrechtlichen Bestimmungen. *
-5
-Um eine einheitliche Anwendung des Personalrechts zu überprüfen, kann
-das Personalamt kantonale Personal-Datensammlungen auswerten, namentlich im zentralen Personalinformationssystem.
-
 1)
 
 BGS 152.42
@@ -142,6 +167,11 @@ BGS 152.42
 3
 
 154.211
+5
+
+Um eine einheitliche Anwendung des Personalrechts zu überprüfen, kann
+das Personalamt kantonale Personal­Datensammlungen auswerten, nament­
+lich im zentralen Personalinformationssystem.
 § 3b *
 Aufgaben des Personalamts
 1
@@ -155,23 +185,34 @@ sicher, namentlich durch die Koordination der Praxis zwischen den
 Direktionen und die Abgabe von Empfehlungen;
 c) betreibt das zentrale Personalinformationssystem sowie die zentrale
 Lohnverarbeitung;
-d) plant und entwickelt in Zusammenarbeit mit weiteren Stellen organisatorische, administrative und technische Hilfsmittel für die Personalführung und -förderung;
+d) plant und entwickelt in Zusammenarbeit mit weiteren Stellen organi­
+satorische, administrative und technische Hilfsmittel für die Personal­
+führung und ­förderung;
 e) begutachtet Fragen aus den einzelnen Arbeitsverhältnissen und nimmt
 mittels Mitberichten in personalrechtlichen Rechtsmittelverfahren
 Stellung;
 f)
-plant und organisiert die zentrale Weiterbildung, führt Schulungsmassnahmen durch oder gibt sie Dritten in Auftrag;
-g) koordiniert und überwacht die Ausbildung von kaufmännischen Lernenden, unterstützt die Berufsbildenden in allen anderen Lehrberufen
+plant und organisiert die zentrale Weiterbildung, führt Schulungs­
+massnahmen durch oder gibt sie Dritten in Auftrag;
+g) koordiniert und überwacht die Ausbildung von kaufmännischen Ler­
+nenden, unterstützt die Berufsbildenden in allen anderen Lehrberufen
 sowie bei Praktika und berät die Direktionen bei der Schaffung neuer
 Lehrstellen und Praktikumsplätze;
 h) sorgt für die angemessene Information und Instruktion der Ämter und
 des Personals über personelle Angelegenheiten;
 i)
-berät und unterstützt im Einvernehmen mit den beteiligten Direktionen die Ämter und das Personal in personellen Angelegenheiten;
+berät und unterstützt im Einvernehmen mit den beteiligten Direktio­
+nen die Ämter und das Personal in personellen Angelegenheiten;
 j)
-ist im Sinne einer verwaltungsinternen Koordinationspflicht verantwortlich für die Verwirklichung der tatsächlichen und rechtlichen
+ist im Sinne einer verwaltungsinternen Koordinationspflicht verant­
+wortlich für die Verwirklichung der tatsächlichen und rechtlichen
 Gleichstellung von Frau und Mann im Personalbereich;
-k) erledigt weitere ihm vom Regierungsrat oder der Finanzdirektion zugewiesene Aufgaben im Personalbereich.
+k) erledigt weitere ihm vom Regierungsrat oder der Finanzdirektion zu­
+gewiesene Aufgaben im Personalbereich.
+
+4
+
+154.211
 § 4
 Vorbehaltenes und ergänzendes Recht
 1
@@ -179,58 +220,70 @@ Vom Personalgesetz oder dieser Verordnung abweichende Vorschriften
 oder vertragliche Regelungen dürfen nur erlassen werden, wenn besondere
 Verhältnisse dies erfordern. *
 2
-Vorbehalten bleiben abweichende oder ergänzende Vorschriften bzw. Regelungen für: *
+Vorbehalten bleiben abweichende oder ergänzende Vorschriften bzw. Re­
+gelungen für: *
 a) * bestimmte Personalkategorien (z. B. Polizei, Lehrpersonen);
-4
-
-154.211
-b) * bestimmte Arbeitsverhältnisse (z. B. Ausbildungs- und Praktikumsverhältnisse, Aushilfen oder Hilfskräfte);
+b) * bestimmte Arbeitsverhältnisse (z. B. Ausbildungs­ und Praktikums­
+verhältnisse, Aushilfen oder Hilfskräfte);
 c) * bestimmte Sachbereiche (z. B. Regelung der Arbeitszeit).
 3
-Soweit dem Personalgesetz und dieser Verordnung sowie darauf gestützten
-weiteren Erlassen für Fragen, zu deren Entscheidung es notwendigerweise
-eines Rechtssatzes bedarf, keine Regelung entnommen werden kann (echte
-Lücken), sind die Bestimmungen des Zivilrechts sinngemäss anwendbar.
+Soweit dem Personalgesetz und dieser Verordnung sowie darauf gestütz­
+ten weiteren Erlassen für Fragen, zu deren Entscheidung es notwendiger­
+weise eines Rechtssatzes bedarf, keine Regelung entnommen werden kann
+(echte Lücken), sind die Bestimmungen des Zivilrechts sinngemäss an­
+wendbar.
 
 2. Begründung des Arbeitsverhältnisses
 § 5
 Personalgewinnung *
 1
-Offene Stellen sind in der Regel zur freien Bewerbung über das Personalamt in den geeigneten Medien veröffentlichen zu lassen. Sind geeignete Bewerberinnen und Bewerber bekannt, so kann auf eine öffentliche Ausschreibung verzichtet werden und die Anstellung auf dem Berufungswege erfolgen. *
+Offene Stellen sind in der Regel zur freien Bewerbung über das Personal­
+amt in den geeigneten Medien veröffentlichen zu lassen. Sind geeignete Be­
+werberinnen und Bewerber bekannt, so kann auf eine öffentliche Ausschrei­
+bung verzichtet werden und die Anstellung auf dem Berufungswege erfol­
+gen. *
 2
 Stellenausschreibungen und Personalwerbung sind so zu gestalten, dass sie
 sich an beide Geschlechter richten.
 3
 Der Beizug externer Beratungsstellen für die Personalbeschaffung liegt bis
-zu einem Kostendach von 2000 Franken in der Verantwortung der jeweiligen Direktion. Weitergehende Kosten bedürfen der Zustimmung der Finanzdirektion. *
+zu einem Kostendach von 2000 Franken in der Verantwortung der jeweili­
+gen Direktion. Weitergehende Kosten bedürfen der Zustimmung der Fi­
+nanzdirektion. *
 § 6
 Teilzeitbeschäftigung
 1
-Die Ämter und Abteilungen prüfen vor der Besetzung einer Stelle, ob diese auch durch mehrere Mitarbeiterinnen und Mitarbeiter im Teilzeitpensum
+Die Ämter und Abteilungen prüfen vor der Besetzung einer Stelle, ob die­
+se auch durch mehrere Mitarbeiterinnen und Mitarbeiter im Teilzeitpensum
 besetzt werden kann. *
 2
 Steht der Besetzung einer offenen Stelle durch mehrere Mitarbeiterinnen
-und Mitarbeiter im Teilzeitpensum nichts entgegen, so ist bei der Stellenausschreibung darauf hinzuweisen.
+und Mitarbeiter im Teilzeitpensum nichts entgegen, so ist bei der Stellen­
+ausschreibung darauf hinzuweisen.
+5
+
+154.211
 3
+
 Mitarbeiterinnen und Mitarbeitern, die sich eine Stelle teilen, ist wenn
 möglich ein gemeinsamer Arbeitsplatz zuzuweisen.
 § 7
 Arztzeugnis und Eignungstest
 1
-Die Anstellung kann vom Ergebnis einer ärztlichen Untersuchung sowie von Eignungstests abhängig gemacht werden. Die Kosten trägt der
+Die Anstellung kann vom Ergebnis einer ärztlichen Untersuchung so­
+wie von Eignungstests abhängig gemacht werden. Die Kosten trägt der
 Kanton. *
-
-5
-
-154.211
 § 8
 Probezeit
 1
-Die Verlängerung der Probezeit bis zu 6 Monaten kann entweder vertraglich vereinbart oder nach Anhörung der Betroffenen von der zuständigen
-Stelle spätestens 2 Wochen vor Ablauf der gesetzlichen Probezeit angeordnet werden. *
+Die Verlängerung der Probezeit bis zu 6 Monaten kann entweder vertrag­
+lich vereinbart oder nach Anhörung der Betroffenen von der zuständigen
+Stelle spätestens 2 Wochen vor Ablauf der gesetzlichen Probezeit angeord­
+net werden. *
 2
 Die Festsetzung der Probezeit auf über 3 Monate bzw. die Verlängerung
-der Probezeit bei befristeten Arbeitsverhältnissen ist nur bei mindestens einjähriger Vertragsdauer möglich. *
+der Probezeit bei befristeten Arbeitsverhältnissen ist nur bei mindestens ein­
+jähriger Vertragsdauer möglich. *
 3
 Bei einem Stellenwechsel innerhalb der Kantonsverwaltung kann auf die
 Ansetzung einer Probezeit verzichtet werden. *
@@ -239,16 +292,27 @@ Ansetzung einer Probezeit verzichtet werden. *
 § 9
 Kündigung seitens der Mitarbeiterin/des Mitarbeiters
 1
-Die Kündigung ist der vorgesetzten Stelle schriftlich einzureichen. Adressatin der Kündigung ist die für die Kündigung seitens des Kantons zuständige Stelle. *
+Die Kündigung ist der vorgesetzten Stelle schriftlich einzureichen. Adres­
+satin der Kündigung ist die für die Kündigung seitens des Kantons zuständi­
+ge Stelle. *
 2
-Arbeitszeugnisse werden von der unmittelbar vorgesetzten Stelle ausgestellt und von der für die Anstellung der betreffenden Mitarbeiterin bzw. des
+Arbeitszeugnisse werden von der unmittelbar vorgesetzten Stelle ausge­
+stellt und von der für die Anstellung der betreffenden Mitarbeiterin bzw. des
 betreffenden Mitarbeiters zuständigen Stelle unterschrieben. *
 3
-Mitarbeiterinnen und Mitarbeiter, die gemäss den Bestimmungen des Personalgesetzes von ihrem Recht auf vorzeitigen Altersrücktritt Gebrauch machen, haben diese Erklärung unter Einhaltung der Kündigungsfrist und des
-Kündigungstermins der vorgesetzten Stelle zuhanden der zuständigen Direktion schriftlich einzureichen. *
+Mitarbeiterinnen und Mitarbeiter, die gemäss den Bestimmungen des Per­
+sonalgesetzes von ihrem Recht auf vorzeitigen Altersrücktritt Gebrauch ma­
+chen, haben diese Erklärung unter Einhaltung der Kündigungsfrist und des
+Kündigungstermins der vorgesetzten Stelle zuhanden der zuständigen Di­
+rektion schriftlich einzureichen. *
 4
 Die Länge der Kündigungsfrist richtet sich nach der im Zeitpunkt der
-Kündigung oder der Mitteilung des vorzeitigen Altersrücktritts massgeblichen Frist. *
+Kündigung oder der Mitteilung des vorzeitigen Altersrücktritts massgebli­
+chen Frist. *
+
+6
+
+154.211
 § 10
 Kündigung seitens des Kantons
 1
@@ -258,18 +322,16 @@ informiert werden und Gelegenheit zur Stellungnahme erhalten.
 …*
 3
 …*
-
-6
-
-154.211
 § 10a *
 Vorsorgliche Massnahmen
 1
 Die für die Kündigung zuständige Stelle kann vorsorgliche Massnahmen
 anordnen.
 2
-Unaufschiebbare vorsorgliche Massnahmen können durch alle vorgesetzten Stellen angeordnet werden. Die Anordnung ist unverzüglich der in Abs.
-1 genannten Stelle zur Genehmigung vorzulegen, die auch über die Weiterausrichtung, Kürzung oder den Entzug des Lohns entscheidet.
+Unaufschiebbare vorsorgliche Massnahmen können durch alle vorgesetz­
+ten Stellen angeordnet werden. Die Anordnung ist unverzüglich der in Abs.
+1 genannten Stelle zur Genehmigung vorzulegen, die auch über die Weiter­
+ausrichtung, Kürzung oder den Entzug des Lohns entscheidet.
 § 10b *
 Aufgeschobener Altersrücktritt
 1
@@ -278,53 +340,56 @@ Funktion ist nach Erreichen der Altersgrenze in der Regel nur im Rahmen
 einer aufgeschobenen Pensionierung, das heisst nur bei vollständigem oder
 teilweisem Aufschub des Bezugs der Altersleistungen, möglich.
 2
-Die Mitarbeiterin oder der Mitarbeiter hat der vorgesetzten Stelle mindestens sechs Monate vor Erreichen der Altersgrenze mitzuteilen, dass und unter welchen Bedingungen sie bzw. er gewillt ist, die Pensionierung aufzuschieben.
+Die Mitarbeiterin oder der Mitarbeiter hat der vorgesetzten Stelle mindes­
+tens sechs Monate vor Erreichen der Altersgrenze mitzuteilen, dass und un­
+ter welchen Bedingungen sie bzw. er gewillt ist, die Pensionierung aufzu­
+schieben.
 3
-Die Weiterbeschäftigung nach Erreichen der Altersgrenze erfolgt im Rahmen eines befristeten Arbeitsverhältnisses und nach den hierfür geltenden
-Bestimmungen. Im Hinblick auf die Ausrichtung der Treue- und Erfahrungszulage und des Dienstaltersgeschenks, sind zur Berechnung der
-massgebenden Dienstjahre die Dienstzeiten vor und nach Erreichen der Altersgrenze zusammenzuzählen. Bei einer Wiederaufnahme der Tätigkeit im
-Rahmen eines Arbeitsverhältnisses als Aushilfe oder Hilfskraft nach ordentlicher Pensionierung wird weder die Treue- und Erfahrungszulage noch ein
+Die Weiterbeschäftigung nach Erreichen der Altersgrenze erfolgt im Rah­
+men eines befristeten Arbeitsverhältnisses und nach den hierfür geltenden
+Bestimmungen. Im Hinblick auf die Ausrichtung der Treue­ und Erfah­
+rungszulage und des Dienstaltersgeschenks, sind zur Berechnung der
+massgebenden Dienstjahre die Dienstzeiten vor und nach Erreichen der Al­
+tersgrenze zusammenzuzählen. Bei einer Wiederaufnahme der Tätigkeit im
+Rahmen eines Arbeitsverhältnisses als Aushilfe oder Hilfskraft nach ordent­
+licher Pensionierung wird weder die Treue­ und Erfahrungszulage noch ein
 allfälliges Dienstaltersgeschenk ausgerichtet.
 
+7
+
+154.211
 4. Pflichten und Rechte
 4.1. Allgemeines
 § 11
 Amtsgeheimnis
 1
-Bestehen Zweifel, ob an einer Tatsache ein öffentliches oder ein schützenswertes privates Geheimhaltungsinteresse besteht, so wird bis zum Entscheid durch die zuständige Direktion das Bestehen eines Amtsgeheimnisses vermutet. *
-
-7
-
-154.211
+Bestehen Zweifel, ob an einer Tatsache ein öffentliches oder ein schüt­
+zenswertes privates Geheimhaltungsinteresse besteht, so wird bis zum Ent­
+scheid durch die zuständige Direktion das Bestehen eines Amtsgeheimnis­
+ses vermutet. *
 § 12
 Ausstandspflicht
 1
 Bezüglich der Ausstandsgründe gelten die einschlägigen Vorschriften des
-Verwaltungsrechtspflegegesetzes1) und der Geschäftsordnung des Regierungsrats2). *
+Verwaltungsrechtspflegegesetzes 1) und der Geschäftsordnung des Regie­
+rungsrats2). *
 2
-Mitarbeiterinnen und Mitarbeiter, die nach diesen Vorschriften zum Ausstand verpflichtet sind, haben dies der vorgesetzten Stelle zu melden. In
+Mitarbeiterinnen und Mitarbeiter, die nach diesen Vorschriften zum Aus­
+stand verpflichtet sind, haben dies der vorgesetzten Stelle zu melden. In
 Zweifelsfällen entscheidet die zuständige Direktion.
 3
-Die Ausstandspflicht der Rechtspflegeorgane regelt die Schweizerische Zivilprozessordnung3), die Schweizerische Strafprozessordnung4), das Gerichtsorganisationsgesetz5) und das Verwaltungsrechtspflegegesetz6). *
+Die Ausstandspflicht der Rechtspflegeorgane regelt die Schweizerische
+Zivilprozessordnung3), die Schweizerische Strafprozessordnung 4), das Ge­
+richtsorganisationsgesetz5) und das Verwaltungsrechtspflegegesetz6). *
 § 13
 Stellvertretung
 1
-Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, sich bei Abwesenheit nach den Weisungen der vorgesetzten Stelle gegenseitig zu vertreten.
-Daraus entsteht kein Anspruch auf Entschädigung. Vorbehalten bleiben abweichende Beschlüsse des Regierungsrats im Einzelfall bei längerfristigen
-Absenzen (z. B. langdauernde Krankheit oder Dienstleistung, Mutterschaftsurlaub). *
-§ 13a *
-Telearbeit
-1
-Mit Genehmigung der Leiterin bzw. des Leiters des Amts können Mitarbeiterinnen und Mitarbeiter ihre Arbeitsleistung in Form von Telearbeit erbringen. Weder besteht ein Rechtsanspruch auf Telearbeit noch kann diese
-angeordnet werden.
-2
-Telearbeit liegt vor, wenn Mitarbeiterinnen und Mitarbeiter ihre Arbeitsleistung regelmässig ganz oder teilweise an einem auswärtigen, mit der
-kantonalen Informatikstruktur vernetzten Arbeitsort erbringen.
-3
-Nicht als Telearbeit gelten der gelegentliche Fernzugriff auf die Informatiksysteme und das Datennetz der Kantonsverwaltung sowie Tätigkeiten,
-die sporadisch ausserhalb des ordentlichen Arbeitsplatzes ausgeführt werden.
-4
-Das Personalamt regelt das Weitere.
+Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, sich bei Abwesen­
+heit nach den Weisungen der vorgesetzten Stelle gegenseitig zu vertreten.
+Daraus entsteht kein Anspruch auf Entschädigung. Vorbehalten bleiben ab­
+weichende Beschlüsse des Regierungsrats im Einzelfall bei längerfristigen
+Absenzen (z. B. langdauernde Krankheit oder Dienstleistung, Mutter­
+schaftsurlaub). *
 
 1)
 2)
@@ -343,6 +408,24 @@ BGS 161.1
 BGS 162.1
 
 154.211
+§ 13a *
+Telearbeit
+1
+Mit Genehmigung der Leiterin bzw. des Leiters des Amts können Mitar­
+beiterinnen und Mitarbeiter ihre Arbeitsleistung in Form von Telearbeit er­
+bringen. Weder besteht ein Rechtsanspruch auf Telearbeit noch kann diese
+angeordnet werden.
+2
+Telearbeit liegt vor, wenn Mitarbeiterinnen und Mitarbeiter ihre Arbeits­
+leistung regelmässig ganz oder teilweise an einem auswärtigen, mit der
+kantonalen Informatikstruktur vernetzten Arbeitsort erbringen.
+3
+Nicht als Telearbeit gelten der gelegentliche Fernzugriff auf die Informa­
+tiksysteme und das Datennetz der Kantonsverwaltung sowie Tätigkeiten,
+die sporadisch ausserhalb des ordentlichen Arbeitsplatzes ausgeführt wer­
+den.
+4
+Das Personalamt regelt das Weitere.
 § 14 *
 
 …
@@ -351,7 +434,8 @@ BGS 162.1
 Öffentliches Nebenamt
 1
 Als öffentliches Nebenamt gilt:
-a) eine entgeltliche oder unentgeltliche Tätigkeit als Mitglied eines Parlaments, einer Exekutive, eines Gerichts oder einer Kommission der
+a) eine entgeltliche oder unentgeltliche Tätigkeit als Mitglied eines Par­
+laments, einer Exekutive, eines Gerichts oder einer Kommission der
 Eidgenossenschaft, eines Kantons, einer Gemeinde oder einer anderen
 Körperschaft des öffentlichen Rechts;
 b) die freiwillige Dienstleistung (Dienstleistung nach Erreichen des
@@ -359,9 +443,10 @@ Höchstalters für die Feuerwehrpflicht, Dienstleistung trotz Vorliegens
 eines Befreiungsgrunds) in einer Feuerwehr.
 2
 Nicht als öffentliches Nebenamt gilt die bewilligungspflichtige Tätigkeit
-als Mitglied einer Kommission oder einer Arbeitsgruppe sowie als Organ eines öffentlichen oder gemischtwirtschaftlichen Unternehmens, welche zum
-Aufgabenbereich einer Stelle gehört bzw. einen direkten Bezug zur Arbeit
-in der Kantonsverwaltung hat.
+als Mitglied einer Kommission oder einer Arbeitsgruppe sowie als Organ
+eines öffentlichen oder gemischtwirtschaftlichen Unternehmens, welche
+zum Aufgabenbereich einer Stelle gehört bzw. einen direkten Bezug zur
+Arbeit in der Kantonsverwaltung hat.
 3
 Die Bewilligung zur Ausübung eines öffentlichen Nebenamts ist vor der
 Kandidatur oder im Falle der Berufung vor der Annahme des Amts bei der
@@ -373,35 +458,42 @@ Ausnützung der Jahresarbeitszeit erfolgen. Soweit dies nicht möglich ist,
 besteht Anspruch auf bezahlten Urlaub von höchstens 12 Arbeitstagen pro
 Jahr. Über die Gewährung des Urlaubs in diesem Rahmen entscheidet die
 zuständige Stelle.
-§ 14b *
-Nebenerwerb
-1
-Als Nebenerwerb gilt eine üblicherweise besoldete Tätigkeit, die ausserhalb des bestehenden Arbeitsverhältnisses mit dem Kanton stattfindet, unabhängig von deren Umfang. Der Nebenerwerb kann wirtschaftlicher, politischer oder ideeller Natur sein.
-2
-Nebenerwerbstätigkeiten von Mitarbeiterinnen und Mitarbeitern, welche
-mit einem Beschäftigungsumfang von unter 50 % angestellt sind, gelten als
-bewilligt, sofern nicht die Bewilligung innert 20 Arbeitstagen seit der Meldung schriftlich verweigert wird.
-
 9
 
 154.211
+§ 14b *
+Nebenerwerb
+1
+Als Nebenerwerb gilt eine üblicherweise besoldete Tätigkeit, die ausser­
+halb des bestehenden Arbeitsverhältnisses mit dem Kanton stattfindet, un­
+abhängig von deren Umfang. Der Nebenerwerb kann wirtschaftlicher, poli­
+tischer oder ideeller Natur sein.
+2
+Nebenerwerbstätigkeiten von Mitarbeiterinnen und Mitarbeitern, welche
+mit einem Beschäftigungsumfang von unter 50 % angestellt sind, gelten als
+bewilligt, sofern nicht die Bewilligung innert 20 Arbeitstagen seit der Mel­
+dung schriftlich verweigert wird.
 § 15
 Bewilligung von öffentlichen Nebenämtern und Nebenerwerb *
 1
-Wird die dienstliche Aufgabenerfüllung durch die Ausübung eines öffentlichen Nebenamts oder einer Nebenerwerbstätigkeit nicht beeinträchtigt, so
+Wird die dienstliche Aufgabenerfüllung durch die Ausübung eines öffent­
+lichen Nebenamts oder einer Nebenerwerbstätigkeit nicht beeinträchtigt, so
 besteht Anspruch auf eine entsprechende Bewilligung. *
 2
 Besteht eine Beeinträchtigung der dienstlichen Aufgabenerfüllung nur in
-zeitlicher Hinsicht, so kann die Bewilligung von einer Reduktion des Beschäftigungsgrads abhängig gemacht werden. *
+zeitlicher Hinsicht, so kann die Bewilligung von einer Reduktion des Be­
+schäftigungsgrads abhängig gemacht werden. *
 3
 Die Bewilligung kann unter Bedingungen und Auflagen erteilt werden. Sie
-kann zurückgezogen werden, wenn die Voraussetzungen der Bewilligungserteilung nicht mehr erfüllt sind.
+kann zurückgezogen werden, wenn die Voraussetzungen der Bewilligungs­
+erteilung nicht mehr erfüllt sind.
 4
 …*
 5
 …*
 6
-Die Direktionen sorgen dafür, dass über die in ihrem Bereich erteilten Bewilligungen ein Verzeichnis geführt wird. *
+Die Direktionen sorgen dafür, dass über die in ihrem Bereich erteilten Be­
+willigungen ein Verzeichnis geführt wird. *
 § 16
 Meldepflicht
 1
@@ -410,50 +502,56 @@ Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, den Eintritt und die
 des Gehaltes sowie der Zulagen, Entschädigungen und Vergütungen aller
 Art Einfluss haben, unaufgefordert dem Personalamt zu melden.
 2
-Öffentliche Nebenämter und Nebenerwerbstätigkeiten sind bei der Anstellung offen zu legen und von den Mitarbeiterinnen und Mitarbeitern während der Anstellung unaufgefordert der zuständigen Stelle zwecks Bewilligung zu melden. *
-3
-In besonderen Fällen, namentlich bei Lehrpersonen und beim Reinigungspersonal mit einem Beschäftigungsumfang von weniger als 50 %, können
-die Direktionen von der unaufgeforderten Pflicht zur Meldung von
-Nebenerwerbstätigkeiten absehen und eine periodische Meldepflicht einführen. *
-§ 17
-Urheberrecht
-1
-Werden von Mitarbeiterinnen und Mitarbeitern in Erfüllung ihrer dienstlichen Obliegenheiten Werke mit wissenschaftlichem, kulturellem oder technischem Inhalt geschaffen (z. B. Abhandlungen, Gutachten, Pläne, Computerprogramme), so stehen die Urheberrechte, insbesondere die Verwendungsbefugnisse, ausschliesslich dem Kanton zu. *
+Öffentliche Nebenämter und Nebenerwerbstätigkeiten sind bei der Anstel­
+lung offen zu legen und von den Mitarbeiterinnen und Mitarbeitern wäh­
+rend der Anstellung unaufgefordert der zuständigen Stelle zwecks Bewilli­
+gung zu melden. *
 
 10
 
 154.211
+3
+
+In besonderen Fällen, namentlich bei Lehrpersonen und beim Reinigungs­
+personal mit einem Beschäftigungsumfang von weniger als 50 %, können
+die Direktionen von der unaufgeforderten Pflicht zur Meldung von
+Nebenerwerbstätigkeiten absehen und eine periodische Meldepflicht einfüh­
+ren. *
+§ 17
+Urheberrecht
+1
+Werden von Mitarbeiterinnen und Mitarbeitern in Erfüllung ihrer dienstli­
+chen Obliegenheiten Werke mit wissenschaftlichem, kulturellem oder tech­
+nischem Inhalt geschaffen (z. B. Abhandlungen, Gutachten, Pläne, Compu­
+terprogramme), so stehen die Urheberrechte, insbesondere die Verwen­
+dungsbefugnisse, ausschliesslich dem Kanton zu. *
+
 4.1a. Meldung von Missständen, Korruptionsprävention *
 § 17a *
 Meldung von Missständen
 1
-Mitarbeiterinnen und Mitarbeiter können Missstände im Sinne von § 28 bis
+Mitarbeiterinnen und Mitarbeiter können Missstände im Sinne von § 28bis
 Personalgesetz1) der Ombudsstelle des Kantons Zug melden.
 2
-Soweit diese Verordnung keine abweichenden Regelungen enthält, sind für
-das Verfahren zur Meldung von Missständen die Bestimmungen über das
-Verfahren im Gesetz über die Ombudsstelle2) sinngemäss anwendbar.
+Soweit diese Verordnung keine abweichenden Regelungen enthält, sind
+für das Verfahren zur Meldung von Missständen die Bestimmungen über
+das Verfahren im Gesetz über die Ombudsstelle2) sinngemäss anwendbar.
 § 17b *
 Aufgaben der Meldestelle
 1
 Die Ombudsstelle klärt die meldenden Mitarbeiterinnen und Mitarbeiter
-über das Verfahren sowie über ihre Rechte und Pflichten bzw. die möglichen Konsequenzen einer treuwidrigen Meldung auf.
+über das Verfahren sowie über ihre Rechte und Pflichten bzw. die mögli­
+chen Konsequenzen einer treuwidrigen Meldung auf.
 2
 Erachtet die Ombudsstelle die Anordnung einer Massnahme als geboten,
 so informiert sie die unmittelbar vorgesetzte oder eine andere übergeordnete
-Stelle der vom Missstand betroffenen Verwaltungs-, Gerichts- oder kantonalen Schulabteilung bzw. das zuständige Organ der vom Missstand betroffenen Anstalt über die Meldung.
+Stelle der vom Missstand betroffenen Verwaltungs­, Gerichts­ oder kanto­
+nalen Schulabteilung bzw. das zuständige Organ der vom Missstand betrof­
+fenen Anstalt über die Meldung.
 3
-Wenn keine überwiegenden privaten oder öffentlichen Interessen entgegenstehen, erteilt die Ombudsstelle der meldenden Mitarbeiterin oder dem
+Wenn keine überwiegenden privaten oder öffentlichen Interessen entge­
+genstehen, erteilt die Ombudsstelle der meldenden Mitarbeiterin oder dem
 meldenden Mitarbeiter Auskunft über die Erledigung der Meldung.
-§ 17c *
-Mitwirkung der Aufgabenträger
-1
-Die vorgesetzten Stellen der vom Missstand betroffenen Verwaltungs-, Gerichts- oder kantonalen Schuleinheit bzw. das zuständige Organ der betroffenen kantonalen Anstalt informieren die Ombudsstelle sowohl über beabsichtigte als auch über umgesetzte Massnahmen.
-§ 17d *
-Geschenkannahmeverbot
-1
-Als Geschenke und Vorteile gelten geldwerte Zuwendungen wie Sach- und
-Geldleistungen, Einladungen zum Essen oder zu Veranstaltungen, Vergütungen oder Rabatte usw.
 
 1)
 2)
@@ -464,18 +562,37 @@ BGS 156.1
 11
 
 154.211
+§ 17c *
+Mitwirkung der Aufgabenträger
+1
+Die vorgesetzten Stellen der vom Missstand betroffenen Verwaltungs­,
+Gerichts­ oder kantonalen Schuleinheit bzw. das zuständige Organ der
+betroffenen kantonalen Anstalt informieren die Ombudsstelle sowohl über
+beabsichtigte als auch über umgesetzte Massnahmen.
+§ 17d *
+Geschenkannahmeverbot
+1
+Als Geschenke und Vorteile gelten geldwerte Zuwendungen wie Sach­
+und Geldleistungen, Einladungen zum Essen oder zu Veranstaltungen, Ver­
+gütungen oder Rabatte usw.
 2
-
-Ein Geschenk oder Vorteil von geringem Wert liegt vor und darf angenommen werden, wenn:
-a) der Wert des Geschenks oder Vorteils nicht mehr als 150 Franken beträgt, wobei mehrere Geschenke von der gleichen Geberin bzw. dem
-gleichen Geber innerhalb eines Jahres zur Bestimmung des Werts zusammenzuzählen sind; und
-b) das Geschenk oder der Vorteil nicht geeignet ist, einen Beschaffungsoder Entscheid-Prozess zu beeinflussen; und
+Ein Geschenk oder Vorteil von geringem Wert liegt vor und darf ange­
+nommen werden, wenn:
+a) der Wert des Geschenks oder Vorteils nicht mehr als 150 Franken be­
+trägt, wobei mehrere Geschenke von der gleichen Geberin bzw. dem
+gleichen Geber innerhalb eines Jahres zur Bestimmung des Werts zu­
+sammenzuzählen sind; und
+b) das Geschenk oder der Vorteil nicht geeignet ist, einen Beschaffungs­
+oder Entscheid­Prozess zu beeinflussen; und
 c) das Geschenk oder der Vorteil eine erbrachte Dienstleistung honoriert
-oder Ausdruck einer allgemeinen Wertschätzung des Kantons oder seiner Vertreterin bzw. seines Vertreters ist.
+oder Ausdruck einer allgemeinen Wertschätzung des Kantons oder
+seiner Vertreterin bzw. seines Vertreters ist.
 3
-Bestehen Zweifel, ob ein Geschenk von geringem Wert vorliegt, entscheidet die vorgesetzte Stelle über die Zulässigkeit der Annahme.
+Bestehen Zweifel, ob ein Geschenk von geringem Wert vorliegt, entschei­
+det die vorgesetzte Stelle über die Zulässigkeit der Annahme.
 4
-Die Direktionen bzw. das Ober- oder Verwaltungsgericht können das Geschenkannahmeverbot für einzelne Ämter oder Abteilungen weiter
+Die Direktionen bzw. das Ober­ oder Verwaltungsgericht können das Ge­
+schenkannahmeverbot für einzelne Ämter oder Abteilungen weiter
 einschränken.
 
 4.2. Lohn und lohnähnliche Vergütungen
@@ -483,30 +600,36 @@ einschränken.
 Auszahlung
 1
 Die Auszahlung von Löhnen und lohnähnlichen Entschädigungen erfolgt
-auf Bank- oder Postcheckkonti. Barauszahlung ist nur ausnahmsweise beim
+auf Bank­ oder Postcheckkonti. Barauszahlung ist nur ausnahmsweise beim
 Vorliegen besonderer Umstände zulässig.
+
+12
+
+154.211
 § 19
 Dienstaltersgeschenk
 1
 Bei Beendigung des Arbeitsverhältnisses zwischen dem 30. und dem 35.
 Dienstjahr wird das zweite Dienstaltersgeschenk anteilsmässig zu je einem
-Fünftel pro vollendetes oder mindestens zur Hälfte erfülltes Dienstjahr ausgerichtet.
+Fünftel pro vollendetes oder mindestens zur Hälfte erfülltes Dienstjahr aus­
+gerichtet.
 2
 Wird die Hälfte des Dienstaltersgeschenks als Urlaub bezogen, so beträgt
-dieser 11 Arbeitstage. Massgebend für die Anrechnung der Stundenzahl dieser 11 Arbeitstage ist der Durchschnitt aus der Anzahl der täglichen Sollstunden während der letzten fünf Dienstjahre einschliesslich des Monats des
-Dienstjubiläums. Der Urlaub ist in der Regel spätestens im auf die Entstehung des Anspruchs folgenden Kalenderjahr zu beziehen. Beim Vorliegen
+dieser 11 Arbeitstage. Massgebend für die Anrechnung der Stundenzahl die­
+ser 11 Arbeitstage ist der Durchschnitt aus der Anzahl der täglichen Soll­
+stunden während der letzten fünf Dienstjahre einschliesslich des Monats des
+Dienstjubiläums. Der Urlaub ist in der Regel spätestens im auf die Entste­
+hung des Anspruchs folgenden Kalenderjahr zu beziehen. Beim Vorliegen
 besonderer Gründe kann die zuständige Direktion Ausnahmen bewilligen. *
-
-12
-
-154.211
 § 20
 Entgelt für ausserordentliche Inanspruchnahme
 1
 Mitarbeiterinnen und Mitarbeiter, die funktionsgemäss mit einer gewissen
-Regelmässigkeit während der arbeitsfreien Zeit eingesetzt werden oder deren Dienst mit besonderen Belastungen verbunden ist, haben, sofern diese
-Beanspruchung nicht mit dem Gehalt abgegolten ist, Anspruch auf besondere Entschädigungen und Zulagen (z. B. Belastungs-, Pikett-, Nacht- und
-Sonntagsdienst-, Schichtdienstzulagen). *
+Regelmässigkeit während der arbeitsfreien Zeit eingesetzt werden oder de­
+ren Dienst mit besonderen Belastungen verbunden ist, haben, sofern diese
+Beanspruchung nicht mit dem Gehalt abgegolten ist, Anspruch auf besonde­
+re Entschädigungen und Zulagen (z. B. Belastungs­, Pikett­, Nacht­ und
+Sonntagsdienst­, Schichtdienstzulagen). *
 2
 Der Regierungsrat regelt das Nähere.
 § 21 *
@@ -516,10 +639,14 @@ Der Regierungsrat regelt das Nähere.
 § 22
 Vergütungen durch Dritte
 1
-Honorare und Entschädigungen Dritter für Leistungen, die zum dienstlichen Aufgabenbereich gehören, namentlich für Tätigkeiten gemäss § 14a
+Honorare und Entschädigungen Dritter für Leistungen, die zum dienstli­
+chen Aufgabenbereich gehören, namentlich für Tätigkeiten gemäss § 14a
 Abs. 2, fallen in die Staatskasse. *
 2
-Vorbehalten bleiben anderslautende gesetzliche Vorschriften oder Verfügungen der Direktionen, z. B. für den Fall, dass die Leistungen ausnahmsweise ausserhalb der Arbeitszeiten erbracht werden. Diese bedürfen der Zustimmung der Finanzdirektion. *
+Vorbehalten bleiben anderslautende gesetzliche Vorschriften oder Verfü­
+gungen der Direktionen, z. B. für den Fall, dass die Leistungen ausnahms­
+weise ausserhalb der Arbeitszeiten erbracht werden. Diese bedürfen der Zu­
+stimmung der Finanzdirektion. *
 
 4.3. Spesenersatz
 § 23 *
@@ -529,7 +656,9 @@ Vorbehalten bleiben anderslautende gesetzliche Vorschriften oder Verfügungen de
 § 24 *
 
 …
+13
 
+154.211
 § 25 *
 
 …
@@ -542,60 +671,63 @@ Vorbehalten bleiben anderslautende gesetzliche Vorschriften oder Verfügungen de
 
 …
 
-13
-
-154.211
 § 28
-Fort- und Weiterbildungskosten
+Fort­ und Weiterbildungskosten
 1
-Soweit die Mitarbeiterinnen und Mitarbeiter zur beruflichen Fort- und
-Weiterbildung bzw. zur Aus- und Zusatzbildung durch Teilnahme an bestimmten Veranstaltungen (Kurse, Seminare, Tagungen zur Fachausbildung,
-Führungsschulung oder zum Erfahrungsaustausch) verpflichtet werden,
-trägt der Kanton die Kosten. *
+Soweit die Mitarbeiterinnen und Mitarbeiter zur beruflichen Fort­ und
+Weiterbildung bzw. zur Aus­ und Zusatzbildung durch Teilnahme an be­
+stimmten Veranstaltungen (Kurse, Seminare, Tagungen zur Fachausbil­
+dung, Führungsschulung oder zum Erfahrungsaustausch) verpflichtet wer­
+den, trägt der Kanton die Kosten. *
 2
-An die Kosten der freiwilligen Fort- und Weiterbildung bzw. Zusatzbildung kann ein Beitrag bewilligt werden, sofern die Fort- und Weiterbildung
+An die Kosten der freiwilligen Fort­ und Weiterbildung bzw. Zusatzbil­
+dung kann ein Beitrag bewilligt werden, sofern die Fort­ und Weiterbildung
 bzw. Zusatzbildung im Interesse des Kantons liegt. Die Beitragsleistung
 kann für den Fall, dass das Arbeitsverhältnis innerhalb einer bestimmten
 Frist nach Beendigung der Weiterbildung seitens der Mitarbeiterin oder des
-Mitarbeiters gekündigt wird, unter dem Vorbehalt der Rückerstattung bewilligt werden. *
+Mitarbeiters gekündigt wird, unter dem Vorbehalt der Rückerstattung be­
+willigt werden. *
 3
 …*
 4
 Die Voraussetzungen und den Umfang der Kostenbeteiligung des Kantons
-sowie der Rückerstattungsverpflichtung der Mitarbeiterinnen und Mitarbeiter legt der Regierungsrat in einem separaten Reglement1) fest. *
+sowie der Rückerstattungsverpflichtung der Mitarbeiterinnen und Mitarbei­
+ter legt der Regierungsrat in einem separaten Reglement1) fest. *
 
 4.4. Rechnungsstellung
 § 29
 Frist
 1
 Besondere Entschädigungen wie Zulagen, sofern es sich nicht um feste
-und regelmässig ausbezahlte Entschädigungen handelt, ferner die Entschädigungen für Überstundenarbeit sowie die Spesenentschädigungen sind mit
+und regelmässig ausbezahlte Entschädigungen handelt, ferner die Entschä­
+digungen für Überstundenarbeit sowie die Spesenentschädigungen sind mit
 detaillierter Abrechnung in der Regel vierteljährlich, spätestens jedoch am
 15. Januar für das vorausgegangene Kalenderjahr geltend zu machen. *
-§ 29a *
-Rechtsschutz
-1
-Gewähren die Direktionen den Mitarbeiterinnen und Mitarbeitern Rechtsschutz nach § 56bis Personalgesetz2), so haben diese Anspruch auf:
-a) Deckung bzw. Übernahme der Anwaltskosten für eine Rechtsvertreterin oder einen Rechtsvertreter nach freier Wahl bis zu einem Stundenansatz von maximal 300 Franken.
 
 1)
 
-2)
-
 14
 
-Reglement über die Weiter- oder Zusatzbildung sowie den Studienurlaub des Staatspersonals; BGS 154.215
-BGS 154.21
+Reglement über die Weiter­ oder Zusatzbildung sowie den Studienurlaub des Staatsperso­
+nals; BGS 154.215
 
 154.211
-b)
-
-Ersatz der ihrer Rechtsvertreterin oder ihrem Rechtsvertreter entstandenen Barauslagen (bezahlte Gerichtskosten, Reisespesen, Porto und
+§ 29a *
+Rechtsschutz
+1
+Gewähren die Direktionen den Mitarbeiterinnen und Mitarbeitern Rechts­
+schutz nach § 56bis Personalgesetz2), so haben diese Anspruch auf:
+a) Deckung bzw. Übernahme der Anwaltskosten für eine Rechtsvertrete­
+rin oder einen Rechtsvertreter nach freier Wahl bis zu einem Stunden­
+ansatz von maximal 300 Franken.
+b) Ersatz der ihrer Rechtsvertreterin oder ihrem Rechtsvertreter entstan­
+denen Barauslagen (bezahlte Gerichtskosten, Reisespesen, Porto und
 Telefonauslagen, Fotokopien etc.). Der Ersatz notwendiger Auslagen
 kann von der Rechtsvertreterin oder dem Rechtsvertreter pauschal mit
 3 % des Honorars, höchstens 1000 Franken, berechnet werden.
-c) Übernahme der ihnen auferlegten Gerichts- und Parteikosten;
-d) Übernahme der ihnen auferlegten Prozessentschädigung an die Gegenpartei;
+c) Übernahme der ihnen auferlegten Gerichts­ und Parteikosten;
+d) Übernahme der ihnen auferlegten Prozessentschädigung an die Ge­
+genpartei;
 e) Übernahme der Kosten für das Inkasso der ihnen aus dem Rechtsfall
 zustehenden Forderungen;
 f)
@@ -603,11 +735,15 @@ f)
 Untersuchungshaft;
 g) Übernahme der Kosten für das Mediationsverfahren bis zu einem
 Stundenansatz von maximal 300 Franken.
-h) Ersatz der der Mediatorin oder dem Mediator entstandenen Barauslagen. Der Ersatz notwendiger Auslagen kann von der Mediatorin oder
-dem Mediator pauschal mit 3 % des Honorars, höchstens 1000 Franken, berechnet werden.
+h) Ersatz der der Mediatorin oder dem Mediator entstandenen Barausla­
+gen. Der Ersatz notwendiger Auslagen kann von der Mediatorin oder
+dem Mediator pauschal mit 3 % des Honorars, höchstens 1000 Fran­
+ken, berechnet werden.
 2
-Ergibt das Verfahren, dass die Mitarbeiterin bzw. der Mitarbeiter die Amtspflichten vorsätzlich verletzt hat, so hat sie bzw. er die übernommenen
-Kosten vollumfänglich zurückzuerstatten. Hat sie bzw. er grobfahrlässig gehandelt, so hat sie bzw. er die übernommenen Kosten in einem dem Grad
+Ergibt das Verfahren, dass die Mitarbeiterin bzw. der Mitarbeiter die
+Amtspflichten vorsätzlich verletzt hat, so hat sie bzw. er die übernommenen
+Kosten vollumfänglich zurückzuerstatten. Hat sie bzw. er grobfahrlässig ge­
+handelt, so hat sie bzw. er die übernommenen Kosten in einem dem Grad
 des Verschuldens entsprechenden Verhältnis zurückzuerstatten.
 
 4.5. Ferien und Urlaub
@@ -623,6 +759,13 @@ des Verschuldens entsprechenden Verhältnis zurückzuerstatten.
 
 …
 
+2)
+
+BGS 154.21
+
+15
+
+154.211
 § 33 *
 
 …
@@ -631,9 +774,6 @@ des Verschuldens entsprechenden Verhältnis zurückzuerstatten.
 
 …
 
-15
-
-154.211
 4.6. Verhinderung an der Arbeitsleistung
 § 35 *
 
@@ -647,7 +787,7 @@ des Verschuldens entsprechenden Verhältnis zurückzuerstatten.
 
 …
 
-4.7. Schluss- und Übergangsbestimmungen
+4.7. Schluss­ und Übergangsbestimmungen
 § 38
 Inkrafttreten
 1
@@ -657,7 +797,8 @@ Aufhebung bisherigen Rechts
 1
 Mit dem Inkrafttreten dieser Verordnung werden alle widersprechenden
 Vorschriften aufgehoben, insbesondere die Vollziehungsverordnung zum
-Gesetz über das Dienstverhältnis und die Besoldung der hauptamtlichen Beamten und Angestellten (Personalverordnung) vom 4. April 19671).
+Gesetz über das Dienstverhältnis und die Besoldung der hauptamtlichen Be­
+amten und Angestellten (Personalverordnung) vom 4. April 19671).
 § 40
 
 2)
@@ -680,7 +821,7 @@ erledigte Übergangsbestimmung
 
 154.211
 
-Änderungstabelle - Nach Beschluss
+Änderungstabelle ­ Nach Beschluss
 Beschluss
 12.12.1994
 26.11.1996
@@ -1117,6 +1258,7 @@ Beschluss
 07.07.2015
 07.07.2015
 25.08.2015
+28.11.2017
 
 Inkrafttreten
 18.07.2015
@@ -1153,6 +1295,7 @@ Inkrafttreten
 18.07.2015
 18.07.2015
 01.01.2016
+01.01.2018
 
 Element
 § 10b
@@ -1189,6 +1332,7 @@ Titel 4.1a.
 § 41
 § 42
 § 32
+§ 3 Abs. 2
 
 Änderung
 eingefügt
@@ -1225,6 +1369,7 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 
 GS Fundstelle
 GS 2015/033
@@ -1261,12 +1406,13 @@ GS 2015/033
 GS 2015/033
 GS 2015/033
 GS 2015/055
+GS 2017/075
 
 19
 
 154.211
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle ­ Nach Artikel
 Element
 Erlass
 § 1 Abs. 1
@@ -1284,6 +1430,7 @@ Erlass
 § 2 Abs. 1
 § 2 Abs. 2
 § 2 Abs. 3
+§ 3 Abs. 2
 § 3 Abs. 3
 § 3 Abs. 4
 § 3 Abs. 5
@@ -1303,7 +1450,6 @@ Erlass
 § 4 Abs. 1
 § 4 Abs. 2
 § 4 Abs. 2, a)
-§ 4 Abs. 2, b)
 
 20
 
@@ -1324,6 +1470,7 @@ Beschluss
 07.07.2015
 07.07.2015
 07.07.2015
+28.11.2017
 07.07.2015
 07.07.2015
 07.07.2015
@@ -1338,7 +1485,6 @@ Beschluss
 07.07.2015
 06.01.2004
 06.01.2004
-07.07.2015
 07.07.2015
 07.07.2015
 07.07.2015
@@ -1362,6 +1508,7 @@ Inkrafttreten
 18.07.2015
 18.07.2015
 18.07.2015
+01.01.2018
 18.07.2015
 18.07.2015
 18.07.2015
@@ -1376,7 +1523,6 @@ Inkrafttreten
 18.07.2015
 01.01.2004
 01.01.2004
-18.07.2015
 18.07.2015
 18.07.2015
 18.07.2015
@@ -1400,6 +1546,7 @@ eingefügt
 geändert
 aufgehoben
 aufgehoben
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1419,7 +1566,6 @@ eingefügt
 geändert
 geändert
 eingefügt
-eingefügt
 
 GS Fundstelle
 GS 24, 591
@@ -1438,6 +1584,7 @@ GS 2015/033
 GS 2015/033
 GS 2015/033
 GS 2015/033
+GS 2017/075
 GS 2015/033
 GS 2015/033
 GS 2015/033
@@ -1457,10 +1604,10 @@ GS 2015/033
 GS 2015/033
 GS 2015/033
 GS 2015/033
-GS 2015/033
 
 154.211
 Element
+§ 4 Abs. 2, b)
 § 4 Abs. 2, c)
 §5
 § 5 Abs. 1
@@ -1499,9 +1646,9 @@ Element
 Titel 4.1a.
 § 17a
 § 17b
-§ 17c
 
 Beschluss
+07.07.2015
 07.07.2015
 07.07.2015
 07.07.2015
@@ -1540,9 +1687,9 @@ Beschluss
 07.07.2015
 07.07.2015
 07.07.2015
-07.07.2015
 
 Inkrafttreten
+18.07.2015
 18.07.2015
 18.07.2015
 18.07.2015
@@ -1581,37 +1728,37 @@ Inkrafttreten
 18.07.2015
 18.07.2015
 18.07.2015
-18.07.2015
 
 Änderung
 eingefügt
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
 eingefügt
 Titel geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -1619,12 +1766,12 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-eingefügt
 eingefügt
 eingefügt
 eingefügt
 
 GS Fundstelle
+GS 2015/033
 GS 2015/033
 GS 2015/033
 GS 2015/033
@@ -1663,12 +1810,12 @@ GS 2015/033
 GS 2015/033
 GS 2015/033
 GS 2015/033
-GS 2015/033
 
 21
 
 154.211
 Element
+§ 17c
 § 17d
 § 19 Abs. 2
 § 20 Abs. 1
@@ -1710,6 +1857,7 @@ Beschluss
 07.07.2015
 07.07.2015
 07.07.2015
+07.07.2015
 26.11.1996
 04.10.2011
 07.07.2015
@@ -1743,6 +1891,7 @@ Beschluss
 07.07.2015
 
 Inkrafttreten
+18.07.2015
 18.07.2015
 18.07.2015
 18.07.2015
@@ -1780,6 +1929,7 @@ Inkrafttreten
 
 Änderung
 eingefügt
+eingefügt
 geändert
 geändert
 totalrevidiert
@@ -1815,6 +1965,7 @@ aufgehoben
 aufgehoben
 
 GS Fundstelle
+GS 2015/033
 GS 2015/033
 GS 2015/033
 GS 2015/033
