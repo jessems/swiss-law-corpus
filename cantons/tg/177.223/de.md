@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.223"
 title: "Verordnung des Regierungsrates zur Besoldungsverordnung"
 lang: "de"
-version: "2017-02-01"
-source: "https://www.lexfind.ch/tolv/90955/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/90956/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18323"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zur
 Besoldungsverordnung
-vom 21. September 1999 (Stand 1. Februar 2017)
+vom 21. September 1999 (Stand 1. Januar 2018)
 
 1. Vollzug der Allgemeinen Bestimmungen der
 Besoldungsverordnung
@@ -124,11 +124,12 @@ abgeschlossen ist. Dasselbe gilt für Beförderungen, sofern nicht betriebliche 
 einen anderen Zeitpunkt erfordern. *
 § 8
 Lohnerhöhungen
-1 Lohnerhöhnungen setzen gute Leistungen voraus.
-2 Als sehr gut oder gut gelten Leistungen, die mit den Prädikaten «A» und «B» beurteilt werden.
+1 Lohnerhöhungen setzen sehr gute oder gute Leistungen voraus. *
+2 Als sehr gut oder gut gelten Leistungen, die mit den Prädikaten «A» (mit oder ohne
+Zusatzprädikat «A+») oder «B» beurteilt werden. *
 3 Der Aufstieg in die Leistungszone IV und Lohnerhöhungen in dieser Zone setzen
-sehr gute Leistungen, welche mit dem Prädikat «A» beurteilt werden, voraus. *
-4 Als Beförderung gilt, wenn Mitarbeiterinnen oder Mitarbeiter in eine höher eingereihte Funktion eingewiesen werden. *
+sehr gute Leistungen voraus, welche mit dem Prädikat «A» (mit oder ohne Zusatzprädikat «A+») beurteilt werden. *
+
 1)
 
 177.22
@@ -138,6 +139,9 @@ sehr gute Leistungen, welche mit dem Prädikat «A» beurteilt werden, voraus. *
 177.223
 
 Besoldungsverordnung (RRV BesVO)
+
+Als Beförderung gilt, wenn Mitarbeiterinnen oder Mitarbeiter in eine höher eingereihte Funktion eingewiesen werden. *
+4
 
 § 9
 Lohnsenkungen
@@ -165,8 +169,6 @@ Paritätische Begutachtungskommission
 1 Die Kommission setzt sich aus drei Kantons- und drei Personalvertreterinnen oder
 -vertretern zusammen, welche vom Regierungsrat auf Amtsdauer gewählt werden.
 2 Die Wahl der Personalvertretung erfolgt auf Vorschlag des Dachverbandes der Personalverbände. *
-3 Der Vorsitz, welcher gleichmässig zwischen Kantons- und Personalvertretung
-wechselt, wird vom Regierungsrat für jeweils zwei Jahre bestimmt; im übrigen kon stituiert die Kommission sich selbst.
 
 4
 
@@ -174,11 +176,13 @@ Besoldungsverordnung (RRV BesVO)
 
 177.223
 
-Die Kommission fasst ihre Beschlüsse mit einfachem Mehr; bei Stimmengleichheit
+Der Vorsitz, welcher gleichmässig zwischen Kantons- und Personalvertretung
+wechselt, wird vom Regierungsrat für jeweils zwei Jahre bestimmt; im übrigen kon stituiert die Kommission sich selbst.
+4 Die Kommission fasst ihre Beschlüsse mit einfachem Mehr; bei Stimmengleichheit
 ist eine zweite Sitzung durchzuführen. Dabei zählt die Stimme der vorsitzenden Person doppelt.
 5 Das Personalamt führt das Aktuariat, bereitet die Geschäfte vor und wirkt beratend
 mit.
-4
+3
 
 § 12
 Aufgaben, Verfahren
@@ -987,6 +991,9 @@ Erlass
 § 2 Abs. 2
 §3
 § 7 Abs. 3
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 3
 § 8 Abs. 3
 § 8 Abs. 4
 § 9 Abs. 5
@@ -1016,9 +1023,6 @@ Titel 1.2.4.
 § 39a
 § 39a Abs. 3
 § 40
-§ 41 Abs. 2
-§ 43 Abs. 2
-§ 47 Abs. 1, 1.
 
 Beschluss
 21.09.1999
@@ -1032,7 +1036,10 @@ Beschluss
 12.01.2016
 25.05.2004
 25.09.2012
+15.03.2016
+15.03.2016
 09.11.1999
+15.03.2016
 25.09.2012
 05.12.2000
 25.05.2004
@@ -1061,9 +1068,6 @@ Beschluss
 28.06.2005
 10.01.2017
 28.06.2005
-18.11.2008
-25.05.2004
-27.11.2007
 
 Inkrafttreten
 01.01.2000
@@ -1077,7 +1081,10 @@ Inkrafttreten
 01.06.2016
 01.06.2004
 01.01.2013
+01.01.2018
+01.01.2018
 01.01.2000
+01.01.2018
 01.01.2013
 01.01.2001
 01.06.2004
@@ -1106,9 +1113,6 @@ Inkrafttreten
 01.07.2005
 01.02.2017
 01.07.2005
-01.01.2009
-01.06.2004
-01.01.2008
 
 Änderung
 Erstfassung
@@ -1129,29 +1133,29 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
 geändert
 geändert
 geändert
 eingefügt
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
 geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
+aufgehoben
 geändert
-eingefügt
+aufgehoben
 aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
 geändert
 
 Amtsblatt
@@ -1166,7 +1170,10 @@ ABl. 39/1999
 2/2016
 21/2004
 40/2012
+11/2016
+11/2016
 45/1999
+11/2016
 40/2012
 49/2000
 21/2004
@@ -1195,14 +1202,14 @@ ABl. 39/1999
 26/2005
 2/2017
 26/2005
-47/2008
-21/2004
-48/2007
 
 25
 
 177.223
 Element
+§ 41 Abs. 2
+§ 43 Abs. 2
+§ 47 Abs. 1, 1.
 § 47 Abs. 1, 2.
 § 47 Abs. 1, 3.
 § 47 Abs. 2
@@ -1245,15 +1252,15 @@ Titel 2.
 § 81
 § 82 Abs. 2
 § 83 Abs. 1
-§ 83 Abs. 2
-§ 83 Abs. 2
-§ 83 Abs. 3
 
 26
 
 Besoldungsverordnung (RRV BesVO)
 
 Beschluss
+18.11.2008
+25.05.2004
+27.11.2007
 27.11.2007
 27.11.2007
 16.01.2006
@@ -1296,11 +1303,11 @@ Beschluss
 12.01.2016
 23.11.2010
 12.01.2016
-23.11.2010
-12.01.2016
-05.12.2000
 
 Inkrafttreten
+01.01.2009
+01.06.2004
+01.01.2008
 01.01.2008
 01.01.2008
 01.01.2006
@@ -1343,11 +1350,11 @@ Inkrafttreten
 01.06.2016
 01.01.2011
 01.06.2016
-01.01.2011
-01.06.2016
-01.01.2001
 
 Änderung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1389,11 +1396,11 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
-geändert
-geändert
-geändert
 
 Amtsblatt
+47/2008
+21/2004
+48/2007
 48/2007
 48/2007
 3/2006
@@ -1436,15 +1443,15 @@ Amtsblatt
 2/2016
 47/2010
 2/2016
-47/2010
-2/2016
-49/2000
 
 177.223
 
 Besoldungsverordnung (RRV BesVO)
 
 Element
+§ 83 Abs. 2
+§ 83 Abs. 2
+§ 83 Abs. 3
 § 83 Abs. 3
 § 84
 § 85
@@ -1458,6 +1465,9 @@ Element
 Anhang 1
 
 Beschluss
+23.11.2010
+12.01.2016
+05.12.2000
 12.01.2016
 12.01.2016
 12.01.2016
@@ -1471,6 +1481,9 @@ Beschluss
 12.01.2016
 
 Inkrafttreten
+01.01.2011
+01.06.2016
+01.01.2001
 01.06.2016
 01.06.2016
 01.06.2016
@@ -1484,6 +1497,9 @@ Inkrafttreten
 01.06.2016
 
 Änderung
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1497,6 +1513,9 @@ eingefügt
 Inhalt geändert
 
 Amtsblatt
+47/2010
+2/2016
+49/2000
 2/2016
 2/2016
 2/2016
