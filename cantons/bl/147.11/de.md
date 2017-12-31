@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "147.11"
 title: "Dienstordnung der Landeskanzlei"
 lang: "de"
-version: "2015-03-03"
-source: "https://bl.clex.ch/api/de/texts_of_law/147.11/versions/2082/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/147.11/versions/2101/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3074"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Dienstordnung<br>der Landeskanzlei
 
-Vom 03.03.2015 (Stand 03.03.2015)
+Vom 03.03.2015 (Stand 01.01.2018)
 
 Der Landschreiber des Kantons Basel-Landschaft,
 
-gestützt auf § 10 Absatz 1 des Dekrets vom 6. Juni 1983[^1] zum Verwaltungsorganisationsgesetz,
+gestützt auf § 15 Absatz 1 des Gesetzes vom 28. September 2017[^1] über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), \*
 
 erlässt folgende Dienstordnung der Landeskanzlei:
 
@@ -91,13 +91,15 @@ GS 2015.012
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 03.03.2015 | 03.03.2015 | Erlass | Erstfassung | GS 2015.012 |
+| 19.12.2017 | 01.01.2018 | Ingress | geändert | GS 2017.086 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 03.03.2015 | 03.03.2015 | Erstfassung | GS 2015.012 |
+| Ingress | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
 
-[^1]: SGS 140.1, GS 28.448
+[^1]: GS 2017.083, SGS 140
 [^2]: GS 27.820, SGS 120
 [^3]: GS 37.1185, SGS 162.11
