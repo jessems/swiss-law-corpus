@@ -3,249 +3,238 @@ jurisdiction: "FR"
 number: "121.1"
 title: "Grossratsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/19531/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/19539/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4520"
 format: "pdf"
 ---
 
 121.1
 Grossratsgesetz (GRG)
-vom 6. September 2006
+vom 06.09.2006 (Fassung in Kraft getreten am 01.01.2018)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Verfassung des Kantons Freiburg vom 16. Mai 2004 (KV),
 insbesondere die Artikel 85 ff.;
-nach Einsicht in den Bericht des Büros des Grossen Rates vom 15. Mai
-2006;
+nach Einsicht in den Bericht des Büros des Grossen Rates vom 15. Mai 2006;
 nach Einsicht in die Stellungnahme des Staatsrats vom 2. Mai 2006;
 auf Antrag des Büros,
 
 beschliesst:
-1. TITEL
+1
+
 Allgemeine Bestimmungen
+
 Art. 1
-
 Gegenstand und Geltungsbereich
-
-1 Dieses Gesetz regelt die Organisation und die Arbeitsweise des Grossen
-
-Rates.
-2 Es legt ferner die Zuständigkeiten des Grossen Rates fest und regelt die
-Beziehungen zu den übrigen Behörden, soweit diese Fragen nicht in der
-Verfassung oder in der Spezialgesetzgebung geregelt werden.
-3 Die Zusammensetzung und die Wahl des Grossen Rates sowie die
-Wählbarkeitsvoraussetzungen und die Unvereinbarkeiten werden in der
-Verfassung und in der Gesetzgebung über die Ausübung der politischen
-Rechte geregelt.
+1
+Dieses Gesetz regelt die Organisation und die Arbeitsweise des Grossen Rates.
+2
+Es legt ferner die Zuständigkeiten des Grossen Rates fest und regelt die Beziehungen zu den übrigen Behörden, soweit diese Fragen nicht in der Verfassung oder in der Spezialgesetzgebung geregelt werden.
+3
+Die Zusammensetzung und die Wahl des Grossen Rates sowie die Wählbarkeitsvoraussetzungen und die Unvereinbarkeiten werden in der Verfassung
+und in der Gesetzgebung über die Ausübung der politischen Rechte geregelt.
 Art. 2
 Begriffe
-1 «Präsidentin» bzw. «Präsident» bezeichnet die Person, die im
-betreffenden Moment tatsächlich diese Funktion ausübt.
-2 Die Mitglieder des Grossen Rates können auch mit «Grossrätin» und
+1
+«Präsidentin» bzw. «Präsident» bezeichnet die Person, die im betreffenden
+Moment tatsächlich diese Funktion ausübt.
+2
+Die Mitglieder des Grossen Rates können auch mit «Grossrätin» und
 «Grossrat» bezeichnet werden.
+Art. 2a
+Vorwiegend politischer Charakter der Entscheide
+1
+Ohne anders lautende Bestimmung werden die Entscheide des Grossen Rates und seiner Organe in letzter kantonaler Instanz getroffen.
 
 1
 
-Grossratsgesetz
-
-Art. 2a
-
 121.1
 
-Vorwiegend politischer Charakter der Entscheide
-
-Ohne anders lautende Bestimmung werden die Entscheide des Grossen
-Rates und seiner Organe in letzter kantonaler Instanz getroffen.
-2. TITEL
-Organisation des Grossen Rates
-1. KAPITEL
-Organe
-1. ABSCHNITT
-Büro
-Art. 3
-
-Zusammensetzung
-
-1 Das Büros setzt sich zusammen aus:
-
-a) der Präsidentin oder dem Präsidenten des Grossen Rates;
-b) den beiden Vizepräsidentinnen oder Vizepräsidenten des Grossen
-Rates;
-c) den Stimmenzählerinnen und Stimmenzählern;
-d) den Fraktionspräsidentinnen und -präsidenten.
-2 Ist eine Fraktionspräsidentin oder ein Fraktionspräsident verhindert, so
-kann sie oder er sich von der Vizepräsidentin oder vom Vizepräsidenten
-oder sonst von einem anderen Mitglied der Fraktion, das von ihr oder ihm
-dazu bezeichnet und einberufen wird, vertreten lassen; sie oder er
-informiert die Präsidentin oder den Präsidenten.
-Art. 4
-
-Befugnisse
-
-1 Das Büro stellt die administrative Leitung und die Geschäftsführung des
-
-Grossen Rates sicher; die Befugnisse des Plenums und der Präsidentin bzw.
-des Präsidenten bleiben vorbehalten.
-2 Es behandelt die Geschäfte, die die Gesetzgebung und der Grosse Rat ihm
-übertragen oder die nicht einem andern Organ des Grossen Rats
-zugewiesen sind.
-3 Es hat insbesondere folgende Befugnisse:
-a) Es achtet auf den guten Betrieb des Grossen Rates, der Organe und des
-Sekretariats.
+Grossratsgesetz
 
 2
 
-Grossratsgesetz
+Organisation des Grossen Rates
 
-121.1
+2.1
 
+Organe
+
+2.1.1
+
+Büro
+
+Art. 3
+Zusammensetzung
+1
+Das Büros setzt sich zusammen aus:
+a) der Präsidentin oder dem Präsidenten des Grossen Rates;
+b) den beiden Vizepräsidentinnen oder Vizepräsidenten des Grossen Rates;
+c) den Stimmenzählerinnen und Stimmenzählern;
+d) den Fraktionspräsidentinnen und -präsidenten.
+2
+Ist eine Fraktionspräsidentin oder ein Fraktionspräsident verhindert, so kann
+sie oder er sich von der Vizepräsidentin oder vom Vizepräsidenten oder sonst
+von einem anderen Mitglied der Fraktion, das von ihr oder ihm dazu bezeichnet und einberufen wird, vertreten lassen; sie oder er informiert die Präsidentin oder den Präsidenten.
+Art. 4
+Befugnisse
+1
+Das Büro stellt die administrative Leitung und die Geschäftsführung des
+Grossen Rates sicher; die Befugnisse des Plenums und der Präsidentin bzw.
+des Präsidenten bleiben vorbehalten.
+2
+Es behandelt die Geschäfte, die die Gesetzgebung und der Grosse Rat ihm
+übertragen oder die nicht einem andern Organ des Grossen Rats zugewiesen
+sind.
+3
+Es hat insbesondere folgende Befugnisse:
+a) Es achtet auf den guten Betrieb des Grossen Rates, der Organe und des
+Sekretariats.
 b) Es setzt die Kommissionen ein, teilt ihnen Geschäfte zu und ernennt die
 Mitglieder, wenn diese Befugnisse nicht dem Grossen Rat übertragen
 sind.
-c) Es plant die Sitzungen des Grossen Rates, beschliesst die Liste der
-Verhandlungsgegenstände und die Art ihrer Behandlung.
+c) Es plant die Sitzungen des Grossen Rates, beschliesst die Liste der Verhandlungsgegenstände und die Art ihrer Behandlung.
 d) Es koordiniert die Beziehungen des Grossen Rates zu den anderen
 Gewalten und achtet insbesondere darauf, dass die Geschäfte, mit denen
 der Grosse Rat die vollziehende Gewalt beauftragt hat, ordnungsgemäss
 behandelt werden.
-e) Es prüft die Gültigkeit einer Ergänzungswahl und wenn nötig, ob die
-Wählbarkeitsvoraussetzungen eines Mitglieds des Grossen Rates
-während der Legislaturperiode eingehalten werden, und unterbreitet das
-Ergebnis dieser Prüfung dem Grossen Rat.
-f) Es beschliesst die Stellungnahme des Grossen Rates in Verwaltungsund Gerichtsverfahren, an denen der Grosse Rat beteiligt ist.
+2
+
+121.1
+
+Grossratsgesetz
+
+e)
+
+f)
+
+Es prüft die Gültigkeit einer Ergänzungswahl und wenn nötig, ob die
+Wählbarkeitsvoraussetzungen eines Mitglieds des Grossen Rates während der Legislaturperiode eingehalten werden, und unterbreitet das Ergebnis dieser Prüfung dem Grossen Rat.
+Es beschliesst die Stellungnahme des Grossen Rates in Verwaltungsund Gerichtsverfahren, an denen der Grosse Rat beteiligt ist.
+
 Art. 5
-
 Organisation und Betrieb
-
 1
-
-Das Büro tritt zusammen, sooft die Geschäfte es erfordern, auf
-Einberufung der Präsidentin oder des Präsidenten oder wenn drei
-Mitglieder des Büros oder der Staatsrat es verlangen.
-2 Die Bestimmungen über die Arbeitsweise der Kommissionen gelten
-sinngemäss auch für die Arbeitsweise des Büros.
-3 Das Büro kann die Präsidentin oder den Präsidenten oder eine Delegation
-der Mitglieder damit beauftragen, gewisse Befugnisse in seinem Namen
-auszuüben. Es kann die Vorbereitung eines Geschäfts auch einer
-Delegation seiner Mitglieder, einer Kommission oder dem Sekretariat
-delegieren.
-4 Die Generalsekretärin oder der Generalsekretär des Grossen Rates nimmt
+Das Büro tritt zusammen, sooft die Geschäfte es erfordern, auf Einberufung
+der Präsidentin oder des Präsidenten oder wenn drei Mitglieder des Büros
+oder der Staatsrat es verlangen.
+2
+Die Bestimmungen über die Arbeitsweise der Kommissionen gelten sinngemäss auch für die Arbeitsweise des Büros.
+3
+Das Büro kann die Präsidentin oder den Präsidenten oder eine Delegation
+der Mitglieder damit beauftragen, gewisse Befugnisse in seinem Namen auszuüben. Es kann die Vorbereitung eines Geschäfts auch einer Delegation seiner Mitglieder, einer Kommission oder dem Sekretariat delegieren.
+4
+Die Generalsekretärin oder der Generalsekretär des Grossen Rates nimmt
 mit beratender Stimme an den Sitzungen des Büros teil.
-5 Die Staatskanzlerin oder der Staatskanzler wird zu den Sitzungen des
-Büros eingeladen, wenn dies nötig ist, um die Koordination zwischen dem
-Grossen Rat und dem Staatsrat sicherzustellen. Sie oder er hat beratende
-Stimme.
-6 In den Einladungen zu den Sitzungen des Büros wird besonders erwähnt,
-zu welchen Geschäften die Staatskanzlerin oder der Staatskanzler
-eingeladen ist. Diese Geschäfte werden wenn möglich zeitlich
-zusammengefasst.
+5
+Die Staatskanzlerin oder der Staatskanzler wird zu den Sitzungen des Büros
+eingeladen, wenn dies nötig ist, um die Koordination zwischen dem Grossen
+Rat und dem Staatsrat sicherzustellen. Sie oder er hat beratende Stimme.
+6
+In den Einladungen zu den Sitzungen des Büros wird besonders erwähnt, zu
+welchen Geschäften die Staatskanzlerin oder der Staatskanzler eingeladen ist.
+Diese Geschäfte werden wenn möglich zeitlich zusammengefasst.
+2.1.2
+
+Präsidium
+
+Art. 6
+Amtsausübung
+1
+Die Präsidentin oder der Präsident und die beiden Vizepräsidentinnen oder
+Vizepräsidenten werden für ein Jahr gewählt und können nicht unmittelbar
+wiedergewählt werden. Wer weniger als ein halbes Jahr im Amt war, kann jedoch wiedergewählt werden.
+2
+Ist die Präsidentin oder der Präsident verhindert, tritt sie oder er in den Ausstand oder äussert sie oder er sich als Mitglied des Grossen Rates, so übt die
+erste Vizepräsidentin oder der erste Vizepräsident das Präsidium aus; kann
+auch diese Person das Präsidium nicht übernehmen, so tritt die zweite Vizepräsidentin oder der zweite Vizepräsident an deren Stelle.
 
 3
 
-Grossratsgesetz
-
 121.1
 
-2. ABSCHNITT
-Präsidium
-Art. 6
-Amtsausübung
-1 Die Präsidentin oder der Präsident und die beiden Vizepräsidentinnen
-oder Vizepräsidenten werden für ein Jahr gewählt und können nicht
-unmittelbar wiedergewählt werden. Wer weniger als ein halbes Jahr im
-Amt war, kann jedoch wiedergewählt werden.
-2 Ist die Präsidentin oder der Präsident verhindert, tritt sie oder er in den
-Ausstand oder äussert sie oder er sich als Mitglied des Grossen Rates, so
-übt die erste Vizepräsidentin oder der erste Vizepräsident das Präsidium
-aus; kann auch diese Person das Präsidium nicht übernehmen, so tritt die
-zweite Vizepräsidentin oder der zweite Vizepräsident an deren Stelle.
-3 Wenn die drei Mitglieder verhindert sind oder in den Ausstand treten, so
-wird das Präsidium des Grossen Rates von der letzten gewählten
-Präsidentin oder vom letzten gewählten Präsidenten oder einer Person, die
-dieses Amt vorher innehatte, wahrgenommen; stehen diese nicht zur
-Verfügung, so wird es vom ältesten Mitglied des Grossen Rates ausgeübt.
+Grossratsgesetz
+
+Wenn die drei Mitglieder verhindert sind oder in den Ausstand treten, so
+wird das Präsidium des Grossen Rates von der letzten gewählten Präsidentin
+oder vom letzten gewählten Präsidenten oder einer Person, die dieses Amt
+vorher innehatte, wahrgenommen; stehen diese nicht zur Verfügung, so wird
+es vom ältesten Mitglied des Grossen Rates ausgeübt.
+3
+
 Art. 7
 Befugnisse
-1 Die Präsidentin oder der Präsident leitet die Sitzungen des Grossen Rates
-und des Büros und achtet darauf, dass sie ihre Aufgaben rechtzeitig
-erledigen.
-2 Sie oder er achtet darauf, dass die Gesetzgebung über den Grossen Rat
-eingehalten wird, dass während der Sessionen des Grossen Rates die
-Verhandlungen würdig verlaufen und Ordnung und Sicherheit
-aufrechterhalten werden.
-3 Sie oder er behandelt die an den Grossen Rat gerichtete Korrespondenz
-und die laufenden Geschäfte.
-4 In dringenden Fällen trifft sie oder er an Stelle des Büros die unbedingt
-notwendigen Massnahmen und Entscheidungen. Das Büro wird an der
-nächsten Sitzung informiert.
-5 Sie oder er unterzeichnet mit der Generalsekretärin oder dem
-Generalsekretär alle Urkunden und Briefe des Grossen Rates und des
-Büros. Sie oder er lässt auf den Urkunden, die beglaubigt werden müssen,
-das Siegel des Grossen Rates anbringen.
-Art. 8
-
-Vertretung des Grossen Rates
-
 1
-
-Im Allgemeinen nimmt die Präsidentin oder der Präsident die
-Einladungen wahr, die an den Grossen Rat gerichtet werden.
+Die Präsidentin oder der Präsident leitet die Sitzungen des Grossen Rates
+und des Büros und achtet darauf, dass sie ihre Aufgaben rechtzeitig erledigen.
+2
+Sie oder er achtet darauf, dass die Gesetzgebung über den Grossen Rat eingehalten wird, dass während der Sessionen des Grossen Rates die Verhandlungen würdig verlaufen und Ordnung und Sicherheit aufrechterhalten werden.
+3
+Sie oder er behandelt die an den Grossen Rat gerichtete Korrespondenz und
+die laufenden Geschäfte.
 4
+In dringenden Fällen trifft sie oder er an Stelle des Büros die unbedingt notwendigen Massnahmen und Entscheidungen. Das Büro wird an der nächsten
+Sitzung informiert.
+5
+Sie oder er unterzeichnet mit der Generalsekretärin oder dem Generalsekretär alle Urkunden und Briefe des Grossen Rates und des Büros. Sie oder er
+lässt auf den Urkunden, die beglaubigt werden müssen, das Siegel des
+Grossen Rates anbringen.
+Art. 8
+Vertretung des Grossen Rates
+1
+Im Allgemeinen nimmt die Präsidentin oder der Präsident die Einladungen
+wahr, die an den Grossen Rat gerichtet werden.
+2
+Wenn die Umstände es rechtfertigen, beantragt die Präsidentin oder der Präsident dem Büro, dass es in corpore oder eine Delegation der Einladung Folge leistet.
+3
+Das Büro kann ausnahmsweise die Mitglieder des Grossen Rates zur Eröffnung oder Besichtigung eines bedeutenden Werks einberufen.
 
-Grossratsgesetz
+4
 
 121.1
 
-2 Wenn die Umstände es rechtfertigen, beantragt die Präsidentin oder der
+Grossratsgesetz
 
-Präsident dem Büro, dass es in corpore oder eine Delegation der Einladung
-Folge leistet.
-3 Das Büro kann ausnahmsweise die Mitglieder des Grossen Rates zur
-Eröffnung oder Besichtigung eines bedeutenden Werks einberufen.
-3. ABSCHNITT
-Kommissionen
-1. Im Allgemeinen
+2.1.3 Kommissionen
+2.1.3.1
+
+Im Allgemeinen
 
 Art. 9
 Aufgabe
-1 In der Regel werden die Geschäfte, die der Grosse Rat behandeln muss,
-von einer Kommission vorgeprüft.
-2 Die Kommissionen prüfen die Angelegenheiten, die ihnen überwiesen
-wurden, beschaffen sich die nötigen Informationen und stellen dem
-Grossen Rat Bericht und Antrag.
-Art. 10
-
-Arten von Kommissionen
-
-1 Die ständigen Kommissionen werden mit diesem Gesetz eingesetzt.
+1
+In der Regel werden die Geschäfte, die der Grosse Rat behandeln muss, von
+einer Kommission vorgeprüft.
 2
-
-Die ordentlichen Kommissionen werden vom Büro zur Prüfung einer
-bestimmten Angelegenheit eingesetzt. Mit der Erfüllung der ihnen
-übertragenen Aufgabe werden sie aufgelöst.
-3 Das Büro kann Fachkommissionen einsetzen, die während einer
-bestimmten Zeit Geschäfte mit verwandtem Inhalt behandeln.
-4 Wenn nötig setzt der Grosse Rat eine Redaktionskommission ein, mit dem
-Auftrag, nach der Beratung die Formulierung eines Erlasses zu
-kontrollieren (Art. 145).
-5 Der Grosse Rat kann eine Untersuchungskommission einsetzen, wenn
-Vorkommnisse von grosser Tragweite auf einem Gebiet, das unter der
-Oberaufsicht des Grossen Rates steht, eine besondere Klärung der Situation
-durch den Grossen Rat nötig machen (Art. 182 ff.).
+Die Kommissionen prüfen die Angelegenheiten, die ihnen überwiesen wurden, beschaffen sich die nötigen Informationen und stellen dem Grossen Rat
+Bericht und Antrag.
+Art. 10
+Arten von Kommissionen
+1
+Die ständigen Kommissionen werden mit diesem Gesetz eingesetzt.
+2
+Die ordentlichen Kommissionen werden vom Büro zur Prüfung einer bestimmten Angelegenheit eingesetzt. Mit der Erfüllung der ihnen übertragenen
+Aufgabe werden sie aufgelöst.
+3
+Das Büro kann Fachkommissionen einsetzen, die während einer bestimmten
+Zeit Geschäfte mit verwandtem Inhalt behandeln.
+4
+Wenn nötig setzt der Grosse Rat eine Redaktionskommission ein, mit dem
+Auftrag, nach der Beratung die Formulierung eines Erlasses zu kontrollieren
+(Art. 145).
+5
+Der Grosse Rat kann eine Untersuchungskommission einsetzen, wenn Vorkommnisse von grosser Tragweite auf einem Gebiet, das unter der Oberaufsicht des Grossen Rates steht, eine besondere Klärung der Situation durch
+den Grossen Rat nötig machen (Art. 182 ff.).
 Art. 11
 Wahl der Mitglieder
 1
-Die
-Mitglieder
-der
-ständigen
-Kommissionen
-und
-der
-Untersuchungskommissionen werden vom Grossen Rat gewählt.
-2 Die Mitglieder und die Präsidentinnen und Präsidenten der übrigen
-Kommissionen werden vom Büro auf Vorschlag der Fraktionen gewählt.
+Die Mitglieder der ständigen Kommissionen und der Untersuchungskommissionen werden vom Grossen Rat gewählt.
+2
+Die Mitglieder und die Präsidentinnen und Präsidenten der übrigen Kommissionen werden vom Büro auf Vorschlag der Fraktionen gewählt.
+3
+Die betreffende Kommission bezeichnet jedoch selbst die Mitglieder, die
+neben der Berichterstatterin oder dem Berichterstatter an der Redaktionskommission teilnehmen sollen.
 
 5
 
@@ -253,2074 +242,1851 @@ Kommissionen werden vom Büro auf Vorschlag der Fraktionen gewählt.
 
 Grossratsgesetz
 
-3 Die betreffende Kommission bezeichnet jedoch selbst die Mitglieder, die
-
-neben der Berichterstatterin oder dem
-Redaktionskommission teilnehmen sollen.
-
-Berichterstatter
-
-an
-
-der
-
-2. Ständige Kommissionen
+2.1.3.2 Ständige Kommissionen
 Art. 12
 Grundsatz
+1
 Innerhalb des Grossen Rates bestehen folgende ständige Kommissionen:
 a) die Finanz- und Geschäftsprüfungskommission;
 b) die Kommission für auswärtige Angelegenheiten;
 c) die Justizkommission;
 d) die Begnadigungskommission;
 e) die Einbürgerungskommission;
-f) die Petitionskommission.
+f)
+die Petitionskommission.
 Art. 13
-
 Zusammensetzung
-
 1
-
-Die ständigen Kommissionen setzen sich aus sieben Mitgliedern
-zusammen, mit Ausnahme der Finanz- und Geschäftsprüfungskommission,
-die höchstens dreizehn Mitglieder umfasst, und der Kommission für
-auswärtige Angelegenheiten, die höchstens fünfzehn Mitglieder umfasst.
-2 Eine Person darf nicht mehr als einer ständigen Kommission angehören.
-Die Zugehörigkeit zum Büro stellt keinen Hinderungsgrund dar.
-3 Die ständigen Kommissionen bezeichnen ihre Präsidentin oder ihren
-Präsidenten und ihre Vizepräsidentin oder ihren Vizepräsidenten für eine
-halbe Legislaturperiode; Wiederwahl ist möglich.
+Die ständigen Kommissionen setzen sich aus sieben Mitgliedern zusammen,
+mit Ausnahme der Finanz- und Geschäftsprüfungskommission, die höchstens
+dreizehn Mitglieder umfasst, und der Kommission für auswärtige Angelegenheiten, die höchstens fünfzehn Mitglieder umfasst.
+2
+Eine Person darf nicht mehr als einer ständigen Kommission angehören. Die
+Zugehörigkeit zum Büro stellt keinen Hinderungsgrund dar.
+3
+Die ständigen Kommissionen bezeichnen ihre Präsidentin oder ihren Präsidenten und ihre Vizepräsidentin oder ihren Vizepräsidenten für eine halbe
+Legislaturperiode; Wiederwahl ist möglich.
 Art. 14
 Finanz- und Geschäftsprüfungskommission
 1
-Die Finanz- und Geschäftsprüfungskommission
-Zuständigkeiten:
-
-hat
-
-folgende
-
-a) Sie prüft den Finanzplan, die Voranschlagsentwürfe, die
-Jahresrechnungen und die Verpflichtungskreditbegehren, die dem
-Grossen Rat unterbreitet werden müssen.
+Die Finanz- und Geschäftsprüfungskommission hat folgende Zuständigkeiten:
+a) Sie prüft den Finanzplan, die Voranschlagsentwürfe, die Jahresrechnungen und die Verpflichtungskreditbegehren, die dem Grossen Rat unterbreitet werden müssen.
 b) Sie nimmt Stellung zu den Dekreten, die Auswirkungen in der Höhe
 von über 1,5 Millionen Franken brutto haben.
-c) Sie
-kontrolliert
-die
-Geschäftsführung
-und
-prüft
-den
-Rechenschaftsbericht der Behörden, Anstalten und anderen Organe, die
-unter der Oberaufsicht des Grossen Rates stehen, mit Ausnahme der
-richterlichen Gewalt.
-6
-
-Grossratsgesetz
-
-121.1
-
+c) Sie kontrolliert die Geschäftsführung und prüft den Rechenschaftsbericht der Behörden, Anstalten und anderen Organe, die unter der Oberaufsicht des Grossen Rates stehen, mit Ausnahme der richterlichen
+Gewalt.
 d) Sie prüft das Regierungsprogramm für die Legislaturperiode.
 e) Sie prüft die Berichte der Finanzkontrollorgane und nimmt wenn nötig
 dazu Stellung.
-f) Sie übt die übrigen Zuständigkeiten aus, die ihr von der Gesetzgebung,
-insbesondere von derjenigen über den Finanzhaushalt des Staates
-übertragen werden.
-2 Die Organe des Grossen Rates können die Stellungnahme der Finanz- und
-Geschäftsprüfungskommission zu anderen finanziellen Fragen oder zu
-grundlegenden Fragen der Geschäftsführung der Verwaltung verlangen.
+
+6
+
+121.1
+
+Grossratsgesetz
+
+f)
+
+Sie übt die übrigen Zuständigkeiten aus, die ihr von der Gesetzgebung,
+insbesondere von derjenigen über den Finanzhaushalt des Staates übertragen werden.
+2
+Die Organe des Grossen Rates können die Stellungnahme der Finanz- und
+Geschäftsprüfungskommission zu anderen finanziellen Fragen oder zu grundlegenden Fragen der Geschäftsführung der Verwaltung verlangen.
 Art. 15
-
 Kommission für auswärtige Angelegenheiten
-
 1
-
-Die Kommission für auswärtige Angelegenheiten nimmt Stellung zu
-parlamentarischen Vorstössen und prüft die Entwürfe von Erlassen über
-einen interkantonalen oder internationalen Vertrag.
-2 Sie übt bei der Aushandlung und der Umsetzung eines interkantonalen
-oder internationalen Vertrags die Zuständigkeiten des Grossen Rates aus.
-3 Sie erfüllt ausserdem die Aufgaben und trifft die Massnahmen, die auf
-Grund des übergeordneten Rechts und der Spezialgesetzgebung in ihre
-Zuständigkeit gehören.
+Die Kommission für auswärtige Angelegenheiten nimmt Stellung zu parlamentarischen Vorstössen und prüft die Entwürfe von Erlassen über einen interkantonalen oder internationalen Vertrag.
+2
+Sie übt bei der Aushandlung und der Umsetzung eines interkantonalen oder
+internationalen Vertrags die Zuständigkeiten des Grossen Rates aus.
+3
+Sie erfüllt ausserdem die Aufgaben und trifft die Massnahmen, die auf
+Grund des übergeordneten Rechts und der Spezialgesetzgebung in ihre Zuständigkeit gehören.
 Art. 16
 Justizkommission
-1 Die Justizkommission hat folgende Befugnisse:
+1
+Die Justizkommission hat folgende Befugnisse:
 a) Sie prüft die Berichte, die der Justizrat dem Grossen Rat unterbreitet;
 b) Sie bereitet die richterlichen Wahlen und die Entscheide vor, die die
 Richterinnen und Richter betreffen.
 c) …
 d) …
-e) Sie prüft nach Anhören des Justizrates und gegebenenfalls des
-Staatsrates die Petitionen, die den Justizbereich betreffen.
-2…
-3 Die Mitgliedschaft in der Justizkommission ist unvereinbar mit derjenigen
-im Justizrat. Wer eines dieser Ämter ausübt und eine Wahl ins andere
-annimmt, muss vom gegenwärtig ausgeübten Amt zurücktreten.
+e) Sie prüft nach Anhören des Justizrates und gegebenenfalls des Staatsrates die Petitionen, die den Justizbereich betreffen.
+2
+…
+3
+Die Mitgliedschaft in der Justizkommission ist unvereinbar mit derjenigen
+im Justizrat. Wer eines dieser Ämter ausübt und eine Wahl ins andere annimmt, muss vom gegenwärtig ausgeübten Amt zurücktreten.
 Art. 17
 Begnadigungskommission
+1
 Die Begnadigungskommission prüft die Begnadigungsgesuche.
+Art. 18
+Einbürgerungskommission
+1
+Die Einbürgerungskommission prüft die Dekretsentwürfe zur Erteilung des
+Kantonsbürgerrechts; sie führt die notwendigen Anhörungen durch.
 
 7
 
-Grossratsgesetz
-
-Art. 18
-
 121.1
 
-Einbürgerungskommission
+Grossratsgesetz
 
-Die Einbürgerungskommission prüft die Dekretsentwürfe zur Erteilung des
-Kantonsbürgerrechts; sie führt die notwendigen Anhörungen durch.
 Art. 19
-
 Petitionskommission
+1
+Die Petitionskommission prüft die Petitionen, für die der Grosse Rat zuständig ist, mit Ausnahme derjenigen, die den Justizbereich betreffen (Art. 16
+Abs. 1 Bst. e).
+2.1.3.3
 
-Die Petitionskommission prüft die Petitionen, für die der Grosse Rat
-zuständig ist, mit Ausnahme derjenigen, die den Justizbereich betreffen
-(Art. 16 Abs. 1 Bst. e).
-3. Ordentliche Kommissionen und Fachkommissionen
+Ordentliche Kommissionen und Fachkommissionen
+
 Art. 20
-1 Die ordentlichen Kommissionen und die Fachkommissionen bestehen aus
+1
+Die ordentlichen Kommissionen und die Fachkommissionen bestehen aus
 höchstens 11 Mitgliedern.
-2 Die Verfasserinnen oder Verfasser der erheblich erklärten Motion oder
-parlamentarischen Initiative sind von Amtes wegen Mitglieder der
-ordentlichen Kommission zur Prüfung oder Ausarbeitung des Entwurfs, mit
-dem dem Vorstoss Folge gegeben wird. Wenn die Verfasserinnen und
-Verfasser derselben Fraktion angehören, geben sie dem Büro an, wer von
-ihnen Mitglied der Kommission wird.
-3 Ein Mitglied einer ordentlichen Kommission kann sich von einem anderen
-Mitglied des Grossen Rates ersetzen lassen; es teilt dies sofort der
-Kommissionspräsidentin oder dem Kommissionspräsidenten und dem
-Sekretariat mit. Das ersetzte Mitglied scheidet endgültig aus der
-Kommission aus.
-4. Arbeitsweise der Kommissionen
+2
+Die Verfasserinnen oder Verfasser der erheblich erklärten Motion oder parlamentarischen Initiative sind von Amtes wegen Mitglieder der ordentlichen
+Kommission zur Prüfung oder Ausarbeitung des Entwurfs, mit dem dem
+Vorstoss Folge gegeben wird. Wenn die Verfasserinnen und Verfasser derselben Fraktion angehören, geben sie dem Büro an, wer von ihnen Mitglied der
+Kommission wird.
+3
+Ein Mitglied einer ordentlichen Kommission kann sich von einem anderen
+Mitglied des Grossen Rates ersetzen lassen; es teilt dies sofort der Kommissionspräsidentin oder dem Kommissionspräsidenten und dem Sekretariat mit.
+Das ersetzte Mitglied scheidet endgültig aus der Kommission aus.
+2.1.3.4
+
+Arbeitsweise der Kommissionen
+
 Art. 21
 Im Allgemeinen
-1 Damit eine Kommission gültig tagen kann, muss die Mehrheit der
-Mitglieder anwesend sein.
-2 Es wird mit der Mehrheit der abgegebenen Stimmen abgestimmt;
-Enthaltungen werden nicht gezählt. Die Bestimmungen über die
-Dringlichkeit (Art. 174 Abs. 3) bleiben vorbehalten.
+1
+Damit eine Kommission gültig tagen kann, muss die Mehrheit der Mitglieder anwesend sein.
+2
+Es wird mit der Mehrheit der abgegebenen Stimmen abgestimmt; Enthaltungen werden nicht gezählt. Die Bestimmungen über die Dringlichkeit (Art.
+174 Abs. 3) bleiben vorbehalten.
 3
-Die Präsidentin oder der Präsident kann abstimmen. Bei
-Stimmengleichheit trifft sie oder er den Stichentscheid.
-4 Auf Verlangen von 3 Mitgliedern wird ein Minderheitsantrag formuliert.
-5 Die Präsidentin oder der Präsident beantwortet jederzeit Fragen des Büros
+Die Präsidentin oder der Präsident kann abstimmen. Bei Stimmengleichheit
+trifft sie oder er den Stichentscheid.
+4
+Auf Verlangen von 3 Mitgliedern wird ein Minderheitsantrag formuliert.
+5
+Die Präsidentin oder der Präsident beantwortet jederzeit Fragen des Büros
 nach dem Fortschritt der Arbeiten.
+
 8
+
+121.1
 
 Grossratsgesetz
 
 Art. 22
-
-121.1
-
 Sekretariat
-
-1 Die Sekretärin oder der Sekretär der Kommission führt über jede Sitzung
-
-ein kurzes Protokoll. Darin werden der Ort, das Datum und die Dauer der
-Sitzung, die Anwesenden, die verteilten Dokumente, die behandelten
-Geschäfte, die Anträge, über die abgestimmt wurde, die getroffenen
-Entscheide und die Abstimmungsergebnisse erwähnt.
-2 Sie oder er bereitet die schriftlichen Anträge der Kommission an den
+1
+Die Sekretärin oder der Sekretär der Kommission führt über jede Sitzung
+ein kurzes Protokoll. Darin werden der Ort, das Datum und die Dauer der Sitzung, die Anwesenden, die verteilten Dokumente, die behandelten Geschäfte,
+die Anträge, über die abgestimmt wurde, die getroffenen Entscheide und die
+Abstimmungsergebnisse erwähnt.
+2
+Sie oder er bereitet die schriftlichen Anträge der Kommission an den
 Grossen Rat vor und arbeitet gegebenenfalls beim Verfassen des Berichts
 mit.
-3 Sie oder er hat beratende Stimme.
-
+3
+Sie oder er hat beratende Stimme.
 Art. 23
 Anträge
-1 Die Präsidentin oder der Präsident meldet dem Sekretariat unverzüglich,
+1
+Die Präsidentin oder der Präsident meldet dem Sekretariat unverzüglich,
 dass die Kommission die Vorprüfung des Geschäfts beendet hat, damit das
 geprüfte Geschäft auf die provisorische Liste der Verhandlungsgegenstände
 einer der folgenden Session gesetzt werden kann.
-2 Die Kommission gibt ihre Anträge, zusammen mit den allfälligen
-Minderheitsanträgen und einer Empfehlung, nach welcher Kategorie das
-Geschäft behandelt werden soll, schriftlich ab; sie fügt zudem ein
-Verzeichnis aller Anträge bei, über die in den Beratungen abgestimmt
-wurde, einschliesslich der entsprechenden Abstimmungsergebnisse.
+2
+Die Kommission gibt ihre Anträge, zusammen mit den allfälligen Minderheitsanträgen und einer Empfehlung, nach welcher Kategorie das Geschäft
+behandelt werden soll, schriftlich ab; sie fügt zudem ein Verzeichnis aller
+Anträge bei, über die in den Beratungen abgestimmt wurde, einschliesslich
+der entsprechenden Abstimmungsergebnisse.
 Art. 24
 Berichte
-1 Die Kommission entscheidet über die Form ihres Berichts und bezeichnet
-für die Präsentation ihres Berichts vor dem Grossen Rat die
-Berichterstatterin oder den Berichterstatter.
-2 Die Kommissionsminderheit kann entweder unabhängig vom Bericht der
-Mehrheit oder als Teil davon einen eigenen Bericht erstellen und eine
-Berichterstatterin oder einen Berichterstatter der Minderheit bezeichnen.
-3 Ein zusätzlicher schriftlicher Bericht zur Botschaft wird erstellt, wenn die
+1
+Die Kommission entscheidet über die Form ihres Berichts und bezeichnet
+für die Präsentation ihres Berichts vor dem Grossen Rat die Berichterstatterin
+oder den Berichterstatter.
+2
+Die Kommissionsminderheit kann entweder unabhängig vom Bericht der
+Mehrheit oder als Teil davon einen eigenen Bericht erstellen und eine Berichterstatterin oder einen Berichterstatter der Minderheit bezeichnen.
+3
+Ein zusätzlicher schriftlicher Bericht zur Botschaft wird erstellt, wenn die
 geschätzten Auswirkungen des diskutierten Entwurfs mit einem Mehrheitsoder einem Minderheitsantrag bedeutend geändert werden.
-4. ABSCHNITT
+2.1.4
+
 Fraktionen
+
 Art. 25
-
 Bildung
-
-1 Fünf oder mehr Mitglieder des Grossen Rates, die derselben politischen
-
-Partei angehören oder auf derselben Liste einer Wählerinnen- und
-
+1
+Fünf oder mehr Mitglieder des Grossen Rates, die derselben politischen Partei angehören oder auf derselben Liste einer Wählerinnen- und Wählergruppe
+im Sinne der Gesetzgebung über die Ausübung der politischen Rechte
+gewählt wurden, bilden von Amtes wegen eine Fraktion.
 9
 
-Grossratsgesetz
-
 121.1
 
-Wählergruppe im Sinne der Gesetzgebung über die Ausübung der
-politischen Rechte gewählt wurden, bilden von Amtes wegen eine Fraktion.
-2 Die übrigen Mitglieder des Grossen Rates können sich zu einer Fraktion
-zusammenschliessen, unter der Bedingung, dass ihre Zahl mindestens fünf
-beträgt. Sie können auch um ihren Anschluss an eine bestehende Fraktion
-ersuchen.
-3 Ein Mitglied des Grossen Rates kann nicht mehr als einer Fraktion
-angehören.
-4 Die Fraktionen werden vom Grossen Rat zu Beginn der Legislaturperiode
-für die ganze Legislaturperiode anerkannt, selbst wenn sie mit der Zeit
-weniger als fünf Mitglieder haben. Während der Legislaturperiode kann
-eine Fraktion beschliessen, sich aufzulösen; es kann hingegen keine neue
-Fraktion gebildet werden, auch nicht nach Ergänzungswahlen.
-5 Das Mitglied des Grossen Rates, das aus einer Fraktion austritt oder aus
-ihr ausgeschlossen wird, muss von allen Ämtern, in die es vom Grossen Rat
+Grossratsgesetz
+
+Die übrigen Mitglieder des Grossen Rates können sich zu einer Fraktion zusammenschliessen, unter der Bedingung, dass ihre Zahl mindestens fünf beträgt. Sie können auch um ihren Anschluss an eine bestehende Fraktion ersuchen.
+3
+Ein Mitglied des Grossen Rates kann nicht mehr als einer Fraktion angehören.
+4
+Die Fraktionen werden vom Grossen Rat zu Beginn der Legislaturperiode
+für die ganze Legislaturperiode anerkannt, selbst wenn sie mit der Zeit weniger als fünf Mitglieder haben. Während der Legislaturperiode kann eine
+Fraktion beschliessen, sich aufzulösen; es kann hingegen keine neue Fraktion
+gebildet werden, auch nicht nach Ergänzungswahlen.
+5
+Das Mitglied des Grossen Rates, das aus einer Fraktion austritt oder aus ihr
+ausgeschlossen wird, muss von allen Ämtern, in die es vom Grossen Rat
 gewählt wurde oder für die es vom Büro bezeichnet wurde, zurücktreten.
+2
+
 Art. 26
-
 Rechte
-
 1
-
-Die Fraktionen sind in den Organen des Grossen Rates angemessen
-vertreten.
-2 Sie können für die Bestellung von Kommissionen oder für Wahlen
-Kandidaturen vorschlagen.
-3 Eine Sprecherin oder ein Sprecher aus jeder Fraktion kann bei den
-Beratungen das Wort ergreifen, auch wenn es nur eine beschränkte Debatte
-gibt.
-4 Jede Fraktion erhält als Beitrag an die Deckung ihrer Sekretariats- und
+Die Fraktionen sind in den Organen des Grossen Rates angemessen vertreten.
+2
+Sie können für die Bestellung von Kommissionen oder für Wahlen Kandidaturen vorschlagen.
+3
+Eine Sprecherin oder ein Sprecher aus jeder Fraktion kann bei den Beratungen das Wort ergreifen, auch wenn es nur eine beschränkte Debatte gibt.
+4
+Jede Fraktion erhält als Beitrag an die Deckung ihrer Sekretariats- und
 Betriebskosten eine jährliche Entschädigung.
-5. ABSCHNITT
+2.1.5
+
 Stimmenzählerinnen und Stimmenzähler
+
 Art. 27
 Wahl
-1 Der Grosse Rat wählt für die Dauer der Legislaturperiode sechs
-Stimmenzählerinnen und Stimmenzähler und sechs Stellvertreterinnen und
-Stellvertreter, die sie an den Sitzungen des Grossen Rates vertreten können.
-2 Die Präsidentin oder der Präsident bezeichnet wenn nötig die
-Stellvertreterin oder den Stellvertreter, die oder der zum Einsatz kommt.
-
-10
-
-Grossratsgesetz
-
+1
+Der Grosse Rat wählt für die Dauer der Legislaturperiode sechs Stimmenzählerinnen und Stimmenzähler und sechs Stellvertreterinnen und Stellvertreter, die sie an den Sitzungen des Grossen Rates vertreten können.
+2
+Die Präsidentin oder der Präsident bezeichnet wenn nötig die Stellvertreterin oder den Stellvertreter, die oder der zum Einsatz kommt.
 Art. 28
+Aufgaben
+1
+Bei den Wahlen bereiten die Stimmenzählerinnen und Stimmenzähler die
+Wahlgänge vor und zählen die Stimmen.
+2
+Sie zählen die Stimmen, wenn mit Sitzenbleiben und Aufstehen abgestimmt
+wird.
+10
 
 121.1
 
-Aufgaben
+Grossratsgesetz
 
-1 Bei den Wahlen bereiten die Stimmenzählerinnen und Stimmenzähler die
-
-Wahlgänge vor und zählen die Stimmen.
-2 Sie zählen die Stimmen, wenn mit Sitzenbleiben und Aufstehen
-abgestimmt wird.
-3 Sie helfen der Präsidentin oder dem Präsidenten bei der Präsenzkontrolle.
+Sie helfen der Präsidentin oder dem Präsidenten bei der Präsenzkontrolle.
+Wenn nötig fordert die Präsidentin oder der Präsident die Stellvertreterinnen
+und Stellvertreter auf, den Stimmenzählerinnen und Stimmenzählern zu helfen.
+3
 4
-Wenn nötig fordert die Präsidentin oder der Präsident die
-Stellvertreterinnen und Stellvertreter auf, den Stimmenzählerinnen und
-Stimmenzählern zu helfen.
-2. KAPITEL
-Sekretariat des Grossen Rates
-Art. 29
 
-Befugnisse
-a) Im Allgemeinen
-1 Das Sekretariat ist die Stabsstelle des Grossen Rates. Es trägt zur
-einwandfreien Ratsarbeit des Grossen Rates bei und bietet dafür die
-logistische Unterstützung.
-2 Es berät die Mitglieder des Grossen Rates in Verfahrensfragen und
-unterstützt sie in ihrer parlamentarischen Tätigkeit.
-3 Es gewährleistet gemeinsam mit der Staatskanzlei die Beziehungen
-zwischen dem Grossen Rat und dem Staatsrat.
-4 Es führt die weiteren Aufgaben aus, die ihm durch die Gesetzgebung
-übertragen werden.
+2.2 Sekretariat des Grossen Rates
+Art. 29
+Befugnisse – Im Allgemeinen
+1
+Das Sekretariat ist die Stabsstelle des Grossen Rates. Es trägt zur einwandfreien Ratsarbeit des Grossen Rates bei und bietet dafür die logistische Unterstützung.
+2
+Es berät die Mitglieder des Grossen Rates in Verfahrensfragen und unterstützt sie in ihrer parlamentarischen Tätigkeit.
+3
+Es gewährleistet gemeinsam mit der Staatskanzlei die Beziehungen zwischen dem Grossen Rat und dem Staatsrat.
+4
+Es führt die weiteren Aufgaben aus, die ihm durch die Gesetzgebung übertragen werden.
 Art. 30
-b) Stabsaufgaben
-Als Stabsstelle des Grossen Rates erfüllt das Sekretariat insbesondere
-folgende Aufgaben:
+Befugnisse – Stabsaufgaben
+1
+Als Stabsstelle des Grossen Rates erfüllt das Sekretariat insbesondere folgende Aufgaben:
 a) Es arbeitet bei der Erledigung der Korrespondenz und der laufenden
 Geschäfte und beim Versand der Einberufungen des Grossen Rates und
 des Büros mit dem Präsidenten oder mit der Präsidentin zusammen und
-verwahrt die Siegel, mit denen die Urkunden des Grossen Rates
-beglaubigt werden.
+verwahrt die Siegel, mit denen die Urkunden des Grossen Rates beglaubigt werden.
 b) Es sorgt dafür, dass das Protokoll eingehalten wird.
 c) Es führt die Register und die Dokumentation sowie die Archive des
 Grossen Rates.
 d) Es verwaltet die Räumlichkeiten.
-
-11
-
-Grossratsgesetz
-
-121.1
-
-e) Es sorgt dafür, dass das Protokoll der Sitzungen aufgezeichnet und
-erfasst wird und dass die elektronische Abstimmungsanlage
-funktioniert.
-f) Es führt das Sitzungsjournal des Grossen Rates und die Protokolle der
+e) Es sorgt dafür, dass das Protokoll der Sitzungen aufgezeichnet und erfasst wird und dass die elektronische Abstimmungsanlage funktioniert.
+f)
+Es führt das Sitzungsjournal des Grossen Rates und die Protokolle der
 Sitzungen seiner Organe und stellt die Erfassung, die Veröffentlichung
 und die Verteilung des Amtlichen Tagblatts der Sitzungen des Grossen
 Rates sicher.
 g) Es sorgt für die Verteilung der Unterlagen an alle Mitglieder des
 Grossen Rates und an die Medien.
-h) Es zahlt die Entschädigungen an die Mitglieder und die Organe des
+11
+
+121.1
+
+Grossratsgesetz
+
+h)
+i)
+
+Es zahlt die Entschädigungen an die Mitglieder und die Organe des
 Grossen Rates aus.
-i) Es organisiert eine kurze Einführung für die neuen Mitglieder des
+Es organisiert eine kurze Einführung für die neuen Mitglieder des
 Grossen Rates.
+
 Art. 31
-
-c) Register
-
+Befugnisse – Register
+1
 Das Sekretariat führt folgende Register:
 a) das Register mit den Namen der Mitglieder des Grossen Rates und der
-ständigen und Fachkommissionen sowie der vom Grossen Rat
-gewählten, ernannten und delegierten Personen, wobei insbesondere das
-Datum der Wahl, der Ernennung oder der Delegation und die
-Amtsdauer angegeben werden;
+ständigen und Fachkommissionen sowie der vom Grossen Rat gewählten, ernannten und delegierten Personen, wobei insbesondere das Datum der Wahl, der Ernennung oder der Delegation und die Amtsdauer
+angegeben werden;
 bis
-a )das Register der Interessenbindungen;
+a ) das Register der Interessenbindungen;
 b) das Register der Botschaften und der Gesetzes- und Dekretsentwürfe
 sowie der Berichte;
 c) das Register der parlamentarischen Vorstösse mit der Folge, die ihnen
 gegeben wurde;
 d) das Register der Korrespondenz;
 e) das Register der Begnadigungsgesuche;
-f) das Register der Petitionen;
+f)
+das Register der Petitionen;
 g) das Register der Einbürgerungen.
 Art. 32
-
 Generalsekretärin oder Generalsekretär
-
-1 Die Generalsekretärin oder der Generalsekretär wird vom Grossen Rat auf
-
+1
+Die Generalsekretärin oder der Generalsekretär wird vom Grossen Rat auf
 Stellungnahme des Büros für eine individuelle Amtsdauer von 5 Jahren
 gewählt.
-2 Sie oder er leitet das Sekretariat und hat gegenüber diesem dieselben
-Befugnisse wie eine Direktionsvorsteherin oder ein Direktionsvorsteher
-gegenüber einer Direktion.
+2
+Sie oder er leitet das Sekretariat und hat gegenüber diesem dieselben Befugnisse wie eine Direktionsvorsteherin oder ein Direktionsvorsteher gegenüber
+einer Direktion.
+3
+Sie oder er unterstützt den Präsidenten bei der Leitung des Büros und des
+Grossen Rates.
+4
+Sie oder er übt die übrigen Aufgaben aus, die ihr oder ihm auf Grund der
+Gesetzgebung zukommen oder die ihr oder ihm übertragen werden.
+
 12
 
-Grossratsgesetz
-
 121.1
 
-3 Sie oder er unterstützt den Präsidenten bei der Leitung des Büros und des
+Grossratsgesetz
 
-Grossen Rates.
-4 Sie oder er übt die übrigen Aufgaben aus, die ihr oder ihm auf Grund der
-Gesetzgebung zukommen oder die ihr oder ihm übertragen werden.
 Art. 33
 
-Stellvertretende Generalsekretärin oder stellvertretender
-Generalsekretär
-1 Der Grosse Rat wählt für die Dauer der Legislaturperiode eine
-stellvertretende
-Generalsekretärin
-oder
-einen
-stellvertretenden
-Generalsekretär. Das Büro nimmt Stellung, nachdem es die
-Generalsekretärin oder den Generalsekretär angehört hat.
-2 Diese Person vertritt die Generalsekretärin oder den Generalsekretär.
+Stellvertretende Generalsekretärin oder stellvertretender Generalsekretär
+1
+Der Grosse Rat wählt für die Dauer der Legislaturperiode eine stellvertretende Generalsekretärin oder einen stellvertretenden Generalsekretär. Das
+Büro nimmt Stellung, nachdem es die Generalsekretärin oder den Generalsekretär angehört hat.
+2
+Diese Person vertritt die Generalsekretärin oder den Generalsekretär.
 Art. 34
-
-Dienstverhältnis
-a) Im Allgemeinen
-1 Das Personal des Sekretariats ist der Gesetzgebung über das
-Staatspersonal unterstellt.
-2 Das Sekretariat ist Anstellungsbehörde im Sinn der Gesetzgebung über
-das Staatspersonal.
-3 Wenn das aus Gründen der Gewaltentrennung notwendig ist, erlässt das
-Büro die Verfügungen und nimmt die Mitteilungen entgegen, für die
-gemäss der Gesetzgebung über das Staatspersonal der Staatsrat zuständig
-ist.
-4 Gegen folgende Entscheide kann direkt beim Kantonsgericht Beschwerde
+Dienstverhältnis – Im Allgemeinen
+1
+Das Personal des Sekretariats ist der Gesetzgebung über das Staatspersonal
+unterstellt.
+2
+Das Sekretariat ist Anstellungsbehörde im Sinn der Gesetzgebung über das
+Staatspersonal.
+3
+Wenn das aus Gründen der Gewaltentrennung notwendig ist, erlässt das
+Büro die Verfügungen und nimmt die Mitteilungen entgegen, für die gemäss
+der Gesetzgebung über das Staatspersonal der Staatsrat zuständig ist.
+4
+Gegen folgende Entscheide kann direkt beim Kantonsgericht Beschwerde
 geführt werden:
-a) Entscheide der Generalsekretärin oder des Generalsekretärs über
-Personalfragen;
-b) Entscheide des Büros, die die Generalsekretärin oder den
-Generalsekretär betreffen.
+a) Entscheide der Generalsekretärin oder des Generalsekretärs über Personalfragen;
+b) Entscheide des Büros, die die Generalsekretärin oder den Generalsekretär betreffen.
 Art. 35
 
-b) Der Generalsekretärin oder des Generalsekretärs
-
+Dienstverhältnis – Der Generalsekretärin oder des Generalsekretärs
 1
-
-Das Dienstverhältnis der Generalsekretärin oder des Generalsekretärs
-wird in einem Vertrag geregelt, der auf die Amtsdauer, für die sie oder er
-gewählt wurde, befristet ist. Für den Grossen Rat unterschreibt die
-Präsidentin oder der Präsident den Vertrag.
-2 Das Dienstverhältnis kann von beiden Seiten mit einer Frist von 6
-Monaten gekündigt werden. Die Artikel 38 ff. des Gesetzes vom 17.
-Oktober 2001 über das Staatspersonal sind anwendbar.
-
-13
-
-Grossratsgesetz
-
-121.1
-
-3 Tritt die Generalsekretärin oder der Generalsekretär zur Wiederwahl für
-
+Das Dienstverhältnis der Generalsekretärin oder des Generalsekretärs wird
+in einem Vertrag geregelt, der auf die Amtsdauer, für die sie oder er gewählt
+wurde, befristet ist. Für den Grossen Rat unterschreibt die Präsidentin oder
+der Präsident den Vertrag.
+2
+Das Dienstverhältnis kann von beiden Seiten mit einer Frist von 6 Monaten
+gekündigt werden. Die Artikel 38 ff. des Gesetzes vom 17. Oktober 2001
+über das Staatspersonal sind anwendbar.
+3
+Tritt die Generalsekretärin oder der Generalsekretär zur Wiederwahl für
 eine neue Amtsdauer an und wird sie oder er nicht wieder gewählt, so endet
 das Dienstverhältnis von Rechts wegen am Ende des laufenden Monats und
 es wird ihr oder ihm während 6 Monaten eine Abgangsentschädigung in der
-Höhe des Gehalts ausbezahlt. Der während dieser Zeit erzielte Verdienst
-wird von der Entschädigung abgezogen, wenn er von einem Gehalt stammt,
-das der Staat zahlt oder subventioniert.
+Höhe des Gehalts ausbezahlt. Der während dieser Zeit erzielte Verdienst wird
+von der Entschädigung abgezogen, wenn er von einem Gehalt stammt, das
+der Staat zahlt oder subventioniert.
+
+13
+
+121.1
+
+Grossratsgesetz
+
 Art. 36
 Verwaltungs- und Haushaltführung
-1 Die für die Verwaltung geltenden Regeln der Verwaltungsführung gelten
+1
+Die für die Verwaltung geltenden Regeln der Verwaltungsführung gelten
 sinngemäss auch für das Sekretariat.
-2 Wenn das aus Gründen der Gewaltentrennung notwendig ist, übt das Büro
-gegenüber dem Sekretariat die Befugnisse aus, für die laut der
-Gesetzgebung der Staatsrat zuständig ist.
-3 Das Sekretariat gibt dem Büro einen Rechenschaftsbericht über das
-vergangene Jahr ab und unterbreitet ihm seine Ziele und Schwerpunkte für
-das kommende Jahr.
-4 Die Haushaltführung wird in den Artikeln 159 ff. geregelt.
+2
+Wenn das aus Gründen der Gewaltentrennung notwendig ist, übt das Büro
+gegenüber dem Sekretariat die Befugnisse aus, für die laut der Gesetzgebung
+der Staatsrat zuständig ist.
+3
+Das Sekretariat gibt dem Büro einen Rechenschaftsbericht über das vergangene Jahr ab und unterbreitet ihm seine Ziele und Schwerpunkte für das kommende Jahr.
+4
+Die Haushaltführung wird in den Artikeln 159 ff. geregelt.
 Art. 37
-
 Verhältnis zur Verwaltung
-
-1 Das Sekretariat kann als Unterstützung bei der Erfüllung seiner Aufgaben
-
-die Dienstleistungen der Verwaltung, insbesondere der Staatskanzlei in
-Anspruch nehmen.
-2 Über Dienstleistungen, die regelmässig in Anspruch genommen werden,
-wird zwischen dem Staatsrat und dem Büro eine Vereinbarung
-abgeschlossen.
-3 Die übrigen Dienstleistungen werden von der Staatskanzlei oder der
-betreffenden Direktion und dem Sekretariat in gegenseitigem
-Einverständnis geregelt, wenn sie über die Amtshilfe hinausgehen.
+1
+Das Sekretariat kann als Unterstützung bei der Erfüllung seiner Aufgaben
+die Dienstleistungen der Verwaltung, insbesondere der Staatskanzlei in Anspruch nehmen.
+2
+Über Dienstleistungen, die regelmässig in Anspruch genommen werden,
+wird zwischen dem Staatsrat und dem Büro eine Vereinbarung abgeschlossen.
+3
+Die übrigen Dienstleistungen werden von der Staatskanzlei oder der betreffenden Direktion und dem Sekretariat in gegenseitigem Einverständnis geregelt, wenn sie über die Amtshilfe hinausgehen.
 Art. 38
 Amtshilfe
-1 Das Sekretariat kann mit gleichem Recht wie eine Direktion Amtshilfe in
+1
+Das Sekretariat kann mit gleichem Recht wie eine Direktion Amtshilfe in
 Anspruch nehmen; es leistet sie im selben Mass.
-2 Es hat gegenüber der Verwaltung die gleichen Rechte und Pflichten wie
-die Mitglieder und die Organe des Grossen Rates, wenn es den Auftrag
-erhalten hat, eine Aufgabe in deren Namen auszuführen.
+2
+Es hat gegenüber der Verwaltung die gleichen Rechte und Pflichten wie die
+Mitglieder und die Organe des Grossen Rates, wenn es den Auftrag erhalten
+hat, eine Aufgabe in deren Namen auszuführen.
+2.3
+
+Konstituierende Session
+
+Art. 39
+Datum und Verhandlungsgegenstände
+1
+In den Wochen nach den Gesamterneuerungswahlen versammelt sich der
+neu gewählte Grosse Rat, um insbesondere die Wahlen zu validieren und seine Organe zu bestellen.
 
 14
 
-Grossratsgesetz
-
 121.1
 
-3. KAPITEL
-Konstituierende Session
-Art. 39
-Datum und Verhandlungsgegenstände
-In den Wochen nach den Gesamterneuerungswahlen versammelt sich der
-neu gewählte Grosse Rat, um insbesondere die Wahlen zu validieren und
-seine Organe zu bestellen.
+Grossratsgesetz
+
 Art. 40
-
-Provisorisches Büro
-a) Zusammensetzung
-1 Das älteste der als gewählt erachteten Mitglieder des Grossen Rates und
-die Präsidentinnen und Präsidenten aller von Amtes wegen gebildeten
-Fraktionen (Art. 25 Abs. 1) oder eine Person, die von ihrer Fraktion als
-Ersatz bezeichnet wird, bilden das provisorische Büro.
-2 Die übrigen Fraktionen (Art. 25 Abs. 2) sind im provisorischen Büro
-vertreten, sobald sie ihre provisorische Bildung beim Sekretariat des
-Grossen Rates angemeldet haben.
+Provisorisches Büro – Zusammensetzung
+1
+Das älteste der als gewählt erachteten Mitglieder des Grossen Rates und die
+Präsidentinnen und Präsidenten aller von Amtes wegen gebildeten Fraktionen
+(Art. 25 Abs. 1) oder eine Person, die von ihrer Fraktion als Ersatz bezeichnet
+wird, bilden das provisorische Büro.
+2
+Die übrigen Fraktionen (Art. 25 Abs. 2) sind im provisorischen Büro vertreten, sobald sie ihre provisorische Bildung beim Sekretariat des Grossen Rates
+angemeldet haben.
 Art. 41
-
-b) Zuständigkeiten
-
-1 Bis zur Wahl der Präsidentin oder des Präsidenten des Grossen Rates und
-
+Provisorisches Büro – Zuständigkeiten
+1
+Bis zur Wahl der Präsidentin oder des Präsidenten des Grossen Rates und
 bis zur Konstituierung des Büros übernimmt die älteste Person das Amt des
 Präsidenten (Alterspräsidentin oder Alterspräsident), und das provisorische
-Büro übt die für den Ablauf der konstituierenden Session nötigen
-Zuständigkeiten aus; die Zuständigkeiten der Validierungskommission
-bleiben vorbehalten.
-2 Das provisorische Büro hat insbesondere folgende Zuständigkeiten:
+Büro übt die für den Ablauf der konstituierenden Session nötigen Zuständigkeiten aus; die Zuständigkeiten der Validierungskommission bleiben vorbehalten.
+2
+Das provisorische Büro hat insbesondere folgende Zuständigkeiten:
 a) Es bereitet die Anerkennung der Fraktionen vor.
-b) Es nimmt von den Fraktionen die Kandidaturen für die
-Rekonstituierung der Organe des Grossen Rates entgegen.
-c) Es erstellt die Traktandenliste für die Sitzung der konstituierenden
-Session und beruft die betreffenden Personen ein.
-d) Es bezeichnet unter den als gewählt erachteten Mitgliedern acht
-Personen als Stimmenzählerinnen und Stimmenzähler für die
-konstituierende Session.
+b) Es nimmt von den Fraktionen die Kandidaturen für die Rekonstituierung der Organe des Grossen Rates entgegen.
+c) Es erstellt die Traktandenliste für die Sitzung der konstituierenden Session und beruft die betreffenden Personen ein.
+d) Es bezeichnet unter den als gewählt erachteten Mitgliedern acht Personen als Stimmenzählerinnen und Stimmenzähler für die konstituierende
+Session.
 Art. 42
-
 Validierungskommission
-
 1
-
-Die vom provisorischen Büro bezeichneten Stimmenzählerinnen und
-Stimmenzähler bilden unter dem Vorsitz der Alterspräsidentin oder des
-Alterspräsidenten die Validierungskommission.
+Die vom provisorischen Büro bezeichneten Stimmenzählerinnen und Stimmenzähler bilden unter dem Vorsitz der Alterspräsidentin oder des Alterspräsidenten die Validierungskommission.
+2
+Die Kommission überprüft, ob die Wahlen ordnungsgemäss abgelaufen sind
+und ob die Personen, die in der konstituierenden Session vereidigt werden,
+gültig gewählt sind.
+3
+Stellt sie einen Fall von Unvereinbarkeit oder einen anderen Grund zur Bestreitung der Wahl fest, so hört sie unverzüglich die betreffende Person an
+und holt die nötigen Informationen ein, damit der Grosse Rat über den Fall
+entscheiden kann.
 
 15
 
-Grossratsgesetz
-
 121.1
 
-2 Die Kommission überprüft, ob die Wahlen ordnungsgemäss abgelaufen
+Grossratsgesetz
 
-sind und ob die Personen, die in der konstituierenden Session vereidigt
-werden, gültig gewählt sind.
-3 Stellt sie einen Fall von Unvereinbarkeit oder einen anderen Grund zur
-Bestreitung der Wahl fest, so hört sie unverzüglich die betreffende Person
-an und holt die nötigen Informationen ein, damit der Grosse Rat über den
-Fall entscheiden kann.
-4 Sie richtet ihre Anträge in Form eines kurzen schriftlichen Berichts an die
-als gewählt erachteten Mitglieder des Grossen Rates; sie fügt diesem
-Bericht die Botschaft des Staatsrates über die Wahlergebnisse bei.
+Sie richtet ihre Anträge in Form eines kurzen schriftlichen Berichts an die
+als gewählt erachteten Mitglieder des Grossen Rates; sie fügt diesem Bericht
+die Botschaft des Staatsrates über die Wahlergebnisse bei.
+4
+
 Art. 43
-
 Allgemeines Programm der Session
-
-1 Die konstituierende Session umfasst zwei Sitzungen.
-2 Das Programm der ersten Sitzung lautet wie folgt:
-
+1
+Die konstituierende Session umfasst zwei Sitzungen.
+2
+Das Programm der ersten Sitzung lautet wie folgt:
 a) Präsenzkontrolle;
 b) feierliche Eröffnung der Session;
-c) Validierung der Wahl der Mitglieder des Grossen Rates mit
-anschliessender Vereidigung;
-d) Validierung der Wahl der Mitglieder des Staatsrats und der
-Oberamtmänner, Vereidigung der Mitglieder des Staatsrats;
+c) Validierung der Wahl der Mitglieder des Grossen Rates mit anschliessender Vereidigung;
+d) Validierung der Wahl der Mitglieder des Staatsrats und der Oberamtmänner, Vereidigung der Mitglieder des Staatsrats;
 e) Wahl der Präsidentin oder des Präsidenten des Staatsrats;
-f) Anerkennung der Fraktionen;
+f)
+Anerkennung der Fraktionen;
 g) Wahl der Präsidentin oder des Präsidenten des Grossen Rates und der
 übrigen Mitglieder des Büros;
-h) Ernennung der stellvertretenden Generalsekretärin oder des
-stellvertretenden Generalsekretärs.
-3 Das Programm der zweiten Sitzung lautet wie folgt:
+h) Ernennung der stellvertretenden Generalsekretärin oder des stellvertretenden Generalsekretärs.
+3
+Das Programm der zweiten Sitzung lautet wie folgt:
 a) Umzug und Feier in der Kathedrale;
-b) Festlegung der Zahl der Mitglieder der Finanz- und
-Geschäftsprüfungskommission und der Kommission für auswärtige
-Angelegenheiten;
+b) Festlegung der Zahl der Mitglieder der Finanz- und Geschäftsprüfungskommission und der Kommission für auswärtige Angelegenheiten;
 c) Wahl der Mitglieder der ständigen Kommissionen.
 Art. 44
 Validierung des Mandats der Grossrätinnen und Grossräte
-1 Der provisorische Grosse Rat, der sich aus den Personen zusammensetzt,
-die gemäss den Wahlprotokollen als gewählt erachtet werden und deren
-
-16
-
-Grossratsgesetz
-
-121.1
-
-Mandate von der Validierungskommission nicht bestritten werden, validiert
-die Mandate seiner Mitglieder und entscheidet über strittige Fälle.
-2 Die Validierung erfolgt Wahlkreis für Wahlkreis. Die in einem Wahlkreis
+1
+Der provisorische Grosse Rat, der sich aus den Personen zusammensetzt,
+die gemäss den Wahlprotokollen als gewählt erachtet werden und deren Mandate von der Validierungskommission nicht bestritten werden, validiert die
+Mandate seiner Mitglieder und entscheidet über strittige Fälle.
+2
+Die Validierung erfolgt Wahlkreis für Wahlkreis. Die in einem Wahlkreis
 als gewählt erachteten Personen stimmen bei der Validierung der Wahlen
 dieses Wahlkreises nicht. Die Person, deren Mandat nicht validiert wird,
 zieht sich unverzüglich zurück.
+
+16
+
+121.1
+
+Grossratsgesetz
+
 Art. 45
-
 Vereidigung
-
 1
-
-Die Generalsekretärin oder der Generalsekretär verliest in beiden
-Amtssprachen die in der einschlägigen Gesetzgebung enthaltene
-Eidesformel und die Formel des feierlichen Versprechens.
-2 Beim Aufruf ihres Namens steht jede zu vereidigende Person auf, erhebt
-die rechte Hand und erklärt in ihrer Sprache «Ich schwöre es» « Je le jure »
-oder «Ich verspreche es» « Je le promets ».
-3 Die Person, die an der Teilnahme an der konstituierenden Session
-verhindert ist, wird an der ersten Sitzung, an der sie anwesend sein kann,
-vereidigt. Wenn die Person nicht erscheint, sobald es ihr möglich ist, setzt
-das Büro ihr eine Frist; verstreicht die Frist unbenützt, so wird der Rücktritt
-der Person angenommen.
-4 Wenn nötig vereidigt das Büro eine Person, damit diese ihr Amt antreten
+Die Generalsekretärin oder der Generalsekretär verliest in beiden Amtssprachen die in der einschlägigen Gesetzgebung enthaltene Eidesformel und die
+Formel des feierlichen Versprechens.
+2
+Beim Aufruf ihres Namens steht jede zu vereidigende Person auf, erhebt die
+rechte Hand und erklärt in ihrer Sprache «Ich schwöre es» «Je le jure» oder
+«Ich verspreche es» «Je le promets».
+3
+Die Person, die an der Teilnahme an der konstituierenden Session verhindert ist, wird an der ersten Sitzung, an der sie anwesend sein kann, vereidigt.
+Wenn die Person nicht erscheint, sobald es ihr möglich ist, setzt das Büro ihr
+eine Frist; verstreicht die Frist unbenützt, so wird der Rücktritt der Person
+angenommen.
+4
+Wenn nötig vereidigt das Büro eine Person, damit diese ihr Amt antreten
 kann, ohne die nächste Session des Grossen Rates abwarten zu müssen.
 Art. 46
 Organe des Grossen Rates
-1 Die in ein Organ des Grossen Rates gewählten Personen treten ihr Amt
-sofort an.
-2 Die vom provisorischen Büro bezeichneten Stimmenzählerinnen und
-Stimmenzähler üben ihre Funktion jedoch bis zum Ende der
-konstituierenden Session aus.
+1
+Die in ein Organ des Grossen Rates gewählten Personen treten ihr Amt sofort an.
+2
+Die vom provisorischen Büro bezeichneten Stimmenzählerinnen und Stimmenzähler üben ihre Funktion jedoch bis zum Ende der konstituierenden Session aus.
+3
 
-17
-
-Grossratsgesetz
-
-121.1
-
-3. TITEL
 Arbeitsweise des Grossen Rates
-4. KAPITEL
-Stellung der Mitglieder des Grossen Rates
-1. ABSCHNITT
+
+3.1 Stellung der Mitglieder des Grossen Rates
+3.1.1
+
 Entstehung und Beendigung der Zugehörigkeit
+
 Art. 47
-1 Die Mitglieder des Grossen Rates treten ihr Amt unmittelbar nach der
-Vereidigung an.
-2 Ein Mitglied des Grossen Rates kann jederzeit seinen Rücktritt aus dem
-Grossen Rat erklären. Es teilt den Rücktritt der Präsidentin oder dem
-Präsidenten schriftlich mit und gibt an, auf welches Datum es zurücktritt.
-3 Der Grosse Rat erklärt auf Antrag des Büros ein Mitglied als
-zurückgetreten, wenn es:
+1
+Die Mitglieder des Grossen Rates treten ihr Amt unmittelbar nach der Vereidigung an.
+2
+Ein Mitglied des Grossen Rates kann jederzeit seinen Rücktritt aus dem
+Grossen Rat erklären. Es teilt den Rücktritt der Präsidentin oder dem Präsidenten schriftlich mit und gibt an, auf welches Datum es zurücktritt.
+3
+Der Grosse Rat erklärt auf Antrag des Büros ein Mitglied als zurückgetreten, wenn es:
 a) sich weigert, den Eid oder das feierliche Versprechen zu leisten;
 b) die Wählbarkeitsvoraussetzungen nicht mehr erfüllt;
-c) die Bestimmungen über die Unvereinbarkeiten nicht beachtet;
-d) trotz einer Verwarnung durch das Büro nicht gewissenhaft an den
-Sitzungen teilnimmt.
-4 Das Sekretariat benachrichtigt unverzüglich das zuständige Oberamt,
-damit es die Nachfolge des zurückgetretenen Mitglieds regeln kann.
-2. ABSCHNITT
-Rechte
-Art. 48
-
-Im Allgemeinen
-
-1 In den Grenzen der gesetzlichen und reglementarischen Bestimmungen
-
-hat jedes Mitglied des Grossen Rates insbesondere folgende Rechte:
-a) Es kann während der Verhandlungen des Grossen Rates und der
-Kommissionen, denen es angehört, das Wort ergreifen und Anträge
-stellen.
-b) Es kann an den Abstimmungen und Wahlen teilnehmen.
-c) Es kann parlamentarische Vorstösse einreichen.
-18
-
-Grossratsgesetz
+17
 
 121.1
 
+Grossratsgesetz
+
+c)
+d)
+
+die Bestimmungen über die Unvereinbarkeiten nicht beachtet;
+trotz einer Verwarnung durch das Büro nicht gewissenhaft an den Sitzungen teilnimmt.
+4
+Das Sekretariat benachrichtigt unverzüglich das zuständige Oberamt, damit
+es die Nachfolge des zurückgetretenen Mitglieds regeln kann.
+3.1.2
+
+Rechte
+
+Art. 48
+Im Allgemeinen
+1
+In den Grenzen der gesetzlichen und reglementarischen Bestimmungen hat
+jedes Mitglied des Grossen Rates insbesondere folgende Rechte:
+a) Es kann während der Verhandlungen des Grossen Rates und der Kommissionen, denen es angehört, das Wort ergreifen und Anträge stellen.
+b) Es kann an den Abstimmungen und Wahlen teilnehmen.
+c) Es kann parlamentarische Vorstösse einreichen.
 d) Es erhält Sitzungsgeld und Reiseentschädigungen sowie gegebenenfalls
-weitere Entschädigungen für die Ausführung von besonderen
-Aufgaben.
-e) Es erhält die Unterlagen und die Auskünfte, die für die
-parlamentarische Arbeit notwendig sind.
-f) Es kann sich mit anderen Mitgliedern des Grossen Rates zusammentun,
+weitere Entschädigungen für die Ausführung von besonderen Aufgaben.
+e) Es erhält die Unterlagen und die Auskünfte, die für die parlamentarische Arbeit notwendig sind.
+f)
+Es kann sich mit anderen Mitgliedern des Grossen Rates zusammentun,
 um eine Fraktion zu bilden.
-2 Es drückt sich in der Amtssprache seiner Wahl aus.
+2
+Es drückt sich in der Amtssprache seiner Wahl aus.
 Art. 49
-
 Äusserungsfreiheit
-
-1 Die Äusserungsfreiheit der Mitglieder des Grossen Rates in der Ausübung
-
-ihrer parlamentarischen Tätigkeit wird im Rahmen der Verfassung und
-dieses Gesetzes gewährleistet.
-2 Die Einschränkungen im Zusammenhang mit der Organisation der
-Beratungen und der Sitzungsordnung bleiben vorbehalten.
-3 Der Grosse Rat hebt die Immunität in den Fällen und gemäss dem
-Verfahren nach den Artikeln 172 und 173 auf.
+1
+Die Äusserungsfreiheit der Mitglieder des Grossen Rates in der Ausübung
+ihrer parlamentarischen Tätigkeit wird im Rahmen der Verfassung und dieses
+Gesetzes gewährleistet.
+2
+Die Einschränkungen im Zusammenhang mit der Organisation der Beratungen und der Sitzungsordnung bleiben vorbehalten.
+3
+Der Grosse Rat hebt die Immunität in den Fällen und gemäss dem Verfahren nach den Artikeln 172 und 173 auf.
 Art. 50
-
 Parlamentarisches Referendum
+1
+Die Ausübung des Finanzreferendumsrechts durch einen Viertel der Mitglieder des Grossen Rates (Art. 99 Abs. 3 KV) richtet sich nach dem Gesetz
+über die Ausübung der politischen Rechte.
 
-Die Ausübung des Finanzreferendumsrechts durch einen Viertel der
-Mitglieder des Grossen Rates (Art. 99 Abs. 3 KV) richtet sich nach dem
-Gesetz über die Ausübung der politischen Rechte.
+18
+
+121.1
+
+Grossratsgesetz
+
 Art. 51
-
 Unterlagen
-
-1 Jedes Mitglied des Grossen Rates erhält die wichtigsten Unterlagen; dazu
-
+1
+Jedes Mitglied des Grossen Rates erhält die wichtigsten Unterlagen; dazu
 gehören mindestens:
 a) die Kantonsverfassung;
 b) die Gesetzgebung über den Grossen Rat;
 c) die Gesetzgebung über die Ausübung der politischen Rechte;
 d) der Parlamentsleitfaden.
-2 Die Mitglieder des Grossen Rates erhalten von Amtes wegen die
-gedruckte Fassung des Amtlichen Tagblatts der Sitzungen des Grossen
-Rates. Wenn sie darauf verzichten wollen, teilen sie dies dem Sekretariat
-mit.
-3 Auf Verlangen erhalten sie ein Gratisabonnement für die Amtliche
-Sammlung des Kantons Freiburg und das Amtsblatt des Kantons Freiburg
-und können die Systematische Gesetzessammlung des Kantons Freiburg
-und ihre Nachführungen zu einem vergünstigten Preis beziehen.
-
-19
-
-Grossratsgesetz
-
-121.1
-
-4 Sie geben dem Sekretariat an, in welcher Amtssprache sie die Unterlagen
-
+2
+Die Mitglieder des Grossen Rates erhalten von Amtes wegen die gedruckte
+Fassung des Amtlichen Tagblatts der Sitzungen des Grossen Rates. Wenn sie
+darauf verzichten wollen, teilen sie dies dem Sekretariat mit.
+3
+Auf Verlangen erhalten sie ein Gratisabonnement für die Amtliche Sammlung des Kantons Freiburg und das Amtsblatt des Kantons Freiburg und können die Systematische Gesetzessammlung des Kantons Freiburg und ihre
+Nachführungen zu einem vergünstigten Preis beziehen.
+4
+Sie geben dem Sekretariat an, in welcher Amtssprache sie die Unterlagen
 erhalten wollen.
 Art. 52
-
 Legitimationsausweis
-
+1
 Die Mitglieder des Grossen Rates können vom Sekretariat die Ausstellung
-einer Bestätigung oder eines Legitimationsausweises verlangen. Dieser
-muss zurückgegeben werden, sobald die entsprechende Funktion nicht
-mehr ausgeübt wird.
-3. ABSCHNITT
+einer Bestätigung oder eines Legitimationsausweises verlangen. Dieser muss
+zurückgegeben werden, sobald die entsprechende Funktion nicht mehr ausgeübt wird.
+3.1.3
+
 Pflichten
+
 Art. 53
 Im Allgemeinen
+1
 In den Grenzen der gesetzlichen und reglementarischen Bestimmungen hat
 jedes Mitglied des Grossen Rates insbesondere folgende Pflichten:
-a) Es muss an den Sitzungen des Grossen Rates und an denjenigen der
-Organe, denen es angehört, teilnehmen, ausser es sei aus triftigen
-Gründen verhindert.
-b) Es muss besondere Verbindungen zu privaten und öffentlichen
-Interessen offenlegen.
+a) Es muss an den Sitzungen des Grossen Rates und an denjenigen der Organe, denen es angehört, teilnehmen, ausser es sei aus triftigen Gründen
+verhindert.
+b) Es muss besondere Verbindungen zu privaten und öffentlichen Interessen offenlegen.
 c) Es muss in den Fällen, die in der Gesetzgebung vorgesehen sind, in den
 Ausstand treten.
 d) Es muss die Würde seines Amtes wahren.
 e) Es muss das Amtsgeheimnis wahren.
+
+19
+
+121.1
+
+Grossratsgesetz
+
 Art. 54
-
 Bei Abwesenheit
-
-1 Das Mitglied, das an der Teilnahme an einer Sitzung des Grossen Rates
-
+1
+Das Mitglied, das an der Teilnahme an einer Sitzung des Grossen Rates
 oder eines seiner Organe ganz oder teilweise verhindert ist oder im Verlauf
 einer Sitzung weggehen muss, teilt dies mit einer Begründung unverzüglich
 der Präsidentin oder dem Präsidenten mit.
-2 Ein Mitglied kann aufgefordert werden zu bleiben, wenn sonst das
-Quorum nicht mehr erreicht wird, es sei denn, es habe der Präsidentin oder
-dem Präsidenten rechtzeitig mitgeteilt, dass es verhindert ist.
-3 Hat ein Mitglied keine Dispens der Präsidentin oder des Präsidenten oder
-keine vom Büro als ausreichend anerkannte Begründung, so wird es im
-Sitzungsjournal oder im Protokoll als abwesend aufgeführt. Das gilt auch,
-wenn ein Mitglied spätestens nach einer halben Stunde nach
-Sitzungseröffnung nicht anwesend ist.
+2
+Ein Mitglied kann aufgefordert werden zu bleiben, wenn sonst das Quorum
+nicht mehr erreicht wird, es sei denn, es habe der Präsidentin oder dem Präsidenten rechtzeitig mitgeteilt, dass es verhindert ist.
+3
+Hat ein Mitglied keine Dispens der Präsidentin oder des Präsidenten oder
+keine vom Büro als ausreichend anerkannte Begründung, so wird es im Sitzungsjournal oder im Protokoll als abwesend aufgeführt. Das gilt auch, wenn
+ein Mitglied spätestens nach einer halben Stunde nach Sitzungseröffnung
+nicht anwesend ist.
+4
+Ist ein Mitglied des Grossen Rates entschuldigt oder abwesend, oder steht
+sein Name bei einer Abstimmung unter Namensaufruf oder bei einer Kontrolle des Quorums nicht auf der Liste, so erhält es weder Sitzungsgeld noch Reiseentschädigungen.
+5
+Wenn ein Mitglied nicht regelmässig an den Sitzungen teilnimmt, wird es
+vom Büro verwarnt; gegebenenfalls sorgt das Büro dafür, dass es in der
+betreffenden Kommission ersetzt wird. Tritt keine Besserung ein, so beantragt das Büro dem Grossen Rat, das Mitglied als zurückgetreten zu erklären.
+6
+Allenfalls müssen alle Massnahmen ergriffen werden, um die erhöhte Gefahr von Persönlichkeitsverletzungen auf Grund des Bearbeitens von besonders schützenswerten Personendaten im Sinn der Gesetzgebung über den Datenschutz abzuwenden.
+Art. 55
+Verpflichtung zur Offenlegung der Interessenbindungen
+1
+Das Meldeverfahren, das Register und die Auskunftserteilung im Zusammenhang mit besonderen Verbindungen der Mitglieder des Grossen Rates zu
+privaten oder öffentlichen Interessen werden in der Gesetzgebung über die
+Information und den Zugang zu Dokumenten geregelt.
+2
+Die Mitglieder des Grossen Rates sind ferner bei Wortmeldungen vor dem
+Rat und seinen Organen über ein Geschäft im Zusammenhang mit einer solchen Interessenbindung verpflichtet, auf diese Bindung hinzuweisen.
 
 20
 
-Grossratsgesetz
-
 121.1
 
-4 Ist ein Mitglied des Grossen Rates entschuldigt oder abwesend, oder steht
+Grossratsgesetz
 
-sein Name bei einer Abstimmung unter Namensaufruf oder bei einer
-Kontrolle des Quorums nicht auf der Liste, so erhält es weder Sitzungsgeld
-noch Reiseentschädigungen.
-5 Wenn ein Mitglied nicht regelmässig an den Sitzungen teilnimmt, wird es
-vom Büro verwarnt; gegebenenfalls sorgt das Büro dafür, dass es in der
-betreffenden Kommission ersetzt wird. Tritt keine Besserung ein, so
-beantragt das Büro dem Grossen Rat, das Mitglied als zurückgetreten zu
-erklären.
-6 Allenfalls müssen alle Massnahmen ergriffen werden, um die erhöhte
-Gefahr von Persönlichkeitsverletzungen auf Grund des Bearbeitens von
-besonders schützenswerten Personendaten im Sinn der Gesetzgebung über
-den Datenschutz abzuwenden.
-Art. 55
-
-Verpflichtung zur Offenlegung der Interessenbindungen
-
-1
-
-Das Meldeverfahren, das Register und die Auskunftserteilung im
-Zusammenhang mit besonderen Verbindungen der Mitglieder des Grossen
-Rates zu privaten oder öffentlichen Interessen werden in der Gesetzgebung
-über die Information und den Zugang zu Dokumenten geregelt.
-2 Die Mitglieder des Grossen Rates sind ferner bei Wortmeldungen vor dem
-Rat und seinen Organen über ein Geschäft im Zusammenhang mit einer
-solchen Interessenbindung verpflichtet, auf diese Bindung hinzuweisen.
 Art. 56
-
-Ausstand
-a) Fälle
-1 Während der Sitzungen des Grossen Rates und seiner Organe verzichtet
-ein Mitglied des Grossen Rates auf die Teilnahme an der Diskussion und an
-der Abstimmung, wenn der behandelte Gegenstand folgende Personen
-privat besonders betrifft:
+Ausstand – Fälle
+1
+Während der Sitzungen des Grossen Rates und seiner Organe verzichtet ein
+Mitglied des Grossen Rates auf die Teilnahme an der Diskussion und an der
+Abstimmung, wenn der behandelte Gegenstand folgende Personen privat besonders betrifft:
 a) das Mitglied des Grossen Rates selbst;
-b) die Person, mit der es verheiratet ist oder mit der es in einer
-eingetragenen Partnerschaft oder in gemeinsamem Haushalt lebt, oder
-eine Person, mit der es in gerader Linie verwandt oder verschwägert ist;
-c) eine natürliche Person, deren gesetzlicher Vertreter, Beistand oder
-Beauftragter es ist;
+b) die Person, mit der es verheiratet ist oder mit der es in einer eingetrage nen Partnerschaft oder in gemeinsamem Haushalt lebt, oder eine Person, mit der es in gerader Linie verwandt oder verschwägert ist;
+c) eine natürliche Person, deren gesetzlicher Vertreter, Beistand oder Beauftragter es ist;
 d) …
-2 In folgenden Fällen gilt diese Bestimmung nicht:
-
-21
-
-Grossratsgesetz
-
-121.1
-
+2
+In folgenden Fällen gilt diese Bestimmung nicht:
 a) bei der Prüfung von parlamentarischen Vorstössen, von Gesetzes- oder
 Parlamentsverordnungsentwürfen sowie bei den Beratungen und den
 Abstimmungen über den ganzen Voranschlag oder die ganze Rechnung;
 b) bei den Wahlen.
-3…
-4 Die Ausstandsregeln gelten nicht, wenn durch das Offenlegen eines
-Mandats das Berufsgeheimnis verletzt würde.
+3
+…
+4
+Die Ausstandsregeln gelten nicht, wenn durch das Offenlegen eines Mandats das Berufsgeheimnis verletzt würde.
 Art. 57
-b) Verfahren
-1 Muss eine Person in den Ausstand treten, so teilt sie dies der Präsidentin
-oder dem Präsidenten des Grossen Rates oder der Kommission
-unverzüglich mit und gibt den Grund für den Ausstand an. Sie verlässt für
-die Dauer der Prüfung des betreffenden Geschäfts den Saal, nachdem die
-Präsidentin oder der Präsident eine entsprechende Mitteilung gemacht hat.
-2 Der Ausstand wird im Sitzungsjournal oder im Protokoll festgehalten.
-3 Ist der Ausstand innerhalb einer Kommission streitig, so entscheidet das
-Büro endgültig.
-4 In der Sitzung des Plenums auftretende Streitfälle werden mit einem
-Ordnungsantrag zur Abstimmung gebracht.
-Art. 58
-
-c) Wirkung
-
+Ausstand – Verfahren
 1
-
-Ist ein Mitglied, das dazu verpflichtet gewesen wäre, nicht in den
-Ausstand getreten, so hat das nicht zur Folge, dass der Entscheid des
-Grossen Rates ungültig ist.
-2 Erachtet es der Grosse Rat als möglich, dass das Ergebnis einer
-Abstimmung dadurch, dass ein Mitglied pflichtwidrig nicht in den
-Ausstand getreten ist, verfälscht wurde, so kann er beschliessen, dass erneut
-abgestimmt wird, solange die Sitzung, in der die Schlussabstimmung
-stattgefunden hat, noch nicht beendet ist.
-
-22
-
-Grossratsgesetz
+Muss eine Person in den Ausstand treten, so teilt sie dies der Präsidentin
+oder dem Präsidenten des Grossen Rates oder der Kommission unverzüglich
+mit und gibt den Grund für den Ausstand an. Sie verlässt für die Dauer der
+Prüfung des betreffenden Geschäfts den Saal, nachdem die Präsidentin oder
+der Präsident eine entsprechende Mitteilung gemacht hat.
+2
+Der Ausstand wird im Sitzungsjournal oder im Protokoll festgehalten.
+3
+Ist der Ausstand innerhalb einer Kommission streitig, so entscheidet das
+Büro endgültig.
+4
+In der Sitzung des Plenums auftretende Streitfälle werden mit einem Ordnungsantrag zur Abstimmung gebracht.
+Art. 58
+Ausstand – Wirkung
+1
+Ist ein Mitglied, das dazu verpflichtet gewesen wäre, nicht in den Ausstand
+getreten, so hat das nicht zur Folge, dass der Entscheid des Grossen Rates ungültig ist.
+21
 
 121.1
 
-5. KAPITEL
+Grossratsgesetz
+
+Erachtet es der Grosse Rat als möglich, dass das Ergebnis einer Abstimmung dadurch, dass ein Mitglied pflichtwidrig nicht in den Ausstand getreten
+ist, verfälscht wurde, so kann er beschliessen, dass erneut abgestimmt wird,
+solange die Sitzung, in der die Schlussabstimmung stattgefunden hat, noch
+nicht beendet ist.
+2
+
+3.2
+
 Parlamentarische Vorstösse
-1. ABSCHNITT
+
+3.2.1
+
 Allgemeine Bestimmungen
+
 Art. 59
 Verfasserinnen und Verfasser und Arten
-1 Die Mitglieder, das Büro und die ständigen Kommissionen des Grossen
-Rates können folgende Arten von parlamentarischen Vorstössen einreichen:
+1
+Die Mitglieder, das Büro und die ständigen Kommissionen des Grossen Rates können folgende Arten von parlamentarischen Vorstössen einreichen:
 a) die Motion;
 b) das Postulat;
 c) die Anfrage;
 d) den Auftrag;
 e) die parlamentarische Initiative;
-f) die Resolution;
+f)
+die Resolution;
 g) die Eingabe einschliesslich des Ordnungsantrags.
-2 Die Bestimmungen über die Mindestanzahl Unterschriften für gewisse
-parlamentarische Vorstösse bleiben vorbehalten.
-3 Das Recht einer Kommission, einer Kommissionsminderheit oder von
-Mitgliedern des Grossen Rates, bei der Prüfung von Erlassentwürfen
-Änderungsanträge zu stellen und bei der Beratung von anderen Geschäften
-Anträge zu stellen, bleibt vorbehalten.
-4 Die Bestimmungen der Spezialgesetzgebung über das interkantonale
-Recht bleiben vorbehalten.
+2
+Die Bestimmungen über die Mindestanzahl Unterschriften für gewisse parlamentarische Vorstösse bleiben vorbehalten.
+3
+Das Recht einer Kommission, einer Kommissionsminderheit oder von Mitgliedern des Grossen Rates, bei der Prüfung von Erlassentwürfen Änderungsanträge zu stellen und bei der Beratung von anderen Geschäften Anträge zu
+stellen, bleibt vorbehalten.
+4
+Die Bestimmungen der Spezialgesetzgebung über das interkantonale Recht
+bleiben vorbehalten.
 Art. 60
-
 Grundsätze
-
 1
+Die parlamentarischen Vorstösse werden schriftlich eingereicht und enthalten eine kurze Begründung. Der Gegenstand muss klar bestimmt werden können, er muss die Einheit der Materie wahren. Sie können jederzeit eingereicht
+werden.
 
-Die parlamentarischen Vorstösse werden schriftlich eingereicht und
-enthalten eine kurze Begründung. Der Gegenstand muss klar bestimmt
-werden können, er muss die Einheit der Materie wahren. Sie können
-jederzeit eingereicht werden.
-2 Die Motion, das Postulat, der Auftrag und die parlamentarische Initiative
+22
+
+121.1
+
+Grossratsgesetz
+
+Die Motion, das Postulat, der Auftrag und die parlamentarische Initiative
 werden dem Staatsrat zur Stellungnahme vorgelegt. Anschliessend wird im
 Grossen Rat über die Erheblicherklärung beraten. Die Verfasserinnen und
 Verfasser ergreifen in der Diskussion als Erste das Wort und können den
-Vorstoss bis spätestens am Ende ihrer Wortmeldung ganz oder teilweise
-zurückziehen.
-
-23
-
-Grossratsgesetz
-
-121.1
-
-3 Resolutionen und Eingaben können zurückgezogen werden, solange die
-
+Vorstoss bis spätestens am Ende ihrer Wortmeldung ganz oder teilweise zurückziehen.
+3
+Resolutionen und Eingaben können zurückgezogen werden, solange die
 Diskussion darüber nicht geschlossen wurde.
-4 Wird ein parlamentarischer Vorstoss von einem Mitglied des Grossen
-Rates allein eingereicht und gehört die Verfasserin oder der Verfasser dem
-Grossen Rat nicht mehr an, so wird der Vorstoss abgeschrieben, sofern er
-nicht spätestens vor dem Ende der auf den Rücktritt folgenden Session von
-einer Mitunterzeichnerin oder einem Mitunterzeichner übernommen wird.
-Der Staatsrat hat indessen auf jeden Fall die Möglichkeit, auf eine Anfrage,
-deren Verfasserin oder Verfasser dem Grossen Rat nicht mehr angehört, zu
-antworten.
+4
+Wird ein parlamentarischer Vorstoss von einem Mitglied des Grossen Rates
+allein eingereicht und gehört die Verfasserin oder der Verfasser dem Grossen
+Rat nicht mehr an, so wird der Vorstoss abgeschrieben, sofern er nicht spätestens vor dem Ende der auf den Rücktritt folgenden Session von einer Mitunterzeichnerin oder einem Mitunterzeichner übernommen wird. Der Staatsrat
+hat indessen auf jeden Fall die Möglichkeit, auf eine Anfrage, deren Verfasserin oder Verfasser dem Grossen Rat nicht mehr angehört, zu antworten.
+2
+
 Art. 61
-
 Unterschriften und Datensicherheit
-
-1 Ein parlamentarischer Vorstoss wird von höchstens zwei Verfasserinnen
-
-und Verfassern unterzeichnet. Trägt der Vorstoss mehr als zwei
-Unterschriften und werden keine näheren Angaben gemacht, so werden die
-beiden ersten als diejenigen der Verfasserinnen und Verfasser und die
-weiteren als diejenigen der Mitunterzeichnerinnen und Mitunterzeichner
-betrachtet.
-2 Wenn von der Gesetzgebung eine Mindestzahl von Unterschriften
-vorgeschrieben wird, unterzeichnen die Verfasserinnen und Verfasser als
-erste, nachher werden die weiteren Unterschriften hinzugefügt, bis die
-Mindestzahl erreicht ist. Tritt eine der Verfasserinnen oder einer der
-Verfasser aus dem Grossen Rat zurück oder zieht sie oder er die
-Unterschrift zurück, so wird der parlamentarische Vorstoss abgeschrieben,
-sofern er nicht spätestens vor dem Ende der folgenden Session von einer
-Mitunterzeichnerin oder einem Mitunterzeichner übernommen wird.
-3 Wenn die Echtheit und die Vollständigkeit der Daten garantiert sind, kann
-das Sekretariat des Grossen Rates parlamentarische Vorstösse auch in
-elektronischer Form entgegennehmen.
+1
+Ein parlamentarischer Vorstoss wird von höchstens zwei Verfasserinnen
+und Verfassern unterzeichnet. Trägt der Vorstoss mehr als zwei Unterschriften und werden keine näheren Angaben gemacht, so werden die beiden ersten
+als diejenigen der Verfasserinnen und Verfasser und die weiteren als diejenigen der Mitunterzeichnerinnen und Mitunterzeichner betrachtet.
+2
+Wenn von der Gesetzgebung eine Mindestzahl von Unterschriften vorgeschrieben wird, unterzeichnen die Verfasserinnen und Verfasser als erste,
+nachher werden die weiteren Unterschriften hinzugefügt, bis die Mindestzahl
+erreicht ist. Tritt eine der Verfasserinnen oder einer der Verfasser aus dem
+Grossen Rat zurück oder zieht sie oder er die Unterschrift zurück, so wird der
+parlamentarische Vorstoss abgeschrieben, sofern er nicht spätestens vor dem
+Ende der folgenden Session von einer Mitunterzeichnerin oder einem Mitunterzeichner übernommen wird.
+3
+Wenn die Echtheit und die Vollständigkeit der Daten garantiert sind, kann
+das Sekretariat des Grossen Rates parlamentarische Vorstösse auch in elektronischer Form entgegennehmen.
 Art. 62
 Öffentlicher Charakter
-1 Den Mitgliedern des Grossen Rates werden abgegeben und sodann nach
-Artikel 97 der Öffentlichkeit und den Medien bekannt gegeben:
+1
+Den Mitgliedern des Grossen Rates werden abgegeben und sodann nach Artikel 97 der Öffentlichkeit und den Medien bekannt gegeben:
 a) die parlamentarischen Vorstösse, nach ihrer Überweisung an den
 Staatsrat;
-b) die Antworten auf parlamentarische Vorstösse, nachdem deren
-Verfasserinnen und Verfasser informiert worden sind.
-2 Die Verfasserinnen und Verfasser der Vorstösse gelangen nicht selbst an
-die Medien.
-
-24
-
-Grossratsgesetz
+b) die Antworten auf parlamentarische Vorstösse, nachdem deren Verfasserinnen und Verfasser informiert worden sind.
+23
 
 121.1
 
-3 Die parlamentarischen Vorstösse und die Antworten des Staatsrats werden
+Grossratsgesetz
 
-in das Amtliche Tagblatt der Session, die ihrer Überweisung folgt,
-aufgenommen; die Anfragen werden jedoch erst mit ihrer Antwort in das
-Amtliche Tagblatt aufgenommen.
+Die Verfasserinnen und Verfasser der Vorstösse gelangen nicht selbst an die
+Medien.
+3
+Die parlamentarischen Vorstösse und die Antworten des Staatsrats werden
+in das Amtliche Tagblatt der Session, die ihrer Überweisung folgt, aufgenommen; die Anfragen werden jedoch erst mit ihrer Antwort in das Amtliche
+Tagblatt aufgenommen.
+2
+
 Art. 63
 Gemeinsame Antwort
-1 Der Staatsrat kann mehrere parlamentarische Vorstösse mit verwandtem
-Inhalt gemeinsam beantworten.
-2 In seiner Antwort muss er jedoch klar zu den einzelnen Vorstössen
-Stellung nehmen.
+1
+Der Staatsrat kann mehrere parlamentarische Vorstösse mit verwandtem Inhalt gemeinsam beantworten.
+2
+In seiner Antwort muss er jedoch klar zu den einzelnen Vorstössen Stellung
+nehmen.
 Art. 64
-
-Direkte Folge
-a) Allgemeines
-1 Ist der Staatsrat mit dem Antrag in einem parlamentarischen Vorstoss
-einverstanden, so kann er ihm direkt Folge geben.
-2 Er reicht in diesem Fall innert der Antwortfrist einen Bericht, einen
-Erlassentwurf oder einen ergänzenden Entwurf (Art. 66 Abs. 1) ein.
-3 Bei einem Auftrag erlässt er die Bestimmungen oder trifft die
-gewünschten Massnahmen und macht einen Bericht über die Folge, die er
-dem Auftrag gegeben hat.
-4 Wenn der Staatsrat mit einem Antrag nicht einverstanden ist, kann er der
+Direkte Folge – Allgemeines
+1
+Ist der Staatsrat mit dem Antrag in einem parlamentarischen Vorstoss einverstanden, so kann er ihm direkt Folge geben.
+2
+Er reicht in diesem Fall innert der Antwortfrist einen Bericht, einen Erlassentwurf oder einen ergänzenden Entwurf (Art. 66 Abs. 1) ein.
+3
+Bei einem Auftrag erlässt er die Bestimmungen oder trifft die gewünschten
+Massnahmen und macht einen Bericht über die Folge, die er dem Auftrag gegeben hat.
+4
+Wenn der Staatsrat mit einem Antrag nicht einverstanden ist, kann er der
 Antwort direkt einen Gegenentwurf beifügen (Art. 66 Abs. 2).
 Art. 65
-b) Entscheid des Büros
-1 Das Büro hört die Verfasserinnen und Verfasser eines parlamentarischen
+Direkte Folge – Entscheid des Büros
+1
+Das Büro hört die Verfasserinnen und Verfasser eines parlamentarischen
 Vorstosses, dem der Staatsrat direkt Folge geleistet hat, an und entscheidet
 dann, ob auf die Erheblicherklärung verzichtet werden soll.
-2 Verzichtet das Büro auf die Erheblicherklärung, so beauftragt es eine
-Kommission damit, den Entwurf oder den Gegenentwurf des Staatsrats zu
-prüfen, oder überweist allenfalls dem Grossen Rat den Bericht des
-Staatsrats.
+2
+Verzichtet das Büro auf die Erheblicherklärung, so beauftragt es eine Kommission damit, den Entwurf oder den Gegenentwurf des Staatsrats zu prüfen,
+oder überweist allenfalls dem Grossen Rat den Bericht des Staatsrats.
 Art. 66
-
 Ergänzender Entwurf und Gegenentwurf
-
 1
+Der ergänzende Entwurf dient dazu, einen vollständigen Erlass zu unterbreiten, der den einschlägigen Anforderungen entspricht und sich harmonisch in
+die bestehende Gesetzgebung einfügt, aber materiell dem Vorstoss entspricht.
+2
+Ein Gegenentwurf hat die Form eines ausgearbeiteten Erlasses mit Anträgen, die materiell von der Motion oder der parlamentarischen Initiative verschieden sind, ohne aber von deren Materie abzuweichen.
+24
 
-Der ergänzende Entwurf dient dazu, einen vollständigen Erlass zu
-unterbreiten, der den einschlägigen Anforderungen entspricht und sich
-harmonisch in die bestehende Gesetzgebung einfügt, aber materiell dem
-Vorstoss entspricht.
-2 Ein Gegenentwurf hat die Form eines ausgearbeiteten Erlasses mit
-Anträgen, die materiell von der Motion oder der parlamentarischen
-Initiative verschieden sind, ohne aber von deren Materie abzuweichen.
-25
+121.1
 
 Grossratsgesetz
 
 Art. 67
-
-121.1
-
 Dringlichkeit
-
+1
 Die Abweichungen, die bei Dringlichkeit (Art. 174 und 175) vorgesehen
 oder beschlossen werden, bleiben vorbehalten.
 Art. 68
-
 Jährlicher Bericht
+1
+Der Staatsrat erstellt jedes Jahr im Rechenschaftsbericht die Liste der Vorstösse, denen er im Verlauf des Berichtsjahrs Folge gegeben hat, und macht
+einen kurz begründeten Bericht über den Stand der noch hängigen Motionen,
+Postulate und Aufträge und darüber, wie er ihnen Folge zu geben gedenkt.
+3.2.2
 
-Der Staatsrat erstellt jedes Jahr im Rechenschaftsbericht die Liste der
-Vorstösse, denen er im Verlauf des Berichtsjahrs Folge gegeben hat, und
-macht einen kurz begründeten Bericht über den Stand der noch hängigen
-Motionen, Postulate und Aufträge und darüber, wie er ihnen Folge zu
-geben gedenkt.
-2. ABSCHNITT
 Motion
+
 Art. 69
-
 Gegenstand
-
-Die Motion ist der Antrag an den Grossen Rat, den Staatsrat zu
-verpflichten, ihm einen Erlassentwurf mit folgendem Inhalt vorzulegen:
-a) rechtliche Bestimmungen in der Verfassung, in einem Gesetz oder in
-einer Parlamentsverordnung;
+1
+Die Motion ist der Antrag an den Grossen Rat, den Staatsrat zu verpflichten,
+ihm einen Erlassentwurf mit folgendem Inhalt vorzulegen:
+a) rechtliche Bestimmungen in der Verfassung, in einem Gesetz oder in einer Parlamentsverordnung;
 b) den Beitritt zu einem interkantonalen oder internationalen Vertrag oder
 dessen Kündigung;
 c) Beschlüsse, die in der Form eines Dekrets erlassen werden müssen;
 d) die Ausübung des Initiativ- und Referendumsrechts des Kantons auf
 eidgenössischer Ebene.
 Art. 70
-
-Einreichen
-a) Allgemeines
-1 Die Motion wird beim Sekretariat eingereicht.
-2 Sie wird als allgemeine Anregung oder als ausgearbeiteter Entwurf in
-einer Amtssprache nach Wahl der Verfasserin oder des Verfassers oder in
-beiden Amtssprachen formuliert.
+Einreichen – Allgemeines
+1
+Die Motion wird beim Sekretariat eingereicht.
+2
+Sie wird als allgemeine Anregung oder als ausgearbeiteter Entwurf in einer
+Amtssprache nach Wahl der Verfasserin oder des Verfassers oder in beiden
+Amtssprachen formuliert.
 Art. 71
-b) Begründung und Überweisung
-1 Die Motion wird kurz begründet; die Begründung muss bis spätestens am
-Ende der Session, die auf die Einreichung der Motion folgt, abgegeben
-werden.
-2 Das Sekretariat registriert die Motion und überweist sie sofort nach der
-Begründung der Staatskanzlei, um die Stellungnahme des Staatsrats
-einzuholen.
-26
+Einreichen – Begründung und Überweisung
+1
+Die Motion wird kurz begründet; die Begründung muss bis spätestens am
+Ende der Session, die auf die Einreichung der Motion folgt, abgegeben werden.
+2
+Das Sekretariat registriert die Motion und überweist sie sofort nach der Begründung der Staatskanzlei, um die Stellungnahme des Staatsrats einzuholen.
+3
+Wenn nötig überweist das Sekretariat mehrere eingegangene Motionen
+gemeinsam; sie müssen spätestens bis zum Ende der nächsten Session überwiesen werden.
 
-Grossratsgesetz
+25
 
 121.1
 
-3 Wenn nötig überweist das Sekretariat mehrere eingegangene Motionen
+Grossratsgesetz
 
-gemeinsam; sie müssen spätestens bis zum Ende der nächsten Session
-überwiesen werden.
 Art. 72
-
-Antwort des Staatsrats
-a) Im Allgemeinen
-1 Der Staatsrat antwortet spätestens fünf Monate nach der Überweisung der
-Motion an die Staatskanzlei. Auf begründetes Gesuch hin kann das Büro
-diese Frist verlängern; es hört die Verfasserin oder den Verfasser der
-Motion an.
-2 In seiner Antwort beantragt der Staatsrat die Annahme oder die
-Ablehnung der Motion. Er nimmt gegebenenfalls Stellung zur Zulässigkeit
-und äussert sich zusammenfassend zu den wichtigsten Punkten, die in einer
-Botschaft stehen müssen, insbesondere zu den allfälligen finanziellen und
-personellen Auswirkungen der Motion.
+Antwort des Staatsrats – Im Allgemeinen
+1
+Der Staatsrat antwortet spätestens fünf Monate nach der Überweisung der
+Motion an die Staatskanzlei. Auf begründetes Gesuch hin kann das Büro diese Frist verlängern; es hört die Verfasserin oder den Verfasser der Motion an.
+2
+In seiner Antwort beantragt der Staatsrat die Annahme oder die Ablehnung
+der Motion. Er nimmt gegebenenfalls Stellung zur Zulässigkeit und äussert
+sich zusammenfassend zu den wichtigsten Punkten, die in einer Botschaft
+stehen müssen, insbesondere zu den allfälligen finanziellen und personellen
+Auswirkungen der Motion.
 Art. 73
-b) Besondere Fälle
-1 Wurde die Motion als ausgearbeiteter Entwurf formuliert, so kann der
+Antwort des Staatsrats – Besondere Fälle
+1
+Wurde die Motion als ausgearbeiteter Entwurf formuliert, so kann der
 Staatsrat ausserdem die groben Züge eines Gegenentwurfs darlegen oder
 einen ergänzenden Entwurf ankündigen (Art. 66).
-2 Der Staatsrat kann die Aufteilung der Motion verlangen, wenn sie Punkte
-enthält, die getrennt behandelt werden können. Er nimmt in diesem Fall
-ausdrücklich zu jedem Punkt, aber auch zur Motion als Ganzes Stellung für
-den Fall, dass der Grosse Rat die Aufteilung nicht annimmt.
+2
+Der Staatsrat kann die Aufteilung der Motion verlangen, wenn sie Punkte
+enthält, die getrennt behandelt werden können. Er nimmt in diesem Fall ausdrücklich zu jedem Punkt, aber auch zur Motion als Ganzes Stellung für den
+Fall, dass der Grosse Rat die Aufteilung nicht annimmt.
 Art. 74
-
-Erheblicherklärung
-a) Beratung und Entscheid
-1 Die Motion und die Antwort des Staatsrats werden in einer Sitzung des
+Erheblicherklärung – Beratung und Entscheid
+1
+Die Motion und die Antwort des Staatsrats werden in einer Sitzung des
 Grossen Rates beraten.
-2 Eine Motion kann aufgeteilt werden, wenn sie Punkte enthält, die getrennt
-behandelt werden können. Sie kann nicht in einen anderen
-parlamentarischen Vorstoss umgewandelt werden; die Umwandlung einer
-dringlichen Motion in eine parlamentarische Initiative (Art. 175 Abs. 4)
-bleibt vorbehalten.
-3 Erklärt der Grosse Rat eine Motion erheblich, so überweist er sie an den
+2
+Eine Motion kann aufgeteilt werden, wenn sie Punkte enthält, die getrennt
+behandelt werden können. Sie kann nicht in einen anderen parlamentarischen
+Vorstoss umgewandelt werden; die Umwandlung einer dringlichen Motion in
+eine parlamentarische Initiative (Art. 175 Abs. 4) bleibt vorbehalten.
+3
+Erklärt der Grosse Rat eine Motion erheblich, so überweist er sie an den
 Staatsrat, damit dieser ihr die entsprechende Folge gibt.
 Art. 75
+Erheblicherklärung – Behandlung
+1
+Der Staatsrat muss innert einem Jahr der erheblich erklärten Motion die entsprechende Folge geben.
+2
+Auf Antrag des Staatsrats kann der Grosse Rat bei der Erheblicherklärung
+eine längere Frist festlegen.
+3
+Gegebenenfalls unterbreitet der Staatsrat in derselben Frist einen Gegenentwurf oder einen ergänzenden Entwurf.
+4
+Auf begründetes Gesuch hin kann das Büro die Frist verlängern.
 
-b) Behandlung
-
-1 Der Staatsrat muss innert einem Jahr der erheblich erklärten Motion die
-
-entsprechende Folge geben.
-
-27
-
-Grossratsgesetz
+26
 
 121.1
 
-2 Auf Antrag des Staatsrats kann der Grosse Rat bei der Erheblicherklärung
+Grossratsgesetz
 
-eine längere Frist festlegen.
-3 Gegebenenfalls unterbreitet der Staatsrat in derselben Frist einen
-Gegenentwurf oder einen ergänzenden Entwurf.
-4 Auf begründetes Gesuch hin kann das Büro die Frist verlängern.
-3. ABSCHNITT
+3.2.3
+
 Postulat
 
 Art. 76
-1 Das Postulat ist der Antrag an den Grossen Rat, den Staatsrat zu
-verpflichten, eine bestimmte Frage prüfen zu lassen sowie dazu einen
-Bericht vorzulegen und gegebenenfalls Anträge zu stellen.
-2 Das Verfahren ist dem der Motion ähnlich.
-3 Der Grosse Rat nimmt den Bericht des Staatsrats zur Kenntnis, ausser in
+1
+Das Postulat ist der Antrag an den Grossen Rat, den Staatsrat zu verpflichten, eine bestimmte Frage prüfen zu lassen sowie dazu einen Bericht vorzulegen und gegebenenfalls Anträge zu stellen.
+2
+Das Verfahren ist dem der Motion ähnlich.
+3
+Der Grosse Rat nimmt den Bericht des Staatsrats zur Kenntnis, ausser in
 den Fällen nach Artikel 151 Abs. 3.
-4. ABSCHNITT
+3.2.4
+
 Anfrage
+
 Art. 77
-
 Gegenstand
-
+1
 Die Anfrage ist ein Auskunftsgesuch einer Grossrätin oder eines Grossrats
 an den Staatsrat über Angelegenheiten der Verwaltung.
 Art. 78
-
 Verfahren
-
-1 Die Anfrage wird bei der Staatskanzlei eingereicht; diese übermittelt dem
-
+1
+Die Anfrage wird bei der Staatskanzlei eingereicht; diese übermittelt dem
 Sekretariat eine Kopie.
-2 Der Staatsrat antwortet spätestens innerhalb von 2 Monaten nach der
-Einreichung der Anfrage.
-3 Die Bestimmungen über das beschleunigte Verfahren (Art. 174 und 175)
+2
+Der Staatsrat antwortet spätestens innerhalb von 2 Monaten nach der Einreichung der Anfrage.
+3
+Die Bestimmungen über das beschleunigte Verfahren (Art. 174 und 175)
 sind nicht anwendbar.
-
 Art. 78a Gerichtsverwaltung
-1 Anfragen zur Gerichtsverwaltung werden beim Justizrat eingereicht;
-dieser übermittelt dem Sekretariat eine Kopie.
-2 Der Justizrat antwortet spätestens innerhalb von drei Monaten nach
-Einreichung der Anfrage.
-3 Die Artikel 63 Abs. 1 und 68 gelten sinngemäss.
-28
+1
+Anfragen zur Gerichtsverwaltung werden beim Justizrat eingereicht; dieser
+übermittelt dem Sekretariat eine Kopie.
+2
+Der Justizrat antwortet spätestens innerhalb von drei Monaten nach Einreichung der Anfrage.
+3
+Die Artikel 63 Abs. 1 und 68 gelten sinngemäss.
+3.2.5
 
-Grossratsgesetz
-
-121.1
-
-5. ABSCHNITT
 Auftrag
+
 Art. 79
 Gegenstand
-1 Der Auftrag ist der Antrag an den Grossen Rat, den Staatsrat zu
-veranlassen, in einem Bereich, der in dessen Zuständigkeit steht,
-Massnahmen zu ergreifen.
-2 Der Auftrag ist nicht zulässig, wenn er:
+1
+Der Auftrag ist der Antrag an den Grossen Rat, den Staatsrat zu veranlassen, in einem Bereich, der in dessen Zuständigkeit steht, Massnahmen zu ergreifen.
+
+27
+
+121.1
+
+Grossratsgesetz
+
+Der Auftrag ist nicht zulässig, wenn er:
 a) die Aufgabenteilung oder andere Bestimmungen aus der Verfassung
 oder aus einem Gesetz in Frage stellt, oder
-b) darauf abzielt, eine Verwaltungsverfügung, die im Rahmen eines
-gesetzlichen Verfahrens getroffen werden muss, oder einen
-Beschwerdeentscheid zu beeinflussen.
+b) darauf abzielt, eine Verwaltungsverfügung, die im Rahmen eines gesetzlichen Verfahrens getroffen werden muss, oder einen Beschwerdeentscheid zu beeinflussen.
+2
+
 Art. 80
 Verfahren
-1 Das Verfahren ist ähnlich wie bei der Motion; die folgenden
-Bestimmungen bleiben vorbehalten.
-2 Das Auftragsgesuch wird von mindestens zehn Mitgliedern des Grossen
-Rates unterzeichnet.
-3 Die Erheblicherklärung eines Auftrags gegen die Meinung des Staatsrats
-muss mit qualifiziertem Mehr (Art. 140) beschlossen werden, ausser im
-Fall von fehlender Konformität von Bestimmungen, die dem Veto
-unterstellt sind (Art. 180 Abs. 1 Bst. a).
-6. ABSCHNITT
-Parlamentarische Initiative
-Art. 81
-
-Gegenstand
-
-Die parlamentarische Initiative ist der Antrag, ein Organ des Grossen Rates
-zu beauftragen, einen Erlassentwurf auszuarbeiten, der denselben
-Gegenstand hat wie eine Motion.
-Art. 82
-
-Verfahren
-
 1
+Das Verfahren ist ähnlich wie bei der Motion; die folgenden Bestimmungen
+bleiben vorbehalten.
+2
+Das Auftragsgesuch wird von mindestens zehn Mitgliedern des Grossen Rates unterzeichnet.
+3
+Die Erheblicherklärung eines Auftrags gegen die Meinung des Staatsrats
+muss mit qualifiziertem Mehr (Art. 140) beschlossen werden, ausser im Fall
+von fehlender Konformität von Bestimmungen, die dem Veto unterstellt sind
+(Art. 180 Abs. 1 Bst. a).
+3.2.6
 
-Das Verfahren ist ähnlich wie bei der Motion; die folgenden
-Bestimmungen bleiben vorbehalten.
-2 Bei der Erheblicherklärung kann der Grosse Rat eine parlamentarische
-Initiative in eine Motion oder einen Auftrag umwandeln.
-3 Die Erheblicherklärung einer parlamentarischen Initiative gegen die
-29
+Parlamentarische Initiative
 
-Grossratsgesetz
+Art. 81
+Gegenstand
+1
+Die parlamentarische Initiative ist der Antrag, ein Organ des Grossen Rates
+zu beauftragen, einen Erlassentwurf auszuarbeiten, der denselben Gegenstand
+hat wie eine Motion.
+Art. 82
+Verfahren
+1
+Das Verfahren ist ähnlich wie bei der Motion; die folgenden Bestimmungen
+bleiben vorbehalten.
+2
+Bei der Erheblicherklärung kann der Grosse Rat eine parlamentarische Initiative in eine Motion oder einen Auftrag umwandeln.
+3
+Die Erheblicherklärung einer parlamentarischen Initiative gegen die Meinung des Staatsrats oder die Umwandlung in einen Auftrag muss mit qualifiziertem Mehr beschlossen werden (Art. 140), ausser im Fall nach Artikel 180
+Abs. 2 (fehlende Übereinstimmung von Bestimmungen, die dem Veto unterstellt sind).
+
+28
 
 121.1
 
-Meinung des Staatsrats oder die Umwandlung in einen Auftrag muss mit
-qualifiziertem Mehr beschlossen werden (Art. 140), ausser im Fall nach
-Artikel 180 Abs. 2 (fehlende Übereinstimmung von Bestimmungen, die
-dem Veto unterstellt sind).
+Grossratsgesetz
+
 Art. 83
 Erlassentwurf
-1 Die erheblich erklärte parlamentarische Initiative wird einer Kommission
-überwiesen, die den Auftrag hat, innerhalb der vom Grossen Rat
-festgesetzten Frist einen Erlassentwurf vorzubereiten; die Frist beträgt
-normalerweise ein Jahr. Wurde die parlamentarische Initiative als
-ausgearbeiteter Entwurf eingereicht, so arbeitet die Kommission wenn
-nötig einen ergänzenden Entwurf aus.
-2 Der Staatsrat ist bei den Arbeiten der Kommission vertreten und kann
-Anträge machen. Nach Beendigung der Arbeiten unterbreitet er seine
-Stellungnahme und gegebenenfalls einen Gegenentwurf oder einen
-ergänzenden Entwurf.
-3 Bei der Ausarbeitung des Entwurfs der Kommission werden die üblichen
+1
+Die erheblich erklärte parlamentarische Initiative wird einer Kommission
+überwiesen, die den Auftrag hat, innerhalb der vom Grossen Rat festgesetzten Frist einen Erlassentwurf vorzubereiten; die Frist beträgt normalerweise
+ein Jahr. Wurde die parlamentarische Initiative als ausgearbeiteter Entwurf
+eingereicht, so arbeitet die Kommission wenn nötig einen ergänzenden Entwurf aus.
+2
+Der Staatsrat ist bei den Arbeiten der Kommission vertreten und kann Anträge machen. Nach Beendigung der Arbeiten unterbreitet er seine Stellungnahme und gegebenenfalls einen Gegenentwurf oder einen ergänzenden Entwurf.
+3
+Bei der Ausarbeitung des Entwurfs der Kommission werden die üblichen
 Grundsätze für die Ausarbeitung der Gesetzgebung einschliesslich der für
 Vernehmlassungsverfahren geltenden Regeln beachtet.
-4 Zusammen mit dem Entwurf wird ein erläuternder Bericht vorgelegt;
-dessen Inhalt entspricht demjenigen einer Botschaft des Staatsrates. Die
-Stellungnahme des Staatsrats zum Entwurf der Kommission muss im
-Wesentlichen wiedergegeben oder dem Bericht beigelegt werden.
-7. ABSCHNITT
+4
+Zusammen mit dem Entwurf wird ein erläuternder Bericht vorgelegt; dessen
+Inhalt entspricht demjenigen einer Botschaft des Staatsrates. Die Stellungnahme des Staatsrats zum Entwurf der Kommission muss im Wesentlichen
+wiedergegeben oder dem Bericht beigelegt werden.
+3.2.7
+
 Resolution
+
 Art. 84
-1 Die Resolution ist der Antrag an den Grossen Rat, seiner Meinung über
-ein Ereignis in einer unverbindlichen Erklärung Ausdruck zu geben.
-2 Wird eine Resolution während einer Session eingereicht, so wird sie
-spätestens am Ende der Session beraten und erheblich erklärt.
-3 Wird eine Resolution ausserhalb der Session eingereicht, so wird sie der
-Einberufung zur nächsten Session beigelegt oder am Anfang der Session
-verteilt; sie wird spätestens am Ende dieser Session beraten und erheblich
-erklärt.
+1
+Die Resolution ist der Antrag an den Grossen Rat, seiner Meinung über ein
+Ereignis in einer unverbindlichen Erklärung Ausdruck zu geben.
+2
+Wird eine Resolution während einer Session eingereicht, so wird sie spätestens am Ende der Session beraten und erheblich erklärt.
+3
+Wird eine Resolution ausserhalb der Session eingereicht, so wird sie der
+Einberufung zur nächsten Session beigelegt oder am Anfang der Session verteilt; sie wird spätestens am Ende dieser Session beraten und erheblich erklärt.
+3.2.8
 
-30
+Ordnungsantrag und andere Eingaben
 
-Grossratsgesetz
+Art. 85
+1
+Die Eingabe ist der Antrag an den Grossen Rat, einen Entscheid zu treffen
+oder eine Massnahme zu ergreifen, für die der Grosse Rat oder eines seiner
+Organe zuständig ist und für die die Gesetzgebung keine andere Form vorschreibt. Sie kann insbesondere den Ablauf des parlamentarischen Verfahrens zum Gegenstand haben (Ordnungsantrag).
+
+29
 
 121.1
 
-8. ABSCHNITT
-Ordnungsantrag und andere Eingaben
-Art. 85
-1 Die Eingabe ist der Antrag an den Grossen Rat, einen Entscheid zu treffen
-oder eine Massnahme zu ergreifen, für die der Grosse Rat oder eines seiner
-Organe zuständig ist und für die die Gesetzgebung keine andere Form
-vorschreibt. Sie kann insbesondere den Ablauf des parlamentarischen
-Verfahrens zum Gegenstand haben (Ordnungsantrag).
-2 Die Präsidentin oder der Präsident formuliert eigene Ordnungsanträge
-mündlich; diese können nicht einen Gegenstand betreffen, für den eine
-bestimmte Anzahl Unterschriften erforderlich ist.
-3 Für die Behandlung eines Ordnungsantrages werden in der Regel alle
-anderen Beratungen unterbrochen.
-6. KAPITEL
+Grossratsgesetz
+
+Die Präsidentin oder der Präsident formuliert eigene Ordnungsanträge
+mündlich; diese können nicht einen Gegenstand betreffen, für den eine bestimmte Anzahl Unterschriften erforderlich ist.
+3
+Für die Behandlung eines Ordnungsantrages werden in der Regel alle anderen Beratungen unterbrochen.
+2
+
+3.3
+
 Volksmotion
+
 Art. 86
-Eine Volksmotion, die gemäss der Gesetzgebung über die Ausübung der
-politischen Rechte zustande gekommen ist, wird wie eine parlamentarische
-Motion behandelt; folgende Besonderheiten bleiben vorbehalten:
-a) Das Sekretariat überweist dem Komitee der Verfasserinnen und
-Verfasser der Motion die Antwort des Staatsrats spätestens 8 Tage vor
-der Session, während der die Erheblicherklärung voraussichtlich
-beraten wird, und gibt die Daten dieser Session an.
+1
+Eine Volksmotion, die gemäss der Gesetzgebung über die Ausübung der politischen Rechte zustande gekommen ist, wird wie eine parlamentarische Motion behandelt; folgende Besonderheiten bleiben vorbehalten:
+a) Das Sekretariat überweist dem Komitee der Verfasserinnen und Verfasser der Motion die Antwort des Staatsrats spätestens 8 Tage vor der
+Session, während der die Erheblicherklärung voraussichtlich beraten
+wird, und gibt die Daten dieser Session an.
 b) Die Bestimmungen über die Dringlichkeit gelten nicht.
 c) Die Verfasserinnen und Verfasser äussern sich nicht vor dem Grossen
 Rat oder den Kommissionen.
-7. KAPITEL
+3.4
+
 Form der Erlasse des Grossen Rates
+
 Art. 87
 
 Gesetz und Parlamentsverordnung
 
+Ein Erlass hat die Form eines Gesetzes, wenn er rechtsetzende Bestimmungen des Grossen Rats enthält oder den Beitritt zu einem interkantonalen oder
+internationalen Vertrag, der rechtsetzende Bestimmungen enthält, genehmigt.
+2
+Der Grosse Rat kann rechtsetzende Bestimmungen von zweitrangiger Bedeutung in Form einer Parlamentsverordnung erlassen, wenn das Gesetz ihn
+dazu ermächtigt.
 1
 
-Ein Erlass hat die Form eines Gesetzes, wenn er rechtsetzende
-Bestimmungen des Grossen Rats enthält oder den Beitritt zu einem
-interkantonalen oder internationalen Vertrag, der rechtsetzende
-Bestimmungen enthält, genehmigt.
-31
+Art. 88
+Dekret
+1
+Die Form eines Dekrets haben namentlich:
+a) die Erlasse, für die diese Form in einem Gesetz oder in einer Parlamentsverordnung vorgesehen ist;
+b) Erlasse, deren Zweck lediglich darin besteht, eine gesetzliche Anweisung zu vollziehen, wie z. B. die Annahme des Staatsvoranschlags oder
+der Staatsrechnung;
 
-Grossratsgesetz
+30
 
 121.1
 
-2
+Grossratsgesetz
 
-Der Grosse Rat kann rechtsetzende Bestimmungen von zweitrangiger
-Bedeutung in Form einer Parlamentsverordnung erlassen, wenn das Gesetz
-ihn dazu ermächtigt.
-Art. 88
+c)
 
-Dekret
+d)
 
-Die Form eines Dekrets haben namentlich:
-a) die Erlasse, für die diese Form in einem Gesetz oder in einer
-Parlamentsverordnung vorgesehen ist;
-b) Erlasse, deren Zweck lediglich darin besteht, eine gesetzliche
-Anweisung zu vollziehen, wie z. B. die Annahme des
-Staatsvoranschlags oder der Staatsrechnung;
-c) Erlasse, mit denen in einem konkreten Fall Pflichten oder Rechte
-begründet werden oder mit denen die Situation einer bestimmten Person
+3.5
+3.5.1
+
+Erlasse, mit denen in einem konkreten Fall Pflichten oder Rechte begründet werden oder mit denen die Situation einer bestimmten Person
 geregelt wird;
-d) die Genehmigung des Beitritts zu einem nicht rechtsetzenden
-interkantonalen oder internationalen Vertrag oder die Kündigung eines
-solchen.
-8. KAPITEL
+die Genehmigung des Beitritts zu einem nicht rechtsetzenden interkantonalen oder internationalen Vertrag oder die Kündigung eines solchen.
 Information
-1. ABSCHNITT
 Amtliches Tagblatt der Sitzungen des Grossen Rates
+
 Art. 89
 Inhalt
-1 Das Amtliche Tagblatt der Sitzungen des Grossen Rates ( Amtliches
-Tagblatt) enthält:
+1
+Das Amtliche Tagblatt der Sitzungen des Grossen Rates ( Amtliches Tagblatt) enthält:
 a) das Protokoll der Beratungen und das Ergebnis der Abstimmungen mit
 Namensangaben;
-b) die Dokumente, die allen Mitgliedern des Grossen Rates verteilt
-wurden und die der Öffentlichkeit zugänglich sind;
-c) auf Entscheid des Büros weitere Dokumente von allgemeinem
-Interesse.
-2 Die Dokumente zum Staatsvoranschlag und zur Staatsrechnung sind in
-Anhängen enthalten. Die Anhänge haben dasselbe Format wie das
-Amtliche Tagblatt.
-
-32
-
-Grossratsgesetz
-
+b) die Dokumente, die allen Mitgliedern des Grossen Rates verteilt wurden und die der Öffentlichkeit zugänglich sind;
+c) auf Entscheid des Büros weitere Dokumente von allgemeinem Interesse.
+2
+Die Dokumente zum Staatsvoranschlag und zur Staatsrechnung sind in Anhängen enthalten. Die Anhänge haben dasselbe Format wie das Amtliche
+Tagblatt.
 Art. 90
-
-121.1
-
 Zugang und Verbreitung
+1
+Das Amtliche Tagblatt wird in gedruckter und in elektronischer Form erstellt. Es steht wenn möglich vor Beginn der folgenden Session zur Verfügung.
+2
+Es ist öffentlich zugänglich und wird im Internet verbreitet.
+3
+Das Büro kann aus Gründen des Datenschutzes Ausnahmen von der Verbreitung im Internet beschliessen.
+3.5.2
 
-1 Das Amtliche Tagblatt wird in gedruckter und in elektronischer Form
-
-erstellt. Es steht wenn möglich vor Beginn der folgenden Session zur
-Verfügung.
-2 Es ist öffentlich zugänglich und wird im Internet verbreitet.
-3 Das Büro kann aus Gründen des Datenschutzes Ausnahmen von der
-Verbreitung im Internet beschliessen.
-2. ABSCHNITT
 Information des Grossen Rates und der Mitglieder
 
 Art. 91
 Informationen des Grossen Rates
-1 Sind Tätigkeiten ausserhalb der Session oder eine Korrespondenz von
+1
+Sind Tätigkeiten ausserhalb der Session oder eine Korrespondenz von
 gewisser Bedeutung und grösserem Interesse, so sorgt die Präsidentin oder
-der Präsident für die Information der Mitglieder und Organe des Grossen
-Rates.
-2 Die Mitglieder des Grossen Rates können die Protokolle und die
-Dokumente einsehen, die eine Kommission oder das Büro erhalten oder
-ausgearbeitet hat.
-3 Informationen, die unter das Amtsgeheimnis fallen, können nicht
-eingesehen werden.
+der Präsident für die Information der Mitglieder und Organe des Grossen Rates.
+
+31
+
+121.1
+
+Grossratsgesetz
+
+Die Mitglieder des Grossen Rates können die Protokolle und die Dokumente einsehen, die eine Kommission oder das Büro erhalten oder ausgearbeitet
+hat.
+3
+Informationen, die unter das Amtsgeheimnis fallen, können nicht eingesehen werden.
+2
+
 Art. 92
-
 Informationen anderer Behörden
+1
+Der Grosse Rat und seine Organe erhalten von den anderen Behörden von
+Amtes wegen die Informationen, die sie zur Ausführung ihrer Aufgaben, insbesondere zur Ausübung der Oberaufsicht, benötigen.
+2
+Sie können vom Staatsrat und von der Verwaltung die nötigen Informationen zur Ausübung der parlamentarischen Tätigkeit anfordern. Dazu wenden
+sie sich an die betreffende Direktion oder mit deren Einverständnis an die zuständige Verwaltungseinheit.
+3
+Die Übermittlung und die Einsicht in Informationen, die dem Amtsgeheimnis unterliegen, kann davon abhängig gemacht werden, dass Massnahmen ergriffen werden, um die Einhaltung des Amtsgeheimnisses zu gewährleisten.
+Die Massnahmen können insbesondere darin bestehen, dass nur die Präsidentin oder der Präsident oder gewisse Mitglieder des Grossen Rates Zugang haben, dass anonymisierte Dokumente oder Zusammenfassungen vorgelegt
+werden oder dass die Zahl der Kopien begrenzt wird.
+4
+Die Präsidentin oder der Präsident des Grossen Rates kann jederzeit Dokumente des Staatsrats einsehen, die den Grossen Rat betreffen (Art. 98 Abs. 2
+KV).
+5
+Das Recht des Staatsrats oder der betreffenden Direktion, eine nachträgliche
+Aufhebung des Amtsgeheimnisses zu verhindern (Art. 103 Abs. 2), bleibt
+vorbehalten.
+Art. 93
+Sprache der Unterlagen
+1
+Das Sekretariat sorgt wenn nötig dafür, dass Dokumente aus dem Grossen
+Rat oder seiner Organe sowie die parlamentarischen Vorstösse und deren Begründung in die andere Amtssprache übersetzt werden. Die Protokolle der
+Beratungen und der Kommissionen werden jedoch nicht übersetzt, und die
+internen Mitteilungen des Grossen Rates werden nur übersetzt, wenn ein Mitglied des Grossen Rates es verlangt.
+2
+Die Kantonsbehörden, die Verwaltungseinheiten und die Einrichtungen, an
+die öffentliche Aufgaben delegiert werden, geben die Dokumente, die für alle
+Mitglieder des Grossen Rates bestimmt sind, in beiden Amtssprachen ab.
 
-1 Der Grosse Rat und seine Organe erhalten von den anderen Behörden von
+32
 
-Amtes wegen die Informationen, die sie zur Ausführung ihrer Aufgaben,
-insbesondere zur Ausübung der Oberaufsicht, benötigen.
-2 Sie können vom Staatsrat und von der Verwaltung die nötigen
-Informationen zur Ausübung der parlamentarischen Tätigkeit anfordern.
-Dazu wenden sie sich an die betreffende Direktion oder mit deren
-Einverständnis an die zuständige Verwaltungseinheit.
-3 Die Übermittlung und die Einsicht in Informationen, die dem
-Amtsgeheimnis unterliegen, kann davon abhängig gemacht werden, dass
-Massnahmen ergriffen werden, um die Einhaltung des Amtsgeheimnisses
-zu gewährleisten. Die Massnahmen können insbesondere darin bestehen,
-dass nur die Präsidentin oder der Präsident oder gewisse Mitglieder des
-Grossen Rates Zugang haben, dass anonymisierte Dokumente oder
-Zusammenfassungen vorgelegt werden oder dass die Zahl der Kopien
-begrenzt wird.
+121.1
+
+Grossratsgesetz
+
+Auf Verlangen einer ständigen Kommission oder des Sekretariats liefern sie
+auch die Übersetzung von weiteren Unterlagen, die zur Ausübung der Oberaufsicht nötig sind.
+3
+
+3.5.3
+
+Information der Öffentlichkeit und Öffentlichkeit der Sitzungen
+
+Art. 94
+Grundsätze
+1
+Das Sekretariat stellt die Information der Öffentlichkeit über die Tätigkeit
+des Grossen Rates gemäss der einschlägigen Gesetzgebung und diesem Gesetz sicher; die Zuständigkeiten der Präsidentin oder des Präsidenten bleiben
+vorbehalten.
+2
+Es koordiniert die Information aus dem Grossen Rat mit derjenigen aus dem
+Staatsrat und der Kantonsverwaltung.
+3
+Es achtet auf gute Beziehungen zu den Medien und erleichtert ihnen wenn
+möglich die Arbeit.
+4
+Die zusätzliche Information über die Arbeiten einer Kommission (Art. 99
+Abs. 2) bleibt vorbehalten.
+Art. 95
+Medien – Arbeitsbedingungen
+1
+Den Medienvertreterinnen und Medienvertretern stehen reservierte Plätze
+zur Verfügung, damit sie die Verhandlungen verfolgen können.
+2
+Sie können von den öffentlichen Verhandlungen Ton- und Bildaufzeichnungen machen, wenn die Arbeiten des Grossen Rates dabei nicht wesentlich gestört werden.
+3
+Die akkreditierten Medien erhalten von Amtes wegen die Unterlagen, die
+für alle Mitglieder des Grossen Rates bestimmt sind, und ihre Vertreterinnen
+und Vertreter können den geheimen Beratungen beiwohnen; gesetzliche Einschränkungen bleiben vorbehalten.
+Art. 96
+Medien – Akkreditierung
+1
+Die Einführung eines Akkreditierungssystems wird bei Bedarf durch Parlamentsverordnung geregelt.
+2
+Besteht keine solche Verordnung, so anerkennt das Sekretariat die Akkreditierungen beim Staatsrat und wendet die einschlägigen Bestimmungen, die er
+aufgestellt hat, sinngemäss an.
+3
+In jedem Fall können die Entscheide des Sekretariats innert 30 Tagen nach
+Mitteilung des Entscheids beim Büro angefochten werden. Dieses entscheidet
+unter Vorbehalt der Beschwerde an das Kantonsgericht.
 
 33
 
-Grossratsgesetz
-
 121.1
 
-4
+Grossratsgesetz
 
-Die Präsidentin oder der Präsident des Grossen Rates kann jederzeit
-Dokumente des Staatsrats einsehen, die den Grossen Rat betreffen (Art. 98
-Abs. 2 KV).
-5 Das Recht des Staatsrats oder der betreffenden Direktion, eine
-nachträgliche Aufhebung des Amtsgeheimnisses zu verhindern (Art. 103
-Abs. 2), bleibt vorbehalten.
-Art. 93
+Art. 97
+Dokumente
+1
+Die an alle Mitglieder des Grossen Rates verschickten Dokumente werden
+den akkreditierten Medien abgegeben; sie werden unverzüglich veröffentlicht, insbesondere im Internet; Artikel 90 Abs. 3 gilt sinngemäss.
+2
+Ausgenommen sind Dokumente über Begnadigungsgesuche und solche, für
+deren Behandlung das Büro eine geheime Beratung zu beantragen beabsichtigt; bei diesen wird der öffentliche Charakter aufgeschoben, bis der Grosse
+Rat über die geheime Beratung und das Ausmass der Geheimhaltung entschieden hat.
+3
+Im Übrigen richtet sich der Zugang der Öffentlichkeit zu den Dokumenten
+des Grossen Rates nach der Gesetzgebung über die Information und den Zugang zu Dokumenten.
+Art. 98
+Öffentlichkeit der Beratungen – Plenarsitzungen
+1
+Die Sitzungen des Grossen Rates sind öffentlich. Sie können über Internet
+und weitere Medien verbreitet werden.
+2
+Die geheime Beratung, die Benützung der Tribüne durch die Öffentlichkeit
+und die Aufrechterhaltung von Ordnung und Sicherheit werden in den Artikeln 119 ff. geregelt.
+Art. 99
+Öffentlichkeit der Beratungen – Kommissionssitzungen
+1
+Die Kommissionssitzungen sind in der Regel nicht öffentlich.
+2
+Die Präsidentin oder der Präsident der Kommission oder eine dazu bezeichnete Person informiert wenn nötig über den Verlauf der Arbeiten und beantwortet die Auskunftsgesuche der Medien. Gegebenenfalls kann auch die Berichterstatterin oder der Berichterstatter der Minderheit entsprechende Informationen geben.
+3.5.4
 
-Sprache der Unterlagen
+Amtsgeheimnis
 
-1 Das Sekretariat sorgt wenn nötig dafür, dass Dokumente aus dem Grossen
-
-Rat oder seiner Organe sowie die parlamentarischen Vorstösse und deren
-Begründung in die andere Amtssprache übersetzt werden. Die Protokolle
-der Beratungen und der Kommissionen werden jedoch nicht übersetzt, und
-die internen Mitteilungen des Grossen Rates werden nur übersetzt, wenn
-ein Mitglied des Grossen Rates es verlangt.
-2 Die Kantonsbehörden, die Verwaltungseinheiten und die Einrichtungen,
-an die öffentliche Aufgaben delegiert werden, geben die Dokumente, die
-für alle Mitglieder des Grossen Rates bestimmt sind, in beiden
-Amtssprachen ab.
-3 Auf Verlangen einer ständigen Kommission oder des Sekretariats liefern
-sie auch die Übersetzung von weiteren Unterlagen, die zur Ausübung der
-Oberaufsicht nötig sind.
-3. ABSCHNITT
-Information der Öffentlichkeit und Öffentlichkeit der Sitzungen
-Art. 94
-
-Grundsätze
-
-1 Das Sekretariat stellt die Information der Öffentlichkeit über die Tätigkeit
-
-des Grossen Rates gemäss der einschlägigen Gesetzgebung und diesem
-Gesetz sicher; die Zuständigkeiten der Präsidentin oder des Präsidenten
-bleiben vorbehalten.
-2 Es koordiniert die Information aus dem Grossen Rat mit derjenigen aus
-dem Staatsrat und der Kantonsverwaltung.
-3 Es achtet auf gute Beziehungen zu den Medien und erleichtert ihnen wenn
-möglich die Arbeit.
-4 Die zusätzliche Information über die Arbeiten einer Kommission (Art. 99
-Abs. 2) bleibt vorbehalten.
+Art. 100 Gegenstand
+1
+Dem Amtsgeheimnis unterliegen alle Tatsachen, deren Verbreitung:
+a) auf Grund der Gesetzgebung oder eines Entscheids der zuständigen Behörde eingeschränkt ist;
+b) ein überwiegendes öffentliches oder privates Interesse oder die Persönlichkeitsrechte verletzen könnte, oder
+c) in ein laufendes Verfahren eingreifen würde.
 
 34
 
-Grossratsgesetz
-
 121.1
 
-Art. 95
+Grossratsgesetz
 
-Medien
-a) Arbeitsbedingungen
-1 Den Medienvertreterinnen und Medienvertretern stehen reservierte Plätze
-zur Verfügung, damit sie die Verhandlungen verfolgen können.
+Die Kommissionen und das Büro können entscheiden, dass bestimmte
+Arbeiten oder Dokumente vertraulich sind, insbesondere, damit sie ihre Aufgaben einwandfrei ausüben können.
+3
+Wenn eine Behörde das Amtsgeheimnis aufgehoben hat, damit der Grosse
+Rat seine Zuständigkeiten ausüben kann, sind die Mitglieder des Grossen Rates bei den so erhaltenen Informationen an das Amtsgeheimnis gebunden.
 2
-Sie können von den öffentlichen Verhandlungen Ton- und
-Bildaufzeichnungen machen, wenn die Arbeiten des Grossen Rates dabei
-nicht wesentlich gestört werden.
-3 Die akkreditierten Medien erhalten von Amtes wegen die Unterlagen, die
-für alle Mitglieder des Grossen Rates bestimmt sind, und ihre
-Vertreterinnen und Vertreter können den geheimen Beratungen beiwohnen;
-gesetzliche Einschränkungen bleiben vorbehalten.
-Art. 96
 
-b) Akkreditierung
-
+Art. 101 Anwendungsbereich
 1
-
-Die Einführung eines Akkreditierungssystems wird bei Bedarf durch
-Parlamentsverordnung geregelt.
-2 Besteht keine solche Verordnung, so anerkennt das Sekretariat die
-Akkreditierungen beim Staatsrat und wendet die einschlägigen
-Bestimmungen, die er aufgestellt hat, sinngemäss an.
-3 In jedem Fall können die Entscheide des Sekretariats innert 30 Tagen
-nach Mitteilung des Entscheids beim Büro angefochten werden. Dieses
-entscheidet unter Vorbehalt der Beschwerde an das Kantonsgericht.
-Art. 97
-
-Dokumente
-
-1 Die an alle Mitglieder des Grossen Rates verschickten Dokumente werden
-
-den akkreditierten Medien abgegeben; sie werden unverzüglich
-veröffentlicht, insbesondere im Internet; Artikel 90 Abs. 3 gilt sinngemäss.
-2 Ausgenommen sind Dokumente über Begnadigungsgesuche und solche,
-für deren Behandlung das Büro eine geheime Beratung zu beantragen
-beabsichtigt; bei diesen wird der öffentliche Charakter aufgeschoben, bis
-der Grosse Rat über die geheime Beratung und das Ausmass der
-Geheimhaltung entschieden hat.
-3 Im Übrigen richtet sich der Zugang der Öffentlichkeit zu den Dokumenten
-des Grossen Rates nach der Gesetzgebung über die Information und den
-Zugang zu Dokumenten.
-Art. 98
-
-Öffentlichkeit der Beratungen
-a) Plenarsitzungen
-1 Die Sitzungen des Grossen Rates sind öffentlich. Sie können über Internet
-und weitere Medien verbreitet werden.
+An das Amtsgeheimnis sind die Mitglieder des Grossen Rates und die übrigen Personen gebunden, die im Rahmen ihrer Tätigkeit beim Grossen Rat
+oder für diesen Kenntnis von Tatsachen erhalten haben, die dem Amtsgeheimnis unterliegen.
+Art. 102 Zugelassene interne Verbreitung
+1
+Wenn auf Grund der Umstände nicht klar etwas anderes feststeht, können
+die im Büro und in den Kommissionen behandelten Informationen einer
+Kommission, dem Büro oder einer Fraktion mitgeteilt werden, wenn:
+a) die Information für die Prüfung eines Geschäfts unbedingt nötig ist, und
+b) die Verbreitung der Information nicht in bedeutendem Masse einem öffentlichen oder privaten Interesse schadet.
+2
+Die Information wird so gegeben, dass das Amtsgeheimnis so gut wie möglich gewahrt wird.
+3
+Bestehen über die Auswirkungen dieser Verbreitung Zweifel, so muss um
+die Aufhebung des Amtsgeheimnisses ersucht werden.
+4
+Die Bestimmungen der vorangehenden Absätze gelten sinngemäss für Personen, die den Staatsrat vor dem Grossen Rat oder seinen Organen vertreten,
+wenn sie den Staatsrat über die dabei behandelten Geschäfte informieren.
+Art. 103 Aufhebung
+1
+Das Amtsgeheimnis wird ganz oder teilweise aufgehoben, wenn ein überwiegendes öffentliches oder privates Interesse die Aufhebung nötig macht.
+2
+Hat eine Behörde das Amtsgeheimnis aufgehoben, damit der Grosse Rat
+seine Zuständigkeiten ausüben kann, so hat sie ein Vetorecht, wenn der
+Grosse Rat später das Amtsgeheimnis aufheben will.
+3
+Betrifft das Amtsgeheimnis eine Information von Seiten einer Drittbehörde
+oder einer Privatperson, so werden diese angehört.
+4
+Das Büro oder die betreffende Kommission, wenn sie noch im Amt ist, entscheidet schriftlich.
 
 35
 
-Grossratsgesetz
-
 121.1
-
-2
-
-Die geheime Beratung, die Benützung der Tribüne durch die
-Öffentlichkeit und die Aufrechterhaltung von Ordnung und Sicherheit
-werden in den Artikeln 119 ff. geregelt.
-Art. 99
-
-b) Kommissionssitzungen
-
-1 Die Kommissionssitzungen sind in der Regel nicht öffentlich.
-2 Die Präsidentin oder der Präsident der Kommission oder eine dazu
-bezeichnete Person informiert wenn nötig über den Verlauf der Arbeiten
-und beantwortet die Auskunftsgesuche der Medien. Gegebenenfalls kann
-auch die Berichterstatterin oder der Berichterstatter der Minderheit
-entsprechende Informationen geben.
-
-4. ABSCHNITT
-Amtsgeheimnis
-Art. 100 Gegenstand
-1 Dem Amtsgeheimnis unterliegen alle Tatsachen, deren Verbreitung:
-a) auf Grund der Gesetzgebung oder eines Entscheids der zuständigen
-Behörde eingeschränkt ist;
-b) ein überwiegendes öffentliches oder privates Interesse oder die
-Persönlichkeitsrechte verletzen könnte, oder
-c) in ein laufendes Verfahren eingreifen würde.
-2 Die Kommissionen und das Büro können entscheiden, dass bestimmte
-Arbeiten oder Dokumente vertraulich sind, insbesondere, damit sie ihre
-Aufgaben einwandfrei ausüben können.
-3 Wenn eine Behörde das Amtsgeheimnis aufgehoben hat, damit der Grosse
-Rat seine Zuständigkeiten ausüben kann, sind die Mitglieder des Grossen
-Rates bei den so erhaltenen Informationen an das Amtsgeheimnis
-gebunden.
-Art. 101
-
-Anwendungsbereich
-
-An das Amtsgeheimnis sind die Mitglieder des Grossen Rates und die
-übrigen Personen gebunden, die im Rahmen ihrer Tätigkeit beim Grossen
-Rat oder für diesen Kenntnis von Tatsachen erhalten haben, die dem
-Amtsgeheimnis unterliegen.
-Art. 102
-
-Zugelassene interne Verbreitung
-
-1 Wenn auf Grund der Umstände nicht klar etwas anderes feststeht, können
-
-die im Büro und in den Kommissionen behandelten Informationen einer
-Kommission, dem Büro oder einer Fraktion mitgeteilt werden, wenn:
-36
 
 Grossratsgesetz
 
-121.1
-
-a) die Information für die Prüfung eines Geschäfts unbedingt nötig ist, und
-b) die Verbreitung der Information nicht in bedeutendem Masse einem
-öffentlichen oder privaten Interesse schadet.
-2 Die Information wird so gegeben, dass das Amtsgeheimnis so gut wie
-möglich gewahrt wird.
-3 Bestehen über die Auswirkungen dieser Verbreitung Zweifel, so muss um
-die Aufhebung des Amtsgeheimnisses ersucht werden.
-4 Die Bestimmungen der vorangehenden Absätze gelten sinngemäss für
-Personen, die den Staatsrat vor dem Grossen Rat oder seinen Organen
-vertreten, wenn sie den Staatsrat über die dabei behandelten Geschäfte
-informieren.
-Art. 103 Aufhebung
-Das Amtsgeheimnis wird ganz oder teilweise aufgehoben, wenn ein
-überwiegendes öffentliches oder privates Interesse die Aufhebung nötig
-macht.
-2 Hat eine Behörde das Amtsgeheimnis aufgehoben, damit der Grosse Rat
-seine Zuständigkeiten ausüben kann, so hat sie ein Vetorecht, wenn der
-Grosse Rat später das Amtsgeheimnis aufheben will.
-3 Betrifft das Amtsgeheimnis eine Information von Seiten einer
-Drittbehörde oder einer Privatperson, so werden diese angehört.
-4 Das Büro oder die betreffende Kommission, wenn sie noch im Amt ist,
-entscheidet schriftlich.
+Art. 104 Strafbarkeit
 1
-
-Art. 104
-
-Strafbarkeit
-
 Die Verletzung des Amtsgeheimnisses wird nach den Bestimmungen des
 Schweizerischen Strafgesetzbuches geahndet; die Bestimmungen über die
 Immunität (Art. 172 und 173) bleiben vorbehalten.
-9. KAPITEL
-Sessionen
+3.6 Sessionen
 Art. 105 Ordentliche Sessionen
-1 Der Grosse Rat versammelt sich grundsätzlich achtmal im Jahr zu einer
-ordentlichen Session.
-2 Spätestens im Juni legt das Büro die Sessionsdaten für das folgende Jahr
+1
+Der Grosse Rat versammelt sich grundsätzlich achtmal im Jahr zu einer ordentlichen Session.
+2
+Spätestens im Juni legt das Büro die Sessionsdaten für das folgende Jahr
 fest; es hört vorgängig den Staatsrat an.
-3 Im Allgemeinen dauern die Sessionen nicht länger als eine Woche, wobei
+3
+Im Allgemeinen dauern die Sessionen nicht länger als eine Woche, wobei
 jeweils von Dienstag bis Freitag täglich eine halbtätige Sitzung stattfindet.
-37
-
-Grossratsgesetz
-
-121.1
-
-4 Die Sitzungen finden jeweils am Vormittag statt, nur die erste Sitzung
-
-jeder Session findet am Nachmittag statt.
-Art. 106
-
-Ausserordentliche Sessionen
-
+4
+Die Sitzungen finden jeweils am Vormittag statt, nur die erste Sitzung jeder
+Session findet am Nachmittag statt.
+Art. 106 Ausserordentliche Sessionen
+1
 Der Grosse Rat wird zu ausserordentlichen Sessionen einberufen:
 a) wenn das Büro es als notwendig erachtet;
 b) auf Verlangen von mindestens 22 Mitgliedern des Grossen Rates;
 c) auf Begehren des Staatsrats.
 Art. 107 Ergänzende Sitzungen
-1 Ergänzende Sitzungen werden festgesetzt, damit das Sessionsprogramm
-beendet, auf die nächste Session verzichtet oder ein dringliches Geschäft
-behandelt werden kann.
-2 Sie finden in Form einer auf einen ganzen Tag verlängerten Sitzung, einer
-Abendsitzung oder einer zusätzlichen Sitzung statt.
-3 Es wird keine besondere Einladung versandt; das Sekretariat und die
-Fraktionspräsidentinnen und -präsidenten informieren wenn nötig die
-Mitglieder des Grossen Rates, die abwesend waren, als der Entscheid
-getroffen wurde.
-Art. 108
-
-Unterbrechung oder vorzeitige Beendigung
-
 1
-
-Der Grosse Rat unterbricht seine Beratungen oder schliesst seine
-Sitzungen vorzeitig in den Fällen, die in der Gesetzgebung vorgesehen
-sind, oder falls dies infolge eines Ordnungsantrags beschlossen wird. Die
-Befugnis der Präsidentin oder des Präsidenten bei Störfällen bleibt
-vorbehalten.
-2 Wenn keine besonderen Umstände vorliegen, dauert die Unterbrechung
-nicht länger als zwei Werktage.
-3 Bei einer Unterbrechung darf der Liste der Verhandlungsgegenstände
-ohne Entscheid des Grossen Rates nichts angefügt werden.
-4 Es wird keine besondere Einladung versandt; das Sekretariat und die
-Fraktionspräsidentinnen und -präsidenten informieren wenn nötig die
-Mitglieder des Grossen Rates, die abwesend waren, als der Entscheid
-getroffen wurde.
-Art. 109
-
-Konstituierende Session
-
-Die besonderen Bestimmungen über die konstituierende Session (Art. 39
-ff.) bleiben vorbehalten.
-
-38
-
-Grossratsgesetz
-
-Art. 110
+Ergänzende Sitzungen werden festgesetzt, damit das Sessionsprogramm beendet, auf die nächste Session verzichtet oder ein dringliches Geschäft behandelt werden kann.
+2
+Sie finden in Form einer auf einen ganzen Tag verlängerten Sitzung, einer
+Abendsitzung oder einer zusätzlichen Sitzung statt.
+3
+Es wird keine besondere Einladung versandt; das Sekretariat und die Fraktionspräsidentinnen und -präsidenten informieren wenn nötig die Mitglieder
+des Grossen Rates, die abwesend waren, als der Entscheid getroffen wurde.
+Art. 108 Unterbrechung oder vorzeitige Beendigung
+1
+Der Grosse Rat unterbricht seine Beratungen oder schliesst seine Sitzungen
+vorzeitig in den Fällen, die in der Gesetzgebung vorgesehen sind, oder falls
+dies infolge eines Ordnungsantrags beschlossen wird. Die Befugnis der Präsidentin oder des Präsidenten bei Störfällen bleibt vorbehalten.
+36
 
 121.1
 
-Vorbereitung
+Grossratsgesetz
 
+Wenn keine besonderen Umstände vorliegen, dauert die Unterbrechung
+nicht länger als zwei Werktage.
+3
+Bei einer Unterbrechung darf der Liste der Verhandlungsgegenstände ohne
+Entscheid des Grossen Rates nichts angefügt werden.
+4
+Es wird keine besondere Einladung versandt; das Sekretariat und die Fraktionspräsidentinnen und -präsidenten informieren wenn nötig die Mitglieder
+des Grossen Rates, die abwesend waren, als der Entscheid getroffen wurde.
+2
+
+Art. 109 Konstituierende Session
 1
-
-Der Staatsrat informiert den Grossen Rat zweimal im Jahr darüber,
-welche Geschäfte er ihm im nächsten Halbjahr voraussichtlich überweisen
-wird; für das erste Halbjahr findet diese Information im November und für
-das zweite Halbjahr im Juni statt; er gibt die Session, während der er das
-Geschäft behandelt haben will, und die groben Linien der Planung, mit
-denen er dieses Ziel erreichen will, an.
-2 13 Tage vor der Eröffnung einer Session erstellt das Sekretariat auf Grund
-der Anträge, Berichte und anderer Mitteilungen von den Kommissionen,
-vom Staatsrat und von anderen Behörden die provisorische Liste der
-Verhandlungsgegenstände.
-Art. 111
-
-Liste der Verhandlungsgegenstände und Arbeitsprogramm
-
+Die besonderen Bestimmungen über die konstituierende Session (Art. 39
+ff.) bleiben vorbehalten.
+Art. 110 Vorbereitung
 1
-
-Das Büro beschliesst die Liste der Verhandlungsgegenstände, die Art
-ihrer Behandlung und das zeitliche Programm der Session. Wenn die
-Kommission oder der Staatsrat beantragt, ein Geschäft nach dem
-beschleunigten Verfahren zu behandeln, wird dieses Geschäft und der
-Entscheid über das beschleunigte Verfahren vordringlich in das Programm
-der Session aufgenommen.
-2 Während der Session kann die Liste der Verhandlungsgegenstände nur
-mit einem Entscheid des Grossen Rates über einen Antrag der Präsidentin
-oder des Präsidenten oder einen Ordnungsantrag geändert werden. Der
-Rückzug eines Verhandlungsgegenstands bleibt vorbehalten.
-3 Die Art der Behandlung eines Geschäfts kann mit einem Ordnungsantrag,
+Der Staatsrat informiert den Grossen Rat zweimal im Jahr darüber, welche
+Geschäfte er ihm im nächsten Halbjahr voraussichtlich überweisen wird; für
+das erste Halbjahr findet diese Information im November und für das zweite
+Halbjahr im Juni statt; er gibt die Session, während der er das Geschäft behandelt haben will, und die groben Linien der Planung, mit denen er dieses
+Ziel erreichen will, an.
+2
+13 Tage vor der Eröffnung einer Session erstellt das Sekretariat auf Grund
+der Anträge, Berichte und anderer Mitteilungen von den Kommissionen, vom
+Staatsrat und von anderen Behörden die provisorische Liste der Verhandlungsgegenstände.
+Art. 111 Liste der Verhandlungsgegenstände und Arbeitsprogramm
+1
+Das Büro beschliesst die Liste der Verhandlungsgegenstände, die Art ihrer
+Behandlung und das zeitliche Programm der Session. Wenn die Kommission
+oder der Staatsrat beantragt, ein Geschäft nach dem beschleunigten Verfahren
+zu behandeln, wird dieses Geschäft und der Entscheid über das beschleunigte
+Verfahren vordringlich in das Programm der Session aufgenommen.
+2
+Während der Session kann die Liste der Verhandlungsgegenstände nur mit
+einem Entscheid des Grossen Rates über einen Antrag der Präsidentin oder
+des Präsidenten oder einen Ordnungsantrag geändert werden. Der Rückzug
+eines Verhandlungsgegenstands bleibt vorbehalten.
+3
+Die Art der Behandlung eines Geschäfts kann mit einem Ordnungsantrag,
 der von mindestens fünf Mitgliedern des Grossen Rates unterzeichnet und
-vor dem Beginn der Eintretensdebatte über den betreffenden Gegenstand
-eingereicht wird, geändert werden. Die Änderung kann nur in die Richtung
-einer freieren Debatte gehen.
-Art. 112
+vor dem Beginn der Eintretensdebatte über den betreffenden Gegenstand eingereicht wird, geändert werden. Die Änderung kann nur in die Richtung einer
+freieren Debatte gehen.
 
-Art der Behandlung der Geschäfte
-a) Grundsätze
-1 Die zu beratenden Geschäfte werden in eine der folgenden Kategorien
-eingeteilt:
+37
+
+121.1
+
+Grossratsgesetz
+
+Art. 112 Art der Behandlung der Geschäfte – Grundsätze
+1
+Die zu beratenden Geschäfte werden in eine der folgenden Kategorien eingeteilt:
 a) freie Debatte (Kategorie I);
 b) organisierte Debatte (Kategorie II);
 c) schriftliches Verfahren (Kategorie III).
-2 Die Geschäfte werden grundsätzlich in freier Debatte behandelt.
-
-39
-
-Grossratsgesetz
-
-121.1
-
-3 Ohne anders lautende Bestimmung sind die organisierte Debatte und das
-
-schriftliche Verfahren für Geschäfte reserviert, die vorher von einer
-Kommission oder vom Büro geprüft wurden.
+2
+Die Geschäfte werden grundsätzlich in freier Debatte behandelt.
+3
+Ohne anders lautende Bestimmung sind die organisierte Debatte und das
+schriftliche Verfahren für Geschäfte reserviert, die vorher von einer Kommission oder vom Büro geprüft wurden.
 Art. 113
 
-b) Organisierte Debatte und schriftliches Verfahren
-
+Art der Behandlung der Geschäfte – Organisierte Debatte und
+schriftliches Verfahren
 1
-
-Bei der organisierten Debatte können nur eine Sprecherin oder ein
-Sprecher für jede Fraktion und die Mitglieder des Grossen Rates, die zum
-Eintreten Anträge stellen, das Wort ergreifen. Änderungsanträge einzelner
-Ratsmitglieder, die im Verlauf der Sitzung vorgebracht werden, werden
-jedoch in freier Debatte behandelt.
-2 Für die Geschäfte, die nach dem schriftlichen Verfahren behandelt
-werden, wird keine Diskussion eröffnet, und die Kommission erstattet
-schriftlich Bericht.
+Bei der organisierten Debatte können nur eine Sprecherin oder ein Sprecher
+für jede Fraktion und die Mitglieder des Grossen Rates, die zum Eintreten
+Anträge stellen, das Wort ergreifen. Änderungsanträge einzelner Ratsmitglieder, die im Verlauf der Sitzung vorgebracht werden, werden jedoch in freier
+Debatte behandelt.
+2
+Für die Geschäfte, die nach dem schriftlichen Verfahren behandelt werden,
+wird keine Diskussion eröffnet, und die Kommission erstattet schriftlich Bericht.
 3
-Die
-Berichterstatterinnen
-und
-Berichterstatter
-und
-die
-Regierungsvertreterinnen und Regierungsvertreter können jedoch zu jedem
-Geschäft das Wort verlangen.
+Die Berichterstatterinnen und Berichterstatter und die Regierungsvertreterinnen und Regierungsvertreter können jedoch zu jedem Geschäft das Wort
+verlangen.
 Art. 114 Einberufung
-1 Der Grosse Rat wird mindestens acht Tage im Voraus einberufen;
-dringende Umstände bleiben vorbehalten.
-2 Die Einladung enthält:
+1
+Der Grosse Rat wird mindestens acht Tage im Voraus einberufen; dringende Umstände bleiben vorbehalten.
+2
+Die Einladung enthält:
 a) für jede Sitzung die Angabe von Tag und Zeit der Eröffnung;
-b) die Liste der Verhandlungsgegenstände und die Kategorie der
-Behandlung;
+b) die Liste der Verhandlungsgegenstände und die Kategorie der Behandlung;
 c) das zeitliche Arbeitsprogramm.
-3 Der Einladung liegen alle Unterlagen zu den Gegenständen bei, die nicht
+3
+Der Einladung liegen alle Unterlagen zu den Gegenständen bei, die nicht
 schon vorher verteilt wurden.
-Art. 115
 
-Protokoll der Verhandlungen
-a) Im Allgemeinen
-1 Die öffentlichen Verhandlungen werden aufgezeichnet und dann für die
-Veröffentlichung im Amtlichen Tagblatt vollständig abgeschrieben.
-2 Beim Abschreiben sind gelegentliche stilistische Korrekturen erlaubt;
-materielle Änderungen sind nicht zulässig.
-3 Liegt ein wichtiger Fehler vor, so kann eine Berichtigung verlangt
-werden. Im Allgemeinen wird die Berichtigung in Form einer Mitteilung
-der Präsidentin oder des Präsidenten an einer nächsten Sitzung gemacht.
-Sie muss vom Büro genehmigt werden, wenn sie im Amtlichen Tagblatt
-veröffentlicht werden muss.
-40
-
-Grossratsgesetz
-
-Art. 116
+38
 
 121.1
 
-b) Ausfall des Aufzeichnungssystems
+Grossratsgesetz
 
-1 Versagt das Aufzeichnungssystem, so wird die Sitzung unterbrochen oder
+Art. 115 Protokoll der Verhandlungen – Im Allgemeinen
+1
+Die öffentlichen Verhandlungen werden aufgezeichnet und dann für die
+Veröffentlichung im Amtlichen Tagblatt vollständig abgeschrieben.
+2
+Beim Abschreiben sind gelegentliche stilistische Korrekturen erlaubt; materielle Änderungen sind nicht zulässig.
+3
+Liegt ein wichtiger Fehler vor, so kann eine Berichtigung verlangt werden.
+Im Allgemeinen wird die Berichtigung in Form einer Mitteilung der Präsidentin oder des Präsidenten an einer nächsten Sitzung gemacht. Sie muss
+vom Büro genehmigt werden, wenn sie im Amtlichen Tagblatt veröffentlicht
+werden muss.
+Art. 116
 
+Protokoll der Verhandlungen – Ausfall des Aufzeichnungssystems
+1
+Versagt das Aufzeichnungssystem, so wird die Sitzung unterbrochen oder
 ausgesetzt.
-2 Das Büro kann beschliessen, dass die Verhandlungen fortgesetzt werden,
-wenn dem Sekretariat ermöglicht wird, ein zusammenfassendes Protokoll
-zu verfassen.
-3 Das zusammenfassende Protokoll muss die wesentlichen Ideen, die in den
+2
+Das Büro kann beschliessen, dass die Verhandlungen fortgesetzt werden,
+wenn dem Sekretariat ermöglicht wird, ein zusammenfassendes Protokoll zu
+verfassen.
+3
+Das zusammenfassende Protokoll muss die wesentlichen Ideen, die in den
 Voten geäussert wurden, wiedergeben. Sobald es ins Reine geschrieben ist,
 wird es dem Büro auf dem Zirkulationsweg zur Genehmigung vorgelegt.
-Art. 117
-
-Sitzungsjournal
-
+Art. 117 Sitzungsjournal
+1
 Das Sekretariat führt von jeder Sitzung ein Journal, in dem direkt oder in
 Form einer Beilage folgende Elemente angegeben werden:
 a) der Name der Präsidentin oder des Präsidenten;
-b) die Liste der Mitglieder, die zu Beginn der Sitzung anwesend,
-abwesend oder entschuldigt sind;
+b) die Liste der Mitglieder, die zu Beginn der Sitzung anwesend, abwesend oder entschuldigt sind;
 c) die Verhandlungsgegenstände;
 d) die Anträge der Kommissionen;
-e) die Namen der Rednerinnen und Redner und gegebenenfalls ihre
-Anträge und Änderungsanträge;
-f) die Anträge und Änderungsanträge, über die abgestimmt wurde, die
+e) die Namen der Rednerinnen und Redner und gegebenenfalls ihre Anträge und Änderungsanträge;
+f)
+die Anträge und Änderungsanträge, über die abgestimmt wurde, die
 entsprechenden Beschlüsse und das Ergebnis der Abstimmungen und
 Urnengänge.
-Art. 118 Platzierung
-1 Das Büro teilt die Plätze im Grossratssaal zu, wobei es wenn möglich die
-Wünsche der betreffenden Fraktionen und Personen berücksichtigt.
-2 Die Mitglieder erheben sich zum Reden von ihrem Platz und stimmen
-auch da ab.
-Art. 119
 
-Geheime Beratung
-a) Fälle
-1 Eine geheime Beratung findet statt, wenn der Grosse Rat darüber berät, ob
-in einer Sache geheim beraten werden soll, und wenn er über
-Begnadigungsgesuche berät.
-2 Der Grosse Rat kann auch in anderen Fällen eine geheime Beratung
-beschliessen, wenn es darum geht, den Persönlichkeitsschutz zu wahren.
-Dieser Entscheid muss mit qualifiziertem Mehr (Art. 140) getroffen
-werden.
+39
+
+121.1
+
+Grossratsgesetz
+
+Art. 118 Platzierung
+1
+Das Büro teilt die Plätze im Grossratssaal zu, wobei es wenn möglich die
+Wünsche der betreffenden Fraktionen und Personen berücksichtigt.
+2
+Die Mitglieder erheben sich zum Reden von ihrem Platz und stimmen auch
+da ab.
+Art. 119 Geheime Beratung – Fälle
+1
+Eine geheime Beratung findet statt, wenn der Grosse Rat darüber berät, ob
+in einer Sache geheim beraten werden soll, und wenn er über Begnadigungsgesuche berät.
+2
+Der Grosse Rat kann auch in anderen Fällen eine geheime Beratung beschliessen, wenn es darum geht, den Persönlichkeitsschutz zu wahren. Dieser
+Entscheid muss mit qualifiziertem Mehr (Art. 140) getroffen werden.
+Art. 120 Geheime Beratung – Modalitäten
+1
+Im Saal verbleiben nur die Mitglieder des Grossen Rates und des Staatsrates, das Personal des Sekretariats und die Weibelinnen und Weibel. Die akkreditierten Journalisten können die geheimen Beratungen verfolgen, wenn
+der Grosse Rat nichts anderes beschliesst.
+2
+Alle anwesenden Personen sind verpflichtet, über die Beratungen Stillschweigen zu bewahren; die Schweigepflicht kann nur vom Grossen Rat aufgehoben werden. Dieser kann insbesondere den Medien gestatten, über diese
+Beratungen in einer Weise zu berichten, die den Schutz, der mit den geheimen Beratungen bezweckt wurde, nicht verletzt.
+3
+Über die geheimen Beratungen wird kein Verhandlungsprotokoll geführt.
+4
+Das ordentliche Sitzungsjournal des Grossen Rates erwähnt in geeigneter
+Form lediglich den Schlussentscheid nach der geheimen Beratung, und das
+Sekretariat führt ein getrenntes Journal über die geheime Beratung. Die dazugehörigen Unterlagen werden diesem besonderen Journal beigelegt und versiegelt aufbewahrt.
+Art. 121 Tribüne
+1
+Dem Publikum steht eine Tribüne zur Verfügung.
+2
+Das Publikum muss sich still verhalten und sich jeglicher Äusserung von
+Zustimmung oder Ablehnung enthalten. Es befolgt ausserdem die Anweisungen der Präsidentin oder des Präsidenten.
+3
+Die Präsidentin oder der Präsident ruft Personen, die dem vorstehenden Absatz zuwiderhandeln, zur Ordnung und lässt sie wenn nötig von der Tribüne
+weisen.
+40
+
+121.1
+
+Grossratsgesetz
+4
+
+Diese Bestimmungen werden beim Eingang zur Tribüne angeschlagen.
+
+Art. 122 Aufrechterhaltung von Ordnung und Sicherheit
+1
+Wenn es vom Ausmass der Störung oder der Bedrohung her gerechtfertigt
+ist, ordnet die Präsidentin oder der Präsident an, dass die Tribüne oder andere
+Räumlichkeiten verlassen und vorübergehend geschlossen werden. Sobald
+eine derartige Weisung erteilt wird, ist die Sitzung zu unterbrechen.
+2
+Die Präsidentin oder der Präsident kann Polizei anfordern, um den einwandfreien Ablauf der Arbeiten des Grossen Rates sicherzustellen.
+3
+Sie oder er kann anordnen, dass die Personen, die die Arbeiten des Grossen
+Rates stören oder die Sicherheit bedrohen, verhaftet und den Gerichtsbehörden zugeführt werden.
+4
+Diese Bestimmungen gelten auch für Störungen im Gebäude, in dem der
+Grosse Rat tagt, und in dessen Umgebung.
+3.7
+3.7.1
+
+Verfahren bei den Verhandlungen
+Allgemeine Bestimmungen
+
+Art. 123 Sitzungseröffnung
+1
+Nachdem die Präsidentin oder der Präsident festgestellt hat, dass das
+Quorum erreicht ist, eröffnet sie oder er die Sitzung, gibt die eigenen Mitteilungen und diejenigen des Büros bekannt und erinnert kurz an das Arbeitsprogramm.
+Art. 124 Quorum
+1
+Wenn die Präsidentin oder der Präsident nicht sicher ist, ob das Quorum erreicht ist, oder mit einem Ordnungsantrag dazu aufgefordert wird, lässt sie
+oder er eine Anwesenheitskontrolle durchführen.
+2
+Dazu lässt sie oder er sich die elektronische Liste der Anwesenden zu Sitzungsbeginn ausdrucken oder führt eine fiktive Abstimmung durch.
+3
+Ist das elektronische System defekt, so bietet sie oder er die Stimmenzählerinnen und Stimmenzähler auf oder führt wenn nötig einen Namensaufruf
+durch.
+4
+Ist von den Mitgliedern des Rates nicht die Mehrheit (56 Mitglieder) anwesend, so wird die Sitzung von der Präsidentin oder vom Präsidenten unterbrochen und, wenn das Quorum nicht in Kürze hergestellt werden kann, geschlossen.
+
 41
 
-Grossratsgesetz
-
-Art. 120
-
 121.1
 
-b) Modalitäten
+Grossratsgesetz
 
+Art. 125 Ablauf der Beratung
 1
-
-Im Saal verbleiben nur die Mitglieder des Grossen Rates und des
-Staatsrates, das Personal des Sekretariats und die Weibelinnen und Weibel.
-Die akkreditierten Journalisten können die geheimen Beratungen verfolgen,
-wenn der Grosse Rat nichts anderes beschliesst.
-2 Alle anwesenden Personen sind verpflichtet, über die Beratungen
-Stillschweigen zu bewahren; die Schweigepflicht kann nur vom Grossen
-Rat aufgehoben werden. Dieser kann insbesondere den Medien gestatten,
-über diese Beratungen in einer Weise zu berichten, die den Schutz, der mit
-den geheimen Beratungen bezweckt wurde, nicht verletzt.
-3 Über die geheimen Beratungen wird kein Verhandlungsprotokoll geführt.
-4 Das ordentliche Sitzungsjournal des Grossen Rates erwähnt in geeigneter
-Form lediglich den Schlussentscheid nach der geheimen Beratung, und das
-Sekretariat führt ein getrenntes Journal über die geheime Beratung. Die
-dazugehörigen Unterlagen werden diesem besonderen Journal beigelegt
-und versiegelt aufbewahrt.
-Art. 121
-
-Tribüne
-
-1 Dem Publikum steht eine Tribüne zur Verfügung.
-2 Das Publikum muss sich still verhalten und sich jeglicher Äusserung von
-Zustimmung oder Ablehnung enthalten. Es befolgt ausserdem die
-Anweisungen der Präsidentin oder des Präsidenten.
-3 Die Präsidentin oder der Präsident ruft Personen, die dem vorstehenden
-Absatz zuwiderhandeln, zur Ordnung und lässt sie wenn nötig von der
-Tribüne weisen.
-4 Diese Bestimmungen werden beim Eingang zur Tribüne angeschlagen.
-
-Art. 122
-
-Aufrechterhaltung von Ordnung und Sicherheit
-
-1 Wenn es vom Ausmass der Störung oder der Bedrohung her gerechtfertigt
-
-ist, ordnet die Präsidentin oder der Präsident an, dass die Tribüne oder
-andere Räumlichkeiten verlassen und vorübergehend geschlossen werden.
-Sobald eine derartige Weisung erteilt wird, ist die Sitzung zu unterbrechen.
-2 Die Präsidentin oder der Präsident kann Polizei anfordern, um den
-einwandfreien Ablauf der Arbeiten des Grossen Rates sicherzustellen.
-3 Sie oder er kann anordnen, dass die Personen, die die Arbeiten des
-Grossen Rates stören oder die Sicherheit bedrohen, verhaftet und den
-Gerichtsbehörden zugeführt werden.
-4 Diese Bestimmungen gelten auch für Störungen im Gebäude, in dem der
-Grosse Rat tagt, und in dessen Umgebung.
-42
-
-Grossratsgesetz
-
-121.1
-
-10. KAPITEL
-Verfahren bei den Verhandlungen
-1. ABSCHNITT
-Allgemeine Bestimmungen
-Art. 123 Sitzungseröffnung
-Nachdem die Präsidentin oder der Präsident festgestellt hat, dass das
-Quorum erreicht ist, eröffnet sie oder er die Sitzung, gibt die eigenen
-Mitteilungen und diejenigen des Büros bekannt und erinnert kurz an das
-Arbeitsprogramm.
-Art. 124
-
-Quorum
-
-1 Wenn die Präsidentin oder der Präsident nicht sicher ist, ob das Quorum
-
-erreicht ist, oder mit einem Ordnungsantrag dazu aufgefordert wird, lässt
-sie oder er eine Anwesenheitskontrolle durchführen.
-2 Dazu lässt sie oder er sich die elektronische Liste der Anwesenden zu
-Sitzungsbeginn ausdrucken oder führt eine fiktive Abstimmung durch.
-3 Ist das elektronische System defekt, so bietet sie oder er die
-Stimmenzählerinnen und Stimmenzähler auf oder führt wenn nötig einen
-Namensaufruf durch.
-4 Ist von den Mitgliedern des Rates nicht die Mehrheit (56 Mitglieder)
-anwesend, so wird die Sitzung von der Präsidentin oder vom Präsidenten
-unterbrochen und, wenn das Quorum nicht in Kürze hergestellt werden
-kann, geschlossen.
-Art. 125
-
-Ablauf der Beratung
-
-1 Die Voten dürfen nicht länger als fünf Minuten dauern. Diese Vorschrift
-
-gilt weder für die Präsidentin oder den Präsidenten noch für die
-Berichterstatterinnen und Berichterstatter, noch für die Mitglieder des
-Staatsrats.
-2 Ein Mitglied des Grossen Rates kann zum selben Antrag nicht mehr als
+Die Voten dürfen nicht länger als fünf Minuten dauern. Diese Vorschrift gilt
+weder für die Präsidentin oder den Präsidenten noch für die Berichterstatterinnen und Berichterstatter, noch für die Mitglieder des Staatsrats.
+2
+Ein Mitglied des Grossen Rates kann zum selben Antrag nicht mehr als
 zweimal das Wort ergreifen. Das Mitglied, das noch nicht gesprochen hat,
 kommt vor demjenigen an die Reihe, das schon gesprochen hat.
-3 Wer zur Versammlung spricht, verwendet folgende Anrede: «Frau
-Präsidentin, meine Damen und Herren» oder «Herr Präsident, meine
-Damen und Herren».
-4 Wendet es sich unmittelbar an einen Grossrat, so bedient es sich der
-Worte «Frau Kollegin» oder «Herr Kollege», «Frau Grossrätin» oder «Herr
-43
+3
+Wer zur Versammlung spricht, verwendet folgende Anrede: «Frau Präsidentin, meine Damen und Herren» oder «Herr Präsident, meine Damen und Herren».
+4
+Wendet es sich unmittelbar an einen Grossrat, so bedient es sich der Worte
+«Frau Kollegin» oder «Herr Kollege», «Frau Grossrätin» oder «Herr Grossrat». Wendet es sich an ein Mitglied des Staatsrates, heisst die Anrede «Frau
+Staatsrätin» oder «Herr Staatsrat».
+Art. 126 Simultanübersetzung
+1
+Die Verhandlungen im Plenum werden simultan übersetzt.
+2
+Verbreitet, aufgezeichnet und in das Protokoll der Verhandlungen aufgenommen wird nur das Votum in der Originalsprache.
+Art. 127 Disziplin bei den Verhandlungen
+1
+Die Präsidentin oder der Präsident ruft die Mitglieder des Grossen Rates zur
+Ordnung, die die Regeln der Verhandlungen nicht beachten, deren Würde
+verletzen oder sie auf andere Art stören.
+2
+Wenn nötig entzieht sie oder er ihnen das Wort; als letztes Mittel werden sie
+vorübergehend aus dem Grossratssaal gewiesen.
+3
+Bei schweren Störungen im Grossen Rat unterbricht die Präsidentin oder
+der Präsident die Sitzung.
+4
+Nachdem sie oder er wenn möglich das Büro angehört hat, kann sie oder er
+die Sitzung abbrechen oder die Session unterbrechen.
+Art. 128 Änderungsantrag – Gegenstand
+1
+Mit einem Änderungsantrag kann verlangt werden, dass:
+a) ein Artikel oder ein Absatz des Erlassentwurfs, der beraten wird, geändert oder als Ganzes aufgehoben wird;
+b) in diesem Entwurf ein neuer Artikel oder ein neuer Absatz eingefügt
+wird;
 
-Grossratsgesetz
+42
 
 121.1
 
-Grossrat». Wendet es sich an ein Mitglied des Staatsrates, heisst die Anrede
-«Frau Staatsrätin» oder «Herr Staatsrat».
-Art. 126
+Grossratsgesetz
 
-Simultanübersetzung
+c)
 
-1 Die Verhandlungen im Plenum werden simultan übersetzt.
-2
-
-Verbreitet, aufgezeichnet und in das Protokoll der Verhandlungen
-aufgenommen wird nur das Votum in der Originalsprache.
-Art. 127
-
-Disziplin bei den Verhandlungen
-
-1 Die Präsidentin oder der Präsident ruft die Mitglieder des Grossen Rates
-
-zur Ordnung, die die Regeln der Verhandlungen nicht beachten, deren
-Würde verletzen oder sie auf andere Art stören.
-2 Wenn nötig entzieht sie oder er ihnen das Wort; als letztes Mittel werden
-sie vorübergehend aus dem Grossratssaal gewiesen.
-3 Bei schweren Störungen im Grossen Rat unterbricht die Präsidentin oder
-der Präsident die Sitzung.
-4 Nachdem sie oder er wenn möglich das Büro angehört hat, kann sie oder
-er die Sitzung abbrechen oder die Session unterbrechen.
-Art. 128
-
-Änderungsantrag
-a) Gegenstand
-1 Mit einem Änderungsantrag kann verlangt werden, dass:
-a) ein Artikel oder ein Absatz des Erlassentwurfs, der beraten wird,
-geändert oder als Ganzes aufgehoben wird;
-b) in diesem Entwurf ein neuer Artikel oder ein neuer Absatz eingefügt
-wird;
-c) ein Änderungsantrag einer Kommission oder eines Mitglieds des
+ein Änderungsantrag einer Kommission oder eines Mitglieds des
 Grossen Rates geändert wird;
 d) der Titel oder die Erwägungen eines Erlassentwurfs, der beraten wird,
 geändert werden.
-2 Ein Änderungsantrag ist nicht zulässig, wenn er über den Rahmen des
-diskutierten Entwurfs hinausgeht.
-Art. 129
-
-b) Form
-
-1 Der Änderungsantrag wird schriftlich formuliert und unterzeichnet der
-
-Präsidentin oder dem Präsidenten abgegeben, bevor er begründet wird. Das
-Büro kann bewilligen, dass er in elektronischer Form abgegeben wird.
-
-44
-
-Grossratsgesetz
-
-121.1
-
-2 Er ist vollständig abzufassen und mit der entsprechenden Nummer des
-
-Artikels und des Absatzes zu versehen. Der Artikel oder Absatz wird
-vollständig wiedergegeben.
-3 Die Verfasserin oder der Verfasser liest ihn am Anfang ihres oder seines
+2
+Ein Änderungsantrag ist nicht zulässig, wenn er über den Rahmen des diskutierten Entwurfs hinausgeht.
+Art. 129 Änderungsantrag – Form
+1
+Der Änderungsantrag wird schriftlich formuliert und unterzeichnet der Präsidentin oder dem Präsidenten abgegeben, bevor er begründet wird. Das Büro
+kann bewilligen, dass er in elektronischer Form abgegeben wird.
+2
+Er ist vollständig abzufassen und mit der entsprechenden Nummer des Artikels und des Absatzes zu versehen. Der Artikel oder Absatz wird vollständig
+wiedergegeben.
+3
+Die Verfasserin oder der Verfasser liest ihn am Anfang ihres oder seines
 Votums in der Beratung vor, und der Text des Änderungsantrags wird im
-Saal verbreitet oder den Mitgliedern des Grossen Rates sowie den Medien
-als Kopie abgegeben.
-Art. 130
-
-c) Übersetzung
-
+Saal verbreitet oder den Mitgliedern des Grossen Rates sowie den Medien als
+Kopie abgegeben.
+Art. 130 Änderungsantrag – Übersetzung
+1
 Der in der Sitzung eingereichte Änderungsantrag wird nur auf Verlangen
 schriftlich übersetzt.
-2. ABSCHNITT
+3.7.2
+
 Abstimmungen
+
 Art. 131 Stillschweigende Annahme
-1 Anträge, die nicht ausdrücklich bekämpft werden, werden stillschweigend
+1
+Anträge, die nicht ausdrücklich bekämpft werden, werden stillschweigend
 angenommen. Das gilt auch, wenn die Verfasserin oder der Verfasser eines
-Entwurfs, eines Gegenentwurfs oder eines Änderungsantrags sich einem
-einzigen Änderungsantrag oder dem Text, der in einer vorhergehenden
-Lesung beschlossen wurde, anschliesst.
-2 Der Absatz 1 gilt nicht bei der Schlussabstimmung (Art. 146) oder wenn
-das qualifizierte Mehr nötig ist (Art. 140 und 141).
+Entwurfs, eines Gegenentwurfs oder eines Änderungsantrags sich einem einzigen Änderungsantrag oder dem Text, der in einer vorhergehenden Lesung
+beschlossen wurde, anschliesst.
+2
+Der Absatz 1 gilt nicht bei der Schlussabstimmung (Art. 146) oder wenn das
+qualifizierte Mehr nötig ist (Art. 140 und 141).
 Art. 132 Vorbereitung
+1
 Vor der Abstimmung gibt die Präsidentin oder der Präsident wenn nötig
-einen kurzen Überblick über die vorliegenden Anträge und gibt an, in
-welcher Reihenfolge sie zur Abstimmung gelangen. In Streitfällen
-entscheidet der Grosse Rat sofort.
-Art. 133
+einen kurzen Überblick über die vorliegenden Anträge und gibt an, in welcher Reihenfolge sie zur Abstimmung gelangen. In Streitfällen entscheidet
+der Grosse Rat sofort.
 
-Abstimmungsreihenfolge
-
-1 Die Änderungsanträge, die unter sich unvereinbar sind, werden als erste
-
-zur Abstimmung gebracht; dabei werden immer zwei einander
-gegenübergestellt. Man kann nur für einen der beiden zur Abstimmung
-gebrachten Änderungsanträge stimmen.
-2 Der Text des Entwurfs, der dem Grossen Rat unterbreitet wurde, wird
-zuletzt dem Änderungsantrag gegenübergestellt, der über alle anderen
-obsiegt hat.
-
-45
-
-Grossratsgesetz
+43
 
 121.1
 
-Art. 134
+Grossratsgesetz
 
-Verfahren
-a) Grundsätze
-1 Es wird elektronisch abgestimmt. Wenn das elektronische System versagt,
+Art. 133 Abstimmungsreihenfolge
+1
+Die Änderungsanträge, die unter sich unvereinbar sind, werden als erste zur
+Abstimmung gebracht; dabei werden immer zwei einander gegenübergestellt.
+Man kann nur für einen der beiden zur Abstimmung gebrachten Änderungsanträge stimmen.
+2
+Der Text des Entwurfs, der dem Grossen Rat unterbreitet wurde, wird zuletzt dem Änderungsantrag gegenübergestellt, der über alle anderen obsiegt
+hat.
+Art. 134 Verfahren – Grundsätze
+1
+Es wird elektronisch abgestimmt. Wenn das elektronische System versagt,
 wird per Namensaufruf abgestimmt.
-2 Bei den geheimen Beratungen wird durch Sitzenbleiben und Aufstehen
-ohne Namensaufruf abgestimmt, wenn nicht mit einem Ordnungsantrag
-etwas anderes verlangt wird. Die geheime Abstimmung mit Stimmzetteln
+2
+Bei den geheimen Beratungen wird durch Sitzenbleiben und Aufstehen
+ohne Namensaufruf abgestimmt, wenn nicht mit einem Ordnungsantrag etwas anderes verlangt wird. Die geheime Abstimmung mit Stimmzetteln
 bleibt vorbehalten.
-3 Die geheime Abstimmung wird nur in den Fällen durchgeführt, die
-ausdrücklich in der Gesetzgebung über den Grossen Rat vorgesehen sind.
-Art. 135 b) Elektronische Abstimmung
-1 Es kann mit «Ja» oder «Nein» oder «Enthaltung» gestimmt werden.
-2 Das elektronische Abstimmungssystem zählt und registriert die
-abgegebenen Stimmen. Welches Mitglied des Grossen Rates wie gestimmt
-hat, wird zusammen mit dem Gesamtergebnis der Abstimmung (Ja, Nein,
-Enthaltung) auf den Bildschirmen angezeigt.
-3 Die Präsidentin oder der Präsident bestätigt das Gesamtergebnis der
-Abstimmung mündlich.
-Art. 136 c) Abstimmung durch Sitzenbleiben und Aufstehen
-1 Wird mit Sitzenbleiben und Aufstehen abgestimmt, so zählen die
-Stimmenzählerinnen und Stimmenzähler die Stimmen, es sei denn, die
-Mehrheit sei offensichtlich. In allen Fällen wird das Gegenmehr
-festgestellt.
-2 Bestehen Zweifel oder wurde ein entsprechender Ordnungsantrag
-eingereicht, so lässt die Präsidentin oder der Präsident mit Namensaufruf
-abstimmen. Es wird nur das Gesamtergebnis der Abstimmung aufbewahrt.
-Art. 137
-
-d) Geheime Abstimmung
-
+3
+Die geheime Abstimmung wird nur in den Fällen durchgeführt, die ausdrücklich in der Gesetzgebung über den Grossen Rat vorgesehen sind.
+Art. 135 Verfahren – Elektronische Abstimmung
+1
+Es kann mit «Ja» oder «Nein» oder «Enthaltung» gestimmt werden.
+2
+Das elektronische Abstimmungssystem zählt und registriert die abgegebenen Stimmen. Welches Mitglied des Grossen Rates wie gestimmt hat, wird
+zusammen mit dem Gesamtergebnis der Abstimmung (Ja, Nein, Enthaltung)
+auf den Bildschirmen angezeigt.
+3
+Die Präsidentin oder der Präsident bestätigt das Gesamtergebnis der Abstimmung mündlich.
+Art. 136 Verfahren – Abstimmung durch Sitzenbleiben und Aufstehen
+1
+Wird mit Sitzenbleiben und Aufstehen abgestimmt, so zählen die Stimmenzählerinnen und Stimmenzähler die Stimmen, es sei denn, die Mehrheit sei
+offensichtlich. In allen Fällen wird das Gegenmehr festgestellt.
+2
+Bestehen Zweifel oder wurde ein entsprechender Ordnungsantrag eingereicht, so lässt die Präsidentin oder der Präsident mit Namensaufruf abstimmen. Es wird nur das Gesamtergebnis der Abstimmung aufbewahrt.
+Art. 137 Verfahren – Geheime Abstimmung
+1
 Bei einer geheimen Abstimmungen gelten die Bestimmungen über die
 Durchführung einer Wahl (Art. 156 ff.) sinngemäss.
-Art. 138
-
-e) Aufzeichnung
-
-1
-
-Die Ergebnisse der elektronischen Abstimmung werden amtlich
-aufgezeichnet.
-2 Das Sekretariat bewahrt alle Daten bis zum Ende der nächsten
-Legislaturperiode auf.
-
-46
-
-Grossratsgesetz
-
-Art. 139
+44
 
 121.1
 
-Ordentliches Mehr
+Grossratsgesetz
 
-1 Es wird mit einfachem Mehr entschieden.
+Art. 138 Verfahren – Aufzeichnung
+1
+Die Ergebnisse der elektronischen Abstimmung werden amtlich aufgezeichnet.
 2
-
-Bei Stimmengleichheit fällt der Präsidentin oder dem Präsidenten der
-Stichentscheid zu, auch wenn sie oder er bereits gestimmt hat.
-Art. 140
-
-Qualifiziertes Mehr
-a) Grundsatz
-1 Das qualifizierte Mehr im Sinne der Gesetzgebung über den Grossen Rat
+Das Sekretariat bewahrt alle Daten bis zum Ende der nächsten Legislaturperiode auf.
+Art. 139 Ordentliches Mehr
+1
+Es wird mit einfachem Mehr entschieden.
+2
+Bei Stimmengleichheit fällt der Präsidentin oder dem Präsidenten der Stichentscheid zu, auch wenn sie oder er bereits gestimmt hat.
+Art. 140 Qualifiziertes Mehr – Grundsatz
+1
+Das qualifizierte Mehr im Sinne der Gesetzgebung über den Grossen Rat
 bedeutet die Mehrheit der Mitglieder des Grossen Rates (56 Mitglieder).
-2 Über einen Beschluss, für den ein qualifiziertes Mehr erforderlich ist,
-wird stets getrennt abgestimmt.
-Art. 141 b) Fälle
-1 Das qualifizierte Mehr ist erforderlich für:
+2
+Über einen Beschluss, für den ein qualifiziertes Mehr erforderlich ist, wird
+stets getrennt abgestimmt.
+Art. 141 Qualifiziertes Mehr – Fälle
+1
+Das qualifizierte Mehr ist erforderlich für:
 a) die Erheblicherklärung eines Auftrags oder einer parlamentarischen
 Initiative gegen die Meinung des Staatsrats (Art. 80 Abs. 3 und 82 Abs.
 3);
@@ -2329,841 +2095,739 @@ c) eine Klausel, mit der ein dringlicher Erlass dem vorherigen Referendum
 entzogen wird (Art. 150 Abs. 1);
 d) die Aufhebung der Immunität (Art. 173 Abs. 4);
 e) ein beschleunigtes Verfahren (Art. 174 Abs. 3);
-2 Ferner müssen mit qualifiziertem Mehr angenommen werden:
-a) die einmaligen Bruttoausgaben, die wertmässig mehr als 1/8 % der
-Gesamtausgaben der letzten vom Grossen Rat genehmigten
-Staatsrechnung ausmachen, sowie wiederkehrende Bruttoausgaben, die
-wertmässig mehr als 1/40 % derselben Staatsrechnung ausmachen;
-b) Einnahmenreduktionen des Staates und der Gemeinden, die in den
-ersten 5 Jahren, in denen das Gesetz oder Dekret Anwendung findet,
-mehr als 1/8 % der Gesamtausgaben der letzten vom Grossen Rat
-genehmigten Staatsrechnung ausmachen.
-3 Die in der Spezialgesetzgebung vorgesehenen Fälle bleiben ausserdem
-vorbehalten.
-
-47
-
-Grossratsgesetz
+2
+Ferner müssen mit qualifiziertem Mehr angenommen werden:
+a) die einmaligen Bruttoausgaben, die wertmässig mehr als 1/8 % der Gesamtausgaben der letzten vom Grossen Rat genehmigten Staatsrechnung ausmachen, sowie wiederkehrende Bruttoausgaben, die wertmässig mehr als 1/40 % derselben Staatsrechnung ausmachen;
+b) Einnahmenreduktionen des Staates und der Gemeinden, die in den ersten 5 Jahren, in denen das Gesetz oder Dekret Anwendung findet, mehr
+als 1/8 % der Gesamtausgaben der letzten vom Grossen Rat genehmigten Staatsrechnung ausmachen.
+3
+Die in der Spezialgesetzgebung vorgesehenen Fälle bleiben ausserdem vorbehalten.
+45
 
 121.1
 
-3. ABSCHNITT
+Grossratsgesetz
+
+3.7.3
+3.7.3.1
+
 Prüfung der Erlassentwürfe
-1. Eintreten
+Eintreten
+
 Art. 142
-1 Bei der Eintretensdebatte wird das Wort ergriffen, um Eintretens-,
-Nichteintretens- oder Rückweisungsanträge zu begründen. Fragen der
-Zulässigkeit und andere Vorfragen sind bei dieser Debatte zu erledigen.
-2 Der Rückweisungsantrag für den ganzen Entwurf oder einen Teil davon
-muss so formuliert werden, dass es dem Staatsrat oder der Kommission
-möglich ist, den Rückweisungsgrund und das erwartete Ergebnis klar zu
-erkennen.
-3 Es erhalten das Wort:
+1
+Bei der Eintretensdebatte wird das Wort ergriffen, um Eintretens-, Nichteintretens- oder Rückweisungsanträge zu begründen. Fragen der Zulässigkeit
+und andere Vorfragen sind bei dieser Debatte zu erledigen.
+2
+Der Rückweisungsantrag für den ganzen Entwurf oder einen Teil davon
+muss so formuliert werden, dass es dem Staatsrat oder der Kommission möglich ist, den Rückweisungsgrund und das erwartete Ergebnis klar zu erkennen.
+3
+Es erhalten das Wort:
 a) die Berichterstatterin oder der Berichterstatter der Kommission;
 b) die Regierungsvertreterin oder der Regierungsvertreter;
 c) die Fraktionssprecherinnen und -sprecher;
 d) die Mitglieder des Grossen Rates, die einen Nichteintretens- oder einen
 Rückweisungsantrag eingereicht haben.
-4 Wurde Eintreten beschlossen, so ist dieser Beschluss endgültig; es können
+4
+Wurde Eintreten beschlossen, so ist dieser Beschluss endgültig; es können
 keine Rückweisungs- oder Rückzugsanträge für den Entwurf als Ganzes
 mehr gestellt werden. Der Grosse Rat kann bei der Detailberatung indessen
-jederzeit einen Titel, ein Kapitel, einen Abschnitt oder einen Artikel zu
-nochmaliger Prüfung und neuem Antrag an die Kommission oder an den
-Staatsrat zurückweisen.
-2. Detailberatung
-Art. 143 Vorgehen bei der Beratung
-1 Wurde Eintreten beschlossen, so geht der Entwurf in die Detailberatung,
-die artikelweise erfolgt; die absatzweise Lesung gewisser Artikel kann von
-der Präsidentin oder vom Präsidenten beschlossen und von der
-Berichterstatterin oder vom Berichterstatter, von der Regierungsvertreterin
-oder vom Regierungsvertreter oder mit einem Ordnungsantrag verlangt
-werden. Auf Antrag der Präsidentin oder des Präsidenten kann der Entwurf
-oder ein Teil davon auch kapitelweise oder abschnittweise beraten werden.
-2 Die Beratung wird von der Berichterstatterin oder dem Berichterstatter
-der Kommission und von der Regierungsvertreterin oder vom
-48
+jederzeit einen Titel, ein Kapitel, einen Abschnitt oder einen Artikel zu nochmaliger Prüfung und neuem Antrag an die Kommission oder an den Staatsrat
+zurückweisen.
+3.7.3.2
 
-Grossratsgesetz
+Detailberatung
+
+Art. 143 Vorgehen bei der Beratung
+1
+Wurde Eintreten beschlossen, so geht der Entwurf in die Detailberatung, die
+artikelweise erfolgt; die absatzweise Lesung gewisser Artikel kann von der
+Präsidentin oder vom Präsidenten beschlossen und von der Berichterstatterin
+oder vom Berichterstatter, von der Regierungsvertreterin oder vom Regierungsvertreter oder mit einem Ordnungsantrag verlangt werden. Auf Antrag
+der Präsidentin oder des Präsidenten kann der Entwurf oder ein Teil davon
+auch kapitelweise oder abschnittweise beraten werden.
+2
+Die Beratung wird von der Berichterstatterin oder dem Berichterstatter der
+Kommission und von der Regierungsvertreterin oder vom Regierungsvertreter eingeleitet. Nachher verläuft die Beratung gemäss der gewählten Art der
+Behandlung.
+46
 
 121.1
 
-Regierungsvertreter eingeleitet. Nachher verläuft die Beratung gemäss der
-gewählten Art der Behandlung.
-3 Zum Schluss der Diskussion nehmen die Berichterstatterin oder der
-Berichterstatter und die Regierungsvertreterin oder der Regierungsvertreter
-kurz zu den Voten Stellung. Ein Mitglied des Grossen Rates kann nur noch
-das Wort ergreifen, um eine seine Person betreffende oder eine falsche
-Tatsache richtig zu stellen, es hat sich dabei aber genau an diese Tatsachen
-zu halten.
-4 Nach Abschluss der artikelweisen Beratung eröffnet die Präsidentin oder
-der Präsident nach den gleichen Modalitäten die Diskussion über Titel,
-Ingress und allfällige Erwägungen.
-Art. 144
+Grossratsgesetz
 
-Berichterstatterin und Berichterstatter
+Zum Schluss der Diskussion nehmen die Berichterstatterin oder der Berichterstatter und die Regierungsvertreterin oder der Regierungsvertreter kurz zu
+den Voten Stellung. Ein Mitglied des Grossen Rates kann nur noch das Wort
+ergreifen, um eine seine Person betreffende oder eine falsche Tatsache richtig
+zu stellen, es hat sich dabei aber genau an diese Tatsachen zu halten.
+4
+Nach Abschluss der artikelweisen Beratung eröffnet die Präsidentin oder
+der Präsident nach den gleichen Modalitäten die Diskussion über Titel, Ingress und allfällige Erwägungen.
+3
 
-1 Stimmen die Anträge der Kommission und des Staatsrates überein und ist
-
-die Kommission einstimmig, so verzichtet die Berichterstatterin oder der
-Berichterstatter darauf, diese Anträge zu kommentieren. Die
-Regierungsvertreterin oder Regierungsvertreter kann indessen das Wort
-verlangen.
-2 In den übrigen Fällen begründet die Berichterstatterin oder der
-Berichterstatter kurz die Anträge der Kommission. Sie oder er stellt auch
-die Anträge der Minderheit vor, wenn diese nicht selbst eine Person dafür
-bezeichnet hat.
-3 Die Berichterstatterinnen und Berichterstatter haben das Recht, ihre
-persönliche Meinung zu vertreten. Vertreten sie ihre eigene Meinung, so
-teilen sie mit, dass sie nicht im Namen der Kommission oder der
-Kommissionsminderheit sprechen.
-3. Redaktionskommission und Schlussabstimmung
+Art. 144 Berichterstatterin und Berichterstatter
+1
+Stimmen die Anträge der Kommission und des Staatsrates überein und ist
+die Kommission einstimmig, so verzichtet die Berichterstatterin oder der Berichterstatter darauf, diese Anträge zu kommentieren. Die Regierungsvertreterin oder Regierungsvertreter kann indessen das Wort verlangen.
+2
+In den übrigen Fällen begründet die Berichterstatterin oder der Berichterstatter kurz die Anträge der Kommission. Sie oder er stellt auch die Anträge
+der Minderheit vor, wenn diese nicht selbst eine Person dafür bezeichnet hat.
+3
+Die Berichterstatterinnen und Berichterstatter haben das Recht, ihre persönliche Meinung zu vertreten. Vertreten sie ihre eigene Meinung, so teilen sie
+mit, dass sie nicht im Namen der Kommission oder der Kommissionsminderheit sprechen.
+3.7.3.3 Redaktionskommission und Schlussabstimmung
 Art. 145 Redaktionskommission
-Die Erlasse, die veröffentlicht werden, können vor der
-Schlussabstimmung einer Redaktionskommission vorgelegt werden.
-2 Die Redaktionskommission setzt sich zusammen aus der Berichterstatterin
+1
+Die Erlasse, die veröffentlicht werden, können vor der Schlussabstimmung
+einer Redaktionskommission vorgelegt werden.
+2
+Die Redaktionskommission setzt sich zusammen aus der Berichterstatterin
 oder dem Berichterstatter der Kommission, die das Geschäft behandelt hat,
 der Regierungsvertreterin oder dem Regierungsvertreter und zwei oder drei
-Mitgliedern der betreffenden Kommission; beide Amtssprachen sind
-vertreten. Sie sichert sich die Mitarbeit der betreffenden
-Verwaltungsstellen.
-3 Sie kann keinesfalls den Inhalt der gefassten Beschlüsse ändern.
+Mitgliedern der betreffenden Kommission; beide Amtssprachen sind vertreten. Sie sichert sich die Mitarbeit der betreffenden Verwaltungsstellen.
+3
+Sie kann keinesfalls den Inhalt der gefassten Beschlüsse ändern.
+Art. 146 Schlussabstimmung
 1
+Der Grosse Rat stimmt über den gesamten Entwurf ab, wie er aus der Detailberatung hervorgegangen ist und der allfällige von der Redaktionskommission angebrachte Korrekturen enthält.
+2
+Der Erlass trägt das Datum der Schlussabstimmung.
 
-49
-
-Grossratsgesetz
-
-Art. 146
+47
 
 121.1
 
-Schlussabstimmung
+Grossratsgesetz
 
-1 Der Grosse Rat stimmt über den gesamten Entwurf ab, wie er aus der
+3.7.3.4
 
-Detailberatung hervorgegangen ist und der allfällige
-Redaktionskommission angebrachte Korrekturen enthält.
-2 Der Erlass trägt das Datum der Schlussabstimmung.
+Dem Referendum unterstehende Erlasse
 
-von
-
-der
-
-4. Dem Referendum unterstehende Erlasse
-Art. 147
-
-Zusätzliche Lesungen
-a) Erlassarten und Verfahren
-1 Bei Erlassen, die der obligatorischen oder fakultativen Volksabstimmung
+Art. 147 Zusätzliche Lesungen – Erlassarten und Verfahren
+1
+Bei Erlassen, die der obligatorischen oder fakultativen Volksabstimmung
 unterstehen, wird eine zweite Lesung durchgeführt.
-2 In der zweiten Lesung wird der Erlass kapitelweise oder abschnittweise
-geprüft. Jedes Mitglied kann verlangen, dass die Diskussion über einen
-oder mehrere Artikel eröffnet wird.
-3 Sind bei einem Artikel zwischen der ersten und der zweiten Lesung
-Differenzen entstanden, so entscheidet sich der Grosse Rat in einer dritten
-Lesung für das Ergebnis der ersten oder zweiten Lesung. Neue Anträge
-sind unzulässig.
-4 Die Präsidentin oder der Präsident ruft die Artikel auf, die in den
-vorhergehenden Lesung geändert wurden, und erläutert den Sinn dieser
-Änderungen. Bevor zur Abstimmung geschritten wird, fragt sie oder er die
-Personen, die Änderungsanträge eingereicht haben, ob sie diese
-aufrechterhalten.
-Art. 148 b) Abstand zwischen den Lesungen
-1 Die Lesungen eines Entwurfs für Verfassungsbestimmungen oder für ein
+2
+In der zweiten Lesung wird der Erlass kapitelweise oder abschnittweise geprüft. Jedes Mitglied kann verlangen, dass die Diskussion über einen oder
+mehrere Artikel eröffnet wird.
+3
+Sind bei einem Artikel zwischen der ersten und der zweiten Lesung Differenzen entstanden, so entscheidet sich der Grosse Rat in einer dritten Lesung
+für das Ergebnis der ersten oder zweiten Lesung. Neue Anträge sind unzulässig.
+4
+Die Präsidentin oder der Präsident ruft die Artikel auf, die in den vorhergehenden Lesung geändert wurden, und erläutert den Sinn dieser Änderungen.
+Bevor zur Abstimmung geschritten wird, fragt sie oder er die Personen, die
+Änderungsanträge eingereicht haben, ob sie diese aufrechterhalten.
+Art. 148 Zusätzliche Lesungen – Abstand zwischen den Lesungen
+1
+Die Lesungen eines Entwurfs für Verfassungsbestimmungen oder für ein
 neues Gesetz müssen zwingend in verschiedenen Sitzungen stattfinden.
-2 Die Lesungen eines neuen Gesetzes können aber unmittelbar
-hintereinander stattfinden, wenn es nach der ersten Lesung keine
-Differenzen zwischen dem Staatsrat und der Kommission gibt. Die Prüfung
-von dringlichen Erlassen bleibt ausserdem vorbehalten.
-3 Für andere Bestimmungen als Verfassungsänderungen und neue Gesetze
-kann mit einem Ordnungsantrag ein zeitlicher Abstand zwischen den
-Lesungen gefordert werden.
-Art. 149
-
-Referendumsklausel
-
-Die Erlasse des Grossen Rates enthalten eine Schlussklausel, in der
-ausdrücklich angegeben wird, ob sie dem Referendum unterstellt sind oder
-nicht und, wenn ja, welcher Art Referendum.
-50
-
-Grossratsgesetz
-
-Art. 150
+2
+Die Lesungen eines neuen Gesetzes können aber unmittelbar hintereinander
+stattfinden, wenn es nach der ersten Lesung keine Differenzen zwischen dem
+Staatsrat und der Kommission gibt. Die Prüfung von dringlichen Erlassen
+bleibt ausserdem vorbehalten.
+3
+Für andere Bestimmungen als Verfassungsänderungen und neue Gesetze
+kann mit einem Ordnungsantrag ein zeitlicher Abstand zwischen den Lesungen gefordert werden.
+Art. 149 Referendumsklausel
+1
+Die Erlasse des Grossen Rates enthalten eine Schlussklausel, in der ausdrücklich angegeben wird, ob sie dem Referendum unterstellt sind oder nicht
+und, wenn ja, welcher Art Referendum.
+Art. 150 Dringliche Erlasse
+1
+Der Entscheid, einen Erlass als dringlich zu erklären (Art. 92 KV) muss mit
+qualifiziertem Mehr getroffen werden (Art. 140).
+2
+Dieser Entscheid wird in einem eigenen Artikel erwähnt.
+3
+Die Gültigkeitsdauer eines dringlichen Gesetzes ist gemäss der Verfassung
+und dem Gesetz über die Ausübung der politischen Rechte beschränkt.
+48
 
 121.1
 
-Dringliche Erlasse
+Grossratsgesetz
 
-1 Der Entscheid, einen Erlass als dringlich zu erklären (Art. 92 KV) muss
-
-mit qualifiziertem Mehr getroffen werden (Art. 140).
-2 Dieser Entscheid wird in einem eigenen Artikel erwähnt.
-3 Die Gültigkeitsdauer eines dringlichen Gesetzes ist gemäss der
-Verfassung und dem Gesetz über die Ausübung der politischen Rechte
-beschränkt.
-4 Wenn nötig gelten ausserdem die Bestimmungen über das beschleunigte
+Wenn nötig gelten ausserdem die Bestimmungen über das beschleunigte
 Verfahren (Art. 174 und 175).
-4. ABSCHNITT
+4
+
+3.7.4
+
 Die übrigen Beschlüsse des Grossen Rates
+
 Art. 151
 1
-
-Die Behandlung eines Geschäfts, bei dem es sich nicht um einen
-Erlassentwurf handelt, beschränkt sich im Allgemeinen auf die Diskussion,
-allenfalls auch über das Eintreten, und auf die Abstimmung. Wenn nötig
-gelten die Artikel 142 ff. sinngemäss.
-2 Der Grosse Rat nimmt die Berichte, die ihm vorgelegt werden, ohne
-abzustimmen zur Kenntnis, es sei denn, die Genehmigung werde durch eine
-Gesetzesbestimmung vorgeschrieben.
-3 Die Anträge eines Berichts gelangen aber zur Abstimmung, wenn sie die
+Die Behandlung eines Geschäfts, bei dem es sich nicht um einen Erlassentwurf handelt, beschränkt sich im Allgemeinen auf die Diskussion, allenfalls
+auch über das Eintreten, und auf die Abstimmung. Wenn nötig gelten die Artikel 142 ff. sinngemäss.
+2
+Der Grosse Rat nimmt die Berichte, die ihm vorgelegt werden, ohne abzustimmen zur Kenntnis, es sei denn, die Genehmigung werde durch eine Gesetzesbestimmung vorgeschrieben.
+3
+Die Anträge eines Berichts gelangen aber zur Abstimmung, wenn sie die
 Ausarbeitung eines Erlasses des Grossen Rates verlangen.
-5. ABSCHNITT
+3.7.5
+
 Wahlen
+
 Art. 152 Wahlsystem
-1 Die dem Grossen Rat zustehenden Wahlen erfolgen mit dem absoluten
+1
+Die dem Grossen Rat zustehenden Wahlen erfolgen mit dem absoluten
 Mehr der gültigen Stimmzettel.
-2 Sie werden geheim durch Listen- oder Einzelwahl durchgeführt.
+2
+Sie werden geheim durch Listen- oder Einzelwahl durchgeführt.
 Art. 153 Einzelwahl
-1 Folgende Personen werden in Einzelwahl gewählt:
+1
+Folgende Personen werden in Einzelwahl gewählt:
 a) die Präsidentin oder der Präsident des Grossen Rates;
 b) die beiden Vizepräsidentinnen oder Vizepräsidenten des Grossen Rates;
 c) die Präsidentin oder der Präsident des Staatsrats;
-51
-
-Grossratsgesetz
-
-121.1
-
 d) die Präsidentin oder der Präsident des Kantonsgerichts;
 e) …
-f) die Richterinnen und Richter im Sinne von Artikel 4 Abs. 1 des
-Justizgesetzes vom 31. Mai 2010;
+f)
+die Richterinnen und Richter im Sinne von Artikel 4 Abs. 1 des Justizgesetzes vom 31. Mai 2010;
 g) die Generalsekretärin oder der Generalsekretär des Grossen Rates;
 h) die Mitglieder des Justizrates.
-2 Die beiden ersten Wahlgänge sind frei, ausser bei Wahlen auf Vorschlag.
-3 In den folgenden Wahlgängen können nur Personen gewählt werden, die
-im zweiten Wahlgang Stimmen erhalten haben; bei jedem Wahlgang
-scheidet die Person mit der geringsten Stimmenzahl aus. Die Namen der
-Personen, die noch wählbar sind, werden vor jedem Wahlgang von der
-Präsidentin oder vom Präsidenten verlesen.
-4 Nach jedem Wahlgang bietet die Präsidentin oder der Präsident den
-Fraktionen die Gelegenheit, sich kurz durch eine Sprecherin oder einen
-Sprecher zu äussern.
-Art. 154
+2
+Die beiden ersten Wahlgänge sind frei, ausser bei Wahlen auf Vorschlag.
 
-Listenwahl
-
-1 Die Mitglieder der ständigen Kommissionen, der anderen Kommissionen
-
-und die übrigen in Artikel 153 Abs. 1 nicht genannten Personen werden in
-Listenwahlen gewählt.
-2 Die Kandidatinnen und Kandidaten, die im ersten oder zweiten Wahlgang
-das absolute Mehr erreichen, sind gewählt.
-3 Von den Kandidatinnen und Kandidaten, die im zweiten Wahlgang am
-meisten Stimmen erhalten haben, können am folgenden Wahlgang doppelt
-so viele teilnehmen, wie Sitze zu besetzen sind; die ausgeschiedenen
-Kandidaturen werden für die weiteren Wahlgänge nicht mehr
-berücksichtigt. Die Namen der Personen, die noch wählbar sind, werden
-vor jedem Wahlgang von der Präsidentin oder vom Präsidenten verlesen.
-4 Es wird hierauf zu einem neuen Wahlgang geschritten und so
-fortgefahren, bis alle Wahlen mit dem absoluten Mehr vollzogen sind.
-5 Nach jedem Wahlgang bietet die Präsidentin oder der Präsident allen
-Fraktionen die Gelegenheit, sich kurz durch eine Sprecherin oder einen
-Sprecher zu äussern.
-6 Haben in einem Wahlgang mehr Kandidatinnen und Kandidaten das
-absolute Mehr erreicht, als Sitze zu besetzen sind, so sind nach Massgabe
-der zu besetzenden Sitze die Personen mit den meisten Stimmen gewählt.
-
-52
-
-Grossratsgesetz
-
-Art. 155
+49
 
 121.1
 
-Wahl auf Vorschlag
+Grossratsgesetz
 
-Hängt die Wählbarkeit vom Vorschlag einer Behörde oder eines
-bestimmten Organs ab und entspricht die Zahl der Vorschläge der Zahl der
-zu wählenden Personen, so kann der Grosse Rat beschliessen, die Wahl
-auszusetzen und zusätzliche Vorschläge zu verlangen.
+In den folgenden Wahlgängen können nur Personen gewählt werden, die im
+zweiten Wahlgang Stimmen erhalten haben; bei jedem Wahlgang scheidet
+die Person mit der geringsten Stimmenzahl aus. Die Namen der Personen, die
+noch wählbar sind, werden vor jedem Wahlgang von der Präsidentin oder
+vom Präsidenten verlesen.
+4
+Nach jedem Wahlgang bietet die Präsidentin oder der Präsident den Fraktionen die Gelegenheit, sich kurz durch eine Sprecherin oder einen Sprecher zu
+äussern.
+3
+
+Art. 154 Listenwahl
+1
+Die Mitglieder der ständigen Kommissionen, der anderen Kommissionen
+und die übrigen in Artikel 153 Abs. 1 nicht genannten Personen werden in
+Listenwahlen gewählt.
+2
+Die Kandidatinnen und Kandidaten, die im ersten oder zweiten Wahlgang
+das absolute Mehr erreichen, sind gewählt.
+3
+Von den Kandidatinnen und Kandidaten, die im zweiten Wahlgang am
+meisten Stimmen erhalten haben, können am folgenden Wahlgang doppelt so
+viele teilnehmen, wie Sitze zu besetzen sind; die ausgeschiedenen Kandidaturen werden für die weiteren Wahlgänge nicht mehr berücksichtigt. Die Namen der Personen, die noch wählbar sind, werden vor jedem Wahlgang von
+der Präsidentin oder vom Präsidenten verlesen.
+4
+Es wird hierauf zu einem neuen Wahlgang geschritten und so fortgefahren,
+bis alle Wahlen mit dem absoluten Mehr vollzogen sind.
+5
+Nach jedem Wahlgang bietet die Präsidentin oder der Präsident allen Fraktionen die Gelegenheit, sich kurz durch eine Sprecherin oder einen Sprecher
+zu äussern.
+6
+Haben in einem Wahlgang mehr Kandidatinnen und Kandidaten das absolute Mehr erreicht, als Sitze zu besetzen sind, so sind nach Massgabe der zu besetzenden Sitze die Personen mit den meisten Stimmen gewählt.
+Art. 155 Wahl auf Vorschlag
+1
+Hängt die Wählbarkeit vom Vorschlag einer Behörde oder eines bestimmten
+Organs ab und entspricht die Zahl der Vorschläge der Zahl der zu wählenden
+Personen, so kann der Grosse Rat beschliessen, die Wahl auszusetzen und zusätzliche Vorschläge zu verlangen.
 Art. 156 Durchführung der Wahlen
-1 Die Stimmenzähler und Stimmenzählerinnen geben jedem anwesenden
-Mitglied einen Stimmzettel ab. Sie lassen die Zahl der ausgeteilten
-Stimmzettel im Sitzungsjournal vermerken.
-2 Die Präsidentin oder der Präsident nimmt an der Wahl teil; haben mehrere
-Kandidatinnen und Kandidaten die gleiche Stimmenzahl erhalten, so zieht
-sie oder er das Los.
-3 Bei einer Listenwahl kann jede Person so viele Namen aufschreiben wie
-Personen zu wählen sind. Es können vervielfältigte Listen verwendet
-werden.
-4 Jedes Mitglied legt seinen Stimmzettel eigenhändig in die Urne.
-Art. 157
+1
+Die Stimmenzähler und Stimmenzählerinnen geben jedem anwesenden Mitglied einen Stimmzettel ab. Sie lassen die Zahl der ausgeteilten Stimmzettel
+im Sitzungsjournal vermerken.
+50
 
-Ungültige Stimmen
+121.1
 
-1 Es werden nicht in Betracht gezogen:
+Grossratsgesetz
 
+Die Präsidentin oder der Präsident nimmt an der Wahl teil; haben mehrere
+Kandidatinnen und Kandidaten die gleiche Stimmenzahl erhalten, so zieht sie
+oder er das Los.
+3
+Bei einer Listenwahl kann jede Person so viele Namen aufschreiben wie
+Personen zu wählen sind. Es können vervielfältigte Listen verwendet werden.
+4
+Jedes Mitglied legt seinen Stimmzettel eigenhändig in die Urne.
+2
+
+Art. 157 Ungültige Stimmen
+1
+Es werden nicht in Betracht gezogen:
 a) die unleserlichen oder zweideutigen Stimmzettel;
 b) die Stimmzettel, die einen von der Bezeichnung der Kandidatin oder
 des Kandidaten abweichenden Vermerk enthalten;
 c) die zugunsten einer nicht wählbaren Person abgegebenen Stimmen;
 d) die leeren Stimmzettel.
-2 Enthält ein Listenstimmzettel mehr Namen, als Personen zu wählen sind,
-so werden die zuunterst stehenden Namen von den Stimmenzählerinnen
-und Stimmenzählern gestrichen.
-Art. 158
-
-Annullierung der Wahlen
-
+2
+Enthält ein Listenstimmzettel mehr Namen, als Personen zu wählen sind, so
+werden die zuunterst stehenden Namen von den Stimmenzählerinnen und
+Stimmenzählern gestrichen.
+Art. 158 Annullierung der Wahlen
 1
+Die Wahl wird annulliert, wenn feststeht, dass ein wichtiger Fehler begangen wurde, insbesondere wenn mehr Stimmzettel eingingen als ausgeteilt
+wurden. Der Grosse Rat entscheidet darüber.
+2
+Wurde eine Wahl annulliert, so wird unmittelbar eine neue Wahl durchgeführt.
+3
+Eine Wahl kann nicht mehr annulliert werden, nachdem die gewählte Person vereidigt oder die Sitzung geschlossen wurde.
+3.8
+3.8.1
 
-Die Wahl wird annulliert, wenn feststeht, dass ein wichtiger Fehler
-begangen wurde, insbesondere wenn mehr Stimmzettel eingingen als
-ausgeteilt wurden. Der Grosse Rat entscheidet darüber.
-2 Wurde eine Wahl annulliert, so wird unmittelbar eine neue Wahl
-durchgeführt.
-3 Eine Wahl kann nicht mehr annulliert werden, nachdem die gewählte
-Person vereidigt oder die Sitzung geschlossen wurde.
-
-53
-
-Grossratsgesetz
-
-121.1
-
-11. KAPITEL
 Finanzielle Bestimmungen
-1. ABSCHNITT
 Finanzhaushalt
+
 Art. 159 Grundsatz
-1 Die für die Verwaltung geltenden Regeln der Haushaltführung gelten
-sinngemäss auch für den Grossen Rat und dessen Sekretariat.
-2 Wenn das aus Gründen der Gewaltentrennung notwendig ist, übt das Büro
-gegenüber dem Sekretariat die Befugnisse aus, für die laut der
-Gesetzgebung der Staatsrat zuständig ist, es sei denn, für den Entscheid sei
-der Grosse Rat selbst zuständig.
-Art. 160
-
-Voranschlag und Rechnung
-
-1 Der Grosse Rat verfügt für seine eigenen Bedürfnisse über finanzielle
-
-Mittel, die im Voranschlag eingetragen sind.
-2 Die Kostenstellen des Grossen Rates und des Sekretariats bilden ein
-Kapitel des Staatsvoranschlags und der Staatsrechnung.
-3 Das Sekretariat arbeitet die Entwürfe für den Voranschlag und die
-Rechnung des Grossen Rates aus. Es unterbreitet diese Entwürfe dem Büro;
-der Staatsrat nimmt anschliessend zu diesen Entwürfen Stellung zuhanden
-der Finanz- und Geschäftsprüfungskommission.
-4 Die Generalsekretärin oder der Generalsekretär beantwortet vor der
-Finanz- und Geschäftsprüfungskommission und im Plenum Fragen zum
-Voranschlagsentwurf und zur Rechnung des Grossen Rates und des
-Sekretariats sowie zum Rechenschaftsbericht des Sekretariats.
-Art. 161 Entschädigung Dritter
-1 Das Büro kann Drittpersonen für Leistungen für den Grossen Rat oder
-eines seiner Organe eine Entschädigung gewähren. Bevor die betreffende
-Kommission die entgeltliche Hilfe einer Drittperson in Anspruch nehmen
-darf, muss sie das Einverständnis des Büros haben.
-2 Ist eine Zahlung im Stundenlohn gerechtfertigt, so wendet das Büro einen
-Tarif an, der demjenigen der Kommissionen des Staates entspricht. Wenn
-es von diesem Tarif abweichen will, muss es die Stellungnahme der für den
-Finanzhaushalt des Staates zuständigen Direktion 1) einholen.
-1) Heute: Finanzdirektion.
-
-54
-
-Grossratsgesetz
+1
+Die für die Verwaltung geltenden Regeln der Haushaltführung gelten sinngemäss auch für den Grossen Rat und dessen Sekretariat.
+2
+Wenn das aus Gründen der Gewaltentrennung notwendig ist, übt das Büro
+gegenüber dem Sekretariat die Befugnisse aus, für die laut der Gesetzgebung
+der Staatsrat zuständig ist, es sei denn, für den Entscheid sei der Grosse Rat
+selbst zuständig.
+51
 
 121.1
 
-2. ABSCHNITT
+Grossratsgesetz
+
+Art. 160 Voranschlag und Rechnung
+1
+Der Grosse Rat verfügt für seine eigenen Bedürfnisse über finanzielle Mittel, die im Voranschlag eingetragen sind.
+2
+Die Kostenstellen des Grossen Rates und des Sekretariats bilden ein Kapitel
+des Staatsvoranschlags und der Staatsrechnung.
+3
+Das Sekretariat arbeitet die Entwürfe für den Voranschlag und die Rechnung des Grossen Rates aus. Es unterbreitet diese Entwürfe dem Büro; der
+Staatsrat nimmt anschliessend zu diesen Entwürfen Stellung zuhanden der Finanz- und Geschäftsprüfungskommission.
+4
+Die Generalsekretärin oder der Generalsekretär beantwortet vor der Finanzund Geschäftsprüfungskommission und im Plenum Fragen zum Voranschlagsentwurf und zur Rechnung des Grossen Rates und des Sekretariats sowie
+zum Rechenschaftsbericht des Sekretariats.
+Art. 161 Entschädigung Dritter
+1
+Das Büro kann Drittpersonen für Leistungen für den Grossen Rat oder eines
+seiner Organe eine Entschädigung gewähren. Bevor die betreffende Kommission die entgeltliche Hilfe einer Drittperson in Anspruch nehmen darf, muss
+sie das Einverständnis des Büros haben.
+2
+Ist eine Zahlung im Stundenlohn gerechtfertigt, so wendet das Büro einen
+Tarif an, der demjenigen der Kommissionen des Staates entspricht. Wenn es
+von diesem Tarif abweichen will, muss es die Stellungnahme der für den Finanzhaushalt des Staates zuständigen Direktion 1) einholen.
+3.8.2
+
 Entschädigungen
-1. Grundsätze
+
+3.8.2.1
+
+Grundsätze
+
 Art. 162 Mitglieder des Grossen Rates
-1 Die Mitglieder des Grossen Rates erhalten eine jährliche pauschale
-Unkostenentschädigung.
-2 Die Mitglieder erhalten ausserdem Sitzungsgeld und gegebenenfalls eine
+1
+Die Mitglieder des Grossen Rates erhalten eine jährliche pauschale Unkostenentschädigung.
+2
+Die Mitglieder erhalten ausserdem Sitzungsgeld und gegebenenfalls eine
 Reiseentschädigung für die Teilnahme an den Sitzungen des Grossen Rates,
 des Büros und der Kommissionen.
-3 Sie haben Anrecht auf Sitzungsgeld für eine Fraktionssitzung pro Session
+3
+Sie haben Anrecht auf Sitzungsgeld für eine Fraktionssitzung pro Session
 und für weitere Fraktionssitzungen, die vom Büro anerkannt werden.
-4 Das Büro kann für weitere offizielle Dienste die ganze Entschädigung
-oder einen Teil davon bewilligen.
-5 Die Pauschalentschädigung für die Mitglieder, die keiner Fraktion
-angehören (Art. 169 Abs. 2), wird zusätzlich zu diesen Entschädigungen
-ausgezahlt.
-Art. 163
+4
+Das Büro kann für weitere offizielle Dienste die ganze Entschädigung oder
+einen Teil davon bewilligen.
+1)
 
-Präsidentin oder Präsident des Grossen Rates
+Heute: Finanzdirektion.
 
+52
+
+121.1
+
+Grossratsgesetz
+
+Die Pauschalentschädigung für die Mitglieder, die keiner Fraktion angehören (Art. 169 Abs. 2), wird zusätzlich zu diesen Entschädigungen ausgezahlt.
+5
+
+Art. 163 Präsidentin oder Präsident des Grossen Rates
+1
 Eine besondere jährliche Pauschalentschädigung wird der Präsidentin oder
 dem Präsidenten des Grossen Rates gewährt.
-Art. 164
-
-Funktionszuschlag
-
+Art. 164 Funktionszuschlag
+1
 Eine zusätzliche Entschädigung wird gewährt für:
 a) das Präsidium des Grossen Rates, je Sitzung und je offiziellen Dienst;
 b) den Vorsitz in einer Kommissionssitzung;
 c) die Vorstellung eines Berichts einer Kommission oder des Büros;
-d) das Ausüben des Amtes einer Stimmenzählerin oder eines
-Stimmenzählers.
-Art. 165
-
-Grenzen
-
+d) das Ausüben des Amtes einer Stimmenzählerin oder eines Stimmenzählers.
+Art. 165 Grenzen
 1
-
-Dauert eine Kommissionssitzung mehr als drei Stunden, so wird pro
-begonnene zusätzliche halbe Stunde ein Zuschlag zum Sitzungsgeld
-ausgerichtet.
-2 Die Entschädigung für die Vorstellung des Berichts einer Kommission
-wird herabgesetzt oder nicht ausgerichtet, wenn die Vorstellung einfach ist
-oder die Dauer der Behandlung des Geschäfts nicht auf die Komplexität des
-55
-
-Grossratsgesetz
-
-121.1
-
-Geschäfts zurückzuführen ist. Ein Bericht der Minderheit wird nur auf
-Verlangen entschädigt und wenn der nötige Arbeitsaufwand den für die
-Begründung eines Änderungsantrags üblichen Aufwand spürbar übersteigt.
-3 Auf begründetes Gesuch hin und wenn es durch ausserordentliche
-Umstände gerechtfertigt wird, kann das Sekretariat der Präsidentin oder
-dem Präsidenten einer Kommission oder der Berichterstatterin oder dem
-Berichterstatter den Gegenwert von bis zu vier Sitzungsgeldern auszahlen.
-4 Im Übrigen entscheidet das Büro darüber, ob eine Entschädigung gezahlt,
+Dauert eine Kommissionssitzung mehr als drei Stunden, so wird pro begonnene zusätzliche halbe Stunde ein Zuschlag zum Sitzungsgeld ausgerichtet.
+2
+Die Entschädigung für die Vorstellung des Berichts einer Kommission wird
+herabgesetzt oder nicht ausgerichtet, wenn die Vorstellung einfach ist oder
+die Dauer der Behandlung des Geschäfts nicht auf die Komplexität des Geschäfts zurückzuführen ist. Ein Bericht der Minderheit wird nur auf Verlangen entschädigt und wenn der nötige Arbeitsaufwand den für die Begründung
+eines Änderungsantrags üblichen Aufwand spürbar übersteigt.
+3
+Auf begründetes Gesuch hin und wenn es durch ausserordentliche Umstände gerechtfertigt wird, kann das Sekretariat der Präsidentin oder dem Präsidenten einer Kommission oder der Berichterstatterin oder dem Berichterstatter den Gegenwert von bis zu vier Sitzungsgeldern auszahlen.
+4
+Im Übrigen entscheidet das Büro darüber, ob eine Entschädigung gezahlt,
 verringert oder nicht ausgerichtet wird, wenn dies angezeigt erscheint.
 Art. 166 Reiseentschädigung
-1 Die Reiseentschädigung setzt sich wie folgt zusammen:
+1
+Die Reiseentschädigung setzt sich wie folgt zusammen:
 a) eine Grundentschädigung pro Tag;
 b) eine Kilometerentschädigung;
 c) eine Reisezeitentschädigung.
-2 Die Kilometer- und die Reisezeitentschädigung werden für die Distanz
-vom Wohnort der betreffenden Person zum Ort der Sitzung oder des
-offiziellen Dienstes und zurück berechnet.
-Art. 167
 
-Auszahlung
-
-Diese Entschädigungen werden periodisch ausgezahlt.
-Art. 168 Besondere Dienste
-1 Auf Verlangen kann das Büro gewissen Mitgliedern des Grossen Rates
-besondere Entschädigungen für besondere Dienste gewähren.
-2 Ist eine Zahlung im Stundenlohn gerechtfertigt, so wendet das Büro einen
-Tarif an, der demjenigen der Kommissionen des Staates entspricht.
-Art. 169
-
-Fraktionen
-
-1
-
-Die Entschädigung, die gemäss Artikel 26 Abs. 4 jeder Fraktion
-ausgerichtet wird, umfasst einen Grundbetrag und einen Betrag pro
-Fraktionsmitglied.
-2 Fraktionslose Mitglieder des Grossen Rates erhalten eine jährliche
-Pauschale für ihre Vorbereitungsarbeiten; der Betrag entspricht
-demjenigen, der einer Fraktion für ein eingeschriebenes Mitglied
-ausgerichtet wird.
-
-56
-
-Grossratsgesetz
+53
 
 121.1
 
-2. Beträge
-Art. 170
-1 Die Höhe der ordentlichen Entschädigungen wird in einem Anhang zu
-diesem Gesetz festgelegt.
+Grossratsgesetz
+
+Die Kilometer- und die Reisezeitentschädigung werden für die Distanz vom
+Wohnort der betreffenden Person zum Ort der Sitzung oder des offiziellen
+Dienstes und zurück berechnet.
 2
-Das Büro kann den Betrag der Entschädigungen den
-Lebenshaltungskosten
-anpassen,
-wenn
-der
-Landesindex
-der
-Konsumentenpreise seit der Festlegung oder seit der letzten Anpassung
-dieser Beträge um 5 Punkte gestiegen ist.
-3. Abrechnung und Streitfälle
+
+Art. 167 Auszahlung
+1
+Diese Entschädigungen werden periodisch ausgezahlt.
+Art. 168 Besondere Dienste
+1
+Auf Verlangen kann das Büro gewissen Mitgliedern des Grossen Rates besondere Entschädigungen für besondere Dienste gewähren.
+2
+Ist eine Zahlung im Stundenlohn gerechtfertigt, so wendet das Büro einen
+Tarif an, der demjenigen der Kommissionen des Staates entspricht.
+Art. 169 Fraktionen
+1
+Die Entschädigung, die gemäss Artikel 26 Abs. 4 jeder Fraktion ausgerichtet wird, umfasst einen Grundbetrag und einen Betrag pro Fraktionsmitglied.
+2
+Fraktionslose Mitglieder des Grossen Rates erhalten eine jährliche Pauschale für ihre Vorbereitungsarbeiten; der Betrag entspricht demjenigen, der einer
+Fraktion für ein eingeschriebenes Mitglied ausgerichtet wird.
+3.8.2.2 Beträge
+Art. 170
+1
+Die Höhe der ordentlichen Entschädigungen wird in einem Anhang zu diesem Gesetz festgelegt.
+2
+Das Büro kann den Betrag der Entschädigungen den Lebenshaltungskosten
+anpassen, wenn der Landesindex der Konsumentenpreise seit der Festlegung
+oder seit der letzten Anpassung dieser Beträge um 5 Punkte gestiegen ist.
+3.8.2.3
+
+Abrechnung und Streitfälle
+
 Art. 171
-1 Das Sekretariat erstellt die Abrechnungen auf Grund der Präsenzlisten,
-der Bestätigungen der Kommissionen und, in besonderen Fällen, der
-Abrechnungen, die von den Berechtigten eingereicht werden.
-2 Die Abrechnungen über die Kommissionssitzungen werden von der
-Präsidentin oder dem Präsidenten der Kommission geprüft.
-3 Das Büro beurteilt und erledigt nicht vorgesehene Fälle. Es entscheidet
-endgültig über Streitfälle.
-4. TITEL
+1
+Das Sekretariat erstellt die Abrechnungen auf Grund der Präsenzlisten, der
+Bestätigungen der Kommissionen und, in besonderen Fällen, der Abrechnungen, die von den Berechtigten eingereicht werden.
+2
+Die Abrechnungen über die Kommissionssitzungen werden von der Präsidentin oder dem Präsidenten der Kommission geprüft.
+Das Büro beurteilt und erledigt nicht vorgesehene Fälle. Es entscheidet endgültig über Streitfälle.
+3
+
+54
+
+121.1
+
+Grossratsgesetz
+
+4
+4.1
+
 Verschiedene Rechtsinstitute
-12. KAPITEL
 Immunität
-Art. 172
 
-Fälle
-
+Art. 172 Fälle
+1
 Die Immunität eines Mitglieds des Grossen Rates und des Staatsrats (Art.
 89 KV) kann nur aufgehoben werden, wenn dieses Mitglied:
 a) sein Amt dazu missbraucht, eine Straftat zu begehen, oder
 b) das Amtsgeheimnis schwer wiegend verletzt oder sich bei einer solchen
 Verletzung der Mithilfe schuldig macht.
-Art. 173
+Art. 173 Verfahren
+1
+Das Gesuch um Aufhebung der Immunität kann eingereicht werden von der
+Person, die im Genuss der Immunität steht, von mindestens fünf Mitgliedern
+oder einem Organ des Grossen Rates, vom Staatsrat oder von der Gerichtsbehörde, die zuständig wäre, wenn die Immunität aufgehoben würde.
+2
+Das Gesuch wird einer Kommission überwiesen; diese erstattet schriftlich
+Bericht, nachdem sie die betreffende Person angehört und die Auskünfte, die
+sie als nötig erachtet, eingeholt hat.
+3
+Der Staatsrat wird vom Grossen Rat sofort darüber informiert, wenn ein Gesuch, das ein Mitglied des Staatsrats betrifft, eingereicht wurde. Nach Abschluss der Arbeiten der Kommission erhält er deren Bericht zur Information.
+Nach der Beratung auf Grund des Kommissionsberichts stimmt der Grosse
+Rat geheim ab. Für den Beschluss, die Immunität aufzuheben, ist das qualifizierte Mehr erforderlich (Art. 140).
+4
 
-Verfahren
+4.2
 
-1 Das Gesuch um Aufhebung der Immunität kann eingereicht werden von
+Dringlichkeit
 
-der Person, die im Genuss der Immunität steht, von mindestens fünf
-Mitgliedern oder einem Organ des Grossen Rates, vom Staatsrat oder von
+Art. 174 Beschleunigtes Verfahren – Im Allgemeinen
+1
+Der Grosse Rat und seine Organe können vom Verfahren gemäss diesem
+Gesetz abweichen, wenn es aus Dringlichkeitsgründen notwendig ist.
+2
+Im Gesuch um ein beschleunigtes Verfahren müssen die geplanten Abweichungen angegeben werden.
+3
+Der Entscheid, das beschleunigte Verfahren anzuwenden, muss mit dem
+qualifizierten Mehr des Grossen Rates (Art. 140) oder der Mehrheit der Mitglieder des betreffenden Organs getroffen werden.
+
+55
+
+121.1
+
+Grossratsgesetz
+
+Art. 175 Beschleunigtes Verfahren – Parlamentarische Vorstösse
+1
+Wird ein parlamentarischer Vorstoss, für den das dringliche Verfahren verlangt wird, während einer Session eingereicht, so wird er in derselben Sitzung mündlich oder schriftlich begründet.
+2
+Wird dem Staatsrat eine besonders kurze Antwortfrist gesetzt, so muss die
+Antwort nicht allen ordentlichen Anforderungen genügen.
+3
+Bei der Erheblicherklärung bestätigt oder widerruft der Grosse Rat die
+Dringlichkeit und zieht die Konsequenzen für die weitere Behandlung. Das
+einfache Mehr genügt für diesen Entscheid.
+4
+Der Grosse Rat kann eine dringlich erklärte Motion in eine parlamentarische Initiative umwandeln, wenn damit die Behandlung beschleunigt werden
+kann.
+Art. 176 Dringliche Erlasse
+1
+Die Bestimmungen über die Dringlicherklärung eines Erlasses (Art. 150)
+bleiben vorbehalten.
+4.3
+
+Veto
+
+Art. 177 Klausel
+1
+Delegiert der Grosse Rat in einem Erlass Gesetzgebungskompetenzen und
+will er deren Anwendung kontrollieren, so fügt er eine Vetoklausel ein.
+2
+Ausführungsbestimmungen, die vom Staatsrat gemäss seinen verfassungsmässigen Zuständigkeiten erlassen werden, unterstehen nicht dem Veto.
+3
+Die Klausel wird in der Bestimmung, mit der die Delegation erteilt wird,
+oder in einer Schlussbestimmung des Erlasses eingefügt. In diesem Fall erwähnt sie ausdrücklich, bei welchen Gesetzgebungskompetenzen die Ausführung dem Veto untersteht.
+Art. 178 Einreichen der Ausführungsbestimmungen
+1
+Die Behörde, die die Gesetzgebungskompetenz erhalten hat, legt dem
+Grossen Rat von Amtes wegen die von ihr erlassenen Bestimmungen vor, die
+dem Veto unterstehen.
+2
+Sie handelt früh genug, damit der Grosse Rat die Bestimmungen vor dem
+festgesetzten Inkrafttreten kontrollieren kann.
+
+56
+
+121.1
+
+Grossratsgesetz
+
+Art. 179 Prüfung der Übereinstimmung
+1
+Die Kommission, die den Erlass mit der Vetoklausel geprüft oder beantragt
+hatte, prüft innert kurzer Frist, ob die erlassenen Bestimmungen mit der Delegation übereinstimmen.
+2
+Sie weist allfällige nicht übereinstimmende Bestimmungen mit einer kurzen
+Begründung an die Behörde, die die Gesetzgebungskompetenz erhalten hat,
+zurück und setzt ihr eine Frist, um übereinstimmende Bestimmungen vorzulegen.
+3
+Stimmen die Bestimmungen mit der Delegation überein, so kann die Kommission der Behörde, die die Gesetzgebungskompetenz erhalten hat, die
+Übereinstimmung bestätigen; sie teilt dies dem Grossen Rat mit.
+4
+Wenn die Behörde, die die Gesetzgebungskompetenz erhalten hat, in der
+festgesetzten Frist bestreitet, dass die Bestimmungen, die sie verabschiedet
+hat, nicht mit der Delegation übereinstimmen, oder keine übereinstimmende
+Bestimmungen vorlegt, gelangt die Kommission an den Grossen Rat.
+Art. 180 Entscheid bei fehlender Übereinstimmung
+1
+Um die fehlende Übereinstimmung der delegierten Bestimmungen zu korrigieren, kann der Grosse Rat:
+a) der Behörde, die die Gesetzgebungskompetenz erhalten hat, mit der einfachen Mehrheit der Stimmenden einen Auftrag erteilen;
+b) mit einer Parlamentsverordnung selbst die delegierten Bestimmungen
+erlassen.
+2
+Der Grosse Rat kann auch mit einfacher Mehrheit beschliessen, dass die
+Delegationsnorm widerrufen wird, und selbst die geeigneten Bestimmungen
+festsetzen. Der Erlassentwurf wird so ausgearbeitet, wie wenn damit einer
+parlamentarischen Initiative Folge gegeben würde (Art. 83).
+Art. 181 Spätere Änderungen
+1
+Spätere Änderungen der delegierten Bestimmungen unterstehen nicht dem
+Veto.
+4.4
+
+Parlamentarische Untersuchungskommission
+
+Art. 182 Einsetzung
+1
+Das Gesuch um eine Untersuchung hat die Form einer Eingabe von mindestens fünf Mitgliedern oder einer ständigen Kommission des Grossen Rates.
+2
+Das Sekretariat informiert den Staatsrat unverzüglich darüber.
 
 57
 
-Grossratsgesetz
-
 121.1
 
-der Gerichtsbehörde, die zuständig wäre, wenn die Immunität aufgehoben
-würde.
-2 Das Gesuch wird einer Kommission überwiesen; diese erstattet schriftlich
-Bericht, nachdem sie die betreffende Person angehört und die Auskünfte,
-die sie als nötig erachtet, eingeholt hat.
-3 Der Staatsrat wird vom Grossen Rat sofort darüber informiert, wenn ein
-Gesuch, das ein Mitglied des Staatsrats betrifft, eingereicht wurde. Nach
-Abschluss der Arbeiten der Kommission erhält er deren Bericht zur
-Information.
-4 Nach der Beratung auf Grund des Kommissionsberichts stimmt der
-Grosse Rat geheim ab. Für den Beschluss, die Immunität aufzuheben, ist
-das qualifizierte Mehr erforderlich (Art. 140).
-13. KAPITEL
-Dringlichkeit
-Art. 174
+Grossratsgesetz
 
-Beschleunigtes Verfahren
-a) Im Allgemeinen
-1 Der Grosse Rat und seine Organe können vom Verfahren gemäss diesem
-Gesetz abweichen, wenn es aus Dringlichkeitsgründen notwendig ist.
-2 Im Gesuch um ein beschleunigtes Verfahren müssen die geplanten
-Abweichungen angegeben werden.
-3 Der Entscheid, das beschleunigte Verfahren anzuwenden, muss mit dem
-qualifizierten Mehr des Grossen Rates (Art. 140) oder der Mehrheit der
-Mitglieder des betreffenden Organs getroffen werden.
-Art. 175 b) Parlamentarische Vorstösse
-1 Wird ein parlamentarischer Vorstoss, für den das dringliche Verfahren
-verlangt wird, während einer Session eingereicht, so wird er in derselben
-Sitzung mündlich oder schriftlich begründet.
-2 Wird dem Staatsrat eine besonders kurze Antwortfrist gesetzt, so muss die
-Antwort nicht allen ordentlichen Anforderungen genügen.
-3 Bei der Erheblicherklärung bestätigt oder widerruft der Grosse Rat die
-Dringlichkeit und zieht die Konsequenzen für die weitere Behandlung. Das
-einfache Mehr genügt für diesen Entscheid.
-4 Der Grosse Rat kann eine dringlich erklärte Motion in eine
-parlamentarische Initiative umwandeln, wenn damit die Behandlung
-beschleunigt werden kann.
+Die Einsetzung der Untersuchungskommission und deren Auftrag werden
+mit einem einfachen Dekret beschlossen.
+4
+Die Einsetzung der Untersuchungskommission hemmt den Ablauf anderer
+gesetzlich vorgesehener Verfahren nicht, es sei denn, die Arbeit der Kommission werde dadurch erschwert oder verunmöglicht.
+3
+
+Art. 183 Verfahren und Mittel
+1
+Die Untersuchungskommission bestimmt die für die Ermittlung erforderlichen verfahrensmässigen und personellen Vorkehren.
+2
+Die Untersuchungskommission kann insbesondere Auskunftspersonen befragen, Zeugen einvernehmen und von den Behörden, Behördenmitgliedern,
+Verwaltungseinheiten, Mitarbeiterinnen und Mitarbeitern des Staates und Privatpersonen Auskünfte und Unterlagen verlangen sowie Expertenberichte bestellen und einen Augenschein durchführen.
+3
+Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege über die
+Feststellung des Sachverhalts, die Beweiserhebung, den Ausstand und die
+vorsorglichen Massnahmen gelten sinngemäss, es sei denn, dieses Gesetz
+enthalte nähere Bestimmungen. Ausserdem gelten die Artikel 292 und 309
+des Schweizerischen Strafgesetzbuches.
+4
+Bevor eine Person angehört wird, muss festgelegt werden, ob sie als Auskunftsperson, als Zeugin oder Zeuge oder als Expertin oder Experte befragt
+wird. Wenn die Untersuchung sich ausschliesslich oder hauptsächlich gegen
+eine bestimmte Person richtet, kann diese nur als Auskunftsperson angehört
+werden.
+5
+Die Mitglieder der Untersuchungskommission und alle anderen Personen,
+die an der Untersuchung beteiligt sind, unterstehen dem Amtsgeheimnis.
+Art. 184 Rechte der betroffenen Personen
+1
+Die Auskunftspersonen können die Aussage verweigern. Sie müssen auf
+dieses Recht hingewiesen werden.
+2
+Die Personen, deren Interessen von der Untersuchung unmittelbar berührt
+werden, können sich verbeiständen lassen; ausserdem haben sie das Recht, an
+den Anhörungen teilzunehmen und ergänzende Fragen zu stellen. Sie können
+auch die Akten, die Expertisen, die Berichte und die Protokolle der Anhörungen einsehen.
 
 58
 
-Grossratsgesetz
-
-Art. 176
-
 121.1
 
-Dringliche Erlasse
+Grossratsgesetz
 
-Die Bestimmungen über die Dringlicherklärung eines Erlasses (Art. 150)
-bleiben vorbehalten.
-14. KAPITEL
-Veto
-Art. 177
+Die Kommission kann für die Personen, deren Interessen von der Untersuchung unmittelbar berührt werden, das Recht, an den Anhörungen teilzunehmen und die Unterlagen einzusehen, einschränken oder verweigern, wenn
+dies im Interesse der laufenden Untersuchung liegt. In diesem Fall darf sich
+die Kommission nur auf die entsprechenden Beweismittel stützen, wenn den
+Betroffenen der wesentliche Inhalt mitgeteilt und ihnen die Möglichkeit gegeben wurde, sich dazu zu äussern und andere Beweise vorzubringen.
+4
+Nach Abschluss der Ermittlungen und vor der Berichterstattung an den
+Grossen Rat haben die Personen, an die Vorwürfe gerichtet werden, das
+Recht, sich vor der Untersuchungskommission zu äussern. Die wesentlichen
+Punkte ihrer Stellungnahme müssen im Bericht enthalten sein.
+3
 
-Klausel
-
-1 Delegiert der Grosse Rat in einem Erlass Gesetzgebungskompetenzen und
-
-will er deren Anwendung kontrollieren, so fügt er eine Vetoklausel ein.
-2
-Ausführungsbestimmungen, die vom Staatsrat gemäss seinen
-verfassungsmässigen Zuständigkeiten erlassen werden, unterstehen nicht
-dem Veto.
-3 Die Klausel wird in der Bestimmung, mit der die Delegation erteilt wird,
-oder in einer Schlussbestimmung des Erlasses eingefügt. In diesem Fall
-erwähnt sie ausdrücklich, bei welchen Gesetzgebungskompetenzen die
-Ausführung dem Veto untersteht.
-Art. 178 Einreichen der Ausführungsbestimmungen
-1 Die Behörde, die die Gesetzgebungskompetenz erhalten hat, legt dem
-Grossen Rat von Amtes wegen die von ihr erlassenen Bestimmungen vor,
-die dem Veto unterstehen.
-2 Sie handelt früh genug, damit der Grosse Rat die Bestimmungen vor dem
-festgesetzten Inkrafttreten kontrollieren kann.
-Art. 179
-
-Prüfung der Übereinstimmung
-
+Art. 185 Mitarbeiterinnen und Mitarbeiter des Staates
 1
+Die Mitarbeiterinnen und Mitarbeiter des Staates sind verpflichtet, wahrheitsgetreu Auskunft zu geben über Feststellungen, die in Zusammenhang
+mit ihren Pflichten stehen und die sie in Ausübung ihres Amtes oder in Erfüllung ihrer Dienstpflicht gemacht haben. Sie müssen ferner die Dokumente
+angeben, die Gegenstand der Untersuchung sein könnten.
+2
+Sie werden für die Tatsachen, die mit der Untersuchung im Zusammenhang
+stehen, vom Amtsgeheimnis entbunden.
+Art. 186 Rechte des Staatsrats
+1
+Der Staatsrat und seine Mitglieder verfügen über die Rechte nach Artikel
+184. Sie können sich vertreten lassen.
+2
+Der Staatsrat und seine Mitglieder haben das Recht, sich zu den Ergebnissen der Untersuchung vor der Kommission und in einem Bericht an den
+Grossen Rat zu äussern.
+3
+Der Artikel 185 gilt sinngemäss für die Erteilung von Auskünften durch die
+Mitglieder des Staatsrats an die Untersuchungskommission.
+Art. 187 Rechte des Justizrates
+1
+Wenn die Untersuchung die Gerichtsverwaltung zum Gegenstand hat, hat
+der Justizrat das Recht, sich zu den Ergebnissen der Untersuchung vor der
+Kommission und in einem Bericht an den Grossen Rat zu äussern.
 
-Die Kommission, die den Erlass mit der Vetoklausel geprüft oder
-beantragt hatte, prüft innert kurzer Frist, ob die erlassenen Bestimmungen
-mit der Delegation übereinstimmen.
-2 Sie weist allfällige nicht übereinstimmende Bestimmungen mit einer
-kurzen Begründung an die Behörde, die die Gesetzgebungskompetenz
-erhalten hat, zurück und setzt ihr eine Frist, um übereinstimmende
-Bestimmungen vorzulegen.
-3 Stimmen die Bestimmungen mit der Delegation überein, so kann die
-Kommission der Behörde, die die Gesetzgebungskompetenz erhalten hat,
-die Übereinstimmung bestätigen; sie teilt dies dem Grossen Rat mit.
-4 Wenn die Behörde, die die Gesetzgebungskompetenz erhalten hat, in der
-festgesetzten Frist bestreitet, dass die Bestimmungen, die sie verabschiedet
-hat, nicht mit der Delegation übereinstimmen, oder keine
 59
 
-Grossratsgesetz
-
 121.1
-
-übereinstimmende Bestimmungen vorlegt, gelangt die Kommission an den
-Grossen Rat.
-Art. 180
-
-Entscheid bei fehlender Übereinstimmung
-
-1
-
-Um die fehlende Übereinstimmung der delegierten Bestimmungen zu
-korrigieren, kann der Grosse Rat:
-a) der Behörde, die die Gesetzgebungskompetenz erhalten hat, mit der
-einfachen Mehrheit der Stimmenden einen Auftrag erteilen;
-b) mit einer Parlamentsverordnung selbst die delegierten Bestimmungen
-erlassen.
-2 Der Grosse Rat kann auch mit einfacher Mehrheit beschliessen, dass die
-Delegationsnorm widerrufen wird, und selbst die geeigneten
-Bestimmungen festsetzen. Der Erlassentwurf wird so ausgearbeitet, wie
-wenn damit einer parlamentarischen Initiative Folge gegeben würde (Art.
-83).
-Art. 181
-
-Spätere Änderungen
-
-Spätere Änderungen der delegierten Bestimmungen unterstehen nicht dem
-Veto.
-15. KAPITEL
-Parlamentarische Untersuchungskommission
-Art. 182
-
-Einsetzung
-
-1
-
-Das Gesuch um eine Untersuchung hat die Form einer Eingabe von
-mindestens fünf Mitgliedern oder einer ständigen Kommission des Grossen
-Rates.
-2 Das Sekretariat informiert den Staatsrat unverzüglich darüber.
-3 Die Einsetzung der Untersuchungskommission und deren Auftrag werden
-mit einem einfachen Dekret beschlossen.
-4 Die Einsetzung der Untersuchungskommission hemmt den Ablauf anderer
-gesetzlich vorgesehener Verfahren nicht, es sei denn, die Arbeit der
-Kommission werde dadurch erschwert oder verunmöglicht.
-Art. 183
-
-Verfahren und Mittel
-
-1
-
-Die Untersuchungskommission bestimmt die für die Ermittlung
-erforderlichen verfahrensmässigen und personellen Vorkehren.
-2 Die Untersuchungskommission kann insbesondere Auskunftspersonen
-befragen,
-Zeugen
-einvernehmen
-und
-von
-den
-Behörden,
-60
 
 Grossratsgesetz
 
-121.1
-
-Behördenmitgliedern,
-Verwaltungseinheiten,
-Mitarbeiterinnen
-und
-Mitarbeitern des Staates und Privatpersonen Auskünfte und Unterlagen
-verlangen sowie Expertenberichte bestellen und einen Augenschein
-durchführen.
-3 Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege über
-die Feststellung des Sachverhalts, die Beweiserhebung, den Ausstand und
-die vorsorglichen Massnahmen gelten sinngemäss, es sei denn, dieses
-Gesetz enthalte nähere Bestimmungen. Ausserdem gelten die Artikel 292
-und 309 des Schweizerischen Strafgesetzbuches.
-4 Bevor eine Person angehört wird, muss festgelegt werden, ob sie als
-Auskunftsperson, als Zeugin oder Zeuge oder als Expertin oder Experte
-befragt wird. Wenn die Untersuchung sich ausschliesslich oder
-hauptsächlich gegen eine bestimmte Person richtet, kann diese nur als
-Auskunftsperson angehört werden.
-5 Die Mitglieder der Untersuchungskommission und alle anderen Personen,
-die an der Untersuchung beteiligt sind, unterstehen dem Amtsgeheimnis.
-Art. 184 Rechte der betroffenen Personen
-1 Die Auskunftspersonen können die Aussage verweigern. Sie müssen auf
-dieses Recht hingewiesen werden.
-2 Die Personen, deren Interessen von der Untersuchung unmittelbar berührt
-werden, können sich verbeiständen lassen; ausserdem haben sie das Recht,
-an den Anhörungen teilzunehmen und ergänzende Fragen zu stellen. Sie
-können auch die Akten, die Expertisen, die Berichte und die Protokolle der
-Anhörungen einsehen.
-3 Die Kommission kann für die Personen, deren Interessen von der
-Untersuchung unmittelbar berührt werden, das Recht, an den Anhörungen
-teilzunehmen und die Unterlagen einzusehen, einschränken oder
-verweigern, wenn dies im Interesse der laufenden Untersuchung liegt. In
-diesem Fall darf sich die Kommission nur auf die entsprechenden
-Beweismittel stützen, wenn den Betroffenen der wesentliche Inhalt
-mitgeteilt und ihnen die Möglichkeit gegeben wurde, sich dazu zu äussern
-und andere Beweise vorzubringen.
-4 Nach Abschluss der Ermittlungen und vor der Berichterstattung an den
-Grossen Rat haben die Personen, an die Vorwürfe gerichtet werden, das
-Recht, sich vor der Untersuchungskommission zu äussern. Die
-wesentlichen Punkte ihrer Stellungnahme müssen im Bericht enthalten sein.
-Art. 185
-
-Mitarbeiterinnen und Mitarbeiter des Staates
-
+Art. 188 Rechtsweg
 1
+Wer von einer Massnahme, einem Entscheid oder vom Bericht der Untersuchungskommission betroffen ist, kann beim Kantonsgericht Beschwerde einlegen, um die Verletzung von Organisations- oder Verfahrensregeln oder die
+ungenaue oder unvollständige Feststellung des erheblichen Sachverhalts feststellen zu lassen.
+2
+Die Beschwerde hat keine aufschiebende Wirkung.
+3
+Die Beschwerdefrist beträgt 10 Tage vom Zeitpunkt an gerechnet, an dem
+die Massnahme ergriffen oder der Entscheid mitgeteilt wurde. Sie beträgt 30
+Tage bei einer Beschwerde gegen den Bericht der Untersuchungskommission.
+4
+Die Bestimmungen des Verwaltungsrechtspflegegesetzes über die Beschwerdeschrift, die Instruktion der Beschwerde und die Parteientschädigung
+gelten sinngemäss.
+5
+Auf Ersuchen der beschwerdeführenden Partei muss das Urteil des Kantonsgerichts in einer Sitzung des Grossen Rates vollständig oder teilweise öffentlich gemacht werden.
+5 Beziehungen zur vollziehenden Gewalt
+5.1 Stellung des Staatsrats gegenüber dem Grossen Rat
+Art. 189
 
-Die Mitarbeiterinnen und Mitarbeiter des Staates sind verpflichtet,
-wahrheitsgetreu Auskunft zu geben über Feststellungen, die in
-61
+Im Allgemeinen
 
-Grossratsgesetz
-
-121.1
-
-Zusammenhang mit ihren Pflichten stehen und die sie in Ausübung ihres
-Amtes oder in Erfüllung ihrer Dienstpflicht gemacht haben. Sie müssen
-ferner die Dokumente angeben, die Gegenstand der Untersuchung sein
-könnten.
-2 Sie werden für die Tatsachen, die mit der Untersuchung im
-Zusammenhang stehen, vom Amtsgeheimnis entbunden.
-Art. 186
-
-Rechte des Staatsrats
-
-1 Der Staatsrat und seine Mitglieder verfügen über die Rechte nach Artikel
-
-184. Sie können sich vertreten lassen.
-2 Der Staatsrat und seine Mitglieder haben das Recht, sich zu den
-Ergebnissen der Untersuchung vor der Kommission und in einem Bericht
-an den Grossen Rat zu äussern.
-3 Der Artikel 185 gilt sinngemäss für die Erteilung von Auskünften durch
-die Mitglieder des Staatsrats an die Untersuchungskommission.
-Art. 187
-
-Rechte des Justizrates
-
-Wenn die Untersuchung die Gerichtsverwaltung zum Gegenstand hat, hat der
-Justizrat das Recht, sich zu den Ergebnissen der Untersuchung vor der
-Kommission und in einem Bericht an den Grossen Rat zu äussern.
-Art. 188
-
-Rechtsweg
-
-1
-
-Wer von einer Massnahme, einem Entscheid oder vom Bericht der
-Untersuchungskommission betroffen ist, kann beim Kantonsgericht
-Beschwerde einlegen, um die Verletzung von Organisations- oder
-Verfahrensregeln oder die ungenaue oder unvollständige Feststellung des
-erheblichen Sachverhalts feststellen zu lassen.
-2 Die Beschwerde hat keine aufschiebende Wirkung.
-3 Die Beschwerdefrist beträgt 10 Tage vom Zeitpunkt an gerechnet, an dem
-die Massnahme ergriffen oder der Entscheid mitgeteilt wurde. Sie beträgt
-30 Tage bei einer Beschwerde gegen den Bericht der
-Untersuchungskommission.
-4 Die Bestimmungen des Verwaltungsrechtspflegegesetzes über die
-Beschwerdeschrift, die Instruktion der Beschwerde und die
-Parteientschädigung gelten sinngemäss.
-5 Auf Ersuchen der beschwerdeführenden Partei muss das Urteil des
-Kantonsgerichts in einer Sitzung des Grossen Rates vollständig oder
-teilweise öffentlich gemacht werden.
-
-62
-
-Grossratsgesetz
-
-121.1
-
-5. TITEL
-Beziehungen zur vollziehenden Gewalt
-16. KAPITEL
-Stellung des Staatsrats gegenüber dem Grossen Rat
-Art. 189 Im Allgemeinen
-1 Gemäss der Verfassung steht der Staatsrat unter der Oberaufsicht des
+Gemäss der Verfassung steht der Staatsrat unter der Oberaufsicht des
 Grossen Rates und ist ihm gegenüber verantwortlich.
-2 Der Staatsrat verfügt über ein eigenes Initiativrecht und bereitet die
-Erlassentwürfe zuhanden des Grossen Rates vor, ausser wenn damit einer
-parlamentarischen Initiative Folge gegeben wird.
-Art. 190
+2
+Der Staatsrat verfügt über ein eigenes Initiativrecht und bereitet die Erlassentwürfe zuhanden des Grossen Rates vor, ausser wenn damit einer parlamentarischen Initiative Folge gegeben wird.
+1
 
-Rechte
-
-1 Der Staatsrat hat namentlich folgende Rechte:
-
-a) Er kann die ausserordentliche Einberufung des Grossen Rates
-verlangen.
+Art. 190 Rechte
+1
+Der Staatsrat hat namentlich folgende Rechte:
+a) Er kann die ausserordentliche Einberufung des Grossen Rates verlangen.
 b) Er kann dem Grossen Rat Gesetzesentwürfe oder Berichte unterbreiten
 und gegebenenfalls seine Anträge zurückziehen.
 c) Er kann zu den Motionen, Postulaten, Aufträgen und parlamentarischen
 Initiativen Stellung nehmen, bevor sie erheblich erklärt werden.
-d) Er kann einen Gegenentwurf oder einen ergänzenden Entwurf
-formulieren und Stellung nehmen, wenn ein Erlass direkt vom Grossen
-Rat ausgearbeitet wurde.
+
+60
+
+121.1
+
+Grossratsgesetz
+
+d)
+
+Er kann einen Gegenentwurf oder einen ergänzenden Entwurf formulieren und Stellung nehmen, wenn ein Erlass direkt vom Grossen Rat ausgearbeitet wurde.
 e) Er kann an den Sitzungen des Grossen Rates und dessen Kommissionen
 teilnehmen.
-f) Er kann sich an den Beratungen beteiligen und sich insbesondere zu den
-Anträgen und Änderungsanträgen äussern, zu den Anträgen der
-Mitglieder des Grossen Rates Änderungsanträge stellen und verlangen,
+f)
+Er kann sich an den Beratungen beteiligen und sich insbesondere zu den
+Anträgen und Änderungsanträgen äussern, zu den Anträgen der Mitglieder des Grossen Rates Änderungsanträge stellen und verlangen,
 dass ein Antrag an die Kommission zurückgewiesen wird.
 g) Er kann sich zur Einsetzung einer Untersuchungskommission und zu
 den Schlussfolgerungen der Untersuchung äussern.
 h) Er kann in einem Zuständigkeitskonflikt mit der richterlichen Gewalt an
 den Grossen Rat gelangen.
-2 Die Mitglieder des Staatsrates geniessen Immunität für ihre Äusserungen
-vor dem Grossen Rat oder dessen Organen (Art. 89 KV). Die Immunität
-kann in den Fällen und nach den Verfahren gemäss den Artikeln 172 und
-173 dieses Gesetzes aufgehoben werden.
-63
-
-Grossratsgesetz
-
-Art. 191
-
-121.1
-
-Vertretung und Unterstützung
-
+2
+Die Mitglieder des Staatsrates geniessen Immunität für ihre Äusserungen
+vor dem Grossen Rat oder dessen Organen (Art. 89 KV). Die Immunität kann
+in den Fällen und nach den Verfahren gemäss den Artikeln 172 und 173 dieses Gesetzes aufgehoben werden.
+Art. 191 Vertretung und Unterstützung
 1
-
-Mit dem Einverständnis der Kommissionspräsidentin oder des
-Kommissionspräsidenten kann sich die Regierungsvertreterin oder der
-Regierungsvertreter in den Kommissionssitzungen ausnahmsweise von der
-Generalsekretärin oder vom Generalsekretär der betreffenden Direktion
-oder einem anderen Mitglied des höheren Kaders vertreten lassen.
-2 Die Regierungsvertreterin oder der Regierungsvertreter kann sich an den
-Kommissionssitzungen von den Mitarbeiterinnen und Mitarbeitern
-begleiten lassen, die mit der technischen Betreuung des Entwurfs beauftragt
-sind.
-3 Ausserdem bleibt die Teilnahme der Staatskanzlerin oder des
-Staatskanzlers an den Sitzungen des Büros (Art. 5 Abs. 5) vorbehalten.
-Art. 192
-
-Pflichten
-
-1 Der Staatsrat hat namentlich folgende Pflichten:
-
+Mit dem Einverständnis der Kommissionspräsidentin oder des Kommissionspräsidenten kann sich die Regierungsvertreterin oder der Regierungsvertreter in den Kommissionssitzungen ausnahmsweise von der Generalsekretärin oder vom Generalsekretär der betreffenden Direktion oder einem anderen
+Mitglied des höheren Kaders vertreten lassen.
+2
+Die Regierungsvertreterin oder der Regierungsvertreter kann sich an den
+Kommissionssitzungen von den Mitarbeiterinnen und Mitarbeitern begleiten
+lassen, die mit der technischen Betreuung des Entwurfs beauftragt sind.
+3
+Ausserdem bleibt die Teilnahme der Staatskanzlerin oder des Staatskanzlers
+an den Sitzungen des Büros (Art. 5 Abs. 5) vorbehalten.
+Art. 192 Pflichten
+1
+Der Staatsrat hat namentlich folgende Pflichten:
 a) Er lässt die Entwürfe und Botschaften sowie die anderen Berichte und
 Unterlagen ausarbeiten, die von der Gesetzgebung vorgeschrieben oder
 vom Grossen Rat gemäss diesem Gesetz verlangt werden.
@@ -3171,95 +2835,85 @@ b) Er legt die Antworten auf die parlamentarischen Vorstösse, die an ihn
 gerichtet wurden, fristgerecht vor.
 c) Er erlässt die Bestimmungen und trifft die Massnahmen, die für die
 Ausführung eines Auftrags oder eines Gesetzes nötig sind.
-d) Er unterbreitet dem Grossen Rat die gestützt auf eine Delegationsnorm
+61
+
+121.1
+
+Grossratsgesetz
+
+d)
+
+Er unterbreitet dem Grossen Rat die gestützt auf eine Delegationsnorm
 mit Vetoklausel beschlossenen Bestimmungen.
 e) Er unterrichtet den Grossen Rat regelmässig über die Planung und den
 Stand der Arbeiten, mit denen dieser ihn beauftragt hat.
-f) Er gibt die Informationen, die vom Gesetz vorgesehen sind oder von
-der Präsidentin oder dem Präsidenten des Grossen Rates verlangt
-werden.
+f)
+Er gibt die Informationen, die vom Gesetz vorgesehen sind oder von
+der Präsidentin oder dem Präsidenten des Grossen Rates verlangt werden.
 g) Er delegiert eines seiner Mitglieder in die Sitzungen des Grossen Rates
-oder dessen Kommissionen oder er lässt sich in den vom Gesetz
-vorgesehenen Fällen vertreten.
-h) Er unterbreitet dem Grossen Rat die Massnahmen zur Abwendung
-ernster und unmittelbar drohender Gefahr zur Genehmigung, wenn
-diese Massnahmen länger als ein Jahr gelten sollen.
-2 Soweit es für den guten Ratsbetrieb notwendig ist, kann der Grosse Rat
-mit einer Parlamentsverordnung die Formen und Fristen festlegen, die
-eingehalten werden müssen.
-64
-
-Grossratsgesetz
-
-Art. 193
-
-121.1
-
-Beziehungen zur Finanz- und Geschäftsprüfungskommission
-
+oder dessen Kommissionen oder er lässt sich in den vom Gesetz vorgesehenen Fällen vertreten.
+h) Er unterbreitet dem Grossen Rat die Massnahmen zur Abwendung ernster und unmittelbar drohender Gefahr zur Genehmigung, wenn diese
+Massnahmen länger als ein Jahr gelten sollen.
+2
+Soweit es für den guten Ratsbetrieb notwendig ist, kann der Grosse Rat mit
+einer Parlamentsverordnung die Formen und Fristen festlegen, die eingehalten werden müssen.
+Art. 193 Beziehungen zur Finanz- und Geschäftsprüfungskommission
 1
+Die Finanz- und Geschäftsprüfungskommission steht in direkter Beziehung
+zur Dienststelle, die mit der Finanzverwaltung beauftragt ist 2).
+2
+Sie kann sich für die Auskünfte, die zur Erfüllung ihrer Aufgaben notwendig sind, an die verantwortlichen Organe der selbständigen Anstalten, der
+Zentralverwaltung, der Freiburger Kantonalbank und anderer Einrichtungen,
+an die öffentliche Aufgaben delegiert wurden, wenden; sie informiert vorgängig die zuständige Direktionsvorsteherin oder den zuständigen Direktionsvorsteher.
+3
+Sie fordert den Staatsrat auf, ihre Bemerkungen und Fragen mündlich oder
+schriftlich zu beantworten. Der Staatsrat stellt der Finanz- und Geschäftsprüfungskommission seine Antworten rechtzeitig zu, damit diese ihren Bericht
+dem Grossen Rat vorlegen kann.
+4
+Handelt es sich um ein wichtiges Geschäft, so kann die Finanz- und Geschäftsprüfungskommission beschliessen, dass ihre Bemerkungen und Anträge sowie die Antworten des Staatsrates den Grossrätinnen und Grossräten
+schriftlich abgegeben werden.
 
-Die Finanz- und Geschäftsprüfungskommission steht in direkter
-Beziehung zur Dienststelle, die mit der Finanzverwaltung beauftragt ist 1).
-2 Sie kann sich für die Auskünfte, die zur Erfüllung ihrer Aufgaben
-notwendig sind, an die verantwortlichen Organe der selbständigen
-Anstalten, der Zentralverwaltung, der Freiburger Kantonalbank und anderer
-Einrichtungen, an die öffentliche Aufgaben delegiert wurden, wenden; sie
-informiert vorgängig die zuständige Direktionsvorsteherin oder den
-zuständigen Direktionsvorsteher.
-3 Sie fordert den Staatsrat auf, ihre Bemerkungen und Fragen mündlich
-oder schriftlich zu beantworten. Der Staatsrat stellt der Finanz- und
-Geschäftsprüfungskommission seine Antworten rechtzeitig zu, damit diese
-ihren Bericht dem Grossen Rat vorlegen kann.
-4 Handelt es sich um ein wichtiges Geschäft, so kann die Finanz- und
-Geschäftsprüfungskommission beschliessen, dass ihre Bemerkungen und
-Anträge sowie die Antworten des Staatsrates den Grossrätinnen und
-Grossräten schriftlich abgegeben werden.
-1) Heute: Finanzverwaltung.
+2)
 
-17. KAPITEL
-Arten des Eingreifens des Staatsrats
-Art. 194
+Heute: Finanzverwaltung.
 
-Form des Antrags
-
-1 Der Antrag, den der Staatsrat dem Grossen Rat auf dessen Verlangen oder
-
-von sich aus unterbreitet, hat die Form eines Erlassentwurfs oder
-Gegenentwurfs oder eines ergänzenden Entwurfs; dazu wird eine
-erläuternde Botschaft eingereicht. Der Antrag kann auch die Form eines
-Berichts haben.
-2 Das Recht des Staatsrates, bei der Beratung eines Entwurfs im Grossen
-Rat Änderungsanträge einzureichen, bleibt vorbehalten (Art. 190 Abs. 1
-Bst. f).
-Art. 195 Rederecht
-Die Regierungsvertreterin oder der Regierungsvertreter spricht in der Regel
-unmittelbar nach der Berichterstatterin oder dem Berichterstatter der
-Kommission und hat ein ähnliches Rederecht.
-
-65
-
-Grossratsgesetz
-
-Art. 196
+62
 
 121.1
 
-Rückzug und Änderung von Anträgen
+Grossratsgesetz
 
-1 Der Staatsrat kann seine Anträge jederzeit zurückziehen, insbesondere um
+5.2
 
+Arten des Eingreifens des Staatsrats
+
+Art. 194 Form des Antrags
+1
+Der Antrag, den der Staatsrat dem Grossen Rat auf dessen Verlangen oder
+von sich aus unterbreitet, hat die Form eines Erlassentwurfs oder Gegenentwurfs oder eines ergänzenden Entwurfs; dazu wird eine erläuternde Botschaft
+eingereicht. Der Antrag kann auch die Form eines Berichts haben.
+2
+Das Recht des Staatsrates, bei der Beratung eines Entwurfs im Grossen Rat
+Änderungsanträge einzureichen, bleibt vorbehalten (Art. 190 Abs. 1 Bst. f).
+Art. 195 Rederecht
+1
+Die Regierungsvertreterin oder der Regierungsvertreter spricht in der Regel
+unmittelbar nach der Berichterstatterin oder dem Berichterstatter der Kommission und hat ein ähnliches Rederecht.
+Art. 196 Rückzug und Änderung von Anträgen
+1
+Der Staatsrat kann seine Anträge jederzeit zurückziehen, insbesondere um
 sich einem Antrag der Kommission oder eines Mitglieds des Grossen Rates
 anzuschliessen.
-2 Ein vollständiger Rückzug eines vom Staatsrat unterbreiteten Entwurfs ist
+2
+Ein vollständiger Rückzug eines vom Staatsrat unterbreiteten Entwurfs ist
 jedoch nicht mehr möglich, nachdem Eintreten beschlossen wurde.
-3 Ausnahmsweise kann der Staatsrat eine Änderung seines eigenen
-Entwurfs zusammen mit einer Zusatzbotschaft unterbreiten. Wird der
-ursprüngliche Entwurf gerade vom Grossen Rat beraten, so findet für den
-geänderten Entwurf eine besondere Eintretensdebatte statt.
+3
+Ausnahmsweise kann der Staatsrat eine Änderung seines eigenen Entwurfs
+zusammen mit einer Zusatzbotschaft unterbreiten. Wird der ursprüngliche
+Entwurf gerade vom Grossen Rat beraten, so findet für den geänderten Entwurf eine besondere Eintretensdebatte statt.
 Art. 197 Botschaft
-1 Die Botschaft enthält die Begründung des Antrags und informiert
-insbesondere über:
+1
+Die Botschaft enthält die Begründung des Antrags und informiert insbesondere über:
 a) den Ursprung des Antrags;
 b) die Notwendigkeit des Entwurfs;
 c) die Vorarbeiten und Grundzüge des Entwurfs;
@@ -3268,209 +2922,647 @@ e) den Einfluss des Entwurfs auf die Aufgabenteilung zwischen Kanton
 und Gemeinden;
 bis
 e ) die Auswirkungen auf die nachhaltige Entwicklung;
-f) die Verfassungsmässigkeit, die Übereinstimmung mit dem Bundesrecht
+f)
+die Verfassungsmässigkeit, die Übereinstimmung mit dem Bundesrecht
 und die Europaverträglichkeit des Entwurfs;
-g) die Unterstellung unter das Gesetzes- oder das Finanzreferendum und
+63
+
+121.1
+
+Grossratsgesetz
+
+g)
+
+die Unterstellung unter das Gesetzes- oder das Finanzreferendum und
 gegebenenfalls über den Antrag, dass der Erlass wegen Dringlichkeit
 dem ordentlichen Referendum entzogen werden soll;
 h) wenn nötig die Gründe für das beschleunigte Verfahren, ein allenfalls
 gefordertes qualifiziertes Mehr oder die Genehmigung durch den Bund.
-2 Die zusätzlichen Anforderungen, die beachtet werden müssen, wenn es
-sich um interkantonales Recht handelt, bleiben vorbehalten.
-
+2
+Die zusätzlichen Anforderungen, die beachtet werden müssen, wenn es sich
+um interkantonales Recht handelt, bleiben vorbehalten.
 Art. 198 Finanzielle Unterlagen und jährlicher Rechenschaftsbericht
-1 Die Vorbereitung, das Unterbreiten und der Erlass der Entwürfe für den
+1
+Die Vorbereitung, das Unterbreiten und der Erlass der Entwürfe für den
 Staatsvoranschlag und die Staatsrechnung sowie die Erarbeitung und die
-Nachführung des Finanzplans werden in der Gesetzgebung über den
-Finanzhaushalt des Staates geregelt.
-2 Sofort nach dem Erlass des jährlichen Dekrets zur Genehmigung der
-Staatsrechnung veröffentlicht der Staatsrat in einer Verordnung die
-66
+Nachführung des Finanzplans werden in der Gesetzgebung über den Finanzhaushalt des Staates geregelt.
+2
+Sofort nach dem Erlass des jährlichen Dekrets zur Genehmigung der Staatsrechnung veröffentlicht der Staatsrat in einer Verordnung die massgebenden
+Beträge für die Finanzreferenden (Art. 45 und 46 KV) und für das qualifizierte Mehr in Finanzangelegenheiten (Art. 141 Abs. 2).
+3
+Der Staatsrat legt einmal jährlich eine zusammenfassende Tabelle mit den
+finanziellen und personellen Folgen der Beschlüsse des Grossen Rates vor.
+5a Beziehungen zur Justiz
+Art. 198a
+1
+Der Grosse Rat übt die Oberaufsicht über die richterliche Gewalt und die
+Staatsanwaltschaft sowie über den Justizrat aus.
+2
+Der Justizrat reicht dem Grossen Rat jedes Jahr einen Bericht über seine Tätigkeit sowie über jene der richterlichen Gewalt und der Staatsanwaltschaft
+ein. Er reicht ihm ausserdem einen Bericht ein, wenn die Situation es verlangt
+oder wenn der Grosse Rat darum ersucht.
+3
+Der Präsident oder die Präsidentin des Justizrates ist bei der Prüfung der Berichte des Justizrates durch die Justizkommission und durch das Plenum des
+Grossen Rates anwesend. Er oder sie beantwortet die gestellten Fragen.
 
-Grossratsgesetz
+64
 
 121.1
 
-massgebenden Beträge für die Finanzreferenden (Art. 45 und 46 KV) und
-für das qualifizierte Mehr in Finanzangelegenheiten (Art. 141 Abs. 2).
-3 Der Staatsrat legt einmal jährlich eine zusammenfassende Tabelle mit den
-finanziellen und personellen Folgen der Beschlüsse des Grossen Rates vor.
-TITEL 5a
-Beziehungen zur Justiz
-Art. 198a
-1 Der Grosse Rat übt die Oberaufsicht über die richterliche Gewalt und die
+Grossratsgesetz
 
-Staatsanwaltschaft sowie über den Justizrat aus.
-2 Der Justizrat reicht dem Grossen Rat jedes Jahr einen Bericht über seine
-Tätigkeit sowie über jene der richterlichen Gewalt und der
-Staatsanwaltschaft ein. Er reicht ihm ausserdem einen Bericht ein, wenn die
-Situation es verlangt oder wenn der Grosse Rat darum ersucht.
-3 Der Präsident oder die Präsidentin des Justizrates ist bei der Prüfung der
-Berichte des Justizrates durch die Justizkommission und durch das Plenum
-des Grossen Rates anwesend. Er oder sie beantwortet die gestellten Fragen.
-6. TITEL
-Schlussbestimmungen
-18. KAPITEL
-Übergangsrecht
-Art. 199
+6 Schlussbestimmungen
+6.1
 
 Übergangsrecht
 
-1 Dieses Gesetz gilt vorzeitig für die Handlungen für die Legislaturperiode
-
-2007–2011, insbesondere für die konstituierende Session im Dezember
-2006; mit Ausnahme der Bestimmungen über die Entschädigungen.
-2 Es gilt für die laufenden Gesetzgebungsverfahren und für die Behandlung
+Art. 199 Übergangsrecht
+1
+Dieses Gesetz gilt vorzeitig für die Handlungen für die Legislaturperiode
+2007–2011, insbesondere für die konstituierende Session im Dezember 2006;
+mit Ausnahme der Bestimmungen über die Entschädigungen.
+2
+Es gilt für die laufenden Gesetzgebungsverfahren und für die Behandlung
 der hängigen parlamentarischen Vorstösse. Das Büro oder der Grosse Rat
 können aber bestimmte Geschäfte nach dem alten Recht abschliessen, wenn
 besondere Umstände es rechtfertigen.
-Art. 200
+Art. 200 Anpassung des bestehenden Rechts
+1
+Wenn die bestehende Gesetzgebung den Erlass eines Dekrets allgemeinverbindlicher Natur vorschreibt, nimmt der Erlass die Form eines Gesetzes an.
+6.2
 
-Anpassung des bestehenden Rechts
-
-Wenn die bestehende Gesetzgebung den Erlass eines Dekrets
-allgemeinverbindlicher Natur vorschreibt, nimmt der Erlass die Form eines
-Gesetzes an.
-
-67
-
-Grossratsgesetz
-
-121.1
-
-19. KAPITEL
 Aufhebung bisherigen Rechts
+
 Art. 201
+1
 Es werden aufgehoben:
 a) das Gesetz vom 15. Mai 1979 über das Reglement des Grossen Rates
 (SGF 121.1);
 b) das Dekret vom 22. Juni 2001 über die Entschädigungen der Mitglieder
 und der Fraktionen des Grossen Rates (SGF 121.2).
-20. KAPITEL
+6.3
+
 Änderung bisherigen Rechts
+
 Art. 202 Politische Rechte
+1
 Das Gesetz vom 6. April 2001 über die Ausübung der politischen Rechte
 (PRG; SGF 115.1) wird wie folgt geändert:
-…
+...
 Art. 203 Wahlkampfkosten
+1
 Das Gesetz vom 22. Juni 2001 über die finanzielle Beteiligung des Staates
 an den Wahlkampfkosten (BWKG; SGF 115.6) wird wie folgt geändert:
-…
+...
+
+65
+
+121.1
+
+Grossratsgesetz
+
 Art. 204 Organisation des Staatsrats
-Das Gesetz vom 16. Oktober 2001 über die Organisation des Staatsrates
-und der Verwaltung (SVOG; SGF 122.0.1) wird wie folgt geändert:
-…
+1
+Das Gesetz vom 16. Oktober 2001 über die Organisation des Staatsrates und
+der Verwaltung (SVOG; SGF 122.0.1) wird wie folgt geändert:
+...
 Art. 205 Veröffentlichung der Erlasse
+1
 Das Gesetz vom 16. Oktober 2001 über die Veröffentlichung der Erlasse
 (VEG; SGF 124.1) wird wie folgt geändert:
-…
+...
 Art. 206 Finanzhaushalt des Staates
+1
 Das Gesetz vom 25. November 1994 über den Finanzhaushalt des Staates
 (FHG; SGF 610.1) wird wie folgt geändert:
-…
+...
+Art. 207 Subventionen
+1
+Das Subventionsgesetz vom 17. November 1999 (SubG; SGF 616.1) wird
+wie folgt geändert:
+...
+Art. 208 Wasserbau
+1
+Das Gesetz vom 26. November 1975 über den Wasserbau (SGF 743.0.1)
+wird wie folgt geändert:
+...
+6.4 Ergänzendes Recht und Inkrafttreten
+Art. 209 Ergänzendes Recht
+1
+Der Grosse Rat kann in einer Parlamentsverordnung die Einzelheiten seiner
+Organisation und seiner Arbeitsweise genauer regeln.
+Art. 210 Inkrafttreten
+1
+Dieses Gesetz tritt am 1. Januar 2007 in Kraft.
+2
+Das Übergangsrecht (Art. 199) bleibt vorbehalten.
+
+66
+
+121.1
+
+Grossratsgesetz
+
+A1
+
+Anhang 1 – Höhe der Entschädigungen (Art. 170)
+
+Art. A1-1 Index
+1
+Die Beträge wurden auf der Grundlage des Landesindex der Konsumentenpreise am 30. November 2005 beim Stand von 105,4 Punkten (Mai 2000 =
+100 Punkte) festgesetzt.
+Art. A1-2 Individuelle Entschädigungen
+1
+Die Höhe der individuellen Entschädigungen wird wie folgt festgelegt:
+a) Mitglieder des Grossen Rates:
+1.
+jährliche Unkostenentschädigung: Fr. 1275
+2.
+Sitzungsgeld: Fr. 210
+3.
+Zuschlag für länger dauernde Sitzungen: Fr. 25
+b) Präsidentin oder Präsident des Grossen Rates:
+1.
+jährliche Entschädigung: Fr. 3900
+2.
+Präsidieren einer Sitzung des Grossen Rates: Fr. 265
+3.
+offizieller Dienst: Fr. 220
+c) Weitere besondere Entschädigungen:
+1.
+zusätzliche Entschädigung für das Präsidieren einer Kommissionssitzung, pro Kommissionssitzung: Fr. 85
+2.
+zusätzliche Entschädigung für das Vorstellen eines Berichts, pro
+Sitzung des Grossen Rates: Fr. 85
+3.
+jährliche Pauschale für Stimmenzählerinnen und Stimmenzähler:
+Fr. 320
+4.
+Zuschlag für Stimmenzähler-Stellvertreterinnen und -Stellvertreter, für jede Sitzung des Grossen Rates, in denen sie wirklich ihres
+Amtes walten mussten: Fr. 11
+5.
+jährlicher Pauschalbetrag im Zusammenhang mit dem papierlosen
+Parlament: Fr. 500
+d) Reiseentschädigungen:
+1.
+pauschale Reiseentschädigung pro Tag: Fr. 10
+2.
+Kilometerentschädigung: Fr. 0.70
+3.
+Reisezeitentschädigung, pro Minute: Fr. 0.50
+
+67
+
+121.1
+
+Grossratsgesetz
+
+Art. A1-3 Jährliche Fraktionsentschädigungen
+1
+Die Entschädigung, die jeder Fraktion ausgerichtet wird, wird wie folgt festgelegt:
+a) Grundbetrag: Fr. 5700
+b) Betrag pro Fraktionsmitglied: Fr. 260
 
 68
 
-Grossratsgesetz
-
-Art. 207
-
 121.1
 
-Subventionen
+Grossratsgesetz
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+06.09.2006
+06.10.2006
+06.10.2006
+06.10.2006
+06.10.2006
+06.10.2006
+06.10.2006
+11.05.2007
+14.11.2007
+08.01.2008
+08.01.2008
+08.01.2008
+09.10.2008
+08.09.2009
+08.09.2009
+08.09.2009
+08.09.2009
+09.09.2009
+09.09.2009
+09.09.2009
+09.09.2009
+09.09.2009
+09.09.2009
+09.09.2009
+09.09.2009
+09.09.2009
+09.09.2009
+09.09.2009
+09.09.2009
+11.09.2009
+11.09.2009
+11.09.2009
+11.09.2009
+11.09.2009
+11.09.2009
+20.12.2010
+04.10.2016
+03.11.2016
+15.11.2017
+15.11.2017
 
-Das Subventionsgesetz vom 17. November 1999 (SubG; SGF 616.1) wird
-wie folgt geändert:
-…
-Art. 208
+Berührtes Element
+Erlass
+Art. 16
+Art. 78a
+Art. 153
+Art. 187
+Abschnitt 5a
+Art. 198a
+Art. 16
+Art. 153
+Art. 34
+Art. 96
+Art. 188
+Art. 2a
+Art. 16
+Art. 111
+Art. 113
+Art. 197
+Art. 23
+Art. 31
+Art. 55
+Art. 56
+Art. 62
+Art. 96
+Art. 97
+Art. 99
+Art. 119
+Art. 120
+Art. 129
+Art. 173
+Art. 15
+Art. 59
+Art. 69
+Art. 87
+Art. 88
+Art. 197
+Art. 153
+Art. 13
+Art. A1-2
+Art. A1-2
+Art. A1-3
 
-Wasserbau
-
-Das Gesetz vom 26. November 1975 über den Wasserbau (SGF 743.0.1)
-wird wie folgt geändert:
-…
-21. KAPITEL
-Ergänzendes Recht und Inkrafttreten
-Art. 209
-
-Ergänzendes Recht
-
-Der Grosse Rat kann in einer Parlamentsverordnung die Einzelheiten seiner
-Organisation und seiner Arbeitsweise genauer regeln.
-Art. 210
+Änderungstyp
+Grunderlass
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Inkrafttreten
+01.01.2007
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2009
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2011
+01.12.2016
+01.01.2017
+01.01.2018
+01.01.2018
 
-1 Dieses Gesetz tritt am 1. Januar 2007 in Kraft.
-2 Das Übergangsrecht (Art. 199) bleibt vorbehalten.
+Quelle (ASF seit 2002)
+2006_099
+2006_118
+2006_118
+2006_118
+2006_118
+2006_118
+2006_118
+2007_060
+2007_107
+2008_001
+2008_001
+2008_001
+2008_118
+2009_095
+2009_095
+2009_095
+2009_095
+2009_096
+2009_096
+2009_096
+2009_096
+2009_096
+2009_096
+2009_096
+2009_096
+2009_096
+2009_096
+2009_096
+2009_096
+2009_099
+2009_099
+2009_099
+2009_099
+2009_099
+2009_099
+2010_164
+2016_122
+2016_141
+2017_095
+2017_095
 
-ANHANG
-Höhe der Entschädigungen
-A. Index
-Die Beträge wurden auf der Grundlage des Landesindex der
-Konsumentenpreise am 30. November 2005 beim Stand von 105,4
-Punkten (Mai 2000 = 100 Punkte) festgesetzt.
-B. Individuelle Entschädigungen
-a) Mitglieder des Grossen Rates
-– jährliche Unkostenentschädigung
-– Sitzungsgeld
-– Zuschlag für länger dauernde Sitzungen
+Inkrafttreten
+01.01.2007
+01.01.2009
+01.12.2016
 
-Fr.
+Quelle (ASF seit 2002)
+2006_099
+2008_118
+2016_122
 
-525.–
-170.–
-25.–
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Art. 2a
+Art. 13
+
+Änderungstyp
+Grunderlass
+eingefügt
+geändert
+
+Beschluss
+06.09.2006
+09.10.2008
+04.10.2016
+
 69
-
-Grossratsgesetz
-
-b) Präsidentin oder Präsident des Grossen Rates
-– jährliche Entschädigung
-– Präsidieren einer Sitzung des Grossen Rates
-– offizieller Dienst
 
 121.1
 
-3 900.–
-265.–
-220.–
+Grossratsgesetz
+Berührtes Element
+Art. 15
+Art. 16
+Art. 16
+Art. 16
+Art. 23
+Art. 31
+Art. 34
+Art. 55
+Art. 56
+Art. 59
+Art. 62
+Art. 69
+Art. 78a
+Art. 87
+Art. 88
+Art. 96
+Art. 96
+Art. 97
+Art. 99
+Art. 111
+Art. 113
+Art. 119
+Art. 120
+Art. 129
+Art. 153
+Art. 153
+Art. 153
+Art. 173
+Art. 187
+Art. 188
+Art. 197
+Art. 197
+Abschnitt 5a
+Art. 198a
+Art. A1-2
+Art. A1-2
+Art. A1-3
 
-c) Weitere besondere Entschädigungen
-– zusätzliche Entschädigung für das Präsidieren einer
-Kommissionssitzung, pro Kommissionssitzung
-– zusätzliche Entschädigung für das Vorstellen eines
-Berichts, pro Sitzung des Grossen Rates
-– jährliche Pauschale für Stimmenzählerinnen und
-Stimmenzähler
-– Zuschlag für Stimmenzähler-Stellvertreterinnen und
--Stellvertreter, für jede Sitzung des Grossen Rates,
-in denen sie wirklich ihres Amtes walten mussten
-– jährlicher Pauschalbetrag im Zusammenhang mit
-dem papierlosen Parlament
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 
-500.–
-
-d) Reiseentschädigungen
-– pauschale Reiseentschädigung pro Tag
-– Kilometerentschädigung
-– Reisezeitentschädigung, pro Minute
-
-10.–
-0.65
-0.50
-
-C. Jährliche Fraktionsentschädigungen
-– Grundbetrag
-– Betrag pro Fraktionsmitglied
-
-85.–
-85.–
-320.–
-
-11.–
-
-5 200.–
-260.–
+Beschluss
+11.09.2009
+06.10.2006
+11.05.2007
+08.09.2009
+09.09.2009
+09.09.2009
+08.01.2008
+09.09.2009
+09.09.2009
+11.09.2009
+09.09.2009
+11.09.2009
+06.10.2006
+11.09.2009
+11.09.2009
+08.01.2008
+09.09.2009
+09.09.2009
+09.09.2009
+08.09.2009
+08.09.2009
+09.09.2009
+09.09.2009
+09.09.2009
+06.10.2006
+14.11.2007
+20.12.2010
+09.09.2009
+06.10.2006
+08.01.2008
+08.09.2009
+11.09.2009
+06.10.2006
+06.10.2006
+03.11.2016
+15.11.2017
+15.11.2017
 
 70
+
+Inkrafttreten
+01.01.2010
+01.01.2008
+01.01.2008
+01.01.2010
+01.01.2011
+01.01.2011
+01.01.2008
+01.01.2011
+01.01.2011
+01.01.2010
+01.01.2011
+01.01.2010
+01.01.2008
+01.01.2010
+01.01.2010
+01.01.2008
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2010
+01.01.2010
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2008
+01.01.2008
+01.01.2011
+01.01.2011
+01.01.2008
+01.01.2008
+01.01.2010
+01.01.2010
+01.01.2008
+01.01.2008
+01.01.2017
+01.01.2018
+01.01.2018
+
+Quelle (ASF seit 2002)
+2009_099
+2006_118
+2007_060
+2009_095
+2009_096
+2009_096
+2008_001
+2009_096
+2009_096
+2009_099
+2009_096
+2009_099
+2006_118
+2009_099
+2009_099
+2008_001
+2009_096
+2009_096
+2009_096
+2009_095
+2009_095
+2009_096
+2009_096
+2009_096
+2006_118
+2007_107
+2010_164
+2009_096
+2006_118
+2008_001
+2009_095
+2009_099
+2006_118
+2006_118
+2016_141
+2017_095
+2017_095
