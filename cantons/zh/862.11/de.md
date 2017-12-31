@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "862.11"
 title: "Vollzugsbestimmungen für die Gebäudeversicherung"
 lang: "de"
-version: "2004-01-01"
-source: "https://zh.odat.ch/cc/862.11-043.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/862.11-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22212"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,7 +16,7 @@ Vollzugsbestimmungen für die Gebäudeversicherung
 
 Der Verwaltungsrat,
 
-gestützt auf § 7 a Abs. 1 Ziff. 6 des Gesetzes über die Gebäudeversicherung vom 2. März 1975[^2],
+gestützt auf § 7a Abs. 1 Ziff. 6 des Gesetzes über die Gebäudeversicherung vom 2. März 1975[^2],
 
 beschliesst:
 
@@ -172,9 +172,9 @@ Die gemeldeten Schäden werden im Bezirk Zürich von der Gebäudeversicherung un
 
 Der Versicherte bestätigt die Kenntnisnahme des Abschätzungsergebnisses auf dem Abschätzungsbericht.
 
-###### § 27[^3] Ermittlung des Verkehrswertes
+###### § 27[^6] Ermittlung des Verkehrswertes
 
-Der Versicherte, die Gemeinden und die Grundbuch- und Vermessungsämter sind verpflichtet, der Gebäudeversicherung, den Schätzern sowie der Rekurskommission auf Anfrage hin die zur Ermittlung des Verkehrswertes erforderlichen Angaben unentgeltlich zu liefern.
+Der Versicherte, die Gemeinden, die Grundbuchämter und die Nachführungsstellen der amtlichen Vermessung sind verpflichtet, der Gebäudeversicherung, den Schätzern sowie der Rekurskommission auf Anfrage hin die zur Ermittlung des Verkehrswertes erforderlichen Angaben unentgeltlich zu liefern.
 
 ###### § 28[^3] Pauschale Abschätzung
 
@@ -242,7 +242,7 @@ Schadenvergütungen von mehr als Fr. 20 000 werden vom Tage des Schadenereigniss
 
 ###### § 36 Inkrafttreten
 
-Diese Vollzugsvorschriften treten nach Genehmigung durch den Regierungsrat[^6] auf den 1. Januar 2000 in Kraft.
+Diese Vollzugsvorschriften treten nach Genehmigung durch den Regierungsrat[^7] auf den 1. Januar 2000 in Kraft.
 
 ###### § 37 Aufhebung bisherigen Rechts
 
@@ -253,4 +253,5 @@ Die Dienstanleitung der Gebäudeversicherung für Gebäudeschätzungen und Schad
 [^3]: Fassung gemäss B des Verwaltungsrates vom 24. Juni 2003 (OS 58, 233). In Kraft seit 1. Januar 2004.
 [^4]: Eingefügt durch B des Verwaltungsrates vom 24. Juni 2003 (OS 58, 233). In Kraft seit 1. Januar 2004.
 [^5]: Aufgehoben durch B des Verwaltungsrates vom 24. Juni 2003 (OS 58, 233). In Kraft seit 1. Januar 2004.
-[^6]: Vom Regierungsrat am 10. November 1999 genehmigt.
+[^6]: Fassung gemäss RRB vom 29. Juni 2016 (OS 72, 323; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
+[^7]: Vom Regierungsrat am 10. November 1999 genehmigt.
