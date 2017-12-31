@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "921.1"
 title: "Gesetz über den Wald und die Naturgefahren"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/97782/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/97783/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19191"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 sur les forêts et les dangers naturels
 (LcFDN)
-du 14.09.2011 (état 01.01.2014)
+du 14.09.2011 (état 01.01.2018)
 
 Le Grand Conseil du canton du Valais
 vu la loi fédérale sur les forêts du 4 octobre 1991;
@@ -823,12 +823,18 @@ Art. 43
 Mesures de protection
 
 Les communes municipales ou les tiers concernés planifient et prennent,
-en collaboration avec le service, les mesures de protection appropriées visant à diminuer les dangers.
+en collaboration avec le service, les mesures de protection qui s'imposent
+pour réduire le danger. Les mesures de protection font l'objet de projets
+d'exécution ayant force exécutoire. *
 1
 
+Les projets d'exécution sont approuvés par le Conseil d'Etat. La procédure est régie par la législation cantonale sur l'aménagement des cours
+d'eau pour l'approbation des projets d'exécution. *
 2
 
-Le service peut, en cas de nécessité, ordonner les mesures requises.
+3
+
+Le service peut, au besoin, ordonner les mesures nécessaires. *
 
 6 Mesures d'encouragement
 Art. 44
@@ -1246,6 +1252,30 @@ Art. 61 al. 1
 
 modifié
 
+15.12.2016
+
+01.01.2018
+
+Art. 43 al. 1
+
+modifié
+
+15.12.2016
+
+01.01.2018
+
+Art. 43 al. 2
+
+modifié
+
+15.12.2016
+
+01.01.2018
+
+Art. 43 al. 3
+
+introduit
+
 BO/Abl. 38/2011,
 52/2011
 BO/Abl. 36/2013,
@@ -1260,6 +1290,12 @@ BO/Abl. 36/2013,
 52/2013
 BO/Abl. 36/2013,
 52/2013
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
 
 16.05.2013
 
@@ -1304,6 +1340,12 @@ BO/Abl. 36/2013,
 52/2013
 BO/Abl. 36/2013,
 52/2013
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
 BO/Abl. 36/2013,
 52/2013
 BO/Abl. 36/2013,
@@ -1334,6 +1376,30 @@ Art. 32 al. 4
 01.01.2014
 
 modifié
+
+Art. 43 al. 1
+
+15.12.2016
+
+01.01.2018
+
+modifié
+
+Art. 43 al. 2
+
+15.12.2016
+
+01.01.2018
+
+modifié
+
+Art. 43 al. 3
+
+15.12.2016
+
+01.01.2018
+
+introduit
 
 Art. 57 al. 1
 

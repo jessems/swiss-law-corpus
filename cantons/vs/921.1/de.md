@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "921.1"
 title: "Gesetz über den Wald und die Naturgefahren"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/97782/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/97783/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19191"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über den Wald und die Naturgefahren
 (kGWNg)
-vom 14.09.2011 (Stand 01.01.2014)
+vom 14.09.2011 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen das Bundesgesetz über den Wald vom 4. Oktober 1991;
@@ -809,19 +809,24 @@ In Ergänzung zum nationalen Messnetz errichtet, leitet und betreibt die
 Dienststelle in Zusammenarbeit mit den Einwohnergemeinden ein kantonales Messnetz zur Beschaffung von Entscheidungsgrundlagen für die Warnung, die Erkennung und die Untersuchung von Naturereignissen.
 3
 
+14
+
+921.1
 Art. 43
 
 Schutzmassnahmen
 
-Die Einwohnergemeinden oder die betroffenen Dritten planen und ergreifen in Zusammenarbeit mit der Dienststelle die geeigneten Schutzmassnahmen zur Gefahrenverminderung.
+Die Einwohnergemeinden oder die betroffenen Dritten planen und ergreifen in Zusammenarbeit mit der Dienststelle die geeigneten Schutzmassnahmen zur Gefahrenverminderung. Die Schutzmassnahmen sind rechtsverbindlich in Ausführungsprojekten festzulegen. *
 1
 
-14
-
-921.1
-Die Dienststelle kann, soweit notwendig, die erforderlichen Massnahmen
-anordnen.
+Die Ausführungsprojekte werden vom Staatsrat genehmigt. Das Verfahren
+richtet sich nach der kantonalen Gesetzgebung über den Wasserbau zur
+Genehmigung von Ausführungsprojekten. *
 2
+
+Die Dienststelle kann, soweit notwendig, die erforderlichen Massnahmen
+anordnen. *
+3
 
 6 Förderungsmassnahmen
 Art. 44
@@ -865,6 +870,9 @@ Die Beiträge können pauschal oder in Prozent der anerkannten Kosten
 gewährt werden.
 4
 
+15
+
+921.1
 Art. 45
 
 Berufsbildung, Forschung, Waldbewirtschaftung und Holzwirtschaft
@@ -878,9 +886,6 @@ Vorschriften über die minimale Ausbildung der Waldarbeiter erlassen.
 Die Dienststelle unterstützt die Forschung in den Bereichen Wald und Naturgefahren.
 2
 
-15
-
-921.1
 Sie kann kantonale und regionale Vereinigungen mit Aufgaben betrauen,
 die der Waldbewirtschaftung und der Holzverwertung dienen, indem sie
 hierfür Beiträge entrichtet.
@@ -924,6 +929,9 @@ Die Einwohnergemeinden, auf deren Gebiet der Wald liegt, haben einen
 Beitrag von bis zu zehn Prozent der anerkannten Kosten zu leisten.
 2
 
+16
+
+921.1
 Art. 49
 
 Beiträge an die Biodiversität des Waldes
@@ -936,9 +944,6 @@ Die Einwohnergemeinden, auf deren Gebiet der Wald liegt, haben einen
 Beitrag von bis zu zehn Prozent der anerkannten Kosten zu leisten.
 2
 
-16
-
-921.1
 Art. 50
 
 Beiträge an die Forstwirtschaft
@@ -983,6 +988,9 @@ Der Staatsrat trifft in Zusammenarbeit mit dem Bund die geeigneten
 Massnahmen zur Behebung von Notlagen in der Forstwirtschaft.
 1
 
+17
+
+921.1
 Die Einwohnergemeinden können im Einverständnis mit der Dienststelle in
 Katastrophenfällen und bei Beeinträchtigung oder Gefährdung von Menschen oder erheblichen Sachwerten aufgrund von ausserordentlichen Ereignissen unverzüglich alle notwendigen Massnahmen treffen. Allfällige erforderliche Bewilligungen können nachträglich eingeholt werden.
 2
@@ -991,9 +999,6 @@ Der Kanton kann im Falle einer Naturkatastrophe oder eines Waldbrands
 die Finanzierung der aufgrund der Notlage gebotenen Massnahmen unterstützen.
 3
 
-17
-
-921.1
 Art. 54
 
 Abgeltung gemeinwirtschaftlicher Aufwendungen
@@ -1032,6 +1037,9 @@ Arbeiten und Tätigkeiten.
 Zum Vollzug der Verfügungen kann die Hilfe der Kantonspolizei beansprucht werden.
 5
 
+18
+
+921.1
 Art. 56
 
 Wiederherstellung
@@ -1043,9 +1051,6 @@ Vorbehalten bleibt ausdrücklich die Zuständigkeit der Dienststelle für die
 Anordnung der Wiederherstellung von Bauten und Anlagen gemäss den Artikeln 21 und 22 des vorliegenden Gesetzes.
 2
 
-18
-
-921.1
 Art. 57
 
 Ersatzvornahme
@@ -1084,6 +1089,9 @@ Behörde sowie die Bezahlung der Verwaltungskosten werden durch ein gesetzliches
 Das Grundpfandrecht entsteht ohne Eintragung, gleichzeitig wie die Forderung, die es garantiert. Die Forderung sowie die Zinsen, Realisierungskosten und übrigen Kosten sind im ersten Rang in Rangparität mit den übrigen öffentlich-rechtlichen gesetzlichen Grundpfandrechten und gehen jedem weiteren Grundpfand vor.
 2
 
+19
+
+921.1
 Für die Eintragung des Grundpfandrechts im Grundbuch genügt das Begehren der zuständigen Behörde.
 3
 
@@ -1095,9 +1103,6 @@ Wer gegen die Vorschriften des vorliegenden Gesetzes und dessen Ausführungsbest
 bestraft.
 1
 
-19
-
-921.1
 Die Dienststelle ahndet die im Bundes- oder Kantonsrecht genannten
 Übertretungen. Es gelten die Bestimmungen der Schweizerischen Strafprozessordnung beziehungsweise des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege. Der Dienststelle stehen im Verfahren
 die Rechte einer Partei zu.
@@ -1133,6 +1138,9 @@ Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG)
 wird. *
 1
 
+20
+
+921.1
 8 Schlussbestimmungen
 Art. 62
 
@@ -1143,9 +1151,6 @@ dessen Inkrafttreten bereits hängig sind, anwendbar, soweit sie für den
 Betroffenen günstiger sind.
 1
 
-20
-
-921.1
 Art. 63
 
 Vollzug
@@ -1237,6 +1242,30 @@ Art. 61 Abs. 1
 
 geändert
 
+15.12.2016
+
+01.01.2018
+
+Art. 43 Abs. 1
+
+geändert
+
+15.12.2016
+
+01.01.2018
+
+Art. 43 Abs. 2
+
+geändert
+
+15.12.2016
+
+01.01.2018
+
+Art. 43 Abs. 3
+
+eingefügt
+
 22
 
 Quelle Publikation
@@ -1254,6 +1283,12 @@ BO/Abl. 36/2013,
 52/2013
 BO/Abl. 36/2013,
 52/2013
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
 
 921.1
 
@@ -1294,6 +1329,30 @@ Art. 32 Abs. 4
 
 geändert
 
+Art. 43 Abs. 1
+
+15.12.2016
+
+01.01.2018
+
+geändert
+
+Art. 43 Abs. 2
+
+15.12.2016
+
+01.01.2018
+
+geändert
+
+Art. 43 Abs. 3
+
+15.12.2016
+
+01.01.2018
+
+eingefügt
+
 Art. 57 Abs. 1
 
 16.05.2013
@@ -1327,6 +1386,12 @@ BO/Abl. 36/2013,
 52/2013
 BO/Abl. 36/2013,
 52/2013
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
 BO/Abl. 36/2013,
 52/2013
 BO/Abl. 36/2013,
