@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.111"
 title: "Verordnung über den Vollzug von Strafen und Massnahmen"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.111/versions/2330/show_as_json"
+version: "2018-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.111/versions/2548/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/679"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Vollzug von Strafen und Massnahmen
 
 (Strafvollzugsverordnung, SMV)
 
-Vom 09.07.2003 (Stand 01.01.2017)
+Vom 09.07.2003 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -99,12 +99,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton Aargau betreibt in Lenzburg eine Konkordatsanstalt für Männer.
 
-<sup>2</sup> In der Justizvollzugsanstalt Lenzburg werden vollzogen: \*
-
-- a) \* Freiheitsstrafen von mehr als einem Monat und Verwahrungen;
-- b) \* vorzeitiger Sanktionsvollzug und Untersuchungshaft, sofern die zuständige richterliche Behörde die Versetzung bewilligt oder angeordnet hat;
-- c) \* Auslieferungshaft, sofern der Gefangene zustimmt;
-- d) andere freiheitsentziehende Sanktionen während höchstens drei Monaten bis zum Übertritt in die geeignete Vollzugsanstalt.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Organisation der Justizvollzugsanstalt Lenzburg wird durch separate Verordnung geregelt. \*
 
@@ -112,12 +107,9 @@ beschliesst:
 
 <sup>1</sup> Der Kanton Aargau unterhält auf der Aarburg ein Jugendheim für männliche Jugendliche.
 
-<sup>2</sup> In das Jugendheim werden aufgenommen: \*
+<sup>2</sup> … \*
 
-- a) Jugendliche, für die eine Jugendstrafbehörde die Unterbringung in einer Erziehungseinrichtung angeordnet hat;
-- b) ausnahmsweise auch junge Erwachsene, die durch ein Gericht zu einer Massnahme oder Strafe verurteilt sind, sofern sich deren Einweisung in eine Erziehungseinrichtung für Jugendliche erzieherisch rechtfertigt.
-
-<sup>3</sup> Soweit der vorhandene Platz ausreicht, können auch Jugendliche aus anderen Kantonen Aufnahme finden, die durch eine zuständige Jugendstrafbehörde in eine Erziehungseinrichtung eingewiesen werden. \*
+<sup>3</sup> … \*
 
 <sup>4</sup> Die Organisation des Jugendheims Aarburg wird durch separate Verordnung geregelt.
 
@@ -132,7 +124,7 @@ beschliesst:
 - e) \* Personen, die vorläufig festgenommen wurden, und Transportanten;
 - f) \* …
 
-<sup>2</sup> Das Departement Volkswirtschaft und Inneres bezeichnet diejenigen Bezirksgefängnisse, in denen Freiheitsstrafen in der Form des tageweisen Vollzugs und der Halbgefangenschaft und solche von über einem Monat Dauer im Normalvollzug verbüsst werden können. \*
+<sup>2</sup> Das Departement Volkswirtschaft und Inneres bezeichnet diejenigen Bezirksgefängnisse, in denen Freiheitsentzüge für Jugendliche und in denen Freiheitsstrafen für Erwachsene von über einem Monat Dauer verbüsst werden können. \*
 
 <sup>3</sup> Das Amt für Justizvollzug ist für den geordneten Betrieb der Bezirksgefängnisse verantwortlich, namentlich für die Sicherheit und für den richtigen Vollzug. Es erlässt eine Hausordnung. \*
 
@@ -150,9 +142,9 @@ beschliesst:
 
 ###### § 17 1. Mitteilung der Urteile
 
-<sup>1</sup> Die urteilende Behörde teilt alle rechtskräftigen Urteile über gemeinnützige Arbeit, unbedingte Freiheitsstrafen und Massnahmen der Vollzugsbehörde innert 14 Tagen mit. Sie legt der Mitteilung die für den Vollzug erforderlichen Akten und Protokolle bei, aus dem sich die persönlichen Verhältnisse, der aktuelle Gesundheitszustand sowie die Einkommens- und Vermögensverhältnisse der verurteilten Person ergeben. \*
+<sup>1</sup> Die urteilende Behörde teilt der Vollzugsbehörde alle Urteile über unbedingte Freiheitsstrafen und Massnahmen innert 14 Tagen seit Rechtskraft mit. Sie legt der Mitteilung die für den Vollzug erforderlichen Akten und Protokolle bei, aus denen sich die persönlichen Verhältnisse, der aktuelle Gesundheitszustand sowie die Einkommens- und Vermögensverhältnisse der verurteilten Person ergeben. \*
 
-<sup>2</sup> Die zuständige richterliche Behörde teilt dem Departement Volkswirtschaft und Inneres alle Entscheide über die Bewilligung des vorzeitigen Straf- oder Massnahmenvollzugs mit. \*
+<sup>2</sup> Die zuständige richterliche Behörde teilt dem Departement Volkswirtschaft und Inneres alle Entscheide über die Bewilligung des vorzeitigen Straf- oder Massnahmenvollzugs mit. Dasselbe gilt für Entscheide über entsprechende Entlassungen. \*
 
 <sup>3</sup> Das Departement Volkswirtschaft und Inneres erlässt über die Form der Mitteilung die nötigen Weisungen. \*
 
@@ -170,7 +162,7 @@ beschliesst:
 
 <sup>2</sup> Die einzuweisende Person wird durch die Vollzugsbehörde aufgefordert, sich zur bestimmten Zeit am vorgegebenen Einrückungsort einzufinden. Leistet sie dem Aufgebot nicht Folge, kann die Vollzugsbehörde sie verhaften und zum Vollzug vorführen lassen.
 
-<sup>3</sup> Mit der Ankündigung des Vollzugs ist die einzuweisende Person auf die Voraussetzungen der Halbgefangenschaft und des tageweisen Vollzugs hinzuweisen. \*
+<sup>3</sup> Mit der Ankündigung des Vollzugs ist die einzuweisende Person auf die Voraussetzungen der Halbgefangenschaft, des tageweisen Vollzugs, der elektronischen Überwachung und der gemeinnützigen Arbeit hinzuweisen. \*
 
 ###### § 20 4. Vollzugsaufschub und -unterbruch
 
@@ -178,9 +170,9 @@ beschliesst:
 
 <sup>2</sup> Auf ein begründetes Gesuch der einzuweisenden Person hin lässt die Vollzugsbehörde deren Hafterstehungsfähigkeit durch eine Ärztin oder einen Arzt überprüfen und schiebt den Vollzug bis zum Vorliegen des Arztberichts auf. Das Gesuch muss vor dem Vollzugsantritt eingereicht werden. Die Vollzugsbehörde bestimmt, welche im Kanton zur Berufsausübung berechtigten Ärztinnen und Ärzte die Prüfung der Hafterstehungsfähigkeit vornehmen dürfen. Die Vollzugsbehörde kann mit der Ärzteschaft Leistungsverträge abschliessen. \*
 
-<sup>3</sup> Der Vollzug der gemeinnützigen Arbeit kann wegen Arbeitsunfähigkeit längstens für 12 Monate seit Zustellung der Vollzugsankündigung aufgeschoben werden. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Der Unterbruch eines bereits angetretenen Vollzugs ist aus wichtigen Gründen möglich. \*
+<sup>4</sup> Der Unterbruch eines bereits angetretenen Vollzugs ist aus wichtigen Gründen möglich. Der Vollzug der gemeinnützigen Arbeit kann wegen Arbeitsunfähigkeit längstens für 12 Monate unterbrochen werden. \*
 
 ###### § 21 5. Begnadigungen
 
@@ -190,9 +182,11 @@ beschliesst:
 
 ###### § 22 \* …
 
-# 5. Vollzug der gemeinnützigen Arbeit
+# 5. Formen des Vollzugs von Strafen \*
 
 ## 5.1. … \*
+
+## 5.1.<sup>bis</sup> Gemeinnützige Arbeit \*
 
 ###### § 23 1. Begriffe \*
 
@@ -206,11 +200,23 @@ beschliesst:
 
 <sup>1</sup> … \*
 
+<sup>1<sup>bis</sup></sup> Freiheitsstrafen und nach Anrechnung der Untersuchungshaft verbleibende Reststrafen von nicht mehr als sechs Monaten sowie Geldstrafen oder Bussen können in der Form von gemeinnütziger Arbeit vollzogen werden. Bei teilbedingten Strafen ist die Gesamtdauer der Strafe massgeblich. \*
+
 <sup>2</sup> … \*
 
 <sup>3</sup> Die gemeinnützige Arbeit ist auch bei Arbeitslosigkeit möglich.
 
 ###### § 25 \* …
+
+###### § 25a \* 3. Voraussetzungen
+
+<sup>1</sup> Die Gewährung der Vollzugsform der gemeinnützigen Arbeit setzt insbesondere voraus, dass
+
+- a) die verurteilte Person ein Aufenthaltsrecht in der Schweiz hat und gegen sie keine Landesverweisung gemäss Art. 66a und Art. 66a<sup>bis</sup> StGB ausgesprochen worden ist;
+- b) die verurteilte Person die ihr zugewiesene Arbeit zu leisten bereit ist;
+- c) die verurteilte Person körperlich und geistig in der Lage ist, die gemeinnützige Arbeit neben der bisherigen Arbeit, Ausbildung oder Beschäftigung zufriedenstellend und zweckentsprechend zu leisten;
+- d) die verurteilte Person der Bekanntgabe der Straftatbestände, die der Verurteilung zugrunde liegen, an den Einsatzbetrieb zustimmt; und
+- e) eine geeignete Beschäftigung in einer zugelassenen Einrichtung zur Verfügung steht.
 
 ###### § 26 4. Einsatzzeit \*
 
@@ -220,11 +226,13 @@ beschliesst:
 
 <sup>3</sup> Der tägliche oder wöchentliche Ruhebedarf der verurteilten Person darf durch den Vollzug der gemeinnützigen Arbeit nicht gänzlich beseitigt werden.
 
-###### § 27 \* 5. Einsatzplanung
+###### § 27 \* 5. Gesuch und Entscheid \*
 
-<sup>1</sup> Die Vollzugsbehörde kann die verurteilte Person zur Abklärung der Einsatzmöglichkeiten zu einer persönlichen Besprechung vorladen. \*
+<sup>1</sup> Das Gesuch, die Strafe durch gemeinnützige Arbeit zu verbüssen, ist innerhalb von 20 Tagen nach der Ankündigung des Strafvollzugs beziehungsweise der Vorladung zum Strafantritt oder nach Zahlungsaufforderung schriftlich bei der zuständigen Vollzugsbehörde einzureichen. \*
 
-<sup>2</sup> Die Vollzugsbehörde legt die Vollzugsmodalitäten fest. \*
+<sup>2</sup> Sind die Kassen der Gerichte, der Staatsanwaltschaft oder der Gemeinden für das Inkasso von Bussen und Geldstrafen zuständig, leiten sie das Gesuch um Gewährung der gemeinnützigen Arbeit unter Angabe des noch offenen Bussen- und Geldstrafenbetrags zur Prüfung und zum Entscheid an das Amt für Justizvollzug respektive an die Jugendanwaltschaft weiter. Die Kassen informieren die Vollzugsbehörde umgehend über den Eingang nachträglicher Zahlungen. \*
+
+<sup>3</sup> Die Vollzugsbehörde kann die verurteilte Person zur Abklärung der Einsatzmöglichkeiten zu einer persönlichen Besprechung vorladen. Sie entscheidet schriftlich über das Gesuch und legt die Vollzugsmodalitäten sowie die Behandlungsgebühr fest. Unentschuldigtes Nichterscheinen zur persönlichen Besprechung gilt als Rückzug des Gesuchs. \*
 
 ###### § 28 \* 6. Vereinbarung mit Einsatzbetrieb
 
@@ -238,32 +246,149 @@ beschliesst:
 
 <sup>2</sup> Die verurteilte Person wird durch den Kanton gegen die Folgen von Unfällen versichert, soweit sie nicht bereits über eine ausreichende Versicherung verfügt.
 
-###### § 30 8. Abbruch \*
+###### § 30 8. Abbruch und Vollzug der Reststrafe \*
 
-<sup>1</sup> Die Vollzugsbehörde bricht den Vollzug der gemeinnützigen Arbeit ab, wenn die verurteilte Person auf die Leistung gemeinnütziger Arbeit verzichtet oder trotz Mahnung \*
+<sup>1</sup> Die Vollzugsbehörde bricht den Vollzug der gemeinnützigen Arbeit ab, wenn die verurteilte Person auf die Leistung gemeinnütziger Arbeit verzichtet, die Bewilligungsvoraussetzungen nicht mehr erfüllt sind oder trotz Mahnung \*
 
 - a) ohne ausreichende Begründung der zugewiesenen Arbeit fernbleibt oder auferlegte Weisungen nicht einhält, oder
 - b) \* mit der Arbeitsleistung hinter den Anforderungen zurückbleibt, welche billigerweise gestellt werden können, oder
-- c) \* durch anderes schuldhaftes Verhalten die Weiterbeschäftigung für den Einsatzbetrieb unzumutbar macht.
+- c) \* durch anderes schuldhaftes Verhalten die Weiterbeschäftigung für den Einsatzbetrieb unzumutbar macht, oder
 - d) \* …
+- e) \* im Zeitpunkt des Vollzugsantritts die Behandlungsgebühr noch nicht bezahlt hat.
 
-<sup>1<sup>bis</sup></sup> Die Vollzugsbehörde bricht den Vollzug der gemeinnützigen Arbeit ohne vorherige Mahnung ab, wenn die verurteilte Person zum Nachteil des Einsatzbetriebs eine strafbare Handlung begeht. \*
+<sup>1<sup>bis</sup></sup> Die Vollzugsbehörde kann den Vollzug der gemeinnützigen Arbeit bei Dringlichkeit oder aus wichtigen Gründen ohne vorherige Mahnung abbrechen, namentlich wenn der ordentliche Betrieb des Einsatzbetriebs gefährdet ist. \*
 
-<sup>2</sup> Die Vollzugsbehörde orientiert die urteilende Behörde schriftlich über den Abbruch und seine Gründe. \*
+<sup>1<sup>ter</sup></sup> Die Vollzugsbehörde kann den Vollzug der gemeinnützigen Arbeit ohne vorherige Mahnung unterbrechen oder abbrechen, wenn gegen die verurteilte Person eine neue Strafuntersuchung eingeleitet wird. \*
 
-<sup>3</sup> Die Vollzugsbehörde ordnet den Vollzug der sistierten Ersatzfreiheitsstrafe an, wenn die gemeinnützige Arbeit erst auf nachträgliches Gesuch der verurteilten Person angeordnet worden ist (Art. 36 Abs. 3 lit. c und Abs. 5 StGB). In diesem Fall ist die Abbruchsverfügung mit Verwaltungsgerichtsbeschwerde anfechtbar. In den übrigen Fällen ist die Abbruchsverfügung der Vollzugsbehörde endgültig. \*
+<sup>2</sup> Die Vollzugsbehörde orientiert die Kassen schriftlich über den Abbruch und seine Gründe. \*
+
+<sup>3</sup> … \*
+
+<sup>4</sup> Die nach dem Abbruch verbleibende Restfreiheitsstrafe wird in Halbgefangenschaft oder im Normalvollzug vollzogen. Der nach dem Abbruch verbleibende Bussen- oder Geldstrafenrestbetrag wird vollstreckt. \*
 
 ###### § 31 \* 9. Beendigung
 
-<sup>1</sup> Der Vollzug endet mit der vollständigen Verbüssung der unbedingt zu vollziehenden Arbeitsleistung. Der Einsatzbetrieb bescheinigt der Vollzugsbehörde die ordentliche Beendigung der gemeinnützigen Arbeit. \*
+<sup>1</sup> Der Vollzug ist beendet \*
 
-# 5<sup>bis</sup>. Vollzug von Freiheitsstrafen \*
+- a) \* mit der vollständigen Verbüssung der unbedingt zu vollziehenden Arbeitsleistung, oder
+- b) \* nach Ablauf der Probezeit bei einer bedingten Entlassung.
 
-## 5<sup>bis</sup>.1. Tageweiser Vollzug \*
+<sup>2</sup> Wird eine Busse oder eine Geldstrafe in der Form von gemeinnütziger Arbeit vollzogen, ist eine bedingte Entlassung nicht möglich. \*
+
+<sup>3</sup> Der Einsatzbetrieb bescheinigt der Vollzugsbehörde die ordentliche Beendigung der gemeinnützigen Arbeit. \*
+
+# 5<sup>bis</sup>. … \*
+
+## 5.2. Elektronische Überwachung \*
+
+###### § 31a \* 1. Anwendungsbereich und Strafdauer
+
+<sup>1</sup> Die elektronische Überwachung kann zur Anwendung gelangen
+
+- a) für den Vollzug einer Freiheitsstrafe oder Ersatzfreiheitsstrafe von 20 Tagen bis zu 12 Monaten, oder
+- b) anstelle des Arbeitsexternats oder des Arbeits- und Wohnexternats für die Dauer von 3 bis 12 Monaten.
+
+<sup>2</sup> Die Vollzugsbehörde kann mit anderen Kantonen zusammenarbeiten und diesen die dazu erforderlichen Daten der zu überwachenden Person übermitteln.
+
+<sup>3</sup> Für die Berechnung der Vollzugsdauer gemäss Absatz 1 lit. a ist die ausgesprochene unbedingte Freiheitsstrafe beziehungsweise bei einer teilbedingten Strafe die Gesamtdauer der Strafe massgebend. Die Dauer der Untersuchungshaft oder bereits erstandene Teilstrafen werden nicht in Abzug gebracht. Treffen mehrere Freiheitsstrafen im Vollzug zusammen, werden diese entsprechend ihrer Gesamtstrafe vollzogen.
+
+<sup>4</sup> Während des Vollzugs von Freiheitsstrafen bis zu 12 Monaten im Normalvollzug oder in Halbgefangenschaft ist ein Wechsel in die besondere Vollzugsform der elektronischen Überwachung nicht möglich.
+
+<sup>5</sup> Die Bestimmungen zur elektronischen Überwachung gelten sinngemäss auch im Jugendstrafvollzug, soweit es das Bundesrecht zulässt.
+
+###### § 31b \* 2. Voraussetzungen
+
+<sup>1</sup> Die Gewährung der Vollzugsform der elektronischen Überwachung setzt insbesondere voraus, dass
+
+- a) die verurteilte Person ein Aufenthaltsrecht in der Schweiz hat und gegen sie keine Landesverweisung gemäss Art. 66a und Art. 66a<sup>bis</sup> StGB ausgesprochen worden ist;
+- b) die Datenübertragung des Überwachungsgeräts aus der dauernden Unterkunft möglich ist; und
+- c) die verurteilte Person eine Privathaftpflichtversicherung abgeschlossen hat.
+
+###### § 31c \* 3. Gesuch und Entscheid
+
+<sup>1</sup> Das Gesuch, die Strafe durch elektronische Überwachung zu verbüssen, ist innerhalb von 20 Tagen nach der Ankündigung des Strafvollzugs beziehungsweise der Vorladung zum Strafantritt schriftlich bei der zuständigen Vollzugsbehörde einzureichen.
+
+<sup>2</sup> Das Gesuch, anstelle von Arbeitsexternat oder Arbeits- und Wohnexternat in die elektronische Überwachung zu wechseln, ist spätestens drei Monate vor dem Übertritt schriftlich bei der zuständigen Vollzugsbehörde einzureichen.
+
+<sup>3</sup> Die Vollzugsbehörde kann die verurteilte Person zur Abklärung der Vollzugsvoraussetzungen gemäss Art. 79b Abs. 2 StGB und zur Festlegung des Vollzugsprogramms zu einer persönlichen Besprechung vorladen. Unentschuldigtes Nichterscheinen zur persönlichen Besprechung gilt als Rückzug des Gesuchs.
+
+<sup>4</sup> Sie entscheidet schriftlich über das Gesuch und legt den zu zahlenden Vollzugskostenvorschuss und die Behandlungsgebühr fest.
+
+###### § 31d \* 4. Vollzugsmodalitäten
+
+<sup>1</sup> Die Vollzugsbehörde legt in Zusammenarbeit mit der verurteilten Person das Vollzugsprogramm fest.
+
+<sup>2</sup> Im Vollzugsprogramm werden insbesondere die Ausbildungs- und Freizeit, Sport und andere Aktivitäten, die allfällige obligatorische Teilnahme an Einzel- oder Gruppentherapien und an besonderen Erziehungs- oder Schulungsprogrammen sowie die psychosoziale Beratung und Betreuung geregelt.
+
+<sup>3</sup> Die verurteilte Person bestätigt das Vollzugsprogramm mit ihrer Unterschrift.
+
+###### § 31e \* 5. Freie Zeiten
+
+<sup>1</sup> Die Dauer der ausserhalb der Wohnung zur freien Verfügung stehenden Zeit an arbeits- oder ausbildungsfreien Tagen, namentlich an Samstagen, Sonntagen und öffentlichen Feiertagen, richtet sich nach der in der elektronischen Überwachung vollzogenen Strafdauer.
+
+<sup>2</sup> Im Vollzug der elektronischen Überwachung anstelle einer Freiheitsstrafe gemäss § 31a Abs. 1 lit. a kann der verurteilten Person an arbeits- oder ausbildungsfreien Tagen bei Wohlverhalten im Vollzug folgende frei zur Verfügung stehende Zeit eingeräumt werden:
+
+- a) im 1. und 2. Monat: je 3 Stunden;
+- b) im 3. und 4. Monat: je 4 Stunden oder pro Vollzugsmonat einmal 24 Stunden am Wochenende;
+- c) im 5. und 6. Monat: je 6 Stunden oder pro Vollzugsmonat einmal 24 Stunden am Wochenende;
+- d) ab 7. Monat: je 8 Stunden oder pro Vollzugsmonat einmal 36 Stunden am Wochenende.
+
+<sup>3</sup> Im Vollzug der elektronischen Überwachung anstelle eines Arbeitsexternats oder eines Arbeits- und Wohnexternats gemäss § 31a Abs. 1 lit. b kann der verurteilten Person an arbeits- oder ausbildungsfreien Tagen bei Wohlverhalten im Vollzug folgende frei zur Verfügung stehende Zeit eingeräumt werden:
+
+- a) im 1. und 2. Monat: je 6 Stunden oder pro Vollzugsmonat einmal 24 Stunden am Wochenende;
+- b) im 3. und 4. Monat: je 8 Stunden oder pro Vollzugsmonat einmal 36 Stunden am Wochenende;
+- c) ab 5. Monat: je 10 Stunden oder pro Vollzugsmonat einmal 36 Stunden am Wochenende.
+
+<sup>4</sup> Geht die verurteilte Person an Samstagen oder Sonntagen einer Arbeit nach, kann die ausserhalb der Wohnung zur freien Verfügung stehende Zeit auf andere Wochentage gelegt werden.
+
+###### § 31f \* 6. Pflichten der verurteilten Person
+
+<sup>1</sup> Die verurteilte Person hat das Vollzugsprogramm und die Weisungen der Vollzugsbehörde strikt einzuhalten und der Vollzugsbehörde insbesondere das jederzeitige Zutrittsrecht zur Wohnung zu gewähren.
+
+<sup>2</sup> Erkennt die verurteilte Person, dass sie das Vollzugsprogramm nicht wird einhalten können, hat sie dies der Vollzugsbehörde unverzüglich und vorgängig mitzuteilen.
+
+<sup>3</sup> Sie teilt der Vollzugsbehörde zudem unverzüglich jede im Verlauf des Vollzugs der elektronischen Überwachung eintretende Veränderung beim Arbeitsverhältnis, bei der Ausbildungsmöglichkeit oder der Beschäftigung mit.
+
+###### § 31g \* 7. Haftung und Versicherung
+
+<sup>1</sup> Die verurteilte Person haftet für alle schuldhaft verursachten Schäden an den technischen Kontrolleinrichtungen für die elektronische Überwachung. Sie hat eine entsprechende Privathaftpflichtversicherung nachzuweisen. Die Vollzugsbehörde kann zudem die Leistung eines angemessenen Kostendepots verfügen. Die Einleitung eines Strafverfahrens bleibt vorbehalten.
+
+<sup>2</sup> Die verurteilte Person hat für die Dauer des Vollzugs der elektronischen Überwachung selber für einen ausreichenden Versicherungsschutz zu sorgen. Der Kanton übernimmt keine Haftung im Falle eines ungenügenden Versicherungsschutzes.
+
+###### § 31h \* 8. Abbruch und Vollzug der Reststrafe
+
+<sup>1</sup> Die Vollzugsbehörde bricht den Vollzug der elektronischen Überwachung ab, wenn die verurteilte Person auf diese Vollzugsform verzichtet, die Bewilligungsvoraussetzungen nicht mehr erfüllt oder trotz Mahnung
+
+- a) ihre Pflichten gemäss Bewilligung oder Vollzugsplan nicht einhält, oder
+- b) die Behandlungsgebühr nicht oder die Vollzugskosten wiederholt nicht fristgerecht bezahlt.
+
+<sup>2</sup> Bei leichtem Verschulden kann auf den Abbruch verzichtet und stattdessen die der verurteilten Person eingeräumte freie Zeit eingeschränkt werden.
+
+<sup>3</sup> Die Vollzugsbehörde kann den Vollzug der elektronischen Überwachung bei schweren oder wiederholten leichten Verstössen ohne vorherige Mahnung abbrechen, insbesondere wenn die verurteilte Person
+
+- a) die Zeit ausserhalb der Unterkunft missbraucht;
+- b) Drogen besitzt, konsumiert oder weitergibt;
+- c) gegen Auflagen, namentlich Absolvieren einer Therapie oder Alkoholabstinenz, verstösst; oder
+- d) die Überwachungsgeräte manipuliert oder zu manipulieren versucht.
+
+<sup>4</sup> Die Vollzugsbehörde kann den Vollzug der elektronischen Überwachung ohne vorherige Mahnung unterbrechen oder abbrechen, wenn gegen die verurteilte Person eine neue Strafuntersuchung eingeleitet wird.
+
+<sup>5</sup> Die nach dem Abbruch verbleibende Reststrafe wird in Halbgefangenschaft oder im Normalvollzug vollzogen.
+
+###### § 31i \* 9. Beendigung
+
+<sup>1</sup> Der Vollzug ist beendet
+
+- a) mit der vollständigen Strafverbüssung, oder
+- b) nach Ablauf der Probezeit bei einer bedingten Entlassung.
+
+## 5<sup>bis</sup>.1. … \*
+
+## 5.3. Tageweiser Vollzug bei Jugendlichen \*
 
 ###### § 32 1. Anwendungsbereich
 
-<sup>1</sup> Freiheitsstrafen bis zu vier Wochen können tageweise vollzogen werden. \*
+<sup>1</sup> Freiheitsentzüge bis zu einem Monat können tageweise vollzogen werden. \*
 
 <sup>2</sup> Massgeblich ist die von der urteilenden Behörde ausgesprochene Strafdauer ohne Abzug von Untersuchungshaft oder bereits erstandenen Teilstrafen. Beim gemeinsamen Vollzug mehrerer Strafen wird auf die Gesamtdauer abgestellt.
 
@@ -294,46 +419,54 @@ beschliesst:
 
 <sup>3</sup> Wird das Gesuch abgelehnt, ordnet die Vollzugsbehörde die Strafverbüssung im Normalvollzug an, wenn die Voraussetzungen für die Halbgefangenschaft nicht erfüllt sind.
 
-###### § 37 6. Widerruf und Vollzug der Reststrafe
+###### § 37 6. Abbruch und Vollzug der Reststrafe \*
 
-<sup>1</sup> Die Vollzugsbehörde widerruft die Bewilligung des tageweisen Vollzugs, wenn \*
+<sup>1</sup> Die Vollzugsbehörde bricht den tageweisen Vollzug ab, wenn \*
 
 - a) die verurteilte Person im Zeitpunkt des Strafantritts den Vorschuss an die Vollzugskosten und die Behandlungsgebühr noch nicht bezahlt hat, oder
 - b) die Voraussetzungen für den besonderen Vollzug weggefallen sind, oder
 - c) die verurteilte Person die Vollzugsbedingungen, insbesondere die verfügten Antrittszeiten, nicht einhält oder unter Einfluss von Alkohol oder Betäubungsmitteln einrückt, oder
 - d) die inhaftierte Person sich in der Vollzugsanstalt nicht wohl verhält.
 
-<sup>2</sup> Im Falle des Widerrufs ordnet die Vollzugsbehörde die Verbüssung der Freiheitsstrafe oder der Restfreiheitsstrafe im Normalvollzug an. \*
+<sup>2</sup> Im Falle des Abbruchs ordnet die Vollzugsbehörde die Verbüssung des Freiheitsentzugs oder des Restfreiheitsentzugs im Normalvollzug an, wenn die Voraussetzungen für die Halbgefangenschaft nicht erfüllt sind. \*
 
 ###### § 38 7. Beendigung
 
-<sup>1</sup> Der Vollzug ist beendet mit der vollständigen Strafverbüssung.
+<sup>1</sup> Der Vollzug ist beendet \*
+
+- a) \* mit der vollständigen Strafverbüssung, oder
+- b) \* nach Ablauf der Probezeit bei einer bedingten Entlassung.
 
 <sup>2</sup> Die Vollzugsanstalt teilt der Vollzugsbehörde die Entlassung der verurteilten Person schriftlich mit. \*
 
-## 5<sup>bis</sup>.2. Halbgefangenschaft \*
+## 5<sup>bis</sup>.2. … \*
+
+## 5.4. Halbgefangenschaft \*
 
 ###### § 39 1. Anwendungsbereich
 
-<sup>1</sup> Freiheitsstrafen bis zu einem Jahr und Sicherheitshaft gemäss Art. 66 Abs. 2 StGB können so vollzogen werden, dass die verurteilte Person ihrer bisherigen Arbeit oder Ausbildung nachgeht, jedoch die Ruhe- und Freizeit in der Vollzugsanstalt verbringt. \*
+<sup>1</sup> Freiheitsstrafen und Ersatzfreiheitsstrafen von nicht mehr als 12 Monaten und nach Anrechnung der Untersuchungshaft verbleibende Reststrafen von nicht mehr als sechs Monaten sowie Sicherheitshaft gemäss Art. 66 Abs. 2 StGB können so vollzogen werden, dass die verurteilte Person ihrer bisherigen Arbeit, Ausbildung oder Beschäftigung nachgeht, jedoch die Ruhe- und Freizeit in der Vollzugsanstalt verbringt. \*
 
-<sup>2</sup> Bei Freiheitsstrafen zwischen sechs Monaten und einem Jahr ist die von der urteilenden Behörde ausgesprochene Strafdauer massgeblich ohne Abzug von Untersuchungshaft oder bereits erstandenen Teilstrafen. Beim gemeinsamen Vollzug mehrerer Strafen wird auf die Gesamtdauer abgestellt. \*
+<sup>2</sup> Bei teilbedingten Freiheitsstrafen ist der unbedingte Teil massgeblich. \*
 
-<sup>3</sup> Bei Freiheitsstrafen von weniger als sechs Monaten oder bei nach Anrechnung der Untersuchungshaft verbleibenden Reststrafen von weniger als sechs Monaten ist die tatsächlich zu vollziehende Strafe beziehungsweise Reststrafe massgeblich. Beim gemeinsamen Vollzug mehrerer Strafen wird auf die Gesamtdauer abgestellt. \*
+<sup>3</sup> Beim gemeinsamen Vollzug mehrerer Strafen wird auf die Gesamtdauer abgestellt. \*
 
 ###### § 40 2. Voraussetzungen
 
-<sup>1</sup> Der Vollzug in Form der Halbgefangenschaft ist anzuordnen, wenn
+<sup>1</sup> Die Gewährung der Halbgefangenschaft setzt insbesondere voraus, dass die verurteilte Person ein Aufenthaltsrecht in der Schweiz hat und gegen sie keine Landesverweisung gemäss Art. 66a und Art. 66a<sup>bis</sup> StGB ausgesprochen worden ist. \*
 
-- a) \* keine Flucht- oder Fortsetzungsgefahr besteht, und
-- b) \* die verurteilte Person innert der von der Vollzugsbehörde gesetzten Frist nachweist, dass sie für die Dauer der Halbgefangenschaft ihre bisherige Arbeit oder Ausbildung mit einem Beschäftigungsgrad von mindestens 50 % fortsetzen kann.
+- a) \* …
+- b) \* …
 - c) \* …
 
 ###### § 41 3. Vollzugsmodalitäten
 
 <sup>1</sup> Soweit diese Verordnung nichts anderes bestimmt, gelten für den Vollzug der Halbgefangenschaft die Vorschriften über den Normalvollzug.
 
-<sup>2</sup> Bei Wohlverhalten am Arbeitsplatz und in der Vollzugsanstalt kann die Vollzugsbehörde ab dem dritten Vollzugsmonat stundenweise Freizeit ausserhalb der Vollzugsanstalt gewähren. \*
+<sup>2</sup> Bei Wohlverhalten am Arbeitsplatz und in der Vollzugsanstalt kann die Vollzugsbehörde ab dem dritten Vollzugsmonat wie folgt stundenweise Freizeit ausserhalb der Vollzugsanstalt gewähren: \*
+
+- a) \* bis und mit 6. Monat: je einen Ausgang von 5 Stunden und einen Beziehungsurlaub von 24 Stunden pro Vollzugsmonat;
+- b) \* ab 7. Monat: je einen Ausgang von 5 Stunden und einen Beziehungsurlaub von 36 Stunden pro Vollzugsmonat.
 
 <sup>3</sup> Die Versicherung gegen Unfälle auf dem Arbeitsweg und am Arbeitsort ist Sache der verurteilten Person.
 
@@ -341,28 +474,30 @@ beschliesst:
 
 ###### § 42 4. Anrechnung an die Vollzugsdauer
 
-<sup>1</sup> Die Vollzugswoche besteht aus fünf Arbeitstagen und zwei in der Vollzugsanstalt zu verbringenden Ruhetagen.
+<sup>1</sup> Die verurteilte Person hat wenigstens einen Tag pro Woche in der Vollzugseinrichtung zu verbringen. \*
 
 <sup>2</sup> Jede in der Vollzugsanstalt verbrachte Nacht gilt als ein Tag Freiheitsentzug.
 
-###### § 43 \* 5. Abklärung der Voraussetzungen
+###### § 43 \* 5. Gesuch und Entscheid \*
 
-<sup>1</sup> Die verurteilte Person hat die Belege für die Fortsetzung der Arbeit oder Ausbildung innerhalb von 20 Tagen nach der Ankündigung des Strafvollzugs beziehungsweise bei Ersatzfreiheitsstrafen spätestens bei Antritt des Vollzugs der Vollzugsbehörde einzureichen. \*
+<sup>1</sup> Das Gesuch, die Strafe in Halbgefangenschaft zu verbüssen, ist zusammen mit den Belegen für die Fortsetzung der Arbeit, Ausbildung oder Beschäftigung innerhalb von 20 Tagen nach der Ankündigung des Strafvollzugs beziehungsweise bei Ersatzfreiheitsstrafen spätestens bei Antritt des Vollzugs der Vollzugsbehörde einzureichen. \*
 
-<sup>2</sup> Die Vollzugsbehörde entscheidet schriftlich über den Vollzug in der Form der Halbgefangenschaft und legt die Vollzugsmodalitäten sowie den zu zahlenden Vollzugskostenvorschuss fest.
+<sup>2</sup> Die Vollzugsbehörde entscheidet schriftlich über den Vollzug in der Form der Halbgefangenschaft und legt die Vollzugsmodalitäten sowie den zu zahlenden Vollzugskostenvorschuss und die Behandlungsgebühr fest. \*
 
 <sup>3</sup> Wird der Vollzug in der Form der Halbgefangenschaft abgelehnt, ordnet die Vollzugsbehörde die Strafverbüssung im Normalvollzug an.
 
-###### § 44 6. Widerruf und Vollzug der Reststrafe
+###### § 44 6. Abbruch und Vollzug der Reststrafe \*
 
-<sup>1</sup> Die Vollzugsbehörde widerruft den Vollzug in der Form der Halbgefangenschaft, wenn \*
+<sup>1</sup> Die Vollzugsbehörde bricht den Vollzug in der Form der Halbgefangenschaft ab, wenn \*
 
-- a) \* die verurteilte Person im Zeitpunkt des Strafantritts den Vorschuss an die Vollzugskosten noch nicht bezahlt hat, oder
+- a) \* die verurteilte Person im Zeitpunkt des Strafantritts den Vorschuss an die Vollzugskosten oder die Behandlungsgebühr noch nicht bezahlt hat, oder
 - b) die Voraussetzungen für den besonderen Vollzug weggefallen sind, oder
-- c) die verurteilte Person die Vollzugsbedingungen, insbesondere die verfügten Antrittszeiten, nicht einhält oder unter Einfluss von Alkohol oder Betäubungsmitteln einrückt, oder
-- d) inhaftierte Person sich in der Vollzugsanstalt nicht wohl verhält.
+- c) \* die verurteilte Person trotz Mahnung die Vollzugsbedingungen, insbesondere die verfügten Antrittszeiten, nicht einhält oder unter Einfluss von Alkohol oder Betäubungsmitteln einrückt, oder
+- d) \* die inhaftierte Person sich trotz Mahnung in der Vollzugsanstalt nicht wohl verhält.
 
-<sup>2</sup> Im Falle des Widerrufs ordnet die Vollzugsbehörde die Verbüssung der Freiheitsstrafe oder der Restfreiheitsstrafe im Normalvollzug an.
+<sup>1<sup>bis</sup></sup> Die Vollzugsbehörde kann den Vollzug der Halbgefangenschaft ohne vorherige Mahnung unterbrechen oder abbrechen, wenn gegen die verurteilte Person eine neue Strafuntersuchung eingeleitet wird. \*
+
+<sup>2</sup> Im Falle des Abbruchs ordnet die Vollzugsbehörde die Verbüssung der Freiheitsstrafe oder der Restfreiheitsstrafe im Normalvollzug an. \*
 
 ###### § 45 7. Beendigung
 
@@ -373,7 +508,9 @@ beschliesst:
 
 <sup>2</sup> Die Vollzugsanstalt teilt der Vollzugsbehörde die Entlassung der verurteilten Person schriftlich mit.
 
-## 5<sup>bis</sup>.3. Normalvollzug \*
+## 5<sup>bis</sup>.3. … \*
+
+## 5.5. Normalvollzug \*
 
 ###### § 46 1. Anwendungsbereich und Vollzugsanstalt
 
@@ -402,7 +539,9 @@ beschliesst:
 
 <sup>2</sup> Die Vollzugsanstalt teilt der Vollzugsbehörde die Entlassung und den neuen Aufenthaltsort der entlassenen Person schriftlich mit.
 
-## 5<sup>bis</sup>.4. Arbeitsexternat und Wohnexternat \*
+## 5<sup>bis</sup>.4. … \*
+
+## 5.6. Arbeitsexternat und Wohnexternat \*
 
 ###### § 49 \* 1. Anwendungsbereich und Vollzugsanstalt
 
@@ -418,17 +557,17 @@ beschliesst:
 - d) \* anzunehmen ist, dass im weiteren Vollzugsverlauf die Voraussetzungen für eine bedingte Entlassung erfüllt werden, und
 - e) \* die verurteilte Person eine feste Arbeits- oder Ausbildungsstelle in Aussicht hat oder die Hausarbeit und Kinderbetreuung übernimmt.
 
-###### § 51 3. Widerruf
+###### § 51 3. Abbruch \*
 
-<sup>1</sup> Die Vollzugsbehörde widerruft die Bewilligung der Versetzung in das Arbeits- und Wohnexternat, wenn \*
+<sup>1</sup> Die Vollzugsbehörde bricht das Arbeits- und Wohnexternat ab, wenn \*
 
 - a) \* die Voraussetzungen für das Arbeits- und Wohnexternat nicht mehr erfüllt sind, oder
 - b) \* die verurteilte Person die Anstaltsordnung grob verletzt.
 - c) \* …
 
-<sup>2</sup> Im Falle des Widerrufs ordnet die Vollzugsbehörde die Rückversetzung in den Normalvollzug an.
+<sup>2</sup> Im Falle des Abbruchs ordnet die Vollzugsbehörde die Rückversetzung in den Normalvollzug an. \*
 
-<sup>3</sup> Die Vollzugsanstalt beziehungsweise das Wohnheim meldet der Vollzugsbehörde, wenn Widerrufsgründe vorliegen. \*
+<sup>3</sup> Die Vollzugsanstalt beziehungsweise das Wohnheim meldet der Vollzugsbehörde, wenn Abbruchgründe vorliegen. \*
 
 ###### § 52 4. Beendigung
 
@@ -540,9 +679,9 @@ beschliesst:
 
 <sup>1</sup> Beim Vollzug der Freiheitsstrafen und Massnahmen sind die geschlechtsspezifischen Anliegen und Bedürfnisse der Gefangenen zu berücksichtigen. \*
 
-<sup>2</sup> Das Vollzugspersonal und die Gefangenen begegnen einander mit Anstand und Respekt.
+<sup>2</sup> Das Personal und die Gefangenen begegnen einander mit Anstand und Respekt. \*
 
-<sup>3</sup> Die Gefangenen haben die Vorschriften der Anstaltsreglemente zu beachten und den Anweisungen des Vollzugspersonals Folge zu leisten. Private oder rechtsgeschäftliche Beziehungen zwischen den Gefangenen und dem Vollzugspersonal sind verboten.
+<sup>3</sup> Die Gefangenen haben die Vorschriften der Anstaltsreglemente zu beachten und den Anweisungen des Personals Folge zu leisten. Private oder rechtsgeschäftliche Beziehungen zwischen den Gefangenen und dem Personal sind verboten. \*
 
 ###### § 64 3. Eintritt
 
@@ -552,7 +691,7 @@ beschliesst:
 
 <sup>2</sup> Die nicht polizeilich zugeführten Eintretenden haben sich mit einem amtlichen Ausweispapier mit Lichtbild über ihre Identität auszuweisen. Über alle Neueintritte sind ein Protokoll mit Signalement sowie ein Verzeichnis über die abgenommenen und abgegebenen Effekten zu erstellen. \*
 
-<sup>3</sup> Das Vollzugspersonal klärt die Eintretenden über ihre Rechte und Pflichten auf und gibt ihnen auf Wunsch ein Exemplar der Hausordnung ab.
+<sup>3</sup> Das Personal klärt die Eintretenden über ihre Rechte und Pflichten auf und gibt ihnen auf Wunsch ein Exemplar der Hausordnung ab. \*
 
 <sup>4</sup> Die Vollzugsanstalt trifft die im Interesse der Gefangenen erforderlichen fürsorgerischen Vorkehrungen.
 
@@ -638,12 +777,12 @@ beschliesst:
 
 <sup>2</sup> Als Disziplinartatbestände gelten insbesondere:
 
-- a) Gewalt, Drohung oder Beschimpfung gegen Vollzugspersonal, Mitgefangene oder andere Personen;
-- b) Flucht und Fluchtversuch;
+- a) \* Gewalt, Drohung oder Beschimpfung gegen Personal, Mitgefangene oder andere Personen;
+- b) \* Entweichung, Flucht und Versuche dazu;
 - c) Schmuggel und Besitz verbotener Gegenstände;
-- d) Alkohol- und Drogentatbestände, die Verweigerung der Blut- und Urinproben ist einem Verstoss gleichgesetzt;
-- e) Beschädigung und Aneignung von Anstaltseigentum;
-- f) Ungehorsam gegen Anordnungen des Vollzugspersonals.
+- d) \* Alkohol- und Drogentatbestände, wobei die Verweigerung der Blut- und Urinproben und Atemlufttests einem Verstoss gleichgesetzt ist;
+- e) \* Beschädigung und Aneignung von fremdem Eigentum;
+- f) \* Ungehorsam gegen Anordnungen des Personals.
 
 ###### § 74 b) Sanktionen
 
@@ -656,7 +795,7 @@ beschliesst:
 - d) Einschliessung auf der Wohnzelle;
 - e) bedingter oder unbedingter Arrest.
 
-<sup>2</sup> Gefangene können mit Arreststrafen von höchstens 20 Tagen, Insassen des Jugendheims Aarburg und anderer anerkannter Einrichtungen des Jugendstraf- und -massnahmenvollzugs mit Arreststrafen von höchstens 7 Tagen bestraft werden. Aus Sicherheitsgründen oder bei Verdunklungsgefahr kann bereits vor Erlass der Disziplinarverfügung Sicherheitshaft von höchstens 24 Stunden angeordnet werden. \*
+<sup>2</sup> Gefangene können mit Arreststrafen von höchstens 20 Tagen, Insassen anerkannter Einrichtungen des Jugendstraf- und -massnahmenvollzugs mit Arreststrafen von höchstens 7 Tagen bestraft werden. Aus Sicherheitsgründen oder bei Verdunklungsgefahr kann bereits vor Erlass der Disziplinarverfügung Sicherheitshaft von höchstens 24 Stunden angeordnet werden. \*
 
 <sup>3</sup> Mit der Verhängung einer Arreststrafe können auch der Entzug, die Verweigerung oder die Einschränkung von Vergünstigungen für eine bestimmte Zeit sowie die Verfügungsbeschränkung über das Arbeitsentgelt oder die Ausbildungsvergütung verbunden werden. \*
 
@@ -664,9 +803,9 @@ beschliesst:
 
 ###### § 75 c) Zuständigkeiten
 
-<sup>1</sup> Die Disziplinargewalt gegenüber Gefangenen in den Bezirksgefängnissen obliegt dem Amt für Justizvollzug. \*
+<sup>1</sup> Die Disziplinargewalt gegenüber Gefangenen in den Bezirksgefängnissen obliegt der Leiterin oder dem Leiter sowie deren oder dessen Stellvertretung. \*
 
-<sup>2</sup> Gefangene in der Justizvollzugsanstalt Lenzburg und Insassen des Jugendheims Aarburg sowie anderer anerkannter Einrichtungen des Jugendstraf- und -massnahmenvollzugs unterliegen der Disziplinargewalt der Direktorin oder des Direktors. Sie oder er kann die Disziplinargewalt an Mitarbeitende delegieren. Von der Delegation ausgenommen ist die Arreststrafe. \*
+<sup>2</sup> Insassen anerkannter Einrichtungen des Jugendstraf- und -massnahmenvollzugs unterliegen der Disziplinargewalt der Leiterin oder des Leiters sowie deren oder dessen Stellvertretung. Die Leiterin oder der Leiter kann die Disziplinargewalt an Mitarbeitende delegieren. Von der Delegation ausgenommen ist die Verfügung von Arrest oder Sicherungsmassnahmen. \*
 
 <sup>3</sup> Insassen anderer Vollzugsanstalten unterliegen der Disziplinargewalt der jeweiligen Anstaltsleitung.
 
@@ -676,9 +815,15 @@ beschliesst:
 
 <sup>1</sup> Vor der Anordnung einer Disziplinierung ist die betroffene Person anzuhören.
 
-<sup>2</sup> Disziplinarverfügungen können innert drei Tagen seit deren Eröffnung mit schriftlicher Beschwerde beim Departement Volkswirtschaft und Inneres oder, wenn sie von der Direktorin oder dem Direktor einer anderen anerkannten Einrichtung des Jugendstraf- und -massnahmenvollzugs erlassen werden, beim Departement Bildung, Kultur und Sport angefochten werden. Die Frist ist gewahrt, wenn die Beschwerde innert drei Tagen dem Vollzugspersonal übergeben wird. Im Übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes. \*
+<sup>2</sup> Disziplinarverfügungen können innert drei Tagen seit deren Eröffnung mit schriftlicher Beschwerde beim Amt für Justizvollzug oder, wenn sie von der Leiterin oder dem Leiter einer anerkannten Einrichtung des Jugendstraf- und -massnahmenvollzugs erlassen werden, beim Departement Bildung, Kultur und Sport angefochten werden. Die Frist ist gewahrt, wenn die Beschwerde innert drei Tagen dem Personal übergeben wird. Im Übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes. \*
 
-<sup>3</sup> Beschwerdeentscheide des Departements Volkswirtschaft und Inneres können innert 30 Tagen seit Eröffnung mit Verwaltungsgerichtsbeschwerde angefochten werden. \*
+<sup>3</sup> Beschwerdeentscheide des Amts für Justizvollzug können innert 30 Tagen seit Eröffnung mit Verwaltungsgerichtsbeschwerde angefochten werden. \*
+
+###### § 76a \* e) Justizvollzugsanstalt Lenzburg und Jugendheim Aarburg
+
+<sup>1</sup> Das Disziplinarwesen für Gefangene der Justizvollzugsanstalt Lenzburg richtet sich nach der Verordnung über die Organisation der Justizvollzugsanstalt Lenzburg[^8].
+
+<sup>2</sup> Das Disziplinarwesen für Insassen des Jugendheims Aarburg richtet sich nach der Verordnung über die Organisation des Jugendheims Aarburg[^9].
 
 ###### § 77 11. Austritt
 
@@ -746,7 +891,7 @@ beschliesst:
 
 <sup>1</sup> Die Betreuung kann auf Antrag der inhaftierten Person durch die Verfahrensleitung, die Vollzugsbehörde oder die Vollzugsanstalt angeordnet werden. \*
 
-<sup>2</sup> Die durchgehende soziale Betreuung wird sichergestellt durch die Seelsorge, das Vollzugspersonal und die Sozialdienste der Vollzugsanstalten sowie durch Private, die durch das Departement Volkswirtschaft und Inneres bezeichnet werden. \*
+<sup>2</sup> Die durchgehende soziale Betreuung wird sichergestellt durch die Seelsorge, das Personal und die Sozialdienste der Vollzugsanstalten sowie durch Private, die durch das Departement Volkswirtschaft und Inneres bezeichnet werden. \*
 
 # 10. Geldstrafen, Bussen und andere Massnahmen \*
 
@@ -757,6 +902,8 @@ beschliesst:
 <sup>2</sup> Die durch die Staatsanwaltschaft mit Strafbefehlen ausgefällten Geldstrafen, Bussen und Kosten werden durch deren Amtskassen oder, nach Überweisung zum Vollzug der Ersatzfreiheitsstrafen, durch das Departement Volkswirtschaft und Inneres eingezogen. Hierfür sind die rechtskräftigen Strafbefehle weiterzuleiten. \*
 
 <sup>3</sup> Die durch die Gemeinderäte ausgefällten Bussen und Kosten werden durch die Gemeindekassen eingezogen.
+
+<sup>4</sup> Die Kassen der Gerichte, der Staatsanwaltschaft und der Gemeinden leiten Gesuche um Strafverbüssung in der Form der gemeinnützigen Arbeit zum Entscheid und Vollzug an das Amt für Justizvollzug respektive an die Jugendanwaltschaft weiter. \*
 
 ###### § 89 \* 2. Andere Massnahmen a) Tätigkeitsverbot \*
 
@@ -812,7 +959,7 @@ beschliesst:
 
 ###### § 96 1. Gebühren
 
-<sup>1</sup> Für die Behandlung eines Gesuchs um Gewährung des tageweisen Vollzugs und deren Widerruf werden nach Aufwand Gebühren von Fr. 50.– bis Fr. 250.– erhoben. \*
+<sup>1</sup> Für die Behandlung eines Gesuchs um Gewährung der gemeinnützigen Arbeit, der elektronischen Überwachung, des tageweisen Vollzugs oder der Halbgefangenschaft und für die Abbruchverfügungen werden nach Aufwand Gebühren von Fr. 50.– bis Fr. 250.– erhoben. \*
 
 <sup>2</sup> Auf begründetes Gesuch hin kann die Gebühr bis auf Fr. 20.– reduziert werden.
 
@@ -826,7 +973,7 @@ beschliesst:
 
 - a) die Verpflegung;
 - b) die medizinische Grundversorgung für Krankheiten und Unfälle während des Vollzugs, inklusive zahnärztlicher Schmerzbehandlungen;
-- c) die ordentliche Betreuung durch das Vollzugspersonal, die Seelsorge und Sozialdienste;
+- c) \* die ordentliche Betreuung durch das Personal, die Seelsorge und Sozialdienste;
 - d) die Kleidung bei Bedarf und Bedürftigkeit.
 
 <sup>3</sup> Die über die medizinische Grundversorgung hinausgehenden Kosten, insbesondere die Heilungskosten für Selbstschädigungen und im Zeitpunkt des Vollzugsantritts vorbestandenen Leiden sowie die Kosten für Spitalaufenthalte und für Zahnbehandlungen, sind grundsätzlich von der inhaftierten Person beziehungsweise vom unterstützungspflichtigen Gemeinwesen zu tragen.
@@ -843,11 +990,20 @@ beschliesst:
 
 <sup>4</sup> Der Kantonale Sozialdienst unterstützt das Departement Volkswirtschaft und Inneres bei der Ermittlung der finanziellen Verhältnisse. \*
 
-###### § 99 b) Gemeinnützige Arbeit und besondere Vollzugsformen \*
+###### § 99 b) Besondere Vollzugsformen \*
 
 <sup>1</sup> Die verurteilte Person trägt die persönlichen Aufwendungen zur Erbringung der gemeinnützigen Arbeit, namentlich die Auslagen für Arbeitskleidung, Arbeitsweg und Verpflegung.
 
-<sup>2</sup> An die Kosten des tageweisen Vollzugs oder des Vollzugs in der Form der Halbgefangenschaft hat die verurteilte Person einen pauschalen Kostenanteil von Fr. 30.– für jeden Vollzugstag zu leisten. Im Falle von kostenpflichtigen Jugendlichen kann der pauschale Kostenanteil auf Fr. 10.– für jeden Vollzugstag reduziert werden. \*
+<sup>1<sup>bis</sup></sup> Die verurteilte Person trägt die für den Vollzug der elektronischen Überwachung zusätzlich anfallenden Kosten für den Festnetztelefonanschluss oder für den Mobilfunkempfang selber. \*
+
+<sup>2</sup> Der von der verurteilten Person zu tragende pauschale Kostenanteil pro Vollzugstag beträgt bei \*
+
+- a) \* tageweisem Vollzug
+- b) \* Halbgefangenschaft
+
+<sup>2<sup>bis</sup></sup> Auf begründetes Gesuch hin kann der pauschale Kostenanteil bis auf die Hälfte reduziert werden. \*
+
+<sup>2<sup>ter</sup></sup> Den Kostenanteil beim Arbeitsexternat und Arbeits- und Wohnexternat legt die Vollzugsbehörde nach der wirtschaftlichen Leistungsfähigkeit der verurteilten Person fest. Bei schlechter wirtschaftlicher Leistungsfähigkeit kann auf die Erhebung des Kostenanteils verzichtet werden. \*
 
 <sup>3</sup> Die festgelegte Kostenpauschale und die Behandlungsgebühr sind vor Strafantritt zu bezahlen.
 
@@ -865,7 +1021,7 @@ beschliesst:
 
 ###### § 102 Rechtsschutz
 
-<sup>1</sup> Gegen Verfügungen und Entscheide der Direktionen und Leitungen der Vollzugsanstalten betreffend den Straf- und Massnahmenvollzug kann Beschwerde beim Departement Volkswirtschaft und Inneres erhoben werden. \*
+<sup>1</sup> Gegen Verfügungen und Entscheide der Leitungen der Vollzugsanstalten betreffend den Straf- und Massnahmenvollzug kann Beschwerde beim Departement Volkswirtschaft und Inneres erhoben werden. \*
 
 <sup>2</sup> Gegen Verfügungen und erstinstanzliche Entscheide des Departements Volkswirtschaft und Inneres kann, sofern sie nicht die Kostentragung oder die Entlassung aus dem Straf- und Massnahmenvollzug betreffen, Beschwerde beim Regierungsrat erhoben werden. \*
 
@@ -877,13 +1033,13 @@ beschliesst:
 
 <sup>6</sup> Folgende Entscheide der Vollzugsbehörde sind endgültig: \*
 
-- a) Vollzug der Ersatzfreiheitsstrafe bei Nichtbezahlung der Geldstrafe (Art. 36 Abs. 1 StGB);
-- b) Abbruch des Vollzugs der gemeinnützigen Arbeit bei Nichtleistung der gemeinnützigen Arbeit (Art. 39 Abs. 1 StGB);
+- a) \* …
+- b) \* …
 - c) Verweigerung der bedingten Entlassung aus dem Massnahmenvollzug nach Ablauf der Regelhöchstdauer (Art. 59 Abs. 4 und Art. 60 Abs. 4 StGB);
 - d) Verweigerung der endgültigen Entlassung aus dem Massnahmenvollzug nach Ablauf der Probezeit (Art. 62 Abs. 4 StGB);
 - e) Verweigerung der Entlassung aus dem ambulanten Massnahmenvollzug nach Ablauf der Regelhöchstdauer (Art. 63 Abs. 4 StGB);
-- f) Verweigerung der endgültigen Entlassung aus der Verwahrung nach Ablauf der Probezeit (Art. 64a Abs. 2 StGB);
-- g) Vollzug der Ersatzfreiheitsstrafe bei Nichtbezahlung der Busse (Art. 106 Abs. 5 i.V.m. Art. 36 Abs. 1 StGB).
+- f) \* Verweigerung der endgültigen Entlassung aus der Verwahrung nach Ablauf der Probezeit (Art. 64a Abs. 2 StGB).
+- g) \* …
 
 # 14. Übergangs- und Schlussbestimmungen
 
@@ -899,13 +1055,13 @@ beschliesst:
 
 <sup>1</sup> Mit Inkrafttreten dieser Verordnung sind folgende Erlasse aufgehoben:
 
-- a) Verordnung über die Eintragung und die Bearbeitung der Strafregisterdaten vom 17. November 1999[^8];
-- b) Verordnung über den Vollzug von Strafen und Massnahmen (Strafvollzugsordnung) vom 23. Januar 1964[^9];
-- c) Verordnung über den Vollzug kurzer Freiheitsstrafen vom 23. November 1981[^10];
-- d) Verordnung über die Erhebung von Gebühren für die Gewährung besonderer Vollzugsformen bei kurzen Freiheitsstrafen vom 16. Mai 2001[^11];
-- e) Verordnung über den Vollzug von kurzen Freiheitsstrafen in der Form der gemeinnützigen Arbeit vom 20. Dezember 1995[^12];
-- f) Verordnung über die Schutzaufsicht vom 11. August 1999[^13];
-- g) Verordnung über die Bezirksgefängnisse vom 7. Juli 1961[^14].
+- a) Verordnung über die Eintragung und die Bearbeitung der Strafregisterdaten vom 17. November 1999[^10];
+- b) Verordnung über den Vollzug von Strafen und Massnahmen (Strafvollzugsordnung) vom 23. Januar 1964[^11];
+- c) Verordnung über den Vollzug kurzer Freiheitsstrafen vom 23. November 1981[^12];
+- d) Verordnung über die Erhebung von Gebühren für die Gewährung besonderer Vollzugsformen bei kurzen Freiheitsstrafen vom 16. Mai 2001[^13];
+- e) Verordnung über den Vollzug von kurzen Freiheitsstrafen in der Form der gemeinnützigen Arbeit vom 20. Dezember 1995[^14];
+- f) Verordnung über die Schutzaufsicht vom 11. August 1999[^15];
+- g) Verordnung über die Bezirksgefängnisse vom 7. Juli 1961[^16].
 
 ###### § 105 Inkrafttreten und Publikation
 
@@ -1168,6 +1324,117 @@ Pfirter
 | 09.03.2016 | 01.10.2016 | § 91a | eingefügt | 2016/5-02 |
 | 02.11.2016 | 01.01.2017 | § 20 Abs. 2 | geändert | 2016/7-36 |
 | 02.11.2016 | 01.01.2017 | § 67 Abs. 1 | geändert | 2016/7-36 |
+| 25.10.2017 | 01.01.2018 | § 12 Abs. 2 | aufgehoben | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 13 Abs. 2 | aufgehoben | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 13 Abs. 3 | aufgehoben | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 14 Abs. 2 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 17 Abs. 1 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 17 Abs. 2 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 19 Abs. 3 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 20 Abs. 3 | aufgehoben | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 20 Abs. 4 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | Titel 5. | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | Titel 5.1.<sup>bis</sup> | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 24 Abs. 1<sup>bis</sup> | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 25a | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 27 | Titel geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 27 Abs. 1 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 27 Abs. 2 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 27 Abs. 3 | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 30 | Titel geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 30 Abs. 1 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 30 Abs. 1, lit. c) | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 30 Abs. 1, lit. e) | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 30 Abs. 1<sup>bis</sup> | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 30 Abs. 1<sup>ter</sup> | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 30 Abs. 2 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 30 Abs. 3 | aufgehoben | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 30 Abs. 4 | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 31 Abs. 1 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 31 Abs. 1, lit. a) | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 31 Abs. 1, lit. b) | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 31 Abs. 2 | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 31 Abs. 3 | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | Titel 5<sup>bis</sup>. | aufgehoben | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | Titel 5.2. | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 31a | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 31b | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 31c | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 31d | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 31e | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 31f | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 31g | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 31h | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 31i | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | Titel 5<sup>bis</sup>.1. | aufgehoben | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | Titel 5.3. | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 32 Abs. 1 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 37 | Titel geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 37 Abs. 1 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 37 Abs. 2 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 38 Abs. 1 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 38 Abs. 1, lit. a) | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 38 Abs. 1, lit. b) | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | Titel 5<sup>bis</sup>.2. | aufgehoben | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | Titel 5.4. | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 39 Abs. 1 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 39 Abs. 2 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 39 Abs. 3 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 40 Abs. 1 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 40 Abs. 1, lit. a) | aufgehoben | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 40 Abs. 1, lit. b) | aufgehoben | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 41 Abs. 2 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 41 Abs. 2, lit. a) | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 41 Abs. 2, lit. b) | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 42 Abs. 1 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 43 | Titel geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 43 Abs. 1 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 43 Abs. 2 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 44 | Titel geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 44 Abs. 1 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 44 Abs. 1, lit. a) | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 44 Abs. 1, lit. c) | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 44 Abs. 1, lit. d) | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 44 Abs. 1<sup>bis</sup> | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 44 Abs. 2 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | Titel 5<sup>bis</sup>.3. | aufgehoben | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | Titel 5.5. | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | Titel 5<sup>bis</sup>.4. | aufgehoben | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | Titel 5.6. | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 51 | Titel geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 51 Abs. 1 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 51 Abs. 2 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 51 Abs. 3 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 63 Abs. 2 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 63 Abs. 3 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 64 Abs. 3 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 73 Abs. 2, lit. a) | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 73 Abs. 2, lit. b) | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 73 Abs. 2, lit. d) | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 73 Abs. 2, lit. e) | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 73 Abs. 2, lit. f) | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 74 Abs. 2 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 75 Abs. 1 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 75 Abs. 2 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 76 Abs. 2 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 76 Abs. 3 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 76a | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 87 Abs. 2 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 88 Abs. 4 | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 96 Abs. 1 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 97 Abs. 2, lit. c) | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 99 | Titel geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 99 Abs. 1<sup>bis</sup> | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 99 Abs. 2 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 99 Abs. 2, lit. a) | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 99 Abs. 2, lit. b) | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 99 Abs. 2<sup>bis</sup> | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 99 Abs. 2<sup>ter</sup> | eingefügt | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 102 Abs. 1 | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 102 Abs. 6, lit. a) | aufgehoben | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 102 Abs. 6, lit. b) | aufgehoben | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 102 Abs. 6, lit. f) | geändert | 2017/9-21 |
+| 25.10.2017 | 01.01.2018 | § 102 Abs. 6, lit. g) | aufgehoben | 2017/9-21 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1198,12 +1465,15 @@ Pfirter
 | § 11 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 361 |
 | § 12 | 23.06.2010 | 01.01.2011 | Titel geändert | 2010/5-12 |
 | § 12 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 12 Abs. 2 | 25.10.2017 | 01.01.2018 | aufgehoben | 2017/9-21 |
 | § 12 Abs. 2, lit. a) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 338 |
 | § 12 Abs. 2, lit. b) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 338 |
 | § 12 Abs. 2, lit. c) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 338 |
 | § 12 Abs. 3 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 13 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 338 |
+| § 13 Abs. 2 | 25.10.2017 | 01.01.2018 | aufgehoben | 2017/9-21 |
 | § 13 Abs. 3 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 338 |
+| § 13 Abs. 3 | 25.10.2017 | 01.01.2018 | aufgehoben | 2017/9-21 |
 | § 14 Abs. 1, lit. a) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 338 |
 | § 14 Abs. 1, lit. b) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 338 |
 | § 14 Abs. 1, lit. c) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 338 |
@@ -1211,6 +1481,7 @@ Pfirter
 | § 14 Abs. 1, lit. e) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 338 |
 | § 14 Abs. 1, lit. f) | 23.06.2010 | 01.01.2011 | aufgehoben | 2010/5-12 |
 | § 14 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 338 |
+| § 14 Abs. 2 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 14 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 361 |
 | § 14 Abs. 3 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 15 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 362 |
@@ -1220,88 +1491,165 @@ Pfirter
 | § 16 Abs. 2 | 29.10.2014 | 01.01.2015 | geändert | 2014/6-09 |
 | § 17 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 339 |
 | § 17 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 17 Abs. 1 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 17 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 362 |
+| § 17 Abs. 2 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 17 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 362 |
 | § 18 Abs. 1 | 23.06.2010 | 01.01.2011 | aufgehoben | 2010/5-12 |
 | § 18 Abs. 2 | 23.06.2010 | 01.01.2011 | aufgehoben | 2010/5-12 |
 | § 18 Abs. 3 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 19 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 19 Abs. 3 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 339 |
+| § 19 Abs. 3 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 20 Abs. 2 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-36 |
 | § 20 Abs. 3 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 339 |
+| § 20 Abs. 3 | 25.10.2017 | 01.01.2018 | aufgehoben | 2017/9-21 |
 | § 20 Abs. 4 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 20 Abs. 4 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 21 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 362 |
 | § 21 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 22 | 30.05.2012 | 01.01.2013 | aufgehoben | 2012/6-07 |
+| Titel 5. | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | Titel 5.1. | 22.11.2006 | 01.01.2007 | aufgehoben | 2006 S. 339 |
+| Titel 5.1.<sup>bis</sup> | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
 | § 23 | 22.11.2006 | 01.01.2007 | Titel geändert | 2006 S. 339 |
 | § 23 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 339 |
 | § 23 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 362 |
 | § 23 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 23 Abs. 3 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 339 |
 | § 24 Abs. 1 | 22.11.2006 | 01.01.2007 | aufgehoben | 2006 S. 339 |
+| § 24 Abs. 1<sup>bis</sup> | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
 | § 24 Abs. 2 | 22.11.2006 | 01.01.2007 | aufgehoben | 2006 S. 339 |
 | § 25 | 22.11.2006 | 01.01.2007 | aufgehoben | 2006 S. 340 |
+| § 25a | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
 | § 26 | 22.11.2006 | 01.01.2007 | Titel geändert | 2006 S. 340 |
 | § 26 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 340 |
 | § 26 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 340 |
 | § 26 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 27 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 340 |
+| § 27 | 25.10.2017 | 01.01.2018 | Titel geändert | 2017/9-21 |
 | § 27 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 27 Abs. 1 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 27 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 27 Abs. 2 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
+| § 27 Abs. 3 | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
 | § 28 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 363 |
 | § 28 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 28 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 30 | 22.11.2006 | 01.01.2007 | Titel geändert | 2006 S. 340 |
+| § 30 | 25.10.2017 | 01.01.2018 | Titel geändert | 2017/9-21 |
 | § 30 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 340 |
 | § 30 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 30 Abs. 1 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 30 Abs. 1, lit. b) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 340 |
 | § 30 Abs. 1, lit. c) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 340 |
+| § 30 Abs. 1, lit. c) | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 30 Abs. 1, lit. d) | 22.11.2006 | 01.01.2007 | aufgehoben | 2006 S. 340 |
+| § 30 Abs. 1, lit. e) | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
 | § 30 Abs. 1<sup>bis</sup> | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
+| § 30 Abs. 1<sup>bis</sup> | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
+| § 30 Abs. 1<sup>ter</sup> | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
 | § 30 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 340 |
 | § 30 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 30 Abs. 2 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 30 Abs. 3 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 340 |
 | § 30 Abs. 3 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 30 Abs. 3 | 25.10.2017 | 01.01.2018 | aufgehoben | 2017/9-21 |
+| § 30 Abs. 4 | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
 | § 31 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 340 |
 | § 31 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 31 Abs. 1 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
+| § 31 Abs. 1, lit. a) | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
+| § 31 Abs. 1, lit. b) | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
+| § 31 Abs. 2 | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
+| § 31 Abs. 3 | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
 | Titel 5<sup>bis</sup>. | 22.11.2006 | 01.01.2007 | eingefügt | 2006 S. 341 |
+| Titel 5<sup>bis</sup>. | 25.10.2017 | 01.01.2018 | aufgehoben | 2017/9-21 |
+| Titel 5.2. | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
+| § 31a | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
+| § 31b | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
+| § 31c | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
+| § 31d | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
+| § 31e | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
+| § 31f | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
+| § 31g | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
+| § 31h | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
+| § 31i | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
 | Titel 5<sup>bis</sup>.1. | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 341 |
+| Titel 5<sup>bis</sup>.1. | 25.10.2017 | 01.01.2018 | aufgehoben | 2017/9-21 |
+| Titel 5.3. | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
 | § 32 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 341 |
+| § 32 Abs. 1 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 34 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 341 |
 | § 34 Abs. 3 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 341 |
 | § 36 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 341 |
+| § 37 | 25.10.2017 | 01.01.2018 | Titel geändert | 2017/9-21 |
 | § 37 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 341 |
+| § 37 Abs. 1 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 37 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 341 |
+| § 37 Abs. 2 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
+| § 38 Abs. 1 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
+| § 38 Abs. 1, lit. a) | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
+| § 38 Abs. 1, lit. b) | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
 | § 38 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 341 |
 | Titel 5<sup>bis</sup>.2. | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 342 |
+| Titel 5<sup>bis</sup>.2. | 25.10.2017 | 01.01.2018 | aufgehoben | 2017/9-21 |
+| Titel 5.4. | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
 | § 39 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 342 |
+| § 39 Abs. 1 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 39 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 342 |
+| § 39 Abs. 2 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 39 Abs. 3 | 22.11.2006 | 01.01.2007 | eingefügt | 2006 S. 342 |
+| § 39 Abs. 3 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
+| § 40 Abs. 1 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 40 Abs. 1, lit. a) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 342 |
+| § 40 Abs. 1, lit. a) | 25.10.2017 | 01.01.2018 | aufgehoben | 2017/9-21 |
 | § 40 Abs. 1, lit. b) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 342 |
+| § 40 Abs. 1, lit. b) | 25.10.2017 | 01.01.2018 | aufgehoben | 2017/9-21 |
 | § 40 Abs. 1, lit. c) | 22.11.2006 | 01.01.2007 | aufgehoben | 2006 S. 342 |
 | § 41 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 41 Abs. 2 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
+| § 41 Abs. 2, lit. a) | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
+| § 41 Abs. 2, lit. b) | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
+| § 42 Abs. 1 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 43 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 342 |
+| § 43 | 25.10.2017 | 01.01.2018 | Titel geändert | 2017/9-21 |
 | § 43 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 43 Abs. 1 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
+| § 43 Abs. 2 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
+| § 44 | 25.10.2017 | 01.01.2018 | Titel geändert | 2017/9-21 |
 | § 44 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 343 |
+| § 44 Abs. 1 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 44 Abs. 1, lit. a) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 343 |
+| § 44 Abs. 1, lit. a) | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
+| § 44 Abs. 1, lit. c) | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
+| § 44 Abs. 1, lit. d) | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
+| § 44 Abs. 1<sup>bis</sup> | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
+| § 44 Abs. 2 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 45 Abs. 1, lit. a) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 343 |
 | Titel 5<sup>bis</sup>.3. | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 343 |
+| Titel 5<sup>bis</sup>.3. | 25.10.2017 | 01.01.2018 | aufgehoben | 2017/9-21 |
+| Titel 5.5. | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
 | § 46 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 343 |
 | § 47 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 47a | 22.11.2006 | 01.01.2007 | eingefügt | 2006 S. 343 |
 | § 48 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 343 |
 | Titel 5<sup>bis</sup>.4. | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 344 |
+| Titel 5<sup>bis</sup>.4. | 25.10.2017 | 01.01.2018 | aufgehoben | 2017/9-21 |
+| Titel 5.6. | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
 | § 49 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 344 |
 | § 50 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 344 |
 | § 50 Abs. 1, lit. d) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 344 |
 | § 50 Abs. 1, lit. e) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 344 |
+| § 51 | 25.10.2017 | 01.01.2018 | Titel geändert | 2017/9-21 |
 | § 51 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 344 |
+| § 51 Abs. 1 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 51 Abs. 1, lit. a) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 344 |
 | § 51 Abs. 1, lit. b) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 344 |
 | § 51 Abs. 1, lit. c) | 22.11.2006 | 01.01.2007 | aufgehoben | 2006 S. 344 |
+| § 51 Abs. 2 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 51 Abs. 3 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 344 |
+| § 51 Abs. 3 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 52 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 344 |
 | § 52 Abs. 1, lit. b) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 344 |
 | § 52 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 344 |
@@ -1323,9 +1671,12 @@ Pfirter
 | § 62 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 364 |
 | § 62 Abs. 3 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 347 |
 | § 63 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 347 |
+| § 63 Abs. 2 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
+| § 63 Abs. 3 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 64 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 64 Abs. 1<sup>bis</sup> | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
 | § 64 Abs. 2 | 02.05.2007 | 01.07.2007 | geändert | 2007 S. 63 |
+| § 64 Abs. 3 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 65 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 347 |
 | § 66 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 347 |
 | § 66 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
@@ -1339,18 +1690,29 @@ Pfirter
 | § 72a | 22.11.2006 | 01.01.2007 | eingefügt | 2006 S. 348 |
 | § 73 | 22.11.2006 | 01.01.2007 | Titel geändert | 2006 S. 348 |
 | § 73 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 348 |
+| § 73 Abs. 2, lit. a) | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
+| § 73 Abs. 2, lit. b) | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
+| § 73 Abs. 2, lit. d) | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
+| § 73 Abs. 2, lit. e) | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
+| § 73 Abs. 2, lit. f) | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 74 Abs. 1, lit. b) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 348 |
 | § 74 Abs. 1, lit. b) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 74 Abs. 1, lit. c) | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 348 |
 | § 74 Abs. 1, lit. c)<sup>bis</sup> | 22.11.2006 | 01.01.2007 | eingefügt | 2006 S. 348 |
 | § 74 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 74 Abs. 2 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 74 Abs. 3 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 348 |
 | § 74 Abs. 4 | 22.11.2006 | 01.01.2007 | eingefügt | 2006 S. 348 |
 | § 75 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 75 Abs. 1 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 75 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 75 Abs. 2 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 76 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 365 |
 | § 76 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 76 Abs. 2 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 76 Abs. 3 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 453 |
+| § 76 Abs. 3 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
+| § 76a | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
 | § 77 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | Titel 9. | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 349 |
 | Titel 9.1. | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 349 |
@@ -1365,12 +1727,14 @@ Pfirter
 | § 85 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 350 |
 | § 87 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 87 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 365 |
+| § 87 Abs. 2 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | Titel 10. | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 350 |
 | § 88 | 22.11.2006 | 01.01.2007 | Titel geändert | 2006 S. 350 |
 | § 88 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 350 |
 | § 88 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 88 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 350 |
 | § 88 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 88 Abs. 4 | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
 | § 89 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 351 |
 | § 89 | 29.10.2014 | 01.01.2015 | Titel geändert | 2014/6-09 |
 | § 89 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
@@ -1389,13 +1753,22 @@ Pfirter
 | § 94 Abs. 2 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 95 Abs. 2 | 22.11.2006 | 01.01.2007 | aufgehoben | 2006 S. 351 |
 | § 96 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 351 |
+| § 96 Abs. 1 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 97 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 97 Abs. 2, lit. c) | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 98 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 351 |
 | § 98 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 351 |
 | § 98 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 98 Abs. 4 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 366 |
 | § 99 | 22.11.2006 | 01.01.2007 | Titel geändert | 2006 S. 351 |
+| § 99 | 25.10.2017 | 01.01.2018 | Titel geändert | 2017/9-21 |
+| § 99 Abs. 1<sup>bis</sup> | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
 | § 99 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 351 |
+| § 99 Abs. 2 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
+| § 99 Abs. 2, lit. a) | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
+| § 99 Abs. 2, lit. b) | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
+| § 99 Abs. 2<sup>bis</sup> | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
+| § 99 Abs. 2<sup>ter</sup> | 25.10.2017 | 01.01.2018 | eingefügt | 2017/9-21 |
 | § 100 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 352 |
 | § 100 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 101 | 22.11.2006 | 01.01.2007 | Titel geändert | 2006 S. 352 |
@@ -1403,9 +1776,14 @@ Pfirter
 | § 101 Abs. 2 | 23.06.2010 | 01.01.2011 | aufgehoben | 2010/5-12 |
 | § 102 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 367 |
 | § 102 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 102 Abs. 1 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
 | § 102 Abs. 2 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 453 |
 | § 102 Abs. 3 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 453 |
 | § 102 Abs. 6 | 22.11.2006 | 01.01.2007 | eingefügt | 2006 S. 352 |
+| § 102 Abs. 6, lit. a) | 25.10.2017 | 01.01.2018 | aufgehoben | 2017/9-21 |
+| § 102 Abs. 6, lit. b) | 25.10.2017 | 01.01.2018 | aufgehoben | 2017/9-21 |
+| § 102 Abs. 6, lit. f) | 25.10.2017 | 01.01.2018 | geändert | 2017/9-21 |
+| § 102 Abs. 6, lit. g) | 25.10.2017 | 01.01.2018 | aufgehoben | 2017/9-21 |
 | § 103 Abs. 2 | 22.11.2006 | 01.01.2007 | eingefügt | 2006 S. 352 |
 | § 103 Abs. 3 | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
 
@@ -1416,10 +1794,12 @@ Pfirter
 [^5]: SAR 253.020
 [^6]: Dekret über die Begnadigung vom 17. März 1981 (SAR 253.710)
 [^7]: Dekret über die Jugendstrafrechtspflege (DJStP) vom 14. November 2006 (SAR 251.150)
-[^8]: AGS 1999 S. 377; 2000 S. 55
-[^9]: AGS Bd. 6 S. 6; 1999 S. 187; 2002 S. 408
-[^10]: AGS Bd. 10 S. 506; Bd. 11 S. 437; Bd. 12 S. 58; Bd. 13 S. 271; 1996 S. 378; 1998 S. 227
-[^11]: AGS 2001 S. 137
-[^12]: AGS 1996 S. 47; 1998 S. 229
-[^13]: AGS 1999 S. 185
-[^14]: AGS Bd. 5 S.188; Bd. 6 S. 302; Bd. 7 S. 449; Bd. 8 S. 322; Bd. 9 S. 103; Bd. 10 S. 265, 503; Bd. 13 S. 325; 1996 S. 379
+[^8]: SAR 253.331
+[^9]: SAR 253.371
+[^10]: AGS 1999 S. 377; 2000 S. 55
+[^11]: AGS Bd. 6 S. 6; 1999 S. 187; 2002 S. 408
+[^12]: AGS Bd. 10 S. 506; Bd. 11 S. 437; Bd. 12 S. 58; Bd. 13 S. 271; 1996 S. 378; 1998 S. 227
+[^13]: AGS 2001 S. 137
+[^14]: AGS 1996 S. 47; 1998 S. 229
+[^15]: AGS 1999 S. 185
+[^16]: AGS Bd. 5 S.188; Bd. 6 S. 302; Bd. 7 S. 449; Bd. 8 S. 322; Bd. 9 S. 103; Bd. 10 S. 265, 503; Bd. 13 S. 325; 1996 S. 379
