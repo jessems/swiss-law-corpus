@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "427.210"
 title: "Verordnung über Hochschulen mit kantonaler Trägerschaft"
 lang: "rm"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/52610/rm"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/245157/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9887"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart las scolas autas purtadas dal chantun
 (OSA)
-dals 08-07-2014 (versiun dals 01-08-2014)
+dals 08-07-2014 (versiun dals 01-01-2018)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1)
 relaschada da la regenza ils 8 da fanadur 2014
@@ -57,10 +57,10 @@ DG 110.100
 1
 
 427.210
-e)
-
-la realisaziun da las disposiziuns da la lescha federala davart ils dretgs d'autur
-ed ils dretgs da protecziun parents.
+e) * la realisaziun da las disposiziuns da la lescha federala davart ils dretgs d'autur
+ed ils dretgs da protecziun parents;
+f) * la procedura da qualificaziun per studis cun ina restricziun d'admissiun tenor
+l'agiunta.
 3
 Il cussegl da la scola auta lascha inscriver en il register da commerzi las persunas
 che han il dretg da suttascriver. En quest connex vegnan previsas adina
@@ -365,8 +365,8 @@ Studentas e students che han cumenzà cun lur scolaziun sin fundament da la basa
 giuridica vertenta pon – sin dumonda a la direcziun da la scola auta – finir lur
 scolaziun tenor questas disposiziuns.
 2
-La scola auta da pedagogia dal Grischun sco er la scola auta da tecnica ed
-economia concludan l'onn da gestiun 2014 tenor las prescripziuns dal dretg vertent.
+La scola auta da pedagogia dal Grischun sco er la scola auta spezialisada dal
+Grischun concludan l'onn da gestiun 2014 tenor las prescripziuns dal dretg vertent.
 Art. 31
 Entrada en vigur
 1
@@ -379,37 +379,102 @@ Questa ordinaziun entra en vigur il 1. d'avust 2014.
 Tabella da las modificaziuns - tenor conclus
 Conclus
 08-07-2014
+12-12-2017
+12-12-2017
+12-12-2017
 
 8
 
 Entrada en vigur
 01-08-2014
+01-01-2018
+01-01-2018
+01-01-2018
 
 Element
 relasch
+Art. 2 al. 2, e)
+Art. 2 al. 2, f)
+Agiunta 1
 
 Modificaziun
 emprima versiun
+midada
+integraziun
+integraziun
 
 Publicaziun en la CUL
--
+2017-043
+2017-043
+2017-043
 
 427.210
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 2 al. 2, e)
+Art. 2 al. 2, f)
+Agiunta 1
 
 Conclus
 08-07-2014
+12-12-2017
+12-12-2017
+12-12-2017
 
 Entrada en vigur
 01-08-2014
+01-01-2018
+01-01-2018
+01-01-2018
 
 Modificaziun
 emprima versiun
+midada
+integraziun
+integraziun
 
 Publicaziun en la CUL
--
+2017-043
+2017-043
+2017-043
 
 9
+
+427.210-A1
+
+Agiunta 1: Studis cun ina restricziun d'admissiun
+(art. 2 al. 2 lit. f)
+(versiun dal 1. da schaner 2018)
+
+1. Studis cun ina restricziun d'admissiun
+Scola auta
+
+Studi
+
+SASGR
+
+studi da bachelor per
+inschigneria da
+medias
+
+Dumber
+maximal
+da plazzas
+da studi
+per onn
+99
+
+Durada da la restricziun d'admissiun
+
+Conclus da la
+regenza/
+protocol nr.
+
+01-09-2018–31-08-2021
+
+12-12-2017/
+1059
+
+1

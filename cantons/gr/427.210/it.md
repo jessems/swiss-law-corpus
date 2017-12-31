@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "427.210"
 title: "Verordnung über Hochschulen mit kantonaler Trägerschaft"
 lang: "it"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/52610/it"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/245157/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9887"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sulle scuole universitarie con ente responsabile
 cantonale (OSU)
-del 8 luglio 2014 (stato 1 agosto 2014)
+del 8 luglio 2014 (stato 1 gennaio 2018)
 
 emanata dal Governo l'8 luglio 2014
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -43,8 +43,7 @@ l'organizzazione e lo svolgimento di corsi propedeutici;
 d)
 i diritti di firma e le indennità al consiglio di scuola universitaria, la delega di
 compiti alla direzione della scuola universitaria, nonché i diritti di partecipazione dei membri della scuola universitaria;
-e)
-l'attuazione delle disposizioni della legge federale sul diritto d'autore e sui diritti di protezione affini.
+e) * l'attuazione delle disposizioni della legge federale sul diritto d'autore e sui diritti di protezione affini;
 1)
 
 CSC 110.100
@@ -54,9 +53,11 @@ CSC 110.100
 1
 
 427.210
-3
+f) *
 
-Il consiglio di scuola universitaria provvede affinché le persone aventi diritto di fir ma siano iscritte nel registro di commercio; per le uscite va sempre prevista la firma
+la procedura di idoneità per cicli di studio con ammissione limitata conformemente all'allegato.
+3
+Il consiglio di scuola universitaria provvede affinché le persone aventi diritto di firma siano iscritte nel registro di commercio; per le uscite va sempre prevista la firma
 collettiva.
 Art. 3
 Pubblicazione e approvazione
@@ -78,7 +79,7 @@ anni e può essere rinnovato su richiesta del consiglio di scuola universitaria.
 2
 Il mandato di prestazioni con contributo globale include almeno:
 a)
-la nomina delle parti contrattuali, il periodo di contratto e la somma di contrat to;
+la nomina delle parti contrattuali, il periodo di contratto e la somma di contratto;
 b)
 il mandato con indicazioni sulla verifica dell'adempimento del mandato e i termini di disdetta;
 c)
@@ -121,7 +122,7 @@ Art. 9
 Sistema di valutazione
 1
 Le prestazioni degli studenti vengono valutate con dei voti. In casi eccezionali, il
-consiglio di scuola universitaria può stabilire altri sistemi di valutazione. Per presta zioni sufficienti vengono assegnati dei crediti.
+consiglio di scuola universitaria può stabilire altri sistemi di valutazione. Per prestazioni sufficienti vengono assegnati dei crediti.
 2
 La scala dei voti comprende voti interi e mezzi voti. 6 è il voto più alto, 1 quello
 più basso. I voti al di sotto del 4 indicano prestazioni insufficienti.
@@ -172,8 +173,7 @@ Accantonamenti
 1
 Va costituito un accantonamento se i seguenti presupposti sono soddisfatti cumulativamente:
 a)
-si tratta di un impegno attuale che trova origine in un evento precedente la
-data di chiusura del bilancio;
+si tratta di un impegno attuale che trova origine in un evento precedente la da ta di chiusura del bilancio;
 b)
 il deflusso di mezzi per l'adempimento dell'impegno è probabile;
 c)
@@ -192,8 +192,7 @@ Art. 18
 Utilizzo e dichiarazione di accantonamenti e riserve
 1
 Gli accantonamenti devono essere dichiarati singolarmente in modo chiaro, essere
-utilizzati conformemente alla loro destinazione e sciolti non appena sono venuti
-meno i presupposti.
+utilizzati conformemente alla loro destinazione e sciolti non appena sono venuti meno i presupposti.
 4
 
 427.210
@@ -227,7 +226,7 @@ Art. 21
 Direttive per l'allestimento del preventivo
 1
 Il preventivo deve essere allestito secondo le direttive formali e materiali del Dipartimento. La documentazione relativa al preventivo deve essere completata con
-tutti i dati relativi alle prestazioni e alle finanze, nonché con gli indicatori, che soddisfino i requisiti posti al controllo dei contributi ai sensi della legge sulla gestione fi nanziaria.
+tutti i dati relativi alle prestazioni e alle finanze, nonché con gli indicatori, che soddisfino i requisiti posti al controllo dei contributi ai sensi della legge sulla gestione finanziaria.
 2
 In riferimento all'impiego di personale e di mezzi materiali, le direttive per
 l'Amministrazione cantonale fanno stato esclusivamente per analogia.
@@ -314,8 +313,8 @@ Disposizioni transitorie
 1
 Previa richiesta alla direzione della scuola universitaria, gli studenti che hanno iniziato la loro formazione secondo le basi giuridiche previgenti possono portarla a ter mine conformemente a queste disposizioni.
 2
-L'Alta scuola pedagogica dei Grigioni e la Scuola universitaria per la tecnica e
-l'economia chiudono l'anno contabile 2014 secondo le direttive del diritto previgente.
+L'Alta scuola pedagogica dei Grigioni e la Scuola universitaria professionale dei
+Grigioni chiudono l'anno contabile 2014 secondo le direttive del diritto previgente.
 Art. 31
 Entrata in vigore
 1
@@ -328,37 +327,92 @@ La presente ordinanza entra in vigore il 1° agosto 2014.
 Tabella modifiche - Secondo decisione
 Decisione
 08.07.2014
+12.12.2017
+12.12.2017
+12.12.2017
 
 8
 
 Entrata in vigore
 01.08.2014
+01.01.2018
+01.01.2018
+01.01.2018
 
 Elemento
 atto normativo
+Art. 2 cpv. 2, e)
+Art. 2 cpv. 2, f)
+Allegato 1
 
 Cambiamento
 prima versione
+modifica
+introduzione
+introduzione
 
 Rimando AGS
--
+2017-043
+2017-043
+2017-043
 
 427.210
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 2 cpv. 2, e)
+Art. 2 cpv. 2, f)
+Allegato 1
 
 Decisione
 08.07.2014
+12.12.2017
+12.12.2017
+12.12.2017
 
 Entrata in vigore
 01.08.2014
+01.01.2018
+01.01.2018
+01.01.2018
 
 Cambiamento
 prima versione
+modifica
+introduzione
+introduzione
 
 Rimando AGS
--
+2017-043
+2017-043
+2017-043
 
 9
+
+427.210-A1
+
+Allegato 1: Cicli di studio con ammissione limitata (art. 2
+cpv. 2 lett. f)
+(Stato 1° gennaio 2018)
+
+1. Cicli di studio con ammissione limitata
+Numero Durata della limitazione Decreto
+governatimassimo di ammissione
+vo/ Protodi posti di
+studio
+collo n.
+all'anno
+Ciclo di studio bache- 99
+01.09.2018–31.08.2021 12.12.2017/
+lor in ingegneria dei
+1059
+media
+
+Scuola
+Ciclo di studio
+universitaria
+
+SUP GR
+
+1
