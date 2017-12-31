@@ -3,278 +3,223 @@ jurisdiction: "AI"
 number: "141.010"
 title: "Verordnung über das Landrecht und das Gemeindebürgerrecht"
 lang: "de"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/3696/de"
+version: "2018-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/141.010/versions/1512/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1097"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-1
-
 141.010
 
-Verordnung
-über das Landrecht und das Gemeindebürgerrecht
-vom 24. November 19971
+Verordnung über das Landrecht und das Gemeindebürgerrecht
+
+(VLG)
+
+vom 24.11.1997 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 2 des Landsgemeindebeschlusses über die Erteilung des Bürgerrechtes vom 30. April 1972,2
+
+gestützt auf Art. 2 des Landsgemeindebeschlusses über die Erteilung des Bürgerrechtes vom 30. April 1972, \*
+
 beschliesst:
-Art. 1
-Diese Verordnung regelt den Erwerb und den Verlust des Landrechtes und des
-Gemeindebürgerrechtes.
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-Art. 2
-1
+<sup>1</sup> Diese Verordnung regelt den Erwerb und den Verlust des Landrechtes und des Gemeindebürgerrechtes.
 
-Auf die Aufnahme in das Landrecht und in das Gemeindebürgerrecht besteht kein
-Rechtsanspruch.
+###### Art. 2 Inhalt
 
-Inhalt
+<sup>1</sup> Auf die Aufnahme in das Landrecht und in das Gemeindebürgerrecht besteht kein Rechtsanspruch.
 
-2
+<sup>2</sup> Die Einbürgerung nach dieser Verordnung verleiht alle Rechte und Pflichten eines Kantons- und Gemeindebürgerrechtes, jedoch kein Bürger- und Nutzungsrecht an Rhoden und Korporationen, wenn dies nicht nach dem Recht der betreffenden Institution der Fall ist.
 
-Die Einbürgerung nach dieser Verordnung verleiht alle Rechte und Pflichten eines
-Kantons- und Gemeindebürgerrechtes, jedoch kein Bürger- und Nutzungsrecht an
-Rhoden und Korporationen, wenn dies nicht nach dem Recht der betreffenden Institution der Fall ist.
-Art. 3
-1
+###### Art. 3 Verhältnis Gemeinde-, Kantonsbürgerrecht
 
-Das Gemeindebürgerrecht ist Grundlage des Landrechtes.
+<sup>1</sup> Das Gemeindebürgerrecht ist Grundlage des Landrechtes.
 
-2
+<sup>2</sup> Das Gemeindebürgerrecht wird mit dem Erwerb des Landrechtes wirksam.
 
-Das Gemeindebürgerrecht wird mit dem Erwerb des Landrechtes wirksam.
+<sup>3</sup> … \*
 
-3
+###### Art. 4 Zuständigkeit a. Entscheid \*
 
-Verhältnis
-Gemeinde-, Kantonsbürger-recht
+<sup>1</sup> Das Gemeindebürgerrecht von Oberegg wird vom Bezirksrat Oberegg, jenes von Appenzell vom Grossen Rat verliehen. \*
 
-Zuständige Behörde im Sinne der eidgenössischen Bürgerrechtsgesetzgebung ist
-die Standeskommission.
-Art. 43
-1
+<sup>2</sup> Das Landrecht erteilt der Grosse Rat.
 
-Das Gemeindebürgerrecht von Oberegg wird vom Bezirksrat Oberegg, jenes von
-Appenzell vom Grossen Rat verliehen.
-2
+<sup>3</sup> Soweit diese Verordnung die Zuständigkeit nicht einer anderen Behörde zuweist, ist die Standeskommission die zuständige kantonale Behörde im Sinne der eidgenössischen Bürgerrechtsgesetzgebung. Sie bestimmt insbesondere die Stelle, bei der Gesuche um ordentliche Einbürgerungen einzureichen sind und sorgt für die erforderlichen Erhebungen und für die Berichte an die Einbürgerungsorgane. \*
 
-Das Landrecht erteilt der Grosse Rat.
+###### Art. 4a \* b. Vorprüfung und Antragstellung
 
-1 Mit Revisionen vom 22. Februar 1999, 1. Oktober 2001, 23. Juni 2003, 25. Oktober 2004,
-31. Oktober 2005, 20. November 2006, 13. August 2007 und 1. Dezember 2014.
-2 Ingress abgeändert durch GrRB vom 23. Juni 2003 und 1. Dezember 2014.
-3 Abgeändert (Abs. 1) durch GrRB vom 25. Oktober 2004. Ergänzt (Marginalie) durch GrRB vom
-31. Oktober 2005 (Inkrafttreten: 1. Januar 2006).
+<sup>1</sup> Bei Bewerbern[^1] aus dem inneren Landesteil prüft die Kommission des Grossen Rates die Voraussetzungen und hört diese an. In der Folge stellt sie in Bezug auf die Erteilung des Gemeindebürgerrechts von Appenzell und des Landrechts dem Grossen Rat gesamthaft Antrag.
 
-Zuständigkeit
-a. Entscheid
+<sup>2</sup> Bei Bewerbern aus dem Bezirk Oberegg prüft der Bezirksrat die Voraussetzungen. Eine Delegation des Bezirksrates hört die Bewerber in Anwesenheit einer Delegation der zuständigen Kommission des Grossen Rates an. In der Folge entscheidet der Bezirksrat über die Erteilung des Gemeindebürgerrechts von Oberegg. Bei einem positiven Entscheid stellt die grossrätliche Kommission in Bezug auf die Erteilung des Landrechtes dem Grossen Rat Antrag.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+<sup>3</sup> Bei Schweizerbürgern entfällt die Anhörung.
 
-141.010
+###### Art. 5 \* Formelle Einbürgerungsvoraussetzungen
 
-2
+<sup>1</sup> Ausländische Bewerber haben bei der Gesuchstellung die formellen Voraussetzungen gemäss Bundesgesetz über das Schweizer Bürgerrecht zu erfüllen.
 
-Art. 4a1
-b. Vorprüfung
-und Antragstellung
+<sup>2</sup> Die kantonalen formellen Voraussetzungen für die Gesuchstellung richten sich nach dem Landsgemeindebeschluss über die Erteilung des Bürgerrechtes.
 
-1
+###### Art. 6 \* Materielle Einbürgerungsvoraussetzungen
 
-Bei Bewerbern* aus dem inneren Landesteil prüft die Kommission des Grossen
-Rates die Voraussetzungen und hört diese an. In der Folge stellt sie in Bezug auf
-die Erteilung des Gemeindebürgerrechts von Appenzell und des Landrechts dem
-Grossen Rat gesamthaft Antrag.
-2
+<sup>1</sup> Das Landrecht und das Gemeindebürgerrecht werden nur Personen verliehen, welche die Voraussetzungen der Bundesgesetzgebung für die Erteilung der Einbürgerungsbewilligung des Bundes erfüllen und überdies
 
-Bei Bewerbern aus dem Bezirk Oberegg prüft der Bezirksrat die Voraussetzungen.
-Eine Delegation des Bezirksrates hört die Bewerber in Anwesenheit einer Delegation der zuständigen Kommission des Grossen Rates an. In der Folge entscheidet
-der Bezirksrat über die Erteilung des Gemeindebürgerrechts von Oberegg. Bei einem positiven Entscheid stellt die grossrätliche Kommission in Bezug auf die Erteilung des Landrechtes dem Grossen Rat Antrag.
-3
+- a) mit den schweizerischen, kantonalen und örtlichen Lebensgewohnheiten vertraut sind,
+- b) sich in die lokalen Verhältnisse gut eingegliedert haben und
+- c) die gemäss Bürgerrechtsgesetzgebung verlangten Sprachkompetenzen in Deutsch nachweisen.
 
-Bei Schweizerbürgern entfällt die Anhörung.
-Art. 5
+###### Art. 7 \* Ehepaare, eingetragene Partner
 
-Wohnsitzerfordernis
+<sup>1</sup> Über Gesuche von zweier Personen, die miteinander verheiratet sind oder in eingetragener Partnerschaft leben, wird, sofern nicht ein anders lautendes Begehren gestellt wird, gemeinsam abgestimmt. \*
 
-1
+<sup>2</sup> Über Gesuche von Personen im Sinne von Abs. 1 dieses Artikels, bei welchen minderjährige Kinder in die Einbürgerung einbezogen sind, kann nur gemeinsam abgestimmt werden. \*
 
-Für ausländische Bewerber gelten vorab die Wohnsitzerfordernisse des Bundesgesetzes.
-2
+<sup>3</sup> Minderjährige Kinder, die das 16. Altersjahr vollendet haben, haben das Gesuch mitzuunterzeichnen. \*
 
-Die kantonalen Wohnsitzerfordernisse richten sich nach dem Landsgemeindebeschluss über die Erteilung des Bürgerrechtes vom 30. April 1972.
-Art. 62
-Eignung
+###### Art. 8 \* Jugendliche
 
-Das Landrecht und das Gemeindebürgerrecht werden nur Personen verliehen, die
-a) mit den schweizerischen, kantonalen und örtlichen Lebensgewohnheiten vertraut sind;
-b) sich in die lokalen Verhältnisse gut eingegliedert haben;
-c) die Rechtsordnung und die in der Schweiz geltenden Grundregeln des menschlichen Zusammenlebens beachten;
-d) genügende Kenntnisse der deutschen Sprache besitzen.
-Art. 73
+<sup>1</sup> Jugendliche können mit Erfüllung des 16. Altersjahres ein selbstständiges Gesuch einreichen. Das Gesuch ist vom gesetzlichen Vertreter mitzuunterzeichnen.
 
-Ehepaare, eingetragene Partner
+###### Art. 9 \* Personen unter umfassender Beistandschaft
 
-1
+<sup>1</sup> Bei Personen unter umfassender Beistandschaft ist das Gesuch um selbstständige Einbürgerung durch den gesetzlichen Vertreter zu stellen.
 
-Über Gesuche von zweier Personen, die miteinander verheiratet sind oder in eingetragener Partnerschaft leben, wird, sofern nicht ein anders lautendes Begehren
-gestellt wird, gemeinsam abgestimmt.
+###### Art. 10 \* …
 
-1 Eingefügt durch GrRB vom 31. Oktober 2005 (Inkrafttreten: 1. Januar 2006).
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-2 Bisheriger Abs. 1 mit neuer lit. b ergänzt, bisherige lit. b und c werden it. c und d, bisherige Absatzzahl 1 und Abs. 2 aufgehoben durch GrRB vom 31. Oktober 2005 (Inkrafttreten: 1. Januar 2006).
-3 Aufgehoben und ersetzt durch GrRB vom 1. Oktober 2001. Abgeändert Abs. 1 und 2 durch GrRB
-vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
+###### Art. 11 \* Gebühren
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-3
+<sup>1</sup> Bei der Aufnahme ins Landrecht sind von Bewerbern ohne schweizerische Staatsangehörigkeit folgende Gebühren zu entrichten:
 
-141.010
+- a) Erwachsene ab vollendetem 20. Altersjahr, je Person
+- b) \* in die Einbürgerung der Eltern bzw. eines Elternteils einbezogene minderjährige Kinder, je Kind
+- c) \* minderjährige Bewerber nach erfülltem 16. Altersjahr
+- d) \* volljährige Bewerber bis zur Vollendung des 20. Altersjahres
 
-2
+<sup>2</sup> Bewerber mit schweizerischer Staatsangehörigkeit haben eine Gebühr von Fr. 100.-- zu entrichten.
 
-Über Gesuche von Personen im Sinne von Abs, 1 dieses Artikels, bei welchen unmündige Kinder in die Einbürgerung einbezogen sind, kann nur gemeinsam abgestimmt werden.
-3
+<sup>3</sup> Die Gebühr ist bei der Gesuchseinreichung zu entrichten. Bei Bewerbern aus dem Bezirk Oberegg steht die Hälfte der Gebühr dem Bezirk Oberegg zu.
 
-Unmündige Kinder, die das 16. Altersjahr vollendet haben, haben das Gesuch mitzuunterzeichnen.
-Art. 81
-Jugendliche können mit Erfüllung des 16. Altersjahres ein selbstständiges Gesuch
-einreichen. Das Gesuch ist vom gesetzlichen Vertreter mitzuunterzeichnen.
+<sup>4</sup> Wird das Gesuch bis zur Anhörung durch die grossrätliche Kommission oder die Delegation des Bezirksrats Oberegg zurückgezogen, werden 80% der Gebühr zurückerstattet, bei einem Rückzug nach der Anhörung 30%. Bei einer Ablehnung des Gesuchs durch den Bezirksrat Oberegg werden 30% der entrichteten Gebühr zurückerstattet. \*
 
-Jugendliche
+###### Art. 12 Mehrfache Bürgerrechte
 
-Art. 92
-Bei Personen unter umfassender Beistandschaft ist das Gesuch um selbstständige
-Einbürgerung durch den gesetzlichen Vertreter zu stellen. Zudem ist die Zustimmung der Kindes- und Erwachsenenschutzbehörde erforderlich.
+<sup>1</sup> Bewerber, welche nach Erwerb des neuen Bürgerrechtes mehr als zwei Bürgerrechte besitzen würden, haben vor der Einbürgerung schriftlich zu erklären, auf welche sie verzichten.
 
-Personen unter
-umfassender
-Beistandschaft
+###### Art. 13 Bürgerrechtsentlassung
 
-Art. 103
-Art. 114
-1
+<sup>1</sup> Die Standeskommission entscheidet über Gesuche um Entlassung aus dem Landrecht.
 
-Bei der Aufnahme ins Landrecht sind von Bewerbern ohne schweizerische Staatsangehörigkeit folgende Gebühren zu entrichten:
-a)
-b)
-c)
-d)
+<sup>2</sup> Die Entlassung wird bewilligt, wenn der Gesuchsteller im Kanton keinen Wohnsitz hat und er ein anderes Bürgerrecht besitzt oder für den Fall der Entlassung die Zusicherung für den Erwerb erhalten hat.
 
-Erwachsene ab vollendetem 20. Altersjahr, je Person
-Fr.
-in die Einbürgerung der Eltern bzw. eines Elternteils
-einbezogene unmündige Kinder, je Kind
-Fr.
-unmündige Bewerber nach erfülltem 16. Altersjahr
-Fr.
-mündige Bewerber bis zur Vollendung des 20. Altersjahres Fr.
+<sup>3</sup> Mit dem Verzicht auf das Landrecht fallen auch die innerrhodischen Gemeindebürgerrechte dahin.
 
-1'000.—
-100.—
-200.—
-500.—
+###### Art. 14 \* Ehegatten, eingetragene Partner
 
-2
+<sup>1</sup> Ehegatten oder eingetragener Partner werden in der Regel gemeinsam aus dem Bürgerrecht entlassen.
 
-Bewerber mit schweizerischer Staatsangehörigkeit haben eine Gebühr von
-Fr. 100.— zu entrichten.
-3
+<sup>2</sup> In begründeten Fällen kann die Entlassung auf einen Ehegatten oder eingetragenen Partner beschränkt werden.
 
-Die Gebühr ist bei der Gesuchseinreichung zu entrichten. Bei Bewerbern aus dem
-Bezirk Oberegg steht die Hälfte der Gebühr dem Bezirk Oberegg zu.
-4
-
-Wird das Gesuch nach der Befragung durch die Ratskanzlei bzw. nach der Anhörung vor der zuständigen Kommission zurückgezogen, werden 80 % bzw. 30 % der
-Gebühr zurückerstattet. Bei Ablehnung des Gesuches durch den Bezirksrat
-Oberegg werden dem Bewerber 30 % der entrichteten Gebühr erstattet.
-1 Aufgehoben und ersetzt durch GrRB vom 1. Oktober 2001
-2 Aufgehoben und ersetzt durch GrRB vom 1. Oktober 2001. Abgeändert durch GrRB vom 1. Dezember 2014.
-3 Aufgehoben durch GrRB vom 23. Juni 2003.
-4 Aufgehoben und ersetzt durch GrRB vom 22. Februar 1999. Ergänzt (lit. a) durch GrRB vom 1. Oktober 2001. Neue Fassung durch GrRB vom 31. Oktober 2005 (Inkrafttreten: 1. Januar 2006).
-
-Gebühren
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-
-141.010
-
-4
-
-Art. 12
-Mehrfache Bürgerrechte
-
-Bewerber, welche nach Erwerb des neuen Bürgerrechtes mehr als zwei Bürgerrechte besitzen würden, haben vor der Einbürgerung schriftlich zu erklären, auf
-welche sie verzichten.
-Art. 13
-
-Bürgerrechtsentlassung
-
-1
-
-Die Standeskommission entscheidet über Gesuche um Entlassung aus dem Landrecht.
-2
-
-Die Entlassung wird bewilligt, wenn der Gesuchsteller im Kanton keinen Wohnsitz
-hat und er ein anderes Bürgerrecht besitzt oder für den Fall der Entlassung die Zusicherung für den Erwerb erhalten hat.
-3
-
-Mit dem Verzicht auf das Landrecht fallen auch die innerrhodischen Gemeindebürgerrechte dahin.
-Art. 141
-Ehegatten, eingetragene Partner
-
-1
-
-Ehegatten oder eingetragener Partner werden in der Regel gemeinsam aus dem
-Bürgerrecht entlassen.
-2
-
-In begründeten Fällen kann die Entlassung auf einen Ehegatten oder eingetragenen Partner beschränkt werden.
-Art. 152
-
-Kinder und
-Unmündige
-
-1
-
-Die Entlassung erstreckt sich auf die unter der elterlichen Sorge stehenden Kinder,
-auf Jugendliche von mehr als 16 Jahren jedoch nur, wenn sie ihrer Entlassung
-schriftlich zustimmen.
-2
-
-In begründeten Fällen kann die Entlassung auf die Person, die das Gesuch stellt,
-oder auf einzelne Kinder beschränkt werden.
-Art. 16
-Feststellungsverfahren
-
-Wenn unklar ist, ob jemand das Landrecht oder ein Gemeindebürgerrecht besitzt,
-erlässt die Standeskommission eine entsprechende Verfügung.
-Art. 173
-
-Geheime Beratung
-
-Die Beratungen des Grossen Rates über die Verleihung des Gemeindebürgerrechtes von Appenzell und des Landrechtes finden unter Ausschluss der Öffentlichkeit
-statt.
-
-1 Abgeändert durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
-2 Abgeändert (Abs. 1) durch GrRB vom 31. Oktober 2005 (Inkrafttreten: 1. Januar 2006).
-3 Eingefügt durch GrRB vom 23. Juni 2003.
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-5
-
-141.010
-
-Art. 17a1
-Art. 18
-Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
-
-1 Eingefügt durch GrRB vom 31. Oktober 2005 (Inkrafttreten: 1. Januar 2006). Aufgehoben durch
-StKB vom 13. August 2007.
-
-Inkrafttreten
+###### Art. 15 Kinder und Minderjährige \*
+
+<sup>1</sup> Die Entlassung erstreckt sich auf die unter der elterlichen Sorge stehenden Kinder, auf Jugendliche von mehr als 16 Jahren jedoch nur, wenn sie ihrer Entlassung schriftlich zustimmen. \*
+
+<sup>2</sup> In begründeten Fällen kann die Entlassung auf die Person, die das Gesuch stellt, oder auf einzelne Kinder beschränkt werden.
+
+###### Art. 16 Feststellungsverfahren
+
+<sup>1</sup> Wenn unklar ist, ob jemand das Landrecht oder ein Gemeindebürgerrecht besitzt, erlässt die Standeskommission eine entsprechende Verfügung.
+
+###### Art. 17 \* Geheime Beratung
+
+<sup>1</sup> Die Beratungen des Grossen Rates über die Verleihung des Gemeindebürgerrechtes von Appenzell und des Landrechtes finden unter Ausschluss der Öffentlichkeit statt.
+
+###### Art. 17a \* …
+
+###### Art. 18 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
+
+cGS -
+
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 24.11.1997 | 24.11.1997 | Erlass | Erstfassung | - |
+| 22.02.1999 | 22.02.1999 | Art. 11 | geändert | - |
+| 01.10.2001 | 01.10.2001 | Art. 7 | geändert | - |
+| 01.10.2001 | 01.10.2001 | Art. 8 | geändert | - |
+| 01.10.2001 | 01.10.2001 | Art. 9 | geändert | - |
+| 01.10.2001 | 01.10.2001 | Art. 11 | geändert | - |
+| 23.06.2003 | 23.06.2003 | Ingress | geändert | - |
+| 23.06.2003 | 23.06.2003 | Art. 10 | aufgehoben | - |
+| 23.06.2003 | 23.06.2003 | Art. 17 | eingefügt | - |
+| 25.10.2004 | 25.10.2004 | Art. 4 Abs. 1 | geändert | - |
+| 31.10.2005 | 01.01.2006 | Art. 4 | Titel geändert | - |
+| 31.10.2005 | 01.01.2006 | Art. 4a | eingefügt | - |
+| 31.10.2005 | 01.01.2006 | Art. 6 | geändert | - |
+| 31.10.2005 | 01.01.2006 | Art. 11 | geändert | - |
+| 31.10.2005 | 01.01.2006 | Art. 15 Abs. 1 | geändert | - |
+| 31.10.2005 | 01.01.2006 | Art. 17a | eingefügt | - |
+| 20.11.2006 | 01.01.2007 | Art. 7 Abs. 1 | geändert | - |
+| 20.11.2006 | 01.01.2007 | Art. 7 Abs. 2 | geändert | - |
+| 20.11.2006 | 01.01.2007 | Art. 14 | geändert | - |
+| 13.08.2007 | 13.08.2007 | Art. 17a | aufgehoben | - |
+| 01.12.2014 | 01.12.2014 | Ingress | geändert | - |
+| 01.12.2014 | 01.12.2014 | Art. 9 | geändert | - |
+| 23.10.2017 | 01.01.2018 | Art. 3 Abs. 3 | aufgehoben | - |
+| 23.10.2017 | 01.01.2018 | Art. 4 Abs. 3 | eingefügt | - |
+| 23.10.2017 | 01.01.2018 | Art. 5 | geändert | - |
+| 23.10.2017 | 01.01.2018 | Art. 6 | geändert | - |
+| 23.10.2017 | 01.01.2018 | Art. 7 Abs. 2 | geändert | - |
+| 23.10.2017 | 01.01.2018 | Art. 7 Abs. 3 | geändert | - |
+| 23.10.2017 | 01.01.2018 | Art. 9 | geändert | - |
+| 23.10.2017 | 01.01.2018 | Art. 11 Abs. 1, b) | geändert | - |
+| 23.10.2017 | 01.01.2018 | Art. 11 Abs. 1, c) | geändert | - |
+| 23.10.2017 | 01.01.2018 | Art. 11 Abs. 1, d) | geändert | - |
+| 23.10.2017 | 23.10.2017 | Art. 11 Abs. 4 | geändert | - |
+| 23.10.2017 | 01.01.2018 | Art. 15 | Titel geändert | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 24.11.1997 | 24.11.1997 | Erstfassung | - |
+| Ingress | 23.06.2003 | 23.06.2003 | geändert | - |
+| Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 3 Abs. 3 | 23.10.2017 | 01.01.2018 | aufgehoben | - |
+| Art. 4 | 31.10.2005 | 01.01.2006 | Titel geändert | - |
+| Art. 4 Abs. 1 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 4 Abs. 3 | 23.10.2017 | 01.01.2018 | eingefügt | - |
+| Art. 4a | 31.10.2005 | 01.01.2006 | eingefügt | - |
+| Art. 5 | 23.10.2017 | 01.01.2018 | geändert | - |
+| Art. 6 | 31.10.2005 | 01.01.2006 | geändert | - |
+| Art. 6 | 23.10.2017 | 01.01.2018 | geändert | - |
+| Art. 7 | 01.10.2001 | 01.10.2001 | geändert | - |
+| Art. 7 Abs. 1 | 20.11.2006 | 01.01.2007 | geändert | - |
+| Art. 7 Abs. 2 | 20.11.2006 | 01.01.2007 | geändert | - |
+| Art. 7 Abs. 2 | 23.10.2017 | 01.01.2018 | geändert | - |
+| Art. 7 Abs. 3 | 23.10.2017 | 01.01.2018 | geändert | - |
+| Art. 8 | 01.10.2001 | 01.10.2001 | geändert | - |
+| Art. 9 | 01.10.2001 | 01.10.2001 | geändert | - |
+| Art. 9 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 9 | 23.10.2017 | 01.01.2018 | geändert | - |
+| Art. 10 | 23.06.2003 | 23.06.2003 | aufgehoben | - |
+| Art. 11 | 22.02.1999 | 22.02.1999 | geändert | - |
+| Art. 11 | 01.10.2001 | 01.10.2001 | geändert | - |
+| Art. 11 | 31.10.2005 | 01.01.2006 | geändert | - |
+| Art. 11 Abs. 1, b) | 23.10.2017 | 01.01.2018 | geändert | - |
+| Art. 11 Abs. 1, c) | 23.10.2017 | 01.01.2018 | geändert | - |
+| Art. 11 Abs. 1, d) | 23.10.2017 | 01.01.2018 | geändert | - |
+| Art. 11 Abs. 4 | 23.10.2017 | 23.10.2017 | geändert | - |
+| Art. 14 | 20.11.2006 | 01.01.2007 | geändert | - |
+| Art. 15 | 23.10.2017 | 01.01.2018 | Titel geändert | - |
+| Art. 15 Abs. 1 | 31.10.2005 | 01.01.2006 | geändert | - |
+| Art. 17 | 23.06.2003 | 23.06.2003 | eingefügt | - |
+| Art. 17a | 31.10.2005 | 01.01.2006 | eingefügt | - |
+| Art. 17a | 13.08.2007 | 13.08.2007 | aufgehoben | - |
+
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
