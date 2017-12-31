@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "704.111"
 title: "See- und Flussuferverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/108748/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/108749/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20462"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 704.111
 
 See- und Flussuferverordnung * (SFV)
-vom 29.06.1983 (Stand 01.01.2015)
+vom 29.06.1983 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 9 Absatz 1 des Gesetzes vom 6. Juni 1982 über See- und
@@ -206,10 +206,17 @@ Art. 11 *
 2 Realisierung
 1
 Der Kanton leistet den Gemeinden einen Beitrag an die Kosten der Realisierung des Uferschutzplanes. *
+1a
+
+Er leistet den Gemeinden keine Beiträge an die Kosten der Realisierung
+von *
+a
+b
+
+Parkplätzen und Parkhäusern,
+Freiflächen für Erholung und Sport, die nur gegen Entgelt benützbar sind.
 2
-
 …*
-
 3
 
 Der Grundbetrag beträgt 60 Prozent der Kosten der Realisierung des Uferschutzplanes. *
@@ -243,19 +250,25 @@ Art. 13
 4 Unterhalt
 1
 Der Kanton leistet der Gemeinde jährlich und nachschüssig aus dem Uferschutzfonds an die Kosten des Unterhalts *
-a
-b
+a*
+b*
 
-von Freiflächen für Erholung und Sport 50 Franken pro Are,
-von Uferwegen 500 Franken pro Kilometer.
-2
-An die Kosten der Gemeinden für den Unterhalt naturnaher Ufer, die im Uferschutzplan als solche bezeichnet sind, leistet der Kanton nachschüssig aus
-dem Uferschutzfonds einen Beitrag von 33 Prozent. *
+von unentgeltlich benützbaren Freiflächen für Erholung und Sport 25
+Franken pro Are,
+von Uferwegen 250 Franken pro Kilometer.
 
 704.111
 
 6
 
+1a
+
+Er leistet den Gemeinden keine Beiträge an die Kosten des Unterhalts von
+Parkplätzen und Parkhäusern. *
+2
+
+An die Kosten der Gemeinden für den Unterhalt naturnaher Ufer, die im Uferschutzplan als solche bezeichnet sind, leistet der Kanton nachschüssig aus
+dem Uferschutzfonds einen Beitrag von 33 Prozent. *
 3
 
 Unterhält die Gemeinde die Anlagen nicht oder schlecht, streicht oder kürzt
@@ -297,6 +310,11 @@ Aufsicht *
 1
 Die Aufsicht über Planung führt das Amt für Gemeinden und Raumordnung,
 diejenige über Projektierung, Bau und Unterhalt das Tiefbauamt.
+
+7
+
+704.111
+
 Art. 16
 Investitionsprogramm
 1
@@ -305,11 +323,6 @@ der Regel für die Dauer von 2 Jahren und legt es dem Regierungsrat zum Be schlu
 2
 
 Sie verfügt im Rahmen des Investitionsprogramms über die Mittel des Uferschutzfonds.
-
-7
-
-704.111
-
 Art. 16a * Einspracheverfahren
 1
 Gegen Verfügungen der Bau-, Verkehrs- und Energiedirektion über Beiträge,
@@ -340,11 +353,6 @@ Raumplanungsgesetz2) bleiben die einschlägigen Bestimmungen vorbehalten.
 
 Bei Bauten und Anlagen, die in einem bundesrechtlich geordneten Verfahren
 bewilligt werden, beurteilt die Justiz-, Gemeinde- und Kirchendirektion die Zulässigkeit des Vorhabens im Vernehmlassungsverfahren zuhanden der Bundesbehörde.
-Art. 18
-Geringfügige Bauvorhaben
-1
-Die Justiz-, Gemeinde- und Kirchendirektion kann die Zuständigkeit für die Erteilung von Zustimmungen und Ausnahmen bei geringfügigen Bauvorhaben an
-den Regierungsstatthalter delegieren.
 
 1)
 2)
@@ -356,6 +364,12 @@ SR 700
 
 8
 
+Art. 18
+Geringfügige Bauvorhaben
+1
+Die Justiz-, Gemeinde- und Kirchendirektion kann die Zuständigkeit für die Erteilung von Zustimmungen und Ausnahmen bei geringfügigen Bauvorhaben an
+den Regierungsstatthalter delegieren.
+
 6 Enteignungsverfahren
 Art. 19
 Parteistellung des Kantons *
@@ -366,7 +380,7 @@ b
 
 sich auf einen kantonalen Überbauungsplan stützt, oder
 gestützt auf Artikel 6 Absatz 2 oder Artikel 8 Absatz 3 des Gesetzes über
-See- und Flussufer1) an der Stelle der Gemeinde handelt.
+See- und Flussufer2) an der Stelle der Gemeinde handelt.
 2
 Er wird im Verfahren durch die Bau-, Verkehrs- und Energiedirektion vertreten. *
 3
@@ -396,25 +410,21 @@ Die für die Ersatzvornahme zuständige Stelle erhebt bei der betroffenen
 Gemeinde die Kosten der Ersatzvornahme einschliesslich der Verwaltungskosten der kantonalen Organe. Sie zieht die Beiträge nach Abschnitt IV ab. *
 2
 
+2)
+
 …*
 
-3
-
-Ihre rechtskräftige Kostenverfügung ist einem vollstreckbaren gerichtlichen
-Urteil im Sinne von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes 2)
-gleichgestellt.3)
-
-1)
-2)
-3)
-
 BSG 704.1
-SR 281.1
-Entspricht dem bisherigen Absatz 2
 
 9
 
 704.111
+
+3
+
+Ihre rechtskräftige Kostenverfügung ist einem vollstreckbaren gerichtlichen
+Urteil im Sinne von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes 1)
+gleichgestellt.2)
 
 8 Schluss- und Übergangsbestimmungen
 Art. 22
@@ -446,17 +456,15 @@ der Publikation mit schriftlicher und begründeter Einsprache geltend machen,
 die Reduktion des Bauverbotsstreifens beeinträchtige die Erfüllung des Zwecks
 des Gesetzes über See- und Flussufer5) oder die Ausdehnung sei dafür unnötig. Das gleiche Recht haben die Organisationen, die sich dauernd mit der
 Wahrung der vom Gesetz über See- und Flussufer verfolgten Interessen befassen.
-3
 
-Die Gemeinde führt Einspracheverhandlungen durch und stellt den Antrag mit
-sechs Plänen und den unerledigten Einsprachen dem Regierungsstatthalter zu,
-der die Akten mit seinem Bericht an das Amt für Gemeinden und Raumordnung
-weiterleitet. *
-
+1)
+2)
 3)
 4)
 5)
 
+SR 281.1
+Entspricht dem bisherigen Absatz 2
 BSG 704.1
 Aufgehoben durch BauG vom 9. 6. 1985, BSG 721.0
 BSG 704.1
@@ -465,6 +473,12 @@ BSG 704.1
 
 10
 
+3
+
+Die Gemeinde führt Einspracheverhandlungen durch und stellt den Antrag mit
+sechs Plänen und den unerledigten Einsprachen dem Regierungsstatthalter zu,
+der die Akten mit seinem Bericht an das Amt für Gemeinden und Raumordnung
+weiterleitet. *
 4
 
 Das Amt für Gemeinden und Raumordnung entscheidet über die Ausdehnung
@@ -757,6 +771,10 @@ Beschluss
 18.06.2014
 18.06.2014
 18.06.2014
+06.12.2017
+06.12.2017
+06.12.2017
+06.12.2017
 
 12
 Inkrafttreten
@@ -780,6 +798,10 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Art. 10 Abs. 1
@@ -802,6 +824,10 @@ Art. 21 Abs. 1
 Art. 21 Abs. 2
 Art. 22 Abs. 2
 Art. 22 Abs. 3
+Art. 11 Abs. 1a
+Art. 13 Abs. 1, a
+Art. 13 Abs. 1, b
+Art. 13 Abs. 1a
 
 Änderung
 geändert
@@ -824,6 +850,10 @@ geändert
 aufgehoben
 geändert
 geändert
+eingefügt
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 14-64
@@ -846,6 +876,10 @@ BAG-Fundstelle
 14-64
 14-64
 14-64
+17-065
+17-065
+17-065
+17-065
 
 13
 
@@ -872,6 +906,7 @@ Art. 10 Abs. 1
 Art. 10 Abs. 2
 Art. 11
 Art. 11 Abs. 1
+Art. 11 Abs. 1a
 Art. 11 Abs. 2
 Art. 11 Abs. 3
 Art. 11 Abs. 4
@@ -881,6 +916,9 @@ Art. 11 Abs. 6
 Art. 11 Abs. 6
 Art. 12 Abs. 1
 Art. 13 Abs. 1
+Art. 13 Abs. 1, a
+Art. 13 Abs. 1, b
+Art. 13 Abs. 1a
 Art. 13 Abs. 2
 Art. 13 Abs. 2
 Art. 13 Abs. 3
@@ -891,10 +929,6 @@ Art. 14 Abs. 3, b
 Art. 14 Abs. 4
 Art. 14 Abs. 5
 Art. 15
-Art. 15
-Art. 16 Abs. 1
-Art. 16a
-Art. 16a Abs. 1
 
 Beschluss
 29.06.1983
@@ -916,6 +950,7 @@ Beschluss
 18.06.2014
 22.08.2001
 18.06.2014
+06.12.2017
 18.06.2014
 18.06.2014
 18.06.2014
@@ -925,6 +960,9 @@ Beschluss
 18.06.2014
 13.09.1995
 18.06.2014
+06.12.2017
+06.12.2017
+06.12.2017
 24.03.1993
 18.06.2014
 13.09.1995
@@ -935,10 +973,6 @@ Beschluss
 18.06.2014
 13.09.1995
 24.03.1993
-13.09.1995
-13.09.1995
-02.12.1992
-13.09.1995
 
 Inkrafttreten
 03.09.1983
@@ -960,6 +994,7 @@ Inkrafttreten
 01.01.2015
 01.01.2002
 01.01.2015
+01.01.2018
 01.01.2015
 01.01.2015
 01.01.2015
@@ -969,6 +1004,9 @@ Inkrafttreten
 01.01.2015
 01.01.1996
 01.01.2015
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.1933
 01.01.2015
 01.01.1996
@@ -979,10 +1017,6 @@ Inkrafttreten
 01.01.2015
 01.01.1996
 01.01.1993
-01.01.1996
-01.01.1996
-31.12.1992
-01.01.1996
 
 Änderung
 Erstfassung
@@ -1004,6 +1038,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -1013,6 +1048,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1023,10 +1061,6 @@ geändert
 aufgehoben
 geändert
 Titel geändert
-geändert
-geändert
-eingefügt
-geändert
 
 BAG-Fundstelle
 1983 d 198 | f 204
@@ -1048,6 +1082,7 @@ BAG-Fundstelle
 14-64
 01-60
 14-64
+17-065
 14-64
 14-64
 14-64
@@ -1057,6 +1092,9 @@ BAG-Fundstelle
 14-64
 95-61
 14-64
+17-065
+17-065
+17-065
 1993 d 254 | f 268
 14-64
 95-61
@@ -1067,13 +1105,13 @@ BAG-Fundstelle
 14-64
 95-61
 1993 d 254 | f 268
-95-61
-95-61
-1992 d 440 | f 461
-95-61
 
 704.111
 Element
+Art. 15
+Art. 16 Abs. 1
+Art. 16a
+Art. 16a Abs. 1
 Art. 17 Abs. 2
 Art. 17 Abs. 3
 Art. 19
@@ -1097,6 +1135,10 @@ Art. 24 Abs. 4
 
 14
 Beschluss
+13.09.1995
+13.09.1995
+02.12.1992
+13.09.1995
 13.11.1985
 13.11.1985
 18.06.2014
@@ -1119,6 +1161,10 @@ Beschluss
 13.11.1985
 
 Inkrafttreten
+01.01.1996
+01.01.1996
+31.12.1992
+01.01.1996
 01.01.1986
 01.01.1986
 01.01.2015
@@ -1143,6 +1189,10 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -1163,6 +1213,10 @@ geändert
 geändert
 
 BAG-Fundstelle
+95-61
+95-61
+1992 d 440 | f 461
+95-61
 1985 d 382 | f 398
 1985 d 382 | f 398
 14-64
