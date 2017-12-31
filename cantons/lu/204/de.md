@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "204"
 title: "Verordnung über die Aufnahme von Pflegekindern"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/180917/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/180919/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32109"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 204
 Verordnung
 über die Aufnahme von Pflegekindern
-vom 25. September 2001 (Stand 1. Juli 2014)
+vom 25. September 2001 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 8 Absatz 3, 33 Absatz 3 und 98 Absatz 2d des Einführungsgesetzes
@@ -68,13 +68,22 @@ Zivilgesetzbuch, EGZGB4). *
 § 2*
 
 Justiz- und Sicherheitsdepartement
-Das Justiz- und Sicherheitsdepartement ist zuständig für die Bewilligung der Pflegekinderaufnahme zum Zweck der späteren Adoption.
+Das Justiz- und Sicherheitsdepartement ist zuständig für die Bewilligung der Pflegekinderaufnahme zum Zweck der späteren Adoption und für die Beaufsichtigung des
+Pflegeverhältnisses. *
 1
 
 2
 
-Es zieht für die Abklärung die Gemeinde, in welcher die gesuchstellende Person Wohnsitz hat, oder geeignete Fachpersonen bei. Die Gemeinde wird für ihre Mitarbeit angemessen entschädigt, sofern die Entschädigung den gesuchstellenden Personen auferlegt
-werden kann.
+Für die Abklärung im Hinblick auf die Erteilung der Bewilligung zieht das Justiz- und
+Sicherheitsdepartement die Gemeinde am Wohnsitz der gesuchstellenden Person oder
+geeignete Fachpersonen bei. *
+3
+
+Für die Beaufsichtigung des Pflegeverhältnisses zieht es einen Berufsbeistand oder
+eine Berufsbeiständin am Wohnsitz der Pflegeltern oder eine andere geeignete Fachperson bei. *
+4
+
+Gemeinden und Fachpersonen werden angemessen entschädigt. *
 
 § 3*
 
@@ -177,6 +186,10 @@ Ingress
 § 1 Abs. 2
 § 1 Abs. 3
 §2
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 2 Abs. 3
+§ 2 Abs. 4
 §3
 § 4 Abs. 2
 
@@ -188,6 +201,10 @@ Beschlussdatum
 07.04.2014
 07.04.2014
 07.04.2014
+21.11.2017
+21.11.2017
+21.11.2017
+21.11.2017
 12.11.2013
 04.12.2012
 
@@ -199,6 +216,10 @@ Inkrafttreten
 01.07.2014
 01.07.2014
 01.07.2014
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2014
 01.01.2013
 
@@ -212,6 +233,10 @@ aufgehoben
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
 
 Fundstelle G
 G 2001 448
@@ -221,6 +246,10 @@ G 2014 181
 G 2014 181
 G 2014 181
 G 2014 181
+G 2017-108
+G 2017-108
+G 2017-108
+G 2017-108
 G 2013 587
 G 2012 353
 
@@ -239,6 +268,10 @@ Beschlussdatum
 07.04.2014
 07.04.2014
 07.04.2014
+21.11.2017
+21.11.2017
+21.11.2017
+21.11.2017
 
 Inkrafttreten
 01.01.2002
@@ -250,6 +283,10 @@ Inkrafttreten
 01.07.2014
 01.07.2014
 01.07.2014
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -261,6 +298,10 @@ Ingress
 § 1 Abs. 2
 § 1 Abs. 3
 §2
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 2 Abs. 3
+§ 2 Abs. 4
 
 Änderung
 Erstfassung
@@ -272,6 +313,10 @@ geändert
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2001 448
@@ -283,3 +328,7 @@ G 2014 181
 G 2014 181
 G 2014 181
 G 2014 181
+G 2017-108
+G 2017-108
+G 2017-108
+G 2017-108
