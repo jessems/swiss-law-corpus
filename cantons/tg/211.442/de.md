@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "211.442"
 title: "Verordnung des Regierungsrates zum Gesetz über Geoinformation"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/93128/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/184487/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18539"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz über
 Geoinformation
-vom 22. November 2011 (Stand 1. Januar 2016)
+vom 22. November 2011 (Stand 1. Januar 2018)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -23,7 +23,7 @@ Departement, Amt
 3 Soweit nichts anderes bestimmt ist, obliegt der Vollzug dem Amt für Geoinformation.
 § 2
 Koordinationsorgan
-1 Im Hinblick auf einen koordinierten Vollzug der Gesetzgebung über Geoinformati on durch Kanton, Gemeinden und Private erteilt das Departement dem Verein GIS
+1 Im Hinblick auf einen koordinierten Vollzug der Gesetzgebung über Geoinformation durch Kanton, Gemeinden und Private erteilt das Departement dem Verein GIS
 Verbund Thurgau (GIV) einen Leistungsauftrag.
 2 Der Leistungsauftrag umfasst insbesondere den Leistungskatalog, die Abgeltung
 und die Berichterstattung.
@@ -48,27 +48,30 @@ Regelungen zur Finanzierung.
 1)
 2)
 
-SR 510.6
-211.44
+SR 510.62
+211.441
 
 * Änderungstabelle am Schluss des Erlasses
 
 1
 
 211.442
+§ 4
 
 RRV Geoinformation (TG GeoIV)
 
-§ 4
 Begriffe
-1 Die Bedeutung der in dieser Verordnung verwendeten Begriffe entspricht den Begriffsbestimmungen des Bundesgesetzes über Geoinformation 1) und des dazugehörenden Verordnungsrechts2).
+
+Die Bedeutung der in dieser Verordnung verwendeten Begriffe entspricht den Begriffsbestimmungen des Bundesgesetzes über Geoinformation 3) und des dazugehörenden Verordnungsrechts4).
+1
+
 § 5
 Anhänge, Verzeichnis
 1 Die Anhänge zu dieser Verordnung enthalten:
 1.
 Anhang 1: Katalog der Geobasisdaten des kantonalen Rechts;
-2.
-Anhang 2: Andere elektronisch direkt zugängliche Geodaten.
+2. * Anhang 2: Andere elektronisch direkt zugängliche Geodaten;
+3. * Anhang 3: Preisliste für Geodatenbezug.
 2 Das Amt für Geoinformation führt ein Verzeichnis der kantonalen Ergänzungen
 zum Katalog der Geobasisdaten des Bundesrechts.
 3 Die Anhänge und das Verzeichnis werden unter Mitwirkung der nach der Fachgesetzgebung zuständigen Stellen vom Departement periodisch überprüft.
@@ -98,8 +101,8 @@ Verbindliche Normen
 Ämter des Kantons die für Geobasisdaten und Geometadaten verbindlichen Normen.
 2 Es berücksichtigt dabei die Vorgaben des Bundes und den Stand der Technik.
 
-1)
-2)
+3)
+4)
 
 2
 
@@ -171,7 +174,7 @@ Geometadaten
 Nachhaltige Verfügbarkeit
 1 Geobasisdaten sind so aufzubewahren, dass sie in Bestand und Qualität erhalten
 bleiben.
-2 Die Geobasisdaten sind nach anerkannten Normen und nach dem Stand der Tech nik zu sichern. Insbesondere sind die Daten periodisch in geeignete Datenformate
+2 Die Geobasisdaten sind nach anerkannten Normen und nach dem Stand der Technik zu sichern. Insbesondere sind die Daten periodisch in geeignete Datenformate
 auszulagern und separat sicher aufzubewahren.
 3 Für die zuständigen kantonalen Stellen bewahrt das Amt für Geoinformation die
 Geobasisdaten auf.
@@ -227,7 +230,7 @@ Geobasisdaten gelten sinngemäss.
 6. Geodienste
 § 22
 Dienste für Geobasisdaten
-1 Die Geobasisdaten werden durch folgende Geodienste zugänglich und nutzbar ge macht:
+1 Die Geobasisdaten werden durch folgende Geodienste zugänglich und nutzbar gemacht:
 1.
 durch Darstellungsdienste: alle Geobasisdaten der Zugangsberechtigungsstufen A und B;
 2.
@@ -244,12 +247,13 @@ der jeweiligen Fachgesetzgebung beim Kanton oder bei den Gemeinden.
 5
 
 211.442
+§ 24
 
 RRV Geoinformation (TG GeoIV)
 
-§ 24
 Bereichsübergreifende Geodienste
-1 Das Amt für Geoinformation betreibt die folgenden bereichsübergreifenden Geodienste:
+
+Das Amt für Geoinformation betreibt die folgenden bereichsübergreifenden Geodienste:
 1.
 vernetzter Suchdienst für die Geometadaten aller Geobasisdaten;
 2.
@@ -258,6 +262,8 @@ vernetzter Suchdienst für Geodienste im Sinne dieser Verordnung;
 Dienst für die Transformation zwischen den amtlichen Bezugsrahmen;
 4.
 vernetzter Zugang zu den Geobasisdaten.
+1
+
 § 25
 Ergänzende Weisungen
 1 Das Amt für Geoinformation kann für Geodienste Weisungen über die qualitativen
@@ -293,12 +299,14 @@ SR 510.622.4
 
 RRV Geoinformation (TG GeoIV)
 
+§ 29
+
 211.442
 
-§ 29
 Verantwortliche Stelle
-1 Das Amt für Geoinformation ist die für den Kataster verantwortliche Stelle.
-2 Es erarbeitet das technische Lösungskonzept für die Einführung und den Betrieb
+
+Das Amt für Geoinformation ist die für den Kataster verantwortliche Stelle.
+Es erarbeitet das technische Lösungskonzept für die Einführung und den Betrieb
 des Katasters sowie die erforderlichen Rahmen- und Datenmodelle.
 3 Es erlässt die notwendigen ergänzenden Regelungen, insbesondere bezüglich:
 1.
@@ -309,6 +317,9 @@ Aufbau und Betrieb der Datensammelstellen;
 Einzelheiten des Beglaubigungsverfahrens;
 4.
 Qualitätssicherung.
+1
+2
+
 § 30
 Organisation
 1 Die Zuständigkeiten für die Führung und den Betrieb des Katasters gliedern sich
@@ -327,7 +338,7 @@ Bereitstellung der Daten
 der Daten Private beauftragen.
 2 Die Daten sind zeitgerecht und in der verlangten Qualität den Datensammelstellen
 zur Verfügung zu stellen.
-3 Im Übrigen richten sich die Aufgaben nach Artikel 5 ÖREBKV1).
+3 Im Übrigen richten sich die Aufgaben nach Artikel 5 ÖREBKV2).
 § 32
 Datensammelstellen
 1 Datensammelstelle für Daten im Zuständigkeitsbereich des Kantons ist das Amt für
@@ -340,23 +351,26 @@ Private oder die kantonale Datensammelstelle beauftragen.
 3 Die Datensammelstellen prüfen die Daten in technischer Hinsicht und übermitteln
 sie an die katasterführende Stelle.
 
-1)
+2)
 
 SR 510.622.4
 
 7
 
 211.442
+§ 33
+1
 
 RRV Geoinformation (TG GeoIV)
 
-§ 33
 Katasterführung
-1 Katasterführende Stelle für den ganzen Kanton ist das Amt für Geoinformation.
+
+Katasterführende Stelle für den ganzen Kanton ist das Amt für Geoinformation.
+
 § 34
 Auszüge und Beglaubigungen
 1 Auszüge aus dem Kataster werden vom Amt für Geoinformation mittels Darstellungsdienst zugänglich gemacht.
-2 Für die Beglaubigung der Auszüge nach Artikel 14 und 15 ÖREBKV 1) sind die im
+2 Für die Beglaubigung der Auszüge nach Artikel 14 und 15 ÖREBKV2) sind die im
 betreffenden Gebiet zuständigen Nachführungsgeometer beziehungsweise deren
 stellvertretende Person berechtigt.
 § 35
@@ -382,7 +396,7 @@ Digitaler Leitungskataster
 ober- und unterirdischen baulichen Anlagen zur Versorgung und Entsorgung im
 Gemeindegebiet.
 
-1)
+2)
 
 8
 
@@ -390,20 +404,24 @@ SR 510.622.4
 
 RRV Geoinformation (TG GeoIV)
 
+§ 39
+
 211.442
 
-§ 39
 Aufsicht
-1 Die Aufsicht obliegt dem Amt für Geoinformation und umfasst insbesondere:
+
+Die Aufsicht obliegt dem Amt für Geoinformation und umfasst insbesondere:
 1.
-Erlass von administrativen und technischen Vorschriften für die Erfassung und
-Nachführung, namentlich Objektkatalog, Geodatenmodell und Darstellungsmodell;
+Erlass von administrativen und technischen Vorschriften für die Erfassung
+und Nachführung, namentlich Objektkatalog, Geodatenmodell und Darstellungsmodell;
 2.
 Festlegung der Mindestanforderungen an die Qualität;
 3.
 Überprüfung der Einhaltung von Vorschriften und Anforderungen;
 4.
 Bereitstellung von Werkzeugen zur technischen Qualitätsprüfung.
+1
+
 § 40
 Form
 1 Die Daten des Leitungskatasters werden in digitaler Form als Geobasisdaten nach
@@ -447,11 +465,17 @@ RRV Geoinformation (TG GeoIV)
 
 10. Finanzierung
 § 44
-Kostentragung
+Kosten für die Erfassung, Anpassung und Nachführung *
 1 Die Kosten für die Erfassung, Anpassung und Nachführung der Geodaten trägt die
 nach der Fachgesetzgebung zuständige Stelle.
 2 Ergibt sich aus der Fachgesetzgebung keine zuständige Stelle, sind die Kosten von
 der im Geobasisdatenkatalog bezeichneten zuständigen Stelle zu tragen.
+§ 44a * Kosten für den Bezug
+1 Die Kosten für die Aufarbeitung und Bereitstellung von Geodaten können dem Bezüger oder der Bezügerin verrechnet werden, unter Vorbehalt von Regelungen, die
+einen unentgeltlichen Austausch von Geodaten vorsehen.
+2 Für den Bezug der Geodaten gemäss Anhang 3 können die dort festgelegten Beträge verlangt werden. Für den Bezug anderer aufgearbeiteter und bereitgestellter Geodaten kann der Betrag vereinbart werden.
+3 Für den Bezug von Geodaten über das Portal "opendata.swiss" werden keine
+Kosten erhoben.
 
 11. Schlussbestimmungen
 § 45
@@ -483,28 +507,53 @@ RRV Geoinformation (TG GeoIV)
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 5 Abs. 1, 2.
+§ 5 Abs. 1, 3.
+§ 44
+§ 44a
 Anhang 1
 Anhang 2
+Anhang 3
 
 Beschluss
 22.11.2011
+12.12.2017
+12.12.2017
+12.12.2017
+12.12.2017
 27.10.2015
 27.10.2015
+12.12.2017
 
 Inkrafttreten
 01.01.2012
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2016
 01.01.2016
+01.01.2018
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+Titel geändert
+eingefügt
 Inhalt geändert
 Inhalt geändert
+eingefügt
 
 Amtsblatt
 ABl. 47/2011
+50/2017
+50/2017
+50/2017
+50/2017
 44/2015
 44/2015
+50/2017
 
 11
 
@@ -1881,3 +1930,40 @@ X
 58-AGI
 59-AGI
 60-AGI
+
+211.442
+Anhang 3
+Preisliste für Geodatenbezug
+Analoge Daten / pdf
+Katasterkopie resp. pdf bis A3 nicht beglaubigt
+Katasterkopie bis A3 beglaubigt
+Plankopie resp. pdf Werkinformation bis A3, 1. Medium
+Plankopie resp. pdf Werkinformation bis A3, je weiteres Medium
+weitere Exemplare desselben Ausschnitts bei gleichzeitigem Bezug
+pro Exemplar
+
+Betrag in Fr.
+50.–
+80.–
+50.–
+10.–
+5.–
+
+Digitale Daten (gleiche Ansätze für ThurGIS-Shop und Geometer)
+Amtliche Vermessung ohne nachträgliche Beglaubigung
+Amtliche Vermessung mit einmaliger nachträglicher Beglaubigung
+Werkinformation, 1. Medium
+Werkinformation je weiteres Medium, gleicher Ausschnitt
+
+80.–
+130.–
+80.–
+30.–
+
+Beglaubigung (gemäss Vorgabe swisstopo)
+Beglaubigung eines Planausschnittes, für ein oder mehrere Exemplare
+desselben Ausschnitts
+
+50.–
+
+1
