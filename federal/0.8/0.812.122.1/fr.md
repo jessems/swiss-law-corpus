@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convention du 16 novembre 1989 contre le dopage (avec annexe)"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20170101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 22 septembre 19921
 Instrument de ratification déposé par la Suisse le 5 novembre 1992
 Entrée en vigueur pour la Suisse le 1er janvier 1993
 
-(Etat le 1er janvier 2017)
+(Etat le 1er janvier 2018)
 
 Préambule
 Les Etats membres du Conseil de l’Europe,
@@ -558,13 +558,13 @@ Dopage. Conv.
 0.812.122.1
 Annexe4
 
-La liste des interdictions 2017/Code mondial antidopage:
+La liste des interdictions 2018/Code mondial antidopage:
 substances et méthodes interdites en permanence
 (en et hors compétition)
 
 4
 
-Cette annexe n’est pas publiée au RO (RO 2017 465). Elle peut être obtenue auprès de
+Cette annexe n’est pas publiée au RO (RO 2018 33). Elle peut être obtenue auprès de
 l’Office fédéral du sport, 2532 Macolin.
 
 11
@@ -573,7 +573,9 @@ l’Office fédéral du sport, 2532 Macolin.
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
-Champ d’application le 19 décembre 20115
+Champ d’application le 30 novembre 20175
+Entrée en vigueur
+
 Etats parties
 
 Ratification
@@ -617,9 +619,8 @@ Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
-Malte
+Maroc
 Moldova*
-Monaco
 
 15 novembre
 28 avril
@@ -713,9 +714,8 @@ Monaco
 17 mai
 21 juin
 30 mars
-3 novembre
+19 juin
 27 janvier
-28 novembre
 
 1991
 2003
@@ -729,9 +729,8 @@ Monaco
 1996
 1996
 1994 A
-2011
+2013 A
 2009
-2003
 
 1er mars
 1er juillet
@@ -745,9 +744,8 @@ Monaco
 1er juillet
 1er août
 1er mai
-1er janvier
+1er octobre
 1er mars
-1er janvier
 
 1991
 2003
@@ -761,23 +759,23 @@ Monaco
 1996
 1996
 1994
-2012
+2013
 2009
-2004
 
 5
 
 12
 
-Entrée en vigueur
-
-RO 1995 4421, 1998 880, 1999 2857, 2000 2584, 2002 473, 2003 2371, 2004 1307,
-2005 1007, 2007 4465, 2009 1133 et 2012 433. Une version du champ d’application mise
-à jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
+RO 1993 1238, 1995 4421, 1998 880, 1999 2857, 2000 2584, 2002 473, 2003 2371, 2004
+1307, 2005 1007, 2007 4465, 2009 1133, 2012 433, 2018 33. Une version du champ
+d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 0.812.122.1
 
 Dopage. Conv.
+
+Entrée en vigueur
 
 Etats parties
 
@@ -789,8 +787,7 @@ Signature sans
 réserve de ratification
 (Si)
 
-Entrée en vigueur
-
+Monaco
 Monténégro
 Norvège
 Pays-Bas b
@@ -815,24 +812,28 @@ Tunisie
 Turquie
 Ukraine
 
+28 novembre
 6 juin
 16 novembre
 11 avril
 1er janvier
 1er janvier
 
+2003
 2006 S
 1989 Si
 1995
 2009
 2009
 
+1er janvier
 6 juin
 1er mars
 1er juin
 1er janvier
 1er janvier
 
+2004
 2006
 1990
 1995

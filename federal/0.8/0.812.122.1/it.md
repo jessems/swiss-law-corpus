@@ -4,26 +4,26 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convenzione del 16 novembre 1989 contro il doping (con all.)"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20170101-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.812.122.1
 
 Convenzione
 contro il doping
 Conclusa a Strasburgo il 16 novembre 1989
-Approvata dall’Assemblea federale il 22 settembre 19922
+Approvata dall’Assemblea federale il 22 settembre 19921
 Ratificata con strumento depositato dalla Svizzera il 5 novembre 1992
 Entrata in vigore per la Svizzera il 1° gennaio 1993
 
-(Stato 1° gennaio 2017)
+(Stato 1° gennaio 2018)
 
 Preambolo
-Gli Stati membri del Consiglio d’Europa, gli altri Stati Parte della Convenzione culturale europea3 come pure gli altri Stati firmatari della presente Convenzione;
+Gli Stati membri del Consiglio d’Europa, gli altri Stati Parte della Convenzione culturale europea2 come pure gli altri Stati firmatari della presente Convenzione;
 considerato che lo scopo del Consiglio d’Europa è di realizzare un’unione più stretta
 tra i suoi membri al fine di salvaguardare e promuovere gli ideali e i principi che costituiscono il loro patrimonio comune e di favorire il loro progresso economico e
 sociale;
@@ -44,10 +44,8 @@ responsabili dello sport ed in particolare la Risoluzione n. 1 adottata alla 6a 
 
 RU 1993 1238; FF 1992 II 1137
 1
-Dal testo originale francese.
-2
 RU 1993 1237
-3
+2
 RS 0.440.1
 
 1
@@ -441,7 +439,7 @@ Art. 16
 (1) Dopo l’entrata in vigore della presente Convenzione, il Comitato dei ministri del
 Consiglio d’Europa, dopo aver consultato le Parti, potrà invitare ogni Stato non
 membro ad aderire alla Convenzione, mediante una decisione presa a maggioranza
-prevista dall’articolo 20 lettera d dello Statuto del Consiglio d’Europa4 e all’unanimità dei rappresentanti degli Stati contraenti che dispongono di un seggio nel Comitato.
+prevista dall’articolo 20 lettera d dello Statuto del Consiglio d’Europa3 e all’unanimità dei rappresentanti degli Stati contraenti che dispongono di un seggio nel Comitato.
 (2) Per ogni Stato aderente, la Convenzione entrerà in vigore il primo giorno del
 mese che segue lo scadere del periodo di un mese dopo la data di deposito dello
 strumento d’adesione presso il Segretario Generale del Consiglio d’Europa.
@@ -463,7 +461,7 @@ Il Segretario Generale del Consiglio d’Europa notifica alle Parti e agli altri
 membri del Consiglio d’Europa, agli altri Stati Parte alla Convenzione culturale europea, agli Stati che hanno partecipato all’elaborazione della presente Convenzione e
 ad ogni Stato che vi ha aderito o che è stato invitato ad aderire:
 
-4
+3
 
 RS 0.192.030
 
@@ -526,16 +524,16 @@ aderirvi.
 Doping. Conv.
 
 0.812.122.1
-Allegato5
+Allegato4
 
-Elenco dei divieti 2017/Codice mondiale contro il doping: agenti
+Elenco dei divieti 2018/Codice mondiale contro il doping: agenti
 dopanti e metodi di doping vietati in permanenza (in e fuori
 competizione)
 
-5
+4
 
-Non pubblicato nella RU (RU 2017 465) , ottenibile presso l’Ufficio federale dello sport,
-2532 Macolin.
+L’all. non è pubblicato nella RU (RU 2018 33). È ottenibile presso l’Ufficio federale dello
+sport, 2532 Macolin.
 
 11
 
@@ -543,7 +541,9 @@ Non pubblicato nella RU (RU 2017 465) , ottenibile presso l’Ufficio federale d
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
-Campo d’applicazione il 19 dicembre 20116
+Campo d’applicazione il 30 novembre 20175
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
@@ -585,10 +585,10 @@ Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
+Malta
+Marocco
 Moldova*
 Monaco
-Montenegro
-Norvegia
 
 15 novembre
 19 settembre
@@ -669,10 +669,10 @@ Norvegia
 17 maggio
 21 giugno
 30 marzo
+3 novembre
+19 giugno
 27 gennaio
 28 novembre
-6 giugno
-16 novembre
 
 1991
 2003
@@ -686,10 +686,10 @@ Norvegia
 1996
 1996
 1994 A
+2011
+2013 A
 2009
 2003
-2006 S
-1989 F
 
 1° marzo
 1° luglio
@@ -703,16 +703,14 @@ Norvegia
 1° luglio
 1° agosto
 1° maggio
+1° gennaio
+1° ottobre
 1° marzo
 1° gennaio
-6 giugno
-1° marzo
 
-6
+5
 
 12
-
-Entrata in vigore
 
 1991
 0200
@@ -726,19 +724,21 @@ Entrata in vigore
 1996
 1996
 1994
+2012
+2013
 2009
 2004
-2006
-1990
 
-RU 1995 4422, 1998 879, 1999 2857, 2000 2584, 2002 473, 2003 2371, 2004 1307, 2005
-1007, 2007 4465, 2009 1133 e 2012 433.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 1993 1238, 1995 4422, 1998 879, 1999 2857, 2000 2584, 2002 473, 2003 2371, 2004
+1307, 2005 1007, 2007 4465, 2009 1133, 2012 433 e 2018 33.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 0.812.122.1
 
 Doping. Conv.
+
+Entrata in vigore
 
 Stati partecipanti
 
@@ -749,9 +749,8 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
-Entrata in vigore
-
-Malta
+Montenegro
+Norvegia
 Paesi Bassi* b
 Curaçao
 Parte caraibica (Bonaire,
@@ -775,15 +774,18 @@ Turchia
 Ucraina
 Ungheria
 
-3 novembre
+6 giugno
+16 novembre
 1° gennaio
 1° gennaio
 
-2011
+2006 S
+1989 F
 1000
 2009
 
-1° gennaio
+6 giugno
+1° marzo
 1° gennaio
 1° gennaio
 
@@ -857,7 +859,8 @@ Ungheria
 1° marzo
 1990
 
-2012
+2006
+1990
 1000
 2009
 
