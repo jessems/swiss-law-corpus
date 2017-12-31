@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/71"
 title: "Bundesgesetz vom 17. Juni 2005 über Massnahmen zur Bekämpfung der Schwarzarbeit (Bundesgesetz gegen die Schwarzarbeit, BGSA)"
 short: "BGSA"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/71/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-71-20130101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/71/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-71-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Bundesgesetz
 über Massnahmen zur Bekämpfung der Schwarzarbeit
 (Bundesgesetz gegen die Schwarzarbeit, BGSA)
-vom 17. Juni 2005 (Stand am 1. Januar 2013)
+vom 17. Juni 2005 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 110 Absatz 1 Buchstaben a, b und d der Bundesverfassung1,
@@ -29,25 +29,26 @@ es administrative Erleichterungen sowie Kontroll- und Sanktionsmassnahmen vor.
 2. Abschnitt:
 Vereinfachtes Abrechnungsverfahren für Sozialversicherungsbeiträge
 und Steuern
-Art. 2
+Art. 23
 
 Geltungsbereich
 
-Arbeitgeber können die Löhne der in ihrem Betrieb beschäftigten Arbeitnehmerinnen und Arbeitnehmer im vereinfachten Verfahren nach Artikel 3 abrechnen, sofern:
+1 Arbeitgeber können die Löhne der in ihrem Betrieb beschäftigten Arbeitnehmerin-
+
+nen und Arbeitnehmer im vereinfachten Verfahren nach Artikel 3 abrechnen, sofern:
 a.
 
 der einzelne Lohn den Grenzbetrag nach Artikel 7 des Bundesgesetzes vom
-25. Juni 19823 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge nicht übersteigt;
+25. Juni 19824 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge nicht übersteigt;
 
 b.
 
-die gesamte jährliche Lohnsumme des Betriebes den zweifachen Betrag der
-maximalen jährlichen Altersrente der AHV nicht übersteigt; und
+die gesamte jährliche Lohnsumme aller Arbeitnehmerinnen und Arbeitnehmer den zweifachen Betrag der maximalen jährlichen Altersrente der AHV
+nicht übersteigt; und
 
 c.
 
-die Löhne des gesamten Personals im vereinfachten Verfahren abgerechnet
-werden.
+die Löhne aller Arbeitnehmerinnen und Arbeitnehmer im vereinfachten Verfahren abgerechnet werden.
 
 AS 2007 359
 1
@@ -55,23 +56,37 @@ SR 101
 2
 BBl 2002 3605
 3
+Fassung gemäss Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5521; BBl 2016 157).
+4
 SR 831.40
 
 1
 
 822.41
-Art. 3
 
 Arbeitnehmerschutz
+
+2 Das vereinfachte Verfahren nach Artikel 3 ist nicht anwendbar für:
+
+a.
+
+Kapitalgesellschaften und Genossenschaften;
+
+b.
+
+die Mitarbeit des Ehegatten oder der Ehegattin sowie der Kinder im eigenen
+Betrieb.
+
+Art. 3
 
 Verfahren
 
 1 Die Anmeldung erfolgt bei der AHV-Ausgleichskasse für die Alters-, Hinterlasse-
 
-nen- und Invalidenversicherung, die Erwerbsersatzordnung, die Arbeitslosenversicherung, die Familienzulagen in der Landwirtschaft, die Unfallversicherung und für die
-Steuern nach Artikel 37a des Bundesgesetzes vom 14. Dezember 19904 über die
-direkte Bundessteuer und Artikel 11 Absatz 4 des Bundesgesetzes vom 14. Dezember
-19905 über die Harmonisierung der direkten Steuern der Kantone und Gemeinden.
+nen- und Invalidenversicherung, die Erwerbsersatzordnung, die Arbeitslosenversicherung, die Familienzulagen, die Unfallversicherung und für die Steuern nach
+Artikel 37a des Bundesgesetzes vom 14. Dezember 19905 über die direkte Bundessteuer (DBG) und Artikel 11 Absatz 4 des Bundesgesetzes vom 14. Dezember 19906
+über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (StHG).7
 2 Die AHV-Ausgleichskasse erhebt die Sozialversicherungsbeiträge und die Steuern.
 
 Die Prämien der obligatorischen Unfallversicherung werden direkt durch die Unfallversicherer erhoben. Weitergehende Vereinbarungen zwischen AHV-Ausgleichskassen und Unfallversicherern bleiben vorbehalten.
@@ -93,22 +108,25 @@ zu den kontrollierten Personen stehen.
 
 jährlich Bericht über seine Tätigkeit.
 
-4. Abschnitt: Schweigepflicht
-Art. 5
-Die am Vollzug dieses Gesetzes beteiligten Personen sind bezüglich aller Feststellungen, die sie in Ausübung ihrer Kontrolltätigkeit machen, zur Verschwiegenheit
-verpflichtet.
-
-4
 5
+6
+7
 
 2
 
 SR 642.11
 SR 642.14
+Fassung gemäss Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5521; BBl 2016 157).
 
-Bundesgesetz gegen die Schwarzarbeit
+BG gegen die Schwarzarbeit
 
 822.41
+
+4. Abschnitt: Schweigepflicht
+Art. 5
+Die am Vollzug dieses Gesetzes beteiligten Personen sind bezüglich aller Feststellungen, die sie in Ausübung ihrer Kontrolltätigkeit machen, zur Verschwiegenheit
+verpflichtet.
 
 5. Abschnitt: Durchführung der Kontrollen
 Art. 6
@@ -122,10 +140,8 @@ Kompetenzen
 
 1 Die mit der Kontrolle betrauten Personen dürfen:
 
-a.
-
-Betriebe oder Arbeitsplätze während der Arbeitszeit der dort tätigen Personen betreten;
-
+a.8 Betriebe und andere Arbeitsorte während der Arbeitszeit der dort tätigen
+Personen betreten;
 b.
 
 von den Arbeitgebern sowie den Arbeitnehmerinnen und Arbeitnehmern alle
@@ -160,19 +176,11 @@ Die kontrollierten Personen und Betriebe sind verpflichtet, den mit der Kontroll
 betrauten Personen auf Verlangen alle für den Kontrollauftrag erforderlichen Unterlagen herauszugeben und Auskünfte zu erteilen. Sie müssen ihnen freien Zutritt zu
 Betrieben und Arbeitsplätzen während der Arbeitszeit der dort tätigen Personen
 gewähren.
-Art. 9
 
-Protokolle
+8
 
-1 Die mit der Kontrolle betrauten Personen halten die von ihnen gemachten Fest-
-
-stellungen in einem Protokoll fest. In dieses dürfen nur Feststellungen aufgenommen
-werden, die einen Bezug zum Kontrollgegenstand nach Artikel 6 haben. Kopierte
-Unterlagen sind dem Protokoll beizulegen.
-2 Die mit der Kontrolle betrauten Personen müssen das Protokoll unverzüglich von
-
-den kontrollierten Personen unterzeichnen lassen.
-3 Das kantonale Kontrollorgan:
+Fassung gemäss Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5521; BBl 2016 157).
 
 3
 
@@ -180,36 +188,51 @@ den kontrollierten Personen unterzeichnen lassen.
 
 Arbeitnehmerschutz
 
+Art. 99
+
+Protokolle
+
+1 Die mit der Kontrolle betrauten Personen halten die von ihnen gemachten Feststel-
+
+lungen in einem Protokoll fest. In dieses dürfen nur Feststellungen aufgenommen
+werden, die einen Bezug zum Kontrollgegenstand nach Artikel 6 haben. Kopierte
+Unterlagen sind dem Protokoll beizulegen.
+2 Die mit der Kontrolle betrauten Personen müssen das Protokoll unverzüglich von
+
+den kontrollierten Personen unterzeichnen lassen.
+3 Die mit der Kontrolle betrauten Personen:
+
 a.
 
-leitet das Protokoll an die Behörden und Organisationen weiter, die für Ermittlungen und Entscheide bezüglich der bei der Kontrolle festgestellten
-Verstösse zuständig sind;
+leiten das Protokoll an die Behörden und Organisationen weiter, die für Ermittlungen und Entscheide bezüglich der bei der Kontrolle festgestellten
+Anhaltspunkte für einen Verstoss zuständig sind;
 
 b.
 
-stellt den kontrollierten Personen und Betrieben eine Kopie des Protokolls
+stellen den kontrollierten Personen und Betrieben eine Kopie des Protokolls
 zu;
 
 c.
 
-stellt den Auskunftspersonen einen Auszug aus dem Protokoll mit den von
-ihnen gemachten Aussagen zu.
+stellen den Auskunftspersonen auf deren Verlangen einen Auszug aus dem
+Protokoll mit den von ihnen gemachten Aussagen zu.
 
-4 Ergeben sich im Rahmen der Kontrollen nach Artikel 6 Anhaltspunkte dafür, dass
+4 Sie weisen die betroffenen Personen darauf hin, dass sie ein Recht auf eine Kopie
 
-ein Verstoss gegen das Mehrwertsteuergesetz vom 2. September 19996 vorliegt, so
-teilt das kantonale Kontrollorgan seine Feststellungen den dafür zuständigen Behörden mit, damit diese eine Untersuchung vornehmen und einen Entscheid fällen
-können.
+des Protokolls beziehungsweise auf einen Auszug daraus haben.
 
 6. Abschnitt: Verfolgung von Verstössen
-Art. 10
-1 Die Verwaltungs- und Gerichtsbehörden wenden die Sanktionen und administrati-
+Art. 1010
+Die Behörden, die für die Sanktionen und administrativen Massnahmen im Zusammenhang mit dem Kontrollgegenstand nach Artikel 6 zuständig sind, informieren die
+folgenden Behörden über ihre in Rechtskraft erwachsenen Entscheide und Urteile:
+a.
 
-ven Massnahmen an, die sich aus den auf das betreffende Gebiet anwendbaren
-Bestimmungen ergeben.
-2 Sie informieren die für die Sanktionen nach Artikel 13 zuständigen Behörden über
+die zuständige kantonale Behörde nach Artikel 13 Absatz 1;
 
-ihre in Rechtskraft erwachsenen Entscheide und Urteile.
+b.
+
+das kantonale Kontrollorgan, sofern dieses bei der Sachverhaltsabklärung
+mitgewirkt hat.
 
 7. Abschnitt: Zusammenarbeit
 Art. 11
@@ -217,28 +240,34 @@ Art. 11
 Zusammenarbeit der Kontrollorgane mit anderen Behörden und
 Organisationen
 
-1 Die zuständigen Behörden der Kantone und des Bundes in Sachen Arbeitsinspek-
+1 Die zuständigen Behörden der Gemeinden, der Kantone und des Bundes in Sachen
 
-tion, Arbeitsmarkt und Arbeitslosenversicherung, Beschäftigung, Polizei, Flüchtlingswesen, Ausländerpolizei, Zivilstand und Steuerwesen arbeiten mit den kantonalen Kontrollorganen zusammen; dasselbe gilt für die Behörden der Kantone und
-des Bundes und die privaten Organisationen, die für den Vollzug der Sozialversicherungsgesetzgebung zuständig sind.
+Arbeitsinspektion, Arbeitsmarkt und Arbeitslosenversicherung, Beschäftigung,
+Sozialhilfe, Polizei, Flüchtlingswesen, Ausländerpolizei, Einwohnerkontrolle, Zivil9
+10
+
+4
+
+Fassung gemäss Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5521; BBl 2016 157).
+Fassung gemäss Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5521; BBl 2016 157).
+
+BG gegen die Schwarzarbeit
+
+822.41
+
+stand und Steuerwesen sowie das Grenzwachtkorps arbeiten mit den kantonalen
+Kontrollorganen zusammen; dasselbe gilt für die Behörden der Kantone und des
+Bundes und die privaten Organisationen, die für den Vollzug der Sozialversicherungsgesetzgebung zuständig sind.11
 2 Die Behörden und Organisationen nach Absatz 1 informieren das kantonale Kon-
 
 trollorgan über Feststellungen, die sie im Rahmen ihrer Tätigkeit machen und die
 Anhaltspunkte für das Vorliegen von Schwarzarbeit sind.
+3 Die Behörden und Organisationen nach Absatz 1 und das kantonale Kontrollorgan
 
-6
-
-4
-
-[AS 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545
-Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411 Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5. AS 2009 5203 Art. 110]. Siehe
-heute: das BG vom 12. Juni 2009 (SR 641.20).
-
-Bundesgesetz gegen die Schwarzarbeit
-
+informieren sich gegenseitig über den Fortgang der Verfahren.12
 Art. 12
-
-822.41
 
 Mitteilung von Kontrollergebnissen
 
@@ -252,11 +281,8 @@ zu meldende Einkommen fest.
 Bundes, die für den Vollzug der Sozialversicherungsgesetzgebung zuständigen
 Behörden der Kantone und des Bundes sowie die in diesen Bereichen zuständigen
 privaten Organisationen geben die Ergebnisse ihrer Kontrollen den Asyl- und Ausländerbehörden bekannt, wenn:
-a.
-
-die betroffene Person aus unselbständiger oder selbständiger Erwerbstätigkeit ein Einkommen erzielt hat, für das die Sozialversicherungsbeiträge
-(AHV, IV, EO, ALV) nicht entrichtet wurden; und
-
+a.13 die betroffene Person aus unselbstständiger oder selbstständiger Erwerbstätigkeit ein Einkommen erzielt hat, für das die Sozialversicherungsbeiträge an
+die AHV, IV, EO oder ALV oder die Familienzulagen nicht entrichtet wurden; und
 b.
 
 sich nicht sogleich ergibt, dass der Aufenthalt der betroffenen Person mit
@@ -269,10 +295,12 @@ der Ausübung einer Erwerbstätigkeit das Sozialversicherungs-, Ausländer- oder
 Quellensteuerrecht missachtet worden ist.
 4 Als gegebenenfalls betroffene Behörden gelten:
 
-a.
+a.14 die AHV-Ausgleichskassen und die Familienausgleichskassen;
 
-die AHV-Ausgleichskassen und die Familienausgleichskassen kantonalen
-Rechts;
+11
+12
+13
+14
 
 b.
 
@@ -281,6 +309,20 @@ die Unfallversicherer;
 c.
 
 die Durchführungsstellen der Arbeitslosenversicherung;
+Fassung gemäss Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5521; BBl 2016 157).
+Eingefügt durch Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5521; BBl 2016 157).
+Fassung gemäss Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5521; BBl 2016 157).
+Fassung gemäss Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5521; BBl 2016 157).
+
+5
+
+822.41
+
+Arbeitnehmerschutz
 
 d.
 
@@ -290,11 +332,44 @@ e.
 
 die Asyl- und Ausländerbehörden;
 
-f.7
+f.15
 
 die zuständige IV-Stelle.
 
 5 Der Bundesrat regelt das Verfahren.
+6 Das kantonale Kontrollorgan oder Dritte, an die die Kantone Kontrolltätigkeiten
+
+delegiert haben, informieren die zuständigen Behörden oder Organe, wenn sich im
+Rahmen der Kontrollen nach Artikel 6 Anhaltspunkte dafür ergeben, dass ein
+Verstoss vorliegt:
+a.
+
+gegen das Mehrwertsteuergesetz vom 12. Juni 200916;
+
+b.
+
+gegen das Entsendegesetz vom 8. Oktober 199917;
+
+c.
+
+gegen das Arbeitsgesetz vom 13. März 196418;
+
+d.
+
+gegen kantonales Sozialhilferecht;
+
+e.
+
+gegen das DBG19, das StHG20 oder ein kantonales Steuergesetz betreffend
+die direkten Steuern; oder
+
+f.
+
+gegen einen allgemeinverbindlich erklärten Gesamtarbeitsvertrag.21
+
+7 Die zuständige Behörde oder das zuständige Organ führt eine Untersuchung durch
+
+und fällt einen Entscheid.22
 
 8. Abschnitt:
 Sanktionen im Bereich des öffentlichen Beschaffungswesens
@@ -303,22 +378,37 @@ Art. 13
 1 Der
 
 Arbeitgeber, der wegen schwerwiegender oder wiederholter Missachtung
-seiner Melde- und Bewilligungspflichten gemäss Sozialversicherungs- oder Auslän-
+seiner Melde- und Bewilligungspflichten gemäss Sozialversicherungs- oder Ausländerrecht rechtskräftig verurteilt worden ist, wird von der zuständigen kantonalen
+Behörde während höchstens fünf Jahren von künftigen Aufträgen des öffentlichen
+Beschaffungswesens auf kommunaler, kantonaler und eidgenössischer Ebene ausgeschlossen oder es können ihm während höchstens fünf Jahren Finanzhilfen angemessen gekürzt werden.
 
-7
+15
+16
+17
+18
+19
+20
+21
+22
+
+6
 
 Eingefügt durch Anhang Ziff. 7 des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
 1. Jan. 2008 (AS 2007 5129 5147; BBl 2005 4459).
+SR 641.20
+SR 823.20
+SR 822.11
+SR 642.11
+SR 642.14
+Eingefügt durch Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5521; BBl 2016 157).
+Eingefügt durch Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5521; BBl 2016 157).
 
-5
+BG gegen die Schwarzarbeit
 
 822.41
 
-Arbeitnehmerschutz
-
-derrecht rechtskräftig verurteilt worden ist, wird von der zuständigen kantonalen
-Behörde während höchstens fünf Jahren von künftigen Aufträgen des öffentlichen
-Beschaffungswesens auf kommunaler, kantonaler und eidgenössischer Ebene ausgeschlossen oder es können ihm während höchstens fünf Jahren Finanzhilfen angemessen gekürzt werden.
 2 Die zuständige kantonale Behörde stellt dem SECO eine Kopie ihres Entscheids
 
 zu.
@@ -357,25 +447,25 @@ wirtschaftlichen Interessen ihrer Mitglieder wahren, ein Klagerecht auf Feststel
 Arbeitgeber geltend machen könnte.
 2 Eine nach Absatz 1 eingereichte Feststellungsklage unterbricht die Verjährung im
 
-Sinne von Artikel 135 des Obligationenrechts8.
+Sinne von Artikel 135 des Obligationenrechts23.
 3 Die Klage muss bei einem Gericht eingereicht werden, das nach Artikel 343 Ab-
 
 satz 2 des Obligationenrechts und Artikel 24 des Gerichtsstandsgesetzes vom
-24. März 20009 für Streitigkeiten aus dem Arbeitsverhältnis zuständig ist.
+24. März 200024 für Streitigkeiten aus dem Arbeitsverhältnis zuständig ist.
 
-8
-9
-
-6
+23
+24
 
 SR 220
 [AS 2000 2355, 2004 2617 Anhang Ziff. 3, 2005 5685 Anhang Ziff. 14, 2006 5379
 Anhang Ziff. II 2. AS 2010 1739 Anhang 1 Ziff. 1]. Siehe heute: die Zivilprozessordnung
-vom 19. Dezember 2008 (SR 272).
+vom 19. Dez. 2008 (SR 272).
 
-Bundesgesetz gegen die Schwarzarbeit
+7
 
 822.41
+
+Arbeitnehmerschutz
 
 10. Abschnitt: Finanzierung
 Art. 16
@@ -383,16 +473,17 @@ Art. 16
 
 erhoben, wenn Verstösse nach Artikel 6 aufgedeckt worden sind. Der Bundesrat
 regelt die Einzelheiten und legt den Gebührentarif fest.
-2 Die Kontrollkosten, die durch Gebühren nach Absatz 1 und durch Bussen nicht
+2 Der Teil der Lohnkosten der Inspektorinnen und Inspektoren, der durch Gebühren
 
-gedeckt sind, gehen je zur Hälfte zu Lasten des Bundes und der Kantone.
+nach Absatz 1 und durch Bussen nicht gedeckt ist, geht je zur Hälfte zulasten des
+Bundes und der Kantone.25
 3 Der Bund kann einen Teil der von ihm getragenen Kosten dem Ausgleichsfonds
 
-der AHV, dem Arbeitslosenversicherungsfonds, der Schweizerischen Unfallversicherungsanstalt und der Ersatzkasse nach dem Bundesgesetz vom 20. März 198110
+der AHV, dem Arbeitslosenversicherungsfonds, der Schweizerischen Unfallversicherungsanstalt und der Ersatzkasse nach dem Bundesgesetz vom 20. März 198126
 über die Unfallversicherung belasten. Der Bundesrat regelt die Höhe der Belastung.
 Der Beitrag des Ausgleichsfonds der AHV an die Kosten wird aus den Zuschlägen
 finanziert, die gestützt auf Artikel 14bis des Bundesgesetzes vom 20. Dezember
-194611 über die Alters- und Hinterlassenenversicherung erhoben werden.
+194627 über die Alters- und Hinterlassenenversicherung erhoben werden.
 
 11. Abschnitt: Datenschutz und Strafbestimmungen
 Art. 17
@@ -418,8 +509,11 @@ befugt, Daten über natürliche und juristische Personen zu bearbeiten, gegen di
 administrative oder strafrechtliche Sanktion verhängt worden ist.
 3 Der Bundesrat erlässt die Ausführungsbestimmungen. Er regelt insbesondere:
 
-10
-11
+25
+26
+27
+
+8
 
 a.
 
@@ -435,21 +529,21 @@ c.
 
 die Dauer der Aufbewahrung der Daten;
 
+Fassung gemäss Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 5521; BBl 2016 157).
+SR 832.20
+SR 831.10
+
+BG gegen die Schwarzarbeit
+
 d.
+
+822.41
 
 die Anonymisierung und Vernichtung der Personendaten nach Ablauf der
 Aufbewahrungsdauer.
 
-SR 832.20
-SR 831.10
-
-7
-
-822.41
-
-Arbeitnehmerschutz
-
-4 Die Bestimmungen des Bundesgesetzes vom 19. Juni 199212 über den Datenschutz
+4 Die Bestimmungen des Bundesgesetzes vom 19. Juni 199228 über den Datenschutz
 betreffend die Richtigkeit der Daten und das Auskunftsrecht sind anwendbar.
 
 Art. 18
@@ -463,13 +557,13 @@ Art. 19
 
 Strafbare Handlungen gegen die Amtspflicht
 
-Auf die kantonalen Kontrollorgane sind die Artikel 312 ff. des Strafgesetzbuches13
+Auf die kantonalen Kontrollorgane sind die Artikel 312 ff. des Strafgesetzbuches29
 betreffend strafbare Handlungen gegen die Amtspflicht anwendbar.
 
 12. Abschnitt: Evaluation
 Art. 20
 1 Der Bundesrat sorgt für die Evaluation der Massnahmen nach diesem Gesetz.
-2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung14 erstattet
+2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung30 erstattet
 nach Abschluss der Evaluation, spätestens aber fünf Jahre nach Inkrafttreten dieses
 Gesetzes dem Bundesrat Bericht und unterbreitet Vorschläge für das weitere Vorgehen.
 
@@ -486,14 +580,12 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200815
+Datum des Inkrafttretens: 1. Januar 200831
 
-12
-13
-14
-15
-
-8
+28
+29
+30
+31
 
 SR 235.1
 SR 311.0
@@ -501,23 +593,21 @@ Ausdruck gemäss Ziff. I 19 der V vom 15. Juni 2012 (Neugliederung der Departeme
 in Kraft seit 1. Jan. 2013 (AS 2012 3655).
 BRB vom 6. Sept. 2006
 
-Bundesgesetz gegen die Schwarzarbeit
-
-822.41
-Anhang
-(Art. 21)
-
-Änderung bisherigen Rechts
-…16
-
-16
-
-Die Änderungen können unter AS 2007 359 konsultiert werden.
-
 9
 
 822.41
 
+Arbeitnehmerschutz
+
+Anhang
+(Art. 21)
+
+Änderung bisherigen Rechts
+Die nachstehenden Bundesgesetze werden wie folgt geändert:
+…32
+
+32
+
 10
 
-Arbeitnehmerschutz
+Die Änderungen können unter AS 2007 359 konsultiert werden.
