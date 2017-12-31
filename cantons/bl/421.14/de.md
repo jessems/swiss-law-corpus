@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "421.14"
 title: "Verordnung über den Feuerschutz in den Tankanlagen der Rheinhäfen des Kantons Basel-Landschaft"
 lang: "de"
-version: "2014-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/421.14/versions/1884/show_as_json"
+version: "2018-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/421.14/versions/1898/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2462"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über den Feuerschutz in den Tankanlagen der Rheinhäfen des Kantons Basel-Landschaft
 
-Vom 25.06.1996 (Stand 01.01.2014)
+Vom 25.06.1996 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf die §§ 6 und 10 des Gesetzes vom 12. Januar 1981[^1] über den Feuerschutz sowie die §§ 41 und 46 des Rheinhafengesetzes vom 30. März 1992[^2],
+gestützt auf die §§ 4 und 8 des Gesetzes vom 12. Januar 2017[^1] über die Prävention vor Schäden durch Brand- und gravitative Naturgefahren sowie auf die §§ 9, 10, 41 und 46 des Rheinhafengesetzes vom 30. März 1992[^2], \*
 
 beschliesst:
 
@@ -55,7 +55,7 @@ beschliesst:
 
 ###### § 5 Verbindliche Vorschriften
 
-<sup>1</sup> Zusätzlich zu den Brandschutz-Vorschriften der Vereinigung Kantonaler Feuerversicherungen (VKF), Brandschutz-Norm Ausgabe 1993, werden folgende Bestimmungen verbindlich erklärt:
+<sup>1</sup> Zusätzlich zu den Brandschutzvorschriften der Vereinigung Kantonaler Feuerversicherungen (VKF) werden folgende Bestimmungen für verbindlich erklärt: \*
 
 - a. die jeweils gültigen Richtlinien für Tankanlagen der Schweizerischen Zentralstelle für die Einfuhr flüssiger Treib- und Brennstoffe, CARBURA (CARBURA-Richtlinien); vorbehalten bleiben die abweichenden Bestimmungen dieser Verordnung, die den besonderen Verhältnissen (Abstände der Tanks) Rechnung tragen;
 - b. die Weisungen des Eidgenössischen Starkstrominspektorates für Schutzmassnahmen gegen die gefährliche Wirkung des elektrischen Stromes in autonomen Tankanlagen für die Lagerung von flüssigen Brenn- und Treibstoffen (Grosstankanlagen) sowie allen Tankanlagen mit Bahnanschluss;
@@ -143,19 +143,19 @@ beschliesst:
 
 <sup>3</sup> Die BGV kann in besonderen Fällen weitere Massnahmen verfügen.
 
-# 3 Amtliche Kontrollen
+# 3 Kontrollen \*
 
-###### § 15 Brandschutzkontrollen
+###### § 15 Stationäre Anlagen \*
 
-<sup>1</sup> Die Funktionsfähigkeit der Pumpwerke und der stationären Anlagen für Berieselung und Beschäumung der Tanks, Bassins und Umschlagsanlagen ist von der BGV periodisch zu kontrollieren.
+<sup>1</sup> Die Funktionsfähigkeit der Pumpwerke und der stationären Anlagen für die Berieselung und Beschäumung der Tanks, Bassins und Umschlagsanlagen ist durch die Inhaber von Tankanlagen periodisch zu kontrollieren. Der BGV ist jährlich über die Kontrollergebnisse schriftlichen Bericht zu erstatten. \*
 
-# 4 Bewilligungen
+# 4 Sicherheitsvorkehrungen \*
 
-###### § 16 Bewilligungen für Betriebe, die risikoreiche Arbeiten ausführen
+###### § 16 Risikoreiche Arbeiten \*
 
-<sup>1</sup> Betriebe, die risikoreiche Arbeiten wie insbesondere Entgasen, Reinigen oder funkenerzeugende Tätigkeiten (wie Schweissen, Löten, Schleifen usw.) durchführen oder durchführen lassen, haben bei der BGV eine Bewilligung einzuholen.
+<sup>1</sup> Risikoreiche Arbeiten, insbesondere Entgasen, Reinigen, oder Heissarbeiten wie Schweissen, Löten oder funkenerzeugende Schleif- und Schneidarbeiten, dürfen nur unter Wahrung der erforderlichen Sicherheitsvorkehrungen ausgeführt werden. \*
 
-<sup>2</sup> Die BGV ist ermächtigt, die Bewilligungskompetenz zu delegieren.
+<sup>2</sup> Sie bedürfen der schriftlichen Genehmigung durch die für den Betrieb verantwortliche Person. Die notwendigen Sicherheitsvorkehrungen sind auf dem Genehmigungsschein festzuhalten. \*
 
 # 5 ... \*
 
@@ -186,17 +186,35 @@ GS 32.481
 | 27.08.2013 | 01.01.2014 | § 17 | aufgehoben | GS 38.248 |
 | 27.08.2013 | 01.01.2014 | § 18 | aufgehoben | GS 38.248 |
 | 27.08.2013 | 01.01.2014 | § 19 | aufgehoben | GS 38.248 |
+| 29.08.2017 | 01.01.2018 | Ingress | geändert | GS 2017.045 |
+| 29.08.2017 | 01.01.2018 | § 5 Abs. 1 | geändert | GS 2017.045 |
+| 29.08.2017 | 01.01.2018 | Titel 3 | geändert | GS 2017.045 |
+| 29.08.2017 | 01.01.2018 | § 15 | Titel geändert | GS 2017.045 |
+| 29.08.2017 | 01.01.2018 | § 15 Abs. 1 | geändert | GS 2017.045 |
+| 29.08.2017 | 01.01.2018 | Titel 4 | geändert | GS 2017.045 |
+| 29.08.2017 | 01.01.2018 | § 16 | Titel geändert | GS 2017.045 |
+| 29.08.2017 | 01.01.2018 | § 16 Abs. 1 | geändert | GS 2017.045 |
+| 29.08.2017 | 01.01.2018 | § 16 Abs. 2 | geändert | GS 2017.045 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 25.06.1996 | 01.08.1996 | Erstfassung | GS 32.481 |
+| Ingress | 29.08.2017 | 01.01.2018 | geändert | GS 2017.045 |
+| § 5 Abs. 1 | 29.08.2017 | 01.01.2018 | geändert | GS 2017.045 |
+| Titel 3 | 29.08.2017 | 01.01.2018 | geändert | GS 2017.045 |
+| § 15 | 29.08.2017 | 01.01.2018 | Titel geändert | GS 2017.045 |
+| § 15 Abs. 1 | 29.08.2017 | 01.01.2018 | geändert | GS 2017.045 |
+| Titel 4 | 29.08.2017 | 01.01.2018 | geändert | GS 2017.045 |
+| § 16 | 29.08.2017 | 01.01.2018 | Titel geändert | GS 2017.045 |
+| § 16 Abs. 1 | 29.08.2017 | 01.01.2018 | geändert | GS 2017.045 |
+| § 16 Abs. 2 | 29.08.2017 | 01.01.2018 | geändert | GS 2017.045 |
 | Titel 5 | 27.08.2013 | 01.01.2014 | aufgehoben | GS 38.248 |
 | § 17 | 27.08.2013 | 01.01.2014 | aufgehoben | GS 38.248 |
 | § 18 | 27.08.2013 | 01.01.2014 | aufgehoben | GS 38.248 |
 | § 19 | 27.08.2013 | 01.01.2014 | aufgehoben | GS 38.248 |
 
-[^1]: GS 32.426, SGS 761
+[^1]: GS 2017.043, SGS 761
 [^2]: GS 31.323, SGS 421
 [^3]: GS 30.689, SGS 421.14
