@@ -5,813 +5,326 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/441"
 title: "Legge federale del 22 giugno 2001 sui documenti d'identità dei cittadini svizzeri (Legge sui documenti d'identità, LDI)"
 short: "LDI"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-441-20130101-it-pdf-a.pdf"
-format: "pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2002-441-20180101-it-xml-1.xml"
+format: "akn"
 ---
 
-Legge federale
-sui documenti d’identità dei cittadini svizzeri
-
 143.1
+
+Legge federale<br>sui documenti d’identità dei cittadini svizzeri
 
 (Legge sui documenti d’identità, LDI)
-del 22 giugno 2001 (Stato 1° gennaio 2013)
+
+del 22 giugno 2001 (Stato 1° gennaio 2018) (Stato 1° gennaio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 38 capoverso 1 della Costituzione federale1;
-visto il messaggio del Consiglio federale del 28 giugno 20002,
+
+visto l’articolo 38 capoverso 1 della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 28 giugno 2000[^2],
+
 decreta:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Documenti d’identità
+###### Art. 1 Documenti d’identità
 
-1 Ogni cittadino svizzero ha il diritto di ottenere un documento d’identità per ogni
+<sup>1</sup> Ogni cittadino svizzero ha il diritto di ottenere un documento d’identità per ogni tipo di documento.
 
-tipo di documento.
-2 I documenti d’identità ai sensi della presente legge servono a comprovare la citta-
+<sup>2</sup> I documenti d’identità ai sensi della presente legge servono a comprovare la cittadinanza svizzera e l’identità del titolare.
 
-dinanza svizzera e l’identità del titolare.
-3 Il Consiglio federale determina i tipi di documenti e disciplina le particolarità dei
+<sup>3</sup> Il Consiglio federale determina i tipi di documenti e disciplina le particolarità dei documenti d’identità i cui titolari godono di privilegi e immunità in base alla Convenzione di Vienna del 18 aprile 1961[^3] sulle relazioni diplomatiche o alla Convenzione di Vienna del 24 aprile 1963[^4] sulle relazioni consolari.
 
-documenti d’identità i cui titolari godono di privilegi e immunità in base alla Convenzione di Vienna del 18 aprile 19613 sulle relazioni diplomatiche o alla Convenzione di Vienna del 24 aprile 19634 sulle relazioni consolari.
-Art. 2
+###### Art. 2 Contenuto del documento d’identità
 
-Contenuto del documento d’identità
+<sup>1</sup>
 
-1 Ogni documento d’identità deve contenere i seguenti dati:
+Ogni documento d’identità deve contenere i seguenti dati:
 
-a.
+- a. cognome ufficiale;
+- b. nome(i);
+- c. sesso;
+- d. data di nascita;
+- e. luogo d’origine;
+- f. cittadinanza;
+- g. statura;
+- h. firma;
+- i. fotografia;
+- j. autorità di rilascio;
+- k. data del rilascio;
+- l. data di scadenza della validità;
+- m. numero e tipo di documento.
 
-cognome ufficiale;
+<sup>2</sup> I dati secondo le lettere a–d, f, k–m, figurano sul documento d’identità anche in forma elettronicamente leggibile.
 
-b.
+<sup>2bis</sup> Il documento d’identità può essere provvisto di un microchip. Il microchip può contenere un’immagine del viso e le impronte digitali del titolare del documento. Possono esservi registrati anche gli altri dati secondo i capoversi 1, 3, 4 e 5.[^5]
 
-nome(i);
+<sup>2ter</sup> Il Consiglio federale determina quali tipi di documenti d’identità sono provvisti di un microchip e quali dati devono essere registrati nello stesso.[^6] Garantisce la possibilità di richiedere una carta d’identità senza microchip.[^7]
 
-c.
+<sup>2quater</sup> Il documento d’identità può inoltre contenere un’identità elettronica utilizzabile a scopi d’autenticazione, di firma e di criptaggio.[^8]
 
-sesso;
+<sup>3</sup> Il documento d’identità può contenere limitazioni della validità.
 
-d.
+<sup>4</sup> Su domanda del richiedente, il documento d’identità può riportare un cognome d’affinità, un nome ricevuto in seno a un ordine religioso, un nome d’arte o un cognome dell’unione domestica registrata nonché indicazioni riguardanti caratteristiche particolari quali menomazioni, protesi o impianti.[^9]
 
-data di nascita;
+<sup>5</sup> Su domanda, il documento d’identità per minorenni può contenere i nomi dei rappresentanti legali.
 
-e.
+###### Art. 2a[^10] Sicurezza e lettura del microchip
 
-luogo d’origine;
+<sup>1</sup> Il microchip è protetto contro le falsificazioni e la lettura non autorizzata. Il Consiglio federale stabilisce i relativi requisiti tecnici.
 
-f.
+<sup>2</sup> Il Consiglio federale può concludere con altri Stati trattati concernenti la lettura delle impronte digitali registrate nel microchip, purché gli Stati interessati dispongano di una protezione dei dati equivalente a quella svizzera.
 
-cittadinanza;
+<sup>3</sup> Il Consiglio federale può autorizzare le imprese di trasporto, i gestori di aeroporti e altri servizi appropriati tenuti a verificare l’identità di persone a leggere le impronte digitali registrate nel microchip.
 
-g.
+###### Art. 3 Durata di validità
 
-statura;
+La validità dei documenti d’identità è limitata nel tempo. Il Consiglio federale disciplina la durata della validità.
 
-h.
+# Sezione 2: Rilascio, allestimento, ritiro e perdita del documento[^11]
 
-firma;
+###### Art. 4 Autorità di rilascio
 
-RU 2002 3061
-1
-RS 101
-2
-FF 2000 4135
-3
-RS 0.191.01
-4
-RS 0.191.02
+<sup>1</sup> In Svizzera i documenti d’identità sono rilasciati dai servizi designati dai Cantoni. Il Consiglio federale può designare anche altri servizi. Il Cantone che dispone di più autorità di rilascio designa un servizio responsabile del rilascio dei documenti d’identità.[^12]
 
-1
+<sup>2</sup> All’estero i documenti d’identità sono rilasciati dai servizi designati dal Consiglio federale.
 
-143.1
+<sup>3</sup> Il Consiglio federale disciplina le competenze territoriali e per materia.
 
-Cittadinanza. Domicilio. Dimora
+###### Art. 4a[^13] Domande di carte d’identità presso il Comune di domicilio
 
-i.
+<sup>1</sup> I Cantoni possono autorizzare i Comuni di domicilio a ricevere le domande di rilascio di carte d’identità senza microchip. In tal caso, il servizio responsabile designato dal Cantone ai sensi dell’articolo 4 capoverso 1 è l’autorità di rilascio incaricata di esaminare e trattare tali domande.
 
-fotografia;
+<sup>2</sup> Il Consiglio federale può autorizzare i Cantoni a incaricare i Comuni di domicilio di ricevere anche domande di altri tipi di carta d’identità.
 
-j.
+###### Art. 5[^14] Domanda di rilascio
 
-autorità di rilascio;
+<sup>1</sup> Chi vuole ottenere un documento d’identità deve presentarsi personalmente in Svizzera presso il servizio designato dal Cantone di domicilio o all’estero presso la rappresentanza svizzera e depositare la domanda di rilascio del documento d’identità. Per i minorenni e le persone sotto curatela generale[^15] è necessario il consenso scritto del rappresentante legale.
 
-k.
+<sup>2</sup>
 
-data del rilascio;
+Il Consiglio federale emana disposizioni sulla procedura di domanda e di rilascio, segnatamente per quanto concerne:
 
-l.
+- a. i dati da utilizzare per il rilascio dei documenti d’identità e le fonti di tali dati;
+- b.[^16] i requisiti che devono soddisfare le autorità di rilascio e, per le domande di carte d’identità, i requisiti che devono soddisfare i Comuni di domicilio;
+- c. l’infrastruttura tecnica;
+- d.[^17] le modalità di ricezione, trattamento e inoltro delle domande di carte d’identità presentate ai Comuni di domicilio.
 
-data di scadenza della validità;
+<sup>3</sup> Il Consiglio federale può prevedere eccezioni all’obbligo di presentarsi personalmente, tenendo conto delle norme internazionali e delle possibilità tecniche.
 
-m. numero e tipo di documento.
-2 I dati secondo le lettere a–d, f, k–m, figurano sul documento d’identità anche in
+###### Art. 6 Decisione
 
-forma elettronicamente leggibile.
-2bis Il documento d’identità può essere provvisto di un microchip. Il microchip può
+<sup>1</sup> I Comuni di domicilio esaminano le domande di carte d’identità, compresa l’identità del richiedente, e le inoltrano all’autorità cantonale di rilascio.[^18]
 
-contenere un’immagine del viso e le impronte digitali del titolare del documento.
-Possono esservi registrati anche gli altri dati secondo i capoversi 1, 3, 4 e 5.5
-2ter Il Consiglio federale determina quali tipi di documenti d’identità sono provvisti
+<sup>1bis</sup> L’autorità di rilascio verifica che le indicazioni che figurano nelle domande che le sono state inoltrate e nelle domande ricevute direttamente siano corrette e complete e accerta l’identità del richiedente.[^19]
 
-di un microchip e quali dati devono essere registrati nello stesso.6 Garantisce la
-possibilità di richiedere una carta d’identità senza microchip.7
-2quater Il documento d’identità può inoltre contenere un’identità elettronica utilizzabile a scopi d’autenticazione, di firma e di criptaggio.8
-3 Il documento d’identità può contenere limitazioni della validità.
-4 Su domanda del richiedente, il documento d’identità può riportare un cognome
+<sup>2</sup> L’autorità di rilascio decide in merito alla domanda. Se acconsente al rilascio del documento, essa incarica il servizio competente di allestire il documento. Trasmette a tale servizio i dati necessari.[^20]
 
-d’affinità, un nome ricevuto in seno a un ordine religioso, un nome d’arte o un
-cognome dell’unione domestica registrata nonché indicazioni riguardanti caratteristiche particolari quali menomazioni, protesi o impianti.9
-5 Su domanda, il documento d’identità per minorenni può contenere i nomi dei
+<sup>3</sup>
 
-rappresentanti legali.
+Il rilascio di un documento d’identità è rifiutato se:
 
-5
+- a. sarebbe contrario a una decisione di un’autorità svizzera fondata sul diritto federale o cantonale;
+- b. il richiedente ha depositato i suoi documenti d’identità nell’ambito di un procedimento penale o presso un’autorità di esecuzione delle pene.
 
-6
+<sup>4</sup> Il rilascio di un documento d’identità è rifiutato, d’intesa con l’autorità competente, se la persona è segnalata nel sistema informatizzato di ricerca di polizia RIPOL per un crimine o un delitto.[^21]
 
-7
+<sup>5</sup> Il rilascio di un documento d’identità è rifiutato se il richiedente presenta la domanda all’estero, è perseguito o è stato condannato all’estero per un reato che in base al diritto svizzero costituisce un crimine o un delitto e vi sono motivi per presumere che intenda sottrarsi al procedimento penale o all’esecuzione della pena. Il rilascio non è rifiutato se la sanzione comminata avrebbe conseguenze incompatibili con l’ordine pubblico svizzero.[^22]
 
-8
+###### Art. 6a[^23] Servizi preposti all’allestimento dei documenti d’identità, appaltatori generali, prestatori di servizi e fornitori
 
-9
+<sup>1</sup>
 
-2
+I servizi preposti all’allestimento dei documenti d’identità e gli appaltatori generali interessati devono dimostrare di:
 
-Introdotto dall’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il
-recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio
-biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-Introdotto dall’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il
-recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio
-biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-Per. introdotto dal n. I della LF del 17 giu. 2011 (Accesso a carte d’identità non biometriche presso il Comune di domicilio), in vigore dal 1° mar. 2012 (RU 2011 5003;
-FF 2011 2079 2093).
-Introdotto dall’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il
-recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio
-biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il
-recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio
-biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+- a. possedere le conoscenze specialistiche e le qualifiche necessarie;
+- b. garantire una produzione sicura, di alta qualità, puntuale e conforme alle pertinenti specifiche;
+- c. garantire il rispetto della protezione dei dati; e
+- d. disporre di sufficienti risorse finanziarie.
 
-Documenti d’identità dei cittadini svizzeri. LF
+<sup>2</sup> Gli aventi economicamente diritto, i titolari di quote, i membri del consiglio di amministrazione o di un organo analogo, i membri della direzione e le altre persone che hanno o possono avere un’influenza determinante sull’impresa o sulla produzione dei documenti d’identità devono godere di buona reputazione. Possono essere eseguiti controlli di sicurezza ai sensi dell’articolo 6 dell’ordinanza del 19 dicembre 2001[^24] sui controlli di sicurezza relativi alle persone.
 
-Art. 2a10
+<sup>3</sup> L’Ufficio federale di polizia può esigere in ogni tempo i documenti necessari per la verifica dei requisiti di cui ai capoversi 1 e 2. Se il servizio preposto all’allestimento dei documenti d’identità fa parte di un gruppo di imprese, tali requisiti si applicano all’intero gruppo.
 
-143.1
+<sup>4</sup> Le disposizioni di cui ai capoversi 1–3 sono applicabili ai prestatori di servizi e ai fornitori se le loro prestazioni rivestono un’importanza determinante per la produzione dei documenti d’identità.
 
-Sicurezza e lettura del microchip
+<sup>5</sup> Il Consiglio federale stabilisce gli ulteriori requisiti applicabili ai servizi preposti all’allestimento dei documenti d’identità, agli appaltatori generali, ai prestatori di servizi e ai fornitori.
 
-1 Il microchip è protetto contro le falsificazioni e la lettura non autorizzata. Il Consi-
+###### Art. 6b[^25] Compiti dell’Ufficio federale di polizia
 
-glio federale stabilisce i relativi requisiti tecnici.
-2 Il Consiglio federale può concludere con altri Stati trattati concernenti la lettura
+Oltre ai compiti previsti nella presente legge e nelle disposizioni esecutive, l’Ufficio federale di polizia adempie i compiti seguenti:
 
-delle impronte digitali registrate nel microchip, purché gli Stati interessati dispongano di una protezione dei dati equivalente a quella svizzera.
-3 Il Consiglio federale può autorizzare le imprese di trasporto, i gestori di aeroporti e
+- a. vigila sul rispetto delle disposizioni di cui all’articolo 6*a*;
+- b. fornisce informazioni e impartisce istruzioni sui documenti d’identità svizzeri ai servizi nazionali ed esteri, fatti salvi gli interessi inerenti al mantenimento del segreto e alla protezione dei dati;
+- c. fornisce ai privati informazioni sui documenti d’identità svizzeri e sul loro rilascio, fatti salvi gli interessi inerenti al mantenimento del segreto e alla protezione dei dati;
+- d. fornisce informazioni e impartisce istruzioni ai servizi preposti all’allestimento dei documenti d’identità e agli appaltatori generali e vigila sul rispetto delle specifiche;
+- e. segue gli sviluppi internazionali nel settore dei documenti d’identità ed è responsabile dell’attuazione degli standard internazionali;
+- f. gestisce l’infrastruttura a chiave pubblica (ICP) per i documenti d’identità svizzeri;
+- g. gestisce il servizio federale competente in materia di documenti d’identità e di legittimazione, fatte salve disposizioni speciali derogatorie.
 
-altri servizi appropriati tenuti a verificare l’identità di persone a leggere le impronte
-digitali registrate nel microchip.
-Art. 3
+###### Art. 7 Ritiro
 
-Durata di validità
+<sup>1</sup>
 
-La validità dei documenti d’identità è limitata nel tempo. Il Consiglio federale
-disciplina la durata della validità.
+Il documento d’identità è ritirato se:
 
-Sezione 2: Rilascio, allestimento, ritiro e perdita del documento11
-Art. 4
+- a. le condizioni necessarie per il rilascio non sono o non sono più adempiute;
+- b. un’identificazione chiara non è più possibile;
+- c. contiene iscrizioni false o non ufficiali o è stato altrimenti modificato.
 
-Autorità di rilascio
+<sup>1bis</sup> L’autorità che pronuncia l’annullamento della naturalizzazione o della reintegrazione secondo l’articolo 36 della legge del 20 giugno 2014[^26] sulla cittadinanza dispone nel contempo il ritiro dei documenti d’identità.[^27]
 
-1 In Svizzera i documenti d’identità sono rilasciati dai servizi designati dai Cantoni.
+<sup>1ter</sup> I documenti d’identità ritirati sono restituiti entro 30 giorni alla competente autorità emittente. Dopo lo scadere di tale termine, i documenti d’identità ritirati e non restituiti sono considerati smarriti e vengono iscritti nel sistema di ricerca informatizzato di polizia (RIPOL).[^28]
 
-Il Consiglio federale può designare anche altri servizi. Il Cantone che dispone di più
-autorità di rilascio designa un servizio responsabile del rilascio dei documenti
-d’identità.12
-2 All’estero i documenti d’identità sono rilasciati dai servizi designati dal Consiglio
+<sup>2</sup>
 
-federale.
-3 Il Consiglio federale disciplina le competenze territoriali e per materia.
+Il servizio federale[^29] competente può, dopo aver consultato le autorità incaricate del procedimento penale o dell’esecuzione delle pene, ritirare o annullare un documento d’identità se il suo titolare si trova all’estero e:
 
-Art. 4a13
+- a. è penalmente perseguito in Svizzera per un crimine o un delitto;
+- b. è stato condannato da un tribunale svizzero con sentenza passata in giudicato e la pena o misura non è né prescritta né scontata.
 
-Domande di carte d’identità presso il Comune di domicilio
+###### Art. 8[^30] Perdita
 
-1 I Cantoni possono autorizzare i Comuni di domicilio a ricevere le domande di
+La perdita di un documento d’identità deve sempre essere notificata alla polizia. Quest’ultima inserisce la notifica della perdita nel sistema informatizzato di ricerca di polizia RIPOL. RIPOL trasmette automaticamente la notifica al sistema d’informazione di cui all’articolo 11.
 
-rilascio di carte d’identità senza microchip. In tal caso, il servizio responsabile
-10
+###### Art. 9 Emolumento
 
-11
+<sup>1</sup> Il Consiglio federale disciplina l’obbligo di pagare emolumenti, la cerchia degli assoggettati e la tariffa.
 
-12
+<sup>2</sup> La tariffa stabilita dal Consiglio federale dev’essere favorevole alle famiglie con figli.[^31]
 
-13
+# Sezione 3: Trattamento di dati
 
-Introdotto dall’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il
-recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio
-biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il
-recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio
-biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il
-recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio
-biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-Introdotto dal n. I della LF del 17 giu. 2011 (Accesso a carte d’identità non
-biometriche presso il Comune di domicilio), in vigore dal 1° mar. 2012 (RU 2011 5003;
-FF 2011 2079 2093).
+###### Art. 10 Principio
 
-3
+Il trattamento di dati nell’ambito della presente legge è retto dalla legge federale del 19 giugno 1992[^32] sulla protezione dei dati.
 
-143.1
+###### Art. 11 Sistema d’informazione
 
-Cittadinanza. Domicilio. Dimora
+<sup>1</sup>
 
-designato dal Cantone ai sensi dell’articolo 4 capoverso 1 è l’autorità di rilascio
-incaricata di esaminare e trattare tali domande.
-2 Il Consiglio federale può autorizzare i Cantoni a incaricare i Comuni di domicilio
-di ricevere anche domande di altri tipi di carta d’identità.
+L’Ufficio federale di polizia gestisce un sistema d’informazione. Tale sistema contiene i dati personali che figurano nel documento d’identità e quelli che vi sono registrati, nonché i dati seguenti:[^33]
 
-Art. 514
+- a.[^34] autorità di rilascio e servizio preposto all’allestimento del documento d’identità;
+- b. luogo di nascita;
+- c. altri luoghi d’origine;
+- d. nomi dei genitori;
+- e. data del primo e del nuovo rilascio, modifiche dei dati contenuti nel documento d’identità;
+- f. iscrizioni inerenti al blocco, al deposito, al rifiuto, alla perdita o al ritiro del documento d’identità;
+- g. iscrizioni inerenti alle misure di protezione di minorenni o persone sotto curatela generale riferite al rilascio di documenti;
+- h. firma o firme del rappresentante legale per documenti intestati a minorenni;
+- i. iscrizioni inerenti alla perdita e all’annullamento della cittadinanza;
+- j. particolarità dei documenti d’identità i cui titolari godono di privilegi e immunità in base alla Convenzione di Vienna del 18 aprile 1961[^35] sulle relazioni diplomatiche o alla Convenzione di Vienna del 24 aprile 1963[^36] sulle relazioni consolari.
 
-Domanda di rilascio
+<sup>2</sup> Il trattamento dei dati serve per rilasciare i documenti d’identità e per impedirne il rilascio non autorizzato e l’impiego abusivo.[^37]
 
-1 Chi vuole ottenere un documento d’identità deve presentarsi personalmente in
+###### Art. 12[^38] Trattamento e comunicazione dei dati
 
-Svizzera presso il servizio designato dal Cantone di domicilio o all’estero presso la
-rappresentanza svizzera e depositare la domanda di rilascio del documento d’identità. Per i minorenni e le persone sotto curatela generale15 è necessario il consenso
-scritto del rappresentante legale.
-2 Il Consiglio federale emana disposizioni sulla procedura di domanda e di rilascio,
+<sup>1</sup>
 
-segnatamente per quanto concerne:
-a.
+Per adempiere i compiti spettanti loro per legge, le autorità o i servizi seguenti possono inserire direttamente dati nel sistema d’informazione:
 
-i dati da utilizzare per il rilascio dei documenti d’identità e le fonti di tali
-dati;
+- a. l’Ufficio federale di polizia;
+- b. le autorità di rilascio;
+- c. i servizi preposti all’allestimento dei documenti d’identità.
 
-b.16 i requisiti che devono soddisfare le autorità di rilascio e, per le domande di
-carte d’identità, i requisiti che devono soddisfare i Comuni di domicilio;
-c.
+<sup>2</sup>
 
-l’infrastruttura tecnica;
+Per adempiere i compiti spettanti loro per legge, le autorità o i servizi seguenti possono, mediante procedura di richiamo, consultare i dati del sistema d’informazione:
 
-d.17
+- a. l’Ufficio federale di polizia;
+- b. le autorità di rilascio;
+- c. il Corpo delle guardie di confine, esclusivamente per la verifica dell’identità;
+- d. i servizi di polizia designati dalla Confederazione e dai Cantoni, esclusivamente per la verifica dell’identità;
+- e. i servizi di polizia incaricati dai Cantoni di registrare le comunicazioni concernenti la perdita di documenti d’identità;
+- f. il servizio di polizia della Confederazione designato competente per le richieste di verifica dell’identità provenienti dall’estero, esclusivamente per la verifica dell’identità.
 
-le modalità di ricezione, trattamento e inoltro delle domande di carte
-d’identità presentate ai Comuni di domicilio.
+<sup>3</sup> I dati del sistema d’informazione possono essere trasmessi allo scopo di identificare vittime di incidenti, di catastrofi naturali e di atti violenti nonché persone scomparse. La trasmissione di informazioni ad altre autorità è retta dai principi dell’assistenza amministrativa.
 
-3 Il Consiglio federale può prevedere eccezioni all’obbligo di presentarsi perso-
+<sup>4</sup> Le autorità competenti di cui al capoverso 2 lettere c e d possono anche, mediante procedura di richiamo, consultare i dati del sistema d’informazione basandosi sul nome e sui dati biometrici dell’interessato, sempre che questi non possa esibire un documento d’identità.
 
-nalmente, tenendo conto delle norme internazionali e delle possibilità tecniche.
-Art. 6
+###### Art. 13[^39] Obbligo di notifica
 
-Decisione
+<sup>1</sup>
 
-1 I Comuni di domicilio esaminano le domande di carte d’identità, compresa l’iden-
+L’autorità di decisione notifica alla competente autorità di rilascio i dati seguenti:
 
-tità del richiedente, e le inoltrano all’autorità cantonale di rilascio.18
+- a. la decisione relativa al blocco dei documenti e la sua revoca;
+- b. il deposito di documenti e la sua revoca;
+- c. le misure di protezione per minorenni o persone sotto curatela generale riferite al rilascio di documenti d’identità, nonché la loro revoca;
+- d. la perdita o la revoca della cittadinanza.
 
-14
+<sup>2</sup> L’autorità di rilascio inserisce i dati nel sistema d’informazione della Confederazione.
 
-15
+###### Art. 14 Divieto di gestire banche dati parallele
 
-16
+È vietata la gestione di banche dati parallele, tranne la conservazione limitata nel tempo da parte dell’autorità di rilascio dei moduli della domanda.
 
-17
-
-18
-
-4
-
-Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il
-recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio
-biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-Nuova espr. giusta il n. 2 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto
-delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725;
-FF 2006 6391). Di detta mod. è tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I della n. I della LF del 17 giu. 2011 (Accesso a carte d’identità
-non biometriche presso il Comune di domicilio), in vigore dal 1° mar. 2012
-(RU 2011 5003; FF 2011 2079 2093).
-Introdotta dal n. I della LF del 17 giu. 2011 (Accesso a carte d’identità non
-biometriche presso il Comune di domicilio), in vigore dal 1° mar. 2012 (RU 2011 5003;
-FF 2011 2079 2093).
-Nuovo testo giusta il n. I della n. I della LF del 17 giu. 2011 (Accesso a carte d’identità
-non biometriche presso il Comune di domicilio), in vigore dal 1° mar. 2012
-(RU 2011 5003; FF 2011 2079 2093).
-
-Documenti d’identità dei cittadini svizzeri. LF
-
-143.1
-
-1bis L’autorità di rilascio verifica che le indicazioni che figurano nelle domande che
-le sono state inoltrate e nelle domande ricevute direttamente siano corrette e complete e accerta l’identità del richiedente.19
-2 L’autorità di rilascio decide in merito alla domanda. Se acconsente al rilascio del
-
-documento, essa incarica il servizio competente di allestire il documento. Trasmette
-a tale servizio i dati necessari.20
-3 Il rilascio di un documento d’identità è rifiutato se:
-
-a.
-
-sarebbe contrario a una decisione di un’autorità svizzera fondata sul diritto
-federale o cantonale;
-
-b.
-
-il richiedente ha depositato i suoi documenti d’identità nell’ambito di un
-procedimento penale o presso un’autorità di esecuzione delle pene.
-
-4 Il rilascio di un documento d’identità è rifiutato, d’intesa con l’autorità competente,
-
-se la persona è segnalata nel sistema informatizzato di ricerca di polizia RIPOL per
-un crimine o un delitto.21
-5 Il
-
-rilascio di un documento d’identità è rifiutato se il richiedente presenta la
-domanda all’estero, è perseguito o è stato condannato all’estero per un reato che in
-base al diritto svizzero costituisce un crimine o un delitto e vi sono motivi per presumere che intenda sottrarsi al procedimento penale o all’esecuzione della pena. Il
-rilascio non è rifiutato se la sanzione comminata avrebbe conseguenze incompatibili
-con l’ordine pubblico svizzero.22
-
-Art. 6a23
-
-Servizi preposti all’allestimento dei documenti d’identità, appaltatori
-generali, prestatori di servizi e fornitori
-
-1 I servizi preposti all’allestimento dei documenti d’identità e gli appaltatori generali
-
-interessati devono dimostrare di:
-
-19
-
-20
-
-21
-22
-
-23
-
-a.
-
-possedere le conoscenze specialistiche e le qualifiche necessarie;
-
-b.
-
-garantire una produzione sicura, di alta qualità, puntuale e conforme alle pertinenti specifiche;
-
-Introdotto dal n. I della LF del 17 giu. 2011 (Accesso a carte d’identità non
-biometriche presso il Comune di domicilio), in vigore dal 1° mar. 2012 (RU 2011 5003;
-FF 2011 2079 2093).
-Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il
-recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio
-biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-Nuovo testo giusta il n. 3 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di
-polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
-Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il
-recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio
-biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-Introdotto dall’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il
-recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio
-biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-
-5
-
-143.1
-
-Cittadinanza. Domicilio. Dimora
-
-c.
-
-garantire il rispetto della protezione dei dati; e
-
-d.
-
-disporre di sufficienti risorse finanziarie.
-
-2 Gli aventi economicamente diritto, i titolari di quote, i membri del consiglio di
-
-amministrazione o di un organo analogo, i membri della direzione e le altre persone
-che hanno o possono avere un’influenza determinante sull’impresa o sulla produzione dei documenti d’identità devono godere di buona reputazione. Possono essere
-eseguiti controlli di sicurezza ai sensi dell’articolo 6 dell’ordinanza del 19 dicembre
-200124 sui controlli di sicurezza relativi alle persone.
-3 L’Ufficio federale di polizia può esigere in ogni tempo i documenti necessari per la
-
-verifica dei requisiti di cui ai capoversi 1 e 2. Se il servizio preposto all’allestimento
-dei documenti d’identità fa parte di un gruppo di imprese, tali requisiti si applicano
-all’intero gruppo.
-4 Le disposizioni di cui ai capoversi 1–3 sono applicabili ai prestatori di servizi e ai
-
-fornitori se le loro prestazioni rivestono un’importanza determinante per la produzione dei documenti d’identità.
-5 Il Consiglio federale stabilisce gli ulteriori requisiti applicabili ai servizi preposti
-
-all’allestimento dei documenti d’identità, agli appaltatori generali, ai prestatori di
-servizi e ai fornitori.
-Art. 6b25
-
-Compiti dell’Ufficio federale di polizia
-
-Oltre ai compiti previsti nella presente legge e nelle disposizioni esecutive, l’Ufficio
-federale di polizia adempie i compiti seguenti:
-
-24
-
-25
-
-6
-
-a.
-
-vigila sul rispetto delle disposizioni di cui all’articolo 6a;
-
-b.
-
-fornisce informazioni e impartisce istruzioni sui documenti d’identità svizzeri ai servizi nazionali ed esteri, fatti salvi gli interessi inerenti al mantenimento del segreto e alla protezione dei dati;
-
-c.
-
-fornisce ai privati informazioni sui documenti d’identità svizzeri e sul loro
-rilascio, fatti salvi gli interessi inerenti al mantenimento del segreto e alla
-protezione dei dati;
-
-d.
-
-fornisce informazioni e impartisce istruzioni ai servizi preposti all’allestimento dei documenti d’identità e agli appaltatori generali e vigila sul rispetto
-delle specifiche;
-
-e.
-
-segue gli sviluppi internazionali nel settore dei documenti d’identità ed è
-responsabile dell’attuazione degli standard internazionali;
-
-[RU 2002 377, 2005 4571 n. II, 2006 4177 art. 13, 2008 n. I 3 5747 all. n. 2, 2009 3937
-all. 4 n. II 2. RU 2011 1031 art. 31 cpv. 1]. Vedi ora l’O del 4 mar. 2011 sui controlli di
-sicurezza relativi alle persone (RS 120.4).
-Introdotto dall’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il
-recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio
-biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-
-Documenti d’identità dei cittadini svizzeri. LF
-
-143.1
-
-f.
-
-gestisce l’infrastruttura a chiave pubblica (ICP) per i documenti d’identità
-svizzeri;
-
-g.
-
-gestisce il servizio federale competente in materia di documenti d’identità e
-di legittimazione, fatte salve disposizioni speciali derogatorie.
-
-Art. 7
-
-Ritiro
-
-1 Il documento d’identità è ritirato se:
-
-a.
-
-le condizioni necessarie per il rilascio non sono o non sono più adempiute;
-
-b.
-
-un’identificazione chiara non è più possibile;
-
-c.
-
-contiene iscrizioni false o non ufficiali o è stato altrimenti modificato.
-
-2 Il servizio federale26 competente può, dopo aver consultato le autorità incaricate
-
-del procedimento penale o dell’esecuzione delle pene, ritirare o annullare un documento d’identità se il suo titolare si trova all’estero e:
-a.
-
-è penalmente perseguito in Svizzera per un crimine o un delitto;
-
-b.
-
-è stato condannato da un tribunale svizzero con sentenza passata in giudicato
-e la pena o misura non è né prescritta né scontata.
-
-Art. 827
-
-Perdita
-
-La perdita di un documento d’identità deve sempre essere notificata alla polizia.
-Quest’ultima inserisce la notifica della perdita nel sistema informatizzato di ricerca
-di polizia RIPOL. RIPOL trasmette automaticamente la notifica al sistema d’informazione di cui all’articolo 11.
-Art. 9
-
-Emolumento
-
-1 Il Consiglio federale disciplina l’obbligo di pagare emolumenti, la cerchia degli
-
-assoggettati e la tariffa.
-2 La tariffa stabilita dal Consiglio federale dev’essere favorevole alle famiglie con
-
-figli.28
-
-26
-27
-28
-
-Attualmente l’Ufficio federale di polizia.
-Nuovo testo giusta il n. 3 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di
-polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
-Introdotto dall’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il
-recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio
-biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-
-7
-
-143.1
-
-Cittadinanza. Domicilio. Dimora
-
-Sezione 3: Trattamento di dati
-Art. 10
-
-Principio
-
-Il trattamento di dati nell’ambito della presente legge è retto dalla legge federale del
-19 giugno 199229 sulla protezione dei dati.
-Art. 11
-
-Sistema d’informazione
-
-1 L’Ufficio federale di polizia gestisce un sistema d’informazione. Tale sistema con-
-
-tiene i dati personali che figurano nel documento d’identità e quelli che vi sono registrati, nonché i dati seguenti:30
-a.31 autorità di rilascio e servizio preposto all’allestimento del documento d’identità;
-
-29
-30
-
-31
-
-32
-33
-
-8
-
-b.
-
-luogo di nascita;
-
-c.
-
-altri luoghi d’origine;
-
-d.
-
-nomi dei genitori;
-
-e.
-
-data del primo e del nuovo rilascio, modifiche dei dati contenuti nel documento d’identità;
-
-f.
-
-iscrizioni inerenti al blocco, al deposito, al rifiuto, alla perdita o al ritiro del
-documento d’identità;
-
-g.
-
-iscrizioni inerenti alle misure di protezione di minorenni o persone sotto
-curatela generale riferite al rilascio di documenti;
-
-h.
-
-firma o firme del rappresentante legale per documenti intestati a minorenni;
-
-i.
-
-iscrizioni inerenti alla perdita e all’annullamento della cittadinanza;
-
-j.
-
-particolarità dei documenti d’identità i cui titolari godono di privilegi e
-immunità in base alla Convenzione di Vienna del 18 aprile 196132 sulle relazioni diplomatiche o alla Convenzione di Vienna del 24 aprile 196333 sulle
-relazioni consolari.
-
-RS 235.1
-Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il
-recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio
-biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il
-recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio
-biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-RS 0.191.01
-RS 0.191.02
-
-Documenti d’identità dei cittadini svizzeri. LF
-
-143.1
-
-2 Il trattamento dei dati serve per rilasciare i documenti d’identità e per impedirne il
-rilascio non autorizzato e l’impiego abusivo.34
-
-Art. 1235
-
-Trattamento e comunicazione dei dati
-
-1 Per adempiere i compiti spettanti loro per legge, le autorità o i servizi seguenti pos-
-
-sono inserire direttamente dati nel sistema d’informazione:
-a.
-
-l’Ufficio federale di polizia;
-
-b.
-
-le autorità di rilascio;
-
-c.
-
-i servizi preposti all’allestimento dei documenti d’identità.
-
-2 Per adempiere i compiti spettanti loro per legge, le autorità o i servizi seguenti pos-
-
-sono, mediante procedura di richiamo, consultare i dati del sistema d’informazione:
-a.
-
-l’Ufficio federale di polizia;
-
-b.
-
-le autorità di rilascio;
-
-c.
-
-il Corpo delle guardie di confine, esclusivamente per la verifica dell’identità;
-
-d.
-
-i servizi di polizia designati dalla Confederazione e dai Cantoni, esclusivamente per la verifica dell’identità;
-
-e.
-
-i servizi di polizia incaricati dai Cantoni di registrare le comunicazioni concernenti la perdita di documenti d’identità;
-
-f.
-
-il servizio di polizia della Confederazione designato competente per le
-richieste di verifica dell’identità provenienti dall’estero, esclusivamente per
-la verifica dell’identità.
-
-3 I dati del sistema d’informazione possono essere trasmessi allo scopo di identi-
-
-ficare vittime di incidenti, di catastrofi naturali e di atti violenti nonché persone
-scomparse. La trasmissione di informazioni ad altre autorità è retta dai principi dell’assistenza amministrativa.
-4 Le autorità competenti di cui al capoverso 2 lettere c e d possono anche, mediante
-procedura di richiamo, consultare i dati del sistema d’informazione basandosi sul
-nome e sui dati biometrici dell’interessato, sempre che questi non possa esibire un
-documento d’identità.
-
-34
-
-35
-
-Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il
-recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio
-biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il
-recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio
-biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-
-9
-
-143.1
-
-Cittadinanza. Domicilio. Dimora
-
-Art. 1336
-
-Obbligo di notifica
-
-1 L’autorità di decisione notifica alla competente autorità di rilascio i dati seguenti:
-
-a.
-
-la decisione relativa al blocco dei documenti e la sua revoca;
-
-b.
-
-il deposito di documenti e la sua revoca;
-
-c.
-
-le misure di protezione per minorenni o persone sotto curatela generale riferite al rilascio di documenti d’identità, nonché la loro revoca;
-
-d.
-
-la perdita o la revoca della cittadinanza.
-
-2 L’autorità di rilascio inserisce i dati nel sistema d’informazione della Confede-
-
-razione.
-Art. 14
-
-Divieto di gestire banche dati parallele
-
-È vietata la gestione di banche dati parallele, tranne la conservazione limitata nel
-tempo da parte dell’autorità di rilascio dei moduli della domanda.
-Art. 15
-
-Disposizioni esecutive
+###### Art. 15 Disposizioni esecutive
 
 Il Consiglio federale emana disposizioni esecutive in materia di:
-a.
 
-responsabilità inerente il sistema d’informazione;
+- a. responsabilità inerente il sistema d’informazione;
+- b. autorizzazione d’accesso e di elaborazione;
+- c. durata di conservazione dei dati;
+- d. misure tecniche e organizzative.
 
-b.
+# Sezione 4: Disposizioni finali
 
-autorizzazione d’accesso e di elaborazione;
+###### Art. 16[^40] Esecuzione
 
-c.
+Il Consiglio federale disciplina l’esecuzione della presente legge. Per quanto necessario, tiene conto delle disposizioni dell’Unione europea e delle raccomandazioni e norme dell’Organizzazione dell’aviazione civile internazionale (OACI) concernenti i documenti d’identità.
 
-durata di conservazione dei dati;
+###### Art. 17 Referendum ed entrata in vigore
 
-d.
+<sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-misure tecniche e organizzative.
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Sezione 4: Disposizioni finali
-Art. 1637
+Data dell’entrata in vigore: 1<sup>o</sup> ottobre 2002[^41]
 
-Esecuzione
+# Disposizione transitoria della modifica del 13 giugno 2008[^42]
 
-Il Consiglio federale disciplina l’esecuzione della presente legge. Per quanto necessario, tiene conto delle disposizioni dell’Unione europea e delle raccomandazioni e
-norme dell’Organizzazione dell’aviazione civile internazionale (OACI) concernenti i
-documenti d’identità.
+Per due anni al massimo dall’entrata in vigore della presente modifica le carte d’identità senza microchip possono ancora essere richieste in Svizzera presso il Comune di domicilio secondo la procedura previgente; i Cantoni stabiliscono la data a partire dalla quale le carte d’identità possono essere richieste soltanto presso le autorità di rilascio.
 
-36
-
-37
-
-10
-
-Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il
-recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio
-biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il
-recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio
-biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-
-Documenti d’identità dei cittadini svizzeri. LF
-
-Art. 17
-
-143.1
-
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 1o ottobre 200238
-
-Disposizione transitoria della modifica del 13 giugno 200839
-Per due anni al massimo dall’entrata in vigore della presente modifica le carte
-d’identità senza microchip possono ancora essere richieste in Svizzera presso il
-Comune di domicilio secondo la procedura previgente; i Cantoni stabiliscono la data
-a partire dalla quale le carte d’identità possono essere richieste soltanto presso le
-autorità di rilascio.
-
-38
-39
-
-Cpv. 1 dell’O del 20 set. 2002 (RU 2002 3067).
-RU 2009 5521; FF 2007 4731
-
-11
-
-143.1
-
-12
-
-Cittadinanza. Domicilio. Dimora
+[^1]: RS 101
+[^2]: FF 2000 4135
+[^3]: RS 0.191.01
+[^4]: RS 0.191.02
+[^5]: Introdotto dall’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^6]: Introdotto dall’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^7]: Per. introdotto dal n. I della LF del 17 giu. 2011 (Accesso a carte d’identità non biometriche presso il Comune di domicilio), in vigore dal 1° mar. 2012 (RU 2011 5003; FF 2011 2079 2093).
+[^8]: Introdotto dall’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^9]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^10]: Introdotto dall’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^11]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^12]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^13]: Introdotto dal n. I della LF del 17 giu. 2011 (Accesso a carte d’identità non biometriche presso il Comune di domicilio), in vigore dal 1° mar. 2012 (RU 2011 5003; FF 2011 2079 2093).
+[^14]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^15]: Nuova espr. giusta il n. 2 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391). Di detta mod. è tenuto conto in tutto il presente testo.
+[^16]: Nuovo testo giusta il n. I della n. I della LF del 17 giu. 2011 (Accesso a carte d’identità non biometriche presso il Comune di domicilio), in vigore dal 1° mar. 2012 (RU 2011 5003; FF 2011 2079 2093).
+[^17]: Introdotta dal n. I della LF del 17 giu. 2011 (Accesso a carte d’identità non biometriche presso il Comune di domicilio), in vigore dal 1° mar. 2012 (RU 2011 5003; FF 2011 2079 2093).
+[^18]: Nuovo testo giusta il n. I della n. I della LF del 17 giu. 2011 (Accesso a carte d’identità non biometriche presso il Comune di domicilio), in vigore dal 1° mar. 2012 (RU 2011 5003; FF 2011 2079 2093).
+[^19]: Introdotto dal n. I della LF del 17 giu. 2011 (Accesso a carte d’identità non biometriche presso il Comune di domicilio), in vigore dal 1° mar. 2012 (RU 2011 5003; FF 2011 2079 2093).
+[^20]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^21]: Nuovo testo giusta il n. 3 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
+[^22]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^23]: Introdotto dall’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^24]: [RU 2002 377, 2005 4571 n. II, 2006 4177 art. 13, 2008 n. I 3 5747 all. n. 2, 2009 3937 all. 4 n. II 2. RU 2011 1031 art. 31 cpv. 1]. Vedi ora l’O del 4 mar. 2011 sui controlli di sicurezza relativi alle persone (RS 120.4).
+[^25]: Introdotto dall’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^26]: RS 141.0
+[^27]: Introdotto dal n. II 3 dell’all. alla LF del 20 giu. 2014 sulla cittadinanza svizzera, in vigore dal 1° gen. 2018 (RU 2016 2561; FF 2011 2567).
+[^28]: Introdotto dal n. II 3 dell’all. alla LF del 20 giu. 2014 sulla cittadinanza svizzera, in vigore dal 1° gen. 2018 (RU 2016 2561; FF 2011 2567).
+[^29]: Attualmente l’Ufficio federale di polizia.
+[^30]: Nuovo testo giusta il n. 3 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
+[^31]: Introdotto dall’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^32]: RS 235.1
+[^33]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^34]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^35]: RS 0.191.01
+[^36]: RS 0.191.02
+[^37]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^38]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^39]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^40]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^41]: Cpv. 1 dell’O del 20 set. 2002 (RU 2002 3067).
+[^42]: RU 2009 5521; FF 2007 4731
