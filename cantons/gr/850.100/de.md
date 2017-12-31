@@ -1,327 +1,393 @@
 ---
 jurisdiction: "GR"
 number: "850.100"
-title: "Gesetz über die amtlichen Schätzungen"
+title: "Gesetz über die amtlichen Immobilienbewertungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/41062/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/237988/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7872"
 format: "pdf"
 ---
 
 850.100
 
-Gesetz über die amtlichen Schätzungen (SchG)
-Vom 30. August 2006 (Stand 1. Januar 2011)
+Gesetz über die amtlichen Immobilienbewertungen (IBG)
+Vom 7. Dezember 2016 (Stand 1. Januar 2018)
 
-Der Grosse Rat des Kantons Graubünden1),
-gestützt auf Art. 31 der Kantonsverfassung2),
-nach Einsicht in die Botschaft der Regierung vom 30. Mai 20063),
+Der Grosse Rat des Kantons Graubünden,
+gestützt auf Art. 31 der Kantonsverfassung,
+nach Einsicht in die Botschaft der Regierung vom 6. September 2016,
 beschliesst:
 
 1. Allgemeine Bestimmungen
 Art. 1
-Gegenstand und Aufgaben
+Gegenstand
 1
-Dieses Gesetz regelt die Durchführung von amtlichen Schätzungen im Kanton
-Graubünden.
-2
-Als amtliche Schätzungen gelten die von den Schätzungskommissionen auf Antrag
-oder von Amtes wegen ermittelten Werte von Grundstücken sowie der damit verbundenen Nutzungsrechte und Sachen.
-3
-Das Amt für Schätzungswesen (nachfolgend Amt) kann auf Ersuchen Schätzungsgutachten erstellen.
+Dieses Gesetz regelt die Durchführung der amtlichen Immobilienbewertungen im
+Kanton Graubünden.
 Art. 2
-Schätzungsobjekte
+Zuständigkeit und Auftrag
 1
-Nach Massgabe dieses Gesetzes werden geschätzt:
-a)
-die Grundstücke im Sinne von Artikel 655 ZGB4);
-b)
-die Teilrechte an Genossenschaften des kantonalen Rechts;
-c)
-die Gebäude, die nicht Bestandteil eines Grundstückes sind;
-d)
-die Gegenstände und Einrichtungen, die nicht Bestandteil eines Gebäudes
-sind, jedoch mit dem Gebäude versichert werden müssen;
-e)
-Bestandteile und Zugehör bei gewerblichen und industriellen Betrieben.
-1)
-2)
-3)
-4)
-
-GRP 2006/2007, 167
-BR 110.100
-Seite 347
-SR 210
-
+Das Amt für Immobilienbewertung (Amt) ist die Fachstelle für die amtlichen Bewertungen. Es sorgt für eine korrekte und einheitliche Bewertung der in diesem Gesetz bezeichneten Objekte. Hierzu erlässt es Weisungen.
+2
+Das Amt kann auf Ersuchen Bewertungsgutachten erstellen.
+Art. 3
+Mitwirkungspflicht
+1
+Eigentümerinnen und Eigentümer, bei Stockwerkeigentum auch die Verwaltung,
+sowie die Behörden haben bei der Erarbeitung der Bewertungen auf Verlangen des
+Amts unentgeltlich mitzuwirken.
+2
+Im Falle einer Besichtigung ist den Bewertungsorganen ungehinderter Zutritt zu allen Räumen zu gewähren.
+3
+Wer eine amtliche Bewertung erschwert, hat die dadurch entstandenen Kosten zu
+übernehmen.
+4
+Die Gemeinden haben bei Revisionsbewertungen in ihrer Gemeinde dem Amt auf
+Verlangen unentgeltlich geeignete Räumlichkeiten zur Verfügung zu stellen.
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 850.100
-2. Organisation
-Art. 3
-Schätzungsorgane
-1
-Der Kanton ist in Schätzungsbezirke eingeteilt.
-2
-Jedem Schätzungsbezirk steht ein Bezirksleiter oder eine Bezirksleiterin vor.
-3
-Die Schätzungen werden durch die Schätzungskommissionen vorgenommen.
 Art. 4
-Zuständigkeiten
+Bezug von Daten
 1
-Der Regierung obliegt die Oberaufsicht über das kantonale Schätzungswesen. Sie
-legt die Schätzungsbezirke fest und regelt die Durchführung der amtlichen Schätzungen.
+Die für den Vollzug dieses Gesetzes notwendigen Daten sind auf Verlangen des
+Amts unentgeltlich zur Verfügung zu stellen.
 2
-Das Departement übt die Aufsicht über die Durchführung der amtlichen Schätzungen aus.
+Die Gemeinden orientieren das Amt umgehend über erfolgte Bauabnahmen.
 3
-Das Amt erlässt Weisungen an die Schätzer und Schätzerinnen und sorgt für deren
-Ausbildung.
+Die Grundbuchämter melden dem Amt die Handänderungen innert Monatsfrist seit
+deren Eintragung in das Hauptbuch.
 4
-Die Gemeinden bestimmen die landwirtschaftlichen und nichtlandwirtschaftlichen
-Gemeindeschätzer und -schätzerinnen.
-
-3. Durchführung der Schätzung
+Das Amt kann die für die Erfüllung seiner Aufgaben relevanten Daten von der Gebäudeversicherung Graubünden, der Steuerverwaltung und den Grundbuchämtern
+beziehen.
 Art. 5
-Schätzungspflicht
-1
-Der Schätzungspflicht unterliegen:
-1.
-Neubauten;
-2.
-Um- und Erneuerungsbauten, wenn:
-a)
-der aufgewendete Betrag pro Grundstück inklusive Bestandteile, Zugehör, Nebenkosten und Eigenleistungen wesentlich ist;
-b)
-die Veränderungen am bestehenden Objekt eine Vergrösserung des umbauten Raumes zur Folge haben;
-3.
-Umnutzungen von landwirtschaftlichen und nichtlandwirtschaftlichen Objekten unabhängig vom aufgewendeten Betrag und von einer Vergrösserung des
-umbauten Raumes.
-2
-Die Regierung kann den Umfang und Ausnahmen von der Schätzungspflicht bei
-Um- und Erneuerungsbauten anordnen.
-3
-Die amtliche Schätzung ist nach Vollendung des Vorhabens durch den Eigentümer
-oder die Eigentümerin schriftlich beim örtlich zuständigen Schätzungsbezirk ohne
-Verzug zu beantragen.
-4
-Die Schätzungen der überbauten Grundstücke sind in der Regel alle zehn Jahre
-gemeindeweise zu revidieren.
-
-2
-
-850.100
-5
-
-Bei Wasserkraft- und Transportanlagen werden die Ertrags- und Verkehrswertschätzungen pro wirtschaftliche Einheit vorgenommen und sind in der Regel alle
-fünf Jahre zu revidieren.
-Art. 6
-Schätzungswerte
-1
-Es sind folgende Werte zu schätzen:
-a)
-der Neuwert;
-b)
-der Zeitwert;
-c)
-der Mietwert;
-d)
-der Ertragswert;
-e)
-der Verkehrswert.
-Art. 7
-Bewertungsmethode
-1
-Die Schätzungswerte haben sich am Markt zu orientieren.
-2
-Für die Schätzung des Ertragswertes landwirtschaftlicher Grundstücke gilt die jeweilige eidgenössische Anleitung.
-Art. 8
-Mitwirkungspflichten und -rechte
-1
-Eigentümer und Eigentümerinnen, bei Stockwerkeigentum die Verwaltung, sowie
-die Behörden haben bei der Erarbeitung der Schätzungen auf Verlangen der Schät zungskommissionen mitzuwirken.
-2
-Den Adressaten der Schätzung steht das Recht zur Einsichtnahme in die Schätzungsakten zu, sofern keine wichtigen öffentlichen oder schutzwürdigen privaten Interessen entgegenstehen.
-3
-Dritten dürfen Einsicht in die Akten gewährt und Auskünfte erteilt werden, wenn
-sie ein berechtigtes Interesse glaubhaft machen können.
-4
-Behindert oder verunmöglicht ein Eigentümer oder eine Eigentümerin eine amtliche Schätzung, so hat er oder sie die entstandenen Kosten zu übernehmen.
-Art. 9
-Eröffnung der Schätzung und der Gebührenrechnung
-1
-Die Schätzung und die Gebührenrechnung werden dem Eigentümer oder der
-Eigentümerin, bei Stockwerkeigentum auch der Verwaltung, von der Schätzungskommission in Form einer Verfügung eröffnet.
-
-3
-
-850.100
-Art. 10
-Ausstand
-1
-Schätzer und Schätzerinnen oder Sachverständige haben in den Ausstand zu treten,
-wenn:
-a)
-sie selber, Ehegatten, Verlobte, Verwandte und Verschwägerte in auf- und absteigender Linie oder in der Seitenlinie bis zum zweiten Grad oder wenn Personen, die mit ihnen durch eingetragene Partnerschaft oder faktische Lebensgemeinschaft verbunden sind, am Schätzungsobjekt oder am Schätzungsverfahren beteiligt sind;
-b)
-zwischen ihnen und den Eigentümern oder Eigentümerinnen ein Interessenoder Abhängigkeitsverhältnis besteht;
-c)
-Objekte zu schätzen sind, die sie in den letzten drei Jahren als Planer oder als
-Unternehmer erstellt oder umgebaut haben;
-d)
-wenn andere Umstände sie als befangen erscheinen lassen.
-Art. 11
-Amtsgeheimnis
-1
-Die an der Schätzung beteiligten Amtspersonen sind zur Verschwiegenheit verpflichtet.
-Art. 12
 Herausgabe von Daten
 1
-Die für den Vollzug dieses Gesetzes notwendigen Angaben sind auf Verlangen des
-Amtes zur Verfügung zu stellen.
+Das Amt stellt den Eigentümerinnen und Eigentümern, den Gemeinden und der
+kantonalen Steuerverwaltung die Bewertungen zu.
 2
-Der Gebäudeversicherungsanstalt1), der kantonalen und kommunalen Steuerverwaltung, dem Grundbuchinspektorat und dem Handelsregister 2), den Grundbuchämtern
-sowie dem Amt für Landwirtschaft, Strukturverbesserung und Vermessung 3) können
-die für die Erfüllung ihrer Aufgaben notwendigen Daten vom Amt mittels eines
-elektronischen Abrufverfahrens zugänglich gemacht werden.
-
-4. Rechtsmittel
-Art. 13
-Beschwerde
+Das Amt stellt der Gebäudeversicherung Graubünden, den Grundbuchämtern sowie den kantonalen Amtsstellen die für die Erfüllung ihrer Aufgaben notwendigen
+Daten zu.
+3
+Diese Bewertungen und Daten können den Berechtigten in Papierform oder mittels
+eines elektronischen Abrufverfahrens zur Verfügung gestellt werden.
+Art. 6
+Akteneinsicht
 1
-Die Eigentümer und Eigentümerinnen oder bei Stockwerkeigentum die Verwaltung
-für die Liegenschaft als Ganzes sind befugt, gegen die Schätzung und gegen die Gebührenrechnung innert 30 Tagen seit Mitteilung beim Amt schriftlich Beschwerde zu
-erheben.
+Den Adressaten der Bewertung steht das Recht zur Einsichtnahme in die Bewertungsakten zu, sofern keine wichtigen öffentlichen oder schutzwürdigen privaten Interessen entgegenstehen.
 2
-Der Entscheid des Amtes kann mit Beschwerde innert 30 Tagen seit Mitteilung
-beim Verwaltungsgericht angefochten werden.
+Dritten dürfen Einsicht in die Akten gewährt und Auskünfte erteilt werden, wenn
+sie ein berechtigtes Interesse glaubhaft machen können.
+Art. 7
+Organisation
+1
+Das Amt ist dezentral organisiert. Die Regierung legt die Standorte fest.
 
-1)
-2)
-3)
-
-4
-
-Nunmehr Gebäudeversicherung Graubünden
-Richtig: … dem Grundbuchinspektorat und Handelsregister
-Nunmehr Amt für Landwirtschaft und Geoinformation
+2. Amtliche Bewertungen
+Art. 8
+Definition und Werte
+1
+Amtliche Bewertungen sind die vom Amt für die Bewertungsobjekte verfügten
+Werte.
+2
+Es sind folgende Werte zu ermitteln:
+a)
+Neuwert;
+b)
+Zeitwert;
+c)
+Mietwert;
+d)
+Ertragswert;
+e)
+Verkehrswert.
+2
 
 850.100
-5. Kosten und Gebühren
-Art. 14
-Kosten der Schätzung
-1
-Die Kosten der amtlichen Schätzungen werden durch Kostenanteile und Gebühren
-gedeckt, die bei den Benützern und Benützerinnen der Schätzungswerte sowie bei
-den Eigentümern und Eigentümerinnen erhoben werden.
-2
-Die Regierung legt nach Massgabe des Interesses die Ansätze für die Kostenanteile
-und die Gebühren aufgrund einer Vollkostenrechnung jährlich fest.
-Art. 15
-Kostenanteile
-1
-Für die Vornahme der Schätzungen und für die Verwendung der Werte der amtlichen Schätzungen werden folgende Kostenanteile erhoben:
-a)
-von den Gemeinden höchstens 20 Rappen je 1000 Franken Steuerwert der laufenden Schätzungen;
-b) * von der Gebäudeversicherung jährlich höchstens 30 Rappen je 1000 Franken
-der im betreffenden Jahr geschätzten Neuwerte der versicherten Gebäude;
-c)
-von der kantonalen Steuerverwaltung höchstens 20 Rappen je 1000 Franken
-Steuerwert der laufenden Schätzungen;
-d)
-von anderen kantonalen Ämtern, welche Daten übernehmen, die Kosten in
-Höhe des anteilmässigen Aufwandes für die Erhebung und den Transfer.
-2
-Bei Zweit- und späteren Schätzungen von Wasserkraft- und Transportanlagen betragen die Kostenanteile der Gemeinden und der kantonalen Steuerverwaltung
-höchstens 5 Rappen je 1000 Franken Steuerwert.
-Art. 16
-Gebühren für Schätzungsverfahren
-1
-Der Rahmen für die Gebühr, die durch die Eigentümer und Eigentümerinnen oder
-Antragsstellenden zu entrichten ist, beträgt zwischen 100 Franken und 20 000 Franken je Grundstück.
-2
-Innerhalb des Gebührenrahmens ist die Schätzungsgebühr wie folgt zu bemessen:
-a)
-bei Neubauten oder Neuschätzungen höchstens 1,2 Promille des Verkehrswertes, beziehungsweise des Zeitwertes, wenn nur der Neu- und Zeitwert zu
-schätzen sind;
-b)
-bei Umbauten und Renovationen höchstens 1,2 Promille des aufgewendeten
-Betrages;
-c)
-bei Umwandlung in Stockwerkeigentum oder Miteigentum mit Nutzungs- und
-Verwaltungsordnung höchstens 0,3 Promille des Verkehrswertes.
 3
-Für Schätzungsgutachten erfolgt die Rechnungsstellung nach Aufwand.
+
+Bei Bewertungsobjekten, die gemäss spezialgesetzlicher Regelung keiner Besteuerung unterliegen, werden nur der Neuwert und der Zeitwert ermittelt.
+4
+Bei wesentlichen Anlagen der Energieproduktion, Energieübertragung und Energieverteilung sowie bei Transportanlagen erfolgen die Ertragswertbewertungen und
+Verkehrswertbewertungen pro wirtschaftliche Einheit.
+Art. 9
+Bewertungsobjekte
+1
+Nach Massgabe dieses Gesetzes werden bewertet:
+a)
+Grundstücke im Sinne von Artikel 655 des Schweizerischen Zivilgesetzbuchs
+(ZGB)1);
+b)
+Gebäude, die nicht Bestandteil eines Grundstücks sind;
+c)
+Gegenstände und Einrichtungen, die nicht Bestandteil eines Gebäudes sind,
+jedoch gemäss Verordnung zum Gesetz über die Gebäudeversicherung im
+Kanton Graubünden2) mit dem Gebäude versichert werden müssen;
+d)
+Bestandteile und Zugehör bei gewerblichen und industriellen Betrieben;
+e)
+Teilrechte an Genossenschaften des kantonalen Rechts.
+Art. 10
+Grundsätze für die Wertermittlung
+1
+Die Werte haben sich am Markt zu orientieren. Vorbehalten bleiben die Bewertungen gemäss den Absätzen 2 bis 4.
+2
+Die Ertrags- und Verkehrswerte von wesentlichen Anlagen der Energieproduktion,
+Energieübertragung und Energieverteilung sowie von Transportanlagen werden aufgrund von Vergangenheitsdaten ermittelt, unabhängig vom aktuellen Marktwert.
+3
+Für die Bewertung des Ertragswerts landwirtschaftlicher Grundstücke gilt die jeweilige eidgenössische Anleitung.
+4
+Der Werteinfluss von Wohn- und Nutzniessungsrechten auf Bewertungsobjekte
+wird bei der Wertermittlung nicht berücksichtigt.
+Art. 11
+
+Bewertungsarten
+1. Antrag mit Bewertungspflicht
+1
+Eigentümerinnen oder Eigentümer haben bei folgenden Tatbeständen unverzüglich
+nach Vollendung des Vorhabens dem Amt einen Antrag zur Bewertung einzureichen:
+a)
+bei wesentlichen Investitionen;
+b)
+bei Grundstücksteilungen, bei denen eine Aufteilung von Gebäuden auf mehrere Grundstücke erfolgt;
+c)
+bei Umwandlung in Stockwerkeigentum oder in Miteigentum mit Nutzungsund Verwaltungsordnung.
+2
+Wird kein Gesuch eingereicht, erfolgt die Bewertung von Amts wegen unter Erhebung der ordentlichen Kosten sowie der zusätzlichen Kosten.
+1)
+2)
+
+SR 210
+BR 830.110
+
+3
+
+850.100
+Art. 12
+2. Antrag ohne Bewertungspflicht
+1
+Eigentümerinnen und Eigentümer, die Gebäudeversicherung Graubünden, die
+Gemeinden sowie die kantonalen und kommunalen Steuerbehörden können jederzeit
+auf eigene Kosten schriftlich eine Bewertung beantragen.
+Art. 13
+3. Revisionsbewertung
+1
+Die Bewertungen der bebauten Bewertungsobjekte werden in der Regel von Amts
+wegen alle zehn Jahre gemeindeweise revidiert. Davon ausgenommen sind Objekte,
+deren Bewertungen weniger als drei Jahre alt sind.
+Art. 14
+Bewertung von Grundstücken der Eidgenossenschaft
+1
+Grundstücke im Eigentum der Schweizerischen Eidgenossenschaft werden nur auf
+Antrag hin bewertet.
+Art. 15
+Eröffnung
+1
+Die Bewertung und eine allfällige Gebührenrechnung gemäss den Artikeln 16 und
+17 werden den Eigentümerinnen und Eigentümern in Form einer anfechtbaren Verfügung eröffnet.
+2
+Bei Stockwerkeigentum ergehen folgende Verfügungen:
+a)
+bei der erstmaligen Bewertung:
+1.
+an die Eigentümerinnen und Eigentümer: Verfügung mit Miet-, Ertragsund Verkehrswert,
+2.
+an die Verwaltung: Verfügung über Neuwert und Zeitwert, Zusammenzug aller Grundstücke sowie Gebührenrechnung über das gesamte
+Stockwerkeigentum;
+b)
+bei nachfolgenden Bewertungen:
+1.
+an die Eigentümerinnen und Eigentümer: Verfügung mit Miet-, Ertragsund Verkehrswert sowie allfällige Gebührenrechnung,
+2.
+an die Verwaltung: Verfügung über Neuwert und Zeitwert, Zusammenzug aller Grundstücke sowie allfällige Gebührenrechnung über den
+allgemeinen Teil.
+3
+Die Bewertungen werden der Gebäudeversicherung Graubünden, den Gemeinden,
+den Grundbuchämtern, der kantonalen Steuerverwaltung sowie weiteren kantonalen
+Amtsstellen zugestellt, soweit dies für die Erfüllung ihrer Aufgaben notwendig ist.
+Allfällige Rechnungen ergehen gemäss den Artikeln 16 bis 18.
+
+3. Gebühren und Kostenanteile
+Art. 16
+Allgemein
+1
+Die Kosten der amtlichen Bewertungen werden durch Gebühren und Kostenanteile
+gedeckt.
+4
+
+850.100
+2
+
+Die Kosten der Antragsbewertungen werden durch Gebühren gedeckt, die zu Lasten der Eigentümerinnen und Eigentümer oder der Antragsstellenden gehen.
+3
+Die Kosten der Revisionsbewertungen werden gedeckt durch:
+a)
+Kostenanteile der Gebäudeversicherung Graubünden und der kantonalen Steuerverwaltung;
+b)
+Gebühren der Gemeinden;
+c)
+Gebühren der Eigentümerinnen und Eigentümer, falls wesentliche Investitionen getätigt wurden.
+4
+Die Regierung legt die Ansätze für die Gebühren und die Gebührendegression aufgrund einer Kostenrechnung fest.
+Art. 17
+
+Gebühren der Eigentümerinnen und Eigentümer sowie der Antragsstellenden
+1
+Die von den Eigentümerinnen und Eigentümern sowie den Antragsstellenden zu
+entrichtende Gebühr beträgt minimal 150 Franken und maximal 25 000 Franken pro
+Bewertungsobjekt. Bei Stockwerkeigentum beträgt die Gebühr minimal 30 Franken
+und maximal 25 000 Franken pro Bewertungsobjekt.
+2
+Die Gebühren werden wie folgt bemessen:
+a)
+höchstens 1,7 Promille des Neuwerts bei:
+1.
+einer erstmaligen Bewertung,
+2.
+Anträgen ohne Bewertungspflicht;
+b)
+höchstens 1,7 Promille des aufgewendeten Betrags bei:
+1.
+Investitionen im Falle von Anträgen mit Bewertungspflicht,
+2.
+Revisionsbewertungen mit Investitionen;
+c)
+höchstens 1,4 Promille des Neuwerts:
+1.
+wenn nur der Neu- und Zeitwert bewertet werden (Art. 9 Abs. 2),
+2.
+bei wesentlichen Grundstücksteilungen;
+d)
+höchstens 0,3 Promille des Neuwerts bei Umwandlung in:
+1.
+Stockwerkeigentum,
+2.
+Miteigentum mit Nutzungs- und Verwaltungsordnung,
+3.
+Baurecht.
+3
+Bei Bewertungsobjekten im Baurecht wird bei der erstmaligen Bewertung dem
+Baurechtsgeber eine Gebühr von 150 Franken belastet. Bei weiteren Anträgen des
+Baurechtgebers wird für eine Bewertung die Gebühr nach Zeitaufwand erhoben.
+Beim Baurechtsnehmer werden die Gebühren nach Absatz 2 erhoben.
+4
+Für Bewertungsgutachten sowie für amtliche Bewertungen von unbebauten Bewertungsobjekten erfolgt die Rechnungsstellung nach Aufwand.
+5
+Bei ungenügender Wahrnehmung der Mitwirkungspflicht können nebst den ordentlichen Gebühren die zusätzlichen Kosten verrechnet werden.
 
 5
 
 850.100
-6. Schlussbestimmungen
-Art. 17
-Übergangsrecht
-1
-Bei In-Kraft-Treten dieses Gesetzes bereits eingeleitete Verfahren werden nach bisherigem Recht zu Ende geführt.
-2
-Für Entscheide, die nach In-Kraft-Treten dieses Gesetzes eröffnet werden, bestimmt sich das Verfahren nach neuem Recht.
 Art. 18
-Referendum und In-Kraft-Treten
+Gebühren und Kostenanteile von weiteren Leistungsempfängern
 1
-Dieses Gesetz untersteht dem fakultativen Referendum.
+Zwischen den nachstehenden drei Leistungsempfängern wird folgender Kostenverteilschlüssel angestrebt:
+a)
+50 Prozent für die Gebäudeversicherung Graubünden;
+b)
+25 Prozent für die Gemeinden;
+c)
+25 Prozent für die kantonale Steuerverwaltung.
 2
-Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 1) dieses Gesetzes.
+Das Amt erhebt von den Gemeinden bei Revisionsbewertungen eine Gebühr von
+höchstens 0,15 Promille des Neuwerts.
+3
+Das Amt erhebt von der Gebäudeversicherung Graubünden und von der kantonalen
+Steuerverwaltung Kostenanteile. Diese decken Ende Jahr den offenen Saldo der
+Kostenrechnung des Amts. Der Kostenanteil der Gebäudeversicherung Graubünden
+darf dabei für Revisionsbewertungen 0,3 Promille des Neuwerts nicht überschreiten.
+Der Kostenanteil der kantonalen Steuerverwaltung darf dabei für Revisionsbewertungen 0,15 Promille des Neuwerts nicht überschreiten.
 
-1)
+4. Rechtsschutz
+Art. 19
+Einsprache
+1
+Die Eigentümerinnen und Eigentümer oder bei Stockwerkeigentum die Verwaltung
+für die Immobilie als Ganzes sind befugt, gegen die Bewertung und gegen die Gebührenrechnung innert 30 Tagen seit Mitteilung beim Amt schriftlich Einsprache zu
+erheben.
+2
+Die Einsprache muss einen Antrag und eine Begründung enthalten. Sie ist zu unterzeichnen und unter Beilage der verfügbaren Beweismittel einzureichen.
+3
+Genügt eine Einsprache den gesetzlichen Erfordernissen nicht oder ist sie in unziemlicher Form abgefasst, unleserlich oder unnötig umfangreich, wird eine angemessene Frist zur Behebung des Mangels angesetzt mit der Androhung, dass auf die
+Eingabe sonst nicht eingetreten werde.
+Art. 20
+Beschwerde
+1
+Gegen den Einspracheentscheid des Amts kann innert 30 Tagen seit Mitteilung
+beim Verwaltungsgericht schriftlich Beschwerde erhoben werden.
 
+5. Schlussbestimmungen
+Art. 21
+Hängige Bewertungsverfahren, Gebühren und Kostenanteile
+1
+Bei Inkrafttreten dieses Gesetzes gilt für bereits eingeleitete Bewertungsverfahren
+was folgt:
+a)
+Antragsbewertungen werden materiell und formell nach bisherigem Recht zu
+Ende geführt;
 6
 
-Die Referendumsfrist am 13. Dezember 2006 unbenutzt abgelaufen. Mit RB vom 19. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+850.100
+b)
+
+Revisionsbewertungen im vierten Revisionsturnus werden materiell und formell nach bisherigem Recht zu Ende geführt.
+2
+Gebühren und Kostenanteile werden auch bei hängigen Bewertungsverfahren nach
+neuem Recht erhoben. Einzig bei Revisionsbewertungen im vierten Revisionsturnus
+werden den Gemeinden die Kostenanteile nach altem Recht verrechnet.
+Art. 22
+Eröffnung von Bewertungsverfügungen bei Stockwerkeigentum
+1
+Die Eröffnung von Verfügungen bei Stockwerkeigentum gemäss Artikel 15 Absatz 2 erfolgt erst mit der Einführung der neuen Bewertungssoftware. Bis dahin erfolgen die Eröffnungen nach altem Recht.
+Art. 23
+
+Revisionsbewertung bei Anlagen der Energieproduktion, Energieübertragung und Energieverteilung
+1
+Die erste Revisionsbewertung bei Anlagen der Energieproduktion, Energieübertragung und Energieverteilung nach neuem Recht erfolgt im Jahre 2019. Dabei wird
+bei den Vergangenheitsdaten auf die Betriebsergebnisse der Geschäftsjahre
+2008/2009 bis 2017/2018 beziehungsweise 2009 bis 2018 abgestellt.
+
+7
 
 850.100
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-30.08.2006
-15.06.2010
+07.12.2016
+
+8
 
 Inkrafttreten
-01.01.2007
-01.01.2011
+01.01.2018
 
 Element
 Erlass
-Art. 15 Abs. 1, b)
 
 Änderung
 Erstfassung
-geändert
 
 AGS Fundstelle
--
-
-7
+2017-034
 
 850.100
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-Art. 15 Abs. 1, b)
-
-8
 
 Beschluss
-30.08.2006
-15.06.2010
+07.12.2016
 
 Inkrafttreten
-01.01.2007
-01.01.2011
+01.01.2018
 
 Änderung
 Erstfassung
-geändert
 
 AGS Fundstelle
--
+2017-034
+
+9
