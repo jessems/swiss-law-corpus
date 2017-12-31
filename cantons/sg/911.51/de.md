@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "911.51"
 title: "Gesetz über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/71049/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/71050/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14071"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesetz
 über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge
-vom 28. Juni 1979 (Stand 1. Januar 2013)
+vom 28. Juni 1979 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 11. Juli 19781 Kenntnis genommen
@@ -98,18 +98,9 @@ c)* …
 d) das Kind sich dauernd im Ausland aufhält;
 e)* …
 f) die Eltern zusammenwohnen;
-g) die erforderlichen Auskünfte vorenthalten werden.
-1
-
-Art. 4*
-
-Höhe
-a) Grundsatz
-
-Der Unterhaltsbeitrag wird bis zum Betrag der höchsten Waisenrente der eidgenössischen Alters- und Hinterlassenenversicherung 7 bevorschusst:*
-a) wenn das anrechenbare Einkommen das Mindesteinkommen nicht übersteigt;
-b) teilweise, wenn das anrechenbare Einkommen die Bevorschussungsgrenze
-nicht übersteigt.
+g)* die erforderlichen Auskünfte vorenthalten werden;
+h)* wenn das Kind dauernd nicht bei den Eltern lebt und die nach dem Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni
+19777 zuständige Gemeinde für den Unterhalt des Kindes aufkommt.
 1
 
 6
@@ -118,14 +109,25 @@ nicht übersteigt.
 2
 
 Art. 293 Abs. 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-Art. 25 und 37 Abs. 1 des BG über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946, SR 831.10.
+SR 851.1.
 
 911.51
+Art. 4*
+
+Höhe
+a) Grundsatz
+
+Der Unterhaltsbeitrag wird bis zum Betrag der höchsten Waisenrente der eidgenössischen Alters- und Hinterlassenenversicherung 8 bevorschusst:*
+a) wenn das anrechenbare Einkommen das Mindesteinkommen nicht übersteigt;
+b) teilweise, wenn das anrechenbare Einkommen die Bevorschussungsgrenze
+nicht übersteigt.
+1
+
 Art. 4bis*
 
 b) anrechenbares Einkommen
 
-Anrechenbar ist das Einkommen des obhutsberechtigten Elternteils, des Konkubinatspartners, des Stiefelternteils und des eingetragenen Partners. 8
+Anrechenbar ist das Einkommen des obhutsberechtigten Elternteils, des Konkubinatspartners, des Stiefelternteils und des eingetragenen Partners. 9
 1
 
 Als Einkommen werden angerechnet:
@@ -156,22 +158,20 @@ Das Mindesteinkommen entspricht:
 a) beim alleinstehenden obhutsberechtigten Elternteil dem doppelten Betrag des
 für Alleinstehende massgebenden allgemeinen Lebensbedarfs für ordentliche
 Ergänzungsleistungen, erhöht um einen Zwanzigstel;
-b) beim verheirateten, in einer eingetragenen Partnerschaft 9 oder im Konkubinat
-lebenden obhutsberechtigten Elternteil dem doppelten Betrag des für Ehepaare und für eingetragene Partner massgebenden allgemeinen Lebensbedarfs
-für ordentliche Ergänzungsleistungen, erhöht um einen Zwanzigstel.
 1
 
 8
 9
 
-Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni
-2004, SR 211.231.
+Art. 25 und 37 Abs. 1 des BG über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946, SR 831.10.
 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni
 2004, SR 211.231.
 
 3
 
 911.51
+b) beim verheirateten, in einer eingetragenen Partnerschaft 10 oder im Konkubinat lebenden obhutsberechtigten Elternteil dem doppelten Betrag des für Ehepaare und für eingetragene Partner massgebenden allgemeinen Lebensbedarfs
+für ordentliche Ergänzungsleistungen, erhöht um einen Zwanzigstel.
 Leben Kinder, für die eine Unterhaltspflicht der Eltern besteht, mit dem obhutsberechtigten Elternteil im gleichen Haushalt, wird das Mindesteinkommen erhöht
 für das erste Kind um einen Viertel, für das zweite Kind um einen Fünftel und für
 jedes weitere Kind um einen Sechstel des doppelten Betrags des für Alleinstehende
@@ -196,7 +196,7 @@ Art. 5
 Zuständigkeit
 
 Die Vorschusspflicht obliegt der politischen Gemeinde am zivilrechtlichen
-Wohnsitz10 des Kindes.
+Wohnsitz11 des Kindes.
 1
 
 Sie kann die Durchführung der Bevorschussung einer öffentlichen oder privaten
@@ -212,6 +212,16 @@ Die politische Gemeinde kann die Bevorschussung davon abhängig machen, dass
 der gesetzliche Vertreter des Kindes sie zum Inkasso der gesamten Unterhaltsbeiträge ermächtigt oder ihr die Unterhaltsbeiträge im Umfang der Vorschüsse abtritt.
 1
 
+10
+11
+
+4
+
+Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni
+2004, SR 211.231.
+Art. 23 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+
+911.51
 Art. 7
 
 Rückerstattung
@@ -223,13 +233,6 @@ zurückzuerstatten.
 Solange sie nicht zurückerstattet sind, entfällt der Anspruch auf weitere Vorschüsse.
 2
 
-10
-
-4
-
-Art. 23 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-
-911.51
 Art. 7bis*
 
 Erlass und Stundung
@@ -242,11 +245,11 @@ stunden.
 III. Schlussbestimmungen
 Art. 8
 
-11
+12
 
 Art. 9
 
-12
+13
 
 Art. 10
 
@@ -256,7 +259,7 @@ Vollzugsvorschriften
 
 (3.)
 
-Der Regierungsrat erlässt durch Verordnung Vorschriften über das Verfahren. 13
+Der Regierungsrat erlässt durch Verordnung Vorschriften über das Verfahren. 14
 
 Art. 11
 
@@ -272,9 +275,9 @@ Vollzugsbeginn
 
 Der Regierungsrat bestimmt den Vollzugsbeginn dieses Gesetzes.
 
-11
 12
 13
+14
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -294,6 +297,8 @@ Art. 2, Abs. 1, a)
 Art. 2, Abs. 3
 Art. 3, Abs. 1, c)
 Art. 3, Abs. 1, e)
+Art. 3, Abs. 1, g)
+Art. 3, Abs. 1, h)
 Art. 4
 Art. 4, Abs. 1
 Art. 4bis
@@ -313,6 +318,8 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -330,6 +337,8 @@ nGS-Fundstelle
 47–149
 26–25
 26–25
+2017-064
+2017-064
 26–25
 34–117
 42–55
@@ -348,6 +357,8 @@ Erlassdatum
 24.04.2012
 10.01.1991
 10.01.1991
+25.04.2017
+25.04.2017
 10.01.1991
 11.11.1999
 23.01.2007
@@ -366,6 +377,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2018
+01.01.2018
 keine Angabe
 keine Angabe
 keine Angabe
@@ -467,3 +480,24 @@ Art. 1
 Art. 4bis
 Art. 4ter
 Art. 2, Abs. 3
+
+911.51
+Erlassdatum Vollzugsbeginn
+25.04.2017
+01.01.2018
+25.04.2017
+01.01.2018
+
+Bestimmung
+Art. 3, Abs. 1, g)
+Art. 3, Abs. 1, h)
+
+Änderungstyp
+geändert
+eingefügt
+
+nGS-Fundstelle
+2017-064
+2017-064
+
+7
