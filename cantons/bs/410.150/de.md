@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.150"
 title: "Übergangsverordnung betreffend den Übergang von der bisherigen Schullaufbahn zur neuen harmonisierten Schullaufbahn"
 lang: "de"
-version: "2014-12-21"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/410.150/versions/3252/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/410.150/versions/4120/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4796"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ format: "lexwork"
 
 (Übergangsverordnung Schulharmonisierung)
 
-Vom 31. Januar 2012 (Stand 21. Dezember 2014)
+Vom 31. Januar 2012 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -75,7 +75,7 @@ beschliesst:
 
 <sup>1</sup> Schülerinnen und Schüler, die in den Schuljahren 2011/12 bis 2019/20 ein Schuljahr überspringen oder während des Schuljahres in eine nächsthöhere Klasse oder Schulstufe wechseln, wechseln in die Schullaufbahn der Schülerinnen und Schüler des vorangehenden Jahrgangs.
 
-# 3a. Übertritt von der Primarschule in die Sekundarschule im Schuljahr 2015/16 \*
+# 3a. Übertritt von der Primarschule in die Sekundarschule in den Schuljahren 2015/16 und 2016/17 \*
 
 ###### § 6a Berechtigung für den Übertritt in den E-Zug
 
@@ -88,6 +88,14 @@ beschliesst:
 <sup>1</sup> In den P-Zug (sowie den E-Zug und den A-Zug) können in den Schuljahren 2015/16 und 2016/17 die Schülerinnen und Schüler übertreten, die im Zeugnis des 8. Schuljahres die folgende Voraussetzung erfüllen: Die Summe der dreifach gezählten Zeugnisnoten in den Fächern Deutsch und Mathematik und den dreifach gezählten gerundeten Durchschnitt aus den Zeugnisnoten in den Fächern Geographie/Naturlehre und Geschichte und der eineinhalbfach gezählten Zeugnisnoten in den Fächern Französisch und Englisch und den einfach gezählten gerundeten Durchschnitt aus den Zeugnisnoten in den Fächern bildnerisches Gestalten, textiles Gestalten und technisches Gestalten und der einfach gezählten Zeugnisnoten in den Fächern Musik und Sport ergibt mindestens den Wert 78,75 (3\*D+3\*M+3\*GN/Gs+1,5\*F+1,5\*E+BG/TexG/TechG+Mu+Sp≥ 78,75). \*
 
 <sup>2</sup> In das Zeugnis wird «Berechtigung für den Übertritt in den P-, den E- und den A-Zug» eingetragen. \*
+
+# 3b. Übertritt von der Übergangs- in die Regelklassen der Gymnasien im Schuljahr 2018/19 \*
+
+###### § 6c \*
+
+<sup>1</sup> Für die Aufnahme in die 1. Klassen der Gymnasien des Schuljahres 2018/19 muss am Ende der Übergangsklasse ein Notendurchschnitt von mindestens 4 in den Fächern Deutsch, Französisch, Englisch und Mathematik erreicht werden. Dabei darf die Summe der ungenügenden Punkte nicht mehr als 1,5 betragen. Als ungenügender Punkt wird die Differenz zwischen einer ungenügenden Note und der Note 4 verstanden.
+
+<sup>2</sup> Die Übergangsklasse kann nicht wiederholt werden.
 
 # 4. Änderung anderer Erlasse
 
@@ -118,6 +126,9 @@ KB 04.02.2012
 | 09.04.2013 | 14.04.2013 | § 6b Abs. 2 | eingefügt | - |
 | 16.12.2014 | 21.12.2014 | § 6a Abs. 1 | geändert | - |
 | 16.12.2014 | 21.12.2014 | § 6b Abs. 1 | geändert | - |
+| 30.08.2016 | 01.01.2018 | Titel 3a. | geändert | KB 03.09.2016 |
+| 30.08.2016 | 01.01.2018 | Titel 3b. | eingefügt | KB 03.09.2016 |
+| 30.08.2016 | 01.01.2018 | § 6c | eingefügt | KB 03.09.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -125,10 +136,13 @@ KB 04.02.2012
 |---|---|---|---|---|
 | Erlass | 31.01.2012 | 05.02.2012 | Erstfassung | KB 04.02.2012 |
 | Titel 3a. | 09.04.2013 | 14.04.2013 | eingefügt | - |
+| Titel 3a. | 30.08.2016 | 01.01.2018 | geändert | KB 03.09.2016 |
 | § 6a Abs. 1 | 16.12.2014 | 21.12.2014 | geändert | - |
 | § 6a Abs. 2 | 09.04.2013 | 14.04.2013 | eingefügt | - |
 | § 6b Abs. 1 | 16.12.2014 | 21.12.2014 | geändert | - |
 | § 6b Abs. 2 | 09.04.2013 | 14.04.2013 | eingefügt | - |
+| Titel 3b. | 30.08.2016 | 01.01.2018 | eingefügt | KB 03.09.2016 |
+| § 6c | 30.08.2016 | 01.01.2018 | eingefügt | KB 03.09.2016 |
 
 [^1]: SG 410.100. Anhang Ziff. 10
 [^2]: § 1 Abs. 1 lit. bb: Gemeint ist hier § 8 der Lernbeurteilungsverordnung Gymnasien (SG 413.810).
