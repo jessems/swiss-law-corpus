@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.22"
 title: "Reglement über die Neuwahl von Pfarrern"
 lang: "de"
-version: "2014-01-01"
-source: "https://zh.odat.ch/cc/182.22-083.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/182.22-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22403"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -114,27 +114,11 @@ Wird ein gewählter Pfarrer oder Pfarreibeauftragter gestützt auf den CIC vor A
 
 # III. Rechtsschutz
 
-###### § 16 Rekursgrund und Anfechtungsobjekt
+###### § 16[^5] Rekurs in Stimmrechtssachen
 
-<sup>1</sup> Mit Stimmrechtsrekurs kann die Verletzung der politischen Rechte oder von Vorschriften über ihre Ausübung gerügt werden.
+Der Rekurs in Stimmrechtssachen richtet sich nach dem 5. Teil des Kirchgemeindereglements[^6] (Aufsicht und Rechtsschutz).
 
-<sup>2</sup> Anfechtbar sind alle Handlungen und Unterlassungen von Organen der Körperschaft oder der Kirchgemeinden.
-
-<sup>3</sup> Wird beanstandet, im Rahmen einer Kirchgemeindeversammlung seien Vorschriften über die politischen Rechte oder ihre Ausübung verletzt worden, so kann nur eine Person, die an der Versammlung teilgenommen hat, und dort die Verletzung gerügt hat, Stimmrechtsrekurs erheben.
-
-###### § 17 Legitimation
-
-Zum Rekurs berechtigt sind die Stimmberechtigten des betreffenden Wahl- oder Abstimmungskreises und die Kandidierenden.
-
-###### § 18 Rechtsmittelzug
-
-Für Rekurse gegen Wahlen und Abstimmungen in der Kirchgemeinde ist die Rekurskommission der Römisch-katholischen Körperschaft des Kantons Zürich zuständig.
-
-###### § 19 Rekursfrist
-
-<sup>1</sup> Die Rekursfrist beträgt fünf Tage.
-
-<sup>2</sup> Der Fristenlauf beginnt am Tag nach der amtlichen Veröffentlichung des Wahlergebnisses.
+§§ 17–19.[^7]
 
 ###### § 20 Mitteilung an den Synodalrat
 
@@ -156,3 +140,6 @@ Die Amtsdauer des Pfarrers beträgt sechs Jahre und die erste Wahl gemäss diese
 [^2]: Inkrafttreten: 1. Januar 2014.
 [^3]: LS 182.10.
 [^4]: LS 161.
+[^5]: Fassung gemäss B vom 29. Juni 2017 (OS 72, 480; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
+[^6]: LS 182.60.
+[^7]: Aufgehoben durch B vom 29. Juni 2017 (OS 72, 480; ABl 2017-07-21). In Kraft seit 1. Januar 2018.
