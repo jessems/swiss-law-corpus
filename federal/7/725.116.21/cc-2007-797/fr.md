@@ -5,29 +5,28 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/797"
 title: "Ordonnance du 7 novembre 2007 concernant l'utilisation de l'impôt sur les huiles minérales à affectation obligatoire et des autres moyens affectés à la circulation routière (OUMin)"
 short: "OUMin"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-797-20160101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-797-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
-concernant l’utilisation de l’impôt sur les
-huiles minérales à affectation obligatoire dans
-le trafic routier1
+concernant l’utilisation de l’impôt sur les huiles
+minérales à affectation obligatoire et des autres
+moyens affectés à la circulation routière
 
 725.116.21
 
-(OUMin)
-du 7 novembre 2007 (Etat le 1er janvier 2016)
+(OUMin)1
+du 7 novembre 2007 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 48, 49a, al. 3, 60 et 62a, al. 3, de la loi fédérale du 8 mars 1960
 sur les routes nationales (LRN)2,
-vu les art. 12, al. 1, 13, al. 3, 17b, al. 2, et 38 de la loi fédérale du 22 mars 1985
-concernant l’utilisation de l’impôt sur les huiles minérales à affectation
-obligatoire (LUMin)3,
-vu les art. 8, al. 2, et 16 de la loi fédérale du 6 octobre 2006 sur le fonds
-d’infrastructure (LFInfr)4,
+vu les art. 12, al. 1, 13, al. 3, 14, al. 2, 17b, al. 2, et 38 de la loi fédérale du
+22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à
+affectation obligatoire et des autres moyens affectés à la circulation routière
+et au trafic aérien (LUMin)3,4
 arrête:
 
 Chapitre 1
@@ -37,24 +36,42 @@ Objet
 Art. 1
 1 La présente ordonnance règle l’utilisation de l’impôt sur les huiles minérales à
 
-affectation obligatoire en faveur du financement des routes nationales, des contributions aux coûts engendrés par les routes principales, des contributions aux mesures
-visant à améliorer l’infrastructure des transports dans les villes et les agglomérations, de la participation au financement des mesures autres que techniques ainsi
-qu’en faveur de la surveillance financière se rapportant aux routes nationales.
+affectation obligatoire et des autres moyens affectés à la circulation routière en
+faveur:
+a.
+
+du financement des routes nationales;
+
+b.
+
+des contributions aux coûts engendrés par les routes principales;
+
+c.
+
+des contributions aux mesures visant à améliorer l’infrastructure des transports dans les villes et les agglomérations;
+
+d.
+
+des contributions au financement de mesures autres que techniques.5
+
 2 Les autres contributions au financement des mesures techniques et la participation
 
 aux efforts de recherche dans le domaine des routes ne sont par contre pas réglementées par la présente ordonnance.
 
 RO 2007 5987
 1
-Nouvelle teneur selon l’art. 12 de l’O du 29 juin 2011 concernant l’utilisation de l’impôt
-sur les huiles minérales à affectation obligatoire en faveur de mesures dans le domaine du
-trafic aérien, en vigueur depuis le 1er août 2011 (RO 2011 3473).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6801).
 2
 RS 725.11
 3
 RS 725.116.2
 4
-RS 725.13
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6801).
+5
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6801).
 
 1
 
@@ -74,13 +91,13 @@ Détermination des frais de construction et d’aménagement
 
 Les frais de construction et d’aménagement imputables en totalité ou en partie sont
 définis dans le projet définitif.
-Art. 35
+Art. 36
 
 Intérêts de la protection de la nature et du paysage
 
 Les dépenses occasionnées par l’accomplissement des tâches de protection des
 intérêts visées à l’art. 3, al. 1, de la loi fédérale du 1er juillet 1966 sur la protection de
-la nature et du paysage6 sont considérées comme des frais de construction et
+la nature et du paysage7 sont considérées comme des frais de construction et
 d’aménagement.
 Art. 4
 
@@ -111,34 +128,97 @@ d’art sont à la charge des routes nationales. L’armée verse une participat
 3 Les coûts des installations routières nouvelles ou complémentaires nécessaires en
 
 raison d’un dispositif militaire sont à la charge des crédits de la défense.
-Art. 5
+Art. 4a8
 
-Taux de contribution
+Installations dans l’intérêt des cantons ou de tiers
 
-Lors de l’achèvement du réseau des routes nationales tel qu’il a été décidé, la participation de la Confédération aux coûts de construction imputables se détermine en
-fonction des taux de contribution figurant à l’annexe 1.
+1 L’Office fédéral des routes (OFROU) est responsable notamment de l’évaluation et
 
-5
+de la construction des installations au sens de l’art. 6 LRN qui sont réalisées à la
+demande des cantons ou de tiers et qui servent de façon prépondérante des intérêts
+cantonaux, régionaux ou locaux (art. 8, al. 3, LUMin), ainsi que de la détermination
+
 6
+7
+8
 
 2
 
 Nouvelle teneur selon le ch. I de l’O du 22 août 2012, en vigueur depuis le 1er oct. 2012
 (RO 2012 4605).
 RS 451
+Intoduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6801).
 
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
 dans le trafic routier. O
 
-Art. 6
-
 725.116.21
+
+de la date de la mise en œuvre. Outre les intérêts cantonaux, régionaux ou locaux, il
+tient compte en particulier des points suivants:
+a.
+
+utilité de l’installation pour la route nationale concernée;
+
+b.
+
+éventuels intérêts publics ou privés contraires à l’installation;
+
+c.
+
+planification ultérieure de la construction, de l’aménagement, de l’exploitation et de l’entretien des routes nationales.
+
+2 Les coûts supplémentaires pour la Confédération en matière de gros entretien et
+
+d’entretien courant de l’installation sont capitalisés. Les investissements que la
+Confédération peut éviter grâce à l’installation sont déduits des coûts supplémentaires s’ils présentent des similitudes avec celle-ci d’un point de vue fonctionnel,
+temporel et géographique. Le taux d’intérêt de capitalisation correspond à la
+moyenne arithmétique des rendements des cinq dernières années des obligations de
+la Confédération sur dix ans. En règle générale, la valeur actuelle des coûts supplémentaires annuels est calculée sur vingt-cinq ans.
+3 Après l’achèvement de l’installation, les cantons ou des tiers dédommagent la
+Confédération des coûts supplémentaires au moyen d’un versement unique.
+L’OFROU peut autoriser des paiements échelonnés.
+4 Si plusieurs acteurs sont impliqués, les coûts sont répartis proportionnellement à
+
+l’utilité qu’ils en retirent.
+5 Une éventuelle participation de la Confédération aux coûts imputables se calcule
+
+comme suit:
+a.
+
+pour les étapes d’aménagement visées à l’art. 5, al. 1, let. a, ch. 2, de la loi
+fédérale du 30 septembre 2016 sur le fonds pour les routes nationales et pour
+le trafic d’agglomération9, d’après l’utilité supplémentaire que présente l’installation en comparaison avec l’option de base de la Confédération;
+
+b.
+
+dans les autres cas, d’après l’utilité de l’installation pour la route nationale
+concernée.
+
+Art. 5
+
+Taux de contribution
+
+Lors de l’achèvement du réseau des routes nationales tel qu’il a été décidé, la participation de la Confédération aux coûts de construction imputables se détermine en
+fonction des taux de contribution figurant à l’annexe 1.
+Art. 6
 
 Acquisition de terrain
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 communication (DETEC) règle les détails relatifs à l’acquisition de terrain en rapport avec l’achèvement du réseau des routes nationales tel qu’il a été décidé.
+
+9
+
+RS 725.13
+
+3
+
+725.116.21
 Art. 7
+
+Routes et autres voies de transport et communication
 
 Versement
 
@@ -161,7 +241,7 @@ Art. 8
 
 a.
 
-aux parties intégrantes des routes nationales énumérées à l’art. 2 de l’ordonnance du 7 novembre 2007 sur les routes nationales (ORN)7, à l’exception
+aux parties intégrantes des routes nationales énumérées à l’art. 2 de l’ordonnance du 7 novembre 2007 sur les routes nationales (ORN)10, à l’exception
 des installations annexes;
 
 b.
@@ -170,9 +250,9 @@ aux autres installations qui, indépendamment de leur relation de propriété,
 sont au service des routes nationales, telles que les ouvrages de consolidation du terrain, les talus, les croisements avec d’autres voies de communication et conduites, les chemins et accès servant aux travaux d’entretien, les
 fossés, les systèmes de drainage, les aménagements de ruisseaux et de rivières.
 
-2 L’Office fédéral des routes (OFROU) détermine au cas par cas quels coûts sont
+2 L’OFROU détermine au cas par cas quels coûts sont considérés comme frais
 
-considérés comme des frais d’entretien.
+d’entretien.11
 3 Si les installations sont utilisées en commun avec des tiers, l’OFROU détermine la
 
 participation fédérale aux coûts en fonction des intérêts de la route nationale.
@@ -180,16 +260,6 @@ participation fédérale aux coûts en fonction des intérêts de la route natio
 
 let. b, et 3 que si les tiers effectuant des travaux d’entretien sur lesdites installations
 ont reçu l’autorisation de l’OFROU avant la planification et l’exécution.
-
-7
-
-RS 725.111
-
-3
-
-725.116.21
-
-Routes et autres voies de transport et communication
 
 Section 3
 
@@ -203,9 +273,24 @@ d’un projet
 1 Sont englobées dans les frais de l’entretien courant et des travaux d’entretien ne
 
 faisant pas l’objet d’un projet les dépenses inhérentes:
+
+10
+11
+
+4
+
+RS 725.111
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6801).
+
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
+dans le trafic routier. O
+
+725.116.21
+
 a.
 
-aux parties intégrantes des routes nationales énumérées à l’art. 2 ORN8, à
+aux parties intégrantes des routes nationales énumérées à l’art. 2 ORN12, à
 l’exception de la chaussée d’un passage supérieur ou inférieur, des installations annexes, des moyens d’exploitation engagés par la police pour les
 centres de contrôle du trafic lourd ainsi que des équipements pour les autres
 contrôles de la circulation;
@@ -228,7 +313,8 @@ Frais de détermination des immissions
 
 1 Les frais découlant de la détermination des immissions au sens de l’art. 27 de
 
-l’ordonnance du 16 décembre 1985 sur la protection de l’air9 sont imputables proportionnellement à la pollution de l’air générée par le trafic routier sur les routes
+l’ordonnance du 16 décembre 1985 sur la protection de l’air13 sont imputables
+proportionnellement à la pollution de l’air générée par le trafic routier sur les routes
 nationales.
 2 L’OFROU peut conclure des accords sur les prestations avec les cantons. Ces
 
@@ -250,24 +336,23 @@ Versement
 1 Le versement des contributions liées à l’entretien courant et aux travaux d’entretien
 
 ne faisant pas l’objet d’un projet doit être réglé dans l’accord sur les prestations.
-8
-9
-
-4
-
-RS 725.111
-RS 814.318.142.1
-
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier. O
-
-725.116.21
-
 2 Lorsqu’il n’existe pas d’accord sur les prestations pour les services de protection
 
 ou que ce dernier ne contient aucune disposition contraire, les contributions sont
 toujours versées en milieu d’année sur la base des ordonnances de dépenses établies
 par les cantons.
+
+12
+13
+
+RS 725.111
+RS 814.318.142.1
+
+5
+
+725.116.21
+
+Routes et autres voies de transport et communication
 
 Section 4
 
@@ -314,12 +399,6 @@ Compétences du Contrôle fédéral des finances
 Le Contrôle fédéral des finances est l’autorité supérieure de révision dans les limites
 de ses attributions. Il a notamment le droit de procéder à des inspections.
 
-5
-
-725.116.21
-
-Routes et autres voies de transport et communication
-
 Chapitre 3
 
 Routes principales
@@ -330,34 +409,87 @@ Réseau des routes principales en faveur duquel la Confédération
 octroie des contributions globales
 
 Les routes principales en faveur desquelles la Confédération octroie des contributions globales sont énumérées à l’annexe 2.
+
+6
+
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
+dans le trafic routier. O
+
 Art. 17
+
+725.116.21
 
 Calcul des contributions
 
 1 Les parts en pour-cent des cantons au crédit annuel figurent à l’annexe 2.
 2 Elles se calculent selon la longueur de route pondérée; il convient de considérer
 
-que l’indice de pondération du facteur de la densité de la circulation peut aller, selon
-le volume du trafic, jusqu’à huit tandis que celui se rapportant à l’altitude et au
-caractère de route de montagne peut, en fonction de la topographie, monter jusqu’à
-six. L’indice de pondération du facteur de l’altitude et du caractère de route de
-montagne est quatre fois plus élevé que celui de la densité du trafic (art. 14, al. 3,
-LFInfr).
+que l’indice de pondération du critère de la densité du trafic peut, en fonction du
+volume du trafic, aller jusqu’à huit, tandis que celui se rapportant à l’altitude et au
+caractère de route de montagne peut, en fonction de la topographie, aller jusqu’à
+six.14
 3 Le DETEC peut adapter l’annexe 2 lorsque des facteurs individuels font l’objet de
 
 modifications minimes.
-Art. 18
+Art. 1815
 
-Routes principales dans les régions de montagne et les régions
-périphériques
+Routes principales dans les régions de montagne et
+les régions périphériques
 
 Les cantons dotés de routes principales dans les régions de montagne et les régions
-périphériques qui reçoivent des contributions forfaitaires au sens de l’art. 8 LFInfr
-sont désignés à l’annexe 3.
+périphériques, qui reçoivent des contributions forfaitaires conformément à l’art. 14
+LUMin, sont désignés à l’annexe 3.
 
-Chapitre 4 Contributions destinées aux infrastructures de transport
-dans les villes et dans les agglomérations
+Chapitre 4
+Infrastructures de transport dans les villes et les agglomérations16
+Art. 18a17
+
+Programme en faveur du trafic d’agglomération
+
+1 Les infrastructures de transport qui rendent plus efficace et plus durable le système
+
+global des transports dans les villes et les agglomérations (art. 17a LUMin) sont
+soutenues dans le cadre d’un programme de développement (programme en faveur
+du trafic d’agglomération).
+2 La preuve que les conditions prévues à l’art. 17c LUMin sont remplies doit être
+
+apportée au moyen d’un projet d’agglomération.
+3 Le DETEC fixe les exigences requises pour les projets d’agglomération et règle
+
+notamment:
+
+14
+15
+16
+17
+
+a.
+
+la procédure de dépôt des projets d’agglomération;
+
+b.
+
+les critères d’examen des projets d’agglomération;
+
+c.
+
+les droits et les obligations de coopération des organismes responsables.
+
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6801).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6801).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6801).
+Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6801).
+
+7
+
+725.116.21
 Art. 19
+
+Routes et autres voies de transport et communication
 
 Villes et agglomérations ayant droit aux contributions
 
@@ -368,23 +500,24 @@ l’art. 17b, al. 2, LUMin sont déterminées à l’annexe 4.
 
 mesures dont la mise en œuvre intervient entièrement ou partiellement hors d’une
 ville ou d’une agglomération, pour autant que le bénéfice en revienne essentiellement à l’agglomération ou aux agglomérations adjacentes.
-3 Le DETEC peut adapter l’annexe 4 lors de fusions de communes.
+3 Lorsque plusieurs communes mentionnées à l’annexe 4 fusionnent entre elles, la
 
-Art. 20
+nouvelle commune est considérée comme ayant droit à des contributions. Lorsqu’une commune mentionnée à l’annexe 4 fusionne avec une commune qui n’est pas
+mentionnée à cette même annexe, le DETEC décide si la nouvelle commune ainsi
+constituée a droit à des contributions et adapte l’annexe 4 en conséquence.18
+4 Si, durant l’élaboration ou l’examen d’un projet d’agglomération, une commune
+
+mentionnée à l’annexe 4 fusionne avec une commune qui n’est pas mentionnée à
+cette même annexe, le droit aux contributions demeure pour ce projet
+d’agglomération.19
+Art. 2020
 
 Demandes
 
-Les demandes de contributions fédérales destinées aux infrastructures de transport
-doivent être transmises avec le projet d’agglomération concerné à l’Office fédéral du
-développement territorial.
-6
-
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier. O
-
+Les demandes de contributions destinées aux infrastructures de transport dans les
+villes et les agglomérations doivent être déposées auprès de l’Office fédéral du
+développement territorial dans le cadre du projet d’agglomération.
 Art. 21
-
-725.116.21
 
 Frais imputables
 
@@ -412,9 +545,25 @@ ainsi qu’aux mesures de protection contre les forces de la nature.
 
 a.
 
+18
+19
+20
+
+8
+
 les frais engendrés par des mesures particulières prises à la demande d’une
 partie concernée sans qu’elles soient absolument nécessaires pour la construction; il convient ici d’intégrer dans une juste mesure le progrès technique
 et les standards usuels;
+
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6801).
+Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6801).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6801).
+
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
+dans le trafic routier. O
 
 b.
 
@@ -424,13 +573,53 @@ c.
 
 les frais d’acquisition et les intérêts des crédits de la construction.
 
-Art. 22
+Art. 21a21
+
+725.116.21
+
+Contributions fédérales forfaitaires
+
+1 S’agissant
+
+des catégories de mesures ci-après, les contributions fédérales sont
+versées sous forme forfaitaire pour les mesures dont les coûts d’investissement ne
+dépassent pas un certain montant:
+a.
+
+mobilité douce;
+
+b.
+
+valorisation et sécurité de l’espace routier;
+
+c.
+
+gestion du système de transport;
+
+d.
+
+valorisation des arrêts de tram et de bus.
+
+2 Le DETEC fixe, en accord avec le Département fédéral des finances, le montant
+
+des coûts d’investissement jusqu’auquel les contributions fédérales sont versées sous
+forme forfaitaire.
+3 Il règle le calcul des contributions fédérales forfaitaires ou en fixe les montants. Le
+
+calcul et la fixation des montants reposent sur la qualité de conception des mesures
+ainsi que sur des coûts standardisés par unité de prestation.
+4 Dans des cas justifiés, le DETEC peut renoncer à la formule forfaitaire et calculer
+
+la contribution fédérale conformément à l’art. 21.
+Art. 2222
 
 Taux de la participation
 
-La participation fédérale aux projets d’agglomération varie, en fonction de leur
-efficacité globale, entre 30 et 50 % des frais imputables et dûment attestés; elle ne
-doit cependant pas dépasser le montant maximum fixé par l’Assemblée fédérale.
+La participation de la Confédération aux projets d’agglomération représente, en
+fonction de leur efficacité globale, 30 à 50 % de la somme des frais imputables
+attestés visés à l’art. 21 et du montant global fixé par la Confédération pour les
+mesures visées à l’art. 21a, mais ne dépasse pas la contribution maximale fixée par
+l’Assemblée fédérale.
 Art. 23
 
 Organisme responsable
@@ -442,7 +631,21 @@ et de la conformité des différentes parties du projet.
 2 L’organisme responsable garantit le caractère obligatoire du projet d’aggloméra-
 
 tion et veille à ce qu’il soit réalisé de manière coordonnée.
+
+21
+22
+
+Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6801).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6801).
+
+9
+
+725.116.21
 Art. 24
+
+Routes et autres voies de transport et communication
 
 Accord sur les prestations
 
@@ -453,40 +656,27 @@ fédérale, le DETEC conclut un accord sur les prestations avec l’organisme re
 
 mesures et ensembles de mesures à prendre, calendrier, contribution fédérale, exigences liées aux rapports, compétences et responsabilités, modalités d’adaptation,
 réglementation en cas de violation de l’accord et durée de validité.
-3 L’Office fédéral des transports est chargé du suivi des projets de transports ferro-
+3 …23
+4 Sur la base de l’accord sur les prestations, l’office fédéral compétent convient avec
 
-viaires et de transports publics.
-
-7
-
-725.116.21
-
-Routes et autres voies de transport et communication
-
-4 S’appuyant sur l’accord sur les prestations, l’office fédéral compétent détermine
-
-avec l’organisme responsable, dans la convention de financement, les modalités de
+l’organisme responsable, dans la convention de financement, des modalités de
 paiement pour les mesures de construction prêtes à être réalisées. Il peut convenir
 avec l’organisme responsable que celui-ci réalise les mesures et que la contribution
-fédérale sera versée ultérieurement (préfinancement par l’organisme responsable).10
+fédérale soit versée ultérieurement (préfinancement par l’organisme responsable). Il
+n’est pas nécessaire que les mesures bénéficiant d’une contribution fédérale forfaitaire soient prêtes à être réalisées au moment de la conclusion de la convention de
+financement.24
 5 Si la contribution est versée à une entreprise au sens de loi du 20 décembre 1957
 
-sur les chemins de fer11, il est possible d’octroyer des prêts sans intérêts et remboursables sous certaines conditions.
-6 L’Office fédéral du développement territorial examine périodiquement le respect
+sur les chemins de fer25, il est possible d’octroyer des prêts sans intérêts et remboursables sous certaines conditions.
+6 …26
 
-des accords sur les prestations.
-Art. 24a12
+Art. 24a27
 
 Préfinancement par l’organisme responsable
 
 1 Le préfinancement par l’organisme responsable peut être convenu:
 
-a.
-
-si le projet d’agglomération contenu dans l’arrêté fédéral sur la libération des
-crédits du programme en faveur du trafic d’agglomération correspondant
-comprend la mesure;
-
+a.28 si le projet d'agglomération contenu dans l’arrêté fédéral correspondant relatif au programme en faveur du trafic d'agglomération comprend la mesure;
 b.
 
 si le préfinancement concerne la contribution fédérale d’une seule mesure ou
@@ -498,12 +688,33 @@ si la mesure ou le paquet de mesures respecte la conception de base du projet
 d’agglomération et notamment l’ordre des priorités fixé dans le projet
 d’agglomération;
 
-d.
+d.29 si la convention de financement prévoit que le terme du versement de la contribution fédérale dépend des conditions financières générales du fonds pour
+les routes nationales et le trafic d’agglomération; et
+23
+24
+25
+26
+27
+28
 
-si la convention de financement prévoit que le terme du versement de la contribution fédérale dépend des conditions financières générales du fonds
-d’infrastructure; et
+10
+
+Abrogé par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6801).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6801).
+RS 742.101
+Abrogé par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6801).
+Introduit par le ch. I de l’O du 12 janv. 2011, en vigueur depuis le 1er mars 2011
+(RO 2011 491).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6801).
+
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
+dans le trafic routier. O
 
 e.
+
+725.116.21
 
 si la convention de financement prévoit que les intérêts qui en résultent pour
 l’organisme responsable ne sont pas pris en charge par la Confédération.
@@ -523,23 +734,6 @@ projets ferroviaires et de transports publics urgents.
 l’art. 7, al. 1, LFInfr sont déterminées par l’office fédéral compétent, qui rend une
 décision s’il s’agit de projets de transports routiers, ou conclut un accord s’il s’agit
 de projets de transports ferroviaires.
-
-10
-11
-12
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 12 janv. 2011, en vigueur depuis le 1er mars 2011
-(RO 2011 491).
-RS 742.101
-Introduit par le ch. I de l’O du 12 janv. 2011, en vigueur depuis le 1er mars 2011
-(RO 2011 491).
-
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier. O
-
-725.116.21
 
 Chapitre 5
 
@@ -585,7 +779,17 @@ b.
 2 Le calcul de la part de chaque canton visée à l’al. 1, let. b, se fait selon le modèle
 
 de l’annexe 5.
+29
+
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6801).
+
+11
+
+725.116.21
 Art. 29
+
+Routes et autres voies de transport et communication
 
 Longueur des routes
 
@@ -608,17 +812,7 @@ Charges routières
 
 cantons pour les routes principales et cantonales ainsi que pour les autres routes
 ouvertes aux véhicules à moteur, de même que les dépenses des cantons figurant à
-l’annexe 1 ORN13 pour l’achèvement du réseau des routes nationales tel qu’il a été
-13
-
-RS 725.111
-
-9
-
-725.116.21
-
-Routes et autres voies de transport et communication
-
+l’annexe 1 ORN30 pour l’achèvement du réseau des routes nationales tel qu’il a été
 décidé. Les chiffres déterminants sont ceux des trois dernières années pour lesquelles il existe des données statistiques.
 2 Les
 
@@ -659,6 +853,11 @@ cantons dépourvus de routes nationales sont ceux d’Appenzell RhodesExtérieur
 2 Les contributions allouées aux cantons dépourvus de routes nationales sont répar-
 
 ties de la manière suivante:
+
+30
+
+12
+
 a.
 
 60 % d’après la longueur des routes des cantons;
@@ -666,6 +865,13 @@ a.
 b.
 
 40 % d’après les charges routières des cantons.
+
+RS 725.111
+
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
+dans le trafic routier. O
+
+725.116.21
 
 3 Les art. 29 et 30 sont applicables pour déterminer la longueur des routes ainsi que
 
@@ -688,29 +894,31 @@ accord avec l’Administration fédérale des finances.
 comptabilité ainsi que des tableaux financiers dans le cadre des dispositions se
 rapportant aux services de caisse, de paiement et de comptabilité au sein de
 l’administration fédérale.
-3 Il gère le fonds d’infrastructure et détermine, en collaboration avec l’Administra-
+3 Il gère le fonds pour les routes nationales et le trafic d’agglomération et détermine,
 
-tion fédérale des finances, l’index, la procédure et la preuve du renchérissement.
-
-10
-
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier. O
-
-725.116.21
-
+en accord avec l’Administration fédérale des finances, l’index, la procédure et la
+preuve du renchérissement.31
 4 Il édicte les directives nécessaires à l’exécution de la surveillance financière en
 
 collaboration avec le Département fédéral des finances ainsi que le Contrôle fédéral
 des finances et veille à la coordination des activités de contrôle.
+5 L’Office fédéral du développement territorial examine les projets d’agglomération,
+
+prépare les accords sur les prestations et vérifie périodiquement qu’ils sont bien
+respectés.32
 Art. 33
 
 Dispositions transitoires
 
 1 En ce qui concerne l’indemnisation relative aux terrains et ouvrages d’art qui n’ont
 
-pas changé de propriétaire au sens de l’art 56, al. 3 et 4, ORN14, la réglementation
+pas changé de propriétaire au sens de l’art 56, al. 3 et 4, ORN33, la réglementation
 suivante est applicable:
+
+31
+32
+33
+
 a.
 
 pour ce qui est des terrains, la Confédération doit être indemnisée à hauteur
@@ -727,6 +935,18 @@ c.
 les terrains et les ouvrages d’art dont les cantons ont encore besoin pour
 s’acquitter de leurs tâches relatives aux routes nationales (art. 56, al. 4,
 ORN) demeurent leur propriété et ne donnent droit à aucune indemnisation.
+
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6801).
+Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6801).
+RS 725.111
+
+13
+
+725.116.21
+
+Routes et autres voies de transport et communication
 
 2 Lorsque les terrains ou les ouvrages d’art sont aliénés dans un délai de 15 ans, la
 
@@ -748,75 +968,82 @@ Alpes doivent rétroactivement être pris en charge par la Confédération.
 des frais des cantons, toutefois au maximum à 50 % du salaire annuel de base par
 personne concernée. La participation maximale s’élève au maximum à 50 % du
 double du salaire annuel de base lors d’une retraite anticipée. Il n’y a aucune participation aux coûts engendrés avant le 1er juillet 2007 et après le 1er janvier 2011.
+Art. 33a34
+
+Disposition transitoire relative à la modification du
+22 novembre 2017
+
+L’Office fédéral des transports reste chargé du suivi des projets de transport ferroviaire et des projets de transports publics pour lesquels la Confédération a décidé de
+la libération des crédits avant le 1er janvier 2016.
 Art. 34
 
 Abrogation du droit en vigueur
 
 Les ordonnances ci-après sont abrogées:
-1.
+
+34
+35
+36
+37
+38
 
 14
 
-ordonnance du 9 novembre 1965 concernant la surveillance de la construction et de l’entretien des routes nationales15;
+1.
 
-RS 725.111
-
-11
-
-725.116.21
-
-Routes et autres voies de transport et communication
+ordonnance du 9 novembre 1965 concernant la surveillance de la construction et de l’entretien des routes nationales35;
 
 2.
 
-ordonnance du 8 avril 1987 sur les routes principales16;
+ordonnance du 8 avril 1987 sur les routes principales36;
 
 3.
 
 ordonnance du 25 avril 1990 concernant les contributions aux frais des
 mesures nécessitées par le trafic routier et prises en vertu de l’ordonnance
-sur la protection de l’air17;
+sur la protection de l’air37;
 
 4.
 
 ordonnance du 9 décembre 1985 concernant la répartition des parts du produit de l’impôt sur les huiles minérales destinées au financement de mesures
-autres que techniques18;
+autres que techniques38;
+
+Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6801).
+[RO 1965 1021]
+[RO 1987 725 1278, 1996 2243 3393 annexe ch. 6 let. a, 1999 2204 ch. II 2387 ch. I3].
+[RO 1990 695, 1996 3393 annexe ch. 6 let. b, 1997 1586, 2004 4623 ch. II].
+[RO 1985 1967, 1995 1327, 1996 3393 annexe ch. 6 let. c].
+
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
+dans le trafic routier. O
 
 5.
-
-ordonnance du 6 novembre 1991 sur la séparation des courants de trafic19.
-
 Art. 35
 
+725.116.21
+
+ordonnance du 6 novembre 1991 sur la séparation des courants de trafic39.
 Modification du droit en vigueur
 
-...20
+…40
 Art. 36
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-15
-16
-17
-18
-19
-20
+39
+40
 
-12
-
-[RO 1965 1021]
-[RO 1987 725 1278, 1996 2243 3393 annexe ch. 6 let. a, 1999 2204 ch. II 2387 ch. I3].
-[RO 1990 695, 1996 3393 annexe ch. 6 let. b, 1997 1586, 2004 4623 ch. II].
-[RO 1985 1967, 1995 1327, 1996 3393 annexe ch. 6 let. c].
 [RO 1991 2404, 1996 3393 annexe ch. 6 let. d, 1997 1599, 2004 4625].
 La mod. peut être consultée au RO 2007 5987.
 
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier. O
+15
 
 725.116.21
+
+Routes et autres voies de transport et communication
 
 Annexe 1
 (art. 5)
@@ -849,6 +1076,8 @@ VS
 NE
 GE
 JU
+
+16
 
 Construction
 hors des villes
@@ -890,13 +1119,12 @@ dans les villes
 
 65
 
-13
-
 725.116.21
 
-Routes et autres voies de transport et communication
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
+dans le trafic routier. O
 
-Annexe 221
+Annexe 241
 (art. 16 et 17)
 
 Réseau des routes principales en faveur duquel la Confédération
@@ -949,9 +1177,7 @@ BE
 18
 30
 
-21
-
-14
+41
 
 Kirchberg (N1)–Langenthal–Aegerten–
 (AG).
@@ -974,7 +1200,6 @@ Brünigpass (N8)–Hausen–Meiringen
 (H6).
 (NE)–La Cibourg–(JU).
 La Cibourg (H18)–St-Imier–
-Sonceboz–(N16).
 
 Longueur g (D/T)
 en km
@@ -1070,26 +1295,20 @@ pondéré
 62,69
 46,10
 
-26,02
-
-2,00
-
-6,11
-
-211,12
-
 Nouvelle teneur selon le ch. I de l’O du 19 juin 2015, en vigueur depuis le 1er janv. 2016
 (RO 2015 2271).
 
-725.116.21
+17
 
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier. O
+725.116.21
 
 Canton
 
+Routes et autres voies de transport et communication
+
 N° de route Tronçon
 
+Sonceboz–(N16).
 Part en pour cent
 LU
 
@@ -1166,16 +1385,26 @@ GL
 Näfels (N17)–Glarus–Linthal–(UR).
 Part en pour cent
 
+18
+
 Longueur g (D/T)
 en km
+
+26,02
+
+2,00
 
 4×g
 (A/M)
 
-286,69
-
 Total km
 pondéré
+
+6,11
+
+211,12
+
+286,69
 
 2924,69
 11,24
@@ -1315,15 +1544,14 @@ pondéré
 330,29
 1,27
 
-15
-
 725.116.21
+
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
+dans le trafic routier. O
 
 Canton
 
 ZG
-
-Routes et autres voies de transport et communication
 
 N° de route Tronçon
 
@@ -1395,8 +1623,6 @@ Schaffhausen-Süd (N4)–(ZH)–(…)–
 (D)–Thayngen–Schaffhausen Nord
 (N4).
 Part en pour cent
-
-16
 
 Longueur g (D/T)
 en km
@@ -1546,10 +1772,11 @@ pondéré
 96,78
 0,37
 
+19
+
 725.116.21
 
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier. O
+Routes et autres voies de transport et communication
 
 Canton
 
@@ -1634,6 +1861,8 @@ Thusis-Süd (N13)–Sils i. D–
 Alvaschein–Tiefencastel (H3)–(…)–
 Wiesen–Davos (H28).
 Part en pour cent
+
+20
 
 Longueur g (D/T)
 en km
@@ -1782,21 +2011,21 @@ pondéré
 
 14,37
 
+733,68
+
 455,12
 
-733,68
 7132,06
 27,42
 
-17
-
 725.116.21
+
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
+dans le trafic routier. O
 
 Canton
 
 AG
-
-Routes et autres voies de transport et communication
 
 N° de route Tronçon
 
@@ -1865,8 +2094,6 @@ Biasca (N2).
 (I)–Camedo–Intragna–Tegna–Ascona
 (N13).
 Part en pour cent
-
-18
 
 Longueur g (D/T)
 en km
@@ -2020,14 +2247,15 @@ pondéré
 1403,81
 5,40
 
-725.116.21
+21
 
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier. O
+725.116.21
 
 Canton
 
 VD
+
+Routes et autres voies de transport et communication
 
 N° de route Tronçon
 
@@ -2112,6 +2340,8 @@ Genève-Cornavin (H101/105)–Aéroport (N1)–(…)–Aéroport (N1)–(F).
 La Praille (N1)–Carouge–Pont d’Arve–
 Florissant–Thônex–(F).
 Part en pour cent
+
+22
 
 Longueur g (D/T)
 en km
@@ -2287,17 +2517,17 @@ pondéré
 
 5,63
 
+68,55
+
 32,26
 
-68,55
 316,15
 1,22
 
-19
-
 725.116.21
 
-Routes et autres voies de transport et communication
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
+dans le trafic routier. O
 
 Canton
 
@@ -2313,8 +2543,6 @@ JU
 Part en pour cent
 
 CH
-
-20
 
 Total
 
@@ -2344,10 +2572,11 @@ pondéré
 
 26 013,17
 
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier. O
+23
 
 725.116.21
+
+Routes et autres voies de transport et communication
 
 Annexe 3
 (art. 18)
@@ -2370,138 +2599,6 @@ Valais
 Neuchâtel
 Jura
 
-21
-
-725.116.21
-
-Routes et autres voies de transport et communication
-
-Annexe 4
-(art. 19)
-
-Agglomérations et villes isolées
-Wetzikon–Pfäffikon (ZH)
-Communes: Bäretswil, Hinwil, Wetzikon (ZH), Hittnau, Pfäffikon
-
-Winterthur
-Communes: Henggart, Dättlikon, Dinhard, Elsau, Hettlingen, Neftenbach, Pfungen,
-Rickenbach (ZH), Seuzach, Wiesendangen, Winterthur, Zell (ZH)
-
-Zürich
-Communes: Aeugst am Albis, Affoltern am Albis, Bonstetten, Hedingen, Knonau,
-Mettmenstetten, Obfelden, Ottenbach, Stallikon, Wettswil am Albis, Bachenbülach,
-Bassersdorf, Bülach, Dietlikon, Eglisau, Embrach, Freienstein-Teufen, Glattfelden,
-Hochfelden, Höri, Hüntwangen, Kloten, Lufingen, Nürensdorf, Opfikon, Rafz,
-Rorbas, Wallisellen, Wasterkingen, Wil (ZH), Winkel, Boppelsen, Buchs (ZH),
-Dällikon, Dänikon, Dielsdorf, Hüttikon, Neerach, Niederglatt, Niederhasli, Niederweningen, Oberglatt, Oberweningen, Otelfingen, Regensberg, Regensdorf,
-Rümlang, Schleinikon, Schöfflisdorf, Stadel, Steinmaur, Weiach, Bubikon, Gossau
-(ZH), Grüningen, Seegräben, Adliswil, Horgen, Kilchberg (ZH), Langnau am Albis,
-Oberrieden, Richterswil, Rüschlikon, Thalwil, Wädenswil, Erlenbach (ZH), Herrliberg, Hombrechtikon, Küsnacht (ZH), Männedorf, Meilen, Oetwil am See, Stäfa,
-Uetikon am See, Zumikon, Zollikon, Fehraltorf, Illnau-Effretikon, Kyburg, Lindau,
-Russikon, Dübendorf, Egg, Fällanden, Greifensee, Maur, Mönchaltorf, Schwerzenbach, Uster, Volketswil, Wangen-Brüttisellen, Brütten, Aesch (ZH), Birmensdorf
-(ZH), Dietikon, Geroldswil, Oberengstringen, Oetwil an der Limmat, Schlieren,
-Uitikon, Unterengstringen, Urdorf, Weiningen (ZH), Zürich, Feusisberg, Freienbach, Wollerau, Bellikon, Bergdietikon, Killwangen, Neuenhof, Remetschwil,
-Spreitenbach, Würenlos, Ehrendingen, Arni (AG), Berikon, Bremgarten (AG),
-Eggenwil, Fischbach-Göslikon, Hermetschwil-Staffeln, Jonen, Oberlunkhofen,
-Oberwil-Lieli, Rudolfstetten-Friedlisberg, Unterlunkhofen, Widen, Zufikon, Islisberg, Rottenschwil, Kaiserstuhl
-
-Bern
-Communes: Meikirch, Schüpfen, Bern, Bolligen, Bremgarten bei Bern, Kirchlindach, Köniz, Muri bei Bern, Stettlen, Vechigen, Wohlen bei Bern, Zollikofen, Ittigen, Ostermundigen, Bäriswil, Diemerswil, Fraubrunnen, Grafenried, Jegenstorf,
-Mattstetten, Moosseedorf, Münchenbuchsee, Schalunen, Urtenen-Schönbühl,
-Grosshöchstetten, Konolfingen, Münsingen, Rubigen, Worb, Allmendingen, Trimstein, Wichtrach, Frauenkappelen, Laupen, Neuenegg, Belp, Kaufdorf, Kehrsatz,
-Toffen, Bösingen, Schmitten (FR), Wünnewil-Flamatt
-
-22
-
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-dans le trafic routier. O
-
-725.116.21
-
-Biel/Bienne
-Communes: Biel/Bienne, Evilard, Busswil bei Büren, Pieterlen, Plagne, Vauffelin,
-Aegerten, Bellmund, Brügg, Ipsach, Mörigen, Nidau, Orpund, Port, Safnern, Scheuren, Schwadernau, Studen (BE), Sutz-Lattrigen, Tüscherz-Alfermée, Worben
-
-Burgdorf
-Communes: Aefligen, Burgdorf, Kirchberg (BE), Lyssach, Oberburg, RüdtligenAlchenflüh
-
-Interlaken
-Communes: Bönigen, Gsteigwiler, Interlaken, Matten bei Interlaken, Ringgenberg
-(BE), Unterseen, Wilderswil
-
-Thun
-Communes: Spiez, Seftigen, Uttigen, Heimberg, Hilterfingen, Oberhofen am Thunersee, Steffisburg, Thierachern, Thun, Uetendorf
-
-Luzern
-Communes: Emmen, Rothenburg, Adligenswil, Buchrain, Dierikon, Ebikon, Gisikon, Honau, Horw, Kriens, Littau, Luzern, Meggen, Root, Udligenswil, Küssnacht
-(SZ), Hergiswil (NW)
-
-Lachen
-Communes: Altendorf, Galgenen, Lachen, Reichenburg, Schübelbach, Tuggen,
-Wangen (SZ)
-
-Schwyz
-Communes: Ingenbohl, Schwyz, Steinen
-
-Stans
-Communes: Beckenried, Buochs, Ennetbürgen, Ennetmoos, Oberdorf (NW), Stans,
-Stansstad
-
-Zug
-Communes: Baar, Cham, Hünenberg, Neuheim, Oberägeri, Risch, Steinhausen,
-Unterägeri, Walchwil, Zug
-
-Bulle
-Communes: Bulle, Echarlens, Marsens, Morlon, Le Pâquier (FR), Riaz, Vuadens
-
-Fribourg
-Communes: Arconciel, Avry, Belfaux, Corminboeuf, Corpataux-Magnedens,
-Cottens (FR), Ependes (FR), Farvagny, Ferpicloz, Fribourg, Givisiez, GrangesPaccot, Grolley, Marly, Matran, Neyruz (FR), Le Mouret, Rossens (FR), Senèdes,
-23
-
-725.116.21
-
-Routes et autres voies de transport et communication
-
-Villars-sur-Glâne, Villarsel-sur-Marly, Hauterive (FR), La Brillaz, La Sonnaz,
-Courtepin, Misery-Courtion, Düdingen, Giffers, Tafers, Tentlingen
-
-Grenchen
-Communes: Lengnau (BE), Bettlach, Grenchen
-
-Olten–Zofingen
-Communes: Egerkingen, Härkingen, Neuendorf, Niederbuchsiten, Oberbuchsiten,
-Lostorf, Obergösgen, Trimbach, Winznau, Boningen, Däniken, Dulliken, Gunzgen,
-Hägendorf, Kappel (SO), Olten, Rickenbach (SO), Starrkirch-Will, Wangen bei
-Olten, Aarburg, Brittnau, Oftringen, Rothrist, Strengelbach, Zofingen
-
-Solothurn
-Communes: Zielebach, Biberist, Derendingen, Gerlafingen, Halten, Horriwil,
-Kriegstetten, Lohn-Ammannsegg, Luterbach, Obergerlafingen, Oekingen, Recherswil, Subingen, Zuchwil, Balm bei Günsberg, Bellach, Feldbrunnen-St. Niklaus,
-Hubersdorf, Langendorf, Lommiswil, Oberdorf (SO), Riedholz, Rüttenen, Solothurn
-
-Basel
-Communes: Bättwil, Büren (SO), Dornach, Gempen, Hochwald, Hofstetten-Flüh,
-Nuglar-St. Pantaleon, Rodersdorf, Witterswil, Breitenbach, Himmelried, Basel,
-Bettingen, Riehen, Aesch (BL), Allschwil, Arlesheim, Biel-Benken, Binningen,
-Birsfelden, Bottmingen, Ettingen, Münchenstein, Muttenz, Oberwil (BL), Pfeffingen, Reinach (BL), Schönenbuch, Therwil, Blauen, Brislach, Duggingen, Grellingen, Laufen, Nenzlingen, Röschenz, Wahlen, Zwingen, Augst, Bubendorf, Frenkendorf, Füllinsdorf, Giebenach, Lausen, Liestal, Lupsingen, Pratteln, Ramlinsburg,
-Seltisberg, Ziefen, Böckten, Diepflingen, Gelterkinden, Itingen, Ormalingen,
-Rünenberg, Sissach, Tecknau, Tenniken, Thürnen, Zunzgen, Arboldswil, Hölstein,
-Lampenberg, Niederdorf, Oberdorf (BL), Kaiseraugst, Magden, Möhlin, Mumpf,
-Rheinfelden, Stein (AG), Wallbach, Zeiningen
-Communes étrangères: Sierentz, Koetzingue, Waltenheim, Rantzwiller, Rosenau,
-Uffheim, Bartenheim, Magstatt-le-Bas, Stetten, Brinckheim, Saint-Louis, Kappelen,
-Village-Neuf, Blotzheim, Helfrantzkirch, Michelbach-le-Bas, Huningue, Ranspachle-Bas, Hésingue, Ranspach-le-Haut, Berentzwiller, Attenschwiller, Michelbach-leHaut, Knoeringue, Hégenheim, Muespach, Buschwiller, Wentzwiller, Muespach-leHaut, Folgensbourg, Hagenthal-le-Bas, Neuwiller, Hagenthal-le-Haut, Leymen,
-Schliengen, Kandern, Bad Bellingen, Steinen, Schopfheim, Efringen-Kirchen,
-Hasel, Wittlingen, Lörrach, Maulburg, Schallbach, Wittlingen, Rümmingen,
-Fischingen, Binzen, Eimeldingen, Weil am Rhein, Rheinfelden (Baden), Inzlingen,
-Grenzach-Wyhlen, Kembs
-
-Schaffhausen
-Communes: Dachsen, Feuerthalen, Flurlingen, Laufen-Uhwiesen, Löhningen,
-Büttenhardt, Dörflingen, Lohn (SH), Stetten (SH), Thayngen, Beringen, Neuhausen
-am Rheinfall, Schaffhausen
-Commune étrangère: Büsingen am Hochrhein
 24
 
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
@@ -2509,44 +2606,38 @@ dans le trafic routier. O
 
 725.116.21
 
-St. Gallen
-Communes: Herisau, Waldstatt, Speicher, Teufen (AR), St. Gallen, Wittenbach,
-Mörschwil, Flawil, Andwil (SG), Gaiserwald, Gossau (SG)
+Annexe 442
+(art. 19)
 
-Heerbrugg
-Communes: Au (SG), Balgach, Berneck, Diepoldsau, St. Margrethen, Widnau,
-Altstätten, Eichberg, Marbach (SG), Rebstein
-Communes étrangères: Lustenau, Schwarzach, Dornbirn, Hohenems, Altach, Mäder,
-Götzis, Koblach, Höchst
-
-Buchs (SG)
-Communes: Buchs (SG), Grabs, Sevelen
-Communes étrangères: Vaduz, Triesen, Balzers, Triesenberg, Schaan, Eschen,
-Mauren, Gamprin, Ruggell, Schellenberg
-
-Rapperswil-Jona–Rüti
-Communes: Dürnten, Rüti (ZH), Eschenbach (SG), Rapperswil-Jona
-
-Wil (SG)
-Communes: Oberuzwil, Uzwil, Bronschhofen, Oberbüren, Wil (SG), Zuzwil (SG),
-Eschlikon, Münchwilen (TG), Rickenbach (TG), Sirnach, Wilen (TG)
-
-St. Moritz
-Communes: Bever, Celerina/Schlarigna, Pontresina, La Punt-Chamues-ch, Samedan,
-St. Moritz, Sils im Engadin/Segl, Silvaplana
-
-Chur
-Communes: Bonaduz, Domat/Ems, Rhäzüns, Felsberg, Tamins, Trin, Chur, Malix,
-Haldenstein, Igis, Mastrils, Trimmis, Untervaz, Zizers, Malans
-
+Villes et agglomérations ayant droit à des contributions
 Aarau
-Communes: Niedergösgen, Erlinsbach (SO), Eppenberg-Wöschnau, Gretzenbach,
-Schönenwerd, Aarau, Biberstein, Buchs (AG), Erlinsbach (AG), Gränichen,
-Hirschthal, Küttigen, Muhen, Oberentfelden, Rohr (AG), Suhr, Unterentfelden,
-Schöftland
+Communes: Aarau, Biberstein, Buchs (AG), Eppenberg-Wöschnau, Erlinsbach
+(AG), Erlinsbach (SO), Gretzenbach, Gränichen, Hirschthal, Küttigen, Muhen,
+Niedergösgen, Oberentfelden, Schöftland, Schönenwerd, Suhr, Unterentfelden
+
+Altdorf
+Communes: Altdorf (UR), Attinghausen, Bürglen (UR), Erstfeld, Flüelen, Schattdorf, Seedorf (UR), Silenen
+
+Amriswil–Romanshorn
+Communes: Amriswil, Hefenhofen, Romanshorn, Salmsach, Uttwil
+
+Appenzell
+Commune: Appenzell, Rüte, Schwendi
+
+Arbon–Rorschach
+Communes: Arbon, Goldach, Horn, Lutzenberg, Rheineck, Rorschach, Rorschacherberg, Steinach, Thal, Tübach
 
 Baden–Brugg
-Communes: Baden, Birmenstorf (AG), Ennetbaden, Fislisbach, Freienwil, Gebenstorf, Mellingen, Niederrohrdorf, Oberrohrdorf, Obersiggenthal, Turgi, Untersiggenthal, Wettingen, Würenlingen, Birr, Birrhard, Brugg, Hausen (AG), Lupfig, Mülligen, Riniken, Umiken, Windisch
+Communes: Baden, Birmenstorf (AG), Birr, Birrhard, Brugg, Ennetbaden, Fislisbach, Freienwil, Gebenstorf, Hausen (AG), Lupfig, Mellingen, Mülligen, Neuenhof,
+Niederrohrdorf, Oberrohrdorf, Obersiggenthal, Remigen, Riniken, Turgi, Untersiggenthal, Wettingen, Windisch, Würenlingen
+
+Basel
+Communes: Aesch (BL), Allschwil, Arboldswil, Arisdorf, Arlesheim, Augst, Basel,
+Bettingen, Biel-Benken, Binningen, Birsfelden, Blauen, Bottmingen, Breitenbach,
+42
+
+Nouvelle teneur selon le ch. II al. 1 de l’O du 22 nov. 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 6801).
 
 25
 
@@ -2554,47 +2645,37 @@ Communes: Baden, Birmenstorf (AG), Ennetbaden, Fislisbach, Freienwil, Gebenstorf
 
 Routes et autres voies de transport et communication
 
-Wohlen (AG)
-Communes: Villmergen, Wohlen (AG), Waltenschwil
-
-Lenzburg
-Communes: Hunzenschwil, Lenzburg, Möriken-Wildegg, Niederlenz, Rupperswil,
-Schafisheim, Staufen
-
-Arbon–Rorschach
-Communes: Lutzenberg, Goldach, Rorschach, Rorschacherberg, Steinach, Tübach,
-Rheineck, Thal, Arbon, Horn, Roggwil (TG)
-Commune étrangère: Gaissau
-
-Amriswil–Romanshorn
-Communes: Hefenhofen, Romanshorn, Salmsach, Uttwil, Amriswil
-
-Frauenfeld
-Communes: Felben-Wellhausen, Frauenfeld, Gachnang
-
-Kreuzlingen
-Communes: Bottighofen, Gottlieben, Kreuzlingen, Münsterlingen, Tägerwilen
-Communes étrangères: Konstanz, Allensbach
+Brislach, Bubendorf, Buckten, Buus, Bättwil, Böckten, Büren (SO), Büsserach,
+Diegten, Diepflingen, Dornach, Duggingen, Ettingen, Frenkendorf, Füllinsdorf,
+Gelterkinden, Gempen, Giebenach, Grellingen, Hellikon, Hersberg, Himmelried,
+Hochwald, Hofstetten-Flüh, Hölstein, Itingen, Kaiseraugst, Kleinlützel, Känerkinden, Lampenberg, Laufen, Lausen, Liestal, Lupsingen, Magden, Maisprach, Mumpf,
+Muttenz, Möhlin, Münchenstein, Nenzlingen, Niederdorf, Nuglar-St. Pantaleon,
+Nunningen, Nusshof, Oberdorf (BL), Obermumpf, Oberwil (BL), Olsberg, Ormalingen, Pfeffingen, Pratteln, Ramlinsburg, Reigoldswil, Reinach (BL), Rheinfelden,
+Rickenbach (BL), Riehen, Rodersdorf, Röschenz, Rümlingen, Rünenberg, Schönenbuch, Seewen, Seltisberg, Sissach, Tecknau, Tenniken, Therwil, Thürnen, Wahlen,
+Wegenstetten, Wenslingen, Wintersingen, Witterswil, Wittinsburg, Zeiningen,
+Ziefen, Zullwil, Zunzgen, Zuzgen, Zwingen
+Communes étrangères: Attenschwiller, Bad Bellingen, Bartenheim, Berentzwiller,
+Binzen, Blotzheim, Brinckheim, Buschwiller, Durmenach, Efringen-Kirchen,
+Eimeldingen, Ferrette, Fischingen, Folgensbourg, Grenzach-Wyhlen, Hagenthal-leBas, Hagenthal-le-Haut, Hasel, Hausen im Wiesental, Helfrantzkirch, Huningue,
+Hégenheim, Hésingue, Inzlingen, Kandern, Kappelen, Kembs, Knoeringue, Koetzingue, Leymen, Lörrach, Magstatt-le-Bas, Maulburg, Michelbach-le-Bas, Michelbach-le-Haut, Muespach, Muespach-le-Haut, Neuwiller, Niffer, Oberdorf, Ranspach-le-Bas, Ranspach-le-Haut, Rantzwiller, Rheinfelden (Baden), Riespach,
+Roppentzwiller, Rosenau, Rümmingen, Saint-Louis, Schallbach, Schliengen,
+Schopfheim, Schwörstadt, Sierentz, Steinen, Stetten, Uffheim, Vieux-Ferrette,
+Village-Neuf, Waldighofen, Waltenheim, Weil am Rhein, Wentzwiller, Wittlingen,
+Zell im Wiesental
 
 Bellinzona
-Communes: Arbedo-Castione, Bellinzona, Cadenazzo, Camorino, Giubiasco, Gnosca,
-Gorduno, Gudo, Lumino, Monte Carasso, Pianezzo, Preonzo, Sant’Antonino, Sementina, Contone, Claro
+Communes: Arbedo-Castione, Bellinzona, Cadenazzo, Lumino, San Vittore,
+Sant’Antonino
 
-Locarno
-Communes: Ascona, Brione sopra Minusio, Cavigliano, Cugnasco, Gerra (Verzasca), Gondola, Intragna, Lavertezzo, Locarno, Losone, Magadino, Minusio, Muralto,
-Orselina, Ronco sopra Ascona, Tegna, Tenero-Contra, Verscio, Avegno, Gordevio,
-Maggia
+Bern
+Communes: Allmendingen, Belp, Bern, Biglen, Bolligen, Bremgarten bei Bern,
+Bäriswil, Bösingen, Diemerswil, Fraubrunnen, Frauenkappelen, Grosshöchstetten,
+Hindelbank, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE),
+Kirchlindach, Konolfingen, Köniz, Laupen, Mattstetten, Meikirch, Moosseedorf,
+Muri bei Bern, Mühlethurnen, Münchenbuchsee, Münsingen, Neuenegg, Oppligen,
+Ostermundigen, Rubigen, Schlosswil, Schmitten (FR), Schüpfen, Stettlen, Toffen,
+Urtenen-Schönbühl, Uttigen, Vechigen, Wichtrach, Wohlen bei Bern, Worb, Wünnewil-Flamatt, Zollikofen, Zäziwil
 
-Lugano
-Communes: Agno, Aranno, Barbengo, Bedano, Bedigliora, Bioggio, Bissone,
-Cademario, Cadempino, Cadro, Canobbio, Carabbia, Carabietta, Carona, Caslano,
-Comano, Croglio, Cureglia, Curio, Grancia, Gravesano, Iseo, Lamone, Lugaggia,
-Lugano, Magliaso, Manno, Maroggia, Massagno, Melano, Melide, Mezzovico-Vira,
-Morcote, Muzzano, Neggio, Novaggio, Origlio, Paradiso, Ponte Capriasca, Ponte
-Tresa, Porza, Pura, Rovio, Savosa, Sigirino, Sonvico, Sorengo, Capriasca, Torricella-Taverne, Vernate, Vezia, Vico Morcote, Villa Luganese, Collina d’Oro, Alto
-Malcantone
-Communes étrangères: Campione d’Italia, Lavena Ponte Tresa, Cugliate Fabiasco,
-Marchirolo, Cadegliano Viconago
 26
 
 Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
@@ -2602,39 +2683,35 @@ dans le trafic routier. O
 
 725.116.21
 
-Chiasso–Mendrisio
-Communes: Brusino Arsizio, Arzo, Balerna, Besazio, Capolago, Castel San Pietro,
-Chiasso, Coldrerio, Genestrerio, Ligornetto, Mendrisio, Morbio Inferiore, Morbio
-Superiore, Novazzano, Rancate, Riva San Vitale, Sagno, Stabio, Tremona, Vacallo
-Communes étrangères: Laglio, Moltrasio, Carate Urio, Viggiu, Pognana Lario,
-Saltrio, Cernobbio, Faggeto Lario, Clivio, Torno, Maslianico, Blevio, Bizzarone,
-Como, Albese con Cassano, Ronago, Tavernerio, Uggiate Trevano, Rodero, Valmorea, Brunate, Drezzo, Cavallasca, Pare, Cagno, Faloppio, San Fermo della Battaglia,
-Albiolo, Gironico, Montano Lucino, Solbiate, Olgiate Comasco, Lipomo, Binago,
-Montorfano, Villa Guardia, Beregazzo con Figliaro, Capiago Intimiano, Lurate
-Caccivio, Grandate, Casnate con Bernate, Senna Comasco, Luisago, Oltrona di San
-Mamette, Bulgarograsso, Cassina Rizzardi, Fino Mornasco, Brienno
-
-Lausanne
-Communes: Aubonne, Boussens, Cossonay, Daillens, Mex (VD), Penthalaz, Penthaz, Sullens, Vufflens-la-Ville, Assens, Bioley-Orjulaz, Bottens, Bretigny-surMorrens, Cugy (VD), Echallens, Etagnières, Froideville, Malapalud, Morrens (VD),
-Poliez-le-Grand, Saint-Barthélemy (VD), Villars-Tiercelin, Belmont-sur-Lausanne,
-Cheseaux-sur-Lausanne, Crissier, Epalinges, Jouxtens-Mézery, Lausanne, Le Montsur-Lausanne, Paudex, Prilly, Pully, Renens (VD), Romanel-sur-Lausanne, Cully,
-Grandvaux, Lutry, Savigny, Villette (Lavaux), Aclens, Bremblens, Buchillon, Bussigny-près-Lausanne, Bussy-Chardonney, Chavannes-près-Renens, Chigny, Denens,
-Denges, Echandens, Echichens, Ecublens (VD), Etoy, Lonay, Lully (VD), Lussysur-Morges, Morges, Préverenges, Romanel-sur-Morges, Saint-Prex, Saint-Saphorin-sur-Morges, Saint-Sulpice (VD), Tolochenaz, Villars-Sainte-Croix, Villars-sousYens, Vufflens-le-Château, Carrouge (VD), Les Cullayes, Mézières (VD), Montpreveyres, Servion
-
-Vevey–Montreux
-Communes: Attalens, Bossonnens, Châtel-Saint-Denis, Remaufens, Noville, Rennaz, Villeneuve (VD), Blonay, Chardonne, Corseaux, Corsier-sur-Vevey, Jongny,
-Montreux, Saint-Légier-La Chiésaz, La Tour-de-Peilz, Vevey, Veytaux
-
-Yverdon-les-Bains
-Communes: Grandson, Chamblon, Cheseaux-Noréaz, Montagny-près-Yverdon,
-Treycovagnes, Valeyres-sous-Montagny, Yverdon-les-Bains
+Biel/Bienne
+Communes: Aegerten, Bellmund, Biel/Bienne, Brügg, Evilard, Ipsach, Jens, Meinisberg, Mörigen, Nidau, Orpund, Orvin, Pieterlen, Port, Péry-La Heutte, Safnern,
+Sauge, Scheuren, Schwadernau, Studen (BE), Sutz-Lattrigen, Twann-Tüscherz,
+Worben
 
 Brig–Visp
-Communes: Brig-Glis, Eggerberg, Naters, Ried-Brig, Termen, Bitsch, Baltschieder,
-Lalden, Visp, Zeneggen
+Communes: Ausserberg, Baltschieder, Bitsch, Brig-Glis, Bürchen, Eggerberg, Lalden, Mörel-Filet, Naters, Niedergesteln, Raron, Ried-Brig, Termen, Visp, Zeneggen
 
-Monthey–Aigle
-Communes: Aigle, Collombey-Muraz, Monthey, Troistorrents, Massongex
+Buchs
+Communes: Buchs (SG), Gams, Grabs, Sevelen
+Communes étrangères: Balzers, Eschen, Gamprin, Mauren, Ruggell, Schaan, Schellenberg, Triesen, Triesenberg, Vaduz
+
+Bulle
+Communes: Broc, Bulle, Echarlens, Le Pâquier (FR), Marsens, Morlon, Riaz, Vuadens
+
+Burgdorf
+Communes: Aefligen, Burgdorf, Kirchberg (BE), Lyssach, Oberburg, Rüdtligen-Alchenflüh
+
+Chiasso–Mendrisio
+Communes: Balerna, Breggia, Brusino Arsizio, Castel San Pietro, Chiasso, Coldrerio, Mendrisio, Morbio Inferiore, Novazzano, Riva San Vitale, Stabio, Vacallo
+Communes étrangères: Albavilla, Albese con Cassano, Albiolo, Alserio, Alzate
+Brianza, Anzano del Parco, Beregazzo con Figliaro, Binago, Bizzarone, Blevio,
+Brienno, Brunate, Bulgarograsso, Cagno, Capiago Intimiano, Carate Urio, Casnate
+con Bernate, Cassina Rizzardi, Cavallasca, Cernobbio, Clivio, Como, Drezzo,
+Faggeto Lario, Faloppio, Fino Mornasco, Gironico, Grandate, Laglio, Lipomo,
+Luisago, Lurate Caccivio, Maslianico, Moltrasio, Montano Lucino, Montorfano,
+Nesso, Olgiate Comasco, Oltrona di San Mamette, Orsenigo, Parè, Pognana Lario,
+Rodero, Ronago, Saltrio, San Fermo della Battaglia, Senna Comasco, Solbiate,
+Tavernerio, Torno, Uggiate-Trevano, Valmorea, Viggiù, Villa Guardia
 
 27
 
@@ -2642,49 +2719,265 @@ Communes: Aigle, Collombey-Muraz, Monthey, Troistorrents, Massongex
 
 Routes et autres voies de transport et communication
 
-Sierre–Montana
-Communes: Chalais, Chermignon, Chippis, Grône, Miège, Mollens (VS), Montana,
-Randogne, Sierre, Venthône, Veyras
+Chur
+Communes: Bonaduz, Chur, Churwalden, Domat/Ems, Felsberg, Haldenstein,
+Landquart, Malans, Rhäzüns, Tamins, Trimmis, Trin, Untervaz, Zizers
 
-Sion
-Communes: Ardon, Conthey, Vétroz, Les Agettes, Vex, Saint-Léonard, Arbaz,
-Grimisuat, Salins, Savièse, Sion
-
-La Chaux-de-Fonds–Le Locle
-Communes: La Chaux-de-Fonds, Le Locle
-Communes étrangères: Les Fins, Morteau, Montlebon, Villers-le-Lac
-
-Neuchâtel
-Communes: Auvernier, Bevaix, Bôle, Boudry, Colombier (NE), Corcelles-Cormondrèche, Cortaillod, Peseux, Rochefort, Cornaux, Hauterive (NE), Marin-Epagnier,
-Neuchâtel, Saint-Blaise, Thielle-Wavre, Fenin-Vilars-Saules, Savagnier
-
-Genève
-Communes: Arnex-sur-Nyon, Arzier, Bassins, Bogis-Bossey, Borex, Chavannes-deBogis, Chavannes-des-Bois, Chéserex, Coinsins, Commugny, Coppet, Crans-prèsCéligny, Crassier, Duillier, Eysins, Founex, Genolier, Gingins, Givrins, Gland,
-Grens, Mies, Nyon, Prangins, La Rippe, Saint-Cergue, Signy-Avenex, Tannay,
-Trélex, Le Vaud, Vich, Dully, Aire-la-Ville, Anières, Avusy, Bardonnex, Bellevue,
-Bernex, Carouge (GE), Cartigny, Céligny, Chancy, Chêne-Bougeries, Chêne-Bourg,
-Choulex, Collex-Bossy, Collonge-Bellerive, Cologny, Confignon, Corsier (GE),
-Genève, Genthod, Le Grand-Saconnex, Gy, Hermance, Jussy, Laconnex, Lancy,
-Meinier, Meyrin, Onex, Perly-Certoux, Plan-les-Ouates, Pregny-Chambésy, Presinge, Puplinge, Satigny, Soral, Thônex, Troinex, Vandoeuvres, Vernier, Versoix,
-Veyrier
-Communes étrangères: Gex, Messery, Échenevex, Grilly, Chens-sur-Léman, Cessy,
-Douvaine, Crozet, Sauverny, Versonnex, Ballaison, Ségny, Bons-en-Chablais,
-Chevry, Loisin, Ornex, Veigy-Foncenex, Prévessin-Moëns, Sergy, Saint-GenisPouilly, Thoiry, Machilly, Ferney-Voltaire, Saint-Cergues, Saint-Jean-de-Gonville,
-Juvigny, Cranves-Sales, Ville-la-Grand, Lucinges, Ambilly, Annemasse, VétrazMonthoux, Gaillard, Fillinges, Bonne, Etrembières, Monnetier-Mornex, ArthazPont-Notre-Dame, Reignier, Nangy, Bossey, Marcellaz, Saint-Julien-en-Genevois,
-Collonges-sous-Salève, Viry, Archamps, Feigères, Valleiry, Neydens, Pers-Jussy,
-Beaumont, Vers, Présilly, Andilly, Jonzier-Épagny, Saint-Blaise, Divonne-les-Bains
+Davos
+Commune: Davos
 
 Delémont
-Communes: Courrendlin, Courroux, Delémont, Develier, Rossemaison, Soyhières,
-Vicques
+Communes: Boécourt, Courrendlin, Courroux, Courtételle, Delémont, Develier,
+Rossemaison, Soyhières, Val Terbi
 
-Villes isolées
-Lyss, Langenthal, Einsiedeln, Davos, Martigny
+Einsiedeln
+Commune: Einsiedeln
+
+Frauenfeld
+Communes: Felben-Wellhausen, Frauenfeld, Gachnang
+
+Fribourg
+Communes: Arconciel, Avry, Belfaux, Corminboeuf, Cottens (FR), Courtepin,
+Düdingen, Ependes (FR), Ferpicloz, Fribourg, Giffers, Givisiez, Granges-Paccot,
+Grolley, Hauterive (FR), La Brillaz, La Sonnaz, Le Gibloux, Le Mouret, Marly,
+Matran, Misery-Courtion, Neyruz (FR), Prez-vers-Noréaz, Senèdes, Tafers, Tentlingen, Villars-sur-Glâne, Villarsel-sur-Marly
+
+Genève
+Communes: Aire-la-Ville, Anières, Arnex-sur-Nyon, Arzier, Avully, Avusy, Bardonnex, Bassins, Begnins, Bellevue, Bernex, Bogis-Bossey, Borex, Bursinel, Bursins, Carouge (GE), Cartigny, Chancy, Chavannes-de-Bogis, Chavannes-des-Bois,
+Choulex, Chéserex, Chêne-Bougeries, Chêne-Bourg, Coinsins, Collex-Bossy, Collonge-Bellerive, Cologny, Commugny, Confignon, Coppet, Corsier (GE), Cransprès-Céligny, Crassier, Céligny, Dardagny, Duillier, Dully, Eysins, Founex, Genolier, Genthod, Genève, Gilly, Gingins, Givrins, Gland, Grens, Gy, Hermance, Jussy,
+La Rippe, Laconnex, Lancy, Le Grand-Saconnex, Le Vaud, Meinier, Meyrin, Mies,
+Mont-sur-Rolle, Nyon, Onex, Perly-Certoux, Plan-les-Ouates, Prangins, PregnyChambésy, Presinge, Puplinge, Rolle, Russin, Saint-Cergue, Satigny, Signy-Avenex,
+Soral, Tannay, Thônex, Troinex, Trélex, Vandoeuvres, Vernier, Versoix, Veyrier,
+Vich
 28
+
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
+dans le trafic routier. O
 
 725.116.21
 
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire. O
+Communes étrangères: Ambilly, Andilly, Annemasse, Arbusigny, Archamps,
+Arthaz-Pont-Notre-Dame, Ballaison, Beaumont, Bonne, Bons-en-Chablais, Bossey,
+Boëge, Cessy, Challex, Chens-sur-Léman, Chevry, Clarafond-Arcine, Collongessous-Salève, Contamine-sur-Arve, Cornier, Cranves-Sales, Crozet, Divonne-lesBains, Douvaine, Feigères, Ferney-Voltaire, Fillinges, Gaillard, Gex, Grilly,
+Habère-Poche, Jonzier-Épagny, Juvigny, La Tour, Loisin, Lucinges, Machilly,
+Marcellaz, Messery, Monnetier-Mornex, Nangy, Nernier, Neydens, Ornex, Peillonnex, Pers-Jussy, Présilly, Prévessin-Moëns, Reignier-Esery, Saint-Blaise,
+Saint-Cergues, Saint-Genis-Pouilly, Saint-Jean-de-Gonville, Saint-Jean-de-Tholome,
+Saint-Julien-en-Genevois, Sauverny, Scientrier, Sergy, Ségny, Thoiry, Valleiry,
+Veigy-Foncenex, Vers, Versonnex, Villard, Ville-en-Sallaz, Ville-la-Grand, Viry,
+Viuz-en-Sallaz, Vulbens, Vétraz-Monthoux, Yvoire, Échenevex, Étrembières
+
+Glarus
+Communes: Glarus, Glarus Nord
+
+Grenchen
+Communes: Bettlach, Grenchen, Lengnau (BE)
+
+Interlaken
+Communes: Bönigen, Gsteigwiler, Interlaken, Matten bei Interlaken, Ringgenberg
+(BE), Unterseen, Wilderswil
+
+Kreuzlingen
+Communes: Bottighofen, Gottlieben, Kreuzlingen, Münsterlingen, Tägerwilen
+Communes étrangères: Allensbach, Konstanz, Universitätsstadt, Reichenau
+
+La Chaux-de-Fonds–Le Locle
+Communes: La Chaux-de-Fonds, Le Locle, Les Brenets
+Communes étrangères: Les Fins, Montlebon, Morteau, Villers-le-Lac
+
+Lachen
+Communes: Altendorf, Galgenen, Lachen, Reichenburg, Schübelbach, Tuggen,
+Wangen (SZ)
+
+29
+
+725.116.21
+
+Routes et autres voies de transport et communication
+
+Langenthal
+Commune: Langenthal
+
+Lausanne
+Communes: Aclens, Apples, Assens, Aubonne, Belmont-sur-Lausanne, Bercher,
+Bioley-Orjulaz, Bottens, Bourg-en-Lavaux, Boussens, Bremblens, Bretigny-surMorrens, Buchillon, Bussigny-près-Lausanne, Bussy-Chardonney, Chavannes-prèsRenens, Chavornay, Cheseaux-sur-Lausanne, Chexbres, Chigny, Cossonay, Crissier,
+Cugy (VD), Daillens, Denens, Denges, Echallens, Echandens, Echichens, Eclépens,
+Ecublens (VD), Epalinges, Etagnières, Etoy, Froideville, Gollion, Jorat-Menthue,
+Jorat Mézières, Jouxtens-Mézery, La Sarraz, Lausanne, Le Mont-sur-Lausanne,
+Lonay, Lully (VD), Lussy-sur-Morges, Lutry, Mex (VD), Montilliez, Montpreveyres, Montricher, Morges, Morrens (VD), Pampigny, Paudex, Penthalaz, Penthaz,
+Poliez-Pittet, Prilly, Préverenges, Pully, Renens (VD), Rivaz, Romanel-surLausanne, Romanel-sur-Morges, Saint-Barthélemy (VD), Saint-Prex, Saint-Sulpice
+(VD), Savigny, Servion, Sullens, Tolochenaz, Villars-Sainte-Croix, Villars-leTerroir, Villars-sous-Yens, Vuarrens, Vufflens-la-Ville, Vufflens-le-Château, Yens
+
+Lenzburg
+Communes: Holderbank (AG), Hunzenschwil, Lenzburg, Möriken-Wildegg, Niederlenz, Rupperswil, Schafisheim, Staufen
+
+Locarno
+Communes: Ascona, Avegno Gordevio, Brione sopra Minusio, Centovalli, Cugnasco-Gerra, Gambarogno, Gordola, Lavertezzo, Locarno, Losone, Maggia, Minusio,
+Muralto, Orselina, Ronco sopra Ascona, Tenero-Contra, Terre di Pedemonte
+
+Lugano
+Communes: Agno, Alto Malcantone, Aranno, Bedano, Bedigliora, Bioggio, Bissone,
+Cademario, Cadempino, Canobbio, Capriasca, Caslano, Collina d’Oro, Comano,
+Croglio, Cureglia, Curio, Grancia, Gravesano, Lamone, Lugano, Magliaso, Manno,
+Maroggia, Massagno, Melano, Melide, Mezzovico-Vira, Monteceneri, Monteggio,
+Morcote, Muzzano, Neggio, Novaggio, Origlio, Paradiso, Ponte Capriasca, Ponte
+Tresa, Porza, Pura, Rovio, Savosa, Sorengo, Torricella-Taverne, Vernate, Vezia,
+Vico Morcote
+Communes étrangères: Bene Lario, Cadegliano-Viconago, Campione d’Italia,
+Carlazzo, Corrido, Cremenaga, Cugliate-Fabiasco, Lavena Ponte Tresa, Marchirolo,
+Porlezza, San Bartolomeo Val Cavargna, Valsolda
+
+30
+
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
+dans le trafic routier. O
+
+725.116.21
+
+Luzern
+Communes: Adligenswil, Buchrain, Dierikon, Ebikon, Emmen, Eschenbach (LU),
+Gisikon, Hergiswil (NW), Hildisrieden, Honau, Horw, Inwil, Kriens, Küssnacht
+(SZ), Luzern, Malters, Meggen, Neuenkirch, Rain, Root, Rothenburg, Udligenswil
+
+Lyss
+Commune: Lyss
+
+Martigny
+Communes: Martigny, Martigny-Combe
+
+Monthey
+Communes: Aigle, Bex, Collombey-Muraz, Massongex, Monthey, Ollon, Troistorrents
+
+Neuchâtel
+Communes: Bevaix, Boudry, Corcelles-Cormondrèche, Cornaux, Cortaillod, Cressier (NE), Hauterive (NE), La Tène, Le Landeron, Milvignes, Neuchâtel, Peseux,
+Rochefort, Saint-Blaise, Val-de-Ruz, Valangin
+
+Olten–Zofingen
+Communes: Aarburg, Boningen, Brittnau, Dulliken, Däniken, Egerkingen, Gunzgen,
+Hägendorf, Härkingen, Kappel (SO), Lostorf, Neuendorf, Niederbuchsiten, Oberbuchsiten, Obergösgen, Oftringen, Olten, Rickenbach (SO), Rothrist, Starrkirch-Wil,
+Strengelbach, Trimbach, Wangen bei Olten, Wikon, Winznau, Zofingen
+
+Rapperswil-Jona–Rüti
+Communes: Dürnten, Eschenbach (SG), Rapperswil-Jona, Rüti (ZH), Schmerikon,
+Uznach
+
+Rheintal
+Communes: Altstätten, Au (SG), Balgach, Berneck, Diepoldsau, Eichberg, Marbach
+(SG), Rebstein, St. Margrethen, Widnau
+Communes étrangères: Alberschwende, Altach, Bildstein, Bregenz, Dornbirn,
+Eichenberg, Feldkirch, Frastanz, Fraxern, Fußach, Gaißau, Göfis, Götzis, Hard,
+31
+
+725.116.21
+
+Routes et autres voies de transport et communication
+
+Hohenems, Hohenweiler, Höchst, Hörbranz, Kennelbach, Klaus, Koblach, Krumbach, Langenegg, Lauterach, Lingenau, Lochau, Lustenau, Meiningen, Mäder,
+Rankweil, Röthis, Satteins, Schwarzach, Sulz, Sulzberg, Viktorsberg, Weiler, Wolfurt, Zwischenwasser
+
+Sarnen
+Commune: Sarnen
+
+Schaffhausen
+Communes: Beringen, Büttenhardt, Dachsen, Dörflingen, Feuerthalen, Flurlingen,
+Laufen-Uhwiesen, Lohn (SH), Löhningen, Merishausen, Neuhausen am Rheinfall,
+Schaffhausen, Siblingen, Stetten (SH), Thayngen
+Commune étrangère: Büsingen am Hochrhein
+
+Schwyz
+Communes: Ingenbohl, Schwyz, Steinen
+
+Sierre
+Communes: Chalais, Chippis, Crans-Montana, Miège, Sierre, Venthône, Veyras
+
+Sion
+Communes: Arbaz, Ardon, Ayent, Conthey, Grimisuat, Grône, Saint-Léonard,
+Savièse, Sion, Vex, Veysonnaz, Vétroz
+
+Solothurn
+Communes: Balm bei Günsberg, Bellach, Biberist, Deitingen, Derendingen, Feldbrunnen-St. Niklaus, Gerlafingen, Günsberg, Halten, Horriwil, Hubersdorf,
+Kriegstetten, Langendorf, Lohn-Ammannsegg, Lommiswil, Luterbach, Oberdorf
+(SO), Obergerlafingen, Oekingen, Recherswil, Riedholz, Rüttenen, Solothurn,
+Subingen, Zielebach, Zuchwil
+
+St. Gallen
+Communes: Andwil (SG), Berg (SG), Eggersriet, Flawil, Gaiserwald, Gossau (SG),
+Herisau, Mörschwil, Roggwil (TG), Speicher, St. Gallen, Teufen (AR), Untereggen,
+Waldstatt, Wittenbach
+
+32
+
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
+dans le trafic routier. O
+
+725.116.21
+
+St. Moritz
+Communes: Bever, Celerina/Schlarigna, La Punt-Chamues-ch, Pontresina, Samedan,
+Sils im Engadin/Segl, Silvaplana, St. Moritz
+
+Stans
+Communes: Beckenried, Buochs, Ennetbürgen, Ennetmoos, Oberdorf (NW), Stans,
+Stansstad
+
+Stein
+Communes: Münchwilen (AG), Stein (AG), Wallbach
+Commune étrangère: Bad Säckingen
+
+Thun
+Communes: Heimberg, Hilterfingen, Oberhofen am Thunersee, Seftigen, Spiez,
+Steffisburg, Thierachern, Thun, Uetendorf
+
+Vevey–Montreux
+Communes: Attalens, Blonay, Bossonnens, Chardonne, Châtel-Saint-Denis, Corseaux, Corsier-sur-Vevey, Jongny, La Tour-de-Peilz, Montreux, Noville, Remaufens, Rennaz, Saint-Légier-La Chiésaz, Vevey, Veytaux, Villeneuve (VD)
+
+Wil
+Communes: Eschlikon, Jonschwil, Münchwilen (TG), Oberbüren, Oberuzwil, Rickenbach (TG), Sirnach, Uzwil, Wil (SG), Wilen (TG), Zuzwil (SG)
+
+Winterthur
+Communes: Dinhard, Elgg, Elsau, Henggart, Hettlingen, Neftenbach, Rickenbach
+(ZH), Seuzach, Wiesendangen, Winterthur, Zell (ZH)
+
+Wohlen
+Communes: Villmergen, Waltenschwil, Wohlen (AG)
+
+33
+
+725.116.21
+
+Routes et autres voies de transport et communication
+
+Yverdon-les-Bains
+Communes: Chamblon, Cheseaux-Noréaz, Grandson, Montagny-près-Yverdon,
+Treycovagnes, Valeyres-sous-Montagny, Yverdon-les-Bains, Yvonand
+
+Zug
+Communes: Arth, Baar, Cham, Hünenberg, Knonau, Meierskappel, Neuheim,
+Oberrüti, Oberägeri, Risch, Steinhausen, Unterägeri, Walchwil, Zug
+
+Zürich
+Communes: Adliswil, Aesch (ZH), Aeugst am Albis, Affoltern am Albis, Arni (AG),
+Bachenbülach, Bassersdorf, Bellikon, Bergdietikon, Berikon, Birmensdorf (ZH),
+Bonstetten, Boppelsen, Bremgarten (AG), Brütten, Bubikon, Buchberg, Buchs (ZH),
+Bäretswil, Bülach, Dielsdorf, Dietikon, Dietlikon, Dällikon, Dänikon, Dättlikon,
+Dübendorf, Egg, Eggenwil, Eglisau, Ehrendingen, Embrach, Erlenbach (ZH),
+Fehraltorf, Feusisberg, Fischbach-Göslikon, Freienbach, Freienstein-Teufen, Fällanden, Geroldswil, Glattfelden, Gossau (ZH), Greifensee, Grüningen, Hausen am
+Albis, Hedingen, Herrliberg, Hinwil, Hittnau, Hochfelden, Hombrechtikon, Horgen,
+Höri, Hüntwangen, Hüttikon, Illnau-Effretikon, Islisberg, Jonen, Kaiserstuhl, Kappel
+am Albis, Kilchberg (ZH), Killwangen, Kloten, Künten, Küsnacht (ZH), Langnau
+am Albis, Lindau, Lufingen, Maschwanden, Maur, Meilen, Mettmenstetten, Männedorf, Mönchaltorf, Neerach, Niederglatt, Niederhasli, Niederweningen, Nürensdorf,
+Oberembrach, Oberengstringen, Oberglatt, Oberlunkhofen, Oberrieden, Oberweningen, Oberwil-Lieli, Obfelden, Oetwil am See, Oetwil an der Limmat, Opfikon,
+Otelfingen, Ottenbach, Pfungen, Pfäffikon, Rafz, Regensberg, Regensdorf, Remetschwil, Richterswil, Rifferswil, Rorbas, Rottenschwil, Rudolfstetten-Friedlisberg,
+Russikon, Rümlang, Rüschlikon, Schleinikon, Schlieren, Schneisingen, Schwerzenbach, Schöfflisdorf, Seegräben, Spreitenbach, Stadel, Stallikon, Steinmaur, Stäfa,
+Thalwil, Uetikon am See, Uitikon, Unterengstringen, Unterlunkhofen, Urdorf, Uster,
+Volketswil, Wallisellen, Wangen-Brüttisellen, Wasterkingen, Weiach, Weiningen
+(ZH), Weisslingen, Wettswil am Albis, Wetzikon (ZH), Widen, Wil (ZH), Winkel,
+Wollerau, Wädenswil, Würenlos, Zollikon, Zufikon, Zumikon, Zürich
+
+34
+
+725.116.21
+
+Utilisation de l’impôt sur les huiles minérales à affectation obligatoire dans le trafic routier. O
 
 Annexe 5
 (art. 28 et 31)
@@ -2703,7 +2996,7 @@ CH
 2
 3
 
-29
+35
 
 Total des charges
 routières des
@@ -2810,6 +3103,6 @@ Répartition en fr.
 
 725.116.21
 
-30
+36
 
 Routes et autres voies de transport et communication
