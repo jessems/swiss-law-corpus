@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "701"
 title: "Umweltschutzverordnung"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/61134/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/61136/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11558"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 701
 Umweltschutzverordnung
 (USV)
-vom 15. Dezember 1998 (Stand 1. März 2017)
+vom 15. Dezember 1998 (Stand 1. Januar 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz
@@ -299,8 +299,7 @@ Es kann für Lärmmessungen und andere Kontrollen die Luzerner Polizei 7 beizieh
 § 19 *
 
 Mehrjahrespläne für den Lärmschutz an Strassen *
-Die Dienststelle Verkehr und Infrastruktur erarbeitet die Mehrjahrespläne zuhanden des
-Regierungsrates.
+Die Dienststelle Umwelt und Energie erarbeitet die Mehrjahrespläne zuhanden des Regierungsrates. *
 1
 
 2
@@ -310,8 +309,7 @@ Regierungsrates.
 § 19a *
 
 Lärmsanierung der Eisenbahnen
-Die Dienststelle Verkehr und Infrastruktur vollzieht die Schallschutzmassnahmen an
-bestehenden Gebäuden im Rahmen der Lärmsanierung der Eisenbahnen.
+Die Dienststelle Umwelt und Energie vollzieht die Schallschutzmassnahmen an bestehenden Gebäuden im Rahmen der Lärmsanierung der Eisenbahnen. *
 1
 
 5 Abfallbewirtschaftung
@@ -895,7 +893,9 @@ Erlass
 § 17a
 § 19
 § 19
+§ 19 Abs. 1
 § 19a
+§ 19a Abs. 1
 § 21
 § 23
 § 25 Abs. 3
@@ -933,7 +933,9 @@ Beschlussdatum
 03.02.2009
 30.11.2007
 17.11.2009
+26.09.2017
 17.11.2009
+26.09.2017
 23.03.2004
 23.03.2004
 29.01.2016
@@ -971,7 +973,9 @@ Inkrafttreten
 01.03.2009
 01.01.2008
 01.12.2009
+01.01.2018
 01.12.2009
+01.01.2018
 01.04.2004
 01.04.2004
 01.03.2016
@@ -1009,7 +1013,9 @@ geändert
 eingefügt
 geändert
 Titel geändert
+geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1047,7 +1053,9 @@ G 2004 166
 G 2009 42
 G 2007 411
 G 2009 380
+G 2017-097
 G 2009 380
+G 2017-097
 G 2004 166
 G 2004 166
 G 2016 3
@@ -1118,6 +1126,8 @@ Beschlussdatum
 27.06.2017
 27.06.2017
 27.06.2017
+26.09.2017
+26.09.2017
 
 Inkrafttreten
 01.01.1999
@@ -1156,6 +1166,8 @@ Inkrafttreten
 01.03.2017
 01.03.2017
 01.03.2017
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -1194,6 +1206,8 @@ Anhang 1
 § 32a Abs. 2, b.
 § 32a Abs. 3
 § 32a Abs. 4
+§ 19 Abs. 1
+§ 19a Abs. 1
 
 Änderung
 Erstfassung
@@ -1232,6 +1246,8 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
 
 Fundstelle G
 G 1998 553
@@ -1270,6 +1286,8 @@ G 2017-073
 G 2017-073
 G 2017-073
 G 2017-073
+G 2017-097
+G 2017-097
 
 Nr. 701-A1
 
