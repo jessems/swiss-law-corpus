@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "542.12"
 title: "Kantonsratsbeschluss betreffend sofortige Hilfeleistungen bei Katastrophen und Kriegen"
 lang: "de"
-version: "2002-07-06"
-source: "https://www.lexfind.ch/tolv/108303/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/108306/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20424"
 format: "pdf"
 ---
@@ -15,20 +15,20 @@ Kanton Zug
 
 Kantonsratsbeschluss betreffend sofortige Hilfeleistungen
 bei Katastrophen und Kriegen
-Vom 25. April 2002 (Stand 6. Juli 2002)
+Vom 25. April 2002 (Stand 1. Januar 2018)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 41 Bst. b der Kantonsverfassung1),
+gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung1), *
 beschliesst:
 § 1
 1
-Der Regierungsrat wird ermächtigt, für sofortige Hilfeleistungen bei Katastrophen im In- und Ausland sowie bei Kriegen Beiträge für humanitäre
-Hilfe zulasten der Laufenden Rechnung auszurichten.
+Der Regierungsrat wird ermächtigt, für sofortige Hilfeleistungen bei Kata­
+strophen im In­ und Ausland sowie bei Kriegen Beiträge für humanitäre
+Hilfe zulasten des Lotteriefonds auszurichten. *
 2
 Pro Ereignis darf die Beitragsleistung höchstens Fr. 500 000.– betragen.
 3
-Bei Hilfeleistungen aus dem Ertragsüberschuss der Laufenden Rechnung
-sind die vom Regierungsrat im Rechnungsjahr gesprochenen Beiträge gemäss Abs. 1 jeweils zu berücksichtigen.
+…*
 § 2
 1
 Dieser Beschluss tritt nach unbenützter Referendumsfrist (§ 34 der
@@ -47,40 +47,70 @@ GS 27, 427
 
 542.12
 
-Änderungstabelle - Nach Beschluss
+Änderungstabelle ­ Nach Beschluss
 Beschluss
 25.04.2002
+31.08.2017
+31.08.2017
+31.08.2017
 
 2
 
 Inkrafttreten
 06.07.2002
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
+Ingress
+§ 1 Abs. 1
+§ 1 Abs. 3
 
 Änderung
 Erstfassung
+geändert
+geändert
+aufgehoben
 
 GS Fundstelle
 GS 27, 427
+GS 2017/057
+GS 2017/057
+GS 2017/057
 
 542.12
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle ­ Nach Artikel
 Element
 Erlass
+Ingress
+§ 1 Abs. 1
+§ 1 Abs. 3
 
 Beschluss
 25.04.2002
+31.08.2017
+31.08.2017
+31.08.2017
 
 Inkrafttreten
 06.07.2002
+01.01.2018
+01.01.2018
+01.01.2018
 
 Änderung
 Erstfassung
+geändert
+geändert
+aufgehoben
 
 GS Fundstelle
 GS 27, 427
+GS 2017/057
+GS 2017/057
+GS 2017/057
 
 3
