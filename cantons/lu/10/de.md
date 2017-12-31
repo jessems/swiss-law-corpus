@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "10"
 title: "Stimmrechtsgesetz"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/57013/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/57016/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10788"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 10
 Stimmrechtsgesetz
 (StRG)
-vom 25. Oktober 1988 (Stand 1. Juli 2017)
+vom 25. Oktober 1988 (Stand 1. Januar 2018)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 16. April 1985 1, *
@@ -783,8 +783,8 @@ Wahlkuvert und ein Rücksendekuvert.
 
 Bei Gemeindeabstimmungen im Urnenverfahren erhalten die Stimmberechtigten der
 Gemeinde spätestens drei Wochen vor dem Abstimmungstag zusätzlich
-a.
-die Abstimmungsvorlage, von der Gemeinderechnung und vom Voranschlag jedoch nur einen Auszug,
+a. * die Abstimmungsvorlage, vom Jahresbericht mit der Jahresrechnung und vom
+Budget jedoch nur einen Auszug,
 b.
 den Stimmzettel,
 c.
@@ -884,7 +884,8 @@ der Ergebnisse nicht mitwirken. *
 Die Gemeinde kann für die Ermittlung der Wahl- und Abstimmungsergebnisse zusätzliches Personal einsetzen, das dem Urnenbüro nicht angehört. *
 4
 
-Den politischen Parteien ist in den amtierenden Urnenbüros, soweit möglich, eine angemessene Vertretung einzuräumen.
+Den politischen Parteien ist in den amtierenden Urnenbüros, soweit möglich, eine
+angemessene Vertretung einzuräumen.
 5
 
 …*
@@ -2182,8 +2183,8 @@ Beantragt kein Teilnehmer Nichteintreten, ist Eintreten stillschweigend beschlos
 § 118
 
 Einzelberatung
-Voranschlag, Rechnungen, Reglemente und andere aus mehreren Teilen zusammengesetzte Vorlagen werden, wenn Eintreten beschlossen ist, in zweckmässiger Aufteilung im
-einzelnen beraten.
+Budget, Jahresbericht, Reglemente und andere aus mehreren Teilen zusammengesetzte
+Vorlagen werden, wenn Eintreten beschlossen ist, in zweckmässiger Aufteilung im Einzelnen beraten. *
 1
 
 2
@@ -2908,7 +2909,8 @@ die Wahl angeordnet hat.
 2
 
 Wer in ein Amt gewählt wird, das er nicht gleichzeitig mit einem andern Amt oder einer andern Tätigkeit ausüben darf, hat innert angesetzter Frist zu erklären, wofür er sich
-entscheidet. Gibt er keine Erklärung ab, wird Verzicht auf die zuletzt erfolgte Wahl angenommen.
+entscheidet. Gibt er keine Erklärung ab, wird Verzicht auf die zuletzt erfolgte Wahl
+angenommen.
 Werden Fälle von Unvereinbarkeit nach § 17 der Staatsverfassung 14 (Verwandtschaft
 und Schwägerschaft) nicht durch freiwilligen Verzicht der Beteiligten erledigt, verbleibt
 das Amt dem Gewählten, der früher gewählt wurde oder bei gleichzeitiger Wahl die
@@ -3611,6 +3613,7 @@ Element
 § 37 Abs. 4
 § 37a
 § 38
+§ 38 Abs. 2, a.
 § 39 Abs. 2
 § 41 Abs. 1
 § 41 Abs. 2
@@ -3669,7 +3672,6 @@ Titel 4.2.6
 § 69a
 Titel 4.2.7
 § 70
-§ 71 Abs. 2, c .
 
 55
 Beschlussdatum
@@ -3679,6 +3681,7 @@ Beschlussdatum
 19.03.2007
 20.11.2000
 21.03.1994
+20.06.2016
 19.03.2007
 27.05.2002
 21.03.1994
@@ -3737,7 +3740,6 @@ Beschlussdatum
 10.05.2010
 27.05.2002
 27.05.2002
-27.05.2002
 
 Inkrafttreten
 01.01.2008
@@ -3746,6 +3748,7 @@ Inkrafttreten
 01.01.2008
 01.04.2001
 01.10.1994
+01.01.2018
 01.01.2008
 01.10.2002
 01.10.1994
@@ -3804,7 +3807,6 @@ Inkrafttreten
 01.08.2010
 01.10.2002
 01.10.2002
-01.10.2002
 
 Änderung
 geändert
@@ -3815,6 +3817,7 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3870,7 +3873,6 @@ aufgehoben
 eingefügt
 eingefügt
 geändert
-aufgehoben
 aufgehoben
 
 Fundstelle G
@@ -3880,6 +3882,7 @@ G 2008 247
 G 2007 108
 G 2001 67
 G 1994 189
+G 2016 173
 G 2007 108
 G 2002 193
 G 1994 189
@@ -3938,10 +3941,10 @@ G 2010 193
 G 2010 193
 G 2002 193
 G 2002 193
-G 2002 193
 
 56
 Element
+§ 71 Abs. 2, c .
 § 72
 § 72 Abs. 1
 § 72 Abs. 1, a.
@@ -4006,10 +4009,10 @@ Titel 4.6.2
 § 101
 § 112
 § 115 Abs. 3
-§ 122
 
 Nr. 10
 Beschlussdatum
+27.05.2002
 21.03.1994
 27.05.2002
 10.05.2010
@@ -4074,9 +4077,9 @@ Beschlussdatum
 19.03.2007
 21.03.1994
 19.03.2007
-21.03.1994
 
 Inkrafttreten
+01.10.2002
 01.10.1994
 01.10.2002
 01.08.2010
@@ -4141,9 +4144,9 @@ Inkrafttreten
 01.01.2008
 01.10.1994
 01.01.2008
-01.10.1994
 
 Änderung
+aufgehoben
 geändert
 geändert
 geändert
@@ -4208,9 +4211,9 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
 Fundstelle G
+G 2002 193
 G 1994 189
 G 2002 193
 G 2010 193
@@ -4275,10 +4278,11 @@ G 2004 381
 G 2007 108
 G 1994 189
 G 2007 108
-G 1994 189
 
 Nr. 10
 Element
+§ 118 Abs. 1
+§ 122
 § 122 Abs. 3
 § 123 Abs. 1
 § 123 Abs. 2
@@ -4345,6 +4349,8 @@ Anhang 1
 
 57
 Beschlussdatum
+20.06.2016
+21.03.1994
 27.05.2002
 19.03.2007
 19.03.2007
@@ -4410,6 +4416,8 @@ Beschlussdatum
 18.06.2012
 
 Inkrafttreten
+01.01.2018
+01.10.1994
 01.10.2002
 01.01.2008
 01.01.2008
@@ -4480,6 +4488,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -4540,6 +4550,8 @@ aufgehoben
 Inhalt geändert
 
 Fundstelle G
+G 2016 173
+G 1994 189
 G 2002 193
 G 2007 108
 G 2007 108
@@ -5657,6 +5669,8 @@ Beschlussdatum
 17.06.2013
 16.03.2015
 16.03.2015
+20.06.2016
+20.06.2016
 12.12.2016
 
 61
@@ -5723,6 +5737,8 @@ Inkrafttreten
 01.07.2014
 01.09.2015
 01.06.2015
+01.01.2018
+01.01.2018
 01.07.2017
 
 Element
@@ -5788,6 +5804,8 @@ Anhang 1
 § 149 Abs. 3
 § 152 Abs. 1
 § 157 Abs. 3
+§ 38 Abs. 2, a.
+§ 118 Abs. 1
 § 16 Abs. 1, a., 2.
 
 Änderung
@@ -5845,6 +5863,8 @@ geändert
 geändert
 geändert
 Inhalt geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -5918,7 +5938,13 @@ G 2014 41
 G 2014 41
 G 2015 197
 G 2015 161
+G 2016 173
+G 2016 173
 G 2017-017
+
+62
+
+Nr. 10
 
 Nr. 10-A1
 
