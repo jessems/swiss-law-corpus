@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.10"
 title: "Fachhochschulgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://zh.odat.ch/cc/414.10-095.html"
+version: "2018-01-01"
+source: "https://zh.odat.ch/cc/414.10-099.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23460"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -331,7 +331,7 @@ Jede Hochschule erstellt einen Entwicklungs- und Finanzplan mit den Zielen und S
 
 <sup>1</sup> Der Kantonsrat bewilligt für jede Hochschule mit einem Globalbudget die Kostenbeiträge für den Betrieb der Hochschule.
 
-<sup>2</sup> Der Kanton stellt den Hochschulen die Bauten gegen Verrechnung der Kapitalkosten zur Verfügung. Er erstellt die Neu-, Um- und Erweiterungsbauten. Die Verordnung regelt die Zuständigkeit der Baufachorgane.
+<sup>2</sup> Der Kanton stellt den Hochschulen die Bauten gemäss § 40 a des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 2005[^7] zur Verfügung.[^8]
 
 <sup>3</sup> Der Kanton haftet subsidiär für die Verbindlichkeiten der Hochschulen.
 
@@ -402,13 +402,13 @@ Jede Hochschule erstellt einen Entwicklungs- und Finanzplan mit den Zielen und S
 
 ###### § 36[^3] Rechtsmittel
 
-<sup>1</sup> Anordnungen des Fachhochschulrates können gemäss Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^7] mit Beschwerde beim Verwaltungsgericht angefochten werden.[^8]
+<sup>1</sup> Anordnungen des Fachhochschulrates können gemäss Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^9] mit Beschwerde beim Verwaltungsgericht angefochten werden.[^10]
 
 <sup>2</sup> Anordnungen staatlicher Hochschulen können mit Rekurs bei der Rekurskommission der Zürcher Hochschulen angefochten werden. Die Verordnung bezeichnet die Entscheide nichtstaatlicher Schulen, die dem Rekurs an die Rekurskommission unterliegen.
 
 <sup>3</sup> Verfügungen über das Ergebnis von Prüfungen und Promotionen werden auf Rechtsverletzungen einschliesslich Verletzung von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
 
-<sup>4</sup> Entscheide der Rekurskommission unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^7] der Beschwerde an das Verwaltungsgericht.
+<sup>4</sup> Entscheide der Rekurskommission unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^9] der Beschwerde an das Verwaltungsgericht.
 
 ###### § 37[^3] Titelentzug
 
@@ -418,13 +418,13 @@ Jede Hochschule erstellt einen Entwicklungs- und Finanzplan mit den Zielen und S
 
 # 6. Teil: Schluss- und Übergangsbestimmungen
 
-###### § 38[^9] Übergangsregelung
+###### § 38[^11] Übergangsregelung
 
 <sup>1</sup> Der Regierungsrat erlässt für die Einführung des Gesetzes eine Übergangsordnung.
 
-<sup>2</sup> Bis zum Inkrafttreten des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006 gelten die Vorschriften des Finanzhaushaltsgesetzes vom 2. September 1979[^10] und die Ausführungserlasse des Regierungsrates zu diesem Gesetz.
+<sup>2</sup> Bis zum Inkrafttreten des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006 gelten die Vorschriften des Finanzhaushaltsgesetzes vom 2. September 1979[^12] und die Ausführungserlasse des Regierungsrates zu diesem Gesetz.
 
-###### § 39[^9] Übernahme von Hochschulen und Bildung der neuen Hochschulen
+###### § 39[^11] Übernahme von Hochschulen und Bildung der neuen Hochschulen
 
 <sup>1</sup> Der Regierungsrat ist ermächtigt, die folgenden Hochschulen ganz oder teilweise als staatliche Hochschulen zu führen oder mit den Trägerschaften dieser Hochschulen Vereinbarungen gemäss § 34 Abs. 2 abzuschliessen
 
@@ -446,9 +446,9 @@ Das Fachhochschulgesetz vom 27. September 1998 wird aufgehoben.
 
 Die nachfolgenden Gesetze werden wie folgt geändert:
 
-- a. Das Gesetz über die Pädagogische Hochschule (PHG) vom 25. Oktober 1999[^11]: . . .[^12]
-- b. Das Universitätsgesetz (UniG) vom 15. März 1998[^13]: . . .[^12]
-- c. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^7]: . . .[^12]
+- a. Das Gesetz über die Pädagogische Hochschule (PHG) vom 25. Oktober 1999[^13]: . . .[^14]
+- b. Das Universitätsgesetz (UniG) vom 15. März 1998[^15]: . . .[^14]
+- c. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^9]: . . .[^14]
 
 [^1]: OS 62, 189.
 [^2]: ABl 2006, 268.
@@ -456,10 +456,12 @@ Die nachfolgenden Gesetze werden wie folgt geändert:
 [^4]: Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS 71, 463; ABl 2016-10-14).
 [^5]: LS 170.4.
 [^6]: In Kraft seit 1. Januar 2008 (OS 62, 271).
-[^7]: LS 175.2.
-[^8]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^9]: §§ 38 und 39 in Kraft seit 1. Juni 2007 (OS 62, 203).
-[^10]: LS 611.
-[^11]: LS 414.41.
-[^12]: Text siehe OS 62, 189.
-[^13]: LS 415.11.
+[^7]: LS 172.1.
+[^8]: Fassung gemäss G über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 2. November 2015 (OS 71, 153; ABl 2015-03-27). In Kraft seit 1. Januar 2018.
+[^9]: LS 175.2.
+[^10]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^11]: §§ 38 und 39 in Kraft seit 1. Juni 2007 (OS 62, 203).
+[^12]: LS 611.
+[^13]: LS 414.41.
+[^14]: Text siehe OS 62, 189.
+[^15]: LS 415.11.
