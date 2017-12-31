@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "641.312.56"
 title: "Ordonnance relative à l'évaluation des frais professionnels liés à une activité lucrative dépendante"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/48289/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/48290/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9101"
 format: "pdf"
 ---
@@ -37,11 +37,13 @@ contrepartie, l'employé pourra opérer la déduction des frais effectifs
 selon la présente ordonnance.
 Exceptions
 
-Art. 2 Les frais pris à charge par un tiers, les dépenses privées
+Art. 24) 1 Les frais pris à charge par un tiers, les dépenses privées
 résultant de la situation professionnelle du contribuable (frais privés de
 représentation), les frais de formation et les frais d'entretien du
 contribuable et de sa famille ne sont pas déductibles.
+2 S'agissant des frais de formation, l'article 32, alinéa 1, lettre i, de la loi
 
+d'impôt est réservé1).
 Base
 d'évaluation
 
@@ -52,14 +54,14 @@ Epoux
 
 Art. 4 1 La déduction pour frais d'obtention du revenu est accordée à
 chacun des époux exerçant une activité lucrative dépendante.
-2 En cas de taxation commune, chacun des époux peut choisir le mode
-
-de déduction de ses frais d'obtention du revenu.
 
 1
 
 641.312.56
 
+2 En cas de taxation commune, chacun des époux peut choisir le mode
+
+de déduction de ses frais d'obtention du revenu.
 3 Si l'un des époux seconde l'autre dans sa profession, son commerce
 
 ou son entreprise, la déduction des frais d'obtention du revenu est
@@ -147,7 +149,9 @@ l'article 6, alinéa 2. Les déductions des alinéas 1 et 2 ne peuvent pas
 La déduction est réduite de moitié lorsque l'employeur contribue à
 l'abaissement du prix des repas (contribution en espèces, remise de
 bons, etc.) ou que des repas peuvent être pris dans des cantines, dans
-un restaurant pour le personnel ou un restaurant de l'employeur.
+un restaurant pour le personnel ou un restaurant de l'employeur. La
+déduction peut être réduite de manière appropriée lorsque l'employé est
+au bénéfice de frais forfaitaire de représentation.4)
 5
 
 Pour les contribuables qui séjournent hors de leur domicile fiscal
@@ -158,21 +162,7 @@ pendant la semaine, seule est admise la déduction prévue à l'article 10.
 
 641.312.56
 
-Perfectionnement et
-reconversion
-professionnels
-
-Art. 9 1 Les frais de perfectionnement ne sont déductibles que s'ils sont
-en rapport direct avec l'activité exercée par le contribuable.
-2 Sont considérés comme des frais de perfectionnement les dépenses
-
-utiles au maintien ou à l'amélioration des connaissances nécessaires à
-l'exercice de la profession exercée par le contribuable. 3)
-3
-
-Les frais de reconversion et de réinsertion professionnelles sont
-déductibles pour autant qu'une activité lucrative en relation avec lesdits
-frais soit exercée.
+Art. 95)
 Séjour hors du
 domicile
 
@@ -211,9 +201,6 @@ principale est exercée toute l’année.3)
 
 partiel ou lorsque l'exercice d'une profession principale dépendante n'a
 eu lieu que pendant une partie de l'année.
-4
-
-641.312.56
 3 La déduction de 2 000 francs est réputée couvrir les frais liés à l’achat
 
 d’ouvrages professionnels jusqu’à concurrence de 1 000 francs. Seule la
@@ -223,6 +210,11 @@ condition que l’ensemble de ces frais soit établi.3)
 
 Les montants fixés aux alinéas 1 et 3 sont adaptés au montant
 minimum du forfait partiel selon l'article 6, alinéa 2.
+
+4
+
+641.312.56
+
 Chambre de
 travail
 
@@ -288,10 +280,18 @@ Le chancelier : Sigismond Jacquod
 
 3)
 
+4)
+
+5)
+
 RSJU 641.11
 Abrogé par le ch. I de l'ordonnance du 26 février 2013, en vigueur depuis le 1 er
 janvier 2013
 Nouvelle teneur selon le ch. I de l'ordonnance du 26 février 2013, en vigueur depuis
 le 1er janvier 2013
+Nouvelle teneur selon le ch. I de l'ordonnance du 12 décembre 2017, en vigueur
+depuis le 1er janvier 2018
+Abrogé par le ch. I de l'ordonnance du 12 décembre 2017, en vigueur depuis le
+1er janvier 2018
 
 6
