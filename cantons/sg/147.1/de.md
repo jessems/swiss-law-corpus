@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "147.1"
 title: "Gesetz über Aktenführung und Archivierung"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/147.1/versions/595/show_as_json"
+version: "2018-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/147.1/versions/2317/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16998"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Aktenführung und Archivierung
 
 (GAA)
 
-vom 19.04.2011 (Stand 01.07.2011)
+vom 19.04.2011 (Stand 01.01.2018)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -152,7 +152,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Archivgut ist unveräusserlich.
 
-<sup>2</sup> Dritte können Archivgut auch durch Ersitzung nicht erwerben.
+<sup>2</sup> Es kann weder ersessen noch gutgläubig erworben werden. Ein Herausgabeanspruch verjährt nicht.\*
 
 # (4.) IV. Zugang
 
@@ -252,12 +252,14 @@ nGS 46–68
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–68 | 19.04.2011 | 01.07.2011 |
+| Art. 16, Abs. 2 | geändert | 2017-059 | 15.08.2017 | 01.01.2018 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 19.04.2011 | 01.07.2011 | Erlass | Grunderlass | 46–68 |
+| 15.08.2017 | 01.01.2018 | Art. 16, Abs. 2 | geändert | 2017-059 |
 
 [^1]: ABl 2010, 2717 ff.
 [^2]: Abgekürzt GAA. Vom Kantonsrat erlassen am 16. Februar 2011; nach unbenützter Referendumsfrist rechtsgültig geworden am 19. April 2011; in Vollzug ab 1. Juli 2011.
