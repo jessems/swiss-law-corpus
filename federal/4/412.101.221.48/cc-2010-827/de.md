@@ -4,350 +4,694 @@ sr: "412.101.221.48"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/827"
 title: "Verordnung des SBFI vom 20. Oktober 2010 über die berufliche Grundbildung Recyclistin/Recyclist mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/827/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2010-827-20130101-de-xml.xml"
-format: "akn"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/827/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-827-20180101-de-pdf-a.pdf"
+format: "pdf"
 ---
 
 412.101.221.48
+Verordnung des SBFI
+über die berufliche Grundbildung
+Recyclistin/Recyclist
+mit eidgenössischem Fähigkeitszeugnis (EFZ)
+vom 20. Oktober 2010 (Stand am 1. Januar 2018)
 
-Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Recyclistin/Recyclist <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
+95005
 
-vom 20. Oktober 2010 (Stand am 1. Januar 2013)
+Recyclistin EFZ/Recyclist EFZ
+Recycleuse CFC/Recycleur CFC
+Riciclatrice AFC/Riciclatore AFC
 
-| 95005 | Recyclistin EFZ/Recyclist EFZ Recycleuse CFC/Recycleur CFC Riciclatrice AFC/Riciclatore AFC |
-|---|---|
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021,
+auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20032 (BBV)
+und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung
+vom 28. September 20073 (ArGV 5),
+verordnet:4
 
-Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI), <br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft,
+1. Abschnitt: Gegenstand und Dauer
+Art. 1
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG), auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV) und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung vom 28. September 2007[^4] (ArGV 5),
+Berufsbild
 
-verordnet:
+Recyclistinnen auf Stufe EFZ/Recyclisten auf Stufe EFZ beherrschen namentlich
+folgende Tätigkeiten und zeichnen sich durch folgende Haltungen aus:
+a.
 
-# 1. Abschnitt: Gegenstand und Dauer
+Sie handeln kundenorientiert und wissen, welche Wertstoffe in ihren Betrieben verarbeitet werden. Sie nehmen diese Wertstoffe an, sortieren diese und
+lagern sie fachgerecht. Nach der Bearbeitung mit Werkzeugen und Maschinen verladen sie die Wertstoffe sicher;
 
-###### Art. 1 Berufsbild
+b.
 
-Recyclistinnen auf Stufe EFZ/Recyclisten auf Stufe EFZ beherrschen namentlich folgende Tätigkeiten und zeichnen sich durch folgende Haltungen aus:
+Sie verstehen die grundlegenden Zusammenhänge in der Branche und im
+Betrieb. Sie wenden geeignete Werkzeuge und Techniken gezielt an, um ihre Arbeiten fachgerecht und selbständig auszuführen und zu dokumentieren;
 
-- a. Sie handeln kundenorientiert und wissen, welche Wertstoffe in ihren Betrieben verarbeitet werden. Sie nehmen diese Wertstoffe an, sortieren diese und lagern sie fachgerecht. Nach der Bearbeitung mit Werkzeugen und Maschinen verladen sie die Wertstoffe sicher;
-- b. Sie verstehen die grundlegenden Zusammenhänge in der Branche und im Betrieb. Sie wenden geeignete Werkzeuge und Techniken gezielt an, um ihre Arbeiten fachgerecht und selbständig auszuführen und zu dokumentieren;
-- c. Sie leisten durch die Aufbereitung und Rückführung von Recyclingmaterial in den Wertstoffkreislauf und durch die fachgerechte Entsorgung von Nebenprodukten einen wichtigen Beitrag zum Umweltschutz. Sie sind sich der Bedeutung des Umweltschutzes bewusst und eignen sich das notwendige Wissen an, um diesen Anforderungen gerecht zu werden;
-- d. Sie schützen ihre Gesundheit durch den sicheren Einsatz von Werkzeugen, Geräten, Maschinen und Anlagen sowie der persönlichen Schutzausrüstung und durch die gegenseitige Rücksichtnahme im Team. Sie beachten die Sicherheitsvorschriften, allfällige Versicherungsvorschriften und die betriebsinternen Vorgaben.
+c.
 
-###### Art. 2 Dauer und Beginn
+Sie leisten durch die Aufbereitung und Rückführung von Recyclingmaterial
+in den Wertstoffkreislauf und durch die fachgerechte Entsorgung von Nebenprodukten einen wichtigen Beitrag zum Umweltschutz. Sie sind sich der
 
-<sup>1</sup> Die berufliche Grundbildung dauert 3 Jahre.
+AS 2010 5827
+1
+SR 412.10
+2
+SR 412.101
+3
+SR 822.115
+4
+Fassung gemäss Ziff. I 105 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
-<sup>2</sup> Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der zuständigen Berufsfachschule.
+1
 
-# 2. Abschnitt: Ziele und Anforderungen
+412.101.221.48
 
-###### Art. 3 Handlungskompetenzen
+Berufsbildung
 
-<sup>1</sup> Die Ziele und Anforderungen der beruflichen Grundbildung werden in Form von Handlungskompetenzen nach den Artikeln 4–6 beschrieben.
+Bedeutung des Umweltschutzes bewusst und eignen sich das notwendige
+Wissen an, um diesen Anforderungen gerecht zu werden;
+d.
 
-<sup>2</sup> Sie gelten für alle Lernorte.
+Art. 2
 
-###### Art. 4 Fachkompetenz
+Sie schützen ihre Gesundheit durch den sicheren Einsatz von Werkzeugen, Geräten, Maschinen und Anlagen sowie der persönlichen Schutzausrüstung und
+durch die gegenseitige Rücksichtnahme im Team. Sie beachten die Sicherheitsvorschriften, allfällige Versicherungsvorschriften und die betriebsinternen
+Vorgaben.
+Dauer und Beginn
+
+1 Die berufliche Grundbildung dauert 3 Jahre.
+2 Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der
+
+zuständigen Berufsfachschule.
+
+2. Abschnitt: Ziele und Anforderungen
+Art. 3
+
+Handlungskompetenzen
+
+1 Die Ziele und Anforderungen der beruflichen Grundbildung werden in Form von
+
+Handlungskompetenzen nach den Artikeln 4–6 beschrieben.
+2 Sie gelten für alle Lernorte.
+
+Art. 4
+
+Fachkompetenz
 
 Die Fachkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
+a.
 
-- a. Recyclieren von Wertstoffen;
-- b. Gestalten der Betriebsorganisation und Sichern der Qualität;
-- c. Erhalten von Wertstoffen und Schützen der Umwelt;
-- d. Gewährleisten von Arbeitssicherheit und Gesundheitsschutz.
+Recyclieren von Wertstoffen;
 
-###### Art. 5 Methodenkompetenz
+b.
+
+Gestalten der Betriebsorganisation und Sichern der Qualität;
+
+c.
+
+Erhalten von Wertstoffen und Schützen der Umwelt;
+
+d.
+
+Gewährleisten von Arbeitssicherheit und Gesundheitsschutz.
+
+Art. 5
+
+Methodenkompetenz
 
 Die Methodenkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
 
-- a. Arbeitstechniken und Problemlösen;
-- b. prozessorientiertes, vernetztes Denken und Handeln;
-- c. Informations- und Kommunikationsstrategien;
-- d. Lerntechniken;
-- e. kreatives Denken und Handeln;
-- f. ökologisches Verhalten.
+2
 
-###### Art. 6 Sozial- und Selbstkompetenz
+a.
 
-Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
+Arbeitstechniken und Problemlösen;
 
-- a. eigenverantwortliches Handeln;
-- b. Kommunikationsfähigkeit;
-- c. Konfliktfähigkeit;
-- d. Teamfähigkeit;
-- e. Umgangsformen und Auftreten;
-- f. Belastbarkeit.
+b.
 
-# 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
+prozessorientiertes, vernetztes Denken und Handeln;
 
-###### Art. 7
+c.
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+Informations- und Kommunikationsstrategien;
 
-<sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
+d.
 
-<sup>3</sup>
+Lerntechniken;
 
-In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden:
+e.
 
-- a. Arbeiten mit Maschinen, Ausrüstungen oder Werkzeugen, die mit Unfallgefahren verbunden sind und von denen anzunehmen ist, dass Jugendliche sie wegen mangelnden Sicherheitsbewusstseins oder wegen mangelnder Erfahrung oder Ausbildung nicht erkennen oder nicht abwenden können (Artikel 1 Bst. g. der Verordnung des WBF[^5] über gefährliche Arbeiten für Jugendliche vom 4. Dezember 2007[^6]);
-- b. Arbeiten, bei denen eine erhebliche Brand-, Explosions-, Unfall-, Erkrankungs- oder Vergiftungsgefahr besteht (Artikel 1 Bst. h. der Verordnung des WBF über gefährliche Arbeiten für Jugendliche vom 4. Dezember 2007[^7]).
+kreatives Denken und Handeln;
 
-<sup>4</sup> Voraussetzung ist eine den erhöhten Gefährdungen angepasste verstärkte Ausbildung, Anleitung und Überwachung; diese werden in Leistungszielen zu Arbeitssicherheit und Gesundheitsschutz im Bildungsplan festgelegt.
+f.
 
-# 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
+ökologisches Verhalten.
 
-###### Art. 8 Anteile der Lernorte
+Berufliche Grundbildung Recyclistin/Recyclist mit EFZ. V des SBFI
 
-<sup>1</sup> Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen Grundbildung im Durchschnitt an 4 Tagen pro Woche.
+Art. 6
 
-<sup>2</sup> Die schulische Bildung im obligatorischen Unterricht erfolgt in 1100 Lektionen. Davon entfallen auf den Sportunterricht 140 Lektionen.
+412.101.221.48
 
-<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt mindestens 16 und höchstens 20 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.
+Sozial- und Selbstkompetenz
 
-###### Art. 9 Unterrichtssprache
+Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
+Bereichen:
+a.
 
-<sup>1</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
+eigenverantwortliches Handeln;
 
-<sup>2</sup> Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weiteren Landessprache oder in Englisch ist empfohlen.
+b.
 
-<sup>3</sup> Die Kantone können andere Unterrichtssprachen zulassen.
+Kommunikationsfähigkeit;
 
-# 5. Abschnitt: Bildungsplan und Allgemeinbildung
+c.
 
-###### Art. 10 Bildungsplan
+Konfliktfähigkeit;
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der verantwortlichen Organisation der Arbeitswelt erarbeitet und vom SBFI genehmigt ist.
+d.
 
-<sup>2</sup>
+Teamfähigkeit;
 
-Der Bildungsplan führt die Handlungskompetenzen nach den Artikeln 4 bis 6 wie folgt näher aus:
+e.
 
-- a. Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
-- b. Er bestimmt, welches Verhalten in bestimmten Handlungssituationen am Arbeitsplatz erwartet wird.
-- c. Er differenziert sie in konkrete Leistungsziele aus.
-- d. Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt deren System.
+Umgangsformen und Auftreten;
 
-<sup>3</sup>
+f.
 
-Der Bildungsplan legt überdies fest:
+Belastbarkeit.
 
-- a. die curriculare Gliederung der beruflichen Grundbildung;
-- b. die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung und ihre Organisation;
-- c. die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
+3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
+Art. 75
+1 Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bil-
 
-<sup>4</sup> Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruflichen Grundbildung mit Titel, Datum und Bezugsquelle.
+dung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz
+und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie
+ihnen.
+2 Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in
 
-###### Art. 11 Allgemeinbildung
+den Qualifikationsverfahren berücksichtigt.
+3 Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung,
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und
+wirtschaftlichen Interessen, vermittelt.
+4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach
 
-# 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten <br>Grundbildung
+Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen
+werden.
+5 Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entspre-
 
-###### Art. 12 Fachliche Mindestanforderungen an Berufsbildnerinnen <br>und Berufsbildner
+chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden;
+diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
-Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
+5
 
-- a. Recyclistin EFZ/Recyclist EFZ mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
-- b. gelernte Recyclistin/gelernter Recyclist mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
-- c. eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Recyclistin EFZ/Recyclist EFZ und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
-- d. einschlägiger Abschluss der höheren Berufsbildung.
+Fassung gemäss Ziff. II 105 der V des SBFI vom 24. Nov. 2017 über die Änderung von
+Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
+1. Jan. 2018 (AS 2017 7331).
 
-###### Art. 13 Höchstzahl der Lernenden
+3
 
-<sup>1</sup>
+412.101.221.48
 
-In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
+Berufsbildung
 
-- a. eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
-- b. zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
+4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
+Art. 8
 
-<sup>2</sup> Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so kann eine weitere lernende Person ihre Bildung beginnen.
+Anteile der Lernorte
 
-<sup>3</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von 2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
+1 Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen
 
-<sup>4</sup> Als Fachkraft gilt, wer über ein eidgenössisches Fähigkeitszeugnis im Fachbereich der lernenden Person oder über eine gleichwertige Qualifikation verfügt.
+Grundbildung im Durchschnitt an 4 Tagen pro Woche.
+2 Die schulische Bildung im obligatorischen Unterricht erfolgt in 1100 Lektionen.
 
-<sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
+Davon entfallen auf den Sportunterricht 140 Lektionen.
+3 Die
 
-# 7. Abschnitt: Lern- und Leistungsdokumentation
+überbetrieblichen Kurse umfassen insgesamt mindestens 16 und höchstens
+20 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden
+keine überbetrieblichen Kurse mehr statt.
+Art. 9
 
-###### Art. 14 Im Betrieb
+Unterrichtssprache
 
-<sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
+1 Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
+2 Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weite-
 
-<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
+ren Landessprache oder in Englisch ist empfohlen.
+3 Die Kantone können andere Unterrichtssprachen zulassen.
 
-<sup>3</sup> Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest.
+5. Abschnitt: Bildungsplan und Allgemeinbildung
+Art. 10
 
-###### Art. 15 In der schulischen Bildung und in der schulisch organisierten <br>Grundbildung
+Bildungsplan
 
-Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
+1 Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der
 
-###### Art. 16 Im überbetrieblichen Kurs
+verantwortlichen Organisation der Arbeitswelt erarbeitet und vom SBFI genehmigt
+ist.
+2 Der Bildungsplan führt die Handlungskompetenzen nach den Artikeln 4 bis 6 wie
 
-<sup>1</sup> Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in der Form von Kompetenznachweisen nach den Ausführungen des Bildungsplans.
+folgt näher aus:
+a.
 
-<sup>2</sup> Diese Kompetenznachweise werden in Noten ausgedrückt und fliessen ein in die Berechnung der Erfahrungsnote nach Artikel 20 Absatz 3.
+Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
 
-# 8. Abschnitt: Qualifikationsverfahren
+b.
 
-###### Art. 17 Zulassung
+Er bestimmt, welches Verhalten in bestimmten Handlungssituationen am
+Arbeitsplatz erwartet wird.
 
-<sup>1</sup>
+c.
 
-Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung erworben hat:
+Er differenziert sie in konkrete Leistungsziele aus.
 
-- a. nach den Bestimmungen dieser Verordnung;
-- b. in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
-- c.
-  ausserhalb eines geregelten Bildungsganges und:
-  - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-  - 2. von dieser beruflichen Erfahrung mindestens 3 Jahre im Bereich des Recycling/der Entsorgung erworben hat,
-  - 3. glaubhaft macht, den Anforderungen der Abschlussprüfung (Artikel 19) gewachsen zu sein.
+d.
 
-<sup>2</sup> Zusätzliche Voraussetzung für die Zulassung ist, dass die Kandidatin oder der Kandidat den Ausbildungsnachweis für das Führen von Flurförderzeugen erbringt.
+Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt deren System.
 
-<sup>3</sup> Der Lehrbetrieb bietet der lernenden Person die Möglichkeit, die entsprechend dem gewählten Berufsfeldbereich geforderten Zulassungsbedingungen zu erwerben. Die Kosten übernimmt der Lehrbetrieb in angemessenem Rahmen.
+3 Der Bildungsplan legt überdies fest:
 
-###### Art. 18 Gegenstand der Qualifikationsverfahren
+4
 
-In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen nach den Artikeln 4 bis 6 erworben worden sind.
+a.
 
-###### Art. 19 Umfang und Durchführung des Qualifikationsverfahrens <br>mit Abschlussprüfung
+die curriculare Gliederung der beruflichen Grundbildung;
 
-<sup>1</sup>
+b.
 
-Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
+die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung
+und ihre Organisation;
 
-- a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 12 bis 16 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
-- b. Berufskenntnisse, im Umfang von 3 bis 4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 60 Minuten.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+c.
 
-<sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
+die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
 
-###### Art. 20 Bestehen, Notenberechnung, Notengewichtung
+Berufliche Grundbildung Recyclistin/Recyclist mit EFZ. V des SBFI
 
-<sup>1</sup>
+412.101.221.48
 
-Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
+4 Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruf-
 
-- a. der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher bewertet wird; und
-- b. die Gesamtnote 4 oder höher erreicht wird.
+lichen Grundbildung mit Titel, Datum und Bezugsquelle.
+Art. 11
 
-<sup>2</sup>
+Allgemeinbildung
 
-Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der gewichteten Erfahrungsnote. Dabei gilt folgende Gewichtung:
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April
+20066 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen
+Grundbildung.
 
-- a. praktische Arbeit: 40 %;
-- b. Berufskenntnisse: 20 %;
-- c. Allgemeinbildung: 20 %;
-- d. Erfahrungsnote: 20 %.
+6. Abschnitt:
+Anforderungen an die Anbieter der betrieblich organisierten
+Grundbildung
+Art. 12
 
-<sup>3</sup>
+Fachliche Mindestanforderungen an Berufsbildnerinnen
+und Berufsbildner
 
-Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe für:
+Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über
+eine der folgenden Qualifikationen verfügt:
+a.
 
-- a. den berufskundlichen Unterricht;
-- b. die überbetrieblichen Kurse.
+Recyclistin EFZ/Recyclist EFZ mit mindestens 2 Jahren beruflicher Praxis
+im Lehrgebiet;
 
-<sup>4</sup> Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
+b.
 
-<sup>5</sup> Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der benoteten Kompetenznachweise.
+gelernte Recyclistin/gelernter Recyclist mit mindestens 2 Jahren beruflicher
+Praxis im Lehrgebiet;
 
-###### Art. 21 Wiederholungen
+c.
 
-<sup>1</sup> Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV. Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu wiederholen.
+eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Recyclistin EFZ/Recyclist EFZ
+und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
 
-<sup>2</sup> Wird die Abschlussprüfung ohne erneuten Besuch der Berufsfachschule wiederholt, so wird die bisherige Note beibehalten. Wird der berufskundliche Unterricht während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+d.
 
-<sup>3</sup> Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+einschlägiger Abschluss der höheren Berufsbildung.
 
-###### Art. 22 Spezialfall
+Art. 13
 
-<sup>1</sup> Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
+Höchstzahl der Lernenden
 
-<sup>2</sup>
+1 In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
 
-Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
+a.
 
-- a. praktische Arbeit: 50 %;
-- b. Berufskenntnisse: 30 %;
-- c. Allgemeinbildung: 20 %.
+eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
 
-# 9. Abschnitt: Ausweise und Titel
+b.
 
-###### Art. 23
+zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
 
-<sup>1</sup> Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis EFZ.
+2 Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so
 
-<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Recyclistin EFZ»/«Recyclist EFZ» zu führen.
+kann eine weitere lernende Person ihre Bildung beginnen.
+3 Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von
 
-<sup>3</sup>
+2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im
+Betrieb ausgebildet werden.
 
-Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung erworben worden, so wird im Notenausweis aufgeführt:
+6
 
-- a. die Gesamtnote;
-- b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 22 Absatz 1, die Erfahrungsnote.
+SR 412.101.241
 
-# 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität
+5
 
-###### Art. 24
+412.101.221.48
 
-<sup>1</sup>
+Berufsbildung
 
-Die Schweizerische Kommission für Berufsentwicklung und Qualität setzt sich zusammen aus:
+4 Als Fachkraft gilt, wer über ein eidgenössisches Fähigkeitszeugnis im Fachbereich
 
-- a. 4 bis 6 Vertreterinnen oder Vertretern des Verbandes R-Suisse;
-- b. 2 Vertreterinnen oder Vertretern der Fachlehrerschaft;
-- c. je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
+der lernenden Person oder über eine gleichwertige Qualifikation verfügt.
+5 In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren
 
-<sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
+Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-<sup>3</sup> Die Kommission konstituiert sich selbst.
+7. Abschnitt: Lern- und Leistungsdokumentation
+Art. 14
 
-<sup>4</sup>
+Im Betrieb
 
-Die Kommission hat folgende Aufgaben:
+1 Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesent-
 
-- a. Sie passt den Bildungsplan nach Artikel 10 den wirtschaftlichen, technologischen, ökologischen und didaktischen Entwicklungen laufend, mindestens aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone sowie der Genehmigung durch das SBFI.
-- b. Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen die Regelungen dieser Verordnung, namentlich die Handlungskompetenzen nach den Artikeln 4 bis 6, betreffen.
+lichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
+2 Die
 
-# 11. Abschnitt: Schlussbestimmungen
+Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die
+Lerndokumentation einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
 
-###### Art. 25 Aufhebung bisherigen Rechts
+3 Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person
 
-<sup>1</sup>
+in einem Bildungsbericht fest.
+Art. 15
 
-Es werden aufgehoben:
+In der schulischen Bildung und in der schulisch organisierten
+Grundbildung
 
-- a. das Reglement vom 12. Januar 2000[^10] über die Ausbildung und die Lehrabschlussprüfung der Recyclistin/des Recyclisten;
-- b. der Lehrplan vom 12. Januar 2000[^11] für den beruflichen Unterricht der Recyclistin/des Recyclisten.
+Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter
+Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten
+Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
+Art. 16
 
-<sup>2</sup> Die Genehmigung des Reglements vom 3. Januar 2000 über die Einführungskurse für Recyclistinnen/Recyclisten wird widerrufen.
+Im überbetrieblichen Kurs
 
-###### Art. 26 Übergangsbestimmungen
+1 Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Ler-
 
-<sup>1</sup> Lernende, die ihre Bildung als Recyclistin/Recyclist vor dem 1. Januar 2011 begonnen haben, schliessen sie nach bisherigem Recht ab.
+nenden in der Form von Kompetenznachweisen nach den Ausführungen des Bildungsplans.
+2 Diese Kompetenznachweise werden in Noten ausgedrückt und fliessen ein in die
 
-<sup>2</sup> Wer die Lehrabschlussprüfung für Recyclistin/Recyclist bis zum 31. Dezember 2015 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
+Berechnung der Erfahrungsnote nach Artikel 20 Absatz 3.
 
-###### Art. 27 Inkrafttreten
+8. Abschnitt: Qualifikationsverfahren
+Art. 17
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+Zulassung
 
-<sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 17 bis 23) treten am 1. Januar 2014 in Kraft.
+1 Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: SR 822.115
-[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^6]: SR 822.115.2
-[^7]: SR 822.115.2
-[^8]: SR 412.101.241
-[^9]: SR 412.101.241
-[^10]: BBl 2000 2381
-[^11]: BBl 2000 2381
+erworben hat:
+
+6
+
+a.
+
+nach den Bestimmungen dieser Verordnung;
+
+b.
+
+in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
+
+c.
+
+ausserhalb eines geregelten Bildungsganges und:
+
+Berufliche Grundbildung Recyclistin/Recyclist mit EFZ. V des SBFI
+
+1.
+2.
+3.
+
+412.101.221.48
+
+die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
+von dieser beruflichen Erfahrung mindestens 3 Jahre im Bereich des
+Recycling/der Entsorgung erworben hat,
+glaubhaft macht, den Anforderungen der Abschlussprüfung (Artikel 19)
+gewachsen zu sein.
+
+2 Zusätzliche Voraussetzung für die Zulassung ist, dass die Kandidatin oder der
+
+Kandidat den Ausbildungsnachweis für das Führen von Flurförderzeugen erbringt.
+3 Der Lehrbetrieb bietet der lernenden Person die Möglichkeit, die entsprechend dem
+
+gewählten Berufsfeldbereich geforderten Zulassungsbedingungen zu erwerben. Die
+Kosten übernimmt der Lehrbetrieb in angemessenem Rahmen.
+Art. 18
+
+Gegenstand der Qualifikationsverfahren
+
+In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
+nach den Artikeln 4 bis 6 erworben worden sind.
+Art. 19
+
+Umfang und Durchführung des Qualifikationsverfahrens
+mit Abschlussprüfung
+
+1 Im
+
+Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden
+Qualifikationsbereiche wie folgt geprüft:
+a.
+
+Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang
+von 12 bis 16 Stunden. Dieser Qualifikationsbereich wird gegen Ende der
+beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass
+sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und
+situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen
+der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
+
+b.
+
+Berufskenntnisse, im Umfang von 3 bis 4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende
+Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird
+eine mündliche Prüfung durchgeführt, so dauert diese höchstens 60 Minuten.
+
+c.
+
+Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 20067 über die Mindestvorschriften für die
+Allgemeinbildung in der beruflichen Grundbildung.
+
+2 In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen
+
+oder -experten die Leistungen.
+
+7
+
+SR 412.101.241
+
+7
+
+412.101.221.48
+Art. 20
+
+Berufsbildung
+
+Bestehen, Notenberechnung, Notengewichtung
+
+1 Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
+
+a.
+
+der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher
+bewertet wird; und
+
+b.
+
+die Gesamtnote 4 oder höher erreicht wird.
+
+2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten
+
+Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der gewichteten Erfahrungsnote. Dabei gilt folgende Gewichtung:
+a.
+
+praktische Arbeit: 40 %;
+
+b.
+
+Berufskenntnisse: 20 %;
+
+c.
+
+Allgemeinbildung: 20 %;
+
+d.
+
+Erfahrungsnote: 20 %.
+
+3 Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe
+
+für:
+a.
+
+den berufskundlichen Unterricht;
+
+b.
+
+die überbetrieblichen Kurse.
+
+4 Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe
+
+Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
+5 Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note
+
+gerundete Mittel aus der Summe der benoteten Kompetenznachweise.
+Art. 21
+
+Wiederholungen
+
+1 Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
+
+Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu
+wiederholen.
+2 Wird die Abschlussprüfung ohne erneuten Besuch der Berufsfachschule wieder-
+
+holt, so wird die bisherige Note beibehalten. Wird der berufskundliche Unterricht
+während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der
+Erfahrungsnote nur die neuen Noten.
+3 Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen
+
+wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+Art. 22
+
+Spezialfall
+
+1 Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen
+
+Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
+
+8
+
+Berufliche Grundbildung Recyclistin/Recyclist mit EFZ. V des SBFI
+
+412.101.221.48
+
+2 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
+
+tet:
+a.
+
+praktische Arbeit: 50 %;
+
+b.
+
+Berufskenntnisse: 30 %;
+
+c.
+
+Allgemeinbildung: 20 %.
+
+9. Abschnitt: Ausweise und Titel
+Art. 23
+1 Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis EFZ.
+2 Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Recyclistin
+
+EFZ»/«Recyclist EFZ» zu führen.
+3 Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
+
+erworben worden, so wird im Notenausweis aufgeführt:
+a.
+
+die Gesamtnote;
+
+b.
+
+die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter
+dem Vorbehalt von Artikel 22 Absatz 1, die Erfahrungsnote.
+
+10. Abschnitt:
+Schweizerische Kommission für Berufsentwicklung und Qualität
+Art. 24
+1 Die Schweizerische Kommission für Berufsentwicklung und Qualität setzt sich
+
+zusammen aus:
+a.
+
+4 bis 6 Vertreterinnen oder Vertretern des Verbandes R-Suisse;
+
+b.
+
+2 Vertreterinnen oder Vertretern der Fachlehrerschaft;
+
+c.
+
+je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
+
+2 Die Sprachregionen müssen gebührend vertreten sein.
+3 Die Kommission konstituiert sich selbst.
+4 Die Kommission hat folgende Aufgaben:
+
+a.
+
+Sie passt den Bildungsplan nach Artikel 10 den wirtschaftlichen, technologischen, ökologischen und didaktischen Entwicklungen laufend, mindestens
+aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen
+der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone sowie der Genehmigung durch das SBFI.
+
+9
+
+412.101.221.48
+b.
+
+Berufsbildung
+
+Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen die Regelungen dieser Verordnung, namentlich die
+Handlungskompetenzen nach den Artikeln 4 bis 6, betreffen.
+
+11. Abschnitt: Schlussbestimmungen
+Art. 25
+
+Aufhebung bisherigen Rechts
+
+1 Es werden aufgehoben:
+
+a.
+
+das Reglement vom 12. Januar 20008 über die Ausbildung und die Lehrabschlussprüfung der Recyclistin/des Recyclisten;
+
+b.
+
+der Lehrplan vom 12. Januar 20009 für den beruflichen Unterricht der Recyclistin/des Recyclisten.
+
+2 Die Genehmigung des Reglements vom 3. Januar 2000 über die Einführungskurse
+
+für Recyclistinnen/Recyclisten wird widerrufen.
+Art. 26
+
+Übergangsbestimmungen
+
+1 Lernende, die ihre Bildung als Recyclistin/Recyclist vor dem 1. Januar 2011 be-
+
+gonnen haben, schliessen sie nach bisherigem Recht ab.
+2 Wer die Lehrabschlussprüfung für Recyclistin/Recyclist bis zum 31. Dezember
+
+2015 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
+Art. 27
+
+Inkrafttreten
+
+1 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+2 Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 17–23)
+
+treten am 1. Januar 2014 in Kraft.
+
+8
+9
+
+10
+
+BBl 2000 2381
+BBl 2000 2381
