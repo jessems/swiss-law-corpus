@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/792"
 title: "Verordnung vom 7. November 2007 über den Finanz- und Lastenausgleich (FiLaV)"
 short: "FiLaV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-792-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-792-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 613.21
 
 (FiLaV)
-vom 7. November 2007 (Stand am 1. Januar 2017)
+vom 7. November 2007 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 3. Oktober 20031 über den Finanz- und
@@ -69,6 +69,7 @@ Referenz- und Bemessungsjahr
 1 Das Referenzjahr des Ressourcenpotenzials ist das Jahr, für welches das Ressour-
 
 cenpotenzial als Grundlage für den Ressourcenausgleich dient.
+
 2 Das Ressourcenpotenzial eines Referenzjahres entspricht dem Durchschnitt der
 
 aggregierten Steuerbemessungsgrundlage aus drei aufeinander folgenden Jahren
@@ -157,9 +158,7 @@ Finanz- und Lastenausgleich. V
 
 613.21
 
-5 Die Berechnung des standardisierten Steuerertrags sowie der standardisierte Steu-
-
-ersatz sind in Anhang 1 festgelegt.8
+5 Die Berechnung des standardisierten Steuerertrags sowie der standardisierte Steuersatz sind in Anhang 1 festgelegt.8
 
 2. Abschnitt: Massgebende Einkommen der natürlichen Personen
 Art. 6
@@ -170,13 +169,12 @@ Berechnungsgrundlage für die einzelne natürliche Person
 
 massgebende Einkommen einer natürlichen steuerpflichtigen Person entspricht ihrem steuerbaren Einkommen nach DBG9 abzüglich eines einheitlichen
 Freibetrags.
-
 2 Der Freibetrag entspricht dem tiefsten steuerbaren Betrag für Ehepaare gemäss
 
 Artikel 214 Absätze 2 und 3 DBG des entsprechenden Bemessungsjahres.
-3 Ist das steuerbare Einkommen einer steuerpflichtigen Person kleiner als der Frei-
 
-betrag, so ist ihr massgebendes Einkommen Null.
+3 Ist das steuerbare Einkommen einer steuerpflichtigen Person kleiner als der Freibetrag, so ist ihr massgebendes Einkommen Null.
+
 Art. 7
 
 Berechnungsgrundlage für den Kanton
@@ -307,6 +305,7 @@ verfügbaren 20 Jahren.14
 4 Der Gewichtungsfaktor Alpha gilt jeweils für eine Vierjahresperiode des Ressour-
 
 cenausgleichs nach Artikel 5 Absatz 1 FiLaG.
+
 5 Das Eidgenössische Finanzdepartement (EFD) erlässt Weisungen für die Berech-
 
 nung und die zu verwendenden Daten.
@@ -387,20 +386,21 @@ Berechnung der Faktoren Beta
 1 Es wird für juristische Personen nach Artikel 28 Absätze 2–4 StHG19 je ein Faktor
 
 Beta berechnet. Sie sind in Anhang 6 festgelegt.
+
 2 Die Faktoren Beta sind für alle Kantone gleich.
 3 Die Faktoren Beta gelten für eine Vierjahresperiode des Ressourcenausgleichs.
 
 Grundlage sind die Zahlen der Bemessungsjahre der vergangenen Vierjahresperiode
 des Ressourcenausgleichs.
 4 Die Faktoren Beta entsprechen der Summe aus je einem Basisfaktor und je einem
-
 Zuschlagsfaktor.
 5 Für juristische Personen mit besonderem Steuerstatus, die nicht definitiv veranlagt
 
 sind, beträgt der Faktor Beta 1, es sei denn, dass provisorische Angaben in gleichwertiger Qualität wie die definitiv veranlagten Angaben geliefert werden können.20
-6 Eine provisorische Angabe ist von gleichwertiger Qualität, wenn im Zeitpunkt, in
 
+6 Eine provisorische Angabe ist von gleichwertiger Qualität, wenn im Zeitpunkt, in
 dem die Daten eines Bemessungsjahres erhoben werden, aufgrund der Steuererklärung die steuerbaren Einkünfte nach Artikel 17 bekannt sind.21
+
 17
 18
 19
@@ -444,8 +444,8 @@ juristische Personen mit besonderem Steuerstatus gemäss Artikel 28 Absatz 4 StH
 7. Abschnitt: Massgebende Steuerrepartitionen
 Art. 21
 1 Die massgebenden Steuerrepartitionen eines Kantons (Anhang 7) entsprechen dem
-
 gewichteten Saldo zwischen:
+
 a.
 
 der Summe der Gutschriften der direkten Bundessteuer, die in den Bemessungsjahren in anderen Kantonen zu seinen Gunsten verbucht wurden; und
@@ -455,7 +455,6 @@ b.
 der Summe der Gutschriften der direkten Bundessteuer, die er in den Bemessungsjahren zugunsten anderer Kantone verbucht hat.
 
 2 Der Gewichtungsfaktor eines Kantons entspricht dem Verhältnis zwischen der
-
 Summe der massgebenden Einkommen und Gewinne des Kantons gemäss den
 Abschnitten 2, 3, 5 und 6 und dem Steueraufkommen der direkten Bundessteuer des
 Kantons in den Bemessungsjahren.
@@ -484,6 +483,7 @@ Leistung des Bundes
 1 Der Bund leistet im ersten Jahr einer Vierjahresperiode den von der Bundesver-
 
 sammlung festgelegten Grundbeitrag an den Ressourcenausgleich.
+
 2 In den drei folgenden Jahren passt der Bundesrat die Leistung des Bundes jeweils
 
 gemäss der Veränderungsrate des Ressourcenpotenzials der Schweiz gegenüber dem
@@ -505,6 +505,7 @@ festgelegten Grundbeitrag der ressourcenstarken Kantone.
 censtarken Kantone jeweils gemäss der Veränderungsrate der Summe der Ressourcenpotenziale der im betreffenden Jahr ressourcenstarken Kantone gegenüber dem
 Vorjahr an. Vorbehalten bleiben die gesetzlichen Begrenzungen der Gesamtleistungen der ressourcenstarken Kantone auf mindestens zwei Drittel und höchstens
 80 Prozent der Leistungen des Bundes.
+
 3 Diese Anpassung wird auch im fünften und sechsten Jahr vorgenommen, wenn
 
 sich das Inkrafttreten eines neuen Bundesbeschlusses nach Artikel 5 Absatz 1 FiLaG
@@ -611,6 +612,7 @@ Lastenindizes und massgebende Sonderlasten
 1 Für jeden Teilindikator werden ein Lastenindex und die massgebenden Sonderlas-
 
 ten der Kantone berechnet.
+
 2 Der Lastenindex eines Kantons entspricht dem mit dem Faktor 100 multiplizierten
 
 Verhältnis zwischen dem Teilindikatorwert des Kantons und dem entsprechenden
@@ -629,8 +631,11 @@ gemäss Arealstatistik;
 c.30 für den Teilindikator Siedlungsstruktur: ständige Wohnbevölkerung mit
 Wohnsitz ausserhalb der Hauptsiedlungsgebiete des Kantons;
 d.31 für den Teilindikator geringe Bevölkerungsdichte: ständige Wohnbevölkerung des Kantons.
-5 Ist der Lastenindex eines Kantons kleiner als der Lastenindex der gesamten
+5 Ist
+
+der Lastenindex eines Kantons kleiner als der Lastenindex der gesamten
 Schweiz, so sind die massgebenden Sonderlasten des Kantons Null.
+
 6 …32
 
 27
@@ -669,7 +674,6 @@ Festlegung
 der gesamte Ausgleichsbetrag für den geografisch-topografischen Lastenausgleich
 dem von der Bundesversammlung festgelegten Grundbeitrag.
 2 In den drei folgenden Jahren passt der Bundesrat den Ausgleichsbetrag gemäss der
-
 Wachstumsrate des Landesindexes der Konsumentenpreise an.
 3 Diese Anpassung wird auch im fünften und sechsten Jahr vorgenommen, wenn
 
@@ -774,9 +778,7 @@ g.
 
 kantonale Wohngelder beziehungsweise Wohnkostenzuschüsse.36
 
-3 Weist eine Leistung der Sozialhilfe im weiteren Sinn einen im gesamtschweize-
-
-rischen Vergleich tiefen jährlichen Unterstützungsbetrag pro Kopf der Empfängerinnen und Empfänger auf, so wird die Anzahl der Empfängerinnen und Empfänger
+3 Weist eine Leistung der Sozialhilfe im weiteren Sinn einen im gesamtschweizerischen Vergleich tiefen jährlichen Unterstützungsbetrag pro Kopf der Empfängerinnen und Empfänger auf, so wird die Anzahl der Empfängerinnen und Empfänger
 dieser Leistung gewichtet. Die Finanzstatistik der bedarfsabhängigen Sozialleistungen gemäss Statistikerhebungsverordnung bildet die Datengrundlage für die Gewichtung.37
 4 Mehrfachbezüge werden einfach gezählt.38
 
@@ -810,9 +812,7 @@ Finanz- und Lastenausgleich. V
 613.21
 
 2 Der Lastenindex eines Kantons wird auf drei Kommastellen gerundet.
-3 Aus dem Lastenindex eines Kantons wird eine Masszahl für die Lasten pro Ein-
-
-wohnerin und Einwohner berechnet. Diese Masszahl entspricht der Differenz zwischen dem Lastenindex des Kantons und dem Lastenindex desjenigen Kantons mit
+3 Aus dem Lastenindex eines Kantons wird eine Masszahl für die Lasten pro Einwohnerin und Einwohner berechnet. Diese Masszahl entspricht der Differenz zwischen dem Lastenindex des Kantons und dem Lastenindex desjenigen Kantons mit
 dem tiefsten Indexwert.
 4 Die massgebenden Sonderlasten eines Kantons entsprechen der mit der ständigen
 
@@ -854,9 +854,7 @@ entspricht der ersten standardisierten Hauptkomponente der standardisierten Teil
 
 tenindizes seiner Gemeinden. Als Gewicht dient die ständige Wohnbevölkerung der
 Gemeinden. Der Lastenindex des Kantons wird auf drei Kommastellen gerundet.
-3 Aus dem Lastenindex eines Kantons wird eine Masszahl für die Lasten pro Ein-
-
-wohnerin und Einwohner des Kantons berechnet. Diese Masszahl entspricht der
+3 Aus dem Lastenindex eines Kantons wird eine Masszahl für die Lasten pro Einwohnerin und Einwohner des Kantons berechnet. Diese Masszahl entspricht der
 Differenz zwischen dem Lastenindex des Kantons und dem Lastenindex desjenigen
 Kantons mit dem tiefsten Indexwert.
 4 Die für einen Kanton massgebenden Sonderlasten der Kernstädte entsprechen der
@@ -885,8 +883,8 @@ Ausgleichsbetrag
 1 Im ersten Jahr einer Vierjahresperiode entspricht der gesamte Ausgleichsbetrag für
 
 den soziodemografischen Lastenausgleich dem von der Bundesversammlung festgelegten Grundbeitrag.
-2 In den drei folgenden Jahren passt der Bundesrat den Ausgleichsbetrag gemäss der
 
+2 In den drei folgenden Jahren passt der Bundesrat den Ausgleichsbetrag gemäss der
 Wachstumsrate des Landesindex der Konsumentenpreise an.
 3 Diese Anpassung wird auch im fünften und sechsten Jahr vorgenommen, wenn
 
@@ -914,6 +912,7 @@ Beiträge an die Kantone
 
 und der Kernstädte erhält, sind proportional zu seinem Anteil an der Summe der
 entsprechenden Sonderlasten aller Kantone.
+
 2 Die Beiträge an die Kantone sind in Anhang 15 aufgelistet.
 
 3. Titel: Qualitätssicherung
@@ -936,11 +935,10 @@ Finanz- und Lastenausgleich. V
 
 613.21
 
-3 Anschliessend
-
-übermittelt es die Daten der eidgenössischen Finanzverwaltung
+3 Anschliessend übermittelt es die Daten der eidgenössischen Finanzverwaltung
 (EFV) und erstattet Bericht über die Erhebung, Plausibilisierung und Überarbeitung
 der Daten.
+
 Art. 42
 
 Massnahmen bei ungenügender Datenqualität
@@ -961,6 +959,7 @@ Bei fehlenden oder nicht weiterverwertbaren Daten schätzt die EFV das Ressource
 
 dizes nimmt das Bundesamt für Statistik (BFS) in Zusammenarbeit mit der EFV
 Korrekturen oder Schätzungen vor.
+
 3 Die Erkenntnisse zur Datenqualität und die getroffenen Massnahmen werden dem
 
 betroffenen Kanton und der Konferenz der kantonalen Finanzdirektorinnen und
@@ -974,7 +973,6 @@ Nachträgliche Berichtigung von Ausgleichszahlungen
 
 Ausgleichszahlungen werden nachträglich berichtigt, wenn der Fehler bei
 einem Kanton pro Einwohnerin oder Einwohner mindestens 0,17 Prozent des durchschnittlichen Pro-Kopf-Ressourcenpotenzials der Schweiz entspricht (Erheblichkeitsgrenze).
-
 2 Für die Berechnung der Erheblichkeitsgrenze ist das Ressourcenpotenzial des vom
 
 Fehler betroffenen Referenzjahres massgebend.
@@ -1018,18 +1016,17 @@ c.
 je zwei Vertreterinnen oder Vertretern der ressourcenstarken und der ressourcenschwachen Kantone.
 
 3 Von den Vertreterinnen oder Vertretern der Kantone gemäss Absatz 2 Buchstabe c
-
 stammen mindestens eine Vertreterin oder ein Vertreter aus einem Kanton mit
 geografisch-topografischen Sonderlasten und einem Kanton mit soziodemografischen Sonderlasten.
-4 Die eidgenössische Finanzkontrolle ist mit einer Beobachterin oder einem Beob-
-
-achter in der Fachgruppe vertreten.
+4 Die eidgenössische Finanzkontrolle ist mit einer Beobachterin oder einem Beobachter in der Fachgruppe vertreten.
 5 Die Sekretärin oder der Sekretär der FDK nimmt als Beobachterin bzw. als Beob-
 
 achter Einsitz in die Fachgruppe.
+
 6 Die Fachgruppe wird von einer Vertreterin oder einem Vertreter der Kantone
 
 gemäss Absatz 2 Buchstabe c geleitet.
+
 7 Die EFV führt ihr Sekretariat.
 
 Art. 45
@@ -1052,7 +1049,6 @@ c.
 Korrekturen oder Schätzungen bei fehlerhaften, fehlenden oder nicht weiterverwertbaren Daten.
 
 2 Die Fachgruppe erstattet dem EFD und den Kantonen jährlich Bericht über ihre
-
 Tätigkeit.
 
 4. Titel: Wirksamkeitsbericht
@@ -1098,16 +1094,19 @@ die Notwendigkeit beziehungsweise Zweckmässigkeit einer Belastungsobergrenze de
 2 Er kann Empfehlungen für die Überprüfung der Bemessungsgrundlagen des Res-
 
 sourcen- und Lastenausgleichs enthalten.
+
 3 Er enthält zudem in einer gesonderten Darstellung Angaben über die Wirkungen
 
 der interkantonalen Zusammenarbeit mit Lastenausgleich gemäss Artikel 18 Absatz 3 in Verbindung mit Artikel 11 FiLaG.
+
 4 Der Wirksamkeitsbericht stützt sich bei der Beurteilung der Ziele insbesondere auf
 
 die Kriterien gemäss Anhang 17 ab und berücksichtigt anerkannte Standards der
 Evaluation.
-5 Er gibt allfällige abweichende Meinungen innerhalb der paritätischen Fachgruppe
 
+5 Er gibt allfällige abweichende Meinungen innerhalb der paritätischen Fachgruppe
 wieder.
+
 Art. 47
 
 Datengrundlagen
@@ -1129,7 +1128,6 @@ Sie äussert sich namentlich zur Auftragsvergabe an externe Gutachterinnen und
 Gutachter und zur Erarbeitung von Empfehlungen für den Ressourcen-, Lasten- und
 Härteausgleich.
 2 Die Kantone sorgen für eine ausgewogene Zusammensetzung ihrer Delegation in
-
 der Fachgruppe, insbesondere sind die verschiedenen Sprachgruppen, Stadt- und
 Landregionen sowie die ressourcenstarken und ressourcenschwachen Kantone
 angemessen zu berücksichtigen.
@@ -1214,6 +1212,7 @@ Globalbilanz
 
 der Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund
 und Kantonen (NFA).
+
 2 Die Globalbilanz der NFA zeigt die geschätzte finanzielle Nettobelastung oder
 
 Nettoentlastung des Bundes und der Kantone, die sich im Durchschnitt der Jahre
@@ -1252,7 +1251,6 @@ dem Grenzwert (Anhang 18). Die restlichen Kantone erhalten keinen Beitrag.
 
 um jährlich fünf Prozent des Anfangsbetrags.
 5 Ein Kanton verliert seinen Anspruch auf den Härteausgleich ab dem Referenzjahr,
-
 in welchem sein Ressourcenindex auf über 100 Punkte steigt. Die Gesamtsumme
 des Härteausgleichs reduziert sich entsprechend.
 
@@ -1313,12 +1311,21 @@ Anhang 148
 
 Ressourcenpotenzial und standardisierter Steuerertrag
 1. Ressourcenpotenzial
-Kantonswerte für das Referenzjahr 2017
+Kantonswerte für das Referenzjahr 2018
 Kanton
 
-RessourcenMittlere ständige und
-potenzial 2017 nichtständige Wohnbevöl(in 1000 Fr.) kerung (Mittelwert 2011–
-2013)
+Ressourcenpotenzial 2018
+(in 1000 Fr.)
+
+Mittlere ständige und
+nichtständige Wohnbevölkerung (Mittelwert
+2012–2014)
+
+Ressourcenpotenzial pro
+Kopf 2018
+(in Fr.)
+
+Ressourcenindex 2018
 
 Zürich
 Bern
@@ -1346,121 +1353,116 @@ Wallis
 Neuenburg
 Genf
 
-55 018 610
-23 974 937
-10 868 136
-770 708
-8 278 397
-1 167 963
-2 045 737
-912 227
-10 008 775
-7 371 521
-6 290 441
-9 006 663
-8 639 247
-2 416 896
-1 469 458
-434 611
-12 538 657
-5 394 920
-17 658 806
-6 569 142
-10 678 191
-24 246 416
-7 090 323
-5 498 963
-21 472 737
+56 708 054
+24 898 074
+11 537 456
+813 674
+8 621 432
+1 239 751
+2 213 982
+940 719
+9 572 876
+7 771 684
+6 449 333
+9 458 189
+8 883 519
+2 426 578
+1 518 895
+444 900
+12 861 746
+5 562 262
+17 896 771
+6 780 948
+11 117 136
+24 697 059
+7 321 720
+5 494 471
+22 672 980
+
+1 430 939
+1 004 930
+391 300
+36 220
+151 974
+36 739
+42 054
+40 108
+118 958
+296 596
+262 250
+191 715
+279 282
+79 136
+53 859
+15 838
+492 934
+202 875
+636 686
+260 478
+346 333
+752 043
+332 645
+176 864
+470 812
+
+39 630
+24 776
+29 485
+22 465
+56 730
+33 745
+52 647
+23 455
+80 473
+26 203
+24 592
+49 335
+31 808
+30 663
+28 201
+28 090
+26 092
+27 417
+28 109
+26 033
+32 100
+32 840
+22 011
+31 066
+48 157
+
+120.2
+75.2
+89.5
+68.2
+172.1
+102.4
+159.7
+71.2
+244.1
+79.5
+74.6
+149.7
+96.5
+93.0
+85.6
+85.2
+79.2
+83.2
+85.3
+79.0
+97.4
+99.6
+66.8
+94.3
+146.1
 
 48
 
-1 412 647
-997 236
-386 801
-35 990
-150 311
-36 436
-41 748
-39 846
-117 175
-290 342
-259 971
-190 127
-277 606
-78 322
-53 614
-15 792
-488 488
-202 118
-627 599
-256 522
-341 906
-739 462
-327 592
-175 314
-466 127
-
-Ressourcenpotenzial pro
-Kopf 2017
-(in Fr.)
-
-Ressourcenindex 2017
-
-38 947
-24 041
-28 097
-21 414
-55 075
-32 055
-49 002
-22 894
-85 417
-25 389
-24 197
-47 372
-31 121
-30 858
-27 408
-27 522
-25 668
-26 692
-28 137
-25 609
-31 231
-32 789
-21 644
-31 366
-46 066
-
-120.4
-74.3
-86.9
-66.2
-170.3
-99.1
-151.5
-70.8
-264.1
-78.5
-74.8
-146.5
-96.2
-95.4
-84.7
-85.1
-79.4
-82.5
-87.0
-79.2
-96.6
-101.4
-66.9
-97.0
-142.4
-
 Fassung gemäss Ziff. I 1 der V vom 5. Nov. 2014 (AS 2014 3825). Bereinigt gemäss
-Ziff. II Abs. 2 der V vom 4. Nov. 2015 (AS 2015 4753) und gemäss Ziff. I 2 der V vom
-2. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3819).
+Ziff. II Abs. 2 der V vom 4. Nov. 2015 (AS 2015 4753), gemäss Ziff. I 2 der V vom
+2. Nov. 2016 (AS 2016 3819) und vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6287).
 
 21
 
@@ -1468,34 +1470,38 @@ Ziff. II Abs. 2 der V vom 4. Nov. 2015 (AS 2015 4753) und gemäss Ziff. I 2 der 
 
 Finanzausgleich
 
-Ressourcenpotenzial pro
-Kopf 2017
-(in Fr.)
-
-Ressourcenindex 2017
-
-71 164
-
-21 065
-
-65.1
-
-8 080 253
-
-32 341
-
-100.0
-
 Kanton
 
-RessourcenMittlere ständige und
-potenzial 2017 nichtständige Wohnbevöl(in 1000 Fr.) kerung (Mittelwert 2011–
-2013)
+Ressourcenpotenzial 2018
+(in 1000 Fr.)
+
+Mittlere ständige und
+nichtständige Wohnbevölkerung (Mittelwert
+2012–2014)
+
+Ressourcenpotenzial pro
+Kopf 2018
+(in Fr.)
+
+Ressourcenindex 2018
 
 Jura
 
-1 499 058
-261 321 540
+1 559 633
+
+71 776
+
+21 729
+
+65.9
+
+269 463 841
+
+8 175 340
+
+32 961
+
+100.0
 
 Total Kantone
 
@@ -1507,8 +1513,8 @@ Fiskalertrag der Kantone und Gemeinden abzüglich der Debitorenverluste und
 zuzüglich des Kantonsanteils am Ertrag der direkten Bundessteuer (17 %).
 Der standardisierte Steuersatz ist für alle Kantone gleich hoch und basiert auf dem
 Ressourcenpotenzial und den Steuereinnahmen der Gesamtheit der Kantone.
-Wert des standardisierten Steuersatzes für das Referenzjahr 2017
-Standardisierter Steuersatz für das Referenzjahr 2017 = 26,6 %
+Wert des standardisierten Steuersatzes für das Referenzjahr 2018
+Standardisierter Steuersatz für das Referenzjahr 2018 = 26,3 %
 
 22
 
@@ -1520,12 +1526,12 @@ Anhang 249
 (Art. 7)
 
 Massgebendes Einkommen der natürlichen Personen
-Kantonswerte für das Referenzjahr 2017
-(Bemessungsjahre 2011, 2012 und 2013)
+Kantonswerte für das Referenzjahr 2018
+(Bemessungsjahre 2012, 2013 und 2014)
 Kanton
 
 Massgebendes Einkommen der natürlichen
-Personen 2017 (in 1000 Fr.)
+Personen 2018 (in 1000 Fr.)
 
 Zürich
 Bern
@@ -1554,41 +1560,41 @@ Neuenburg
 Genf
 Jura
 
-35 666 488
-15 847 953
-6 696 540
-468 042
-5 569 046
-726 515
-1 190 808
-576 951
-5 382 806
-4 684 437
-4 500 189
-4 569 002
-6 377 217
-1 266 616
-921 578
-278 887
-7 546 017
-3 291 824
-11 821 450
-4 294 223
-6 332 194
-15 717 630
-4 723 374
-2 731 291
-11 900 787
-908 264
+35 825 414
+16 172 049
+6 878 007
+488 746
+5 676 885
+753 796
+1 280 854
+590 542
+4 717 949
+4 800 964
+4 591 088
+4 716 572
+6 529 820
+1 301 685
+935 578
+284 697
+7 683 891
+3 337 072
+12 052 504
+4 435 820
+6 500 794
+16 131 759
+4 823 338
+2 781 656
+12 775 344
+930 907
 
 Total Kantone
 
-163 990 129
+166 997 732
 
 49
 
-Fassung gemäss Ziff. I 1 der V vom 2. Nov. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3819).
+Fassung gemäss Ziff. I 1 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6287).
 
 23
 
@@ -1664,7 +1670,8 @@ Anteil der an Italien zurückerstatteten Bruttosteuereinnahmen von begrenzt best
 24
 
 Fassung gemäss Ziff. II der V vom 16. Nov. 2011 (AS 2011 5823). Bereinigt gemäss
-Ziff. I 2 der V vom 2. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3819).
+Ziff. I 2 der V vom 2. Nov. 2016 (AS 2016 3819) und vom 15. Nov. 2017, in Kraft seit
+1. Jan. 2018 (AS 2017 6287).
 
 Finanz- und Lastenausgleich. V
 
@@ -1708,14 +1715,14 @@ Grenzgängerinnen und Grenzgänger aus Österreich:
 
 γ · δ ·BQB
 
-1  TC     BQC
+(1 − TC) ⋅ γ ⋅ δ ⋅ BQC
 (4)
 
 Massgebendes quellenbesteuertes Einkommen der begrenzt besteuerten
 Grenzgängerinnen und Grenzgänger aus Deutschland:
 
 TD
-   BQD
+⋅ δ ⋅ BQD
 SSTV
 (5)
 
@@ -1723,18 +1730,18 @@ Massgebendes quellenbesteuertes Einkommen der begrenzt besteuerten
 Grenzgängerinnen und Grenzgänger aus Frankreich mit Besteuerung durch
 den Kanton Genf:
 
-    BQE 
+γ ⋅ δ ⋅ BQE −
 (6)
 
 TE
-   BQE
+⋅ δ ⋅ BQE
 SSTV
 
 Massgebendes quellenbesteuertes Einkommen der begrenzt besteuerten
 Grenzgängerinnen und Grenzgänger aus Frankreich mit Besteuerung durch
 Frankreich:
 TF
-   BQF
+⋅ δ ⋅ BQF
 SSTV
 
 (7)
@@ -1742,21 +1749,21 @@ SSTV
 Massgebendes quellenbesteuertes Einkommen der begrenzt besteuerten
 Grenzgängerinnen und Grenzgänger aus Italien:
 
-1  TG     BQG
+(1 − TG)⋅ γ ⋅ δ ⋅ BQG
 25
 
 613.21
 
 Finanzausgleich
 
-3. Parameterwerte für das Referenzjahr 2017
+3. Parameterwerte für das Referenzjahr 2018
 Parameter
 
 Wert
 
-γ2011
 γ2012
 γ2013
+γ2014
 δ
 SSTV
 TC
@@ -1765,11 +1772,11 @@ TE
 TF
 TG
 
-0.365
-0.351
-0.353
+0.352
+0.354
+0.361
 0.75
-0.267
+0.266
 0.125
 0.045
 0.035
@@ -1782,18 +1789,18 @@ Einkommen der gebietsansässigen Ausländerinnen und Ausländer und der ausländ
 vollständig besteuerten Grenzgängerinnen und Grenzgänger (BQB) sowie dem
 Einkommen der begrenzt besteuerten Grenzgängerinnen und Grenzgänger (BQC,
 BQD, BQE, BQF und BQG).
-Erfasst werden die entsprechenden Bruttoeinkommen. Mit dem Faktor  werden
+Erfasst werden die entsprechenden Bruttoeinkommen. Mit dem Faktor γ werden
 die Bruttoeinkommen in eine mit dem steuerbaren Einkommen vergleichbare Grösse umgerechnet. Bei den gebietsansässigen Ausländerinnen und Ausländern und den
 ausländischen Verwaltungsrätinnen und Verwaltungsräten ist zur Bestimmung des
-massgebenden Einkommens lediglich eine Multiplikation der entsprechenden Bruttoeinkommen mit dem Faktor  erforderlich [Berechnungsformel (1)].
-Zusätzlich zum Faktor  werden die Bruttolöhne der Grenzgängerinnen und Grenzgänger neu mit dem Faktor δ, der 0,75 beträgt, gewichtet. Damit fliessen die mit
+massgebenden Einkommens lediglich eine Multiplikation der entsprechenden Bruttoeinkommen mit dem Faktor γ erforderlich [Berechnungsformel (1)].
+Zusätzlich zum Faktor γ werden die Bruttolöhne der Grenzgängerinnen und Grenzgänger neu mit dem Faktor δ, der 0,75 beträgt, gewichtet. Damit fliessen die mit
 dem Faktor δ gewichteten Bruttolöhne der Grenzgängerinnen und Grenzgänger nur
 zu 75 Prozent in die Berechnung der massgebenden quellenbesteuerten Einkommen
 ein. Dies gilt für sämtliche Grenzgänger-Kategorien.
 –
 
 Formel (2), vollständig besteuerte Grenzgängerinnen und Grenzgänger: Das
-massgebende steuerbare Einkommen beträgt γ  δ . BQB.
+massgebende steuerbare Einkommen beträgt γ ⋅ δ . BQB.
 
 Mit den Berechnungsformeln (3)–(7) werden die begrenzt besteuerten Grenzgängereinkommen auf der Basis der entsprechenden Doppelbesteuerungsabkommen mit
 Österreich, Deutschland, Frankreich und Italien umgerechnet.
@@ -1802,26 +1809,25 @@ Mit den Berechnungsformeln (3)–(7) werden die begrenzt besteuerten Grenzgänge
 26
 
 Formel (3), Grenzgängerinnen und Grenzgänger aus Österreich: Die Bruttoeinkommen werden in der Schweiz besteuert und davon Österreich ein
-Fiskalausgleich in der Höhe von 12,5 Prozent ihres Steueraufkommens ge-
+Fiskalausgleich in der Höhe von 12,5 Prozent ihres Steueraufkommens geleistet. Das massgebende steuerbare Einkommen, γ ⋅ δ . BQC, wird um den
+Österreich zustehenden Anteil, TC, korrigiert.
 
 613.21
 
 Finanz- und Lastenausgleich. V
 
-leistet. Das massgebende steuerbare Einkommen, γ  δ . BQC, wird um den
-Österreich zustehenden Anteil, TC, korrigiert.
 –
 
 Formel (4), Grenzgängerinnen und Grenzgänger aus Deutschland: Die
 Bruttoeinkommen der Grenzgängerinnen und Grenzgänger werden zu einem
-Satz von maximal 4,5 Prozent besteuert. Der in der Schweiz steuerbare Einkommensanteil wird durch Division des Steuerertrags, TD  δ . BQD, mit
+Satz von maximal 4,5 Prozent besteuert. Der in der Schweiz steuerbare Einkommensanteil wird durch Division des Steuerertrags, TD ⋅ δ . BQD, mit
 dem standardisierten Steuersatz des Vorjahres, SSTV, ermittelt.
 
 –
 
 Formel (5), Grenzgängerinnen und Grenzgänger aus Frankreich in Genf:
-Die Besteuerung erfolgt in der Schweiz mit einer Rückerstattung an Frankreich von 3,5 Prozent der Bruttolohnsumme. Vom massgebenden steuerbaren Einkommen bei vollständiger Besteuerung durch Genf, γ  δ . BQE, wird
-der Anteil abgezogen, der Frankreich abzuliefern ist. Dieser Anteil wird berechnet, indem die an Frankreich abzuliefernde Steuer, TE  δ . BQE, durch
+Die Besteuerung erfolgt in der Schweiz mit einer Rückerstattung an Frankreich von 3,5 Prozent der Bruttolohnsumme. Vom massgebenden steuerbaren Einkommen bei vollständiger Besteuerung durch Genf, γ ⋅ δ . BQE, wird
+der Anteil abgezogen, der Frankreich abzuliefern ist. Dieser Anteil wird berechnet, indem die an Frankreich abzuliefernde Steuer, TE ⋅ δ . BQE, durch
 Division mit dem standardisierten Steuersatz des Vorjahres, SSTV, auf das
 steuerbare Einkommen hochgerechnet wird.
 
@@ -1829,17 +1835,17 @@ steuerbare Einkommen hochgerechnet wird.
 
 Formel (6), Grenzgängerinnen und Grenzgänger aus Frankreich (ohne
 Grenzgängerinnen und Grenzgänger aus Frankreich in Genf): Die Besteuerung erfolgt durch Frankreich, die Schweiz erhält maximal 4,5 Prozent des
-Bruttoeinkommens. Der in der Schweiz steuerlich ausgeschöpfte Einkommensanteil wird durch Division des Steuerertrags, TF  δ . BQF, mit dem
+Bruttoeinkommens. Der in der Schweiz steuerlich ausgeschöpfte Einkommensanteil wird durch Division des Steuerertrags, TF ⋅ δ . BQF, mit dem
 standardisierten Steuersatz des Vorjahres, SSTV, ermittelt.
 
 –
 
 Formel (7), Grenzgängerinnen und Grenzgänger aus Italien: Rückvergütung von 40 Prozent der Steuereinnahmen an Italien. Das massgebende
-steuerbare Einkommen, γ  δ . BQG, wird um den Italien zustehenden Anteil,
+steuerbare Einkommen, γ ⋅ δ . BQG, wird um den Italien zustehenden Anteil,
 TG, korrigiert.
 
-5. Kantonswerte für das Referenzjahr 2017
-(Bemessungsjahre 2011, 2012 und 2013)
+5. Kantonswerte für das Referenzjahr 2018
+(Bemessungsjahre 2012, 2013 und 2014)
 Kanton
 
 Zürich
@@ -1854,23 +1860,26 @@ Zug
 Freiburg
 Solothurn
 Basel-Stadt
+Basel-Landschaft
+Schaffhausen
 
 Massgebende quellenbesteuerte Einkommen
-2017 (in 1000 Fr.)
+2018 (in 1000 Fr.)
 
-1 938 970
-626 407
-264 194
-28 032
-131 002
-31 000
-30 266
-46 141
-224 901
-229 481
-156 194
-678 181
-
+2 024 686
+657 777
+269 362
+29 558
+136 439
+32 496
+33 065
+47 310
+218 651
+238 011
+157 008
+689 738
+380 956
+160 001
 27
 
 613.21
@@ -1880,10 +1889,8 @@ Kanton
 Finanzausgleich
 
 Massgebende quellenbesteuerte Einkommen
-2017 (in 1000 Fr.)
+2018 (in 1000 Fr.)
 
-Basel-Landschaft
-Schaffhausen
 Appenzell A.Rh.
 Appenzell I.Rh.
 St. Gallen
@@ -1897,24 +1904,22 @@ Neuenburg
 Genf
 Jura
 
-370 367
-157 972
-39 891
-8 535
-500 891
-373 984
-576 612
-273 084
-856 627
-1 246 423
-398 415
-246 572
-2 391 782
-87 999
+39 449
+9 008
+522 613
+385 946
+609 291
+280 975
+904 882
+1 299 814
+411 106
+263 693
+2 388 126
+95 211
 
 Total Kantone
 
-11 913 923
+12 285 169
 
 28
 
@@ -1926,10 +1931,13 @@ Anhang 451
 (Art. 13 und 14)
 
 Massgebendes Vermögen der natürlichen Personen
-Kantonswerte für das Referenzjahr 2017
-(Bemessungsjahre 2011, 2012 und 2013)
+Kantonswerte für das Referenzjahr 2018
+(Bemessungsjahre 2012, 2013 und 2014)
 Faktor α = 1,5 %
 Kanton
+
+Massgebendes Vermögen der natürlichen
+Personen 2018 (in 1000 Fr.)
 
 Zürich
 Bern
@@ -1957,70 +1965,61 @@ Wallis
 Neuenburg
 Genf
 Jura
+
+5 743 768
+2 316 474
+1 120 580
+92 056
+1 473 799
+160 398
+415 399
+104 616
+871 842
+424 216
+357 221
+810 352
+606 530
+187 391
+197 893
+66 027
+1 418 148
+828 759
+1 611 469
+733 142
+835 288
+1 951 701
+674 945
+260 275
+1 590 340
+99 901
+
+Total Kantone
+
+24 952 532
+
 51
 
-Massgebendes Vermögen der natürlichen
-Personen 2017 (in 1000 Fr.)
-
-5 497 836
-2 245 083
-1 033 669
-87 597
-1 360 812
-137 676
-387 595
-99 329
-827 174
-401 489
-338 612
-741 705
-567 942
-176 943
-186 521
-62 484
-1 339 116
-785 805
-1 533 585
-686 661
-788 306
-1 848 597
-635 929
-247 202
-1 439 046
-93 285
-
-Fassung gemäss Ziff. I 1 der V vom 2. Nov. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3819).
+Fassung gemäss Ziff. I 1 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6287).
 
 29
 
 613.21
 
-Kanton
-
-Total Kantone
-
-30
-
 Finanzausgleich
-
-Massgebendes Vermögen der natürlichen
-Personen 2017 (in 1000 Fr.)
-
-23 550 000
-
-613.21
-
-Finanz- und Lastenausgleich. V
 
 Anhang 552
 (Art. 16)
 
 Massgebende Gewinne der juristischen Personen
 ohne besonderen Steuerstatus
-Kantonswerte für das Referenzjahr 2017
-(Bemessungsjahre 2011, 2012 und 2013)
+Kantonswerte für das Referenzjahr 2018
+(Bemessungsjahre 2012, 2013 und 2014)
 Kanton
+
+Massgebende Gewinne der juristischen
+Personen ohne besonderen Steuerstatus 2018
+(in 1000 Fr.)
 
 Zürich
 Bern
@@ -2049,59 +2048,43 @@ Neuenburg
 Genf
 Jura
 
-52
-
-Massgebende Gewinne der juristischen
-Personen ohne besonderen Steuerstatus 2017
-(in 1000 Fr.)
-
-11 604 651
-5 363 409
-2 736 303
-187 217
-1 121 444
-264 490
-417 420
-161 732
-2 295 696
-1 686 955
-1 261 150
-1 521 077
-1 198 230
-543 416
-322 615
-78 390
-2 924 413
-825 679
-3 695 411
-1 289 230
-2 486 361
-3 586 217
-1 232 345
-878 742
-4 492 878
-386 662
-
-Fassung gemäss Ziff. I 1 der V vom 2. Nov. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3819).
-
-31
-
-613.21
-
-Kanton
+12 756 339
+5 913 424
+3 146 213
+203 888
+1 224 348
+281 804
+456 789
+168 320
+2 491 675
+1 901 788
+1 303 690
+1 612 364
+1 233 036
+433 673
+341 402
+82 548
+2 979 490
+874 313
+3 614 290
+1 292 182
+2 623 319
+3 600 925
+1 269 283
+911 777
+4 737 104
+406 339
 
 Total Kantone
 
-32
+55 860 323
 
-Finanzausgleich
+52
 
-Massgebende Gewinne der juristischen
-Personen ohne besonderen Steuerstatus 2017
-(in 1000 Fr.)
+30
 
-52 562 135
+Fassung gemäss Ziff. I 1 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6287).
 
 Finanz- und Lastenausgleich. V
 
@@ -2136,17 +2119,17 @@ SST2015 Standardisierter Steuersatz für das Referenzjahr 2015
 2. Berechnung der Zuschlagsfaktoren
 Die Zuschlagsfaktoren gemäss Artikel 20 Absatz 2 werden gemäss folgender Formel
 berechnet:
-
+π⋅
 
-
+(
 
-
+)
 
 TDBG
- 1     1   
+⋅ 1 − β ∗ ⋅ (1 − ϖ )
 SST2015
 
-3. Parameterwerte für die Referenzjahre 20162019
+3. Parameterwerte für die Referenzjahre 2016−2019
 Parameter
 
 Wert
@@ -2166,17 +2149,18 @@ SST2015
 54
 
 Fassung gemäss Ziff. II der V vom 16. Nov. 2011 (AS 2011 5823). Bereinigt gemäss
-Ziff. II Abs. 2 der V vom 4. Nov. 2015 (AS 2015 4753) und gemäss Ziff. I 2 der V vom
-2. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3819).
+Ziff. II Abs. 2 der V vom 4. Nov. 2015 (AS 2015 4753), gemäss Ziff. I 2 der V vom
+2. Nov. 2016 (AS 2016 3819) und vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6287).
 SR 642.11
 
-33
+31
 
 613.21
 
 Finanzausgleich
 
-4. Faktoren Beta für die Referenzjahre 20162019
+4. Faktoren Beta für die Referenzjahre 2016−2019
 Basisfaktor β*
 
 Zuschlagsfaktor
@@ -2209,26 +2193,26 @@ gemischte Gesellschaften
 
 5. Kommentar zur Berechnung der Zuschlagsfaktoren
 Die Faktoren Beta berechnen sich aus einem Basisfaktor β* und einem Zuschlagsfaktor. Der Zuschlagsfaktor berechnet sich wie folgt: In einem ersten Schritt wird
-der Gewinnsteuersatz der direkten Bundessteuer, TDBG, mit dem Kantonsanteil, ,
+der Gewinnsteuersatz der direkten Bundessteuer, TDBG, mit dem Kantonsanteil, π,
 multipliziert (TDBG · π). Anschliessend erfolgt eine Korrektur um den Teil, der
-bereits im Basisfaktor enthalten ist (1–β*). Mit einer weiteren Korrektur (1–) wird
+bereits im Basisfaktor enthalten ist (1–β*). Mit einer weiteren Korrektur (1–ϖ) wird
 dem Umstand Rechnung getragen, dass der Kantonsanteil an der direkten Bundessteuer zumindest teilweise einer Bezugsprovision an die Kantone gleichkommt. In
 einem letzten Schritt wird dieser bereinigte Steuersatz durch die Division mit dem
 standardisierten Steuersatz des Jahres 2015, SST2015, auf einen auf die Gewinne
 anwendbaren Faktor hochgerechnet.
 
-34
+32
 
 613.21
 
 Finanz- und Lastenausgleich. V
 
-6. Kantonswerte für das Referenzjahr 2017
-(Bemessungsjahre 2011, 2012 und 2013)
+6. Kantonswerte für das Referenzjahr 2018
+(Bemessungsjahre 2012, 2013 und 2014)
 Kanton
 
 Massgebende Gewinne der juristischen
-Personen mit besonderem Steuerstatus 2017
+Personen mit besonderem Steuerstatus 2018
 (in 1000 Fr.)
 
 Zürich
@@ -2258,38 +2242,38 @@ Neuenburg
 Genf
 Jura
 
-492 175
-81 171
-110 543
-884
-99 685
-8 304
-19 803
-22 786
-1 273 922
-409 666
-13 427
-1 519 504
-161 293
-261 414
-7 145
-5 899
-221 955
-27 153
-31 477
-16 694
-138 908
-1 868 959
-11 285
-1 328 161
-1 176 065
-10 150
+538 905
+123 137
+103 879
+843
+115 323
+11 782
+23 958
+25 677
+1 260 540
+457 933
+31 596
+1 645 698
+153 988
+328 927
+10 638
+2 360
+236 298
+25 115
+35 695
+22 518
+168 103
+1 720 852
+9 628
+1 218 126
+1 113 613
+10 974
 
 Total Kantone
 
-9 318 427
+9 396 106
 
-35
+33
 
 613.21
 
@@ -2299,10 +2283,13 @@ Anhang 755
 (Art. 21)
 
 Massgebende Steuerrepartitionen der direkten Bundessteuer
-Massgebende Steuerrepartitionen der direkten Bundessteuer
-Kantonswerte für das Referenzjahr 2017
-(Bemessungsjahre 2011, 2012 und 2013)
+Kantonswerte für das Referenzjahr 2018
+(Bemessungsjahre 2012, 2013 und 2014)
 Kanton
+
+Massgebende Steuerrepartitionen
+der direkten Bundessteuer 2018
+(in 1000 Fr.)
 
 Zürich
 Bern
@@ -2329,66 +2316,49 @@ Waadt
 Wallis
 Neuenburg
 Genf
+Jura
+
+–181 058
+–284 786
+19 416
+–1 416
+–5 362
+–525
+3 917
+4 254
+12 220
+–51 228
+8 730
+–16 535
+–20 811
+14 900
+–6 065
+259
+21 305
+111 056
+–26 477
+16 311
+84 750
+–7 991
+133 419
+58 943
+68 452
+16 301
+
+Total Kantone
+
+–28 020
+
 55
 
-36
+34
 
-Massgebende Steuerrepartitionen
-der direkten Bundessteuer 2017
-(in 1000 Fr.)
-
-–181 510
-–189 084
-26 887
-–1 065
-–3 592
-–21
-–155
-5 287
-4 275
-–40 507
-20 871
-–22 806
-–35 802
-10 535
-–8 293
-415
-6 264
-90 474
-272
-9 250
-75 795
-–21 409
-88 974
-66 994
-72 180
-
-Fassung gemäss Ziff. I 1 der V vom 2. Nov. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3819).
+Fassung gemäss Ziff. I 1 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6287).
 
 613.21
 
 Finanz- und Lastenausgleich. V
-
-Kanton
-
-Massgebende Steuerrepartitionen
-der direkten Bundessteuer 2017
-(in 1000 Fr.)
-
-Jura
-
-12 699
-
-Total Kantone
-
-–13 073
-
-37
-
-613.21
-
-Finanzausgleich
 
 Anhang 856
 (Art. 25)
@@ -2418,20 +2388,20 @@ Anzahl ressourcenstarke Kantone
 
 2. Berechnung
 Der Beitrag eines ressourcenstarken Kantons q berechnet sich wie folgt:
-Aq 
+Aq =
 
 A
 n
 
- RIq  100 eq 
+ [(RIq − 100)⋅ eq ]
 
-
+(
 
-
+)
 
- RI q  100  e q
+⋅ RI q − 100 ⋅ e q
 
-q 1
+q =1
 
 3. Kommentar zur Berechnung
 Zur Festlegung des Beitrags eines ressourcenstarken Kantons q wird sein
@@ -2439,51 +2409,50 @@ Zur Festlegung des Beitrags eines ressourcenstarken Kantons q wird sein
 und nichtständigen Wohnbevölkerung, eq, multipliziert. Dieser Wert wird anschliessend in Beziehung gesetzt zur Summe der Werte aller n ressourcenstarken Kantone,
 n
 
- RI  100 e 
+ [(RI − 100)⋅ e ]
 q
 
 q
 
-q 1
+q =1
 
 Daraus ergibt sich sein Anteil am gesamten Beitrag der ressourcenstarken Kantone,
 A.
 
-4. Einzahlung für das Jahr 2017
+4. Einzahlung für das Jahr 2018
 Kanton
 
 Zürich
 Bern
 56
 
-38
-
 Ressourcenindex
-2017
+2018
 
-Beiträge 2017
-in Franken
+Beiträge 2018 in Franken
 
-120.4
-74.3
+120.2
+75.2
 
-510 014 704
+525 847 071
 0
 
-Bereinigt gemäss Ziff. II Abs. 2 der V vom 4. Nov. 2015 (AS 2015 4753) und gemäss
-Ziff. I 2 der V vom 2. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3819).
+Bereinigt gemäss Ziff. II Abs. 2 der V vom 4. Nov. 2015 (AS 2015 4753), gemäss
+Ziff. I 2 der V vom 2. Nov. 2016 (AS 2016 3819) und vom 15. Nov. 2017, in Kraft seit
+1. Jan. 2018 (AS 2017 6287).
+
+35
 
 613.21
 
-Finanz- und Lastenausgleich. V
-
 Kanton
 
-Ressourcenindex
-2017
+Finanzausgleich
 
-Beiträge 2017
-in Franken
+Ressourcenindex
+2018
+
+Beiträge 2018 in Franken
 
 Luzern
 Uri
@@ -2510,43 +2479,41 @@ Neuenburg
 Genf
 Jura
 
-86.9
-66.2
-170.3
-99.1
-151.5
-70.8
-264.1
-78.5
-74.8
-146.5
-96.2
-95.4
-84.7
-85.1
-79.4
-82.5
-87.0
+89.5
+68.2
+172.1
+102.4
+159.7
+71.2
+244.1
+79.5
+74.6
+149.7
+96.5
+93.0
+85.6
+85.2
 79.2
-96.6
-101.4
-66.9
-97.0
-142.4
-65.1
+83.2
+85.3
+79.0
+97.4
+99.6
+66.8
+94.3
+146.1
+65.9
 
 0
 0
-186 748 562
+199 037 438
+1 587 890
+45 615 981
 0
-38 012 547
-0
-339 876 467
-0
-0
-156 177 675
+311 423 696
 0
 0
+172 968 585
 0
 0
 0
@@ -2554,23 +2521,25 @@ Jura
 0
 0
 0
-18 125 385
 0
 0
-349 636 226
+0
+0
+0
+394 228 249
 0
 
 Total Kantone
 
 100.0
 
-1 598 591 567
+1 650 708 910
 
-39
+36
 
 613.21
 
-Finanzausgleich
+Finanz- und Lastenausgleich. V
 
 Anhang 957
 (Art. 26)
@@ -2617,28 +2586,28 @@ der Schweiz in den Bemessungsjahren
 
 2. Berechnung
 Der Beitrag an einen ressourcenschwachen Kanton r berechnet sich wie folgt:
-Br 
+Br =
 
 B
 
- 100  RI   e 
+ [(100 − RI ) ⋅ e ]
 m
 
 r
 
-1 p
+1+ p
 
- 100  RI r 1p  e r
+⋅ (100 − RI r )1+ p ⋅ e r
 
 r
 
-r 1
+r =1
 
 Der Wert des Parameters p wird so festgelegt, dass folgende Gleichung gilt:
 
-
+[
 
-
+]
 
 1
 
@@ -2646,22 +2615,22 @@ m
 
 p
 
-100  RI r 1p  e r 
- SSE CH r 1
+(100 − RI r )1+p ⋅ e r 
+ SSE CH r =1
 
-
+⋅
 
-  100  RI min
-
-
+ = 100 − RI min
+(
+)
 e
 1
-
 p
-
 B
-
 100
++
+⋅
+⋅
  CH
 
 
@@ -2669,33 +2638,33 @@ B
 
 
 
+3. Kommentar zur Berechnung
+Zur Festlegung des Beitrags an einen ressourcenschwachen Kanton r wird die Differenz seines Ressourcenindex zum Schweizer Durchschnitt von 100 Punkten, 100RIr, mit einem Faktor, 1+p, potenziert. Dabei repräsentiert der Parameter p die
 57
 
-40
-
 Bereinigt gemäss Ziff. III der V vom 16. Nov. 2011 (AS 2011 5823) und Ziff. II Abs. 2
-der V vom 4. Nov. 2015 (AS 2015 4753) und gemäss Ziff. I 2 der V vom 2. Nov. 2016, in
-Kraft seit 1. Jan. 2017 (AS 2016 3819).
+der V vom 4. Nov. 2015 (AS 2015 4753), gemäss Ziff. I 2 der V vom 2. Nov. 2016
+(AS 2016 3819) und vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6287).
+
+37
 
 613.21
 
-Finanz- und Lastenausgleich. V
+Finanzausgleich
 
-3. Kommentar zur Berechnung
-Zur Festlegung des Beitrags an einen ressourcenschwachen Kanton r wird die Differenz seines Ressourcenindex zum Schweizer Durchschnitt von 100 Punkten, 100RIr, mit einem Faktor, 1+p, potenziert. Dabei repräsentiert der Parameter p die
 Stärke der Progression. Anschliessend wird der Term mit der mittleren ständigen
 und nichtständigen Wohnbevölkerung des Kantons, er, multipliziert und in Beziehung gesetzt zur entsprechenden Summe aller ressourcenschwachen Kantone,
 
- 100  RI   e 
+ [(100 − RI ) ⋅ e ]
 m
 
 r
 
-1 p
+1+ p
 
 r
 
-r 1
+r =1
 
 Daraus ergibt sich sein Anteil am gesamten Beitrag an die ressourcenschwachen
 Kantone, B.
@@ -2705,7 +2674,7 @@ muss aber gleichzeitig auch so festgelegt werden, dass mit dem Ressourcenausglei
 die Rangfolge der Kantone bezüglich ihres standardisierten Steuerertrags pro Einwohner nicht verändert wird. Diese Voraussetzungen sind dann erreicht, wenn die
 Gleichung erfüllt ist. Die Festlegung des Parameters p erfolgt mittels eines Iterationsverfahrens.
 
-4. Auszahlung für das Jahr 2017
+4. Auszahlung für das Jahr 2018
 Kanton
 
 Zürich
@@ -2723,100 +2692,116 @@ Basel-Stadt
 Basel-Landschaft
 Schaffhausen
 Appenzell A.Rh.
-
-Ressourcenindex 2017
-
-120.4
-74.3
-86.9
-66.2
-170.3
-99.1
-151.5
-70.8
-264.1
-78.5
-74.8
-146.5
-96.2
-95.4
-84.7
-
-Ressourcenausgleich 2017 in Franken
-horizontal
-
-vertikal
-
-Total
-
-0
-490 519 731
-67 682 597
-27 043 167
-0
-99 883
-0
-23 928 759
-0
-108 693 145
-124 205 838
-0
-7 120 055
-2 711 401
-11 830 287
-
-0
-721 126 342
-99 502 019
-39 756 892
-0
-146 841
-0
-35 178 317
-0
-159 792 737
-182 598 366
-0
-10 467 386
-3 986 104
-17 392 025
-
-0
-1211 646 073
-167 184 616
-66 800 059
-0
-246 724
-0
-59 107 076
-0
-268 485 882
-306 804 203
-0
-17 587 441
-6 697 505
-29 222 312
-41
-
-613.21
-
-Kanton
-
-Finanzausgleich
-
-Ressourcenindex 2017
-
-Ressourcenausgleich 2017 in Franken
-horizontal
-
-vertikal
-
-Total
-
 Appenzell I.Rh.
 St. Gallen
 Graubünden
 Aargau
+38
+
+Ressourcenindex 2018
+
+120.2
+75.2
+89.5
+68.2
+172.1
+102.4
+159.7
+71.2
+244.1
+79.5
+74.6
+149.7
+96.5
+93.0
+85.6
+85.2
+79.2
+83.2
+85.3
+
+Ressourcenausgleich 2018 in Franken
+horizontal
+
+vertikal
+
+Total
+
+0
+486 878 145
+51 317 307
+25 646 128
+0
+0
+0
+24 416 464
+0
+107 275 331
+131 430 914
+0
+6 793 945
+5 517 931
+11 410 712
+3 475 378
+182 763 126
+54 239 644
+138 883 073
+
+0
+714 771 895
+75 337 473
+37 650 348
+0
+0
+0
+35 845 114
+0
+157 487 848
+192 949 969
+0
+9 973 996
+8 100 717
+16 751 740
+5 102 103
+268 309 324
+79 627 671
+203 890 271
+
+0
+1 201 650 040
+126 654 780
+63 296 476
+0
+0
+0
+60 261 578
+0
+264 763 179
+324 380 883
+0
+16 767 941
+13 618 648
+28 162 452
+8 577 481
+451 072 450
+133 867 315
+342 773 344
+
+613.21
+
+Finanz- und Lastenausgleich. V
+
+Kanton
+
+Ressourcenindex 2018
+
+Ressourcenausgleich 2018 in Franken
+horizontal
+
+vertikal
+
+Total
+
 Thurgau
 Tessin
 Waadt
@@ -2825,75 +2810,62 @@ Neuenburg
 Genf
 Jura
 
-85.1
-79.4
-82.5
-87.0
-79.2
-96.6
-101.4
-66.9
-97.0
-142.4
-65.1
+79.0
+97.4
+99.6
+66.8
+94.3
+146.1
+65.9
 
-3 361 506
-171 679 104
-54 959 076
-108 240 571
-91 401 491
-7 572 322
+97 855 351
+5 402 256
+584 578
+251 270 041
+9 189 523
 0
-238 233 427
-3 179 421
-0
-56 129 787
+56 359 064
 
-4 941 841
-252 390 100
-80 796 826
-159 127 395
-134 371 807
-11 132 275
+143 658 645
+7 930 897
+858 202
+368 882 369
+13 490 876
 0
-350 233 413
-4 674 153
-0
-82 517 920
+82 739 132
 
-8 303 348
-424 069 204
-135 755 902
-267 367 966
-225 773 297
-18 704 597
+241 513 997
+13 333 153
+1 442 779
+620 152 410
+22 680 399
 0
-588 466 840
-7 853 575
-0
-138 647 707
+139 098 196
 
 Total Kantone
 
 100.0
 
-1 598 591 567
+1 650 708 910
 
-2 350 132 760
+2 423 358 591
 
-3 948 724 327
+4 074 067 501
 
-42
-
-Finanz- und Lastenausgleich. V
+39
 
 613.21
+
+Finanzausgleich
+
 Anhang 1058
 (Art. 29)
 
 Definition des Begriffs Hauptsiedlungsgebiet und Datenbasis
 
 58
+
+40
 
 1.
 
@@ -2912,30 +2884,27 @@ Hektaren bezeichnet.
 Fassung gemäss Ziff. II der V vom 30. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3809).
 
-43
+Finanz- und Lastenausgleich. V
+
+613.21
+Anhang 1159
+
+59
+
+Aufgehoben durch Ziff. II Abs. 3 der V vom 4. Nov. 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 4753).
+
+41
 
 613.21
 
 Finanzausgleich
 
-Anhang 1159
-
-59
-
-44
-
-Aufgehoben durch Ziff. II Abs. 3 der V vom 4. Nov. 2015, mit Wirkung seit 1. Jan. 2016
-(AS 2015 4753).
-
-613.21
-
-Finanz- und Lastenausgleich. V
-
 Anhang 1260
 (Art. 33)
 
 Geografisch-topografischer Lastenausgleich:
-Ausgleichszahlungen 2017
+Ausgleichszahlungen 2018
 Kanton
 
 Ausgleichsbeträge in Franken
@@ -2978,149 +2947,150 @@ Jura
 
 0
 0
-1 890 484 1 259 160
+1 877 801 1 264 190
 0
 0
-542 216 5 622 487
-2 274 817 2 067 672
-451 723 2 818 382
+535 837 5 645 287
+2 295 040 2 075 817
+470 551 2 829 640
 0
-520 261
-0 3 272 069
-0
-0
-1 806 943
+522 314
+0 3 285 139
 0
 0
-0
+1 805 937
 0
 0
 0
 0
 0
 0
-16 611 818
-197 484
-4 964 265
-370 896
-0
-0
-39 708 331 62 179 061
 0
 0
 0
-0
-0 9 731 483
-33 362
-0
-28 796 179 29 046 684
-21 208 760 2 082 690
+16 773 792
+198 273
+4 980 337
+372 378
 0
 0
-879 429
+39 778 905 62 427 436
+0
+0
+0
+0
+0
+9 770 807
+67 687
+0
+28 912 131 29 162 712
+21 254 562 2 091 009
+0
+0
+892 420
 0
 
 0
-20 512 417
-6 465 951
-1 596 153
-1 827 371
-1 658 217
-477 993
-78 838
+20 045 186
+6 087 983
+1 604 145
+1 753 380
+1 669 135
+460 092
+8 463
 0
-6 609 054
-0
-0
+6 477 213
 0
 0
-2 119 730
-2 507 235
-1 766 775
-8 031 016
-0
-3 751 822
 0
 0
-494 820
+2 233 942
+2 519 038
+1 878 595
+8 957 873
+0
+3 885 043
 0
 0
-1 686 773
+363 254
+16 020
+0
+1 863 140
 
 0
-3 764 121
+3 822 861
 0
-3 745 336
-595 240
-1 278 627
-271 518
-2 030 801
+3 759 003
+601 345
+1 284 494
+274 731
+2 038 188
 0
-629 202
-0
-0
+612 695
 0
 0
 0
-388 595
-0
-25 594 796
 0
 0
-4 411 286
+389 945
 0
-14 887 437
+25 662 616
 0
 0
-1 987 204
+4 471 057
+0
+14 905 267
+0
+0
+2 000 298
 
 0
-27 426 182
-6 465 951
-11 506 193
-6 765 100
-6 206 949
-1 269 771
-5 381 708
+27 010 038
+6 087 983
+11 544 271
+6 725 582
+6 253 820
+1 257 137
+5 331 790
 0
-9 045 199
-0
-0
+8 895 845
 0
 0
-18 929 033
-8 230 992
-1 766 775
-135 513 204
 0
-3 751 822
-14 142 769
-33 362
-73 225 120
-23 291 449
 0
-4 553 405
+19 206 007
+8 261 698
+1 878 595
+136 826 831
+0
+3 885 043
+14 241 864
+67 687
+73 343 364
+23 361 591
+0
+4 755 858
 
 Total Kantone
 
-119 168 328 119 168 328
+119 645 001 119 645 001
 
-59 584 164
+59 822 501
 
-59 584 164
+59 822 501
 
-357 504 984
+358 935 004
 
 60
 
-Fassung gemäss Ziff. I 1 der V vom 2. Nov. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3819).
+42
 
-45
+Fassung gemäss Ziff. I 1 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6287).
 
 613.21
 
-Finanzausgleich
+Finanz- und Lastenausgleich. V
 
 Anhang 1361
 (Art. 35)
@@ -3144,103 +3114,89 @@ Mittelwert der Teilindikatoren «Altersstruktur» der Kantone
 TSI
 s TSA
 
-Mittelwert der Teilindikatoren «Ausländerintegration» der Kantone
+Standardabweichung der Teilindikatoren «Armut» der Kantone
 
 s TSS
 
+Mittelwert der Teilindikatoren «Ausländerintegration» der Kantone
 Standardabweichung der Teilindikatoren «Altersstruktur» der Kantone
 
-Standardabweichung der Teilindikatoren «Armut» der Kantone
-
 s TSI
-
-Standardabweichung der Teilindikatoren «Ausländerintegration» der
-Kantone
-
 ZSA k
-
-Standardisierter Teilindikator «Armut» des Kantons k
-
 ZSSk
-
-Standardisierter Teilindikator «Altersstruktur» des Kantons k
-
 ZSI k
-
-Standardisierter Teilindikator «Ausländerintegration» des Kantons k
-
- ZSA
-
-Gewicht für den standardisierten Teilindikator «Armut»
-
- ZSS
-
-Gewicht für den standardisierten Teilindikator «Altersstruktur»
-
- ZSI
-
-Gewicht für den standardisierten Teilindikator «Ausländerintegration»
+μ ZSA
+μ ZSS
+μ ZSI
 
 LSk
 
+Standardabweichung der Teilindikatoren «Ausländerintegration» der
+Kantone
+Standardisierter Teilindikator «Armut» des Kantons k
+Standardisierter Teilindikator «Altersstruktur» des Kantons k
+Standardisierter Teilindikator «Ausländerintegration» des Kantons k
+Gewicht für den standardisierten Teilindikator «Armut»
+Gewicht für den standardisierten Teilindikator «Altersstruktur»
+Gewicht für den standardisierten Teilindikator «Ausländerintegration»
 Lastenindex für Sonderlasten der Bevölkerungsstruktur des Kantons k
 
 b) Die standardisierten Teilindikatoren werden wie folgt berechnet:
-ZSA k 
-ZSSk 
-ZSI k 
+ZSA k =
+ZSSk =
 
 61
 
-46
-
-TSA k  TSA
+TSA k − TSA
 s TSA
-TSS k  TSS
+TSS k − TSS
 s TSS
 
-TSI k  TSI
-s TSI
-
 ,
 
 ,
 
-.
+Bereinigt gemäss Ziff. II Abs. 2 der V vom 4. Nov. 2015 (AS 2015 4753), gemäss
+Ziff. I 2 der V vom 2. Nov. 2016 (AS 2016 3819) und vom 15. Nov. 2017, in Kraft seit
+1. Jan. 2018 (AS 2017 6287).
 
-Bereinigt gemäss Ziff. II Abs. 2 der V vom 4. Nov. 2015 (AS 2015 4753) und gemäss
-Ziff. I 2 der V vom 2. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3819).
-
-Finanz- und Lastenausgleich. V
+43
 
 613.21
+
+ZSI k =
+
+Finanzausgleich
+
+TSI k − TSI
+s TSI
+
+.
 
 Die Standardisierung erfolgt, indem die Abweichungen der Teilindikatoren zum
 jeweiligen Schweizer Mittelwert mit der Standardabweichung dividiert werden.
 c) Der Lastenindex für Sonderlasten der Bevölkerungsstruktur eines Kantons k
 berechnet sich wie folgt:
-LSk   ZSA  ZSA k   ZSS  ZSSk   ZSI  ZSI k
+LSk = μ ZSA ⋅ ZSA k + μ ZSS ⋅ ZSSk + μ ZSI ⋅ ZSI k
 
 d) Die Gewichte werden mit Hilfe einer Hauptkomponentenanalyse berechnet. Für
 die Gewichte gilt deshalb:
-
- ZSA 
+μ ZSA 
 
 
-  ZSS  
- ZSI 
-
+ μ ZSS  =
+ μ ZSI 
 
-
+
 
 μ ZS
 
- x ZSA 
+x ZSA 
 
 
-  x ZSS 
- ZS 
-x ZSI 
+⋅  x ZSS 
+λ ZS 
+x ZSI 
 
 
 
@@ -3252,7 +3208,7 @@ x ZS
 ,
 
 mit
-μLS
+µLS
 
 Vektor der Gewichte
 
@@ -3264,20 +3220,20 @@ xZS
 
 Eigenvektor des Eigenwerts λZS
 
-e) Gewichte für das Jahr 2017:
+e) Gewichte für das Jahr 2018:
 μZSA
 μZSS
 μZSI
 
-0.55
-0.28
-0.43
+44
 
-47
+0.55
+0.27
+0.44
 
 613.21
 
-Finanzausgleich
+Finanz- und Lastenausgleich. V
 
 Anhang 1462
 (Art. 37)
@@ -3302,13 +3258,14 @@ ZFSg
 
 ZFBg
 
- ZFG
- ZFS
- ZFB
+μ ZFG
+μ ZFS
+μ ZFB
 LFg
 
 Teilindikator «Gemeindegrösse» der Gemeinde g
 Teilindikator «Siedlungsdichte» der Gemeinde g
+
 Teilindikator «Beschäftigungsquote» der Gemeinde g
 Mittelwert der Teilindikatoren «Gemeindegrösse» der Gemeinden
 Mittelwert der Teilindikatoren «Siedlungsdichte» der Gemeinden
@@ -3327,16 +3284,14 @@ Gewicht für den standardisierten Teilindikator «Beschäftigungsquote»
 Lastenindex für Sonderlasten der Kernstädte für Gemeinde g
 
 b) Die standardisierten Teilindikatoren werden wie folgt berechnet:
-ZFG g 
-ZFSg 
+ZFG g =
+ZFSg =
 
 62
 
-48
-
-TFG k  TFG
+TFG k − TFG
 s TFG
-TFSk  TFS
+TFSk − TFS
 s TFS
 
 ,
@@ -3346,17 +3301,19 @@ s TFS
 Bereinigt gemäss Ziff. III der V vom 16. Nov. 2011 (AS 2011 5823), Ziff. I 2 der V vom
 14. Nov. 2012 (AS 2012 6505), Ziff. III der V vom 30. Okt. 2013 (AS 2013 3809),
 Ziff. I 2 der V vom 5. Nov. 2014 (AS 2014 3825) und Ziff. II Abs. 2 der V vom
-4. Nov. 2015 (AS 2015 4753) und gemäss Ziff. I 2 der V vom 2. Nov. 2016, in Kraft seit
-1. Jan. 2017 (AS 2016 3819).
+4. Nov. 2015 (AS 2015 4753), gemäss Ziff. I 2 der V vom 2. Nov. 2016 (AS 2016 3819)
+und vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6287).
 
-Finanz- und Lastenausgleich. V
-
-ZFBg 
-
-TFBk  TFB
-s TFB
+45
 
 613.21
+
+ZFBg =
+
+Finanzausgleich
+
+TFB k − TFB
+s TFB
 
 .
 
@@ -3364,29 +3321,28 @@ Die Standardisierung erfolgt, indem die Abweichungen der Teilindikatoren zum
 jeweiligen Schweizer Mittelwert mit der Standardabweichung dividiert werden.
 c) Der Lastenindex für Sonderlasten der Kernstädte einer Gemeinde berechnet sich
 wie folgt:
-
-LFg   ZFG  ZFGg   ZFS  ZFSg   ZFB  ZFBg
+LFg = μ ZFG ⋅ ZFGg + μ ZFS ⋅ ZFSg + μ ZFB ⋅ ZFBg
 d) Die Gewichte werden mit Hilfe einer Hauptkomponentenanalyse berechnet. Für
 die Gewichte gilt deshalb:
- ZFG 
+μ ZFG 
  x ZFG 
 1
 
 
 
 
-
-
-
+μ
+=
+⋅
  ZFS 
  x ZFS 
- ZF 
-  ZFB 
+λ
+ZF  x
+ μ ZFB 
 
 ZFB 
- x
+
 
-
 
 μ ZF
 
@@ -3395,7 +3351,7 @@ x ZF
 ,
 
 mit
-μZF
+µZF
 
 Vektor der Gewichte
 
@@ -3407,10 +3363,10 @@ xZF
 
 Eigenvektor des Eigenwerts λZF
 
-e) Gewichte für das Jahr 2017:
-μZFG
-μZFS
-μZFB
+e) Gewichte für das Jahr 2018:
+µZFG
+µZFS
+µZFB
 
 0.47
 0.49
@@ -3438,11 +3394,11 @@ Gk
 
 Anzahl Gemeinden im Kanton k
 
-49
+46
+
+Finanz- und Lastenausgleich. V
 
 613.21
-
-Finanzausgleich
 
 b) Berechnung:
 Der Lastenindex eines Kantons ist der mit der Bevölkerung gewichtete Durchschnitt
@@ -3451,32 +3407,33 @@ der ständigen Wohnbevölkerung multiplizierten Lastenindizes der Gemeinden im
 Kanton, dividiert durch die ständige Wohnbevölkerung des Kantons:
 Gk
 
- LF  e 
+ (LF ⋅ e )
 g, k
 
-LFk 
+LFk =
 
-50
+g,k
 
-g , k 1
+g , k =1
 
 ek
 
-g, k
+47
 
 613.21
 
-Finanz- und Lastenausgleich. V
+Finanzausgleich
 
 Anhang 1563
 (Art. 40)
 
 Soziodemografischer Lastenausgleich:
-Ausgleichszahlungen 2017
+Ausgleichszahlungen 2018
 Kanton
 
 Ausgleichsbeträge in Franken
-Sonderlasten der Bevölkerungsstruktur
+Sonderlasten der
+Bevölkerungsstruktur
 
 Sonderlasten
 der Kernstädte
@@ -3510,8 +3467,8 @@ Neuenburg
 Genf
 Jura
 
-19 368 788
-15 510 954
+15 929 418
+12 530 321
 0
 0
 0
@@ -3520,24 +3477,24 @@ Jura
 0
 0
 0
-2 490 009
-31 543 088
+3 886 535
+33 137 831
 0
-1 328 161
-0
-0
+1 250 353
 0
 0
 0
 0
-19 372 888
-62 731 908
-5 732 632
-14 893 649
-65 136 682
-227 896
+0
+0
+17 978 771
+64 414 012
+5 935 792
+14 563 925
+69 387 134
+275 911
 
-64 821 587
+65 117 655
 0
 0
 0
@@ -3548,7 +3505,7 @@ Jura
 0
 0
 0
-18 528 311
+18 306 193
 0
 0
 0
@@ -3558,14 +3515,14 @@ Jura
 0
 0
 0
-3 652 317
+3 636 461
 0
 0
-32 166 113
+32 584 693
 0
 
-84 190 375
-15 510 954
+81 047 072
+12 530 321
 0
 0
 0
@@ -3574,41 +3531,41 @@ Jura
 0
 0
 0
-2 490 009
-50 071 399
+3 886 535
+51 444 024
 0
-1 328 161
-0
-0
+1 250 353
 0
 0
 0
 0
-19 372 888
-66 384 225
-5 732 632
-14 893 649
-97 302 795
-227 896
+0
+0
+17 978 771
+68 050 472
+5 935 792
+14 563 925
+101 971 827
+275 911
 
 Total Kantone
 
-238 336 656
+239 290 003
 
-119 168 328
+119 645 001
 
-357 504 984
+358 935 004
 
 63
 
-Fassung gemäss Ziff. I 1 der V vom 2. Nov. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3819).
+48
 
-51
+Fassung gemäss Ziff. I 1 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6287).
 
 613.21
 
-Finanzausgleich
+Finanz- und Lastenausgleich. V
 
 Anhang 1664
 (Art. 42)
@@ -3654,33 +3611,34 @@ im Bemessungsjahr T
 ECHk,T Anzahl der Schweizer Einwohner der ständigen Wohnbevölkerung des
 Kantons k im Bemessungsjahr T
 ENk,T
-X
+γX
 k ,T
 BQ kX, T
-
-RVk,T
-
-64
-
-52
 
 Anzahl der niedergelassenen Ausländer des Kantons k im Bemessungsjahr
 T
 Gewichtung der Bruttoeinkommen von Grenzgängern aus dem Nachbarstaat X des Kantons k im Bemessungsjahr T gemäss Anhang 3
 Bruttoeinkommen von Grenzgängern aus dem Nachbarstaat X des Kantons k im Bemessungsjahr T gemäss Anhang 3
+
+RVk,T
+
 Reinvermögen pro Einwohner des Kantons k im Bemessungsjahr T
-
-Bereinigt gemäss Ziff. III der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5823).
-
-Finanz- und Lastenausgleich. V
-
-613.21
 
 EVk,T
 
 Ertrag der Vermögenssteuer pro Einwohner des Kantons k im
 Bemessungsjahr T
+
+64
+
+Bereinigt gemäss Ziff. III der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5823).
+
+49
+
+613.21
+
+Finanzausgleich
 
 tvk,T
 
@@ -3721,12 +3679,6 @@ uk,t
 
 Residuen (Schätzfehler)
 
-53
-
-613.21
-
-Finanzausgleich
-
 3. Schätzgleichungen:
 Fall
 
@@ -3742,7 +3694,7 @@ Einkommen
 natürliche
 Personen
 
-log ME k ,t  a  b  log ME k ,t 1  c  GME t  v k  u k ,t
+log ME k ,t = a + b ⋅ log ME k ,t −1 + c ⋅ GME t + v k + u k ,t
 
 2
 
@@ -3750,107 +3702,117 @@ Massgebende
 quellenbesteuerte
 Einkommen
 
-
-
-
-
-
-
-
-
-t  T  10,..., T 
+(
 
 für
 
-RM k ,T  a  b  REVk ,T  c  REB k ,T  d  IME k ,T  u k ,T
+)
 
-REVk ,T 
+(
+
+)
+
+t = (T − 10,..., T )
+
+RM k ,T = a + b ⋅ REVk ,T + c ⋅ REB k ,T + d ⋅ IME k ,T + u k ,T
 
 mit
 
-REB k ,T 
+REVk ,T =
+REB k ,T =
 
- k ,T 
+γ k ,T =
 
-EA k ,T  EK k ,T
-ECH k ,T  EN k ,T
- k ,T  EG k ,T
-ECH k ,T  EN k ,T
+EA k ,T + EK k ,T
+ECH k ,T + EN k ,T
+γ k ,T ⋅ EG k ,T
+ECH k ,T + EN k ,T
 
-   BQ
+ γ ⋅ BQ
 
 X
 k ,T
-X  A , D , F, I
+X = A , D , F, I
 
-
+(
+
+)
+
+IME k ,T = ME k ,T −1
+50
+
+X
+k ,T
 
  BQ
 
-X
-k ,T
+X = A , D , F, I
 
 X
 k ,T
 
-X  A , D , F, I
+613.21
 
-
+Finanz- und Lastenausgleich. V
 
-IME k ,T  ME k ,T 1
+Fall
+
+Bestandteil
+Ressourcenpotenzial
+
+Regressionsgleichung zur Bestimmung der Koeffizienten
+
 3
-
-4
 
 Massgebendes
 Vermögen
 natürliche
 Personen
+
+RVk ,T = a + b ⋅ SKVk ,T + c ⋅ WAIk ,T + u k ,T
+
+4
+
 Massgebende
 Gewinne
 juristische
 Personen
 
-RVk ,T  a  b  SKVk ,T  c  WAIk ,T  u k ,T
-
-SKVk ,T  EVk ,T tv k ,T
+SKVk ,T = EVk ,T tv k ,T
 
 mit
 
-
+(
 
-
+)
 
-WAIk ,T  ME k ,T  tv k ,T 1
+WAIk ,T = ME k ,T ⋅ tv k ,T −1
 Schritt 1:
 
 GK
 
- a  b  EJP
- c
+= a + b ⋅ EJP
++ c ⋅
  TP 
 k,T
 k,T
  k,T 
 
 0.5
++u
 
-u
-
-TPk ,T  EJPk ,T GDB k ,T
+TPk ,T = EJPk ,T GDB k ,T
 
 mit
 
 Schritt 2:
 
-
+(
 
 g
-MJ k ,T  GK k ,T  T  GDBk ,T  GK k ,T
+MJ k ,T = GK k ,T + βT ⋅ GDBk ,T − GK k ,T
 
 5
-
-54
 
 Gewinne
 gemäss direkter
@@ -3858,25 +3820,27 @@ Bundessteuer
 
 k,T
 
-
+(
 
-
+)
 
-
+(
 
-
+)
 
-
+)
 
-log GDB k ,t  a  b  log GDB k ,t 1  c  WGDBt  v k  u k ,t
+log GDBk ,t = a + b ⋅ log GDBk ,t −1 + c ⋅ WGDBt + v k + u k ,
 
 für
 
-t  T  10,..., T 
+t = (T − 10,..., T )
+
+51
 
 613.21
 
-Finanz- und Lastenausgleich. V
+Finanzausgleich
 
 Anhang 17
 (Art. 46)
@@ -3884,10 +3848,12 @@ Anhang 17
 Wirksamkeitsbericht
 Kriterien und Messgrössen zur Beurteilung der Wirksamkeit
 
+–
+
 65
 66
 
-–
+52
 
 Verhältnis zwischen zweckgebundenen und zweckfreien Transferzahlungen
 des Bundes an die Kantone
@@ -3968,13 +3934,9 @@ Auswirkungen wichtiger fiskalpolitischer Entscheide auf andere Kantone
 Ziff. I 4]. Siehe heute: das BG vom 6. Okt. 2006 über die Regionalpolitik (SR 901.0).
 SR 642.14
 
-55
+Finanz- und Lastenausgleich. V
 
 613.21
-
-56
-
-Finanzausgleich
 
 –
 
@@ -3986,9 +3948,11 @@ Kantone
 Entwicklung des Volumens der interkantonalen Lastenausgleichszahlungen
 und Anteil der Abgeltung der Spillovers
 
+53
+
 613.21
 
-Finanz- und Lastenausgleich. V
+Finanzausgleich
 
 Anhang 1867
 (Art. 56)
@@ -4017,6 +3981,8 @@ RI k
 
 Standardisierter Steuerertrag des Kantons k des Jahres 2005
 
+Ressourcenindex des Kantons k des Jahres 2004
+
 RI 05
 k
 
@@ -4043,13 +4009,11 @@ HAk
 
 Anfangsbeitrag aus dem Härteausgleich für den Kanton k
 
-Ressourcenindex des Kantons k des Jahres 2004
-
 2. Grenzwert für den Bezug von Härteausgleich
 Der Grenzwert für den Bezug von Härteausgleich berechnet sich wie folgt:
-gw k   
+gw k = ε ⋅
 
-RI  100 RI  100
+(RI − 100)+ (RI − 100)
 04
 k
 
@@ -4059,33 +4023,33 @@ k
 2
 
 Der Grenzwert eines Kantons berechnet sich durch die Multiplikation des Faktors
-Epsilon, , mit der durchschnittlichen Abweichung des Ressourcenindex des Kantons vom Schweizer Durchschnitt in den Jahren 2004 und 2005. Negative Werte
+Epsilon, ε, mit der durchschnittlichen Abweichung des Ressourcenindex des Kantons vom Schweizer Durchschnitt in den Jahren 2004 und 2005. Negative Werte
 bedeuten eine Entlastung, positive Werte eine Belastung. Aus der Formel ergibt
 sich, dass der Grenzwert für einen durchschnittlich ressourcenschwachen Kanton
 negativ ist, d.h. dass eine Entlastung angestrebt wird.
 
 67
 
-Bereinigt gemäss Ziff. I 2 der V vom 2. Nov. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3819).
+54
 
-57
+Bereinigt gemäss Ziff. I 2 der V vom 2. Nov. 2016 (AS 2016 3819) und vom
+15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6287).
 
 613.21
 
-Finanzausgleich
+Finanz- und Lastenausgleich. V
 
 3. Nettoergebnis in Prozent des standardisierten Steuerertrags
 Das Nettoergebnis der Globalbilanz eines Kantons in Prozent des standardisierten
 Steuerertrags wird wie folgt berechnet:
-nes k 
+nes k =
 
 05
 NE 04
-k  NE k
+k + NE k
 05
 SSE 04
-k  SSE k
+k + SSE k
 
 Negative Werte bedeuten eine Nettoentlastung, positive Werte eine Nettobelastung.
 
@@ -4097,18 +4061,18 @@ Härteausgleich (… dann)
 
 05
 RI 04
-k  RI k
+k + RI k
 
 HAk = 0
 
 2
 
- 100
+> 100
 
 05
 RI 04
-k  RI k
- 100
+k + RI k
+< 100
 2
 
 nesk ≤ gwk
@@ -4117,19 +4081,19 @@ HAk = 0
 
 nesk > gwk
 
-HA k  nes k  gw k 
+HA k = (nes k − gw k )
 
 05
 SSE 04
-k  SSE k
+k + SSE k
 2
 
 Bedingung 1: Ist der durchschnittliche Ressourcenindex in den Jahren 2004 und
 2005 grösser als der Schweizer Durchschnitt,
 05
 RI 04
-k  RI k
- 100
+k + RI k
+> 100
 2
 ,
 
@@ -4138,8 +4102,8 @@ Bedingung 2: Ist der durchschnittliche Ressourcenindex in den Jahren 2004 und
 2005 kleiner als der Schweizer Durchschnitt,
 05
 RI 04
-k  RI k
- 100
+k + RI k
+< 100
 2
 ,
 
@@ -4151,55 +4115,56 @@ all 2b: Ist das Nettoergebnis der Globalbilanz in Prozent des standardisierten S
 Kanton Härteausgleich in der Höhe der Differenz zwischen dem Nettoergebnis und
 dem Grenzwert, multipliziert mit seinem durchschnittlichen standardisierten Steuerertrag in den Jahren 2004 und 2005:
 
-58
+55
 
 613.21
 
-Finanz- und Lastenausgleich. V
+Finanzausgleich
 
-HA k  nes k  gw k 
+HA k = (nes k − gw k )
 
 05
 SSE 04
-k  SSE k
+k + SSE k
 2
 
 5. Bestimmung des Faktors Epsilon
-Der Faktor  wird so bestimmt, dass die Summe aller Ausgleichszahlungen für die h
+Der Faktor ε wird so bestimmt, dass die Summe aller Ausgleichszahlungen für die h
 im Härteausgleich anspruchsberechtigten Kantone z gleich dem für den Härteausgleich zur Verfügung stehenden Gesamtbetrag H entspricht:
 h
 
-
+(
 
-
+)(
 
-
+)
 
 05
 05
 
  SSE 04
 RI 04
-z  100  RI z  100
-z  SSE z
-H
-nes z   
-
+z − 100 + RI z − 100
+z + SSE z
+=H
+nes z − ε ⋅
+⋅
 2
 2
-
-
-z 1 
-.
+
+
+z =1 
 
 
+
+.
 
 Mit z werden jene ressourcenschwachen Kantone bezeichnet, welche Anspruch auf
 Härteausgleich haben, d.h. alle Kantone k, für welche das Nettoergebnis in Prozent
 des standardisierten Steuerertrags einen höheren Wert aufweist als der Grenzwert:
-nes k   
+nes k > ε ⋅
 
-RI  100 RI  100
+(RI − 100)+ (RI − 100)
 04
 k
 
@@ -4210,7 +4175,7 @@ k
 
 .
 
-Der Faktor  und die Kantone z werden mit einem Iterationsverfahren bestimmt.
+Der Faktor ε und die Kantone z werden mit einem Iterationsverfahren bestimmt.
 
 6. Beiträge auf der Basis der Globalbilanz 2004/2005
 + = Belastung; – = Entlastung des Kantone
@@ -4230,6 +4195,7 @@ Solothurn
 Basel-Stadt
 Basel-Landschaft
 Schaffhausen
+56
 
 Durchschnittlicher
 Ressourcenindex
@@ -4327,13 +4293,12 @@ in Franken
 0
 0
 6 640 279
-59
 
 613.21
 
-Kanton
+Finanz- und Lastenausgleich. V
 
-Finanzausgleich
+Kanton
 
 Durchschnittlicher
 Ressourcenindex
@@ -4369,13 +4334,13 @@ Total Kantone
 
 100.0
 
-Grenzwert für
 Differenz
+Grenzwert für
 Nettoergebnis
-den Bezug von der Globalbilanz
 zwischen
-Härteausgleich
+den Bezug von der Globalbilanz
 Nettoergebnis
+Härteausgleich
 2004/05
 (in Prozent der (in Prozent der der Globalbilanz
 standardisierten standardisierten und Grenzwert
@@ -4440,15 +4405,15 @@ in Franken
 19 387 554
 430 454 285
 
-7. Beiträge für das Jahr 2017: Bereinigung der Anspruchsberechtigung
-aufgrund des Ressourcenindex 2017
+7. Beiträge für das Jahr 2018: Bereinigung der Anspruchsberechtigung
+aufgrund des Ressourcenindex 2018
 + = Belastung Kanton;
 
 – = Entlastung Kanton
 
 Kanton
 
-Ressourcenindex 2017
+Ressourcenindex 2018
 
 Zürich
 Bern
@@ -4464,24 +4429,23 @@ Solothurn
 Basel-Stadt
 Basel-Landschaft
 Schaffhausen
-60
 
-120.4
-74.3
-86.9
-66.2
-170.3
-99.1
-151.5
-70.8
-264.1
-78.5
-74.8
-146.5
-96.2
-95.4
+120.2
+75.2
+89.5
+68.2
+172.1
+102.4
+159.7
+71.2
+244.1
+79.5
+74.6
+149.7
+96.5
+93.0
 
-Bereinigter Härteausgleich 2017 in Franken
+Bereinigter Härteausgleich 2018 in Franken
 Auszahlung
 
 Einzahlung
@@ -4489,59 +4453,60 @@ Einzahlung
 Saldo HA
 
 0
-–46 921 194
-–21 322 862
+–44 314 461
+–20 138 259
 0
 0
-–8 497 409
 0
-–7 351 881
 0
-–123 552 027
+–6 943 444
+0
+–116 688 025
 0
 0
 0
 0
 
-18 226 012
-14 220 880
-5 156 162
-516 866
-1 908 127
-480 193
-550 763
-572 130
-1 465 133
-3 540 442
-3 621 638
-2 873 179
-3 837 833
-1 093 950
+16 760 670
+13 077 544
+4 741 614
+475 311
+1 754 716
+441 586
+506 482
+526 132
+1 347 339
+3 255 796
+3 330 464
+2 642 180
+3 529 277
+1 005 998
 
-18 226 012
-–32 700 314
-–16 166 700
-516 866
-1 908 127
-–8 017 216
-550 763
-–6 779 751
-1 465 133
-–120 011 585
-3 621 638
-2 873 179
-3 837 833
-1 093 950
+16 760 670
+–31 236 917
+–15 396 645
+475 311
+1 754 716
+441 586
+506 482
+–6 417 312
+1 347 339
+–113 432 229
+3 330 464
+2 642 180
+3 529 277
+1 005 998
+57
 
 613.21
 
-Finanz- und Lastenausgleich. V
-
 Kanton
 
-Ressourcenindex 2017
+Finanzausgleich
 
-Bereinigter Härteausgleich 2017 in Franken
+Ressourcenindex 2018
+
+Bereinigter Härteausgleich 2018 in Franken
 Auszahlung
 
 Einzahlung
@@ -4561,18 +4526,18 @@ Neuenburg
 Genf
 Jura
 
-84.7
-85.1
-79.4
-82.5
-87.0
+85.6
+85.2
 79.2
-96.6
-101.4
-66.9
-97.0
-142.4
-65.1
+83.2
+85.3
+79.0
+97.4
+99.6
+66.8
+94.3
+146.1
+65.9
 
 0
 0
@@ -4583,50 +4548,44 @@ Jura
 0
 0
 0
-–97 949 454
+–92 507 817
 0
-–17 448 799
+–16 479 421
 
-797 055
-218 455
-6 694 217
-2 815 201
-8 070 247
-3 395 476
-4 583 144
-9 378 044
-4 076 018
-2 487 623
-6 094 479
-1 007 942
+732 973
+200 891
+6 156 013
+2 588 864
+7 421 412
+3 122 485
+4 214 666
+8 624 064
+3 748 313
+2 287 622
+5 604 492
+926 905
 
-797 055
-218 455
-6 694 217
-2 815 201
-8 070 247
-3 395 476
-4 583 144
-9 378 044
-4 076 018
-–95 461 831
-6 094 479
-–16 440 857
+732 973
+200 891
+6 156 013
+2 588 864
+7 421 412
+3 122 485
+4 214 666
+8 624 064
+3 748 313
+–90 220 195
+5 604 492
+–15 552 516
 
 Total Kantone
 
 100.0
 
-–323 043 626
+–297 071 427
 
-107 681 209
+99 023 809
 
-–215 362 417
+–198 047 618
 
-61
-
-613.21
-
-62
-
-Finanzausgleich
+58
