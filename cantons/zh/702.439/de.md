@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "702.439"
 title: "Verordnung zum Schutze des Bachtels und des Allmens"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/126720/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/126725/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22655"
 format: "pdf"
 ---
@@ -40,7 +40,8 @@ Landschaftsbild in Erscheinung treten, ist eine Bewilligung der Direktion der ö
 – das Zelten und Kampieren sowie das Überlassen von Standplätzen
 zur Aufstellung von Wohnwagen, Zelten und dergleichen,
 – das Aufstellen von Reklamevorrichtungen, Antennen, Freileitungen und dergleichen,
-1. 1. 11 - 71
+– Abgrabungen und Ablagerungen aller Art,
+1. 1. 18 - 99
 
 1
 
@@ -52,9 +53,7 @@ V zum Schutze des Bachtels und des Allmens
 –
 –
 –
-–
 
-Abgrabungen und Ablagerungen aller Art,
 das Entfernen von wildwachsenden Bäumen und Gebüschgruppen,
 Aufforstungen,
 Bachverbauungen,
@@ -63,6 +62,7 @@ die Anlage von Strassen und Wegen.
 Vorkehren weder das Orts- oder Landschaftsbild und die Aussicht
 beeinträchtigen noch in anderer Weise den Wert des Schutzgebietes
 vermindern.
+
 § 4. Nicht bewilligungspflichtig sind die für die herkömmliche
 Bestellung von Wald, Feld und Garten nötigen Vorkehren.
 § 5. 1 Bauten haben von Bächen beidseits einen Abstand von
@@ -71,8 +71,7 @@ Bestellung von Wald, Feld und Garten nötigen Vorkehren.
 3 Längs bewaldeten Bächen gilt der Waldabstand.
 § 6. 1 Bewilligungsgesuche sind mit den nötigen Unterlagen, bei
 Bauten unter Beilage eines Situationsplanes, der Grundriss- und Fassadenpläne sowie eines Beschriebes der für die äussere Gestaltung zur
-Verwendung kommenden Materialien und Farben, dem Gemeinderat
-einzureichen.
+Verwendung kommenden Materialien und Farben, dem Gemeindevorstand5 einzureichen.
 2 Dieser leitet sie mit seiner Stellungnahme an die Direktion der
 öffentlichen Bauten weiter.
 3 Die geplanten Massnahmen dürfen erst in Angriff genommen
@@ -117,7 +116,7 @@ Massnahmen auf Kosten des Fehlbaren durchführen zu lassen.
 2 Daneben können Übertretungen der Vorschriften dieser Verordnung mit Busse4 bis zu Fr. 1000 bestraft werden, sofern nicht die
 Bestimmungen des Strafgesetzbuches3 zur Anwendung gelangen.
 
-1. 1. 11 - 71
+1. 1. 18 - 99
 
 3
 
@@ -136,6 +135,8 @@ LS 230.
 3 SR 311.0.
 4 Fassung gemäss RRB vom 3. November 2010 (OS 65, 810; ABl 2010, 2429). In
 Kraft seit 1. Januar 2011.
+5 Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In
+Kraft seit 1. Januar 2018.
 2
 
 4
@@ -145,8 +146,8 @@ V zum Schutze des Bachtels und des Allmens
 702.439
 
 Zonenplan zur Verordnung zum Schutze des Bachtels
-und Allmens vom 16. März 1967
+und des Allmens vom 16. März 1967
 
-1. 1. 11 - 71
+1. 1. 18 - 99
 
 5
