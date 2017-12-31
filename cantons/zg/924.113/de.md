@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "924.113"
 title: "Verfügung betreffend kantonale Hangbeiträge"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/113700/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/113703/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20974"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kanton Zug
 924.113
 
 Verfügung betreffend kantonale Hangbeiträge
-Vom 30. März 2015 (Stand 1. Januar 2017)
+Vom 30. März 2015 (Stand 1. Januar 2018)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 gestützt auf § 2 Abs. 2 Bst. h und § 6 des Einführungsgesetzes zu den Bun­
@@ -24,7 +24,7 @@ verfügt:
 § 1
 1
 Der Beitrag beträgt in allen Zonen pro Hektare und Jahr für Dauerweiden
-Fr. 20.– und für übrige beitragsberechtigte Flächen Fr. 150.–. *
+Fr. 10.– und für übrige beitragsberechtigte Flächen Fr. 140.–. *
 § 2
 1
 Das Beitragsbegehren ist zusammen mit der jährlichen Strukturerhebung
@@ -57,24 +57,29 @@ GS 2015/009
 Beschluss
 30.03.2015
 16.12.2016
+24.10.2017
 
 2
 
 Inkrafttreten
 01.01.2015
 01.01.2017
+01.01.2018
 
 Element
 Erlass
+§ 1 Abs. 1
 § 1 Abs. 1
 
 Änderung
 Erstfassung
 geändert
+geändert
 
 GS Fundstelle
 GS 2015/009
 GS 2016/056
+GS 2017/037
 
 924.113
 
@@ -82,21 +87,26 @@ GS 2016/056
 Element
 Erlass
 § 1 Abs. 1
+§ 1 Abs. 1
 
 Beschluss
 30.03.2015
 16.12.2016
+24.10.2017
 
 Inkrafttreten
 01.01.2015
 01.01.2017
+01.01.2018
 
 Änderung
 Erstfassung
+geändert
 geändert
 
 GS Fundstelle
 GS 2015/009
 GS 2016/056
+GS 2017/037
 
 3
