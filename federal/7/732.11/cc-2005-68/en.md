@@ -4,8 +4,8 @@ sr: "732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/68"
 title: "Kernenergieverordnung vom 10. Dezember 2004 (KEV)"
 lang: "en"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20170601/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20170601-en-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20180101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -209,6 +209,7 @@ Requirements concerning measures to prevent accidents
 
 installations that may originate either within (internal) or outside (external) the
 installation.
+
 2 Internal initiating events include reactivity disturbance, loss of coolant, loss of heat
 
 sink, fire, flooding, mechanical damage due to component failure, damage to cladding when handling fuel elements, failure of operating systems, unintentional activation or faulty functioning of safety systems, and mistakes made by personnel.
@@ -216,6 +217,7 @@ sink, fire, flooding, mechanical damage due to component failure, damage to clad
 
 military aircraft, squall, lightning strike, shock wave, fire, loss of off-site power,
 impairment or loss of external cooling water supply.
+
 4 For the design of a nuclear installation in accordance with Article 7 letter c, acci-
 
 dents within the meaning of paragraphs 2 and 3 must be classified by frequency in
@@ -244,6 +246,7 @@ administrative measures.
 2 The principles for security zones and barriers and for the protection of nuclear
 
 installations, nuclear materials and radioactive waste are defined in Annex 2.
+
 3 The Department shall define the principles for hazard assumptions and for struc-
 
 tural, technical, organisational and administrative security measures in an ordinance.
@@ -382,9 +385,11 @@ Design principles for other nuclear installations
 1 Article 10 paragraph 1 applies by analogy to the design of nuclear installations
 
 other than nuclear power plants and deep geological repositories.
+
 2 An interim storage installation for radioactive waste must be designed to ensure
 
 that:
+
 a.
 
 the suitability for disposal of the waste packages will not be impaired;
@@ -393,7 +398,9 @@ b.
 
 sufficient storage capacity is available for the anticipated volume of waste.
 
-3 ENSI shall specify detailed design principles for individual types of nuclear installations in guidelines.7
+3 ENSI shall specify detailed design principles for individual types of nuclear instal-
+
+lations in guidelines.7
 
 Chapter 3
 
@@ -409,6 +416,7 @@ a.
 issuing licences for handling nuclear materials;
 
 abis.8 issuing licences for the export and mediation of technology relating to nuclear materials;
+
 b.
 
 6
@@ -417,9 +425,7 @@ b.
 
 6
 
-approving the agreement concerning the return of radioactive waste or spent
-fuel elements in accordance with Article 9 letter d of the Nuclear Energy
-Act.
+approving the agreement concerning the return of radioactive waste.
 
 Amended by Annex No 12 of the O of 12 Nov. 2008 on the Swiss Federal Nuclear Safety
 Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
@@ -444,9 +450,9 @@ met.
 2 It shall refuse the application if a necessary licensing requirement in Article 7 NEA
 has not been met.
 3 In other cases, it shall decide by agreement with the competent offices of the
+
 Federal Department of Foreign Affairs, the Federal Department of Economic Affairs, Education and Research and the Federal Department of Defence, Civil Protection and Sport and in consultation with the Federal Intelligence Service. If no
 agreement can be reached, the Federal Council shall decide based on the Department’s proposal.
-
 Art. 15
 
 Applications and related documentation
@@ -455,9 +461,9 @@ Applications and related documentation
 
 of nuclear materials must be submitted jointly by the consignor, the consignee, the
 carrier and the transport organiser.
-2 The documents must provide all the necessary information for assessing the appli-
 
-cation, including in particular:
+2 The documents must provide all the necessary information for assessing the application, including in particular:
+
 a.
 
 composition and properties of the material;
@@ -515,8 +521,8 @@ for technology, details within the meaning of paragraph 2 letters c to f, and
 information about form and content of the technology.
 
 4 On request, the holder of a licence for the mediation of nuclear materials must
-
 periodically provide the Federal Office with the following details:
+
 a.
 
 composition of the material;
@@ -756,8 +762,6 @@ Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
 
 Nuclear Energy Ordinance
 
-732.11
-
 b.
 
 environmental impact report;
@@ -765,6 +769,8 @@ environmental impact report;
 c.
 
 report on compliance with spatial planning requirements;
+
+732.11
 
 d.
 
@@ -793,10 +799,8 @@ Quality management programme
 
 applicants are required to describe the organisational structure and processes, including their co-operation with contractors, and with the relevant licensing and supervisory authorities.
 2 The quality management programme must take account of the state of the art of
-
 nuclear safety and security technology.
 3 Applicants must have their quality management programme periodically examined
-
 by external auditors – and modified where necessary – in accordance with current
 industry standards.
 4 ENSI shall specify the detailed requirements on quality management programmes
@@ -854,11 +858,11 @@ Construction documentation
 
 facture and assembly of technical equipment, as well as implemented controls and
 inspections in a retraceable manner at all times.
+
 2 All documentation must be securely archived until completion of the decommis-
 
 sioning, or until closure or expiry of the specified monitoring period.
 3 All modifications carried out on the installation, including decommissioning or
-
 closure, must be documented.
 4 The licence holder must hand over all documentation to ENSI after the installation
 
@@ -959,6 +963,7 @@ level waste.
 2 To obtain the necessary permit, applicants must submit the documentation neces-
 
 sary for the assessment as aforementioned in Annex 4.
+
 3 ENSI shall regulate the type, content, presentation and number of required applica-
 
 tion documents in guidelines.24
@@ -1033,6 +1038,7 @@ Nuclear Energy
 
 are attributable to human factors, and that proposes measures and supervises their
 implementation.
+
 4 The licence holder must designate a position for technical operation of the installa-
 
 tion that is provided with the necessary competencies and resources, and that is
@@ -1088,9 +1094,11 @@ periodic functional tests.
 2 Any deviations from the target state must be rectified by taking the appropriate
 
 repair measures.
+
 3 Qualified procedures and equipment must be used for maintenance, inspection and
 
 repair tasks, and these must be carried out by qualified personnel.
+
 4 All maintenance and repair work must be documented and the outcome periodical-
 
 ly evaluated. Programmes must be supplemented as necessary.
@@ -1245,14 +1253,16 @@ and integrity of which are of importance with regard to safety and security.
 2 The results must be evaluated, and any necessary measures must be defined and
 
 duly implemented.
+
 3 With the aid of the said programme for managing ageing, the licence holder must
 
 document the inspection of the installation from the point of view of the effects of
 ageing, and the programme must be periodically updated in accordance with the
 current status of the installation.
-4 ENSI shall specify the methods and scope of the ageing management programme
 
+4 ENSI shall specify the methods and scope of the ageing management programme
 in guidelines.29
+
 Art. 36
 
 Monitoring the state of the art in science and technology and the
@@ -1300,8 +1310,8 @@ d.
 state of the art in nuclear installations of a similar nature and in other relevant installations.
 
 3 The licence holder must monitor operating experiences and findings of similar
-
 installations and assess their significance for his own installation.
+
 Art. 37
 
 Periodical reporting
@@ -1309,9 +1319,11 @@ Periodical reporting
 1 In accordance with Annex 5, the licence holder must submit reports to ENSI for
 
 the purpose of assessing the status and operation of the installation.30
+
 2 ENSI shall regulate the type, content, presentation and number of required reports
 
 in guidelines.31
+
 Art. 3832
 
 Reporting obligations in the area of nuclear safety
@@ -1490,10 +1502,12 @@ aforementioned in Annex 4.
 
 holder must submit all the required documentation together with an explanation of
 the reason for the changes.
+
 4 For modifications of technical specifications, the licence holder must also explain
 
 the method and technical criteria that have been used for assessing the impacts of the
 modifications on the safety of the installation.
+
 5 ENSI shall regulate the type, content, presentation and number of required applica-
 
 tion documents in guidelines.34
@@ -1521,6 +1535,7 @@ installation, up to its decommissioning or closure, and must adapt them to the c
 
 lation on the basis of records in accordance with Annex 3 and documents describing
 function tests and maintenance operations.
+
 3 All documentation must be securely archived until completion of the decommis-
 
 sioning, or until closure of the installation or expiry of the specified monitoring
@@ -1540,6 +1555,7 @@ Updating of plan or project concerning decommissioning and closure
 
 for the decommissioning of a nuclear installation or, in the case of a deep geological
 repository, the project for the monitoring period and the plan for closure.
+
 2 Updating is also required if:
 
 a.
@@ -1674,9 +1690,10 @@ scope of decommissioning activities;
 21
 
 732.11
-b.
 
 Nuclear Energy
+
+b.
 
 the various decommissioning stages, in particular the duration of any safe
 enclosure of the nuclear installation;
@@ -1863,10 +1880,12 @@ Clearance measurement of materials
 1 Anyone intending to remove materials as being non-radioactive from controlled
 
 zones of a nuclear installation must carry out a clearance measurement with appropriate quality assurance and document it.
+
 2 Quantities of material weighing more than 1,000 kilograms or with a volume
 
 greater than a cubic metre must be reported to ENSI at least 10 days prior to removal
 from the nuclear installation, and the required documentation must be submitted.39
+
 3 ENSI shall specify the detailed requirements on clearance measurement and report-
 
 ing in guidelines.40
@@ -1884,6 +1903,7 @@ scribes production, composition and properties. This documentation must be retai
 4 For the production of a conditioned waste package a type or individual permit
 
 issued by ENSI is necessary.41
+
 5 Applications must be accompanied by all documents that are necessary for assess-
 
 ment purposes, and these must provide information relating in particular to:
@@ -2144,10 +2164,11 @@ Test areas
 1 In test areas, the properties of the host rock of relevance to safety must be exam-
 
 ined in depth in order to confirm the safety.
-2 Before a deep geological repository may be put into operation, the technologies of
 
+2 Before a deep geological repository may be put into operation, the technologies of
 relevance to safety must be tested and their functional capacity must be ascertained.
 This concerns in particular:
+
 a.
 
 the emplacement of backfill material;
@@ -2174,6 +2195,7 @@ data must be collected in order to confirm long-term safety with a view to closu
 2 The obtained findings must be transferable to the processes going on in the main
 
 section. They form the basis for the decision on the closure of the repository.
+
 3 The following principles must be observed in connection with the design of the
 
 pilot section:
@@ -2207,6 +2229,7 @@ Backfilling
 1 The owner of a deep geological repository must backfill the storage caverns and
 
 galleries after the waste packages have been emplaced.
+
 2 Backfilling must be carried out in such a manner that long-term safety is assured
 
 and the recovery of the waste is possible without undue effort.
@@ -2218,6 +2241,7 @@ Monitoring period
 
 planned measures for monitoring the repository after emplacement of the waste has
 been completed. He must also propose a duration for the monitoring period.
+
 2 The Department orders the start of the monitoring period and specifies its duration.
 
 It may also extend this period as required.
@@ -2228,6 +2252,7 @@ Closure
 1 When closing a deep geological repository, its owner must backfill all excavations
 
 of the repository and seal the sections relevant for long-term safety and security.
+
 2 The closure project must describe the following aspects in particular:
 
 a.
@@ -2400,10 +2425,12 @@ paragraph 4.
 2 ENSI shall if applicable transmit the application to the specialist departments of
 
 the Confederation for review. For this it shall set an appropriate deadline.44
+
 3 The precondition for granting a permit is that the requirements of an underlying
 
 licence or order continue to be met and that the conditions specified in the licence or
 order are taken into account.
+
 4 …45
 
 Art. 7646
@@ -2647,13 +2674,11 @@ Barrier B
 SecuritySicherungszone
 zone
 B
-Security zone C C
-Sicherungszone
-Secur
-ity zone D D
-Sicherungszone
-Pr
-otected area
+Security zone C
+Sicherungszone C
+Secur ity zone D
+Sicherungszone D
+Pr otected area
 Sicherungsareal
 No access zone
 Durchfahrschutzareal
@@ -2911,8 +2936,8 @@ Ageing management A programme for monitoring ageing describes the status and mon
 programme
 of mechanical and electrical components as well as the structures of the
 nuclear installation.
-These procedures govern the safe operation of the installation, both in
 Normal- and
+These procedures govern the safe operation of the installation, both in
 emergency operating normal operating mode and in the event of accidents in accordance with
 procedures
 Article 8.
@@ -3110,25 +3135,23 @@ or sections)
 
 B2/B3
 
-S2 for SB, if
-relevant for
-building
-section
-
-S2 for SB
-S3 for SA
+M2 for
+MB
+M3
 
 Installation
 permit
 Operating
 licence
 
+S2 for SB
+S3 for SA
 G3
 
 R3
 
-G4
 Permits for
+G4
 commissioning
 and power or
 permanent
@@ -3140,9 +3163,10 @@ R4
 
 D2
 
-M2 for
-MB
-M3
+S2 for SB, if
+relevant for
+building
+section
 
 Manufacturing
 permits
@@ -3214,18 +3238,18 @@ R4
 
 Safety analysis report Construction and
 (SAR) for construction layout plans for
-licence
 buildings and main
-PSA for construction
-installations
 licence
+installations
+PSA for construction
 Specification of
+licence
 Concept for complete ambient conditions
-installation
 Quality management
+installation
 Hazard specifications programmes of main
-Layout plans for
 suppliers
+Layout plans for
 complete installation
 Applicable regulations
 Concepts for
@@ -3266,8 +3290,8 @@ surroundings
 
 Assumptions, models Evaluation of
 concerning behaviour commissioning tests
-of radioactive
 and results
+of radioactive
 substances
 Analysis of accidents
 and their impacts
@@ -3301,29 +3325,29 @@ and installation
 
 Building documentation
 
-Classification of
 Layout specifications / Detailed statics
+Classification of
 buildings and structures measurement criteria measurements and
-Conversion of hazard Assumed loads
 tension tests, load
-specifications into
+Conversion of hazard Assumed loads
 Supporting framework bearing capacity and
+specifications into
 engineering parameters models / preliminary suitability tests
-Foundation properties calculations
 Structural design
-Groundwater protection Main dimensions
+Foundation properties calculations
 Formwork and
-concept
+Groundwater protection Main dimensions
 Floor response spectra shielding plans
-Layout concepts
-Requirements on
+concept
 Procedure test
 Requirements on
-impermeability,
+Layout concepts
 Special manufacturing
-shielding walls
-groundwater
+impermeability,
+Requirements on
 requirements
+groundwater
+shielding walls
 protection, drainage, Quality testing plans
 lightning conductors,
 fire prevention
@@ -3376,19 +3400,19 @@ circuit diagrams and
 function diagrams
 
 System classification / Definitive system
-concepts
 specifications,
-Provisional system
+concepts
 including technical
-specifications
+Provisional system
 data
+specifications
 System circuit diagrams Layout plans
-Functions diagrams
 System circuit
+Functions diagrams
 List of mechanical and diagrams
 electrical components Function diagrams
-Safety assessment
 List of mechanical
+Safety assessment
 following modifications components
 
 42
@@ -3397,7 +3421,10 @@ following modifications components
 
 Nuclear Energy Ordinance
 
-M Mechanical engineering
+M
+
+Mechanical engineering
+
 M1
 
 M2
@@ -3451,7 +3478,10 @@ monitoring report
 Maintenance
 programmes
 
-E Electrical engineering and instrumentation & control
+E
+
+Electrical engineering and instrumentation & control
+
 E1
 
 E2
@@ -3495,9 +3525,12 @@ for single and seriesproduction parts
 
 732.11
 
+U
+
 Nuclear Energy
 
-U Radiation protection, waste management, emergency preparedness
+Radiation protection, waste management, emergency preparedness
+
 U1
 
 U2
@@ -3578,27 +3611,27 @@ personnel
 Integration into
 security report
 
-Risk analysis
 Specifications
-Project documents
+Risk analysis
 (building and layout,
-(site plan, building
+Project documents
 shafts, pipelines,
-plans, construction
+(site plan, building
 ventilation, means of
-schedule, etc.)
+plans, construction
 communication,
+schedule, etc.)
 Principles for security functions and
-zones, sequence of
 processes diagram,
-barriers, access and
+zones, sequence of
 energy supply, test
+barriers, access and
 escape routes, security certificates)
 during construction and Security regulations
-operation, security
 List of duties of
-organisation
+operation, security
 security personnel
+organisation
 (management and
 communication,
 equipment and
@@ -3758,8 +3791,8 @@ Content / deadline for submission
 Annual report on
 safety
 
-Report from each nuclear installation containing a
 Calendar year
+Report from each nuclear installation containing a
 summary and an assessment of operations and safety,
 operating state of the installation, site-related changes,
 organisational structure and personnel, radiation
@@ -3843,8 +3876,8 @@ end of the following month.
 Outage report:
 engineering
 
-Report by nuclear power plants with description and
 With each outage
+Report by nuclear power plants with description and
 evaluation of all measures important to safety, results
 and findings from activities during the outage.
 Submission:
@@ -3864,8 +3897,8 @@ the installation.
 Outage report:
 physics
 
-Report by nuclear power plants with the results and
 With each outage
+Report by nuclear power plants with the results and
 evaluation of physical reactor measurements for various
 output levels upon restart following the outage.
 Submission:
@@ -3899,8 +3932,8 @@ Report on
 surveillance of
 surroundings
 
-Report of nuclear power plants, central storage
 Quarterly
+Report of nuclear power plants, central storage
 installation, deep geological repositories and Paul
 Scherrer Institute concerning surveillance of the
 surroundings, with details concerning the discharge of
@@ -3932,8 +3965,8 @@ description of components and brief description of the
 cause for the unavailability.
 Reports must be submitted by 1 March the following
 year.
-List of PSA-relevant Report by nuclear power plants with a list of
 Calendar year
+List of PSA-relevant Report by nuclear power plants with a list of
 modifications to the modifications to the installation that could be of
 installation
 relevance to the PSA but have not yet been incorporated
@@ -3959,15 +3992,15 @@ Contents
 
 Event report
 
-Report about events and findings, with the following
 Following each
-content:
+Report about events and findings, with the following
 event or finding
+content:
 a. classification based on the criteria aforementioned subject to
-below, summary of events or finding and current
 reporting
-state of knowledge;
+below, summary of events or finding and current
 requirement
+state of knowledge;
 b. status of the installation prior to the event or at the
 time of the finding;
 c. course of the event and behaviour of the installation

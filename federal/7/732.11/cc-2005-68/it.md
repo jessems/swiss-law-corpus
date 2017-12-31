@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/68"
 title: "Ordinanza del 10 dicembre 2004 sull'energia nucleare (OENu)"
 short: "OENu"
 lang: "it"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20170601-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’energia nucleare
 732.11
 
 (OENu)
-del 10 dicembre 2004 (Stato 1° giugno 2017)
+del 10 dicembre 2004 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 visto l’articolo 101 capoverso 1 della legge federale del 21 marzo 20031 sull’energia
@@ -215,11 +215,11 @@ dell’afflusso esterno di acqua di raffreddamento.
 
 4 Nella progettazione di un impianto nucleare ai sensi dell’articolo 7 lettera c, gli
 
-incidenti di cui ai capoversi 2 e 3 vanno suddivisi in funzione della probabilità come
-stabilito nell’articolo 94 dell’ordinanza del 22 giugno 19944 sulla radioprotezione
+incidenti di cui ai capoversi 2 e 3 vanno suddivisi in funzione della frequenza come
+stabilito nell’articolo 123 dell’ordinanza del 26 aprile 20174 sulla radioprotezione
 (ORaP). Oltre all’evento iniziatore va ipotizzato un fallimento singolo indipendente.
-Occorre comprovare che le dosi di cui all’articolo 94 capoversi 2–5 ORaP possono
-essere rispettate.
+Occorre comprovare che le dosi di cui all’articolo 123 capoverso 2 lettere a–d ORaP
+possono essere rispettate.5
 5 Mediante analisi probabilistiche occorre dimostrare che il criterio dell’articolo 24
 capoverso 1 lettera b può essere rispettato. A questo riguardo possono essere considerate le misure preventive e lenitive di cui all’articolo 7 lettera d.
 6 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comuni-
@@ -248,23 +248,27 @@ Principi relativi alla progettazione di centrali nucleari
 
 1 Alle centrali nucleari si applicano in particolare i seguenti principi:
 
-a.
+4
+5
 
 4
 
-4
-
-le funzioni di sicurezza devono risultare efficaci anche qualora si verifichi
-un qualsivoglia fallimento singolo indipendente dall’evento iniziatore, ossia
-anche quando un componente non sia disponibile perché in manutenzione; è
 RS 814.501
+Nuovo testo giusta il n. 4 dell’all. 11 all’O del 26 apr. 2017 sulla radioprotezione, in
+vigore dal 1° gen. 2018 (RU 2017 4261).
 
 Energia nucleare. O
 
 732.11
 
+a.
+
+le funzioni di sicurezza devono risultare efficaci anche qualora si verifichi
+un qualsivoglia fallimento singolo indipendente dall’evento iniziatore, ossia
+anche quando un componente non sia disponibile perché in manutenzione; è
 considerato fallimento singolo il fallimento casuale di un componente laddove il componente perda la capacità di adempiere la prevista funzione di sicurezza; i fallimenti direttamente derivanti da tale fallimento casuale sono
 considerati parte integrante del fallimento singolo;
+
 b.
 
 le funzioni di sicurezza devono rispondere, per quanto possibile, ai principi
@@ -313,19 +317,14 @@ k.
 in caso di pari guadagno in termini di sicurezza, vanno preferite misure di
 prevenzione degli incidenti di cui all’articolo 7 lettera d rispetto a misure atte a lenire le conseguenze degli stessi.
 
-2 L’IFSN è incaricato di disciplinare mediante direttive i principi specifici per la
-progettazione di reattori ad acqua leggera.5
-
-5
-
-Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-
 5
 
 732.11
 
 Energia nucleare
+
+2 L’IFSN è incaricato di disciplinare mediante direttive i principi specifici per la
+progettazione di reattori ad acqua leggera.6
 
 Art. 11
 
@@ -370,7 +369,7 @@ il deposito possa essere chiuso entro alcuni anni.
 
 3 L’IFSN è incaricato di disciplinare mediante direttive i principi specifici per la
 
-progettazione dei siti per i depositi in strati geologici profondi.6
+progettazione dei siti per i depositi in strati geologici profondi.7
 Art. 12
 
 Principi relativi alla progettazione di altri impianti nucleari
@@ -392,13 +391,16 @@ sia disponibile una sufficiente capacità di deposito per il fabbisogno prevedib
 
 3 L’IFSN è incaricato di disciplinare, all’occorrenza, mediante direttive i principi
 
-specifici per la progettazione di altri tipi di impianti nucleari.7
+specifici per la progettazione di altri tipi di impianti nucleari.8
 
 6
 7
+8
 
 6
 
+Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
 sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
@@ -418,14 +420,14 @@ a.
 
 di licenze per la manipolazione di materiali nucleari;
 
-a.bis 8 di licenze per l’esportazione e l’intermediazione di tecnologia concernente
+a.bis 9 di licenze per l’esportazione e l’intermediazione di tecnologia concernente
 materiali nucleari;
 b.
 
 dell’approvazione di convenzioni sul ritiro di scorie radioattive o elementi
 combustibili esausti conformemente all’articolo 9 lettera d LENu.
 
-Art. 149
+Art. 1410
 
 Procedura di licenza per l’esportazione e l’intermediazione di
 materiali nucleari e di tecnologia concernente materiali nucleari
@@ -458,8 +460,8 @@ destinatario, dal trasportatore e dall’organizzatore del trasporto.
 
 domanda, in particolare:
 
-8
 9
+10
 
 a.
 
@@ -563,7 +565,7 @@ accertamenti preliminari o se sono venuti alla luce nuovi fatti.
 
 Energia nucleare. O
 
-Art. 1710
+Art. 1711
 
 732.11
 
@@ -591,7 +593,7 @@ Durata di validità
 
 Le licenze sono rilasciate per un periodo di dodici mesi al massimo e possono essere
 prorogate di sei mesi al massimo.
-Art. 1911
+Art. 1912
 Art. 20
 
 Conservazione della documentazione
@@ -604,7 +606,7 @@ Obbligo di notifica
 1 Nel trasporto di materiali nucleari, il titolare della licenza è tenuto a notificare
 
 all’IFSN in particolare i seguenti eventi e riscontri attinenti al settore della sicurezza
-interna:12
+interna:13
 a.
 
 superamento dei valori limite relativi all’intensità di dose, all’attività o alla
@@ -621,12 +623,12 @@ altri eventi e riscontri che compromettono o possono compromettere la sicurezza 
 
 2 Egli deve notificare senza indugio all’IFSN i seguenti eventi e riscontri attinenti al
 
-settore della sicurezza esterna:13
+settore della sicurezza esterna:14
 a.
-10
 11
 12
 13
+14
 
 sabotaggio e tentativo di sabotaggio;
 Nuovo testo giusta il n. 31 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
@@ -666,7 +668,7 @@ esterna.
 
 sugli eventi e riscontri attinenti al settore della sicurezza dev’essere allestito secondo
 l’allegato 6. Il rapporto relativo al settore della sicurezza dev’essere presentato e
-classificato entro 30 giorni.14
+classificato entro 30 giorni.15
 
 Capitolo 4: Impianti nucleari
 Sezione 1: Autorizzazione di massima
@@ -676,26 +678,27 @@ Impianti nucleari con esiguo potenziale di pericolo
 
 1 Gli impianti nucleari non necessitano di un’autorizzazione di massima, se la fre-
 
-quenza di tutti gli incidenti di cui all’articolo 8 capoversi 2 e 3 con una dose risultante superiore a 1 mSv per persone non professionalmente esposte a radiazioni ammonta al massimo a 10-6 all’anno; in aggiunta, per i depositi intermedi e i depositi in
-strati geologici profondi, la somma delle attività di tutti i nuclidi da depositare non
-deve superare 1013 LE conformemente all’appendice 3 colonna 9 ORaP15.
+quenza di tutti gli incidenti di cui all’articolo 8 capoversi 2 e 3 con una dose risultante superiore a 1 mSv per gli individui della popolazione ammonta al massimo a 10–6
+all’anno; in aggiunta, per i depositi intermedi e i depositi in strati geologici profondi,
+la somma delle attività di tutti i nuclidi da depositare non deve superare 1016 g LL
+conformemente all’allegato 3 colonna 9 ORaP16.17
 2 L’IFSN è incaricato di disciplinare mediante direttive la metodica e le condizioni
 
-marginali per l’analisi degli incidenti richiesta dal capoverso 1.16
+marginali per l’analisi degli incidenti richiesta dal capoverso 1.18
 Art. 23
 
 Documentazione relativa alla domanda
 
 Il richiedente di un’autorizzazione di massima deve presentare la documentazione
 seguente:
+a.
 
-14
 15
 16
+17
+18
 
 10
-
-a.
 
 il rapporto relativo alla sicurezza interna ed esterna, da cui risultano:
 1. le caratteristiche del sito;
@@ -704,20 +707,21 @@ il rapporto relativo alla sicurezza interna ed esterna, da cui risultano:
 4. i dati organizzativi e di personale importanti;
 5. inoltre per depositi in strati geologici profondi, la sicurezza a lungo
 termine;
-
-b.
-
-il rapporto d’impatto ambientale;
-
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
 sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 RS 814.501
+Nuovo testo giusta il n. 4 dell’all. 11 all’O del 26 apr. 2017 sulla radioprotezione, in
+vigore dal 1° gen. 2018 (RU 2017 4261).
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
 sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
 Energia nucleare. O
 
 732.11
+
+b.
+
+il rapporto d’impatto ambientale;
 
 c.
 
@@ -785,7 +789,7 @@ il rapporto sulla conformità del progetto con l’autorizzazione di massima.
 
 3 L’IFSN è incaricato di disciplinare mediante direttive il genere, il contenuto, la
 
-forma e il numero di esemplari della necessaria documentazione.17
+forma e il numero di esemplari della necessaria documentazione.19
 Art. 25
 
 Programma di gestione della qualità
@@ -794,11 +798,8 @@ Programma di gestione della qualità
 
 zione e i processi relativi alle fasi di progettazione e costruzione, compresi i meccanismi di collaborazione tra richiedente e ditte incaricate, come pure tra richiedente e
 autorità preposte al rilascio della licenza e autorità di vigilanza.
-2 Il programma di gestione della qualità deve tener conto dello stato attuale della
 
-tecnica in materia di sicurezza nucleare interna ed esterna.
-
-17
+19
 
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
 sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
@@ -809,19 +810,22 @@ sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
 Energia nucleare
 
+2 Il programma di gestione della qualità deve tener conto dello stato attuale della
+
+tecnica in materia di sicurezza nucleare interna ed esterna.
 3 Il richiedente è tenuto a fare verificare periodicamente il programma da organi
 
 esterni in base agli attuali standard industriali e, all’occorrenza, ad aggiornarlo.
 4 L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati cui deve
 
-adempiere il programma di gestione della qualità.18
+adempiere il programma di gestione della qualità.20
 Art. 26
 
 Nullaosta
 
 1 Per quanto concerne gli edifici e le parti dell’impianto che necessitano del nul-
 
-laosta conformemente alla licenza di costruzione, l’IFSN rilascia il nullaosta per:19
+laosta conformemente alla licenza di costruzione, l’IFSN rilascia il nullaosta per:21
 a.
 
 la realizzazione di parti della costruzione, compresi elementi di rinforzo incementati e la posa dell’armatura o il montaggio di elementi della costruzione in acciaio, come pure per la metodica in caso di interventi nella costruzione grezza e per rinforzi posati successivamente;
@@ -839,7 +843,7 @@ il montaggio di sistemi meccanici ed elettrici, compresa la relativa strumentazi
 per la valutazione della domanda come previsto nell’allegato 4.
 3 L’IFSN è incaricato di disciplinare mediante direttive il genere, il contenuto, la
 
-forma e il numero di esemplari della necessaria documentazione.20
+forma e il numero di esemplari della necessaria documentazione.22
 Art. 27
 
 Documentazione relativa alla costruzione
@@ -857,12 +861,11 @@ aggiornate nella documentazione.
 4 A conclusione della disattivazione, il titolare della licenza deve consegnare la
 
 documentazione all’IFSN, dopo la chiusura dell’impianto o la scadenza del termine
-di sorveglianza al Dipartimento.21
-
-18
-19
+di sorveglianza al Dipartimento.23
 20
 21
+22
+23
 
 12
 
@@ -879,7 +882,7 @@ Energia nucleare. O
 
 732.11
 
-5 L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati concernenti la documentazione e la sua conservazione.22
+5 L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati concernenti la documentazione e la sua conservazione.24
 
 Sezione 3: Licenza d’esercizio
 Art. 28
@@ -908,7 +911,7 @@ alla licenza di costruzione.
 
 2 L’IFSN è incaricato di disciplinare mediante direttive il genere, il contenuto, la
 
-forma e il numero di esemplari della necessaria documentazione.23
+forma e il numero di esemplari della necessaria documentazione.25
 Art. 29
 
 Nullaosta
@@ -950,11 +953,11 @@ di combustibile esausti o scorie altamente attive.
 alla valutazione della domanda come previsto nell’allegato 4.
 3 L’IFSN è incaricato di disciplinare mediante direttive il genere, il contenuto, la
 
-forma e il numero di esemplari della necessaria documentazione.24
+forma e il numero di esemplari della necessaria documentazione.26
 
-22
-23
 24
+25
+26
 
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
 sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
@@ -1032,7 +1035,7 @@ un organo responsabile dell’esercizio tecnico dell’impianto nucleare,
 dotato delle necessarie competenze e risorse e che si assuma la responsabilità delle
 decisioni in materia di sicurezza interna ed esterna.
 L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati in materia
-di organizzazione.25
+di organizzazione.27
 
 Art. 31
 
@@ -1041,7 +1044,7 @@ Sistema di gestione della qualità per l’esercizio
 Il sistema di gestione della qualità per l’esercizio deve adempiere in particolare i
 seguenti requisiti:
 
-25
+27
 
 14
 
@@ -1150,8 +1153,8 @@ Energia nucleare
 
 3 L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati relativi
 
-alle valutazioni sistematiche della sicurezza interna ed esterna.26
-Art. 3427
+alle valutazioni sistematiche della sicurezza interna ed esterna.28
+Art. 3429
 
 Verifica approfondita della sicurezza nelle centrali nucleari
 
@@ -1191,7 +1194,7 @@ lungo termine ai sensi dell’articolo 34a.
 prevedere agevolazioni per le centrali nucleari per il periodo successivo alla messa
 fuori servizio definitiva oppure esonerarle integralmente dall’obbligo di presentare
 una VPS.
-Art. 34a28
+Art. 34a30
 
 Prova della sicurezza per l’esercizio a lungo termine
 
@@ -1199,9 +1202,9 @@ Prova della sicurezza per l’esercizio a lungo termine
 
 seguenti indicazioni:
 
-26
-27
 28
+29
+30
 
 16
 
@@ -1256,7 +1259,7 @@ tare l’avvenuta verifica dell’impianto relativamente agli effetti dell’inv
 dell’impianto.
 4 L’IFSN è incaricata di disciplinare mediante direttive i metodi e la portata della
 
-sorveglianza dell’invecchiamento.29
+sorveglianza dell’invecchiamento.31
 Art. 36
 
 Stato attuale della scienza e della tecnica e esperienze d’esercizio in
@@ -1294,7 +1297,7 @@ lo stato attuale della tecnica in impianti nucleari paragonabili e in altri impo
 seguire le esperienze d’esercizio di impianti paragonabili e valutarne
 l’importanza per il suo impianto.
 
-29
+31
 
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
 sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
@@ -1311,11 +1314,11 @@ Rapporti periodici
 
 1 Il titolare della licenza presenta all’IFSN i rapporti di valutazione dello stato e
 
-dell’esercizio dell’impianto secondo l’allegato 5.30
+dell’esercizio dell’impianto secondo l’allegato 5.32
 2 L’IFSN è incaricato di disciplinare mediante direttive i requisiti per il genere, il
 
-contenuto, la forma e il numero di esemplari dei suddetti rapporti.31
-Art. 3832
+contenuto, la forma e il numero di esemplari dei suddetti rapporti.33
+Art. 3834
 
 Obblighi di notifica nel settore della sicurezza interna
 
@@ -1383,9 +1386,9 @@ l’allegato 6.
 le notifiche secondo i capoversi 1 e 2 e per la classificazione di eventi e riscontri
 secondo il capoverso 3.
 
-30
-31
 32
+33
+34
 
 18
 
@@ -1398,7 +1401,7 @@ sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
 Energia nucleare. O
 
-Art. 3933
+Art. 3935
 
 732.11
 
@@ -1465,7 +1468,7 @@ Modifiche soggette a nullaosta
 
 gette a nullaosta secondo l’articolo 65 capoverso 3 LENu in particolare:
 
-33
+35
 
 a.
 
@@ -1519,7 +1522,7 @@ fornire la documentazione necessaria ai fini della valutazione della domanda, un
 criteri tecnici in base ai quali egli valuta le ripercussioni delle modifiche sulla sicurezza dell’impianto.
 5 L’IFSN è incaricato di disciplinare mediante direttive il genere, il contenuto, la
 
-forma e il numero di esemplari della necessaria documentazione.34
+forma e il numero di esemplari della necessaria documentazione.36
 Art. 41
 
 Documentazione
@@ -1539,11 +1542,11 @@ disattivazione rispettivamente sino alla chiusura o sino alla scadenza del termi
 sorveglianza.
 4 A conclusione della disattivazione deve consegnare la documentazione all’IFSN,
 
-dopo la chiusura o dopo la scadenza del termine di sorveglianza al dipartimento.35
-5 L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati concernenti la documentazione e la sua conservazione.36
-34
-35
+dopo la chiusura o dopo la scadenza del termine di sorveglianza al dipartimento.37
+5 L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati concernenti la documentazione e la sua conservazione.38
 36
+37
+38
 
 20
 
@@ -1742,7 +1745,7 @@ f.
 
 in caso di disattivazione di centrali nucleari, anche lo smontaggio del recipiente in pressione del reattore e delle parti dell’edificio circostanti.
 
-Art. 4837
+Art. 4839
 
 Rapporto sulla disattivazione
 
@@ -1784,7 +1787,7 @@ Categorie di scorie radioattive
 Le scorie radioattive devono venir suddivise in vista del loro smaltimento nelle
 seguenti categorie:
 
-37
+39
 
 a.
 
@@ -1856,7 +1859,7 @@ la concezione in materia d’informazione.
 anni.
 3 L’IFSN e l’Ufficio federale sono competenti per la verifica e la sorveglianza del
 
-rispetto del programma.38
+rispetto del programma.40
 
 Sezione 2: Declassamento e condizionamento
 Art. 53
@@ -1869,10 +1872,10 @@ materiali inattivi deve eseguire e documentare un declassamento qualitativamente
 garantito.
 2 Quantitativi di materiale superiori a 1000 kg o a 1 m3 devono essere notificati
 
-all’IFSN almeno dieci giorni prima della prevista evacuazione dall’impianto nucleare. I documenti probatori devono essere allegati alla notifica.39
+all’IFSN almeno dieci giorni prima della prevista evacuazione dall’impianto nucleare. I documenti probatori devono essere allegati alla notifica.41
 
-38
-39
+40
+41
 
 24
 
@@ -1887,7 +1890,7 @@ Energia nucleare. O
 
 3 L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati per il
 
-declassamento e per l’obbligo di notifica.40
+declassamento e per l’obbligo di notifica.42
 Art. 54
 
 Condizionamento
@@ -1906,7 +1909,7 @@ dev’essere conservata e consegnata all’impresa incaricata di attuare le succ
 operazioni di smaltimento.
 4 Per la produzione di un fusto di scorie condizionate occorre presentare all’IFSN
 
-una domanda d’approvazione singola o d’approvazione per tipo.41
+una domanda d’approvazione singola o d’approvazione per tipo.43
 5 La domanda dev’essere corredata della documentazione necessaria alla valutazione
 
 e contenere in particolare informazioni circa:
@@ -1928,7 +1931,7 @@ la documentazione.
 
 6 L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati per il
 
-condizionamento e per la documentazione della domanda.42
+condizionamento e per la documentazione della domanda.44
 
 Sezione 3: Manipolazione di scorie radioattive
 Art. 55
@@ -1937,9 +1940,9 @@ Competenza
 
 L’Ufficio federale è competente per il rilascio:
 
-40
-41
 42
+43
+44
 
 a.
 
@@ -2350,13 +2353,13 @@ dati geologici secondo il capoverso 1 regolano contrattualmente l’accesso a qu
 dati e la loro utilizzazione.
 
 Capitolo 6: Procedura, informazione e promozione
-Art. 7343
+Art. 7345
 
 Parere dell’IFSN
 
 L’IFSN esprime il suo parere in merito alle domande di licenze e d’approvazione di
 progetti secondo gli articoli 49–63 LENu.
-43
+45
 
 30
 
@@ -2399,13 +2402,13 @@ la domanda di approvazione singola o approvazione del tipo secondo l’articolo 
 
 2 L’IFSN sottopone, per parere, la domanda di nullaosta o approvazione ai servizi
 specializzati della Confederazione. Esse fissano a questo proposito un adeguato
-termine.44
+termine.46
 3 Il nullaosta è rilasciato se le condizioni dell’autorizzazione o della decisione su cui
 
 si fonda il nullaosta sono come sempre rispettate e gli oneri previsti dall’autorizzazione o dalla decisione sono considerati.
-4 …45
+4 …47
 
-Art. 7646
+Art. 7648
 
 Obbligo di informazione in caso di eventi e riscontri particolari
 relativi alla sicurezza nucleare
@@ -2427,9 +2430,9 @@ livello 2 della scala INES secondo l’allegato 6).
 2 In caso di particolari eventi e riscontri di interesse pubblico che non soggiacciono
 
 al capoverso 1, l’IFSN provvede a informare l’opinione pubblica.
-44
-45
 46
+47
+48
 
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
 sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
@@ -2454,7 +2457,7 @@ sicurezza interna ed esterna degli impianti nucleari nonché dello smaltimento d
 scorie nucleari.
 2 Il sostegno avviene in forma di aiuti finanziari o attraverso la partecipazione di
 
-collaboratori dell’Ufficio federale o dell’IFSN.47
+collaboratori dell’Ufficio federale o dell’IFSN.49
 
 Capitolo 7: Disposizioni penali e finali
 Art. 78
@@ -2475,19 +2478,19 @@ Abrogazione del diritto previgente
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza dell’11 luglio 197948 sulla procedura per l’autorizzazione di massima agli impianti nucleari con licenza di sito;
+ordinanza dell’11 luglio 197950 sulla procedura per l’autorizzazione di massima agli impianti nucleari con licenza di sito;
 
 2.
 
-ordinanza del 27 novembre 198949 sui provvedimenti preparativi;
+ordinanza del 27 novembre 198951 sui provvedimenti preparativi;
 
 3.
 
-ordinanza del 18 gennaio 198450 sull’energia nucleare;
+ordinanza del 18 gennaio 198452 sull’energia nucleare;
 
 4.
 
-ordinanza del 14 marzo 198351 concernente la sorveglianza degli impianti
+ordinanza del 14 marzo 198353 concernente la sorveglianza degli impianti
 nucleari.
 
 Art. 81
@@ -2496,11 +2499,11 @@ Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato 7.
 
-47
-48
 49
 50
 51
+52
+53
 
 32
 
@@ -2523,7 +2526,7 @@ Disposizione transitoria
 Nel definire la portata del riequipaggiamento di impianti nucleari che sono stati
 messi in servizio prima dell’entrata in vigore della LENu, occorre adempiere i
 requisiti e principi previsti negli articoli 7–12 tenuto conto dell’articolo 22 capoverso 2 lettera g LENu.
-Art. 82a52
+Art. 82a54
 
 Disposizione transitoria relativa alla modifica del 26 aprile 2017
 
@@ -2537,7 +2540,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° febbraio 2005.
 
-52
+54
 
 Introdotto dal n. I dell’O del 26 apr. 2017, in vigore dal 1° giu. 2017 (RU 2017 2829).
 
@@ -2547,14 +2550,15 @@ Introdotto dal n. I dell’O del 26 apr. 2017, in vigore dal 1° giu. 2017 (RU 2
 
 Energia nucleare
 
-Allegato 153
+Allegato 155
 (art. 4)
 
 Definizioni
 Nella presente ordinanza, s’intende per:
 
-53
-54
+55
+
+56
 
 34
 
@@ -2569,8 +2573,8 @@ un trasporto che può pregiudicare la sicurezza;
 
 c.
 
-declassamento: la prova effettuata tramite misurazioni, atta ad accertare che
-materiali non rientrano più nel campo d’applicazione dell’ORaP54;
+declassamento: prova dell’esenzione dall’obbligo di licenza e dalla vigilanza
+secondo l’articolo 106 ORaP56;
 
 d.
 
@@ -2595,9 +2599,9 @@ specificati e conformemente alle prescrizioni vigenti;
 
 h.
 
-classificazione ai fini della sicurezza interna: la suddivisione delle costruzioni, dei sistemi e degli equipaggiamenti di un impianto nucleare in classi di
-costruzione, di sicurezza e di terremoto sulla base della loro importanza per
-la sicurezza nucleare interna;
+classificazione ai fini della sicurezza interna: la suddivisione delle costruzioni, dei sistemi e degli equipaggiamenti di un impianto nucleare in classi
+di costruzione, di sicurezza e di terremoto sulla base della loro importanza
+per la sicurezza nucleare interna;
 
 i.
 
@@ -2621,14 +2625,15 @@ l.
 Stato partner: Stato che partecipa a misure di controllo internazionali non
 vincolanti dal profilo del diritto internazionale e sostenute dalla Svizzera.
 
-Aggiornato dal n. 1 dell’all. 8 all’O del 3 giu. 2016 sul controllo dei beni a duplice impiego, in vigore dal 1° lug. 2016 (RU 2016 2195).
+Aggiornato dal n. 1 dell’all. 8 all’O del 3 giu. 2016 sul controllo dei beni a duplice impiego (RU 2016 2195) e dal n. 4 dell’all. 11 all’O del 26 apr. 2017 sulla radioprotezione, in
+vigore dal 1° gen. 2018 (RU 2017 4261).
 RS 814.501
 
 732.11
 
 Energia nucleare. O
 
-Allegato 255
+Allegato 257
 (art. 9 cpv. 2)
 
 Principi per la sicurezza esterna di impianti nucleari, materiali
@@ -2667,7 +2672,7 @@ Durchfahrschutzareal
 
 Le diverse barriere di sicurezza esterna assolvono le seguenti funzioni:
 
-55
+57
 
 –
 
@@ -2851,7 +2856,7 @@ luogo e la procedura di trasferimento della responsabilità del trasporto.
 
 Energia nucleare. O
 
-Allegato 356
+Allegato 358
 (art. 28 e 41)
 
 Documentazione relativa all’esercizio
@@ -2880,8 +2885,8 @@ parte integrante del regolamento.
 Regolamento di
 radioprotezione
 
-Il regolamento di radioprotezione disciplina i compiti del titolare della
-licenza d’esercizio in materia di radioprotezione, in particolare la
+Il regolamento di radioprotezione disciplina i compiti del titolare
+della licenza d’esercizio in materia di radioprotezione, in particolare la
 misurazione dei rilasci radioattivi nei dintorni dell’impianto e la
 radioprotezione delle persone impiegate nella zona controllata
 dell’impianto nucleare.
@@ -2906,11 +2911,22 @@ l’efficacia.
 Rapporto sulla
 sicurezza interna
 
+58
+
 Il rapporto sulla sicurezza interna descrive gli aspetti tecnici e
 organizzativi dell’impianto nucleare. Esso costituisce la base per la
 valutazione continua della sicurezza. Per un deposito in strati geologici
 profondi, il documento include in particolare la prova della sicurezza a
 lungo termine dopo la chiusura del deposito.
+
+Aggiornato dal n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare (RU 2008 5747) e dal n. 4 dell’all. 11 all’O del 26 apr. 2017 sulla radioprotezione, in vigore dal 1° gen. 2018 (RU 2017 4261).
+
+39
+
+732.11
+
+Energia nucleare
 
 Rapporto sulla
 sicurezza esterna
@@ -2919,17 +2935,6 @@ Il rapporto sulla sicurezza interna concernente gli impianti nucleari
 descrive lo stato attuale delle misure sulla sicurezza interna secondo le
 direttive dell’IFSN. Il rapporto sulla sicurezza interna deve essere
 archiviato.
-
-56
-
-Aggiornato dal n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-
-39
-
-732.11
-
-Energia nucleare
 
 Specifiche tecniche
 
@@ -2992,18 +2997,24 @@ relativi all’esercizio e importanti operazioni di comando, come pure le
 divergenze constatate nei dati d’esercizio e nelle misurazioni importanti
 per la sicurezza.
 
+40
+
+Energia nucleare. O
+
 Diario di guardia
+
+732.11
 
 Nel diario di guardia vengono riportati i nomi e le ripartizioni dei
 compiti dei collaboratori del gruppo di guardia nonché i controlli di
 routine, l’attività di pattugliamento, le osservazioni e gli eventi
 straordinari, nonché i contatti con i servizi esterni.
 
-40
+41
 
 732.11
 
-Energia nucleare. O
+Energia nucleare
 
 Allegato 4
 (art. 24, 26, 28, 29, 40)
@@ -3069,11 +3080,11 @@ MB
 
 altri equipaggiamenti meccanici delle classi di sicurezza 1–4.
 
-41
+42
 
 732.11
 
-Energia nucleare
+Energia nucleare. O
 
 1. Documenti secondo tipo di domanda e settori specialistici
 Settore specia- G
@@ -3163,6 +3174,14 @@ fabbricazione
 Licenza di
 esercizio
 
+D2
+
+M2 per
+MB M3
+
+Nullaosta di
+montaggio
+
 S2 per SB S3
 per SA
 G3
@@ -3178,16 +3197,6 @@ l’esercizio
 continuativo
 
 R4
-
-42
-
-D2
-
-M2 per
-MB M3
-
-Nullaosta di
-montaggio
 
 P2
 
@@ -3211,9 +3220,11 @@ D4
 
 P4
 
+43
+
 732.11
 
-Energia nucleare. O
+Energia nucleare
 
 2. Documenti secondo i settori specialistici
 G
@@ -3250,6 +3261,8 @@ manutenzione e la
 sorveglianza
 dell’invecchiamento
 
+R
+
 Piani di costruzione e Programmi di messa
 di disposizione degli in esercizio
 edifici e degli
@@ -3275,8 +3288,6 @@ valutazione dei risultati
 Risultati dei test preesercizio e dei test
 nucleari di messa in
 esercizio
-
-R
 
 Tecnica dei reattori
 
@@ -3307,6 +3318,8 @@ loro ripercussioni
 sull’impianto e sui
 dintorni
 
+44
+
 R3
 
 R4
@@ -3324,13 +3337,11 @@ Programmi di messa
 in esercizio
 Progettazione definitiva del nocciolo
 
-43
-
 732.11
 
-B
+Energia nucleare. O
 
-Energia nucleare
+B
 
 Tecnica delle costruzioni
 
@@ -3459,13 +3470,13 @@ meccanici
 sistemi e schemi di
 funzionamento
 
-44
+45
 
 732.11
 
-Energia nucleare. O
-
 M
+
+Energia nucleare
 
 Ingegneria meccanica
 
@@ -3543,8 +3554,6 @@ E4
 Basi degli equipaggiamenti Progettazione
 elettrici
 
-E2
-
 Prove dell’esecuzione
 
 Messa in esercizio e
@@ -3577,13 +3586,15 @@ Rapporto sulla
 garanzia della qualità
 Programmi di manutenzione
 
-45
+46
+
+E2
 
 732.11
 
-U
+Energia nucleare. O
 
-Energia nucleare
+U
 
 Radioprotezione, gestione delle scorie, protezione in caso d’emergenza
 
@@ -3707,8 +3718,6 @@ obblighi del
 personale addetto alla
 sicurezza esterna
 
-46
-
 Test di funzionamento
 e collaudo degli
 equipaggiamenti della
@@ -3721,11 +3730,13 @@ Integrazione nel
 rapporto sulla
 sicurezza esterna
 
+47
+
 732.11
 
-Energia nucleare. O
-
 P
+
+Energia nucleare
 
 Organizzazione d’esercizio a livello di personale
 
@@ -3804,6 +3815,9 @@ di sicurezza 1–4.
 
 Gli equipaggiamenti elettrici vengono suddivisi in due classi di sicurezza in funzione
 della loro importanza per la sicurezza nucleare:
+
+48
+
 a.
 
 equipaggiamenti classificati 1E: equipaggiamenti elettrici relativi ai componenti e ai sistemi meccanici assegnati alle classi di sicurezza 1–3 nonché sistemi di sicurezza elettrici e strumentali;
@@ -3813,11 +3827,9 @@ b.
 equipaggiamenti classificati 0E: altri equipaggiamenti e sistemi elettrici che
 possono anche svolgere funzioni importanti per la sicurezza.
 
-47
+Energia nucleare. O
 
 732.11
-
-Energia nucleare
 
 3.2. Classi di terremoti (EK)
 Gli equipaggiamenti elettrici e meccanici vengono suddivisi in 2 classi di terremoti
@@ -3839,9 +3851,6 @@ sono considerati come non classificati per i terremoti.
 
 3.3. Classi di fabbricati nucleari (BK)
 Le costruzioni vengono suddivise in due classi di fabbricati nucleari (BK) in funzione della loro importanza per la sicurezza nucleare e per la radioprotezione:
-
-48
-
 a.
 
 BK I: fabbricati in cui sono integrati equipaggiamenti elettrici e meccanici
@@ -3852,11 +3861,13 @@ b.
 BK II: fabbricati in cui sono integrati equipaggiamenti elettrici e meccanici
 della CT II o non classificati per i terremoti.
 
+49
+
 732.11
 
-Energia nucleare. O
+Energia nucleare
 
-Allegato 557
+Allegato 559
 (art. 37)
 
 Rendiconto periodici
@@ -3916,20 +3927,20 @@ manutenzione.
 Da inoltrare al più tardi entro la fine del mese successivo
 al trimestre.
 
-57
+59
+
+50
 
 Periodicità
 
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
 sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
-49
-
 732.11
 
-Rapporto
+Energia nucleare. O
 
-Energia nucleare
+Rapporto
 
 Contenuto/termine d’inoltro
 
@@ -3996,8 +4007,6 @@ dosimetria
 
 Anno civile
 
-50
-
 Rapporto degli impianti nucleari con dati sulle dosi
 collettive, la ripartizione delle dosi, le dosi individuali e
 le dosi collettive specifiche per ogni genere di attività
@@ -4005,9 +4014,11 @@ lavorativa.
 Da inoltrare al più tardi entro il 1° marzo dell’anno
 successivo.
 
+51
+
 732.11
 
-Energia nucleare. O
+Energia nucleare
 
 Rapporto
 
@@ -4075,77 +4086,114 @@ dell’impianto
 rilevanti per l’APS Da inoltrare al più tardi entro il 1° marzo dell’anno
 successivo.
 
-51
+52
 
 732.11
 
-Energia nucleare
+Energia nucleare. O
 
-Allegato 658
+Allegato 660
 (art. 21 e 38)
 
 Rapporto su eventi e riscontri nell’ambito della sicurezza interna
+A. Rapporto su eventi e rapporto sulle misure successive
 Rapporto
 
 Contenuto
 
 Periodicità
 
-Rapporto d’evento Rapporto su eventi e riscontri prodottisi nell’impianto
-Ad ogni evento
-contenente:
-o riscontro che
-a. classificazione in base ai criteri sottostanti, descrizione soggiace
-sintetica dell’evento o del riscontro e conclusioni al
+Rapporto
+d’evento
+
+Rapporto su eventi e riscontri prodottisi nell’impianto Ad ogni evento o
+e contenente:
+riscontro che
+a. classificazione in base ai criteri sottostanti,
+soggiace
+descrizione sintetica dell’evento o del riscontro e
 all’obbligo di
-momento note;
+conclusioni al momento note;
 notifica
-b. stato dell’impianto prima dell’evento o al momento del
-riscontro;
+b. stato dell’impianto prima dell’evento o al momento
+del riscontro;
 c. svolgimento dell’evento e risposta dell’impianto o
 genere di riscontro;
 d. causa dell’evento o del riscontro;
 e. misure immediate;
 f. allegati.
-Rapporto sulle
-Rapporto su eventi e riscontri, prodottisi nell’impianto
-misure successive contenente:
+
+Rapporto
+sulle misure
+successive
+
+Rapporto su eventi e riscontri prodottisi nell’impianto
+e contenente:
 a. misure successive;
 b. valutazione dell’importanza per la sicurezza;
 c. allegati.
 
-Ad ogni evento
-e riscontro che
+Ad ogni evento o
+riscontro che
 soggiace
 all’obbligo di
 notifica
 
-Classificazione di eventi e riscontri
-Eventi e riscontri vanno classificati secondo le loro conseguenze per la sicurezza
-nucleare secondo la scala di valutazione internazionale (INES) dell’AIEA. Questa
-scala conta 7 livelli con importanza decrescente da 7 a 1. Il livello 0 viene attribuito
-a eventi e riscontri non significativi per la sicurezza (ma che sono tuttavia degni di
-nota). La scala di valutazione non considera gli eventi e i riscontri non significativi
-per la sicurezza nucleare (cfr. INES User’s Manual edizione 2008, AIEA, Vienna
-2009). Oltre ad essere classificati conformemente alla scala INES dal punto di vista
-della sicurezza nucleare, gli eventi e i riscontri di interesse pubblico constatabili al di
-fuori dell’impianto vengono classificati anche quali eventi o riscontri Ö.
+B. Categorizzazione di eventi e riscontri
+1. Classificazione:
+Eventi e riscontri di cui agli articoli 21 capoverso 1 e 38 capoverso 3 lettere a e c
+vanno classificati come segue.
+Classe
 
-1. …
+Criteri
 
-58
+Emergenza generale
+(General Emergency)
 
-52
+Evento che costituisce un serio rischio radiologico attuale o previsto
+per i dintorni e che rende assolutamente necessaria la preparazione o
+l’attuazione di misure di protezione in prossimità degli impianti
+nucleari.
 
-Aggiornato dal n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare (RU 2008 5747) e dall’art. 20 n. 3 dell’O del 20 ott. 2010 sulla
-protezione d’emergenza, in vigore dal 1° gen. 2011 (RU 2010 5191).
+Emergenza nell’area evento che potrebbe trasformarsi in un’emergenza generale o che
+del sito
+rappresenta un serio rischio radiologico nell’area del sito. È possibile
+(Site Area Emergency) un rischio radiologico futuro (previsto) per i dintorni che rende necessario l’intervento dello stato maggiore d’emergenza dell’impianto
+nucleare e di organizzazioni d’emergenza esterne.
+
+60
+
+Nuovo testo giusta il n. 4 dell’all. 11 all’O del 26 apr. 2017 sulla radioprotezione, in
+vigore dal 1° gen. 2018 (RU 2017 4261).
+
+53
 
 732.11
 
-Energia nucleare. O
+Energia nucleare
 
-2. Scala di valutazione internazionale AIEA-INES
+Classe
+
+Criteri
+
+Allerta
+(Alert)
+
+Evento che conduce a un abbassamento notevole del grado di protezione per il personale addetto all’esercizio o che potrebbe trasformarsi
+in un’emergenza nell’area del sito o in un’emergenza generale e, a
+seconda dell’evento, potrebbe richiedere anche l’intervento dello stato
+maggiore d’emergenza o di stati maggiori ristretti dell’impianto
+nucleare.
+
+Evento che soggiace Evento o riscontro significativo per la sicurezza nucleare, ma che non
+all’obbligo di notifica rappresenta un’emergenza.
+
+2. Classificazione in base alla scala internazionale degli eventi INES
+dell’AIEA
+Gli eventi e i riscontri di cui all’articolo 21 capoverso 1 e all’articolo 38 capoverso 3
+lettere a e c devono inoltre essere classificati in base alla scala internazionale degli
+eventi INES dell’AIEA (cfr. INES User’s Manual edizione 2008, AIEA, Vienna
+2009).
 Livello
 
 Denominazione
@@ -4159,15 +4207,14 @@ Incidente grave
 – Rilascio nei dintorni dell’impianto di gran parte
 dell’inventario del nocciolo, sotto forma di una
 miscela di sostanze radioattive a breve e lunga
-vita media (in quantità radiologicamente
-equivalenti a più di 10 000 TBq di iodio131).
+vita media (in quantità radiologicamente equivalenti a più di 50 000 TBq di iodio 131).
 
 6
 
 Incidente serio
 
 – Rilascio nei dintorni dell’impianto di sostanze
-radioattive (in quantità radiologicamente equivalenti a iodio 131 fra i 1000 e i 10 000 TBq).
+radioattive (in quantità radiologicamente equivalenti a iodio 131 fra i 5000 e i 50 000 TBq).
 
 5
 
@@ -4175,8 +4222,7 @@ Incidente con pericolo per i
 dintorni dell’impianto
 
 – Rilascio nei dintorni dell’impianto di sostanze
-radioattive (in quantità radiologicamente
-equivalenti a iodio 131 fra i 100 e i 1000 TBq).
+radioattive (in quantità radiologicamente equivalenti a iodio 131 fra i 500 e i 5000 TBq).
 – Grave danneggiamento del nocciolo e rilascio di
 una grande quantità di radioattività all’interno
 dell’impianto.
@@ -4188,24 +4234,35 @@ significativo per i dintorni
 dell’impianto
 
 – Rilascio nei dintorni dell’impianto di sostanze
-radioattive in quantità superiore ai valori limite
-consentiti che comporta per le persone più esposte alle radiazioni una dose dell’ordine di alcuni
-millisievert.
+radioattive in quantità superiore ai limiti consentiti che comporta per le persone più esposte alle
+radiazioni una dose dell’ordine di alcuni millisievert.
 – Danneggiamento parziale del nocciolo del
 reattore dovuto a cause meccaniche o a fusione.
 – Irradiazione del personale risultante in un’alta
 probabilità di decesso a breve termine.
+
+54
+
+732.11
+
+Energia nucleare. O
+
+Livello
+
+Denominazione
+
+Criteri
 
 3
 
 Avaria seria
 
 – Rilascio nei dintorni dell’impianto di sostanze
-radioattive in quantità superiore ai valori limite
-consentiti che comporta per le persone più esposte alle radiazioni una dose dell’ordine di alcuni
-decimi di millisievert.
+radioattive in quantità superiore ai limiti consentiti che comporta per le persone più esposte alle
+radiazioni una dose dell’ordine di alcuni decimi
+di millisievert.
 – Irradiazione del personale tale da rendere verosimili patologie acute da radiazioni. Grave contaminazione nell’impianto.
-– Avarie che, in concomitanza coll’ulteriore
+– Avarie che, in concomitanza con l’ulteriore
 fallimento di sistemi di sicurezza, potrebbero
 portare ad incidenti; oppure una situazione in cui
 i sistemi di sicurezza non sarebbero in grado di
@@ -4218,138 +4275,34 @@ Avaria
 – Evento o riscontro caratterizzato da importanti
 disfunzioni dei sistemi di sicurezza ma con un
 sufficiente margine di sicurezza da ovviare anche
-ad ulteriori fallimenti. Eventi e riscontri del
-livello 1, ma che fanno intravedere in aggiunta
-significative lacune organizzative o relative alla
-cultura della sicurezza.
+ad ulteriori fallimenti. Eventi e riscontri del livello 1, ma che fanno intravedere in aggiunta significative lacune organizzative o relative alla cultura della sicurezza.
 – Evento con un’irradiazione del personale maggiore della dose limite annua. Diffusione significativa di radioattività all’interno dell’impianto
 non prevedibile in base alla progettazione.
-
-53
-
-732.11
-
-Energia nucleare
-
-Livello
-
-Denominazione
-
-Criteri
 
 1
 
 Anomalia
 
 – Anomalia non prevista dalle condizioni di
-esercizio prescritte. Può essere riconducibile al
+esercizio prescritte. Piò essere riconducibile al
 mancato funzionamento di equipaggiamenti, a
 errori umani o a lacune procedurali. Evento o
-riscontro senza conseguenze dirette sulla
-sicurezza, ma caratterizzato da notevoli lacune
-organizzative o relative alla cultura della
-sicurezza .
+riscontro senza conseguenze dirette sulla sicurezza, ma caratterizzato da notevoli lacune organizzative o relative alla cultura della sicurezza.
 
 0
 
-Eventi e riscontri non significativi – Eventi e riscontri che non comportano il superaper la sicurezza
-mento di valori limite e condizioni d’esercizio e
-che possono essere gestiti con le procedure appropriate.
+Eventi e riscontri non
+significativi per la sicurezza
+
+– Eventi e riscontri che non comportano il superamento di limiti e condizioni d’esercizio e che
+possono essere gestiti con le procedure appropriate.
 Esempi: singoli errori all’interno di un sistema
 ridondante constatati in occasione di test periodici,
 arresto automatico del reattore con risposta normale
 dell’impianto, perdite entro i limiti d’esercizio
 previsti.
-Tutti gli esempi sono da considerarsi senza grosse
+Tutti gli esempi sono da considerarsi senza grandi
 implicazioni per la cultura della sicurezza.
-
-54
-
-732.11
-
-Energia nucleare. O
-
-Scadenze per la notifica di eventi e riscontri nell’ambito
-della sicurezza interna
-Eventi o
-riscontri
-INES >=3
-
-Eventi o
-riscontri
-INES 2
-
-Eventi o
-riscontri
-INES 1
-
-Eventi o
-riscontri
-INES 0
-
-Eventi o
-riscontri
-Ö
-
-Notifica
-telefonica
-(prima informazione)
-
-immediatamente
-
-immediatamente
-
-24 orea
-
-24 orea
-
-immediatamente
-
-Conferma
-scritta della
-notifica
-
-secondo i
-dettami
-dell’organizzazione di
-emergenza
-dell’IFSN
-
-entro 6 ore
-entro 6 ore
-dopo la prima dopo la prima
-informazione informazione
-
-Rapporto
-d’evento
-
-36 ore
-
-10 giorni
-
-10 giorni
-
-30 giorni
-
-30 giorni
-
-Rapporto sulle secondo le
-misure
-esigenze
-successive
-a
-b
-
-entro 2 ore
-dopo la prima
-informazione
-
-30 giorni
-rapporto
-mensileb
-
-Entro 24 ore, fra le 08.00 e le 17.00
-Nel rapporto trimestrale o annuo, se non è necessario un rapporto mensile
 
 55
 
@@ -4357,15 +4310,123 @@ Nel rapporto trimestrale o annuo, se non è necessario un rapporto mensile
 
 Energia nucleare
 
+3. Valutazione dell’interesse pubblico
+Per gli eventi e i riscontri di cui all’articolo 21 capoverso 1 e all’articolo 38 capoverso 3 lettere a e c e per altri eventi deve essere valutato se esiste un interesse
+pubblico.
+Scadenze per la notifica e il rapporto:
+Sicurezza nucleare
+S
+Emergenza
+generale
+
+A
+B
+Emergenza
+Allerta
+nell’area del sito
+
+Ö
+M
+Evento d’interesse
+Evento che
+pubblico
+soggiace all’obbligo di
+notifica
+
+Notifica
+telefonica (prima
+informazione)
+
+immediatamente
+
+immediatamente
+
+immediatamente
+
+24 ore1
+
+Conferma scritta
+della notifica
+
+secondo i
+dettami
+dell’organizzazione di
+emergenza
+dell’IFSN
+
+secondo i
+dettami
+dell’organizzazione di
+emergenza
+dell’IFSN
+
+secondo i
+24 ore1
+dettami
+dell’organizzazione di
+emergenza
+dell’IFSN
+
+entro 2 ore
+dopo la prima
+informazione
+
+Rapporto d’evento 36 ore
+
+36 ore
+
+10 giorni
+
+30 giorni
+
+Rapporto
+mensile3
+
+Rapporto sulle
+Secondo le
+misure successive esigenze
+
+Secondo le
+esigenze
+
+30 giorni
+
+30 giorni
+
+Rapporto
+mensile3
+
+1
+2
+3
+
+56
+
+immediatamente2
+
+Entro 24 ore, fra le 08:00 e le 17:00.
+Se sussiste un obbligo di notifica sia a causa dell’importanza per la sicurezza nucleare,
+sia a causa dell’interesse pubblico, vige la scadenza più breve.
+Nel rapporto trimestrale o annuo, se non è necessario un rapporto mensile
+
+Energia nucleare. O
+
+732.11
 Allegato 7
 (art. 81)
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
-...59
+...61
 
-59
-
-56
+61
 
 Le mod. possono essere consultate alla RU 2005 601.
+
+57
+
+732.11
+
+58
+
+Energia nucleare
