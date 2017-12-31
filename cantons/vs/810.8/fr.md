@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "810.8"
 title: "Gesetz über die Organisation des sanitätsdienstlichen Rettungswesens"
 lang: "fr"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/810.8/versions/2170/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/810.8/versions/2171/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18595"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'organisation des secours sanitaires \*
 
 (LOSS)
 
-du 27.03.1996 (état 01.01.2017)
+du 27.03.1996 (état 01.01.2018)
 
 Le Grand Conseil du canton du Valais
 
@@ -306,13 +306,7 @@ Le Conseil d'Etat est compétent pour définir d'autres cas de figure.
 
 <sup>7</sup> Les entreprises de secours et les autres intervenants des secours pré-hospitaliers peuvent faire l'objet de contrôles par l'OCVS. \*
 
-###### Art. 20a \* Participations financières des pouvoirs publics
-
-<sup>1</sup> Les coûts de fonctionnement et de personnel relatifs à l'Organisation cantonale faîtière des secours et à la Centrale 144 sont à la charge du canton.
-
-<sup>2</sup> Les coûts du dispositif pré-hospitalier, notamment les frais de perfectionnement, les frais non récupérables, les frais d'investissement des entreprises d'ambulances reconnues d'intérêt public et les frais d'exploitation supplémentaires des entreprises et institutions reconnues d'intérêt public sont financés à hauteur de 50 pour cent par le canton et à hauteur de 50 pour cent par les communes.
-
-<sup>3</sup> Le financement communal est réparti en fonction de la population résidente et des séjours dans le canton (nuitées), selon une clé de répartition fixée par voie d'ordonnance.
+###### Art. 20a \* …
 
 # 5 Tarif - Assurances
 
@@ -519,6 +513,7 @@ RCV RO/AGS 1996 f 141, 520 | d 144, 528
 | 08.09.2016 | 01.01.2017 | Titre T1 | introduit | BO/Abl. 40/2016, 5/2017 |
 | 08.09.2016 | 01.01.2017 | Art. T1-1 | introduit | BO/Abl. 40/2016, 5/2017 |
 | 08.09.2016 | 01.01.2017 | Art. T1-2 | introduit | BO/Abl. 40/2016, 5/2017 |
+| 10.11.2016 | 01.01.2018 | Art. 20a | abrogé | BO/Abl. 49/2016, 34/2017 |
 
 # Tableau des modifications par disposition
 
@@ -633,6 +628,7 @@ RCV RO/AGS 1996 f 141, 520 | d 144, 528
 | Art. 20 al. 6 | 08.09.2016 | 01.01.2017 | introduit | BO/Abl. 40/2016, 5/2017 |
 | Art. 20 al. 7 | 08.09.2016 | 01.01.2017 | introduit | BO/Abl. 40/2016, 5/2017 |
 | Art. 20a | 16.12.2014 | 01.01.2015 | introduit | BO/Abl. 4/2015 |
+| Art. 20a | 10.11.2016 | 01.01.2018 | abrogé | BO/Abl. 49/2016, 34/2017 |
 | Art. 21 al. 1 | 08.09.2016 | 01.01.2017 | modifié | BO/Abl. 40/2016, 5/2017 |
 | Art. 21 al. 2 | 08.09.2016 | 01.01.2017 | modifié | BO/Abl. 40/2016, 5/2017 |
 | Art. 22 al. 1 | 08.09.2016 | 01.01.2017 | modifié | BO/Abl. 40/2016, 5/2017 |

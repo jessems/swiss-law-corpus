@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "810.8"
 title: "Gesetz über die Organisation des sanitätsdienstlichen Rettungswesens"
 lang: "de"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/810.8/versions/2170/show_as_json"
+version: "2018-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/810.8/versions/2171/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18595"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation des sanitätsdienstlichen Rettungswesens \*
 
 (GOSR)
 
-vom 27.03.1996 (Stand 01.01.2017)
+vom 27.03.1996 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -306,13 +306,7 @@ Der Staatsrat kann weitere Fälle festlegen.
 
 <sup>7</sup> Die Rettungsunternehmen und die weiteren Rettungskräfte können von der KWRO kontrolliert werden. \*
 
-###### Art. 20a \* Finanzielle Beteiligung der öffentlichen Hand
-
-<sup>1</sup> Die Personal- und Betriebskosten der kantonalen Dachorganisation für Rettungswesen und der Zentrale 144 gehen zulasten des Kantons.
-
-<sup>2</sup> Die Kosten des Dispositivs für das Rettungswesen, namentlich die Fortbildungskosten, die nicht rückerstattbaren Kosten, die Investitionskosten der als gemeinnützig anerkannten Ambulanzunternehmungen und die zusätzlichen Betriebskosten der als gemeinnützig anerkannten Unternehmungen und Institutionen, werden zu 50 Prozent vom Kanton und zu 50 Prozent von den Gemeinden finanziert.
-
-<sup>3</sup> Die Finanzierung durch die Gemeinden wird anhand der ständigen Wohnbevölkerung und der Übernachtungen im Kanton aufgeteilt, gemäss einem Verteilschlüssel, der mittels Verordnung bestimmt wird.
+###### Art. 20a \* …
 
 # 5 Tarif - Versicherungen
 
@@ -519,6 +513,7 @@ CSW RO/AGS 1996 f 141, 520 | d 144, 528
 | 08.09.2016 | 01.01.2017 | Titel T1 | eingefügt | BO/Abl. 40/2016, 5/2017 |
 | 08.09.2016 | 01.01.2017 | Art. T1-1 | eingefügt | BO/Abl. 40/2016, 5/2017 |
 | 08.09.2016 | 01.01.2017 | Art. T1-2 | eingefügt | BO/Abl. 40/2016, 5/2017 |
+| 10.11.2016 | 01.01.2018 | Art. 20a | aufgehoben | BO/Abl. 49/2016, 34/2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -633,6 +628,7 @@ CSW RO/AGS 1996 f 141, 520 | d 144, 528
 | Art. 20 Abs. 6 | 08.09.2016 | 01.01.2017 | eingefügt | BO/Abl. 40/2016, 5/2017 |
 | Art. 20 Abs. 7 | 08.09.2016 | 01.01.2017 | eingefügt | BO/Abl. 40/2016, 5/2017 |
 | Art. 20a | 16.12.2014 | 01.01.2015 | eingefügt | BO/Abl. 4/2015 |
+| Art. 20a | 10.11.2016 | 01.01.2018 | aufgehoben | BO/Abl. 49/2016, 34/2017 |
 | Art. 21 Abs. 1 | 08.09.2016 | 01.01.2017 | geändert | BO/Abl. 40/2016, 5/2017 |
 | Art. 21 Abs. 2 | 08.09.2016 | 01.01.2017 | geändert | BO/Abl. 40/2016, 5/2017 |
 | Art. 22 Abs. 1 | 08.09.2016 | 01.01.2017 | geändert | BO/Abl. 40/2016, 5/2017 |
