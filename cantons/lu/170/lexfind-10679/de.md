@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "170"
 title: "Gesetz über die Korporationen"
 lang: "de"
-version: "2014-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/170/versions/2622/show_as_json"
+version: "2018-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/170/versions/3158/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10679"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Korporationen
 
-vom 09.12.2013 (Stand 01.07.2014)
+vom 09.12.2013 (Stand 01.01.2018)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -481,7 +481,7 @@ beschliesst:
 
 <sup>2</sup> Die Korporationen unterbreiten den Voranschlag in der Form des Harmonisierten Rechnungsmodells (HRM).
 
-<sup>3</sup> Sie können den Voranschlag auch als eine zusammengefasste Form des HRM, ergänzt mit den Konti der Kostenrechnung (Modell Kore) oder als Globalbudget für die ganze Verwaltung oder Teile davon nach den Grundsätzen der WOV vorlegen. Die entsprechenden Vorschriften des Gemeindegesetzes sind sinngemäss anwendbar.
+<sup>3</sup> Sie können den Voranschlag auch als eine zusammengefasste Form des HRM, ergänzt mit den Konti der Kostenrechnung (Modell Kore) oder als Globalbudget für die ganze Verwaltung oder Teile davon nach den Grundsätzen der WOV vorlegen. \*
 
 <sup>4</sup> Die zuständige kantonale Aufsichtsbehörde erlässt Weisungen über die Darstellung.
 
@@ -763,12 +763,14 @@ K 2013 3767 | G 2014 53
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 09.12.2013 | 01.07.2014 | Erstfassung | K 2013 3767 \| G 2014 53 |
+| § 49 Abs. 3 | 20.06.2016 | 01.01.2018 | geändert | 2016 173 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 09.12.2013 | 01.07.2014 | Erlass | Erstfassung | K 2013 3767 \| G 2014 53 |
+| 20.06.2016 | 01.01.2018 | § 49 Abs. 3 | geändert | 2016 173 |
 
 [^1]: KR 2013 1722
 [^2]: SRL Nr. 10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
