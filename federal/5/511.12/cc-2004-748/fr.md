@@ -5,20 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/748"
 title: "Ordonnance du 24 novembre 2004 concernant l'appréciation médicale de l'aptitude au service militaire et de l'aptitude à faire du service militaire (OAMAS)"
 short: "OAMAS"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20130101-fr-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20180101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
-concernant l’appréciation médicale de l’aptitude
-au service militaire et de l’aptitude à faire du
-service militaire
-
 511.12
-
+Ordonnance
+concernant l’appréciation médicale de l’aptitude au service
+militaire et de l’aptitude à faire du service militaire
 (OAMAS)1
-du 24 novembre 2004 (Etat le 1er janvier 2013)
+du 24 novembre 2004 (Etat le 1er janvier 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 3, et 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée et
@@ -51,8 +48,8 @@ point de vue médical, est en mesure d’effectuer le service militaire à venir
 
 RO 2004 4955
 1
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6493).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6493).
 2
 RS 510.10
 3
@@ -67,8 +64,8 @@ Nouvelle expression selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis l
 Nouvelle expression selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le
 1er janv. 2013 (RO 2012 6493). Il a été tenu compte de cette mod. dans tout le texte.
 7
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6493).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6493).
 
 1
 
@@ -142,14 +139,15 @@ la CVS compétente.
 2
 
 Abrogé par le ch. I de l’O du 14 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6493).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6493).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6493).
 Nouvelle teneur selon le ch. I 7 de l’O du 3 déc. 2010 (RO 2010 5971). Abrogé par le
 ch. I de l’O du 14 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6493).
 Introduit par le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6493).
 
-Appréciation médicale de l’aptitude au service militaire et à faire du service militaire
+Appréciation médicale de l’aptitude au service militaire
+et à faire du service militaire. O
 
 511.12
 
@@ -193,17 +191,34 @@ Décision
 1 La CVS prend une décision concernant l’aptitude au service militaire conformé-
 
 ment aux prescriptions de l’annexe 1; en cas d’égalité des voix, la décision finale
-revient au président.
+revient au président.13
 2 Si l’un des membres de la CVS n’est pas d’accord avec la décision qui a été prise,
 
 il peut demander l’inscription de ses objections au dossier.
 3 La décision est exposée oralement et notifiée par écrit à la personne examinée, et
 
-éventuellement communiquée à la personne ou au service qui a déposé la demande.13
+éventuellement communiquée à la personne ou au service qui a déposé la demande.14
+
+12
+13
+14
+
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6493).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7397).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6493).
+
+3
+
+511.12
+
+Obligations militaires
 
 Section 4
 
-Protection de la personnalité14
+Protection de la personnalité15
 
 Art. 10
 
@@ -212,23 +227,6 @@ Protection de la sphère privée
 1 Lors de l’appréciation médicale de l’aptitude au service militaire et de l’aptitude à
 
 faire service, la sphère privée de la personne qui doit être examinée doit être protégée.
-12
-13
-14
-
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6493).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6493).
-Nouvelle teneur selon le ch. 4 de l’annexe 36 à l’O du 16 déc. 2009 sur les systèmes
-d’information de l’armée, en vigueur depuis le 1er janv. 2010 (RO 2009 6667).
-
-3
-
-511.12
-
-Obligations militaires
-
 2 La présence de tiers n’est autorisée qu’avec l’accord de la personne qui doit être
 
 examinée.
@@ -238,20 +236,20 @@ Secret de service, secret de fonction et secret professionnel
 
 Toutes les constatations faites durant l’appréciation médicale de l’aptitude au service
 militaire et de l’aptitude à faire du service militaire sont soumises au secret de service, au secret de fonction et au secret professionnel.
-Art. 1215
+Art. 1216
 
 Traitement des données
 
 Les Affaires sanitaires de la BLA traitent les données personnelles selon les art. 6
 et 7 de l’ordonnance du 16 décembre 2009 sur les systèmes d’information de
-l’armée16.
-Art. 1317
+l’armée17.
+Art. 1318
 
 Section 5
 
 Voies de droit
 
-Art. 1418
+Art. 1419
 
 Recours
 
@@ -262,8 +260,34 @@ question.
 2 Dans la mesure où l’art. 39 LAAM et les art. 14 et 15 de la présente ordonnance
 
 n’en disposent pas autrement, les dispositions de la loi fédérale du 20 décembre
-1968 sur la procédure administrative19 s’appliquent à la procédure de recours.
+1968 sur la procédure administrative20 s’appliquent à la procédure de recours.
+
+15
+16
+17
+18
+19
+20
+
+4
+
+Nouvelle teneur selon le ch. 4 de l’annexe 36 à l’O du 16 déc. 2009 sur les systèmes
+d’information de l’armée, en vigueur depuis le 1er janv. 2010 (RO 2009 6667).
+Nouvelle teneur selon le ch. I 7 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5971).
+RS 510.911
+Abrogé par le ch. 4 de l’annexe 36 à l’O du 16 déc. 2009 sur les systèmes d’information
+de l’armée, avec effet au 1er janv. 2010 (RO 2009 6667).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6493).
+RS 172.021
+
+Appréciation médicale de l’aptitude au service militaire
+et à faire du service militaire. O
+
 Art. 15
+
+511.12
 
 Frais
 
@@ -280,27 +304,6 @@ Exécution
 1 Le Département fédéral de la défense, de la protection de la population et des
 
 sports exécute la présente ordonnance.
-15
-16
-17
-18
-19
-
-4
-
-Nouvelle teneur selon le ch. I 7 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5971).
-RS 510.911
-Abrogé par le ch. 4 de l’annexe 36 à l’O du 16 déc. 2009 sur les systèmes d’information
-de l’armée, avec effet au 1er janv. 2010 (RO 2009 6667).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6493).
-RS 172.021
-
-Appréciation médicale de l’aptitude au service militaire et à faire du service militaire
-
-511.12
-
 2 Le médecin en chef de l’armée est autorisé, dans le cadre de ses compétences, à
 
 édicter des directives.
@@ -311,9 +314,9 @@ Abrogation et modification du droit en vigueur
 1 L’ordonnance
 
 du 9 septembre 1998 concernant l’appréciation médicale de
-l’aptitude au service et de l’aptitude à faire service20 est abrogée.
+l’aptitude au service et de l’aptitude à faire service21 est abrogée.
 
-2 L’ordonnance du 10 avril 2002 sur le recrutement21 est modifiée conformément à
+2 L’ordonnance du 10 avril 2002 sur le recrutement22 est modifiée conformément à
 
 l’annexe 3.
 Art. 18
@@ -322,8 +325,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2005.
 
-20
 21
+22
 
 [RO 1998 2656, 2002 723 appendice 2 ch. 3]
 RS 511.11
@@ -334,162 +337,180 @@ RS 511.11
 
 Obligations militaires
 
-Annexe 122
+Annexe 123
 (art. 9, al. 1)
 
 Décisions des CVS concernant l’aptitude au service militaire
 Les décisions des CVS concernant l’aptitude au service militaire ont la teneur et les
 effets suivants:
-A. Conscrits et militaires
+
 1.
 
-«Apte au service militaire»:
+Conscrits et militaires
+
+1.1
+
+«Apte au service militaire»
 La personne examinée peut être instruite et engagée sans réserve dans une
 fonction conforme au profil d’exigences.
 
-2.
+1.2
 
-«Apte au service militaire, inapte au tir»:
+«Apte au service militaire, inapte au tir»
 La personne examinée peut être instruite et engagée dans une fonction
-conforme au profil d’exigences, mais elle ne touche pas d’arme personnelle.
-La mention «ouïe» signifie qu’elle ne doit pas être engagée dans un domaine
-générant de fortes nuisances sonores (tir, emploi d’explosifs ou de machines
-de chantier).
+conforme au profil d’exigences, mais elle ne reçoit pas d’arme personnelle
+ou doit la restituer pour des raisons médicales. La mention «ouïe» signifie
+qu’elle ne doit pas être engagée dans un domaine générant de fortes nuisances sonores (tirs, explosifs ou machines de chantier).
 
-3.
+1.3
 
-«Apte au service militaire, inapte à la fonction militaire de chauffeur»:
+«Apte au service militaire, inapte à la fonction militaire de chauffeur»
 La personne examinée est apte au service militaire, mais elle ne peut pas être
 engagée dans une fonction militaire de chauffeur pour des raisons médicales.
 
-4.
+1.4
 
-«Inapte au service militaire»:
-La personne examinée ne répond pas aux exigences du service militaire.
+«Apte au service militaire, avec restrictions»
+La personne examinée est apte au service militaire, mais son aptitude à la
+marche, à porter ou à soulever des charges, est légèrement ou considérablement réduite. Elle ne peut être instruite et engagée que dans des fonctions
+différenciées prévues à cet effet (selon les profils d’exigences).
 
-B. Conscrits
-1.
+1.5
 
-«Ajourné au recrutement complémentaire»:
-La personne examinée ne répond pas aux exigences du service militaire au
-moment de l’appréciation. Une nouvelle appréciation sera effectuée lors du
-recrutement complémentaire.
+«Apte au service militaire, seulement pour le service arrière»
+La personne examinée ne peut être incorporée que dans certaines fonctions
+choisies, conformes au profil d’exigences, qui n’impliquent pas d’engagement de combat. Elle ne reçoit pas d’arme personnelle pour des raisons
+médicales ou doit la restituer.
 
-2.
+1.6
 
-«Ajourné à une année»:
-La personne examinée ne répond pas aux exigences du service militaire au
-moment de l’appréciation. Une nouvelle appréciation sera effectuée lors du
-recrutement de l’année suivante.
+«Inapte au service militaire»
+La personne examinée ne répond pas aux exigences du service militaire pour
+des raisons médicales.
 
-22
+23
 
 6
 
-Nouvelle teneur selon le ch. II de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6493).
+Nouvelle teneur selon le ch. II de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7397).
 
-Appréciation médicale de l’aptitude au service militaire et à faire du service militaire
-
-3.
-
-511.12
-
-«Ajourné à deux ans»:
-La personne examinée ne répond pas aux exigences du service militaire au
-moment de l’appréciation. Une nouvelle appréciation sera effectuée lors du
-recrutement qui aura lieu dans deux ans.
-
-4.
-
-«Ajourné jusqu’à … pour appréciation par une CVS spéciale»:
-En principe, la personne examinée devrait être déclarée inapte au service
-militaire et au service dans la protection civile pour des raisons médicales. Si
-elle n’est pas libérée de l’obligation de payer la taxe d’exemption et qu’elle
-exprime par écrit sa volonté d’effectuer du service, elle peut être convoquée
-avant l’expiration du délai à une appréciation médicale par une CVS spéciale
-désignée par le S méd mil.
-
-Globalement, les ajournements ne doivent pas dépasser quatre ans.
-C. Militaires
-1.
-
-«Apte au service militaire, inapte au service d’avancement»:
-La personne examinée est apte au service militaire, mais elle ne peut pas être
-convoquée à un service d’avancement pour des raisons médicales.
+Appréciation médicale de l’aptitude au service militaire
+et à faire du service militaire. O
 
 2.
 
-«Apte au service militaire, seulement pour l’instruction et le support»:
-La personne examinée est apte au service militaire, mais elle ne doit être
-incorporée que dans une formation de l’instruction et du support. L’aptitude
-à la marche, à porter et à soulever des charges est légèrement ou fortement
-diminuée. La personne n’est instruite et engagée que dans certaines fonctions.
+Conscrits
+
+2.1
+
+«Ajourné au recrutement complémentaire»
+
+511.12
+
+La personne examinée ne répond pas, pour des raisons médicales, aux exigences du service militaire au moment de l’appréciation. Une nouvelle
+appréciation sera effectuée lors du recrutement complémentaire.
+2.2
+
+«Ajourné à une année»
+La personne examinée ne répond pas, pour des raisons médicales, aux exigences du service militaire au moment de l’appréciation. Une nouvelle
+appréciation sera effectuée lors du recrutement de l’année suivante.
+
+2.3
+
+«Ajourné à deux années»
+La personne examinée ne répond pas, pour des raisons médicales, aux exigences du service militaire au moment de l’appréciation. Une nouvelle
+appréciation sera effectuée lors du recrutement dans deux ans.
+
+2.4
+
+La durée totale des ajournements ne doit pas excéder quatre ans.
 
 3.
 
-«Dispensé jusqu’au …»:
-Une dispense est autorisée pour une durée de deux ans au plus. Durant la
-dispense, la personne examinée est libérée du service militaire et des obligations hors du service, à l’exception de l’obligation de s’annoncer et de
-l’obligation de garder et d’entretenir son équipement personnel. Une fois la
-dispense échue, elle est de nouveau apte.
+Militaires
 
-4.
+3.1
 
-«Dispensé jusqu’au … avec nouvelle appréciation»:
-Comme «dispensé»: la personne examinée sera convoquée devant la CVS et
-examinée avant l’expiration de la dispense.
+«Apte au service militaire, inapte au service d’avancement»
+La personne examinée est apte au service militaire, mais elle ne peut pas être
+convoquée à un service d’avancement pour des raisons médicales.
 
-5.
+3.2
 
-«Dispensé jusqu’au … avec appréciation par une CVS spéciale»:
-Comme «dispensé»: en principe, la personne examinée devrait être déclarée
-inapte au service militaire et au service dans la protection civile pour des raisons médicales. Si elle n’est pas libérée de l’obligation de payer la taxe
-d’exemption et qu’elle exprime par écrit sa volonté d’effectuer du service,
+«Apte au service militaire, seulement pour l’instruction et le support»
+La personne examinée est apte au service militaire, mais elle ne doit être
+incorporée que dans une formation de l’instruction et du support. L’aptitude
+à la marche, à porter ou à soulever des charges est légèrement ou fortement
+diminuée. La personne n’est instruite et engagée que dans certaines fonctions.
+
+3.3
+
+«Dispensé jusqu’au …»
+Une dispense est autorisée pour une durée de deux ans au plus. Pendant la
+dispense, la personne examinée est libérée, pour des raisons médicales, du
+service militaire et des obligations hors du service, à l’exception de l’obligation de s’annoncer et de l’obligation de garder et d’entretenir son équipement personnel. Une fois la dispense échue, elle est de nouveau apte au service militaire.
+
+3.4
+
+«Dispensé jusqu’au … avec nouvelle appréciation»
+En tant que «dispensée», la personne examinée sera convoquée à nouveau et
+examinée par la CVS avant l’expiration de la dispense.
 
 7
 
 511.12
 
+4.
+
 Obligations militaires
 
-elle peut être convoquée avant l’expiration du délai à une appréciation médicale par une CVS spéciale désignée par le S méd mil.
-Les let. A, ch. 2 et 3, et C, ch. 1 et 2, peuvent être combinées.
-
-D. Militaires avec fonctions de spécialistes23
-En sus des lettres A et C:
-1.
-
-«Apte au service militaire, avec restrictions»:
-La personne examinée est apte au service militaire. L’aptitude à la marche, à
-porter et à soulever des charges est légèrement ou fortement diminuée. La
-personne n’est instruite et engagée que dans des fonctions particulières.
-
-E. Décision de la CVS spéciale
-1.
-
+Décision de la CVS spéciale
 «Apte au service militaire uniquement dans des fonctions particulières, sous
-réserve»:
+réserve, inapte au tir»
 En principe, la personne examinée devrait être déclarée inapte au service
-militaire et au service de protection civile pour des raisons médicales ou a
-reçu la décision «Ajourné jusqu’à … l’appréciation par une CVS spéciale»
-selon la let. B, ch. 4, ou «Dispensé jusqu’au … avec appréciation par une
-CVS spéciale» selon la let. C, ch. 5. Si elle n’est pas libérée de l’obligation
-de payer la taxe d’exemption et qu’elle a exprimé par écrit sa volonté
+militaire et au service de protection civile pour des raisons médicales. Si elle
+est assujettie à la taxe d’exemption et qu’elle a exprimé par écrit sa volonté
 d’effectuer du service, elle peut être incorporée comme soldat d’exploitation
-dans une formation de l’instruction et du support «dét exploit» par une CVS
-constituée spécialement à cet effet. Les exigences du service doivent correspondre à l’activité civile ainsi qu’aux aptitudes physiques et intellectuelles
-de la personne concernée. Le médecin qui préside la CVS peut émettre des
-réserves contraignantes pour l’accomplissement du service.
+dans une formation de l’instruction et du support (détachement d’exploitation [dét exploit]) par une CVS constituée spécialement à cet effet. Les exigences du service doivent correspondre à l’activité civile ainsi qu’aux aptitudes physiques et intellectuelles de la personne concernée. Le médecin qui
+préside la CVS peut émettre des réserves contraignantes en vue de l’accomplissement du service. Il convient de vérifier systématiquement les points
+suivants en tant que contraintes: activités sportives et nécessité de loger chez
+soi. La personne concernée ne reçoit pas d’arme personnelle ou doit la restituer.
 
-23
+5.
+
+Décisions combinées
+
+5.1
+
+Conscrits et militaires
+Les décisions «apte au service militaire, inapte au tir», «apte au service
+militaire, inapte à la fonction militaire de chauffeur», «apte au service militaire avec restrictions», «apte au service militaire, seulement pour le service
+arrière» peuvent être combinées.
+
+5.2
+
+Possibilité supplémentaire pour les militaires
+La décision «apte au service militaire, inapte au service d’avancement» peut
+être combinée avec les décisions «apte au service militaire, inapte au tir»,
+«apte au service militaire, inapte à la fonction militaire de chauffeur», «apte
+au service militaire avec restrictions», «apte au service militaire, seulement
+pour le service arrière».
+La décision «apte au service militaire, seulement pour l’instruction et le
+support» peut être combinée avec les décisions «apte au service militaire,
+inapte au tir», «apte au service militaire, inapte à la fonction militaire de
+chauffeur».
+
+5.3
+
+Décision de la CVS spéciale
+La décision «apte au service militaire uniquement dans des fonctions particulières, sous réserve, inapte au tir» peut être combinée avec la décision
+«apte au service militaire, inapte à la fonction militaire de chauffeur».
 
 8
 
-Fonctions au sens de l’art. 4 de l’O du 19 nov. 2003 concernant les obligations militaires,
-en vigueur depuis le 1er janv. 2004 (RS 512.21).
-
-Appréciation médicale de l’aptitude au service militaire et à faire du service militaire
+Appréciation médicale de l’aptitude au service militaire
+et à faire du service militaire. O
 
 511.12
 
@@ -516,4 +537,4 @@ Modifications du droit en vigueur
 
 10
 
-Les modifications peuvent être consultées au RO 2004 4955.
+Les mod. peuvent être consultées au RO 2004 4955.
