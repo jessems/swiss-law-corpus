@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/461"
 title: "Verordnung vom 23. Mai 2012 über die Förderung von Sport und Bewegung (Sportförderungsverordnung, SpoFöV)"
 short: "SpoFöV"
 lang: "de"
-version: "2015-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20151201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20151201-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 415.01
 
 (Sportförderungsverordnung, SpoFöV)
-vom 23. Mai 2012 (Stand am 1. Dezember 2015)
+vom 23. Mai 2012 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Sportförderungsgesetz vom 17. Juni 20111 (SpoFöG),
@@ -49,15 +49,15 @@ c.
 
 J+S unterstützt unter pädagogischen, sozialen und gesundheitlichen Gesichtspunkten die Entwicklung und Entfaltung junger Menschen.
 
-d.
-
-J+S fördert die langfristige, hochstehende und leistungsorientierte Ausbildung von talentierten Nachwuchsathletinnen und -athleten.
-
+d.3 …
 AS 2012 3967
 1
 SR 415.0
 2
 SR 172.220.1
+3
+Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 6589).
 
 1
 
@@ -153,9 +153,7 @@ der Ethik entsprechen.
 
 (VBS) legt die J+S-Sportarten fest. Das BASPO kann sie durch die Bezeichnung
 ihrer einzelnen Disziplinen genauer umschreiben.
-4 Das BASPO bezeichnet zur Weiterentwicklung der J+S-Sportarten und als Kontaktstelle zu den jeweiligen Sportverbänden Fachleitungen. Es kann Sportarten,
-denen aufgrund der Teilnehmerzahlen nur eine geringe Bedeutung zukommt oder
-einzelne Disziplinen innerhalb einer Sportart davon ausnehmen.
+4 …4
 
 Art. 7
 
@@ -179,20 +177,30 @@ oder des Gegners zum Ziel haben;
 c.
 
 Sportarten, die ein erhebliches Risiko für die Teilnehmerinnen und Teilnehmer beinhalten, namentlich diejenigen nach Artikel 1 Absatz 2 Buchstaben
-c–e des Bundesgesetzes vom 17. Dezember 20103 über das Bergführerwesen
+c–e des Bundesgesetzes vom 17. Dezember 20105 über das Bergführerwesen
 und Anbieten weiterer Risikoaktivitäten.
 
 Art. 8
 
 Nutzergruppen
 
-1 In J+S werden sieben Nutzergruppen (NG) unterschieden. Das BASPO weist die
+1 In J+S werden sechs Nutzergruppen (NG) unterschieden. Das BASPO weist die
 
-J+S Angebote den folgenden Nutzergruppen zu:
+J+S-Angebote den folgenden Nutzergruppen zu:6
+a.7 J+S-Angebote der NG 1 sind Angebote von Sportvereinen oder ähnlich
+funktionierenden Organisationen, die eine oder mehrere J+S-Sportarten mit
+4
+5
+6
+7
 
-3
-
+Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 6589).
 SR 935.91
+Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6589).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 3701).
 
 3
 
@@ -200,15 +208,13 @@ SR 935.91
 
 Sport und Bewegung
 
-a.4 J+S-Angebote der NG 1 sind Angebote von Sportvereinen oder ähnlich
-funktionierenden Organisationen, die eine oder mehrere J+S-Sportarten mit
 Kindern oder Jugendlichen im Rahmen von Kursen regelmässig, zielgerichtet und unter Anleitung in einer beständigen Gruppe üben und anwenden.
 b.
 
 J+S-Angebote der NG 2 sind Angebote nach Buchstabe a, deren Regelmässigkeit jedoch abhängig ist von den äusseren Bedingungen, namentlich von
 Wind, Wasser oder Schnee.
 
-c.5 J+S-Angebote der NG 3 sind Angebote von Jugendverbänden und -vereinen,
+c.8 J+S-Angebote der NG 3 sind Angebote von Jugendverbänden und -vereinen,
 die darin bestehen, dass Kinder oder Jugendliche im Rahmen von Lagern zu
 Spiel und Sport und zur Pflege der sozialen Aspekte angeleitet werden.
 d.
@@ -229,37 +235,21 @@ J+S-Angebote der NG 6 sind Angebote von Kantonen, Gemeinden, Sportverbänden, Sp
 1. in J+S-Sportarten, denen aufgrund der Teilnehmerzahlen nur eine geringe Bedeutung zukommt,
 2. für besondere Fördermassnahmen nach Artikel 22 Absatz 4.
 
-g.6 J+S-Angebote der NG 7 sind Angebote von nationalen Sportverbänden in
-den J+S-Sportarten, die die zusätzlichen Kriterien für die J+S-Nachwuchsförderung erfüllen. Die Arbeit mit den Kindern oder Jugendlichen besteht im
-Rahmen von J+S-Kursen aus dem zielgerichteten Üben und Anwenden einer
-J+S-Sportart unter Anleitung in einer beständigen Gruppe in drei unterschiedlichen Leistungsstufen.
-2 Das BASPO legt die Kriterien zur Nachwuchsförderung und die Leistungsstufen
-
-für die NG 7 fest.
-
-4
-5
-6
-
-4
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015
-(AS 2015 3701).
-Fassung gemäss Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Okt. 2014
-(AS 2014 2841).
-Fassung gemäss Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Okt. 2014
-(AS 2014 2841).
-
-Sportförderungsverordnung
+g.9 …
+2 …10
 
 Art. 9
-
-415.01
 
 Spezifische Anforderungen für die einzelnen J+S-Sportarten und
 Nutzergruppen
 
 1 Das VBS legt für die einzelnen Nutzergruppen fest:
+
+8
+9
+10
+
+4
 
 a.
 
@@ -272,6 +262,17 @@ die Mindestanzahl der Lektionen oder Aktivitäten pro Kurs und Lager;
 c.
 
 die Minimaldauer der einzelnen Lektionen oder Aktivitäten.
+
+Fassung gemäss Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2841).
+Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 6589).
+Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 6589).
+
+Sportförderungsverordnung
+
+415.01
 
 2 Es legt für die J+S-Kurse und -Lager in einzelnen Sportarten die höchstens zuläs-
 
@@ -323,18 +324,19 @@ ganzen Kurses oder Lagers eingehalten werden.
 2 Stellt ein Organisator eines J+S-Angebots fest, dass die verantwortlichen J+S-
 
 Kadermitglieder bei der Durchführung des Angebots ihren Aufsichts- und Betreuungspflichten nicht genügend nachkommen, so ergreift er die erforderlichen Massnahmen und informiert die kantonale Behörde, die für die Durchführung von J+S
-5
-
-415.01
-
-Sport und Bewegung
-
 zuständig ist. Stellt er die Begehung von Vergehen oder Verbrechen fest, so informiert er die Strafverfolgungsbehörden.
 3 Die
 
 Organisatoren von J+S-Angeboten informieren Teilnehmerinnen und Teilnehmer, deren gesetzliche Vertreterinnen und Vertreter sowie die Kadermitglieder
 der Organisatoren über mögliche Risiken im Zusammenhang mit der Sportausübung
 und machen sie auf den Zweck einer Unfall- und Haftpflichtversicherung aufmerksam.
+
+5
+
+415.01
+
+Sport und Bewegung
+
 Art. 12
 
 Organisatoren der Kaderbildung
@@ -343,12 +345,12 @@ Organisatoren der Kaderbildung
 2 Das BASPO kann Sport- und Jugendverbände, Fachorganisationen von Sportlei-
 
 terinnen und -leitern, Bildungsinstitutionen und das Heer mit der Kaderbildung
-betrauen.7
+betrauen.11
 3 Es erlässt Weisungen zur Kaderbildung.
 4 Das VBS legt eine von den Teilnehmerinnen und Teilnehmern zu entrichtende
 
 angemessene Kostenbeteiligung fest. Angebote der Kaderbildung, die vom Heer
-durchgeführt werden, sind kostenlos.8
+durchgeführt werden, sind kostenlos.12
 
 5. Abschnitt: J+S-Kader
 Art. 13
@@ -357,16 +359,13 @@ Kader
 
 1 Das J+S-Kader umfasst alle Personen mit einer Anerkennung als:
 
-a.9 J+S-Leiterin oder -Leiter, einschliesslich der Anerkennung als J+S-Leiterin
+a.13 J+S-Leiterin oder -Leiter, einschliesslich der Anerkennung als J+S-Leiterin
 oder -Leiter Schulsport;
 b.
 
 J+S-Coach;
 
-c.
-
-J+S-Nachwuchstrainerin oder -Nachwuchstrainer;
-
+c.14 …
 d.
 
 J+S-Expertin oder -Experte.
@@ -375,15 +374,20 @@ J+S-Expertin oder -Experte.
 
 diese Verordnung oder untergeordnete Verordnungen nichts anderes
 vorsehen, gelten die Bestimmungen für J+S-Leiterinnen und -Leiter gleichermassen
-für J+S-Leiterinnen und -Leiter Schulsport.10
+für J+S-Leiterinnen und -Leiter Schulsport.15
 2 Wer die entsprechende Ausbildung erfolgreich absolviert hat, kann als J+S-Kader-
 
 mitglied anerkannt werden. Das BASPO erteilt die Anerkennung auf Antrag des
+Organisators der Kaderbildung. Es kann in begründeten Fällen vom Antrag abweichen.
+3 Die Anerkennung ist alle zwei Jahre zu erneuern. Dazu muss die betreffende
 
-7
-8
-9
-10
+Person einen Weiterbildungskurs absolvieren.
+
+11
+12
+13
+14
+15
 
 6
 
@@ -393,18 +397,16 @@ Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015
 (AS 2015 3701).
 Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015
 (AS 2015 3701).
+Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 6589).
 Eingefügt durch Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015
 (AS 2015 3701).
 
 Sportförderungsverordnung
 
-415.01
-
-Organisators der Kaderbildung. Es kann in begründeten Fällen vom Antrag abweichen.
-3 Die Anerkennung ist alle zwei Jahre zu erneuern. Dazu muss die betreffende
-
-Person einen Weiterbildungskurs absolvieren.
 Art. 14
+
+415.01
 
 Kaderbildung
 
@@ -459,23 +461,25 @@ J+S-Coaches
 J+S-Coaches vertreten ihren Organisator gegenüber den kantonalen Amtsstellen für
 J+S und gegenüber dem BASPO. Sie sind die administrativen Leiterinnen und Leiter
 der J+S-Angebote ihrer Organisation.
+Art. 1816
+
+16
+
+Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 6589).
 
 7
 
 415.01
-Art. 18
 
 Sport und Bewegung
 
-J+S-Nachwuchstrainerinnen und -trainer
-
-J+S-Nachwuchstrainerinnen und -trainer leiten die Angebote der J+S-Nachwuchsförderung.
-Art. 19
+Art. 1917
 
 J+S-Expertinnen und -Experten
 
-J+S-Expertinnen und -Experten bilden J+S-Leiterinnen und -Leiter, J+S-Coaches,
-J+S-Nachwuchstrainerinnen und -trainer sowie andere J+S-Expertinnen und Experten aus.
+J+S-Expertinnen und -Experten bilden J+S-Leiterinnen und -Leiter, J+S-Coaches
+sowie andere J+S-Expertinnen und -Experten aus.
 Art. 20
 
 Wegfall von Anerkennungen
@@ -520,12 +524,6 @@ der kantonalen Amtsstelle für J+S aufgrund eines zerrütteten Vertrauensverhäl
 keit des Kadermitglieds mit Auflagen verbinden.
 3 In leichteren Fällen kann es eine Verwarnung aussprechen.
 
-8
-
-Sportförderungsverordnung
-
-415.01
-
 6. Abschnitt: Beitragsgewährung
 Art. 22
 
@@ -535,6 +533,18 @@ Beiträge an J+S-Angebote und J+S-Coaches
 
 Organisatoren von J+S-Angeboten Beiträge für die Durchführung der J+S-Angebote
 sowie für die J+S-Coaches aus.
+
+17
+
+8
+
+Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6589).
+
+Sportförderungsverordnung
+
+415.01
+
 2 Die Beiträge werden gewährt, wenn:
 
 a.
@@ -568,10 +578,7 @@ a.
 für Angebote der NG 1, 2, 3 und 5 sowie für Angebote von Gemeinden in
 der NG 4: die kantonale Behörde, die für die Durchführung von J+S zuständig ist, des Kantons, in dem die Organisation niedergelassen ist;
 
-b.
-
-für Angebote von Kantonen und nationalen Sportverbänden in der NG 4 sowie für Angebote der NG 6 und 7: das BASPO.
-
+b.18 für Angebote von Kantonen und nationalen Sportverbänden in der NG 4 sowie für Angebote der NG 6: das BASPO.
 6 Für Sportarten, die provisorisch aufgenommen sind, werden keine Beiträge für die
 
 Durchführung der J+S-Angebote ausgerichtet. Das VBS kann den nationalen Verbänden dieser Sportarten einen jährlichen Pauschalbeitrag ausrichten.
@@ -593,25 +600,28 @@ c.
 
 der Nutzergruppe;
 
-cbis.11 der Sportart;
+cbis.19 der Sportart;
+d.20 …
+2 Für Sportarten, zu deren Ausübung besondere Sicherheitsvorkehrungen zu treffen
 
-11
+oder besonders qualifizierte Leiterinnen und Leiter beizuziehen sind, können zusätzliche Beiträge ausgerichtet werden. Das VBS legt die Sportarten fest.
+18
+19
+20
 
+Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6589).
 Eingefügt durch Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Okt. 2014
 (AS 2014 2841).
+Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 6589).
 
 9
 
 415.01
-d.
 
 Sport und Bewegung
 
-der Leistungsstufe der Teilnehmerinnen und Teilnehmer sowie der Ausbildungsqualifikation der J+S-Nachwuchstrainerinnen und -trainer bei Angeboten der NG 7.
-
-2 Für Sportarten, zu deren Ausübung besondere Sicherheitsvorkehrungen zu treffen
-
-oder besonders qualifizierte Leiterinnen und Leiter beizuziehen sind, können zusätzliche Beiträge ausgerichtet werden. Das VBS legt die Sportarten fest.
 3 Zusätzliche Beiträge können ausgerichtet werden an:
 
 a.
@@ -622,9 +632,7 @@ b.
 
 J+S-Angebote mit Kindern und Jugendlichen mit einer Behinderung.
 
-4 In Angeboten der NG 7 werden keine zusätzlichen Beiträge nach den Absätzen 2
-
-und 3 ausgerichtet.
+4 …21
 5 Das VBS legt den Umfang der Beiträge fest. Es passt die Beiträge periodisch der
 
 Teuerung an.
@@ -637,7 +645,7 @@ Umfang der Beiträge für J+S-Coaches
 Durchführung der J+S-Angebote. Sie beträgt höchstens 10 Prozent der Gesamtsumme.
 2 Zuschläge nach Artikel 23 Absätze 2 und 3 werden für die Berechnung der Ge-
 
-samtsumme nicht berücksichtig. Bei Angeboten der NG 7 richtet sich die Berechnung nach der tiefsten Leistungsstufe und Ausbildungsqualifikation.
+samtsumme nicht berücksichtig. …22
 3 Das VBS legt den Umfang der Beiträge fest.
 4 Keine Beiträge werden ausgerichtet, wenn Angestellte einer kantonalen Amtsstelle
 für J+S oder des BASPO die J+S-Coach-Funktion im Rahmen ihrer dienstlichen
@@ -667,11 +675,10 @@ Kürzung und Verweigerung der Beiträge
 
 1 Das BASPO kann einem Organisator die Beiträge kürzen oder verweigern, wenn:
 
+21
+22
+
 10
-
-Sportförderungsverordnung
-
-415.01
 
 a.
 
@@ -681,6 +688,15 @@ b.
 
 der Organisator, dessen Organe und Mitglieder oder J+S-Kadermitglieder
 bei der Durchführung von J+S-Aktivitäten die Regeln des fairen und sicheren Sports nicht einhalten.
+
+Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 6589).
+Satz aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 6589).
+
+Sportförderungsverordnung
+
+415.01
 
 2 Während
 
@@ -711,7 +727,7 @@ dung zur Verfügung stellen sowie Sachleistungen anbieten.
 4 Es kann Teilnehmerinnen und Teilnehmern der Kaderbildung Vergünstigungen für
 
 die Reise mit dem öffentlichen Verkehr zu den Aus- und Weiterbildungen ausrichten.
-5 …12
+5 …23
 
 8. Abschnitt: Weitere organisatorische Bestimmungen
 Art. 29
@@ -722,23 +738,29 @@ Durchführung
 
 dig ist. Sie stellen insbesondere die notwendige Infrastruktur sowie die finanziellen
 und die personellen Ressourcen zur Verfügung.
-12
+2 Sie
 
-Aufgehoben durch Ziff. I der V vom 20. Aug. 2014, mit Wirkung seit 1. Okt. 2014
-(AS 2014 2841).
+fördern J+S aktiv durch eine angemessene Promotion. Das BASPO kann
+Promotionsartikel zur Verfügung stellen.24
 
-11
-
-415.01
-
-Sport und Bewegung
-
-2 Sie fördern J+S aktiv durch eine angemessene Promotion.
 3 Das Bundesamt für Bauten und Logistik (BBL) besorgt bei Bedarf und in Abspra-
 
 che mit dem BASPO den Druck und den Vertrieb der Drucksachen, Lehr- und
 Lernmittel und der Auszeichnungen.
+23
+24
+
+Aufgehoben durch Ziff. I der V vom 20. Aug. 2014, mit Wirkung seit 1. Okt. 2014
+(AS 2014 2841).
+Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6589).
+
+11
+
+415.01
 Art. 30
+
+Sport und Bewegung
 
 Aufsicht
 
@@ -752,7 +774,7 @@ ergreifen die erforderlichen Massnahmen und erstatten dem BASPO Bericht.
 4 Das BASPO hat die Gesamtaufsicht über die Durchführung der J+S-Angebote und
 
 die Angebote der Kaderbildung. Es kann J+S-Expertinnen und -Experten beauftragen, J+S-Angebote und Angebote der Kaderbildung einer Qualitätskontrolle zu
-unterziehen.13
+unterziehen.25
 Art. 31
 
 Zusammenarbeit des BASPO mit Kantonen und Verbänden
@@ -782,7 +804,15 @@ Personen im Erwachsenenalter leiten.
 3 Das BASPO richtet im Rahmen der bewilligten Kredite den Organisatoren der
 
 Kaderbildung Beiträge aus. Das VBS legt die Beiträge und das Verfahren fest.
-13
+Art. 33
+
+Kader
+
+1 Zum Kader gehören alle Personen mit einer Anerkennung als ESA-Leiterin oder
+
+-Leiter oder als ESA-Expertin oder -Experte.
+
+25
 
 12
 
@@ -791,15 +821,8 @@ Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015
 
 Sportförderungsverordnung
 
-Art. 33
-
 415.01
 
-Kader
-
-1 Zum Kader gehören alle Personen mit einer Anerkennung als ESA-Leiterin oder
-
--Leiter oder als ESA-Expertin oder -Experte.
 2 Wer die entsprechende Aus- und Weiterbildung erfolgreich absolviert hat, kann als
 
 ESA-Leiterin oder -Leiter oder als ESA-Expertin oder -Experte anerkannt werden.
@@ -811,7 +834,7 @@ Kaderbildung
 
 1 Das VBS regelt die Zulassung zur Kaderbildung und die erforderliche Weiterbil-
 
-dung zum Erhalt und zur Wiedererlangung der Anerkennung.14
+dung zum Erhalt und zur Wiedererlangung der Anerkennung.26
 2 Es legt die Dauer und die Inhalte der Aus- und Weiterbildungen fest.
 
 Art. 35
@@ -847,18 +870,6 @@ ESA-Expertinnen und -Experten aus und erfüllen dabei die ihnen durch diese Vero
 2 Organisator der Aus- und Weiterbildung der ESA-Expertinnen und -Experten ist
 
 das BASPO.
-
-14
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015
-(AS 2015 3701).
-
-13
-
-415.01
-
-Sport und Bewegung
-
 3 Es kann Organisatoren nach Artikel 37 Absatz 1 durch Vereinbarung beiziehen
 
 oder sie mit der Aus- und Weiterbildung beauftragen.
@@ -866,18 +877,27 @@ oder sie mit der Aus- und Weiterbildung beauftragen.
 
 Organisatoren der Kaderbildung verlangen von den Teilnehmerinnen und
 Teilnehmern eine angemessene Kostenbeteiligung.
+
+26
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 3701).
+
+13
+
+415.01
 Art. 39
+
+Sport und Bewegung
 
 Wegfall und Entzug von Anerkennungen
 
 1 Die Anerkennung als ESA-Kaderperson ist gültig bis zum Ende des übernächsten
 
 Kalenderjahres nach ihrer Ausstellung oder nach der letzten bestandenen Weiterbildung; sie fällt dahin, wenn die Weiterbildungspflicht nicht erfüllt wird.
-2 Die
+2 Die Anerkennung kann wiedererlangt werden, wenn ein Weiterbildungskurs er-
 
-Anerkennung kann wiedererlangt werden, wenn ein Weiterbildungskurs
-erfolgreich absolviert wird.15
-
+folgreich absolviert wird.27
 3 Das BASPO entzieht die Anerkennung von Kadermitgliedern bei:
 
 a.
@@ -911,16 +931,10 @@ rung, Entwicklung und Unterstützung des Schweizer Sports.
 sondere die Geld-, Dienst- und Sachleistungen des Bundes an den Dachverband
 sowie deren Weiterleitung an die nationalen Sportverbände regelt.
 3 Die Bundesbeiträge sind bestimmt:
-15
+
+27
 
 14
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015
-(AS 2015 3701).
-
-Sportförderungsverordnung
-
-415.01
 
 a.
 
@@ -930,6 +944,14 @@ b.
 
 zur Förderung des Breitensports;
 
+Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 3701).
+
+Sportförderungsverordnung
+
+415.01
+
+bbis.28 zur Erarbeitung von Konzepten für die Nachwuchs- und Spitzensportförderung;
 c.
 
 zur Unterstützung des leistungsorientierten Nachwuchs- und Spitzensports;
@@ -996,10 +1018,10 @@ Finanzhilfen an den Bau von Sportanlagen
 Finanzhilfen an den Bau von Sportanlagen umfassen Finanzhilfen an die
 Erstellung neuer und an die Erweiterung bestehender fester Sportanlagen. Sie betragen maximal 40 Prozent der anrechenbaren Kosten.
 
-2 Der Bund kann Finanzhilfen an die Anschaffung nicht ortsfester Anlagen leisten,
+28
 
-wenn diese den Bedürfnissen des jeweiligen nationalen Sportverbandes besser
-entsprechen als eine ortsfeste Anlage.
+Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6589).
 
 15
 
@@ -1007,6 +1029,10 @@ entsprechen als eine ortsfeste Anlage.
 
 Sport und Bewegung
 
+2 Der Bund kann Finanzhilfen an die Anschaffung nicht ortsfester Anlagen leisten,
+
+wenn diese den Bedürfnissen des jeweiligen nationalen Sportverbandes besser
+entsprechen als eine ortsfeste Anlage.
 3 Für die Ausrichtung der Finanzhilfen müssen folgende Voraussetzungen erfüllt
 
 sein:
@@ -1109,7 +1135,7 @@ Art. 51
 
 Obligatorium
 
-Für Lernende der zwei- bis vierjährigen beruflichen Grundbildung nach dem Berufsbildungsgesetz vom 13. Dezember 200216 ist der regelmässige Sportunterricht
+Für Lernende der zwei- bis vierjährigen beruflichen Grundbildung nach dem Berufsbildungsgesetz vom 13. Dezember 200229 ist der regelmässige Sportunterricht
 an den Berufsfachschulen obligatorisch.
 Art. 52
 
@@ -1119,7 +1145,7 @@ Umfang
 
 a.
 
-16
+29
 
 bei schulischem Unterricht von weniger als 520 Jahreslektionen allgemeinbildendenden und berufskundlichen Unterrichts: zusätzlich zu diesem Unterricht mindestens 40 Jahreslektionen Sportunterricht;
 
@@ -1140,7 +1166,7 @@ mindestens 80 Jahreslektionen Sportunterricht.
 mindestens 80 Lektionen.
 3 Das
 
-Staatsekretariat für Bildung, Forschung und Innovation (SBFI)17 legt die
+Staatsekretariat für Bildung, Forschung und Innovation (SBFI)30 legt die
 Anzahl Lektionen in den Verordnungen über die beruflichen Grundbildungen fest.
 4 Die Schullehrpläne regeln die Verteilung der Lektionen. Pro Tag werden höchstens
 
@@ -1181,7 +1207,7 @@ Hochschulangehörige
 
 1 Angehörige der EHSM sind:
 
-17
+30
 
 18
 
@@ -1194,7 +1220,7 @@ b.
 die Mitglieder der Studienleitung;
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 Sportförderungsverordnung
 
@@ -1319,7 +1345,7 @@ Bachelor- und Masterstudiengänge Sport
 1 Die Bachelor-Studiengänge bereiten die Studierenden auf eine berufliche Tätigkeit
 
 im Bereich Sport vor. Sie umfassen eine Studienleistung von 180 Kreditpunkten
-nach den Bologna-Richtlinien vom 4. Dezember 200318.
+nach den Bologna-Richtlinien vom 4. Dezember 200331.
 2 Die Masterstudiengänge bauen auf den Bachelor-Studiengängen der EHSM auf.
 
 Sie umfassen eine Studienleistung von 90–120 Kreditpunkten nach den BolognaRichtlinien.
@@ -1345,11 +1371,11 @@ führen.
 
 Abschlüsse und die Studiendauer.
 
-18
+31
 
 20
 
-SR 414.205.1
+[AS 2004 3003, 2006 1071, 2008 3603. AS 2015 1627 Art. 9]. Siehe heute: die BolognaRichtlinien UH vom 28. Mai 2015 (SR 414.205.1).
 
 Sportförderungsverordnung
 
@@ -1382,7 +1408,7 @@ Verfügung von Qualifikationen
 
 eines Kompetenznachweises nicht einverstanden, so erlässt das BASPO auf ihr oder
 sein Verlangen eine Verfügung, sofern die Voraussetzungen von Artikel 5 des
-Verwaltungsverfahrensgesetzes vom 20. Dezember 196819 erfüllt sind.
+Verwaltungsverfahrensgesetzes vom 20. Dezember 196832 erfüllt sind.
 2 Die Studienleitung erläutert der oder dem Studierenden die Ergebnisse vorgängig.
 3 Die
 
@@ -1417,7 +1443,7 @@ die Hausordnung des BASPO verletzen.
 
 2 Disziplinarmassnahmen sind:
 
-19
+32
 
 a.
 
@@ -1484,7 +1510,7 @@ Allgemeines
 
 1 Das BASPO beteiligt sich an der forschungspolitischen Planung und Koordination
 
-nach dem Forschungs- und Innovationsförderungsgesetz vom 7. Oktober 198320.
+nach dem Forschungs- und Innovationsförderungsgesetz vom 7. Oktober 198333.
 2 Es erarbeitet ein Forschungskonzept für eine Dauer von jeweils vier Jahren. Das
 
 Konzept berücksichtigt die Forschungsstrategie der EHSM.
@@ -1500,25 +1526,27 @@ Forschungsaufträge
 Das BASPO kann im Rahmen der bewilligten Kredite öffentlichen oder privaten
 Forschungsinstitutionen Aufträge erteilen, die dem Zweck und der Ausrichtung der
 sportwissenschaftlichen Forschung des Bundes dienen.
+
+33
+
+22
+
+[AS 1984 28, 1992 1027 Art. 19, 1993 901 Anhang Ziff. 4 2080 Anhang Ziff. 9, 1996 99,
+2000 1858, 2003 4265, 2004 4261, 2006 2197 Anhang Ziff. 39, 2008 433, 2010 651,
+2011 4497 Ziff. I 1, 2012 3655 Ziff. I 13, 2013 2639. AS 2013 4425 Art. 57 Abs. 1].
+Siehe heute: das BG vom 14. Dez. 2012 über die Förderung der Forschung und der Innovation (SR 420.1).
+
+Sportförderungsverordnung
+
 Art. 69
+
+415.01
 
 Forschungsbeiträge
 
 1 Das VBS kann auf Gesuch hin und im Rahmen der bewilligten Kredite öffent-
 
-lichen oder privaten Forschungsinstitutionen Beiträge ausrichten für die Durchfüh-
-
-20
-
-22
-
-SR 420.1
-
-Sportförderungsverordnung
-
-415.01
-
-rung von Forschungsprojekten, die einen engen Bezug zu aktuellen Fragen der
+lichen oder privaten Forschungsinstitutionen Beiträge ausrichten für die Durchführung von Forschungsprojekten, die einen engen Bezug zu aktuellen Fragen der
 Sportpolitik und der Sportförderung haben.
 2 Die Beiträge werden in der Regel für höchstens drei Jahre gewährt und belaufen
 
@@ -1574,15 +1602,14 @@ d.
 Die Durchführung des Sportanlasses wird aufgrund einer Bewerbung durch
 einen internationalen Verband oder einen internationalen Organisator vergeben.
 
-e.
-
-Der Sportverband, in dessen Sportart der Anlass stattfindet, trifft im Zusammenhang mit dem Sportanlass besondere Fördermassnahmen.
-
 23
 
 415.01
+e.
 
 Sport und Bewegung
+
+Der Sportverband, in dessen Sportart der Anlass stattfindet, trifft im Zusammenhang mit dem Sportanlass besondere Fördermassnahmen.
 
 2 Der Beitrag beträgt höchstens die Hälfte des anrechenbaren Betrags, den Kantone
 
@@ -1643,11 +1670,12 @@ Verbotene Mittel und Methoden
 
 1 Verbotene Dopingmittel im Sinne von Artikel 19 Absatz 3 SpoFöG sind:
 
+a.
 24
 
-a.
-
 die im Anhang aufgeführten Stoffe;
+
+Sportförderungsverordnung
 
 b.
 
@@ -1657,13 +1685,11 @@ c.
 
 die Salze, Ester und Ether der optischen Isomere; und
 
-Sportförderungsverordnung
-
 d.
 
-415.01
-
 Präparate, die diese Stoffe enthalten.
+
+415.01
 
 2 Verbotene Methoden im Sinne von Artikel 19 Absatz 3 SpoFöG sind die im An-
 
@@ -1827,13 +1853,13 @@ Verfahren zur Ausrichtung von Finanzhilfen
 
 Unter Vorbehalt widersprechender Bestimmungen in Artikel 32 SpoFöG sowie
 abweichender Bestimmungen in den Artikeln 22–26 dieser Verordnung sind die
-Bestimmungen des 3. Kapitels des Subventionsgesetzes vom 5. Oktober 199021
+Bestimmungen des 3. Kapitels des Subventionsgesetzes vom 5. Oktober 199034
 anwendbar.
 Art. 80
 
 Gebühren und Preise für Leistungen des BASPO
 
-1 Das VBS erlässt eine Gebührenverordnung für die Dienstleistungen des BASPO.
+1 …35
 2 Für Weiterbildungsstudiengänge nach Artikel 63 werden kostendeckende Gebüh-
 
 ren erhoben.
@@ -1854,43 +1880,44 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 21. Oktober 198722 über die Förderung von Turnen und
+Verordnung vom 21. Oktober 198736 über die Förderung von Turnen und
 Sport;
 
 2.
 
-Verordnung vom 14. Juni 197623 über Turnen und Sport an Berufsschulen;
+Verordnung vom 14. Juni 197637 über Turnen und Sport an Berufsschulen;
 
 3.
 
-Verordnung vom 21. Oktober 198724 über die Turn- und Sportlehrerausbildung an Hochschulen;
+Verordnung vom 21. Oktober 198738 über die Turn- und Sportlehrerausbildung an Hochschulen;
 
 4.
 
-Verordnung vom 17. Oktober 200125 über die Mindestanforderungen bei der
+Verordnung vom 17. Oktober 200139 über die Mindestanforderungen bei der
 Durchführung von Dopingkontrollen.
 
 Art. 82
 
 Änderung bisherigen Rechts
 
-…26
-21
-22
+…40
+34
+35
+36
 
-23
-24
-25
-26
+37
+38
+39
 
 SR 616.1
+Aufgehoben durch Art. 10 der V vom 15. Nov. 2017 über die Gebühren des Bundesamts
+für Sport, mit Wirkung seit 1. Jan. 2018 (AS 2017 6601).
 [AS 1987 1703, 1990 981, 1994 1392, 1996 3018, 1998 1472, 2000 2427 2966,
 2002 723 Anhang 2 Ziff. 2 4003, 2004 4593, 2005 257, 2006 4705 Ziff. II 28, 2007 4297
 5823 Ziff. I 3, 2011 5227 Ziff. I 4.2]
 [AS 1976 1403, 1998 1822 Art. 24 Abs. 1 Bst. e]
 [AS 1987 1464, 1996 2243 Ziff. I 22 3021]
 [AS 2001 2971, 2007 1469 Anhang 4 Ziff. 6]
-Die Änderungen können unter AS 2012 3967 konsultiert werden.
 
 27
 
@@ -1909,18 +1936,18 @@ haben, werden nach bisherigem Recht zu Ende geführt und abgerechnet.
 
 nen haben, werden ab Inkraftsetzung dieser Verordnung nach den neuen Bestimmungen durchgeführt. Das BASPO kann mit den Organisatoren Vereinbarungen
 über eine pauschalisierte Unterstützung abschliessen. Diese Vereinbarungen haben
-Gültigkeit bis längstens zum 30. September 201427.
+Gültigkeit bis längstens zum 30. September 201441.
 3 Der Rahmenlehrplan nach Artikel 53 ist innert zwei Jahren nach Inkrafttreten
 
 dieser Verordnung zu erlassen. Die Lehrpläne Sport sind innert zwei Jahren nach
 Inkrafttreten des Rahmenlehrplans zu erlassen.
-Art. 83a28
+Art. 83a42
 
 Übergangsbestimmung zur Änderung vom 20. August 2014
 
 Die Vereinbarungen nach Artikel 83 Absatz 2 sind längstens bis zum 31. Dezember
 2015 gültig.
-Art. 83b29
+Art. 83b43
 
 Übergangbestimmung zur Änderung vom 11. September 2015
 
@@ -1932,12 +1959,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2012 in Kraft.
 
-27
-28
-29
+40
+41
+42
+43
 
 28
 
+Die Änderungen können unter AS 2012 3967 konsultiert werden.
 S. auch: Art. 83a.
 Eingefügt durch Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Okt. 2014
 (AS 2014 2841).
