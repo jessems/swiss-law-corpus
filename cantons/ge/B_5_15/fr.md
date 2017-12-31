@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2017-04-15"
-source: "https://www.lexfind.ch/tolv/175958/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/175959/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31466"
 format: "pdf"
 ---
@@ -876,11 +876,10 @@ Art. 23(41) Traitement doublé lors de la mise à la retraite
 1 Lors de leur mise à la retraite, et après au moins 10 ans d’activité au sein de l’administration, les membres du personnel reçoivent leur dernier traitement mensuel doublé.
 2 Le dernier traitement des membres du personnel qui touchent une rente-pont AVS n’est pas doublé.
 Art. 23A(45)
-Art. 23B(45) Personnel médical
-Dès l'entrée en vigueur de la loi 11328, du 29 janvier 2015, et jusqu'à l'entrée en vigueur d'une nouvelle évaluation des fonctions mais au plus tard jusqu'au 31 décembre 2017, les
-médecins des HUG dès la classe 27 exerçant des responsabilités hiérarchiques peuvent percevoir une indemnité, égale à 8,3% de leur salaire annuel, versée en 13 mensualités. Le
-traitement, indemnité incluse, ne peut dépasser le montant correspondant à la classe 33, position 14, de l'échelle des traitements. Le Conseil d'Etat fixe par règlement la liste des
-bénéficiaires.
+Art. 23B(50) Personnel médical
+Jusqu’à l’entrée en vigueur d’une nouvelle évaluation des fonctions, les médecins des HUG dès la classe 27 exerçant des responsabilités hiérarchiques peuvent percevoir une
+indemnité, égale à 8,3% de leur salaire annuel, versée en 13 mensualités. Le traitement, indemnité incluse, ne peut dépasser le montant correspondant à la classe 33, position 14, de
+l’échelle des traitements. Le Conseil d’Etat fixe par règlement la liste des bénéficiaires.
 
 Chapitre IV Dispositions spéciales
 Art. 24(2) Magistrats
@@ -934,8 +933,8 @@ membres de la communauté universitaire qui assument des responsabilités partic
 4 Le Conseil d’Etat peut autoriser, sur dérogation et dans l’intérêt de l’enseignement et de la recherche, le rectorat à dépasser le traitement maximum pour la fonction afin de s’assurer
 ou de conserver la collaboration d’une professeure éminente ou d’un professeur éminent.
 Art. 40(40) Compétences du Conseil d’Etat et de la Haute école spécialisée de Suisse occidentale – Genève
-
 1 La Haute école spécialisée de Suisse occidentale – Genève fixe dans le règlement interne sur le personnel le traitement des enseignantes et enseignants et des collaboratrices et
+
 collaborateurs de l’enseignement et de la recherche.
 2 La Haute école spécialisée de Suisse occidentale – Genève fixe, dans le règlement interne sur le personnel et selon l’importance des responsabilités assumées, les indemnités
 annuelles allouées aux membres du personnel qui assument des responsabilités particulières; nul ne peut cumuler 2 indemnités.
@@ -1151,6 +1150,7 @@ a. : 17/4, 19
 a. abrogation de la loi 11721 (ad 2/4, 12)
 48. n.t. : 1/1e
 49. n.t. : rectification selon 7C/1, B 2 05 (1/1d)
+50. n.t. : 23B
 
 29.01.2015
 17.09.2015
@@ -1158,6 +1158,7 @@ a. abrogation de la loi 11721 (ad 2/4, 12)
 26.02.2016
 03.11.2016
 15.04.2017
+14.12.2017
 
 28.03.2015
 01.01.2016
@@ -1165,5 +1166,6 @@ a. abrogation de la loi 11721 (ad 2/4, 12)
 23.04.2016
 01.03.2017
 15.04.2017
+01.01.2018
 
 Modifications et commentaire :
