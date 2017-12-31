@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "213.500"
 title: "Zivilstandsverordnung des Kantons Graubünden"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/49024/de"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/49029/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9247"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 213.500
 
 Zivilstandsverordnung des Kantons Graubünden (KZStV)
-Vom 20. März 2007 (Stand 1. Januar 2016)
+Vom 20. März 2007 (Stand 1. Januar 2018)
 
 Gestützt auf Art. 45 der Kantonsverfassung1) und Art. 20 des Einführungsgesetzes
 zum Schweizerischen Zivilgesetzbuch 2)
@@ -33,11 +33,11 @@ Als Zivilstandskreise werden bezeichnet: *
 Müstair;
 4. * Landquart mit Amtssitz in Landquart, umfassend die Region Landquart;
 5. * Maloja mit Amtssitz in St. Moritz, umfassend die Region Maloja;
-6. * Moesano mit Amtssitz in Sta. Maria i.C., umfassend die Region Moesa;
+6. * Moesa mit Amtssitz in Sta. Maria i.C., umfassend die Region Moesa;
 7. * Plessur mit Amtssitz in Chur, umfassend die Region Plessur;
 8. * Prättigau/Davos mit Amtssitz in Davos, umfassend die Region Prättigau/Davos;
 9. * Surselva mit Amtssitz in Ilanz/Glion, umfassend die Region Surselva;
-10. * Valposchiavo mit Amtssitz in Poschiavo, umfassend die Region Bernina;
+10. * Bernina mit Amtssitz in Poschiavo, umfassend die Region Bernina;
 11. * Viamala mit Amtssitz in Cazis, umfassend die Region Viamala.
 12. * …
 13. * …
@@ -205,33 +205,72 @@ SR 211.112.2
 …
 
 213.500
+Art. 14a *
+
+Hinweis auf Herkunft bei Bürgerrecht (Klammerzusatz)
+1. Antrag
+1
+Anträge gemäss Artikel 89 Absatz 2bis des Gemeindegesetzes des Kantons Graubünden1) sind auf dem amtlichen Formular unter Beilage einer Kopie des Reisepasses oder der Identitätskarte bei dem für den Heimatort zuständigen Zivilstandsamt
+einzureichen. Nicht im Kanton Graubünden wohnhafte Personen haben zusätzlich
+eine Wohnsitzbestätigung beizulegen.
+2
+Eheleute oder Personen, die in einer eingetragenen Partnerschaft leben, können ein
+gemeinsames Gesuch stellen, wenn die gleiche frühere Heimatgemeinde in Klammern eingetragen werden soll.
+3
+Kinder können im Antrag der Eltern oder eines Elternteils einbezogen werden,
+wenn:
+a)
+sie zum Zeitpunkt der Antragstellung minderjährig sind;
+b)
+sie das gleiche Bürgerrecht wie die antragstellenden Eltern oder der antragstellende Elternteil haben; und
+c)
+die Zustimmung der sorgeberechtigten Personen vorliegt.
+4
+Ab dem vollendeten 16. Altersjahr haben minderjährige Kinder ihren eigenen Willen schriftlich zu erklären.
+Art. 14b *
+2. Gebühren
+1
+Die Gebühr bei Gutheissung des Antrages beträgt 75 Franken für eine Einzelperson
+und 10 Franken Zuschlag für jede weitere in einen gemeinsamen Antrag einbezogene Person.
+2
+Im Übrigen sind die Bestimmungen der Verordnung über die Kosten in Verwaltungsverfahren2) anwendbar.
 Art. 15
 Beschwerdeverfahren
 1
-Das Beschwerdeverfahren richtet sich nach den Bestimmungen des Verwaltungs rechtspflegegesetzes 2) über die Verwaltungsbeschwerde.
+Das Beschwerdeverfahren richtet sich nach den Bestimmungen des Verwaltungs rechtspflegegesetzes 3) über die Verwaltungsbeschwerde.
 
 3. Schlussbestimmungen
 Art. 16
 
-Änderung bisherigen Rechts2)
+Änderung bisherigen Rechts4)
 
 Art. 17
 Inkrafttreten, Aufhebung bisherigen Rechts
 1
 Diese Verordnung tritt am 1. April 2007 in Kraft.
+1)
+2)
+3)
+4)
+
+BR 175.050
+BR 370.120
+BR 370.100
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+5
+
+213.500
 2
+
 Auf diesen Zeitpunkt wird die Verordnung über das Zivilstandswesen (kZStV) vom
 1. Februar 20053) aufgehoben.
 
-2)
-2)
 3)
 
-BR 370.100
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-AGS 2005, KA 354
+6
 
-5
+AGS 2005, KA 354
 
 213.500
 
@@ -274,8 +313,10 @@ Beschluss
 01.12.2015
 01.12.2015
 01.12.2015
-
-6
+12.12.2017
+12.12.2017
+12.12.2017
+12.12.2017
 
 Inkrafttreten
 01.04.2007
@@ -315,6 +356,10 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 
 Element
 Erlass
@@ -354,6 +399,10 @@ Art. 10 Abs. 1, b), 3.
 Art. 10 Abs. 1, b), 4.
 Art. 10 Abs. 2
 Art. 14
+Art. 1 Abs. 2, 6.
+Art. 1 Abs. 2, 10.
+Art. 14a
+Art. 14b
 
 Änderung
 Erstfassung
@@ -393,6 +442,10 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2015-043
@@ -425,6 +478,12 @@ AGS Fundstelle
 2015-043
 2015-043
 2015-043
+2017-044
+2017-044
+2017-044
+2017-044
+
+7
 
 213.500
 
@@ -439,9 +498,11 @@ Art. 1 Abs. 2, 3.
 Art. 1 Abs. 2, 4.
 Art. 1 Abs. 2, 5.
 Art. 1 Abs. 2, 6.
+Art. 1 Abs. 2, 6.
 Art. 1 Abs. 2, 7.
 Art. 1 Abs. 2, 8.
 Art. 1 Abs. 2, 9.
+Art. 1 Abs. 2, 10.
 Art. 1 Abs. 2, 10.
 Art. 1 Abs. 2, 11.
 Art. 1 Abs. 2, 12.
@@ -467,6 +528,10 @@ Art. 10 Abs. 2
 Art. 11
 Art. 12 Abs. 1
 Art. 14
+Art. 14a
+Art. 14b
+
+8
 
 Beschluss
 20.03.2007
@@ -478,10 +543,12 @@ Beschluss
 01.12.2015
 01.12.2015
 01.12.2015
+12.12.2017
 01.12.2015
 01.12.2015
 01.12.2015
 01.12.2015
+12.12.2017
 01.12.2015
 01.12.2015
 01.12.2015
@@ -506,6 +573,8 @@ Beschluss
 23.02.2010
 21.12.2010
 01.12.2015
+12.12.2017
+12.12.2017
 
 Inkrafttreten
 01.04.2007
@@ -517,10 +586,12 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2018
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2018
 01.01.2016
 01.01.2016
 01.01.2016
@@ -545,9 +616,13 @@ Inkrafttreten
 01.04.2010
 01.01.2011
 01.01.2016
+01.01.2018
+01.01.2018
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -584,6 +659,8 @@ eingefügt
 totalrevidiert
 geändert
 aufgehoben
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2015-043
@@ -593,6 +670,12 @@ AGS Fundstelle
 2015-043
 2015-043
 2015-043
+2017-044
+2015-043
+2015-043
+2015-043
+2015-043
+2017-044
 2015-043
 2015-043
 2015-043
@@ -612,9 +695,5 @@ AGS Fundstelle
 2015-043
 2015-043
 2015-043
-2015-043
-2015-043
-2015-043
-2015-043
-
-7
+2017-044
+2017-044
