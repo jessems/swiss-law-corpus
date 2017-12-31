@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.08"
 title: "Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et des sanctions disciplinaires"
 lang: "fr"
-version: "2017-05-08"
-source: "https://www.lexfind.ch/tolv/172370/fr"
+version: "2018-01-01"
+source: "https://www.lexfind.ch/tolv/172371/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31138"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ c) les personnes détenues au bénéfice d'une décision d'exécution anticipée
 Formes d'exécution
 
 4 L’établissement de Villars peut pratiquer :(6)
-a) l'exécution ordinaire, la semi-détention, les journées séparées, le travail externe ainsi que le travail et le logement externes;
+a) l'exécution ordinaire, la semi-détention, le travail externe ainsi que le travail et le logement externes; (9)
 b) les arrêts en tant que sanction disciplinaire en ce qui concerne les personnes détenues des établissements et les personnes soumises au droit pénal militaire, si l'exécution a
 lieu en dehors du service.
 Art. 3 Le Vallon (8)
@@ -404,6 +404,10 @@ Entrée en vigueur
 30.07.2014
 08.05.2017
 
+13.12.2017
+
+01.01.2018
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (26/1)
 2. n.t. : 6°cons., 8°cons., 10/1, 49/1, 49/5;
@@ -418,3 +422,4 @@ a. : 1/a
 8. n. : 45A, 46A;
 n.t. : 1, 2/1 phr. 1, 3 (note), 3/1 phr. 1, 5/1, 5/3b, 9/3, 11, 12, 16/1, 21/1, 22/2, 30/1 phr. 1, 31/1, 32/1 phr. 2, 42, 46, 48, 49;
 a. : 2/2d, 4, 6, 16/3, 44/a phr. 2, 53 (d. : 54‑56 >> 53-55)
+9. n.t. : 2/4a
