@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/594"
 title: "Verordnung vom 6. November 2002 zum Konsumkreditgesetz (VKKG)"
 short: "VKKG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20170101-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Konsumkreditgesetz
 221.214.11
 
 (VKKG)
-vom 6. November 2002 (Stand am 1. Januar 2017)
+vom 6. November 2002 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 14, 23 Absatz 3 und 40 Absatz 3 des Bundesgesetzes vom
@@ -41,6 +41,25 @@ Höchstzinssatz beträgt für diese Fälle mindestens 12 Prozent.
 
 lich fest.3
 
+AS 2002 3864
+1
+SR 221.214.1
+2
+Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Juli 2016
+(AS 2016 273).
+3
+Der Höchstzinssatz beträgt vom 1. Jan. 2018 bis zum 31. Dez. 2018 auf laufendem Konto
+und Kredit- und Kundenkarten mit Kreditoption 10 Prozent und für Überziehungskredite
+für Barkredite, Verträge zur Finanzierung des Erwerbs von Waren oder Dienstleistungen
+und Leasingverträge 12 Prozent (Art. 1 der V des EJPD vom 29. Nov. 2017 über den
+Höchstzinssatz für Konsumkredite; AS 2017 7317).
+
+1
+
+221.214.11
+
+Ergänzungs- und Ausführungserlasse zum OR
+
 2. Abschnitt: Informationsstelle für Konsumkredit
 Art. 2
 
@@ -50,27 +69,6 @@ Organisation
 
 tionsstelle) darf Dritte zur Erfüllung ihrer Aufgaben beiziehen, soweit es sich dabei
 um technische Unterstützung, namentlich um die Bereitstellung der nötigen Infrastruktur, handelt.4
-
-AS 2002 3864
-1
-SR 221.214.1
-2
-Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Juli 2016
-(AS 2016 273).
-3
-Der Höchstzinssatz beträgt vom 1. Jan. 2017 bis zum 31. Dez. 2017 10 Prozent und für
-Überziehungskredite 12 Prozent (Art. 1 der V des EJPD über den Höchstzinssatz für
-Konsumkredite vom 22. Dez. 2016, AS 2017 477).
-4
-Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
-(AS 2006 95).
-
-1
-
-221.214.11
-
-Ergänzungs- und Ausführungserlasse zum OR
-
 2 Sie bleibt für das Verhalten der beigezogenen Dritten verantwortlich.
 
 Art. 3
@@ -111,7 +109,21 @@ wandfreie Geschäftstätigkeit bieten.
 die einen Bezug zur bewilligungspflichtigen Tätigkeit erkennen lassen.
 3 Gegen die Gesuchstellerin dürfen keine Verlustscheine vorliegen.
 
+4
+5
+
+2
+
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
+(AS 2006 95).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
+(AS 2006 95).
+
+Konsumkreditgesetz. V
+
 Art. 5
+
+221.214.11
 
 Wirtschaftliche Voraussetzungen
 
@@ -126,20 +138,6 @@ Art. 66
 Fachliche Voraussetzungen
 
 1 Wer als Kreditgeberin tätig sein will, muss:
-
-5
-6
-
-2
-
-Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
-(AS 2006 95).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
-(AS 2006 95).
-
-Konsumkreditgesetz. V
-
-221.214.11
 
 a.
 
@@ -183,6 +181,12 @@ Umfang der Sicherheit
 1 Bei einer Versicherung muss die Versicherungssumme für alle Schadenfälle eines
 
 Jahres, die auf eine Verletzung des KKG zurückgehen, betragen:
+
+6
+7
+8
+9
+
 a.
 
 500 000 Franken für die Gewährung von Konsumkrediten;
@@ -190,6 +194,20 @@ a.
 b.
 
 10 000 Franken für die Vermittlung von Konsumkrediten.
+
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
+(AS 2006 95).
+SR 412.10
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
+(AS 2006 95).
+Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
+(AS 2006 95).
+
+3
+
+221.214.11
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 2 Im gleichen Umfang muss sich auch der Bürge oder Garant verpflichten.
 3 Der auf einem Sperrkonto liegende Betrag muss folgende Höhe erreichen:
@@ -210,26 +228,9 @@ Auflösung des Sperrkontos
 
 a.
 
-7
-8
-9
-10
-
 die Bewilligungsbehörde bestätigt, dass die Bewilligung seit fünf Jahren abgelaufen ist; und
-SR 412.10
-Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
-(AS 2006 95).
-Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
-(AS 2006 95).
-Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
-(AS 2006 95).
 
-3
-
-221.214.11
 b.
-
-Ergänzungs- und Ausführungserlasse zum OR
 
 kein richterlicher Entscheid vorliegt, der der Bank die Freigabe des Sperrkontos verbietet.
 
@@ -264,7 +265,22 @@ Art. 9
 
 Eine vor Inkrafttreten dieser Verordnung erteilte Bewilligung für die gewerbsmässige Kreditgewährung oder Kreditvermittlung fällt spätestens am 31. Dezember 2005
 dahin.
+
+10
+11
+
+4
+
+Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
+(AS 2006 95).
+Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
+(AS 2006 95).
+
+Konsumkreditgesetz. V
+
 Art. 9a12
+
+221.214.11
 
 Übergangsbestimmung
 
@@ -280,23 +296,14 @@ Art. 11
 Inkrafttreten
 
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2003 in Kraft.
-11
+2 Die Artikel 4–9 treten am 1. Januar 2004 in Kraft.
+
 12
 13
 
-4
-
-Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
-(AS 2006 95).
 Eingefügt durch Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Juli 2016
 (AS 2016 273).
 [AS 1975 711]
-
-Konsumkreditgesetz. V
-
-221.214.11
-
-2 Die Artikel 4–9 treten am 1. Januar 2004 in Kraft.
 
 5
 
@@ -360,12 +367,10 @@ und ähnlichen Finanzierungshilfen
 
 1. nach Vertragsabschluss:
 – Grunddaten der Konsumentin oder des Konsumenten
-– Kreditart: Barkredit, Teilzahlungsvertrag,
-ähnliche Finanzierungshilfe
+– Kreditart: Barkredit, Teilzahlungsvertrag, ähnliche Finanzierungshilfe
 – Vertragsbeginn
 – Anzahl Raten
-– Bruttobetrag des Kredits inklusive vertraglich
-vereinbarte Zinsen und Kosten
+– Bruttobetrag des Kredits inklusive vertraglich vereinbarte Zinsen und Kosten
 – Vertragsende (soweit vertraglich vereinbart)
 – Höhe der Tilgungsraten (soweit vertraglich vereinbart)
 
@@ -546,8 +551,7 @@ mit einer Kreditoption verbunden sind
 – Grunddaten der Konsumentin oder des Konsumenten
 – Kreditart: Kartenengagement
 – Vertragsbeginn
-– Datum Meldepflicht für ausstehenden Kreditbetrag
-(Stichtag Saldo)
+– Datum Meldepflicht für ausstehenden Kreditbetrag (Stichtag Saldo)
 – Ausstehender Kreditbetrag (Saldo)
 2. Nachmeldung:
 – Ausstehender Kreditbetrag (Saldo)
@@ -563,8 +567,7 @@ Bei Leasingverträgen
 – Kreditart: Leasing
 – Vertragsbeginn
 – Anzahl Raten
-– Höhe der Leasingverpflichtung (berechnet auf die
-vereinbarte Vertragsdauer, ohne Restwert)
+– Höhe der Leasingverpflichtung (berechnet auf die vereinbarte Vertragsdauer, ohne Restwert)
 – Vertragsende
 – Höhe der monatlichen Leasingraten (ohne allfällige
 bei Vertragsabschluss geleistete Beträge)
@@ -579,8 +582,7 @@ Bei Überziehungskrediten auf laufendem Konto
 – Grunddaten der Konsumentin oder des Konsumenten
 – Kreditart: Überziehungskredit
 – Referenzdatum des Kredits
-– Datum Meldepflicht für ausstehenden Kreditbetrag
-(Stichtag Saldo)
+– Datum Meldepflicht für ausstehenden Kreditbetrag (Stichtag Saldo)
 – Ausstehender Kreditbetrag (Saldo)
 2. Nachmeldung:
 – Ausstehender Kreditbetrag (Saldo)
