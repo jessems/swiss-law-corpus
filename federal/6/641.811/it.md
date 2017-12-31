@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/192"
 title: "Ordinanza del 6 marzo 2000 concernente una tassa sul traffico pesante commisurata alle prestazioni (Ordinanza sul traffico pesante, OTTP)"
 short: "OTTP"
 lang: "it"
-version: "2017-05-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20170507/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-192-20170507-it-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-192-20180101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ commisurata alle prestazioni
 641.811
 
 (Ordinanza sul traffico pesante, OTTP)
-del 6 marzo 2000 (Stato 7 maggio 2017)
+del 6 marzo 2000 (Stato 1° gennaio 2018)
 
 Il Consiglio federale svizzero,
 viste la legge del 19 dicembre 19971 concernente una tassa sul traffico pesante
@@ -1371,19 +1371,18 @@ Imposte
 
 Ripartizione della quota dei Cantoni
 
-1 Il 10 per cento della quota dei Cantoni è attribuito conformemente all’articolo 14
+1 Il dieci per cento della quota dei Cantoni rientra fra i mezzi supplementari che dal
 
-capoverso 1 della legge del 6 ottobre 200663 sul fondo infrastrutturale.64
+2008 spettano ai Cantoni in seguito all’aumento della tassa conformemente
+all’articolo 19a della legge del 19 dicembre 199763 sul traffico pesante.64
 2 Il 13,5 per cento della quota dei Cantoni è attribuito ai Cantoni con regioni di
 
 montagna e regioni periferiche, conformemente all’articolo 39. Fanno parte delle
 regioni di montagna e delle regioni periferiche le regioni elencate nell’allegato 2.65
 3 Il rimanente 76,5 per cento della quota dei Cantoni è ripartito tra tutti i Cantoni
 secondo la chiave di ripartizione di cui all’articolo 40.66
-4 La ripartizione e l’impiego dei mezzi supplementari che spettano ai Cantoni in
+4 ...67
 
-seguito all’aumento della tassa a partire dal 2008 avviene conformemente
-all’articolo 14 della legge del 6 ottobre 2006 sul fondo infrastrutturale.67
 Art. 39
 
 Ripartizione tra i Cantoni con regioni di montagna e regioni
@@ -1431,14 +1430,15 @@ il 20 per cento secondo la lunghezza della rete stradale:
 1. il 10 per cento secondo la lunghezza delle strade nazionali e delle strade
 principali,
 2. il 10 per cento secondo la lunghezza delle strade cantonali e delle rimanenti strade aperte al traffico motorizzato;
-RS 725.13
+RS 641.81
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6789).
 Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010
 (RU 2009 4333).
 Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010
 (RU 2009 4333).
-Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4333).
-Introdotto dal il n. I dell’O del 12 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4695).
+Introdotto dal il n. I dell’O del 12 set. 2007 (RU 2007 4695). Abrogato dal n. I dell’O del
+22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6789).
 Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010
 (RU 2009 4333).
 Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010
@@ -2650,7 +2650,6 @@ NW
 GL
 ZG
 FR
-SO
 95
 
 37
@@ -2723,7 +2722,6 @@ d’imposizione
 54
 27
 135
-66
 
 365
 939
@@ -2735,7 +2733,6 @@ d’imposizione
 103
 52
 257
-125
 
 7 229
 11 721
@@ -2747,7 +2744,6 @@ d’imposizione
 394
 537
 3 359
-2 459
 
 794
 1 288
@@ -2759,7 +2755,6 @@ d’imposizione
 43
 59
 369
-270
 
 1 160
 2 227
@@ -2771,7 +2766,6 @@ d’imposizione
 146
 111
 626
-395
 
 2 498 004
 1 650 543
@@ -2783,7 +2777,6 @@ d’imposizione
 56 177
 212 740
 452 791
-474 114
 
 2 020
 1 335
@@ -2795,7 +2788,6 @@ d’imposizione
 45
 172
 366
-383
 
 1 293 367
 964 016
@@ -2807,7 +2799,6 @@ d’imposizione
 38 124
 106 127
 255 727
-246 851
 
 7 911
 5 896
@@ -2819,7 +2810,6 @@ d’imposizione
 233
 649
 1 564
-1 510
 
 870 121
 722 959
@@ -2831,7 +2821,6 @@ d’imposizione
 27 326
 81 538
 194 804
-183 572
 
 96
 136
@@ -2843,7 +2832,6 @@ d’imposizione
 102
 82
 112
-88
 
 Introdotto dal n. II cpv. 2 dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4333).
 
@@ -2861,7 +2849,6 @@ Imposizione
 2 776 322
 6 677 962
 21 720 646
-16 117 622
 
 Quota cantonale
 totale secondo il
@@ -2881,7 +2868,6 @@ cantonale in
 19
 47
 151
-112
 
 in 1000
 fr.
@@ -2896,7 +2882,6 @@ fr.
 444
 979
 2 708
-2 400
 
 in fr./
 abit.
@@ -2911,13 +2896,30 @@ abit.
 12
 9
 11
-10
 
 641.811
 
 Imposte
 
 Lunghezza delle strade (20 %)
+
+SO
+BS
+BL
+SH
+AR
+AI
+SG
+GR
+AG
+TG
+TI
+VD
+VS
+NE
+GE
+
+38
 
 Oneri stradali (15 %)
 
@@ -2977,22 +2979,7 @@ Indice
 d’imposizione
 2006
 
-BS
-BL
-SH
-AR
-AI
-SG
-GR
-AG
-TG
-TI
-VD
-VS
-NE
-GE
-JU
-
+66
 12
 74
 31
@@ -3007,8 +2994,8 @@ JU
 326
 112
 60
-72
 
+125
 23
 141
 59
@@ -3023,8 +3010,8 @@ JU
 619
 214
 114
-138
 
+2 459
 365
 2 025
 1 596
@@ -3039,8 +3026,8 @@ JU
 4 082
 1 842
 1 331
-1 628
 
+270
 40
 223
 175
@@ -3055,8 +3042,8 @@ JU
 449
 202
 146
-179
 
+395
 63
 363
 235
@@ -3071,8 +3058,8 @@ JU
 1 068
 416
 261
-316
 
+474 114
 421 174
 513 793
 124 694
@@ -3087,8 +3074,8 @@ JU
 839 486
 352 788
 598 412
-138 234
 
+383
 341
 416
 101
@@ -3103,8 +3090,8 @@ JU
 679
 285
 484
-112
 
+246 851
 190 603
 264 840
 74 205
@@ -3119,8 +3106,8 @@ JU
 289 793
 169 114
 436 247
-67 939
 
+1 510
 1 166
 1 620
 454
@@ -3135,8 +3122,8 @@ JU
 1 773
 1 034
 2 668
-416
 
+183 572
 86 695
 181 140
 56 167
@@ -3151,8 +3138,8 @@ JU
 242 815
 114 544
 296 753
-53 654
 
+88
 107
 112
 65
@@ -3167,9 +3154,175 @@ JU
 57
 99
 79
-133
 
+Coefficiente
+Quantità*
+Imposizione
+
+16 117 622
+9 241 687
+20 215 224
+3 634 005
+4 511 778
+1 131 264
+33 728 483
+19 592 202
+32 589 085
+13 417 515
+28 855 688
+55 844 948
+13 743 329
+11 351 310
+23 354 461
+
+Quota cantonale
+totale secondo il
+coefficiente
+(76,5 %)
+Quota
+cantonale in
+1000 fr.
+
+112
+64
+141
+25
+31
+8
+235
+137
+227
+94
+201
+389
+96
+79
+163
+
+in 1000
+fr.
+
+2 400
+1 634
+2 540
+815
+595
+165
+4 549
+3 561
+5 455
+2 451
+3 546
+6 755
+3 615
+1 815
+3 576
+
+in fr./
+abit.
+
+10
+9
+10
+11
+11
+11
+10
+19
+10
+10
+11
+10
+12
+11
+8
+
+641.811
+
+Traffico pesante. O
+
+Lunghezza delle strade (20 %)
+
+JU
 Totale
+
+Popolazione (60 %)
+
+Imposizione degli autoveicoli (5 %)
+
+Strade
+nazionali
+e
+principali
+km 2007
+
+Quota
+cantonale in
+1000 fr.
+
+Strade
+cantonali
+e comunali, km
+2007
+
+Quota
+cantonale in
+1000 fr.
+
+Quota
+cantonale
+totale in
+1000 fr.
+
+Spese stradali
+nette in 1000
+fr. 2004-2006
+
+Quota
+cantonale in
+1000 fr.
+
+Popolazione
+residente
+media 20042006
+
+Quota
+cantonale
+in 1000
+fr.
+
+Quantità di
+veicoli e
+rimorchi
+2006
+
+Imp.
+autov.
+Indice
+d’imposizione
+2006
+
+72
+
+138
+
+1 628
+
+179
+
+316
+
+138 234
+
+112
+
+67 939
+
+416
+
+53 654
+
+133
 
 4 025
 
@@ -3187,7 +3340,9 @@ Totale
 
 * Esempio di calcolo
 
-38
+39
+
+Oneri stradali (15 %)
 
 45 900 5 442 181
 
@@ -3209,68 +3364,12 @@ fr.
 in fr./
 abit.
 
-9 241 687
-20 215 224
-3 634 005
-4 511 778
-1 131 264
-33 728 483
-19 592 202
-32 589 085
-13 417 515
-28 855 688
-55 844 948
-13 743 329
-11 351 310
-23 354 461
 7 157 444
 
-64
-141
-25
-31
-8
-235
-137
-227
-94
-201
-389
-96
-79
-163
 50
 
-1 634
-2 540
-815
-595
-165
-4 549
-3 561
-5 455
-2 451
-3 546
-6 755
-3 615
-1 815
-3 576
 894
 
-9
-10
-11
-11
-11
-10
-19
-10
-10
-11
-10
-12
-11
-8
 13
 
 2 435 548 748 921
@@ -3280,12 +3379,6 @@ abit.
 76 500
 
 276
-
-Traffico pesante. O
-
-641.811
-
-39
 
 641.811
 

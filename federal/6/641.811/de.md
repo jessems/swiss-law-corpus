@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/192"
 title: "Verordnung vom 6. März 2000 über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabeverordnung, SVAV)"
 short: "SVAV"
 lang: "de"
-version: "2017-05-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20170507/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-192-20170507-de-pdf-a.pdf"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-192-20180101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über eine leistungsabhängige Schwerverkehrsabgabe
 (Schwerverkehrsabgabeverordnung, SVAV)
-vom 6. März 2000 (Stand am 7. Mai 2017)
+vom 6. März 2000 (Stand am 1. Januar 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Schwerverkehrsabgabegesetz vom 19. Dezember 19971 (SVAG)
@@ -236,7 +236,7 @@ von über 8,5 t bis höchstens 19,5 t
 
 3300
 
-d. 19 Gesellschaftswagen und Gelenkbusse mit einem Gesamtgewicht
+d.19 Gesellschaftswagen und Gelenkbusse mit einem Gesamtgewicht
 von über 19,5 t bis höchstens 26 t
 
 4400
@@ -1369,9 +1369,10 @@ Art. 38
 
 Verteilung des Anteils der Kantone
 
-1 10 Prozent des Kantonsanteils werden nach Massgabe von Artikel 14 Absatz 1 des
+1 10 Prozent des Kantonsanteils gelten als Mittel, die den Kantonen nach Artikel 19a
 
-Infrastrukturfondsgesetzes vom 6. Oktober 200663 verteilt.64
+des Schwerverkehrsabgabegesetzes vom 19. Dezember 199763 aus der Erhöhung der
+Abgabe ab 2008 zusätzlich zustehen.64
 2 13,5 Prozent des Kantonsanteils werden nach Artikel 39 vorab auf die Kantone mit
 
 Berg- und Randgebieten verteilt. Als Berg- und Randgebiete gelten die Regionen
@@ -1379,9 +1380,8 @@ nach Anhang 2.65
 3 Die verbleibenden 76,5 Prozent des Kantonsanteils werden nach dem Verteilungs-
 
 schlüssel in Artikel 40 auf alle Kantone verteilt.66
-4 Die Verteilung und Verwendung der Mittel, die den Kantonen aus der Erhöhung
+4 …67
 
-der Abgabe ab 2008 zusätzlich zustehen, richtet sich nach Artikel 14 des Infrastrukturfondsgesetzes vom 6. Oktober 2006.67
 Art. 39
 
 Verteilung auf Kantone mit Berg- und Randgebieten
@@ -1404,13 +1404,7 @@ des Strassengütertransportgewerbes in Berg- und Randgebieten.
 3 Die Berechnung erfolgt periodisch, mindestens aber alle zehn Jahre, nach dem
 
 Modell in Anhang 3.68
-Art. 40
 
-Verteilungsschlüssel für den verbleibenden Anteil
-
-1 Der verbleibende Anteil der Kantone am Reinertrag wird wie folgt auf diese ver-
-
-teilt (vgl. Berechnungsmodell Anhang 4):69
 63
 64
 65
@@ -1420,22 +1414,29 @@ teilt (vgl. Berechnungsmodell Anhang 4):69
 
 20
 
-SR 725.13
+SR 641.81
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6789).
 Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4333).
 Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4333).
-Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 4333).
-Eingefügt durch Ziff. I der V vom 12. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 4695).
+Eingefügt durch Ziff. I der V vom 12. Sept. 2007 (AS 2007 4695). Aufgehoben durch
+Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6789).
 Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4333).
 
 Schwerverkehrsabgabeverordnung
 
+Art. 40
+
 641.811
 
+Verteilungsschlüssel für den verbleibenden Anteil
+
+1 Der verbleibende Anteil der Kantone am Reinertrag wird wie folgt auf diese ver-
+
+teilt (vgl. Berechnungsmodell Anhang 4):69
 a.
 
 20 Prozent nach Strassenlänge:
@@ -1480,16 +1481,6 @@ mittlere Wohnbevölkerung.73
 
 Kantone ist der Totalindex der Motorfahrzeugsteuern. Die Eidgenössische Steuerverwaltung ermittelt diese Indexzahl jährlich.74
 
-8. Kapitel: Kontrollen
-Art. 41
-
-Vorgehen
-
-1 Die Vollzugsbehörden können Kontrollen durchführen, namentlich bei Personen,
-
-die infolge ihrer Tätigkeit für die Veranlagung der Abgabe wesentliche Unterlagen
-besitzen oder ausstellen oder die sonstwie am Vollzug mitwirken. Sofern die Um-
-
 69
 70
 71
@@ -1511,7 +1502,15 @@ Eingefügt durch Art. 35 der V vom 7. Nov. 2007 über die Verwendung der zweckge
 
 Steuern
 
-stände es erlauben, sind Betriebskontrollen während der Geschäftszeiten durchzuführen.
+8. Kapitel: Kontrollen
+Art. 41
+
+Vorgehen
+
+1 Die Vollzugsbehörden können Kontrollen durchführen, namentlich bei Personen,
+
+die infolge ihrer Tätigkeit für die Veranlagung der Abgabe wesentliche Unterlagen
+besitzen oder ausstellen oder die sonstwie am Vollzug mitwirken. Sofern die Umstände es erlauben, sind Betriebskontrollen während der Geschäftszeiten durchzuführen.
 2 Die
 
 Vollzugsbehörden können zur Durchführung von Kontrollen Grundstücke
@@ -1553,13 +1552,6 @@ Erhebung der Abgabe erforderlichen Daten.
 
 2 Die Oberzolldirektion erlässt die zum Vollzug erforderlichen Weisungen.
 3 Die zu erhebende Abgabe beträgt mindestens 5 Franken.
-4 Für besondere Aufwendungen, namentlich für den Entzug von Kontrollschildern
-
-und für Mahnungen, erheben die Vollzugsbehörden Gebühren nach ihren jeweiligen
-Bestimmungen.
-5 Die Vollzugsbehörden sind für ihren Aufwand beim Vollzug des SVAG und dieser
-
-Verordnung zu entschädigen. Das EFD regelt die Einzelheiten.
 
 75
 
@@ -1572,6 +1564,13 @@ Schwerverkehrsabgabeverordnung
 
 641.811
 
+4 Für besondere Aufwendungen, namentlich für den Entzug von Kontrollschildern
+
+und für Mahnungen, erheben die Vollzugsbehörden Gebühren nach ihren jeweiligen
+Bestimmungen.
+5 Die Vollzugsbehörden sind für ihren Aufwand beim Vollzug des SVAG und dieser
+
+Verordnung zu entschädigen. Das EFD regelt die Einzelheiten.
 6 Soweit das SVAG und diese Verordnung nichts anderes bestimmen, gelten für die
 
 von der Zollverwaltung zu vollziehenden Bestimmungen die Vorschriften der Zollgesetzgebung.
@@ -1628,13 +1627,6 @@ zustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzug
 3 Die Beschwerde gegen Sicherstellungsverfügungen richtet sich nach Artikel 23
 
 SVAG. Sie hat keine aufschiebende Wirkung.
-Art. 49
-
-Abrechnung und Kontrollführung
-
-1 Zentrale Abrechnungs- und Kontrollstelle ist die Oberzolldirektion.
-2 Die Kantone rechnen periodisch mit der Oberzolldirektion nach deren Weisungen
-ab. Am Ende des Rechnungsjahres ist ein definitiver Abschluss zu erstellen.
 
 76
 
@@ -1643,9 +1635,15 @@ SR 281.1
 23
 
 641.811
+Art. 49
 
 Steuern
 
+Abrechnung und Kontrollführung
+
+1 Zentrale Abrechnungs- und Kontrollstelle ist die Oberzolldirektion.
+2 Die Kantone rechnen periodisch mit der Oberzolldirektion nach deren Weisungen
+ab. Am Ende des Rechnungsjahres ist ein definitiver Abschluss zu erstellen.
 3 Das Rechnungsjahr ist das Kalenderjahr.
 
 Art. 5077
@@ -1693,17 +1691,8 @@ selschilder für nicht betroffene Fahrzeuge weiterverwendet werden.
 
 nach Artikel 23 SVAG. Sie hat keine aufschiebende Wirkung.
 
-2. Abschnitt: Revision und Erlass
-Art. 51
-
-Revision
-
-Die Revision von Verfügungen und Beschwerdeentscheiden richtet sich nach den
-Artikeln 66–68 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196879.
-
 77
 78
-79
 
 24
 
@@ -1711,13 +1700,19 @@ Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
 (AS 2016 513).
 Eingefügt durch Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008
 (AS 2008 769).
-SR 172.021
 
 Schwerverkehrsabgabeverordnung
 
-Art. 52
-
 641.811
+
+2. Abschnitt: Revision und Erlass
+Art. 51
+
+Revision
+
+Die Revision von Verfügungen und Beschwerdeentscheiden richtet sich nach den
+Artikeln 66–68 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196879.
+Art. 52
 
 Erlass der Abgabe
 
@@ -1771,7 +1766,17 @@ Die Vollzugsbehörden dürfen Daten, die Rückschlüsse auf bestimmte Personen
 zulassen, nur weitergeben:
 a.
 
+79
+
 zur Erfüllung gesetzlicher Aufgaben an Stellen des Bundes und der Kantone;
+
+SR 172.021
+
+25
+
+641.811
+
+Steuern
 
 b.
 
@@ -1788,13 +1793,7 @@ Aufbewahrungspflicht
 Die Vollzugsbehörden müssen die erhobenen Daten während des laufenden Jahres
 und weiterer fünf Jahre unverändert lesbar machen können. Nach Ablauf der Frist
 werden die Daten vernichtet bzw. im Bundesarchiv aufbewahrt.
-
-25
-
-641.811
 Art. 57
-
-Steuern
 
 Zugriff auf Daten
 
@@ -1830,34 +1829,29 @@ Zollausschlussgebiet Samnaun
 Inländische und ausländische Fahrzeuge, die der leistungsabhängigen Abgabeerhebung unterliegen, sowie vom Ausland direkt in die Talschaften Samnaun und
 Sampuoir einfahrende ausländische Fahrzeuge, die der pauschalen Abgabeerhebung
 unterliegen, sind bis zur Eröffnung eines Zollamts auf dem Gebiet dieser Talschaften von der Schwerverkehrsabgabe ausgenommen.
-Art. 6183
 
-Verwendung des Erfassungsgeräts
-
-Die von der Oberzolldirektion kostenlos abgegebenen Erfassungsgeräte dürfen
-weder verschenkt noch verkauft, vermietet oder ausgeliehen werden. Widerhandlungen werden mit Busse bis 5000 Franken geahndet.
-Art. 6284
 80
 81
 82
-83
-84
 
 26
 
 [AS 2000 341 937]
 [AS 1997 1633, 1998 1648 2051]
 Die Änderungen können unter AS 2000 1170 konsultiert werden.
-Fassung gemäss Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4525).
-Aufgehoben durch Ziff. I der V vom 15. Sept. 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 4525).
 
 Schwerverkehrsabgabeverordnung
 
-Art. 62a85
+Art. 6183
 
 641.811
+
+Verwendung des Erfassungsgeräts
+
+Die von der Oberzolldirektion kostenlos abgegebenen Erfassungsgeräte dürfen
+weder verschenkt noch verkauft, vermietet oder ausgeliehen werden. Widerhandlungen werden mit Busse bis 5000 Franken geahndet.
+Art. 6284
+Art. 62a85
 
 Fahrzeuge der Abgabekategorie 2
 
@@ -1875,9 +1869,15 @@ dieser Verordnung abgeschlossen worden sind.
 Art. 63
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
+83
+84
 85
 86
 
+Fassung gemäss Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4525).
+Aufgehoben durch Ziff. I der V vom 15. Sept. 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 4525).
 Eingefügt durch Ziff. I der V vom 12. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4695).
 Eingefügt durch Ziff I der V vom 7. März 2008, in Kraft seit 1. April 2008
@@ -1903,12 +1903,6 @@ Die Stelle, bei der die UNECE-Reglemente eingesehen und bezogen werden können, 
 Schwere Motorwagen (Gesamtgewicht > 3,5 t)
 Abgabekategorie 1
 –
-–
-–
-
-1.2
-
-Abgabekategorie 2
 –
 –
 
@@ -1940,9 +1934,6 @@ Grenzwerte Zeile A
 – UNECE-Reglement Nr. 83 Änderung 05 Grenzwerte Zeile A
 Die Abgabekategorie 1 gilt für Fahrzeuge, die weder die Kriterien der
 Abgabekategorie 2 noch diejenigen der Abgabekategorie 3 erfüllen.
-EURO IV / EURO 4
-EURO V / EURO 5
-Die massgebenden Abgasvorschriften sind nachfolgend aufgelistet:
 
 Fassung gemäss Ziff. II der V vom 23. Sept. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 3275).
@@ -1952,29 +1943,29 @@ Verordnung vom 22. Okt. 1986 über die Abgasemissionen schwerer Motorwagen
 
 Schwerverkehrsabgabeverordnung
 
-–
+1.2
 
-–
-–
-–
-–
+Abgabekategorie 2
 –
 –
 
 1.3
 
-Richtlinie 88/77/EWG in der Fassung der Richtlinie 1999/96/EG
+EURO IV / EURO 4
+EURO V / EURO 5
+Die massgebenden Abgasvorschriften sind nachfolgend aufgelistet:
+– Richtlinie 88/77/EWG in der Fassung der Richtlinie 1999/96/EG
 Grenzwerte Zeile B1 und folgende oder in der Fassung der Richtlinie 2001/27/EG Grenzwerte Zeile B1 (inkl. Gasmotoren) und
 folgende
-Richtlinie 70/220/EWG in der Fassung der Richtlinie 98/69/EG
+– Richtlinie 70/220/EWG in der Fassung der Richtlinie 98/69/EG
 Grenzwerte Zeile B
-Richtlinie 2005/55/EG in der ursprünglichen Fassung
-Verordnung (EG) Nr. 715/2007 in der Fassung der Verordnung
+– Richtlinie 2005/55/EG in der ursprünglichen Fassung
+– Verordnung (EG) Nr. 715/2007 in der Fassung der Verordnung
 (EG) Nr. 692/2008 Grenzwerte Tabelle 1
-UNECE-Reglement Nr. 49 Änderung 03 Grenzwerte Zeile B1 und
+– UNECE-Reglement Nr. 49 Änderung 03 Grenzwerte Zeile B1 und
 folgende oder Änderung 04 Grenzwerte Zeile B1 (inkl. Gasmotoren) oder Änderung 05 Grenzwerte Zeile B1
-UNECE-Reglement Nr. 83 Änderung 05 Grenzwerte Zeile B
-UNECE-Reglement Nr. 83 Änderung 06
+– UNECE-Reglement Nr. 83 Änderung 05 Grenzwerte Zeile B
+– UNECE-Reglement Nr. 83 Änderung 06
 
 Abgabekategorie 3
 –
@@ -2009,14 +2000,6 @@ Die massgebenden Abgasvorschriften sind nachfolgend aufgelistet:
 Grenzwerte Zeile B oder in der Fassung der Richtlinie 96/1/EG
 – UNECE-Reglement Nr. 83 Änderung 04
 – UNECE-Reglement Nr. 49 Änderung 02 Grenzwerte Zeile B
-– Richtlinie 70/220/EWG in der Fassung der Richtlinie 98/69/EG
-Grenzwerte Zeile A
-– Richtlinie 88/77/EWG in der Fassung der Richtlinie 1999/96/EG
-Grenzwerte Zeile A oder in der Fassung der Richtlinie
-2001/27/EG Grenzwerte Zeile A
-– UNECE-Reglement Nr. 83 Änderung 05 Grenzwerte Zeile A
-– UNECE-Reglement Nr. 49 Änderung 03 Grenzwerte Zeile A oder
-Änderung 04 Grenzwerte Zeile A
 
 29
 
@@ -2024,6 +2007,16 @@ Grenzwerte Zeile A oder in der Fassung der Richtlinie
 
 Steuern
 
+–
+
+Richtlinie 70/220/EWG in der Fassung der Richtlinie 98/69/EG
+Grenzwerte Zeile A
+– Richtlinie 88/77/EWG in der Fassung der Richtlinie 1999/96/EG
+Grenzwerte Zeile A oder in der Fassung der Richtlinie
+2001/27/EG Grenzwerte Zeile A
+– UNECE-Reglement Nr. 83 Änderung 05 Grenzwerte Zeile A
+– UNECE-Reglement Nr. 49 Änderung 03 Grenzwerte Zeile A oder
+Änderung 04 Grenzwerte Zeile A
 Die Abgabekategorie 1 gilt für Fahrzeuge, die weder die Kriterien der
 Abgabekategorie 2 noch diejenigen der Abgabekategorie 3 erfüllen.
 
@@ -2054,6 +2047,7 @@ Grenzwerte Zeile B1 und folgende oder in der Fassung der Richtlinie 2001/27/EG G
 – UNECE-Reglement Nr. 83 Änderung 06
 – UNECE-Reglement Nr. 49 Änderung 03 Grenzwerte Zeile B1 und
 folgende oder Änderung 04 Grenzwerte Zeile B1 und folgende oder Änderung 05 Grenzwerte Zeile B1
+
 EURO VI / EURO 6 oder später
 Die massgebenden Abgasvorschriften sind nachfolgend aufgelistet:
 – Verordnung (EG) Nr. 715/2007 in der Fassung der Verordnung
