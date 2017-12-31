@@ -4,27 +4,25 @@ sr: "412.101.220.84"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/548"
 title: "Ordonnance du SEFRI du 12 juin 2008 sur la formation professionnelle initiale d'orthopédiste avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/548/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-548-20130101-fr-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/548/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-548-20180101-fr-xml-5.xml"
 format: "akn"
 ---
 
 412.101.220.84
 
-Ordonnance du SEFRI**<sup>[^1]</sup>** <br>sur la formation professionnelle initiale <br>Orthopédiste avec certificat fédéral de capacité (CFC)
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’orthopédiste avec certificat fédéral de capacité (CFC)[^1]*
 
-du 12 juin 2008 (Etat le 1<sup>er</sup> janvier 2013)
+du 12 juin 2008 (État le 1<sup>er</sup> janvier 2018)
 
-| 54005 | Orthopédiste CFC |
+| 54005 | Orthopédiste CFC Orthopädistin EFZ/Orthopädist EFZ Ortopedica AFC/Ortopedico AFC |
 |---|---|
-|  | Orthopädistin EFZ/Orthopädist EFZ |
-|  | Ortopedica AFC/Ortopedico AFC |
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI), <br>en accord avec le Secrétariat d'Etat à l'économie,
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^2], <br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance 5 du 28 septembre 2007 relative à la loi sur le travail (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:
+arrête:[^5]
 
 # Section 1 Objet et durée
 
@@ -90,15 +88,19 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 - f. résistance au stress;
 - g. conscience et respect écologiques au travail.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 7
+###### Art. 7[^6]
 
-<sup>1</sup> Pendant toute la durée de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
 <sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-<sup>3</sup> En dérogation à l’art. 4, al. 1, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, à des travaux présentant des risques d’accidents et exposant les jeunes à des agents chimiques dangereux pour la santé, tels que précisés à l’art. 1, let. f, de l’ordonnance du DEFR[^5] du 4 décembre 2007 sur les travaux dangereux pour les jeunes[^6]. Cette dérogation présuppose une formation, un encadrement ainsi qu’une surveillance étendus et adaptés aux risques élevés, que doivent refléter les objectifs évaluateurs du plan de formation en matière de sécurité au travail et de protection de la santé.
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
+
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
+
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
 # Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
@@ -276,7 +278,7 @@ Le bulletin de notes mentionne:
 - a. la note globale;
 - b. les notes de chaque domaine de qualification de l’examen final ainsi que la note d’expérience.
 
-# Section 10 Commission suisse pour le développement professionnel et la qualité <br>de la formation des orthopédistes CFC
+# Section 10 Commission suisse pour le développement professionnel et la qualité de la formation des orthopédistes CFC
 
 ###### Art. 23
 
@@ -324,12 +326,12 @@ Sont abrogés:
 
 <sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 17 à 22) entrent en vigueur le 1<sup>er</sup> janvier 2013.
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
 [^3]: RS 412.101
 [^4]: RS 822.115
-[^5]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1)
-[^6]: RS 822.115.2
+[^5]: Nouvelle teneur selon le ch. I 57 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^6]: Nouvelle teneur selon le ch. II 57 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: RS 412.101.241
 [^8]: RS 412.101.241
 [^9]: RS 172.31
