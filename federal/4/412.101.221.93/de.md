@@ -4,16 +4,16 @@ sr: "412.101.221.93"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/46"
 title: "Verordnung des SBFI vom 6. Dezember 2012 über die berufliche Grundbildung Gusstechnologin/Gusstechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/46/20130201/de/xml/fedlex-data-admin-ch-eli-cc-2013-46-20130201-de-xml.xml"
+version: "2018-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/46/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2013-46-20180101-de-xml-2.xml"
 format: "akn"
 ---
 
 412.101.221.93
 
-Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Gusstechnologin/Gusstechnologe <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
+Verordnung des SBFI <br>über die berufliche Grundbildung <br>Gusstechnologin/Gusstechnologe <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 6. Dezember 2012 (Stand am 1. Februar 2013)
+vom 6. Dezember 2012 (Stand am 1. Januar 2018)
 
 | 41211 | Gusstechnologin EFZ/Gusstechnologe EFZ Technologue de fonderie CFC Tecnologa di fonderia AFC/Tecnologo di fonderia AFC |
 |---|---|
@@ -24,11 +24,11 @@ vom 6. Dezember 2012 (Stand am 1. Februar 2013)
 | 41216 | Verlorene Formen Profil G |
 | 41217 | Verlorene Formen Profil E |
 
-Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI), <br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft,
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG), auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV) und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung vom 28. September 2007<sup>[^4]</sup> (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-verordnet:
+verordnet:*[^4]*
 
 # 1. Abschnitt: Gegenstand, Fachrichtungen und Dauer
 
@@ -96,20 +96,17 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 5
+###### Art. 5[^5]
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
 <sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-<sup>3</sup>
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-In Abweichung von Artikel 4 Absatz 1 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden:
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
-- a. für die Bedienung und den Unterhalt von Betriebseinrichtungen, wie Maschinen, Antriebe und Transporteinrichtungen und für die Handhabung von Werkzeugen, die mit einer erheblichen Unfallgefahr verbunden sind;
-- b. für die Bedienung und den Unterhalt von Druckbehältern mit gesundheitsschädlichem, brand- oder explosionsgefährlichem Inhalt.
-
-<sup>4</sup> Voraussetzung dafür ist eine dem erhöhten gesundheitlichen Risiko angepasste verstärkte Ausbildung, Anleitung und Überwachung (Artikel 1 Buchstaben a–l der Verordnung des WBF[^5] über gefährliche Arbeiten für Jugendliche vom 4. Dezember 2007[^6]); diese werden in Leistungszielen zu Arbeitssicherheit und Gesundheitsschutz im Bildungsplan festgelegt.
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 # 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 
@@ -178,13 +175,13 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 9 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
-###### Art. 10 Fachliche Mindestanforderungen an Berufsbildnerinnen <br>und Berufsbildner
+###### Art. 10 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^7]
 
-Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^8]
 
 - a. Gusstechnologin EFZ/Gusstechnologe EFZ mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
 - b. gelernte Gusstechnologin/gelernter Gusstechnologe mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
@@ -193,36 +190,41 @@ Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben 
 - e. einschlägiger Abschluss einer Fachhochschule mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
 - f. einschlägiger Abschluss einer universitären Hochschule mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet.
 
-###### Art. 11 Höchstzahl der Lernenden
+###### Art. 11[^9] Höchstzahl der Lernenden
 
-<sup>1</sup>
+<sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
 
-In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
+<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
 
-- a. eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
-- b. zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
+<sup>3</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis, ein eidgenössisches Berufsattest oder über eine gleichwertige Qualifikation verfügt.
 
-<sup>2</sup> Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so kann eine weitere lernende Person ihre Bildung beginnen.
-
-<sup>3</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von 2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
-
-<sup>4</sup> Als Fachkraft gilt, wer über ein eidgenössisches Fähigkeitszeugnis im Fachbereich der lernenden Person oder über eine gleichwertige Qualifikation verfügt.
+<sup>4</sup> In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.
 
 <sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-# 7. Abschnitt: Lern- und Leistungsdokumentation
+# 7. Abschnitt: Lerndokumentation, Praktikumsbericht, Bildungsbericht und Leistungsdokumentation[^10]
 
-###### Art. 12 Im Betrieb
+###### Art. 12 Lerndokumentation und Praktikumsbericht[^11]
 
 <sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
 
 <sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
 
-<sup>3</sup> Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest.
+<sup>3</sup> …[^12]
 
 <sup>4</sup> Am Ende des Praktikums erstellt der Praktikumsbetrieb einen Praktikumsbericht.
 
-###### Art. 13 In der schulischen Bildung und in der schulisch organisierten Grundbildung
+###### Art. 12a[^13] Bildungsbericht
+
+<sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
+
+<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner und die lernende Person vereinbaren wenn nötig Massnahmen zum Erreichen der Bildungsziele und setzen dafür Fristen. Sie halten die getroffenen Entscheide und vereinbarten Massnahmen schriftlich fest.
+
+<sup>3</sup> Die Berufsbildnerin oder der Berufsbildner überprüft die Wirkung der vereinbarten Massnahmen nach der gesetzten Frist und hält den Befund im nächsten Bildungsbericht fest.
+
+<sup>4</sup> Werden trotz der vereinbarten Massnahmen die Ziele nicht erreicht oder ist der Ausbildungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies den Vertragsparteien und der kantonalen Behörde schriftlich mit.
+
+###### Art. 13 Leistungsdokumentation in der schulischen Bildung und in der schulisch organisierten Grundbildung[^14]
 
 Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
 
@@ -252,7 +254,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit als individuelle praktische Arbeit (IPA) im Umfang von 24–80 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich befragt.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^15] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -267,16 +269,21 @@ Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
 
 <sup>2</sup> Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der gewichteten Erfahrungsnote.
 
-<sup>3</sup> Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
+<sup>3</sup>
+
+Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der folgenden Noten:
+
+- a. des auf eine ganze oder halbe Note gerundeten Mittels der acht Semesterzeugnisnoten des Unterrichtsbereichs Mechanik;
+- b. des auf eine ganze oder halbe Note gerundeten Mittels der acht Semesterzeugnisnoten des Unterrichtsbereichs Gusstechnik.[^16]
 
 <sup>4</sup>
 
 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
 
-- a. praktische Arbeit: 50 %;
-- b. Berufskenntnisse: 20 %;
-- c. Allgemeinbildung: 20 %;
-- d. Erfahrungsnote: 10 %.
+- a. praktische Arbeit: 50 Prozent;
+- b. Berufskenntnisse: 20 Prozent;
+- c. Allgemeinbildung: 20 Prozent;
+- d. Erfahrungsnote: 10 Prozent.
 
 ###### Art. 18 Wiederholungen
 
@@ -292,9 +299,9 @@ Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichte
 
 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
 
-- a. praktische Arbeit: 50 %;
-- b. Berufskenntnisse: 30 %;
-- c. Allgemeinbildung: 20 %.
+- a. praktische Arbeit: 50 Prozent;
+- b. Berufskenntnisse: 30 Prozent;
+- c. Allgemeinbildung: 20 Prozent.
 
 # 9. Abschnitt: Ausweise und Titel
 
@@ -354,17 +361,32 @@ Es werden aufgehoben:
 
 <sup>2</sup> Wer die Lehrabschlussprüfung für Gusstechnologin/Gusstechnologe bis zum 31. Dezember 2018 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
 
+###### Art. 23a[^17] Übergangsbestimmungen zur Änderung vom 12. Oktober 2017
+
+<sup>1</sup> Lernende, die ihre Bildung als Gusstechnologin EFZ/Gusstechnologe EFZ vor dem Inkrafttreten der Änderung vom 12. Oktober 2017 begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2022.
+
+<sup>2</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Gusstechnologin EFZ/Gusstechnologe EFZ bis zum 31. Dezember 2024 wiederholen, werden nach bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach neuem Recht beurteilt.
+
 ###### Art. 24 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt am 1. Februar 2013 in Kraft.
 
 <sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 14–20) treten am 1. Januar 2017 in Kraft.
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: SR 822.115
-[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^6]: SR 822.115.2
-[^7]: SR 412.101.241
-[^8]: SR 412.101.241
+[^1]: SR 412.10
+[^2]: SR 412.101
+[^3]: SR 822.115
+[^4]: Fassung gemäss Ziff. I 141 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 141 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: SR 412.101.241
+[^7]: Fassung gemäss Ziff. I der V des SBFI vom 12. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5819).
+[^8]: Fassung gemäss Ziff. I der V des SBFI vom 12. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5819).
+[^9]: Fassung gemäss Ziff. I der V des SBFI vom 12. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5819).
+[^10]: Fassung gemäss Ziff. I der V des SBFI vom 12. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5819).
+[^11]: Fassung gemäss Ziff. I der V des SBFI vom 12. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5819).
+[^12]: Aufgehoben durch Ziff. I der V des SBFI vom 12. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 5819).
+[^13]: Eingefügt durch Ziff. I der V des SBFI vom 12. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5819).
+[^14]: Fassung gemäss Ziff. I der V des SBFI vom 12. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5819).
+[^15]: SR 412.101.241
+[^16]: Fassung gemäss Ziff. I der V des SBFI vom 12. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5819).
+[^17]: Eingefügt durch Ziff. I der V des SBFI vom 12. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5819).
